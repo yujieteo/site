@@ -1279,6 +1279,24 @@
 
 - [Alexander Ostrowski, Über einige Lösungen der Funktionalgleichung φ(x)·φ(y) = φ(xy), Acta Mathematica 41 (1916)](https://doi.org/10.1007/bf02422947)
 
+### The topology of a nonarchimedean field alone fixes its unit ball, and its norm up to a power
+
+**Remember:** The topology knows the unit ball, and the unit ball knows the norm up to a power.
+
+*True by definition.* MSC 12J25 (Non-Archimedean valued fields), 12J10, 46S10. arXiv math.NT, math.AC. Level 2: later undergraduate.
+
+**Definition.** A nonarchimedean field is a topological field K that is complete and not discrete, and whose topology comes from some nonarchimedean norm \|·\| from K to ℝ<sub>≥0</sub>. Such a norm satisfies \|ab\| = \|a\|\|b\| and \|a + b\| ≤ max(\|a\|, \|b\|), and \|a\| = 0 only for a = 0. The norm is not part of the data. Only the topology is.
+
+**Problem.** Let K be a nonarchimedean field. An element a is power-bounded if its powers a<sup>n</sup> form a bounded set. The set K° of power-bounded elements equals {a : \|a\| ≤ 1} for every norm that gives the topology, and it is a valuation ring of rank 1. So any two such norms \|·\| and \|·\|′ satisfy \|·\|′ = \|·\|<sup>s</sup> for one real number s &gt; 0.
+
+**How the definition helps.** The definition forces every notion to depend on the topology alone, and the unit ball does. If \|a\| ≤ 1, the powers of a stay in the unit ball. If \|a\| &gt; 1, the values \|a<sup>n</sup>\| grow without bound. So K° = {a : \|a\| ≤ 1}, and this ring contains a or 1/a for each a ≠ 0. Two norms with the same unit ball order the elements of K in the same way. So their value groups, which lie in ℝ<sub>&gt;0</sub>, match by an order-preserving isomorphism, and such a map between subgroups of ℝ<sub>&gt;0</sub> is t ↦ t<sup>s</sup> (all steps our own). Scholze's paper on diamonds states the result: the norm is unique up to scaling. The work went into the last fact, about ordered subgroups of the real numbers.
+
+**Paper or page:** [Definition 4.2.3](https://doi.org/10.23943/princeton/9780691202082.001.0001), [Étale cohomology of diamonds, Section 13 (text after Remark 13.8)](https://arxiv.org/abs/1709.07343). It says: “A nonarchimedean field is a complete nondiscrete topological field K whose topology is induced by a nonarchimedean norm \| \| : K → ℝ<sub>≥0</sub>.”
+
+**Sources:**
+
+- [S. Bosch, U. Güntzer and R. Remmert, Non-Archimedean Analysis, Grundlehren der mathematischen Wissenschaften 261, Springer, 1984](https://doi.org/10.1007/978-3-642-52229-1)
+
 ### The ultrametric inequality makes p-adic series converge when terms tend to zero
 
 **Remember:** In ℚₚ, a sum is never bigger than its biggest part.
@@ -1630,6 +1648,26 @@
 
 **Sources:** none listed.
 
+### A multiplicative norm sorts Banach fields into discrete, nonarchimedean, and ℝ or ℂ
+
+**Remember:** The size of 2 tells you which kind of Banach field you have.
+
+*Makes the theorem clean to state or prove.* MSC 12J10 (Valued fields), 46J05, 12J25. arXiv math.NT, math.FA. Level 3: graduate.
+
+**Definition.** A Banach field is a Banach ring K (a ring with a norm \|·\|<sub>K</sub> for which every Cauchy sequence has a limit) such that K is a field and the norm is multiplicative: \|xy\|<sub>K</sub> = \|x\|<sub>K</sub> \|y\|<sub>K</sub> for all x and y. It is discrete if the norm takes only the values 0 and 1. It is nondiscrete if some element π has 0 &lt; \|π\|<sub>K</sub> &lt; 1.
+
+**Problem.** Every Banach field K with \|2\|<sub>K</sub> &gt; 1 is isomorphic to the real numbers ℝ or the complex numbers ℂ, with the norm \|·\|<sup>α</sup> for some 0 &lt; α ≤ 1, where \|·\| is the usual absolute value. Every other Banach field is nonarchimedean: \|x + y\|<sub>K</sub> ≤ max(\|x\|<sub>K</sub>, \|y\|<sub>K</sub>). It is then either discrete or nondiscrete.
+
+**How the definition helps.** A multiplicative norm is power-multiplicative. So \|2\|<sub>K</sub> ≤ 1 gives the ultrametric inequality, by Proposition 2.6 of the paper (our own link between the two statements). So the size of the one element 2 sorts all Banach fields into three kinds: discrete, nondiscrete nonarchimedean, and archimedean. The definition names no base field. So it covers ℚ<sub>p</sub>, ℝ and every field with the discrete norm at once, and the Gelfand–Mazur theorem becomes one case of a statement about all of them. The work is the Gelfand–Mazur theorem, which the paper cites and does not prove.
+
+**Wikipedia:** [Gelfand–Mazur theorem](https://en.wikipedia.org/wiki/Gelfand%E2%80%93Mazur_theorem). It says: “the only complex Banach algebra that is a division algebra is the complex numbers ℂ”
+
+**Paper or page:** [Berkovich Motives, Theorem 2.12](https://arxiv.org/abs/2412.03382). It says: “Any Banach field K with \|2\|<sub>K</sub> &gt; 1 is isomorphic to ℝ or ℂ, endowed with some power \|·\|<sup>α</sup> of the usual norm, with 0 &lt; α ≤ 1.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
 ### Henselian as unique extension makes conjugate elements have equal values
 
 **Remember:** Conjugating an extended valuation gives the same extension.
@@ -1792,6 +1830,26 @@
 
 **Sources:** none listed.
 
+### For a power-multiplicative seminorm, the ultrametric inequality holds exactly when \|2\| ≤ 1
+
+**Remember:** Check the size of 2 and you know which triangle inequality holds.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 12J25 (Non-Archimedean valued fields), 13A18, 46S10. arXiv math.AC, math.NT. Level 3: graduate.
+
+**Definition.** A seminormed ring is a commutative ring with a unit and a map \|·\|<sub>R</sub> to the real numbers ≥ 0 with \|0\|<sub>R</sub> = 0, \|−1\|<sub>R</sub> ≤ 1, \|xy\|<sub>R</sub> ≤ \|x\|<sub>R</sub> \|y\|<sub>R</sub> and \|x + y\|<sub>R</sub> ≤ \|x\|<sub>R</sub> + \|y\|<sub>R</sub>. It is nonarchimedean if the stronger rule \|x + y\|<sub>R</sub> ≤ max(\|x\|<sub>R</sub>, \|y\|<sub>R</sub>) holds for all x and y. This rule is called the ultrametric inequality.
+
+**Problem.** Let R be a seminormed ring whose seminorm is power-multiplicative: \|x<sup>n</sup>\|<sub>R</sub> = \|x\|<sub>R</sub><sup>n</sup> for all x and all n ≥ 1. Then R is nonarchimedean exactly when \|2\|<sub>R</sub> ≤ 1. So a point of a Berkovich spectrum, which is a multiplicative seminorm, is nonarchimedean exactly when its value at 2 is at most 1.
+
+**How the definition helps.** The definition asks for an inequality on every pair of elements. For a power-multiplicative seminorm, the theorem reduces it to one inequality on the single element 2. One direction is clear: \|2\|<sub>R</sub> = \|1 + 1\|<sub>R</sub> ≤ \|1\|<sub>R</sub> ≤ 1. For the converse, write an integer n ≥ 1 in binary. Each power of 2 has size at most 1, so \|n\|<sub>R</sub> ≤ 1 + log<sub>2</sub> n. Apply this to n<sup>i</sup> and take the i-th root: \|n\|<sub>R</sub> ≤ (1 + i·log<sub>2</sub> n)<sup>1/i</sup>, which tends to 1. Then the binomial formula gives \|x + y\|<sub>R</sub><sup>n</sup> ≤ (n + 1)·max(\|x\|<sub>R</sub>, \|y\|<sub>R</sub>)<sup>n</sup>, and n-th roots give the ultrametric inequality. The paper uses this test to split spaces into the archimedean locus \|2\| &gt; 1 and the nonarchimedean locus \|2\| ≤ 1. On the nonarchimedean locus, the ultrametric inequality holds on all uniform Banach rings.
+
+**Wikipedia:** [Absolute value (algebra)](https://en.wikipedia.org/wiki/Absolute_value_%28algebra%29). It says: “If an absolute value satisfies the stronger property \|x + y\| ≤ max(\|x\|, \|y\|) for all x and y, then \|x\| is called an ultrametric or non-Archimedean absolute value”
+
+**Paper or page:** [Berkovich Motives, Proposition 2.6](https://arxiv.org/abs/2412.03382). It says: “If (R, \|·\|<sub>R</sub>) is power-multiplicative (i.e., \|x<sup>n</sup>\|<sub>R</sub> = \|x\|<sub>R</sub><sup>n</sup>), then R is nonarchimedean if and only if \|2\|<sub>R</sub> ≤ 1.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
 ### Haar scaling makes a local field’s module multiplicative
 
 **Remember:** The module says how much multiplying by a stretches volume.
@@ -1913,6 +1971,24 @@
 **Sources:**
 
 - [Nathan Jacobson, Galois theory of purely inseparable fields of exponent one, American Journal of Mathematics 66 (1944)](https://doi.org/10.2307/2371772)
+
+### The value of a finitary sheaf on a Banach field is Galois cohomology of its value on the algebraic closure
+
+**Remember:** Descend from the closure; the descent complex is the complex of continuous cochains.
+
+*True by definition.* MSC 12G05 (Galois cohomology), 14G22, 14F20. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let K be a Banach field (a field complete for a multiplicative norm) that is not discrete, and let M be a finitary arc-sheaf over K with values in complexes of abelian groups: a sheaf on Banach K-algebras for the topology whose covers are the maps that are surjective on Berkovich spectra, which commutes with filtered colimits of strictly totally disconnected Banach rings. The value M(K) is the complex of sections of M over K itself. For a completed algebraic closure C of K, the absolute Galois group G<sub>K</sub> acts on C and so on M(C).
+
+**Problem.** The action of G<sub>K</sub> on M(C) is continuous, and M(K) is the continuous cohomology of the profinite group G<sub>K</sub> with coefficients in M(C): M(K) ≅ M(C)<sup>hG<sub>K</sub></sup>. More generally, for a Banach ring A and a bounded-below finitary M over A, the pushforward of M to the space ℳ(A) has stalk M(K(x)) at each point x, where K(x) is the residue field at x.
+
+**How the definition helps.** The map K → C is an arc-cover, so the sheaf condition computes M(K) from the values of M on C, on C ⊗<sub>K</sub> C, and so on. After uniform completion, C ⊗<sub>K</sub> C is the ring of continuous functions from G<sub>K</sub> to C (our own step). A finitary M sends the ring of continuous functions from a profinite set S to C to the locally constant functions from S to M(C), because S is a limit of finite sets (our own step). So the descent complex is the complex of continuous cochains of G<sub>K</sub>. For an arc-sheaf that is not finitary, this last step fails, and nothing forces the action to be continuous (our own remark). The paper says this through the site of profinite G<sub>K</sub>-sets, where the finitary sheaves are the continuous discrete G<sub>K</sub>-modules. The work is Theorem 4.1 and Lemma 4.7, which extend a finitary functor to all Banach rings.
+
+**Paper or page:** [Berkovich Motives, Proposition 4.15](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Proposition 4.16](https://arxiv.org/abs/2412.03382). It says: “Then M(C) has a natural continuous G<sub>K</sub>-action and M(K) ≅ M(C)<sup>hG<sub>K</sub></sup> is the continuous cohomology of G<sub>K</sub> acting on M(C).”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
 
 ### Iterated closures solve new equations
 

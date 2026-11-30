@@ -365,6 +365,46 @@
 
 - [ProofWiki, Maximal Ideal of Commutative and Unitary Ring is Prime Ideal](https://proofwiki.org/wiki/Maximal_Ideal_of_Commutative_and_Unitary_Ring_is_Prime_Ideal)
 
+### Comparing sizes only makes equivalent valuations differ by an isomorphism of value groups
+
+**Remember:** A valuation is its ordering of the ring, not its list of values.
+
+*True by definition.* MSC 13A18 (Valuations and their generalizations for commutative rings), 12J20. arXiv math.AC, math.AG. Level 2: later undergraduate.
+
+**Definition.** A valuation on a ring A is a map \|·\| from A to Γ ∪ {0} with \|ab\| = \|a\|\|b\|, \|a + b\| ≤ max(\|a\|, \|b\|), \|1\| = 1 and \|0\| = 0. Here Γ is a totally ordered abelian group and 0 lies below Γ. Two valuations \|·\| and \|·\|′ on A, with groups Γ and Γ′, are equivalent when \|a\| ≥ \|b\| holds if and only if \|a\|′ ≥ \|b\|′ holds, for all a and b in A.
+
+**Problem.** Let \|·\| and \|·\|′ be equivalent valuations on A. Replace Γ and Γ′ by the subgroups that the nonzero values generate. Then exactly one order-preserving isomorphism φ from Γ to Γ′ satisfies \|a\|′ = φ(\|a\|) for all a with \|a\| ≠ 0. So the equivalence classes of valuations on A form a set, although the possible groups Γ do not.
+
+**How the definition helps.** The definition keeps only the relation \|a\| ≥ \|b\| between elements of A, and no group. So a class is a subset of A × A, and the classes form a set (our own remark). The isomorphism is forced: it sends \|a\|/\|b\| to \|a\|′/\|b\|′. This is well defined and keeps the order, because \|a\|/\|b\| ≤ \|c\|/\|d\| means \|ad\| ≤ \|bc\|, and this holds for both valuations or for neither (our own step). The case b = 0 shows that the two valuations vanish on the same elements. The work is only this check. The other definition, by an isomorphism of groups, must first cut the groups down to the values that occur.
+
+**Wikipedia:** [Valuation (algebra)](https://en.wikipedia.org/wiki/Valuation_%28algebra%29). It says: “equivalent if there is an order-preserving group isomorphism φ : Γ<sub>1</sub> → Γ<sub>2</sub> such that v<sub>2</sub>(a) = φ(v<sub>1</sub>(a)) for all a in K<sup>×</sup>”
+
+**Paper or page:** [Definition 2.3.1](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “Two continuous valuations \|·\|, \|·\|′ valued in Γ resp. Γ′ are equivalent when it is the case that \|a\| ≥ \|b\| if and only if \|a\|′ ≥ \|b\|′.”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+
+### Rank at most 1 means the value group is Archimedean, so the valuation is real-valued
+
+**Remember:** Rank counts the scales of size; one scale fits inside the real numbers.
+
+*Makes the theorem clean to state or prove.* MSC 13A18 (Valuations and their generalizations for commutative rings), 06F20, 12J20. arXiv math.AC, math.AG. Level 2: later undergraduate.
+
+**Definition.** Let Γ be the value group of a valuation: the totally ordered abelian group that its nonzero values generate, written as multiplication. A subgroup H of Γ is convex if each element of Γ that lies between two elements of H is in H. The rank of the valuation is the number of convex subgroups of Γ other than Γ itself. So rank 0 means that every nonzero value is 1, and rank 1 means that Γ ≠ 1 and the only convex subgroups are 1 and Γ.
+
+**Problem.** A valuation has rank at most 1 exactly when its value group is isomorphic, as an ordered group, to a subgroup of the positive real numbers ℝ<sub>&gt;0</sub>. So a valuation of rank at most 1 on a ring A is equivalent to a map \|·\| from A to ℝ<sub>≥0</sub> with \|ab\| = \|a\|\|b\|, \|a + b\| ≤ max(\|a\|, \|b\|), \|1\| = 1 and \|0\| = 0. A Berkovich space records only such valuations.
+
+**How the definition helps.** The rank lets one say in one line which valuations a Berkovich space sees: those of rank at most 1. Counting convex subgroups turns rank at most 1 into the Archimedean property: for each γ &lt; 1 and each δ in Γ, some power γ<sup>n</sup> is below δ. If the property holds, a convex subgroup that contains some γ &lt; 1 contains everything between γ<sup>n</sup> and γ<sup>−n</sup> for all n, so it is Γ. If the property fails for γ and δ, the elements that lie between two powers of γ form a convex subgroup that contains γ but not δ, so it is neither 1 nor Γ (our own steps). The work went into Hölder's theorem that every Archimedean ordered group embeds in the real numbers.
+
+**Wikipedia:** [Archimedean group](https://en.wikipedia.org/wiki/Archimedean_group), [Valuation ring](https://en.wikipedia.org/wiki/Valuation_ring). It says: “every Archimedean group is isomorphic (as an ordered group) to a subgroup of the real numbers”
+
+**Paper or page:** [Berkovich Motives, Section 1 (text before Definition 1.1)](https://arxiv.org/abs/2412.03382). It says: “as in Berkovich spaces one only records rank 1 valuations”
+
+**Sources:**
+
+- [V. G. Berkovich, Spectral Theory and Analytic Geometry over Non-Archimedean Fields, Mathematical Surveys and Monographs 33, American Mathematical Society, 1990](https://doi.org/10.1090/surv/033)
+
 ### Preserving one makes field maps into nonzero rings injective
 
 **Remember:** A map that keeps one cannot send an invertible element to zero.
@@ -1338,6 +1378,24 @@
 
 **Sources:** none listed.
 
+### Closed sets taken as images of spectra make the constructible topology compact by a tensor product
+
+**Remember:** Make the quasi-compact open sets closed as well, and a Stone space appears.
+
+*True by definition. Confidence: medium.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings), 54A10, 06E15. arXiv math.AC, math.GN. Level 3: graduate.
+
+**Definition.** The constructible topology on the prime spectrum Spec(A) of a commutative ring A is the topology whose closed sets are the images of the maps Spec(B) → Spec(A), for all A-algebras B. It is finer than the Zariski topology. On a general spectral space, such as an adic spectrum, it is the topology generated by the quasi-compact open sets and their complements (our own wording of the general case).
+
+**Problem.** With the constructible topology, Spec(A) is compact, Hausdorff and totally disconnected. By Hochster's theorem every spectral space is homeomorphic to some Spec(A), so the same holds for every spectral space with its constructible topology.
+
+**How the definition helps.** With closed sets given as images, each property becomes a fact about rings (our own argument). The other definition, by quasi-compact open sets and their complements, needs a separate compactness argument; on Spec(A) the two definitions agree, which is a standard fact that the quote does not state. The image of Spec(B ⊗<sub>A</sub> C) is the intersection of the images of Spec(B) and Spec(C), and the same holds for a tensor product of infinitely many algebras. If a family of closed sets has empty intersection, the tensor product of the algebras is the zero ring. It is a direct limit of the finite tensor products, so 1 = 0 already holds in one of them. Then finitely many of the closed sets have empty intersection, which is compactness. For f in A, the set where f vanishes and its complement are the images of Spec(A/f) and Spec(A\[1/f\]). Both are closed, and such pairs separate any two primes. The work went into the fact about images, which is a check on the fibre over each prime.
+
+**Wikipedia:** [Constructible topology](https://en.wikipedia.org/wiki/Constructible_topology). It says: “With respect to this topology, Spec(A) is a compact, Hausdorff, and totally disconnected topological space (i.e., a Stone space).”
+
+**Sources:**
+
+- [M. Hochster, Prime ideal structure in commutative rings, Trans. Amer. Math. Soc. 142 (1969)](https://doi.org/10.1090/S0002-9947-1969-0251026-X)
+
 ### Fractional ideals make the ideals of a Dedekind domain a group
 
 **Remember:** Allow denominators, and ideals get inverses as fractions get them.
@@ -1392,6 +1450,22 @@
 - [O. Goldman, Hilbert rings and the Hilbert Nullstellensatz, Mathematische Zeitschrift 54 (1951) 136–140](https://doi.org/10.1007/BF01179855)
 - [W. Krull, Jacobsonsche Ringe, Hilbertscher Nullstellensatz, Dimensionstheorie, Mathematische Zeitschrift 54 (1951) 354–387](https://doi.org/10.1007/BF01238035)
 
+### Ordering radicals of finitely generated ideals makes the formal Nullstellensatz true by definition
+
+**Remember:** D(f) is below D(g₁) ∨ … ∨ D(gₙ) when a power of f is a combination of the gᵢ.
+
+*True by definition. Confidence: medium.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings), 06D50, 14A05. arXiv math.AC, math.AG. Level 3: graduate.
+
+**Definition.** For a commutative ring R, the Zariski frame is the set Rad(R) of radical ideals of R (the ideals I with f ∈ I whenever fⁿ ∈ I), ordered by inclusion. The meet of two radical ideals is their intersection, and the join of a family is the radical of their sum. An element is compact if, whenever it lies below a join, it lies below the join of finitely many terms; here these are the radicals √(g₁, …, gₙ) of finitely generated ideals. They form Joyal's Zariski lattice, where one writes D(g) for √(g), so that D(g₁) ∨ … ∨ D(gₙ) = √(g₁, …, gₙ).
+
+**Problem.** (Formal Nullstellensatz) D(f) ≤ D(g₁) ∨ … ∨ D(gₙ) holds exactly when f<sup>m</sup> lies in the ideal (g₁, …, gₙ) for some m ≥ 1. A prime filter F of the Zariski lattice (closed upward and under meets, containing ⊤ but not ⊥, and containing a or b whenever it contains a ∨ b) gives a prime ideal p = {f : D(f) ∉ F} of R. So the space of points of the Zariski frame is Spec(R), with D(f) as the open set {p : f ∉ p}.
+
+**How the definition helps.** The inequality is an inclusion of radical ideals, and f ∈ √(g₁, …, gₙ) means that a power of f lies in (g₁, …, gₙ). So the Nullstellensatz holds by definition, and it uses no prime ideal (our own). The rules D(fg) = D(f) ∧ D(g) and D(f + g) ≤ D(f) ∨ D(g) follow in the same way (our own). With these rules, p = {f : D(f) ∉ F} is an ideal because F is prime and closed upward, and p is prime because F is closed under meets (our own). The classical route takes the primes as points first and proves that D(f) ⊆ ∪D(gᵢ) forces a power of f into (g₁, …, gₙ); that proof needs primes. Here the work moves to matching this frame with the open sets of Spec(R), which needs every radical ideal to be the intersection of the primes that contain it (Zorn's lemma).
+
+**Wikipedia:** [Ideal (order theory)](https://en.wikipedia.org/wiki/Ideal_%28order_theory%29). It says: “Given a commutative ring A, one can associate to it the distributive lattice L(A) so that L(A) and A have the same prime and maximal spectra.”
+
+**Sources:** none listed.
+
 ### The Jacobson radical lifts generators
 
 **Remember:** Reduce inside the Jacobson radical, and generators lift.
@@ -1423,6 +1497,121 @@
 **Wikipedia:** [Algebra over a field](https://en.wikipedia.org/wiki/Algebra_over_a_field). It says: “Similarly, unital zero algebras allow to deduce straightforwardly the Lasker–Noether theorem for modules”
 
 **Sources:** none listed.
+
+### A valuation on a ring is a prime ideal plus a valuation ring of its residue field
+
+**Remember:** Where it vanishes is a prime; how it orders the rest is a valuation ring.
+
+*True by definition.* MSC 13A18 (Valuations and their generalizations for commutative rings), 13F30, 12J20. arXiv math.AC, math.AG. Level 3: graduate.
+
+**Definition.** A valuation on a commutative ring A is a map \|·\| from A to Γ ∪ {0}. Here Γ is a totally ordered abelian group, written as multiplication, and 0 is an added element below every element of Γ. The map must satisfy \|ab\| = \|a\|\|b\|, \|a + b\| ≤ max(\|a\|, \|b\|), \|1\| = 1 and \|0\| = 0.
+
+**Problem.** The valuations on A, up to equivalence, are the pairs (𝔭, R). Here 𝔭 is a prime ideal of A, and R is a valuation ring of the residue field at 𝔭, the fraction field of A/𝔭: a subring that contains f or f<sup>−1</sup> for each nonzero f. Two valuations are equivalent when \|a\| ≤ \|b\| holds for one exactly when it holds for the other.
+
+**How the definition helps.** On a field, a valuation is usually defined so that only 0 has value 0, and then it is the same as its valuation ring. The ring definition lets nonzero elements have value 0. So it carries one more piece of data: the set 𝔭 of elements of value 0. This set is an ideal by the product rule and the rule \|a + b\| ≤ max(\|a\|, \|b\|). It is prime because Γ is a group, so a product of nonzero values is nonzero. The valuation then passes to A/𝔭 and to its fraction field by \|a/b\| = \|a\|/\|b\|, and the elements of value at most 1 form the ring R (our own steps; the text states the result for a field). The work went into the field case. A valuation ring R of a field K gives the valuation K → K<sup>×</sup>/R<sup>×</sup> ∪ {0}, and one must check that this quotient group is totally ordered.
+
+**Wikipedia:** [Valuation (algebra)](https://en.wikipedia.org/wiki/Valuation_%28algebra%29). It says: “Two valuations of K are equivalent if and only if they have the same valuation ring.”
+
+**Paper or page:** [Example 2.3.8](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “this induces a bijective correspondence between equivalence classes of valuations and valuation rings”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+
+### Continuity removes the trivial valuation, so Spa ℤ<sub>p</sub> has two points and not three
+
+**Remember:** A valuation must see the topology: the elements below any given size form an open set.
+
+*Rules out counterexamples.* MSC 13A18 (Valuations and their generalizations for commutative rings), 14G22, 13J10. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A valuation on a topological ring A is a map \|·\| from A to Γ ∪ {0}, where Γ is a totally ordered abelian group and 0 lies below Γ, with \|ab\| = \|a\|\|b\|, \|a + b\| ≤ max(\|a\|, \|b\|), \|1\| = 1 and \|0\| = 0. It is continuous if, for each γ in Γ that is a value of \|·\|, the set of a in A with \|a\| &lt; γ is open in A.
+
+**Problem.** Give the ring ℤ<sub>p</sub> of p-adic integers its p-adic topology. Its adic spectrum Spa ℤ<sub>p</sub>, the set of continuous valuations that are at most 1 on ℤ<sub>p</sub> up to equivalence, has exactly two points. The generic point is the p-adic absolute value. The special point sends pℤ<sub>p</sub> to 0 and every other element to 1. Without the continuity condition there is a third point: the valuation that sends every nonzero element to 1.
+
+**How the definition helps.** The condition is there to rule out valuations that ignore the topology. The bad case is the valuation with value 1 on every nonzero element. For it the set {a : \|a\| &lt; 1} is {0}, which is not open in the p-adic topology. For the two other valuations the sets {a : \|a\| &lt; γ} are ideals p<sup>n</sup> ℤ<sub>p</sub>, which are open. There is no fourth valuation: a valuation is a prime ideal, here (0) or (p), with a valuation ring of the residue field, and the only valuation rings of ℚ<sub>p</sub> that contain ℤ<sub>p</sub> are ℤ<sub>p</sub> and ℚ<sub>p</sub> (the count of three is our own). The work went into the choice of the condition.
+
+**Paper or page:** [Section 4.2](https://doi.org/10.23943/princeton/9780691202082.001.0001), [Definition 2.3.1](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “The adic spectrum Spa ℤ<sub>p</sub> consists of two points, a special point and a generic point.”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+
+### Convex subgroups form a chain, so the generizations of an analytic point are totally ordered
+
+**Remember:** Forget the smallest scale of size and you move up to a more generic point.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 13A18 (Valuations and their generalizations for commutative rings), 06F20, 14G22. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let Γ be a totally ordered abelian group, such as the value group of a valuation. A subgroup H of Γ is convex if each element of Γ that lies between two elements of H is in H. Then the quotient group Γ/H is totally ordered again, and the quotient map keeps the relation ≤. For a valuation \|·\| with values in Γ, the map a ↦ \|a\|H is a valuation with values in Γ/H that vanishes on the same elements. It is the coarsening of \|·\| by H.
+
+**Problem.** Let x be an analytic point of an adic spectrum Spa(A, A<sup>+</sup>): a continuous valuation on A, at most 1 on A<sup>+</sup>, whose set of zeros is not open in A. The generizations of x are the points whose closure contains x. They form a totally ordered chain, and its length is the rank of x. They are the coarsenings of x by the convex subgroups other than the whole value group.
+
+**How the definition helps.** Convex subgroups let one state Huber's result as a count. The generizations of x match the convex subgroups other than Γ, so their number is the rank. The chain comes from convexity in two lines. Let H and H′ be convex, and take h &lt; 1 in H but not in H′. Each h′ &lt; 1 in H′ lies above h, since otherwise h would lie between h′ and 1 and so in H′. So H′ ⊂ H (our own step). The coarsening is a valuation because the quotient map keeps products and the relation ≤ (our own). The whole group is left out because the coarsening by it is 1 off the support, and this valuation is not continuous at an analytic point (our own). The work went into Huber's proposition that an analytic point has no other generizations. The text states it with valuation rings of the residue field that contain the ring of x. The translation into convex subgroups is our own.
+
+**Wikipedia:** [Valuation ring](https://en.wikipedia.org/wiki/Valuation_ring). It says: “The set of isolated subgroups is totally ordered by inclusion.”
+
+**Paper or page:** [Proposition 4.2.5](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “the set of generalizations of x forms a totally ordered chain of length given by the rank of the valuation x”
+
+**Sources:**
+
+- [R. Huber, Étale Cohomology of Rigid Analytic Varieties and Adic Spaces, Aspects of Mathematics E30, Vieweg, 1996](https://doi.org/10.1007/978-3-663-09991-8)
+
+### On a discrete ring every valuation counts, so Spa(ℤ, ℤ) is Spec ℤ plus one p-adic point per prime
+
+**Remember:** Between the generic point and each prime sits one p-adic point.
+
+*True by definition.* MSC 13A18 (Valuations and their generalizations for commutative rings), 14G22, 13F30. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** For a topological ring A and a suitable subring A<sup>+</sup>, the adic spectrum Spa(A, A<sup>+</sup>) is the set of equivalence classes of continuous valuations on A with \|a\| ≤ 1 for all a in A<sup>+</sup>. Its open sets are generated by the sets {x : \|f(x)\| ≤ \|g(x)\| ≠ 0}. When a ring R has the discrete topology, every valuation on R is continuous. So Spa(R, R) is the set of all valuations on R that are at most 1 everywhere, up to equivalence.
+
+**Problem.** The points of Spa(ℤ, ℤ) are these. One point η sends each nonzero integer to 1. For each prime p, a point s<sub>p</sub> sends the multiples of p to 0 and all other integers to 1. For each prime p, a point η<sub>p</sub> is the p-adic absolute value. The point s<sub>p</sub> is closed, the closure of η<sub>p</sub> is {η<sub>p</sub>, s<sub>p</sub>}, and the closure of η is the whole space.
+
+**How the definition helps.** The prime spectrum Spec ℤ records only where a valuation vanishes. The adic spectrum also records a valuation ring of the residue field, and on a discrete ring no continuity condition cuts the list down. So a valuation is a prime ideal, where it vanishes, and a valuation ring of the residue field there. At the prime (p) the residue field 𝔽<sub>p</sub> is finite, so only the valuation with values 0 and 1 exists. At the prime (0) the valuation ring is a subring of ℚ that contains x or 1/x for each x ≠ 0. So it is ℚ or the ring ℤ<sub>(p)</sub> of fractions with denominator prime to p (our own steps). The closures follow from the generating open sets. If g is prime to p then \|g\| = 1 at η<sub>p</sub>, so each generating set that contains s<sub>p</sub> contains η<sub>p</sub> (our own). The work went into the list of valuation rings of ℚ.
+
+**Paper or page:** [Example 2.3.6](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “Let R be a discrete ring. Then Spa(R, R) is the set of valuations on R bounded by 1.”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+
+### The support map to the prime spectrum is continuous because nonvanishing sets are open by design
+
+**Remember:** Forget the sizes and keep only where the valuation vanishes.
+
+*True by definition.* MSC 13A18 (Valuations and their generalizations for commutative rings), 14G22. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** The support of a valuation \|·\| on a ring A is the set of a in A with \|a\| = 0. It is also called the kernel. Equivalent valuations have the same support. So each point x of the adic spectrum Spa(A, A<sup>+</sup>) has a support; this space is the set of continuous valuations on A that are at most 1 on the subring A<sup>+</sup>, and its open sets are generated by the sets {x : \|f(x)\| ≤ \|g(x)\| ≠ 0} for f, g in A.
+
+**Problem.** The support of a valuation is a prime ideal. The map from Spa(A, A<sup>+</sup>) to the prime spectrum Spec A (the set of prime ideals of A with the Zariski topology) that sends a point to its support is continuous. For a ring R with the discrete topology, this map has a continuous right inverse Spec R → Spa(R, R). It sends a prime 𝔭 to the valuation that is 0 on 𝔭 and 1 elsewhere.
+
+**How the definition helps.** The preimage of the basic open set {𝔭 : g ∉ 𝔭} of Spec A is {x : \|g(x)\| ≠ 0}. This is the generating open set with f = 0, so the support map is continuous by the choice of topology (our own step for a general A; the text states it for a discrete ring). For the right inverse, the preimage of {\|f(x)\| ≤ \|g(x)\| ≠ 0} is again {𝔭 : g ∉ 𝔭}, because the valuation of 𝔭 takes only the values 0 and 1 (our own). The work went into the choice of the generating sets. The text says that their shape is dictated by the wish that both {\|f(x)\| ≠ 0} and {\|f(x)\| ≤ 1} be open.
+
+**Paper or page:** [Example 2.3.6](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “There is also a map Spa(R, R) → Spec R, which sends a valuation to its kernel. The composition of these two maps is the identity on Spec R. Both maps are continuous.”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+
+### The Zariski–Riemann space is the adic spectrum of a discrete field, so it is quasi-compact
+
+**Remember:** A point decides, for each nonzero function, whether it or its inverse is finite there.
+
+*True by definition.* MSC 13A18 (Valuations and their generalizations for commutative rings), 13F30, 14G22. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let K be a field and A a subring of K. A valuation ring of K is a subring R that contains f or f<sup>−1</sup> for each nonzero f in K. The Zariski–Riemann space Zar(K, A) is the set of valuation rings of K that contain A. A basis of its open sets is given by the sets of valuation rings that contain a given finite subset of K.
+
+**Problem.** Give K the discrete topology. Then Zar(K, A) is homeomorphic to the adic spectrum Spa(K, A), the space of valuations on K that are at most 1 on A, taken up to equivalence. So Zar(K, A) is quasi-compact, which is a theorem of Zariski, and it is a spectral space.
+
+**How the definition helps.** A valuation on a field K is the same, up to equivalence, as its valuation ring R = {f : \|f\| ≤ 1}, and the condition \|a\| ≤ 1 on A means A ⊂ R. A valuation on a field vanishes only at 0. So the generating open set {\|f\| ≤ \|g\| ≠ 0} of the adic spectrum, with g ≠ 0, is the set of R that contain f/g, and finite intersections of these sets give the basis above (our own step). The homeomorphism is then a matter of matching definitions. The work went into Huber's theorem that every adic spectrum is spectral and so quasi-compact. Here it takes the place of Zariski's direct proof. To apply it, replace A by its integral closure in K, which every valuation ring that contains A also contains (our own remark).
+
+**Wikipedia:** [Zariski–Riemann space](https://en.wikipedia.org/wiki/Zariski%E2%80%93Riemann_space). It says: “The space S is quasi-compact.”
+
+**Paper or page:** [Example 2.3.8](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “The adic spectrum reduces to the Zariski-Riemann space in case A = K is a discrete field.”
+
+**Sources:**
+
+- [O. Zariski, The compactness of the Riemann manifold of an abstract field of algebraic functions, Bull. Amer. Math. Soc. 50 (1944)](https://doi.org/10.1090/S0002-9904-1944-08206-2)
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
 
 ### The Weyl group of GL<sub>n</sub> says that invariant polynomials are symmetric in the eigenvalues
 
@@ -3102,6 +3291,102 @@
 **Paper or page:** [Lemma 10.153.4.](https://stacks.math.columbia.edu/tag/04GH). It says: “If R → S is a finite ring map and S is local, then S is a henselian local ring and R → S is a (finite) local ring map.”
 
 **Sources:** none listed.
+
+### Lifting simple roots makes finite étale algebras over a henselian ring the same as over its residue field
+
+**Remember:** Every simple root of a monic polynomial modulo the maximal ideal lifts to a root in the ring.
+
+*True by definition.* MSC 13J15 (Henselian rings), 13B40, 14F20. arXiv math.AC, math.AG. Level 3: graduate.
+
+**Definition.** Let R be a local ring with maximal ideal 𝔪 and residue field κ = R/𝔪. The ring R is henselian if simple roots lift: for every monic polynomial f in R\[T\] and every simple root a<sub>0</sub> in κ of f modulo 𝔪, some a in R has f(a) = 0 and reduction a<sub>0</sub>. A local map of local rings sends the maximal ideal into the maximal ideal. The henselization of R is a henselian local ring R<sup>h</sup> with a local map R → R<sup>h</sup> through which every local map from R to a henselian local ring factors in exactly one way.
+
+**Problem.** Let R be henselian. Then S ↦ S/𝔪S is an equivalence from finite étale R-algebras to finite étale κ-algebras. Over a local ring, a finite étale algebra is one that is free of finite rank, with S/𝔪S a product of finite separable field extensions of κ (our own wording). This fails for ℤ<sub>(7)</sub>, the fractions with denominator prime to 7: ℤ<sub>(7)</sub>\[x\]/(x² − 2) is a domain, but modulo 7 it is 𝔽<sub>7</sub> × 𝔽<sub>7</sub>, like ℤ<sub>(7)</sub> × ℤ<sub>(7)</sub>, because 3² = 2 in 𝔽<sub>7</sub>.
+
+**How the definition helps.** A map from κ\[T\]/(g<sub>0</sub>) to S/𝔪S is a root of g<sub>0</sub>, and it is simple when g<sub>0</sub> has no repeated root. So the definition, which lifts simple roots, lifts maps. Each finite étale κ-algebra is a product of algebras κ\[T\]/(g<sub>0</sub>), by the primitive element theorem, and R\[T\]/(g) lifts it when the monic g lifts g<sub>0</sub>. Maps lift in exactly one way because a finite R-algebra is a product of henselian local rings, in which simple roots lift uniquely (our own account). The work is this last fact. The other definition, that finite R-algebras split into local rings, is close to it.
+
+**Paper or page:** [Commutative Algebra, Lemma 10.153.7](https://stacks.math.columbia.edu/tag/04GK), [Commutative Algebra, Definition 10.153.1](https://stacks.math.columbia.edu/tag/04GF). It says: “Let (R, 𝔪, κ) be a henselian local ring. The category of finite étale ring extensions R → S is equivalent to the category of finite étale algebras κ → S̄ via the functor S ↦ S/𝔪S.”
+
+**Sources:**
+
+- [M. Nagata, On the theory of Henselian rings, Nagoya Mathematical Journal 5 (1953) 45–57](https://doi.org/10.1017/S0027763000015439)
+- [M. Raynaud, Anneaux locaux henséliens, Lecture Notes in Mathematics 169, Springer, 1970](https://doi.org/10.1007/BFb0069571)
+
+### A subring of a Huber ring is a ring of definition exactly when it is open and bounded
+
+**Remember:** Open and bounded: no ideal has to be named.
+
+*Makes the theorem clean to state or prove.* MSC 13J99 (Topological rings and modules), 14G22. arXiv math.AC, math.AG. Level 3: graduate.
+
+**Definition.** A Huber ring is a topological ring A with an open subring A<sub>0</sub> and a finitely generated ideal I of A<sub>0</sub> whose powers I<sup>n</sup> form a basis of open neighbourhoods of 0 in A. A ring of definition of A is any subring A<sub>0</sub> that has this property for some ideal I. A subset S of A is bounded if for each open neighbourhood U of 0 there is an open neighbourhood V of 0 with V·S ⊂ U, where V·S is the set of products.
+
+**Problem.** A subring of a Huber ring A is a ring of definition if and only if it is open and bounded. So the rings of definition depend only on the topology of A, and the test names no ideal.
+
+**How the definition helps.** One direction is short. A ring of definition A<sub>0</sub> is open by definition. To see that A<sub>0</sub> is bounded, shrink U to a power I<sup>n</sup>. Then V = I<sup>n</sup> works, because the products of I<sup>n</sup> with A<sub>0</sub> lie in I<sup>n</sup>. The work is the converse: an open and bounded subring has an adic topology for some finitely generated ideal. The text cites Huber's Proposition 1 for it. The test is easy to use. For example, the ring generated by two rings of definition is open and bounded, so it is a ring of definition (Proposition 2.2.10 of the same text).
+
+**Paper or page:** [Lemma 2.2.4](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “A subring A<sub>0</sub> of a Huber ring A is a ring of definition if and only if it is open and bounded.”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+
+### Bounded sets of a Tate ring are those that a power of a small unit moves into a ring of definition
+
+**Remember:** Bounded means that one small factor shrinks the whole set.
+
+*True by definition.* MSC 13J99 (Topological rings and modules), 14G22, 46J05. arXiv math.AC, math.AG. Level 3: graduate.
+
+**Definition.** A subset S of a topological ring A is bounded if for every open neighbourhood U of 0 there is an open neighbourhood V of 0 such that V·S ⊂ U, where V·S is the set of products vs with v in V and s in S. In words, multiplication by elements close enough to 0 moves all of S into any given neighbourhood of 0 at once. The definition uses only the topology, not a norm.
+
+**Problem.** Let A be a Tate ring: a topological ring with an open subring A<sub>0</sub> whose topology is given by the powers of a finitely generated ideal, and with a unit g whose powers g<sup>n</sup> tend to 0. Then a subset S of A is bounded if and only if S ⊂ g<sup>−n</sup>A<sub>0</sub> for some n ≥ 0.
+
+**How the definition helps.** In a Tate ring the powers of g give small neighbourhoods of 0, so the test reduces to one power of g. Let S be bounded and take U = A<sub>0</sub>. Some open V has V·S ⊂ A<sub>0</sub>, and g<sup>n</sup> lies in V for large n, so g<sup>n</sup> S ⊂ A<sub>0</sub>. Conversely, let S ⊂ g<sup>−n</sup>A<sub>0</sub>. By part 2 of the same proposition, a power h = g<sup>k</sup> lies in A<sub>0</sub>, and the sets h<sup>m</sup> A<sub>0</sub> form a basis of neighbourhoods of 0. Given U, choose m with h<sup>m</sup> A<sub>0</sub> ⊂ U. The set V = g<sup>km+n</sup>A<sub>0</sub> is open, because multiplication by a unit is a homeomorphism, and V·S ⊂ h<sup>m</sup> A<sub>0</sub> ⊂ U. These steps are our own; the text leaves them as an exercise. The work is part 2.
+
+**Paper or page:** [Definition 2.2.3 and Proposition 2.2.6](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “A subset S ⊂ A is bounded if and only if S ⊂ g<sup>−n</sup>A<sub>0</sub> for some n.”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+- [P. Scholze and J. Weinstein, Berkeley Lectures on p-adic Geometry, Princeton University Press, 2020](https://doi.org/10.23943/princeton/9780691202082.001.0001)
+
+### Power-bounded elements form a ring because they are the union of the rings of definition
+
+**Remember:** An element is power-bounded when it can join a ring of definition.
+
+*True by definition.* MSC 13J99 (Topological rings and modules), 14G22. arXiv math.AC, math.AG. Level 3: graduate.
+
+**Definition.** Let A be a Huber ring: a topological ring with an open subring A<sub>0</sub>, called a ring of definition, whose topology is given by the powers of a finitely generated ideal. An element x of A is power-bounded if the set {x<sup>n</sup> : n ≥ 0} of its powers is bounded: for each open neighbourhood U of 0 there is an open neighbourhood V of 0 with V·x<sup>n</sup> ⊂ U for all n. The set of power-bounded elements is written A°.
+
+**Problem.** For a Huber ring A, the set A° is a subring of A. It contains every ring of definition, and it is the union of all rings of definition. Any two rings of definition lie in a third one. For A = ℚ<sub>p</sub>⟨T⟩, the power series over ℚ<sub>p</sub> with coefficients that tend to 0, the ring A° is ℤ<sub>p</sub>⟨T⟩.
+
+**How the definition helps.** The definition does not show directly that a sum of two power-bounded elements is power-bounded. The union does: the two elements lie in two rings of definition, these lie in a third one, and the sum lies there too. A ring of definition A<sub>0</sub> is bounded, so each x in A<sub>0</sub> is power-bounded. If x is power-bounded, the ring A<sub>0</sub>\[x\] is still open and bounded. The work is the lemma that an open and bounded subring is a ring of definition (Lemma 2.2.4 of the same text, from Huber). The ring A° itself can be unbounded: for A = ℚ<sub>p</sub>\[T\]/T<sup>2</sup> it is ℤ<sub>p</sub> ⊕ ℚ<sub>p</sub> T (Example 2.2.9 of the same text).
+
+**Wikipedia:** [Power-bounded element](https://en.wikipedia.org/wiki/Power-bounded_element). It says: “An element a ∈ A is called power-bounded, if the set {a<sup>n</sup> ∣ n ∈ ℕ} is bounded.”
+
+**Paper or page:** [Definition 2.2.8 and Proposition 2.2.10](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “The ring A° is the filtered union of the rings of definition A<sub>0</sub> ⊂ A.”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+- [P. Scholze and J. Weinstein, Berkeley Lectures on p-adic Geometry, Princeton University Press, 2020](https://doi.org/10.23943/princeton/9780691202082.001.0001)
+
+### Topologically nilpotent elements lie in every ring of integral elements
+
+**Remember:** Open catches a power; integrally closed catches the root.
+
+*True by definition.* MSC 13J99 (Topological rings and modules), 13B22, 14G22. arXiv math.AC, math.AG. Level 3: graduate.
+
+**Definition.** An element f of a topological ring A is topologically nilpotent if its powers f<sup>n</sup> tend to 0: every open neighbourhood of 0 contains f<sup>n</sup> for all large n. The set of these elements is written A°°. In the field ℚ<sub>p</sub> of p-adic numbers, the topologically nilpotent elements are the elements of absolute value less than 1, so they form the ideal pℤ<sub>p</sub> of ℤ<sub>p</sub>.
+
+**Problem.** Let A be a Huber ring and A<sup>+</sup> a ring of integral elements of A: an open subring that is integrally closed in A and consists of power-bounded elements. Then every topologically nilpotent element of A lies in A<sup>+</sup>. So A°° ⊂ A<sup>+</sup> ⊂ A° for every choice of A<sup>+</sup>, where A° is the ring of power-bounded elements.
+
+**How the definition helps.** The two conditions on A<sup>+</sup> give one step each. Let f be topologically nilpotent. The subring A<sup>+</sup> is an open neighbourhood of 0, so f<sup>n</sup> lies in A<sup>+</sup> for some n. Then f is a root of the monic polynomial X<sup>n</sup> − f<sup>n</sup>, whose coefficients lie in A<sup>+</sup>. Since A<sup>+</sup> is integrally closed in A, f lies in A<sup>+</sup>. No hard step is left. The inclusion fits the role of A<sup>+</sup>: on a complete Huber pair, A<sup>+</sup> is the set of f with \|f(x)\| ≤ 1 at every point x of the adic spectrum (Proposition 2.3.10 of the same text), and a topologically nilpotent f has \|f(x)\| &lt; 1 at every point, by continuity (our own remark).
+
+**Paper or page:** [Definition 2.2.12 and the remark after it](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “if f ∈ A is topologically nilpotent, then f<sup>n</sup> ∈ A<sup>+</sup> for some n as A<sup>+</sup> is open, but then also f ∈ A<sup>+</sup> as A<sup>+</sup> is integrally closed.”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+- [P. Scholze and J. Weinstein, Berkeley Lectures on p-adic Geometry, Princeton University Press, 2020](https://doi.org/10.23943/princeton/9780691202082.001.0001)
 
 ### Defining differentials through derivations gives their transitivity sequence at once
 

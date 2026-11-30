@@ -1723,6 +1723,123 @@
 
 **Sources:** none listed.
 
+### Because \|−1\| ≤ 1, the integers with the usual absolute value are the initial seminormed ring
+
+**Remember:** The integers map to every seminormed ring, and the map never increases size.
+
+*True by definition.* MSC 46J05 (General theory of commutative topological algebras), 13A18. arXiv math.AG, math.FA. Level 3: graduate.
+
+**Definition.** A seminormed ring is a commutative ring R with a unit and a map \|·\|<sub>R</sub> from R to the real numbers ≥ 0 such that \|0\|<sub>R</sub> = 0, \|−1\|<sub>R</sub> ≤ 1, \|xy\|<sub>R</sub> ≤ \|x\|<sub>R</sub> \|y\|<sub>R</sub> and \|x + y\|<sub>R</sub> ≤ \|x\|<sub>R</sub> + \|y\|<sub>R</sub> for all x and y. A map of seminormed rings is a ring map f : R → S that does not increase the seminorm: \|f(x)\|<sub>S</sub> ≤ \|x\|<sub>R</sub> for all x.
+
+**Problem.** The category of seminormed rings has all colimits. Its initial object is the ring ℤ of integers with the usual absolute value. The pushout of B ← A → C is the tensor product B ⊗<sub>A</sub> C with the projective seminorm: the infimum of ∑\|b<sub>i</sub>\|<sub>B</sub> \|c<sub>i</sub>\|<sub>C</sub> over all ways to write an element as ∑ b<sub>i</sub> ⊗ c<sub>i</sub>.
+
+**How the definition helps.** The rule \|−1\|<sub>R</sub> ≤ 1 gives \|1\|<sub>R</sub> = \|(−1)<sup>2</sup>\|<sub>R</sub> ≤ 1, and the triangle inequality then gives \|n·1\|<sub>R</sub> ≤ \|n\| for every integer n. So the one ring map ℤ → R does not increase the seminorm, and ℤ is initial. The weaker rule \|1\|<sub>R</sub> ≤ 1 would not do this. On ℤ, the map that sends n to \|n\| for n ≥ 0 and to 2\|n\| for n &lt; 0 obeys the weaker rule, and the identity map from ℤ with the usual absolute value doubles the size of −1 (our own example). The rest of the work is in the other colimits. A filtered colimit takes the infimum of the seminorms along the diagram, and a pushout takes the projective seminorm. The paper says that it is easy to check that these give colimits.
+
+**Paper or page:** [Berkovich Motives, Proposition 2.4](https://arxiv.org/abs/2412.03382). It says: “The initial object is given by ℤ with its standard norm \|n\|<sub>ℤ</sub> = ±n.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [V. G. Berkovich, Spectral Theory and Analytic Geometry over Non-Archimedean Fields, Mathematical Surveys and Monographs 33, American Mathematical Society, 1990](https://doi.org/10.1090/surv/033)
+
+### Defined by the Gelfand transform, a uniform Banach ring has a power-multiplicative norm and no nonzero nilpotent
+
+**Remember:** Uniform: the norm of a power is the power of the norm.
+
+*True by definition.* MSC 46J05 (General theory of commutative topological algebras), 14G22, 13J10. arXiv math.AG, math.FA. Level 3: graduate.
+
+**Definition.** A Banach ring R is uniform if its norm is the supremum of the sizes at the points of its Berkovich spectrum: \|x\|<sub>R</sub> = sup ‖x‖<sub>s</sub> over all s in ℳ(R), for every x. The points s are the multiplicative seminorms on R that are bounded by \|·\|<sub>R</sub>. In other words, the Gelfand transform, which sends x to its images in all the residue fields K(s), keeps the norm.
+
+**Problem.** In a uniform Banach ring R, the norm is power-multiplicative: \|x<sup>n</sup>\|<sub>R</sub> = \|x\|<sub>R</sub><sup>n</sup> for all x in R and all n ≥ 1. So R has no nilpotent element other than 0. Conversely, every Banach ring with a power-multiplicative norm is uniform.
+
+**How the definition helps.** A supremum of multiplicative seminorms is power-multiplicative. So a uniform ring is power-multiplicative by the definition. If x<sup>n</sup> = 0, then \|x\|<sub>R</sub><sup>n</sup> = \|x<sup>n</sup>\|<sub>R</sub> = 0, so x = 0 (our own consequence). The other natural definition asks only for a power-multiplicative norm, and the work moves into the proof that the two definitions agree. For x with \|x\|<sub>R</sub> ≠ 0, one needs a point s with ‖x‖<sub>s</sub> = \|x\|<sub>R</sub>. The paper adjoins an inverse of x with \|x<sup>−1</sup>\| ≤ \|x\|<sub>R</sub><sup>−1</sup>. Because the norm is power-multiplicative, 1 still has norm 1 in the new ring. So the new ring has a point by Theorem 2.14, and at this point ‖x‖<sub>s</sub> = \|x\|<sub>R</sub>.
+
+**Paper or page:** [Berkovich Motives, Proposition 2.21](https://arxiv.org/abs/2412.03382). It says: “The following conditions are equivalent. (i) The Banach ring R is uniform. (ii) The map x ↦ \|x\|<sub>R</sub> is power-multiplicative, i.e. \|x<sup>n</sup>\|<sub>R</sub> = \|x\|<sub>R</sub><sup>n</sup> for all n ≥ 1.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### Idempotent elements of a Banach ring match the open and closed subsets of its Berkovich spectrum
+
+**Remember:** An idempotent is 0 or 1 at each point, so it marks an open and closed set.
+
+*Makes the theorem clean to state or prove.* MSC 46J05 (General theory of commutative topological algebras), 14G22, 16U40. arXiv math.AG, math.FA. Level 3: graduate.
+
+**Definition.** An idempotent element of a ring R is an element e with e<sup>2</sup> = e. For a Banach ring R, the vanishing locus of e is the set of points s of the Berkovich spectrum ℳ(R) with ‖e‖<sub>s</sub> = 0. Here ℳ(R) is the compact Hausdorff space of the multiplicative seminorms ‖·‖<sub>s</sub> on R that are bounded by the norm of R.
+
+**Problem.** Let R be a Banach ring. The map that sends an idempotent element to its vanishing locus is a bijection from the idempotent elements of R to the subsets of ℳ(R) that are both open and closed. So for R ≠ 0, the space ℳ(R) is connected exactly when 0 and 1 are the only idempotent elements.
+
+**How the definition helps.** At each point s, the equation e<sup>2</sup> = e gives ‖e‖<sub>s</sub> = 0 or 1, and ‖e‖<sub>s</sub> is continuous in s. So the vanishing locus is open and closed (our own step). Let e and e′ have the same vanishing locus. Then d = (e − e′)<sup>2</sup> is an idempotent element that vanishes at every point. So 1 − d is invertible by Corollary 2.15, which gives d = 0 and then e = e′ (our own details). The work is the other direction: each open and closed subset must come from an element of R. The paper glues idempotent elements over the sets {\|f\| ≤ r} and {\|f\| ≥ r}. The statement on connected spectra is our own consequence.
+
+**Paper or page:** [Berkovich Motives, Theorem 2.18](https://arxiv.org/abs/2412.03382). It says: “idempotent elements in R are in bijection with open and closed subsets of ℳ(R), via the map sending an idempotent e ∈ R to the vanishing locus of e.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [K. S. Kedlaya and R. Liu, Relative p-adic Hodge theory: Foundations, Astérisque 371 (2015)](https://doi.org/10.24033/ast.957)
+
+### The supremum over the Berkovich spectrum equals the limit of \|x<sup>n</sup>\|<sup>1/n</sup>
+
+**Remember:** The largest size at a point is the growth rate of the powers.
+
+*Makes the theorem clean to state or prove.* MSC 46J05 (General theory of commutative topological algebras), 46H05, 14G22. arXiv math.FA, math.AG. Level 3: graduate.
+
+**Definition.** The spectral norm of an element x of a Banach ring R is the supremum of ‖x‖<sub>s</sub> over all points s of the Berkovich spectrum ℳ(R). The points s are the multiplicative seminorms ‖·‖<sub>s</sub> on R that are bounded by the norm \|·\|<sub>R</sub>. So the spectral norm of x is the largest size that x has at a point.
+
+**Problem.** For every element x of a Banach ring R, the spectral norm of x equals the limit of \|x<sup>n</sup>\|<sub>R</sub><sup>1/n</sup> as n → ∞. This limit is a power-multiplicative seminorm on R, and it is at most \|x\|<sub>R</sub>.
+
+**How the definition helps.** A general Banach ring has no spectrum of an element in ℂ, so the classical spectral radius formula cannot be stated for it. The supremum over the Berkovich spectrum gives the largest size of x at a point, and with it the formula can be stated for every Banach ring (our own framing). Each point s is multiplicative and bounded, so ‖x‖<sub>s</sub> = ‖x<sup>n</sup>‖<sub>s</sub><sup>1/n</sup> ≤ \|x<sup>n</sup>\|<sub>R</sub><sup>1/n</sup> for every n. This gives one inequality (our own step). For the other inequality, complete R for the limit seminorm. The new ring has a power-multiplicative norm, so by Proposition 2.21 its norm is the supremum over its own points, and these are points of ℳ(R) (our own reading of the paper's 'it follows'). The work is in Proposition 2.21. Its proof adjoins an inverse of x and uses that a nonzero Banach ring has a point (Theorem 2.14). For a complex Banach algebra the statement is Gelfand's formula for the spectral radius.
+
+**Wikipedia:** [Berkovich space](https://en.wikipedia.org/wiki/Berkovich_space). It says: “The spectral radius of f, ρ(f) = lim<sub>n→∞</sub> ‖f<sup>n</sup>‖<sup>1/n</sup> is equal to sup<sub>x∈ℳ(A)</sub> \|f\|<sub>x</sub>.”
+
+**Paper or page:** [Berkovich Motives, Proposition 2.21](https://arxiv.org/abs/2412.03382). It says: “In general, the map x ↦ lim<sub>n→∞</sub> \|x<sup>n</sup>\|<sub>R</sub><sup>1/n</sup> defines a power-multiplicative norm bounded by the given norm. It follows that it is equal to the spectral norm.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [V. G. Berkovich, Spectral Theory and Analytic Geometry over Non-Archimedean Fields, Mathematical Surveys and Monographs 33, American Mathematical Society, 1990](https://doi.org/10.1090/surv/033)
+
+### An element of a Banach ring is a unit exactly when it is nonzero in every residue field
+
+**Remember:** Nowhere zero on the spectrum means invertible in the ring.
+
+*Makes the theorem clean to state or prove.* MSC 46J20 (Ideals, maximal ideals, boundaries), 14G22, 43A50. arXiv math.FA, math.AG. Level 3: graduate.
+
+**Definition.** Let s be a point of the Berkovich spectrum ℳ(R) of a Banach ring R. So s is a multiplicative seminorm ‖·‖<sub>s</sub> on R that is bounded by the norm of R. Complete R for ‖·‖<sub>s</sub>, take the fraction field, and complete again. The result K(s) is the residue field at s. It is a Banach field, which is a complete field with a multiplicative norm, and ‖f‖<sub>s</sub> is the norm of the image of f under the map R → K(s).
+
+**Problem.** An element f of a Banach ring R is invertible exactly when ‖f‖<sub>s</sub> &gt; 0 at every point s of ℳ(R). In other words, the image of f in every residue field K(s) is not zero. For the ring of absolutely convergent Fourier series this gives Wiener's theorem: if f is never zero, then 1/f also has an absolutely convergent Fourier series.
+
+**How the definition helps.** The residue fields let the theorem read like the one for schemes: f is a unit exactly when its value in each residue field is not zero (our own comparison). An invertible f has ‖f‖<sub>s</sub> ‖f<sup>−1</sup>‖<sub>s</sub> = 1, so ‖f‖<sub>s</sub> &gt; 0 (our own line). Let f be not invertible. Maximal ideals of a Banach ring are closed, so the closure of the ideal (f) is a proper ideal. The quotient S is a nonzero Banach ring in which f is 0. A point of ℳ(S) gives a point of ℳ(R) where f is 0. So the work is in one statement: the Berkovich spectrum of a nonzero Banach ring is not empty (Theorem 2.14). Wiener's theorem also needs that each point of the spectrum of that ring sends f to \|f(z)\| for a point z of the circle (our own remark).
+
+**Wikipedia:** [Wiener algebra](https://en.wikipedia.org/wiki/Wiener_algebra). It says: “if f has absolutely convergent Fourier series and is never zero, then its reciprocal 1/f also has an absolutely convergent Fourier series”
+
+**Paper or page:** [Berkovich Motives, Corollary 2.15](https://arxiv.org/abs/2412.03382). It says: “Then f is invertible if and only if ‖f‖ : ℳ(R) → ℝ<sub>≥0</sub> is everywhere strictly positive.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [N. Wiener, Tauberian theorems, Ann. of Math. 33 (1932)](https://doi.org/10.2307/1968102)
+
+### Completeness makes elements near 1 units, so maximal ideals of a Banach ring are closed
+
+**Remember:** Near 1, the geometric series gives an inverse.
+
+*Rules out counterexamples.* MSC 46J20 (Ideals, maximal ideals, boundaries), 13J10. arXiv math.FA, math.AC. Level 3: graduate.
+
+**Definition.** A Banach ring is a seminormed ring that is complete: every Cauchy sequence has exactly one limit. A seminormed ring is a commutative ring with a unit and a map \|·\|<sub>R</sub> to the real numbers ≥ 0 with \|0\|<sub>R</sub> = 0, \|−1\|<sub>R</sub> ≤ 1, \|xy\|<sub>R</sub> ≤ \|x\|<sub>R</sub> \|y\|<sub>R</sub> and \|x + y\|<sub>R</sub> ≤ \|x\|<sub>R</sub> + \|y\|<sub>R</sub>. Because limits are unique, \|x\|<sub>R</sub> = 0 holds only for x = 0.
+
+**Problem.** In a Banach ring R, every element x with \|1 − x\|<sub>R</sub> &lt; 1 is a unit. So every maximal ideal of R is a closed subset of R.
+
+**How the definition helps.** Completeness is what makes the theorem true. Put y = 1 − x, so \|y\|<sub>R</sub> &lt; 1. Then \|y<sup>n</sup>\|<sub>R</sub> ≤ \|y\|<sub>R</sub><sup>n</sup>, so the partial sums of 1 + y + y<sup>2</sup> + … form a Cauchy sequence, and their limit is an inverse of 1 − y = x. Now let m be a maximal ideal. Its closure is an ideal that contains m, so the closure is m or R. If it is R, it contains 1, so some x in m has \|1 − x\|R &lt; 1. This x is a unit, which is impossible. Without completeness the theorem fails. In ℂ\[T\] with the norm sup{\|z\| ≤ 1} \|f(z)\|, the maximal ideal (T − 2) is dense, because T − 2 has an inverse in the completion (our own example). The paper uses closed maximal ideals to reduce to a field in its proof that the Berkovich spectrum is not empty (Theorem 2.14). That proof carries the real work.
+
+**Paper or page:** [Berkovich Motives, proof of Theorem 2.14](https://arxiv.org/abs/2412.03382). It says: “Note that any maximal ideal m of R is already closed.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [V. G. Berkovich, Spectral Theory and Analytic Geometry over Non-Archimedean Fields, Mathematical Surveys and Monographs 33, American Mathematical Society, 1990](https://doi.org/10.1090/surv/033)
+
 ### Adding a unit makes non-unital C\*-algebras behave like compactified spaces
 
 **Remember:** Adding a unit is adding a point at infinity.
@@ -2563,6 +2680,47 @@
 **Wikipedia:** [Colombeau algebra](https://en.wikipedia.org/wiki/Colombeau_algebra), [Distribution (mathematical analysis)](https://en.wikipedia.org/wiki/Distribution_%28mathematical_analysis%29). It says: “However, if one only wants to preserve the product of smooth functions instead such a construction becomes possible, as demonstrated first by Colombeau.”
 
 **Sources:** none listed.
+
+### The Gelfand transform is an arc-cover because each point of the spectrum is a factor of the target
+
+**Remember:** Every point of the spectrum is one coordinate of the Gelfand transform.
+
+*True by definition.* MSC 46J05 (General theory of commutative topological algebras), 14G22, 54D35. arXiv math.AG, math.FA. Level 4: research.
+
+**Definition.** The Gelfand transform of a Banach ring R is the map from R to the product of the residue fields K(s), taken over all points s of the Berkovich spectrum ℳ(R). It sends x to the tuple of its images x<sub>s</sub>. The product is taken among Banach rings: it holds the tuples whose norms ‖x<sub>s</sub>‖ have a bound that does not depend on s, and its norm is the supremum of these norms. Each K(s) is the complete field with a multiplicative norm that the point s defines.
+
+**Problem.** For every Banach ring A, the Gelfand transform A → B is an arc-cover: the map ℳ(B) → ℳ(A) of Berkovich spectra is surjective. If A is analytic, which means that no residue field K(s) is discrete, then ℳ(B) is the Stone–Čech compactification of the set ℳ(A) with the discrete topology.
+
+**How the definition helps.** A point s of ℳ(A) is the seminorm x ↦ ‖x<sub>s</sub>‖. Take the projection of B to the factor K(s) and then the norm of K(s). This is a point of ℳ(B), and it maps to s (our own step). So the map on spectra is surjective by the form of the target. The transform replaces a Banach ring by a product of fields and loses no point, and descent along arc-covers brings results back. The work is the description of ℳ(B). Proposition 3.11 of the paper shows that its points are the ultrafilters on the set ℳ(A), and that the residue fields of B are ultraproducts of the fields K(s).
+
+**Wikipedia:** [Gelfand representation](https://en.wikipedia.org/wiki/Gelfand_representation). It says: “the map a ↦ â defines a norm-decreasing, unit-preserving algebra homomorphism from A to C<sub>0</sub>(Φ<sub>A</sub>)”
+
+**Paper or page:** [Berkovich Motives, Example 3.6](https://arxiv.org/abs/2412.03382). It says: “As we will see, ℳ(B) agrees with the Stone-Čech compactification of the underlying discrete set of ℳ(A).”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [V. G. Berkovich, Spectral Theory and Analytic Geometry over Non-Archimedean Fields, Mathematical Surveys and Monographs 33, American Mathematical Society, 1990](https://doi.org/10.1090/surv/033)
+
+### The spectrum of a Banach product of fields is the set of ultrafilters on the index set
+
+**Remember:** Bounded families, supremum norm; the points are the ultrafilters.
+
+*Makes the theorem clean to state or prove.* MSC 46J05 (General theory of commutative topological algebras), 54D35, 03C20. arXiv math.AG, math.FA. Level 4: research.
+
+**Definition.** A Banach field is a field that is complete for a multiplicative norm. The Banach product of Banach fields K<sub>i</sub>, for i in a set I, is the ring of all families (x<sub>i</sub>) with x<sub>i</sub> in K<sub>i</sub> and with the norms \|x<sub>i</sub>\| bounded independently of i. Its norm is the supremum of the \|x<sub>i</sub>\|, and it is the product in the category of Banach rings (rings complete for a norm).
+
+**Problem.** Let A be the Banach product of Banach fields K<sub>i</sub>, none of them with the discrete norm. Then the Berkovich spectrum ℳ(A), the space of bounded multiplicative seminorms on A, is the Stone–Čech compactification β(I) of the discrete set I, that is, the set of ultrafilters on I, and the residue field at an ultrafilter is the Banach ultraproduct of the K<sub>i</sub>. So A is totally disconnected, and if each K<sub>i</sub> is algebraically closed then so is each residue field.
+
+**How the definition helps.** With bounded families, a partition of I into finitely many parts splits A as a finite product. So ℳ(A) maps to the inverse limit of the finite quotients of I, which is β(I). The fibre over an ultrafilter is the spectrum of a completed colimit of the products over the sets in the ultrafilter, and this ring is the Banach ultraproduct. The work is to show that the ultraproduct is a field, so that the fibre is one point. A nonzero element has norms bounded away from 0 on a set of the ultrafilter, so the inverses are bounded there. For algebraic closure, the proof lifts a monic equation to the product and picks a root of least norm in each K<sub>i</sub>.
+
+**Wikipedia:** [Stone–Čech compactification](https://en.wikipedia.org/wiki/Stone%E2%80%93%C4%8Cech_compactification). It says: “if X is discrete, then it is possible to construct βX as the set of all ultrafilters on X, with the elements of X corresponding to the principal ultrafilters.”
+
+**Paper or page:** [Berkovich Motives, Proposition 3.11](https://arxiv.org/abs/2412.03382). It says: “For any x ∈ ℳ(A) = β(I), the Banach field K(x) is a corresponding Banach ultraproduct of the Banach fields K<sub>i</sub>.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
 
 ### Soft inductive limits make separable nuclear operator systems limits of matrices
 

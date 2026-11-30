@@ -4699,6 +4699,24 @@
 
 - [A. Borel, Linear Algebraic Groups, 2nd edition, Graduate Texts in Mathematics 126, Springer (1991)](https://doi.org/10.1007/978-1-4612-0941-6)
 
+### Defining the Deligne torus by its points shows that its real characters are the powers of the norm
+
+**Remember:** Tensor ℂ with ℂ and you get two copies of ℂ, which conjugation swaps.
+
+*True by definition.* MSC 20G20 (Linear algebraic groups over the reals, the complexes, the quaternions), 14C30. arXiv math.AG, math.GR. Level 3: graduate.
+
+**Definition.** An algebraic group over ℝ is a group that polynomial equations with real coefficients define, so it has a group of points G(A) for every commutative ℝ-algebra A. The multiplicative group G<sub>m</sub> has G<sub>m</sub>(A) = A<sup>×</sup>, the invertible elements of A. The Deligne torus S is the Weil restriction of G<sub>m</sub> from ℂ to ℝ: by definition S(A) = (A ⊗<sub>ℝ</sub> ℂ)<sup>×</sup>. So S(ℝ) = ℂ<sup>×</sup>. In coordinates, S is the group of matrices with rows (a, −b), (b, a) and a² + b² invertible.
+
+**Problem.** The group S(ℂ) is ℂ<sup>×</sup> × ℂ<sup>×</sup>, and the real points z in ℂ<sup>×</sup> are the pairs (z, z̄). A character of S is a homomorphism of algebraic groups from S to G<sub>m</sub>. The characters of S over ℂ are the maps that send z to z<sup>p</sup> z̄<sup>q</sup> for integers p and q. Such a character has real coefficients exactly when p = q. So the characters of S over ℝ are the powers of the norm z z̄.
+
+**How the definition helps.** The definition gives S(ℂ) = (ℂ ⊗<sub>ℝ</sub> ℂ)<sup>×</sup>. The map that sends a ⊗ b to (ab, āb) is an isomorphism of rings from ℂ ⊗<sub>ℝ</sub> ℂ to ℂ × ℂ, and it sends z ⊗ 1 to (z, z̄) (our own step). The characters of a product of two copies of G<sub>m</sub> are the maps that send (z₁, z₂) to z₁<sup>p</sup> z₂<sup>q</sup>. Complex conjugation of the coefficients swaps the two factors, so it sends the pair (p, q) to (q, p), and a character with real coefficients must have p = q (our own). As a Lie group, ℂ<sup>×</sup> has many more homomorphisms to ℂ<sup>×</sup>, such as the map that sends z to a non-integer power of \|z\|. No polynomial gives these (our own). The work is to show that the rule that sends A to (A ⊗<sub>ℝ</sub> ℂ)<sup>×</sup> is an algebraic group, and the matrix form does this.
+
+**Wikipedia:** [Shimura variety](https://en.wikipedia.org/wiki/Shimura_variety). It says: “It is a real algebraic group, whose group of ℝ-points, S(ℝ), is ℂ\* and group of ℂ-points is ℂ\*×ℂ\*.”
+
+**Sources:**
+
+- [P. Deligne, Théorie de Hodge II, Publ. Math. IHÉS 40 (1971)](https://doi.org/10.1007/BF02684692)
+
 ### Lattices turn the Cartan decomposition of GLₙ into elementary divisors
 
 **Remember:** Relative position of two lattices is read off from Smith normal form.
@@ -4714,6 +4732,24 @@
 **Wikipedia:** [Affine Grassmannian](https://en.wikipedia.org/wiki/Affine_Grassmannian). It says: “By choosing a trivialization of E over all of Spec 𝒪, the set of k-points of Gr<sub>G</sub> is identified with the coset space G(𝒦) / G(𝒪).”
 
 **Sources:** none listed.
+
+### Strong approximation for SL₂ collapses its adelic double quotient at every level to one classical quotient Γ\\ℍ
+
+**Remember:** A dense subgroup meets every open coset.
+
+*True by definition.* MSC 20G30 (Linear algebraic groups over global fields and their integers), 11F06, 14G35. arXiv math.NT, math.GR. Level 3: graduate.
+
+**Definition.** The ring A<sub>f</sub> of finite adeles of ℚ is the set of sequences (x<sub>p</sub>), with one p-adic number x<sub>p</sub> for each prime p, such that x<sub>p</sub> is a p-adic integer for all but finitely many p. The subring Ẑ is the set of sequences with every x<sub>p</sub> a p-adic integer. An algebraic group G over ℚ has strong approximation if G(ℚ) is dense in G(A<sub>f</sub>). Kneser and Platonov proved that this holds when G is semisimple and simply connected and has no simple factor over ℚ whose group of real points is compact. The group SL₂ is the basic example. The group GL₂ does not have strong approximation, because the determinant would make ℚ<sup>×</sup> dense in the units of A<sub>f</sub>, and it is not.
+
+**Problem.** Let ℍ be the upper half-plane, on which SL₂(ℚ) acts by τ ↦ (aτ + b)/(cτ + d). For every compact open subgroup K of SL₂(A<sub>f</sub>), the map τ ↦ \[τ, 1\] is a bijection from Γ\\ℍ onto SL₂(ℚ)\\(ℍ × SL₂(A<sub>f</sub>)/K), where Γ = SL₂(ℚ) ∩ K. For K = SL₂(Ẑ) this gives SL₂(ℤ)\\ℍ. For K the kernel of SL₂(Ẑ) → SL₂(ℤ/N) it gives Γ(N)\\ℍ, where Γ(N) is the group of matrices in SL₂(ℤ) congruent to the identity modulo N. So for SL₂ the adelic quotient is always connected.
+
+**How the definition helps.** Density does all the work in one line. For g in SL₂(A<sub>f</sub>), the coset gK is open, so it contains some q in SL₂(ℚ). Then g lies in qK, and SL₂(A<sub>f</sub>) = SL₂(ℚ)K (our own). So every point \[τ, g\] equals \[q⁻¹τ, 1\]. Two points \[τ, 1\] and \[τ′, 1\] are equal exactly when τ′ = qτ for some q in SL₂(ℚ) ∩ K (our own). A rational matrix whose entries are p-adic integers for every p has integer entries, so SL₂(ℚ) ∩ SL₂(Ẑ) = SL₂(ℤ) (our own). The work is the density. For SL₂ it follows from the density of ℚ in A<sub>f</sub>. The closure of SL₂(ℚ) contains the matrices with rows (1, x), (0, 1) and (1, 0), (x, 1) for every x in A<sub>f</sub>. Over each field ℚₚ these matrices generate SL₂(ℚₚ), and the elements of SL₂(A<sub>f</sub>) that are 1 outside a finite set of primes are dense (our own). For other groups it is the theorem of Kneser and Platonov.
+
+**Wikipedia:** [Approximation in algebraic groups](https://en.wikipedia.org/wiki/Approximation_in_algebraic_groups). It says: “The question asked in strong approximation is whether the embedding of G(k) in G(A<sup>S</sup>) has dense image”
+
+**Sources:**
+
+- [M. Kneser, Strong approximation, in Algebraic Groups and Discontinuous Subgroups, Proc. Sympos. Pure Math. 9, Amer. Math. Soc., 1966](https://doi.org/10.1090/pspum/009/0213361)
 
 ### Building Tamagawa measure from one global form makes it independent of scaling
 

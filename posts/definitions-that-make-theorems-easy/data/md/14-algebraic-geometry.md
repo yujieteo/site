@@ -400,6 +400,24 @@
 
 **Sources:** none listed.
 
+### A morphism of varieties over an algebraically closed field is determined by its values on closed points
+
+**Remember:** A variety over k is an integral scheme that is separated and of finite type over k.
+
+*Rules out counterexamples. Confidence: medium.* MSC 14A10 (Varieties and morphisms), 14A15. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Conventions differ. Here, as in the Stacks Project, a variety over a field k is a scheme X over k that is integral, and separated and of finite type over k. Integral means reduced (no nilpotent functions except 0) and irreducible. Finite type means that X is a finite union of open sets Spec A, the space of prime ideals of A, with A a finitely generated k-algebra. Separated means that the diagonal X → X ×<sub>k</sub> X is a closed immersion. Hartshorne also asks k to be algebraically closed. A closed point is a point whose one-point set is closed.
+
+**Problem.** Let X and Y be varieties over an algebraically closed field k. Let f and g be morphisms X → Y over k with f(x) = g(x) for every closed point x of X. Then f = g. So a morphism of varieties is a map between the sets of closed points, as in classical algebraic geometry.
+
+**How the definition helps.** The proof uses less than the definition (our own account). The set Z where f and g agree is a locally closed subscheme of X (Stacks tag 01KM). Each closed point x has residue field k, because k is algebraically closed, so f(x) = g(x) says that f and g agree on the morphism Spec k → X at x. So Z contains every closed point. X is of finite type over k, so its closed points are dense in every closed subset. Hence the open set in which Z is closed is all of X, and Z is all of X as a set. X is reduced, so Z = X as a scheme. Separatedness and irreducibility are not used, and Y can be any scheme over k. The other conditions are needed. The scheme Spec k\[ε\]/(ε²) has one point, but t ↦ 0 and t ↦ ε give two morphisms from it to the affine line Spec k\[t\]. Over ℝ, the identity and complex conjugation are two morphisms Spec ℂ → Spec ℂ that agree at the one point.
+
+**Paper or page:** [Varieties, Definition 33.3.1](https://stacks.math.columbia.edu/tag/020D), [Schemes, Lemma 26.21.5](https://stacks.math.columbia.edu/tag/01KM). It says: “A variety is a scheme X over k such that X is integral and the structure morphism X → Spec(k) is separated and of finite type.”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
 ### For spaces with functions, being a morphism is a local property
 
 **Remember:** A morphism is a map that pulls functions back to functions.
@@ -418,6 +436,301 @@
 
 - [U. Görtz, T. Wedhorn, Algebraic Geometry I: Schemes, Springer (2020)](https://doi.org/10.1007/978-3-658-30733-2)
 
+### A closed diagonal makes the graph of a morphism a closed immersion
+
+**Remember:** Separated means that the diagonal Y → Y ×<sub>S</sub> Y is a closed immersion.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms). arXiv math.AG. Level 3: graduate.
+
+**Definition.** For schemes X and Y over S, the fibre product X ×<sub>S</sub> Y is the scheme whose points with values in any scheme T are the pairs (x, y) of T-valued points of X and Y with the same image in S. A morphism Y → S is separated if the diagonal Y → Y ×<sub>S</sub> Y, y ↦ (y, y), is a closed immersion, that is, an isomorphism onto a closed subscheme. The graph of a morphism f : X → Y over S is the morphism Γ<sub>f</sub> : X → X ×<sub>S</sub> Y, x ↦ (x, f(x)).
+
+**Problem.** Let f : X → Y be a morphism of schemes over S, and let Y be separated over S. Then the graph Γ<sub>f</sub> : X → X ×<sub>S</sub> Y is a closed immersion. For a general Y the graph is only an immersion: an isomorphism onto a closed subscheme of an open subscheme.
+
+**How the definition helps.** The graph is a pullback of the diagonal (our own account). The morphism X ×<sub>S</sub> Y → Y ×<sub>S</sub> Y sends (x, y) to (f(x), y). This pair lies on the diagonal exactly when y = f(x), that is, when (x, y) is a point of the graph. So Γ<sub>f</sub> is the base change of the diagonal, and a base change of a closed immersion is a closed immersion. The work is in that lemma and in the existence of fibre products. The definition excludes the line with a doubled origin: the graph of its identity map is its diagonal, whose image is not closed. In topology, the same proof shows that a continuous map to a Hausdorff space has a closed graph.
+
+**Paper or page:** [Schemes, Lemma 26.21.10](https://stacks.math.columbia.edu/tag/01KS), [Schemes, Definition 26.21.3](https://stacks.math.columbia.edu/tag/01KK). It says: “The morphism i : X → X ×<sub>S</sub> Y is an immersion. If Y is separated over S it is a closed immersion.”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 01KS (Schemes, Lemma 26.21.10)](https://stacks.math.columbia.edu/tag/01KS)
+
+### A function that is zero on an open set containing all associated points is zero
+
+**Remember:** A point is associated if some germ of a function there is killed by exactly the germs that vanish at the point.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms), 13A15. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let X be a locally Noetherian scheme: it is covered by affine open sets with Noetherian rings. A point x is an associated point of X if the maximal ideal of the local ring 𝒪<sub>X,x</sub> is the annihilator of one element s of that ring: the germs g with gs = 0 are exactly the germs that vanish at x. The generic point of each irreducible component, the point whose closure is the component, is an associated point. An embedded point is an associated point that is not one of these generic points.
+
+**Problem.** Let X be a locally Noetherian scheme and let U be an open subset that contains every associated point of X. Then the restriction map 𝒪<sub>X</sub>(X) → 𝒪<sub>X</sub>(U) is injective. A dense open subset is not enough. Let X be the scheme of the ring k\[x,y\]/(x², xy), a line with an embedded point at the origin. The function x is not zero, but it is zero on the dense open set where y is invertible.
+
+**How the definition helps.** Associated points are the points where a nonzero function can have all of its support. Suppose f is not zero and is zero on U. The set where the germ of f is not zero is closed, nonempty and disjoint from U. Let ξ be the generic point of one of its irreducible components. In the local ring at ξ the germ of f is not zero, and it becomes zero at every other prime. So the ideal it generates has finite length, and some multiple of the germ has annihilator equal to the maximal ideal. Then ξ is an associated point outside U, which is false (our own sketch). The work is the finite-length step, which uses that the ring is Noetherian. In the example the origin is associated because x has annihilator (x, y).
+
+**Paper or page:** [Divisors, Lemma 31.2.8](https://stacks.math.columbia.edu/tag/0B3L), [Divisors, Definition 31.2.1](https://stacks.math.columbia.edu/tag/02OJ), [Divisors, Definition 31.4.1](https://stacks.math.columbia.edu/tag/05AK). It says: “If U ⊂ X is open and Ass(ℱ) ⊂ U, then Γ(X, ℱ) → Γ(U, ℱ) is injective.”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 0B3L (Divisors, Lemma 31.2.8)](https://stacks.math.columbia.edu/tag/0B3L)
+- [A. Grothendieck, Éléments de géométrie algébrique IV. Étude locale des schémas et des morphismes de schémas, Seconde partie, Publications Mathématiques de l'IHÉS 24 (1965)](https://doi.org/10.1007/BF02684322)
+
+### A Jacobson scheme has the same open sets as its set of closed points
+
+**Remember:** The closed points are dense in every closed subset.
+
+*True by definition. Confidence: medium.* MSC 14A15 (Schemes and morphisms), 13A15. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A point x of a scheme is closed if the set {x} is closed. In Spec A, the space of prime ideals of a ring A, the closed points are the maximal ideals. A scheme X is Jacobson if every closed subset Z of X is the closure of the closed points of X that lie in Z. Spec of a discrete valuation ring, such as the p-adic integers, is not Jacobson: its one closed point is not dense.
+
+**Problem.** Let X be a Jacobson scheme and X<sub>0</sub> its set of closed points, with the induced topology. Then U ↦ U ∩ X<sub>0</sub> is a one-to-one correspondence between the open subsets of X and the open subsets of X<sub>0</sub>. Let k be a field, and let X be locally of finite type over k: affine open sets Spec A with A a finitely generated k-algebra cover X. Then X is Jacobson, and its closed points are exactly the points whose residue field is a finite extension of k.
+
+**How the definition helps.** The correspondence is the definition used twice. Every open subset of X<sub>0</sub> is U ∩ X<sub>0</sub> for some open U, by the definition of the induced topology. Two closed subsets of X with the same closed points are both the closure of those points, so they are equal (our own account). The work is the proof that schemes locally of finite type over k are Jacobson. It is Hilbert's Nullstellensatz: in a finitely generated k-algebra, every prime ideal is an intersection of maximal ideals, and each maximal ideal has a residue field finite over k. Conversely, a point whose residue field is finite over k is closed, by Stacks Lemma 29.21.2.
+
+**Paper or page:** [Topology, Definition 5.18.1](https://stacks.math.columbia.edu/tag/005U), [Topology, Lemma 5.18.7](https://stacks.math.columbia.edu/tag/005Z), [Morphisms of Schemes, Lemma 29.16.10](https://stacks.math.columbia.edu/tag/02J6), [Morphisms of Schemes, Lemma 29.16.8](https://stacks.math.columbia.edu/tag/01TB), [Morphisms of Schemes, Lemma 29.21.2](https://stacks.math.columbia.edu/tag/01TE). It says: “Let X be a topological space. Let X<sub>0</sub> be the set of closed points of X. We say that X is Jacobson if every closed subset Z ⊂ X is the closure of Z ∩ X<sub>0</sub>.”
+
+**Sources:** none listed.
+
+### A local property of rings can be checked on one affine open cover
+
+**Remember:** The property passes from A to each A<sub>f</sub>, and back to A from finitely many A<sub>f</sub> whose elements f generate the unit ideal.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms), 14A05. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Write Spec A for the scheme of a ring A, whose points are the prime ideals of A, and A<sub>f</sub> for the ring A with the element f inverted. Spec A<sub>f</sub> is the open subset of Spec A where f is not zero. A property P of rings is local if two things hold. First, if A has P, then A<sub>f</sub> has P for every f in A. Second, if f<sub>1</sub>, …, f<sub>n</sub> generate the unit ideal of A and each ring obtained by inverting one f<sub>i</sub> has P, then A has P. A scheme is locally P if every point has an affine open neighbourhood Spec A with A having P. Being Noetherian and being reduced are local properties.
+
+**Problem.** Let P be a local property of rings and let X be a scheme. Suppose that X has one cover by affine open sets whose rings have P. Then the ring of every affine open set of X has P. So "locally P" can be checked on any one affine open cover.
+
+**How the definition helps.** The two conditions are exactly the two moves of the proof. Let Spec A be any affine open set of X. Each of its points lies in an affine open set Spec B of the cover, and has a smaller neighbourhood that is at once Spec of A with one element inverted and Spec of B with one element inverted (our own). The first condition gives P for these small sets. Spec A is quasi-compact, so finitely many of them cover it, and then the inverted elements generate the unit ideal of A. The second condition gives P for A. The work is the lemma on these small common open sets. Being a domain fails the second condition: for a field k, k × k is not a domain, but (1,0) and (0,1) generate the unit ideal, and inverting either one gives the domain k (our own example).
+
+**Paper or page:** [Properties of Schemes, Lemma 28.4.3](https://stacks.math.columbia.edu/tag/01OR), [Properties of Schemes, Definition 28.4.1](https://stacks.math.columbia.edu/tag/01OP). It says: “Let P be a local property of rings. The following are equivalent: … For every affine open U ⊂ X the property P(𝒪<sub>X</sub>(U)) holds. There exists an affine open covering X = ⋃ U<sub>i</sub> such that each 𝒪<sub>X</sub>(U<sub>i</sub>) satisfies P.”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 01OR (Properties of Schemes, Lemma 28.4.3)](https://stacks.math.columbia.edu/tag/01OR)
+
+### A locally free pushforward gives a finite morphism a locally constant degree
+
+**Remember:** Locally on the base, the ring of the source is a free module of finite rank, and the rank is the degree.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms), 14B25, 13C10. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A morphism of schemes f : X → S is finite locally free if S is covered by affine open sets Spec R whose preimage is an affine open set Spec A, with A a free R-module of finite rank. Here Spec R is the space of prime ideals of R. The rank is the degree of f over that open set. Stated with sheaves: f is affine and the pushforward f∗𝒪<sub>X</sub> is a locally free 𝒪<sub>S</sub>-module of finite rank.
+
+**Problem.** Let f : X → S be finite locally free. Then the degree is a locally constant function on S, and the fibre over a point s is Spec of an algebra over the residue field κ(s) whose dimension is the degree at s. A morphism is finite locally free exactly when it is finite, flat and locally of finite presentation: over each affine open set, A is a finitely generated R-module, tensoring with A keeps injections, and A has finitely many generators and relations as an R-algebra. If S is locally Noetherian, that is, covered by spectra of Noetherian rings, finite and flat is enough.
+
+**How the definition helps.** The claim on the degree is true by definition (our own account). Where A is free of rank d over R, the degree is d on all of Spec R, and A ⊗<sub>R</sub> κ(s) has dimension d for every point s of Spec R. For Spec k\[x\] → Spec k\[t\] with t ↦ x², the degree is 2, and the fibre over t = 0 is Spec k\[x\]/(x²), one point counted twice. A finite morphism can fail this: for the inclusion of the origin in the line, the fibre dimension is 1 at the origin and 0 elsewhere. The work is the equivalence in the quote, which rests on the fact that a flat module with finitely many generators and relations is locally free.
+
+**Paper or page:** [Morphisms of Schemes, Lemma 29.49.2](https://stacks.math.columbia.edu/tag/02KB), [Morphisms of Schemes, Definition 29.49.1](https://stacks.math.columbia.edu/tag/02KA). It says: “The following are equivalent: (1) f is finite locally free, (2) f is finite, flat, and locally of finite presentation. If S is locally Noetherian these are also equivalent to (3) f is finite and flat.”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 02KB (Morphisms of Schemes, Lemma 29.49.2)](https://stacks.math.columbia.edu/tag/02KB)
+
+### A monomorphism of schemes is a morphism whose diagonal is an isomorphism
+
+**Remember:** Two morphisms into X that agree after j are equal.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms), 18A20. arXiv math.AG, math.CT. Level 3: graduate.
+
+**Definition.** A morphism of schemes j : X → Y is a monomorphism if two morphisms a, b : T → X from any scheme T are equal whenever j∘a = j∘b. This is stronger than being one-to-one on points. Spec ℂ → Spec ℝ is a bijection of one-point spaces, but the identity of Spec ℂ and complex conjugation have the same composite to Spec ℝ.
+
+**Problem.** The fibre product X ×<sub>Y</sub> X is the scheme whose morphisms from any T are the pairs (a, b) of morphisms T → X with j∘a = j∘b. A morphism j : X → Y is a monomorphism exactly when its diagonal Δ : X → X ×<sub>Y</sub> X is an isomorphism. So every monomorphism is separated. And Spec B → Spec A is a monomorphism exactly when the multiplication map B ⊗<sub>A</sub> B → B is an isomorphism, as it is for a quotient B = A/I and for a localization of A.
+
+**How the definition helps.** The diagonal sends a morphism a : T → X to the pair (a, a). So Δ is always one-to-one on morphisms from T, and it is onto exactly when every pair (a, b) has a = b, which is the definition of a monomorphism (our own account). A morphism that gives a bijection on morphisms from every T is an isomorphism. The argument works in every category with fibre products; the work is that fibre products of schemes exist. The gain is a test with no extra scheme T. Spec ℂ → Spec ℝ fails it, because the tensor product of ℂ with itself over ℝ is ℂ × ℂ.
+
+**Paper or page:** [Schemes, Lemma 26.23.2](https://stacks.math.columbia.edu/tag/01L3), [Schemes, Definition 26.23.1](https://stacks.math.columbia.edu/tag/01L2). It says: “Then j is a monomorphism if and only if the diagonal morphism Δ<sub>X/Y</sub> : X → X ×<sub>Y</sub> X is an isomorphism.”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 01L3 (Schemes, Lemma 26.23.2)](https://stacks.math.columbia.edu/tag/01L3)
+
+### A morphism of affine schemes is dominant exactly when the kernel of the ring map is nilpotent
+
+**Remember:** The image is dense: it meets every nonempty open subset of the target.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms), 14A05. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A morphism of schemes f : X → S is dominant if its image is dense in S, that is, it meets every nonempty open subset of S. A ring map A → B gives a morphism Spec B → Spec A of the spaces of prime ideals. A dominant morphism need not be surjective: for a field k, the inclusion of the affine line without its origin, Spec k\[x, 1/x\], in the affine line Spec k\[x\] is dominant.
+
+**Problem.** A morphism Spec B → Spec A is dominant exactly when every element of the kernel of A → B is nilpotent. A scheme is integral if it is nonempty and the ring of functions on every nonempty open subset is an integral domain. Its generic point is the one point whose closure is the whole scheme, and the local ring there is a field, the function field. A morphism of integral schemes is dominant exactly when it sends the generic point to the generic point, and then it gives an inclusion of function fields.
+
+**How the definition helps.** One formula turns density into algebra: the closure of the image of Spec B → Spec A is V(I), the set of primes that contain the kernel I. So the image is dense exactly when every prime of A contains I, that is, when each element of I is nilpotent (our own account of the proof). The work is the closure formula and the fact that the nilpotent elements of a ring are the intersection of its prime ideals. For a morphism f : X → Y of integral schemes, continuity puts f(X) inside the closure of the image of the generic point of X. So f is dominant exactly when that image is the generic point of Y. The map of local rings there is a map of fields, so it is one-to-one (our own).
+
+**Wikipedia:** [Glossary of algebraic geometry](https://en.wikipedia.org/wiki/Glossary_of_algebraic_geometry). It says: “A morphism f : X → Y is called dominant, if the image f(X) is dense. A morphism of affine schemes Spec A → Spec B is dense if and only if the kernel of the corresponding map B → A is contained in the nilradical of B.”
+
+**Paper or page:** [Commutative Algebra, Lemma 10.30.6](https://stacks.math.columbia.edu/tag/00FL), [Morphisms of Schemes, Definition 29.8.1](https://stacks.math.columbia.edu/tag/01RJ), [Morphisms of Schemes, Lemma 29.8.8](https://stacks.math.columbia.edu/tag/0CC1). It says: “A morphism f : X → S of schemes is called dominant if the image of f is a dense subset of S.”
+
+**Sources:** none listed.
+
+### A nonempty quasi-compact scheme always has a closed point
+
+**Remember:** Finitely many affine open sets cover the scheme.
+
+*Rules out counterexamples.* MSC 14A15 (Schemes and morphisms), 54D30. arXiv math.AG. Level 3: graduate.
+
+**Definition.** A scheme X is quasi-compact if every cover of X by open sets has a finite subcover. An affine open set is an open subset isomorphic to Spec A, the space of prime ideals of a ring A. Spec A is quasi-compact for every ring A, and affine open sets cover every scheme. So X is quasi-compact exactly when finitely many affine open sets cover it.
+
+**Problem.** Every nonempty quasi-compact scheme has a closed point, that is, a point x for which the set {x} is closed. Some nonempty schemes that are not quasi-compact have no closed point.
+
+**How the definition helps.** Quasi-compactness lets Zorn's lemma find a smallest nonempty closed subset Z. A chain of nonempty closed subsets has a nonempty intersection, because otherwise the complements are an open cover with no finite subcover. Each point of Z has closure Z. In a scheme two different points never have the same closure, which is the Kolmogorov condition of the quoted lemma. So Z is one closed point (our own account of the proof). The work is that Spec A is quasi-compact: if basic open sets D(f<sub>i</sub>) cover Spec A, then 1 is a combination of finitely many f<sub>i</sub>. The Stacks Project gives a scheme with no closed point: Spec R minus its closed point, for a local domain R whose primes form one chain (0) ⊂ 𝔭<sub>1</sub> ⊂ 𝔭<sub>2</sub> ⊂ … ⊂ 𝔪. It needs infinitely many affine open sets (our own).
+
+**Paper or page:** [Topology, Lemma 5.12.8](https://stacks.math.columbia.edu/tag/005E), [Commutative Algebra, Lemma 10.17.8](https://stacks.math.columbia.edu/tag/00E8), [Schemes, Example 26.11.9](https://stacks.math.columbia.edu/tag/01IY). It says: “Let X be a topological space. Assume that (1) X is nonempty, (2) X is quasi-compact, and (3) X is Kolmogorov. Then X has a closed point.”
+
+**Sources:** none listed.
+
+### A quasi-affine scheme is an open part of the spectrum of its own global functions
+
+**Remember:** A quasi-compact open subscheme of some Spec A.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms). arXiv math.AG. Level 3: graduate.
+
+**Definition.** An affine scheme is Spec A, the space of prime ideals of a ring A with its sheaf of rings. A scheme X is quasi-affine if it is quasi-compact, that is, a finite union of affine open sets, and isomorphic to an open subscheme of an affine scheme. The standard example is the plane Spec k\[x, y\] without the origin, which is not affine.
+
+**Problem.** A scheme X is quasi-affine exactly when the canonical morphism X → Spec Γ(X, 𝒪<sub>X</sub>) is a quasi-compact open immersion. This morphism sends a point x to the prime ideal of the global functions that vanish at x. It is a quasi-compact open immersion if it is an isomorphism onto an open subscheme and the preimage of each affine open set is quasi-compact. So no choice of A is needed.
+
+**How the definition helps.** One direction is the definition: if the canonical morphism is a quasi-compact open immersion, it makes X an open subscheme of an affine scheme, and X is quasi-compact because it is the preimage of the whole target. The work is the other direction (our own summary of the Stacks proof). Let X be a quasi-compact open subscheme of Spec R, and take g in R such that D(g), the set where g does not vanish, lies in X. Because X is quasi-compact and separated, the functions on D(g) are the global functions on X with g inverted. So the canonical morphism maps each such D(g) isomorphically onto a basic open set of the target, and these sets D(g) cover X. For the projective line it maps everything to one point, so the projective line is not quasi-affine (our own example).
+
+**Paper or page:** [Properties of Schemes, Lemma 28.19.4](https://stacks.math.columbia.edu/tag/01P9), [Properties of Schemes, Definition 28.19.1](https://stacks.math.columbia.edu/tag/01P6). It says: “Then X is quasi-affine if and only if the canonical morphism X → Spec(Γ(X, 𝒪<sub>X</sub>)) from Schemes, Lemma 26.6.4 is a quasi-compact open immersion.”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 01P9 (Properties of Schemes, Lemma 28.19.4)](https://stacks.math.columbia.edu/tag/01P9)
+
+### A quasi-compact scheme is affine exactly when H¹ of every quasi-coherent ideal sheaf is zero
+
+**Remember:** An affine scheme is Spec of its own ring of global functions.
+
+*Makes the theorem clean to state or prove.* MSC 14A15 (Schemes and morphisms), 14F06. arXiv math.AG. Level 3: graduate.
+
+**Definition.** For a ring A, Spec A is the space of prime ideals of A, with the sheaf of rings that has the sections A<sub>f</sub> over the set D(f) where f is not zero. A scheme X is affine if it is isomorphic to some Spec A. Then A is the ring Γ(X, 𝒪<sub>X</sub>) of global functions, so X is affine exactly when the natural map X → Spec Γ(X, 𝒪<sub>X</sub>) is an isomorphism.
+
+**Problem.** Let X be a quasi-compact scheme: every open cover of X has a finite subcover. Then X is affine exactly when H¹(X, ℐ) = 0 for every quasi-coherent sheaf of ideals ℐ of 𝒪<sub>X</sub>; quasi-coherent means that on each affine open set Spec A it comes from an ideal of A. The plane minus the origin over a field is not affine: H¹ of its structure sheaf is not zero.
+
+**How the definition helps.** The definition makes affineness a statement about global functions, and H¹ = 0 produces them. If ℐ ⊂ 𝒥 and H¹(X, ℐ) = 0, global sections of 𝒥/ℐ lift to 𝒥. Take a closed point x in an affine open set U, let 𝒥 be the ideal of X ∖ U and ℐ the ideal of (X ∖ U) ∪ {x}. Then 𝒥/ℐ is the residue field at x, and a lift of 1 is a global function f that is zero outside U and not zero at x. So the set X<sub>f</sub> where f is not zero lies in U and is affine (our own sketch). The work is to show that finitely many such sets cover X and that their functions generate the unit ideal. The converse is the vanishing of higher cohomology on Spec A. Quasi-compact is needed: an infinite disjoint union of points has no higher cohomology and is not affine (our own). On the plane minus the origin, the monomials x<sup>−i</sup>y<sup>−j</sup> with i, j ≥ 1 form a basis of H¹ of the structure sheaf (our own).
+
+**Paper or page:** [Cohomology of Schemes, Lemma 30.3.1](https://stacks.math.columbia.edu/tag/01XF). It says: “Let X be a scheme. Assume that X is quasi-compact, for every quasi-coherent sheaf of ideals ℐ ⊂ 𝒪<sub>X</sub> we have H¹(X, ℐ) = 0. Then X is affine.”
+
+**Sources:**
+
+- [A. Grothendieck (written with J. Dieudonné), Éléments de géométrie algébrique : II. Étude globale élémentaire de quelques classes de morphismes, Publ. Math. IHÉS 8 (1961)](https://doi.org/10.1007/BF02699291)
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
+### A regular sequence of length r makes the conormal sheaf locally free of rank r
+
+**Remember:** Locally the ideal is generated by r elements, and each is not a zero divisor modulo the earlier ones.
+
+*True by definition. Confidence: medium.* MSC 14A15 (Schemes and morphisms), 14M10, 13C15. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A sequence f<sub>1</sub>, …, f<sub>r</sub> in a ring A is regular if each f<sub>i</sub> is not a zero divisor modulo the ideal generated by the earlier elements, and A/(f<sub>1</sub>, …, f<sub>r</sub>) is not zero. A closed immersion Z → X is locally Spec A/I → Spec A for an ideal I, where Spec A is the space of prime ideals of A. It is a regular immersion of codimension r if every point of Z has an open neighbourhood Spec A in X on which I is generated by a regular sequence of length r. The conormal sheaf of Z in X is given by the A/I-module I/I².
+
+**Problem.** Let Z → X be a regular immersion of codimension r. Then the conormal sheaf is locally free of rank r: where I is generated by a regular sequence f<sub>1</sub>, …, f<sub>r</sub>, the classes of the f<sub>i</sub> form a basis of I/I² over A/I. The origin in the two axes Spec k\[x, y\]/(xy) over a field k is excluded: I = (x, y) gives r = 2, but a regular sequence in the local ring there has length at most its dimension, 1.
+
+**How the definition helps.** The classes of the f<sub>i</sub> generate I/I² because the f<sub>i</sub> generate I. Independence comes from the definition. Suppose that a<sub>1</sub> f<sub>1</sub> + … + a<sub>r</sub> f<sub>r</sub> = 0. Then a<sub>r</sub> lies in (f<sub>1</sub>, …, f<sub>r−1</sub>), because f<sub>r</sub> is not a zero divisor modulo these. Subtract a relation with coefficients in I, and induction on r puts every a<sub>i</sub> in I. A relation modulo I² differs from such a relation by coefficients in I (our own account). Stacks uses weaker notions too; a quasi-regular immersion asks for this basis directly, and every regular immersion is one.
+
+**Wikipedia:** [Glossary of algebraic geometry](https://en.wikipedia.org/wiki/Glossary_of_algebraic_geometry), [Regular embedding](https://en.wikipedia.org/wiki/Regular_embedding). It says: “If i is a regular embedding, then the conormal sheaf of i, that is, ℐ/ℐ² when ℐ is the ideal sheaf of X, is locally free.”
+
+**Paper or page:** [Divisors, Lemma 31.22.5](https://stacks.math.columbia.edu/tag/063M), [Divisors, Lemma 31.22.2](https://stacks.math.columbia.edu/tag/063K), [Divisors, Definition 31.22.1](https://stacks.math.columbia.edu/tag/063J). It says: “Then i is a quasi-regular immersion if and only if the following conditions are satisfied (1) i is locally of finite presentation, (2) the conormal sheaf 𝒞<sub>Z/X</sub> is finite locally free, and (3) the map (31.20.1.2) is an isomorphism.”
+
+**Sources:**
+
+- [A. Grothendieck and J. Dieudonné, Éléments de géométrie algébrique IV: Étude locale des schémas et des morphismes de schémas, Quatrième partie, Publications Mathématiques de l'IHÉS 32 (1967) 5–361](https://doi.org/10.1007/BF02732123)
+
+### A scheme is affine exactly when a thickening of it is affine
+
+**Remember:** A thickening is a closed subscheme with the same points, so the two schemes differ only by nilpotent functions.
+
+*Makes the theorem clean to state or prove.* MSC 14A15 (Schemes and morphisms), 14B10. arXiv math.AG. Level 3: graduate.
+
+**Definition.** A scheme X′ is a thickening of a scheme X if X is a closed subscheme of X′ and the two have the same underlying topological space. On an affine open set Spec A′ of X′ (the space of prime ideals of a ring A′), this says that X is Spec A′/I for an ideal I whose elements are all nilpotent. The thickening has finite order if some power of the sheaf of ideals is zero, and first order if its square is zero. The main example is X<sub>red</sub> ⊂ X, where the reduction X<sub>red</sub> is X with all nilpotent functions set to zero.
+
+**Problem.** Let X′ be a thickening of X. Then X′ is affine exactly when X is affine. In particular, a scheme X is affine exactly when X<sub>red</sub> is affine. No Noetherian or finiteness condition is needed.
+
+**How the definition helps.** The word lets the theorem be stated once for X<sub>red</sub> ⊂ X and for all infinitesimal neighbourhoods. One direction is free: a closed subscheme of an affine scheme is affine. For the other, let X be affine and let the thickening have finite order, with sheaf of ideals ℐ. Each quasi-coherent sheaf ℱ on X′ has the filtration by the sheaves ℐᵃℱ. Each quotient ℐᵃℱ/ℐᵃ⁺¹ℱ is a quasi-coherent sheaf on the affine scheme X, so its first cohomology is zero, and so H¹(X′, ℱ) = 0. Serre's criterion says that a quasi-compact scheme is affine when H¹ of every quasi-coherent sheaf of ideals is zero, so X′ is affine. This argument needs a power of ℐ to be zero. For a general thickening, where ℐ is only locally nilpotent, the Stacks Project uses a stronger theorem: if a surjective, universally closed morphism has an affine source, then its target is affine.
+
+**Paper or page:** [More on Morphisms, Lemma 37.2.3](https://stacks.math.columbia.edu/tag/06AD), [More on Morphisms, Definition 37.2.1](https://stacks.math.columbia.edu/tag/04EX). It says: “Any thickening of an affine scheme is affine.”
+
+**Sources:**
+
+- [The Stacks Project, Tag 05YU (Limits, Proposition 32.11.2)](https://stacks.math.columbia.edu/tag/05YU)
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
+### A scheme is integral exactly when it is reduced and irreducible, and then all its functions lie in one field
+
+**Remember:** Every nonempty affine open set is Spec of an integral domain.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms), 14A05. arXiv math.AG. Level 3: graduate.
+
+**Definition.** A scheme X is integral if it is nonempty and, for every nonempty affine open set Spec R, the ring R is an integral domain. Here Spec R is the scheme whose points are the prime ideals of R. An integral scheme has one generic point η, a point whose closure is X. The function field K of X is the local ring at η. It is the fraction field of R for every nonempty affine open set Spec R.
+
+**Problem.** A scheme is integral exactly when it is reduced (no ring 𝒪<sub>X</sub>(U) has a nonzero nilpotent element) and irreducible (nonempty and not the union of two smaller closed subsets). On an integral scheme the map 𝒪<sub>X</sub>(U) → K is injective for every nonempty open set U, so every ring 𝒪<sub>X</sub>(U) is a subring of the one field K.
+
+**How the definition helps.** For one affine open set the equivalence is a fact about rings. The nilpotent elements of R form the intersection N of all prime ideals, and R is a domain exactly when N = 0 (reduced) and N is prime (Spec R is irreducible) (our own). The work is to pass irreducibility between X and its affine open sets: in an irreducible space any two nonempty open sets meet. The injectivity is our own addition, with an easy proof: for affine U it is the inclusion of R in its fraction field, and a section that is zero on every affine open subset of U is zero. Asking only that every local ring be a domain is not enough: the disjoint union of two points is Spec(k × k), and k × k is not a domain (our own example).
+
+**Paper or page:** [Properties of Schemes, Lemma 28.3.4](https://stacks.math.columbia.edu/tag/01ON), [Properties of Schemes, Definition 28.3.1](https://stacks.math.columbia.edu/tag/01OK). It says: “A scheme X is integral if and only if it is reduced and irreducible.”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 01ON (Properties of Schemes, Lemma 28.3.4)](https://stacks.math.columbia.edu/tag/01ON)
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
+### A space is Noetherian exactly when every open subset is quasi-compact
+
+**Remember:** Every descending chain of closed subsets stops.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms), 54D30, 13E05. arXiv math.AG, math.GN. Level 3: graduate.
+
+**Definition.** A topological space is Noetherian if every descending chain of closed subsets Z<sub>1</sub> ⊇ Z<sub>2</sub> ⊇ … stops changing after finitely many steps. Equivalently, every ascending chain of open subsets stops. For a Noetherian ring A, the space Spec A of prime ideals is Noetherian. Its closed subsets are the sets V(I) of primes that contain an ideal I. A smaller closed subset has a larger radical ideal, and ascending chains of ideals of A stop.
+
+**Problem.** A topological space is Noetherian exactly when every open subset of it is quasi-compact, that is, every open cover of the subset has a finite subcover. For a field k and the polynomial ring A = k\[x<sub>1</sub>, x<sub>2</sub>, …\] in infinitely many variables, the complement of the origin (x<sub>1</sub>, x<sub>2</sub>, …) in Spec A is open and is not quasi-compact.
+
+**How the definition helps.** The chain condition is a statement about covers. If an open cover of an open set U has no finite subcover, pick U<sub>1</sub>, U<sub>2</sub>, … from it so that each union U<sub>1</sub> ∪ … ∪ U<sub>n</sub> is strictly larger than the one before. This ascending chain never stops. Conversely, an ascending chain of open sets covers its union, and a finite subcover means that the chain stops (our own account of the proof). The quoted Wikipedia sentence says compact for quasi-compact. No step is hard; the work is to show that a given space is Noetherian. In the example, the open sets where x<sub>i</sub> ≠ 0 cover the complement of the origin. The first n of them miss the prime ideal (x<sub>1</sub>, …, x<sub>n</sub>), so no finite number of them cover it (our own).
+
+**Wikipedia:** [Noetherian topological space](https://en.wikipedia.org/wiki/Noetherian_topological_space). It says: “A topological space X is Noetherian if and only if every subspace of X is compact (i.e., X is hereditarily compact), and if and only if every open subset of X is compact.”
+
+**Paper or page:** [Topology, Definition 5.9.1](https://stacks.math.columbia.edu/tag/0051), [Topology, Lemma 5.12.13](https://stacks.math.columbia.edu/tag/04ZA), [Schemes, Example 26.19.6](https://stacks.math.columbia.edu/tag/01K8). It says: “A topological space is called Noetherian if the descending chain condition holds for closed subsets of X.”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
+### A Zariski sheaf covered by representable open subfunctors is a scheme
+
+**Remember:** A functor on schemes is a scheme when it is a Zariski sheaf and open subfunctors that are schemes cover it.
+
+*Makes the theorem clean to state or prove.* MSC 14A15 (Schemes and morphisms), 18F20. arXiv math.AG, math.CT. Level 3: graduate.
+
+**Definition.** Let F send each scheme T to a set F(T), and each morphism T′ → T to a map F(T) → F(T′). For an open U ⊂ T, write ξ\|U for the image of ξ ∈ F(T) in F(U). F is a Zariski sheaf if, for every open cover T = ⋃U<sub>i</sub>, elements ξ<sub>i</sub> ∈ F(U<sub>i</sub>) that agree on all overlaps come from exactly one ξ ∈ F(T). F is representable if it is isomorphic to T ↦ Mor(T, X) for a scheme X. A subfunctor H ⊂ F is representable by open immersions if each ξ ∈ F(T) has an open subscheme U(ξ) ⊂ T such that a morphism T′ → T factors through U(ξ) exactly when the image of ξ in F(T′) lies in H(T′). Subfunctors F<sub>i</sub> cover F if each ξ ∈ F(T) has an open cover T = ⋃U<sub>i</sub> with ξ\|U<sub>i</sub> ∈ F<sub>i</sub>(U<sub>i</sub>).
+
+**Problem.** Let F be a Zariski sheaf with subfunctors F<sub>i</sub>. Suppose that each F<sub>i</sub> is representable, each F<sub>i</sub> ⊂ F is representable by open immersions, and the F<sub>i</sub> cover F. Then F is representable by a scheme. The Stacks Project proves that fibre products of schemes exist in this way.
+
+**How the definition helps.** The definitions turn the gluing of schemes into a statement about functors. Let the scheme X<sub>i</sub> represent F<sub>i</sub>. Apply the open-immersion condition for F<sub>j</sub> to the element of F(X<sub>i</sub>) that X<sub>i</sub> stands for. It gives an open subscheme U<sub>ij</sub> of X<sub>i</sub>. Both U<sub>ij</sub> and U<sub>ji</sub> represent the functor F<sub>i</sub> ∩ F<sub>j</sub>, so they are isomorphic in one natural way. These isomorphisms agree on triple overlaps because they all come from F, so the X<sub>i</sub> glue to a scheme X. The sheaf property and the covering condition then give F(T) = Mor(T, X) (our own summary of the proof). The work moves to the gluing lemma for schemes, and to the check of the three conditions for each functor.
+
+**Paper or page:** [Schemes, Lemma 26.15.4](https://stacks.math.columbia.edu/tag/01JJ). It says: “Suppose that (1) F satisfies the sheaf property for the Zariski topology, (2) there exists a set I and a collection of subfunctors F<sub>i</sub> ⊂ F such that (a) each F<sub>i</sub> is representable, (b) each F<sub>i</sub> ⊂ F is representable by open immersions, and (c) the collection (F<sub>i</sub>)<sub>i ∈ I</sub> covers F. Then F is representable.”
+
+**Sources:**
+
+- [The Stacks Project, Tag 01JI (Schemes, Definition 26.15.3)](https://stacks.math.columbia.edu/tag/01JI)
+- [The Stacks Project, Tag 01JL (Schemes, Section 26.16, Existence of fibre products of schemes)](https://stacks.math.columbia.edu/tag/01JL)
+
+### Adding the ideals makes the intersection a fibre product that records tangency
+
+**Remember:** Intersect closed subschemes by adding their ideals: impose both sets of equations and keep the nilpotents.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms), 14C17. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let Y and Z be closed subschemes of a scheme X, cut out by quasi-coherent sheaves of ideals ℐ and 𝒥. On an affine open set Spec R of X, the space of prime ideals of a ring R, these are ideals I and J of R, with Y = Spec R/I and Z = Spec R/J. The scheme-theoretic intersection Y ∩ Z is the closed subscheme of X cut out by ℐ + 𝒥. On Spec R it is Spec R/(I + J).
+
+**Problem.** The intersection Y ∩ Z is the fibre product Y ×<sub>X</sub> Z: a morphism T → X factors through Y ∩ Z exactly when it factors through Y and through Z. The intersection records tangency. In the affine plane over a field k, the parabola y = x² and its tangent line y = 0 meet in Spec k\[x\]/(x²). This is one point with a ring of functions of dimension 2 over k, and it agrees with Bézout's count of 2 for a line and a conic.
+
+**How the definition helps.** A ring homomorphism from R kills I + J exactly when it kills I and kills J. This is the universal property of the fibre product, and in ring terms it is R/I ⊗<sub>R</sub> R/J = R/(I + J). So the first statement holds by the definition. For the parabola, (y − x², y) = (x², y) in k\[x, y\], and the quotient ring is k\[x\]/(x²) (our own computation). The intersection of the underlying sets with reduced structure gives Spec k and loses the multiplicity. Not all the work goes away: the length of Y ∩ Z can still differ from the correct intersection multiplicity, which Serre's Tor formula gives.
+
+**Wikipedia:** [Scheme-theoretic intersection](https://en.wikipedia.org/wiki/Scheme-theoretic_intersection). It says: “In algebraic geometry, the scheme-theoretic intersection of closed subschemes X, Y of a scheme W is X ×<sub>W</sub> Y, the fiber product of the closed immersions X ↪︎ W, Y ↪︎ W.”
+
+**Paper or page:** [Morphisms, Definition 29.4.4](https://stacks.math.columbia.edu/tag/0C4H), [Morphisms, Lemma 29.4.5](https://stacks.math.columbia.edu/tag/0C4I). It says: “The scheme theoretic intersection of Z and Y is the closed subscheme of X cut out by ℐ + 𝒥.”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
 ### Affine diagonals give affine intersections
 
 **Remember:** Pull the diagonal back to intersect two affine opens.
@@ -434,6 +747,25 @@
 
 **Sources:** none listed.
 
+### Affine preimages make pushforward along an affine morphism keep cohomology
+
+**Remember:** The preimage of every affine open set is affine.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms), 14F06. arXiv math.AG. Level 3: graduate.
+
+**Definition.** An affine open set of a scheme is an open subscheme of the form Spec A, the space of prime ideals of a ring A with its sheaf of rings. A morphism of schemes f : X → S is affine if the preimage f⁻¹(V) of every affine open set V of S is an affine open set of X. Every morphism Spec B → Spec A is affine. The projective line over a field k is not affine over Spec k.
+
+**Problem.** Let f : X → S be an affine morphism. Let ℱ be a quasi-coherent sheaf on X, that is, a sheaf of modules that comes from an A-module on each affine open set Spec A. The pushforward f∗ℱ is the sheaf V ↦ ℱ(f⁻¹(V)) on S. Then Hⁱ(X, ℱ) = Hⁱ(S, f∗ℱ) for every i ≥ 0.
+
+**How the definition helps.** The definition asks every affine open set V of S to have an affine preimage. Another standard definition asks this only for the sets of one affine open cover, and it takes a proof to show that the two agree (our own remark). With the stronger form the proof is short (our own summary of the Stacks proof). The higher direct image Rⁱf∗ℱ is the sheaf made from the rule V ↦ Hⁱ(f⁻¹(V), ℱ). When V is affine, f⁻¹(V) is affine, and a quasi-coherent sheaf on an affine scheme has no cohomology in degrees i &gt; 0. The affine open sets form a basis of S, so Rⁱf∗ℱ = 0 for i &gt; 0. The Leray spectral sequence computes the cohomology of ℱ on X from the sheaves Rⁱf∗ℱ on S, so it gives the equality. The work is Serre's vanishing theorem for affine schemes.
+
+**Paper or page:** [Cohomology of Schemes, Lemma 30.2.3](https://stacks.math.columbia.edu/tag/01XC), [Cohomology of Schemes, Lemma 30.2.4](https://stacks.math.columbia.edu/tag/089W), [Morphisms of Schemes, Definition 29.11.1](https://stacks.math.columbia.edu/tag/01S6). It says: “Let ℱ be a quasi-coherent 𝒪<sub>X</sub>-module. If f is affine then Rⁱf∗ℱ = 0 for all i &gt; 0.”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 089W (Cohomology of Schemes, Lemma 30.2.4)](https://stacks.math.columbia.edu/tag/089W)
+- [A. Grothendieck and J. Dieudonné, Éléments de géométrie algébrique II: Étude globale élémentaire de quelques classes de morphismes, Publ. Math. IHÉS 8 (1961) 5–222](https://doi.org/10.1007/BF02699291)
+
 ### Allowing the zero ring makes the empty scheme affine
 
 **Remember:** The zero ring has no proper ideals, so its spectrum has no points.
@@ -449,6 +781,24 @@
 **Wikipedia:** [Zero ring](https://en.wikipedia.org/wiki/Zero_ring). It says: “The spectrum of the zero ring is the empty scheme.”
 
 **Sources:** none listed.
+
+### Being an isomorphism or a closed immersion can be checked after a faithfully flat quasi-compact base change
+
+**Remember:** A morphism has the property exactly when its pullback to each member of an fpqc covering of the base has it.
+
+*Makes the theorem clean to state or prove.* MSC 14A15 (Schemes and morphisms), 14B25, 14F20. arXiv math.AG. Level 3: graduate.
+
+**Definition.** An affine open set of a scheme is an open set of the form Spec A, the space of prime ideals of a ring A. An fpqc covering of a scheme Y is a family of flat morphisms Y<sub>i</sub> → Y (each local ring of Y<sub>i</sub> is flat over the local ring below it) such that every affine open set of Y is the union of the images of finitely many affine open sets of the Y<sub>i</sub>. A property P of morphisms is local on the base for the fpqc topology if a morphism f: X → Y has P exactly when every pullback X ×<sub>Y</sub> Y<sub>i</sub> → Y<sub>i</sub> has P.
+
+**Problem.** Being an isomorphism, and being a closed immersion (locally Spec A/I → Spec A), are local on the base for the fpqc topology. For example, let Y′ → Y be flat, onto and quasi-compact: preimages of affine open sets are finite unions of affine open sets. If the pullback X ×<sub>Y</sub> Y′ → Y′ of f: X → Y is an isomorphism, then f is one. So a morphism over a field is an isomorphism if it becomes one over a larger field.
+
+**How the definition helps.** The definition gives many theorems one form, each proved first on affine pieces. Take Y = Spec A, Y′ = Spec A′ and X = Spec B. The map A → A′ is faithfully flat: it is flat, and no nonzero A-module becomes zero after tensoring with A′. The pullback of f comes from A′ → B ⊗<sub>A</sub> A′, whose kernel and cokernel are those of A → B tensored with A′. So they are zero only if those of A → B are zero (our own account). The work is the case where X is not known to be affine. For closed immersions, Stacks first proves that being affine is local on the base.
+
+**Paper or page:** [Descent, Lemma 35.23.19](https://stacks.math.columbia.edu/tag/02L4), [Descent, Definition 35.22.1](https://stacks.math.columbia.edu/tag/02KO), [Descent, Lemma 35.23.21](https://stacks.math.columbia.edu/tag/02L6). It says: “The property 𝒫(f) =“f is an isomorphism” is fpqc local on the base.”
+
+**Sources:**
+
+- [A. Grothendieck and J. Dieudonné, Éléments de géométrie algébrique IV: Étude locale des schémas et des morphismes de schémas, Seconde partie, Publications Mathématiques de l'IHÉS 24 (1965) 5–231](https://doi.org/10.1007/BF02684322)
 
 ### Closed immersions are exactly the proper monomorphisms of schemes
 
@@ -467,6 +817,43 @@
 **Sources:**
 
 - [The Stacks Project Authors, The Stacks Project, Tag 04XV (Etale, Lemma 41.7.2)](https://stacks.math.columbia.edu/tag/04XV)
+
+### Closed subschemes are the same as quasi-coherent sheaves of ideals
+
+**Remember:** The ideal sheaf is the kernel of the restriction of functions to the subscheme.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms), 14F06. arXiv math.AG. Level 3: graduate.
+
+**Definition.** A closed immersion i: Z → X of schemes is a homeomorphism of Z onto a closed subset of X for which the restriction map 𝒪<sub>X</sub> → i∗𝒪<sub>Z</sub> is surjective. A closed subscheme of X is a closed immersion, taken up to isomorphism over X. Its sheaf of ideals is the kernel of 𝒪<sub>X</sub> → i∗𝒪<sub>Z</sub>. A sheaf of ideals is quasi-coherent if on each affine open set Spec A it is the sheaf of an ideal I of A, with sections I<sub>f</sub> over the set D(f) where f is invertible.
+
+**Problem.** For every scheme X, sending a closed subscheme to its sheaf of ideals is a bijection from the closed subschemes of X to the quasi-coherent sheaves of ideals of 𝒪<sub>X</sub>. On X = Spec A the closed subschemes are exactly the schemes Spec A/I, one for each ideal I of A.
+
+**How the definition helps.** The sheaf of ideals ℐ is a kernel, so it records Z: Z is the set where 𝒪<sub>X</sub>/ℐ has nonzero stalks, and 𝒪<sub>X</sub>/ℐ gives the functions on Z. Both sides glue from affine open sets, so the theorem reduces to Spec A, where the sheaf of an ideal I cuts out Spec A/I (our own). The work is to show that the ideal sheaf of a closed subscheme is quasi-coherent. The Stacks Project puts this into the definition of a closed immersion, and Lemma 29.2.3 shows the two definitions agree. Quasi-coherent cannot be dropped. Let R be a discrete valuation ring with fraction field K; Spec R has one closed point and one open point. The sheaf of ideals with sections 0 over Spec R and K over the open point is not quasi-coherent. Its quotient lives on the closed point with ring R, and a one-point space with ring R is not a scheme, because Spec R has two points (our own).
+
+**Paper or page:** [Morphisms of Schemes, Lemma 29.2.3](https://stacks.math.columbia.edu/tag/01QQ), [Morphisms of Schemes, Lemma 29.2.2](https://stacks.math.columbia.edu/tag/01QP). It says: “Let X be a scheme. Let ℐ ⊂ 𝒪<sub>X</sub> be a sheaf of ideals. The following are equivalent: ℐ is locally generated by sections as a sheaf of 𝒪<sub>X</sub>-modules, ℐ is quasi-coherent as a sheaf of 𝒪<sub>X</sub>-modules, and there exists a closed immersion i : Z → X of schemes whose corresponding sheaf of ideals Ker(i<sup>♯</sup>) is equal to ℐ.”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+- [A. Grothendieck (written with J. Dieudonné), Éléments de géométrie algébrique : I. Le langage des schémas, Publ. Math. IHÉS 4 (1960)](https://doi.org/10.1007/BF02684778)
+
+### Codimension of an irreducible closed subset is the dimension of the local ring at its generic point
+
+**Remember:** Count chains of irreducible closed subsets; for codimension, start the chains at Y.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms), 13C15, 54F45. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A closed subset is irreducible if it is nonempty and is not the union of two smaller closed subsets. The dimension of a scheme X is the supremum of the lengths n of chains Z<sub>0</sub> ⊊ Z<sub>1</sub> ⊊ … ⊊ Z<sub>n</sub> of irreducible closed subsets of X. The codimension codim(Y, X) of an irreducible closed subset Y is the same supremum over the chains with Z<sub>0</sub> = Y. For Spec A, the space of prime ideals of a ring A, the dimension is the Krull dimension of A, the supremum of the lengths of chains of prime ideals.
+
+**Problem.** Let Y be an irreducible closed subset of a scheme X, and let ξ be its generic point, the one point whose closure is Y. Then the codimension of Y in X equals the Krull dimension of the local ring 𝒪<sub>X,ξ</sub>. The sum dim Y + codim(Y, X) can be smaller than dim X, even when X is irreducible and Noetherian.
+
+**How the definition helps.** Each irreducible closed subset of a scheme is the closure of exactly one point. So a chain that starts at Y is a chain of points that ends at ξ, in which each point lies in the closure of the one before. These points are the generizations of ξ, and they match the prime ideals of 𝒪<sub>X,ξ</sub>, with inclusions reversed. So the two suprema are equal (our own account of the proof). The work is this match, a fact about the primes of a localization. The two numbers need not add up to dim X. Let R be a discrete valuation ring, and π a generator of its maximal ideal. Then X = Spec R\[t\] is irreducible of dimension 2. The ideal (πt − 1) is maximal, because the quotient R\[1/π\] is the fraction field of R. By Krull's principal ideal theorem the only prime strictly inside it is 0. So this closed point has dimension 0 and codimension 1.
+
+**Wikipedia:** [Dimension of a scheme](https://en.wikipedia.org/wiki/Dimension_of_a_scheme). It says: “The first ideal 𝔭₁ is maximal since R\[t\]/(ω<sub>R</sub> t − 1) = R\[ω<sub>R</sub>⁻¹\] = the field of fractions of R.”
+
+**Paper or page:** [Properties of Schemes, Lemma 28.10.3](https://stacks.math.columbia.edu/tag/02IZ), [Topology, Definition 5.11.1](https://stacks.math.columbia.edu/tag/02I3). It says: “Let X be a scheme. Let Y ⊂ X be an irreducible closed subset. Let ξ ∈ Y be the generic point. Then codim(Y, X) = dim(𝒪<sub>X,ξ</sub>) where the codimension is as defined in Topology, Definition 5.11.1.”
+
+**Sources:** none listed.
 
 ### Defining a bundle's total space by its symmetric algebra makes points sections
 
@@ -598,6 +985,42 @@
 
 - [Siegfried Bosch, Werner Lütkebohmert and Michel Raynaud, Néron Models, §7.6 (1990)](https://doi.org/10.1007/978-3-642-51438-8)
 
+### Descent data turn vector spaces over K into vector spaces over L with a semilinear Galois action
+
+**Remember:** A module over the larger ring with an isomorphism between its two extensions to A ⊗ A that satisfies the cocycle condition.
+
+*Makes the theorem clean to state or prove.* MSC 14A15 (Schemes and morphisms), 13B05, 18F20. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let R → A be a ring map. A descent datum on an A-module N is an isomorphism φ: N ⊗<sub>R</sub> A → A ⊗<sub>R</sub> N of A ⊗<sub>R</sub> A-modules that satisfies the cocycle condition: the three maps that φ gives over A ⊗<sub>R</sub> A ⊗<sub>R</sub> A are compatible. Every module A ⊗<sub>R</sub> M has one. For a finite Galois extension L/K with group G, the ring L ⊗<sub>K</sub> L is a product of copies of L, one for each element of G. A descent datum on an L-vector space W is then a semilinear action of G: each g acts additively, with g(λw) = g(λ)g(w) for λ in L, and (gh)(w) = g(h(w)).
+
+**Problem.** Let L/K be a finite Galois extension with group G. The functor V ↦ L ⊗<sub>K</sub> V, with G acting on the factor L, is an equivalence from K-vector spaces to L-vector spaces with a semilinear action of G. The inverse sends W to the subspace W<sup>G</sup> of vectors that G fixes. For ℂ over ℝ: a complex vector space with a conjugate-linear map c with c(c(w)) = w is the complexification of the real subspace that c fixes.
+
+**How the definition helps.** A descent datum is the structure that A ⊗<sub>R</sub> M has and that remembers M, so the definition makes it possible to say that nothing more is needed to go back down. The theorem is a case of faithfully flat descent: when tensoring with A keeps injective maps injective and kills no nonzero R-module, M ↦ A ⊗<sub>R</sub> M is an equivalence onto A-modules with a descent datum. A field extension is faithfully flat. The map a ⊗ b ↦ (a·g(b)) over g in G identifies L ⊗<sub>K</sub> L with a product of copies of L and turns φ into the action of G (our own account). The work is faithfully flat descent.
+
+**Paper or page:** [Descent, Proposition 35.3.9](https://stacks.math.columbia.edu/tag/023N), [Descent, Definition 35.3.1](https://stacks.math.columbia.edu/tag/023G), [Descent, Lemma 35.6.1](https://stacks.math.columbia.edu/tag/0CDR). It says: “Let R → A be a faithfully flat ring map. Then (1) any descent datum on modules with respect to R → A is effective, (2) the functor M ↦ (A ⊗<sub>R</sub> M, can) from R-modules to the category of descent data is an equivalence, and …”
+
+**Sources:**
+
+- [A. Grothendieck and M. Raynaud, Revêtements étales et groupe fondamental (SGA 1), Lecture Notes in Mathematics 224, Springer, 1971](https://doi.org/10.1007/BFb0058656)
+
+### Every closed subset carries exactly one reduced closed subscheme structure
+
+**Remember:** Take as ideal all the functions that are zero at every point of the closed set.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms), 13A15. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let T be a closed subset of a scheme X. A function on an open set vanishes at a point t if its image in the residue field κ(t), the local ring at t modulo its maximal ideal, is zero. The reduced induced closed subscheme structure on T is the closed subscheme of X defined by the sheaf of ideals of all functions that vanish at every point of T. Take an affine open set Spec A, the scheme whose points are the prime ideals of the ring A, on which T is the set of primes that contain an ideal I. There this ideal is the radical √I, and the subscheme is Spec A/√I.
+
+**Problem.** Let T be a closed subset of a scheme X. Exactly one closed subscheme Z of X has underlying set T and is reduced, that is, has no nonzero nilpotent functions. It lies in every closed subscheme of X whose underlying set contains T. So the closed subsets of X correspond to the reduced closed subschemes of X.
+
+**How the definition helps.** On Spec A the statement is the correspondence between closed sets and radical ideals. The elements of A that vanish at every prime containing I form the intersection of those primes, which is √I. The ring A/√I has no nilpotent elements, and a reduced quotient A/J with the same closed set has J = √J = √I (our own). The work is to glue: taking the radical commutes with inverting an element, so the ideals √I on the affine open sets form one sheaf of ideals (our own summary). Z is the smallest because a morphism from a reduced scheme factors through a closed subscheme as soon as its image lies in it (Lemma 26.12.7 of the source). The ideals (x) and (x²) both define the origin of the line, and only Spec k\[x\]/(x) is reduced.
+
+**Paper or page:** [Schemes, Lemma 26.12.4](https://stacks.math.columbia.edu/tag/01J3), [Schemes, Definition 26.12.5](https://stacks.math.columbia.edu/tag/01J4), [Schemes, Lemma 26.12.7](https://stacks.math.columbia.edu/tag/0356). It says: “There exists a unique closed subscheme Z ⊂ X with the following properties: (a) the underlying topological space of Z is equal to T, and (b) Z is reduced.”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 01J3 (Schemes, Lemma 26.12.4)](https://stacks.math.columbia.edu/tag/01J3)
+
 ### Every commutative ring gives a scheme, so schemes form a nice category
 
 **Remember:** Cover the space by spectra, allowing every commutative ring.
@@ -613,6 +1036,154 @@
 **nLab:** [dichotomy between nice objects and nice categories](https://ncatlab.org/nlab/show/dichotomy+between+nice+objects+and+nice+categories). It says: “If the decision to let every commutative ring define a scheme gives standing to bizarre schemes, allowing it gives a category of schemes with nice properties”
 
 **Sources:** none listed.
+
+### Every morphism from a reduced scheme factors through the reduction in exactly one way
+
+**Remember:** Reduced means that no local ring has a nonzero element with a power equal to zero; X<sub>red</sub> keeps the points and divides out all such elements.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms), 14A05. arXiv math.AG. Level 3: graduate.
+
+**Definition.** A scheme X is reduced if no local ring 𝒪<sub>X,x</sub> has a nonzero nilpotent element, that is, a nonzero element with some power equal to zero. Write Spec A for the scheme of a ring A, whose points are the prime ideals of A. A closed subscheme of X is given on each affine open set Spec A by an ideal I of A, and there it is Spec A/I. The reduction X<sub>red</sub> is the closed subscheme with the same points as X that is given on each Spec A by the ideal N of nilpotent elements of A.
+
+**Problem.** Let Y be a reduced scheme and let Z be a closed subscheme of a scheme X. A morphism Y → X factors through Z exactly when its image lies in the set Z, and then it factors in exactly one way. In particular, every morphism Y → X factors through X<sub>red</sub> → X in exactly one way.
+
+**How the definition helps.** On affine schemes the claim is one line. For Y = Spec B and Z = Spec A/I, the image lies in Z exactly when the ring map A → B sends I into every prime ideal of B. The intersection of these primes is the set of nilpotent elements of B, which is 0, so the map kills I and factors through A/I (our own). The factorization is unique because A → A/I is onto. The work is to build X<sub>red</sub>: the nilpotent elements of A<sub>f</sub>, the ring A with f inverted, are the fractions with nilpotent numerator, so the pieces Spec A/N glue (our own). The condition on Y is needed: the identity of Spec k\[x\]/(x²) does not factor through its reduction Spec k (our own example).
+
+**Paper or page:** [Schemes, Lemma 26.12.7](https://stacks.math.columbia.edu/tag/0356). It says: “A morphism f : Y → X factors through Z if and only if f(Y) ⊂ Z (set theoretically). In particular, any morphism Y → X factors as Y → X<sub>red</sub> → X.”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 0356 (Schemes, Lemma 26.12.7)](https://stacks.math.columbia.edu/tag/0356)
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
+### Factoring through the graph cancels g from g∘f for classes stable under base change
+
+**Remember:** If g∘f is in the class and the diagonal of g is in the class, then f is in the class.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14A15 (Schemes and morphisms), 18A20. arXiv math.AG, math.CT. Level 3: graduate.
+
+**Definition.** Let P be a class of morphisms of schemes, such as the proper morphisms. The class P has the cancellation property if this holds for all morphisms f : X → Y and g : Y → Z: when g∘f is in P and the diagonal of g is in P, then f is in P. The diagonal of g is the morphism Y → Y ×<sub>Z</sub> Y, y ↦ (y, y). Here Y ×<sub>Z</sub> Y is the fibre product, whose points with values in a scheme T are the pairs of T-valued points of Y with the same image in Z.
+
+**Problem.** Let P be a class of morphisms of schemes that is stable under composition and under base change: if X → S is in P, then X ×<sub>S</sub> S′ → S′ is in P for every morphism S′ → S. Then P has the cancellation property. Two cases: if g∘f is proper and g is separated, then f is proper; if g∘f is quasi-compact and g is quasi-separated, then f is quasi-compact.
+
+**How the definition helps.** The definition names one pattern, so a single theorem covers many separate lemmas. The proof writes f as the graph X → X ×<sub>Z</sub> Y, x ↦ (x, f(x)), followed by the projection X ×<sub>Z</sub> Y → Y (our own account; the quotes give two cases). The graph is a base change of the diagonal of g, because (f(x), y) lies on the diagonal exactly when y = f(x). The projection is a base change of g∘f along g. Both are in P, so their composite f is in P. The work is to check, for each class, stability under composition and base change, and when the diagonal is in P. A morphism is separated if its diagonal is a closed immersion, and closed immersions are proper. A morphism is quasi-separated, by definition, if its diagonal is quasi-compact.
+
+**Paper or page:** [Morphisms of Schemes, Lemma 29.42.7](https://stacks.math.columbia.edu/tag/01W6), [Schemes, Lemma 26.21.14](https://stacks.math.columbia.edu/tag/03GI). It says: “Suppose given a commutative diagram of schemes … with Y separated over S. If X → S is universally closed, then the morphism X → Y is universally closed. If X is proper over S, then the morphism X → Y is proper.”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 01W6 (Morphisms of Schemes, Lemma 29.42.7)](https://stacks.math.columbia.edu/tag/01W6)
+- [The Stacks Project Authors, The Stacks Project, Tag 03GI (Schemes, Lemma 26.21.14)](https://stacks.math.columbia.edu/tag/03GI)
+
+### Finite modules make a finite morphism closed with finite fibres
+
+**Remember:** Over each affine open set Spec R, the source is Spec A with A a finitely generated R-module.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms), 13B21. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Spec R is the space of prime ideals of a ring R with its sheaf of rings, and an affine open set of a scheme is an open subscheme of this form. A morphism of schemes f : X → S is finite if, for every affine open set Spec R of S, the preimage is an affine open set Spec A and A is a finitely generated R-module. For example Spec k\[x\] → Spec k\[t\] with t ↦ x² is finite, because k\[x\] = k\[t\] ⊕ k\[t\]x.
+
+**Problem.** A finite morphism f : X → S sends closed sets to closed sets, and the fibre f⁻¹(s) over each point s of S is a finite set. Both facts stay true after every base change, that is, for X ×<sub>S</sub> S′ → S′ with any morphism S′ → S, because a base change of a finite morphism is finite.
+
+**How the definition helps.** The module condition turns both claims into algebra over one affine open set Spec R with preimage Spec A. The fibre over s is Spec(A ⊗<sub>R</sub> κ(s)), where κ(s) is the residue field at s. This ring has finite dimension over a field, so it is Artinian and has finitely many prime ideals (our own account of the fibre). For closedness, every element of A is a root of a monic polynomial over R, and the going up theorem shows that the image of a closed set is closed. The work is in these two facts of commutative algebra. Finite fibres alone are not enough (our own remark): the inclusion of the punctured line Spec k\[x, 1/x\] in the line Spec k\[x\] has fibres of at most one point, but k\[x, 1/x\] is not a finitely generated k\[x\]-module, and the image is not closed.
+
+**Wikipedia:** [Finite morphism](https://en.wikipedia.org/wiki/Finite_morphism). It says: “Finite morphisms are closed, hence (because of their stability under base change) proper. This follows from the going up theorem of Cohen-Seidenberg in commutative algebra.”
+
+**Paper or page:** [Morphisms of Schemes, Lemma 29.45.10](https://stacks.math.columbia.edu/tag/02NU), [Morphisms of Schemes, Definition 29.45.1](https://stacks.math.columbia.edu/tag/01WH). It says: “A finite morphism is quasi-finite.”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 01WH (Morphisms of Schemes, Definition 29.45.1)](https://stacks.math.columbia.edu/tag/01WH)
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
+### Finite presentation lets a morphism from a limit of affine schemes start at a finite stage
+
+**Remember:** Locally, finitely many variables and finitely many equations over the base.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms), 13E15, 18A30. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Spec R is the space of prime ideals of a ring R with its sheaf of rings. A morphism of schemes f : X → S is locally of finite presentation if, for every affine open set Spec A of X that maps into an affine open set Spec R of S, the R-algebra A is isomorphic to R\[x₁, …, xₙ\]/(f₁, …, fₘ): finitely many variables and finitely many equations. Locally of finite type asks only for finitely many variables.
+
+**Problem.** Let (Tᵢ) be a directed inverse system of affine schemes Tᵢ = Spec Bᵢ over S, and let T = Spec B be its limit, where B is the colimit of the rings Bᵢ. A morphism f : X → S is locally of finite presentation exactly when, for every such system, each morphism T → X over S comes from a morphism Tᵢ → X over S for some i, and two morphisms Tᵢ → X that agree on T agree on some later Tⱼ. In symbols, Mor<sub>S</sub>(T, X) = colim Mor<sub>S</sub>(Tᵢ, X).
+
+**How the definition helps.** The definition makes one direction short when X = Spec A and S = Spec R (our own account). A morphism Spec B → X over S is a map of R-algebras A → B, that is, n elements of B that satisfy the m equations. The n elements come from one Bᵢ, and each equation, true in B, is already true in some later Bⱼ. The work is the converse, with gluing for a general X: one writes A as a directed colimit of finitely presented R-algebras, and the identity of A then factors through one of them (our own summary). Finitely many variables are not enough: let R = k\[x₁, x₂, …\], A = R/(x₁, x₂, …) and Bᵢ = R/(x₁, …, xᵢ). The colimit of the Bᵢ is A, but the identity of A comes from no Bᵢ, because xᵢ₊₁ is not zero in Bᵢ.
+
+**Paper or page:** [Limits of Schemes, Proposition 32.6.1](https://stacks.math.columbia.edu/tag/01ZC), [Morphisms of Schemes, Definition 29.22.1](https://stacks.math.columbia.edu/tag/01TP). It says: “The following are equivalent: (1) The morphism f is locally of finite presentation. (2) For any directed set I, and any inverse system (Tᵢ, fᵢᵢ′) of S-schemes over I with each Tᵢ affine, we have Mor<sub>S</sub>(limᵢ Tᵢ, X) = colimᵢ Mor<sub>S</sub>(Tᵢ, X)”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 01ZC (Limits of Schemes, Proposition 32.6.1)](https://stacks.math.columbia.edu/tag/01ZC)
+- [A. Grothendieck and J. Dieudonné, Éléments de géométrie algébrique IV: Étude locale des schémas et des morphismes de schémas, Troisième partie, Publ. Math. IHÉS 28 (1966) 5–255](https://doi.org/10.1007/BF02684343)
+
+### Finitely generated algebras make 'locally of finite type' pass from g∘f to f
+
+**Remember:** Over affine open sets, each ring of the source is a finitely generated algebra over the ring of the base.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms), 13E15. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Spec R is the space of prime ideals of a ring R with its sheaf of rings. A morphism of schemes f : X → S is locally of finite type if, for every affine open set Spec A of X that f maps into an affine open set Spec R of S, the ring A is a finitely generated R-algebra: a quotient of a polynomial ring R\[x₁, …, xₙ\]. The morphism is of finite type if it is also quasi-compact: the preimage of each affine open set of S is a finite union of affine open sets.
+
+**Problem.** Let f : X → Y and g : Y → S be morphisms of schemes. If the composite g∘f is locally of finite type, then f is locally of finite type. There is no condition on g.
+
+**How the definition helps.** With rings the proof is one line (our own account). Take affine open sets Spec A in X, Spec B in Y and Spec R in S, each mapped into the next, so that the ring maps are R → B → A. Elements that generate A as an R-algebra also generate A as a B-algebra, because B only adds coefficients. Such sets Spec A cover X. The work is the lemma that the definition can be tested on one affine open cover (Stacks Lemma 29.15.2). For 'of finite type' the theorem holds when g is quasi-separated, which means that the diagonal Y → Y ×<sub>S</sub> Y is quasi-compact (our own remark, from Stacks Lemma 26.21.14). The definition excludes Spec k(x) → Spec k, since the field k(x) of rational functions is not a finitely generated k-algebra.
+
+**Paper or page:** [Morphisms of Schemes, Lemma 29.15.8](https://stacks.math.columbia.edu/tag/01T8), [Morphisms of Schemes, Lemma 29.15.2](https://stacks.math.columbia.edu/tag/01T2), [Schemes, Lemma 26.21.14](https://stacks.math.columbia.edu/tag/03GI). It says: “Let X → Y be a morphism of schemes over a base scheme S. If X is locally of finite type over S, then X → Y is locally of finite type.”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 01T8 (Morphisms of Schemes, Lemma 29.15.8)](https://stacks.math.columbia.edu/tag/01T8)
+
+### For a quasi-compact morphism, the image is closed exactly when it is stable under specialization
+
+**Remember:** The preimage of each affine open set is a finite union of affine open sets.
+
+*Rules out counterexamples.* MSC 14A15 (Schemes and morphisms), 54D30. arXiv math.AG. Level 3: graduate.
+
+**Definition.** A space is quasi-compact if every open cover of it has a finite subcover. A morphism of schemes f : X → S is quasi-compact if the preimage of every quasi-compact open subset of S is quasi-compact. An affine open set is an open subset isomorphic to Spec A, the space of prime ideals of a ring A. It is enough that the preimage of each set in one affine open cover of S is a finite union of affine open sets.
+
+**Problem.** Let f : X → S be a quasi-compact morphism of schemes. A point t is a specialization of a point s if t lies in the closure of {s}. Then f(X) is closed in S exactly when it contains every specialization of each of its points. This fails without quasi-compactness: the disjoint union of the schemes Spec 𝔽<sub>p</sub> over all primes p maps onto the set of closed points of Spec ℤ. This set contains its specializations and is not closed.
+
+**How the definition helps.** Quasi-compactness reduces the theorem to one ring map. A closed set always contains the specializations of its points. For the converse, one may take S = Spec A. Then X is a finite union of affine open sets Spec B<sub>i</sub>. Let B be the product of the rings B<sub>i</sub>, and let I be the kernel of A → B. The closure of f(X) is V(I), the set of primes that contain I. Each prime 𝔭 in V(I) contains a prime 𝔮 that is minimal among the primes that contain I. Since A/I → B is injective, 𝔮 is in the image, so 𝔭 is a specialization of a point of the image (our own account of the proof). The work is the fact that an injective ring map hits every minimal prime.
+
+**Paper or page:** [Schemes, Lemma 26.19.7](https://stacks.math.columbia.edu/tag/05JL), [Schemes, Lemma 26.19.2](https://stacks.math.columbia.edu/tag/01K4), [Commutative Algebra, Lemma 10.30.5](https://stacks.math.columbia.edu/tag/00FK). It says: “Let f : X → S be a quasi-compact morphism of schemes. The following are equivalent (1) f(X) ⊂ S is closed, and (2) f(X) ⊂ S is stable under specialization.”
+
+**Sources:** none listed.
+
+### For a quasi-compact morphism, the underlying set of the scheme-theoretic image is the closure of the image
+
+**Remember:** The smallest closed subscheme of the target that the morphism factors through.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms). arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let f: X → Y be a morphism of schemes. The scheme-theoretic image of f is the smallest closed subscheme Z of Y such that f factors through Z. It always exists. Write Spec A for the scheme of a ring A, whose points are the prime ideals of A; its closed subschemes are the Spec A/J for ideals J. For the map Spec B → Spec A given by a ring map A → B with kernel I, the scheme-theoretic image is Spec A/I. The scheme-theoretic closure of an open subscheme U of X is the scheme-theoretic image of U → X.
+
+**Problem.** Let f: X → Y be quasi-compact: the preimage of every affine open set is a finite union of affine open sets. Then the scheme-theoretic image Z is defined by the sheaf of ideals of the functions on Y that pull back to zero on X. For every open set V of Y, the part of Z in V is the scheme-theoretic image of f⁻¹(V) → V. The set f(X) is dense in Z, so the underlying set of Z is the closure of f(X).
+
+**How the definition helps.** The definition is a universal property, so for affine schemes it is read off from rings. The map A → B factors through A/J exactly when J lies in the kernel I, so Spec A/I is the smallest choice, and the closure of the image of Spec B is the set of primes that contain I (our own). The work is to glue. When f is quasi-compact, the functions that pull back to zero form a sheaf of ideals that on each affine open set comes from one ideal of its ring, so the local answers agree. Without quasi-compactness the set claim fails. Map the disjoint union of the schemes Spec k\[x\]/(xⁿ), for all n ≥ 1, to the line Spec k\[x\]. The image is the origin alone. But a polynomial that is zero in every k\[x\]/(xⁿ) is zero, so the scheme-theoretic image is the whole line (our own example).
+
+**Paper or page:** [Morphisms of Schemes, Lemma 29.6.3](https://stacks.math.columbia.edu/tag/01R8), [Morphisms of Schemes, Definition 29.6.2](https://stacks.math.columbia.edu/tag/01R7). It says: “If f is quasi-compact then … the image f(X) ⊂ Z is a dense subset of Z, in other words the morphism X → Z is dominant”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 01R8 (Morphisms of Schemes, Lemma 29.6.3)](https://stacks.math.columbia.edu/tag/01R8)
+
+### Geometric connectedness keeps a product with a connected scheme connected
+
+**Remember:** X stays connected after every extension of the base field.
+
+*Rules out counterexamples.* MSC 14A15 (Schemes and morphisms), 14G27. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let X be a scheme over a field k, that is, a scheme with a morphism to Spec k. For a field extension K of k, the base change X<sub>K</sub> is the fibre product X ×<sub>k</sub> Spec K; when X is Spec A, the space of prime ideals of a k-algebra A, it is Spec(A ⊗<sub>k</sub> K). The scheme X is geometrically connected over k if X<sub>K</sub> is connected for every field extension K of k. A connected space is not empty, by convention.
+
+**Problem.** Let X be geometrically connected over k, and let Y be any scheme over k. Then the projection X ×<sub>k</sub> Y → Y gives a bijection between the connected components of X ×<sub>k</sub> Y and those of Y. In particular X ×<sub>k</sub> Y is connected when Y is connected. It is not enough that X is connected: Spec ℂ is connected, but Spec ℂ ×<sub>ℝ</sub> Spec ℂ is Spec(ℂ × ℂ), which is two points.
+
+**How the definition helps.** The fibre of the projection over a point y of Y is X ×<sub>k</sub> Spec κ(y), the base change of X to the residue field κ(y), and κ(y) is a field extension of k. So each fibre is connected by the definition. The definition asks for every extension so that it covers the residue fields of every Y. The projection is also onto and open, because every scheme over a field stays open over it after every base change (our own account of the Stacks proof). An open map onto Y with connected fibres gives a bijection of connected components. The work is the openness of the projection.
+
+**Paper or page:** [Varieties, Lemma 33.7.4](https://stacks.math.columbia.edu/tag/0385), [Varieties, Definition 33.7.1](https://stacks.math.columbia.edu/tag/0362). It says: “Assume X is geometrically connected over k. Then the projection morphism p : X ×<sub>k</sub> Y ⟶ Y induces a bijection between connected components.”
+
+**Sources:**
+
+- [A. Grothendieck and J. Dieudonné, Éléments de géométrie algébrique IV: Étude locale des schémas et des morphismes de schémas, Seconde partie, Publications Mathématiques de l'IHÉS 24 (1965) 5–231](https://doi.org/10.1007/BF02684322)
 
 ### Geometric integrality keeps products integral
 
@@ -648,6 +1219,24 @@
 
 - [The Stacks Project Authors, The Stacks Project, Tag 01WM (Morphisms, Lemma 29.44.7)](https://stacks.math.columbia.edu/tag/01WM)
 
+### Local maps on stalks give maps of residue fields and cotangent spaces
+
+**Remember:** A local stalk map sends functions that vanish to functions that vanish.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14A15 (Schemes and morphisms), 13H99. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A ringed space is a topological space X with a sheaf of commutative rings O<sub>X</sub>. It is locally ringed when every stalk O<sub>X,x</sub> (the ring of germs of functions near x) is a local ring, a ring with exactly one maximal ideal m<sub>x</sub>. The residue field is κ(x) = O<sub>X,x</sub>/m<sub>x</sub>, and the value g(x) of a germ g is its image in κ(x). A morphism of locally ringed spaces is a continuous map f: X → Y with a map of sheaves of rings from O<sub>Y</sub> to the pushforward of O<sub>X</sub>, such that each stalk map is local: it sends m<sub>f(x)</sub> into m<sub>x</sub>.
+
+**Problem.** Let f: X → Y be a morphism of locally ringed spaces, let x be a point of X and let y = f(x). Then f gives a field map κ(y) → κ(x) and a map m<sub>y</sub>/m<sub>y</sub>² → m<sub>x</sub>/m<sub>x</sub>² of cotangent spaces. A germ g at y has value 0 at y exactly when its pullback has value 0 at x.
+
+**How the definition helps.** The local condition is exactly what makes these maps exist. The stalk map sends m<sub>y</sub> into m<sub>x</sub>, so it passes to the quotients κ(y) → κ(x) and m<sub>y</sub>/m<sub>y</sub>² → m<sub>x</sub>/m<sub>x</sub>² (our own). A map of fields is injective, so g(y) ≠ 0 forces the pullback to have nonzero value at x (our own). For a morphism of ringed spaces only, this fails. Send the one point of Spec ℚ to the closed point of Spec ℤ₍ₚ₎, with the inclusion ℤ₍ₚ₎ → ℚ as stalk map. The function p vanishes at the closed point, its pullback p in ℚ does not vanish, and no ring map from the residue field 𝔽ₚ to ℚ exists (our own). The work goes into showing that the spaces one meets are locally ringed, first Spec of a ring, whose stalks are the localizations at prime ideals (our own).
+
+**Wikipedia:** [Ringed space](https://en.wikipedia.org/wiki/Ringed_space). It says: “Locally ringed spaces have just enough structure to allow the meaningful definition of tangent spaces.”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
 ### Local maps on stalks make morphisms into Spec A equal ring maps
 
 **Remember:** Local stalk maps recover the image prime by pulling back the maximal ideal.
@@ -665,6 +1254,194 @@
 **Sources:**
 
 - [The Stacks Project Authors, The Stacks Project, Tag 01I1 (Schemes, Lemma 26.6.4)](https://stacks.math.columbia.edu/tag/01I1)
+
+### Measuring fibre dimension at points of the source makes it upper semicontinuous
+
+**Remember:** Take the fibre through the point x and measure its dimension near x.
+
+*Makes the theorem clean to state or prove.* MSC 14A15 (Schemes and morphisms), 14D06. arXiv math.AG. Level 3: graduate.
+
+**Definition.** The dimension of a topological space is the largest n for which there is a chain Z<sub>0</sub> ⊂ Z<sub>1</sub> ⊂ … ⊂ Z<sub>n</sub> of distinct irreducible closed subsets. The dimension at a point x, written dim<sub>x</sub>, is the smallest dimension of an open neighbourhood of x. Let f: X → S be a morphism of schemes and x a point of X over s. The fibre X<sub>s</sub> is X ×<sub>S</sub> Spec κ(s), where κ(s) is the residue field of s; its points are the points of X over s. The local dimension of the fibre at x is dim<sub>x</sub>(X<sub>s</sub>), measured at a point of X, not of S.
+
+**Problem.** Let f: X → S be locally of finite type: locally Spec B → Spec A with B a finitely generated A-algebra, where Spec A is the space of prime ideals of A. Then for every n ≥ 0 the points x with dim<sub>x</sub>(X<sub>s</sub>) ≤ n, where s = f(x), form an open set of X (Chevalley). So the local fibre dimension jumps up only on closed sets. For the map (x, y) ↦ (x, xy) of the plane over a field, it is 1 on the line x = 0 and 0 elsewhere.
+
+**How the definition helps.** The theorem holds because the dimension is measured at points of the source. On the target the fibre dimension behaves worse (our own example). The fibre over (a, b) is one point when a ≠ 0, the line x = 0 when a = b = 0, and empty when a = 0 and b ≠ 0. So the points with a nonempty fibre form a set that is neither open nor closed. The work is Chevalley's proof, Theorem 13.1.3 in the third part of EGA IV.
+
+**Paper or page:** [Morphisms of Schemes, Lemma 29.29.4](https://stacks.math.columbia.edu/tag/02FZ). It says: “Assume f is locally of finite type. The set U<sub>n</sub> = {x ∈ X ∣ dim<sub>x</sub> X<sub>f(x)</sub> ≤ n} is open in X.”
+
+**Sources:**
+
+- [A. Grothendieck and J. Dieudonné, Éléments de géométrie algébrique IV: Étude locale des schémas et des morphismes de schémas, Troisième partie, Publications Mathématiques de l'IHÉS 28 (1966) 5–255](https://doi.org/10.1007/BF02684343)
+
+### Nagata rings make normalization finite, and the property passes to finitely generated algebras
+
+**Remember:** Noetherian, and for each prime 𝔭 the integral closure of A/𝔭 in every finite extension of its fraction field is a finite module.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms), 13F40, 13B22. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A domain R is Japanese if, for every finite extension L of its fraction field, the integral closure of R in L is a finitely generated R-module. The integral closure is the set of elements of L that are roots of monic polynomials over R. A ring A is a Nagata ring if it is Noetherian and A/𝔭 is Japanese for every prime ideal 𝔭. A scheme is Nagata if every point has an affine open neighbourhood Spec A, the scheme of prime ideals of A, with A a Nagata ring.
+
+**Problem.** Let X be a Nagata scheme. Then its normalization X′ → X is a finite morphism: over each affine open set Spec A of X, the ring of X′ is a finitely generated A-module. A finitely generated algebra over a Nagata ring is again a Nagata ring (Nagata). So every scheme locally of finite type over a field, over ℤ or over a complete Noetherian local ring is Nagata, and its normalization is finite.
+
+**How the definition helps.** For an integral Nagata scheme the ring of X′ over Spec A is the integral closure of A in its fraction field, so the finiteness is the definition, used for the prime ideal 0. In general the normalization is built from the irreducible components, which on Spec A are the Spec A/𝔭 for the minimal primes 𝔭, and the definition covers each one (our own summary). The work went into Nagata's theorem on finitely generated algebras (Proposition 10.162.15 of the source). Asking the condition of every quotient A/𝔭 and every finite extension L is what lets it pass to such algebras (our own reading). The class excludes Noetherian domains whose normalization is not finite. In characteristic p the source gives a ring A\[f\] that is finite over a discrete valuation ring A and whose integral closure is not a finite module (Example 10.162.17).
+
+**Paper or page:** [Morphisms of Schemes, Lemma 29.55.11](https://stacks.math.columbia.edu/tag/035S), [Morphisms of Schemes, Lemma 29.18.2](https://stacks.math.columbia.edu/tag/035B), [Properties of Schemes, Definition 28.13.1](https://stacks.math.columbia.edu/tag/033S). It says: “Let X be a Nagata scheme. The normalization ν : X<sup>ν</sup> → X is a finite morphism.”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 035S (Morphisms of Schemes, Lemma 29.55.11)](https://stacks.math.columbia.edu/tag/035S)
+- [The Stacks Project Authors, The Stacks Project, Tag 035B (Morphisms of Schemes, Lemma 29.18.2)](https://stacks.math.columbia.edu/tag/035B)
+
+### On a normal scheme, codimension-one local rings are discrete valuation rings, so functions have orders of vanishing
+
+**Remember:** Every local ring is a domain that contains each fraction that is a root of a monic polynomial over it.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms), 13F30, 13B22. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A scheme X is normal if every local ring 𝒪<sub>X,x</sub> is a normal domain: a domain that contains every element of its fraction field that is a root of a monic polynomial with coefficients in the domain. A discrete valuation ring is a Noetherian local domain whose maximal ideal is generated by one nonzero element π. Each nonzero element of its fraction field is uπⁿ for one integer n and one unit u, and n is the order of the element.
+
+**Problem.** Let X be a normal scheme that is integral (reduced and irreducible) and locally Noetherian (covered by affine open sets with Noetherian rings). Let Z be an irreducible closed subset of codimension 1, and z the point whose closure is Z. Then 𝒪<sub>X,z</sub> is a discrete valuation ring whose fraction field is the function field K of X. So every nonzero f in K has an order of vanishing ord<sub>Z</sub>(f) in ℤ, with ord<sub>Z</sub>(fg) = ord<sub>Z</sub>(f) + ord<sub>Z</sub>(g), and ord<sub>Z</sub>(f) ≥ 0 exactly when f is defined on an open set that contains z.
+
+**How the definition helps.** The ring 𝒪<sub>X,z</sub> is a normal domain by definition, it is Noetherian, and its dimension is the codimension of Z, which is 1. The quoted lemma says that such a ring is a discrete valuation ring. The work is to find one generator of the maximal ideal 𝔪. Take a nonzero a in 𝔪. Because the dimension is 1, some b outside (a) has b𝔪 inside (a). If (b/a)𝔪 lay in 𝔪, then b/a would be a root of a monic polynomial, so it would lie in the ring, which is false. So (b/a)𝔪 is the whole ring, and a/b generates 𝔪 (our own sketch). The curve y² = x³ is excluded: at the origin y/x has square x but is not in the local ring (our own example).
+
+**Paper or page:** [Commutative Algebra, Lemma 10.119.7](https://stacks.math.columbia.edu/tag/00PD), [Properties of Schemes, Definition 28.7.1](https://stacks.math.columbia.edu/tag/033I). It says: “Let A be a ring. The following are equivalent. The ring A is a discrete valuation ring. … The ring A is a Noetherian local normal domain of dimension 1.”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 00PD (Commutative Algebra, Lemma 10.119.7)](https://stacks.math.columbia.edu/tag/00PD)
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
+### On a quasi-compact and quasi-separated scheme, sections where f is invertible are global sections with f inverted
+
+**Remember:** Two affine open sets meet in a finite union of affine open sets.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms), 14F06. arXiv math.AG. Level 3: graduate.
+
+**Definition.** A morphism of schemes X → S is quasi-separated if its diagonal X → X ×<sub>S</sub> X is quasi-compact: the preimage of every quasi-compact open set is quasi-compact. Here X ×<sub>S</sub> X is the fibre product, whose morphisms from a scheme T are the pairs of morphisms T → X that agree in S. A scheme X is quasi-separated if X → Spec ℤ is. An equivalent test: any two affine open sets of X meet in a finite union of affine open sets. An affine open set is an open subset isomorphic to Spec A, the space of prime ideals of a ring A.
+
+**Problem.** Let X be a quasi-compact and quasi-separated scheme, f a global section of 𝒪<sub>X</sub>, and X<sub>f</sub> the open set where f is invertible. Let ℱ be a quasi-coherent sheaf on X, a sheaf of 𝒪<sub>X</sub>-modules that comes from an A-module on each affine open set Spec A. Then the natural map Γ(X, ℱ)\[1/f\] → Γ(X<sub>f</sub>, ℱ) is an isomorphism.
+
+**How the definition helps.** The test by affine open sets gives exactly the finite covers that the proof needs. Cover X by finitely many affine open sets U<sub>i</sub>, and cover each U<sub>i</sub> ∩ U<sub>j</sub> by finitely many affine open sets U<sub>ijk</sub>. Then Γ(X, ℱ) is the kernel of a map between two finite products of modules. Inverting f keeps kernels and finite products, and on an affine open set it gives the sections where f is invertible. So it turns this kernel into the same kernel for X<sub>f</sub> (our own account of the proof). The work is the affine case and the match between the two forms of the definition (Schemes, Lemma 26.21.6). Quasi-separated excludes two copies of Spec K\[x<sub>1</sub>, x<sub>2</sub>, …\], for a field K, glued outside the origin: the two copies meet in a set that is not quasi-compact.
+
+**Wikipedia:** [Quasi-separated morphism](https://en.wikipedia.org/wiki/Quasi-separated_morphism). It says: “More precisely X consists of two copies of Spec K\[x<sub>1</sub>,x<sub>2</sub>,....\] glued together by identifying the nonzero points in each copy.”
+
+**Paper or page:** [Properties of Schemes, Lemma 28.18.1](https://stacks.math.columbia.edu/tag/01P7), [Schemes, Definition 26.21.3](https://stacks.math.columbia.edu/tag/01KK), [Schemes, Lemma 26.21.6](https://stacks.math.columbia.edu/tag/01KO). It says: “Let X be a scheme. Let f ∈ Γ(X, 𝒪<sub>X</sub>). … If X is quasi-compact and quasi-separated, the canonical map Γ(X, 𝒪<sub>X</sub>)<sub>f</sub> ⟶ Γ(X<sub>f</sub>, 𝒪<sub>X</sub>) is an isomorphism. Moreover, if ℱ is a quasi-coherent sheaf of 𝒪<sub>X</sub>-modules the map Γ(X, ℱ)<sub>f</sub> ⟶ Γ(X<sub>f</sub>, ℱ) is an isomorphism.”
+
+**Sources:**
+
+- [A. Grothendieck and J. Dieudonné, Éléments de géométrie algébrique IV: Étude locale des schémas et des morphismes de schémas, Première partie, Publ. Math. IHÉS 20 (1964)](https://doi.org/10.1007/BF02684747)
+
+### One cover by spectra of Noetherian rings makes every affine open set Noetherian
+
+**Remember:** Each point has an affine open neighbourhood Spec R with R Noetherian.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms), 13E05. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A ring is Noetherian if each of its ideals is generated by finitely many elements. An affine open set of a scheme X is an open subset isomorphic to Spec R, the space of prime ideals of a ring R with its sheaf of functions. The scheme X is locally Noetherian if every point has an affine open neighbourhood Spec R with R Noetherian. It is Noetherian if it is also quasi-compact, that is, if finitely many such sets cover it.
+
+**Problem.** Let X be a locally Noetherian scheme. Then for every affine open set U of X the ring 𝒪<sub>X</sub>(U) is Noetherian. In particular, Spec A is a locally Noetherian scheme exactly when A is a Noetherian ring.
+
+**How the definition helps.** One cover is enough, so the definition is easy to check: projective n-space over a Noetherian ring R is covered by n + 1 copies of Spec R\[x<sub>1</sub>, …, x<sub>n</sub>\]. The proof rests on two facts about a ring A. First, if A is Noetherian, so is A\[1/f\], the ring in which f is inverted. Second, if f<sub>1</sub>, …, f<sub>n</sub> generate the unit ideal and every A\[1/f<sub>i</sub>\] is Noetherian, then A is Noetherian: finitely many elements of an ideal I that generate it in every A\[1/f<sub>i</sub>\] generate I. An affine open set Spec A of X is covered by finitely many sets D(f), where f does not vanish, that are such sets both in Spec A and in some Spec R with R Noetherian. Then the two facts apply (our own account of the proof). The work is the second fact. The underlying space does not decide the property: for a field k and A = k\[x<sub>1</sub>, x<sub>2</sub>, …\]/(all products x<sub>i</sub> x<sub>j</sub>), Spec A is one point and A is not Noetherian (our own).
+
+**Paper or page:** [Properties of Schemes, Lemma 28.5.2](https://stacks.math.columbia.edu/tag/01OW), [Properties of Schemes, Definition 28.5.1](https://stacks.math.columbia.edu/tag/01OV). It says: “Let X be a scheme. The following are equivalent: (1) The scheme X is locally Noetherian. (2) For every affine open U ⊂ X the ring 𝒪<sub>X</sub>(U) is Noetherian.”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
+### Open and closed subsets of a scheme match the idempotent global functions
+
+**Remember:** Connected means no split into two disjoint nonempty open pieces, so 0 and 1 are the only idempotent functions.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms), 54D05, 13A15. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A scheme is connected if its underlying space is nonempty and is not the union of two disjoint nonempty open subsets. An idempotent of a ring is an element e with e² = e; 0 and 1 are always idempotents. The ring here is Γ(X, 𝒪<sub>X</sub>), the ring of global sections of the structure sheaf, that is, of functions defined on all of X.
+
+**Problem.** For every scheme X, the idempotents of Γ(X, 𝒪<sub>X</sub>) correspond one to one to the subsets of X that are both open and closed: e corresponds to the set where e is invertible. So a nonempty scheme X is connected exactly when 0 and 1 are the only idempotents of Γ(X, 𝒪<sub>X</sub>). For Spec A, the space of prime ideals of a ring A, this says that Spec A is the union of two disjoint nonempty open subsets exactly when A is a product of two nonzero rings.
+
+**How the definition helps.** The sheaf property makes both directions short. If U is open and closed, the function 1 on U and the function 0 on its complement glue to a global section e with e² = e. Conversely, let e be an idempotent. A local ring has only the idempotents 0 and 1, because e(1 − e) = 0 and one of e and 1 − e is a unit. So the germ of e at each point is 0 or 1, and X is the disjoint union of the open set where it is 1 and the open set where it is 0. These two sets determine e (our own account for a general scheme; the quoted lemma is the case of Spec R). For Spec A the work is the theorem that the global sections of its structure sheaf are A itself. A proof inside the ring A must instead lift an idempotent from A modulo its nilpotent elements (our own).
+
+**Paper or page:** [Commutative Algebra, Lemma 10.21.3](https://stacks.math.columbia.edu/tag/00EE), [Commutative Algebra, Lemma 10.21.4](https://stacks.math.columbia.edu/tag/00EF). It says: “For each U ⊂ Spec(R) which is open and closed there exists a unique idempotent e ∈ R such that U = D(e). This induces a 1-1 correspondence between open and closed subsets U ⊂ Spec(R) and idempotents e ∈ R.”
+
+**Sources:** none listed.
+
+### Over a field, catenary chains give dim Z + codim(Z, X) = dim X
+
+**Remember:** Between two irreducible closed subsets, every maximal chain has the same length.
+
+*Rules out counterexamples. Confidence: medium.* MSC 14A15 (Schemes and morphisms), 13C15. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A closed subset is irreducible if it is nonempty and is not the union of two smaller closed subsets. A chain from T to T′ is a sequence T = T<sub>0</sub> ⊊ T<sub>1</sub> ⊊ … ⊊ T<sub>e</sub> = T′ of irreducible closed subsets, of length e. It is maximal if nothing fits between two of its members. A scheme is catenary if, for all irreducible closed T ⊆ T′, the chains from T to T′ have bounded length and all maximal ones have the same length. A locally Noetherian scheme S is universally catenary if every scheme locally of finite type over S is catenary.
+
+**Problem.** Every scheme locally of finite type over a field k is catenary. If such a scheme X is irreducible and Z is an irreducible closed subset of X, then dim Z + codim(Z, X) = dim X. Here dim is the largest length of a chain of irreducible closed subsets, and codim(Z, X) is the largest length of a chain that starts at Z.
+
+**How the definition helps.** Catenary makes codimensions add: codim(Z, Z″) = codim(Z, Z′) + codim(Z′, Z″) for Z ⊆ Z′ ⊆ Z″. For the formula, join a longest chain inside Z to a longest chain from Z up to X. Neither part can be refined or extended, so the result is a maximal chain of X, and by the quoted lemma it has length dim X (the joining step is our own). The work is that lemma, which rests on Noether normalization (our own). Catenary alone does not give the formula: Spec R\[t\], for a discrete valuation ring R, is catenary and fails it (our own). Nagata built Noetherian local rings that are not catenary, and one that is catenary but not universally catenary.
+
+**Wikipedia:** [Catenary ring](https://en.wikipedia.org/wiki/Catenary_ring). It says: “It is delicate to construct examples of Noetherian rings that are not universally catenary.”
+
+**Paper or page:** [Varieties, Lemma 33.20.3](https://stacks.math.columbia.edu/tag/0A21), [Topology, Definition 5.11.4](https://stacks.math.columbia.edu/tag/02I1), [Topology, Lemma 5.11.6](https://stacks.math.columbia.edu/tag/02I6), [Morphisms of Schemes, Definition 29.17.1](https://stacks.math.columbia.edu/tag/02J8), [Morphisms of Schemes, Lemma 29.17.5](https://stacks.math.columbia.edu/tag/02JB), [Examples, Section 110.19](https://stacks.math.columbia.edu/tag/02JE). It says: “Let k be a field. Let X be a locally algebraic k-scheme. … For X irreducible any chain of irreducible closed subsets can be extended to a maximal chain and all maximal chains of irreducible closed subsets have length equal to dim(X).”
+
+**Sources:** none listed.
+
+### Points of a fibre product with values in T are pairs, but its underlying set is not a set of pairs
+
+**Remember:** A morphism to X ×<sub>S</sub> Y is a pair of morphisms to X and to Y that agree in S.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms), 18A30. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let X → S and Y → S be morphisms of schemes. The fibre product X ×<sub>S</sub> Y is a scheme with morphisms to X and to Y that have the same composite to S. It is universal: for every scheme T, each pair of morphisms T → X and T → Y with the same composite to S comes from exactly one morphism T → X ×<sub>S</sub> Y. For affine schemes, Spec A ×<sub>Spec R</sub> Spec B = Spec(A ⊗<sub>R</sub> B), where Spec A is the space of prime ideals of a ring A.
+
+**Problem.** Write X(T) for the set of morphisms T → X. Then (X ×<sub>S</sub> Y)(T) is the set of pairs in X(T) × Y(T) with the same image in S(T). But the underlying set of X ×<sub>S</sub> Y is not the set of pairs of points with the same image in S: Spec ℂ has one point, and Spec ℂ ×<sub>ℝ</sub> Spec ℂ has two. The points over x ∈ X and y ∈ Y with common image s match the prime ideals of κ(x) ⊗<sub>κ(s)</sub> κ(y), where κ(x) is the residue field at x.
+
+**How the definition helps.** The first statement is the universal property read on sets, so it needs no proof. For the example, ℂ ⊗<sub>ℝ</sub> ℂ = ℂ\[t\]/(t² + 1) = ℂ × ℂ, a ring with two prime ideals (our own computation). For the points, take T = Spec K for a field K (our own sketch). A morphism Spec K → X is a point x with a field map κ(x) → K. So a morphism Spec K → X ×<sub>S</sub> Y is a pair x, y over one s with a ring map κ(x) ⊗<sub>κ(s)</sub> κ(y) → K, and its kernel is a prime ideal. The work is the existence of X ×<sub>S</sub> Y: one glues the schemes Spec(A ⊗<sub>R</sub> B) and checks that the result is universal.
+
+**Wikipedia:** [Fiber product of schemes](https://en.wikipedia.org/wiki/Fiber_product_of_schemes). It says: “That is, a k-point of X ×<sub>Y</sub> Z can be identified with a pair of k-points of X and Z that have the same image in Y. This is immediate from the universal property of the fiber product of schemes.”
+
+**Paper or page:** [Schemes, Lemma 26.17.5](https://stacks.math.columbia.edu/tag/01JT). It says: “Points z of X ×<sub>S</sub> Y are in bijective correspondence to quadruples (x, y, s, 𝔭) where x ∈ X, y ∈ Y, s ∈ S are points with f(x) = s, g(y) = s and 𝔭 is a prime ideal of the ring κ(x) ⊗<sub>κ(s)</sub> κ(y).”
+
+**Sources:**
+
+- [A. Grothendieck, Éléments de géométrie algébrique (rédigés avec la collaboration de J. Dieudonné): I. Le langage des schémas, Publ. Math. IHÉS 4 (1960) 5–228](https://doi.org/10.1007/BF02684778)
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
+### Points with values in rings determine a scheme and its morphisms
+
+**Remember:** A T-valued point of X is a morphism T → X, and the functor of points sends T to the set of them.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms), 18F20. arXiv math.AG, math.CT. Level 3: graduate.
+
+**Definition.** Let X be a scheme. For a scheme T, a T-valued point of X is a morphism of schemes T → X, and X(T) is the set of these points. A morphism T′ → T sends X(T) to X(T′) by composition. This rule is the functor of points of X. For an affine scheme T = Spec R, the space of prime ideals of a commutative ring R, one writes X(R). For example, if X = Spec ℤ\[x₁, …, xₙ\]/(f₁, …, fₘ), then X(R) is the set of solutions of f₁ = ⋯ = fₘ = 0 in Rⁿ.
+
+**Problem.** Let X and Y be schemes. Suppose that for each commutative ring R there is a map X(R) → Y(R), and that these maps are compatible with all ring homomorphisms R → R′. Then they come from exactly one morphism of schemes X → Y. So X and Y are isomorphic exactly when their functors on rings are isomorphic.
+
+**How the definition helps.** With all schemes T as tests, the theorem is the Yoneda lemma: a compatible family of maps X(T) → Y(T) comes from one morphism X → Y, the image of the identity of X under X(X) → Y(X). So the definition of a point as a morphism makes that case formal. The work is to pass to affine tests (our own account of the standard proof). Every scheme T is covered by affine open sets, and morphisms of schemes glue: a morphism T → Y is the same as morphisms on the pieces that agree on the overlaps. So maps given on affine tests extend to all T in exactly one way. The underlying set alone does not determine a scheme: Spec ℚ and Spec ℝ each have one point (our own example).
+
+**Wikipedia:** [Functor represented by a scheme](https://en.wikipedia.org/wiki/Functor_represented_by_a_scheme). It says: “A scheme is determined up to isomorphism by its functor of points. This is a stronger version of the Yoneda lemma, which says that a X is determined by the map Hom(−,X) : Schemesᵒᵖ → Sets.”
+
+**Sources:**
+
+- [D. Eisenbud and J. Harris, The Geometry of Schemes, Graduate Texts in Mathematics 197, Springer, 2000](https://doi.org/10.1007/b97680)
+
+### Projective morphisms are proper because projective space over the integers is proper
+
+**Remember:** A closed subscheme of projective space over the base, or of a projective bundle over the base.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms), 14N05. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Projective n-space over a scheme S is ℙⁿ<sub>S</sub>, the product of S with projective n-space over the integers. In Hartshorne's book a morphism X → S is projective if it is a closed immersion X → ℙⁿ<sub>S</sub> followed by the projection to S, and quasi-projective if it is an open immersion followed by a projective morphism. Grothendieck and Dieudonné (in an equivalent form) and the Stacks Project allow more: X is a closed subscheme of a projective bundle ℙ(ℰ), where ℰ is a quasi-coherent sheaf on S that is locally generated by finitely many sections. If ℰ is free of rank n + 1, then ℙ(ℰ) is ℙⁿ<sub>S</sub>.
+
+**Problem.** A projective morphism is proper (separated, of finite type, and closed after every base change) under either definition. A morphism that is projective in Hartshorne's sense is projective in the other sense. The converse holds when S has an ample invertible sheaf ℒ, that is, a locally free sheaf of rank 1 such that S is quasi-compact and each point lies in an affine open set where some global section of some tensor power ℒⁿ does not vanish. For example, S can be affine.
+
+**How the definition helps.** Each definition reduces the theorem to one scheme (our own summary of the Stacks proof). A closed immersion is proper, a composite of proper morphisms is proper, and ℙⁿ<sub>S</sub> → S is a base change of projective space over the integers. For a bundle ℙ(ℰ), finitely many local generators of ℰ give a closed immersion of ℙ(ℰ) into projective space over a small open set of S, and properness can be tested on an open cover of S. The work is the properness of projective space over the integers (our own remark).
+
+**Wikipedia:** [Glossary of algebraic geometry](https://en.wikipedia.org/wiki/Glossary_of_algebraic_geometry). It says: “Both definitions coincide when X is affine or more generally if it is quasi-compact, separated and admits an ample sheaf, e.g. if X is an open subscheme of a projective space ℙⁿ<sub>A</sub> over a ring A.”
+
+**Paper or page:** [Morphisms of Schemes, Definition 29.44.1](https://stacks.math.columbia.edu/tag/01W8), [Morphisms of Schemes, Lemma 29.44.5](https://stacks.math.columbia.edu/tag/01WC), [Morphisms of Schemes, Lemma 29.44.16](https://stacks.math.columbia.edu/tag/087S), [Morphisms of Schemes, Definition 29.41.1](https://stacks.math.columbia.edu/tag/01VW). It says: “We say f is projective if X is isomorphic as an S-scheme to a closed subscheme of a projective bundle ℙ(ℰ) for some quasi-coherent, finite type 𝒪<sub>S</sub>-module ℰ. We say f is H-projective if there exists an integer n and a closed immersion X → ℙⁿ<sub>S</sub> over S.”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+- [A. Grothendieck and J. Dieudonné, Éléments de géométrie algébrique II: Étude globale élémentaire de quelques classes de morphismes, Publ. Math. IHÉS 8 (1961) 5–222](https://doi.org/10.1007/BF02699291)
 
 ### Proper quasi-finite maps are finite
 
@@ -700,6 +1477,43 @@
 
 - [The Stacks Project Authors, The Stacks Project, Tag 01LC (Schemes, Lemma 26.24.1)](https://stacks.math.columbia.edu/tag/01LC)
 
+### Quasi-finite separated morphisms are open parts of finite morphisms
+
+**Remember:** Of finite type, with finitely many points in every fibre.
+
+*Makes the theorem clean to state or prove.* MSC 14A15 (Schemes and morphisms), 14B25. arXiv math.AG. Level 3: graduate.
+
+**Definition.** A morphism of schemes f : X → S is quasi-finite if it is of finite type and every fibre f⁻¹(s) is a finite set. Finite type means that the preimage of each affine open set Spec R of S is a finite union of affine open sets Spec A, with each A a finitely generated R-algebra. A finite morphism asks more: the preimage of Spec R is one affine open set Spec A, and A is a finitely generated R-module.
+
+**Problem.** Let f : X → S be quasi-finite and separated, which means that the diagonal X → X ×<sub>S</sub> X is a closed immersion. Let S be quasi-compact and quasi-separated: a finite union of affine open sets, and any two affine open sets of S meet in a finite union of affine open sets. Then f = π∘j, where j : X → T is a quasi-compact open immersion and π : T → S is finite. This is Zariski's main theorem in Grothendieck's form.
+
+**How the definition helps.** The definition is what lets the theorem be stated: it names the morphisms that look finite when one counts the points of each fibre. A quasi-compact open immersion and a finite morphism are quasi-finite, and so is π∘j (our own remark). The theorem says that, over such a base, every separated quasi-finite morphism has this form. The definition gives no help with the proof, which is long. For the punctured line Spec k\[x, 1/x\] → Spec k\[x\], which is quasi-finite and not finite, T is the line. Separatedness is needed (our own remark): the line with a doubled origin is quasi-finite over the line and not separated, but every open subscheme of a finite S-scheme T is separated over S.
+
+**Paper or page:** [More on Morphisms, Lemma 37.43.3](https://stacks.math.columbia.edu/tag/05K0), [Morphisms of Schemes, Lemma 29.21.10](https://stacks.math.columbia.edu/tag/02NH). It says: “Assume f is quasi-finite and separated and assume that S is quasi-compact and quasi-separated. Then there exists a factorization … where j is a quasi-compact open immersion and π is finite.”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 05K0 (More on Morphisms, Lemma 37.43.3)](https://stacks.math.columbia.edu/tag/05K0)
+- [A. Grothendieck and J. Dieudonné, Éléments de géométrie algébrique IV: Étude locale des schémas et des morphismes de schémas, Quatrième partie, Publ. Math. IHÉS 32 (1967) 5–361](https://doi.org/10.1007/BF02732123)
+
+### Rational points over k are sections, and for affine equations they are the solutions in kⁿ
+
+**Remember:** A k-rational point is a point with residue field k, or equally a morphism Spec k → X over k.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms), 14G05. arXiv math.AG. Level 3: graduate.
+
+**Definition.** A scheme over a scheme S is a scheme X with a morphism X → S, the structure morphism. A scheme over a field k is a scheme over Spec k, the scheme with one point and ring k. Then each residue field κ(x) of X contains k. A k-rational point of X is a point x with κ(x) = k. Equally, it is a morphism Spec k → X over k, that is, a section of the structure morphism: its composite with X → Spec k is the identity.
+
+**Problem.** Let X = Spec k\[x₁, …, xₙ\]/(f₁, …, fₘ), the closed subscheme of affine n-space over k cut out by f₁, …, fₘ. Its k-rational points match the points a of kⁿ with f₁(a) = ⋯ = fₘ(a) = 0, through the maximal ideal (x₁ − a₁, …, xₙ − aₙ). The other points of X are not solutions in kⁿ: over ℝ, the ideal (x² + 1) is a closed point of the affine line with residue field ℂ.
+
+**How the definition helps.** Morphisms of affine schemes are ring homomorphisms in the other direction. So a section Spec k → X is a homomorphism of k-algebras k\[x₁, …, xₙ\]/(f₁, …, fₘ) → k. Such a homomorphism is a choice of images a₁, …, aₙ of the variables with every fⱼ(a) = 0. With the definition by sections the theorem is this one step (our own wording). The work is the match of the two definitions. A morphism Spec k → X is a point x with a field map κ(x) → k. A map κ(x) → k that fixes k exists exactly when κ(x) = k, and then it is unique. The definition by sections also works over every base S.
+
+**Wikipedia:** [Rational point](https://en.wikipedia.org/wiki/Rational_point). It says: “Then a k-point of X means a section of this morphism, that is, a morphism a: Spec(k) → X such that the composition fa is the identity on Spec(k).”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
 ### Separated and proper morphisms use the diagonal in the product of schemes
 
 **Remember:** A closed diagonal makes limits unique; universal closedness makes them exist.
@@ -718,6 +1532,170 @@
 
 - [Alexander Grothendieck, Éléments de géométrie algébrique II: Étude globale élémentaire de quelques classes de morphismes, Publ. Math. IHÉS 8 (1961) 5–222](http://www.numdam.org/item?id=PMIHES_1961__8__5_0)
 
+### Spec of the pushed-forward functions factors a proper morphism into connected fibres and a finite morphism
+
+**Remember:** Stein factorization passes through S′, whose ring over each affine open set of S is the ring of functions on its preimage in X.
+
+*Makes the theorem clean to state or prove.* MSC 14A15 (Schemes and morphisms), 14D06. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let f: X → S be a proper morphism of schemes: separated, of finite type, and closed after every base change. The pushforward f∗𝒪<sub>X</sub> is the sheaf of rings on S whose sections over an open set U are the functions on f⁻¹(U). Its relative spectrum S′ is the scheme over S that, over each affine open set Spec A of S, is Spec of the ring of functions on the preimage of Spec A in X. The Stein factorization of f is X → S′ → S. Write f′: X → S′ and π: S′ → S for its two morphisms.
+
+**Problem.** Let S be a locally Noetherian scheme and let f: X → S be a proper morphism. Then π: S′ → S is finite, f′: X → S′ is proper with f′∗𝒪<sub>X</sub> = 𝒪<sub>S′</sub>, and every fibre of f′ is connected, also after every extension of the residue field. So the points of S′ over a point s of S match the connected components of the fibre of f over s.
+
+**How the definition helps.** The equality f′∗𝒪<sub>X</sub> = 𝒪<sub>S′</sub> holds by construction, because S′ is built from the functions on X. The work is in two theorems. The finiteness theorem for proper morphisms says that f∗𝒪<sub>X</sub> is coherent when S is locally Noetherian, and this makes π finite. Zariski's connectedness theorem, proved with the theorem on formal functions, says that a proper morphism f′ with f′∗𝒪<sub>X</sub> = 𝒪<sub>S′</sub> has connected fibres. Without the Noetherian condition, π is only integral (Stacks tag 03H2). A simple case (our own): for X the disjoint union of two copies of S, the scheme S′ is X, and π is the finite morphism X → S.
+
+**Wikipedia:** [Stein factorization](https://en.wikipedia.org/wiki/Stein_factorization). It says: “By construction, f′∗𝒪<sub>X</sub> = 𝒪<sub>S′</sub>. One then uses the theorem on formal functions to show that the last equality implies f′ has connected fibers.”
+
+**Sources:**
+
+- [The Stacks Project, Tag 03H0 (More on Morphisms, Theorem 37.53.4)](https://stacks.math.columbia.edu/tag/03H0)
+- [A. Grothendieck, Éléments de géométrie algébrique (rédigés avec la collaboration de J. Dieudonné): III. Étude cohomologique des faisceaux cohérents, Première partie, Publ. Math. IHÉS 11 (1961) 5–167](https://doi.org/10.1007/BF02684273)
+
+### Surjectivity on points survives every base change, and injectivity does not
+
+**Remember:** Every point of the target is the image of a point of the source.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms). arXiv math.AG. Level 3: graduate.
+
+**Definition.** A morphism of schemes f : X → S is surjective if it is surjective on underlying points. The base change of f along a morphism T → S is the projection X ×<sub>S</sub> T → T. Here X ×<sub>S</sub> T is the fibre product, whose morphisms from a scheme W are the pairs of morphisms W → X and W → T that agree in S. Its points are not the pairs of points. For x in X and t in T over the same point s of S, with residue fields κ(x), κ(t) and κ(s), the points over x and t are the prime ideals of the ring κ(x) ⊗<sub>κ(s)</sub> κ(t).
+
+**Problem.** The base change of a surjective morphism is surjective. The base change of an injective morphism need not be injective: Spec ℂ → Spec ℝ is a bijection of one-point spaces, and its base change along itself is Spec(ℂ ⊗<sub>ℝ</sub> ℂ) → Spec ℂ, where the source has two points.
+
+**How the definition helps.** The description of the points does the work. The ring κ(x) ⊗<sub>κ(s)</sub> κ(t) is a tensor product of two nonzero vector spaces over a field, so it is not zero and has a prime ideal. This gives the quoted lemma. Now let f be surjective and t a point of T. Choose x in X over the image of t in S, and take a point over x and t (our own account of the proof). The same ring can have several primes: ℂ ⊗<sub>ℝ</sub> ℂ ≅ ℂ × ℂ has two. So surjective is the same as universally surjective, and injective is not the same as universally injective. Closed is not kept either: the affine line Spec k\[x\] → Spec k is closed, and its base change along itself, the projection of the plane to a line, sends the closed curve xy = 1 onto the line minus the origin (our own).
+
+**Paper or page:** [Morphisms of Schemes, Lemma 29.9.3](https://stacks.math.columbia.edu/tag/0495), [Morphisms of Schemes, Lemma 29.9.4](https://stacks.math.columbia.edu/tag/01S1), [Morphisms of Schemes, Example 29.9.5](https://stacks.math.columbia.edu/tag/0496), [Schemes, Lemma 26.17.5](https://stacks.math.columbia.edu/tag/01JT). It says: “Let X and Y be schemes over a base scheme S. Given points x ∈ X and y ∈ Y, there is a point of X ×<sub>S</sub> Y mapping to x and y under the projections if and only if x and y lie above the same point of S.”
+
+**Sources:** none listed.
+
+### Taking closed subschemes of open subschemes makes every diagonal an immersion
+
+**Remember:** An immersion is a closed immersion into an open subscheme.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms), 14E25. arXiv math.AG. Level 3: graduate.
+
+**Definition.** An open immersion is an isomorphism onto an open subscheme. A closed immersion is an isomorphism onto a closed subscheme; locally it is Spec(A/I) → Spec A, where Spec A is the space of prime ideals of a ring A. An immersion, or locally closed immersion, is a closed immersion followed by an open immersion.
+
+**Problem.** Let X → S be any morphism of schemes. The fibre product X ×<sub>S</sub> X is the scheme whose points with values in a scheme T are the pairs of T-valued points of X with the same image in S. The diagonal Δ : X → X ×<sub>S</sub> X, x ↦ (x, x), is an immersion. So X → S is separated, which means that Δ is a closed immersion, exactly when the set Δ(X) is closed.
+
+**How the definition helps.** The proof gives a closed immersion into an open subscheme, which is this definition (our own summary of the Stacks proof). Take affine open sets U = Spec A of X and V = Spec R of S with U mapped into V. Then U ×<sub>V</sub> U = Spec(A ⊗<sub>R</sub> A) is open in X ×<sub>S</sub> X, and its preimage under Δ is U. On U, Δ comes from the multiplication map A ⊗<sub>R</sub> A → A, which is onto, so U → U ×<sub>V</sub> U is a closed immersion. So Δ is a closed immersion into the union of the sets U ×<sub>V</sub> U, which is open. An immersion with closed image is a closed immersion (Stacks Lemma 26.10.4). The work is the construction of fibre products. For the line with a doubled origin over a field, Δ(X) is not closed. Hartshorne and Liu take the other order, an open subscheme of a closed subscheme. The two orders agree when the immersion is quasi-compact.
+
+**Wikipedia:** [Glossary of algebraic geometry](https://en.wikipedia.org/wiki/Glossary_of_algebraic_geometry). It says: “However, the two definitions are equivalent when f is quasi-compact.”
+
+**Paper or page:** [Schemes, Lemma 26.21.2](https://stacks.math.columbia.edu/tag/01KJ), [Schemes, Definition 26.10.2](https://stacks.math.columbia.edu/tag/01IO), [Schemes, Lemma 26.10.4](https://stacks.math.columbia.edu/tag/01IQ), [Morphisms of Schemes, Lemma 29.3.2](https://stacks.math.columbia.edu/tag/01QV). It says: “Let X be a scheme over S. The diagonal morphism Δ<sub>X/S</sub> is an immersion.”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 01KJ (Schemes, Lemma 26.21.2)](https://stacks.math.columbia.edu/tag/01KJ)
+- [A. Grothendieck and J. Dieudonné, Éléments de géométrie algébrique I: Le langage des schémas, Publ. Math. IHÉS 4 (1960) 5–228](https://doi.org/10.1007/BF02684778)
+
+### The charts of Proj are affine, and a Veronese subring gives the same Proj
+
+**Remember:** Proj S is the homogeneous primes that do not contain S₊, with the degree zero fractions a/fⁿ as functions on D₊(f).
+
+*True by definition.* MSC 14A15 (Schemes and morphisms), 13A02. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let S = S₀ ⊕ S₁ ⊕ S₂ ⊕ ⋯ be a graded ring, and let S₊ be the ideal S₁ ⊕ S₂ ⊕ ⋯. An element is homogeneous if it lies in one S<sub>d</sub>, and an ideal is homogeneous if homogeneous elements generate it. As a set, Proj S is the set of homogeneous prime ideals of S that do not contain S₊. For a homogeneous f of positive degree, D₊(f) is the set of these primes that do not contain f. The sets D₊(f) are a base of the topology. The functions on D₊(f) are the ring S<sub>(f)</sub> of fractions a/fⁿ with a homogeneous of degree n·deg f, the degree zero part of S with f inverted.
+
+**Problem.** Proj S is a scheme, and each D₊(f) is an affine open set, isomorphic to Spec S<sub>(f)</sub>, the space of prime ideals of S<sub>(f)</sub>. For d ≥ 1, let S<sup>(d)</sup> be the Veronese subring, the sum of the S<sub>nd</sub> over n ≥ 0. Then Proj S and Proj S<sup>(d)</sup> are isomorphic in a canonical way, so Proj S does not determine S.
+
+**How the definition helps.** Only fractions of degree zero are functions, so only the rings S<sub>(f)</sub> enter the definition. The main check is commutative algebra: 𝔭 ↦ 𝔭S<sub>f</sub> ∩ S<sub>(f)</sub> is a homeomorphism from D₊(f) to Spec S<sub>(f)</sub>. For the Veronese subring, f and f<sup>d</sup> give the same set D₊, and a/fⁿ = a·f<sup>n(d−1)</sup>/(f<sup>d</sup>)ⁿ, whose numerator has degree a multiple of d. So S and S<sup>(d)</sup> give the same rings of functions, and the charts agree (our own account). For example, projective space ℙⁿ over a field k is Proj k\[x₀, …, xₙ\], with charts D₊(xᵢ) = Spec k\[x₀/xᵢ, …, xₙ/xᵢ\].
+
+**Paper or page:** [Constructions, Lemma 27.8.7](https://stacks.math.columbia.edu/tag/01MB), [Constructions, Lemma 27.11.8](https://stacks.math.columbia.edu/tag/0B5J). It says: “The locally ringed space Proj(S) is a scheme. The standard opens D₊(f) are affine opens.”
+
+**Sources:**
+
+- [A. Grothendieck, Éléments de géométrie algébrique (rédigés avec la collaboration de J. Dieudonné): II. Étude globale élémentaire de quelques classes de morphismes, Publ. Math. IHÉS 8 (1961) 5–222](https://doi.org/10.1007/BF02699291)
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
+### The cocycle condition lets schemes be glued, and the gluing maps decide the result
+
+**Remember:** Glue X<sub>i</sub> to X<sub>j</sub> along open sets by isomorphisms that compose correctly on triple overlaps.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms). arXiv math.AG. Level 3: graduate.
+
+**Definition.** Gluing data for schemes are: schemes X<sub>i</sub>; for each pair i, j an open subscheme U<sub>ij</sub> of X<sub>i</sub>, with U<sub>ii</sub> = X<sub>i</sub>; and isomorphisms φ<sub>ij</sub>: U<sub>ij</sub> → U<sub>ji</sub>. Two conditions must hold for all i, j, k. First, φ<sub>ij</sub> maps U<sub>ij</sub> ∩ U<sub>ik</sub> onto U<sub>ji</sub> ∩ U<sub>jk</sub>. Second, the cocycle condition: φ<sub>ik</sub> = φ<sub>jk</sub> ∘ φ<sub>ij</sub> on U<sub>ij</sub> ∩ U<sub>ik</sub>.
+
+**Problem.** Gluing data give a scheme X with open immersions ψ<sub>i</sub>: X<sub>i</sub> → X whose images cover X, such that ψ<sub>i</sub>(U<sub>ij</sub>) is the overlap of the images of X<sub>i</sub> and X<sub>j</sub>, and ψ<sub>j</sub> ∘ φ<sub>ij</sub> = ψ<sub>i</sub> on U<sub>ij</sub>. The scheme X with the maps ψ<sub>i</sub> is unique up to a unique isomorphism. The gluing maps decide the result. Glue two affine lines Spec k\[t\] and Spec k\[u\] over a field k along the complements of the origin. The rule u = 1/t gives the projective line, and the rule u = t gives the affine line with a doubled origin.
+
+**How the definition helps.** The cocycle condition is exactly what makes 'x is glued to φ<sub>ij</sub>(x)' an equivalence relation on the disjoint union of the X<sub>i</sub> (our own reading of the proof). The case i = j = k gives φ<sub>ii</sub> = identity, so the relation is reflexive. The case k = i gives φ<sub>ji</sub> ∘ φ<sub>ij</sub> = identity, so it is symmetric. The general case gives transitivity. So the quotient space exists, each X<sub>i</sub> is open in it, and the structure sheaves glue in the same way. Uniqueness holds because a morphism from X is the same as morphisms from the X<sub>i</sub> that agree under the φ<sub>ij</sub>. Little work is left: a space covered by open pieces that are schemes is a scheme. The doubled origin shows that gluing can produce a scheme that is not separated.
+
+**Wikipedia:** [Gluing schemes](https://en.wikipedia.org/wiki/Gluing_schemes). It says: “So, geometrically, Z is obtained by identifying two parallel lines except the origin; i.e., it is an affine line with the doubled origin.”
+
+**Paper or page:** [Schemes, Lemma 26.14.2](https://stacks.math.columbia.edu/tag/01JC), [Schemes, Lemma 26.14.1](https://stacks.math.columbia.edu/tag/01JB). It says: “In Lemma 26.14.1 above, assume that all X<sub>i</sub> are schemes. Then the resulting locally ringed space X is a scheme.”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
+### The fibre product with Spec κ(s) has the points of the preimage and also records multiplicity
+
+**Remember:** The fibre over s is the morphism pulled back to the residue field of s: X<sub>s</sub> = X ×<sub>S</sub> Spec κ(s).
+
+*Makes the theorem clean to state or prove.* MSC 14A15 (Schemes and morphisms), 14D06. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let f: X → S be a morphism of schemes and s a point of S. The residue field κ(s) is the local ring 𝒪<sub>S,s</sub> divided by its maximal ideal. The fibre of f over s is the fibre product X<sub>s</sub> = X ×<sub>S</sub> Spec κ(s), the universal scheme with maps to X and to Spec κ(s) that agree in S. Here Spec A is the space of prime ideals of a ring A. If s is a prime ideal 𝔭 of A for an open set Spec A of S, and Spec B is an open set of X over it, the fibre meets Spec B in Spec(B ⊗<sub>A</sub> κ(s)).
+
+**Problem.** The projection X<sub>s</sub> → X is a homeomorphism from X<sub>s</sub> onto the preimage f⁻¹(s), with the subspace topology. The fibre holds more than this set. Take the morphism Spec k\[x\] → Spec k\[t\] with t ↦ x², over a field k in which 2 ≠ 0. Its fibre over t = 1 is two points. Its fibre over t = 0 is Spec k\[x\]/(x²): one point, whose ring has dimension 2 over k.
+
+**How the definition helps.** The fibre product makes the fibre a scheme with its own ring of functions, so nilpotent functions make sense on it. The homeomorphism is a calculation with prime ideals (our own account). The ring B ⊗<sub>A</sub> κ(s) is B with the elements of A outside 𝔭 inverted, divided by 𝔭, and its prime ideals match the prime ideals of B over 𝔭. The work is the existence of fibre products. In the example, k\[x\]/(x²) records that two points have come together (our own).
+
+**Paper or page:** [Schemes, Lemma 26.18.5](https://stacks.math.columbia.edu/tag/01K1), [Schemes, Definition 26.18.4](https://stacks.math.columbia.edu/tag/01K0). It says: “In both cases these diagrams induce fibre squares of topological spaces and in particular, the top horizontal arrow is a homeomorphism onto its image.”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
+### The irreducible components of Spec A are the minimal primes, and they cover Spec A for every ring
+
+**Remember:** A component is an irreducible subset that no larger irreducible subset contains.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms), 13A15. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A topological space is irreducible if it is nonempty and is not the union of two closed subsets that are both smaller than the space. An irreducible component of a space X is a maximal irreducible subset of X: one that no larger irreducible subset contains. The definition does not ask for finitely many components.
+
+**Problem.** Every irreducible component of a space is closed, and every space is the union of its irreducible components, even when there are infinitely many. In Spec A, the space of prime ideals of a ring A, the irreducible components are exactly the sets V(𝔭) of primes that contain 𝔭, for 𝔭 a minimal prime ideal of A. So every prime ideal of every ring contains a minimal prime ideal.
+
+**How the definition helps.** Maximal is the word that Zorn's lemma can use. The union of a chain of irreducible subsets is irreducible. So every irreducible subset, and in particular every point, lies in a maximal one. The closure of an irreducible subset is irreducible, so a maximal one is closed (our own account of the proof). In Spec A the irreducible closed subsets are the sets V(𝔭), and V(𝔭) ⊆ V(𝔮) exactly when 𝔮 ⊆ 𝔭, so the largest sets belong to the smallest primes. The work is Zorn's lemma and this match. A definition by a decomposition into finitely many pieces needs a Noetherian space. For a field k and A = k\[x<sub>1</sub>, x<sub>2</sub>, …\]/(x<sub>i</sub> x<sub>j</sub> for i ≠ j), Spec A has infinitely many components, one affine line for each i (our own).
+
+**Paper or page:** [Topology, Lemma 5.8.3](https://stacks.math.columbia.edu/tag/004W), [Commutative Algebra, Lemma 10.26.1](https://stacks.math.columbia.edu/tag/00ES), [Topology, Definition 5.8.1](https://stacks.math.columbia.edu/tag/004V). It says: “Let X be a topological space. … Any irreducible subset of X is contained in an irreducible component of X. Every point of X is contained in some irreducible component of X, in other words, X is the union of its irreducible components.”
+
+**Sources:** none listed.
+
+### The points of the spectrum of the local ring at x are exactly the generizations of x
+
+**Remember:** y specializes to x when x lies in the closure of y; in Spec A the prime gets larger.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms), 13B30, 54D10. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let x and y be points of a topological space. Then x is a specialization of y, and y is a generization of x, if x lies in the closure of the set {y}. One writes y ⇝ x. The Stacks Project says generalization for generization. In Spec A, the space of prime ideals of a ring A, the closure of a prime 𝔮 is the set of primes that contain 𝔮. So 𝔮 ⇝ 𝔭 exactly when 𝔮 ⊆ 𝔭.
+
+**Problem.** Let x be a point of a scheme X, and let 𝒪<sub>X,x</sub> be the local ring at x, the ring of germs of functions at x. The canonical morphism Spec 𝒪<sub>X,x</sub> → X is one-to-one, and its image is exactly the set of generizations of x.
+
+**How the definition helps.** The definition is topological, and the closure formula in Spec A turns it into inclusion of primes. Every open set U that contains x contains every generization y of x: otherwise the closed complement of U contains y, so it contains x. So one may replace X by an affine open neighbourhood of x, an open subset isomorphic to some Spec A. There x is a prime 𝔭, and 𝒪<sub>X,x</sub> is the localization of A at 𝔭, in which every element outside 𝔭 is inverted. The primes of this localization match one to one the primes of A that are contained in 𝔭, and these are the generizations of x (our own account of the proof). The work is this fact about the primes of a localization.
+
+**Paper or page:** [Schemes, Lemma 26.13.2](https://stacks.math.columbia.edu/tag/01J7), [Topology, Definition 5.19.1](https://stacks.math.columbia.edu/tag/0061). It says: “Let X be a scheme. Let x, x′ ∈ X be points of X. Then x′ ∈ X is a generalization of x if and only if x′ is in the image of the canonical morphism Spec(𝒪<sub>X,x</sub>) → X.”
+
+**Sources:** none listed.
+
+### Two morphisms to a separated scheme that agree on a scheme-theoretically dense open subscheme are equal
+
+**Remember:** A function on any open set V that is zero on U ∩ V is zero.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms). arXiv math.AG. Level 3: graduate.
+
+**Definition.** An open subscheme U of a scheme X is scheme-theoretically dense if, for every open set V of X, the restriction map 𝒪<sub>X</sub>(V) → 𝒪<sub>X</sub>(U ∩ V) is injective. The Stacks Project defines it in an equivalent form (Lemma 29.7.5 there): for every open V, the smallest closed subscheme of V through which U ∩ V → V factors, the scheme-theoretic closure, is V itself. Such a U is dense, and on a reduced scheme every dense open subscheme is scheme-theoretically dense.
+
+**Problem.** Let X and Y be schemes over S with Y → S separated: the diagonal Y → Y ×<sub>S</sub> Y is a closed immersion (an isomorphism onto a closed subscheme). Here the fibre product Y ×<sub>S</sub> Y is the scheme whose maps from a scheme T are the pairs of maps T → Y with the same composite to S. Let f and g be morphisms X → Y over S that agree on an open subscheme U whose scheme-theoretic closure is X, for example a scheme-theoretically dense one. Then f = g. Density of the set U is not enough when X is not reduced.
+
+**How the definition helps.** The proof compares closed subschemes. Because Y → S is separated, the locus where f and g agree is a closed subscheme E of X, the pullback of the diagonal along (f, g). U → X factors through E, so E contains the scheme-theoretic closure of U, which is X. So E = X and f = g. The work is to have E as a scheme and not only as a closed set. For the failure, let X be the scheme of k\[x,y\]/(xy, y²), a line with one extra nilpotent function y at the origin, and let U be the dense open set where x is invertible. The two maps to the affine line given by the ring maps from k\[t\] with t ↦ 0 and t ↦ y agree on U, because xy = 0 makes y zero there. They differ on X (our own example).
+
+**Paper or page:** [Morphisms of Schemes, Lemma 29.7.10](https://stacks.math.columbia.edu/tag/01RH), [Morphisms of Schemes, Definition 29.7.1](https://stacks.math.columbia.edu/tag/01RB), [Morphisms of Schemes, Lemma 29.7.5](https://stacks.math.columbia.edu/tag/01RE). It says: “Let U ⊂ X be an open subscheme such that f\|<sub>U</sub> = g\|<sub>U</sub>. If the scheme theoretic closure of U in X is X and Y → S is separated, then f = g.”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 01RH (Morphisms of Schemes, Lemma 29.7.10)](https://stacks.math.columbia.edu/tag/01RH)
+- [A. Grothendieck, Éléments de géométrie algébrique IV. Étude locale des schémas et des morphismes de schémas, Troisième partie, Publications Mathématiques de l'IHÉS 28 (1966)](https://doi.org/10.1007/BF02684343)
+
 ### Unique generic points match points with irreducible closed sets
 
 **Remember:** One irreducible closed set, one generic point, no more and no fewer.
@@ -733,6 +1711,46 @@
 **Wikipedia:** [Generic point](https://en.wikipedia.org/wiki/Generic_point). It says: “Oscar Zariski, a colleague of Weil's at São Paulo just after World War II, always insisted that generic points should be unique.”
 
 **Sources:** none listed.
+
+### Universal closedness makes global functions on a proper connected reduced scheme constant
+
+**Remember:** Separated, of finite type, and closed after every base change.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms), 14A10. arXiv math.AG. Level 3: graduate.
+
+**Definition.** A morphism of schemes f : X → S is proper if it is separated, of finite type and universally closed. Universally closed means that every base change X ×<sub>S</sub> S′ → S′ sends closed sets to closed sets. Separated means that the diagonal X → X ×<sub>S</sub> X is a closed immersion. Finite type means that the preimage of each affine open set Spec R of S is a finite union of affine open sets Spec A, with each A a finitely generated R-algebra. A scheme over a field k is proper if its morphism to Spec k is proper.
+
+**Problem.** Let k be an algebraically closed field. Let X be a scheme over k that is proper, connected and reduced (no nonzero nilpotent functions). Then every global function on X is constant: Γ(X, 𝒪<sub>X</sub>) = k.
+
+**How the definition helps.** A global function g is a morphism from X to the affine line over k, which is the projective line without the point ∞ (our own argument). The projective line is separated over k and X is proper over k, so the image of X in the projective line is closed (Stacks Lemma 29.42.7). The image is connected and misses ∞. A closed subset of the projective line, other than the whole line, is a finite set of closed points. So the image is one closed point. Since k is algebraically closed, this point is a number c in k. Then g − c vanishes at every point, so it is nilpotent on each affine open set. X is reduced, so g = c. The work is in Lemma 29.42.7, which uses universal closedness. The affine line is not proper: the projection of the plane to the y-axis is a base change of it, and the image of the closed set xy = 1 is not closed.
+
+**Paper or page:** [Varieties, Lemma 33.9.3](https://stacks.math.columbia.edu/tag/0BUG), [Morphisms of Schemes, Definition 29.42.1](https://stacks.math.columbia.edu/tag/01W1), [Morphisms of Schemes, Lemma 29.42.7](https://stacks.math.columbia.edu/tag/01W6). It says: “Let X be a proper scheme over k. (1) A = H⁰(X, 𝒪<sub>X</sub>) is a finite dimensional k-algebra, (2) A = ∏<sub>i = 1, …, n</sub> Aᵢ is a product of Artinian local k-algebras, one factor for each connected component of X, (3) if X is reduced, then A = ∏<sub>i = 1, …, n</sub> kᵢ is a product of fields, each a finite extension of k”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 0BUG (Varieties, Lemma 33.9.3)](https://stacks.math.columbia.edu/tag/0BUG)
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
+### Universal homeomorphisms are the integral, universally injective, surjective morphisms
+
+**Remember:** Still a homeomorphism after every base change.
+
+*Rules out counterexamples.* MSC 14A15 (Schemes and morphisms), 13B21. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A morphism of schemes f : X → Y is a universal homeomorphism if, for every morphism Y′ → Y, the base change X ×<sub>Y</sub> Y′ → Y′ is a homeomorphism of topological spaces. The word universal matters. Spec ℂ → Spec ℝ is a homeomorphism of one-point spaces, but its base change along itself is a map from a space with two points to a space with one point.
+
+**Problem.** A morphism f : X → Y is a universal homeomorphism exactly when it is integral, universally injective and surjective. Integral means that the preimage of each affine open set Spec R is an affine open set Spec A, and every element of A is a root of a monic polynomial over R. Universally injective means that every base change is one-to-one on points. Examples are X<sub>red</sub> → X, the closed subscheme cut out by the nilpotent functions, and the absolute Frobenius morphism of a scheme over the field with p elements, which is the identity on points and the p-th power map on functions.
+
+**How the definition helps.** The definition excludes morphisms like Spec ℂ → Spec ℝ, and it makes the class stable under base change at no cost. One direction is short: the three conditions are stable under base change, an integral morphism sends closed sets to closed sets, and a continuous closed bijection is a homeomorphism (our own summary of the Stacks proof). The other direction holds the work. A universal homeomorphism is universally closed by definition, and an integral morphism is the same as an affine, universally closed one, so the work is to show that f is affine (our own summary).
+
+**Wikipedia:** [Universal homeomorphism](https://en.wikipedia.org/wiki/Universal_homeomorphism). It says: “For example, an absolute Frobenius morphism is a universal homeomorphism.”
+
+**Paper or page:** [Morphisms of Schemes, Lemma 29.46.5](https://stacks.math.columbia.edu/tag/04DF), [Morphisms of Schemes, Definition 29.46.1](https://stacks.math.columbia.edu/tag/04DD). It says: “The following are equivalent: (1) f is a universal homeomorphism, and (2) f is integral, universally injective and surjective.”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 04DF (Morphisms of Schemes, Lemma 29.46.5)](https://stacks.math.columbia.edu/tag/04DF)
+- [A. Grothendieck and J. Dieudonné, Éléments de géométrie algébrique IV: Étude locale des schémas et des morphismes de schémas, Quatrième partie, Publ. Math. IHÉS 32 (1967) 5–361](https://doi.org/10.1007/BF02732123)
 
 ### Universally injective morphisms are those injective on field-valued points
 
@@ -854,6 +1872,44 @@
 
 - [Jochen Heinloth, Notes on differentiable stacks, Mathematisches Institut, Seminars, Universität Göttingen (2004–05) 1–32](https://math.nyu.edu/~tschinke/WS04/pdf/heinloth.pdf)
 
+### Regular local rings are domains, so the components of a regular scheme never cross
+
+**Remember:** At each point the maximal ideal needs only as many generators as the dimension of the local ring.
+
+*Rules out counterexamples.* MSC 14B05 (Singularities in algebraic geometry), 13H05, 14A15. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A Noetherian local ring R with maximal ideal 𝔪 and residue field κ = R/𝔪 is regular if 𝔪 can be generated by dim R elements. Equivalently, the κ-vector space 𝔪/𝔪², the cotangent space, has dimension dim R. Here dim R is the Krull dimension, the greatest length of a chain of prime ideals. A scheme is regular if it is locally Noetherian (covered by affine open sets with Noetherian rings) and all its local rings are regular.
+
+**Problem.** Every regular local ring is an integral domain. So a regular scheme is reduced (it has no nonzero nilpotent functions), two different irreducible components of it never meet, and a connected regular scheme is integral (reduced and irreducible).
+
+**How the definition helps.** The definition makes R look like the local ring of affine space at the origin, and the proof compares R with a polynomial ring. Let d = dim R. The graded ring built from the quotients 𝔪ⁿ/𝔪ⁿ⁺¹ is a polynomial ring in d variables over κ (Lemma 10.106.1 of the source). The powers of 𝔪 have intersection 0, so a nonzero a in R lies in some 𝔪ⁿ and not in 𝔪ⁿ⁺¹, and its class there is its leading form. If ab = 0 with a and b nonzero, two nonzero leading forms would have product 0 in a polynomial ring (our own summary). A point on two irreducible components has a local ring with two minimal primes, which is not a domain (our own). The work is the lemma on the graded ring. The crossing lines xy = 0 are excluded: at the origin the dimension is 1 and 𝔪/𝔪² has dimension 2.
+
+**Paper or page:** [Commutative Algebra, Lemma 10.106.2](https://stacks.math.columbia.edu/tag/00NP), [Properties of Schemes, Lemma 28.9.2](https://stacks.math.columbia.edu/tag/02IT), [Properties of Schemes, Lemma 28.7.7](https://stacks.math.columbia.edu/tag/033N). It says: “Any regular local ring is a domain.”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 00NP (Commutative Algebra, Lemma 10.106.2)](https://stacks.math.columbia.edu/tag/00NP)
+- [H. Matsumura, Commutative Ring Theory, Cambridge Studies in Advanced Mathematics 8, Cambridge University Press, 1987](https://doi.org/10.1017/CBO9781139171762)
+
+### The dual of 𝔪/𝔪² is at least as large as the dimension, with equality exactly at regular points
+
+**Remember:** A tangent vector at x is a linear map 𝔪/𝔪² → κ(x): it reads the linear part of each function that vanishes at x.
+
+*True by definition.* MSC 14B05 (Singularities in algebraic geometry), 13H05, 14A15. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let x be a point of a scheme X. The local ring 𝒪<sub>X,x</sub> has one maximal ideal 𝔪, the functions near x that vanish at x, and the residue field κ(x) = 𝒪<sub>X,x</sub>/𝔪. The quotient 𝔪/𝔪² is a vector space over κ(x) that keeps only the linear part of each such function. The Zariski tangent space at x is its dual, the space of κ(x)-linear maps 𝔪/𝔪² → κ(x). For the scheme f<sub>1</sub> = ⋯ = f<sub>r</sub> = 0 in affine n-space over a field k and a point with coordinates in k, it is the set of vectors in kⁿ that the gradient of every f<sub>i</sub> kills.
+
+**Problem.** At every point x of a locally Noetherian scheme, the dimension of the tangent space is at least the Krull dimension of 𝒪<sub>X,x</sub>, the greatest length of a chain of prime ideals. Equality holds exactly at the regular points, by the definition of regular. On the curve y² = x³ over a field, the tangent space at the origin has dimension 2, and the origin is the only point that is not regular.
+
+**How the definition helps.** By Nakayama's lemma, the dimension of 𝔪/𝔪² is the least number of generators of 𝔪, so the definition turns the claim into a count of generators (our own). Krull's height theorem says that a prime ideal that is minimal over r elements has height at most r. Applied to 𝔪, it gives the inequality (our own). The work is Krull's theorem. On the cusp, y² − x³ has no linear term, so x and y stay independent in 𝔪/𝔪² at the origin (our own). For a scheme over a field k, the other definition, by maps from Spec k\[ε\]/(ε²), gives the same space at the points with residue field k.
+
+**Wikipedia:** [Zariski tangent space](https://en.wikipedia.org/wiki/Zariski_tangent_space). It says: “If R is a Noetherian local ring, the dimension of the tangent space is at least the dimension of R”
+
+**Sources:**
+
+- [O. Zariski, The concept of a simple point of an abstract algebraic variety, Trans. Amer. Math. Soc. 62 (1947), 1–52](https://doi.org/10.1090/S0002-9947-1947-0021694-1)
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
 ### Nilpotents let tangent vectors be maps from the dual numbers
 
 **Remember:** A tangent vector is a point that remembers one first-order direction.
@@ -904,6 +1960,65 @@
 
 **Sources:** none listed.
 
+### A faithfully flat quasi-compact morphism gives its target the quotient topology
+
+**Remember:** Flat, and every point of the target is the image of a point.
+
+*Rules out counterexamples.* MSC 14B25 (Local structure of morphisms in algebraic geometry: étale, flat, etc.), 14A15, 13C11. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A morphism of schemes f: X → Y is faithfully flat if it is flat and onto. Flat means that each local ring 𝒪<sub>X,x</sub> is a flat module over 𝒪<sub>Y,f(x)</sub>: tensoring with it keeps injective maps injective. For Spec B → Spec A, where Spec A is the space of prime ideals of a ring A, this says that B is flat over A and M ⊗<sub>A</sub> B ≠ 0 for every nonzero A-module M. A morphism is quasi-compact if the preimage of every open set Spec A is a finite union of open sets of this form.
+
+**Problem.** Let f: X → Y be faithfully flat and quasi-compact. Then a subset T of Y is open exactly when f⁻¹(T) is open, so Y has the quotient topology of X. Quasi-compactness is needed. Let ℤ<sub>(p)</sub> be the ring of fractions with denominator prime to p, and let X be the disjoint union of the schemes Spec ℤ<sub>(p)</sub> for all primes p. Then X → Spec ℤ is flat and onto. The generic point has an open preimage, but it is not open in Spec ℤ.
+
+**How the definition helps.** Onto makes T the image of f⁻¹(T). Suppose that f⁻¹(T) is closed; the open case follows by complements. Let t′ lie in the closure of a point t of T, and pick x′ over t′. Going down for flat maps gives a point x over t with x′ in its closure. So x, and then x′, lie in f⁻¹(T), and T contains t′ (our own account). The restriction of f to the closed set f⁻¹(T) is again a quasi-compact morphism, and the image of a quasi-compact morphism is closed when it contains the closure of each of its points. Onto is also needed: the preimage of the origin in 𝔸¹ minus the origin is empty.
+
+**Wikipedia:** [Flat morphism](https://en.wikipedia.org/wiki/Flat_morphism). It says: “A morphism of schemes is called faithfully flat if it is both surjective and flat.”
+
+**Paper or page:** [Morphisms of Schemes, Lemma 29.26.12](https://stacks.math.columbia.edu/tag/02JY). It says: “Let f : X → Y be a quasi-compact, surjective, flat morphism. A subset T ⊂ Y is open (resp. closed) if and only f⁻¹(T) is open (resp. closed).”
+
+**Sources:**
+
+- [A. Grothendieck and J. Dieudonné, Éléments de géométrie algébrique IV: Étude locale des schémas et des morphismes de schémas, Seconde partie, Publications Mathématiques de l'IHÉS 24 (1965) 5–231](https://doi.org/10.1007/BF02684322)
+
+### A map from a connected scheme to a separated étale scheme is fixed by one geometric point
+
+**Remember:** Flat, locally of finite presentation, and every fibre is a disjoint union of spectra of finite separable field extensions.
+
+*Rules out counterexamples.* MSC 14B25 (Local structure of morphisms in algebraic geometry: étale, flat, etc.), 14F35, 14E20. arXiv math.AG. Level 3: graduate.
+
+**Definition.** A morphism of schemes f: X → S is étale if it is flat, locally of finite presentation, and its fibres are of a special kind. Flat: each local ring 𝒪<sub>X,x</sub> is a flat module over 𝒪<sub>S,f(x)</sub>. Locally of finite presentation: locally f is Spec R\[x<sub>1</sub>, …, x<sub>n</sub>\]/(h<sub>1</sub>, …, h<sub>m</sub>) → Spec R, where Spec R is the space of prime ideals of a ring R. Fibres: for each point s of S, the fibre X ×<sub>S</sub> Spec κ(s) is a disjoint union of spectra of finite separable field extensions of the residue field κ(s).
+
+**Problem.** Let X → S be étale and separated: the diagonal X → X ×<sub>S</sub> X is a closed immersion. Let Y be a connected scheme over S, and let f, g: Y → X be morphisms over S. Suppose that f and g agree at one geometric point y: Spec K → Y, with K an algebraically closed field, which means that f∘y = g∘y. Then f = g. So an automorphism of a connected, separated, étale S-scheme that fixes a geometric point is the identity.
+
+**How the definition helps.** The set where f and g agree is the preimage of the diagonal under (f, g): Y → X ×<sub>S</sub> X. The diagonal of an étale map is an open immersion, and that of a separated map is a closed immersion. So f and g agree on an open and closed subscheme of Y that contains the geometric point, and Y is connected (our own account). Agreeing at y means the same image point x and the same map κ(x) → κ(y), as in the quote. The work is the open diagonal, which needs only unramified: the fibre condition without flatness. With ramification it fails: over x ↦ x² on the affine line, 2 ≠ 0, the maps x ↦ ±x agree at 0.
+
+**Paper or page:** [Étale Morphisms of Schemes, Proposition 41.6.3](https://stacks.math.columbia.edu/tag/024V), [Morphisms of Schemes, Lemma 29.37.7](https://stacks.math.columbia.edu/tag/02GL). It says: “Assume (1) Y is connected (2) x = f(y) = g(y), and (3) the induced maps f<sup>♯</sup>, g<sup>♯</sup> : κ(x) → κ(y) on residue fields are equal. Then f = g.”
+
+**Sources:**
+
+- [A. Grothendieck and M. Raynaud, Revêtements étales et groupe fondamental (SGA 1), Lecture Notes in Mathematics 224, Springer, 1971](https://doi.org/10.1007/BFb0058656)
+- [A. Grothendieck and J. Dieudonné, Éléments de géométrie algébrique IV: Étude locale des schémas et des morphismes de schémas, Quatrième partie, Publications Mathématiques de l'IHÉS 32 (1967) 5–361](https://doi.org/10.1007/BF02732123)
+
+### Defining smooth morphisms by the Jacobian condition makes them étale over affine n-space
+
+**Remember:** Locally m variables and c equations with an invertible c × c Jacobian determinant, and m − c = n.
+
+*True by definition.* MSC 14B25 (Local structure of morphisms in algebraic geometry: étale, flat, etc.), 14A15. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Write Spec A for the space of prime ideals of a ring A. A morphism of schemes f: X → S is smooth of relative dimension n if every point of X has an open neighbourhood Spec B that maps into an open set Spec R of S, with B isomorphic as an R-algebra to R\[x<sub>1</sub>, …, x<sub>m</sub>\]/(f<sub>1</sub>, …, f<sub>c</sub>), where m − c = n and the determinant of the c × c matrix of partial derivatives of f<sub>1</sub>, …, f<sub>c</sub> by x<sub>1</sub>, …, x<sub>c</sub> is invertible in B. This is the Jacobian criterion used as a definition. A morphism is étale if it is smooth of relative dimension 0.
+
+**Problem.** Let f: X → S be smooth of relative dimension n. Then every point of X has an open neighbourhood U on which f is an étale morphism U → 𝔸ⁿ<sub>S</sub> followed by the projection 𝔸ⁿ<sub>S</sub> → S. Here 𝔸ⁿ<sub>S</sub> is affine n-space over S, which is Spec R\[t<sub>1</sub>, …, t<sub>n</sub>\] over each open set Spec R of S. So a smooth morphism has n local coordinates over the base, up to an étale morphism.
+
+**How the definition helps.** With the definition by equations, the proof reads the same presentation in a new way. Let R′ be the polynomial ring over R in the last n variables, x<sub>c+1</sub> to x<sub>m</sub>. Then B is R′\[x<sub>1</sub>, …, x<sub>c</sub>\]/(f<sub>1</sub>, …, f<sub>c</sub>), with c variables, c equations and the same invertible determinant. So Spec B → Spec R′ is étale, and Spec R′ is affine n-space over Spec R (our own account). Stacks defines smooth by the cotangent complex and proves that smooth maps are locally of this form, with Ω<sub>X/S</sub> free of rank m − c. The work is that proof.
+
+**Wikipedia:** [Smooth morphism](https://en.wikipedia.org/wiki/Smooth_morphism). It says: “Locally, f factors into X →ᵍ 𝔸ⁿ<sub>S</sub> → S where g is étale.”
+
+**Paper or page:** [Morphisms of Schemes, Definition 29.35.13](https://stacks.math.columbia.edu/tag/02G2), [Morphisms of Schemes, Lemma 29.37.21](https://stacks.math.columbia.edu/tag/054L), [Commutative Algebra, Definition 10.137.5](https://stacks.math.columbia.edu/tag/00T6). It says: “We say a morphism of schemes f : X → S is smooth of relative dimension d if f is smooth and Ω<sub>X/S</sub> is finite locally free of constant rank d.”
+
+**Sources:**
+
+- [A. Grothendieck and J. Dieudonné, Éléments de géométrie algébrique IV: Étude locale des schémas et des morphismes de schémas, Quatrième partie, Publications Mathématiques de l'IHÉS 32 (1967) 5–361](https://doi.org/10.1007/BF02732123)
+
 ### Defining smoothness by lifting makes base change stability automatic
 
 **Remember:** Lift across every affine nilpotent thickening and require local finite presentation.
@@ -940,6 +2055,24 @@
 
 - [Jean-Pierre Serre, Géométrie algébrique et géométrie analytique, Annales de l'Institut Fourier 6 (1956) 1–42](https://doi.org/10.5802/aif.59)
 
+### Flatness of local rings makes every generization in the base lift to the source
+
+**Remember:** Each local ring of the source is a flat module over the local ring below it.
+
+*True by definition.* MSC 14B25 (Local structure of morphisms in algebraic geometry: étale, flat, etc.), 13B21. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A module M over a ring A is flat if tensoring with M keeps injective maps of A-modules injective. A morphism of schemes f: X → S is flat if, for every point x of X, the local ring 𝒪<sub>X,x</sub> is a flat module over the local ring 𝒪<sub>S,f(x)</sub>. A point x′ is a generization of x if x lies in the closure of x′. In Spec A, the space of prime ideals of a ring A, this says that the prime ideal x′ is contained in the prime ideal x.
+
+**Problem.** Let f: X → S be flat, let x be a point of X, and let s′ be a generization of f(x). Then some generization x′ of x has f(x′) = s′. This is going down for flat maps. Flatness is needed: the inclusion of the origin into the affine line Spec k\[t\] over a field k is not flat, and no point maps to the generic point, which is a generization of the origin.
+
+**How the definition helps.** The definition and the theorem both speak about local rings. The generizations of x are the points of Spec 𝒪<sub>X,x</sub>, and those of s = f(x) are the points of Spec 𝒪<sub>S,s</sub>. So the theorem says that Spec 𝒪<sub>X,x</sub> → Spec 𝒪<sub>S,s</sub> is onto. The flat map 𝒪<sub>S,s</sub> → 𝒪<sub>X,x</sub> sends the maximal ideal into the maximal ideal, so it is faithfully flat: no nonzero module becomes zero after the tensor product. So for each prime ideal 𝔭 of 𝒪<sub>S,s</sub>, the ring 𝒪<sub>X,x</sub> ⊗ κ(𝔭) is not zero, and a prime ideal of it gives a point over 𝔭 (our own account). The other definition asks for flat rings on affine pieces. The work is the fact that a flat local map is faithfully flat.
+
+**Paper or page:** [Morphisms of Schemes, Lemma 29.26.9](https://stacks.math.columbia.edu/tag/03HV), [Morphisms of Schemes, Definition 29.26.1](https://stacks.math.columbia.edu/tag/01U3), [Commutative Algebra, Lemma 10.39.19](https://stacks.math.columbia.edu/tag/00HS). It says: “Let f : X → S be a flat morphism of schemes. Then generalizations lift along f, see Topology, Definition 5.19.4.”
+
+**Sources:**
+
+- [A. Grothendieck and J. Dieudonné, Éléments de géométrie algébrique IV: Étude locale des schémas et des morphismes de schémas, Seconde partie, Publications Mathématiques de l'IHÉS 24 (1965) 5–231](https://doi.org/10.1007/BF02684322)
+
 ### Open immersions are exactly the universally injective étale morphisms
 
 **Remember:** Étale and injective after every base change means an open subscheme.
@@ -957,6 +2090,27 @@
 **Sources:**
 
 - [The Stacks Project Authors, The Stacks Project, Tag 025G (Etale, Theorem 41.14.1)](https://stacks.math.columbia.edu/tag/025G)
+
+### Testing regularity after inseparable extensions makes smooth the same as regular over a perfect field
+
+**Remember:** A scheme of finite type over k is smooth when it stays regular after every extension of the field k.
+
+*Rules out counterexamples.* MSC 14B25 (Local structure of morphisms in algebraic geometry: étale, flat, etc.), 13H05, 14G17. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A Noetherian local ring is regular if its maximal ideal can be generated by as many elements as its Krull dimension. A scheme is regular if it is locally Noetherian and all its local rings are regular. Let X be a scheme locally of finite type over a field k: locally X is Spec A, the space of prime ideals of a finitely generated k-algebra A. Then X is smooth over k when the base change X<sub>K</sub>, locally Spec(A ⊗<sub>k</sub> K), is regular for every field extension K of k.
+
+**Problem.** Let X be locally of finite type over k. Then X is smooth over k exactly when X<sub>k′</sub> is regular for every finite purely inseparable extension k′ of k, which in characteristic p is generated by roots of order a power of p. A perfect field (characteristic 0, or every element a p-th power) has no such extension but itself, so over it smooth is the same as regular. Over k = 𝔽<sub>p</sub>(t), take the field E = k(s) with s<sup>p</sup> = t. Then Spec E is regular but not smooth over k: E ⊗<sub>k</sub> E is E\[x\]/((x − s)<sup>p</sup>), and x − s is nilpotent and not zero.
+
+**How the definition helps.** Asking for regularity after every extension makes smoothness survive extension of the base field, which regularity alone does not, as the example shows. It also turns the theorem into a question of which test fields are enough. Stacks shows that the finite purely inseparable ones are enough, and over a perfect field the only one is k itself. The work is this reduction, and the proof that the definition agrees with the Jacobian criterion and with the Stacks definition (Stacks, Lemma 33.12.6).
+
+**Wikipedia:** [Smooth scheme](https://en.wikipedia.org/wiki/Smooth_scheme). It says: “For a perfect field k, a scheme X is smooth over k if and only if X is locally of finite type over k and X is regular.”
+
+**Paper or page:** [Varieties, Lemma 33.12.6](https://stacks.math.columbia.edu/tag/038X), [Varieties, Lemma 33.12.3](https://stacks.math.columbia.edu/tag/038V). It says: “Then X is geometrically regular at x if and only if X → Spec(k) is smooth at x (Morphisms, Definition 29.35.1).”
+
+**Sources:**
+
+- [O. Zariski, The concept of a simple point of an abstract algebraic variety, Transactions of the American Mathematical Society 62 (1947) 1–52](https://doi.org/10.1090/s0002-9947-1947-0021694-1)
+- [A. Grothendieck and J. Dieudonné, Éléments de géométrie algébrique IV: Étude locale des schémas et des morphismes de schémas, Seconde partie, Publications Mathématiques de l'IHÉS 24 (1965) 5–231](https://doi.org/10.1007/BF02684322)
 
 ### The étale topology gives algebraic geometry an inverse function theorem
 
@@ -1041,6 +2195,24 @@
 - [The Stacks Project Authors, The Stacks Project, Tag 02GC (Morphisms, Lemma 29.35.8)](https://stacks.math.columbia.edu/tag/02GC)
 - [M. Raynaud, Anneaux locaux henséliens, Lecture Notes in Mathematics 169, Springer (1970)](https://doi.org/10.1007/bfb0069571)
 
+### Zero relative differentials make the diagonal an open immersion
+
+**Remember:** Locally of finite type, and every relative differential is zero: Ω<sub>X/S</sub> = 0.
+
+*True by definition.* MSC 14B25 (Local structure of morphisms in algebraic geometry: étale, flat, etc.), 14E22, 13N05. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A morphism of schemes f: X → S is unramified if it is locally of finite type and its sheaf of relative differentials Ω<sub>X/S</sub> is zero. Locally of finite type means that locally f is Spec B → Spec A with B a finitely generated A-algebra, where Spec A is the space of prime ideals of A. On such a piece Ω<sub>X/S</sub> is the B-module generated by symbols db, with d(b + c) = db + dc, d(bc) = b dc + c db, and da = 0 for a from A. EGA also asks for locally of finite presentation.
+
+**Problem.** Let f: X → S be locally of finite type. Then f is unramified exactly when the diagonal X → X ×<sub>S</sub> X is an isomorphism onto an open subscheme. For Spec ℤ\[i\] → Spec ℤ, writing ℤ\[i\] = ℤ\[x\]/(x² + 1) gives one generator dx and the relation 2x dx = 0, so the differentials are ℤ\[i\]/(2). They vanish away from the prime ideal (1 + i), so the morphism is unramified away from the one point over 2.
+
+**How the definition helps.** Let ℐ be the ideal of the functions near the diagonal that vanish on it. Then Ω<sub>X/S</sub> is ℐ/ℐ², so Ω<sub>X/S</sub> = 0 says that ℐ = ℐ². Finite type makes ℐ finitely generated: if b<sub>1</sub>, …, b<sub>n</sub> generate B over A, the elements b<sub>j</sub> ⊗ 1 − 1 ⊗ b<sub>j</sub> generate the kernel of B ⊗<sub>A</sub> B → B. By Nakayama's lemma, a finitely generated ideal with ℐ = ℐ² is zero near every point where all its functions vanish. So the diagonal is an open subscheme, and the converse is clear (our own account). The work is the identification of Ω<sub>X/S</sub> with ℐ/ℐ².
+
+**Paper or page:** [Morphisms of Schemes, Lemma 29.36.13](https://stacks.math.columbia.edu/tag/02GE), [Morphisms of Schemes, Definition 29.36.1](https://stacks.math.columbia.edu/tag/02G4). It says: “If f is unramified, then the diagonal morphism Δ : X → X ×<sub>S</sub> X is an open immersion. If f is locally of finite type and Δ is an open immersion, then f is unramified.”
+
+**Sources:**
+
+- [A. Grothendieck and J. Dieudonné, Éléments de géométrie algébrique IV: Étude locale des schémas et des morphismes de schémas, Quatrième partie, Publications Mathématiques de l'IHÉS 32 (1967) 5–361](https://doi.org/10.1007/BF02732123)
+
 ### Flat subschemes with fixed Hilbert polynomial form the Hilbert functor
 
 **Remember:** Classify flat families of closed subschemes with fixed Hilbert polynomial.
@@ -1096,6 +2268,27 @@
 
 - [Armand Borel, Jean-Pierre Serre, Le théorème de Riemann-Roch, Bulletin de la Société Mathématique de France (1958) 97–136](https://doi.org/10.24033/bsmf.1500)
 
+### Intersection numbers as degrees of line bundles need no moving, and give the exceptional curve self-intersection −1
+
+**Remember:** D·C is the degree of the line bundle 𝒪(D) restricted to the curve C.
+
+*True by definition. Confidence: medium.* MSC 14C17 (Intersection theory, characteristic classes, intersection multiplicities in algebraic geometry), 14C20, 14J26. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let X be a smooth projective surface over an algebraically closed field. A curve C in X is a closed integral subscheme of dimension 1, and a divisor D is a finite integer sum of curves. The divisor D has a line bundle 𝒪(D), whose sections are the rational functions f with div(f) + D ≥ 0. The intersection number D·C is the degree of the restriction of 𝒪(D) to C. The degree of a line bundle ℒ on C is χ(C, ℒ) − χ(C, 𝒪<sub>C</sub>), a difference of Euler characteristics. If ℒ has a nonzero section, it is the number of zeros of the section, counted with multiplicity.
+
+**Problem.** The number D·C depends only on the linear equivalence class of D, and (D + D′)·C = D·C + D′·C. If D is a curve different from C, then D·C is the number of points of D ∩ C counted with multiplicity, so it is at least 0. But C·C can be negative. Let X be the blow-up of a smooth projective surface at a point and let E be the exceptional curve. Then E·E = −1.
+
+**How the definition helps.** Linearly equivalent divisors have isomorphic line bundles 𝒪(D), and 𝒪(D + D′) is the tensor product of 𝒪(D) and 𝒪(D′), whose degrees add. So the first two claims hold by definition, and, unlike the older definition, no divisor has to be moved (our own). For a curve D other than C, the function 1 is a section of 𝒪(D) that vanishes exactly on D, so on C its zeros are the points of D ∩ C (our own). On the blow-up, 𝒪(−E) is the ideal sheaf of E, and its restriction to E ≅ ℙ¹ is the conormal sheaf 𝒪(1). So 𝒪(E) has degree −1 on E. The work is to show that the degree on a singular curve is additive, which the Stacks Project does with Euler characteristics.
+
+**Wikipedia:** [Nef line bundle](https://en.wikipedia.org/wiki/Nef_line_bundle). It says: “if X is the blow-up of a smooth projective surface Y at a point, then the exceptional curve E of the blow-up π: X → Y has E²=−1.”
+
+**Paper or page:** [Varieties, Lemma 33.45.12](https://stacks.math.columbia.edu/tag/0BEY). It says: “Then (ℒ · Z) = deg(ℒ\|<sub>Z</sub>) where deg(ℒ\|<sub>Z</sub>) is as in Definition 33.44.1.”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+- [The Stacks Project, Tag 0BEY (Varieties, Lemma 33.45.12)](https://stacks.math.columbia.edu/tag/0BEY)
+
 ### Virtual classes of zero loci push forward to top Chern classes
 
 **Remember:** Excess zero loci still count c<sub>top</sub> of the bundle.
@@ -1148,6 +2341,45 @@
 **Wikipedia:** [Divisor (algebraic geometry)](https://en.wikipedia.org/wiki/Divisor_%28algebraic_geometry%29). It says: “A relative effective Cartier divisor for X over S is an effective Cartier divisor D on X which is flat over S.”
 
 **Sources:** none listed.
+
+### Counting sections through two points shows that every divisor of degree at least 2g + 1 embeds the curve
+
+**Remember:** D is very ample when the sections of 𝒪(D) tell any two points apart and see every tangent direction, so that they embed the curve in projective space.
+
+*True by definition.* MSC 14C20 (Divisors, linear systems, invertible sheaves), 14H50. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let X be a smooth projective curve over an algebraically closed field, and let D be a divisor on X, a finite integer sum of points. The global sections of the line bundle 𝒪(D) form a vector space of finite dimension h⁰(D), and those that vanish at a point P are the sections of 𝒪(D − P). If the sections have no common zero, a basis s<sub>0</sub>, …, s<sub>n</sub> gives a morphism X → ℙⁿ, P ↦ \[s<sub>0</sub>(P) : … : s<sub>n</sub>(P)\]. D is very ample if this morphism is a closed immersion, an isomorphism onto a closed curve in ℙⁿ. This holds exactly when the sections separate points and tangent vectors: for P ≠ Q some section vanishes at P and not at Q, and for each P some section vanishes at P to order exactly 1.
+
+**Problem.** The divisor D is very ample exactly when h⁰(D − P − Q) = h⁰(D) − 2 for all points P and Q of X, where Q = P is allowed. So every divisor of degree at least 2g + 1 is very ample, where g is the genus of X. For example, a divisor of degree 3 embeds a curve of genus 1 as a plane cubic.
+
+**How the definition helps.** The criterion turns the two separation conditions into one count. To vanish at P is one linear condition on sections, and to vanish at P and Q is at most two; the count says that the two are independent. For P ≠ Q this gives a section that vanishes at P and not at Q, and for P = Q a section that vanishes at P to order exactly 1. Then Riemann–Roch does the rest: a divisor E of degree greater than 2g − 2 has h⁰(E) = deg E + 1 − g, and both D and D − P − Q have such a degree when deg D ≥ 2g + 1. The work is Riemann–Roch and the criterion for a closed immersion (our own summary).
+
+**Wikipedia:** [Ample line bundle](https://en.wikipedia.org/wiki/Ample_line_bundle). It says: “On a smooth projective curve X over an algebraically closed field k, a line bundle L is very ample if and only if h⁰(X,L⊗O(−x−y))=h⁰(X,L)−2 for all k-rational points x,y in X.”
+
+**Paper or page:** [Algebraic Curves, Lemma 53.22.5](https://stacks.math.columbia.edu/tag/0H2V). It says: “If deg(ℒ) ≥ 2g + 1, then ℒ is very ample.”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
+### Defining ample by affine nonvanishing sets makes it stable under powers, unlike very ample
+
+**Remember:** Ample: the affine sets where sections of powers of ℒ are not zero cover X; very ample: ℒ is 𝒪(1) for an immersion.
+
+*True by definition.* MSC 14C20 (Divisors, linear systems, invertible sheaves), 14A15. arXiv math.AG. Level 3: graduate.
+
+**Definition.** An invertible sheaf ℒ on a scheme X is locally isomorphic to 𝒪<sub>X</sub>, and ℒⁿ is its nth tensor power. For a global section s of ℒⁿ, let X<sub>s</sub> be the open set where s is not zero. The sheaf ℒ is ample if X is quasi-compact (every open cover has a finite subcover) and every point lies in some X<sub>s</sub>, with n ≥ 1, that is affine. For X over a ring A, ℒ is very ample over A if ℒ ≅ i\*𝒪(1) for an immersion i of X into a projective space over A: an isomorphism onto a closed subscheme of an open subscheme.
+
+**Problem.** On every scheme, ℒ is ample exactly when ℒⁿ is ample, for each n ≥ 1. Let X be of finite type over a ring A: finitely many sets Spec B cover X, each B a finitely generated A-algebra. Then ℒ is ample exactly when ℒ<sup>d</sup> is very ample over A for some d ≥ 1, and then ℒ<sup>d</sup> is very ample over A for all large d.
+
+**How the definition helps.** A section s of ℒⁿ gives the section s<sup>m</sup> of ℒ<sup>nm</sup> with the same set X<sub>s</sub>, so the first statement holds by definition (our own). Very ample is not stable under powers. On an elliptic curve with a rational point P, the sheaf 𝒪(P) is ample but not very ample, because its only global sections are the constants, while 𝒪(3P) is very ample (our own). The work is Lemma 29.40.4: generators of the rings of finitely many affine sets X<sub>s</sub>, times powers of s, give the sections that define the immersion. Hartshorne defines ample on a Noetherian scheme by asking that ℱ ⊗ ℒⁿ be generated by global sections for each coherent ℱ and all large n; Proposition 28.27.13 shows that the definitions agree.
+
+**Paper or page:** [Morphisms of Schemes, Lemma 29.40.3](https://stacks.math.columbia.edu/tag/01VS), [Morphisms of Schemes, Lemma 29.40.4](https://stacks.math.columbia.edu/tag/01VT), [Properties of Schemes, Definition 28.27.1](https://stacks.math.columbia.edu/tag/01PS), [Properties of Schemes, Proposition 28.27.13](https://stacks.math.columbia.edu/tag/01Q3). It says: “Assume that the invertible sheaf ℒ is ample on X, and the morphism X → S is locally of finite type. Then there exists a d<sub>0</sub> ≥ 1 such that for every d ≥ d<sub>0</sub> there exist an n ≥ 0 and an immersion i : X → ℙⁿ<sub>S</sub> over S such that ℒ<sup>⊗d</sup> ≅ i\*𝒪<sub>ℙⁿ<sub>S</sub></sub>(1).”
+
+**Sources:**
+
+- [A. Grothendieck (written with J. Dieudonné), Éléments de géométrie algébrique : II. Étude globale élémentaire de quelques classes de morphismes, Publ. Math. IHÉS 8 (1961)](https://doi.org/10.1007/BF02699291)
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
 
 ### Defining twists as tensor powers of 𝒪(1) makes their degrees add
 
@@ -1217,6 +2449,27 @@
 
 **Sources:** none listed.
 
+### Orders of vanishing are valuations, so the divisor of a product is the sum of the divisors
+
+**Remember:** A Weil divisor is a finite integer sum of closed subvarieties of codimension 1, and div(f) lists the order of zero or pole of f along each one.
+
+*True by definition.* MSC 14C20 (Divisors, linear systems, invertible sheaves), 14A15, 13F30. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let X be a Noetherian integral scheme that is regular in codimension 1: for each closed integral subscheme Z of codimension 1, the local ring 𝒪<sub>X,Z</sub> at the generic point of Z is a discrete valuation ring. Every normal scheme has this property. Such a Z is called a prime divisor. A Weil divisor is a finite sum ∑ n<sub>Z</sub> Z with integer coefficients. The valuation ord<sub>Z</sub> of 𝒪<sub>X,Z</sub> gives each nonzero rational function f its order of zero along Z, or minus its order of pole. The divisor of f is div(f) = ∑ ord<sub>Z</sub>(f) Z.
+
+**Problem.** For every nonzero rational function f on X, only finitely many prime divisors Z have ord<sub>Z</sub>(f) ≠ 0, so div(f) is a Weil divisor. Also div(fg) = div(f) + div(g). So the divisors of functions, called principal divisors, form a subgroup of the group of Weil divisors.
+
+**How the definition helps.** A valuation satisfies ord<sub>Z</sub>(fg) = ord<sub>Z</sub>(f) + ord<sub>Z</sub>(g) by definition, so the sum rule holds one coefficient at a time. The work is the finiteness. The function f is regular and invertible on a nonempty open set U. A prime divisor Z with ord<sub>Z</sub>(f) ≠ 0 does not meet U, so it is an irreducible component of the closed set X − U, and a Noetherian space has finitely many of these. The Stacks Project does not ask for 'regular in codimension 1'. It defines the order of a function f in 𝒪<sub>X,Z</sub> as the length of 𝒪<sub>X,Z</sub>/(f), and then the sum rule is a lemma about lengths (our own summary).
+
+**Wikipedia:** [Divisor (algebraic geometry)](https://en.wikipedia.org/wiki/Divisor_%28algebraic_geometry%29). It says: “If X is normal, then the local ring 𝒪<sub>X,Z</sub> is a discrete valuation ring, and the function ord<sub>Z</sub> is the corresponding valuation.”
+
+**Paper or page:** [Divisors, Lemma 31.27.6](https://stacks.math.columbia.edu/tag/02RP). It says: “Let X be a locally Noetherian integral scheme. Let f, g ∈ R(X)\*. Then div<sub>X</sub>(fg) = div<sub>X</sub>(f) + div<sub>X</sub>(g) as Weil divisors on X.”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+- [The Stacks Project, Tag 02RP (Divisors, Lemma 31.27.6)](https://stacks.math.columbia.edu/tag/02RP)
+
 ### Removing codimension-two sets keeps divisor classes, so canonical divisors exist
 
 **Remember:** Divisors only see codimension one, so small bad sets do not matter.
@@ -1234,6 +2487,104 @@
 **Sources:**
 
 - [Oscar Zariski, Some results in the arithmetic theory of algebraic varieties, American Journal of Mathematics 61 (1939) 249–294](https://doi.org/10.2307/2371499)
+
+### Sections with no common zero are exactly the maps to projective space
+
+**Remember:** At every point at least one global section is not zero.
+
+*Makes the theorem clean to state or prove.* MSC 14C20 (Divisors, linear systems, invertible sheaves), 14A15. arXiv math.AG. Level 3: graduate.
+
+**Definition.** An invertible sheaf ℒ on a scheme X is a sheaf of modules that is locally isomorphic to the structure sheaf 𝒪<sub>X</sub>. Its fibre ℒ(x) at a point x is a line over the residue field κ(x), and a global section s has a value s(x) in that line. Global sections s<sub>0</sub>, …, s<sub>n</sub> generate ℒ if at every point x at least one value s<sub>i</sub>(x) is not zero. The sheaf ℒ is globally generated if every point has a global section that is not zero there.
+
+**Problem.** Let ℙⁿ be projective n-space over ℤ, with its invertible sheaf 𝒪(1) and coordinate sections T<sub>0</sub>, …, T<sub>n</sub>. For every scheme X, the morphisms φ: X → ℙⁿ match the invertible sheaves ℒ on X with n + 1 global sections s<sub>0</sub>, …, s<sub>n</sub> that generate ℒ, up to isomorphisms of sheaves that carry sections to sections. The morphism φ gives ℒ = φ\*𝒪(1) and s<sub>i</sub> = φ\*T<sub>i</sub>. The same holds over any ring A, for projective n-space over A.
+
+**How the definition helps.** The condition is what makes the formula x ↦ \[s<sub>0</sub>(x) : … : s<sub>n</sub>(x)\] make sense: the values lie in one line and are not all zero, so their ratios give a point of projective space. On the open set where s<sub>i</sub> is not zero, the ratios s<sub>j</sub>/s<sub>i</sub> are functions, and they give a map to the chart where T<sub>i</sub> is not zero. These maps glue (our own). The work is the gluing and the proof that every morphism arises this way. The functions x and y on the plane both vanish at the origin, so they do not generate 𝒪, and (x, y) ↦ \[x : y\] is a morphism only away from the origin (our own).
+
+**Paper or page:** [Constructions of Schemes, Lemma 27.13.1](https://stacks.math.columbia.edu/tag/01NE). It says: “Let S = ℤ\[T<sub>0</sub>, …, T<sub>n</sub>\] with deg(T<sub>i</sub>) = 1. The scheme ℙⁿ<sub>ℤ</sub> = Proj(S) represents the functor which associates to a scheme Y the pairs (ℒ, (s<sub>0</sub>, …, s<sub>n</sub>)) where ℒ is an invertible 𝒪<sub>Y</sub>-module, and s<sub>0</sub>, …, s<sub>n</sub> are global sections of ℒ which generate ℒ up to the following equivalence: (ℒ, (s<sub>0</sub>, …, s<sub>n</sub>)) ∼ (𝒩, (t<sub>0</sub>, …, t<sub>n</sub>)) ⇔ there exists an isomorphism β : ℒ → 𝒩 with β(s<sub>i</sub>) = t<sub>i</sub> for i = 0, …, n.”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+- [A. Grothendieck (written with J. Dieudonné), Éléments de géométrie algébrique : II. Étude globale élémentaire de quelques classes de morphismes, Publ. Math. IHÉS 8 (1961)](https://doi.org/10.1007/BF02699291)
+
+### Testing degrees on curves makes every pullback of a nef line bundle nef
+
+**Remember:** Nef means degree at least 0 on every curve.
+
+*True by definition. Confidence: medium.* MSC 14C20 (Divisors, linear systems, invertible sheaves), 14C17. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let X be a proper scheme over a field, for example a projective variety. A curve in X is a closed integral subscheme of dimension 1. A line bundle ℒ on X restricts to each curve C, and the restriction has an integer degree. On a smooth curve over an algebraically closed field this is the number of zeros minus the number of poles of a nonzero rational section. The line bundle ℒ is nef if its degree on every curve C in X is at least 0. A Cartier divisor D is nef if 𝒪(D) is nef, that is, if the intersection number D·C is at least 0 for every curve C. An ample line bundle has positive degree on every curve, so it is nef.
+
+**Problem.** Let f : Y → X be a morphism of proper schemes over a field, and let ℒ be a nef line bundle on X. Then the pullback f\*ℒ is nef on Y. The same statement is false for ample line bundles. Let π be the blow-up of the projective plane at a point. Then π\*𝒪(1) has degree 0 on the exceptional curve, so it is nef and not ample.
+
+**How the definition helps.** Nefness is a test on curves, and a morphism sends each curve to a curve or to a point. Let C be a curve in Y. If f(C) is a curve, the projection formula says that the degree of f\*ℒ on C is the degree of the map C → f(C) times the degree of ℒ on f(C). If f(C) is a point, the degree of f\*ℒ on C is 0. Both numbers are at least 0 (our own step from the quoted lemma). Ampleness needs positive degrees, and it fails on the curves that f sends to a point. The work is the projection formula, with the degree on a singular curve defined by Euler characteristics.
+
+**Wikipedia:** [Nef line bundle](https://en.wikipedia.org/wiki/Nef_line_bundle). It says: “a line bundle L on a proper scheme X over a field k is said to be nef if it has nonnegative degree on every (closed irreducible) curve in X.”
+
+**Paper or page:** [Varieties, Lemma 33.45.7](https://stacks.math.columbia.edu/tag/0BET). It says: “Then (f\*ℒ<sub>1</sub> ⋯ f\*ℒ<sub>d</sub> · Z) = deg(f\|<sub>Z</sub> : Z → f(Z)) (ℒ<sub>1</sub> ⋯ ℒ<sub>d</sub> · f(Z)) where deg(Z → f(Z)) is as in Morphisms, Definition 29.52.8 or 0 if dim(f(Z)) &lt; d.”
+
+**Sources:**
+
+- [R. Lazarsfeld, Positivity in Algebraic Geometry I, Ergebnisse der Mathematik und ihrer Grenzgebiete 48, Springer, 2004](https://doi.org/10.1007/978-3-642-18808-4)
+- [S. L. Kleiman, Toward a numerical theory of ampleness, Ann. of Math. 84 (1966), 293–344](https://doi.org/10.2307/1970447)
+
+### The divisor class group of Spec A is zero exactly when A has unique factorization
+
+**Remember:** Two divisors are linearly equivalent when they differ by the divisor of a function, and the class group is all divisors modulo this.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14C20 (Divisors, linear systems, invertible sheaves), 13F15, 13C20. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let X be a Noetherian integral scheme that is regular in codimension 1, for example a normal one. A prime divisor is a closed integral subscheme of codimension 1, and the condition says that the local ring along each prime divisor is a discrete valuation ring. A Weil divisor is a finite integer sum of prime divisors. A nonzero rational function f has a divisor div(f), its orders of zero and pole along the prime divisors. Two Weil divisors are linearly equivalent if their difference is div(f) for some f. The divisor class group Cl(X) is the group of Weil divisors modulo linear equivalence. On Spec A the prime divisors are the prime ideals of height 1, the minimal nonzero prime ideals.
+
+**Problem.** Let A be a Noetherian domain that is normal, which means integrally closed in its fraction field. Then A is a unique factorization domain exactly when Cl(Spec A) = 0. So affine n-space over a field has class group 0. The cone A = k\[x, y, z\]/(xy − z²) has class group ℤ/2, and unique factorization fails in it: xy = z·z.
+
+**How the definition helps.** The class group is zero exactly when every prime divisor is the divisor of a function. On Spec A this says that every prime ideal 𝔭 of height 1 has one generator. If 𝔭 = (f), then div(f) is the prime divisor of 𝔭. Conversely, let div(f) be the prime divisor of 𝔭. A Noetherian normal domain is the intersection of its localizations at the primes of height 1, so f lies in A and f divides every element of 𝔭 (our own). The quoted fact then finishes the proof. Hartshorne states the result as Proposition II.6.2. The work is in these two facts of commutative algebra.
+
+**Wikipedia:** [Unique factorization domain](https://en.wikipedia.org/wiki/Unique_factorization_domain), [Divisor (algebraic geometry)](https://en.wikipedia.org/wiki/Divisor_%28algebraic_geometry%29). It says: “A Noetherian integral domain is a UFD if and only if every height 1 prime ideal is principal”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+- [The Stacks Project, Tag 0BE4 (Divisors, Definition 31.27.7)](https://stacks.math.columbia.edu/tag/0BE4)
+
+### The divisor of a differential form on a curve of genus g has degree 2g − 2
+
+**Remember:** A canonical divisor is the divisor of zeros and poles of any nonzero rational differential form.
+
+*Makes the theorem clean to state or prove.* MSC 14C20 (Divisors, linear systems, invertible sheaves), 14F10, 14H05. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let X be a smooth proper curve over a field k, an integral scheme of dimension 1, with H⁰(X, 𝒪<sub>X</sub>) = k. Its sheaf Ω<sub>X/k</sub> of differential forms is a line bundle. A rational differential form ω is locally a rational function f times a local generator of Ω<sub>X/k</sub>, and its order at a closed point p is the order of f there. Its divisor is div(ω) = ∑ ord<sub>p</sub>(ω) p. Two nonzero forms differ by a rational function h, so their divisors differ by div(h) and are linearly equivalent. Each such divisor is a canonical divisor K. The genus is g = dim H¹(X, 𝒪<sub>X</sub>).
+
+**Problem.** Every canonical divisor K on X has degree 2g − 2, where each point p counts with weight \[κ(p) : k\]. The regular differential forms make a vector space of dimension g. On the projective line the form dt has no zero and a double pole at infinity, so deg K = −2 and g = 0. On a smooth plane curve of degree d over an algebraically closed field, K is d − 3 times a line section, so d(d − 3) = 2g − 2.
+
+**How the definition helps.** All canonical divisors are linearly equivalent, so they have the same degree, and the theorem can be stated at all. Serre duality says that H¹(X, 𝒪(D)) is dual to H⁰(X, 𝒪(K − D)) for every divisor D (our own account). With D = 0 this gives dim H⁰(X, 𝒪(K)) = g. With D = K it gives dim H¹(X, 𝒪(K)) = dim H⁰(X, 𝒪<sub>X</sub>) = 1. Riemann–Roch says dim H⁰(X, 𝒪(D)) − dim H¹(X, 𝒪(D)) = deg D + 1 − g. Put D = K: then g − 1 = deg K + 1 − g, so deg K = 2g − 2. The work is Riemann–Roch and Serre duality.
+
+**Wikipedia:** [Riemann–Roch theorem](https://en.wikipedia.org/wiki/Riemann%E2%80%93Roch_theorem). It says: “On a general Riemann surface of genus g, K has degree 2g−2, independently of the meromorphic form chosen to represent the divisor. This follows from putting D=K in the theorem.”
+
+**Paper or page:** [Algebraic Curves, Lemma 53.8.4](https://stacks.math.columbia.edu/tag/0C1A). It says: “Let X be a smooth proper curve over a field k with H⁰(X, 𝒪<sub>X</sub>) = k. Then dim<sub>k</sub> H⁰(X, Ω<sub>X/k</sub>) = g and deg(Ω<sub>X/k</sub>) = 2g − 2 where g is the genus of X.”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+- [The Stacks Project, Tag 0C1A (Algebraic Curves, Lemma 53.8.4)](https://stacks.math.columbia.edu/tag/0C1A)
+
+### The effective divisors linearly equivalent to D form the projective space of sections of 𝒪(D)
+
+**Remember:** \|D\| is the set of all effective divisors linearly equivalent to D.
+
+*True by definition.* MSC 14C20 (Divisors, linear systems, invertible sheaves), 14N05. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let X be a smooth projective variety over an algebraically closed field k. A divisor D on X is a finite integer sum of closed subvarieties of codimension 1, and D is effective, written D ≥ 0, if no coefficient is negative. Two divisors are linearly equivalent if their difference is the divisor div(f) of zeros and poles of a nonzero rational function f. The complete linear system \|D\| is the set of all effective divisors linearly equivalent to D. The sections of the line bundle 𝒪(D) over an open set U are 0 and the rational functions f with div(f) + D ≥ 0 on U.
+
+**Problem.** Send a nonzero global section f of 𝒪(D) to the divisor div(f) + D. This map is onto \|D\|, and two sections have the same image exactly when one is a nonzero scalar multiple of the other. So \|D\| is a projective space of dimension dim H⁰(X, 𝒪(D)) − 1. For example, the plane curves of degree 2 form a projective space of dimension 5.
+
+**How the definition helps.** By the definition of 𝒪(D), a nonzero global section is a function f for which div(f) + D is effective, and div(f) + D is linearly equivalent to D. So the map is onto with no proof. If div(f) = div(g), then f/g has no zeros and no poles, so f/g is a regular function on all of X. A regular function on a projective variety over an algebraically closed field is constant. The work is in this last fact and in the finite dimension of H⁰(X, 𝒪(D)); both come from properness (our own).
+
+**Wikipedia:** [Divisor (algebraic geometry)](https://en.wikipedia.org/wiki/Divisor_%28algebraic_geometry%29), [Linear system of divisors](https://en.wikipedia.org/wiki/Linear_system_of_divisors). It says: “the projective space of lines in the k-vector space of global sections H⁰(X, O(D)) can be identified with the set of effective divisors linearly equivalent to D, called the complete linear system of D.”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
 
 ### Treating Cartier divisors as line bundles with sections makes sums tensor products
 
@@ -1268,6 +2619,25 @@
 **Sources:**
 
 - [Jean-Pierre Serre, Géométrie algébrique et géométrie analytique (1956), Théorèmes 2 and 3](https://doi.org/10.5802/aif.59)
+
+### Sheaves locally free of rank one are exactly the sheaves with a tensor inverse
+
+**Remember:** Locally it is the structure sheaf, so tensoring with its dual gives the structure sheaf back.
+
+*True by definition.* MSC 14C22 (Picard groups), 14F06. arXiv math.AG. Level 3: graduate.
+
+**Definition.** An invertible sheaf on a scheme X is a sheaf of 𝒪<sub>X</sub>-modules ℒ that is locally free of rank 1: every point has an open neighbourhood U on which ℒ is isomorphic to 𝒪<sub>U</sub>. Its dual is the sheaf ℋom(ℒ, 𝒪<sub>X</sub>), whose sections over U are the maps of sheaves of modules from ℒ to 𝒪<sub>X</sub> over U. The Picard group Pic(X) is the set of isomorphism classes of invertible sheaves on X, with the tensor product as the group law.
+
+**Problem.** For an invertible sheaf ℒ, the evaluation map from ℒ ⊗ ℋom(ℒ, 𝒪<sub>X</sub>) to 𝒪<sub>X</sub> is an isomorphism. So Pic(X) is an abelian group with unit 𝒪<sub>X</sub>, and the inverse of ℒ is its dual. Conversely, on a scheme, every sheaf of modules ℒ with ℒ ⊗ 𝒩 ≅ 𝒪<sub>X</sub> for some sheaf of modules 𝒩 is locally free of rank 1, and 𝒩 is isomorphic to the dual of ℒ.
+
+**How the definition helps.** The evaluation map sends s ⊗ φ to φ(s) and is defined on all of X, so it is enough to check it where ℒ is 𝒪<sub>U</sub>. There the dual is 𝒪<sub>U</sub> and the map is the multiplication 𝒪<sub>U</sub> ⊗ 𝒪<sub>U</sub> → 𝒪<sub>U</sub>, an isomorphism. This is why the name invertible fits a definition that only asks for local freeness. The converse carries the work. Suppose M ⊗ N ≅ R over a local ring R with maximal ideal 𝔪 and residue field k. Then M/𝔪M and N/𝔪N are vector spaces over k whose dimensions have product 1. Once M is known to be finitely generated, Nakayama's lemma gives it one generator, and the generator has no relations (our own sketch). The Stacks Project takes the tensor inverse as the definition, so in the quoted lemma invertible means having a tensor inverse.
+
+**Paper or page:** [Sheaves of Modules, Lemma 17.25.4](https://stacks.math.columbia.edu/tag/0B8M), [Sheaves of Modules, Lemma 17.25.2](https://stacks.math.columbia.edu/tag/0B8K). It says: “Any locally free 𝒪<sub>X</sub>-module of rank 1 is invertible. If all stalks 𝒪<sub>X,x</sub> are local rings, then the converse holds as well (but in general this is not the case).”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+- [A. Grothendieck (written with J. Dieudonné), Éléments de géométrie algébrique : I. Le langage des schémas, Publ. Math. IHÉS 4 (1960)](https://doi.org/10.1007/BF02684778)
 
 ### The relative Picard functor divides out line bundles from the base
 
@@ -1358,6 +2728,61 @@
 
 - [Carlo Mazza, Vladimir Voevodsky and Charles Weibel, Lecture Notes on Motivic Cohomology (2006)](https://www.claymath.org/library/monographs/cmim02.pdf)
 
+### A polarization gives every sub-Hodge structure an orthogonal complement
+
+**Remember:** A polarization is an inner product that the Hodge structure respects, and inner products give complements.
+
+*True by definition. Confidence: medium.* MSC 14C30 (Transcendental methods, Hodge theory (algebro-geometric aspects)), 14K02, 32G20. arXiv math.AG. Level 3: graduate.
+
+**Definition.** A rational Hodge structure of weight n is a finite-dimensional vector space V over ℚ with a homomorphism h from ℂ<sup>×</sup> to GL(V ⊗ ℝ) such that the matrix entries of h(z) are polynomials in the real and imaginary parts of z and in 1/(z z̄), and h(r) = r<sup>−n</sup> for real r. A polarization of V is a bilinear form ψ on V with rational values such that ψ(h(z)x, h(z)y) = (z z̄)<sup>−n</sup> ψ(x, y), and such that the form ψ(x, h(i)y) on V ⊗ ℝ is symmetric and positive definite. Authors differ in the sign and in a power of 2πi. A sub-Hodge structure is a subspace W of V such that every h(z) maps W ⊗ ℝ to itself.
+
+**Problem.** Let ψ be a polarization of V and let W be a sub-Hodge structure. Then the set W<sup>⊥</sup> of all x with ψ(x, w) = 0 for every w in W is a sub-Hodge structure, and V = W ⊕ W<sup>⊥</sup>. So every rational Hodge structure with a polarization is a direct sum of sub-Hodge structures that have no proper nonzero sub-Hodge structure. For abelian varieties this gives the complete reducibility theorem of Poincaré: an abelian subvariety B of A has a complement C in A such that the sum map from B × C to A is onto with finite kernel.
+
+**How the definition helps.** Each h(z) changes ψ only by the scalar (z z̄)<sup>−n</sup>, so h(z) maps W<sup>⊥</sup> to itself. Let x be a real vector in both W and W<sup>⊥</sup>. Then h(i)x is in W, so ψ(x, h(i)x) = 0, and the positive definite form gives x = 0. So W and W<sup>⊥</sup> meet in 0, and a count of dimensions gives V = W ⊕ W<sup>⊥</sup> (our own proof). The restriction of ψ to W is again a polarization, so induction on the dimension gives the direct sum of pieces with no proper nonzero sub-Hodge structure (our own). A complex torus that is not an abelian variety can have a complex subtorus with no such complement (our own). The work is the Hodge–Riemann bilinear relations, which show that the cohomology of a smooth projective variety has a polarization.
+
+**Wikipedia:** [Hodge structure](https://en.wikipedia.org/wiki/Hodge_structure). It says: “A polarized Hodge structure of weight n consists of a Hodge structure (H<sub>ℤ</sub>, H<sup>p,q</sup>) and a non-degenerate integer bilinear form Q on H<sub>ℤ</sub>”
+
+**Sources:**
+
+- [P. Deligne, Théorie de Hodge II, Publ. Math. IHÉS 40 (1971)](https://doi.org/10.1007/BF02684692)
+
+### Defining a Hodge structure as a representation of ℂ<sup>×</sup> gives tensor products, duals and maps with no new definition
+
+**Remember:** A Hodge structure is a vector space on which ℂ<sup>×</sup> acts.
+
+*True by definition.* MSC 14C30 (Transcendental methods, Hodge theory (algebro-geometric aspects)), 20G05, 18M25. arXiv math.AG, math.RT. Level 3: graduate.
+
+**Definition.** A real Hodge structure is a finite-dimensional real vector space V with a homomorphism h from ℂ<sup>×</sup> to GL(V) that is algebraic: the matrix entries of h(z) are polynomials in the real part of z, the imaginary part of z and 1/(z z̄). Here ℂ<sup>×</sup> is seen as the real algebraic group of matrices with rows (a, −b), (b, a), called the Deligne torus. Let V<sub>ℂ</sub> = V ⊗ ℂ. The part V<sup>p,q</sup> is the set of v in V<sub>ℂ</sub> with h(z)v = z<sup>−p</sup> z̄<sup>−q</sup> v for all z. Some authors use z<sup>p</sup> z̄<sup>q</sup> instead. The older definition gives the subspaces directly: V<sub>ℂ</sub> is the direct sum of subspaces V<sup>p,q</sup>, and complex conjugation swaps V<sup>p,q</sup> and V<sup>q,p</sup>.
+
+**Problem.** The tensor product of two real Hodge structures V and W is a Hodge structure, and (V ⊗ W)<sup>p,q</sup> is the sum of the spaces V<sup>a,b</sup> ⊗ W<sup>c,d</sup> with a + c = p and b + d = q. The dual space V\* is a Hodge structure whose part of type (p, q) is the dual of V<sup>−p,−q</sup>. The kernel and the image of a linear map that commutes with h are Hodge structures. For example, if V has one dimension in each of the types (1,0) and (0,1), then V ⊗ V has dimensions 1, 2, 1 in the types (2,0), (1,1), (0,2).
+
+**How the definition helps.** Representations of a group have tensor products, duals and maps that commute with the group, and the kernel and image of such a map are again representations. So all four statements hold with no new definition. The types add because the product of z<sup>−a</sup> z̄<sup>−b</sup> and z<sup>−c</sup> z̄<sup>−d</sup> is z<sup>−(a+c)</sup> z̄<sup>−(b+d)</sup> (our own step). With the older definition each construction needs its own definition and its own check of the conjugation rule (our own). The work is to match the two definitions. A representation of ℂ<sup>×</sup> of this kind splits V<sub>ℂ</sub> into parts on which z acts by z<sup>−p</sup> z̄<sup>−q</sup>, and h(z) has real entries, so conjugation swaps the parts of types (p, q) and (q, p) (our own).
+
+**Wikipedia:** [Weil restriction](https://en.wikipedia.org/wiki/Weil_restriction). It says: “the Tannakian category of real Hodge structures is equivalent to the category of representations of 𝕊.”
+
+**Sources:**
+
+- [P. Deligne, Théorie de Hodge II, Publ. Math. IHÉS 40 (1971)](https://doi.org/10.1007/BF02684692)
+- [P. Deligne, J. S. Milne, A. Ogus and K.-y. Shih, Hodge Cycles, Motives, and Shimura Varieties, Lecture Notes in Mathematics 900, Springer, 1982](https://doi.org/10.1007/978-3-540-38955-2)
+
+### In odd weight h(i) squares to −1, so a Hodge structure of odd weight is a complex vector space
+
+**Remember:** The weight says how the real numbers act, and in odd weight −1 acts as −1.
+
+*True by definition.* MSC 14C30 (Transcendental methods, Hodge theory (algebro-geometric aspects)), 32Q15, 58A14. arXiv math.AG, math.DG. Level 3: graduate.
+
+**Definition.** A real Hodge structure is a real vector space V with a homomorphism h from ℂ<sup>×</sup> to GL(V) whose matrix entries are polynomials in the real and imaginary parts of z and in 1/(z z̄). Its weight homomorphism w is the restriction of h to the real numbers, inverted: w(r) = h(r)⁻¹ for r in ℝ<sup>×</sup>. The Hodge structure has weight n if w(r) is multiplication by r<sup>n</sup> for every r. Let V<sup>p,q</sup> be the part of V ⊗ ℂ on which h(z) acts by z<sup>−p</sup> z̄<sup>−q</sup>. Then weight n means that p + q = n for every nonzero part. Some authors use the opposite signs.
+
+**Problem.** Let V be a real Hodge structure of odd weight n. Then J = h(i) satisfies J² = −1, so J is a complex structure on V: it makes V a complex vector space in which i acts as J. In particular V has even dimension. This applies to the real cohomology of odd degree of a compact Kähler manifold X, a compact complex manifold with a Hermitian metric whose 2-form is closed. In degree 1, J is the complex structure that makes H<sup>1</sup>(X, ℝ)/H<sup>1</sup>(X, ℤ) the Picard torus H<sup>0,1</sup>/H<sup>1</sup>(X, ℤ), whose points are the holomorphic line bundles on X that are trivial as smooth bundles.
+
+**How the definition helps.** The weight fixes how the real numbers act, and −1 is a real number. So J² = h(−1) = w(−1)⁻¹ = (−1)<sup>n</sup>, and this is −1 when n is odd (our own proof). The determinant of J² is then both a square and (−1) to the power dim V, so dim V is even. The older definition by subspaces also gives the even dimension, by pairing V<sup>p,q</sup> with V<sup>q,p</sup>, but it does not show the complex structure. On V<sup>p,q</sup> the map J acts as i<sup>−p</sup>(−i)<sup>−q</sup> = i<sup>q−p</sup>. For n = 1 this is i on V<sup>0,1</sup> and −i on V<sup>1,0</sup>, so the projection from H<sup>1</sup>(X, ℝ) to H<sup>0,1</sup> is complex linear (our own check). The work is the theorem of Hodge that the real cohomology of degree n of a compact Kähler manifold carries a Hodge structure of weight n.
+
+**Wikipedia:** [Hodge structure](https://en.wikipedia.org/wiki/Hodge_structure). It says: “This action must have the property that a real number a acts by a<sup>n</sup>.”
+
+**Sources:**
+
+- [P. Deligne, Théorie de Hodge II, Publ. Math. IHÉS 40 (1971)](https://doi.org/10.1007/BF02684692)
+
 ### Opposite filtrations split Hodge–Tate fibers
 
 **Remember:** Opposite weight and Hodge steps pick one lift of each grade.
@@ -1389,6 +2814,24 @@
 **Paper or page:** [Variation of mixed Hodge structure and its applications](https://arxiv.org/abs/2304.00672). It says: “The spectral sequence associated to (K𝒪, W) degenerates at E₂-terms.”
 
 **Sources:** none listed.
+
+### Griffiths transversality passes to tensor products by the product rule, so symmetric powers of the elliptic curve variation are variations
+
+**Remember:** Differentiate a vector of the filtration and you fall back by at most one step.
+
+*True by definition. Confidence: medium.* MSC 14D07 (Variation of Hodge structures (algebro-geometric aspects)), 32G20. arXiv math.AG, math.CV. Level 3: graduate.
+
+**Definition.** Let B be a complex manifold. A Hodge structure of weight n on a lattice V is a splitting of V ⊗ ℂ into parts V<sup>r,s</sup> with r + s = n, such that complex conjugation swaps V<sup>r,s</sup> and V<sup>s,r</sup>. Its Hodge filtration is the chain of subspaces F<sup>p</sup>, where F<sup>p</sup> is the sum of the parts with r ≥ p. A variation of Hodge structure of weight n on B is a locally constant family of lattices V(b), for b in B, with subspaces F<sup>p</sup>(b) of V(b) ⊗ ℂ for each integer p. Locally constant means that near each point all the lattices are one fixed lattice. Three conditions hold. At each b the subspaces are the Hodge filtration of a Hodge structure of weight n on V(b). The subspace F<sup>p</sup>(b) varies holomorphically with b. Griffiths transversality holds: the derivative of a holomorphic family of vectors in F<sup>p</sup>, taken in locally constant coordinates, lies in F<sup>p−1</sup>. The standard example lives on the upper half-plane: V is ℤ², F¹ at the point τ is the line spanned by ω(τ) = (τ, 1), F⁰ is everything and F² is zero. It has weight 1 and comes from the elliptic curves ℂ/(ℤ + ℤτ).
+
+**Problem.** The tensor product of two variations of Hodge structure of weights m and n on B is a variation of weight m + n. Its step p is the sum of the spaces F<sup>r</sup> ⊗ F<sup>s</sup> with r + s = p. In particular the symmetric power of degree k of the standard example is a variation of weight k on the upper half-plane. Its step p is spanned by the products of ω(τ)<sup>p</sup> with symmetric tensors of degree k − p.
+
+**How the definition helps.** The product rule gives the derivative of v ⊗ w as v′ ⊗ w + v ⊗ w′. If v is in F<sup>r</sup> and w is in F<sup>s</sup>, then both terms lie in step r + s − 1 of the tensor product (our own proof). Near each point every holomorphic family of vectors in the new step p is a sum of products f·(v ⊗ w) with f a holomorphic function, so the same rule covers it. At each point the tensor product is a Hodge structure, and the new subspaces vary holomorphically. The definition uses the filtration and not the parts, because the parts do not vary holomorphically: in the example the part of type (0,1) is the line through (τ̄, 1) (our own). In the example, the derivative of ω(τ)<sup>p</sup> s is p ω(τ)<sup>p−1</sup> (1, 0) s plus ω(τ)<sup>p</sup> s′. It lies in step p − 1, and in general not in step p (our own check). So the drop by one step is exactly what happens. The work is the theorem of Griffiths that the cohomology of a family of smooth projective varieties satisfies transversality. The symmetric powers of the example are the variations behind modular forms of weight k + 2 (our own).
+
+**Wikipedia:** [Hodge structure](https://en.wikipedia.org/wiki/Hodge_structure). It says: “The natural connection on S ⊗ O<sub>X</sub> maps F<sup>n</sup> into F<sup>n−1</sup> ⊗ Ω¹<sub>X</sub>.”
+
+**Sources:**
+
+- [P. A. Griffiths, Periods of Integrals on Algebraic Manifolds, II: Local Study of the Period Mapping, Amer. J. Math. 90 (1968)](https://doi.org/10.2307/2373485)
 
 ### Integral lattices ensure finite monodromy in type (0, 0)
 
@@ -1443,6 +2886,62 @@
 
 - [Edward Frenkel, Lectures on the Langlands Program and Conformal Field Theory (2005)](https://arxiv.org/abs/hep-th/0512172)
 
+### A birational projective morphism has connected fibres over every normal point
+
+**Remember:** A birational morphism is an isomorphism over a dense open set, and its exceptional locus is the set of points where it is not a local isomorphism.
+
+*True by definition.* MSC 14E05 (Rational and birational maps), 14A15, 14M05. arXiv math.AG. Level 3: graduate.
+
+**Definition.** A morphism f : X → Y of integral schemes is birational if it restricts to an isomorphism from a nonempty open subset of X onto a nonempty open subset of Y. Then X and Y have the same field of rational functions. The exceptional locus of f is the closed set of points of X that have no open neighbourhood which f maps isomorphically onto an open subset of Y. For the blow-up of a point in the plane, it is the exceptional line. A scheme Y is normal at a point y if the local ring 𝒪<sub>Y,y</sub> is a domain that is integrally closed in its fraction field.
+
+**Problem.** Let f : X → Y be a birational projective morphism of Noetherian integral schemes, and let y be a point at which Y is normal. Then the fibre f⁻¹(y) is connected. Normality is needed: in characteristic not 2, the normalization of the nodal cubic y² = x²(x + 1) is birational and finite, and its fibre over the node is two points.
+
+**How the definition helps.** Birational means that X and Y have the same function field K. So the pushforward f∗𝒪<sub>X</sub> is a sheaf of subrings of K that contains 𝒪<sub>Y</sub>. It is coherent because f is projective, so its sections are integral over 𝒪<sub>Y</sub>. At a normal point y they lie in 𝒪<sub>Y,y</sub>, so the stalk of f∗𝒪<sub>X</sub> at y is 𝒪<sub>Y,y</sub> (our own account of Hartshorne III.11.4). If the fibre over y were not connected, the theorem on formal functions would split the completion of this stalk into a product of two rings, but the completion of a local ring is local. The work is that theorem. When Y is normal, the exceptional locus is the union of the fibres with more than one point: near a one-point fibre, f has finite fibres and so is finite, and a finite birational morphism onto a normal scheme is an isomorphism (our own).
+
+**Wikipedia:** [Zariski's main theorem](https://en.wikipedia.org/wiki/Zariski%27s_main_theorem). It says: “If f:X→Y is a birational projective morphism between noetherian integral schemes, then the inverse image of every normal point of Y is connected.”
+
+**Sources:**
+
+- [O. Zariski, Foundations of a general theory of birational correspondences, Trans. Amer. Math. Soc. 53 (1943), 490–542](https://doi.org/10.1090/S0002-9947-1943-0008468-9)
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
+### A reduced source and a separated target give a rational map one largest domain
+
+**Remember:** A morphism on a dense open set, up to agreement on a smaller dense open set.
+
+*Rules out counterexamples.* MSC 14E05 (Rational and birational maps), 14A15. arXiv math.AG. Level 3: graduate.
+
+**Definition.** A rational map from a scheme X to a scheme Y is a class of pairs (U, f), where U is a dense open subset of X and f : U → Y is a morphism. Two pairs (U, f) and (V, g) are in the same class if f and g agree on a dense open subset of U ∩ V. The rational map is defined at a point x if x lies in U for some pair (U, f) in the class. The domain of definition is the set of these points.
+
+**Problem.** Let X be a reduced scheme: no open set has a nonzero nilpotent function. Let Y be a separated scheme: the diagonal Y → Y × Y is a closed immersion. Let φ be a rational map from X to Y with domain of definition U. Then exactly one morphism U → Y represents φ. So U is the largest open set on which φ is a morphism.
+
+**How the definition helps.** Take two pairs (U′, f) and (V, g) in the class (our own summary of the Stacks proof). Since Y is separated, the locus in U′ ∩ V where f = g is a closed subscheme. It contains a dense open set, so its underlying set is all of U′ ∩ V. Since X is reduced, this closed subscheme is all of U′ ∩ V. So f = g there, and the morphisms of all pairs glue to one morphism on U. The work is the lemma that a closed diagonal makes the locus of agreement closed. Each condition excludes an example (our own). For Y the line with a doubled origin, the two inclusions of the line agree away from the origin and differ at it. For X = Spec k\[x, y\]/(xy, y²), the functions 0 and y agree on the dense open set where x is invertible and differ on X.
+
+**Paper or page:** [Morphisms of Schemes, Lemma 29.50.9](https://stacks.math.columbia.edu/tag/0A1Y), [Morphisms of Schemes, Definition 29.50.8](https://stacks.math.columbia.edu/tag/0A1X), [Morphisms of Schemes, Definition 29.50.1](https://stacks.math.columbia.edu/tag/01RS). It says: “Assume X reduced and Y separated. Let φ be a rational map from X to Y with domain of definition U ⊂ X. Then there exists a unique morphism f : U → Y representing φ.”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 0A1Y (Morphisms of Schemes, Lemma 29.50.9)](https://stacks.math.columbia.edu/tag/0A1Y)
+
+### Counting sections of powers of the canonical bundle gives numbers that no birational map can change
+
+**Remember:** The plurigenus P<sub>d</sub> counts the independent sections of the dth power of the canonical bundle, and the Kodaira dimension is the power of d at which P<sub>d</sub> grows.
+
+*True by definition.* MSC 14E05 (Rational and birational maps), 14E08, 14C20. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let X be a smooth projective variety of dimension n over a field. Its canonical line bundle ω<sub>X</sub> is the sheaf of differential forms of top degree n. For d ≥ 1 the dth plurigenus P<sub>d</sub> is the dimension of the space of global sections of the dth tensor power of ω<sub>X</sub>. The Kodaira dimension of X is −∞ if every P<sub>d</sub> is 0. Otherwise it is the least integer κ for which P<sub>d</sub> is at most a constant times the κth power of d, and it is one of 0, 1, …, n.
+
+**Problem.** Let X and Y be smooth projective varieties over a field that are birational: they have isomorphic nonempty open subsets. Then X and Y have the same plurigenera, and so the same Kodaira dimension. Projective space has every P<sub>d</sub> = 0. So a smooth plane cubic curve or a smooth quartic surface in ℙ³, where every P<sub>d</sub> is 1, is not birational to projective space.
+
+**How the definition helps.** Forms pull back along maps, so the definition is built to be pulled back. A birational map from X to Y is a morphism on an open set V whose complement in X has codimension at least 2, because X is smooth and Y is projective. Pulling back sends the sections of the dth power of ω<sub>Y</sub> injectively to sections on V of the dth power of ω<sub>X</sub>. Each extends to X, because a section of a line bundle on a smooth variety extends across a closed set of codimension at least 2. So P<sub>d</sub>(Y) ≤ P<sub>d</sub>(X), and by symmetry they are equal (our own account of Hartshorne II.8.19; the proof works over any field). The work is in the two extension facts. The dual of ω has no such invariance: it has 10 independent sections on the projective plane and 9 on its blow-up at a point (our own).
+
+**Wikipedia:** [Kodaira dimension](https://en.wikipedia.org/wiki/Kodaira_dimension), [Birational geometry](https://en.wikipedia.org/wiki/Birational_geometry). It says: “For d ≥ 0, the vector space of global sections H⁰(X, K<sub>X</sub><sup>d</sup>) has the remarkable property that it is a birational invariant of smooth projective varieties X.”
+
+**Sources:**
+
+- [S. Iitaka, On D-dimensions of algebraic varieties, J. Math. Soc. Japan 23 (1971), 356–373](https://doi.org/10.2969/jmsj/02320356)
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
 ### Defining the blowup by a universal property makes it intrinsic
 
 **Remember:** The blowup is the first place where the centre becomes a divisor.
@@ -1458,6 +2957,63 @@
 **Wikipedia:** [Blowing up](https://en.wikipedia.org/wiki/Blowing_up). It says: “From this perspective, a blowup is the universal (in the sense of category theory) way to turn a subvariety into a Cartier divisor.”
 
 **Sources:** none listed.
+
+### The strict transform of a subscheme is its own blow-up along its intersection with the centre
+
+**Remember:** Pull X back to the blow-up, then cut away every part that lives only over the exceptional divisor.
+
+*True by definition.* MSC 14E05 (Rational and birational maps), 14A15. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let Z be a closed subscheme of a scheme S. The blow-up b : S′ → S along Z is the universal morphism under which the preimage E of Z, the exceptional divisor, becomes an effective Cartier divisor: cut out locally by one function that is not a zero divisor. Let f : X → S be a morphism, for example a closed subscheme. The fibre product X ×<sub>S</sub> S′, the preimage of X in S′, often has extra parts inside the preimage of E. The strict transform X′ is the closed subscheme of X ×<sub>S</sub> S′ cut out by the functions that a power of a local equation of E kills.
+
+**Problem.** The strict transform X′ is the blow-up of X along the closed subscheme f⁻¹(Z). Example, in characteristic not 2: blow up the plane at the origin and let X be the nodal cubic y² = x²(x + 1). In the chart y = xt the preimage of X is x²(t² − x − 1) = 0, and the strict transform is the smooth curve t² = x + 1. It meets the exceptional line x = 0 at t = 1 and t = −1, one point for each tangent direction at the node.
+
+**How the definition helps.** Both schemes have the same universal property. On X′ the local equation of E is not a zero divisor, because the definition cut away exactly the functions that a power of it kills. So the preimage of f⁻¹(Z) in X′ is an effective Cartier divisor, and X′ maps to the blow-up X″ of X along f⁻¹(Z) (our own account). In the other direction, X″ → S turns Z into a Cartier divisor, so it factors through S′ and gives X″ → X ×<sub>S</sub> S′. The work is to show that this map is a closed immersion with image X′, which the Stacks Project checks on affine charts.
+
+**Paper or page:** [Divisors, Lemma 31.34.2](https://stacks.math.columbia.edu/tag/080E), [Divisors, Definition 31.34.1](https://stacks.math.columbia.edu/tag/080D). It says: “The strict transform X′ of X is the blowup of X in the closed subscheme f⁻¹Z of X.”
+
+**Sources:**
+
+- [The Stacks Project, Tag 080E (Divisors, Lemma 31.34.2)](https://stacks.math.columbia.edu/tag/080E)
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
+### Defining the ramification divisor by differential forms turns the Riemann–Hurwitz formula into a comparison of degrees
+
+**Remember:** The ramification index e<sub>x</sub> is the power of the local coordinate at x in the pulled back coordinate; the ramification divisor R is where the pulled back differential forms vanish, with multiplicity.
+
+*True by definition.* MSC 14E22 (Ramification problems in algebraic geometry), 14H30, 14H05. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let f : X → Y be a nonconstant morphism of smooth proper curves over a field k, with k(X) separable over k(Y). Let x be a closed point of X with image y. A local coordinate at y, a generator of the maximal ideal of its local ring, pulls back to a unit times a power of a local coordinate at x. The exponent e<sub>x</sub> is the ramification index. Pulling back differential forms gives a nonzero map f\*Ω<sub>Y/k</sub> → Ω<sub>X/k</sub> of line bundles. Its cokernel Ω<sub>X/Y</sub>, the sheaf of relative differentials, lives at finitely many points. The ramification divisor is R = ∑ d<sub>x</sub> x, where d<sub>x</sub> is the length of the stalk of Ω<sub>X/Y</sub> at x.
+
+**Problem.** Assume that H⁰(X, 𝒪<sub>X</sub>) = H⁰(Y, 𝒪<sub>Y</sub>) = k, and let g<sub>X</sub> and g<sub>Y</sub> be the genera, g = dim H¹(𝒪). Then 2g<sub>X</sub> − 2 = (2g<sub>Y</sub> − 2) deg(f) + ∑ d<sub>x</sub> · \[κ(x) : k\]. Also d<sub>x</sub> ≥ e<sub>x</sub> − 1, with equality exactly when x is tamely ramified: κ(x) is separable over κ(y), and the characteristic of k does not divide e<sub>x</sub>.
+
+**How the definition helps.** By the definition of R, Ω<sub>X/k</sub> ≅ f\*Ω<sub>Y/k</sub> ⊗ 𝒪<sub>X</sub>(R). Taking degrees gives the formula, because the differential forms on a curve of genus g have degree 2g − 2 and a pullback multiplies degrees by deg(f). The work is in that first fact, which needs Riemann–Roch and Serre duality. Locally, if t = u·sᵉ with u a unit, then dt = (e·u + s·u′)·sᵉ⁻¹ ds (our own summary). The count ∑ (e<sub>x</sub> − 1) x fails under wild ramification: in characteristic p, the map y ↦ yᵖ − y from ℙ¹ to ℙ¹ is ramified only at infinity, with e = p, and the formula forces d = 2p − 2 there, not p − 1 (our own).
+
+**Paper or page:** [Algebraic Curves, Lemma 53.12.2](https://stacks.math.columbia.edu/tag/0C1D), [Algebraic Curves, Lemma 53.12.4](https://stacks.math.columbia.edu/tag/0C1F). It says: “Let f : X → Y be a morphism of smooth proper curves over a field k which satisfies the equivalent conditions of Lemma 53.12.1. If k = H⁰(Y, 𝒪<sub>Y</sub>) = H⁰(X, 𝒪<sub>X</sub>) and X and Y have genus g<sub>X</sub> and g<sub>Y</sub>, then 2g<sub>X</sub> − 2 = (2g<sub>Y</sub> − 2) deg(f) + deg(R) where R ⊂ X is the effective Cartier divisor cut out by the different of f.”
+
+**Sources:**
+
+- [A. Hurwitz, Ueber Riemann'sche Flächen mit gegebenen Verzweigungspunkten, Math. Ann. 39 (1891), 1–60](https://doi.org/10.1007/BF01199469)
+- [The Stacks Project, Tag 0C1F (Algebraic Curves, Lemma 53.12.4)](https://stacks.math.columbia.edu/tag/0C1F)
+
+### A cover by r affine open sets kills quasi-coherent cohomology from degree r on
+
+**Remember:** In degree p take sections on intersections of p + 1 sets; the differential alternates the restrictions.
+
+*True by definition.* MSC 14F06 (Sheaves in algebraic geometry), 14F17. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let open sets U<sub>1</sub>, …, U<sub>r</sub> cover a space X, and let ℱ be a sheaf of abelian groups on X. Their Čech complex has in degree p the product of the groups of sections of ℱ over the intersections of p + 1 of the sets, one factor for each choice of indices i<sub>0</sub> &lt; … &lt; i<sub>p</sub>. Its differential is the alternating sum of the restriction maps that leave out one index. Čech cohomology is the cohomology of this complex. A term of degree p needs p + 1 different indices, so the complex is zero in every degree p ≥ r.
+
+**Problem.** Let X be a scheme in which the intersection of two affine open sets is affine; every separated scheme is one. Suppose r affine open sets cover X. Then Hⁿ(X, ℱ) = 0 for all n ≥ r and every quasi-coherent sheaf ℱ: every sheaf of modules that on each affine open set Spec A comes from an A-module. Projective n-space over a ring has n + 1 affine charts, so its quasi-coherent sheaves have no cohomology above degree n.
+
+**How the definition helps.** The Čech complex of the cover has no terms in degrees r and above, so the bound holds for Čech cohomology by counting. The work is the comparison theorem: when all finite intersections of the sets of a cover are affine, the Čech cohomology of a quasi-coherent sheaf equals its derived functor cohomology. The bound is sharp: on projective n-space over a field, Hⁿ of the sheaf 𝒪(−n − 1) is not zero (our own). The complex over all tuples of indices has the same cohomology, but it has terms in every degree, so the count needs increasing indices (our own).
+
+**Paper or page:** [Cohomology of Schemes, Lemma 30.4.2](https://stacks.math.columbia.edu/tag/01XI), [Cohomology of Schemes, Lemma 30.2.6](https://stacks.math.columbia.edu/tag/01XD). It says: “Let X be a quasi-compact scheme with affine diagonal (for example if X is separated). Let t = t(X) be the minimal number of affine opens needed to cover X. Then Hⁿ(X, ℱ) = 0 for all n ≥ t and all quasi-coherent sheaves ℱ.”
+
+**Sources:**
+
+- [J.-P. Serre, Faisceaux algébriques cohérents, Ann. of Math. 61 (1955)](https://doi.org/10.2307/1969915)
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
 
 ### Asking that local kernels be finitely generated makes coherent sheaves abelian
 
@@ -1476,6 +3032,42 @@
 **Sources:**
 
 - [Jean-Pierre Serre, Faisceaux algébriques cohérents, Annals of Mathematics 61 (1955) 197–278](https://doi.org/10.2307/1969915)
+
+### Finite presentation makes the stalk of the sheaf Hom the Hom of the stalks
+
+**Remember:** Over each open set, take the maps between the two sheaves restricted to that set.
+
+*Rules out counterexamples.* MSC 14F06 (Sheaves in algebraic geometry), 18F20, 13E15. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let ℱ and 𝒢 be sheaves of modules on a scheme X, or on any ringed space, with structure sheaf 𝒪. The sheaf Hom, written ℋom(ℱ, 𝒢), has as its sections over an open set U the maps of sheaves of modules from ℱ restricted to U to 𝒢 restricted to U. The sheaf ℱ is finitely presented if each point has an open neighbourhood on which there is an exact sequence 𝒪<sup>m</sup> → 𝒪<sup>n</sup> → ℱ → 0. So near each point ℱ has finitely many generators with finitely many relations.
+
+**Problem.** For each point x there is a natural map from the stalk of ℋom(ℱ, 𝒢) at x to Hom(ℱ<sub>x</sub>, 𝒢<sub>x</sub>), the module maps between the stalks over the local ring at x. If ℱ is finitely presented, this map is an isomorphism. So on Spec A, for a finitely presented A-module M, the sheaf Hom from the sheaf of M to the sheaf of N is the sheaf of the module Hom<sub>A</sub>(M, N).
+
+**How the definition helps.** Finite presentation excludes the sheaf of ℚ on Spec ℤ. For ℱ = 𝒪<sup>n</sup> both sides are n copies of 𝒢<sub>x</sub>, because a map out of 𝒪<sup>n</sup> is a choice of n sections. A presentation 𝒪<sup>m</sup> → 𝒪<sup>n</sup> → ℱ → 0 makes ℋom(ℱ, 𝒢) the kernel of a map 𝒢<sup>n</sup> → 𝒢<sup>m</sup>, and taking stalks keeps kernels. The same presentation makes Hom(ℱ<sub>x</sub>, 𝒢<sub>x</sub>) the kernel of the same map on stalks, so the two agree (our own). Without finite presentation the map can fail to be onto. On Spec ℤ, let ℱ be the sheaf of the module ℚ and 𝒢 the structure sheaf. Every map from ℚ to ℤ\[1/n\] is zero, so the stalk of ℋom(ℱ, 𝒢) at the generic point is 0. But Hom of the stalks there is Hom(ℚ, ℚ) = ℚ (our own).
+
+**Paper or page:** [Sheaves of Modules, Lemma 17.22.4](https://stacks.math.columbia.edu/tag/01CP). It says: “If ℱ is of finite type then the canonical map ℋom<sub>𝒪<sub>X</sub></sub>(ℱ, 𝒢)<sub>x</sub> → Hom<sub>𝒪<sub>X</sub>,x</sub>(ℱ<sub>x</sub>, 𝒢<sub>x</sub>) is injective. If ℱ is finitely presented, this canonical morphism is an isomorphism.”
+
+**Sources:**
+
+- [A. Grothendieck (written with J. Dieudonné), Éléments de géométrie algébrique : I. Le langage des schémas, Publ. Math. IHÉS 4 (1960)](https://doi.org/10.1007/BF02684778)
+
+### Finite type makes a sheaf with a zero fibre vanish near that point
+
+**Remember:** Finitely many sections generate it near each point; the fibre is the stalk modulo the maximal ideal.
+
+*Rules out counterexamples.* MSC 14F06 (Sheaves in algebraic geometry), 14A15. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A quasi-coherent sheaf ℱ on a scheme X is a sheaf of modules that, on each open set Spec A of a cover, comes from an A-module. It is of finite type if every point has an open neighbourhood on which finitely many sections generate it. The stalk ℱ<sub>x</sub> is a module over the local ring 𝒪<sub>X,x</sub>. Let 𝔪<sub>x</sub> be the maximal ideal of this ring and κ(x) = 𝒪<sub>X,x</sub>/𝔪<sub>x</sub> its residue field. The fibre of ℱ at x is the vector space ℱ(x) = ℱ<sub>x</sub>/𝔪<sub>x</sub> ℱ<sub>x</sub> over κ(x).
+
+**Problem.** Let ℱ be a quasi-coherent sheaf of finite type on a scheme X. If the fibre ℱ(x) is zero, then ℱ is zero on an open neighbourhood of x. So the support of ℱ, the set of points where the stalk is not zero, is closed, and it is also the set of points where the fibre is not zero.
+
+**How the definition helps.** Finite type is used twice. First, the stalk ℱ<sub>x</sub> is finitely generated, so ℱ<sub>x</sub> = 𝔪<sub>x</sub> ℱ<sub>x</sub> gives ℱ<sub>x</sub> = 0 by Nakayama's lemma (our own). Second, each of the finitely many generators near x then has zero germ at x, so it vanishes on an open neighbourhood of x, and ℱ is zero on the intersection of these neighbourhoods (our own). The work is Nakayama's lemma. Finite type excludes the sheaf of the ℤ-module ℚ on Spec ℤ: its fibre at each prime p is ℚ/pℚ = 0, but its stalk there is ℚ (our own). It also excludes the sheaf of the direct sum of all ℤ/pℤ. The support of that sheaf is the set of closed points, which is not closed (our own).
+
+**Paper or page:** [Sheaves of Modules, Lemma 17.9.6](https://stacks.math.columbia.edu/tag/01BA), [Sheaves of Modules, Definition 17.9.1](https://stacks.math.columbia.edu/tag/01B5). It says: “Let (X, 𝒪<sub>X</sub>) be a ringed space. Let ℱ be a sheaf of 𝒪<sub>X</sub>-modules. If ℱ is of finite type then support of ℱ is closed.”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
 
 ### Local presentations make quasi-coherent modules stay quasi-coherent under pullback
 
@@ -1497,6 +3089,117 @@
 - [The Stacks Project, Lemma 17.16.3, Tag 01CC](https://stacks.math.columbia.edu/tag/01CC)
 - [The Stacks Project, Lemma 26.7.3, Tag 01I9](https://stacks.math.columbia.edu/tag/01I9)
 - [The Stacks Project, Lemma 26.7.5, Tag 01IB](https://stacks.math.columbia.edu/tag/01IB)
+
+### On a reduced scheme, constant fibre dimension makes a finite type sheaf locally free
+
+**Remember:** Near each point the sheaf is r copies of the structure sheaf, and r is the rank.
+
+*Makes the theorem clean to state or prove.* MSC 14F06 (Sheaves in algebraic geometry), 13C10. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A sheaf of modules ℱ on a scheme X is locally free of rank r if every point has an open neighbourhood U on which ℱ is isomorphic to r copies of the structure sheaf 𝒪<sub>U</sub>. The fibre of ℱ at a point x is ℱ(x) = ℱ<sub>x</sub> ⊗ κ(x), the stalk reduced modulo the maximal ideal of the local ring at x; here κ(x) is the residue field. For a locally free sheaf of rank r every fibre has dimension r. A scheme is reduced if no local ring has a nonzero nilpotent element.
+
+**Problem.** Let X be a reduced scheme. Let ℱ be a quasi-coherent sheaf of finite type on X: a sheaf that locally comes from a finitely generated module. Then ℱ is locally free of finite rank exactly when the function x ↦ dim ℱ(x) is locally constant on X.
+
+**How the definition helps.** The fibre turns the rank into a function on X, so the criterion can be stated. One direction is the definition: r copies of 𝒪<sub>U</sub> have fibres of dimension r. For the other, lift a basis of ℱ(x) to r sections near x. By Nakayama's lemma they generate ℱ near x (our own). If a combination of them with coefficients a<sub>i</sub> is zero, then at each nearby point y the sections are a basis of ℱ(y), which has dimension r, so every a<sub>i</sub> is zero in κ(y). On a reduced scheme a function that is zero at every point is zero, so the sections are a free basis (our own). That last step is the work, and it needs reduced. Over a field k, the module k over k\[ε\]/(ε²) has one fibre, of dimension 1, but it is not free, because a free module has even dimension over k (our own).
+
+**Paper or page:** [Properties of Schemes, Lemma 28.21.3](https://stacks.math.columbia.edu/tag/0FWH), [Sheaves of Modules, Definition 17.14.1](https://stacks.math.columbia.edu/tag/01C6). It says: “Let X be a reduced scheme. Let ℱ be a quasi-coherent 𝒪<sub>X</sub>-module. Then the equivalent conditions of Lemma 28.21.2 are also equivalent to ℱ is an 𝒪<sub>X</sub>-module of finite type and the function ρ<sub>ℱ</sub> : X → ℤ, x ⟼ dim<sub>κ(x)</sub> ℱ<sub>x</sub> ⊗<sub>𝒪<sub>X</sub>,x</sub> κ(x) is locally constant in the Zariski topology on X.”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
+### On a regular scheme of dimension one, torsion-free coherent sheaves are locally free
+
+**Remember:** No nonzero function kills a nonzero section.
+
+*Rules out counterexamples.* MSC 14F06 (Sheaves in algebraic geometry), 13C12. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A scheme X is integral if it is not empty and the ring of functions on every nonempty affine open set is a domain. A quasi-coherent sheaf ℱ on X comes, on each affine open set Spec A, from an A-module. It is torsion-free if no nonzero function kills a nonzero section: on each affine open set Spec A, am = 0 with a in A and m in ℱ(Spec A) forces a = 0 or m = 0.
+
+**Problem.** Let X be an integral regular scheme of dimension at most 1: X is locally Noetherian and every local ring is a field or a discrete valuation ring (a local principal ideal domain that is not a field). Spec ℤ is an example. Let ℱ be coherent: locally the sheaf of a finitely generated module. Then ℱ is torsion-free exactly when ℱ is locally free of finite rank.
+
+**How the definition helps.** Torsion-free excludes the sheaf k placed at one closed point, which a local parameter kills and which is not locally free (our own). Torsion-free is a condition on stalks, a finitely generated torsion-free module over a principal ideal domain is free, and a coherent sheaf with a free stalk at x is free near x. The work is the fact that a regular local ring of dimension 1 is a discrete valuation ring. Dimension at most 1 is needed: the ideal sheaf of the origin in the plane is torsion-free, but its fibre has dimension 2 at the origin and 1 elsewhere (our own). Regular is needed: on the cusp y² = x³ over a field k, with ring k\[t², t³\], the module k\[t\] is torsion-free and not locally free, because its fibre at the cusp has dimension 2 and its rank is 1 (our own).
+
+**Paper or page:** [Divisors, Lemma 31.11.11](https://stacks.math.columbia.edu/tag/0CC4), [Divisors, Definition 31.11.2](https://stacks.math.columbia.edu/tag/0AVR). It says: “Let X be an integral regular scheme of dimension ≤ 1. Let ℱ be a coherent 𝒪<sub>X</sub>-module. The following are equivalent ℱ is torsion free, ℱ is finite locally free.”
+
+**Sources:**
+
+- [The Stacks Project, Tag 0CC4 (Divisors, Lemma 31.11.11)](https://stacks.math.columbia.edu/tag/0CC4)
+
+### Over an affine base, the higher direct image is the sheaf of the cohomology module
+
+**Remember:** Take the cohomology of the preimage of each open set, and make the result a sheaf.
+
+*True by definition.* MSC 14F06 (Sheaves in algebraic geometry), 14A15. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let f: X → S be a morphism of schemes and ℱ a sheaf of modules on X. The ith higher direct image Rⁱf∗ℱ is the sheaf associated with the presheaf V ↦ Hⁱ(f⁻¹(V), ℱ), the ith cohomology of ℱ on the preimage of V. For i = 0 it is the pushforward f∗ℱ. A quasi-coherent sheaf is one that, on each open set Spec A of a cover, is the sheaf of an A-module M: over the set D(g) where g is invertible, its sections are M with g inverted.
+
+**Problem.** Let f be quasi-compact and quasi-separated: the preimage of each affine open set of S is a finite union of affine open sets, and any two affine open sets in such a preimage meet in a finite union of affine open sets. Let ℱ be quasi-coherent on X. Then every Rⁱf∗ℱ is quasi-coherent. If S = Spec A, then Rⁱf∗ℱ is the sheaf of the A-module Hⁱ(X, ℱ).
+
+**How the definition helps.** With this definition, the sections of Rⁱf∗ℱ over D(g) come from the cohomology of ℱ on f⁻¹(D(g)). So the theorem amounts to one rule: this cohomology is Hⁱ(X, ℱ) with g inverted (our own). For separated X, inverting g in the Čech complex of a finite affine cover gives the Čech complex of f⁻¹(D(g)), and inverting g is exact (our own). The usual definition takes Rⁱf∗ as the right derived functors of the pushforward, and Stacks Lemma 20.7.3 shows that the two agree. The rest of the work is the comparison of Čech and derived functor cohomology, and an induction when X is only quasi-separated. Quasi-compact is needed: for an infinite disjoint union of copies of Spec ℤ over Spec ℤ, already f∗𝒪 is not quasi-coherent (our own).
+
+**Paper or page:** [Cohomology of Sheaves, Lemma 20.7.3](https://stacks.math.columbia.edu/tag/01E4), [Cohomology of Schemes, Lemma 30.4.5](https://stacks.math.columbia.edu/tag/01XJ), [Cohomology of Schemes, Lemma 30.4.6](https://stacks.math.columbia.edu/tag/01XK). It says: “Assume that f is quasi-separated and quasi-compact. For any quasi-coherent 𝒪<sub>X</sub>-module ℱ the higher direct images R<sup>p</sup>f∗ℱ are quasi-coherent on S.”
+
+**Sources:**
+
+- [A. Grothendieck (written with J. Dieudonné), Éléments de géométrie algébrique : III. Étude cohomologique des faisceaux cohérents, Première partie, Publ. Math. IHÉS 11 (1961)](https://doi.org/10.1007/BF02684274)
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
+### Pullback as the left adjoint of pushforward gives the projection formula
+
+**Remember:** Push forward by taking sections over preimages; pull back by the left adjoint of that.
+
+*True by definition.* MSC 14F06 (Sheaves in algebraic geometry), 18F20. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let f: X → Y be a morphism of schemes, or of ringed spaces. The pushforward f∗ℱ of a sheaf of 𝒪<sub>X</sub>-modules ℱ has sections ℱ(f⁻¹(V)) over each open set V of Y. The pullback f\*𝒢 of a sheaf of 𝒪<sub>Y</sub>-modules 𝒢 is the left adjoint of the pushforward: maps f\*𝒢 → ℱ are the same as maps 𝒢 → f∗ℱ. It sends 𝒪<sub>Y</sub> to 𝒪<sub>X</sub> and commutes with direct sums and tensor products. For Spec B → Spec A, it sends the sheaf of an A-module M to the sheaf of M ⊗ B, with the tensor product over A.
+
+**Problem.** Let ℱ be a sheaf of 𝒪<sub>X</sub>-modules. Let ℰ be a sheaf of 𝒪<sub>Y</sub>-modules that is locally free of finite rank: near each point it is a finite direct sum of copies of 𝒪<sub>Y</sub>. Then the pushforward of ℱ ⊗ f\*ℰ is isomorphic to f∗ℱ ⊗ ℰ. With ℱ = 𝒪<sub>X</sub> this says that the pushforward of f\*ℰ is f∗𝒪<sub>X</sub> ⊗ ℰ.
+
+**How the definition helps.** The adjunction gives the comparison map for free. It gives a map f\*f∗ℱ → ℱ. Tensor it with f\*ℰ and use the adjunction again: the result is one map from f∗ℱ ⊗ ℰ to the pushforward of ℱ ⊗ f\*ℰ, defined on all of Y (our own). So it is enough to check it near each point of Y. There ℰ is r copies of 𝒪<sub>Y</sub>, and both sides are r copies of f∗ℱ. The work is in building the pullback as f⁻¹𝒢 ⊗ 𝒪<sub>X</sub> and proving the adjunction. The formula fails for general ℰ. Let j be the inclusion of the plane minus the origin into the plane over a field k, ℱ the structure sheaf, and ℰ the sheaf k at the origin. Then j\*ℰ = 0, so one side is 0. But j∗ℱ is the structure sheaf of the plane, so the other side is ℰ (our own).
+
+**Paper or page:** [Cohomology of Sheaves, Lemma 20.54.2](https://stacks.math.columbia.edu/tag/01E8). It says: “Assume ℰ is finite locally free on Y, see Modules, Definition 17.14.1. Then there exist isomorphisms ℰ ⊗<sub>𝒪<sub>Y</sub></sub> R<sup>q</sup>f∗ℱ ⟶ R<sup>q</sup>f∗(f\*ℰ ⊗<sub>𝒪<sub>X</sub></sub> ℱ) for all q ≥ 0.”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
+### Sheaves built from modules make global sections exact on an affine scheme
+
+**Remember:** Quasi-coherent means locally M\~, and M\~ has the sections M<sub>f</sub> over the set where f is invertible.
+
+*True by definition.* MSC 14F06 (Sheaves in algebraic geometry), 14A15. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let A be a ring. Spec A is the space of prime ideals of A, and D(f) is the open set of primes that do not contain f. For an A-module M, the sheaf M\~ on Spec A has sections M<sub>f</sub> over D(f), where M<sub>f</sub> is M with f inverted. Its stalk at a prime 𝔭 is the localization of M at 𝔭. A sheaf of modules on a scheme is quasi-coherent if open sets of the form Spec A cover the scheme and on each of them the sheaf is M\~ for some A-module M.
+
+**Problem.** On X = Spec A, every quasi-coherent sheaf ℱ is M\~ for M = Γ(X, ℱ), its module of global sections. A sequence of quasi-coherent sheaves on X is exact exactly when the sequence of their global sections is exact. Also Hⁱ(X, ℱ) = 0 for every i &gt; 0.
+
+**How the definition helps.** The stalks of M\~ are the localizations of M, and a sequence of sheaves is exact when it is exact on stalks. A sequence of modules is exact exactly when it is exact after localizing at every prime. So exactness passes both ways (our own). The Stacks Project defines quasi-coherent by local presentations with free sheaves instead. The work is in two places (our own): a sheaf that has the form M\~ only on the sets of a cover of Spec A has that form on all of Spec A, and the higher cohomology vanishes by a Čech computation. On the projective line over a field k, global sections are not exact: restricting functions to two points is a surjective map of sheaves, but on global sections it is the map k → k² (our own).
+
+**Paper or page:** [Cohomology of Schemes, Lemma 30.2.2](https://stacks.math.columbia.edu/tag/01XB), [Schemes, Lemma 26.7.5](https://stacks.math.columbia.edu/tag/01IB). It says: “Let X be a scheme. Let ℱ be a quasi-coherent 𝒪<sub>X</sub>-module. For any affine open U ⊂ X we have Hᵖ(U, ℱ) = 0 for all p &gt; 0.”
+
+**Sources:**
+
+- [J.-P. Serre, Faisceaux algébriques cohérents, Ann. of Math. 61 (1955)](https://doi.org/10.2307/1969915)
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
+### The alternating sum of cohomology dimensions is additive on short exact sequences
+
+**Remember:** Add the dimensions of the even cohomology groups and subtract the dimensions of the odd ones.
+
+*True by definition.* MSC 14F06 (Sheaves in algebraic geometry), 14C40. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let X be a proper scheme over a field k, for example a closed subscheme of a projective space over k. Let ℱ be a coherent sheaf on X: a sheaf of modules that on each affine open set Spec A comes from a finitely generated A-module. The Euler characteristic χ(X, ℱ) is the alternating sum of the dimensions over k of the cohomology groups: dim H⁰(X, ℱ) − dim H¹(X, ℱ) + dim H²(X, ℱ) − …. Each group has finite dimension, and only finitely many are not zero.
+
+**Problem.** If 0 → ℱ<sub>1</sub> → ℱ<sub>2</sub> → ℱ<sub>3</sub> → 0 is a short exact sequence of coherent sheaves on X, then χ(X, ℱ<sub>2</sub>) = χ(X, ℱ<sub>1</sub>) + χ(X, ℱ<sub>3</sub>). The single dimensions are not additive. On the projective line over k, the functions that vanish at two points with coordinates in k form the sheaf 𝒪(−2) inside 𝒪, and the quotient is the functions on the two points. The dimensions of H⁰ are 0, 1 and 2, and the Euler characteristics are −1, 1 and 2.
+
+**How the definition helps.** A short exact sequence of sheaves gives a long exact sequence of cohomology groups. In a finite exact sequence of finite-dimensional vector spaces, the alternating sum of the dimensions is zero. Sorting the terms by sheaf gives the formula (our own). The work is in the definition: every Hⁱ(X, ℱ) has finite dimension, by Serre for projective schemes and by Grothendieck for proper ones, and the groups vanish above the dimension of X (our own). On a regular projective curve, additivity for 𝒪(D − P) inside 𝒪(D) gives χ(𝒪(D)) = χ(𝒪) + deg D by induction on the divisor D. This is the Riemann–Roch formula before duality (our own).
+
+**Paper or page:** [Varieties, Lemma 33.33.2](https://stacks.math.columbia.edu/tag/08AA), [Varieties, Definition 33.33.1](https://stacks.math.columbia.edu/tag/0BEJ). It says: “Let 0 → ℱ<sub>1</sub> → ℱ<sub>2</sub> → ℱ<sub>3</sub> → 0 be a short exact sequence of coherent modules on X. Then χ(X, ℱ<sub>2</sub>) = χ(X, ℱ<sub>1</sub>) + χ(X, ℱ<sub>3</sub>)”
+
+**Sources:**
+
+- [J.-P. Serre, Faisceaux algébriques cohérents, Ann. of Math. 61 (1955)](https://doi.org/10.2307/1969915)
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
 
 ### Čech cochains make cohomology of quasi-coherent sheaves commute with flat base change
 
@@ -1655,6 +3358,25 @@
 **Sources:**
 
 - [A. I. Bondal and M. M. Kapranov, Representable functors, Serre functors, and mutations, Mathematics of the USSR-Izvestiya 35 (1990) 519–541](https://doi.org/10.1070/IM1990v035n03ABEH000716)
+
+### Differentials by generators and relations give the conormal sequence and the Jacobian matrix
+
+**Remember:** Symbols db with the sum rule, the product rule and da = 0 for every function a from the base.
+
+*True by definition.* MSC 14F10 (Differentials and other special sheaves; D-modules; Bernstein-Sato ideals and polynomials), 13N05. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let A → B be a ring map. The module of differentials Ω<sub>B/A</sub> is the B-module generated by symbols db, one for each b in B, with the relations d(b + c) = db + dc, d(bc) = b dc + c db, and da = 0 for a from A. For a morphism X → S of schemes, the sheaf of relative differentials Ω<sub>X/S</sub> is given by Ω<sub>B/A</sub> on each open set Spec B of X that maps into an open set Spec A of S. Here Spec A is the space of prime ideals of A.
+
+**Problem.** Let Z be a closed subscheme of a scheme X over S, and let ℐ be the sheaf of functions that vanish on Z. Then ℐ/ℐ² → Ω<sub>X/S</sub> restricted to Z → Ω<sub>Z/S</sub> → 0 is exact, where the first map sends f to df. So for Z = Spec k\[x<sub>1</sub>, …, x<sub>n</sub>\]/(f<sub>1</sub>, …, f<sub>m</sub>) over a field k, Ω<sub>Z/k</sub> has generators dx<sub>1</sub>, …, dx<sub>n</sub> and relations df<sub>j</sub> = 0, written with partial derivatives. For y² = x³ the relation is 2y dy = 3x² dx. Both coefficients vanish at the origin, so the differentials need two generators there and one elsewhere.
+
+**How the definition helps.** With generators and relations, the theorem can be read off. A function on Z is a function on X modulo ℐ. So Ω<sub>Z/S</sub> has the generators of Ω<sub>X/S</sub> and the extra relations df = 0 for f in ℐ. The product rule makes d(fg) zero on Z when f and g are in ℐ, so the first map is defined on ℐ/ℐ² (our own account). Affine n-space has the free differentials dx<sub>1</sub>, …, dx<sub>n</sub>, which gives the example. In the quote, 𝒞<sub>Z/X</sub> is ℐ/ℐ². Hartshorne defines the sheaf Ω<sub>X/S</sub> by ℐ/ℐ² for the diagonal in X ×<sub>S</sub> X instead. The work is the proof that the two definitions agree.
+
+**Paper or page:** [Morphisms of Schemes, Lemma 29.33.15](https://stacks.math.columbia.edu/tag/01UZ). It says: “Let i : Z → X be an immersion of schemes over S. There is a canonical exact sequence 𝒞<sub>Z/X</sub> → i\*Ω<sub>X/S</sub> → Ω<sub>Z/S</sub> → 0 where the first arrow is induced by d<sub>X/S</sub> and the second arrow comes from Lemma 29.33.8.”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+- [A. Grothendieck and J. Dieudonné, Éléments de géométrie algébrique IV: Étude locale des schémas et des morphismes de schémas, Quatrième partie, Publications Mathématiques de l'IHÉS 32 (1967) 5–361](https://doi.org/10.1007/BF02732123)
 
 ### The dualizing sheaf extends Serre duality to Cohen–Macaulay schemes
 
@@ -1972,6 +3694,25 @@
 **Sources:**
 
 - [The Stacks Project, Crystalline cohomology, Lemma 64.15.1 (Tag 07J6)](https://stacks.math.columbia.edu/tag/07J6)
+
+### The Dieudonné–Manin classification leaves exactly three Newton polygons for an abelian surface
+
+**Remember:** An isocrystal is a list of slopes, and a slope with denominator r comes r at a time.
+
+*True by definition. Confidence: medium.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 14L05, 14K10. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let k be an algebraically closed field of characteristic p, let K be the fraction field of its ring of Witt vectors, and let σ be the Frobenius map of K. An isocrystal is a K-vector space N of finite dimension with a bijective additive map F such that F(av) = σ(a)F(v). For coprime integers s and r with r &gt; 0, the isocrystal of slope s/r has a basis v, Fv, …, F<sup>r−1</sup>v with Fʳv = pˢv. The Dieudonné–Manin classification says that every isocrystal is a direct sum of such isocrystals, and that the summands are unique. The Newton polygon of N is the list of its slopes, where each summand of slope s/r adds the slope s/r to the list r times. An abelian variety A of dimension g has an isocrystal of dimension 2g: the Dieudonné module of A, a lattice over the Witt vectors with a Frobenius-linear map, with p inverted.
+
+**Problem.** An abelian surface over k has one of exactly three Newton polygons: the slopes are (0, 0, 1, 1), or (0, 1/2, 1/2, 1), or (1/2, 1/2, 1/2, 1/2). An elliptic curve has slopes (0, 1) or (1/2, 1/2). Each of these lists occurs.
+
+**How the definition helps.** The classification turns the theorem into a count of lists of fractions. Three facts limit the list of an abelian variety (our own account of standard facts). The slopes lie between 0 and 1, because F and pF⁻¹ both preserve a lattice in N. The list is symmetric: the slopes λ and 1 − λ occur equally often, because A is isogenous to its dual. A slope with denominator r occurs a multiple of r times. For a list of length 4, a slope 1/3 would need 2/3 as well and so 6 places, a slope 1/4 would need 8, and a denominator of 5 or more needs at least 5 places. So the slopes are 0, 1/2 and 1, and symmetry leaves the three lists. Products of ordinary and supersingular elliptic curves give all three (our own). The work is the classification theorem, which says that the category of isocrystals is semisimple and names its simple objects.
+
+**Wikipedia:** [F-crystal](https://en.wikipedia.org/wiki/F-crystal). It says: “The category of such F-isocrystals is abelian and semisimple, so every F-isocrystal is a direct sum of simple F-isocrystals.”
+
+**Sources:**
+
+- [Yu. I. Manin, The theory of commutative formal groups over fields of finite characteristic, Russian Math. Surveys 18 (1963)](https://doi.org/10.1070/RM1963v018n06ABEH001142)
+- [M. Demazure, Lectures on p-divisible groups, Lecture Notes in Mathematics 302, Springer, 1972](https://doi.org/10.1007/BFb0060741)
 
 ### Defining π₁ by unramified Galois extensions makes the function-field Galois map surjective
 
@@ -2420,6 +4161,152 @@
 
 **Sources:** none listed.
 
+### The absolute Frobenius fixes every point and commutes with every morphism
+
+**Remember:** The absolute Frobenius fixes every point and raises every function to the power p.
+
+*True by definition.* MSC 14G17 (Positive characteristic ground fields in algebraic geometry), 13A35, 14A15. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let p be a prime number. A scheme X has characteristic p if p = 0 in its sheaf of functions 𝒪<sub>X</sub>. The absolute Frobenius F<sub>X</sub>: X → X is the identity on the underlying space and sends each function g to gᵖ. Now let X be a scheme over S, both of characteristic p. Let X<sup>(p)</sup> be the fibre product of X → S with F<sub>S</sub>: S → S. Over a field, X<sup>(p)</sup> is cut out by the equations of X with each coefficient raised to the power p. The relative Frobenius F<sub>X/S</sub>: X → X<sup>(p)</sup> is the one morphism over S whose composite with the projection X<sup>(p)</sup> → X is F<sub>X</sub>.
+
+**Problem.** For every morphism f: X → Y of schemes of characteristic p, f ∘ F<sub>X</sub> = F<sub>Y</sub> ∘ f. The absolute Frobenius F<sub>X</sub> is a universal homeomorphism: it is a homeomorphism and stays one after every base change. For a nonempty scheme X over a field k, F<sub>X</sub> is a morphism over k only when k has p elements. The relative Frobenius is always a morphism over the base.
+
+**How the definition helps.** The first fact comes straight from the definition: a ring homomorphism φ has φ(aᵖ) = φ(a)ᵖ, and this is the commuting square. A prime ideal contains aᵖ exactly when it contains a, so a ↦ aᵖ gives the identity map on Spec A. The map a ↦ aᵖ is additive only because p = 0, by the binomial theorem (our own remark). The universal homeomorphism needs more: F<sub>X</sub> is integral and bijective and gives purely inseparable extensions of residue fields. F<sub>X</sub> respects k only when aᵖ = a for all a in k, so only for the field with p elements (our own check). The commuting square for X → S and the universal property of the fibre product give F<sub>X/S</sub>.
+
+**Paper or page:** [Varieties, Lemma 33.36.3](https://stacks.math.columbia.edu/tag/0CC8), [Varieties, Lemma 33.36.2](https://stacks.math.columbia.edu/tag/0CC7), [Varieties, Definition 33.36.4](https://stacks.math.columbia.edu/tag/0CC9). It says: “Then the absolute frobenius F<sub>X</sub> : X → X is a universal homeomorphism, is integral, and induces purely inseparable residue field extensions.”
+
+**Sources:** none listed.
+
+### A closed subset of a product of intervals makes the Berkovich spectrum compact and Hausdorff
+
+**Remember:** Bounded multiplicative seminorms sit in a product of closed intervals.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 46J20, 54D30. arXiv math.AG, math.FA. Level 3: graduate.
+
+**Definition.** Let R be a seminormed ring: a commutative ring with a unit and a map \|·\|<sub>R</sub> to the real numbers ≥ 0 with \|0\|<sub>R</sub> = 0, \|−1\|<sub>R</sub> ≤ 1, \|xy\|<sub>R</sub> ≤ \|x\|<sub>R</sub> \|y\|<sub>R</sub> and \|x + y\|<sub>R</sub> ≤ \|x\|<sub>R</sub> + \|y\|<sub>R</sub>. The Berkovich spectrum ℳ(R) is the set of maps ‖·‖ : R → ℝ<sub>≥0</sub> with ‖0‖ = 0, ‖1‖ = 1, ‖xy‖ = ‖x‖‖y‖ and ‖x + y‖ ≤ ‖x‖ + ‖y‖ that are bounded by the seminorm: ‖r‖ ≤ \|r\|<sub>R</sub>. Its topology is that of a subspace of the product of the closed intervals \[0, \|r\|<sub>R</sub>\], one for each r in R.
+
+**Problem.** For every seminormed ring R, the Berkovich spectrum ℳ(R) is a compact Hausdorff space.
+
+**How the definition helps.** The product of the closed intervals \[0, \|r\|<sub>R</sub>\] is compact and Hausdorff by Tychonoff's theorem. Each condition in the definition is an equation or a weak inequality between at most three coordinates, so it gives a closed subset (our own step). A closed subset of a compact Hausdorff space is compact and Hausdorff. The definition gives no reason for the spectrum to have a point. The work moves there: Theorem 2.14 of the paper shows that ℳ(R) is not empty when \|1\|<sub>R</sub> = 1. Its proof passes to a quotient field and chooses a minimal seminorm on it.
+
+**Paper or page:** [Berkovich Motives, Definition 2.13](https://arxiv.org/abs/2412.03382). It says: “By its definition, ℳ(R) is a compact Hausdorff space.”
+
+**Sources:**
+
+- [V. G. Berkovich, Spectral Theory and Analytic Geometry over Non-Archimedean Fields, Mathematical Surveys and Monographs 33, American Mathematical Society, 1990](https://doi.org/10.1090/surv/033)
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### A finite intersection of rational subsets is rational: multiply the generators
+
+**Remember:** Multiply the numerators, and multiply the denominators.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 13A18. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let X = Spa(A, A<sup>+</sup>) be the adic spectrum of a Huber pair: its points x are the continuous valuations f ↦ \|f(x)\| on the topological ring A that are at most 1 on the subring A<sup>+</sup>. Let s be an element of A and T a finite subset of A such that the ideal T·A generated by T is open in A. The rational subset U(T/s) is the set of points x of X with \|t(x)\| ≤ \|s(x)\| ≠ 0 for all t in T.
+
+**Problem.** The intersection of two rational subsets of Spa(A, A<sup>+</sup>) is a rational subset. If the two subsets are given by (T, s) and (T′, s′), then their intersection is the set where \|tt′\|, \|ts′\| and \|st′\| are at most \|ss′\| ≠ 0, for all t in T and t′ in T′.
+
+**How the definition helps.** The definition uses only inequalities between absolute values, and absolute values are multiplicative. So the conditions \|t\| ≤ \|s\| ≠ 0 and \|t′\| ≤ \|s′\| ≠ 0 together say the same as the conditions on the products. One point needs care: the new finite set must generate an open ideal. The ideals T·A and T′·A both contain an ideal of definition I, so the products tt′ generate an ideal that contains I<sup>2</sup>, and this ideal is open. The work lies in the next theorem of the text, from Huber: a rational subset is the adic spectrum of a complete Huber pair that has a universal property.
+
+**Paper or page:** [Definition 3.1.1 and Proposition 3.1.2](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “The intersection of finitely many rational subsets is again rational.”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+- [R. Huber, A generalization of formal schemes and rigid analytic varieties, Math. Z. 217 (1994)](https://doi.org/10.1007/BF02571959)
+
+### A function on a complete Huber pair is a unit exactly when it vanishes at no point
+
+**Remember:** No zero on Spa means a unit, as on Spec.
+
+*Makes the theorem clean to state or prove.* MSC 14G22 (Rigid analytic geometry), 13A18. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let (A, A<sup>+</sup>) be a Huber pair: a Huber ring A with an open, integrally closed subring A<sup>+</sup> of power-bounded elements. A continuous valuation on A is a map a ↦ \|a\| from A to Γ ∪ {0}, for a totally ordered abelian group Γ, with \|ab\| = \|a\|\|b\|, \|a+b\| ≤ max(\|a\|, \|b\|), \|0\| = 0, \|1\| = 1, and with the set {a : \|a\| &lt; γ} open for each γ in the image; two such maps are equivalent if they order the elements of A in the same way. The adic spectrum Spa(A, A<sup>+</sup>) is the set of equivalence classes of continuous valuations with \|f\| ≤ 1 for all f in A<sup>+</sup>, with the topology generated by the sets {x : \|f(x)\| ≤ \|g(x)\| ≠ 0} for f and g in A.
+
+**Problem.** Let (A, A<sup>+</sup>) be a complete Huber pair. If A is not the zero ring, then Spa(A, A<sup>+</sup>) is not empty. An element f of A is invertible if and only if \|f(x)\| ≠ 0 at every point x of Spa(A, A<sup>+</sup>).
+
+**How the definition helps.** A point x gives each element f a value \|f(x)\|, so the phrase that f vanishes at no point has a meaning, as it does for the prime ideals of a ring. The second claim follows from the first. Let f be not invertible. Then 1 is not in the closure of the ideal (f): otherwise fg − 1 is topologically nilpotent for some g, and then fg is invertible. So the separated completion of A/f is not zero. A point of its adic spectrum gives a point of Spa(A, A<sup>+</sup>) where f vanishes. The work is the first claim, that a nonzero complete Huber pair has a continuous valuation. The text cites Huber's Proposition 3.6 for it.
+
+**Paper or page:** [Definition 2.3.2 and Proposition 2.3.10](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “An element f ∈ A is invertible if and only if for all x ∈ X, \|f(x)\| ≠ 0.”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+
+### A ring of integral elements is the set of functions bounded by 1 on its adic spectrum
+
+**Remember:** A<sup>+</sup> records which inequalities \|f\| ≤ 1 hold at every point.
+
+*Makes the theorem clean to state or prove.* MSC 14G22 (Rigid analytic geometry), 13A18, 13B22. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let A be a Huber ring: a topological ring with an open subring whose topology is given by the powers of a finitely generated ideal. A ring of integral elements of A is a subring A<sup>+</sup> that is open, is integrally closed in A, and lies in the ring A° of power-bounded elements (elements whose powers form a bounded set); the pair (A, A<sup>+</sup>) is then called a Huber pair. Its adic spectrum Spa(A, A<sup>+</sup>) is the set of equivalence classes of continuous valuations x on A with \|f(x)\| ≤ 1 for all f in A<sup>+</sup>.
+
+**Problem.** Let (A, A<sup>+</sup>) be a complete Huber pair and X = Spa(A, A<sup>+</sup>). Then A<sup>+</sup> is the set of all f in A with \|f(x)\| ≤ 1 for every point x of X. So the set X of valuations determines A<sup>+</sup>, and two different rings of integral elements of A have different adic spectra.
+
+**How the definition helps.** The definition asks for properties that a set of the form {f : \|f(x)\| ≤ 1 for all x in X} has, so such an equality can hold. Such a set is a subring, by the rules \|fg\| = \|f\|\|g\| and \|f+g\| ≤ max(\|f\|, \|g\|). It is integrally closed: if f<sup>n</sup> + a<sub>1</sub> f<sup>n−1</sup> + … + a<sub>n</sub> = 0 and every \|a<sub>i</sub>(x)\| ≤ 1, then \|f(x)\| &gt; 1 is impossible, because f<sup>n</sup> would be the largest term (our own check). The work is the converse, which the text cites from Huber's Lemma 3.3: an element with \|f(x)\| ≤ 1 at every point lies in A<sup>+</sup>. Proposition 3.3.1 of the same text turns this into a bijection between rings of integral elements and the sets of continuous valuations cut out by conditions \|f\| ≤ 1 for f in A°.
+
+**Paper or page:** [Definition 2.2.12 and Proposition 2.3.10](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “One has A<sup>+</sup> = {f ∈ A \| \|f(x)\| ≤ 1, for all x ∈ X}.”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+
+### A Tate ring is a ring of definition with one topologically nilpotent element inverted
+
+**Remember:** One small unit gives the topology, and its inverse gives the ring.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 13J99, 46J05. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A Huber ring is a topological ring A with an open subring A<sub>0</sub>, called a ring of definition, whose topology is given by the powers of a finitely generated ideal. A Tate ring is a Huber ring that contains a topologically nilpotent unit: an invertible element g whose powers g<sup>n</sup> tend to 0. For example, ℚ<sub>p</sub> and ℚ<sub>p</sub>⟨T⟩ are Tate rings with g = p, but ℤ<sub>p</sub> and ℤ<sub>p</sub>\[\[T\]\] are not.
+
+**Problem.** Let A be a Tate ring with a topologically nilpotent unit g, and let A<sub>0</sub> be any ring of definition of A. Then g<sup>n</sup> lies in A<sub>0</sub> for some n. For such n, the powers of g<sup>n</sup> A<sub>0</sub> form a basis of neighbourhoods of 0 in A<sub>0</sub>, and A = A<sub>0</sub>\[1/g<sup>n</sup>\]. So one element generates an ideal of definition, and A arises from A<sub>0</sub> when that element is inverted.
+
+**How the definition helps.** The unit g gives both facts in a few lines. For x in A, the products g<sup>n</sup> x tend to 0 and A<sub>0</sub> is open, so they lie in A<sub>0</sub> for large n. Thus x lies in A<sub>0</sub>\[1/g\]. Next, replace g by a power that lies in an ideal of definition I. Multiplication by 1/g is continuous, so gA<sub>0</sub> is open and contains some I<sup>m</sup>. Then g<sup>m</sup> A<sub>0</sub> ⊂ I<sup>m</sup> ⊂ gA<sub>0</sub>, so g and I give the same topology. So in a Tate ring no ideal has to be chosen: one element gives the topology. The proof uses only the definition, and later results rest on it, for example that every map out of a Tate ring is adic (Lemma 5.1.2 of the same text).
+
+**Paper or page:** [Definition 2.2.5 and Proposition 2.2.6](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “there exists n large enough so that g<sup>n</sup> ∈ A<sub>0</sub>, and then A<sub>0</sub> is g<sup>n</sup>-adic. Furthermore A = A<sub>0</sub>\[(g<sup>n</sup>)<sup>−1</sup>\].”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+- [P. Scholze and J. Weinstein, Berkeley Lectures on p-adic Geometry, Princeton University Press, 2020](https://doi.org/10.23943/princeton/9780691202082.001.0001)
+
+### A uniform separated Tate ring has no nilpotent elements
+
+**Remember:** A nilpotent element stays power-bounded under every division by g.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 13J99, 46J05. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let A be a Huber ring: a topological ring with an open subring whose topology is given by the powers of a finitely generated ideal. An element x of A is power-bounded if for each open neighbourhood U of 0 there is an open neighbourhood V of 0 with V·x<sup>n</sup> ⊂ U for all n ≥ 0. The ring A is uniform if the subring A° of power-bounded elements is bounded, that is, for each U some V has V·A° ⊂ U.
+
+**Problem.** Let A be a uniform Huber ring that is separated (Hausdorff) and Tate, which means that A has a unit g whose powers tend to 0. Then A is reduced: its only nilpotent element is 0. The ring ℚ<sub>p</sub>\[T\]/T<sup>2</sup> with the p-adic topology is not uniform, because its power-bounded elements form the unbounded ring ℤ<sub>p</sub> ⊕ ℚ<sub>p</sub> T.
+
+**How the definition helps.** Let x be nilpotent. Then g<sup>−n</sup>x is nilpotent for every n. A nilpotent element has only finitely many distinct powers, so it is power-bounded. Hence g<sup>−n</sup>x lies in A°, and x lies in g<sup>n</sup> A° for all n. Because A° is bounded, it is a ring of definition, and it carries the g-adic topology. Because A is separated, the sets g<sup>n</sup> A° meet only in 0, so x = 0. A stronger fact needs real work. For an analytic Huber pair with A uniform, Theorem 5.2.1 of the same text, from Berkovich, says that A maps homeomorphically onto its image in the product of the completed residue fields K(x) of the points x of its adic spectrum.
+
+**Paper or page:** [Definition 2.2.11 and the remark after it](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “We remark that if A is separated, Tate, and uniform, then A is reduced.”
+
+**Sources:**
+
+- [P. Scholze and J. Weinstein, Berkeley Lectures on p-adic Geometry, Princeton University Press, 2020](https://doi.org/10.23943/princeton/9780691202082.001.0001)
+
+### Along an adic map of Huber pairs, the preimage of a rational subset is rational
+
+**Remember:** Open ideals stay open, so rational stays rational.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 13J99. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A Huber ring is a topological ring A with an open subring A<sub>0</sub>, called a ring of definition, and a finitely generated ideal I of A<sub>0</sub>, called an ideal of definition, whose powers form a basis of open neighbourhoods of 0. A continuous homomorphism f : A → B of Huber rings is adic if, for rings of definition A<sub>0</sub> and B<sub>0</sub> with f(A<sub>0</sub>) ⊂ B<sub>0</sub> and an ideal of definition I of A<sub>0</sub>, the ideal of B<sub>0</sub> generated by f(I) is an ideal of definition. If this holds for one choice of A<sub>0</sub>, B<sub>0</sub> and I, it holds for every choice.
+
+**Problem.** Let (A, A<sup>+</sup>) → (B, B<sup>+</sup>) be an adic map of Huber pairs. Then the preimage of each rational subset of Spa(A, A<sup>+</sup>) under the map Spa(B, B<sup>+</sup>) → Spa(A, A<sup>+</sup>) is a rational subset of Spa(B, B<sup>+</sup>). A rational subset is a set {x : \|t(x)\| ≤ \|s(x)\| ≠ 0 for all t in T} for a finite set T that generates an open ideal.
+
+**How the definition helps.** The definition makes open ideals stay open. The preimage of the set given by T and s is the set given by f(T) and f(s), because \|a(y)\| for a in A is \|f(a)(y)\|. It remains to check that f(T) generates an open ideal of B. The ideal T·A contains an ideal of definition I. Because f is adic, f(I) generates an ideal of definition of B<sub>0</sub>, which is open, and the ideal generated by f(T) contains it. The claim fails for ℤ<sub>p</sub> → ℤ<sub>p</sub>\[\[T\]\], which is not adic. The preimage of the rational subset {p ≠ 0} of Spa ℤ<sub>p</sub> is the open unit disc, which is not quasi-compact, while rational subsets are quasi-compact (our own combination of statements of the text).
+
+**Paper or page:** [Definition 5.1.1 and Proposition 5.1.5](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “If (A, A<sup>+</sup>) → (B, B<sup>+</sup>) is adic, then pullback along the associated map of topological spaces Spa(B, B<sup>+</sup>) → Spa(A, A<sup>+</sup>) preserves rational subsets.”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+- [P. Scholze and J. Weinstein, Berkeley Lectures on p-adic Geometry, Princeton University Press, 2020](https://doi.org/10.23943/princeton/9780691202082.001.0001)
+
 ### Berkovich spectra give p-adic analytic spaces that are locally connected
 
 **Remember:** A Berkovich point measures the size of functions, not just where they vanish.
@@ -2437,6 +4324,121 @@
 **Sources:**
 
 - [Vladimir G. Berkovich, Spectral Theory and Analytic Geometry over Non-Archimedean Fields, Mathematical Surveys and Monographs 33, American Mathematical Society (1990)](https://doi.org/10.1090/surv/033)
+
+### Coefficients that tend to 0 allow Weierstrass division, so Tate algebras are noetherian
+
+**Remember:** Coefficients that tend to 0 leave a last largest term to divide by.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14G22 (Rigid analytic geometry), 12J27, 13J05. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let K be a field that is complete for a nontrivial nonarchimedean absolute value, such as the field ℚ<sub>p</sub> of p-adic numbers. The Tate algebra T<sub>n</sub> = K⟨ξ<sub>1</sub>, …, ξ<sub>n</sub>⟩ is the ring of formal power series ∑ a<sub>α</sub>ξ<sup>α</sup> in n variables with coefficients in K such that \|a<sub>α</sub>\| tends to 0 as the degree of the monomial ξ<sup>α</sup> grows. These are the power series that converge on the closed unit polydisc, and the Gauss norm of such a series is its largest \|a<sub>α</sub>\|.
+
+**Problem.** The Tate algebra T<sub>n</sub> is a noetherian unique factorization domain of Krull dimension n. So every ideal of T<sub>n</sub> is finitely generated, and every ideal of the Tate algebra K⟨ξ⟩ in one variable is generated by one element.
+
+**How the definition helps.** Because the coefficients tend to 0, a nonzero series has a largest coefficient, and only finitely many coefficients are that large. After a change of variables, a series g is distinguished in ξ<sub>n</sub>: as a series in ξ<sub>n</sub> over T<sub>n−1</sub>, its coefficient of ξ<sub>n</sub><sup>s</sup> is a unit with the Gauss norm of g, and later coefficients are smaller. Weierstrass division by g then makes T<sub>n</sub>/(g) a finite T<sub>n−1</sub>-module, and induction on n gives the noetherian property. In one variable, each series is a unit times a polynomial, so each ideal is principal. These summaries are our own; the work is Weierstrass division. On the open disc this fails: the factors of log(1+T) give a strictly increasing chain of principal ideals (our own).
+
+**Wikipedia:** [Restricted power series](https://en.wikipedia.org/wiki/Restricted_power_series), [Weierstrass preparation theorem](https://en.wikipedia.org/wiki/Weierstrass_preparation_theorem). It says: “As consequence of the division, preparation theorems and Noether normalization, T<sub>n</sub> is a Noetherian unique factorization domain of Krull dimension n.”
+
+**Paper or page:** [Example 3.1.9](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “But ℂ<sub>p</sub>⟨T<sub>1</sub>, …, T<sub>n</sub>⟩ is noetherian, so case 3 applies.”
+
+**Sources:**
+
+- [J. Tate, Rigid analytic spaces, Invent. Math. 12 (1971)](https://doi.org/10.1007/BF01403307)
+- [S. Bosch, U. Güntzer and R. Remmert, Non-Archimedean Analysis, Grundlehren der mathematischen Wissenschaften 261, Springer, 1984](https://doi.org/10.1007/978-3-642-52229-1)
+
+### Completing a Huber pair does not change its adic spectrum
+
+**Remember:** A continuous valuation cannot tell a ring from its completion.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14G22 (Rigid analytic geometry), 13J10, 13A18. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let (A, A<sup>+</sup>) be a Huber pair, and let A<sub>0</sub> be a ring of definition of A: an open subring whose topology is given by the powers of a finitely generated ideal I. The completion of A is Â = Â<sub>0</sub> ⊗ A, with the tensor product over A<sub>0</sub>, where Â<sub>0</sub> is the inverse limit of the rings A<sub>0</sub>/I<sup>n</sup>. The completion of the pair is (Â, Â<sup>+</sup>), where Â<sup>+</sup> is the closure of the image of A<sup>+</sup> in Â.
+
+**Problem.** For every Huber pair (A, A<sup>+</sup>), the natural map from Spa(Â, Â<sup>+</sup>) to Spa(A, A<sup>+</sup>) is a homeomorphism. This map restricts a continuous valuation on Â to A. So a Huber pair and its completion have the same points and the same open sets.
+
+**How the definition helps.** Completion adds only limits of elements of A, and a continuous valuation is fixed by its values on a dense subring. So the restriction map from Spa(Â, Â<sup>+</sup>) to Spa(A, A<sup>+</sup>) is one-to-one (our own check, using that the sets {\|a\| &lt; γ} are open). The real work is that every point of Spa(A, A<sup>+</sup>) extends to Â and that the open sets match. The text cites Huber's Proposition 3.9 for the whole statement. The text does not define Â<sup>+</sup>; we take the closure of the image of A<sup>+</sup>, the usual convention (our own reading). The result is used at once: it shows that a rational subset is the adic spectrum of its ring of functions (Theorem 3.1.3 of the same text).
+
+**Paper or page:** [Proposition 2.3.9](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “Then the natural map is a homeomorphism Spa(Â, Â<sup>+</sup>) ≅ Spa(A, A<sup>+</sup>).”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+
+### Linear factors fix a point of the Berkovich line by the sizes of T − a, which gives four types of points
+
+**Remember:** A point of the line is a nested family of discs, and the type says how the family ends.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 32P05, 12J25. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let C be an algebraically closed field that is complete for a nontrivial nonarchimedean absolute value. The Berkovich affine line over C is the set of multiplicative seminorms on the polynomial ring C\[T\] that extend the absolute value of C. Its topology is the weakest one for which x ↦ ‖f‖<sub>x</sub> is continuous for every polynomial f. Each a in C gives the point f ↦ \|f(a)\|. The points with ‖T‖<sub>x</sub> ≤ 1 form the closed unit disc, which is the Berkovich spectrum of the Tate algebra C⟨T⟩<sub>1</sub>.
+
+**Problem.** A point x of the closed unit disc is determined by the numbers x<sub>a</sub> = ‖T − a‖<sub>x</sub> for a in C with \|a\| ≤ 1. The points have four types. Type 1: some x<sub>a</sub> is 0. Type 2: the smallest x<sub>a</sub> is positive and is the absolute value of an element of C. Type 3: the smallest x<sub>a</sub> is positive and is not such a value. Type 4: no x<sub>a</sub> is smallest. The closed unit disc is an inverse limit of finite trees.
+
+**How the definition helps.** C is algebraically closed, so every polynomial is a constant times a product of factors T − a. A multiplicative seminorm is therefore fixed by its values on these factors. The ultrametric inequality limits the values: x<sub>a</sub> ≤ max(x<sub>b</sub>, \|a − b\|) and \|a − b\| ≤ max(x<sub>a</sub>, x<sub>b</sub>). For finitely many a these inequalities give a finite tree, and the disc is the inverse limit. A point is thus a nested family of discs with centre a and radius x<sub>a</sub>, and the type says how the family ends (our own picture). That the disc is the spectrum of C⟨T⟩<sub>1</sub> is our own check. The work is to show that every solution of the inequalities comes from a point, and to find the residue field of each type.
+
+**Wikipedia:** [Berkovich space](https://en.wikipedia.org/wiki/Berkovich_space). It says: “the n-dimensional Berkovich affine space over k, denoted 𝔸ⁿ<sub>k</sub>, is the set of multiplicative seminorms on k\[x<sub>1</sub>, …, x<sub>n</sub>\] extending the norm on k.”
+
+**Paper or page:** [Berkovich Motives, Section 2.4](https://arxiv.org/abs/2412.03382). It says: “any point is determined by the collection of norms ‖T − a‖ with a ∈ C.”
+
+**Sources:**
+
+- [V. G. Berkovich, Spectral Theory and Analytic Geometry over Non-Archimedean Fields, Mathematical Surveys and Monographs 33, American Mathematical Society, 1990](https://doi.org/10.1090/surv/033)
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### Maps between affinoid adic spaces are maps of complete Huber pairs in the other direction
+
+**Remember:** A ringed space with a valuation at every point.
+
+*Makes the theorem clean to state or prove.* MSC 14G22 (Rigid analytic geometry), 14A15. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Consider triples of a topological space X, a sheaf 𝒪<sub>X</sub> of topological rings on X, and for each point x an equivalence class of continuous valuations on the stalk of 𝒪<sub>X</sub> at x. A morphism of triples is a continuous map of spaces with a continuous map of the sheaves of rings that is compatible with the valuations at each point. An adic space is a triple with an open cover by triples isomorphic to Spa(A, A<sup>+</sup>), the adic spectrum of a sheafy Huber pair (one whose structure presheaf is a sheaf) with its structure sheaf and its valuations.
+
+**Problem.** The functor (A, A<sup>+</sup>) ↦ Spa(A, A<sup>+</sup>) from sheafy complete Huber pairs to adic spaces is fully faithful. So the morphisms of adic spaces from Spa(B, B<sup>+</sup>) to Spa(A, A<sup>+</sup>) are the same as the continuous ring homomorphisms A → B that map A<sup>+</sup> into B<sup>+</sup>.
+
+**How the definition helps.** The valuations in a triple do the job that the word local does for locally ringed spaces. A morphism of triples gives a continuous ring homomorphism A → B on global sections. Compatibility with the valuations makes the map of spaces the one that this homomorphism induces. The homomorphism sends A<sup>+</sup> into B<sup>+</sup>, because A<sup>+</sup> is the set of functions with absolute value at most 1 at all points (our own sketch). The work is to show that the map of sheaves is the induced one too; the text cites Huber's Proposition 2.1. The sheaf condition matters: for a pair that is not sheafy, with the sheafified presheaf, the statement fails (appendix to lecture 3 of the same text).
+
+**Paper or page:** [Definition 3.2.1 and Proposition 3.2.2](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “The functor (A, A<sup>+</sup>) ↦ Spa(A, A<sup>+</sup>) from sheafy complete Huber pairs to adic spaces is fully faithful.”
+
+**Sources:**
+
+- [R. Huber, A generalization of formal schemes and rigid analytic varieties, Math. Z. 217 (1994)](https://doi.org/10.1007/BF02571959)
+
+### Maps out of the free uniform Banach algebra on T with \|T\| ≤ 1 are the elements of norm at most 1
+
+**Remember:** A map out of the ring of the unit ball picks one element of size at most 1.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 46J05, 32P05. arXiv math.AG. Level 3: graduate.
+
+**Definition.** For a Banach ring A, the closed unit ball over A is given by the ring A⟨T⟩<sub>1</sub>, the free uniform Banach A-algebra on one element T with \|T\| ≤ 1. To build it, give the polynomial ring A\[T\] the norm \|∑ a<sub>i</sub> T<sup>i</sup>\| = ∑ \|a<sub>i</sub>\|<sub>A</sub>. Then take the uniform completion: complete for the seminorm x ↦ lim \|x<sup>n</sup>\|<sup>1/n</sup>. A Banach ring is uniform when its norm is the supremum over its Berkovich spectrum. By Proposition 2.21, this holds exactly when \|x<sup>n</sup>\| = \|x\|<sup>n</sup> for all x and all n ≥ 1.
+
+**Problem.** Let B be a uniform Banach ring with a map A → B of Banach rings. The maps of Banach A-algebras A⟨T⟩<sub>1</sub> → B correspond one to one to the elements b of B with \|b\|<sub>B</sub> ≤ 1: the map sends T to b. The bound is needed, because there is no free seminormed A-algebra on an element whose size has no bound.
+
+**How the definition helps.** The correspondence is what 'free' means, so it holds by the definition once the ring is built. The check has two steps (our own details). First, the map ∑ a<sub>i</sub> T<sup>i</sup> ↦ ∑ a<sub>i</sub> b<sup>i</sup> does not increase the norm ∑ \|a<sub>i</sub>\|<sub>A</sub>, by the triangle inequality and \|b<sup>i</sup>\|<sub>B</sub> ≤ 1. Second, a map from a Banach ring to a uniform Banach ring does not increase lim \|x<sup>n</sup>\|<sup>1/n</sup>, so it extends to the uniform completion. The paper uses A⟨T⟩<sub>1</sub> to define ball-invariant sheaves, which take the same value on A and on A⟨T⟩<sub>1</sub>. The work is in the uniform completion: Proposition 2.21 shows that the completed ring is uniform. The remark on the bound is from Section 2.1 of the paper.
+
+**Paper or page:** [Berkovich Motives, Definition 5.1](https://arxiv.org/abs/2412.03382). It says: “Here A⟨T⟩<sub>1</sub> is the free uniform Banach A-algebra on a variable T with \|T\| ≤ 1.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### One open adic subring makes discrete rings, adic rings and Banach algebras all Huber rings
+
+**Remember:** The adic topology is asked of an open subring, not of the whole ring.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 13J99. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A Huber ring is a topological ring A (a ring with a topology in which addition and multiplication are continuous) that has an open subring A<sub>0</sub> and a finitely generated ideal I of A<sub>0</sub> such that the powers I<sup>n</sup>, for n ≥ 0, form a basis of open neighbourhoods of 0. Such a subring A<sub>0</sub> is called a ring of definition, and I is called an ideal of definition. Neither A<sub>0</sub> nor A has to be complete.
+
+**Problem.** Three kinds of rings are Huber rings: every ring with the discrete topology, every ring with the I-adic topology for a finitely generated ideal I, and every Banach algebra over a nonarchimedean field. So the rings behind schemes, formal schemes and rigid spaces are rings of one kind.
+
+**How the definition helps.** The definition asks for an adic topology only on one open subring, so each case needs one choice. For a discrete ring, take A<sub>0</sub> = A and I = 0. For a ring with the I-adic topology, take A<sub>0</sub> = A. For a Banach algebra, take A<sub>0</sub> to be the unit ball and I = gA<sub>0</sub>, where g is a nonzero element of the field with \|g\| &lt; 1. The work comes later. The text sets as its goal that formal schemes and rigid spaces become full subcategories of adic spaces, but it states only that Spa is fully faithful on sheafy complete Huber pairs (Proposition 3.2.2, from Huber). The two embeddings are proved in Huber's 1994 paper (our own pointer).
+
+**Paper or page:** [Definition 2.2.1 and Example 2.2.2](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “We give three examples to indicate that adic spaces encompass schemes, formal schemes, and rigid spaces, respectively.”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+- [R. Huber, A generalization of formal schemes and rigid analytic varieties, Math. Z. 217 (1994)](https://doi.org/10.1007/BF02571959)
 
 ### Restricting which covers count gives analytic geometry over the p-adic numbers
 
@@ -2457,6 +4459,119 @@
 - [John Tate, Rigid analytic spaces, Inventiones Mathematicae 12 (1971) 257–289](https://doi.org/10.1007/BF01403307)
 - [Brian Conrad, Several approaches to non-archimedean geometry, in: p-adic Geometry, University Lecture Series 45, AMS (2008)](https://math.stanford.edu/~conrad/papers/aws.pdf)
 
+### Sections with \|f\| ≤ 1 at every point form the integral structure presheaf, a sheaf when 𝒪<sub>X</sub> is
+
+**Remember:** A bound that is tested at each point glues for free.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 14F06. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let X = Spa(A, A<sup>+</sup>) be the adic spectrum of a Huber pair, with a ring of definition A<sub>0</sub> and an ideal of definition I. For a rational subset U = {x : \|t(x)\| ≤ \|s(x)\| ≠ 0 for all t in T}, the ring 𝒪<sub>X</sub>(U) is the completion of A\[1/s\] for the topology given by the powers of the ideal I·A<sub>0</sub>\[t/s : t ∈ T\], and 𝒪<sub>X</sub><sup>+</sup>(U) is the closure in it of the integral closure of the image of A<sup>+</sup>\[t/s : t ∈ T\] in A\[1/s\]. For an open set W, 𝒪<sub>X</sub>(W) and 𝒪<sub>X</sub><sup>+</sup>(W) are the inverse limits of these rings over the rational subsets U in W; 𝒪<sub>X</sub> is the structure presheaf and 𝒪<sub>X</sub><sup>+</sup> the integral structure presheaf.
+
+**Problem.** For every open subset U of X = Spa(A, A<sup>+</sup>), the ring 𝒪<sub>X</sub><sup>+</sup>(U) is the set of all f in 𝒪<sub>X</sub>(U) with \|f(x)\| ≤ 1 at every point x of U. So if the structure presheaf 𝒪<sub>X</sub> is a sheaf, then 𝒪<sub>X</sub><sup>+</sup> is a sheaf too.
+
+**How the definition helps.** The condition \|f(x)\| ≤ 1 is tested at one point at a time, so it passes to inverse limits and to gluing. Take sections of 𝒪<sub>X</sub><sup>+</sup> on the sets of an open cover that agree on the overlaps. If 𝒪<sub>X</sub> is a sheaf, they glue to one section f of 𝒪<sub>X</sub>, and \|f(x)\| ≤ 1 holds at each point because it holds on a set of the cover (our own wording). The formula needs a check only on rational subsets. There it is this fact: for a complete Huber pair (B, B<sup>+</sup>), the ring B<sup>+</sup> is the set of f with \|f\| ≤ 1 at all points of Spa(B, B<sup>+</sup>). This fact carries the work, and the text cites Huber for it (Proposition 2.3.10).
+
+**Paper or page:** [Definition 3.1.6 and Proposition 3.1.7](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “In particular 𝒪<sub>X</sub><sup>+</sup> is a sheaf if 𝒪<sub>X</sub> is.”
+
+**Sources:**
+
+- [R. Huber, A generalization of formal schemes and rigid analytic varieties, Math. Z. 217 (1994)](https://doi.org/10.1007/BF02571959)
+
+### Seminorms on the polynomial ring make Berkovich affine space Hausdorff and locally compact
+
+**Remember:** Affine space is a growing union of compact balls.
+
+*True by definition. Confidence: medium.* MSC 14G22 (Rigid analytic geometry), 32P05, 54D45. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let k be a field that is complete for a nonarchimedean absolute value, and let X be an affine variety over k with ring of functions A. The Berkovich analytification of X is the set of multiplicative seminorms on A that extend the absolute value of k, with the weakest topology for which x ↦ ‖f‖<sub>x</sub> is continuous for every f in A. For A = k\[x<sub>1</sub>, …, x<sub>n</sub>\] this is the Berkovich affine space of dimension n. A general variety is covered by affine pieces, and their analytifications are glued.
+
+**Problem.** The Berkovich affine space of dimension n over k is Hausdorff and locally compact, and it is not compact. It is the increasing union of the closed balls ‖x<sub>1</sub>‖ ≤ r, …, ‖x<sub>n</sub>‖ ≤ r. Each ball is the Berkovich spectrum of a ring of power series that converge on the ball.
+
+**How the definition helps.** If one copies the complex definition and uses the points of k<sup>n</sup>, the space is totally disconnected, because k is, and there is no good analytic theory. Berkovich's definition puts the space inside a product of copies of ℝ, one for each polynomial, so it is Hausdorff by the definition (our own step). On the ball where all ‖x<sub>i</sub>‖ ≤ r, each ‖f‖ is at most the sum of \|a\|·r<sup>d</sup> over the terms a·x<sup>I</sup> of f, where d is the degree of the term. So the ball is a closed subset of a product of closed intervals, and Tychonoff's theorem makes it compact (our own detail). Each point lies in an open set where all ‖x<sub>i</sub>‖ &lt; r, inside such a ball, so the space is locally compact. The function ‖x<sub>1</sub>‖ has no bound, so the space is not compact (our own). An affine variety gives the closed subset of seminorms that vanish on its equations, so it is Hausdorff and locally compact too (our own). The work that remains is the sheaf of analytic functions and the gluing of affine pieces, which Berkovich's book carries out.
+
+**Wikipedia:** [Berkovich space](https://en.wikipedia.org/wiki/Berkovich_space). It says: “This is not a Berkovich spectrum, but is an increasing union of the Berkovich spectra of rings of power series that converge in some ball (so it is locally compact).”
+
+**Sources:**
+
+- [V. G. Berkovich, Spectral Theory and Analytic Geometry over Non-Archimedean Fields, Mathematical Surveys and Monographs 33, American Mathematical Society, 1990](https://doi.org/10.1090/surv/033)
+
+### The Berkovich spectrum of ℤ joins all primes and the real place in one compact tree
+
+**Remember:** One branch for each prime, one for the real numbers, all meeting at the trivial norm.
+
+*Makes the theorem clean to state or prove.* MSC 14G22 (Rigid analytic geometry), 12J20, 54F50. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** The Berkovich spectrum ℳ(ℤ) of the integers is the set of maps ‖·‖ : ℤ → ℝ<sub>≥0</sub> with ‖0‖ = 0, ‖1‖ = 1, ‖mn‖ = ‖m‖‖n‖ and ‖m + n‖ ≤ ‖m‖ + ‖n‖. Each such map is at most the usual absolute value. The topology is the weakest one for which the map ‖·‖ ↦ ‖n‖ is continuous for every integer n.
+
+**Problem.** ℳ(ℤ) is a compact space made of branches that meet at one point. For each prime p there is a branch of seminorms \|·\|<sub>p,ε</sub> with \|p\| = ε and 0 ≤ ε &lt; 1. For ε = 0 the seminorm is 0 on the multiples of p and 1 elsewhere. One more branch holds the powers \|·\|<sup>ε</sup> of the usual absolute value, 0 &lt; ε ≤ 1. All branches meet at the trivial norm, which is 1 on every nonzero integer. An open set that contains the trivial norm contains all but finitely many branches.
+
+**How the definition helps.** Ostrowski's theorem lists the points, so the content of the definition is the topology. On a branch, ‖n‖ is continuous in ε for each n. So a branch is a copy of an interval, and its end is the trivial norm, at ε → 1 for a prime and at ε → 0 for the usual absolute value (our own check). A basic open set around the trivial norm restricts ‖n‖ for finitely many n, and these n have only finitely many prime factors. So the set contains every other prime branch whole (our own). This is why infinitely many branches still give a compact space. The word tree is our own. The work is Ostrowski's theorem, extended to the seminorms that vanish on a prime ideal.
+
+**Wikipedia:** [Berkovich space](https://en.wikipedia.org/wiki/Berkovich_space), [Ostrowski's theorem](https://en.wikipedia.org/wiki/Ostrowski%27s_theorem). It says: “For each p (prime or infinity) we get a branch which is homeomorphic to a real interval, the branches meet at the point corresponding to the trivial valuation.”
+
+**Sources:**
+
+- [A. Ostrowski, Über einige Lösungen der Funktionalgleichung φ(x)·φ(y) = φ(xy), Acta Math. 41 (1916)](https://doi.org/10.1007/BF02422947)
+- [V. G. Berkovich, Spectral Theory and Analytic Geometry over Non-Archimedean Fields, Mathematical Surveys and Monographs 33, American Mathematical Society, 1990](https://doi.org/10.1090/surv/033)
+
+### The generic fibre of Spa ℤ<sub>p</sub>\[\[T\]\] is a union of closed discs that is not quasi-compact
+
+**Remember:** At each point the powers of T fall below p, but at no common rate.
+
+*Makes the theorem clean to state or prove.* MSC 14G22 (Rigid analytic geometry), 13J05. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Give the ring ℤ<sub>p</sub>\[\[T\]\] the topology in which the powers of the ideal (p, T) form a basis of neighbourhoods of 0. Its adic spectrum X = Spa(ℤ<sub>p</sub>\[\[T\]\], ℤ<sub>p</sub>\[\[T\]\]) is the space of continuous valuations x on ℤ<sub>p</sub>\[\[T\]\] with \|f(x)\| ≤ 1 for all f. The adic open unit disc over ℚ<sub>p</sub> is the open subset of X where \|p(x)\| ≠ 0; it is the generic fibre of X over Spa ℤ<sub>p</sub>, the preimage of the point of Spa ℤ<sub>p</sub> where p does not vanish.
+
+**Problem.** The adic open unit disc over ℚ<sub>p</sub> is the increasing union of the rational subsets {x : \|T<sup>n</sup>(x)\| ≤ \|p(x)\| ≠ 0} of X for n ≥ 1. The set for n is the closed disc Spa ℚ<sub>p</sub>⟨T, T<sup>n</sup>/p⟩, where \|T\| ≤ \|p\|<sup>1/n</sup>. The open unit disc is not quasi-compact, so it is not the adic spectrum of a Huber pair.
+
+**How the definition helps.** The adic definition makes the generic fibre an honest open subset, so a cover by rational subsets can be read off. The element T is topologically nilpotent in ℤ<sub>p</sub>\[\[T\]\] and valuations are continuous, so \|T<sup>n</sup>(x)\| tends to 0 at each point x. On the disc \|p(x)\| ≠ 0, so \|T<sup>n</sup>(x)\| ≤ \|p(x)\| for some n. The set for this n is rational, because the ideal (T<sup>n</sup>, p) is open. The work is a continuous surjective map κ from X without its one non-analytic point to \[0, ∞\], which compares \|T\| with \|p\| (Proposition 4.2.6 of the same text). The disc is the preimage of (0, ∞\], which is not compact, so the disc is not quasi-compact.
+
+**Paper or page:** [Section 4.2](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “It is not quasi-compact (otherwise its image under κ would lie in a compact interval), and in particular it is not affinoid.”
+
+**Sources:**
+
+- [P. Scholze and J. Weinstein, Berkeley Lectures on p-adic Geometry, Princeton University Press, 2020](https://doi.org/10.23943/princeton/9780691202082.001.0001)
+
+### The image of a pseudo-uniformizer is a pseudo-uniformizer, so every map out of a Tate ring is adic
+
+**Remember:** Units go to units, and small goes to small.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 13J99. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A Huber ring is a topological ring with an open subring, called a ring of definition, whose topology is given by the powers of a finitely generated ideal, called an ideal of definition. A pseudo-uniformizer of a Huber ring A is a unit ϖ of A that is topologically nilpotent: its powers ϖ<sup>n</sup> tend to 0. A Huber ring with a pseudo-uniformizer is called a Tate ring; for example, in ℚ<sub>p</sub> every nonzero element of pℤ<sub>p</sub> is a pseudo-uniformizer.
+
+**Problem.** Let A be a Tate ring and f : A → B a continuous ring homomorphism to a Huber ring B. Then f(ϖ) is a pseudo-uniformizer of B for each pseudo-uniformizer ϖ of A. So B is a Tate ring, and f is adic: for suitable rings of definition, f maps an ideal of definition of A to generators of an ideal of definition of B.
+
+**How the definition helps.** The definition uses only two properties, and a continuous ring homomorphism keeps both. It maps units to units. It maps a sequence that tends to 0 to a sequence that tends to 0. So f(ϖ) is a topologically nilpotent unit of B. The work is Proposition 2.2.6 of the same text: in a Tate ring, a power of a pseudo-uniformizer generates an ideal of definition of each ring of definition. Apply it to ϖ in A and to f(ϖ) in B. The claim fails when A has no such unit: the map ℤ<sub>p</sub> → ℤ<sub>p</sub>\[\[T\]\] is not adic (Remark 5.1.7 of the same text).
+
+**Paper or page:** [Definition 2.2.5 and Lemma 5.1.2](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “If A contains a topologically nilpotent unit ϖ, then f(ϖ) ∈ B is also a topologically nilpotent unit, and thus B is Tate as well.”
+
+**Sources:**
+
+- [P. Scholze and J. Weinstein, Berkeley Lectures on p-adic Geometry, Princeton University Press, 2020](https://doi.org/10.23943/princeton/9780691202082.001.0001)
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+
+### The word spectral lets one say that every adic spectrum has the shape of a prime spectrum
+
+**Remember:** Spectral means: it has the shape of some Spec R.
+
+*Makes the theorem clean to state or prove.* MSC 14G22 (Rigid analytic geometry), 54B35. arXiv math.AG, math.GN. Level 3: graduate.
+
+**Definition.** A topological space is spectral if it has three properties. It is quasi-compact: every open cover has a finite subcover. It has a basis of quasi-compact open sets that is closed under finite intersections. It is sober: every irreducible closed subset is the closure of exactly one point.
+
+**Problem.** Let (A, A<sup>+</sup>) be a Huber pair: A is a topological ring with an open subring whose topology comes from the powers of a finitely generated ideal, and A<sup>+</sup> is an open, integrally closed subring of elements whose powers stay bounded. Its adic spectrum Spa(A, A<sup>+</sup>), the space of continuous valuations on A that are at most 1 on A<sup>+</sup>, is spectral (Huber). By Hochster's theorem a spectral space is homeomorphic to the prime spectrum Spec R of some commutative ring R, and also to an inverse limit of finite T<sub>0</sub> spaces. So each adic spectrum is, as a topological space, a prime spectrum, although its points are valuations and no ring R comes with it.
+
+**How the definition helps.** The word spectral packs three topological properties into one. So Huber's theorem takes one line to state, and the topological facts about prime spectra pass to adic spectra. For example, Spa(A, A<sup>+</sup>) is quasi-compact, and each irreducible closed subset has exactly one generic point (our own examples). The definition does not make the theorem easy to prove. The work is in Huber's proof that Spa(A, A<sup>+</sup>) has the three properties, and in Hochster's proof that the three properties are enough to build a ring R.
+
+**Wikipedia:** [Spectral space](https://en.wikipedia.org/wiki/Spectral_space). It says: “a spectral space is a topological space that is homeomorphic to the spectrum of a commutative ring”
+
+**Paper or page:** [Theorem 2.3.3](https://doi.org/10.23943/princeton/9780691202082.001.0001), [Definition 2.3.4](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “The topological space Spa(A, A<sup>+</sup>) is spectral.”
+
+**Sources:**
+
+- [M. Hochster, Prime ideal structure in commutative rings, Trans. Amer. Math. Soc. 142 (1969)](https://doi.org/10.1090/S0002-9947-1969-0251026-X)
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+
 ### Finite covers detect Galois
 
 **Remember:** If every cover stays fixed, every algebraic j-invariant stays fixed.
@@ -2476,6 +4591,25 @@
 - [Yasutaka Ihara, Profinite braid groups, Galois representations and complex multiplications (1986)](https://annals.math.princeton.edu/1986/123-1/p03)
 - [Hiroaki Nakamura, Arithmetic and Combinatorics in Galois fundamental groups, §0 (2019)](https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/2120-09.pdf)
 - [Gennadiĭ Belyĭ, On Galois extensions of a maximal cyclotomic field (1980)](https://doi.org/10.1070/IM1980v014n02ABEH001096)
+
+### Defining the upper half-plane as a conjugacy class of homomorphisms makes its points the complex structures on ℝ²
+
+**Remember:** A point of the half-plane is a way to make ℝ² into a copy of ℂ.
+
+*True by definition. Confidence: medium.* MSC 14G35 (Modular and Shimura varieties), 11F03, 32M15. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let h₀ be the homomorphism from ℂ<sup>×</sup> to GL₂(ℝ) that sends a + bi to the matrix with rows (a, −b), (b, a). Let X be the set of all conjugates g h₀ g⁻¹ with g in GL₂(ℝ). Each h in X gives the matrix J = h(i), which has J² = −1, and h(a + bi) = a + bJ. The matrix J has one line of eigenvectors with eigenvalue i in ℂ², and exactly one vector of the form (τ, 1) spans it. The older definition is the set of complex numbers τ with Im τ &gt; 0, on which the matrix with rows (a, b), (c, d) acts by sending τ to (aτ + b)/(cτ + d).
+
+**Problem.** The map that sends h to τ is a bijection from X to the set of complex numbers that are not real. It sends h₀ to i, and it sends g h g⁻¹ to (aτ + b)/(cτ + d), where g has rows (a, b), (c, d). The set X is the set of all complex structures on ℝ². The matrices that commute with h₀ are the nonzero matrices with rows (a, −b), (b, a), so the upper half-plane is SL₂(ℝ)/SO(2). A complex torus of dimension 1 is a quotient ℂ/Λ by a lattice Λ. The orbits of GL₂(ℤ) on X correspond to the isomorphism classes of these tori, so these classes correspond to the orbits of SL₂(ℤ) on the upper half-plane.
+
+**How the definition helps.** The set X is one orbit by definition, so the group acts transitively with no computation. If v is an eigenvector of J, then gv is an eigenvector of gJg⁻¹, and g(τ, 1) = (aτ + b, cτ + d) is a multiple of ((aτ + b)/(cτ + d), 1). This gives the formula for the action (our own step). Every J with J² = −1 is conjugate to h₀(i): take the matrix g with columns v and Jv for any nonzero v (our own). A complex torus of dimension 1 is ℝ²/ℤ² with a complex structure J, after a choice of basis of its lattice, and a change of basis conjugates J by a matrix in GL₂(ℤ) (our own). Matrices of negative determinant swap the upper and the lower half-plane. The work is the linear algebra that matches J with τ. Deligne uses this definition, with GL₂ replaced by other groups, to define Shimura varieties.
+
+**Wikipedia:** [Shimura variety](https://en.wikipedia.org/wiki/Shimura_variety). It says: “a G(ℝ)-conjugacy class X of homomorphisms h: S → G<sub>ℝ</sub> satisfying the following axioms”
+
+**Sources:**
+
+- [P. Deligne, Travaux de Shimura, Séminaire Bourbaki 1970/71, exposé 389, Lecture Notes in Mathematics 244, Springer, 1971](https://doi.org/10.1007/BFb0058700)
+- [P. Deligne, Variétés de Shimura: interprétation modulaire, et techniques de construction de modèles canoniques, Proc. Sympos. Pure Math. 33, part 2, Amer. Math. Soc., 1979](https://doi.org/10.1090/pspum/033.2/546620)
 
 ### Torsion bases remove automorphisms
 
@@ -2608,6 +4742,43 @@ $$k<sub>\\Omega</sub>=N-{  deg}(G)-1+g\\quad \\text{and}\\quad d<sub>\\Omega</su
 $$”
 
 **Sources:** none listed.
+
+### Discrete valuation rings at the points of a regular curve make every rational map to a proper variety a morphism
+
+**Remember:** A curve is regular when the maximal ideal of the local ring at each closed point has one generator, so every function has an order of zero or pole there.
+
+*True by definition.* MSC 14H05 (Algebraic functions and function fields in algebraic geometry), 14E05. arXiv math.AG. Level 3: graduate.
+
+**Definition.** A curve over a field k is here an integral separated scheme of finite type over k of dimension 1. It is regular at a closed point x if the maximal ideal of the local ring 𝒪<sub>X,x</sub> has one generator t. Then 𝒪<sub>X,x</sub> is a discrete valuation ring: every nonzero rational function is a unit times tⁿ for one integer n, its order at x. For a curve, regular is the same as normal. A rational map from X to a variety Y is a morphism from a nonempty open subset of X to Y, where two such maps are the same if they agree on a smaller nonempty open set.
+
+**Problem.** Let X be a regular curve over a field k and let Y be a proper variety over k, for example a projective variety. Then every rational map from X to Y extends in exactly one way to a morphism X → Y. So a birational map between regular projective curves is an isomorphism. The theorem fails for a surface: the map (x, y) ↦ \[x : y\] from the plane to ℙ¹ has no value at the origin.
+
+**How the definition helps.** At a point x where the map is not yet defined, the definition gives a discrete valuation ring R = 𝒪<sub>X,x</sub> with fraction field the function field K of X. The rational map is a morphism Spec K → Y. Because Y is proper, the valuative criterion extends it in exactly one way to Spec R → Y, and the extension spreads to an open neighbourhood of x (our own account). The work is the valuative criterion. A singular curve can fail: on the nodal cubic y² = x²(x + 1), in characteristic not 2, the function y/x takes the values 1 and −1 at the two points above the node, so it has no value at the node (our own).
+
+**Paper or page:** [Algebraic Curves, Lemma 53.2.2](https://stacks.math.columbia.edu/tag/0BXZ), [Algebraic Curves, Lemma 53.2.1](https://stacks.math.columbia.edu/tag/0BXY). It says: “Let k be a field. Let X be a normal curve and Y a proper variety. The set of rational maps from X to Y is the same as the set of morphisms X → Y.”
+
+**Sources:**
+
+- [The Stacks Project, Tag 0BXZ (Algebraic Curves, Lemma 53.2.2)](https://stacks.math.columbia.edu/tag/0BXZ)
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
+### Weighting each point by the degree of its residue field makes every principal divisor have degree zero
+
+**Remember:** The degree adds the coefficients, each multiplied by the degree over k of the residue field of its point.
+
+*True by definition.* MSC 14H05 (Algebraic functions and function fields in algebraic geometry), 14C20. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let X be a regular projective curve over a field k: an integral scheme of dimension 1, projective over k, whose local rings at closed points are discrete valuation rings. A divisor on X is a finite integer sum D = ∑ n<sub>p</sub> p of closed points. The residue field κ(p) of a closed point is a finite extension of k, and the degree of the point p is \[κ(p) : k\]. The degree of D is deg D = ∑ n<sub>p</sub> · \[κ(p) : k\]. Over an algebraically closed field every closed point has degree 1, and deg D is the sum of the coefficients.
+
+**Problem.** On a regular projective curve over a field k, the divisor of every nonzero rational function has degree zero. So a function has as many zeros as poles, counted with multiplicity and with the degrees of the points. Linearly equivalent divisors, which differ by the divisor of a function, have the same degree.
+
+**How the definition helps.** The weights make every fibre of a map to the projective line count the same. A function f that is not algebraic over k is a finite morphism from X to ℙ¹ of some degree n, and div(f) is the fibre over 0 minus the fibre over ∞, each point counted with its ramification index e<sub>p</sub> (our own account). Over a point q, the fibre has degree ∑ e<sub>p</sub> · \[κ(p) : k\] = n · \[κ(q) : k\]. The points 0 and ∞ have degree 1, so both fibres have degree n. The work is this formula for a finite extension of discrete valuation rings (our own). A function that is algebraic over k has no zeros and no poles. Without the weights the theorem fails: on ℙ¹ over ℝ, the function x² + 1 has a simple zero at one point, with residue field ℂ, and a double pole at ∞ (our own).
+
+**Wikipedia:** [Divisor (algebraic geometry)](https://en.wikipedia.org/wiki/Divisor_%28algebraic_geometry%29). It says: “If X is a projective curve over k, then the divisor of a nonzero rational function f on X has degree zero.”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
 
 ### Double covers of the sphere count the moduli of hyperelliptic curves as 2g − 1
 
@@ -2748,6 +4919,25 @@ $$”
 
 - [Ernst S. Selmer, The diophantine equation ax³ + by³ + cz³ = 0, Acta Mathematica 85 (1951) 203–362](https://doi.org/10.1007/BF02395746)
 
+### A purely inseparable multiplication by p puts every supersingular j-invariant in the field with p² elements
+
+**Remember:** On a supersingular curve, multiplication by p is the Frobenius map twice.
+
+*True by definition.* MSC 14H52 (Elliptic curves), 11G20, 14K10. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let A be an abelian variety of dimension g over an algebraically closed field of characteristic p. It is ordinary if it has pᵍ points of order dividing p, the largest possible number. An elliptic curve E is supersingular if it has no point of order p. This is the same as to say that multiplication by p on E is purely inseparable: it is one-to-one on points. An abelian variety is supersingular if it is isogenous to a product of supersingular elliptic curves, that is, joined to the product by a surjective homomorphism with finite kernel. An elliptic curve is ordinary or supersingular, but an abelian variety of dimension 2 or more can be neither.
+
+**Problem.** The j-invariant is the number that classifies elliptic curves up to isomorphism over the algebraic closure. The j-invariant of every supersingular elliptic curve in characteristic p lies in the field 𝔽<sub>p²</sub> with p² elements. So there are at most p² supersingular elliptic curves up to isomorphism over the algebraic closure, while there are infinitely many ordinary ones.
+
+**How the definition helps.** With this definition the proof compares two maps of degree p². The Frobenius map F raises the coordinates of a point to the pth power. It maps E to the curve E<sup>(p)</sup> whose equation has the coefficients of E raised to the pth power. A purely inseparable map of degree p² that starts at E is F applied twice, followed by an isomorphism (our own, a standard fact on curves). Multiplication by p has degree p² and ends at E. So E is isomorphic to the curve whose coefficients are those of E raised to the power p², and j(E) equals its own power p². The elements of the algebraic closure with this property are the p² elements of 𝔽<sub>p²</sub>. The work is to show that the definitions of supersingular agree, which uses the factorization of multiplication by p as F followed by its dual map (our own).
+
+**Wikipedia:** [Supersingular elliptic curve](https://en.wikipedia.org/wiki/Supersingular_elliptic_curve). It says: “All supersingular j-invariants in characteristic p lie in the finite field 𝔽<sub>p²</sub>.”
+
+**Sources:**
+
+- [M. Deuring, Die Typen der Multiplikatorenringe elliptischer Funktionenkörper, Abh. Math. Sem. Univ. Hamburg 14 (1941)](https://doi.org/10.1007/BF02940746)
+- [J. H. Silverman, The Arithmetic of Elliptic Curves, 2nd edition, Graduate Texts in Mathematics 106, Springer, 2009](https://doi.org/10.1007/978-0-387-09494-6)
+
 ### Elliptic curves as lattice quotients have n² points killed by n
 
 **Remember:** Points killed by n form an n-by-n grid modulo the lattice.
@@ -2797,6 +4987,25 @@ $$”
 **Sources:**
 
 - [An Elementary Formal Proof of the Group Law on Weierstrass Elliptic Curves in any Characteristic, arXiv:2302.10640 (2023)](https://arxiv.org/abs/2302.10640v2)
+
+### The Hasse invariant makes supersingularity one polynomial equation in the coefficients of the curve
+
+**Remember:** Frobenius acts on a line, so it is one number, and supersingular means that the number is 0.
+
+*True by definition.* MSC 14H52 (Elliptic curves), 11G20, 14G17. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let E be an elliptic curve over a field k of characteristic p. The cohomology group H¹(E, O) of the sheaf O of functions on E is a line over k, a vector space of dimension 1. The pth power map on functions gives a map F\* of this line with F\*(av) = aᵖF\*(v). Choose a basis vector v. Then F\*(v) = Av for one number A, the Hasse invariant. The vector cv gives c<sup>p−1</sup>A in place of A, so only the statement A = 0 is independent of v. The curve E is supersingular, which means that it has no point of order p over the algebraic closure, exactly when A = 0.
+
+**Problem.** Let E be the plane cubic curve f(x, y, z) = 0. Then E is supersingular if and only if the coefficient of (xyz)<sup>p−1</sup> in f<sup>p−1</sup> is zero. For the curve y² = x(x − 1)(x − λ) with p odd, this says that the sum of C(n, i)²λⁱ over 0 ≤ i ≤ n is zero, where n = (p − 1)/2 and C(n, i) is the binomial coefficient. So at most (p − 1)/2 values of λ give a supersingular curve.
+
+**How the definition helps.** A map of a line is one number, so the definition makes supersingularity one equation, and the equation can be computed. For a plane cubic, the line H¹(E, O) is the same as the cohomology group H² of the plane with coefficients in the sheaf O(−3), and this group is spanned by the class of 1/(xyz) (our own account of Hartshorne's proof). The pth power map on E lifts to the map that sends g to f<sup>p−1</sup>gᵖ. It sends 1/(xyz) to f<sup>p−1</sup>/(xyz)ᵖ. In this cohomology group only the monomial (xyz)<sup>p−1</sup> of f<sup>p−1</sup> gives a nonzero class, so A is its coefficient (our own). The work is the proof that A = 0 exactly when E has no point of order p. It uses that the dual of the Frobenius map is separable exactly when A is not zero (our own).
+
+**Wikipedia:** [Hasse–Witt matrix](https://en.wikipedia.org/wiki/Hasse%E2%80%93Witt_matrix). It says: “For a plane curve defined by a cubic f(X,Y,Z) = 0, the Hasse invariant is zero if and only if the coefficient of (XYZ)<sup>p−1</sup> in f<sup>p−1</sup> is zero.”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+- [J. H. Silverman, The Arithmetic of Elliptic Curves, 2nd edition, Graduate Texts in Mathematics 106, Springer, 2009](https://doi.org/10.1007/978-0-387-09494-6)
 
 ### Translation-defined Weil pairings take values in nth roots of unity
 
@@ -2912,6 +5121,24 @@ $$”
 
 - [A. N. Todorov, The Weil–Petersson geometry of the moduli space of SU(n ≥ 3) (Calabi–Yau) manifolds I, Communications in Mathematical Physics 126 (1989), 325–346](https://doi.org/10.1007/BF02125128)
 
+### Complex abelian varieties up to isogeny are the rational vector spaces with a polarizable complex structure
+
+**Remember:** Forget the lattice, keep the rational vector space.
+
+*True by definition. Confidence: medium.* MSC 14K02 (Isogeny), 14C30, 14K20. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** An isogeny of abelian varieties is a surjective homomorphism with finite kernel. The category of abelian varieties up to isogeny has the abelian varieties as its objects. Its maps from A to B are the elements of Hom(A, B) ⊗ ℚ, which are the fractions f/n of a homomorphism f and a nonzero integer n. In this category every isogeny f has an inverse: there is an isogeny g in the other direction such that g∘f is multiplication by an integer n, and g/n is the inverse of f. Two abelian varieties are isomorphic in this category exactly when there is an isogeny between them.
+
+**Problem.** Send a complex abelian variety V/Λ, with V a complex vector space and Λ a lattice, to the rational vector space W = Λ ⊗ ℚ with the map J on W ⊗ ℝ = V that is multiplication by i. This is an equivalence from the category of complex abelian varieties up to isogeny to the category of pairs (W, J) for which some alternating form ψ on W with rational values has ψ(Jx, Jy) = ψ(x, y) and ψ(Jx, x) &gt; 0 for nonzero x. Such a pair is called a polarizable rational Hodge structure of type (−1, 0), (0, −1).
+
+**How the definition helps.** A homomorphism from V/Λ to V′/Λ′ is a complex linear map from V to V′ that sends Λ into Λ′. A rational linear map from Λ ⊗ ℚ to Λ′ ⊗ ℚ that commutes with the two maps J has an integer multiple that sends Λ into Λ′. So the maps of pairs are exactly the elements of Hom ⊗ ℚ, by definition of the category (our own). Every pair occurs: choose a lattice Λ in W, and an integer multiple of ψ has integer values on Λ, so the torus (W ⊗ ℝ)/Λ is an abelian variety. Another choice of lattice gives an isogenous torus, so the choice does not matter in this category (our own). Without isogenies the lattice must be kept, and the answer is a structure over ℤ, not over ℚ. This is one reason why the group of a Shimura datum is an algebraic group over ℚ (our own). The work is the theorem that a complex torus with such a form ψ is a projective variety.
+
+**Wikipedia:** [Riemann form](https://en.wikipedia.org/wiki/Riemann_form), [Abelian variety](https://en.wikipedia.org/wiki/Abelian_variety), [Isogeny](https://en.wikipedia.org/wiki/Isogeny). It says: “Furthermore, the complex torus C<sup>g</sup>/Λ admits the structure of an abelian variety if and only if there exists an alternating bilinear form α such that (Λ,α) is a Riemann form.”
+
+**Sources:**
+
+- [C. Birkenhake and H. Lange, Complex Abelian Varieties, 2nd edition, Grundlehren der mathematischen Wissenschaften 302, Springer, 2004](https://doi.org/10.1007/978-3-662-06307-1)
+
 ### Defining isogeny degree by function fields makes degrees multiply under composition
 
 **Remember:** Compose the maps, then multiply the degrees in the tower of fields.
@@ -2929,6 +5156,40 @@ $$”
 **Sources:**
 
 - [Joseph H. Silverman, The Arithmetic of Elliptic Curves, Chapter III (2009)](https://doi.org/10.1007/978-0-387-09494-6)
+
+### Lattices in the adelic Tate module list all abelian varieties isogenous to a given one
+
+**Remember:** A finite subgroup of A is a lattice that contains the Tate module.
+
+*True by definition. Confidence: low.* MSC 14K02 (Isogeny), 11G10, 14K15. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let A be an abelian variety of dimension g over an algebraically closed field of characteristic 0. Let A\[n\] be the group of points that n kills. It is a copy of (ℤ/n)<sup>2g</sup>. The adelic Tate module T(A) is the inverse limit of the groups A\[n\] over all n ≥ 1, where the map from A\[mn\] to A\[n\] is multiplication by m. It is the product of the p-adic Tate modules over all primes p. It is a free module of rank 2g over Ẑ, the product of the rings ℤₚ of p-adic integers over all primes p. The rational adelic Tate module is V(A) = T(A) ⊗ ℚ, a free module of rank 2g over the ring A<sub>f</sub> = Ẑ ⊗ ℚ of finite adeles.
+
+**Problem.** The quotient V(A)/T(A) is the group of all torsion points of A. Take the pairs (B, f) of an abelian variety B and a map f from B to A that is an isogeny divided by a nonzero integer. The rule that sends (B, f) to the image f(T(B)) is a bijection from the isomorphism classes of such pairs to the set of lattices in V(A). A lattice here is a Ẑ-submodule that is free of rank 2g and spans V(A) over ℚ. For an elliptic curve ℂ/Λ, these lattices match the lattices Λ′ in Λ ⊗ ℚ, and B is ℂ/Λ′.
+
+**How the definition helps.** The first statement is the definition read backwards: T(A) ⊗ (ℚ/ℤ) is the union of the groups A\[n\] (our own). So a finite subgroup C of A is the same as a lattice L between T(A) and V(A), namely the set of elements whose class modulo T(A) lies in C. The quotient map from A to B = A/C identifies T(B) with L (our own). Division by integers then reaches the lattices that do not contain T(A). The p-adic Tate module for one prime p sees only the subgroups of order a power of p. The adelic module holds all primes at once (our own). The work is in two standard facts: A\[n\] is a copy of (ℤ/n)<sup>2g</sup>, and the quotient of A by a finite subgroup is again an abelian variety. In characteristic p the p-adic part of the module is too small, and another object must replace it there.
+
+**Wikipedia:** [Tate module](https://en.wikipedia.org/wiki/Tate_module). It says: “Thus, the Tate module encodes all the p-power torsion of A.”
+
+**Sources:** none listed.
+
+### Tate's isogeny theorem shows that elliptic curves over 𝔽<sub>q</sub> with the same number of points are isogenous
+
+**Remember:** Over a finite field, a map of Tate modules that respects Frobenius comes from a map of varieties.
+
+*True by definition. Confidence: medium.* MSC 14K02 (Isogeny), 11G20, 11G10. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** Let A be an abelian variety over the finite field 𝔽<sub>q</sub>, and let ℓ be a prime other than the characteristic. The Tate module T<sub>ℓ</sub>A is the inverse limit of the groups of points of order dividing ℓⁿ over the algebraic closure. It is a free module of rank 2·dim A over the ℓ-adic integers ℤ<sub>ℓ</sub>, and the qth power map, the Frobenius map, acts on it. Tate's isogeny theorem says that the natural map from Hom(A, B) ⊗ ℤ<sub>ℓ</sub> to the ℤ<sub>ℓ</sub>-linear maps from T<sub>ℓ</sub>A to T<sub>ℓ</sub>B that commute with the Frobenius map is an isomorphism. An isogeny is a surjective homomorphism with finite kernel, and two abelian varieties are isogenous if there is an isogeny from one to the other.
+
+**Problem.** Two elliptic curves over 𝔽<sub>q</sub> are isogenous over 𝔽<sub>q</sub> if and only if they have the same number of points over 𝔽<sub>q</sub>. In general, two abelian varieties over 𝔽<sub>q</sub> are isogenous if and only if the Frobenius map has the same characteristic polynomial on their Tate modules.
+
+**How the definition helps.** The theorem turns the search for an isogeny into linear algebra. An elliptic curve E has q + 1 − a points, where a is the trace of the Frobenius map on T<sub>ℓ</sub>E, and the determinant is q. So two curves with the same number of points have the same characteristic polynomial x² − ax + q (our own). The Frobenius map is semisimple on the Tate module with ℓ inverted, so equal characteristic polynomials give an isomorphism of the two modules that commutes with the Frobenius map (our own). By the theorem this isomorphism is a combination of homomorphisms from A to B with ℓ-adic coefficients. A combination with rational coefficients that are ℓ-adically close is still an isomorphism on the modules, and a multiple of it is an isogeny (our own). The other direction is easy: an isogeny gives an isomorphism of the Tate modules with ℓ inverted. The work is Tate's proof, which uses that a finite field has only finitely many abelian varieties of a given dimension with a polarization of a given degree.
+
+**Wikipedia:** [Isogeny](https://en.wikipedia.org/wiki/Isogeny). It says: “states that two abelian varieties over a finite field are isogenous if and only if their Tate modules are isomorphic (as Galois representations).”
+
+**Sources:**
+
+- [J. Tate, Endomorphisms of abelian varieties over finite fields, Invent. Math. 2 (1966)](https://doi.org/10.1007/BF01404549)
 
 ### Complete connected algebraic groups are automatically commutative
 
@@ -2967,6 +5228,42 @@ $$”
 - [Joseph H. Silverman, The Arithmetic of Elliptic Curves, Chapter III, §6 (2009)](https://doi.org/10.1007/978-0-387-09494-6)
 - [James S. Milne, Abelian Varieties, §8](https://www.jmilne.org/math/CourseNotes/AV.pdf)
 
+### The positive Rosati involution makes the automorphism group of a polarized abelian variety finite
+
+**Remember:** Automorphisms that keep the polarization are lattice points on a sphere.
+
+*True by definition.* MSC 14K05 (Algebraic theory of abelian varieties), 16W10, 14K02. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let A be an abelian variety with a polarization λ. A polarization is a surjective map with finite kernel from A to its dual abelian variety A<sup>∨</sup> that comes from an ample line bundle. Let End⁰(A) = End(A) ⊗ ℚ. The Rosati involution sends f in End⁰(A) to f† = λ⁻¹ ∘ f<sup>∨</sup> ∘ λ, where f<sup>∨</sup> is the dual map of A<sup>∨</sup>. It satisfies (fh)† = h†f† and (f†)† = f. Over ℂ, with A = V/Λ and λ given by an alternating form ψ on Λ, the map f† is the adjoint of f: ψ(fx, y) = ψ(x, f†y). An involution b ↦ b\* of a finite-dimensional algebra over ℚ is positive if the trace of the map x ↦ b\*bx is positive for every nonzero b.
+
+**Problem.** The Rosati involution is positive: for every nonzero f in End⁰(A), the trace of f†f is positive. The trace is taken on the first homology of A over ℂ, and on a Tate module of A over other fields. As a consequence, the group of automorphisms of A that preserve λ is finite.
+
+**How the definition helps.** An automorphism f preserves λ exactly when f<sup>∨</sup> ∘ λ ∘ f = λ, and this says f†f = 1 by the definition of †. So the trace of f†f is the trace of the identity, the same number 2g for every such f. By positivity, the trace of f†h is a positive definite inner product on the real vector space End(A) ⊗ ℝ, and End(A) is a lattice in this space. The automorphisms that preserve λ are points of a lattice on a sphere, so there are finitely many (our own). The work is the positivity. Over ℂ it is short: ψ(ix, y) is a positive definite symmetric form on V, the map f† is the adjoint of f for it, and the trace of an adjoint times the map is a sum of squares of lengths (our own). Over other fields the proof uses intersection numbers of ample divisors. Positivity also shows that End⁰(A) is a semisimple algebra, and it is the first condition in the data of a Shimura variety of PEL type.
+
+**Wikipedia:** [Abelian variety](https://en.wikipedia.org/wiki/Abelian_variety), [Rosati involution](https://en.wikipedia.org/wiki/Rosati_involution). It says: “Polarised abelian varieties have finite automorphism groups.”
+
+**Sources:**
+
+- [C. Rosati, Sulle corrispondenze algebriche fra i punti di due curve algebriche, Annali di Matematica Pura ed Applicata (3) 28, 35–60 (volume dated 1918 in common citations; Crossref gives December 1919)](https://doi.org/10.1007/BF02419717)
+
+### A principal polarization gives a complex abelian variety a period matrix in the Siegel upper half-space
+
+**Remember:** Determinant 1 means a symplectic basis, and a symplectic basis means a matrix τ.
+
+*True by definition.* MSC 14K10 (Algebraic moduli of abelian varieties, classification), 14K20, 32G20. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** A complex abelian variety is a complex torus A = V/Λ that embeds in a projective space. Here V is a complex vector space of dimension g, and Λ is a lattice in V, a subgroup generated by a real basis of V. A polarization of A is an alternating form ψ on Λ with integer values that satisfies two conditions after it is extended to V by real linearity: ψ(ix, iy) = ψ(x, y) for all x and y, and ψ(ix, x) &gt; 0 for all nonzero x. The polarization is principal if ψ has determinant 1 in a basis of Λ. In algebraic terms a polarization is a map with finite kernel from A onto its dual abelian variety that comes from an ample line bundle, and it is principal if this map is an isomorphism. A principally polarized abelian variety is a pair (A, ψ) with ψ principal.
+
+**Problem.** Every principally polarized complex abelian variety of dimension g is isomorphic to ℂ<sup>g</sup>/(ℤ<sup>g</sup> + τℤ<sup>g</sup>) for a symmetric g × g complex matrix τ whose imaginary part is positive definite. Two such matrices τ and τ′ give isomorphic principally polarized abelian varieties exactly when τ′ = (aτ + b)(cτ + d)⁻¹ for a matrix in Sp<sub>2g</sub>(ℤ) with g × g blocks a, b, c, d. For g = 1 this says that every elliptic curve is ℂ/(ℤ + ℤτ), with τ unique up to SL₂(ℤ).
+
+**How the definition helps.** Principal means that ψ is an alternating form of determinant 1 on Λ, and Λ is a copy of ℤ<sup>2g</sup>. Every such form has a symplectic basis e₁, …, e<sub>g</sub>, f₁, …, f<sub>g</sub>: the form pairs e<sub>k</sub> with f<sub>k</sub> to 1, and all other pairs of basis vectors to 0 (our own). The condition ψ(ix, x) &gt; 0 makes f₁, …, f<sub>g</sub> a complex basis of V. In this basis Λ is ℤ<sup>g</sup> + τℤ<sup>g</sup>, the condition ψ(ix, iy) = ψ(x, y) says that τ is symmetric, and ψ(ix, x) &gt; 0 says that the imaginary part of τ is positive definite (our own). Two symplectic bases differ by a matrix in Sp<sub>2g</sub>(ℤ), and this gives the rule for τ′. For a polarization that is not principal, the form has a diagonal matrix D of elementary divisors, the lattice is Dℤ<sup>g</sup> + τℤ<sup>g</sup>, and Sp<sub>2g</sub>(ℤ) must be replaced by another group (our own). The work is the linear algebra that turns the two conditions on ψ into the two conditions on τ, and the theorem of Lefschetz that a torus with such a form embeds in a projective space.
+
+**Wikipedia:** [Moduli of abelian varieties](https://en.wikipedia.org/wiki/Moduli_of_abelian_varieties), [Siegel upper half-space](https://en.wikipedia.org/wiki/Siegel_upper_half-space). It says: “It turns out all principally polarized Abelian varieties arise this way, giving H<sub>g</sub> the structure of a parameter space for all principally polarized Abelian varieties.”
+
+**Sources:**
+
+- [C. Birkenhake and H. Lange, Complex Abelian Varieties, 2nd edition, Grundlehren der mathematischen Wissenschaften 302, Springer, 2004](https://doi.org/10.1007/978-3-662-06307-1)
+
 ### Defining Weil restriction by points makes its Tate module an induced module
 
 **Remember:** Each embedding of the larger field supplies one copy of the torsion data.
@@ -3003,6 +5300,62 @@ $$”
 
 - [André Néron, Modèles minimaux des variétés abéliennes sur les corps locaux et globaux, Publications Mathématiques de l'IHÉS 21 (1964) 5–128](https://doi.org/10.1007/BF02684271)
 
+### A complex structure is a Hodge structure of type (−1,0), (0,−1), so a complex torus is a lattice with such a Hodge structure
+
+**Remember:** Let h(a + bi) be a + bJ, and J is h(i).
+
+*True by definition. Confidence: medium.* MSC 14K20 (Analytic theory of abelian varieties; abelian integrals and differentials), 14C30, 15A04. arXiv math.AG, math.CV. Level 3: graduate.
+
+**Definition.** A complex structure on a real vector space V is a real linear map J from V to V with J² = −1. It makes V a complex vector space in which i acts as J. A real Hodge structure on V is a homomorphism h from ℂ<sup>×</sup> to GL(V) whose matrix entries are polynomials in a, b and 1/(a² + b²), where z = a + bi. It has type (−1,0), (0,−1) if every eigenvalue of h(z) on V ⊗ ℂ is z or z̄. The complex structure J gives the homomorphism h(a + bi) = a + bJ.
+
+**Problem.** The rule J = h(i) is a bijection from the Hodge structures of type (−1,0), (0,−1) on V to the complex structures on V. A complex torus is a quotient V/Λ of a complex vector space by a lattice, a discrete subgroup that spans V over ℝ. So a complex torus is the same as a lattice Λ with a Hodge structure of this type on Λ ⊗ ℝ. The homomorphisms of complex tori from V/Λ to V′/Λ′ are the additive maps from Λ to Λ′ whose real extension commutes with h(z) for every z.
+
+**How the definition helps.** If h has this type, then h(z) acts on V ⊗ ℂ as z on one part and as z̄ on the other part. So h(a + bi) = a + b·h(i), and h(i)² = h(−1) = −1 (our own step). In the other direction, a + bJ has the eigenvalue a + bi where J is i, and a − bi where J is −i. A real linear map commutes with every h(z) exactly when it commutes with J, and that means it is complex linear. The work for tori is the fact that every holomorphic homomorphism from V/Λ to V′/Λ′ comes from a complex linear map from V to V′ that sends Λ into Λ′ (our own). The gain is that the general tools for Hodge structures now apply to complex tori (our own).
+
+**Wikipedia:** [Linear complex structure](https://en.wikipedia.org/wiki/Linear_complex_structure). It says: “A complex structure on a real vector space V is a real linear transformation J : V → V such that J² = −id<sub>V</sub>.”
+
+**Sources:**
+
+- [P. Deligne, Théorie de Hodge II, Publ. Math. IHÉS 40 (1971)](https://doi.org/10.1007/BF02684692)
+- [C. Birkenhake and H. Lange, Complex Abelian Varieties, second edition, Grundlehren der mathematischen Wissenschaften 302, Springer, 2004](https://doi.org/10.1007/978-3-662-06307-1)
+
+### Riemann forms pass to lattices of finite index, so a complex torus isogenous to an abelian variety is an abelian variety
+
+**Remember:** An integer alternating form on the lattice that multiplication by i preserves and makes positive.
+
+*True by definition.* MSC 14K20 (Analytic theory of abelian varieties; abelian integrals and differentials), 14K02. arXiv math.AG, math.CV. Level 3: graduate.
+
+**Definition.** Let V be a complex vector space and Λ a lattice in V, a discrete subgroup that spans V over ℝ. The quotient V/Λ is a complex torus. A Riemann form on Λ is an alternating bilinear form E from Λ × Λ to ℤ whose real bilinear extension to V satisfies E(iv, iw) = E(v, w) for all v and w, and E(iv, v) &gt; 0 for v ≠ 0. An abelian variety is a complex torus that is a closed complex submanifold of a projective space. The criterion of Riemann says that V/Λ is an abelian variety exactly when Λ has a Riemann form.
+
+**Problem.** Every complex torus of dimension 1 is an abelian variety. Let two complex tori be isogenous: there is a holomorphic homomorphism from one onto the other with finite kernel. If one of them is an abelian variety, then the other is also an abelian variety.
+
+**How the definition helps.** For the lattice ℤ + ℤτ with Im τ &gt; 0, the form E(v, w) = Im(v w̄)/Im τ is a Riemann form: E(τ, 1) = 1, E(iv, iw) = E(v, w), and E(iv, v) = \|v\|²/Im τ (our own check). Every lattice in ℂ is c(ℤ + ℤτ) for some nonzero complex number c, and E(v/c, w/c) is then a Riemann form on it. An isogeny lifts to a complex linear bijection F from V to V′ that sends Λ onto a subgroup of some finite index m in Λ′. A Riemann form on Λ′ gives one on Λ by E(Fv, Fw). A Riemann form E on Λ gives the form m²E(F⁻¹v, F⁻¹w) on Λ′, which has integer values because mΛ′ lies in F(Λ) (our own). Both conditions on E hold for all v and w in V, so they stay true. With the definition by projective embeddings, one must build an embedding of the other torus. The work is the criterion: theta functions made from E give the embedding, and a projective embedding gives E.
+
+**Wikipedia:** [Riemann form](https://en.wikipedia.org/wiki/Riemann_form). It says: “the complex torus ℂ<sup>g</sup>/Λ admits the structure of an abelian variety if and only if there exists an alternating bilinear form α such that (Λ,α) is a Riemann form.”
+
+**Sources:**
+
+- [C. Birkenhake and H. Lange, Complex Abelian Varieties, second edition, Grundlehren der mathematischen Wissenschaften 302, Springer, 2004](https://doi.org/10.1007/978-3-662-06307-1)
+
+### An elliptic curve has complex multiplication exactly when its period ratio is imaginary quadratic
+
+**Remember:** An extra endomorphism of a lattice forces its period ratio to solve a quadratic equation.
+
+*True by definition.* MSC 14K22 (Complex multiplication and abelian varieties), 11G15, 11G05. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** A complex abelian variety A of dimension g has complex multiplication if its endomorphism algebra End(A) ⊗ ℚ contains a commutative semisimple subalgebra of dimension 2g over ℚ. Commutative semisimple means a product of number fields; the main case is a CM field of degree 2g. For an elliptic curve, g = 1, and the condition says that End(A) is larger than ℤ.
+
+**Problem.** Let τ be a complex number with Im τ &gt; 0. The elliptic curve ℂ/(ℤ + ℤτ) has complex multiplication exactly when τ is an imaginary quadratic number. Then its endomorphism ring is an order in the field ℚ(τ).
+
+**How the definition helps.** An endomorphism of ℂ/Λ is multiplication by a complex number α with αΛ ⊂ Λ. For Λ = ℤ + ℤτ this says that α = a + bτ and ατ = c + dτ for integers a, b, c and d (our own). If α is not an integer, then b ≠ 0. Substituting the first equation into the second gives bτ² + (a − d)τ − c = 0, so τ is quadratic, and it is not real because Im τ &gt; 0 (our own). Conversely, if Aτ² + Bτ + C = 0 with integers A ≠ 0, B and C, then α = Aτ maps 1 to Aτ and τ to −Bτ − C, so it preserves Λ and is not an integer (our own). The endomorphisms then form a ring of rank 2 inside ℚ(τ), an order (our own). For g &gt; 1 the work is harder: the 2g dimensions force the tangent action to split into g embeddings, a CM type, and Shimura showed that such varieties are defined over number fields.
+
+**Wikipedia:** [Complex multiplication](https://en.wikipedia.org/wiki/Complex_multiplication), [Complex multiplication of abelian varieties](https://en.wikipedia.org/wiki/Complex_multiplication_of_abelian_varieties). It says: “The points of the upper half-plane τ which correspond to the period ratios of elliptic curves over the complex numbers with complex multiplication are precisely the imaginary quadratic numbers.”
+
+**Sources:**
+
+- [J. H. Silverman, The Arithmetic of Elliptic Curves, 2nd edition, Graduate Texts in Mathematics 106, Springer, 2009](https://doi.org/10.1007/978-0-387-09494-6)
+- [G. Shimura, Abelian Varieties with Complex Multiplication and Modular Functions, Princeton University Press, 1998](https://doi.org/10.1515/9781400883943)
+
 ### A universal-property Albanese makes an abelian variety its own Albanese
 
 **Remember:** Every pointed map to an abelian variety factors uniquely through the Albanese.
@@ -3020,6 +5373,25 @@ $$”
 **Sources:**
 
 - [James S. Milne, Abelian Varieties (course notes)](https://www.jmilne.org/math/CourseNotes/AV.pdf)
+
+### Dieudonné modules of rank 1 show that there are exactly two p-divisible groups of height 1
+
+**Remember:** Replace a p-divisible group by a lattice with two maps F and V whose product is p.
+
+*True by definition. Confidence: medium.* MSC 14L05 (Formal groups, p-divisible groups), 14F30. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let k be a perfect field of characteristic p, let W be its ring of Witt vectors (the p-adic integers ℤₚ when k has p elements), and let σ be the map of W that lifts x ↦ xᵖ. A Dieudonné module is a free W-module M of finite rank with two additive maps F and V such that F(am) = σ(a)F(m), V(σ(a)m) = aV(m) and FV = VF = p. A p-divisible group of height h is a chain of finite commutative group schemes Gₙ of order p<sup>nh</sup>, where Gₙ is the kernel of multiplication by pⁿ on G<sub>n+1</sub>. The Dieudonné functor is an equivalence, which reverses arrows, from the p-divisible groups over k to the Dieudonné modules. It sends the height to the rank.
+
+**Problem.** Over an algebraically closed field of characteristic p there are, up to isomorphism, exactly two p-divisible groups of height 1. They are the constant group ℚₚ/ℤₚ and the group of roots of unity of p-power order.
+
+**How the definition helps.** The functor turns the theorem into a question about modules of rank 1. Let M = We with Fe = ae and Ve = be. Then FV = p gives a·σ(b) = p. So either a is a unit and b is p times a unit, or b is a unit and a is p times a unit (our own). In the first case replace e by ce for a unit c. This multiplies a by σ(c)/c. Over an algebraically closed field every unit of W has the form c/σ(c), so we can make a = 1 and then b = p (our own). The second case is the same with V in place of F. So there are exactly two modules, and they belong to ℚₚ/ℤₚ, where F is bijective, and to the roots of unity, where V is bijective. The work is the proof that the Dieudonné functor is an equivalence.
+
+**Wikipedia:** [Dieudonné module](https://en.wikipedia.org/wiki/Dieudonn%C3%A9_module). It says: “connected p-group schemes correspond to D-modules for which F is nilpotent, and étale group schemes correspond to modules for which F is an isomorphism.”
+
+**Sources:**
+
+- [M. Demazure, Lectures on p-divisible groups, Lecture Notes in Mathematics 302, Springer, 1972](https://doi.org/10.1007/BFb0060741)
+- [Yu. I. Manin, The theory of commutative formal groups over fields of finite characteristic, Russian Math. Surveys 18 (1963)](https://doi.org/10.1070/RM1963v018n06ABEH001142)
 
 ### The Lazard ring carries the universal formal group law by definition
 
@@ -3039,6 +5411,43 @@ $$”
 
 - [Michel Lazard, Sur les groupes de Lie formels à un paramètre, Bulletin de la Société Mathématique de France 83 (1955) 251](https://doi.org/10.24033/bsmf.1462)
 - [Daniel Quillen, On the formal group laws of unoriented and complex cobordism theory, Bulletin of the American Mathematical Society 75 (1969) 1293–1298](https://doi.org/10.1090/S0002-9904-1969-12401-8)
+
+### The p-divisible group keeps height 2g, so an abelian variety has at most pᵍ points of order dividing p
+
+**Remember:** Count the p-power torsion with multiplicity, and the count never drops.
+
+*True by definition. Confidence: medium.* MSC 14L05 (Formal groups, p-divisible groups), 14K05, 14G17. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Fix a prime p. A finite group scheme over a field k is a group defined by polynomial equations whose ring of functions has finite dimension over k; its order is this dimension, so the order counts points with multiplicity. A p-divisible group of height h over a field k is a chain G₁ ⊂ G₂ ⊂ G₃ ⊂ ⋯ of finite commutative group schemes over k, where Gₙ has order p<sup>nh</sup> and Gₙ is the kernel of multiplication by pⁿ on G<sub>n+1</sub>. An abelian variety is a projective variety with a group law, such as an elliptic curve. For an abelian variety A of dimension g, the kernels A\[pⁿ\] of multiplication by pⁿ form a p-divisible group of height 2g, in every characteristic.
+
+**Problem.** Let A be an abelian variety of dimension g over an algebraically closed field of characteristic p. Then the number of points of A of order dividing p is pʳ for an integer r with 0 ≤ r ≤ g. For a prime ℓ other than p the number of points of order dividing ℓ is ℓ<sup>2g</sup>.
+
+**How the definition helps.** The group scheme A\[p\] has order p<sup>2g</sup> in every characteristic, so the points that seem to be missing are still counted, as multiplicity. Over a perfect field, a finite commutative group scheme is the product of a connected part, which has one point, and an étale part, which has as many points as its order (our own). So the number of points of order dividing p is the order of the étale part of A\[p\], a power pʳ of p. The Frobenius map of A raises coordinates to the pth power. Its kernel is a connected group scheme of order pᵍ. It lies in A\[p\], because multiplication by p is the Frobenius map followed by another map, the Verschiebung (our own). So the connected part of A\[p\] has order at least pᵍ, and the étale part has order at most p<sup>2g</sup>/pᵍ = pᵍ. The work is the proof that A\[pⁿ\] is a finite group scheme of order p<sup>2ng</sup>. It comes from the degree of multiplication by pⁿ on A (our own).
+
+**Wikipedia:** [Barsotti–Tate group](https://en.wikipedia.org/wiki/Barsotti%E2%80%93Tate_group). It says: “This is a p-divisible group of height 2d where d is the dimension of the Abelian variety.”
+
+**Sources:**
+
+- [J. T. Tate, p-divisible groups, in Proceedings of a Conference on Local Fields (Driebergen, 1966), Springer, 1967](https://doi.org/10.1007/978-3-642-87942-5_12)
+- [M. Demazure, Lectures on p-divisible groups, Lecture Notes in Mathematics 302, Springer, 1972](https://doi.org/10.1007/BFb0060741)
+
+### A group scheme over a field is separated, because its diagonal is a pullback of the identity point
+
+**Remember:** A group scheme is a scheme G over S with a multiplication that makes every set of points G(T) a group.
+
+*True by definition.* MSC 14L15 (Group schemes), 14A15. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let S be a scheme. A group scheme over S is a scheme G over S with a morphism m: G ×<sub>S</sub> G → G over S such that, for every scheme T over S, the set G(T) of morphisms T → G over S is a group under m. Here G ×<sub>S</sub> G is the fibre product, whose points with values in T are the pairs of elements of G(T). The identity elements come from one identity section e: S → G. Examples over a field k are the additive group Spec k\[x\] and the multiplicative group Spec k\[x, 1/x\].
+
+**Problem.** Every group scheme G over a field k is separated: its diagonal G → G ×<sub>k</sub> G is a closed immersion. No finiteness condition on G is needed. Over a general base S, a group scheme G is separated over S exactly when the identity section e: S → G is a closed immersion.
+
+**How the definition helps.** In a group, g = h exactly when g⁻¹h = e. So the diagonal of G is the fibre product of the morphism (g, h) ↦ g⁻¹h with the identity section e. This holds because it holds in each group G(T) (our own wording). Closed immersions are stable under base change, so the diagonal is a closed immersion when e is one. The work is the case of a field: e is then a point with residue field k, such a point is closed, and so e is a closed immersion. Over other bases the theorem fails (our own example). The affine line with a doubled origin is a group scheme over the affine line: its fibre over the origin is a group of order 2, and its other fibres are trivial. Its identity section is open and not closed.
+
+**Paper or page:** [Groupoids, Lemma 39.7.3](https://stacks.math.columbia.edu/tag/047L), [Groupoids, Lemma 39.6.1](https://stacks.math.columbia.edu/tag/047G). It says: “Let G be a group scheme over a field. Then G is a separated scheme.”
+
+**Sources:**
+
+- [The Stacks Project, Tag 022S (Groupoids, Definition 39.4.1)](https://stacks.math.columbia.edu/tag/022S)
 
 ### As a group scheme, p-torsion always has order p²
 
@@ -3109,6 +5518,64 @@ $$”
 - [J. B. McCarthy, Stability conditions and canonical metrics, arXiv:2302.04966 (2023)](https://arxiv.org/abs/2302.04966)
 - [G. Kempf and L. Ness, The length of vectors in representation spaces, Algebraic Geometry, Lecture Notes in Mathematics 732 (1979) 233–243](https://doi.org/10.1007/bfb0066647)
 
+### The stabilizer is a fibre product, so it is a closed subgroup scheme when the scheme acted on is separated
+
+**Remember:** The stabilizer of x is the preimage of x under the orbit map g ↦ g·x, taken as a fibre product.
+
+*True by definition. Confidence: medium.* MSC 14L30 (Group actions on varieties or schemes (quotients)), 14L15. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let G be a group scheme over a scheme S: a scheme over S with a multiplication that makes each set G(T) of points with values in T a group. An action of G on a scheme X over S is a morphism σ: G ×<sub>S</sub> X → X over S such that G(T) acts on the set X(T) for every T over S. Let x: S → X be a section of X → S. The orbit map G → X sends g to g·x. The stabilizer G<sub>x</sub> is the fibre product of the orbit map with x: S → X, so G<sub>x</sub>(T) is the set of g in G(T) with g·x = x.
+
+**Problem.** The stabilizer G<sub>x</sub> is a subgroup scheme of G. If X is separated over S, then G<sub>x</sub> is a closed subscheme of G. If S = Spec k for a field k, so that x is a k-rational point, then G<sub>x</sub> is closed in G with no condition on X.
+
+**How the definition helps.** For each T, the set G<sub>x</sub>(T) is the stabilizer of a point in the group G(T), so it is a subgroup. This is the whole proof of the group property (our own wording). The morphism G<sub>x</sub> → G is the base change of x: S → X along the orbit map. A section is always an immersion, so G<sub>x</sub> is a subscheme of G. A section of a separated morphism is a closed immersion, and closed immersions are stable under base change, so G<sub>x</sub> is closed. Over a field, a k-rational point is always a closed immersion Spec k → X (our own remark). Separatedness is needed (our own example). Let the group of order 2 over the affine line S swap the two origins of the affine line with a doubled origin. The stabilizer of one copy of the line is S together with S minus the origin, which is open and not closed in G.
+
+**Wikipedia:** [Group-scheme action](https://en.wikipedia.org/wiki/Group-scheme_action). It says: “The stabilizer of x is the fiber over σ<sub>x</sub> of the map (x, 1<sub>T</sub>): T → X ×<sub>S</sub> T.”
+
+**Paper or page:** [Schemes, Lemma 26.21.11](https://stacks.math.columbia.edu/tag/01KT). It says: “Then s is an immersion. If f is separated then s is a closed immersion.”
+
+**Sources:**
+
+- [The Stacks Project, Tag 022Y (Groupoids, Section 39.10, Actions of group schemes)](https://stacks.math.columbia.edu/tag/022Y)
+
+### A finite scheme over a field is Gorenstein exactly when one linear form makes multiplication a perfect pairing
+
+**Remember:** Each local ring has a finite resolution by injective modules over itself; for a finite algebra this makes the ring its own dual.
+
+*True by definition.* MSC 14M05 (Varieties defined by ring conditions (factorial, Cohen-Macaulay, seminormal)), 13H10. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A Noetherian local ring is Gorenstein if it has finite injective dimension as a module over itself: it has a finite resolution by injective modules. A scheme is Gorenstein if it is locally Noetherian and all its local rings are Gorenstein. Let A be a ring of finite dimension as a vector space over a field k. Its scheme Spec A is a finite set of points. For such A the condition says that A is an injective A-module, because finite injective dimension equals the depth (Bass), and the depth is 0 here.
+
+**Problem.** Let A be a commutative algebra of finite dimension over a field k. Then Spec A is Gorenstein exactly when there is a k-linear map e: A → k such that the form (x, y) ↦ e(xy) is nondegenerate. For A = k\[x,y\]/(x², y²) the coefficient of xy is such a map. The algebra k\[x,y\]/(x², xy, y²) has none, so it is not Gorenstein.
+
+**How the definition helps.** The definition says that the ring is its own dual, and over a field the dual is explicit. Let A\* be the space of k-linear maps A → k, with (aφ)(b) = φ(ab). It is an injective A-module, because A-linear maps M → A\* are the same as k-linear maps M → k (our own). A map e gives the A-linear map A → A\* that sends a to b ↦ e(ab). The form is nondegenerate exactly when this map is injective, hence bijective by counting dimensions (our own). The work is the converse. Each local factor of an injective A is an indecomposable injective module, so by Matlis it is the injective hull of its residue field; its dual is the same hull, so A ≅ A\* and e is the image of 1 (our own). In k\[x,y\]/(x², xy, y²) every e is zero on some nonzero v = ax + by, and each multiple of v is a scalar times v, so v pairs to 0 with everything (our own).
+
+**Wikipedia:** [Gorenstein ring](https://en.wikipedia.org/wiki/Gorenstein_ring). It says: “for a field F, a commutative F-algebra R of finite dimension as an F-vector space (hence of dimension zero as a ring) is Gorenstein if and only if there is an F-linear map e: R → F such that the symmetric bilinear form (x, y) := e(xy) on R (as an F-vector space) is nondegenerate.”
+
+**Sources:**
+
+- [H. Bass, On the ubiquity of Gorenstein rings, Mathematische Zeitschrift 82 (1963), 8–28](https://doi.org/10.1007/BF01112819)
+- [D. Eisenbud, Commutative Algebra with a View Toward Algebraic Geometry, Graduate Texts in Mathematics 150, Springer, 1995](https://doi.org/10.1007/978-1-4612-5350-1)
+
+### At a point of a Cohen–Macaulay scheme, all maximal chains of prime ideals have the same length
+
+**Remember:** At each point there are as many functions as the dimension, each a nonzerodivisor modulo the ones before.
+
+*Rules out counterexamples.* MSC 14M05 (Varieties defined by ring conditions (factorial, Cohen-Macaulay, seminormal)), 13H10, 13C15. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A Noetherian local ring R of dimension d is Cohen–Macaulay if its maximal ideal contains elements x<sub>1</sub>, …, x<sub>d</sub> such that each x<sub>i</sub> is a nonzerodivisor on R/(x<sub>1</sub>, …, x<sub>i−1</sub>). Such a list is a regular sequence, and the condition says that the depth of R equals its dimension. A scheme is Cohen–Macaulay if it is locally Noetherian (covered by affine open sets with Noetherian rings) and all its local rings are Cohen–Macaulay.
+
+**Problem.** Let R be the local ring of a Cohen–Macaulay scheme X at a point x. Every maximal chain of prime ideals of R has length dim R, and dim R = dim R<sub>𝔭</sub> + dim R/𝔭 for every prime ideal 𝔭, where R<sub>𝔭</sub> is the local ring of R at 𝔭. So the closure of x has the same codimension in every irreducible component of X through x. Also, a Noetherian Cohen–Macaulay ring A is universally catenary: in each finitely generated A-algebra, all maximal chains of primes between two primes have the same length.
+
+**How the definition helps.** A regular sequence can be removed one element at a time. Dividing R by a nonzerodivisor in the maximal ideal lowers the dimension by exactly 1 and leaves a Cohen–Macaulay ring, so the proofs go by induction on the dimension (our own summary). The work is in the theory of depth: all maximal regular sequences have the same length, and the property passes to localizations and to polynomial rings. A plane and a line that meet in one point, the scheme of k\[x,y,z\]/(xz, yz), are excluded. At the origin the dimension is 2, but the chain from the line to the origin is maximal and has length 1 (our own example).
+
+**Paper or page:** [Commutative Algebra, Lemma 10.104.4](https://stacks.math.columbia.edu/tag/00NA), [Commutative Algebra, Lemma 10.105.9](https://stacks.math.columbia.edu/tag/00NM), [Commutative Algebra, Lemma 10.104.3](https://stacks.math.columbia.edu/tag/00N9). It says: “For any prime 𝔭 ⊂ R we have dim(R) = dim(R<sub>𝔭</sub>) + dim(R/𝔭). … A Noetherian Cohen-Macaulay ring is universally catenary.”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 00NA (Commutative Algebra, Lemma 10.104.4)](https://stacks.math.columbia.edu/tag/00NA)
+- [The Stacks Project Authors, The Stacks Project, Tag 00NM (Commutative Algebra, Lemma 10.105.9)](https://stacks.math.columbia.edu/tag/00NM)
+
 ### Normality fills codimension-two holes
 
 **Remember:** On a normal variety, a hole of codimension two hides no poles.
@@ -3143,6 +5610,45 @@ $$”
 
 - [Oscar Zariski, Foundations of a general theory of birational correspondences, Transactions of the American Mathematical Society 53 (1943) 490–542](https://doi.org/10.1090/S0002-9947-1943-0008468-9)
 - [Oscar Zariski, Some results in the arithmetic theory of algebraic varieties, American Journal of Mathematics 61 (1939) 249–294](https://doi.org/10.2307/2371499)
+
+### Serre's conditions R₁ and S₂ together are exactly normality, and R₀ and S₁ are exactly reducedness
+
+**Remember:** R<sub>k</sub>: regular at every point of codimension at most k. S<sub>k</sub>: depth at least k, or the full dimension where the dimension is smaller.
+
+*Makes the theorem clean to state or prove.* MSC 14M05 (Varieties defined by ring conditions (factorial, Cohen-Macaulay, seminormal)), 13C15, 13B22. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let A be a Noetherian ring and k ≥ 0. For a prime ideal 𝔭, write A<sub>𝔭</sub> for the local ring at 𝔭; its dimension is the height of 𝔭. A has property R<sub>k</sub> if A<sub>𝔭</sub> is regular (its maximal ideal has as many generators as its dimension) for every 𝔭 of height at most k. A has property S<sub>k</sub> if the depth of A<sub>𝔭</sub> is at least min(k, dim A<sub>𝔭</sub>) for every 𝔭. The depth is the greatest length of a sequence in the maximal ideal in which each element is a nonzerodivisor modulo the earlier ones.
+
+**Problem.** A Noetherian ring is reduced exactly when it has R<sub>0</sub> and S<sub>1</sub>. It is normal, which means that every local ring is a domain integrally closed in its fraction field, exactly when it has R<sub>1</sub> and S<sub>2</sub>. The same holds for a locally Noetherian scheme, with the conditions asked of its local rings.
+
+**How the definition helps.** The conditions split normality into a part in codimension 1 and a part about depth. R<sub>1</sub> says that the local rings at primes of height 1 are discrete valuation rings: Noetherian local domains whose maximal ideal has one generator. For a domain, S<sub>2</sub> gives that the ring is the intersection of these local rings, and an intersection of integrally closed rings is integrally closed (our own summary). For a ring that is not a domain, R<sub>0</sub> and S<sub>1</sub> first make it reduced, the same formula holds in its ring of fractions, and the ring is then a finite product of normal domains (our own summary). The work is the intersection formula. Both conditions are needed (our own examples, over a field F). The curve y² = x³ has S<sub>2</sub> and fails R<sub>1</sub> at the origin. Two planes that meet in one point, with ring F\[x,y,z,w\]/(xz, xw, yz, yw), have R<sub>1</sub> and fail S<sub>2</sub> there. F\[x\]/(x²) has S<sub>1</sub> and fails R<sub>0</sub>, and F\[x,y\]/(x², xy) has R<sub>0</sub> and fails S<sub>1</sub>.
+
+**Paper or page:** [Commutative Algebra, Lemma 10.157.4](https://stacks.math.columbia.edu/tag/031S), [Commutative Algebra, Lemma 10.157.3](https://stacks.math.columbia.edu/tag/031R), [Commutative Algebra, Definition 10.157.1](https://stacks.math.columbia.edu/tag/031P), [Properties of Schemes, Lemma 28.12.5](https://stacks.math.columbia.edu/tag/0345). It says: “Let R be a Noetherian ring. The following are equivalent: R is a normal ring, and R has properties (R<sub>1</sub>) and (S<sub>2</sub>).”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 031S (Commutative Algebra, Lemma 10.157.4)](https://stacks.math.columbia.edu/tag/031S)
+- [A. Grothendieck, Éléments de géométrie algébrique IV. Étude locale des schémas et des morphismes de schémas, Seconde partie, Publications Mathématiques de l'IHÉS 24 (1965)](https://doi.org/10.1007/BF02684322)
+
+### A scheme cut out by as many equations as its codimension is Cohen–Macaulay
+
+**Remember:** Locally in affine n-space, c equations cut out a scheme of dimension n − c.
+
+*True by definition.* MSC 14M10 (Complete intersections), 13H10. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let k be a field. A k-algebra S is a global complete intersection if S = k\[x<sub>1</sub>, …, x<sub>n</sub>\]/(f<sub>1</sub>, …, f<sub>c</sub>) for some polynomials with dim S = n − c: each equation lowers the dimension by one. Write Spec S for the scheme of S, whose points are the prime ideals of S. A scheme over k is a local complete intersection if it has a cover by affine open sets Spec S with S a global complete intersection.
+
+**Problem.** A local complete intersection over a field is Cohen–Macaulay: at each point the maximal ideal of the local ring R contains dim R elements, each a nonzerodivisor modulo the earlier ones. It is even Gorenstein: each local ring has finite injective dimension over itself. So it has no embedded points, and a function on it that is zero on a dense open subset is zero.
+
+**How the definition helps.** The count of equations becomes a regular sequence (a list as in the problem). The local rings of the polynomial ring are regular (the maximal ideal has as many generators as the dimension), hence Cohen–Macaulay and Gorenstein. In a Cohen–Macaulay local ring, c elements that lower the dimension by c form a regular sequence, and dividing by a nonzerodivisor keeps both properties. So both pass from the polynomial ring to S (our own summary). On a Cohen–Macaulay scheme every associated point is the generic point of an irreducible component, so a dense open set contains them all (our own). The converse fails. The three coordinate axes in 3-space, Spec k\[x,y,z\]/(xy, yz, zx), are reduced of dimension 1, so they are Cohen–Macaulay. Dividing by the nonzerodivisor x + y + z gives k\[x,y\]/(x², xy, y²). There x and y are both killed by the maximal ideal, so this quotient is not Gorenstein, and neither are the axes, and no two equations cut them out near the origin (our own calculation).
+
+**Wikipedia:** [Gorenstein ring](https://en.wikipedia.org/wiki/Gorenstein_ring). It says: “Every local complete intersection ring, in particular every regular local ring, is Gorenstein.”
+
+**Paper or page:** [Commutative Algebra, Lemma 10.135.3](https://stacks.math.columbia.edu/tag/00SB), [Commutative Algebra, Definition 10.135.1](https://stacks.math.columbia.edu/tag/00S9). It says: “If S is a local complete intersection, then S is a Cohen-Macaulay ring.”
+
+**Sources:**
+
+- [The Stacks Project Authors, The Stacks Project, Tag 00SB (Commutative Algebra, Lemma 10.135.3)](https://stacks.math.columbia.edu/tag/00SB)
 
 ### Bounded lattices make the affine Grassmannian of GLₙ ind-projective
 
@@ -3432,6 +5938,45 @@ $$”
 
 - [Manfred Einsiedler, Mikhail Kapranov, Douglas Lind, Non-archimedean amoebas and tropical varieties, Journal für die reine und angewandte Mathematik 601 (2006) 139–157, arXiv math/0408311](https://arxiv.org/abs/math/0408311)
 
+### A quasi-compact and quasi-separated scheme has the underlying space of an affine scheme
+
+**Remember:** Quasi-compact and sober, with a basis of quasi-compact open sets that is closed under finite intersections.
+
+*True by definition.* MSC 14A15 (Schemes and morphisms), 54F65, 13A15. arXiv math.AG, math.GN. Level 4: research.
+
+**Definition.** A topological space is spectral if it has four properties. It is quasi-compact: every open cover has a finite subcover. Its quasi-compact open subsets form a basis of the topology. The intersection of two quasi-compact open subsets is quasi-compact. It is sober: every irreducible closed subset, that is, every nonempty closed subset that is not the union of two smaller closed subsets, is the closure of exactly one point.
+
+**Problem.** The underlying space of every quasi-compact and quasi-separated scheme is spectral. Quasi-separated means that two affine open sets meet in a finite union of affine open sets; an affine open set is an open subset isomorphic to Spec A, the space of prime ideals of a ring A. Hochster's theorem says that every spectral space is homeomorphic to Spec A for some ring A. So such a scheme has the underlying space of an affine scheme, even when it is not affine.
+
+**How the definition helps.** The four properties list what is true of Spec A, so the first statement is a check. Every scheme is sober. Affine open sets are quasi-compact and form a basis, so the quasi-compact open sets are the finite unions of affine open sets. Two such unions meet in a quasi-compact set exactly when the scheme is quasi-separated (our own account). All the work is in Hochster's theorem, which builds a ring from the space alone. For example, the projective line over a field k is not affine, yet its space is homeomorphic to Spec k\[x\]. Both have one generic point and infinitely many closed points, the same number, and in both the closed subsets other than the whole space are the finite sets of closed points (our own).
+
+**Wikipedia:** [Spectral space](https://en.wikipedia.org/wiki/Spectral_space). It says: “a spectral space is a topological space that is homeomorphic to the spectrum of a commutative ring.”
+
+**Paper or page:** [Properties of Schemes, Lemma 28.2.4](https://stacks.math.columbia.edu/tag/094L), [Topology, Definition 5.23.1](https://stacks.math.columbia.edu/tag/08YG). It says: “Let X be a quasi-compact and quasi-separated scheme. Then the underlying topological space of X is a spectral space.”
+
+**Sources:**
+
+- [M. Hochster, Prime ideal structure in commutative rings, Trans. Amer. Math. Soc. 142 (1969)](https://doi.org/10.1090/S0002-9947-1969-0251026-X)
+
+### Every quasi-compact and quasi-separated scheme is a limit of schemes of finite type over ℤ
+
+**Remember:** With affine transition maps, the limit of schemes is Spec of a direct limit of rings over each affine open set.
+
+*Makes the theorem clean to state or prove.* MSC 14A15 (Schemes and morphisms), 18A30. arXiv math.AG, math.AC. Level 4: research.
+
+**Definition.** A directed set I is a partially ordered set in which any two elements have an upper bound. An inverse system of schemes over I gives a scheme S<sub>i</sub> for each i and a transition morphism S<sub>i</sub> → S<sub>j</sub> for each i ≥ j, compatible with composition. A morphism is affine if the preimage of each affine open set (an open set of the form Spec R, the prime ideals of a ring R) is affine. If all transition morphisms are affine, the limit S = lim S<sub>i</sub> exists as a scheme. Over an affine open set of one S<sub>j</sub>, it is Spec of the direct limit of the rings of the preimages in the S<sub>i</sub> with i ≥ j.
+
+**Problem.** Let S be a quasi-compact and quasi-separated scheme: S is a finite union of affine open sets, and the overlap of any two affine open sets is a finite union of affine open sets. Then S = lim S<sub>i</sub> for an inverse system over a directed set in which all transition morphisms are affine and each S<sub>i</sub> is of finite type over ℤ, so each S<sub>i</sub> is Noetherian.
+
+**How the definition helps.** For an affine scheme the theorem is immediate: a ring R is the direct limit of its finitely generated subrings R<sub>i</sub>, so Spec R is the limit of the schemes Spec R<sub>i</sub> (our own remark). The definition with affine transition morphisms lets the same statement be made for schemes that are not affine, with a limit built from rings. The work is the global case. The proof glues finitely many affine pieces, and the two conditions on S keep every step finite. The Stacks Project names Appendix C of Thomason and Trobaugh as a reference; the method of limits is in section 8 of EGA IV (our own pointer).
+
+**Paper or page:** [Limits, Proposition 32.5.4](https://stacks.math.columbia.edu/tag/01ZA), [Limits, Lemma 32.2.2](https://stacks.math.columbia.edu/tag/01YX). It says: “There exist a directed set I and an inverse system of schemes (S<sub>i</sub>, f<sub>ii′</sub>) over I such that (1) the transition morphisms f<sub>ii′</sub> are affine (2) each S<sub>i</sub> is of finite type over ℤ, and (3) S = lim<sub>i</sub> S<sub>i</sub>.”
+
+**Sources:**
+
+- [R. W. Thomason and T. Trobaugh, Higher algebraic K-theory of schemes and of derived categories, in The Grothendieck Festschrift, Volume III, Birkhäuser, 1990, 247–435](https://doi.org/10.1007/978-0-8176-4576-2_10)
+- [A. Grothendieck, Éléments de géométrie algébrique (rédigés avec la collaboration de J. Dieudonné): IV. Étude locale des schémas et des morphismes de schémas, Troisième partie, Publ. Math. IHÉS 28 (1966) 5–255](https://doi.org/10.1007/BF02684343)
+
 ### If 𝔽₁-modules are pointed sets, K(𝔽₁) is the sphere spectrum
 
 **Remember:** Over 𝔽₁, a vector space is just its basis plus a zero point.
@@ -3700,6 +6245,25 @@ $$”
 - [M. Artin and M. Van den Bergh, Twisted homogeneous coordinate rings, Journal of Algebra 133 (1990)](https://doi.org/10.1016/0021-8693(90)90269-t)
 - [M. Artin, J. Tate and M. Van den Bergh, Some algebras associated to automorphisms of elliptic curves, The Grothendieck Festschrift, Vol. I, Progress in Mathematics 86 (1990); Birkhäuser reprint 2007](https://doi.org/10.1007/978-0-8176-4574-8_3)
 
+### A quasi-compact, quasi-separated 2-scheme covered by spectra of rigid 2-rings is affine, unlike ℙ¹ for schemes
+
+**Remember:** Global functions forget ℙ¹; global perfect complexes remember it.
+
+*Makes the theorem clean to state or prove. Confidence: low.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18G80, 14A15. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A 2-ring is a small stable ∞-category (a homotopy-coherent triangulated category) with split idempotents and a symmetric monoidal product ⊗ that is exact in each variable. It is rigid when every object has a dual. A locally 2-ringed ∞-topos is an ∞-topos (a category like the sheaves of spaces on a space) with a sheaf of 2-rings that is local for the Zariski geometry on 2-rings. The abstract does not define a 2-scheme. We read it as in Lurie's theory of schemes for a geometry (our own reading): a locally 2-ringed ∞-topos covered by open pieces, each equivalent to the Zariski spectrum Spec K of a 2-ring K. It is affine when it is equivalent to one Spec K. Quasi-compact means every open cover has a finite subcover; quasi-separated means two quasi-compact opens meet in a quasi-compact one.
+
+**Problem.** A 2-scheme that is covered by Zariski spectra of rigid 2-rings is affine if and only if it is quasi-compact and quasi-separated (Chedalavada, abstract). For ordinary schemes this fails: ℙ¹ over a field is quasi-compact and quasi-separated but not affine. In higher Zariski geometry ℙ¹ becomes affine: by Theorem 4.49 its relative spectrum is Spec Perf(ℙ¹), which is covered by two copies of Spec Perf(𝔸¹) glued along Spec Perf(𝔾m) (our own consequence of a theorem whose proof is in a later paper).
+
+**How the definition helps.** The global functions on ℙ¹ over a field k are k, whose spectrum is a point, so ℙ¹ cannot be recovered from them (our own). The 2-ring Perf(ℙ¹) keeps ℙ¹, because its Balmer spectrum is ℙ¹ by Thomason's classification (our own). The proof of the criterion is in Chedalavada's paper and we did not check it. From the criterion he obtains the universal property of Perf(X) for quasi-compact quasi-separated spectral schemes (abstract). The abstract does not give the precise definition of a 2-scheme.
+
+**Paper or page:** [Affineness and reconstruction in higher Zariski geometry](https://arxiv.org/abs/2510.16964). It says: “We derive these results as a corollary of a general affineness criterion for 2-schemes which are covered by the Zariski spectra of rigid 2-rings: this states that such 2-schemes are affine if and only if they are quasicompact and quasiseparated.”
+
+**Sources:**
+
+- [A. Chedalavada, Affineness and reconstruction in higher Zariski geometry, arXiv:2510.16964 (2025)](https://arxiv.org/abs/2510.16964)
+- [R. W. Thomason, The classification of triangulated subcategories, Compositio Math. 105 (1997) 1–27](https://doi.org/10.1023/A:1017932514274)
+
 ### A quasi-smooth derived structure gives a perfect obstruction theory by definition
 
 **Remember:** Derived structure first; the obstruction theory comes free.
@@ -3719,6 +6283,26 @@ $$”
 **Sources:**
 
 - [B. Toën, Derived algebraic geometry, EMS Surv. Math. Sci. 1 (2014) 153–240](https://doi.org/10.4171/EMSS/4)
+
+### A Zariski structure on a point is a local ring, and the empty cover rules out the zero ring
+
+**Remember:** If a cover of the whole is pulled back, some piece must be hit.
+
+*True by definition.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 13H99, 18B25. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Let G be a geometry: a small ∞-category with finite limits, a class of admissible morphisms and a topology generated by them. Let X be an ∞-topos, an ∞-category of sheaves of spaces. A G-structure on X is a functor O from G to X that preserves finite limits, such that for each admissible cover {Vᵢ → V} the map from the coproduct of the O(Vᵢ) to O(V) is an effective epimorphism (Definition 3.12). In the ∞-topos of spaces, which is the one-point case, an effective epimorphism is a map that is surjective on connected components.
+
+**Problem.** For the classical Zariski geometry on commutative rings, a G-structure on the one-point ∞-topos is the same as a local ring: a ring R ≠ 0 in which some fᵢ is a unit whenever f₁ + … + fₙ = 1. So a sheaf of local rings can be defined with covers only, with no stalks. The same holds for E∞-rings R with π₀R local (Lemma 3.6, Example 3.14).
+
+**How the definition helps.** A structure on a point is a finite-limit-preserving functor from G to sets, which is a ring R acting as A ↦ Hom(A, R). Let A be finitely presented with elements f₁, …, fₙ that generate its unit ideal. The cover condition says that every map A → R factors through some A\[1/fᵢ\], that is, sends some fᵢ to a unit (our own). Taking A = ℤ\[x₁, …, xₙ, y₁, …, yₙ\]/(x₁y₁ + … + xₙyₙ − 1) gives exactly the condition on R (our own). The empty family covers the zero ring, and then the condition says that no map from the zero ring to R exists, so R ≠ 0 (our own). For example ℤ fails, since 3 + (−2) = 1 and neither term is a unit (our own). The work is the equivalence between rings and these functors (Lemma 3.6).
+
+**Wikipedia:** [Local ring](https://en.wikipedia.org/wiki/Local_ring). It says: “If a finite sum is a unit, then it has a term that is a unit (this says in particular that the empty sum cannot be a unit, so it implies 1 ≠ 0).”
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Definition 3.12. Let X be an ∞-topos and G a geometry. (a) A G-structure on X is a left-exact functor O:G→X such that for any admissible cover {U<sub>i</sub>→X}<sub>i∈I</sub>, the induced map ∐<sub>i∈I</sub>O(U<sub>i</sub>)→O(X) is an effective epimorphism in X.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
 
 ### Affineness of a map of Gestalten can be checked on a cover
 
@@ -3755,6 +6339,26 @@ $$”
 **Sources:**
 
 - [Damien Calaque, Shifted cotangent stacks are shifted symplectic, Ann. Fac. Sci. Toulouse Math. 28 (2019) 67–90](https://doi.org/10.5802/afst.1593)
+
+### Asking admissible squares to be pullbacks makes local maps the maps that reflect units
+
+**Remember:** A local map never makes a non-unit invertible.
+
+*True by definition.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 13B10. arXiv math.AG, math.AC. Level 4: research.
+
+**Definition.** Let G be a geometry and X an ∞-topos. A G-structure on X is a functor from G to X that preserves finite limits and turns admissible covers into effective epimorphisms (maps that are surjective on connected components, in spaces). A map α: O → O′ of G-structures is local when, for each admissible morphism U → V of G, the square formed by O(U) → O′(U) and O(V) → O′(V) is a pullback (Definition 3.12(b)). A map of objects of Ind(Gᵒᵖ) is local when the matching map of structures on the one-point ∞-topos is local (Definition 3.13).
+
+**Problem.** In the classical Zariski geometry, a map α: R → R′ of local rings is local in this sense exactly when it reflects units: if α(r) is a unit, then r is a unit. Equivalently, α maps the maximal ideal m into the maximal ideal m′, the usual condition. For E∞-rings the condition is on π₀ (Example 3.14), and in the Dirac geometry it is on the even homotopy ring (Lemma 3.36).
+
+**How the definition helps.** For a finitely presented ring A and the admissible map from A to A\[1/f\], the square says: if φ: A → R is a map and α∘φ inverts f, then φ inverts f (our own). The ring A = ℤ\[x\] with f = x tests every element r of R, which gives reflection of units (our own). In a local ring the non-units form the maximal ideal, so reflecting units says that r in m implies α(r) in m′ (our own). The inclusion ℤ₍ₚ₎ → ℚ is not local, since p becomes a unit, but the quotient ℤ₍ₚ₎ → 𝔽ₚ is local (our own). The definition names no maximal ideal, so it applies to every geometry. The work is the identification of structures on a point with local rings (Lemma 3.6).
+
+**Wikipedia:** [Local ring](https://en.wikipedia.org/wiki/Local_ring). It says: “If (R, m) and (S, n) are local rings, then a local ring homomorphism from R to S is a ring homomorphism f : R → S with the property f(m) ⊆ n.”
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Definition 3.13. An object X∈Ind(Gᵒᵖ) is said to be local with respect to G if it corresponds to a local G-structure on S via the equivalence Ind(Gᵒᵖ)≃Funˡᵉˣ(G,S). Similarly, a map of local objects X→Y∈Ind(Gᵒᵖ)<sup>\[1\]</sup> is said to be a local map if it corresponds to a local map of associated G-structures on S.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
 
 ### Asking affineness at every level makes the diagonal lower it by exactly one
 
@@ -3865,6 +6469,24 @@ $$”
 
 - [Jacob Lurie, Derived Algebraic Geometry XIV: Representability Theorems (2012 preprint)](https://www.math.ias.edu/~lurie/papers/DAG-XIV.pdf)
 
+### Composing adjoints makes the relative spectrum of Spec R the spectrum of Perf(R)
+
+**Remember:** The relative spectrum of an affine is the affine of the image.
+
+*True by definition. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18A40, 18G80. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A morphism of geometries α: G → G′ is a functor that preserves finite limits, admissible morphisms and admissible covers. Restriction along α sends a G′-structured ∞-topos (X, O) to (X, O∘α). Here an ∞-topos is an ∞-category of sheaves of spaces, and a map from (X, O) to (Y, O′) is a geometric morphism from Y to X with a local map of structures. The relative spectrum is the left adjoint of restriction, which exists by Lurie's theorem (Theorem 3.21).
+
+**Problem.** Write α\* for the extension of α from Ind(Gᵒᵖ) to Ind(G′ᵒᵖ). For every A in Ind(Gᵒᵖ), the relative spectrum of the absolute spectrum of A is the absolute G′-spectrum of α\*A. For Perf, from the classical Zariski geometry to the Zariski geometry on 2-rings (Remark 4.34), this says that for every E∞-ring R the relative spectrum of Spec(R) is the Zariski spectrum of Perf(R), the 2-ring of perfect R-modules. A 2-ring is a small stable ∞-category with split idempotents and a symmetric monoidal product that is exact in each variable.
+
+**How the definition helps.** Both sides have the same maps to every G′-structured ∞-topos Y (our own). A map out of the relative spectrum of Spec(A) is a map from Spec(A) to the restriction of Y, which is a map from A to the global sections of the restriction (Corollary 3.29). By Lemmas 3.22 and 3.23 these global sections are the right adjoint of α\* applied to the global sections of Y. So the maps are those from α\*A to the global sections of Y, which are the maps out of Spec(α\*A) (Corollary 3.29). For Perf, the right adjoint sends a 2-ring to the endomorphism ring of its unit (Construction 4.29, Lemma 4.35). The whole deduction is our own. The work is the existence of the left adjoint and Corollary 3.29. For an ordinary ring R, Theorem 4.48 adds that the restriction of Spec(Perf R) is Spec(R) again. Theorem 4.49 extends the identity to quasi-compact quasi-separated schemes, with its proof deferred to a later paper.
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Theorem 3.21 (Lurie). For a morphism G′→G of geometries, the induced functor res:LTop(G)→LTop(G′) admits a left adjoint, denoted by Specᴳ<sub>G′</sub>.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+
 ### Countably generated linear categories descend along every faithfully flat cover
 
 **Remember:** Put the countability on the categories, and the covers need none.
@@ -3974,6 +6596,24 @@ $$”
 **Sources:**
 
 - [David Ben-Zvi, John Francis and David Nadler, Integral transforms and Drinfeld centers in derived algebraic geometry, Journal of the American Mathematical Society 23 (2010) 909–966](https://doi.org/10.1090/S0894-0347-10-00669-7)
+
+### Defining Spec as a left adjoint gives its universal property, and the sheaf construction must agree
+
+**Remember:** Maps into Spec of A are maps out of A into global sections.
+
+*True by definition.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18A40, 18N60. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Let G be a geometry, a small ∞-category with finite limits, admissible morphisms and admissible covers, and let C = Ind(Gᵒᵖ); for the classical Zariski geometry C is the category of commutative rings. A G-structured ∞-topos is an ∞-topos (an ∞-category of sheaves of spaces) with a local G-structure, and Γ<sub>G</sub> sends it to its global sections, an object of C. A map from (X, O) to (Y, O′) is a geometric morphism from Y to X with a local map of structures. For A in C, the absolute spectrum Spec(A) is the ∞-topos of sheaves on the admissible maps out of A (base changes of admissible maps), with the sheafified tautological structure (Definition 3.25).
+
+**Problem.** For every G-structured ∞-topos (Y, O<sub>Y</sub>) and every A in C, maps from Spec(A) to (Y, O<sub>Y</sub>) are the same as maps A → Γ<sub>G</sub>(Y, O<sub>Y</sub>) in C (Corollary 3.29). In geometric terms, maps from Y to Spec(A) are ring maps from A to the global sections of Y. For the discrete geometry, where only equivalences are admissible, Spec(A) is the one-point ∞-topos with the structure A.
+
+**How the definition helps.** Lemma 3.24 gives a second definition of Spec as a left adjoint: put A on a point, then take the relative spectrum along the discrete geometry. For that definition the universal property is the adjunction itself. The work is Theorem 3.28 (Lurie, Derived Algebraic Geometry V, Theorem 2.2.12): the map from A to the global sections of the explicit construction is adjoint to an equivalence, so the two definitions agree. For the discrete geometry, the identity is the only admissible map out of A, so the site has one object, its sheaves are the spaces, and the structure is A itself (our own). For the classical Zariski geometry the site becomes the basic open sets D(f), which gives Spec of a ring with its structure sheaf (Proposition 3.31).
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Corollary 3.29. For any (Y,O<sub>Y</sub>)∈LTop(G) and X∈Pro(G)ᵒᵖ, there is an equivalence Map<sub>LTop(G)</sub>((Specᴳ X,O<sub>Specᴳ X</sub>),(Y,O<sub>Y</sub>))≃Map<sub>Pro(G)ᵒᵖ</sub>(X,Γ<sub>G</sub>(Y,O<sub>Y</sub>)).”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
 
 ### Derived Azumaya algebras realize the whole bigger Brauer group
 
@@ -4161,6 +6801,24 @@ $$”
 - [Bertrand Toën, Derived algebraic geometry, EMS Surveys in Mathematical Sciences 1 (2014) 153–240, arXiv:1401.1044](https://arxiv.org/abs/1401.1044)
 - [Bertrand Toën, Higher and derived stacks: a global overview, arXiv:math/0604504](https://arxiv.org/abs/math/0604504)
 
+### Indexing basic opens by π₀ puts the spectrum of an E∞-ring on Spec π₀R
+
+**Remember:** The space sees only π₀; the sheaf sees everything.
+
+*Makes the theorem clean to state or prove.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 55P43, 13B30. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** An E∞-ring is a spectrum (an object of stable homotopy theory) with a multiplication that is commutative up to coherent homotopy. Its homotopy groups form a graded-commutative ring, and π₀R is an ordinary commutative ring. The classical Zariski geometry has as its category the opposite of the compact E∞-rings. Its admissible morphisms are the localizations R → R\[1/x\] for x in π₀R, and a finite family of them covers when the xᵢ generate the unit ideal of π₀R (Definition 3.5).
+
+**Problem.** For every E∞-ring R, the spectrum of R in this geometry is the ∞-topos of sheaves on the ordinary space Spec(π₀R), with the unique sheaf of E∞-rings whose value on the basic open set D(f) is R\[1/f\] (Proposition 3.31). For the sphere spectrum S, with π₀S = ℤ, the space is Spec ℤ and the value on D(n) is S\[1/n\].
+
+**How the definition helps.** The admissible maps out of R are base changes of localizations of compact E∞-rings, so they are the localizations R → R\[1/f\] for f in π₀R (our own). A map R\[1/f\] → R\[1/g\] over R exists exactly when f becomes a unit in (π₀R)\[1/g\], that is, when D(g) ⊆ D(f), and then it is unique (our own). A family covers exactly when the sets D(fᵢ) cover Spec(π₀R) (our own). So the site of the spectrum is the poset of basic open sets of Spec(π₀R), and its sheaves are the sheaves on that space (our own sketch). The higher homotopy groups are not seen by the space; they live only in the structure sheaf. The work is the identification of the structure sheaf (Lurie, Derived Algebraic Geometry VII, Theorem 2.40, as cited in the paper).
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Proposition 3.31. Given R∈CAlg, Spec R∈LTop(G<sub>cZar</sub>) may be identified with the pair (Shv(Spec π₀R),O) where: (a) Spec π₀R refers to the ordinary Zariski spectrum of prime ideals. (b) O is the unique sheaf of commutative ring spectra on Spec π₀R satisfying O:D(f)↦R\[f⁻¹\] for D(f) a basic open set of π₀R associated to some element f.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+
 ### Infinitesimal cohesion makes the tangent spaces of a moduli functor a spectrum
 
 **Remember:** Cohesion turns each thickened point into the loop space of a thicker one.
@@ -4178,6 +6836,25 @@ $$”
 **Sources:**
 
 - [Jacob Lurie, Derived Algebraic Geometry XIV: Representability Theorems (2012 preprint)](https://www.math.ias.edu/~lurie/papers/DAG-XIV.pdf)
+
+### Inverting homogeneous elements puts the Dirac spectrum on the homogeneous primes of π<sub>2∗</sub>
+
+**Remember:** Invert elements of every degree, and read the space off the even degrees.
+
+*True by definition. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 55P43, 13A02. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** An E∞-ring R is a spectrum with a multiplication that is commutative up to coherent homotopy; its homotopy groups form a graded ring π<sub>∗</sub>(R). The spectral Dirac geometry has the same category as the classical Zariski geometry, the opposite of the compact E∞-rings. Its admissible morphisms are the localizations R → R\[1/x\] for homogeneous x of any degree in π<sub>∗</sub>(R), and its covers are the finite families whose xᵢ generate the unit ideal of π<sub>∗</sub>(R) (Definition 3.32). R is Dirac-local when its even part π<sub>2∗</sub>(R) is a local ring (Definition 3.33). Stalks such as ℚ\[β, 1/β\] are local only with one maximal homogeneous ideal, so we read 'local' in that graded sense (our own).
+
+**Problem.** For every E∞-ring R, the underlying ∞-topos of the Dirac spectrum of R is the ∞-topos of sheaves on the space of homogeneous prime ideals of the graded ring π<sub>2∗</sub>(R). The structure sheaf sends D(f) = {𝔭 : f² ∉ 𝔭} to R\[1/f\], for homogeneous f in π<sub>∗</sub>(R) (Theorem 3.34). For connective complex K-theory ku, π<sub>∗</sub>(ku) = ℤ\[β\] with β of degree 2. The space is, as a set, two copies of Spec ℤ: an open copy D(β), on which the sheaf has value ku\[1/β\] = KU, periodic K-theory, and a closed copy where β lies in the prime.
+
+**How the definition helps.** The homogeneous primes of ℤ\[β\] are (0), (p), (β) and (p, β) for primes p (our own). Those without β match the primes of ℤ through ℤ\[β, 1/β\], and those with β match the primes of ℤ\[β\]/(β) = ℤ (our own). The closure of (p) contains (p, β), so the two copies are glued, not disjoint (our own). The classical Zariski geometry inverts only elements of π₀ku = ℤ, so it sees only Spec ℤ. The work is the identification itself, which the paper leaves to the reader as a change of Lurie's argument, and Lemma 3.36: the local structures on a point are the Dirac-local E∞-rings.
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Theorem 3.34. Given a commutative ring spectrum R, the underlying ∞-topos of Specᴳᴰⁱʳ R is naturally identified with the ∞-topos of sheaves on the spectral space Specʰπ<sub>2∗</sub>R of homogeneous prime ideals of the graded ring π<sub>2∗</sub>R.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+- [L. Hesselholt and P. Pstrągowski, Dirac geometry I: commutative algebra, Peking Math. J. 8 (2023)](https://doi.org/10.1007/s42543-023-00072-6)
 
 ### Keeping every categorical level tells B²G<sub>m</sub> apart from a point
 
@@ -4288,6 +6965,44 @@ $$”
 **Sources:**
 
 - [Jacob Lurie, Spectral Algebraic Geometry (2018 preprint)](https://www.math.ias.edu/~lurie/papers/SAG-rootfile.pdf)
+
+### Perf is a morphism of geometries because inverting an element kills its cofibre
+
+**Remember:** Inverting a is the same as killing the cofibre of a.
+
+*Makes the theorem clean to state or prove.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18G80, 55P43. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A morphism of geometries is a functor between the underlying ∞-categories that preserves finite limits, admissible morphisms and admissible covers (Definition 3.3). A 2-ring is a small stable ∞-category (an ∞-category form of a triangulated category) with split idempotents and a symmetric monoidal product exact in each variable. In the Zariski geometry on 2-rings, the admissible morphisms are the Karoubi quotients K → K/⟨a⟩: invert every map whose cone lies in the thick tensor ideal ⟨a⟩ generated by an object a (the smallest subcategory containing a that is closed under cones, shifts, retracts and tensoring), then make the result idempotent complete. A finite family covers when every object in all the kernels is tensor-nilpotent: some tensor power of it is zero (Definition 4.1).
+
+**Problem.** The functor A ↦ Perf(A), from E∞-rings to their 2-rings of perfect modules, is a morphism from the spectral Dirac geometry (which inverts homogeneous elements of π<sub>∗</sub>(A)) to the Zariski geometry on 2-rings (Proposition 4.33). For homogeneous a, Perf(A\[1/a\]) is the Karoubi quotient of Perf(A) by ⟨cofib(a)⟩. If a₁, …, aₙ generate the unit ideal, the tensor product of the cofib(aᵢ) is zero. For A = ℤ with 2 and 3 it is ℤ/2 ⊗ ℤ/3 = 0.
+
+**How the definition helps.** Admissible maps go to admissible maps because the perfect A-modules that die when a is inverted form the ideal ⟨cofib(a)⟩ (proof of Proposition 4.33). For covers, aᵢ² acts by zero on cofib(aᵢ), so every aᵢ² acts by zero on the tensor product T of all the cofibres. The aᵢ² generate the unit ideal, so 1 acts by zero and T = 0. An object x in every ⟨cofib(aᵢ)⟩ then has its n-fold tensor power in ⟨T⟩ = 0, so x is tensor-nilpotent (our own). Finite limits are kept because Perf is a left adjoint (Construction 4.29), so it keeps finite colimits, and Corollary 4.32 makes it a functor on compact objects (the first point is our own).
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Proposition 4.33. The assignment A↦Perf<sub>A</sub> defines a morphism of geometries G<sub>Dir</sub>→G<sub>Zar</sub>.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+
+### Relative spectra state the universal property of Perf(X): the relative spectrum of a scheme X is Spec Perf(X)
+
+**Remember:** Maps into Spec Perf(X) are maps into X after you forget all but the endomorphisms of the unit.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18G80, 14F08. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A morphism of geometries (in Lurie's sense: basic open maps and covers) gives a restriction functor between structured ∞-topoi (∞-topoi, categories like the sheaves of spaces on a space, with local sheaves of rings), and the relative spectrum is its left adjoint (Theorem 3.21). The source geometry is the classical Zariski geometry on E∞-rings (ring spectra commutative up to all higher homotopies), with the localizations R → R\[1/f\]. The target is the Zariski geometry on 2-rings (small stable ∞-categories with split idempotents and an exact tensor product). The morphism is A ↦ Perf(A), the perfect modules, since Perf(A\[1/f\]) is the Karoubi quotient of Perf(A) by the ideal generated by the cone of f (Remark 4.34). Restriction sends a locally 2-ringed ∞-topos (Y, O) to Y with the sheaf End(𝟙) of endomorphisms of the unit.
+
+**Problem.** For a quasi-compact quasi-separated nonconnective spectral scheme X, the relative spectrum of X is Spec Perf(X), naturally in X (Theorem 4.49). The paper says its proof is in forthcoming work of the third author, Chedalavada; the abstract of his paper arXiv:2510.16964 describes this universal property. So maps (Y, O) → Spec Perf(X) from a locally 2-ringed ∞-topos are the same as maps of locally ringed ∞-topoi from Y, with the sheaf End(𝟙), to X. For an ordinary ring R, Theorem 4.48 gives the space Spec R.
+
+**How the definition helps.** The relative spectrum is an adjoint, so the universal property holds by definition. The content is the identification with Spec Perf(X), which this paper states and does not prove. The counit gives a comparison map from Spec Perf(X) to X. For an ordinary scheme Chedalavada uses it to reprove the Balmer–Thomason reconstruction, assuming Neeman's result for noetherian rings (second abstract). For X = Spec R the identification holds because every finitely generated radical ideal of Perf(R) is generated by cones of finitely many maps f : R → R (Kock and Pitsch), and Perf(R) modulo the cone of f is Perf(R\[1/f\]) (proof of Theorem 4.48). We did not check the general case.
+
+**Paper or page:** [Affineness and reconstruction in higher Zariski geometry](https://arxiv.org/abs/2510.16964). It says: “We explain how the geometric framework introduced in arXiv:2508.11621 \[math.AG\] provides a universal property for the 2-rings of perfect complexes on qcqs spectral or Dirac spectral schemes.”
+
+**Sources:**
+
+- [A. Chedalavada, Affineness and reconstruction in higher Zariski geometry, arXiv:2510.16964 (2025)](https://arxiv.org/abs/2510.16964)
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+- [J. Kock and W. Pitsch, Hochster duality in derived categories and point-free reconstruction of schemes, Trans. Amer. Math. Soc. 369 (2017) 223–261](https://doi.org/10.1090/tran/6773)
 
 ### Suave maps of Stefanich rings make limits commute with base change
 
@@ -4655,6 +7370,43 @@ $$”
 - [Kay Rülling and Takao Yamazaki, Suslin homology of relative curves with modulus (2016)](https://doi.org/10.1112/jlms/jdw006)
 - [Carlo Mazza, Vladimir Voevodsky and Charles Weibel, Lecture Notes on Motivic Cohomology (2006)](https://www.claymath.org/library/monographs/cmim02.pdf)
 
+### Absolute Hodge classes are defined to survive every automorphism of ℂ, and Deligne showed that on abelian varieties every Hodge class is one
+
+**Remember:** A class is absolute Hodge if it stays a Hodge class after any automorphism of ℂ.
+
+*Makes the theorem clean to state or prove.* MSC 14C30 (Transcendental methods, Hodge theory (algebro-geometric aspects)), 14K20, 14C25. arXiv math.AG. Level 4: research.
+
+**Definition.** Let X be a smooth projective variety over ℂ. A Hodge class on X is a rational cohomology class of degree 2p and type (p, p). Its image in de Rham cohomology can be computed from algebraic differential forms, so an automorphism σ of ℂ carries it to a de Rham class on the conjugate variety σX, the variety obtained by applying σ to the equations of X. A Hodge class is absolute Hodge if, for every σ, this conjugate class is again a Hodge class on σX; Deligne asks the same of its images in étale cohomology. Most automorphisms of ℂ are not continuous, so they do not act on rational cohomology, and the condition is not automatic.
+
+**Problem.** Deligne's theorem: on an abelian variety over ℂ, every Hodge class is absolute Hodge. So for an abelian variety A over a number field k, the Galois group of the algebraic closure of k over k acts on the Hodge classes of A through a finite quotient, and every automorphism of ℂ sends Hodge classes on A to Hodge classes on its conjugate.
+
+**How the definition helps.** The class of an algebraic cycle is absolute Hodge by definition, because conjugating the cycle by σ gives a cycle on σX (our own). So the definition singles out a property that algebraic classes have, and it can be checked without the Hodge conjecture. Deligne's proof rests on a principle that the definition makes easy to state: in a connected family, a section that is flat and a Hodge class at every point is absolute Hodge everywhere once it is absolute Hodge at one point. This uses the theorem of the fixed part for families (our own summary). Families of abelian varieties that keep the Hodge classes contain abelian varieties with complex multiplication, so the work moves to that case. There Deligne builds the Hodge classes from classes of a special kind, named after Weil, and a second family argument deforms these to a product of abelian varieties where they come from divisors (our own summary).
+
+**Paper or page:** [Notes on absolute Hodge classes](https://arxiv.org/abs/1101.3647). It says: “The notes include a full proof of Deligne's theorem on absolute Hodge classes on abelian varieties as well as a discussion of other topics, such as the field of definition of Hodge loci and the Kuga-Satake construction.”
+
+**Sources:**
+
+- [P. Deligne (notes by J. S. Milne), Hodge cycles on abelian varieties, in Hodge Cycles, Motives, and Shimura Varieties, Lecture Notes in Mathematics 900, Springer, 1982, 9–100](https://doi.org/10.1007/978-3-540-38955-2_3)
+- [F. Charles and C. Schnell, Notes on absolute Hodge classes, in Hodge Theory, Mathematical Notes 49, Princeton University Press, 2014, 469–530](https://doi.org/10.1515/9781400851478.469)
+
+### Hodge tensors are the rational tensors whose line the Mumford–Tate group preserves
+
+**Remember:** A Hodge tensor is a rational vector that ℂ<sup>×</sup> moves only by real scalars.
+
+*True by definition. Confidence: medium.* MSC 14C30 (Transcendental methods, Hodge theory (algebro-geometric aspects)), 14C25, 20G30. arXiv math.AG. Level 4: research.
+
+**Definition.** Let V be a rational Hodge structure: a vector space over ℚ with an algebraic homomorphism h from ℂ<sup>×</sup> to GL(V ⊗ ℝ). Let V<sup>p,q</sup> be the part of V ⊗ ℂ on which h(z) acts by z<sup>−p</sup> z̄<sup>−q</sup>. A Hodge class is a vector of V that lies in V<sup>p,p</sup> for some p. On the cohomology of degree 2p of a smooth projective variety, this is a rational class of type (p, p). A tensor space of V is a tensor product of copies of V and of its dual, with the action of h on every factor. A Hodge tensor of V is a Hodge class in a tensor space. The Mumford–Tate group MT(V) is the smallest algebraic subgroup of GL(V) over ℚ whose real points contain every h(z).
+
+**Problem.** A nonzero vector t of a tensor space of V is a Hodge tensor exactly when MT(V) maps the line ℚt to itself. The Hodge tensors of type (0,0) are exactly the tensors that MT(V) fixes. For example, let E be an elliptic curve and V its first rational cohomology. The Hodge classes in the second cohomology of E × E form a space of dimension 3 when MT(V) = GL₂, which happens when E has no complex multiplication. They form a space of dimension 4 when E has complex multiplication, which means that τ lies in an imaginary quadratic field.
+
+**How the definition helps.** The subgroup of GL(V) that maps the line ℚt to itself is algebraic over ℚ, because t is rational. If t is a Hodge tensor, then each h(z) multiplies t by the real number (z z̄)<sup>−p</sup>, so this subgroup contains every h(z), and by the definition it contains MT(V). In the other direction, MT(V) acts on the line through a character with rational coefficients. On h(z) this character is a real polynomial character of ℂ<sup>×</sup>, so it is a power of z z̄, and t has type (p, p) (our own proof). In the example, the second cohomology of E × E is two copies of the exterior square of V plus V ⊗ V. Under GL₂ it has three copies of the determinant and one copy of the symmetric square, which has dimension 3 and no invariant line (our own count). The work in the other direction is the theorem of Chevalley that every algebraic subgroup of GL(V) maps exactly the vectors of one line in some sum of tensor spaces to that line. With it, MT(V) is the subgroup that maps the line of every Hodge tensor to itself (our own account).
+
+**Wikipedia:** [Hodge cycle](https://en.wikipedia.org/wiki/Hodge_cycle). It says: “in the direct sum decomposition of H shown to exist in Hodge theory, x is purely of type (p,p). Secondly, x is a rational class”
+
+**Sources:**
+
+- [P. Deligne, J. S. Milne, A. Ogus and K.-y. Shih, Hodge Cycles, Motives, and Shimura Varieties, Lecture Notes in Mathematics 900, Springer, 1982](https://doi.org/10.1007/978-3-540-38955-2)
+
 ### Jacobians measure Hodge splitting failure
 
 **Remember:** Subtract an integral lift from a Hodge lift.
@@ -4672,6 +7424,25 @@ $$”
 **Sources:**
 
 - [James Carlson, The geometry of the extension class of a mixed Hodge structure](https://doi.org/10.1090/pspum/046.2/927981)
+
+### The Mumford–Tate group turns sub-Hodge structures into invariant subspaces and Hodge endomorphisms into commuting maps
+
+**Remember:** The smallest rational group that contains the action of ℂ<sup>×</sup>.
+
+*True by definition. Confidence: medium.* MSC 14C30 (Transcendental methods, Hodge theory (algebro-geometric aspects)), 20G30, 14K22. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** A rational Hodge structure is a finite-dimensional vector space V over ℚ with a homomorphism h from ℂ<sup>×</sup> to GL(V ⊗ ℝ) whose matrix entries are polynomials in the real and imaginary parts of z and in 1/(z z̄). An algebraic subgroup of GL(V) over ℚ is a subgroup that polynomial equations with rational coefficients in the matrix entries define. The Mumford–Tate group MT(V) is the smallest algebraic subgroup of GL(V) over ℚ whose real points contain h(z) for every z. Some authors use only the z with \|z\| = 1 and call the result the Hodge group.
+
+**Problem.** A subspace W of V is a sub-Hodge structure, which means that every h(z) maps W ⊗ ℝ to itself, exactly when MT(V) maps W to itself. A linear map from V to V commutes with every h(z) exactly when it commutes with MT(V). Let E be the elliptic curve ℂ/(ℤ + ℤτ) and V = ℚ + ℚτ its first rational homology, with h(z) multiplication by z. If τ lies in an imaginary quadratic field K, then MT(V) is the group K<sup>×</sup>, which acts on V = K by multiplication. For every other τ, MT(V) is GL₂.
+
+**How the definition helps.** The subgroup of GL(V) that maps W to itself is algebraic over ℚ. By the definition it contains MT(V) exactly when it contains every h(z). The same argument works for the subgroup that commutes with a given rational linear map (our own proof). If τ is in K, then multiplication by an element of K commutes with every h(z), so MT(V) commutes with K and lies in K<sup>×</sup>. The maps h(z) are all the real points of K<sup>×</sup>, and no smaller algebraic subgroup contains them, so MT(V) = K<sup>×</sup> (our own). The case of GL₂ is harder. It uses the fact that MT(V) is connected and reductive, which means that its representations split into irreducible pieces, and the list of such subgroups of GL₂ that contain the scalars (our own). A torus there would give V a second endomorphism, so τ would lie in an imaginary quadratic field (our own). The work is in this structure theory. The older way treats each property of V, such as its endomorphisms, one at a time. The Wikipedia page states the definition with the circle \|z\| = 1, which is the Hodge group above.
+
+**Wikipedia:** [Mumford–Tate group](https://en.wikipedia.org/wiki/Mumford%E2%80%93Tate_group). It says: “MT(F) is by definition the smallest algebraic group defined over Q containing this image.”
+
+**Sources:**
+
+- [D. Mumford, Families of abelian varieties, in Algebraic Groups and Discontinuous Subgroups, Proc. Sympos. Pure Math. 9, Amer. Math. Soc., 1966](https://doi.org/10.1090/pspum/009/0206003)
+- [P. Deligne, J. S. Milne, A. Ogus and K.-y. Shih, Hodge Cycles, Motives, and Shimura Varieties, Lecture Notes in Mathematics 900, Springer, 1982](https://doi.org/10.1007/978-3-540-38955-2)
 
 ### Defining the virtual class through the Todd class makes virtual Riemann–Roch immediate
 
@@ -4783,6 +7554,25 @@ $$”
 **Sources:**
 
 - [Ben Moore, The de Rham period map for punctured elliptic curves and the KZB equation](https://arxiv.org/abs/2306.02171)
+
+### The Serre–Tate theorem turns the deformations of an ordinary elliptic curve into the units q near 1
+
+**Remember:** To deform an abelian variety, deform only its p-power torsion.
+
+*True by definition. Confidence: medium.* MSC 14D15 (Formal methods and deformations in algebraic geometry), 14L05, 14K10. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let k be an algebraically closed field of characteristic p. Let R be a local ring with residue field k whose maximal ideal m is nilpotent. A deformation of an abelian variety A₀ over k to R is an abelian scheme A over R, a family of abelian varieties over R, with an isomorphism from its reduction modulo m to A₀. The p-divisible group of A₀ is the system of the kernels A₀\[pⁿ\] of multiplication by pⁿ, taken as group schemes; a deformation of it is defined in the same way. The Serre–Tate theorem says that the rule that sends A to its p-divisible group is an equivalence between the deformations of A₀ to R and the deformations of the p-divisible group of A₀ to R.
+
+**Problem.** Let E₀ be an ordinary elliptic curve over k: a curve with exactly p points of order dividing p. After the choice of a generator of the group of compatible systems of p-power torsion points of E₀, the deformations of E₀ to R correspond one to one to the elements q of 1 + m, the units of R that reduce to 1. So the ring that classifies the deformations of E₀ is the power series ring W\[\[q − 1\]\] in one variable over the ring W of Witt vectors of k, a complete ring with residue field k in which p generates the maximal ideal.
+
+**How the definition helps.** By the theorem it is enough to deform the p-divisible group, and that is a small computation. The p-divisible group of E₀ is the product of μ, the group of roots of unity of p-power order, and the constant group ℚₚ/ℤₚ (our own account, after Katz). Each of the two factors has exactly one deformation to R. So a deformation of the product is an extension of ℚₚ/ℤₚ by μ over R. To give such an extension is to give a homomorphism from ℤₚ to the group 1 + m, and so one element q of 1 + m (our own). The element q = 1 gives the product. It is the canonical lift, the one lift whose p-divisible group stays a product. The work is the proof of the Serre–Tate theorem. It uses that a fixed power of p kills every point of A that reduces to the origin modulo m (our own).
+
+**Wikipedia:** [Serre–Tate theorem](https://en.wikipedia.org/wiki/Serre%E2%80%93Tate_theorem). It says: “the Serre–Tate theorem says that an abelian scheme and its p-divisible group have the same infinitesimal deformation theory.”
+
+**Sources:**
+
+- [N. Katz, Serre–Tate local moduli, in Surfaces Algébriques, Lecture Notes in Mathematics 868, Springer, 1981](https://doi.org/10.1007/BFb0090648)
+- [W. Messing, The crystals associated to Barsotti–Tate groups: with applications to abelian schemes, Lecture Notes in Mathematics 264, Springer, 1972](https://doi.org/10.1007/BFb0058301)
 
 ### Scaling the derivative by ℏ joins flat connections to Higgs fields
 
@@ -5580,6 +8370,25 @@ $$”
 
 - [J. A. Howald, Multiplier ideals of monomial ideals (2001)](https://doi.org/10.1090/S0002-9947-01-02720-9)
 
+### A lifting rule for valuation rings makes every proper surjective map a v-cover
+
+**Remember:** A v-cover lifts every valuation ring, after the ring is enlarged.
+
+*True by definition.* MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 13F30. arXiv math.AG. Level 4: research.
+
+**Definition.** A valuation ring is a domain V such that, for each nonzero x in its fraction field, x or 1/x lies in V; a valuation ring W extends V when V ⊂ W and the maximal ideal of W meets V in the maximal ideal of V. A map f: X → Y of quasi-compact quasi-separated schemes is a v-cover if, for each valuation ring V and each map Spec V → Y, there are a valuation ring W that extends V and a map Spec W → X that lifts the given map. The v-topology is the Grothendieck topology with these covers.
+
+**Problem.** Every proper surjective map of quasi-compact quasi-separated schemes is a v-cover, and so is every faithfully flat map. More generally, every universally closed surjective map is a v-cover, for example the map X<sub>perf</sub> → X from the perfection of a scheme X of characteristic p.
+
+**How the definition helps.** The definition is a lifting rule for valuation rings, and the valuative criterion for universally closed maps is also a lifting rule. Let K be the fraction field of V. A surjective map has a point x of X over the image of Spec K. Take a field L over K that also receives the residue field of x, and a valuation ring W of L that extends V. The valuative criterion then lifts Spec W → Y to X after W is replaced by a valuation ring that extends W, and so extends V (our own argument). The flat case uses that flat maps lift generalizations (our own). Rydh first defined these maps by a condition on their underlying topology (universally subtrusive maps) and proved that it agrees with the lifting rule (our own summary, not quoted). The real work is two classical facts: the valuative criterion, and the fact that a valuation ring extends to every larger field.
+
+**Wikipedia:** [V-topology](https://en.wikipedia.org/wiki/V-topology). It says: “Examples of v-covers include faithfully flat maps, proper surjective maps.”
+
+**Sources:**
+
+- [D. Rydh, Submersions and effective descent of étale morphisms, Bull. Soc. Math. France 138 (2010), no. 2, 181–230](https://doi.org/10.24033/bsmf.2588)
+- [B. Bhatt and P. Scholze, Projectivity of the Witt vector affine Grassmannian, Invent. Math. 209 (2017), no. 2, 329–423](https://doi.org/10.1007/s00222-016-0710-4)
+
 ### A tameness condition removes the properness hypothesis for unramified cohomology
 
 **Remember:** On an open variety, forbid wild ramification at infinity.
@@ -5597,6 +8406,43 @@ $$”
 **Sources:**
 
 - [Shusuke Otabe, On the mod p unramified cohomology of varieties having universally trivial Chow group of zero-cycles, arXiv:2010.03808 (2022)](https://arxiv.org/abs/2010.03808v3)
+
+### Counting only finitary sheaves bounds the cohomological dimension by a space part plus a Galois part
+
+**Remember:** Dimension of the space plus dimension of the worst Galois group.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14G22, 12G10. arXiv math.AG. Level 4: research.
+
+**Definition.** Let X be a small arc-stack, a sheaf of anima on Banach rings for the arc-topology, whose covers are the maps that are surjective on Berkovich spectra; a sheaf of abelian groups over X is finitary if it commutes with filtered colimits of strictly totally disconnected Banach rings. The cohomological dimension d(X) is the cohomological dimension of the functor of sections M ↦ M(X) on finitary sheaves. So d(X) is the least d such that H<sup>i</sup>(X, M) = 0 for each i &gt; d and each finitary sheaf M in degree 0.
+
+**Problem.** Let A be an analytic Banach ring, which means that no residue field of A has the discrete norm, and let X = ℳ<sub>arc</sub>(A) be its arc-sheaf. Then d(X) is at most the sum of two numbers. The first is the cohomological dimension of the compact Hausdorff space ℳ(A). The second is the supremum, over the points x of ℳ(A), of the cohomological dimension of the absolute Galois group of the residue field K(x).
+
+**How the definition helps.** For a finitary sheaf, cohomology is computed in two steps, and the definition counts only such sheaves. Push M forward to the space ℳ(A); the stalk at x is M(K(x)) (Proposition 4.16). Because A is analytic, each K(x) is not discrete, so M(K(x)) is the continuous cohomology of the Galois group of K(x) with coefficients in M(C(x)), where C(x) is a completed algebraic closure (Proposition 4.15). For M in degree 0, M(C(x)) is in degree 0, since C(x) is strictly totally disconnected (Theorem 4.1). So the stalks lie in degrees up to the Galois bound, and the cohomology of the space adds at most its own dimension (our own account; the paper gives no proof). For example, the closed unit disc over an algebraically closed non-archimedean field has dimension at most 3: its spectrum is a tree, of dimension 1, and the Galois groups have dimension at most 2 (Lemma 5.3). The work is in the two propositions.
+
+**Paper or page:** [Berkovich Motives, Corollary 4.18](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Definition 4.17](https://arxiv.org/abs/2412.03382). It says: “d(X) is bounded by the sum of the cohomological dimension of the compact Hausdorff space ℳ(A), and the supremum over all x ∈ ℳ(A) of the cohomological dimension of G<sub>K(x)</sub>.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### For torsion sheaves, ball-invariant means the same value at every algebraically closed field
+
+**Remember:** An étale sheaf gives the same answer at every algebraically closed field over a point.
+
+*Makes the theorem clean to state or prove.* MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14F42, 14G22. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let M be a finitary arc-sheaf of complexes over a base X. That is, M is a sheaf on the Banach rings (complete normed rings) over X for the arc-topology, and it commutes with filtered colimits of strictly totally disconnected Banach rings: uniform rings with a profinite Berkovich spectrum and algebraically closed, non-discrete residue fields. The covers of the arc-topology are the finite families of maps that are jointly surjective on Berkovich spectra. A Banach field is a Banach ring that is a field with a multiplicative norm. The sheaf M is invariant under change of algebraically closed field if M(C) → M(C′) is an isomorphism for every map C → C′ of algebraically closed Banach fields over X. The paper uses this condition in place of an étale site, to single out the étale sheaves among the finitary arc-sheaves.
+
+**Problem.** Let n be an integer with \|n\| ≥ 1 at every point of X, and let M be a finitary arc-sheaf of complexes of ℤ/n-modules over X. Then M is ball-invariant if and only if M is invariant under change of algebraically closed field. Ball-invariant means that M(A) → M(A⟨T⟩<sub>1</sub>) is an isomorphism for all A, where A⟨T⟩<sub>1</sub> is the ring of functions on the closed unit ball over A.
+
+**How the definition helps.** The condition describes étale sheaves by their values at points, so the theorem can say that torsion sheaves are ball-invariant exactly when they are étale. One direction (Proposition 5.9 of the paper) reduces to the constant sheaf ℤ/n on the closed ball over an algebraically closed field C, whose Berkovich spectrum is an infinite tree; the paper computes its cohomology with Kummer covers, or cites Berkovich. The other direction is harder: it reduces to the free motivic sheaves ℤ<sub>mot</sub>\[U\]/n (Proposition 5.13) and then uses Theorem 6.1 and the presheaves with transfer behind it. The condition \|n\| ≥ 1 is needed: in characteristic p the constant sheaf 𝔽<sub>p</sub> is invariant under change of algebraically closed field but not ball-invariant, because ball-invariance forces 𝔽<sub>p</sub> = 0 there (our own remark, from Theorem 6.7).
+
+**Paper or page:** [Berkovich Motives, Proposition 5.9](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Corollary 6.6](https://arxiv.org/abs/2412.03382). It says: “Then M is ball-invariant if and only if M is invariant under change of algebraically closed field.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [V. G. Berkovich, Étale cohomology for non-Archimedean analytic spaces, Publ. Math. Inst. Hautes Études Sci. 78 (1993), 5–161](https://doi.org/10.1007/BF02712916)
 
 ### Linear phases isolate zero fibers
 
@@ -5653,6 +8499,26 @@ $$”
 - [Monique Hakim, Topos annelés et schémas relatifs, Ergebnisse der Mathematik 64, Springer (1972)](https://doi.org/10.1007/978-3-662-59155-0)
 - [Gavin Wraith, Generic Galois theory of local rings, in: Applications of Sheaves, Lecture Notes in Mathematics 753, Springer (1979)](https://doi.org/10.1007/bfb0061844)
 
+### Testing covers on valuation rings of rank at most 1 gives a topology for which étale cohomology is a sheaf
+
+**Remember:** Lift every arc, that is, every valuation ring of rank at most 1.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 13F30. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** A valuation ring is a domain V such that, for each nonzero x in its fraction field, x or 1/x lies in V; it has rank at most 1 when V is a field or its value group embeds in the real numbers. A map Y → X of quasi-compact quasi-separated schemes is an arc-cover if each map Spec V → X, with V a valuation ring of rank at most 1, lifts to a map Spec W → Y for some valuation ring W of rank at most 1 that contains V and whose maximal ideal meets V in the maximal ideal of V. The arc-topology is the Grothendieck topology with these covers; the v-topology asks the same for valuation rings of every rank, so it has fewer covers.
+
+**Problem.** Étale cohomology is a sheaf for the arc-topology. So for an arc-cover Y → X, the étale cohomology of X is computed from that of Y, of Y ×<sub>X</sub> Y and of the higher fibre products, and étale cohomology turns several kinds of squares of schemes into pullback squares, among them the excision squares of algebraic K-theory.
+
+**How the definition helps.** Fewer valuation rings to test means more covers, so an arc-sheaf must satisfy more gluing rules than a v-sheaf. The abstract says that arc-sheaves are forced to satisfy excision in the sense of algebraic K-theory. One extra cover (our own check): for a valuation ring R of rank 2 with middle prime ideal 𝔭, the map Spec(R/𝔭) ⊔ Spec(R<sub>𝔭</sub>) → Spec(R) is an arc-cover, because each map from a valuation ring of rank at most 1 to R factors through R/𝔭 or through R<sub>𝔭</sub>. The Wikipedia article on the h topology lists this map as one that is not a v-cover. With the definition, the descent theorem is one sentence and the pullback squares follow from it. The work is the proof of arc-descent, which the abstract does not describe. The abstract does not name the coefficients of étale cohomology; the exact conditions are in the body of the paper, which this record does not quote.
+
+**Wikipedia:** [V-topology](https://en.wikipedia.org/wiki/V-topology), [H topology](https://en.wikipedia.org/wiki/H_topology). It says: “have introduced the arc-topology, which is similar in its definition, except that only valuation rings of rank ≤ 1 are considered in the definition.”
+
+**Paper or page:** [The arc-topology, abstract](https://arxiv.org/abs/1807.04725). It says: “This topology is a refinement of the v-topology (the pro-version of Voevodsky's h-topology) where covers are tested via rank ≤ 1 valuation rings.”
+
+**Sources:**
+
+- [B. Bhatt and A. Mathew, The arc-topology, Duke Math. J. 170 (2021), no. 9, 1899–1988](https://doi.org/10.1215/00127094-2020-0088)
+
 ### The pro-étale site makes ℓ-adic coefficients genuine sheaves
 
 **Remember:** Allow pro-finite étale covers, and ℤℓ becomes an honest sheaf.
@@ -5689,6 +8555,24 @@ $$”
 
 - [Fouvry, Kowalski, Michel and Sawin, Lectures on applied ℓ-adic cohomology](https://people.math.ethz.ch/~kowalski/applied-ell-adic.pdf)
 - [Deligne, La conjecture de Weil II](https://www.numdam.org/item/PMIHES_1980__52__137_0/)
+
+### Étale sheaves defined inside v-sheaves make sense on every small v-stack and can be tested on one v-cover
+
+**Remember:** An étale sheaf is a v-sheaf that looks étale on every strictly totally disconnected test space.
+
+*Makes the theorem clean to state or prove.* MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14G45, 14G22. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** The v-topology on perfectoid spaces of characteristic p is a very fine topology: a family of maps is a cover if each quasi-compact open subset of the target is the union of the images of finitely many quasi-compact open subsets of the sources. A small v-stack Y is a stack for this topology with a size bound (it receives a surjective map from a perfectoid space), and D(Y<sub>v</sub>, Λ) is the derived category of sheaves of Λ-modules on perfectoid spaces over Y, for a ring Λ. The category D<sub>ét</sub>(Y, Λ) is the full subcategory of the objects A such that, for each strictly totally disconnected perfectoid space X (one on which every étale cover splits) and each map f: X → Y, the pullback f<sup>\*</sup> A lies in the derived category D(X<sub>ét</sub>, Λ) of the étale site of X.
+
+**Problem.** Whether an object lies in D<sub>ét</sub>(Y, Λ) can be checked on one v-cover of Y. If Y is a locally spatial diamond (a quotient of a perfectoid space by a pro-étale equivalence relation, with a condition on its topological space), then the bounded-below part of D<sub>ét</sub>(Y, Λ) is D<sup>+</sup>(Y<sub>ét</sub>, Λ) and D<sub>ét</sub>(Y, Λ) is the left-completion of D(Y<sub>ét</sub>, Λ); if Y is a strictly totally disconnected perfectoid space, then D<sub>ét</sub>(Y, Λ) = D(Y<sub>ét</sub>, Λ).
+
+**How the definition helps.** The category is cut out of the v-sheaves by a condition on test spaces, so it makes sense on every small v-stack, even one with no étale site of its own (our own remark). The v-local test is Theorem 14.12: on locally spatial diamonds, a v-sheaf that comes from the étale site after pullback to a v-cover already comes from the étale site. The comparison with the usual étale derived category uses Proposition 14.10, which says that pullback from the étale site to the v-site is fully faithful on bounded-below objects, and Proposition 14.15 for the left-completion. Because v-sheaves glue along v-hypercovers (Proposition 17.3) and the condition is tested on a cover, D<sub>ét</sub> glues along v-hypercovers too (Remark 17.4). The finitary sheaves of the Berkovich motives paper follow this model as a full subcategory of arc-sheaves (Remark 1.4 there).
+
+**Paper or page:** [Étale cohomology of diamonds, Remark 14.14](https://arxiv.org/abs/1709.07343), [Étale cohomology of diamonds, Definition 14.13](https://arxiv.org/abs/1709.07343), [Étale cohomology of diamonds, Theorem 14.12](https://arxiv.org/abs/1709.07343), [Étale cohomology of diamonds, Remark 17.4](https://arxiv.org/abs/1709.07343). It says: “By Theorem 14.12, it suffices to check the condition for one v-cover of Y. If Y is a locally spatial diamond, D<sub>ét</sub><sup>+</sup>(Y, Λ) = D<sup>+</sup>(Y<sub>ét</sub>, Λ)”
+
+**Sources:**
+
+- [P. Scholze, Étale cohomology of diamonds, arXiv:1709.07343 (2017)](https://arxiv.org/abs/1709.07343)
 
 ### A single chart turns Cartier–Witt sheaves into modules with one operator
 
@@ -6366,6 +9250,83 @@ $$”
 
 - [Tobias Dyckerhoff, Compact generators in categories of matrix factorizations, Duke Math. J. 159 (2011) 223–274](https://doi.org/10.1215/00127094-1415869)
 
+### Allowing the discrete norm lets Berkovich motives over a field recover Voevodsky's étale motives
+
+**Remember:** A field with the trivial norm is a Banach ring too.
+
+*Makes the theorem clean to state or prove.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 19E15, 14G22. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** A discrete field is a field k with the discrete norm: \|a\| = 1 for a ≠ 0 and \|0\| = 0. It is a Banach ring, so the general definition applies to it. D<sub>mot</sub>(k) is the category of motivic sheaves on the arc-sheaf ℳ<sub>arc</sub>(k) that k represents: the finitary, ball-invariant sheaves of complexes on Banach k-algebras for the arc-topology, with the Tate twist inverted. The field k has no element of norm strictly between 0 and 1. But the map from k to the Laurent series field k((T)) with \|T\| = 1/2 is an arc-cover, so results descend from this analytic field to k.
+
+**Problem.** Let k be an algebraically closed discrete field. Then D<sub>mot</sub>(k) is generated by the compact dualizable objects ℤ<sub>mot</sub>\[X\](−j), where X is a smooth projective variety over k and j is an integer. The comparison functor from Voevodsky's category of étale motives over k to D<sub>mot</sub>(k) is an equivalence of symmetric monoidal categories.
+
+**How the definition helps.** Because discrete rings are Banach rings, smooth schemes over k give objects of D<sub>mot</sub>(k), and the two theories can be compared at all. Voevodsky's category is the free presentable stable category on smooth schemes over k, subject to étale descent, 𝔸¹-invariance and invertibility of the Tate twist. These hold in D<sub>mot</sub>(k), so the comparison functor exists by the universal property. The work is to show that it is an equivalence. Generation comes from the Laurent series field K = k((T)) with \|T\| = 1/2, which is an arc-cover of k, and from Proposition 10.1 over its completed algebraic closure. Then the paper computes the maps from ℤ<sub>mot</sub>\[X\](−j) to ℤ. Rationally they are the weight j part of the K-theory of X for the Adams operations. After profinite completion away from the characteristic they are pro-étale cohomology. Voevodsky's category has the same description, and Remark 11.2 of the paper uses this to conclude.
+
+**Paper or page:** [Berkovich Motives, Proposition 1.13](https://arxiv.org/abs/2412.03382). It says: “The symmetric monoidal presentable stable ∞-category D<sub>mot</sub>(k) agrees with the one of étale motives over k defined by Voevodsky.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Theorem 11.1 and Remark 11.2](https://arxiv.org/abs/2412.03382)
+
+### Arc-descent reduces cancellation over any base to geometric points
+
+**Remember:** A sheaf statement on a very fine topology is checked at points.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14G22, 19E15. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** An effective motivic sheaf over a small arc-stack X is a sheaf of complexes of abelian groups on the Banach rings over X for the arc-topology. In this topology, a family A → B<sub>i</sub> is a cover when finitely many of the Berkovich spectra ℳ(B<sub>i</sub>) together map onto ℳ(A). The sheaf must be finitary (on strictly totally disconnected test rings, whose Berkovich spectrum is a profinite set with algebraically closed non-discrete residue fields, it commutes with filtered colimits) and ball-invariant (its values on each Y over X and on the closed unit ball over Y agree). The Tate twist ℤ(1) is the reduced motive of the multiplicative group 𝔾<sub>m</sub>, shifted down by one degree. Cancellation is the statement that the functor M ↦ M ⊗ ℤ(1) on effective motivic sheaves is fully faithful: it gives a bijection from maps M → N to maps M ⊗ ℤ(1) → N ⊗ ℤ(1).
+
+**Problem.** For every small arc-stack X, cancellation over X follows formally from cancellation over the geometric points ℳ<sub>arc</sub>(C) of X, where C is an algebraically closed non-discrete Banach field. Cancellation holds at every geometric point (Theorem 7.1), so it holds over every base. In algebraic and rigid-analytic motives, cancellation is true only over fields.
+
+**How the definition helps.** The definition makes effective motivic sheaves sheaves for the arc-topology, and this is what makes the reduction formal. To show that M → Hom(ℤ(1), M ⊗ ℤ(1)) is an isomorphism, the paper first notes that this internal Hom agrees with the internal Hom of all arc-sheaves (by its Theorem 4.20). Then it is enough to check the map on strictly totally disconnected test rings. There both sides are global sections of sheaves on the profinite set ℳ(A), and ℤ(1) is compact, so the check reduces to one point. In other motivic settings, algebraic or rigid-analytic, cancellation is true only over fields, so no such reduction exists there. Only the reduction is formal. The case of one algebraically closed nonarchimedean field with rational coefficients is hard: the paper calls it its most difficult part, and the proof follows Voevodsky's argument with a version of presheaves with transfers.
+
+**Paper or page:** [Berkovich Motives, Remark 1.10](https://arxiv.org/abs/2412.03382). It says: “the result for any X reduces formally to strictly totally disconnected spaces and then even to geometric points”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Theorem 7.1](https://arxiv.org/abs/2412.03382)
+- [V. Voevodsky, Cancellation theorem, Doc. Math., Extra Volume Suslin (2010), 671–685](https://doi.org/10.4171/dms/5/20)
+
+### Ball-invariance of a finitary sheaf can be checked over algebraically closed fields
+
+**Remember:** A ball-invariant sheaf cannot tell a space from the closed unit ball over it.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14G22, 14F20. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** A Banach ring is a commutative ring that is complete for a norm with \|xy\| ≤ \|x\|\|y\|. Its Berkovich spectrum ℳ(A) is the compact space of bounded multiplicative seminorms on A. An arc-sheaf M over a base X gives a set, a group or a complex M(A) for each Banach ring A over X. It glues along arc-covers: finite families of maps A → B<sub>i</sub> for which the spectra ℳ(B<sub>i</sub>) together map onto ℳ(A). The arc-sheaf M is ball-invariant if M(A) → M(A⟨T⟩<sub>1</sub>) is an isomorphism for every Banach ring A over X. Here A⟨T⟩<sub>1</sub> is the free uniform Banach A-algebra on one variable T with \|T\| ≤ 1, the ring of functions on the closed unit ball over A.
+
+**Problem.** Let M be a finitary arc-sheaf of complexes of abelian groups over X. Finitary means that M commutes with filtered colimits of strictly totally disconnected Banach rings: uniform rings with a profinite Berkovich spectrum and algebraically closed, non-discrete residue fields. If M(C) → M(C⟨T⟩<sub>1</sub>) is an isomorphism for every non-discrete algebraically closed Banach field C over X, then M is ball-invariant.
+
+**How the definition helps.** Ball-invariance asks one map to be an isomorphism, and the finitary condition lets this be tested at points. By arc-descent one may take A strictly totally disconnected, since these rings form a basis of the arc-topology (Corollary 3.12 of the paper). Then both sides are sheaves on the profinite set ℳ(A), and because both are finitary, their stalks are the values at the algebraically closed residue fields. The paper asks for commutation with filtered colimits only on strictly totally disconnected rings, and this choice is what makes stalks equal to values at fields. The work is in the proper base change theorem (Theorem 4.20), which shows that A ↦ M(A⟨T⟩<sub>1</sub>) is again finitary. The ball takes the place that the affine line 𝔸¹ has for motives of schemes (our own remark).
+
+**Wikipedia:** [A¹ homotopy theory](https://en.wikipedia.org/wiki/A%C2%B9_homotopy_theory). It says: “replacing the unit interval \[0, 1\], which is not an algebraic variety, with the affine line A¹, which is”
+
+**Paper or page:** [Berkovich Motives, Definition 5.1](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Corollary 5.4](https://arxiv.org/abs/2412.03382). It says: “Then Y is ball-invariant if for all Banach rings A over X, the map Y(A) → Y(A⟨T⟩<sub>1</sub>) is an isomorphism.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [F. Morel and V. Voevodsky, A¹-homotopy theory of schemes, Publ. Math. Inst. Hautes Études Sci. 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
+
+### Ball-localization is a Verdier quotient, so effective motives get exactly one tensor product
+
+**Remember:** Average a sheaf over all simplices made of balls, and it stops seeing balls.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 18E35, 18M05. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let D<sub>fin</sub>(X, ℤ) be the category of finitary arc-sheaves of complexes over a base X. An arc-sheaf is a sheaf on Banach rings (complete normed rings) for the arc-topology, whose covers are the finite families of maps that are jointly surjective on Berkovich spectra. Finitary means that the sheaf commutes with filtered colimits of strictly totally disconnected Banach rings: uniform rings with a profinite Berkovich spectrum and algebraically closed, non-discrete residue fields. The ball-invariant sheaves, those with M(A) ≅ M(A⟨T⟩<sub>1</sub>) for the ring A⟨T⟩<sub>1</sub> of functions on the closed unit ball over A, form the subcategory D<sub>mot</sub><sup>eff</sup>(X). The ball-localization functor L<sub>𝔹</sub> is the left adjoint of the inclusion of D<sub>mot</sub><sup>eff</sup>(X) into D<sub>fin</sub>(X, ℤ); the paper gives it no name. On a strictly totally disconnected A, L<sub>𝔹</sub>(M)(A) is the colimit of the simplicial object n ↦ M(A⟨Δ<sup>n</sup>⟩). Here A⟨Δ<sup>n</sup>⟩ is the ring of functions on the n-dimensional unit ball, used as the n-simplex.
+
+**Problem.** The functor L<sub>𝔹</sub> from D<sub>fin</sub>(X, ℤ) to D<sub>mot</sub><sup>eff</sup>(X) is a Verdier quotient: the quotient by its kernel. The kernel is the tensor ideal generated by the 𝔹-contractible finitary sheaves. These are the sheaves M with a map from the ball 𝔹 to End(M) that sends 1 to the identity and 0 to zero. So there is exactly one way to give D<sub>mot</sub><sup>eff</sup>(X) and L<sub>𝔹</sub> a symmetric monoidal structure together.
+
+**How the definition helps.** The explicit simplicial formula shows what L<sub>𝔹</sub> kills. The kernel is generated under colimits by the cones of the maps M → Hom(𝔹ⁿ, M), and multiplication on 𝔹ⁿ makes each of these cones 𝔹-contractible. A tensor product of a 𝔹-contractible sheaf with any finitary sheaf is again 𝔹-contractible, so the kernel is a tensor ideal, and a general theorem on such quotients (Nikolaus and Scholze, Theorem I.3.6) gives the unique tensor product. The work is in Proposition 5.6, which proves that the simplicial formula gives a ball-invariant sheaf and the left adjoint, using homotopies between cosimplicial objects and the proper base change theorem (Theorem 4.20).
+
+**Paper or page:** [Berkovich Motives, Proposition 5.6](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Proposition 5.8](https://arxiv.org/abs/2412.03382). It says: “The functor L<sub>𝔹</sub> : D<sub>fin</sub>(X, ℤ) → D<sub>mot</sub><sup>eff</sup>(X) is a Verdier quotient whose kernel is the ⊗-ideal generated by all 𝔹-contractible finitary sheaves.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [T. Nikolaus and P. Scholze, On topological cyclic homology, Acta Math. 221 (2018), 203–409](https://doi.org/10.4310/ACTA.2018.v221.n2.a1)
+
 ### Building motives by inverting affine-line projections makes M(X × 𝔸¹) ≅ M(X)
 
 **Remember:** Invert the affine-line projections, and adding an affine line changes nothing.
@@ -6383,6 +9344,24 @@ $$”
 **Sources:**
 
 - [Tao Su, Integral cohomology of dual boundary complexes is motivic, Theorem 1.1](https://arxiv.org/abs/2408.17301v1)
+
+### Cancellation embeds effective motivic sheaves in the category where ℤ(1) is inverted
+
+**Remember:** A motivic sheaf is a sequence in which each term is the untwist of the next.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14G22, 18M05. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let X be a small arc-stack, and let D<sub>mot</sub><sup>eff</sup>(X) be the category of effective motivic sheaves on X: the finitary, ball-invariant arc-sheaves of complexes of abelian groups over X. The Tate twist ℤ(1) is the reduced motive of the multiplicative group 𝔾<sub>m</sub>, shifted down by one degree. The category of motivic sheaves D<sub>mot</sub>(X) is D<sub>mot</sub><sup>eff</sup>(X) with ℤ(1) made invertible for the tensor product. Concretely, a motivic sheaf is a sequence M<sub>0</sub>, M<sub>1</sub>, M<sub>2</sub>, … of effective motivic sheaves with equivalences M<sub>n</sub> ≅ Hom(ℤ(1), M<sub>n+1</sub>), where Hom is the internal Hom.
+
+**Problem.** For every small arc-stack X, the functor D<sub>mot</sub><sup>eff</sup>(X) → D<sub>mot</sub>(X) that sends M to the sequence M<sub>n</sub> = M ⊗ ℤ(n) is fully faithful. Here ℤ(n) is the n-th tensor power of ℤ(1). So no maps between effective motivic sheaves are gained or lost when the Tate twist is inverted.
+
+**How the definition helps.** A sequence is a motivic sheaf when each M<sub>n</sub> is Hom(ℤ(1), M<sub>n+1</sub>). For M<sub>n</sub> = M ⊗ ℤ(n) this says M ⊗ ℤ(n) ≅ Hom(ℤ(1), M ⊗ ℤ(n) ⊗ ℤ(1)), which is the cancellation theorem applied to M ⊗ ℤ(n). The maps between two such sequences are the limit of the maps M ⊗ ℤ(n) → N ⊗ ℤ(n), and cancellation says that all these groups equal the maps M → N (our own step). The work is the cancellation theorem, which holds here over every base. In other settings of motives it is known only over a field, so there the inclusion is not known to be fully faithful over a general base (our own).
+
+**Paper or page:** [Berkovich Motives, Definition 9.1](https://arxiv.org/abs/2412.03382). It says: “sending any M to the sequence M<sub>n</sub> = M(n) = M ⊗ ℤ(n) (with the equivalences coming from the cancellation theorem)”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Definition 9.1](https://arxiv.org/abs/2412.03382)
 
 ### Closure under sums gives Tate approximation
 
@@ -6402,6 +9381,43 @@ $$”
 
 - [Burt Totaro, Adjoint functors on the derived category of motives (2018)](https://doi.org/10.1017/S1474748016000104)
 
+### Defined inside arc-sheaves, effective motivic sheaves over ℂ are complexes of abelian groups
+
+**Remember:** An effective motive is an arc-sheaf that is finitary and blind to the unit ball.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14G22, 18F10. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let X be a base, for example the arc-sheaf of a Banach ring, which is a commutative ring that is complete for a norm with \|xy\| ≤ \|x\|\|y\|. Let D(X<sub>arc</sub>, ℤ) be the derived category of sheaves of abelian groups on the Banach rings over X for the arc-topology, whose covers are the finite families of maps that are jointly surjective on Berkovich spectra. An effective motivic sheaf over X is an object M of D(X<sub>arc</sub>, ℤ) that is finitary and ball-invariant. Finitary means that M commutes with filtered colimits of strictly totally disconnected Banach rings: uniform rings with a profinite Berkovich spectrum and algebraically closed, non-discrete residue fields. Ball-invariant means that M(A) → M(A⟨T⟩<sub>1</sub>) is an isomorphism for all A, where A⟨T⟩<sub>1</sub> is the ring of functions on the closed unit ball over A. These M form the full subcategory D<sub>mot</sub><sup>eff</sup>(X).
+
+**Problem.** Let X = ℳ<sub>arc</sub>(ℂ), the point given by the complex numbers. Then every finitary arc-sheaf over X is ball-invariant, and D<sub>mot</sub><sup>eff</sup>(X) is equivalent to the derived category D(ℤ) of abelian groups.
+
+**How the definition helps.** Because the definition uses all Banach rings, ℂ itself is a test ring, and finitary arc-sheaves over a Banach ℂ-algebra A are the ordinary sheaves on the compact space ℳ(A) (Theorem 4.14 of the paper). For A = ℂ this space is a point, which gives D(ℤ). Ball-invariance then holds for free: it can be tested at ℂ (Corollary 5.4), the Berkovich spectrum of ℂ⟨T⟩<sub>1</sub> is the closed unit disc, and a contractible space has the cohomology of a point (our own step; the paper states the result without proof). By contrast, Voevodsky's motives of complex varieties with rational coefficients are far from plain complexes of vector spaces (our own comparison). The work is in Theorem 4.14, which reduces by descent to strictly totally disconnected rings, a basis of the arc-topology (Corollary 3.12).
+
+**Paper or page:** [Berkovich Motives, Definition 1.2](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Proposition 1.5](https://arxiv.org/abs/2412.03382). It says: “The stable ∞-category of effective motivic sheaves over X is the full subcategory D<sub>mot</sub><sup>eff</sup>(X) ⊂ D(X<sub>arc</sub>, ℤ) of all finitary and ball-invariant sheaves.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [B. Bhatt and A. Mathew, The arc-topology, Duke Math. J. 170 (2021), 1899–1988](https://doi.org/10.1215/00127094-2020-0088)
+
+### Dividing the units by the 1-units gives a ball-invariant sheaf
+
+**Remember:** A unit near 1 can wobble on a ball, so divide those units out.
+
+*Rules out counterexamples.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14G22, 12J25. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Work over the nonarchimedean locus \|2\| ≤ 1. There every uniform Banach ring, a complete normed ring whose norm is the supremum over its points, satisfies \|x + y\| ≤ max(\|x\|, \|y\|). Let 𝔾<sub>m</sub> be the sheaf of units A ↦ A<sup>×</sup>. The 1-units are the elements 1 + a with \|a\| &lt; 1, and they form a subsheaf 1 + 𝒪<sub>&lt;1</sub>. The reduced group of units is the quotient 𝔾<sub>m</sub>/(1 + 𝒪<sub>&lt;1</sub>), taken in arc-sheaves of abelian groups. These are the sheaves for the arc-topology, whose covers are the finite families of maps that are jointly surjective on Berkovich spectra.
+
+**Problem.** Over a nonarchimedean base, the reduced group of units 𝔾<sub>m</sub>/(1 + 𝒪<sub>&lt;1</sub>) is finitary and ball-invariant, so it is an effective motivic sheaf. Finitary means that it commutes with filtered colimits of strictly totally disconnected Banach rings: uniform rings with a profinite Berkovich spectrum and algebraically closed, non-discrete residue fields. Ball-invariant means that its values on A and on the ring A⟨T⟩<sub>1</sub> of functions on the closed unit ball over A agree.
+
+**How the definition helps.** Dividing by the 1-units removes the units that vary on a ball. The bad case is 𝔾<sub>m</sub> itself. Take an algebraically closed nonarchimedean field C with an element π, 0 &lt; \|π\| &lt; 1. The function 1 + πT is a unit of C⟨T⟩<sub>1</sub> with value 1 at T = 0 and 1 + π at T = 1. Ball-invariance would force these two evaluations to agree, so 𝔾<sub>m</sub> is not ball-invariant (our own example). This unit is a 1-unit, and every unit of C⟨T⟩<sub>1</sub> is a constant times a 1-unit, so such sections become constant in the quotient (our own remark). The work is to show that the quotient sheaf has the right sections and no higher cohomology on the ball over C, whose Berkovich spectrum is an infinite tree: modulo a prime ℓ the paper uses Proposition 5.9 on étale sheaves, and with rational coefficients it uses Pic(C⟨T⟩<sub>1</sub>) = 0 and harmonic functions on the tree.
+
+**Paper or page:** [Berkovich Motives, Definition 5.15](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Theorem 5.16](https://arxiv.org/abs/2412.03382). It says: “where the quotient is taken in arc-sheaves of abelian groups.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
 ### Dual motives give Poincaré duality
 
 **Remember:** A motive’s dual is itself, twisted down by its dimension.
@@ -6419,6 +9435,78 @@ $$”
 **Sources:**
 
 - [Carlo Mazza, Vladimir Voevodsky and Charles Weibel, Lecture Notes on Motivic Cohomology (2006)](https://www.claymath.org/library/monographs/cmim02.pdf)
+
+### Each cohomology sheaf of an effective motivic sheaf is again ball-invariant
+
+**Remember:** Each cohomology sheaf of a motive is a motive.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 18G80, 14G22. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** For a complex M of sheaves and an integer n, the truncation τ<sub>≤n</sub>M keeps the cohomology sheaves of M in degrees at most n and replaces the others by zero. The truncation τ<sub>≥n</sub>M keeps the degrees at least n. A subcategory is stable under truncations if it contains every truncation of each of its objects. Here the truncations are taken in the finitary arc-sheaves D<sub>fin</sub>(X, ℤ) over a base X. These are the sheaves on Banach rings (complete normed rings) for the arc-topology that commute with filtered colimits of strictly totally disconnected Banach rings: uniform rings with a profinite Berkovich spectrum and algebraically closed, non-discrete residue fields. The covers of the arc-topology are the finite families of maps that are jointly surjective on Berkovich spectra.
+
+**Problem.** Let X be any small arc-stack. An effective motivic sheaf over X is a finitary arc-sheaf that takes the same value on A and on the ring A⟨T⟩<sub>1</sub> of functions on the closed unit ball over A. Each truncation of an effective motivic sheaf over X is again an effective motivic sheaf. So each cohomology sheaf of an effective motivic sheaf is ball-invariant. And D<sub>mot</sub><sup>eff</sup>(X) inherits a t-structure from the finitary arc-sheaves, which the paper calls the homotopy t-structure.
+
+**How the definition helps.** Ball-invariance is tested on the closed unit ball over algebraically closed fields C (Corollary 5.4), which has small cohomological dimension. With rational coefficients, sections over it have cohomological dimension 1, so a spectral sequence with two columns degenerates and shows that each cohomology sheaf of a ball-invariant M is ball-invariant (Proposition 5.10). With torsion coefficients, ball-invariance is invariance under change of algebraically closed field (Corollary 6.6, with Theorem 6.7 for the primes p with \|p\| &lt; 1), and this passes to cohomology sheaves. The work for integral coefficients (Corollary 6.9) is to join the two parts through M → M ⊗ ℚ → M ⊗ ℚ/ℤ: the image of a map from a rational to a torsion effective motivic sheaf, both in degree 0, is again ball-invariant. In Voevodsky's algebraic theory the homotopy t-structure needs his hard theorem on homotopy-invariant presheaves with transfers over a perfect field (our own comparison).
+
+**Paper or page:** [Berkovich Motives, Proposition 5.10](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Corollary 6.9](https://arxiv.org/abs/2412.03382). It says: “For any small arc-stack X, the subcategory D<sub>mot</sub><sup>eff</sup>(X) ⊂ D<sub>fin</sub>(X, ℤ) is stable under truncations.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### Every open annulus has the same free motivic sheaf as 𝔾<sub>m</sub>
+
+**Remember:** Thin or thick, an annulus is a circle to a motive.
+
+*Makes the theorem clean to state or prove.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14G22, 12J25. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let 𝔾<sub>m</sub> be the multiplicative group over a base X: its points over a Banach ring A (a commutative ring complete for a submultiplicative norm) are the units T of A. For real numbers 0 &lt; r<sub>1</sub> &lt; r<sub>2</sub> &lt; ∞, the open annulus 𝕋(r<sub>1</sub>, r<sub>2</sub>) is the open subset of 𝔾<sub>m</sub> where r<sub>1</sub> &lt; \|T\| &lt; r<sub>2</sub> at every point of the Berkovich spectrum ℳ(A).
+
+**Problem.** For every open annulus 𝕋 = 𝕋(r<sub>1</sub>, r<sub>2</sub>), the inclusion into 𝔾<sub>m</sub> gives an isomorphism ℤ<sub>mot</sub>\[𝕋\] → ℤ<sub>mot</sub>\[𝔾<sub>m</sub>\] of free motivic sheaves. Here ℤ<sub>mot</sub>\[U\] is the free arc-sheaf of abelian groups on U, made ball-invariant. An arc-sheaf is a sheaf on Banach rings for the arc-topology, whose covers are the finite families of maps that are jointly surjective on Berkovich spectra. A ball-invariant sheaf takes the same value on A and on the ring A⟨T⟩<sub>1</sub> of functions on the closed unit ball over A.
+
+**How the definition helps.** An annulus is cut out by the size of T alone, so its symmetric powers can be described by Newton polygons. Over a nonarchimedean field, a monic polynomial of degree n with a given constant term has all its roots in 𝕋 exactly when the slopes of its Newton polygon lie in the interval (r<sub>1</sub>, r<sub>2</sub>), and this is a strict bound on each middle coefficient. So the map Sym<sup>n</sup>(𝕋) → 𝕋(r<sub>1</sub><sup>n</sup>, r<sub>2</sub><sup>n</sup>), which sends n points to the constant term of the polynomial with these roots (their product up to sign), is surjective with open balls as fibres, and ball-invariant sheaves do not see it. After a rescaling to r<sub>1</sub> &lt; 1 &lt; r<sub>2</sub>, the annuli 𝕋(r<sub>1</sub><sup>n</sup>, r<sub>2</sub><sup>n</sup>) fill 𝔾<sub>m</sub> as n grows. The work is the description of ℤ<sub>mot</sub>\[𝔾<sub>m</sub>\]/ℤ<sub>mot</sub>\[∗\] as a colimit of symmetric powers (Proposition 5.17); over ℂ the paper calls the statement clear.
+
+**Paper or page:** [Berkovich Motives, Proposition 5.19](https://arxiv.org/abs/2412.03382). It says: “For any open annulus 𝕋 = 𝕋(r<sub>1</sub>, r<sub>2</sub>) ⊂ 𝔾<sub>m</sub> (with 0 &lt; r<sub>1</sub> &lt; r<sub>2</sub> &lt; ∞), the map ℤ<sub>mot</sub>\[𝕋\] → ℤ<sub>mot</sub>\[𝔾<sub>m</sub>\] is an isomorphism.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### For the projective line, homology along the fibres is cohomology twisted by ℤ(1)\[2\]
+
+**Remember:** The projective line is a point plus one twist, and the twist is invertible.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14G22, 14F20. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let X be a small arc-stack and f: ℙ¹<sub>X</sub> → X the projection from the projective line over X. The pullback f<sup>\*</sup> on motivic sheaves has a left adjoint f<sub>♯</sub>, homology along the fibres, and a right adjoint f<sub>\*</sub>, cohomology along the fibres. The motive of the projective line is ℤ<sub>mot</sub>\[ℙ¹<sub>X</sub>\] = f<sub>♯</sub>ℤ. Two affine lines that meet in the multiplicative group 𝔾<sub>m</sub> cover ℙ¹, and the affine line has the motive of a point, so ℤ<sub>mot</sub>\[ℙ¹<sub>X</sub>\] = ℤ ⊕ ℤ(1)\[2\]. Here the Tate twist ℤ(1) is, by definition, the reduced motive of 𝔾<sub>m</sub> shifted down by one degree.
+
+**Problem.** For the projection f: ℙ¹<sub>X</sub> → X over a small arc-stack X, there is a natural isomorphism f<sub>♯</sub> ≅ f<sub>\*</sub> ⊗ ℤ(1)\[2\] of functors from D<sub>mot</sub>(ℙ¹<sub>X</sub>) to D<sub>mot</sub>(X). So f<sub>\*</sub> satisfies the projection formula f<sub>\*</sub>(M ⊗ f<sup>\*</sup>N) ≅ f<sub>\*</sub>M ⊗ N.
+
+**How the definition helps.** The motive of ℙ¹ splits off ℤ(1)\[2\], and this object names the twist by which the two adjoints of f<sup>\*</sup> differ. Once the isomorphism f<sub>♯</sub> ≅ f<sub>\*</sub> ⊗ ℤ(1)\[2\] is known, the projection formula for f<sub>\*</sub> is free: ℤ(1)\[2\] is invertible in D<sub>mot</sub>(X), and f<sub>♯</sub> satisfies the projection formula. The isomorphism itself is the work. The counit comes from the definition of ℤ(1): the reduced cohomology of ℙ¹ is that of 𝔾<sub>m</sub> up to a shift, and maps out of the reduced motive of 𝔾<sub>m</sub> are maps out of ℤ(1)\[1\]. The unit comes from the line bundle O(Δ) of the diagonal Δ in ℙ¹ × ℙ¹, which is trivial away from Δ. The paper checks on geometric fibres that the two composites are isomorphisms. This one computation carries the projection formula for proper pushforward in general (Theorem 9.2). The splitting ℤ ⊕ ℤ(1)\[2\] in the definition is our own computation, in the way the paper treats ℙⁿ.
+
+**Paper or page:** [Berkovich Motives, Proposition 9.3](https://arxiv.org/abs/2412.03382). It says: “using that f<sub>♯</sub> satisfies the projection formula, we see that f<sub>\*</sub> satisfies the projection formula on D<sub>mot</sub>”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Proposition 9.3](https://arxiv.org/abs/2412.03382)
+
+### Free motivic sheaves turn fibre products into tensor products
+
+**Remember:** ℤ<sub>mot</sub>\[U\] is the homology of U, made blind to balls.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14G22, 18M05. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let U be an open subset of an affine space 𝔸ⁿ<sub>X</sub> over a base X. An arc-sheaf is a sheaf on the Banach rings (complete normed rings) over X for the arc-topology, whose covers are the finite families of maps that are jointly surjective on Berkovich spectra. An arc-sheaf M is ball-invariant if M(A) → M(A⟨T⟩<sub>1</sub>) is an isomorphism for all A, where A⟨T⟩<sub>1</sub> is the ring of functions on the closed unit ball over A. The free motivic sheaf ℤ<sub>mot</sub>\[U\] is the free ball-invariant arc-sheaf of complexes of abelian groups on U. So maps from ℤ<sub>mot</sub>\[U\] to a ball-invariant sheaf M are the sections M(U).
+
+**Problem.** The sheaf ℤ<sub>mot</sub>\[U\] is finitary: it commutes with filtered colimits of strictly totally disconnected Banach rings: uniform rings with a profinite Berkovich spectrum and algebraically closed, non-discrete residue fields. So it is an effective motivic sheaf that represents M ↦ M(U). Its formation commutes with base change in X. And ℤ<sub>mot</sub>\[U ×<sub>X</sub> V\] ≅ ℤ<sub>mot</sub>\[U\] ⊗ ℤ<sub>mot</sub>\[V\] for open subsets U and V of affine spaces over X.
+
+**How the definition helps.** As a free object, ℤ<sub>mot</sub>\[U\] represents sections by definition, and the free sheaf on a fibre product is the tensor product of the free sheaves. Making a sheaf ball-invariant is a symmetric monoidal Verdier quotient that commutes with pullback, so both facts pass to ℤ<sub>mot</sub>\[U\]. The paper also gives an explicit formula by symmetric powers (Theorem 6.1), but the free definition is what makes these facts formal (our own remark). The work is in Lemma 5.11, which shows that the free ball-invariant sheaf on U is already finitary: two maps into U that are close enough are joined by the straight line between them, which stays in U because U is open, and this line is a homotopy through the ball.
+
+**Paper or page:** [Berkovich Motives, Proposition 5.12](https://arxiv.org/abs/2412.03382). It says: “the formation of ℤ<sub>mot</sub>\[U\] commutes with base change and sends fibre products over X to tensor products.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
 
 ### Gestalten let motives be stated as a moduli problem of rings
 
@@ -6438,6 +9526,99 @@ $$”
 
 - [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 
+### Nearby cycles turn a motivic sheaf over C into a motivic sheaf over the residue field with a nilpotent operator
+
+**Remember:** Over the big field: a motive over the small field plus a monodromy operator.
+
+*Makes the theorem clean to state or prove.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14G22, 19E15. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let k be an algebraically closed discrete field, C the completed algebraic closure of the Laurent series field k((T)) with \|T\| = 1/2, and f: ℳ<sub>arc</sub>(C) → ℳ<sub>arc</sub>(k) the projection. Then D<sub>mot</sub>(C) is the category of modules over the algebra f<sub>\*</sub>ℤ in D<sub>mot</sub>(k). Choose a pseudouniformizer π of C, that is, a nonzero element of norm less than 1, with compatible roots π<sup>1/n</sup> for all n prime to the residue characteristic. This choice gives a map of algebras f<sub>\*</sub>ℤ → ℤ. The motivic nearby cycles functor Ψ: D<sub>mot</sub>(C) → D<sub>mot</sub>(k) is base change of modules along this map.
+
+**Problem.** Let k be an algebraic closure of 𝔽<sub>p</sub> and C the completed algebraic closure of k((T)), with π and its roots chosen as above. Then the functor Ψ gives a symmetric monoidal equivalence between D<sub>mot</sub>(C) and the category of pairs (A, N), where A is a motivic sheaf over k and N: A → A ⊗ ℚ(−1) is a locally nilpotent map. Here ℚ(−1) is the inverse of the rational Tate twist. With rational coefficients, the choice of π alone is enough.
+
+**How the definition helps.** The functor Ψ is defined as base change along a map of algebras, so it is symmetric monoidal by construction, and a motivic sheaf over C is a motivic sheaf over k with an action of f<sub>\*</sub>ℤ. The fibre of f<sub>\*</sub>ℤ → ℤ is ℚ(−1)\[−1\], so the action adds one piece of data, the map N. It plays the part of the monodromy operator (our own gloss). Without the module description and the map f<sub>\*</sub>ℤ → ℤ, there is no functor from motivic sheaves over C to those over k, so the equivalence could not be stated (our own). The work is to identify f<sub>\*</sub>ℤ as an algebra. The paper does this inside mixed Tate sheaves, which it describes by quasicoherent sheaves on an explicit stack. The input is that the rational K-theory of the algebraic closure of 𝔽<sub>p</sub> is ℚ in degree 0, so there are no rational maps between different Tate twists.
+
+**Paper or page:** [Berkovich Motives, Corollary 11.10](https://arxiv.org/abs/2412.03382). It says: “The functor Ψ induces an equivalence D<sub>mot</sub>(C) ≅ {(A, N) \| A ∈ D<sub>mot</sub>(k), N : A → A ⊗ ℚ(−1) locally nilpotent}.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Definition 11.3 and Corollary 11.10](https://arxiv.org/abs/2412.03382)
+- [F. Binda, M. Gallauer and A. Vezzani, Motivic monodromy and p-adic cohomology theories, J. Eur. Math. Soc. (2025)](https://doi.org/10.4171/jems/1634)
+
+### On free motivic sheaves f<sub>♯</sub> only forgets the base, so the projection formula holds
+
+**Remember:** f<sub>♯</sub> keeps the space and forgets that it lay over Y.
+
+*Makes the theorem clean to state or prove.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14F20, 14G22. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** An effective motivic sheaf over a base X is a sheaf of complexes of abelian groups on the Banach rings (complete normed rings) over X, for the arc-topology, that is finitary and ball-invariant. The covers of the arc-topology are the finite families of maps that are jointly surjective on Berkovich spectra. Finitary means that the sheaf commutes with filtered colimits of strictly totally disconnected Banach rings. Ball-invariant means that it takes the same value on A and on the ring A⟨T⟩<sub>1</sub> of functions on the closed unit ball over A. These sheaves form the category D<sub>mot</sub><sup>eff</sup>(X). For a map f: Y → X, the pullback f<sup>\*</sup> restricts a sheaf on Banach rings over X to Banach rings over Y. The functor f<sub>♯</sub>: D<sub>mot</sub><sup>eff</sup>(Y) → D<sub>mot</sub><sup>eff</sup>(X) is the left adjoint of f<sup>\*</sup>, when it exists, so that Hom(f<sub>♯</sub>N, M) = Hom(N, f<sup>\*</sup>(M)).
+
+**Problem.** Let f be a composite Y → 𝔸ⁿ<sub>X</sub> → X of a finitary map and the projection from an affine space. A map is finitary when, relative to X, its points commute with filtered colimits of strictly totally disconnected Banach rings: uniform rings with a profinite Berkovich spectrum and algebraically closed, non-discrete residue fields. Every open immersion is finitary. Then f<sup>\*</sup> has a left adjoint f<sub>♯</sub>. It commutes with base change in X and satisfies the projection formula f<sub>♯</sub>(N ⊗ f<sup>\*</sup>(M)) ≅ f<sub>♯</sub>N ⊗ M.
+
+**How the definition helps.** The definition as an adjoint says what f<sub>♯</sub> must do on free objects: for Y = 𝔸ⁿ<sub>X</sub> and V open in an affine space over Y, f<sub>♯</sub> sends ℤ<sub>mot</sub>\[V/Y\] to ℤ<sub>mot</sub>\[V/X\], so on these generators it only forgets that V lay over Y. This rule commutes with base change, and on generators the projection formula is the fact that free motivic sheaves send fibre products to tensor products (Proposition 5.12). The definition does not give existence, and that is the theorem. The work is in three places: Proposition 4.24 treats the finitary part of f, Proposition 5.13 shows that free motivic sheaves generate over a strictly totally disconnected base, and hyperdescent passes from such bases to all bases.
+
+**Paper or page:** [Berkovich Motives, Theorem 5.14](https://arxiv.org/abs/2412.03382). It says: “admits a left adjoint f<sub>♯</sub> : D<sub>mot</sub><sup>eff</sup>(Y) → D<sub>mot</sub><sup>eff</sup>(X) that commutes with base change and satisfies the projection formula.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### One ring stack with an absolute value freely generates the 2-category of Berkovich motives
+
+**Remember:** To map out of Berkovich motives, give one ring with a norm.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 18N10, 14G22. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Fix a presentably symmetric monoidal 2-category C: a 2-category with a symmetric tensor product and all colimits. A stack over C is a commutative algebra object of C, read in the opposite direction. A ring stack over C is a commutative ring object R among these stacks: a functor from the category of polynomial rings ℤ\[T<sub>1</sub>, …, T<sub>n</sub>\] to commutative algebras in C that preserves finite coproducts. An absolute value on R is a multiplicative map N from R to the half-line \[0, ∞), seen as a stack through its sheaves, with N(0) = 0 and N(x + y) ≤ N(x) + N(y), such that only 0 has value 0 and the elements of nonzero value are exactly the units. A normed ring stack is a ring stack with an absolute value.
+
+**Problem.** The 2-category 2D<sub>mot</sub>(ℤ; 𝕊) of Berkovich motives with coefficients in the sphere spectrum 𝕊 is freely generated, as a stable presentably symmetric monoidal 2-category, by a ring stack with an absolute value that is smooth, homologically trivial and Kummer–Artin–Schreier, and whose open unit disk is homologically trivial.
+
+**How the definition helps.** The universal property cannot be stated without the notion: it says that a symmetric monoidal functor from 2D<sub>mot</sub>(ℤ; 𝕊) to a stable presentably symmetric monoidal 2-category C is the same as one such ring stack over C (our own unpacking of 'freely generated'). The objects of 2D<sub>mot</sub>(ℤ; 𝕊) come from uniform Banach rings topologically of finite presentation, and the maps from one object to another are the Berkovich motivic sheaves on the product (our own gloss of 'category of kernels'). The ring stack is the image of the affine line. The absolute value cuts out the discs, since the closed disc of radius r is the part of R where N ≤ r. Homologically trivial is homotopy invariance for R. The Kummer and Artin–Schreier conditions say that x ↦ x<sup>l</sup> on the units of R\[1/l\] and x ↦ x<sup>p</sup> − x on R/p are covers, and they encode étale descent. The work is the proof that the two 2-categories agree, with functors built in both directions. The paper's text says 'ring stack with an absolute value'; reading the title's 'normed ring stack' as the same notion is our own, and the title of Section 10.5, which proves Theorem D, supports it.
+
+**Paper or page:** [Berkovich 2-motives and normed ring stacks, Theorem D](https://arxiv.org/abs/2603.01877). It says: “is freely generated by a Kummer–Artin–Schreier homologically trivial smooth ring stack with an absolute value whose open unit disk is homologically trivial”
+
+**Sources:**
+
+- [K. Aoki, Berkovich 2-motives and normed ring stacks, arXiv:2603.01877 (2026), Definition 4.31 and Theorem D](https://arxiv.org/abs/2603.01877)
+
+### Over an algebraically closed Banach field, compact and dualizable motivic sheaves are the same
+
+**Remember:** A compact unit makes duals compact; smooth projective motives make compacts dual.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 18M05, 14G22. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** An object M of a category with a symmetric tensor product is dualizable if there is an object M<sup>∨</sup> with maps 1 → M ⊗ M<sup>∨</sup> and M<sup>∨</sup> ⊗ M → 1 that satisfy the two triangle identities, where 1 is the unit. This is the pattern of a finite-dimensional vector space and its dual space. A dualizable motivic sheaf is a dualizable object of the category D<sub>mot</sub>(X) of motivic sheaves. An object M is compact if Hom(M, −) commutes with filtered colimits.
+
+**Problem.** Let C be an algebraically closed Banach field; Section 10 of the paper treats the non-discrete case. Then D<sub>mot</sub>(C) is compactly generated, the unit is compact, and all compact objects are dualizable. As the unit is compact, all dualizable objects are compact, so the two notions agree. If C has equal characteristic and k → C splits its residue field k, then the twisted motives ℤ<sub>mot</sub>\[X<sub>C</sub>\](−j), for X a smooth projective variety over k and j ≥ 0, generate. For an algebraically closed discrete field, Theorem 11.1 gives generation by compact dualizable motives ℤ<sub>mot</sub>\[X\](−j), j ∈ ℤ, and so the same conclusion.
+
+**How the definition helps.** The theorem compares two finiteness conditions, and the notion of a dual object is what lets it be stated for categories of motivic sheaves. One direction is formal: the unit is compact, and Hom(M, −) = Hom(1, M<sup>∨</sup> ⊗ −) for a dualizable M, so every dualizable motivic sheaf is compact. The motive of a smooth projective variety is dualizable, because in any six-functor formalism pushforward along a proper and cohomologically smooth map preserves dualizable objects. The work is to show that these motives and their twists generate D<sub>mot</sub>(C). The paper first reduces to equal characteristic by tilting. It then uses induction on the transcendence degree of extensions of C, the types of points of the Berkovich line, and alterations. Once they generate, every compact object is a retract of a finite colimit of generators, so it is dualizable (our own step). For a discrete field the conclusion follows from Theorem 11.1 in the same way (our own step).
+
+**Wikipedia:** [Dual object](https://en.wikipedia.org/wiki/Dual_object), [Compact object (mathematics)](https://en.wikipedia.org/wiki/Compact_object_%28mathematics%29). It says: “An object admitting a dual is called a dualizable object.”
+
+**Paper or page:** [Berkovich Motives, Proposition 10.1](https://arxiv.org/abs/2412.03382). It says: “the category D<sub>mot</sub>(C) is compactly generated, the unit is compact, and all compact objects are dualizable”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Proposition 10.1](https://arxiv.org/abs/2412.03382)
+
+### Permutations act trivially on ℤ(1)<sup>⊗n</sup>, so the symmetric power of ℚ(1) is ℚ(n)
+
+**Remember:** If every shuffle of the factors does nothing, the symmetric part is everything.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 19E15. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** The first Tate twist is ℤ(1) = (ℤ<sub>mot</sub>\[𝔾<sub>m</sub>\]/ℤ<sub>mot</sub>\[∗\])\[−1\]: the reduced motive of the multiplicative group 𝔾<sub>m</sub>, shifted down by one degree. Here ℤ<sub>mot</sub>\[U\] is the free motivic sheaf on U. It is an effective motivic sheaf, that is, a finitary and ball-invariant sheaf of complexes on Banach rings. The higher Tate twist is the tensor power ℤ(n) = ℤ(1)<sup>⊗n</sup> for n ≥ 0, and ℚ(n) is ℤ(n) with rational coefficients. The symmetric group Σ<sub>n</sub> acts on ℤ(n) by permuting the n factors.
+
+**Problem.** For every n ≥ 0, the n-th symmetric power Sym<sup>n</sup>(ℚ(1)) is ℚ(n). The reason is that every permutation in Σ<sub>n</sub> acts trivially on ℤ(1)<sup>⊗n</sup>.
+
+**How the definition helps.** With rational coefficients, the symmetric power is the direct summand of the tensor power on which Σ<sub>n</sub> acts trivially. One could take either the tensor power or the symmetric power as the weight n twist; the corollary says that the two choices agree (our own framing). The twist ℤ(n) is defined as a tensor power and every permutation acts on it as the identity, so this summand is all of ℚ(n). The work is the triviality of the action (Lemma 7.3). It reduces to the swap of the two factors of ℤ(2). The sheaf ℤ(2)\[3\] is the reduced motive of the plane 𝔸² minus the origin, on which GL<sub>2</sub> acts. Up to an element of SL<sub>2</sub>, the swap is the diagonal matrix with entries −1 and 1. The group SL<sub>2</sub> is generated by unipotent matrices, which act trivially by homotopy invariance, and −1 acts trivially on the reduced motive of 𝔾<sub>m</sub>.
+
+**Paper or page:** [Berkovich Motives, Corollary 8.1](https://arxiv.org/abs/2412.03382). It says: “rationally symmetric powers are the direct summand of tensor powers on which Σ<sub>n</sub> acts trivially”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Lemma 7.3 and Corollary 8.1](https://arxiv.org/abs/2412.03382)
+
 ### Proper motives agree with compact supports
 
 **Remember:** Properness makes the quasi-finite cycle projections finite.
@@ -6456,6 +9637,64 @@ $$”
 
 - [Carlo Mazza, Vladimir Voevodsky and Charles Weibel, Lecture Notes on Motivic Cohomology (2006)](https://www.claymath.org/library/monographs/cmim02.pdf)
 
+### Proper pushforward with base change and the projection formula gives motivic sheaves six functors
+
+**Remember:** Three properties of proper pushforward buy all six functors.
+
+*Makes the theorem clean to state or prove.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14G22, 14F20. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** A six-functor formalism gives a category D(X) for each space X, with a tensor product and an internal Hom. Each map f: Y → X gives a pullback f<sup>\*</sup> and its right adjoint f<sub>\*</sub>. Each map in a chosen class, called the !-able maps, gives a pushforward with compact support f<sub>!</sub> and its right adjoint f<sup>!</sup>. Base change and the projection formula must hold for f<sub>!</sub>. The six-functor formalism for motivic sheaves is such a structure on X ↦ D<sub>mot</sub>(X). Here X runs over the small arc-stacks, which are stacks on Banach rings for the arc-topology, and D<sub>mot</sub>(X) is the category of motivic sheaves on X.
+
+**Problem.** Let f: ℳ<sub>arc</sub>(B) → ℳ<sub>arc</sub>(A) be a map of finite cohomological dimension between the arc-sheaves of Banach rings B and A, such that ℳ<sub>arc</sub>(B) embeds into a finite-dimensional ball over ℳ<sub>arc</sub>(A). Then f<sub>\*</sub> on motivic sheaves commutes with all colimits and with base change, and it satisfies the projection formula. As a consequence, X ↦ D<sub>mot</sub>(X) is a six-functor formalism on all small arc-stacks, for a certain class of !-able maps, and for an open immersion j the functor j<sub>!</sub> is the left adjoint of j<sup>\*</sup>.
+
+**How the definition helps.** A six-functor formalism can be built from a class of proper maps whose pushforward f<sub>\*</sub> has these three properties: one sets f<sub>!</sub> = f<sub>\*</sub> for them, and general extension results then define f<sub>!</sub> for more maps and on all small arc-stacks. So the language of six functors turns the whole structure into one checkable theorem about f<sub>\*</sub>. Commutation with colimits and base change come from the paper's Theorem 4.20 on pushforward of effective motivic sheaves. The work is the projection formula. It is checked at geometric points, reduced to a one-dimensional ball inside the projective line, and proved there by showing that the left and right adjoints of pullback along ℙ¹<sub>X</sub> → X agree up to the twist ℤ(1)\[2\].
+
+**Wikipedia:** [Six operations](https://en.wikipedia.org/wiki/Six_operations). It says: “The functors f<sup>\*</sup> and f<sub>\*</sub> form an adjoint functor pair, as do f<sub>!</sub> and f<sup>!</sup>.”
+
+**Paper or page:** [Berkovich Motives, Theorem 9.2](https://arxiv.org/abs/2412.03382). It says: “right adjoint to pullback f<sup>\*</sup>, commutes with all colimits, base change, and satisfies the projection formula”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Theorem 9.2 and Proposition 9.4](https://arxiv.org/abs/2412.03382)
+
+### Rigid-analytic motives over a general base have six functors, by reduction to algebraic motives
+
+**Remember:** Voevodsky's recipe, with the closed unit ball in place of the affine line.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14G22, 19E15. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let S be a rigid analytic space, the nonarchimedean analogue of a complex analytic space. A rigid-analytic motive over S is an object of the category built by Ayoub's recipe: take sheaves of complexes, for the étale topology, on the smooth rigid analytic spaces over S; keep the sheaves that take the same value on Y and on the closed unit ball over Y; then make the Tate twist invertible. This is Voevodsky's construction of motives with the closed unit ball in the place of the affine line.
+
+**Problem.** Rigid-analytic motives over general rigid analytic spaces have a six-functor formalism: pullback, pushforward, pushforward with compact support and exceptional pullback, with tensor product and internal Hom. The key ingredient is an extended proper base change theorem. It is proved by reduction to algebraic motives, and no noetherian hypothesis on the spaces is needed.
+
+**How the definition helps.** Six functors relate the categories over different bases, so they can be stated only once motives are defined over every rigid analytic space S and not only over a field. The work is proper base change. The authors reduce it, and many other questions, to algebraic motives through formal models, in Raynaud's approach to rigid geometry. Scholze's Berkovich motives are a parallel theory built without this reduction. The description of the category in the definition is our own summary; the abstract does not spell it out.
+
+**Paper or page:** [The six-functor formalism for rigid analytic motives, abstract](https://arxiv.org/abs/2010.15004), [Berkovich Motives, Introduction](https://arxiv.org/abs/2412.03382). It says: “We offer a systematic study of rigid analytic motives over general rigid analytic spaces, and we develop their six-functor formalism.”
+
+**Sources:**
+
+- [J. Ayoub, M. Gallauer and A. Vezzani, The six-functor formalism for rigid analytic motives, Forum Math. Sigma 10 (2022), e61](https://doi.org/10.1017/fms.2022.55)
+- [J. Ayoub, Motifs des variétés analytiques rigides, Mém. Soc. Math. Fr. 140–141 (2015)](https://doi.org/10.24033/msmf.449)
+
+### Smooth analytic spaces without boundary are cohomologically smooth, because they are locally étale over affine space
+
+**Remember:** Smooth means: the two pullbacks differ only by an invertible twist.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14G22, 14F20. arXiv math.AG. Level 4: research.
+
+**Definition.** In a six-functor formalism, a map f: Y → X is cohomologically smooth if the exceptional pullback f<sup>!</sup> is the ordinary pullback f<sup>\*</sup> tensored with an invertible object, and this stays true after every base change. The exceptional pullback f<sup>!</sup> is the right adjoint of the pushforward with compact support f<sub>!</sub>. Scholze's definition for étale sheaves on diamonds has this form, with coefficients modulo a prime ℓ. For motivic sheaves the functors are those of X ↦ D<sub>mot</sub>(X) on small arc-stacks.
+
+**Problem.** Let K be a Banach field, that is, a field that is complete for a multiplicative norm. Let X be a smooth K-analytic space without boundary, in the sense of Berkovich. Then X is cohomologically smooth over K for motivic sheaves.
+
+**How the definition helps.** Corollary 9.6 compares a geometric notion (smooth without boundary, in Berkovich's sense) with a cohomological one, so it can only be stated once cohomological smoothness is defined for motivic sheaves. The proof is then short. The condition is local on the source and holds for composites (our own; these are standard properties), so it is enough to know it for affine space 𝔸ⁿ and for étale maps: every smooth space is locally étale over 𝔸ⁿ. Étale maps are cohomologically étale, so their two pullbacks agree. The work is the case of the line. For the projection f from the projective line, the paper proves that the left adjoint of f<sup>\*</sup> is f<sub>\*</sub> ⊗ ℤ(1)\[2\], and this gives f<sup>!</sup> = f<sup>\*</sup> ⊗ ℤ(1)\[2\] with the invertible Tate twist ℤ(1) (our own reading). The affine line is open in the projective line, and 𝔸ⁿ follows by composition (our own). The resulting formula f<sup>!</sup> = f<sup>\*</sup> ⊗ ℤ(n)\[2n\] is Poincaré duality for smooth spaces of dimension n (our own gloss). The wording of the definition for a general six-functor formalism is also our own, modelled on Definition 23.8 of Étale cohomology of diamonds.
+
+**Paper or page:** [Berkovich Motives, Corollary 9.6](https://arxiv.org/abs/2412.03382), [Étale cohomology of diamonds, Definition 23.8](https://arxiv.org/abs/1709.07343). It says: “Any smooth space is locally étale over 𝔸ⁿ, reducing us to the previous result”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Corollary 9.6](https://arxiv.org/abs/2412.03382)
+- [P. Scholze, Étale cohomology of diamonds, arXiv:1709.07343 (2017), Definition 23.8](https://arxiv.org/abs/1709.07343)
+
 ### Stabilization makes Tate twists cancel
 
 **Remember:** Invert the Tate object and tensoring by it becomes reversible.
@@ -6473,6 +9712,81 @@ $$”
 **Sources:**
 
 - [Vladimir Voevodsky, Cancellation Theorem (2010)](https://doi.org/10.4171/DMS/5/20)
+
+### Symmetric powers of U, tested on simplices made of balls, compute the free motivic sheaf
+
+**Remember:** Count unordered finite lists of points, then let them move through balls.
+
+*Makes the theorem clean to state or prove.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55S15, 14G22. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let U be an arc-sheaf of sets over a base X: a sheaf on the Banach rings (complete normed rings) over X for the arc-topology, whose covers are the finite families of maps that are jointly surjective on Berkovich spectra. The free arc-sheaf of commutative monoids ℕ\[U\] is the arc-sheaf of commutative monoids with a map from U that is universal among such maps. It is the arc-sheaf made from the disjoint union over n ≥ 0 of the symmetric powers Sym<sup>n</sup>(U) = U<sup>n</sup>/Σ<sub>n</sub>. So a section is locally a finite unordered list of points of U, and two lists add by joining them.
+
+**Problem.** Let A be a strictly totally disconnected Banach ring over X: a uniform ring with a profinite Berkovich spectrum and algebraically closed, non-discrete residue fields. Let U be finitary, which means that its points commute with filtered colimits of such rings. Invert all primes p with \|p\| &lt; 1 somewhere on ℳ(A). Then the A-valued points of the free motivic sheaf ℤ<sub>mot</sub>\[U\] are the group completion of the colimit of the simplicial monoid n ↦ ℕ\[U\](A⟨Δ<sup>n</sup>⟩). Here ℤ<sub>mot</sub>\[U\] is the free arc-sheaf of abelian groups on U, made ball-invariant, and A⟨Δ<sup>n</sup>⟩ is the ring of functions on the n-dimensional unit ball over A.
+
+**How the definition helps.** The monoid ℕ\[U\] is explicit, and maps between such monoids are the transfers: they send a point to a finite sum of points. So each homology presheaf of the simplicial formula is a finitary ball-invariant presheaf with transfer, by construction. The work is Theorem 6.3 of the paper, which shows that arc-sheafification keeps such a presheaf ball-invariant once the primes p with \|p\| &lt; 1 are inverted. The formula is a relative of the Dold–Thom theorem, which reads the homology of a connected space from the homotopy of its infinite symmetric product (our own comparison).
+
+**Wikipedia:** [Dold–Thom theorem](https://en.wikipedia.org/wiki/Dold%E2%80%93Thom_theorem). It says: “the homotopy groups of the infinite symmetric product of a connected CW complex are the same as its reduced homology groups”
+
+**Paper or page:** [Berkovich Motives, Theorem 6.1](https://arxiv.org/abs/2412.03382). It says: “the A-valued points of the free motivic sheaf ℤ<sub>mot</sub>\[U\] are given by the group completion of L<sub>𝔹</sub><sup>pre</sup>(ℕ\[U\])(A).”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [A. Dold and R. Thom, Quasifaserungen und unendliche symmetrische Produkte, Ann. of Math. (2) 67 (1958), 239–281](https://doi.org/10.2307/1970005)
+
+### Testing at geometric points makes mixed Tate motivic sheaves an arc-sheaf of categories
+
+**Remember:** Mixed Tate is a condition on fibres, so it glues.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14G22, 19E15. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let X be a small arc-stack. A motivic sheaf M on X is mixed Tate if, for every geometric point ℳ<sub>arc</sub>(C) → X with C an algebraically closed non-discrete Banach field, the fibre of M at this point lies in the subcategory of D<sub>mot</sub>(C) generated by the Tate twists ℤ(n) for all integers n. Here the generated subcategory is the smallest full subcategory that contains these twists and is closed under colimits and shifts (our own reading of 'generated'). The mixed Tate sheaves form the full subcategory D<sub>MT</sub>(X) of D<sub>mot</sub>(X). The condition is on points only, so the paper remarks that mixed Artin–Tate would be the more exact name.
+
+**Problem.** The assignment X ↦ D<sub>MT</sub>(X) is a sheaf of categories for the arc-topology: a motivic sheaf that is mixed Tate on an arc-cover is mixed Tate. If X is strictly totally disconnected, then D<sub>MT</sub>(X) is the full subcategory of D<sub>mot</sub>(X) generated by the Tate twists ℤ(n), n ∈ ℤ.
+
+**How the definition helps.** The condition is tested on geometric points. So it is stable under pullback and tensor product at once, and descent reduces to one case: a cover ℳ<sub>arc</sub>(C′) → ℳ<sub>arc</sub>(C) of one geometric point by another. This case is a real argument, not a formality. The paper writes C′ as a completed colimit of fields of finite transcendence degree over C, and then of smooth C-algebras B<sub>k</sub>. It finds the mixed Tate objects and the needed factorizations over some B<sub>k</sub>, and uses a section B<sub>k</sub> → C. For strictly totally disconnected X the second claim is short. The inclusion of the subcategory generated by the twists has a right adjoint R that commutes with colimits. For a mixed Tate sheaf M, the map R(M) → M is an isomorphism at every point, so it is an isomorphism.
+
+**Paper or page:** [Berkovich Motives, Definition 10.7](https://arxiv.org/abs/2412.03382). It says: “its fibre at all geometric points ℳ<sub>arc</sub>(C) → X, C a nondiscrete algebraically closed Banach field, lies in the subcategory generated by all Tate twists ℤ(n), n ∈ ℤ”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Definition 10.7, Propositions 10.8 and 10.9](https://arxiv.org/abs/2412.03382)
+
+### The discrete norm makes every field a Banach ring, so Berkovich motives can be compared with Voevodsky's
+
+**Remember:** Give every nonzero element size 1, and any ring is a Banach ring.
+
+*Makes the theorem clean to state or prove.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14G22. arXiv math.AG. Level 4: research.
+
+**Definition.** The discrete norm on a ring A sets \|a\|<sub>A</sub> = 1 for every a ≠ 0 and \|0\|<sub>A</sub> = 0. A Cauchy sequence for this norm is constant from some point on. So A with this norm is a Banach ring, which is a ring with a norm for which every Cauchy sequence has a limit. A ring with the discrete norm is called a discrete ring.
+
+**Problem.** Let k be an algebraically closed field with the discrete norm. Scholze's category D<sub>mot</sub>(k) of motivic sheaves over the Banach ring k agrees with Voevodsky's category of étale motives over k.
+
+**How the definition helps.** The category D<sub>mot</sub> is defined for Banach rings. The discrete norm makes k a Banach ring, so D<sub>mot</sub>(k) is defined and the comparison can be stated. The paper works mostly in the analytic setting, where a unit T with 0 &lt; \|T\| &lt; 1 exists, and a ring with the discrete norm has no such unit. The paper adds one. The map from k to the Laurent series field k((T)) with \|T\| = 1/2 is an arc-cover, which means that the map of Berkovich spectra is surjective, and results descend along arc-covers. The work is the comparison of the maps in the two categories. The paper does it with algebraic K-theory (Theorem 11.1 and Remark 11.2).
+
+**Paper or page:** [Berkovich Motives, Section 1](https://arxiv.org/abs/2412.03382). It says: “Any ring A admits the discrete norm \|a\|<sub>A</sub> = 1 for a ≠ 0, embedding discrete rings into Banach rings.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### The group-algebra filtration splits the motive of ∗/𝔾<sub>m</sub> into the twists ℚ(n)\[2n\]
+
+**Remember:** One line bundle, one twist for each power of its first Chern class.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 19E15, 14A20. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** The classifying stack ∗/𝔾<sub>m</sub> sends a test object to the groupoid of torsors under the multiplicative group 𝔾<sub>m</sub> on it, that is, of line bundles. Its rational motive ℚ<sub>mot</sub>\[∗/𝔾<sub>m</sub>\] is the free motivic sheaf with rational coefficients on this stack. Free motivic sheaves ℚ<sub>mot</sub>\[U\] are first defined for U smooth over the base X, as the image of the unit under the left adjoint of pullback along U → X. They are extended to smooth Artin stacks such as ∗/𝔾<sub>m</sub> by left Kan extension.
+
+**Problem.** There is a canonical decomposition of ℚ<sub>mot</sub>\[∗/𝔾<sub>m</sub>\] as the direct sum of ℚ(n)\[2n\] over n ≥ 0, where ℚ(n) is the n-th rational Tate twist. For each n, the map ℙⁿ → ∗/𝔾<sub>m</sub> that classifies the line bundle O(1) identifies ℚ<sub>mot</sub>\[ℙⁿ\] with the sum of the terms ℚ(i)\[2i\] for 0 ≤ i ≤ n.
+
+**How the definition helps.** The decomposition needs free motives of stacks. The paper extends ℚ<sub>mot</sub> from smooth spaces to smooth Artin stacks such as ∗/𝔾<sub>m</sub> by left Kan extension; without this, the object ℚ<sub>mot</sub>\[∗/𝔾<sub>m</sub>\] does not exist. The stack ∗/𝔾<sub>m</sub> is the classifying space of a commutative group, so its motive is a group algebra ℤ\[M\] of an abelian group object M. A group algebra has a descending filtration by powers of the augmentation ideal, and its graded pieces are the symmetric powers Sym<sup>n</sup>(M). The filtration converges because M is 1-connective. Here the graded pieces are Sym<sup>n</sup>(ℚ(1))\[2n\] = ℚ(n)\[2n\] (the reading M = ℤ(1)\[2\] is our own). The work sits in two places. The equality Sym<sup>n</sup>(ℚ(1)) = ℚ(n) needs that permutations act trivially on ℤ(1)<sup>⊗n</sup>. The splitting of the filtration comes from the cells of projective space: the cofibre of ℤ<sub>mot</sub>\[ℙ<sup>n−1</sup>\] → ℤ<sub>mot</sub>\[ℙⁿ\] is ℤ(n)\[2n\].
+
+**Paper or page:** [Berkovich Motives, Corollary 8.2](https://arxiv.org/abs/2412.03382). It says: “the group algebra ℤ\[M\] has a descending filtration whose graded pieces are given by Sym<sup>n</sup>(M)”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Corollary 8.2](https://arxiv.org/abs/2412.03382)
 
 ### The Kummer pair gives an extension
 
@@ -6528,6 +9842,47 @@ $$”
 
 - [Jakob Scholbach, Mixed Artin-Tate motives over number rings](https://arxiv.org/abs/1003.1267)
 
+### The Tate twist ℤ(1) is ℤ over ℂ and the units modulo 1-units over nonarchimedean fields
+
+**Remember:** ℤ(1) is what 𝔾<sub>m</sub> has beyond a point, shifted by one place.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 19E15, 14G22. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Over a base X, the first Tate twist is ℤ(1) = (ℤ<sub>mot</sub>\[𝔾<sub>m</sub>\]/ℤ<sub>mot</sub>\[∗\])\[−1\]. It is the reduced homology of the group of units 𝔾<sub>m</sub>, shifted by one place; ∗ is the point 1 of 𝔾<sub>m</sub>. Here ℤ<sub>mot</sub>\[U\] is the free motivic sheaf on U: the free arc-sheaf of abelian groups on U, made ball-invariant. An arc-sheaf is a sheaf on Banach rings (complete normed rings) for the arc-topology, whose covers are the finite families of maps that are jointly surjective on Berkovich spectra. A ball-invariant sheaf takes the same value on A and on the ring A⟨T⟩<sub>1</sub> of functions on the closed unit ball over A.
+
+**Problem.** Over ℂ, the first Tate twist ℤ(1) is isomorphic to ℤ. Over a nonarchimedean base, ℤ(1) is isomorphic to 𝔾<sub>m</sub>/(1 + 𝒪<sub>&lt;1</sub>), placed in degree 1. This quotient is the units modulo the 1-units 1 + a with \|a\| &lt; 1. At an algebraically closed nonarchimedean field C its value is C<sup>×</sup>/(1 + C<sub>&lt;1</sub>).
+
+**How the definition helps.** The definition asks only for the homology of 𝔾<sub>m</sub> as ball-invariant sheaves see it, as in topology. Over ℂ, effective motivic sheaves are complexes of abelian groups (Proposition 1.5 (i)), ℤ<sub>mot</sub>\[𝔾<sub>m</sub>\] becomes the homology of ℂ<sup>×</sup>, and ℂ<sup>×</sup> contracts onto a circle, whose reduced homology is ℤ in degree 1 (our own step; the paper states only the result). Over a nonarchimedean base the work is Proposition 5.17: it writes ℤ<sub>mot</sub>\[𝔾<sub>m</sub>\]/ℤ<sub>mot</sub>\[∗\] as a colimit of symmetric powers Sym<sup>n</sup>(𝔾<sub>m</sub>), the characteristic polynomial identifies Sym<sup>n</sup>(𝔾<sub>m</sub>) with 𝔸<sup>n−1</sup> × 𝔾<sub>m</sub>, and ball-invariant sheaves see neither the affine factor nor the 1-units. Modulo a prime ℓ other than the residue characteristic, ℤ(1) becomes the sheaf of ℓ-th roots of unity in degree 0, as for the classical Tate twist (our own remark, from the proof of Theorem 5.16).
+
+**Wikipedia:** [Tate twist](https://en.wikipedia.org/wiki/Tate_twist). It says: “Q<sub>p</sub>(1) is the p-adic cyclotomic character (i.e. the Tate module of the group of roots of unity in the separable closure K<sup>s</sup> of K)”
+
+**Paper or page:** [Berkovich Motives, Definition 5.18](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Proposition 1.6](https://arxiv.org/abs/2412.03382). It says: “The first Tate twist is ℤ(1) = (ℤ<sub>mot</sub>\[𝔾<sub>m</sub>\]/ℤ<sub>mot</sub>\[∗\])\[−1\], i.e. a shift of the reduced homology of 𝔾<sub>m</sub>.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### Torsion effective motivic sheaves prime to the residue characteristic are étale sheaves
+
+**Remember:** Away from the residue characteristic, torsion motives are étale sheaves.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14F20, 19E15. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** An effective motivic sheaf over a base X is an arc-sheaf M of complexes of abelian groups on the Banach rings (complete normed rings) over X that is finitary and ball-invariant. An arc-sheaf is a sheaf for the arc-topology, whose covers are the finite families of maps that are jointly surjective on Berkovich spectra. Finitary means that M commutes with filtered colimits of strictly totally disconnected Banach rings: uniform rings with a profinite Berkovich spectrum and algebraically closed, non-discrete residue fields. Ball-invariant means that M takes the same value on A and on the ring A⟨T⟩<sub>1</sub> of functions on the closed unit ball over A. Such an M is torsion if M ⊗ ℚ = 0. It is p-power torsion, for a prime p, if M becomes zero when p is inverted, so that M is a colimit of objects killed by powers of p. These are the standard meanings in our own wording; the paper uses 'p-power torsion objects' without a definition.
+
+**Problem.** Let A be a Banach ring and p a prime with \|p\| ≥ 1 at every point of the Berkovich spectrum ℳ(A). Then the p-power torsion effective motivic sheaves over A form a category equivalent to the left-completed derived category of p-power torsion étale sheaves. In particular, let C be an algebraically closed nonarchimedean field and n an integer invertible in its residue field. Then the effective motivic sheaves of ℤ/n-modules over C are the complexes of ℤ/n-modules.
+
+**How the definition helps.** By Corollary 6.6 of the paper, a finitary sheaf of ℤ/n-modules with \|n\| ≥ 1 is ball-invariant exactly when it is invariant under change of algebraically closed field, and the paper takes this condition as its description of étale sheaves. The theorem then follows by arc-descent in a few lines: over a strictly totally disconnected A, both sides are the p-power torsion sheaves on the profinite set ℳ(A). The work is in Corollary 6.6, which rests on the computation of free motivic sheaves with transfers (Theorems 6.1 and 6.3). The statement is a rigidity theorem in the style of Suslin, who proved that K-theory modulo n does not change between algebraically closed fields (our own comparison).
+
+**Wikipedia:** [Rigidity (K-theory)](https://en.wikipedia.org/wiki/Rigidity_%28K-theory%29). It says: “the invariance of mod-n algebraic K-theory under the base change between two algebraically closed fields”
+
+**Paper or page:** [Berkovich Motives, Theorem 6.7](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Proposition 1.5](https://arxiv.org/abs/2412.03382). It says: “the subcategory of p-power torsion objects on D<sub>mot</sub><sup>eff</sup>(ℳ(A)) is equivalent to the left-completed derived category of p-power torsion étale sheaves.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [A. Suslin, On the K-theory of algebraically closed fields, Invent. Math. 73 (1983), 241–245](https://doi.org/10.1007/BF01394024)
+
 ### Truncation measures the étale defect
 
 **Remember:** Keep the discarded étale degrees to measure what motivic cohomology misses.
@@ -6546,6 +9901,48 @@ $$”
 
 - [Theodosis Alexandrou and Stefan Schreieder, Truncated pushforwards and refined unramified cohomology](https://arxiv.org/abs/2406.07092)
 - [Vladimir Voevodsky, On motivic cohomology with ℤ/ℓ coefficients (2011)](https://annals.math.princeton.edu/2011/174-1/p11)
+
+### Where \|p\| &lt; 1, the Artin–Schreier sequence on the ball makes p invertible on effective motives
+
+**Remember:** The ball is contractible and x<sup>p</sup> − x maps it onto itself, so 𝔽<sub>p</sub> must vanish.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14G45, 14G22. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** A Banach ring A is a commutative ring that is complete for a norm \|·\|<sub>A</sub> with \|xy\|<sub>A</sub> ≤ \|x\|<sub>A</sub> \|y\|<sub>A</sub>. Its points form the Berkovich spectrum ℳ(A). For a prime number p, the condition \|p\|<sub>A</sub> &lt; 1 says that p has norm less than 1 in A. The paper writes this condition and gives it no name. It implies \|p\| &lt; 1 at every point of ℳ(A). So each residue field has characteristic p or is nonarchimedean with residue characteristic p (our own remark). Examples are the p-adic numbers ℚ<sub>p</sub> and every nonzero Banach ring of characteristic p.
+
+**Problem.** Let p be a prime and A a Banach ring with \|p\|<sub>A</sub> &lt; 1. Then multiplication by p is an isomorphism on every effective motivic sheaf over A. An effective motivic sheaf is an arc-sheaf of complexes on Banach rings over A that commutes with filtered colimits of strictly totally disconnected rings and takes the same value on B and on the functions on the closed unit ball over B.
+
+**How the definition helps.** The condition reduces the question to characteristic p, where the Artin–Schreier sequence lives. The claim can be checked at algebraically closed Banach fields, which are perfectoid here; their arc-site does not change under tilting, and ball-invariance passes to the tilt through the perfectoid ball. In characteristic p, the map x ↦ x<sup>p</sup> − x sends the additive group of the closed unit ball 𝔹 onto itself with kernel 𝔽<sub>p</sub>, which is the Artin–Schreier sequence 0 → 𝔽<sub>p</sub> → 𝔹 → 𝔹 → 0. Scaling by t in 𝔹 contracts the additive sheaf 𝔹, so it becomes zero in ball-invariant sheaves, and then so does 𝔽<sub>p</sub>; hence ℤ/p = 0 and p is invertible (this reading is our own; the paper says only that the sequence shows 𝔽<sub>p</sub> = 0). The work is in the tilting equivalence for perfectoid rings (Étale cohomology of diamonds, Theorems 3.12 and 3.13).
+
+**Wikipedia:** [Artin–Schreier theory](https://en.wikipedia.org/wiki/Artin%E2%80%93Schreier_theory). It says: “any polynomial of the form X<sup>p</sup> − X − α, for α in K, is called an Artin–Schreier polynomial”
+
+**Paper or page:** [Berkovich Motives, Theorem 6.7](https://arxiv.org/abs/2412.03382). It says: “If \|p\|<sub>A</sub> &lt; 1, then p is invertible in D<sub>mot</sub><sup>eff</sup>(ℳ(A)).”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [P. Scholze, Perfectoid spaces, Publ. Math. Inst. Hautes Études Sci. 116 (2012), 245–313](https://doi.org/10.1007/s10240-012-0042-x)
+
+### With transfers, arc-sheafification keeps a finitary presheaf ball-invariant
+
+**Remember:** A transfer sends a point to a finite sum of points.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 19E15, 14G22. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let X be strictly totally disconnected: a uniform Banach ring with a profinite Berkovich spectrum and algebraically closed, non-discrete residue fields. A Banach ring is a complete normed ring, and it is uniform when its norm is the supremum over the points of its spectrum. Make a new category whose objects are the uniform Banach algebras A over X. In it, the maps from A to B are the maps of arc-sheaves of commutative monoids ℕ\[ℳ<sub>arc</sub>(A)/X\] → ℕ\[ℳ<sub>arc</sub>(B)/X\]. Here ℕ\[ℳ<sub>arc</sub>(A)/X\] is the free arc-sheaf of commutative monoids on the space of A, and its sections are finite sums of points. A presheaf of abelian groups with transfer over X is an additive functor A ↦ M(A) from this category to abelian groups.
+
+**Problem.** Let M be a presheaf of abelian groups with transfer over a strictly totally disconnected X. Suppose that M is finitary: it commutes with all filtered colimits of Banach algebras over X. Suppose also that M is ball-invariant: it takes the same value on A and on the ring A⟨T⟩<sub>1</sub> of functions on the closed unit ball over A. Then the derived arc-sheafification of M is again ball-invariant, after inverting each prime p with \|p\| &lt; 1 somewhere on X. Modulo any integer n ≥ 1, it is invariant under change of algebraically closed field.
+
+**How the definition helps.** A map of these monoid sheaves sends a point to a finite sum of points, as a finite correspondence does in Voevodsky's presheaves with transfers (our own comparison), so M comes with trace maps. A ring map A → B gives a map ℳ<sub>arc</sub>(B) → ℳ<sub>arc</sub>(A), which is a map from B to A in the new category, so for M to extend an ordinary presheaf it must turn a map from A to B into M(B) → M(A) (our own reading; the paper says only 'additive functor'). With rational coefficients the trace maps give finite étale descent, and the paper checks a Mayer–Vietoris sequence on the affine line over an algebraically closed field, whose Berkovich spectrum is a tree. With torsion coefficients, Lemma 6.4 joins two points x and x′ of a curve U by a homotopy through the ball inside ℕ\[U\], after adding p times other points to each. The work is in Lemmas 6.4 and 6.5.
+
+**Wikipedia:** [Presheaf with transfers](https://en.wikipedia.org/wiki/Presheaf_with_transfers). It says: “a contravariant additive functor from the category of finite correspondences (defined below) to the category of abelian groups”
+
+**Paper or page:** [Berkovich Motives, Definition 6.2](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Theorem 6.3](https://arxiv.org/abs/2412.03382). It says: “A presheaf M of abelian groups with transfer over X is an additive functor A ↦ M(A) from this category towards abelian groups.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [V. Voevodsky, Cohomological theory of presheaves with transfers, in Cycles, Transfers, and Motivic Homology Theories, Ann. of Math. Stud. 143, Princeton University Press, 2000, 87–137](https://doi.org/10.1515/9781400837120.87)
 
 ### Étale truncation locates the comparison range
 
@@ -6861,6 +10258,190 @@ $$”
 
 - [Jonathan Huang, A MacDonald formula for zeta functions of varieties over finite fields](https://arxiv.org/abs/1707.03479)
 
+### A definition by fibres gives each analytic Banach ring a quasi-pro-étale cover that is strictly totally disconnected
+
+**Remember:** Over each geometric point, the map is a profinite set of copies of the point.
+
+*Makes the theorem clean to state or prove.* MSC 14G22 (Rigid analytic geometry), 14F20, 46J05. arXiv math.AG. Level 4: research.
+
+**Definition.** A map A → B of Banach rings (rings complete for a norm) is quasi-pro-étale if the following holds for each map from A to an algebraically closed Banach field C (a field complete for a multiplicative norm). The uniform completion of B ⊗<sub>A</sub> C is isomorphic to Cont(S, C), the ring of continuous functions from some profinite set S to C. The uniform completion replaces the norm by the supremum over the points of the Berkovich spectrum, the space of bounded multiplicative seminorms.
+
+**Problem.** Let A be an analytic Banach ring, which means that no residue field of A has the discrete norm. Then there is a quasi-pro-étale map A → B that is surjective on Berkovich spectra and such that B is strictly totally disconnected: B is uniform, ℳ(B) is a profinite set, and the residue fields of B are algebraically closed and not discrete. If A is strictly totally disconnected, then B ↦ ℳ(B) is an equivalence from quasi-pro-étale A-algebras B that are strictly totally disconnected to profinite sets over ℳ(A).
+
+**How the definition helps.** The definition looks only at the fibres over algebraically closed fields. So a map that changes the spectrum and keeps the residue fields is quasi-pro-étale at once. For a profinite set S with a map to ℳ(A), the proof builds a uniform A-algebra A<sub>S</sub> with ℳ(A<sub>S</sub>) = S and with the same residue fields. Take S that maps onto ℳ(A). Then a limit of finite étale covers makes the residue fields algebraically closed. The work is the construction of A<sub>S</sub>. It uses transfinite induction and splits the spectrum along the sets {\|f\| ≤ r} and {\|f\| ≥ s}.
+
+**Paper or page:** [Berkovich Motives, Lemma 4.4](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Definition 4.3](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Lemma 4.5](https://arxiv.org/abs/2412.03382). It says: “Let A be an analytic Banach ring. Then there is a quasi-pro-étale cover A → B such that B is strictly totally disconnected.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### A functor that commutes with finite products and filtered colimits is an arc-sheaf with nothing more to check
+
+**Remember:** Finite products and filtered colimits in, sheaf out.
+
+*Makes the theorem clean to state or prove.* MSC 14G22 (Rigid analytic geometry), 14F20, 18F20. arXiv math.AG. Level 4: research.
+
+**Definition.** Fix a Banach ring A (a ring complete for a norm); a Banach A-algebra B is strictly totally disconnected if its norm is the supremum over the points of its Berkovich spectrum ℳ(B) (the space of bounded multiplicative seminorms), ℳ(B) is a profinite set, and each residue field is algebraically closed and not discrete. A functor F from these algebras to sets, to abelian groups or to anima (spaces up to homotopy) is finitary if it commutes with finite products and with filtered colimits. That is, F(B<sub>1</sub> × B<sub>2</sub>) = F(B<sub>1</sub>) × F(B<sub>2</sub>), and F of a completed filtered colimit of algebras B<sub>i</sub> is the colimit of the F(B<sub>i</sub>).
+
+**Problem.** A finitary functor F on the strictly totally disconnected Banach A-algebras is a sheaf for the arc-topology, in which a map B → B′ is a cover when ℳ(B′) → ℳ(B) is surjective. It is even a hypercomplete sheaf. If F has values in abelian groups, then the cohomology of F on each strictly totally disconnected B is zero in positive degrees.
+
+**How the definition helps.** On these rings each cover is built from maps that have a section. An arc-cover B → B′ of a strictly totally disconnected ring is a completed filtered colimit of B-algebras B<sub>i</sub> such that each map B → B<sub>i</sub> has a section (Lemma 4.8), and descent along a map with a section is formal. The B<sub>i</sub> are not strictly totally disconnected, so the proof first extends F to all Banach algebras by quasi-pro-étale sheafification, which keeps the two rules (Lemmas 4.4 to 4.7). It also truncates F, so that each descent diagram is a finite limit, which commutes with the filtered colimit. The work is Lemma 4.8 and Lemma 4.9: an open subset of affine space over B that maps onto ℳ(B) contains a section. That step uses the algebraically closed residue fields.
+
+**Paper or page:** [Berkovich Motives, Theorem 4.1](https://arxiv.org/abs/2412.03382). It says: “that commutes with finite products and with filtered colimits. Then F is a hypercomplete arc-sheaf.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### A Huber ring is analytic exactly when every point of its adic spectrum is analytic
+
+**Remember:** There is no point where all the small elements vanish.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 13J99. arXiv math.AG, math.AC. Level 4: research.
+
+**Definition.** A Huber ring A (a topological ring with an open subring whose topology is given by the powers of a finitely generated ideal) is analytic if its topologically nilpotent elements, those whose powers tend to 0, generate the unit ideal. That means 1 = a<sub>1</sub> f<sub>1</sub> + … + a<sub>n</sub> f<sub>n</sub> for some elements a<sub>i</sub> of A and topologically nilpotent elements f<sub>i</sub>. Every Tate ring is analytic, because it has a topologically nilpotent unit.
+
+**Problem.** Let (A, A<sup>+</sup>) be a complete Huber pair. A point x of the adic spectrum Spa(A, A<sup>+</sup>) is called analytic if the kernel of its valuation, the set of f with \|f(x)\| = 0, is not open in A. Then the ring A is analytic if and only if every point of Spa(A, A<sup>+</sup>) is analytic.
+
+**How the definition helps.** The definition is a condition on the ideal I that the topologically nilpotent elements generate. If the kernel at x is open, each topologically nilpotent f has f<sup>n</sup> in the kernel for large n, so \|f(x)\| = 0. If all of them vanish at x, the kernel contains an ideal of definition and is open. So x is analytic exactly when I does not vanish at x. If I = A, then 1 = a<sub>1</sub> f<sub>1</sub> + … + a<sub>n</sub> f<sub>n</sub>, so this holds at every x. If I ≠ A, a maximal ideal over I is open, and the trivial valuation on its residue field is a point with open kernel. These steps are our own, because the text's proof has a slip. The work is part 2: an analytic point has a rational neighbourhood whose ring of functions is Tate, so analytic is the pointwise form of Tate.
+
+**Paper or page:** [Remark 2.2.7 and Proposition 4.3.1](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “Then a point x ∈ X is analytic if and only if x does not lie in the vanishing locus of I.”
+
+**Sources:**
+
+- [P. Scholze and J. Weinstein, Berkeley Lectures on p-adic Geometry, Princeton University Press, 2020](https://doi.org/10.23943/princeton/9780691202082.001.0001)
+
+### A rank-2 point lies between \|T\| = 1 and \|T\| &lt; 1, so these two open sets do not cover the adic disc
+
+**Remember:** Infinitely close to radius 1 from inside, yet below it by no real amount.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 12J25, 54D05. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let K be a field that is complete for an absolute value with \|a + b\| ≤ max(\|a\|, \|b\|), whose values on nonzero elements are all of ℝ<sub>&gt;0</sub>. Let X = Spa(K⟨T⟩, 𝒪<sub>K</sub>⟨T⟩) be the adic closed unit disc: the space of continuous valuations on the ring K⟨T⟩ of convergent power series that are at most 1 on 𝒪<sub>K</sub>⟨T⟩. Let Γ = ℝ<sub>&gt;0</sub> × γ<sup>ℤ</sup> with the lexicographic order, so that γ is greater than 1 but less than every real number greater than 1. For x in K with \|x\| ≤ 1, r in (0, 1\] and a sign ±, the rank-2 point x<sub>r±</sub> sends f = ∑ a<sub>n</sub> (T − x)<sup>n</sup> to max \|a<sub>n</sub>\| r<sup>n</sup> γ<sup>±n</sup>. The sign + is not allowed for r = 1.
+
+**Problem.** In X, the sets U = {y : \|T(y)\| = 1} and V = ⋃<sub>ε&gt;0</sub> {y : \|T(y)\| ≤ 1 − ε} are open and disjoint, and each real-valued point of X lies in U or in V. But U and V do not cover X. For x in K with \|x\| &lt; 1, the rank-2 point x<sub>1−</sub> lies in neither. The adic disc X is connected.
+
+**How the definition helps.** By the definition, \|T\| = γ<sup>−1</sup> at the point x<sub>1−</sub>, because T = x + (T − x) and \|x\| &lt; 1. This value is less than 1 and greater than each real number 1 − ε, so the point is in neither set. A real-valued point has \|T\| = 1 or \|T\| ≤ 1 − ε for some ε &gt; 0, so it is in U or in V (our own step). The condition on the values of K makes each set {\|T\| ≤ 1 − ε} a rational open set {\|T\| ≤ \|c\| ≠ 0}. It also makes each x<sub>r±</sub> a point of rank 2, because r = \|c\| for some c and so \|(T − x)/c\| = γ<sup>±1</sup> (our own). So the rank-2 points stop this attempt to split the disc. In rigid geometry the same two sets cover all classical points, and a rule on which covers count must exclude them. The work went into the proof that X is connected. The text states this fact and does not prove it.
+
+**Paper or page:** [Example 2.3.7](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “But neither subset contains the rank 2 point x<sub>1−</sub>, where x ∈ K is any element with \|x\| &lt; 1.”
+
+**Sources:**
+
+- [R. Huber, A generalization of formal schemes and rigid analytic varieties, Math. Z. 217 (1994)](https://doi.org/10.1007/BF02571959)
+- [J. Tate, Rigid analytic spaces, Invent. Math. 12 (1971)](https://doi.org/10.1007/BF01403307)
+
+### A totally disconnected Banach ring splits along each open and closed splitting of its spectrum
+
+**Remember:** Profinite spectrum plus supremum norm: the ring is cut wherever the space is cut.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 46J05, 13J07. arXiv math.AG. Level 4: research.
+
+**Definition.** Let A be a Banach ring (a ring complete for a norm), and let ℳ(A) be its Berkovich spectrum, the compact Hausdorff space of bounded multiplicative seminorms on A. Each point x gives a residue field K(x), a field complete for a multiplicative norm. The ring A is totally disconnected if it is analytic (no K(x) has the discrete norm), uniform (the norm of each element is the supremum of its norms in the fields K(x)), and ℳ(A) is a profinite set, that is, its open and closed subsets form a basis.
+
+**Problem.** Let A be a totally disconnected Banach ring. Each splitting of ℳ(A) into two open and closed parts comes from a splitting A = A<sub>1</sub> × A<sub>2</sub> of Banach rings, and the norm of A is the maximum of the two norms. For each point x of ℳ(A), the map A → K(x) is surjective.
+
+**How the definition helps.** For every Banach ring, the open and closed subsets of the spectrum correspond to the idempotents of the ring (Theorem 2.18). So any splitting of ℳ(A) splits A, but in general only as a ring. The uniform condition makes the splitting keep the norm, because the norm of a uniform ring is a supremum over points. The profinite condition gives enough splittings: each point x is the intersection of its open and closed neighbourhoods. So A → K(x) is a completed filtered colimit of projections of A onto factors, and these are surjective. The work is Theorem 2.18. Its proof glues idempotents along the pieces {\|f\| ≤ r} and {\|f\| ≥ r} of the spectrum.
+
+**Paper or page:** [Berkovich Motives, Definition 3.10](https://arxiv.org/abs/2412.03382). It says: “any disconnection of ℳ(A) yields a decomposition A = A<sub>1</sub> × A<sub>2</sub> of Banach rings. This is necessarily an isometry, as A is uniform.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### A unit of norm 1/2 makes every residue field nondiscrete, so every Banach ring has an analytic arc-cover
+
+**Remember:** Adjoin a unit T of size one half and every point becomes nondiscrete.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 46J05, 18F10. arXiv math.AG. Level 4: research.
+
+**Definition.** A Banach ring A is analytic if, for every point x of its Berkovich spectrum ℳ(A), the residue field K(x) is not discrete. The points of ℳ(A) are the multiplicative seminorms on A that are bounded by the norm of A. The field K(x) is the complete field with a multiplicative norm that the point x defines. It is not discrete when some element π of K(x) has 0 &lt; \|π\| &lt; 1.
+
+**Problem.** Every nonzero Banach ring A has an arc-cover by an analytic Banach ring B. Here B is the completion of the ring A\[T, T<sup>−1</sup>\] with the norm for which \|T\| = 1/2 and \|T<sup>−1</sup>\| = 2. An arc-cover is a map A → B for which the map ℳ(B) → ℳ(A) is surjective.
+
+**How the definition helps.** The definition is a test at each point, and one element passes the test at all points at once. At every point x of ℳ(B) we have ‖T‖<sub>x</sub> ≤ 1/2 and ‖T<sup>−1</sup>‖<sub>x</sub> ≤ 2, and the product of the two is ‖1‖<sub>x</sub> = 1. So ‖T‖<sub>x</sub> = 1/2 (our own step). Every residue field of B then has an element of norm strictly between 0 and 1, and B is analytic. The paper states the arc-cover property without proof. It holds because each point x of ℳ(A) extends to B: send T to an element of norm 1/2 in a larger complete field, for example with the Gauss norm ∑ a<sub>i</sub> T<sup>i</sup> ↦ max ‖a<sub>i</sub>‖<sub>x</sub> 2<sup>−i</sup> when x is nonarchimedean (our own check). So a statement that descends along arc-covers may assume such a unit T. The work moves to descent: one must prove that the invariants of interest can be recovered from an arc-cover.
+
+**Paper or page:** [Berkovich Motives, Example 3.4](https://arxiv.org/abs/2412.03382). It says: “Any nonzero Banach ring A admits an arc-cover by the completion of the free seminormed ring A\[T<sup>±1</sup>\]<sub>1/2</sub>”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [K. S. Kedlaya and R. Liu, Relative p-adic Hodge theory: Foundations, Astérisque 371 (2015)](https://doi.org/10.24033/ast.957)
+
+### Affinoid fields turn the points of an adic spectrum into maps to fields, as for Spec
+
+**Remember:** A point of Spa is a field together with a chosen ring of integers.
+
+*Makes the theorem clean to state or prove.* MSC 14G22 (Rigid analytic geometry), 13A18, 12J25. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** An affinoid field is a pair (K, K<sup>+</sup>). Here K is a field that is either discrete or nonarchimedean; nonarchimedean means complete, not discrete, and with a topology given by a real-valued norm with \|a + b\| ≤ max(\|a\|, \|b\|). And K<sup>+</sup> is a valuation ring of K, that is a subring that contains f or f<sup>−1</sup> for each nonzero f, which is open and bounded in K.
+
+**Problem.** Let (A, A<sup>+</sup>) be a Huber pair: a topological ring of the kind used in adic geometry with a subring of integral elements. The points of the adic spectrum Spa(A, A<sup>+</sup>) are in bijection with the continuous maps A → K that send A<sup>+</sup> into K<sup>+</sup>, where (K, K<sup>+</sup>) is an affinoid field and the subfield generated by the image of A is dense in K. Two such maps count as one when an isomorphism of the targets carries one to the other.
+
+**How the definition helps.** A point of Spec A is a map from A to a field that the image generates. The definition adds the two things that a continuous valuation needs: a topology on K, and the ring K<sup>+</sup> of elements of size at most 1. Given a map, the value of a is the class of its image in K<sup>×</sup> modulo the units of K<sup>+</sup>, or 0. Given a point x, the field K is the residue field at x, completed when x is analytic, and K<sup>+</sup> is its ring of elements of value at most 1. The text notes that the definition makes crucial use of the second part of the pair. The work went into showing that the completed residue field at an analytic point is a nonarchimedean field. This needs a real-valued valuation that x gives.
+
+**Paper or page:** [Proposition 4.2.5](https://doi.org/10.23943/princeton/9780691202082.001.0001), [Definition 4.2.4](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “Points of Spa(A, A<sup>+</sup>) are in bijection with maps (A, A<sup>+</sup>) → (K, K<sup>+</sup>) to affinoid fields such that the subfield of K generated by the image of A → K is dense.”
+
+**Sources:**
+
+- [R. Huber, Étale Cohomology of Rigid Analytic Varieties and Adic Spaces, Aspects of Mathematics E30, Vieweg, 1996](https://doi.org/10.1007/978-3-663-09991-8)
+
+### Analytic points have Tate neighbourhoods because a small function is a unit near them
+
+**Remember:** Analytic means that some function with powers tending to 0 does not vanish at the point.
+
+*Makes the theorem clean to state or prove.* MSC 14G22 (Rigid analytic geometry), 13J07, 13A18. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let (A, A<sup>+</sup>) be a Huber pair: A is a topological ring with an open subring A<sub>0</sub> whose topology is given by the powers of a finitely generated ideal I, and A<sup>+</sup> is an open, integrally closed subring of elements whose powers stay bounded. A point x of the adic spectrum Spa(A, A<sup>+</sup>) is a continuous valuation on A that is at most 1 on A<sup>+</sup>. The point x is non-analytic if the set of a in A with \|a(x)\| = 0 is open in A. Otherwise x is analytic.
+
+**Problem.** Let (A, A<sup>+</sup>) be a complete Huber pair. A point x of Spa(A, A<sup>+</sup>) is analytic if and only if x has a rational neighbourhood U whose ring of functions 𝒪<sub>X</sub>(U) is Tate, which means that it contains a unit whose powers tend to 0. All points are analytic if and only if the elements of A whose powers tend to 0 generate the unit ideal.
+
+**How the definition helps.** The pointwise definition makes sense on every Huber pair, not only on Tate rings, which contain a unit whose powers tend to 0. So one can state that it agrees with the definition by Tate neighbourhoods, which the text then uses for any pre-adic space. If the set of zeros of x is not open, it does not contain I, so some f in I has \|f(x)\| ≠ 0. The powers of f tend to 0. Choose n so that \|g(x)\| ≤ \|f(x)\| for all g in I<sup>n</sup>, and let g<sub>1</sub>, …, g<sub>k</sub> generate I<sup>n</sup>. The set U of points y with \|g<sub>i</sub>(y)\| ≤ \|f(y)\| ≠ 0 for all i is a rational neighbourhood of x. The function f vanishes nowhere on U, so it is a unit there, and its powers still tend to 0. Conversely, a continuous valuation with an open set of zeros gives value 0 to a high power of each such unit, which is impossible. The work went into the theorem that a rational set U is the adic spectrum of a complete ring 𝒪<sub>X</sub>(U), in which a function that vanishes nowhere is a unit.
+
+**Paper or page:** [Proposition 4.3.1](https://doi.org/10.23943/princeton/9780691202082.001.0001), [Definition 4.2.1](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “A point x ∈ Spa(A, A<sup>+</sup>) is analytic if and only if there is a rational neighborhood U ⊂ Spa(A, A<sup>+</sup>) of x such that 𝒪<sub>X</sub>(U) is Tate.”
+
+**Sources:**
+
+- [R. Huber, A generalization of formal schemes and rigid analytic varieties, Math. Z. 217 (1994)](https://doi.org/10.1007/BF02571959)
+
+### Arc-covers are stable under base change because the spectrum of a pushout maps onto the fibre product
+
+**Remember:** A cover is a finite family whose spectra fill the spectrum below.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 46J05, 18F20. arXiv math.AG. Level 4: research.
+
+**Definition.** A Banach ring is a ring that is complete for a norm, and its Berkovich spectrum ℳ(A) is the compact Hausdorff space of multiplicative seminorms on A that are bounded by the norm. A point of ℳ(A) is the same as a map from A to a Banach field (a field complete for a multiplicative norm) whose image generates a dense subfield. A family of maps of Banach rings A → B<sub>i</sub> is an arc-cover if, for some finite set of the indices i, the spectra ℳ(B<sub>i</sub>) together map onto ℳ(A).
+
+**Problem.** Arc-covers are stable under base change: if A → B is an arc-cover and A → C is any map of Banach rings, then C → B ⊗<sub>A</sub> C is an arc-cover, where B ⊗<sub>A</sub> C is the completed pushout. So the opposite of the category of Banach rings (of size below a fixed cardinal), with arc-covers, is a site in which every object is quasi-compact and quasi-separated.
+
+**How the definition helps.** The definition asks only for a surjective map of compact Hausdorff spaces. So base change needs one fact about spectra: the map ℳ(B ⊗<sub>A</sub> C) → ℳ(B) ×<sub>ℳ(A)</sub> ℳ(C) is surjective (Proposition 3.2). Then a point of ℳ(C) maps to ℳ(A), lifts to ℳ(B) because A → B is a cover, and the pair lifts to ℳ(B ⊗<sub>A</sub> C) (our own two-line step; the paper's proof says "Clear"). The finite set of indices makes every object quasi-compact (our own). The work is Proposition 3.2. Its proof reduces to a pushout of three Banach fields and shows that 1 keeps norm 1 there, so the pushout is not zero.
+
+**Paper or page:** [Berkovich Motives, Proposition 3.3](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Definition 3.1](https://arxiv.org/abs/2412.03382). It says: “The opposite of the category of Banach rings, endowed with the notion of arc-covers, forms a site where all objects are quasicompact and quasiseparated.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [V. G. Berkovich, Spectral Theory and Analytic Geometry over Non-Archimedean Fields, Mathematical Surveys and Monographs 33, American Mathematical Society, 1990](https://doi.org/10.1090/surv/033)
+
+### Complete Huber pairs from schemes, noetherian formal schemes and rigid spaces are sheafy
+
+**Remember:** Glue only what is a sheaf; noetherian conditions give a sheaf.
+
+*Makes the theorem clean to state or prove.* MSC 14G22 (Rigid analytic geometry), 14F06, 13E05. arXiv math.AG. Level 4: research.
+
+**Definition.** Let (A, A<sup>+</sup>) be a Huber pair and X = Spa(A, A<sup>+</sup>) its adic spectrum, the space of continuous valuations on A that are at most 1 on A<sup>+</sup>. The structure presheaf 𝒪<sub>X</sub> gives each rational subset U of X a complete topological ring 𝒪<sub>X</sub>(U) of functions on U, and gives each open set the inverse limit over the rational subsets in it. The pair (A, A<sup>+</sup>) is sheafy if 𝒪<sub>X</sub> is a sheaf of topological rings: sections on the sets of an open cover that agree on the overlaps glue to exactly one section, and the topology on the sections is the one that the cover induces.
+
+**Problem.** A complete Huber pair (A, A<sup>+</sup>) is sheafy in each of three cases. First, A is discrete. Second, A is finitely generated over a noetherian ring of definition. Third, A is a Tate ring that is strongly noetherian: the rings A⟨T<sub>1</sub>, …, T<sub>n</sub>⟩ of power series with coefficients that tend to 0 are noetherian for all n ≥ 0. The cases cover schemes, noetherian formal schemes and rigid spaces.
+
+**How the definition helps.** The word sheafy lets the theorem say exactly what gluing needs. Not every Huber pair is sheafy: the text names examples of Rost, at the end of section 1 of Huber's paper, and points to further examples of Buzzard and Verberkmoes and of Mihara. Spaces of the form Spa(A, A<sup>+</sup>) can be glued only when their structure presheaves are sheaves, so adic spaces are built from sheafy pairs. The work is Huber's proof that the pairs in the three cases are sheafy. The field ℂ<sub>p</sub> falls under the third case but not the second: ℂ<sub>p</sub>⟨T<sub>1</sub>, …, T<sub>n</sub>⟩ is noetherian, but the ring of integers of ℂ<sub>p</sub> is not (Example 3.1.9 of the same text).
+
+**Paper or page:** [Theorem 3.1.8, Remark 3.1.10 and Definition 3.1.11](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “There are examples due to Rost (see \[Hub94\], end of §1) where 𝒪<sub>X</sub> is not a sheaf.”
+
+**Sources:**
+
+- [R. Huber, A generalization of formal schemes and rigid analytic varieties, Math. Z. 217 (1994)](https://doi.org/10.1007/BF02571959)
+- [K. Buzzard and A. Verberkmoes, Stably uniform affinoids are sheafy, J. reine angew. Math. 740 (2018)](https://doi.org/10.1515/crelle-2015-0089)
+
 ### Dualizable solid modules are perfect complexes, so vector bundles glue
 
 **Remember:** Dualizability is formal, so it glues whenever the module categories glue.
@@ -6879,6 +10460,192 @@ $$”
 
 - [Peter Scholze, Lectures on Analytic Geometry (all results joint with Dustin Clausen), lecture notes, University of Bonn (2019–2020)](https://www.math.uni-bonn.de/people/scholze/Analytic.pdf)
 
+### Each analytic point has exactly one rank-1 generization, which gives the map to the Berkovich space
+
+**Remember:** Drop the infinitesimal part of every value and keep the real part.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14G22 (Rigid analytic geometry), 14G45, 13A18. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let x be an analytic point of an adic spectrum Spa(A, A<sup>+</sup>), with value group Γ. Analytic means that some f in A whose powers tend to 0 has γ = \|f(x)\| ≠ 0. Exactly one order-preserving homomorphism from Γ to the positive real numbers ℝ<sub>&gt;0</sub> sends γ to 1/2. The rank-1 generization x̃ of x is the valuation a ↦ \|a(x)\| followed by this homomorphism. It is a continuous valuation with real values.
+
+**Problem.** The point x̃ is a generization of x, which means that the closure of x̃ contains x. It is the largest generization of x, and the only one of rank 1. Let X = Spa(R, R<sup>+</sup>) be an affinoid perfectoid space, which is an adic spectrum of a special kind, and fix a unit ϖ of R whose powers tend to 0. Its Berkovich space is the space of bounded multiplicative real-valued seminorms on R with \|ϖ\| = 1/2. The map that sends x to x̃, made with f = ϖ, is continuous from X onto this Berkovich space. The Berkovich space is compact and Hausdorff, and it is the largest Hausdorff quotient of X.
+
+**How the definition helps.** The rank-1 generization lets one state how an adic spectrum maps onto a Berkovich space, point by point. The powers of f tend to 0 and x is continuous, so the powers γ<sup>n</sup> fall below every element of Γ. This is the only condition in the lemma that gives the homomorphism to ℝ<sub>&gt;0</sub>, so the definition applies to every analytic point. The kernel of the homomorphism is the largest convex subgroup other than Γ: the elements that are infinitely close to 1. The generizations of x come from the convex subgroups other than Γ, so x̃ is the largest one, and no other has rank 1 (our own step from the cited proposition). The work went into Huber's proposition on generizations, into the lemma, which the text leaves as an exercise, and into Scholze's proof of the statement on the Berkovich space in his paper on diamonds.
+
+**Paper or page:** [Proposition 4.2.5](https://doi.org/10.23943/princeton/9780691202082.001.0001), [Lemma 4.2.2](https://doi.org/10.23943/princeton/9780691202082.001.0001), [Étale cohomology of diamonds, Proposition 13.9](https://arxiv.org/abs/1709.07343). It says: “the maximal generalization corresponds to the rank-1-valuation x̃ introduced above”
+
+**Sources:**
+
+- [P. Scholze, Étale cohomology of diamonds, arXiv:1709.07343](https://arxiv.org/abs/1709.07343)
+- [V. G. Berkovich, Spectral Theory and Analytic Geometry over Non-Archimedean Fields, Mathematical Surveys and Monographs 33, American Mathematical Society, 1990](https://doi.org/10.1090/surv/033)
+
+### Finitary arc-sheaves are closed under all colimits because they are functors with two rules
+
+**Remember:** Test filtered colimits only where every cover nearly splits.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 14F20, 18F20. arXiv math.AG. Level 4: research.
+
+**Definition.** Let X be a small arc-stack, a sheaf of anima (spaces up to homotopy) on Banach rings for the arc-topology, whose covers are the maps that are surjective on Berkovich spectra, and let D(X<sub>arc</sub>, ℤ) be the ∞-category of arc-hypersheaves over X with values in complexes of abelian groups. An object M of D(X<sub>arc</sub>, ℤ) is finitary if its restriction to strictly totally disconnected Banach rings over X commutes with filtered colimits; these are the Banach rings with supremum norm, profinite spectrum and algebraically closed, non-discrete residue fields. The finitary objects form the full subcategory D<sub>fin</sub>(X, ℤ).
+
+**Problem.** The category D<sub>fin</sub>(X, ℤ) is equivalent to the category of functors from strictly totally disconnected Banach rings over X to D(ℤ) that commute with finite products and with filtered colimits. So D<sub>fin</sub>(X, ℤ) is closed under all colimits and under truncations in D(X<sub>arc</sub>, ℤ), and it is left-complete: each object is the limit of its truncations.
+
+**How the definition helps.** A functor on strictly totally disconnected Banach rings that commutes with finite products and filtered colimits is already an arc-sheaf (Theorem 4.1). So a finitary sheaf is such a functor and nothing more. Colimits and truncations of these functors are taken value by value, and they keep the two rules (our own step; the paper says "immediate"). The work is Theorem 4.1. The test uses only strictly totally disconnected rings for a reason: on all Banach rings, limits of truncations may not converge fast enough for unbounded complexes (Remark 4.11).
+
+**Paper or page:** [Berkovich Motives, Proposition 4.13](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Proposition 4.12](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Definition 4.10](https://arxiv.org/abs/2412.03382). It says: “The subcategory D<sub>fin</sub>(X, ℤ) ⊂ D(X<sub>arc</sub>, ℤ) is stable under all colimits, truncations, and is left-complete.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### Finitary sheaves satisfy excision for an open immersion of arc-stacks
+
+**Remember:** On a profinite spectrum an open set is a union of open and closed pieces.
+
+*Makes the theorem clean to state or prove.* MSC 14G22 (Rigid analytic geometry), 14F20. arXiv math.AG. Level 4: research.
+
+**Definition.** A small arc-stack is a sheaf of spaces on Banach rings (rings complete for a norm) for the arc-topology, in which the covers are the maps that are surjective on Berkovich spectra. Each Banach ring A gives such a sheaf ℳ<sub>arc</sub>(A). A map j: U → X of small arc-stacks is an open immersion if, for each map ℳ<sub>arc</sub>(A) → X, the fibre product U ×<sub>X</sub> ℳ<sub>arc</sub>(A) is the subsheaf of ℳ<sub>arc</sub>(A) that comes from an open subset of the Berkovich spectrum ℳ(A), the compact Hausdorff space of bounded multiplicative seminorms on A.
+
+**Problem.** Let j: U → X be an open immersion of small arc-stacks. Let i: Z → X be the closed complement, whose points over a Banach ring A are the points of X that do not meet U. Let M be a finitary arc-sheaf on X, that is, an object of D(X<sub>arc</sub>, ℤ) that commutes with filtered colimits of strictly totally disconnected Banach rings. Then the triangle j<sub>!</sub> j<sup>\*</sup> M → M → i<sub>\*</sub> i<sup>\*</sup> M is exact, where j<sub>!</sub> is the left adjoint of j<sup>\*</sup>.
+
+**How the definition helps.** The definition is tested after pullback to each Banach ring, and the terms of the triangle satisfy descent. So the proof may take X = ℳ<sub>arc</sub>(A) with A strictly totally disconnected. Then ℳ(A) is profinite, and the open set U is an increasing union of subsets U<sub>k</sub> that are open and closed. For each U<sub>k</sub> the triangle comes from a splitting of the space into two open and closed parts. A finitary sheaf commutes with the filtered colimit over k, and this gives the triangle for U. The work is in two earlier results: strictly totally disconnected Banach rings form a basis (Corollary 3.12), and open immersions are finitary maps, so that j<sub>!</sub> keeps finitary sheaves (Lemma 4.23 and Proposition 4.24).
+
+**Paper or page:** [Berkovich Motives, Proposition 4.25](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Definition 4.21](https://arxiv.org/abs/2412.03382). It says: “Then the triangle j<sub>!</sub> j<sup>\*</sup> M → M → i<sub>\*</sub> i<sup>\*</sup> M is exact for all M ∈ D<sub>fin</sub>(X, ℤ).”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### On a sheafy analytic affinoid adic space, vector bundles are finite projective modules
+
+**Remember:** Locally free on Spa(A, A<sup>+</sup>) means projective over A.
+
+*Makes the theorem clean to state or prove.* MSC 14G22 (Rigid analytic geometry), 13C10, 14F06. arXiv math.AG. Level 4: research.
+
+**Definition.** Let X be an adic space with its sheaf of rings 𝒪<sub>X</sub>. A vector bundle on X is a sheaf of 𝒪<sub>X</sub>-modules that is locally finite free: each point of X has an open neighbourhood U on which the sheaf is isomorphic to a direct sum of n copies of the restriction of 𝒪<sub>X</sub> to U, for some n ≥ 0. A finite projective module over a ring A is a direct summand of a free module A<sup>n</sup>.
+
+**Problem.** Let (A, A<sup>+</sup>) be a complete Huber pair that is sheafy (its structure presheaf is a sheaf) and analytic (the topologically nilpotent elements of A generate the unit ideal). Let X = Spa(A, A<sup>+</sup>). Then the functor that sends a finite projective A-module M to the sheaf M ⊗ 𝒪<sub>X</sub>, with the tensor product over A, is an equivalence from finite projective A-modules to vector bundles on X.
+
+**How the definition helps.** The definition is local on X, as for schemes, and asks nothing of the ring A. The theorem says that on an affinoid space this local notion is plain algebra over A. The work is a gluing theorem of Kedlaya and Liu. The proof reduces each cover to simple covers, such as the cover of X by {\|f\| ≤ 1} and {\|f\| ≥ 1}. Then it glues modules as Beauville and Laszlo did for a ring and its completion along one element. That gluing does not follow from flat descent, because the completion map need not be flat for a ring that is not noetherian. The text does not say complete. We add it (our own), because for ℚ with the p-adic topology the functor is not full: global sections of 𝒪<sub>X</sub> give ℚ<sub>p</sub>, not ℚ.
+
+**Paper or page:** [Theorem 5.2.8](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “The functor from finite projective A-modules to locally finite free 𝒪<sub>X</sub>-modules is an equivalence.”
+
+**Sources:**
+
+- [K. S. Kedlaya and R. Liu, Relative p-adic Hodge theory: Foundations, Astérisque 371 (2015)](https://doi.org/10.24033/ast.957)
+- [P. Scholze and J. Weinstein, Berkeley Lectures on p-adic Geometry, Princeton University Press, 2020](https://doi.org/10.23943/princeton/9780691202082.001.0001)
+
+### Over ℂ, sheaves for the arc-topology are sheaves on compact Hausdorff spaces
+
+**Remember:** Over ℂ a Banach algebra counts only through its compact space of characters.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 46J10, 18F10. arXiv math.AG, math.FA. Level 4: research.
+
+**Definition.** A Banach ℂ-algebra is a complex algebra that is complete for a norm. Its Berkovich spectrum ℳ(A) is the compact Hausdorff space of bounded multiplicative seminorms on A. The arc-site of Banach ℂ-algebras is the opposite of the category of Banach ℂ-algebras, with arc-covers as covers: a family A → B<sub>i</sub> is an arc-cover if finitely many of the spaces ℳ(B<sub>i</sub>) together map onto ℳ(A).
+
+**Problem.** The arc-site of Banach ℂ-algebras has the same category of sheaves as the site of compact Hausdorff spaces, in which a cover is a finite family of maps that are jointly surjective. This is the site that defines condensed sets. Also, for a Banach ℂ-algebra A, the finitary arc-sheaves over A are the sheaves on the space ℳ(A): the category D<sub>fin</sub>(ℳ<sub>arc</sub>(A), ℤ) is the left-completed derived category of sheaves of abelian groups on ℳ(A).
+
+**How the definition helps.** An arc-cover is defined by a surjective map of compact Hausdorff spaces, so A ↦ ℳ(A) sends covers to covers. Let B = Cont(ℳ(A), ℂ) be the ring of continuous functions. The map A → B is an arc-cover, and the uniform completion of B ⊗<sub>A</sub> B is B again (Example 3.8). So A and B give the same arc-sheaf, and each Banach ℂ-algebra can be replaced by a ring of continuous functions on a compact Hausdorff space. The paper calls the theorem immediate from this example. The work is the example, which rests on the Gelfand–Mazur theorem: each residue field is ℂ (our own remark). The second statement reduces by descent to profinite ℳ(A).
+
+**Wikipedia:** [Condensed mathematics](https://en.wikipedia.org/wiki/Condensed_mathematics). It says: “A condensed set is a sheaf of sets on the site of profinite sets, with the Grothendieck topology given by finite, jointly surjective collections of maps.”
+
+**Paper or page:** [Berkovich Motives, Proposition 3.9](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Theorem 4.14](https://arxiv.org/abs/2412.03382). It says: “The arc-site on Banach ℂ-algebras is Morita equivalent to the site of compact Hausdorff spaces, with finite collections of jointly surjective maps as covers.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### Proper means quasi-compact and quasi-separated, and base change for such maps is formal
+
+**Remember:** Spectra are already compact Hausdorff, so proper only has to mean finite in size.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 14F20. arXiv math.AG. Level 4: research.
+
+**Definition.** A small arc-stack is a sheaf of anima (spaces up to homotopy) on Banach rings for the arc-topology, whose covers are the maps that are surjective on Berkovich spectra. A map f: Y → X of small arc-stacks is proper if it is 0-truncated (its fibres are sheaves of sets), quasi-compact and quasi-separated. Here quasi-compact means that the pullback of Y to the sheaf of each Banach ring is covered by the sheaves of finitely many Banach rings, and quasi-separated means that the diagonal of f is quasi-compact.
+
+**Problem.** Let f: Y → X be a proper map of small arc-sheaves with finite cohomological dimension, which means that the cohomological dimensions of its fibres are bounded. Then the pushforward f<sub>\*</sub> sends finitary arc-sheaves on Y (those that commute with filtered colimits of strictly totally disconnected Banach rings) to finitary arc-sheaves on X, and on finitary sheaves f<sub>\*</sub> commutes with every base change X′ → X.
+
+**How the definition helps.** For schemes, proper base change in étale cohomology is a hard theorem. Here base change for f<sub>\*</sub> on all arc-sheaves is formal: each Banach ring over X is an object of the site of X, so the value of f<sub>\*</sub>M on it is the value of M on the pullback of Y (our own reading of the paper's remark that everything is a slice). The content is that f<sub>\*</sub>M is finitary. Quasi-compact and quasi-separated are what the proof needs: Y is resolved by sheaves of Banach rings, and a bounded-below finitary sheaf extends to all uniform Banach rings and still commutes with filtered colimits (Lemma 4.7). That lemma carries the work. Finite cohomological dimension lets the proof pass from bounded-below complexes to all complexes. No closedness is asked, because Berkovich spectra are already compact Hausdorff (our own remark). The projection formula can still fail for proper maps (Example 4.26).
+
+**Paper or page:** [Berkovich Motives, Definition 4.19](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Theorem 4.20](https://arxiv.org/abs/2412.03382). It says: “A 0-truncated map f : Y → X of small arc-stacks is proper if it is qcqs.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### Sheaves on Banach rings replace a category of Berkovich spaces, and a size bound makes them a category
+
+**Remember:** A space is what it does to Banach rings; small means built from a set of them.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14G22 (Rigid analytic geometry), 18F20, 14A20. arXiv math.AG. Level 4: research.
+
+**Definition.** An arc-sheaf is a functor from Banach rings (rings complete for a norm) to sets that satisfies the sheaf condition for arc-covers, the families A → B<sub>i</sub> for which finitely many of the Berkovich spectra ℳ(B<sub>i</sub>), the spaces of bounded multiplicative seminorms, together map onto ℳ(A); an arc-stack is the same with values in anima (spaces up to homotopy), which include groupoids. Each Banach ring A gives the arc-sheaf ℳ<sub>arc</sub>(A), the arc-sheafification of B ↦ Hom(A, B). An arc-sheaf or arc-stack is small if it is a colimit of the ℳ<sub>arc</sub>(A) over a diagram indexed by a set.
+
+**Problem.** For each uncountable regular cardinal κ, the Banach rings with fewer than κ elements form a site with the arc-covers. When κ grows, the pullback functor on arc-sheaves is fully faithful, and its image is the arc-sheaves that commute with κ-filtered colimits. So the small arc-sheaves, the union over all κ, form a category that contains ℳ<sub>arc</sub>(A) for every Banach ring A; they are the arc-sheaves that commute with κ-filtered colimits for some κ.
+
+**How the definition helps.** The definition takes a space to be a sheaf on Banach rings. So no category of Berkovich spaces has to be built by gluing, and a construction on Banach rings that satisfies descent for arc-covers extends to every small arc-stack (our own summary of how the paper uses the definition). The size bound is needed because all Banach rings do not form a set. The work is the comparison between two cardinals. The paper says that the arguments of Waterhouse for the fpqc topology adapt, and that they are easier here because arc-covers are easier to produce. The paper does not define the word arc-stack in a numbered statement; it speaks of stacks on Banach rings and of an arc-sheaf of anima (Definition 5.1), and the reading as a sheaf of anima is our own.
+
+**Paper or page:** [Berkovich Motives, Introduction, text after Definition 1.1](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Proposition 3.3](https://arxiv.org/abs/2412.03382). It says: “We will work with the union of these categories over all κ; this is the category of small arc-sheaves, i.e. those that are a small colimit of ℳ<sub>arc</sub>(A)'s.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [W. C. Waterhouse, Basically bounded functors and flat sheaves, Pacific J. Math. 57 (1975), no. 2, 597–610](https://doi.org/10.2140/pjm.1975.57.597)
+
+### Strictly totally disconnected Banach rings form a basis of the arc-topology
+
+**Remember:** A profinite set of geometric points, with the supremum norm.
+
+*Makes the theorem clean to state or prove.* MSC 14G22 (Rigid analytic geometry), 46J05, 14F20. arXiv math.AG. Level 4: research.
+
+**Definition.** Let A be a Banach ring (a ring complete for a norm), let ℳ(A) be its Berkovich spectrum, the compact Hausdorff space of bounded multiplicative seminorms on A, and let K(x) be the residue field at a point x, a field complete for a multiplicative norm. The ring A is strictly totally disconnected if it is uniform (the norm of each element is the supremum of its norms in the fields K(x)), ℳ(A) is a profinite set, and each K(x) is algebraically closed and not discrete. So each K(x) is ℂ or an algebraically closed non-archimedean field.
+
+**Problem.** Every Banach ring has an arc-cover by a strictly totally disconnected Banach ring; here a map A → B is an arc-cover when ℳ(B) → ℳ(A) is surjective. So the strictly totally disconnected Banach rings form a basis of the arc-topology, and an arc-sheaf is determined by its values on them.
+
+**How the definition helps.** The definition lists what a bounded product of algebraically closed fields has. The paper states the corollary without proof; the following assembly is our own. Start with a Banach ring A. Adjoin an invertible T with \|T\| = 1/2, so that no residue field is discrete (Example 3.4). Then map A to the bounded product of the fields C(x), where x runs over ℳ(A) and C(x) is a completed algebraic closure of K(x). Each point of ℳ(A) is hit, so this is an arc-cover (as in Example 3.6, with the fields enlarged). The product is strictly totally disconnected by Proposition 3.11. The work is that proposition: the spectrum of the product is the set of ultrafilters on the index set, and each residue field is an ultraproduct, which is again algebraically closed.
+
+**Paper or page:** [Berkovich Motives, Corollary 3.12](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Definition 1.3](https://arxiv.org/abs/2412.03382). It says: “There is a basis for the arc-topology consisting of strictly totally disconnected Banach rings.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### The left adjoint of pullback keeps finitary sheaves because finitary maps compose
+
+**Remember:** A point defined in the limit, over a base point defined at a finite stage, is defined at a finite stage.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 14F20, 18F20. arXiv math.AG. Level 4: research.
+
+**Definition.** A small arc-stack is a sheaf of anima (spaces up to homotopy) on Banach rings for the arc-topology, whose covers are the maps that are surjective on Berkovich spectra. A map f: Y → X of small arc-stacks is finitary if, for each completed filtered colimit A = colim A<sub>i</sub> of strictly totally disconnected Banach rings (rings with supremum norm, profinite spectrum and algebraically closed, non-discrete residue fields), the square with corners colim Y(A<sub>i</sub>), Y(A), colim X(A<sub>i</sub>) and X(A) is cartesian. In words, a point of Y over A whose image in X comes from some A<sub>i</sub> itself comes from some A<sub>i</sub>, in a unique way up to passing further along the colimit.
+
+**Problem.** Let f: Y → X be a finitary map of small arc-stacks. The pullback f<sup>\*</sup> on derived categories of arc-sheaves of abelian groups has a left adjoint f<sub>♯</sub>, and f<sub>♯</sub> sends finitary sheaves to finitary sheaves. So f<sub>♯</sub>: D<sub>fin</sub>(Y, ℤ) → D<sub>fin</sub>(X, ℤ) is left adjoint to f<sup>\*</sup>. It satisfies the projection formula f<sub>♯</sub>(M ⊗ f<sup>\*</sup> N) ≅ f<sub>♯</sub>M ⊗ N.
+
+**How the definition helps.** For sheaves of spaces, f<sub>♯</sub> sends a sheaf Z over Y to the same Z, now over X through f (our own description). The paper notes that a map Z → Y is finitary exactly when Z is a finitary arc-sheaf over Y. So the image of a finitary sheaf of spaces under f<sub>♯</sub> is the composite Z → Y → X, and a composite of finitary maps is finitary because cartesian squares paste (Lemma 4.23). The paper says that the proposition is this assertion. The work is to show that useful maps are finitary. Each open immersion is finitary, because the norm on a filtered colimit is the infimum of the norms on the terms.
+
+**Paper or page:** [Berkovich Motives, Proposition 4.24](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Definition 4.22](https://arxiv.org/abs/2412.03382). It says: “This is even true unstably, and then it is simply the assertion that a composite of two finitary maps is finitary.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### Valuations of any rank give the adic closed unit disc five types of points
+
+**Remember:** Points, discs, discs of odd radius, vanishing nests of discs, and discs with a side.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14G22 (Rigid analytic geometry), 12J25, 32P05. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let K be an algebraically closed field that is complete for a nontrivial absolute value with \|a + b\| ≤ max(\|a\|, \|b\|). Let K⟨T⟩ be the ring of power series ∑ a<sub>n</sub> T<sup>n</sup> with a<sub>n</sub> → 0, and 𝒪<sub>K</sub> the ring of a with \|a\| ≤ 1. The adic closed unit disc X = Spa(K⟨T⟩, 𝒪<sub>K</sub>⟨T⟩) is the set of continuous valuations on K⟨T⟩ that are at most 1 on 𝒪<sub>K</sub>⟨T⟩, up to equivalence. A point has type 1 if it is f ↦ \|f(x)\| for some x in K with \|x\| ≤ 1. It has type 2 or 3 if it is f ↦ sup \|f(y)\| over a disc D(x, r) = {y : \|y − x\| ≤ r} with 0 &lt; r ≤ 1, where r is a value of K (type 2) or is not (type 3). It has type 4 if it is the infimum of such sup valuations over a nested family of discs with empty intersection. It has type 5 if it is not equivalent to a real-valued valuation; then it has rank 2.
+
+**Problem.** Every point of X has exactly one of the five types. Suppose that K is also spherically complete, which means that every nested family of discs has a common point, and that its value group is ℝ<sub>&gt;0</sub>. Then only the types 1, 2 and 5 occur. The points of types 1 and 5 are closed, the closure of a point of type 2 adds only points of type 5, and X has Krull dimension 1: its longest chains of points, each in the closure of the one before, have two points.
+
+**How the definition helps.** The definition of X asks for all continuous valuations, with any totally ordered value group. So the list must include points that no real-valued absolute value gives. This is why a fifth type exists and why the classification is a list of valuations. Types 3 and 4 need a radius outside the value group or nested discs with empty intersection, so the two extra conditions remove them. The text gives formulas for the three types of the special case and refers to Wedhorn's notes for the general list. The wording of types 3 and 4 above is our own. The work is the proof that X has no other points, which the text does not give.
+
+**Paper or page:** [Example 2.3.7](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “If K is algebraically closed, is spherically complete, and has valuation group ℝ<sub>&gt;0</sub>, then there are only three classes of points”
+
+**Sources:**
+
+- [R. Huber, A generalization of formal schemes and rigid analytic varieties, Math. Z. 217 (1994)](https://doi.org/10.1007/BF02571959)
+- [V. G. Berkovich, Spectral Theory and Analytic Geometry over Non-Archimedean Fields, Mathematical Surveys and Monographs 33, American Mathematical Society, 1990](https://doi.org/10.1090/surv/033)
+
 ### Zariski-constructible sheaves give rigid spaces six functors and perverse sheaves
 
 **Remember:** Cut into locally closed analytic strata with finite locally constant stalks.
@@ -6896,6 +10663,24 @@ $$”
 **Sources:**
 
 - [Bhargav Bhatt, David Hansen, The six functors for Zariski-constructible sheaves in rigid geometry, arXiv:2101.09759v2 (2021)](https://arxiv.org/abs/2101.09759v2)
+
+### Étale maps of arc-stacks are locally disjoint unions of open subsets, so they are cohomologically étale
+
+**Remember:** Finitary with finite fibres: locally a finite stack of open pieces.
+
+*True by definition. Confidence: medium.* MSC 14G22 (Rigid analytic geometry), 14F20, 14F42. arXiv math.AG. Level 4: research.
+
+**Definition.** A map f: Y → X of small arc-stacks is étale if it is finitary and has finite geometric fibres. Finitary means that Y commutes with filtered colimits of strictly totally disconnected Banach rings, relative to X; these are the test rings whose Berkovich spectrum is a profinite set with algebraically closed fields at its points. A geometric fibre is the pullback of Y to a point ℳ<sub>arc</sub>(C) → X, where C is an algebraically closed non-discrete Banach field. An étale map need not be separated: two points of a fibre may collide.
+
+**Problem.** Every étale map f of small arc-stacks is !-able and cohomologically étale for motivic sheaves. So the pushforward with compact support f<sub>!</sub> is defined, and, roughly, the exceptional pullback f<sup>!</sup> agrees with the pullback f<sup>\*</sup>, as it does for an open immersion.
+
+**How the definition helps.** The definition asks only for two conditions that are easy to check, and the proof in the paper is one line: étale locally on the target, an étale map is covered by disjoint unions of open subsets. For an open immersion j the functor j<sub>!</sub> exists and is the left adjoint of j<sup>\*</sup> (Proposition 9.4), so j<sup>!</sup> = j<sup>\*</sup>. Both properties are local on the target, so they pass to every étale map (our own unpacking). The work is in Proposition 9.4, in the general rules that extend the class of !-able maps along local covers, and in the local description itself, which the paper does not prove in detail; one step toward it is that a finitary injection is an open immersion (Lemma 4.23, our own pointer). The paper does not define cohomologically étale. The precise definition is in Scholze's lectures on six-functor formalisms (arXiv:2510.26269), which are not on disk. The gloss f<sup>!</sup> = f<sup>\*</sup> is our own and gives only the main consequence of the definition.
+
+**Paper or page:** [Berkovich Motives, Proposition 9.5](https://arxiv.org/abs/2412.03382). It says: “All étale maps (i.e. finitary maps with finite geometric fibres) are !-able and cohomologically étale.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Propositions 9.4 and 9.5](https://arxiv.org/abs/2412.03382)
 
 ### Arithmetic restriction selects Galois-finite functions
 
@@ -7044,6 +10829,288 @@ $$”
 **Sources:**
 
 - [Hidekazu Furusho, Pentagon and hexagon equations (2010)](https://annals.math.princeton.edu/wp-content/uploads/annals-v171-n1-p13-p.pdf)
+
+### A morphism of Shimura data maps Shimura varieties by one formula, such as τ ↦ (τ, τ) into a Hilbert modular surface
+
+**Remember:** Apply the group homomorphism to both coordinates.
+
+*True by definition. Confidence: low.* MSC 14G35 (Modular and Shimura varieties), 11G18, 11F41. arXiv math.NT, math.AG. Level 4: research.
+
+**Definition.** The ring A<sub>f</sub> of finite adeles of ℚ is the set of sequences (x<sub>p</sub>), with one p-adic number x<sub>p</sub> for each prime p, such that x<sub>p</sub> is a p-adic integer for all but finitely many p. A Shimura datum (G, X) is a reductive group G over ℚ, such as GL₂, with a class X of homomorphisms h from ℂ<sup>×</sup> to G(ℝ) that are conjugate under G(ℝ) and satisfy Deligne's axioms. For GL₂ the set X is ℍ<sup>±</sup>, the complex numbers that are not real. Its Shimura variety at a compact open subgroup K of G(A<sub>f</sub>) is Sh<sub>K</sub>(G, X) = G(ℚ)\\(X × G(A<sub>f</sub>)/K). A morphism of Shimura data from (G, X) to (G′, X′) is a homomorphism φ: G → G′ of algebraic groups over ℚ such that φ ∘ h lies in X′ for every h in X. A Shimura subvariety, also called a special subvariety, of Sh<sub>K′</sub>(G′, X′) is a connected component of the image of a map that such a morphism gives, or of a translate of that image under right multiplication by an element of G′(A<sub>f</sub>).
+
+**Problem.** If φ(K) ⊂ K′, then \[h, a\] ↦ \[φ ∘ h, φ(a)\] is a well-defined map from Sh<sub>K</sub>(G, X) to Sh<sub>K′</sub>(G′, X′). It commutes with right multiplication: the map for g in G(A<sub>f</sub>) on the source goes to the map for φ(g) on the target. Let F be a real quadratic field with ring of integers O<sub>F</sub>, and let G′ = Res<sub>F/ℚ</sub>GL₂, the group over ℚ with G′(ℚ) = GL₂(F). The inclusion of GL₂ in G′ is a morphism of Shimura data. With K = GL₂(Ẑ) and K′ = GL₂(Ô<sub>F</sub>), it maps the modular curve SL₂(ℤ)\\ℍ to the Hilbert modular surface by τ ↦ (τ, τ), and the image is a closed algebraic curve.
+
+**How the definition helps.** The map is well defined in one line: (qh, qak) goes to (φ(q)φ∘h, φ(q)φ(a)φ(k)), and φ(k) lies in K′ (our own). Right multiplication goes along because φ(ag) = φ(a)φ(g), and φ(K ∩ gKg⁻¹) lies in K′ ∩ φ(g)K′φ(g)⁻¹ (our own). For GL₂ in GL₂(F), the two real embeddings of F turn h into the pair (h, h), so a point τ goes to (τ, τ) (our own). In the classical language each such map needs its own check that one discrete group lies in the other. The work is to show that the image is closed and algebraic. Deligne proved that for an injective φ and each K there is a K′ that contains φ(K) such that the map is a closed embedding. Borel's algebraicity theorem makes holomorphic maps of this kind algebraic. Hirzebruch and Zagier studied curves of this kind and their intersection numbers on Hilbert modular surfaces. The quote only shows the use of the notion: good models of Shimura varieties are asked to respect these morphisms.
+
+**Paper or page:** [Canonical Integral Models of Shimura Varieties of Abelian Type](https://arxiv.org/abs/2402.05727). It says: “they satisfy functoriality with respect to morphisms of Shimura data.”
+
+**Sources:**
+
+- [P. Deligne, Travaux de Shimura, Séminaire Bourbaki 1970/71, exposé 389, Lecture Notes in Mathematics 244, Springer, 1971](https://doi.org/10.1007/BFb0058700)
+- [F. Hirzebruch and D. Zagier, Intersection numbers of curves on Hilbert modular surfaces and modular forms of Nebentypus, Inventiones Mathematicae 36 (1976)](https://doi.org/10.1007/BF01390005)
+
+### As moduli of abelian varieties with Hodge classes, a conjugated Shimura variety of Hodge type is again a Shimura variety
+
+**Remember:** Conjugate the abelian varieties and their Hodge classes, and you get a new moduli problem of the same kind.
+
+*True by definition. Confidence: medium.* MSC 14G35 (Modular and Shimura varieties), 11G18, 20G35. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** A Shimura variety Sh<sub>K</sub>(G, X) is a complex algebraic variety, first defined as a quotient G(ℚ)\\(X × G(𝔸<sub>f</sub>)/K), where 𝔸<sub>f</sub> is the ring of finite adeles of ℚ. For an automorphism σ of ℂ, which need not be continuous, the conjugate variety σSh<sub>K</sub>(G, X) is obtained by applying σ to the coefficients of its defining equations. A Shimura variety of Hodge type is one whose points correspond to abelian varieties A with a fixed family of Hodge classes s<sub>i</sub> on the powers of A and with a level structure; G is the group of symplectic similitudes of H₁(A, ℚ) that fix the s<sub>i</sub>. A Hodge class is a rational cohomology class of type (p, p).
+
+**Problem.** For every Shimura variety of Hodge type and every automorphism σ of ℂ, the conjugate σSh<sub>K</sub>(G, X) is isomorphic to a Shimura variety Sh<sub>K′</sub>(G′, X′), where G′ is an inner form of G that is isomorphic to G over the finite adeles. Langlands conjectured this for all Shimura varieties, and Borovoi and Milne proved it.
+
+**How the definition helps.** The quotient definition does not show what σ does, because σ does not act on X. The moduli description does: conjugation sends the point of (A, s<sub>i</sub>) to the point of (σA, σs<sub>i</sub>) (our own). Deligne's theorem on absolute Hodge classes says that the σs<sub>i</sub> are again Hodge classes on σA, so the conjugates satisfy a moduli problem of the same kind, for the group G′ that fixes the σs<sub>i</sub> (our own). The étale cohomology of σA is that of A, carried over by σ together with the s<sub>i</sub>, so G′ and G become isomorphic over the finite adeles (our own). That G′ is an inner form of G is part of the general theorem and is not shown by this sketch. The work is Deligne's theorem and the theory of canonical models. In general, Langlands described G′ as a twist of G by a class built from a special point and the Taniyama group; the twist acts through a torus of G by conjugation, which is why G′ is an inner form (our own summary of Milne and Shih).
+
+**Paper or page:** [Galois conjugates of special points and special subvarieties in Shimura varieties](https://arxiv.org/abs/1812.06819). It says: “These results follow from Milne and Shih's construction of canonical models of Shimura varieties, based on a conjecture of Langlands which was proved by Borovoi and Milne.”
+
+**Sources:**
+
+- [J. S. Milne, The action of an automorphism of ℂ on a Shimura variety and its special points, in Arithmetic and Geometry, Vol. I, Progress in Mathematics 35, Birkhäuser, 1983, 239–265](https://doi.org/10.1007/978-1-4757-9284-3_10)
+- [J. S. Milne and K.-y. Shih, Langlands's construction of the Taniyama group, in Hodge Cycles, Motives, and Shimura Varieties, Lecture Notes in Mathematics 900, Springer, 1982, 229–260](https://doi.org/10.1007/978-3-540-38955-2_5)
+- [M. Orr, Galois conjugates of special points and special subvarieties in Shimura varieties, Journal of the Institute of Mathematics of Jussieu 20 (2021) 1075–1089](https://doi.org/10.1017/S1474748019000525)
+- [J. S. Milne and K.-y. Shih, Conjugates of Shimura varieties, in Hodge Cycles, Motives, and Shimura Varieties, Lecture Notes in Mathematics 900, Springer, 1982, 280–356](https://doi.org/10.1007/978-3-540-38955-2_7)
+
+### Borel's theorem makes holomorphic maps into Γ\\X⁺ algebraic, so Γ\\X⁺ has only one algebraic structure
+
+**Remember:** If every holomorphic map into a variety is algebraic, the variety is known from its complex manifold.
+
+*True by definition. Confidence: medium.* MSC 14G35 (Modular and Shimura varieties), 32H02, 32Q45. arXiv math.AG, math.CV. Level 4: research.
+
+**Definition.** A complex algebraic variety X is Borel hyperbolic if every holomorphic map from a reduced complex algebraic variety S to X is a morphism of algebraic varieties. The name comes from Borel's algebraicity theorem. Let X⁺ be a Hermitian symmetric domain, a bounded domain in ℂ<sup>n</sup> with a symmetry of order 2 at each point, such as the upper half-plane. Let Γ be an arithmetic group that acts on X⁺ and is torsion-free: no element other than 1 has finite order. By the theorem of Baily and Borel, Γ\\X⁺ is a quasi-projective variety, a Zariski open subset of a projective variety. Borel's theorem says that every holomorphic map from a smooth quasi-projective complex variety V to Γ\\X⁺ is a morphism of algebraic varieties.
+
+**Problem.** The complex manifold Γ\\X⁺ has only one structure of a quasi-projective algebraic variety. If V is a quasi-projective variety whose complex manifold is identified with Γ\\X⁺, then this identification is an isomorphism of algebraic varieties onto the variety of Baily and Borel. In the same way, the maps between Shimura varieties that come from homomorphisms of groups, and the Hecke correspondences, are algebraic.
+
+**How the definition helps.** With the theorem, uniqueness takes two lines (our own). The complex manifold of V is smooth, so V is smooth, and the identification from V to Γ\\X⁺ is holomorphic, so it is algebraic. An algebraic map between smooth complex varieties that is a bijection is an isomorphism, by Zariski's main theorem. The maps between Shimura varieties are holomorphic by construction, so they are algebraic too (our own). The work is Borel's extension theorem. By Hironaka's resolution of singularities, V is a smooth projective variety minus a divisor that looks like coordinate hyperplanes. So near the boundary V is a product of discs and punctured discs. A holomorphic map from such a product to Γ\\X⁺ extends over the punctures into the Baily–Borel compactification. The proof uses the negative curvature of X⁺ through a Schwarz lemma, as in the big Picard theorem. A holomorphic map between projective varieties is then algebraic by Chow's theorem (our own account). The quoted paper turns the conclusion of Borel's theorem into the definition above.
+
+**Paper or page:** [Algebraicity of analytic maps to a hyperbolic variety](https://arxiv.org/abs/1806.09338). It says: “We say that X is Borel hyperbolic if, for every finite type reduced scheme S over ℂ, every holomorphic map S<sup>an</sup> → X<sup>an</sup> is algebraic.”
+
+**Sources:**
+
+- [A. Borel, Some metric properties of arithmetic quotients of symmetric spaces and an extension theorem, Journal of Differential Geometry 6 (1972)](https://doi.org/10.4310/jdg/1214430642)
+
+### Defining special points by tori makes them the CM points of the Siegel variety and the imaginary quadratic points of the modular curve
+
+**Remember:** A point is special when a commutative group over ℚ already contains its Hodge structure.
+
+*True by definition. Confidence: medium.* MSC 14G35 (Modular and Shimura varieties), 11G15, 14D07. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** A Shimura datum (G, X) is a reductive group G over ℚ and a G(ℝ)-conjugacy class X of homomorphisms h from ℂ<sup>×</sup>, viewed as a real algebraic group, to G(ℝ), with Deligne's axioms. A torus is an algebraic group that becomes a product of copies of the multiplicative group over ℂ. A point h of X is special if there is a torus T ⊂ G defined over ℚ such that h takes values in T(ℝ). Equivalently, the Mumford–Tate group of h is a torus; this is the smallest algebraic subgroup of G defined over ℚ whose real points contain the image of h.
+
+**Problem.** For the Siegel datum, whose points h are the Hodge structures H₁(A, ℚ) of polarized abelian varieties A of dimension g, the point of A is special exactly when A has complex multiplication: its endomorphism algebra End(A) ⊗ ℚ contains a commutative semisimple algebra of dimension 2g. In the smallest case, the modular curve, a point τ of the upper half-plane is special exactly when τ is imaginary quadratic.
+
+**How the definition helps.** The definition by tori turns the statement into linear algebra in both directions. Let V = H₁(A, ℚ), of dimension 2g. Suppose h takes values in a ℚ-torus T. The ℚ-span of T(ℚ) in End(V) is a commutative semisimple algebra, and it lies in a maximal commutative semisimple subalgebra L of End(V), which has dimension 2g (our own). The algebra L commutes with T(ℚ), and T(ℚ) is Zariski dense in T, so L commutes with every h(z). Hence L preserves the complex structure h(i) and lies in End(A) ⊗ ℚ (our own). Conversely, if End(A) ⊗ ℚ contains such an L of dimension 2g, then h commutes with L. The space V is free of rank 1 over L, so L is its own centralizer and h takes values in the units of L ⊗ ℝ. The units of L that are symplectic similitudes form a commutative group over ℚ, and its connected part is a torus that contains the image of h (our own). For g = 1 the condition says that ℤ + ℤτ has an endomorphism other than an integer, which happens exactly for imaginary quadratic τ (our own). The work lies elsewhere: in showing that every Shimura datum has special points, and in their arithmetic through the main theorem of complex multiplication.
+
+**Wikipedia:** [Zilber–Pink conjecture](https://en.wikipedia.org/wiki/Zilber%E2%80%93Pink_conjecture), [Shimura variety](https://en.wikipedia.org/wiki/Shimura_variety). It says: “In the modular setting special points are the singular moduli and special varieties are irreducible components of varieties defined by modular equations.”
+
+**Sources:**
+
+- [P. Deligne, Variétés de Shimura: interprétation modulaire, et techniques de construction de modèles canoniques, in Automorphic Forms, Representations and L-Functions, Proc. Sympos. Pure Math. 33, Part 2, AMS, 1979, 247–289](https://doi.org/10.1090/pspum/033.2/546620)
+
+### Defining the Baily–Borel compactification as Proj of modular forms makes it projective, and for SL₂(ℤ) it is the line with coordinate j
+
+**Remember:** Proj of a graded ring is projective, so make the ring out of modular forms.
+
+*True by definition.* MSC 14G35 (Modular and Shimura varieties), 11F11, 32J05. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** A Hermitian symmetric domain X⁺ is a bounded domain in ℂ<sup>n</sup> with a symmetry of order 2 at each point; the upper half-plane ℍ, which is isomorphic to the unit disc, is the basic example. Let Γ be an arithmetic group acting on X⁺, such as SL₂(ℤ) on ℍ. Let M<sub>k</sub>(Γ) be the space of modular forms of weight k: the holomorphic functions on X⁺ with the transformation rule of weight k under Γ and bounded growth at the boundary. They form a graded ring M(Γ) = ⊕ M<sub>k</sub>(Γ). The Baily–Borel compactification is Proj M(Γ). In concrete terms, choose a weight k such that M<sub>k</sub>(Γ) generates the ring of forms of weights divisible by k, and choose a basis f₀, …, f<sub>m</sub> of M<sub>k</sub>(Γ). Then x ↦ (f₀(x) : … : f<sub>m</sub>(x)) maps Γ\\X⁺ into projective space, and Proj M(Γ) is the closure of the image. It contains Γ\\X⁺ as a Zariski open subset.
+
+**Problem.** For every arithmetic Γ, the quotient Γ\\X⁺ is a quasi-projective algebraic variety: a Zariski open subset of a projective variety. For SL₂(ℤ) the ring is ℂ\[E₄, E₆\], with the Eisenstein series E₄ and E₆ of weights 4 and 6. Its Proj is a projective line with coordinates (E₄³ : E₆²). It adds one point, the cusp, where E₄³ = E₆². The rest is the affine line with coordinate j = 1728E₄³/(E₄³ − E₆²).
+
+**How the definition helps.** Proj of a finitely generated graded ring is a projective variety by definition, so projectivity costs nothing (our own). In the example, Proj does not change if only weights divisible by 12 are kept, and that part is the polynomial ring in E₄³ and E₆², whose Proj is a projective line (our own). The discriminant Δ = (E₄³ − E₆²)/1728 vanishes only at the cusp, so the points with Δ ≠ 0 form an affine line, and j is a coordinate on it (our own). The work is in the general case: Baily and Borel showed that M(Γ) is finitely generated, that modular forms separate the points of Γ\\X⁺, and that the extra points form finitely many smaller locally symmetric varieties. They built the space first as a topological space, following Satake, and then proved that it is this Proj.
+
+**Wikipedia:** [Algebraic variety](https://en.wikipedia.org/wiki/Algebraic_variety), [Baily–Borel compactification](https://en.wikipedia.org/wiki/Baily%E2%80%93Borel_compactification). It says: “there is the minimal compactification of D / Γ due to Baily and Borel: it is the projective variety associated to the graded ring formed by modular forms”
+
+**Sources:**
+
+- [W. L. Baily and A. Borel, Compactification of arithmetic quotients of bounded symmetric domains, Annals of Mathematics 84 (1966)](https://doi.org/10.2307/1970457)
+- [J.-P. Serre, A Course in Arithmetic, Graduate Texts in Mathematics 7, Springer, 1973](https://doi.org/10.1007/978-1-4684-9884-4)
+
+### Deligne's axioms for a Shimura datum make each component of X a Hermitian symmetric domain
+
+**Remember:** The axioms list exactly what a point needs to be a point of a Hermitian symmetric domain.
+
+*True by definition. Confidence: medium.* MSC 14G35 (Modular and Shimura varieties), 11G18, 32M15. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let S be the group ℂ<sup>×</sup> viewed as a real algebraic group, so that S(ℝ) = ℂ<sup>×</sup>. A Shimura datum is a pair (G, X). Here G is a connected reductive group over ℚ, such as GL₂ or a group of symplectic similitudes, and X is one G(ℝ)-conjugacy class of algebraic homomorphisms h from S to G over ℝ. The adjoint group of G is G modulo its center. Deligne's axioms ask three things of each h in X. First, h(z) acts on the complexified Lie algebra of G only through the characters 1, z/z̄ and z̄/z. Second, conjugation by h(i) is a Cartan involution θ of the real adjoint group: the complex points g with θ(ḡ) = g form a compact group. Third, the adjoint group has no factor over ℚ on which h is trivial. For G = GL₂, the map h(a + bi) = the matrix with rows (a, −b), (b, a) gives a datum. Its class X is the set ℍ<sup>±</sup> of complex numbers that are not real.
+
+**Problem.** For every Shimura datum (G, X), the set X has a complex structure for which G(ℝ) acts by holomorphic maps. X has finitely many connected components. Each component is a Hermitian symmetric domain: a complex manifold with an invariant Hermitian metric and a symmetry of order 2 at each point, isomorphic to a bounded open subset of ℂ<sup>n</sup>. For (GL₂, ℍ<sup>±</sup>) the two components are the upper and the lower half-plane.
+
+**How the definition helps.** The axioms list what a point needs to be a point of a Hermitian symmetric domain, so no case-by-case list of domains is needed. X is one orbit, so X = G(ℝ)/K, where K is the stabilizer of a point h (our own). The element h(i) commutes with h, so it fixes the point h. The tangent space at h is the part of the Lie algebra with the characters z/z̄ and z̄/z, and h(i) acts on it by i/(−i) = −1 (our own). So h(i) is the symmetry at h. The image of K in the adjoint group commutes with h(i), so by the second axiom it lies in a compact group, and an average over it gives a G(ℝ)-invariant metric (our own). The first axiom gives a rule J with J² = −1 on each tangent space: the action of h(e<sup>πi/4</sup>), which is multiplication by i or −i there (our own). The third axiom is not used here; it is needed for the arithmetic of the quotients. The work is in two places. First, J must come from complex coordinates. One proof uses the symmetry: the tensor that measures the failure takes two tangent vectors and gives one, so the symmetry −1 changes its sign, and it is 0. Another proof sends h to its Hodge filtration and so places X in a flag variety, a complex manifold (our own account of both). Second, each component is a bounded domain, which comes from Cartan's theory of symmetric spaces.
+
+**Wikipedia:** [Shimura variety](https://en.wikipedia.org/wiki/Shimura_variety). It says: “X is a finite disjoint union of hermitian symmetric domains.”
+
+**Sources:**
+
+- [P. Deligne, Travaux de Shimura, Séminaire Bourbaki 1970/71, exposé 389, Lecture Notes in Mathematics 244, Springer, 1971](https://doi.org/10.1007/BFb0058700)
+- [P. Deligne, Variétés de Shimura: interprétation modulaire, et techniques de construction de modèles canoniques, Proc. Sympos. Pure Math. 33, part 2, Amer. Math. Soc., 1979](https://doi.org/10.1090/pspum/033.2/546620)
+
+### Local Shimura varieties as spaces of modifications make the Lubin–Tate and Drinfeld towers the same at infinite level
+
+**Remember:** A modification between two bundles can be read from either end.
+
+*True by definition. Confidence: medium.* MSC 14G35 (Modular and Shimura varieties), 11S37, 14G45. arXiv math.NT, math.AG. Level 4: research.
+
+**Definition.** A local Shimura datum is a triple (G, b, μ). Here G is a reductive group over ℚₚ, such as GLₙ. The element b is a class of isocrystals with G-structure: an element of G over the completion of the maximal unramified extension of ℚₚ, up to twisted conjugacy by Frobenius. The class μ is a minuscule cocharacter, a homomorphism from the multiplicative group to G that for GLₙ has weights 0 and 1 only, and b must be compatible with μ. Rapoport and Viehmann proposed that each datum has a local Shimura variety: a tower of rigid analytic spaces M<sub>K</sub>, p-adic analogues of complex manifolds, one for each compact open subgroup K of G(ℚₚ), with an action of the group J of automorphisms of b. The Fargues–Fontaine curve is a p-adic curve whose vector bundles are classified by isocrystals. At infinite level a point of the tower is a modification of type μ between the trivial bundle and the bundle of b: an isomorphism between them away from one fixed point of the curve.
+
+**Problem.** The Lubin–Tate tower adds level structures to the deformations of a formal group of dimension 1 and height n. The Drinfeld tower is a tower of coverings of Ω, the projective space of dimension n − 1 over ℂₚ with all hyperplanes defined over ℚₚ removed. The two towers are isomorphic at infinite level, and the isomorphism respects the actions of GLₙ(ℚₚ) and of Dˣ, where D is the division algebra over ℚₚ of invariant 1/n (Faltings and Fargues; new proof by Scholze and Weinstein). Scholze and Weinstein proved a duality isomorphism of this kind for all basic Rapoport–Zink spaces at infinite level, the local Shimura varieties that classify p-divisible groups; for GLₙ, basic means that the isocrystal has one slope.
+
+**How the definition helps.** In the description by modifications the two towers become one set, read from its two ends. A point of the Lubin–Tate tower at infinite level is a modification, of the smallest type, from the trivial bundle of rank n to the bundle O(1/n) of slope 1/n. The automorphism group of the trivial bundle is GLₙ(ℚₚ), and that of O(1/n) is Dˣ. Read backwards, the same modification goes from O(1/n) to the trivial bundle. For the group Dˣ the bundle O(1/n) plays the part of the trivial bundle, so the reversed modification is a point of the Drinfeld tower, and the identification respects both group actions (our own account of the idea, as in the Berkeley lectures of Scholze and Weinstein; their 2013 paper writes the proof with lattices and subspaces). The work is to show that the towers have this description. It needs the classification of p-divisible groups over the ring of integers of ℂₚ by a lattice and a subspace, and the theorem that the infinite level spaces are perfectoid. At a finite level the two towers are not isomorphic.
+
+**Paper or page:** [Moduli of p-divisible groups](https://arxiv.org/abs/1211.6357), [Towards a theory of local Shimura varieties](https://arxiv.org/abs/1401.2849). It says: “This allows us to formulate and prove duality isomorphisms between basic Rapoport-Zink spaces at infinite level in general.”
+
+**Sources:**
+
+- [P. Scholze and J. Weinstein, Moduli of p-divisible groups, Cambridge J. Math. 1 (2013)](https://doi.org/10.4310/CJM.2013.v1.n2.a1)
+- [P. Scholze and J. Weinstein, Berkeley Lectures on p-adic Geometry, Annals of Mathematics Studies 207, Princeton University Press, 2020](https://doi.org/10.23943/princeton/9780691202082.001.0001)
+
+### The adelic double quotient splits into one locally symmetric variety for each double coset of G(A<sub>f</sub>)
+
+**Remember:** Move the first coordinate into one component, and the second coordinate names the piece.
+
+*True by definition.* MSC 14G35 (Modular and Shimura varieties), 11G18, 20G35. arXiv math.NT, math.AG. Level 4: research.
+
+**Definition.** The ring A<sub>f</sub> of finite adeles of ℚ is the set of sequences (x<sub>p</sub>), with one p-adic number x<sub>p</sub> for each prime p, such that x<sub>p</sub> is a p-adic integer for all but finitely many p. A Shimura datum (G, X) is a reductive group G over ℚ, such as GL₂, with a class X of homomorphisms from ℂ<sup>×</sup> to G(ℝ) that are conjugate under G(ℝ) and satisfy Deligne's axioms. For GL₂ the set X is ℍ<sup>±</sup>, the complex numbers that are not real. Let K be a compact open subgroup of G(A<sub>f</sub>), such as GL₂(Ẑ), where Ẑ is the ring of sequences with every x<sub>p</sub> a p-adic integer. The Shimura variety of level K is Sh<sub>K</sub> = G(ℚ)\\(X × G(A<sub>f</sub>)/K). Here q in G(ℚ) and k in K act by (x, a) ↦ (qx, qak), and G(A<sub>f</sub>)/K has the discrete topology. Fix a connected component X⁺ of X, and let G(ℚ)₊ be the group of elements of G(ℚ) that map X⁺ to itself.
+
+**Problem.** The set G(ℚ)₊\\G(A<sub>f</sub>)/K is finite. Choose representatives a₁, …, aᵣ of it, and let Γᵢ = G(ℚ)₊ ∩ aᵢKaᵢ⁻¹, a congruence subgroup. Then x ↦ \[x, aᵢ\] gives a homeomorphism from the disjoint union of the quotients Γᵢ\\X⁺ onto Sh<sub>K</sub>. For G = GL₂ and K = K₀(N), the matrices in GL₂(Ẑ) whose lower left entry lies in NẐ, there is one piece, and Sh<sub>K</sub> = Γ₀(N)\\ℍ, where Γ₀(N) is the group of matrices in SL₂(ℤ) with lower left entry divisible by N.
+
+**How the definition helps.** The definition does the sorting. The group G(ℚ) is dense in G(ℝ) (real approximation), so it meets every component of X, and each point \[x, a\] can be moved to one with x in X⁺ (our own). After that only G(ℚ)₊ may act, so the second coordinate is a class in G(ℚ)₊\\G(A<sub>f</sub>)/K (our own). If a = aᵢ, then \[x, aᵢ\] = \[x′, aᵢ\] means x′ = qx with qaᵢk = aᵢ, that is, q in aᵢKaᵢ⁻¹ (our own). For K₀(N) the determinant maps K₀(N) onto the units of Ẑ, and every unit of A<sub>f</sub> is a positive rational number times a unit of Ẑ. So each a can be changed, inside its double coset, to an element of determinant 1. By strong approximation, SL₂(A<sub>f</sub>) is SL₂(ℚ) times each of its open subgroups, so there is one double coset (our own). Then Γ₁ is the set of integer matrices with determinant 1 and lower left entry divisible by N, which is Γ₀(N) (our own). The work is the finiteness of the double coset set, which is Borel's finiteness of class numbers, and, for GL₂, strong approximation for SL₂.
+
+**Wikipedia:** [Shimura variety](https://en.wikipedia.org/wiki/Shimura_variety). It says: “is a finite disjoint union of locally symmetric varieties of the form Γᵢ\\X⁺, where the plus superscript indicates a connected component.”
+
+**Sources:**
+
+- [P. Deligne, Variétés de Shimura: interprétation modulaire, et techniques de construction de modèles canoniques, Proc. Sympos. Pure Math. 33, part 2, Amer. Math. Soc., 1979](https://doi.org/10.1090/pspum/033.2/546620)
+- [A. Borel, Some finiteness properties of adele groups over number fields, Publications Mathématiques de l'IHÉS 16 (1963)](https://doi.org/10.1007/BF02684289)
+
+### The determinant labels the components of a Hilbert modular variety by the narrow class group
+
+**Remember:** Push the double quotient down to the abelian quotient of G, where it becomes a class group.
+
+*True by definition. Confidence: medium.* MSC 14G35 (Modular and Shimura varieties), 11F41, 11R29. arXiv math.NT, math.AG. Level 4: research.
+
+**Definition.** The ring A<sub>f</sub> of finite adeles of ℚ is the set of sequences (x<sub>p</sub>), with one p-adic number x<sub>p</sub> for each prime p, such that x<sub>p</sub> is a p-adic integer for all but finitely many p. A Shimura datum (G, X) is a reductive group G over ℚ, such as GL₂, with a space X on which G(ℝ) acts, such as the set ℍ<sup>±</sup> of complex numbers that are not real. For a compact open subgroup K of G(A<sub>f</sub>), the Shimura variety is Sh<sub>K</sub> = G(ℚ)\\(X × G(A<sub>f</sub>)/K), and π₀(Sh<sub>K</sub>) is its set of connected components. The derived group G<sup>der</sup> is the subgroup that the commutators generate; for GL₂ it is SL₂. The quotient T = G/G<sup>der</sup> is a commutative group, and ν: G → T is the quotient map; for GL₂ it is the determinant. Let T(ℚ)† be the set of elements of T(ℚ) that lie in ν(Z(ℝ)), where Z is the center of G.
+
+**Problem.** Suppose that the derived group of G is simply connected, as SL₂ is. Then ν gives a bijection from π₀(Sh<sub>K</sub>) onto the finite abelian group T(ℚ)†\\T(A<sub>f</sub>)/ν(K). This is a theorem of Deligne. Let F be a real quadratic field with ring of integers O<sub>F</sub>. Let G = Res<sub>F/ℚ</sub>GL₂, the group over ℚ with G(ℚ) = GL₂(F), and let K = GL₂(Ô<sub>F</sub>), the matrices with entries in the profinite completion of O<sub>F</sub> and invertible determinant. Then Sh<sub>K</sub> is a Hilbert modular surface, and the group above is the narrow class group of F: the fractional ideals modulo the principal ideals with a totally positive generator, one that is positive in both real embeddings. For F = ℚ(√3) the class number is 1 but the narrow class number is 2. So this Hilbert modular surface has two components.
+
+**How the definition helps.** The definition as a double quotient lets ν carry the question to a commutative group, where it is a class group. Fix a component X⁺ of X, and let G(ℚ)₊ be the elements of G(ℚ) that map X⁺ to itself. Each point \[x, a\] can be moved to one with x in X⁺, and then its component is the class of a in G(ℚ)₊\\G(A<sub>f</sub>)/K (our own). The map ν sends G(ℚ)₊ into T(ℚ)†, so it maps these classes to the target (our own). For GL₂ over F the center is the scalars, and the determinant of a real scalar z is z², so T(ℚ)† is the set of totally positive elements of F. Here X⁺ is ℍ × ℍ, and G(ℚ)₊ is the set of matrices with totally positive determinant (our own). The determinant maps K onto the units of Ô<sub>F</sub>, and the finite ideles of F modulo these units are the fractional ideals, so the quotient is the narrow class group (our own). For ℚ(√3) every unit is ±(2 + √3)ⁿ and has norm 1. So every generator of the ideal (√3) has norm −3, and none is totally positive (our own). The work is that the map is a bijection. It is injective by strong approximation for the derived group: SL₂(F) is dense in the finite adelic points of SL₂. For GL₂ it is onto because the matrix with rows (t, 0), (0, 1) has determinant t; in general this step uses the Hasse principle for simply connected groups. The quoted paper uses the same reduction to class numbers of tori for unitary groups.
+
+**Paper or page:** [Class numbers of CM algebraic tori, CM abelian varieties and components of unitary Shimura varieties](https://arxiv.org/abs/1905.11649). It says: “As applications, we give formulas for numbers of polarized CM abelian varieties, of connected components of unitary Shimura varieties and of certain polarized abelian varieties over finite fields.”
+
+**Sources:**
+
+- [P. Deligne, Variétés de Shimura: interprétation modulaire, et techniques de construction de modèles canoniques, Proc. Sympos. Pure Math. 33, part 2, Amer. Math. Soc., 1979](https://doi.org/10.1090/pspum/033.2/546620)
+
+### The first axiom says the Hodge cocharacter is minuscule, so E₈, F₄ and G₂ give no Hermitian symmetric domain
+
+**Remember:** A minuscule cocharacter needs a coefficient 1 in the highest root, and E₈, F₄, G₂ have none.
+
+*True by definition. Confidence: medium.* MSC 14G35 (Modular and Shimura varieties), 17B22, 32M15. arXiv math.AG, math.RT. Level 4: research.
+
+**Definition.** A cocharacter of an algebraic group G over ℂ is an algebraic homomorphism μ from ℂ<sup>×</sup> to G. Fix a maximal torus of G, a largest subgroup of commuting diagonalizable elements, that contains the image of μ. The roots are the nonzero characters α by which this torus acts on the Lie algebra, and ⟨α, μ⟩ is the integer n with α(μ(z)) = zⁿ. The cocharacter μ is minuscule if ⟨α, μ⟩ is −1, 0 or 1 for every root α. Equivalently, μ(z) acts on the Lie algebra only by z<sup>−1</sup>, 1 and z. Now let (G, X) be a Shimura datum: a reductive group G over ℚ and a class X of homomorphisms h from ℂ<sup>×</sup> to G(ℝ) with Deligne's three axioms. Over ℂ the real group ℂ<sup>×</sup> becomes ℂ<sup>×</sup> × ℂ<sup>×</sup>, and h becomes a homomorphism of two variables. The Hodge cocharacter is μ<sub>h</sub>(z) = h(z, 1). The first axiom says that h(z) acts on the Lie algebra only by 1, z/z̄ and z̄/z. Then μ<sub>h</sub>(z) acts only by 1, z and z<sup>−1</sup>, so the first axiom says exactly that μ<sub>h</sub> is minuscule in the adjoint group, the group G modulo its center.
+
+**Problem.** Let (G, X) be a Shimura datum. Then every simple factor of the adjoint group of G over ℝ of type E₈, F₄ or G₂ is compact, and h is trivial on it. So no Hermitian symmetric domain has one of these three types. The types E₆ and E₇ do occur.
+
+**How the definition helps.** The first axiom turns the question into one about minuscule cocharacters, with no geometry (our own). Take a simple adjoint group over ℂ. Up to the Weyl group, the group of symmetries of the roots, a minuscule cocharacter μ has ⟨α, μ⟩ ≥ 0 for every simple root α. Then the largest value of ⟨α, μ⟩ is at the highest root. So a nonzero minuscule μ is the fundamental coweight of a simple root whose coefficient in the highest root is 1 (our own). The highest roots of E₈, F₄ and G₂ have all coefficients at least 2, for example 3α₁ + 2α₂ for G₂ (our own). The highest roots of E₆ and E₇ have a coefficient 1. So μ<sub>h</sub> is trivial on a factor of type E₈, F₄ or G₂, and then so is h. Conjugation by h(i) is then the identity there. The second axiom asks it to be a Cartan involution, and the identity is a Cartan involution only of a compact group, so the factor is compact (our own). The quote gives the same fact from the other side: the nonzero minuscule weights match the nonzero classes of the weight lattice modulo the root lattice, and for E₈, F₄ and G₂ these two lattices are equal. The work is the table of highest roots, which comes from the classification of simple Lie algebras.
+
+**Wikipedia:** [Minuscule representation](https://en.wikipedia.org/wiki/Minuscule_representation). It says: “The minuscule representations are indexed by the weight lattice modulo the root lattice, or equivalently by irreducible representations of the center of the simply connected compact group.”
+
+**Sources:**
+
+- [P. Deligne, Variétés de Shimura: interprétation modulaire, et techniques de construction de modèles canoniques, Proc. Sympos. Pure Math. 33, part 2, Amer. Math. Soc., 1979](https://doi.org/10.1090/pspum/033.2/546620)
+- [N. Bourbaki, Lie Groups and Lie Algebras, Chapters 4–6, Springer, 2002](https://doi.org/10.1007/978-3-540-89394-3)
+
+### The local model reduces the singularity of the modular curve of level Γ₀(p) to the equation xy = p
+
+**Remember:** Keep only the lines of the Hodge filtration and the matrices of the isogenies.
+
+*True by definition. Confidence: medium.* MSC 14G35 (Modular and Shimura varieties), 11G18, 14M15. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** A local model is a projective scheme, defined by linear algebra, that has the same singularities as a Shimura variety at a parahoric level, a level that fixes a chain of lattices. The smallest case is GL₂ with the level Γ₀(p), the matrices that are upper triangular modulo p. Its local model M is the scheme over the p-adic integers ℤₚ whose points in a ring R are the pairs (F₀, F₁) of lines in R², each a direct summand of rank 1, such that the diagonal matrix diag(p, 1) maps F₀ into F₁ and diag(1, p) maps F₁ into F₀. The two copies of R² stand for the de Rham cohomology of two elliptic curves joined by an isogeny of degree p. The two matrices stand for the isogeny and its dual. The two lines stand for the Hodge filtrations, the lines of invariant differentials inside the de Rham cohomology.
+
+**Problem.** Near the point where F₀ is spanned by (1, 0) and F₁ by (0, 1), the local model M is the spectrum of ℤₚ\[x, y\]/(xy − p), and M is smooth over ℤₚ at every other point. The modular curve of level Γ₀(p) over ℤₚ, which classifies the isogenies of degree p between elliptic curves, is étale locally isomorphic to M: near each point the two become isomorphic after an étale change of base, so they have the same singularities. So its reduction modulo p is two smooth curves that cross transversally at the supersingular points (Deligne and Rapoport).
+
+**How the definition helps.** The local model is linear algebra, so its singularities can be computed by hand. Let F₀ be spanned by (1, x) and F₁ by (y, 1). The first matrix sends (1, x) to (p, x), which lies in F₁ exactly when p = xy. The second sends (y, 1) to (y, p), which lies in F₀ exactly when xy = p (our own computation). Modulo p this is xy = 0, two lines that cross. The link to the modular curve is the local model diagram. Consider the space of isogenies of degree p together with bases of the two de Rham cohomology modules. It maps to the modular curve, by forgetting the bases, and to M, by taking the two Hodge filtrations, and both maps are smooth of the same relative dimension (our own account). The second map is smooth because the deformations of an elliptic curve correspond to the lifts of its Hodge filtration. The work is this diagram. For a general group there is more: the proof that the local model is flat over ℤₚ.
+
+**Paper or page:** [Local models of Shimura varieties, I. Geometry and combinatorics](https://arxiv.org/abs/1011.5551). It says: “We survey the theory of local models of Shimura varieties. In particular, we discuss their definition and illustrate it by examples.”
+
+**Sources:**
+
+- [P. Deligne and M. Rapoport, Les schémas de modules de courbes elliptiques, in Modular Functions of One Variable II, Lecture Notes in Mathematics 349, Springer, 1973](https://doi.org/10.1007/978-3-540-37855-6_4)
+- [U. Görtz, On the flatness of models of certain Shimura varieties of PEL-type, Math. Ann. 321 (2001)](https://doi.org/10.1007/s002080100250)
+- [G. Pappas and X. Zhu, Local models of Shimura varieties and a conjecture of Kottwitz, Invent. Math. 194 (2013)](https://doi.org/10.1007/s00222-012-0442-z)
+
+### The quasi-isogeny in a Rapoport–Zink space is what lets the space uniformize the supersingular locus
+
+**Remember:** A p-divisible group with a marking by a fixed one, where the marking is only an isogeny up to powers of p.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14G35 (Modular and Shimura varieties), 14L05, 11G18. arXiv math.NT, math.AG. Level 4: research.
+
+**Definition.** Let W be the ring of Witt vectors of the algebraic closure of 𝔽ₚ. A p-divisible group is a chain of finite commutative group schemes Gₙ of order p<sup>nh</sup>, where Gₙ is the kernel of multiplication by pⁿ on G<sub>n+1</sub>; the kernels E\[pⁿ\] on an elliptic curve E are an example. An isogeny is a surjective homomorphism with finite kernel, and a quasi-isogeny is an isogeny divided by a power of p. Fix a p-divisible group 𝕏 over the algebraic closure of 𝔽ₚ. The Rapoport–Zink space M of 𝕏 is the functor on W-algebras R in which p is nilpotent that sends R to the set of pairs (X, ρ) up to isomorphism: X is a p-divisible group over R, and ρ is a quasi-isogeny from 𝕏 to X, both taken over R/pR. Rapoport and Zink proved that M is a formal scheme over W. The group J of quasi-isogenies from 𝕏 to itself acts on M: g sends (X, ρ) to (X, ρ∘g⁻¹).
+
+**Problem.** Let E₀ be a supersingular elliptic curve over the algebraic closure of 𝔽ₚ (a curve with no point of order p), and let 𝕏 be its p-divisible group. Let Y be the modular curve over W with a level K<sup>p</sup> prime to p, small enough that Y is a scheme. Then the formal completion of Y along its supersingular points is isomorphic to the quotient Bˣ\\(M × GL₂(A<sub>f</sub><sup>p</sup>)/K<sup>p</sup>), where Bˣ acts on M as quasi-isogenies of 𝕏 and on GL₂(A<sub>f</sub><sup>p</sup>) because B is a matrix algebra at every prime other than p (Rapoport and Zink). Here B = End(E₀) ⊗ ℚ is the quaternion algebra over ℚ ramified at p and ∞, and A<sub>f</sub><sup>p</sup> is the ring of finite adeles away from p.
+
+**How the definition helps.** The quasi-isogeny in the definition is what gives a map from M to the modular curve. Take a pair (X, ρ) over R. A quasi-isogeny lifts in exactly one way from R/pR to R, and the Serre–Tate theorem says that to deform an elliptic curve is to deform its p-divisible group. Together they give exactly one elliptic curve E over R with p-divisible group X and a quasi-isogeny from E₀ to E that gives ρ (our own account). An element of GL₂(A<sub>f</sub><sup>p</sup>) adds the level structure away from p, and this gives a point of Y. Two pairs give the same point exactly when a quasi-isogeny from E₀ to itself, an element of Bˣ, maps one to the other. The map reaches every supersingular point because all supersingular curves are isogenous to E₀ (our own). With an isomorphism in place of ρ the space would have only one point in characteristic p, so it would describe the curve near one supersingular point at a time. The work is the theorem that M is a formal scheme, and the fact that a quasi-isogeny lifts in exactly one way.
+
+**Paper or page:** [Towards a theory of local Shimura varieties](https://arxiv.org/abs/1401.2849). It says: “Prime examples are the towers of rigid-analytic spaces defined by Rapoport-Zink spaces”
+
+**Sources:**
+
+- [M. Rapoport and Th. Zink, Period Spaces for p-divisible Groups, Annals of Mathematics Studies 141, Princeton University Press, 1996](https://doi.org/10.1515/9781400882601)
+
+### The reflex field of the Siegel datum is ℚ because its Hodge cocharacter is conjugate to a rational one
+
+**Remember:** If one cocharacter in the class is rational, the class is fixed by every automorphism.
+
+*True by definition. Confidence: medium.* MSC 14G35 (Modular and Shimura varieties), 11G18, 20G30. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let (G, X) be a Shimura datum, so each h in X is a homomorphism from ℂ<sup>×</sup>, viewed as a real algebraic group, to G(ℝ). The complex points of this real algebraic group are ℂ<sup>×</sup> × ℂ<sup>×</sup>, and h extends to a map h<sub>ℂ</sub> from ℂ<sup>×</sup> × ℂ<sup>×</sup> to G(ℂ). The Hodge cocharacter of h is μ<sub>h</sub>(z) = h<sub>ℂ</sub>(z, 1). The cocharacters μ<sub>h</sub> for h in X lie in one G(ℂ)-conjugacy class c(X). An automorphism σ of ℂ moves c(X) to a conjugacy class σc(X). The reflex field E(G, X) is the subfield of ℂ fixed by every σ with σc(X) = c(X). It is a number field.
+
+**Problem.** For the Siegel datum (GSp<sub>2g</sub>, ℋ<sup>±</sup>), whose Shimura varieties are moduli spaces of principally polarized abelian varieties, the reflex field is ℚ. For a torus T with one point h, the reflex field is the field of definition of μ<sub>h</sub> itself. For the torus of units of a CM field K with h given by a CM type Φ, this is the reflex field of (K, Φ).
+
+**How the definition helps.** The definition asks only about the conjugacy class of μ<sub>h</sub>, so one rational member of the class settles the question. For the Siegel datum, h makes the 2g-dimensional space H₁(A, ℚ) ⊗ ℂ a sum of the tangent space of A and its complex conjugate. In Deligne's convention μ<sub>h</sub>(z) acts as z on the first part and as 1 on the second (our own). In a symplectic basis this cocharacter is conjugate to z ↦ diag(z, …, z, 1, …, 1), with g entries z and g entries 1. With the other sign convention the entries z become z⁻¹; this changes nothing below (our own). That cocharacter is defined over ℚ, so every σ fixes its conjugacy class, and E = ℚ (our own). A torus is commutative, so a conjugacy class of cocharacters has one element, and E is the field of definition of μ<sub>h</sub> (our own). For the CM torus, μ<sub>h</sub> has exponent 1 at the embeddings in Φ and 0 at their conjugates, so σ sends the cocharacter of Φ to the cocharacter of σΦ, and E is the fixed field of the σ with σΦ = Φ (our own). The definition only names the field. The work is the theorem of Shimura and Deligne that the Shimura variety has a canonical model over E.
+
+**Wikipedia:** [Shimura variety](https://en.wikipedia.org/wiki/Shimura_variety). It says: “Each Shimura variety can be defined over a canonical number field E called the reflex field.”
+
+**Sources:**
+
+- [P. Deligne, Travaux de Shimura, Séminaire Bourbaki 1970/71, exposé 389, Lecture Notes in Mathematics 244, Springer, 1971, 123–165](https://doi.org/10.1007/BFb0058700)
+- [P. Deligne, Variétés de Shimura: interprétation modulaire, et techniques de construction de modèles canoniques, in Automorphic Forms, Representations and L-Functions, Proc. Sympos. Pure Math. 33, Part 2, AMS, 1979, 247–289](https://doi.org/10.1090/pspum/033.2/546620)
+
+### Twisted conjugacy classes define the Newton strata with no choice of basis: two strata on the modular curve
+
+**Remember:** Frobenius is a matrix up to twisted conjugacy, and the class is the Newton polygon.
+
+*True by definition. Confidence: medium.* MSC 14G35 (Modular and Shimura varieties), 11G18, 20G25. arXiv math.NT, math.AG. Level 4: research.
+
+**Definition.** Let L be the fraction field of the ring of Witt vectors of the algebraic closure of 𝔽ₚ, and let σ be its Frobenius map. For a reductive group G over ℚₚ, such as GLₙ, Kottwitz's set B(G) is the set G(L) up to twisted conjugacy: b and g·b·σ(g)⁻¹ are in the same class. For G = GLₙ, an element b gives the isocrystal (Lⁿ, bσ), a vector space with a σ-linear bijection, and twisted conjugate elements give isomorphic isocrystals. So B(GLₙ) is the set of isocrystals of dimension n up to isomorphism, which is the set of Newton polygons, the lists of n slopes. A point x of a Shimura variety modulo p has a class b(x) in B(G): the Frobenius map of the Dieudonné module of its abelian variety (a lattice over the Witt vectors with a Frobenius-linear map), written in a basis that respects the extra structure. The Newton stratum of b is the set of points x with b(x) = b.
+
+**Problem.** The modular curve modulo p, at a level prime to p, has exactly two Newton strata. The ordinary locus has slopes (0, 1); it is open and dense. The supersingular locus has slopes (1/2, 1/2); it is a finite set of points.
+
+**How the definition helps.** Twisted conjugacy is exactly a change of basis, so the class b(x) needs no choice and the strata are defined at once. Write the Frobenius map of the Dieudonné module M of the elliptic curve at x as bσ in a basis of M. Another basis, with change of basis matrix g, gives g·b·σ(g)⁻¹ (our own). The module M has rank 2 and M/FM has length 1. So the two slopes lie between 0 and 1 and add up to 1, and a slope with denominator r occurs a multiple of r times. This leaves (0, 1) and (1/2, 1/2), the ordinary and the supersingular curves (our own). The supersingular points are the zeros of the Hasse invariant, a section of a line bundle that is not zero, so they form a finite set. The work for GLₙ is the Dieudonné–Manin classification of isocrystals. For a general group it is Kottwitz's description of B(G), and the theorem of Rapoport and Richartz that the Newton strata are locally closed (our own account).
+
+**Paper or page:** [The geometry of Newton strata in the reduction modulo p of Shimura varieties of PEL type](https://arxiv.org/abs/1312.0490). It says: “In this paper we study the Newton stratification on the reduction of Shimura varieties of PEL type with hyperspecial level structure”
+
+**Sources:**
+
+- [R. E. Kottwitz, Isocrystals with additional structure. II, Compositio Math. 109 (1997)](https://doi.org/10.1023/A:1000102604688)
+
+### With only the characters z/z̄ and z̄/z on the tangent space, h(e<sup>πi/4</sup>) gives the complex structure in one line
+
+**Remember:** If z/z̄ is the only character, then a square root of i squares to −1.
+
+*True by definition. Confidence: medium.* MSC 14G35 (Modular and Shimura varieties), 14D07, 32M15. arXiv math.AG. Level 4: research.
+
+**Definition.** Let G be a reductive group over ℚ, such as GL₂, let h be an algebraic homomorphism from ℂ<sup>×</sup> to G(ℝ), and let 𝔤 be the Lie algebra of G. The group G acts on 𝔤 by conjugation, written Ad. A vector in 𝔤 ⊗ ℂ has Hodge type (p, q) if h(z) acts on it by z<sup>−p</sup>z̄<sup>−q</sup>. The first axiom of a Shimura datum says that only the types (−1, 1), (0, 0) and (1, −1) occur. So 𝔤 ⊗ ℂ = 𝔨 ⊕ 𝔭⁺ ⊕ 𝔭⁻, where h(z) acts trivially on 𝔨, by z/z̄ on 𝔭⁺, and by z̄/z on 𝔭⁻. Let X be the set of conjugates of h under G(ℝ). The real part of 𝔨 is the Lie algebra of the stabilizer of h, so the tangent space of X at h is the real part of 𝔭⁺ ⊕ 𝔭⁻.
+
+**Problem.** Let ζ = e<sup>πi/4</sup> and J = Ad h(ζ). Then J maps the real tangent space of X at h to itself and J² = −1. So J is a complex structure on this tangent space, with 𝔭⁺ as its i-eigenspace. The axiom is needed: on a direction of type (−2, 2), J² would be +1.
+
+**How the definition helps.** Each type acts by a single character, so the proof is arithmetic with ζ (our own). On 𝔭⁺ the element h(ζ) acts by ζ/ζ̄ = ζ² = i, and on 𝔭⁻ by −i. Since h(ζ) is a real point of G, J preserves the real tangent space, and J² = Ad h(i) acts by −1 on it (our own). On a vector of type (−2, 2), h(ζ) would act by ζ⁴ = −1, so J² would be +1 there (our own). The same axiom gives a second fact. The points of X put a Hodge structure on each representation V of G. A tangent direction of type (−1, 1) sends V<sup>p,q</sup> to V<sup>p−1,q+1</sup>, so it moves each step F<sup>p</sup> of the Hodge filtration only into F<sup>p−1</sup>. This is Griffiths transversality (our own). The work is to show that the rule J, given at each point of X, comes from complex coordinates on X. One proof sends h to its Hodge filtration and so places X in a flag variety, a complex manifold (our own account).
+
+**Wikipedia:** [Shimura variety](https://en.wikipedia.org/wiki/Shimura_variety). It says: “only weights (0,0), (1,−1), (−1,1) may occur in g<sub>ℂ</sub>”
+
+**Sources:**
+
+- [P. Deligne, Variétés de Shimura: interprétation modulaire, et techniques de construction de modèles canoniques, Proc. Sympos. Pure Math. 33, part 2, Amer. Math. Soc., 1979](https://doi.org/10.1090/pspum/033.2/546620)
 
 ### Bott–Chern forms restore character additivity
 
@@ -7247,6 +11314,25 @@ $$”
 - [B. Bhatt and P. Scholze, Prisms and prismatic cohomology, Annals of Mathematics 196 (2022)](https://doi.org/10.4007/annals.2022.196.3.5)
 - [B. Bhatt, M. Morrow and P. Scholze, Integral p-adic Hodge theory, Publications Mathématiques de l'IHÉS 128 (2018)](https://doi.org/10.1007/s10240-019-00102-z)
 
+### A space on which every étale cover splits is a profinite family of geometric points
+
+**Remember:** Every étale cover has a section, so nothing étale is left to see.
+
+*Makes the theorem clean to state or prove.* MSC 14G45 (Perfectoid spaces and mixed characteristic), 14G22, 14F20. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** A perfectoid space is an adic space that is covered by adic spectra Spa(R, R<sup>+</sup>) of perfectoid rings; these are complete topological rings in which, roughly, each element has a p-th root up to a small error. A perfectoid space X is strictly totally disconnected if it is quasi-compact and quasi-separated and every étale cover of X splits, that is, has a section. It is totally disconnected if the same holds for every open cover.
+
+**Problem.** A quasi-compact quasi-separated perfectoid space is strictly totally disconnected if and only if each connected component is of the form Spa(C, C<sup>+</sup>) with C an algebraically closed perfectoid field. Every affinoid perfectoid space X has an affinoid pro-étale surjective map X̃ → X from a strictly totally disconnected space X̃.
+
+**How the definition helps.** The definition is a splitting rule, so the cover is built to satisfy it. Take the inverse limit of all affinoid étale covers of X, and repeat this countably many times. An étale cover of the limit comes from a finite stage, and it splits at the next stage (Étale cohomology of diamonds, Lemma 7.18). For the components: a finite extension L of a perfectoid field K gives an étale cover of Spa(K, K<sup>+</sup>) with no section, so K must be algebraically closed (Proposition 7.16 there). The work is in two results of that paper: an étale map to an inverse limit of affinoid perfectoid spaces comes from a finite stage, and a totally disconnected space has components of the form Spa(K, K<sup>+</sup>).
+
+**Paper or page:** [Definition 9.1.6](https://doi.org/10.23943/princeton/9780691202082.001.0001), [Étale cohomology of diamonds, Lemma 7.18](https://arxiv.org/abs/1709.07343). It says: “for strictly totally disconnected spaces, one has in addition that K is algebraically closed; cf. \[Sch17, Lemma 7.3, Proposition 7.16\], and this property characterizes these spaces.”
+
+**Sources:**
+
+- [P. Scholze and J. Weinstein, Berkeley Lectures on p-adic Geometry, Annals of Mathematics Studies 207, Princeton University Press, 2020](https://doi.org/10.23943/princeton/9780691202082.001.0001)
+- [P. Scholze, Étale cohomology of diamonds, arXiv:1709.07343 (2017)](https://arxiv.org/abs/1709.07343)
+
 ### Almost modules make the integral structure sheaf acyclic on perfectoid spaces
 
 **Remember:** Ignore anything that the small ideal kills.
@@ -7302,6 +11388,27 @@ $$”
 
 - [L. Fargues and J.-M. Fontaine, Courbes et fibrés vectoriels en théorie de Hodge p-adique, Astérisque 406 (2018)](https://doi.org/10.24033/ast.1056)
 
+### Defined on the arc-site, effective motivic sheaves on X and on its tilt agree
+
+**Remember:** Tilting keeps the arc-site, so it keeps the motives.
+
+*True by definition. Confidence: medium.* MSC 14G45 (Perfectoid spaces and mixed characteristic), 14F42, 14G22. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Fix a prime p. An arc-stack is a sheaf of groupoids on Banach rings (complete normed rings) for the arc-topology, whose covers are the finite families of maps that are jointly surjective on Berkovich spectra. Let X be an arc-stack with \|p\| &lt; 1 everywhere. A perfectoid Banach ring B has a tilt B<sup>♭</sup>: the limit of B along x ↦ x<sup>p</sup>, made into a perfect ring of characteristic p. An untilt of a perfectoid ring R of characteristic p is a perfectoid ring B with an isomorphism B<sup>♭</sup> ≅ R. The tilt X<sup>♭</sup> is the arc-stack in characteristic p whose points over such an R are the pairs of an untilt B of R and a point of X over B. The paper uses X<sup>♭</sup> without a numbered definition; this wording, modelled on Scholze's diamonds, is our own.
+
+**Problem.** Let X be an arc-stack with \|p\| &lt; 1 everywhere, with tilt X<sup>♭</sup>. Then tilting gives an equivalence between the effective motivic sheaves on X and on X<sup>♭</sup>, and p is invertible in both categories. Effective motivic sheaves are the arc-sheaves of complexes that commute with filtered colimits of strictly totally disconnected Banach rings and take the same value on a ring and on the closed unit ball over it. For instance, the effective motivic sheaves over an algebraically closed field C of mixed characteristic and over C<sup>♭</sup> agree.
+
+**How the definition helps.** Effective motivic sheaves are sheaves on the arc-site, and tilting identifies the arc-site of X with the arc-site of X<sup>♭</sup>, so the two categories can differ only in what ball-invariance means. Under tilting, ball-invariance over X<sup>♭</sup> becomes invariance under the perfectoid ball over X, the ball with all p-power roots of the coordinate T adjoined, so the work is to compare the two balls. The map T ↦ T<sup>p</sup> of the ball has a trace map, and the trace divided by p splits the pullback on sections; this needs p to be invertible, which holds by Theorem 6.7. Going up the tower of p-th roots, invariance under the perfectoid ball then gives invariance under the ball. The equivalence of arc-sites rests on the tilting equivalence for perfectoid rings.
+
+**Wikipedia:** [Perfectoid space](https://en.wikipedia.org/wiki/Perfectoid_space). It says: “the tilting functor (-)<sup>♭</sup> induces an equivalence of categories between perfectoid spaces over K and perfectoid spaces over K<sup>♭</sup>”
+
+**Paper or page:** [Berkovich Motives, Proposition 6.8](https://arxiv.org/abs/2412.03382). It says: “The arc-sites are equivalent under tilting; thus, the only difference is a priori the condition of ball-invariance.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [A. Vezzani, A motivic version of the theorem of Fontaine and Wintenberger, Compos. Math. 155 (2019), 38–88](https://doi.org/10.1112/S0010437X18007595)
+
 ### Frobenius descent identifies sections with eigenvectors
 
 **Remember:** A twist turns a fixed-section condition into an eigenvalue condition.
@@ -7317,6 +11424,26 @@ $$”
 **nLab:** [Fargues-Fontaine curve](https://ncatlab.org/nlab/show/Fargues-Fontaine+curve). It says: “The (relative) Fargues-Fontaine curve $X<sub>S</sub>$ is then defined to be $Y<sub>S</sub>/\\phi<sub>S</sub><sup>{\\mathbb{Z}}$</sup>, where $\\phi<sub>S</sub>$ is the Frobenius on $S$.”
 
 **Sources:** none listed.
+
+### Motivic sheaves on a v-stack give, with torsion coefficients, the overconvergent étale sheaves
+
+**Remember:** The arc-topology forgets higher rank points, so its sheaves are overconvergent.
+
+*Makes the theorem clean to state or prove.* MSC 14G45 (Perfectoid spaces and mixed characteristic), 14F42, 14F20. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** A small v-stack is a stack on perfectoid spaces of characteristic p for the v-topology. A v-cover Spa(S, S<sup>+</sup>) → Spa(R, R<sup>+</sup>) must be surjective on all points, including the points given by valuations of higher rank (there is also a quasicompactness condition). The arc-topology on the same test objects asks for surjectivity only on the points of rank 1, so it has more covers. Each small v-stack X has a corresponding small arc-stack Y, its sheafification for the arc-topology. Motivic sheaves on X are taken to be motivic sheaves on Y, so the category attached to X is D<sub>mot</sub>(Y); Scholze's later paper on local Langlands writes it D<sub>mot</sub><sup>oc</sup>(X), for overconvergent.
+
+**Problem.** Let X be a small v-stack with corresponding small arc-stack Y, and let n be an integer prime to p. Then D<sub>mot</sub>(Y, ℤ/n) is the category D<sub>et</sub>(Y, ℤ/n) of étale sheaves, and it embeds fully faithfully into the category D<sub>et</sub>(X, ℤ/n) of étale sheaves on X. The image consists of the overconvergent sheaves: those whose fibre at each geometric point Spa(C, C<sup>+</sup>) of higher rank agrees with the stalk at its generic point Spa(C, O<sub>C</sub>). The embedding commutes with pullback, tensor products and pushforward along proper maps of finite cohomological dimension.
+
+**How the definition helps.** The map Spa(R, R°) → Spa(R, R<sup>+</sup>) is a cover for the arc-topology, where R° is the ring of power-bounded elements. So a sheaf on Y takes the same value on both spaces and cannot see the points of higher rank. This is why the image is the overconvergent part, and the definition through Y is what lets the comparison be stated. By descent the claim reduces to strictly totally disconnected X. There the functor is the inclusion of sheaves on the profinite set π<sub>0</sub> X into étale sheaves on X, which is taken from the theory of diamonds. The other input is the comparison of motivic sheaves with torsion coefficients and étale sheaves (our own pointer: Proposition 1.5 of the paper treats geometric points).
+
+**Paper or page:** [Berkovich Motives, Proposition 12.3](https://arxiv.org/abs/2412.03382). It says: “whose essential image consists of all overconvergent étale sheaves”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Proposition 12.3](https://arxiv.org/abs/2412.03382)
+- [P. Scholze, Étale cohomology of diamonds, arXiv:1709.07343 (2017)](https://arxiv.org/abs/1709.07343)
+- [P. Scholze, Geometrization of the local Langlands correspondence, motivically, arXiv:2501.07944, Section 2](https://arxiv.org/abs/2501.07944)
 
 ### Perfect prisms are the same thing as integral perfectoid rings
 
@@ -7862,6 +11989,25 @@ $$”
 
 **Sources:** none listed.
 
+### Clifford multiplication by a positive plane is a complex structure, which gives the Kuga–Satake abelian variety
+
+**Remember:** Two orthogonal unit vectors multiply to a square root of −1.
+
+*True by definition. Confidence: medium.* MSC 14J28 (K3 surfaces and Enriques surfaces), 11G18, 15A66. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let V be a rational vector space with a quadratic form q of signature (2, n): over ℝ it has 2 plus signs and n minus signs. Let X be the set of oriented planes P in V ⊗ ℝ on which q is positive definite. It is a complex manifold of dimension n. The orthogonal Shimura variety belongs to X and to the group GSpin(V), an extension of the special orthogonal group of q by the scalars. A point P of X is the same as a Hodge structure of weight 2 on V in which the part of type (2, 0) is the line spanned by e₁ + ie₂, for an oriented orthonormal basis e₁, e₂ of P. The second cohomology of a K3 surface, cut down by a polarization, gives such a structure with n = 19. The Clifford algebra C(V) is the algebra generated by V with the relations v·v = q(v). It has dimension 2<sup>n+2</sup>. For a point P, put J = e₁e₂ in C(V ⊗ ℝ). For a lattice L in V, the Kuga–Satake variety of P is the quotient of C(V ⊗ ℝ) by the ring generated by L, with the complex structure of left multiplication by J. Kuga and Satake used the even part C⁺(V), spanned by products of an even number of vectors; it gives a variety of half the dimension, and the full algebra gives a variety isogenous to the square of it.
+
+**Problem.** The element J satisfies J² = −1, and it does not depend on the choice of the oriented orthonormal basis of P. So the Kuga–Satake variety is a complex torus of dimension 2<sup>n+1</sup>, and it is an abelian variety (Kuga and Satake, 1967). The construction embeds the datum of GSpin(V) in the Siegel datum of the vector space C(V), so the orthogonal Shimura variety is of Hodge type. For a polarized K3 surface it gives an abelian variety of dimension 2<sup>20</sup>.
+
+**How the definition helps.** The relations of the Clifford algebra give e₁e₂ = −e₂e₁ and e₁² = e₂² = 1. So J² = e₁e₂e₁e₂ = −e₁²e₂² = −1, in one line. A rotation of the basis by an angle θ multiplies e₁e₂ by cos²θ + sin²θ = 1, so J depends only on P (our own). Left multiplication by an element g of GSpin(V) commutes with right multiplication and takes the complex structure of P to the complex structure of the plane gP, so the construction respects the group (our own). The work is the polarization: one needs an alternating form on C(V), built from the trace and a fixed element of C(V), and its positivity uses the signature (2, n) (our own). The construction goes through the Hodge structure, not through equations, so it is hard to control over number fields and modulo primes. Deligne did this and used the Kuga–Satake variety to prove the Weil conjectures for K3 surfaces from the known case of abelian varieties.
+
+**Paper or page:** [Kuga-Satake varieties and the Hodge conjecture](https://arxiv.org/abs/math/9903146). It says: “Kuga-Satake varieties are abelian varieties associated to certain weight two Hodge structures, for example the second cohomology group of a K3 surface.”
+
+**Sources:**
+
+- [M. Kuga and I. Satake, Abelian varieties attached to polarized K3-surfaces, Mathematische Annalen 169 (1967), 239–242](https://doi.org/10.1007/BF01399540)
+- [P. Deligne, La conjecture de Weil pour les surfaces K3, Inventiones Mathematicae 15 (1972), 206–226](https://doi.org/10.1007/BF01404126)
+
 ### Translation-invariant line bundles make Fourier–Mukai turn convolution into tensor product
 
 **Remember:** Line bundles that split over addition make the transform split convolutions.
@@ -7880,6 +12026,25 @@ $$”
 
 - [Shigeru Mukai, Duality between D(X) and D(X̂) with its application to Picard sheaves, Nagoya Mathematical Journal 81 (1981) 153–175](https://doi.org/10.1017/S002776300001922X)
 
+### Defined as a moduli space, the Siegel modular variety is a variety over ℚ of dimension g(g+1)/2
+
+**Remember:** A moduli problem stated over ℚ gives a space over ℚ.
+
+*True by definition.* MSC 14K10 (Algebraic moduli of abelian varieties, classification), 11G18, 14G35. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Fix integers g ≥ 1 and N ≥ 3. The Siegel modular variety A<sub>g,N</sub> is the moduli space of triples (A, λ, α). Here A is an abelian variety of dimension g. The principal polarization λ is an isomorphism from A to its dual abelian variety that comes from an ample line bundle. The level N structure α is an isomorphism from (ℤ/N)<sup>2g</sup> to the group A\[N\] of points that N kills, and it must take the standard alternating form to the Weil pairing for some choice of a primitive Nth root of unity. The other definition is analytic: the quotient Γ(N)\\ℍ<sub>g</sub>. Here the Siegel upper half-space ℍ<sub>g</sub> is the set of symmetric g × g complex matrices with positive definite imaginary part, and Γ(N) is the group of matrices in Sp<sub>2g</sub>(ℤ) that are congruent to the identity modulo N.
+
+**Problem.** The moduli space A<sub>g,N</sub> is a smooth quasi-projective variety over ℚ of dimension g(g+1)/2 (Mumford). Its complex points form a disjoint union of φ(N) copies of Γ(N)\\ℍ<sub>g</sub>. They are also the points of the Shimura variety of the similitude group GSp<sub>2g</sub> at the level of the matrices with entries in the profinite integers that are congruent to the identity modulo N. For g = 1 this is the modular curve of full level N.
+
+**How the definition helps.** The moduli problem speaks only of abelian varieties, polarizations and points of order N. These make sense over every field of characteristic 0. So the space that solves the problem is defined over ℚ by definition, and a point with coordinates in a number field F is a triple defined over F (our own). The analytic quotient is only a complex manifold. To find equations over ℚ for it directly, one needs modular forms with rational Fourier coefficients (our own). The dimension is the number of entries of a symmetric matrix. The work is in three theorems. Mumford's geometric invariant theory shows that the moduli space exists as a quasi-projective variety. For N ≥ 3 a triple has no automorphism except the identity, so the space carries a universal family. Deformation theory shows that the space is smooth, because the deformations of a principally polarized abelian variety form a smooth space of dimension g(g+1)/2. The classical theory of period matrices identifies the complex points with the analytic quotients.
+
+**Wikipedia:** [Siegel modular variety](https://en.wikipedia.org/wiki/Siegel_modular_variety), [Moduli of abelian varieties](https://en.wikipedia.org/wiki/Moduli_of_abelian_varieties). It says: “The Siegel modular variety A<sub>g</sub>(n), which parametrize principally polarized abelian varieties of dimension g with a level n-structure, arises as the quotient of the Siegel upper half-space by the action of the principal congruence subgroup of level n of a symplectic group.”
+
+**Sources:**
+
+- [D. Mumford, J. Fogarty and F. Kirwan, Geometric Invariant Theory, 3rd edition, Ergebnisse der Mathematik und ihrer Grenzgebiete 34, Springer, 1994](https://doi.org/10.1007/978-3-642-57916-5)
+- [C. L. Siegel, Symplectic geometry, American Journal of Mathematics 65 (1943), 1–86](https://doi.org/10.2307/2371774)
+
 ### Néron models survive smooth pullback
 
 **Remember:** Smooth tests over the new base are smooth tests over the old one.
@@ -7897,6 +12062,44 @@ $$”
 **Sources:**
 
 - [Néron models of Jacobians over bases of arbitrary dimension](https://arxiv.org/abs/2103.06917v3)
+
+### The canonical lift is the split lift, so every endomorphism of an ordinary elliptic curve lifts to it
+
+**Remember:** Lift the connected part and the étale part separately, and do not glue them.
+
+*True by definition. Confidence: medium.* MSC 14K15 (Arithmetic ground fields for abelian varieties), 11G15, 14D15. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let k be a perfect field of characteristic p and let W be its ring of Witt vectors (the p-adic integers when k has p elements). Let E₀ be an ordinary elliptic curve over k: over the algebraic closure it has p points of order dividing p. The p-divisible group of E₀ is the system of the kernels of multiplication by pⁿ, taken as group schemes. It is the product of a connected part and an étale part. A lift of E₀ is an elliptic curve over W whose reduction modulo p is E₀. The canonical lift is the one lift whose p-divisible group is also the product of a connected part and an étale part. The same definition works for an ordinary abelian variety.
+
+**Problem.** Every endomorphism of E₀ lifts in exactly one way to an endomorphism of the canonical lift E, so End(E) = End(E₀). When k is finite, the Frobenius endomorphism of E₀ lifts. So E is an elliptic curve in characteristic 0 with complex multiplication: its endomorphism ring is larger than ℤ.
+
+**How the definition helps.** The Serre–Tate theorem says that to lift an endomorphism of E₀ it is enough to lift it on the p-divisible group, and the split form of the canonical lift makes that automatic. An endomorphism of the p-divisible group of E₀ maps the connected part to itself and the étale part to itself, so it is a pair of endomorphisms (our own account). Each part has exactly one lift to W, and a homomorphism between étale groups lifts in exactly one way. The same holds for the connected part, which is dual to an étale group (our own). So the pair lifts to the product, which is the p-divisible group of E. A lift that is not split does not allow this: a general endomorphism does not respect the gluing (our own). The work is the Serre–Tate theorem, which gives the lifts modulo each power of p. One then passes from these lifts to a variety over W. For an elliptic curve this step is easy, and in higher dimension it uses that a polarization lifts too (our own).
+
+**Paper or page:** [Serre-Tate theory for Calabi-Yau varieties](https://arxiv.org/abs/1807.11295). It says: “Classical Serre-Tate theory describes deformations of ordinary abelian varieties. It implies that every such variety has a canonical lift to characteristic zero”
+
+**Sources:**
+
+- [N. Katz, Serre–Tate local moduli, in Surfaces Algébriques, Lecture Notes in Mathematics 868, Springer, 1981](https://doi.org/10.1007/BFb0090648)
+- [W. Messing, The crystals associated to Barsotti–Tate groups: with applications to abelian schemes, Lecture Notes in Mathematics 264, Springer, 1972](https://doi.org/10.1007/BFb0058301)
+
+### A quasi-isogeny of height 0 is an isomorphism, so the Rapoport–Zink space of a formal group is copies of the Lubin–Tate space
+
+**Remember:** One power series ring in h − 1 variables for each integer.
+
+*True by definition. Confidence: medium.* MSC 14L05 (Formal groups, p-divisible groups), 11S31, 14D15. arXiv math.NT, math.AG. Level 4: research.
+
+**Definition.** Let H be a formal group of dimension 1 and height h over the algebraic closure k of 𝔽ₚ: a group law given by a power series in two variables, in which multiplication by p is g(x<sup>q</sup>) with q = pʰ, for a power series g with a nonzero linear term. Let W be the ring of Witt vectors of k, a complete ring with residue field k in which p generates the maximal ideal. A deformation of H to a complete local ring R with residue field k is a formal group over R with an isomorphism from its reduction to H. The Lubin–Tate space of H is the functor of deformations up to isomorphisms that respect this identification. The Rapoport–Zink space of H is larger: it classifies formal groups X with a quasi-isogeny ρ from H to the reduction of X modulo p, that is, an isogeny divided by a power of p. The height of ρ is the integer i such that ρ has degree pⁱ.
+
+**Problem.** The Lubin–Tate space is represented by the power series ring W\[\[t₁, …, t<sub>h−1</sub>\]\] in h − 1 variables: the deformations of H to R correspond to the (h − 1)-tuples of elements of the maximal ideal of R (Lubin and Tate). The Rapoport–Zink space of H is a disjoint union of copies of the Lubin–Tate space, one for each integer i: the copy i holds the pairs (X, ρ) with ρ of height i. For h = 2 and H the formal group of a supersingular elliptic curve, W\[\[t\]\] is the completed local ring of the modular curve, at a level prime to p, at that curve.
+
+**How the definition helps.** A quasi-isogeny of height 0 between two copies of H is an isomorphism, and this turns the larger space into copies of the smaller one. The quasi-isogenies from H to itself are the nonzero elements of a division algebra D over ℚₚ. The height is a valuation on D, and the elements of height 0 are the units of its maximal order, which are the automorphisms of H (our own account, after Rapoport and Zink). Take a pair (X, ρ) with ρ of height i, and compose ρ with a fixed element g of D of height −i. Over k every formal group of dimension 1 and height h is isomorphic to H, so over k the composite ρ∘g is a quasi-isogeny of height 0 between copies of H, and so an isomorphism. A quasi-isogeny over R/pR is fixed by what it does over k, so (X, ρ∘g) is a deformation of H (our own). For h = 2 the Serre–Tate theorem adds that to deform a supersingular elliptic curve is to deform its formal group (our own). The work is the theorem of Lubin and Tate: nothing obstructs the deformations of H, and the first-order deformations form a space of dimension h − 1.
+
+**Paper or page:** [The rigid analytic period mapping, Lubin-Tate space, and stable homotopy theory](https://arxiv.org/abs/math/9401220). It says: “The geometry of the Lubin-Tate space of deformations of a formal group is studied via an étale, rigid analytic map from the deformation space to projective space.”
+
+**Sources:**
+
+- [J. Lubin and J. Tate, Formal moduli for one-parameter formal Lie groups, Bull. Soc. Math. France 94 (1966)](https://doi.org/10.24033/bsmf.1633)
+- [M. Rapoport and Th. Zink, Period Spaces for p-divisible Groups, Annals of Mathematics Studies 141, Princeton University Press, 1996](https://doi.org/10.1515/9781400882601)
 
 ### Cartier duality for Gestalten is a perfect duality with no finiteness condition
 
@@ -8391,3 +12594,23 @@ $$”
 **Sources:**
 
 - [Commelin, Habegger and Huber, Exponential periods and o-minimality](https://aif.centre-mersenne.org/articles/10.5802/aif.3801/)
+
+### Tropicalizations are finite pictures of the analytification, and their inverse limit recovers it
+
+**Remember:** Each embedding gives a shadow, and all shadows together give the space.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14T20 (Geometric aspects of tropical varieties), 14G22. arXiv math.AG. Level 4: research.
+
+**Definition.** Let K be a field with a nonarchimedean valuation v, and let X be a subvariety of the torus (K<sup>×</sup>)<sup>n</sup>. Suppose first that K is algebraically closed and that the values of v are dense in ℝ. The tropicalization Trop(X) is the closure in ℝ<sup>n</sup> of the set of points (v(x<sub>1</sub>), …, v(x<sub>n</sub>)) for (x<sub>1</sub>, …, x<sub>n</sub>) in X. For a general K, first extend K to such a field. Payne's extended tropicalization does the same for a subvariety of a toric variety, where a coordinate may be 0 and v(0) = ∞.
+
+**Problem.** Let X be a quasiprojective variety over a nonarchimedean field. The Berkovich analytification of X is naturally homeomorphic to the inverse limit of the extended tropicalizations of X, one for each embedding of X in a quasiprojective toric variety.
+
+**How the definition helps.** A point x of the analytification is a seminorm, so it gives a size ‖f‖<sub>x</sub> to every function f. An embedding with coordinates f<sub>1</sub>, …, f<sub>n</sub> sends x to the point (−log‖f<sub>1</sub>‖<sub>x</sub>, …, −log‖f<sub>n</sub>‖<sub>x</sub>), and the image of this continuous map is the tropicalization (our own description; the abstract does not give it). So each tropicalization is a picture of the analytification that keeps the sizes of finitely many functions. A seminorm is the list of the sizes of all functions, so the theorem can be stated: all pictures together recover the space. That the embeddings are embeddings in quasiprojective toric varieties is our own reading of the abstract. The work is to show that the map to the inverse limit is a homeomorphism, and to define tropicalization where a coordinate is 0.
+
+**Wikipedia:** [Tropical geometry](https://en.wikipedia.org/wiki/Tropical_geometry). It says: “By acting coordinate-wise, v defines a map from the algebraic torus (K<sup>×</sup>)<sup>n</sup> to ℝ<sup>n</sup>.”
+
+**Paper or page:** [Analytification is the limit of all tropicalizations, abstract](https://arxiv.org/abs/0805.1916). It says: “the analytification of a quasprojective variety over a nonarchimedean field is naturally homeomorphic to the inverse limit of the tropicalizations of its quasiprojective embeddings.”
+
+**Sources:**
+
+- [S. Payne, Analytification is the limit of all tropicalizations, Math. Res. Lett. 16 (2009), no. 3, 543–556](https://doi.org/10.4310/MRL.2009.v16.n3.a13)

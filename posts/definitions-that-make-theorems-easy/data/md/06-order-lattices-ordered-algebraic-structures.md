@@ -1345,6 +1345,25 @@
 
 **Sources:** none listed.
 
+### Coherence excludes pointless frames: every coherent frame has enough points
+
+**Remember:** Separate two elements by a compact element, then by a prime filter of compact elements.
+
+*Rules out counterexamples.* MSC 06D22 (Frames, locales), 18F70. arXiv math.CT, math.GN. Level 3: graduate.
+
+**Definition.** A frame is a lattice in which every family has a join and finite meets distribute over arbitrary joins: a ∧ ⋁bᵢ = ⋁(a ∧ bᵢ). An element c is compact if c ≤ ⋁bᵢ implies that c lies below the join of finitely many of the bᵢ. A frame is coherent if every element is a join of compact elements and the compact elements are closed under finite meets, including the empty meet ⊤ (Recollection 2.21). A point of a frame F is a map F → {0, 1} that keeps finite meets and all joins.
+
+**Problem.** Every coherent frame F is spatial: it is isomorphic to the frame of open sets of its space of points, where a corresponds to the set of points p with p(a) = 1. The space of points is spectral: quasi-compact and sober (every irreducible closed set has a unique generic point), with a basis of quasi-compact open sets closed under finite intersections.
+
+**How the definition helps.** The compact elements form a distributive lattice, and coherence reduces the problem to them. To separate a ≰ b by a point, first pick a compact c ≤ a with c ≰ b. The prime ideal theorem (a filter and an ideal that do not meet are separated by a prime filter; it uses Zorn's lemma) gives a prime filter P of compact elements that contains c and no compact element below b; a prime filter contains a join only if it contains one of its parts. Set p(x) = 1 when x lies above some element of P (our own). Then p keeps finite meets because compact elements are closed under meets, and keeps joins because a compact element below a join lies below a finite join of compact elements and P is prime (our own). Coherence is needed: the regular open sets of the real line (open sets equal to the interior of their closure) form a frame with no points, since a point would choose nested dyadic intervals shrinking to a real number t, yet the join of all intervals that miss t is the whole line (our own).
+
+**Wikipedia:** [Spectral space](https://en.wikipedia.org/wiki/Spectral_space). It says: “X is a T₀ space whose locale of open sets is coherent (and every coherent locale comes from a unique spectral space in this way).”
+
+**Sources:**
+
+- [M. Dickmann, N. Schwartz and M. Tressl, Spectral Spaces, New Mathematical Monographs 35, Cambridge University Press, 2019](https://doi.org/10.1017/9781316543870)
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+
 ### Completely prime filters make every frame spectrum sober
 
 **Remember:** An irreducible closed set tells you which opens its point lies in.
@@ -1362,6 +1381,24 @@
 **Paper or page:** [Spectrum of Locale as Completely Prime Filters is Sober Space](https://proofwiki.org/wiki/Spectrum_of_Locale_as_Completely_Prime_Filters_is_Sober_Space). It says: “Then: Sp(L) is a sober space.”
 
 **Sources:** none listed.
+
+### Distributivity is exactly what makes the ideals of a lattice form a frame
+
+**Remember:** A join of two ideals is reached in one finite step, so distributivity of the lattice is all that is needed.
+
+*Rules out counterexamples.* MSC 06D22 (Frames, locales), 06B10, 06D05. arXiv math.CT, math.GN. Level 3: graduate.
+
+**Definition.** A lattice is a partially ordered set with a least element ⊥, a greatest element ⊤, and, for any two elements, a join a ∨ b (least upper bound) and a meet a ∧ b (greatest lower bound). It is distributive if a ∧ (b ∨ c) = (a ∧ b) ∨ (a ∧ c) always holds. An ideal of a lattice L is a subset that contains ⊥, contains every element below one of its members, and contains a ∨ b whenever it contains a and b (Definition 4.6). The ideals, ordered by inclusion, form Idl(L).
+
+**Problem.** Idl(L) is a frame, a lattice in which every family has a join and a ∧ ⋁bᵢ = ⋁(a ∧ bᵢ), exactly when L is distributive. The five-element diamond M₃ (a bottom, a top and three incomparable elements between them) is not distributive. Every ideal of M₃ is principal, that is, all elements below one element, so Idl(M₃) ≅ M₃ is not a frame.
+
+**How the definition helps.** The meet of two ideals is their intersection. The join of ideals J and J′ is the set of elements below some j ∨ j′ with j in J and j′ in J′ (our own). Let x lie in an ideal I and below j ∨ j′. Then x = (x ∧ j) ∨ (x ∧ j′) by distributivity, and x ∧ j and x ∧ j′ lie in I ∩ J and I ∩ J′, so x lies in (I ∩ J) ∨ (I ∩ J′) (our own). A join of any family of ideals is the directed union of the joins of its finite subfamilies, and meeting with I commutes with directed unions, as the quote requires. Conversely, a ↦ ↓a, the set of elements below a, preserves ∧ and ∨, so a failure of distributivity in L shows up in Idl(L) (our own). The only work is the join of two ideals.
+
+**Wikipedia:** [Complete Heyting algebra](https://en.wikipedia.org/wiki/Complete_Heyting_algebra). It says: “P is a distributive lattice, i.e., for all x, y and z in P, we have x ∧ (y ∨ z) = (x ∧ y) ∨ (x ∧ z) and the meet operations (x∧·) are Scott continuous (i.e., preserve the suprema of directed sets) for all x in P.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
 
 ### Double negation gives the smallest dense sublocale
 
@@ -1444,6 +1481,43 @@
 **Sources:**
 
 - [On a Generalization of Heyting Algebras II](https://arxiv.org/abs/2409.10642v1)
+
+### Defining the Hochster dual by the opposite lattice makes it an involution that reverses specialization
+
+**Remember:** Turn the lattice of compact open sets upside down, and the closure order turns upside down too.
+
+*True by definition.* MSC 06D50 (Lattices and duality), 54H10, 18F70. arXiv math.GN, math.AC. Level 3: graduate.
+
+**Definition.** A spectral space is a quasi-compact space (every open cover has a finite subcover) that is sober (every nonempty closed set that is not the union of two smaller closed sets is the closure of exactly one point) and whose quasi-compact open sets form a basis closed under finite intersections. Let X be one, and let L be its lattice of quasi-compact open sets. The Hochster dual X<sup>∨</sup> has the same points as X, and the complements of the quasi-compact open sets of X form a basis of its open sets. In lattice terms, X<sup>∨</sup> is the space of the opposite lattice Lᵒᵖ, which has the same elements with the order reversed (Recollection 4.8).
+
+**Problem.** X<sup>∨</sup> is a spectral space, its quasi-compact open sets are exactly the complements of the quasi-compact open sets of X, and the dual of X<sup>∨</sup> is X. A point x lies in the closure of y in X<sup>∨</sup> exactly when y lies in the closure of x in X. For the spectrum of a discrete valuation ring, with generic point η and closed point s, the dual has s open and η closed.
+
+**How the definition helps.** Defining the dual through Lᵒᵖ reduces everything to lattices. Reversing the order twice gives L back, so the dual of the dual is X by definition (our own). A prime filter of Lᵒᵖ is a prime ideal of L, the complement of a prime filter of L, so the two spaces have the same points (our own). With the points of X as the prime filters F of L, the open set of a ∈ L is {F : a ∈ F} in X and {F : a ∉ F} in X<sup>∨</sup>, as the quote shows. So x lies in the closure of y in X when the prime filter of x lies inside that of y, and in X<sup>∨</sup> when the reverse holds (our own). With the topological definition one must prove directly that X<sup>∨</sup> is sober and spectral; here the work is Stone's theorem that the quasi-compact open sets of the space of a lattice are exactly its basic open sets.
+
+**Wikipedia:** [Duality theory for distributive lattices](https://en.wikipedia.org/wiki/Duality_theory_for_distributive_lattices). It says: “Similarly, if φ₋(a) = {x∈ X : a ∉ x} and τ₋ denotes the topology generated by {φ₋(a) : a∈ L}, then (X,τ₋) is also a spectral space.”
+
+**Sources:**
+
+- [M. Hochster, Prime ideal structure in commutative rings, Trans. Amer. Math. Soc. 142 (1969)](https://doi.org/10.1090/s0002-9947-1969-0251026-x)
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+
+### Points as two-valued lattice maps make Stone's map a lattice map onto the compact open sets
+
+**Remember:** A lattice is the lattice of compact open sets of its space of prime filters.
+
+*True by definition.* MSC 06D50 (Lattices and duality), 06D05, 54H10. arXiv math.GN, math.CT. Level 3: graduate.
+
+**Definition.** Let L be a distributive lattice with least element 0 and greatest element 1. A prime filter of L is a subset F that contains 1 but not 0, contains every element above one of its members, contains a ∧ b when it contains a and b, and contains a or b when it contains a ∨ b. Equivalently, F is the set of elements that a lattice map L → {0, 1} sends to 1. The spectrum Spec(L) is the set of prime filters, with the sets U(a) = {F : a ∈ F} as a basis of open sets.
+
+**Problem.** (Stone) The map a ↦ U(a) is an isomorphism of lattices from L onto the lattice of quasi-compact open subsets of Spec(L), and Spec(L) is a spectral space (quasi-compact and sober, with the quasi-compact open sets a basis closed under finite intersections). Quasi-compact means that every open cover has a finite subcover; sober means that every irreducible closed set is the closure of one point. For the three-element chain 0 &lt; m &lt; 1, Spec(L) is the Sierpiński space: two points, one of them open.
+
+**How the definition helps.** A lattice map to {0, 1} keeps ∧ and ∨, so U(a ∧ b) = U(a) ∩ U(b), U(a ∨ b) = U(a) ∪ U(b), U(0) = ∅ and U(1) = Spec(L) directly from the definition (our own). The work is two uses of the prime ideal theorem (if a filter and an ideal do not meet, some prime filter contains the filter and misses the ideal; it uses Zorn's lemma) (our own). If a ≰ b, the elements above a and the elements below b do not meet, so some prime filter contains a and not b; hence a ↦ U(a) is one-to-one. If U(a) is covered by sets U(bᵢ), then a lies below a finite join of the bᵢ, since otherwise the theorem gives a prime filter that contains a and no bᵢ; hence each U(a) is quasi-compact, and the quasi-compact open sets are the finite unions of basic sets, which are basic again. Sobriety is a direct check (our own).
+
+**Wikipedia:** [Duality theory for distributive lattices](https://en.wikipedia.org/wiki/Duality_theory_for_distributive_lattices). It says: “The map φ₊ is a lattice isomorphism from L onto the lattice of all compact open subsets of (X,τ₊).”
+
+**Sources:**
+
+- [M. H. Stone, Topological representations of distributive lattices and Brouwerian logics, Časopis pro pěstování matematiky a fysiky 67 (1938)](https://doi.org/10.21136/cpmf.1938.124080)
 
 ### The Priestley separation axiom gives a duality for distributive lattices
 

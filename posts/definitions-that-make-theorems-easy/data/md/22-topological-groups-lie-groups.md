@@ -647,6 +647,25 @@
 
 - [B. Bekka, P. de la Harpe, A. Valette, Kazhdan's Property (T), Cambridge University Press, 2008](https://doi.org/10.1017/CBO9780511542749)
 
+### A positive complex structure J makes conjugation by J a Cartan involution of the symplectic group
+
+**Remember:** An involution is Cartan when twisting complex conjugation by it gives a compact group.
+
+*True by definition. Confidence: medium.* MSC 22E15 (General properties and structure of real Lie groups), 20G20, 32M15. arXiv math.GR, math.AG. Level 3: graduate.
+
+**Definition.** Let G be a group of real matrices that polynomial equations define, such as SL<sub>n</sub>(ℝ) or a symplectic group. Let G(ℂ) be the group of complex matrices that satisfy the same equations, and write ḡ for the complex conjugate of g. An involution θ of G is an automorphism that polynomials define and that has θ∘θ equal to the identity. It is a Cartan involution if the group of all g in G(ℂ) with θ(ḡ) = g is compact. For SL<sub>n</sub>(ℝ), the map that sends g to the inverse of its transpose is a Cartan involution, and the compact group is SU(n). On the Lie algebra this map sends X to −Xᵀ.
+
+**Problem.** Let ψ be a symplectic form on a real vector space V, and let J be a linear map with J² = −1, ψ(Jx, Jy) = ψ(x, y) and ψ(x, Jx) &gt; 0 for x ≠ 0. Then the map that sends g to JgJ⁻¹ is a Cartan involution of the symplectic group Sp(ψ). So the group of symplectic maps that commute with J is compact. For V = ℝ², ψ(x, y) = x₁y₂ − x₂y₁ and J with rows (0, −1), (1, 0), this involution of SL₂(ℝ) sends g to the inverse of its transpose, and the compact group is SO(2).
+
+**How the definition helps.** By the definition, the task is to show that the group K of all g in Sp(ψ)(ℂ) with JḡJ⁻¹ = g is compact. Extend ψ to a complex bilinear form on V ⊗ ℂ and put H(x, y) = ψ(x, Jȳ). Then H is a Hermitian form, and H(a + ib, a + ib) = ψ(a, Ja) + ψ(b, Jb), so H is positive definite. For g in K we have gJ = Jḡ, so H(gx, gy) = ψ(gx, gJȳ) = H(x, y). So K is a closed subgroup of the unitary group of H, and it is compact (our own proof). The real matrices in K are the symplectic maps that commute with J. This proof is complete. The general theory gives more: any two Cartan involutions of a semisimple group, a group with no normal connected commutative subgroup, are conjugate, and the real points fixed by a Cartan involution form a maximal compact subgroup. One axiom of a Shimura datum asks that conjugation by h(i) is a Cartan involution of the adjoint group, the quotient of the group by its center.
+
+**Wikipedia:** [Shimura variety](https://en.wikipedia.org/wiki/Shimura_variety). It says: “The adjoint action of h(i) induces a Cartan involution on the adjoint group of G<sub>ℝ</sub>.”
+
+**Sources:**
+
+- [P. Deligne, Variétés de Shimura: interprétation modulaire, et techniques de construction de modèles canoniques, Proc. Sympos. Pure Math. 33, part 2, Amer. Math. Soc., 1979](https://doi.org/10.1090/pspum/033.2/546620)
+- [S. Helgason, Differential Geometry, Lie Groups, and Symmetric Spaces, Graduate Studies in Mathematics 34, Amer. Math. Soc., 2001](https://doi.org/10.1090/gsm/034)
+
 ### Allowing immersed Lie subgroups makes every Lie subalgebra come from a subgroup
 
 **Remember:** Let subgroups wind densely, and every subalgebra gets its subgroup.
@@ -1228,6 +1247,26 @@
 **Sources:**
 
 - [G. A. Margulis, Discrete Subgroups of Semisimple Lie Groups (1991)](https://doi.org/10.1007/978-3-642-51445-6)
+
+### The compact dual has the same invariant forms, so its cohomology sits inside every compact quotient, as the trivial representation in Matsushima's formula
+
+**Remember:** Invariant forms on the symmetric space are the cohomology of its compact dual.
+
+*True by definition. Confidence: medium.* MSC 22E40 (Discrete subgroups of Lie groups), 11F75, 22E46. arXiv math.RT, math.DG. Level 4: research.
+
+**Definition.** Let G be a connected semisimple Lie group with finite centre, K a maximal compact subgroup, and X = G/K its symmetric space. Write the Lie algebra as 𝔤 = 𝔨 ⊕ 𝔭, where 𝔨 is the Lie algebra of K and 𝔭 is its orthogonal complement for the Killing form. The compact dual X<sub>u</sub> is the compact symmetric space G<sub>u</sub>/K, where G<sub>u</sub> is a compact group with Lie algebra 𝔨 ⊕ i𝔭. For the hyperbolic plane SL₂(ℝ)/SO(2), the compact dual is the sphere S² = SU(2)/SO(2). Matsushima's formula, for a discrete torsion-free subgroup Γ with Γ\\G compact, writes H<sup>i</sup>(Γ\\X; ℂ) as the direct sum over the irreducible unitary representations π of G of m(π) copies of the relative Lie algebra cohomology H<sup>i</sup>(𝔤, K; π), where m(π) is the multiplicity of π in L²(Γ\\G).
+
+**Problem.** Let Γ be a discrete torsion-free subgroup of G such that Γ\\G is compact. Then the G-invariant differential forms on X give an injective map from H<sup>i</sup>(X<sub>u</sub>; ℂ) to H<sup>i</sup>(Γ\\X; ℂ), so the Betti numbers satisfy b<sub>i</sub>(Γ\\X) ≥ b<sub>i</sub>(X<sub>u</sub>). For a compact Riemann surface of genus g ≥ 2, the compact dual S² gives the classes in degrees 0 and 2. The other 2g dimensions of H¹ come from the two discrete series representations of weight 2, each with multiplicity g.
+
+**How the definition helps.** By definition X and X<sub>u</sub> share K and 𝔭, so they have the same invariant forms: the K-invariant alternating forms on 𝔭 (our own). On X<sub>u</sub> these forms compute H<sup>\*</sup>(X<sub>u</sub>; ℂ), by a theorem of Cartan. On X they are closed, and they pass to Γ\\X. In Matsushima's formula they are the summand of the trivial representation: the constant functions lie in L²(Γ\\G) because Γ\\G is compact, they have multiplicity one, and for the trivial representation the relative complex is the space of these forms with differential zero (our own). A direct summand injects, so H<sup>\*</sup>(X<sub>u</sub>; ℂ) injects (our own). The injection also follows from Hodge theory, since invariant forms are harmonic on the compact manifold Γ\\X (our own). The work is Matsushima's formula, which decomposes the harmonic forms on Γ\\X by the decomposition of L²(Γ\\G). The genus count checks it: the multiplicity of each discrete series of weight 2 is the dimension g of the space of holomorphic differentials (our own).
+
+**Wikipedia:** [Matsushima's formula](https://en.wikipedia.org/wiki/Matsushima%27s_formula). It says: “Matsushima's formula, introduced by Matsushima (1967), is a formula for the Betti numbers of a quotient of a symmetric space G/H by a discrete group, in terms of unitary representations of the group G.”
+
+**Paper or page:** [Non-vanishing cohomology classes in uniform lattices of SO(n,ℍ) and automorphic representations](https://arxiv.org/abs/1610.01368). It says: “the Matsushima homomorphism H\*(X<sub>u</sub>; ℂ)→H\*(X<sub>Γ</sub>;ℂ), where X<sub>u</sub>=SO(2n)/U(n) is the compact dual of X”
+
+**Sources:**
+
+- [Y. Matsushima, A formula for the Betti numbers of compact locally symmetric Riemannian manifolds, Journal of Differential Geometry 1 (1967) 99–109](https://doi.org/10.4310/jdg/1214427883)
 
 ### Locally smooth cochains let Lie group cohomology see all central extensions
 
