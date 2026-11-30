@@ -12,9 +12,19 @@ This page takes the method of [the Tampines food essay](/essays/tampines-food/) 
 
 ## Find a place
 
-Search all 12,116 places here. Sort by Google rating to see the highest-rated branches first. For places with the same stars, the one with more reviews comes first. Places without a recorded rating appear last. Open a place for its sources and dish prices.
+Search the directory by name, town or cuisine. The default review score gives more weight to a high average supported by many reviews. Open a place for the original stars, its price sources and the meaning of its score.
 
-::figure kind=sgfood alt="Search and sort Singapore food places by Google rating, value for money or backing." caption="Prices are in October 2026 dollars. Value and backing rank ranges cover the middle 80% of model draws among the 3,817 eligible places. Choose a town for its local ranges."
+::figure kind=sgfood alt="Search Singapore food places by review score, Google stars, value for money or backing." caption="Published menu prices show the item, date and any additional charges. Prices from the original fit are in October 2026 dollars. Historical value and backing ranges cover the middle 80% of draws among the eligible places."
+
+### How the review score works
+
+Two branches can both show 4.8. A small branch may have had an unusually good run. A branch with thousands of reviews has less sampling uncertainty, provided those reviews represent independent experiences. The score is a conservative lower bound on the branch’s mean posted stars. Equal displayed scores share a band. A higher score need not mean the two branches differ.
+
+Stars run from one to five. Even with an exact mean of 4.8, the low-star tail is unknown. One possible history is 80% five-star and 20% four-star reviews. Another is 95% five-star and 5% one-star reviews. The average is identical. The detail for each branch gives an upper limit on the share of one- or two-star reviews compatible with its score. A branch can earn four stars or more on average and still disappoint some diners.
+
+The calculation starts at the lower edge of the rounding interval (4.75 for a displayed 4.8). It rescales stars to [0, 1] and inverts Hoeffding’s one-sided relative-entropy bound. For a rescaled average x and n reviews, solve for q below x such that n × D(x ∥ q) = log(12,116 / 0.05), where D is binary relative entropy. The displayed score is 1 + 4q, rounded down to a hundredth. The adjustment uses the full study cohort even after you filter by town or cuisine. This protects against singling out the luckiest branch after searching the directory. A missing count leaves the branch unscored. [Hoeffding’s original paper](https://doi.org/10.1080/01621459.1963.10500830)
+
+The simultaneous 95% bound assumes fixed review counts, independent reviews within a branch, and an ordinary rounded average from the same reviews. For scores with a common floor L, each one- or two-star review contributes at least three stars of shortfall from five, so the low-star share is at most (5 − L) / 3. Both bounds describe the review process represented by the snapshot. A change of chef, selective posting or a burst of correlated reviews can affect what happens next. The stress-test control lets four or ten reviews count as one to show how the ordering changes under less information. Those two settings are sensitivity assumptions.
 
 **Backing** comes from 1,122 guides by 6 outlets, plus Michelin's 2026 Bib Gourmands and stars. A guide is an article that names at least three places with addresses. Each outlet gets one vote per place it could cover, however many of its guides name the place. An outlet could cover a place when one of its guides names a place of the same kind in the same town.
 

@@ -1,4 +1,5 @@
 // The Singapore food directory combines both price cohorts and loads each town’s dishes on demand.
+import { floorBand, reviewFloor } from "../review-score.ts";
 import { applyCss } from "../css.ts";
 
 // One place of ranked.json. scripts/singapore-food/page.py writes the same order.
@@ -43,6 +44,7 @@ interface Row {
   sampleIssue?: [string, string];
   ranked?: Ranked;
   rating?: Rating;
+  reviewScore?: number;
   words: string;
 }
 
@@ -167,7 +169,7 @@ async function wire(figure: HTMLElement): Promise<void> {
   };
   const townCount = count((r) => r.town);
   const cuisineCount = count((r) => r.cuisine);
-  const sort = choice([["rating", "Google rating"], ["value", "Value for money"], ["backing", "Backing"]]);
+  const sort = choice([["evidence", "Review score"], ["rating", "Google stars"], ["value", "Value for money"], ["backing", "Backing"]]);
   if (!ratings) sort.value = "value";
   const town = choice([["", `All of Singapore (${rows.length.toLocaleString("en-US")})`], ...data.towns.map((t, i): [string, string] => [String(i), `${t} (${townCount.get(i) ?? 0})`]).filter(([i]) => (townCount.get(Number(i)) ?? 0) > 0)]);
   const kind = choice([["", "All kinds"], ["h", "Hawker and coffee shop"], ["r", "Restaurant"], ["c", "Cafe"], ["f", "Fast food"]]);
@@ -183,6 +185,18 @@ async function wire(figure: HTMLElement): Promise<void> {
   const tools = document.createElement("div");
   tools.className = "sgf-tools";
   tools.append(field("Sort by", sort), field("Town", town), field("Kind", kind), field("Cuisine", cuisine), field("Minimum price", floor), field("Maximum price", budget));
+  const family = data.places.length + rest.length;
+  const dependence = choice([["1", "Count each review"], ["4", "Stress test · 1 per 4"], ["10", "Stress test · 1 per 10"]]);
+  const dependenceField = field("Review assumptions", dependence);
+  tools.append(dependenceField);
+  function scoreReviews(): void {
+    for (const row of rows) {
+      const rating = row.rating;
+      const bound = rating && reviewFloor(rating.stars, rating.reviews, family, Number(dependence.value));
+      row.reviewScore = bound === undefined ? undefined : floorBand(bound);
+    }
+  }
+  scoreReviews();
   const shown = document.createElement("p");
   shown.className = "food-pick";
   shown.setAttribute("aria-live", "polite");
@@ -232,6 +246,11 @@ async function wire(figure: HTMLElement): Promise<void> {
     const rating = row.rating;
     const reviews = rating?.reviews == null ? "" : ` · ${rating.reviews.toLocaleString("en-US")} reviews`;
     let ratingLine = rating ? `Google ${rating.stars.toFixed(1)}/5${reviews}` : ratings ? "No Google rating recorded" : "Rating unavailable";
+    if (sort.value === "evidence") {
+      score = row.reviewScore?.toFixed(2) ?? "—";
+      label = row.reviewScore === undefined ? "Insufficient review data" : `Conservative review score ${score} out of five`;
+      track = "";
+    }
     if (sort.value === "rating") {
       score = rating ? `${rating.stars.toFixed(1)} ★` : "—";
       label = ratingLine;
@@ -252,6 +271,10 @@ async function wire(figure: HTMLElement): Promise<void> {
     const p = row.ranked;
     const names = namedBy(row.named);
     const lines = [names.length > 0 ? `Named in guides by ${esc(list(names))}.` : "No guide in the study names it. It is here because an article gives its address."];
+    if (sort.value === "evidence" && row.reviewScore !== undefined) {
+      const maxLowPercent = Math.min(100, Math.ceil(100 * (5 - row.reviewScore) / 3));
+      lines.push(`Conservative score ${row.reviewScore.toFixed(2)}/5. At this floor, at most ${maxLowPercent}% of posted ratings could be one or two stars under the model. The actual share is unknown. <a href="#how-the-review-score-works">How the review score works</a>.`);
+    }
     if (row.rating) {
       const rating = row.rating;
       lines.push(`<a href="${esc(rating.url)}" rel="noopener">Google rating source</a> · Singapore ${esc(rating.postal)}${rating.sourceDate ? ` · source dated ${esc(rating.sourceDate)}` : ""}${rating.checked ? ` · source checked ${esc(rating.checked)}` : ""}.`);
@@ -300,6 +323,7 @@ async function wire(figure: HTMLElement): Promise<void> {
   let limit = PAGE;
   function draw(reset: boolean): void {
     if (reset) limit = PAGE;
+    dependenceField.hidden = sort.value !== "evidence";
     const words = clean(search.value).split(" ").filter((w) => w !== "");
     const byValue = sort.value === "value";
     const cap = Number(budget.value || 0);
@@ -310,7 +334,9 @@ async function wire(figure: HTMLElement): Promise<void> {
     const lead = (row: Row): number => (row.ranked ? (byValue ? row.ranked[25] : row.ranked[26]) : 0);
     found.sort((a, b) => {
       let order: number;
-      if (sort.value === "rating") {
+      if (sort.value === "evidence") {
+        order = (b.reviewScore ?? -1) - (a.reviewScore ?? -1);
+      } else if (sort.value === "rating") {
         order = (b.rating?.stars ?? -1) - (a.rating?.stars ?? -1)
           || (b.rating?.reviews ?? -1) - (a.rating?.reviews ?? -1);
       } else if (byValue) {
@@ -328,6 +354,7 @@ async function wire(figure: HTMLElement): Promise<void> {
     const rated = found.filter((row) => row.rating).length.toLocaleString("en-US");
     const scope = town.value === "" ? "Singapore" : data.towns[Number(town.value)];
     const hint = !ratings ? "Google ratings could not be loaded. Reload to retry."
+      : sort.value === "evidence" ? `${found.filter(r => r.reviewScore !== undefined).length.toLocaleString("en-US")} with a score. Highest lower bound first. Equal scores are listed alphabetically.`
       : sort.value === "backing" ? "Highest backing percentile first."
       : sort.value === "rating" ? `${rated} with a Google rating. Ties show the most reviewed first.`
       : `Rank ranges cover 80% of model draws among eligible places in ${scope}.`;
@@ -339,6 +366,7 @@ async function wire(figure: HTMLElement): Promise<void> {
     clearTimeout(typing);
     typing = setTimeout(() => draw(true), 120);
   });
+  dependence.addEventListener("change", () => { scoreReviews(); draw(true); });
   for (const select of [sort, town, kind, cuisine, budget, floor]) select.addEventListener("change", () => draw(true));
   more.addEventListener("click", () => {
     limit += PAGE;
