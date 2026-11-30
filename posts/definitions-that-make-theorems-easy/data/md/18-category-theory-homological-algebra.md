@@ -66,6 +66,40 @@
 
 **Sources:** none listed.
 
+### A one-sided inverse of either map splits a short exact sequence of modules as a direct sum
+
+**Remember:** A split sequence is the direct sum sequence A → A ⊕ C → C in disguise.
+
+*True by definition.* MSC 18E10 (Abelian categories, Grothendieck categories), 16D10, 20E22. arXiv math.AC, math.CT. Level 2: later undergraduate.
+
+**Definition.** A short exact sequence of modules 0 → A → B → C → 0 has maps f : A → B and g : B → C, with f one-to-one, g onto, and the image of f equal to the kernel of g. It splits if an isomorphism B ≅ A ⊕ C turns f into the inclusion a ↦ (a, 0) and g into the projection (a, c) ↦ c. A left splitting is a map t : B → A with tf = id. A right splitting is a map s : C → B with gs = id.
+
+**Problem.** The splitting lemma: for a short exact sequence of modules over any ring, three conditions are equivalent. The sequence splits; it has a left splitting; it has a right splitting. The sequence 0 → ℤ → ℤ → ℤ/2 → 0, with first map multiplication by 2, does not split. For groups that are not abelian, a right splitting gives only a semidirect product. Let A₃ be the subgroup of order 3 in the symmetric group S₃. Then 1 → A₃ → S₃ → ℤ/2 → 1 has a right splitting, but S₃ is not A₃ × ℤ/2.
+
+**How the definition helps.** One map in one direction is easier to find than an isomorphism, and the lemma says that it is enough. Given s, write b = (b − sg(b)) + sg(b). The first term lies in the kernel of g, which is f(A). The second lies in s(C). The two submodules meet only in 0, because gs = id. So B = f(A) ⊕ s(C). Given t, write b = ft(b) + (b − ft(b)), and the same argument gives B = f(A) ⊕ ker t (our own account). No step is hard; the work is to find a splitting. In the example every map ℤ/2 → ℤ is zero, so there is no s. For groups the proof fails at one point: s(C) need not be a normal subgroup, which the quote says.
+
+**Wikipedia:** [Splitting lemma](https://en.wikipedia.org/wiki/Splitting_lemma). It says: “However, if a short exact sequence of groups is right split (2.), then it need not be left split or a direct sum (neither 1. nor 3. follows): the problem is that the image of the right splitting need not be normal.”
+
+**Paper or page:** [Homological Algebra, Lemma 12.5.10](https://stacks.math.columbia.edu/tag/010G). It says: “Given a morphism π : B → A left inverse to A → B, there exists a unique s : C → B such that (s, π) splits the short exact sequence as in Definition 12.5.9.”
+
+**Sources:** none listed.
+
+### Along a short exact sequence, dimensions add and orders multiply
+
+**Remember:** At each place the image of the map coming in equals the kernel of the map going out.
+
+*True by definition.* MSC 18E10 (Abelian categories, Grothendieck categories), 16D10. arXiv math.AC, math.CT. Level 2: later undergraduate.
+
+**Definition.** A sequence of modules and module maps … → A → B → C → … is exact at B if the image of A → B equals the kernel of B → C. It is exact if it is exact at every place. A short exact sequence is an exact sequence 0 → A → B → C → 0. With f : A → B and g : B → C, this says three things: f is one-to-one, g is onto, and the image of f is the kernel of g. So f(A) ≅ A is a submodule of B, and C ≅ B/f(A).
+
+**Problem.** Let 0 → A → B → C → 0 be a short exact sequence. For finite-dimensional vector spaces, dim B = dim A + dim C. For finite abelian groups, \|B\| = \|A\| · \|C\|. More generally, let 0 → V₁ → V₂ → … → Vₙ → 0 be an exact sequence of finite-dimensional vector spaces. Then the alternating sum dim V₁ − dim V₂ + dim V₃ − … is zero.
+
+**How the definition helps.** A short exact sequence is a submodule and its quotient written on one line. So the count is the first isomorphism theorem: the rank–nullity theorem gives the dimensions, and Lagrange's theorem gives the orders (our own account). For the long sequence, let Kᵢ be the image of Vᵢ₋₁ → Vᵢ. Exactness makes each 0 → Kᵢ → Vᵢ → Kᵢ₊₁ → 0 a short exact sequence. So dim Vᵢ = dim Kᵢ + dim Kᵢ₊₁, and the alternating sum cancels in pairs (our own). The quote gives the general form: the length of a module, the number of steps in a longest chain of submodules, adds along short exact sequences. No step is hard. These counts cannot recover B from A and C: both ℤ/4 and ℤ/2 ⊕ ℤ/2 sit in a short exact sequence between two copies of ℤ/2.
+
+**Wikipedia:** [Length of a module](https://en.wikipedia.org/wiki/Length_of_a_module), [Exact sequence](https://en.wikipedia.org/wiki/Exact_sequence). It says: “Suppose 0 → L → M → N → 0 is a short exact sequence of R-modules. Then M has finite length if and only if L and N have finite length, and we have length<sub>R</sub>(M) = length<sub>R</sub>(L) + length<sub>R</sub>(N)”
+
+**Sources:** none listed.
+
 ### Defining Ext¹ by extensions makes its vanishing detect projective modules
 
 **Remember:** If every extension of A splits, then every surjection onto A splits.
@@ -81,6 +115,25 @@
 **Wikipedia:** [Ext functor](https://en.wikipedia.org/wiki/Ext_functor). It says: “An extension of A by B is called split if it is equivalent to the trivial extension”
 
 **Sources:** none listed.
+
+### A bounded chain complex and its homology have the same alternating sum of dimensions
+
+**Remember:** Two boundary maps in a row give zero, so every boundary is a cycle, and homology is cycles modulo boundaries.
+
+*True by definition. Confidence: medium.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 55U15. arXiv math.AT, math.KT. Level 2: later undergraduate.
+
+**Definition.** A chain complex C is a sequence of modules Cₙ, one for each integer n, with maps ∂ : Cₙ → Cₙ₋₁, called boundary maps, such that ∂∂ = 0. A cycle is an element of the kernel Zₙ of ∂ on Cₙ. A boundary is an element of the image Bₙ of ∂ : Cₙ₊₁ → Cₙ. Since ∂∂ = 0, every boundary is a cycle. The n-th homology group is Hₙ(C) = Zₙ/Bₙ. The complex is bounded if only finitely many Cₙ are nonzero.
+
+**Problem.** Let C be a bounded chain complex of finite-dimensional vector spaces over a field k. Then the alternating sum of the numbers dim Cₙ equals the alternating sum of the numbers dim Hₙ(C). Both sums give the n-th term the sign (−1)ⁿ. Example: the boundary of a triangle has 3 vertices and 3 edges, so its complex is k³ → k³. Its homology has dimension 1 in degree 0 and in degree 1, and 3 − 3 = 1 − 1.
+
+**How the definition helps.** The definition cuts each Cₙ into pieces that can be counted. The rank–nullity theorem for ∂ on Cₙ gives dim Cₙ = dim Zₙ + dim Bₙ₋₁. The definition of homology gives dim Zₙ = dim Hₙ(C) + dim Bₙ. So dim Cₙ = dim Hₙ(C) + dim Bₙ + dim Bₙ₋₁. In the alternating sum each dim Bₙ appears twice with opposite signs, so the boundaries cancel (our own account). The common value is the Euler characteristic of the quote. No step is hard. The work is in the uses. For a finite cell complex, a space glued from finitely many discs, the left side counts cells. One must prove separately that the homology depends only on the space. Then V − E + F is the same for every way to cut a surface into cells (our own).
+
+**Wikipedia:** [Euler characteristic](https://en.wikipedia.org/wiki/Euler_characteristic), [Chain complex](https://en.wikipedia.org/wiki/Chain_complex). It says: “More generally, one can define the Euler characteristic of any chain complex to be the alternating sum of the ranks of the homology groups of the chain complex, assuming that all these ranks are finite and only finitely many are non-zero.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+- [C. A. Weibel, An Introduction to Homological Algebra, Cambridge Studies in Advanced Mathematics 38, Cambridge University Press, 1994](https://doi.org/10.1017/CBO9781139644136)
 
 ### Defining split exactness by direct sums makes exact vector-space complexes contractible
 
@@ -132,6 +185,24 @@
 **How the definition helps.** The terminal graph has one vertex and its chosen loop (our own). A map to G chooses the vertex image, and preservation of chosen loops forces its edge image (our own). Every vertex gives such a map (our own).
 
 **nLab:** [reflexive graph](https://ncatlab.org/nlab/show/reflexive+graph). It says: “One advantage of RefGph is that the set of vertices of a reflexive quiver G is representable: it is naturally isomorphic to hom(1,G).”
+
+**Sources:** none listed.
+
+### Hom out of a module is left exact and the tensor product is right exact, and neither is exact in general
+
+**Remember:** Left exact keeps the 0 on the left of a short exact sequence, right exact keeps the 0 on the right, and exact keeps both.
+
+*True by definition.* MSC 18A22 (Special properties of functors (faithful, full, etc.)), 18E10, 16D40. arXiv math.CT, math.AC. Level 3: graduate.
+
+**Definition.** A sequence of modules is exact if at each place the image of the map coming in equals the kernel of the map going out. Let F be an additive functor between categories of modules: it sends modules to modules and maps to maps, and it keeps composites, identity maps and sums of maps. F is left exact if for every short exact sequence 0 → A → B → C → 0 the sequence 0 → F(A) → F(B) → F(C) is exact. F is right exact if F(A) → F(B) → F(C) → 0 is exact. F is exact if it is both.
+
+**Problem.** For every module M over a commutative ring, the functor Hom(M, −) is left exact and the functor M ⊗ − is right exact. Neither is exact in general. Take M = ℤ/2 and the sequence 0 → ℤ → ℤ → ℤ/2 → 0, with first map multiplication by 2. The map from Hom(ℤ/2, ℤ) = 0 to Hom(ℤ/2, ℤ/2) = ℤ/2 is not onto. The map ℤ/2 ⊗ ℤ → ℤ/2 ⊗ ℤ is zero on ℤ/2, so it is not one-to-one.
+
+**How the definition helps.** The definitions name exactly what survives. Left exactness of Hom(M, −) restates what a kernel is: a map M → B whose composite to C is zero is the same as a map M → A (our own account). Right exactness of M ⊗ − needs no work with tensors. Maps M ⊗ B → N match maps B → Hom(M, N). So for every N the sequence 0 → Hom(M ⊗ C, N) → Hom(M ⊗ B, N) → Hom(M ⊗ A, N) is exact, and this implies that M ⊗ A → M ⊗ B → M ⊗ C → 0 is exact (our own). The quote gives the general rule for adjoint functors. The work moves to the question of when the lost 0 comes back. Hom(M, −) is exact exactly when M is projective. M ⊗ − is exact exactly when M is flat, which is the definition of a flat module. Ext and Tor measure what is lost.
+
+**Wikipedia:** [Exact functor](https://en.wikipedia.org/wiki/Exact_functor). It says: “Left and right exact functors are ubiquitous mainly because of the following fact: if the functor F is left adjoint to G, then F is right exact and G is left exact.”
+
+**Paper or page:** [Homological Algebra, Lemma 12.7.2](https://stacks.math.columbia.edu/tag/010N). It says: “F is left exact if and only if for every short exact sequence 0 → A → B → C → 0 the sequence 0 → F(A) → F(B) → F(C) is exact.”
 
 **Sources:** none listed.
 
@@ -1388,6 +1459,26 @@
 
 - [A. Grothendieck, Sur quelques points d'algèbre homologique, Tôhoku Math. J. 9 (1957) 119–221](https://doi.org/10.2748/tmj/1178244839)
 
+### A map of pairs that is a homology isomorphism on the spaces and on the subspaces is one on the pairs
+
+**Remember:** In a ladder with two exact rows of five terms, if the four outer vertical maps are isomorphisms, then the middle one is an isomorphism.
+
+*True by definition.* MSC 18E10 (Abelian categories, Grothendieck categories), 55N10. arXiv math.AT, math.CT. Level 3: graduate.
+
+**Definition.** A sequence of modules is exact if at each place the image of the map coming in equals the kernel of the map going out. The five lemma is about a commutative diagram with exact rows A₁ → A₂ → A₃ → A₄ → A₅ and B₁ → B₂ → B₃ → B₄ → B₅ and vertical maps fᵢ : Aᵢ → Bᵢ. It says: if f₂ and f₄ are isomorphisms, f₁ is onto and f₅ is one-to-one, then f₃ is an isomorphism.
+
+**Problem.** For a space X and a subspace A, the relative homology Hₙ(X, A) is the homology of the singular chains of X, the formal sums of maps of simplices into X, modulo those of A. Let f : X → Y be a map that sends A into a subspace B of Y. If f induces isomorphisms Hₙ(X) → Hₙ(Y) and Hₙ(A) → Hₙ(B) for all n, then it induces isomorphisms Hₙ(X, A) → Hₙ(Y, B) for all n. More generally, if two of the three families of maps are isomorphisms, so is the third.
+
+**How the definition helps.** The lemma turns the theorem into bookkeeping. Each pair has a long exact sequence … → Hₙ(A) → Hₙ(X) → Hₙ(X, A) → Hₙ₋₁(A) → Hₙ₋₁(X) → …, and f maps the sequence of (X, A) to that of (Y, B) by a commutative ladder. Take five terms with Hₙ(X, A) in the middle. The four outer maps are isomorphisms, so the lemma applies (our own account). The lemma is two short diagram chases. The map f₃ is one-to-one if f₂ and f₄ are one-to-one and f₁ is onto. It is onto if f₂ and f₄ are onto and f₅ is one-to-one. The work is to have a map between the two rows at all. Without one, isomorphic outer terms prove nothing: ℤ/4 and ℤ/2 ⊕ ℤ/2 both sit between two copies of ℤ/2.
+
+**Wikipedia:** [Five lemma](https://en.wikipedia.org/wiki/Five_lemma). It says: “The five lemma states that, if the rows are exact, m and p are isomorphisms, l is an epimorphism, and q is a monomorphism, then n is also an isomorphism.”
+
+**Paper or page:** [Homological Algebra, Lemma 12.5.20](https://stacks.math.columbia.edu/tag/05QB). It says: “If β, δ are isomorphisms, ϵ is injective, and α is surjective then γ is an isomorphism.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
 ### A reflective embedding into modules makes every Grothendieck category complete
 
 **Remember:** Reflective inside modules, so limits come from modules.
@@ -2098,6 +2189,26 @@
 
 - [The Stacks Project, Sites Modules, Lemma 18.19.2.](https://stacks.math.columbia.edu/tag/03DI)
 
+### Global sections of an exact sequence of sheaves are only left exact: on the punctured plane the function z has no logarithm
+
+**Remember:** A sequence of sheaves is exact when it is exact on every stalk; a surjection of sheaves lifts sections near each point, not on the whole space.
+
+*True by definition.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 55N30, 32C35. arXiv math.AT, math.CV. Level 3: graduate.
+
+**Definition.** A sheaf A of abelian groups on a space X gives a group A(U) of sections for each open set U, and sections that agree on overlaps glue in exactly one way. Its stalk A<sub>x</sub> at a point x is the group of germs: sections near x, counted as equal when they agree near x. A sequence of sheaves A → B → C is exact if A<sub>x</sub> → B<sub>x</sub> → C<sub>x</sub> is exact for every x: the image of the first map is the kernel of the second.
+
+**Problem.** For an exact sequence 0 → A → B → C → 0 of sheaves of abelian groups, the sequence 0 → A(X) → B(X) → C(X) is exact, but the last map need not be onto. On X = ℂ ∖ {0}, let 𝒪 be the sheaf of holomorphic functions, 𝒪<sup>×</sup> the sheaf of holomorphic functions without zeros under multiplication, and ℤ the sheaf of locally constant integer functions. The sequence 0 → ℤ → 𝒪 → 𝒪<sup>×</sup> → 0, with n ↦ 2πin and f ↦ exp(f), is exact. The function z in 𝒪<sup>×</sup>(X) is not exp(f) for any f in 𝒪(X).
+
+**How the definition helps.** Exactness on stalks is the definition that makes the exponential sequence exact. On a disc, a holomorphic function without zeros has a logarithm, so exp is onto on every stalk. If exp(f) = 1, then f is locally a constant in 2πiℤ. Left exactness uses only gluing. A section of B that maps to 0 in C comes from A near each point. These local sections agree on overlaps because A → B is injective, so they glue (our own account). The function z has no logarithm on X: if z = exp(f), then f′ = 1/z, but the integral of 1/z around the unit circle is 2πi and not 0 (our own). The work moves to sheaf cohomology, where H¹(X, A) measures the failure of B(X) → C(X) to be onto.
+
+**Wikipedia:** [Exponential sheaf sequence](https://en.wikipedia.org/wiki/Exponential_sheaf_sequence). It says: “The exponential mapping here is not always a surjective map on sections; this can be seen for example when M is a punctured disk in the complex plane. The exponential map is surjective on the stalks: Given a germ g of an holomorphic function at a point P such that g(P) ≠ 0, one can take the logarithm of g in a neighborhood of P.”
+
+**Paper or page:** [Sheaves of Modules, Lemma 17.3.1](https://stacks.math.columbia.edu/tag/01AG). It says: “Moreover a complex ℱ → 𝒢 → ℋ is exact at 𝒢 if and only if for all x ∈ X the complex ℱ<sub>x</sub> → 𝒢<sub>x</sub> → ℋ<sub>x</sub> is exact at 𝒢<sub>x</sub>.”
+
+**Sources:**
+
+- [G. E. Bredon, Sheaf Theory, second edition, Graduate Texts in Mathematics, Springer, 1997](https://doi.org/10.1007/978-1-4612-0647-7)
+
 ### Inverse image defined as a left adjoint makes inverse images compose
 
 **Remember:** Direct images compose, so their left adjoints compose in reverse order.
@@ -2224,6 +2335,26 @@
 
 - [A. Vistoli, Notes on Grothendieck topologies, fibered categories and descent theory, arXiv:math/0412512](https://arxiv.org/abs/math/0412512)
 - [G. Laumon and L. Moret-Bailly, Champs algébriques, Springer, 2000](https://doi.org/10.1007/978-3-540-24899-6)
+
+### The stalk of an inverse image sheaf at x is the stalk at f(x), so the inverse image functor is exact
+
+**Remember:** The direct image takes sections over preimages; the inverse image is its left adjoint, and its stalk at x is the stalk at f(x).
+
+*True by definition.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 54B40, 55N30. arXiv math.AT, math.AG. Level 3: graduate.
+
+**Definition.** Let f : X → Y be a continuous map. A sheaf gives a set of sections for each open set, and sections that agree on overlaps glue in exactly one way. The stalk at a point is the set of germs: sections near the point, counted as equal when they agree near it. The direct image of a sheaf F on X is the sheaf f<sub>\*</sub>F on Y with (f<sub>\*</sub>F)(V) = F(f⁻¹(V)). The inverse image f⁻¹G of a sheaf G on Y is the sheaf associated with the presheaf that sends U to the direct limit of G(V) over the open sets V that contain f(U). The associated sheaf is the nearest sheaf to a presheaf, and it has the same stalks. Maps f⁻¹G → F are the same as maps G → f<sub>\*</sub>F.
+
+**Problem.** For every point x of X, the stalk of f⁻¹G at x is the stalk of G at f(x). So f⁻¹ sends exact sequences of sheaves of abelian groups to exact sequences. The functor f<sub>\*</sub> is only left exact. For the map from X to a point, the inverse image of a set A is the constant sheaf with value A, and the direct image of F is the set F(X) of global sections.
+
+**How the definition helps.** The definition of f⁻¹ uses the open sets around f(U). As U shrinks to x, these become the open sets around f(x), so the presheaf has the stalk of G at f(x). The associated sheaf has the same stalk. A sequence of sheaves is exact exactly when it is exact on all stalks, so f⁻¹ is exact. The work is the associated sheaf, and it is needed: for the map to a point, the presheaf gives the set A to every open set, and that is not a sheaf. The direct image is not exact, because for the map to a point it takes global sections (our own).
+
+**Wikipedia:** [Inverse image functor](https://en.wikipedia.org/wiki/Inverse_image_functor), [Direct image functor](https://en.wikipedia.org/wiki/Direct_image_functor). It says: “While f⁻¹ is more complicated to define than f<sub>\*</sub>, the stalks are easier to compute: given a point x ∈ X, one has (f⁻¹𝒢)<sub>x</sub> ≅ 𝒢<sub>f(x)</sub>. f⁻¹ is an exact functor, as can be seen by the above calculation of the stalks.”
+
+**Paper or page:** [Sheaves on Spaces, Lemma 6.21.5](https://stacks.math.columbia.edu/tag/008H), [Sheaves on Spaces, Lemma 6.21.8](https://stacks.math.columbia.edu/tag/008K), [Sheaves of Modules, Lemma 17.3.3](https://stacks.math.columbia.edu/tag/01AJ). It says: “Let x ∈ X. Let 𝒢 be a sheaf of sets on Y. There is a canonical bijection of stalks (f⁻¹𝒢)<sub>x</sub> = 𝒢<sub>f(x)</sub>.”
+
+**Sources:**
+
+- [B. Iversen, Cohomology of Sheaves, Universitext, Springer, 1986](https://doi.org/10.1007/978-3-642-82783-9)
 
 ### Defining K₀ of triangulated categories by triangles makes shifts negate classes
 
@@ -2542,6 +2673,44 @@
 
 - [B. Banaschewski, G. Bruns, Categorical characterization of the MacNeille completion, Archiv der Mathematik 18 (1967) 369–377](https://doi.org/10.1007/BF01898828)
 
+### A left exact functor is exact exactly when its first right derived functor is zero
+
+**Remember:** Apply the functor to an injective resolution and take cohomology; for a left derived functor, use a projective resolution and take homology.
+
+*True by definition.* MSC 18G10 (Resolutions; derived functors (category-theoretic aspects)), 13D07. arXiv math.CT, math.KT. Level 3: graduate.
+
+**Definition.** An additive functor F from modules over a ring to abelian groups is left exact if it sends each exact sequence 0 → A → B → C to an exact sequence 0 → F(A) → F(B) → F(C). A module I is injective if every map from a submodule of a module M to I extends to M. An injective resolution of X is an exact sequence 0 → X → I⁰ → I¹ → ⋯ in which every Iⁿ is injective. The right derived functor RⁿF(X) is the cohomology, kernel modulo image, at F(Iⁿ) of the complex 0 → F(I⁰) → F(I¹) → ⋯. The left derived functors LₙG of a right exact functor G use a resolution ⋯ → P₁ → P₀ → X → 0 by projective modules, the direct summands of free modules, and take homology.
+
+**Problem.** The functor R⁰F is naturally isomorphic to F. Each short exact sequence 0 → A → B → C → 0 gives a long exact sequence 0 → F(A) → F(B) → F(C) → R¹F(A) → R¹F(B) → ⋯. So F keeps every short exact sequence exact exactly when R¹F = 0. For example, F = Hom(ℤ/2, −) on abelian groups has R¹F(ℤ) ≅ ℤ/2, so it is not exact.
+
+**How the definition helps.** The definition gives R⁰F(X) as the kernel of F(I⁰) → F(I¹). Left exactness, applied to 0 → X → I⁰ → I¹, says that this kernel is F(X). If R¹F = 0, the long exact sequence stops at F(C) → 0. If F is exact, the complex F(I⁰) → F(I¹) → ⋯ is exact after its first term, so RⁿF = 0 for n ≥ 1. In the example, apply F to the injective resolution 0 → ℤ → ℚ → ℚ/ℤ → 0: Hom(ℤ/2, ℚ) = 0 and Hom(ℤ/2, ℚ/ℤ) ≅ ℤ/2 (our own). The work is in two theorems. The groups RⁿF(X) do not depend on the resolution. A short exact sequence has compatible resolutions, and these give the long exact sequence.
+
+**Wikipedia:** [Derived functor](https://en.wikipedia.org/wiki/Derived_functor). It says: “From this we see that F is an exact functor if and only if R¹F=0; so in a sense the right derived functors of F measure "how far" F is from being exact. … Note that left exactness means that 0 → F(X) → F(I⁰) → F(I¹) is exact, so R⁰F(X) = F(X), so we only get something interesting for i&gt;0.”
+
+**Sources:**
+
+- [Henri Cartan and Samuel Eilenberg, Homological Algebra, Princeton University Press (1956)](https://doi.org/10.1515/9781400883844)
+- [C. A. Weibel, An Introduction to Homological Algebra, Cambridge University Press (1994)](https://doi.org/10.1017/CBO9781139644136)
+
+### A module map lifts to a chain map of projective resolutions, and two lifts are chain homotopic
+
+**Remember:** An exact sequence … → P₁ → P₀ → M → 0 in which every Pₙ is projective.
+
+*True by definition.* MSC 18G10 (Resolutions; derived functors (category-theoretic aspects)), 18G05, 16E05. arXiv math.KT, math.AC. Level 3: graduate.
+
+**Definition.** A module P is projective if every map from P to the target of a surjection lifts through the surjection: for g : B → C onto and u : P → C there is v : P → B with gv = u. Free modules are projective. A projective resolution of a module M is an exact sequence … → P₂ → P₁ → P₀ → M → 0 in which every Pₙ is projective. Exact means that at each place the image of the map coming in equals the kernel of the map going out.
+
+**Problem.** The comparison theorem. Let … → P₁ → P₀ → M → 0 be a projective resolution, and let … → Q₁ → Q₀ → N → 0 be any exact sequence. Then every module map M → N lifts to a chain map: maps fₙ : Pₙ → Qₙ that commute with the maps of the two sequences. Any two lifts differ by ∂h + h∂ for some maps hₙ : Pₙ → Qₙ₊₁, where ∂ stands for the maps of the sequences. So two projective resolutions of M are chain homotopy equivalent. For an additive functor F, the homology of … → F(P₁) → F(P₀) → 0 then does not depend on the resolution. For F = − ⊗ A it is Torₙ(M, A).
+
+**How the definition helps.** The two halves of the definition work on different sides: projective on the source, exact on the target. Build fₙ by induction. The map P₀ → M → N lifts through the surjection Q₀ → N. Given fₙ₋₁, the composite fₙ₋₁∂ : Pₙ → Qₙ₋₁ lands in the kernel of ∂, because ∂fₙ₋₁∂ = fₙ₋₂∂∂ = 0. By exactness Qₙ maps onto this kernel, so fₙ₋₁∂ lifts to fₙ (our own account). The maps hₙ come in the same way. The Stacks Project lemma is the general form, numbered upwards. 'Projective' is needed: ℤ/2 is a resolution of itself with one term, and it gives zero in degree 1 after − ⊗ ℤ/2. The free resolution 0 → ℤ → ℤ → ℤ/2 → 0 gives Tor₁(ℤ/2, ℤ/2) = ℤ/2.
+
+**Paper or page:** [Derived Categories, Lemma 13.19.6](https://stacks.math.columbia.edu/tag/0649), [Derived Categories, Lemma 13.19.7](https://stacks.math.columbia.edu/tag/064A). It says: “… where P<sup>•</sup> is bounded above and consists of projective objects, and α is a quasi-isomorphism. There exists a map of complexes β making the diagram commute up to homotopy.”
+
+**Sources:**
+
+- [H. Cartan and S. Eilenberg, Homological Algebra, Princeton University Press, 1956](https://doi.org/10.1515/9781400883844)
+- [C. A. Weibel, An Introduction to Homological Algebra, Cambridge Studies in Advanced Mathematics 38, Cambridge University Press, 1994](https://doi.org/10.1017/CBO9781139644136)
+
 ### A two-term product complex makes higher derived limits of towers vanish
 
 **Remember:** R lim lives on two terms, so nothing survives above degree one.
@@ -2817,6 +2986,44 @@
 
 **Sources:** none listed.
 
+### Ext¹ of ℤ/m and B is B/mB, so ℤ/p has exactly p classes of extensions by ℤ/p
+
+**Remember:** Apply Hom(−, B) to a projective resolution of A and take cohomology; in degree 1 the result counts the extensions of A by B.
+
+*True by definition.* MSC 18G15 (Ext and Tor, generalizations, Künneth formula (category-theoretic aspects)), 13D07, 20K35. arXiv math.KT, math.AC. Level 3: graduate.
+
+**Definition.** Let A and B be modules over a commutative ring R. A projective resolution of A is an exact sequence ⋯ → P₁ → P₀ → A → 0 in which every Pᵢ is projective, that is, a direct summand of a free module. The group Extⁱ(A, B) is the cohomology in degree i, kernel modulo image, of the complex 0 → Hom(P₀, B) → Hom(P₁, B) → ⋯. It does not depend on the resolution, and Ext⁰(A, B) = Hom(A, B).
+
+**Problem.** Let u be an element of R that is not a zero divisor. Then Ext¹(R/(u), B) ≅ B/uB. So Ext¹(ℤ/m, B) ≅ B/mB for m ≥ 1, and Ext¹(ℤ/p, ℤ/p) ≅ ℤ/p for a prime p. An extension of A by B is a short exact sequence 0 → B → E → A → 0. Two extensions are equivalent if an isomorphism of the middle terms commutes with the maps from B and to A. The elements of Ext¹(A, B) match the equivalence classes of extensions one to one. So ℤ/p has exactly p classes of extensions by ℤ/p.
+
+**How the definition helps.** The definition reduces the computation to one cokernel. The sequence 0 → R → R → R/(u) → 0, with first map multiplication by u, is a free resolution. Applying Hom(−, B) gives the complex B → B, multiplication by u, and its cohomology in degree 1 is B/uB. The work is in two theorems: Ext does not depend on the resolution, and the extension classes match Ext¹. The count can be checked by hand (our own). One class is the split extension, with E = ℤ/p ⊕ ℤ/p. The other p − 1 classes have E = ℤ/p². If the first map sends 1 to pa and the second sends 1 to b, the class is fixed by the nonzero product ab modulo p.
+
+**Wikipedia:** [Ext functor](https://en.wikipedia.org/wiki/Ext_functor). It says: “There is a one-to-one correspondence between equivalence classes of extensions of A by B and elements of Ext<sub>R</sub><sup>1</sup>(A,B).”
+
+**Sources:**
+
+- [Reinhold Baer, Erweiterung von Gruppen und ihren Isomorphismen, Mathematische Zeitschrift 38 (1934) 375–416](https://doi.org/10.1007/BF01170643)
+- [Samuel Eilenberg and Saunders MacLane, Group extensions and homology, Annals of Mathematics 43 (1942), beginning on page 757](https://doi.org/10.2307/1968966)
+
+### For an injective module E, the derived adjunction of tensor and Hom gives Hom(Tor(M, N), E) ≅ Ext(M, Hom(N, E))
+
+**Remember:** Replace the first module by a projective resolution; then tensor, or take Hom, and keep the whole complex.
+
+*True by definition.* MSC 18G15 (Ext and Tor, generalizations, Künneth formula (category-theoretic aspects)), 18G80, 13D07. arXiv math.KT, math.AC. Level 3: graduate.
+
+**Definition.** Let M and N be modules over a commutative ring R. Choose a projective resolution P of M: an exact sequence ⋯ → P₁ → P₀ → M → 0 with projective terms. The derived tensor product M ⊗ᴸ N is the complex P ⊗ N, and RHom(M, N) is the complex Hom(P, N). Another resolution gives a quasi-isomorphic complex: a chain map joins the two and is an isomorphism on cohomology. So each is one object of the derived category D(R), where quasi-isomorphisms are inverted. Their cohomology groups are Torᵢ(M, N), in degree −i, and Extⁱ(M, N). Both constructions extend to all complexes of modules.
+
+**Problem.** For all complexes K, L and M of R-modules there is a natural isomorphism RHom(K ⊗ᴸ L, M) ≅ RHom(K, RHom(L, M)) in D(R). Now let M and N be modules, and let E be an injective module, so that Hom(−, E) keeps exact sequences exact. Then cohomology in degree i gives Hom(Torᵢ(M, N), E) ≅ Extⁱ(M, Hom(N, E)). So if N is flat, that is, − ⊗ N keeps exact sequences exact, then Hom(N, E) is injective.
+
+**How the definition helps.** Each definition keeps the resolution inside the object, so the adjunction for modules, Hom(A ⊗ B, C) ≅ Hom(A, Hom(B, C)), passes to the derived functors. For the special case, let P be a projective resolution of M (our own account). The adjunction in each degree gives an isomorphism of complexes Hom(P ⊗ N, E) ≅ Hom(P, Hom(N, E)). The left complex has cohomology Hom(Hᵢ(P ⊗ N), E) in degree i, because Hom(−, E) is exact. This is Hom(Torᵢ(M, N), E). The right complex has cohomology Extⁱ(M, Hom(N, E)) by definition. If N is flat, Tor₁(M, N) = 0, so Ext¹(M, Hom(N, E)) = 0 for all M, and Hom(N, E) is injective. The work is to define both functors on complexes that are not bounded.
+
+**Paper or page:** [More on Algebra, Lemma 15.75.1](https://stacks.math.columbia.edu/tag/0A65). It says: “Let R be a ring. Let K, L, M be objects of D(R). There is a canonical isomorphism RHom<sub>R</sub>(K, RHom<sub>R</sub>(L, M)) = RHom<sub>R</sub>(K ⊗<sub>R</sub><sup>𝐋</sup> L, M) in D(R) functorial in K, L, M which recovers (15.75.0.1) by taking H⁰.”
+
+**Sources:**
+
+- [Henri Cartan and Samuel Eilenberg, Homological Algebra, Princeton University Press (1956)](https://doi.org/10.1515/9781400883844)
+- [R. Hartshorne, Residues and Duality, Lecture Notes in Mathematics, Springer (1966)](https://doi.org/10.1007/BFb0080482)
+
 ### Hereditary rings make the Künneth theorem a short exact sequence
 
 **Remember:** Resolutions of length one leave room for only one Tor term.
@@ -2909,6 +3116,25 @@
 **Sources:**
 
 - [Samuel Eilenberg and Saunders MacLane, Group extensions and homology, Annals of Mathematics 43 (1942), 757–831](https://doi.org/10.2307/1968966)
+
+### Tor₁ of ℤ/m and an abelian group B is the m-torsion subgroup of B
+
+**Remember:** Tensor a projective resolution of the first module with the second module and take homology.
+
+*True by definition.* MSC 18G15 (Ext and Tor, generalizations, Künneth formula (category-theoretic aspects)), 13D07. arXiv math.KT, math.AC. Level 3: graduate.
+
+**Definition.** Let A and B be modules over a commutative ring R, and write ⊗ for the tensor product over R. A projective resolution of A is an exact sequence ⋯ → P₁ → P₀ → A → 0 in which every Pᵢ is projective, that is, a direct summand of a free module. The group Torᵢ(A, B) is the homology in degree i, kernel modulo image, of the complex ⋯ → P₁ ⊗ B → P₀ ⊗ B → 0. It does not depend on the resolution, and Tor₀(A, B) = A ⊗ B.
+
+**Problem.** Let u be an element of R that is not a zero divisor: ur = 0 only for r = 0. Then Tor₁(R/(u), B) is the u-torsion submodule {x ∈ B : ux = 0}, and Torᵢ(R/(u), B) = 0 for i ≥ 2. This is the reason for the name Tor. For R = ℤ and m ≥ 1, Tor₁(ℤ/m, B) is the subgroup of elements x of B with mx = 0. So Tor₁(ℤ/m, ℤ/n) ≅ ℤ/d, where d is the greatest common divisor of m and n. Also Tor₁(ℤ/m, B) = 0 when B has no nonzero element of finite order.
+
+**How the definition helps.** The definition reduces the theorem to one kernel. Since u is not a zero divisor, the sequence 0 → R → R → R/(u) → 0, with first map multiplication by u, is a free resolution of R/(u). Tensoring it with B gives the complex B → B, multiplication by u, in degrees 1 and 0. Its homology in degree 1 is {x : ux = 0}. Its homology in degree 0 is B/uB, which is R/(u) ⊗ B. The work is the theorem that Tor does not depend on the resolution: any two projective resolutions are chain homotopy equivalent.
+
+**Wikipedia:** [Tor functor](https://en.wikipedia.org/wiki/Tor_functor). It says: “where B\[u\] = {x ∈ B : ux = 0} is the u-torsion subgroup of B. This is the explanation for the name Tor.”
+
+**Sources:**
+
+- [Eduard Čech, Les groupes de Betti d'un complexe infini, Fundamenta Mathematicae 25 (1935) 33–44](https://doi.org/10.4064/fm-25-1-33-44)
+- [Henri Cartan and Samuel Eilenberg, Homological Algebra, Princeton University Press (1956)](https://doi.org/10.1515/9781400883844)
 
 ### Vanishing Ext² makes every bounded complex split into its cohomology
 
@@ -3181,6 +3407,86 @@
 
 - [Paul G. Goerss and John F. Jardine, Simplicial Homotopy Theory, Progress in Mathematics 174, Birkhäuser (1999)](https://doi.org/10.1007/978-3-0348-8707-6)
 
+### A contractible complex stays exact after every additive functor
+
+**Remember:** A chain homotopy is a family of maps h one degree up with ∂h + h∂ = f − g; a complex is contractible when its identity map is ∂h + h∂.
+
+*True by definition. Confidence: medium.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 55U15. arXiv math.AT, math.KT. Level 3: graduate.
+
+**Definition.** A chain complex C is a sequence of modules Cₙ with maps ∂ : Cₙ → Cₙ₋₁ such that ∂∂ = 0. Its homology Hₙ(C) is the kernel of ∂ on Cₙ modulo the image of ∂ from Cₙ₊₁. A chain map f : C → D is a family of maps fₙ : Cₙ → Dₙ with ∂f = f∂. A chain homotopy between chain maps f and g is a family of maps hₙ : Cₙ → Dₙ₊₁ with ∂h + h∂ = f − g. The complex C is contractible if its identity map is chain homotopic to zero: ∂h + h∂ = id for some h.
+
+**Problem.** A contractible complex is exact: all its homology groups are zero. It stays exact after every additive functor F, that is, a functor between categories of modules that keeps sums of maps, such as M ⊗ − or Hom(M, −). An exact complex that is not contractible can lose exactness. The complex 0 → ℤ → ℤ → ℤ/2 → 0, with first map multiplication by 2, is exact. After − ⊗ ℤ/2 it becomes 0 → ℤ/2 → ℤ/2 → ℤ/2 → 0 with first map zero, which is not exact.
+
+**How the definition helps.** Contractible is an equation between maps, and an additive functor keeps equations. If z is a cycle, then z = ∂h(z) + h∂(z) = ∂(h(z)), so z is a boundary. An additive functor F keeps composites, sums and identity maps. So F(∂)F(h) + F(h)F(∂) = id, and F(C) is contractible again (our own account). Exactness alone is a statement about kernels and images, and F need not keep those. The quote makes the same point for chain homotopic maps: they induce equal maps on homology. The work is to find h. A complex is contractible exactly when it is exact and each module of cycles Zₙ is a direct summand of Cₙ (our own). The example fails this test: its cycles 2ℤ are not a direct summand of ℤ.
+
+**Wikipedia:** [Chain complex](https://en.wikipedia.org/wiki/Chain_complex), [Homotopy category of chain complexes](https://en.wikipedia.org/wiki/Homotopy_category_of_chain_complexes). It says: “The map hd<sub>A</sub> + d<sub>B</sub>h is easily verified to induce the zero map on homology, for any h. It immediately follows that f and g induce the same map on homology.”
+
+**Sources:**
+
+- [C. A. Weibel, An Introduction to Homological Algebra, Cambridge Studies in Advanced Mathematics 38, Cambridge University Press, 1994](https://doi.org/10.1017/CBO9781139644136)
+
+### A first-quadrant double complex with exact rows has an exact total complex, so a resolution of either variable computes Tor
+
+**Remember:** A grid of modules whose rows and columns are chain complexes; the total complex adds up each diagonal p + q = n.
+
+*True by definition.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 18G15, 18G40. arXiv math.KT, math.AC. Level 3: graduate.
+
+**Definition.** A chain complex has maps ∂ that lower the degree by 1, with ∂∂ = 0. It is exact if each image equals the next kernel. A double complex is a grid of modules C<sub>p,q</sub> with horizontal maps ∂′, which lower p by 1, and vertical maps ∂″, which lower q by 1, such that ∂′∂′ = 0, ∂″∂″ = 0 and ∂′∂″ = ∂″∂′. It is first-quadrant if C<sub>p,q</sub> = 0 unless p ≥ 0 and q ≥ 0. Its total complex has in degree n the direct sum of the C<sub>p,q</sub> with p + q = n, with boundary ∂′ + (−1)<sup>p</sup> ∂″ on C<sub>p,q</sub>. Some books take ∂′∂″ = −∂″∂′ and drop the sign.
+
+**Problem.** Let C be a first-quadrant double complex. If every row is exact, or every column is exact, then the total complex is exact. An exact row is also exact at its end, so ∂′ is onto in the column p = 0. Now let P → A and Q → B be projective resolutions over a commutative ring. Then P ⊗ B, A ⊗ Q and the total complex of the double complex P<sub>p</sub> ⊗ Q<sub>q</sub> have the same homology. So a resolution of either variable computes Torₙ(A, B).
+
+**How the definition helps.** Exact rows clear a diagonal one entry at a time. Let x be a cycle of degree n in the total complex. Its row is exact, so its entry at (0, n) is ∂′y for some y. Subtract the total boundary of y. Then the entry at (1, n − 1) is a cycle of its row, so the step repeats. After n + 1 steps nothing is left, so x is a boundary (our own account). For Tor, add P ⊗ B to the grid as a new row q = −1. Each column becomes P<sub>p</sub> ⊗ (… → Q₀ → B → 0), which is exact because P<sub>p</sub> is projective, so flat. So the enlarged total complex is exact. It has P ⊗ B as a subcomplex, with quotient the total complex of P ⊗ Q shifted by one. The long exact sequence of homology matches the two. A new column A ⊗ Q handles the other variable (our own). The Stacks Project lemma is this enlarged form, numbered upwards.
+
+**Wikipedia:** [Tor functor](https://en.wikipedia.org/wiki/Tor_functor), [Double complex](https://en.wikipedia.org/wiki/Double_complex). It says: “Cartan and Eilenberg showed that these constructions are independent of the choice of projective resolution, and that both constructions yield the same Tor groups.”
+
+**Paper or page:** [Homological Algebra, Lemma 12.25.4](https://stacks.math.columbia.edu/tag/0133), [Homological Algebra, Definition 12.18.3](https://stacks.math.columbia.edu/tag/012Z). It says: “The complex A<sup>p,•</sup> is exact in all degrees q ≠ 0 and the morphism K<sup>p</sup> → A<sup>p,0</sup> induces an isomorphism K<sup>p</sup> → Ker(d<sub>2</sub><sup>p,0</sup>). Then α induces a quasi-isomorphism K<sup>•</sup> ⟶ Tot(A<sup>•,•</sup>) of complexes.”
+
+**Sources:**
+
+- [H. Cartan and S. Eilenberg, Homological Algebra, Princeton University Press, 1956](https://doi.org/10.1515/9781400883844)
+- [C. A. Weibel, An Introduction to Homological Algebra, Cambridge Studies in Advanced Mathematics 38, Cambridge University Press, 1994](https://doi.org/10.1017/CBO9781139644136)
+
+### A quasi-isomorphism between bounded below complexes of projective modules has an inverse up to chain homotopy
+
+**Remember:** A chain map that induces an isomorphism on every homology group.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 18G05, 18G80. arXiv math.KT, math.CT. Level 3: graduate.
+
+**Definition.** A chain complex C is a sequence of modules Cₙ with maps ∂ : Cₙ → Cₙ₋₁ such that ∂∂ = 0, and its homology Hₙ(C) is the kernel of ∂ modulo the image of ∂. A chain map f : C → D is a family of maps Cₙ → Dₙ that commute with ∂. It is a quasi-isomorphism if each induced map Hₙ(C) → Hₙ(D) is an isomorphism. A chain homotopy equivalence is a chain map f with a chain map g back such that gf and fg each differ from the identity by a map of the form ∂h + h∂. Every chain homotopy equivalence is a quasi-isomorphism.
+
+**Problem.** A module P is projective if every map from P lifts through every surjection. Let f : P → Q be a quasi-isomorphism of complexes of projective modules, with Pₙ = Qₙ = 0 for all n below some bound. Then f is a chain homotopy equivalence. This fails without projective modules. Let C have C₁ = C₀ = ℤ with ∂ multiplication by 2, and let D be ℤ/2 in degree 0. The quotient map C → D is a quasi-isomorphism. Every chain map D → C is zero, so C → D has no inverse up to chain homotopy.
+
+**How the definition helps.** The definition asks only what homology can see, so it is easy to check and hard to invert. The proof has two steps. First, the mapping cone of f, the complex with terms Pₙ₋₁ ⊕ Qₙ, is exact exactly when f is a quasi-isomorphism. Second, a bounded below exact complex of projective modules is contractible: its identity map is ∂h + h∂. One builds h from the bottom degree up, by lifting maps from projective modules. This is the quoted lemma for the identity map of the cone; its 'bounded above' is 'bounded below' here, because the Stacks Project numbers degrees upwards. A contraction of the cone gives g and both homotopies (our own account). In the example C is projective, but D is not.
+
+**Wikipedia:** [Quasi-isomorphism](https://en.wikipedia.org/wiki/Quasi-isomorphism), [Homotopy category of chain complexes](https://en.wikipedia.org/wiki/Homotopy_category_of_chain_complexes). It says: “In particular a homotopy equivalence is a quasi-isomorphism. (The converse is false in general.)”
+
+**Paper or page:** [Derived Categories, Lemma 13.19.4](https://stacks.math.columbia.edu/tag/0647). It says: “Let K<sup>•</sup> be an acyclic complex. Let P<sup>•</sup> be bounded above and consisting of projective objects. Any morphism P<sup>•</sup> → K<sup>•</sup> is homotopic to zero.”
+
+**Sources:**
+
+- [C. A. Weibel, An Introduction to Homological Algebra, Cambridge Studies in Advanced Mathematics 38, Cambridge University Press, 1994](https://doi.org/10.1017/CBO9781139644136)
+
+### A short exact sequence of chain complexes gives a long exact sequence of homology groups
+
+**Remember:** Lift a cycle of C to B, take its boundary, and pull the result back to A.
+
+*Makes the theorem clean to state or prove.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 18E10, 55N10. arXiv math.AT, math.KT. Level 3: graduate.
+
+**Definition.** A chain complex C is a sequence of modules Cₙ with maps ∂ : Cₙ → Cₙ₋₁ such that ∂∂ = 0. Its homology Hₙ(C) is the cycles (the kernel of ∂) modulo the boundaries (the image of ∂). A short exact sequence of chain complexes 0 → A → B → C → 0 is a pair of maps i and p that commute with ∂, such that in each degree i is one-to-one, p is onto, and the image of i is the kernel of p. The connecting homomorphism δ : Hₙ(C) → Hₙ₋₁(A) sends the class of a cycle c to the class of a, where p(b) = c and i(a) = ∂b.
+
+**Problem.** For every short exact sequence of chain complexes 0 → A → B → C → 0, the sequence … → Hₙ(A) → Hₙ(B) → Hₙ(C) → Hₙ₋₁(A) → Hₙ₋₁(B) → … is exact, with δ as the map Hₙ(C) → Hₙ₋₁(A). The snake lemma is the case of complexes with two nonzero terms. A map between two short exact sequences of modules, with vertical maps α, β, γ, gives an exact sequence 0 → ker α → ker β → ker γ → coker α → coker β → coker γ → 0.
+
+**How the definition helps.** The diagram forces the definition of δ, and each step uses one part of exactness. The lift b exists because p is onto. The element ∂b maps to ∂c = 0 in C, so it is i(a) for exactly one a. This a is a cycle, because i(∂a) = ∂∂b = 0 and i is one-to-one. Another choice of b, or of c in its class, changes a by a boundary. The work is the diagram chase that proves exactness at the three kinds of places (our own account). Homology does not keep short exact sequences exact: Hₙ(B) → Hₙ(C) need not be onto, and δ records what is missed. The long exact sequence of a pair of spaces comes from this theorem, and so do those of Tor and Ext.
+
+**Wikipedia:** [Snake lemma](https://en.wikipedia.org/wiki/Snake_lemma), [Zig-zag lemma](https://en.wikipedia.org/wiki/Zig-zag_lemma). It says: “The important statement of the lemma is that a connecting homomorphism d exists which completes the exact sequence.”
+
+**Paper or page:** [Homological Algebra, Lemma 12.13.6](https://stacks.math.columbia.edu/tag/0111), [Homological Algebra, Lemma 12.5.17](https://stacks.math.columbia.edu/tag/010H). It says: “Suppose that 0 → A<sub>•</sub> → B<sub>•</sub> → C<sub>•</sub> → 0 is a short exact sequence of chain complexes of 𝒜. Then there is a canonical long exact homology sequence”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+- [C. A. Weibel, An Introduction to Homological Algebra, Cambridge Studies in Advanced Mathematics 38, Cambridge University Press, 1994](https://doi.org/10.1017/CBO9781139644136)
+
 ### Defining cones by maps out of them makes null homotopies extend
 
 **Remember:** A map out of the cone carries its own null homotopy.
@@ -3271,6 +3577,24 @@
 
 - [C. A. Weibel, An Introduction to Homological Algebra, Cambridge University Press (1994)](https://doi.org/10.1017/CBO9781139644136)
 
+### Over a field, the cohomology of the dual complex is the dual of the homology
+
+**Remember:** Apply Hom(−, G) to every term and turn every arrow around, so the maps now raise the degree.
+
+*True by definition.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 55U20, 55N10. arXiv math.AT, math.KT. Level 3: graduate.
+
+**Definition.** A chain complex C is a sequence of modules Cₙ with maps ∂ : Cₙ → Cₙ₋₁ such that ∂∂ = 0. Its homology is Hₙ(C) = Zₙ/Bₙ, where Zₙ is the kernel of ∂ on Cₙ (the cycles) and Bₙ is the image of ∂ from Cₙ₊₁ (the boundaries). A cochain complex has maps δ : Cⁿ → Cⁿ⁺¹ with δδ = 0 instead. Its cohomology Hⁿ is the kernel of δ (the cocycles) modulo the image of δ (the coboundaries). The dual of C with coefficients in a module G is the cochain complex with Cⁿ = Hom(Cₙ, G) and δ(φ) = φ∘∂. Its cohomology is written Hⁿ(C; G).
+
+**Problem.** Let C be a chain complex of vector spaces over a field k. Then evaluation of cocycles on cycles gives an isomorphism Hⁿ(C; k) ≅ Hom(Hₙ(C), k) for every n. Over ℤ this fails. Let C have C₁ = C₀ = ℤ with ∂ multiplication by 2. Then H₀(C) = ℤ/2 and H₁(C) = 0, so Hom(Hₙ(C), ℤ) = 0 for all n. But H¹(C; ℤ) = ℤ/2.
+
+**How the definition helps.** Over a field every linear map on a subspace extends to the whole space, and the proof needs only this. A cocycle is a map Cₙ → k that vanishes on Bₙ, since δ(φ) = φ∘∂. A coboundary vanishes on Zₙ, and a map that vanishes on Zₙ factors through Cₙ/Zₙ ≅ Bₙ₋₁. It is a coboundary exactly when its map on Bₙ₋₁ extends to Cₙ₋₁, and over a field it always does. Also every map Zₙ/Bₙ → k extends to Cₙ/Bₙ. So the cohomology is Hom(Zₙ/Bₙ, k) (our own account). Over ℤ maps need not extend. In the example the map 2ℤ → ℤ that sends 2 to 1 does not extend to ℤ, and it gives the nonzero class in H¹. The group Ext¹(Hₙ₋₁(C), G) measures this failure. For a complex of free abelian groups it is the first term of the quoted exact sequence. Here Ext¹(ℤ/2, ℤ) = ℤ/2.
+
+**Wikipedia:** [Universal coefficient theorem](https://en.wikipedia.org/wiki/Universal_coefficient_theorem), [Chain complex](https://en.wikipedia.org/wiki/Chain_complex). It says: “There is a universal coefficient theorem for cohomology involving the Ext functor, which asserts that there is a natural short exact sequence 0 → Ext<sub>R</sub><sup>1</sup>(H<sub>i−1</sub>(X; R), G) → H<sup>i</sup>(X; G) → Hom<sub>R</sub>(H<sub>i</sub>(X; R), G) → 0.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
 ### Pretriangulated dg categories give triangulated homotopy categories and exact functors
 
 **Remember:** Take cones at the dg level, and ho(A) gets its triangles free.
@@ -3349,6 +3673,64 @@
 
 - [A. I. Bondal and M. M. Kapranov, Enhanced triangulated categories, Math. USSR Sbornik (1991)](https://doi.org/10.1070/SM1991v070n01ABEH001253)
 
+### The cone of the inclusion into a mapping cone is the shift of the source, up to chain homotopy equivalence
+
+**Remember:** The shift moves a complex one place to the left and changes the sign of d; the cone of f is the shift of the source plus the target, with f added to d.
+
+*True by definition. Confidence: medium.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 18G80. arXiv math.CT, math.KT. Level 3: graduate.
+
+**Definition.** Let f : A → B be a chain map of complexes of modules, with differentials d : Aⁿ → Aⁿ⁺¹ and d : Bⁿ → Bⁿ⁺¹. The shift A\[1\] has Aⁿ⁺¹ in degree n and differential −d. The mapping cone C(f) has Aⁿ⁺¹ ⊕ Bⁿ in degree n and differential (a, b) ↦ (−da, f(a) + db). The inclusion i : B → C(f), b ↦ (0, b), and the projection p : C(f) → A\[1\], (a, b) ↦ a, are chain maps. Some authors use other signs.
+
+**Problem.** For every chain map f : A → B, the mapping cone C(i) of the inclusion i : B → C(f) is chain homotopy equivalent to A\[1\]. The equivalence is the projection q : C(i) → A\[1\], (b′, a, b) ↦ a, and q composed with the inclusion C(f) → C(i) is p. So repeated cones give the sequence A → B → C(f) → A\[1\] → B\[1\] → ⋯, in which A\[1\] → B\[1\] is −f in each degree. In general C(i) is not isomorphic to A\[1\] as a complex.
+
+**How the definition helps.** The two formulas make the proof an explicit check (our own account). C(i) has Bⁿ⁺¹ ⊕ Aⁿ⁺¹ ⊕ Bⁿ in degree n, with differential (b′, a, b) ↦ (−db′, −da, b′ + f(a) + db). The map s : A\[1\] → C(i), a ↦ (−f(a), a, 0), is a chain map, and q ∘ s is the identity. The maps h(b′, a, b) = (b, 0, 0) satisfy d ∘ h + h ∘ d = identity − s ∘ q. So q is a chain homotopy equivalence. The sign −d in the shift is what makes p, q and s chain maps. The theorem is the rotation axiom of a triangulated category, for complexes with chain maps up to homotopy. It fails before homotopy is used: for A = 0 and B ≠ 0, C(i) is the cone of the identity of B, which is not zero. The work is the homotopy h.
+
+**Wikipedia:** [Homotopy category of chain complexes](https://en.wikipedia.org/wiki/Homotopy_category_of_chain_complexes), [Mapping cone (homological algebra)](https://en.wikipedia.org/wiki/Mapping_cone_%28homological_algebra%29). It says: “Furthermore, the rotation of a distinguished triangle is obviously not distinguished in Kom(A), but (less obviously) is distinguished in K(A).”
+
+**Sources:**
+
+- [S. I. Gelfand and Yu. I. Manin, Methods of Homological Algebra, Springer Monographs in Mathematics (2003)](https://doi.org/10.1007/978-3-662-12492-5)
+- [C. A. Weibel, An Introduction to Homological Algebra, Cambridge University Press (1994)](https://doi.org/10.1017/CBO9781139644136)
+
+### The homology of the Hom complex in degree 0 is the group of chain homotopy classes of chain maps
+
+**Remember:** In degree n put all families of maps that raise the degree by n, with no condition, and let the boundary of f be ∂f − (−1)ⁿ f∂.
+
+*True by definition.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 16E45. arXiv math.KT, math.CT. Level 3: graduate.
+
+**Definition.** A chain complex C is a sequence of modules Cₙ with maps ∂ : Cₙ → Cₙ₋₁ such that ∂∂ = 0. Its homology is the kernel of ∂ (the cycles) modulo the image of ∂ (the boundaries). For chain complexes C and D, the Hom complex Hom(C, D) has in degree n all families f of module maps fᵢ : Cᵢ → Dᵢ₊ₙ, one for each integer i, with no condition linking f to ∂. The boundary of f is ∂f − (−1)<sup>n</sup> f∂, of degree n − 1. A chain map is a family f of degree 0 with ∂f = f∂. Chain maps f and g are chain homotopic if f − g = ∂h + h∂ for a family h of degree 1.
+
+**Problem.** The Hom complex is a chain complex. Its cycles of degree 0 are exactly the chain maps C → D. Its boundaries of degree 0 are exactly the chain maps that are chain homotopic to zero. So H₀(Hom(C, D)) is the group of chain homotopy classes of chain maps C → D.
+
+**How the definition helps.** The sign in the boundary is chosen so that both classical notions fall out. For f of degree 0 the boundary is ∂f − f∂, which is zero exactly when f is a chain map. For h of degree 1 the boundary is ∂h + h∂, the general map that is chain homotopic to zero. Homology is cycles modulo boundaries, so H₀ is chain maps modulo chain homotopy (our own account). The quoted Stacks Project formula says this in every degree, with degrees numbered upwards; K(R) there is the category of complexes and homotopy classes of chain maps. The one check is that the boundary of a boundary is zero: the sign makes the two terms ∂f∂ cancel. The work moves to computing this homology. If C is a projective resolution of a module M and D is a module N in degree 0, then H₋ₙ(Hom(C, D)) is Extⁿ(M, N) (our own).
+
+**Wikipedia:** [Chain complex](https://en.wikipedia.org/wiki/Chain_complex). It says: “Moreover, the category of chain complexes of K-modules also has internal Hom: given chain complexes V and W, the internal Hom of V and W, denoted Hom(V,W), is the chain complex with degree n elements given by Π<sub>i</sub> Hom<sub>K</sub>(V<sub>i</sub>, W<sub>i+n</sub>) and differential given by (∂f)(v) = ∂(f(v)) − (−1)<sup>\|f\|</sup> f(∂(v)).”
+
+**Paper or page:** [More on Algebra, Section 15.73](https://stacks.math.columbia.edu/tag/0A8H). It says: “It follows immediately from the construction that we have H<sup>n</sup>(Hom<sup>•</sup>(L<sup>•</sup>, M<sup>•</sup>)) = Hom<sub>K(R)</sub>(L<sup>•</sup>, M<sup>•</sup>\[n\]) for all n ∈ ℤ.”
+
+**Sources:**
+
+- [C. A. Weibel, An Introduction to Homological Algebra, Cambridge Studies in Advanced Mathematics 38, Cambridge University Press, 1994](https://doi.org/10.1017/CBO9781139644136)
+
+### The sign (−1)ᵖ in the boundary of a ⊗ b makes the tensor product of two chain complexes a chain complex
+
+**Remember:** ∂(a ⊗ b) = ∂a ⊗ b + (−1)ᵖ a ⊗ ∂b for a of degree p: when ∂ moves past a, it picks up the sign of the degree of a.
+
+*True by definition.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 55U25, 55U15. arXiv math.AT, math.KT. Level 3: graduate.
+
+**Definition.** A chain complex C is a sequence of modules Cₙ with maps ∂ : Cₙ → Cₙ₋₁ such that ∂∂ = 0. Its homology is the kernel of ∂ (the cycles) modulo the image of ∂ (the boundaries). Let C and D be chain complexes over a commutative ring. Their tensor product C ⊗ D has in degree n the direct sum of the modules C<sub>p</sub> ⊗ D<sub>q</sub> with p + q = n. Its boundary map is ∂(a ⊗ b) = ∂a ⊗ b + (−1)<sup>p</sup> a ⊗ ∂b for a in C<sub>p</sub> and b in D<sub>q</sub>.
+
+**Problem.** With this sign, ∂∂ = 0 on C ⊗ D, so C ⊗ D is a chain complex. The product of two cycles is a cycle, and the product of a cycle and a boundary is a boundary. So there is a map H<sub>p</sub>(C) ⊗ H<sub>q</sub>(D) → H<sub>p+q</sub>(C ⊗ D). Without the sign, ∂∂(a ⊗ b) = 2 ∂a ⊗ ∂b, which is not zero in general. Example: the interval has end points v and w and one edge e with ∂e = w − v. The rule gives ∂(e ⊗ e) = (w − v) ⊗ e − e ⊗ (w − v). These are the four sides of the square, taken once around it.
+
+**How the definition helps.** The sign makes the two cross terms cancel. Apply ∂ twice to a ⊗ b. The terms ∂∂a ⊗ b and a ⊗ ∂∂b are zero. The term ∂a ⊗ ∂b appears twice: once with the sign (−1)<sup>p−1</sup>, because ∂a has degree p − 1, and once with the sign (−1)<sup>p</sup>. The two cancel (our own account). The same rule, a sign (−1)<sup>pq</sup> when symbols of degrees p and q change places, makes the swap a ⊗ b ↦ (−1)<sup>pq</sup> b ⊗ a a chain map, as the quote says. The work moves to spaces. Let X and Y be CW complexes, spaces glued from discs called cells, with X × Y again a CW complex, as when Y is finite. Their cellular chains have one generator for each cell. Those of X × Y are the tensor product of those of X and Y (our own). For singular chains the Eilenberg–Zilber theorem gives this up to chain homotopy.
+
+**Wikipedia:** [Chain complex](https://en.wikipedia.org/wiki/Chain_complex). It says: “… and differential given by ∂(a ⊗ b) = ∂a ⊗ b + (−1)<sup>\|a\|</sup> a ⊗ ∂b where a and b are any two homogeneous vectors in V and W respectively, and \|a\| denotes the degree of a. … The sign is necessary for the braiding to be a chain map.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+- [C. A. Weibel, An Introduction to Homological Algebra, Cambridge Studies in Advanced Mathematics 38, Cambridge University Press, 1994](https://doi.org/10.1017/CBO9781139644136)
+
 ### Truncating at kernels and quotients makes bounded-cohomology complexes bounded
 
 **Remember:** Keep the kernel or the quotient where the complex meets the cutoff.
@@ -3382,6 +3764,46 @@
 **Sources:**
 
 - [A. I. Bondal and M. M. Kapranov, Enhanced triangulated categories, Math. USSR Sbornik (1991)](https://doi.org/10.1070/SM1991v070n01ABEH001253)
+
+### A convergent first-quadrant spectral sequence gives a five-term exact sequence in low degrees
+
+**Remember:** The last page lists the successive quotients of a chain of subgroups of each target group.
+
+*True by definition.* MSC 18G40 (Spectral sequences, hypercohomology), 20J06, 55T05. arXiv math.KT, math.AT. Level 3: graduate.
+
+**Definition.** A first-quadrant spectral sequence, in the cohomological convention, has groups E<sub>r</sub><sup>p,q</sup> for r ≥ 2, zero unless p ≥ 0 and q ≥ 0, and maps d<sub>r</sub> : E<sub>r</sub><sup>p,q</sup> → E<sub>r</sub><sup>p+r,q−r+1</sup>. Each page is the homology of the page before. For fixed p and q, E<sub>r</sub><sup>p,q</sup> stops changing for large r, at E<sub>∞</sub><sup>p,q</sup>. The spectral sequence converges to groups Hⁿ, the abutment, written E<sub>2</sub><sup>p,q</sup> ⇒ H<sup>p+q</sup>, if each Hⁿ has subgroups Hⁿ = F⁰Hⁿ ⊇ F¹Hⁿ ⊇ ⋯ ⊇ Fⁿ⁺¹Hⁿ = 0 with FᵖHⁿ/Fᵖ⁺¹Hⁿ ≅ E<sub>∞</sub><sup>p,n−p</sup> for all p.
+
+**Problem.** Let E<sub>2</sub><sup>p,q</sup> ⇒ H<sup>p+q</sup> be a convergent first-quadrant spectral sequence. Then there is an exact sequence 0 → E<sub>2</sub><sup>1,0</sup> → H¹ → E<sub>2</sub><sup>0,1</sup> → E<sub>2</sub><sup>2,0</sup> → H², in which the map E<sub>2</sub><sup>0,1</sup> → E<sub>2</sub><sup>2,0</sup> is d₂. For a group G with a normal subgroup N and a G-module A, the Lyndon–Hochschild–Serre spectral sequence gives in this way the inflation–restriction sequence 0 → H¹(G/N, A<sup>N</sup>) → H¹(G, A) → H¹(N, A)<sup>G/N</sup> → H²(G/N, A<sup>N</sup>) → H²(G, A). Here A<sup>N</sup> is the part of A that N fixes.
+
+**How the definition helps.** Convergence says how the last page sits in H¹ and H², and the first quadrant makes its corner easy. No nonzero differential enters or leaves the place (1, 0), so E<sub>∞</sub><sup>1,0</sup> = E<sub>2</sub><sup>1,0</sup>. Only d₂ leaves the place (0, 1) and only d₂ enters the place (2, 0). So E<sub>∞</sub><sup>0,1</sup> is the kernel of d₂ : E<sub>2</sub><sup>0,1</sup> → E<sub>2</sub><sup>2,0</sup>, and E<sub>∞</sub><sup>2,0</sup> is its cokernel. Convergence gives the exact sequence 0 → E<sub>∞</sub><sup>1,0</sup> → H¹ → E<sub>∞</sub><sup>0,1</sup> → 0 and an injection E<sub>∞</sub><sup>2,0</sup> → H². Convergence gives the abutment only up to extension problems: if E<sub>∞</sub><sup>1,0</sup> and E<sub>∞</sub><sup>0,1</sup> are both ℤ/2, then H¹ can be ℤ/4 or ℤ/2 ⊕ ℤ/2 (our own example). The work is the proof of convergence for each spectral sequence.
+
+**Wikipedia:** [Five-term exact sequence](https://en.wikipedia.org/wiki/Five-term_exact_sequence), [Spectral sequence](https://en.wikipedia.org/wiki/Spectral_sequence). It says: “The sequence is a consequence of the definition of convergence of a spectral sequence.”
+
+**Sources:**
+
+- [C. A. Weibel, An Introduction to Homological Algebra, Cambridge University Press (1994)](https://doi.org/10.1017/CBO9781139644136)
+- [John McCleary, A User's Guide to Spectral Sequences, Cambridge University Press (2000)](https://doi.org/10.1017/CBO9780511626289)
+
+### A first-quadrant spectral sequence with two nonzero rows gives a long exact sequence
+
+**Remember:** Each page is a grid of groups with a differential d<sub>r</sub> that moves r columns right and r − 1 rows down, and the next page is the homology of this one.
+
+*True by definition.* MSC 18G40 (Spectral sequences, hypercohomology), 55T05. arXiv math.AT, math.KT. Level 3: graduate.
+
+**Definition.** This entry uses the cohomological convention. A spectral sequence that starts at page 2 is a family of abelian groups E<sub>r</sub><sup>p,q</sup>, for r ≥ 2 and all integers p and q, with maps d<sub>r</sub> : E<sub>r</sub><sup>p,q</sup> → E<sub>r</sub><sup>p+r,q−r+1</sup> such that d<sub>r</sub> ∘ d<sub>r</sub> = 0. The page r + 1 is the homology of the page r: E<sub>r+1</sub><sup>p,q</sup> is the kernel of d<sub>r</sub> on E<sub>r</sub><sup>p,q</sup> modulo the image of d<sub>r</sub>. The spectral sequence is in the first quadrant if E<sub>2</sub><sup>p,q</sup> = 0 when p &lt; 0 or q &lt; 0. Then every d<sub>r</sub> into or out of E<sub>r</sub><sup>p,q</sup> is zero once r &gt; max(p, q + 1), so E<sub>r</sub><sup>p,q</sup> reaches a final group E<sub>∞</sub><sup>p,q</sup>.
+
+**Problem.** Let a first-quadrant spectral sequence have E<sub>2</sub><sup>p,q</sup> = 0 outside the two rows q = 0 and q = n, for one n ≥ 1. Let it converge to groups Hᵏ: each Hᵏ has a subgroup isomorphic to E<sub>∞</sub><sup>k,0</sup> with quotient isomorphic to E<sub>∞</sub><sup>k−n,n</sup>. Then there is a long exact sequence ⋯ → E<sub>2</sub><sup>k,0</sup> → Hᵏ → E<sub>2</sub><sup>k−n,n</sup> → E<sub>2</sub><sup>k+1,0</sup> → Hᵏ⁺¹ → ⋯. The map E<sub>2</sub><sup>k−n,n</sup> → E<sub>2</sub><sup>k+1,0</sup> is the differential of the page n + 1. The Gysin sequence of an oriented sphere bundle arises in this way from the Serre spectral sequence.
+
+**How the definition helps.** The definition fixes how far each differential moves, and this forces almost all differentials to vanish. The map d<sub>r</sub> goes from row q to row q − r + 1. From row n to row 0 this needs r = n + 1, and no other d<sub>r</sub> joins two nonzero rows. So the pages 2 to n + 1 are equal, and the page n + 2 is final. Hence E<sub>∞</sub><sup>k−n,n</sup> is the kernel of the differential of the page n + 1 on E<sub>2</sub><sup>k−n,n</sup>, and E<sub>∞</sub><sup>k+1,0</sup> is its cokernel. Joining these to the short exact sequences 0 → E<sub>∞</sub><sup>k,0</sup> → Hᵏ → E<sub>∞</sub><sup>k−n,n</sup> → 0 gives the long exact sequence. The work is to build the spectral sequence and prove that it converges (our own remark).
+
+**Wikipedia:** [Spectral sequence](https://en.wikipedia.org/wiki/Spectral_sequence). It says: “Next, let E<sup>r</sup><sub>p,q</sub> be a spectral sequence whose second page consists only of two lines q = 0, 1. This need not degenerate at the second page but it still degenerates at the third page as the differentials there have degree (-3, 2).”
+
+**Paper or page:** [Homological Algebra, Definition 12.20.1](https://stacks.math.columbia.edu/tag/011N). It says: “A spectral sequence in 𝒜 is given by a system (E<sub>r</sub>, d<sub>r</sub>)<sub>r ≥ 1</sub> where each E<sub>r</sub> is an object of 𝒜, each d<sub>r</sub> : E<sub>r</sub> → E<sub>r</sub> is a morphism such that d<sub>r</sub> ∘ d<sub>r</sub> = 0 and E<sub>r+1</sub> = Ker(d<sub>r</sub>)/Im(d<sub>r</sub>) for r ≥ 1.”
+
+**Sources:**
+
+- [John McCleary, A User's Guide to Spectral Sequences, Cambridge University Press (2000)](https://doi.org/10.1017/CBO9780511626289)
+- [C. A. Weibel, An Introduction to Homological Algebra, Cambridge University Press (1994)](https://doi.org/10.1017/CBO9781139644136)
 
 ### Algebraic de Rham cohomology as hypercohomology recovers a curve's whole H¹
 
@@ -3484,6 +3906,25 @@
 - [Alfred Frölicher, Relations between the cohomology groups of Dolbeault and topological invariants, Proceedings of the National Academy of Sciences 41 (1955) 641–644](https://doi.org/10.1073/pnas.41.9.641)
 - [Phillip Griffiths and Joseph Harris, Principles of Algebraic Geometry, Wiley (1978; reprinted 1994)](https://doi.org/10.1002/9781118032527)
 
+### Filtering the singular cochains of a finite-dimensional CW complex by skeleta gives one row, so cellular cochains compute cohomology
+
+**Remember:** A complex with a decreasing chain of subcomplexes; the first page is the cohomology of the successive quotients.
+
+*True by definition. Confidence: medium.* MSC 18G40 (Spectral sequences, hypercohomology), 55N10, 55T05. arXiv math.AT, math.KT. Level 3: graduate.
+
+**Definition.** A filtered complex is a complex K of abelian groups, with d : Kⁿ → Kⁿ⁺¹, and a decreasing chain of subcomplexes ⋯ ⊇ FᵖK ⊇ Fᵖ⁺¹K ⊇ ⋯. Its spectral sequence, in the cohomological convention, has groups E<sub>r</sub><sup>p,q</sup> and maps d<sub>r</sub> : E<sub>r</sub><sup>p,q</sup> → E<sub>r</sub><sup>p+r,q−r+1</sup>. The first page is E<sub>1</sub><sup>p,q</sup> = H<sup>p+q</sup>(FᵖK/Fᵖ⁺¹K). Suppose that in each degree the chain starts at Kⁿ and ends at 0. Then each E<sub>r</sub><sup>p,q</sup> stops changing for large r, at E<sub>∞</sub><sup>p,q</sup>, and each Hⁿ(K) has a finite chain of subgroups whose successive quotients are the E<sub>∞</sub><sup>p,q</sup> with p + q = n.
+
+**Problem.** Let X be a finite-dimensional CW complex, a space built by attaching cells; its p-skeleton Xᵖ is the union of the cells of dimension at most p. Let Kⁿ be the group of singular n-cochains, the functions from the set of continuous maps Δⁿ → X to ℤ. Let FᵖK be the cochains that vanish on the maps into Xᵖ⁻¹. Then E<sub>1</sub><sup>p,q</sup> is the cohomology group H<sup>p+q</sup>(Xᵖ, Xᵖ⁻¹) of the pair. It is zero for q ≠ 0, and for q = 0 it is the group of all functions from the set of p-cells to ℤ. The map d₁ is the coboundary of the triple (Xᵖ⁺¹, Xᵖ, Xᵖ⁻¹). So the first page is one row, the cellular cochain complex, and Hⁿ(X; ℤ) is its cohomology in degree n.
+
+**How the definition helps.** The filtration cuts the cochains into pieces with known cohomology, and the spectral sequence joins them. The quotient FᵖK/Fᵖ⁺¹K is the cochain complex of the pair (Xᵖ, Xᵖ⁻¹). Excision reduces its cohomology to that of a wedge of p-spheres, which lies in degree p only. The work is here and in the general convergence theorem. Finite dimension makes the chain end at 0 in each degree. The map d₁ stays in the row q = 0, and each d<sub>r</sub> with r ≥ 2 leaves the row, so it is zero. So the page 2 is final, and Hⁿ(X; ℤ) has one nonzero quotient, E<sub>2</sub><sup>n,0</sup> (our own account).
+
+**Paper or page:** [Homological Algebra, Lemma 12.24.2](https://stacks.math.columbia.edu/tag/012M), [Homological Algebra, Lemma 12.24.11](https://stacks.math.columbia.edu/tag/012W). It says: “There is a spectral sequence (E<sub>r</sub>, d<sub>r</sub>)<sub>r ≥ 0</sub> in the category of bigraded objects of 𝒜 associated to (K<sup>•</sup>, F) such that d<sub>r</sub> has bidegree (r, −r + 1) and such that E<sub>r</sub> has bigraded pieces E<sub>r</sub><sup>p,q</sup> and maps d<sub>r</sub><sup>p,q</sup> : E<sub>r</sub><sup>p,q</sup> → E<sub>r</sub><sup>p+r,q−r+1</sup> as given above. Furthermore, we have E<sub>0</sub><sup>p,q</sup> = gr<sup>p</sup>(K<sup>p+q</sup>), d<sub>0</sub><sup>p,q</sup> = gr<sup>p</sup>(d<sup>p+q</sup>), and E<sub>1</sub><sup>p,q</sup> = H<sup>p+q</sup>(gr<sup>p</sup>(K<sup>•</sup>)).”
+
+**Sources:**
+
+- [Allen Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+- [John McCleary, A User's Guide to Spectral Sequences, Cambridge University Press (2000)](https://doi.org/10.1017/CBO9780511626289)
+
 ### Finite filtrations make an isomorphism on one page a quasi-isomorphism
 
 **Remember:** Finite filtrations let pages decide cohomology.
@@ -3500,6 +3941,25 @@
 
 **Sources:**
 
+- [C. A. Weibel, An Introduction to Homological Algebra, Cambridge University Press (1994)](https://doi.org/10.1017/CBO9781139644136)
+
+### Over a field, a first-quadrant spectral sequence degenerates at a page exactly when that page has the dimension of the abutment in every degree
+
+**Remember:** From some page on, every differential is zero, so that page is already the last page.
+
+*True by definition. Confidence: medium.* MSC 18G40 (Spectral sequences, hypercohomology), 55T10. arXiv math.AT, math.KT. Level 3: graduate.
+
+**Definition.** A spectral sequence, in the cohomological convention, has groups E<sub>r</sub><sup>p,q</sup> for r ≥ 2 and maps d<sub>r</sub> : E<sub>r</sub><sup>p,q</sup> → E<sub>r</sub><sup>p+r,q−r+1</sup>, and each page is the homology of the page before. It degenerates at the page s if d<sub>r</sub> = 0 for all r ≥ s. It collapses at the page s ≥ 2 if E<sub>s</sub><sup>p,q</sup> is zero outside one row or one column. A collapsed spectral sequence degenerates, because each d<sub>r</sub> with r ≥ 2 changes both the row and the column.
+
+**Problem.** Let E<sub>2</sub><sup>p,q</sup> = 0 unless p ≥ 0 and q ≥ 0. Let the spectral sequence converge to groups Hⁿ: each Hⁿ has a finite chain of subgroups whose successive quotients are the E<sub>∞</sub><sup>p,q</sup> with p + q = n. If E<sub>2</sub><sup>p,q</sup> = 0 for all q ≠ 0, then Hⁿ ≅ E<sub>2</sub><sup>n,0</sup>. Now let all groups be vector spaces of finite dimension over a field, and let s ≥ 2. Then dim Hⁿ is at most the sum of dim E<sub>s</sub><sup>p,q</sup> over p + q = n. Equality for all n holds exactly when the spectral sequence degenerates at the page s. The Serre spectral sequence of the Hopf fibration S¹ → S³ → S², over a field, does not degenerate at the page 2.
+
+**How the definition helps.** Degeneration at the page s makes this page the final one. If the page 2 has one nonzero row, each chain of subgroups has one nonzero quotient. Over a field, dim Hⁿ is the sum of dim E<sub>∞</sub><sup>p,q</sup> over p + q = n. Also dim E<sub>r+1</sub><sup>p,q</sup> is dim E<sub>r</sub><sup>p,q</sup> minus the ranks of the two maps d<sub>r</sub> at that place. So no dimension drops after the page s exactly when d<sub>r</sub> = 0 for all r ≥ s (our own account). For the Hopf fibration, E<sub>2</sub><sup>p,q</sup> = H<sup>p</sup>(S²; H<sup>q</sup>(S¹)) has dimension 1 at (0, 0), (2, 0), (0, 1) and (2, 1), while the cohomology of S³ has total dimension 2 (our own). The work is to prove in each case that the differentials vanish.
+
+**Wikipedia:** [Spectral sequence](https://en.wikipedia.org/wiki/Spectral_sequence), [Serre spectral sequence](https://en.wikipedia.org/wiki/Serre_spectral_sequence). It says: “The spectral sequence is regular or degenerates at r₀ if the differentials d<sub>r</sub><sup>p,q</sup> are zero for all r ≥ r₀. If in particular there is r₀ ≥ 2, such that the r₀<sup>th</sup> sheet is concentrated on a single row or a single column, then we say it collapses.”
+
+**Sources:**
+
+- [John McCleary, A User's Guide to Spectral Sequences, Cambridge University Press (2000)](https://doi.org/10.1017/CBO9780511626289)
 - [C. A. Weibel, An Introduction to Homological Algebra, Cambridge University Press (1994)](https://doi.org/10.1017/CBO9781139644136)
 
 ### Requiring injectives to go to acyclics gives the Grothendieck spectral sequence
@@ -3537,6 +3997,27 @@
 **Paper or page:** [Stacks Project, Homology, Lemma 12.21.2](https://stacks.math.columbia.edu/tag/011R). It says: “d = g ∘ f : E → E so that d ∘ d = 0”
 
 **Sources:** none listed.
+
+### The two spectral sequences of the Čech–de Rham double complex identify de Rham cohomology with Čech cohomology
+
+**Remember:** Take cohomology along the columns and then along the rows, or in the other order; both lead to the cohomology of the total complex.
+
+*True by definition.* MSC 18G40 (Spectral sequences, hypercohomology), 58A12, 55N05. arXiv math.AT, math.DG. Level 3: graduate.
+
+**Definition.** A double complex is a grid of abelian groups K<sup>p,q</sup> with maps d′ : K<sup>p,q</sup> → K<sup>p+1,q</sup> and d″ : K<sup>p,q</sup> → K<sup>p,q+1</sup> such that d′ ∘ d′ = 0, d″ ∘ d″ = 0 and d′ ∘ d″ = d″ ∘ d′. Its total complex Tot has in degree n the sum of the K<sup>p,q</sup> with p + q = n, with differential d′ + (−1)<sup>p</sup> d″. Filtering Tot by p, or by q, gives two spectral sequences. The second page of one is the cohomology for d″ and then for d′. The other uses the opposite order. If K<sup>p,q</sup> = 0 unless p ≥ 0 and q ≥ 0, both converge to the cohomology of Tot: each final page lists the successive quotients of a finite chain of subgroups of Hⁿ(Tot).
+
+**Problem.** Let M be a smooth manifold with an open cover U whose nonempty finite intersections are all contractible. Let K<sup>p,q</sup> be the product, over the intersections of p + 1 sets of U, of the spaces of differential q-forms on them. Let d′ be the alternating sum of restrictions and d″ the exterior derivative. Then one second page is the de Rham cohomology of M, in the column p = 0. The other is the Čech cohomology of U with real coefficients, in the row q = 0. So the two are isomorphic in each degree.
+
+**How the definition helps.** Each spectral sequence collapses for its own reason. For fixed q, the row of q-forms is exact except at p = 0, where the kernel of d′ is the q-forms on M. A partition of unity proves this. For fixed p, the column is exact except at q = 0, where the kernel of d″ is the locally constant functions, one real number for each intersection. The Poincaré lemma, with homotopy invariance for contractible sets, proves this, and these numbers form the Čech complex. A page with one row or one column has no later nonzero differential, so both second pages are the cohomology of Tot (our own account, after Bott and Tu). The work is in these two lemmas.
+
+**Wikipedia:** [Čech cohomology](https://en.wikipedia.org/wiki/%C4%8Cech_cohomology). It says: “If X is a differentiable manifold and the cover 𝒰 of X is a "good cover" (i.e. all the sets U<sub>α</sub> are contractible to a point, and all finite intersections of sets in 𝒰 are either empty or contractible to a point), then Ȟ<sup>\*</sup>(𝒰;ℝ) is isomorphic to the de Rham cohomology.”
+
+**Paper or page:** [Homological Algebra, Lemma 12.25.3](https://stacks.math.columbia.edu/tag/0132), [Homological Algebra, Lemma 12.25.1](https://stacks.math.columbia.edu/tag/0130). It says: “Assume that for every n ∈ 𝐙 there are only finitely many nonzero K<sup>p,q</sup> with p + q = n. Then … the spectral sequences (′E<sub>r</sub>, ′d<sub>r</sub>)<sub>r ≥ 0</sub> and (″E<sub>r</sub>, ″d<sub>r</sub>)<sub>r ≥ 0</sub> converge to H<sup>\*</sup>(Tot(K<sup>•,•</sup>))”
+
+**Sources:**
+
+- [Raoul Bott and Loring W. Tu, Differential Forms in Algebraic Topology, Graduate Texts in Mathematics, Springer (1982)](https://doi.org/10.1007/978-1-4757-3951-0)
+- [André Weil, Sur les théorèmes de de Rham, Commentarii Mathematici Helvetici 26 (1952) 119–145](https://doi.org/10.1007/BF02564296)
 
 ### Weak Serre subcategories let finiteness pass from a page to cohomology
 
@@ -3623,6 +4104,27 @@
 **Wikipedia:** [Stable module category](https://en.wikipedia.org/wiki/Stable_module_category). It says: “One can show that there exist isomorphisms H̲o̲m̲(Ωⁿ(M), N) ≅ Extⁿ<sub>kG</sub>(M,N) ≅ H̲o̲m̲(M, Ω⁻ⁿ(N)) for every positive integer n.”
 
 **Sources:** none listed.
+
+### A map of distinguished triangles that is an isomorphism at two places is an isomorphism at the third
+
+**Remember:** A shift and a class of triangles X → Y → Z → X\[1\], closed under rotation, in which every map has a cone and every square extends to a map of triangles.
+
+*True by definition.* MSC 18G80 (Derived categories, triangulated categories). arXiv math.CT, math.KT. Level 3: graduate.
+
+**Definition.** A triangulated category is an additive category with a shift functor X ↦ X\[1\] that is an equivalence and a class of distinguished triangles X → Y → Z → X\[1\]. The class is closed under isomorphism and contains X → X → 0 → X\[1\], with first map the identity. Every morphism f is the first map of a distinguished triangle, and Z is then called a cone of f. A triangle (f, g, h) is distinguished exactly when its rotation (g, h, −f\[1\]) is. A commutative square between the first maps of two distinguished triangles extends to a map of triangles. The octahedral axiom relates the cones of f, g and g ∘ f.
+
+**Problem.** Let (a, b, c) be a map from a distinguished triangle X → Y → Z → X\[1\] to a distinguished triangle X′ → Y′ → Z′ → X′\[1\]. If two of a, b and c are isomorphisms, then so is the third. So a cone of f is unique up to isomorphism, but the isomorphism is not unique. Also, f is an isomorphism exactly when its cone is zero. For complexes up to chain homotopy: a chain map is a chain homotopy equivalence exactly when the identity of its mapping cone is homotopic to zero.
+
+**How the definition helps.** The axioms make each functor Hom(W, −) turn a distinguished triangle, continued by rotation, into a long exact sequence of abelian groups. If a and b are isomorphisms, the five lemma shows that composition with c is a bijection Hom(W, Z) → Hom(W, Z′) for every W. The cases W = Z′ and W = Z give an inverse of c. Two distinguished triangles with the same first map are joined by a map (identity, identity, c), by the axiom on squares, but the axiom does not make c unique (our own summary). The work is to check the axioms in each example, above all the rotation axiom.
+
+**Wikipedia:** [Triangulated category](https://en.wikipedia.org/wiki/Triangulated_category). It says: “It follows from the other axioms that an exact triangle (and in particular the object Z) is determined up to isomorphism by the morphism X→Y, although not always up to a unique isomorphism.”
+
+**Paper or page:** [Derived Categories, Lemma 13.4.3](https://stacks.math.columbia.edu/tag/014A), [Derived Categories, Lemma 13.4.9](https://stacks.math.columbia.edu/tag/05QR). It says: “Let 𝒟 be a pre-triangulated category. Let (a, b, c) : (X, Y, Z, f, g, h) → (X′, Y′, Z′, f′, g′, h′) be a morphism of distinguished triangles. If two among a, b, c are isomorphisms so is the third.”
+
+**Sources:**
+
+- [Amnon Neeman, Triangulated Categories, Princeton University Press (2001)](https://doi.org/10.1515/9781400837212)
+- [R. Hartshorne, Residues and Duality, Lecture Notes in Mathematics, Springer (1966)](https://doi.org/10.1007/BFb0080482)
 
 ### A right adjoint to the inclusion makes a triangulated subcategory thick
 
@@ -3780,6 +4282,48 @@
 **Paper or page:** [Injectives, Lemma 19.13.4](https://stacks.math.columbia.edu/tag/07D9). It says: “Let A be a Grothendieck abelian category. Then (1) D(A) has both direct sums and products, (2) direct sums are obtained by taking termwise direct sums of any complexes, (3) products are obtained by taking termwise products of K-injective complexes.”
 
 **Sources:** none listed.
+
+### Maps in the derived category into a bounded below complex of injectives are chain maps up to homotopy
+
+**Remember:** Keep all complexes, and give every chain map that is an isomorphism on cohomology an inverse.
+
+*True by definition.* MSC 18G80 (Derived categories, triangulated categories), 18G10. arXiv math.CT, math.KT. Level 3: graduate.
+
+**Definition.** Let A be an abelian category, for example the modules over a ring. A quasi-isomorphism is a chain map of complexes that induces isomorphisms on all cohomology groups. The derived category D(A) has the complexes in A as objects. A morphism X → Y in D(A) is a pair of chain maps X ← X′ → Y, taken up to chain homotopy, in which X′ → X is a quasi-isomorphism. Two pairs give the same morphism if a third pair maps to both compatibly.
+
+**Problem.** Let I be a bounded below complex of injective objects: Iⁿ = 0 for all small n, and every map from a subobject of an object M to Iⁿ extends to M. Then for every complex X, the morphisms X → I in D(A) are the chain maps X → I modulo chain homotopy. Let B → I be an injective resolution of an object B, that is, a quasi-isomorphism from B in degree 0 to such a complex I. Let B\[n\] be B placed in degree −n. So for every object M, the morphisms M → B\[n\] in D(A) form Extⁿ(M, B), which is Hⁿ(Hom(M, I)).
+
+**How the definition helps.** The definition inverts the quasi-isomorphisms, and maps into I already treat them as invertible. The reason is that every chain map from an exact complex to I is homotopic to zero. Injectivity builds this homotopy degree by degree, from where I starts (our own account). So for a quasi-isomorphism s : X′ → X, every chain map X′ → I is homotopic to g ∘ s for a chain map g : X → I, unique up to homotopy. Hence each pair X ← X′ → I equals g in D(A). The lower bound is needed (our own example). Over the ring ℤ/4, the complex with ℤ/4 in every degree and every map multiplication by 2 is exact, and its terms are injective. It is zero in D(A), but its identity map is not homotopic to zero.
+
+**Wikipedia:** [Derived category](https://en.wikipedia.org/wiki/Derived_category). It says: “A morphism in the derived category with codomain being a bounded below complex of injective objects is the same as a morphism to this complex in the homotopy category; this follows from termwise injectivity.”
+
+**Paper or page:** [Derived Categories, Lemma 13.18.8](https://stacks.math.columbia.edu/tag/05TG), [Derived Categories, Proposition 13.23.1](https://stacks.math.columbia.edu/tag/013V). It says: “Let 𝒜 be an abelian category. Let I<sup>•</sup> be bounded below complex consisting of injective objects. Let L<sup>•</sup> ∈ K(𝒜). Then Mor<sub>K(𝒜)</sub>(L<sup>•</sup>, I<sup>•</sup>) = Mor<sub>D(𝒜)</sub>(L<sup>•</sup>, I<sup>•</sup>).”
+
+**Sources:**
+
+- [R. Hartshorne, Residues and Duality, Lecture Notes in Mathematics, Springer (1966)](https://doi.org/10.1007/BFb0080482)
+- [C. A. Weibel, An Introduction to Homological Algebra, Cambridge University Press (1994)](https://doi.org/10.1017/CBO9781139644136)
+
+### Maps out of a fixed object turn every distinguished triangle into a long exact sequence
+
+**Remember:** A functor to abelian groups that sends each distinguished triangle X → Y → Z → X\[1\] to an exact sequence H(X) → H(Y) → H(Z).
+
+*True by definition.* MSC 18G80 (Derived categories, triangulated categories), 18G15. arXiv math.CT, math.KT. Level 3: graduate.
+
+**Definition.** A triangulated category is an additive category with a shift functor X ↦ X\[1\] and a class of distinguished triangles X → Y → Z → X\[1\], subject to axioms. An example is the complexes of modules up to chain homotopy, with mapping cone sequences as triangles. An additive functor H from a triangulated category to abelian groups is cohomological if it sends every distinguished triangle to an exact sequence H(X) → H(Y) → H(Z). This entry follows Wikipedia, which cites Weibel. The Stacks Project calls such a functor homological.
+
+**Problem.** For every object W of a triangulated category, the functor Hom(W, −) is cohomological. So each distinguished triangle X → Y → Z → X\[1\] gives a long exact sequence ⋯ → Hom(W, X\[i\]) → Hom(W, Y\[i\]) → Hom(W, Z\[i\]) → Hom(W, X\[i+1\]) → ⋯. In the derived category of modules over a ring R, the case W = R is the long exact sequence of the cohomology groups of a triangle. For a module W and the triangle of a short exact sequence of modules, it is the long exact sequence of Ext groups.
+
+**How the definition helps.** The definition asks for exactness at one place only, and the rotation axiom moves every place of the long sequence to that place. For Hom(W, −) the proof uses the axiom that a commutative square between the first maps of two distinguished triangles extends to a map of triangles. Applied to X → X → 0 → X\[1\] and the given triangle, it gives g ∘ f = 0. If u : W → Y has g ∘ u = 0, the same axiom, applied to rotations of the given triangle and of W → W → 0 → W\[1\], gives v : W → X with f ∘ v = u. The two examples are our own: in the derived category, maps R → X\[i\] form Hⁱ(X), and maps W → X\[i\] form Extⁱ(W, X). The work is to prove the axioms for the derived category.
+
+**Wikipedia:** [Triangulated category](https://en.wikipedia.org/wiki/Triangulated_category). It says: “A key example is: for each object B in a triangulated category D, the functors Hom(B, -) and Hom(-, B) are cohomological, with values in the category of abelian groups.”
+
+**Paper or page:** [Derived Categories, Lemma 13.4.2](https://stacks.math.columbia.edu/tag/0149), [Derived Categories, Definition 13.3.5](https://stacks.math.columbia.edu/tag/0147). It says: “Let 𝒟 be a pre-triangulated category. For any object W of 𝒟 the functor Hom<sub>𝒟</sub>(W, −) is homological, and the functor Hom<sub>𝒟</sub>(−, W) is cohomological.”
+
+**Sources:**
+
+- [C. A. Weibel, An Introduction to Homological Algebra, Cambridge University Press (1994)](https://doi.org/10.1017/CBO9781139644136)
+- [Amnon Neeman, Triangulated Categories, Princeton University Press (2001)](https://doi.org/10.1515/9781400837212)
 
 ### Non-degeneracy makes the cohomology functors of a t-structure detect isomorphisms
 
@@ -4580,6 +5124,24 @@
 **Sources:**
 
 - [Ronald Brown, Fibrations of groupoids, Journal of Algebra 15 (1970) 103–132](https://doi.org/10.1016/0021-8693(70)90089-X)
+
+### A simplicial set is a functor on the finite ordered sets, and the simplicial identities say the same thing with face and degeneracy maps
+
+**Remember:** A set Xₙ for each n, and a map Xₙ → Xₘ for each order-preserving map from 0 &lt; 1 &lt; … &lt; m to 0 &lt; 1 &lt; … &lt; n, in a way that respects composition.
+
+*True by definition.* MSC 18N50 (Simplicial sets, simplicial objects), 55U10. arXiv math.AT, math.CT. Level 3: graduate.
+
+**Definition.** Let Δ be the category whose objects are the ordered sets \[n\] of the integers 0, 1, …, n, for n ≥ 0, and whose morphisms are the maps f with f(i) ≤ f(j) for i ≤ j. A simplicial set X is a functor from the opposite category of Δ to sets. So X gives a set Xₙ of n-simplices for each n, and a map Xₙ → Xₘ for each morphism \[m\] → \[n\], in a way that respects composition. The face map d<sub>i</sub> : Xₙ → Xₙ₋₁ comes from the injection \[n − 1\] → \[n\] that misses i. The degeneracy map s<sub>i</sub> : Xₙ → Xₙ₊₁ comes from the surjection \[n + 1\] → \[n\] that takes the value i twice.
+
+**Problem.** The face and degeneracy maps of a simplicial set satisfy the simplicial identities: d<sub>i</sub> d<sub>j</sub> = d<sub>j−1</sub> d<sub>i</sub> for i &lt; j; s<sub>i</sub> s<sub>j</sub> = s<sub>j+1</sub> s<sub>i</sub> for i ≤ j; d<sub>i</sub> s<sub>j</sub> = s<sub>j−1</sub> d<sub>i</sub> for i &lt; j; d<sub>i</sub> s<sub>j</sub> is the identity for i = j and for i = j + 1; d<sub>i</sub> s<sub>j</sub> = s<sub>j</sub> d<sub>i−1</sub> for i &gt; j + 1. Conversely, sets Xₙ with maps d<sub>i</sub> and s<sub>i</sub> that satisfy these identities come from exactly one simplicial set. A map of simplicial sets, that is, a natural transformation, is a family of maps Xₙ → Yₙ that commutes with every d<sub>i</sub> and every s<sub>i</sub>.
+
+**How the definition helps.** The functor definition holds all the compatibilities at once. For a space T, the n-simplices of Sing(T) are the continuous maps from the standard simplex Δⁿ to T. A morphism \[m\] → \[n\] acts through the affine map Δᵐ → Δⁿ that it gives on the vertices, so Sing(T) is a simplicial set with no identities to check (our own example). The identities are equalities between composites in Δ. The work is the converse. Every morphism of Δ factors in exactly one way as a surjection followed by an injection. So the injections that miss one value and the surjections that repeat one value generate Δ, and the identities give all the relations between them (our own).
+
+**Wikipedia:** [Simplicial set](https://en.wikipedia.org/wiki/Simplicial_set). It says: “Conversely, given a sequence of sets Xₙ together with maps d<sub>n,i</sub> : Xₙ → Xₙ₋₁ and s<sub>n,i</sub> : Xₙ → Xₙ₊₁ that satisfy the simplicial identities, there is a unique simplicial set X that has these face and degeneracy maps. So the identities provide an alternative way to define simplicial sets.”
+
+**Sources:**
+
+- [S. Eilenberg and J. A. Zilber, Semi-simplicial complexes and singular homology, Annals of Mathematics 51 (1950) 499–513](https://doi.org/10.2307/1969364)
 
 ### Augmented simplicial sets make the join preserve colimits in each variable
 
@@ -6536,6 +7098,25 @@
 - [Peter Scholze (with Dustin Clausen), Lectures on Condensed Mathematics, lecture notes, University of Bonn (2019)](https://www.math.uni-bonn.de/people/scholze/Condensed.pdf)
 - [Duality for condensed cohomology of the Weil group of a p-adic field, arXiv:2402.05565](https://arxiv.org/abs/2402.05565)
 - [Bhargav Bhatt and Peter Scholze, The pro-étale topology for schemes, Astérisque 369 (2015), 99–201](https://doi.org/10.24033/ast.960)
+
+### Sheaves on a locally compact Hausdorff space descend along covers by profinite sets, so the same recipe defines sheaves on every condensed anima
+
+**Remember:** Probe X by profinite sets S: a sheaf on X is a compatible family of modules over the rings of continuous functions S → ℤ.
+
+*True by definition. Confidence: medium.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 55N30, 18F10. arXiv math.AT, math.AG. Level 4: research.
+
+**Definition.** A profinite set is a compact, totally disconnected Hausdorff space. For a profinite set S, D(S) is the category of sheaves on S with values in D(ℤ), the derived category of abelian groups. It is the derived category of modules over the ring of continuous functions S → ℤ. A condensed anima is a sheaf of anima (spaces up to homotopy) on profinite sets, where a cover is a finite, jointly surjective family. For a condensed anima X, D(X) is the limit of the categories D(S) over all maps S → X. Between profinite sets every map has a lower shriek, the plain pushforward f<sub>\*</sub>.
+
+**Problem.** Call a family of maps X<sub>i</sub> → X of locally compact Hausdorff spaces a cover if each compact subset of X is a finite union of images of compact subsets of the X<sub>i</sub>. Let Ŝhv(X) be the left-completed sheaves on X with values in D(ℤ): the limit over n of the sheaves with no cohomology below degree −n. Then Ŝhv is a hypersheaf of categories for these covers. Each X has such a cover by a disjoint union of profinite sets. For ℝⁿ, Ŝhv is the usual derived category of sheaves.
+
+**How the definition helps.** The theorem shows that the limit over profinite sets gives the known answer on a space: a sheaf on X is a sheaf on a profinite cover with gluing data (our own reading). Smallest case: binary expansion maps the Cantor set onto \[0, 1\], and this is a cover. The proof uses proper base change to check descent at the points of X, where a cover splits; this is the work. The notes state without proof that lower shriek is then defined for finite-dimensional compact Hausdorff spaces and behaves as expected, but not for the Hilbert cube. So ℝⁿ keeps the dualizing object ℤ\[n\] (our own reading of "as expected"). Open immersions of locally profinite sets are cohomologically étale.
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “Then X ↦ Ŝhv(X, D(ℤ)) defines a hypersheaf of ∞-categories on C, which agrees with the sheafification of X ↦ Shv(X, D(ℤ)).”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+- [C. Heyer and L. Mann, 6-Functor Formalisms and Smooth Representations, arXiv:2410.13038](https://arxiv.org/abs/2410.13038)
 
 ### Small presheaves give the free cocompletion of a large category
 
@@ -8932,6 +9513,25 @@
 
 - [B. Day, On closed categories of functors, Reports of the Midwest Category Seminar IV, Lecture Notes in Mathematics 137 (1970)](https://doi.org/10.1007/BFb0060438)
 
+### The lax monoidal structure of a 3-functor formalism is the exterior product, and it contains the projection formula
+
+**Remember:** Lax gives the exterior product D(X) × D(Y) → D(X × Y), which need not be an equivalence; its pullback along the diagonal is ⊗, and X × Y ← X → Y read in two ways is the projection formula.
+
+*True by definition.* MSC 18M05 (Monoidal categories, symmetric monoidal categories), 14F08, 18N60. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** A functor F between categories with tensor products is lax symmetric monoidal if it comes with maps 1 → F(1) and F(X) ⊗ F(Y) → F(X ⊗ Y), natural and compatible with the unit, commutativity and associativity rules. The maps need not be invertible; if they are, F is symmetric monoidal. A 3-functor formalism is a lax symmetric monoidal functor D from correspondences X ← W → Y, with tensor product X × Y, to ∞-categories (categories in which maps between two objects form a space), with the product of categories. D sends X ← W → Y, with legs f and g, to g<sub>!</sub>f<sup>\*</sup>. The lax structure is a functor D(X) × D(Y) → D(X × Y), the exterior product A ⊠ B. Pullback along the diagonal Δ of X gives the tensor product: A ⊗ B = Δ<sup>\*</sup>(A ⊠ B). Lax is the right word: for X = Y a point, the lax map D(∗) × D(∗) → D(∗) is ⊗, which is not an equivalence.
+
+**Problem.** Every 3-functor formalism satisfies the projection formula. Let f : X → Y be a map in E, let A be in D(X) and B in D(Y). Then f<sub>!</sub>A ⊗ B ≅ f<sub>!</sub>(A ⊗ f<sup>\*</sup>B), naturally in A and B.
+
+**How the definition helps.** The formula says that D respects one composite, written in two ways. Take the correspondence X × Y ← X → Y, with legs (id, f) and f, from the pair (X, Y) to Y. First way: apply X = X → Y to the first entry, then the diagonal correspondence Y × Y ← Y = Y. On objects: (A, B) ↦ (f<sub>!</sub>A, B) ↦ f<sub>!</sub>A ⊗ B. Second way: apply X × Y ← X = X, then X = X → Y. On objects: (A, B) ↦ A ⊗ f<sup>\*</sup>B ↦ f<sub>!</sub>(A ⊗ f<sup>\*</sup>B). Both composites are the same correspondence, because the fibre product of X × Y → Y × Y with the diagonal of Y is X. The work went into lax functors between ∞-categories and into building D.
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “The lax symmetric monoidal structure defines a natural “exterior tensor product” functor D(X) ⊗ D(X) → D(X × X). Together with the (diagonal) pullback defined just below, this defines the tensor product ⊗ on D(X).”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+- [L. Mann, A p-adic 6-functor formalism in rigid-analytic geometry, arXiv:2206.02022 (2022)](https://arxiv.org/abs/2206.02022)
+
 ### Defining negligible maps by traces makes the quotient's trace pairings nondegenerate
 
 **Remember:** Remove exactly the maps that no trace can detect.
@@ -10397,6 +10997,25 @@
 - [J. Lurie, Higher Topos Theory, Annals of Mathematics Studies 170, Princeton University Press, 2009](https://doi.org/10.1515/9781400830558)
 - [J. E. Bergner, A model category structure on the category of simplicial categories, Transactions of the American Mathematical Society 359 (2007) 2043–2058](https://doi.org/10.1090/S0002-9947-06-03987-0)
 
+### Truncated maps let the two adjoints of pullback be compared by induction on the diagonal
+
+**Remember:** A map is n-truncated when its diagonal is (n−1)-truncated, and (−2)-truncated means isomorphism: after n + 2 diagonals one reaches an isomorphism.
+
+*True by definition.* MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 14F08. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** Let C be an ∞-category with finite limits (a category in which maps between two objects form a space). A map f : X → Y is (−2)-truncated if it is an isomorphism. For n ≥ −1 it is n-truncated if its diagonal X → X ×<sub>Y</sub> X is (n−1)-truncated. So (−1)-truncated means monomorphism, such as an open or a closed immersion. In an ordinary category every map is 0-truncated, because every diagonal is a monomorphism. For the classifying stack BG of a finite group G, the map BG → point is 1-truncated: its diagonal has the finite set G as fibre.
+
+**Problem.** Let I and P be classes of maps that contain the isomorphisms and are stable under pullback, composition and diagonals. For f in I let f<sup>\*</sup> have a left adjoint f<sub>!</sub>, and for f in P a right adjoint f<sub>\*</sub>, with base change and the projection formula. For each pullback square of j in I and g in P, with pullbacks j′ and g′, let the natural map j<sub>!</sub>g′<sub>\*</sub> → g<sub>\*</sub>j′<sub>!</sub> be an isomorphism. Then every truncated map f in both I and P has a natural isomorphism f<sub>!</sub> ≅ f<sub>\*</sub>.
+
+**How the definition helps.** Truncation gives the induction a first step and an end. If n = −2, f is an isomorphism and both adjoints are the inverse of f<sup>\*</sup>. In general let g and h be the projections X ×<sub>Y</sub> X → X. The diagonal Δ is in I and P and is (n−1)-truncated, so Δ<sub>!</sub> ≅ Δ<sub>\*</sub> by induction. Then f<sub>!</sub> = f<sub>!</sub>g<sub>\*</sub>Δ<sub>\*</sub> ≅ f<sub>!</sub>g<sub>\*</sub>Δ<sub>!</sub> ≅ f<sub>\*</sub>h<sub>!</sub>Δ<sub>!</sub> = f<sub>\*</sub>. The outer steps use g∘Δ = id = h∘Δ, and the third step is the exchange condition. Smallest case (our own): a covering map with finitely many sheets, with I the local homeomorphisms and P the proper maps. Its diagonal is the inclusion of an open and closed subset, where extension by zero is both adjoints of restriction.
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “For any f ∈ I ∩ P, there is a natural isomorphism f<sub>!</sub> ≅ f<sub>\*</sub> between the left and the right adjoint of f<sup>\*</sup>. Indeed, we argue by induction on n such that f is n-truncated.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+- [J. Lurie, Higher Topos Theory, Annals of Mathematics Studies 170, Princeton University Press, 2009](https://doi.org/10.1515/9781400830558)
+
 ### A Stefanich ring is a string of categories, so commutative rings embed by construction
 
 **Remember:** Each level is the endomorphisms of the unit of the next level.
@@ -10581,6 +11200,24 @@
 **Sources:**
 
 - [Tom Leinster, A Survey of Definitions of n-Category, arXiv:math/0107188 (2001)](https://arxiv.org/abs/math/0107188)
+
+### A symmetric monoidal ∞-category is a fibration over finite sets, and a lax monoidal functor is a map of fibrations
+
+**Remember:** A symmetric monoidal ∞-category is a functor from finite sets with partial maps to ∞-categories that sends I to the I-fold power of one category; the map I → ∗ gives the tensor product.
+
+*Makes the theorem clean to state or prove.* MSC 18N70 (∞-operads and higher algebra), 18M05, 18N60. arXiv math.CT, math.AT. Level 4: research.
+
+**Definition.** Let Fin be the category of finite sets and partially defined maps. A commutative monoid in an ∞-category C (a category in which maps between two objects form a space) is a functor X : Fin → C such that X(I) is the product of the X({i}), through the partial maps I ⇢ {i} that keep only i. Smallest case: for a commutative monoid M in sets, X(I) = M<sup>I</sup>, the map I → ∗ adds all entries, and ∅ → ∗ gives 0. A symmetric monoidal ∞-category is a commutative monoid in ∞-categories. The notes encode it as a coCartesian fibration T → Fin. An object of T is a family (X<sub>i</sub>) indexed by a finite set I. A map to (Y<sub>j</sub>) is a partial map f : I ⇢ J with, for each j, a map to Y<sub>j</sub> from the tensor product of the X<sub>i</sub> with f(i) = j.
+
+**Problem.** Let C be a symmetric monoidal ∞-category with fibration T → Fin, and D an ∞-category with finite products. Then lax symmetric monoidal functors from C to D with the product are the same as functors F : T → D that send each family (X<sub>i</sub>) to the product of the F(X<sub>i</sub>). The notes state this and cite Lurie's Higher Algebra. So a 3-functor formalism is one functor with one condition.
+
+**How the definition helps.** For ordinary categories, a symmetric monoidal structure needs associativity and commutativity isomorphisms with axioms, and for ∞-categories such a list has no end. The fibration needs no list: the two ways to bracket three objects are two ways to factor {1, 2, 3} → ∗ through a set with two elements. A functor of such fibrations is lax symmetric monoidal if it preserves the universal (coCartesian) lifts of the maps I ⇢ {i}. It need not preserve the lift of I → ∗; what remains is the map F(X) ⊗ F(Y) → F(X ⊗ Y). The work is Lurie's straightening theorem, which turns such fibrations into functors.
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “A symmetric monoidal ∞-category is a coCartesian fibration C<sup>⊗</sup> → Fin<sup>part</sup> such that, denoting C = C<sup>⊗</sup><sub>∗</sub> the fibre over the one-element set ∗ ∈ Fin<sup>part</sup>, for all finite sets I the functor C<sup>⊗</sup><sub>I</sub> → ∏<sub>i∈I</sub> C, induced by the partially defined maps I ⇢ {i} sending i to i (and the rest nowhere), is an equivalence.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
 
 ### Defining 2-rings as commutative algebras makes the finite spectra the initial 2-ring
 

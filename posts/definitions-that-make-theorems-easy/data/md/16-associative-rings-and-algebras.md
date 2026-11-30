@@ -820,6 +820,24 @@
 
 **Sources:** none listed.
 
+### The Leibniz rule makes the cohomology of a differential graded algebra a graded algebra
+
+**Remember:** A graded algebra with a map d of degree 1 such that d² = 0 and d(ab) = (da)b + (−1)ᵖ a(db) for a of degree p.
+
+*True by definition.* MSC 16E45 (Differential graded algebras and applications (associative algebraic aspects)), 18G35, 55N45. arXiv math.KT, math.AT. Level 3: graduate.
+
+**Definition.** A graded algebra over a commutative ring k is a k-algebra A that is the direct sum of submodules Aⁿ, one for each integer n, with 1 in A⁰ and A<sup>p</sup> · A<sup>q</sup> ⊆ A<sup>p+q</sup>. A differential graded algebra is a graded algebra with k-linear maps d : Aⁿ → Aⁿ⁺¹ such that d² = 0 and d(ab) = (da)b + (−1)<sup>p</sup> a(db) for a in A<sup>p</sup>. The second rule is the graded Leibniz rule. Many books let d lower the degree instead. A cocycle is an element with da = 0, and a coboundary is an element of the form dc. The cohomology H(A) is the cocycles modulo the coboundaries, in each degree.
+
+**Problem.** For every differential graded algebra A, the product of A induces a product on H(A), and with it H(A) is a graded algebra. Two examples. The differential forms on a smooth manifold, with the wedge product and the exterior derivative, give the de Rham cohomology ring. The singular cochains of a space, the functions on maps of simplices into it, with the cup product, give the singular cohomology ring.
+
+**How the definition helps.** The Leibniz rule is exactly what the proof needs. If da = 0 and db = 0, then d(ab) = (da)b ± a(db) = 0, so a product of cocycles is a cocycle. If also a = dc, then ab = (dc)b = d(cb), because the other term of d(cb) contains db = 0. So a coboundary times a cocycle is a coboundary, and the same holds on the other side. So the class of ab depends only on the classes of a and b (our own account). The rule also gives d(1) = 0, and the associative law passes to H(A). No step is hard. The work is to check the Leibniz rule in each example, for the cup product by the faces of a simplex. The cup product of cochains is not graded commutative, but the product on cohomology is, and that needs a separate proof.
+
+**Wikipedia:** [Differential graded algebra](https://en.wikipedia.org/wiki/Differential_graded_algebra). It says: “In fact, the homology groups form a DGA with zero differential. Analogously, one can define the cohomology groups of a cochain complex, which also form a graded algebra with zero differential.”
+
+**Paper or page:** [Differential Graded Algebra, Definition 22.3.1](https://stacks.math.columbia.edu/tag/061V). It says: “a cochain complex A<sup>•</sup> of R-modules endowed with R-bilinear maps A<sup>n</sup> × A<sup>m</sup> → A<sup>n+m</sup>, (a, b) ↦ ab such that d<sup>n+m</sup>(ab) = d<sup>n</sup>(a)b + (−1)<sup>n</sup> a d<sup>m</sup>(b) and such that ⨁ A<sup>n</sup> becomes an associative and unital R-algebra.”
+
+**Sources:** none listed.
+
 ### Pseudo-inverses make commutative von Neumann regular rings a variety
 
 **Remember:** Ask the inverse to be regular too, and it becomes unique.

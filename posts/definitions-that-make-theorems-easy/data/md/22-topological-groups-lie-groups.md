@@ -1437,6 +1437,24 @@
 
 **Sources:** none listed.
 
+### On the classifying stack of a locally profinite group, suave means admissible and prim means compact
+
+**Remember:** A smooth representation of G is a sheaf on the classifying stack ∗/G: it is suave when its invariants under every compact open subgroup of finite cohomological dimension are perfect, and prim when it is a compact object.
+
+*Makes the theorem clean to state or prove.* MSC 22E50 (Representations of Lie and linear algebraic groups over local fields), 14F08, 20J06. arXiv math.RT, math.AG. Level 4: research.
+
+**Definition.** Let G be a locally profinite group, such as GLₙ(ℚₚ), and Λ a commutative ring. A smooth representation is a Λ-module with a linear action of G in which every vector has an open stabilizer. Heyer and Mann build a six-functor formalism X ↦ D(X, Λ) on condensed anima, which contain the locally compact Hausdorff spaces and the quotient ∗/G of a point by G. Suppose G has locally finite Λ-cohomological dimension: some open profinite subgroup K has finite Λ-cohomological dimension. Then D(∗/G, Λ) is the derived category of smooth representations. An object V is admissible if V<sup>K</sup> is a perfect complex for every compact open K of finite Λ-cohomological dimension.
+
+**Problem.** Let G have locally finite Λ-cohomological dimension, and let f: ∗/G → ∗ be the map to the point. An object V of D(∗/G, Λ) is f-suave if and only if it is admissible, and f-prim if and only if it is a compact object (Hom(V, −) commutes with filtered colimits). Here f-suave, or f-prim, means that V, as a kernel from ∗/G to the point, is a left, or a right, adjoint.
+
+**How the definition helps.** Heyer and Mann call the proof an easy application of the general results on suave and prim objects. The representations compactly induced from the trivial representation of compact open subgroups K of finite cohomological dimension are compact and prim, and they generate. The work is the construction of the formalism. Smallest case (our own): take the discrete group ℤ and a field Λ. The only compact open subgroup is trivial, and a representation is a module over Λ\[t, 1/t\]. Prim means perfect over Λ\[t, 1/t\], and suave means perfect over Λ. The regular representation Λ\[t, 1/t\] is prim and not suave.
+
+**Paper or page:** [6-Functor Formalisms and Smooth Representations](https://arxiv.org/abs/2410.13038), [6-Functor Formalisms and Smooth Representations](https://arxiv.org/abs/2410.13038). It says: “An object of D(∗/G, Λ) is: (i) f-prim if and only if it is compact. (ii) f-suave if and only if it is admissible.”
+
+**Sources:**
+
+- [C. Heyer and L. Mann, 6-Functor Formalisms and Smooth Representations, arXiv:2410.13038 (2024)](https://arxiv.org/abs/2410.13038)
+
 ### Order selects Langlands quotients
 
 **Remember:** Order the exponents before taking the quotient.

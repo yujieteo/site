@@ -351,6 +351,24 @@
 
 **Sources:** none listed.
 
+### A closed form that is not exact shows that the first de Rham cohomology of the punctured plane is not zero
+
+**Remember:** A form is closed when dω = 0 and exact when ω = dη; de Rham cohomology is the closed forms modulo the exact forms.
+
+*True by definition.* MSC 58A12 (de Rham theory in global analysis), 58A10. arXiv math.DG, math.AT. Level 2: later undergraduate.
+
+**Definition.** Let M be a smooth manifold. The exterior derivative d sends k-forms to (k + 1)-forms, and d ∘ d = 0. A k-form ω is closed if dω = 0. It is exact if ω = dη for some (k − 1)-form η. Every exact form is closed. The k-th de Rham cohomology Hᵏ(M) is the real vector space of closed k-forms modulo the exact k-forms.
+
+**Problem.** On the plane without the origin, the 1-form ω = (x dy − y dx)/(x² + y²) is closed and not exact. So the first de Rham cohomology of the punctured plane is not zero. In fact it has dimension 1, and the class of ω spans it.
+
+**How the definition helps.** The definition turns a fact of calculus into a nonzero class, and one integral proves it. A direct computation gives dω = 0. On the unit circle x = cos t, y = sin t, the form ω is dt, so its integral around the circle is 2π. The integral of an exact form df around a closed curve is 0, by the fundamental theorem of calculus. So ω is not exact (our own account). On the right half-plane, ω is the differential of the polar angle arctan(y/x). But no angle function is continuous on the whole punctured plane. The dimension 1 takes more work: a closed 1-form whose integral around the circle is 0 is exact.
+
+**Wikipedia:** [Closed and exact differential forms](https://en.wikipedia.org/wiki/Closed_and_exact_differential_forms). It says: “A simple example of a form that is closed but not exact is the 1-form dθ given by the derivative of argument on the punctured plane ℝ²∖{0}. … The form dθ generates the de Rham cohomology group H¹<sub>dR</sub>(ℝ²∖{0}) ≅ ℝ, meaning that any closed form ω is the sum of an exact form df and a multiple of dθ”
+
+**Sources:**
+
+- [R. Bott and L. W. Tu, Differential Forms in Algebraic Topology, Graduate Texts in Mathematics, Springer, 1982](https://doi.org/10.1007/978-1-4757-3951-0)
+
 ### A continuous unit normal makes signed surface flux well defined
 
 **Remember:** One continuous normal gives one sign for flux across the whole surface.
@@ -539,6 +557,24 @@
 
 **Sources:** none listed.
 
+### A partition of unity makes the Mayer–Vietoris sequence of differential forms exact
+
+**Remember:** Restrict a form to U and to V, then take the difference on U ∩ V: these two maps form a short exact sequence.
+
+*True by definition.* MSC 58A12 (de Rham theory in global analysis), 58A10. arXiv math.DG, math.AT. Level 3: graduate.
+
+**Definition.** Let M be a smooth manifold and U, V open subsets with M = U ∪ V. Write Ωᵏ(W) for the smooth k-forms on W. The Mayer–Vietoris sequence of forms is 0 → Ωᵏ(M) → Ωᵏ(U) ⊕ Ωᵏ(V) → Ωᵏ(U ∩ V) → 0. The first map restricts a form to U and to V. The second map sends (α, β) to β − α on U ∩ V. A sequence is exact if the image of each map is the kernel of the next map. The de Rham cohomology Hᵏ is the closed k-forms (dω = 0) modulo the exact ones (ω = dη).
+
+**Problem.** The sequence of forms is exact for all such U and V. So there is a long exact sequence … → Hᵏ(M) → Hᵏ(U) ⊕ Hᵏ(V) → Hᵏ(U ∩ V) → Hᵏ⁺¹(M) → …. For n ≥ 1 it gives Hᵏ(Sⁿ) ≅ ℝ for k = 0 and k = n, and Hᵏ(Sⁿ) = 0 for all other k.
+
+**How the definition helps.** Only the last map needs an idea, and a partition of unity gives it. Take smooth functions ρ<sub>U</sub> and ρ<sub>V</sub> with ρ<sub>U</sub> + ρ<sub>V</sub> = 1, where ρ<sub>U</sub> is zero outside a closed subset of M that lies in U, and ρ<sub>V</sub> likewise for V. Let ω be a form on U ∩ V. Then ρ<sub>V</sub> ω extends by zero to a form on U, and ρ<sub>U</sub> ω extends by zero to a form on V. The pair (−ρ<sub>V</sub> ω, ρ<sub>U</sub> ω) maps to ω. The rest holds because two forms that agree on U ∩ V glue to a form on M. Homological algebra then gives the long exact sequence. The work is the existence of partitions of unity, which uses that M is Hausdorff and second countable. For Sⁿ, remove each pole in turn. Each piece is diffeomorphic to ℝⁿ, which has the cohomology of a point by the Poincaré lemma. The two pieces meet in a set with the cohomology of Sⁿ⁻¹, so induction on n applies (our own account).
+
+**Wikipedia:** [Mayer–Vietoris sequence](https://en.wikipedia.org/wiki/Mayer%E2%80%93Vietoris_sequence). It says: “Then ρ<sub>V</sub> ω extends by zero to a p-form on U, and ρ<sub>U</sub> ω extends by zero to a p-form on V. … The same computation applied to the short exact sequences of vector spaces of differential forms 0 → Ωⁿ(X) → Ωⁿ(U) ⊕ Ωⁿ(V) → Ωⁿ(U∩V) → 0 yields the Mayer–Vietoris sequence for de Rham cohomology.”
+
+**Sources:**
+
+- [R. Bott and L. W. Tu, Differential Forms in Algebraic Topology, Graduate Texts in Mathematics, Springer, 1982](https://doi.org/10.1007/978-1-4757-3951-0)
+
 ### Closed twists square to zero
 
 **Remember:** Closedness removes the derivative of the twist, and odd degree removes its square.
@@ -570,6 +606,24 @@
 **nLab:** [equivariant de Rham cohomology](https://ncatlab.org/nlab/show/equivariant+de+Rham+cohomology). It says: “Equip this graded vector space Ω•(G, 𝔥∗\[1\])ᴳ with a differential d by”
 
 **Sources:** none listed.
+
+### Smoothly homotopic maps induce the same map on de Rham cohomology
+
+**Remember:** The pullback feeds a form the images of tangent vectors; it commutes with d, so it acts on closed forms modulo exact forms.
+
+*True by definition.* MSC 58A12 (de Rham theory in global analysis), 58A10. arXiv math.DG, math.AT. Level 3: graduate.
+
+**Definition.** Let f : M → N be a smooth map of smooth manifolds and ω a k-form on N. The pullback f<sup>\*</sup>ω is the k-form on M whose value on tangent vectors v₁, …, vₖ at a point p is the value of ω on their images under the derivative of f at p. Pullback commutes with the exterior derivative: f<sup>\*</sup>(dω) = d(f<sup>\*</sup>ω). So it sends closed forms (dω = 0) to closed forms and exact forms (ω = dη) to exact forms. Thus it gives a linear map f<sup>\*</sup> : Hᵏ(N) → Hᵏ(M) on de Rham cohomology, the closed k-forms modulo the exact ones.
+
+**Problem.** Let f, g : M → N be smoothly homotopic: there is a smooth map H : M × \[0, 1\] → N with H(x, 0) = f(x) and H(x, 1) = g(x). Then f<sup>\*</sup> = g<sup>\*</sup> on de Rham cohomology. So smoothly homotopy equivalent manifolds have isomorphic de Rham cohomology. For example, Hᵏ(ℝⁿ ∖ {0}) ≅ Hᵏ(Sⁿ⁻¹), and ℝⁿ has the de Rham cohomology of a point.
+
+**How the definition helps.** Since pullback commutes with d, it is enough to find linear maps K from k-forms on N to (k − 1)-forms on M with g<sup>\*</sup>ω − f<sup>\*</sup>ω = dKω + Kdω. Then for a closed form ω the difference g<sup>\*</sup>ω − f<sup>\*</sup>ω is d(Kω), which is exact. To get Kω, pull ω back along H, insert the vector field ∂/∂t in the first slot, and integrate in t from 0 to 1. The work is the proof of the formula for K, by the fundamental theorem of calculus in t (our own account; the quote only names the method). For ℝⁿ ∖ {0}, the inclusion of the unit sphere and the map x ↦ x/\|x\| are inverse to each other up to the smooth homotopy (x, t) ↦ tx + (1 − t)x/\|x\| (our own).
+
+**Wikipedia:** [Pullback (differential geometry)](https://en.wikipedia.org/wiki/Pullback_%28differential_geometry%29), [Closed and exact differential forms](https://en.wikipedia.org/wiki/Closed_and_exact_differential_forms). It says: “It is compatible with the exterior derivative d: if α is a differential form on N then φ<sup>\*</sup>(dα) = d(φ<sup>\*</sup>α). … Using contracting homotopies similar to the one used in the proof of the Poincaré lemma, it can be shown that de Rham cohomology is homotopy-invariant.”
+
+**Sources:**
+
+- [R. Bott and L. W. Tu, Differential Forms in Algebraic Topology, Graduate Texts in Mathematics, Springer, 1982](https://doi.org/10.1007/978-1-4757-3951-0)
 
 ### Boundary Hodge spectra pair up
 

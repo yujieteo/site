@@ -2458,6 +2458,24 @@
 
 - [D. Clausen, A. Mathew and M. Morrow, K-theory and topological cyclic homology of henselian pairs, Journal of the American Mathematical Society 34 (2021) 411–473](https://doi.org/10.1090/jams/961)
 
+### The filtration of TP by even degrees, descended from rings where TP is even, has prismatic cohomology as its graded pieces
+
+**Remember:** Locally in the quasisyntomic topology TP lives in even degrees; keep the degrees from 2n up and descend, and the n-th graded piece is prismatic cohomology, twisted n times and shifted by 2n.
+
+*True by definition.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 14F30, 55P43. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Topological Hochschild homology THH(A) of a commutative ring A is Hochschild homology over the sphere spectrum in the place of ℤ (a spectrum is the homotopy-theoretic version of a chain complex). It is a ring spectrum with an action of the circle, and TP(A), periodic topological cyclic homology, is its Tate construction for that action. A ring is quasisyntomic if it is p-complete with bounded p-power torsion and its cotangent complex has p-complete Tor-amplitude in degrees −1 and 0. The n-th step of the motivic filtration of the p-completion TP(A; ℤₚ): cover A in the quasisyntomic topology, keep the part of TP in degrees 2n and above, and descend.
+
+**Problem.** Bhatt, Morrow and Scholze: let A be a quasisyntomic ring. Locally for the quasisyntomic topology, the p-completed THH and TP have homotopy groups in even degrees only. The n-th graded piece of TP(A; ℤₚ) is Δ̂<sub>A</sub>{n}\[2n\], and the induced filtration of topological cyclic homology has the syntomic complexes ℤₚ(n)(A)\[2n\] as graded pieces. Here Δ̂<sub>A</sub> is a complex that Bhatt and Scholze later identified with prismatic cohomology, completed for its Nygaard filtration, and {n} a Breuil–Kisin twist.
+
+**How the definition helps.** Where TP is even, the filtration by degree has the homotopy groups as graded pieces. Quasiregular semiperfectoid rings are such rings, and they form a basis of the quasisyntomic topology. So descent defines the filtration for every quasisyntomic ring. Smallest case: A = 𝔽ₚ. By Bökstedt's theorem the homotopy of THH(𝔽ₚ) is 𝔽ₚ\[u\] with u in degree 2. The homotopy of TP(𝔽ₚ) is ℤₚ\[σ, 1/σ\] with σ in degree 2, and each graded piece is ℤₚ, the crystalline cohomology of a point (our own account). The work is flat descent for THH and the computation for perfectoid rings.
+
+**Paper or page:** [Topological Hochschild homology and integral p-adic Hodge theory](https://arxiv.org/abs/1802.03261). It says: “Locally on qSyn<sub>A</sub>, the spectra THH(−; ℤ<sub>p</sub>), TC⁻(−; ℤ<sub>p</sub>) and TP(−; ℤ<sub>p</sub>) are concentrated in even degrees.”
+
+**Sources:**
+
+- [B. Bhatt, M. Morrow and P. Scholze, Topological Hochschild homology and integral p-adic Hodge theory, arXiv:1802.03261](https://arxiv.org/abs/1802.03261)
+
 ### The Laurent quotient shifts degrees
 
 **Remember:** Periodic chains modulo negative cyclic chains are cyclic chains shifted by two.
