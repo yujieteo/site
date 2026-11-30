@@ -3,7 +3,7 @@
     python3 scripts/singapore-food/page.py [--derived DIR] [--out DIR]
 
 Reads research/singapore-food/derived (places.tsv, dishes.tsv, summary.json) and raw (articles.tsv, places.tsv).
-Writes posts/singapore-food/data/: ranked.json, rest.json and dishes/<town>.json, and derived/tables.md.
+Writes posts/singapore-food/data/: ranked.json, rest.json, ratings.json and dishes/<town>.json, and derived/tables.md.
 The order of the fields of a place is the order that src/kit/entry/sgfood.ts reads.
 """
 from __future__ import annotations
@@ -76,6 +76,18 @@ def main() -> None:
     head = {"asof": summary["asof"], "cpi": summary["cpi"], "outlets": outlets, "towns": towns, "slugs": [slug(t) for t in towns], "cuisines": cuisines, "top": 20}
     (out / "ranked.json").write_text(json.dumps({**head, "places": ranked}, ensure_ascii=False, separators=(",", ":")))
     (out / "rest.json").write_text(json.dumps(rest, ensure_ascii=False, separators=(",", ":")))
+
+    # Match saved snapshots by branch, since the sequential place IDs can change on a new fit.
+    branch_ids = defaultdict(list)
+    for p in places:
+        branch_ids[p["name"], p["postal"], p["unit"]].append(p["id"])
+    ratings = {}
+    for r in read(RAW / "ratings.tsv"):
+        ids = branch_ids[r["name"], r["postal"], r["unit"]]
+        if len(ids) == 1:
+            ratings[ids[0]] = {"stars": float(r["stars"]), "reviews": int(r["reviews"]) if r["reviews"] else None,
+                               "url": r["url"], "checked": r["checked"], "sourceDate": r["source_date"], "postal": r["postal"]}
+    (out / "ratings.json").write_text(json.dumps(ratings, ensure_ascii=False, separators=(",", ":")))
 
     # Dishes by town, with the address of the article that gives each price.
     arts = {a["article_id"]: a["url"] for a in read(RAW / "articles.tsv")}

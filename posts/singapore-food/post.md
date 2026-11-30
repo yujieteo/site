@@ -10,11 +10,11 @@ The method that separated two breakfasts in Tampines does not find a best place 
 
 This page takes the method of [the Tampines food essay](/essays/tampines-food/) from one town to all of Singapore. There, I collected 139 places by hand. Here, a script read 8,025 articles and found 12,116 open places, so the list is much wider and each entry is rougher. In a sample that I read by eye, 5 of 100 places and 9 of 100 prices were wrong.
 
-## Ranked by backing and value
+## Find a place
 
-Each row shows the middle 80% of ranks across model draws. Choose a town to see the ranks inside it. Tap a row for who names the place, its ranges, and its dish prices with their sources. The bar shows the range of the backing percentile.
+Search all 12,116 places here. Sort by Google rating to see the highest-rated branches first. For places with the same stars, the one with more reviews comes first. Places without a recorded rating appear last. Open a place for its sources and dish prices.
 
-::figure kind=sgfood view=ranked alt="3,817 Singapore food places ranked by value for money or by backing, each with a rank range, a backing percentile bar and the typical price of its dishes. A town, a kind, a cuisine and a lowest price can be chosen." caption="Rank by value (backing per dollar) or by backing alone. Prices are in October 2026 dollars. The model groups a place with the leader if it beats the leader in at least one draw in five."
+::figure kind=sgfood alt="Search and sort Singapore food places by Google rating, value for money or backing." caption="Prices are in October 2026 dollars. Value and backing rank ranges cover the middle 80% of model draws among the 3,817 eligible places. Choose a town for its local ranges."
 
 **Backing** comes from 1,122 guides by 6 outlets, plus Michelin's 2026 Bib Gourmands and stars. A guide is an article that names at least three places with addresses. Each outlet gets one vote per place it could cover, however many of its guides name the place. An outlet could cover a place when one of its guides names a place of the same kind in the same town.
 
@@ -190,12 +190,6 @@ A town is a URA planning area, and the 11 planning areas of the Central Area cou
 
 The Central Area holds 4,757 of the 12,116 places, because the outlets write most about the city. A town with few places has wide ranges and unsure medians.
 
-## Find a place
-
-This list holds every place that an article gives an address for, ranked or not. The most backed come first.
-
-::figure kind=sgfood view=find alt="A search box and filters over all 12,116 Singapore food places in the study, with the backing percentile and the typical dish price of each." caption="A place with fewer than three dish prices has no value rank. Snack and drink places are listed and are not ranked."
-
 ## How sure this is
 
 **The model was checked on fake data first.** I fitted it to 50 fake datasets, each with the shape of 1,500 real places, drawn so that the right answer was known. Its ranges held the truth as often as they should: the test passed with p = 0.61, against a pass mark of 0.01. The test first printed a fail, because the code counted its bins wrongly. The [pre-registration](https://github.com/yujieteo/site/blob/main/research/singapore-food/prereg.md) has the counts and the correction. The Tampines study used the same code, and its result does not change.
@@ -226,7 +220,7 @@ On 29 November 2026 I froze 25,839 forecasts made by this model, each beside a s
 - **What you will pay today.** A price is what an article printed on its date, brought to October 2026 dollars with the price index. The portions were never weighed, and a per-piece price counts as a dish.
 - **The cuisine and the kind, reliably.** Keyword rules give them. In the sample I read, a Foochow restaurant was "Japanese" and an Indian restaurant was "Italian". A bar or a dessert shop can be ranked as a place for meals.
 - **About sources I did not read.** The Straits Times, CNA, 8days, Time Out, Burpple and Lady Iron Chef are not in. ieatishootipost and Miss Tam Chiak are read, but each has fewer than 20 guides with addresses since 2023, so they add places and prices and no vote. HungryGoWhere writes dish names in lower case, so the script reads almost none of its prices.
-- **Ratings and a map.** The Tampines essay quotes Google ratings and has a street map. This page has neither.
+- **Ratings and a map.** Google ratings are available for a subset of branches. Each rating links to its source. These snapshots can change and do not enter the backing or value model. The Tampines essay also has a street map.
 
 ## How I built this
 

@@ -108,3 +108,9 @@ python3 scripts/singapore-food/page.py
 ## What a rerun changes
 
 The outlets rewrite their guides in place, and a rerun reads today's version. The place ids in `raw/places.tsv` are numbered in the order of town and name, so a rerun that adds a place moves the ids after it. `forecasts.tsv` keeps the ids of the frozen fit, and `derived/places.tsv` of the same commit gives the name and postal code of each id.
+
+### Google ratings in the directory
+
+`raw/ratings.tsv` holds one published snapshot per branch. Sources include the Tampines companion dataset, StationMap guides and directories that identify their figures as Google ratings. Each row preserves the stars and review count from the same source. Blank counts or source dates mean the publisher did not report them. The checked date records when the source was consulted. A source date can refer to the guide update.
+
+The matches use the place name and branch address, including the unit where available. The page build joins snapshots by catalogue name, postal code and unit, and omits missing or ambiguous matches. Ratings only affect the directory's Google rating sort.

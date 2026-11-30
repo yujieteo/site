@@ -1,6 +1,4 @@
-// The lists on "Singapore food". The page ships no place data. This script loads data/ranked.json (the places with
-// enough prices to rank) and, for the search list, data/rest.json (every other place in the model). The dishes of a
-// place load from data/dishes/<town>.json when the reader first opens one of the town's rows.
+// The Singapore food directory combines both price cohorts and loads each town’s dishes on demand.
 import { applyCss } from "../css.ts";
 
 // One place of ranked.json. scripts/singapore-food/page.py writes the same order.
@@ -12,6 +10,10 @@ type Ranked = [
 ];
 // One place of rest.json: in the model, but with too few prices to rank.
 type Rest = [id: string, name: string, kind: string, cuisine: number, town: number, unit: string, q50: number, named: number, michelin: string, rows: number, typical: number];
+
+interface Rating {
+  stars: number; reviews: number | null; url: string; checked: string; sourceDate: string; postal: string;
+}
 
 interface Data {
   asof: string;
@@ -32,6 +34,7 @@ interface Dishes {
 interface Row {
   id: string; name: string; kind: string; cuisine: number; town: number; unit: string; q50: number; named: number; michelin: string; rows: number; typical: number;
   ranked?: Ranked;
+  rating?: Rating;
   words: string;
 }
 
@@ -116,13 +119,12 @@ async function load<T>(url: string): Promise<T> {
 async function wire(figure: HTMLElement): Promise<void> {
   const box = figure.querySelector<HTMLElement>(".sgf");
   const base = figure.dataset.data ?? "";
-  const all = figure.dataset.view === "find";
   if (!box || base === "") return;
   let data: Data;
-  let rest: Rest[] = [];
+  let rest: Rest[];
+  let ratings: Record<string, Rating> | null;
   try {
-    data = await load<Data>(`${base}ranked.json`);
-    if (all) rest = await load<Rest[]>(`${base}rest.json`);
+    [data, rest, ratings] = await Promise.all([load<Data>(`${base}ranked.json`), load<Rest[]>(`${base}rest.json`), load<Record<string, Rating>>(`${base}ratings.json`).catch(() => null)]);
   } catch {
     const wait = box.querySelector(".sgf-wait");
     if (wait) wait.textContent = "The list did not load. The tables in this post and the files in the repository hold the same numbers.";
@@ -131,7 +133,10 @@ async function wire(figure: HTMLElement): Promise<void> {
   const namedBy = (mask: number): string[] => data.outlets.filter((_, i) => (mask & (1 << i)) !== 0);
   const rows: Row[] = data.places.map((p) => ({ id: p[0], name: p[1], kind: p[2], cuisine: p[3], town: p[4], unit: p[5], q50: p[7], named: p[27], michelin: p[28], rows: p[12], typical: p[10], ranked: p, words: "" }));
   for (const p of rest) rows.push({ id: p[0], name: p[1], kind: p[2], cuisine: p[3], town: p[4], unit: p[5], q50: p[6], named: p[7], michelin: p[8], rows: p[9], typical: p[10], words: "" });
-  for (const row of rows) row.words = clean(`${row.name} ${data.cuisines[row.cuisine] ?? ""} ${data.towns[row.town] ?? ""} ${KIND[row.kind] ?? ""} ${row.unit}`);
+  for (const row of rows) {
+    row.rating = ratings?.[row.id];
+    row.words = clean(`${row.name} ${data.cuisines[row.cuisine] ?? ""} ${data.towns[row.town] ?? ""} ${KIND[row.kind] ?? ""} ${row.unit} ${row.rating?.postal ?? ""}`);
+  }
 
   // The controls.
   const count = (pick: (row: Row) => number): Map<number, number> => {
@@ -141,7 +146,8 @@ async function wire(figure: HTMLElement): Promise<void> {
   };
   const townCount = count((r) => r.town);
   const cuisineCount = count((r) => r.cuisine);
-  const sort = choice([["value", "Value for money"], ["backing", "Backing alone"]]);
+  const sort = choice([["rating", "Google rating"], ["value", "Value for money"], ["backing", "Backing"]]);
+  if (!ratings) sort.value = "value";
   const town = choice([["", `All of Singapore (${rows.length.toLocaleString("en-US")})`], ...data.towns.map((t, i): [string, string] => [String(i), `${t} (${townCount.get(i) ?? 0})`]).filter(([i]) => (townCount.get(Number(i)) ?? 0) > 0)]);
   const kind = choice([["", "All kinds"], ["h", "Hawker and coffee shop"], ["r", "Restaurant"], ["c", "Cafe"], ["f", "Fast food"]]);
   const cuisine = choice([["", "All cuisines"], ...data.cuisines.map((c, i): [string, string] => [String(i), `${c === "" ? "Not known" : c} (${cuisineCount.get(i) ?? 0})`]).filter(([i]) => (cuisineCount.get(Number(i)) ?? 0) > 0)]);
@@ -155,8 +161,7 @@ async function wire(figure: HTMLElement): Promise<void> {
   search.autocomplete = "off";
   const tools = document.createElement("div");
   tools.className = "sgf-tools";
-  if (all) tools.append(field("Town", town), field("Kind", kind), field("Cuisine", cuisine), field("Budget", budget));
-  else tools.append(field("Rank by", sort), field("Town", town), field("Kind", kind), field("Cuisine", cuisine), field("Price", floor));
+  tools.append(field("Sort by", sort), field("Town", town), field("Kind", kind), field("Cuisine", cuisine), field("Minimum price", floor), field("Maximum price", budget));
   const shown = document.createElement("p");
   shown.className = "food-pick";
   shown.setAttribute("aria-live", "polite");
@@ -168,7 +173,7 @@ async function wire(figure: HTMLElement): Promise<void> {
   more.textContent = "Show more";
   const searchLabel = document.createElement("label");
   searchLabel.className = "food-label";
-  searchLabel.textContent = all ? `Find a place among ${rows.length.toLocaleString("en-US")}` : "Find a place in the ranking";
+  searchLabel.textContent = `Find a place among ${rows.length.toLocaleString("en-US")}`;
   const sid = `sgf-${Math.random().toString(36).slice(2, 9)}`;
   searchLabel.htmlFor = sid;
   search.id = sid;
@@ -192,7 +197,7 @@ async function wire(figure: HTMLElement): Promise<void> {
     const where = `${esc(data.cuisines[row.cuisine] || "Cuisine not known")} · ${KIND[row.kind] ?? ""} · ${esc(data.towns[row.town] ?? "")}`;
     const backing = `Backing ${ordinal(row.q50)} percentile · ${names.length === 0 ? "in no guide" : `in guides of ${names.length} of ${data.outlets.length} outlets`}`;
     let score = "–";
-    let label = "Not ranked: fewer than three dish prices";
+    let label = "No model rank";
     let track = "";
     if (p) {
       const [lo, hi] = byValue ? (inTown ? [p[20], p[21]] : [p[17], p[19]]) : inTown ? [p[22], p[23]] : [p[15], p[16]];
@@ -200,14 +205,31 @@ async function wire(figure: HTMLElement): Promise<void> {
       label = `Rank ${span(lo, hi)}`;
       track = `<span class="food-track" aria-hidden="true"><span class="food-range" data-k="${row.kind}" data-css="left:${p[6].toFixed(1)}%;width:${Math.max(1, p[8] - p[6]).toFixed(1)}%"></span><i class="food-tick" data-css="left:${p[7].toFixed(1)}%"></i></span>`;
     }
-    const price = row.typical > 0 ? `<span class="food-price">${money(row.typical)}</span><span class="food-sub">${row.rows >= 3 ? "typical dish" : "one price found"}</span>` : `<span class="food-sub">No price</span>`;
-    return `<li><details class="food-item" data-id="${row.id}" data-town="${row.town}"><summary class="food-row food-best press"><span class="food-score${p ? "" : " food-other"}" role="img" aria-label="${label}">${score}</span><span class="food-body"><span class="food-name">${esc(row.name)}</span>${tag}<span class="food-sub">${where}</span><span class="food-sub">${backing}</span></span><span class="food-end">${price}</span>${track}</summary><div class="food-open"></div></details></li>`;
+    const rating = row.rating;
+    const reviews = rating?.reviews == null ? "" : ` · ${rating.reviews.toLocaleString("en-US")} reviews`;
+    let ratingLine = rating ? `Google ${rating.stars.toFixed(1)}/5${reviews}` : ratings ? "No Google rating recorded" : "Rating unavailable";
+    if (sort.value === "rating") {
+      score = rating ? `${rating.stars.toFixed(1)} ★` : "—";
+      label = ratingLine;
+      ratingLine = rating ? `Google rating${reviews}` : ratingLine;
+      track = "";
+    }
+    if (sort.value === "backing") {
+      score = ordinal(row.q50);
+      label = `Backing percentile: ${score}`;
+    }
+    const price = row.typical > 0 ? `<span class="food-price">${money(row.typical)}</span><span class="food-sub">${row.rows === 1 ? "one price found" : "typical dish"}</span>` : `<span class="food-sub">No price</span>`;
+    return `<li><details class="food-item" data-id="${row.id}" data-town="${row.town}"><summary class="food-row food-best press"><span class="food-score${p ? "" : " food-other"}" aria-label="${label}">${score}</span><span class="food-body"><span class="food-name">${esc(row.name)}</span>${tag}<span class="food-sub">${where}${row.unit ? " · " + esc(row.unit) : ""}</span><span class="food-sub">${ratingLine}</span><span class="food-sub">${backing}</span></span><span class="food-end">${price}</span>${track}</summary><div class="food-open"></div></details></li>`;
   }
 
   function notes(row: Row): string {
     const p = row.ranked;
     const names = namedBy(row.named);
     const lines = [names.length > 0 ? `Named in guides by ${esc(list(names))}.` : "No guide in the study names it. It is here because an article gives its address."];
+    if (row.rating) {
+      const rating = row.rating;
+      lines.push(`<a href="${esc(rating.url)}" rel="noopener">Google rating source</a> · Singapore ${esc(rating.postal)}${rating.sourceDate ? ` · source dated ${esc(rating.sourceDate)}` : ""}${rating.checked ? ` · source checked ${esc(rating.checked)}` : ""}.`);
+    }
     if (row.michelin !== "") lines.push(`On the 2026 Michelin list: ${MICHELIN[row.michelin] ?? ""}.`);
     if (p) {
       lines.push(`Backing between the ${ordinal(p[6])} and ${ordinal(p[8])} percentile, 8 times in 10.`);
@@ -241,34 +263,36 @@ async function wire(figure: HTMLElement): Promise<void> {
   function draw(reset: boolean): void {
     if (reset) limit = PAGE;
     const words = clean(search.value).split(" ").filter((w) => w !== "");
-    const byValue = !all && sort.value === "value";
+    const byValue = sort.value === "value";
     const cap = Number(budget.value || 0);
     const least = Number(floor.value || 0);
     const found = rows.filter((row) => (town.value === "" || String(row.town) === town.value) && (kind.value === "" || row.kind === kind.value)
       && (cuisine.value === "" || String(row.cuisine) === cuisine.value) && (cap === 0 || (row.typical > 0 && row.typical <= cap)) && (least === 0 || row.typical >= least) && words.every((w) => row.words.includes(w)));
     const lead = (row: Row): number => (row.ranked ? (byValue ? row.ranked[25] : row.ranked[26]) : 0);
-    if (all) found.sort((x, y) => y.q50 - x.q50 || x.name.localeCompare(y.name));
-    else if (byValue) found.sort((x, y) => lead(y) - lead(x) || (x.ranked?.[18] ?? 0) - (y.ranked?.[18] ?? 0) || x.name.localeCompare(y.name));
-    else found.sort((x, y) => lead(y) - lead(x) || y.q50 - x.q50 || (x.ranked?.[15] ?? 0) - (y.ranked?.[15] ?? 0) || x.name.localeCompare(y.name));
-    const plain = town.value === "" && kind.value === "" && cuisine.value === "" && floor.value === "" && words.length === 0 && !all;
-    let html = "";
-    let last = "";
-    for (const row of found.slice(0, limit)) {
-      if (plain) {
-        const group = lead(row) === 1 ? "Tied for first: each beats the leader in at least 1 draw in 5" : "The rest, by most likely rank";
-        if (group !== last) html += `<li class="food-group">${group}</li>`;
-        last = group;
+    found.sort((a, b) => {
+      let order: number;
+      if (sort.value === "rating") {
+        order = (b.rating?.stars ?? -1) - (a.rating?.stars ?? -1)
+          || (b.rating?.reviews ?? -1) - (a.rating?.reviews ?? -1);
+      } else if (byValue) {
+        order = lead(b) - lead(a) || (a.ranked?.[18] ?? Infinity) - (b.ranked?.[18] ?? Infinity);
+      } else {
+        order = b.q50 - a.q50;
       }
-      html += rowHtml(row, byValue, town.value !== "");
-    }
+      return order || a.name.localeCompare(b.name) || a.id.localeCompare(b.id);
+    });
+    const html = found.slice(0, limit).map((row) => rowHtml(row, byValue, town.value !== "")).join("");
     listing.innerHTML = html;
     applyCss(listing);
     more.hidden = found.length <= limit;
     const n = found.length.toLocaleString("en-US");
-    const scope = town.value === "" ? `all ${data.places.length.toLocaleString("en-US")} ranked places in Singapore` : `the ranked places in ${data.towns[Number(town.value)] ?? "the town"}`;
-    shown.textContent = found.length === 0 ? "No place matches." : all
-      ? `${n} places, most backed first. Showing ${Math.min(limit, found.length)}.`
-      : `${n} places. The number on the left is the rank among ${scope}, 8 times in 10. Showing ${Math.min(limit, found.length)}.`;
+    const rated = found.filter((row) => row.rating).length.toLocaleString("en-US");
+    const scope = town.value === "" ? "Singapore" : data.towns[Number(town.value)];
+    const hint = !ratings ? "Google ratings could not be loaded. Reload to retry."
+      : sort.value === "backing" ? "Highest backing percentile first."
+      : sort.value === "rating" ? `${rated} with a Google rating. Ties show the most reviewed first.`
+      : `Rank ranges cover 80% of model draws among eligible places in ${scope}.`;
+    shown.textContent = found.length === 0 ? "No place matches." : `Showing ${Math.min(limit, found.length)} of ${n} places. ${hint}`;
   }
 
   let typing: ReturnType<typeof setTimeout> | undefined;
