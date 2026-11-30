@@ -167,7 +167,8 @@ def main() -> None:
     (out / "dishes").mkdir(exist_ok=True)
     for old in (out / "dishes").glob("*.json"):
         old.unlink()
-    for town, per in by_town.items():
+    for town in towns:
+        per = by_town[town]
         urls: list[str] = []
         at: dict[str, int] = {}
         body = {}
