@@ -105,12 +105,45 @@ def main() -> None:
                                "url": r["url"], "checked": r["checked"], "sourceDate": r["source_date"], "postal": r["postal"]}
     (out / "ratings.json").write_text(json.dumps(ratings, ensure_ascii=False, separators=(",", ":")))
 
+    # Use branch keys for nominal quotations. Sources retain their publication date and tax notation.
+    quoted = defaultdict(list)
+    for d in read(RAW / "quoted_prices.tsv"):
+        ids = branch_ids[d["name"], d["postal"], d["unit"]]
+        if len(ids) == 1:
+            quoted[ids[0]].append(d)
+    examples = {}
+    for pid, observations in quoted.items():
+        # An example is the alphabetically first item from the latest article for this branch.
+        latest = max((d["published"], d["url"]) for d in observations)
+        example = min((d for d in observations if (d["published"], d["url"]) == latest), key=lambda d: d["dish"])
+        examples[pid] = [float(example["sgd"]), example["mark"], example["dish"], example["published"]]
+    main_prices = {}
+    overrides = RAW / "main_price_overrides.tsv"
+    if overrides.exists():
+        for d in read(overrides):
+            ids = branch_ids[d["name"], d["postal"], d["unit"]]
+            if len(ids) != 1:
+                continue
+            pid = ids[0]
+            if pid not in main_prices or d["published"] > main_prices[pid]["published"]:
+                main_prices[pid] = d
+        for pid, d in main_prices.items():
+            examples[pid] = [float(d["sgd"]), d["mark"], d["dish"], d["published"], "from" if d["from"] == "1" else "main"]
+            quoted[pid].append(d)
+    ambiguous = {(d["place_id"], d["article_id"], d["dish"].casefold()) for d in read(RAW / "ambiguous_prices.tsv")}
+    withheld = sorted({pid for pid, _, _ in ambiguous})
+    (out / "price-examples.json").write_text(json.dumps({"examples": examples, "withheld": withheld}, ensure_ascii=False, separators=(",", ":")))
+
     # Dishes by town, with the address of the article that gives each price.
     arts = {a["article_id"]: a["url"] for a in read(RAW / "articles.tsv")}
     town_of = {p["id"]: p["town"] for p in places}
     by_town: dict[str, dict[str, list]] = defaultdict(lambda: defaultdict(list))
     for d in read(derived / "dishes.tsv"):
+        if (d["place_id"], d["article_id"], d["dish"].casefold()) in ambiguous:
+            continue
         by_town[town_of[d["place_id"]]][d["place_id"]].append(d)
+    for pid in quoted:
+        by_town[town_of[pid]].setdefault(pid, [])
     (out / "dishes").mkdir(exist_ok=True)
     for old in (out / "dishes").glob("*.json"):
         old.unlink()
@@ -118,6 +151,7 @@ def main() -> None:
         urls: list[str] = []
         at: dict[str, int] = {}
         body = {}
+        quotations = {}
         for pid, rows in per.items():
             items = []
             for d in sorted(rows, key=lambda d: (-float(d["sgd_latest"]), d["dish"])):
@@ -127,7 +161,16 @@ def main() -> None:
                     urls.append(url)
                 items.append([d["dish"], float(d["sgd_latest"]), d["date"][:7], at[url]])
             body[pid] = items
-        (out / "dishes" / f"{slug(town)}.json").write_text(json.dumps({"a": urls, "p": body}, ensure_ascii=False, separators=(",", ":")))
+            if quoted[pid]:
+                observed = []
+                for d in sorted(quoted[pid], key=lambda d: (d["published"], d["dish"]), reverse=True):
+                    url = d["url"]
+                    if url not in at:
+                        at[url] = len(urls)
+                        urls.append(url)
+                    observed.append([d["dish"], float(d["sgd"]), d["published"], at[url], d["mark"], d.get("from") == "1"])
+                quotations[pid] = observed
+        (out / "dishes" / f"{slug(town)}.json").write_text(json.dumps({"a": urls, "p": body, "q": quotations}, ensure_ascii=False, separators=(",", ":")))
 
     # Tables for the post.
     R = [p for p in places if p["ranked"] == "1"]

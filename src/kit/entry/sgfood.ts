@@ -26,13 +26,20 @@ interface Data {
   places: Ranked[];
 }
 
+type Example = [amount: number, mark: string, dish: string, date: string, main?: "from" | "main"];
+
+interface PriceEvidence { examples: Record<string, Example>; withheld: string[] }
+
 interface Dishes {
+  q?: Record<string, [dish: string, amount: number, date: string, article: number, mark: string, from?: boolean][]>;
   a: string[];
   p: Record<string, [dish: string, sgd: number, month: string, article: number][]>;
 }
 
 interface Row {
   id: string; name: string; kind: string; cuisine: number; town: number; unit: string; q50: number; named: number; michelin: string; rows: number; typical: number;
+  example?: Example;
+  withheld?: boolean;
   ranked?: Ranked;
   rating?: Rating;
   words: string;
@@ -61,6 +68,14 @@ function esc(text: string): string {
 
 function money(value: number): string {
   return `S$${value.toFixed(2)}`;
+}
+
+function usesQuote(row: Row): boolean {
+  return !!row.example && (!!row.example[4] || !!row.withheld || !row.typical);
+}
+
+function quoteLabel(example: Example): string {
+  return `${example[4] === "from" ? "from " : ""}${money(example[0])}${esc(example[1])}`;
 }
 
 function ordinal(n: number): string {
@@ -122,9 +137,10 @@ async function wire(figure: HTMLElement): Promise<void> {
   if (!box || base === "") return;
   let data: Data;
   let rest: Rest[];
+  let prices: PriceEvidence;
   let ratings: Record<string, Rating> | null;
   try {
-    [data, rest, ratings] = await Promise.all([load<Data>(`${base}ranked.json`), load<Rest[]>(`${base}rest.json`), load<Record<string, Rating>>(`${base}ratings.json`).catch(() => null)]);
+    [data, rest, ratings, prices] = await Promise.all([load<Data>(`${base}ranked.json`), load<Rest[]>(`${base}rest.json`), load<Record<string, Rating>>(`${base}ratings.json`).catch(() => null), load<PriceEvidence>(`${base}price-examples.json`)]);
   } catch {
     const wait = box.querySelector(".sgf-wait");
     if (wait) wait.textContent = "The list did not load. The tables in this post and the files in the repository hold the same numbers.";
@@ -133,7 +149,10 @@ async function wire(figure: HTMLElement): Promise<void> {
   const namedBy = (mask: number): string[] => data.outlets.filter((_, i) => (mask & (1 << i)) !== 0);
   const rows: Row[] = data.places.map((p) => ({ id: p[0], name: p[1], kind: p[2], cuisine: p[3], town: p[4], unit: p[5], q50: p[7], named: p[27], michelin: p[28], rows: p[12], typical: p[10], ranked: p, words: "" }));
   for (const p of rest) rows.push({ id: p[0], name: p[1], kind: p[2], cuisine: p[3], town: p[4], unit: p[5], q50: p[6], named: p[7], michelin: p[8], rows: p[9], typical: p[10], words: "" });
+  const withheld = new Set(prices.withheld);
   for (const row of rows) {
+    row.example = prices.examples[row.id];
+    row.withheld = withheld.has(row.id);
     row.rating = ratings?.[row.id];
     row.words = clean(`${row.name} ${data.cuisines[row.cuisine] ?? ""} ${data.towns[row.town] ?? ""} ${KIND[row.kind] ?? ""} ${row.unit} ${row.rating?.postal ?? ""}`);
   }
@@ -151,9 +170,9 @@ async function wire(figure: HTMLElement): Promise<void> {
   const town = choice([["", `All of Singapore (${rows.length.toLocaleString("en-US")})`], ...data.towns.map((t, i): [string, string] => [String(i), `${t} (${townCount.get(i) ?? 0})`]).filter(([i]) => (townCount.get(Number(i)) ?? 0) > 0)]);
   const kind = choice([["", "All kinds"], ["h", "Hawker and coffee shop"], ["r", "Restaurant"], ["c", "Cafe"], ["f", "Fast food"]]);
   const cuisine = choice([["", "All cuisines"], ...data.cuisines.map((c, i): [string, string] => [String(i), `${c === "" ? "Not known" : c} (${cuisineCount.get(i) ?? 0})`]).filter(([i]) => (cuisineCount.get(Number(i)) ?? 0) > 0)]);
-  const budget = choice([["", "Any price"], ["5", "Typical dish up to S$5"], ["10", "Up to S$10"], ["20", "Up to S$20"]]);
+  const budget = choice([["", "Any price"], ["5", "Up to S$5"], ["10", "Up to S$10"], ["20", "Up to S$20"]]);
   // Stalls that sell by the piece have a typical price near S$1. This leaves them out.
-  const floor = choice([["", "Any typical dish"], ["3", "Typical dish S$3 or more"], ["5", "S$5 or more"], ["10", "S$10 or more"]]);
+  const floor = choice([["", "Any price"], ["3", "S$3 or more"], ["5", "S$5 or more"], ["10", "S$10 or more"]]);
   const search = document.createElement("input");
   search.type = "search";
   search.className = "food-search";
@@ -177,7 +196,10 @@ async function wire(figure: HTMLElement): Promise<void> {
   const sid = `sgf-${Math.random().toString(36).slice(2, 9)}`;
   searchLabel.htmlFor = sid;
   search.id = sid;
-  box.replaceChildren(searchLabel, search, tools, shown, listing, more);
+  const priceHelp = document.createElement("p");
+  priceHelp.className = "food-pick";
+  priceHelp.textContent = "Price filters use the amount shown on each row. A named item shows its published price, including any “from”, + or ++ terms. A fit median uses the dishes sampled for the historical study.";
+  box.replaceChildren(searchLabel, search, tools, priceHelp, shown, listing, more);
 
   // The dishes of a town, loaded once.
   const dishes = new Map<number, Promise<Dishes>>();
@@ -218,7 +240,9 @@ async function wire(figure: HTMLElement): Promise<void> {
       score = ordinal(row.q50);
       label = `Backing percentile: ${score}`;
     }
-    const price = row.typical > 0 ? `<span class="food-price">${money(row.typical)}</span><span class="food-sub">${row.rows === 1 ? "one price found" : "typical dish"}</span>` : `<span class="food-sub">No price</span>`;
+    const price = row.example && usesQuote(row)
+      ? `<span class="food-price">${quoteLabel(row.example)}</span><span class="food-sub">${esc(row.example[2])} · ${esc(row.example[3].slice(0, 4))}</span>`
+      : !row.withheld && row.typical > 0 ? `<span class="food-price">${money(row.typical)}</span><span class="food-sub">${row.rows === 1 ? "one fit price" : "fit median"} · ${esc(data.cpi)}</span>` : `<span class="food-sub">No price</span>`;
     return `<li><details class="food-item" data-id="${row.id}" data-town="${row.town}"><summary class="food-row food-best press"><span class="food-score${p ? "" : " food-other"}" aria-label="${label}">${score}</span><span class="food-body"><span class="food-name">${esc(row.name)}</span>${tag}<span class="food-sub">${where}${row.unit ? " · " + esc(row.unit) : ""}</span><span class="food-sub">${ratingLine}</span><span class="food-sub">${backing}</span></span><span class="food-end">${price}</span>${track}</summary><div class="food-open"></div></details></li>`;
   }
 
@@ -230,10 +254,15 @@ async function wire(figure: HTMLElement): Promise<void> {
       const rating = row.rating;
       lines.push(`<a href="${esc(rating.url)}" rel="noopener">Google rating source</a> · Singapore ${esc(rating.postal)}${rating.sourceDate ? ` · source dated ${esc(rating.sourceDate)}` : ""}${rating.checked ? ` · source checked ${esc(rating.checked)}` : ""}.`);
     }
+    if (row.example && usesQuote(row)) {
+      const [, , dish, date] = row.example;
+      lines.push(`Price filters use the published price for ${esc(dish)}, ${quoteLabel(row.example)} on ${esc(date)}.`);
+    }
+    if (row.withheld) lines.push("The historical fit included an item with uncertain outlet or dish attribution. The directory omits that item and its affected median from price filtering.");
     if (row.michelin !== "") lines.push(`On the 2026 Michelin list: ${MICHELIN[row.michelin] ?? ""}.`);
     if (p) {
       lines.push(`Backing between the ${ordinal(p[6])} and ${ordinal(p[8])} percentile, 8 times in 10.`);
-      lines.push(`Its ${p[12]} priced dishes have a median of ${money(p[10])} and run from ${money(p[9])} to ${money(p[11])}, in ${month(data.cpi)} dollars.`);
+      if (!row.withheld) lines.push(`Its ${p[12]} priced dishes have a median of ${money(p[10])} and run from ${money(p[9])} to ${money(p[11])}, in ${month(data.cpi)} dollars.`);
       lines.push(`Priced on the dish mix shared by every place, it comes to ${money(p[13])}. Value uses this price: ${p[14].toFixed(1)} percentile points per S$10.`);
       lines.push(`Value rank ${span(p[17], p[19])} of ${data.places.length.toLocaleString("en-US")} in Singapore, and ${span(p[20], p[21])} in ${esc(data.towns[row.town] ?? "its town")}, 8 times in 10.`);
       lines.push(`Backing rank ${span(p[15], p[16])} in Singapore, and ${span(p[22], p[23])} in its town.`);
@@ -253,9 +282,14 @@ async function wire(figure: HTMLElement): Promise<void> {
     open.innerHTML = notes(row);
     void dishesOf(row.town).then((d) => {
       const items = d.p[row.id] ?? [];
+      const quotes = d.q?.[row.id] ?? [];
+      if (quotes.length) {
+        const html = quotes.map(([dish, amount, date, a, mark, from]) => `<li><a href="${esc(d.a[a] ?? "#")}" rel="noopener">${esc(dish)}</a><small>${esc(date)}</small><span class="food-end">${from ? "from " : ""}${money(amount)}${esc(mark)}</span></li>`).join("");
+        open.insertAdjacentHTML("beforeend", `<p>Published item prices, as quoted. + and ++ indicate additional charges.</p><ul class="food-menu">${html}</ul>`);
+      }
       if (items.length === 0) return;
       const menu = items.map(([dish, sgd, stamp, a]) => `<li><a href="${esc(d.a[a] ?? "#")}" rel="noopener">${esc(dish)}</a><small>${esc(stamp)}</small><span class="food-end">${money(sgd)}</span></li>`).join("");
-      open.insertAdjacentHTML("beforeend", `<ul class="food-menu">${menu}</ul>`);
+      open.insertAdjacentHTML("beforeend", `<p>Historical fit prices in ${month(data.cpi)} dollars, with applicable charges added.</p><ul class="food-menu">${menu}</ul>`);
     }).catch(() => undefined);
   }, true);
 
@@ -266,8 +300,9 @@ async function wire(figure: HTMLElement): Promise<void> {
     const byValue = sort.value === "value";
     const cap = Number(budget.value || 0);
     const least = Number(floor.value || 0);
+    const priceOf = (row: Row): number => usesQuote(row) ? row.example![0] : row.withheld ? 0 : row.typical;
     const found = rows.filter((row) => (town.value === "" || String(row.town) === town.value) && (kind.value === "" || row.kind === kind.value)
-      && (cuisine.value === "" || String(row.cuisine) === cuisine.value) && (cap === 0 || (row.typical > 0 && row.typical <= cap)) && (least === 0 || row.typical >= least) && words.every((w) => row.words.includes(w)));
+      && (cuisine.value === "" || String(row.cuisine) === cuisine.value) && (cap === 0 || (priceOf(row) > 0 && priceOf(row) <= cap)) && (least === 0 || priceOf(row) >= least) && words.every((w) => row.words.includes(w)));
     const lead = (row: Row): number => (row.ranked ? (byValue ? row.ranked[25] : row.ranked[26]) : 0);
     found.sort((a, b) => {
       let order: number;
