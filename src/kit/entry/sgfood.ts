@@ -13,10 +13,17 @@ type Ranked = [
 type Rest = [id: string, name: string, kind: string, cuisine: number, town: number, unit: string, q50: number, named: number, michelin: string, rows: number, typical: number];
 
 interface Rating {
-  stars: number; reviews: number | null; url: string; checked: string; sourceDate: string; postal: string;
+  stars: number; reviews: number | null; reviewsLabel?: string; url: string; checked: string; sourceDate: string; postal: string;
+}
+
+interface DirectoryCorrection {
+  name?: string; unit?: string; postal?: string; michelin?: string; hide?: boolean; note: string; source: string;
 }
 
 interface Data {
+  directoryAudit?: Record<string, DirectoryCorrection>;
+  postal?: Record<string, string>;
+  approximateTown?: Record<string, boolean>;
   asof: string;
   cpi: string;
   outlets: string[];
@@ -150,15 +157,20 @@ async function wire(figure: HTMLElement): Promise<void> {
     return;
   }
   const namedBy = (mask: number): string[] => data.outlets.filter((_, i) => (mask & (1 << i)) !== 0);
-  const rows: Row[] = data.places.map((p) => ({ id: p[0], name: p[1], kind: p[2], cuisine: p[3], town: p[4], unit: p[5], q50: p[7], named: p[27], michelin: p[28], rows: p[12], typical: p[10], ranked: p, words: "" }));
+  let rows: Row[] = data.places.map((p) => ({ id: p[0], name: p[1], kind: p[2], cuisine: p[3], town: p[4], unit: p[5], q50: p[7], named: p[27], michelin: p[28], rows: p[12], typical: p[10], ranked: p, words: "" }));
   for (const p of rest) rows.push({ id: p[0], name: p[1], kind: p[2], cuisine: p[3], town: p[4], unit: p[5], q50: p[6], named: p[7], michelin: p[8], rows: p[9], typical: p[10], words: "" });
   const withheld = new Set(prices.withheld);
+  rows = rows.filter(row => !data.directoryAudit?.[row.id]?.hide);
   for (const row of rows) {
     row.example = prices.examples[row.id];
     row.sampleIssue = prices.unrepresentative[row.id];
     row.withheld = withheld.has(row.id) || !!row.sampleIssue;
+    const fix = data.directoryAudit?.[row.id];
+    row.name = fix?.name ?? row.name;
+    row.unit = fix?.unit ?? row.unit;
+    row.michelin = fix?.michelin ?? row.michelin;
     row.rating = ratings?.[row.id];
-    row.words = clean(`${row.name} ${data.cuisines[row.cuisine] ?? ""} ${data.towns[row.town] ?? ""} ${KIND[row.kind] ?? ""} ${row.unit} ${row.rating?.postal ?? ""}`);
+    row.words = clean(`${row.name} ${data.cuisines[row.cuisine] ?? ""} ${data.towns[row.town] ?? ""} ${KIND[row.kind] ?? ""} ${row.unit} ${fix?.postal ?? data.postal?.[row.id] ?? row.rating?.postal ?? ""}`);
   }
 
   // The controls.
@@ -232,8 +244,10 @@ async function wire(figure: HTMLElement): Promise<void> {
     const p = row.ranked;
     const tag = row.michelin === "" ? "" : `<span class="food-tag">${MICHELIN[row.michelin] ?? "Michelin"}</span>`;
     const names = namedBy(row.named);
-    const where = `${esc(data.cuisines[row.cuisine] || "Cuisine not known")} · ${KIND[row.kind] ?? ""} · ${esc(data.towns[row.town] ?? "")}`;
-    const backing = `Backing ${ordinal(row.q50)} percentile · ${names.length === 0 ? "in no guide" : `in guides of ${names.length} of ${data.outlets.length} outlets`}`;
+    const where = `${esc(data.cuisines[row.cuisine] || "Cuisine not known")} · ${KIND[row.kind] ?? ""} · ${esc(data.towns[row.town] ?? "")}${data.approximateTown?.[row.id] ? " (estimated town)" : ""}`;
+    const correction = data.directoryAudit?.[row.id];
+    const postal = correction?.postal ?? data.postal?.[row.id];
+    const backing = `Backing ${ordinal(row.q50)} percentile · ${names.length === 0 ? "no guide match recorded" : `in guides of ${names.length} of ${data.outlets.length} outlets`}`;
     let score = "–";
     let label = "No model rank";
     let track = "";
@@ -244,7 +258,7 @@ async function wire(figure: HTMLElement): Promise<void> {
       track = `<span class="food-track" aria-hidden="true"><span class="food-range" data-k="${row.kind}" data-css="left:${p[6].toFixed(1)}%;width:${Math.max(1, p[8] - p[6]).toFixed(1)}%"></span><i class="food-tick" data-css="left:${p[7].toFixed(1)}%"></i></span>`;
     }
     const rating = row.rating;
-    const reviews = rating?.reviews == null ? "" : ` · ${rating.reviews.toLocaleString("en-US")} reviews`;
+    const reviews = rating?.reviewsLabel ? ` · ${esc(rating.reviewsLabel)}` : rating?.reviews == null ? "" : ` · ${rating.reviews.toLocaleString("en-US")} reviews`;
     let ratingLine = rating ? `Google ${rating.stars.toFixed(1)}/5${reviews}` : ratings ? "No Google rating recorded" : "Rating unavailable";
     if (sort.value === "evidence") {
       score = row.reviewScore?.toFixed(2) ?? "—";
@@ -264,20 +278,22 @@ async function wire(figure: HTMLElement): Promise<void> {
     const price = row.example && usesQuote(row)
       ? `<span class="food-price">${quoteLabel(row.example)}</span><span class="food-sub">${esc(row.example[2])} · ${esc(row.example[3].slice(0, 4))}</span>`
       : !row.withheld && row.typical > 0 ? `<span class="food-price">${money(row.typical)}</span><span class="food-sub">${row.rows === 1 ? "one fit price" : "fit median"} · ${esc(data.cpi)}</span>` : `<span class="food-sub">${row.sampleIssue ? "Main price unknown" : "No price"}</span>`;
-    return `<li><details class="food-item" data-id="${row.id}" data-town="${row.town}"><summary class="food-row food-best press"><span class="food-score${p ? "" : " food-other"}" aria-label="${label}">${score}</span><span class="food-body"><span class="food-name">${esc(row.name)}</span>${tag}<span class="food-sub">${where}${row.unit ? " · " + esc(row.unit) : ""}</span><span class="food-sub">${ratingLine}</span><span class="food-sub">${backing}</span></span><span class="food-end">${price}</span>${track}</summary><div class="food-open"></div></details></li>`;
+    return `<li><details class="food-item" data-id="${row.id}" data-town="${row.town}"><summary class="food-row food-best press"><span class="food-score${p ? "" : " food-other"}" aria-label="${label}">${score}</span><span class="food-body"><span class="food-name">${esc(row.name)}</span>${tag}<span class="food-sub">${where}${postal ? " · " + esc(postal) : ""}${row.unit ? " · " + esc(row.unit) : ""}</span><span class="food-sub">${ratingLine}</span><span class="food-sub">${backing}</span>${correction ? `<span class="food-sub">${esc(correction.note)}</span>` : ""}</span><span class="food-end">${price}</span>${track}</summary><div class="food-open"></div></details></li>`;
   }
 
   function notes(row: Row): string {
     const p = row.ranked;
     const names = namedBy(row.named);
-    const lines = [names.length > 0 ? `Named in guides by ${esc(list(names))}.` : "No guide in the study names it. It is here because an article gives its address."];
+    const lines = [names.length > 0 ? `Named in guides by ${esc(list(names))}.` : "The study recorded no match in the guide outlets used for backing."];
+    const correction = data.directoryAudit?.[row.id];
+    if (correction) lines.push(`<a href="${esc(correction.source)}" rel="noopener">Directory correction source</a>.`);
     if (sort.value === "evidence" && row.reviewScore !== undefined) {
       const maxLowPercent = Math.min(100, Math.ceil(100 * (5 - row.reviewScore) / 3));
       lines.push(`Conservative score ${row.reviewScore.toFixed(2)}/5. At this floor, at most ${maxLowPercent}% of posted ratings could be one or two stars under the model. The actual share is unknown. <a href="#how-the-review-score-works">How the review score works</a>.`);
     }
     if (row.rating) {
       const rating = row.rating;
-      lines.push(`<a href="${esc(rating.url)}" rel="noopener">Google rating source</a> · Singapore ${esc(rating.postal)}${rating.sourceDate ? ` · source dated ${esc(rating.sourceDate)}` : ""}${rating.checked ? ` · source checked ${esc(rating.checked)}` : ""}.`);
+      lines.push(`<a href="${esc(rating.url)}" rel="noopener">Google rating source</a> · Singapore ${esc(correction?.postal ?? rating.postal)}${rating.sourceDate ? ` · source or snapshot dated ${esc(rating.sourceDate)}` : ""}${rating.checked ? ` · evidence recorded ${esc(rating.checked)}` : ""}.`);
     }
     if (row.example && usesQuote(row)) {
       const [, , dish, date] = row.example;

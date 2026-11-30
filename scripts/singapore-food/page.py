@@ -16,6 +16,8 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
+from directory_identity import directory_identity
+
 ROOT = Path(__file__).resolve().parents[2]
 RAW = ROOT / "research/singapore-food/raw"
 KIND = {"h": "Hawker", "r": "Restaurant", "c": "Cafe", "f": "Fast food"}
@@ -90,6 +92,10 @@ def main() -> None:
     ranked.sort(key=lambda r: (r[18], r[1]))
     out.mkdir(parents=True, exist_ok=True)
     head = {"asof": summary["asof"], "cpi": summary["cpi"], "outlets": outlets, "towns": towns, "slugs": [slug(t) for t in towns], "cuisines": cuisines, "top": 20}
+    head["directoryAudit"] = directory_identity(places)
+    head["approximateTown"] = {p["id"]: True for p in read(RAW / "places.tsv")
+                               if p["closed"] == "0" and p["geo"] != "exact"}
+    head["postal"] = {p["id"]: p["postal"] for p in places}
     (out / "ranked.json").write_text(json.dumps({**head, "places": ranked}, ensure_ascii=False, separators=(",", ":")))
     (out / "rest.json").write_text(json.dumps(rest, ensure_ascii=False, separators=(",", ":")))
 
@@ -103,6 +109,11 @@ def main() -> None:
         if len(ids) == 1:
             ratings[ids[0]] = {"stars": float(r["stars"]), "reviews": int(r["reviews"]) if r["reviews"] else None,
                                "url": r["url"], "checked": r["checked"], "sourceDate": r["source_date"], "postal": r["postal"]}
+            if r.get("reviews_label"):
+                ratings[ids[0]]["reviewsLabel"] = r["reviews_label"]
+            corrected_postal = head["directoryAudit"].get(ids[0], {}).get("postal")
+            if corrected_postal:
+                ratings[ids[0]]["postal"] = corrected_postal
     (out / "ratings.json").write_text(json.dumps(ratings, ensure_ascii=False, separators=(",", ":")))
 
     # Use branch keys for nominal quotations. Sources retain their publication date and tax notation.
