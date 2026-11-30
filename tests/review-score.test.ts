@@ -25,3 +25,20 @@ test("the least favourable endpoint distribution respects one-sided coverage", (
     expect(failure).toBeLessThanOrEqual(0.05 / 10);
   }
 });
+
+import { rankCuisinePeers, type ReviewPeer } from "../src/kit/review-score.ts";
+
+test("cuisine ranking excludes self, counts missing peers and balances the venue mix", () => {
+  const make = (kind: string, stars?: number, cuisine = 1): ReviewPeer => ({
+    kind, cuisine, named: 0, rating: stars ? { stars, reviews: 10000 } : undefined,
+  });
+  const rows = [make("r", 4.5), make("r", 4.9), make("h", 2), make("h"), make("h"), make("h"), make("h", 2, 2), make("r", 5, 0)];
+  rankCuisinePeers(rows, 12116, 0, 1, 0);
+  expect(rows[0]!.comparison).toEqual({ total: 5, rated: 2, wins: 1, losses: 1, adjusted: 23 });
+  expect(rows[6]!.comparison).toBeUndefined();
+  expect(rows[7]!.comparison).toBeUndefined();
+  const before = rows[0]!.interval!;
+  rankCuisinePeers(rows, 12116, 0, 1, 0.05);
+  expect(rows[0]!.interval![0]).toBeLessThan(before[0]);
+  expect(rows[0]!.interval![1]).toBeGreaterThan(before[1]);
+});

@@ -1,5 +1,5 @@
 // The Singapore food directory combines both price cohorts and loads each town’s dishes on demand.
-import { floorBand, reviewFloor } from "../review-score.ts";
+import { rankCuisinePeers, type ReviewPeer } from "../review-score.ts";
 import { applyCss } from "../css.ts";
 
 // One place of ranked.json. scripts/singapore-food/page.py writes the same order.
@@ -44,7 +44,7 @@ interface Dishes {
   p: Record<string, [dish: string, sgd: number, month: string, article: number][]>;
 }
 
-interface Row {
+interface Row extends ReviewPeer {
   id: string; name: string; kind: string; cuisine: number; town: number; unit: string; q50: number; named: number; michelin: string; rows: number; typical: number;
   example?: Example;
   withheld?: boolean;
@@ -181,7 +181,7 @@ async function wire(figure: HTMLElement): Promise<void> {
   };
   const townCount = count((r) => r.town);
   const cuisineCount = count((r) => r.cuisine);
-  const sort = choice([["evidence", "Review score"], ["rating", "Google stars"], ["value", "Value for money"], ["backing", "Backing"]]);
+  const sort = choice([["peer", "Within-cuisine evidence"], ["evidence", "Review score floor"], ["rating", "Google stars"], ["value", "Value for money"], ["backing", "Backing"]]);
   if (!ratings) sort.value = "value";
   const town = choice([["", `All of Singapore (${rows.length.toLocaleString("en-US")})`], ...data.towns.map((t, i): [string, string] => [String(i), `${t} (${townCount.get(i) ?? 0})`]).filter(([i]) => (townCount.get(Number(i)) ?? 0) > 0)]);
   const kind = choice([["", "All kinds"], ["h", "Hawker and coffee shop"], ["r", "Restaurant"], ["c", "Cafe"], ["f", "Fast food"]]);
@@ -198,15 +198,12 @@ async function wire(figure: HTMLElement): Promise<void> {
   tools.className = "sgf-tools";
   tools.append(field("Sort by", sort), field("Town", town), field("Kind", kind), field("Cuisine", cuisine), field("Minimum price", floor), field("Maximum price", budget));
   const family = data.places.length + rest.length;
-  const dependence = choice([["1", "Count each review"], ["4", "Stress test · 1 per 4"], ["10", "Stress test · 1 per 10"]]);
+  const dependence = choice([["1", "Count each review"], ["4", "Stress test · 1 per 4"], ["10", "Stress test · 1 per 10"], ["selection", "Stress test · 5% biased reviews"]]);
   const dependenceField = field("Review assumptions", dependence);
   tools.append(dependenceField);
   function scoreReviews(): void {
-    for (const row of rows) {
-      const rating = row.rating;
-      const bound = rating && reviewFloor(rating.stars, rating.reviews, family, Number(dependence.value));
-      row.reviewScore = bound === undefined ? undefined : floorBand(bound);
-    }
+    const biased = dependence.value === "selection";
+    rankCuisinePeers(rows, family, data.cuisines.indexOf(""), biased ? 1 : Number(dependence.value), biased ? 0.05 : 0);
   }
   scoreReviews();
   const shown = document.createElement("p");
@@ -260,6 +257,11 @@ async function wire(figure: HTMLElement): Promise<void> {
     const rating = row.rating;
     const reviews = rating?.reviewsLabel ? ` · ${esc(rating.reviewsLabel)}` : rating?.reviews == null ? "" : ` · ${rating.reviews.toLocaleString("en-US")} reviews`;
     let ratingLine = rating ? `Google ${rating.stars.toFixed(1)}/5${reviews}` : ratings ? "No Google rating recorded" : "Rating unavailable";
+    if (sort.value === "peer") {
+      score = row.comparison ? `${row.comparison.adjusted.toFixed(1)}%` : "—";
+      label = row.comparison ? `Conservative estimated share of cuisine peers beaten: ${score}` : "Insufficient cuisine or review evidence";
+      track = "";
+    }
     if (sort.value === "evidence") {
       score = row.reviewScore?.toFixed(2) ?? "—";
       label = row.reviewScore === undefined ? "Insufficient review data" : `Conservative review score ${score} out of five`;
@@ -287,7 +289,12 @@ async function wire(figure: HTMLElement): Promise<void> {
     const lines = [names.length > 0 ? `Named in guides by ${esc(list(names))}.` : "The study recorded no match in the guide outlets used for backing."];
     const correction = data.directoryAudit?.[row.id];
     if (correction) lines.push(`<a href="${esc(correction.source)}" rel="noopener">Directory correction source</a>.`);
-    if (sort.value === "evidence" && row.reviewScore !== undefined) {
+    if (row.comparison && sort.value === "peer") {
+      const c = row.comparison;
+      lines.push(`Same-cuisine peers: ${c.rated.toLocaleString()} of ${c.total.toLocaleString()} have usable review counts. The interval comparison supports ${c.wins} wins and ${c.losses} losses. Without assuming the rated branches represent the rest, this branch could beat between ${c.wins} and ${c.total - c.losses} of those ${c.total} peers.`);
+      lines.push(`The adjusted score counts supported wins, then cautiously estimates additional wins among unrated peers of the same venue type and guide visibility. Empty groups add zero. <a href="#how-the-review-score-works">How the score works</a>.`);
+    }
+    if ((sort.value === "peer" || sort.value === "evidence") && row.reviewScore !== undefined) {
       const maxLowPercent = Math.min(100, Math.ceil(100 * (5 - row.reviewScore) / 3));
       lines.push(`Conservative score ${row.reviewScore.toFixed(2)}/5. At this floor, at most ${maxLowPercent}% of posted ratings could be one or two stars under the model. The actual share is unknown. <a href="#how-the-review-score-works">How the review score works</a>.`);
     }
@@ -339,7 +346,7 @@ async function wire(figure: HTMLElement): Promise<void> {
   let limit = PAGE;
   function draw(reset: boolean): void {
     if (reset) limit = PAGE;
-    dependenceField.hidden = sort.value !== "evidence";
+    dependenceField.hidden = sort.value !== "evidence" && sort.value !== "peer";
     const words = clean(search.value).split(" ").filter((w) => w !== "");
     const byValue = sort.value === "value";
     const cap = Number(budget.value || 0);
@@ -350,7 +357,10 @@ async function wire(figure: HTMLElement): Promise<void> {
     const lead = (row: Row): number => (row.ranked ? (byValue ? row.ranked[25] : row.ranked[26]) : 0);
     found.sort((a, b) => {
       let order: number;
-      if (sort.value === "evidence") {
+      if (sort.value === "peer") {
+        order = (b.comparison?.adjusted ?? -1) - (a.comparison?.adjusted ?? -1)
+          || (b.reviewScore ?? -1) - (a.reviewScore ?? -1);
+      } else if (sort.value === "evidence") {
         order = (b.reviewScore ?? -1) - (a.reviewScore ?? -1);
       } else if (sort.value === "rating") {
         order = (b.rating?.stars ?? -1) - (a.rating?.stars ?? -1)
@@ -370,6 +380,7 @@ async function wire(figure: HTMLElement): Promise<void> {
     const rated = found.filter((row) => row.rating).length.toLocaleString("en-US");
     const scope = town.value === "" ? "Singapore" : data.towns[Number(town.value)];
     const hint = !ratings ? "Google ratings could not be loaded. Reload to retry."
+      : sort.value === "peer" ? "Score estimates the share of same-cuisine branches beaten, allowing for missing reviews and guide coverage. Open a row for its evidence."
       : sort.value === "evidence" ? `${found.filter(r => r.reviewScore !== undefined).length.toLocaleString("en-US")} with a score. Highest lower bound first. Equal scores are listed alphabetically.`
       : sort.value === "backing" ? "Highest backing percentile first."
       : sort.value === "rating" ? `${rated} with a Google rating. Ties show the most reviewed first.`
