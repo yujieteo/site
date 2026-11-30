@@ -3,14 +3,14 @@ title: Definitions that make theorems easy
 date: 2026-11-27
 draft: false
 split: true
-summary: 9552 cases where a well-chosen definition makes a theorem easy to state or to prove. The cases come from the nLab, from Wikipedia, and from research papers and ProofWiki in the TheoremSearch data set.
+summary: 9600 cases where a well-chosen definition makes a theorem easy to state or to prove. The cases come from the nLab, from Wikipedia, and from research papers and ProofWiki in the TheoremSearch data set.
 summary: Each entry gives the definition in plain words, a line to remember it by, the problem it solves and how it solves it. It also gives a quote from the page or paper that supports it, and the original papers.
 summary: Some definitions make a result true by definition. Some rule out a known counterexample. Most let a theorem be stated with no exceptions, or make a long proof short.
 summary: An AI model found and wrote the entries. A second pass checked them, and a third pass rewrote them in plain English. Nobody checked them by hand.
 ---
 A good definition does part of the work of a theorem. Take the number 1. If 1 were a prime number, the factorization of 6 would not be unique: 6 = 2 · 3 = 1 · 2 · 3. So the definition of a prime leaves 1 out, and the theorem needs no exception.
 
-This page collects 9552 cases of this kind, in 63 subjects of the Mathematics Subject Classification. Open an entry to read it. Each subject also has its own page, listed under "Sections" at the end. Each entry gives the definition in plain words, the problem it solves, how it solves it, a quote that supports it, and the original papers.
+This page collects 9600 cases of this kind, in 63 subjects of the Mathematics Subject Classification. Open an entry to read it. Each subject also has its own page, listed under "Sections" at the end. Each entry gives the definition in plain words, the problem it solves, how it solves it, a quote that supports it, and the original papers.
 
 ## How to read an entry
 
@@ -24,7 +24,7 @@ Each entry has the same parts, in the same order:
 - **Quote and pages.** A sentence from the nLab, Wikipedia, or a paper or page in the TheoremSearch data set that supports the entry, and links to the pages.
 - **Sources.** Papers on the definition or the theorem. Most are the original papers. A few are surveys, books or histories.
 
-The entries come from three places. 2074 come from the [nLab](https://ncatlab.org/nlab/show/HomePage), a wiki on category theory and the mathematics around it. 4142 come from [Wikipedia](https://en.wikipedia.org/). 3336 come from the [TheoremSearch data set](https://huggingface.co/datasets/uw-math-ai/theorem-search-dataset) ([paper](https://arxiv.org/abs/2602.05216)). It holds 1.34 million theorem statements from openly licensed arXiv papers, ProofWiki, the Stacks Project and some open textbooks. Use the source menu to see one source at a time.
+The entries come from three places. 2074 come from the [nLab](https://ncatlab.org/nlab/show/HomePage), a wiki on category theory and the mathematics around it. 4155 come from [Wikipedia](https://en.wikipedia.org/). 3371 come from the [TheoremSearch data set](https://huggingface.co/datasets/uw-math-ai/theorem-search-dataset) ([paper](https://arxiv.org/abs/2602.05216)). It holds 1.34 million theorem statements from openly licensed arXiv papers, ProofWiki, the Stacks Project and some open textbooks. Use the source menu to see one source at a time.
 
 ## Tags and order
 
@@ -38,11 +38,11 @@ The entries are always in the same order. They are sorted first by the main MSC 
 
 ## Three kinds of help
 
-**True by definition** (4937 entries). The definition builds the result in. The [homotopy hypothesis](#the-homotopy-hypothesis-is-a-tautology-or-a-theorem-depending-on-definitions) says that ∞-groupoids are the same as spaces. If you define an ∞-groupoid to be a space, the hypothesis is "of course a tautology", as the nLab says. This kind of definition does not remove the work. It moves the work into a second theorem. That theorem says that the new definition agrees with the old one, or that the objects you care about meet the definition. Take [Weil cohomology](#weil-cohomology-gives-rationality-and-the-functional-equation-of-zeta-functions). The Lefschetz trace formula follows from the axioms. The hard part is to prove that ℓ-adic cohomology satisfies the axioms.
+**True by definition** (4971 entries). The definition builds the result in. The [homotopy hypothesis](#the-homotopy-hypothesis-is-a-tautology-or-a-theorem-depending-on-definitions) says that ∞-groupoids are the same as spaces. If you define an ∞-groupoid to be a space, the hypothesis is "of course a tautology", as the nLab says. This kind of definition does not remove the work. It moves the work into a second theorem. That theorem says that the new definition agrees with the old one, or that the objects you care about meet the definition. Take [Weil cohomology](#weil-cohomology-gives-rationality-and-the-functional-equation-of-zeta-functions). The Lefschetz trace formula follows from the axioms. The hard part is to prove that ℓ-adic cohomology satisfies the axioms.
 
-**Rules out counterexamples** (1881 entries). The definition adds a condition that removes a known bad case. Then the theorem holds with no exceptions. [Brown representability](#brown-representability-needs-connected-pointed-spaces) is false for spaces that are not connected. Freyd and Heller found a counterexample with Thompson's group F. If the definition asks for connected spaces with a base point, the theorem is true.
+**Rules out counterexamples** (1885 entries). The definition adds a condition that removes a known bad case. Then the theorem holds with no exceptions. [Brown representability](#brown-representability-needs-connected-pointed-spaces) is false for spaces that are not connected. Freyd and Heller found a counterexample with Thompson's group F. If the definition asks for connected spaces with a base point, the theorem is true.
 
-**Makes the theorem clean to state or prove** (2734 entries). The definition lets you state the theorem at all, or it makes a long argument short. Take the [compactly generated spaces](#compactly-generated-spaces-make-the-exponential-law-hold-for-all-spaces). For any two of them, maps X × Y → Z are the same as maps X → Map(Y, Z). For all topological spaces, this is true only for some X and Y.
+**Makes the theorem clean to state or prove** (2744 entries). The definition lets you state the theorem at all, or it makes a long argument short. Take the [compactly generated spaces](#compactly-generated-spaces-make-the-exponential-law-hold-for-all-spaces). For any two of them, maps X × Y → Z are the same as maps X → Map(Y, Z). For all topological spaces, this is true only for some X and Y.
 
 ## Patterns that repeat
 
@@ -76,7 +76,7 @@ The list is long, but it is not complete. It contains only cases where the page 
 
 ## Entries
 
-::figure kind=definitions alt="A list of 9552 entries with a search box, filters for kind, MSC2020 subject, arXiv category, level and source, and a button that copies the matching entries as notes." caption="Open an entry to read it. The filters are kept in the address, so a filtered list can be shared."
+::figure kind=definitions alt="A list of 9600 entries with a search box, filters for kind, MSC2020 subject, arXiv category, level and source, and a button that copies the matching entries as notes." caption="Open an entry to read it. The filters are kept in the address, so a filtered list can be shared."
 
 ## 00 General and overarching topics; collections
 
@@ -11303,6 +11303,25 @@ $$x + y = z$”
 
 **Sources:** none listed.
 
+### Coherence excludes pointless frames: every coherent frame has enough points
+
+**Remember:** Separate two elements by a compact element, then by a prime filter of compact elements.
+
+*Rules out counterexamples.* MSC 06D22 (Frames, locales), 18F70. arXiv math.CT, math.GN. Level 3: graduate.
+
+**Definition.** A frame is a lattice in which every family has a join and finite meets distribute over arbitrary joins: a ∧ ⋁bᵢ = ⋁(a ∧ bᵢ). An element c is compact if c ≤ ⋁bᵢ implies that c lies below the join of finitely many of the bᵢ. A frame is coherent if every element is a join of compact elements and the compact elements are closed under finite meets, including the empty meet ⊤ (Recollection 2.21). A point of a frame F is a map F → {0, 1} that keeps finite meets and all joins.
+
+**Problem.** Every coherent frame F is spatial: it is isomorphic to the frame of open sets of its space of points, where a corresponds to the set of points p with p(a) = 1. The space of points is spectral: quasi-compact and sober (every irreducible closed set has a unique generic point), with a basis of quasi-compact open sets closed under finite intersections.
+
+**How the definition helps.** The compact elements form a distributive lattice, and coherence reduces the problem to them. To separate a ≰ b by a point, first pick a compact c ≤ a with c ≰ b. The prime ideal theorem (a filter and an ideal that do not meet are separated by a prime filter; it uses Zorn's lemma) gives a prime filter P of compact elements that contains c and no compact element below b; a prime filter contains a join only if it contains one of its parts. Set p(x) = 1 when x lies above some element of P (our own). Then p keeps finite meets because compact elements are closed under meets, and keeps joins because a compact element below a join lies below a finite join of compact elements and P is prime (our own). Coherence is needed: the regular open sets of the real line (open sets equal to the interior of their closure) form a frame with no points, since a point would choose nested dyadic intervals shrinking to a real number t, yet the join of all intervals that miss t is the whole line (our own).
+
+**Wikipedia:** [Spectral space](https://en.wikipedia.org/wiki/Spectral_space). It says: “X is a T₀ space whose locale of open sets is coherent (and every coherent locale comes from a unique spectral space in this way).”
+
+**Sources:**
+
+- [M. Dickmann, N. Schwartz and M. Tressl, Spectral Spaces, New Mathematical Monographs 35, Cambridge University Press, 2019](https://doi.org/10.1017/9781316543870)
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+
 ### Completely prime filters make every frame spectrum sober
 
 **Remember:** An irreducible closed set tells you which opens its point lies in.
@@ -11320,6 +11339,24 @@ $$x + y = z$”
 **Paper or page:** [Spectrum of Locale as Completely Prime Filters is Sober Space](https://proofwiki.org/wiki/Spectrum_of_Locale_as_Completely_Prime_Filters_is_Sober_Space). It says: “Then: Sp(L) is a sober space.”
 
 **Sources:** none listed.
+
+### Distributivity is exactly what makes the ideals of a lattice form a frame
+
+**Remember:** A join of two ideals is reached in one finite step, so distributivity of the lattice is all that is needed.
+
+*Rules out counterexamples.* MSC 06D22 (Frames, locales), 06B10, 06D05. arXiv math.CT, math.GN. Level 3: graduate.
+
+**Definition.** A lattice is a partially ordered set with a least element ⊥, a greatest element ⊤, and, for any two elements, a join a ∨ b (least upper bound) and a meet a ∧ b (greatest lower bound). It is distributive if a ∧ (b ∨ c) = (a ∧ b) ∨ (a ∧ c) always holds. An ideal of a lattice L is a subset that contains ⊥, contains every element below one of its members, and contains a ∨ b whenever it contains a and b (Definition 4.6). The ideals, ordered by inclusion, form Idl(L).
+
+**Problem.** Idl(L) is a frame, a lattice in which every family has a join and a ∧ ⋁bᵢ = ⋁(a ∧ bᵢ), exactly when L is distributive. The five-element diamond M₃ (a bottom, a top and three incomparable elements between them) is not distributive. Every ideal of M₃ is principal, that is, all elements below one element, so Idl(M₃) ≅ M₃ is not a frame.
+
+**How the definition helps.** The meet of two ideals is their intersection. The join of ideals J and J′ is the set of elements below some j ∨ j′ with j in J and j′ in J′ (our own). Let x lie in an ideal I and below j ∨ j′. Then x = (x ∧ j) ∨ (x ∧ j′) by distributivity, and x ∧ j and x ∧ j′ lie in I ∩ J and I ∩ J′, so x lies in (I ∩ J) ∨ (I ∩ J′) (our own). A join of any family of ideals is the directed union of the joins of its finite subfamilies, and meeting with I commutes with directed unions, as the quote requires. Conversely, a ↦ ↓a, the set of elements below a, preserves ∧ and ∨, so a failure of distributivity in L shows up in Idl(L) (our own). The only work is the join of two ideals.
+
+**Wikipedia:** [Complete Heyting algebra](https://en.wikipedia.org/wiki/Complete_Heyting_algebra). It says: “P is a distributive lattice, i.e., for all x, y and z in P, we have x ∧ (y ∨ z) = (x ∧ y) ∨ (x ∧ z) and the meet operations (x∧·) are Scott continuous (i.e., preserve the suprema of directed sets) for all x in P.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
 
 ### Double negation gives the smallest dense sublocale
 
@@ -11402,6 +11439,43 @@ $$x + y = z$”
 **Sources:**
 
 - [On a Generalization of Heyting Algebras II](https://arxiv.org/abs/2409.10642v1)
+
+### Defining the Hochster dual by the opposite lattice makes it an involution that reverses specialization
+
+**Remember:** Turn the lattice of compact open sets upside down, and the closure order turns upside down too.
+
+*True by definition.* MSC 06D50 (Lattices and duality), 54H10, 18F70. arXiv math.GN, math.AC. Level 3: graduate.
+
+**Definition.** A spectral space is a quasi-compact space (every open cover has a finite subcover) that is sober (every nonempty closed set that is not the union of two smaller closed sets is the closure of exactly one point) and whose quasi-compact open sets form a basis closed under finite intersections. Let X be one, and let L be its lattice of quasi-compact open sets. The Hochster dual X<sup>∨</sup> has the same points as X, and the complements of the quasi-compact open sets of X form a basis of its open sets. In lattice terms, X<sup>∨</sup> is the space of the opposite lattice Lᵒᵖ, which has the same elements with the order reversed (Recollection 4.8).
+
+**Problem.** X<sup>∨</sup> is a spectral space, its quasi-compact open sets are exactly the complements of the quasi-compact open sets of X, and the dual of X<sup>∨</sup> is X. A point x lies in the closure of y in X<sup>∨</sup> exactly when y lies in the closure of x in X. For the spectrum of a discrete valuation ring, with generic point η and closed point s, the dual has s open and η closed.
+
+**How the definition helps.** Defining the dual through Lᵒᵖ reduces everything to lattices. Reversing the order twice gives L back, so the dual of the dual is X by definition (our own). A prime filter of Lᵒᵖ is a prime ideal of L, the complement of a prime filter of L, so the two spaces have the same points (our own). With the points of X as the prime filters F of L, the open set of a ∈ L is {F : a ∈ F} in X and {F : a ∉ F} in X<sup>∨</sup>, as the quote shows. So x lies in the closure of y in X when the prime filter of x lies inside that of y, and in X<sup>∨</sup> when the reverse holds (our own). With the topological definition one must prove directly that X<sup>∨</sup> is sober and spectral; here the work is Stone's theorem that the quasi-compact open sets of the space of a lattice are exactly its basic open sets.
+
+**Wikipedia:** [Duality theory for distributive lattices](https://en.wikipedia.org/wiki/Duality_theory_for_distributive_lattices). It says: “Similarly, if φ₋(a) = {x∈ X : a ∉ x} and τ₋ denotes the topology generated by {φ₋(a) : a∈ L}, then (X,τ₋) is also a spectral space.”
+
+**Sources:**
+
+- [M. Hochster, Prime ideal structure in commutative rings, Trans. Amer. Math. Soc. 142 (1969)](https://doi.org/10.1090/s0002-9947-1969-0251026-x)
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+
+### Points as two-valued lattice maps make Stone's map a lattice map onto the compact open sets
+
+**Remember:** A lattice is the lattice of compact open sets of its space of prime filters.
+
+*True by definition.* MSC 06D50 (Lattices and duality), 06D05, 54H10. arXiv math.GN, math.CT. Level 3: graduate.
+
+**Definition.** Let L be a distributive lattice with least element 0 and greatest element 1. A prime filter of L is a subset F that contains 1 but not 0, contains every element above one of its members, contains a ∧ b when it contains a and b, and contains a or b when it contains a ∨ b. Equivalently, F is the set of elements that a lattice map L → {0, 1} sends to 1. The spectrum Spec(L) is the set of prime filters, with the sets U(a) = {F : a ∈ F} as a basis of open sets.
+
+**Problem.** (Stone) The map a ↦ U(a) is an isomorphism of lattices from L onto the lattice of quasi-compact open subsets of Spec(L), and Spec(L) is a spectral space (quasi-compact and sober, with the quasi-compact open sets a basis closed under finite intersections). Quasi-compact means that every open cover has a finite subcover; sober means that every irreducible closed set is the closure of one point. For the three-element chain 0 &lt; m &lt; 1, Spec(L) is the Sierpiński space: two points, one of them open.
+
+**How the definition helps.** A lattice map to {0, 1} keeps ∧ and ∨, so U(a ∧ b) = U(a) ∩ U(b), U(a ∨ b) = U(a) ∪ U(b), U(0) = ∅ and U(1) = Spec(L) directly from the definition (our own). The work is two uses of the prime ideal theorem (if a filter and an ideal do not meet, some prime filter contains the filter and misses the ideal; it uses Zorn's lemma) (our own). If a ≰ b, the elements above a and the elements below b do not meet, so some prime filter contains a and not b; hence a ↦ U(a) is one-to-one. If U(a) is covered by sets U(bᵢ), then a lies below a finite join of the bᵢ, since otherwise the theorem gives a prime filter that contains a and no bᵢ; hence each U(a) is quasi-compact, and the quasi-compact open sets are the finite unions of basic sets, which are basic again. Sobriety is a direct check (our own).
+
+**Wikipedia:** [Duality theory for distributive lattices](https://en.wikipedia.org/wiki/Duality_theory_for_distributive_lattices). It says: “The map φ₊ is a lattice isomorphism from L onto the lattice of all compact open subsets of (X,τ₊).”
+
+**Sources:**
+
+- [M. H. Stone, Topological representations of distributive lattices and Brouwerian logics, Časopis pro pěstování matematiky a fysiky 67 (1938)](https://doi.org/10.21136/cpmf.1938.124080)
 
 ### The Priestley separation axiom gives a duality for distributive lattices
 
@@ -29570,6 +29644,22 @@ $$x + y = z$”
 - [O. Goldman, Hilbert rings and the Hilbert Nullstellensatz, Mathematische Zeitschrift 54 (1951) 136–140](https://doi.org/10.1007/BF01179855)
 - [W. Krull, Jacobsonsche Ringe, Hilbertscher Nullstellensatz, Dimensionstheorie, Mathematische Zeitschrift 54 (1951) 354–387](https://doi.org/10.1007/BF01238035)
 
+### Ordering radicals of finitely generated ideals makes the formal Nullstellensatz true by definition
+
+**Remember:** D(f) is below D(g₁) ∨ … ∨ D(gₙ) when a power of f is a combination of the gᵢ.
+
+*True by definition. Confidence: medium.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings), 06D50, 14A05. arXiv math.AC, math.AG. Level 3: graduate.
+
+**Definition.** For a commutative ring R, the Zariski frame is the set Rad(R) of radical ideals of R (the ideals I with f ∈ I whenever fⁿ ∈ I), ordered by inclusion. The meet of two radical ideals is their intersection, and the join of a family is the radical of their sum. An element is compact if, whenever it lies below a join, it lies below the join of finitely many terms; here these are the radicals √(g₁, …, gₙ) of finitely generated ideals. They form Joyal's Zariski lattice, where one writes D(g) for √(g), so that D(g₁) ∨ … ∨ D(gₙ) = √(g₁, …, gₙ).
+
+**Problem.** (Formal Nullstellensatz) D(f) ≤ D(g₁) ∨ … ∨ D(gₙ) holds exactly when f<sup>m</sup> lies in the ideal (g₁, …, gₙ) for some m ≥ 1. A prime filter F of the Zariski lattice (closed upward and under meets, containing ⊤ but not ⊥, and containing a or b whenever it contains a ∨ b) gives a prime ideal p = {f : D(f) ∉ F} of R. So the space of points of the Zariski frame is Spec(R), with D(f) as the open set {p : f ∉ p}.
+
+**How the definition helps.** The inequality is an inclusion of radical ideals, and f ∈ √(g₁, …, gₙ) means that a power of f lies in (g₁, …, gₙ). So the Nullstellensatz holds by definition, and it uses no prime ideal (our own). The rules D(fg) = D(f) ∧ D(g) and D(f + g) ≤ D(f) ∨ D(g) follow in the same way (our own). With these rules, p = {f : D(f) ∉ F} is an ideal because F is prime and closed upward, and p is prime because F is closed under meets (our own). The classical route takes the primes as points first and proves that D(f) ⊆ ∪D(gᵢ) forces a power of f into (g₁, …, gₙ); that proof needs primes. Here the work moves to matching this frame with the open sets of Spec(R), which needs every radical ideal to be the intersection of the primes that contain it (Zorn's lemma).
+
+**Wikipedia:** [Ideal (order theory)](https://en.wikipedia.org/wiki/Ideal_%28order_theory%29). It says: “Given a commutative ring A, one can associate to it the distributive lattice L(A) so that L(A) and A have the same prime and maximal spectra.”
+
+**Sources:** none listed.
+
 ### The Jacobson radical lifts generators
 
 **Remember:** Reduce inside the Jacobson radical, and generators lift.
@@ -32783,6 +32873,24 @@ $$x + y = z$”
 
 - [The Stacks Project Authors, The Stacks Project, Tag 01WM (Morphisms, Lemma 29.44.7)](https://stacks.math.columbia.edu/tag/01WM)
 
+### Local maps on stalks give maps of residue fields and cotangent spaces
+
+**Remember:** A local stalk map sends functions that vanish to functions that vanish.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14A15 (Schemes and morphisms), 13H99. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A ringed space is a topological space X with a sheaf of commutative rings O<sub>X</sub>. It is locally ringed when every stalk O<sub>X,x</sub> (the ring of germs of functions near x) is a local ring, a ring with exactly one maximal ideal m<sub>x</sub>. The residue field is κ(x) = O<sub>X,x</sub>/m<sub>x</sub>, and the value g(x) of a germ g is its image in κ(x). A morphism of locally ringed spaces is a continuous map f: X → Y with a map of sheaves of rings from O<sub>Y</sub> to the pushforward of O<sub>X</sub>, such that each stalk map is local: it sends m<sub>f(x)</sub> into m<sub>x</sub>.
+
+**Problem.** Let f: X → Y be a morphism of locally ringed spaces, let x be a point of X and let y = f(x). Then f gives a field map κ(y) → κ(x) and a map m<sub>y</sub>/m<sub>y</sub>² → m<sub>x</sub>/m<sub>x</sub>² of cotangent spaces. A germ g at y has value 0 at y exactly when its pullback has value 0 at x.
+
+**How the definition helps.** The local condition is exactly what makes these maps exist. The stalk map sends m<sub>y</sub> into m<sub>x</sub>, so it passes to the quotients κ(y) → κ(x) and m<sub>y</sub>/m<sub>y</sub>² → m<sub>x</sub>/m<sub>x</sub>² (our own). A map of fields is injective, so g(y) ≠ 0 forces the pullback to have nonzero value at x (our own). For a morphism of ringed spaces only, this fails. Send the one point of Spec ℚ to the closed point of Spec ℤ₍ₚ₎, with the inclusion ℤ₍ₚ₎ → ℚ as stalk map. The function p vanishes at the closed point, its pullback p in ℚ does not vanish, and no ring map from the residue field 𝔽ₚ to ℚ exists (our own). The work goes into showing that the spaces one meets are locally ringed, first Spec of a ring, whose stalks are the localizations at prime ideals (our own).
+
+**Wikipedia:** [Ringed space](https://en.wikipedia.org/wiki/Ringed_space). It says: “Locally ringed spaces have just enough structure to allow the meaningful definition of tangent spaces.”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
 ### Local maps on stalks make morphisms into Spec A equal ring maps
 
 **Remember:** Local stalk maps recover the image prime by pulling back the maximal ideal.
@@ -35835,6 +35943,25 @@ $$”
 - [M. Artin and M. Van den Bergh, Twisted homogeneous coordinate rings, Journal of Algebra 133 (1990)](https://doi.org/10.1016/0021-8693(90)90269-t)
 - [M. Artin, J. Tate and M. Van den Bergh, Some algebras associated to automorphisms of elliptic curves, The Grothendieck Festschrift, Vol. I, Progress in Mathematics 86 (1990); Birkhäuser reprint 2007](https://doi.org/10.1007/978-0-8176-4574-8_3)
 
+### A quasi-compact, quasi-separated 2-scheme covered by spectra of rigid 2-rings is affine, unlike ℙ¹ for schemes
+
+**Remember:** Global functions forget ℙ¹; global perfect complexes remember it.
+
+*Makes the theorem clean to state or prove. Confidence: low.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18G80, 14A15. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A 2-ring is a small stable ∞-category (a homotopy-coherent triangulated category) with split idempotents and a symmetric monoidal product ⊗ that is exact in each variable. It is rigid when every object has a dual. A locally 2-ringed ∞-topos is an ∞-topos (a category like the sheaves of spaces on a space) with a sheaf of 2-rings that is local for the Zariski geometry on 2-rings. The abstract does not define a 2-scheme. We read it as in Lurie's theory of schemes for a geometry (our own reading): a locally 2-ringed ∞-topos covered by open pieces, each equivalent to the Zariski spectrum Spec K of a 2-ring K. It is affine when it is equivalent to one Spec K. Quasi-compact means every open cover has a finite subcover; quasi-separated means two quasi-compact opens meet in a quasi-compact one.
+
+**Problem.** A 2-scheme that is covered by Zariski spectra of rigid 2-rings is affine if and only if it is quasi-compact and quasi-separated (Chedalavada, abstract). For ordinary schemes this fails: ℙ¹ over a field is quasi-compact and quasi-separated but not affine. In higher Zariski geometry ℙ¹ becomes affine: by Theorem 4.49 its relative spectrum is Spec Perf(ℙ¹), which is covered by two copies of Spec Perf(𝔸¹) glued along Spec Perf(𝔾m) (our own consequence of a theorem whose proof is in a later paper).
+
+**How the definition helps.** The global functions on ℙ¹ over a field k are k, whose spectrum is a point, so ℙ¹ cannot be recovered from them (our own). The 2-ring Perf(ℙ¹) keeps ℙ¹, because its Balmer spectrum is ℙ¹ by Thomason's classification (our own). The proof of the criterion is in Chedalavada's paper and we did not check it. From the criterion he obtains the universal property of Perf(X) for quasi-compact quasi-separated spectral schemes (abstract). The abstract does not give the precise definition of a 2-scheme.
+
+**Paper or page:** [Affineness and reconstruction in higher Zariski geometry](https://arxiv.org/abs/2510.16964). It says: “We derive these results as a corollary of a general affineness criterion for 2-schemes which are covered by the Zariski spectra of rigid 2-rings: this states that such 2-schemes are affine if and only if they are quasicompact and quasiseparated.”
+
+**Sources:**
+
+- [A. Chedalavada, Affineness and reconstruction in higher Zariski geometry, arXiv:2510.16964 (2025)](https://arxiv.org/abs/2510.16964)
+- [R. W. Thomason, The classification of triangulated subcategories, Compositio Math. 105 (1997) 1–27](https://doi.org/10.1023/A:1017932514274)
+
 ### A quasi-smooth derived structure gives a perfect obstruction theory by definition
 
 **Remember:** Derived structure first; the obstruction theory comes free.
@@ -35854,6 +35981,26 @@ $$”
 **Sources:**
 
 - [B. Toën, Derived algebraic geometry, EMS Surv. Math. Sci. 1 (2014) 153–240](https://doi.org/10.4171/EMSS/4)
+
+### A Zariski structure on a point is a local ring, and the empty cover rules out the zero ring
+
+**Remember:** If a cover of the whole is pulled back, some piece must be hit.
+
+*True by definition.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 13H99, 18B25. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Let G be a geometry: a small ∞-category with finite limits, a class of admissible morphisms and a topology generated by them. Let X be an ∞-topos, an ∞-category of sheaves of spaces. A G-structure on X is a functor O from G to X that preserves finite limits, such that for each admissible cover {Vᵢ → V} the map from the coproduct of the O(Vᵢ) to O(V) is an effective epimorphism (Definition 3.12). In the ∞-topos of spaces, which is the one-point case, an effective epimorphism is a map that is surjective on connected components.
+
+**Problem.** For the classical Zariski geometry on commutative rings, a G-structure on the one-point ∞-topos is the same as a local ring: a ring R ≠ 0 in which some fᵢ is a unit whenever f₁ + … + fₙ = 1. So a sheaf of local rings can be defined with covers only, with no stalks. The same holds for E∞-rings R with π₀R local (Lemma 3.6, Example 3.14).
+
+**How the definition helps.** A structure on a point is a finite-limit-preserving functor from G to sets, which is a ring R acting as A ↦ Hom(A, R). Let A be finitely presented with elements f₁, …, fₙ that generate its unit ideal. The cover condition says that every map A → R factors through some A\[1/fᵢ\], that is, sends some fᵢ to a unit (our own). Taking A = ℤ\[x₁, …, xₙ, y₁, …, yₙ\]/(x₁y₁ + … + xₙyₙ − 1) gives exactly the condition on R (our own). The empty family covers the zero ring, and then the condition says that no map from the zero ring to R exists, so R ≠ 0 (our own). For example ℤ fails, since 3 + (−2) = 1 and neither term is a unit (our own). The work is the equivalence between rings and these functors (Lemma 3.6).
+
+**Wikipedia:** [Local ring](https://en.wikipedia.org/wiki/Local_ring). It says: “If a finite sum is a unit, then it has a term that is a unit (this says in particular that the empty sum cannot be a unit, so it implies 1 ≠ 0).”
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Definition 3.12. Let X be an ∞-topos and G a geometry. (a) A G-structure on X is a left-exact functor O:G→X such that for any admissible cover {U<sub>i</sub>→X}<sub>i∈I</sub>, the induced map ∐<sub>i∈I</sub>O(U<sub>i</sub>)→O(X) is an effective epimorphism in X.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
 
 ### Affineness of a map of Gestalten can be checked on a cover
 
@@ -35890,6 +36037,26 @@ $$”
 **Sources:**
 
 - [Damien Calaque, Shifted cotangent stacks are shifted symplectic, Ann. Fac. Sci. Toulouse Math. 28 (2019) 67–90](https://doi.org/10.5802/afst.1593)
+
+### Asking admissible squares to be pullbacks makes local maps the maps that reflect units
+
+**Remember:** A local map never makes a non-unit invertible.
+
+*True by definition.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 13B10. arXiv math.AG, math.AC. Level 4: research.
+
+**Definition.** Let G be a geometry and X an ∞-topos. A G-structure on X is a functor from G to X that preserves finite limits and turns admissible covers into effective epimorphisms (maps that are surjective on connected components, in spaces). A map α: O → O′ of G-structures is local when, for each admissible morphism U → V of G, the square formed by O(U) → O′(U) and O(V) → O′(V) is a pullback (Definition 3.12(b)). A map of objects of Ind(Gᵒᵖ) is local when the matching map of structures on the one-point ∞-topos is local (Definition 3.13).
+
+**Problem.** In the classical Zariski geometry, a map α: R → R′ of local rings is local in this sense exactly when it reflects units: if α(r) is a unit, then r is a unit. Equivalently, α maps the maximal ideal m into the maximal ideal m′, the usual condition. For E∞-rings the condition is on π₀ (Example 3.14), and in the Dirac geometry it is on the even homotopy ring (Lemma 3.36).
+
+**How the definition helps.** For a finitely presented ring A and the admissible map from A to A\[1/f\], the square says: if φ: A → R is a map and α∘φ inverts f, then φ inverts f (our own). The ring A = ℤ\[x\] with f = x tests every element r of R, which gives reflection of units (our own). In a local ring the non-units form the maximal ideal, so reflecting units says that r in m implies α(r) in m′ (our own). The inclusion ℤ₍ₚ₎ → ℚ is not local, since p becomes a unit, but the quotient ℤ₍ₚ₎ → 𝔽ₚ is local (our own). The definition names no maximal ideal, so it applies to every geometry. The work is the identification of structures on a point with local rings (Lemma 3.6).
+
+**Wikipedia:** [Local ring](https://en.wikipedia.org/wiki/Local_ring). It says: “If (R, m) and (S, n) are local rings, then a local ring homomorphism from R to S is a ring homomorphism f : R → S with the property f(m) ⊆ n.”
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Definition 3.13. An object X∈Ind(Gᵒᵖ) is said to be local with respect to G if it corresponds to a local G-structure on S via the equivalence Ind(Gᵒᵖ)≃Funˡᵉˣ(G,S). Similarly, a map of local objects X→Y∈Ind(Gᵒᵖ)<sup>\[1\]</sup> is said to be a local map if it corresponds to a local map of associated G-structures on S.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
 
 ### Asking affineness at every level makes the diagonal lower it by exactly one
 
@@ -36000,6 +36167,24 @@ $$”
 
 - [Jacob Lurie, Derived Algebraic Geometry XIV: Representability Theorems (2012 preprint)](https://www.math.ias.edu/~lurie/papers/DAG-XIV.pdf)
 
+### Composing adjoints makes the relative spectrum of Spec R the spectrum of Perf(R)
+
+**Remember:** The relative spectrum of an affine is the affine of the image.
+
+*True by definition. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18A40, 18G80. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A morphism of geometries α: G → G′ is a functor that preserves finite limits, admissible morphisms and admissible covers. Restriction along α sends a G′-structured ∞-topos (X, O) to (X, O∘α). Here an ∞-topos is an ∞-category of sheaves of spaces, and a map from (X, O) to (Y, O′) is a geometric morphism from Y to X with a local map of structures. The relative spectrum is the left adjoint of restriction, which exists by Lurie's theorem (Theorem 3.21).
+
+**Problem.** Write α\* for the extension of α from Ind(Gᵒᵖ) to Ind(G′ᵒᵖ). For every A in Ind(Gᵒᵖ), the relative spectrum of the absolute spectrum of A is the absolute G′-spectrum of α\*A. For Perf, from the classical Zariski geometry to the Zariski geometry on 2-rings (Remark 4.34), this says that for every E∞-ring R the relative spectrum of Spec(R) is the Zariski spectrum of Perf(R), the 2-ring of perfect R-modules. A 2-ring is a small stable ∞-category with split idempotents and a symmetric monoidal product that is exact in each variable.
+
+**How the definition helps.** Both sides have the same maps to every G′-structured ∞-topos Y (our own). A map out of the relative spectrum of Spec(A) is a map from Spec(A) to the restriction of Y, which is a map from A to the global sections of the restriction (Corollary 3.29). By Lemmas 3.22 and 3.23 these global sections are the right adjoint of α\* applied to the global sections of Y. So the maps are those from α\*A to the global sections of Y, which are the maps out of Spec(α\*A) (Corollary 3.29). For Perf, the right adjoint sends a 2-ring to the endomorphism ring of its unit (Construction 4.29, Lemma 4.35). The whole deduction is our own. The work is the existence of the left adjoint and Corollary 3.29. For an ordinary ring R, Theorem 4.48 adds that the restriction of Spec(Perf R) is Spec(R) again. Theorem 4.49 extends the identity to quasi-compact quasi-separated schemes, with its proof deferred to a later paper.
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Theorem 3.21 (Lurie). For a morphism G′→G of geometries, the induced functor res:LTop(G)→LTop(G′) admits a left adjoint, denoted by Specᴳ<sub>G′</sub>.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+
 ### Countably generated linear categories descend along every faithfully flat cover
 
 **Remember:** Put the countability on the categories, and the covers need none.
@@ -36109,6 +36294,24 @@ $$”
 **Sources:**
 
 - [David Ben-Zvi, John Francis and David Nadler, Integral transforms and Drinfeld centers in derived algebraic geometry, Journal of the American Mathematical Society 23 (2010) 909–966](https://doi.org/10.1090/S0894-0347-10-00669-7)
+
+### Defining Spec as a left adjoint gives its universal property, and the sheaf construction must agree
+
+**Remember:** Maps into Spec of A are maps out of A into global sections.
+
+*True by definition.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18A40, 18N60. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Let G be a geometry, a small ∞-category with finite limits, admissible morphisms and admissible covers, and let C = Ind(Gᵒᵖ); for the classical Zariski geometry C is the category of commutative rings. A G-structured ∞-topos is an ∞-topos (an ∞-category of sheaves of spaces) with a local G-structure, and Γ<sub>G</sub> sends it to its global sections, an object of C. A map from (X, O) to (Y, O′) is a geometric morphism from Y to X with a local map of structures. For A in C, the absolute spectrum Spec(A) is the ∞-topos of sheaves on the admissible maps out of A (base changes of admissible maps), with the sheafified tautological structure (Definition 3.25).
+
+**Problem.** For every G-structured ∞-topos (Y, O<sub>Y</sub>) and every A in C, maps from Spec(A) to (Y, O<sub>Y</sub>) are the same as maps A → Γ<sub>G</sub>(Y, O<sub>Y</sub>) in C (Corollary 3.29). In geometric terms, maps from Y to Spec(A) are ring maps from A to the global sections of Y. For the discrete geometry, where only equivalences are admissible, Spec(A) is the one-point ∞-topos with the structure A.
+
+**How the definition helps.** Lemma 3.24 gives a second definition of Spec as a left adjoint: put A on a point, then take the relative spectrum along the discrete geometry. For that definition the universal property is the adjunction itself. The work is Theorem 3.28 (Lurie, Derived Algebraic Geometry V, Theorem 2.2.12): the map from A to the global sections of the explicit construction is adjoint to an equivalence, so the two definitions agree. For the discrete geometry, the identity is the only admissible map out of A, so the site has one object, its sheaves are the spaces, and the structure is A itself (our own). For the classical Zariski geometry the site becomes the basic open sets D(f), which gives Spec of a ring with its structure sheaf (Proposition 3.31).
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Corollary 3.29. For any (Y,O<sub>Y</sub>)∈LTop(G) and X∈Pro(G)ᵒᵖ, there is an equivalence Map<sub>LTop(G)</sub>((Specᴳ X,O<sub>Specᴳ X</sub>),(Y,O<sub>Y</sub>))≃Map<sub>Pro(G)ᵒᵖ</sub>(X,Γ<sub>G</sub>(Y,O<sub>Y</sub>)).”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
 
 ### Derived Azumaya algebras realize the whole bigger Brauer group
 
@@ -36296,6 +36499,24 @@ $$”
 - [Bertrand Toën, Derived algebraic geometry, EMS Surveys in Mathematical Sciences 1 (2014) 153–240, arXiv:1401.1044](https://arxiv.org/abs/1401.1044)
 - [Bertrand Toën, Higher and derived stacks: a global overview, arXiv:math/0604504](https://arxiv.org/abs/math/0604504)
 
+### Indexing basic opens by π₀ puts the spectrum of an E∞-ring on Spec π₀R
+
+**Remember:** The space sees only π₀; the sheaf sees everything.
+
+*Makes the theorem clean to state or prove.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 55P43, 13B30. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** An E∞-ring is a spectrum (an object of stable homotopy theory) with a multiplication that is commutative up to coherent homotopy. Its homotopy groups form a graded-commutative ring, and π₀R is an ordinary commutative ring. The classical Zariski geometry has as its category the opposite of the compact E∞-rings. Its admissible morphisms are the localizations R → R\[1/x\] for x in π₀R, and a finite family of them covers when the xᵢ generate the unit ideal of π₀R (Definition 3.5).
+
+**Problem.** For every E∞-ring R, the spectrum of R in this geometry is the ∞-topos of sheaves on the ordinary space Spec(π₀R), with the unique sheaf of E∞-rings whose value on the basic open set D(f) is R\[1/f\] (Proposition 3.31). For the sphere spectrum S, with π₀S = ℤ, the space is Spec ℤ and the value on D(n) is S\[1/n\].
+
+**How the definition helps.** The admissible maps out of R are base changes of localizations of compact E∞-rings, so they are the localizations R → R\[1/f\] for f in π₀R (our own). A map R\[1/f\] → R\[1/g\] over R exists exactly when f becomes a unit in (π₀R)\[1/g\], that is, when D(g) ⊆ D(f), and then it is unique (our own). A family covers exactly when the sets D(fᵢ) cover Spec(π₀R) (our own). So the site of the spectrum is the poset of basic open sets of Spec(π₀R), and its sheaves are the sheaves on that space (our own sketch). The higher homotopy groups are not seen by the space; they live only in the structure sheaf. The work is the identification of the structure sheaf (Lurie, Derived Algebraic Geometry VII, Theorem 2.40, as cited in the paper).
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Proposition 3.31. Given R∈CAlg, Spec R∈LTop(G<sub>cZar</sub>) may be identified with the pair (Shv(Spec π₀R),O) where: (a) Spec π₀R refers to the ordinary Zariski spectrum of prime ideals. (b) O is the unique sheaf of commutative ring spectra on Spec π₀R satisfying O:D(f)↦R\[f⁻¹\] for D(f) a basic open set of π₀R associated to some element f.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+
 ### Infinitesimal cohesion makes the tangent spaces of a moduli functor a spectrum
 
 **Remember:** Cohesion turns each thickened point into the loop space of a thicker one.
@@ -36313,6 +36534,25 @@ $$”
 **Sources:**
 
 - [Jacob Lurie, Derived Algebraic Geometry XIV: Representability Theorems (2012 preprint)](https://www.math.ias.edu/~lurie/papers/DAG-XIV.pdf)
+
+### Inverting homogeneous elements puts the Dirac spectrum on the homogeneous primes of π<sub>2∗</sub>
+
+**Remember:** Invert elements of every degree, and read the space off the even degrees.
+
+*True by definition. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 55P43, 13A02. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** An E∞-ring R is a spectrum with a multiplication that is commutative up to coherent homotopy; its homotopy groups form a graded ring π<sub>∗</sub>(R). The spectral Dirac geometry has the same category as the classical Zariski geometry, the opposite of the compact E∞-rings. Its admissible morphisms are the localizations R → R\[1/x\] for homogeneous x of any degree in π<sub>∗</sub>(R), and its covers are the finite families whose xᵢ generate the unit ideal of π<sub>∗</sub>(R) (Definition 3.32). R is Dirac-local when its even part π<sub>2∗</sub>(R) is a local ring (Definition 3.33). Stalks such as ℚ\[β, 1/β\] are local only with one maximal homogeneous ideal, so we read 'local' in that graded sense (our own).
+
+**Problem.** For every E∞-ring R, the underlying ∞-topos of the Dirac spectrum of R is the ∞-topos of sheaves on the space of homogeneous prime ideals of the graded ring π<sub>2∗</sub>(R). The structure sheaf sends D(f) = {𝔭 : f² ∉ 𝔭} to R\[1/f\], for homogeneous f in π<sub>∗</sub>(R) (Theorem 3.34). For connective complex K-theory ku, π<sub>∗</sub>(ku) = ℤ\[β\] with β of degree 2. The space is, as a set, two copies of Spec ℤ: an open copy D(β), on which the sheaf has value ku\[1/β\] = KU, periodic K-theory, and a closed copy where β lies in the prime.
+
+**How the definition helps.** The homogeneous primes of ℤ\[β\] are (0), (p), (β) and (p, β) for primes p (our own). Those without β match the primes of ℤ through ℤ\[β, 1/β\], and those with β match the primes of ℤ\[β\]/(β) = ℤ (our own). The closure of (p) contains (p, β), so the two copies are glued, not disjoint (our own). The classical Zariski geometry inverts only elements of π₀ku = ℤ, so it sees only Spec ℤ. The work is the identification itself, which the paper leaves to the reader as a change of Lurie's argument, and Lemma 3.36: the local structures on a point are the Dirac-local E∞-rings.
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Theorem 3.34. Given a commutative ring spectrum R, the underlying ∞-topos of Specᴳᴰⁱʳ R is naturally identified with the ∞-topos of sheaves on the spectral space Specʰπ<sub>2∗</sub>R of homogeneous prime ideals of the graded ring π<sub>2∗</sub>R.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+- [L. Hesselholt and P. Pstrągowski, Dirac geometry I: commutative algebra, Peking Math. J. 8 (2023)](https://doi.org/10.1007/s42543-023-00072-6)
 
 ### Keeping every categorical level tells B²G<sub>m</sub> apart from a point
 
@@ -36423,6 +36663,44 @@ $$”
 **Sources:**
 
 - [Jacob Lurie, Spectral Algebraic Geometry (2018 preprint)](https://www.math.ias.edu/~lurie/papers/SAG-rootfile.pdf)
+
+### Perf is a morphism of geometries because inverting an element kills its cofibre
+
+**Remember:** Inverting a is the same as killing the cofibre of a.
+
+*Makes the theorem clean to state or prove.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18G80, 55P43. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A morphism of geometries is a functor between the underlying ∞-categories that preserves finite limits, admissible morphisms and admissible covers (Definition 3.3). A 2-ring is a small stable ∞-category (an ∞-category form of a triangulated category) with split idempotents and a symmetric monoidal product exact in each variable. In the Zariski geometry on 2-rings, the admissible morphisms are the Karoubi quotients K → K/⟨a⟩: invert every map whose cone lies in the thick tensor ideal ⟨a⟩ generated by an object a (the smallest subcategory containing a that is closed under cones, shifts, retracts and tensoring), then make the result idempotent complete. A finite family covers when every object in all the kernels is tensor-nilpotent: some tensor power of it is zero (Definition 4.1).
+
+**Problem.** The functor A ↦ Perf(A), from E∞-rings to their 2-rings of perfect modules, is a morphism from the spectral Dirac geometry (which inverts homogeneous elements of π<sub>∗</sub>(A)) to the Zariski geometry on 2-rings (Proposition 4.33). For homogeneous a, Perf(A\[1/a\]) is the Karoubi quotient of Perf(A) by ⟨cofib(a)⟩. If a₁, …, aₙ generate the unit ideal, the tensor product of the cofib(aᵢ) is zero. For A = ℤ with 2 and 3 it is ℤ/2 ⊗ ℤ/3 = 0.
+
+**How the definition helps.** Admissible maps go to admissible maps because the perfect A-modules that die when a is inverted form the ideal ⟨cofib(a)⟩ (proof of Proposition 4.33). For covers, aᵢ² acts by zero on cofib(aᵢ), so every aᵢ² acts by zero on the tensor product T of all the cofibres. The aᵢ² generate the unit ideal, so 1 acts by zero and T = 0. An object x in every ⟨cofib(aᵢ)⟩ then has its n-fold tensor power in ⟨T⟩ = 0, so x is tensor-nilpotent (our own). Finite limits are kept because Perf is a left adjoint (Construction 4.29), so it keeps finite colimits, and Corollary 4.32 makes it a functor on compact objects (the first point is our own).
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Proposition 4.33. The assignment A↦Perf<sub>A</sub> defines a morphism of geometries G<sub>Dir</sub>→G<sub>Zar</sub>.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+
+### Relative spectra state the universal property of Perf(X): the relative spectrum of a scheme X is Spec Perf(X)
+
+**Remember:** Maps into Spec Perf(X) are maps into X after you forget all but the endomorphisms of the unit.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18G80, 14F08. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A morphism of geometries (in Lurie's sense: basic open maps and covers) gives a restriction functor between structured ∞-topoi (∞-topoi, categories like the sheaves of spaces on a space, with local sheaves of rings), and the relative spectrum is its left adjoint (Theorem 3.21). The source geometry is the classical Zariski geometry on E∞-rings (ring spectra commutative up to all higher homotopies), with the localizations R → R\[1/f\]. The target is the Zariski geometry on 2-rings (small stable ∞-categories with split idempotents and an exact tensor product). The morphism is A ↦ Perf(A), the perfect modules, since Perf(A\[1/f\]) is the Karoubi quotient of Perf(A) by the ideal generated by the cone of f (Remark 4.34). Restriction sends a locally 2-ringed ∞-topos (Y, O) to Y with the sheaf End(𝟙) of endomorphisms of the unit.
+
+**Problem.** For a quasi-compact quasi-separated nonconnective spectral scheme X, the relative spectrum of X is Spec Perf(X), naturally in X (Theorem 4.49). The paper says its proof is in forthcoming work of the third author, Chedalavada; the abstract of his paper arXiv:2510.16964 describes this universal property. So maps (Y, O) → Spec Perf(X) from a locally 2-ringed ∞-topos are the same as maps of locally ringed ∞-topoi from Y, with the sheaf End(𝟙), to X. For an ordinary ring R, Theorem 4.48 gives the space Spec R.
+
+**How the definition helps.** The relative spectrum is an adjoint, so the universal property holds by definition. The content is the identification with Spec Perf(X), which this paper states and does not prove. The counit gives a comparison map from Spec Perf(X) to X. For an ordinary scheme Chedalavada uses it to reprove the Balmer–Thomason reconstruction, assuming Neeman's result for noetherian rings (second abstract). For X = Spec R the identification holds because every finitely generated radical ideal of Perf(R) is generated by cones of finitely many maps f : R → R (Kock and Pitsch), and Perf(R) modulo the cone of f is Perf(R\[1/f\]) (proof of Theorem 4.48). We did not check the general case.
+
+**Paper or page:** [Affineness and reconstruction in higher Zariski geometry](https://arxiv.org/abs/2510.16964). It says: “We explain how the geometric framework introduced in arXiv:2508.11621 \[math.AG\] provides a universal property for the 2-rings of perfect complexes on qcqs spectral or Dirac spectral schemes.”
+
+**Sources:**
+
+- [A. Chedalavada, Affineness and reconstruction in higher Zariski geometry, arXiv:2510.16964 (2025)](https://arxiv.org/abs/2510.16964)
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+- [J. Kock and W. Pitsch, Hochster duality in derived categories and point-free reconstruction of schemes, Trans. Amer. Math. Soc. 369 (2017) 223–261](https://doi.org/10.1090/tran/6773)
 
 ### Suave maps of Stefanich rings make limits commute with base change
 
@@ -50020,6 +50298,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Heinrich Kleisli, Every standard construction is induced by a pair of adjoint functors, Proceedings of the American Mathematical Society 16 (1965), 544–546](https://doi.org/10.1090/S0002-9939-1965-0177024-4)
 
+### Ind of the finitely presented rings is all rings, each one a functor of solutions
+
+**Remember:** A ring is known by the solutions it gives to finitely many equations.
+
+*True by definition. Confidence: medium.* MSC 18C35 (Accessible and locally presentable categories), 18A30, 13E15. arXiv math.CT, math.AC. Level 3: graduate.
+
+**Definition.** For a small ∞-category C, Ind(C) is the free completion of C under filtered colimits: its objects are formal filtered colimits of objects of C, and each object of C is compact in Ind(C). Pro-objects are the dual notion, formal cofiltered limits, with Pro(C) = Ind(Cᵒᵖ)ᵒᵖ. If G is a small ∞-category with finite limits, then Ind(Gᵒᵖ) is the ∞-category of functors from G to spaces that preserve finite limits (Lurie, Higher Topos Theory, Section 5.3).
+
+**Problem.** Every commutative ring is a filtered colimit of finitely presented rings, and the category of commutative rings is Ind of its full subcategory of finitely presented rings. In the second form, a ring R is the functor that sends ℤ\[x₁, …, xₙ\]/(p₁, …, pₘ) to the set of solutions in Rⁿ of p₁ = … = pₘ = 0. So affine schemes are exactly the pro-objects of affine schemes of finite presentation.
+
+**How the definition helps.** By the rule for Ind-completions, the functor from Ind(finitely presented rings) to rings is fully faithful because finitely presented rings are compact among rings. It is essentially surjective because the finitely presented rings over R form a filtered category whose colimit is R (our own). A map from ℤ\[x₁, …, xₙ\]/(p₁, …, pₘ) to R is a solution of the equations, so R becomes a functor on finitely presented rings (our own). This functor sends ℤ to one point and a tensor product A ⊗ B over C to the fibre product of the solution sets. These are the finite limits of the opposite category, so the functor preserves finite limits (our own). The work is the converse: every functor that preserves finite limits is a filtered colimit of representable functors (our own).
+
+**Wikipedia:** [Ind-completion](https://en.wikipedia.org/wiki/Ind-completion). It says: “Second, F̃ is fully faithful if and only if the original functor F is fully faithful and if F sends arbitrary objects in C to compact objects in D.”
+
+**Sources:**
+
+- [J. Lurie, Higher Topos Theory, Annals of Mathematics Studies 170, Princeton University Press, 2009](https://doi.org/10.1515/9781400830558)
+
 ### Locally presentable categories make the adjoint functor theorem clean
 
 **Remember:** Locally presentable means generated under colimits by a small set of small objects.
@@ -54116,6 +54412,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 - [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 - [K. Aoki, Higher presentable categories and limits, arXiv:2510.13503 (2025)](https://arxiv.org/abs/2510.13503)
 
+### Perf keeps E∞-rings compact because its right adjoint preserves filtered colimits
+
+**Remember:** If the right adjoint respects filtered colimits, the left adjoint keeps objects finite.
+
+*True by definition.* MSC 18C35 (Accessible and locally presentable categories), 18N60, 55P43. arXiv math.CT, math.AT. Level 4: research.
+
+**Definition.** An object c of an ∞-category D is compact when maps out of c commute with filtered colimits: the map from colim Map(c, dᵢ) to Map(c, colim dᵢ) is an equivalence for every filtered diagram of objects dᵢ. The compact objects are the finite sets among sets and the finitely presented rings among commutative rings. A presentable ∞-category is compactly generated when every object is a filtered colimit of compact objects.
+
+**Problem.** Let F be a left adjoint whose right adjoint G preserves filtered colimits. Then F sends compact objects to compact objects. For example, the free group on a finite set is compact among groups. The functor Perf sends an E∞-ring A (a spectrum with a multiplication that is commutative up to coherent homotopy) to its 2-ring of perfect A-modules. It therefore sends compact E∞-rings to compact 2-rings (Corollary 4.32). A 2-ring is a small stable ∞-category in which idempotents split, with a symmetric monoidal product that is exact in each variable.
+
+**How the definition helps.** Maps from F(c) to colim dᵢ are maps from c to G(colim dᵢ) = colim G(dᵢ). As c is compact, these are colim Map(c, G(dᵢ)) = colim Map(F(c), dᵢ) (our own). With the older definition by finitely many generators and relations, each category would need its own check (our own). For Perf, the right adjoint sends a 2-ring K to the endomorphism ring of its unit object (Construction 4.29). The work is Lemma 4.30: this functor preserves filtered colimits, because filtered colimits of 2-rings are computed on the underlying ∞-categories, where mapping spaces commute with them. Corollary 4.32 makes Perf a functor between the small categories on which the Zariski geometries are built (Proposition 4.33).
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Corollary 4.32. The functor Perf:CAlg→2CAlg preserves compact objects.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+- [J. Lurie, Higher Topos Theory, Annals of Mathematics Studies 170, Princeton University Press, 2009](https://doi.org/10.1515/9781400830558)
+
 ### Define extended natural numbers as monotone sequences of bits
 
 **Remember:** The position of the first 1 is the number; no 1 means ∞.
@@ -55033,6 +55348,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [D. M. Roberts and R. F. Vozzo, Smooth loop stacks of differentiable stacks and gerbes](https://arxiv.org/abs/1602.07973)
 
+### Defining sheaves as limit-preserving functors makes pushforward a composition
+
+**Remember:** A sheaf eats objects of the topos and turns colimits into limits.
+
+*True by definition.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 18N60, 18B25. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** An ∞-category is a category whose composition laws hold up to coherent homotopy. An ∞-topos is an ∞-category that behaves like the sheaves of spaces on a topological space, its main example. For an ∞-topos X and an ∞-category C with all small limits, a C-valued sheaf on X is a functor from the opposite of X to C that preserves small limits (Definition 3.9). The objects of X play the part of open sets.
+
+**Problem.** Let g be a geometric morphism from an ∞-topos Y to an ∞-topos X, with inverse image g\*: X → Y, a left adjoint that preserves finite limits. For every C-valued sheaf F on Y, the composite F∘g\* is a C-valued sheaf on X, the pushforward, with value F(g\*U) on U. On the one-point ∞-topos, the ∞-category of spaces, a C-valued sheaf is just an object of C, and the pushforward to the point is the value F(1) on the terminal object 1, the global sections.
+
+**How the definition helps.** A left adjoint preserves colimits, so its opposite preserves limits, and a composite of limit-preserving functors preserves limits (our own). So the pushforward needs no construction and no sheafification (our own). For a continuous map of spaces, g\* sends an open set to its inverse image, which gives the usual formula (our own). The ∞-category of spaces is generated under colimits by one point, so a limit-preserving functor out of its opposite is fixed by one value (our own). When C = Ind(Gᵒᵖ) for a small ∞-category G with finite limits, for example C the E∞-rings, a C-valued sheaf is a finite-limit-preserving functor from G to X, and pullback is composition with g\* (Observation 3.10; the pullback step is our own). The work is that equivalence, which uses the adjoint functor theorem (Lurie, Higher Topos Theory, Corollary 5.5.2.9), and the comparison with sheaves on a site, which the paper takes from Lurie's Spectral Algebraic Geometry, Corollary 1.3.1.8.
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Definition 3.9. Given an ∞-topos X∈LTop and an ∞-category C admitting small limits, the category of sheaves on X with coefficients in C is defined by Shv(X;C):=Funˡⁱᵐ(Xᵒᵖ,C).”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+- [J. Lurie, Higher Topos Theory, Annals of Mathematics Studies 170, Princeton University Press, 2009](https://doi.org/10.1515/9781400830558)
+
 ### Equivariance splits gerbe symmetries
 
 **Remember:** A coherent lift of every group element gives a splitting.
@@ -55142,6 +55476,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [A formal characterization of discrete condensed objects, arXiv:2410.17847](https://arxiv.org/abs/2410.17847)
+
+### On a coherent frame, a sheaf is a functor on compact elements with finite Mayer–Vietoris squares
+
+**Remember:** Empty goes to a point, squares go to pullbacks, directed joins go to limits.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 18F70, 18N60. arXiv math.CT, math.AT. Level 4: research.
+
+**Definition.** A frame is a lattice in which every family has a join and finite meets distribute over arbitrary joins, such as the open sets of a space. An ∞-category is a category whose maps between two objects form a space, with limits taken in the homotopy-coherent sense. Let C be an ∞-category with limits. A sheaf on a frame F with values in C is a functor 𝓕 from the opposite of F to C such that, whenever c is the join of a family (cᵢ), 𝓕(c) is the limit of 𝓕 over the elements that lie below some cᵢ (Recollection 4.10).
+
+**Problem.** (Theorem 5.1, due to Aoki) A functor 𝓕 from the opposite of F to C is a sheaf exactly when 𝓕(⊥) is a final object, the square of 𝓕(U ∨ V), 𝓕(U), 𝓕(V) and 𝓕(U ∧ V) is a pullback for all U and V, and 𝓕 sends each directed join to the limit of its values. If F is coherent (every element is a join of compact elements, which are closed under finite meets), a sheaf is the same as a functor on the compact elements that satisfies the first two conditions (Lemma 5.2).
+
+**How the definition helps.** The definition uses joins of arbitrary families, so it needs no points. Theorem 5.1 replaces all covers by three finite conditions. An arbitrary cover is the directed union of its finite parts, and a finite cover is built from covers by two elements; the three conditions say this (our own outline). On a coherent frame each element is the directed join of the compact elements below it, so the third condition only extends a functor from the compact elements, and only finite covers remain (our own). For the open sets of a discrete two-point space {a, b}, the square with U ∧ V = ∅ gives 𝓕({a, b}) = 𝓕({a}) × 𝓕({b}) (our own). The work is Aoki's proof that these finite conditions control all the higher coherences. The paper then reduces Zariski descent for 2-rings to one such square (Proposition 5.8).
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Theorem 5.1. Let F be a frame. For an ∞-category with limits C, the subcategory Shv(F;C)⊆Fun(Fᵒᵖ,C) consists exactly of those presheaves F satisfying: (a) The value F(⊥) is the final object.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
 
 ### On the test spaces ℝⁿ alone, BG is already a stack
 
@@ -56473,6 +56825,43 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Nathan Broomhead, David Pauksztello, David Ploog, Jon Woolf, Partial compactification of stability manifolds by massless semistable objects, arXiv:2208.03173 (2022)](https://arxiv.org/abs/2208.03173v1)
 
+### An ideal maximal away from a tensor-closed set is prime, so every nonzero 2-ring has a prime
+
+**Remember:** Krull's lemma works because ⊗ is exact in each variable.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 18G80 (Derived categories, triangulated categories), 13A15, 18M05. arXiv math.CT, math.AC. Level 4: research.
+
+**Definition.** A 2-ring is a small stable ∞-category (its homotopy category is triangulated) in which every idempotent map splits, with a commutative tensor product ⊗ and unit 𝟙, where ⊗ preserves cofibre sequences in each variable; we use the paper's convention. A thick tensor ideal (tt-ideal) is a full subcategory closed under cofibres, shifts, retracts and tensoring with any object. A tt-ideal P ≠ K is prime if x ⊗ y ∈ P implies x ∈ P or y ∈ P. A set S of objects, closed under isomorphism, is tensor-multiplicative if 𝟙 ∈ S and x ⊗ y ∈ S whenever x, y ∈ S.
+
+**Problem.** Let S be a tensor-multiplicative set of objects of a 2-ring K and I a tt-ideal disjoint from S. Then some prime tt-ideal contains I and is disjoint from S (Balmer 2005). With S the objects isomorphic to 𝟙 and I = 0, every nonzero 2-ring has a prime tt-ideal, so its Balmer spectrum is not empty. For Perf(k) over a field k the only prime is 0, since x ⊗ y = 0 forces x = 0 or y = 0.
+
+**How the definition helps.** A union of a chain of tt-ideals is a tt-ideal, so Zorn's lemma gives a tt-ideal M that contains I, misses S, and is maximal with these properties. Suppose x ⊗ y ∈ M but x, y ∉ M. By maximality, the ideal ⟨M, x⟩ contains some s ∈ S and ⟨M, y⟩ contains some t ∈ S. Then s ⊗ t ∈ S, and we show s ⊗ t ∈ M, a contradiction (our own). For a fixed b, the objects z with z ⊗ b ∈ M form a tt-ideal, because ⊗ is exact in each variable. Taking b = y, this ideal contains M and x, so it contains ⟨M, x⟩. Now fix z in ⟨M, x⟩. The objects w with z ⊗ w ∈ M form a tt-ideal that contains M and y, so it contains t. Hence s ⊗ t ∈ M. Otherwise the proof is Krull's proof for commutative rings, as in the quote.
+
+**Wikipedia:** [Prime ideal](https://en.wikipedia.org/wiki/Prime_ideal). It says: “a lemma essentially due to Krull shows that there exists an ideal of R maximal with respect to being disjoint from S, and moreover the ideal must be prime.”
+
+**Sources:**
+
+- [P. Balmer, The spectrum of prime ideals in tensor triangulated categories, J. Reine Angew. Math. 588 (2005)](https://doi.org/10.1515/crll.2005.2005.588.149)
+
+### Asking compact objects to be dualizable makes Ind an equivalence from rigid 2-rings
+
+**Remember:** Compact equals dualizable, and the small part is a rigid 2-ring.
+
+*True by definition. Confidence: medium.* MSC 18G80 (Derived categories, triangulated categories), 18M05, 18C35. arXiv math.CT, math.AT. Level 4: research.
+
+**Definition.** Let C be a presentable stable ∞-category (a large stable ∞-category with all colimits, generated by a set of objects) with a tensor product that preserves colimits in each variable. An object is compact if maps out of it commute with filtered colimits, and C is compactly generated if every object is a filtered colimit of compact objects. The paper also asks that the unit 𝟙 be compact and that compact objects be closed under ⊗. Such a C is rigidly compactly generated if its compact objects are exactly its dualizable objects: the objects x with an object x∨ and maps 𝟙 → x ⊗ x∨ and x∨ ⊗ x → 𝟙 that satisfy the zig-zag identities.
+
+**Problem.** Taking Ind and taking compact objects are inverse equivalences between rigid 2-rings (small idempotent-complete stable ∞-categories with an exact tensor product in which every object is dualizable) and rigidly compactly generated categories (Lemma 2.38). The derived category D(R) of a commutative ring is an example: its compact objects and its dualizable objects are both the perfect complexes.
+
+**How the definition helps.** With a compact unit, half of the definition is automatic. If x is dualizable, then maps out of x are maps out of 𝟙 into x∨ ⊗ −, and both steps commute with filtered colimits, so x is compact (our own). So the condition says only that every compact object is dualizable, that is, that the compact objects form a rigid 2-ring. The equivalence is then the restriction of the equivalence between 2-rings and compactly generated tensor categories, under which K corresponds to Ind(K) (Remark 2.3). The work went into that general equivalence, which needs idempotent completeness. The condition can fail: in Ind of the free 2-ring on one object x, the generator x is compact but has no dual (our own).
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Definition 2.40. We say that C ∈ CAlg(Pr<sup>L</sup><sub>ω,st</sub>) is rigidly compactly generated if C<sup>ω</sup> = C<sup>dbl</sup>, i.e., if the compact and dualizable objects of C agree.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+- [M. Hovey, J. H. Palmieri, N. P. Strickland, Axiomatic stable homotopy theory, Mem. Amer. Math. Soc. 128, no. 610 (1997)](https://doi.org/10.1090/memo/0610)
+
 ### BIK stratification is defined so that support classifies localizing ideals
 
 **Remember:** Build every ideal from points, and make each point indivisible.
@@ -56526,6 +56915,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Tom Bridgeland, Stability conditions on triangulated categories, Ann. of Math. 166 (2007) 317–345](https://doi.org/10.4007/annals.2007.166.317)
+
+### Calling a 2-ring local when zero is prime makes local 2-rings the points of higher Zariski geometry
+
+**Remember:** x ⊗ y = 0 forces x = 0 or y = 0, as f₁ + ⋯ + fₙ = 1 forces a unit in a local ring.
+
+*True by definition.* MSC 18G80 (Derived categories, triangulated categories), 18N60, 14A30. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** A 2-ring is a small stable ∞-category (a homotopy-coherent triangulated category) with split idempotents and a symmetric monoidal product ⊗ that is exact in each variable. A prime of K is a proper thick tensor ideal (closed under cones, shifts, retracts and tensoring with any object) with x ⊗ y ∈ P only if x ∈ P or y ∈ P. K is local when the zero ideal is prime: K ≠ 0, and x ⊗ y = 0 forces x = 0 or y = 0 (Definition 4.17). A map of local 2-rings counts when it is conservative (reflects isomorphisms; for an exact functor, sends no nonzero object to 0). This is Balmer's notion (one closed point in the Balmer spectrum) plus the condition that no nonzero object is tensor-nilpotent (has a tensor power 0; Remark 4.22).
+
+**Problem.** For the Zariski geometry on 2-rings, the local structures on a point are exactly the local 2-rings, and the local maps are exactly the conservative maps (Proposition 4.18). Perf(k) for a field k and Perf(R) for a commutative local ring R are local. Perf(ℤ) is not, since ℤ/2 ⊗ ℤ/3 = 0 with both factors nonzero.
+
+**How the definition helps.** A local structure on a point is a 2-ring K such that, for every compact 2-ring L and objects a₁, …, aₙ of L with a₁ ⊗ ⋯ ⊗ aₙ tensor-nilpotent, every map L → K sends some aᵢ to 0. Take L the free 2-ring on x and y modulo ⟨x ⊗ y⟩. A map L → K is a pair a, b with a ⊗ b = 0, and the condition says a = 0 or b = 0, which is the definition of a local 2-ring. The locality square for the free 2-ring on one object says that g(h(x)) = 0 forces h(x) = 0, which is conservativity. For Perf(R) with R local, tensoring with the residue field kills no nonzero perfect complex (Nakayama) and is monoidal, so x ⊗ y = 0 forces x = 0 or y = 0 (our own check). The work went into Proposition 2.28 and Corollary 2.32.
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Definition 4.17. Let K ∈ 2CAlg. K is local if the thick tensor ideal {0} ⊂ K is prime. We write 2CAlg<sup>loc</sup> to denote the category of local 2-rings, with morphisms given by maps of 2-rings whose underlying functor is conservative.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+- [P. Balmer, Spectra, spectra, spectra – Tensor triangular spectra versus Zariski spectra of endomorphism rings, Algebr. Geom. Topol. 10 (2010) 1521–1563](https://doi.org/10.2140/agt.2010.10.1521)
 
 ### Closure under cones is what lets the spectrum see Spec R
 
@@ -56585,6 +56993,26 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Amnon Neeman, The connection between the K-theory localization theorem of Thomason, Trobaugh and Yao and the smashing subcategories of Bousfield and Ravenel, Ann. Sci. École Norm. Sup. 25 (1992) 547–566](https://doi.org/10.24033/asens.1659)
 
+### Comparing two sheaves of idempotents makes the telescope property of a rigid 2-ring stalk-local
+
+**Remember:** Every smashing localization finite: check it one prime at a time.
+
+*True by definition.* MSC 18G80 (Derived categories, triangulated categories), 55P42, 18E35. arXiv math.CT, math.AT. Level 4: research.
+
+**Definition.** A 2-ring is a small stable ∞-category (a homotopy-coherent triangulated category) with split idempotents and a symmetric monoidal product ⊗ that is exact in each variable. It is rigid when every object has a dual. Ind(K) denotes the formal filtered colimits of objects of K. An idempotent algebra is an object A with a unit map 𝟙 → A such that A ⊗ (𝟙 → A) is an equivalence; tensoring with A is a smashing localization of Ind(K) (a localization given by a tensor product). It is finite when this localization is Ind(K) → Ind(K/I) for a thick tensor ideal I of K (closed under cones, shifts, retracts and tensoring with any object), so that it kills exactly the objects built from I. A rigid K satisfies the telescope conjecture when every idempotent algebra is finite (Definition B.1).
+
+**Problem.** A rigid 2-ring K satisfies the telescope conjecture exactly when the Karoubi quotient K/P satisfies it for every prime P of K (Theorem B.2). This reduces the property to the local case.
+
+**How the definition helps.** Finite idempotent algebras correspond to thick tensor ideals (Corollary 2.48), so the definition compares two posets attached to K: all idempotent algebras and the finite ones. Both are sheaves of posets on Spec K (Lemma B.4). The first is a sheaf by Zariski descent for Ind(K) (Theorem 5.14). The second is one because the ideals of K/I are the ideals of K that contain I, and these satisfy Mayer–Vietoris in any distributive lattice. A map of sheaves of posets on a space is an equivalence when it is one on stalks, and the stalks are the posets of K/P. Two remarks are our own and not in the paper: Neeman proved the property for Perf(R) with R commutative noetherian, and Burklund, Hahn, Levy and Schlank disproved Ravenel's telescope conjecture at heights 2 and above, so the finite spectra fail it.
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Theorem B.2. Let K ∈ 2CAlg<sup>rig</sup>. Then K satisfies the telescope conjecture if and only if K/P satisfies the telescope conjecture for every prime P ∈ Rad(K).”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+- [P. Balmer and G. Favi, Generalized tensor idempotents and the telescope conjecture, Proc. London Math. Soc. 102 (2011) 1161–1185](https://doi.org/10.1112/plms/pdq050)
+- [A. Neeman, The chromatic tower for D(R), with an appendix by M. Bökstedt, Topology 31 (1992) 519–532](https://doi.org/10.1016/0040-9383(92)90047-L)
+
 ### Defining Bousfield localization by an adjoint makes local objects detectable
 
 **Remember:** A map into a local object cannot see an object killed by the quotient.
@@ -56600,6 +57028,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **nLab:** [Bousfield localization of triangulated categories](https://ncatlab.org/nlab/show/Bousfield+localization+of+triangulated+categories). It says: “which is then (automatically) triangulated and fully faithful.”
 
 **Sources:** none listed.
+
+### Defining locally 2-ringed ∞-topoi through Lurie's geometry gives Spec ⊣ Γ, fully faithful on rigid 2-rings
+
+**Remember:** Maps into Spec K are maps out of K, and for rigid K nothing is lost.
+
+*True by definition.* MSC 18G80 (Derived categories, triangulated categories), 18B25, 14A30. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** A 2-ring is a small stable ∞-category (a homotopy-coherent triangulated category) with split idempotents and a symmetric monoidal product ⊗ that is exact in each variable. An ∞-topos is a category that behaves like the sheaves of spaces on a topological space. A locally 2-ringed ∞-topos is an ∞-topos X with a sheaf O of 2-rings that is a local structure for the Zariski geometry on 2-rings (Definition 4.16). The condition is stated with covers, not stalks. It makes every stalk a local 2-ring (x ⊗ y = 0 forces x = 0 or y = 0). A map of locally 2-ringed ∞-topoi (one satisfying Lurie's locality condition) gives conservative maps on stalks, which send no nonzero object to 0 (Corollary 4.24). For ordinary rings the stalk condition alone is weaker (footnote 8).
+
+**Problem.** For every 2-ring K and every locally 2-ringed ∞-topos (X, O), maps of locally 2-ringed ∞-topoi from (X, O) to Spec K are the same as maps of 2-rings from K to the global sections O(X) (Corollary B and Corollary 3.29). On rigid 2-rings (every object has a dual), Spec is fully faithful: maps Spec L → Spec K are the same as maps K → L (Corollary 5.21).
+
+**How the definition helps.** The adjunction is Lurie's general theorem, since locally 2-ringed ∞-topoi are the structured ∞-topoi of a geometry. Full faithfulness says that L → global sections of Spec L is an equivalence. For rigid L this holds because the presheaf sending the open set of ⟨a⟩ to L/⟨a⟩ is already a sheaf, so the global sections are L/⟨0⟩ = L (Theorem 5.11). The work went into that sheaf property, which uses that Ind(L) → Ind(L/⟨a⟩) is a smashing localization (tensoring with an idempotent algebra). Rigidity matters: the paper says the statements may fail without it. Its example is the 2-ring K of compact arrows of spectra, with the pointwise tensor product. Source and target make Spc(K) two copies of the Balmer spectrum of the finite spectra, but K is not the product of two copies of the finite spectra (Warning 5.22).
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “As a corollary, we obtain that the Zariski spectrum fully faithfully embeds rigid 2-rings into locally 2-ringed ∞-topoi.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
 
 ### Defining perverse sheaves as a heart makes them an abelian category
 
@@ -56618,6 +57064,26 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Paper or page:** [The left heart and exact hull of an additive regular category](https://arxiv.org/abs/2105.11483v2). It says: “Moreover, a sequence 0 → X →f Y →g Z → 0 is a short exact sequence in T♥ if and only if there is a triangle X →f Y →g Z → Σ(X) in T.”
 
 **Sources:** none listed.
+
+### Defining Spc K by the Hochster dual frame makes each quasi-compact open set the open set of one object
+
+**Remember:** Compact radical ideals turned upside down are the quasi-compact open sets.
+
+*True by definition. Confidence: medium.* MSC 18G80 (Derived categories, triangulated categories), 18F70, 06D22. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** A 2-ring is a small stable ∞-category (a homotopy-coherent triangulated category) with split idempotents and a symmetric monoidal tensor product ⊗ that preserves cofibre sequences in each variable (Definition 2.1). A thick tensor ideal is a full subcategory closed under cones, shifts, retracts and tensoring with any object. It is prime if it is not everything and x ⊗ y lies in it only if x or y does, and radical if x ⊗ x ∈ I implies x ∈ I. The radical ideals form a coherent frame Rad(K) (Proposition 2.23): a lattice with all joins, finite meets distributing over joins, and every element a join of compact elements (below a join only if below finitely many of its terms) closed under finite meets. The Balmer spectrum Spc(K) is the space of points of the Hochster dual frame Rad(K)<sup>∨</sup>, which has the compact elements of Rad(K) in reverse order (Definition 4.9). Its points are the primes, and U(a) = {P : a ∈ P} is open.
+
+**Problem.** (Balmer 2005) Every quasi-compact open subset of Spc(K) is U(a) for a single object a. Also U(a) ∩ U(b) = U(a ⊕ b), U(a) ∪ U(b) = U(a ⊗ b), and U(a) ⊆ U(b) exactly when b lies in √⟨a⟩, the radical of the thick tensor ideal generated by a.
+
+**How the definition helps.** The frame definition turns the first claim into one step of Stone duality: the quasi-compact open sets of the space of points of a coherent frame are its compact elements (our own). By Proposition 2.23 (b), as quoted, the compact elements of Rad(K) are the radicals √⟨a⟩, and the Hochster dual reverses their order. So the quasi-compact open sets of Spc(K) are the sets U(a), and U(a) ⊆ U(b) exactly when √⟨b⟩ ⊆ √⟨a⟩ (our own). The rules for ⊕ and ⊗ hold because an ideal contains a ⊕ b exactly when it contains both, and a prime contains a ⊗ b when it contains one (our own). Balmer's own definition needs a separate prime-ideal argument for quasi-compactness. Here the work sits in Proposition 2.23 and Stone duality.
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Proposition 2.23. Given K∈2CAlg, we have: … (b) Rad(K) is a coherent frame with compact objects the radicals of principal tt-ideals.”
+
+**Sources:**
+
+- [P. Balmer, The spectrum of prime ideals in tensor triangulated categories, J. reine angew. Math. 588 (2005)](https://doi.org/10.1515/crll.2005.2005.588.149)
+- [J. Kock and W. Pitsch, Hochster duality in derived categories and point-free reconstruction of schemes, Trans. Amer. Math. Soc. 369 (2017)](https://doi.org/10.1090/tran/6773)
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
 
 ### Defining the comparison map through cones makes it a spectral map
 
@@ -56714,6 +57180,65 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 - [A. I. Bondal and M. M. Kapranov, Representable functors, Serre functors, and mutations, Mathematics of the USSR-Izvestiya (1990)](https://doi.org/10.1070/IM1990v035n03ABEH000716)
 - [D. Happel, Auslander–Reiten triangles in derived categories of finite-dimensional algebras, Proceedings of the American Mathematical Society (1991)](https://doi.org/10.1090/S0002-9939-1991-1045137-6)
 
+### For a rigid 2-ring, the presheaf U(a) ↦ K/⟨a⟩ is already a sheaf, which repairs Balmer's structure presheaf
+
+**Remember:** Keep the homotopies and the quotients glue; drop them and maps that are locally zero survive.
+
+*True by definition.* MSC 18G80 (Derived categories, triangulated categories), 18F20, 14F08. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** A 2-ring is a small stable ∞-category (a homotopy-coherent triangulated category) with split idempotents and a symmetric monoidal product ⊗ that is exact in each variable. It is rigid when every object has a dual. In the paper's convention every quasi-compact open subset of the Balmer spectrum Spc(K) (the space of prime thick tensor ideals) is U(a) = {P : a ∈ P} for one object a. The structure presheaf sends U(a) to the Karoubi quotient K/⟨a⟩ by the ideal generated by a (invert the maps with cone in ⟨a⟩, then split idempotents). The structure sheaf O<sub>K</sub> of Spec K is its sheafification (Definition 3.25).
+
+**Problem.** If K is rigid, the structure presheaf is already a sheaf of 2-rings: sheafification changes nothing, and O<sub>K</sub>(U(a)) = K/⟨a⟩ (Theorem 5.11). On homotopy categories this is Balmer's structure presheaf of triangulated categories, which is not a sheaf. For 𝔸² over ℤ with the origin removed, a nonzero map O → ΣO (Σ is the shift) is zero on each set of the affine cover {t₁ ≠ 0}, {t₂ ≠ 0}.
+
+**How the definition helps.** Proposition 5.8 reduces the sheaf condition to two-piece covers: for x ⊗ y = 0 the square of K, K/⟨x⟩, K/⟨y⟩ and K/⟨x ⊕ y⟩ must be a pullback. For rigid K, each Ind(K) → Ind(K/⟨x⟩) (Ind adds formal filtered colimits) is smashing: tensoring with an idempotent algebra L<sub>x</sub>. The square of 𝟙, L<sub>x</sub>, L<sub>y</sub> and L<sub>x</sub> ⊗ L<sub>y</sub> is a pullback, because its fibre lies in Ind(⟨x⟩) ∩ Ind(⟨y⟩) = Ind(⟨x ⊗ y⟩) = 0 (Theorem 5.14). Taking dualizable objects gives the square of 2-rings (proof of Theorem 5.11). A pullback of ∞-categories keeps gluing data that the homotopy category loses. The paper's introduction traces Balmer's failure to the connecting map in Mayer–Vietoris. The work went into the smashing property, which needs duals.
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “For rigid 2-rings, we show that the descent results of Balmer and Favi admit coherent enhancements.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+- [P. Balmer, Presheaves of triangulated categories and reconstruction of schemes, Math. Ann. 324 (2002) 557–580](https://doi.org/10.1007/s00208-002-0353-1)
+- [P. Balmer and G. Favi, Gluing techniques in triangular geometry, Q. J. Math. 58 (2007) 415–441](https://doi.org/10.1093/qmath/ham002)
+
+### For rigid 2-rings, finite idempotent algebras are the same as thick tensor ideals
+
+**Remember:** Each ideal I of K gives the algebra that kills exactly Ind(I).
+
+*True by definition. Confidence: medium.* MSC 18G80 (Derived categories, triangulated categories), 55P60, 18M05. arXiv math.CT, math.AT. Level 4: research.
+
+**Definition.** A 2-ring K is a small stable ∞-category (its homotopy category is triangulated) in which every idempotent map splits, with a commutative tensor product ⊗ that preserves cofibre sequences in each variable. It is rigid if every object x has a dual x∨, with maps 𝟙 → x ⊗ x∨ and x∨ ⊗ x → 𝟙 that satisfy the zig-zag identities. Ind(K) freely adds filtered colimits to K. An idempotent algebra of Ind(K) is an object A with a map 𝟙 → A that becomes an equivalence after tensoring with A; it gives the smashing localization M ↦ A ⊗ M. A is finite if this localization is, up to equivalence, the map Ind(K) → Ind(K/I) from the Karoubi quotient of K by a thick tensor ideal (tt-ideal) I.
+
+**Problem.** For a rigid 2-ring K, each localization Ind(K) → Ind(K/I) is smashing (Miller; Proposition 2.45), and the finite idempotent algebras of Ind(K) correspond one-to-one, preserving order, to the tt-ideals of K (Corollary 2.48). For K = Perf(ℤ): the ideal 0 gives ℤ, the ideal ⟨ℤ/p⟩ gives ℤ\[1/p\], the ideal of complexes with torsion homology gives ℚ, and K itself gives 0.
+
+**How the definition helps.** A localization is smashing exactly when it satisfies a projection formula. For rigid K this can be tested on compact objects, which have duals (our own summary of the paper's proof). Once every Karoubi quotient is smashing, the correspondence is bookkeeping: a smashing localization is determined by its idempotent algebra, and a Karoubi quotient of K by its kernel (our own). The work is Miller's theorem. Not every idempotent algebra must be finite. The statement that all are finite is the telescope conjecture for K. For the finite spectra it holds at heights 0 and 1 and fails at height 2 and above (Burklund, Hahn, Levy and Schlank, 2023; our own, not in the paper).
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Corollary 2.48. The functor Mod<sup>ω</sup> supplies an equivalence between Idem<sub>K</sub><sup>fin</sup> and the full subcategory of 2CAlg<sub>K/</sub> on objects of the form K → K/I for I ∈ Idl(K). In particular, the composite of Mod<sup>ω</sup> with the functor ker(−) of Proposition 2.28 supplies an equivalence Idem<sup>fin</sup><sub>K</sub> ≃ Idl(K).”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+- [M. Hovey, J. H. Palmieri, N. P. Strickland, Axiomatic stable homotopy theory, Mem. Amer. Math. Soc. 128, no. 610 (1997)](https://doi.org/10.1090/memo/0610)
+- [P. Balmer, G. Favi, Generalized tensor idempotents and the telescope conjecture, Proc. London Math. Soc. 102 (2011)](https://doi.org/10.1112/plms/pdq050)
+
+### Homological primes make Balmer's Nerves of Steel conjecture statable, and free constructions in higher Zariski geometry refute it
+
+**Remember:** A homological prime is a maximal Serre ideal of mod-K, and the question is whether each Balmer prime has exactly one over it.
+
+*Makes the theorem clean to state or prove. Confidence: low.* MSC 18G80 (Derived categories, triangulated categories), 18E35, 55P42. arXiv math.CT, math.AT. Level 4: research.
+
+**Definition.** A rigid tensor-triangulated category K is a triangulated category with an exact symmetric monoidal product in which every object has a dual. Its module category mod-K is the abelian category of finitely presented additive functors from the opposite of K to abelian groups, with the tensor product extended from K; the Yoneda functor h sends x to Hom(−, x). A Serre tensor ideal of mod-K is a full subcategory closed under subobjects, quotients, extensions and tensoring with objects of mod-K. A homological prime is a proper Serre tensor ideal B that is maximal among them, and the homological spectrum is the set of these. Each B gives φ(B) = {x : h(x) ∈ B}, a prime of the Balmer spectrum Spc(K) (Balmer 2020; our own, not in the abstract).
+
+**Problem.** Barthel, Hyslop and Ramzi construct a counterexample to Balmer's Nerves of Steel conjecture, the conjecture that φ is a bijection, using free constructions in higher Zariski geometry (abstract). Balmer proved that φ is surjective (Balmer 2020; our own, not in the abstract), so in the counterexample two different homological primes lie over one prime of K.
+
+**How the definition helps.** Defining a homological prime as a maximal Serre ideal gives it a residue field (Balmer 2020; our own): the functor from K to the abelian quotient of mod-K by B, which is homological and monoidal. With the definition in place the conjecture is a precise question: is φ one-to-one and onto? For K = Perf(k) over a field, both spectra are one point (our own check). The abstract does not give the category of the counterexample or say whether it is rigid. It also says that, under a mild enhancement condition, primes (homological or triangular) become maps to pointlike tensor-triangulated categories, the geometric points.
+
+**Paper or page:** [Geometric Points in Tensor Triangular Geometry](https://arxiv.org/abs/2603.25664). It says: “In doing so, we construct a counter-example to Balmer's Nerves of Steel conjecture using free constructions in higher Zariski geometry.”
+
+**Sources:**
+
+- [T. Barthel, L. Hyslop and M. Ramzi, Geometric points in tensor triangular geometry, arXiv:2603.25664 (2026)](https://arxiv.org/abs/2603.25664)
+- [P. Balmer, Nilpotence theorems via homological residue fields, Tunisian J. Math. 2 (2020) 359–378](https://doi.org/10.2140/tunis.2020.2.359)
+
 ### Inverse images of prime ideals are prime, so the spectrum is functorial
 
 **Remember:** Pull a prime back along F and it stays prime.
@@ -56771,6 +57296,61 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 - [Paul Balmer, The spectrum of prime ideals in tensor triangulated categories, J. Reine Angew. Math. 588 (2005) 149–168](https://doi.org/10.1515/crll.2005.2005.588.149)
 - [Martin Gallauer, Periods in equivariant and motivic contexts, arXiv:2511.14325 (2025)](https://arxiv.org/abs/2511.14325)
 
+### Making Karoubi quotients the admissible maps turns 2-rings into a geometry in Lurie's sense
+
+**Remember:** Opening a basic open set is killing one object, and every such kill is a base change of one universal kill.
+
+*True by definition.* MSC 18G80 (Derived categories, triangulated categories), 18N60, 14A30. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** A 2-ring is a small stable ∞-category (a homotopy-coherent triangulated category) with split idempotents and a symmetric monoidal product ⊗ that is exact in each variable. A thick tensor ideal I of K is a full subcategory closed under cones, shifts, retracts and tensoring with any object. The Karoubi quotient K/I inverts the maps whose cone lies in I, then splits idempotents. The Zariski geometry on 2-rings (Definition 4.1) uses the compact (finitely presented) 2-rings, calls the Karoubi quotients admissible, and calls finitely many admissible maps K → Kᵢ a cover when every object that all of them send to 0 is tensor-nilpotent (has a tensor power equal to 0).
+
+**Problem.** The Zariski geometry on 2-rings is a geometry in Lurie's sense: the admissible maps are closed under base change, left cancellation and retracts (Theorem 4.2). The admissible maps are exactly the quotients K → K/⟨a⟩ by the ideal generated by one object a, and each is a base change of the one map from the free 2-ring on an object x to the finite spectra that sends x to 0 (Lemma 4.3, Corollary 2.32).
+
+**How the definition helps.** A map out of K/I is a property of a map out of K: it exists, uniquely, exactly when the map sends I to 0. So the pushout of K → K/I along f : K → L is L → L/⟨f(I)⟩, and a left factor or retract of a Karoubi quotient is again one (Corollaries 2.30, 2.33). These are Lurie's conditions, so his theory of spectra applies at once. The classical model is R → R\[1/f\], a base change of ℤ\[x\] → ℤ\[x, 1/x\] along x ↦ f (our own comparison). The work went into Proposition 2.28: Karoubi quotients of K correspond fully faithfully to its thick tensor ideals, and K/I is compact exactly when I is principal.
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Theorem 4.2. The Zariski data G<sub>Zar</sub> satisfies the conditions of Definition 3.1, i.e., it is a geometry.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+
+### Maps out of a quotient are a condition, so base change of a Karoubi quotient is again one
+
+**Remember:** (R/I) ⊗ S = S/IS, one level up.
+
+*True by definition.* MSC 18G80 (Derived categories, triangulated categories), 18E35, 18M05. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** A 2-ring is a small stable ∞-category (its homotopy category is triangulated) in which every idempotent map splits, with a commutative tensor product ⊗ that preserves cofibre sequences in each variable. A thick tensor ideal (tt-ideal) I of K is a full subcategory closed under cofibres, shifts, retracts and tensoring with any object. The Karoubi quotient K → K/I is the universal map of 2-rings that sends every object of I to 0. For a map f: K → L, ⟨f(I)⟩ is the smallest tt-ideal of L that contains every f(x) with x ∈ I. A pushout of 2-rings is the universal 2-ring with compatible maps from two 2-rings under a third.
+
+**Problem.** For every map f: K → L of 2-rings and every tt-ideal I of K, the square formed by K → L, K → K/I, L → L/⟨f(I)⟩ and K/I → L/⟨f(I)⟩ is a pushout of 2-rings (Corollary 2.30). So the base change of K/I along f is L/⟨f(I)⟩, as (R/I) ⊗ S ≅ S/IS for commutative rings. In the same way, for tt-ideals I ⊆ J the quotient of K/I by the image of J is K/J (the proof of Corollary 2.33).
+
+**How the definition helps.** By the universal property of K/I, a map from the pushout to a 2-ring M is a map g: L → M such that g∘f sends I to 0. The kernel of g is a tt-ideal, so this says that g sends ⟨f(I)⟩ to 0, which is the universal property of L/⟨f(I)⟩ (our own summary of the paper's proof). A map out of a Karoubi quotient is a condition, not extra data, because the tt-ideals form a poset (our own). For example, the base change of Perf(ℤ) → Perf(ℤ\[1/p\]) along Perf(ℤ) → Perf(R) is Perf(R) → Perf(R\[1/p\]) (our own). The work went into the universal property of the Karoubi quotient, which rests on the monoidal localization of Nikolaus and Scholze.
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Corollary 2.30. Let K, L ∈ 2CAlg, f: K → L a morphism and I ∈ Idl(K). The following diagram in 2CAlg is co-Cartesian”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+
+### Mayer–Vietoris for modules makes compact generation a Zariski-local property
+
+**Remember:** Compact on each piece is compact; a generator on each piece glues after doubling.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 18G80 (Derived categories, triangulated categories), 18N60, 14F08. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** A 2-ring is a small stable ∞-category (a homotopy-coherent triangulated category) with split idempotents and a symmetric monoidal product ⊗ that is exact in each variable. It is rigid when every object has a dual. Let M be a presentable stable ∞-category with an action of Ind(K), the formal filtered colimits of objects of K. An object m is compact when maps out of m commute with filtered colimits. A compact generator is a compact m such that an object N with no nonzero maps from any shift of m is 0. For a Zariski cover K → K/I₁ × K/I₂ (Karoubi quotients by principal ideals whose intersection has only tensor-nilpotent objects), the restriction of M to K/Iᵢ is M/Iᵢ = Ind(K/Iᵢ) ⊗ M, the tensor product over Ind(K).
+
+**Problem.** Let K be rigid and M a presentable module over Ind(K). If, for some Zariski cover, the product of the restrictions of M has a compact generator, then M has a compact generator (Proposition 5.34). The same argument shows that M is compactly generated when its restrictions are (proof of Theorem 5.40). Section 1.D calls this the 2-ring analogue of Antieau and Gepner's Zariski local-to-global principle for quasi-compact quasi-separated spectral schemes.
+
+**How the definition helps.** By Zariski descent for modules (Theorem 5.28), M is the pullback of M/I₁ and M/I₂ over M/⟨I₁, I₂⟩. So mapping spaces in M are pullbacks of those in the pieces, and finite limits commute with filtered colimits. Hence an object whose restrictions are compact is compact, since restriction preserves compact objects (Lemma 5.33). The work is to build one generator. The objects of M that die on the first piece are generated by a compact object Q lifted from the second piece. A generator P₁ of the first piece need not lift, but P₁ ⊕ ΣP₁ (Σ the shift) has class 0 in K₀ of the overlap, so it lifts, by a theorem of Thomason on dense subcategories. The lifts glue to a compact P, and P ⊕ Q generates M. Induction on the number of pieces finishes it.
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Proposition 5.34. Let K ∈ 2CAlg<sup>rig</sup>, and M ∈ Mod<sub>K</sub>. Suppose that there exists a Zariski cover ∐<sub>I</sub> Spec K<sub>i</sub> ↠ Spec K such that ∏<sub>I</sub> O<sub>M</sub>(Spec K<sub>i</sub>) admits a compact generator. Then M admits a compact generator.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+- [B. Antieau and D. Gepner, Brauer groups and étale cohomology in derived algebraic geometry, Geom. Topol. 18 (2014) 1149–1244](https://doi.org/10.2140/gt.2014.18.1149)
+
 ### One-sided t-exactness makes adjoint functors restrict to adjoint functors on hearts
 
 **Remember:** Half-exact adjoints stay adjoint after taking zeroth cohomology.
@@ -56804,6 +57384,44 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Eike Lau, The Balmer spectrum of certain Deligne–Mumford stacks, Compositio Math. 159 (2023) 1314–1346](https://doi.org/10.1112/s0010437x23007200)
+
+### Principal quotients as basic open sets make the Zariski spectrum of a 2-ring live on the Balmer spectrum
+
+**Remember:** Basic opens are principal quotients, and their radicals are the quasi-compact opens of Balmer's space.
+
+*True by definition.* MSC 18G80 (Derived categories, triangulated categories), 18F70, 18B25. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** A 2-ring is a small stable ∞-category (a homotopy-coherent triangulated category) with split idempotents and a symmetric monoidal product ⊗ that is exact in each variable. A prime of K is a proper thick tensor ideal P (closed under cones, shifts, retracts and tensoring with any object) with x ⊗ y ∈ P only if x ∈ P or y ∈ P. The Balmer spectrum Spc(K) is the set of primes, with open sets generated by U(a) = {P : a ∈ P} (the paper's convention). The Zariski spectrum Spec K is Lurie's absolute spectrum for the Zariski geometry on 2-rings: an ∞-topos (a category like the sheaves of spaces on a space) with a sheaf of 2-rings, built from the Karoubi quotients K → K/⟨a⟩ (invert the maps with cone in the ideal ⟨a⟩ generated by a, then split idempotents).
+
+**Problem.** For every 2-ring K, rigid or not, the ∞-topos of Spec K is the ∞-topos Shv(Spc K) of sheaves of spaces on the Balmer spectrum of the homotopy category of K, naturally in K (Theorem 4.11 and Theorem C). So the points of Spec K are the primes of K (Corollary 4.14). For K = Perf(R), the perfect complexes over a commutative ring R, the space is Spec R (Theorem 4.48).
+
+**How the definition helps.** A Karoubi quotient is fixed by its kernel, so the admissible maps out of K are the principal ideals, order reversed (Lemma 4.12). A family ⟨x⟩ ⊆ ⟨yᵢ⟩ covers when a tensor product of finitely many yᵢ lies in the radical of ⟨x⟩ (the objects with a tensor power in ⟨x⟩). Passing to radicals turns this site into the compact radical ideals, whose sheaves are the sheaves on Spc(K) (Definition 4.9). The work went into Kock and Pitsch's theorem that radical ideals form a coherent frame (the open sets of a spectral space; Proposition 2.23) and into Lurie's construction of the spectrum.
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Using work of Kock and Pitsch, we compute that the underlying space of the Zariski spectrum of a 2-ring recovers the Balmer spectrum of its homotopy category.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+- [P. Balmer, The spectrum of prime ideals in tensor triangulated categories, J. reine angew. Math. 588 (2005) 149–168](https://doi.org/10.1515/crll.2005.2005.588.149)
+- [J. Kock and W. Pitsch, Hochster duality in derived categories and point-free reconstruction of schemes, Trans. Amer. Math. Soc. 369 (2017) 223–261](https://doi.org/10.1090/tran/6773)
+
+### Radicals are intersections of primes, so the objects with a tensor power in an ideal form an ideal
+
+**Remember:** Every prime above I contains each object with a tensor power in I.
+
+*True by definition. Confidence: medium.* MSC 18G80 (Derived categories, triangulated categories), 13A15, 18M05. arXiv math.CT, math.AC. Level 4: research.
+
+**Definition.** A 2-ring is a small stable ∞-category (its homotopy category is triangulated) in which every idempotent map splits, with a commutative tensor product ⊗ that preserves cofibre sequences in each variable; we use the paper's convention, and the same statements hold in the homotopy category. A thick tensor ideal (tt-ideal) is a full subcategory closed under cofibres, shifts, retracts and tensoring with any object. A tt-ideal I is radical if x ⊗ x ∈ I implies x ∈ I. The radical √I is the smallest radical tt-ideal containing I. A tt-ideal P ≠ K is prime if x ⊗ y ∈ P implies x ∈ P or y ∈ P.
+
+**Problem.** For every tt-ideal I of a 2-ring K, the radical √I is the set of objects x with x⊗ⁿ ∈ I for some n ≥ 1, and it is the intersection of all prime tt-ideals that contain I (Balmer 2005). In particular, this set is closed under cofibres.
+
+**How the definition helps.** A prime P is radical, since x⊗ⁿ ∈ P forces x ∈ P. So every x with a power in I lies in each prime above I, and an intersection of tt-ideals is a tt-ideal, so closure under cofibres comes free (our own). Conversely, suppose no power of x lies in I. Then 𝟙, x, x⊗x, … form a set closed under ⊗ that misses I. By Zorn's lemma and Krull's argument, a tt-ideal maximal among those that contain I and miss this set is prime, and it misses x (our own). The work went into that existence of primes. The usual direct proof is longer. Let a → b → c be a cofibre sequence with a⊗ⁿ and c⊗ⁿ in I. The (2n−1)-fold tensor power of b is built by extensions from tensor products of i copies of a and j copies of c with i + j = 2n − 1, and then i ≥ n or j ≥ n, so each piece lies in I (our own).
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Definition 2.17. We say a tt-ideal I ⊆ K is: (a) principal if I = ⟨x⟩ for some x ∈ K; (b) radical if x<sup>⊗2</sup> ∈ I implies x ∈ I for any x ∈ K. Equivalently, by induction, x<sup>⊗n</sup> ∈ I for some n ≥ 1 implies x ∈ I.”
+
+**Sources:**
+
+- [P. Balmer, The spectrum of prime ideals in tensor triangulated categories, J. Reine Angew. Math. 588 (2005)](https://doi.org/10.1515/crll.2005.2005.588.149)
 
 ### Recollements glue t-structures from an open set and its closed complement
 
@@ -56894,6 +57512,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Xiao-Wu Chen, Zhi-Wei Li, Xiaojin Zhang, Zhibing Zhao, The Grothendieck group of a triangulated category, arXiv:2404.15800 (2024)](https://arxiv.org/abs/2404.15800v3)
+
+### Smashing localizations make modules over a rigid 2-ring glue over its Zariski spectrum
+
+**Remember:** Restricting a module is tensoring with an idempotent, and idempotents glue.
+
+*True by definition.* MSC 18G80 (Derived categories, triangulated categories), 18N60, 14A30. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** A 2-ring is a small stable ∞-category (a homotopy-coherent triangulated category) with split idempotents and a symmetric monoidal product ⊗ that is exact in each variable. It is rigid when every object has a dual. A module over K is a small stable ∞-category M with split idempotents and an action K × M → M that is exact in each variable and associative and unital up to coherent homotopy. The large version is a presentable stable ∞-category acted on by Ind(K), the formal filtered colimits of objects of K. In the paper's convention the open sets of the Balmer spectrum are generated by U(a) = {P : a ∈ P}, and the 2-ring of U(a) is the Karoubi quotient K/⟨a⟩ (invert the maps with cone in the ideal ⟨a⟩ generated by a, then split idempotents).
+
+**Problem.** If K is rigid, the rule that sends a quasi-compact open set U of Spec K (every cover of U has a finite subcover) to the ∞-category of modules over the 2-ring O<sub>K</sub>(U) is a sheaf of ∞-categories on Spec K (Corollary 5.41). The same holds for presentable modules over Ind(O<sub>K</sub>(U)) and for compactly generated ones (Theorems 5.28 and 5.40). So when x ⊗ y = 0, a K-module is a K/⟨x⟩-module and a K/⟨y⟩-module with an identification over K/⟨x ⊕ y⟩.
+
+**How the definition helps.** For rigid K, Ind(K) → Ind(K/I) is smashing: tensoring with an idempotent algebra L<sub>I</sub>, with a fully faithful right adjoint. So restricting a module M to K/I is the localization of M that kills the objects built from I (Lemma 5.26). For x ⊗ y = 0 the restrictions glue back to M because the square of 𝟙, L<sub>x</sub>, L<sub>y</sub> and L<sub>x</sub> ⊗ L<sub>y</sub> is a pullback (Theorem 5.28). The functor to glued data is fully faithful, and its right adjoint, which glues by a pullback, is conservative, so they are inverse equivalences. Passing from presentable to small modules needs that compactness can be checked on the pieces, shown in the proof of Proposition 5.34. The work went into the smashing property, which needs duals.
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Corollary 5.41. Let K ∈ 2CAlg<sup>rig</sup>. The assignment sending a quasicompact open subset U ⊆ \|Spec K\| to … extends to a CAlg(Pr<sup>L</sup>)-valued sheaf on Spec K.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
 
 ### Stratification by a noetherian ring makes smashing ideals compactly generated
 
@@ -56992,6 +57628,83 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Tom Bridgeland, Stability conditions on triangulated categories, Annals of Mathematics 166 (2007) 317–345](https://doi.org/10.4007/annals.2007.166.317)
 
+### The stalk of a 2-ring at a prime P is the quotient K/P, so stalks detect the zero objects of a rigid 2-ring
+
+**Remember:** Near P you may kill any object of P, and killing all of them at once gives K/P.
+
+*True by definition.* MSC 18G80 (Derived categories, triangulated categories), 18F20, 14A30. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** A 2-ring is a small stable ∞-category (a homotopy-coherent triangulated category) with split idempotents and a symmetric monoidal product ⊗ that is exact in each variable. A prime P of K is a proper thick tensor ideal (closed under cones, shifts, retracts and tensoring with any object) with x ⊗ y ∈ P only if x ∈ P or y ∈ P. In the paper's convention the open sets of the Balmer spectrum Spc(K) are generated by U(a) = {Q : a ∈ Q}, so the basic open sets containing P are the U(a) with a ∈ P. The stalk at P of the structure sheaf of the Zariski spectrum Spec K is the colimit of its values on these sets. The Karoubi quotient K/P inverts the maps whose cone lies in P, then splits idempotents.
+
+**Problem.** For every 2-ring K and prime P, the stalk at P is the Karoubi quotient K/P, and it is a local 2-ring, one in which x ⊗ y = 0 forces x = 0 or y = 0 (Lemma 4.26, Corollary 4.24). If K is rigid (every object has a dual), an object of K is 0 when its image in every stalk is 0. For Perf(ℤ), the stalk at the point (p) is Perf of ℤ localized at p, and the stalk at the point (0) is Perf(ℚ).
+
+**How the definition helps.** The structure sheaf has value K/⟨a⟩ on U(a) before sheafification, and sheafification leaves stalks unchanged (Lemma 4.25). So the stalk is the filtered colimit of the K/⟨a⟩ with a ∈ P. The functor K/− is a left adjoint (Proposition 2.28), so it preserves this colimit of ideals, and the colimit is K/P. The kernel of K → K/P is P, so an object that is 0 in every stalk lies in every prime, hence is tensor-nilpotent (Balmer 2005, Corollary 2.4). In a rigid 2-ring x is a retract of x ⊗ x<sup>∨</sup> ⊗ x, so x ⊗ x = 0 forces x = 0 (Lemma 2.41), and the object is 0 (our own combination). For Perf(ℤ), the quotient by the complexes that vanish after localizing at p is Perf of ℤ localized at p (our own example). The work went into identifying Spec K with Shv(Spc K) (Theorem 4.11).
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Corollary 4.24. Let (X, O<sub>X</sub>) ∈ RTop<sup>loc</sup><sub>2CAlg</sub>. (a) Given any point p<sub>∗</sub> : S → X ∈ RTop<sup>\[1\]</sup>, the pullback p<sup>∗</sup> O<sub>X</sub> ∈ 2CAlg is a local 2-ring.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+- [P. Balmer, The spectrum of prime ideals in tensor triangulated categories, J. reine angew. Math. 588 (2005) 149–168](https://doi.org/10.1515/crll.2005.2005.588.149)
+
+### The universal property of the Karoubi quotient makes Perf(R)/⟨R/f⟩ equal to Perf(R\[1/f\])
+
+**Remember:** Kill R/f and you have inverted f.
+
+*True by definition. Confidence: medium.* MSC 18G80 (Derived categories, triangulated categories), 18E35, 13D09. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** A 2-ring is a small stable ∞-category (its homotopy category is triangulated) in which every idempotent map splits, with a commutative tensor product ⊗ that preserves cofibre sequences in each variable. A thick tensor ideal (tt-ideal) is a full subcategory closed under cofibres, shifts, retracts and tensoring with any object. The Karoubi quotient K/I of a 2-ring K by a tt-ideal I has two steps. First invert every map whose cofibre lies in I (the Dwyer–Kan localization; on homotopy categories, the Verdier quotient). Then add a splitting for every idempotent map.
+
+**Problem.** K/I has a unique tensor product for which K → K/I is symmetric monoidal, and for every 2-ring L, maps of 2-rings K/I → L are the same as maps K → L that send every object of I to 0 (Proposition 2.27(c)). Hence, for a commutative ring R and f ∈ R, Perf(R)/⟨R/f⟩ ≃ Perf(R\[1/f\]), where R/f is the cofibre of multiplication by f on R (a two-term complex).
+
+**How the definition helps.** Both sides have the same maps into every 2-ring L, so they agree by the Yoneda lemma (our own). Maps Perf(R) → L are the same as ring maps from R to the endomorphism ring spectrum of the unit of L (Example 2.4), and R/f goes to 0 exactly when f acts invertibly on the unit, which is the universal property of R\[1/f\] (our own). No computation with complexes is needed. The work went into the existence of the quotient, which Nikolaus and Scholze supply. Idempotent completion matters. For a quasi-compact open set U of a quasi-compact quasi-separated scheme X, the plain Verdier quotient of Perf(X) by the complexes supported off U lies inside Perf(U), and every object of Perf(U) is a retract of one in it. By Thomason's classification, an object of Perf(U) lies in it exactly when its class in K₀(U) comes from K₀(X) (Thomason and Trobaugh; our own combination).
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Proposition 2.27. … (c) Suppose K ∈ 2CAlg and I ⊆ K is a thick tensor ideal. There is a unique way to simultaneously endow the category K/I and the functor K → K/I with a stably symmetric monoidal structure. If L is another 2-ring, then composition with K → K/I induces an equivalence between Fun<sup>ex,⊗</sup>(K/I, L) and the full subcategory of Fun<sup>ex,⊗</sup>(K, L) on those functors which send the objects of I to 0.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+- [T. Nikolaus, P. Scholze, On topological cyclic homology, Acta Math. 221 (2018)](https://doi.org/10.4310/ACTA.2018.v221.n2.a1)
+- [R. W. Thomason, T. Trobaugh, Higher algebraic K-theory of schemes and of derived categories, in The Grothendieck Festschrift, Volume III, Birkhäuser, 1990](https://doi.org/10.1007/978-0-8176-4576-2_10)
+- [R. W. Thomason, The classification of triangulated subcategories, Compositio Math. 105 (1997)](https://doi.org/10.1023/A:1017932514274)
+
+### Thick tensor ideals are exactly the kernels of maps of 2-rings
+
+**Remember:** What a tensor functor kills is closed under cones, retracts and tensoring.
+
+*True by definition.* MSC 18G80 (Derived categories, triangulated categories), 18M05, 18E35. arXiv math.CT. Level 4: research.
+
+**Definition.** A 2-ring is a small stable ∞-category (its homotopy category is triangulated) in which every idempotent map splits, with a commutative tensor product ⊗ that preserves cofibre sequences in each variable. A thick tensor ideal (tt-ideal) of a 2-ring K is a full subcategory I, closed under isomorphism, cofibres, shifts and retracts, such that x ⊗ y ∈ I for all x ∈ K and y ∈ I. We use the paper's ∞-categorical convention. The kernel of a map of 2-rings f: K → L is the full subcategory of objects x with f(x) ≅ 0.
+
+**Problem.** For a 2-ring K, the kernel of every map of 2-rings out of K is a tt-ideal, and every tt-ideal I is a kernel: the kernel of the Karoubi quotient K → K/I, the universal map that sends I to 0. In the paper's words, K/− is a fully faithful left adjoint to the kernel functor (Proposition 2.28). This mirrors the fact that the ideals of a commutative ring are exactly the kernels of ring maps.
+
+**How the definition helps.** The three conditions are exactly what a kernel satisfies: an exact functor sends the cofibre of a map between zero objects to zero, a retract of 0 is 0, and f(x ⊗ y) ≅ f(x) ⊗ 0 ≅ 0 (our own). The converse is where the work went. One must build K/I with a tensor product (Nikolaus and Scholze) and show that it kills nothing outside I. The paper shows that Ind(K) → Ind(K/I) has kernel Ind(I); an object of K that lies in Ind(I) is compact there, so it lies in I because I is closed under retracts (our own). A fully faithful left adjoint means exactly that the inclusion of I in the kernel of K → K/I is an equality.
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Proposition 2.28. For any K ∈ 2CAlg, there exists an adjunction as below K/− : Idl(K) ⇄ 2CAlg<sub>K/−</sub> : ker(−), where the left adjoint is fully faithful”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+- [T. Nikolaus, P. Scholze, On topological cyclic homology, Acta Math. 221 (2018)](https://doi.org/10.4310/ACTA.2018.v221.n2.a1)
+
+### Thickness makes every finitely generated tensor ideal principal
+
+**Remember:** x and y are both retracts of x ⊕ y.
+
+*True by definition.* MSC 18G80 (Derived categories, triangulated categories), 13A15, 18M05. arXiv math.CT, math.AC. Level 4: research.
+
+**Definition.** A 2-ring is a small stable ∞-category (its homotopy category is triangulated) in which every idempotent map splits, with a commutative tensor product ⊗ that preserves cofibre sequences in each variable. A thick tensor ideal (tt-ideal) is a full subcategory closed under cofibres, shifts, retracts and tensoring with any object. The tt-ideal ⟨S⟩ generated by a set S is the smallest one containing S, and a tt-ideal is principal if it is ⟨x⟩ for one object x. In a complete lattice, an element c is compact if c ≤ ⋁T implies c ≤ ⋁T₀ for some finite T₀ ⊆ T.
+
+**Problem.** In every 2-ring, ⟨x, y⟩ = ⟨x ⊕ y⟩, so every finitely generated tt-ideal is principal. Hence the tt-ideals of a 2-ring K form a complete lattice whose compact elements are exactly the principal ideals (Proposition 2.23(a)). For commutative rings this fails: the ideal (2, x) of ℤ\[x\] is finitely generated but not principal.
+
+**How the definition helps.** A thick subcategory contains direct sums, since x ⊕ y is the cofibre of the zero map from Σ⁻¹y to x, and it contains retracts, and x and y are retracts of x ⊕ y. So ⟨x, y⟩ and ⟨x ⊕ y⟩ contain each other (our own). An ideal of a ring has no such retract step (our own). The rest is lattice bookkeeping: a directed union of tt-ideals is a tt-ideal, so ⟨x⟩ lies below a directed join only if it lies below one member, and every tt-ideal is the directed union of its finitely generated subideals (our own summary of the paper's proof). The payoff comes later: a Karoubi quotient K/I is a compact 2-ring under K exactly when I is principal (Proposition 2.28).
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Proposition 2.23. Given K ∈ 2CAlg, we have: (a) Idl(K) is a complete lattice with compact objects Idl(K)<sup>ω</sup> = Prin(K).”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+
 ### Torsion pairs give exactly the hearts between a heart and its shift
 
 **Remember:** Shift the torsion-free part left by one, and a new heart appears.
@@ -57027,6 +57740,44 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Tom Bridgeland, Stability conditions on triangulated categories, Annals of Mathematics 166 (2007) 317–345](https://doi.org/10.4007/annals.2007.166.317)
+
+### With supports as closed sets, the closure of a prime of a 2-ring is the set of smaller primes
+
+**Remember:** In Spc(K) you specialize by going down to smaller primes.
+
+*True by definition. Confidence: medium.* MSC 18G80 (Derived categories, triangulated categories), 54F65. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** A 2-ring K is a small stable ∞-category (a homotopy-coherent form of a triangulated category) in which idempotents split, with a symmetric monoidal tensor product ⊗ that preserves cofibre sequences in each variable (Definition 2.1). A thick tensor ideal is a full subcategory closed under cones, shifts, retracts and tensoring with any object. A prime is a thick tensor ideal P ≠ K such that x ⊗ y ∈ P only if x ∈ P or y ∈ P. The Balmer spectrum Spc(K) is the set of primes, with the sets U(a) = {P : a ∈ P} generating the open sets (Definition 4.9). So supp(a) = {P : a ∉ P} is closed.
+
+**Problem.** In Spc(K), the closure of the point P is the set of primes Q with Q ⊆ P. So P is a closed point exactly when it is a minimal prime, and every prime contains a minimal prime. In Spec(R) the rule is the reverse: the closure of p is the set of primes that contain p. For the perfect complexes over ℤ, the closed points are the primes of complexes that become zero after localization at a prime number p.
+
+**How the definition helps.** A point Q lies in the closure of P when every open set that contains Q also contains P. On the basic sets U(a), this says that a ∈ Q implies a ∈ P, that is, Q ⊆ P (our own). So the rule follows in one line from the choice of open sets; with supports taken as open sets the order would reverse, which is the Hochster dual. Balmer's original definition, supports as closed sets, gives the same topology. The intersection of a chain of primes is again a prime, so Zorn's lemma gives a minimal prime inside every prime (our own). For ℤ, Balmer's theorem identifies Spc of the perfect complexes with Spec(ℤ) by sending a prime ideal p to the complexes that become zero after localization at p; this reverses inclusion, as the rule predicts.
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Definition 4.9. Let K∈2CAlg. … Unwinding the definitions, this is the topological space whose points are labelled by prime tt-ideals of K, and whose topology is generated by the open subsets U(a):={P⊆K prime \| a∈P} for a∈K.”
+
+**Sources:**
+
+- [P. Balmer, The spectrum of prime ideals in tensor triangulated categories, J. reine angew. Math. 588 (2005)](https://doi.org/10.1515/crll.2005.2005.588.149)
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+
+### Zariski covers reduce descent over a 2-ring to one Mayer–Vietoris square
+
+**Remember:** Check two pieces and their overlap; coherence of the frame does the rest.
+
+*True by definition.* MSC 18G80 (Derived categories, triangulated categories), 18F20, 14A30. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** A 2-ring is a small stable ∞-category (a homotopy-coherent triangulated category) with split idempotents and a symmetric monoidal product ⊗ that is exact in each variable. A Zariski cover of K is a map K → K/⟨a₁⟩ × ⋯ × K/⟨aₙ⟩ to a finite product of Karoubi quotients by the thick tensor ideals ⟨aᵢ⟩ generated by one object (Definition 5.4), such that every object in all the ⟨aᵢ⟩ is tensor-nilpotent (has a tensor power equal to 0). In the paper's convention U(a) = {P : a ∈ P} is open in the Balmer spectrum (the space of prime ideals), so this says that the sets U(aᵢ) cover it.
+
+**Problem.** Let C be a full subcategory of the 2-rings, closed under finite products and Zariski covers, and F a functor from C to an ∞-category with all limits. For K in C, the functor I ↦ F(K/I) on compact radical ideals extends to a sheaf on Spec K exactly when, for each Zariski cover L → L₁ × L₂ in C, the square of F(L), F(L₁), F(L₂) and F((L₁ ⊗<sub>L</sub> L₂)/√0) is a pullback (Proposition 5.8); √0 is the ideal of tensor-nilpotent objects, which the spectrum cannot see. For rigid K and x ⊗ y = 0, the square of K, K/⟨x⟩, K/⟨y⟩ and K/⟨x ⊕ y⟩ is a pullback of 2-rings.
+
+**How the definition helps.** The usual sheaf condition asks for all covers. The radical ideals form a coherent frame, so a sheaf is fixed by its values on quasi-compact opens, with a final value at the empty set and a pullback condition for pairs (Lemma 5.2). A pair of quasi-compact opens is a two-piece Zariski cover of the quotient for their union, so one square per cover is enough. For rigid K every ideal is radical (Lemma 2.41), so the cover condition is ⟨x⟩ ∩ ⟨y⟩ = ⟨x ⊗ y⟩ = 0, the corner is K/⟨x ⊕ y⟩, and the pullback is the sheaf property of Theorem 5.11 (our own deduction). For Perf(ℙ¹) over a field, with x and y the skyscraper sheaves at 0 and ∞, it says a perfect complex on ℙ¹ is one on each affine line plus a gluing on the punctured line (our own example).
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Definition 5.4. Let K ∈ 2CAlg. We say that a map f : K → K′ is a Zariski cover if f exhibits K′ as a finite product of Karoubi quotients”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+- [P. Balmer and G. Favi, Gluing techniques in triangular geometry, Q. J. Math. 58 (2007) 415–441](https://doi.org/10.1093/qmath/ham002)
 
 ### Defining bimonads through their algebras makes those algebras tensor together
 
@@ -57082,6 +57833,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Brendan Fong, David I. Spivak, Hypergraph categories, 2018, arXiv:1806.08304](https://arxiv.org/abs/1806.08304)
 
+### One invertible map makes an idempotent algebra uniquely commutative and its modules a full subcategory
+
+**Remember:** If A ⊗ A is A, the multiplication has no choice.
+
+*True by definition. Confidence: medium.* MSC 18M05 (Monoidal categories, symmetric monoidal categories), 18G80, 55P60. arXiv math.CT, math.AT. Level 4: research.
+
+**Definition.** Let C be a symmetric monoidal ∞-category: a homotopy-coherent category with a tensor product ⊗ that is associative, unital and commutative up to coherent equivalence, with unit 𝟙. An idempotent algebra of C is an object A with a map e: 𝟙 → A such that A ⊗ e: A → A ⊗ A is an equivalence. In the derived category D(ℤ), ℤ\[1/p\] and ℚ are idempotent algebras. The complex ℤ/p is not, since the derived tensor product ℤ/p ⊗ ℤ/p has homology ℤ/p in degrees 0 and 1.
+
+**Problem.** An idempotent algebra has a unique structure of commutative algebra, and between two idempotent algebras there is at most one map of algebras, so they form a poset (Lurie; Definition 2.44 of the paper). Its modules form the full subcategory of the objects M for which e ⊗ M: M → A ⊗ M is an equivalence. In D(ℤ) there is one map ℤ\[1/p\] → ℚ and none back, and the ℤ\[1/p\]-modules are the complexes on which p acts invertibly.
+
+**How the definition helps.** The condition forces the multiplication: A ⊗ A → A must be the inverse of A ⊗ e, so there is nothing to choose (our own). Compare a commutative algebra whose multiplication is an equivalence: that has the same content but makes the structure a choice (our own). In the same way the codiagonal A ⊗ A → A is an equivalence, so the space of algebra maps out of A is empty or a point, as the quote says. The module statement follows because the action A ⊗ M → M is forced to be the inverse of e ⊗ M (our own sketch). The work went into Lurie's proof that the space of all commutative algebra structures, with all higher coherences, is contractible. In D(ℤ), ℤ\[1/p\] ⊗ ℤ\[1/p\] is ℤ\[1/p\] because ℤ\[1/p\] is a flat localization, and a map ℚ → ℤ\[1/p\] would make ℤ\[1/p\] a ℚ-vector space (our own).
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Definition 2.44. Let C be a symmetric monoidal ∞-category. (a) An idempotent algebra of C is an object A ∈ C<sub>𝟙/</sub> such that A ⊗ (𝟙 → A) is an isomorphism. Such an object is uniquely a commutative algebra by \[Lur17, Proposition 4.8.2.9\], and we write Idem(C) to denote the full subcategory of CAlg(C) consisting of idempotent algebras. Note that this is a poset”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+- [P. Balmer, G. Favi, Generalized tensor idempotents and the telescope conjecture, Proc. London Math. Soc. 102 (2011)](https://doi.org/10.1112/plms/pdq050)
+
 ### Rigid tensor categories are the countably presented 1-affine Stefanich algebras that are 0-proper
 
 **Remember:** Rigid means the unit and the multiplication both have linear right adjoints.
@@ -57118,6 +57888,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Bart Jacobs, Semantics of weakening and contraction, Annals of Pure and Applied Logic 69 (1994) 73–106](https://doi.org/10.1016/0168-0072(94)90020-5)
+
+### Tensor functors keep duals, so the dualizable objects give the right adjoint to rigid 2-rings
+
+**Remember:** Dualizable objects are to 2-rings what units are to monoids.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 18M05 (Monoidal categories, symmetric monoidal categories), 18G80. arXiv math.CT, math.AT. Level 4: research.
+
+**Definition.** A 2-ring is a small stable ∞-category (its homotopy category is triangulated) in which every idempotent map splits, with a commutative tensor product ⊗ and unit 𝟙, where ⊗ preserves cofibre sequences in each variable. An object x is dualizable if there are an object x∨ and maps 𝟙 → x ⊗ x∨ and x∨ ⊗ x → 𝟙 that satisfy the two zig-zag identities; then maps y ⊗ x → z are the same as maps y → z ⊗ x∨. A 2-ring is rigid if every object is dualizable; this can be checked in its homotopy category. Perf(R) is rigid: the dual of a perfect complex P is Hom(P, R).
+
+**Problem.** For every 2-ring L, the dualizable objects form a rigid 2-ring, and every map of 2-rings from a rigid 2-ring into L lands in it. So taking dualizable objects is a right adjoint to the inclusion of rigid 2-rings into all 2-rings (Proposition 2.37), as taking the group of units is right adjoint to the inclusion of groups into monoids.
+
+**How the definition helps.** A symmetric monoidal functor keeps duals, because the zig-zag identities are equations between tensor products (our own). So a map out of a rigid 2-ring lands among the dualizable objects of L. The work went into showing that the dualizable objects of L form a 2-ring: they are closed under cofibres, shifts and retracts (Hovey, Palmieri and Strickland, as cited in Lemma 2.36), and x∨ ⊗ y∨ is a dual of x ⊗ y. The right adjoint is not the identity. The free 2-ring on one object x is graded by the size of the finite sets, with x in degree 1, the unit in degree 0, degrees adding under ⊗ and all degrees ≥ 0 (our own). So x ⊗ x∨ is zero in degree 0, and every map 𝟙 → x ⊗ x∨ is zero. The zig-zag identity then gives id<sub>x</sub> = 0, which is false, so x has no dual (our own).
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Proposition 2.37. 2CAlg<sup>rig</sup> is a coreflective subcategory of 2CAlg, with coreflection K ↦ K<sup>dbl</sup>.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+- [M. Hovey, J. H. Palmieri, N. P. Strickland, Axiomatic stable homotopy theory, Mem. Amer. Math. Soc. 128, no. 610 (1997)](https://doi.org/10.1090/memo/0610)
 
 ### The Day convolution universal property makes monoids lax monoidal functors
 
@@ -58178,6 +58967,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 - [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 - [J. Lurie, Higher Topos Theory, Annals of Mathematics Studies 170, Princeton University Press (2009)](https://doi.org/10.1515/9781400830558)
 
+### Defining 2-rings as commutative algebras makes the category of 2-rings compactly generated
+
+**Remember:** A 2-ring is a commutative ring one level up: objects in place of elements.
+
+*True by definition.* MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 18G80, 18M05. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** A stable ∞-category is a category in the homotopy-coherent sense with finite limits and colimits and a zero object, in which a square is a pushout exactly when it is a pullback; its homotopy category is triangulated. It is idempotent complete if every idempotent map splits. A functor is exact if it keeps cofibre sequences. The paper takes the small idempotent-complete stable ∞-categories with exact functors and the Lurie tensor product, and defines 2CAlg as the commutative algebras for this tensor product. So a commutative 2-ring is such a category K with a symmetric monoidal product ⊗ (associative, unital and commutative up to coherent homotopy) that is exact in each variable.
+
+**Problem.** The ∞-category 2CAlg of 2-rings is compactly generated (Proposition 2.5). That is, every 2-ring is a filtered colimit of compact 2-rings, the 2-rings K for which maps out of K commute with filtered colimits. This is the analogue of the fact that every commutative ring is a filtered colimit of finitely presented rings.
+
+**How the definition helps.** Because 2CAlg is defined as the commutative algebras in a symmetric monoidal ∞-category, a general theorem of Lurie applies: if the base category is compactly generated and its tensor product preserves colimits and compact objects in each variable, then so are its commutative algebras (our own summary of the paper's proof). The work went into the base: Blumberg, Gepner and Tabuada proved that the small idempotent-complete stable ∞-categories form a compactly generated ∞-category. The older tensor-triangulated categories, triangulated categories with a tensor product and no higher coherence, have no such statement (our own).
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Proposition 2.5. The ∞-category 2CAlg is compactly generated.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+- [A. J. Blumberg, D. Gepner, G. Tabuada, A universal characterization of higher algebraic K-theory, Geom. Topol. 17 (2013)](https://doi.org/10.2140/gt.2013.17.733)
+
 ### Defining n-connected maps by orthogonality gives closure under pushouts
 
 **Remember:** Every square against a truncated map has a contractible space of lifts.
@@ -58267,6 +59075,26 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [E. Riehl, D. Verity, The 2-category theory of quasi-categories, Advances in Mathematics 280 (2015) 549–642](https://doi.org/10.1016/j.aim.2015.04.021)
+
+### Idempotent completeness makes small stable categories the same as compactly generated ones
+
+**Remember:** Ind cannot see which retracts you had, so keep all of them.
+
+*Rules out counterexamples. Confidence: medium.* MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 18G80, 18C35. arXiv math.CT, math.KT. Level 4: research.
+
+**Definition.** A stable ∞-category is a category in the homotopy-coherent sense with finite limits and colimits, in which pushout squares and pullback squares agree; its homotopy category is triangulated. It is idempotent complete if every idempotent map splits. For a small C, Ind(C) is the large category made by freely adding filtered colimits to C. An object is compact if maps out of it commute with filtered colimits, and a large category is compactly generated if every object is a filtered colimit of compact objects.
+
+**Problem.** Taking Ind and taking compact objects are inverse equivalences between small idempotent-complete stable ∞-categories (with exact functors) and compactly generated presentable stable ∞-categories (with colimit-preserving functors that keep compact objects). Without idempotent completeness this fails. Let k be a field and let C be the perfect complexes over k whose Euler characteristic, the alternating sum of the dimensions of the homology, is even. Then Ind(C) ≃ D(k), and the compact objects of D(k) include k, which is not in C.
+
+**How the definition helps.** The compact objects of Ind(C) are exactly the retracts of objects of C. For ordinary categories this is the quote: the Karoubi envelope is the full subcategory of presheaves made of retracts of representables. For ∞-categories it is Lemma 2.20 of Blumberg, Gepner and Tabuada, which the paper cites in Section 2.A. So an idempotent-complete C is recovered as the compact objects of Ind(C) (see also Lurie, Higher Topos Theory). In the example, the Euler characteristic adds along cofibre sequences, so C is stable. Also k is a retract of k ⊕ k, which has Euler characteristic 2, so Ind(C) ≃ D(k). By Thomason's classification of dense subcategories, C is the one for the subgroup 2ℤ of K₀(k) = ℤ (our own).
+
+**Wikipedia:** [Karoubi envelope](https://en.wikipedia.org/wiki/Karoubi_envelope). It says: “The Karoubi envelope of a category C can equivalently be defined as the full subcategory of Ĉ (the presheaves over C) of retracts of representable functors.”
+
+**Sources:**
+
+- [A. J. Blumberg, D. Gepner, G. Tabuada, A universal characterization of higher algebraic K-theory, Geom. Topol. 17 (2013)](https://doi.org/10.2140/gt.2013.17.733)
+- [J. Lurie, Higher Topos Theory, Annals of Mathematics Studies 170, Princeton University Press, 2009](https://doi.org/10.1515/9781400830558)
+- [R. W. Thomason, The classification of triangulated subcategories, Compositio Math. 105 (1997)](https://doi.org/10.1023/A:1017932514274)
 
 ### In an ∞-topos, one object classifies all small maps
 
@@ -58590,6 +59418,42 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Tom Leinster, A Survey of Definitions of n-Category, arXiv:math/0107188 (2001)](https://arxiv.org/abs/math/0107188)
+
+### Defining 2-rings as commutative algebras makes the finite spectra the initial 2-ring
+
+**Remember:** The finite spectra play the part of ℤ.
+
+*True by definition. Confidence: medium.* MSC 18N70 (∞-operads and higher algebra), 55P42, 18M05. arXiv math.CT, math.AT. Level 4: research.
+
+**Definition.** A 2-ring is a small stable ∞-category (its homotopy category is triangulated) in which every idempotent map splits, with a commutative tensor product ⊗ that preserves cofibre sequences in each variable. Maps of 2-rings are exact functors that keep ⊗. We follow the paper and use stable ∞-categories, not triangulated categories. The finite spectra are the spectra built from the sphere spectrum S by finitely many shifts, cofibres and retracts. With the smash product they form the 2-ring Sp<sup>ω</sup>, which is also Perf(S), the perfect modules over S.
+
+**Problem.** For every 2-ring K the space of maps of 2-rings from Sp<sup>ω</sup> to K is contractible. So Sp<sup>ω</sup> is the initial 2-ring, and its one map to K sends S to the unit 𝟙 of K. This mirrors the fact that ℤ is the initial commutative ring.
+
+**How the definition helps.** The paper defines 2-rings as commutative algebras for the tensor product of small idempotent-complete stable ∞-categories, and the unit of that tensor product is Sp<sup>ω</sup>. In any symmetric monoidal ∞-category the unit is the initial commutative algebra (Lurie, Higher Algebra, Section 3.2.1), so the theorem holds by definition. The paper does not state it as a numbered result. It uses it in the proof of Corollary 2.32, where it says that maps out of Sp<sup>ω</sup> into any 2-ring form a point. Our own: that the unit is Sp<sup>ω</sup>. The adjunction of the quote gives the same answer. A left adjoint keeps initial objects, the one-point category is the initial symmetric monoidal ∞-category, and the free 2-ring on it is Sp<sup>ω</sup>. The work went into the tensor product of stable ∞-categories and the identification of its unit.
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Proposition 2.12. There is a free-forgetful adjunction Sp<sup>ω</sup>\[−\] : CAlg<sup>×</sup>(Cat<sub>∞</sub>) ⇄ 2CAlg : fgt where the right adjoint forgets stability.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+
+### The free 2-ring on one object makes a map out of it the same as one object
+
+**Remember:** Sp<sup>ω</sup>{x} is ℤ\[x\] one level up: maps out of it pick one object.
+
+*True by definition.* MSC 18N70 (∞-operads and higher algebra), 18M05, 55P42. arXiv math.CT, math.AT. Level 4: research.
+
+**Definition.** A 2-ring is a small stable ∞-category (its homotopy category is triangulated) in which every idempotent map splits, with a commutative tensor product ⊗ that preserves cofibre sequences in each variable. Let Fin<sup>≃</sup> be the groupoid of finite sets and bijections, with disjoint union as the product. It is the free symmetric monoidal ∞-category on one object (Notation 2.13). The free 2-ring Sp<sup>ω</sup>{x} is the 2-ring of compact objects of the category of presheaves of spectra on Fin<sup>≃</sup> (functors from the opposite of Fin<sup>≃</sup> to spectra), with the Day convolution product, the one for which the Yoneda embedding is monoidal. The generator x is the image of the one-point set. By Yoneda, x⊗ⁿ is the image of an n-point set (our own).
+
+**Problem.** For every 2-ring K, evaluation at x is an equivalence from the ∞-category of maps of 2-rings Sp<sup>ω</sup>{x} → K to K itself (Corollary 2.14), just as a ring map ℤ\[x\] → R is the same as an element of R. As a consequence, for an object a of K the Karoubi quotient K/⟨a⟩, the universal 2-ring under K in which a becomes 0, is the pushout of K and Sp<sup>ω</sup> over Sp<sup>ω</sup>{x} along x ↦ a and x ↦ 0 (Corollary 2.32), as R/(a) ≅ R ⊗ ℤ, the tensor product over ℤ\[x\].
+
+**How the definition helps.** The free 2-ring is defined by applying the left adjoint of the functor that forgets stability to the free symmetric monoidal ∞-category on one object. So maps out of it are symmetric monoidal functors from Fin<sup>≃</sup> to K, and those are the same as objects of K by freeness: the corollary is two adjunctions put together (our own summary). The work went into the adjunction itself (Proposition 2.12), which comes from the universal properties of presheaves with Day convolution and of stabilization.
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Corollary 2.14. For any K ∈ 2CAlg, the evaluation-at-よ(∗) functor Fun<sup>ex,⊗</sup>(Sp<sup>ω</sup>{x}, K) → K is an equivalence.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
 
 ## 19 K-theory
 
@@ -125352,6 +126216,43 @@ a parallelogram.”
 **Sources:**
 
 - [Ryszard Engelking, Dimension Theory (1978)](https://www.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf)
+
+### Checking the axioms on the basic sets D(f) shows that Spec R is a spectral space
+
+**Remember:** Every axiom of a spectral space is a statement about the sets D(f).
+
+*True by definition.* MSC 54F65 (Topological characterizations of particular spaces), 13A15, 14A05. arXiv math.AC, math.GN. Level 3: graduate.
+
+**Definition.** A topological space X is spectral if it is quasi-compact (every open cover has a finite subcover), its quasi-compact open sets form a basis and are closed under finite intersections, and it is sober: every nonempty closed set that is not the union of two smaller closed sets is the closure of exactly one point. A spectral map is a continuous map under which the preimage of a quasi-compact open set is quasi-compact.
+
+**Problem.** For a commutative ring R, the prime spectrum Spec(R), with the basic open sets D(f) = {p : f ∉ p}, is a spectral space. Its quasi-compact open sets are exactly the finite unions D(f₁) ∪ … ∪ D(fₙ).
+
+**How the definition helps.** A spectral space is defined by axioms, not as the spectrum of some ring. The axioms can be checked on the basic sets D(f), because they form a basis and D(f) ∩ D(g) = D(fg) (our own). Each D(f) is quasi-compact: if D(f) lies in the union of the D(gᵢ), then f lies in every prime that contains all the gᵢ, so a power of f lies in the ideal generated by the gᵢ, and this power uses only finitely many gᵢ (our own). So the quasi-compact open sets are the finite unions of basic sets, and they are closed under intersection by the rule for D(f) ∩ D(g). An irreducible closed set is V(p), the set of primes containing a prime p, and p is its only generic point (our own). The work is the fact that the radical of an ideal is the intersection of the primes that contain it, which uses Zorn's lemma. Hochster proved the converse: every spectral space is Spec(R) for some ring R.
+
+**Wikipedia:** [Spectrum of a ring](https://en.wikipedia.org/wiki/Spectrum_of_a_ring). It says: “(M. Hochster) A topological space is homeomorphic to the prime spectrum of a commutative ring (i.e., a spectral space) if and only if it is compact, quasi-separated and sober.”
+
+**Sources:**
+
+- [M. Hochster, Prime ideal structure in commutative rings, Trans. Amer. Math. Soc. 142 (1969)](https://doi.org/10.1090/s0002-9947-1969-0251026-x)
+
+### In a space where every open set is quasi-compact, every specialization-closed set is a Thomason subset
+
+**Remember:** A closed point is Thomason only if its complement is quasi-compact.
+
+*Rules out counterexamples. Confidence: medium.* MSC 54F65 (Topological characterizations of particular spaces), 13A15, 18G80. arXiv math.AC, math.CT. Level 3: graduate.
+
+**Definition.** A spectral space is a quasi-compact (every open cover has a finite subcover) sober (every irreducible closed set is the closure of one point) space whose quasi-compact open sets form a basis closed under finite intersections. In a spectral space X, a subset V is a Thomason subset if it is a union of closed sets Z whose complements X ∖ Z are quasi-compact. Equivalently, V is open in the Hochster dual of X, the space with the same points whose basic open sets are the complements of the quasi-compact open sets of X. A subset is closed under specialization if it contains the closure of each of its points.
+
+**Problem.** The Thomason subsets of X are closed under all unions and finite intersections, and each one is closed under specialization. If every open subset of X is quasi-compact, every specialization-closed subset is a Thomason subset. Without that hypothesis this fails: for R = k\[x₁, x₂, …\] with k a field, the ideal m = (x₁, x₂, …) is a closed point of Spec(R), but {m} is not a Thomason subset.
+
+**How the definition helps.** A specialization-closed set V is the union of the closures of its points. If every open set is quasi-compact, each closure has a quasi-compact complement, so V is Thomason; this is where the quote enters (our own). Unions are by definition. For closed sets Z and W with quasi-compact complements, the complement of Z ∩ W is the union of two quasi-compact sets, so finite intersections are Thomason (our own). For the example, {m} is Thomason only if X ∖ {m} is quasi-compact, because the only closed sets inside {m} are ∅ and {m}. But X ∖ {m} is covered by the sets D(xᵢ), the primes not containing xᵢ. Any finite subfamily stops at some xᵢ with i ≤ N, and the prime generated by the first N variables lies in X ∖ {m} but in none of those sets (our own). So the hypothesis cannot be dropped.
+
+**Wikipedia:** [Noetherian topological space](https://en.wikipedia.org/wiki/Noetherian_topological_space). It says: “A topological space X is Noetherian if and only if every subspace of X is compact (i.e., X is hereditarily compact), and if and only if every open subset of X is compact.”
+
+**Sources:**
+
+- [R. W. Thomason, The classification of triangulated subcategories, Compositio Math. 105 (1997)](https://doi.org/10.1023/a:1017932514274)
+- [J. Kock and W. Pitsch, Hochster duality in derived categories and point-free reconstruction of schemes, Trans. Amer. Math. Soc. 369 (2017)](https://doi.org/10.1090/tran/6773)
 
 ### Defining extremally disconnected spaces as projective makes their retracts extremally disconnected
 

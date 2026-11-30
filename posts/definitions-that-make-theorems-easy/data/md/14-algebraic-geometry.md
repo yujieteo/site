@@ -648,6 +648,24 @@
 
 - [The Stacks Project Authors, The Stacks Project, Tag 01WM (Morphisms, Lemma 29.44.7)](https://stacks.math.columbia.edu/tag/01WM)
 
+### Local maps on stalks give maps of residue fields and cotangent spaces
+
+**Remember:** A local stalk map sends functions that vanish to functions that vanish.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14A15 (Schemes and morphisms), 13H99. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A ringed space is a topological space X with a sheaf of commutative rings O<sub>X</sub>. It is locally ringed when every stalk O<sub>X,x</sub> (the ring of germs of functions near x) is a local ring, a ring with exactly one maximal ideal m<sub>x</sub>. The residue field is κ(x) = O<sub>X,x</sub>/m<sub>x</sub>, and the value g(x) of a germ g is its image in κ(x). A morphism of locally ringed spaces is a continuous map f: X → Y with a map of sheaves of rings from O<sub>Y</sub> to the pushforward of O<sub>X</sub>, such that each stalk map is local: it sends m<sub>f(x)</sub> into m<sub>x</sub>.
+
+**Problem.** Let f: X → Y be a morphism of locally ringed spaces, let x be a point of X and let y = f(x). Then f gives a field map κ(y) → κ(x) and a map m<sub>y</sub>/m<sub>y</sub>² → m<sub>x</sub>/m<sub>x</sub>² of cotangent spaces. A germ g at y has value 0 at y exactly when its pullback has value 0 at x.
+
+**How the definition helps.** The local condition is exactly what makes these maps exist. The stalk map sends m<sub>y</sub> into m<sub>x</sub>, so it passes to the quotients κ(y) → κ(x) and m<sub>y</sub>/m<sub>y</sub>² → m<sub>x</sub>/m<sub>x</sub>² (our own). A map of fields is injective, so g(y) ≠ 0 forces the pullback to have nonzero value at x (our own). For a morphism of ringed spaces only, this fails. Send the one point of Spec ℚ to the closed point of Spec ℤ₍ₚ₎, with the inclusion ℤ₍ₚ₎ → ℚ as stalk map. The function p vanishes at the closed point, its pullback p in ℚ does not vanish, and no ring map from the residue field 𝔽ₚ to ℚ exists (our own). The work goes into showing that the spaces one meets are locally ringed, first Spec of a ring, whose stalks are the localizations at prime ideals (our own).
+
+**Wikipedia:** [Ringed space](https://en.wikipedia.org/wiki/Ringed_space). It says: “Locally ringed spaces have just enough structure to allow the meaningful definition of tangent spaces.”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
 ### Local maps on stalks make morphisms into Spec A equal ring maps
 
 **Remember:** Local stalk maps recover the image prime by pulling back the maximal ideal.
@@ -3700,6 +3718,25 @@ $$”
 - [M. Artin and M. Van den Bergh, Twisted homogeneous coordinate rings, Journal of Algebra 133 (1990)](https://doi.org/10.1016/0021-8693(90)90269-t)
 - [M. Artin, J. Tate and M. Van den Bergh, Some algebras associated to automorphisms of elliptic curves, The Grothendieck Festschrift, Vol. I, Progress in Mathematics 86 (1990); Birkhäuser reprint 2007](https://doi.org/10.1007/978-0-8176-4574-8_3)
 
+### A quasi-compact, quasi-separated 2-scheme covered by spectra of rigid 2-rings is affine, unlike ℙ¹ for schemes
+
+**Remember:** Global functions forget ℙ¹; global perfect complexes remember it.
+
+*Makes the theorem clean to state or prove. Confidence: low.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18G80, 14A15. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A 2-ring is a small stable ∞-category (a homotopy-coherent triangulated category) with split idempotents and a symmetric monoidal product ⊗ that is exact in each variable. It is rigid when every object has a dual. A locally 2-ringed ∞-topos is an ∞-topos (a category like the sheaves of spaces on a space) with a sheaf of 2-rings that is local for the Zariski geometry on 2-rings. The abstract does not define a 2-scheme. We read it as in Lurie's theory of schemes for a geometry (our own reading): a locally 2-ringed ∞-topos covered by open pieces, each equivalent to the Zariski spectrum Spec K of a 2-ring K. It is affine when it is equivalent to one Spec K. Quasi-compact means every open cover has a finite subcover; quasi-separated means two quasi-compact opens meet in a quasi-compact one.
+
+**Problem.** A 2-scheme that is covered by Zariski spectra of rigid 2-rings is affine if and only if it is quasi-compact and quasi-separated (Chedalavada, abstract). For ordinary schemes this fails: ℙ¹ over a field is quasi-compact and quasi-separated but not affine. In higher Zariski geometry ℙ¹ becomes affine: by Theorem 4.49 its relative spectrum is Spec Perf(ℙ¹), which is covered by two copies of Spec Perf(𝔸¹) glued along Spec Perf(𝔾m) (our own consequence of a theorem whose proof is in a later paper).
+
+**How the definition helps.** The global functions on ℙ¹ over a field k are k, whose spectrum is a point, so ℙ¹ cannot be recovered from them (our own). The 2-ring Perf(ℙ¹) keeps ℙ¹, because its Balmer spectrum is ℙ¹ by Thomason's classification (our own). The proof of the criterion is in Chedalavada's paper and we did not check it. From the criterion he obtains the universal property of Perf(X) for quasi-compact quasi-separated spectral schemes (abstract). The abstract does not give the precise definition of a 2-scheme.
+
+**Paper or page:** [Affineness and reconstruction in higher Zariski geometry](https://arxiv.org/abs/2510.16964). It says: “We derive these results as a corollary of a general affineness criterion for 2-schemes which are covered by the Zariski spectra of rigid 2-rings: this states that such 2-schemes are affine if and only if they are quasicompact and quasiseparated.”
+
+**Sources:**
+
+- [A. Chedalavada, Affineness and reconstruction in higher Zariski geometry, arXiv:2510.16964 (2025)](https://arxiv.org/abs/2510.16964)
+- [R. W. Thomason, The classification of triangulated subcategories, Compositio Math. 105 (1997) 1–27](https://doi.org/10.1023/A:1017932514274)
+
 ### A quasi-smooth derived structure gives a perfect obstruction theory by definition
 
 **Remember:** Derived structure first; the obstruction theory comes free.
@@ -3719,6 +3756,26 @@ $$”
 **Sources:**
 
 - [B. Toën, Derived algebraic geometry, EMS Surv. Math. Sci. 1 (2014) 153–240](https://doi.org/10.4171/EMSS/4)
+
+### A Zariski structure on a point is a local ring, and the empty cover rules out the zero ring
+
+**Remember:** If a cover of the whole is pulled back, some piece must be hit.
+
+*True by definition.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 13H99, 18B25. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Let G be a geometry: a small ∞-category with finite limits, a class of admissible morphisms and a topology generated by them. Let X be an ∞-topos, an ∞-category of sheaves of spaces. A G-structure on X is a functor O from G to X that preserves finite limits, such that for each admissible cover {Vᵢ → V} the map from the coproduct of the O(Vᵢ) to O(V) is an effective epimorphism (Definition 3.12). In the ∞-topos of spaces, which is the one-point case, an effective epimorphism is a map that is surjective on connected components.
+
+**Problem.** For the classical Zariski geometry on commutative rings, a G-structure on the one-point ∞-topos is the same as a local ring: a ring R ≠ 0 in which some fᵢ is a unit whenever f₁ + … + fₙ = 1. So a sheaf of local rings can be defined with covers only, with no stalks. The same holds for E∞-rings R with π₀R local (Lemma 3.6, Example 3.14).
+
+**How the definition helps.** A structure on a point is a finite-limit-preserving functor from G to sets, which is a ring R acting as A ↦ Hom(A, R). Let A be finitely presented with elements f₁, …, fₙ that generate its unit ideal. The cover condition says that every map A → R factors through some A\[1/fᵢ\], that is, sends some fᵢ to a unit (our own). Taking A = ℤ\[x₁, …, xₙ, y₁, …, yₙ\]/(x₁y₁ + … + xₙyₙ − 1) gives exactly the condition on R (our own). The empty family covers the zero ring, and then the condition says that no map from the zero ring to R exists, so R ≠ 0 (our own). For example ℤ fails, since 3 + (−2) = 1 and neither term is a unit (our own). The work is the equivalence between rings and these functors (Lemma 3.6).
+
+**Wikipedia:** [Local ring](https://en.wikipedia.org/wiki/Local_ring). It says: “If a finite sum is a unit, then it has a term that is a unit (this says in particular that the empty sum cannot be a unit, so it implies 1 ≠ 0).”
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Definition 3.12. Let X be an ∞-topos and G a geometry. (a) A G-structure on X is a left-exact functor O:G→X such that for any admissible cover {U<sub>i</sub>→X}<sub>i∈I</sub>, the induced map ∐<sub>i∈I</sub>O(U<sub>i</sub>)→O(X) is an effective epimorphism in X.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
 
 ### Affineness of a map of Gestalten can be checked on a cover
 
@@ -3755,6 +3812,26 @@ $$”
 **Sources:**
 
 - [Damien Calaque, Shifted cotangent stacks are shifted symplectic, Ann. Fac. Sci. Toulouse Math. 28 (2019) 67–90](https://doi.org/10.5802/afst.1593)
+
+### Asking admissible squares to be pullbacks makes local maps the maps that reflect units
+
+**Remember:** A local map never makes a non-unit invertible.
+
+*True by definition.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 13B10. arXiv math.AG, math.AC. Level 4: research.
+
+**Definition.** Let G be a geometry and X an ∞-topos. A G-structure on X is a functor from G to X that preserves finite limits and turns admissible covers into effective epimorphisms (maps that are surjective on connected components, in spaces). A map α: O → O′ of G-structures is local when, for each admissible morphism U → V of G, the square formed by O(U) → O′(U) and O(V) → O′(V) is a pullback (Definition 3.12(b)). A map of objects of Ind(Gᵒᵖ) is local when the matching map of structures on the one-point ∞-topos is local (Definition 3.13).
+
+**Problem.** In the classical Zariski geometry, a map α: R → R′ of local rings is local in this sense exactly when it reflects units: if α(r) is a unit, then r is a unit. Equivalently, α maps the maximal ideal m into the maximal ideal m′, the usual condition. For E∞-rings the condition is on π₀ (Example 3.14), and in the Dirac geometry it is on the even homotopy ring (Lemma 3.36).
+
+**How the definition helps.** For a finitely presented ring A and the admissible map from A to A\[1/f\], the square says: if φ: A → R is a map and α∘φ inverts f, then φ inverts f (our own). The ring A = ℤ\[x\] with f = x tests every element r of R, which gives reflection of units (our own). In a local ring the non-units form the maximal ideal, so reflecting units says that r in m implies α(r) in m′ (our own). The inclusion ℤ₍ₚ₎ → ℚ is not local, since p becomes a unit, but the quotient ℤ₍ₚ₎ → 𝔽ₚ is local (our own). The definition names no maximal ideal, so it applies to every geometry. The work is the identification of structures on a point with local rings (Lemma 3.6).
+
+**Wikipedia:** [Local ring](https://en.wikipedia.org/wiki/Local_ring). It says: “If (R, m) and (S, n) are local rings, then a local ring homomorphism from R to S is a ring homomorphism f : R → S with the property f(m) ⊆ n.”
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Definition 3.13. An object X∈Ind(Gᵒᵖ) is said to be local with respect to G if it corresponds to a local G-structure on S via the equivalence Ind(Gᵒᵖ)≃Funˡᵉˣ(G,S). Similarly, a map of local objects X→Y∈Ind(Gᵒᵖ)<sup>\[1\]</sup> is said to be a local map if it corresponds to a local map of associated G-structures on S.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
 
 ### Asking affineness at every level makes the diagonal lower it by exactly one
 
@@ -3865,6 +3942,24 @@ $$”
 
 - [Jacob Lurie, Derived Algebraic Geometry XIV: Representability Theorems (2012 preprint)](https://www.math.ias.edu/~lurie/papers/DAG-XIV.pdf)
 
+### Composing adjoints makes the relative spectrum of Spec R the spectrum of Perf(R)
+
+**Remember:** The relative spectrum of an affine is the affine of the image.
+
+*True by definition. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18A40, 18G80. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A morphism of geometries α: G → G′ is a functor that preserves finite limits, admissible morphisms and admissible covers. Restriction along α sends a G′-structured ∞-topos (X, O) to (X, O∘α). Here an ∞-topos is an ∞-category of sheaves of spaces, and a map from (X, O) to (Y, O′) is a geometric morphism from Y to X with a local map of structures. The relative spectrum is the left adjoint of restriction, which exists by Lurie's theorem (Theorem 3.21).
+
+**Problem.** Write α\* for the extension of α from Ind(Gᵒᵖ) to Ind(G′ᵒᵖ). For every A in Ind(Gᵒᵖ), the relative spectrum of the absolute spectrum of A is the absolute G′-spectrum of α\*A. For Perf, from the classical Zariski geometry to the Zariski geometry on 2-rings (Remark 4.34), this says that for every E∞-ring R the relative spectrum of Spec(R) is the Zariski spectrum of Perf(R), the 2-ring of perfect R-modules. A 2-ring is a small stable ∞-category with split idempotents and a symmetric monoidal product that is exact in each variable.
+
+**How the definition helps.** Both sides have the same maps to every G′-structured ∞-topos Y (our own). A map out of the relative spectrum of Spec(A) is a map from Spec(A) to the restriction of Y, which is a map from A to the global sections of the restriction (Corollary 3.29). By Lemmas 3.22 and 3.23 these global sections are the right adjoint of α\* applied to the global sections of Y. So the maps are those from α\*A to the global sections of Y, which are the maps out of Spec(α\*A) (Corollary 3.29). For Perf, the right adjoint sends a 2-ring to the endomorphism ring of its unit (Construction 4.29, Lemma 4.35). The whole deduction is our own. The work is the existence of the left adjoint and Corollary 3.29. For an ordinary ring R, Theorem 4.48 adds that the restriction of Spec(Perf R) is Spec(R) again. Theorem 4.49 extends the identity to quasi-compact quasi-separated schemes, with its proof deferred to a later paper.
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Theorem 3.21 (Lurie). For a morphism G′→G of geometries, the induced functor res:LTop(G)→LTop(G′) admits a left adjoint, denoted by Specᴳ<sub>G′</sub>.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+
 ### Countably generated linear categories descend along every faithfully flat cover
 
 **Remember:** Put the countability on the categories, and the covers need none.
@@ -3974,6 +4069,24 @@ $$”
 **Sources:**
 
 - [David Ben-Zvi, John Francis and David Nadler, Integral transforms and Drinfeld centers in derived algebraic geometry, Journal of the American Mathematical Society 23 (2010) 909–966](https://doi.org/10.1090/S0894-0347-10-00669-7)
+
+### Defining Spec as a left adjoint gives its universal property, and the sheaf construction must agree
+
+**Remember:** Maps into Spec of A are maps out of A into global sections.
+
+*True by definition.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18A40, 18N60. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Let G be a geometry, a small ∞-category with finite limits, admissible morphisms and admissible covers, and let C = Ind(Gᵒᵖ); for the classical Zariski geometry C is the category of commutative rings. A G-structured ∞-topos is an ∞-topos (an ∞-category of sheaves of spaces) with a local G-structure, and Γ<sub>G</sub> sends it to its global sections, an object of C. A map from (X, O) to (Y, O′) is a geometric morphism from Y to X with a local map of structures. For A in C, the absolute spectrum Spec(A) is the ∞-topos of sheaves on the admissible maps out of A (base changes of admissible maps), with the sheafified tautological structure (Definition 3.25).
+
+**Problem.** For every G-structured ∞-topos (Y, O<sub>Y</sub>) and every A in C, maps from Spec(A) to (Y, O<sub>Y</sub>) are the same as maps A → Γ<sub>G</sub>(Y, O<sub>Y</sub>) in C (Corollary 3.29). In geometric terms, maps from Y to Spec(A) are ring maps from A to the global sections of Y. For the discrete geometry, where only equivalences are admissible, Spec(A) is the one-point ∞-topos with the structure A.
+
+**How the definition helps.** Lemma 3.24 gives a second definition of Spec as a left adjoint: put A on a point, then take the relative spectrum along the discrete geometry. For that definition the universal property is the adjunction itself. The work is Theorem 3.28 (Lurie, Derived Algebraic Geometry V, Theorem 2.2.12): the map from A to the global sections of the explicit construction is adjoint to an equivalence, so the two definitions agree. For the discrete geometry, the identity is the only admissible map out of A, so the site has one object, its sheaves are the spaces, and the structure is A itself (our own). For the classical Zariski geometry the site becomes the basic open sets D(f), which gives Spec of a ring with its structure sheaf (Proposition 3.31).
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Corollary 3.29. For any (Y,O<sub>Y</sub>)∈LTop(G) and X∈Pro(G)ᵒᵖ, there is an equivalence Map<sub>LTop(G)</sub>((Specᴳ X,O<sub>Specᴳ X</sub>),(Y,O<sub>Y</sub>))≃Map<sub>Pro(G)ᵒᵖ</sub>(X,Γ<sub>G</sub>(Y,O<sub>Y</sub>)).”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
 
 ### Derived Azumaya algebras realize the whole bigger Brauer group
 
@@ -4161,6 +4274,24 @@ $$”
 - [Bertrand Toën, Derived algebraic geometry, EMS Surveys in Mathematical Sciences 1 (2014) 153–240, arXiv:1401.1044](https://arxiv.org/abs/1401.1044)
 - [Bertrand Toën, Higher and derived stacks: a global overview, arXiv:math/0604504](https://arxiv.org/abs/math/0604504)
 
+### Indexing basic opens by π₀ puts the spectrum of an E∞-ring on Spec π₀R
+
+**Remember:** The space sees only π₀; the sheaf sees everything.
+
+*Makes the theorem clean to state or prove.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 55P43, 13B30. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** An E∞-ring is a spectrum (an object of stable homotopy theory) with a multiplication that is commutative up to coherent homotopy. Its homotopy groups form a graded-commutative ring, and π₀R is an ordinary commutative ring. The classical Zariski geometry has as its category the opposite of the compact E∞-rings. Its admissible morphisms are the localizations R → R\[1/x\] for x in π₀R, and a finite family of them covers when the xᵢ generate the unit ideal of π₀R (Definition 3.5).
+
+**Problem.** For every E∞-ring R, the spectrum of R in this geometry is the ∞-topos of sheaves on the ordinary space Spec(π₀R), with the unique sheaf of E∞-rings whose value on the basic open set D(f) is R\[1/f\] (Proposition 3.31). For the sphere spectrum S, with π₀S = ℤ, the space is Spec ℤ and the value on D(n) is S\[1/n\].
+
+**How the definition helps.** The admissible maps out of R are base changes of localizations of compact E∞-rings, so they are the localizations R → R\[1/f\] for f in π₀R (our own). A map R\[1/f\] → R\[1/g\] over R exists exactly when f becomes a unit in (π₀R)\[1/g\], that is, when D(g) ⊆ D(f), and then it is unique (our own). A family covers exactly when the sets D(fᵢ) cover Spec(π₀R) (our own). So the site of the spectrum is the poset of basic open sets of Spec(π₀R), and its sheaves are the sheaves on that space (our own sketch). The higher homotopy groups are not seen by the space; they live only in the structure sheaf. The work is the identification of the structure sheaf (Lurie, Derived Algebraic Geometry VII, Theorem 2.40, as cited in the paper).
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Proposition 3.31. Given R∈CAlg, Spec R∈LTop(G<sub>cZar</sub>) may be identified with the pair (Shv(Spec π₀R),O) where: (a) Spec π₀R refers to the ordinary Zariski spectrum of prime ideals. (b) O is the unique sheaf of commutative ring spectra on Spec π₀R satisfying O:D(f)↦R\[f⁻¹\] for D(f) a basic open set of π₀R associated to some element f.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+
 ### Infinitesimal cohesion makes the tangent spaces of a moduli functor a spectrum
 
 **Remember:** Cohesion turns each thickened point into the loop space of a thicker one.
@@ -4178,6 +4309,25 @@ $$”
 **Sources:**
 
 - [Jacob Lurie, Derived Algebraic Geometry XIV: Representability Theorems (2012 preprint)](https://www.math.ias.edu/~lurie/papers/DAG-XIV.pdf)
+
+### Inverting homogeneous elements puts the Dirac spectrum on the homogeneous primes of π<sub>2∗</sub>
+
+**Remember:** Invert elements of every degree, and read the space off the even degrees.
+
+*True by definition. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 55P43, 13A02. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** An E∞-ring R is a spectrum with a multiplication that is commutative up to coherent homotopy; its homotopy groups form a graded ring π<sub>∗</sub>(R). The spectral Dirac geometry has the same category as the classical Zariski geometry, the opposite of the compact E∞-rings. Its admissible morphisms are the localizations R → R\[1/x\] for homogeneous x of any degree in π<sub>∗</sub>(R), and its covers are the finite families whose xᵢ generate the unit ideal of π<sub>∗</sub>(R) (Definition 3.32). R is Dirac-local when its even part π<sub>2∗</sub>(R) is a local ring (Definition 3.33). Stalks such as ℚ\[β, 1/β\] are local only with one maximal homogeneous ideal, so we read 'local' in that graded sense (our own).
+
+**Problem.** For every E∞-ring R, the underlying ∞-topos of the Dirac spectrum of R is the ∞-topos of sheaves on the space of homogeneous prime ideals of the graded ring π<sub>2∗</sub>(R). The structure sheaf sends D(f) = {𝔭 : f² ∉ 𝔭} to R\[1/f\], for homogeneous f in π<sub>∗</sub>(R) (Theorem 3.34). For connective complex K-theory ku, π<sub>∗</sub>(ku) = ℤ\[β\] with β of degree 2. The space is, as a set, two copies of Spec ℤ: an open copy D(β), on which the sheaf has value ku\[1/β\] = KU, periodic K-theory, and a closed copy where β lies in the prime.
+
+**How the definition helps.** The homogeneous primes of ℤ\[β\] are (0), (p), (β) and (p, β) for primes p (our own). Those without β match the primes of ℤ through ℤ\[β, 1/β\], and those with β match the primes of ℤ\[β\]/(β) = ℤ (our own). The closure of (p) contains (p, β), so the two copies are glued, not disjoint (our own). The classical Zariski geometry inverts only elements of π₀ku = ℤ, so it sees only Spec ℤ. The work is the identification itself, which the paper leaves to the reader as a change of Lurie's argument, and Lemma 3.36: the local structures on a point are the Dirac-local E∞-rings.
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Theorem 3.34. Given a commutative ring spectrum R, the underlying ∞-topos of Specᴳᴰⁱʳ R is naturally identified with the ∞-topos of sheaves on the spectral space Specʰπ<sub>2∗</sub>R of homogeneous prime ideals of the graded ring π<sub>2∗</sub>R.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+- [L. Hesselholt and P. Pstrągowski, Dirac geometry I: commutative algebra, Peking Math. J. 8 (2023)](https://doi.org/10.1007/s42543-023-00072-6)
 
 ### Keeping every categorical level tells B²G<sub>m</sub> apart from a point
 
@@ -4288,6 +4438,44 @@ $$”
 **Sources:**
 
 - [Jacob Lurie, Spectral Algebraic Geometry (2018 preprint)](https://www.math.ias.edu/~lurie/papers/SAG-rootfile.pdf)
+
+### Perf is a morphism of geometries because inverting an element kills its cofibre
+
+**Remember:** Inverting a is the same as killing the cofibre of a.
+
+*Makes the theorem clean to state or prove.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18G80, 55P43. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A morphism of geometries is a functor between the underlying ∞-categories that preserves finite limits, admissible morphisms and admissible covers (Definition 3.3). A 2-ring is a small stable ∞-category (an ∞-category form of a triangulated category) with split idempotents and a symmetric monoidal product exact in each variable. In the Zariski geometry on 2-rings, the admissible morphisms are the Karoubi quotients K → K/⟨a⟩: invert every map whose cone lies in the thick tensor ideal ⟨a⟩ generated by an object a (the smallest subcategory containing a that is closed under cones, shifts, retracts and tensoring), then make the result idempotent complete. A finite family covers when every object in all the kernels is tensor-nilpotent: some tensor power of it is zero (Definition 4.1).
+
+**Problem.** The functor A ↦ Perf(A), from E∞-rings to their 2-rings of perfect modules, is a morphism from the spectral Dirac geometry (which inverts homogeneous elements of π<sub>∗</sub>(A)) to the Zariski geometry on 2-rings (Proposition 4.33). For homogeneous a, Perf(A\[1/a\]) is the Karoubi quotient of Perf(A) by ⟨cofib(a)⟩. If a₁, …, aₙ generate the unit ideal, the tensor product of the cofib(aᵢ) is zero. For A = ℤ with 2 and 3 it is ℤ/2 ⊗ ℤ/3 = 0.
+
+**How the definition helps.** Admissible maps go to admissible maps because the perfect A-modules that die when a is inverted form the ideal ⟨cofib(a)⟩ (proof of Proposition 4.33). For covers, aᵢ² acts by zero on cofib(aᵢ), so every aᵢ² acts by zero on the tensor product T of all the cofibres. The aᵢ² generate the unit ideal, so 1 acts by zero and T = 0. An object x in every ⟨cofib(aᵢ)⟩ then has its n-fold tensor power in ⟨T⟩ = 0, so x is tensor-nilpotent (our own). Finite limits are kept because Perf is a left adjoint (Construction 4.29), so it keeps finite colimits, and Corollary 4.32 makes it a functor on compact objects (the first point is our own).
+
+**Paper or page:** [Higher Zariski Geometry](https://arxiv.org/abs/2508.11621). It says: “Proposition 4.33. The assignment A↦Perf<sub>A</sub> defines a morphism of geometries G<sub>Dir</sub>→G<sub>Zar</sub>.”
+
+**Sources:**
+
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+
+### Relative spectra state the universal property of Perf(X): the relative spectrum of a scheme X is Spec Perf(X)
+
+**Remember:** Maps into Spec Perf(X) are maps into X after you forget all but the endomorphisms of the unit.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14A30 (Fundamental constructions in algebraic geometry involving higher and derived categories (homotopical algebraic geometry, derived algebraic geometry, etc.)), 18G80, 14F08. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A morphism of geometries (in Lurie's sense: basic open maps and covers) gives a restriction functor between structured ∞-topoi (∞-topoi, categories like the sheaves of spaces on a space, with local sheaves of rings), and the relative spectrum is its left adjoint (Theorem 3.21). The source geometry is the classical Zariski geometry on E∞-rings (ring spectra commutative up to all higher homotopies), with the localizations R → R\[1/f\]. The target is the Zariski geometry on 2-rings (small stable ∞-categories with split idempotents and an exact tensor product). The morphism is A ↦ Perf(A), the perfect modules, since Perf(A\[1/f\]) is the Karoubi quotient of Perf(A) by the ideal generated by the cone of f (Remark 4.34). Restriction sends a locally 2-ringed ∞-topos (Y, O) to Y with the sheaf End(𝟙) of endomorphisms of the unit.
+
+**Problem.** For a quasi-compact quasi-separated nonconnective spectral scheme X, the relative spectrum of X is Spec Perf(X), naturally in X (Theorem 4.49). The paper says its proof is in forthcoming work of the third author, Chedalavada; the abstract of his paper arXiv:2510.16964 describes this universal property. So maps (Y, O) → Spec Perf(X) from a locally 2-ringed ∞-topos are the same as maps of locally ringed ∞-topoi from Y, with the sheaf End(𝟙), to X. For an ordinary ring R, Theorem 4.48 gives the space Spec R.
+
+**How the definition helps.** The relative spectrum is an adjoint, so the universal property holds by definition. The content is the identification with Spec Perf(X), which this paper states and does not prove. The counit gives a comparison map from Spec Perf(X) to X. For an ordinary scheme Chedalavada uses it to reprove the Balmer–Thomason reconstruction, assuming Neeman's result for noetherian rings (second abstract). For X = Spec R the identification holds because every finitely generated radical ideal of Perf(R) is generated by cones of finitely many maps f : R → R (Kock and Pitsch), and Perf(R) modulo the cone of f is Perf(R\[1/f\]) (proof of Theorem 4.48). We did not check the general case.
+
+**Paper or page:** [Affineness and reconstruction in higher Zariski geometry](https://arxiv.org/abs/2510.16964). It says: “We explain how the geometric framework introduced in arXiv:2508.11621 \[math.AG\] provides a universal property for the 2-rings of perfect complexes on qcqs spectral or Dirac spectral schemes.”
+
+**Sources:**
+
+- [A. Chedalavada, Affineness and reconstruction in higher Zariski geometry, arXiv:2510.16964 (2025)](https://arxiv.org/abs/2510.16964)
+- [K. Aoki, T. Barthel, A. Chedalavada, T. Schlank, G. Stevenson, Higher Zariski Geometry, arXiv:2508.11621 (2025)](https://arxiv.org/abs/2508.11621)
+- [J. Kock and W. Pitsch, Hochster duality in derived categories and point-free reconstruction of schemes, Trans. Amer. Math. Soc. 369 (2017) 223–261](https://doi.org/10.1090/tran/6773)
 
 ### Suave maps of Stefanich rings make limits commute with base change
 
