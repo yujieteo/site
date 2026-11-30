@@ -1450,6 +1450,22 @@
 - [O. Goldman, Hilbert rings and the Hilbert Nullstellensatz, Mathematische Zeitschrift 54 (1951) 136–140](https://doi.org/10.1007/BF01179855)
 - [W. Krull, Jacobsonsche Ringe, Hilbertscher Nullstellensatz, Dimensionstheorie, Mathematische Zeitschrift 54 (1951) 354–387](https://doi.org/10.1007/BF01238035)
 
+### Ordering radicals of finitely generated ideals makes the formal Nullstellensatz true by definition
+
+**Remember:** D(f) is below D(g₁) ∨ … ∨ D(gₙ) when a power of f is a combination of the gᵢ.
+
+*True by definition. Confidence: medium.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings), 06D50, 14A05. arXiv math.AC, math.AG. Level 3: graduate.
+
+**Definition.** For a commutative ring R, the Zariski frame is the set Rad(R) of radical ideals of R (the ideals I with f ∈ I whenever fⁿ ∈ I), ordered by inclusion. The meet of two radical ideals is their intersection, and the join of a family is the radical of their sum. An element is compact if, whenever it lies below a join, it lies below the join of finitely many terms; here these are the radicals √(g₁, …, gₙ) of finitely generated ideals. They form Joyal's Zariski lattice, where one writes D(g) for √(g), so that D(g₁) ∨ … ∨ D(gₙ) = √(g₁, …, gₙ).
+
+**Problem.** (Formal Nullstellensatz) D(f) ≤ D(g₁) ∨ … ∨ D(gₙ) holds exactly when f<sup>m</sup> lies in the ideal (g₁, …, gₙ) for some m ≥ 1. A prime filter F of the Zariski lattice (closed upward and under meets, containing ⊤ but not ⊥, and containing a or b whenever it contains a ∨ b) gives a prime ideal p = {f : D(f) ∉ F} of R. So the space of points of the Zariski frame is Spec(R), with D(f) as the open set {p : f ∉ p}.
+
+**How the definition helps.** The inequality is an inclusion of radical ideals, and f ∈ √(g₁, …, gₙ) means that a power of f lies in (g₁, …, gₙ). So the Nullstellensatz holds by definition, and it uses no prime ideal (our own). The rules D(fg) = D(f) ∧ D(g) and D(f + g) ≤ D(f) ∨ D(g) follow in the same way (our own). With these rules, p = {f : D(f) ∉ F} is an ideal because F is prime and closed upward, and p is prime because F is closed under meets (our own). The classical route takes the primes as points first and proves that D(f) ⊆ ∪D(gᵢ) forces a power of f into (g₁, …, gₙ); that proof needs primes. Here the work moves to matching this frame with the open sets of Spec(R), which needs every radical ideal to be the intersection of the primes that contain it (Zorn's lemma).
+
+**Wikipedia:** [Ideal (order theory)](https://en.wikipedia.org/wiki/Ideal_%28order_theory%29). It says: “Given a commutative ring A, one can associate to it the distributive lattice L(A) so that L(A) and A have the same prime and maximal spectra.”
+
+**Sources:** none listed.
+
 ### The Jacobson radical lifts generators
 
 **Remember:** Reduce inside the Jacobson radical, and generators lift.
@@ -3275,6 +3291,25 @@
 **Paper or page:** [Lemma 10.153.4.](https://stacks.math.columbia.edu/tag/04GH). It says: “If R → S is a finite ring map and S is local, then S is a henselian local ring and R → S is a (finite) local ring map.”
 
 **Sources:** none listed.
+
+### Lifting simple roots makes finite étale algebras over a henselian ring the same as over its residue field
+
+**Remember:** Every simple root of a monic polynomial modulo the maximal ideal lifts to a root in the ring.
+
+*True by definition.* MSC 13J15 (Henselian rings), 13B40, 14F20. arXiv math.AC, math.AG. Level 3: graduate.
+
+**Definition.** Let R be a local ring with maximal ideal 𝔪 and residue field κ = R/𝔪. The ring R is henselian if simple roots lift: for every monic polynomial f in R\[T\] and every simple root a<sub>0</sub> in κ of f modulo 𝔪, some a in R has f(a) = 0 and reduction a<sub>0</sub>. A local map of local rings sends the maximal ideal into the maximal ideal. The henselization of R is a henselian local ring R<sup>h</sup> with a local map R → R<sup>h</sup> through which every local map from R to a henselian local ring factors in exactly one way.
+
+**Problem.** Let R be henselian. Then S ↦ S/𝔪S is an equivalence from finite étale R-algebras to finite étale κ-algebras. Over a local ring, a finite étale algebra is one that is free of finite rank, with S/𝔪S a product of finite separable field extensions of κ (our own wording). This fails for ℤ<sub>(7)</sub>, the fractions with denominator prime to 7: ℤ<sub>(7)</sub>\[x\]/(x² − 2) is a domain, but modulo 7 it is 𝔽<sub>7</sub> × 𝔽<sub>7</sub>, like ℤ<sub>(7)</sub> × ℤ<sub>(7)</sub>, because 3² = 2 in 𝔽<sub>7</sub>.
+
+**How the definition helps.** A map from κ\[T\]/(g<sub>0</sub>) to S/𝔪S is a root of g<sub>0</sub>, and it is simple when g<sub>0</sub> has no repeated root. So the definition, which lifts simple roots, lifts maps. Each finite étale κ-algebra is a product of algebras κ\[T\]/(g<sub>0</sub>), by the primitive element theorem, and R\[T\]/(g) lifts it when the monic g lifts g<sub>0</sub>. Maps lift in exactly one way because a finite R-algebra is a product of henselian local rings, in which simple roots lift uniquely (our own account). The work is this last fact. The other definition, that finite R-algebras split into local rings, is close to it.
+
+**Paper or page:** [Commutative Algebra, Lemma 10.153.7](https://stacks.math.columbia.edu/tag/04GK), [Commutative Algebra, Definition 10.153.1](https://stacks.math.columbia.edu/tag/04GF). It says: “Let (R, 𝔪, κ) be a henselian local ring. The category of finite étale ring extensions R → S is equivalent to the category of finite étale algebras κ → S̄ via the functor S ↦ S/𝔪S.”
+
+**Sources:**
+
+- [M. Nagata, On the theory of Henselian rings, Nagoya Mathematical Journal 5 (1953) 45–57](https://doi.org/10.1017/S0027763000015439)
+- [M. Raynaud, Anneaux locaux henséliens, Lecture Notes in Mathematics 169, Springer, 1970](https://doi.org/10.1007/BFb0069571)
 
 ### A subring of a Huber ring is a ring of definition exactly when it is open and bounded
 

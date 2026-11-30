@@ -1705,6 +1705,81 @@
 
 - [A. M. Nadel, Multiplier ideal sheaves and Kähler-Einstein metrics of positive scalar curvature (1990)](https://annals.math.princeton.edu/1990/132-3/p04)
 
+### A bounded realization makes every holomorphic map from ℂ<sup>n</sup> to a Hermitian symmetric domain constant
+
+**Remember:** A Hermitian symmetric domain fits inside a ball, and a bounded entire function is constant.
+
+*True by definition.* MSC 32M15 (Hermitian symmetric spaces, bounded symmetric domains, Jordan algebras (complex-analytic aspects)), 32H02, 32A10. arXiv math.CV, math.DG. Level 3: graduate.
+
+**Definition.** A bounded symmetric domain is a bounded connected open subset Ω of ℂ<sup>n</sup> such that every point of Ω is an isolated fixed point of a holomorphic bijection s from Ω to Ω with s∘s equal to the identity. The unit disc is one: at the point 0 take s(z) = −z. A Hermitian symmetric domain is a complex manifold that is isomorphic to a bounded symmetric domain. The other definition does not use coordinates. A Hermitian symmetric space is a complex manifold with a Hermitian metric and, at every point, a holomorphic symmetry that preserves the metric. It is of noncompact type if its sectional curvature is nowhere positive and it has no flat factor ℂ<sup>k</sup>. The two definitions agree: the Harish-Chandra embedding carries every connected Hermitian symmetric space of noncompact type onto a bounded symmetric domain, and the Bergman metric makes every bounded symmetric domain such a space.
+
+**Problem.** Every holomorphic map from ℂ<sup>n</sup> to a Hermitian symmetric domain is constant. Every holomorphic map from a compact connected complex manifold to a Hermitian symmetric domain is constant. For example, every holomorphic map from ℂ to the upper half-plane or to a Siegel upper half-space is constant.
+
+**How the definition helps.** Compose the map with the coordinates of a bounded realization. Each coordinate is then a bounded holomorphic function on ℂ<sup>n</sup>, so it is constant by the theorem of Liouville. On a compact connected manifold it is constant by the maximum principle, and this part needs only that the domain lies in ℂ<sup>n</sup> (our own proof). The upper half-plane is not bounded, so there one first needs the map that sends τ to (τ − i)/(τ + i), which carries it onto the unit disc. The bounded realization gives such a map for every Hermitian symmetric space of noncompact type. The work is the theorem of Harish-Chandra that builds the embedding from the Lie algebra of the group of symmetries.
+
+**Wikipedia:** [Hermitian symmetric space](https://en.wikipedia.org/wiki/Hermitian_symmetric_space). It says: “The Harish-Chandra embedding exhibits every Hermitian symmetric space of noncompact type H\* / K as a bounded symmetric domain.”
+
+**Sources:**
+
+- [Harish-Chandra, Representations of Semisimple Lie Groups VI: Integrable and Square-Integrable Representations, Amer. J. Math. 78 (1956)](https://doi.org/10.2307/2372674)
+- [S. Helgason, Differential Geometry, Lie Groups, and Symmetric Spaces, Graduate Studies in Mathematics 34, Amer. Math. Soc., 2001](https://doi.org/10.1090/gsm/034)
+
+### A symmetry at every point forces a Hermitian symmetric space to be a Kähler manifold
+
+**Remember:** A symmetry reverses every tangent vector, so it kills every invariant 3-form.
+
+*True by definition.* MSC 32M15 (Hermitian symmetric spaces, bounded symmetric domains, Jordan algebras (complex-analytic aspects)), 53C35, 53C55. arXiv math.DG, math.CV. Level 3: graduate.
+
+**Definition.** A Hermitian manifold is a complex manifold M with an inner product g on each tangent space that varies smoothly and that multiplication by i, written J, preserves. Its 2-form is ω(u, v) = g(Ju, v). The manifold is Kähler if dω = 0. A Hermitian symmetric space is a connected Hermitian manifold in which every point p is an isolated fixed point of a symmetry s<sub>p</sub>: a holomorphic map from M to M that preserves g and has s<sub>p</sub>∘s<sub>p</sub> equal to the identity. Examples are ℂ with s<sub>p</sub>(z) = 2p − z, the Riemann sphere, and the upper half-plane with the metric (dx² + dy²)/y² and the symmetry −1/z at the point i.
+
+**Problem.** Every Hermitian symmetric space is a Kähler manifold.
+
+**How the definition helps.** The symmetry s<sub>p</sub> is holomorphic and preserves g, so it preserves ω and also the 3-form dω. The derivative of s<sub>p</sub> at p is −1, so s<sub>p</sub> multiplies every 3-form at p by (−1)³ = −1. So dω at p equals its own negative, and dω = 0 at every point p (our own proof). The derivative is −1 for this reason: it is a linear map A with A² = 1 that preserves g, and if Av = v for some v ≠ 0, then s<sub>p</sub> fixes the geodesic through p in the direction v, so p is not an isolated fixed point (our own). For a general Hermitian manifold, dω = 0 is a differential equation that one must check. It can fail even when a group of holomorphic maps that preserve g acts transitively, as on a Hopf surface (our own).
+
+**Wikipedia:** [Hermitian symmetric space](https://en.wikipedia.org/wiki/Hermitian_symmetric_space). It says: “Every Hermitian symmetric space is a Kähler manifold.”
+
+**Sources:**
+
+- [S. Helgason, Differential Geometry, Lie Groups, and Symmetric Spaces, Graduate Studies in Mathematics 34, Amer. Math. Soc., 2001](https://doi.org/10.1090/gsm/034)
+
+### Positive complex structures make the Siegel space one orbit of the symplectic group with stabilizer U(g)
+
+**Remember:** A point of the Siegel space is a way to make a symplectic space into a complex space with an inner product.
+
+*True by definition.* MSC 32M15 (Hermitian symmetric spaces, bounded symmetric domains, Jordan algebras (complex-analytic aspects)), 14K10, 11F46. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let V be a real vector space of dimension 2g with a symplectic form ψ, a bilinear form that is alternating and nondegenerate. The symplectic group Sp(ψ) is the group of linear maps g with ψ(gx, gy) = ψ(x, y). A complex structure on V is a linear map J with J² = −1. It is positive for ψ if ψ(Jx, Jy) = ψ(x, y) for all x and y, and ψ(x, Jx) &gt; 0 for x ≠ 0. The Siegel space X is the set of positive complex structures. The older definition is the set of symmetric complex g × g matrices with positive definite imaginary part.
+
+**Problem.** The group Sp(ψ) acts on X by sending J to gJg⁻¹. This action is transitive. The stabilizer of J is the unitary group of a positive definite Hermitian form on the complex vector space (V, J). So X = Sp(2g, ℝ)/U(g), a space of real dimension g(g + 1). Let ψ have integer values and determinant 1 on a lattice Λ in V. Then the orbits on X of the subgroup of Sp(ψ) that preserves Λ correspond to the isomorphism classes of principally polarized abelian varieties of dimension g. Such a variety is a complex torus with a Riemann form of determinant 1 on its lattice. A Riemann form is an alternating form E with integer values on the lattice such that E(Jx, Jy) = E(x, y) and E(Jx, x) &gt; 0 for x ≠ 0.
+
+**How the definition helps.** The form ψ(x, Jy) is an inner product on V that J preserves. Choose a vector e₁ of length 1, then a vector e₂ of length 1 orthogonal to e₁ and Je₁, and so on. The vectors e₁, …, e<sub>g</sub>, Je₁, …, Je<sub>g</sub> form a basis in which ψ and J have standard matrices. So a linear map that carries such a basis for J to one for J′ lies in Sp(ψ) and conjugates J to J′ (our own proof). A symplectic map that commutes with J is complex linear and preserves the inner product, so it is unitary. For each J in X the form −ψ is a Riemann form on Λ for the complex structure J, and a choice of symplectic basis of the lattice is free up to the integer symplectic group (our own). The work is to match X with the symmetric matrices, and the criterion of Riemann for abelian varieties.
+
+**Wikipedia:** [Siegel upper half-space](https://en.wikipedia.org/wiki/Siegel_upper_half-space). It says: “The symplectic group acts transitively on the Kähler structures, so the Siegel upper half-space as a homogeneous space is the orbit of a fixed Kähler structure modulo its isotropy”
+
+**Sources:**
+
+- [C. L. Siegel, Symplectic Geometry, Amer. J. Math. 65 (1943)](https://doi.org/10.2307/2371774)
+- [C. Birkenhake and H. Lange, Complex Abelian Varieties, second edition, Grundlehren der mathematischen Wissenschaften 302, Springer, 2004](https://doi.org/10.1007/978-3-662-06307-1)
+
+### Sending a complex structure to its eigenspace puts the Siegel space inside a compact space, so the symplectic group acts by holomorphic maps
+
+**Remember:** Remember a complex structure by the subspace where it acts as i.
+
+*True by definition. Confidence: medium.* MSC 32M15 (Hermitian symmetric spaces, bounded symmetric domains, Jordan algebras (complex-analytic aspects)), 14M15, 32M10. arXiv math.AG, math.CV. Level 3: graduate.
+
+**Definition.** Let ψ be a symplectic form on a real vector space V of dimension 2g. Let X be the set of linear maps J with J² = −1, ψ(Jx, Jy) = ψ(x, y) and ψ(x, Jx) &gt; 0 for x ≠ 0. This is the Siegel upper half-space, and for g = 1 it is the upper half-plane. Let V<sub>ℂ</sub> = V ⊗ ℂ and let L<sub>J</sub> be the subspace of V<sub>ℂ</sub> on which J acts as i. It has dimension g, and ψ vanishes on it. A subspace of V<sub>ℂ</sub> with these two properties is called Lagrangian. The compact dual of X is the set of all Lagrangian subspaces of V<sub>ℂ</sub>. It is a compact complex manifold. The Borel embedding sends J to L<sub>J</sub>. For g = 1 the compact dual is the projective line.
+
+**Problem.** The Borel embedding is one-to-one, and its image is an open subset of the compact dual. It commutes with the action of the symplectic group Sp(ψ). So X is a complex manifold on which Sp(ψ) acts by holomorphic maps. For g = 1 and ψ(x, y) = x₁y₂ − x₂y₁, the image is the upper half-plane inside the projective line, and the action is the map that sends τ to (aτ + b)/(cτ + d).
+
+**How the definition helps.** The complex symplectic group acts on the compact dual by polynomial maps, which are holomorphic, and the subspace for gJg⁻¹ is g(L<sub>J</sub>). So the action on X is holomorphic by definition, once the image is open. The map is one-to-one because V<sub>ℂ</sub> is the direct sum of L<sub>J</sub> and its conjugate, and J is i on the first and −i on the second. The image is the set of Lagrangian subspaces on which the Hermitian form −iψ(x, x̄) is positive definite, and this condition is open (our own check). With matrices one must check by hand that (AZ + B)(CZ + D)⁻¹ is defined, symmetric and has positive definite imaginary part (our own). For a general Hermitian symmetric domain, the work is the theorem of Borel that the domain is an open subset of a compact complex manifold on which the complex group acts.
+
+**Wikipedia:** [Hermitian symmetric space](https://en.wikipedia.org/wiki/Hermitian_symmetric_space). It says: “the natural map from H\*/K to G/P is only an inclusion onto an open subset. This inclusion is called the Borel embedding after Armand Borel.”
+
+**Sources:**
+
+- [S. Helgason, Differential Geometry, Lie Groups, and Symmetric Spaces, Graduate Studies in Mathematics 34, Amer. Math. Soc., 2001](https://doi.org/10.1090/gsm/034)
+- [P. Deligne, Variétés de Shimura: interprétation modulaire, et techniques de construction de modèles canoniques, Proc. Sympos. Pure Math. 33, part 2, Amer. Math. Soc., 1979](https://doi.org/10.1090/pspum/033.2/546620)
+
 ### Taking the largest coefficient makes the Gauss norm multiplicative by reduction to polynomials
 
 **Remember:** Scale to norm 1, reduce modulo the small elements, and multiply polynomials.
@@ -4285,6 +4360,26 @@
 **Sources:**
 
 - [W. Schmid, Variation of Hodge Structure: The Singularities of the Period Mapping](https://doi.org/10.1007/BF01389674)
+
+### On a period domain the horizontal directions are the part of type (−1,1) of the Lie algebra, so transversality is empty when no lower type occurs
+
+**Remember:** A period domain is the space of all Hodge structures of one shape, and one group moves it.
+
+*True by definition. Confidence: medium.* MSC 32G20 (Period matrices, variation of Hodge structure; degenerations), 14D07, 32M15. arXiv math.AG, math.CV. Level 4: research.
+
+**Definition.** A Hodge structure of weight n on a real vector space V is a splitting of V ⊗ ℂ into parts V<sup>p,q</sup> with p + q = n, such that complex conjugation swaps V<sup>p,q</sup> and V<sup>q,p</sup>. Its Hodge numbers are the dimensions of the parts. A nondegenerate bilinear form Q on V, symmetric for n even and alternating for n odd, polarizes it if Q(V<sup>p,q</sup>, V<sup>p′,q′</sup>) = 0 unless p′ = q, and i<sup>p−q</sup> Q(x, x̄) &gt; 0 for nonzero x in V<sup>p,q</sup>. Fix V, n, Q and the Hodge numbers. The period domain D is the set of all Hodge structures of weight n on V with these Hodge numbers that Q polarizes. A point of D is given by its Hodge filtration: F<sup>p</sup> is the sum of the parts V<sup>a,b</sup> with a ≥ p. So D lies in a complex manifold of chains of subspaces of V ⊗ ℂ. The group G of linear maps that preserve Q acts transitively on D, and the stabilizer of a point is compact. Let 𝔤 be the Lie algebra of G, the space of matrices X with Q(Xx, y) + Q(x, Xy) = 0. At a point of D, an element of 𝔤 ⊗ ℂ has type (a, −a) if it maps each V<sup>p,q</sup> to V<sup>p+a,q−a</sup>.
+
+**Problem.** The tangent space of D at a point is the sum of the parts of 𝔤 ⊗ ℂ of types (a, −a) with a &lt; 0. A holomorphic map into D satisfies Griffiths transversality, which says that the derivative of F<sup>p</sup> lies in F<sup>p−1</sup>, exactly when its derivative has values in the part of type (−1, 1) of the tangent space. So transversality is no condition exactly when 𝔤 ⊗ ℂ has only the types (−1, 1), (0, 0) and (1, −1). This holds in weight 1, where D is the Siegel upper half-space, and in weight 2 with Hodge numbers 1, m, 1. It fails in weight 3 with Hodge numbers 1, 1, 1, 1: there D has dimension 4 and the part of type (−1, 1) has dimension 2.
+
+**How the definition helps.** A tangent vector at a chain of subspaces is an element of 𝔤 ⊗ ℂ, up to the elements that map each F<sup>p</sup> to itself. These are the elements of types with a ≥ 0, so the tangent space is the sum of the types with a &lt; 0. An element of type (a, −a) moves F<sup>p</sup> into F<sup>p+a</sup>, and transversality allows only a move into F<sup>p−1</sup>, so a = −1 (our own wording). In weight 3 the group is the symplectic group of dimension 10, and the types with a = −1, −2, −3 have dimensions 2, 1, 1 (our own count). The work is to show that G acts transitively and that D is open in the set of chains that satisfy the first bilinear relation of Riemann. When only the three types occur, each connected component of D is a Hermitian symmetric domain, a theorem of Deligne (our own account). His axioms for a Shimura datum ask for exactly these three types.
+
+**Wikipedia:** [Period domain](https://en.wikipedia.org/wiki/Period_domain). It says: “a period domain is a parameter space for a polarized Hodge structure. They can often be represented as the quotient of a Lie group by a compact subgroup.”
+
+**Sources:**
+
+- [P. Griffiths and W. Schmid, Locally homogeneous complex manifolds, Acta Math. 123 (1969)](https://doi.org/10.1007/BF02392390)
+- [J. Carlson, S. Müller-Stach and C. Peters, Period Mappings and Period Domains, second edition, Cambridge University Press, 2017](https://doi.org/10.1017/9781316995846)
+- [P. Deligne, Variétés de Shimura: interprétation modulaire, et techniques de construction de modèles canoniques, Proc. Sympos. Pure Math. 33, part 2, Amer. Math. Soc., 1979](https://doi.org/10.1090/pspum/033.2/546620)
 
 ### Tangential polylogarithm periods give zeta values
 
