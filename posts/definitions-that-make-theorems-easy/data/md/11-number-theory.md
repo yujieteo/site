@@ -1514,6 +1514,25 @@
 
 **Sources:** none listed.
 
+### Diagonal forms built from ⟨a⟩ obey ⟨a⟩ ⊥ ⟨b⟩ ≅ ⟨a+b⟩ ⊥ ⟨ab(a+b)⟩
+
+**Remember:** A rank one form is one basis vector and its length; change the basis and you get the identities.
+
+*True by definition.* MSC 11E04 (Quadratic forms over general fields), 15A63. arXiv math.NT, math.RA. Level 2: later undergraduate.
+
+**Definition.** A symmetric bilinear form on a finite-dimensional vector space V over a field k is a map B: V × V → k that is linear in each entry and has B(u,v) = B(v,u). It is nondegenerate if only the zero vector pairs to zero with every vector. For a nonzero a in k, the rank one form ⟨a⟩ is the form B(x,y) = axy on k. The form ⟨a₁,…,aₙ⟩ is the orthogonal sum ⟨a₁⟩ ⊥ ⋯ ⊥ ⟨aₙ⟩, the form whose matrix in some basis is diagonal with entries a₁, …, aₙ. Two forms are isometric (≅) if a linear isomorphism carries one to the other.
+
+**Problem.** Let k be a field of characteristic not 2. Every nondegenerate symmetric bilinear form over k is isometric to some ⟨a₁,…,aₙ⟩. Two rules relate these forms: ⟨a⟩ ≅ ⟨ac²⟩ for every nonzero c, and ⟨a⟩ ⊥ ⟨b⟩ ≅ ⟨a+b⟩ ⊥ ⟨ab(a+b)⟩ when a + b ≠ 0. For example 2x² + 2y² = (x+y)² + (x−y)², so ⟨2,2⟩ ≅ ⟨1,1⟩.
+
+**How the definition helps.** A form ⟨a₁,…,aₙ⟩ is by definition a basis e₁, …, eₙ of pairwise orthogonal vectors with B(eᵢ,eᵢ) = aᵢ, so each rule is a change of orthogonal basis (our own). Replacing e by ce multiplies its length by c². In ⟨a⟩ ⊥ ⟨b⟩, the vectors v = e₁ + e₂ and w = be₁ − ae₂ are orthogonal, with B(v,v) = a + b and B(w,w) = ab² + a²b = ab(a+b), and they form a basis when a + b ≠ 0 (our own). The work is the existence of an orthogonal basis. It is an induction: since 2B(u,v) = B(u+v,u+v) − B(u,u) − B(v,v), a nonzero form has a vector u with B(u,u) ≠ 0, and then V splits as the line of u plus its orthogonal complement (our own). This step needs 2 to be invertible.
+
+**Wikipedia:** [Symmetric bilinear form](https://en.wikipedia.org/wiki/Symmetric_bilinear_form). It says: “When the characteristic of the field is not two, V always has an orthogonal basis.”
+
+**Sources:**
+
+- [J. Milnor and D. Husemoller, Symmetric Bilinear Forms, Ergebnisse der Mathematik und ihrer Grenzgebiete 73, Springer, 1973](https://doi.org/10.1007/978-3-642-88330-9)
+- [T. Y. Lam, Introduction to Quadratic Forms over Fields, Graduate Studies in Mathematics 67, American Mathematical Society, 2005](https://doi.org/10.1090/gsm/067)
+
 ### Counting Gaussian factors gives the two-square divisor formula
 
 **Remember:** Count Gaussian integers of norm n, one for each ordered pair of coordinates.
@@ -1613,6 +1632,25 @@
 **Wikipedia:** [Euler's four-square identity](https://en.wikipedia.org/wiki/Euler%27s_four-square_identity). It says: “the absolute value of the product of two quaternions is equal to the product of their absolute values”
 
 **Sources:** none listed.
+
+### Scaling a hyperbolic plane gives a hyperbolic plane, so hyperbolic forms make an ideal
+
+**Remember:** Rescale one of the two null vectors and the scalar disappears.
+
+*True by definition.* MSC 11E81 (Algebraic theory of quadratic forms; Witt groups and rings), 11E04. arXiv math.NT, math.RA. Level 2: later undergraduate.
+
+**Definition.** Over a field k, the hyperbolic plane H is the symmetric bilinear form on k² with a basis e, f such that B(e,e) = B(f,f) = 0 and B(e,f) = 1. Its matrix has rows (0,1) and (1,0), and its quadratic form is B(v,v) = 2xy for v = xe + yf. A form is hyperbolic if it is an orthogonal sum of copies of H. The Grothendieck–Witt ring GW(k) consists of formal differences of nondegenerate forms, with orthogonal sum ⊥ as addition and tensor product ⊗ as multiplication.
+
+**Problem.** Let k have characteristic not 2. For every nonzero a in k, ⟨a⟩ ⊥ ⟨−a⟩ ≅ H and ⟨a⟩ ⊗ H ≅ H, where ⟨a⟩ is the rank one form axy. So q ⊗ H is the sum of dim q copies of H for every form q. Hence the multiples of H form an ideal of GW(k), and the quotient ring is the Witt ring W(k).
+
+**How the definition helps.** The definition describes H by a pair of null vectors with B(e,f) = 1, so a scalar can be absorbed into one of them (our own). In ⟨a⟩ ⊗ H the basis e, f has B(e,f) = a, and the basis e, f/a has B = 1 again. In ⟨a⟩ ⊥ ⟨−a⟩ with orthogonal basis u, v, the vectors u + v and (u − v)/(2a) are null and pair to 1; this step divides by 2 (our own). Diagonalize q and distribute ⊗ over ⊥ to get q ⊗ H ≅ (dim q)H, so the subgroup ℤH is closed under multiplication by every form (our own). The work is elsewhere: Witt's cancellation theorem shows that the quotient GW(k)/ℤH is the group of forms modulo adding hyperbolic planes (our own).
+
+**Wikipedia:** [Witt group](https://en.wikipedia.org/wiki/Witt_group). It says: “The hyperbolic spaces generate an ideal in GW and the Witt ring W is the quotient.”
+
+**Sources:**
+
+- [T. Y. Lam, Introduction to Quadratic Forms over Fields, Graduate Studies in Mathematics 67, American Mathematical Society, 2005](https://doi.org/10.1090/gsm/067)
+- [E. Witt, Theorie der quadratischen Formen in beliebigen Körpern, J. Reine Angew. Math. 176 (1937) 31–44](https://doi.org/10.1515/crll.1937.176.31)
 
 ### A half-open lattice cell turns Blichfeldt’s theorem into overlap
 
@@ -2349,6 +2387,25 @@
 
 **Sources:** none listed.
 
+### Killing hyperbolic planes makes ⟨1⟩ an element of order 4 over 𝔽₃
+
+**Remember:** In the Witt ring −⟨a⟩ is ⟨−a⟩, so the order of ⟨1⟩ asks how many squares make −1.
+
+*True by definition.* MSC 11E81 (Algebraic theory of quadratic forms; Witt groups and rings), 19G12. arXiv math.NT, math.KT. Level 3: graduate.
+
+**Definition.** Let k be a field of characteristic not 2, and let H be the hyperbolic plane, the form 2xy. The Witt ring W(k) consists of nondegenerate symmetric bilinear forms, where two forms are equal if they become isometric after adding copies of H. Addition is orthogonal sum ⊥ and multiplication is tensor product. Since ⟨a⟩ ⊥ ⟨−a⟩ ≅ H, where ⟨a⟩ is the rank one form axy, the class of ⟨−a⟩ is −⟨a⟩.
+
+**Problem.** Let q be a power of an odd prime with q ≡ 3 mod 4. Then W(𝔽<sub>q</sub>) is cyclic of order 4, generated by ⟨1⟩. For q = 3 this says that x² + y² is not hyperbolic but x² + y² + z² + w² is.
+
+**How the definition helps.** In W(k), 2⟨1⟩ = ⟨1,1⟩ is zero exactly when x² + y² has a nonzero zero, that is, when −1 is a square (our own). For q ≡ 3 mod 4, −1 is not a square in 𝔽<sub>q</sub>, so 2⟨1⟩ ≠ 0. Every element of 𝔽<sub>q</sub> is a sum of two squares, so ⟨1,1⟩ ≅ ⟨−1,−1⟩ and 2⟨1⟩ = −2⟨1⟩, which gives 4⟨1⟩ = 0 (our own). The square classes are 1 and −1, and ⟨−1⟩ = −⟨1⟩, so ⟨1⟩ generates (our own). Over 𝔽₃ the vector (1,1,1,0) is a zero of x² + y² + z² + w², and a four-dimensional form with determinant 1 and a zero is 2H there (our own). The work is the classification of forms over a finite field by rank and determinant.
+
+**Wikipedia:** [Witt group](https://en.wikipedia.org/wiki/Witt_group). It says: “The Witt ring of a finite field F<sub>q</sub> with q odd is Z/4Z if q ≡ 3 mod 4”
+
+**Sources:**
+
+- [T. Y. Lam, Introduction to Quadratic Forms over Fields, Graduate Studies in Mathematics 67, American Mathematical Society, 2005](https://doi.org/10.1090/gsm/067)
+- [J. Milnor and D. Husemoller, Symmetric Bilinear Forms, Ergebnisse der Mathematik und ihrer Grenzgebiete 73, Springer, 1973](https://doi.org/10.1007/978-3-642-88330-9)
+
 ### Nondegeneracy lets an isotropic vector split off a plane
 
 **Remember:** Pair an isotropic vector with a second vector to split off a plane.
@@ -2364,6 +2421,62 @@
 **Paper or page:** [The density of integral quadratic forms having a k-dimensional totally isotropic subspace](https://arxiv.org/abs/2212.10495v1). It says: “A regular quadratic space (V,Q) is isotropic if and only if V has a subspace V₀ such that the quadratic space (V₀,Q) is a hyperbolic plane.”
 
 **Sources:** none listed.
+
+### Pfister forms generate the powers of the fundamental ideal, so Iⁿ(ℝ) is 2ⁿℤ
+
+**Remember:** Each binary form is a difference of two forms ⟨1,−a⟩, so products of them span every power of I.
+
+*True by definition.* MSC 11E81 (Algebraic theory of quadratic forms; Witt groups and rings), 11E04. arXiv math.NT, math.RA. Level 3: graduate.
+
+**Definition.** Let k be a field of characteristic not 2, and let W(k) be its Witt ring: nondegenerate forms, with two forms equal if they become isometric after adding hyperbolic planes. The fundamental ideal I is the set of classes of even rank. For nonzero a₁, …, aₙ, the n-fold Pfister form ⟨⟨a₁,…,aₙ⟩⟩ is the tensor product ⟨1,−a₁⟩ ⊗ ⋯ ⊗ ⟨1,−aₙ⟩, of rank 2ⁿ. Each factor lies in I, so the product lies in Iⁿ, the nth power of I.
+
+**Problem.** As an abelian group, Iⁿ is generated by the classes of the n-fold Pfister forms. Over ℝ, the signature identifies W(ℝ) with ℤ, and then Iⁿ(ℝ) is 2ⁿℤ. For example x₁² + x₂² + x₃² + x₄² is the 2-fold Pfister form ⟨⟨−1,−1⟩⟩, with signature 4.
+
+**How the definition helps.** For n = 1 the proof is one line in W(k): ⟨a,b⟩ = ⟨1,a⟩ − ⟨1,−b⟩ = ⟨⟨−a⟩⟩ − ⟨⟨b⟩⟩, because ⟨1⟩ cancels and −⟨−b⟩ = ⟨b⟩ (our own). Every even-rank form is a sum of rank two forms, so I is spanned by 1-fold Pfister forms. A product of n elements of I is then a sum of ± products of n of them, which are n-fold Pfister forms (our own). Over ℝ, ⟨1,−a⟩ has signature 0 if a &gt; 0 and 2 if a &lt; 0, so an n-fold Pfister form has signature 0 or 2ⁿ, and both occur (our own). The deep facts about these forms lie elsewhere: Pfister proved that they are multiplicative, and the Arason–Pfister theorem says that an anisotropic form in Iⁿ has rank at least 2ⁿ.
+
+**Wikipedia:** [Pfister form](https://en.wikipedia.org/wiki/Pfister_form), [Witt group](https://en.wikipedia.org/wiki/Witt_group). It says: “The n-fold Pfister forms additively generate the n-th power I<sup>n</sup> of the fundamental ideal of the Witt ring of F.”
+
+**Sources:**
+
+- [A. Pfister, Multiplikative quadratische Formen, Archiv der Mathematik 16 (1965) 363–370](https://doi.org/10.1007/BF01220043)
+- [T. Y. Lam, Introduction to Quadratic Forms over Fields, Graduate Studies in Mathematics 67, American Mathematical Society, 2005](https://doi.org/10.1090/gsm/067)
+
+### Rank and determinant read off the Grothendieck–Witt ring of a finite field as ℤ ⊕ ℤ/2
+
+**Remember:** A formal difference of forms is known once you know what every additive invariant does to it.
+
+*True by definition.* MSC 11E81 (Algebraic theory of quadratic forms; Witt groups and rings), 19G12, 11E04. arXiv math.NT, math.KT. Level 3: graduate.
+
+**Definition.** Isometry classes of nondegenerate symmetric bilinear forms over a field k add by orthogonal sum ⊥ and multiply by tensor product ⊗. The Grothendieck–Witt ring GW(k) is the group completion of this: its elements are formal differences \[q\] − \[q′\], and \[q\] − \[q′\] = \[r\] − \[r′\] when q ⊥ r′ ⊥ s ≅ r ⊥ q′ ⊥ s for some form s. So any invariant that turns ⊥ into addition, such as the rank, extends to a homomorphism on GW(k). We write ⟨a⟩ for the rank one form axy.
+
+**Problem.** Let 𝔽<sub>q</sub> be a finite field with q odd, and let u be a nonsquare in 𝔽<sub>q</sub>. Rank and the square class of the determinant give a group isomorphism GW(𝔽<sub>q</sub>) ≅ ℤ ⊕ ℤ/2, with ⟨1⟩ ↦ (1,0) and ⟨u⟩ ↦ (1,1). As a ring, the element θ = ⟨u⟩ − ⟨1⟩ satisfies 2θ = 0 and θ² = 0.
+
+**How the definition helps.** By definition a homomorphism out of GW(k) only has to be additive on forms (our own). The determinant of q ⊥ r is the product of the determinants, and 𝔽<sub>q</sub><sup>×</sup> modulo squares has two elements, so rank and determinant class give a homomorphism to ℤ ⊕ ℤ/2. It is onto because of ⟨1⟩ and ⟨u⟩. For injectivity the work is the classification of forms over 𝔽<sub>q</sub> by rank and determinant. Its key step is that every c in 𝔽<sub>q</sub> is a sum of two squares: the (q+1)/2 values x² and the (q+1)/2 values c − y² must meet (our own count). So ⟨1,1⟩ represents u, which gives ⟨1,1⟩ ≅ ⟨u,u⟩, and every diagonal form becomes ⟨1,…,1,d⟩ (our own). Then θ² = ⟨u²⟩ − 2⟨u⟩ + ⟨1⟩ = 2⟨1⟩ − 2⟨u⟩ = 0 (our own). We write θ, not ε, because ε usually means −⟨−1⟩ in motivic homotopy theory.
+
+**Wikipedia:** [Witt group](https://en.wikipedia.org/wiki/Witt_group). It says: “The Grothendieck–Witt ring of any finite field of odd characteristic is Z ⊕ Z/2Z with trivial multiplication in the second component.”
+
+**Sources:**
+
+- [T. Y. Lam, Introduction to Quadratic Forms over Fields, Graduate Studies in Mathematics 67, American Mathematical Society, 2005](https://doi.org/10.1090/gsm/067)
+
+### Second residues show that a Witt class over k(t) with no ramification on the affine line is constant
+
+**Remember:** A residue reads off the entries divisible by P; if no point sees any, the form came from k.
+
+*True by definition.* MSC 11E81 (Algebraic theory of quadratic forms; Witt groups and rings), 19G12, 14F42. arXiv math.NT, math.KT. Level 3: graduate.
+
+**Definition.** Let k be a field of characteristic not 2, let W denote the Witt ring of nondegenerate forms modulo hyperbolic planes, and let ⟨a⟩ be the rank one form axy. Let P be a monic irreducible polynomial in k\[t\]. Every nonzero element of k(t) is a square times u or times Pu, where u is a unit at P, meaning that P divides neither its numerator nor its denominator. The second residue ∂<sub>P</sub>: W(k(t)) → W(k\[t\]/P) sends ⟨u⟩ to 0 and ⟨Pu⟩ to ⟨ū⟩, where ū is the value of u in the field k\[t\]/P. A class is unramified at P if its residue at P is 0.
+
+**Problem.** (Milnor) The sequence 0 → W(k) → W(k(t)) → ⊕ W(k\[t\]/P) → 0, where the second map is the sum of all second residues over all monic irreducible P, is split exact. So a class in W(k(t)) that is unramified at every closed point of the affine line comes from W(k). For example, over ℝ(t) the form ⟨t² + 1⟩ has residue ⟨1⟩ ≠ 0 in W(ℂ) at P = t² + 1, so it does not come from W(ℝ), although t² + 1 &gt; 0 for every real t.
+
+**How the definition helps.** The residue is defined so that forms with unit entries have residue 0, so every constant form is unramified by definition, and ⟨P⟩ has residue ⟨1⟩ at P and 0 at every other point; this gives the exactness at the two ends (our own). The work is in two places. First, the residue must not depend on the diagonal form chosen. This follows from Springer's theorem, applied to the completion of k(t) at P: for a complete discretely valued field K with residue field κ of characteristic not 2, W(K) = W(κ) ⊕ ⟨π⟩W(κ). Second, in the proof of his Theorem 5.3, Milnor filters W(k(t)) by the degree of the entries and shows that a class with all residues 0 is constant. In motivic homotopy theory this sequence says that the unramified Witt sheaf does not change from a point to the affine line (our own).
+
+**Wikipedia:** [Witt group](https://en.wikipedia.org/wiki/Witt_group). It says: “This yields W(K) = W(k) ⊕ ⟨π⟩·W(k) identifying W(k) with its image in W(K).”
+
+**Sources:**
+
+- [J. Milnor, Algebraic K-theory and quadratic forms, Inventiones Mathematicae 9 (1970) 318–344](https://doi.org/10.1007/BF01425486)
+- [T. Y. Lam, Introduction to Quadratic Forms over Fields, Graduate Studies in Mathematics 67, American Mathematical Society, 2005](https://doi.org/10.1090/gsm/067)
 
 ### Defining j on elliptic curves makes modular transformations preserve it
 
@@ -9162,6 +9275,26 @@
 - [H. J. S. Smith, On the orders and genera of quadratic forms containing more than three indeterminates. Second notice, Proc. Roy. Soc. London 16 (1867) 197–208](https://doi.org/10.1098/rspl.1867.0036)
 - [C. L. Siegel, Über die analytische Theorie der quadratischen Formen, Ann. of Math. 36 (1935) 527–606](https://doi.org/10.2307/1968644)
 - [J. H. Conway and N. J. A. Sloane, Low-dimensional lattices. IV. The mass formula, Proc. Roy. Soc. London A 419 (1988)](https://doi.org/10.1098/rspa.1988.0107)
+
+### Pfister forms go to cup products, and the Milnor conjecture makes Iⁿ/Iⁿ⁺¹ equal to Galois cohomology
+
+**Remember:** A Pfister form ⟨⟨a₁,…,aₙ⟩⟩ goes to the cup product (a₁)∪⋯∪(aₙ), and nothing is lost.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11E81 (Algebraic theory of quadratic forms; Witt groups and rings), 19D45, 12G05. arXiv math.KT, math.NT. Level 4: research.
+
+**Definition.** Let F be a field of characteristic not 2, W(F) its Witt ring of nondegenerate forms modulo hyperbolic planes, and I the ideal of even-rank classes. The n-fold Pfister forms ⟨⟨a₁,…,aₙ⟩⟩ = ⟨1,−a₁⟩ ⊗ ⋯ ⊗ ⟨1,−aₙ⟩ generate Iⁿ as a group, so a homomorphism out of Iⁿ/Iⁿ⁺¹ is fixed by its values on them. In Galois cohomology Hⁿ(F, ℤ/2) of the absolute Galois group, each a in F<sup>×</sup> gives a class (a) in degree 1, the character that records how Galois moves √a, and these multiply by cup product.
+
+**Problem.** (Voevodsky; Orlov, Vishik and Voevodsky) For every n ≥ 0 there is an isomorphism eₙ from Iⁿ/Iⁿ⁺¹ to Hⁿ(F, ℤ/2) that sends ⟨⟨a₁,…,aₙ⟩⟩ to (a₁) ∪ ⋯ ∪ (aₙ). Over ℝ both sides are ℤ/2 in every degree: the signature makes Iⁿ(ℝ) equal to 2ⁿℤ, and the group of order 2 has cohomology ℤ/2 in each degree. Over a finite field both sides are 0 for n ≥ 2.
+
+**How the definition helps.** Pfister forms generate Iⁿ, so the formula fixes eₙ, and the theorem only asks that eₙ exist and be one-to-one (our own). The first cases are classical: e₀ is the rank modulo 2, e₁ is the signed discriminant, and Merkurjev proved the case n = 2, where e₂ is the Clifford invariant. The general case passes through Milnor K-theory modulo 2. Voevodsky's proof of the Milnor conjecture identifies K<sub>n</sub><sup>M</sup> (F)/2 with Hⁿ(F, ℤ/2), and Orlov, Vishik and Voevodsky identify K<sub>n</sub><sup>M</sup> (F)/2 with Iⁿ/Iⁿ⁺¹; both proofs use motivic cohomology (our own summary). Orlov, Vishik and Voevodsky worked in characteristic zero; the statement is known in every characteristic other than 2 (our own remark). Over a finite field, W has four elements and I/I² already has two, so I² = 0, and a finite field has cohomological dimension 1 (our own check).
+
+**Wikipedia:** [Pfister form](https://en.wikipedia.org/wiki/Pfister_form), [Milnor conjecture (K-theory)](https://en.wikipedia.org/wiki/Milnor_conjecture_%28K-theory%29). It says: “The other part of the Milnor conjecture, proved by Voevodsky, says that kₙ(F) (and hence Iⁿ/Iⁿ⁺¹) maps isomorphically to the Galois cohomology group Hⁿ(F, F₂).”
+
+**Sources:**
+
+- [D. Orlov, A. Vishik and V. Voevodsky, An exact sequence for K\_\*<sup>M</sup>/2 with applications to quadratic forms, Annals of Mathematics 165 (2007) 1–13](https://doi.org/10.4007/annals.2007.165.1)
+- [V. Voevodsky, Motivic cohomology with ℤ/2-coefficients, Publications Mathématiques de l'IHÉS 98 (2003) 59–104](https://doi.org/10.1007/s10240-003-0010-6)
+- [J. Milnor, Algebraic K-theory and quadratic forms, Inventiones Mathematicae 9 (1970) 318–344](https://doi.org/10.1007/BF01425486)
 
 ### Neatness passes to quotient groups, so a neat Γ makes Γ\\X⁺ a complex manifold
 

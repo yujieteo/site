@@ -3276,6 +3276,26 @@
 
 **Sources:** none listed.
 
+### Every Nisnevich cover of a henselian local scheme splits, so its Nisnevich cohomology vanishes
+
+**Remember:** A henselian ring is a point that every Nisnevich cover must hit squarely.
+
+*True by definition. Confidence: medium.* MSC 13J15 (Henselian rings), 14F20. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let R be a local ring with maximal ideal m and residue field k. R is henselian if for every étale R-algebra S and every prime q of S over m with κ(q) = k, there is an R-algebra map τ: S → R with τ<sup>-1</sup>(m) = q. This is a section of R → S through q. Equivalently, Hensel's lemma holds: a simple root in k of a polynomial with coefficients in R lifts to a root in R. Fields, the p-adic integers ℤ<sub>p</sub> and every henselization O<sub>X,x</sub><sup>h</sup> of a local ring of a scheme are henselian.
+
+**Problem.** Let R be a henselian local ring. Every Nisnevich cover of Spec R has a member U<sub>i</sub> with a section Spec R → U<sub>i</sub>. Hence H<sub>Nis</sub><sup>n</sup>(Spec R, F) = 0 for every n &gt; 0 and every sheaf of abelian groups F on the small Nisnevich site of Spec R. For a field this differs from étale cohomology: H<sub>ét</sub><sup>1</sup>(Spec ℚ, ℤ/2) is ℚ<sup>×</sup>/(ℚ<sup>×</sup>)², which is infinite.
+
+**How the definition helps.** By the definition of a Nisnevich cover, some member U<sub>i</sub> has a point u over the closed point with κ(u) = k. An affine open neighbourhood Spec S of u is an étale R-algebra with such a prime, so the definition of henselian gives the section (our own). So every cover of Spec R is refined by the identity, and a section over Spec R of a quotient sheaf lifts to the larger sheaf. Taking sections over Spec R is therefore an exact functor, and an exact functor has no higher derived functors (our own). The work is the equivalence of this definition with Hensel's lemma. The theorem is why the henselian local rings are the points of the Nisnevich topology.
+
+**Wikipedia:** [Henselian ring](https://en.wikipedia.org/wiki/Henselian_ring). It says: “Henselian rings are the local rings with respect to the Nisnevich topology”
+
+**Sources:**
+
+- [Masayoshi Nagata, On the theory of Henselian rings, Nagoya Mathematical Journal 5 (1953) 45–57](https://doi.org/10.1017/S0027763000015439)
+- [Fabien Morel and Vladimir Voevodsky, 𝔸¹-homotopy theory of schemes, Publications Mathématiques de l'IHÉS 90 (1999) 45–143](https://doi.org/10.1007/BF02698831)
+- [The Stacks Project, Lemma 10.153.3 (Tag 04GG), characterizations of henselian local rings](https://stacks.math.columbia.edu/tag/04GG)
+
 ### Henselian as finite algebras split makes finite local extensions henselian
 
 **Remember:** Henselian means every finite algebra splits as a product of local rings.
