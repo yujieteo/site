@@ -3,14 +3,14 @@ title: Definitions that make theorems easy
 date: 2026-11-27
 draft: false
 split: true
-summary: 9911 cases where a well-chosen definition makes a theorem easy to state or to prove. The cases come from the nLab, from Wikipedia, and from research papers and ProofWiki in the TheoremSearch data set.
+summary: 10029 cases where a well-chosen definition makes a theorem easy to state or to prove. The cases come from the nLab, from Wikipedia, and from research papers and ProofWiki in the TheoremSearch data set.
 summary: Each entry gives the definition in plain words, a line to remember it by, the problem it solves and how it solves it. It also gives a quote from the page or paper that supports it, and the original papers.
 summary: Some definitions make a result true by definition. Some rule out a known counterexample. Most let a theorem be stated with no exceptions, or make a long proof short.
 summary: An AI model found and wrote the entries. A second pass checked them, and a third pass rewrote them in plain English. Nobody checked them by hand.
 ---
 A good definition does part of the work of a theorem. Take the number 1. If 1 were a prime number, the factorization of 6 would not be unique: 6 = 2 · 3 = 1 · 2 · 3. So the definition of a prime leaves 1 out, and the theorem needs no exception.
 
-This page collects 9911 cases of this kind, in 63 subjects of the Mathematics Subject Classification. Open an entry to read it. Each subject also has its own page, listed under "Sections" at the end. Each entry gives the definition in plain words, the problem it solves, how it solves it, a quote that supports it, and the original papers.
+This page collects 10029 cases of this kind, in 63 subjects of the Mathematics Subject Classification. Open an entry to read it. Each subject also has its own page, listed under "Sections" at the end. Each entry gives the definition in plain words, the problem it solves, how it solves it, a quote that supports it, and the original papers.
 
 ## How to read an entry
 
@@ -24,7 +24,7 @@ Each entry has the same parts, in the same order:
 - **Quote and pages.** A sentence from the nLab, Wikipedia, or a paper or page in the TheoremSearch data set that supports the entry, and links to the pages.
 - **Sources.** Papers on the definition or the theorem. Most are the original papers. A few are surveys, books or histories.
 
-The entries come from three places. 2074 come from the [nLab](https://ncatlab.org/nlab/show/HomePage), a wiki on category theory and the mathematics around it. 4292 come from [Wikipedia](https://en.wikipedia.org/). 3545 come from the [TheoremSearch data set](https://huggingface.co/datasets/uw-math-ai/theorem-search-dataset) ([paper](https://arxiv.org/abs/2602.05216)). It holds 1.34 million theorem statements from openly licensed arXiv papers, ProofWiki, the Stacks Project and some open textbooks. Use the source menu to see one source at a time.
+The entries come from three places. 2074 come from the [nLab](https://ncatlab.org/nlab/show/HomePage), a wiki on category theory and the mathematics around it. 4366 come from [Wikipedia](https://en.wikipedia.org/). 3589 come from the [TheoremSearch data set](https://huggingface.co/datasets/uw-math-ai/theorem-search-dataset) ([paper](https://arxiv.org/abs/2602.05216)). It holds 1.34 million theorem statements from openly licensed arXiv papers, ProofWiki, the Stacks Project and some open textbooks. Use the source menu to see one source at a time.
 
 ## Tags and order
 
@@ -38,11 +38,11 @@ The entries are always in the same order. They are sorted first by the main MSC 
 
 ## Three kinds of help
 
-**True by definition** (5176 entries). The definition builds the result in. The [homotopy hypothesis](#the-homotopy-hypothesis-is-a-tautology-or-a-theorem-depending-on-definitions) says that ∞-groupoids are the same as spaces. If you define an ∞-groupoid to be a space, the hypothesis is "of course a tautology", as the nLab says. This kind of definition does not remove the work. It moves the work into a second theorem. That theorem says that the new definition agrees with the old one, or that the objects you care about meet the definition. Take [Weil cohomology](#weil-cohomology-gives-rationality-and-the-functional-equation-of-zeta-functions). The Lefschetz trace formula follows from the axioms. The hard part is to prove that ℓ-adic cohomology satisfies the axioms.
+**True by definition** (5274 entries). The definition builds the result in. The [homotopy hypothesis](#the-homotopy-hypothesis-is-a-tautology-or-a-theorem-depending-on-definitions) says that ∞-groupoids are the same as spaces. If you define an ∞-groupoid to be a space, the hypothesis is "of course a tautology", as the nLab says. This kind of definition does not remove the work. It moves the work into a second theorem. That theorem says that the new definition agrees with the old one, or that the objects you care about meet the definition. Take [Weil cohomology](#weil-cohomology-gives-rationality-and-the-functional-equation-of-zeta-functions). The Lefschetz trace formula follows from the axioms. The hard part is to prove that ℓ-adic cohomology satisfies the axioms.
 
-**Rules out counterexamples** (1905 entries). The definition adds a condition that removes a known bad case. Then the theorem holds with no exceptions. [Brown representability](#brown-representability-needs-connected-pointed-spaces) is false for spaces that are not connected. Freyd and Heller found a counterexample with Thompson's group F. If the definition asks for connected spaces with a base point, the theorem is true.
+**Rules out counterexamples** (1906 entries). The definition adds a condition that removes a known bad case. Then the theorem holds with no exceptions. [Brown representability](#brown-representability-needs-connected-pointed-spaces) is false for spaces that are not connected. Freyd and Heller found a counterexample with Thompson's group F. If the definition asks for connected spaces with a base point, the theorem is true.
 
-**Makes the theorem clean to state or prove** (2830 entries). The definition lets you state the theorem at all, or it makes a long argument short. Take the [compactly generated spaces](#compactly-generated-spaces-make-the-exponential-law-hold-for-all-spaces). For any two of them, maps X × Y → Z are the same as maps X → Map(Y, Z). For all topological spaces, this is true only for some X and Y.
+**Makes the theorem clean to state or prove** (2849 entries). The definition lets you state the theorem at all, or it makes a long argument short. Take the [compactly generated spaces](#compactly-generated-spaces-make-the-exponential-law-hold-for-all-spaces). For any two of them, maps X × Y → Z are the same as maps X → Map(Y, Z). For all topological spaces, this is true only for some X and Y.
 
 ## Patterns that repeat
 
@@ -76,7 +76,7 @@ The list is long, but it is not complete. It contains only cases where the page 
 
 ## Entries
 
-::figure kind=definitions alt="A list of 9911 entries with a search box, filters for kind, MSC2020 subject, arXiv category, level and source, and a button that copies the matching entries as notes." caption="Open an entry to read it. The filters are kept in the address, so a filtered list can be shared."
+::figure kind=definitions alt="A list of 10029 entries with a search box, filters for kind, MSC2020 subject, arXiv category, level and source, and a button that copies the matching entries as notes." caption="Open an entry to read it. The filters are kept in the address, so a filtered list can be shared."
 
 ## 00 General and overarching topics; collections
 
@@ -14172,6 +14172,25 @@ $$x + y = z$”
 
 **Sources:** none listed.
 
+### Diagonal forms built from ⟨a⟩ obey ⟨a⟩ ⊥ ⟨b⟩ ≅ ⟨a+b⟩ ⊥ ⟨ab(a+b)⟩
+
+**Remember:** A rank one form is one basis vector and its length; change the basis and you get the identities.
+
+*True by definition.* MSC 11E04 (Quadratic forms over general fields), 15A63. arXiv math.NT, math.RA. Level 2: later undergraduate.
+
+**Definition.** A symmetric bilinear form on a finite-dimensional vector space V over a field k is a map B: V × V → k that is linear in each entry and has B(u,v) = B(v,u). It is nondegenerate if only the zero vector pairs to zero with every vector. For a nonzero a in k, the rank one form ⟨a⟩ is the form B(x,y) = axy on k. The form ⟨a₁,…,aₙ⟩ is the orthogonal sum ⟨a₁⟩ ⊥ ⋯ ⊥ ⟨aₙ⟩, the form whose matrix in some basis is diagonal with entries a₁, …, aₙ. Two forms are isometric (≅) if a linear isomorphism carries one to the other.
+
+**Problem.** Let k be a field of characteristic not 2. Every nondegenerate symmetric bilinear form over k is isometric to some ⟨a₁,…,aₙ⟩. Two rules relate these forms: ⟨a⟩ ≅ ⟨ac²⟩ for every nonzero c, and ⟨a⟩ ⊥ ⟨b⟩ ≅ ⟨a+b⟩ ⊥ ⟨ab(a+b)⟩ when a + b ≠ 0. For example 2x² + 2y² = (x+y)² + (x−y)², so ⟨2,2⟩ ≅ ⟨1,1⟩.
+
+**How the definition helps.** A form ⟨a₁,…,aₙ⟩ is by definition a basis e₁, …, eₙ of pairwise orthogonal vectors with B(eᵢ,eᵢ) = aᵢ, so each rule is a change of orthogonal basis (our own). Replacing e by ce multiplies its length by c². In ⟨a⟩ ⊥ ⟨b⟩, the vectors v = e₁ + e₂ and w = be₁ − ae₂ are orthogonal, with B(v,v) = a + b and B(w,w) = ab² + a²b = ab(a+b), and they form a basis when a + b ≠ 0 (our own). The work is the existence of an orthogonal basis. It is an induction: since 2B(u,v) = B(u+v,u+v) − B(u,u) − B(v,v), a nonzero form has a vector u with B(u,u) ≠ 0, and then V splits as the line of u plus its orthogonal complement (our own). This step needs 2 to be invertible.
+
+**Wikipedia:** [Symmetric bilinear form](https://en.wikipedia.org/wiki/Symmetric_bilinear_form). It says: “When the characteristic of the field is not two, V always has an orthogonal basis.”
+
+**Sources:**
+
+- [J. Milnor and D. Husemoller, Symmetric Bilinear Forms, Ergebnisse der Mathematik und ihrer Grenzgebiete 73, Springer, 1973](https://doi.org/10.1007/978-3-642-88330-9)
+- [T. Y. Lam, Introduction to Quadratic Forms over Fields, Graduate Studies in Mathematics 67, American Mathematical Society, 2005](https://doi.org/10.1090/gsm/067)
+
 ### Counting Gaussian factors gives the two-square divisor formula
 
 **Remember:** Count Gaussian integers of norm n, one for each ordered pair of coordinates.
@@ -14271,6 +14290,25 @@ $$x + y = z$”
 **Wikipedia:** [Euler's four-square identity](https://en.wikipedia.org/wiki/Euler%27s_four-square_identity). It says: “the absolute value of the product of two quaternions is equal to the product of their absolute values”
 
 **Sources:** none listed.
+
+### Scaling a hyperbolic plane gives a hyperbolic plane, so hyperbolic forms make an ideal
+
+**Remember:** Rescale one of the two null vectors and the scalar disappears.
+
+*True by definition.* MSC 11E81 (Algebraic theory of quadratic forms; Witt groups and rings), 11E04. arXiv math.NT, math.RA. Level 2: later undergraduate.
+
+**Definition.** Over a field k, the hyperbolic plane H is the symmetric bilinear form on k² with a basis e, f such that B(e,e) = B(f,f) = 0 and B(e,f) = 1. Its matrix has rows (0,1) and (1,0), and its quadratic form is B(v,v) = 2xy for v = xe + yf. A form is hyperbolic if it is an orthogonal sum of copies of H. The Grothendieck–Witt ring GW(k) consists of formal differences of nondegenerate forms, with orthogonal sum ⊥ as addition and tensor product ⊗ as multiplication.
+
+**Problem.** Let k have characteristic not 2. For every nonzero a in k, ⟨a⟩ ⊥ ⟨−a⟩ ≅ H and ⟨a⟩ ⊗ H ≅ H, where ⟨a⟩ is the rank one form axy. So q ⊗ H is the sum of dim q copies of H for every form q. Hence the multiples of H form an ideal of GW(k), and the quotient ring is the Witt ring W(k).
+
+**How the definition helps.** The definition describes H by a pair of null vectors with B(e,f) = 1, so a scalar can be absorbed into one of them (our own). In ⟨a⟩ ⊗ H the basis e, f has B(e,f) = a, and the basis e, f/a has B = 1 again. In ⟨a⟩ ⊥ ⟨−a⟩ with orthogonal basis u, v, the vectors u + v and (u − v)/(2a) are null and pair to 1; this step divides by 2 (our own). Diagonalize q and distribute ⊗ over ⊥ to get q ⊗ H ≅ (dim q)H, so the subgroup ℤH is closed under multiplication by every form (our own). The work is elsewhere: Witt's cancellation theorem shows that the quotient GW(k)/ℤH is the group of forms modulo adding hyperbolic planes (our own).
+
+**Wikipedia:** [Witt group](https://en.wikipedia.org/wiki/Witt_group). It says: “The hyperbolic spaces generate an ideal in GW and the Witt ring W is the quotient.”
+
+**Sources:**
+
+- [T. Y. Lam, Introduction to Quadratic Forms over Fields, Graduate Studies in Mathematics 67, American Mathematical Society, 2005](https://doi.org/10.1090/gsm/067)
+- [E. Witt, Theorie der quadratischen Formen in beliebigen Körpern, J. Reine Angew. Math. 176 (1937) 31–44](https://doi.org/10.1515/crll.1937.176.31)
 
 ### A half-open lattice cell turns Blichfeldt’s theorem into overlap
 
@@ -15007,6 +15045,25 @@ $$x + y = z$”
 
 **Sources:** none listed.
 
+### Killing hyperbolic planes makes ⟨1⟩ an element of order 4 over 𝔽₃
+
+**Remember:** In the Witt ring −⟨a⟩ is ⟨−a⟩, so the order of ⟨1⟩ asks how many squares make −1.
+
+*True by definition.* MSC 11E81 (Algebraic theory of quadratic forms; Witt groups and rings), 19G12. arXiv math.NT, math.KT. Level 3: graduate.
+
+**Definition.** Let k be a field of characteristic not 2, and let H be the hyperbolic plane, the form 2xy. The Witt ring W(k) consists of nondegenerate symmetric bilinear forms, where two forms are equal if they become isometric after adding copies of H. Addition is orthogonal sum ⊥ and multiplication is tensor product. Since ⟨a⟩ ⊥ ⟨−a⟩ ≅ H, where ⟨a⟩ is the rank one form axy, the class of ⟨−a⟩ is −⟨a⟩.
+
+**Problem.** Let q be a power of an odd prime with q ≡ 3 mod 4. Then W(𝔽<sub>q</sub>) is cyclic of order 4, generated by ⟨1⟩. For q = 3 this says that x² + y² is not hyperbolic but x² + y² + z² + w² is.
+
+**How the definition helps.** In W(k), 2⟨1⟩ = ⟨1,1⟩ is zero exactly when x² + y² has a nonzero zero, that is, when −1 is a square (our own). For q ≡ 3 mod 4, −1 is not a square in 𝔽<sub>q</sub>, so 2⟨1⟩ ≠ 0. Every element of 𝔽<sub>q</sub> is a sum of two squares, so ⟨1,1⟩ ≅ ⟨−1,−1⟩ and 2⟨1⟩ = −2⟨1⟩, which gives 4⟨1⟩ = 0 (our own). The square classes are 1 and −1, and ⟨−1⟩ = −⟨1⟩, so ⟨1⟩ generates (our own). Over 𝔽₃ the vector (1,1,1,0) is a zero of x² + y² + z² + w², and a four-dimensional form with determinant 1 and a zero is 2H there (our own). The work is the classification of forms over a finite field by rank and determinant.
+
+**Wikipedia:** [Witt group](https://en.wikipedia.org/wiki/Witt_group). It says: “The Witt ring of a finite field F<sub>q</sub> with q odd is Z/4Z if q ≡ 3 mod 4”
+
+**Sources:**
+
+- [T. Y. Lam, Introduction to Quadratic Forms over Fields, Graduate Studies in Mathematics 67, American Mathematical Society, 2005](https://doi.org/10.1090/gsm/067)
+- [J. Milnor and D. Husemoller, Symmetric Bilinear Forms, Ergebnisse der Mathematik und ihrer Grenzgebiete 73, Springer, 1973](https://doi.org/10.1007/978-3-642-88330-9)
+
 ### Nondegeneracy lets an isotropic vector split off a plane
 
 **Remember:** Pair an isotropic vector with a second vector to split off a plane.
@@ -15022,6 +15079,62 @@ $$x + y = z$”
 **Paper or page:** [The density of integral quadratic forms having a k-dimensional totally isotropic subspace](https://arxiv.org/abs/2212.10495v1). It says: “A regular quadratic space (V,Q) is isotropic if and only if V has a subspace V₀ such that the quadratic space (V₀,Q) is a hyperbolic plane.”
 
 **Sources:** none listed.
+
+### Pfister forms generate the powers of the fundamental ideal, so Iⁿ(ℝ) is 2ⁿℤ
+
+**Remember:** Each binary form is a difference of two forms ⟨1,−a⟩, so products of them span every power of I.
+
+*True by definition.* MSC 11E81 (Algebraic theory of quadratic forms; Witt groups and rings), 11E04. arXiv math.NT, math.RA. Level 3: graduate.
+
+**Definition.** Let k be a field of characteristic not 2, and let W(k) be its Witt ring: nondegenerate forms, with two forms equal if they become isometric after adding hyperbolic planes. The fundamental ideal I is the set of classes of even rank. For nonzero a₁, …, aₙ, the n-fold Pfister form ⟨⟨a₁,…,aₙ⟩⟩ is the tensor product ⟨1,−a₁⟩ ⊗ ⋯ ⊗ ⟨1,−aₙ⟩, of rank 2ⁿ. Each factor lies in I, so the product lies in Iⁿ, the nth power of I.
+
+**Problem.** As an abelian group, Iⁿ is generated by the classes of the n-fold Pfister forms. Over ℝ, the signature identifies W(ℝ) with ℤ, and then Iⁿ(ℝ) is 2ⁿℤ. For example x₁² + x₂² + x₃² + x₄² is the 2-fold Pfister form ⟨⟨−1,−1⟩⟩, with signature 4.
+
+**How the definition helps.** For n = 1 the proof is one line in W(k): ⟨a,b⟩ = ⟨1,a⟩ − ⟨1,−b⟩ = ⟨⟨−a⟩⟩ − ⟨⟨b⟩⟩, because ⟨1⟩ cancels and −⟨−b⟩ = ⟨b⟩ (our own). Every even-rank form is a sum of rank two forms, so I is spanned by 1-fold Pfister forms. A product of n elements of I is then a sum of ± products of n of them, which are n-fold Pfister forms (our own). Over ℝ, ⟨1,−a⟩ has signature 0 if a &gt; 0 and 2 if a &lt; 0, so an n-fold Pfister form has signature 0 or 2ⁿ, and both occur (our own). The deep facts about these forms lie elsewhere: Pfister proved that they are multiplicative, and the Arason–Pfister theorem says that an anisotropic form in Iⁿ has rank at least 2ⁿ.
+
+**Wikipedia:** [Pfister form](https://en.wikipedia.org/wiki/Pfister_form), [Witt group](https://en.wikipedia.org/wiki/Witt_group). It says: “The n-fold Pfister forms additively generate the n-th power I<sup>n</sup> of the fundamental ideal of the Witt ring of F.”
+
+**Sources:**
+
+- [A. Pfister, Multiplikative quadratische Formen, Archiv der Mathematik 16 (1965) 363–370](https://doi.org/10.1007/BF01220043)
+- [T. Y. Lam, Introduction to Quadratic Forms over Fields, Graduate Studies in Mathematics 67, American Mathematical Society, 2005](https://doi.org/10.1090/gsm/067)
+
+### Rank and determinant read off the Grothendieck–Witt ring of a finite field as ℤ ⊕ ℤ/2
+
+**Remember:** A formal difference of forms is known once you know what every additive invariant does to it.
+
+*True by definition.* MSC 11E81 (Algebraic theory of quadratic forms; Witt groups and rings), 19G12, 11E04. arXiv math.NT, math.KT. Level 3: graduate.
+
+**Definition.** Isometry classes of nondegenerate symmetric bilinear forms over a field k add by orthogonal sum ⊥ and multiply by tensor product ⊗. The Grothendieck–Witt ring GW(k) is the group completion of this: its elements are formal differences \[q\] − \[q′\], and \[q\] − \[q′\] = \[r\] − \[r′\] when q ⊥ r′ ⊥ s ≅ r ⊥ q′ ⊥ s for some form s. So any invariant that turns ⊥ into addition, such as the rank, extends to a homomorphism on GW(k). We write ⟨a⟩ for the rank one form axy.
+
+**Problem.** Let 𝔽<sub>q</sub> be a finite field with q odd, and let u be a nonsquare in 𝔽<sub>q</sub>. Rank and the square class of the determinant give a group isomorphism GW(𝔽<sub>q</sub>) ≅ ℤ ⊕ ℤ/2, with ⟨1⟩ ↦ (1,0) and ⟨u⟩ ↦ (1,1). As a ring, the element θ = ⟨u⟩ − ⟨1⟩ satisfies 2θ = 0 and θ² = 0.
+
+**How the definition helps.** By definition a homomorphism out of GW(k) only has to be additive on forms (our own). The determinant of q ⊥ r is the product of the determinants, and 𝔽<sub>q</sub><sup>×</sup> modulo squares has two elements, so rank and determinant class give a homomorphism to ℤ ⊕ ℤ/2. It is onto because of ⟨1⟩ and ⟨u⟩. For injectivity the work is the classification of forms over 𝔽<sub>q</sub> by rank and determinant. Its key step is that every c in 𝔽<sub>q</sub> is a sum of two squares: the (q+1)/2 values x² and the (q+1)/2 values c − y² must meet (our own count). So ⟨1,1⟩ represents u, which gives ⟨1,1⟩ ≅ ⟨u,u⟩, and every diagonal form becomes ⟨1,…,1,d⟩ (our own). Then θ² = ⟨u²⟩ − 2⟨u⟩ + ⟨1⟩ = 2⟨1⟩ − 2⟨u⟩ = 0 (our own). We write θ, not ε, because ε usually means −⟨−1⟩ in motivic homotopy theory.
+
+**Wikipedia:** [Witt group](https://en.wikipedia.org/wiki/Witt_group). It says: “The Grothendieck–Witt ring of any finite field of odd characteristic is Z ⊕ Z/2Z with trivial multiplication in the second component.”
+
+**Sources:**
+
+- [T. Y. Lam, Introduction to Quadratic Forms over Fields, Graduate Studies in Mathematics 67, American Mathematical Society, 2005](https://doi.org/10.1090/gsm/067)
+
+### Second residues show that a Witt class over k(t) with no ramification on the affine line is constant
+
+**Remember:** A residue reads off the entries divisible by P; if no point sees any, the form came from k.
+
+*True by definition.* MSC 11E81 (Algebraic theory of quadratic forms; Witt groups and rings), 19G12, 14F42. arXiv math.NT, math.KT. Level 3: graduate.
+
+**Definition.** Let k be a field of characteristic not 2, let W denote the Witt ring of nondegenerate forms modulo hyperbolic planes, and let ⟨a⟩ be the rank one form axy. Let P be a monic irreducible polynomial in k\[t\]. Every nonzero element of k(t) is a square times u or times Pu, where u is a unit at P, meaning that P divides neither its numerator nor its denominator. The second residue ∂<sub>P</sub>: W(k(t)) → W(k\[t\]/P) sends ⟨u⟩ to 0 and ⟨Pu⟩ to ⟨ū⟩, where ū is the value of u in the field k\[t\]/P. A class is unramified at P if its residue at P is 0.
+
+**Problem.** (Milnor) The sequence 0 → W(k) → W(k(t)) → ⊕ W(k\[t\]/P) → 0, where the second map is the sum of all second residues over all monic irreducible P, is split exact. So a class in W(k(t)) that is unramified at every closed point of the affine line comes from W(k). For example, over ℝ(t) the form ⟨t² + 1⟩ has residue ⟨1⟩ ≠ 0 in W(ℂ) at P = t² + 1, so it does not come from W(ℝ), although t² + 1 &gt; 0 for every real t.
+
+**How the definition helps.** The residue is defined so that forms with unit entries have residue 0, so every constant form is unramified by definition, and ⟨P⟩ has residue ⟨1⟩ at P and 0 at every other point; this gives the exactness at the two ends (our own). The work is in two places. First, the residue must not depend on the diagonal form chosen. This follows from Springer's theorem, applied to the completion of k(t) at P: for a complete discretely valued field K with residue field κ of characteristic not 2, W(K) = W(κ) ⊕ ⟨π⟩W(κ). Second, in the proof of his Theorem 5.3, Milnor filters W(k(t)) by the degree of the entries and shows that a class with all residues 0 is constant. In motivic homotopy theory this sequence says that the unramified Witt sheaf does not change from a point to the affine line (our own).
+
+**Wikipedia:** [Witt group](https://en.wikipedia.org/wiki/Witt_group). It says: “This yields W(K) = W(k) ⊕ ⟨π⟩·W(k) identifying W(k) with its image in W(K).”
+
+**Sources:**
+
+- [J. Milnor, Algebraic K-theory and quadratic forms, Inventiones Mathematicae 9 (1970) 318–344](https://doi.org/10.1007/BF01425486)
+- [T. Y. Lam, Introduction to Quadratic Forms over Fields, Graduate Studies in Mathematics 67, American Mathematical Society, 2005](https://doi.org/10.1090/gsm/067)
 
 ### Defining j on elliptic curves makes modular transformations preserve it
 
@@ -21820,6 +21933,26 @@ $$x + y = z$”
 - [H. J. S. Smith, On the orders and genera of quadratic forms containing more than three indeterminates. Second notice, Proc. Roy. Soc. London 16 (1867) 197–208](https://doi.org/10.1098/rspl.1867.0036)
 - [C. L. Siegel, Über die analytische Theorie der quadratischen Formen, Ann. of Math. 36 (1935) 527–606](https://doi.org/10.2307/1968644)
 - [J. H. Conway and N. J. A. Sloane, Low-dimensional lattices. IV. The mass formula, Proc. Roy. Soc. London A 419 (1988)](https://doi.org/10.1098/rspa.1988.0107)
+
+### Pfister forms go to cup products, and the Milnor conjecture makes Iⁿ/Iⁿ⁺¹ equal to Galois cohomology
+
+**Remember:** A Pfister form ⟨⟨a₁,…,aₙ⟩⟩ goes to the cup product (a₁)∪⋯∪(aₙ), and nothing is lost.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11E81 (Algebraic theory of quadratic forms; Witt groups and rings), 19D45, 12G05. arXiv math.KT, math.NT. Level 4: research.
+
+**Definition.** Let F be a field of characteristic not 2, W(F) its Witt ring of nondegenerate forms modulo hyperbolic planes, and I the ideal of even-rank classes. The n-fold Pfister forms ⟨⟨a₁,…,aₙ⟩⟩ = ⟨1,−a₁⟩ ⊗ ⋯ ⊗ ⟨1,−aₙ⟩ generate Iⁿ as a group, so a homomorphism out of Iⁿ/Iⁿ⁺¹ is fixed by its values on them. In Galois cohomology Hⁿ(F, ℤ/2) of the absolute Galois group, each a in F<sup>×</sup> gives a class (a) in degree 1, the character that records how Galois moves √a, and these multiply by cup product.
+
+**Problem.** (Voevodsky; Orlov, Vishik and Voevodsky) For every n ≥ 0 there is an isomorphism eₙ from Iⁿ/Iⁿ⁺¹ to Hⁿ(F, ℤ/2) that sends ⟨⟨a₁,…,aₙ⟩⟩ to (a₁) ∪ ⋯ ∪ (aₙ). Over ℝ both sides are ℤ/2 in every degree: the signature makes Iⁿ(ℝ) equal to 2ⁿℤ, and the group of order 2 has cohomology ℤ/2 in each degree. Over a finite field both sides are 0 for n ≥ 2.
+
+**How the definition helps.** Pfister forms generate Iⁿ, so the formula fixes eₙ, and the theorem only asks that eₙ exist and be one-to-one (our own). The first cases are classical: e₀ is the rank modulo 2, e₁ is the signed discriminant, and Merkurjev proved the case n = 2, where e₂ is the Clifford invariant. The general case passes through Milnor K-theory modulo 2. Voevodsky's proof of the Milnor conjecture identifies K<sub>n</sub><sup>M</sup> (F)/2 with Hⁿ(F, ℤ/2), and Orlov, Vishik and Voevodsky identify K<sub>n</sub><sup>M</sup> (F)/2 with Iⁿ/Iⁿ⁺¹; both proofs use motivic cohomology (our own summary). Orlov, Vishik and Voevodsky worked in characteristic zero; the statement is known in every characteristic other than 2 (our own remark). Over a finite field, W has four elements and I/I² already has two, so I² = 0, and a finite field has cohomological dimension 1 (our own check).
+
+**Wikipedia:** [Pfister form](https://en.wikipedia.org/wiki/Pfister_form), [Milnor conjecture (K-theory)](https://en.wikipedia.org/wiki/Milnor_conjecture_%28K-theory%29). It says: “The other part of the Milnor conjecture, proved by Voevodsky, says that kₙ(F) (and hence Iⁿ/Iⁿ⁺¹) maps isomorphically to the Galois cohomology group Hⁿ(F, F₂).”
+
+**Sources:**
+
+- [D. Orlov, A. Vishik and V. Voevodsky, An exact sequence for K\_\*<sup>M</sup>/2 with applications to quadratic forms, Annals of Mathematics 165 (2007) 1–13](https://doi.org/10.4007/annals.2007.165.1)
+- [V. Voevodsky, Motivic cohomology with ℤ/2-coefficients, Publications Mathématiques de l'IHÉS 98 (2003) 59–104](https://doi.org/10.1007/s10240-003-0010-6)
+- [J. Milnor, Algebraic K-theory and quadratic forms, Inventiones Mathematicae 9 (1970) 318–344](https://doi.org/10.1007/BF01425486)
 
 ### Neatness passes to quotient groups, so a neat Γ makes Γ\\X⁺ a complex manifold
 
@@ -32396,6 +32529,26 @@ $$x + y = z$”
 
 **Sources:** none listed.
 
+### Every Nisnevich cover of a henselian local scheme splits, so its Nisnevich cohomology vanishes
+
+**Remember:** A henselian ring is a point that every Nisnevich cover must hit squarely.
+
+*True by definition. Confidence: medium.* MSC 13J15 (Henselian rings), 14F20. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let R be a local ring with maximal ideal m and residue field k. R is henselian if for every étale R-algebra S and every prime q of S over m with κ(q) = k, there is an R-algebra map τ: S → R with τ<sup>-1</sup>(m) = q. This is a section of R → S through q. Equivalently, Hensel's lemma holds: a simple root in k of a polynomial with coefficients in R lifts to a root in R. Fields, the p-adic integers ℤ<sub>p</sub> and every henselization O<sub>X,x</sub><sup>h</sup> of a local ring of a scheme are henselian.
+
+**Problem.** Let R be a henselian local ring. Every Nisnevich cover of Spec R has a member U<sub>i</sub> with a section Spec R → U<sub>i</sub>. Hence H<sub>Nis</sub><sup>n</sup>(Spec R, F) = 0 for every n &gt; 0 and every sheaf of abelian groups F on the small Nisnevich site of Spec R. For a field this differs from étale cohomology: H<sub>ét</sub><sup>1</sup>(Spec ℚ, ℤ/2) is ℚ<sup>×</sup>/(ℚ<sup>×</sup>)², which is infinite.
+
+**How the definition helps.** By the definition of a Nisnevich cover, some member U<sub>i</sub> has a point u over the closed point with κ(u) = k. An affine open neighbourhood Spec S of u is an étale R-algebra with such a prime, so the definition of henselian gives the section (our own). So every cover of Spec R is refined by the identity, and a section over Spec R of a quotient sheaf lifts to the larger sheaf. Taking sections over Spec R is therefore an exact functor, and an exact functor has no higher derived functors (our own). The work is the equivalence of this definition with Hensel's lemma. The theorem is why the henselian local rings are the points of the Nisnevich topology.
+
+**Wikipedia:** [Henselian ring](https://en.wikipedia.org/wiki/Henselian_ring). It says: “Henselian rings are the local rings with respect to the Nisnevich topology”
+
+**Sources:**
+
+- [Masayoshi Nagata, On the theory of Henselian rings, Nagoya Mathematical Journal 5 (1953) 45–57](https://doi.org/10.1017/S0027763000015439)
+- [Fabien Morel and Vladimir Voevodsky, 𝔸¹-homotopy theory of schemes, Publications Mathématiques de l'IHÉS 90 (1999) 45–143](https://doi.org/10.1007/BF02698831)
+- [The Stacks Project, Lemma 10.153.3 (Tag 04GG), characterizations of henselian local rings](https://stacks.math.columbia.edu/tag/04GG)
+
 ### Henselian as finite algebras split makes finite local extensions henselian
 
 **Remember:** Henselian means every finite algebra splits as a product of local rings.
@@ -34347,6 +34500,25 @@ $$x + y = z$”
 
 - [Siegfried Bosch, Werner Lütkebohmert and Michel Raynaud, Néron Models, §7.6 (1990)](https://doi.org/10.1007/978-3-642-51438-8)
 
+### Defining ℙ¹ by line bundles with two generating sections makes it two affine lines glued along 𝔾ₘ
+
+**Remember:** 𝔸¹ is a function, 𝔾<sub>m</sub> is a unit, ℙ¹ is a line bundle with two sections that never vanish together.
+
+*True by definition. Confidence: medium.* MSC 14A15 (Schemes and morphisms), 14F42. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Treat a scheme Y over a field k as the functor that sends each k-scheme T to the set of maps T → Y. The affine line 𝔸¹ is the functor T ↦ O(T), the ring of global functions on T. The multiplicative group 𝔾<sub>m</sub> is T ↦ O(T)<sup>×</sup>, the invertible functions. The projective line ℙ¹ sends T to the set of triples (L, s<sub>0</sub>, s<sub>1</sub>) up to isomorphism, where L is a line bundle on T and s<sub>0</sub>, s<sub>1</sub> are sections of L that never vanish at the same point.
+
+**Problem.** Let U<sub>0</sub> be the part of ℙ¹ where s<sub>0</sub> vanishes nowhere, and U<sub>1</sub> the part where s<sub>1</sub> vanishes nowhere. Then t = s<sub>1</sub> / s<sub>0</sub> identifies U<sub>0</sub> with 𝔸¹, and u = s<sub>0</sub> / s<sub>1</sub> identifies U<sub>1</sub> with 𝔸¹. Their intersection is 𝔾<sub>m</sub>, which sits in the two affine lines by t and by u = t⁻¹. The two parts cover ℙ¹, so ℙ¹ is two affine lines glued along 𝔾<sub>m</sub>.
+
+**How the definition helps.** If s<sub>0</sub> vanishes nowhere, then s<sub>0</sub> trivializes L, and the triple is determined up to isomorphism by the one function t = s<sub>1</sub> / s<sub>0</sub>. So U<sub>0</sub> is 𝔸¹ by the definition of 𝔸¹ (our own). Both sections vanish nowhere exactly when t is invertible, which is the definition of 𝔾<sub>m</sub> (our own). The cover is the condition that s<sub>0</sub> and s<sub>1</sub> have no common zero: each point of T has an open neighbourhood where one of them has no zero. Motivic homotopy theory uses this square to make ℙ¹ a homotopy pushout of 𝔸¹ ← 𝔾<sub>m</sub> → 𝔸¹, so that ℙ¹ ≃ S¹ ∧ 𝔾<sub>m</sub> once 𝔸¹ is contracted (our own summary of Morel and Voevodsky). The work is to show that this functor is a Zariski sheaf, and that a sheaf covered by open subfunctors that are schemes is a scheme; it is then the usual ℙ¹.
+
+**Wikipedia:** [Functor represented by a scheme](https://en.wikipedia.org/wiki/Functor_represented_by_a_scheme). It says: “to give a morphism from a base variety S to a projective space X = ℙⁿ is equivalent to giving a basepoint-free linear system (or equivalently a line bundle) on S.”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
+
 ### Descent data turn vector spaces over K into vector spaces over L with a semilinear Galois action
 
 **Remember:** A module over the larger ring with an isomorphism between its two extensions to A ⊗ A that satisfies the cocycle condition.
@@ -35435,6 +35607,28 @@ $$x + y = z$”
 
 - [A. Grothendieck and J. Dieudonné, Éléments de géométrie algébrique IV: Étude locale des schémas et des morphismes de schémas, Seconde partie, Publications Mathématiques de l'IHÉS 24 (1965) 5–231](https://doi.org/10.1007/BF02684322)
 
+### Jacobian smoothness makes a smooth pair look like a linear subspace in étale coordinates
+
+**Remember:** Smooth means the differentials of local equations are independent, so they can serve as coordinates.
+
+*True by definition.* MSC 14B25 (Local structure of morphisms in algebraic geometry: étale, flat, etc.), 14F42, 14A15. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let k be a field. A scheme X of finite type over k is smooth of dimension n at a point x if, near x, it is isomorphic to a closed subscheme of the affine space 𝔸<sup>N</sup> cut out by N − n polynomials whose Jacobian matrix of partial derivatives has rank N − n at x. Then the sheaf of differentials of X is locally free of rank n near x. Motivic homotopy theory over k uses the smooth schemes as its test objects.
+
+**Problem.** Let X be smooth of dimension n over a field k, and let Z ⊂ X be a closed subscheme that is smooth of dimension n − c. Then each point z of Z has an open neighbourhood U in X with an étale map φ: U → 𝔸ⁿ such that Z ∩ U is the preimage of the linear subspace 𝔸<sup>n−c</sup> × 0. A map of smooth schemes of the same dimension is étale exactly when it induces an isomorphism on differentials.
+
+**How the definition helps.** Near z the ideal of Z is generated by c functions f<sub>1</sub>, …, f<sub>c</sub> whose differentials are independent along Z, because both schemes are smooth (our own). Choose n − c functions g<sub>1</sub>, …, g<sub>n−c</sub> on X whose differentials restrict to a basis of the differentials of Z at z. Then the n differentials of the g's and the f's form a basis at z, so φ = (g, f) is étale near z, and Z ∩ U is the locus f = 0 (our own). Morel and Voevodsky use this chart first in their proof of homotopy purity. A base-change argument (their Lemma 2.28) then replaces (X, Z) by the zero section of a trivial bundle over Z (our own summary of Antieau and Elmanto, Section 7). The work is the algebraic inverse function theorem: a map of smooth schemes is étale where its differential is an isomorphism.
+
+**Wikipedia:** [Étale morphism](https://en.wikipedia.org/wiki/%C3%89tale_morphism). It says: “a morphism between smooth varieties is étale at a point iff the differential between the corresponding tangent spaces is an isomorphism.”
+
+**Paper or page:** [A primer for unstable motivic homotopy theory](https://arxiv.org/abs/1605.00929). It says: “there is a Zariski cover {Uᵢ → X} and a set of étale morphisms {Uᵢ → 𝔸ⁿ} such that the smooth pair Uᵢ ×<sub>X</sub> Z → Uᵢ is isomorphic to the pullback of the inclusion of a linear subspace 𝔸<sup>n−c</sup> → 𝔸ⁿ”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
+- [B. Antieau and E. Elmanto, A primer for unstable motivic homotopy theory, in Surveys on Recent Developments in Algebraic Geometry, Proc. Sympos. Pure Math. 95, AMS, 2017 (arXiv:1605.00929)](https://doi.org/10.1090/pspum/095/01637)
+
 ### Open immersions are exactly the universally injective étale morphisms
 
 **Remember:** Étale and injective after every base change means an open subscheme.
@@ -35575,6 +35769,25 @@ $$x + y = z$”
 
 - [A. Grothendieck and J. Dieudonné, Éléments de géométrie algébrique IV: Étude locale des schémas et des morphismes de schémas, Quatrième partie, Publications Mathématiques de l'IHÉS 32 (1967) 5–361](https://doi.org/10.1007/BF02732123)
 
+### Étale coordinates give a smooth germ at a rational point the same Nisnevich local ring as 𝔸ⁿ at 0
+
+**Remember:** Move the point by an étale map that keeps its residue field, and the henselian local ring does not change.
+
+*True by definition. Confidence: medium.* MSC 14B25 (Local structure of morphisms in algebraic geometry: étale, flat, etc.), 13J15, 14F42. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let x be a point of a scheme X. An étale neighbourhood of x is an étale map f: U → X with a point u of U such that f(u) = x. An étale map is flat, unramified and locally of finite presentation, like a local diffeomorphism. The Nisnevich topology uses the étale neighbourhoods with trivial residue field extension, those for which the map of residue fields k(x) → k(u) is an isomorphism.
+
+**Problem.** Let X be smooth of dimension n over a field k, and let x be a k-rational point. Then (X, x) and (𝔸ⁿ, 0) have a common étale neighbourhood with trivial residue field extensions. So the henselization of the local ring of X at x, which is the local ring of x in the Nisnevich topology, is isomorphic to the henselization of k\[t<sub>1</sub>, …, t<sub>n</sub>\] at 0. This is the ring of algebraic power series: the series in k\[\[t<sub>1</sub>, …, t<sub>n</sub>\]\] that are algebraic over k\[t<sub>1</sub>, …, t<sub>n</sub>\].
+
+**How the definition helps.** Choose n functions g<sub>1</sub>, …, g<sub>n</sub> near x that vanish at x and whose differentials form a basis at x. Then g = (g<sub>1</sub>, …, g<sub>n</sub>): U → 𝔸ⁿ is étale near x and sends x to 0, and both residue fields are k (our own). The henselization of a local ring at x is the colimit of O(V) over the étale neighbourhoods (V, v) of x with trivial residue field extension. The neighbourhoods that factor through (U, x) are cofinal among those of x and among those of 0 (our own). So the two colimits agree, since (U, x) is a neighbourhood of both points. The work is the existence of the étale coordinates, which needs smoothness and a rational point. The other work is the classical theorem that this henselization is the ring of algebraic power series, over every field (Lafon; see Hauser and Rond).
+
+**Wikipedia:** [Henselian ring](https://en.wikipedia.org/wiki/Henselian_ring), [Nisnevich topology](https://en.wikipedia.org/wiki/Nisnevich_topology). It says: “the Henselization of the ring of polynomials k\[x,y,...\] localized at the point (0,0,...) is the ring of algebraic formal power series (the formal power series satisfying an algebraic equation).”
+
+**Sources:**
+
+- [J. S. Milne, Étale Cohomology, Princeton Mathematical Series 33, Princeton University Press, 1980](https://doi.org/10.1515/9781400883981)
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
+
 ### Flat subschemes with fixed Hilbert polynomial form the Hilbert functor
 
 **Remember:** Classify flat families of closed subschemes with fixed Hilbert polynomial.
@@ -35630,6 +35843,24 @@ $$x + y = z$”
 
 - [Armand Borel, Jean-Pierre Serre, Le théorème de Riemann-Roch, Bulletin de la Société Mathématique de France (1958) 97–136](https://doi.org/10.24033/bsmf.1500)
 
+### Defining c₁ by the zero section makes c₁ of a divisor its class, so powers of the hyperplane class on ℙⁿ are linear subspaces
+
+**Remember:** Pull the zero section back along a section that vanishes on D, and you get D.
+
+*True by definition. Confidence: medium.* MSC 14C17 (Intersection theory, characteristic classes, intersection multiplicities in algebraic geometry), 14F43. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let A be an oriented cohomology theory on smooth schemes over a field k, with pullbacks f<sup>\*</sup> and push-forwards f<sub>\*</sub> along projective morphisms. For a line bundle L on X with zero section s: X → L, the first Chern class is c₁(L) = s<sup>\*</sup> s<sub>\*</sub>(1). The projective bundle formula is the axiom that for a vector bundle E of rank r on X, A\*(ℙ(E)) is a free module over A\*(X) with basis 1, ξ, …, ξ<sup>r−1</sup>, where ξ is the first Chern class of the line bundle O(1).
+
+**Problem.** Let D be a smooth divisor on a smooth k-scheme X, with inclusion i: D → X. Then c₁(O<sub>X</sub>(D)) = i<sub>\*</sub>(1). On ℙⁿ, with ξ = c₁(O(1)), the power ξ<sup>j</sup> is the class of a linear subspace of codimension j, ξ<sup>n+1</sup> = 0, and A\*(ℙⁿ) = A\*(k)\[ξ\]/(ξ<sup>n+1</sup>).
+
+**How the definition helps.** The definition turns the theorem into two axioms. Let p: L → X be the projection and σ a section of O(D) that vanishes exactly on D, to first order. Every section of p is a right inverse of p, and p<sup>\*</sup> is an isomorphism by homotopy invariance, so σ<sup>\*</sup> = s<sup>\*</sup> (our own step). The square formed by σ and s is transverse with fibre product D, so transverse base change gives σ<sup>\*</sup> s<sub>\*</sub>(1) = i<sub>\*</sub>(1) (our own step). On ℙⁿ a hyperplane is the zero set of a section of O(1), so ξ is its class. Hyperplanes in general position meet transversally, and n + 1 of them have empty intersection, so ξ<sup>n+1</sup> = 0 (our own). The work is in the axioms: each theory must prove its own projective bundle formula.
+
+**Wikipedia:** [Chern class](https://en.wikipedia.org/wiki/Chern_class). It says: “If for a Cartier divisor D, we have E ≅ 𝒪<sub>X</sub>(D), then c<sub>t</sub>(E) = 1+Dt.”
+
+**Sources:**
+
+- [M. Levine and F. Morel, Algebraic Cobordism, Springer Monographs in Mathematics, Springer, 2007](https://doi.org/10.1007/3-540-36824-8)
+
 ### Intersection numbers as degrees of line bundles need no moving, and give the exceptional curve self-intersection −1
 
 **Remember:** D·C is the degree of the line bundle 𝒪(D) restricted to the curve C.
@@ -35650,6 +35881,25 @@ $$x + y = z$”
 
 - [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
 - [The Stacks Project, Tag 0BEY (Varieties, Lemma 33.45.12)](https://stacks.math.columbia.edu/tag/0BEY)
+
+### The extended Rees algebra makes X deform to the normal cone of Z over 𝔸¹
+
+**Remember:** Divide the ideal by t: at t = 1 nothing changes, at t = 0 only the graded pieces survive.
+
+*True by definition.* MSC 14C17 (Intersection theory, characteristic classes, intersection multiplicities in algebraic geometry), 14F42, 14A15. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let Z ⊂ X = Spec A be the closed subscheme cut out by an ideal I. The extended Rees algebra is the subring R = A\[t, I t⁻¹\] of A\[t, t⁻¹\]: the finite sums of terms a t<sup>−j</sup> with a in I<sup>j</sup> for j &gt; 0 and a in A for j ≤ 0. The deformation space is D = Spec R, a scheme over the affine line 𝔸¹ = Spec k\[t\]. For a general X the same construction glues over affine opens.
+
+**Problem.** The deformation space D is flat over 𝔸¹. Over t ≠ 0 it is X × 𝔾<sub>m</sub>, and its fibre over t = 0 is the normal cone, the spectrum of the graded ring ⊕ I<sup>j</sup> / I<sup>j+1</sup>. It contains Z × 𝔸¹ as a closed subscheme, which meets the fibre over 0 in the zero section of the normal cone. If Z and X are smooth over a field, the normal cone is the normal bundle.
+
+**How the definition helps.** Every claim is a short computation in R (our own). Inverting t gives A\[t, t⁻¹\], which is X × 𝔾<sub>m</sub>. In degree −j the quotient R/tR is I<sup>j</sup> / I<sup>j+1</sup>, so the fibre at 0 is the normal cone. R lies in A\[t, t⁻¹\], where t is not a zero divisor, so R is torsion free over k\[t\] and hence flat. Sending t to t and killing the terms with j &gt; 0 is a surjective ring map R → (A/I)\[t\], which embeds Z × 𝔸¹ (our own). Motivic homotopy theory uses D to prove homotopy purity, X/(X − Z) ≃ Th(N), the Thom space of the normal bundle N (our own summary of Morel and Voevodsky). There the work is to show that both fibre inclusions into D/(D − Z × 𝔸¹) are 𝔸¹-weak equivalences.
+
+**Wikipedia:** [Normal cone (algebraic geometry)](https://en.wikipedia.org/wiki/Normal_cone_%28algebraic_geometry%29). It says: “This can be deformed to the embedding of X inside the normal cone C<sub>X/Y</sub> (as the zero section)”
+
+**Sources:**
+
+- [W. Fulton, Intersection Theory, 2nd edition, Springer, 1998](https://doi.org/10.1007/978-1-4612-1700-8)
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
 
 ### Virtual classes of zero loci push forward to top Chern classes
 
@@ -36826,6 +37076,26 @@ $$x + y = z$”
 - [T. Ohsawa and K. Takegoshi, On the extension of L² holomorphic functions (1987)](https://doi.org/10.1007/BF01166457)
 - [J.-P. Demailly, L. Ein and R. Lazarsfeld, A subadditivity property of multiplier ideals (2000)](https://www-fourier.univ-grenoble-alpes.fr/~demailly/manuscripts/subaddmult.pdf)
 
+### A Nisnevich cover splits over a finite chain of closed strata
+
+**Remember:** Lift each point with the same residue field, and the lifts spread out over strata.
+
+*True by definition. Confidence: medium.* MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14F42. arXiv math.AG. Level 3: graduate.
+
+**Definition.** An étale map is flat, unramified and locally of finite presentation; it is the algebraic version of a local diffeomorphism. A family of étale maps p<sub>i</sub>: U<sub>i</sub> → X is a Nisnevich cover if every point x of X, closed or not, has a point u in some U<sub>i</sub> with p<sub>i</sub>(u) = x and the same residue field, κ(u) = κ(x). Over ℚ, the maps 𝔸¹ − {4} → 𝔸¹ and 𝔸¹ − 0 → 𝔸¹, x ↦ x², form a Nisnevich cover, since x = 2 lies over the point 4. With 2 in place of 4 they form only an étale cover, since √2 is not rational.
+
+**Problem.** Let X be a Noetherian scheme and {p<sub>i</sub>: U<sub>i</sub> → X} a finite family of étale maps. It is a Nisnevich cover if and only if there is a chain of closed subsets ∅ = Z<sub>n+1</sub> ⊂ Z<sub>n</sub> ⊂ ⋯ ⊂ Z<sub>0</sub> = X such that, for each m, the map from the disjoint union of the sets p<sub>i</sub><sup>−1</sup>(Z<sub>m</sub> − Z<sub>m+1</sub>) to Z<sub>m</sub> − Z<sub>m+1</sub> has a section. Here each stratum has its reduced structure.
+
+**How the definition helps.** A section gives a lift with the same residue field at every point of its stratum, so such a chain gives a Nisnevich cover (our own). For the converse, start at the generic points of X, which are finitely many. At a generic point the lift with the same residue field is a section over that point. An étale map with a section over a point has a section over an open neighbourhood of that point in the reduced scheme (this is Lemma 12.3 of Mazza–Voevodsky–Weibel). Remove these open sets, pull the cover back to the closed complement Z<sub>1</sub>, and repeat; Noetherian induction ends the process (our own). The work is this spreading-out step. The chain lets proofs about Nisnevich covers reduce to one stratum at a time.
+
+**Wikipedia:** [Nisnevich topology](https://en.wikipedia.org/wiki/Nisnevich_topology). It says: “The Nisnevich topology is generated by all finite families of étale morphisms {p<sub>α</sub>: U<sub>α</sub> → X}<sub>α ∈ A</sub> such that there is a finite sequence of finitely presented closed subschemes”
+
+**Sources:**
+
+- [Fabien Morel and Vladimir Voevodsky, 𝔸¹-homotopy theory of schemes, Publications Mathématiques de l'IHÉS 90 (1999) 45–143](https://doi.org/10.1007/BF02698831)
+- [Yevsey A. Nisnevich, The completely decomposed topology on schemes and associated descent spectral sequences in algebraic K-theory, in: Algebraic K-Theory: Connections with Geometry and Topology, NATO ASI Series C 279, Kluwer (1989) 241–342](https://doi.org/10.1007/978-94-009-2399-7_11)
+- [Carlo Mazza, Vladimir Voevodsky and Charles Weibel, Lecture Notes on Motivic Cohomology, Clay Mathematics Monographs 2 (2006)](https://www.claymath.org/library/monographs/cmim02.pdf)
+
 ### Compact direct images sum traces
 
 **Remember:** Push a trace function forward by summing it over each fiber.
@@ -36859,6 +37129,26 @@ $$x + y = z$”
 **Sources:**
 
 - [The Stacks Project, Lemma 59.70.8](https://stacks.math.columbia.edu/tag/095L)
+
+### Elementary distinguished squares give Mayer–Vietoris sequences in Nisnevich cohomology
+
+**Remember:** Change nothing over the closed complement, and the square glues cohomology.
+
+*True by definition. Confidence: medium.* MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14F42. arXiv math.AG. Level 3: graduate.
+
+**Definition.** An elementary distinguished square over a scheme X consists of an open subset U of X and an étale map p: V → X that is an isomorphism over the closed complement Z = X − U. This means that p<sup>−1</sup>(Z) → Z is an isomorphism, with reduced structures. The fourth corner is W = U ×<sub>X</sub> V. A cover of X by two open sets U and V is the special case where p is an open embedding.
+
+**Problem.** Let X be a Noetherian scheme with an elementary distinguished square, and let F be a sheaf of abelian groups on the small Nisnevich site of X. Then there is a long exact sequence 0 → F(X) → F(U) ⊕ F(V) → F(W) → H<sub>Nis</sub><sup>1</sup>(X, F) → ⋯ → H<sub>Nis</sub><sup>n</sup>(X, F) → H<sub>Nis</sub><sup>n</sup>(U, F) ⊕ H<sub>Nis</sub><sup>n</sup>(V, F) → H<sub>Nis</sub><sup>n</sup>(W, F) → H<sub>Nis</sub><sup>n+1</sup>(X, F) → ⋯. For F = 𝔾<sub>m</sub>, the sheaf of units, H<sub>Nis</sub><sup>1</sup> is the Picard group, so line bundles on U and V with isomorphic restrictions to W come from a line bundle on X.
+
+**How the definition helps.** For Y étale over X, let ℤ<sub>Y</sub> be the sheaf of free abelian groups on the maps into Y; maps ℤ<sub>Y</sub> → F are the sections F(Y). The square is chosen so that 0 → ℤ<sub>W</sub> → ℤ<sub>U</sub> ⊕ ℤ<sub>V</sub> → ℤ<sub>X</sub> → 0 is exact (our own). Exactness is checked at the henselizations O<sub>X,x</sub><sup>h</sup>, the points of the Nisnevich topology. If x lies in U, then V and W have the same lifts. If x lies in Z, then Spec O<sub>X,x</sub><sup>h</sup> → X lifts to V in exactly one way, because p is étale and an isomorphism over Z (our own). The long exact sequence of Ext groups, with Ext<sup>n</sup>(ℤ<sub>Y</sub>, F) = H<sub>Nis</sub><sup>n</sup>(Y, F), is the theorem (our own). Voevodsky states the same sequence for every regular cd-structure (Lemma 2.19 of arXiv:0805.4578). The work is the lifting property of henselian rings.
+
+**Wikipedia:** [Nisnevich topology](https://en.wikipedia.org/wiki/Nisnevich_topology). It says: “For the Nisnevich topology, the local rings are Henselian, and a finite cover of a Henselian ring is given by a product of Henselian rings, showing exactness.”
+
+**Sources:**
+
+- [Fabien Morel and Vladimir Voevodsky, 𝔸¹-homotopy theory of schemes, Publications Mathématiques de l'IHÉS 90 (1999) 45–143](https://doi.org/10.1007/BF02698831)
+- [Carlo Mazza, Vladimir Voevodsky and Charles Weibel, Lecture Notes on Motivic Cohomology, Clay Mathematics Monographs 2 (2006)](https://www.claymath.org/library/monographs/cmim02.pdf)
+- [Vladimir Voevodsky, Homotopy theory of simplicial sheaves in completely decomposable topologies, Journal of Pure and Applied Algebra 214 (2010) 1384–1398](https://doi.org/10.1016/j.jpaa.2009.11.004)
 
 ### Galois cohomology as derived invariants equals étale cohomology of a field
 
@@ -36896,6 +37186,42 @@ $$x + y = z$”
 
 - [The Stacks Project Authors, The Stacks Project, Tag 022C (Topologies, Lemma 34.9.7)](https://stacks.math.columbia.edu/tag/022C)
 - [The Stacks Project Authors, The Stacks Project, Tag 023Q (Descent, Lemma 35.13.7)](https://stacks.math.columbia.edu/tag/023Q)
+
+### Neighbourhoods of all points form a Nisnevich cover, so stalks at henselizations detect isomorphisms
+
+**Remember:** One good neighbourhood of each point is already a cover.
+
+*True by definition.* MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14F42. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let X be a smooth scheme over a field k and x a point of X. A Nisnevich neighbourhood of x is an étale map V → X with a point v over x of the same residue field. The stalk x<sup>\*</sup> F of a Nisnevich sheaf F at x is the colimit of F(V) over these neighbourhoods. If F is represented by a scheme of finite type, the stalk is F(Spec O<sub>X,x</sub><sup>h</sup>), where O<sub>X,x</sub><sup>h</sup> is the henselization of the local ring of X at x. The stalk functors are the points of the Nisnevich topology.
+
+**Problem.** A map φ: F → G of Nisnevich sheaves of sets on smooth k-schemes is an isomorphism if and only if, for every smooth X and every point x of X, the map of stalks x<sup>\*</sup> F → x<sup>\*</sup> G is a bijection. For example, the stalk at x of the sheaf of units 𝔾<sub>m</sub> is the group of units of O<sub>X,x</sub><sup>h</sup>.
+
+**How the definition helps.** Suppose that φ is a bijection on stalks, and let s and t in F(U) have the same image in G(U). At each point u of U the germs of s and t agree, so s and t agree on some Nisnevich neighbourhood V<sub>u</sub> of u. The family of all V<sub>u</sub>, one for each point, is a Nisnevich cover by definition, so s = t by the sheaf condition (our own). Surjectivity follows by the same argument with gluing (our own). So the definition of a cover does the work: a cover is exactly a family with a neighbourhood of every point. The remaining work is the identification of the stalks with henselizations.
+
+**Wikipedia:** [A¹ homotopy theory](https://en.wikipedia.org/wiki/A%C2%B9_homotopy_theory). It says: “The collection {x\*} is a conservative family of fibre functors for Shv(Sm<sub>S</sub>)<sub>Nis</sub>.”
+
+**Sources:**
+
+- [Fabien Morel and Vladimir Voevodsky, 𝔸¹-homotopy theory of schemes, Publications Mathématiques de l'IHÉS 90 (1999) 45–143](https://doi.org/10.1007/BF02698831)
+
+### The covers of a site decide its sheaves: over a field, Nisnevich sheaves need no Galois descent
+
+**Remember:** Change the covers and you change which presheaves glue.
+
+*True by definition. Confidence: medium.* MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 18F10. arXiv math.AG, math.CT. Level 3: graduate.
+
+**Definition.** A Grothendieck topology on a category C with fibre products says which families {U<sub>i</sub> → U} are covers. Every isomorphism is a cover, the pullback of a cover is a cover, and covers of the members of a cover together form a cover. A site is a category with a topology. A presheaf F, a contravariant functor from C to sets, is a sheaf if for every cover F(U) is exactly the set of families s<sub>i</sub> in F(U<sub>i</sub>) that agree on each U<sub>i</sub> ×<sub>U</sub> U<sub>j</sub>.
+
+**Problem.** Let k be a field, and let C be the category of étale k-schemes, the finite disjoint unions of Spec L for finite separable extensions L of k. For the Nisnevich topology, a presheaf F on C is a sheaf exactly when F(∅) is a single point and F turns finite disjoint unions into products. So any functor L ↦ F(L) on these fields gives a sheaf. For the étale topology, a sheaf must also satisfy F(L) = F(M)<sup>Gal(M/L)</sup> for every finite Galois extension M of L.
+
+**How the definition helps.** The sheaf condition depends only on the covers, so the theorem is a list of the covers (our own). A Nisnevich cover of Spec L has a member with a point of residue field L, so it contains a copy of Spec L that maps isomorphically to it. The cover then contains the identity map, and every presheaf satisfies its condition (our own). Covers of a disjoint union by its pieces give the product rule (our own). The étale topology also allows Spec M → Spec L, and M ⊗<sub>L</sub> M is a product of copies of M indexed by Gal(M/L), so its condition is Galois invariance (our own). The work moves into Grothendieck's theorem that étale sheaves on Spec k are the sets with a continuous Galois action.
+
+**Wikipedia:** [Grothendieck topology](https://en.wikipedia.org/wiki/Grothendieck_topology). It says: “A complete understanding of some questions may require examining a scheme using several different topologies.”
+
+**Sources:**
+
+- [M. Artin, A. Grothendieck and J.-L. Verdier, Théorie des topos et cohomologie étale des schémas (SGA 4), Tome 1, Lecture Notes in Mathematics 269, Springer, 1972](https://doi.org/10.1007/BFb0081551)
 
 ### The Nisnevich topology sits between the Zariski and étale topologies
 
@@ -37221,6 +37547,24 @@ $$x + y = z$”
 
 - [Carlo Mazza, Vladimir Voevodsky and Charles Weibel, Lecture Notes on Motivic Cohomology (2006)](https://www.claymath.org/library/monographs/cmim02.pdf)
 
+### Defining ℤ(1) from 𝔾ₘ makes the reduced motive of ℙ¹ equal to ℤ(1)\[2\]
+
+**Remember:** Two lines glued along 𝔾<sub>m</sub> give ℙ¹, and the gluing shifts the Tate motive by one.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14C15. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let k be a perfect field, and work in Voevodsky's category of effective motives. The point 1 and the structure map split the motive of 𝔾<sub>m</sub> = 𝔸¹ − 0 as M(𝔾<sub>m</sub>) = ℤ ⊕ M̃(𝔾<sub>m</sub>), where ℤ = M(Spec k) and M̃(𝔾<sub>m</sub>) is the reduced motive. The Tate motive is ℤ(1) = M̃(𝔾<sub>m</sub>)\[−1\], so that M(𝔾<sub>m</sub>) = ℤ ⊕ ℤ(1)\[1\]. Here \[1\] is the shift of the triangulated category, and ℤ(n) is the nth tensor power of ℤ(1).
+
+**Problem.** The motive of the projective line is M(ℙ¹) ≅ ℤ ⊕ ℤ(1)\[2\]. So the definition of ℤ(1) from 𝔾<sub>m</sub> agrees with the definition from ℙ¹, which takes the reduced motive of ℙ¹ shifted by −2. With motivic cohomology H<sup>p,q</sup>(X) = Hom(M(X), ℤ(q)\[p\]) of degree p and weight q, this matches H<sup>2,1</sup>(ℙ¹) = Pic(ℙ¹) = ℤ.
+
+**How the definition helps.** Cover ℙ¹ by the affine lines U₀ = ℙ¹ − ∞ and U∞ = ℙ¹ − 0, which meet in 𝔾<sub>m</sub>. Mayer–Vietoris gives an exact triangle M(𝔾<sub>m</sub>) → M(U₀) ⊕ M(U∞) → M(ℙ¹) → M(𝔾<sub>m</sub>)\[1\] (our own). Homotopy invariance makes M(U₀) = M(U∞) = ℤ. On the summand ℤ of M(𝔾<sub>m</sub>) the first map is the diagonal. On ℤ(1)\[1\] it is zero, because the reduced motive of 𝔸¹ is zero, so each inclusion of 𝔾<sub>m</sub> kills the reduced part (our own). So the third term is ℤ ⊕ ℤ(1)\[2\] (our own). The work is in the Mayer–Vietoris triangle and in homotopy invariance, the two relations built into the category of motives (our own).
+
+**Wikipedia:** [Motive (algebraic geometry)](https://en.wikipedia.org/wiki/Motive_%28algebraic_geometry%29). It says: “the Tate object ℤ(1), which in Voevodsky's setting is the complex ℙ¹ → pt shifted by –2”
+
+**Sources:**
+
+- [V. Voevodsky, Triangulated categories of motives over a field, in Cycles, Transfers, and Motivic Homology Theories, Annals of Mathematics Studies 143, Princeton University Press, 2000](https://doi.org/10.1515/9781400837120.188)
+
 ### Derived coefficients retain roots of unity
 
 **Remember:** Derived reduction modulo n keeps what multiplication by n kills.
@@ -37238,6 +37582,25 @@ $$x + y = z$”
 **Sources:**
 
 - [Carlo Mazza, Vladimir Voevodsky and Charles Weibel, Lecture Notes on Motivic Cohomology (2006)](https://www.claymath.org/library/monographs/cmim02.pdf)
+
+### Finiteness over the source lets finite correspondences compose without a moving lemma
+
+**Remember:** A cycle that is finite over its source can always be pushed through another one.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14C17. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let X and Y be smooth schemes over a field k, with X connected. An elementary correspondence from X to Y is an integral closed subscheme of X × Y whose projection to X is finite and surjective. A finite correspondence is an integer combination of elementary ones. The graph of a morphism f: X → Y is an example. A closed point of Y is an elementary correspondence from Spec k to Y, so the finite correspondences from Spec k to Y are the zero-cycles on Y.
+
+**Problem.** Let X, Y and Z be smooth over k. Let α be a finite correspondence from X to Y and β one from Y to Z. Then α × Z and X × β meet properly in X × Y × Z, and the pushforward of their intersection product to X × Z is a finite correspondence β ∘ α. This composition is associative. So smooth schemes and finite correspondences form an additive category, and graphs make it contain the category of smooth schemes.
+
+**How the definition helps.** Take α = V and β = W elementary. The intersection of V × Z and X × W is V ×<sub>Y</sub> W. It is finite over X, because V is finite over X and W is finite over Y (our own). In the smooth scheme X × Y × Z every component of the intersection has at least the expected dimension, which is dim X. Finiteness over X gives at most dim X. So the intersection is proper, each component maps onto a component of X, and so does its image in X × Z (our own). Chow correspondences between projective varieties can meet badly and need a moving lemma. Finite ones never do (our own). The work left is the intersection multiplicities and the associativity, which come from intersection theory (our own).
+
+**Wikipedia:** [Presheaf with transfers](https://en.wikipedia.org/wiki/Presheaf_with_transfers). It says: “there is a faithful functor Sm → Cor that sends an object to itself and a morphism f: X → Y to the graph of f”
+
+**Sources:**
+
+- [V. Voevodsky, Triangulated categories of motives over a field, in Cycles, Transfers, and Motivic Homology Theories, Annals of Mathematics Studies 143, Princeton University Press, 2000](https://doi.org/10.1515/9781400837120.188)
+- [A. Suslin and V. Voevodsky, Singular homology of abstract algebraic varieties, Inventiones Mathematicae 123 (1996) 61–94](https://doi.org/10.1007/BF01232367)
 
 ### Nisnevich squares give motivic excision
 
@@ -37257,6 +37620,45 @@ $$x + y = z$”
 
 - [Carlo Mazza, Vladimir Voevodsky and Charles Weibel, Lecture Notes on Motivic Cohomology (2006)](https://www.claymath.org/library/monographs/cmim02.pdf)
 
+### Over a field, naive 𝔸¹-homotopy classes of invertible matrices are counted by the determinant
+
+**Remember:** Elementary matrices slide to the identity along a line, and the determinant cannot move.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 20G15. arXiv math.AG, math.KT. Level 3: graduate.
+
+**Definition.** Two morphisms f, g: X → Y of schemes are elementarily 𝔸¹-homotopic if there is a morphism H: X × 𝔸¹ → Y with H(x,0) = f(x) and H(x,1) = g(x). Naive 𝔸¹-homotopy is the equivalence relation that this generates. For X = Spec F with F a field and Y = GLₙ, a homotopy is a matrix H(t) in GLₙ(F\[t\]) with H(0) = a and H(1) = b.
+
+**Problem.** Let F be a field and n ≥ 1. The determinant gives a bijection from the naive 𝔸¹-homotopy classes of matrices in GLₙ(F) to F<sup>×</sup>. In particular every matrix in SLₙ(F) is naively homotopic to the identity, by one elementary homotopy.
+
+**How the definition helps.** Along any homotopy H(t) the determinant is a unit of F\[t\], and the only units of F\[t\] are the nonzero constants. So the determinant is constant along homotopies (our own). The diagonal matrix with entries c, 1, …, 1 has determinant c, so every value occurs. If det a = det b, then row reduction writes b = e₁⋯e<sub>r</sub> a with elementary matrices eᵢ = 1 + λᵢE, where E has a single entry 1 off the diagonal. The path H(t) = e₁(t)⋯e<sub>r</sub>(t) a with eᵢ(t) = 1 + tλᵢE joins a to b (our own). The work moves to bigger rings and to H(k). Over a ring R the elementary matrices can fail to generate SLₙ(R). Asok, Hoyois and Wendt show that, for a smooth affine scheme X over an infinite field, naive classes of maps from X to a homogeneous space G/P of an isotropic reductive group G are exactly the maps in H(k). Projective spaces are examples.
+
+**Wikipedia:** [Special linear group](https://en.wikipedia.org/wiki/Special_linear_group). It says: “the special linear group over a field or a Euclidean domain is generated by transvections”
+
+**Paper or page:** [Affine representability results in A<sup>1-homotopy</sup> theory II: principal bundles and homogeneous spaces](https://arxiv.org/abs/1507.08020). It says: “Putting these ingredients together, we deduce representability theorems for generically trivial torsors under isotropic reductive groups and for associated homogeneous spaces in 𝔸¹–homotopy theory.”
+
+**Sources:**
+
+- [A. Asok, M. Hoyois and M. Wendt, Affine representability results in 𝔸¹-homotopy theory, II: Principal bundles and homogeneous spaces, Geom. Topol. 22 (2018)](https://doi.org/10.2140/gt.2018.22.1181)
+
+### Scaling the fibres makes every vector bundle projection invisible to 𝔸¹-invariant presheaves
+
+**Remember:** Shrink every vector to zero along the affine line.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14J60. arXiv math.AG, math.KT. Level 3: graduate.
+
+**Definition.** A vector bundle of rank r on a scheme X is a map p: E → X with an open cover of X by sets U such that the part of E over U is isomorphic to U × 𝔸<sup>r</sup> over U, and on each overlap the change of trivialization is an invertible r × r matrix of functions. The changes are linear, so two structures are defined on all of E: the zero section s: X → E, and scalar multiplication 𝔸¹ × E → E.
+
+**Problem.** Let k be a field, and let F be a presheaf on smooth k-schemes that is 𝔸¹-invariant: the projection induces a bijection F(Y) → F(Y × 𝔸¹) for every smooth Y. Then for every vector bundle p: E → X over a smooth X, the pullback along p is a bijection F(X) → F(E), with inverse the pullback along s. For example, Bloch proved that his higher Chow groups are 𝔸¹-invariant on quasi-projective schemes, so those of E and X agree. Also p is an 𝔸¹-weak equivalence in motivic homotopy theory.
+
+**How the definition helps.** For a map g, write g\* for the pullback on F. The map h(v, t) = t·v from E × 𝔸¹ to E is defined on all of E because the changes of trivialization are linear (our own). At t = 1 it is the identity of E, and at t = 0 it is s∘p. The inclusions i₀ and i₁ of E into E × 𝔸¹ at t = 0 and t = 1 are sections of the projection, which induces a bijection on F, so i₀\* = i₁\* (our own). Then (s∘p)\* = i₀\*h\* = i₁\*h\* = id, and p∘s = id gives s\*p\* = id (our own). The bundle need not be trivial: only the global scaling map is used. The work is the 𝔸¹-invariance of F itself, a real theorem for higher Chow groups, for the K-theory of regular schemes and for motivic cohomology.
+
+**Wikipedia:** [Bloch's higher Chow group](https://en.wikipedia.org/wiki/Bloch%27s_higher_Chow_group). It says: “If E → X is an algebraic vector bundle, then there is the homotopy equivalence CH\*(X,n) ≅ CH\*(E,n)”
+
+**Sources:**
+
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
+- [S. Bloch, Algebraic cycles and higher K-theory, Adv. Math. 61 (1986), 267–304](https://doi.org/10.1016/0001-8708(86)90081-2)
+
 ### The diagonal gives cup products
 
 **Remember:** Tensor the classes, then pull them back along the diagonal.
@@ -37275,6 +37677,24 @@ $$x + y = z$”
 
 - [Carlo Mazza, Vladimir Voevodsky and Charles Weibel, Lecture Notes on Motivic Cohomology (2006)](https://www.claymath.org/library/monographs/cmim02.pdf)
 
+### Transfers make restriction to a degree d extension and back equal to multiplication by d
+
+**Remember:** Go up to L and come back down, and you have multiplied by the degree.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 19E15. arXiv math.AG, math.KT. Level 3: graduate.
+
+**Definition.** A presheaf with transfers over a field k is a contravariant additive functor F from the category of smooth schemes over k with finite correspondences as maps to abelian groups. So F gives a group F(X) for each smooth X and a map F(α): F(Y) → F(X) for each finite correspondence α from X to Y, not only for each morphism X → Y. A finite correspondence from X to Y is an integer combination of integral closed subschemes of X × Y that are finite and surjective over a component of X. Example: the units O<sup>×</sup>, where the map along a finite correspondence is the norm.
+
+**Problem.** Let L/k be a finite separable field extension of degree d, and F a presheaf with transfers over k. Then restriction F(k) → F(L) followed by the transfer F(L) → F(k) is multiplication by d. So every element of F(k) that becomes zero in F(L) is killed by d. For the units this is the rule N<sub>L/k</sub>(a) = a<sup>d</sup> for a in k<sup>×</sup>.
+
+**How the definition helps.** Let f: Spec L → Spec k. The scheme Spec L, read inside Spec k × Spec L, is finite and surjective over Spec k. So it is a finite correspondence fᵗ from Spec k to Spec L, the transpose of f (our own). The composite f ∘ fᵗ is a finite correspondence from Spec k to itself. It is the integer d, the degree of Spec L over Spec k (our own). Since F is a functor, F(fᵗ) ∘ F(f) = F(f ∘ fᵗ) = d. No property of F beyond functoriality is used. The work is in the category of finite correspondences: composition must be well defined and associative (our own). Separability makes Spec L smooth over k, so it is an object of that category (our own).
+
+**Wikipedia:** [Presheaf with transfers](https://en.wikipedia.org/wiki/Presheaf_with_transfers). It says: “it can be viewed as a presheaf on the category with extra maps F(Y) → F(X), not coming from morphisms of schemes but also from finite correspondences from X to Y”
+
+**Sources:**
+
+- [V. Voevodsky, Cohomological theory of presheaves with transfers, in Cycles, Transfers, and Motivic Homology Theories, Annals of Mathematics Studies 143, Princeton University Press, 2000](https://doi.org/10.1515/9781400837120.87)
+
 ### Weight one gives units and line bundles
 
 **Remember:** Weight one shifts the units sheaf up one degree.
@@ -37292,6 +37712,24 @@ $$x + y = z$”
 **Sources:**
 
 - [Carlo Mazza, Vladimir Voevodsky and Charles Weibel, Lecture Notes on Motivic Cohomology (2006)](https://www.claymath.org/library/monographs/cmim02.pdf)
+
+### 𝔸¹-invariance makes naively homotopic maps act the same way
+
+**Remember:** If a presheaf cannot tell X × 𝔸¹ from X, it cannot tell the two ends of a homotopy apart.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 19E08. arXiv math.AG, math.KT. Level 3: graduate.
+
+**Definition.** Let k be a field and let Sm<sub>k</sub> be the category of smooth schemes of finite type over k. A presheaf F on Sm<sub>k</sub> gives a set or group F(X) for each X and a map F(f): F(Y) → F(X) for each morphism f: X → Y. F is 𝔸¹-invariant if, for every smooth X, the projection p: X × 𝔸¹ → X induces a bijection F(X) → F(X × 𝔸¹).
+
+**Problem.** Let F be 𝔸¹-invariant, and let f, g: X → Y be joined by H: X × 𝔸¹ → Y with H(x,0) = f(x) and H(x,1) = g(x). Then F(f) = F(g). For example, K₀ is 𝔸¹-invariant on smooth k-schemes, so for a vector bundle E on X × 𝔸¹ with X smooth, the fibres E₀ and E₁ over X × 0 and X × 1 have the same class in K₀(X).
+
+**How the definition helps.** Let i₀ and i₁ be the inclusions of X as X × 0 and X × 1. Both satisfy p ∘ iₜ = id, so F(i₀) and F(i₁) are both left inverses of the bijection F(p). So both equal its inverse, and F(f) = F(i₀)F(H) = F(i₁)F(H) = F(g) (our own). The proof uses no property of F except the definition. The work goes into showing that a given presheaf is 𝔸¹-invariant. For K₀ this is Quillen's homotopy invariance for regular schemes, where K₀ agrees with the group of coherent sheaves (our own). The units O(X)<sup>×</sup> are 𝔸¹-invariant on reduced schemes, but on k\[ε\]/(ε²) the polynomial 1 + εt is a new unit (our own).
+
+**Wikipedia:** [Presheaf with transfers](https://en.wikipedia.org/wiki/Presheaf_with_transfers). It says: “A presheaf with transfers F is homotopy invariant if the projection morphism p:X×𝔸¹ → X induces an isomorphism p\*:F(X) → F(X×𝔸¹) for every smooth scheme X.”
+
+**Sources:**
+
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
 
 ### Extra terms force holomorphic flatness
 
@@ -38754,6 +39192,24 @@ $$”
 
 - [M. Demazure, Lectures on p-divisible groups, Lecture Notes in Mathematics 302, Springer, 1972](https://doi.org/10.1007/BFb0060741)
 - [Yu. I. Manin, The theory of commutative formal groups over fields of finite characteristic, Russian Math. Surveys 18 (1963)](https://doi.org/10.1070/RM1963v018n06ABEH001142)
+
+### In K₀ the first Chern class of a tensor product follows the multiplicative formal group law, not the additive one
+
+**Remember:** Chow adds first Chern classes; K₀ adds them and subtracts their product.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14L05 (Formal groups, p-divisible groups), 19E08, 14C15. arXiv math.AG, math.KT. Level 3: graduate.
+
+**Definition.** A formal group law over a commutative ring R is a power series F(x,y) = x + y + (terms of degree at least 2) with coefficients in R, such that F(x,y) = F(y,x) and F(x,F(y,z)) = F(F(x,y),z). The additive law is x + y. For an element β of R, the multiplicative law is x + y − βxy. A theory with a first Chern class c follows the law F if c(L ⊗ M) = F(c(L), c(M)) for all line bundles L and M.
+
+**Problem.** Let X be a smooth quasi-projective variety over a field, and let K₀(X) be its Grothendieck group of vector bundles. Put c(L) = 1 − \[L<sup>∨</sup>\] for a line bundle L, where L<sup>∨</sup> is the dual bundle. Then c(L ⊗ M) = c(L) + c(M) − c(L)c(M), the multiplicative law with β = 1. The Chow ring follows the additive law, and no change of variable with integer coefficients turns one law into the other.
+
+**How the definition helps.** The definition reduces the theorem to one line. The dual of L ⊗ M is L<sup>∨</sup> ⊗ M<sup>∨</sup>, and the tensor product of bundles is the product in K₀. With u = c(L) and v = c(M), the class \[L<sup>∨</sup> ⊗ M<sup>∨</sup>\] is (1 − u)(1 − v), so c(L ⊗ M) = u + v − uv (our own computation). The substitution x ↦ −x turns this law into x + y + xy. Modulo a prime p the two laws have different heights, 1 and infinity, so they are not isomorphic over ℤ (our own argument). The work is elsewhere: one must show that this c is a first Chern class in the sense of oriented theories, which rests on the projective bundle formula for K₀ (our own).
+
+**Wikipedia:** [Formal group law](https://en.wikipedia.org/wiki/Formal_group_law). It says: “Over general commutative rings R there is no such homomorphism as defining it requires non-integral rational numbers, and the additive and multiplicative formal groups are usually not isomorphic.”
+
+**Sources:**
+
+- [M. Levine and F. Morel, Algebraic Cobordism, Springer Monographs in Mathematics, Springer, 2007](https://doi.org/10.1007/3-540-36824-8)
 
 ### The Lazard ring carries the universal formal group law by definition
 
@@ -40676,6 +41132,25 @@ $$”
 
 - [David Holmes, Rosa Schwarz, Logarithmic intersections of double ramification cycles, arXiv:2104.11450 (2021)](https://arxiv.org/abs/2104.11450v1)
 
+### Maps between motives of smooth projective varieties are Chow correspondences
+
+**Remember:** Duality turns a map M(X) → M(Y) into a cycle on X × Y.
+
+*True by definition. Confidence: medium.* MSC 14C15 ((Equivariant) Chow groups and rings; motives), 14F42. arXiv math.AG. Level 4: research.
+
+**Definition.** Let k be a perfect field of characteristic zero. A Chow correspondence from a smooth projective variety X to a smooth projective Y of dimension d is an element of CH<sup>d</sup>(X × Y). These compose by the usual intersection formula. An effective Chow motive is a smooth projective X together with an idempotent correspondence from X to itself. Voevodsky's functor sends X to its motive M(X) in the category DM<sup>eff</sup>(k) of effective motives.
+
+**Problem.** For smooth projective X and Y with dim Y = d, Hom(M(X), M(Y)) ≅ CH<sup>d</sup>(X × Y), and composition of maps matches composition of correspondences. So effective Chow motives form a full subcategory of DM<sup>eff</sup>(k). For a finite Galois extension L/k with group G, the endomorphisms of M(Spec L) form a ring isomorphic to the group ring ℤ\[G\].
+
+**How the definition helps.** In the stable category of motives, which cancellation identifies with DM<sup>eff</sup>(k) on effective objects, the dual of M(Y) is M(Y)(−d)\[−2d\]. So Hom(M(X), M(Y)) = H<sup>2d,d</sup>(X × Y), motivic cohomology of degree 2d and weight d (our own). By the comparison with Chow groups this is CH<sup>d</sup>(X × Y) (our own). For X = Y = Spec L, the scheme Spec L × Spec L is a disjoint union of copies of Spec L, one for each element of G. So CH⁰ is free on G, and composition is composition in G (our own). The work is in duality for smooth projective varieties and in the comparison of H<sup>2d,d</sup> with Chow groups. Duality needs resolution of singularities, so we state the result in characteristic zero (our own).
+
+**Wikipedia:** [Motive (algebraic geometry)](https://en.wikipedia.org/wiki/Motive_%28algebraic_geometry%29). It says: “The category contains Chow motives as a full subcategory and gives the "right" motivic cohomology.”
+
+**Sources:**
+
+- [V. Voevodsky, Triangulated categories of motives over a field, in Cycles, Transfers, and Motivic Homology Theories, Annals of Mathematics Studies 143, Princeton University Press, 2000](https://doi.org/10.1515/9781400837120.188)
+- [C. Mazza, V. Voevodsky and C. Weibel, Lecture notes on motivic cohomology, Clay Mathematics Monographs 2, American Mathematical Society, 2006](https://www.claymath.org/library/monographs/cmim02.pdf)
+
 ### Numerical equivalence makes the category of motives semisimple
 
 **Remember:** Numerically equivalent cycles have identical intersection degrees against every complementary cycle.
@@ -40711,6 +41186,26 @@ $$”
 **Sources:**
 
 - [Samir Canning, Sam Molcho, Dragos Oprea, Rahul Pandharipande, Tautological projection for cycles on the moduli space of abelian varieties, arXiv:2401.15768 (2025)](https://arxiv.org/abs/2401.15768v4)
+
+### Algebraic cobordism turns a map of varieties into a class supported on smaller subvarieties, which gives Rost's degree formula
+
+**Remember:** Away from smaller subvarieties, Y is deg(f) copies of X.
+
+*True by definition. Confidence: medium.* MSC 14C17 (Intersection theory, characteristic classes, intersection multiplicities in algebraic geometry), 11E04, 14F43. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let X be a smooth projective variety of dimension d over a field k. Its Milnor number s<sub>d</sub> (X) is the degree of the class t₁<sup>d</sup> + ⋯ + t<sub>m</sub><sup>d</sup>, where the t<sub>i</sub> are the Chern roots of the tangent bundle. If d = p<sup>n</sup> − 1 for a prime p and n ≥ 1, then p divides s<sub>d</sub> (X), and one sets η<sub>p</sub> (X) = s<sub>d</sub> (X)/p. Let I(X) be the ideal of ℤ generated by the degrees \[k(x) : k\] of the closed points x of X.
+
+**Problem.** Let k have characteristic zero, p a prime and d = p<sup>n</sup> − 1 with n ≥ 1. Let f: Y → X be a morphism of smooth projective k-varieties of dimension d, with X irreducible. Then η<sub>p</sub> (Y) ≡ deg(f)·η<sub>p</sub> (X) modulo I(X) (Rost's degree formula). For p = 2 it also holds without the condition on the characteristic: Rost and Merkurjev proved it in characteristic not 2, and Haution in every characteristic. For example, the real conic X: x² + y² + z² = 0 has η₂(X) = 1 and I(X) = 2ℤ, because every closed point has residue field ℂ.
+
+**How the definition helps.** The definition of Ω\* by classes of maps makes the key step a localization argument (our own summary of Levine and Morel). Over the generic point of X, \[Y → X\] is deg(f) times \[X → X\]. So their difference comes from proper closed subsets, and pushing to a point gives \[Y\] − deg(f)\[X\] = ∑ a<sub>i</sub>\[Z<sub>i</sub>\] in L. Here each Z<sub>i</sub> maps to X and has dimension less than d, and a<sub>i</sub> has positive degree. The number s<sub>d</sub> vanishes on products of varieties of positive dimension. So only the Z<sub>i</sub> that are points survive, each giving s<sub>d</sub> (a<sub>i</sub>) times a multiple of a degree \[k(x) : k\]. Since p divides s<sub>d</sub> on L<sub>d</sub>, dividing by p gives the formula (our own). Rost and Merkurjev proved it earlier with cohomology operations; this proof needs resolution of singularities.
+
+**Paper or page:** [Involutions of varieties and Rost's degree formula](https://arxiv.org/abs/1403.3604). It says: “Specialising to the exchange involution of the square of a complete variety, we obtain Rost's degree formula in arbitrary characteristic (this formula was proved by Rost/Merkurjev in characteristic not two).”
+
+**Sources:**
+
+- [A. Merkurjev, Steenrod operations and degree formulas, Journal für die reine und angewandte Mathematik 565 (2003)](https://doi.org/10.1515/crll.2003.098)
+- [M. Levine and F. Morel, Algebraic Cobordism, Springer Monographs in Mathematics, Springer, 2007](https://doi.org/10.1007/3-540-36824-8)
+- [O. Haution, Involutions of varieties and Rost's degree formula, Journal für die reine und angewandte Mathematik 745 (2018) 231–252](https://doi.org/10.1515/crelle-2016-0003)
 
 ### Shifts change Bott–Chern signs
 
@@ -40748,6 +41243,26 @@ $$”
 
 - [Maxim Kontsevich, Enumeration of rational curves via torus actions, in: The moduli space of curves, Progr. Math. 129 (1995), arXiv:hep-th/9405035](https://arxiv.org/abs/hep-th/9405035)
 - [Kai Behrend, Barbara Fantechi, The intrinsic normal cone, Invent. Math. 128 (1997) 45–88, arXiv:alg-geom/9601010](https://arxiv.org/abs/alg-geom/9601010)
+
+### Twisting a Chow–Witt group by the square of a line bundle changes nothing
+
+**Remember:** A unit acts on the twist by ⟨u⟩, and ⟨u²⟩ = ⟨1⟩, so squares act trivially.
+
+*True by definition. Confidence: medium.* MSC 14C17 (Intersection theory, characteristic classes, intersection multiplicities in algebraic geometry), 14F42, 19D45. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let k be a perfect field of characteristic not 2 and X a smooth variety over k. Milnor–Witt K-theory K<sub>n</sub><sup>MW</sup> (F) of a field F is a graded ring whose degree 0 part is the Grothendieck–Witt ring GW(F) of symmetric bilinear forms; a unit u of F acts on it through the rank one form ⟨u⟩. For a line V over F, the twisted group K<sub>n</sub><sup>MW</sup> (F, V) is K<sub>n</sub><sup>MW</sup> (F) ⊗ ℤ\[V − 0\] over the group ring ℤ\[F<sup>×</sup>\]. For a line bundle L on X, the Rost–Schmid complex has in degree i the sum, over the points x of X of codimension i, of K<sub>n−i</sub><sup>MW</sup> (k(x), ω<sub>x</sub> ⊗ L<sub>x</sub>). Here ω<sub>x</sub> is the dual of the top exterior power of 𝔪<sub>x</sub>/𝔪<sub>x</sub>², and the maps are residue maps. The Chow–Witt group CH̃ⁿ(X, L) is the cohomology of the complex for K<sub>n</sub><sup>MW</sup> in degree n.
+
+**Problem.** For line bundles L and M on X, CH̃ⁿ(X, L ⊗ M ⊗ M) ≅ CH̃ⁿ(X, L). So the twist matters only through the class of L in Pic(X)/2. For example, CH̃⁰(Spec k) = GW(k), and the canonical bundle of ℙⁿ is O(−n−1), which is a square when n is odd. So for odd n, the push-forward to a point, defined on CH̃ⁿ(ℙⁿ, ω), gives after this isomorphism a degree map from the untwisted group CH̃ⁿ(ℙⁿ) to GW(k). The map depends on the chosen isomorphism of ω with M ⊗ M, up to a unit ⟨u⟩.
+
+**How the definition helps.** In the definition a unit u acts on the twist through ⟨u⟩, and ⟨u²⟩ = ⟨1⟩, because u²x² is a square times x² (our own). Choose a local generator m of M and send l to l ⊗ m ⊗ m. If m is replaced by um, the map changes by u², which acts trivially, so the local maps agree and give an isomorphism of groups in each degree. That these maps commute with the residue maps is the standard compatibility of the twist (our own). So the theorem is a check on generators. The work went into the residue maps: Rost, Schmid and Morel had to build them so that they do not depend on choices and so that their composite is zero. The twist by ω<sub>x</sub> is what makes the residues independent of the choice of uniformizer (our own). The push-forward along a proper map, twisted by the relative canonical bundle, is a further theorem of Fasel, with the same hypotheses on k. Fasel also computes CH̃ⁿ(ℙⁿ) = GW(k) for odd n.
+
+**Paper or page:** [Lectures on Chow-Witt groups](https://arxiv.org/abs/1911.08152). It says: “In these lectures, we provide a toolkit to work with Chow-Witt groups, and more generally with the homology and cohomology of the Rost-Schmid complex associated to Milnor-Witt K-theory.”
+
+**Sources:**
+
+- [J. Fasel, Groupes de Chow–Witt, Mémoires de la Société Mathématique de France (N.S.), no. 113 (2008)](https://doi.org/10.24033/msmf.425)
+- [J. Barge and F. Morel, Groupe de Chow des cycles orientés et classe d'Euler des fibrés vectoriels, Comptes Rendus de l'Académie des Sciences, Série I 330 (2000) 287–290](https://doi.org/10.1016/S0764-4442(00)00158-0)
+- [F. Morel, 𝔸¹-Algebraic Topology over a Field, Lecture Notes in Mathematics 2052, Springer, 2012](https://doi.org/10.1007/978-3-642-29514-0)
 
 ### Normalized cycles let regulator cuts vary
 
@@ -41841,6 +42356,27 @@ $$”
 
 - [Shusuke Otabe, On the mod p unramified cohomology of varieties having universally trivial Chow group of zero-cycles, arXiv:2010.03808 (2022)](https://arxiv.org/abs/2010.03808v3)
 
+### cdh descent for homotopy K-theory computes the node from a line and two points
+
+**Remember:** Resolve the singular point, and remember what lay over it.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 19E08, 19D35. arXiv math.KT, math.AG. Level 4: research.
+
+**Definition.** An abstract blow-up square is a cartesian square with a closed embedding Z → X and a proper map p: X′ → X that is an isomorphism over X − Z (with reduced structures); its fourth corner is E = p<sup>-1</sup>(Z). The cdh topology on schemes of finite type over a base is generated by Nisnevich covers and by the families {X′ → X, Z → X} from these squares. Example: for the nodal curve C: y² = x²(x + 1) over a field of characteristic not 2, the map 𝔸¹ → C, t ↦ (t² − 1, t(t² − 1)), is an isomorphism away from the node, and the two points t = ±1 lie over it.
+
+**Problem.** Weibel's homotopy K-theory KH, the homotopy-invariant version of K-theory, satisfies descent for abstract blow-up squares of Noetherian schemes of finite Krull dimension: Cisinski proved this in every characteristic, and Haesemeyer earlier in characteristic 0. For the nodal curve C over a field k of characteristic not 2, this gives KH<sub>−1</sub>(C) ≅ ℤ and KH<sub>0</sub>(C) ≅ ℤ ⊕ k<sup>×</sup>.
+
+**How the definition helps.** Descent for the square gives a long exact sequence ⋯ → KH<sub>n</sub> (C) → KH<sub>n</sub> (𝔸¹) ⊕ KH<sub>n</sub> (node) → KH<sub>n</sub> (two points) → KH<sub>n−1</sub>(C) → ⋯. The other three corners are regular, so KH is Quillen's K-theory there: K<sub>0</sub> = ℤ, K<sub>1</sub> = k<sup>×</sup> and K<sub>−1</sub> = 0 for 𝔸¹ and for a point (our own). The map on K<sub>0</sub> is (m, n) ↦ (m − n, m − n), with kernel ℤ and cokernel ℤ, and on K<sub>1</sub> its cokernel is k<sup>×</sup> (our own). So KH<sub>−1</sub>(C) = ℤ, and KH<sub>0</sub>(C) is an extension of ℤ by k<sup>×</sup>, which splits because ℤ is free (our own). The topology makes the square a cover by definition. The work is the descent theorem: Haesemeyer used resolution of singularities, and Cisinski used proper base change in motivic homotopy theory.
+
+**Wikipedia:** [H topology](https://en.wikipedia.org/wiki/H_topology). It says: “over a field admitting resolution of singularities, any variety admits a cdh-covering by smooth varieties.”
+
+**Paper or page:** [Descente par éclatements en K-théorie invariante par homotopie](https://arxiv.org/abs/1003.1487). It says: “One deduces from the proper base change theorem in stable homotopy theory of schemes a descent by blow-ups theorem for homotopy invariant K-theory.”
+
+**Sources:**
+
+- [Christian Haesemeyer, Descent properties of homotopy K-theory, Duke Mathematical Journal 125 (2004) 589–619](https://doi.org/10.1215/S0012-7094-04-12534-5)
+- [Denis-Charles Cisinski, Descente par éclatements en K-théorie invariante par homotopie, Annals of Mathematics 177 (2013) 425–448](https://doi.org/10.4007/annals.2013.177.2.2)
+
 ### Counting only finitary sheaves bounds the cohomological dimension by a space part plus a Galois part
 
 **Remember:** Dimension of the space plus dimension of the worst Galois group.
@@ -41858,6 +42394,25 @@ $$”
 **Sources:**
 
 - [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### For a complete and regular cd-structure, sheaves are the presheaves that turn distinguished squares into pullbacks
+
+**Remember:** A topology built from squares has a sheaf condition made of squares.
+
+*True by definition. Confidence: medium.* MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 18F10. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A cd-structure on a category C with an initial object ∅ is a class of commutative squares B → Y, B → A, A → X, Y → X, called distinguished. Its topology is the smallest one in which {A → X, Y → X} covers X for each distinguished square and the empty family covers ∅. The structure is complete if every covering sieve of an object other than ∅ contains the sieve of an iterated cover of this kind. It is regular if each distinguished square is a pullback with A → X a monomorphism and its diagonal square is again distinguished.
+
+**Problem.** Let P be a complete and regular cd-structure. A presheaf of sets F is a sheaf for its topology if and only if F(∅) is a point and F(X) → F(A) ×<sub>F(B)</sub> F(Y) is a bijection for every distinguished square. On Noetherian schemes, the Zariski squares (X = U ∪ V, B = U ∩ V), the elementary distinguished Nisnevich squares and the abstract blow-up squares are complete and regular. So a presheaf is a Zariski sheaf once F(∅) is a point and it glues across every cover by two open sets.
+
+**How the definition helps.** Completeness reduces every covering sieve to iterated squares, and gluing passes through each square by induction, so pullback squares give a sheaf (Voevodsky, Lemma 2.9). Regularity gives the converse (Proposition 2.15). The work is checking the conditions. Completeness holds when every map into ∅ is an isomorphism and pullbacks of distinguished squares are distinguished (Lemma 2.5). For Nisnevich squares, the generated topology is the Nisnevich one by the splitting of covers over closed strata (arXiv:0805.4576, Proposition 2.16). With boundedness added, there is also a homotopy version and a bound on cohomological dimension (Theorems 3.10 and 2.26).
+
+**Paper or page:** [Homotopy theory of simplicial presheaves in completely decomposable topologies](https://arxiv.org/abs/0805.4578). It says: “In this paper we define a class of sites for which a generalized version of the Brown-Gersten approach works.”
+
+**Sources:**
+
+- [Vladimir Voevodsky, Homotopy theory of simplicial sheaves in completely decomposable topologies, Journal of Pure and Applied Algebra 214 (2010) 1384–1398](https://doi.org/10.1016/j.jpaa.2009.11.004)
+- [Vladimir Voevodsky, Unstable motivic homotopy categories in Nisnevich and cdh-topologies, Journal of Pure and Applied Algebra 214 (2010) 1399–1406](https://doi.org/10.1016/j.jpaa.2009.11.005)
 
 ### For torsion sheaves, ball-invariant means the same value at every algebraically closed field
 
@@ -42684,6 +43239,99 @@ $$”
 
 - [Tobias Dyckerhoff, Compact generators in categories of matrix factorizations, Duke Math. J. 159 (2011) 223–274](https://doi.org/10.1215/00127094-1415869)
 
+### A line bundle class written into M(X) gives the projective bundle formula for motives
+
+**Remember:** Powers of the hyperplane class cut M(ℙ(E)) into twisted copies of M(X).
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14C15. arXiv math.AG. Level 4: research.
+
+**Definition.** Let k be a perfect field. For a smooth scheme X over k, the motive M(X) is the image in Voevodsky's category of effective motives DM<sup>eff</sup>(k) of the sheaf ℤ<sub>tr</sub>(X), whose value on U is the group of finite correspondences from U to X. It is covariant in X. Motivic cohomology is H<sup>p,q</sup>(X) = Hom(M(X), ℤ(q)\[p\]), where p is the cohomological degree, q is the weight and ℤ(q) is the qth power of the Tate motive. The group H<sup>2,1</sup>(X) is the Picard group, so each line bundle on X gives a map M(X) → ℤ(1)\[2\].
+
+**Problem.** Let E be a vector bundle of rank n + 1 on a smooth scheme X, and ℙ(E) its projective bundle. Then M(ℙ(E)) ≅ M(X) ⊕ M(X)(1)\[2\] ⊕ ⋯ ⊕ M(X)(n)\[2n\]. Over a point this says that M(ℙⁿ) ≅ ℤ ⊕ ℤ(1)\[2\] ⊕ ⋯ ⊕ ℤ(n)\[2n\].
+
+**How the definition helps.** Let ξ be the class of the line bundle O(1) in H<sup>2,1</sup>(ℙ(E)), a map M(ℙ(E)) → ℤ(1)\[2\], and let ξ<sup>i</sup> be its ith power. Compose the diagonal M(ℙ(E)) → M(ℙ(E)) ⊗ M(ℙ(E)) with the projection to M(X) on one factor and ξ<sup>i</sup> on the other. This gives a map to M(X)(i)\[2i\], and the sum over i is the comparison map (our own summary). So the map comes straight from the definitions, and only its invertibility needs proof. Mayer–Vietoris for an open cover that trivializes E reduces this to X × ℙⁿ (our own). Then the filtration of ℙⁿ by ℙⁱ gives pieces ℤ<sub>tr</sub>(ℙⁱ)/ℤ<sub>tr</sub>(ℙⁱ⁻¹), and these have motive ℤ(i)\[2i\]. This computation is where the work went (our own; Mazza–Voevodsky–Weibel, Theorem 15.2).
+
+**Wikipedia:** [Motivic cohomology](https://en.wikipedia.org/wiki/Motivic_cohomology). It says: “there are Tate motives R(j) in DM(k; R) for all integers j, such that the motive of projective space is a direct sum of Tate motives”
+
+**Sources:**
+
+- [V. Voevodsky, Triangulated categories of motives over a field, in Cycles, Transfers, and Motivic Homology Theories, Annals of Mathematics Studies 143, Princeton University Press, 2000](https://doi.org/10.1515/9781400837120.188)
+- [C. Mazza, V. Voevodsky and C. Weibel, Lecture notes on motivic cohomology, Clay Mathematics Monographs 2, American Mathematical Society, 2006](https://www.claymath.org/library/monographs/cmim02.pdf)
+
+### A regularity condition on a module over the Lazard ring makes tensoring with motivic cobordism a homology theory, and K-theory passes it
+
+**Remember:** If p and each v<sub>n</sub> act without kernel in turn, tensoring keeps exact sequences exact.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55N22, 19E08. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Let MU<sub>\*</sub> be the Lazard ring, graded by giving a<sub>ij</sub> the degree 2(i + j − 1). Fix a prime p. The element v<sub>n</sub> of MU<sub>\*</sub> is the coefficient of x<sup>pⁿ</sup> in the p-series \[p\](x) = F(x, F(x, …)) of the universal law F, taken modulo p, v₁, …, v<sub>n−1</sub>, and v₀ = p. A graded MU<sub>\*</sub>-module M is Landweber exact if, for every prime p and every n ≥ 0, multiplication by v<sub>n</sub> is injective on M/(p, v₁, …, v<sub>n−1</sub>)M.
+
+**Problem.** Let S be a regular Noetherian scheme of finite Krull dimension (for example a field), MGL its algebraic cobordism spectrum, and M a Landweber exact MU<sub>\*</sub>-module. Then X ↦ MGL<sub>\*,\*</sub>(X) ⊗ M, with the tensor product over MU<sub>\*</sub>, is a homology theory on SH(S), represented by a cellular motivic spectrum (Naumann, Spitzweck and Østvær). The ring ℤ\[β, β⁻¹\] with the law x + y − βxy is Landweber exact, and the spectrum it gives is the algebraic K-theory spectrum KGL (Spitzweck and Østvær).
+
+**How the definition helps.** The condition is exactly what keeps long exact sequences exact after the tensor product. Naumann, Spitzweck and Østvær show that MGL<sub>\*,\*</sub>(X) is a comodule of the same kind as in topology, so Landweber's algebra applies (our own summary). For K-theory the check is short (our own computation). Here \[p\](x) = (1 − (1 − βx)<sup>p</sup>)/β, whose coefficient of x<sup>p</sup> is ±β<sup>p−1</sup>, a unit. So v₁ is a unit modulo p, M/(p, v₁)M = 0, and the condition holds for all n; p is injective because ℤ\[β, β⁻¹\] has no torsion. The work is the representability. The identification with KGL is the theorem of Spitzweck and Østvær that ℙ<sup>∞</sup> with the Bott element inverted is K-theory.
+
+**Paper or page:** [Motivic Landweber Exactness](https://arxiv.org/abs/0806.0274). It says: “The main result is that the assignment given by a Landweber-type formula using the MGL-homology of a motivic spectrum defines a homology theory on the stable motivic homotopy category and is representable by a Tate-like (or cellular) spectrum.”
+
+**Sources:**
+
+- [N. Naumann, M. Spitzweck and P. A. Østvær, Motivic Landweber exactness, Documenta Mathematica 14 (2009) 551–593](https://doi.org/10.4171/dm/282)
+- [M. Spitzweck and P. A. Østvær, The Bott inverted infinite projective space is homotopy algebraic K-theory, Bulletin of the London Mathematical Society 41 (2009) 281–292](https://doi.org/10.1112/blms/bdn124)
+
+### A scheme and its reduction have the same stable motivic homotopy category
+
+**Remember:** Nilpotent fuzz is invisible to motivic spectra: the open complement is empty, so gluing adds nothing.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14F20, 18N60. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** An abstract blow-up square is a cartesian square with a closed immersion i: Z → X, a proper map p: Y → X that is an isomorphism over X − Z, and W = Z ×<sub>X</sub> Y. The cdh topology is the coarsest topology finer than the Nisnevich topology in which {i, p} covers X for every such square. Hoyois proved that X ↦ SH(X), with the pullback functors, satisfies cdh descent on quasi-compact quasi-separated schemes: it sends the empty scheme to the trivial category, and each such square to a cartesian square of categories. Here SH(X) is the stable motivic homotopy category of X.
+
+**Problem.** Let X be a quasi-compact quasi-separated scheme, for example a Noetherian one, and let i: X<sub>red</sub> → X be the inclusion of its reduced subscheme. Then the pullback i<sup>\*</sup>: SH(X) → SH(X<sub>red</sub>) is an equivalence of categories, with inverse i<sub>\*</sub>. For example, SH over the dual numbers k\[ε\]/(ε²) is equivalent to SH(k) for every field k.
+
+**How the definition helps.** This is the smallest case of cdh descent, and it comes from gluing. The closed subscheme X<sub>red</sub> has the same points as X, so its open complement is empty. Take the square with p: ∅ → X, Z = X<sub>red</sub> and W = ∅. It is an abstract blow-up square, and descent gives SH(X) ≃ SH(X<sub>red</sub>) ×<sub>SH(∅)</sub> SH(∅) = SH(X<sub>red</sub>), because SH(∅) is the trivial category (our own). Directly: the gluing sequence j<sub>!</sub> j<sup>!</sup> → id → i<sub>\*</sub> i<sup>\*</sup> has first term zero, since it factors through SH(∅) = 0. So id ≅ i<sub>\*</sub> i<sup>\*</sup>, and i<sub>\*</sub> is fully faithful, so i<sup>\*</sup> i<sub>\*</sub> ≅ id as well (our own). The work is in the gluing theorem and the full faithfulness of i<sub>\*</sub>, which come from the unstable gluing theorem of Morel and Voevodsky.
+
+**Paper or page:** [The six operations in equivariant motivic homotopy theory](https://arxiv.org/abs/1509.02145). It says: “the assignment S ↦ SH<sup>G</sup>(S), f ↦ f<sup>\*</sup>, is a sheaf for the G-equivariant cdh topology.”
+
+**Sources:**
+
+- [M. Hoyois, The six operations in equivariant motivic homotopy theory, Adv. Math. 305 (2017)](https://doi.org/10.1016/j.aim.2016.09.031)
+
+### A symplectic orientation computes quaternionic projective space as a truncated polynomial ring, even for Witt groups, which have no ordinary orientation
+
+**Remember:** Use rank 2 symplectic bundles where ordinary orientations use line bundles.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 19G38, 55N22. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** A symplectic bundle on a scheme X is a vector bundle E with a nondegenerate alternating bilinear form E ⊗ E → O<sub>X</sub>, so its rank is even. A symplectic orientation of a commutative ring cohomology theory A gives each symplectic bundle of rank 2r a Thom class in A<sup>4r,2r</sup>(Th(E)), natural under pullback, multiplicative for orthogonal sums, and normalized on the trivial bundle of rank 2. An SL-orientation asks for Thom classes only for bundles with a trivialized determinant. An ordinary orientation gives both, and a symplectic form trivializes the determinant, so an SL-orientation gives a symplectic one.
+
+**Problem.** Let k be a field of characteristic not 2. Let HPⁿ be the open subscheme of the Grassmannian of planes in k<sup>2n+2</sup> on which the standard symplectic form is nondegenerate. For every symplectically oriented theory A, A(HPⁿ) = A(k)\[p\]/(p<sup>n+1</sup>), where p in A<sup>4,2</sup>(HPⁿ) is the Borel class of the tautological rank 2 symplectic bundle (Panin and Walter). This covers hermitian K-theory and Witt groups.
+
+**How the definition helps.** The tautological rank 2 bundle U on HPⁿ plays the role that O(−1) plays on ℙⁿ, and p is the pullback of its Thom class along the zero section, as c₁(L) = s<sup>\*</sup> s<sub>\*</sub>(1) for a line bundle (our own comparison). Ordinary orientations do not reach these theories (our own). In an ordinary oriented theory the Hopf map η: 𝔸² − 0 → ℙ¹ acts by zero, because its cofibre is ℙ² and A(ℙ²) is free (our own). On Witt groups η acts invertibly (Ananyevskiy), and Witt groups are not zero, so they have no ordinary orientation. The work is Panin and Walter's proof of the formula and their construction of the Thom classes.
+
+**Paper or page:** [Quaternionic Grassmannians and Borel classes in algebraic geometry](https://arxiv.org/abs/1011.0649). It says: “For a symplectically oriented cohomology theory A, including oriented theories but also hermitian K-theory, Witt groups and symplectic and special linear algebraic cobordism, we have A(HP<sup>n</sup>) = A(pt)\[p\]/(p<sup>n+1</sup>).”
+
+**Sources:**
+
+- [I. Panin and C. Walter, Quaternionic Grassmannians and Borel classes in algebraic geometry, St. Petersburg Mathematical Journal 33 (2022), no. 1, 97–140 (published online 28 December 2021)](https://doi.org/10.1090/spmj/1692)
+
+### A ℙ¹-spectrum is the colimit of its own desuspended levels
+
+**Remember:** Level n has been suspended n times by ℙ¹, so desuspend it n times and take the colimit.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55P42. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Fix a field k. A motivic space is a simplicial Nisnevich sheaf on smooth k-schemes, and ℙ¹ is pointed at ∞. A ℙ¹-spectrum E is a sequence of pointed motivic spaces E<sub>0</sub>, E<sub>1</sub>, E<sub>2</sub>, … with bonding maps ℙ¹ ∧ E<sub>n</sub> → E<sub>n+1</sub>. Convention: S<sup>p,q</sup> = S<sup>p−q</sup> ∧ 𝔾<sub>m</sub><sup>∧q</sup>, where S¹ is the simplicial circle and 𝔾<sub>m</sub> is pointed at 1, so 𝔾<sub>m</sub> = S<sup>1,1</sup> and ℙ¹ ≃ S<sup>2,1</sup>. Some authors use T = 𝔸¹/(𝔸¹ − 0), which is 𝔸¹-equivalent to ℙ¹ and gives the same stable category.
+
+**Problem.** In the stable motivic homotopy category SH(k), every ℙ¹-spectrum E is the homotopy colimit of the sequence Σ<sup>−2n,−n</sup>Σ<sup>∞</sup>E<sub>n</sub>, whose maps come from the bonding maps. Hence every object of SH(k) is built from the objects Σ<sup>p,q</sup>Σ<sup>∞</sup>U₊, with U smooth and p, q any integers, by sums, cofibres and shifts.
+
+**How the definition helps.** The spectrum Σ<sup>−2n,−n</sup>Σ<sup>∞</sup>E<sub>n</sub> is modelled by the spectrum that is empty below level n and has E<sub>n</sub>, ℙ¹ ∧ E<sub>n</sub>, … above it. So it maps to E by the bonding maps, and these maps fit into a sequence (our own). The stable homotopy groups of E are defined as a colimit over n of unstable groups of the levels E<sub>n</sub>, so the colimit of the sequence has the same groups as E (our own). Each pointed motivic space is built from spaces U₊ by homotopy colimits and cofibres, which gives the second sentence (our own). The work went into the stable model structure: Hovey and Jardine prove that inverting the stable equivalences gives a good category in which ℙ¹ ∧ − is an equivalence.
+
+**Paper or page:** [Spectra and symmetric spectra in general model categories](https://arxiv.org/abs/math/0004051). It says: “Its input is a well-behaved model category C and an endofunctor G, generalizing the suspension. Its output is a model category on which G is a Quillen equivalence.”
+
+**Sources:**
+
+- [Mark Hovey, Spectra and symmetric spectra in general model categories, J. Pure Appl. Algebra 165 (2001) 63–127](https://doi.org/10.1016/S0022-4049(00)00172-9)
+- [J. F. Jardine, Motivic symmetric spectra, Documenta Mathematica 5 (2000)](https://doi.org/10.4171/dm/86)
+
 ### Allowing the discrete norm lets Berkovich motives over a field recover Voevodsky's étale motives
 
 **Remember:** A field with the trivial norm is a Banach ring too.
@@ -42761,6 +43409,45 @@ $$”
 - [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
 - [T. Nikolaus and P. Scholze, On topological cyclic homology, Acta Math. 221 (2018), 203–409](https://doi.org/10.4310/ACTA.2018.v221.n2.a1)
 
+### Bigrading makes the 𝔾ₘ-contraction of the homotopy sheaf in bidegree (p, q) the one in bidegree (p + 1, q + 1)
+
+**Remember:** Taking out one 𝔾<sub>m</sub> factor raises both indices by one.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55Q10, 11E81. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Convention: S<sup>p,q</sup> = S<sup>p−q</sup> ∧ 𝔾<sub>m</sub><sup>∧q</sup>, where S¹ is the simplicial circle and 𝔾<sub>m</sub> is pointed at 1, so 𝔾<sub>m</sub> = S<sup>1,1</sup> and ℙ¹ ≃ S<sup>2,1</sup>. For a motivic spectrum E over a field k, π<sub>p,q</sub>(E) is the group of maps S<sup>p,q</sup> → E in SH(k). The homotopy sheaf π<sub>p,q</sub>(E) on smooth k-schemes is the Nisnevich sheaf made from U ↦ \[S<sup>p,q</sup> ∧ Σ<sup>∞</sup>U₊, E\]. For a sheaf M of abelian groups, its contraction M<sub>−1</sub> is U ↦ ker(M(U × 𝔾<sub>m</sub>) → M(U)), the restriction along the point 1 of 𝔾<sub>m</sub>.
+
+**Problem.** Let k be a perfect field. For every motivic spectrum E over k and all integers p and q, the contraction of the sheaf π<sub>p,q</sub>(E) is the sheaf π<sub>p+1,q+1</sub>(E). For example, Morel's theorem π<sub>0,0</sub>(𝟙) = GW, the sheaf of Grothendieck–Witt groups of quadratic forms, gives π<sub>1,1</sub>(𝟙) = GW<sub>−1</sub>, the sheaf of Witt groups W. The Hopf class η lies in it.
+
+**How the definition helps.** The point 1 splits 𝔾<sub>m</sub> stably: Σ<sup>∞</sup>(U × 𝔾<sub>m</sub>)₊ ≃ Σ<sup>∞</sup>U₊ ∨ (S<sup>1,1</sup> ∧ Σ<sup>∞</sup>U₊), because 𝔾<sub>m</sub> with base point 1 is S<sup>1,1</sup> by the convention (our own step). So before sheafification, the kernel of restriction along 1 is U ↦ \[S<sup>p+1,q+1</sup> ∧ Σ<sup>∞</sup>U₊, E\] (our own). The bigrading is what makes this a statement about the same family of sheaves. The work went into passing to sheaves. Morel proves that the sheaves π<sub>p,q</sub>(E) are strictly 𝔸¹-invariant, and that contraction behaves well for such sheaves. This needs his stable connectivity theorem.
+
+**Wikipedia:** [A¹ homotopy theory](https://en.wikipedia.org/wiki/A%C2%B9_homotopy_theory). It says: “This leads to a theory of motivic spheres S<sup>p,q</sup> with two indices.”
+
+**Sources:**
+
+- [Fabien Morel, 𝔸¹-Algebraic Topology over a Field, Lecture Notes in Mathematics 2052, Springer, 2012](https://doi.org/10.1007/978-3-642-29514-0)
+- [Fabien Morel, On the motivic π₀ of the sphere spectrum, in Axiomatic, Enriched and Motivic Homotopy Theory, Kluwer, 2004, 219–260](https://doi.org/10.1007/978-94-007-0948-5_7)
+
+### Bloch's cycle complex makes motivic cohomology in bidegree (2q, q) the Chow group by definition
+
+**Remember:** Degree zero of the cycle complex is cycles modulo rational equivalence.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14C25, 19E15. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let X be smooth over a field, and let Δⁿ be the algebraic n-simplex, the hyperplane x₀ + ⋯ + xₙ = 1 in 𝔸ⁿ⁺¹. Bloch's cycle complex has in degree n the free abelian group on integral subvarieties of codimension q in X × Δⁿ that meet every face X × F properly. The differential is the alternating sum of the restrictions to the faces, and the homology in degree n is the higher Chow group CH<sup>q</sup>(X, n). Voevodsky's motivic cohomology H<sup>p,q</sup>(X) = H<sup>p</sup>(X, ℤ(q)) is built instead from finite correspondences into powers of 𝔾<sub>m</sub>; p is the degree and q is the weight.
+
+**Problem.** For X smooth over a perfect field, H<sup>p,q</sup>(X) ≅ CH<sup>q</sup>(X, 2q − p) for all p and all q ≥ 0. In particular H<sup>2q,q</sup>(X) ≅ CH<sup>q</sup>(X), the group of codimension q cycles modulo rational equivalence. For X = ℙ¹ and q = 1 both sides are ℤ.
+
+**How the definition helps.** On Bloch's side the case p = 2q is degree 0 of the cycle complex. There it is the group of cycles on X modulo the differences of the fibres at 0 and 1 of cycles on X × 𝔸¹ that meet both fibres properly. These differences generate rational equivalence, so CH<sup>q</sup>(X, 0) = CH<sup>q</sup>(X) (our own). So once the two theories agree, the Chow group is a motivic cohomology group with no further argument. The work went into the comparison theorem. Voevodsky, Suslin and Friedlander first proved it with resolution of singularities. The proof in Mazza–Voevodsky–Weibel (Theorem 19.1) needs only a perfect field (our own).
+
+**Wikipedia:** [Motivic cohomology](https://en.wikipedia.org/wiki/Motivic_cohomology). It says: “In particular, the Chow group CH<sup>i</sup>(X) of codimension-i cycles is isomorphic to H<sup>2i</sup>(X,ℤ(i)) when X is smooth over k.”
+
+**Sources:**
+
+- [S. Bloch, Algebraic cycles and higher K-theory, Advances in Mathematics 61 (1986) 267–304](https://doi.org/10.1016/0001-8708(86)90081-2)
+- [V. Voevodsky, Motivic cohomology groups are isomorphic to higher Chow groups in any characteristic, International Mathematics Research Notices 2002, no. 7, 351–355](https://doi.org/10.1155/S107379280210403X)
+- [C. Mazza, V. Voevodsky and C. Weibel, Lecture notes on motivic cohomology, Clay Mathematics Monographs 2, American Mathematical Society, 2006](https://www.claymath.org/library/monographs/cmim02.pdf)
+
 ### Building motives by inverting affine-line projections makes M(X × 𝔸¹) ≅ M(X)
 
 **Remember:** Invert the affine-line projections, and adding an affine line changes nothing.
@@ -42778,6 +43465,26 @@ $$”
 **Sources:**
 
 - [Tao Su, Integral cohomology of dual boundary complexes is motivic, Theorem 1.1](https://arxiv.org/abs/2408.17301v1)
+
+### Building ℤ(n) from points of 𝔾ₘ makes the motivic cohomology of a field in bidegree (n, n) its Milnor K-group
+
+**Remember:** A point (a₁, …, aₙ) of the n-fold 𝔾<sub>m</sub> is the symbol {a₁, …, aₙ}.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 19D45. arXiv math.KT, math.AG. Level 4: research.
+
+**Definition.** Over a field k, let ℤ<sub>tr</sub>(𝔾<sub>m</sub><sup>∧q</sup>) be the quotient of the sheaf of finite correspondences into (𝔾<sub>m</sub>)<sup>q</sup> by the images of the q inclusions that put 1 in one coordinate. The motivic complex is ℤ(q) = C(ℤ<sub>tr</sub>(𝔾<sub>m</sub><sup>∧q</sup>))\[−q\], where C is the Suslin complex; it lives in cohomological degrees at most q. Motivic cohomology is H<sup>p,q</sup>(X) = H<sup>p</sup>(X, ℤ(q)), the Zariski (or Nisnevich) hypercohomology of a smooth X. In this entry p is the cohomological degree and q is the weight.
+
+**Problem.** Take F as the base field. Then for every field F, H<sup>n,n</sup>(Spec F) ≅ K<sub>n</sub><sup>M</sup> (F), the nth Milnor K-group. This group is generated by symbols {a₁, …, aₙ} with each aᵢ in F<sup>×</sup>, subject to multilinearity and the Steinberg relation {a, 1 − a} = 0. For n = 1 it says that H<sup>1,1</sup>(F) = F<sup>×</sup>. Also H<sup>p,q</sup>(Spec F) = 0 for p &gt; q. No perfect field is needed.
+
+**How the definition helps.** On a field, Zariski or Nisnevich hypercohomology is the cohomology of the complex of sections, and ℤ(q) has nothing above degree q. This gives the vanishing for p &gt; q at once (our own). The top group H<sup>n,n</sup>(F) is a cokernel: zero-cycles on (𝔾<sub>m</sub>)<sup>n</sup> modulo those with a coordinate equal to 1 and modulo the boundaries of curves finite over 𝔸¹ (our own). A point (a₁, …, aₙ) with coordinates in F is such a zero-cycle, and the symbol {a₁, …, aₙ} goes to it (our own). The work is the Steinberg relation and the inverse map. That map sends a closed point with residue field E to the norm from E to F of its symbol, and it needs norms on Milnor K-theory to be well defined (our own). Nesterenko and Suslin, and independently Totaro, proved the matching statement K<sub>n</sub><sup>M</sup> (F) ≅ CH<sup>n</sup>(F, n) for Bloch's higher Chow groups, and the proof here follows the same plan.
+
+**Wikipedia:** [Motivic cohomology](https://en.wikipedia.org/wiki/Motivic_cohomology). It says: “Since Milnor K-theory of a field is defined explicitly by generators and relations, this is a useful description of one piece of the motivic cohomology of k.”
+
+**Sources:**
+
+- [Yu. P. Nesterenko and A. A. Suslin, Homology of the full linear group over a local ring, and Milnor's K-theory, Mathematics of the USSR-Izvestiya 34 (1990) 121–145](https://doi.org/10.1070/IM1990v034n01ABEH000610)
+- [B. Totaro, Milnor K-theory is the simplest part of algebraic K-theory, K-Theory 6 (1992) 177–189](https://doi.org/10.1007/BF01771011)
+- [C. Mazza, V. Voevodsky and C. Weibel, Lecture notes on motivic cohomology, Clay Mathematics Monographs 2, American Mathematical Society, 2006](https://www.claymath.org/library/monographs/cmim02.pdf)
 
 ### Cancellation embeds effective motivic sheaves in the category where ℤ(1) is inverted
 
@@ -42797,6 +43504,42 @@ $$”
 
 - [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Definition 9.1](https://arxiv.org/abs/2412.03382)
 
+### Cancellation splits the motivic cohomology of X × 𝔾ₘ
+
+**Remember:** Twisting by ℤ(1) loses nothing, so 𝔾<sub>m</sub> adds one copy of the cohomology one weight up.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 19E15. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let k be a perfect field and DM<sup>eff</sup>(k) Voevodsky's triangulated category of effective motives. The Tate motive ℤ(1) is defined by the splitting M(𝔾<sub>m</sub>) = ℤ ⊕ ℤ(1)\[1\] of the motive of 𝔾<sub>m</sub> = 𝔸¹ − 0, and the twist of a motive A is A(1) = A ⊗ ℤ(1). For a smooth X and q ≥ 0, motivic cohomology is H<sup>p,q</sup>(X) = Hom(M(X), ℤ(q)\[p\]), with p the degree and q the weight.
+
+**Problem.** Over a perfect field k, for smooth X and q ≥ 0, H<sup>p+1,q+1</sup>(X × 𝔾<sub>m</sub>) ≅ H<sup>p+1,q+1</sup>(X) ⊕ H<sup>p,q</sup>(X). This follows from the cancellation theorem: for all effective motives A and B, twisting gives a bijection from Hom(A, B) to Hom(A(1), B(1)). For X = Spec k and p = q = 0 the formula says that the units of k\[t, t⁻¹\] are k<sup>×</sup> times the powers of t, that is, k<sup>×</sup> ⊕ ℤ.
+
+**How the definition helps.** Since M(X × 𝔾<sub>m</sub>) = M(X) ⊗ M(𝔾<sub>m</sub>), the definition of ℤ(1) splits it as M(X) ⊕ M(X)(1)\[1\] (our own). Maps from the second summand to ℤ(q + 1)\[p + 1\] are maps from M(X)(1) to ℤ(q)(1)\[p\]. Cancellation turns these into maps from M(X) to ℤ(q)\[p\], which is H<sup>p,q</sup>(X) (our own). So the formula takes two lines once cancellation is known. The work is in the cancellation theorem, which Voevodsky proved over a perfect field by a direct geometric argument. It also makes DM<sup>eff</sup>(k) a full subcategory of the stable category of motives, where ℤ(1) is made invertible (our own).
+
+**Paper or page:** [Cancellation theorem](https://arxiv.org/abs/math/0202012). It says: “tensoring with the Tate motive in the triangulated category of effective motives DM is a full embedding”
+
+**Sources:**
+
+- [V. Voevodsky, Cancellation theorem, Documenta Mathematica Extra Volume: Andrei A. Suslin's Sixtieth Birthday (2010) 671–685](https://doi.org/10.4171/dms/5/20)
+
+### Cellular motivic spectra are detected by their bigraded homotopy groups
+
+**Remember:** If it is built from spheres, the spheres can see all of it.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55P42, 55U35. arXiv math.AT, math.AG. Level 4: research.
+
+**Definition.** Work in the stable motivic homotopy category SH(k) over a field k. Bigrading: S<sup>p,q</sup> is the smash product of p − q simplicial circles and q copies of 𝔾<sub>m</sub>, so 𝔾<sub>m</sub> = S<sup>1,1</sup> and ℙ¹ = S<sup>2,1</sup>. The bigraded homotopy group π<sub>p,q</sub>E is the group of maps from S<sup>p,q</sup> to E. A motivic spectrum is cellular if it lies in the smallest full subcategory that contains every sphere S<sup>p,q</sup> and is closed under cofibers, shifts and direct sums. In other words, it is built from spheres by homotopy colimits.
+
+**Problem.** A map f: E → F of cellular motivic spectra is an equivalence exactly when it gives isomorphisms π<sub>p,q</sub>E → π<sub>p,q</sub>F for all integers p and q. Dugger and Isaksen show that the K-theory spectrum KGL and the algebraic cobordism spectrum MGL are cellular, so maps between such spectra can be tested on homotopy groups.
+
+**How the definition helps.** Let C be the cofiber of f. It is cellular, and the long exact sequence shows that π<sub>p,q</sub>C = 0 for all p and q (our own). The spectra X with no nonzero map X → C include every sphere, and they are closed under cofibers, shifts and direct sums. So they include every cellular spectrum, C itself among them. Then the identity map of C is zero, and C = 0 (our own). Without cellularity one must test maps against S<sup>p,q</sup> ∧ Σ<sup>∞</sup> X₊ for every smooth k-scheme X, not only against spheres (our own). The work moves into proving that a given spectrum is cellular, as Dugger and Isaksen do for KGL and MGL.
+
+**Paper or page:** [Motivic cell structures](https://arxiv.org/abs/math/0310190). It says: “An object in motivic homotopy theory is called cellular if it can be built out of motivic spheres using homotopy colimit constructions.”
+
+**Sources:**
+
+- [D. Dugger and D. C. Isaksen, Motivic cell structures, Algebraic &amp; Geometric Topology (2005)](https://doi.org/10.2140/agt.2005.5.615)
+
 ### Closure under sums gives Tate approximation
 
 **Remember:** Allow arbitrary sums so each motive has a universal Tate approximation.
@@ -42814,6 +43557,25 @@ $$”
 **Sources:**
 
 - [Burt Totaro, Adjoint functors on the derived category of motives (2018)](https://doi.org/10.1017/S1474748016000104)
+
+### Complex points send the algebraic Hopf map to the topological one, so η ≠ 0 over subfields of ℂ
+
+**Remember:** Take complex points: ℙ¹ becomes S², 𝔾<sub>m</sub> becomes a circle, and η becomes Hopf's map.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14F25, 55Q45. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Convention: S<sup>p,q</sup> = S<sup>p−q</sup> ∧ 𝔾<sub>m</sub><sup>∧q</sup>, where S¹ is the simplicial circle and 𝔾<sub>m</sub> is pointed at 1, so 𝔾<sub>m</sub> = S<sup>1,1</sup> and ℙ¹ ≃ S<sup>2,1</sup>. Let k be a subfield of ℂ. Complex Betti realization is the functor from SH(k) to the classical stable homotopy category that sends Σ<sup>∞</sup>X₊, for a smooth k-scheme X, to the suspension spectrum of the space X(ℂ) of complex points with its usual topology, and that preserves colimits. It sends 𝔾<sub>m</sub> to ℂ<sup>×</sup>, which is homotopy equivalent to S¹, and ℙ¹ to the 2-sphere ℂℙ¹. So it sends S<sup>p,q</sup> to S<sup>p</sup>.
+
+**Problem.** Complex realization sends the algebraic Hopf class η in π<sub>1,1</sub>(𝟙), the class of (x,y) ↦ \[x:y\] from 𝔸² − 0 to ℙ¹, to the topological Hopf map S³ → S², the generator of the stable group π₁ = ℤ/2. Hence η ≠ 0 over every subfield of ℂ.
+
+**How the definition helps.** On complex points, η is the map ℂ² − 0 → ℂℙ¹ that sends a vector to the line through it. Restricted to the unit sphere S³ ⊂ ℂ² − 0, which is a deformation retract, this is Hopf's map (our own). A functor sends a zero map to a zero map, and Hopf's map is stably nonzero, so η ≠ 0 (our own). The work went into showing that complex points give a functor on SH(k): they send 𝔸¹ to a contractible space, Nisnevich squares to homotopy pushouts, and ℙ¹ to S², which is already invertible among spectra. Ayoub builds the realization with all its structure. Dugger and Isaksen state that over a field of characteristic 0, one reduces to a subfield of ℂ, and η then maps to an element of Hopf invariant one.
+
+**Paper or page:** [Motivic Hopf elements and relations](https://arxiv.org/abs/1307.6596). It says: “The motivic elements η, ν, and σ all map to elements of Hopf invariant one.”
+
+**Sources:**
+
+- [Fabien Morel and Vladimir Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999) 45–143](https://doi.org/10.1007/BF02698831)
+- [Joseph Ayoub, Note sur les opérations de Grothendieck et la réalisation de Betti, J. Inst. Math. Jussieu 9 (2010)](https://doi.org/10.1017/S1474748009000127)
 
 ### Defined inside arc-sheaves, effective motivic sheaves over ℂ are complexes of abelian groups
 
@@ -42833,6 +43595,82 @@ $$”
 
 - [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
 - [B. Bhatt and A. Mathew, The arc-topology, Duke Math. J. 170 (2021), 1899–1988](https://doi.org/10.1215/00127094-2020-0088)
+
+### Defining connective spectra by generators makes smash products connective, and Morel's theorem matches it with vanishing
+
+**Remember:** Build connective spectra from spheres of nonnegative simplicial degree, and products stay connective.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55P42. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Convention: S<sup>p,q</sup> = S<sup>p−q</sup> ∧ 𝔾<sub>m</sub><sup>∧q</sup>, where S¹ is the simplicial circle and 𝔾<sub>m</sub> is pointed at 1, so 𝔾<sub>m</sub> = S<sup>1,1</sup> and ℙ¹ ≃ S<sup>2,1</sup>. The simplicial degree of S<sup>p,q</sup> is p − q. Call a motivic spectrum over a field k connective if it lies in the smallest class that contains Σ<sup>p,q</sup>Σ<sup>∞</sup>U₊ for every smooth U and all p, q with p − q ≥ 0, and that is closed under sums, cofibres and extensions. Another definition asks that the homotopy sheaves π<sub>p,q</sub>(E) vanish for p − q &lt; 0.
+
+**Problem.** With the first definition, every suspension spectrum Σ<sup>∞</sup>U₊ is connective, and the smash product of two connective spectra is connective. Morel's stable connectivity theorem says that, over any field, the two definitions agree. In particular π<sub>p,q</sub>(𝟙) = 0 whenever p &lt; q, for example π<sub>−1,0</sub>(𝟙) = 0.
+
+**How the definition helps.** The generators are closed under smash product: (S<sup>p,q</sup> ∧ Σ<sup>∞</sup>U₊) ∧ (S<sup>a,b</sup> ∧ Σ<sup>∞</sup>V₊) = S<sup>p+a,q+b</sup> ∧ Σ<sup>∞</sup>(U × V)₊, and the simplicial degrees add (our own). The smash product preserves sums and cofibres in each variable, so the whole class is closed (our own). The work went into Morel's theorem. It says that 𝔸¹-localization does not lower the connectivity of an S¹-spectrum measured on Nisnevich stalks. The proof uses Gabber's presentation lemma, which Morel first used over infinite fields and Hogadi and Kulkarni proved for finite fields. Schmidt and Strunk prove a version over Dedekind schemes with infinite residue fields in which the connectivity drops by at most one.
+
+**Paper or page:** [Stable 𝔸¹-connectivity over Dedekind schemes](https://arxiv.org/abs/1602.08356). It says: “We show that 𝔸¹-localization decreases the Nisnevich-stalkwise connectivity by at most one over a Dedekind scheme with infinite residue fields.”
+
+**Sources:**
+
+- [Fabien Morel, The stable 𝔸¹-connectivity theorems, K-Theory 35 (2005)](https://doi.org/10.1007/s10977-005-1562-7)
+- [Johannes Schmidt and Florian Strunk, Stable 𝔸¹-connectivity over Dedekind schemes, Annals of K-Theory 3 (2018)](https://doi.org/10.2140/akt.2018.3.331)
+
+### Defining MGL by Thom spaces orients it for free, and Levine shows its geometric part is algebraic cobordism
+
+**Remember:** MGL is the Thom spectrum of the universal bundles over the Grassmannians.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55P42, 55N22. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Let Gr(n) be the infinite Grassmannian of n-dimensional subspaces over a field k, with tautological bundle γ<sub>n</sub>. Its Thom space Th(γ<sub>n</sub>) is the total space of γ<sub>n</sub> divided by the complement of the zero section. A ℙ¹-spectrum is a sequence of pointed motivic spaces E<sub>n</sub> with maps from ℙ¹ ∧ E<sub>n</sub> to E<sub>n+1</sub>. MGL is Voevodsky's ℙ¹-spectrum with nth space Th(γ<sub>n</sub>). Its structure maps come from γ<sub>n</sub> ⊕ O ⊂ γ<sub>n+1</sub> and from Th(O) ≃ ℙ¹.
+
+**Problem.** Let k be a field of characteristic zero and X a quasi-projective k-scheme. The canonical map Ω<sub>n</sub> (X) → MGL'<sub>2n,n</sub>(X), from Levine–Morel algebraic cobordism to the Borel–Moore homology defined by MGL, is an isomorphism for every n (Levine). For X = Spec k this gives π<sub>2n,n</sub> MGL ≅ L<sub>n</sub>, the degree n part of the Lazard ring.
+
+**How the definition helps.** The Thom space definition gives MGL an orientation with no work: the Thom class of γ₁ is the inclusion of Th(γ₁) as a space of the spectrum. So the groups MGL<sup>2\*,\*</sup> form an oriented theory on smooth schemes, and the universal property of Ω\* gives the canonical map (our own outline). The work is the proof that the map is bijective. Levine reduces it to a theorem of Hopkins and Morel: MGL modulo the generators of the Lazard ring is the motivic cohomology spectrum Hℤ. The case of a point then uses the isomorphism Ω<sub>\*</sub>(k) ≅ L of Levine and Morel (our own).
+
+**Paper or page:** [Comparison of cobordism theories](https://arxiv.org/abs/0807.2238). It says: “Relying on results of Hopkins-Morel, we show that, for X a quasi-projective variety over a field of characteristic zero, the canonical map Ω<sub>n</sub>(X)→MGL<sub>2n,n</sub>'(X) is an isomorphism.”
+
+**Sources:**
+
+- [M. Levine, Comparison of cobordism theories, Journal of Algebra 322 (2009) 3291–3317](https://doi.org/10.1016/j.jalgebra.2009.03.032)
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publications Mathématiques de l'IHÉS 90 (1999) 45–143](https://doi.org/10.1007/BF02698831)
+
+### Defining the exceptional pushforward through a compactification makes the compactly supported cohomology of 𝔸¹ one Tate sphere
+
+**Remember:** Extend by zero into a compactification, then push forward properly.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 18G80. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Let f: X → S be a separated morphism of finite type between Noetherian schemes of finite Krull dimension. By Nagata's theorem f = p ∘ j, with j: X → X̄ an open immersion and p: X̄ → S proper. The exceptional pushforward is f<sub>!</sub> = p<sub>\*</sub> j<sub>\#</sub>, where j<sub>\#</sub> extends a motivic spectrum by zero. The exceptional pullback f<sup>!</sup> is the right adjoint of f<sub>!</sub>. Ayoub, and Cisinski and Déglise, show that f<sub>!</sub> does not depend on the choice of compactification, that (g ∘ f)<sub>!</sub> ≅ g<sub>!</sub> f<sub>!</sub>, and that f<sub>!</sub> = f<sub>\*</sub> when f is proper.
+
+**Problem.** Write 1(1)\[2\] for the suspension spectrum of (ℙ¹, ∞), and 1(−1)\[−2\] for its inverse under the smash product. For the projection p: 𝔸¹<sub>S</sub> → S, the compactly supported cohomology object p<sub>!</sub>(1) is 1(−1)\[−2\] in SH(S). By contrast p<sub>\*</sub> p<sup>\*</sup>(1) ≅ 1, because 𝔸¹ is contractible. This matches topology, where ℂ has compactly supported cohomology only in degree 2.
+
+**How the definition helps.** Compactify 𝔸¹<sub>S</sub> inside ℙ¹<sub>S</sub> by j, with q: ℙ¹<sub>S</sub> → S. So p<sub>!</sub>(1) = q<sub>\*</sub> j<sub>\#</sub> j<sup>\*</sup>(1). The closed complement is the section i: S → ℙ¹<sub>S</sub> at infinity. The localization sequence j<sub>\#</sub> j<sup>\*</sup>(1) → 1 → i<sub>\*</sub> i<sup>\*</sup>(1) gives, after q<sub>\*</sub>, a cofiber sequence p<sub>!</sub>(1) → q<sub>\*</sub>(1) → 1 (our own). By the smooth projection formula, q<sub>\*</sub>(1) is the dual of Σ<sup>∞</sup> ℙ¹₊, and the point ∞ splits Σ<sup>∞</sup> ℙ¹₊ as 1 ⊕ 1(1)\[2\] (our own). The second map is restriction to ∞. So its fibre is the dual of 1(1)\[2\], which is 1(−1)\[−2\] (our own). The work is in making the definition sound: f<sub>!</sub> must not depend on the compactification. Ayoub proved this for quasi-projective morphisms, and Cisinski and Déglise in general, using Nagata's theorem, Chow's lemma and proper base change.
+
+**Paper or page:** [The six operations in equivariant motivic homotopy theory](https://arxiv.org/abs/1509.02145). It says: “for any factorization f = p ∘ j where j is an open immersion and p is proper, we have f<sub>!</sub> ≃ p<sub>\*</sub> ∘ j\_♯.”
+
+**Sources:**
+
+- [D.-C. Cisinski and F. Déglise, Triangulated categories of mixed motives, Springer Monographs in Mathematics, Springer, 2019](https://doi.org/10.1007/978-3-030-33242-6)
+- [M. Hoyois, The six operations in equivariant motivic homotopy theory, Adv. Math. 305 (2017)](https://doi.org/10.1016/j.aim.2016.09.031)
+
+### Defining the left adjoint of pullback by composing with a smooth map makes smooth base change hold on generators
+
+**Remember:** A smooth X-scheme is a smooth S-scheme too: just forget the map to X.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 18F20. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Fix a Noetherian base scheme S of finite Krull dimension. The stable motivic homotopy category SH(S) is made from the suspension spectra Σ<sup>∞</sup> Y₊ of smooth S-schemes Y. It forces descent for the Nisnevich topology, makes the affine line 𝔸¹ contractible, and makes the projective line (ℙ¹, ∞) invertible under the smash product. For a morphism f: X → S, the pullback f<sup>\*</sup> sends Σ<sup>∞</sup> Y₊ to Σ<sup>∞</sup> (Y ×S X)₊, and f{\*} is its right adjoint. If f is smooth, a smooth X-scheme V is also a smooth S-scheme through f. Then f<sub>\#</sub> sends Σ<sup>∞</sup> V₊ over X to Σ<sup>∞</sup> V₊ over S, and f<sub>\#</sub> is left adjoint to f<sup>\*</sup>.
+
+**Problem.** Let f: X → S be smooth and g: S′ → S any morphism, with base changes f′: X′ → S′ and g′: X′ → X. Then g<sup>\*</sup> f<sub>\#</sub> ≅ f′<sub>\#</sub> g′<sup>\*</sup> (smooth base change), and f<sub>\#</sub>(A ⊗ f<sup>\*</sup>(B)) ≅ f<sub>\#</sub>(A) ⊗ B (smooth projection formula). Also f<sub>\#</sub>(1<sub>X</sub>) = Σ<sup>∞</sup> X₊, so the E-cohomology of X, made of maps from Σ<sup>∞</sup> X₊ to E, is the group of maps from 1<sub>X</sub> to f<sup>\*</sup>(E) in SH(X).
+
+**How the definition helps.** All functors here preserve colimits and commute with the ℙ¹-twist, and SH(X) is generated under colimits by the twisted spectra Σ<sup>∞</sup> V₊. So it is enough to check each isomorphism on Σ<sup>∞</sup> V₊ (our own). For base change this is the identity V ×<sub>X</sub> X′ = V ×<sub>S</sub> S′ of fibre products. For the projection formula with B = Σ<sup>∞</sup> W₊ it is V ×<sub>X</sub> (X ×<sub>S</sub> W) = V ×S W (our own). Both hold by the definition of f{\#}. The work moved into the construction of SH as a universal localization. As the quote shows, Hoyois checks the exchange map first on presheaves, where it is clear, and then passes to SH by base change along Σ<sup>∞</sup>.
+
+**Paper or page:** [The six operations in equivariant motivic homotopy theory](https://arxiv.org/abs/1509.02145). It says: “This transformation is L<sub>mot</sub> of the analogous exchange transformation at the level of presheaves, which is clearly an equivalence.”
+
+**Sources:**
+
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999)](https://doi.org/10.1007/BF02698831)
+- [M. Hoyois, The six operations in equivariant motivic homotopy theory, Adv. Math. 305 (2017)](https://doi.org/10.1016/j.aim.2016.09.031)
 
 ### Dividing the units by the 1-units gives a ball-invariant sheaf
 
@@ -42870,6 +43708,26 @@ $$”
 
 - [Carlo Mazza, Vladimir Voevodsky and Charles Weibel, Lecture Notes on Motivic Cohomology (2006)](https://www.claymath.org/library/monographs/cmim02.pdf)
 
+### Dualizable spectra form a thick subcategory, so in characteristic 0 every compact motivic spectrum is dualizable
+
+**Remember:** Duals pass through cofibres, so dualize the generators and you have dualized everything compact.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55P25, 55P42. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** A motivic spectrum E in SH(k) is dualizable if there are a spectrum DE and maps 𝟙 → E ∧ DE and DE ∧ E → 𝟙 such that the two composites E → E ∧ DE ∧ E → E and DE → DE ∧ E ∧ DE → DE are identities. Atiyah duality says that for a smooth projective variety X over a field k, Σ<sup>∞</sup>X₊ is dualizable, and its dual is the Thom spectrum of minus the tangent bundle of X.
+
+**Problem.** Let k be a field of characteristic 0. Then every compact object of SH(k) is dualizable. In particular Σ<sup>∞</sup>U₊ is dualizable for every smooth k-scheme U, also when U is not projective. (Riou proved this over a perfect field that admits resolution of singularities. In characteristic p his method gives the same with rational coefficients.)
+
+**How the definition helps.** Dualizable objects are closed under shifts, retracts and cofibres, so they form a thick subcategory (our own; a general fact of tensor triangulated categories). The compact objects are the thick subcategory generated by the Σ<sup>p,q</sup>Σ<sup>∞</sup>U₊ with U smooth. So it is enough to show that each Σ<sup>∞</sup>U₊ is dualizable (our own). Covers by affine opens reduce this to quasi-projective U (our own). By resolution of singularities, such a U is the complement of a divisor with normal crossings in a smooth projective variety. Homotopy purity gives cofibre sequences that build Σ<sup>∞</sup>U₊ from Thom spectra over smooth projective varieties, and these are dualizable by Atiyah duality (our own outline). The work went into Atiyah duality and resolution of singularities.
+
+**Paper or page:** [A quadratic refinement of the Grothendieck-Lefschetz-Verdier trace formula](https://arxiv.org/abs/1309.6147). It says: “We prove a trace formula in stable motivic homotopy theory over a general base scheme, equating the trace of an endomorphism of a smooth proper scheme with the "Euler characteristic integral" of a certain cohomotopy class over its scheme of fixed points.”
+
+**Sources:**
+
+- [Joël Riou, Dualité de Spanier–Whitehead en géométrie algébrique, C. R. Math. Acad. Sci. Paris 340 (2005) 431–436](https://doi.org/10.1016/j.crma.2005.02.002)
+- [Marc Hoyois, A quadratic refinement of the Grothendieck–Lefschetz–Verdier trace formula, Algebr. Geom. Topol. 14 (2014)](https://doi.org/10.2140/agt.2014.14.3603)
+- [Joël Riou, Dualité de Spanier–Whitehead en géométrie algébrique (author's page with the text, Theorem 1.4 and Abridged English version)](https://www.imo.universite-paris-saclay.fr/~riou/doc/sw.pdf)
+
 ### Each cohomology sheaf of an effective motivic sheaf is again ball-invariant
 
 **Remember:** Each cohomology sheaf of a motive is a motive.
@@ -42887,6 +43745,45 @@ $$”
 **Sources:**
 
 - [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### Evaluating on algebraic simplices turns polynomial homotopies into simplicial ones
+
+**Remember:** Sing replaces F by its values on families over the algebraic simplices.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 18N55. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Let Δⁿ = Spec k\[t₀, …, tₙ\]/(t₀ + ⋯ + tₙ − 1), the algebraic n-simplex. It is isomorphic to 𝔸ⁿ, and the faces tᵢ = 0 make Δ• a cosimplicial scheme. For a simplicial presheaf F on smooth k-schemes, the singular construction Sing(F) sends U to the simplicial set whose n-simplices are the n-simplices of F(U × Δⁿ), the diagonal.
+
+**Problem.** For every simplicial presheaf F, the map F → Sing(F) is an 𝔸¹-weak equivalence. If F is a presheaf of sets, then π₀ Sing(F)(U) is F(U) divided by the equivalence relation generated by a ∼ b when some h ∈ F(U × 𝔸¹) restricts to a at t = 0 and to b at t = 1. The 𝔸¹-localization functor is obtained by repeating Sing and Nisnevich-fibrant replacement countably many times (Antieau and Elmanto, Theorem 4.27, after Morel and Voevodsky).
+
+**How the definition helps.** Sing uses the presheaf U ↦ F(U × Δⁿ) in simplicial degree n. The map from F to it has a left inverse, evaluation at a vertex. The map (x, s) ↦ sx on 𝔸ⁿ × 𝔸¹ makes the composite 𝔸¹-homotopic to the identity (our own, after Antieau and Elmanto). A map of simplicial objects that is an 𝔸¹-weak equivalence in each degree gives one on diagonals (our own). In degrees 0 and 1 the diagonal has F(U) and F(U × Δ¹), which gives the formula for π₀ (our own). The work is that Sing(F) need not satisfy Nisnevich descent, so one step does not give an 𝔸¹-local object. That is why the localization repeats Sing and Nisnevich-fibrant replacement countably many times.
+
+**Wikipedia:** [Presheaf with transfers](https://en.wikipedia.org/wiki/Presheaf_with_transfers). It says: “In particular, H₀(C<sub>\*</sub>F) is the universal homotopy invariant presheaf with transfers associated to F.”
+
+**Paper or page:** [A primer for unstable motivic homotopy theory](https://arxiv.org/abs/1605.00929). It says: “Sing X is 𝔸¹-invariant and, furthermore, X and Sing X are 𝔸¹-weak equivalent”
+
+**Sources:**
+
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
+- [B. Antieau and E. Elmanto, A primer for unstable motivic homotopy theory, in Surveys on Recent Developments in Algebraic Geometry, Proc. Sympos. Pure Math. 95, Amer. Math. Soc., 2017, 305–370](https://doi.org/10.1090/pspum/095/01637)
+
+### Every motivic spectrum gives a cohomology of 𝔸ⁿ − 0 that splits off a shifted copy of the point
+
+**Remember:** 𝔸ⁿ is a point, 𝔸ⁿ/(𝔸ⁿ − 0) is a sphere, so 𝔸ⁿ − 0 is a point plus a sphere one lower.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55N20. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Convention: S<sup>p,q</sup> = S<sup>p−q</sup> ∧ 𝔾<sub>m</sub><sup>∧q</sup>, where S¹ is the simplicial circle and 𝔾<sub>m</sub> is pointed at 1, so 𝔾<sub>m</sub> = S<sup>1,1</sup> and ℙ¹ ≃ S<sup>2,1</sup>. A motivic spectrum E over a field k defines groups E<sup>p,q</sup>(X) = \[Σ<sup>∞</sup>X₊, S<sup>p,q</sup> ∧ E\] in SH(k) for each smooth k-scheme X. For example, the motivic cohomology spectrum gives motivic cohomology H<sup>p,q</sup>(X), and the spectrum KGL gives algebraic K-theory.
+
+**Problem.** For every motivic spectrum E over k, the theory is 𝔸¹-invariant, E<sup>p,q</sup>(X × 𝔸¹) ≅ E<sup>p,q</sup>(X), and each elementary distinguished Nisnevich square gives a long exact Mayer–Vietoris sequence. Such a square is an open set U ⊂ X with an étale map V → X that is an isomorphism over the closed set X − U. For n ≥ 1, E<sup>p,q</sup>(𝔸ⁿ − 0) ≅ E<sup>p,q</sup>(k) ⊕ E<sup>p−2n+1,q−n</sup>(k). For motivic cohomology and n = 1 this reads H<sup>1,1</sup>(𝔾<sub>m</sub>) = k<sup>×</sup> ⊕ ℤ, the units c·t<sup>m</sup> of k\[t, t<sup>−1</sup>\].
+
+**How the definition helps.** In SH(k) the projection X × 𝔸¹ → X is an isomorphism and a Nisnevich square is a homotopy pushout, by construction. So any represented theory has both properties at once (our own). The cofibre sequence (𝔸ⁿ − 0)₊ → 𝔸ⁿ₊ → 𝔸ⁿ/(𝔸ⁿ − 0) ≃ S<sup>2n,n</sup> gives a long exact sequence. A rational point of 𝔸ⁿ − 0 splits it (our own computation). The work moves into showing that a given theory is represented. For algebraic K-theory this needs Nisnevich descent and 𝔸¹-invariance on regular schemes.
+
+**Wikipedia:** [A¹ homotopy theory](https://en.wikipedia.org/wiki/A%C2%B9_homotopy_theory). It says: “The setup, especially the Nisnevich topology, is chosen as to make algebraic K-theory representable by a spectrum”
+
+**Sources:**
+
+- [Fabien Morel and Vladimir Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999) 45–143](https://doi.org/10.1007/BF02698831)
 
 ### Every open annulus has the same free motivic sheaf as 𝔾<sub>m</sub>
 
@@ -42924,6 +43821,24 @@ $$”
 
 - [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 
+### Finite correspondences need henselian local rings, so motives use the Nisnevich topology and not the Zariski topology
+
+**Remember:** Henselian points split finite covers, Zariski points do not, and étale points lose the Galois group.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14F20. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** The three topologies on smooth schemes over a field k have different covers and local rings. Zariski covers are open covers; the local rings are the O<sub>X,x</sub>. Nisnevich covers are étale families that lift each point with the same residue field; the local rings are the henselizations O<sub>X,x</sub><sup>h</sup>. Étale covers are jointly surjective étale families; the local rings are the strict henselizations, with separably closed residue fields. Each topology is finer than the one before.
+
+**Problem.** A finite correspondence from T to Y is a closed integral subscheme of T × Y that is finite and surjective over a component of T; ℤ<sub>tr</sub>(Y)(T) is the free abelian group on them. Let U be the disjoint union of the open sets of a Zariski cover of a smooth k-scheme X. The Čech complex ⋯ → ℤ<sub>tr</sub>(U ×<sub>X</sub> U) → ℤ<sub>tr</sub>(U) → ℤ<sub>tr</sub>(X) → 0 is exact as a complex of Nisnevich sheaves, but in general not of Zariski sheaves.
+
+**How the definition helps.** Let Z be a closed subscheme of T × X, finite over a local scheme T. If T is henselian, Z is a product of local schemes, each inside one open set of the cover, so the complex is exact on Nisnevich stalks (MVW, Proposition 6.12). If T is only local, Z can have closed points in different open sets (MVW, Example 6.13). Our own example, with k of characteristic not 2: take X = 𝔸¹, U<sub>1</sub> = X − {1}, U<sub>2</sub> = X − {−1}, and T the local ring of a second line at s = 0. The curve x² = 1 + s is a finite correspondence in neither T × U<sub>1</sub> nor T × U<sub>2</sub>. Étale local rings split Z too, but H<sub>ét</sub><sup>1</sup>(Spec ℚ, ℤ/2) is infinite, while the Zariski and Nisnevich groups vanish (our own). So Nisnevich is the coarsest of the three that splits correspondences (our own). The remaining work is Voevodsky's theorem that Zariski and Nisnevich cohomology agree for homotopy invariant Nisnevich sheaves with transfers over a perfect field (MVW, Proposition 13.9).
+
+**Wikipedia:** [Nisnevich topology](https://en.wikipedia.org/wiki/Nisnevich_topology). It says: “a Zariski open cover π: U → X does not yield a resolution of Zariski sheaves”
+
+**Sources:**
+
+- [Carlo Mazza, Vladimir Voevodsky and Charles Weibel, Lecture Notes on Motivic Cohomology, Clay Mathematics Monographs 2 (2006)](https://www.claymath.org/library/monographs/cmim02.pdf)
+
 ### For the projective line, homology along the fibres is cohomology twisted by ℤ(1)\[2\]
 
 **Remember:** The projective line is a point plus one twist, and the twist is invertible.
@@ -42941,6 +43856,25 @@ $$”
 **Sources:**
 
 - [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Proposition 9.3](https://arxiv.org/abs/2412.03382)
+
+### Framed correspondences are exactly the maps into Thom spaces, by Voevodsky's lemma
+
+**Remember:** A framed correspondence is the algebraic Pontryagin–Thom data: a finite zero set, its defining functions, and a map.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55P42. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let k be a field and X, Y smooth k-schemes. A framed correspondence of level n from X to Y consists of four things. There is a closed subset Z of 𝔸ⁿ<sub>X</sub> that is finite over X. There is an étale neighbourhood U of Z in 𝔸ⁿ<sub>X</sub>. There are n regular functions φ<sub>1</sub>, …, φ<sub>n</sub> on U whose common zero set is exactly Z. And there is a morphism g: U → Y. Two such data are the same when they have the same Z and agree on a smaller étale neighbourhood. The set of them is Fr<sub>n</sub> (X, Y).
+
+**Problem.** Voevodsky's lemma: Fr<sub>n</sub> (X, Y) is in natural bijection with the maps of pointed Nisnevich sheaves from X₊ ∧ (ℙ¹, ∞)<sup>∧n</sup> to Y₊ ∧ T<sup>∧n</sup>, where T is the sheaf quotient 𝔸¹/(𝔸¹ − 0). It holds for all smooth k-schemes X and Y over any field k, with no affine or quasi-projective condition. For example, a unit a of k gives the level 1 correspondence from Spec k to itself with Z = {0}, U = 𝔸¹ and φ<sub>1</sub> = at, and this is the map ℙ¹ → T that is t ↦ at near 0.
+
+**How the definition helps.** A map into T<sup>∧n</sup> = 𝔸ⁿ/(𝔸ⁿ − 0) is, near the points that do not go to the base point, an n-tuple of functions, and the points that go to 0 form their common zero set (our own account). The base point ∞ of each ℙ¹ goes to the base point, so this zero set lies in 𝔸ⁿ<sub>X</sub> and is closed in (ℙ¹)ⁿ over X. A closed subset that is proper and affine over X is finite over X. The quotient is taken in Nisnevich sheaves, so the functions and the map to Y are needed only on an étale neighbourhood of Z. So the definition records exactly what such a map remembers, as the Pontryagin–Thom construction does for framed manifolds (our own comparison). The work is the lemma itself. Garkusha and Panin check it on Henselian local schemes, where the étale neighbourhood of a nonempty Z can be taken to be the whole scheme. Further results of Garkusha and Panin show that these sets, stabilized in n, compute maps in the stable motivic homotopy category.
+
+**Paper or page:** [Framed motives of algebraic varieties (after V. Voevodsky)](https://arxiv.org/abs/1409.4372). It says: “In this section we discuss the Voevodsky lemma computing framed correspondences in terms of morphisms of associated Nisnevich sheaves.”
+
+**Sources:**
+
+- [G. Garkusha and I. Panin, Framed motives of algebraic varieties (after V. Voevodsky), J. Amer. Math. Soc. 34 (2021)](https://doi.org/10.1090/jams/958)
+- [E. Elmanto, M. Hoyois, A. A. Khan, V. Sosnilo and M. Yakerson, Motivic infinite loop spaces, Camb. J. Math. 9 (2021)](https://doi.org/10.4310/CJM.2021.v9.n2.a3)
 
 ### Free motivic sheaves turn fibre products into tensor products
 
@@ -42978,6 +43912,198 @@ $$”
 
 - [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 
+### Homotopy purity makes a curve with a point removed a cofibre sequence with the motivic sphere ℙ¹
+
+**Remember:** Near a smooth closed subscheme, X looks like the normal bundle near its zero section.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14F35. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Let i: Z → X be a closed immersion of smooth schemes over a field k, with normal bundle N = N<sub>Z/X</sub>. The homotopy purity theorem of Morel and Voevodsky says that X/(X − Z) ≃ Th(N) in the pointed motivic homotopy category. Here Th(N) = N/(N − Z) is the Thom space, and the quotients are quotient Nisnevich sheaves.
+
+**Problem.** Let C be a smooth curve over k and x a closed point whose residue field L is separable over k. Then C/(C − x) ≃ S<sup>2,1</sup> ∧ Spec(L)₊, so there is a cofibre sequence C − x → C → S<sup>2,1</sup> ∧ Spec(L)₊. Here S<sup>2,1</sup> = S¹ ∧ 𝔾<sub>m</sub> ≃ ℙ¹, and Spec(L)₊ is Spec L with a disjoint base point.
+
+**How the definition helps.** The point x is smooth over k because L is separable, and its normal bundle is a line over Spec L. So purity gives Th of the trivial line bundle over Spec L, which is (𝔸¹/(𝔸¹ − 0)) ∧ Spec(L)₊ = S<sup>2,1</sup> ∧ Spec(L)₊ (our own). When C is an elliptic curve, no Zariski open set around x is an open set of 𝔸¹, so Zariski excision alone does not give this (our own). The work is in the purity proof. Nisnevich-locally, Z ⊂ X looks like a linear subspace of affine space, and the deformation to the normal cone joins X to N in a family over 𝔸¹.
+
+**Wikipedia:** [Normal cone (algebraic geometry)](https://en.wikipedia.org/wiki/Normal_cone_%28algebraic_geometry%29). It says: “This construction defines a tool analogous to differential topology where non-transverse intersections are performed in a tubular neighborhood of the intersection.”
+
+**Paper or page:** [A primer for unstable motivic homotopy theory](https://arxiv.org/abs/1605.00929). It says: “If ν<sub>Z</sub> : N<sub>X</sub> Z → Z is the normal bundle to Z in X, then there is an 𝔸¹-local weak equivalence X/(X − Z) → Th(ν<sub>Z</sub>)”
+
+**Sources:**
+
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
+- [B. Antieau and E. Elmanto, A primer for unstable motivic homotopy theory, in Surveys on Recent Developments in Algebraic Geometry, Proc. Sympos. Pure Math. 95, Amer. Math. Soc., 2017, 305–370](https://doi.org/10.1090/pspum/095/01637)
+
+### Identifying the two ends of 𝔸¹ gives the universal homotopy invariant quotient
+
+**Remember:** Force the values at t = 0 and t = 1 to agree, and the whole line collapses to a point.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 19E15. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** A presheaf with transfers F over a field k is a contravariant additive functor on smooth schemes with finite correspondences as maps. It is homotopy invariant if the projection X × 𝔸¹ → X induces an isomorphism F(X) → F(X × 𝔸¹) for every smooth X. For any presheaf with transfers F, let h₀F(X) be the cokernel of the map F(X × 𝔸¹) → F(X) that sends s to its restriction at t = 0 minus its restriction at t = 1.
+
+**Problem.** For every presheaf with transfers F over any field, h₀F is a homotopy invariant presheaf with transfers, and every map from F to a homotopy invariant presheaf with transfers factors in exactly one way through F → h₀F. For example, h₀ of the structure sheaf O, with the trace as transfer, is zero, while the units O<sup>×</sup> are already homotopy invariant.
+
+**How the definition helps.** The two restrictions at t = 0 and t = 1 are both one-sided inverses of the projection. So a map into a homotopy invariant G sends s to equal values at both ends, and it factors through h₀F (our own). For homotopy invariance of h₀F, pull a section s over X × 𝔸¹ back along (x, t, u) ↦ (x, tu). At u = 1 this gives s, and at u = 0 it gives the pullback of s at t = 0. So in h₀F every section over X × 𝔸¹ comes from X (our own). For O, the function −g·t has ends 0 and −g, so every g is a difference of ends and h₀O = 0 (our own). The group h₀F is the zeroth homology of the Suslin complex of F. The work moves to the higher homology and to sheaves. Over a perfect field, Voevodsky proved that the Nisnevich sheaf of a homotopy invariant presheaf with transfers, and its cohomology, are again homotopy invariant (our own).
+
+**Wikipedia:** [Presheaf with transfers](https://en.wikipedia.org/wiki/Presheaf_with_transfers). It says: “In particular, H₀(C<sub>\*</sub>F) is the universal homotopy invariant presheaf with transfers associated to F.”
+
+**Sources:**
+
+- [V. Voevodsky, Cohomological theory of presheaves with transfers, in Cycles, Transfers, and Motivic Homology Theories, Annals of Mathematics Studies 143, Princeton University Press, 2000](https://doi.org/10.1515/9781400837120.87)
+- [C. Mazza, V. Voevodsky and C. Weibel, Lecture notes on motivic cohomology, Clay Mathematics Monographs 2, American Mathematical Society, 2006](https://www.claymath.org/library/monographs/cmim02.pdf)
+
+### In effective motives, maps out of M(X) are Nisnevich cohomology
+
+**Remember:** Representable sheaves turn maps out of a motive into cohomology.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 18G80. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let k be a perfect field. A Nisnevich sheaf with transfers is a presheaf with transfers that is a sheaf for the Nisnevich topology, whose covers are families of étale maps that lift every point with the same residue field. Here DM<sup>eff</sup>(k) is the full subcategory of the derived category of bounded above complexes of Nisnevich sheaves with transfers whose cohomology sheaves are homotopy invariant: their value on X × 𝔸¹ equals their value on X. The Suslin complex gives a left adjoint to the inclusion, and the motive M(X) of a smooth X is its value on the sheaf ℤ<sub>tr</sub>(X) of finite correspondences into X.
+
+**Problem.** Let X be smooth over k, F a homotopy invariant Nisnevich sheaf with transfers, and i an integer. Then Hom(M(X), F\[i\]) in DM<sup>eff</sup>(k) is the Nisnevich cohomology group H<sup>i</sup>(X, F). For the constant sheaf ℤ this gives ℤ to the power of the number of connected components of X when i = 0, and 0 when i ≠ 0.
+
+**How the definition helps.** The motive M(X) is the image of ℤ<sub>tr</sub>(X) under a left adjoint, and F\[i\] lies in DM<sup>eff</sup>(k). So maps from M(X) to F\[i\] are maps from ℤ<sub>tr</sub>(X) to F\[i\] in the derived category (our own). These are the Ext groups that compute Nisnevich cohomology of X, because ℤ<sub>tr</sub>(X) behaves like a free sheaf on X (our own). For the constant sheaf, Nisnevich cohomology agrees with Zariski cohomology here, and the constant sheaf on an irreducible space has no higher cohomology (our own). The work is Voevodsky's theorem that, over a perfect field, the Nisnevich cohomology presheaves of a homotopy invariant presheaf with transfers are again homotopy invariant. It makes the left adjoint exist and puts F\[i\] in DM<sup>eff</sup>(k) (our own).
+
+**Wikipedia:** [Motivic cohomology](https://en.wikipedia.org/wiki/Motivic_cohomology). It says: “One basic point of the derived category of motives is that the four types of motivic homology and motivic cohomology all arise as sets of morphisms in this category.”
+
+**Sources:**
+
+- [V. Voevodsky, Triangulated categories of motives over a field, in Cycles, Transfers, and Motivic Homology Theories, Annals of Mathematics Studies 143, Princeton University Press, 2000](https://doi.org/10.1515/9781400837120.188)
+- [V. Voevodsky, Cohomological theory of presheaves with transfers, in Cycles, Transfers, and Motivic Homology Theories, Annals of Mathematics Studies 143, Princeton University Press, 2000](https://doi.org/10.1515/9781400837120.87)
+- [C. Mazza, V. Voevodsky and C. Weibel, Lecture notes on motivic cohomology, Clay Mathematics Monographs 2, American Mathematical Society, 2006](https://www.claymath.org/library/monographs/cmim02.pdf)
+
+### In the heart, Milnor–Witt K-theory is the free homotopy module on one generator
+
+**Remember:** Truncate the sphere to the heart, and maps out of it are elements in degree zero.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 19D45, 18G80. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Convention: S<sup>p,q</sup> = S<sup>p−q</sup> ∧ 𝔾<sub>m</sub><sup>∧q</sup>, where S¹ is the simplicial circle and 𝔾<sub>m</sub> is pointed at 1, so 𝔾<sub>m</sub> = S<sup>1,1</sup> and ℙ¹ ≃ S<sup>2,1</sup>. Let k be a perfect field. The homotopy t-structure on SH(k) has E ≥ 0 when the homotopy sheaves π<sub>p,q</sub>(E) vanish for p − q &lt; 0, and E ≤ 0 when they vanish for p − q &gt; 0. Its heart consists of the spectra with π<sub>p,q</sub>(E) = 0 unless p = q. A homotopy module is a family of strictly 𝔸¹-invariant Nisnevich sheaves M<sub>n</sub>, n ∈ ℤ, with isomorphisms M<sub>n</sub> ≅ (M<sub>n+1</sub>)<sub>−1</sub>, where M<sub>−1</sub> is the 𝔾<sub>m</sub>-contraction. Morel shows that E ↦ (π<sub>−n,−n</sub>(E))<sub>n</sub> is an equivalence from the heart to homotopy modules.
+
+**Problem.** Over a perfect field k, the homotopy module of the sphere in the heart is Milnor–Witt K-theory, the family of sheaves K<sub>n</sub><sup>MW</sup>, n ∈ ℤ. For every homotopy module M, the maps of homotopy modules from this family to M correspond to the elements of M<sub>0</sub> (k). For M = Milnor K-theory, the family K<sub>n</sub><sup>M</sup>, this gives the map that sends the unit to the unit.
+
+**How the definition helps.** The sphere 𝟙 is ≥ 0, so its truncation τ<sub>≤0</sub>𝟙 lies in the heart. The truncation τ<sub>≤0</sub> is left adjoint to the inclusion of the objects ≤ 0. So for M in the heart, maps τ<sub>≤0</sub>𝟙 → M are maps 𝟙 → M, which form π<sub>0,0</sub>(M) evaluated at k, that is M<sub>0</sub> (k) (our own). The work went into two theorems of Morel. The stable connectivity theorem makes 𝟙 ≥ 0 and gives the heart. His computation of π<sub>−n,−n</sub>(𝟙) identifies the truncation with the family K<sub>n</sub><sup>MW</sup>.
+
+**Paper or page:** [Orientable homotopy modules](https://arxiv.org/abs/1005.4187). It says: “spectra in the stable homotopy category which are concentrated in degree zero for the homotopy t-structure and have a trivial action of the Hopf map”
+
+**Sources:**
+
+- [Fabien Morel, 𝔸¹-Algebraic Topology over a Field, Lecture Notes in Mathematics 2052, Springer, 2012](https://doi.org/10.1007/978-3-642-29514-0)
+- [Frédéric Déglise, Orientable homotopy modules, Amer. J. Math. 135 (2013)](https://doi.org/10.1353/ajm.2013.0019)
+
+### Inverting ρ makes motivic homotopy groups depend only on p − q, and over ℝ it leaves classical stable homotopy
+
+**Remember:** ρ identifies 𝔾<sub>m</sub> with two points, which is what ℝ<sup>×</sup> looks like.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55P42, 14P99. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Let S be a Noetherian scheme of finite Krull dimension. Write S<sup>p,q</sup> for S<sup>p−q</sup> ∧ 𝔾<sub>m</sub><sup>∧q</sup>, with 𝔾<sub>m</sub> pointed at 1, so S<sup>1,1</sup> is the suspension spectrum of 𝔾<sub>m</sub>. The map from the two-point space S⁰ to 𝔾<sub>m</sub> that sends the base point to 1 and the other point to −1 gives, up to sign, a stable map ρ: 1 → S<sup>1,1</sup> in SH(S). The category SH(S)\[ρ<sup>-1</sup>\] consists of the motivic spectra E on which ρ: E → S<sup>1,1</sup> ∧ E is an isomorphism. The localization sends E to the colimit of E → S<sup>1,1</sup> ∧ E → S<sup>2,2</sup> ∧ E → ⋯.
+
+**Problem.** In SH(S)\[ρ<sup>-1</sup>\] the sphere S<sup>1,1</sup> is isomorphic to 1, so the groups π<sub>p,q</sub>(E) depend only on p − q. Bachmann proved that SH(S)\[ρ<sup>-1</sup>\] is equivalent to the stable homotopy category of the real étale site of S. For S = Spec ℝ, real points give an equivalence of SH(ℝ)\[ρ<sup>-1</sup>\] with the classical stable homotopy category. So π<sub>p,q</sub> of the ρ-inverted sphere over ℝ is the classical stable stem π<sub>p−q</sub><sup>s</sup>.
+
+**How the definition helps.** The first claim holds by definition. Once ρ: 1 → S<sup>1,1</sup> is an isomorphism, smashing with S<sup>1,1</sup> is invertible and shifts (p, q) to (p + 1, q + 1) (our own). Over ℝ, real points send 𝔾<sub>m</sub> to ℝ<sup>×</sup>, which is two points up to homotopy, so they send ρ to an equivalence. Hence real realization factors through the ρ-inverted category by the universal property of a localization (our own). It sends S<sup>p,q</sup> to the sphere S<sup>p−q</sup>, because the simplicial circle goes to the circle and 𝔾<sub>m</sub> goes to S⁰ (our own). The work is Bachmann's theorem that the factored functor is an equivalence, which he proves through the real étale topology.
+
+**Wikipedia:** [A¹ homotopy theory](https://en.wikipedia.org/wiki/A%C2%B9_homotopy_theory). It says: “to an equivalence, since ℝ<sup>×</sup> is homotopy equivalent to a two-point set.”
+
+**Paper or page:** [Motivic and Real Etale Stable Homotopy Theory](https://arxiv.org/abs/1608.08855). It says: “One immediate application is that SH(RR)\[rho<sup>-1</sup>\] is equivalent to the classical stable homotopy category.”
+
+**Sources:**
+
+- [T. Bachmann, Motivic and real étale stable homotopy theory, Compos. Math. 154 (2018)](https://doi.org/10.1112/S0010437X17007710)
+
+### Inverting ℙ¹ = S¹ ∧ 𝔾ₘ inverts both circles, so SH(k) is triangulated
+
+**Remember:** If a product is invertible, each factor is invertible.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55P42, 18G80. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Let k be a field, or more generally a Noetherian scheme of finite dimension. The pointed unstable motivic homotopy category H•(k) is built from pointed simplicial Nisnevich sheaves on smooth k-schemes by making the affine line 𝔸¹ contractible. SH(k) is the homotopy category of ℙ¹-spectra. It comes with a functor Σ<sup>∞</sup> from H•(k) and a smash product ∧, and it is made so that ℙ¹ ∧ − is an equivalence. Convention: S<sup>p,q</sup> = S<sup>p−q</sup> ∧ 𝔾<sub>m</sub><sup>∧q</sup>, where S¹ is the simplicial circle and 𝔾<sub>m</sub> is pointed at 1, so 𝔾<sub>m</sub> = S<sup>1,1</sup> and ℙ¹ ≃ S<sup>2,1</sup>.
+
+**Problem.** In SH(k) the simplicial circle S¹ = S<sup>1,0</sup> and the Tate circle 𝔾<sub>m</sub> = S<sup>1,1</sup> are both invertible for the smash product, although only ℙ¹ was inverted. So the spheres S<sup>p,q</sup> exist for all integers p and q, S<sup>p,q</sup> ∧ S<sup>a,b</sup> ≃ S<sup>p+a,q+b</sup>, and SH(k) is a triangulated category with shift S<sup>1,0</sup> ∧ −.
+
+**How the definition helps.** Morel and Voevodsky show that ℙ¹ ≃ S¹ ∧ 𝔾<sub>m</sub> in H•(k): cover ℙ¹ by two affine lines that meet in 𝔾<sub>m</sub>, and use that each affine line is contractible. In a symmetric monoidal category, if A ∧ B has an inverse C, then B ∧ C is an inverse of A (our own step). Apply this to A = S¹ and B = 𝔾<sub>m</sub>, and then in the other order (our own). The work went into the construction of SH(k): a smash product of ℙ¹-spectra with ℙ¹ invertible needs symmetric spectra and Voevodsky's cyclic permutation condition.
+
+**Wikipedia:** [A¹ homotopy theory](https://en.wikipedia.org/wiki/A%C2%B9_homotopy_theory). It says: “which is obtained from the above unstable category by forcing the smash product with G<sub>m</sub> to become invertible.”
+
+**Sources:**
+
+- [Fabien Morel and Vladimir Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999) 45–143](https://doi.org/10.1007/BF02698831)
+- [J. F. Jardine, Motivic symmetric spectra, Documenta Mathematica 5 (2000)](https://doi.org/10.4171/dm/86)
+
+### Jouanolou's device replaces each quasi-projective variety by an affine one of the same 𝔸¹-homotopy type
+
+**Remember:** Replace X by an affine bundle over it: the fibres are affine spaces, so nothing changes up to 𝔸¹-homotopy.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14R25. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let X be a scheme and E a vector bundle on X. An affine vector bundle torsor under E is a map W → X with an action of E on W over X such that, Zariski-locally on X, W is E with E acting by translation. A Jouanolou device for X is such a torsor with W affine.
+
+**Problem.** Every smooth quasi-projective variety X over a field k has a Jouanolou device W → X (Jouanolou). The map W → X is an 𝔸¹-weak equivalence, so X and the smooth affine variety W are isomorphic in H(k). For X = ℙ¹, W is the affine quadric {a(1 − a) = bc}, the 2 × 2 idempotent matrices of rank 1, and W → ℙ¹ sends a matrix to its image line.
+
+**How the definition helps.** Over an open set U where W is trivial, W restricts to U × 𝔸ʳ, and U × 𝔸ʳ → U is an 𝔸¹-weak equivalence. 𝔸¹-local objects satisfy Zariski descent, so the local statements glue to W → X (our own). The fibre over a line L is the set of idempotents with image L. Such an idempotent is fixed by its kernel, a line different from L, and these lines form an affine line (our own). The work is Jouanolou's construction: rank 1 idempotents for ℙ<sup>r</sup>, then a closed immersion into ℙ<sup>r</sup> and an affine open immersion for quasi-projective X. It lets theorems proved for smooth affine schemes reach all smooth quasi-projective schemes (our own).
+
+**Wikipedia:** [Jouanolou's trick](https://en.wikipedia.org/wiki/Jouanolou%27s_trick). It says: “Moreover, the variety W is homotopy-equivalent to X, and W has the technically advantageous property of being affine.”
+
+**Sources:**
+
+- [J.-P. Jouanolou, Une suite exacte de Mayer–Vietoris en K-théorie algébrique, in Higher K-theories, Lecture Notes in Mathematics 341, Springer, 1973](https://doi.org/10.1007/BFb0067063)
+- [C. Weibel, Homotopy algebraic K-theory, Contemp. Math. 83 (1989)](https://doi.org/10.1090/conm/083/991991)
+
+### Killing the Lazard generators in MGL leaves the additive law, and the quotient is motivic cohomology once the characteristic is inverted
+
+**Remember:** MGL modulo all the generators of the Lazard ring is Hℤ, away from the characteristic.
+
+*Makes the theorem clean to state or prove.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55P42, 19E15. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Choose polynomial generators a₁, a₂, … of the Lazard ring L, with a<sub>i</sub> of degree i. The orientation of MGL gives a ring map L → π<sub>2\*,\*</sub> MGL, so each a<sub>i</sub> acts on MGL. The quotient MGL/(a₁, a₂, …) is formed by taking the cofibre of multiplication by a₁, then by a₂, and so on, and passing to the colimit. Motivic cohomology Hℤ is oriented with the additive law x + y, whose classifying map sends every a<sub>i</sub> to 0. So the orientation map MGL → Hℤ factors through the quotient.
+
+**Problem.** Let S be an essentially smooth scheme over a field of characteristic exponent c (c = 1 in characteristic zero, c = p in characteristic p &gt; 0). The canonical map MGL/(a₁, a₂, …) → Hℤ becomes an equivalence after c is inverted. Hopkins and Morel stated it in characteristic zero, and Hoyois proved it in this form.
+
+**How the definition helps.** The definition makes the map exist and fixes its only candidate target. Killing every generator leaves the additive formal group law, which is the law of motivic cohomology (our own). Over ℂ, complex realization sends the statement to the classical equivalence MU/(x₁, x₂, …) ≃ Hℤ of topology (our own). The work is the proof of the equivalence, which Hoyois writes out following Hopkins and Morel. Inverting c comes from the step modulo each prime ℓ ≠ c. That step uses the motivic Steenrod algebra, which Hoyois, Kelly and Østvær computed in positive characteristic for ℓ ≠ c, replacing resolution of singularities by Gabber's theorem on alterations. This proof does not give the statement without inverting c.
+
+**Paper or page:** [From algebraic cobordism to motivic cohomology](https://arxiv.org/abs/1210.7182). It says: “We show that the canonical map MGL/(a1, a2, ...) -&gt; HZ induced by the additive orientation of motivic cohomology becomes an equivalence after inverting c.”
+
+**Sources:**
+
+- [M. Hoyois, From algebraic cobordism to motivic cohomology, Journal für die reine und angewandte Mathematik 702 (2015) 173–226](https://doi.org/10.1515/crelle-2013-0038)
+
+### Maps between suspension spectra are colimits of maps after smashing with ℙ¹
+
+**Remember:** A stable map is an unstable map after enough ℙ¹-suspensions.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55P42, 55Q45. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Fix a field k. For a pointed motivic space X, the suspension spectrum Σ<sup>∞</sup>X is the ℙ¹-spectrum with level n equal to (ℙ¹)<sup>∧n</sup> ∧ X, and with identity bonding maps. The motivic sphere spectrum is 𝟙 = Σ<sup>∞</sup>S⁰ = Σ<sup>∞</sup>Spec(k)₊, the unit of the smash product in SH(k). Convention: S<sup>p,q</sup> = S<sup>p−q</sup> ∧ 𝔾<sub>m</sub><sup>∧q</sup>, where S¹ is the simplicial circle and 𝔾<sub>m</sub> is pointed at 1, so 𝔾<sub>m</sub> = S<sup>1,1</sup> and ℙ¹ ≃ S<sup>2,1</sup>.
+
+**Problem.** Let X be a compact pointed motivic space, for example U₊ with U smooth, or S<sup>a,b</sup> with a ≥ b ≥ 0, and let Y be any pointed motivic space. Then \[Σ<sup>∞</sup>X, Σ<sup>∞</sup>Y\] in SH(k) is the colimit over n of \[(ℙ¹)<sup>∧n</sup> ∧ X, (ℙ¹)<sup>∧n</sup> ∧ Y\] in H•(k), where each map is smashing with ℙ¹. For example, the map ℙ¹ → ℙ¹, \[x:y\] ↦ \[ax:y\] gives a class ⟨a⟩ in π<sub>0,0</sub>(𝟙), and (x,y) ↦ \[x:y\] from 𝔸² − 0 ≃ S<sup>3,2</sup> to ℙ¹ ≃ S<sup>2,1</sup> gives the Hopf class η in π<sub>1,1</sub>(𝟙).
+
+**How the definition helps.** Maps out of Σ<sup>∞</sup>X are maps out of X into the levels of a stably fibrant replacement of Σ<sup>∞</sup>Y. The levels of Σ<sup>∞</sup>Y are (ℙ¹)<sup>∧n</sup> ∧ Y by definition, and the fibrant replacement is a colimit of their ℙ¹-loop spaces. Compactness of X moves the colimit outside (our own account). So every stable class is an honest map of spaces after finitely many ℙ¹-suspensions, as for ⟨a⟩ and η (our own examples). The work moved into computing these colimits: Morel proved that π<sub>0,0</sub>(𝟙) is the Grothendieck–Witt ring GW(k) of quadratic forms for a perfect field k, with ⟨a⟩ the class of the form ax². Hoyois shows that ⟨a⟩ is multiplication by a on the Thom space of a line, which is \[x:y\] ↦ \[ax:y\] on ℙ¹.
+
+**Wikipedia:** [Witt group](https://en.wikipedia.org/wiki/Witt_group). It says: “showed that the Grothendieck–Witt ring of a perfect field is isomorphic to the motivic stable homotopy group of spheres”
+
+**Sources:**
+
+- [Fabien Morel, On the motivic π₀ of the sphere spectrum, in Axiomatic, Enriched and Motivic Homotopy Theory, Kluwer, 2004, 219–260](https://doi.org/10.1007/978-94-007-0948-5_7)
+- [J. F. Jardine, Motivic symmetric spectra, Documenta Mathematica 5 (2000)](https://doi.org/10.4171/dm/86)
+
+### Motivic cohomology has no negative weights, so the Hopf map η acts as zero on Hℤ
+
+**Remember:** η lives in weight one below zero, and Hℤ has nothing there.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 19E15, 55P42. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Work in the stable motivic homotopy category SH(k) over a perfect field k of characteristic not 2. Bigrading: S<sup>p,q</sup> is the smash product of p − q simplicial circles and q copies of 𝔾<sub>m</sub>, so 𝔾<sub>m</sub> = S<sup>1,1</sup> and ℙ¹ = S<sup>2,1</sup>. The motivic Eilenberg–MacLane spectrum Hℤ is the ring spectrum that represents motivic cohomology: for a smooth k-scheme X, the maps from the suspension spectrum Σ<sup>∞</sup> X₊ to S<sup>p,q</sup> ∧ Hℤ form the group H<sup>p,q</sup>(X;ℤ), the cohomology of X with coefficients in Voevodsky's complex ℤ(q). By definition ℤ(q) = 0 for q &lt; 0.
+
+**Problem.** The algebraic Hopf map η: S<sup>1,1</sup> → S<sup>0,0</sup>, made from the map 𝔸² − 0 → ℙ¹, acts as zero on Hℤ. So each class ⟨a⟩ = 1 + η\[a\] of GW(k) = π<sub>0,0</sub> of the sphere spectrum acts on Hℤ as 1, and the unit map of Hℤ sends GW(k) to ℤ by the rank of a form.
+
+**How the definition helps.** Hℤ is a ring spectrum, so η acts on it through its image in π<sub>1,1</sub>Hℤ, the group of maps S<sup>1,1</sup> → Hℤ. That group is H<sup>−1,−1</sup>(k;ℤ), which has coefficients in ℤ(−1) = 0, so the image is zero (our own). Then ⟨a⟩ acts as 1 + 0 = 1, and an additive map on GW(k) that sends every ⟨a⟩ to 1 is the rank (our own). The work is in two places: Voevodsky's proof that Hℤ represents motivic cohomology in all bidegrees, with the cancellation theorem for negative weights, and Morel's theorem that π<sub>0,0</sub> of the sphere spectrum is GW(k). On the sphere spectrum itself η is not nilpotent (our own remark).
+
+**Wikipedia:** [Motivic cohomology](https://en.wikipedia.org/wiki/Motivic_cohomology). It says: “For example, Z(j) is zero for j &lt; 0, Z(0) is the constant sheaf Z, and Z(1) is isomorphic in the derived category of X to G<sub>m</sub>\[−1\].”
+
+**Sources:**
+
+- [F. Morel, A¹-Algebraic Topology over a Field, Lecture Notes in Mathematics 2052, Springer, 2012](https://doi.org/10.1007/978-3-642-29514-0)
+
 ### Nearby cycles turn a motivic sheaf over C into a motivic sheaf over the residue field with a nilpotent operator
 
 **Remember:** Over the big field: a motive over the small field plus a monodromy operator.
@@ -42997,6 +44123,24 @@ $$”
 - [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Definition 11.3 and Corollary 11.10](https://arxiv.org/abs/2412.03382)
 - [F. Binda, M. Gallauer and A. Vezzani, Motivic monodromy and p-adic cohomology theories, J. Eur. Math. Soc. (2025)](https://doi.org/10.4171/jems/1634)
 
+### Norms send Thom spaces to Thom spaces, so they pass from motivic spaces to motivic spectra
+
+**Remember:** Weil restriction of a bundle is the pushed-forward bundle, and of its zero section is the new zero section.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55P43. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Let f: Y → X be finite étale. For a smooth quasi-projective Y-scheme V, the Weil restriction R<sub>f</sub> (V) is the X-scheme whose T-points are the (T ×X Y)-points of V. Bachmann and Hoyois define the norm f{⊗} on pointed motivic spaces over Y by f<sub>⊗</sub>(V₊) = R<sub>f</sub> (V)₊, extended by sifted colimits. It is symmetric monoidal: f<sub>⊗</sub>(A ∧ B) ≅ f<sub>⊗</sub>(A) ∧ f<sub>⊗</sub>(B). A normed motivic spectrum is a motivic E∞-ring spectrum E with compatible multiplicative maps from the norm of E over Y to E over X, for all finite étale f.
+
+**Problem.** For a vector bundle W on Y, f<sub>⊗</sub> sends the Thom space Th(W) = W/(W − 0) to the Thom space Th(f<sub>\*</sub> W) of the pushed-forward bundle. In particular, it sends ℙ¹<sub>Y</sub> ≃ Th(𝒪<sub>Y</sub>) to Th(f<sub>\*</sub> 𝒪<sub>Y</sub>), the Thom space of a bundle of rank d = deg f, which is invertible in SH(X). So f<sub>⊗</sub> extends to a symmetric monoidal functor from SH(Y) to SH(X). When X is the spectrum of a field, f<sub>\*</sub> 𝒪<sub>Y</sub> is trivial, so the norm of S<sup>2,1</sup> is S<sup>2d,d</sup>.
+
+**How the definition helps.** The norm takes the quotient W/(W − 0) to R<sub>f</sub> (W) modulo the sections that leave the zero section at some point of the fibre. Those sections form the complement of R<sub>f</sub> (0) (Bachmann–Hoyois, Prop. 3.13). Here R<sub>f</sub> (W) is the total space of f<sub>\*</sub> W, and R<sub>f</sub> (0) is its zero section (their Lemma 4.4 and the paragraph before it). So the norm of a Thom space is a Thom space, and the norm of ℙ¹<sub>Y</sub> is already invertible over X. That is what lets f<sub>⊗</sub> pass to ℙ¹-spectra (their Prop. 4.5). The work is the definition of f<sub>⊗</sub> on all motivic spaces. It must preserve 𝔸¹-equivalences and Nisnevich equivalences, although it does not preserve cofiber sequences. With these norms Bachmann and Hoyois give Hℤ, KGL and MGL normed structures.
+
+**Paper or page:** [Norms in motivic homotopy theory](https://arxiv.org/abs/1711.03061). It says: “If f is finite étale, we show that it stabilizes to a functor f<sub>⊗</sub>: SH(S') → SH(S), where SH(S) is the ℙ¹-stable motivic homotopy category over S.”
+
+**Sources:**
+
+- [T. Bachmann and M. Hoyois, Norms in motivic homotopy theory, Astérisque 425 (2021)](https://doi.org/10.24033/ast.1147)
+
 ### On free motivic sheaves f<sub>♯</sub> only forgets the base, so the projection formula holds
 
 **Remember:** f<sub>♯</sub> keeps the space and forgets that it lay over Y.
@@ -43014,6 +44158,47 @@ $$”
 **Sources:**
 
 - [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### On smooth affine schemes, maps to the infinite Grassmannian in H(k) classify vector bundles
+
+**Remember:** On smooth affine schemes, homotopy classes into the Grassmannian are vector bundles.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 13C10, 14M15. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let Grₙ be the infinite Grassmannian, the union over N of the varieties of n-dimensional subspaces of k<sup>N</sup>. Let BGLₙ be the simplicial classifying space of the group scheme GLₙ. In H(k), Morel and Voevodsky show that BGLₙ and Grₙ are isomorphic. Simplicial maps from X to a Nisnevich-fibrant model of BGLₙ are classes of GLₙ-torsors, which are vector bundles of rank n.
+
+**Problem.** Let k be a field and X a smooth affine k-scheme. Then the maps from X to Grₙ in H(k) are in bijection with the isomorphism classes of rank n vector bundles on X, for every n ≥ 1 (Asok, Hoyois and Wendt). For n = 1 this holds for every smooth X, with Pic(X) on the right.
+
+**How the definition helps.** Before 𝔸¹-localization, maps from X into BGLₙ classify rank n vector bundles by the definition of a torsor (our own). 𝔸¹-localization keeps this for affine X once rank n bundles on X × 𝔸¹ come from X. That is the Bass–Quillen statement, which Lindel proved for smooth algebras over a field. The work is this theorem and the affine Nisnevich excision of Asok, Hoyois and Wendt. Off affines the statement fails: on ℙ¹ × 𝔸¹ there are rank 2 bundles whose fibres O ⊕ O and O(1) ⊕ O(−1) over two points differ (our own).
+
+**Wikipedia:** [Bass–Quillen conjecture](https://en.wikipedia.org/wiki/Bass%E2%80%93Quillen_conjecture). It says: “More generally, the conjecture was shown by Lindel (1981) in the case that A is a smooth algebra over a field k.”
+
+**Paper or page:** [Affine representability results in A<sup>1-homotopy</sup> theory I: vector bundles](https://arxiv.org/abs/1506.07093). It says: “Our results simplify and significantly generalize F. Morel's 𝔸¹-representability theorem for vector bundles.”
+
+**Sources:**
+
+- [A. Asok, M. Hoyois and M. Wendt, Affine representability results in 𝔸¹-homotopy theory, I: Vector bundles, Duke Math. J. 166 (2017)](https://doi.org/10.1215/00127094-0000014X)
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
+- [H. Lindel, On the Bass–Quillen conjecture concerning projective modules over polynomial rings, Invent. Math. 65 (1981), 319–323](https://doi.org/10.1007/BF01389017)
+
+### On the homotopy group of bidegree (0, 0) of the real motivic sphere, real points give the signature and complex points give the rank
+
+**Remember:** Real points count positive minus negative squares, complex points count all squares.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14P25, 11E81. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Convention: S<sup>p,q</sup> = S<sup>p−q</sup> ∧ 𝔾<sub>m</sub><sup>∧q</sup>, where S¹ is the simplicial circle and 𝔾<sub>m</sub> is pointed at 1, so 𝔾<sub>m</sub> = S<sup>1,1</sup> and ℙ¹ ≃ S<sup>2,1</sup>. Real Betti realization is the functor from SH(ℝ) to the classical stable homotopy category that sends Σ<sup>∞</sup>X₊, for a smooth real variety X, to the suspension spectrum of the manifold X(ℝ) of real points, and that preserves colimits. It sends 𝔾<sub>m</sub> to ℝ<sup>×</sup>, which is homotopy equivalent to two points, and ℙ¹ to the circle ℝℙ¹. So it sends S<sup>p,q</sup> to S<sup>p−q</sup>.
+
+**Problem.** By Morel, π<sub>0,0</sub>(𝟙) over ℝ is the Grothendieck–Witt ring GW(ℝ) of real quadratic forms, with ⟨a⟩ the class of the form ax². Real realization maps it to π₀ of the sphere spectrum, which is ℤ, by the signature of the form. Complex realization maps it to ℤ by the rank. Together they send GW(ℝ) isomorphically onto the pairs (rank, signature) of integers with the same parity.
+
+**How the definition helps.** The class ⟨a⟩ comes from the map ℙ¹ → ℙ¹, \[x:y\] ↦ \[ax:y\] (our own account of Morel's isomorphism). On real points this is x ↦ ax on the circle ℝ ∪ {∞}, of degree +1 if a &gt; 0 and −1 if a &lt; 0 (our own). On complex points it is z ↦ az on the 2-sphere, of degree 1 (our own). Both realizations are additive, so a form with r positive and s negative squares goes to r − s and r + s (our own). By Sylvester's law, GW(ℝ) is ℤ⟨1⟩ ⊕ ℤ⟨−1⟩, which gives the last sentence (our own). The work went into Morel's theorem and the functor itself.
+
+**Wikipedia:** [A¹ homotopy theory](https://en.wikipedia.org/wiki/A%C2%B9_homotopy_theory). It says: “The functor is characterized by sending a smooth scheme X / R to the real manifold associated to X.”
+
+**Sources:**
+
+- [Fabien Morel, On the motivic π₀ of the sphere spectrum, in Axiomatic, Enriched and Motivic Homotopy Theory, Kluwer, 2004, 219–260](https://doi.org/10.1007/978-94-007-0948-5_7)
+- [Tom Bachmann, Motivic and real étale stable homotopy theory, Compositio Math. 154 (2018) 883–917](https://doi.org/10.1112/S0010437X17007710)
 
 ### One ring stack with an absolute value freely generates the 2-category of Berkovich motives
 
@@ -43109,6 +44294,25 @@ $$”
 
 - [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Theorem 9.2 and Proposition 9.4](https://arxiv.org/abs/2412.03382)
 
+### Real points send η to a degree 2 map, so η is never nilpotent over ℝ
+
+**Remember:** On real points the Hopf map wraps a circle twice, and 2ⁿ is never 0.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55Q45, 14P25. arXiv math.AT, math.AG. Level 4: research.
+
+**Definition.** Convention: S<sup>p,q</sup> = S<sup>p−q</sup> ∧ 𝔾<sub>m</sub><sup>∧q</sup>, where S¹ is the simplicial circle and 𝔾<sub>m</sub> is pointed at 1, so 𝔾<sub>m</sub> = S<sup>1,1</sup> and ℙ¹ ≃ S<sup>2,1</sup>. The algebraic Hopf map is η: 𝔸² − 0 → ℙ¹, (x,y) ↦ \[x:y\]. Morel and Voevodsky show that 𝔸² − 0 ≃ S<sup>3,2</sup> and ℙ¹ ≃ S<sup>2,1</sup>, so η gives a class in the stable homotopy group π<sub>1,1</sub>(𝟙) of the motivic sphere spectrum.
+
+**Problem.** Over the real numbers, and over every subfield of ℝ, the powers η<sup>n</sup> in π<sub>n,n</sub>(𝟙) are nonzero for all n ≥ 1. In contrast, the topological Hopf map η<sub>top</sub> satisfies η<sub>top</sub><sup>4</sup> = 0 in the stable homotopy groups of spheres.
+
+**How the definition helps.** Taking real points gives a functor from SH(ℝ) to the classical stable homotopy category. It sends S<sup>p,q</sup> to the sphere S<sup>p−q</sup>, because 𝔾<sub>m</sub>(ℝ) = ℝ<sup>×</sup> is two points. The real points of η are the map from ℝ² − 0 to the real projective line ℝℙ¹ that sends a vector to the line through it. This map wraps a circle twice around a circle, so it has degree ±2 (our own). So η<sup>n</sup> goes to (±2)<sup>n</sup> in π₀ of the sphere spectrum, which is ℤ (our own). Base change from a subfield k to ℝ is a ring map that sends η to η (our own). The work went into making real points a functor on SH(ℝ). Morel proved that η<sup>n</sup> ≠ 0 over every perfect field of characteristic not 2, using the Witt ring.
+
+**Paper or page:** [Motivic Hopf elements and relations](https://arxiv.org/abs/1307.6596). It says: “We use Cayley-Dickson algebras to produce Hopf elements eta, nu and sigma in the motivic stable homotopy groups of spheres”
+
+**Sources:**
+
+- [Fabien Morel and Vladimir Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999) 45–143](https://doi.org/10.1007/BF02698831)
+- [Fabien Morel, 𝔸¹-Algebraic Topology over a Field, Lecture Notes in Mathematics 2052, Springer, 2012](https://doi.org/10.1007/978-3-642-29514-0)
+
 ### Rigid-analytic motives over a general base have six functors, by reduction to algebraic motives
 
 **Remember:** Voevodsky's recipe, with the closed unit ball in place of the affine line.
@@ -43127,6 +44331,82 @@ $$”
 
 - [J. Ayoub, M. Gallauer and A. Vezzani, The six-functor formalism for rigid analytic motives, Forum Math. Sigma 10 (2022), e61](https://doi.org/10.1017/fms.2022.55)
 - [J. Ayoub, Motifs des variétés analytiques rigides, Mém. Soc. Math. Fr. 140–141 (2015)](https://doi.org/10.24033/msmf.449)
+
+### Rigidity makes étale motivic cohomology with finite coefficients ordinary étale cohomology
+
+**Remember:** Torsion homotopy invariant sheaves cannot vary, so they are roots of unity.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14F20. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let k be a perfect field and m an integer invertible in k. The motivic complex ℤ/m(q) = ℤ(q) ⊗ ℤ/m is a complex of sheaves with transfers. Étale motivic cohomology is its hypercohomology in the étale topology. Suslin's rigidity theorem says this. Let F be a homotopy invariant presheaf with transfers whose groups are all killed by m. Then its étale sheafification is locally constant.
+
+**Problem.** For every q ≥ 0, the complex ℤ/m(q), sheafified for the étale topology, is quasi-isomorphic to the sheaf μ<sub>m</sub><sup>⊗q</sup>, the qth tensor power of the mth roots of unity, placed in degree 0. So the étale hypercohomology of X with coefficients in ℤ/m(q) is the étale cohomology H<sup>p</sup>(X, μ<sub>m</sub><sup>⊗q</sup>) for every smooth X. For q = 1 this is the Kummer sequence.
+
+**How the definition helps.** For q = 1, ℤ(1) is the sheaf of units placed in degree 1, so ℤ/m(1) is built from multiplication by m on the units (our own). In the étale topology the mth power map on units is onto, since m is invertible, and its kernel is μ<sub>m</sub>. So ℤ/m(1) is μ<sub>m</sub> (our own). For general q, the product of these maps gives μ<sub>m</sub><sup>⊗q</sup> → ℤ/m(q). The cohomology sheaves of ℤ/m(q) are homotopy invariant presheaves with transfers killed by m, so rigidity makes their étale sheafifications locally constant. This lets one check the map up to 𝔸¹-homotopy, where it is an equivalence (Mazza–Voevodsky–Weibel, Propositions 10.5 and 10.6). This is where the work went (our own summary). In the Zariski or Nisnevich topology, the map from motivic to étale cohomology is an isomorphism only for p ≤ q and injective for p ≤ q + 1, by the Beilinson–Lichtenbaum theorem (our own).
+
+**Wikipedia:** [Motivic cohomology](https://en.wikipedia.org/wiki/Motivic_cohomology). It says: “where Z/m(j) on the right means the étale sheaf (μ<sub>m</sub>)<sup>⊗j</sup>, with μ<sub>m</sub> being the mth roots of unity”
+
+**Sources:**
+
+- [A. Suslin, On the K-theory of algebraically closed fields, Inventiones Mathematicae 73 (1983) 241–245](https://doi.org/10.1007/BF01394024)
+- [A. Suslin and V. Voevodsky, Singular homology of abstract algebraic varieties, Inventiones Mathematicae 123 (1996) 61–94](https://doi.org/10.1007/BF01232367)
+- [C. Mazza, V. Voevodsky and C. Weibel, Lecture notes on motivic cohomology, Clay Mathematics Monographs 2, American Mathematical Society, 2006](https://www.claymath.org/library/monographs/cmim02.pdf)
+
+### Schemes with no non-constant affine lines keep all their morphisms in H(k)
+
+**Remember:** A target that sees no lines is already 𝔸¹-local, so H(k) keeps its maps.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14K05. arXiv math.AG. Level 4: research.
+
+**Definition.** A motivic space over a field k is a simplicial Nisnevich sheaf on the category Sm<sub>k</sub> of smooth schemes of finite type over k. Each smooth X is a motivic space through Y ↦ Mor(Y, X). The unstable motivic homotopy category H(k) inverts the Nisnevich-local weak equivalences and the projections U × 𝔸¹ → U. A smooth scheme Y is 𝔸¹-rigid if every morphism U × 𝔸¹ → Y with U smooth factors through the projection to U.
+
+**Problem.** Let Y be 𝔸¹-rigid. Then for every smooth X, the maps from X to Y in H(k) are exactly the morphisms of schemes X → Y. Examples of 𝔸¹-rigid Y are 𝔾<sub>m</sub>, abelian varieties and smooth curves of genus at least 1. So the maps from 𝔾<sub>m</sub> to 𝔾<sub>m</sub> in H(k) are the units of k\[t, t⁻¹\], which form the group k<sup>×</sup> × {tⁿ : n ∈ ℤ}, and 𝔾<sub>m</sub> is not isomorphic to a point in H(k).
+
+**How the definition helps.** The sheaf Mor(−, Y) has no higher simplices, so it already satisfies Nisnevich descent. Rigidity says that Mor(U × 𝔸¹, Y) = Mor(U, Y), so Y is 𝔸¹-local by definition (our own). For an 𝔸¹-local target, maps in H(k) from a smooth X are the components of its value at X, here Mor(X, Y) (our own). The work moves into rigidity itself. For 𝔾<sub>m</sub> it says that a reduced ring R has the same units as R\[t\]. For an abelian variety it says that every map from 𝔸¹ is constant (our own).
+
+**Wikipedia:** [A¹ homotopy theory](https://en.wikipedia.org/wiki/A%C2%B9_homotopy_theory). It says: “the canonical functor Sm<sub>S</sub> → H(S), is the universal functor from the category Sm<sub>S</sub> of smooth S-schemes towards an infinity category which satisfies Nisnevich descent, such that the affine line 𝔸¹ becomes contractible.”
+
+**Sources:**
+
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
+- [A. Asok and F. Morel, Smooth varieties up to 𝔸¹-homotopy and algebraic h-cobordisms, Adv. Math. 227 (2011)](https://doi.org/10.1016/j.aim.2011.04.009)
+
+### Sheaf-valued homotopy groups give π₁ of ℙ¹ as an extension of 𝔾ₘ by Milnor–Witt K₂
+
+**Remember:** Homotopy groups in motivic homotopy theory are sheaves, and fibre sequences give exact sequences of sheaves.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 19D45, 14F35. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let (X, x) be a pointed motivic space over a field k. For n ≥ 0 its 𝔸¹-homotopy sheaf π<sub>n</sub><sup>𝔸¹</sup>(X, x) is the Nisnevich sheaf associated with U ↦ \[S<sup>n</sup> ∧ U₊, (X, x)\], pointed maps in the motivic homotopy category. Here S<sup>n</sup> is the simplicial n-sphere, and U₊ is U with a disjoint base point. For n = 1 this is the 𝔸¹-fundamental group, a sheaf of groups.
+
+**Problem.** Over an infinite perfect field k (the setting of Morel's book), there is an exact sequence of sheaves of groups 1 → K<sub>2</sub><sup>MW</sup> → π₁<sup>𝔸¹</sup>(ℙ¹) → 𝔾<sub>m</sub> → 1. Here K<sub>2</sub><sup>MW</sup> is the Nisnevich sheaf of Milnor–Witt K-groups in degree 2; on a field it is generated by symbols \[a\]\[b\] of two units. Morel shows that the extension is central.
+
+**How the definition helps.** Homotopy sheaves are defined stalk by stalk from homotopy groups of simplicial sets, so an 𝔸¹-fibre sequence gives a long exact sequence of sheaves (our own). Apply this to the 𝔾<sub>m</sub>-bundle 𝔸² − 0 → ℙ¹. The sheaf 𝔾<sub>m</sub> is 𝔸¹-local and discrete, so π₀<sup>𝔸¹</sup>(𝔾<sub>m</sub>) = 𝔾<sub>m</sub> and its higher sheaves vanish (our own). The sequence then gives π₁(𝔸² − 0) → π₁(ℙ¹) → 𝔾<sub>m</sub> → π₀(𝔸² − 0) = ∗ (our own). The work is in Morel's theorems. The bundle must be an 𝔸¹-fibre sequence, and π₁<sup>𝔸¹</sup>(𝔸² − 0) must be K<sub>2</sub><sup>MW</sup>. Asok and Morel record that the extension is central and cite Morel for this.
+
+**Paper or page:** [Smooth varieties up to A<sup>1-homotopy</sup> and algebraic h-cobordisms](https://arxiv.org/abs/0810.0324). It says: “Also, we give explicit computations of refined 𝔸¹-homotopy invariants, such as the 𝔸¹-fundamental sheaf of groups, for some 𝔸¹-connected varieties.”
+
+**Sources:**
+
+- [F. Morel, 𝔸¹-algebraic topology over a field, Lecture Notes in Mathematics 2052, Springer, 2012](https://doi.org/10.1007/978-3-642-29514-0)
+- [A. Asok and F. Morel, Smooth varieties up to 𝔸¹-homotopy and algebraic h-cobordisms, Adv. Math. 227 (2011)](https://doi.org/10.1016/j.aim.2011.04.009)
+
+### Since ℤ(1) is the unit group shifted, the Bockstein of τ is the class of −1
+
+**Remember:** τ is −1 as a square root of 1; its Bockstein asks whether −1 is a square.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55S10, 19D45. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let k be a field of characteristic not 2. Write H<sup>p,q</sup>(X;A) for motivic cohomology in degree p and weight q with coefficients A. The weight one complex ℤ(1) is the unit group 𝔾<sub>m</sub> placed in degree 1. So H<sup>1,1</sup>(k;ℤ) = k<sup>×</sup>, and the sequence ℤ(1) → ℤ(1) → ℤ/2(1), with the first map multiplication by 2, gives H<sup>0,1</sup>(k;ℤ/2) ≅ {±1} and H<sup>1,1</sup>(k;ℤ/2) ≅ k<sup>×</sup>/(k<sup>×</sup>)². The element τ is the generator of H<sup>0,1</sup>(k;ℤ/2), which matches −1. The element ρ is the class of −1 in H<sup>1,1</sup>(k;ℤ/2).
+
+**Problem.** The first motivic Steenrod square, the Bockstein Sq¹, sends τ to ρ. So over the real numbers Sq¹τ = ρ is nonzero, while over ℂ, or any field in which −1 is a square, Sq¹τ = 0.
+
+**How the definition helps.** The long exact sequence for multiplication by 2 on ℤ(1) has a connecting map from H<sup>0,1</sup>(k;ℤ/2) to H<sup>1,1</sup>(k;ℤ) = k<sup>×</sup>. It identifies H<sup>0,1</sup>(k;ℤ/2) with the units whose square is 1, so it sends τ to −1 (our own). The Bockstein Sq¹ is this connecting map followed by reduction modulo 2, which sends −1 to ρ (our own). The work is the identification of ℤ(1) with 𝔾<sub>m</sub> shifted, which the quote states. Over ℂ the mod 2 cohomology of a point is the polynomial ring 𝔽₂\[τ\], but that needs Voevodsky's proof of the Milnor conjecture (our own remark).
+
+**Wikipedia:** [Motivic cohomology](https://en.wikipedia.org/wiki/Motivic_cohomology). It says: “Z(1) is isomorphic in the derived category of X to G<sub>m</sub>\[−1\]”
+
+**Sources:**
+
+- [V. Voevodsky, Reduced power operations in motivic cohomology, Publications Mathématiques de l'IHÉS (2003)](https://doi.org/10.1007/s10240-003-0009-z)
 
 ### Smooth analytic spaces without boundary are cohomologically smooth, because they are locally étale over affine space
 
@@ -43165,6 +44445,25 @@ $$”
 
 - [Vladimir Voevodsky, Cancellation Theorem (2010)](https://doi.org/10.4171/DMS/5/20)
 
+### Strict 𝔸¹-invariance makes Eilenberg–MacLane spaces 𝔸¹-local, so B𝔾ₘ represents the Picard group
+
+**Remember:** If cohomology cannot see 𝔸¹, the space that represents it is already 𝔸¹-local.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14C22, 55P20. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Let k be a field. A Nisnevich sheaf of abelian groups M on smooth k-schemes is strictly 𝔸¹-invariant if, for every smooth X and every i ≥ 0, the projection X × 𝔸¹ → X induces an isomorphism H<sub>Nis</sub><sup>i</sup> (X, M) → H<sub>Nis</sub><sup>i</sup> (X × 𝔸¹, M) of Nisnevich cohomology groups. Asking this only for i = 0 gives an 𝔸¹-invariant sheaf.
+
+**Problem.** If M is strictly 𝔸¹-invariant, then for every smooth X and n ≥ 0 the maps from X to the Eilenberg–MacLane space K(M, n) in H(k) form the group H<sub>Nis</sub><sup>n</sup> (X, M). The sheaf of units 𝔾<sub>m</sub> is strictly 𝔸¹-invariant, so the maps from X to B𝔾<sub>m</sub> = K(𝔾<sub>m</sub>, 1) in H(k) form the Picard group Pic(X).
+
+**How the definition helps.** The simplicial maps from X to a fibrant model of K(M, n) have homotopy groups H<sub>Nis</sub><sup>n−i</sup> (X, M). So strict invariance says exactly that this space does not change when X is replaced by X × 𝔸¹. That is the definition of 𝔸¹-local, and maps into an 𝔸¹-local object are not changed by 𝔸¹-localization (our own). For 𝔾<sub>m</sub> on smooth X, H⁰ is the units, H¹ is Pic(X), and higher groups vanish; all three are 𝔸¹-invariant on regular schemes (our own). The work moves into Morel's theorem: for a pointed 𝔸¹-connected space over a perfect field (his proof assumes the field is infinite), the sheaves π<sub>n</sub><sup>𝔸¹</sup> with n ≥ 2 are strictly 𝔸¹-invariant.
+
+**Wikipedia:** [A¹ homotopy theory](https://en.wikipedia.org/wiki/A%C2%B9_homotopy_theory). It says: “Then, for a smooth scheme X we have the equivalence Hom<sub>H•(k)</sub>(X₊, K(p,q,A)) = H<sup>p,q</sup>(X,A) showing these sheaves represent motivic Eilenberg-Maclane spaces”
+
+**Sources:**
+
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
+- [F. Morel, 𝔸¹-algebraic topology over a field, Lecture Notes in Mathematics 2052, Springer, 2012](https://doi.org/10.1007/978-3-642-29514-0)
+
 ### Symmetric powers of U, tested on simplices made of balls, compute the free motivic sheaf
 
 **Remember:** Count unordered finite lists of points, then let them move through balls.
@@ -43186,6 +44485,24 @@ $$”
 - [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
 - [A. Dold and R. Thom, Quasifaserungen und unendliche symmetrische Produkte, Ann. of Math. (2) 67 (1958), 239–281](https://doi.org/10.2307/1970005)
 
+### Testing against 𝔸¹-local objects makes every vector bundle projection an 𝔸¹-weak equivalence
+
+**Remember:** A map is an 𝔸¹-weak equivalence when no 𝔸¹-local target can tell its ends apart.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 18N55. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Work with simplicial sheaves on smooth schemes over a field k, with the Nisnevich topology. An object Z is 𝔸¹-local if it is fibrant for the Nisnevich-local model structure (roughly, it satisfies descent for Nisnevich covers) and the projection gives a weak equivalence of mapping spaces Map(Y, Z) → Map(Y × 𝔸¹, Z) for every Y. A map f: A → B is an 𝔸¹-weak equivalence if Map(B, Z) → Map(A, Z) is a weak equivalence for every 𝔸¹-local Z.
+
+**Problem.** Let X be a smooth scheme over k and E → X a vector bundle of rank n. Then the projection E → X is an 𝔸¹-weak equivalence. So, in the 𝔸¹-homotopy category, E is isomorphic to X, and 𝔸ⁿ is isomorphic to the point Spec k.
+
+**How the definition helps.** By the definition it is enough to show that Z(X) → Z(E) is a weak equivalence for each 𝔸¹-local Z, since Map(U, Z) = Z(U) for a smooth U. Choose a Zariski cover of X by opens U over which E is U × 𝔸ⁿ. A Zariski cover is a Nisnevich cover, so Z satisfies descent: Z(E) is the homotopy limit of the values of Z on the pieces of E over the finite intersections (our own). On each piece, Z(U × 𝔸ⁿ) ≃ Z(U) by n uses of the definition (our own). So the two homotopy limits agree. The work goes into constructing the model structure, a left Bousfield localization, so that these maps really become isomorphisms (our own).
+
+**Wikipedia:** [A¹ homotopy theory](https://en.wikipedia.org/wiki/A%C2%B9_homotopy_theory). It says: “Note that by construction, for any X in Sm/S, there is an isomorphism X ×<sub>S</sub> 𝔸¹<sub>S</sub> ≅ X, in the homotopy category.”
+
+**Sources:**
+
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
+
 ### Testing at geometric points makes mixed Tate motivic sheaves an arc-sheaf of categories
 
 **Remember:** Mixed Tate is a condition on fibres, so it glues.
@@ -43203,6 +44520,27 @@ $$”
 **Sources:**
 
 - [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Definition 10.7, Propositions 10.8 and 10.9](https://arxiv.org/abs/2412.03382)
+
+### The Brown–Gersten property reduces Nisnevich descent to elementary distinguished squares
+
+**Remember:** Check the squares, and descent for every cover follows.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14F20, 18N40. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** An elementary distinguished square is an open subset U of a scheme X with an étale map V → X that is an isomorphism over X − U, and W = U ×<sub>X</sub> V. A presheaf F of Kan complexes (the usual model of spaces) on smooth schemes has the Brown–Gersten property if F(∅) is contractible and F sends every such square to a homotopy pullback square, a pullback in the sense of homotopy theory: F(X) → F(U), F(V) → F(W). For a presheaf of sets this says F(X) = F(U) ×<sub>F(W)</sub> F(V).
+
+**Problem.** Let S be a Noetherian scheme of finite Krull dimension. A presheaf F of Kan complexes on smooth S-schemes satisfies Nisnevich descent if and only if it has the Brown–Gersten property. Descent means that F(X) → F′(X) is a weak equivalence for every X, where F → F′ is a fibrant replacement for the local weak equivalences of the Nisnevich topology.
+
+**How the definition helps.** One direction is easy. At a henselian local ring, a map into X lands in U or lifts uniquely to V, so each square is a homotopy pushout of sheaves, and a fibrant F turns it into a homotopy pullback (our own). The converse is the theorem of Morel and Voevodsky, modelled on Brown and Gersten's theorem of 1973 for the Zariski topology. Voevodsky later proved it for every cd-structure that is complete, regular and bounded (Lemma 3.5 of arXiv:0805.4578). The Nisnevich squares on smooth S-schemes have these properties when S is Noetherian of finite Krull dimension; finite dimension gives boundedness (arXiv:0805.4576, Section 2). The work moves from all covers to one kind of square, which a reader can test by hand.
+
+**Paper or page:** [Unstable motivic homotopy categories in Nisnevich and cdh-topologies](https://arxiv.org/abs/0805.4576). It says: “we show that the standard cd-topologies on the category of Noetherian schemes, including the cdh-topology, satisfy certain conditions which allows one to use the generalized version of the Brown-Gersten approach to the homotopy theory of simplicial sheaves.”
+
+**Sources:**
+
+- [Fabien Morel and Vladimir Voevodsky, 𝔸¹-homotopy theory of schemes, Publications Mathématiques de l'IHÉS 90 (1999) 45–143](https://doi.org/10.1007/BF02698831)
+- [Kenneth S. Brown and Stephen M. Gersten, Algebraic K-theory as generalized sheaf cohomology, in: Higher K-Theories, Lecture Notes in Mathematics 341, Springer (1973) 266–292](https://doi.org/10.1007/BFb0067062)
+- [Vladimir Voevodsky, Unstable motivic homotopy categories in Nisnevich and cdh-topologies, Journal of Pure and Applied Algebra 214 (2010) 1399–1406](https://doi.org/10.1016/j.jpaa.2009.11.005)
+- [Vladimir Voevodsky, Homotopy theory of simplicial sheaves in completely decomposable topologies, Journal of Pure and Applied Algebra 214 (2010) 1384–1398](https://doi.org/10.1016/j.jpaa.2009.11.004)
 
 ### The Cartier dual of the motivic affine line is, on a cover, the affine line shifted by one
 
@@ -43223,6 +44561,25 @@ $$”
 - [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 - [G. Laumon, Transformation de Fourier, constantes d'équations fonctionnelles et conjecture de Weil, Publications Mathématiques de l'IHÉS 65 (1987) 131–210](https://doi.org/10.1007/BF02698937)
 
+### The cyclic permutation of ℙ¹ ∧ ℙ¹ ∧ ℙ¹ is a product of elementary matrices, so it is 𝔸¹-homotopic to the identity
+
+**Remember:** An even permutation matrix has determinant 1, and each elementary matrix slides to the identity along 𝔸¹.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55P42, 18M05. arXiv math.AT, math.AG. Level 4: research.
+
+**Definition.** Let T = 𝔸¹/(𝔸¹ − 0), which is 𝔸¹-equivalent to ℙ¹ over any base. The smash power T<sup>∧n</sup> is 𝔸ⁿ/(𝔸ⁿ − 0). An object T of a symmetric monoidal model category satisfies the cyclic permutation condition if the cyclic permutation of T ∧ T ∧ T is the identity in the homotopy category. A symmetric T-spectrum is a sequence of spaces E<sub>n</sub> with actions of the symmetric groups Σ<sub>n</sub> and compatible bonding maps T ∧ E<sub>n</sub> → E<sub>n+1</sub>.
+
+**Problem.** Over any base scheme, the cyclic permutation (x,y,z) ↦ (z,x,y) of T<sup>∧3</sup> = 𝔸³/(𝔸³ − 0) is 𝔸¹-homotopic to the identity. So ℙ¹-spectra and symmetric ℙ¹-spectra give equivalent stable categories, and SH(k) has a symmetric smash product in which ℙ¹ is invertible. The swap of the two factors of T ∧ T is a different matter. In SH(ℝ) it is the class ⟨−1⟩, which is not the identity.
+
+**How the definition helps.** The cyclic permutation is a linear map of 𝔸³ with determinant 1, so it is a product of elementary matrices with integer entries. An elementary matrix e(c) with one entry c off the diagonal is joined to the identity by e(tc), with t in 𝔸¹. Every invertible matrix maps 𝔸³ − 0 to itself, so it acts on the quotient T<sup>∧3</sup> (our own account). The swap of T ∧ T = 𝔸²/(𝔸² − 0) is a linear map with determinant −1. By Hoyois (Lemma 5.1), a linear automorphism φ of a vector space gives the class ⟨det φ⟩, so the swap is ⟨−1⟩. Its real points are the swap of S¹ ∧ S¹, of degree −1, so it is not 1 (our own). The work went into the general theorem of Hovey and Jardine that the cyclic permutation condition makes the two kinds of spectra agree.
+
+**Paper or page:** [Spectra and symmetric spectra in general model categories](https://arxiv.org/abs/math/0004051). It says: “we show that the two different stabilizations are Quillen equivalent under some hypotheses (that also hold in the motivic example).”
+
+**Sources:**
+
+- [Mark Hovey, Spectra and symmetric spectra in general model categories, J. Pure Appl. Algebra 165 (2001) 63–127](https://doi.org/10.1016/S0022-4049(00)00172-9)
+- [J. F. Jardine, Motivic symmetric spectra, Documenta Mathematica 5 (2000)](https://doi.org/10.4171/dm/86)
+
 ### The discrete norm makes every field a Banach ring, so Berkovich motives can be compared with Voevodsky's
 
 **Remember:** Give every nonzero element size 1, and any ring is a Banach ring.
@@ -43240,6 +44597,25 @@ $$”
 **Sources:**
 
 - [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### The framed motive of a point is an explicit model of the motivic sphere spectrum
+
+**Remember:** Build the sphere from framed correspondences and it is already fibrant in positive degrees.
+
+*Makes the theorem clean to state or prove.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55P42, 55Q45. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Let k be an infinite perfect field. (Garkusha and Panin assumed characteristic not 2. Druzhinin and Panin later removed this.) A framed correspondence from X to Y is a closed subset Z of 𝔸ⁿ<sub>X</sub> finite over X, n functions on an étale neighbourhood of Z with common zero set Z, and a map from that neighbourhood to Y. Fr(X, Y) is the colimit of these sets over n. After Voevodsky, Garkusha and Panin define the framed motive M<sub>fr</sub> (X) of a smooth X as the S¹-spectrum whose mth space is U ↦ Fr(U × Δ<sup>•</sup>, X₊ ∧ (S¹)<sup>∧m</sup>). Here Δ<sup>n</sup> is the algebraic n-simplex. Their reconstruction theorem says that motivic spectra built from framed objects give a category equivalent to SH(k).
+
+**Problem.** For an infinite perfect field k, the homotopy groups π<sub>n</sub> of the S¹-spectrum M<sub>fr</sub> (Spec k)(Spec k), n ≥ 0, are the motivic stable stems π<sub>n,0</sub>(1<sub>k</sub>). If k is algebraically closed of characteristic zero, with an embedding into ℂ, this S¹-spectrum has the stable homotopy type of the classical sphere spectrum. So its homotopy groups are the stable stems π<sub>n</sub><sup>s</sup>, such as π₃<sup>s</sup> = ℤ/24.
+
+**How the definition helps.** The framed motive is built to be an explicit quasi-fibrant model of the ℙ¹-suspension spectrum of X, that is, an Ω-spectrum in positive degrees. For such a model the value at Spec k already computes maps out of the sphere, so no further localization is needed (our own account). The quote states the result for algebraically closed fields of characteristic zero. There the step to the classical stems is Levine's theorem that the functor from classical spectra to SH(k) is fully faithful, so π<sub>n,0</sub>(1<sub>k</sub>) = π<sub>n</sub><sup>s</sup> (our own). The work moved into the reconstruction theorem. It must show that framed correspondences, which have no 𝔸¹-localization built in, give 𝔸¹-invariant sheaves after the algebraic simplices and group completion.
+
+**Paper or page:** [Framed motives of algebraic varieties (after V. Voevodsky)](https://arxiv.org/abs/1409.4372). It says: “As a topological application, it is proved that the framed motive M<sub>fr</sub>(pt)(pt) of the point pt=Spec(k) evaluated at pt is a quasi-fibrant model of the classical sphere spectrum whenever the base field k is algebraically closed of characteristic zero.”
+
+**Sources:**
+
+- [G. Garkusha and I. Panin, Framed motives of algebraic varieties (after V. Voevodsky), J. Amer. Math. Soc. 34 (2021)](https://doi.org/10.1090/jams/958)
+- [E. Elmanto, M. Hoyois, A. A. Khan, V. Sosnilo and M. Yakerson, Motivic infinite loop spaces, Camb. J. Math. 9 (2021)](https://doi.org/10.4310/CJM.2021.v9.n2.a3)
 
 ### The group-algebra filtration splits the motive of ∗/𝔾<sub>m</sub> into the twists ℚ(n)\[2n\]
 
@@ -43259,6 +44635,26 @@ $$”
 
 - [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Corollary 8.2](https://arxiv.org/abs/2412.03382)
 
+### The Gysin triangle splits the motive of punctured affine space
+
+**Remember:** Removing a point of codimension n from a contractible space leaves a Tate sphere of weight n.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14C15. arXiv math.AG. Level 4: research.
+
+**Definition.** Let k be a perfect field, X a smooth scheme over k and Z a closed subscheme that is smooth of pure codimension c. The Gysin triangle is an exact triangle M(X − Z) → M(X) → M(Z)(c)\[2c\] → M(X − Z)\[1\] in Voevodsky's category of motives. Here M is the motive, ℤ(c) is the cth power of the Tate motive, M(Z)(c) = M(Z) ⊗ ℤ(c), and \[1\] is the shift of the triangulated category.
+
+**Problem.** For n ≥ 1 the punctured affine space has motive M(𝔸ⁿ − 0) ≅ ℤ ⊕ ℤ(n)\[2n − 1\]. So its motivic cohomology of degree p and weight q is H<sup>p,q</sup>(𝔸ⁿ − 0) ≅ H<sup>p,q</sup>(k) ⊕ H<sup>p−2n+1,q−n</sup>(k), where groups of negative weight are zero. For n = 1 this is M(𝔾<sub>m</sub>) = ℤ ⊕ ℤ(1)\[1\].
+
+**How the definition helps.** Take X = 𝔸ⁿ and Z the origin, so c = n. Homotopy invariance gives M(𝔸ⁿ) = ℤ, and the third term is ℤ(n)\[2n\]. The map ℤ → ℤ(n)\[2n\] in the triangle lies in H<sup>2n,n</sup>(k), the Chow group of codimension n cycles on a point, which is zero for n ≥ 1 (our own). A triangle with a zero map splits, so M(𝔸ⁿ − 0) = ℤ ⊕ ℤ(n)\[2n − 1\] (our own). The cohomology formula then follows from the cancellation theorem (our own). The work is in the Gysin triangle. Nisnevich excision reduces the pair (X, Z) to the pair (Y × 𝔸ᶜ, Y × 0), and there the cone is ℤ(c)\[2c\] because the quotient of ℙᶜ by ℙᶜ − 0 has that motive (our own; Mazza–Voevodsky–Weibel, Theorem 15.15).
+
+**Wikipedia:** [Motivic cohomology](https://en.wikipedia.org/wiki/Motivic_cohomology). It says: “For a closed subscheme Z of a scheme X, there is a long exact localization sequence for motivic homology groups, ending with the localization sequence for Chow groups”
+
+**Sources:**
+
+- [V. Voevodsky, Triangulated categories of motives over a field, in Cycles, Transfers, and Motivic Homology Theories, Annals of Mathematics Studies 143, Princeton University Press, 2000](https://doi.org/10.1515/9781400837120.188)
+- [F. Déglise, Around the Gysin triangle II, Documenta Mathematica 13 (2008) 613–675](https://doi.org/10.4171/dm/256)
+- [C. Mazza, V. Voevodsky and C. Weibel, Lecture notes on motivic cohomology, Clay Mathematics Monographs 2, American Mathematical Society, 2006](https://www.claymath.org/library/monographs/cmim02.pdf)
+
 ### The Kummer pair gives an extension
 
 **Remember:** Kummer motive: the loop class plus a path between two points.
@@ -43277,6 +44673,104 @@ $$”
 
 - [Clément Dupont and Javier Fresán, A construction of the polylogarithm motive (2025)](https://arxiv.org/abs/2305.00789)
 
+### The local 𝔸¹-degree of z³ at 0 is ⟨1⟩ plus a hyperbolic plane, read off a 3 × 3 matrix
+
+**Remember:** Pair two germs by multiplying them and reading the top coefficient.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55M25, 11E81. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Let k be a field and f = (f₁,…,fₙ): 𝔸ⁿ → 𝔸ⁿ a polynomial map with an isolated zero at the origin. The local 𝔸¹-degree of f there is Morel's degree, an element of the Grothendieck–Witt ring GW(k) of symmetric bilinear forms, of the map that f induces near the origin. The local algebra Q is the polynomial ring localized at the origin and divided by (f₁,…,fₙ); it is a finite-dimensional vector space. Write fᵢ = fᵢ(0) + Σ aᵢⱼ xⱼ and let E be the class in Q of det(aᵢⱼ). The Eisenbud–Khimshiashvili–Levine form on Q is β(a,b) = φ(ab), where φ: Q → k is any linear map with φ(E) = 1. Its class in GW(k) does not depend on φ. Let J be the Jacobian determinant. Then J = (dim Q)·E, so E = J / dim Q when the characteristic of k does not divide dim Q.
+
+**Problem.** (Kass and Wickelgren) The local 𝔸¹-degree of f at the origin is the class of the Eisenbud–Khimshiashvili–Levine form in GW(k). For f(z) = z³ over a field of characteristic not 2, Q = k\[z\]/(z³), E = z² and J = 3z². Choose φ with φ(1) = φ(z) = 0 and φ(z²) = 1. In the basis 1, z, z², β has the matrix with rows (0,0,1), (0,1,0), (1,0,0), which is ⟨1⟩ plus a hyperbolic plane. Its rank 3 is the multiplicity of the zero, and over ℝ its signature 1 is the local degree of x ↦ x³.
+
+**How the definition helps.** The theorem turns a homotopy class into linear algebra in Q: multiply, then read off the coefficient of E (our own). For z³, β(1,z²) = β(z,z) = 1 and every other pair of basis vectors gives 0, so z spans ⟨1⟩, and 1 and z² span a hyperbolic plane (our own check). For z² the same recipe gives the hyperbolic plane, of signature 0, as the fold x ↦ x² has real local degree 0 (our own check). Over ℝ this is the Eisenbud–Khimshiashvili–Levine signature formula for the index of a vector field. The work went into the general field: Kass and Wickelgren show that the class of β does not change when f is deformed and compare both sides at a simple zero, where each is ⟨J⟩ (our own summary).
+
+**Wikipedia:** [Eisenbud–Levine–Khimshiashvili signature formula](https://en.wikipedia.org/wiki/Eisenbud%E2%80%93Levine%E2%80%93Khimshiashvili_signature_formula). It says: “As mentioned: the signature of β is exactly the index of X at 0.”
+
+**Paper or page:** [The class of Eisenbud--Khimshiashvili--Levine is the local A1-Brouwer degree](https://arxiv.org/abs/1608.05669). It says: “Given a polynomial function with an isolated zero at the origin, we prove that the local A1-Brouwer degree equals the Eisenbud-Khimshiashvili-Levine class.”
+
+**Sources:**
+
+- [J. L. Kass and K. Wickelgren, The class of Eisenbud–Khimshiashvili–Levine is the local 𝔸¹-Brouwer degree, Duke Mathematical Journal 168 (2019) 429–469](https://doi.org/10.1215/00127094-2018-0046)
+- [F. Morel, 𝔸¹-Algebraic Topology over a Field, Lecture Notes in Mathematics 2052, Springer, 2012](https://doi.org/10.1007/978-3-642-29514-0)
+- [D. Eisenbud and H. I. Levine, An algebraic formula for the degree of a C<sup>∞</sup> map germ (with an appendix by B. Teissier), Annals of Mathematics 106 (1977) 19–38](https://doi.org/10.2307/1971156)
+
+### The localization sequence lets one test a motivic spectrum on a closed piece and on its open complement
+
+**Remember:** Every motivic spectrum is its open part extended by zero, followed by its closed part.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 18G80. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Let S be a Noetherian scheme of finite Krull dimension, let i: Z → S be a closed immersion, and let j: U → S be the open complement. Write SH(S) for the stable motivic homotopy category over S. The functor j<sub>\#</sub>, left adjoint to the restriction j<sup>\*</sup>, extends a spectrum on U by zero. The gluing theorem (Morel and Voevodsky for spaces, Ayoub and Hoyois for spectra) says that, for every E in SH(S), the sequence j<sub>\#</sub> j<sup>\*</sup>(E) → E → i<sub>\*</sub> i<sup>\*</sup>(E) of the counit and the unit is a cofiber sequence.
+
+**Problem.** A motivic spectrum E over S is zero if j<sup>\*</sup>(E) = 0 and i<sup>\*</sup>(E) = 0. Also E comes from Z, that is E ≅ i<sub>\*</sub> i<sup>\*</sup>(E), exactly when j<sup>\*</sup>(E) = 0. In the smallest case S = 𝔸¹ over a field k, Z = {0} and U = 𝔾<sub>m</sub>, let p: 𝔸¹ → Spec k be the projection. Applying p<sub>\#</sub> to the sequence for E = 1 gives a cofiber sequence Σ<sup>∞</sup> 𝔾<sub>m</sub>₊ → Σ<sup>∞</sup> 𝔸¹₊ → p<sub>\#</sub> i<sub>\*</sub> (1). So the closed part p<sub>\#</sub> i<sub>\*</sub> (1) is Σ<sup>∞</sup> (𝔸¹/𝔾<sub>m</sub>), and 𝔸¹/𝔾<sub>m</sub> is the Tate sphere ℙ¹ ≃ S<sup>2,1</sup>. Here S<sup>p,q</sup> is S<sup>p−q</sup> ∧ 𝔾<sub>m</sub><sup>∧q</sup>, with 𝔾<sub>m</sub> pointed at 1.
+
+**How the definition helps.** Each claim is read off the cofiber sequence. If j<sup>\*</sup>(E) and i<sup>\*</sup>(E) vanish, the two outer terms vanish, so E = 0. If j<sup>\*</sup>(E) = 0, the first term vanishes, so the unit E → i<sub>\*</sub> i<sup>\*</sup>(E) is an isomorphism (our own). Conversely j<sup>\*</sup> i<sub>\*</sub> = 0, because U ×S Z is empty and proper base change holds for i (our own). For 𝔸¹, the smooth projection p has p{\#} j<sub>\#</sub> = (p ∘ j)<sub>\#</sub>, which sends 1 to Σ<sup>∞</sup> 𝔾<sub>m</sub>₊ (our own). So SH(S) is glued from SH(U) and SH(Z), as a sheaf on a space is glued from an open set and its closed complement. The work is the gluing theorem itself. Morel and Voevodsky prove it for spaces, and Hoyois shows that the stable version follows from the unstable one.
+
+**Paper or page:** [The six operations in equivariant motivic homotopy theory](https://arxiv.org/abs/1509.02145). It says: “We extend to this equivariant setting the main foundational results of motivic homotopy theory: the (unstable) purity and gluing theorems of Morel and Voevodsky and the (stable) ambidexterity theorem of Ayoub.”
+
+**Sources:**
+
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999)](https://doi.org/10.1007/BF02698831)
+- [M. Hoyois, The six operations in equivariant motivic homotopy theory, Adv. Math. 305 (2017)](https://doi.org/10.1016/j.aim.2016.09.031)
+
+### The motivic Euler characteristic of a field extension is its trace form
+
+**Remember:** The trace of the identity on Spec L is the trace form of L.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55P42, 11E81. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Let k be a field. In the stable motivic homotopy category SH(k), the suspension spectrum of a smooth proper variety X is dualizable: it has a dual DX with an evaluation map X ⊗ DX → 𝟙 and a coevaluation map 𝟙 → DX ⊗ X, where 𝟙 is the sphere spectrum. The Euler characteristic χ(X) is the trace of the identity: coevaluation, then the swap of factors, then evaluation. It is an endomorphism of 𝟙, and Morel identified these with the Grothendieck–Witt ring GW(k) of symmetric bilinear forms. Morel proved this for perfect k; Hoyois shows that it holds for every field.
+
+**Problem.** (Hoyois) For a finite separable field extension L of k, χ(Spec L) is the class of the trace form (x, y) ↦ Tr<sub>L/k</sub>(xy) in GW(k). For example, over ℝ, χ(Spec ℂ) is ⟨2⟩ + ⟨−2⟩, a hyperbolic plane. Its rank 2 counts the complex points of Spec ℂ, and its signature 0 counts its real points.
+
+**How the definition helps.** As a trace, χ is defined from duality alone, so it is additive over disjoint unions and multiplicative over products, and any functor that keeps duality keeps it (our own). When k lies in ℝ, complex realization sends χ(X) to the ordinary Euler characteristic of X(ℂ), which is the rank, and real realization sends it to the Euler characteristic of X(ℝ), which is the signature (our own). For Spec L these are the numbers of complex and of real embeddings of L, and the trace form of L has this rank and this signature (our own check). The work went into Hoyois's trace formula, which computes the trace for étale schemes through Morel's identification (stated by Hoyois over any field). For L = ℚ(√d) over ℚ, the basis 1, √d gives the trace form ⟨2, 2d⟩ (our own check).
+
+**Paper or page:** [A quadratic refinement of the Grothendieck-Lefschetz-Verdier trace formula](https://arxiv.org/abs/1309.6147). It says: “In particular, we show that the Euler characteristic of an étale algebra corresponds to the class of its trace form in the Grothendieck-Witt ring.”
+
+**Sources:**
+
+- [M. Hoyois, A quadratic refinement of the Grothendieck–Lefschetz–Verdier trace formula, Algebraic &amp; Geometric Topology 14 (2014) 3603–3658](https://doi.org/10.2140/agt.2014.14.3603)
+- [F. Morel, 𝔸¹-Algebraic Topology over a Field, Lecture Notes in Mathematics 2052, Springer, 2012](https://doi.org/10.1007/978-3-642-29514-0)
+
+### The motivic recognition principle makes the infinite ℙ¹-loop space of X the free grouplike framed space on X
+
+**Remember:** Grouplike framed motivic spaces are spectra, so the free one on X is the suspension spectrum of X.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55P47, 55P48. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Let k be a perfect field. A framed motivic space is a motivic space (a presheaf of spaces on smooth k-schemes that is 𝔸¹-invariant and a Nisnevich sheaf) with transfers along framed correspondences. Elmanto, Hoyois, Khan, Sosnilo and Yakerson take a framed correspondence from X to Y to be a span X ← Z → Y with Z → X finite syntomic and a trivialization of its cotangent complex in K-theory. A framed motivic space is grouplike if the sheaf of its connected components is a sheaf of groups under the sum of correspondences. The infinite ℙ¹-loop space Ω<sup>∞</sup> E of a motivic spectrum E is its underlying motivic space, and it carries framed transfers.
+
+**Problem.** Recognition principle: over a perfect field k, Ω<sup>∞</sup> is an equivalence from the very effective motivic spectra to the grouplike framed motivic spaces. The very effective spectra are those generated under colimits and extensions by suspension spectra Σ<sup>∞</sup> X₊ of smooth schemes. Hence, for smooth X, the infinite ℙ¹-loop space Ω<sup>∞</sup> Σ<sup>∞</sup> X₊ is the free grouplike framed motivic space on X, built from framed correspondences into X.
+
+**How the definition helps.** Both objects are values of left adjoints of one functor (our own argument). Under the equivalence, Σ<sup>∞</sup> X₊ is left adjoint to taking the underlying motivic space and evaluating at X. The free grouplike framed motivic space on X is left adjoint to the same functor. Left adjoints of one functor agree, so the two objects match. This is the motivic form of a topological pattern: grouplike E∞-spaces are connective spectra, so Ω<sup>∞</sup> Σ<sup>∞</sup> X₊ is the group completion of the free E∞-space on X (our own comparison). The work is the recognition theorem itself. It uses the theorems of Garkusha and Panin that framed presheaves become strictly 𝔸¹-invariant, and Voevodsky's lemma, which links framed correspondences to maps into Thom spaces.
+
+**Paper or page:** [Motivic infinite loop spaces](https://arxiv.org/abs/1711.05248). It says: “Our main result is that grouplike framed motivic spaces are equivalent to the full subcategory of motivic spectra generated under colimits by suspension spectra.”
+
+**Sources:**
+
+- [E. Elmanto, M. Hoyois, A. A. Khan, V. Sosnilo and M. Yakerson, Motivic infinite loop spaces, Camb. J. Math. 9 (2021)](https://doi.org/10.4310/CJM.2021.v9.n2.a3)
+- [G. Garkusha and I. Panin, Framed motives of algebraic varieties (after V. Voevodsky), J. Amer. Math. Soc. 34 (2021)](https://doi.org/10.1090/jams/958)
+
+### The projection formula makes the cohomology of a proper scheme one object tensored with the coefficients
+
+**Remember:** For a proper map, pushing forward the coefficients is pushing forward 1 and then tensoring.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 18G80. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Let f: X → S be a proper morphism of Noetherian schemes of finite Krull dimension. It gives a pullback f<sup>\*</sup> and a pushforward f<sub>\*</sub> between the stable motivic homotopy categories SH(S) and SH(X). Proper base change says: for every morphism g: T → S, with base change f<sub>T</sub>: X<sub>T</sub> → T and g′: X<sub>T</sub> → X, the natural map g<sup>\*</sup> f<sub>\*</sub> → f<sub>T\*</sub> g′<sup>\*</sup> is an isomorphism. The projection formula says that the natural map f<sub>\*</sub>(A) ⊗ B → f<sub>\*</sub>(A ⊗ f<sup>\*</sup>(B)) is an isomorphism for every A on X and B on S.
+
+**Problem.** For every motivic spectrum E over S, f<sub>\*</sub> f<sup>\*</sup>(E) ≅ f<sub>\*</sub>(1) ⊗ E. So the E-cohomology of X, the groups \[1, f<sub>\*</sub> f<sup>\*</sup>(E)(q)\[p\]\], depends on X only through the one object f<sub>\*</sub>(1) in SH(S). This object commutes with base change: g<sup>\*</sup> f<sub>\*</sub>(1) ≅ f<sub>T\*</sub>(1). For X = ℙ¹<sub>S</sub> this gives E<sup>p,q</sup>(ℙ¹<sub>S</sub>) ≅ E<sup>p,q</sup>(S) ⊕ E<sup>p−2,q−1</sup>(S) for every E, oriented or not.
+
+**How the definition helps.** Put A = 1 in the projection formula: f<sub>\*</sub>(1) ⊗ E ≅ f<sub>\*</sub>(f<sup>\*</sup>(E)) (our own step). The base change claim is proper base change applied to 1, since g′<sup>\*</sup>(1) = 1 (our own). For ℙ¹<sub>S</sub>, f<sub>\*</sub>(1) is the dual of Σ<sup>∞</sup> ℙ¹₊, and the point ∞ splits it as 1 ⊕ 1(−1)\[−2\], where 1(1)\[2\] is the suspension spectrum of (ℙ¹, ∞) (our own). The work is the proof of the two isomorphisms for SH. Hoyois states them for f<sub>!</sub> in his Theorem 6.18, and the quote turns f<sub>!</sub> into f<sub>\*</sub> for proper f. Ayoub built the formalism for quasi-projective morphisms, and Cisinski and Déglise extended it to all separated morphisms of finite type using Chow's lemma (Hoyois, introduction).
+
+**Paper or page:** [The six operations in equivariant motivic homotopy theory](https://arxiv.org/abs/1509.02145). It says: “(Proper pushforward) If f is a proper G-morphism, there is a canonical equivalence f<sub>!</sub> ≃ f<sub>\*</sub>.”
+
+**Sources:**
+
+- [D.-C. Cisinski and F. Déglise, Triangulated categories of mixed motives, Springer Monographs in Mathematics, Springer, 2019](https://doi.org/10.1007/978-3-030-33242-6)
+- [M. Hoyois, The six operations in equivariant motivic homotopy theory, Adv. Math. 305 (2017)](https://doi.org/10.1016/j.aim.2016.09.031)
+
 ### The quadric ∑xᵢyᵢ = z(1−z) gives motivic spheres in every characteristic
 
 **Remember:** Use one integral quadric instead of a model for each characteristic.
@@ -43294,6 +44788,64 @@ $$”
 **Sources:**
 
 - [Aravind Asok, Affine representability of quadrics revisited, arXiv:2104.08208 (2022)](https://arxiv.org/abs/2104.08208v2)
+
+### The six functor formalism makes compactly supported cohomology multiply over products
+
+**Remember:** Base change and the projection formula turn a product into a tensor product.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 18G80, 18M05. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A six functor formalism gives each scheme X a category with a tensor product ⊗ and an internal Hom. It gives each morphism f two adjoint pairs, f<sup>\*</sup> with f<sub>\*</sub> and f<sub>!</sub> with f<sup>!</sup>. These obey rules: (g ∘ f)<sub>!</sub> ≅ g<sub>!</sub> f<sub>!</sub>; base change g<sup>\*</sup> f<sub>!</sub> ≅ f′<sub>!</sub> g′<sup>\*</sup> for every pullback square; and the projection formula f<sub>!</sub>(A ⊗ f<sup>\*</sup>(B)) ≅ f<sub>!</sub>(A) ⊗ B. The stable motivic homotopy categories SH(X) carry six functors for separated morphisms of finite type. Ayoub proved this for quasi-projective morphisms, Cisinski and Déglise for Noetherian schemes of finite Krull dimension, and Hoyois gave a new proof (his Theorem 6.18).
+
+**Problem.** Let X and Y be separated of finite type over such a base S, with structure maps p<sub>X</sub> and p<sub>Y</sub>, and let p<sub>X×Y</sub> be the structure map of X ×S Y. Then p{X×Y!}(1) ≅ p<sub>X!</sub>(1) ⊗ p<sub>Y!</sub>(1), so compactly supported cohomology objects multiply. The affine line has p<sub>!</sub>(1) ≅ 1(−1)\[−2\], where 1(1)\[2\] is the suspension spectrum of (ℙ¹, ∞). So 𝔸ⁿ<sub>S</sub> has p<sub>!</sub>(1) ≅ 1(−n)\[−2n\].
+
+**How the definition helps.** The proof uses only the rules (our own). Let q: X ×<sub>S</sub> Y → Y and q′: X ×<sub>S</sub> Y → X be the projections, so q is the base change of p<sub>X</sub> along p<sub>Y</sub>. Composition gives p<sub>X×Y!</sub>(1) = p<sub>Y!</sub> q<sub>!</sub> q′<sup>\*</sup>(1). Base change gives p<sub>Y!</sub> p<sub>Y</sub><sup>\*</sup> p<sub>X!</sub>(1). The projection formula with A = 1 gives p<sub>X!</sub>(1) ⊗ p<sub>Y!</sub>(1). No cycle or explicit space enters, which is the insight of the formalism in the quote. The work moved into the proof of the rules for SH, mainly proper base change and the independence of f<sub>!</sub> from the compactification. The value for 𝔸¹ comes from the localization sequence of 𝔸¹ inside ℙ¹ (our own).
+
+**Wikipedia:** [Six operations](https://en.wikipedia.org/wiki/Six_operations). It says: “The basic insight was that many of the elementary facts relating cohomology on X and Y were formal consequences of a small number of axioms.”
+
+**Sources:**
+
+- [D.-C. Cisinski and F. Déglise, Triangulated categories of mixed motives, Springer Monographs in Mathematics, Springer, 2019](https://doi.org/10.1007/978-3-030-33242-6)
+- [M. Hoyois, The six operations in equivariant motivic homotopy theory, Adv. Math. 305 (2017)](https://doi.org/10.1016/j.aim.2016.09.031)
+- [B. Drew and M. Gallauer, The universal six-functor formalism, Ann. K-Theory 7 (2022)](https://doi.org/10.2140/akt.2022.7.599)
+
+### The Suslin complex recovers zero-cycles modulo rational equivalence for projective varieties
+
+**Remember:** Curves finite over a line move points, and for a projective variety these moves are rational equivalence.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14C25. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let Δⁿ be the algebraic n-simplex, the hyperplane x₀ + ⋯ + xₙ = 1 in 𝔸ⁿ⁺¹ over a field k. For a scheme X of finite type over k, the Suslin complex of X has in degree n the free abelian group on integral closed subvarieties of Δⁿ × X that are finite and surjective over Δⁿ. The differential is the alternating sum of the restrictions to the n + 1 faces of Δⁿ. Its homology groups are the Suslin homology groups H<sub>i</sub><sup>S</sup>(X).
+
+**Problem.** There is a natural surjection from H<sub>0</sub><sup>S</sup>(X) onto CH₀(X), the group of zero-cycles modulo rational equivalence, and it is an isomorphism when X is projective. For example, H<sub>0</sub><sup>S</sup>(ℙ¹) = ℤ through the degree. The affine line shows why projectivity matters: H<sub>0</sub><sup>S</sup>(𝔸¹) = ℤ, but CH₀(𝔸¹) = 0.
+
+**How the definition helps.** Since Δ⁰ is a point, degree 0 of the complex is the group of zero-cycles on X. Degree 1 holds curves in 𝔸¹ × X that are finite over the line. The boundary of such a curve is its fibre at one end minus its fibre at the other. These differences are rationally equivalent to zero, so H<sub>0</sub><sup>S</sup>(X) maps onto CH₀(X) (our own). If X is projective, each rational equivalence comes from a curve in ℙ¹ × X. Over 𝔸¹ inside ℙ¹, that curve is proper and quasi-finite, hence finite. After a change of coordinate on ℙ¹ it is allowed in degree 1 (our own). Suslin homology is homotopy invariant, which gives H<sub>0</sub><sup>S</sup>(𝔸¹) = H<sub>0</sub><sup>S</sup>(Spec k) = ℤ (our own). The work is in the higher groups. For example, over a separably closed field, for smooth X and n prime to the characteristic, Suslin homology with ℤ/n coefficients is dual to étale cohomology (Mazza–Voevodsky–Weibel, Corollary 10.11).
+
+**Wikipedia:** [Presheaf with transfers](https://en.wikipedia.org/wiki/Presheaf_with_transfers). It says: “There is an induced surjection H₀<sup>sing</sup>(X/k) → CH₀(X) which is an isomorphism for X projective.”
+
+**Sources:**
+
+- [A. Suslin and V. Voevodsky, Singular homology of abstract algebraic varieties, Inventiones Mathematicae 123 (1996) 61–94](https://doi.org/10.1007/BF01232367)
+- [C. Mazza, V. Voevodsky and C. Weibel, Lecture notes on motivic cohomology, Clay Mathematics Monographs 2, American Mathematical Society, 2006](https://www.claymath.org/library/monographs/cmim02.pdf)
+
+### The swap ε squares to 1, so SH(k) splits rationally, and the Hopf map η dies on the plus part
+
+**Remember:** An involution splits a rational category into its −1 and +1 parts.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55P42, 11E81. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Let k be a perfect field. Let ε be the endomorphism of the sphere 1 in SH(k) given by swapping the two factors of 𝔾<sub>m</sub> ∧ 𝔾<sub>m</sub>. A swap done twice is the identity, so ε² = 1. In the rational category SH(k)<sub>ℚ</sub>, the maps e₊ = (1 − ε)/2 and e₋ = (1 + ε)/2 are complementary idempotents. They split SH(k)<sub>ℚ</sub> as a product of a plus part SH(k)<sub>ℚ</sub><sup>+</sup>, where ε acts as −1, and a minus part SH(k)<sub>ℚ</sub><sup>−</sup>, where ε acts as +1. Morel identified π<sub>0,0</sub>(1) with the Grothendieck–Witt ring GW(k) of quadratic forms, and there ε = −⟨−1⟩.
+
+**Problem.** On the plus part the Hopf map η: 𝔸² − 0 → ℙ¹ is zero, and h = ⟨1⟩ + ⟨−1⟩ acts as 2. So η acts as zero on every rational motivic spectrum on which the swap acts as −1, such as rational motivic cohomology.
+
+**How the definition helps.** Morel's relation ηh = 0 holds in SH(k), and h = 1 − ε since ε = −⟨−1⟩. On the plus part ε = −1, so h = 2 and 2η = 0. With ℚ-coefficients 2 is invertible, so η = 0 (our own two lines). On the minus part ε = 1, so h = 0. There η is invertible: Morel's relation ⟨−1⟩ = 1 + η\[−1\], where \[−1\] is the class of the unit −1, reads η\[−1\] = −ε − 1 = −2 (our own). The splitting costs nothing, since it only uses ε² = 1. The work is to identify the pieces. Morel's computation of π<sub>0,0</sub>(1) is in the quote. Cisinski and Déglise prove that the plus part is the category of rational motives, which over a perfect field is Voevodsky's DM(k, ℚ) (their Theorem 16.2.13). Ananyevskiy, Levine and Panin identify the minus part with rational Witt motives, for a perfect field of characteristic not 2.
+
+**Wikipedia:** [Witt group](https://en.wikipedia.org/wiki/Witt_group). It says: “showed that the Grothendieck–Witt ring of a perfect field is isomorphic to the motivic stable homotopy group of spheres π<sub>0,0</sub>(S<sup>0,0</sup>)”
+
+**Sources:**
+
+- [D.-C. Cisinski and F. Déglise, Triangulated categories of mixed motives, Springer Monographs in Mathematics, Springer, 2019](https://doi.org/10.1007/978-3-030-33242-6)
+- [A. Ananyevskiy, M. Levine and I. Panin, Witt sheaves and the η-inverted sphere spectrum, J. Topol. 10 (2017)](https://doi.org/10.1112/topo.12015)
 
 ### The Tate heart classifies motivic extensions
 
@@ -43332,6 +44884,139 @@ $$”
 **Sources:**
 
 - [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### The universal property of SH(ℂ) reduces complex Betti realization to three checks on complex points
+
+**Remember:** To map out of SH(S), check Nisnevich squares, the affine line and ℙ¹.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 18N60, 55P42. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Let S be a Noetherian scheme of finite Krull dimension. An elementary Nisnevich square covers a smooth S-scheme X by an open U and an étale map V → X that is an isomorphism over X − U. Robalo proved that SH(S), with its smash product, is the universal presentable symmetric monoidal stable ∞-category under the smooth S-schemes in which three things hold. Each elementary Nisnevich square becomes a pushout. Each projection X × 𝔸¹ → X becomes an equivalence. The cofiber of the point ∞ → ℙ¹ becomes invertible. So a colimit-preserving symmetric monoidal functor out of SH(S) is the same as a symmetric monoidal functor out of smooth S-schemes with these three properties.
+
+**Problem.** There is a unique colimit-preserving symmetric monoidal functor Be from SH(ℂ) to the classical stable homotopy category with Be(Σ<sup>∞</sup> X₊) = Σ<sup>∞</sup> X(ℂ)₊ for every smooth complex variety X. Here X(ℂ) has the analytic topology. Be sends the motivic sphere S<sup>p,q</sup> = S<sup>p−q</sup> ∧ 𝔾<sub>m</sub><sup>∧q</sup> to the sphere S<sup>p</sup>.
+
+**How the definition helps.** By the universal property it is enough to check three facts about complex points (our own). A Nisnevich square of varieties gives a homotopy pushout of spaces of complex points (our own). The space 𝔸¹(ℂ) = ℂ is contractible. And ℙ¹(ℂ) is the 2-sphere, which is invertible in classical spectra. Complex points also take products to products. Since 𝔾<sub>m</sub>(ℂ) = ℂ<sup>×</sup> is a circle up to homotopy, S<sup>p,q</sup> goes to S<sup>p−q</sup> ∧ S<sup>q</sup> = S<sup>p</sup> (our own). Without the universal property, each realization needs a construction on a model category of spectra, as the quote implies. The work moved into Robalo's theorem, which compares symmetric ℙ¹-spectra with the inversion of ℙ¹ in ∞-categories.
+
+**Paper or page:** [Noncommutative Motives I: A Universal Characterization of the Motivic Stable Homotopy Theory of Schemes](https://arxiv.org/abs/1206.3645). It says: “This characterization trivializes the problem of finding motivic monoidal realizations and opens the way to compare the motivic theory of schemes with other motivic theories.”
+
+**Sources:**
+
+- [M. Robalo, K-theory and the bridge from motives to noncommutative motives, Adv. Math. 269 (2015)](https://doi.org/10.1016/j.aim.2014.10.011)
+- [B. Drew and M. Gallauer, The universal six-functor formalism, Ann. K-Theory 7 (2022)](https://doi.org/10.2140/akt.2022.7.599)
+
+### The zero slice of the motivic sphere is Hℤ, so every slice is a module over motivic cohomology
+
+**Remember:** Filter by the number of ℙ¹ factors, as the Postnikov tower filters by degree.
+
+*Makes the theorem clean to state or prove.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55P42, 19E15. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Work in the stable motivic homotopy category SH(k) over a perfect field k. Bigrading: S<sup>p,q</sup> is the smash product of p − q simplicial circles and q copies of 𝔾<sub>m</sub>, so 𝔾<sub>m</sub> = S<sup>1,1</sup> and ℙ¹ = S<sup>2,1</sup>. The effective part SH<sup>eff</sup>(k) is the smallest full subcategory that contains Σ<sup>∞</sup> X₊ for every smooth k-scheme X and is closed under S<sup>1,0</sup>-suspension and desuspension, cofibers and direct sums. For each integer q, every spectrum E has a universal map f<sub>q</sub> E → E from the subcategory S<sup>2q,q</sup> ∧ SH<sup>eff</sup>(k), and these maps form a tower ⋯ → f<sub>q+1</sub> E → f<sub>q</sub> E → ⋯ → E. The qth slice s<sub>q</sub> E is the cofiber of f<sub>q+1</sub> E → f<sub>q</sub> E.
+
+**Problem.** Over a perfect field, the zeroth slice of the sphere spectrum S<sup>0,0</sup> is the motivic cohomology spectrum Hℤ. So every slice s<sub>q</sub> E of every motivic spectrum E is a module over Hℤ, and the slice tower gives a spectral sequence that starts from motivic cohomology, like the Atiyah–Hirzebruch spectral sequence of topology.
+
+**How the definition helps.** The slice tower plays the role of the Postnikov tower, with the number of ℙ¹ factors in place of the degree, and the theorem is the analogue of the Hurewicz fact that the bottom layer of the sphere is Hℤ (our own). The module statement then follows from Pelaez's theorem that the slice filtration respects the smash product: s₀ of the sphere is a ring and each s<sub>q</sub> E is a module over it. The work is Levine's identification of s₀ of the sphere over a perfect field. He builds a tower from cycles in general position, as in Bloch's higher Chow groups, and proves that it is the slice tower.
+
+**Paper or page:** [The homotopy coniveau tower](https://arxiv.org/abs/math/0510334). It says: “We also show that the 0th layer for the motivic sphere spectrum is the motivic cohomology spectrum, which gives the layers for a general P¹-spectrum the structure of a module over motivic cohomology.”
+
+**Sources:**
+
+- [M. Levine, The homotopy coniveau tower, Journal of Topology (2007)](https://doi.org/10.1112/jtopol/jtm004)
+- [P. Pelaez, Multiplicative properties of the slice filtration, Astérisque 335 (2011); arXiv:0806.1704](https://arxiv.org/abs/0806.1704)
+
+### The Čech nerve of a Nisnevich cover is locally weakly equivalent to the scheme it covers
+
+**Remember:** Test at every point; at a henselian point the cover has a section.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 18N40, 55U10. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** A simplicial presheaf F on smooth k-schemes gives a simplicial set F(X) for each X. A map F → G is a local weak equivalence for the Nisnevich topology if, for every smooth Y and point y of Y, the map of stalks y<sup>\*</sup> F → y<sup>\*</sup> G is a weak equivalence of simplicial sets. The stalk y<sup>\*</sup> F is the colimit of F(V) over the étale maps V → Y with a point over y of the same residue field. Jardine's general definition uses sheaves of homotopy groups; it agrees here because these stalks detect isomorphisms of sheaves.
+
+**Problem.** Let {U<sub>i</sub> → X} be a Nisnevich cover, let U be the disjoint union of the U<sub>i</sub>, and let Č be its Čech nerve, whose n-simplices are U ×<sub>X</sub> ⋯ ×<sub>X</sub> U with n + 1 factors. Then the map from the presheaf represented by Č to the presheaf represented by X is a local weak equivalence. For the étale cover 𝔸¹ − 0 → 𝔸¹ − 0, x ↦ x², over ℚ, which is not Nisnevich, it is not.
+
+**How the definition helps.** Stalks commute with finite limits, so the stalk of Č at y is the Čech nerve of the map of sets U(S) → X(S), where S = Spec O<sub>Y,y</sub><sup>h</sup> is a henselian local scheme (our own). Over each map a: S → X, the fibre is the nerve of the category with one arrow between any two elements of a set, and this nerve is contractible when the set is not empty (our own). The set is not empty, because a pulls the cover back to a Nisnevich cover of S, and such a cover has a section (our own). In the étale example, the generic point has no square root of x over ℚ(x), so the fibre is empty (our own). The definition by stalks makes the check pointwise; the work is that henselian stalks are enough points.
+
+**Wikipedia:** [A¹ homotopy theory](https://en.wikipedia.org/wiki/A%C2%B9_homotopy_theory). It says: “f is a weak equivalence if, for any fibre functor x of T, the morphism of simplicial sets x\*f : x\*𝒳 → x\*𝒴 is a weak equivalence.”
+
+**Sources:**
+
+- [J. F. Jardine, Simplicial presheaves, Journal of Pure and Applied Algebra 47 (1987) 35–87](https://doi.org/10.1016/0022-4049(87)90100-9)
+- [Fabien Morel and Vladimir Voevodsky, 𝔸¹-homotopy theory of schemes, Publications Mathématiques de l'IHÉS 90 (1999) 45–143](https://doi.org/10.1007/BF02698831)
+
+### The η-inverted sphere has the Witt ring in degree 0 and nothing in degrees 1 and 2
+
+**Remember:** Invert η and the sphere becomes a Witt-ring object with empty low stems.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 11E81, 55Q45. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let k be a field of characteristic not 2. Bigrading: S<sup>p,q</sup> is the smash product of p − q simplicial circles and q copies of 𝔾<sub>m</sub>, so 𝔾<sub>m</sub> = S<sup>1,1</sup> and ℙ¹ = S<sup>2,1</sup>. The algebraic Hopf map η: S<sup>1,1</sup> → S<sup>0,0</sup> comes from the map 𝔸² − 0 → ℙ¹. The η-inverted sphere is the colimit of S<sup>0,0</sup> → S<sup>−1,−1</sup> → S<sup>−2,−2</sup> → ⋯, where each map is multiplication by η. In it, η is invertible, so π<sub>p,q</sub> depends only on n = p − q; write π<sub>n</sub> for this group. The Witt ring W(k) is the ring of symmetric bilinear forms modulo the hyperbolic plane.
+
+**Problem.** π₀ of the η-inverted sphere is W(k), and π₁ and π₂ are zero (Röndigs). Over ℝ, real points turn η into a map of degree 2 on the circle, so the η-inverted sphere becomes the classical sphere with 2 inverted, whose π₁ and π₂ are also zero.
+
+**How the definition helps.** The colimit definition makes π₀ the colimit of the groups π<sub>m,m</sub> of the sphere for m ≥ 0 (our own). Morel showed that each of these is W(k) for m ≥ 1 and that η maps each one isomorphically to the next, so π₀ = W(k) (our own). The real points of 𝔸² − 0 → ℙ¹ form the map from the punctured plane to the real projective line, which has degree 2 on the circle (our own). The work for π₁ and π₂ is Röndigs's computation. Bachmann and Hopkins later computed the 2-local η-inverted stems over fields of characteristic not 2.
+
+**Paper or page:** [On the η-inverted sphere](https://arxiv.org/abs/1602.08798). It says: “It is shown that the first and second homotopy groups of the η-inverted sphere spectrum over a field of characteristic not two are zero.”
+
+**Sources:**
+
+- [O. Röndigs, On the η-inverted sphere, arXiv:1602.08798](https://arxiv.org/abs/1602.08798)
+- [F. Morel, A¹-Algebraic Topology over a Field, Lecture Notes in Mathematics 2052, Springer, 2012](https://doi.org/10.1007/978-3-642-29514-0)
+
+### The 𝔸¹-degree of z ↦ z² is the hyperbolic form ⟨1⟩ + ⟨−1⟩
+
+**Remember:** Count the preimages of a value, but weight each one by the square class of the derivative.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55M25, 11E81. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Let k be a field of characteristic not 2. In motivic homotopy theory the projective line ℙ¹ plays the role of the 2-sphere. Morel proved that the stable homotopy classes of maps from the motivic sphere to itself form the Grothendieck–Witt ring GW(k), the ring of formal differences of nondegenerate symmetric bilinear forms over k. Morel's own proof assumes that k is perfect; Hoyois removes this assumption by base change. The 𝔸¹-Brouwer degree of a map f: ℙ¹ → ℙ¹ with f(∞) = ∞ is its stable homotopy class, an element of GW(k). We write ⟨a⟩ for the rank one form axy.
+
+**Problem.** Let f be a nonconstant polynomial, viewed as a map ℙ¹ → ℙ¹ with f(∞) = ∞ and no other preimage of ∞. Let y be a value in k whose preimages x are all in k and satisfy f′(x) ≠ 0. Then the degree of f is the sum of ⟨f′(x)⟩ over these x. For f(z) = z² and y = 1 this gives ⟨2⟩ + ⟨−2⟩ ≅ ⟨1⟩ + ⟨−1⟩, the hyperbolic form. Its rank 2 is the degree of z ↦ z² on the Riemann sphere, and its signature 0 is the degree of the same map on the real circle ℝ ∪ {∞}.
+
+**How the definition helps.** The degree is defined as a homotopy class, so it cannot depend on the value y (our own). This makes an algebraic fact automatic: the form Σ⟨f′(x)⟩ over f(x) = y is the same for every such y. For z² and y = c² it is ⟨2c⟩ + ⟨−2c⟩, and ⟨b⟩ + ⟨−b⟩ is always the hyperbolic plane (our own check). The work went into Morel's computation of the stable endomorphisms of the sphere as GW(k), into the theorem of Kass and Wickelgren that the degree of such a map is the sum of its local degrees over a rational point (their Proposition 14), and into their theorem that a simple zero contributes ⟨f′(x)⟩. Cazanave gave a second formula: the degree of A/B is the class of the Bézout form of A and B. For z² the Bézoutian (s² − t²)/(s − t) = s + t has the matrix with rows (0,1) and (1,0), again hyperbolic (our own check).
+
+**Wikipedia:** [Witt group](https://en.wikipedia.org/wiki/Witt_group). It says: “showed that the Grothendieck–Witt ring of a perfect field is isomorphic to the motivic stable homotopy group of spheres π<sub>0,0</sub>(S<sup>0,0</sup>)”
+
+**Sources:**
+
+- [F. Morel, 𝔸¹-Algebraic Topology over a Field, Lecture Notes in Mathematics 2052, Springer, 2012](https://doi.org/10.1007/978-3-642-29514-0)
+- [C. Cazanave, Algebraic homotopy classes of rational functions, Annales scientifiques de l'École normale supérieure 45 (2012) 511–534](https://doi.org/10.24033/asens.2172)
+- [J. L. Kass and K. Wickelgren, The class of Eisenbud–Khimshiashvili–Levine is the local 𝔸¹-Brouwer degree, Duke Mathematical Journal 168 (2019) 429–469](https://doi.org/10.1215/00127094-2018-0046)
+
+### Thom classes that restrict to the suspension of 1 make the motivic Thom isomorphism a Mayer–Vietoris argument
+
+**Remember:** On a trivial bundle the Thom class is a suspension, and suspension is an isomorphism.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55P42. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Let E be a commutative ring spectrum in the stable motivic homotopy category SH(k) of a field k. For a vector bundle V of rank r on a smooth k-scheme X, the Thom space Th(V) is V divided by the complement of its zero section. An orientation of E assigns to each such V a Thom class th(V) in E<sup>2r,r</sup>(Th(V)). The classes must be natural under pullback and multiplicative, th(V ⊕ W) = th(V)th(W). For the trivial line bundle on a point, whose Thom space is ℙ¹, th must be the image of 1 under the suspension isomorphism E<sup>0,0</sup>(k) ≅ E<sup>2,1</sup>(ℙ¹).
+
+**Problem.** Let E be oriented, and let V be a vector bundle of rank r on a smooth k-scheme X. Then multiplication by th(V) is an isomorphism E<sup>p,q</sup>(X) → E<sup>p+2r,q+r</sup>(Th(V)) for all p and q. This is the Thom isomorphism.
+
+**How the definition helps.** The axioms settle the trivial case. For V = O<sup>r</sup>, the Thom space is X₊ smashed with r copies of ℙ¹, and multiplicativity and the normalization make th(V) the r-fold suspension of 1. So the map is the suspension isomorphism (our own). A general V is trivial on the open sets of a finite Zariski cover. Thom spaces satisfy Mayer–Vietoris for such covers, and naturality makes the Thom classes agree on overlaps. The five lemma and induction on the number of open sets give the theorem (our own outline). The work is to build the Thom classes. Panin, Pimenov and Röndigs show that orientations of E correspond to maps of ring spectra MGL → E.
+
+**Paper or page:** [A universality theorem for Voevodsky's algebraic cobordism spectrum](https://arxiv.org/abs/0709.4116). It says: “For a commutative monoid E in the category SH(k) we identify the set of monoid homomorphisms from MGL to E in the motivic stable homotopy category with the set of all orientations of E.”
+
+**Sources:**
+
+- [I. Panin, K. Pimenov and O. Röndigs, A universality theorem for Voevodsky's algebraic cobordism spectrum, Homology, Homotopy and Applications 10 (2008) 212–226](https://doi.org/10.4310/hha.2008.v10.n2.a11)
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publications Mathématiques de l'IHÉS 90 (1999) 45–143](https://doi.org/10.1007/BF02698831)
+
+### Thom spaces as E/(E − 0) become quotients of projective bundles
+
+**Remember:** Add a line at infinity: the bundle minus its zero section retracts onto the hyperplane at infinity.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55R25. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Let E → X be a vector bundle over a smooth scheme X over a field k, with zero section X ⊂ E. Its Thom space is the quotient Nisnevich sheaf Th(E) = E/(E − X), pointed by the collapsed part. Write ℙ(V) for the bundle of lines in a vector bundle V.
+
+**Problem.** In the pointed motivic homotopy category, Th(E) ≃ ℙ(E ⊕ 𝒪)/ℙ(E), where ℙ(E) sits in ℙ(E ⊕ 𝒪) as the lines inside E ⊕ 0. For the trivial bundle of rank n over a point this gives ℙⁿ/ℙ<sup>n−1</sup> ≃ 𝔸ⁿ/(𝔸ⁿ − 0) ≃ S<sup>2n,n</sup>, with S<sup>p,q</sup> = (S¹)<sup>∧(p−q)</sup> ∧ 𝔾<sub>m</sub><sup>∧q</sup>.
+
+**How the definition helps.** The lines (v : 1) form an open copy of E in P = ℙ(E ⊕ 𝒪), with complement ℙ(E), and the zero section is the closed X of lines (0 : 1). The quotient P/(P − X) depends only on an open neighbourhood of X, so it equals E/(E − X) (our own). The open P − X maps to ℙ(E) by (v : s) ↦ (v), and this is a line bundle, so ℙ(E) → P − X is an 𝔸¹-weak equivalence (our own). The quotient by a subobject is a homotopy cofibre, so P/(P − X) ≃ P/ℙ(E) (our own). The work went into excision and into the 𝔸¹-invariance of vector bundles.
+
+**Wikipedia:** [Thom space](https://en.wikipedia.org/wiki/Thom_space). It says: “the Thom space of a trivial bundle on B of rank k is isomorphic to the kth suspension of B₊, B with a disjoint point added”
+
+**Sources:**
+
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
 
 ### Torsion effective motivic sheaves prime to the residue characteristic are étale sheaves
 
@@ -43372,6 +45057,64 @@ $$”
 
 - [Theodosis Alexandrou and Stefan Schreieder, Truncated pushforwards and refined unramified cohomology](https://arxiv.org/abs/2406.07092)
 - [Vladimir Voevodsky, On motivic cohomology with ℤ/ℓ coefficients (2011)](https://annals.math.princeton.edu/2011/174-1/p11)
+
+### Twisting by the Thom space of the tangent bundle gives Poincaré duality for every motivic spectrum
+
+**Remember:** Where topology shifts by the dimension, motivic theory twists by the tangent bundle.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55P42. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** For a vector bundle V on a scheme X, the Thom space Th(V) is the quotient V/(V − 0) of V by the complement of its zero section. Its suspension spectrum is invertible in SH(X), and the Thom twist Σ<sup>V</sup> is the smash product with it. For the trivial bundle of rank d, Σ<sup>V</sup> is the shift (d)\[2d\], where 1(1)\[2\] is the suspension spectrum of (ℙ¹, ∞). Relative purity says: for a smooth separated morphism f: X → S of finite type, with tangent bundle T<sub>f</sub>, the exceptional pullback is f<sup>!</sup> ≅ Σ<sup>T<sub>f</sub></sup> f<sup>\*</sup>.
+
+**Problem.** Let S be Noetherian of finite Krull dimension, and let f: X → S be smooth of relative dimension d with trivial tangent bundle, such as 𝔾<sub>m</sub><sup>d</sup> or 𝔸<sup>d</sup> over S. Define Borel–Moore E-homology by E<sup>BM</sup><sub>p,q</sub>(X) = \[1<sub>X</sub>(q)\[p\], f<sup>!</sup>(E)\] and E-cohomology by E<sup>p,q</sup>(X) = \[Σ<sup>∞</sup> X₊, E(q)\[p\]\]. Then E<sup>BM</sup><sub>p,q</sub>(X) ≅ E<sup>2d−p,d−q</sup>(X) for every motivic spectrum E over S.
+
+**How the definition helps.** With a trivial tangent bundle, purity reads f<sup>!</sup>(E) ≅ f<sup>\*</sup>(E)(d)\[2d\]. So \[1<sub>X</sub>(q)\[p\], f<sup>!</sup>(E)\] = \[1<sub>X</sub>, f<sup>\*</sup>(E)(d−q)\[2d−p\]\]. The adjunction between f<sub>\#</sub> and f<sup>\*</sup>, with f<sub>\#</sub>(1<sub>X</sub>) = Σ<sup>∞</sup> X₊, turns this into E<sup>2d−p,d−q</sup>(X) (our own). This is the shape of the Poincaré duality of motivic cohomology (as in Wikipedia's article on motivic cohomology), but it needs no orientation of E (our own). For a general smooth f the twist is by the Thom space of T<sub>f</sub>, not a shift, and an orientation of E turns it back into a shift (our own). The work is the purity isomorphism itself. In Hoyois's account it rests on ambidexterity for smooth projective morphisms, whose proof uses purity for smooth closed pairs, which in turn comes from deformation to the normal bundle.
+
+**Paper or page:** [The six operations in equivariant motivic homotopy theory](https://arxiv.org/abs/1509.02145). It says: “it also provides an explicit description of the twisting equivalence Tw<sub>f</sub>, showing that it depends only on the relative tangent bundle of f.”
+
+**Sources:**
+
+- [D.-C. Cisinski and F. Déglise, Triangulated categories of mixed motives, Springer Monographs in Mathematics, Springer, 2019](https://doi.org/10.1007/978-3-030-33242-6)
+- [F. Déglise, F. Jin and A. A. Khan, Fundamental classes in motivic homotopy theory, J. Eur. Math. Soc. 23 (2021)](https://doi.org/10.4171/JEMS/1094)
+- [M. Hoyois, The six operations in equivariant motivic homotopy theory, Adv. Math. 305 (2017)](https://doi.org/10.1016/j.aim.2016.09.031)
+
+### Two circles make the motivic sphere of bidegree (p, q) realize to a p-sphere over ℂ and to a (p − q)-sphere over ℝ
+
+**Remember:** 𝔾<sub>m</sub> is a circle over ℂ and two points over ℝ.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55Q05, 14F45. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** The simplicial circle S¹ is Δ¹/∂Δ¹, a constant motivic space. The Tate circle is 𝔾<sub>m</sub> = 𝔸¹ − 0 pointed at 1. We use the convention S<sup>p,q</sup> = (S¹)<sup>∧(p−q)</sup> ∧ 𝔾<sub>m</sub><sup>∧q</sup> for p ≥ q ≥ 0, where ∧ is the smash product. So S<sup>1,0</sup> = S¹ and S<sup>1,1</sup> = 𝔾<sub>m</sub>.
+
+**Problem.** For a subfield k of ℂ, complex points give a functor from H(k) to the homotopy category of spaces, and it sends S<sup>p,q</sup> to the sphere S<sup>p</sup>. For a subfield k of ℝ, real points send S<sup>p,q</sup> to S<sup>p−q</sup>.
+
+**How the definition helps.** Both functors take smash products to smash products and send S¹ to the topological circle (our own). The complex points of 𝔾<sub>m</sub> are ℂ<sup>×</sup>, which deform to a circle, so the q factors 𝔾<sub>m</sub> add q dimensions. The real points are ℝ<sup>×</sup>, which deform to the two points ±1, so smashing with them changes nothing (our own). The two indices record these two behaviours. The work is to show that the realizations exist on H(k). They must send Nisnevich squares to homotopy pushouts and 𝔸¹ to a contractible space (our own).
+
+**Wikipedia:** [A¹ homotopy theory](https://en.wikipedia.org/wiki/A%C2%B9_homotopy_theory). It says: “There are two kinds of spheres in the theory: those coming from the multiplicative group playing the role of the 1-sphere in topology, and those coming from the simplicial sphere (considered as constant simplicial sheaf).”
+
+**Sources:**
+
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
+
+### Very effective motivic spectra are connective, while effective ones need not be
+
+**Remember:** Allow S¹-desuspension and you lose connectivity; forbid it and you keep it.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55P42. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Work in the stable motivic homotopy category SH(k) over a perfect field k. Bigrading: S<sup>p,q</sup> is the smash product of p − q simplicial circles and q copies of 𝔾<sub>m</sub>, so 𝔾<sub>m</sub> = S<sup>1,1</sup> and ℙ¹ = S<sup>2,1</sup>. The effective spectra form the smallest full subcategory that contains Σ<sup>∞</sup> X₊ for every smooth k-scheme X and is closed under cofibers, direct sums, and suspension and desuspension by the simplicial circle S<sup>1,0</sup>. The very effective spectra form the smallest full subcategory that contains S<sup>n,0</sup> ∧ Σ<sup>∞</sup> X₊ for every smooth X and every n ≥ 0 and is closed under cofibers, direct sums and extensions. So desuspension by S<sup>1,0</sup> is allowed in the first but not in the second. A spectrum E is connective if its homotopy sheaves π<sub>p,q</sub>E vanish whenever p − q &lt; 0.
+
+**Problem.** Every very effective spectrum is effective and connective. The effective spectrum S<sup>−1,0</sup> ∧ S<sup>0,0</sup> is not connective, since its π<sub>−1,0</sub> is π<sub>0,0</sub> of the sphere, the Grothendieck–Witt group GW(k), which is not zero. So it is not very effective.
+
+**How the definition helps.** Connective spectra are closed under cofibers, direct sums, extensions and S<sup>1,0</sup>-suspension, so it is enough to check the generators S<sup>n,0</sup> ∧ Σ<sup>∞</sup> X₊ with n ≥ 0 (our own). For n = 0 this is Morel's stable 𝔸¹-connectivity theorem, and suspension keeps the property (our own). The work is Morel's theorem. Bachmann proved the converse over a perfect field: an effective and connective spectrum is very effective. So the very effective cover of Hermitian K-theory in the quote behaves like a connective cover in topology.
+
+**Paper or page:** [On very effective hermitian K-theory](https://arxiv.org/abs/1712.01349). It says: “We argue that the very effective cover of hermitian K-theory in the sense of motivic homotopy theory is a convenient algebro-geometric generalization of the connective real topological K-theory spectrum.”
+
+**Sources:**
+
+- [F. Morel, The stable 𝔸¹-connectivity theorems, K-Theory (2005)](https://doi.org/10.1007/s10977-005-1562-7)
+- [T. Bachmann, The generalized slices of Hermitian K-theory, Journal of Topology (2017)](https://doi.org/10.1112/topo.12032)
+- [M. Spitzweck and P. A. Østvær, Motivic twisted K-theory, Algebraic &amp; Geometric Topology 12 (2012)](https://doi.org/10.2140/agt.2012.12.565)
 
 ### Where \|p\| &lt; 1, the Artin–Schreier sequence on the ball makes p invertible on effective motives
 
@@ -43415,6 +45158,24 @@ $$”
 - [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
 - [V. Voevodsky, Cohomological theory of presheaves with transfers, in Cycles, Transfers, and Motivic Homology Theories, Ann. of Math. Stud. 143, Princeton University Press, 2000, 87–137](https://doi.org/10.1515/9781400837120.87)
 
+### Zariski covers turn ℙ¹ into the sphere of bidegree (2, 1) and 𝔸ⁿ − 0 into the sphere of bidegree (2n − 1, n)
+
+**Remember:** Two contractible lines glued along 𝔾<sub>m</sub> make a suspension of 𝔾<sub>m</sub>.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55P40. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Use the convention S<sup>p,q</sup> = (S¹)<sup>∧(p−q)</sup> ∧ 𝔾<sub>m</sub><sup>∧q</sup>, with S¹ the simplicial circle and 𝔾<sub>m</sub> = 𝔸¹ − 0 pointed at 1. A Zariski cover X = U ∪ V gives a homotopy pushout square of U ∩ V, U and V in H(k), because Zariski covers are Nisnevich covers. Affine spaces are contractible in H(k).
+
+**Problem.** Over any field k, in the pointed motivic homotopy category, ℙ¹ ≃ S<sup>2,1</sup> and 𝔸ⁿ − 0 ≃ S<sup>2n−1,n</sup> for n ≥ 1. For example 𝔸² − 0 ≃ S<sup>3,2</sup>.
+
+**How the definition helps.** ℙ¹ is two copies of 𝔸¹ glued along 𝔾<sub>m</sub>. Both copies are contractible, so ℙ¹ is the homotopy pushout of ∗ ← 𝔾<sub>m</sub> → ∗, the suspension S¹ ∧ 𝔾<sub>m</sub> = S<sup>2,1</sup> (our own). For 𝔸ⁿ − 0, take U = (𝔸<sup>n−1</sup> − 0) × 𝔸¹ and V = 𝔸<sup>n−1</sup> × 𝔾<sub>m</sub>. Their intersection is (𝔸<sup>n−1</sup> − 0) × 𝔾<sub>m</sub>, and up to contractible factors the square is the join A ← A × B → B. The join is S¹ ∧ A ∧ B (our own), so 𝔸ⁿ − 0 ≃ S¹ ∧ (𝔸<sup>n−1</sup> − 0) ∧ 𝔾<sub>m</sub>. Induction from 𝔸¹ − 0 = S<sup>1,1</sup> gives S<sup>2n−1,n</sup> (our own). The work is the descent theorem for Nisnevich squares behind the first step.
+
+**Wikipedia:** [A¹ homotopy theory](https://en.wikipedia.org/wiki/A%C2%B9_homotopy_theory). It says: “This leads to a theory of motivic spheres S<sup>p,q</sup> with two indices.”
+
+**Sources:**
+
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
+
 ### Étale truncation locates the comparison range
 
 **Remember:** Keep étale cohomology sheaves up to the weight.
@@ -43432,6 +45193,64 @@ $$”
 **Sources:**
 
 - [Vladimir Voevodsky, On motivic cohomology with ℤ/ℓ coefficients (2011)](https://annals.math.princeton.edu/2011/174-1/p11)
+
+### 𝔸¹-connected components are hit by points, so a conic with no real point is not 𝔸¹-connected
+
+**Remember:** Every 𝔸¹-component over a field comes from a point, so no points means no components.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14G05. arXiv math.AG. Level 4: research.
+
+**Definition.** For a motivic space X over a field k, the sheaf of 𝔸¹-connected components π₀<sup>𝔸¹</sup>(X) is the Nisnevich sheaf associated with U ↦ \[U, X\], the set of maps from U to X in the unstable motivic homotopy category H(k). X is 𝔸¹-connected if π₀<sup>𝔸¹</sup>(X) is the one-point sheaf.
+
+**Problem.** For every motivic space X, the map X → π₀<sup>𝔸¹</sup>(X) is an epimorphism of Nisnevich sheaves (Morel and Voevodsky's unstable 0-connectivity theorem). So for each finitely generated separable field extension F of k, the map X(F) → π₀<sup>𝔸¹</sup>(X)(F) is onto. Hence the conic x² + y² + z² = 0 in ℙ² over ℝ is not 𝔸¹-connected, although over ℂ it is ℙ¹, which is 𝔸¹-connected.
+
+**How the definition helps.** A Nisnevich epimorphism is onto at every stalk. A field F of this kind is the local ring at the generic point of a smooth k-variety, and a field is a Henselian local ring, so Spec F is a stalk (our own). The conic has no real point, so π₀<sup>𝔸¹</sup>(C)(ℝ) is empty, while the one-point sheaf has a point over ℝ (our own). The work is in the 0-connectivity theorem. Its proof builds the 𝔸¹-localization by steps that each keep the map onto π₀ (our own summary). For a smooth proper variety X over k, Asok and Morel prove that π₀<sup>𝔸¹</sup>(X)(F) is the set of F-points modulo the relation generated by morphisms from the affine line, for every finitely generated separable extension F of k (Theorem 2.4.3 in the body of their paper).
+
+**Paper or page:** [Smooth varieties up to A<sup>1-homotopy</sup> and algebraic h-cobordisms](https://arxiv.org/abs/0810.0324). It says: “We provide concrete links between these notions, connectedness of points by chains of affine lines, and various rationality properties of algebraic varieties (e.g., rational connectedness).”
+
+**Sources:**
+
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
+- [A. Asok and F. Morel, Smooth varieties up to 𝔸¹-homotopy and algebraic h-cobordisms, Adv. Math. 227 (2011)](https://doi.org/10.1016/j.aim.2011.04.009)
+
+### 𝔸¹-contractibility kills units, Picard group and K₀, yet the Koras–Russell threefold is not 𝔸³
+
+**Remember:** An 𝔸¹-contractible variety looks like a point to every invariant that H(k) can represent.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14R10. arXiv math.AG. Level 4: research.
+
+**Definition.** A smooth scheme X over a field k is 𝔸¹-contractible if the map X → Spec k is an isomorphism in the unstable motivic homotopy category H(k). Affine space 𝔸ⁿ is 𝔸¹-contractible because the map (x, t) ↦ tx is an 𝔸¹-homotopy from the constant map 0 to the identity.
+
+**Problem.** Let X be a smooth 𝔸¹-contractible scheme over k. Then O(X)<sup>×</sup> = k<sup>×</sup>, Pic(X) = 0 and K₀(X) = ℤ. Over a field of characteristic 0, the Russell cubic x + x²y + z² + t³ = 0 in 𝔸⁴ is 𝔸¹-contractible, but over ℂ it is not isomorphic to 𝔸³.
+
+**How the definition helps.** Units, line bundles and K₀ are represented in H(k): by 𝔾<sub>m</sub>, by the classifying space B𝔾<sub>m</sub>, and by ℤ × BGL<sub>∞</sub> (Morel and Voevodsky). A represented invariant takes the same value on objects that are isomorphic in H(k), so it takes on X its value on Spec k (our own). The work splits in two. Hoyois, Krishna and Østvær showed that smashing a Koras–Russell threefold with ℙ¹ some finite number of times gives a contractible space, and Dubouloz and Fasel removed the smashing. Makar-Limanov's invariant, the ring of functions killed by every locally nilpotent derivation, shows that the Russell cubic is not 𝔸³ (our own summary).
+
+**Wikipedia:** [Koras–Russell cubic threefold](https://en.wikipedia.org/wiki/Koras%E2%80%93Russell_cubic_threefold). It says: “This now follows from the computation that ML(R)=ℂ\[x\] and ML(𝔸³)=ℂ.”
+
+**Paper or page:** [Families of 𝔸¹-contractible affine threefolds](https://arxiv.org/abs/1512.01933). It says: “As a particular case, we show that the Koras-Russell threefolds of the first kind are contractible, extending results of M. Hoyois, A. Krishna and P. A. Ostvaer.”
+
+**Sources:**
+
+- [A. Dubouloz and J. Fasel, Families of 𝔸¹-contractible affine threefolds, Algebraic Geometry 5 (2018)](https://doi.org/10.14231/AG-2018-001)
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
+
+### Algebraic cobordism is built from the relations every oriented theory satisfies, so it maps uniquely to each, and Chow groups are its additive quotient
+
+**Remember:** Generators are maps from smooth varieties; relations are what every oriented theory must obey.
+
+*True by definition.* MSC 14F43 (Other algebro-geometric (co)homologies (e.g., intersection, equivariant, Lawson, Deligne (co)homologies)), 14C15, 55N22. arXiv math.AG. Level 4: research.
+
+**Definition.** Let k be a field of characteristic zero and X a smooth quasi-projective k-scheme. Levine and Morel generate Ω\*(X) by cobordism cycles (f: Y → X; L₁, …, L<sub>r</sub>), with Y smooth, f projective and L<sub>i</sub> line bundles on Y. They impose three relations: a dimension relation, which kills cycles whose line bundles come from a variety of too small dimension; a section relation, which says that c₁ of a line bundle with a transverse section is the class of its zero locus; and a formal group law relation, which makes c₁ of a tensor product follow the universal law over the Lazard ring L.
+
+**Problem.** Over a field k of characteristic zero, Ω\* is the universal oriented cohomology theory on smooth quasi-projective k-schemes. That is, for each oriented theory A there is exactly one map of oriented theories Ω\* → A. For Chow groups this map induces an isomorphism Ω\*(X) ⊗ ℤ ≅ CH\*(X), the tensor product over L, where L acts on ℤ through the additive law x + y.
+
+**How the definition helps.** Universality is almost built in. Each generator and each relation of Ω\* is something that every oriented theory already has, so the map must send the cycle (f: Y → X; L₁, …, L<sub>r</sub>) to f<sub>\*</sub>(c₁(L₁)⋯c₁(L<sub>r</sub>)), and the relations hold in A (our own outline). This forced formula gives uniqueness. Tensoring with ℤ over L turns the formal group law relation into c₁(L ⊗ M) = c₁(L) + c₁(M), which holds in Chow groups (our own). The work is to show that Ω\* is an oriented theory at all, with pullbacks and the projective bundle formula, and that the map to CH\* is bijective. Levine and Morel use resolution of singularities and weak factorization, which is why the field must have characteristic zero (our own summary).
+
+**Wikipedia:** [Algebraic cobordism](https://en.wikipedia.org/wiki/Algebraic_cobordism). It says: “Over a field of characteristic 0, algebraic cobordism is the universal oriented cohomology theory for smooth varieties.”
+
+**Sources:**
+
+- [M. Levine and F. Morel, Algebraic Cobordism, Springer Monographs in Mathematics, Springer, 2007](https://doi.org/10.1007/3-540-36824-8)
 
 ### Atlas cochains retain stabilizer characters
 
@@ -43635,6 +45454,44 @@ $$”
 
 - [Hélène Esnault and Eckart Viehweg, Deligne–Beilinson cohomology, §7.1](https://archive.mpim-bonn.mpg.de/2980/1/preprint_1987_2.pdf)
 
+### The Lazard ring is algebraic cobordism of a point, so products of projective spaces generate varieties rationally
+
+**Remember:** Every formal group law is a ring map from L, and algebraic cobordism of a point is L itself.
+
+*True by definition. Confidence: medium.* MSC 14F43 (Other algebro-geometric (co)homologies (e.g., intersection, equivariant, Lawson, Deligne (co)homologies)), 55N22, 14L05. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** The Lazard ring L is the commutative ring generated by symbols a<sub>ij</sub> for i, j ≥ 1, with exactly the relations that make F(x,y) = x + y + ∑ a<sub>ij</sub> x<sup>i</sup> y<sup>j</sup> commutative and associative. So a ring map from L to a ring R is the same thing as a formal group law over R. Grade L by giving a<sub>ij</sub> the degree i + j − 1; Levine and Morel use minus this degree. Lazard proved that L is a polynomial ring over ℤ with one generator in each positive degree.
+
+**Problem.** Let k be a field of characteristic zero, and let Ω\*(k) be the algebraic cobordism ring of Levine and Morel, spanned by classes \[X\] of smooth projective varieties. The ring map L → Ω\*(k) that classifies the formal group law of algebraic cobordism is an isomorphism (Levine and Morel). So in Ω\*(k) ⊗ ℚ every class \[X\] is a polynomial with rational coefficients in \[ℙ¹\], \[ℙ²\], \[ℙ³\], ….
+
+**How the definition helps.** The universal property gives the map with no work: algebraic cobordism has a formal group law, and a formal group law over Ω\*(k) is a ring map from L (our own). The work is the proof that the map is bijective. It is part of the main theorem of Levine and Morel, whose proof uses resolution of singularities and weak factorization, so they need characteristic zero. For the rational statement, our own argument: over a ring that contains ℚ a formal group law is fixed by its logarithm. Mishchenko's theorem says that in complex cobordism the logarithm is ∑ \[ℂℙⁿ\] x<sup>n+1</sup>/(n+1). Complex realization carries Ω\*(k) ≅ L to complex cobordism (take k = ℚ ⊂ ℂ), so the same formula holds with \[ℙⁿ\] in Ω\*(k) ⊗ ℚ. So the classes \[ℙⁿ\] generate L ⊗ ℚ.
+
+**Paper or page:** [Algebraic cobordism revisited](https://arxiv.org/abs/math/0605196). It says: “As a corollary, the Lazard ring given by products of projective spaces rationally generates all nonsingular projective varieties modulo double point degenerations.”
+
+**Sources:**
+
+- [M. Lazard, Sur les groupes de Lie formels à un paramètre, Bulletin de la Société Mathématique de France 83 (1955) 251–274](https://doi.org/10.24033/bsmf.1462)
+- [M. Levine and F. Morel, Algebraic Cobordism, Springer Monographs in Mathematics, Springer, 2007](https://doi.org/10.1007/3-540-36824-8)
+
+### The projective bundle formula forces every oriented theory on smooth schemes to have a formal group law
+
+**Remember:** Compute c₁ of O(1,1) on ℙⁿ × ℙᵐ and you have read off the formal group law.
+
+*True by definition. Confidence: medium.* MSC 14F43 (Other algebro-geometric (co)homologies (e.g., intersection, equivariant, Lawson, Deligne (co)homologies)), 14C15, 55N22. arXiv math.AG. Level 4: research.
+
+**Definition.** Fix a field k. An oriented cohomology theory A, in the sense of Levine and Morel, assigns to each smooth quasi-projective k-scheme X a graded commutative ring A\*(X). It has pullbacks f<sup>\*</sup> along all morphisms and push-forwards f<sub>\*</sub> along projective morphisms. The axioms are functoriality, the projection formula, base change for transverse squares, the projective bundle formula and homotopy invariance for vector bundles. The first Chern class of a line bundle L is c₁(L) = s<sup>\*</sup> s<sub>\*</sub>(1), where s is the zero section of L. Chow groups and K₀ are examples.
+
+**Problem.** For every oriented cohomology theory A over k there is a unique formal group law F with coefficients in A\*(k) such that c₁(L ⊗ M) = F(c₁(L), c₁(M)) for all line bundles L and M on every smooth quasi-projective k-scheme. Here c₁(L) is nilpotent, so the series has finitely many nonzero terms. For Chow groups F(x,y) = x + y.
+
+**How the definition helps.** The axioms leave no choice. Topology picks an orientation class on ℂℙ<sup>∞</sup>; here the zero-section definition of c₁ needs no choice (our own). Two uses of the projective bundle formula give A\*(ℙⁿ × ℙᵐ) = A\*(k)\[x, y\]/(x<sup>n+1</sup>, y<sup>m+1</sup>), with x and y the first Chern classes of O(1) from the two factors. So c₁ of O(1,1) = O(1) ⊠ O(1) is a unique polynomial in x and y, and these polynomials fit together into one power series F as n and m grow (our own outline). Commutativity and associativity of F come from those of the tensor product (our own). The work is to extend the rule to all line bundles on X and to prove that c₁(L) is nilpotent, which Levine and Morel do.
+
+**Wikipedia:** [Chern class](https://en.wikipedia.org/wiki/Chern_class). It says: “the rule which computes the first Chern class of a tensor product of line bundles in terms of first Chern classes of the factors is not (ordinary) addition, but rather a formal group law.”
+
+**Sources:**
+
+- [M. Levine and F. Morel, Algebraic Cobordism, Springer Monographs in Mathematics, Springer, 2007](https://doi.org/10.1007/3-540-36824-8)
+- [I. Panin, Oriented cohomology theories of algebraic varieties, K-Theory 30 (2003) 265–314](https://doi.org/10.1023/B:KTHE.0000019788.33790.cb)
+
 ### Weak Hodge cochains recover Deligne cohomology
 
 **Remember:** Forget weights and retain the real and filtered comparison.
@@ -43674,6 +45531,24 @@ $$”
 - [Alexander Beilinson, Notes on absolute Hodge cohomology](https://doi.org/10.1090/conm/055.1/862628)
 - [Hélène Esnault and Eckart Viehweg, Deligne–Beilinson cohomology, §2](https://archive.mpim-bonn.mpg.de/2980/1/preprint_1987_2.pdf)
 - [Raphaël Ruimy and Swann Tubach, Nori motives (and mixed Hodge modules) with integral coefficients](https://arxiv.org/abs/2407.01462v2)
+
+### With double point relations, degenerating a smooth plane cubic into a line and a conic shows that its class is zero in cobordism
+
+**Remember:** A smooth fibre equals the two components of a nodal fibre minus a correction from where they meet.
+
+*True by definition. Confidence: medium.* MSC 14F43 (Other algebro-geometric (co)homologies (e.g., intersection, equivariant, Lawson, Deligne (co)homologies)), 14C15, 55N22. arXiv math.AG. Level 4: research.
+
+**Definition.** Fix a field k of characteristic zero and a k-scheme X of finite type. A double point degeneration over X is a projective morphism π: W → X × ℙ¹ with W smooth, such that the fibre W₀ over 0 is smooth (0 is a regular value) and the fibre over ∞ is A ∪ B, two smooth divisors that meet transversally along D = A ∩ B. Let P = ℙ(O<sub>D</sub> ⊕ N), where N is the normal bundle of D in A. The double point relation is \[W₀ → X\] = \[A → X\] + \[B → X\] − \[P → X\]. The group ω<sub>\*</sub>(X) is generated by classes \[Y → X\] of projective morphisms from smooth quasi-projective Y, modulo all double point relations.
+
+**Problem.** Over a field of characteristic zero, double point cobordism ω<sub>\*</sub>(X) is isomorphic to the algebraic cobordism Ω<sub>\*</sub>(X) of Levine and Morel (Levine and Pandharipande). For example, the class of a smooth plane cubic curve E is zero in ω₁(k).
+
+**How the definition helps.** The relation is a direct computation here (our own example). Take the line L: z = 0, the conic Q: xy = z², and a smooth cubic F that meets L ∪ Q in nine distinct points away from L ∩ Q. Any smooth cubic can be moved into this position by a linear change of coordinates, because k is infinite. The pencil sF + t·LQ defines W ⊂ ℙ² × ℙ¹, the blow-up of ℙ² at the nine base points, which is smooth. Its fibre over 0 is E = F, and its fibre over ∞ is L ∪ Q, two copies of ℙ¹ that meet transversally at the two rational points (1:0:0) and (0:1:0). So D is two points, P is two copies of ℙ¹, and \[E\] = \[ℙ¹\] + \[ℙ¹\] − 2\[ℙ¹\] = 0. This fits χ(E, O<sub>E</sub>) = 0 (our own check). The work is the comparison theorem: Levine and Pandharipande show that the double point relations hold in Ω<sub>\*</sub> and generate all its relations.
+
+**Paper or page:** [Algebraic cobordism revisited](https://arxiv.org/abs/math/0605196). It says: “Double point cobordism provides a simple, geometric presentation of algebraic cobordism theory.”
+
+**Sources:**
+
+- [M. Levine and R. Pandharipande, Algebraic cobordism revisited, Inventiones Mathematicae 176 (2009) 63–130](https://doi.org/10.1007/s00222-008-0160-8)
 
 ### Étale cycle maps extend to stacks
 
@@ -45788,6 +47663,25 @@ $$”
 **Sources:**
 
 - [Jarosław Buczyński, Hanieh Keneshlou, Cactus scheme, catalecticant minors, and scheme theoretic equations, arXiv:2410.21908 (2024)](https://arxiv.org/abs/2410.21908v1)
+
+### A quadratic Euler number counts the 27 lines on a cubic surface as 15⟨1⟩ + 12⟨−1⟩
+
+**Remember:** Weight each line by a square class; the total is the same for every cubic surface.
+
+*Makes the theorem clean to state or prove.* MSC 14N15 (Classical problems, Schubert calculus), 14F42, 14J26. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let k be a field of characteristic not 2, and let ⟨a⟩ be the rank one form axy. Let E be a vector bundle of rank r on a smooth proper variety X of dimension r over k. E is relatively oriented if det E ⊗ ω<sub>X</sub> is the square of a line bundle, where ω<sub>X</sub> is the canonical bundle. Then each isolated zero of a section σ has a local index in the Grothendieck–Witt ring GW(k): the local 𝔸¹-degree of σ in local coordinates, traced down to k when the zero is not a rational point. The Euler number of E is the sum of the local indices. Under a mild condition on sections, which Kass and Wickelgren verify for cubic surfaces, it does not depend on σ. It is the degree of the Euler class of E in the Chow–Witt group of X.
+
+**Problem.** (Kass and Wickelgren) Let X be a smooth cubic surface in ℙ³ over a field k of characteristic not 2. Each line ℓ is defined over a field k(ℓ), which is automatically separable over k. Each line has a type ⟨D⟩ with D in k(ℓ)<sup>×</sup>/squares: D = 1 if the two fixed points of a natural involution of ℓ are defined over k(ℓ), and otherwise k(ℓ)(√D) is the field of definition of the fixed points. Then the sum over the lines of the trace from k(ℓ) to k of ⟨D⟩ equals 15⟨1⟩ + 12⟨−1⟩ in GW(k). Over ℂ the rank gives 27 lines. Over ℝ the signature gives Segre's count: the real hyperbolic lines outnumber the real elliptic lines by 3.
+
+**How the definition helps.** A cubic form f gives a section of the bundle E = Sym³S<sup>∨</sup> of cubic forms on lines, over the Grassmannian of lines in ℙ³, which has dimension 4. The zeros of this section are the lines on X, and E is relatively oriented, so the weighted count is its Euler number. The definition makes the answer independent of X, so one cubic surface computes it for all (our own). The work went into two steps: identifying the local index at ℓ with the type ⟨D⟩, which is the geometric heart of the paper, and computing the Euler number of E once. Over ℝ, a pair of complex conjugate lines contributes a trace form of signature 0, and a real line of type ⟨D⟩ contributes the sign of D, so only real lines count (our own check).
+
+**Paper or page:** [An Arithmetic Count of the Lines on a Smooth Cubic Surface](https://arxiv.org/abs/1708.01175). It says: “We give an arithmetic count of the lines on a smooth cubic surface over an arbitrary field k, generalizing the counts that over ℂ there are 27 lines, and over ℝ the number of hyperbolic lines minus the number of elliptic lines is 3.”
+
+**Sources:**
+
+- [J. L. Kass and K. Wickelgren, An arithmetic count of the lines on a smooth cubic surface, Compositio Mathematica 157 (2021) 677–709](https://doi.org/10.1112/S0010437X20007691)
+- [J. Barge and F. Morel, Groupe de Chow des cycles orientés et classe d'Euler des fibrés vectoriels, Comptes Rendus de l'Académie des Sciences, Série I 330 (2000) 287–290](https://doi.org/10.1016/S0764-4442(00)00158-0)
 
 ### A Calabi–Yau threefold makes moduli of stable sheaves have virtual dimension zero
 
@@ -56707,6 +58601,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [The Stacks Project, Sheaves, Lemma 6.21.6.](https://stacks.math.columbia.edu/tag/008I)
 
+### Representable presheaves do not glue along open covers, so motivic spaces must be sheaves
+
+**Remember:** As a presheaf, ℙ¹ is not the union of its two affine lines; as a sheaf, it is.
+
+*Rules out counterexamples. Confidence: medium.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 14F42, 18A25. arXiv math.AG, math.CT. Level 3: graduate.
+
+**Definition.** Let Sm<sub>k</sub> be the category of smooth schemes over a field k. A presheaf on Sm<sub>k</sub> gives a set F(U) for each smooth U and a restriction map F(U) → F(V) for each map V → U. The presheaf represented by a smooth scheme X is h<sub>X</sub>, with h<sub>X</sub> (U) the set of maps U → X. By the Yoneda lemma, maps of presheaves h<sub>X</sub> → F correspond to elements of F(X), so X ↦ h<sub>X</sub> embeds Sm<sub>k</sub> fully faithfully in presheaves.
+
+**Problem.** Let X = U ∪ V be a cover of a smooth scheme by two open subschemes, with W = U ∩ V. The map from the presheaf pushout of h<sub>U</sub> ← h<sub>W</sub> → h<sub>V</sub> to h<sub>X</sub> is injective, but it is not surjective in general: for the cover of ℙ¹ by two affine lines, the identity of ℙ¹ is not in its image. After Zariski sheafification the map becomes an isomorphism.
+
+**How the definition helps.** Pushouts of presheaves are computed object by object (our own). So at T the pushout is the set of maps T → X that factor through U or through V, with a map that factors through both counted once, because the fibre product of U and V over X is W (our own). This gives injectivity. The identity of ℙ¹ factors through neither affine line (our own). Each map T → X factors through U or V on the open cover of T by the preimages of U and V, so the map is surjective locally, and it becomes an isomorphism of Zariski sheaves (our own). This is why motivic homotopy theory imposes descent for a topology. The work moves into the theorem that h<sub>X</sub> is itself a sheaf for the Zariski, Nisnevich and étale topologies, which is Grothendieck's faithfully flat descent.
+
+**Wikipedia:** [Representable functor](https://en.wikipedia.org/wiki/Representable_functor). It says: “A presheaf is representable when it is naturally isomorphic to the contravariant hom-functor Hom(−,A) for some object A of 𝒞.”
+
+**Sources:**
+
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
+
 ### Sheaf surjections defined as locally surjective make epimorphisms stable under pullback
 
 **Remember:** Lift on a cover and keep the other pullback coordinate.
@@ -58944,6 +60856,26 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Daniel Quillen, Homotopical Algebra, Lecture Notes in Mathematics 43, Springer (1967)](https://doi.org/10.1007/BFb0097438)
+
+### Projective and injective model structures share their weak equivalences, so they give one homotopy category
+
+**Remember:** Same weak equivalences, more cofibrations: the identity is a Quillen equivalence.
+
+*True by definition. Confidence: medium.* MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 55U35, 14F42. arXiv math.AT, math.CT. Level 3: graduate.
+
+**Definition.** A model category is a category with small limits and colimits and three classes of maps, the weak equivalences, fibrations and cofibrations, which satisfy Quillen's axioms: two out of three, retracts, lifting and factorization. Its homotopy category inverts the weak equivalences. Simplicial presheaves with the objectwise weak equivalences have two standard model structures. In the projective one the fibrations are the objectwise Kan fibrations; in the injective one the cofibrations are the monomorphisms.
+
+**Problem.** The identity functor from the projective to the injective model structure on simplicial presheaves is a left Quillen equivalence. So both give the same homotopy category. Both structures are left proper and combinatorial, so left Bousfield localizations at any set of maps exist. Hirschhorn's theorem says that the localizations of the two at the same set of maps are again Quillen equivalent. So motivic models built on either structure give the same unstable homotopy category.
+
+**How the definition helps.** Both structures have the same weak equivalences, so the identity is a Quillen equivalence as soon as it is a left Quillen functor (our own). It is left Quillen if it sends projective cofibrations to monomorphisms. The projective cofibrations are built from the maps h<sub>U</sub> × ∂Δⁿ → h<sub>U</sub> × Δⁿ by pushouts, transfinite composites and retracts, and monomorphisms are closed under all three (our own). Hirschhorn's theorem needs left properness and existing localizations. The work is the existence of the injective model structure, whose factorization axiom needs a cardinality argument (Joyal, Jardine).
+
+**Wikipedia:** [A¹ homotopy theory](https://en.wikipedia.org/wiki/A%C2%B9_homotopy_theory). It says: “After the Morel-Voevodsky construction there have been several different approaches to A¹ homotopy theory by using other model category structures or by using other sheaves than Nisnevich sheaves (for example, Zariski sheaves or just all presheaves). Each of these constructions yields the same homotopy category.”
+
+**Sources:**
+
+- [D. Quillen, Homotopical Algebra, Lecture Notes in Mathematics 43, Springer, 1967](https://doi.org/10.1007/BFb0097438)
+- [J. F. Jardine, Simplicial presheaves, J. Pure Appl. Algebra 47 (1987), 35–87](https://doi.org/10.1016/0022-4049(87)90100-9)
+- [P. S. Hirschhorn, Model Categories and Their Localizations, Mathematical Surveys and Monographs 99, AMS, 2003](https://doi.org/10.1090/surv/099)
 
 ### Pushout-product and unit axioms make the homotopy category closed monoidal
 
@@ -62235,6 +64167,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [M. Kontsevich, Homological algebra of mirror symmetry, Proceedings of the ICM, Zürich 1994](https://doi.org/10.1007/978-3-0348-9078-6_11)
 
+### A bounded weight structure makes K₀ of geometric motives the K₀ of Chow motives
+
+**Remember:** Cut each object by stupid truncation into heart pieces, and count the pieces with signs.
+
+*True by definition. Confidence: medium.* MSC 18G80 (Derived categories, triangulated categories), 14C15, 14F42. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** A weight structure on a triangulated category C is a pair of full subcategories P and Q, closed under retracts, with P\[−1\] ⊂ P and Q\[1\] ⊂ Q. It must satisfy Hom(A, B\[1\]) = 0 for A in P and B in Q. Every object M must sit in an exact triangle A → M → B → A\[1\] with A in P and B in Q\[1\]. The model is bounded complexes over an additive category up to homotopy, with P the degrees ≥ 0, Q the degrees ≤ 0, and the triangle cutting a complex at degree 0. The heart is P ∩ Q. The structure is bounded if every object lies in P\[n\] ∩ Q\[−n\] for some n.
+
+**Problem.** Let k be a perfect field of characteristic zero. Bondarko's Chow weight structure on the category DM<sub>gm</sub>(k) of geometric motives is bounded, and its heart is the category of Chow motives. Here DM<sub>gm</sub>(k) is generated by motives of smooth varieties and their Tate twists. Hence K₀(DM<sub>gm</sub>(k)) ≅ K₀(Chow(k)). The left side has a relation for each exact triangle, the right side for each direct sum. For example, the class of M(𝔾<sub>m</sub>) is 1 − L, where L is the class of ℤ(1)\[2\].
+
+**How the definition helps.** The map from K₀ of the heart to K₀(C) is induced by the inclusion. For the inverse, Bondarko's weight complex functor sends M to a bounded complex of heart objects, and the inverse takes the alternating sum of its terms (our own summary). He proves this for every bounded C with idempotent complete heart. For motives, orthogonality is Hom(M(X), M(Y)\[i\]) = 0 for i &gt; 0 and X, Y smooth projective, because that group is a higher Chow group of negative index (our own). The work is Bondarko's existence theorem. It uses that motives of smooth projective varieties generate DM<sub>gm</sub>(k), which needs resolution of singularities. In characteristic p it holds with ℤ\[1/p\] coefficients (our own).
+
+**Paper or page:** [Weight structures vs. t-structures; weight filtrations, spectral sequences, and complexes (for motives and in general)](https://arxiv.org/abs/0704.4003). It says: “Under certain restrictions, we prove that K₀(C)≅K₀(Hw)”
+
+**Sources:**
+
+- [M. V. Bondarko, Weight structures vs. t-structures; weight filtrations, spectral sequences, and complexes (for motives and in general), Journal of K-Theory 6 (2010) 387–504](https://doi.org/10.1017/is010012005jkt083)
+- [M. V. Bondarko, ℤ\[1/p\]-motivic resolution of singularities, Compositio Mathematica 147 (2011) 1434–1446](https://doi.org/10.1112/S0010437X11005410)
+
 ### A set of compact objects generates a t-structure
 
 **Remember:** Orthogonality defines the halves, and compactness builds the truncations.
@@ -64178,6 +66129,26 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 - [Bertrand Toën, Gabriele Vezzosi, Segal topoi and stacks over Segal categories, arXiv:math/0212330 (2002)](https://arxiv.org/abs/math/0212330)
 - [Denis-Charles Cisinski, Propriétés universelles et extensions de Kan dérivées, Theory and Applications of Categories 20 (2008) 605–649](http://www.tac.mta.ca/tac/volumes/20/17/20-17abs.html)
 
+### Hypercovers are local weak equivalences, and inverting them gives the local homotopy theory of simplicial presheaves
+
+**Remember:** Cover, then cover the overlaps, then cover those, forever.
+
+*True by definition. Confidence: medium.* MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 18F20, 14F35. arXiv math.AT, math.AG. Level 4: research.
+
+**Definition.** A hypercover of an object X of a site is a simplicial presheaf U<sub>•</sub> over X whose terms U<sub>n</sub> are disjoint unions of representables, such that U<sub>0</sub> → X is a cover and each U<sub>n+1</sub> covers the matching object built from U<sub>0</sub>, …, U<sub>n</sub> (the (n+1)st term of the n-th coskeleton). The Čech nerve of a cover is the case where each U<sub>n+1</sub> equals this matching object. A presheaf F of Kan complexes satisfies hyperdescent if F(X) → holim<sub>n</sub> F(U<sub>n</sub>) is a weak equivalence for every hypercover.
+
+**Problem.** On every small site, each hypercover U<sub>•</sub> → X is a local weak equivalence. Dugger, Hollander and Isaksen proved that the local projective model structure on simplicial presheaves is the left Bousfield localization of the objectwise one at the hypercovers; this localization keeps the cofibrations and adds the hypercovers to the weak equivalences. So a presheaf of Kan complexes is fibrant for the local weak equivalences exactly when it satisfies hyperdescent.
+
+**How the definition helps.** Locally a cover is a surjection, so each covering condition in the definition makes U<sub>•</sub> → X a local trivial fibration of simplicial presheaves, which is a local weak equivalence (our own). Hence every fibrant presheaf satisfies hyperdescent; that is the easy half. The hard half is that inverting the hypercovers inverts every local weak equivalence, and that is the work of Dugger, Hollander and Isaksen. Inverting only Čech nerves can differ in general, but not on the Nisnevich site of smooth schemes over a Noetherian base of finite Krull dimension: there the Čech nerves generate the local weak equivalences (Voevodsky, Theorem 3.10 and Corollary 5.10 of arXiv:0805.4578) (our own remark).
+
+**Wikipedia:** [Simplicial presheaf](https://en.wikipedia.org/wiki/Simplicial_presheaf). It says: “A simplicial presheaf F on a site is called a stack if, for any X and any hypercovering H →X, the canonical map F(X) → holim F(H<sub>n</sub>) is a weak equivalence as simplicial sets”
+
+**Sources:**
+
+- [Daniel Dugger, Sharon Hollander and Daniel C. Isaksen, Hypercovers and simplicial presheaves, Mathematical Proceedings of the Cambridge Philosophical Society 136 (2004) 9–51](https://doi.org/10.1017/S0305004103007175)
+- [J. F. Jardine, Simplicial presheaves, Journal of Pure and Applied Algebra 47 (1987) 35–87](https://doi.org/10.1016/0022-4049(87)90100-9)
+- [Vladimir Voevodsky, Homotopy theory of simplicial sheaves in completely decomposable topologies, Journal of Pure and Applied Algebra 214 (2010) 1384–1398](https://doi.org/10.1016/j.jpaa.2009.11.004)
+
 ### In elegant Reedy categories, Reedy cofibrations are just monomorphisms
 
 **Remember:** Each element is one degeneracy of one nondegenerate element, as in Δ.
@@ -64231,6 +66202,28 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [S. Estrada and J. Gillespie, Quillen equivalences inducing Grothendieck duality for unbounded chain complexes of sheaves, Communications in Contemporary Mathematics 27 (2025), published online 2024](https://doi.org/10.1142/S0219199724500342)
+
+### Simplicial presheaves are the free homotopy theory on a category, so realizations extend from schemes
+
+**Remember:** Glue representables up to homotopy, and any functor on the pieces extends.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 18F20, 14F42. arXiv math.AT, math.CT. Level 4: research.
+
+**Definition.** Let C be a small category, such as a small category of smooth schemes over a field k. A simplicial presheaf on C is a functor from C<sup>op</sup> to simplicial sets. A map F → G is an objectwise weak equivalence if each F(U) → G(U) is a weak equivalence of simplicial sets. Each object U gives the representable presheaf h<sub>U</sub>, constant in the simplicial direction, and each simplicial set gives a constant presheaf.
+
+**Problem.** (Dugger) Simplicial presheaves on C, with the objectwise weak equivalences and the projective model structure, form the universal model category on C. Every functor γ from C to a model category M extends, up to weak equivalence, to a left Quillen functor from simplicial presheaves to M that sends h<sub>U</sub> to an object weakly equivalent to γ(U). The category of such extensions is contractible. The motivic homotopy theory of Morel and Voevodsky is a localization of this universal model category.
+
+**How the definition helps.** Every simplicial presheaf is objectwise weakly equivalent to a homotopy colimit of representable presheaves h<sub>U</sub>, indexed by its simplices (our own summary of Dugger). A left Quillen functor preserves homotopy colimits, so it is fixed up to weak equivalence by its values on the h<sub>U</sub> (our own). The work is to make the extension left Quillen, which Dugger does with cosimplicial resolutions in M (our own summary). For example, the complex points X ↦ X(ℂ) extend to a realization of simplicial presheaves on smooth complex schemes (our own). It descends to motivic spaces because it sends Nisnevich squares and the projections X × 𝔸¹ → X to weak equivalences (our own).
+
+**Wikipedia:** [Simplicial presheaf](https://en.wikipedia.org/wiki/Simplicial_presheaf). It says: “Equivalently, a simplicial presheaf is a simplicial object in the category of presheaves on a site.”
+
+**Paper or page:** [Universal homotopy theories](https://arxiv.org/abs/math/0007070). It says: “Given a small category C, we show that there is a universal way of expanding C into a model category, essentially by formally adjoining homotopy colimits.”
+
+**Sources:**
+
+- [D. Dugger, Universal homotopy theories, Adv. Math. 164 (2001), 144–176](https://doi.org/10.1006/aima.2001.2014)
+- [J. F. Jardine, Simplicial presheaves, J. Pure Appl. Algebra 47 (1987), 35–87](https://doi.org/10.1016/0022-4049(87)90100-9)
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
 
 ### Stable derivators give triangulated categories whose cones have universal properties
 
@@ -65263,6 +67256,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [John Milnor, Algebraic K-theory and quadratic forms (1970).](https://doi.org/10.1007/BF01425486)
+
+### One Steinberg relation kills the Milnor K-groups of a finite field above degree 1
+
+**Remember:** Find one nonsquare u with 1 − u a nonsquare, and {g,g} dies.
+
+*True by definition.* MSC 19D45 (Higher symbols, Milnor K-theory), 12E20. arXiv math.KT, math.NT. Level 3: graduate.
+
+**Definition.** For a field F, the Milnor K-ring is the tensor algebra over ℤ of the multiplicative group F<sup>×</sup> divided by the ideal generated by the elements a ⊗ (1 − a) for a ≠ 0, 1. The class of a₁ ⊗ ⋯ ⊗ aₙ is the symbol {a₁,…,aₙ} in the degree n part K<sub>n</sub><sup>M</sup> (F). So K<sub>1</sub><sup>M</sup> (F) is F<sup>×</sup> written additively, and K<sub>2</sub><sup>M</sup> (F) is generated by symbols {a,b} that are additive in each entry and satisfy the Steinberg relation {a,1−a} = 0.
+
+**Problem.** For every finite field 𝔽<sub>q</sub>, K<sub>n</sub><sup>M</sup> (𝔽<sub>q</sub>) = 0 for all n ≥ 2. Quillen's K-groups behave differently: K₃(𝔽<sub>q</sub>) is cyclic of order q² − 1.
+
+**How the definition helps.** The definition gives generators and one kind of relation, so the theorem is a short computation (our own account). The Steinberg relation implies {a,−a} = 0 and {a,b} = −{b,a}. The group 𝔽<sub>q</sub><sup>×</sup> is cyclic with a generator g, so K<sub>2</sub><sup>M</sup> (𝔽<sub>q</sub>) is generated by {g,g}, and 2{g,g} = 0. For q odd, a count shows that a nonsquare u with 1 − u also a nonsquare exists: there are (q − χ(−1))/4 of them, where χ is the quadratic character (our own count). For q = 5, u = 3 works. Then u = g<sup>i</sup> and 1 − u = g<sup>j</sup> with i and j odd, so 0 = {u,1−u} = ij{g,g}, and {g,g} = 0. For q even, q − 1 is odd, and (q−1){g,g} = {g<sup>q−1</sup>,g} = 0 together with 2{g,g} = 0 gives {g,g} = 0. (For q = 2 the group 𝔽<sub>2</sub><sup>×</sup> is trivial.) In degree n ≥ 3 every symbol contains a degree 2 symbol as a factor, so it is 0. The only work is the count that finds u.
+
+**Wikipedia:** [Milnor K-theory](https://en.wikipedia.org/wiki/Milnor_K-theory). It says: “Looking further, 1 can always be expressed as a sum of quadratic non-residues”
+
+**Sources:**
+
+- [J. Milnor, Algebraic K-theory and quadratic forms, Inventiones Mathematicae 9 (1970) 318–344](https://doi.org/10.1007/BF01425486)
 
 ### One uniformizer splits reduction
 
@@ -66582,6 +68593,26 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Spencer Bloch and Kazuya Kato, p-adic etale cohomology (1986)](https://pmihes.centre-mersenne.org/articles/10.1007/BF02831624/)
 
+### Milnor–Witt K-theory holds Milnor K-theory and the Witt ring in one graded ring
+
+**Remember:** Set η to zero for Milnor K-theory; go to negative degrees for the Witt ring.
+
+*True by definition. Confidence: medium.* MSC 19D45 (Higher symbols, Milnor K-theory), 11E81, 14F42. arXiv math.KT, math.AG. Level 4: research.
+
+**Definition.** For a field F, Milnor–Witt K-theory is the graded ring generated by a symbol \[a\] in degree 1 for each a in F<sup>×</sup> and one element η in degree −1. Its relations are \[a\]\[1−a\] = 0 for a ≠ 0, 1; \[ab\] = \[a\] + \[b\] + η\[a\]\[b\]; η\[a\] = \[a\]η; and ηh = 0, where h = 2 + η\[−1\]. Write K<sub>n</sub><sup>MW</sup> (F) for the degree n part, and put ⟨a⟩ = 1 + η\[a\] in degree 0.
+
+**Problem.** For every field F, the quotient of Milnor–Witt K-theory by η is Milnor K-theory, the ring generated by symbols {a} with {ab} = {a} + {b} and {a}{1−a} = 0. In degree 0, ⟨a⟩⟨b⟩ = ⟨ab⟩. If F has characteristic not 2, Morel proved more. Let I be the ideal of even-rank classes in the Witt ring W(F), with Iⁿ = W(F) for n ≤ 0. Then K<sub>n</sub><sup>MW</sup> (F) is the group of pairs (q, s), with q in Iⁿ and s in the Milnor K-group K<sub>n</sub><sup>M</sup> (F), that have the same image in Iⁿ/Iⁿ⁺¹. So K<sub>0</sub><sup>MW</sup> (F) is the Grothendieck–Witt ring GW(F), and K<sub>n</sub><sup>MW</sup> (F) ≅ W(F) for n &lt; 0.
+
+**How the definition helps.** With η = 0 the relation for \[ab\] becomes \[ab\] = \[a\] + \[b\], the last two relations say nothing, and the first is the Steinberg relation. These are the defining relations of Milnor K-theory, so the first claim holds by definition (our own). The relation for \[ab\] is chosen so that ⟨a⟩⟨b⟩ = 1 + η(\[a\] + \[b\] + η\[a\]\[b\]) = 1 + η\[ab\] = ⟨ab⟩, because η commutes with every symbol (our own check). Also 1 + ⟨−1⟩ = 2 + η\[−1\] = h, so the relation ηh = 0 says that η kills the class of the hyperbolic plane. This is why the Witt ring, the forms modulo hyperbolic planes, appears in negative degrees (our own). The work is Morel's theorem. It rests on the Milnor conjecture on quadratic forms, which identifies Iⁿ/Iⁿ⁺¹ with K<sub>n</sub><sup>M</sup> (F)/2; this is why the quote has the Milnor K-group modulo 2. Over a perfect field, Morel also proved that these groups are the homotopy groups of the motivic sphere spectrum in the bidegrees (−n, −n).
+
+**Paper or page:** [Milnor-Witt K-groups of local rings](https://arxiv.org/abs/1501.07631). It says: “the nth Milnor-Witt K-group of a local ring R which contains an infinite field of characteristic not 2 is the pull-back of the nth power of the fundamental ideal in the Witt ring of R and the nth Milnor K-group of R over the nth Milnor K-group of R modulo 2. This generalizes the work of Morel-Hopkins on Milnor-Witt K-groups of fields.”
+
+**Sources:**
+
+- [F. Morel, Sur les puissances de l'idéal fondamental de l'anneau de Witt, Comment. Math. Helv. 79 (2004) 689–703](https://doi.org/10.1007/s00014-004-0815-z)
+- [F. Morel, 𝔸¹-Algebraic Topology over a Field, Lecture Notes in Mathematics 2052, Springer, 2012](https://doi.org/10.1007/978-3-642-29514-0)
+- [S. Gille, S. Scully and C. Zhong, Milnor–Witt K-groups of local rings, Adv. Math. 286 (2016) 729–753](https://doi.org/10.1016/j.aim.2015.09.014)
+
 ### Normal lines remove uniformizer dependence
 
 **Remember:** The basis change and the square-class factor cancel.
@@ -66600,6 +68631,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Frédéric Déglise, Notes on Milnor-Witt K-theory](https://arxiv.org/abs/2305.18609v2)
 - [Fabien Morel, A¹-Algebraic Topology over a Field (2012)](https://link.springer.com/book/10.1007/978-3-642-29514-0)
+
+### Weight bounds in the motivic spectral sequence give K₂ of a field as Milnor K₂
+
+**Remember:** A field has no motivic cohomology above the diagonal, so low K-groups have one piece each.
+
+*True by definition. Confidence: medium.* MSC 19D45 (Higher symbols, Milnor K-theory), 19E15, 14F42. arXiv math.KT, math.AG. Level 4: research.
+
+**Definition.** Write H<sup>i</sup>(X;ℤ(j)) for motivic cohomology in degree i and weight j. For a smooth scheme X over a field, the motivic spectral sequence of Bloch, Lichtenbaum, Friedlander, Suslin and Levine has E₂<sup>p,q</sup> = H<sup>p</sup>(X;ℤ(−q/2)) for even q, zero for odd q, and converges to K<sub>−p−q</sub> (X). Its differential d<sub>r</sub> moves (p,q) to (p + r, q − r + 1). For a field k, H<sup>i</sup>(k;ℤ(j)) = 0 when i &gt; j, H<sup>j</sup>(k;ℤ(j)) is the Milnor K-group K<sub>j</sub><sup>M</sup> (k), ℤ(0) is ℤ in degree 0, and ℤ(1) is k<sup>×</sup> in degree 1.
+
+**Problem.** For every field k, K₀(k) = ℤ, K₁(k) = k<sup>×</sup>, and K₂(k) ≅ K<sub>2</sub><sup>M</sup> (k), the group generated by symbols {a,b} that are bilinear and satisfy {a,1−a} = 0. The last statement is Matsumoto's theorem.
+
+**How the definition helps.** The terms that converge to K<sub>n</sub> (k) are H<sup>2j−n</sup>(k;ℤ(j)), and they vanish unless 2j − n ≤ j, that is j ≤ n (our own). For n = 2 the weight 2 term is K<sub>2</sub><sup>M</sup> (k). The weight 1 term is H<sup>0</sup>(k;ℤ(1)) = 0, since ℤ(1) sits in degree 1, and the weight 0 term is H<sup>−2</sup>(k;ℤ) = 0 (our own). The same count shows that every differential into or out of these terms meets a zero group, and n = 0, 1 work the same way (our own). The work is the construction and convergence of the spectral sequence and the identification H<sup>j</sup>(k;ℤ(j)) ≅ K<sub>j</sub><sup>M</sup> (k). Matsumoto's own proof used generators and relations for groups of matrices (our own remark).
+
+**Wikipedia:** [Motivic cohomology](https://en.wikipedia.org/wiki/Motivic_cohomology). It says: “there is a spectral sequence from motivic cohomology to algebraic K-theory for every smooth scheme X over a field, analogous to the Atiyah-Hirzebruch spectral sequence in topology”
+
+**Sources:**
+
+- [E. M. Friedlander and A. Suslin, The spectral sequence relating algebraic K-theory to motivic cohomology, Annales Scientifiques de l'École Normale Supérieure (2002)](https://doi.org/10.1016/S0012-9593(02)01109-6)
+- [H. Matsumoto, Sur les sous-groupes arithmétiques des groupes semi-simples déployés, Annales Scientifiques de l'École Normale Supérieure (1969)](https://doi.org/10.24033/asens.1174)
 
 ### Witt quotients make symbols multilinear
 
@@ -67504,6 +69554,44 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Sources:** none listed.
 
+### K₀ is algebraic cobordism with the multiplicative law imposed, and a point gets the Euler characteristic of its structure sheaf
+
+**Remember:** Tensor cobordism with the multiplicative law and you get K-theory.
+
+*True by definition. Confidence: medium.* MSC 19E08 (K-theory of schemes), 14F43, 14C40. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let ℤ\[β, β⁻¹\], with β of degree −1, be an algebra over the Lazard ring L through the multiplicative law x + y − βxy. The theory K₀\[β, β⁻¹\] sends X to K₀(X)\[β, β⁻¹\], the Grothendieck group of vector bundles with β adjoined. Its first Chern class is c₁(L) = β⁻¹(1 − \[L<sup>∨</sup>\]), and its push-forward along a projective morphism is the alternating sum of higher direct images, times a power of β. This makes it an oriented theory whose law is multiplicative.
+
+**Problem.** Let k have characteristic zero and X be smooth and quasi-projective over k. The canonical map Ω\*(X) ⊗ ℤ\[β, β⁻¹\] → K₀(X)\[β, β⁻¹\], with the tensor product over L, is an isomorphism (Levine and Morel). On a point, a smooth projective Y of dimension d goes to χ(Y, O<sub>Y</sub>)β<sup>d</sup>. So \[ℙⁿ\] goes to β<sup>n</sup>, and an elliptic curve goes to 0.
+
+**How the definition helps.** The definition gives the map at once. K₀\[β, β⁻¹\] is an oriented theory with the multiplicative law, so the universal property of Ω\* gives a map. It sends L to ℤ\[β, β⁻¹\] through that law, so it factors through the tensor product (our own outline). On a point, \[Y\] goes to the push-forward of 1, which is the alternating sum of the cohomology groups of O<sub>Y</sub>. This is the Todd genus of Y, and χ(ℙⁿ, O) = 1 (our own). The work is the bijectivity. Levine and Morel prove it by showing that K₀\[β, β⁻¹\] is universal among oriented theories with the multiplicative law. This is the algebraic analogue of the Conner–Floyd theorem for complex cobordism.
+
+**Wikipedia:** [Genus of a multiplicative sequence](https://en.wikipedia.org/wiki/Genus_of_a_multiplicative_sequence). It says: “The Todd genus has the particular property that it assigns the value 1 to all complex projective spaces”
+
+**Sources:**
+
+- [M. Levine and F. Morel, Algebraic Cobordism, Springer Monographs in Mathematics, Springer, 2007](https://doi.org/10.1007/3-540-36824-8)
+- [P. E. Conner and E. E. Floyd, The Relation of Cobordism to K-Theories, Lecture Notes in Mathematics 28, Springer, 1966](https://doi.org/10.1007/BFb0071091)
+
+### Nisnevich cohomological dimension one splits the K-groups of a smooth curve into two pieces
+
+**Remember:** Two columns leave no room for differentials.
+
+*True by definition. Confidence: medium.* MSC 19E08 (K-theory of schemes), 14F20. arXiv math.KT, math.AG. Level 4: research.
+
+**Definition.** The Nisnevich cohomological dimension of a scheme X is the smallest d with H<sub>Nis</sub><sup>n</sup>(X, F) = 0 for every n &gt; d and every sheaf of abelian groups F on the small Nisnevich site of X. Nisnevich proved that it is at most the Krull dimension when X is Noetherian of finite Krull dimension. The étale analogue fails: Spec ℝ has dimension 0, but H<sub>ét</sub><sup>n</sup>(Spec ℝ, ℤ/2) = ℤ/2 for every n.
+
+**Problem.** Let C be a smooth curve over a field, and let 𝒦<sub>q</sub> be the Nisnevich sheaf associated with U ↦ K<sub>q</sub> (U), Quillen's K-groups. For each n ≥ 0 there is a short exact sequence 0 → H<sub>Nis</sub><sup>1</sup>(C, 𝒦<sub>n+1</sub>) → K<sub>n</sub> (C) → H<sub>Nis</sub><sup>0</sup>(C, 𝒦<sub>n</sub>) → 0. For n = 0 it gives K<sub>0</sub> (C) ≅ ℤ<sup>r</sup> ⊕ Pic(C), where r is the number of connected components of C.
+
+**How the definition helps.** K-theory satisfies Nisnevich descent on a Noetherian scheme of finite Krull dimension, so there is a descent spectral sequence E<sub>2</sub><sup>p,q</sup> = H<sub>Nis</sub><sup>p</sup>(C, 𝒦<sub>q</sub>) ⇒ K<sub>q−p</sub>(C). A smooth curve is regular, so its K-groups equal its G-groups, the groups in the Wikipedia statement of the sequence (our own check). The cohomological dimension of C is at most 1, so only the columns p = 0 and p = 1 are nonzero. The differentials go from column p to column p + 2, so they all vanish, and two columns give the short exact sequences (our own). For n = 0, 𝒦<sub>0</sub> is the constant sheaf ℤ and 𝒦<sub>1</sub> is 𝔾<sub>m</sub>, whose H<sup>1</sup> is Pic(C) (our own). The work is in Nisnevich's dimension bound and in Thomason and Trobaugh's descent theorem for K-theory.
+
+**Wikipedia:** [Nisnevich topology](https://en.wikipedia.org/wiki/Nisnevich_topology). It says: “One of the key properties of the Nisnevich topology is the existence of a descent spectral sequence.”
+
+**Sources:**
+
+- [Yevsey A. Nisnevich, The completely decomposed topology on schemes and associated descent spectral sequences in algebraic K-theory, in: Algebraic K-Theory: Connections with Geometry and Topology, NATO ASI Series C 279, Kluwer (1989) 241–342](https://doi.org/10.1007/978-94-009-2399-7_11)
+- [R. W. Thomason and Thomas Trobaugh, Higher algebraic K-theory of schemes and of derived categories, in: The Grothendieck Festschrift, Volume III, Birkhäuser (1990) 247–435](https://doi.org/10.1007/978-0-8176-4576-2_10)
+
 ### Perfect complexes instead of vector bundles let K-theory glue along open covers
 
 **Remember:** Use perfect complexes, not vector bundles, and K-theory glues along open covers.
@@ -67521,6 +69609,26 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [R. W. Thomason, Thomas Trobaugh, Higher algebraic K-theory of schemes and of derived categories, The Grothendieck Festschrift vol. III, Progress in Math. 88 (1990) 247–435](https://doi.org/10.1007/978-0-8176-4576-2_10)
+
+### Representing homotopy K-theory by KGL gives cdh descent, so KH cannot see nilpotents
+
+**Remember:** A theory pulled back from one motivic spectrum glues along blow-ups.
+
+*True by definition. Confidence: medium.* MSC 19E08 (K-theory of schemes), 14F42, 19D55. arXiv math.KT, math.AG. Level 4: research.
+
+**Definition.** Let X be a Noetherian scheme of finite dimension. Weibel's homotopy K-theory KH(X) is the geometric realization of the simplicial spectrum whose n-simplices are the nonconnective K-theory of X × Δⁿ, with Δⁿ = Spec ℤ\[t₀, …, tₙ\]/(t₀ + ⋯ + tₙ − 1). Cisinski proved that KH(X) is represented in the stable motivic homotopy category SH(X) by the K-theory spectrum KGL<sub>X</sub>, and that KGL<sub>X</sub> is the pullback of KGL along every map of such schemes. An abstract blow-up square is a proper map Y → X and a closed subscheme Z of X such that Y → X is an isomorphism over X − Z.
+
+**Problem.** For every abstract blow-up square of Noetherian schemes of finite dimension, with E the preimage of Z in Y, there is a long exact sequence ⋯ → KH<sub>n</sub> (X) → KH<sub>n</sub> (Y) ⊕ KH<sub>n</sub> (Z) → KH<sub>n</sub> (E) → KH<sub>n−1</sub> (X) → ⋯. With Y empty and Z the reduced subscheme, this gives KH(X) = KH(X<sub>red</sub>). For example, for a field k, KH₁ of the dual numbers k\[ε\] is k<sup>×</sup>, while K₁(k\[ε\]) is k<sup>×</sup> × k.
+
+**How the definition helps.** Once KH is the theory of one motivic spectrum stable under pullback, descent is a formal property of SH: the localization sequence for Z and X − Z and proper base change for Y → X glue the square (our own summary). With Z = X<sub>red</sub> the complement X − Z is empty, so Y can be empty (our own). For k\[ε\], K₁ is the unit group k<sup>×</sup> × (1 + kε), and KH₁(k\[ε\]) = KH₁(k) = K₁(k) because k is regular (our own). The work is Cisinski's comparison of KGL with Weibel's KH. Land and Tamme later gave another proof, as quoted.
+
+**Paper or page:** [On the K-theory of pullbacks](https://arxiv.org/abs/1808.05559). It says: “Furthermore, we show that any truncating invariant satisfies excision, nilinvariance, and cdh-descent. Examples of truncating invariants include the fibre of the cyclotomic trace, the fibre of the rational Goodwillie--Jones Chern character, periodic cyclic homology in characteristic zero, and homotopy K-theory.”
+
+**Sources:**
+
+- [D.-C. Cisinski, Descente par éclatements en K-théorie invariante par homotopie, Annals of Mathematics (2013)](https://doi.org/10.4007/annals.2013.177.2.2)
+- [C. A. Weibel, Homotopy algebraic K-theory, Contemporary Mathematics 83 (1989)](https://doi.org/10.1090/conm/083/991991)
+- [M. Land and G. Tamme, On the K-theory of pullbacks, Annals of Mathematics (2019)](https://doi.org/10.4007/annals.2019.190.3.4)
 
 ### Bott periodicity shifts K-theory slices
 
@@ -68633,6 +70741,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [D. Clausen and A. Mathew, Hyperdescent and étale K-theory, Inventiones Mathematicae 225 (2021) 981–1076](https://doi.org/10.1007/s00222-021-01043-3)
 - [D. Clausen, A K-theoretic approach to Artin maps, arXiv:1703.07842 (2017)](https://arxiv.org/abs/1703.07842)
+
+### Indexing Hermitian K-theory by shifted dualities makes its spectrum (8,4)-periodic
+
+**Remember:** Shift the duality twice to swap symmetric and symplectic, four times to come back.
+
+*True by definition. Confidence: medium.* MSC 19G38 (Hermitian K-theory, relations with K-theory of rings), 14F42, 11E81. arXiv math.KT, math.AG. Level 4: research.
+
+**Definition.** Let X be a scheme on which 2 is invertible. Schlichting's Hermitian K-theory KO<sub>n</sub><sup>\[q\]</sup> (X) is the K-theory of symmetric forms on chain complexes of vector bundles, where the duality sends a complex C to Hom(C, O<sub>X</sub>) shifted by q places (Balmer's Witt groups for n &lt; 0). For a field k, KO<sub>0</sub><sup>\[0\]</sup> (k) is GW(k), the Grothendieck–Witt group of symmetric bilinear forms, and KO<sub>0</sub><sup>\[2\]</sup> (k) is the one of symplectic forms. Bigrading: S<sup>p,q</sup> is the smash product of p − q simplicial circles and q copies of 𝔾<sub>m</sub>, so 𝔾<sub>m</sub> = S<sup>1,1</sup> and ℙ¹ = S<sup>2,1</sup>. Over a regular separated Noetherian base of finite dimension on which 2 is invertible, Panin and Walter build a motivic ring spectrum BO with BO<sup>p,q</sup>(X) ≅ KO<sub>2q−p</sub><sup>\[q\]</sup> (X) for smooth X.
+
+**Problem.** BO is (8,4)-periodic: S<sup>8,4</sup> ∧ BO is equivalent to BO. For a field k of characteristic not 2 this gives BO<sup>8,4</sup>(k) ≅ BO<sup>0,0</sup>(k) = GW(k), while BO<sup>4,2</sup>(k) is the symplectic Grothendieck–Witt group, which is ℤ through half the rank.
+
+**How the definition helps.** Index arithmetic gives the periodicity. Moving (p,q) to (p+8,q+4) keeps 2q − p and moves the shift from q to q + 4 (our own). One shift of a complex changes the duality shift by 2 and symmetric forms into antisymmetric ones, so a shift by 4 gives the same theory (our own). Hornbostel's earlier spectrum treated even and odd weights by separate theories, and shifted dualities treat all weights alike. Over a field, symplectic spaces are classified by their rank, which is even, so the group is ℤ (our own). The work is Schlichting's projective line formula for KO and Panin and Walter's construction of the spectrum, its ring structure and its periodicity (their Theorem 7.5).
+
+**Paper or page:** [On the motivic commutative ring spectrum BO](https://arxiv.org/abs/1011.0650). It says: “We construct an algebraic commutative ring T- spectrum BO which is stably fibrant and (8,4)- periodic”
+
+**Sources:**
+
+- [I. Panin and C. Walter, On the motivic commutative ring spectrum BO, St. Petersburg Mathematical Journal (2019)](https://doi.org/10.1090/spmj/1578)
+- [M. Schlichting, Hermitian K-theory, derived equivalences and Karoubi's fundamental theorem, Journal of Pure and Applied Algebra (2017)](https://doi.org/10.1016/j.jpaa.2016.12.026)
 
 ### Larger residue fields preserve Witt presentations
 
@@ -134183,6 +136310,24 @@ a parallelogram.”
 - [Tammo tom Dieck, Algebraic Topology, EMS Textbooks in Mathematics, 2008](https://doi.org/10.4171/048)
 - [Graeme Segal, Categories and cohomology theories, Topology 13 (1974) 293–312, appendix A](https://doi.org/10.1016/0040-9383(74)90022-6)
 
+### Defining the join as a homotopy pushout makes it the suspension of the smash product
+
+**Remember:** The ordinary pushout of the projections is a point; the homotopy pushout remembers a suspension.
+
+*True by definition.* MSC 55P10 (Homotopy equivalences in algebraic topology), 55P40, 14F42. arXiv math.AT, math.AG. Level 3: graduate.
+
+**Definition.** The homotopy pushout of maps A ← C → B of spaces is the double mapping cylinder: A, C × \[0, 1\] and B glued by attaching C × 0 to A and C × 1 to B along the two maps. Unlike the ordinary pushout, it does not change, up to weak equivalence, when A, B or C is replaced by a weakly equivalent space. The join A ∗ B is the homotopy pushout of the two projections A ← A × B → B.
+
+**Problem.** For pointed CW complexes A and B, the join A ∗ B is homotopy equivalent to Σ(A ∧ B), the reduced suspension of the smash product, while the ordinary pushout of A ← A × B → B is a point. In motivic homotopy theory over a field, the same argument for the Zariski cover of 𝔸² − 0 by 𝔾<sub>m</sub> × 𝔸¹ and 𝔸¹ × 𝔾<sub>m</sub> gives 𝔸² − 0 ≃ S¹ ∧ 𝔾<sub>m</sub> ∧ 𝔾<sub>m</sub>.
+
+**How the definition helps.** The double mapping cylinder of the projections is A × B × \[0, 1\] with each end collapsed onto A or onto B, which is the classical join (our own). It contains the subspace A ∗ b₀ ∪ a₀ ∗ B, two cones glued along a segment, which is contractible. The quotient by it is Σ(A ∧ B), and collapsing a contractible subcomplex of a CW complex is a homotopy equivalence. In the motivic case the intersection of the cover is 𝔾<sub>m</sub> × 𝔾<sub>m</sub>, and 𝔸¹ is equivalent to a point, so homotopy invariance turns the square into the join 𝔾<sub>m</sub> ∗ 𝔾<sub>m</sub> (our own). The work moves into showing that the Zariski square is a homotopy pushout, which is Nisnevich descent (our own).
+
+**Wikipedia:** [Homotopy colimit and limit](https://en.wikipedia.org/wiki/Homotopy_colimit_and_limit), [Join (topology)](https://en.wikipedia.org/wiki/Join_%28topology%29). It says: “the join is not weakly equivalent to the pushout of X<sub>0</sub> ← X<sub>0</sub> × X<sub>1</sub> → X<sub>1</sub>, which is a point.”
+
+**Sources:**
+
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
+
 ### Defining weak homotopy type by zigzags makes it an equivalence relation
 
 **Remember:** Join spaces by weak equivalences pointing either way.
@@ -134253,6 +136398,24 @@ a parallelogram.”
 **Sources:**
 
 - [Allen Hatcher, Algebraic Topology, §4.3, cofibration sequences](https://pi.math.cornell.edu/~hatcher/AT/ATch4.pdf)
+
+### Defining suspension as smashing with a circle makes maps out of it a group
+
+**Remember:** Pinch the circle, and every suspension can add maps.
+
+*True by definition. Confidence: low.* MSC 55P40 (Suspensions), 55Q05, 14F42. arXiv math.AT, math.AG. Level 3: graduate.
+
+**Definition.** For pointed spaces X and Y, the wedge X ∨ Y is their disjoint union with the two base points identified. The smash product X ∧ Y is X × Y with the subspace X ∨ Y, the two axes through the base point, collapsed to one point. The reduced suspension of X is ΣX = S¹ ∧ X, where S¹ is the circle with a base point.
+
+**Problem.** For pointed CW complexes X and Y, the set \[ΣX, Y\] of pointed homotopy classes of maps is a group, natural in X and Y, and \[Σ²X, Y\] is an abelian group. In the pointed motivic homotopy category over a field, write S<sup>p,q</sup> = S<sup>p−q</sup> ∧ 𝔾<sub>m</sub><sup>∧q</sup>, with p − q simplicial circles, so that ℙ¹ ≃ S<sup>2,1</sup>. Then \[S<sup>p,q</sup> ∧ X, Y\] is a group when p − q ≥ 1 and an abelian group when p − q ≥ 2.
+
+**How the definition helps.** The circle has a pinch map S¹ → S¹ ∨ S¹ that identifies the point opposite the base point with the base point. Smashing with X distributes over the wedge, so the pinch gives a map ΣX → ΣX ∨ ΣX, and two maps ΣX → Y combine into one (our own). The group laws hold up to homotopy because they hold for the circle, where the sum is the composite of loops (our own). For Σ²X = S¹ ∧ S¹ ∧ X there are two such sums, one for each circle, that satisfy the interchange law, so they agree and commute by the Eckmann–Hilton argument (our own). The argument uses a simplicial circle, so the motivic statement counts p − q (our own). The work is point-set topology: the smash product is associative and distributes over the wedge in a convenient category, such as compactly generated spaces.
+
+**Wikipedia:** [Suspension (topology)](https://en.wikipedia.org/wiki/Suspension_%28topology%29). It says: “One can show that the reduced suspension of X is homeomorphic to the smash product of X with the unit circle S¹.”
+
+**Sources:**
+
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
 
 ### Adding infinite spectra makes Brown representability hold in the stable homotopy category
 
@@ -135434,6 +137597,26 @@ a parallelogram.”
 
 - [André Weil, Sur les théorèmes de de Rham, Commentarii Mathematici Helvetici 26 (1952) 119–145](https://doi.org/10.1007/bf02564296)
 - [Karol Borsuk, On the imbedding of systems of compacta in simplicial complexes, Fundamenta Mathematicae 35 (1948) 217–234](https://doi.org/10.4064/fm-35-1-217-234)
+
+### The components of a simplicial set are its vertices modulo its edges, which gives naive 𝔸¹-homotopy
+
+**Remember:** Cells of dimension two or more cannot join components.
+
+*True by definition. Confidence: medium.* MSC 55U10 (Simplicial sets and complexes in algebraic topology), 18N50, 14F42. arXiv math.AT, math.AG. Level 3: graduate.
+
+**Definition.** Let Δ be the category of the ordered sets \[n\] = {0, 1, …, n} and the order-preserving maps between them. A simplicial set K is a functor from Δ<sup>op</sup> to sets: a set K<sub>n</sub> of n-simplices for each n, with face maps d<sub>i</sub> from K<sub>n</sub> to K<sub>n−1</sub> and degeneracy maps. Its geometric realization \|K\| is a CW complex with one n-cell for each nondegenerate n-simplex, glued along the face maps.
+
+**Problem.** For every simplicial set K, the set of path components of \|K\| is the quotient of the vertex set K<sub>0</sub> by the equivalence relation generated by d<sub>1</sub> (y) \~ d<sub>0</sub> (y) for each 1-simplex y. No Kan condition is needed. For a presheaf F on smooth schemes over a field k and a smooth X, apply this to n ↦ F(X × Δⁿ), where Δⁿ = Spec k\[t<sub>0</sub>, …, t<sub>n</sub>\] / (t<sub>0</sub> + ⋯ + t<sub>n</sub> − 1): its components are F(X) modulo the relation generated by f(0) \~ f(1) for f in F(X × 𝔸¹).
+
+**How the definition helps.** Cells of dimension two or more are attached along connected spheres, so they do not change the path components (our own). So the components of \|K\| are those of its 1-skeleton, a graph with vertex set K<sub>0</sub> and an edge from d<sub>1</sub> (y) to d<sub>0</sub> (y) for each nondegenerate 1-simplex y (our own). The components of a graph are its vertices modulo its edges. In the example, Δ¹ ≅ 𝔸¹, the 1-simplices are the elements of F(X × 𝔸¹), and d<sub>1</sub> and d<sub>0</sub> restrict them to t = 0 and t = 1; this is naive 𝔸¹-homotopy (our own). The relation must be generated, because this simplicial set need not be Kan, so two edges need not compose to an edge. The work went into the realization and its CW structure, proved by Milnor.
+
+**Wikipedia:** [Simplicial set](https://en.wikipedia.org/wiki/Simplicial_set). It says: “the realization of X is the topological space (in fact a CW complex) obtained if every n-simplex of X is replaced by a topological n-simplex”
+
+**Sources:**
+
+- [J. Milnor, The geometric realization of a semi-simplicial complex, Ann. of Math. 65 (1957), 357–362](https://doi.org/10.2307/1969967)
+- [P. G. Goerss and J. F. Jardine, Simplicial Homotopy Theory, Birkhäuser, 2009 (reprint of the 1999 edition)](https://doi.org/10.1007/978-3-0346-0189-4)
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
 
 ### The homotopy hypothesis is a tautology or a theorem, depending on definitions
 
@@ -136885,6 +139068,25 @@ a parallelogram.”
 
 - [M. J. Hopkins, M. Mahowald and H. Sadofsky, Constructions of elements in Picard groups, Contemporary Mathematics 158 (1994) 89–126](https://doi.org/10.1090/conm/158/01454)
 
+### Defining local objects as those that cannot tell X × 𝔸¹ from X makes the projections equivalences
+
+**Remember:** If no local object can tell two things apart, they are equivalent.
+
+*True by definition.* MSC 55P60 (Localization and completion in homotopy theory), 18N40, 14F42. arXiv math.AT, math.AG. Level 4: research.
+
+**Definition.** Let M be a simplicial model category and S a set of maps between cofibrant objects. A fibrant object W is S-local if, for each s: A → B in S, the map of mapping spaces Map(B, W) → Map(A, W) is a weak equivalence. A map f is an S-local equivalence if Map(f, W) is a weak equivalence for every S-local W, after cofibrant replacement. The left Bousfield localization of M at S has the same cofibrations as M, and its weak equivalences are the S-local equivalences.
+
+**Problem.** Over a field k, localize simplicial presheaves on smooth k-schemes, with Nisnevich local weak equivalences, at the projections X × 𝔸¹ → X for all smooth X. Then each projection, and so each 𝔸ⁿ → Spec k, is an isomorphism in the new homotopy category. Every left Quillen functor out of the old model category that sends these projections to weak equivalences factors through the new one. The local objects are the fibrant F with F(X) → F(X × 𝔸¹) a weak equivalence for every smooth X.
+
+**How the definition helps.** The S-local objects are defined as those that cannot tell A from B, so each map in S is an S-local equivalence by definition (our own). By the Yoneda lemma, Map(h<sub>X</sub>, F) is F(X) for fibrant F, which turns the local condition into F(X) ≃ F(X × 𝔸¹) (our own). For the factorization, a left Quillen functor that inverts S has a right adjoint that sends fibrant objects to S-local ones (our own). The work is the existence of the model structure, in particular the factorization axiom. It holds when M is left proper and cellular or combinatorial and S is a set (Hirschhorn; Smith).
+
+**Wikipedia:** [A¹ homotopy theory](https://en.wikipedia.org/wiki/A%C2%B9_homotopy_theory), [Bousfield localization](https://en.wikipedia.org/wiki/Bousfield_localization). It says: “Note that by construction, for any X in Sm/S, there is an isomorphism X ×<sub>S</sub> 𝔸¹<sub>S</sub> ≅ X, in the homotopy category.”
+
+**Sources:**
+
+- [P. S. Hirschhorn, Model Categories and Their Localizations, Mathematical Surveys and Monographs 99, AMS, 2003](https://doi.org/10.1090/surv/099)
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
+
 ### Finite localizations are smashing because their acyclics are built from compact spectra
 
 **Remember:** Locality is tested by finite spectra, which commute with sums.
@@ -137239,6 +139441,26 @@ a parallelogram.”
 
 - [J. F. Adams, On the groups J(X) IV, Topology 5 (1966) 21–71](https://doi.org/10.1016/0040-9383(66)90004-8)
 
+### Killing τ leaves an algebraic object: the homotopy of Cτ is the Adams–Novikov E₂ page
+
+**Remember:** Betti realization inverts τ, so dividing by τ keeps only the algebra.
+
+*Makes the theorem clean to state or prove.* MSC 55Q45 (Stable homotopy of spheres), 14F42, 55T15. arXiv math.AT, math.AG. Level 4: research.
+
+**Definition.** Fix a prime p and work over ℂ with the p-completed motivic sphere spectrum. Write π<sub>s,w</sub> for maps from the sphere S<sup>s,w</sup>, where S<sup>p,q</sup> is the smash product of p − q simplicial circles and q copies of 𝔾<sub>m</sub>. The element τ is a map S<sup>0,−1</sup> → S<sup>0,0</sup> whose image in mod p motivic cohomology is the generator τ of H<sup>0,1</sup>(ℂ;ℤ/p). The cofiber of τ, written Cτ, is the spectrum in the cofiber sequence S<sup>0,−1</sup> → S<sup>0,0</sup> → Cτ. Complex Betti realization sends τ to an equivalence, so it sends Cτ to zero.
+
+**Problem.** For each prime p, the motivic Adams spectral sequence of Cτ is isomorphic to the algebraic Novikov spectral sequence. So π<sub>s,w</sub>(Cτ) is the Adams–Novikov E₂ group of the p-completed sphere in filtration 2w − s and internal degree 2w (Gheorghe, Wang and Xu). For example, at p = 2, η in π<sub>1,1</sub> matches the class α₁ in filtration 1 and internal degree 2.
+
+**How the definition helps.** Realization inverts τ, so dividing by τ removes the part of motivic homotopy that looks like classical homotopy and keeps a purely algebraic part (our own gloss). For Cτ the algebraic cobordism homology sits in a single degree of the extra grading, so its homotopy is fixed by comodules over the Brown–Peterson Hopf algebroid (our own summary). Gheorghe, Wang and Xu prove this with a t-structure on a technical subcategory of Cτ-modules (the bounded harmonic ones) whose heart is the even comodules. The use is computational: algebraic differentials for Cτ lift to Adams differentials for the sphere.
+
+**Wikipedia:** [Homotopy groups of spheres](https://en.wikipedia.org/wiki/Homotopy_groups_of_spheres). It says: “The Gheorghe–Wang–Xu theorem identifies the motivic Adams spectral sequence for the cofiber of τ as the algebraic Novikov spectral sequence”
+
+**Paper or page:** [The special fiber of the motivic deformation of the stable homotopy category is algebraic](https://arxiv.org/abs/1809.09290). It says: “is isomorphic to the algebraic Novikov spectral sequence, which converges to the classical Adams-Novikov E₂-page for the sphere spectrum”
+
+**Sources:**
+
+- [B. Gheorghe, G. Wang and Z. Xu, The special fiber of the motivic deformation of the stable homotopy category is algebraic, Acta Mathematica (2021)](https://doi.org/10.4310/acta.2021.v226.n2.a2)
+
 ### Localizing the sphere at K-theory makes image-of-J orders zeta denominators
 
 **Remember:** At odd p, the p-complete KU-local sphere is KU's ψᵍ-fixed points.
@@ -137558,6 +139780,25 @@ a parallelogram.”
 
 - [S. R. Bullett and I. G. Macdonald, On the Adem relations, Topology 21 (1982) 329–332](https://doi.org/10.1016/0040-9383(82)90015-5)
 
+### Bidegrees force the motivic Adem relation Sq²Sq² = τSq³Sq¹ over ℂ
+
+**Remember:** A relation must have one weight, so τ fills the gap.
+
+*True by definition. Confidence: medium.* MSC 55S10 (Steenrod algebra), 14F42. arXiv math.AT, math.AG. Level 4: research.
+
+**Definition.** Write H<sup>p,q</sup>(X) for mod 2 motivic cohomology in degree p and weight q. Over ℂ, the cohomology of a point is 𝔽₂\[τ\], with τ in bidegree (0,1). The mod 2 motivic Steenrod algebra is the algebra of all stable operations on mod 2 motivic cohomology. Voevodsky shows that, over ℂ, it has a basis over 𝔽₂\[τ\] of admissible monomials in Sq<sup>2i</sup>, of bidegree (2i,i), and Sq<sup>2i+1</sup>, of bidegree (2i+1,i), as in topology. Complex Betti realization sends τ to 1 and each Sq<sup>i</sup> to the classical Steenrod square Sq<sup>i</sup>.
+
+**Problem.** Over ℂ the motivic Steenrod algebra has the Adem relation Sq²Sq² = τSq³Sq¹, while the classical relation is Sq²Sq² = Sq³Sq¹.
+
+**How the definition helps.** Sq²Sq² has bidegree (4,2). The admissible monomials of degree 4 are Sq⁴, of bidegree (4,2), and Sq³Sq¹, of bidegree (4,1). So the only elements of bidegree (4,2) are aSq⁴ + bτSq³Sq¹ with a and b in 𝔽₂ (our own). Realization gives the classical relation, so a = 0 and b = 1 (our own). The weight grading is what makes the τ appear. The work is Voevodsky's construction of the operations, his proof of the Adem relations, and the basis theorem. Hoyois, Kelly and Østvær extend the basis theorem to perfect fields of positive characteristic other than 2.
+
+**Paper or page:** [Reduced power operations in motivic cohomology](https://arxiv.org/abs/math/0107109). It says: “In this paper we construct an analog of Steenrod operations in motivic cohomology and prove their basic properties including the Cartan formula, the Adem relations and the realtions to characteristic classes.”
+
+**Sources:**
+
+- [V. Voevodsky, Reduced power operations in motivic cohomology, Publications Mathématiques de l'IHÉS (2003)](https://doi.org/10.1007/s10240-003-0009-z)
+- [M. Hoyois, S. Kelly and P. A. Østvær, The motivic Steenrod algebra in positive characteristic, Journal of the European Mathematical Society (2017)](https://doi.org/10.4171/jems/754)
+
 ### Defining Steenrod operations for E∞-algebras proves Adem relations once for all
 
 **Remember:** Form the tensor square, take homotopy orbits under swapping, then multiply.
@@ -137810,6 +140051,24 @@ a parallelogram.”
 **Sources:**
 
 - [Weinan Lin, Guozhen Wang and Zhouli Xu, On the Last Kervaire Invariant Problem, arXiv:2412.10879](https://arxiv.org/abs/2412.10879)
+
+### The weight grading puts τ into an Adams relation, and h₁ stays non-nilpotent over ℂ
+
+**Remember:** A relation must balance the weight, and τ pays the difference.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 55T15 (Adams spectral sequences), 14F42, 55Q45. arXiv math.AT, math.AG. Level 4: research.
+
+**Definition.** Over ℂ and at the prime 2, the motivic Adams spectral sequence for the sphere spectrum has as E₂ page the Ext groups over the motivic Steenrod algebra of the mod 2 motivic cohomology of a point, 𝔽₂\[τ\]. It converges to the homotopy groups of the completion of the motivic sphere with respect to the mod 2 motivic Eilenberg–MacLane spectrum. Each class has a stem s, an Adams filtration f and a weight w, where s and w refer to maps from the sphere S<sup>s,w</sup>, with S<sup>p,q</sup> the smash product of p − q simplicial circles and q copies of 𝔾<sub>m</sub>. In (s,f,w) the class h₀ is in (0,1,0) and detects 2, h₁ is in (1,1,1) and detects the Hopf map η, h₂ is in (3,1,2), and τ is in (0,0,−1). Complex Betti realization sends τ to 1 and gives the classical Adams E₂ page.
+
+**Problem.** Over ℂ the motivic E₂ page has h₁ⁿ ≠ 0 for every n ≥ 1, although in the classical Adams spectral sequence h₁⁴ = 0. The classical relation h₁³ = h₀²h₂ becomes τh₁³ = h₀²h₂, and with h₀h₁ = 0 it gives only τh₁⁴ = 0.
+
+**How the definition helps.** The weight grading explains why τ must appear. The classes h₁³ and h₀²h₂ are both in stem 3 and filtration 3, but h₁³ has weight 3 and h₀²h₂ has weight 2, so they cannot be equal (our own). Multiplying τh₁³ = h₀²h₂ by h₁ and using h₀h₁ = 0 gives τh₁⁴ = 0, which does not force h₁⁴ = 0 (our own). Dugger and Isaksen compute the E₂ page and show that h₁ is not nilpotent. These are among the exotic classes of the quote. The work is the computation of Ext, by a motivic May spectral sequence.
+
+**Paper or page:** [The motivic Adams spectral sequence](https://arxiv.org/abs/0901.1632). It says: “Also, the considerations reveal the existence of certain "exotic" motivic homotopy classes which have no classical analogues.”
+
+**Sources:**
+
+- [D. Dugger and D. C. Isaksen, The motivic Adams spectral sequence, Geometry &amp; Topology (2010)](https://doi.org/10.2140/gt.2010.14.967)
 
 ### A nilpotent action of the fundamental group makes the Eilenberg–Moore sequence converge
 

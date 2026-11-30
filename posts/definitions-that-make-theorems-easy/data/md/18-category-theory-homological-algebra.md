@@ -2080,6 +2080,24 @@
 
 - [The Stacks Project, Sheaves, Lemma 6.21.6.](https://stacks.math.columbia.edu/tag/008I)
 
+### Representable presheaves do not glue along open covers, so motivic spaces must be sheaves
+
+**Remember:** As a presheaf, ℙ¹ is not the union of its two affine lines; as a sheaf, it is.
+
+*Rules out counterexamples. Confidence: medium.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 14F42, 18A25. arXiv math.AG, math.CT. Level 3: graduate.
+
+**Definition.** Let Sm<sub>k</sub> be the category of smooth schemes over a field k. A presheaf on Sm<sub>k</sub> gives a set F(U) for each smooth U and a restriction map F(U) → F(V) for each map V → U. The presheaf represented by a smooth scheme X is h<sub>X</sub>, with h<sub>X</sub> (U) the set of maps U → X. By the Yoneda lemma, maps of presheaves h<sub>X</sub> → F correspond to elements of F(X), so X ↦ h<sub>X</sub> embeds Sm<sub>k</sub> fully faithfully in presheaves.
+
+**Problem.** Let X = U ∪ V be a cover of a smooth scheme by two open subschemes, with W = U ∩ V. The map from the presheaf pushout of h<sub>U</sub> ← h<sub>W</sub> → h<sub>V</sub> to h<sub>X</sub> is injective, but it is not surjective in general: for the cover of ℙ¹ by two affine lines, the identity of ℙ¹ is not in its image. After Zariski sheafification the map becomes an isomorphism.
+
+**How the definition helps.** Pushouts of presheaves are computed object by object (our own). So at T the pushout is the set of maps T → X that factor through U or through V, with a map that factors through both counted once, because the fibre product of U and V over X is W (our own). This gives injectivity. The identity of ℙ¹ factors through neither affine line (our own). Each map T → X factors through U or V on the open cover of T by the preimages of U and V, so the map is surjective locally, and it becomes an isomorphism of Zariski sheaves (our own). This is why motivic homotopy theory imposes descent for a topology. The work moves into the theorem that h<sub>X</sub> is itself a sheaf for the Zariski, Nisnevich and étale topologies, which is Grothendieck's faithfully flat descent.
+
+**Wikipedia:** [Representable functor](https://en.wikipedia.org/wiki/Representable_functor). It says: “A presheaf is representable when it is naturally isomorphic to the contravariant hom-functor Hom(−,A) for some object A of 𝒞.”
+
+**Sources:**
+
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
+
 ### Sheaf surjections defined as locally surjective make epimorphisms stable under pullback
 
 **Remember:** Lift on a cover and keep the other pullback coordinate.
@@ -4317,6 +4335,26 @@
 **Sources:**
 
 - [Daniel Quillen, Homotopical Algebra, Lecture Notes in Mathematics 43, Springer (1967)](https://doi.org/10.1007/BFb0097438)
+
+### Projective and injective model structures share their weak equivalences, so they give one homotopy category
+
+**Remember:** Same weak equivalences, more cofibrations: the identity is a Quillen equivalence.
+
+*True by definition. Confidence: medium.* MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 55U35, 14F42. arXiv math.AT, math.CT. Level 3: graduate.
+
+**Definition.** A model category is a category with small limits and colimits and three classes of maps, the weak equivalences, fibrations and cofibrations, which satisfy Quillen's axioms: two out of three, retracts, lifting and factorization. Its homotopy category inverts the weak equivalences. Simplicial presheaves with the objectwise weak equivalences have two standard model structures. In the projective one the fibrations are the objectwise Kan fibrations; in the injective one the cofibrations are the monomorphisms.
+
+**Problem.** The identity functor from the projective to the injective model structure on simplicial presheaves is a left Quillen equivalence. So both give the same homotopy category. Both structures are left proper and combinatorial, so left Bousfield localizations at any set of maps exist. Hirschhorn's theorem says that the localizations of the two at the same set of maps are again Quillen equivalent. So motivic models built on either structure give the same unstable homotopy category.
+
+**How the definition helps.** Both structures have the same weak equivalences, so the identity is a Quillen equivalence as soon as it is a left Quillen functor (our own). It is left Quillen if it sends projective cofibrations to monomorphisms. The projective cofibrations are built from the maps h<sub>U</sub> × ∂Δⁿ → h<sub>U</sub> × Δⁿ by pushouts, transfinite composites and retracts, and monomorphisms are closed under all three (our own). Hirschhorn's theorem needs left properness and existing localizations. The work is the existence of the injective model structure, whose factorization axiom needs a cardinality argument (Joyal, Jardine).
+
+**Wikipedia:** [A¹ homotopy theory](https://en.wikipedia.org/wiki/A%C2%B9_homotopy_theory). It says: “After the Morel-Voevodsky construction there have been several different approaches to A¹ homotopy theory by using other model category structures or by using other sheaves than Nisnevich sheaves (for example, Zariski sheaves or just all presheaves). Each of these constructions yields the same homotopy category.”
+
+**Sources:**
+
+- [D. Quillen, Homotopical Algebra, Lecture Notes in Mathematics 43, Springer, 1967](https://doi.org/10.1007/BFb0097438)
+- [J. F. Jardine, Simplicial presheaves, J. Pure Appl. Algebra 47 (1987), 35–87](https://doi.org/10.1016/0022-4049(87)90100-9)
+- [P. S. Hirschhorn, Model Categories and Their Localizations, Mathematical Surveys and Monographs 99, AMS, 2003](https://doi.org/10.1090/surv/099)
 
 ### Pushout-product and unit axioms make the homotopy category closed monoidal
 
@@ -7608,6 +7646,25 @@
 
 - [M. Kontsevich, Homological algebra of mirror symmetry, Proceedings of the ICM, Zürich 1994](https://doi.org/10.1007/978-3-0348-9078-6_11)
 
+### A bounded weight structure makes K₀ of geometric motives the K₀ of Chow motives
+
+**Remember:** Cut each object by stupid truncation into heart pieces, and count the pieces with signs.
+
+*True by definition. Confidence: medium.* MSC 18G80 (Derived categories, triangulated categories), 14C15, 14F42. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** A weight structure on a triangulated category C is a pair of full subcategories P and Q, closed under retracts, with P\[−1\] ⊂ P and Q\[1\] ⊂ Q. It must satisfy Hom(A, B\[1\]) = 0 for A in P and B in Q. Every object M must sit in an exact triangle A → M → B → A\[1\] with A in P and B in Q\[1\]. The model is bounded complexes over an additive category up to homotopy, with P the degrees ≥ 0, Q the degrees ≤ 0, and the triangle cutting a complex at degree 0. The heart is P ∩ Q. The structure is bounded if every object lies in P\[n\] ∩ Q\[−n\] for some n.
+
+**Problem.** Let k be a perfect field of characteristic zero. Bondarko's Chow weight structure on the category DM<sub>gm</sub>(k) of geometric motives is bounded, and its heart is the category of Chow motives. Here DM<sub>gm</sub>(k) is generated by motives of smooth varieties and their Tate twists. Hence K₀(DM<sub>gm</sub>(k)) ≅ K₀(Chow(k)). The left side has a relation for each exact triangle, the right side for each direct sum. For example, the class of M(𝔾<sub>m</sub>) is 1 − L, where L is the class of ℤ(1)\[2\].
+
+**How the definition helps.** The map from K₀ of the heart to K₀(C) is induced by the inclusion. For the inverse, Bondarko's weight complex functor sends M to a bounded complex of heart objects, and the inverse takes the alternating sum of its terms (our own summary). He proves this for every bounded C with idempotent complete heart. For motives, orthogonality is Hom(M(X), M(Y)\[i\]) = 0 for i &gt; 0 and X, Y smooth projective, because that group is a higher Chow group of negative index (our own). The work is Bondarko's existence theorem. It uses that motives of smooth projective varieties generate DM<sub>gm</sub>(k), which needs resolution of singularities. In characteristic p it holds with ℤ\[1/p\] coefficients (our own).
+
+**Paper or page:** [Weight structures vs. t-structures; weight filtrations, spectral sequences, and complexes (for motives and in general)](https://arxiv.org/abs/0704.4003). It says: “Under certain restrictions, we prove that K₀(C)≅K₀(Hw)”
+
+**Sources:**
+
+- [M. V. Bondarko, Weight structures vs. t-structures; weight filtrations, spectral sequences, and complexes (for motives and in general), Journal of K-Theory 6 (2010) 387–504](https://doi.org/10.1017/is010012005jkt083)
+- [M. V. Bondarko, ℤ\[1/p\]-motivic resolution of singularities, Compositio Mathematica 147 (2011) 1434–1446](https://doi.org/10.1112/S0010437X11005410)
+
 ### A set of compact objects generates a t-structure
 
 **Remember:** Orthogonality defines the halves, and compactness builds the truncations.
@@ -9551,6 +9608,26 @@
 - [Bertrand Toën, Gabriele Vezzosi, Segal topoi and stacks over Segal categories, arXiv:math/0212330 (2002)](https://arxiv.org/abs/math/0212330)
 - [Denis-Charles Cisinski, Propriétés universelles et extensions de Kan dérivées, Theory and Applications of Categories 20 (2008) 605–649](http://www.tac.mta.ca/tac/volumes/20/17/20-17abs.html)
 
+### Hypercovers are local weak equivalences, and inverting them gives the local homotopy theory of simplicial presheaves
+
+**Remember:** Cover, then cover the overlaps, then cover those, forever.
+
+*True by definition. Confidence: medium.* MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 18F20, 14F35. arXiv math.AT, math.AG. Level 4: research.
+
+**Definition.** A hypercover of an object X of a site is a simplicial presheaf U<sub>•</sub> over X whose terms U<sub>n</sub> are disjoint unions of representables, such that U<sub>0</sub> → X is a cover and each U<sub>n+1</sub> covers the matching object built from U<sub>0</sub>, …, U<sub>n</sub> (the (n+1)st term of the n-th coskeleton). The Čech nerve of a cover is the case where each U<sub>n+1</sub> equals this matching object. A presheaf F of Kan complexes satisfies hyperdescent if F(X) → holim<sub>n</sub> F(U<sub>n</sub>) is a weak equivalence for every hypercover.
+
+**Problem.** On every small site, each hypercover U<sub>•</sub> → X is a local weak equivalence. Dugger, Hollander and Isaksen proved that the local projective model structure on simplicial presheaves is the left Bousfield localization of the objectwise one at the hypercovers; this localization keeps the cofibrations and adds the hypercovers to the weak equivalences. So a presheaf of Kan complexes is fibrant for the local weak equivalences exactly when it satisfies hyperdescent.
+
+**How the definition helps.** Locally a cover is a surjection, so each covering condition in the definition makes U<sub>•</sub> → X a local trivial fibration of simplicial presheaves, which is a local weak equivalence (our own). Hence every fibrant presheaf satisfies hyperdescent; that is the easy half. The hard half is that inverting the hypercovers inverts every local weak equivalence, and that is the work of Dugger, Hollander and Isaksen. Inverting only Čech nerves can differ in general, but not on the Nisnevich site of smooth schemes over a Noetherian base of finite Krull dimension: there the Čech nerves generate the local weak equivalences (Voevodsky, Theorem 3.10 and Corollary 5.10 of arXiv:0805.4578) (our own remark).
+
+**Wikipedia:** [Simplicial presheaf](https://en.wikipedia.org/wiki/Simplicial_presheaf). It says: “A simplicial presheaf F on a site is called a stack if, for any X and any hypercovering H →X, the canonical map F(X) → holim F(H<sub>n</sub>) is a weak equivalence as simplicial sets”
+
+**Sources:**
+
+- [Daniel Dugger, Sharon Hollander and Daniel C. Isaksen, Hypercovers and simplicial presheaves, Mathematical Proceedings of the Cambridge Philosophical Society 136 (2004) 9–51](https://doi.org/10.1017/S0305004103007175)
+- [J. F. Jardine, Simplicial presheaves, Journal of Pure and Applied Algebra 47 (1987) 35–87](https://doi.org/10.1016/0022-4049(87)90100-9)
+- [Vladimir Voevodsky, Homotopy theory of simplicial sheaves in completely decomposable topologies, Journal of Pure and Applied Algebra 214 (2010) 1384–1398](https://doi.org/10.1016/j.jpaa.2009.11.004)
+
 ### In elegant Reedy categories, Reedy cofibrations are just monomorphisms
 
 **Remember:** Each element is one degeneracy of one nondegenerate element, as in Δ.
@@ -9604,6 +9681,28 @@
 **Sources:**
 
 - [S. Estrada and J. Gillespie, Quillen equivalences inducing Grothendieck duality for unbounded chain complexes of sheaves, Communications in Contemporary Mathematics 27 (2025), published online 2024](https://doi.org/10.1142/S0219199724500342)
+
+### Simplicial presheaves are the free homotopy theory on a category, so realizations extend from schemes
+
+**Remember:** Glue representables up to homotopy, and any functor on the pieces extends.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 18N40 (Homotopical algebra, Quillen model categories, derivators), 18F20, 14F42. arXiv math.AT, math.CT. Level 4: research.
+
+**Definition.** Let C be a small category, such as a small category of smooth schemes over a field k. A simplicial presheaf on C is a functor from C<sup>op</sup> to simplicial sets. A map F → G is an objectwise weak equivalence if each F(U) → G(U) is a weak equivalence of simplicial sets. Each object U gives the representable presheaf h<sub>U</sub>, constant in the simplicial direction, and each simplicial set gives a constant presheaf.
+
+**Problem.** (Dugger) Simplicial presheaves on C, with the objectwise weak equivalences and the projective model structure, form the universal model category on C. Every functor γ from C to a model category M extends, up to weak equivalence, to a left Quillen functor from simplicial presheaves to M that sends h<sub>U</sub> to an object weakly equivalent to γ(U). The category of such extensions is contractible. The motivic homotopy theory of Morel and Voevodsky is a localization of this universal model category.
+
+**How the definition helps.** Every simplicial presheaf is objectwise weakly equivalent to a homotopy colimit of representable presheaves h<sub>U</sub>, indexed by its simplices (our own summary of Dugger). A left Quillen functor preserves homotopy colimits, so it is fixed up to weak equivalence by its values on the h<sub>U</sub> (our own). The work is to make the extension left Quillen, which Dugger does with cosimplicial resolutions in M (our own summary). For example, the complex points X ↦ X(ℂ) extend to a realization of simplicial presheaves on smooth complex schemes (our own). It descends to motivic spaces because it sends Nisnevich squares and the projections X × 𝔸¹ → X to weak equivalences (our own).
+
+**Wikipedia:** [Simplicial presheaf](https://en.wikipedia.org/wiki/Simplicial_presheaf). It says: “Equivalently, a simplicial presheaf is a simplicial object in the category of presheaves on a site.”
+
+**Paper or page:** [Universal homotopy theories](https://arxiv.org/abs/math/0007070). It says: “Given a small category C, we show that there is a universal way of expanding C into a model category, essentially by formally adjoining homotopy colimits.”
+
+**Sources:**
+
+- [D. Dugger, Universal homotopy theories, Adv. Math. 164 (2001), 144–176](https://doi.org/10.1006/aima.2001.2014)
+- [J. F. Jardine, Simplicial presheaves, J. Pure Appl. Algebra 47 (1987), 35–87](https://doi.org/10.1016/0022-4049(87)90100-9)
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
 
 ### Stable derivators give triangulated categories whose cones have universal properties
 

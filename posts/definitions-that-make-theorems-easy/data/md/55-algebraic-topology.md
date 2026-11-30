@@ -1756,6 +1756,24 @@
 - [Tammo tom Dieck, Algebraic Topology, EMS Textbooks in Mathematics, 2008](https://doi.org/10.4171/048)
 - [Graeme Segal, Categories and cohomology theories, Topology 13 (1974) 293–312, appendix A](https://doi.org/10.1016/0040-9383(74)90022-6)
 
+### Defining the join as a homotopy pushout makes it the suspension of the smash product
+
+**Remember:** The ordinary pushout of the projections is a point; the homotopy pushout remembers a suspension.
+
+*True by definition.* MSC 55P10 (Homotopy equivalences in algebraic topology), 55P40, 14F42. arXiv math.AT, math.AG. Level 3: graduate.
+
+**Definition.** The homotopy pushout of maps A ← C → B of spaces is the double mapping cylinder: A, C × \[0, 1\] and B glued by attaching C × 0 to A and C × 1 to B along the two maps. Unlike the ordinary pushout, it does not change, up to weak equivalence, when A, B or C is replaced by a weakly equivalent space. The join A ∗ B is the homotopy pushout of the two projections A ← A × B → B.
+
+**Problem.** For pointed CW complexes A and B, the join A ∗ B is homotopy equivalent to Σ(A ∧ B), the reduced suspension of the smash product, while the ordinary pushout of A ← A × B → B is a point. In motivic homotopy theory over a field, the same argument for the Zariski cover of 𝔸² − 0 by 𝔾<sub>m</sub> × 𝔸¹ and 𝔸¹ × 𝔾<sub>m</sub> gives 𝔸² − 0 ≃ S¹ ∧ 𝔾<sub>m</sub> ∧ 𝔾<sub>m</sub>.
+
+**How the definition helps.** The double mapping cylinder of the projections is A × B × \[0, 1\] with each end collapsed onto A or onto B, which is the classical join (our own). It contains the subspace A ∗ b₀ ∪ a₀ ∗ B, two cones glued along a segment, which is contractible. The quotient by it is Σ(A ∧ B), and collapsing a contractible subcomplex of a CW complex is a homotopy equivalence. In the motivic case the intersection of the cover is 𝔾<sub>m</sub> × 𝔾<sub>m</sub>, and 𝔸¹ is equivalent to a point, so homotopy invariance turns the square into the join 𝔾<sub>m</sub> ∗ 𝔾<sub>m</sub> (our own). The work moves into showing that the Zariski square is a homotopy pushout, which is Nisnevich descent (our own).
+
+**Wikipedia:** [Homotopy colimit and limit](https://en.wikipedia.org/wiki/Homotopy_colimit_and_limit), [Join (topology)](https://en.wikipedia.org/wiki/Join_%28topology%29). It says: “the join is not weakly equivalent to the pushout of X<sub>0</sub> ← X<sub>0</sub> × X<sub>1</sub> → X<sub>1</sub>, which is a point.”
+
+**Sources:**
+
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
+
 ### Defining weak homotopy type by zigzags makes it an equivalence relation
 
 **Remember:** Join spaces by weak equivalences pointing either way.
@@ -1826,6 +1844,24 @@
 **Sources:**
 
 - [Allen Hatcher, Algebraic Topology, §4.3, cofibration sequences](https://pi.math.cornell.edu/~hatcher/AT/ATch4.pdf)
+
+### Defining suspension as smashing with a circle makes maps out of it a group
+
+**Remember:** Pinch the circle, and every suspension can add maps.
+
+*True by definition. Confidence: low.* MSC 55P40 (Suspensions), 55Q05, 14F42. arXiv math.AT, math.AG. Level 3: graduate.
+
+**Definition.** For pointed spaces X and Y, the wedge X ∨ Y is their disjoint union with the two base points identified. The smash product X ∧ Y is X × Y with the subspace X ∨ Y, the two axes through the base point, collapsed to one point. The reduced suspension of X is ΣX = S¹ ∧ X, where S¹ is the circle with a base point.
+
+**Problem.** For pointed CW complexes X and Y, the set \[ΣX, Y\] of pointed homotopy classes of maps is a group, natural in X and Y, and \[Σ²X, Y\] is an abelian group. In the pointed motivic homotopy category over a field, write S<sup>p,q</sup> = S<sup>p−q</sup> ∧ 𝔾<sub>m</sub><sup>∧q</sup>, with p − q simplicial circles, so that ℙ¹ ≃ S<sup>2,1</sup>. Then \[S<sup>p,q</sup> ∧ X, Y\] is a group when p − q ≥ 1 and an abelian group when p − q ≥ 2.
+
+**How the definition helps.** The circle has a pinch map S¹ → S¹ ∨ S¹ that identifies the point opposite the base point with the base point. Smashing with X distributes over the wedge, so the pinch gives a map ΣX → ΣX ∨ ΣX, and two maps ΣX → Y combine into one (our own). The group laws hold up to homotopy because they hold for the circle, where the sum is the composite of loops (our own). For Σ²X = S¹ ∧ S¹ ∧ X there are two such sums, one for each circle, that satisfy the interchange law, so they agree and commute by the Eckmann–Hilton argument (our own). The argument uses a simplicial circle, so the motivic statement counts p − q (our own). The work is point-set topology: the smash product is associative and distributes over the wedge in a convenient category, such as compactly generated spaces.
+
+**Wikipedia:** [Suspension (topology)](https://en.wikipedia.org/wiki/Suspension_%28topology%29). It says: “One can show that the reduced suspension of X is homeomorphic to the smash product of X with the unit circle S¹.”
+
+**Sources:**
+
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
 
 ### Adding infinite spectra makes Brown representability hold in the stable homotopy category
 
@@ -3007,6 +3043,26 @@
 
 - [André Weil, Sur les théorèmes de de Rham, Commentarii Mathematici Helvetici 26 (1952) 119–145](https://doi.org/10.1007/bf02564296)
 - [Karol Borsuk, On the imbedding of systems of compacta in simplicial complexes, Fundamenta Mathematicae 35 (1948) 217–234](https://doi.org/10.4064/fm-35-1-217-234)
+
+### The components of a simplicial set are its vertices modulo its edges, which gives naive 𝔸¹-homotopy
+
+**Remember:** Cells of dimension two or more cannot join components.
+
+*True by definition. Confidence: medium.* MSC 55U10 (Simplicial sets and complexes in algebraic topology), 18N50, 14F42. arXiv math.AT, math.AG. Level 3: graduate.
+
+**Definition.** Let Δ be the category of the ordered sets \[n\] = {0, 1, …, n} and the order-preserving maps between them. A simplicial set K is a functor from Δ<sup>op</sup> to sets: a set K<sub>n</sub> of n-simplices for each n, with face maps d<sub>i</sub> from K<sub>n</sub> to K<sub>n−1</sub> and degeneracy maps. Its geometric realization \|K\| is a CW complex with one n-cell for each nondegenerate n-simplex, glued along the face maps.
+
+**Problem.** For every simplicial set K, the set of path components of \|K\| is the quotient of the vertex set K<sub>0</sub> by the equivalence relation generated by d<sub>1</sub> (y) \~ d<sub>0</sub> (y) for each 1-simplex y. No Kan condition is needed. For a presheaf F on smooth schemes over a field k and a smooth X, apply this to n ↦ F(X × Δⁿ), where Δⁿ = Spec k\[t<sub>0</sub>, …, t<sub>n</sub>\] / (t<sub>0</sub> + ⋯ + t<sub>n</sub> − 1): its components are F(X) modulo the relation generated by f(0) \~ f(1) for f in F(X × 𝔸¹).
+
+**How the definition helps.** Cells of dimension two or more are attached along connected spheres, so they do not change the path components (our own). So the components of \|K\| are those of its 1-skeleton, a graph with vertex set K<sub>0</sub> and an edge from d<sub>1</sub> (y) to d<sub>0</sub> (y) for each nondegenerate 1-simplex y (our own). The components of a graph are its vertices modulo its edges. In the example, Δ¹ ≅ 𝔸¹, the 1-simplices are the elements of F(X × 𝔸¹), and d<sub>1</sub> and d<sub>0</sub> restrict them to t = 0 and t = 1; this is naive 𝔸¹-homotopy (our own). The relation must be generated, because this simplicial set need not be Kan, so two edges need not compose to an edge. The work went into the realization and its CW structure, proved by Milnor.
+
+**Wikipedia:** [Simplicial set](https://en.wikipedia.org/wiki/Simplicial_set). It says: “the realization of X is the topological space (in fact a CW complex) obtained if every n-simplex of X is replaced by a topological n-simplex”
+
+**Sources:**
+
+- [J. Milnor, The geometric realization of a semi-simplicial complex, Ann. of Math. 65 (1957), 357–362](https://doi.org/10.2307/1969967)
+- [P. G. Goerss and J. F. Jardine, Simplicial Homotopy Theory, Birkhäuser, 2009 (reprint of the 1999 edition)](https://doi.org/10.1007/978-3-0346-0189-4)
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
 
 ### The homotopy hypothesis is a tautology or a theorem, depending on definitions
 
@@ -4458,6 +4514,25 @@
 
 - [M. J. Hopkins, M. Mahowald and H. Sadofsky, Constructions of elements in Picard groups, Contemporary Mathematics 158 (1994) 89–126](https://doi.org/10.1090/conm/158/01454)
 
+### Defining local objects as those that cannot tell X × 𝔸¹ from X makes the projections equivalences
+
+**Remember:** If no local object can tell two things apart, they are equivalent.
+
+*True by definition.* MSC 55P60 (Localization and completion in homotopy theory), 18N40, 14F42. arXiv math.AT, math.AG. Level 4: research.
+
+**Definition.** Let M be a simplicial model category and S a set of maps between cofibrant objects. A fibrant object W is S-local if, for each s: A → B in S, the map of mapping spaces Map(B, W) → Map(A, W) is a weak equivalence. A map f is an S-local equivalence if Map(f, W) is a weak equivalence for every S-local W, after cofibrant replacement. The left Bousfield localization of M at S has the same cofibrations as M, and its weak equivalences are the S-local equivalences.
+
+**Problem.** Over a field k, localize simplicial presheaves on smooth k-schemes, with Nisnevich local weak equivalences, at the projections X × 𝔸¹ → X for all smooth X. Then each projection, and so each 𝔸ⁿ → Spec k, is an isomorphism in the new homotopy category. Every left Quillen functor out of the old model category that sends these projections to weak equivalences factors through the new one. The local objects are the fibrant F with F(X) → F(X × 𝔸¹) a weak equivalence for every smooth X.
+
+**How the definition helps.** The S-local objects are defined as those that cannot tell A from B, so each map in S is an S-local equivalence by definition (our own). By the Yoneda lemma, Map(h<sub>X</sub>, F) is F(X) for fibrant F, which turns the local condition into F(X) ≃ F(X × 𝔸¹) (our own). For the factorization, a left Quillen functor that inverts S has a right adjoint that sends fibrant objects to S-local ones (our own). The work is the existence of the model structure, in particular the factorization axiom. It holds when M is left proper and cellular or combinatorial and S is a set (Hirschhorn; Smith).
+
+**Wikipedia:** [A¹ homotopy theory](https://en.wikipedia.org/wiki/A%C2%B9_homotopy_theory), [Bousfield localization](https://en.wikipedia.org/wiki/Bousfield_localization). It says: “Note that by construction, for any X in Sm/S, there is an isomorphism X ×<sub>S</sub> 𝔸¹<sub>S</sub> ≅ X, in the homotopy category.”
+
+**Sources:**
+
+- [P. S. Hirschhorn, Model Categories and Their Localizations, Mathematical Surveys and Monographs 99, AMS, 2003](https://doi.org/10.1090/surv/099)
+- [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
+
 ### Finite localizations are smashing because their acyclics are built from compact spectra
 
 **Remember:** Locality is tested by finite spectra, which commute with sums.
@@ -4812,6 +4887,26 @@
 
 - [J. F. Adams, On the groups J(X) IV, Topology 5 (1966) 21–71](https://doi.org/10.1016/0040-9383(66)90004-8)
 
+### Killing τ leaves an algebraic object: the homotopy of Cτ is the Adams–Novikov E₂ page
+
+**Remember:** Betti realization inverts τ, so dividing by τ keeps only the algebra.
+
+*Makes the theorem clean to state or prove.* MSC 55Q45 (Stable homotopy of spheres), 14F42, 55T15. arXiv math.AT, math.AG. Level 4: research.
+
+**Definition.** Fix a prime p and work over ℂ with the p-completed motivic sphere spectrum. Write π<sub>s,w</sub> for maps from the sphere S<sup>s,w</sup>, where S<sup>p,q</sup> is the smash product of p − q simplicial circles and q copies of 𝔾<sub>m</sub>. The element τ is a map S<sup>0,−1</sup> → S<sup>0,0</sup> whose image in mod p motivic cohomology is the generator τ of H<sup>0,1</sup>(ℂ;ℤ/p). The cofiber of τ, written Cτ, is the spectrum in the cofiber sequence S<sup>0,−1</sup> → S<sup>0,0</sup> → Cτ. Complex Betti realization sends τ to an equivalence, so it sends Cτ to zero.
+
+**Problem.** For each prime p, the motivic Adams spectral sequence of Cτ is isomorphic to the algebraic Novikov spectral sequence. So π<sub>s,w</sub>(Cτ) is the Adams–Novikov E₂ group of the p-completed sphere in filtration 2w − s and internal degree 2w (Gheorghe, Wang and Xu). For example, at p = 2, η in π<sub>1,1</sub> matches the class α₁ in filtration 1 and internal degree 2.
+
+**How the definition helps.** Realization inverts τ, so dividing by τ removes the part of motivic homotopy that looks like classical homotopy and keeps a purely algebraic part (our own gloss). For Cτ the algebraic cobordism homology sits in a single degree of the extra grading, so its homotopy is fixed by comodules over the Brown–Peterson Hopf algebroid (our own summary). Gheorghe, Wang and Xu prove this with a t-structure on a technical subcategory of Cτ-modules (the bounded harmonic ones) whose heart is the even comodules. The use is computational: algebraic differentials for Cτ lift to Adams differentials for the sphere.
+
+**Wikipedia:** [Homotopy groups of spheres](https://en.wikipedia.org/wiki/Homotopy_groups_of_spheres). It says: “The Gheorghe–Wang–Xu theorem identifies the motivic Adams spectral sequence for the cofiber of τ as the algebraic Novikov spectral sequence”
+
+**Paper or page:** [The special fiber of the motivic deformation of the stable homotopy category is algebraic](https://arxiv.org/abs/1809.09290). It says: “is isomorphic to the algebraic Novikov spectral sequence, which converges to the classical Adams-Novikov E₂-page for the sphere spectrum”
+
+**Sources:**
+
+- [B. Gheorghe, G. Wang and Z. Xu, The special fiber of the motivic deformation of the stable homotopy category is algebraic, Acta Mathematica (2021)](https://doi.org/10.4310/acta.2021.v226.n2.a2)
+
 ### Localizing the sphere at K-theory makes image-of-J orders zeta denominators
 
 **Remember:** At odd p, the p-complete KU-local sphere is KU's ψᵍ-fixed points.
@@ -5131,6 +5226,25 @@
 
 - [S. R. Bullett and I. G. Macdonald, On the Adem relations, Topology 21 (1982) 329–332](https://doi.org/10.1016/0040-9383(82)90015-5)
 
+### Bidegrees force the motivic Adem relation Sq²Sq² = τSq³Sq¹ over ℂ
+
+**Remember:** A relation must have one weight, so τ fills the gap.
+
+*True by definition. Confidence: medium.* MSC 55S10 (Steenrod algebra), 14F42. arXiv math.AT, math.AG. Level 4: research.
+
+**Definition.** Write H<sup>p,q</sup>(X) for mod 2 motivic cohomology in degree p and weight q. Over ℂ, the cohomology of a point is 𝔽₂\[τ\], with τ in bidegree (0,1). The mod 2 motivic Steenrod algebra is the algebra of all stable operations on mod 2 motivic cohomology. Voevodsky shows that, over ℂ, it has a basis over 𝔽₂\[τ\] of admissible monomials in Sq<sup>2i</sup>, of bidegree (2i,i), and Sq<sup>2i+1</sup>, of bidegree (2i+1,i), as in topology. Complex Betti realization sends τ to 1 and each Sq<sup>i</sup> to the classical Steenrod square Sq<sup>i</sup>.
+
+**Problem.** Over ℂ the motivic Steenrod algebra has the Adem relation Sq²Sq² = τSq³Sq¹, while the classical relation is Sq²Sq² = Sq³Sq¹.
+
+**How the definition helps.** Sq²Sq² has bidegree (4,2). The admissible monomials of degree 4 are Sq⁴, of bidegree (4,2), and Sq³Sq¹, of bidegree (4,1). So the only elements of bidegree (4,2) are aSq⁴ + bτSq³Sq¹ with a and b in 𝔽₂ (our own). Realization gives the classical relation, so a = 0 and b = 1 (our own). The weight grading is what makes the τ appear. The work is Voevodsky's construction of the operations, his proof of the Adem relations, and the basis theorem. Hoyois, Kelly and Østvær extend the basis theorem to perfect fields of positive characteristic other than 2.
+
+**Paper or page:** [Reduced power operations in motivic cohomology](https://arxiv.org/abs/math/0107109). It says: “In this paper we construct an analog of Steenrod operations in motivic cohomology and prove their basic properties including the Cartan formula, the Adem relations and the realtions to characteristic classes.”
+
+**Sources:**
+
+- [V. Voevodsky, Reduced power operations in motivic cohomology, Publications Mathématiques de l'IHÉS (2003)](https://doi.org/10.1007/s10240-003-0009-z)
+- [M. Hoyois, S. Kelly and P. A. Østvær, The motivic Steenrod algebra in positive characteristic, Journal of the European Mathematical Society (2017)](https://doi.org/10.4171/jems/754)
+
 ### Defining Steenrod operations for E∞-algebras proves Adem relations once for all
 
 **Remember:** Form the tensor square, take homotopy orbits under swapping, then multiply.
@@ -5383,6 +5497,24 @@
 **Sources:**
 
 - [Weinan Lin, Guozhen Wang and Zhouli Xu, On the Last Kervaire Invariant Problem, arXiv:2412.10879](https://arxiv.org/abs/2412.10879)
+
+### The weight grading puts τ into an Adams relation, and h₁ stays non-nilpotent over ℂ
+
+**Remember:** A relation must balance the weight, and τ pays the difference.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 55T15 (Adams spectral sequences), 14F42, 55Q45. arXiv math.AT, math.AG. Level 4: research.
+
+**Definition.** Over ℂ and at the prime 2, the motivic Adams spectral sequence for the sphere spectrum has as E₂ page the Ext groups over the motivic Steenrod algebra of the mod 2 motivic cohomology of a point, 𝔽₂\[τ\]. It converges to the homotopy groups of the completion of the motivic sphere with respect to the mod 2 motivic Eilenberg–MacLane spectrum. Each class has a stem s, an Adams filtration f and a weight w, where s and w refer to maps from the sphere S<sup>s,w</sup>, with S<sup>p,q</sup> the smash product of p − q simplicial circles and q copies of 𝔾<sub>m</sub>. In (s,f,w) the class h₀ is in (0,1,0) and detects 2, h₁ is in (1,1,1) and detects the Hopf map η, h₂ is in (3,1,2), and τ is in (0,0,−1). Complex Betti realization sends τ to 1 and gives the classical Adams E₂ page.
+
+**Problem.** Over ℂ the motivic E₂ page has h₁ⁿ ≠ 0 for every n ≥ 1, although in the classical Adams spectral sequence h₁⁴ = 0. The classical relation h₁³ = h₀²h₂ becomes τh₁³ = h₀²h₂, and with h₀h₁ = 0 it gives only τh₁⁴ = 0.
+
+**How the definition helps.** The weight grading explains why τ must appear. The classes h₁³ and h₀²h₂ are both in stem 3 and filtration 3, but h₁³ has weight 3 and h₀²h₂ has weight 2, so they cannot be equal (our own). Multiplying τh₁³ = h₀²h₂ by h₁ and using h₀h₁ = 0 gives τh₁⁴ = 0, which does not force h₁⁴ = 0 (our own). Dugger and Isaksen compute the E₂ page and show that h₁ is not nilpotent. These are among the exotic classes of the quote. The work is the computation of Ext, by a motivic May spectral sequence.
+
+**Paper or page:** [The motivic Adams spectral sequence](https://arxiv.org/abs/0901.1632). It says: “Also, the considerations reveal the existence of certain "exotic" motivic homotopy classes which have no classical analogues.”
+
+**Sources:**
+
+- [D. Dugger and D. C. Isaksen, The motivic Adams spectral sequence, Geometry &amp; Topology (2010)](https://doi.org/10.2140/gt.2010.14.967)
 
 ### A nilpotent action of the fundamental group makes the Eilenberg–Moore sequence converge
 
