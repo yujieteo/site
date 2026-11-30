@@ -48,6 +48,7 @@ interface Row extends ReviewPeer {
   id: string; name: string; kind: string; cuisine: number; town: number; unit: string; q50: number; named: number; michelin: string; rows: number; typical: number;
   example?: Example;
   withheld?: boolean;
+  awardChanged?: boolean;
   sampleIssue?: [string, string];
   ranked?: Ranked;
   rating?: Rating;
@@ -68,6 +69,7 @@ figure[data-kind=sgfood] select { width: 100%; max-width: none; min-height: var(
 .sgf .food-backed .food-open { padding-left: 6.5em; }
 .sgf .food-score { font-size: 1rem; white-space: nowrap; }
 @media (max-width: 480px) { .sgf .food-backed .food-best { grid-template-columns: 5em minmax(0, 1fr) auto; } .sgf .food-backed .food-open { padding-left: 0; } .sgf .food-score { font-size: 0.875rem; } }
+.sgf .food-end { max-width: clamp(6em, 17vw, 13em); overflow-wrap: anywhere; }
 .sgf-more { margin: 12px 0 0; }
 .sgf [hidden] { display: none !important; }
 `;
@@ -168,6 +170,7 @@ async function wire(figure: HTMLElement): Promise<void> {
     const fix = data.directoryAudit?.[row.id];
     row.name = fix?.name ?? row.name;
     row.unit = fix?.unit ?? row.unit;
+    row.awardChanged = fix?.michelin !== undefined && fix.michelin !== row.michelin;
     row.michelin = fix?.michelin ?? row.michelin;
     row.rating = ratings?.[row.id];
     row.words = clean(`${row.name} ${data.cuisines[row.cuisine] ?? ""} ${data.towns[row.town] ?? ""} ${KIND[row.kind] ?? ""} ${row.unit} ${fix?.postal ?? data.postal?.[row.id] ?? row.rating?.postal ?? ""}`);
@@ -181,7 +184,7 @@ async function wire(figure: HTMLElement): Promise<void> {
   };
   const townCount = count((r) => r.town);
   const cuisineCount = count((r) => r.cuisine);
-  const sort = choice([["peer", "Within-cuisine evidence"], ["evidence", "Review score floor"], ["rating", "Google stars"], ["value", "Value for money"], ["backing", "Backing"]]);
+  const sort = choice([["peer", "Within-cuisine evidence"], ["evidence", "Review score floor"], ["rating", "Google stars"], ["value", "Historical value"], ["backing", "Historical backing"]]);
   if (!ratings) sort.value = "value";
   const town = choice([["", `All of Singapore (${rows.length.toLocaleString("en-US")})`], ...data.towns.map((t, i): [string, string] => [String(i), `${t} (${townCount.get(i) ?? 0})`]).filter(([i]) => (townCount.get(Number(i)) ?? 0) > 0)]);
   const kind = choice([["", "All kinds"], ["h", "Hawker and coffee shop"], ["r", "Restaurant"], ["c", "Cafe"], ["f", "Fast food"]]);
@@ -192,18 +195,18 @@ async function wire(figure: HTMLElement): Promise<void> {
   const search = document.createElement("input");
   search.type = "search";
   search.className = "food-search";
-  search.placeholder = "Name, cuisine or town";
+  search.placeholder = "Name, cuisine, town or postal code";
   search.autocomplete = "off";
   const tools = document.createElement("div");
   tools.className = "sgf-tools";
   tools.append(field("Sort by", sort), field("Town", town), field("Kind", kind), field("Cuisine", cuisine), field("Minimum price", floor), field("Maximum price", budget));
   const family = data.places.length + rest.length;
-  const dependence = choice([["1", "Count each review"], ["4", "Stress test · 1 per 4"], ["10", "Stress test · 1 per 10"], ["selection", "Stress test · 5% biased reviews"]]);
+  const dependence = choice([["1", "Count each review"], ["4", "Stress test · 1 per 4"], ["10", "Stress test · 1 per 10"], ["selection", "Stress test · 5% biased reviews"], ["missing", "Count only observed peer wins"]]);
   const dependenceField = field("Review assumptions", dependence);
   tools.append(dependenceField);
   function scoreReviews(): void {
     const biased = dependence.value === "selection";
-    rankCuisinePeers(rows, family, data.cuisines.indexOf(""), biased ? 1 : Number(dependence.value), biased ? 0.05 : 0);
+    rankCuisinePeers(rows, family, data.cuisines.indexOf(""), biased ? 1 : Number(dependence.value), biased ? 0.05 : 0, dependence.value !== "missing");
   }
   scoreReviews();
   const shown = document.createElement("p");
@@ -244,11 +247,11 @@ async function wire(figure: HTMLElement): Promise<void> {
     const where = `${esc(data.cuisines[row.cuisine] || "Cuisine not known")} · ${KIND[row.kind] ?? ""} · ${esc(data.towns[row.town] ?? "")}${data.approximateTown?.[row.id] ? " (estimated town)" : ""}`;
     const correction = data.directoryAudit?.[row.id];
     const postal = correction?.postal ?? data.postal?.[row.id];
-    const backing = `Backing ${ordinal(row.q50)} percentile · ${names.length === 0 ? "no guide match recorded" : `in guides of ${names.length} of ${data.outlets.length} outlets`}`;
+    const backing = row.awardChanged ? "Historical backing withheld after award correction" : `Historical backing ${ordinal(row.q50)} percentile · ${names.length === 0 ? "no guide match recorded" : `in guides of ${names.length} of ${data.outlets.length} outlets`}`;
     let score = "–";
     let label = "No model rank";
     let track = "";
-    if (p) {
+    if (p && !row.awardChanged && !(byValue && row.withheld)) {
       const [lo, hi] = byValue ? (inTown ? [p[20], p[21]] : [p[17], p[19]]) : inTown ? [p[22], p[23]] : [p[15], p[16]];
       score = span(lo, hi);
       label = `Rank ${span(lo, hi)}`;
@@ -274,7 +277,7 @@ async function wire(figure: HTMLElement): Promise<void> {
       track = "";
     }
     if (sort.value === "backing") {
-      score = ordinal(row.q50);
+      score = row.awardChanged ? "—" : ordinal(row.q50);
       label = `Backing percentile: ${score}`;
     }
     const price = row.example && usesQuote(row)
@@ -292,7 +295,8 @@ async function wire(figure: HTMLElement): Promise<void> {
     if (row.comparison && sort.value === "peer") {
       const c = row.comparison;
       lines.push(`Same-cuisine peers: ${c.rated.toLocaleString()} of ${c.total.toLocaleString()} have usable review counts. The interval comparison supports ${c.wins} wins and ${c.losses} losses. Without assuming the rated branches represent the rest, this branch could beat between ${c.wins} and ${c.total - c.losses} of those ${c.total} peers.`);
-      lines.push(`The adjusted score counts supported wins, then cautiously estimates additional wins among unrated peers of the same venue type and guide visibility. Empty groups add zero. <a href="#how-the-review-score-works">How the score works</a>.`);
+      if (dependence.value === "missing") lines.push("Only observed wins count in this setting. Every unobserved branch remains unresolved.");
+      else lines.push(`The adjusted score counts supported wins, then cautiously estimates additional wins among unrated peers of the same venue type and guide visibility. Empty groups add zero. <a href="#how-the-review-score-works">How the score works</a>.`);
     }
     if ((sort.value === "peer" || sort.value === "evidence") && row.reviewScore !== undefined) {
       const maxLowPercent = Math.min(100, Math.ceil(100 * (5 - row.reviewScore) / 3));
@@ -312,13 +316,15 @@ async function wire(figure: HTMLElement): Promise<void> {
       lines.push(`${esc(row.sampleIssue[0])} <a href="${esc(row.sampleIssue[1])}" rel="noopener">Source</a>`);
     } else if (row.withheld) lines.push("The historical fit included an item with uncertain outlet or dish attribution. The directory omits that item and its affected median from price filtering.");
     if (row.michelin !== "") lines.push(`On the 2026 Michelin list: ${MICHELIN[row.michelin] ?? ""}.`);
-    if (p) {
-      lines.push(`Backing between the ${ordinal(p[6])} and ${ordinal(p[8])} percentile, 8 times in 10.`);
+    if (p && !row.awardChanged) {
+      lines.push(`Historical backing between the ${ordinal(p[6])} and ${ordinal(p[8])} percentile, 8 times in 10.`);
       if (!row.withheld) lines.push(`Its ${p[12]} priced dishes have a median of ${money(p[10])} and run from ${money(p[9])} to ${money(p[11])}, in ${month(data.cpi)} dollars.`);
-      lines.push(`Priced on the dish mix shared by every place, it comes to ${money(p[13])}. Value uses this price: ${p[14].toFixed(1)} percentile points per S$10.`);
-      lines.push(`Value rank ${span(p[17], p[19])} of ${data.places.length.toLocaleString("en-US")} in Singapore, and ${span(p[20], p[21])} in ${esc(data.towns[row.town] ?? "its town")}, 8 times in 10.`);
+      if (!row.withheld) {
+        lines.push(`Priced on the dish mix shared by every place, it comes to ${money(p[13])}. Value uses this price: ${p[14].toFixed(1)} percentile points per S$10.`);
+        lines.push(`Value rank ${span(p[17], p[19])} of ${data.places.length.toLocaleString("en-US")} in Singapore, and ${span(p[20], p[21])} in ${esc(data.towns[row.town] ?? "its town")}, 8 times in 10.`);
+      } else lines.push("Value rank withheld because a price used in the fit failed the directory audit.");
       lines.push(`Backing rank ${span(p[15], p[16])} in Singapore, and ${span(p[22], p[23])} in its town.`);
-    } else {
+    } else if (!p) {
       lines.push("Not ranked on value: the articles give fewer than three prices for different dishes, or it sells snacks or drinks.");
     }
     return `<ul class="food-notes">${lines.map((l) => `<li>${l}</li>`).join("")}</ul>`;
@@ -356,7 +362,7 @@ async function wire(figure: HTMLElement): Promise<void> {
     const priceOf = (row: Row): number => usesQuote(row) ? row.example![0] : row.withheld ? 0 : row.typical;
     const found = rows.filter((row) => (town.value === "" || String(row.town) === town.value) && (kind.value === "" || row.kind === kind.value)
       && (cuisine.value === "" || String(row.cuisine) === cuisine.value) && (cap === 0 || (priceOf(row) > 0 && priceOf(row) <= cap)) && (least === 0 || priceOf(row) >= least) && words.every((w) => row.words.includes(w)));
-    const lead = (row: Row): number => (row.ranked ? (byValue ? row.ranked[25] : row.ranked[26]) : 0);
+    const valueRank = (row: Row) => row.withheld || row.awardChanged ? undefined : row.ranked;
     found.sort((a, b) => {
       let order: number;
       if (sort.value === "peer") {
@@ -368,9 +374,10 @@ async function wire(figure: HTMLElement): Promise<void> {
         order = (b.rating?.stars ?? -1) - (a.rating?.stars ?? -1)
           || (b.rating?.reviews ?? -1) - (a.rating?.reviews ?? -1);
       } else if (byValue) {
-        order = lead(b) - lead(a) || (a.ranked?.[18] ?? Infinity) - (b.ranked?.[18] ?? Infinity);
+        const x = valueRank(a), y = valueRank(b);
+        order = (y?.[25] ?? 0) - (x?.[25] ?? 0) || (x?.[18] ?? Infinity) - (y?.[18] ?? Infinity);
       } else {
-        order = b.q50 - a.q50;
+        order = (b.awardChanged ? -1 : b.q50) - (a.awardChanged ? -1 : a.q50);
       }
       return order || a.name.localeCompare(b.name) || a.id.localeCompare(b.id);
     });

@@ -405,7 +405,8 @@
       "#01-169"
     ],
     "note": "Former VivoCity location. The mall lists Zhen Shun in this unit.",
-    "source": "https://www.vivocity.com.sg/whats-on/new-stores/"
+    "source": "https://www.vivocity.com.sg/whats-on/new-stores/",
+    "hide": true
   },
   {
     "branch": [
@@ -4177,5 +4178,14 @@
     "note": "The named attraction, park or transport facility is not an individual food outlet",
     "source": "https://thesmartlocal.com/read/t-play-indoor-playground-khatib/",
     "hide": true
+  },
+  {
+    "branch": [
+      "Bangla Bondhu",
+      "448909",
+      "#13-71"
+    ],
+    "note": "The merchant offers delivery and takeaway.",
+    "source": "https://take.app/banglabondhu"
   }
 ]

@@ -1,14 +1,14 @@
 ---
 title: Singapore food: 26 places share the lead on backing, and S$1 snacks lead on value
 date: 2026-11-29
-summary: A script read 8,025 articles from eight food sites and found 12,116 open places. 3,817 of them have enough dish prices to rank.
+summary: A script read 8,025 articles from eight food sites and assembled 12,116 records for the original study. The audited directory lists 11,760 places, with 4,367 searchable prices.
 summary: On backing, 26 places share the lead, and 25 of them are on Michelin's 2026 list. For a typical place, the rank range covers 2,783 of the 3,817 ranks.
 summary: On value, the lead goes to 22 places that sell by the piece for about S$1.34. Among places whose typical dish is S$3 or more, Bib Gourmand hawker stalls lead.
 summary: Backing measures how often food writers and Michelin name a place. Nobody tasted anything for this page, and a script read the articles.
 ---
 The method that separated two breakfasts in Tampines does not find a best place in Singapore. It finds a group. Among 3,817 ranked places, 26 share the lead on backing, and 25 of those are on Michelin's 2026 Bib Gourmand or star lists. On value for money, the lead goes to 22 places that sell food by the piece, such as ngoh hiang, kueh and fried bee hoon, for about S$1.34 an item.
 
-This page takes the method of [the Tampines food essay](/essays/tampines-food/) from one town to all of Singapore. There, I collected 139 places by hand. Here, a script read 8,025 articles and found 12,116 open places, so the list is much wider and each entry is rougher. In a sample that I read by eye, 5 of 100 places and 9 of 100 prices were wrong.
+This page takes the method of [the Tampines food essay](/essays/tampines-food/) from one town to all of Singapore. There, I collected 139 places by hand. Here, a script read 8,025 articles and assembled 12,116 place records, so the list is much wider and each entry is rougher. In a sample that I read by eye, 5 of 100 places and 9 of 100 prices were wrong.
 
 ## Find a place
 
@@ -26,7 +26,9 @@ Search by name, town or cuisine. The default percentage estimates how much of a 
 
 **Allow for which places get reviewed.** Within each cuisine, split the peers by venue type and whether a study guide names them. Use the actual number of directory branches in each group. Count observed wins directly. To estimate additional wins among unrated peers, use the least favourable win fraction q within m × D(w/m ∥ q) ≤ log(20), where w is the supported wins among m counted peers in that group. A small or empty group provides little or no extrapolation. Sum across groups and divide by the total number of peers. This percentage is a conservative estimate for ordering the directory. Its extrapolation assumes some similarity between rated and unrated places within each group. The choice of log(20) is a robustness setting, and the 95% guarantee for the star intervals does not extend to this percentage.
 
-**Try changing the assumptions.** A group of friends or a promotion can generate a burst of correlated reviews. The stress tests give four or ten reviews the weight of one. A separate setting lets up to 5% of the posted-review distribution come from an arbitrary contaminating distribution. Neither stress test measures the actual amount of bias. Opening a row shows how many same-cuisine competitors the evidence can distinguish under the chosen assumptions. Sources, dish prices and corrected catalogue entries remain separately inspectable. The historical model and its tables below describe the original extraction.
+**Try changing the assumptions.** A group of friends or a promotion can generate a burst of correlated reviews. The stress tests give four or ten reviews the weight of one. Choose “Count only observed peer wins” to turn off extrapolation to missing peers entirely. A separate setting lets up to 5% of the posted-review distribution come from an arbitrary contaminating distribution. Neither stress test measures the actual amount of bias. Opening a row shows how many same-cuisine competitors the evidence can distinguish under the chosen assumptions. Sources, dish prices and corrected catalogue entries remain separately inspectable. The historical model and its tables below describe the original extraction.
+
+**What the check found.** Hiding reviews from a reproducible subset of already-rated branches lets us check whether the method recovers the supported win share in the complete rated sample. With guide-mentioned places more likely to retain reviews, the average absolute error was 1.00 percentage point across 1,167 comparisons, versus 1.08 for simply using the observed win share. Under random masking, the observed-only score did slightly better (1.03 versus 1.07 points). These checks test reconstruction within the rated sample. Future reviews and independently gathered diner preferences would test different claims.
 
 **Backing** comes from 1,122 guides by 6 outlets, plus Michelin's 2026 Bib Gourmands and stars. A guide is an article that names at least three places with addresses. Each outlet gets one vote per place it could cover, however many of its guides name the place. An outlet could cover a place when one of its guides names a place of the same kind in the same town.
 

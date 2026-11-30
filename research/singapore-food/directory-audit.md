@@ -11,3 +11,14 @@ The check rebuilds each guide outlet mask from individual article mentions and t
 * All original branch keys are unique. Ten additional pairs shared a postcode, unit and exact name after case, punctuation and spacing normalization. Names, co-location and article records were checked before hiding alternate spellings. The audit also covers selected aliases outside that rule. Remaining duplicates and closures are possible. Original study exclusions include 237 rows already marked closed.
 
 Run `python3 scripts/singapore-food/page.py` and then `python3 scripts/singapore-food/audit_directory.py --rows directory-rows.tsv`. The optional TSV gives every original record, its extraction's geocoding method, an example article, matched guide outlets, award/rating links where available, and the applied correction and source.
+
+
+### Cuisine and menu evidence
+
+The directory applied 178 branch-specific cuisine or venue-type corrections. Its public list contains 11,760 records after 356 exclusions. The original venues, article counts, price fit and forecasts remain in the research snapshot. All five TANYU aliases were reviewed. The former VivoCity address now houses Zhen Shun. The Tampines quote is for a whole fish starting at S$49.90++ on 2 November 2026. The Westgate source identifies a shared whole fish at approximately S$51.90–55++ and separately lists dishes served by other restaurants in the mall.
+
+There are 4,367 visible branches with filterable prices, including 173 without any price in the original fit. The audit withheld 18,644 historical dish rows whose branch or item assignment could not be supported. The directory shows an item, date, source and price basis when a quoted example replaces a historical median. These quotations describe the source date. Many current menus and opening statuses remain unconfirmed.
+
+### Ranking check
+
+The cuisine comparison uses the visible catalogue, branch review intervals and a separate conservative estimate for unobserved peers. Run `bun scripts/singapore-food/check-review-ranks.ts` to reproduce the two masked-branch checks quoted in the essay. The benchmark is the observed supported-win fraction among counted peers. This cross-sectional check cannot establish how ratings will evolve or how well they reflect an independent diner's experience.
