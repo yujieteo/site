@@ -2473,6 +2473,24 @@
 
 - [Thomas Nikolaus and Peter Scholze, On topological cyclic homology](https://people.mpim-bonn.mpg.de/scholze/CyclotomicSpectra.pdf)
 
+### Tor-unitality gives the ring of elements of norm less than 1 a K-theory, which computes ball-invariant K-theory
+
+**Remember:** An ideal that looks unital to Tor has K-theory of its own.
+
+*Makes the theorem clean to state or prove.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 19E15, 14G22. arXiv math.KT, math.AG. Level 4: research.
+
+**Definition.** Let A be a ring without a unit, and let A ⊕ ℤ be its unitalization, the ring made from A by adding a unit. The ring A is Tor-unital if the derived tensor product of ℤ with ℤ over A ⊕ ℤ is ℤ, so that all higher Tor groups vanish. For a Tor-unital ring A, the K-theory K(A) is defined as the fibre of K(A ⊕ ℤ) → K(ℤ). The example here is C<sub>&lt;1</sub>, the set of elements of norm less than 1 in an algebraically closed nonarchimedean field C.
+
+**Problem.** Let C be an algebraically closed nonarchimedean field of residue characteristic p. The ball-invariant K-theory of C is the cofibre of K(C<sub>&lt;1</sub>) → K(C) with p inverted. Here ball-invariant K-theory is the universal ball-invariant arc-sheaf under K-theory, that is, the universal sheaf whose values on a Banach ring and on the closed unit disc over it agree.
+
+**How the definition helps.** The statement needs the K-theory of C<sub>&lt;1</sub>, which has no unit. Tor-unitality supplies it: by a theorem of Suslin, K(A) of a Tor-unital ring A agrees with the fibre of K(A′) → K(A′/A) for every unital ring A′ that contains A as an ideal. The ring C<sub>&lt;1</sub> is Tor-unital. Pick T in C with \|T\| &lt; 1; it has n-th roots for all n. If C<sub>&lt;1</sub> is an ideal in a unital ring B, then C<sub>&lt;1</sub> is the colimit of copies of B along multiplication by small powers of T, so it is flat and idempotent. The work is Theorem 8.9. Fix a set S of primes. On strictly totally disconnected Banach rings A with \|q\| ≥ 1 on all of ℳ(A) for every prime q not in S, the cofibre with S inverted is a finitary ball-invariant arc-sheaf, so it equals ball-invariant K-theory with S inverted. For C one takes S = {p} (our own step). The proof uses rigidity of K-theory for torsion coefficients and descent results for rational coefficients.
+
+**Paper or page:** [Berkovich Motives, Theorem 1.7](https://arxiv.org/abs/2412.03382). It says: “this agrees with the fibre of K(A′) → K(A′/A) for any unital ring A′ containing A as an ideal”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Theorem 1.7 (iii) with its footnote, and Theorem 8.9](https://arxiv.org/abs/2412.03382)
+
 ### Trace fibers simplify nilpotent comparisons
 
 **Remember:** An unchanged trace fiber makes the relative trace an equivalence.
@@ -2615,6 +2633,24 @@
 **Sources:**
 
 - [Dong Uk Lee, Chern-Simons invariants of hyperbolic three-manifolds, mixed Tate motives, and motivic path torsor of augmented character varieties, Theorem 4.2.4 (2025)](https://arxiv.org/abs/2502.11950v1)
+
+### Line bundles identify rational ball-invariant K-theory with the motive of ∗/𝔾<sub>m</sub>
+
+**Remember:** Make K-theory blind to unit discs; rationally only line bundles remain.
+
+*Makes the theorem clean to state or prove.* MSC 19E15 (Algebraic cycles and motivic cohomology (K-theoretic aspects)), 14F42, 19E20. arXiv math.KT, math.AG. Level 4: research.
+
+**Definition.** Connective algebraic K-theory K<sup>cn</sup> sends a ring A to the group completion of the monoid of finite projective A-modules under direct sum. The result is a spectrum whose homotopy groups are K<sub>0</sub>(A), K<sub>1</sub>(A), and so on. Apply K<sup>cn</sup> to the underlying ring of each Banach ring. Ball-invariant K-theory is the universal ball-invariant arc-sheaf of spectra that receives a map from K<sup>cn</sup>. Ball-invariant means that the values on A and on A⟨T⟩<sub>1</sub> agree, where A⟨T⟩<sub>1</sub> is the ring of functions on the closed unit disc over A. An arc-sheaf is a sheaf for the finite families of maps that are jointly surjective on Berkovich spectra.
+
+**Problem.** After tensoring with ℚ, the map from ℚ<sub>mot</sub>\[∗/𝔾<sub>m</sub>\], the motive of the classifying stack of line bundles, to ball-invariant K-theory is an isomorphism. So rational ball-invariant K-theory is the direct sum of ℚ(n)\[2n\] over n ≥ 0, where ℚ(n) is the n-th Tate twist. The map L ↦ L ⊗ L on line bundles acts by 2<sup>n</sup> on the n-th summand, so the summands are eigenspaces and the splitting is canonical.
+
+**How the definition helps.** Without ball-invariant K-theory there is no K-theory object among motivic sheaves to compare with the twists ℚ(n), because K<sup>cn</sup> itself is neither an arc-sheaf nor ball-invariant (our own remark). The universal property gives the map: a line bundle is a projective module of rank 1. Both sides are group completions. K-theory comes from the stacks ∗/GL<sub>n</sub>, and the source comes from ∗/(𝔾<sub>m</sub><sup>n</sup> ⋊ Σ<sub>n</sub>), the normalizers of the diagonal tori. The work is to show that ℚ<sub>mot</sub>\[∗/(𝔾<sub>m</sub><sup>n</sup> ⋊ Σ<sub>n</sub>)\] → ℚ<sub>mot</sub>\[∗/GL<sub>n</sub>\] is an isomorphism. This reduces to the fact that the Σ<sub>n</sub>-invariants in the rational motive of GL<sub>n</sub>/𝔾<sub>m</sub><sup>n</sup> are ℚ. The proof uses induction on n, the motive of projective space, the cancellation theorem and a comparison with classical realizations.
+
+**Paper or page:** [Berkovich Motives, Theorem 1.7](https://arxiv.org/abs/2412.03382). It says: “identifying rational motivic cohomology with Adams-eigenspaces on rational K-theory”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Propositions 8.4 and 8.5, Corollary 8.6](https://arxiv.org/abs/2412.03382)
 
 ### Real unit regulators are logarithms
 

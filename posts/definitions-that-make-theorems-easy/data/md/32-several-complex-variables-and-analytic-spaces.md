@@ -1705,6 +1705,27 @@
 
 - [A. M. Nadel, Multiplier ideal sheaves and Kähler-Einstein metrics of positive scalar curvature (1990)](https://annals.math.princeton.edu/1990/132-3/p04)
 
+### Taking the largest coefficient makes the Gauss norm multiplicative by reduction to polynomials
+
+**Remember:** Scale to norm 1, reduce modulo the small elements, and multiply polynomials.
+
+*True by definition.* MSC 32P05 (Non-Archimedean analysis), 12J25, 13J07. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let K be a field that is complete for a nontrivial absolute value with \|a + b\| ≤ max(\|a\|, \|b\|). The Tate algebra K⟨T<sub>1</sub>, …, T<sub>n</sub>⟩ is the ring of power series ∑ a<sub>α</sub> T<sup>α</sup> whose coefficients tend to 0. The Gauss norm of such a series f is ‖f‖ = max<sub>α</sub> \|a<sub>α</sub>\|, the largest absolute value of a coefficient.
+
+**Problem.** The Gauss norm is multiplicative: ‖fg‖ = ‖f‖‖g‖ for all f and g in the Tate algebra. So the Tate algebra is an integral domain. In one variable, the Gauss norm is a point of the adic closed unit disc Spa(K⟨T⟩, 𝒪<sub>K</sub>⟨T⟩), the space of continuous valuations on K⟨T⟩ that are at most 1 on power series with coefficients of absolute value at most 1.
+
+**How the definition helps.** The norm is the absolute value of one coefficient. So one can divide f and g by constants and assume ‖f‖ = ‖g‖ = 1. Then f and g have coefficients in the ring 𝒪<sub>K</sub> of elements with \|a\| ≤ 1, and norm 1 means exactly that the series is not zero modulo the ideal of elements with \|a\| &lt; 1. Modulo this ideal, f and g are nonzero polynomials over the residue field, because only finitely many coefficients have absolute value 1. Their product is nonzero, so ‖fg‖ = 1 (our own argument; the text only states the result). Another definition takes the supremum of \|f(y)\| over the unit disc of an algebraic closure of K. It gives the same norm, but multiplicativity is not visible from it (our own remark). That the Gauss norm is a point of the disc is then a check of the conditions (our own remark). The work went into the fact that a polynomial ring over a field is an integral domain.
+
+**Wikipedia:** [Restricted power series](https://en.wikipedia.org/wiki/Restricted_power_series). It says: “Define the Gauss norm of f = ∑ a<sub>α</sub> ξ<sup>α</sup> in T<sub>n</sub> by ‖f‖ = max<sub>α</sub> \|a<sub>α</sub>\|.”
+
+**Paper or page:** [Lemma 5.2.7](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “For each x ∈ Spa(A, A<sup>+</sup>), the norm on K(x)⟨T⟩ is the Gauss norm, and it is multiplicative.”
+
+**Sources:**
+
+- [S. Bosch, U. Güntzer and R. Remmert, Non-Archimedean Analysis, Grundlehren der mathematischen Wissenschaften 261, Springer, 1984](https://doi.org/10.1007/978-3-642-52229-1)
+- [J. Tate, Rigid analytic spaces, Invent. Math. 12 (1971)](https://doi.org/10.1007/BF01403307)
+
 ### Amoeba complements have convex components
 
 **Remember:** Take the zeros with nonzero coordinates, then log each coordinate’s modulus.

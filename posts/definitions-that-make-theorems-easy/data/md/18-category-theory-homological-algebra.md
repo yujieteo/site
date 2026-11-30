@@ -5175,6 +5175,24 @@
 - [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 - [K. Aoki, Higher presentable categories and limits, arXiv:2510.13503 (2025)](https://arxiv.org/abs/2510.13503)
 
+### Shrinking the radius is a weakly compact map, so seminormed rings are compactly assembled
+
+**Remember:** A bound r in the colimit lifts to a slightly larger bound at a finite stage.
+
+*True by definition.* MSC 18C35 (Accessible and locally presentable categories), 46J05. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** Let 𝒞 be a category with all colimits (the paper takes a presentable ∞-category). A morphism f : X → Y of 𝒞 is weakly compact if, for every filtered colimit Z = colim Z<sub>i</sub> and every map Y → Z, the composite X → Y → Z factors through some Z<sub>i</sub>. The category 𝒞 is compactly assembled if filtered colimits commute with finite limits and 𝒞 is generated under colimits by the colimits of sequences X<sub>0</sub> → X<sub>1</sub> → X<sub>2</sub> → … in which every map is weakly compact.
+
+**Problem.** The category of seminormed rings is compactly assembled. Let ℤ\[T\]<sub>r</sub> be the free seminormed ring on one element T with \|T\| ≤ r. For r′ &gt; r, the map ℤ\[T\]<sub>r′</sub> → ℤ\[T\]<sub>r</sub> is weakly compact. The rings ℤ\[T\]<sub>r</sub> are not compact objects, and the category of seminormed rings is not compactly generated.
+
+**How the definition helps.** A map out of ℤ\[T\]<sub>r</sub> is an element of size at most r. In a filtered colimit R of seminormed rings R<sub>i</sub>, the size of an element is the infimum of the sizes of its lifts to the rings R<sub>i</sub>. So an element of R of size at most r lifts to some R<sub>i</sub> with size at most r′, for each r′ &gt; r. It may have no lift of size at most r. The first fact is weak compactness of the map ℤ\[T\]<sub>r′</sub> → ℤ\[T\]<sub>r</sub>. The second is the reason that ℤ\[T\]<sub>r</sub> is not compact (our own remark). The ring ℤ\[T\]<sub>r</sub> is the colimit of the rings ℤ\[T\]<sub>r′</sub> over r′ &gt; r, and these rings generate the category. The definition moves compactness from objects to maps. The work is the formula for the seminorm of a filtered colimit (Proposition 2.4).
+
+**Paper or page:** [Berkovich Motives, proof of Proposition 2.9](https://arxiv.org/abs/2412.03382). It says: “Then for r′ &gt; r, the map ℤ\[T\]<sub>r′</sub> → ℤ\[T\]<sub>r</sub> is compact.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
 ### Define extended natural numbers as monotone sequences of bits
 
 **Remember:** The position of the first 1 is the number; no 1 means ∞.
@@ -5943,6 +5961,26 @@
 **Sources:**
 
 - [David M. Roberts, Internal categories, anafunctors and localisations, Theory and Applications of Categories 26 (2012), arXiv:1101.2363](https://arxiv.org/abs/1101.2363)
+
+### The arc-topology is subcanonical on strictly totally disconnected Banach rings, but not on all Banach rings
+
+**Remember:** Subcanonical means that each object is recovered from the sheaf it represents.
+
+*Makes the theorem clean to state or prove.* MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 14G22, 14F20. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A Grothendieck topology on a category says which families of maps U<sub>i</sub> → X are covers, and a sheaf is a contravariant functor F to sets such that elements of the F(U<sub>i</sub>) that agree on the overlaps U<sub>i</sub> ×<sub>X</sub> U<sub>j</sub> come from exactly one element of F(X). The topology is subcanonical if, for each object Y, the functor Hom(−, Y) is a sheaf. Then a map to Y can be given piece by piece on a cover.
+
+**Problem.** On Banach rings (rings complete for a norm), the arc-topology, whose covers are the maps that are surjective on Berkovich spectra (the spaces of bounded multiplicative seminorms), is far from subcanonical. It is subcanonical on the strictly totally disconnected Banach rings, which are the uniform ones with profinite spectrum and with algebraically closed, non-discrete residue fields, and also on the perfectoid Banach rings A with \|p\| &lt; 1 in A.
+
+**How the definition helps.** With the word subcanonical, the theorem says in one line what is lost and what is kept. A strictly totally disconnected Banach ring A is recovered from its arc-sheaf, because A is the equalizer of the two maps from a cover B to the uniform completion of B ⊗<sub>A</sub> B. On all Banach rings this fails: the map from the holomorphic functions on the closed unit disc to the continuous functions on it is an arc-cover, and the two rings give the same arc-sheaf (Example 3.8). The two rings are not isomorphic, so by the Yoneda lemma at least one of the functors Hom(A, −) is not a sheaf (our own step). The work is the proof of Theorem 3.13. It reduces to an algebraically closed Banach field K and one larger Banach field L, where it checks the equalizer by hand. For perfectoid rings the work is v-descent for the structure sheaf of perfectoid spaces (Theorem 3.14).
+
+**Wikipedia:** [Grothendieck topology](https://en.wikipedia.org/wiki/Grothendieck_topology). It says: “Subcanonical sites are exactly the sites for which every presheaf of the form Hom(−, X) is a sheaf.”
+
+**Paper or page:** [Berkovich Motives, Theorem 3.13](https://arxiv.org/abs/2412.03382). It says: “On the site of strictly totally disconnected Banach rings, the arc-topology is subcanonical.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
 
 ### The atomic topology works on any category, without the Ore condition
 
@@ -8159,6 +8197,25 @@
 
 - [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 - [D. Gaitsgory and N. Rozenblyum, A Study in Derived Algebraic Geometry, Volume I, Mathematical Surveys and Monographs 221, American Mathematical Society (2017)](https://doi.org/10.1090/surv/221.1)
+
+### Rigidity without compact generators lets motivic sheaves over an analytic Banach ring be rigid
+
+**Remember:** Rigid: compact equals dualizable, said without needing compact generators.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 18M05 (Monoidal categories, symmetric monoidal categories), 14F42, 18N60. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Let D be a presentable stable category with a symmetric tensor product that commutes with colimits in each variable. Following Gaitsgory and Rozenblyum (A Study in Derived Algebraic Geometry, Volume I, Chapter 1, Definition 9.1.2), D is rigid if the unit is compact and the tensor product functor D ⊗ D → D has a right adjoint that commutes with colimits and is linear over D ⊗ D. If D is generated by compact objects, this says that the compact objects are exactly the dualizable objects. The definition needs no compact generators, so it also applies to the category of sheaves on a compact Hausdorff space. The three conditions are stated from memory of that book, which we could not open (our own wording); the Berkovich motives paper describes rigidity only as an adaptation of the idea that compact and dualizable objects agree.
+
+**Problem.** Let A be a Banach ring that is analytic (every point of its Berkovich spectrum has a non-discrete residue field) and of finite cohomological dimension. Then the category D<sub>mot</sub>(ℳ<sub>arc</sub>(A)) of motivic sheaves is rigid. For étale sheaves on schemes or rigid-analytic varieties the matching statement usually fails: there are constructible sheaves that are not locally constant, and these are compact but not dualizable.
+
+**How the definition helps.** Categories of motivic sheaves over a Banach ring are usually not generated by compact objects, so the statement that compact and dualizable objects agree would say little about them. Rigidity in the sense of Gaitsgory and Rozenblyum still makes sense there, so the theorem can be stated. The work is the proof. First the paper shows that D<sub>mot</sub>(ℳ<sub>arc</sub>(A)) is dualizable. When U ⊂ V are open in affine space over the base and the inclusion factors through a quasicompact subset, the map ℤ<sub>mot</sub>\[U\] → ℤ<sub>mot</sub>\[V\] is compact (the analogue of a compact object for maps), and these objects generate. Then compact dualizable objects at each point spread to neighbourhoods, and this gives enough generators of the kind a criterion of Ramzi needs. One consequence is cheap. For a symmetric monoidal functor between rigid categories, the right adjoint commutes with colimits and is linear over the base. With the Künneth formula, this shows that for X → S ← Y of the kind in the theorem, the exterior tensor product from D<sub>mot</sub>(X) ⊗ D<sub>mot</sub>(Y), formed over D<sub>mot</sub>(S), to D<sub>mot</sub>(X ×<sub>S</sub> Y) is fully faithful.
+
+**Paper or page:** [Berkovich Motives, Theorem 1.12](https://arxiv.org/abs/2412.03382). It says: “it is an adaptation to the non-compactly generated case of the idea that the compact and dualizable objects agree”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Theorem 1.12, Proposition 10.3 and Corollary 10.6](https://arxiv.org/abs/2412.03382)
+- [D. Gaitsgory and N. Rozenblyum, A Study in Derived Algebraic Geometry, Volume I: Correspondences and Duality, Mathematical Surveys and Monographs 221, AMS, 2017](https://doi.org/10.1090/surv/221.1)
 
 ### Semicartesian monoidal categories are the right models of affine logic
 

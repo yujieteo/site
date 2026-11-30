@@ -3,14 +3,14 @@ title: Definitions that make theorems easy
 date: 2026-11-27
 draft: false
 split: true
-summary: 9552 cases where a well-chosen definition makes a theorem easy to state or to prove. The cases come from the nLab, from Wikipedia, and from research papers and ProofWiki in the TheoremSearch data set.
+summary: 9660 cases where a well-chosen definition makes a theorem easy to state or to prove. The cases come from the nLab, from Wikipedia, and from research papers and ProofWiki in the TheoremSearch data set.
 summary: Each entry gives the definition in plain words, a line to remember it by, the problem it solves and how it solves it. It also gives a quote from the page or paper that supports it, and the original papers.
 summary: Some definitions make a result true by definition. Some rule out a known counterexample. Most let a theorem be stated with no exceptions, or make a long proof short.
 summary: An AI model found and wrote the entries. A second pass checked them, and a third pass rewrote them in plain English. Nobody checked them by hand.
 ---
 A good definition does part of the work of a theorem. Take the number 1. If 1 were a prime number, the factorization of 6 would not be unique: 6 = 2 · 3 = 1 · 2 · 3. So the definition of a prime leaves 1 out, and the theorem needs no exception.
 
-This page collects 9552 cases of this kind, in 63 subjects of the Mathematics Subject Classification. Open an entry to read it. Each subject also has its own page, listed under "Sections" at the end. Each entry gives the definition in plain words, the problem it solves, how it solves it, a quote that supports it, and the original papers.
+This page collects 9660 cases of this kind, in 63 subjects of the Mathematics Subject Classification. Open an entry to read it. Each subject also has its own page, listed under "Sections" at the end. Each entry gives the definition in plain words, the problem it solves, how it solves it, a quote that supports it, and the original papers.
 
 ## How to read an entry
 
@@ -24,7 +24,7 @@ Each entry has the same parts, in the same order:
 - **Quote and pages.** A sentence from the nLab, Wikipedia, or a paper or page in the TheoremSearch data set that supports the entry, and links to the pages.
 - **Sources.** Papers on the definition or the theorem. Most are the original papers. A few are surveys, books or histories.
 
-The entries come from three places. 2074 come from the [nLab](https://ncatlab.org/nlab/show/HomePage), a wiki on category theory and the mathematics around it. 4142 come from [Wikipedia](https://en.wikipedia.org/). 3336 come from the [TheoremSearch data set](https://huggingface.co/datasets/uw-math-ai/theorem-search-dataset) ([paper](https://arxiv.org/abs/2602.05216)). It holds 1.34 million theorem statements from openly licensed arXiv papers, ProofWiki, the Stacks Project and some open textbooks. Use the source menu to see one source at a time.
+The entries come from three places. 2074 come from the [nLab](https://ncatlab.org/nlab/show/HomePage), a wiki on category theory and the mathematics around it. 4175 come from [Wikipedia](https://en.wikipedia.org/). 3411 come from the [TheoremSearch data set](https://huggingface.co/datasets/uw-math-ai/theorem-search-dataset) ([paper](https://arxiv.org/abs/2602.05216)). It holds 1.34 million theorem statements from openly licensed arXiv papers, ProofWiki, the Stacks Project and some open textbooks. Use the source menu to see one source at a time.
 
 ## Tags and order
 
@@ -38,11 +38,11 @@ The entries are always in the same order. They are sorted first by the main MSC 
 
 ## Three kinds of help
 
-**True by definition** (4937 entries). The definition builds the result in. The [homotopy hypothesis](#the-homotopy-hypothesis-is-a-tautology-or-a-theorem-depending-on-definitions) says that ∞-groupoids are the same as spaces. If you define an ∞-groupoid to be a space, the hypothesis is "of course a tautology", as the nLab says. This kind of definition does not remove the work. It moves the work into a second theorem. That theorem says that the new definition agrees with the old one, or that the objects you care about meet the definition. Take [Weil cohomology](#weil-cohomology-gives-rationality-and-the-functional-equation-of-zeta-functions). The Lefschetz trace formula follows from the axioms. The hard part is to prove that ℓ-adic cohomology satisfies the axioms.
+**True by definition** (4988 entries). The definition builds the result in. The [homotopy hypothesis](#the-homotopy-hypothesis-is-a-tautology-or-a-theorem-depending-on-definitions) says that ∞-groupoids are the same as spaces. If you define an ∞-groupoid to be a space, the hypothesis is "of course a tautology", as the nLab says. This kind of definition does not remove the work. It moves the work into a second theorem. That theorem says that the new definition agrees with the old one, or that the objects you care about meet the definition. Take [Weil cohomology](#weil-cohomology-gives-rationality-and-the-functional-equation-of-zeta-functions). The Lefschetz trace formula follows from the axioms. The hard part is to prove that ℓ-adic cohomology satisfies the axioms.
 
-**Rules out counterexamples** (1881 entries). The definition adds a condition that removes a known bad case. Then the theorem holds with no exceptions. [Brown representability](#brown-representability-needs-connected-pointed-spaces) is false for spaces that are not connected. Freyd and Heller found a counterexample with Thompson's group F. If the definition asks for connected spaces with a base point, the theorem is true.
+**Rules out counterexamples** (1884 entries). The definition adds a condition that removes a known bad case. Then the theorem holds with no exceptions. [Brown representability](#brown-representability-needs-connected-pointed-spaces) is false for spaces that are not connected. Freyd and Heller found a counterexample with Thompson's group F. If the definition asks for connected spaces with a base point, the theorem is true.
 
-**Makes the theorem clean to state or prove** (2734 entries). The definition lets you state the theorem at all, or it makes a long argument short. Take the [compactly generated spaces](#compactly-generated-spaces-make-the-exponential-law-hold-for-all-spaces). For any two of them, maps X × Y → Z are the same as maps X → Map(Y, Z). For all topological spaces, this is true only for some X and Y.
+**Makes the theorem clean to state or prove** (2788 entries). The definition lets you state the theorem at all, or it makes a long argument short. Take the [compactly generated spaces](#compactly-generated-spaces-make-the-exponential-law-hold-for-all-spaces). For any two of them, maps X × Y → Z are the same as maps X → Map(Y, Z). For all topological spaces, this is true only for some X and Y.
 
 ## Patterns that repeat
 
@@ -76,7 +76,7 @@ The list is long, but it is not complete. It contains only cases where the page 
 
 ## Entries
 
-::figure kind=definitions alt="A list of 9552 entries with a search box, filters for kind, MSC2020 subject, arXiv category, level and source, and a button that copies the matching entries as notes." caption="Open an entry to read it. The filters are kept in the address, so a filtered list can be shared."
+::figure kind=definitions alt="A list of 9660 entries with a search box, filters for kind, MSC2020 subject, arXiv category, level and source, and a button that copies the matching entries as notes." caption="Open an entry to read it. The filters are kept in the address, so a filtered list can be shared."
 
 ## 00 General and overarching topics; collections
 
@@ -25913,6 +25913,24 @@ $$x + y = z$”
 
 - [Marwa Ala Eddine, The norm residue symbol for formal Drinfeld modules](https://arxiv.org/abs/2211.10368v1)
 
+### Building the Fargues–Scholze parameters from motivic sheaves makes them independent of ℓ
+
+**Remember:** No ℓ in the construction, no ℓ in the answer.
+
+*True by definition. Confidence: medium.* MSC 11S37 (Langlands-Weil conjectures, nonabelian class field theory), 14F42, 22E50. arXiv math.NT, math.AG. Level 4: research.
+
+**Definition.** Let E be a nonarchimedean local field with residue characteristic p, and G a reductive group over E. Fargues and Scholze attach to each irreducible smooth complex representation π of G(E) a semisimple L-parameter φ<sub>π,ι</sub>: a Ĝ(ℂ)-conjugacy class of continuous 1-cocycles from the Weil group W<sub>E</sub> to the complex points of the dual group Ĝ. The construction uses ℓ-adic sheaves on the stack Bun<sub>G</sub> of G-bundles on the Fargues–Fontaine curve. So it depends on a prime ℓ ≠ p and on an isomorphism ι between an algebraic closure of ℚ<sub>ℓ</sub> and ℂ. Independence of ℓ is the statement that φ<sub>π,ι</sub> is the same for all ℓ and ι.
+
+**Problem.** For every reductive group G over a nonarchimedean local field E and every irreducible smooth complex representation π of G(E), the semisimple L-parameter φ<sub>π,ι</sub> of Fargues and Scholze does not depend on ℓ or ι. This was Conjecture I.9.5 of Fargues and Scholze. Scholze proves it by building from motivic sheaves one map from the excursion algebra to the Bernstein center of G(E), whose ℓ-adic realizations are the maps of Fargues and Scholze.
+
+**How the definition helps.** Only the last step is by definition. The definition of a motivic sheaf contains no prime ℓ, so a construction made with motivic sheaves gives one answer, and its ℓ-adic realizations cannot depend on ℓ. After a reduction to groups with connected centre, the motivic construction gives one map to the Bernstein center with coefficients in ℤ\[1/p\]. The theorem as a whole is hard: it stayed a conjecture until the whole Fargues–Scholze construction was carried over to motivic sheaves. That needs the six functors for motivic sheaves on v-stacks, a motivic geometric Satake equivalence, an explicit description of motivic sheaves on the space Div¹ of degree 1 divisors relative to those on the residue field, and the compatibility of the étale realization with all of these. The description of Div¹ is a form of the motivic nearby cycles theorem.
+
+**Paper or page:** [Geometrization of the local Langlands correspondence, motivically, abstract](https://arxiv.org/abs/2501.07944). It says: “we extend our previous work \[FS21\] from ℓ-adic sheaves to motivic sheaves. In particular, we prove independence of ℓ of the L-parameters constructed there.”
+
+**Sources:**
+
+- [P. Scholze, Geometrization of the local Langlands correspondence, motivically, J. reine angew. Math. (2026); arXiv:2501.07944](https://doi.org/10.1515/crelle-2026-0011)
+
 ### Langlands parameters classify the representations of GLₙ over a p-adic field
 
 **Remember:** In the simplest case, a parameter is one diagonalizable matrix up to change of basis.
@@ -27505,6 +27523,24 @@ $$x + y = z$”
 
 - [Alexander Ostrowski, Über einige Lösungen der Funktionalgleichung φ(x)·φ(y) = φ(xy), Acta Mathematica 41 (1916)](https://doi.org/10.1007/bf02422947)
 
+### The topology of a nonarchimedean field alone fixes its unit ball, and its norm up to a power
+
+**Remember:** The topology knows the unit ball, and the unit ball knows the norm up to a power.
+
+*True by definition.* MSC 12J25 (Non-Archimedean valued fields), 12J10, 46S10. arXiv math.NT, math.AC. Level 2: later undergraduate.
+
+**Definition.** A nonarchimedean field is a topological field K that is complete and not discrete, and whose topology comes from some nonarchimedean norm \|·\| from K to ℝ<sub>≥0</sub>. Such a norm satisfies \|ab\| = \|a\|\|b\| and \|a + b\| ≤ max(\|a\|, \|b\|), and \|a\| = 0 only for a = 0. The norm is not part of the data. Only the topology is.
+
+**Problem.** Let K be a nonarchimedean field. An element a is power-bounded if its powers a<sup>n</sup> form a bounded set. The set K° of power-bounded elements equals {a : \|a\| ≤ 1} for every norm that gives the topology, and it is a valuation ring of rank 1. So any two such norms \|·\| and \|·\|′ satisfy \|·\|′ = \|·\|<sup>s</sup> for one real number s &gt; 0.
+
+**How the definition helps.** The definition forces every notion to depend on the topology alone, and the unit ball does. If \|a\| ≤ 1, the powers of a stay in the unit ball. If \|a\| &gt; 1, the values \|a<sup>n</sup>\| grow without bound. So K° = {a : \|a\| ≤ 1}, and this ring contains a or 1/a for each a ≠ 0. Two norms with the same unit ball order the elements of K in the same way. So their value groups, which lie in ℝ<sub>&gt;0</sub>, match by an order-preserving isomorphism, and such a map between subgroups of ℝ<sub>&gt;0</sub> is t ↦ t<sup>s</sup> (all steps our own). Scholze's paper on diamonds states the result: the norm is unique up to scaling. The work went into the last fact, about ordered subgroups of the real numbers.
+
+**Paper or page:** [Definition 4.2.3](https://doi.org/10.23943/princeton/9780691202082.001.0001), [Étale cohomology of diamonds, Section 13 (text after Remark 13.8)](https://arxiv.org/abs/1709.07343). It says: “A nonarchimedean field is a complete nondiscrete topological field K whose topology is induced by a nonarchimedean norm \| \| : K → ℝ<sub>≥0</sub>.”
+
+**Sources:**
+
+- [S. Bosch, U. Güntzer and R. Remmert, Non-Archimedean Analysis, Grundlehren der mathematischen Wissenschaften 261, Springer, 1984](https://doi.org/10.1007/978-3-642-52229-1)
+
 ### The ultrametric inequality makes p-adic series converge when terms tend to zero
 
 **Remember:** In ℚₚ, a sum is never bigger than its biggest part.
@@ -27856,6 +27892,26 @@ $$x + y = z$”
 
 **Sources:** none listed.
 
+### A multiplicative norm sorts Banach fields into discrete, nonarchimedean, and ℝ or ℂ
+
+**Remember:** The size of 2 tells you which kind of Banach field you have.
+
+*Makes the theorem clean to state or prove.* MSC 12J10 (Valued fields), 46J05, 12J25. arXiv math.NT, math.FA. Level 3: graduate.
+
+**Definition.** A Banach field is a Banach ring K (a ring with a norm \|·\|<sub>K</sub> for which every Cauchy sequence has a limit) such that K is a field and the norm is multiplicative: \|xy\|<sub>K</sub> = \|x\|<sub>K</sub> \|y\|<sub>K</sub> for all x and y. It is discrete if the norm takes only the values 0 and 1. It is nondiscrete if some element π has 0 &lt; \|π\|<sub>K</sub> &lt; 1.
+
+**Problem.** Every Banach field K with \|2\|<sub>K</sub> &gt; 1 is isomorphic to the real numbers ℝ or the complex numbers ℂ, with the norm \|·\|<sup>α</sup> for some 0 &lt; α ≤ 1, where \|·\| is the usual absolute value. Every other Banach field is nonarchimedean: \|x + y\|<sub>K</sub> ≤ max(\|x\|<sub>K</sub>, \|y\|<sub>K</sub>). It is then either discrete or nondiscrete.
+
+**How the definition helps.** A multiplicative norm is power-multiplicative. So \|2\|<sub>K</sub> ≤ 1 gives the ultrametric inequality, by Proposition 2.6 of the paper (our own link between the two statements). So the size of the one element 2 sorts all Banach fields into three kinds: discrete, nondiscrete nonarchimedean, and archimedean. The definition names no base field. So it covers ℚ<sub>p</sub>, ℝ and every field with the discrete norm at once, and the Gelfand–Mazur theorem becomes one case of a statement about all of them. The work is the Gelfand–Mazur theorem, which the paper cites and does not prove.
+
+**Wikipedia:** [Gelfand–Mazur theorem](https://en.wikipedia.org/wiki/Gelfand%E2%80%93Mazur_theorem). It says: “the only complex Banach algebra that is a division algebra is the complex numbers ℂ”
+
+**Paper or page:** [Berkovich Motives, Theorem 2.12](https://arxiv.org/abs/2412.03382). It says: “Any Banach field K with \|2\|<sub>K</sub> &gt; 1 is isomorphic to ℝ or ℂ, endowed with some power \|·\|<sup>α</sup> of the usual norm, with 0 &lt; α ≤ 1.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
 ### Henselian as unique extension makes conjugate elements have equal values
 
 **Remember:** Conjugating an extended valuation gives the same extension.
@@ -28018,6 +28074,26 @@ $$x + y = z$”
 
 **Sources:** none listed.
 
+### For a power-multiplicative seminorm, the ultrametric inequality holds exactly when \|2\| ≤ 1
+
+**Remember:** Check the size of 2 and you know which triangle inequality holds.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 12J25 (Non-Archimedean valued fields), 13A18, 46S10. arXiv math.AC, math.NT. Level 3: graduate.
+
+**Definition.** A seminormed ring is a commutative ring with a unit and a map \|·\|<sub>R</sub> to the real numbers ≥ 0 with \|0\|<sub>R</sub> = 0, \|−1\|<sub>R</sub> ≤ 1, \|xy\|<sub>R</sub> ≤ \|x\|<sub>R</sub> \|y\|<sub>R</sub> and \|x + y\|<sub>R</sub> ≤ \|x\|<sub>R</sub> + \|y\|<sub>R</sub>. It is nonarchimedean if the stronger rule \|x + y\|<sub>R</sub> ≤ max(\|x\|<sub>R</sub>, \|y\|<sub>R</sub>) holds for all x and y. This rule is called the ultrametric inequality.
+
+**Problem.** Let R be a seminormed ring whose seminorm is power-multiplicative: \|x<sup>n</sup>\|<sub>R</sub> = \|x\|<sub>R</sub><sup>n</sup> for all x and all n ≥ 1. Then R is nonarchimedean exactly when \|2\|<sub>R</sub> ≤ 1. So a point of a Berkovich spectrum, which is a multiplicative seminorm, is nonarchimedean exactly when its value at 2 is at most 1.
+
+**How the definition helps.** The definition asks for an inequality on every pair of elements. For a power-multiplicative seminorm, the theorem reduces it to one inequality on the single element 2. One direction is clear: \|2\|<sub>R</sub> = \|1 + 1\|<sub>R</sub> ≤ \|1\|<sub>R</sub> ≤ 1. For the converse, write an integer n ≥ 1 in binary. Each power of 2 has size at most 1, so \|n\|<sub>R</sub> ≤ 1 + log<sub>2</sub> n. Apply this to n<sup>i</sup> and take the i-th root: \|n\|<sub>R</sub> ≤ (1 + i·log<sub>2</sub> n)<sup>1/i</sup>, which tends to 1. Then the binomial formula gives \|x + y\|<sub>R</sub><sup>n</sup> ≤ (n + 1)·max(\|x\|<sub>R</sub>, \|y\|<sub>R</sub>)<sup>n</sup>, and n-th roots give the ultrametric inequality. The paper uses this test to split spaces into the archimedean locus \|2\| &gt; 1 and the nonarchimedean locus \|2\| ≤ 1. On the nonarchimedean locus, the ultrametric inequality holds on all uniform Banach rings.
+
+**Wikipedia:** [Absolute value (algebra)](https://en.wikipedia.org/wiki/Absolute_value_%28algebra%29). It says: “If an absolute value satisfies the stronger property \|x + y\| ≤ max(\|x\|, \|y\|) for all x and y, then \|x\| is called an ultrametric or non-Archimedean absolute value”
+
+**Paper or page:** [Berkovich Motives, Proposition 2.6](https://arxiv.org/abs/2412.03382). It says: “If (R, \|·\|<sub>R</sub>) is power-multiplicative (i.e., \|x<sup>n</sup>\|<sub>R</sub> = \|x\|<sub>R</sub><sup>n</sup>), then R is nonarchimedean if and only if \|2\|<sub>R</sub> ≤ 1.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
 ### Haar scaling makes a local field’s module multiplicative
 
 **Remember:** The module says how much multiplying by a stretches volume.
@@ -28139,6 +28215,24 @@ $$x + y = z$”
 **Sources:**
 
 - [Nathan Jacobson, Galois theory of purely inseparable fields of exponent one, American Journal of Mathematics 66 (1944)](https://doi.org/10.2307/2371772)
+
+### The value of a finitary sheaf on a Banach field is Galois cohomology of its value on the algebraic closure
+
+**Remember:** Descend from the closure; the descent complex is the complex of continuous cochains.
+
+*True by definition.* MSC 12G05 (Galois cohomology), 14G22, 14F20. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let K be a Banach field (a field complete for a multiplicative norm) that is not discrete, and let M be a finitary arc-sheaf over K with values in complexes of abelian groups: a sheaf on Banach K-algebras for the topology whose covers are the maps that are surjective on Berkovich spectra, which commutes with filtered colimits of strictly totally disconnected Banach rings. The value M(K) is the complex of sections of M over K itself. For a completed algebraic closure C of K, the absolute Galois group G<sub>K</sub> acts on C and so on M(C).
+
+**Problem.** The action of G<sub>K</sub> on M(C) is continuous, and M(K) is the continuous cohomology of the profinite group G<sub>K</sub> with coefficients in M(C): M(K) ≅ M(C)<sup>hG<sub>K</sub></sup>. More generally, for a Banach ring A and a bounded-below finitary M over A, the pushforward of M to the space ℳ(A) has stalk M(K(x)) at each point x, where K(x) is the residue field at x.
+
+**How the definition helps.** The map K → C is an arc-cover, so the sheaf condition computes M(K) from the values of M on C, on C ⊗<sub>K</sub> C, and so on. After uniform completion, C ⊗<sub>K</sub> C is the ring of continuous functions from G<sub>K</sub> to C (our own step). A finitary M sends the ring of continuous functions from a profinite set S to C to the locally constant functions from S to M(C), because S is a limit of finite sets (our own step). So the descent complex is the complex of continuous cochains of G<sub>K</sub>. For an arc-sheaf that is not finitary, this last step fails, and nothing forces the action to be continuous (our own remark). The paper says this through the site of profinite G<sub>K</sub>-sets, where the finitary sheaves are the continuous discrete G<sub>K</sub>-modules. The work is Theorem 4.1 and Lemma 4.7, which extend a finitary functor to all Banach rings.
+
+**Paper or page:** [Berkovich Motives, Proposition 4.15](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Proposition 4.16](https://arxiv.org/abs/2412.03382). It says: “Then M(C) has a natural continuous G<sub>K</sub>-action and M(K) ≅ M(C)<sup>hG<sub>K</sub></sup> is the continuous cohomology of G<sub>K</sub> acting on M(C).”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
 
 ### Iterated closures solve new equations
 
@@ -28542,6 +28636,46 @@ $$x + y = z$”
 **Sources:**
 
 - [ProofWiki, Maximal Ideal of Commutative and Unitary Ring is Prime Ideal](https://proofwiki.org/wiki/Maximal_Ideal_of_Commutative_and_Unitary_Ring_is_Prime_Ideal)
+
+### Comparing sizes only makes equivalent valuations differ by an isomorphism of value groups
+
+**Remember:** A valuation is its ordering of the ring, not its list of values.
+
+*True by definition.* MSC 13A18 (Valuations and their generalizations for commutative rings), 12J20. arXiv math.AC, math.AG. Level 2: later undergraduate.
+
+**Definition.** A valuation on a ring A is a map \|·\| from A to Γ ∪ {0} with \|ab\| = \|a\|\|b\|, \|a + b\| ≤ max(\|a\|, \|b\|), \|1\| = 1 and \|0\| = 0. Here Γ is a totally ordered abelian group and 0 lies below Γ. Two valuations \|·\| and \|·\|′ on A, with groups Γ and Γ′, are equivalent when \|a\| ≥ \|b\| holds if and only if \|a\|′ ≥ \|b\|′ holds, for all a and b in A.
+
+**Problem.** Let \|·\| and \|·\|′ be equivalent valuations on A. Replace Γ and Γ′ by the subgroups that the nonzero values generate. Then exactly one order-preserving isomorphism φ from Γ to Γ′ satisfies \|a\|′ = φ(\|a\|) for all a with \|a\| ≠ 0. So the equivalence classes of valuations on A form a set, although the possible groups Γ do not.
+
+**How the definition helps.** The definition keeps only the relation \|a\| ≥ \|b\| between elements of A, and no group. So a class is a subset of A × A, and the classes form a set (our own remark). The isomorphism is forced: it sends \|a\|/\|b\| to \|a\|′/\|b\|′. This is well defined and keeps the order, because \|a\|/\|b\| ≤ \|c\|/\|d\| means \|ad\| ≤ \|bc\|, and this holds for both valuations or for neither (our own step). The case b = 0 shows that the two valuations vanish on the same elements. The work is only this check. The other definition, by an isomorphism of groups, must first cut the groups down to the values that occur.
+
+**Wikipedia:** [Valuation (algebra)](https://en.wikipedia.org/wiki/Valuation_%28algebra%29). It says: “equivalent if there is an order-preserving group isomorphism φ : Γ<sub>1</sub> → Γ<sub>2</sub> such that v<sub>2</sub>(a) = φ(v<sub>1</sub>(a)) for all a in K<sup>×</sup>”
+
+**Paper or page:** [Definition 2.3.1](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “Two continuous valuations \|·\|, \|·\|′ valued in Γ resp. Γ′ are equivalent when it is the case that \|a\| ≥ \|b\| if and only if \|a\|′ ≥ \|b\|′.”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+
+### Rank at most 1 means the value group is Archimedean, so the valuation is real-valued
+
+**Remember:** Rank counts the scales of size; one scale fits inside the real numbers.
+
+*Makes the theorem clean to state or prove.* MSC 13A18 (Valuations and their generalizations for commutative rings), 06F20, 12J20. arXiv math.AC, math.AG. Level 2: later undergraduate.
+
+**Definition.** Let Γ be the value group of a valuation: the totally ordered abelian group that its nonzero values generate, written as multiplication. A subgroup H of Γ is convex if each element of Γ that lies between two elements of H is in H. The rank of the valuation is the number of convex subgroups of Γ other than Γ itself. So rank 0 means that every nonzero value is 1, and rank 1 means that Γ ≠ 1 and the only convex subgroups are 1 and Γ.
+
+**Problem.** A valuation has rank at most 1 exactly when its value group is isomorphic, as an ordered group, to a subgroup of the positive real numbers ℝ<sub>&gt;0</sub>. So a valuation of rank at most 1 on a ring A is equivalent to a map \|·\| from A to ℝ<sub>≥0</sub> with \|ab\| = \|a\|\|b\|, \|a + b\| ≤ max(\|a\|, \|b\|), \|1\| = 1 and \|0\| = 0. A Berkovich space records only such valuations.
+
+**How the definition helps.** The rank lets one say in one line which valuations a Berkovich space sees: those of rank at most 1. Counting convex subgroups turns rank at most 1 into the Archimedean property: for each γ &lt; 1 and each δ in Γ, some power γ<sup>n</sup> is below δ. If the property holds, a convex subgroup that contains some γ &lt; 1 contains everything between γ<sup>n</sup> and γ<sup>−n</sup> for all n, so it is Γ. If the property fails for γ and δ, the elements that lie between two powers of γ form a convex subgroup that contains γ but not δ, so it is neither 1 nor Γ (our own steps). The work went into Hölder's theorem that every Archimedean ordered group embeds in the real numbers.
+
+**Wikipedia:** [Archimedean group](https://en.wikipedia.org/wiki/Archimedean_group), [Valuation ring](https://en.wikipedia.org/wiki/Valuation_ring). It says: “every Archimedean group is isomorphic (as an ordered group) to a subgroup of the real numbers”
+
+**Paper or page:** [Berkovich Motives, Section 1 (text before Definition 1.1)](https://arxiv.org/abs/2412.03382). It says: “as in Berkovich spaces one only records rank 1 valuations”
+
+**Sources:**
+
+- [V. G. Berkovich, Spectral Theory and Analytic Geometry over Non-Archimedean Fields, Mathematical Surveys and Monographs 33, American Mathematical Society, 1990](https://doi.org/10.1090/surv/033)
 
 ### Preserving one makes field maps into nonzero rings injective
 
@@ -29516,6 +29650,24 @@ $$x + y = z$”
 
 **Sources:** none listed.
 
+### Closed sets taken as images of spectra make the constructible topology compact by a tensor product
+
+**Remember:** Make the quasi-compact open sets closed as well, and a Stone space appears.
+
+*True by definition. Confidence: medium.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings), 54A10, 06E15. arXiv math.AC, math.GN. Level 3: graduate.
+
+**Definition.** The constructible topology on the prime spectrum Spec(A) of a commutative ring A is the topology whose closed sets are the images of the maps Spec(B) → Spec(A), for all A-algebras B. It is finer than the Zariski topology. On a general spectral space, such as an adic spectrum, it is the topology generated by the quasi-compact open sets and their complements (our own wording of the general case).
+
+**Problem.** With the constructible topology, Spec(A) is compact, Hausdorff and totally disconnected. By Hochster's theorem every spectral space is homeomorphic to some Spec(A), so the same holds for every spectral space with its constructible topology.
+
+**How the definition helps.** With closed sets given as images, each property becomes a fact about rings (our own argument). The other definition, by quasi-compact open sets and their complements, needs a separate compactness argument; on Spec(A) the two definitions agree, which is a standard fact that the quote does not state. The image of Spec(B ⊗<sub>A</sub> C) is the intersection of the images of Spec(B) and Spec(C), and the same holds for a tensor product of infinitely many algebras. If a family of closed sets has empty intersection, the tensor product of the algebras is the zero ring. It is a direct limit of the finite tensor products, so 1 = 0 already holds in one of them. Then finitely many of the closed sets have empty intersection, which is compactness. For f in A, the set where f vanishes and its complement are the images of Spec(A/f) and Spec(A\[1/f\]). Both are closed, and such pairs separate any two primes. The work went into the fact about images, which is a check on the fibre over each prime.
+
+**Wikipedia:** [Constructible topology](https://en.wikipedia.org/wiki/Constructible_topology). It says: “With respect to this topology, Spec(A) is a compact, Hausdorff, and totally disconnected topological space (i.e., a Stone space).”
+
+**Sources:**
+
+- [M. Hochster, Prime ideal structure in commutative rings, Trans. Amer. Math. Soc. 142 (1969)](https://doi.org/10.1090/S0002-9947-1969-0251026-X)
+
 ### Fractional ideals make the ideals of a Dedekind domain a group
 
 **Remember:** Allow denominators, and ideals get inverses as fractions get them.
@@ -29601,6 +29753,121 @@ $$x + y = z$”
 **Wikipedia:** [Algebra over a field](https://en.wikipedia.org/wiki/Algebra_over_a_field). It says: “Similarly, unital zero algebras allow to deduce straightforwardly the Lasker–Noether theorem for modules”
 
 **Sources:** none listed.
+
+### A valuation on a ring is a prime ideal plus a valuation ring of its residue field
+
+**Remember:** Where it vanishes is a prime; how it orders the rest is a valuation ring.
+
+*True by definition.* MSC 13A18 (Valuations and their generalizations for commutative rings), 13F30, 12J20. arXiv math.AC, math.AG. Level 3: graduate.
+
+**Definition.** A valuation on a commutative ring A is a map \|·\| from A to Γ ∪ {0}. Here Γ is a totally ordered abelian group, written as multiplication, and 0 is an added element below every element of Γ. The map must satisfy \|ab\| = \|a\|\|b\|, \|a + b\| ≤ max(\|a\|, \|b\|), \|1\| = 1 and \|0\| = 0.
+
+**Problem.** The valuations on A, up to equivalence, are the pairs (𝔭, R). Here 𝔭 is a prime ideal of A, and R is a valuation ring of the residue field at 𝔭, the fraction field of A/𝔭: a subring that contains f or f<sup>−1</sup> for each nonzero f. Two valuations are equivalent when \|a\| ≤ \|b\| holds for one exactly when it holds for the other.
+
+**How the definition helps.** On a field, a valuation is usually defined so that only 0 has value 0, and then it is the same as its valuation ring. The ring definition lets nonzero elements have value 0. So it carries one more piece of data: the set 𝔭 of elements of value 0. This set is an ideal by the product rule and the rule \|a + b\| ≤ max(\|a\|, \|b\|). It is prime because Γ is a group, so a product of nonzero values is nonzero. The valuation then passes to A/𝔭 and to its fraction field by \|a/b\| = \|a\|/\|b\|, and the elements of value at most 1 form the ring R (our own steps; the text states the result for a field). The work went into the field case. A valuation ring R of a field K gives the valuation K → K<sup>×</sup>/R<sup>×</sup> ∪ {0}, and one must check that this quotient group is totally ordered.
+
+**Wikipedia:** [Valuation (algebra)](https://en.wikipedia.org/wiki/Valuation_%28algebra%29). It says: “Two valuations of K are equivalent if and only if they have the same valuation ring.”
+
+**Paper or page:** [Example 2.3.8](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “this induces a bijective correspondence between equivalence classes of valuations and valuation rings”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+
+### Continuity removes the trivial valuation, so Spa ℤ<sub>p</sub> has two points and not three
+
+**Remember:** A valuation must see the topology: the elements below any given size form an open set.
+
+*Rules out counterexamples.* MSC 13A18 (Valuations and their generalizations for commutative rings), 14G22, 13J10. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A valuation on a topological ring A is a map \|·\| from A to Γ ∪ {0}, where Γ is a totally ordered abelian group and 0 lies below Γ, with \|ab\| = \|a\|\|b\|, \|a + b\| ≤ max(\|a\|, \|b\|), \|1\| = 1 and \|0\| = 0. It is continuous if, for each γ in Γ that is a value of \|·\|, the set of a in A with \|a\| &lt; γ is open in A.
+
+**Problem.** Give the ring ℤ<sub>p</sub> of p-adic integers its p-adic topology. Its adic spectrum Spa ℤ<sub>p</sub>, the set of continuous valuations that are at most 1 on ℤ<sub>p</sub> up to equivalence, has exactly two points. The generic point is the p-adic absolute value. The special point sends pℤ<sub>p</sub> to 0 and every other element to 1. Without the continuity condition there is a third point: the valuation that sends every nonzero element to 1.
+
+**How the definition helps.** The condition is there to rule out valuations that ignore the topology. The bad case is the valuation with value 1 on every nonzero element. For it the set {a : \|a\| &lt; 1} is {0}, which is not open in the p-adic topology. For the two other valuations the sets {a : \|a\| &lt; γ} are ideals p<sup>n</sup> ℤ<sub>p</sub>, which are open. There is no fourth valuation: a valuation is a prime ideal, here (0) or (p), with a valuation ring of the residue field, and the only valuation rings of ℚ<sub>p</sub> that contain ℤ<sub>p</sub> are ℤ<sub>p</sub> and ℚ<sub>p</sub> (the count of three is our own). The work went into the choice of the condition.
+
+**Paper or page:** [Section 4.2](https://doi.org/10.23943/princeton/9780691202082.001.0001), [Definition 2.3.1](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “The adic spectrum Spa ℤ<sub>p</sub> consists of two points, a special point and a generic point.”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+
+### Convex subgroups form a chain, so the generizations of an analytic point are totally ordered
+
+**Remember:** Forget the smallest scale of size and you move up to a more generic point.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 13A18 (Valuations and their generalizations for commutative rings), 06F20, 14G22. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let Γ be a totally ordered abelian group, such as the value group of a valuation. A subgroup H of Γ is convex if each element of Γ that lies between two elements of H is in H. Then the quotient group Γ/H is totally ordered again, and the quotient map keeps the relation ≤. For a valuation \|·\| with values in Γ, the map a ↦ \|a\|H is a valuation with values in Γ/H that vanishes on the same elements. It is the coarsening of \|·\| by H.
+
+**Problem.** Let x be an analytic point of an adic spectrum Spa(A, A<sup>+</sup>): a continuous valuation on A, at most 1 on A<sup>+</sup>, whose set of zeros is not open in A. The generizations of x are the points whose closure contains x. They form a totally ordered chain, and its length is the rank of x. They are the coarsenings of x by the convex subgroups other than the whole value group.
+
+**How the definition helps.** Convex subgroups let one state Huber's result as a count. The generizations of x match the convex subgroups other than Γ, so their number is the rank. The chain comes from convexity in two lines. Let H and H′ be convex, and take h &lt; 1 in H but not in H′. Each h′ &lt; 1 in H′ lies above h, since otherwise h would lie between h′ and 1 and so in H′. So H′ ⊂ H (our own step). The coarsening is a valuation because the quotient map keeps products and the relation ≤ (our own). The whole group is left out because the coarsening by it is 1 off the support, and this valuation is not continuous at an analytic point (our own). The work went into Huber's proposition that an analytic point has no other generizations. The text states it with valuation rings of the residue field that contain the ring of x. The translation into convex subgroups is our own.
+
+**Wikipedia:** [Valuation ring](https://en.wikipedia.org/wiki/Valuation_ring). It says: “The set of isolated subgroups is totally ordered by inclusion.”
+
+**Paper or page:** [Proposition 4.2.5](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “the set of generalizations of x forms a totally ordered chain of length given by the rank of the valuation x”
+
+**Sources:**
+
+- [R. Huber, Étale Cohomology of Rigid Analytic Varieties and Adic Spaces, Aspects of Mathematics E30, Vieweg, 1996](https://doi.org/10.1007/978-3-663-09991-8)
+
+### On a discrete ring every valuation counts, so Spa(ℤ, ℤ) is Spec ℤ plus one p-adic point per prime
+
+**Remember:** Between the generic point and each prime sits one p-adic point.
+
+*True by definition.* MSC 13A18 (Valuations and their generalizations for commutative rings), 14G22, 13F30. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** For a topological ring A and a suitable subring A<sup>+</sup>, the adic spectrum Spa(A, A<sup>+</sup>) is the set of equivalence classes of continuous valuations on A with \|a\| ≤ 1 for all a in A<sup>+</sup>. Its open sets are generated by the sets {x : \|f(x)\| ≤ \|g(x)\| ≠ 0}. When a ring R has the discrete topology, every valuation on R is continuous. So Spa(R, R) is the set of all valuations on R that are at most 1 everywhere, up to equivalence.
+
+**Problem.** The points of Spa(ℤ, ℤ) are these. One point η sends each nonzero integer to 1. For each prime p, a point s<sub>p</sub> sends the multiples of p to 0 and all other integers to 1. For each prime p, a point η<sub>p</sub> is the p-adic absolute value. The point s<sub>p</sub> is closed, the closure of η<sub>p</sub> is {η<sub>p</sub>, s<sub>p</sub>}, and the closure of η is the whole space.
+
+**How the definition helps.** The prime spectrum Spec ℤ records only where a valuation vanishes. The adic spectrum also records a valuation ring of the residue field, and on a discrete ring no continuity condition cuts the list down. So a valuation is a prime ideal, where it vanishes, and a valuation ring of the residue field there. At the prime (p) the residue field 𝔽<sub>p</sub> is finite, so only the valuation with values 0 and 1 exists. At the prime (0) the valuation ring is a subring of ℚ that contains x or 1/x for each x ≠ 0. So it is ℚ or the ring ℤ<sub>(p)</sub> of fractions with denominator prime to p (our own steps). The closures follow from the generating open sets. If g is prime to p then \|g\| = 1 at η<sub>p</sub>, so each generating set that contains s<sub>p</sub> contains η<sub>p</sub> (our own). The work went into the list of valuation rings of ℚ.
+
+**Paper or page:** [Example 2.3.6](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “Let R be a discrete ring. Then Spa(R, R) is the set of valuations on R bounded by 1.”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+
+### The support map to the prime spectrum is continuous because nonvanishing sets are open by design
+
+**Remember:** Forget the sizes and keep only where the valuation vanishes.
+
+*True by definition.* MSC 13A18 (Valuations and their generalizations for commutative rings), 14G22. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** The support of a valuation \|·\| on a ring A is the set of a in A with \|a\| = 0. It is also called the kernel. Equivalent valuations have the same support. So each point x of the adic spectrum Spa(A, A<sup>+</sup>) has a support; this space is the set of continuous valuations on A that are at most 1 on the subring A<sup>+</sup>, and its open sets are generated by the sets {x : \|f(x)\| ≤ \|g(x)\| ≠ 0} for f, g in A.
+
+**Problem.** The support of a valuation is a prime ideal. The map from Spa(A, A<sup>+</sup>) to the prime spectrum Spec A (the set of prime ideals of A with the Zariski topology) that sends a point to its support is continuous. For a ring R with the discrete topology, this map has a continuous right inverse Spec R → Spa(R, R). It sends a prime 𝔭 to the valuation that is 0 on 𝔭 and 1 elsewhere.
+
+**How the definition helps.** The preimage of the basic open set {𝔭 : g ∉ 𝔭} of Spec A is {x : \|g(x)\| ≠ 0}. This is the generating open set with f = 0, so the support map is continuous by the choice of topology (our own step for a general A; the text states it for a discrete ring). For the right inverse, the preimage of {\|f(x)\| ≤ \|g(x)\| ≠ 0} is again {𝔭 : g ∉ 𝔭}, because the valuation of 𝔭 takes only the values 0 and 1 (our own). The work went into the choice of the generating sets. The text says that their shape is dictated by the wish that both {\|f(x)\| ≠ 0} and {\|f(x)\| ≤ 1} be open.
+
+**Paper or page:** [Example 2.3.6](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “There is also a map Spa(R, R) → Spec R, which sends a valuation to its kernel. The composition of these two maps is the identity on Spec R. Both maps are continuous.”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+
+### The Zariski–Riemann space is the adic spectrum of a discrete field, so it is quasi-compact
+
+**Remember:** A point decides, for each nonzero function, whether it or its inverse is finite there.
+
+*True by definition.* MSC 13A18 (Valuations and their generalizations for commutative rings), 13F30, 14G22. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let K be a field and A a subring of K. A valuation ring of K is a subring R that contains f or f<sup>−1</sup> for each nonzero f in K. The Zariski–Riemann space Zar(K, A) is the set of valuation rings of K that contain A. A basis of its open sets is given by the sets of valuation rings that contain a given finite subset of K.
+
+**Problem.** Give K the discrete topology. Then Zar(K, A) is homeomorphic to the adic spectrum Spa(K, A), the space of valuations on K that are at most 1 on A, taken up to equivalence. So Zar(K, A) is quasi-compact, which is a theorem of Zariski, and it is a spectral space.
+
+**How the definition helps.** A valuation on a field K is the same, up to equivalence, as its valuation ring R = {f : \|f\| ≤ 1}, and the condition \|a\| ≤ 1 on A means A ⊂ R. A valuation on a field vanishes only at 0. So the generating open set {\|f\| ≤ \|g\| ≠ 0} of the adic spectrum, with g ≠ 0, is the set of R that contain f/g, and finite intersections of these sets give the basis above (our own step). The homeomorphism is then a matter of matching definitions. The work went into Huber's theorem that every adic spectrum is spectral and so quasi-compact. Here it takes the place of Zariski's direct proof. To apply it, replace A by its integral closure in K, which every valuation ring that contains A also contains (our own remark).
+
+**Wikipedia:** [Zariski–Riemann space](https://en.wikipedia.org/wiki/Zariski%E2%80%93Riemann_space). It says: “The space S is quasi-compact.”
+
+**Paper or page:** [Example 2.3.8](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “The adic spectrum reduces to the Zariski-Riemann space in case A = K is a discrete field.”
+
+**Sources:**
+
+- [O. Zariski, The compactness of the Riemann manifold of an abstract field of algebraic functions, Bull. Amer. Math. Soc. 50 (1944)](https://doi.org/10.1090/S0002-9904-1944-08206-2)
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
 
 ### The Weyl group of GL<sub>n</sub> says that invariant polynomials are symmetric in the eigenvalues
 
@@ -31280,6 +31547,83 @@ $$x + y = z$”
 **Paper or page:** [Lemma 10.153.4.](https://stacks.math.columbia.edu/tag/04GH). It says: “If R → S is a finite ring map and S is local, then S is a henselian local ring and R → S is a (finite) local ring map.”
 
 **Sources:** none listed.
+
+### A subring of a Huber ring is a ring of definition exactly when it is open and bounded
+
+**Remember:** Open and bounded: no ideal has to be named.
+
+*Makes the theorem clean to state or prove.* MSC 13J99 (Topological rings and modules), 14G22. arXiv math.AC, math.AG. Level 3: graduate.
+
+**Definition.** A Huber ring is a topological ring A with an open subring A<sub>0</sub> and a finitely generated ideal I of A<sub>0</sub> whose powers I<sup>n</sup> form a basis of open neighbourhoods of 0 in A. A ring of definition of A is any subring A<sub>0</sub> that has this property for some ideal I. A subset S of A is bounded if for each open neighbourhood U of 0 there is an open neighbourhood V of 0 with V·S ⊂ U, where V·S is the set of products.
+
+**Problem.** A subring of a Huber ring A is a ring of definition if and only if it is open and bounded. So the rings of definition depend only on the topology of A, and the test names no ideal.
+
+**How the definition helps.** One direction is short. A ring of definition A<sub>0</sub> is open by definition. To see that A<sub>0</sub> is bounded, shrink U to a power I<sup>n</sup>. Then V = I<sup>n</sup> works, because the products of I<sup>n</sup> with A<sub>0</sub> lie in I<sup>n</sup>. The work is the converse: an open and bounded subring has an adic topology for some finitely generated ideal. The text cites Huber's Proposition 1 for it. The test is easy to use. For example, the ring generated by two rings of definition is open and bounded, so it is a ring of definition (Proposition 2.2.10 of the same text).
+
+**Paper or page:** [Lemma 2.2.4](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “A subring A<sub>0</sub> of a Huber ring A is a ring of definition if and only if it is open and bounded.”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+
+### Bounded sets of a Tate ring are those that a power of a small unit moves into a ring of definition
+
+**Remember:** Bounded means that one small factor shrinks the whole set.
+
+*True by definition.* MSC 13J99 (Topological rings and modules), 14G22, 46J05. arXiv math.AC, math.AG. Level 3: graduate.
+
+**Definition.** A subset S of a topological ring A is bounded if for every open neighbourhood U of 0 there is an open neighbourhood V of 0 such that V·S ⊂ U, where V·S is the set of products vs with v in V and s in S. In words, multiplication by elements close enough to 0 moves all of S into any given neighbourhood of 0 at once. The definition uses only the topology, not a norm.
+
+**Problem.** Let A be a Tate ring: a topological ring with an open subring A<sub>0</sub> whose topology is given by the powers of a finitely generated ideal, and with a unit g whose powers g<sup>n</sup> tend to 0. Then a subset S of A is bounded if and only if S ⊂ g<sup>−n</sup>A<sub>0</sub> for some n ≥ 0.
+
+**How the definition helps.** In a Tate ring the powers of g give small neighbourhoods of 0, so the test reduces to one power of g. Let S be bounded and take U = A<sub>0</sub>. Some open V has V·S ⊂ A<sub>0</sub>, and g<sup>n</sup> lies in V for large n, so g<sup>n</sup> S ⊂ A<sub>0</sub>. Conversely, let S ⊂ g<sup>−n</sup>A<sub>0</sub>. By part 2 of the same proposition, a power h = g<sup>k</sup> lies in A<sub>0</sub>, and the sets h<sup>m</sup> A<sub>0</sub> form a basis of neighbourhoods of 0. Given U, choose m with h<sup>m</sup> A<sub>0</sub> ⊂ U. The set V = g<sup>km+n</sup>A<sub>0</sub> is open, because multiplication by a unit is a homeomorphism, and V·S ⊂ h<sup>m</sup> A<sub>0</sub> ⊂ U. These steps are our own; the text leaves them as an exercise. The work is part 2.
+
+**Paper or page:** [Definition 2.2.3 and Proposition 2.2.6](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “A subset S ⊂ A is bounded if and only if S ⊂ g<sup>−n</sup>A<sub>0</sub> for some n.”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+- [P. Scholze and J. Weinstein, Berkeley Lectures on p-adic Geometry, Princeton University Press, 2020](https://doi.org/10.23943/princeton/9780691202082.001.0001)
+
+### Power-bounded elements form a ring because they are the union of the rings of definition
+
+**Remember:** An element is power-bounded when it can join a ring of definition.
+
+*True by definition.* MSC 13J99 (Topological rings and modules), 14G22. arXiv math.AC, math.AG. Level 3: graduate.
+
+**Definition.** Let A be a Huber ring: a topological ring with an open subring A<sub>0</sub>, called a ring of definition, whose topology is given by the powers of a finitely generated ideal. An element x of A is power-bounded if the set {x<sup>n</sup> : n ≥ 0} of its powers is bounded: for each open neighbourhood U of 0 there is an open neighbourhood V of 0 with V·x<sup>n</sup> ⊂ U for all n. The set of power-bounded elements is written A°.
+
+**Problem.** For a Huber ring A, the set A° is a subring of A. It contains every ring of definition, and it is the union of all rings of definition. Any two rings of definition lie in a third one. For A = ℚ<sub>p</sub>⟨T⟩, the power series over ℚ<sub>p</sub> with coefficients that tend to 0, the ring A° is ℤ<sub>p</sub>⟨T⟩.
+
+**How the definition helps.** The definition does not show directly that a sum of two power-bounded elements is power-bounded. The union does: the two elements lie in two rings of definition, these lie in a third one, and the sum lies there too. A ring of definition A<sub>0</sub> is bounded, so each x in A<sub>0</sub> is power-bounded. If x is power-bounded, the ring A<sub>0</sub>\[x\] is still open and bounded. The work is the lemma that an open and bounded subring is a ring of definition (Lemma 2.2.4 of the same text, from Huber). The ring A° itself can be unbounded: for A = ℚ<sub>p</sub>\[T\]/T<sup>2</sup> it is ℤ<sub>p</sub> ⊕ ℚ<sub>p</sub> T (Example 2.2.9 of the same text).
+
+**Wikipedia:** [Power-bounded element](https://en.wikipedia.org/wiki/Power-bounded_element). It says: “An element a ∈ A is called power-bounded, if the set {a<sup>n</sup> ∣ n ∈ ℕ} is bounded.”
+
+**Paper or page:** [Definition 2.2.8 and Proposition 2.2.10](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “The ring A° is the filtered union of the rings of definition A<sub>0</sub> ⊂ A.”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+- [P. Scholze and J. Weinstein, Berkeley Lectures on p-adic Geometry, Princeton University Press, 2020](https://doi.org/10.23943/princeton/9780691202082.001.0001)
+
+### Topologically nilpotent elements lie in every ring of integral elements
+
+**Remember:** Open catches a power; integrally closed catches the root.
+
+*True by definition.* MSC 13J99 (Topological rings and modules), 13B22, 14G22. arXiv math.AC, math.AG. Level 3: graduate.
+
+**Definition.** An element f of a topological ring A is topologically nilpotent if its powers f<sup>n</sup> tend to 0: every open neighbourhood of 0 contains f<sup>n</sup> for all large n. The set of these elements is written A°°. In the field ℚ<sub>p</sub> of p-adic numbers, the topologically nilpotent elements are the elements of absolute value less than 1, so they form the ideal pℤ<sub>p</sub> of ℤ<sub>p</sub>.
+
+**Problem.** Let A be a Huber ring and A<sup>+</sup> a ring of integral elements of A: an open subring that is integrally closed in A and consists of power-bounded elements. Then every topologically nilpotent element of A lies in A<sup>+</sup>. So A°° ⊂ A<sup>+</sup> ⊂ A° for every choice of A<sup>+</sup>, where A° is the ring of power-bounded elements.
+
+**How the definition helps.** The two conditions on A<sup>+</sup> give one step each. Let f be topologically nilpotent. The subring A<sup>+</sup> is an open neighbourhood of 0, so f<sup>n</sup> lies in A<sup>+</sup> for some n. Then f is a root of the monic polynomial X<sup>n</sup> − f<sup>n</sup>, whose coefficients lie in A<sup>+</sup>. Since A<sup>+</sup> is integrally closed in A, f lies in A<sup>+</sup>. No hard step is left. The inclusion fits the role of A<sup>+</sup>: on a complete Huber pair, A<sup>+</sup> is the set of f with \|f(x)\| ≤ 1 at every point x of the adic spectrum (Proposition 2.3.10 of the same text), and a topologically nilpotent f has \|f(x)\| &lt; 1 at every point, by continuity (our own remark).
+
+**Paper or page:** [Definition 2.2.12 and the remark after it](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “if f ∈ A is topologically nilpotent, then f<sup>n</sup> ∈ A<sup>+</sup> for some n as A<sup>+</sup> is open, but then also f ∈ A<sup>+</sup> as A<sup>+</sup> is integrally closed.”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+- [P. Scholze and J. Weinstein, Berkeley Lectures on p-adic Geometry, Princeton University Press, 2020](https://doi.org/10.23943/princeton/9780691202082.001.0001)
 
 ### Defining differentials through derivations gives their transitivity sequence at once
 
@@ -34555,6 +34899,136 @@ $$x + y = z$”
 
 **Sources:** none listed.
 
+### A closed subset of a product of intervals makes the Berkovich spectrum compact and Hausdorff
+
+**Remember:** Bounded multiplicative seminorms sit in a product of closed intervals.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 46J20, 54D30. arXiv math.AG, math.FA. Level 3: graduate.
+
+**Definition.** Let R be a seminormed ring: a commutative ring with a unit and a map \|·\|<sub>R</sub> to the real numbers ≥ 0 with \|0\|<sub>R</sub> = 0, \|−1\|<sub>R</sub> ≤ 1, \|xy\|<sub>R</sub> ≤ \|x\|<sub>R</sub> \|y\|<sub>R</sub> and \|x + y\|<sub>R</sub> ≤ \|x\|<sub>R</sub> + \|y\|<sub>R</sub>. The Berkovich spectrum ℳ(R) is the set of maps ‖·‖ : R → ℝ<sub>≥0</sub> with ‖0‖ = 0, ‖1‖ = 1, ‖xy‖ = ‖x‖‖y‖ and ‖x + y‖ ≤ ‖x‖ + ‖y‖ that are bounded by the seminorm: ‖r‖ ≤ \|r\|<sub>R</sub>. Its topology is that of a subspace of the product of the closed intervals \[0, \|r\|<sub>R</sub>\], one for each r in R.
+
+**Problem.** For every seminormed ring R, the Berkovich spectrum ℳ(R) is a compact Hausdorff space.
+
+**How the definition helps.** The product of the closed intervals \[0, \|r\|<sub>R</sub>\] is compact and Hausdorff by Tychonoff's theorem. Each condition in the definition is an equation or a weak inequality between at most three coordinates, so it gives a closed subset (our own step). A closed subset of a compact Hausdorff space is compact and Hausdorff. The definition gives no reason for the spectrum to have a point. The work moves there: Theorem 2.14 of the paper shows that ℳ(R) is not empty when \|1\|<sub>R</sub> = 1. Its proof passes to a quotient field and chooses a minimal seminorm on it.
+
+**Paper or page:** [Berkovich Motives, Definition 2.13](https://arxiv.org/abs/2412.03382). It says: “By its definition, ℳ(R) is a compact Hausdorff space.”
+
+**Sources:**
+
+- [V. G. Berkovich, Spectral Theory and Analytic Geometry over Non-Archimedean Fields, Mathematical Surveys and Monographs 33, American Mathematical Society, 1990](https://doi.org/10.1090/surv/033)
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### A finite intersection of rational subsets is rational: multiply the generators
+
+**Remember:** Multiply the numerators, and multiply the denominators.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 13A18. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let X = Spa(A, A<sup>+</sup>) be the adic spectrum of a Huber pair: its points x are the continuous valuations f ↦ \|f(x)\| on the topological ring A that are at most 1 on the subring A<sup>+</sup>. Let s be an element of A and T a finite subset of A such that the ideal T·A generated by T is open in A. The rational subset U(T/s) is the set of points x of X with \|t(x)\| ≤ \|s(x)\| ≠ 0 for all t in T.
+
+**Problem.** The intersection of two rational subsets of Spa(A, A<sup>+</sup>) is a rational subset. If the two subsets are given by (T, s) and (T′, s′), then their intersection is the set where \|tt′\|, \|ts′\| and \|st′\| are at most \|ss′\| ≠ 0, for all t in T and t′ in T′.
+
+**How the definition helps.** The definition uses only inequalities between absolute values, and absolute values are multiplicative. So the conditions \|t\| ≤ \|s\| ≠ 0 and \|t′\| ≤ \|s′\| ≠ 0 together say the same as the conditions on the products. One point needs care: the new finite set must generate an open ideal. The ideals T·A and T′·A both contain an ideal of definition I, so the products tt′ generate an ideal that contains I<sup>2</sup>, and this ideal is open. The work lies in the next theorem of the text, from Huber: a rational subset is the adic spectrum of a complete Huber pair that has a universal property.
+
+**Paper or page:** [Definition 3.1.1 and Proposition 3.1.2](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “The intersection of finitely many rational subsets is again rational.”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+- [R. Huber, A generalization of formal schemes and rigid analytic varieties, Math. Z. 217 (1994)](https://doi.org/10.1007/BF02571959)
+
+### A function on a complete Huber pair is a unit exactly when it vanishes at no point
+
+**Remember:** No zero on Spa means a unit, as on Spec.
+
+*Makes the theorem clean to state or prove.* MSC 14G22 (Rigid analytic geometry), 13A18. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let (A, A<sup>+</sup>) be a Huber pair: a Huber ring A with an open, integrally closed subring A<sup>+</sup> of power-bounded elements. A continuous valuation on A is a map a ↦ \|a\| from A to Γ ∪ {0}, for a totally ordered abelian group Γ, with \|ab\| = \|a\|\|b\|, \|a+b\| ≤ max(\|a\|, \|b\|), \|0\| = 0, \|1\| = 1, and with the set {a : \|a\| &lt; γ} open for each γ in the image; two such maps are equivalent if they order the elements of A in the same way. The adic spectrum Spa(A, A<sup>+</sup>) is the set of equivalence classes of continuous valuations with \|f\| ≤ 1 for all f in A<sup>+</sup>, with the topology generated by the sets {x : \|f(x)\| ≤ \|g(x)\| ≠ 0} for f and g in A.
+
+**Problem.** Let (A, A<sup>+</sup>) be a complete Huber pair. If A is not the zero ring, then Spa(A, A<sup>+</sup>) is not empty. An element f of A is invertible if and only if \|f(x)\| ≠ 0 at every point x of Spa(A, A<sup>+</sup>).
+
+**How the definition helps.** A point x gives each element f a value \|f(x)\|, so the phrase that f vanishes at no point has a meaning, as it does for the prime ideals of a ring. The second claim follows from the first. Let f be not invertible. Then 1 is not in the closure of the ideal (f): otherwise fg − 1 is topologically nilpotent for some g, and then fg is invertible. So the separated completion of A/f is not zero. A point of its adic spectrum gives a point of Spa(A, A<sup>+</sup>) where f vanishes. The work is the first claim, that a nonzero complete Huber pair has a continuous valuation. The text cites Huber's Proposition 3.6 for it.
+
+**Paper or page:** [Definition 2.3.2 and Proposition 2.3.10](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “An element f ∈ A is invertible if and only if for all x ∈ X, \|f(x)\| ≠ 0.”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+
+### A ring of integral elements is the set of functions bounded by 1 on its adic spectrum
+
+**Remember:** A<sup>+</sup> records which inequalities \|f\| ≤ 1 hold at every point.
+
+*Makes the theorem clean to state or prove.* MSC 14G22 (Rigid analytic geometry), 13A18, 13B22. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let A be a Huber ring: a topological ring with an open subring whose topology is given by the powers of a finitely generated ideal. A ring of integral elements of A is a subring A<sup>+</sup> that is open, is integrally closed in A, and lies in the ring A° of power-bounded elements (elements whose powers form a bounded set); the pair (A, A<sup>+</sup>) is then called a Huber pair. Its adic spectrum Spa(A, A<sup>+</sup>) is the set of equivalence classes of continuous valuations x on A with \|f(x)\| ≤ 1 for all f in A<sup>+</sup>.
+
+**Problem.** Let (A, A<sup>+</sup>) be a complete Huber pair and X = Spa(A, A<sup>+</sup>). Then A<sup>+</sup> is the set of all f in A with \|f(x)\| ≤ 1 for every point x of X. So the set X of valuations determines A<sup>+</sup>, and two different rings of integral elements of A have different adic spectra.
+
+**How the definition helps.** The definition asks for properties that a set of the form {f : \|f(x)\| ≤ 1 for all x in X} has, so such an equality can hold. Such a set is a subring, by the rules \|fg\| = \|f\|\|g\| and \|f+g\| ≤ max(\|f\|, \|g\|). It is integrally closed: if f<sup>n</sup> + a<sub>1</sub> f<sup>n−1</sup> + … + a<sub>n</sub> = 0 and every \|a<sub>i</sub>(x)\| ≤ 1, then \|f(x)\| &gt; 1 is impossible, because f<sup>n</sup> would be the largest term (our own check). The work is the converse, which the text cites from Huber's Lemma 3.3: an element with \|f(x)\| ≤ 1 at every point lies in A<sup>+</sup>. Proposition 3.3.1 of the same text turns this into a bijection between rings of integral elements and the sets of continuous valuations cut out by conditions \|f\| ≤ 1 for f in A°.
+
+**Paper or page:** [Definition 2.2.12 and Proposition 2.3.10](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “One has A<sup>+</sup> = {f ∈ A \| \|f(x)\| ≤ 1, for all x ∈ X}.”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+
+### A Tate ring is a ring of definition with one topologically nilpotent element inverted
+
+**Remember:** One small unit gives the topology, and its inverse gives the ring.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 13J99, 46J05. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A Huber ring is a topological ring A with an open subring A<sub>0</sub>, called a ring of definition, whose topology is given by the powers of a finitely generated ideal. A Tate ring is a Huber ring that contains a topologically nilpotent unit: an invertible element g whose powers g<sup>n</sup> tend to 0. For example, ℚ<sub>p</sub> and ℚ<sub>p</sub>⟨T⟩ are Tate rings with g = p, but ℤ<sub>p</sub> and ℤ<sub>p</sub>\[\[T\]\] are not.
+
+**Problem.** Let A be a Tate ring with a topologically nilpotent unit g, and let A<sub>0</sub> be any ring of definition of A. Then g<sup>n</sup> lies in A<sub>0</sub> for some n. For such n, the powers of g<sup>n</sup> A<sub>0</sub> form a basis of neighbourhoods of 0 in A<sub>0</sub>, and A = A<sub>0</sub>\[1/g<sup>n</sup>\]. So one element generates an ideal of definition, and A arises from A<sub>0</sub> when that element is inverted.
+
+**How the definition helps.** The unit g gives both facts in a few lines. For x in A, the products g<sup>n</sup> x tend to 0 and A<sub>0</sub> is open, so they lie in A<sub>0</sub> for large n. Thus x lies in A<sub>0</sub>\[1/g\]. Next, replace g by a power that lies in an ideal of definition I. Multiplication by 1/g is continuous, so gA<sub>0</sub> is open and contains some I<sup>m</sup>. Then g<sup>m</sup> A<sub>0</sub> ⊂ I<sup>m</sup> ⊂ gA<sub>0</sub>, so g and I give the same topology. So in a Tate ring no ideal has to be chosen: one element gives the topology. The proof uses only the definition, and later results rest on it, for example that every map out of a Tate ring is adic (Lemma 5.1.2 of the same text).
+
+**Paper or page:** [Definition 2.2.5 and Proposition 2.2.6](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “there exists n large enough so that g<sup>n</sup> ∈ A<sub>0</sub>, and then A<sub>0</sub> is g<sup>n</sup>-adic. Furthermore A = A<sub>0</sub>\[(g<sup>n</sup>)<sup>−1</sup>\].”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+- [P. Scholze and J. Weinstein, Berkeley Lectures on p-adic Geometry, Princeton University Press, 2020](https://doi.org/10.23943/princeton/9780691202082.001.0001)
+
+### A uniform separated Tate ring has no nilpotent elements
+
+**Remember:** A nilpotent element stays power-bounded under every division by g.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 13J99, 46J05. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let A be a Huber ring: a topological ring with an open subring whose topology is given by the powers of a finitely generated ideal. An element x of A is power-bounded if for each open neighbourhood U of 0 there is an open neighbourhood V of 0 with V·x<sup>n</sup> ⊂ U for all n ≥ 0. The ring A is uniform if the subring A° of power-bounded elements is bounded, that is, for each U some V has V·A° ⊂ U.
+
+**Problem.** Let A be a uniform Huber ring that is separated (Hausdorff) and Tate, which means that A has a unit g whose powers tend to 0. Then A is reduced: its only nilpotent element is 0. The ring ℚ<sub>p</sub>\[T\]/T<sup>2</sup> with the p-adic topology is not uniform, because its power-bounded elements form the unbounded ring ℤ<sub>p</sub> ⊕ ℚ<sub>p</sub> T.
+
+**How the definition helps.** Let x be nilpotent. Then g<sup>−n</sup>x is nilpotent for every n. A nilpotent element has only finitely many distinct powers, so it is power-bounded. Hence g<sup>−n</sup>x lies in A°, and x lies in g<sup>n</sup> A° for all n. Because A° is bounded, it is a ring of definition, and it carries the g-adic topology. Because A is separated, the sets g<sup>n</sup> A° meet only in 0, so x = 0. A stronger fact needs real work. For an analytic Huber pair with A uniform, Theorem 5.2.1 of the same text, from Berkovich, says that A maps homeomorphically onto its image in the product of the completed residue fields K(x) of the points x of its adic spectrum.
+
+**Paper or page:** [Definition 2.2.11 and the remark after it](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “We remark that if A is separated, Tate, and uniform, then A is reduced.”
+
+**Sources:**
+
+- [P. Scholze and J. Weinstein, Berkeley Lectures on p-adic Geometry, Princeton University Press, 2020](https://doi.org/10.23943/princeton/9780691202082.001.0001)
+
+### Along an adic map of Huber pairs, the preimage of a rational subset is rational
+
+**Remember:** Open ideals stay open, so rational stays rational.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 13J99. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A Huber ring is a topological ring A with an open subring A<sub>0</sub>, called a ring of definition, and a finitely generated ideal I of A<sub>0</sub>, called an ideal of definition, whose powers form a basis of open neighbourhoods of 0. A continuous homomorphism f : A → B of Huber rings is adic if, for rings of definition A<sub>0</sub> and B<sub>0</sub> with f(A<sub>0</sub>) ⊂ B<sub>0</sub> and an ideal of definition I of A<sub>0</sub>, the ideal of B<sub>0</sub> generated by f(I) is an ideal of definition. If this holds for one choice of A<sub>0</sub>, B<sub>0</sub> and I, it holds for every choice.
+
+**Problem.** Let (A, A<sup>+</sup>) → (B, B<sup>+</sup>) be an adic map of Huber pairs. Then the preimage of each rational subset of Spa(A, A<sup>+</sup>) under the map Spa(B, B<sup>+</sup>) → Spa(A, A<sup>+</sup>) is a rational subset of Spa(B, B<sup>+</sup>). A rational subset is a set {x : \|t(x)\| ≤ \|s(x)\| ≠ 0 for all t in T} for a finite set T that generates an open ideal.
+
+**How the definition helps.** The definition makes open ideals stay open. The preimage of the set given by T and s is the set given by f(T) and f(s), because \|a(y)\| for a in A is \|f(a)(y)\|. It remains to check that f(T) generates an open ideal of B. The ideal T·A contains an ideal of definition I. Because f is adic, f(I) generates an ideal of definition of B<sub>0</sub>, which is open, and the ideal generated by f(T) contains it. The claim fails for ℤ<sub>p</sub> → ℤ<sub>p</sub>\[\[T\]\], which is not adic. The preimage of the rational subset {p ≠ 0} of Spa ℤ<sub>p</sub> is the open unit disc, which is not quasi-compact, while rational subsets are quasi-compact (our own combination of statements of the text).
+
+**Paper or page:** [Definition 5.1.1 and Proposition 5.1.5](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “If (A, A<sup>+</sup>) → (B, B<sup>+</sup>) is adic, then pullback along the associated map of topological spaces Spa(B, B<sup>+</sup>) → Spa(A, A<sup>+</sup>) preserves rational subsets.”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+- [P. Scholze and J. Weinstein, Berkeley Lectures on p-adic Geometry, Princeton University Press, 2020](https://doi.org/10.23943/princeton/9780691202082.001.0001)
+
 ### Berkovich spectra give p-adic analytic spaces that are locally connected
 
 **Remember:** A Berkovich point measures the size of functions, not just where they vanish.
@@ -34572,6 +35046,121 @@ $$x + y = z$”
 **Sources:**
 
 - [Vladimir G. Berkovich, Spectral Theory and Analytic Geometry over Non-Archimedean Fields, Mathematical Surveys and Monographs 33, American Mathematical Society (1990)](https://doi.org/10.1090/surv/033)
+
+### Coefficients that tend to 0 allow Weierstrass division, so Tate algebras are noetherian
+
+**Remember:** Coefficients that tend to 0 leave a last largest term to divide by.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14G22 (Rigid analytic geometry), 12J27, 13J05. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let K be a field that is complete for a nontrivial nonarchimedean absolute value, such as the field ℚ<sub>p</sub> of p-adic numbers. The Tate algebra T<sub>n</sub> = K⟨ξ<sub>1</sub>, …, ξ<sub>n</sub>⟩ is the ring of formal power series ∑ a<sub>α</sub>ξ<sup>α</sup> in n variables with coefficients in K such that \|a<sub>α</sub>\| tends to 0 as the degree of the monomial ξ<sup>α</sup> grows. These are the power series that converge on the closed unit polydisc, and the Gauss norm of such a series is its largest \|a<sub>α</sub>\|.
+
+**Problem.** The Tate algebra T<sub>n</sub> is a noetherian unique factorization domain of Krull dimension n. So every ideal of T<sub>n</sub> is finitely generated, and every ideal of the Tate algebra K⟨ξ⟩ in one variable is generated by one element.
+
+**How the definition helps.** Because the coefficients tend to 0, a nonzero series has a largest coefficient, and only finitely many coefficients are that large. After a change of variables, a series g is distinguished in ξ<sub>n</sub>: as a series in ξ<sub>n</sub> over T<sub>n−1</sub>, its coefficient of ξ<sub>n</sub><sup>s</sup> is a unit with the Gauss norm of g, and later coefficients are smaller. Weierstrass division by g then makes T<sub>n</sub>/(g) a finite T<sub>n−1</sub>-module, and induction on n gives the noetherian property. In one variable, each series is a unit times a polynomial, so each ideal is principal. These summaries are our own; the work is Weierstrass division. On the open disc this fails: the factors of log(1+T) give a strictly increasing chain of principal ideals (our own).
+
+**Wikipedia:** [Restricted power series](https://en.wikipedia.org/wiki/Restricted_power_series), [Weierstrass preparation theorem](https://en.wikipedia.org/wiki/Weierstrass_preparation_theorem). It says: “As consequence of the division, preparation theorems and Noether normalization, T<sub>n</sub> is a Noetherian unique factorization domain of Krull dimension n.”
+
+**Paper or page:** [Example 3.1.9](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “But ℂ<sub>p</sub>⟨T<sub>1</sub>, …, T<sub>n</sub>⟩ is noetherian, so case 3 applies.”
+
+**Sources:**
+
+- [J. Tate, Rigid analytic spaces, Invent. Math. 12 (1971)](https://doi.org/10.1007/BF01403307)
+- [S. Bosch, U. Güntzer and R. Remmert, Non-Archimedean Analysis, Grundlehren der mathematischen Wissenschaften 261, Springer, 1984](https://doi.org/10.1007/978-3-642-52229-1)
+
+### Completing a Huber pair does not change its adic spectrum
+
+**Remember:** A continuous valuation cannot tell a ring from its completion.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14G22 (Rigid analytic geometry), 13J10, 13A18. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** Let (A, A<sup>+</sup>) be a Huber pair, and let A<sub>0</sub> be a ring of definition of A: an open subring whose topology is given by the powers of a finitely generated ideal I. The completion of A is Â = Â<sub>0</sub> ⊗ A, with the tensor product over A<sub>0</sub>, where Â<sub>0</sub> is the inverse limit of the rings A<sub>0</sub>/I<sup>n</sup>. The completion of the pair is (Â, Â<sup>+</sup>), where Â<sup>+</sup> is the closure of the image of A<sup>+</sup> in Â.
+
+**Problem.** For every Huber pair (A, A<sup>+</sup>), the natural map from Spa(Â, Â<sup>+</sup>) to Spa(A, A<sup>+</sup>) is a homeomorphism. This map restricts a continuous valuation on Â to A. So a Huber pair and its completion have the same points and the same open sets.
+
+**How the definition helps.** Completion adds only limits of elements of A, and a continuous valuation is fixed by its values on a dense subring. So the restriction map from Spa(Â, Â<sup>+</sup>) to Spa(A, A<sup>+</sup>) is one-to-one (our own check, using that the sets {\|a\| &lt; γ} are open). The real work is that every point of Spa(A, A<sup>+</sup>) extends to Â and that the open sets match. The text cites Huber's Proposition 3.9 for the whole statement. The text does not define Â<sup>+</sup>; we take the closure of the image of A<sup>+</sup>, the usual convention (our own reading). The result is used at once: it shows that a rational subset is the adic spectrum of its ring of functions (Theorem 3.1.3 of the same text).
+
+**Paper or page:** [Proposition 2.3.9](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “Then the natural map is a homeomorphism Spa(Â, Â<sup>+</sup>) ≅ Spa(A, A<sup>+</sup>).”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+
+### Linear factors fix a point of the Berkovich line by the sizes of T − a, which gives four types of points
+
+**Remember:** A point of the line is a nested family of discs, and the type says how the family ends.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 32P05, 12J25. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let C be an algebraically closed field that is complete for a nontrivial nonarchimedean absolute value. The Berkovich affine line over C is the set of multiplicative seminorms on the polynomial ring C\[T\] that extend the absolute value of C. Its topology is the weakest one for which x ↦ ‖f‖<sub>x</sub> is continuous for every polynomial f. Each a in C gives the point f ↦ \|f(a)\|. The points with ‖T‖<sub>x</sub> ≤ 1 form the closed unit disc, which is the Berkovich spectrum of the Tate algebra C⟨T⟩<sub>1</sub>.
+
+**Problem.** A point x of the closed unit disc is determined by the numbers x<sub>a</sub> = ‖T − a‖<sub>x</sub> for a in C with \|a\| ≤ 1. The points have four types. Type 1: some x<sub>a</sub> is 0. Type 2: the smallest x<sub>a</sub> is positive and is the absolute value of an element of C. Type 3: the smallest x<sub>a</sub> is positive and is not such a value. Type 4: no x<sub>a</sub> is smallest. The closed unit disc is an inverse limit of finite trees.
+
+**How the definition helps.** C is algebraically closed, so every polynomial is a constant times a product of factors T − a. A multiplicative seminorm is therefore fixed by its values on these factors. The ultrametric inequality limits the values: x<sub>a</sub> ≤ max(x<sub>b</sub>, \|a − b\|) and \|a − b\| ≤ max(x<sub>a</sub>, x<sub>b</sub>). For finitely many a these inequalities give a finite tree, and the disc is the inverse limit. A point is thus a nested family of discs with centre a and radius x<sub>a</sub>, and the type says how the family ends (our own picture). That the disc is the spectrum of C⟨T⟩<sub>1</sub> is our own check. The work is to show that every solution of the inequalities comes from a point, and to find the residue field of each type.
+
+**Wikipedia:** [Berkovich space](https://en.wikipedia.org/wiki/Berkovich_space). It says: “the n-dimensional Berkovich affine space over k, denoted 𝔸ⁿ<sub>k</sub>, is the set of multiplicative seminorms on k\[x<sub>1</sub>, …, x<sub>n</sub>\] extending the norm on k.”
+
+**Paper or page:** [Berkovich Motives, Section 2.4](https://arxiv.org/abs/2412.03382). It says: “any point is determined by the collection of norms ‖T − a‖ with a ∈ C.”
+
+**Sources:**
+
+- [V. G. Berkovich, Spectral Theory and Analytic Geometry over Non-Archimedean Fields, Mathematical Surveys and Monographs 33, American Mathematical Society, 1990](https://doi.org/10.1090/surv/033)
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### Maps between affinoid adic spaces are maps of complete Huber pairs in the other direction
+
+**Remember:** A ringed space with a valuation at every point.
+
+*Makes the theorem clean to state or prove.* MSC 14G22 (Rigid analytic geometry), 14A15. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Consider triples of a topological space X, a sheaf 𝒪<sub>X</sub> of topological rings on X, and for each point x an equivalence class of continuous valuations on the stalk of 𝒪<sub>X</sub> at x. A morphism of triples is a continuous map of spaces with a continuous map of the sheaves of rings that is compatible with the valuations at each point. An adic space is a triple with an open cover by triples isomorphic to Spa(A, A<sup>+</sup>), the adic spectrum of a sheafy Huber pair (one whose structure presheaf is a sheaf) with its structure sheaf and its valuations.
+
+**Problem.** The functor (A, A<sup>+</sup>) ↦ Spa(A, A<sup>+</sup>) from sheafy complete Huber pairs to adic spaces is fully faithful. So the morphisms of adic spaces from Spa(B, B<sup>+</sup>) to Spa(A, A<sup>+</sup>) are the same as the continuous ring homomorphisms A → B that map A<sup>+</sup> into B<sup>+</sup>.
+
+**How the definition helps.** The valuations in a triple do the job that the word local does for locally ringed spaces. A morphism of triples gives a continuous ring homomorphism A → B on global sections. Compatibility with the valuations makes the map of spaces the one that this homomorphism induces. The homomorphism sends A<sup>+</sup> into B<sup>+</sup>, because A<sup>+</sup> is the set of functions with absolute value at most 1 at all points (our own sketch). The work is to show that the map of sheaves is the induced one too; the text cites Huber's Proposition 2.1. The sheaf condition matters: for a pair that is not sheafy, with the sheafified presheaf, the statement fails (appendix to lecture 3 of the same text).
+
+**Paper or page:** [Definition 3.2.1 and Proposition 3.2.2](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “The functor (A, A<sup>+</sup>) ↦ Spa(A, A<sup>+</sup>) from sheafy complete Huber pairs to adic spaces is fully faithful.”
+
+**Sources:**
+
+- [R. Huber, A generalization of formal schemes and rigid analytic varieties, Math. Z. 217 (1994)](https://doi.org/10.1007/BF02571959)
+
+### Maps out of the free uniform Banach algebra on T with \|T\| ≤ 1 are the elements of norm at most 1
+
+**Remember:** A map out of the ring of the unit ball picks one element of size at most 1.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 46J05, 32P05. arXiv math.AG. Level 3: graduate.
+
+**Definition.** For a Banach ring A, the closed unit ball over A is given by the ring A⟨T⟩<sub>1</sub>, the free uniform Banach A-algebra on one element T with \|T\| ≤ 1. To build it, give the polynomial ring A\[T\] the norm \|∑ a<sub>i</sub> T<sup>i</sup>\| = ∑ \|a<sub>i</sub>\|<sub>A</sub>. Then take the uniform completion: complete for the seminorm x ↦ lim \|x<sup>n</sup>\|<sup>1/n</sup>. A Banach ring is uniform when its norm is the supremum over its Berkovich spectrum. By Proposition 2.21, this holds exactly when \|x<sup>n</sup>\| = \|x\|<sup>n</sup> for all x and all n ≥ 1.
+
+**Problem.** Let B be a uniform Banach ring with a map A → B of Banach rings. The maps of Banach A-algebras A⟨T⟩<sub>1</sub> → B correspond one to one to the elements b of B with \|b\|<sub>B</sub> ≤ 1: the map sends T to b. The bound is needed, because there is no free seminormed A-algebra on an element whose size has no bound.
+
+**How the definition helps.** The correspondence is what 'free' means, so it holds by the definition once the ring is built. The check has two steps (our own details). First, the map ∑ a<sub>i</sub> T<sup>i</sup> ↦ ∑ a<sub>i</sub> b<sup>i</sup> does not increase the norm ∑ \|a<sub>i</sub>\|<sub>A</sub>, by the triangle inequality and \|b<sup>i</sup>\|<sub>B</sub> ≤ 1. Second, a map from a Banach ring to a uniform Banach ring does not increase lim \|x<sup>n</sup>\|<sup>1/n</sup>, so it extends to the uniform completion. The paper uses A⟨T⟩<sub>1</sub> to define ball-invariant sheaves, which take the same value on A and on A⟨T⟩<sub>1</sub>. The work is in the uniform completion: Proposition 2.21 shows that the completed ring is uniform. The remark on the bound is from Section 2.1 of the paper.
+
+**Paper or page:** [Berkovich Motives, Definition 5.1](https://arxiv.org/abs/2412.03382). It says: “Here A⟨T⟩<sub>1</sub> is the free uniform Banach A-algebra on a variable T with \|T\| ≤ 1.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### One open adic subring makes discrete rings, adic rings and Banach algebras all Huber rings
+
+**Remember:** The adic topology is asked of an open subring, not of the whole ring.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 13J99. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A Huber ring is a topological ring A (a ring with a topology in which addition and multiplication are continuous) that has an open subring A<sub>0</sub> and a finitely generated ideal I of A<sub>0</sub> such that the powers I<sup>n</sup>, for n ≥ 0, form a basis of open neighbourhoods of 0. Such a subring A<sub>0</sub> is called a ring of definition, and I is called an ideal of definition. Neither A<sub>0</sub> nor A has to be complete.
+
+**Problem.** Three kinds of rings are Huber rings: every ring with the discrete topology, every ring with the I-adic topology for a finitely generated ideal I, and every Banach algebra over a nonarchimedean field. So the rings behind schemes, formal schemes and rigid spaces are rings of one kind.
+
+**How the definition helps.** The definition asks for an adic topology only on one open subring, so each case needs one choice. For a discrete ring, take A<sub>0</sub> = A and I = 0. For a ring with the I-adic topology, take A<sub>0</sub> = A. For a Banach algebra, take A<sub>0</sub> to be the unit ball and I = gA<sub>0</sub>, where g is a nonzero element of the field with \|g\| &lt; 1. The work comes later. The text sets as its goal that formal schemes and rigid spaces become full subcategories of adic spaces, but it states only that Spa is fully faithful on sheafy complete Huber pairs (Proposition 3.2.2, from Huber). The two embeddings are proved in Huber's 1994 paper (our own pointer).
+
+**Paper or page:** [Definition 2.2.1 and Example 2.2.2](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “We give three examples to indicate that adic spaces encompass schemes, formal schemes, and rigid spaces, respectively.”
+
+**Sources:**
+
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+- [R. Huber, A generalization of formal schemes and rigid analytic varieties, Math. Z. 217 (1994)](https://doi.org/10.1007/BF02571959)
 
 ### Restricting which covers count gives analytic geometry over the p-adic numbers
 
@@ -34591,6 +35180,119 @@ $$x + y = z$”
 
 - [John Tate, Rigid analytic spaces, Inventiones Mathematicae 12 (1971) 257–289](https://doi.org/10.1007/BF01403307)
 - [Brian Conrad, Several approaches to non-archimedean geometry, in: p-adic Geometry, University Lecture Series 45, AMS (2008)](https://math.stanford.edu/~conrad/papers/aws.pdf)
+
+### Sections with \|f\| ≤ 1 at every point form the integral structure presheaf, a sheaf when 𝒪<sub>X</sub> is
+
+**Remember:** A bound that is tested at each point glues for free.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 14F06. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let X = Spa(A, A<sup>+</sup>) be the adic spectrum of a Huber pair, with a ring of definition A<sub>0</sub> and an ideal of definition I. For a rational subset U = {x : \|t(x)\| ≤ \|s(x)\| ≠ 0 for all t in T}, the ring 𝒪<sub>X</sub>(U) is the completion of A\[1/s\] for the topology given by the powers of the ideal I·A<sub>0</sub>\[t/s : t ∈ T\], and 𝒪<sub>X</sub><sup>+</sup>(U) is the closure in it of the integral closure of the image of A<sup>+</sup>\[t/s : t ∈ T\] in A\[1/s\]. For an open set W, 𝒪<sub>X</sub>(W) and 𝒪<sub>X</sub><sup>+</sup>(W) are the inverse limits of these rings over the rational subsets U in W; 𝒪<sub>X</sub> is the structure presheaf and 𝒪<sub>X</sub><sup>+</sup> the integral structure presheaf.
+
+**Problem.** For every open subset U of X = Spa(A, A<sup>+</sup>), the ring 𝒪<sub>X</sub><sup>+</sup>(U) is the set of all f in 𝒪<sub>X</sub>(U) with \|f(x)\| ≤ 1 at every point x of U. So if the structure presheaf 𝒪<sub>X</sub> is a sheaf, then 𝒪<sub>X</sub><sup>+</sup> is a sheaf too.
+
+**How the definition helps.** The condition \|f(x)\| ≤ 1 is tested at one point at a time, so it passes to inverse limits and to gluing. Take sections of 𝒪<sub>X</sub><sup>+</sup> on the sets of an open cover that agree on the overlaps. If 𝒪<sub>X</sub> is a sheaf, they glue to one section f of 𝒪<sub>X</sub>, and \|f(x)\| ≤ 1 holds at each point because it holds on a set of the cover (our own wording). The formula needs a check only on rational subsets. There it is this fact: for a complete Huber pair (B, B<sup>+</sup>), the ring B<sup>+</sup> is the set of f with \|f\| ≤ 1 at all points of Spa(B, B<sup>+</sup>). This fact carries the work, and the text cites Huber for it (Proposition 2.3.10).
+
+**Paper or page:** [Definition 3.1.6 and Proposition 3.1.7](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “In particular 𝒪<sub>X</sub><sup>+</sup> is a sheaf if 𝒪<sub>X</sub> is.”
+
+**Sources:**
+
+- [R. Huber, A generalization of formal schemes and rigid analytic varieties, Math. Z. 217 (1994)](https://doi.org/10.1007/BF02571959)
+
+### Seminorms on the polynomial ring make Berkovich affine space Hausdorff and locally compact
+
+**Remember:** Affine space is a growing union of compact balls.
+
+*True by definition. Confidence: medium.* MSC 14G22 (Rigid analytic geometry), 32P05, 54D45. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let k be a field that is complete for a nonarchimedean absolute value, and let X be an affine variety over k with ring of functions A. The Berkovich analytification of X is the set of multiplicative seminorms on A that extend the absolute value of k, with the weakest topology for which x ↦ ‖f‖<sub>x</sub> is continuous for every f in A. For A = k\[x<sub>1</sub>, …, x<sub>n</sub>\] this is the Berkovich affine space of dimension n. A general variety is covered by affine pieces, and their analytifications are glued.
+
+**Problem.** The Berkovich affine space of dimension n over k is Hausdorff and locally compact, and it is not compact. It is the increasing union of the closed balls ‖x<sub>1</sub>‖ ≤ r, …, ‖x<sub>n</sub>‖ ≤ r. Each ball is the Berkovich spectrum of a ring of power series that converge on the ball.
+
+**How the definition helps.** If one copies the complex definition and uses the points of k<sup>n</sup>, the space is totally disconnected, because k is, and there is no good analytic theory. Berkovich's definition puts the space inside a product of copies of ℝ, one for each polynomial, so it is Hausdorff by the definition (our own step). On the ball where all ‖x<sub>i</sub>‖ ≤ r, each ‖f‖ is at most the sum of \|a\|·r<sup>d</sup> over the terms a·x<sup>I</sup> of f, where d is the degree of the term. So the ball is a closed subset of a product of closed intervals, and Tychonoff's theorem makes it compact (our own detail). Each point lies in an open set where all ‖x<sub>i</sub>‖ &lt; r, inside such a ball, so the space is locally compact. The function ‖x<sub>1</sub>‖ has no bound, so the space is not compact (our own). An affine variety gives the closed subset of seminorms that vanish on its equations, so it is Hausdorff and locally compact too (our own). The work that remains is the sheaf of analytic functions and the gluing of affine pieces, which Berkovich's book carries out.
+
+**Wikipedia:** [Berkovich space](https://en.wikipedia.org/wiki/Berkovich_space). It says: “This is not a Berkovich spectrum, but is an increasing union of the Berkovich spectra of rings of power series that converge in some ball (so it is locally compact).”
+
+**Sources:**
+
+- [V. G. Berkovich, Spectral Theory and Analytic Geometry over Non-Archimedean Fields, Mathematical Surveys and Monographs 33, American Mathematical Society, 1990](https://doi.org/10.1090/surv/033)
+
+### The Berkovich spectrum of ℤ joins all primes and the real place in one compact tree
+
+**Remember:** One branch for each prime, one for the real numbers, all meeting at the trivial norm.
+
+*Makes the theorem clean to state or prove.* MSC 14G22 (Rigid analytic geometry), 12J20, 54F50. arXiv math.NT, math.AG. Level 3: graduate.
+
+**Definition.** The Berkovich spectrum ℳ(ℤ) of the integers is the set of maps ‖·‖ : ℤ → ℝ<sub>≥0</sub> with ‖0‖ = 0, ‖1‖ = 1, ‖mn‖ = ‖m‖‖n‖ and ‖m + n‖ ≤ ‖m‖ + ‖n‖. Each such map is at most the usual absolute value. The topology is the weakest one for which the map ‖·‖ ↦ ‖n‖ is continuous for every integer n.
+
+**Problem.** ℳ(ℤ) is a compact space made of branches that meet at one point. For each prime p there is a branch of seminorms \|·\|<sub>p,ε</sub> with \|p\| = ε and 0 ≤ ε &lt; 1. For ε = 0 the seminorm is 0 on the multiples of p and 1 elsewhere. One more branch holds the powers \|·\|<sup>ε</sup> of the usual absolute value, 0 &lt; ε ≤ 1. All branches meet at the trivial norm, which is 1 on every nonzero integer. An open set that contains the trivial norm contains all but finitely many branches.
+
+**How the definition helps.** Ostrowski's theorem lists the points, so the content of the definition is the topology. On a branch, ‖n‖ is continuous in ε for each n. So a branch is a copy of an interval, and its end is the trivial norm, at ε → 1 for a prime and at ε → 0 for the usual absolute value (our own check). A basic open set around the trivial norm restricts ‖n‖ for finitely many n, and these n have only finitely many prime factors. So the set contains every other prime branch whole (our own). This is why infinitely many branches still give a compact space. The word tree is our own. The work is Ostrowski's theorem, extended to the seminorms that vanish on a prime ideal.
+
+**Wikipedia:** [Berkovich space](https://en.wikipedia.org/wiki/Berkovich_space), [Ostrowski's theorem](https://en.wikipedia.org/wiki/Ostrowski%27s_theorem). It says: “For each p (prime or infinity) we get a branch which is homeomorphic to a real interval, the branches meet at the point corresponding to the trivial valuation.”
+
+**Sources:**
+
+- [A. Ostrowski, Über einige Lösungen der Funktionalgleichung φ(x)·φ(y) = φ(xy), Acta Math. 41 (1916)](https://doi.org/10.1007/BF02422947)
+- [V. G. Berkovich, Spectral Theory and Analytic Geometry over Non-Archimedean Fields, Mathematical Surveys and Monographs 33, American Mathematical Society, 1990](https://doi.org/10.1090/surv/033)
+
+### The generic fibre of Spa ℤ<sub>p</sub>\[\[T\]\] is a union of closed discs that is not quasi-compact
+
+**Remember:** At each point the powers of T fall below p, but at no common rate.
+
+*Makes the theorem clean to state or prove.* MSC 14G22 (Rigid analytic geometry), 13J05. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Give the ring ℤ<sub>p</sub>\[\[T\]\] the topology in which the powers of the ideal (p, T) form a basis of neighbourhoods of 0. Its adic spectrum X = Spa(ℤ<sub>p</sub>\[\[T\]\], ℤ<sub>p</sub>\[\[T\]\]) is the space of continuous valuations x on ℤ<sub>p</sub>\[\[T\]\] with \|f(x)\| ≤ 1 for all f. The adic open unit disc over ℚ<sub>p</sub> is the open subset of X where \|p(x)\| ≠ 0; it is the generic fibre of X over Spa ℤ<sub>p</sub>, the preimage of the point of Spa ℤ<sub>p</sub> where p does not vanish.
+
+**Problem.** The adic open unit disc over ℚ<sub>p</sub> is the increasing union of the rational subsets {x : \|T<sup>n</sup>(x)\| ≤ \|p(x)\| ≠ 0} of X for n ≥ 1. The set for n is the closed disc Spa ℚ<sub>p</sub>⟨T, T<sup>n</sup>/p⟩, where \|T\| ≤ \|p\|<sup>1/n</sup>. The open unit disc is not quasi-compact, so it is not the adic spectrum of a Huber pair.
+
+**How the definition helps.** The adic definition makes the generic fibre an honest open subset, so a cover by rational subsets can be read off. The element T is topologically nilpotent in ℤ<sub>p</sub>\[\[T\]\] and valuations are continuous, so \|T<sup>n</sup>(x)\| tends to 0 at each point x. On the disc \|p(x)\| ≠ 0, so \|T<sup>n</sup>(x)\| ≤ \|p(x)\| for some n. The set for this n is rational, because the ideal (T<sup>n</sup>, p) is open. The work is a continuous surjective map κ from X without its one non-analytic point to \[0, ∞\], which compares \|T\| with \|p\| (Proposition 4.2.6 of the same text). The disc is the preimage of (0, ∞\], which is not compact, so the disc is not quasi-compact.
+
+**Paper or page:** [Section 4.2](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “It is not quasi-compact (otherwise its image under κ would lie in a compact interval), and in particular it is not affinoid.”
+
+**Sources:**
+
+- [P. Scholze and J. Weinstein, Berkeley Lectures on p-adic Geometry, Princeton University Press, 2020](https://doi.org/10.23943/princeton/9780691202082.001.0001)
+
+### The image of a pseudo-uniformizer is a pseudo-uniformizer, so every map out of a Tate ring is adic
+
+**Remember:** Units go to units, and small goes to small.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 13J99. arXiv math.AG, math.AC. Level 3: graduate.
+
+**Definition.** A Huber ring is a topological ring with an open subring, called a ring of definition, whose topology is given by the powers of a finitely generated ideal, called an ideal of definition. A pseudo-uniformizer of a Huber ring A is a unit ϖ of A that is topologically nilpotent: its powers ϖ<sup>n</sup> tend to 0. A Huber ring with a pseudo-uniformizer is called a Tate ring; for example, in ℚ<sub>p</sub> every nonzero element of pℤ<sub>p</sub> is a pseudo-uniformizer.
+
+**Problem.** Let A be a Tate ring and f : A → B a continuous ring homomorphism to a Huber ring B. Then f(ϖ) is a pseudo-uniformizer of B for each pseudo-uniformizer ϖ of A. So B is a Tate ring, and f is adic: for suitable rings of definition, f maps an ideal of definition of A to generators of an ideal of definition of B.
+
+**How the definition helps.** The definition uses only two properties, and a continuous ring homomorphism keeps both. It maps units to units. It maps a sequence that tends to 0 to a sequence that tends to 0. So f(ϖ) is a topologically nilpotent unit of B. The work is Proposition 2.2.6 of the same text: in a Tate ring, a power of a pseudo-uniformizer generates an ideal of definition of each ring of definition. Apply it to ϖ in A and to f(ϖ) in B. The claim fails when A has no such unit: the map ℤ<sub>p</sub> → ℤ<sub>p</sub>\[\[T\]\] is not adic (Remark 5.1.7 of the same text).
+
+**Paper or page:** [Definition 2.2.5 and Lemma 5.1.2](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “If A contains a topologically nilpotent unit ϖ, then f(ϖ) ∈ B is also a topologically nilpotent unit, and thus B is Tate as well.”
+
+**Sources:**
+
+- [P. Scholze and J. Weinstein, Berkeley Lectures on p-adic Geometry, Princeton University Press, 2020](https://doi.org/10.23943/princeton/9780691202082.001.0001)
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
+
+### The word spectral lets one say that every adic spectrum has the shape of a prime spectrum
+
+**Remember:** Spectral means: it has the shape of some Spec R.
+
+*Makes the theorem clean to state or prove.* MSC 14G22 (Rigid analytic geometry), 54B35. arXiv math.AG, math.GN. Level 3: graduate.
+
+**Definition.** A topological space is spectral if it has three properties. It is quasi-compact: every open cover has a finite subcover. It has a basis of quasi-compact open sets that is closed under finite intersections. It is sober: every irreducible closed subset is the closure of exactly one point.
+
+**Problem.** Let (A, A<sup>+</sup>) be a Huber pair: A is a topological ring with an open subring whose topology comes from the powers of a finitely generated ideal, and A<sup>+</sup> is an open, integrally closed subring of elements whose powers stay bounded. Its adic spectrum Spa(A, A<sup>+</sup>), the space of continuous valuations on A that are at most 1 on A<sup>+</sup>, is spectral (Huber). By Hochster's theorem a spectral space is homeomorphic to the prime spectrum Spec R of some commutative ring R, and also to an inverse limit of finite T<sub>0</sub> spaces. So each adic spectrum is, as a topological space, a prime spectrum, although its points are valuations and no ring R comes with it.
+
+**How the definition helps.** The word spectral packs three topological properties into one. So Huber's theorem takes one line to state, and the topological facts about prime spectra pass to adic spectra. For example, Spa(A, A<sup>+</sup>) is quasi-compact, and each irreducible closed subset has exactly one generic point (our own examples). The definition does not make the theorem easy to prove. The work is in Huber's proof that Spa(A, A<sup>+</sup>) has the three properties, and in Hochster's proof that the three properties are enough to build a ring R.
+
+**Wikipedia:** [Spectral space](https://en.wikipedia.org/wiki/Spectral_space). It says: “a spectral space is a topological space that is homeomorphic to the spectrum of a commutative ring”
+
+**Paper or page:** [Theorem 2.3.3](https://doi.org/10.23943/princeton/9780691202082.001.0001), [Definition 2.3.4](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “The topological space Spa(A, A<sup>+</sup>) is spectral.”
+
+**Sources:**
+
+- [M. Hochster, Prime ideal structure in commutative rings, Trans. Amer. Math. Soc. 142 (1969)](https://doi.org/10.1090/S0002-9947-1969-0251026-X)
+- [R. Huber, Continuous valuations, Math. Z. 212 (1993)](https://doi.org/10.1007/BF02571668)
 
 ### Finite covers detect Galois
 
@@ -37715,6 +38417,25 @@ $$”
 
 - [J. A. Howald, Multiplier ideals of monomial ideals (2001)](https://doi.org/10.1090/S0002-9947-01-02720-9)
 
+### A lifting rule for valuation rings makes every proper surjective map a v-cover
+
+**Remember:** A v-cover lifts every valuation ring, after the ring is enlarged.
+
+*True by definition.* MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 13F30. arXiv math.AG. Level 4: research.
+
+**Definition.** A valuation ring is a domain V such that, for each nonzero x in its fraction field, x or 1/x lies in V; a valuation ring W extends V when V ⊂ W and the maximal ideal of W meets V in the maximal ideal of V. A map f: X → Y of quasi-compact quasi-separated schemes is a v-cover if, for each valuation ring V and each map Spec V → Y, there are a valuation ring W that extends V and a map Spec W → X that lifts the given map. The v-topology is the Grothendieck topology with these covers.
+
+**Problem.** Every proper surjective map of quasi-compact quasi-separated schemes is a v-cover, and so is every faithfully flat map. More generally, every universally closed surjective map is a v-cover, for example the map X<sub>perf</sub> → X from the perfection of a scheme X of characteristic p.
+
+**How the definition helps.** The definition is a lifting rule for valuation rings, and the valuative criterion for universally closed maps is also a lifting rule. Let K be the fraction field of V. A surjective map has a point x of X over the image of Spec K. Take a field L over K that also receives the residue field of x, and a valuation ring W of L that extends V. The valuative criterion then lifts Spec W → Y to X after W is replaced by a valuation ring that extends W, and so extends V (our own argument). The flat case uses that flat maps lift generalizations (our own). Rydh first defined these maps by a condition on their underlying topology (universally subtrusive maps) and proved that it agrees with the lifting rule (our own summary, not quoted). The real work is two classical facts: the valuative criterion, and the fact that a valuation ring extends to every larger field.
+
+**Wikipedia:** [V-topology](https://en.wikipedia.org/wiki/V-topology). It says: “Examples of v-covers include faithfully flat maps, proper surjective maps.”
+
+**Sources:**
+
+- [D. Rydh, Submersions and effective descent of étale morphisms, Bull. Soc. Math. France 138 (2010), no. 2, 181–230](https://doi.org/10.24033/bsmf.2588)
+- [B. Bhatt and P. Scholze, Projectivity of the Witt vector affine Grassmannian, Invent. Math. 209 (2017), no. 2, 329–423](https://doi.org/10.1007/s00222-016-0710-4)
+
 ### A tameness condition removes the properness hypothesis for unramified cohomology
 
 **Remember:** On an open variety, forbid wild ramification at infinity.
@@ -37732,6 +38453,43 @@ $$”
 **Sources:**
 
 - [Shusuke Otabe, On the mod p unramified cohomology of varieties having universally trivial Chow group of zero-cycles, arXiv:2010.03808 (2022)](https://arxiv.org/abs/2010.03808v3)
+
+### Counting only finitary sheaves bounds the cohomological dimension by a space part plus a Galois part
+
+**Remember:** Dimension of the space plus dimension of the worst Galois group.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14G22, 12G10. arXiv math.AG. Level 4: research.
+
+**Definition.** Let X be a small arc-stack, a sheaf of anima on Banach rings for the arc-topology, whose covers are the maps that are surjective on Berkovich spectra; a sheaf of abelian groups over X is finitary if it commutes with filtered colimits of strictly totally disconnected Banach rings. The cohomological dimension d(X) is the cohomological dimension of the functor of sections M ↦ M(X) on finitary sheaves. So d(X) is the least d such that H<sup>i</sup>(X, M) = 0 for each i &gt; d and each finitary sheaf M in degree 0.
+
+**Problem.** Let A be an analytic Banach ring, which means that no residue field of A has the discrete norm, and let X = ℳ<sub>arc</sub>(A) be its arc-sheaf. Then d(X) is at most the sum of two numbers. The first is the cohomological dimension of the compact Hausdorff space ℳ(A). The second is the supremum, over the points x of ℳ(A), of the cohomological dimension of the absolute Galois group of the residue field K(x).
+
+**How the definition helps.** For a finitary sheaf, cohomology is computed in two steps, and the definition counts only such sheaves. Push M forward to the space ℳ(A); the stalk at x is M(K(x)) (Proposition 4.16). Because A is analytic, each K(x) is not discrete, so M(K(x)) is the continuous cohomology of the Galois group of K(x) with coefficients in M(C(x)), where C(x) is a completed algebraic closure (Proposition 4.15). For M in degree 0, M(C(x)) is in degree 0, since C(x) is strictly totally disconnected (Theorem 4.1). So the stalks lie in degrees up to the Galois bound, and the cohomology of the space adds at most its own dimension (our own account; the paper gives no proof). For example, the closed unit disc over an algebraically closed non-archimedean field has dimension at most 3: its spectrum is a tree, of dimension 1, and the Galois groups have dimension at most 2 (Lemma 5.3). The work is in the two propositions.
+
+**Paper or page:** [Berkovich Motives, Corollary 4.18](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Definition 4.17](https://arxiv.org/abs/2412.03382). It says: “d(X) is bounded by the sum of the cohomological dimension of the compact Hausdorff space ℳ(A), and the supremum over all x ∈ ℳ(A) of the cohomological dimension of G<sub>K(x)</sub>.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### For torsion sheaves, ball-invariant means the same value at every algebraically closed field
+
+**Remember:** An étale sheaf gives the same answer at every algebraically closed field over a point.
+
+*Makes the theorem clean to state or prove.* MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14F42, 14G22. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let M be a finitary arc-sheaf of complexes over a base X. That is, M is a sheaf on the Banach rings (complete normed rings) over X for the arc-topology, and it commutes with filtered colimits of strictly totally disconnected Banach rings: uniform rings with a profinite Berkovich spectrum and algebraically closed, non-discrete residue fields. The covers of the arc-topology are the finite families of maps that are jointly surjective on Berkovich spectra. A Banach field is a Banach ring that is a field with a multiplicative norm. The sheaf M is invariant under change of algebraically closed field if M(C) → M(C′) is an isomorphism for every map C → C′ of algebraically closed Banach fields over X. The paper uses this condition in place of an étale site, to single out the étale sheaves among the finitary arc-sheaves.
+
+**Problem.** Let n be an integer with \|n\| ≥ 1 at every point of X, and let M be a finitary arc-sheaf of complexes of ℤ/n-modules over X. Then M is ball-invariant if and only if M is invariant under change of algebraically closed field. Ball-invariant means that M(A) → M(A⟨T⟩<sub>1</sub>) is an isomorphism for all A, where A⟨T⟩<sub>1</sub> is the ring of functions on the closed unit ball over A.
+
+**How the definition helps.** The condition describes étale sheaves by their values at points, so the theorem can say that torsion sheaves are ball-invariant exactly when they are étale. One direction (Proposition 5.9 of the paper) reduces to the constant sheaf ℤ/n on the closed ball over an algebraically closed field C, whose Berkovich spectrum is an infinite tree; the paper computes its cohomology with Kummer covers, or cites Berkovich. The other direction is harder: it reduces to the free motivic sheaves ℤ<sub>mot</sub>\[U\]/n (Proposition 5.13) and then uses Theorem 6.1 and the presheaves with transfer behind it. The condition \|n\| ≥ 1 is needed: in characteristic p the constant sheaf 𝔽<sub>p</sub> is invariant under change of algebraically closed field but not ball-invariant, because ball-invariance forces 𝔽<sub>p</sub> = 0 there (our own remark, from Theorem 6.7).
+
+**Paper or page:** [Berkovich Motives, Proposition 5.9](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Corollary 6.6](https://arxiv.org/abs/2412.03382). It says: “Then M is ball-invariant if and only if M is invariant under change of algebraically closed field.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [V. G. Berkovich, Étale cohomology for non-Archimedean analytic spaces, Publ. Math. Inst. Hautes Études Sci. 78 (1993), 5–161](https://doi.org/10.1007/BF02712916)
 
 ### Linear phases isolate zero fibers
 
@@ -37788,6 +38546,26 @@ $$”
 - [Monique Hakim, Topos annelés et schémas relatifs, Ergebnisse der Mathematik 64, Springer (1972)](https://doi.org/10.1007/978-3-662-59155-0)
 - [Gavin Wraith, Generic Galois theory of local rings, in: Applications of Sheaves, Lecture Notes in Mathematics 753, Springer (1979)](https://doi.org/10.1007/bfb0061844)
 
+### Testing covers on valuation rings of rank at most 1 gives a topology for which étale cohomology is a sheaf
+
+**Remember:** Lift every arc, that is, every valuation ring of rank at most 1.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 13F30. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** A valuation ring is a domain V such that, for each nonzero x in its fraction field, x or 1/x lies in V; it has rank at most 1 when V is a field or its value group embeds in the real numbers. A map Y → X of quasi-compact quasi-separated schemes is an arc-cover if each map Spec V → X, with V a valuation ring of rank at most 1, lifts to a map Spec W → Y for some valuation ring W of rank at most 1 that contains V and whose maximal ideal meets V in the maximal ideal of V. The arc-topology is the Grothendieck topology with these covers; the v-topology asks the same for valuation rings of every rank, so it has fewer covers.
+
+**Problem.** Étale cohomology is a sheaf for the arc-topology. So for an arc-cover Y → X, the étale cohomology of X is computed from that of Y, of Y ×<sub>X</sub> Y and of the higher fibre products, and étale cohomology turns several kinds of squares of schemes into pullback squares, among them the excision squares of algebraic K-theory.
+
+**How the definition helps.** Fewer valuation rings to test means more covers, so an arc-sheaf must satisfy more gluing rules than a v-sheaf. The abstract says that arc-sheaves are forced to satisfy excision in the sense of algebraic K-theory. One extra cover (our own check): for a valuation ring R of rank 2 with middle prime ideal 𝔭, the map Spec(R/𝔭) ⊔ Spec(R<sub>𝔭</sub>) → Spec(R) is an arc-cover, because each map from a valuation ring of rank at most 1 to R factors through R/𝔭 or through R<sub>𝔭</sub>. The Wikipedia article on the h topology lists this map as one that is not a v-cover. With the definition, the descent theorem is one sentence and the pullback squares follow from it. The work is the proof of arc-descent, which the abstract does not describe. The abstract does not name the coefficients of étale cohomology; the exact conditions are in the body of the paper, which this record does not quote.
+
+**Wikipedia:** [V-topology](https://en.wikipedia.org/wiki/V-topology), [H topology](https://en.wikipedia.org/wiki/H_topology). It says: “have introduced the arc-topology, which is similar in its definition, except that only valuation rings of rank ≤ 1 are considered in the definition.”
+
+**Paper or page:** [The arc-topology, abstract](https://arxiv.org/abs/1807.04725). It says: “This topology is a refinement of the v-topology (the pro-version of Voevodsky's h-topology) where covers are tested via rank ≤ 1 valuation rings.”
+
+**Sources:**
+
+- [B. Bhatt and A. Mathew, The arc-topology, Duke Math. J. 170 (2021), no. 9, 1899–1988](https://doi.org/10.1215/00127094-2020-0088)
+
 ### The pro-étale site makes ℓ-adic coefficients genuine sheaves
 
 **Remember:** Allow pro-finite étale covers, and ℤℓ becomes an honest sheaf.
@@ -37824,6 +38602,24 @@ $$”
 
 - [Fouvry, Kowalski, Michel and Sawin, Lectures on applied ℓ-adic cohomology](https://people.math.ethz.ch/~kowalski/applied-ell-adic.pdf)
 - [Deligne, La conjecture de Weil II](https://www.numdam.org/item/PMIHES_1980__52__137_0/)
+
+### Étale sheaves defined inside v-sheaves make sense on every small v-stack and can be tested on one v-cover
+
+**Remember:** An étale sheaf is a v-sheaf that looks étale on every strictly totally disconnected test space.
+
+*Makes the theorem clean to state or prove.* MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14G45, 14G22. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** The v-topology on perfectoid spaces of characteristic p is a very fine topology: a family of maps is a cover if each quasi-compact open subset of the target is the union of the images of finitely many quasi-compact open subsets of the sources. A small v-stack Y is a stack for this topology with a size bound (it receives a surjective map from a perfectoid space), and D(Y<sub>v</sub>, Λ) is the derived category of sheaves of Λ-modules on perfectoid spaces over Y, for a ring Λ. The category D<sub>ét</sub>(Y, Λ) is the full subcategory of the objects A such that, for each strictly totally disconnected perfectoid space X (one on which every étale cover splits) and each map f: X → Y, the pullback f<sup>\*</sup> A lies in the derived category D(X<sub>ét</sub>, Λ) of the étale site of X.
+
+**Problem.** Whether an object lies in D<sub>ét</sub>(Y, Λ) can be checked on one v-cover of Y. If Y is a locally spatial diamond (a quotient of a perfectoid space by a pro-étale equivalence relation, with a condition on its topological space), then the bounded-below part of D<sub>ét</sub>(Y, Λ) is D<sup>+</sup>(Y<sub>ét</sub>, Λ) and D<sub>ét</sub>(Y, Λ) is the left-completion of D(Y<sub>ét</sub>, Λ); if Y is a strictly totally disconnected perfectoid space, then D<sub>ét</sub>(Y, Λ) = D(Y<sub>ét</sub>, Λ).
+
+**How the definition helps.** The category is cut out of the v-sheaves by a condition on test spaces, so it makes sense on every small v-stack, even one with no étale site of its own (our own remark). The v-local test is Theorem 14.12: on locally spatial diamonds, a v-sheaf that comes from the étale site after pullback to a v-cover already comes from the étale site. The comparison with the usual étale derived category uses Proposition 14.10, which says that pullback from the étale site to the v-site is fully faithful on bounded-below objects, and Proposition 14.15 for the left-completion. Because v-sheaves glue along v-hypercovers (Proposition 17.3) and the condition is tested on a cover, D<sub>ét</sub> glues along v-hypercovers too (Remark 17.4). The finitary sheaves of the Berkovich motives paper follow this model as a full subcategory of arc-sheaves (Remark 1.4 there).
+
+**Paper or page:** [Étale cohomology of diamonds, Remark 14.14](https://arxiv.org/abs/1709.07343), [Étale cohomology of diamonds, Definition 14.13](https://arxiv.org/abs/1709.07343), [Étale cohomology of diamonds, Theorem 14.12](https://arxiv.org/abs/1709.07343), [Étale cohomology of diamonds, Remark 17.4](https://arxiv.org/abs/1709.07343). It says: “By Theorem 14.12, it suffices to check the condition for one v-cover of Y. If Y is a locally spatial diamond, D<sub>ét</sub><sup>+</sup>(Y, Λ) = D<sup>+</sup>(Y<sub>ét</sub>, Λ)”
+
+**Sources:**
+
+- [P. Scholze, Étale cohomology of diamonds, arXiv:1709.07343 (2017)](https://arxiv.org/abs/1709.07343)
 
 ### A single chart turns Cartier–Witt sheaves into modules with one operator
 
@@ -38501,6 +39297,83 @@ $$”
 
 - [Tobias Dyckerhoff, Compact generators in categories of matrix factorizations, Duke Math. J. 159 (2011) 223–274](https://doi.org/10.1215/00127094-1415869)
 
+### Allowing the discrete norm lets Berkovich motives over a field recover Voevodsky's étale motives
+
+**Remember:** A field with the trivial norm is a Banach ring too.
+
+*Makes the theorem clean to state or prove.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 19E15, 14G22. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** A discrete field is a field k with the discrete norm: \|a\| = 1 for a ≠ 0 and \|0\| = 0. It is a Banach ring, so the general definition applies to it. D<sub>mot</sub>(k) is the category of motivic sheaves on the arc-sheaf ℳ<sub>arc</sub>(k) that k represents: the finitary, ball-invariant sheaves of complexes on Banach k-algebras for the arc-topology, with the Tate twist inverted. The field k has no element of norm strictly between 0 and 1. But the map from k to the Laurent series field k((T)) with \|T\| = 1/2 is an arc-cover, so results descend from this analytic field to k.
+
+**Problem.** Let k be an algebraically closed discrete field. Then D<sub>mot</sub>(k) is generated by the compact dualizable objects ℤ<sub>mot</sub>\[X\](−j), where X is a smooth projective variety over k and j is an integer. The comparison functor from Voevodsky's category of étale motives over k to D<sub>mot</sub>(k) is an equivalence of symmetric monoidal categories.
+
+**How the definition helps.** Because discrete rings are Banach rings, smooth schemes over k give objects of D<sub>mot</sub>(k), and the two theories can be compared at all. Voevodsky's category is the free presentable stable category on smooth schemes over k, subject to étale descent, 𝔸¹-invariance and invertibility of the Tate twist. These hold in D<sub>mot</sub>(k), so the comparison functor exists by the universal property. The work is to show that it is an equivalence. Generation comes from the Laurent series field K = k((T)) with \|T\| = 1/2, which is an arc-cover of k, and from Proposition 10.1 over its completed algebraic closure. Then the paper computes the maps from ℤ<sub>mot</sub>\[X\](−j) to ℤ. Rationally they are the weight j part of the K-theory of X for the Adams operations. After profinite completion away from the characteristic they are pro-étale cohomology. Voevodsky's category has the same description, and Remark 11.2 of the paper uses this to conclude.
+
+**Paper or page:** [Berkovich Motives, Proposition 1.13](https://arxiv.org/abs/2412.03382). It says: “The symmetric monoidal presentable stable ∞-category D<sub>mot</sub>(k) agrees with the one of étale motives over k defined by Voevodsky.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Theorem 11.1 and Remark 11.2](https://arxiv.org/abs/2412.03382)
+
+### Arc-descent reduces cancellation over any base to geometric points
+
+**Remember:** A sheaf statement on a very fine topology is checked at points.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14G22, 19E15. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** An effective motivic sheaf over a small arc-stack X is a sheaf of complexes of abelian groups on the Banach rings over X for the arc-topology. In this topology, a family A → B<sub>i</sub> is a cover when finitely many of the Berkovich spectra ℳ(B<sub>i</sub>) together map onto ℳ(A). The sheaf must be finitary (on strictly totally disconnected test rings, whose Berkovich spectrum is a profinite set with algebraically closed non-discrete residue fields, it commutes with filtered colimits) and ball-invariant (its values on each Y over X and on the closed unit ball over Y agree). The Tate twist ℤ(1) is the reduced motive of the multiplicative group 𝔾<sub>m</sub>, shifted down by one degree. Cancellation is the statement that the functor M ↦ M ⊗ ℤ(1) on effective motivic sheaves is fully faithful: it gives a bijection from maps M → N to maps M ⊗ ℤ(1) → N ⊗ ℤ(1).
+
+**Problem.** For every small arc-stack X, cancellation over X follows formally from cancellation over the geometric points ℳ<sub>arc</sub>(C) of X, where C is an algebraically closed non-discrete Banach field. Cancellation holds at every geometric point (Theorem 7.1), so it holds over every base. In algebraic and rigid-analytic motives, cancellation is true only over fields.
+
+**How the definition helps.** The definition makes effective motivic sheaves sheaves for the arc-topology, and this is what makes the reduction formal. To show that M → Hom(ℤ(1), M ⊗ ℤ(1)) is an isomorphism, the paper first notes that this internal Hom agrees with the internal Hom of all arc-sheaves (by its Theorem 4.20). Then it is enough to check the map on strictly totally disconnected test rings. There both sides are global sections of sheaves on the profinite set ℳ(A), and ℤ(1) is compact, so the check reduces to one point. In other motivic settings, algebraic or rigid-analytic, cancellation is true only over fields, so no such reduction exists there. Only the reduction is formal. The case of one algebraically closed nonarchimedean field with rational coefficients is hard: the paper calls it its most difficult part, and the proof follows Voevodsky's argument with a version of presheaves with transfers.
+
+**Paper or page:** [Berkovich Motives, Remark 1.10](https://arxiv.org/abs/2412.03382). It says: “the result for any X reduces formally to strictly totally disconnected spaces and then even to geometric points”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Theorem 7.1](https://arxiv.org/abs/2412.03382)
+- [V. Voevodsky, Cancellation theorem, Doc. Math., Extra Volume Suslin (2010), 671–685](https://doi.org/10.4171/dms/5/20)
+
+### Ball-invariance of a finitary sheaf can be checked over algebraically closed fields
+
+**Remember:** A ball-invariant sheaf cannot tell a space from the closed unit ball over it.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14G22, 14F20. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** A Banach ring is a commutative ring that is complete for a norm with \|xy\| ≤ \|x\|\|y\|. Its Berkovich spectrum ℳ(A) is the compact space of bounded multiplicative seminorms on A. An arc-sheaf M over a base X gives a set, a group or a complex M(A) for each Banach ring A over X. It glues along arc-covers: finite families of maps A → B<sub>i</sub> for which the spectra ℳ(B<sub>i</sub>) together map onto ℳ(A). The arc-sheaf M is ball-invariant if M(A) → M(A⟨T⟩<sub>1</sub>) is an isomorphism for every Banach ring A over X. Here A⟨T⟩<sub>1</sub> is the free uniform Banach A-algebra on one variable T with \|T\| ≤ 1, the ring of functions on the closed unit ball over A.
+
+**Problem.** Let M be a finitary arc-sheaf of complexes of abelian groups over X. Finitary means that M commutes with filtered colimits of strictly totally disconnected Banach rings: uniform rings with a profinite Berkovich spectrum and algebraically closed, non-discrete residue fields. If M(C) → M(C⟨T⟩<sub>1</sub>) is an isomorphism for every non-discrete algebraically closed Banach field C over X, then M is ball-invariant.
+
+**How the definition helps.** Ball-invariance asks one map to be an isomorphism, and the finitary condition lets this be tested at points. By arc-descent one may take A strictly totally disconnected, since these rings form a basis of the arc-topology (Corollary 3.12 of the paper). Then both sides are sheaves on the profinite set ℳ(A), and because both are finitary, their stalks are the values at the algebraically closed residue fields. The paper asks for commutation with filtered colimits only on strictly totally disconnected rings, and this choice is what makes stalks equal to values at fields. The work is in the proper base change theorem (Theorem 4.20), which shows that A ↦ M(A⟨T⟩<sub>1</sub>) is again finitary. The ball takes the place that the affine line 𝔸¹ has for motives of schemes (our own remark).
+
+**Wikipedia:** [A¹ homotopy theory](https://en.wikipedia.org/wiki/A%C2%B9_homotopy_theory). It says: “replacing the unit interval \[0, 1\], which is not an algebraic variety, with the affine line A¹, which is”
+
+**Paper or page:** [Berkovich Motives, Definition 5.1](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Corollary 5.4](https://arxiv.org/abs/2412.03382). It says: “Then Y is ball-invariant if for all Banach rings A over X, the map Y(A) → Y(A⟨T⟩<sub>1</sub>) is an isomorphism.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [F. Morel and V. Voevodsky, A¹-homotopy theory of schemes, Publ. Math. Inst. Hautes Études Sci. 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
+
+### Ball-localization is a Verdier quotient, so effective motives get exactly one tensor product
+
+**Remember:** Average a sheaf over all simplices made of balls, and it stops seeing balls.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 18E35, 18M05. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let D<sub>fin</sub>(X, ℤ) be the category of finitary arc-sheaves of complexes over a base X. An arc-sheaf is a sheaf on Banach rings (complete normed rings) for the arc-topology, whose covers are the finite families of maps that are jointly surjective on Berkovich spectra. Finitary means that the sheaf commutes with filtered colimits of strictly totally disconnected Banach rings: uniform rings with a profinite Berkovich spectrum and algebraically closed, non-discrete residue fields. The ball-invariant sheaves, those with M(A) ≅ M(A⟨T⟩<sub>1</sub>) for the ring A⟨T⟩<sub>1</sub> of functions on the closed unit ball over A, form the subcategory D<sub>mot</sub><sup>eff</sup>(X). The ball-localization functor L<sub>𝔹</sub> is the left adjoint of the inclusion of D<sub>mot</sub><sup>eff</sup>(X) into D<sub>fin</sub>(X, ℤ); the paper gives it no name. On a strictly totally disconnected A, L<sub>𝔹</sub>(M)(A) is the colimit of the simplicial object n ↦ M(A⟨Δ<sup>n</sup>⟩). Here A⟨Δ<sup>n</sup>⟩ is the ring of functions on the n-dimensional unit ball, used as the n-simplex.
+
+**Problem.** The functor L<sub>𝔹</sub> from D<sub>fin</sub>(X, ℤ) to D<sub>mot</sub><sup>eff</sup>(X) is a Verdier quotient: the quotient by its kernel. The kernel is the tensor ideal generated by the 𝔹-contractible finitary sheaves. These are the sheaves M with a map from the ball 𝔹 to End(M) that sends 1 to the identity and 0 to zero. So there is exactly one way to give D<sub>mot</sub><sup>eff</sup>(X) and L<sub>𝔹</sub> a symmetric monoidal structure together.
+
+**How the definition helps.** The explicit simplicial formula shows what L<sub>𝔹</sub> kills. The kernel is generated under colimits by the cones of the maps M → Hom(𝔹ⁿ, M), and multiplication on 𝔹ⁿ makes each of these cones 𝔹-contractible. A tensor product of a 𝔹-contractible sheaf with any finitary sheaf is again 𝔹-contractible, so the kernel is a tensor ideal, and a general theorem on such quotients (Nikolaus and Scholze, Theorem I.3.6) gives the unique tensor product. The work is in Proposition 5.6, which proves that the simplicial formula gives a ball-invariant sheaf and the left adjoint, using homotopies between cosimplicial objects and the proper base change theorem (Theorem 4.20).
+
+**Paper or page:** [Berkovich Motives, Proposition 5.6](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Proposition 5.8](https://arxiv.org/abs/2412.03382). It says: “The functor L<sub>𝔹</sub> : D<sub>fin</sub>(X, ℤ) → D<sub>mot</sub><sup>eff</sup>(X) is a Verdier quotient whose kernel is the ⊗-ideal generated by all 𝔹-contractible finitary sheaves.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [T. Nikolaus and P. Scholze, On topological cyclic homology, Acta Math. 221 (2018), 203–409](https://doi.org/10.4310/ACTA.2018.v221.n2.a1)
+
 ### Building motives by inverting affine-line projections makes M(X × 𝔸¹) ≅ M(X)
 
 **Remember:** Invert the affine-line projections, and adding an affine line changes nothing.
@@ -38518,6 +39391,24 @@ $$”
 **Sources:**
 
 - [Tao Su, Integral cohomology of dual boundary complexes is motivic, Theorem 1.1](https://arxiv.org/abs/2408.17301v1)
+
+### Cancellation embeds effective motivic sheaves in the category where ℤ(1) is inverted
+
+**Remember:** A motivic sheaf is a sequence in which each term is the untwist of the next.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14G22, 18M05. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let X be a small arc-stack, and let D<sub>mot</sub><sup>eff</sup>(X) be the category of effective motivic sheaves on X: the finitary, ball-invariant arc-sheaves of complexes of abelian groups over X. The Tate twist ℤ(1) is the reduced motive of the multiplicative group 𝔾<sub>m</sub>, shifted down by one degree. The category of motivic sheaves D<sub>mot</sub>(X) is D<sub>mot</sub><sup>eff</sup>(X) with ℤ(1) made invertible for the tensor product. Concretely, a motivic sheaf is a sequence M<sub>0</sub>, M<sub>1</sub>, M<sub>2</sub>, … of effective motivic sheaves with equivalences M<sub>n</sub> ≅ Hom(ℤ(1), M<sub>n+1</sub>), where Hom is the internal Hom.
+
+**Problem.** For every small arc-stack X, the functor D<sub>mot</sub><sup>eff</sup>(X) → D<sub>mot</sub>(X) that sends M to the sequence M<sub>n</sub> = M ⊗ ℤ(n) is fully faithful. Here ℤ(n) is the n-th tensor power of ℤ(1). So no maps between effective motivic sheaves are gained or lost when the Tate twist is inverted.
+
+**How the definition helps.** A sequence is a motivic sheaf when each M<sub>n</sub> is Hom(ℤ(1), M<sub>n+1</sub>). For M<sub>n</sub> = M ⊗ ℤ(n) this says M ⊗ ℤ(n) ≅ Hom(ℤ(1), M ⊗ ℤ(n) ⊗ ℤ(1)), which is the cancellation theorem applied to M ⊗ ℤ(n). The maps between two such sequences are the limit of the maps M ⊗ ℤ(n) → N ⊗ ℤ(n), and cancellation says that all these groups equal the maps M → N (our own step). The work is the cancellation theorem, which holds here over every base. In other settings of motives it is known only over a field, so there the inclusion is not known to be fully faithful over a general base (our own).
+
+**Paper or page:** [Berkovich Motives, Definition 9.1](https://arxiv.org/abs/2412.03382). It says: “sending any M to the sequence M<sub>n</sub> = M(n) = M ⊗ ℤ(n) (with the equivalences coming from the cancellation theorem)”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Definition 9.1](https://arxiv.org/abs/2412.03382)
 
 ### Closure under sums gives Tate approximation
 
@@ -38537,6 +39428,43 @@ $$”
 
 - [Burt Totaro, Adjoint functors on the derived category of motives (2018)](https://doi.org/10.1017/S1474748016000104)
 
+### Defined inside arc-sheaves, effective motivic sheaves over ℂ are complexes of abelian groups
+
+**Remember:** An effective motive is an arc-sheaf that is finitary and blind to the unit ball.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14G22, 18F10. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let X be a base, for example the arc-sheaf of a Banach ring, which is a commutative ring that is complete for a norm with \|xy\| ≤ \|x\|\|y\|. Let D(X<sub>arc</sub>, ℤ) be the derived category of sheaves of abelian groups on the Banach rings over X for the arc-topology, whose covers are the finite families of maps that are jointly surjective on Berkovich spectra. An effective motivic sheaf over X is an object M of D(X<sub>arc</sub>, ℤ) that is finitary and ball-invariant. Finitary means that M commutes with filtered colimits of strictly totally disconnected Banach rings: uniform rings with a profinite Berkovich spectrum and algebraically closed, non-discrete residue fields. Ball-invariant means that M(A) → M(A⟨T⟩<sub>1</sub>) is an isomorphism for all A, where A⟨T⟩<sub>1</sub> is the ring of functions on the closed unit ball over A. These M form the full subcategory D<sub>mot</sub><sup>eff</sup>(X).
+
+**Problem.** Let X = ℳ<sub>arc</sub>(ℂ), the point given by the complex numbers. Then every finitary arc-sheaf over X is ball-invariant, and D<sub>mot</sub><sup>eff</sup>(X) is equivalent to the derived category D(ℤ) of abelian groups.
+
+**How the definition helps.** Because the definition uses all Banach rings, ℂ itself is a test ring, and finitary arc-sheaves over a Banach ℂ-algebra A are the ordinary sheaves on the compact space ℳ(A) (Theorem 4.14 of the paper). For A = ℂ this space is a point, which gives D(ℤ). Ball-invariance then holds for free: it can be tested at ℂ (Corollary 5.4), the Berkovich spectrum of ℂ⟨T⟩<sub>1</sub> is the closed unit disc, and a contractible space has the cohomology of a point (our own step; the paper states the result without proof). By contrast, Voevodsky's motives of complex varieties with rational coefficients are far from plain complexes of vector spaces (our own comparison). The work is in Theorem 4.14, which reduces by descent to strictly totally disconnected rings, a basis of the arc-topology (Corollary 3.12).
+
+**Paper or page:** [Berkovich Motives, Definition 1.2](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Proposition 1.5](https://arxiv.org/abs/2412.03382). It says: “The stable ∞-category of effective motivic sheaves over X is the full subcategory D<sub>mot</sub><sup>eff</sup>(X) ⊂ D(X<sub>arc</sub>, ℤ) of all finitary and ball-invariant sheaves.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [B. Bhatt and A. Mathew, The arc-topology, Duke Math. J. 170 (2021), 1899–1988](https://doi.org/10.1215/00127094-2020-0088)
+
+### Dividing the units by the 1-units gives a ball-invariant sheaf
+
+**Remember:** A unit near 1 can wobble on a ball, so divide those units out.
+
+*Rules out counterexamples.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14G22, 12J25. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Work over the nonarchimedean locus \|2\| ≤ 1. There every uniform Banach ring, a complete normed ring whose norm is the supremum over its points, satisfies \|x + y\| ≤ max(\|x\|, \|y\|). Let 𝔾<sub>m</sub> be the sheaf of units A ↦ A<sup>×</sup>. The 1-units are the elements 1 + a with \|a\| &lt; 1, and they form a subsheaf 1 + 𝒪<sub>&lt;1</sub>. The reduced group of units is the quotient 𝔾<sub>m</sub>/(1 + 𝒪<sub>&lt;1</sub>), taken in arc-sheaves of abelian groups. These are the sheaves for the arc-topology, whose covers are the finite families of maps that are jointly surjective on Berkovich spectra.
+
+**Problem.** Over a nonarchimedean base, the reduced group of units 𝔾<sub>m</sub>/(1 + 𝒪<sub>&lt;1</sub>) is finitary and ball-invariant, so it is an effective motivic sheaf. Finitary means that it commutes with filtered colimits of strictly totally disconnected Banach rings: uniform rings with a profinite Berkovich spectrum and algebraically closed, non-discrete residue fields. Ball-invariant means that its values on A and on the ring A⟨T⟩<sub>1</sub> of functions on the closed unit ball over A agree.
+
+**How the definition helps.** Dividing by the 1-units removes the units that vary on a ball. The bad case is 𝔾<sub>m</sub> itself. Take an algebraically closed nonarchimedean field C with an element π, 0 &lt; \|π\| &lt; 1. The function 1 + πT is a unit of C⟨T⟩<sub>1</sub> with value 1 at T = 0 and 1 + π at T = 1. Ball-invariance would force these two evaluations to agree, so 𝔾<sub>m</sub> is not ball-invariant (our own example). This unit is a 1-unit, and every unit of C⟨T⟩<sub>1</sub> is a constant times a 1-unit, so such sections become constant in the quotient (our own remark). The work is to show that the quotient sheaf has the right sections and no higher cohomology on the ball over C, whose Berkovich spectrum is an infinite tree: modulo a prime ℓ the paper uses Proposition 5.9 on étale sheaves, and with rational coefficients it uses Pic(C⟨T⟩<sub>1</sub>) = 0 and harmonic functions on the tree.
+
+**Paper or page:** [Berkovich Motives, Definition 5.15](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Theorem 5.16](https://arxiv.org/abs/2412.03382). It says: “where the quotient is taken in arc-sheaves of abelian groups.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
 ### Dual motives give Poincaré duality
 
 **Remember:** A motive’s dual is itself, twisted down by its dimension.
@@ -38554,6 +39482,78 @@ $$”
 **Sources:**
 
 - [Carlo Mazza, Vladimir Voevodsky and Charles Weibel, Lecture Notes on Motivic Cohomology (2006)](https://www.claymath.org/library/monographs/cmim02.pdf)
+
+### Each cohomology sheaf of an effective motivic sheaf is again ball-invariant
+
+**Remember:** Each cohomology sheaf of a motive is a motive.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 18G80, 14G22. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** For a complex M of sheaves and an integer n, the truncation τ<sub>≤n</sub>M keeps the cohomology sheaves of M in degrees at most n and replaces the others by zero. The truncation τ<sub>≥n</sub>M keeps the degrees at least n. A subcategory is stable under truncations if it contains every truncation of each of its objects. Here the truncations are taken in the finitary arc-sheaves D<sub>fin</sub>(X, ℤ) over a base X. These are the sheaves on Banach rings (complete normed rings) for the arc-topology that commute with filtered colimits of strictly totally disconnected Banach rings: uniform rings with a profinite Berkovich spectrum and algebraically closed, non-discrete residue fields. The covers of the arc-topology are the finite families of maps that are jointly surjective on Berkovich spectra.
+
+**Problem.** Let X be any small arc-stack. An effective motivic sheaf over X is a finitary arc-sheaf that takes the same value on A and on the ring A⟨T⟩<sub>1</sub> of functions on the closed unit ball over A. Each truncation of an effective motivic sheaf over X is again an effective motivic sheaf. So each cohomology sheaf of an effective motivic sheaf is ball-invariant. And D<sub>mot</sub><sup>eff</sup>(X) inherits a t-structure from the finitary arc-sheaves, which the paper calls the homotopy t-structure.
+
+**How the definition helps.** Ball-invariance is tested on the closed unit ball over algebraically closed fields C (Corollary 5.4), which has small cohomological dimension. With rational coefficients, sections over it have cohomological dimension 1, so a spectral sequence with two columns degenerates and shows that each cohomology sheaf of a ball-invariant M is ball-invariant (Proposition 5.10). With torsion coefficients, ball-invariance is invariance under change of algebraically closed field (Corollary 6.6, with Theorem 6.7 for the primes p with \|p\| &lt; 1), and this passes to cohomology sheaves. The work for integral coefficients (Corollary 6.9) is to join the two parts through M → M ⊗ ℚ → M ⊗ ℚ/ℤ: the image of a map from a rational to a torsion effective motivic sheaf, both in degree 0, is again ball-invariant. In Voevodsky's algebraic theory the homotopy t-structure needs his hard theorem on homotopy-invariant presheaves with transfers over a perfect field (our own comparison).
+
+**Paper or page:** [Berkovich Motives, Proposition 5.10](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Corollary 6.9](https://arxiv.org/abs/2412.03382). It says: “For any small arc-stack X, the subcategory D<sub>mot</sub><sup>eff</sup>(X) ⊂ D<sub>fin</sub>(X, ℤ) is stable under truncations.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### Every open annulus has the same free motivic sheaf as 𝔾<sub>m</sub>
+
+**Remember:** Thin or thick, an annulus is a circle to a motive.
+
+*Makes the theorem clean to state or prove.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14G22, 12J25. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let 𝔾<sub>m</sub> be the multiplicative group over a base X: its points over a Banach ring A (a commutative ring complete for a submultiplicative norm) are the units T of A. For real numbers 0 &lt; r<sub>1</sub> &lt; r<sub>2</sub> &lt; ∞, the open annulus 𝕋(r<sub>1</sub>, r<sub>2</sub>) is the open subset of 𝔾<sub>m</sub> where r<sub>1</sub> &lt; \|T\| &lt; r<sub>2</sub> at every point of the Berkovich spectrum ℳ(A).
+
+**Problem.** For every open annulus 𝕋 = 𝕋(r<sub>1</sub>, r<sub>2</sub>), the inclusion into 𝔾<sub>m</sub> gives an isomorphism ℤ<sub>mot</sub>\[𝕋\] → ℤ<sub>mot</sub>\[𝔾<sub>m</sub>\] of free motivic sheaves. Here ℤ<sub>mot</sub>\[U\] is the free arc-sheaf of abelian groups on U, made ball-invariant. An arc-sheaf is a sheaf on Banach rings for the arc-topology, whose covers are the finite families of maps that are jointly surjective on Berkovich spectra. A ball-invariant sheaf takes the same value on A and on the ring A⟨T⟩<sub>1</sub> of functions on the closed unit ball over A.
+
+**How the definition helps.** An annulus is cut out by the size of T alone, so its symmetric powers can be described by Newton polygons. Over a nonarchimedean field, a monic polynomial of degree n with a given constant term has all its roots in 𝕋 exactly when the slopes of its Newton polygon lie in the interval (r<sub>1</sub>, r<sub>2</sub>), and this is a strict bound on each middle coefficient. So the map Sym<sup>n</sup>(𝕋) → 𝕋(r<sub>1</sub><sup>n</sup>, r<sub>2</sub><sup>n</sup>), which sends n points to the constant term of the polynomial with these roots (their product up to sign), is surjective with open balls as fibres, and ball-invariant sheaves do not see it. After a rescaling to r<sub>1</sub> &lt; 1 &lt; r<sub>2</sub>, the annuli 𝕋(r<sub>1</sub><sup>n</sup>, r<sub>2</sub><sup>n</sup>) fill 𝔾<sub>m</sub> as n grows. The work is the description of ℤ<sub>mot</sub>\[𝔾<sub>m</sub>\]/ℤ<sub>mot</sub>\[∗\] as a colimit of symmetric powers (Proposition 5.17); over ℂ the paper calls the statement clear.
+
+**Paper or page:** [Berkovich Motives, Proposition 5.19](https://arxiv.org/abs/2412.03382). It says: “For any open annulus 𝕋 = 𝕋(r<sub>1</sub>, r<sub>2</sub>) ⊂ 𝔾<sub>m</sub> (with 0 &lt; r<sub>1</sub> &lt; r<sub>2</sub> &lt; ∞), the map ℤ<sub>mot</sub>\[𝕋\] → ℤ<sub>mot</sub>\[𝔾<sub>m</sub>\] is an isomorphism.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### For the projective line, homology along the fibres is cohomology twisted by ℤ(1)\[2\]
+
+**Remember:** The projective line is a point plus one twist, and the twist is invertible.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14G22, 14F20. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let X be a small arc-stack and f: ℙ¹<sub>X</sub> → X the projection from the projective line over X. The pullback f<sup>\*</sup> on motivic sheaves has a left adjoint f<sub>♯</sub>, homology along the fibres, and a right adjoint f<sub>\*</sub>, cohomology along the fibres. The motive of the projective line is ℤ<sub>mot</sub>\[ℙ¹<sub>X</sub>\] = f<sub>♯</sub>ℤ. Two affine lines that meet in the multiplicative group 𝔾<sub>m</sub> cover ℙ¹, and the affine line has the motive of a point, so ℤ<sub>mot</sub>\[ℙ¹<sub>X</sub>\] = ℤ ⊕ ℤ(1)\[2\]. Here the Tate twist ℤ(1) is, by definition, the reduced motive of 𝔾<sub>m</sub> shifted down by one degree.
+
+**Problem.** For the projection f: ℙ¹<sub>X</sub> → X over a small arc-stack X, there is a natural isomorphism f<sub>♯</sub> ≅ f<sub>\*</sub> ⊗ ℤ(1)\[2\] of functors from D<sub>mot</sub>(ℙ¹<sub>X</sub>) to D<sub>mot</sub>(X). So f<sub>\*</sub> satisfies the projection formula f<sub>\*</sub>(M ⊗ f<sup>\*</sup>N) ≅ f<sub>\*</sub>M ⊗ N.
+
+**How the definition helps.** The motive of ℙ¹ splits off ℤ(1)\[2\], and this object names the twist by which the two adjoints of f<sup>\*</sup> differ. Once the isomorphism f<sub>♯</sub> ≅ f<sub>\*</sub> ⊗ ℤ(1)\[2\] is known, the projection formula for f<sub>\*</sub> is free: ℤ(1)\[2\] is invertible in D<sub>mot</sub>(X), and f<sub>♯</sub> satisfies the projection formula. The isomorphism itself is the work. The counit comes from the definition of ℤ(1): the reduced cohomology of ℙ¹ is that of 𝔾<sub>m</sub> up to a shift, and maps out of the reduced motive of 𝔾<sub>m</sub> are maps out of ℤ(1)\[1\]. The unit comes from the line bundle O(Δ) of the diagonal Δ in ℙ¹ × ℙ¹, which is trivial away from Δ. The paper checks on geometric fibres that the two composites are isomorphisms. This one computation carries the projection formula for proper pushforward in general (Theorem 9.2). The splitting ℤ ⊕ ℤ(1)\[2\] in the definition is our own computation, in the way the paper treats ℙⁿ.
+
+**Paper or page:** [Berkovich Motives, Proposition 9.3](https://arxiv.org/abs/2412.03382). It says: “using that f<sub>♯</sub> satisfies the projection formula, we see that f<sub>\*</sub> satisfies the projection formula on D<sub>mot</sub>”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Proposition 9.3](https://arxiv.org/abs/2412.03382)
+
+### Free motivic sheaves turn fibre products into tensor products
+
+**Remember:** ℤ<sub>mot</sub>\[U\] is the homology of U, made blind to balls.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14G22, 18M05. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let U be an open subset of an affine space 𝔸ⁿ<sub>X</sub> over a base X. An arc-sheaf is a sheaf on the Banach rings (complete normed rings) over X for the arc-topology, whose covers are the finite families of maps that are jointly surjective on Berkovich spectra. An arc-sheaf M is ball-invariant if M(A) → M(A⟨T⟩<sub>1</sub>) is an isomorphism for all A, where A⟨T⟩<sub>1</sub> is the ring of functions on the closed unit ball over A. The free motivic sheaf ℤ<sub>mot</sub>\[U\] is the free ball-invariant arc-sheaf of complexes of abelian groups on U. So maps from ℤ<sub>mot</sub>\[U\] to a ball-invariant sheaf M are the sections M(U).
+
+**Problem.** The sheaf ℤ<sub>mot</sub>\[U\] is finitary: it commutes with filtered colimits of strictly totally disconnected Banach rings: uniform rings with a profinite Berkovich spectrum and algebraically closed, non-discrete residue fields. So it is an effective motivic sheaf that represents M ↦ M(U). Its formation commutes with base change in X. And ℤ<sub>mot</sub>\[U ×<sub>X</sub> V\] ≅ ℤ<sub>mot</sub>\[U\] ⊗ ℤ<sub>mot</sub>\[V\] for open subsets U and V of affine spaces over X.
+
+**How the definition helps.** As a free object, ℤ<sub>mot</sub>\[U\] represents sections by definition, and the free sheaf on a fibre product is the tensor product of the free sheaves. Making a sheaf ball-invariant is a symmetric monoidal Verdier quotient that commutes with pullback, so both facts pass to ℤ<sub>mot</sub>\[U\]. The paper also gives an explicit formula by symmetric powers (Theorem 6.1), but the free definition is what makes these facts formal (our own remark). The work is in Lemma 5.11, which shows that the free ball-invariant sheaf on U is already finitary: two maps into U that are close enough are joined by the straight line between them, which stays in U because U is open, and this line is a homotopy through the ball.
+
+**Paper or page:** [Berkovich Motives, Proposition 5.12](https://arxiv.org/abs/2412.03382). It says: “the formation of ℤ<sub>mot</sub>\[U\] commutes with base change and sends fibre products over X to tensor products.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
 
 ### Gestalten let motives be stated as a moduli problem of rings
 
@@ -38573,6 +39573,99 @@ $$”
 
 - [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 
+### Nearby cycles turn a motivic sheaf over C into a motivic sheaf over the residue field with a nilpotent operator
+
+**Remember:** Over the big field: a motive over the small field plus a monodromy operator.
+
+*Makes the theorem clean to state or prove.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14G22, 19E15. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let k be an algebraically closed discrete field, C the completed algebraic closure of the Laurent series field k((T)) with \|T\| = 1/2, and f: ℳ<sub>arc</sub>(C) → ℳ<sub>arc</sub>(k) the projection. Then D<sub>mot</sub>(C) is the category of modules over the algebra f<sub>\*</sub>ℤ in D<sub>mot</sub>(k). Choose a pseudouniformizer π of C, that is, a nonzero element of norm less than 1, with compatible roots π<sup>1/n</sup> for all n prime to the residue characteristic. This choice gives a map of algebras f<sub>\*</sub>ℤ → ℤ. The motivic nearby cycles functor Ψ: D<sub>mot</sub>(C) → D<sub>mot</sub>(k) is base change of modules along this map.
+
+**Problem.** Let k be an algebraic closure of 𝔽<sub>p</sub> and C the completed algebraic closure of k((T)), with π and its roots chosen as above. Then the functor Ψ gives a symmetric monoidal equivalence between D<sub>mot</sub>(C) and the category of pairs (A, N), where A is a motivic sheaf over k and N: A → A ⊗ ℚ(−1) is a locally nilpotent map. Here ℚ(−1) is the inverse of the rational Tate twist. With rational coefficients, the choice of π alone is enough.
+
+**How the definition helps.** The functor Ψ is defined as base change along a map of algebras, so it is symmetric monoidal by construction, and a motivic sheaf over C is a motivic sheaf over k with an action of f<sub>\*</sub>ℤ. The fibre of f<sub>\*</sub>ℤ → ℤ is ℚ(−1)\[−1\], so the action adds one piece of data, the map N. It plays the part of the monodromy operator (our own gloss). Without the module description and the map f<sub>\*</sub>ℤ → ℤ, there is no functor from motivic sheaves over C to those over k, so the equivalence could not be stated (our own). The work is to identify f<sub>\*</sub>ℤ as an algebra. The paper does this inside mixed Tate sheaves, which it describes by quasicoherent sheaves on an explicit stack. The input is that the rational K-theory of the algebraic closure of 𝔽<sub>p</sub> is ℚ in degree 0, so there are no rational maps between different Tate twists.
+
+**Paper or page:** [Berkovich Motives, Corollary 11.10](https://arxiv.org/abs/2412.03382). It says: “The functor Ψ induces an equivalence D<sub>mot</sub>(C) ≅ {(A, N) \| A ∈ D<sub>mot</sub>(k), N : A → A ⊗ ℚ(−1) locally nilpotent}.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Definition 11.3 and Corollary 11.10](https://arxiv.org/abs/2412.03382)
+- [F. Binda, M. Gallauer and A. Vezzani, Motivic monodromy and p-adic cohomology theories, J. Eur. Math. Soc. (2025)](https://doi.org/10.4171/jems/1634)
+
+### On free motivic sheaves f<sub>♯</sub> only forgets the base, so the projection formula holds
+
+**Remember:** f<sub>♯</sub> keeps the space and forgets that it lay over Y.
+
+*Makes the theorem clean to state or prove.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14F20, 14G22. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** An effective motivic sheaf over a base X is a sheaf of complexes of abelian groups on the Banach rings (complete normed rings) over X, for the arc-topology, that is finitary and ball-invariant. The covers of the arc-topology are the finite families of maps that are jointly surjective on Berkovich spectra. Finitary means that the sheaf commutes with filtered colimits of strictly totally disconnected Banach rings. Ball-invariant means that it takes the same value on A and on the ring A⟨T⟩<sub>1</sub> of functions on the closed unit ball over A. These sheaves form the category D<sub>mot</sub><sup>eff</sup>(X). For a map f: Y → X, the pullback f<sup>\*</sup> restricts a sheaf on Banach rings over X to Banach rings over Y. The functor f<sub>♯</sub>: D<sub>mot</sub><sup>eff</sup>(Y) → D<sub>mot</sub><sup>eff</sup>(X) is the left adjoint of f<sup>\*</sup>, when it exists, so that Hom(f<sub>♯</sub>N, M) = Hom(N, f<sup>\*</sup>(M)).
+
+**Problem.** Let f be a composite Y → 𝔸ⁿ<sub>X</sub> → X of a finitary map and the projection from an affine space. A map is finitary when, relative to X, its points commute with filtered colimits of strictly totally disconnected Banach rings: uniform rings with a profinite Berkovich spectrum and algebraically closed, non-discrete residue fields. Every open immersion is finitary. Then f<sup>\*</sup> has a left adjoint f<sub>♯</sub>. It commutes with base change in X and satisfies the projection formula f<sub>♯</sub>(N ⊗ f<sup>\*</sup>(M)) ≅ f<sub>♯</sub>N ⊗ M.
+
+**How the definition helps.** The definition as an adjoint says what f<sub>♯</sub> must do on free objects: for Y = 𝔸ⁿ<sub>X</sub> and V open in an affine space over Y, f<sub>♯</sub> sends ℤ<sub>mot</sub>\[V/Y\] to ℤ<sub>mot</sub>\[V/X\], so on these generators it only forgets that V lay over Y. This rule commutes with base change, and on generators the projection formula is the fact that free motivic sheaves send fibre products to tensor products (Proposition 5.12). The definition does not give existence, and that is the theorem. The work is in three places: Proposition 4.24 treats the finitary part of f, Proposition 5.13 shows that free motivic sheaves generate over a strictly totally disconnected base, and hyperdescent passes from such bases to all bases.
+
+**Paper or page:** [Berkovich Motives, Theorem 5.14](https://arxiv.org/abs/2412.03382). It says: “admits a left adjoint f<sub>♯</sub> : D<sub>mot</sub><sup>eff</sup>(Y) → D<sub>mot</sub><sup>eff</sup>(X) that commutes with base change and satisfies the projection formula.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### One ring stack with an absolute value freely generates the 2-category of Berkovich motives
+
+**Remember:** To map out of Berkovich motives, give one ring with a norm.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 18N10, 14G22. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Fix a presentably symmetric monoidal 2-category C: a 2-category with a symmetric tensor product and all colimits. A stack over C is a commutative algebra object of C, read in the opposite direction. A ring stack over C is a commutative ring object R among these stacks: a functor from the category of polynomial rings ℤ\[T<sub>1</sub>, …, T<sub>n</sub>\] to commutative algebras in C that preserves finite coproducts. An absolute value on R is a multiplicative map N from R to the half-line \[0, ∞), seen as a stack through its sheaves, with N(0) = 0 and N(x + y) ≤ N(x) + N(y), such that only 0 has value 0 and the elements of nonzero value are exactly the units. A normed ring stack is a ring stack with an absolute value.
+
+**Problem.** The 2-category 2D<sub>mot</sub>(ℤ; 𝕊) of Berkovich motives with coefficients in the sphere spectrum 𝕊 is freely generated, as a stable presentably symmetric monoidal 2-category, by a ring stack with an absolute value that is smooth, homologically trivial and Kummer–Artin–Schreier, and whose open unit disk is homologically trivial.
+
+**How the definition helps.** The universal property cannot be stated without the notion: it says that a symmetric monoidal functor from 2D<sub>mot</sub>(ℤ; 𝕊) to a stable presentably symmetric monoidal 2-category C is the same as one such ring stack over C (our own unpacking of 'freely generated'). The objects of 2D<sub>mot</sub>(ℤ; 𝕊) come from uniform Banach rings topologically of finite presentation, and the maps from one object to another are the Berkovich motivic sheaves on the product (our own gloss of 'category of kernels'). The ring stack is the image of the affine line. The absolute value cuts out the discs, since the closed disc of radius r is the part of R where N ≤ r. Homologically trivial is homotopy invariance for R. The Kummer and Artin–Schreier conditions say that x ↦ x<sup>l</sup> on the units of R\[1/l\] and x ↦ x<sup>p</sup> − x on R/p are covers, and they encode étale descent. The work is the proof that the two 2-categories agree, with functors built in both directions. The paper's text says 'ring stack with an absolute value'; reading the title's 'normed ring stack' as the same notion is our own, and the title of Section 10.5, which proves Theorem D, supports it.
+
+**Paper or page:** [Berkovich 2-motives and normed ring stacks, Theorem D](https://arxiv.org/abs/2603.01877). It says: “is freely generated by a Kummer–Artin–Schreier homologically trivial smooth ring stack with an absolute value whose open unit disk is homologically trivial”
+
+**Sources:**
+
+- [K. Aoki, Berkovich 2-motives and normed ring stacks, arXiv:2603.01877 (2026), Definition 4.31 and Theorem D](https://arxiv.org/abs/2603.01877)
+
+### Over an algebraically closed Banach field, compact and dualizable motivic sheaves are the same
+
+**Remember:** A compact unit makes duals compact; smooth projective motives make compacts dual.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 18M05, 14G22. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** An object M of a category with a symmetric tensor product is dualizable if there is an object M<sup>∨</sup> with maps 1 → M ⊗ M<sup>∨</sup> and M<sup>∨</sup> ⊗ M → 1 that satisfy the two triangle identities, where 1 is the unit. This is the pattern of a finite-dimensional vector space and its dual space. A dualizable motivic sheaf is a dualizable object of the category D<sub>mot</sub>(X) of motivic sheaves. An object M is compact if Hom(M, −) commutes with filtered colimits.
+
+**Problem.** Let C be an algebraically closed Banach field; Section 10 of the paper treats the non-discrete case. Then D<sub>mot</sub>(C) is compactly generated, the unit is compact, and all compact objects are dualizable. As the unit is compact, all dualizable objects are compact, so the two notions agree. If C has equal characteristic and k → C splits its residue field k, then the twisted motives ℤ<sub>mot</sub>\[X<sub>C</sub>\](−j), for X a smooth projective variety over k and j ≥ 0, generate. For an algebraically closed discrete field, Theorem 11.1 gives generation by compact dualizable motives ℤ<sub>mot</sub>\[X\](−j), j ∈ ℤ, and so the same conclusion.
+
+**How the definition helps.** The theorem compares two finiteness conditions, and the notion of a dual object is what lets it be stated for categories of motivic sheaves. One direction is formal: the unit is compact, and Hom(M, −) = Hom(1, M<sup>∨</sup> ⊗ −) for a dualizable M, so every dualizable motivic sheaf is compact. The motive of a smooth projective variety is dualizable, because in any six-functor formalism pushforward along a proper and cohomologically smooth map preserves dualizable objects. The work is to show that these motives and their twists generate D<sub>mot</sub>(C). The paper first reduces to equal characteristic by tilting. It then uses induction on the transcendence degree of extensions of C, the types of points of the Berkovich line, and alterations. Once they generate, every compact object is a retract of a finite colimit of generators, so it is dualizable (our own step). For a discrete field the conclusion follows from Theorem 11.1 in the same way (our own step).
+
+**Wikipedia:** [Dual object](https://en.wikipedia.org/wiki/Dual_object), [Compact object (mathematics)](https://en.wikipedia.org/wiki/Compact_object_%28mathematics%29). It says: “An object admitting a dual is called a dualizable object.”
+
+**Paper or page:** [Berkovich Motives, Proposition 10.1](https://arxiv.org/abs/2412.03382). It says: “the category D<sub>mot</sub>(C) is compactly generated, the unit is compact, and all compact objects are dualizable”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Proposition 10.1](https://arxiv.org/abs/2412.03382)
+
+### Permutations act trivially on ℤ(1)<sup>⊗n</sup>, so the symmetric power of ℚ(1) is ℚ(n)
+
+**Remember:** If every shuffle of the factors does nothing, the symmetric part is everything.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 19E15. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** The first Tate twist is ℤ(1) = (ℤ<sub>mot</sub>\[𝔾<sub>m</sub>\]/ℤ<sub>mot</sub>\[∗\])\[−1\]: the reduced motive of the multiplicative group 𝔾<sub>m</sub>, shifted down by one degree. Here ℤ<sub>mot</sub>\[U\] is the free motivic sheaf on U. It is an effective motivic sheaf, that is, a finitary and ball-invariant sheaf of complexes on Banach rings. The higher Tate twist is the tensor power ℤ(n) = ℤ(1)<sup>⊗n</sup> for n ≥ 0, and ℚ(n) is ℤ(n) with rational coefficients. The symmetric group Σ<sub>n</sub> acts on ℤ(n) by permuting the n factors.
+
+**Problem.** For every n ≥ 0, the n-th symmetric power Sym<sup>n</sup>(ℚ(1)) is ℚ(n). The reason is that every permutation in Σ<sub>n</sub> acts trivially on ℤ(1)<sup>⊗n</sup>.
+
+**How the definition helps.** With rational coefficients, the symmetric power is the direct summand of the tensor power on which Σ<sub>n</sub> acts trivially. One could take either the tensor power or the symmetric power as the weight n twist; the corollary says that the two choices agree (our own framing). The twist ℤ(n) is defined as a tensor power and every permutation acts on it as the identity, so this summand is all of ℚ(n). The work is the triviality of the action (Lemma 7.3). It reduces to the swap of the two factors of ℤ(2). The sheaf ℤ(2)\[3\] is the reduced motive of the plane 𝔸² minus the origin, on which GL<sub>2</sub> acts. Up to an element of SL<sub>2</sub>, the swap is the diagonal matrix with entries −1 and 1. The group SL<sub>2</sub> is generated by unipotent matrices, which act trivially by homotopy invariance, and −1 acts trivially on the reduced motive of 𝔾<sub>m</sub>.
+
+**Paper or page:** [Berkovich Motives, Corollary 8.1](https://arxiv.org/abs/2412.03382). It says: “rationally symmetric powers are the direct summand of tensor powers on which Σ<sub>n</sub> acts trivially”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Lemma 7.3 and Corollary 8.1](https://arxiv.org/abs/2412.03382)
+
 ### Proper motives agree with compact supports
 
 **Remember:** Properness makes the quasi-finite cycle projections finite.
@@ -38591,6 +39684,64 @@ $$”
 
 - [Carlo Mazza, Vladimir Voevodsky and Charles Weibel, Lecture Notes on Motivic Cohomology (2006)](https://www.claymath.org/library/monographs/cmim02.pdf)
 
+### Proper pushforward with base change and the projection formula gives motivic sheaves six functors
+
+**Remember:** Three properties of proper pushforward buy all six functors.
+
+*Makes the theorem clean to state or prove.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14G22, 14F20. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** A six-functor formalism gives a category D(X) for each space X, with a tensor product and an internal Hom. Each map f: Y → X gives a pullback f<sup>\*</sup> and its right adjoint f<sub>\*</sub>. Each map in a chosen class, called the !-able maps, gives a pushforward with compact support f<sub>!</sub> and its right adjoint f<sup>!</sup>. Base change and the projection formula must hold for f<sub>!</sub>. The six-functor formalism for motivic sheaves is such a structure on X ↦ D<sub>mot</sub>(X). Here X runs over the small arc-stacks, which are stacks on Banach rings for the arc-topology, and D<sub>mot</sub>(X) is the category of motivic sheaves on X.
+
+**Problem.** Let f: ℳ<sub>arc</sub>(B) → ℳ<sub>arc</sub>(A) be a map of finite cohomological dimension between the arc-sheaves of Banach rings B and A, such that ℳ<sub>arc</sub>(B) embeds into a finite-dimensional ball over ℳ<sub>arc</sub>(A). Then f<sub>\*</sub> on motivic sheaves commutes with all colimits and with base change, and it satisfies the projection formula. As a consequence, X ↦ D<sub>mot</sub>(X) is a six-functor formalism on all small arc-stacks, for a certain class of !-able maps, and for an open immersion j the functor j<sub>!</sub> is the left adjoint of j<sup>\*</sup>.
+
+**How the definition helps.** A six-functor formalism can be built from a class of proper maps whose pushforward f<sub>\*</sub> has these three properties: one sets f<sub>!</sub> = f<sub>\*</sub> for them, and general extension results then define f<sub>!</sub> for more maps and on all small arc-stacks. So the language of six functors turns the whole structure into one checkable theorem about f<sub>\*</sub>. Commutation with colimits and base change come from the paper's Theorem 4.20 on pushforward of effective motivic sheaves. The work is the projection formula. It is checked at geometric points, reduced to a one-dimensional ball inside the projective line, and proved there by showing that the left and right adjoints of pullback along ℙ¹<sub>X</sub> → X agree up to the twist ℤ(1)\[2\].
+
+**Wikipedia:** [Six operations](https://en.wikipedia.org/wiki/Six_operations). It says: “The functors f<sup>\*</sup> and f<sub>\*</sub> form an adjoint functor pair, as do f<sub>!</sub> and f<sup>!</sup>.”
+
+**Paper or page:** [Berkovich Motives, Theorem 9.2](https://arxiv.org/abs/2412.03382). It says: “right adjoint to pullback f<sup>\*</sup>, commutes with all colimits, base change, and satisfies the projection formula”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Theorem 9.2 and Proposition 9.4](https://arxiv.org/abs/2412.03382)
+
+### Rigid-analytic motives over a general base have six functors, by reduction to algebraic motives
+
+**Remember:** Voevodsky's recipe, with the closed unit ball in place of the affine line.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14G22, 19E15. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let S be a rigid analytic space, the nonarchimedean analogue of a complex analytic space. A rigid-analytic motive over S is an object of the category built by Ayoub's recipe: take sheaves of complexes, for the étale topology, on the smooth rigid analytic spaces over S; keep the sheaves that take the same value on Y and on the closed unit ball over Y; then make the Tate twist invertible. This is Voevodsky's construction of motives with the closed unit ball in the place of the affine line.
+
+**Problem.** Rigid-analytic motives over general rigid analytic spaces have a six-functor formalism: pullback, pushforward, pushforward with compact support and exceptional pullback, with tensor product and internal Hom. The key ingredient is an extended proper base change theorem. It is proved by reduction to algebraic motives, and no noetherian hypothesis on the spaces is needed.
+
+**How the definition helps.** Six functors relate the categories over different bases, so they can be stated only once motives are defined over every rigid analytic space S and not only over a field. The work is proper base change. The authors reduce it, and many other questions, to algebraic motives through formal models, in Raynaud's approach to rigid geometry. Scholze's Berkovich motives are a parallel theory built without this reduction. The description of the category in the definition is our own summary; the abstract does not spell it out.
+
+**Paper or page:** [The six-functor formalism for rigid analytic motives, abstract](https://arxiv.org/abs/2010.15004), [Berkovich Motives, Introduction](https://arxiv.org/abs/2412.03382). It says: “We offer a systematic study of rigid analytic motives over general rigid analytic spaces, and we develop their six-functor formalism.”
+
+**Sources:**
+
+- [J. Ayoub, M. Gallauer and A. Vezzani, The six-functor formalism for rigid analytic motives, Forum Math. Sigma 10 (2022), e61](https://doi.org/10.1017/fms.2022.55)
+- [J. Ayoub, Motifs des variétés analytiques rigides, Mém. Soc. Math. Fr. 140–141 (2015)](https://doi.org/10.24033/msmf.449)
+
+### Smooth analytic spaces without boundary are cohomologically smooth, because they are locally étale over affine space
+
+**Remember:** Smooth means: the two pullbacks differ only by an invertible twist.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14G22, 14F20. arXiv math.AG. Level 4: research.
+
+**Definition.** In a six-functor formalism, a map f: Y → X is cohomologically smooth if the exceptional pullback f<sup>!</sup> is the ordinary pullback f<sup>\*</sup> tensored with an invertible object, and this stays true after every base change. The exceptional pullback f<sup>!</sup> is the right adjoint of the pushforward with compact support f<sub>!</sub>. Scholze's definition for étale sheaves on diamonds has this form, with coefficients modulo a prime ℓ. For motivic sheaves the functors are those of X ↦ D<sub>mot</sub>(X) on small arc-stacks.
+
+**Problem.** Let K be a Banach field, that is, a field that is complete for a multiplicative norm. Let X be a smooth K-analytic space without boundary, in the sense of Berkovich. Then X is cohomologically smooth over K for motivic sheaves.
+
+**How the definition helps.** Corollary 9.6 compares a geometric notion (smooth without boundary, in Berkovich's sense) with a cohomological one, so it can only be stated once cohomological smoothness is defined for motivic sheaves. The proof is then short. The condition is local on the source and holds for composites (our own; these are standard properties), so it is enough to know it for affine space 𝔸ⁿ and for étale maps: every smooth space is locally étale over 𝔸ⁿ. Étale maps are cohomologically étale, so their two pullbacks agree. The work is the case of the line. For the projection f from the projective line, the paper proves that the left adjoint of f<sup>\*</sup> is f<sub>\*</sub> ⊗ ℤ(1)\[2\], and this gives f<sup>!</sup> = f<sup>\*</sup> ⊗ ℤ(1)\[2\] with the invertible Tate twist ℤ(1) (our own reading). The affine line is open in the projective line, and 𝔸ⁿ follows by composition (our own). The resulting formula f<sup>!</sup> = f<sup>\*</sup> ⊗ ℤ(n)\[2n\] is Poincaré duality for smooth spaces of dimension n (our own gloss). The wording of the definition for a general six-functor formalism is also our own, modelled on Definition 23.8 of Étale cohomology of diamonds.
+
+**Paper or page:** [Berkovich Motives, Corollary 9.6](https://arxiv.org/abs/2412.03382), [Étale cohomology of diamonds, Definition 23.8](https://arxiv.org/abs/1709.07343). It says: “Any smooth space is locally étale over 𝔸ⁿ, reducing us to the previous result”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Corollary 9.6](https://arxiv.org/abs/2412.03382)
+- [P. Scholze, Étale cohomology of diamonds, arXiv:1709.07343 (2017), Definition 23.8](https://arxiv.org/abs/1709.07343)
+
 ### Stabilization makes Tate twists cancel
 
 **Remember:** Invert the Tate object and tensoring by it becomes reversible.
@@ -38608,6 +39759,81 @@ $$”
 **Sources:**
 
 - [Vladimir Voevodsky, Cancellation Theorem (2010)](https://doi.org/10.4171/DMS/5/20)
+
+### Symmetric powers of U, tested on simplices made of balls, compute the free motivic sheaf
+
+**Remember:** Count unordered finite lists of points, then let them move through balls.
+
+*Makes the theorem clean to state or prove.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 55S15, 14G22. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let U be an arc-sheaf of sets over a base X: a sheaf on the Banach rings (complete normed rings) over X for the arc-topology, whose covers are the finite families of maps that are jointly surjective on Berkovich spectra. The free arc-sheaf of commutative monoids ℕ\[U\] is the arc-sheaf of commutative monoids with a map from U that is universal among such maps. It is the arc-sheaf made from the disjoint union over n ≥ 0 of the symmetric powers Sym<sup>n</sup>(U) = U<sup>n</sup>/Σ<sub>n</sub>. So a section is locally a finite unordered list of points of U, and two lists add by joining them.
+
+**Problem.** Let A be a strictly totally disconnected Banach ring over X: a uniform ring with a profinite Berkovich spectrum and algebraically closed, non-discrete residue fields. Let U be finitary, which means that its points commute with filtered colimits of such rings. Invert all primes p with \|p\| &lt; 1 somewhere on ℳ(A). Then the A-valued points of the free motivic sheaf ℤ<sub>mot</sub>\[U\] are the group completion of the colimit of the simplicial monoid n ↦ ℕ\[U\](A⟨Δ<sup>n</sup>⟩). Here ℤ<sub>mot</sub>\[U\] is the free arc-sheaf of abelian groups on U, made ball-invariant, and A⟨Δ<sup>n</sup>⟩ is the ring of functions on the n-dimensional unit ball over A.
+
+**How the definition helps.** The monoid ℕ\[U\] is explicit, and maps between such monoids are the transfers: they send a point to a finite sum of points. So each homology presheaf of the simplicial formula is a finitary ball-invariant presheaf with transfer, by construction. The work is Theorem 6.3 of the paper, which shows that arc-sheafification keeps such a presheaf ball-invariant once the primes p with \|p\| &lt; 1 are inverted. The formula is a relative of the Dold–Thom theorem, which reads the homology of a connected space from the homotopy of its infinite symmetric product (our own comparison).
+
+**Wikipedia:** [Dold–Thom theorem](https://en.wikipedia.org/wiki/Dold%E2%80%93Thom_theorem). It says: “the homotopy groups of the infinite symmetric product of a connected CW complex are the same as its reduced homology groups”
+
+**Paper or page:** [Berkovich Motives, Theorem 6.1](https://arxiv.org/abs/2412.03382). It says: “the A-valued points of the free motivic sheaf ℤ<sub>mot</sub>\[U\] are given by the group completion of L<sub>𝔹</sub><sup>pre</sup>(ℕ\[U\])(A).”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [A. Dold and R. Thom, Quasifaserungen und unendliche symmetrische Produkte, Ann. of Math. (2) 67 (1958), 239–281](https://doi.org/10.2307/1970005)
+
+### Testing at geometric points makes mixed Tate motivic sheaves an arc-sheaf of categories
+
+**Remember:** Mixed Tate is a condition on fibres, so it glues.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14G22, 19E15. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let X be a small arc-stack. A motivic sheaf M on X is mixed Tate if, for every geometric point ℳ<sub>arc</sub>(C) → X with C an algebraically closed non-discrete Banach field, the fibre of M at this point lies in the subcategory of D<sub>mot</sub>(C) generated by the Tate twists ℤ(n) for all integers n. Here the generated subcategory is the smallest full subcategory that contains these twists and is closed under colimits and shifts (our own reading of 'generated'). The mixed Tate sheaves form the full subcategory D<sub>MT</sub>(X) of D<sub>mot</sub>(X). The condition is on points only, so the paper remarks that mixed Artin–Tate would be the more exact name.
+
+**Problem.** The assignment X ↦ D<sub>MT</sub>(X) is a sheaf of categories for the arc-topology: a motivic sheaf that is mixed Tate on an arc-cover is mixed Tate. If X is strictly totally disconnected, then D<sub>MT</sub>(X) is the full subcategory of D<sub>mot</sub>(X) generated by the Tate twists ℤ(n), n ∈ ℤ.
+
+**How the definition helps.** The condition is tested on geometric points. So it is stable under pullback and tensor product at once, and descent reduces to one case: a cover ℳ<sub>arc</sub>(C′) → ℳ<sub>arc</sub>(C) of one geometric point by another. This case is a real argument, not a formality. The paper writes C′ as a completed colimit of fields of finite transcendence degree over C, and then of smooth C-algebras B<sub>k</sub>. It finds the mixed Tate objects and the needed factorizations over some B<sub>k</sub>, and uses a section B<sub>k</sub> → C. For strictly totally disconnected X the second claim is short. The inclusion of the subcategory generated by the twists has a right adjoint R that commutes with colimits. For a mixed Tate sheaf M, the map R(M) → M is an isomorphism at every point, so it is an isomorphism.
+
+**Paper or page:** [Berkovich Motives, Definition 10.7](https://arxiv.org/abs/2412.03382). It says: “its fibre at all geometric points ℳ<sub>arc</sub>(C) → X, C a nondiscrete algebraically closed Banach field, lies in the subcategory generated by all Tate twists ℤ(n), n ∈ ℤ”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Definition 10.7, Propositions 10.8 and 10.9](https://arxiv.org/abs/2412.03382)
+
+### The discrete norm makes every field a Banach ring, so Berkovich motives can be compared with Voevodsky's
+
+**Remember:** Give every nonzero element size 1, and any ring is a Banach ring.
+
+*Makes the theorem clean to state or prove.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14G22. arXiv math.AG. Level 4: research.
+
+**Definition.** The discrete norm on a ring A sets \|a\|<sub>A</sub> = 1 for every a ≠ 0 and \|0\|<sub>A</sub> = 0. A Cauchy sequence for this norm is constant from some point on. So A with this norm is a Banach ring, which is a ring with a norm for which every Cauchy sequence has a limit. A ring with the discrete norm is called a discrete ring.
+
+**Problem.** Let k be an algebraically closed field with the discrete norm. Scholze's category D<sub>mot</sub>(k) of motivic sheaves over the Banach ring k agrees with Voevodsky's category of étale motives over k.
+
+**How the definition helps.** The category D<sub>mot</sub> is defined for Banach rings. The discrete norm makes k a Banach ring, so D<sub>mot</sub>(k) is defined and the comparison can be stated. The paper works mostly in the analytic setting, where a unit T with 0 &lt; \|T\| &lt; 1 exists, and a ring with the discrete norm has no such unit. The paper adds one. The map from k to the Laurent series field k((T)) with \|T\| = 1/2 is an arc-cover, which means that the map of Berkovich spectra is surjective, and results descend along arc-covers. The work is the comparison of the maps in the two categories. The paper does it with algebraic K-theory (Theorem 11.1 and Remark 11.2).
+
+**Paper or page:** [Berkovich Motives, Section 1](https://arxiv.org/abs/2412.03382). It says: “Any ring A admits the discrete norm \|a\|<sub>A</sub> = 1 for a ≠ 0, embedding discrete rings into Banach rings.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### The group-algebra filtration splits the motive of ∗/𝔾<sub>m</sub> into the twists ℚ(n)\[2n\]
+
+**Remember:** One line bundle, one twist for each power of its first Chern class.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 19E15, 14A20. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** The classifying stack ∗/𝔾<sub>m</sub> sends a test object to the groupoid of torsors under the multiplicative group 𝔾<sub>m</sub> on it, that is, of line bundles. Its rational motive ℚ<sub>mot</sub>\[∗/𝔾<sub>m</sub>\] is the free motivic sheaf with rational coefficients on this stack. Free motivic sheaves ℚ<sub>mot</sub>\[U\] are first defined for U smooth over the base X, as the image of the unit under the left adjoint of pullback along U → X. They are extended to smooth Artin stacks such as ∗/𝔾<sub>m</sub> by left Kan extension.
+
+**Problem.** There is a canonical decomposition of ℚ<sub>mot</sub>\[∗/𝔾<sub>m</sub>\] as the direct sum of ℚ(n)\[2n\] over n ≥ 0, where ℚ(n) is the n-th rational Tate twist. For each n, the map ℙⁿ → ∗/𝔾<sub>m</sub> that classifies the line bundle O(1) identifies ℚ<sub>mot</sub>\[ℙⁿ\] with the sum of the terms ℚ(i)\[2i\] for 0 ≤ i ≤ n.
+
+**How the definition helps.** The decomposition needs free motives of stacks. The paper extends ℚ<sub>mot</sub> from smooth spaces to smooth Artin stacks such as ∗/𝔾<sub>m</sub> by left Kan extension; without this, the object ℚ<sub>mot</sub>\[∗/𝔾<sub>m</sub>\] does not exist. The stack ∗/𝔾<sub>m</sub> is the classifying space of a commutative group, so its motive is a group algebra ℤ\[M\] of an abelian group object M. A group algebra has a descending filtration by powers of the augmentation ideal, and its graded pieces are the symmetric powers Sym<sup>n</sup>(M). The filtration converges because M is 1-connective. Here the graded pieces are Sym<sup>n</sup>(ℚ(1))\[2n\] = ℚ(n)\[2n\] (the reading M = ℤ(1)\[2\] is our own). The work sits in two places. The equality Sym<sup>n</sup>(ℚ(1)) = ℚ(n) needs that permutations act trivially on ℤ(1)<sup>⊗n</sup>. The splitting of the filtration comes from the cells of projective space: the cofibre of ℤ<sub>mot</sub>\[ℙ<sup>n−1</sup>\] → ℤ<sub>mot</sub>\[ℙⁿ\] is ℤ(n)\[2n\].
+
+**Paper or page:** [Berkovich Motives, Corollary 8.2](https://arxiv.org/abs/2412.03382). It says: “the group algebra ℤ\[M\] has a descending filtration whose graded pieces are given by Sym<sup>n</sup>(M)”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Corollary 8.2](https://arxiv.org/abs/2412.03382)
 
 ### The Kummer pair gives an extension
 
@@ -38663,6 +39889,47 @@ $$”
 
 - [Jakob Scholbach, Mixed Artin-Tate motives over number rings](https://arxiv.org/abs/1003.1267)
 
+### The Tate twist ℤ(1) is ℤ over ℂ and the units modulo 1-units over nonarchimedean fields
+
+**Remember:** ℤ(1) is what 𝔾<sub>m</sub> has beyond a point, shifted by one place.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 19E15, 14G22. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Over a base X, the first Tate twist is ℤ(1) = (ℤ<sub>mot</sub>\[𝔾<sub>m</sub>\]/ℤ<sub>mot</sub>\[∗\])\[−1\]. It is the reduced homology of the group of units 𝔾<sub>m</sub>, shifted by one place; ∗ is the point 1 of 𝔾<sub>m</sub>. Here ℤ<sub>mot</sub>\[U\] is the free motivic sheaf on U: the free arc-sheaf of abelian groups on U, made ball-invariant. An arc-sheaf is a sheaf on Banach rings (complete normed rings) for the arc-topology, whose covers are the finite families of maps that are jointly surjective on Berkovich spectra. A ball-invariant sheaf takes the same value on A and on the ring A⟨T⟩<sub>1</sub> of functions on the closed unit ball over A.
+
+**Problem.** Over ℂ, the first Tate twist ℤ(1) is isomorphic to ℤ. Over a nonarchimedean base, ℤ(1) is isomorphic to 𝔾<sub>m</sub>/(1 + 𝒪<sub>&lt;1</sub>), placed in degree 1. This quotient is the units modulo the 1-units 1 + a with \|a\| &lt; 1. At an algebraically closed nonarchimedean field C its value is C<sup>×</sup>/(1 + C<sub>&lt;1</sub>).
+
+**How the definition helps.** The definition asks only for the homology of 𝔾<sub>m</sub> as ball-invariant sheaves see it, as in topology. Over ℂ, effective motivic sheaves are complexes of abelian groups (Proposition 1.5 (i)), ℤ<sub>mot</sub>\[𝔾<sub>m</sub>\] becomes the homology of ℂ<sup>×</sup>, and ℂ<sup>×</sup> contracts onto a circle, whose reduced homology is ℤ in degree 1 (our own step; the paper states only the result). Over a nonarchimedean base the work is Proposition 5.17: it writes ℤ<sub>mot</sub>\[𝔾<sub>m</sub>\]/ℤ<sub>mot</sub>\[∗\] as a colimit of symmetric powers Sym<sup>n</sup>(𝔾<sub>m</sub>), the characteristic polynomial identifies Sym<sup>n</sup>(𝔾<sub>m</sub>) with 𝔸<sup>n−1</sup> × 𝔾<sub>m</sub>, and ball-invariant sheaves see neither the affine factor nor the 1-units. Modulo a prime ℓ other than the residue characteristic, ℤ(1) becomes the sheaf of ℓ-th roots of unity in degree 0, as for the classical Tate twist (our own remark, from the proof of Theorem 5.16).
+
+**Wikipedia:** [Tate twist](https://en.wikipedia.org/wiki/Tate_twist). It says: “Q<sub>p</sub>(1) is the p-adic cyclotomic character (i.e. the Tate module of the group of roots of unity in the separable closure K<sup>s</sup> of K)”
+
+**Paper or page:** [Berkovich Motives, Definition 5.18](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Proposition 1.6](https://arxiv.org/abs/2412.03382). It says: “The first Tate twist is ℤ(1) = (ℤ<sub>mot</sub>\[𝔾<sub>m</sub>\]/ℤ<sub>mot</sub>\[∗\])\[−1\], i.e. a shift of the reduced homology of 𝔾<sub>m</sub>.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### Torsion effective motivic sheaves prime to the residue characteristic are étale sheaves
+
+**Remember:** Away from the residue characteristic, torsion motives are étale sheaves.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14F20, 19E15. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** An effective motivic sheaf over a base X is an arc-sheaf M of complexes of abelian groups on the Banach rings (complete normed rings) over X that is finitary and ball-invariant. An arc-sheaf is a sheaf for the arc-topology, whose covers are the finite families of maps that are jointly surjective on Berkovich spectra. Finitary means that M commutes with filtered colimits of strictly totally disconnected Banach rings: uniform rings with a profinite Berkovich spectrum and algebraically closed, non-discrete residue fields. Ball-invariant means that M takes the same value on A and on the ring A⟨T⟩<sub>1</sub> of functions on the closed unit ball over A. Such an M is torsion if M ⊗ ℚ = 0. It is p-power torsion, for a prime p, if M becomes zero when p is inverted, so that M is a colimit of objects killed by powers of p. These are the standard meanings in our own wording; the paper uses 'p-power torsion objects' without a definition.
+
+**Problem.** Let A be a Banach ring and p a prime with \|p\| ≥ 1 at every point of the Berkovich spectrum ℳ(A). Then the p-power torsion effective motivic sheaves over A form a category equivalent to the left-completed derived category of p-power torsion étale sheaves. In particular, let C be an algebraically closed nonarchimedean field and n an integer invertible in its residue field. Then the effective motivic sheaves of ℤ/n-modules over C are the complexes of ℤ/n-modules.
+
+**How the definition helps.** By Corollary 6.6 of the paper, a finitary sheaf of ℤ/n-modules with \|n\| ≥ 1 is ball-invariant exactly when it is invariant under change of algebraically closed field, and the paper takes this condition as its description of étale sheaves. The theorem then follows by arc-descent in a few lines: over a strictly totally disconnected A, both sides are the p-power torsion sheaves on the profinite set ℳ(A). The work is in Corollary 6.6, which rests on the computation of free motivic sheaves with transfers (Theorems 6.1 and 6.3). The statement is a rigidity theorem in the style of Suslin, who proved that K-theory modulo n does not change between algebraically closed fields (our own comparison).
+
+**Wikipedia:** [Rigidity (K-theory)](https://en.wikipedia.org/wiki/Rigidity_%28K-theory%29). It says: “the invariance of mod-n algebraic K-theory under the base change between two algebraically closed fields”
+
+**Paper or page:** [Berkovich Motives, Theorem 6.7](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Proposition 1.5](https://arxiv.org/abs/2412.03382). It says: “the subcategory of p-power torsion objects on D<sub>mot</sub><sup>eff</sup>(ℳ(A)) is equivalent to the left-completed derived category of p-power torsion étale sheaves.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [A. Suslin, On the K-theory of algebraically closed fields, Invent. Math. 73 (1983), 241–245](https://doi.org/10.1007/BF01394024)
+
 ### Truncation measures the étale defect
 
 **Remember:** Keep the discarded étale degrees to measure what motivic cohomology misses.
@@ -38681,6 +39948,48 @@ $$”
 
 - [Theodosis Alexandrou and Stefan Schreieder, Truncated pushforwards and refined unramified cohomology](https://arxiv.org/abs/2406.07092)
 - [Vladimir Voevodsky, On motivic cohomology with ℤ/ℓ coefficients (2011)](https://annals.math.princeton.edu/2011/174-1/p11)
+
+### Where \|p\| &lt; 1, the Artin–Schreier sequence on the ball makes p invertible on effective motives
+
+**Remember:** The ball is contractible and x<sup>p</sup> − x maps it onto itself, so 𝔽<sub>p</sub> must vanish.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14G45, 14G22. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** A Banach ring A is a commutative ring that is complete for a norm \|·\|<sub>A</sub> with \|xy\|<sub>A</sub> ≤ \|x\|<sub>A</sub> \|y\|<sub>A</sub>. Its points form the Berkovich spectrum ℳ(A). For a prime number p, the condition \|p\|<sub>A</sub> &lt; 1 says that p has norm less than 1 in A. The paper writes this condition and gives it no name. It implies \|p\| &lt; 1 at every point of ℳ(A). So each residue field has characteristic p or is nonarchimedean with residue characteristic p (our own remark). Examples are the p-adic numbers ℚ<sub>p</sub> and every nonzero Banach ring of characteristic p.
+
+**Problem.** Let p be a prime and A a Banach ring with \|p\|<sub>A</sub> &lt; 1. Then multiplication by p is an isomorphism on every effective motivic sheaf over A. An effective motivic sheaf is an arc-sheaf of complexes on Banach rings over A that commutes with filtered colimits of strictly totally disconnected rings and takes the same value on B and on the functions on the closed unit ball over B.
+
+**How the definition helps.** The condition reduces the question to characteristic p, where the Artin–Schreier sequence lives. The claim can be checked at algebraically closed Banach fields, which are perfectoid here; their arc-site does not change under tilting, and ball-invariance passes to the tilt through the perfectoid ball. In characteristic p, the map x ↦ x<sup>p</sup> − x sends the additive group of the closed unit ball 𝔹 onto itself with kernel 𝔽<sub>p</sub>, which is the Artin–Schreier sequence 0 → 𝔽<sub>p</sub> → 𝔹 → 𝔹 → 0. Scaling by t in 𝔹 contracts the additive sheaf 𝔹, so it becomes zero in ball-invariant sheaves, and then so does 𝔽<sub>p</sub>; hence ℤ/p = 0 and p is invertible (this reading is our own; the paper says only that the sequence shows 𝔽<sub>p</sub> = 0). The work is in the tilting equivalence for perfectoid rings (Étale cohomology of diamonds, Theorems 3.12 and 3.13).
+
+**Wikipedia:** [Artin–Schreier theory](https://en.wikipedia.org/wiki/Artin%E2%80%93Schreier_theory). It says: “any polynomial of the form X<sup>p</sup> − X − α, for α in K, is called an Artin–Schreier polynomial”
+
+**Paper or page:** [Berkovich Motives, Theorem 6.7](https://arxiv.org/abs/2412.03382). It says: “If \|p\|<sub>A</sub> &lt; 1, then p is invertible in D<sub>mot</sub><sup>eff</sup>(ℳ(A)).”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [P. Scholze, Perfectoid spaces, Publ. Math. Inst. Hautes Études Sci. 116 (2012), 245–313](https://doi.org/10.1007/s10240-012-0042-x)
+
+### With transfers, arc-sheafification keeps a finitary presheaf ball-invariant
+
+**Remember:** A transfer sends a point to a finite sum of points.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 19E15, 14G22. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let X be strictly totally disconnected: a uniform Banach ring with a profinite Berkovich spectrum and algebraically closed, non-discrete residue fields. A Banach ring is a complete normed ring, and it is uniform when its norm is the supremum over the points of its spectrum. Make a new category whose objects are the uniform Banach algebras A over X. In it, the maps from A to B are the maps of arc-sheaves of commutative monoids ℕ\[ℳ<sub>arc</sub>(A)/X\] → ℕ\[ℳ<sub>arc</sub>(B)/X\]. Here ℕ\[ℳ<sub>arc</sub>(A)/X\] is the free arc-sheaf of commutative monoids on the space of A, and its sections are finite sums of points. A presheaf of abelian groups with transfer over X is an additive functor A ↦ M(A) from this category to abelian groups.
+
+**Problem.** Let M be a presheaf of abelian groups with transfer over a strictly totally disconnected X. Suppose that M is finitary: it commutes with all filtered colimits of Banach algebras over X. Suppose also that M is ball-invariant: it takes the same value on A and on the ring A⟨T⟩<sub>1</sub> of functions on the closed unit ball over A. Then the derived arc-sheafification of M is again ball-invariant, after inverting each prime p with \|p\| &lt; 1 somewhere on X. Modulo any integer n ≥ 1, it is invariant under change of algebraically closed field.
+
+**How the definition helps.** A map of these monoid sheaves sends a point to a finite sum of points, as a finite correspondence does in Voevodsky's presheaves with transfers (our own comparison), so M comes with trace maps. A ring map A → B gives a map ℳ<sub>arc</sub>(B) → ℳ<sub>arc</sub>(A), which is a map from B to A in the new category, so for M to extend an ordinary presheaf it must turn a map from A to B into M(B) → M(A) (our own reading; the paper says only 'additive functor'). With rational coefficients the trace maps give finite étale descent, and the paper checks a Mayer–Vietoris sequence on the affine line over an algebraically closed field, whose Berkovich spectrum is a tree. With torsion coefficients, Lemma 6.4 joins two points x and x′ of a curve U by a homotopy through the ball inside ℕ\[U\], after adding p times other points to each. The work is in Lemmas 6.4 and 6.5.
+
+**Wikipedia:** [Presheaf with transfers](https://en.wikipedia.org/wiki/Presheaf_with_transfers). It says: “a contravariant additive functor from the category of finite correspondences (defined below) to the category of abelian groups”
+
+**Paper or page:** [Berkovich Motives, Definition 6.2](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Theorem 6.3](https://arxiv.org/abs/2412.03382). It says: “A presheaf M of abelian groups with transfer over X is an additive functor A ↦ M(A) from this category towards abelian groups.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [V. Voevodsky, Cohomological theory of presheaves with transfers, in Cycles, Transfers, and Motivic Homology Theories, Ann. of Math. Stud. 143, Princeton University Press, 2000, 87–137](https://doi.org/10.1515/9781400837120.87)
 
 ### Étale truncation locates the comparison range
 
@@ -38996,6 +40305,190 @@ $$”
 
 - [Jonathan Huang, A MacDonald formula for zeta functions of varieties over finite fields](https://arxiv.org/abs/1707.03479)
 
+### A definition by fibres gives each analytic Banach ring a quasi-pro-étale cover that is strictly totally disconnected
+
+**Remember:** Over each geometric point, the map is a profinite set of copies of the point.
+
+*Makes the theorem clean to state or prove.* MSC 14G22 (Rigid analytic geometry), 14F20, 46J05. arXiv math.AG. Level 4: research.
+
+**Definition.** A map A → B of Banach rings (rings complete for a norm) is quasi-pro-étale if the following holds for each map from A to an algebraically closed Banach field C (a field complete for a multiplicative norm). The uniform completion of B ⊗<sub>A</sub> C is isomorphic to Cont(S, C), the ring of continuous functions from some profinite set S to C. The uniform completion replaces the norm by the supremum over the points of the Berkovich spectrum, the space of bounded multiplicative seminorms.
+
+**Problem.** Let A be an analytic Banach ring, which means that no residue field of A has the discrete norm. Then there is a quasi-pro-étale map A → B that is surjective on Berkovich spectra and such that B is strictly totally disconnected: B is uniform, ℳ(B) is a profinite set, and the residue fields of B are algebraically closed and not discrete. If A is strictly totally disconnected, then B ↦ ℳ(B) is an equivalence from quasi-pro-étale A-algebras B that are strictly totally disconnected to profinite sets over ℳ(A).
+
+**How the definition helps.** The definition looks only at the fibres over algebraically closed fields. So a map that changes the spectrum and keeps the residue fields is quasi-pro-étale at once. For a profinite set S with a map to ℳ(A), the proof builds a uniform A-algebra A<sub>S</sub> with ℳ(A<sub>S</sub>) = S and with the same residue fields. Take S that maps onto ℳ(A). Then a limit of finite étale covers makes the residue fields algebraically closed. The work is the construction of A<sub>S</sub>. It uses transfinite induction and splits the spectrum along the sets {\|f\| ≤ r} and {\|f\| ≥ s}.
+
+**Paper or page:** [Berkovich Motives, Lemma 4.4](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Definition 4.3](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Lemma 4.5](https://arxiv.org/abs/2412.03382). It says: “Let A be an analytic Banach ring. Then there is a quasi-pro-étale cover A → B such that B is strictly totally disconnected.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### A functor that commutes with finite products and filtered colimits is an arc-sheaf with nothing more to check
+
+**Remember:** Finite products and filtered colimits in, sheaf out.
+
+*Makes the theorem clean to state or prove.* MSC 14G22 (Rigid analytic geometry), 14F20, 18F20. arXiv math.AG. Level 4: research.
+
+**Definition.** Fix a Banach ring A (a ring complete for a norm); a Banach A-algebra B is strictly totally disconnected if its norm is the supremum over the points of its Berkovich spectrum ℳ(B) (the space of bounded multiplicative seminorms), ℳ(B) is a profinite set, and each residue field is algebraically closed and not discrete. A functor F from these algebras to sets, to abelian groups or to anima (spaces up to homotopy) is finitary if it commutes with finite products and with filtered colimits. That is, F(B<sub>1</sub> × B<sub>2</sub>) = F(B<sub>1</sub>) × F(B<sub>2</sub>), and F of a completed filtered colimit of algebras B<sub>i</sub> is the colimit of the F(B<sub>i</sub>).
+
+**Problem.** A finitary functor F on the strictly totally disconnected Banach A-algebras is a sheaf for the arc-topology, in which a map B → B′ is a cover when ℳ(B′) → ℳ(B) is surjective. It is even a hypercomplete sheaf. If F has values in abelian groups, then the cohomology of F on each strictly totally disconnected B is zero in positive degrees.
+
+**How the definition helps.** On these rings each cover is built from maps that have a section. An arc-cover B → B′ of a strictly totally disconnected ring is a completed filtered colimit of B-algebras B<sub>i</sub> such that each map B → B<sub>i</sub> has a section (Lemma 4.8), and descent along a map with a section is formal. The B<sub>i</sub> are not strictly totally disconnected, so the proof first extends F to all Banach algebras by quasi-pro-étale sheafification, which keeps the two rules (Lemmas 4.4 to 4.7). It also truncates F, so that each descent diagram is a finite limit, which commutes with the filtered colimit. The work is Lemma 4.8 and Lemma 4.9: an open subset of affine space over B that maps onto ℳ(B) contains a section. That step uses the algebraically closed residue fields.
+
+**Paper or page:** [Berkovich Motives, Theorem 4.1](https://arxiv.org/abs/2412.03382). It says: “that commutes with finite products and with filtered colimits. Then F is a hypercomplete arc-sheaf.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### A Huber ring is analytic exactly when every point of its adic spectrum is analytic
+
+**Remember:** There is no point where all the small elements vanish.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 13J99. arXiv math.AG, math.AC. Level 4: research.
+
+**Definition.** A Huber ring A (a topological ring with an open subring whose topology is given by the powers of a finitely generated ideal) is analytic if its topologically nilpotent elements, those whose powers tend to 0, generate the unit ideal. That means 1 = a<sub>1</sub> f<sub>1</sub> + … + a<sub>n</sub> f<sub>n</sub> for some elements a<sub>i</sub> of A and topologically nilpotent elements f<sub>i</sub>. Every Tate ring is analytic, because it has a topologically nilpotent unit.
+
+**Problem.** Let (A, A<sup>+</sup>) be a complete Huber pair. A point x of the adic spectrum Spa(A, A<sup>+</sup>) is called analytic if the kernel of its valuation, the set of f with \|f(x)\| = 0, is not open in A. Then the ring A is analytic if and only if every point of Spa(A, A<sup>+</sup>) is analytic.
+
+**How the definition helps.** The definition is a condition on the ideal I that the topologically nilpotent elements generate. If the kernel at x is open, each topologically nilpotent f has f<sup>n</sup> in the kernel for large n, so \|f(x)\| = 0. If all of them vanish at x, the kernel contains an ideal of definition and is open. So x is analytic exactly when I does not vanish at x. If I = A, then 1 = a<sub>1</sub> f<sub>1</sub> + … + a<sub>n</sub> f<sub>n</sub>, so this holds at every x. If I ≠ A, a maximal ideal over I is open, and the trivial valuation on its residue field is a point with open kernel. These steps are our own, because the text's proof has a slip. The work is part 2: an analytic point has a rational neighbourhood whose ring of functions is Tate, so analytic is the pointwise form of Tate.
+
+**Paper or page:** [Remark 2.2.7 and Proposition 4.3.1](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “Then a point x ∈ X is analytic if and only if x does not lie in the vanishing locus of I.”
+
+**Sources:**
+
+- [P. Scholze and J. Weinstein, Berkeley Lectures on p-adic Geometry, Princeton University Press, 2020](https://doi.org/10.23943/princeton/9780691202082.001.0001)
+
+### A rank-2 point lies between \|T\| = 1 and \|T\| &lt; 1, so these two open sets do not cover the adic disc
+
+**Remember:** Infinitely close to radius 1 from inside, yet below it by no real amount.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 12J25, 54D05. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let K be a field that is complete for an absolute value with \|a + b\| ≤ max(\|a\|, \|b\|), whose values on nonzero elements are all of ℝ<sub>&gt;0</sub>. Let X = Spa(K⟨T⟩, 𝒪<sub>K</sub>⟨T⟩) be the adic closed unit disc: the space of continuous valuations on the ring K⟨T⟩ of convergent power series that are at most 1 on 𝒪<sub>K</sub>⟨T⟩. Let Γ = ℝ<sub>&gt;0</sub> × γ<sup>ℤ</sup> with the lexicographic order, so that γ is greater than 1 but less than every real number greater than 1. For x in K with \|x\| ≤ 1, r in (0, 1\] and a sign ±, the rank-2 point x<sub>r±</sub> sends f = ∑ a<sub>n</sub> (T − x)<sup>n</sup> to max \|a<sub>n</sub>\| r<sup>n</sup> γ<sup>±n</sup>. The sign + is not allowed for r = 1.
+
+**Problem.** In X, the sets U = {y : \|T(y)\| = 1} and V = ⋃<sub>ε&gt;0</sub> {y : \|T(y)\| ≤ 1 − ε} are open and disjoint, and each real-valued point of X lies in U or in V. But U and V do not cover X. For x in K with \|x\| &lt; 1, the rank-2 point x<sub>1−</sub> lies in neither. The adic disc X is connected.
+
+**How the definition helps.** By the definition, \|T\| = γ<sup>−1</sup> at the point x<sub>1−</sub>, because T = x + (T − x) and \|x\| &lt; 1. This value is less than 1 and greater than each real number 1 − ε, so the point is in neither set. A real-valued point has \|T\| = 1 or \|T\| ≤ 1 − ε for some ε &gt; 0, so it is in U or in V (our own step). The condition on the values of K makes each set {\|T\| ≤ 1 − ε} a rational open set {\|T\| ≤ \|c\| ≠ 0}. It also makes each x<sub>r±</sub> a point of rank 2, because r = \|c\| for some c and so \|(T − x)/c\| = γ<sup>±1</sup> (our own). So the rank-2 points stop this attempt to split the disc. In rigid geometry the same two sets cover all classical points, and a rule on which covers count must exclude them. The work went into the proof that X is connected. The text states this fact and does not prove it.
+
+**Paper or page:** [Example 2.3.7](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “But neither subset contains the rank 2 point x<sub>1−</sub>, where x ∈ K is any element with \|x\| &lt; 1.”
+
+**Sources:**
+
+- [R. Huber, A generalization of formal schemes and rigid analytic varieties, Math. Z. 217 (1994)](https://doi.org/10.1007/BF02571959)
+- [J. Tate, Rigid analytic spaces, Invent. Math. 12 (1971)](https://doi.org/10.1007/BF01403307)
+
+### A totally disconnected Banach ring splits along each open and closed splitting of its spectrum
+
+**Remember:** Profinite spectrum plus supremum norm: the ring is cut wherever the space is cut.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 46J05, 13J07. arXiv math.AG. Level 4: research.
+
+**Definition.** Let A be a Banach ring (a ring complete for a norm), and let ℳ(A) be its Berkovich spectrum, the compact Hausdorff space of bounded multiplicative seminorms on A. Each point x gives a residue field K(x), a field complete for a multiplicative norm. The ring A is totally disconnected if it is analytic (no K(x) has the discrete norm), uniform (the norm of each element is the supremum of its norms in the fields K(x)), and ℳ(A) is a profinite set, that is, its open and closed subsets form a basis.
+
+**Problem.** Let A be a totally disconnected Banach ring. Each splitting of ℳ(A) into two open and closed parts comes from a splitting A = A<sub>1</sub> × A<sub>2</sub> of Banach rings, and the norm of A is the maximum of the two norms. For each point x of ℳ(A), the map A → K(x) is surjective.
+
+**How the definition helps.** For every Banach ring, the open and closed subsets of the spectrum correspond to the idempotents of the ring (Theorem 2.18). So any splitting of ℳ(A) splits A, but in general only as a ring. The uniform condition makes the splitting keep the norm, because the norm of a uniform ring is a supremum over points. The profinite condition gives enough splittings: each point x is the intersection of its open and closed neighbourhoods. So A → K(x) is a completed filtered colimit of projections of A onto factors, and these are surjective. The work is Theorem 2.18. Its proof glues idempotents along the pieces {\|f\| ≤ r} and {\|f\| ≥ r} of the spectrum.
+
+**Paper or page:** [Berkovich Motives, Definition 3.10](https://arxiv.org/abs/2412.03382). It says: “any disconnection of ℳ(A) yields a decomposition A = A<sub>1</sub> × A<sub>2</sub> of Banach rings. This is necessarily an isometry, as A is uniform.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### A unit of norm 1/2 makes every residue field nondiscrete, so every Banach ring has an analytic arc-cover
+
+**Remember:** Adjoin a unit T of size one half and every point becomes nondiscrete.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 46J05, 18F10. arXiv math.AG. Level 4: research.
+
+**Definition.** A Banach ring A is analytic if, for every point x of its Berkovich spectrum ℳ(A), the residue field K(x) is not discrete. The points of ℳ(A) are the multiplicative seminorms on A that are bounded by the norm of A. The field K(x) is the complete field with a multiplicative norm that the point x defines. It is not discrete when some element π of K(x) has 0 &lt; \|π\| &lt; 1.
+
+**Problem.** Every nonzero Banach ring A has an arc-cover by an analytic Banach ring B. Here B is the completion of the ring A\[T, T<sup>−1</sup>\] with the norm for which \|T\| = 1/2 and \|T<sup>−1</sup>\| = 2. An arc-cover is a map A → B for which the map ℳ(B) → ℳ(A) is surjective.
+
+**How the definition helps.** The definition is a test at each point, and one element passes the test at all points at once. At every point x of ℳ(B) we have ‖T‖<sub>x</sub> ≤ 1/2 and ‖T<sup>−1</sup>‖<sub>x</sub> ≤ 2, and the product of the two is ‖1‖<sub>x</sub> = 1. So ‖T‖<sub>x</sub> = 1/2 (our own step). Every residue field of B then has an element of norm strictly between 0 and 1, and B is analytic. The paper states the arc-cover property without proof. It holds because each point x of ℳ(A) extends to B: send T to an element of norm 1/2 in a larger complete field, for example with the Gauss norm ∑ a<sub>i</sub> T<sup>i</sup> ↦ max ‖a<sub>i</sub>‖<sub>x</sub> 2<sup>−i</sup> when x is nonarchimedean (our own check). So a statement that descends along arc-covers may assume such a unit T. The work moves to descent: one must prove that the invariants of interest can be recovered from an arc-cover.
+
+**Paper or page:** [Berkovich Motives, Example 3.4](https://arxiv.org/abs/2412.03382). It says: “Any nonzero Banach ring A admits an arc-cover by the completion of the free seminormed ring A\[T<sup>±1</sup>\]<sub>1/2</sub>”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [K. S. Kedlaya and R. Liu, Relative p-adic Hodge theory: Foundations, Astérisque 371 (2015)](https://doi.org/10.24033/ast.957)
+
+### Affinoid fields turn the points of an adic spectrum into maps to fields, as for Spec
+
+**Remember:** A point of Spa is a field together with a chosen ring of integers.
+
+*Makes the theorem clean to state or prove.* MSC 14G22 (Rigid analytic geometry), 13A18, 12J25. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** An affinoid field is a pair (K, K<sup>+</sup>). Here K is a field that is either discrete or nonarchimedean; nonarchimedean means complete, not discrete, and with a topology given by a real-valued norm with \|a + b\| ≤ max(\|a\|, \|b\|). And K<sup>+</sup> is a valuation ring of K, that is a subring that contains f or f<sup>−1</sup> for each nonzero f, which is open and bounded in K.
+
+**Problem.** Let (A, A<sup>+</sup>) be a Huber pair: a topological ring of the kind used in adic geometry with a subring of integral elements. The points of the adic spectrum Spa(A, A<sup>+</sup>) are in bijection with the continuous maps A → K that send A<sup>+</sup> into K<sup>+</sup>, where (K, K<sup>+</sup>) is an affinoid field and the subfield generated by the image of A is dense in K. Two such maps count as one when an isomorphism of the targets carries one to the other.
+
+**How the definition helps.** A point of Spec A is a map from A to a field that the image generates. The definition adds the two things that a continuous valuation needs: a topology on K, and the ring K<sup>+</sup> of elements of size at most 1. Given a map, the value of a is the class of its image in K<sup>×</sup> modulo the units of K<sup>+</sup>, or 0. Given a point x, the field K is the residue field at x, completed when x is analytic, and K<sup>+</sup> is its ring of elements of value at most 1. The text notes that the definition makes crucial use of the second part of the pair. The work went into showing that the completed residue field at an analytic point is a nonarchimedean field. This needs a real-valued valuation that x gives.
+
+**Paper or page:** [Proposition 4.2.5](https://doi.org/10.23943/princeton/9780691202082.001.0001), [Definition 4.2.4](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “Points of Spa(A, A<sup>+</sup>) are in bijection with maps (A, A<sup>+</sup>) → (K, K<sup>+</sup>) to affinoid fields such that the subfield of K generated by the image of A → K is dense.”
+
+**Sources:**
+
+- [R. Huber, Étale Cohomology of Rigid Analytic Varieties and Adic Spaces, Aspects of Mathematics E30, Vieweg, 1996](https://doi.org/10.1007/978-3-663-09991-8)
+
+### Analytic points have Tate neighbourhoods because a small function is a unit near them
+
+**Remember:** Analytic means that some function with powers tending to 0 does not vanish at the point.
+
+*Makes the theorem clean to state or prove.* MSC 14G22 (Rigid analytic geometry), 13J07, 13A18. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let (A, A<sup>+</sup>) be a Huber pair: A is a topological ring with an open subring A<sub>0</sub> whose topology is given by the powers of a finitely generated ideal I, and A<sup>+</sup> is an open, integrally closed subring of elements whose powers stay bounded. A point x of the adic spectrum Spa(A, A<sup>+</sup>) is a continuous valuation on A that is at most 1 on A<sup>+</sup>. The point x is non-analytic if the set of a in A with \|a(x)\| = 0 is open in A. Otherwise x is analytic.
+
+**Problem.** Let (A, A<sup>+</sup>) be a complete Huber pair. A point x of Spa(A, A<sup>+</sup>) is analytic if and only if x has a rational neighbourhood U whose ring of functions 𝒪<sub>X</sub>(U) is Tate, which means that it contains a unit whose powers tend to 0. All points are analytic if and only if the elements of A whose powers tend to 0 generate the unit ideal.
+
+**How the definition helps.** The pointwise definition makes sense on every Huber pair, not only on Tate rings, which contain a unit whose powers tend to 0. So one can state that it agrees with the definition by Tate neighbourhoods, which the text then uses for any pre-adic space. If the set of zeros of x is not open, it does not contain I, so some f in I has \|f(x)\| ≠ 0. The powers of f tend to 0. Choose n so that \|g(x)\| ≤ \|f(x)\| for all g in I<sup>n</sup>, and let g<sub>1</sub>, …, g<sub>k</sub> generate I<sup>n</sup>. The set U of points y with \|g<sub>i</sub>(y)\| ≤ \|f(y)\| ≠ 0 for all i is a rational neighbourhood of x. The function f vanishes nowhere on U, so it is a unit there, and its powers still tend to 0. Conversely, a continuous valuation with an open set of zeros gives value 0 to a high power of each such unit, which is impossible. The work went into the theorem that a rational set U is the adic spectrum of a complete ring 𝒪<sub>X</sub>(U), in which a function that vanishes nowhere is a unit.
+
+**Paper or page:** [Proposition 4.3.1](https://doi.org/10.23943/princeton/9780691202082.001.0001), [Definition 4.2.1](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “A point x ∈ Spa(A, A<sup>+</sup>) is analytic if and only if there is a rational neighborhood U ⊂ Spa(A, A<sup>+</sup>) of x such that 𝒪<sub>X</sub>(U) is Tate.”
+
+**Sources:**
+
+- [R. Huber, A generalization of formal schemes and rigid analytic varieties, Math. Z. 217 (1994)](https://doi.org/10.1007/BF02571959)
+
+### Arc-covers are stable under base change because the spectrum of a pushout maps onto the fibre product
+
+**Remember:** A cover is a finite family whose spectra fill the spectrum below.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 46J05, 18F20. arXiv math.AG. Level 4: research.
+
+**Definition.** A Banach ring is a ring that is complete for a norm, and its Berkovich spectrum ℳ(A) is the compact Hausdorff space of multiplicative seminorms on A that are bounded by the norm. A point of ℳ(A) is the same as a map from A to a Banach field (a field complete for a multiplicative norm) whose image generates a dense subfield. A family of maps of Banach rings A → B<sub>i</sub> is an arc-cover if, for some finite set of the indices i, the spectra ℳ(B<sub>i</sub>) together map onto ℳ(A).
+
+**Problem.** Arc-covers are stable under base change: if A → B is an arc-cover and A → C is any map of Banach rings, then C → B ⊗<sub>A</sub> C is an arc-cover, where B ⊗<sub>A</sub> C is the completed pushout. So the opposite of the category of Banach rings (of size below a fixed cardinal), with arc-covers, is a site in which every object is quasi-compact and quasi-separated.
+
+**How the definition helps.** The definition asks only for a surjective map of compact Hausdorff spaces. So base change needs one fact about spectra: the map ℳ(B ⊗<sub>A</sub> C) → ℳ(B) ×<sub>ℳ(A)</sub> ℳ(C) is surjective (Proposition 3.2). Then a point of ℳ(C) maps to ℳ(A), lifts to ℳ(B) because A → B is a cover, and the pair lifts to ℳ(B ⊗<sub>A</sub> C) (our own two-line step; the paper's proof says "Clear"). The finite set of indices makes every object quasi-compact (our own). The work is Proposition 3.2. Its proof reduces to a pushout of three Banach fields and shows that 1 keeps norm 1 there, so the pushout is not zero.
+
+**Paper or page:** [Berkovich Motives, Proposition 3.3](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Definition 3.1](https://arxiv.org/abs/2412.03382). It says: “The opposite of the category of Banach rings, endowed with the notion of arc-covers, forms a site where all objects are quasicompact and quasiseparated.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [V. G. Berkovich, Spectral Theory and Analytic Geometry over Non-Archimedean Fields, Mathematical Surveys and Monographs 33, American Mathematical Society, 1990](https://doi.org/10.1090/surv/033)
+
+### Complete Huber pairs from schemes, noetherian formal schemes and rigid spaces are sheafy
+
+**Remember:** Glue only what is a sheaf; noetherian conditions give a sheaf.
+
+*Makes the theorem clean to state or prove.* MSC 14G22 (Rigid analytic geometry), 14F06, 13E05. arXiv math.AG. Level 4: research.
+
+**Definition.** Let (A, A<sup>+</sup>) be a Huber pair and X = Spa(A, A<sup>+</sup>) its adic spectrum, the space of continuous valuations on A that are at most 1 on A<sup>+</sup>. The structure presheaf 𝒪<sub>X</sub> gives each rational subset U of X a complete topological ring 𝒪<sub>X</sub>(U) of functions on U, and gives each open set the inverse limit over the rational subsets in it. The pair (A, A<sup>+</sup>) is sheafy if 𝒪<sub>X</sub> is a sheaf of topological rings: sections on the sets of an open cover that agree on the overlaps glue to exactly one section, and the topology on the sections is the one that the cover induces.
+
+**Problem.** A complete Huber pair (A, A<sup>+</sup>) is sheafy in each of three cases. First, A is discrete. Second, A is finitely generated over a noetherian ring of definition. Third, A is a Tate ring that is strongly noetherian: the rings A⟨T<sub>1</sub>, …, T<sub>n</sub>⟩ of power series with coefficients that tend to 0 are noetherian for all n ≥ 0. The cases cover schemes, noetherian formal schemes and rigid spaces.
+
+**How the definition helps.** The word sheafy lets the theorem say exactly what gluing needs. Not every Huber pair is sheafy: the text names examples of Rost, at the end of section 1 of Huber's paper, and points to further examples of Buzzard and Verberkmoes and of Mihara. Spaces of the form Spa(A, A<sup>+</sup>) can be glued only when their structure presheaves are sheaves, so adic spaces are built from sheafy pairs. The work is Huber's proof that the pairs in the three cases are sheafy. The field ℂ<sub>p</sub> falls under the third case but not the second: ℂ<sub>p</sub>⟨T<sub>1</sub>, …, T<sub>n</sub>⟩ is noetherian, but the ring of integers of ℂ<sub>p</sub> is not (Example 3.1.9 of the same text).
+
+**Paper or page:** [Theorem 3.1.8, Remark 3.1.10 and Definition 3.1.11](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “There are examples due to Rost (see \[Hub94\], end of §1) where 𝒪<sub>X</sub> is not a sheaf.”
+
+**Sources:**
+
+- [R. Huber, A generalization of formal schemes and rigid analytic varieties, Math. Z. 217 (1994)](https://doi.org/10.1007/BF02571959)
+- [K. Buzzard and A. Verberkmoes, Stably uniform affinoids are sheafy, J. reine angew. Math. 740 (2018)](https://doi.org/10.1515/crelle-2015-0089)
+
 ### Dualizable solid modules are perfect complexes, so vector bundles glue
 
 **Remember:** Dualizability is formal, so it glues whenever the module categories glue.
@@ -39014,6 +40507,192 @@ $$”
 
 - [Peter Scholze, Lectures on Analytic Geometry (all results joint with Dustin Clausen), lecture notes, University of Bonn (2019–2020)](https://www.math.uni-bonn.de/people/scholze/Analytic.pdf)
 
+### Each analytic point has exactly one rank-1 generization, which gives the map to the Berkovich space
+
+**Remember:** Drop the infinitesimal part of every value and keep the real part.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14G22 (Rigid analytic geometry), 14G45, 13A18. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let x be an analytic point of an adic spectrum Spa(A, A<sup>+</sup>), with value group Γ. Analytic means that some f in A whose powers tend to 0 has γ = \|f(x)\| ≠ 0. Exactly one order-preserving homomorphism from Γ to the positive real numbers ℝ<sub>&gt;0</sub> sends γ to 1/2. The rank-1 generization x̃ of x is the valuation a ↦ \|a(x)\| followed by this homomorphism. It is a continuous valuation with real values.
+
+**Problem.** The point x̃ is a generization of x, which means that the closure of x̃ contains x. It is the largest generization of x, and the only one of rank 1. Let X = Spa(R, R<sup>+</sup>) be an affinoid perfectoid space, which is an adic spectrum of a special kind, and fix a unit ϖ of R whose powers tend to 0. Its Berkovich space is the space of bounded multiplicative real-valued seminorms on R with \|ϖ\| = 1/2. The map that sends x to x̃, made with f = ϖ, is continuous from X onto this Berkovich space. The Berkovich space is compact and Hausdorff, and it is the largest Hausdorff quotient of X.
+
+**How the definition helps.** The rank-1 generization lets one state how an adic spectrum maps onto a Berkovich space, point by point. The powers of f tend to 0 and x is continuous, so the powers γ<sup>n</sup> fall below every element of Γ. This is the only condition in the lemma that gives the homomorphism to ℝ<sub>&gt;0</sub>, so the definition applies to every analytic point. The kernel of the homomorphism is the largest convex subgroup other than Γ: the elements that are infinitely close to 1. The generizations of x come from the convex subgroups other than Γ, so x̃ is the largest one, and no other has rank 1 (our own step from the cited proposition). The work went into Huber's proposition on generizations, into the lemma, which the text leaves as an exercise, and into Scholze's proof of the statement on the Berkovich space in his paper on diamonds.
+
+**Paper or page:** [Proposition 4.2.5](https://doi.org/10.23943/princeton/9780691202082.001.0001), [Lemma 4.2.2](https://doi.org/10.23943/princeton/9780691202082.001.0001), [Étale cohomology of diamonds, Proposition 13.9](https://arxiv.org/abs/1709.07343). It says: “the maximal generalization corresponds to the rank-1-valuation x̃ introduced above”
+
+**Sources:**
+
+- [P. Scholze, Étale cohomology of diamonds, arXiv:1709.07343](https://arxiv.org/abs/1709.07343)
+- [V. G. Berkovich, Spectral Theory and Analytic Geometry over Non-Archimedean Fields, Mathematical Surveys and Monographs 33, American Mathematical Society, 1990](https://doi.org/10.1090/surv/033)
+
+### Finitary arc-sheaves are closed under all colimits because they are functors with two rules
+
+**Remember:** Test filtered colimits only where every cover nearly splits.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 14F20, 18F20. arXiv math.AG. Level 4: research.
+
+**Definition.** Let X be a small arc-stack, a sheaf of anima (spaces up to homotopy) on Banach rings for the arc-topology, whose covers are the maps that are surjective on Berkovich spectra, and let D(X<sub>arc</sub>, ℤ) be the ∞-category of arc-hypersheaves over X with values in complexes of abelian groups. An object M of D(X<sub>arc</sub>, ℤ) is finitary if its restriction to strictly totally disconnected Banach rings over X commutes with filtered colimits; these are the Banach rings with supremum norm, profinite spectrum and algebraically closed, non-discrete residue fields. The finitary objects form the full subcategory D<sub>fin</sub>(X, ℤ).
+
+**Problem.** The category D<sub>fin</sub>(X, ℤ) is equivalent to the category of functors from strictly totally disconnected Banach rings over X to D(ℤ) that commute with finite products and with filtered colimits. So D<sub>fin</sub>(X, ℤ) is closed under all colimits and under truncations in D(X<sub>arc</sub>, ℤ), and it is left-complete: each object is the limit of its truncations.
+
+**How the definition helps.** A functor on strictly totally disconnected Banach rings that commutes with finite products and filtered colimits is already an arc-sheaf (Theorem 4.1). So a finitary sheaf is such a functor and nothing more. Colimits and truncations of these functors are taken value by value, and they keep the two rules (our own step; the paper says "immediate"). The work is Theorem 4.1. The test uses only strictly totally disconnected rings for a reason: on all Banach rings, limits of truncations may not converge fast enough for unbounded complexes (Remark 4.11).
+
+**Paper or page:** [Berkovich Motives, Proposition 4.13](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Proposition 4.12](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Definition 4.10](https://arxiv.org/abs/2412.03382). It says: “The subcategory D<sub>fin</sub>(X, ℤ) ⊂ D(X<sub>arc</sub>, ℤ) is stable under all colimits, truncations, and is left-complete.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### Finitary sheaves satisfy excision for an open immersion of arc-stacks
+
+**Remember:** On a profinite spectrum an open set is a union of open and closed pieces.
+
+*Makes the theorem clean to state or prove.* MSC 14G22 (Rigid analytic geometry), 14F20. arXiv math.AG. Level 4: research.
+
+**Definition.** A small arc-stack is a sheaf of spaces on Banach rings (rings complete for a norm) for the arc-topology, in which the covers are the maps that are surjective on Berkovich spectra. Each Banach ring A gives such a sheaf ℳ<sub>arc</sub>(A). A map j: U → X of small arc-stacks is an open immersion if, for each map ℳ<sub>arc</sub>(A) → X, the fibre product U ×<sub>X</sub> ℳ<sub>arc</sub>(A) is the subsheaf of ℳ<sub>arc</sub>(A) that comes from an open subset of the Berkovich spectrum ℳ(A), the compact Hausdorff space of bounded multiplicative seminorms on A.
+
+**Problem.** Let j: U → X be an open immersion of small arc-stacks. Let i: Z → X be the closed complement, whose points over a Banach ring A are the points of X that do not meet U. Let M be a finitary arc-sheaf on X, that is, an object of D(X<sub>arc</sub>, ℤ) that commutes with filtered colimits of strictly totally disconnected Banach rings. Then the triangle j<sub>!</sub> j<sup>\*</sup> M → M → i<sub>\*</sub> i<sup>\*</sup> M is exact, where j<sub>!</sub> is the left adjoint of j<sup>\*</sup>.
+
+**How the definition helps.** The definition is tested after pullback to each Banach ring, and the terms of the triangle satisfy descent. So the proof may take X = ℳ<sub>arc</sub>(A) with A strictly totally disconnected. Then ℳ(A) is profinite, and the open set U is an increasing union of subsets U<sub>k</sub> that are open and closed. For each U<sub>k</sub> the triangle comes from a splitting of the space into two open and closed parts. A finitary sheaf commutes with the filtered colimit over k, and this gives the triangle for U. The work is in two earlier results: strictly totally disconnected Banach rings form a basis (Corollary 3.12), and open immersions are finitary maps, so that j<sub>!</sub> keeps finitary sheaves (Lemma 4.23 and Proposition 4.24).
+
+**Paper or page:** [Berkovich Motives, Proposition 4.25](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Definition 4.21](https://arxiv.org/abs/2412.03382). It says: “Then the triangle j<sub>!</sub> j<sup>\*</sup> M → M → i<sub>\*</sub> i<sup>\*</sup> M is exact for all M ∈ D<sub>fin</sub>(X, ℤ).”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### On a sheafy analytic affinoid adic space, vector bundles are finite projective modules
+
+**Remember:** Locally free on Spa(A, A<sup>+</sup>) means projective over A.
+
+*Makes the theorem clean to state or prove.* MSC 14G22 (Rigid analytic geometry), 13C10, 14F06. arXiv math.AG. Level 4: research.
+
+**Definition.** Let X be an adic space with its sheaf of rings 𝒪<sub>X</sub>. A vector bundle on X is a sheaf of 𝒪<sub>X</sub>-modules that is locally finite free: each point of X has an open neighbourhood U on which the sheaf is isomorphic to a direct sum of n copies of the restriction of 𝒪<sub>X</sub> to U, for some n ≥ 0. A finite projective module over a ring A is a direct summand of a free module A<sup>n</sup>.
+
+**Problem.** Let (A, A<sup>+</sup>) be a complete Huber pair that is sheafy (its structure presheaf is a sheaf) and analytic (the topologically nilpotent elements of A generate the unit ideal). Let X = Spa(A, A<sup>+</sup>). Then the functor that sends a finite projective A-module M to the sheaf M ⊗ 𝒪<sub>X</sub>, with the tensor product over A, is an equivalence from finite projective A-modules to vector bundles on X.
+
+**How the definition helps.** The definition is local on X, as for schemes, and asks nothing of the ring A. The theorem says that on an affinoid space this local notion is plain algebra over A. The work is a gluing theorem of Kedlaya and Liu. The proof reduces each cover to simple covers, such as the cover of X by {\|f\| ≤ 1} and {\|f\| ≥ 1}. Then it glues modules as Beauville and Laszlo did for a ring and its completion along one element. That gluing does not follow from flat descent, because the completion map need not be flat for a ring that is not noetherian. The text does not say complete. We add it (our own), because for ℚ with the p-adic topology the functor is not full: global sections of 𝒪<sub>X</sub> give ℚ<sub>p</sub>, not ℚ.
+
+**Paper or page:** [Theorem 5.2.8](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “The functor from finite projective A-modules to locally finite free 𝒪<sub>X</sub>-modules is an equivalence.”
+
+**Sources:**
+
+- [K. S. Kedlaya and R. Liu, Relative p-adic Hodge theory: Foundations, Astérisque 371 (2015)](https://doi.org/10.24033/ast.957)
+- [P. Scholze and J. Weinstein, Berkeley Lectures on p-adic Geometry, Princeton University Press, 2020](https://doi.org/10.23943/princeton/9780691202082.001.0001)
+
+### Over ℂ, sheaves for the arc-topology are sheaves on compact Hausdorff spaces
+
+**Remember:** Over ℂ a Banach algebra counts only through its compact space of characters.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 46J10, 18F10. arXiv math.AG, math.FA. Level 4: research.
+
+**Definition.** A Banach ℂ-algebra is a complex algebra that is complete for a norm. Its Berkovich spectrum ℳ(A) is the compact Hausdorff space of bounded multiplicative seminorms on A. The arc-site of Banach ℂ-algebras is the opposite of the category of Banach ℂ-algebras, with arc-covers as covers: a family A → B<sub>i</sub> is an arc-cover if finitely many of the spaces ℳ(B<sub>i</sub>) together map onto ℳ(A).
+
+**Problem.** The arc-site of Banach ℂ-algebras has the same category of sheaves as the site of compact Hausdorff spaces, in which a cover is a finite family of maps that are jointly surjective. This is the site that defines condensed sets. Also, for a Banach ℂ-algebra A, the finitary arc-sheaves over A are the sheaves on the space ℳ(A): the category D<sub>fin</sub>(ℳ<sub>arc</sub>(A), ℤ) is the left-completed derived category of sheaves of abelian groups on ℳ(A).
+
+**How the definition helps.** An arc-cover is defined by a surjective map of compact Hausdorff spaces, so A ↦ ℳ(A) sends covers to covers. Let B = Cont(ℳ(A), ℂ) be the ring of continuous functions. The map A → B is an arc-cover, and the uniform completion of B ⊗<sub>A</sub> B is B again (Example 3.8). So A and B give the same arc-sheaf, and each Banach ℂ-algebra can be replaced by a ring of continuous functions on a compact Hausdorff space. The paper calls the theorem immediate from this example. The work is the example, which rests on the Gelfand–Mazur theorem: each residue field is ℂ (our own remark). The second statement reduces by descent to profinite ℳ(A).
+
+**Wikipedia:** [Condensed mathematics](https://en.wikipedia.org/wiki/Condensed_mathematics). It says: “A condensed set is a sheaf of sets on the site of profinite sets, with the Grothendieck topology given by finite, jointly surjective collections of maps.”
+
+**Paper or page:** [Berkovich Motives, Proposition 3.9](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Theorem 4.14](https://arxiv.org/abs/2412.03382). It says: “The arc-site on Banach ℂ-algebras is Morita equivalent to the site of compact Hausdorff spaces, with finite collections of jointly surjective maps as covers.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### Proper means quasi-compact and quasi-separated, and base change for such maps is formal
+
+**Remember:** Spectra are already compact Hausdorff, so proper only has to mean finite in size.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 14F20. arXiv math.AG. Level 4: research.
+
+**Definition.** A small arc-stack is a sheaf of anima (spaces up to homotopy) on Banach rings for the arc-topology, whose covers are the maps that are surjective on Berkovich spectra. A map f: Y → X of small arc-stacks is proper if it is 0-truncated (its fibres are sheaves of sets), quasi-compact and quasi-separated. Here quasi-compact means that the pullback of Y to the sheaf of each Banach ring is covered by the sheaves of finitely many Banach rings, and quasi-separated means that the diagonal of f is quasi-compact.
+
+**Problem.** Let f: Y → X be a proper map of small arc-sheaves with finite cohomological dimension, which means that the cohomological dimensions of its fibres are bounded. Then the pushforward f<sub>\*</sub> sends finitary arc-sheaves on Y (those that commute with filtered colimits of strictly totally disconnected Banach rings) to finitary arc-sheaves on X, and on finitary sheaves f<sub>\*</sub> commutes with every base change X′ → X.
+
+**How the definition helps.** For schemes, proper base change in étale cohomology is a hard theorem. Here base change for f<sub>\*</sub> on all arc-sheaves is formal: each Banach ring over X is an object of the site of X, so the value of f<sub>\*</sub>M on it is the value of M on the pullback of Y (our own reading of the paper's remark that everything is a slice). The content is that f<sub>\*</sub>M is finitary. Quasi-compact and quasi-separated are what the proof needs: Y is resolved by sheaves of Banach rings, and a bounded-below finitary sheaf extends to all uniform Banach rings and still commutes with filtered colimits (Lemma 4.7). That lemma carries the work. Finite cohomological dimension lets the proof pass from bounded-below complexes to all complexes. No closedness is asked, because Berkovich spectra are already compact Hausdorff (our own remark). The projection formula can still fail for proper maps (Example 4.26).
+
+**Paper or page:** [Berkovich Motives, Definition 4.19](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Theorem 4.20](https://arxiv.org/abs/2412.03382). It says: “A 0-truncated map f : Y → X of small arc-stacks is proper if it is qcqs.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### Sheaves on Banach rings replace a category of Berkovich spaces, and a size bound makes them a category
+
+**Remember:** A space is what it does to Banach rings; small means built from a set of them.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14G22 (Rigid analytic geometry), 18F20, 14A20. arXiv math.AG. Level 4: research.
+
+**Definition.** An arc-sheaf is a functor from Banach rings (rings complete for a norm) to sets that satisfies the sheaf condition for arc-covers, the families A → B<sub>i</sub> for which finitely many of the Berkovich spectra ℳ(B<sub>i</sub>), the spaces of bounded multiplicative seminorms, together map onto ℳ(A); an arc-stack is the same with values in anima (spaces up to homotopy), which include groupoids. Each Banach ring A gives the arc-sheaf ℳ<sub>arc</sub>(A), the arc-sheafification of B ↦ Hom(A, B). An arc-sheaf or arc-stack is small if it is a colimit of the ℳ<sub>arc</sub>(A) over a diagram indexed by a set.
+
+**Problem.** For each uncountable regular cardinal κ, the Banach rings with fewer than κ elements form a site with the arc-covers. When κ grows, the pullback functor on arc-sheaves is fully faithful, and its image is the arc-sheaves that commute with κ-filtered colimits. So the small arc-sheaves, the union over all κ, form a category that contains ℳ<sub>arc</sub>(A) for every Banach ring A; they are the arc-sheaves that commute with κ-filtered colimits for some κ.
+
+**How the definition helps.** The definition takes a space to be a sheaf on Banach rings. So no category of Berkovich spaces has to be built by gluing, and a construction on Banach rings that satisfies descent for arc-covers extends to every small arc-stack (our own summary of how the paper uses the definition). The size bound is needed because all Banach rings do not form a set. The work is the comparison between two cardinals. The paper says that the arguments of Waterhouse for the fpqc topology adapt, and that they are easier here because arc-covers are easier to produce. The paper does not define the word arc-stack in a numbered statement; it speaks of stacks on Banach rings and of an arc-sheaf of anima (Definition 5.1), and the reading as a sheaf of anima is our own.
+
+**Paper or page:** [Berkovich Motives, Introduction, text after Definition 1.1](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Proposition 3.3](https://arxiv.org/abs/2412.03382). It says: “We will work with the union of these categories over all κ; this is the category of small arc-sheaves, i.e. those that are a small colimit of ℳ<sub>arc</sub>(A)'s.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [W. C. Waterhouse, Basically bounded functors and flat sheaves, Pacific J. Math. 57 (1975), no. 2, 597–610](https://doi.org/10.2140/pjm.1975.57.597)
+
+### Strictly totally disconnected Banach rings form a basis of the arc-topology
+
+**Remember:** A profinite set of geometric points, with the supremum norm.
+
+*Makes the theorem clean to state or prove.* MSC 14G22 (Rigid analytic geometry), 46J05, 14F20. arXiv math.AG. Level 4: research.
+
+**Definition.** Let A be a Banach ring (a ring complete for a norm), let ℳ(A) be its Berkovich spectrum, the compact Hausdorff space of bounded multiplicative seminorms on A, and let K(x) be the residue field at a point x, a field complete for a multiplicative norm. The ring A is strictly totally disconnected if it is uniform (the norm of each element is the supremum of its norms in the fields K(x)), ℳ(A) is a profinite set, and each K(x) is algebraically closed and not discrete. So each K(x) is ℂ or an algebraically closed non-archimedean field.
+
+**Problem.** Every Banach ring has an arc-cover by a strictly totally disconnected Banach ring; here a map A → B is an arc-cover when ℳ(B) → ℳ(A) is surjective. So the strictly totally disconnected Banach rings form a basis of the arc-topology, and an arc-sheaf is determined by its values on them.
+
+**How the definition helps.** The definition lists what a bounded product of algebraically closed fields has. The paper states the corollary without proof; the following assembly is our own. Start with a Banach ring A. Adjoin an invertible T with \|T\| = 1/2, so that no residue field is discrete (Example 3.4). Then map A to the bounded product of the fields C(x), where x runs over ℳ(A) and C(x) is a completed algebraic closure of K(x). Each point of ℳ(A) is hit, so this is an arc-cover (as in Example 3.6, with the fields enlarged). The product is strictly totally disconnected by Proposition 3.11. The work is that proposition: the spectrum of the product is the set of ultrafilters on the index set, and each residue field is an ultraproduct, which is again algebraically closed.
+
+**Paper or page:** [Berkovich Motives, Corollary 3.12](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Definition 1.3](https://arxiv.org/abs/2412.03382). It says: “There is a basis for the arc-topology consisting of strictly totally disconnected Banach rings.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### The left adjoint of pullback keeps finitary sheaves because finitary maps compose
+
+**Remember:** A point defined in the limit, over a base point defined at a finite stage, is defined at a finite stage.
+
+*True by definition.* MSC 14G22 (Rigid analytic geometry), 14F20, 18F20. arXiv math.AG. Level 4: research.
+
+**Definition.** A small arc-stack is a sheaf of anima (spaces up to homotopy) on Banach rings for the arc-topology, whose covers are the maps that are surjective on Berkovich spectra. A map f: Y → X of small arc-stacks is finitary if, for each completed filtered colimit A = colim A<sub>i</sub> of strictly totally disconnected Banach rings (rings with supremum norm, profinite spectrum and algebraically closed, non-discrete residue fields), the square with corners colim Y(A<sub>i</sub>), Y(A), colim X(A<sub>i</sub>) and X(A) is cartesian. In words, a point of Y over A whose image in X comes from some A<sub>i</sub> itself comes from some A<sub>i</sub>, in a unique way up to passing further along the colimit.
+
+**Problem.** Let f: Y → X be a finitary map of small arc-stacks. The pullback f<sup>\*</sup> on derived categories of arc-sheaves of abelian groups has a left adjoint f<sub>♯</sub>, and f<sub>♯</sub> sends finitary sheaves to finitary sheaves. So f<sub>♯</sub>: D<sub>fin</sub>(Y, ℤ) → D<sub>fin</sub>(X, ℤ) is left adjoint to f<sup>\*</sup>. It satisfies the projection formula f<sub>♯</sub>(M ⊗ f<sup>\*</sup> N) ≅ f<sub>♯</sub>M ⊗ N.
+
+**How the definition helps.** For sheaves of spaces, f<sub>♯</sub> sends a sheaf Z over Y to the same Z, now over X through f (our own description). The paper notes that a map Z → Y is finitary exactly when Z is a finitary arc-sheaf over Y. So the image of a finitary sheaf of spaces under f<sub>♯</sub> is the composite Z → Y → X, and a composite of finitary maps is finitary because cartesian squares paste (Lemma 4.23). The paper says that the proposition is this assertion. The work is to show that useful maps are finitary. Each open immersion is finitary, because the norm on a filtered colimit is the infimum of the norms on the terms.
+
+**Paper or page:** [Berkovich Motives, Proposition 4.24](https://arxiv.org/abs/2412.03382), [Berkovich Motives, Definition 4.22](https://arxiv.org/abs/2412.03382). It says: “This is even true unstably, and then it is simply the assertion that a composite of two finitary maps is finitary.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### Valuations of any rank give the adic closed unit disc five types of points
+
+**Remember:** Points, discs, discs of odd radius, vanishing nests of discs, and discs with a side.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14G22 (Rigid analytic geometry), 12J25, 32P05. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let K be an algebraically closed field that is complete for a nontrivial absolute value with \|a + b\| ≤ max(\|a\|, \|b\|). Let K⟨T⟩ be the ring of power series ∑ a<sub>n</sub> T<sup>n</sup> with a<sub>n</sub> → 0, and 𝒪<sub>K</sub> the ring of a with \|a\| ≤ 1. The adic closed unit disc X = Spa(K⟨T⟩, 𝒪<sub>K</sub>⟨T⟩) is the set of continuous valuations on K⟨T⟩ that are at most 1 on 𝒪<sub>K</sub>⟨T⟩, up to equivalence. A point has type 1 if it is f ↦ \|f(x)\| for some x in K with \|x\| ≤ 1. It has type 2 or 3 if it is f ↦ sup \|f(y)\| over a disc D(x, r) = {y : \|y − x\| ≤ r} with 0 &lt; r ≤ 1, where r is a value of K (type 2) or is not (type 3). It has type 4 if it is the infimum of such sup valuations over a nested family of discs with empty intersection. It has type 5 if it is not equivalent to a real-valued valuation; then it has rank 2.
+
+**Problem.** Every point of X has exactly one of the five types. Suppose that K is also spherically complete, which means that every nested family of discs has a common point, and that its value group is ℝ<sub>&gt;0</sub>. Then only the types 1, 2 and 5 occur. The points of types 1 and 5 are closed, the closure of a point of type 2 adds only points of type 5, and X has Krull dimension 1: its longest chains of points, each in the closure of the one before, have two points.
+
+**How the definition helps.** The definition of X asks for all continuous valuations, with any totally ordered value group. So the list must include points that no real-valued absolute value gives. This is why a fifth type exists and why the classification is a list of valuations. Types 3 and 4 need a radius outside the value group or nested discs with empty intersection, so the two extra conditions remove them. The text gives formulas for the three types of the special case and refers to Wedhorn's notes for the general list. The wording of types 3 and 4 above is our own. The work is the proof that X has no other points, which the text does not give.
+
+**Paper or page:** [Example 2.3.7](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “If K is algebraically closed, is spherically complete, and has valuation group ℝ<sub>&gt;0</sub>, then there are only three classes of points”
+
+**Sources:**
+
+- [R. Huber, A generalization of formal schemes and rigid analytic varieties, Math. Z. 217 (1994)](https://doi.org/10.1007/BF02571959)
+- [V. G. Berkovich, Spectral Theory and Analytic Geometry over Non-Archimedean Fields, Mathematical Surveys and Monographs 33, American Mathematical Society, 1990](https://doi.org/10.1090/surv/033)
+
 ### Zariski-constructible sheaves give rigid spaces six functors and perverse sheaves
 
 **Remember:** Cut into locally closed analytic strata with finite locally constant stalks.
@@ -39031,6 +40710,24 @@ $$”
 **Sources:**
 
 - [Bhargav Bhatt, David Hansen, The six functors for Zariski-constructible sheaves in rigid geometry, arXiv:2101.09759v2 (2021)](https://arxiv.org/abs/2101.09759v2)
+
+### Étale maps of arc-stacks are locally disjoint unions of open subsets, so they are cohomologically étale
+
+**Remember:** Finitary with finite fibres: locally a finite stack of open pieces.
+
+*True by definition. Confidence: medium.* MSC 14G22 (Rigid analytic geometry), 14F20, 14F42. arXiv math.AG. Level 4: research.
+
+**Definition.** A map f: Y → X of small arc-stacks is étale if it is finitary and has finite geometric fibres. Finitary means that Y commutes with filtered colimits of strictly totally disconnected Banach rings, relative to X; these are the test rings whose Berkovich spectrum is a profinite set with algebraically closed fields at its points. A geometric fibre is the pullback of Y to a point ℳ<sub>arc</sub>(C) → X, where C is an algebraically closed non-discrete Banach field. An étale map need not be separated: two points of a fibre may collide.
+
+**Problem.** Every étale map f of small arc-stacks is !-able and cohomologically étale for motivic sheaves. So the pushforward with compact support f<sub>!</sub> is defined, and, roughly, the exceptional pullback f<sup>!</sup> agrees with the pullback f<sup>\*</sup>, as it does for an open immersion.
+
+**How the definition helps.** The definition asks only for two conditions that are easy to check, and the proof in the paper is one line: étale locally on the target, an étale map is covered by disjoint unions of open subsets. For an open immersion j the functor j<sub>!</sub> exists and is the left adjoint of j<sup>\*</sup> (Proposition 9.4), so j<sup>!</sup> = j<sup>\*</sup>. Both properties are local on the target, so they pass to every étale map (our own unpacking). The work is in Proposition 9.4, in the general rules that extend the class of !-able maps along local covers, and in the local description itself, which the paper does not prove in detail; one step toward it is that a finitary injection is an open immersion (Lemma 4.23, our own pointer). The paper does not define cohomologically étale. The precise definition is in Scholze's lectures on six-functor formalisms (arXiv:2510.26269), which are not on disk. The gloss f<sup>!</sup> = f<sup>\*</sup> is our own and gives only the main consequence of the definition.
+
+**Paper or page:** [Berkovich Motives, Proposition 9.5](https://arxiv.org/abs/2412.03382). It says: “All étale maps (i.e. finitary maps with finite geometric fibres) are !-able and cohomologically étale.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Propositions 9.4 and 9.5](https://arxiv.org/abs/2412.03382)
 
 ### Arithmetic restriction selects Galois-finite functions
 
@@ -39382,6 +41079,25 @@ $$”
 - [B. Bhatt and P. Scholze, Prisms and prismatic cohomology, Annals of Mathematics 196 (2022)](https://doi.org/10.4007/annals.2022.196.3.5)
 - [B. Bhatt, M. Morrow and P. Scholze, Integral p-adic Hodge theory, Publications Mathématiques de l'IHÉS 128 (2018)](https://doi.org/10.1007/s10240-019-00102-z)
 
+### A space on which every étale cover splits is a profinite family of geometric points
+
+**Remember:** Every étale cover has a section, so nothing étale is left to see.
+
+*Makes the theorem clean to state or prove.* MSC 14G45 (Perfectoid spaces and mixed characteristic), 14G22, 14F20. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** A perfectoid space is an adic space that is covered by adic spectra Spa(R, R<sup>+</sup>) of perfectoid rings; these are complete topological rings in which, roughly, each element has a p-th root up to a small error. A perfectoid space X is strictly totally disconnected if it is quasi-compact and quasi-separated and every étale cover of X splits, that is, has a section. It is totally disconnected if the same holds for every open cover.
+
+**Problem.** A quasi-compact quasi-separated perfectoid space is strictly totally disconnected if and only if each connected component is of the form Spa(C, C<sup>+</sup>) with C an algebraically closed perfectoid field. Every affinoid perfectoid space X has an affinoid pro-étale surjective map X̃ → X from a strictly totally disconnected space X̃.
+
+**How the definition helps.** The definition is a splitting rule, so the cover is built to satisfy it. Take the inverse limit of all affinoid étale covers of X, and repeat this countably many times. An étale cover of the limit comes from a finite stage, and it splits at the next stage (Étale cohomology of diamonds, Lemma 7.18). For the components: a finite extension L of a perfectoid field K gives an étale cover of Spa(K, K<sup>+</sup>) with no section, so K must be algebraically closed (Proposition 7.16 there). The work is in two results of that paper: an étale map to an inverse limit of affinoid perfectoid spaces comes from a finite stage, and a totally disconnected space has components of the form Spa(K, K<sup>+</sup>).
+
+**Paper or page:** [Definition 9.1.6](https://doi.org/10.23943/princeton/9780691202082.001.0001), [Étale cohomology of diamonds, Lemma 7.18](https://arxiv.org/abs/1709.07343). It says: “for strictly totally disconnected spaces, one has in addition that K is algebraically closed; cf. \[Sch17, Lemma 7.3, Proposition 7.16\], and this property characterizes these spaces.”
+
+**Sources:**
+
+- [P. Scholze and J. Weinstein, Berkeley Lectures on p-adic Geometry, Annals of Mathematics Studies 207, Princeton University Press, 2020](https://doi.org/10.23943/princeton/9780691202082.001.0001)
+- [P. Scholze, Étale cohomology of diamonds, arXiv:1709.07343 (2017)](https://arxiv.org/abs/1709.07343)
+
 ### Almost modules make the integral structure sheaf acyclic on perfectoid spaces
 
 **Remember:** Ignore anything that the small ideal kills.
@@ -39437,6 +41153,27 @@ $$”
 
 - [L. Fargues and J.-M. Fontaine, Courbes et fibrés vectoriels en théorie de Hodge p-adique, Astérisque 406 (2018)](https://doi.org/10.24033/ast.1056)
 
+### Defined on the arc-site, effective motivic sheaves on X and on its tilt agree
+
+**Remember:** Tilting keeps the arc-site, so it keeps the motives.
+
+*True by definition. Confidence: medium.* MSC 14G45 (Perfectoid spaces and mixed characteristic), 14F42, 14G22. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Fix a prime p. An arc-stack is a sheaf of groupoids on Banach rings (complete normed rings) for the arc-topology, whose covers are the finite families of maps that are jointly surjective on Berkovich spectra. Let X be an arc-stack with \|p\| &lt; 1 everywhere. A perfectoid Banach ring B has a tilt B<sup>♭</sup>: the limit of B along x ↦ x<sup>p</sup>, made into a perfect ring of characteristic p. An untilt of a perfectoid ring R of characteristic p is a perfectoid ring B with an isomorphism B<sup>♭</sup> ≅ R. The tilt X<sup>♭</sup> is the arc-stack in characteristic p whose points over such an R are the pairs of an untilt B of R and a point of X over B. The paper uses X<sup>♭</sup> without a numbered definition; this wording, modelled on Scholze's diamonds, is our own.
+
+**Problem.** Let X be an arc-stack with \|p\| &lt; 1 everywhere, with tilt X<sup>♭</sup>. Then tilting gives an equivalence between the effective motivic sheaves on X and on X<sup>♭</sup>, and p is invertible in both categories. Effective motivic sheaves are the arc-sheaves of complexes that commute with filtered colimits of strictly totally disconnected Banach rings and take the same value on a ring and on the closed unit ball over it. For instance, the effective motivic sheaves over an algebraically closed field C of mixed characteristic and over C<sup>♭</sup> agree.
+
+**How the definition helps.** Effective motivic sheaves are sheaves on the arc-site, and tilting identifies the arc-site of X with the arc-site of X<sup>♭</sup>, so the two categories can differ only in what ball-invariance means. Under tilting, ball-invariance over X<sup>♭</sup> becomes invariance under the perfectoid ball over X, the ball with all p-power roots of the coordinate T adjoined, so the work is to compare the two balls. The map T ↦ T<sup>p</sup> of the ball has a trace map, and the trace divided by p splits the pullback on sections; this needs p to be invertible, which holds by Theorem 6.7. Going up the tower of p-th roots, invariance under the perfectoid ball then gives invariance under the ball. The equivalence of arc-sites rests on the tilting equivalence for perfectoid rings.
+
+**Wikipedia:** [Perfectoid space](https://en.wikipedia.org/wiki/Perfectoid_space). It says: “the tilting functor (-)<sup>♭</sup> induces an equivalence of categories between perfectoid spaces over K and perfectoid spaces over K<sup>♭</sup>”
+
+**Paper or page:** [Berkovich Motives, Proposition 6.8](https://arxiv.org/abs/2412.03382). It says: “The arc-sites are equivalent under tilting; thus, the only difference is a priori the condition of ball-invariance.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [A. Vezzani, A motivic version of the theorem of Fontaine and Wintenberger, Compos. Math. 155 (2019), 38–88](https://doi.org/10.1112/S0010437X18007595)
+
 ### Frobenius descent identifies sections with eigenvectors
 
 **Remember:** A twist turns a fixed-section condition into an eigenvalue condition.
@@ -39452,6 +41189,26 @@ $$”
 **nLab:** [Fargues-Fontaine curve](https://ncatlab.org/nlab/show/Fargues-Fontaine+curve). It says: “The (relative) Fargues-Fontaine curve $X<sub>S</sub>$ is then defined to be $Y<sub>S</sub>/\\phi<sub>S</sub><sup>{\\mathbb{Z}}$</sup>, where $\\phi<sub>S</sub>$ is the Frobenius on $S$.”
 
 **Sources:** none listed.
+
+### Motivic sheaves on a v-stack give, with torsion coefficients, the overconvergent étale sheaves
+
+**Remember:** The arc-topology forgets higher rank points, so its sheaves are overconvergent.
+
+*Makes the theorem clean to state or prove.* MSC 14G45 (Perfectoid spaces and mixed characteristic), 14F42, 14F20. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** A small v-stack is a stack on perfectoid spaces of characteristic p for the v-topology. A v-cover Spa(S, S<sup>+</sup>) → Spa(R, R<sup>+</sup>) must be surjective on all points, including the points given by valuations of higher rank (there is also a quasicompactness condition). The arc-topology on the same test objects asks for surjectivity only on the points of rank 1, so it has more covers. Each small v-stack X has a corresponding small arc-stack Y, its sheafification for the arc-topology. Motivic sheaves on X are taken to be motivic sheaves on Y, so the category attached to X is D<sub>mot</sub>(Y); Scholze's later paper on local Langlands writes it D<sub>mot</sub><sup>oc</sup>(X), for overconvergent.
+
+**Problem.** Let X be a small v-stack with corresponding small arc-stack Y, and let n be an integer prime to p. Then D<sub>mot</sub>(Y, ℤ/n) is the category D<sub>et</sub>(Y, ℤ/n) of étale sheaves, and it embeds fully faithfully into the category D<sub>et</sub>(X, ℤ/n) of étale sheaves on X. The image consists of the overconvergent sheaves: those whose fibre at each geometric point Spa(C, C<sup>+</sup>) of higher rank agrees with the stalk at its generic point Spa(C, O<sub>C</sub>). The embedding commutes with pullback, tensor products and pushforward along proper maps of finite cohomological dimension.
+
+**How the definition helps.** The map Spa(R, R°) → Spa(R, R<sup>+</sup>) is a cover for the arc-topology, where R° is the ring of power-bounded elements. So a sheaf on Y takes the same value on both spaces and cannot see the points of higher rank. This is why the image is the overconvergent part, and the definition through Y is what lets the comparison be stated. By descent the claim reduces to strictly totally disconnected X. There the functor is the inclusion of sheaves on the profinite set π<sub>0</sub> X into étale sheaves on X, which is taken from the theory of diamonds. The other input is the comparison of motivic sheaves with torsion coefficients and étale sheaves (our own pointer: Proposition 1.5 of the paper treats geometric points).
+
+**Paper or page:** [Berkovich Motives, Proposition 12.3](https://arxiv.org/abs/2412.03382). It says: “whose essential image consists of all overconvergent étale sheaves”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Proposition 12.3](https://arxiv.org/abs/2412.03382)
+- [P. Scholze, Étale cohomology of diamonds, arXiv:1709.07343 (2017)](https://arxiv.org/abs/1709.07343)
+- [P. Scholze, Geometrization of the local Langlands correspondence, motivically, arXiv:2501.07944, Section 2](https://arxiv.org/abs/2501.07944)
 
 ### Perfect prisms are the same thing as integral perfectoid rings
 
@@ -40526,6 +42283,26 @@ $$”
 **Sources:**
 
 - [Commelin, Habegger and Huber, Exponential periods and o-minimality](https://aif.centre-mersenne.org/articles/10.5802/aif.3801/)
+
+### Tropicalizations are finite pictures of the analytification, and their inverse limit recovers it
+
+**Remember:** Each embedding gives a shadow, and all shadows together give the space.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14T20 (Geometric aspects of tropical varieties), 14G22. arXiv math.AG. Level 4: research.
+
+**Definition.** Let K be a field with a nonarchimedean valuation v, and let X be a subvariety of the torus (K<sup>×</sup>)<sup>n</sup>. Suppose first that K is algebraically closed and that the values of v are dense in ℝ. The tropicalization Trop(X) is the closure in ℝ<sup>n</sup> of the set of points (v(x<sub>1</sub>), …, v(x<sub>n</sub>)) for (x<sub>1</sub>, …, x<sub>n</sub>) in X. For a general K, first extend K to such a field. Payne's extended tropicalization does the same for a subvariety of a toric variety, where a coordinate may be 0 and v(0) = ∞.
+
+**Problem.** Let X be a quasiprojective variety over a nonarchimedean field. The Berkovich analytification of X is naturally homeomorphic to the inverse limit of the extended tropicalizations of X, one for each embedding of X in a quasiprojective toric variety.
+
+**How the definition helps.** A point x of the analytification is a seminorm, so it gives a size ‖f‖<sub>x</sub> to every function f. An embedding with coordinates f<sub>1</sub>, …, f<sub>n</sub> sends x to the point (−log‖f<sub>1</sub>‖<sub>x</sub>, …, −log‖f<sub>n</sub>‖<sub>x</sub>), and the image of this continuous map is the tropicalization (our own description; the abstract does not give it). So each tropicalization is a picture of the analytification that keeps the sizes of finitely many functions. A seminorm is the list of the sizes of all functions, so the theorem can be stated: all pictures together recover the space. That the embeddings are embeddings in quasiprojective toric varieties is our own reading of the abstract. The work is to show that the map to the inverse limit is a homeomorphism, and to define tropicalization where a coordinate is 0.
+
+**Wikipedia:** [Tropical geometry](https://en.wikipedia.org/wiki/Tropical_geometry). It says: “By acting coordinate-wise, v defines a map from the algebraic torus (K<sup>×</sup>)<sup>n</sup> to ℝ<sup>n</sup>.”
+
+**Paper or page:** [Analytification is the limit of all tropicalizations, abstract](https://arxiv.org/abs/0805.1916). It says: “the analytification of a quasprojective variety over a nonarchimedean field is naturally homeomorphic to the inverse limit of the tropicalizations of its quasiprojective embeddings.”
+
+**Sources:**
+
+- [S. Payne, Analytification is the limit of all tropicalizations, Math. Res. Lett. 16 (2009), no. 3, 543–556](https://doi.org/10.4310/MRL.2009.v16.n3.a13)
 
 ## 15 Linear and multilinear algebra; matrix theory
 
@@ -54116,6 +55893,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 - [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 - [K. Aoki, Higher presentable categories and limits, arXiv:2510.13503 (2025)](https://arxiv.org/abs/2510.13503)
 
+### Shrinking the radius is a weakly compact map, so seminormed rings are compactly assembled
+
+**Remember:** A bound r in the colimit lifts to a slightly larger bound at a finite stage.
+
+*True by definition.* MSC 18C35 (Accessible and locally presentable categories), 46J05. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** Let 𝒞 be a category with all colimits (the paper takes a presentable ∞-category). A morphism f : X → Y of 𝒞 is weakly compact if, for every filtered colimit Z = colim Z<sub>i</sub> and every map Y → Z, the composite X → Y → Z factors through some Z<sub>i</sub>. The category 𝒞 is compactly assembled if filtered colimits commute with finite limits and 𝒞 is generated under colimits by the colimits of sequences X<sub>0</sub> → X<sub>1</sub> → X<sub>2</sub> → … in which every map is weakly compact.
+
+**Problem.** The category of seminormed rings is compactly assembled. Let ℤ\[T\]<sub>r</sub> be the free seminormed ring on one element T with \|T\| ≤ r. For r′ &gt; r, the map ℤ\[T\]<sub>r′</sub> → ℤ\[T\]<sub>r</sub> is weakly compact. The rings ℤ\[T\]<sub>r</sub> are not compact objects, and the category of seminormed rings is not compactly generated.
+
+**How the definition helps.** A map out of ℤ\[T\]<sub>r</sub> is an element of size at most r. In a filtered colimit R of seminormed rings R<sub>i</sub>, the size of an element is the infimum of the sizes of its lifts to the rings R<sub>i</sub>. So an element of R of size at most r lifts to some R<sub>i</sub> with size at most r′, for each r′ &gt; r. It may have no lift of size at most r. The first fact is weak compactness of the map ℤ\[T\]<sub>r′</sub> → ℤ\[T\]<sub>r</sub>. The second is the reason that ℤ\[T\]<sub>r</sub> is not compact (our own remark). The ring ℤ\[T\]<sub>r</sub> is the colimit of the rings ℤ\[T\]<sub>r′</sub> over r′ &gt; r, and these rings generate the category. The definition moves compactness from objects to maps. The work is the formula for the seminorm of a filtered colimit (Proposition 2.4).
+
+**Paper or page:** [Berkovich Motives, proof of Proposition 2.9](https://arxiv.org/abs/2412.03382). It says: “Then for r′ &gt; r, the map ℤ\[T\]<sub>r′</sub> → ℤ\[T\]<sub>r</sub> is compact.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
 ### Define extended natural numbers as monotone sequences of bits
 
 **Remember:** The position of the first 1 is the number; no 1 means ∞.
@@ -54884,6 +56679,26 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [David M. Roberts, Internal categories, anafunctors and localisations, Theory and Applications of Categories 26 (2012), arXiv:1101.2363](https://arxiv.org/abs/1101.2363)
+
+### The arc-topology is subcanonical on strictly totally disconnected Banach rings, but not on all Banach rings
+
+**Remember:** Subcanonical means that each object is recovered from the sheaf it represents.
+
+*Makes the theorem clean to state or prove.* MSC 18F10 (Grothendieck topologies and Grothendieck topoi), 14G22, 14F20. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A Grothendieck topology on a category says which families of maps U<sub>i</sub> → X are covers, and a sheaf is a contravariant functor F to sets such that elements of the F(U<sub>i</sub>) that agree on the overlaps U<sub>i</sub> ×<sub>X</sub> U<sub>j</sub> come from exactly one element of F(X). The topology is subcanonical if, for each object Y, the functor Hom(−, Y) is a sheaf. Then a map to Y can be given piece by piece on a cover.
+
+**Problem.** On Banach rings (rings complete for a norm), the arc-topology, whose covers are the maps that are surjective on Berkovich spectra (the spaces of bounded multiplicative seminorms), is far from subcanonical. It is subcanonical on the strictly totally disconnected Banach rings, which are the uniform ones with profinite spectrum and with algebraically closed, non-discrete residue fields, and also on the perfectoid Banach rings A with \|p\| &lt; 1 in A.
+
+**How the definition helps.** With the word subcanonical, the theorem says in one line what is lost and what is kept. A strictly totally disconnected Banach ring A is recovered from its arc-sheaf, because A is the equalizer of the two maps from a cover B to the uniform completion of B ⊗<sub>A</sub> B. On all Banach rings this fails: the map from the holomorphic functions on the closed unit disc to the continuous functions on it is an arc-cover, and the two rings give the same arc-sheaf (Example 3.8). The two rings are not isomorphic, so by the Yoneda lemma at least one of the functors Hom(A, −) is not a sheaf (our own step). The work is the proof of Theorem 3.13. It reduces to an algebraically closed Banach field K and one larger Banach field L, where it checks the equalizer by hand. For perfectoid rings the work is v-descent for the structure sheaf of perfectoid spaces (Theorem 3.14).
+
+**Wikipedia:** [Grothendieck topology](https://en.wikipedia.org/wiki/Grothendieck_topology). It says: “Subcanonical sites are exactly the sites for which every presheaf of the form Hom(−, X) is a sheaf.”
+
+**Paper or page:** [Berkovich Motives, Theorem 3.13](https://arxiv.org/abs/2412.03382). It says: “On the site of strictly totally disconnected Banach rings, the arc-topology is subcanonical.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
 
 ### The atomic topology works on any category, without the Ore condition
 
@@ -57100,6 +58915,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 - [D. Gaitsgory and N. Rozenblyum, A Study in Derived Algebraic Geometry, Volume I, Mathematical Surveys and Monographs 221, American Mathematical Society (2017)](https://doi.org/10.1090/surv/221.1)
+
+### Rigidity without compact generators lets motivic sheaves over an analytic Banach ring be rigid
+
+**Remember:** Rigid: compact equals dualizable, said without needing compact generators.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 18M05 (Monoidal categories, symmetric monoidal categories), 14F42, 18N60. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Let D be a presentable stable category with a symmetric tensor product that commutes with colimits in each variable. Following Gaitsgory and Rozenblyum (A Study in Derived Algebraic Geometry, Volume I, Chapter 1, Definition 9.1.2), D is rigid if the unit is compact and the tensor product functor D ⊗ D → D has a right adjoint that commutes with colimits and is linear over D ⊗ D. If D is generated by compact objects, this says that the compact objects are exactly the dualizable objects. The definition needs no compact generators, so it also applies to the category of sheaves on a compact Hausdorff space. The three conditions are stated from memory of that book, which we could not open (our own wording); the Berkovich motives paper describes rigidity only as an adaptation of the idea that compact and dualizable objects agree.
+
+**Problem.** Let A be a Banach ring that is analytic (every point of its Berkovich spectrum has a non-discrete residue field) and of finite cohomological dimension. Then the category D<sub>mot</sub>(ℳ<sub>arc</sub>(A)) of motivic sheaves is rigid. For étale sheaves on schemes or rigid-analytic varieties the matching statement usually fails: there are constructible sheaves that are not locally constant, and these are compact but not dualizable.
+
+**How the definition helps.** Categories of motivic sheaves over a Banach ring are usually not generated by compact objects, so the statement that compact and dualizable objects agree would say little about them. Rigidity in the sense of Gaitsgory and Rozenblyum still makes sense there, so the theorem can be stated. The work is the proof. First the paper shows that D<sub>mot</sub>(ℳ<sub>arc</sub>(A)) is dualizable. When U ⊂ V are open in affine space over the base and the inclusion factors through a quasicompact subset, the map ℤ<sub>mot</sub>\[U\] → ℤ<sub>mot</sub>\[V\] is compact (the analogue of a compact object for maps), and these objects generate. Then compact dualizable objects at each point spread to neighbourhoods, and this gives enough generators of the kind a criterion of Ramzi needs. One consequence is cheap. For a symmetric monoidal functor between rigid categories, the right adjoint commutes with colimits and is linear over the base. With the Künneth formula, this shows that for X → S ← Y of the kind in the theorem, the exterior tensor product from D<sub>mot</sub>(X) ⊗ D<sub>mot</sub>(Y), formed over D<sub>mot</sub>(S), to D<sub>mot</sub>(X ×<sub>S</sub> Y) is fully faithful.
+
+**Paper or page:** [Berkovich Motives, Theorem 1.12](https://arxiv.org/abs/2412.03382). It says: “it is an adaptation to the non-compactly generated case of the idea that the compact and dualizable objects agree”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Theorem 1.12, Proposition 10.3 and Corollary 10.6](https://arxiv.org/abs/2412.03382)
+- [D. Gaitsgory and N. Rozenblyum, A Study in Derived Algebraic Geometry, Volume I: Correspondences and Duality, Mathematical Surveys and Monographs 221, AMS, 2017](https://doi.org/10.1090/surv/221.1)
 
 ### Semicartesian monoidal categories are the right models of affine logic
 
@@ -61068,6 +62902,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Thomas Nikolaus and Peter Scholze, On topological cyclic homology](https://people.mpim-bonn.mpg.de/scholze/CyclotomicSpectra.pdf)
 
+### Tor-unitality gives the ring of elements of norm less than 1 a K-theory, which computes ball-invariant K-theory
+
+**Remember:** An ideal that looks unital to Tor has K-theory of its own.
+
+*Makes the theorem clean to state or prove.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 19E15, 14G22. arXiv math.KT, math.AG. Level 4: research.
+
+**Definition.** Let A be a ring without a unit, and let A ⊕ ℤ be its unitalization, the ring made from A by adding a unit. The ring A is Tor-unital if the derived tensor product of ℤ with ℤ over A ⊕ ℤ is ℤ, so that all higher Tor groups vanish. For a Tor-unital ring A, the K-theory K(A) is defined as the fibre of K(A ⊕ ℤ) → K(ℤ). The example here is C<sub>&lt;1</sub>, the set of elements of norm less than 1 in an algebraically closed nonarchimedean field C.
+
+**Problem.** Let C be an algebraically closed nonarchimedean field of residue characteristic p. The ball-invariant K-theory of C is the cofibre of K(C<sub>&lt;1</sub>) → K(C) with p inverted. Here ball-invariant K-theory is the universal ball-invariant arc-sheaf under K-theory, that is, the universal sheaf whose values on a Banach ring and on the closed unit disc over it agree.
+
+**How the definition helps.** The statement needs the K-theory of C<sub>&lt;1</sub>, which has no unit. Tor-unitality supplies it: by a theorem of Suslin, K(A) of a Tor-unital ring A agrees with the fibre of K(A′) → K(A′/A) for every unital ring A′ that contains A as an ideal. The ring C<sub>&lt;1</sub> is Tor-unital. Pick T in C with \|T\| &lt; 1; it has n-th roots for all n. If C<sub>&lt;1</sub> is an ideal in a unital ring B, then C<sub>&lt;1</sub> is the colimit of copies of B along multiplication by small powers of T, so it is flat and idempotent. The work is Theorem 8.9. Fix a set S of primes. On strictly totally disconnected Banach rings A with \|q\| ≥ 1 on all of ℳ(A) for every prime q not in S, the cofibre with S inverted is a finitary ball-invariant arc-sheaf, so it equals ball-invariant K-theory with S inverted. For C one takes S = {p} (our own step). The proof uses rigidity of K-theory for torsion coefficients and descent results for rational coefficients.
+
+**Paper or page:** [Berkovich Motives, Theorem 1.7](https://arxiv.org/abs/2412.03382). It says: “this agrees with the fibre of K(A′) → K(A′/A) for any unital ring A′ containing A as an ideal”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Theorem 1.7 (iii) with its footnote, and Theorem 8.9](https://arxiv.org/abs/2412.03382)
+
 ### Trace fibers simplify nilpotent comparisons
 
 **Remember:** An unchanged trace fiber makes the relative trace an equivalence.
@@ -61210,6 +63062,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Dong Uk Lee, Chern-Simons invariants of hyperbolic three-manifolds, mixed Tate motives, and motivic path torsor of augmented character varieties, Theorem 4.2.4 (2025)](https://arxiv.org/abs/2502.11950v1)
+
+### Line bundles identify rational ball-invariant K-theory with the motive of ∗/𝔾<sub>m</sub>
+
+**Remember:** Make K-theory blind to unit discs; rationally only line bundles remain.
+
+*Makes the theorem clean to state or prove.* MSC 19E15 (Algebraic cycles and motivic cohomology (K-theoretic aspects)), 14F42, 19E20. arXiv math.KT, math.AG. Level 4: research.
+
+**Definition.** Connective algebraic K-theory K<sup>cn</sup> sends a ring A to the group completion of the monoid of finite projective A-modules under direct sum. The result is a spectrum whose homotopy groups are K<sub>0</sub>(A), K<sub>1</sub>(A), and so on. Apply K<sup>cn</sup> to the underlying ring of each Banach ring. Ball-invariant K-theory is the universal ball-invariant arc-sheaf of spectra that receives a map from K<sup>cn</sup>. Ball-invariant means that the values on A and on A⟨T⟩<sub>1</sub> agree, where A⟨T⟩<sub>1</sub> is the ring of functions on the closed unit disc over A. An arc-sheaf is a sheaf for the finite families of maps that are jointly surjective on Berkovich spectra.
+
+**Problem.** After tensoring with ℚ, the map from ℚ<sub>mot</sub>\[∗/𝔾<sub>m</sub>\], the motive of the classifying stack of line bundles, to ball-invariant K-theory is an isomorphism. So rational ball-invariant K-theory is the direct sum of ℚ(n)\[2n\] over n ≥ 0, where ℚ(n) is the n-th Tate twist. The map L ↦ L ⊗ L on line bundles acts by 2<sup>n</sup> on the n-th summand, so the summands are eigenspaces and the splitting is canonical.
+
+**How the definition helps.** Without ball-invariant K-theory there is no K-theory object among motivic sheaves to compare with the twists ℚ(n), because K<sup>cn</sup> itself is neither an arc-sheaf nor ball-invariant (our own remark). The universal property gives the map: a line bundle is a projective module of rank 1. Both sides are group completions. K-theory comes from the stacks ∗/GL<sub>n</sub>, and the source comes from ∗/(𝔾<sub>m</sub><sup>n</sup> ⋊ Σ<sub>n</sub>), the normalizers of the diagonal tori. The work is to show that ℚ<sub>mot</sub>\[∗/(𝔾<sub>m</sub><sup>n</sup> ⋊ Σ<sub>n</sub>)\] → ℚ<sub>mot</sub>\[∗/GL<sub>n</sub>\] is an isomorphism. This reduces to the fact that the Σ<sub>n</sub>-invariants in the rational motive of GL<sub>n</sub>/𝔾<sub>m</sub><sup>n</sup> are ℚ. The proof uses induction on n, the motive of projective space, the cancellation theorem and a comparison with classical realizations.
+
+**Paper or page:** [Berkovich Motives, Theorem 1.7](https://arxiv.org/abs/2412.03382). It says: “identifying rational motivic cohomology with Adams-eigenspaces on rational K-theory”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024), Propositions 8.4 and 8.5, Corollary 8.6](https://arxiv.org/abs/2412.03382)
 
 ### Real unit regulators are logarithms
 
@@ -82142,6 +84012,27 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [A. M. Nadel, Multiplier ideal sheaves and Kähler-Einstein metrics of positive scalar curvature (1990)](https://annals.math.princeton.edu/1990/132-3/p04)
+
+### Taking the largest coefficient makes the Gauss norm multiplicative by reduction to polynomials
+
+**Remember:** Scale to norm 1, reduce modulo the small elements, and multiply polynomials.
+
+*True by definition.* MSC 32P05 (Non-Archimedean analysis), 12J25, 13J07. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let K be a field that is complete for a nontrivial absolute value with \|a + b\| ≤ max(\|a\|, \|b\|). The Tate algebra K⟨T<sub>1</sub>, …, T<sub>n</sub>⟩ is the ring of power series ∑ a<sub>α</sub> T<sup>α</sup> whose coefficients tend to 0. The Gauss norm of such a series f is ‖f‖ = max<sub>α</sub> \|a<sub>α</sub>\|, the largest absolute value of a coefficient.
+
+**Problem.** The Gauss norm is multiplicative: ‖fg‖ = ‖f‖‖g‖ for all f and g in the Tate algebra. So the Tate algebra is an integral domain. In one variable, the Gauss norm is a point of the adic closed unit disc Spa(K⟨T⟩, 𝒪<sub>K</sub>⟨T⟩), the space of continuous valuations on K⟨T⟩ that are at most 1 on power series with coefficients of absolute value at most 1.
+
+**How the definition helps.** The norm is the absolute value of one coefficient. So one can divide f and g by constants and assume ‖f‖ = ‖g‖ = 1. Then f and g have coefficients in the ring 𝒪<sub>K</sub> of elements with \|a\| ≤ 1, and norm 1 means exactly that the series is not zero modulo the ideal of elements with \|a\| &lt; 1. Modulo this ideal, f and g are nonzero polynomials over the residue field, because only finitely many coefficients have absolute value 1. Their product is nonzero, so ‖fg‖ = 1 (our own argument; the text only states the result). Another definition takes the supremum of \|f(y)\| over the unit disc of an algebraic closure of K. It gives the same norm, but multiplicativity is not visible from it (our own remark). That the Gauss norm is a point of the disc is then a check of the conditions (our own remark). The work went into the fact that a polynomial ring over a field is an integral domain.
+
+**Wikipedia:** [Restricted power series](https://en.wikipedia.org/wiki/Restricted_power_series). It says: “Define the Gauss norm of f = ∑ a<sub>α</sub> ξ<sup>α</sup> in T<sub>n</sub> by ‖f‖ = max<sub>α</sub> \|a<sub>α</sub>\|.”
+
+**Paper or page:** [Lemma 5.2.7](https://doi.org/10.23943/princeton/9780691202082.001.0001). It says: “For each x ∈ Spa(A, A<sup>+</sup>), the norm on K(x)⟨T⟩ is the Gauss norm, and it is multiplicative.”
+
+**Sources:**
+
+- [S. Bosch, U. Güntzer and R. Remmert, Non-Archimedean Analysis, Grundlehren der mathematischen Wissenschaften 261, Springer, 1984](https://doi.org/10.1007/978-3-642-52229-1)
+- [J. Tate, Rigid analytic spaces, Invent. Math. 12 (1971)](https://doi.org/10.1007/BF01403307)
 
 ### Amoeba complements have convex components
 
@@ -105339,6 +107230,123 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Sources:** none listed.
 
+### Because \|−1\| ≤ 1, the integers with the usual absolute value are the initial seminormed ring
+
+**Remember:** The integers map to every seminormed ring, and the map never increases size.
+
+*True by definition.* MSC 46J05 (General theory of commutative topological algebras), 13A18. arXiv math.AG, math.FA. Level 3: graduate.
+
+**Definition.** A seminormed ring is a commutative ring R with a unit and a map \|·\|<sub>R</sub> from R to the real numbers ≥ 0 such that \|0\|<sub>R</sub> = 0, \|−1\|<sub>R</sub> ≤ 1, \|xy\|<sub>R</sub> ≤ \|x\|<sub>R</sub> \|y\|<sub>R</sub> and \|x + y\|<sub>R</sub> ≤ \|x\|<sub>R</sub> + \|y\|<sub>R</sub> for all x and y. A map of seminormed rings is a ring map f : R → S that does not increase the seminorm: \|f(x)\|<sub>S</sub> ≤ \|x\|<sub>R</sub> for all x.
+
+**Problem.** The category of seminormed rings has all colimits. Its initial object is the ring ℤ of integers with the usual absolute value. The pushout of B ← A → C is the tensor product B ⊗<sub>A</sub> C with the projective seminorm: the infimum of ∑\|b<sub>i</sub>\|<sub>B</sub> \|c<sub>i</sub>\|<sub>C</sub> over all ways to write an element as ∑ b<sub>i</sub> ⊗ c<sub>i</sub>.
+
+**How the definition helps.** The rule \|−1\|<sub>R</sub> ≤ 1 gives \|1\|<sub>R</sub> = \|(−1)<sup>2</sup>\|<sub>R</sub> ≤ 1, and the triangle inequality then gives \|n·1\|<sub>R</sub> ≤ \|n\| for every integer n. So the one ring map ℤ → R does not increase the seminorm, and ℤ is initial. The weaker rule \|1\|<sub>R</sub> ≤ 1 would not do this. On ℤ, the map that sends n to \|n\| for n ≥ 0 and to 2\|n\| for n &lt; 0 obeys the weaker rule, and the identity map from ℤ with the usual absolute value doubles the size of −1 (our own example). The rest of the work is in the other colimits. A filtered colimit takes the infimum of the seminorms along the diagram, and a pushout takes the projective seminorm. The paper says that it is easy to check that these give colimits.
+
+**Paper or page:** [Berkovich Motives, Proposition 2.4](https://arxiv.org/abs/2412.03382). It says: “The initial object is given by ℤ with its standard norm \|n\|<sub>ℤ</sub> = ±n.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [V. G. Berkovich, Spectral Theory and Analytic Geometry over Non-Archimedean Fields, Mathematical Surveys and Monographs 33, American Mathematical Society, 1990](https://doi.org/10.1090/surv/033)
+
+### Defined by the Gelfand transform, a uniform Banach ring has a power-multiplicative norm and no nonzero nilpotent
+
+**Remember:** Uniform: the norm of a power is the power of the norm.
+
+*True by definition.* MSC 46J05 (General theory of commutative topological algebras), 14G22, 13J10. arXiv math.AG, math.FA. Level 3: graduate.
+
+**Definition.** A Banach ring R is uniform if its norm is the supremum of the sizes at the points of its Berkovich spectrum: \|x\|<sub>R</sub> = sup ‖x‖<sub>s</sub> over all s in ℳ(R), for every x. The points s are the multiplicative seminorms on R that are bounded by \|·\|<sub>R</sub>. In other words, the Gelfand transform, which sends x to its images in all the residue fields K(s), keeps the norm.
+
+**Problem.** In a uniform Banach ring R, the norm is power-multiplicative: \|x<sup>n</sup>\|<sub>R</sub> = \|x\|<sub>R</sub><sup>n</sup> for all x in R and all n ≥ 1. So R has no nilpotent element other than 0. Conversely, every Banach ring with a power-multiplicative norm is uniform.
+
+**How the definition helps.** A supremum of multiplicative seminorms is power-multiplicative. So a uniform ring is power-multiplicative by the definition. If x<sup>n</sup> = 0, then \|x\|<sub>R</sub><sup>n</sup> = \|x<sup>n</sup>\|<sub>R</sub> = 0, so x = 0 (our own consequence). The other natural definition asks only for a power-multiplicative norm, and the work moves into the proof that the two definitions agree. For x with \|x\|<sub>R</sub> ≠ 0, one needs a point s with ‖x‖<sub>s</sub> = \|x\|<sub>R</sub>. The paper adjoins an inverse of x with \|x<sup>−1</sup>\| ≤ \|x\|<sub>R</sub><sup>−1</sup>. Because the norm is power-multiplicative, 1 still has norm 1 in the new ring. So the new ring has a point by Theorem 2.14, and at this point ‖x‖<sub>s</sub> = \|x\|<sub>R</sub>.
+
+**Paper or page:** [Berkovich Motives, Proposition 2.21](https://arxiv.org/abs/2412.03382). It says: “The following conditions are equivalent. (i) The Banach ring R is uniform. (ii) The map x ↦ \|x\|<sub>R</sub> is power-multiplicative, i.e. \|x<sup>n</sup>\|<sub>R</sub> = \|x\|<sub>R</sub><sup>n</sup> for all n ≥ 1.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+
+### Idempotent elements of a Banach ring match the open and closed subsets of its Berkovich spectrum
+
+**Remember:** An idempotent is 0 or 1 at each point, so it marks an open and closed set.
+
+*Makes the theorem clean to state or prove.* MSC 46J05 (General theory of commutative topological algebras), 14G22, 16U40. arXiv math.AG, math.FA. Level 3: graduate.
+
+**Definition.** An idempotent element of a ring R is an element e with e<sup>2</sup> = e. For a Banach ring R, the vanishing locus of e is the set of points s of the Berkovich spectrum ℳ(R) with ‖e‖<sub>s</sub> = 0. Here ℳ(R) is the compact Hausdorff space of the multiplicative seminorms ‖·‖<sub>s</sub> on R that are bounded by the norm of R.
+
+**Problem.** Let R be a Banach ring. The map that sends an idempotent element to its vanishing locus is a bijection from the idempotent elements of R to the subsets of ℳ(R) that are both open and closed. So for R ≠ 0, the space ℳ(R) is connected exactly when 0 and 1 are the only idempotent elements.
+
+**How the definition helps.** At each point s, the equation e<sup>2</sup> = e gives ‖e‖<sub>s</sub> = 0 or 1, and ‖e‖<sub>s</sub> is continuous in s. So the vanishing locus is open and closed (our own step). Let e and e′ have the same vanishing locus. Then d = (e − e′)<sup>2</sup> is an idempotent element that vanishes at every point. So 1 − d is invertible by Corollary 2.15, which gives d = 0 and then e = e′ (our own details). The work is the other direction: each open and closed subset must come from an element of R. The paper glues idempotent elements over the sets {\|f\| ≤ r} and {\|f\| ≥ r}. The statement on connected spectra is our own consequence.
+
+**Paper or page:** [Berkovich Motives, Theorem 2.18](https://arxiv.org/abs/2412.03382). It says: “idempotent elements in R are in bijection with open and closed subsets of ℳ(R), via the map sending an idempotent e ∈ R to the vanishing locus of e.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [K. S. Kedlaya and R. Liu, Relative p-adic Hodge theory: Foundations, Astérisque 371 (2015)](https://doi.org/10.24033/ast.957)
+
+### The supremum over the Berkovich spectrum equals the limit of \|x<sup>n</sup>\|<sup>1/n</sup>
+
+**Remember:** The largest size at a point is the growth rate of the powers.
+
+*Makes the theorem clean to state or prove.* MSC 46J05 (General theory of commutative topological algebras), 46H05, 14G22. arXiv math.FA, math.AG. Level 3: graduate.
+
+**Definition.** The spectral norm of an element x of a Banach ring R is the supremum of ‖x‖<sub>s</sub> over all points s of the Berkovich spectrum ℳ(R). The points s are the multiplicative seminorms ‖·‖<sub>s</sub> on R that are bounded by the norm \|·\|<sub>R</sub>. So the spectral norm of x is the largest size that x has at a point.
+
+**Problem.** For every element x of a Banach ring R, the spectral norm of x equals the limit of \|x<sup>n</sup>\|<sub>R</sub><sup>1/n</sup> as n → ∞. This limit is a power-multiplicative seminorm on R, and it is at most \|x\|<sub>R</sub>.
+
+**How the definition helps.** A general Banach ring has no spectrum of an element in ℂ, so the classical spectral radius formula cannot be stated for it. The supremum over the Berkovich spectrum gives the largest size of x at a point, and with it the formula can be stated for every Banach ring (our own framing). Each point s is multiplicative and bounded, so ‖x‖<sub>s</sub> = ‖x<sup>n</sup>‖<sub>s</sub><sup>1/n</sup> ≤ \|x<sup>n</sup>\|<sub>R</sub><sup>1/n</sup> for every n. This gives one inequality (our own step). For the other inequality, complete R for the limit seminorm. The new ring has a power-multiplicative norm, so by Proposition 2.21 its norm is the supremum over its own points, and these are points of ℳ(R) (our own reading of the paper's 'it follows'). The work is in Proposition 2.21. Its proof adjoins an inverse of x and uses that a nonzero Banach ring has a point (Theorem 2.14). For a complex Banach algebra the statement is Gelfand's formula for the spectral radius.
+
+**Wikipedia:** [Berkovich space](https://en.wikipedia.org/wiki/Berkovich_space). It says: “The spectral radius of f, ρ(f) = lim<sub>n→∞</sub> ‖f<sup>n</sup>‖<sup>1/n</sup> is equal to sup<sub>x∈ℳ(A)</sub> \|f\|<sub>x</sub>.”
+
+**Paper or page:** [Berkovich Motives, Proposition 2.21](https://arxiv.org/abs/2412.03382). It says: “In general, the map x ↦ lim<sub>n→∞</sub> \|x<sup>n</sup>\|<sub>R</sub><sup>1/n</sup> defines a power-multiplicative norm bounded by the given norm. It follows that it is equal to the spectral norm.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [V. G. Berkovich, Spectral Theory and Analytic Geometry over Non-Archimedean Fields, Mathematical Surveys and Monographs 33, American Mathematical Society, 1990](https://doi.org/10.1090/surv/033)
+
+### An element of a Banach ring is a unit exactly when it is nonzero in every residue field
+
+**Remember:** Nowhere zero on the spectrum means invertible in the ring.
+
+*Makes the theorem clean to state or prove.* MSC 46J20 (Ideals, maximal ideals, boundaries), 14G22, 43A50. arXiv math.FA, math.AG. Level 3: graduate.
+
+**Definition.** Let s be a point of the Berkovich spectrum ℳ(R) of a Banach ring R. So s is a multiplicative seminorm ‖·‖<sub>s</sub> on R that is bounded by the norm of R. Complete R for ‖·‖<sub>s</sub>, take the fraction field, and complete again. The result K(s) is the residue field at s. It is a Banach field, which is a complete field with a multiplicative norm, and ‖f‖<sub>s</sub> is the norm of the image of f under the map R → K(s).
+
+**Problem.** An element f of a Banach ring R is invertible exactly when ‖f‖<sub>s</sub> &gt; 0 at every point s of ℳ(R). In other words, the image of f in every residue field K(s) is not zero. For the ring of absolutely convergent Fourier series this gives Wiener's theorem: if f is never zero, then 1/f also has an absolutely convergent Fourier series.
+
+**How the definition helps.** The residue fields let the theorem read like the one for schemes: f is a unit exactly when its value in each residue field is not zero (our own comparison). An invertible f has ‖f‖<sub>s</sub> ‖f<sup>−1</sup>‖<sub>s</sub> = 1, so ‖f‖<sub>s</sub> &gt; 0 (our own line). Let f be not invertible. Maximal ideals of a Banach ring are closed, so the closure of the ideal (f) is a proper ideal. The quotient S is a nonzero Banach ring in which f is 0. A point of ℳ(S) gives a point of ℳ(R) where f is 0. So the work is in one statement: the Berkovich spectrum of a nonzero Banach ring is not empty (Theorem 2.14). Wiener's theorem also needs that each point of the spectrum of that ring sends f to \|f(z)\| for a point z of the circle (our own remark).
+
+**Wikipedia:** [Wiener algebra](https://en.wikipedia.org/wiki/Wiener_algebra). It says: “if f has absolutely convergent Fourier series and is never zero, then its reciprocal 1/f also has an absolutely convergent Fourier series”
+
+**Paper or page:** [Berkovich Motives, Corollary 2.15](https://arxiv.org/abs/2412.03382). It says: “Then f is invertible if and only if ‖f‖ : ℳ(R) → ℝ<sub>≥0</sub> is everywhere strictly positive.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [N. Wiener, Tauberian theorems, Ann. of Math. 33 (1932)](https://doi.org/10.2307/1968102)
+
+### Completeness makes elements near 1 units, so maximal ideals of a Banach ring are closed
+
+**Remember:** Near 1, the geometric series gives an inverse.
+
+*Rules out counterexamples.* MSC 46J20 (Ideals, maximal ideals, boundaries), 13J10. arXiv math.FA, math.AC. Level 3: graduate.
+
+**Definition.** A Banach ring is a seminormed ring that is complete: every Cauchy sequence has exactly one limit. A seminormed ring is a commutative ring with a unit and a map \|·\|<sub>R</sub> to the real numbers ≥ 0 with \|0\|<sub>R</sub> = 0, \|−1\|<sub>R</sub> ≤ 1, \|xy\|<sub>R</sub> ≤ \|x\|<sub>R</sub> \|y\|<sub>R</sub> and \|x + y\|<sub>R</sub> ≤ \|x\|<sub>R</sub> + \|y\|<sub>R</sub>. Because limits are unique, \|x\|<sub>R</sub> = 0 holds only for x = 0.
+
+**Problem.** In a Banach ring R, every element x with \|1 − x\|<sub>R</sub> &lt; 1 is a unit. So every maximal ideal of R is a closed subset of R.
+
+**How the definition helps.** Completeness is what makes the theorem true. Put y = 1 − x, so \|y\|<sub>R</sub> &lt; 1. Then \|y<sup>n</sup>\|<sub>R</sub> ≤ \|y\|<sub>R</sub><sup>n</sup>, so the partial sums of 1 + y + y<sup>2</sup> + … form a Cauchy sequence, and their limit is an inverse of 1 − y = x. Now let m be a maximal ideal. Its closure is an ideal that contains m, so the closure is m or R. If it is R, it contains 1, so some x in m has \|1 − x\|R &lt; 1. This x is a unit, which is impossible. Without completeness the theorem fails. In ℂ\[T\] with the norm sup{\|z\| ≤ 1} \|f(z)\|, the maximal ideal (T − 2) is dense, because T − 2 has an inverse in the completion (our own example). The paper uses closed maximal ideals to reduce to a field in its proof that the Berkovich spectrum is not empty (Theorem 2.14). That proof carries the real work.
+
+**Paper or page:** [Berkovich Motives, proof of Theorem 2.14](https://arxiv.org/abs/2412.03382). It says: “Note that any maximal ideal m of R is already closed.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [V. G. Berkovich, Spectral Theory and Analytic Geometry over Non-Archimedean Fields, Mathematical Surveys and Monographs 33, American Mathematical Society, 1990](https://doi.org/10.1090/surv/033)
+
 ### Adding a unit makes non-unital C\*-algebras behave like compactified spaces
 
 **Remember:** Adding a unit is adding a point at infinity.
@@ -106179,6 +108187,47 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Wikipedia:** [Colombeau algebra](https://en.wikipedia.org/wiki/Colombeau_algebra), [Distribution (mathematical analysis)](https://en.wikipedia.org/wiki/Distribution_%28mathematical_analysis%29). It says: “However, if one only wants to preserve the product of smooth functions instead such a construction becomes possible, as demonstrated first by Colombeau.”
 
 **Sources:** none listed.
+
+### The Gelfand transform is an arc-cover because each point of the spectrum is a factor of the target
+
+**Remember:** Every point of the spectrum is one coordinate of the Gelfand transform.
+
+*True by definition.* MSC 46J05 (General theory of commutative topological algebras), 14G22, 54D35. arXiv math.AG, math.FA. Level 4: research.
+
+**Definition.** The Gelfand transform of a Banach ring R is the map from R to the product of the residue fields K(s), taken over all points s of the Berkovich spectrum ℳ(R). It sends x to the tuple of its images x<sub>s</sub>. The product is taken among Banach rings: it holds the tuples whose norms ‖x<sub>s</sub>‖ have a bound that does not depend on s, and its norm is the supremum of these norms. Each K(s) is the complete field with a multiplicative norm that the point s defines.
+
+**Problem.** For every Banach ring A, the Gelfand transform A → B is an arc-cover: the map ℳ(B) → ℳ(A) of Berkovich spectra is surjective. If A is analytic, which means that no residue field K(s) is discrete, then ℳ(B) is the Stone–Čech compactification of the set ℳ(A) with the discrete topology.
+
+**How the definition helps.** A point s of ℳ(A) is the seminorm x ↦ ‖x<sub>s</sub>‖. Take the projection of B to the factor K(s) and then the norm of K(s). This is a point of ℳ(B), and it maps to s (our own step). So the map on spectra is surjective by the form of the target. The transform replaces a Banach ring by a product of fields and loses no point, and descent along arc-covers brings results back. The work is the description of ℳ(B). Proposition 3.11 of the paper shows that its points are the ultrafilters on the set ℳ(A), and that the residue fields of B are ultraproducts of the fields K(s).
+
+**Wikipedia:** [Gelfand representation](https://en.wikipedia.org/wiki/Gelfand_representation). It says: “the map a ↦ â defines a norm-decreasing, unit-preserving algebra homomorphism from A to C<sub>0</sub>(Φ<sub>A</sub>)”
+
+**Paper or page:** [Berkovich Motives, Example 3.6](https://arxiv.org/abs/2412.03382). It says: “As we will see, ℳ(B) agrees with the Stone-Čech compactification of the underlying discrete set of ℳ(A).”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
+- [V. G. Berkovich, Spectral Theory and Analytic Geometry over Non-Archimedean Fields, Mathematical Surveys and Monographs 33, American Mathematical Society, 1990](https://doi.org/10.1090/surv/033)
+
+### The spectrum of a Banach product of fields is the set of ultrafilters on the index set
+
+**Remember:** Bounded families, supremum norm; the points are the ultrafilters.
+
+*Makes the theorem clean to state or prove.* MSC 46J05 (General theory of commutative topological algebras), 54D35, 03C20. arXiv math.AG, math.FA. Level 4: research.
+
+**Definition.** A Banach field is a field that is complete for a multiplicative norm. The Banach product of Banach fields K<sub>i</sub>, for i in a set I, is the ring of all families (x<sub>i</sub>) with x<sub>i</sub> in K<sub>i</sub> and with the norms \|x<sub>i</sub>\| bounded independently of i. Its norm is the supremum of the \|x<sub>i</sub>\|, and it is the product in the category of Banach rings (rings complete for a norm).
+
+**Problem.** Let A be the Banach product of Banach fields K<sub>i</sub>, none of them with the discrete norm. Then the Berkovich spectrum ℳ(A), the space of bounded multiplicative seminorms on A, is the Stone–Čech compactification β(I) of the discrete set I, that is, the set of ultrafilters on I, and the residue field at an ultrafilter is the Banach ultraproduct of the K<sub>i</sub>. So A is totally disconnected, and if each K<sub>i</sub> is algebraically closed then so is each residue field.
+
+**How the definition helps.** With bounded families, a partition of I into finitely many parts splits A as a finite product. So ℳ(A) maps to the inverse limit of the finite quotients of I, which is β(I). The fibre over an ultrafilter is the spectrum of a completed colimit of the products over the sets in the ultrafilter, and this ring is the Banach ultraproduct. The work is to show that the ultraproduct is a field, so that the fibre is one point. A nonzero element has norms bounded away from 0 on a set of the ultrafilter, so the inverses are bounded there. For algebraic closure, the proof lifts a monic equation to the product and picks a root of least norm in each K<sub>i</sub>.
+
+**Wikipedia:** [Stone–Čech compactification](https://en.wikipedia.org/wiki/Stone%E2%80%93%C4%8Cech_compactification). It says: “if X is discrete, then it is possible to construct βX as the set of all ultrafilters on X, with the elements of X corresponding to the principal ultrafilters.”
+
+**Paper or page:** [Berkovich Motives, Proposition 3.11](https://arxiv.org/abs/2412.03382). It says: “For any x ∈ ℳ(A) = β(I), the Banach field K(x) is a corresponding Banach ultraproduct of the Banach fields K<sub>i</sub>.”
+
+**Sources:**
+
+- [P. Scholze, Berkovich Motives, arXiv:2412.03382 (2024)](https://arxiv.org/abs/2412.03382)
 
 ### Soft inductive limits make separable nuclear operator systems limits of matrices
 

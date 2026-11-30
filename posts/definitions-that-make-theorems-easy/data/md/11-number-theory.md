@@ -13329,6 +13329,24 @@
 
 - [Marwa Ala Eddine, The norm residue symbol for formal Drinfeld modules](https://arxiv.org/abs/2211.10368v1)
 
+### Building the Fargues–Scholze parameters from motivic sheaves makes them independent of ℓ
+
+**Remember:** No ℓ in the construction, no ℓ in the answer.
+
+*True by definition. Confidence: medium.* MSC 11S37 (Langlands-Weil conjectures, nonabelian class field theory), 14F42, 22E50. arXiv math.NT, math.AG. Level 4: research.
+
+**Definition.** Let E be a nonarchimedean local field with residue characteristic p, and G a reductive group over E. Fargues and Scholze attach to each irreducible smooth complex representation π of G(E) a semisimple L-parameter φ<sub>π,ι</sub>: a Ĝ(ℂ)-conjugacy class of continuous 1-cocycles from the Weil group W<sub>E</sub> to the complex points of the dual group Ĝ. The construction uses ℓ-adic sheaves on the stack Bun<sub>G</sub> of G-bundles on the Fargues–Fontaine curve. So it depends on a prime ℓ ≠ p and on an isomorphism ι between an algebraic closure of ℚ<sub>ℓ</sub> and ℂ. Independence of ℓ is the statement that φ<sub>π,ι</sub> is the same for all ℓ and ι.
+
+**Problem.** For every reductive group G over a nonarchimedean local field E and every irreducible smooth complex representation π of G(E), the semisimple L-parameter φ<sub>π,ι</sub> of Fargues and Scholze does not depend on ℓ or ι. This was Conjecture I.9.5 of Fargues and Scholze. Scholze proves it by building from motivic sheaves one map from the excursion algebra to the Bernstein center of G(E), whose ℓ-adic realizations are the maps of Fargues and Scholze.
+
+**How the definition helps.** Only the last step is by definition. The definition of a motivic sheaf contains no prime ℓ, so a construction made with motivic sheaves gives one answer, and its ℓ-adic realizations cannot depend on ℓ. After a reduction to groups with connected centre, the motivic construction gives one map to the Bernstein center with coefficients in ℤ\[1/p\]. The theorem as a whole is hard: it stayed a conjecture until the whole Fargues–Scholze construction was carried over to motivic sheaves. That needs the six functors for motivic sheaves on v-stacks, a motivic geometric Satake equivalence, an explicit description of motivic sheaves on the space Div¹ of degree 1 divisors relative to those on the residue field, and the compatibility of the étale realization with all of these. The description of Div¹ is a form of the motivic nearby cycles theorem.
+
+**Paper or page:** [Geometrization of the local Langlands correspondence, motivically, abstract](https://arxiv.org/abs/2501.07944). It says: “we extend our previous work \[FS21\] from ℓ-adic sheaves to motivic sheaves. In particular, we prove independence of ℓ of the L-parameters constructed there.”
+
+**Sources:**
+
+- [P. Scholze, Geometrization of the local Langlands correspondence, motivically, J. reine angew. Math. (2026); arXiv:2501.07944](https://doi.org/10.1515/crelle-2026-0011)
+
 ### Langlands parameters classify the representations of GLₙ over a p-adic field
 
 **Remember:** In the simplest case, a parameter is one diagonalizable matrix up to change of basis.
