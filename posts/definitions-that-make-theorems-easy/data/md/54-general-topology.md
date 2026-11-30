@@ -2098,6 +2098,44 @@
 
 - [Some notes on induced functions and group actions on hyperspaces](https://arxiv.org/abs/2104.12904v1)
 
+### A map of sheaves is an isomorphism exactly when it is a bijection on every stalk
+
+**Remember:** A germ at x is a section near x, where two sections count as equal if they agree on some smaller neighbourhood of x; the stalk is the set of germs at x.
+
+*True by definition.* MSC 54B40 (Presheaves and sheaves in general topology), 18F20. arXiv math.AT, math.AG. Level 3: graduate.
+
+**Definition.** Let F be a presheaf on a space X: it gives a set F(U) of sections for each open set U, with restriction maps to smaller open sets. A germ of F at a point x is a section over some open neighbourhood of x, where two sections give the same germ if they agree on some smaller neighbourhood of x. The stalk F<sub>x</sub> is the set of germs at x. A map φ : F → G gives a map φ<sub>x</sub> : F<sub>x</sub> → G<sub>x</sub> for each x. A sheaf is a presheaf in which sections that agree on overlaps glue in exactly one way.
+
+**Problem.** A map φ : F → G of sheaves of sets on X is an isomorphism exactly when φ<sub>x</sub> : F<sub>x</sub> → G<sub>x</sub> is a bijection for every point x. This fails for presheaves: the inclusion of the bounded continuous functions on ℝ in all continuous functions on ℝ is a bijection on every stalk, but it is not onto over ℝ.
+
+**How the definition helps.** The two halves of the sheaf condition give the two halves of the proof. Injective: if φ(s) = φ(t) over U, then s and t have the same germ at each point. So they agree near each point, and s = t because gluing is unique. Surjective: let t be a section of G over U. Each point of U has a neighbourhood with a section of F that φ sends to t. These local sections agree on overlaps, by the injectivity just proved, so they glue to a section that φ sends to t (our own account of the proof). The theorem needs a map between the sheaves. On the circle, the constant sheaf with values 1 and −1 and the sheaf of continuous square roots of z both have two germs at every point. They are not isomorphic, because only the first has a section over the whole circle (our own).
+
+**Wikipedia:** [Stalk (sheaf)](https://en.wikipedia.org/wiki/Stalk_%28sheaf%29). It says: “A morphism of sheaves is an isomorphism, epimorphism, or monomorphism, respectively, if and only if the induced morphisms on all stalks have the same property. … Both statements are false for presheaves.”
+
+**Paper or page:** [Sheaves on Spaces, Lemma 6.16.1](https://stacks.math.columbia.edu/tag/007T). It says: “The map φ is an isomorphism in the category of sheaves if and only if for all x ∈ X the map φ<sub>x</sub> : ℱ<sub>x</sub> → 𝒢<sub>x</sub> is bijective.”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
+### A sheaf is determined by its sections over a basis of open sets, and a presheaf is not
+
+**Remember:** A presheaf restricts sections to smaller open sets; a sheaf also glues sections that agree on overlaps, in exactly one way.
+
+*True by definition.* MSC 54B40 (Presheaves and sheaves in general topology), 18F20. arXiv math.AT, math.AG. Level 3: graduate.
+
+**Definition.** A presheaf F of sets on a topological space X gives a set F(U) for each open set U and a restriction map F(U) → F(V) for each open V ⊆ U. Restriction from U to U is the identity, and two restrictions in a row equal the direct one. The elements of F(U) are called sections over U. F is a sheaf if, for every cover of an open set U by open sets U<sub>i</sub>, sections s<sub>i</sub> in F(U<sub>i</sub>) that agree on all overlaps U<sub>i</sub> ∩ U<sub>j</sub> come from exactly one section over U. Bounded continuous functions on ℝ form a presheaf that is not a sheaf: the function x is bounded on each interval (−n, n), but it is not bounded on ℝ.
+
+**Problem.** Let B be a basis for the topology of X. A sheaf on X is determined by its sections over the sets of B and the restriction maps between them. More exactly, restriction to B is an equivalence between the category of sheaves on X and the category of sheaves on B.
+
+**How the definition helps.** Gluing rebuilds the missing values. Every open set U is a union of sets of B. A section over U is the same as a family of sections over the basis sets inside U that agree under restriction, because such a family glues in exactly one way (our own account of the proof). A presheaf has no such rule. On ℝ, the presheaf with F(U) = ℤ for every nonempty open set U and the sheaf of locally constant integer functions agree on all open intervals, which form a basis. They differ on (0, 1) ∪ (2, 3), where the sheaf has ℤ² (our own). The work is in the definition of a sheaf on a basis: its gluing condition must cover each overlap U<sub>i</sub> ∩ U<sub>j</sub> by basis sets, because the overlap need not lie in B.
+
+**Wikipedia:** [Sheaf (mathematics)](https://en.wikipedia.org/wiki/Sheaf_%28mathematics%29). It says: “Let X = ℝ be the real line, and let F(U) be the set of bounded continuous functions on U. This is not a sheaf because it is not always possible to glue.”
+
+**Paper or page:** [Sheaves on Spaces, Lemma 6.30.7](https://stacks.math.columbia.edu/tag/009O), [Sheaves on Spaces, Lemma 6.30.6](https://stacks.math.columbia.edu/tag/009N). It says: “Let ℬ be a basis for the topology on X. … There is an equivalence of categories Sh(X) ⟶ Sh(ℬ) which assigns to a sheaf on X its restriction to the members of ℬ.”
+
+**Sources:** none listed.
+
 ### Defining proper maps by compact preimages makes them extend to one-point compactifications
 
 **Remember:** Pulling back a compact complement gives a neighborhood of infinity.
@@ -2165,6 +2203,24 @@
 **Wikipedia:** [Hemicompact space](https://en.wikipedia.org/wiki/Hemicompact_space). It says: “defines a metric on C(X,M) which induces the compact-open topology.”
 
 **Sources:** none listed.
+
+### With the compact-open topology, a homotopy of maps out of a locally compact Hausdorff space is a path in the space of maps
+
+**Remember:** A basic test asks that a map sends one compact set K into one open set U.
+
+*True by definition.* MSC 54C35 (Function spaces in general topology), 54D45, 55Q05. arXiv math.GN, math.AT. Level 3: graduate.
+
+**Definition.** Let C(Y, Z) be the set of continuous maps Y → Z. For a compact subset K of Y and an open subset U of Z, let V(K, U) be the set of maps g with g(K) ⊆ U. The compact-open topology on C(Y, Z) is the topology generated by the sets V(K, U): its open sets are the unions of finite intersections of such sets. A homotopy between two maps Y → Z is a continuous map Y × \[0, 1\] → Z that equals one map at time 0 and the other at time 1.
+
+**Problem.** Let Y be a locally compact Hausdorff space, and let X and Z be any spaces. Then a function f : X × Y → Z is continuous exactly when the function x ↦ f(x, −) is a continuous map X → C(Y, Z). So a homotopy between two maps Y → Z is the same thing as a path in C(Y, Z) from one to the other, and the homotopy classes of maps Y → Z are the path components of C(Y, Z). Also, for any space X, a homotopy X × \[0, 1\] → Z is the same thing as a map from X to the space of paths C(\[0, 1\], Z).
+
+**How the definition helps.** The definition tests a map on a whole compact set at once, and both directions need this (our own account). Suppose f is continuous and f(x, y) lies in U for all y in K. Then the tube lemma gives an open set W around x with f(W × K) ⊆ U. This needs no condition on Y. The converse needs the evaluation map (g, y) ↦ g(y) from C(Y, Z) × Y to Z to be continuous. If g(y) lies in U, then y has a compact neighbourhood K with g(K) ⊆ U, because Y is locally compact Hausdorff. So the open set V(K, U) × (interior of K) maps into U. Local compactness cannot be dropped: for Y = ℚ and Z = \[0, 1\] the evaluation map is not continuous, although it corresponds to the identity map of C(ℚ, \[0, 1\]) (our own).
+
+**Wikipedia:** [Compact-open topology](https://en.wikipedia.org/wiki/Compact-open_topology). It says: “If X is locally compact, then X × − from the category of topological spaces has a right adjoint Hom(X, −). This adjoint coincides with the compact-open topology and may be used to uniquely define it.”
+
+**Sources:**
+
+- [R. H. Fox, On topologies for function spaces, Bulletin of the American Mathematical Society 51 (1945) 429–432](https://doi.org/10.1090/S0002-9904-1945-08370-0)
 
 ### Retracts preserve neighborhood extension
 

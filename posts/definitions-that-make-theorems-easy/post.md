@@ -3,14 +3,14 @@ title: Definitions that make theorems easy
 date: 2026-11-27
 draft: false
 split: true
-summary: 10148 cases where a well-chosen definition makes a theorem easy to state or to prove. The cases come from the nLab, from Wikipedia, and from research papers and ProofWiki in the TheoremSearch data set.
+summary: 10374 cases where a well-chosen definition makes a theorem easy to state or to prove. The cases come from the nLab, from Wikipedia, and from research papers and ProofWiki in the TheoremSearch data set.
 summary: Each entry gives the definition in plain words, a line to remember it by, the problem it solves and how it solves it. It also gives a quote from the page or paper that supports it, and the original papers.
 summary: Some definitions make a result true by definition. Some rule out a known counterexample. Most let a theorem be stated with no exceptions, or make a long proof short.
 summary: An AI model found and wrote the entries. A second pass checked them, and a third pass rewrote them in plain English. Nobody checked them by hand.
 ---
 A good definition does part of the work of a theorem. Take the number 1. If 1 were a prime number, the factorization of 6 would not be unique: 6 = 2 · 3 = 1 · 2 · 3. So the definition of a prime leaves 1 out, and the theorem needs no exception.
 
-This page collects 10148 cases of this kind, in 63 subjects of the Mathematics Subject Classification. Open an entry to read it. Each subject also has its own page, listed under "Sections" at the end. Each entry gives the definition in plain words, the problem it solves, how it solves it, a quote that supports it, and the original papers.
+This page collects 10374 cases of this kind, in 63 subjects of the Mathematics Subject Classification. Open an entry to read it. Each subject also has its own page, listed under "Sections" at the end. Each entry gives the definition in plain words, the problem it solves, how it solves it, a quote that supports it, and the original papers.
 
 ## How to read an entry
 
@@ -24,7 +24,7 @@ Each entry has the same parts, in the same order:
 - **Quote and pages.** A sentence from the nLab, Wikipedia, or a paper or page in the TheoremSearch data set that supports the entry, and links to the pages.
 - **Sources.** Papers on the definition or the theorem. Most are the original papers. A few are surveys, books or histories.
 
-The entries come from three places. 2074 come from the [nLab](https://ncatlab.org/nlab/show/HomePage), a wiki on category theory and the mathematics around it. 4449 come from [Wikipedia](https://en.wikipedia.org/). 3625 come from the [TheoremSearch data set](https://huggingface.co/datasets/uw-math-ai/theorem-search-dataset) ([paper](https://arxiv.org/abs/2602.05216)). It holds 1.34 million theorem statements from openly licensed arXiv papers, ProofWiki, the Stacks Project and some open textbooks. Use the source menu to see one source at a time.
+The entries come from three places. 2074 come from the [nLab](https://ncatlab.org/nlab/show/HomePage), a wiki on category theory and the mathematics around it. 4581 come from [Wikipedia](https://en.wikipedia.org/). 3719 come from the [TheoremSearch data set](https://huggingface.co/datasets/uw-math-ai/theorem-search-dataset) ([paper](https://arxiv.org/abs/2602.05216)). It holds 1.34 million theorem statements from openly licensed arXiv papers, ProofWiki, the Stacks Project and some open textbooks. Use the source menu to see one source at a time.
 
 ## Tags and order
 
@@ -38,11 +38,11 @@ The entries are always in the same order. They are sorted first by the main MSC 
 
 ## Three kinds of help
 
-**True by definition** (5336 entries). The definition builds the result in. The [homotopy hypothesis](#the-homotopy-hypothesis-is-a-tautology-or-a-theorem-depending-on-definitions) says that ∞-groupoids are the same as spaces. If you define an ∞-groupoid to be a space, the hypothesis is "of course a tautology", as the nLab says. This kind of definition does not remove the work. It moves the work into a second theorem. That theorem says that the new definition agrees with the old one, or that the objects you care about meet the definition. Take [Weil cohomology](#weil-cohomology-gives-rationality-and-the-functional-equation-of-zeta-functions). The Lefschetz trace formula follows from the axioms. The hard part is to prove that ℓ-adic cohomology satisfies the axioms.
+**True by definition** (5516 entries). The definition builds the result in. The [homotopy hypothesis](#the-homotopy-hypothesis-is-a-tautology-or-a-theorem-depending-on-definitions) says that ∞-groupoids are the same as spaces. If you define an ∞-groupoid to be a space, the hypothesis is "of course a tautology", as the nLab says. This kind of definition does not remove the work. It moves the work into a second theorem. That theorem says that the new definition agrees with the old one, or that the objects you care about meet the definition. Take [Weil cohomology](#weil-cohomology-gives-rationality-and-the-functional-equation-of-zeta-functions). The Lefschetz trace formula follows from the axioms. The hard part is to prove that ℓ-adic cohomology satisfies the axioms.
 
-**Rules out counterexamples** (1915 entries). The definition adds a condition that removes a known bad case. Then the theorem holds with no exceptions. [Brown representability](#brown-representability-needs-connected-pointed-spaces) is false for spaces that are not connected. Freyd and Heller found a counterexample with Thompson's group F. If the definition asks for connected spaces with a base point, the theorem is true.
+**Rules out counterexamples** (1921 entries). The definition adds a condition that removes a known bad case. Then the theorem holds with no exceptions. [Brown representability](#brown-representability-needs-connected-pointed-spaces) is false for spaces that are not connected. Freyd and Heller found a counterexample with Thompson's group F. If the definition asks for connected spaces with a base point, the theorem is true.
 
-**Makes the theorem clean to state or prove** (2897 entries). The definition lets you state the theorem at all, or it makes a long argument short. Take the [compactly generated spaces](#compactly-generated-spaces-make-the-exponential-law-hold-for-all-spaces). For any two of them, maps X × Y → Z are the same as maps X → Map(Y, Z). For all topological spaces, this is true only for some X and Y.
+**Makes the theorem clean to state or prove** (2937 entries). The definition lets you state the theorem at all, or it makes a long argument short. Take the [compactly generated spaces](#compactly-generated-spaces-make-the-exponential-law-hold-for-all-spaces). For any two of them, maps X × Y → Z are the same as maps X → Map(Y, Z). For all topological spaces, this is true only for some X and Y.
 
 ## Patterns that repeat
 
@@ -76,7 +76,7 @@ The list is long, but it is not complete. It contains only cases where the page 
 
 ## Entries
 
-::figure kind=definitions alt="A list of 10148 entries with a search box, filters for kind, MSC2020 subject, arXiv category, level and source, and a button that copies the matching entries as notes." caption="Open an entry to read it. The filters are kept in the address, so a filtered list can be shared."
+::figure kind=definitions alt="A list of 10374 entries with a search box, filters for kind, MSC2020 subject, arXiv category, level and source, and a button that copies the matching entries as notes." caption="Open an entry to read it. The filters are kept in the address, so a filtered list can be shared."
 
 ## 00 General and overarching topics; collections
 
@@ -23063,6 +23063,25 @@ $$x + y = z$”
 - [M. Eichler, Eine Verallgemeinerung der Abelschen Integrale, Math. Z. 67 (1957), 267–298](https://doi.org/10.1007/BF01258863)
 - [G. Shimura, Sur les intégrales attachées aux formes automorphes, J. Math. Soc. Japan 11 (1959), 291–311](https://doi.org/10.2969/jmsj/01140291)
 
+### Cohomology of a coherent F-gauge over ℤₚ is the Bloch–Kato part of Galois cohomology after p is inverted
+
+**Remember:** H¹<sub>f</sub> is the span of the crystalline extensions of ℚₚ by V; with p inverted it is exactly H¹ of the F-gauge on ℤₚ<sup>Syn</sup>.
+
+*True by definition.* MSC 11F80 (Galois representations), 11S25, 14F30. arXiv math.NT, math.AG. Level 4: research.
+
+**Definition.** Let G be the absolute Galois group of ℚₚ and V a continuous representation of G on a finite-dimensional ℚₚ-vector space. The group H¹(G, V) classifies the extensions 0 → V → E → ℚₚ → 0. A representation is crystalline if it meets Fontaine's condition, stated with the period ring B<sub>crys</sub>. The Bloch–Kato Selmer group H¹<sub>f</sub>(G, V) is the subspace of H¹(G, V) spanned by the crystalline extensions E. Also H⁰<sub>f</sub> = H⁰ and Hⁱ<sub>f</sub> = 0 for i ≥ 2. Smallest example: for V = ℚₚ(1), Kummer theory makes H¹(G, V) the p-adic completion of ℚₚ<sup>×</sup> tensored with ℚₚ, of dimension 2. H¹<sub>f</sub> comes from the units ℤₚ<sup>×</sup> and has dimension 1 (classical; also Example 1.3.2 with Proposition 6.7.3).
+
+**Problem.** Let M be a coherent sheaf on ℤₚ<sup>Syn</sup>, the stack of prismatic F-gauges over ℤₚ, and T its étale realization. The comparison map Hⁱ(ℤₚ<sup>Syn</sup>, M)\[1/p\] → Hⁱ(G, T)\[1/p\] is an isomorphism for i = 0. For i = 1 it is injective, with image spanned by the crystalline extensions of ℚₚ by T\[1/p\]. The group H²(ℤₚ<sup>Syn</sup>, M)\[1/p\] is zero. So Hⁱ(ℤₚ<sup>Syn</sup>, M)\[1/p\] is Hⁱ<sub>f</sub>(G, T\[1/p\]) for all i (Proposition 6.7.3).
+
+**How the definition helps.** On the stack, H¹ classifies extensions of F-gauges, so a crystalline extension is one that exists on ℤₚ<sup>Syn</sup>. After p is inverted one may take M reflexive (Proposition 6.7.1). Reflexive F-gauges are the lattices in crystalline representations (Theorem 6.6.13). Full faithfulness gives i = 0 and injectivity for i = 1. The inverse equivalence sends an exact sequence of lattices to one that is exact up to p-power torsion, which gives the image. The vanishing of H² is not formal: it uses the fibre sequence of Corollary 6.5.22, and it fails before p is inverted, since H²(ℤₚ<sup>Syn</sup>, 𝒪{p}) ≠ 0.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “A reformulation of Proposition 6.7.3 is thus that the étale realization functor induces isomorphisms H<sup>i</sup>(ℤₚ<sup>Syn</sup>, M)\[1/p\] ≃ H<sup>i</sup><sub>f</sub>(G<sub>ℚₚ</sub>, T<sub>et</sub>(M))\[1/p\], for all i.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [S. Bloch and K. Kato, L-functions and Tamagawa numbers of motives, in The Grothendieck Festschrift, Progress in Mathematics, Birkhäuser](https://doi.org/10.1007/978-0-8176-4574-8_9)
+
 ### Crystalline periods detect good reduction
 
 **Remember:** At p, crystalline replaces unramified as the test for good reduction.
@@ -23322,6 +23341,25 @@ $$x + y = z$”
 
 - [Eisenstein degeneration of Euler systems](https://arxiv.org/abs/2201.02078v2)
 
+### Reflexive F-gauges over the integers of a p-adic field are the lattices in crystalline Galois representations
+
+**Remember:** A reflexive F-gauge is a vector bundle away from the closed locus u = t = 0, extended across it with no new sections, so its F-crystal determines it.
+
+*Makes the theorem clean to state or prove.* MSC 11F80 (Galois representations), 14F30, 14G45. arXiv math.NT, math.AG. Level 4: research.
+
+**Definition.** Let K be a complete discretely valued extension of ℚₚ with perfect residue field, 𝒪<sub>K</sub> its integers, C a completed algebraic closure, and G<sub>K</sub> the Galois group. An F-gauge on 𝒪<sub>K</sub> is a quasi-coherent complex on its syntomification. The prism of 𝒪<sub>C</sub> is a ring A with a Frobenius automorphism φ and an element d with A/d = 𝒪<sub>C</sub>. A perfect F-gauge on 𝒪<sub>C</sub> is a graded perfect complex E over A\[u, t\]/(ut − φ<sup>−1</sup>(d)) with a Frobenius identification of the degree 0 parts of E\[1/u\] and E\[1/t\]. It is reflexive if its restriction to the prismatization is a vector bundle and its Koszul complex for u and t has cohomology in one degree only. An F-gauge on 𝒪<sub>K</sub> is reflexive if its pullback to 𝒪<sub>C</sub> is.
+
+**Problem.** Three categories are equivalent (Theorem 6.6.13): crystalline representations of G<sub>K</sub> on finite free ℤₚ-modules; prismatic F-crystals in vector bundles on 𝒪<sub>K</sub>; reflexive F-gauges on 𝒪<sub>K</sub>. The functors are restriction to the prismatization and then the étale realization. The first equivalence is the theorem of Bhatt and Scholze, and the notes prove the second. Footnote 71 credits the statement to Gee and Scholze, in work with Boxer and Emerton.
+
+**How the definition helps.** Reflexive means that the sheaf has nothing at u = t = 0 beyond what its open part, an F-crystal, forces (Proposition 6.6.3). The loci u ≠ 0 and t ≠ 0 give vector bundles M and N over A that agree once the prism ideal I is inverted. Up to a Frobenius twist, a reflexive E is the Rees module of Filⁱ N = IⁱM ∩ N. This is the largest filtration that the Frobenius of the F-crystal carries into the powers of I. So the F-crystal fixes the filtration, which descends from 𝒪<sub>C</sub> to 𝒪<sub>K</sub>. The work is the theorem of Bhatt and Scholze, and a lemma that base change from 𝒪<sub>C</sub> keeps this largest filtration (Lemma 6.6.10).
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [Prismatic F-crystals and crystalline Galois representations](https://arxiv.org/abs/2106.14735). It says: “We shall explain the relationship between F-gauges over 𝒪<sub>K</sub> and crystalline Galois representations of G<sub>K</sub>: the latter correspond to “reflexive coherent sheaves” on 𝒪<sub>K</sub><sup>Syn</sup> (Theorem 6.6.13).”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [B. Bhatt and P. Scholze, Prismatic F-crystals and crystalline Galois representations, preprint (2021), arXiv:2106.14735](https://arxiv.org/abs/2106.14735)
+
 ### Requiring an étale Frobenius makes φ-modules match Galois representations
 
 **Remember:** Invertible linearized Frobenius excludes multiplication by p.
@@ -23359,6 +23397,25 @@ $$x + y = z$”
 
 - [P. Deligne, Formes modulaires et représentations ℓ-adiques, Séminaire Bourbaki vol. 1968/69, Exposés 347–363, Lecture Notes in Mathematics, Springer, 139–172](https://doi.org/10.1007/BFb0058810)
 - [P. Deligne and J.-P. Serre, Formes modulaires de poids 1, Annales scientifiques de l'École normale supérieure 7 (1974), 507–530](https://doi.org/10.24033/asens.1277)
+
+### The Galois representation of a coherent prismatic F-gauge over ℤₚ is crystalline once p is inverted
+
+**Remember:** Étale realization: restrict the F-gauge to a perfectoid ring, invert the prism ideal I, and take the fixed points of Frobenius.
+
+*True by definition.* MSC 11F80 (Galois representations), 14F30, 14G45. arXiv math.NT, math.AG. Level 4: research.
+
+**Definition.** A prismatic F-gauge over ℤₚ is a quasi-coherent complex on ℤₚ<sup>Syn</sup>, the syntomification of Spf ℤₚ. Let G be the absolute Galois group of ℚₚ. The étale realization T<sub>et</sub> sends perfect complexes on ℤₚ<sup>Syn</sup> to bounded complexes of continuous representations of G on finitely generated ℤₚ-modules. First, pull the F-gauge back to a perfectoid ring S, whose prism is a ring A with a Frobenius lift φ and an ideal I such that A/I = S. Second, invert I and complete at p: this gives a perfect complex N with an isomorphism φ<sup>\*</sup>N ≅ N. Third, take the fixed points of Frobenius: by Artin–Schreier theory these are ℤₚ-local systems on Spec S\[1/p\]. Descent from S to ℤₚ gives the action of G.
+
+**Problem.** For every coherent sheaf M on ℤₚ<sup>Syn</sup>, the representation T<sub>et</sub>(M)\[1/p\] of G is crystalline (Corollary 6.7.2). The notes also state, without proof, that T<sub>et</sub> sends the Breuil–Kisin twist 𝒪{1} to the Tate twist ℤₚ(1).
+
+**How the definition helps.** For a Galois representation, crystalline is Fontaine's condition, stated with his period ring. For an F-gauge it only asks for a coherent sheaf on all of ℤₚ<sup>Syn</sup> (our own reading). The proof replaces M by its quotient without p-torsion and then by its reflexive hull (Proposition 6.7.1). This changes M by p-power torsion and by a sheaf that a power of (p, v₁) kills, and the realization with p inverted kills both (Remark 6.3.5, which the notes sketch). A reflexive F-gauge restricts on ℤₚ<sup>Δ</sup> to a prismatic F-crystal in vector bundles. By the theorem of Bhatt and Scholze, the étale realizations of these are the lattices in crystalline representations. That theorem is the work. Smallest example: 𝒪 goes to the trivial representation ℤₚ.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [Prismatic F-crystals and crystalline Galois representations](https://arxiv.org/abs/2106.14735). It says: “For any M ∈ Coh(ℤₚ<sup>Syn</sup>), the G<sub>ℚₚ</sub>-representation T<sub>et</sub>(M)\[1/p\] is crystalline.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [B. Bhatt and P. Scholze, Prismatic F-crystals and crystalline Galois representations, preprint (2021), arXiv:2106.14735](https://arxiv.org/abs/2106.14735)
 
 ### The self-product prism gives a one-line criterion for crystalline lattices
 
@@ -27595,6 +27652,24 @@ $$x + y = z$”
 
 - [J.-M. Fontaine, Sur certains types de représentations p-adiques du groupe de Galois d'un corps local; construction d'un anneau de Barsotti–Tate, Annals of Mathematics 115 (1982) 529–577](https://doi.org/10.2307/2007012)
 - [J. T. Tate, p-Divisible groups, in Proceedings of a Conference on Local Fields (Driebergen, 1966), Springer, 1967, 158–183](https://doi.org/10.1007/978-3-642-87942-5_12)
+
+### Syntomic cohomology of an F-gauge over ℤₚ is a Lagrangian half of Galois cohomology for Tate duality
+
+**Remember:** Syntomic cohomology maps to Galois cohomology by the étale realization, and the cone of this map is the ℤₚ-dual of the syntomic cohomology of E<sup>\*</sup>{1}\[2\].
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11S25 (Galois cohomology), 14F30, 11F80. arXiv math.NT, math.AG. Level 4: research.
+
+**Definition.** Let ℤₚ<sup>Syn</sup> be the syntomification of Spf ℤₚ, the stack whose quasi-coherent complexes are the prismatic F-gauges over ℤₚ. The syntomic cohomology of a perfect complex E on it is RΓ(ℤₚ<sup>Syn</sup>, E), the complex of maps from 𝒪 to E. Let G be the absolute Galois group of ℚₚ and T<sub>et</sub>(E) the étale realization of E. Applying T<sub>et</sub> to maps 𝒪 → E gives the comparison map RΓ(ℤₚ<sup>Syn</sup>, E) → RΓ(G, T<sub>et</sub>(E)). Modulo p it inverts a section v₁ of 𝒪{p − 1}/p: the colimit along v₁ of the cohomology of E{i(p − 1)} is RΓ(G, T<sub>et</sub>(E)). This filters Galois cohomology, and step 0 is syntomic cohomology.
+
+**Problem.** For every perfect complex E on ℤₚ<sup>Syn</sup> there is a natural fibre sequence RΓ(ℤₚ<sup>Syn</sup>, E) → RΓ(G, T<sub>et</sub>(E)) → RHom(RΓ(ℤₚ<sup>Syn</sup>, E<sup>\*</sup>{1}\[2\]), ℤₚ) (Corollary 6.5.22). Here E<sup>\*</sup> is the dual of E and {1} the Breuil–Kisin twist. The first map is the comparison map; the second is the dual of the comparison map for E<sup>\*</sup>{1}, with local Tate duality. The notes call this a Lagrangian refinement of Tate duality and sketch the proof.
+
+**How the definition helps.** Modulo p, the graded pieces of the filtration are cohomology on the locus p = v₁ = 0, which has Serre duality in dimension 2. The fundamental class lies in step 1, not step 0. So Tate duality pairs step 0 for E with the quotient by step 0 for E<sup>\*</sup>{1}. The work is the duality on that locus. With p inverted this gives Bloch and Kato's result that H¹<sub>f</sub> of V and of V<sup>\*</sup>(1) annihilate each other exactly (Remark 6.4.9). Smallest example, computed in the notes assuming later facts (Example 1.3.2): for E = 𝒪{1}, in degree 1 the sequence is the p-adic completion of 0 → ℤₚ<sup>×</sup> → ℚₚ<sup>×</sup> → ℤ → 0, with the valuation as last map.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “For any E ∈ Perf(ℤₚ<sup>Syn</sup>), there is a natural fibre sequence RΓ(ℤₚ<sup>Syn</sup>, E) → RΓ(G<sub>ℚₚ</sub>, T<sub>et</sub>(E)) → RHom<sub>ℤₚ</sub>(RΓ(ℤₚ<sup>Syn</sup>, E<sup>\*</sup>{1}\[2\]), ℤₚ), where E<sup>\*</sup> denotes the 𝒪-linear dual, the first map is induced by the functor T<sub>et</sub> for E, while the second map is induced by T<sub>et</sub> for E<sup>\*</sup> as well Tate duality.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
 
 ### Drinfeld division points detect norms
 
@@ -36202,6 +36277,24 @@ $$x + y = z$”
 
 **Sources:** none listed.
 
+### A graded complex is a quasi-coherent complex on the classifying stack B𝔾ₘ, and the degree 0 part is its global sections
+
+**Remember:** A sheaf on B𝔾ₘ is a module with an action of 𝔾ₘ, and an action of 𝔾ₘ is a grading by the integers.
+
+*True by definition.* MSC 14A20 (Generalizations (algebraic spaces, stacks)), 14F08, 13A02. arXiv math.AG, math.CT. Level 3: graduate.
+
+**Definition.** Let R be a commutative ring and D(R) its derived category. A graded object of D(R) is a family of complexes F(i), one for each integer i, with no maps between them. The classifying stack B𝔾ₘ is the point Spec R modulo the multiplicative group 𝔾ₘ. (A stack is a functor from rings to groupoids.) A map from a scheme T to B𝔾ₘ is a line bundle on T, so B𝔾ₘ carries a universal line bundle 𝒪(1). A quasi-coherent sheaf on B𝔾ₘ is an R-module with an action of 𝔾ₘ.
+
+**Problem.** The rule F ↦ ⊕ F(i) ⊗ 𝒪(−i) is an equivalence from the graded objects of D(R) to D<sub>qc</sub>(B𝔾ₘ), the quasi-coherent complexes on B𝔾ₘ (Construction 2.2.1 of the notes). It respects tensor products, where (F ⊗ G)(n) is the sum of F(i) ⊗ G(j) over i + j = n. The inverse sends M to the family RΓ(B𝔾ₘ, M(i)), with M(i) = M ⊗ 𝒪(i). Pullback along the point Spec R → B𝔾ₘ forgets the grading.
+
+**How the definition helps.** The equivalence turns statements about gradings into statements about line bundles. The line bundle 𝒪(1) is R placed in degree −1. So a twist by 𝒪(i) shifts the grading, and global sections take the part of degree 0. Hence global sections on B𝔾ₘ have no higher cohomology (our own remark). Smallest example: the structure sheaf is R in degree 0. The work is the fact that an action of 𝔾ₘ is a grading (our own account; the notes refer to the literature for proofs). An action is a map M → M ⊗ R\[x, 1/x\], and it splits M into pieces, one for each power of x. B𝔾ₘ is the closed point t = 0 of 𝔸¹/𝔾ₘ. There a filtration gives its graded pieces, and de Rham cohomology gives Hodge cohomology.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “There is a symmetric monoidal R-linear equivalence Fun(ℤ, D(R)) ≃ D<sub>qc</sub>(B𝔾ₘ), F ↦ ⊕<sub>i∈ℤ</sub> F(i) ⊗<sub>R</sub> 𝒪(−i), with inverse described as M ↦ (i ↦ RΓ(B𝔾<sub>m,R</sub>, M(i))) (so 𝒪(1) corresponds to the graded R-module R placed in grading degree −1).”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+
 ### Algebraic spaces allow quotients by free finite group actions
 
 **Remember:** Present the quotient by an equivalence relation with étale projections.
@@ -37812,6 +37905,44 @@ $$x + y = z$”
 - [A. I. Bondal, Representation of associative algebras and coherent sheaves, Mathematics of the USSR-Izvestiya 34 (1990) 23–42](https://doi.org/10.1070/im1990v034n01abeh000583)
 - [A. A. Beilinson, Coherent sheaves on Pⁿ and problems of linear algebra, Functional Analysis and Its Applications 12 (1978) 214–216](https://doi.org/10.1007/bf01681436)
 
+### Every perfect complex on 𝔸¹/𝔾ₘ is a complete filtration, and a complete filtration is zero when its graded pieces are zero
+
+**Remember:** A filtration is complete when the limit of its steps Filⁱ, as i grows, is zero; on 𝔸¹/𝔾ₘ this says that the sheaf is t-adically complete.
+
+*Rules out counterexamples.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 18G80. arXiv math.AG, math.CT. Level 3: graduate.
+
+**Definition.** A filtered object F over a ring R is a chain … → Filⁱ⁺¹ → Filⁱ → … of complexes of R-modules. It is complete if the derived limit of the Filⁱ, as i grows, is zero. The Rees construction turns F into the graded R\[t\]-module M = ⊕ Filⁱ·t⁻ⁱ. This is a sheaf on the stack 𝔸¹/𝔾ₘ, the line Spec R\[t\] modulo scaling (a stack is a functor from rings to groupoids). There, complete means derived t-complete: the limit of … → M(−2) → M(−1) → M along multiplication by t is zero. Here M(n) = M ⊗ 𝒪(n).
+
+**Problem.** Every perfect complex on 𝔸¹/𝔾ₘ (locally a bounded complex of vector bundles) is derived t-complete, so it is a complete filtration (Remark 2.2.7 of the notes). The same statement on the line 𝔸¹ is false. Also (our own argument): a map of complete filtered objects is an isomorphism when it is one on graded pieces.
+
+**How the definition helps.** The notes reduce the claim to the structure sheaf R\[t\], and there it is a fact about gradings. Multiplication by tⁿ raises the degree by n, and R\[t\] has nothing in negative degrees. So in each degree the tower is zero from some step on. On 𝔸¹ this fails, because R\[t\] is not t-adically complete. Our own argument for the last claim: if F is complete and every grⁱ F is zero, then every map Filⁱ⁺¹ → Filⁱ is an isomorphism. So each Filⁱ is the limit, which is zero. Apply this to the cone of the map. Without completeness this fails: the constant filtration, with every Filⁱ = M, has zero graded pieces, and its Rees module M\[t, 1/t\] lives only where t ≠ 0. The notes use the remark to prove Theorem 2.3.6.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “For our purposes, the following manifestation of properness will be important: any perfect complex M ∈ Perf(𝔸¹/𝔾ₘ) is derived t-complete, i.e., the inverse limit ··· M(−n) →<sup>t</sup> M(−n + 1) →<sup>t</sup> .... →<sup>t</sup> M(−1) →<sup>t</sup> M vanishes.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+
+### For a proper smooth map, upper shriek of the structure sheaf is the top differential forms in degree −d, which gives Serre duality
+
+**Remember:** For quasi-coherent sheaves f<sub>!</sub> = f<sub>\*</sub>, and its right adjoint f<sup>!</sup> is f<sup>\*</sup> ⊗ Ωᵈ\[d\] for a proper smooth map of relative dimension d.
+
+*True by definition.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 14A30. arXiv math.AG. Level 3: graduate.
+
+**Definition.** Let D(X) be the derived category of quasi-coherent sheaves on a quasi-compact and quasi-separated scheme X (a derived scheme in the notes, so that base change needs no flatness). In the simplest six-functor formalism for D, every map counts as proper. So lower shriek is the derived direct image, f<sub>!</sub> = f<sub>\*</sub>. Upper shriek f<sup>!</sup> is the right adjoint of f<sub>\*</sub>; it exists because f<sub>\*</sub> preserves direct sums. For a proper map of finite Tor-dimension, f<sup>!</sup>(−) ≅ ω<sub>f</sub> ⊗ f<sup>\*</sup>(−) with ω<sub>f</sub> = f<sup>!</sup>𝒪<sub>Y</sub>, the dualizing object, and this f<sup>!</sup> is the one of Grothendieck duality.
+
+**Problem.** Let f: X → Y be a proper smooth map of relative dimension d. Then f<sub>\*</sub> has the right adjoint Ωᵈ\[d\] ⊗ f<sup>\*</sup>, where Ωᵈ is the sheaf of top relative differential forms. The notes state this Grothendieck–Serre duality as known. Over a field it is Serre duality: for a vector bundle E on X, Hⁱ(X, E) is dual to H<sup>d−i</sup> of the dual of E tensored with Ωᵈ. The notes prove the formal part: f is cohomologically smooth, and ω<sub>f</sub> ⊗ Δ<sup>!</sup>𝒪 ≅ 𝒪<sub>X</sub> for the diagonal Δ: X → X ×<sub>Y</sub> X, so ω<sub>f</sub> is local on X.
+
+**How the definition helps.** Verdier's argument: let p<sub>1</sub> and p<sub>2</sub> be the projections of X ×<sub>Y</sub> X. Since p<sub>1</sub> ∘ Δ is the identity, Δ<sup>!</sup>p<sub>1</sub><sup>!</sup>𝒪<sub>X</sub> = 𝒪<sub>X</sub>. Base change for the dualizing object gives p<sub>1</sub><sup>!</sup>𝒪<sub>X</sub> ≅ p<sub>2</sub><sup>\*</sup>ω<sub>f</sub>. The diagonal is proper and of finite Tor-dimension, so Δ<sup>!</sup>(−) ≅ Δ<sup>\*</sup>(−) ⊗ Δ<sup>!</sup>𝒪. Together: 𝒪<sub>X</sub> ≅ ω<sub>f</sub> ⊗ Δ<sup>!</sup>𝒪. Locally the diagonal is cut out by a regular sequence of d equations, so Δ<sup>!</sup>𝒪 is the top exterior power of the normal bundle, which is the tangent bundle, placed in degree d. So ω<sub>f</sub> = Ωᵈ\[d\]; the notes only sketch this step. The work is that ω<sub>f</sub> commutes with base change, which rests on finiteness of coherent cohomology. On ℙ¹ over a field k, ω = 𝒪(−2)\[1\], and H¹(ℙ¹, 𝒪(−2)) = k is dual to H⁰(ℙ¹, 𝒪) = k.
+
+**Wikipedia:** [Coherent duality](https://en.wikipedia.org/wiki/Coherent_duality), [Serre duality](https://en.wikipedia.org/wiki/Serre_duality). It says: “In a characteristic turn, Grothendieck reformulated general coherent duality as the existence of a right adjoint functor f<sup>!</sup>, called twisted or exceptional inverse image functor, to a higher direct image with compact support functor Rf<sub>!</sub>.”
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “Then f and its diagonal Δ are cohomologically smooth. The dualizing sheaf ω<sub>X/Y</sub> = f<sup>!</sup> 𝒪<sub>Y</sub> is inverse to the sheaf Δ<sup>!</sup> 𝒪<sub>X×<sub>Y</sub> X</sub> and thus local on X.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+
 ### Fourier–Mukai kernels compose by convolution, so composites stay transforms
 
 **Remember:** Pull, tensor, push, twice, is one pull, tensor, push.
@@ -37911,6 +38042,44 @@ $$x + y = z$”
 - [A. Bondal and D. Orlov, Reconstruction of a variety from the derived category and groups of autoequivalences, Compositio Mathematica 125 (2001) 327–344](https://doi.org/10.1023/A:1002470302976)
 - [D. Huybrechts, Fourier–Mukai Transforms in Algebraic Geometry, Oxford University Press (2006)](https://doi.org/10.1093/acprof:oso/9780199296866.001.0001)
 
+### The open point of 𝔸¹/𝔾ₘ gives the underlying object of a filtration, and the closed point gives its graded pieces
+
+**Remember:** In the Rees module, invert t to forget the filtration, and set t = 0 to keep only the pieces Filⁱ/Filⁱ⁺¹.
+
+*True by definition.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 14A20, 18G80. arXiv math.AG, math.CT. Level 3: graduate.
+
+**Definition.** Let F be a filtered object over a ring R: a chain … → Filⁱ⁺¹ → Filⁱ → … of complexes of R-modules. Its underlying object is the colimit of the Filⁱ. Its graded piece grⁱ is the cone of Filⁱ⁺¹ → Filⁱ. The Rees construction turns F into the graded R\[t\]-module ⊕ Filⁱ·t⁻ⁱ. This is a sheaf on the stack 𝔸¹/𝔾ₘ, the line Spec R\[t\] modulo scaling. (A stack is a functor from rings to groupoids.) The open point 𝔾ₘ/𝔾ₘ = Spec R is where t is invertible. The closed point B𝔾ₘ, a point modulo 𝔾ₘ, is where t = 0.
+
+**Problem.** The pullback of Rees(F) to the open point is the underlying object of F. The pullback to the closed point is the sum of the graded pieces, with grⁱ in degree −i (Proposition 2.2.6 of the notes). More generally, let f : 𝒳 → 𝔸¹/𝔾ₘ be a map of stacks whose pushforward keeps quasi-coherence, and M a quasi-coherent complex on 𝒳. Then f<sub>\*</sub>M is a filtration on the cohomology of M over the open point, and its graded pieces are the cohomology of M over the closed point (Remark 2.2.10).
+
+**How the definition helps.** Both statements are computations with the graded module (our own account): Inverting t gives the colimit of the Filⁱ in every degree. Setting t = 0 gives the cone of t, which in degree −i is grⁱ. Smallest example: Filⁱ = R for i ≤ 0 and Filⁱ = 0 for i &gt; 0 has Rees module R\[t\]. Then t = 1 gives R, and t = 0 gives R in degree 0. For the filtered de Rham stack of a smooth variety in characteristic 0, the open point gives de Rham cohomology and the closed point gives Hodge cohomology. The work is the Rees equivalence and base change for the pushforward along f.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “Restriction to the open substack Spec(R) = 𝔾ₘ/𝔾ₘ ⊂ 𝔸¹/𝔾ₘ corresponds to forgetting the filtration. Restriction to the closed substack i : B𝔾ₘ := Spec(R)/𝔾ₘ ⊂<sup>t=0</sup> 𝔸¹/𝔾ₘ corresponds to passage to the associated graded with a change of sign.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [T. Moulinos, The geometry of filtrations, arXiv:1907.13562](https://arxiv.org/abs/1907.13562)
+
+### The Rees construction turns filtered complexes into quasi-coherent complexes on 𝔸¹/𝔾ₘ, and it respects tensor products
+
+**Remember:** Put Filⁱ in degree −i of a graded R\[t\]-module and let t be the map Filⁱ⁺¹ → Filⁱ: this is a sheaf on 𝔸¹/𝔾ₘ.
+
+*True by definition.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 18G80, 13A30. arXiv math.AG, math.CT. Level 3: graduate.
+
+**Definition.** Let R be a commutative ring. A filtered object F is a chain … → Filⁱ⁺¹ → Filⁱ → Filⁱ⁻¹ → … of complexes of R-modules. The maps need not be injective. These chains form the filtered derived category DF(R). The stack 𝔸¹/𝔾ₘ is the line Spec R\[t\] modulo scaling by the multiplicative group 𝔾ₘ. (A stack is a functor from rings to groupoids.) A quasi-coherent complex on 𝔸¹/𝔾ₘ is a complex of graded R\[t\]-modules, with t in degree 1, up to quasi-isomorphism. These complexes form D<sub>qc</sub>(𝔸¹/𝔾ₘ). The Rees construction sends F to Rees(F) = ⊕ Filⁱ·t⁻ⁱ. So Filⁱ sits in degree −i, and t maps Filⁱ⁺¹ to Filⁱ.
+
+**Problem.** The Rees construction is an equivalence from DF(R) to D<sub>qc</sub>(𝔸¹/𝔾ₘ), and it respects tensor products (Proposition 2.2.6 of the notes). Here the n-th step of F ⊗ G is the colimit of Filⁱ F ⊗ Filʲ G over i + j ≥ n. The shifted filtration F{n}, with Filⁱ F{n} = Filⁱ⁺ⁿ F, corresponds to the tensor product with the line bundle 𝒪(−n).
+
+**How the definition helps.** A filtration becomes a sheaf. The colimit formula is the tensor product of graded R\[t\]-modules, and the shift is a twist by a line bundle. So a map of stacks 𝒳 → 𝔸¹/𝔾ₘ can count as a filtration on a stack. The notes use this to put the Hodge filtration on de Rham cohomology. Smallest example (our own check): Filⁱ = R for i ≤ 0 and Filⁱ = 0 for i &gt; 0 has Rees module R\[t\], the structure sheaf. The work is the inverse functor. It sends a sheaf M to the chain Filⁱ = RΓ(𝔸¹/𝔾ₘ, M(−i)), where M(n) = M ⊗ 𝒪(n). The notes only sketch it and refer to Moulinos for a full proof.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [The geometry of filtrations](https://arxiv.org/abs/1907.13562). It says: “The Rees module construction, informally described by carrying a filtered object F ∈ DF(R) to the graded R\[t\]-module Rees(F) := ⊕<sub>i∈ℤ</sub> Filⁱ F · t⁻ⁱ, defines a symmetric monoidal equivalence Rees : D<sub>qc</sub>(𝔸¹/𝔾ₘ) ≃ DF(R).”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [T. Moulinos, The geometry of filtrations, arXiv:1907.13562](https://arxiv.org/abs/1907.13562)
+
 ### The Serre functor packages Serre duality on a proper Gorenstein scheme
 
 **Remember:** Serre duality for every pair of complexes is one functor.
@@ -37930,6 +38099,26 @@ $$x + y = z$”
 **Sources:**
 
 - [A. I. Bondal and M. M. Kapranov, Representable functors, Serre functors, and mutations, Mathematics of the USSR-Izvestiya 35 (1990) 519–541](https://doi.org/10.1070/IM1990v035n03ABEH000716)
+
+### The six functors are three adjoint pairs, so each rule for the left adjoints gives a rule for the right adjoints
+
+**Remember:** (f<sup>\*</sup>, f<sub>\*</sub>), (⊗, Hom), (f<sub>!</sub>, f<sup>!</sup>): in each pair the first is the left adjoint; the left adjoints carry the rules, and the right adjoints inherit them.
+
+*True by definition.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 55N30, 18A40. arXiv math.AG, math.AT. Level 3: graduate.
+
+**Definition.** The six functors act on categories D(X), such as the derived category of sheaves of abelian groups on a locally compact Hausdorff space X. They form three adjoint pairs. For a map f: X → Y, the pullback f<sup>\*</sup>: D(Y) → D(X) is left adjoint to the direct image f<sub>\*</sub>. The tensor product − ⊗ A is left adjoint to the internal Hom(A, −). The direct image with compact support f<sub>!</sub>: D(X) → D(Y) is left adjoint to f<sup>!</sup>. For p: ℝⁿ → pt, p<sup>\*</sup>ℤ is the constant sheaf, p<sub>\*</sub>p<sup>\*</sup>ℤ = ℤ, p<sub>!</sub>p<sup>\*</sup>ℤ = ℤ\[−n\] and p<sup>!</sup>ℤ = ℤ\[n\]. The left adjoints obey three rules. Pullback commutes with ⊗. Base change: g<sup>\*</sup>f<sub>!</sub> ≅ f′<sub>!</sub>g′<sup>\*</sup> for a pullback square. Projection formula: f<sub>!</sub>(A ⊗ f<sup>\*</sup>B) ≅ f<sub>!</sub>A ⊗ B.
+
+**Problem.** Each rule gives a rule for the right adjoints, with no new proof. The first gives Hom(A, f<sub>\*</sub>C) ≅ f<sub>\*</sub>Hom(f<sup>\*</sup>A, C). Base change gives f<sup>!</sup>g<sub>\*</sub> ≅ g′<sub>\*</sub>f′<sup>!</sup>. The projection formula gives Hom(f<sub>!</sub>A, C) ≅ f<sub>\*</sub>Hom(A, f<sup>!</sup>C), called local Verdier duality, and f<sup>!</sup>Hom(B, C) ≅ Hom(f<sup>\*</sup>B, f<sup>!</sup>C).
+
+**How the definition helps.** Isomorphic functors have isomorphic right adjoints. The right adjoint of a composite is the composite of the right adjoints in the opposite order. So read each rule as an isomorphism of functors of one variable, and take right adjoints (our own account). In the projection formula, fix A. Then B ↦ f<sub>!</sub>(A ⊗ f<sup>\*</sup>B) has the right adjoint C ↦ f<sub>\*</sub>Hom(A, f<sup>!</sup>C), and B ↦ f<sub>!</sub>A ⊗ B has the right adjoint C ↦ Hom(f<sub>!</sub>A, C). Check on ℝⁿ → pt with A = C = ℤ: both sides are ℤ\[n\]. The work is in the three rules, above all base change and the projection formula for f<sub>!</sub>.
+
+**Wikipedia:** [Six operations](https://en.wikipedia.org/wiki/Six_operations). It says: “The functors f<sup>\*</sup> and f<sub>\*</sub> form an adjoint functor pair, as do f<sub>!</sub> and f<sup>!</sup>. Similarly, internal tensor product is left adjoint to internal Hom.”
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “Notably, every second functor is the right adjoint of the previous one; pullback is symmetric monoidal; and f<sub>!</sub> satisfies general base change and projection formula.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
 
 ### Differentials by generators and relations give the conormal sequence and the Jacobian matrix
 
@@ -38056,6 +38245,22 @@ $$x + y = z$”
 - [Yevsey A. Nisnevich, The completely decomposed topology on schemes and associated descent spectral sequences in algebraic K-theory, in: Algebraic K-Theory: Connections with Geometry and Topology, NATO ASI Series C 279, Kluwer (1989) 241–342](https://doi.org/10.1007/978-94-009-2399-7_11)
 - [Carlo Mazza, Vladimir Voevodsky and Charles Weibel, Lecture Notes on Motivic Cohomology, Clay Mathematics Monographs 2 (2006)](https://www.claymath.org/library/monographs/cmim02.pdf)
 
+### A supersingular elliptic curve shows that no Weil cohomology in characteristic p has coefficients ℚ, ℝ or ℚₚ
+
+**Remember:** A Weil cohomology turns each endomorphism of an elliptic curve into a 2 × 2 matrix over the coefficient field, and the quaternion algebra of a supersingular curve has no 2 × 2 matrix form over ℚ, ℝ or ℚₚ.
+
+*Makes the theorem clean to state or prove.* MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14F30, 14H52. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Fix a field k and a coefficient field K of characteristic 0. A Weil cohomology theory is a contravariant functor H\* from smooth projective varieties over k to graded-commutative K-algebras with these properties. Each Hⁱ(X) has finite dimension and is 0 outside 0 ≤ i ≤ 2 dim X. Poincaré duality holds, and the top group is K. The Künneth formula H\*(X) ⊗ H\*(Y) ≅ H\*(X × Y) holds. There are cycle class maps from the cycles of codimension r to the group of degree 2r, compatible with the functor and with products. For an elliptic curve E the axioms give dim H¹(E) = 2, by the Lefschetz trace formula for the identity map.
+
+**Problem.** Serre: let k be an algebraically closed field of characteristic p. Then no Weil cohomology theory for varieties over k has K = ℚ, K = ℝ or K = ℚₚ. Theories do exist with K the ℓ-adic numbers for each prime ℓ ≠ p (étale cohomology) and with K = W(k)\[1/p\] (crystalline cohomology).
+
+**How the definition helps.** By functoriality the endomorphisms of E act on H¹(E), and the Künneth formula makes the action additive. So End(E), with products reversed, maps to the 2 × 2 matrices over K by a ring homomorphism. Take E supersingular. Then D = End(E) ⊗ ℚ is the quaternion algebra over ℚ that stays a division algebra over ℚₚ and over ℝ. The map D ⊗ K → M₂(K) is a nonzero map of simple K-algebras of dimension 4, so it is an isomorphism (our own filling in). For K = ℚ, ℝ or ℚₚ this is impossible, since D ⊗ K is a division algebra and M₂(K) is not. The field W(k)\[1/p\] contains the unramified quadratic extension of ℚₚ, which splits D (our own). The work is Deuring's description of End(E). The field must be large: over 𝔽ₚ some endomorphisms are defined only over the field with p² elements.
+
+**Wikipedia:** [Weil conjectures](https://en.wikipedia.org/wiki/Weil_conjectures), [Weil cohomology theory](https://en.wikipedia.org/wiki/Weil_cohomology_theory), [Crystalline cohomology](https://en.wikipedia.org/wiki/Crystalline_cohomology). It says: “However a quaternion algebra over the rationals cannot act on a 2-dimensional vector space over the rationals. The same argument eliminates the possibility of the coefficient field being the reals or the p-adic numbers, because the quaternion algebra is still a division algebra over these fields.”
+
+**Sources:** none listed.
+
 ### Compact direct images sum traces
 
 **Remember:** Push a trace function forward by summing it over each fiber.
@@ -38128,6 +38333,27 @@ $$x + y = z$”
 
 - [The Stacks Project, Lemma 59.59.1](https://stacks.math.columbia.edu/tag/04JQ)
 
+### In étale cohomology, upper shriek of a smooth map of relative dimension d is pullback with the Tate twist ℤℓ(d) and a shift by 2d
+
+**Remember:** ℤℓ(1) is the inverse limit of the ℓ-power roots of unity, and a smooth map of relative dimension d has f<sup>!</sup> = f<sup>\*</sup>(d)\[2d\]: one twist and two degrees for each dimension.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14F08, 14G15. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let ℓ be a prime that is invertible on a scheme Y. The Tate twist ℤℓ(1) is the étale sheaf on Y that is the inverse limit over n of the sheaves of ℓⁿ-th roots of unity. It is locally isomorphic to the constant sheaf ℤℓ, but only after a choice of roots of unity. Galois groups act on it through the cyclotomic character. The twist A(d) of an ℓ-adic sheaf A tensors A with d copies of ℤℓ(1), or −d copies of its dual for d &lt; 0.
+
+**Problem.** Let f: X → Y be a smooth morphism of relative dimension d, and ℓ a prime invertible on Y. Then f<sup>!</sup> ≅ f<sup>\*</sup>(d)\[2d\] on ℓ-adic étale sheaves: this is Poincaré duality in étale cohomology, which Wikipedia credits to Grothendieck and Artin in SGA 4. Scholze's notes prove that f is cohomologically smooth for ℓ-complete sheaves: f<sup>!</sup> = f<sup>\*</sup> ⊗ f<sup>!</sup>ℤℓ with f<sup>!</sup>ℤℓ invertible, also after base change. They take ℤℓ(1)\[2\] for the affine line, and refer to Zavyalov for ℤℓ(d)\[2d\] in general.
+
+**How the definition helps.** The proof needs a class in degree 2, and such classes come from line bundles, which are torsors under 𝔾ₘ. The ℓⁿ-th power map on 𝔾ₘ is surjective for the étale topology, with kernel the ℓⁿ-th roots of unity. So a line bundle has a first Chern class in H² with coefficients in the roots of unity, not in ℤ/ℓⁿ. On the affine line, the Chern class of the diagonal in 𝔸² and the Chern class of a section give the unit and counit that the criterion of Lecture V asks for. Since étale maps have f<sup>!</sup> = f<sup>\*</sup>, this reduces a smooth f to the affine line. Smallest example (our own): H²<sub>c</sub> of 𝔸¹ over an algebraically closed field is ℤℓ(−1). Over a field with q elements, the geometric Frobenius acts on this group by q, the number of points of 𝔸¹.
+
+**Wikipedia:** [Six operations](https://en.wikipedia.org/wiki/Six_operations), [Tate twist](https://en.wikipedia.org/wiki/Tate_twist). It says: “In SGA 4 III, Grothendieck and Artin proved that if f is smooth of relative dimension d, then Lf<sup>\*</sup> is isomorphic to f<sup>!</sup>(−d)\[−2d\], where (−d) denotes the dth inverse Tate twist and \[−2d\] denotes a shift in degree by −2d.”
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “We take the sheaf L=ℤℓ(1)\[2\] on 𝔸¹. … It is a standard computation that f<sub>!</sub> L ≅ ℤℓ, where the isomorphism comes from the first Chern class of the Cartier divisor of a section.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+- [B. Zavyalov, Poincaré Duality in abstract 6-functor formalisms, arXiv:2301.03821](https://arxiv.org/abs/2301.03821)
+
 ### Local quasi-compactness in fpqc coverings makes every Zariski covering count
 
 **Remember:** Ask quasi-compactness over each affine, and infinite open covers still count.
@@ -38164,6 +38390,25 @@ $$x + y = z$”
 **Sources:**
 
 - [Fabien Morel and Vladimir Voevodsky, 𝔸¹-homotopy theory of schemes, Publications Mathématiques de l'IHÉS 90 (1999) 45–143](https://doi.org/10.1007/BF02698831)
+
+### Proper base change for torsion coefficients gives étale sheaves six functors, and smooth maps are cohomologically smooth when the prime is invertible
+
+**Remember:** Torsion étale sheaves: lower shriek is extension by zero, then proper pushforward, and a smooth map of relative dimension d has dualizing object ℤℓ(d)\[2d\] when ℓ is invertible.
+
+*True by definition.* MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14F08. arXiv math.AG. Level 3: graduate.
+
+**Definition.** The spaces are the quasi-compact and quasi-separated schemes. D(X) is the category of sheaves on the étale site of X with values in profinitely complete complexes of abelian groups (A is the limit of its reductions A/n). Each separated map of finite type (more generally, of "finite expansion") has a lower shriek: by Nagata's theorem f = p∘j with j an open immersion and p proper, and f<sub>!</sub> = p<sub>\*</sub>j<sub>!</sub>, where j<sub>!</sub> is extension by zero. Its right adjoint is f<sup>!</sup>.
+
+**Problem.** Let f: X → Y be a proper map of such schemes. Then f<sub>\*</sub> commutes with colimits and base change and satisfies the projection formula. So the construction theorem of Liu–Zheng and Mann gives a six-functor formalism. In it every étale map is cohomologically étale: f<sup>!</sup> = f<sup>\*</sup>. If f is smooth and a prime ℓ is invertible on Y, then f is cohomologically smooth for ℓ-complete coefficients: f<sup>!</sup>A ≅ f<sup>\*</sup>A ⊗ f<sup>!</sup>1 with f<sup>!</sup>1 invertible, also after every base change.
+
+**How the definition helps.** The one real input is the proper base change theorem of étale cohomology, which needs torsion coefficients. Smoothness is étale local, so it reduces to the affine line. There the notes take L = ℤℓ(1)\[2\], where ℤℓ(1) is the limit of the sheaves of ℓⁿ-th roots of unity, and build the data of an adjunction between f<sub>!</sub> and f<sup>\*</sup> ⊗ L from first Chern classes. They cite Zavyalov for the dualizing object ℤℓ(d)\[2d\] in dimension d. Smallest case: for the affine line over an algebraically closed field in which ℓ is invertible, f<sub>!</sub>ℤℓ is ℤℓ(−1) in degree 2 and f<sup>!</sup>ℤℓ = ℤℓ(1)\[2\]. In characteristic p, the affine line over an algebraically closed field has zero cohomology with compact support for 𝔽ₚ coefficients, but H⁰ = 𝔽ₚ, so no shift of the constant sheaf is dualizing (our own remark).
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “Étale sheaves on schemes behave in many ways quite similar to the case of abelian sheaves on locally compact Hausdorff spaces, at least with torsion coefficients (prime to the characteristic). … Again, the key input is the proper base change theorem.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+- [B. Zavyalov, Poincaré Duality in abstract 6-functor formalisms, arXiv:2301.03821](https://arxiv.org/abs/2301.03821)
 
 ### The covers of a site decide its sheaves: over a field, Nisnevich sheaves need no Galois descent
 
@@ -38452,6 +38697,45 @@ $$x + y = z$”
 **Sources:**
 
 - [Katz and Oda, On the differentiation of De Rham cohomology classes with respect to parameters](https://doi.org/10.1215/kjm/1250524135)
+
+### Integration compares de Rham and Betti cohomology over ℂ, and for the punctured line the comparison is the number 2πi
+
+**Remember:** A period is the integral of an algebraic differential form with rational coefficients over a topological cycle, and the matrix of all these integrals is the comparison isomorphism.
+
+*Makes the theorem clean to state or prove.* MSC 14F40 (de Rham cohomology and algebraic geometry), 11J81, 14C30. arXiv math.AG, math.NT. Level 3: graduate.
+
+**Definition.** Let X be a smooth algebraic variety over ℚ. Its algebraic de Rham cohomology Hⁿ<sub>dR</sub>(X/ℚ) is the hypercohomology of the complex of sheaves of algebraic differential forms; it is a ℚ-vector space. Its Betti cohomology is the singular cohomology Hⁿ(X(ℂ), ℚ) of the space of complex points. The period isomorphism is the isomorphism from Hⁿ<sub>dR</sub>(X/ℚ) ⊗ ℂ to Hⁿ(X(ℂ), ℚ) ⊗ ℂ that sends the class of a closed form ω to the function on cycles γ ↦ ∫ ω over γ. In bases of the two ℚ-vector spaces its matrix is the period matrix, and its entries are periods of X.
+
+**Problem.** Grothendieck: for every smooth variety X over ℚ the period map is an isomorphism. For X = 𝔾ₘ = Spec ℚ\[x, 1/x\], the form dx/x is a basis of H¹<sub>dR</sub>, the unit circle is a basis of the first homology of ℂ minus 0, and the period matrix is the 1 × 1 matrix (2πi). Since 2πi is not rational, the isomorphism does not send one ℚ-structure to the other.
+
+**How the definition helps.** The definition by integration makes the case of 𝔾ₘ a residue computation: the integral of dx/x over the unit circle is 2πi. On the de Rham side the complex is ℚ\[x, 1/x\] → ℚ\[x, 1/x\]dx, and xⁿdx is exact unless n = −1, so dx/x spans H¹. On the Betti side X(ℂ) contracts to a circle. This is the model for the other bridges between cohomology theories. Two theories with coefficients ℚ become isomorphic only after a tensor product with a ring of periods, here ℂ, and the isomorphism is not rational. In p-adic Hodge theory Fontaine's period rings take the place of ℂ. The work is Grothendieck's theorem that algebraic forms compute the cohomology of X(ℂ). He proved it over ℂ with Hironaka's resolution of singularities (our own remark). Base change from ℚ to ℂ and de Rham's theorem give the statement above.
+
+**Wikipedia:** [P-adic Hodge theory](https://en.wikipedia.org/wiki/P-adic_Hodge_theory). It says: “This isomorphism can be obtained by considering a pairing obtained by integrating differential forms in the algebraic de Rham cohomology over cycles in the singular cohomology. The result of such an integration is called a period and is generally a complex number.”
+
+**Sources:**
+
+- [A. Grothendieck, On the de Rham cohomology of algebraic varieties, Publications Mathématiques de l'IHÉS 29 (1966), 95–103](https://doi.org/10.1007/BF02684807)
+
+### On the de Rham stack, the Cartier isomorphism is the cohomology of a gerbe over the Frobenius twist
+
+**Remember:** The Cartier map sends d of x on the Frobenius twist to the class of x<sup>p−1</sup>dx, and it identifies the i-forms on the twist with the i-th cohomology sheaf of the de Rham complex.
+
+*True by definition.* MSC 14F40 (de Rham cohomology and algebraic geometry), 14G17, 14A20. arXiv math.AG. Level 3: graduate.
+
+**Definition.** The Cartier isomorphism is an isomorphism of sheaves on the Frobenius twist of a smooth scheme in characteristic p. Let X be smooth over a ring k in which p = 0. The Frobenius twist X′ is the base change of X along the p-th power map of k, and F : X → X′ is the relative Frobenius. The differential of the de Rham complex Ω<sup>•</sup> kills p-th powers, so F<sub>\*</sub>Ω<sup>•</sup> is 𝒪-linear on X′. The Cartier isomorphism goes from the i-forms on X′ to the cohomology sheaf ℋⁱ(F<sub>\*</sub>Ω<sup>•</sup>). It sends dx to the class of x<sup>p−1</sup>dx. For X = 𝔸¹, the kernel of d on k\[x\] is k\[xᵖ\], and the cokernel is free over k\[xᵖ\] with basis x<sup>p−1</sup>dx.
+
+**Problem.** Let X be smooth over a ring k in which p = 0. Its de Rham stack (X/k)<sup>dR</sup> is a stack (a sheaf of groupoids on k-algebras) whose structure sheaf has the de Rham cohomology of X as its cohomology. A map ν from (X/k)<sup>dR</sup> to X′ makes it a torsor under BG. Here BG is the classifying stack of G, the divided power envelope of the zero section in the tangent bundle. Then Rν<sub>\*</sub>𝒪 is F<sub>\*</sub>Ω<sup>•</sup>, and Rⁱν<sub>\*</sub>𝒪 is the sheaf of i-forms on X′.
+
+**How the definition helps.** The cohomology sheaves become the cohomology of a classifying stack. For the trivial torsor, a Koszul computation gives the i-forms on X′ in degree i. The notes prove that the sheaves Rⁱν<sub>\*</sub>𝒪 of a BG-torsor do not depend on the torsor. The torsor comes from the ring stack 𝔾ₐ<sup>dR</sup>, the cone of 𝔾ₐ<sup>♯</sup> → 𝔾ₐ: here 𝔾ₐ<sup>♯</sup> is the divided power envelope of 0, and (X/k)<sup>dR</sup> sends R to the maps from Spec 𝔾ₐ<sup>dR</sup>(R) to X. In characteristic p, 𝔾ₐ<sup>dR</sup> is a square-zero extension of 𝔾ₐ, with scalars acting through Frobenius. The notes omit the details of Rν<sub>\*</sub>𝒪 ≅ F<sub>\*</sub>Ω<sup>•</sup>. They do not check that their isomorphism is the classical Cartier map (our own remark).
+
+**Wikipedia:** [Cartier isomorphism](https://en.wikipedia.org/wiki/Cartier_isomorphism). It says: “The Cartier isomorphism is then the assertion that the map C<sup>−1</sup> is an isomorphism if f is a smooth morphism.”
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “The k-stack (X/k)<sup>dR</sup> is naturally identified with a BV(T<sub>X⁽¹⁾/k</sub>)<sup>♯</sup>-torsor over the Frobenius twist X⁽¹⁾ of X relative to k.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [N. M. Katz, Nilpotent connections and the monodromy theorem: applications of a result of Turrittin, Publ. Math. IHÉS 39 (1970) 175–232](https://doi.org/10.1007/BF02684688)
 
 ### Relative classes cancel endpoint terms
 
@@ -40942,6 +41226,24 @@ $$”
 
 - [Jacob Lurie, Derived Algebraic Geometry V: Structured Spaces (2009), arXiv:0905.0459](https://arxiv.org/abs/0905.0459)
 
+### A vector bundle on 𝔸¹/𝔾ₘ is a finite filtration by submodules with projective graded pieces
+
+**Remember:** A vector bundle on 𝔸¹/𝔾ₘ is flat, so t is injective: its Rees steps Fⁱ⁺¹ ⊂ Fⁱ are inclusions, with projective quotients.
+
+*True by definition. Confidence: medium.* MSC 14A20 (Generalizations (algebraic spaces, stacks)), 14F40, 14C30. arXiv math.AG. Level 4: research.
+
+**Definition.** Let R be a commutative ring. The stack 𝔸¹/𝔾ₘ is the line Spec R\[t\] modulo scaling (a stack is a functor from rings to groupoids). A quasi-coherent sheaf on it is a graded R\[t\]-module, with t in degree 1. A vector bundle on it is a finite projective graded R\[t\]-module. The Rees construction sends a chain of R-modules … → Fⁱ⁺¹ → Fⁱ → … to the graded module ⊕ Fⁱ·t⁻ⁱ, on which t acts through the maps of the chain. The chain is a genuine filtration of a module M if the maps are injective. It is finite if Fⁱ = M for small i and Fⁱ = 0 for large i.
+
+**Problem.** Under the Rees construction, the vector bundles on 𝔸¹/𝔾ₘ are the pairs (M, F): a finite projective R-module M with a finite genuine filtration F such that every graded piece Fⁱ/Fⁱ⁺¹ is finite projective (Remark 2.2.8 of the notes, which explains the direction from bundles to filtrations).
+
+**How the definition helps.** A vector bundle is flat, so multiplication by t is injective on it. This says that the maps Fⁱ⁺¹ → Fⁱ are inclusions. The fibre at the open point t ≠ 0 is M. The fibre at the closed point t = 0 is the sum of the graded pieces, and it is a vector bundle too. The rest is our own reading; this part of the notes does not state it. Let X be smooth and proper over a field of characteristic 0. Its de Rham cohomology with the Hodge filtration is a perfect complex on 𝔸¹/𝔾ₘ. Its n-th cohomology sheaf is ⊕ Hⁿ(Filⁱ)·t⁻ⁱ. This sheaf is a vector bundle exactly when the maps Hⁿ(Filⁱ⁺¹) → Hⁿ(Filⁱ) are injective. That holds for all n exactly when the Hodge-to-de Rham spectral sequence degenerates at its first page. Then de Rham and Hodge cohomology are the two fibres of one bundle.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “The Rees equivalence in Proposition 2.2.6 identifies the category Vect(𝔸¹/𝔾ₘ) with the category of pairs (M, F<sup>∗</sup>), where M is a finite projective R-module, and F<sup>∗</sup> is a finite filtration on M (in the genuine sense: each Fⁱ is a submodule of M) such that gr<sup>i</sup><sub>F</sub> M is finite projective for all i.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+
 ### Geometric stacks are recovered from their tensor categories of quasi-coherent sheaves
 
 **Remember:** A point of X is a tensor functor out of QC(X).
@@ -42445,6 +42747,24 @@ $$”
 
 - [James Carlson, The geometry of the extension class of a mixed Hodge structure](https://doi.org/10.1090/pspum/046.2/927981)
 
+### Mixed Hodge modules have six functors that respect weights, so the cohomology of a complex variety gets a mixed Hodge structure
+
+**Remember:** A mixed Hodge module is a filtered D-module matched with a rational perverse sheaf, with a weight filtration; over a point it is a mixed Hodge structure, and f<sub>!</sub>, f<sup>\*</sup> do not raise weights while f<sub>\*</sub>, f<sup>!</sup> do not lower them.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14C30 (Transcendental methods, Hodge theory (algebro-geometric aspects)), 32S35, 14F10. arXiv math.AG. Level 4: research.
+
+**Definition.** For a complex algebraic variety X, Saito defined an abelian category MHM(X) of mixed Hodge modules. An object gives a D-module M with a filtration F, which plays the role of a Hodge filtration, and a perverse sheaf K of ℚ-vector spaces (a complex of sheaves with constructible cohomology that meets support conditions). The Riemann–Hilbert functor, which turns D-modules into complexes of sheaves, sends M to K ⊗ ℂ. Every object has a weight filtration W. The full definition asks more. Over a point, MHM is the category of mixed Hodge structures. The derived categories D<sup>b</sup>MHM(X) have six functors f<sup>\*</sup>, f<sub>\*</sub>, f<sub>!</sub>, f<sup>!</sup>, ⊗ and Hom for every map f of varieties.
+
+**Problem.** For every map f of varieties, f<sub>!</sub> and f<sup>\*</sup> do not increase weights, and f<sub>\*</sub> and f<sup>!</sup> do not decrease weights. Let p: X → point and let ℚ<sup>H</sup> be the weight 0 Hodge structure ℚ(0). Then Hᵏ(X, ℚ), the cohomology of p<sub>\*</sub>p<sup>\*</sup>ℚ<sup>H</sup>, and Hᵏ<sub>c</sub>(X, ℚ), the cohomology of p<sub>!</sub>p<sup>\*</sup>ℚ<sup>H</sup>, are mixed Hodge structures.
+
+**How the definition helps.** Once the six functors exist, the Hodge structure on cohomology is formal: cohomology is a pushforward to the point, and an object over the point is a mixed Hodge structure. The weight rules then give Deligne's bounds (our own account). The object p<sup>\*</sup>ℚ<sup>H</sup> has weights at most 0, and exactly 0 when X is smooth. So Hᵏ<sub>c</sub> has weights at most k, and Hᵏ of a smooth X has weights at least k. For X smooth and proper p<sub>!</sub> = p<sub>\*</sub>, so Hᵏ is pure of weight k. For the affine line, H²<sub>c</sub> is ℚ(−1), of weight 2. For 𝔾ₘ, H¹ is ℚ(−1), of weight 2 &gt; 1. For X smooth of dimension d, the dualizing object is p<sup>!</sup>ℚ<sup>H</sup> = ℚ<sup>H</sup>(d)\[2d\] (our own, a standard fact). The work is Saito's long construction of MHM(X) and of its six functors.
+
+**Wikipedia:** [Mixed Hodge module](https://en.wikipedia.org/wiki/Mixed_Hodge_module). It says: “f<sub>!</sub>,f<sup>\*</sup> don't increase the weights of a complex M<sup>•</sup> of mixed Hodge modules. f<sup>!</sup>,f<sub>\*</sub> don't decrease the weights of a complex M<sup>•</sup> of mixed Hodge modules.”
+
+**Sources:**
+
+- [M. Saito, Mixed Hodge modules, Publications of the Research Institute for Mathematical Sciences 26 (1990) 221–333](https://doi.org/10.2977/prims/1195171082)
+
 ### Pure weight quotients make every morphism of mixed Hodge structures strict, so the category is abelian
 
 **Remember:** Two filtrations, the weights W going up and the Hodge filtration F going down, such that F makes each quotient Wₙ/Wₙ₋₁ a pure Hodge structure of weight n.
@@ -42539,6 +42859,25 @@ $$”
 
 - [José Ignacio Burgos Gil, Gerard Freixas i Montplet and Razvan Litcanu, The arithmetic Grothendieck-Riemann-Roch theorem for general projective morphisms](https://arxiv.org/abs/1211.1783v1)
 
+### A vector bundle on the filtered de Rham stack is a flat bundle with a filtration that satisfies Griffiths transversality
+
+**Remember:** A vector bundle on X<sup>dR,+</sup> is a bundle E with a flat connection ∇ and a filtration that ∇ lowers by at most one step: ∇(Fⁱ) ⊂ Ω¹ ⊗ Fⁱ⁻¹.
+
+*True by definition.* MSC 14D07 (Variation of Hodge structures (algebro-geometric aspects)), 14F40, 14C30. arXiv math.AG. Level 4: research.
+
+**Definition.** Let X be a smooth variety over a field k of characteristic 0. A variation of Hodge structure on X has a de Rham part: a triple (E, ∇, F). Here E is a vector bundle and ∇ : E → Ω¹ ⊗ E is a flat connection. F is a finite filtration of E by subbundles … ⊃ Fⁱ ⊃ Fⁱ⁺¹ ⊃ … with Griffiths transversality: ∇(Fⁱ) ⊂ Ω¹ ⊗ Fⁱ⁻¹. The filtered de Rham stack X<sup>dR,+</sup> is a stack (a functor from rings to groupoids) over 𝔸¹/𝔾ₘ, the line with coordinate t modulo scaling. Where t ≠ 0, its points in a ring R are X(R<sub>red</sub>), the points of X in R modulo nilpotent elements.
+
+**Problem.** Pullback along the cover X × 𝔸¹/𝔾ₘ → X<sup>dR,+</sup> identifies the vector bundles on X<sup>dR,+</sup> with the triples (E, ∇, F) above (Remark 2.3.7 of the notes, which states the result without proof). For a smooth p-adic formal scheme the notes state the same, again without proof, with one more condition: the connection has nilpotent p-curvature modulo p (Remark 2.5.8).
+
+**How the definition helps.** Coefficients are now sheaves on a stack, so pullback, tensor product and cohomology of coefficients need no new definition. Smallest example: for X a point, the stack is 𝔸¹/𝔾ₘ, and a vector bundle on it is a vector space with a finite filtration. On X × 𝔸¹/𝔾ₘ a bundle is a filtered bundle (E, F), through its Rees module ⊕ Fⁱ·t⁻ⁱ. Descent to X<sup>dR,+</sup> adds the connection. Étale locally the stack is the quotient of X × 𝔸¹/𝔾ₘ by a formal group that acts through t times the derivatives. So the operator on the Rees module is t∇. It preserves this module exactly when ∇(Fⁱ) ⊂ Ω¹ ⊗ Fⁱ⁻¹. Thus the geometry forces Griffiths transversality (our own explanation). The work is the descent statement.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “Via pullback along the map X × 𝔸¹/𝔾ₘ → X<sup>dR,+</sup> appearing above, the category Vect(X<sup>dR,+</sup>) of vector bundles on X<sup>dR,+</sup> can be identified with the category of triples (E, ∇, F<sup>∗</sup>), where E is a vector bundle on X, ∇ : E → Ω¹<sub>X/k</sub> ⊗<sub>𝒪<sub>X</sub></sub> E is a flat connection, and F<sup>∗</sup> is a finite filtration of E by subbundles satisfying Griffiths transversality, i.e., ∇(Fⁱ) ⊂ Ω¹<sub>X/k</sub> ⊗<sub>𝒪<sub>X</sub></sub> Fⁱ⁻¹.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [C. Simpson, The Hodge filtration on nonabelian cohomology, arXiv:alg-geom/9604005](https://arxiv.org/abs/alg-geom/9604005)
+
 ### Hodge cosets classify path torsors
 
 **Remember:** Compare the Frobenius point with any Hodge point.
@@ -42611,6 +42950,25 @@ $$”
 
 - [N. Katz, Serre–Tate local moduli, in Surfaces Algébriques, Lecture Notes in Mathematics 868, Springer, 1981](https://doi.org/10.1007/BFb0090648)
 - [W. Messing, The crystals associated to Barsotti–Tate groups: with applications to abelian schemes, Lecture Notes in Mathematics 264, Springer, 1972](https://doi.org/10.1007/BFb0058301)
+
+### A harmonic metric turns a semisimple flat bundle into a polystable Higgs bundle, and back
+
+**Remember:** A metric splits a flat connection into a unitary part and a self-adjoint part; when the metric is harmonic, the (0,1) part of the first is a holomorphic structure and the (1,0) part of the second is a Higgs field.
+
+*True by definition. Confidence: medium.* MSC 14D20 (Algebraic moduli problems, moduli of vector bundles), 53C07, 58E20. arXiv math.AG, math.DG. Level 4: research.
+
+**Definition.** Let X be a compact Kähler manifold. A flat bundle is a complex vector bundle E with a connection D of curvature 0; flat bundles of rank r are the representations of π₁(X) on ℂʳ. A Higgs bundle is a holomorphic vector bundle E with a holomorphic θ: E → E ⊗ Ω¹ and θ ∧ θ = 0. A Hermitian metric h on a flat bundle splits D in one way as ∇ + ψ, with ∇ a connection that preserves h and ψ a 1-form with self-adjoint values. Let ∂̄ be the (0,1) part of ∇ and θ the (1,0) part of ψ. The metric is harmonic if the contraction of (∂̄ + θ)² with the Kähler form is 0. Then (∂̄ + θ)² = 0 (Corlette), so (E, ∂̄, θ) is a Higgs bundle.
+
+**Problem.** Corlette and Simpson, as Wikipedia states it: let X be a smooth complex projective variety. A flat bundle has a harmonic metric exactly when its representation of π₁(X) is semisimple. A Higgs bundle has a metric that solves a Hermitian Yang–Mills equation exactly when it is polystable, and this metric is harmonic exactly when the rational Chern classes c₁ and c₂ vanish. Polystable means a direct sum of stable Higgs bundles of one slope; stable means that each θ-invariant subsheaf of smaller positive rank has smaller slope, degree divided by rank.
+
+**How the definition helps.** A harmonic bundle carries both the flat connection ∇ + ψ and the Higgs structure (∂̄, θ), so it joins the two sides by definition (our own wording). The work, by Corlette and Simpson, is existence. Simpson pairs c₂ with a power of the Kähler class; for polystable bundles this agrees (our own remark). Smallest case: rank 1. A character of π₁(X) in ℂ minus 0 is a unitary character times a positive one. The unitary part gives a holomorphic line bundle of degree 0, and the positive part gives one holomorphic 1-form θ (our own account, by Hodge theory).
+
+**Wikipedia:** [Nonabelian Hodge correspondence](https://en.wikipedia.org/wiki/Nonabelian_Hodge_correspondence). It says: “A Higgs bundle (which is topologically trivial) arises from a semisimple representation of the fundamental group if and only if it is polystable. Furthermore it arises from an irreducible representation if and only if it is stable.”
+
+**Sources:**
+
+- [C. T. Simpson, Higgs bundles and local systems, Publications Mathématiques de l'IHÉS 75 (1992), 5–95](https://doi.org/10.1007/BF02699491)
+- [K. Corlette, Flat G-bundles with canonical metrics, Journal of Differential Geometry 28 (1988), 361–382](https://doi.org/10.4310/jdg/1214442469)
 
 ### Scaling the derivative by ℏ joins flat connections to Higgs fields
 
@@ -43072,6 +43430,116 @@ $$”
 
 - [Sharon Hollander, Descent for quasi-coherent sheaves on stacks, Algebraic and Geometric Topology 7 (2007) 411–438, arXiv:0708.2475](https://arxiv.org/abs/0708.2475)
 
+### A cohomologically proper map has lower shriek equal to pushforward, by a map built from its diagonal
+
+**Remember:** f is cohomologically proper when 1<sub>X</sub> is f-prim and the same holds for each iterated diagonal until one is an isomorphism; then f<sub>!</sub> ≅ f<sub>\*</sub>.
+
+*Makes the theorem clean to state or prove.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 18N10, 20J06. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Let D be a six-functor formalism in which every map f : X → Y has f<sub>!</sub>. Kernels form a 2-category: its objects are the spaces over Y, and a map from X to X′ is an object K of D(X ×<sub>Y</sub> X′), acting by “pull back, tensor with K, push forward with compact support”. The unit 1<sub>X</sub> is a kernel from Y to X that acts as f<sup>\*</sup>. It is f-prim if this kernel is a left adjoint in the 2-category; then f<sub>\*</sub> ≅ f<sub>!</sub>(B ⊗ −) for an object B of D(X). A map f is cohomologically proper if it is n-truncated for some n (an iterated diagonal is an isomorphism), 1<sub>X</sub> is f-prim, and the diagonal X → X ×<sub>Y</sub> X is cohomologically proper or an isomorphism.
+
+**Problem.** Let f : X → Y be a map whose diagonal is cohomologically proper. Then there is a natural transformation f<sub>!</sub> → f<sub>\*</sub>. It is an isomorphism if and only if f is cohomologically proper. To check this, it is enough that f<sub>!</sub>1<sub>X</sub> → f<sub>\*</sub>1<sub>X</sub> is an isomorphism on global sections.
+
+**How the definition helps.** The diagonal gives the map, which classical treatments add as extra data. One way to build it (our own account; the notes use the test for prim objects): let p and q be the projections of X ×<sub>Y</sub> X, with f<sup>\*</sup>f<sub>!</sub> ≅ q<sub>!</sub>p<sup>\*</sup>, and let Δ<sub>!</sub> ≅ Δ<sub>\*</sub> by induction. Then f<sub>!</sub> = f<sub>!</sub>p<sub>\*</sub>Δ<sub>\*</sub> ≅ f<sub>!</sub>p<sub>\*</sub>Δ<sub>!</sub> → f<sub>\*</sub>q<sub>!</sub>Δ<sub>!</sub> = f<sub>\*</sub>. Example from the notes: f : BG → point for a finite group G, with D(BG) the complexes with G-action. The diagonal of f has the finite set G as fibre, so it is cohomologically proper, because finite sums are finite products. Then f<sub>!</sub> → f<sub>\*</sub> is the norm map from group homology to group cohomology. It is an isomorphism if the order of G is invertible in the coefficients. For G of order 2 over ℤ it is not: in degree 0 it is multiplication by 2 on ℤ (our own check).
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “A map f: X → Y in C is cohomologically proper if it is n-truncated for some n, the object 1<sub>X</sub> ∈ D(X) is f-prim, and the diagonal Δ<sub>f</sub>: X → X ×<sub>Y</sub> X is cohomologically proper (or an isomorphism).”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+
+### A cohomologically étale map has upper shriek equal to pullback, by a map built from its diagonal
+
+**Remember:** f is cohomologically étale when 1<sub>X</sub> is f-suave and the same holds for each iterated diagonal until one is an isomorphism; then f<sup>!</sup> ≅ f<sup>\*</sup>.
+
+*Makes the theorem clean to state or prove.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 14F20, 18N10. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Let D be a six-functor formalism in which every map f : X → Y has f<sub>!</sub>, with right adjoint f<sup>!</sup>. Kernels form a 2-category: its objects are the spaces over Y, and a map from X to X′ is an object K of D(X ×<sub>Y</sub> X′), acting by “pull back, tensor with K, push forward with compact support”. The unit 1<sub>X</sub> is a kernel from X to Y that acts as f<sub>!</sub>. It is f-suave if this kernel is a left adjoint in the 2-category; then f<sup>!</sup> ≅ f<sup>\*</sup> ⊗ f<sup>!</sup>1<sub>Y</sub>. A map f is cohomologically étale if it is n-truncated for some n, 1<sub>X</sub> is f-suave, and the diagonal X → X ×<sub>Y</sub> X is cohomologically étale or an isomorphism. The diagonal of an n-truncated map is (n−1)-truncated, and a (−2)-truncated map is an isomorphism, so the induction ends.
+
+**Problem.** Let f : X → Y be a map whose diagonal is cohomologically étale. Then there is a natural transformation f<sup>!</sup> → f<sup>\*</sup> of functors D(Y) → D(X). It is an isomorphism if and only if f is cohomologically étale. To check this, it is enough that f<sup>!</sup>1<sub>Y</sub> → 1<sub>X</sub> is an isomorphism on global sections (maps from the unit object).
+
+**How the definition helps.** The diagonal lets one compare f<sup>!</sup>, which is only known as an adjoint, with f<sup>\*</sup>. One way to build the map (our own account; the notes dualize the proper case): let p and q be the projections of X ×<sub>Y</sub> X, with f<sup>\*</sup>f<sub>!</sub> ≅ q<sub>!</sub>p<sup>\*</sup>, and let Δ<sup>!</sup> ≅ Δ<sup>\*</sup> by induction. Base change gives p<sup>\*</sup>f<sup>!</sup> → q<sup>!</sup>f<sup>\*</sup>. Then f<sup>!</sup> = Δ<sup>\*</sup>p<sup>\*</sup>f<sup>!</sup> ≅ Δ<sup>!</sup>p<sup>\*</sup>f<sup>!</sup> → Δ<sup>!</sup>q<sup>!</sup>f<sup>\*</sup> = f<sup>\*</sup>. Smallest case: an open immersion j : U → X of locally compact Hausdorff spaces. Its diagonal is an isomorphism, so j is cohomologically étale when 1<sub>U</sub> is j-suave. Then j<sup>!</sup> ≅ j<sup>\*</sup>, so j<sub>!</sub> is the left adjoint of j<sup>\*</sup>: extension by zero.
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “A map f: X → Y in C is cohomologically étale if it is n-truncated for some n, the object 1<sub>X</sub> ∈ D(X) is f-suave, and the diagonal Δ<sub>f</sub>: X → X ×<sub>Y</sub> X is cohomologically étale (or an isomorphism).”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+
+### A kernel acts on sheaves by pull, tensor and push with compact support, and adjoint kernels give adjoint functors
+
+**Remember:** A kernel K on X × X′ sends A on X to q<sub>!</sub>(p<sup>\*</sup>A ⊗ K): pull back, tensor with K, push forward with compact support, as an integral kernel K(x, y) acts on functions.
+
+*True by definition.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 18N10. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Fix a six-functor formalism on spaces over a base Y: each X has a category D(X) with tensor product ⊗ and unit 1, and a map f has f<sup>\*</sup>, f<sub>!</sub> (pushforward with compact support) and its right adjoint f<sup>!</sup>. A kernel from X to X′ is an object K of D(X × X′), with products over Y and projections p to X and q to X′. It acts by the functor A ↦ q<sub>!</sub>(p<sup>\*</sup>A ⊗ K) from D(X) to D(X′). Kernels compose by convolution into a 2-category, and this rule is a functor to categories. For f: X → Y, an object L of D(X) is a kernel in two ways. From X to Y it acts as A ↦ f<sub>!</sub>(A ⊗ L), so the unit acts as f<sub>!</sub>. From Y to X it acts as B ↦ f<sup>\*</sup>B ⊗ L.
+
+**Problem.** The composite of two kernel functors is the functor of the convolution, and the kernel Δ<sub>!</sub>1 on X × X acts as the identity. If a kernel K has a right adjoint kernel K′, the functor of K′ is right adjoint to the functor of K. So if the kernel 1 from X to Y has a right adjoint kernel L, then f<sup>!</sup>B = L ⊗ f<sup>\*</sup>B for all B in D(Y).
+
+**How the definition helps.** The functor is Hom(Y, −) in the 2-category of kernels: D(X) is the category of kernels from Y to X, and K acts by composition. So the statements hold by construction, and every functor of 2-categories preserves adjunctions. The passage from kernels to functors loses information, so it has content that f<sup>!</sup> comes from a kernel. A kernel functor is linear over D(Y) by the projection formula, and a right adjoint need not be. Take the inclusion i of a point in ℝ, over the base ℝ. Then i<sup>!</sup> sends ℤ to ℤ\[−1\] and the skyscraper sheaf to ℤ. A kernel acts as i<sup>\*</sup> ⊗ L, and no L gives both (our own example). When the kernel exists, it gives f<sup>!</sup> = f<sup>!</sup>1 ⊗ f<sup>\*</sup>, the main half of Poincaré duality. The work is to find the adjoint kernel.
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “In general, this passage from K to the induced functor D(X)→D(X′) is very lossful, and working in LZ<sub>𝒟</sub> amounts to working with kernels of functors directly, instead of with the induced functors.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+
+### A map is cohomologically smooth once its dualizing object is invertible and commutes with base change along the map itself
+
+**Remember:** Cohomologically smooth means f<sup>!</sup> = f<sup>!</sup>1 ⊗ f<sup>\*</sup> with f<sup>!</sup>1 invertible, after every base change; it is enough to check that f<sup>!</sup>1 is invertible and commutes with one base change, along f itself.
+
+*True by definition.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 55M05, 18N10. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A six-functor formalism gives each space X a category D(X) with tensor product ⊗ and unit 1. It gives a map f: X → Y a pullback f<sup>\*</sup>, a pushforward with compact support f<sub>!</sub> and its right adjoint f<sup>!</sup>. The map f is cohomologically smooth if three things hold. First, the natural map f<sup>!</sup>1 ⊗ f<sup>\*</sup>B → f<sup>!</sup>B is an isomorphism for all B in D(Y). Second, f<sup>!</sup>1 is invertible for ⊗. Third, both hold for every base change f′ of f, and the pullback of f<sup>!</sup>1 is the object f′<sup>!</sup>1. For a manifold of dimension n mapping to a point, f<sup>!</sup>ℤ is locally ℤ\[n\].
+
+**Problem.** Let f: X → Y be a map in a six-functor formalism, and let p, q: X ×<sub>Y</sub> X → X be the two projections. Suppose that f<sup>!</sup>1 is invertible and that the natural map q<sup>\*</sup>f<sup>!</sup>1 → p<sup>!</sup>1 is an isomorphism. Then f is cohomologically smooth. The converse holds by definition. Invertibility alone is not enough: for the inclusion i of a point in ℝ, i<sup>!</sup>ℤ = ℤ\[−1\] is invertible, but i is not cohomologically smooth (our own example).
+
+**How the definition helps.** The base change condition says that the unit 1 of D(X) is f-suave. A kernel from X to X′ is an object of D(X ×<sub>Y</sub> X′), and kernels form a 2-category. The object 1 is f-suave if, as a kernel from X to Y, it is a left adjoint. The kernel 1 acts as f<sub>!</sub>, and its right adjoint is f<sup>!</sup>1. An adjunction of kernels gives f<sup>!</sup> = f<sup>!</sup>1 ⊗ f<sup>\*</sup>, and every base change keeps it. So the first and third conditions come for free (Heyer and Mann, Lemma 4.5.4 with Remark 4.5.2). The work is the two equations of the adjunction. The notes leave them as an exercise, and Heyer and Mann prove them. For the point in ℝ, the map is ℤ\[−1\] → ℤ on the point.
+
+**Paper or page:** [6-Functor Formalisms and Smooth Representations](https://arxiv.org/abs/2410.13038), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “Then f is D-suave if and only if the formation of f<sup>!</sup>1 commutes with base-change along f, i.e. the natural map π<sub>1</sub><sup>\*</sup>f<sup>!</sup>1 → π<sub>2</sub><sup>!</sup>1 is an isomorphism, where π<sub>1</sub>, π<sub>2</sub> : Y ×<sub>X</sub> Y → Y are the projections; if this is the case then ω<sub>f</sub> = f<sup>!</sup>1.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+- [C. Heyer and L. Mann, 6-Functor Formalisms and Smooth Representations, arXiv:2410.13038 (2024)](https://arxiv.org/abs/2410.13038)
+
+### A map with a suave unit and a conservative pullback is a cover for descent, for both pullbacks
+
+**Remember:** If the unit is f-suave, descent along f needs only that f<sup>\*</sup> detects isomorphisms; if the unit is f-prim, it needs that the algebra f<sub>\*</sub>1 is descendable.
+
+*True by definition.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 18F20, 18N10. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Let D be a six-functor formalism in which every D(X) is presentable (it has all colimits and a set of generators) with tensor product and unit 1; a map f: X → Y has f<sup>\*</sup>, f<sub>\*</sub>, f<sub>!</sub> (pushforward with compact support) and f<sup>!</sup>. Let f<sub>n</sub> be the map to Y from the n-th term of the Čech nerve X, X ×<sub>Y</sub> X, … of f. Descent along f means that D(Y) is the limit of the categories D of these terms: an object on Y is an object on X with gluing data. The transition functors can be upper star or upper shriek pullbacks, which gives \*-descent and !-descent. The unit of D(X) is f-suave, or f-prim, if as a kernel from X to Y it is a left, or a right, adjoint in the 2-category of kernels over Y.
+
+**Problem.** Let the unit of D(X) be f-suave. Then f<sup>\*</sup> is conservative (it detects isomorphisms) if and only if the natural map colim (f<sub>n</sub>)<sub>!</sub>f<sub>n</sub><sup>!</sup>1 → 1 is an isomorphism. In that case f satisfies \*-descent and !-descent, also after every base change. Let instead all D(X) be stable, the unit be f-prim, and the algebra f<sub>\*</sub>1 be descendable: the unit of D(Y) is built from objects f<sub>\*</sub>1 ⊗ M by finitely many cofibres, shifts and retracts. Then f satisfies both kinds of descent.
+
+**How the definition helps.** For a suave unit, f<sup>!</sup> = f<sup>\*</sup> ⊗ f<sup>!</sup>1, so f<sup>\*</sup> has a left adjoint, and both commute with base change. The pullback to the limit has a left adjoint with counit colim (f<sub>n</sub>)<sub>!</sub>f<sub>n</sub><sup>!</sup>A → A, an isomorphism by the projection formula. The unit can be tested after pullback along f, where the cover has a section. In the prim case limits replace colimits, and descendability keeps them finite. Smallest case: for an open cover of X by U and V, the map U ⊔ V → X has f<sup>!</sup> = f<sup>\*</sup>, and descent is the gluing of sheaves (our own example).
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “If 1<sub>X</sub> is f-suave or f-prim, one can prove strong descent properties of X↦D(X).”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+
+### A sheaf is suave when its kernel is a left adjoint, so the constant sheaf is suave on every retract of an open subset of ℝⁿ
+
+**Remember:** A is f-suave when A, as a kernel from X to the base, is a left adjoint; over the base itself this means dualizable, and the right adjoint is the Verdier dual Hom(A, f<sup>!</sup>1).
+
+*True by definition.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 55N30, 18N10. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Suave is a condition on an object A of D(X), relative to a map f: X → Y, in a six-functor formalism: D(X) has a tensor product with unit 1, and f has f<sup>\*</sup>, f<sub>!</sub> (pushforward with compact support) and its right adjoint f<sup>!</sup>. A kernel from X to X′ over Y is an object of D(X ×<sub>Y</sub> X′); kernels compose by convolution into a 2-category. Then A is f-suave if A, as a kernel from X to Y, is a left adjoint. Concretely, some B in D(X) has maps Δ<sub>!</sub>1 → p<sup>\*</sup>A ⊗ q<sup>\*</sup>B on X ×<sub>Y</sub> X and f<sub>!</sub>(A ⊗ B) → 1 on Y that satisfy the triangle identities. Here p and q are the projections and Δ is the diagonal. For f the identity, A is f-suave exactly when A is dualizable. The notes first said smooth; suave is the word of Heyer and Mann.
+
+**Problem.** Take sheaves of abelian groups on locally compact Hausdorff spaces. Let X be a euclidean neighbourhood retract, that is, a retract of an open subset of some ℝⁿ, and let f: X → point. Then the constant sheaf ℤ is f-suave. The map f is cohomologically smooth exactly when, in addition, f<sup>!</sup>ℤ is invertible.
+
+**How the definition helps.** An adjunction in a 2-category survives base change. By a proposition of Lecture VI it also passes to retracts, so suave objects do too. An open subset U of ℝⁿ is a manifold, so U → point is cohomologically smooth, and ℤ is suave on U. The retract X inherits this. For a suave A the right adjoint is B = Hom(A, f<sup>!</sup>1), and Hom(A, f<sup>!</sup>M) = B ⊗ f<sup>\*</sup>M. With A = ℤ this gives f<sup>!</sup>M = f<sup>!</sup>ℤ ⊗ f<sup>\*</sup>M. On a manifold of dimension n, f<sup>!</sup>ℤ is locally ℤ\[n\]. On the closed interval it is ℤ\[1\] on the open interval, extended by zero, which is not invertible (our own example). The work is the case of ℝ and the lemma on retracts.
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “Let X be a locally compact Hausdorff space that is a euclidean neighborhood retract, i.e. a retract of an open subset of ℝⁿ for some n. Then ℤ is f-suave for f: X→∗.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+- [C. Heyer and L. Mann, 6-Functor Formalisms and Smooth Representations, arXiv:2410.13038 (2024)](https://arxiv.org/abs/2410.13038)
+
 ### A shift Serre functor makes Calabi–Yau semiorthogonal decompositions trivial
 
 **Remember:** When the Serre functor is a shift, one-way orthogonality becomes two-way.
@@ -43110,6 +43578,25 @@ $$”
 
 - [A. Bondal and D. Orlov, Reconstruction of a variety from the derived category and groups of autoequivalences, Compositio Mathematica 125 (2001) 327–344](https://doi.org/10.1023/A:1002470302976)
 
+### Base change is the rule that a 3-functor formalism respects the composition of correspondences
+
+**Remember:** D sends X ← W → Y to “pull back to W, then push forward with compact support to Y”, so composing two roofs by a fibre product is base change.
+
+*True by definition.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 18N60, 18M05. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A correspondence from X to Y is a diagram X ← W → Y whose right leg is in a class E of maps, stable under pullback, composition and diagonals. Correspondences compose by the fibre product over the middle object. They form the category Corr(C, E), with tensor product X × Y. A 3-functor formalism is a lax symmetric monoidal functor D from Corr(C, E) to ∞-categories (categories in which maps between two objects form a space). So each space X gets a category D(X), such as the derived category of sheaves on X. For f : X → Y, the correspondence Y ← X = X gives the pullback f<sup>\*</sup> : D(Y) → D(X). For f in E, X = X → Y gives the pushforward with compact support f<sub>!</sub> : D(X) → D(Y). In general X ← W → Y, with left leg f and right leg g, goes to g<sub>!</sub>f<sup>\*</sup>.
+
+**Problem.** Every 3-functor formalism satisfies base change. Let f : X → Y be in E, g : Y′ → Y any map, and X′ = X ×<sub>Y</sub> Y′ with projections f′ : X′ → Y′ and g′ : X′ → X. Then g<sup>\*</sup>f<sub>!</sub> ≅ f′<sub>!</sub>g′<sup>\*</sup>. For sheaves on locally compact Hausdorff spaces and Y′ a point y, this says that the stalk of f<sub>!</sub>A at y is the cohomology with compact support of the fibre f⁻¹(y).
+
+**How the definition helps.** The formula says that D sends a composite to the composite. The functor g<sup>\*</sup>f<sub>!</sub> is D of X = X → Y followed by D of Y ← Y′ = Y′. Their composite is the fibre product over Y: X ← X′ → Y′, with legs g′ and f′. D sends it to f′<sub>!</sub>g′<sup>\*</sup>. The same argument gives (h∘f)<sub>!</sub> ≅ h<sub>!</sub>f<sub>!</sub>. Smallest case: if C is a point, a 3-functor formalism is a symmetric monoidal ∞-category. The work is to build D with all its higher homotopies. The notes do this from open immersions and proper maps; for sheaves, the classical proper base change theorem is an input.
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “In particular, a correspondence X ←<sup>f</sup> W →<sup>g</sup> Y gets sent to the functor g<sub>!</sub> f<sup>\*</sup>: D(X) → D(Y). The compatibility of this with composition amounts to the base change formula.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+- [L. Mann, A p-adic 6-functor formalism in rigid-analytic geometry, arXiv:2206.02022 (2022)](https://arxiv.org/abs/2206.02022)
+
 ### Composing kernels reduces Mukai's equivalence to cohomology of the Poincaré bundle
 
 **Remember:** Convolve the Poincaré bundle with itself and get the antidiagonal.
@@ -43146,6 +43633,25 @@ $$”
 **Sources:**
 
 - [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
+### Covers with universal upper shriek descent extend a six-functor formalism to stacks
+
+**Remember:** D of a stack is the limit of D(X) over all X that map to it, and f<sub>!</sub> extends to the maps of stacks that become maps of E after pullback to objects of C and after a cover with universal !-descent.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 14A20, 18F20. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Let D be a six-functor formalism on (C, E) with presentable categories D(X). Assume that C has finite disjoint unions, that D sends them to products, and that E is stable under them and contains the maps ∅ → X and X ⊔ X → X. A family of maps X<sub>i</sub> → Y in E is a D-cover if it is a cover in the canonical topology and has universal !-descent: after every base change, D of the target is the limit of D over the iterated fibre products along upper shriek. A stack is a sheaf of anima (spaces up to homotopy) on C for the D-covers. For a stack X̃, D(X̃) is the limit of D(X) over all maps X → X̃ from objects of C. Let E₀ be the maps of stacks whose pullbacks to objects of C are maps of E in C.
+
+**Problem.** There is a minimal class Ẽ ⊃ E₀ of maps of stacks to which D extends uniquely, and that is stable under disjoint unions, local on the target, local on the source and tame. Local on the target: f is in Ẽ if its pullback to every object of C is. Local on the source: f is in Ẽ if f∘g is in Ẽ for some surjective g in Ẽ with universal !-descent. Tame: each map X̃ → Y in Ẽ with Y in C has such a g from a disjoint union of objects X<sub>i</sub> of C, over Y, with each X<sub>i</sub> → Y in E.
+
+**How the definition helps.** The proof enlarges the class step by step with extension results of Mann: a right Kan extension (a limit) for locality on the target, and a left Kan extension (a colimit) for locality on the source. Smallest case, from the notes: C is a point and D is D(ℤ), so stacks are anima. For a finite group G, D(BG) is the complexes with G-action. For f : BG → point, f<sub>!</sub> is group homology and f<sub>\*</sub> is group cohomology. The cover point → BG has fibre products Gⁿ, and the colimit over them is the bar complex for group homology (our own remark).
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “There is a minimal collection of morphisms Ẽ ⊃ Ẽ<sub>0</sub> of C̃ such that D extends uniquely from (C̃, Ẽ<sub>0</sub>) to (C̃, Ẽ), and such that Ẽ is stable under disjoint unions, local on the target, local on the source, and tame.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+- [L. Mann, A p-adic 6-functor formalism in rigid-analytic geometry, arXiv:2206.02022 (2022)](https://arxiv.org/abs/2206.02022)
 
 ### Defining Hochschild homology through the category makes Hodge diagonals derived invariants
 
@@ -43203,6 +43709,24 @@ $$”
 
 - [Paul Seidel and Richard Thomas, Braid group actions on derived categories of coherent sheaves, Duke Mathematical Journal 108 (2001) 37–108](https://doi.org/10.1215/S0012-7094-01-10812-0)
 
+### Derived fibre products make base change hold for every pushforward of quasi-coherent sheaves, so lower shriek can be the plain pushforward
+
+**Remember:** Every map counts as proper: lower shriek is the plain pushforward f<sub>\*</sub>, upper shriek is its right adjoint, RHom<sub>B</sub>(A, −) for Spec A → Spec B, and there is no extension by zero.
+
+*True by definition.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 14A30. arXiv math.AG. Level 4: research.
+
+**Definition.** The spaces are the quasi-compact and quasi-separated derived schemes, whose rings of functions are animated (simplicial) commutative rings; a fibre product is a derived tensor product. D(X) is D<sub>qc</sub>(X), the derived category of quasi-coherent sheaves; for X = Spec A it is the derived category of A-modules. In this formalism (Option 1 of the notes) every map has a lower shriek, and f<sub>!</sub> = f<sub>\*</sub>. So f<sup>!</sup> is the right adjoint of f<sub>\*</sub>; for Spec A → Spec B it is RHom<sub>B</sub>(A, −). A proper smooth map of relative dimension d is cohomologically smooth, with dualizing object Ωᵈ\[d\] for classical schemes. On the projective line this is 𝒪(−2)\[1\].
+
+**Problem.** For every map f: X → Y of such derived schemes, f<sub>\*</sub> preserves colimits, satisfies the projection formula f<sub>\*</sub>A ⊗ B ≅ f<sub>\*</sub>(A ⊗ f<sup>\*</sup>B), and satisfies base change g<sup>\*</sup>f<sub>\*</sub> ≅ f′<sub>\*</sub>g′<sup>\*</sup> for every pullback square. So X ↦ D<sub>qc</sub>(X), with every map in the class of proper maps, is a six-functor formalism.
+
+**How the definition helps.** For classical schemes, base change for f<sub>\*</sub> needs flatness. With derived fibre products it always holds. For Spec A → Spec B, the pullback is M ↦ M ⊗<sub>B</sub> A and f<sub>\*</sub> forgets the A-action, and both formulas say that the derived tensor product is associative. The work went into derived schemes. The price: for j: Spec A\[1/g\] → Spec A, the functor j<sup>\*</sup> does not commute with infinite products, so it has no left adjoint and there is no extension by zero. So j is not cohomologically étale, which would make j<sub>!</sub> = j<sub>\*</sub> a left adjoint of j<sup>\*</sup>, and there is no compact support (our own inference). The affine line is not cohomologically smooth here: f<sup>!</sup>k = Hom<sub>k</sub>(k\[T\], k) has uncountable dimension, so it is not an invertible k\[T\]-module (our own remark).
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “Let f: X→Y be any map in C, i.e. a map of qcqs derived schemes. Then f<sup>\*</sup> admits a colimit-preserving right adjoint f<sub>\*</sub> satisfying projection formula and base change.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+
 ### Every six-functor formalism is quasi-coherent sheaves on a Gestalt
 
 **Remember:** Build the Gestalt whose level-one category is D(X), then read D back off.
@@ -43221,6 +43745,177 @@ $$”
 
 - [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 - [G. Stefanich, Categorification of sheaf theory, arXiv:2511.09553 (2025)](https://arxiv.org/abs/2511.09553)
+
+### For solid quasi-coherent sheaves every smooth map is cohomologically smooth, with dualizing object the top differential forms
+
+**Remember:** Solid quasi-coherent sheaves: proper maps push forward, open immersions extend by zero, and a smooth map of relative dimension d has dualizing object Ωᵈ in degree −d.
+
+*True by definition.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 14G22, 14A30. arXiv math.AG. Level 4: research.
+
+**Definition.** Solid modules are complete topological modules. For a ring R almost of finite presentation over ℤ, a condensed R-module is a sheaf of R-modules on profinite sets. The solid ones are built by colimits from products of copies of R, and their tensor product sends two such products to a product. By gluing, a derived scheme X almost of finite type over ℤ gets a category D(X) of solid quasi-coherent sheaves. Each separated map f has a lower shriek f<sub>!</sub> with right adjoint f<sup>!</sup>. For a proper map f<sub>!</sub> = f<sub>\*</sub>, and for an open immersion j, j<sub>!</sub> is the left adjoint of j<sup>\*</sup>.
+
+**Problem.** These data are a six-functor formalism on derived schemes almost of finite type over ℤ. In it every smooth map of relative dimension d is cohomologically smooth (f<sup>!</sup>A ≅ f<sup>\*</sup>A ⊗ f<sup>!</sup>1 with f<sup>!</sup>1 invertible, after every base change), with dualizing object Ωᵈ\[d\], the top relative differential forms in degree −d. A local complete intersection map is also cohomologically smooth, with dualizing object the determinant of its cotangent complex.
+
+**How the definition helps.** Open immersions now have j<sub>!</sub>, so smoothness is local and reduces to the affine line f: 𝔸¹ → Spec ℤ. There f<sub>!</sub>1 is the fibre of ℤ\[T\] → ℤ((T⁻¹)), which is T⁻¹ℤ\[\[T⁻¹\]\] in degree 1: Laurent series at infinity modulo polynomials. The trace map f<sub>!</sub>1\[1\] → 1 takes the coefficient of T⁻¹, a residue at infinity (our own gloss). With a map Δ<sub>!</sub>1 → 1\[1\] for the diagonal Δ: 𝔸¹ → 𝔸², it gives the unit and counit of an adjunction between f<sub>!</sub> and f<sup>\*</sup>\[1\]. The notes cite their condensed lectures for details. One use: from f<sub>\*</sub> = f<sub>!</sub> for proper f, the notes prove the finiteness of coherent cohomology. The work went into the theory of solid modules.
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “Let f: X→Y be a smooth map of derived schemes. Then f is cohomologically smooth in the D<sub>□</sub>(X)=D<sub>□</sub>(X<sup>ad</sup>)-formalism, with dualizing complex Ω<sup>d</sup><sub>X/Y</sub>\[d\].”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+
+### Given open immersions and proper maps, tensor product and pullback determine lower shriek with all its coherences
+
+**Remember:** If the maps in I are cohomologically étale and the maps in P are cohomologically proper, then f<sub>!</sub> is forced to be p<sub>\*</sub>j<sub>!</sub>, with all its coherences.
+
+*Makes the theorem clean to state or prove.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 18N60, 18M05. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Let C be a category of spaces with finite limits, and let I (“open immersions”) and P (“proper maps”) be classes of maps inside a class E. They contain the isomorphisms and are stable under pullback, composition and diagonals, and every map of E is p∘j with j in I and p in P. A 3-functor formalism on (C, E) adds to ⊗ and f<sup>\*</sup> the pushforwards with compact support f<sub>!</sub> for f in E. The notes define cohomologically étale and cohomologically proper maps by induction through the diagonal. In a six-functor formalism these mean that the natural map f<sup>!</sup> → f<sup>\*</sup>, respectively f<sub>!</sub> → f<sub>\*</sub>, is an isomorphism.
+
+**Problem.** Assume that every map of E is truncated: an iterated diagonal of it is an isomorphism (automatic if C is an ordinary category). Then forgetting f<sub>!</sub> is an equivalence from (b) to (a). (a) The functors D<sub>0</sub> with only ⊗ and f<sup>\*</sup>, such that j<sup>\*</sup> has a left adjoint for j in I and p<sup>\*</sup> a right adjoint for p in P, with base change, the projection formula and the exchange isomorphism (maps must commute with these adjoints). (b) The 3-functor formalisms on (C, E) in which all maps of I are cohomologically étale and all maps of P are cohomologically proper. Dauser and Kuijper prove this; the notes state it without proof.
+
+**How the definition helps.** The two notions leave f<sub>!</sub> no freedom. For j in I, j<sub>!</sub> must be the left adjoint of j<sup>\*</sup>; for p in P, p<sub>!</sub> must be p<sub>\*</sub>; for f = p∘j, f<sub>!</sub> must be p<sub>\*</sub>j<sub>!</sub>. An adjoint is unique, so each functor f<sub>!</sub> is fixed. The theorem fixes also all isomorphisms between them and all higher homotopies. Smallest case: P holds only the isomorphisms and I = E. Then such a 3-functor formalism is the same as its part with ⊗ and f<sup>\*</sup>, where each f<sup>\*</sup> has a left adjoint that satisfies base change and the projection formula. The work is the proof of Dauser and Kuijper.
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [Uniqueness of six-functor formalisms](https://arxiv.org/abs/2412.15780). It says: “In other words, given the classes I and P, the functors ⊗ and f<sup>\*</sup> determine the functors f<sub>!</sub>, and all of their compatibilities, uniquely up to all higher coherences.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+- [A. Dauser and J. Kuijper, Uniqueness of six-functor formalisms, arXiv:2412.15780 (2024)](https://arxiv.org/abs/2412.15780)
+
+### In a six-functor formalism the right adjoints are a condition, and they get all their coherences for free
+
+**Remember:** ⊗, f<sup>\*</sup> and f<sub>!</sub> carry all the structure, and a 6-functor formalism only asks that each has a right adjoint: Hom, f<sub>\*</sub> and f<sup>!</sup>.
+
+*True by definition.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 18A40, 18N60. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** A 3-functor formalism D gives each space X a category D(X) with a tensor product ⊗, each map f : X → Y a pullback f<sup>\*</sup>, and each f in a chosen class E a pushforward with compact support f<sub>!</sub>. It is one lax symmetric monoidal functor on correspondences, with values in ∞-categories (categories in which maps between two objects form a space). It sends X ← W → Y with legs f and g to g<sub>!</sub>f<sup>\*</sup>. So it contains (g∘f)<sub>!</sub> ≅ g<sub>!</sub>f<sub>!</sub>, base change and the projection formula, with all their coherences. A 6-functor formalism is a 3-functor formalism in which − ⊗ A, f<sup>\*</sup> and f<sub>!</sub> have right adjoints: the internal Hom(A, −), the pushforward f<sub>\*</sub> and the exceptional pullback f<sup>!</sup>.
+
+**Problem.** The three right adjoints need no further data. In every 6-functor formalism, (g∘f)<sup>!</sup> ≅ f<sup>!</sup>g<sup>!</sup>, with compatible isomorphisms for triple composites and beyond. So f ↦ f<sup>!</sup> makes X ↦ D(X) a functor on the maps in E, with arrows reversed. The same holds for f<sub>\*</sub> and all maps.
+
+**How the definition helps.** The definition asks only that the adjoints exist. An adjoint is unique up to unique isomorphism, and the right adjoint of a composite is the composite of the right adjoints in the opposite order. So (g∘f)<sub>!</sub> ≅ g<sub>!</sub>f<sub>!</sub> gives (g∘f)<sup>!</sup> ≅ f<sup>!</sup>g<sup>!</sup>. For the higher compatibilities, passing to right adjoints must turn a whole diagram of left adjoints into a diagram with arrows reversed. The notes assert this without proof. For presentable categories it is Corollary 5.5.3.4 of Lurie's Higher Topos Theory (our own pointer); the work is there. Smallest case: for X → Y → point, with maps f and p, the dualizing object (p∘f)<sup>!</sup>1 of X is f<sup>!</sup> of that of Y.
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “A 6-functor formalism is a 3-functor formalism D: Corr(C,E) → Cat<sub>∞</sub> for which the functors −⊗A, f<sup>\*</sup> and f<sub>!</sub> admit right adjoints. We note that no further coherences are necessary here: Adjoints automatically acquire all relevant coherences.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+- [L. Mann, A p-adic 6-functor formalism in rigid-analytic geometry, arXiv:2206.02022 (2022)](https://arxiv.org/abs/2206.02022)
+- [J. Lurie, Higher Topos Theory, Annals of Mathematics Studies 170, Princeton University Press, 2009](https://doi.org/10.1515/9781400830558)
+
+### In the category of correspondences, every space is its own dual
+
+**Remember:** A map from X to Y is a roof X ← W → Y whose right leg is in E, and the roofs X ← W → Y and Y ← W′ → Z compose to X ← W ×<sub>Y</sub> W′ → Z.
+
+*True by definition.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 18B10, 18N60. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Let C be a category of spaces with finite limits, and E a class of its maps that contains the isomorphisms and is stable under pullback, composition and diagonals. The objects of Corr(C, E) are those of C. A map from X to Y is a correspondence X ← W → Y whose right leg W → Y is in E. The composite of X ← W → Y and Y ← W′ → Z is X ← W ×<sub>Y</sub> W′ → Z. The tensor product is X × Y. Corr(C, E) is an ∞-category: maps between two objects form a space. Smallest case: for finite sets and E all maps, W is a matrix of finite sets W(x, y). Composition is the matrix product, with the disjoint union over y of W(x, y) × W′(y, z) in place (x, z).
+
+**Problem.** Let E be all maps of C, and let ∗ be the final object. Then every object X of Corr(C, E) is its own dual for the tensor product ×. The two structure maps are the correspondences X × X ← X → ∗ and ∗ ← X → X × X, where X → X × X is the diagonal. So a correspondence from X to Y is the same as a correspondence from ∗ to X × Y.
+
+**How the definition helps.** Composition is a fibre product, so the proof is one computation (our own check). Compose X ← X × X → X × X × X, with maps (x, y) ↦ x and (x, y) ↦ (x, y, y), with X × X × X ← X × X → X, with maps (x, z) ↦ (x, x, z) and (x, z) ↦ z. The fibre product is the locus x = y = z, which is X, and both of its maps to X are the identity. This is one triangle identity; the other is its mirror image. So the notes take the objects of D(X × Y), called kernels, as maps from X to Y. The work is to build Corr(C, E) with all its higher homotopies (Liu and Zheng).
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “One starts with the symmetric monoidal ∞-category Corr(C,E). All of its objects are dualizable (in fact, self-dual, using diagonal correspondences).”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+- [Y. Liu and W. Zheng, Enhanced six operations and base change theorem for higher Artin stacks, arXiv:1211.5948 (2012)](https://arxiv.org/abs/1211.5948)
+
+### Inverting an element does not commute with infinite products, so quasi-coherent sheaves have no extension by zero until the modules are solid
+
+**Remember:** Extension by zero needs restriction to keep infinite products; plain inverting of f does not, because no single power of f clears the denominators of a whole sequence, but solid modules remember the product topology and do.
+
+*Makes the theorem clean to state or prove.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 14G22. arXiv math.AG. Level 4: research.
+
+**Definition.** For an open immersion j: U → X, extension by zero j<sub>!</sub> is the left adjoint of the restriction j<sup>\*</sup>. A left adjoint can exist only if j<sup>\*</sup> preserves limits, such as infinite products. For quasi-coherent sheaves take X = Spec A and U = Spec A\[1/f\]; then j<sup>\*</sup> is M ↦ M ⊗<sub>A</sub> A\[1/f\]. Solid modules (Clausen and Scholze) are a kind of complete topological module. For A almost of finite presentation over ℤ, they are the condensed A-modules (sheaves of A-modules on profinite sets) built by colimits from products of copies of A. Their tensor product is completed: two products of copies of A give a product of copies of A.
+
+**Problem.** Let P be the product of countably many copies of A. The natural map from P ⊗<sub>A</sub> A\[1/f\] to the product of countably many copies of A\[1/f\] is in general not an isomorphism: its image is the sequences (a<sub>i</sub>/fⁿ) with one exponent n for all i. So j<sup>\*</sup> has no left adjoint on quasi-coherent sheaves. For solid quasi-coherent sheaves it has one: if U → X is an open immersion of schemes, the induced map of the discrete adic spaces on which solid sheaves live is cohomologically étale, so j<sub>!</sub> is the left adjoint of j<sup>\*</sup>.
+
+**How the definition helps.** The solid base change sends the product of copies of A to the product of copies of A\[1/f\], so restriction keeps products (our own summary of Lecture IX). Smallest case: A = ℤ\[T\], f = T. The sequence (1, T⁻¹, T⁻², …) lies in the product of copies of ℤ\[T, T⁻¹\], and no single power of T clears its denominators. With j<sub>!</sub> one sets f<sub>!</sub> = p<sub>\*</sub>j<sub>!</sub> for f = p∘j with p proper. So solid sheaves get a full six-functor formalism, and in it smooth maps are cohomologically smooth. For the affine line over ℤ the dualizing object is Ω¹\[1\], a free module of rank 1 in degree −1.
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “The essential reason is that for an open immersion j: U⊂X, we would want j<sup>\*</sup> to admit a left adjoint j<sub>!</sub>, but it does not exist. And the reason for this is that j<sup>\*</sup> does not commute with limits; in fact, not even with countable products.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+
+### Kernels form a 2-category, so an adjunction between two kernels survives every base change
+
+**Remember:** In the 2-category of kernels a map from X to X′ is a sheaf on X × X′, and maps compose like matrices: pull back to the triple product, tensor, and push forward with compact support; the identity is Δ<sub>!</sub>1, the unit on the diagonal.
+
+*True by definition.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 18N10, 18M05. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Fix a six-functor formalism on spaces over a base Y: each X has a category D(X) with tensor product ⊗ and unit 1, and a map f has a pullback f<sup>\*</sup> and a pushforward with compact support f<sub>!</sub>. Products are over Y. The 2-category of kernels has the spaces over Y as objects. The maps from X to X′ are the objects of D(X × X′), called kernels. The composite of A from X to X′ and B from X′ to X″ is the convolution (p<sub>13</sub>)<sub>!</sub>(p<sub>12</sub><sup>\*</sup>A ⊗ p<sub>23</sub><sup>\*</sup>B), with p<sub>ij</sub> the projections of X × X′ × X″. The identity of X is Δ<sub>!</sub>1, for the diagonal Δ. For finite sets a kernel is a matrix of complexes, convolution is the matrix product, and Δ<sub>!</sub>1 is the identity matrix (our own example).
+
+**Problem.** Suppose a kernel F from X to X′ has a right adjoint kernel G: there are maps α: id → GF and β: FG → id that satisfy the two triangle identities. Then for every map Y′ → Y the pullbacks of F and G to spaces over Y′ are again adjoint. Also, suppose only that the composites F → FGF → F and G → GFG → G made from α and β are isomorphisms. Then a new choice of α gives an adjunction with the same β.
+
+**How the definition helps.** An adjunction in a 2-category is two maps and two equations, so every functor of 2-categories preserves it. Base change along Y′ → Y is such a functor, from kernels over Y to kernels over Y′. The second statement is a lemma of Lecture V that holds in any 2-category. The work is in the 2-category itself. Associativity of convolution comes from base change and the projection formula, but its coherence is hard, and the notes only sketch a construction. Heyer and Mann construct it in full and call it the category of kernels; the notes write LZ<sub>D</sub>, after Lu and Zheng.
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “Any functor of 2-categories preserves adjunctions. … Finally, for any base change of f along g: Y′→Y, base change along g defines a functor of 2-category LZ<sub>𝒟</sub>→LZ<sub>𝒟\|C/Y′</sub>, which hence gives the same adjunction for the base change of f, with the base change of L as dualizing complex.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+- [C. Heyer and L. Mann, 6-Functor Formalisms and Smooth Representations, arXiv:2410.13038 (2024)](https://arxiv.org/abs/2410.13038)
+
+### On a locally compact Hausdorff space the prim sheaves are the locally constant perfect sheaves with compact support
+
+**Remember:** A is f-prim when A, as a kernel from X to the base, is a right adjoint; then f<sub>!</sub>(B ⊗ −) = f<sub>\*</sub>Hom(A, −), so a prim unit makes f<sub>!</sub> = f<sub>\*</sub>, as for a compact space.
+
+*Makes the theorem clean to state or prove.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 55N30, 18N10. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Prim is a condition on an object A of D(X), relative to a map f: X → Y, in a six-functor formalism: D(X) has a tensor product with unit 1 and an internal Hom, and f has f<sup>\*</sup>, f<sub>\*</sub>, f<sub>!</sub> (pushforward with compact support) and f<sup>!</sup>. A kernel from X to X′ over Y is an object of D(X ×<sub>Y</sub> X′); kernels compose by convolution into a 2-category. Then A is f-prim if A, as a kernel from X to Y, is a right adjoint. The notes state the same condition as: A, as a kernel from Y to X, is a left adjoint. Concretely, some B in D(X) has maps p<sup>\*</sup>A ⊗ q<sup>\*</sup>B → Δ<sub>!</sub>1 on X ×<sub>Y</sub> X and 1 → f<sub>!</sub>(A ⊗ B) on Y that satisfy the triangle identities. For f the identity, prim means dualizable.
+
+**Problem.** Let X be a locally compact Hausdorff space and f: X → point, with D(X) the sheaves on X with values in the derived category of ℤ. Then A is f-prim exactly when A is a compact object of D(X) (Hom(A, −) commutes with filtered colimits). This holds exactly when A is locally isomorphic to a constant sheaf on a perfect complex and has compact support. So ℤ is prim on a compact space and not on ℝ.
+
+**How the definition helps.** The functor from kernels to categories turns the adjunction into f<sub>!</sub>(B ⊗ −) = f<sub>\*</sub>Hom(A, −). On a Hausdorff space the diagonal is closed, and then the partner B of the unit 1 is 1. So a prim unit gives f<sub>!</sub> = f<sub>\*</sub>, the abstract form of a compact space. The formula also shows that a prim A is compact: Hom(A, −) is Hom(1, f<sub>!</sub>(B ⊗ −)), which commutes with filtered colimits. The work is the converse, that a compact sheaf is locally constant. The notes reduce to a compact X, where D(X) is rigid, so that compact and dualizable objects agree.
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “Let X be a locally compact Hausdorff space and A∈D(X), and denote f: X→∗. Then A is f-prim if and only if A is compact if and only if A is locally isomorphic to the constant sheaf on a perfect complex and supported on a compact subset of X.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+- [C. Heyer and L. Mann, 6-Functor Formalisms and Smooth Representations, arXiv:2410.13038 (2024)](https://arxiv.org/abs/2410.13038)
+
+### Open immersions and proper maps define lower shriek for every map that has a compactification
+
+**Remember:** Lower shriek is the left adjoint of pullback for maps in I, the right adjoint for maps in P, and p<sub>\*</sub>j<sub>!</sub> for a composite p∘j.
+
+*Makes the theorem clean to state or prove.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 18N60, 14F20. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Let C be a category of spaces with finite limits and E a class of maps stable under pullback, composition and diagonals. Suppose each space X has a category D(X) with a tensor product, and each map a symmetric monoidal pullback f<sup>\*</sup>, all up to coherent homotopy. The notes ask for classes I (“open immersions”) and P (“proper maps”) with four properties. (1) I and P contain the isomorphisms and are stable under pullback, composition and diagonals; a map in both is truncated (an iterated diagonal of it is an isomorphism); every map of E is p∘j with j in I and p in P. (2) For j in I, j<sup>\*</sup> has a left adjoint j<sub>!</sub>. (3) For p in P, p<sup>\*</sup> has a right adjoint p<sub>\*</sub>. Both adjoints satisfy base change and the projection formula. (4) In a pullback square of j in I and g in P, with pullbacks j′ and g′, the natural map j<sub>!</sub>g′<sub>\*</sub> → g<sub>\*</sub>j′<sub>!</sub> is an isomorphism.
+
+**Problem.** Under (1) to (4), these data extend canonically to a 3-functor formalism D on the correspondences with right leg in E. In it f<sub>!</sub> is the left adjoint of f<sup>\*</sup> for f in I and the right adjoint for f in P, so f<sub>!</sub> = p<sub>\*</sub>j<sub>!</sub> for f = p∘j. Mann and Liu–Zheng prove this; the notes sketch it.
+
+**How the definition helps.** The two classes turn the data of f<sub>!</sub> into properties of adjoints, which involve no choices. The notes check by hand that for f in both I and P the two adjoints of f<sup>\*</sup> agree, by induction through the diagonal, and that two compactifications give the same functor. In general, Liu and Zheng show that the factorization p∘j is unique up to contractible choice; the work is there. Smallest case: for locally compact Hausdorff spaces, I is the open immersions and P the proper maps. The inclusion of an open and closed subset is in both, and extension by zero is both adjoints of restriction.
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “Under the above assumptions, there is a canonical extension of 𝒟<sub>0</sub> to a lax symmetric monoidal functor 𝒟: Corr(C,E) → Cat<sub>∞</sub> such that for f ∈ I, f<sub>!</sub> is the left adjoint of f<sup>\*</sup>, while for f ∈ P, f<sub>!</sub> is the right adjoint of f<sup>\*</sup>.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+- [L. Mann, A p-adic 6-functor formalism in rigid-analytic geometry, arXiv:2206.02022 (2022)](https://arxiv.org/abs/2206.02022)
+- [Y. Liu and W. Zheng, Gluing restricted nerves of ∞-categories, arXiv:1211.5294 (2012)](https://arxiv.org/abs/1211.5294)
+
+### Poincaré duality says that upper shriek is pullback twisted by an invertible object, and for manifold bundles it follows from the real line
+
+**Remember:** Cohomologically smooth: f<sup>!</sup> is f<sup>\*</sup> tensored with an invertible object, and this stays true after every base change.
+
+*True by definition.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 55N30, 57P10. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** In a six-functor formalism, with unit object 1 for ⊗, a map f: X → Y is cohomologically smooth if three things hold. First, the natural map f<sup>!</sup>(1) ⊗ f<sup>\*</sup>(−) → f<sup>!</sup>(−) is an isomorphism. Second, the object ω<sub>f</sub> = f<sup>!</sup>(1) is invertible: some L has ω<sub>f</sub> ⊗ L ≅ 1. Third, both hold for every base change f′ of f, and ω<sub>f</sub> pulls back to f′<sup>!</sup>(1). This is the abstract form of Poincaré duality. For sheaves on locally compact Hausdorff spaces and an n-manifold over a point, ω<sub>f</sub> is the orientation sheaf in degree −n, locally ℤ\[n\].
+
+**Problem.** For sheaves of abelian groups on locally compact Hausdorff spaces, every topological manifold bundle f: X → Y is cohomologically smooth. A manifold bundle of relative dimension d is a map that is, locally on X and Y, the projection from Y times an open ball of dimension d. Then ω<sub>f</sub> is locally isomorphic to ℤ\[d\]. For a compact oriented manifold X of dimension d it follows that RΓ(X, ℤ)\[d\] is the dual of RΓ(X, ℤ).
+
+**How the definition helps.** The definition is stable: cohomologically smooth maps are closed under composition and base change. It is also local on X, since j<sup>!</sup> = j<sup>\*</sup> for an open immersion j. So ℝᵈ → pt follows from ℝ → pt by composition, Y × ℝᵈ → Y by base change, and a bundle by working locally. The work is the real line. There Scholze takes ω = ℤ\[1\] and gives two maps that act as the unit and counit of an adjunction, as a criterion of Lecture V asks. One comes from RΓ<sub>c</sub>(ℝ, ℤ\[1\]) ≅ ℤ, and the other from the cohomology of ℝ² minus the diagonal. For a compact oriented X, f<sub>!</sub> = f<sub>\*</sub> and f<sup>!</sup>ℤ = ℤ\[d\], so local Verdier duality gives RHom(f<sub>\*</sub>ℤ, ℤ) ≅ f<sub>\*</sub>f<sup>!</sup>ℤ = RΓ(X, ℤ)\[d\].
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “The right adjoint f<sup>!</sup> of f<sub>!</sub> exists, and the natural transformation f<sup>!</sup>(1<sub>Y</sub>) ⊗ f<sup>\*</sup>(−) → f<sup>!</sup>(−) of functors 𝒟(Y) → 𝒟(X) is an isomorphism. The object f<sup>!</sup>(1<sub>Y</sub>) ∈ 𝒟(X) is ⊗-invertible.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+- [B. Zavyalov, Poincaré Duality in abstract 6-functor formalisms, arXiv:2301.03821](https://arxiv.org/abs/2301.03821)
 
 ### Point objects let Dᵇ(X) determine X with ample or anti-ample ω
 
@@ -43243,6 +43938,25 @@ $$”
 - [A. Bondal and D. Orlov, Reconstruction of a variety from the derived category and groups of autoequivalences, Compositio Mathematica 125 (2001) 327–344](https://doi.org/10.1023/A:1002470302976)
 - [S. Mukai, Duality between D(X) and D(X̂) with its application to Picard sheaves, Nagoya Mathematical Journal 81 (1981) 153–175](https://doi.org/10.1017/S002776300001922X)
 
+### Pushforward along a map whose unit is suave and prim keeps dualizable objects dualizable
+
+**Remember:** If the unit is g-suave, dualizable objects on Y are suave over X; if the unit is also g-prim, g<sub>!</sub> keeps them suave over X, which over X itself means dualizable.
+
+*True by definition. Confidence: medium.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 18M05, 55M05. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** In a six-functor formalism, D(X) has a tensor product with unit 1, and a map g: Y → X has a pullback g<sup>\*</sup> and a pushforward with compact support g<sub>!</sub>. Dualizable means having a dual for ⊗, as a finite-dimensional vector space has. Over a base S, kernels from X to X′ are the objects of D(X ×<sub>S</sub> X′), and they form a 2-category. An object P of D(X) is suave over S if, as a kernel from X to S, it is a left adjoint, and prim over S if it is a right adjoint. Over S = X both mean dualizable. Heyer and Mann call g suave, or prim, if the unit of D(Y) is suave, or prim, over X: abstract forms of smooth and of proper.
+
+**Problem.** Let f: X → S and g: Y → X be maps that have a pushforward with compact support. If g is prim, then g<sub>!</sub> sends objects that are suave over S to objects that are suave over S. If f is suave, every dualizable object of D(X) is suave over S. Hence, if g is suave and prim, g<sub>!</sub> sends dualizable objects to dualizable objects: use the second statement for g and the first with S = X (our own combination).
+
+**How the definition helps.** Suave objects are left adjoints, and left adjoints compose. The kernel g<sub>!</sub>P is the composite of the kernel P and the kernel of g, so each statement has a short proof. The work is to show that the unit is suave or prim. Smallest case: a compact manifold X with g: X → point, for sheaves of abelian groups. Scholze's notes prove that ℤ is suave on a manifold and prim on a compact space. So the cohomology of X with coefficients in a locally constant sheaf P with perfect stalks is a perfect complex. Their Lemma 4.4.9 gives its dual as the cohomology of the dual of P tensored with g<sup>!</sup>ℤ. Here the prim dual of ℤ on a compact space is ℤ; this is Poincaré duality (our own reading).
+
+**Paper or page:** [6-Functor Formalisms and Smooth Representations](https://arxiv.org/abs/2410.13038), [6-Functor Formalisms and Smooth Representations](https://arxiv.org/abs/2410.13038), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “If g is D-prim then g<sub>!</sub> : D(Y) → D(X) preserves suave objects over S. … Suppose f is D-suave. Then every dualizable object P ∈ D(X) is f-suave and SD<sub>f</sub>(P) = P<sup>∨</sup> ⊗ ω<sub>f</sub>.”
+
+**Sources:**
+
+- [C. Heyer and L. Mann, 6-Functor Formalisms and Smooth Representations, arXiv:2410.13038 (2024)](https://arxiv.org/abs/2410.13038)
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+
 ### Spanning classes reduce full faithfulness to Ext groups between skyscraper sheaves
 
 **Remember:** Check a functor on points, and it is checked everywhere.
@@ -43262,6 +43976,43 @@ $$”
 **Sources:**
 
 - [T. Bridgeland, Equivalences of triangulated categories and Fourier–Mukai transforms, Bulletin of the London Mathematical Society 31 (1999) 25–34](https://doi.org/10.1112/s0024609398004998)
+
+### Stability of the class E under pullback and composition lets correspondences compose
+
+**Remember:** E holds the maps that have f<sub>!</sub>, which are the right legs of all roofs; it contains the isomorphisms and is closed under pullback, composition and diagonals.
+
+*Makes the theorem clean to state or prove.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 18B10. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** In a six-functor formalism, the pullback f<sup>\*</sup> exists for every map, but the pushforward with compact support f<sub>!</sub> exists only for maps in a chosen class E. So in a correspondence X ← W → Y the right leg must be in E, because D pushes forward along it. The notes ask that C has finite limits and that E contains the isomorphisms and is stable under pullback, composition and diagonals. Stable under pullback: if X → Y is in E and Y′ → Y is any map, then X ×<sub>Y</sub> Y′ → Y′ is in E. Stable under diagonals: if X → Y is in E, so is X → X ×<sub>Y</sub> X. Examples: all maps of locally compact Hausdorff spaces; separated maps of finite type of quasi-compact quasi-separated schemes. Smallest case: if E holds only the isomorphisms, the formalism has only ⊗ and f<sup>\*</sup>.
+
+**Problem.** Correspondences with right leg in E compose. The composite of X ← W → Y and Y ← W′ → Z is X ← W ×<sub>Y</sub> W′ → Z, and its right leg is again in E. So they form an ∞-category Corr(C, E), a category in which maps between two objects form a space. Also, if g and g∘f are in E, then f is in E.
+
+**How the definition helps.** Each closure property is used in one place. The right leg of the composite is W ×<sub>Y</sub> W′ → W′ → Z. The first arrow is a pullback of W → Y, so it is in E, and the second is in E. The notes give this for two correspondences and cite Liu and Zheng for longer chains. Diagonals give the cancellation rule (the notes say one can check it; this argument is our own). For f : X → Y and g : Y → Z, f is the graph X → X ×<sub>Z</sub> Y followed by the projection to Y. The graph is a pullback of the diagonal of g, which is in E because g is. The projection is a pullback of g∘f. The work is to define f<sub>!</sub> on E in each example; for schemes this uses Nagata's compactification.
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “The class of morphisms E contains all isomorphisms, and is stable under pullback, composition and diagonals.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+- [Y. Liu and W. Zheng, Enhanced six operations and base change theorem for higher Artin stacks, arXiv:1211.5948 (2012)](https://arxiv.org/abs/1211.5948)
+
+### The right adjoint of a suave object is its Verdier dual, so biduality and base change of the dual are formal
+
+**Remember:** The dual of a suave A is 𝔻<sub>f</sub>(A) = Hom(A, f<sup>!</sup>1), its right adjoint kernel: so dualizing twice gives A back, and Hom(A, f<sup>!</sup>M) = 𝔻<sub>f</sub>(A) ⊗ f<sup>\*</sup>M.
+
+*True by definition.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 55U30, 18N10. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Let f: X → Y be a map in a six-functor formalism. Here D(X) has a tensor product with unit 1 and an internal Hom, and f has a pullback f<sup>\*</sup>, a pushforward with compact support f<sub>!</sub> and its right adjoint f<sup>!</sup>. The relative Verdier dual of A in D(X) is 𝔻<sub>f</sub>(A) = Hom(A, f<sup>!</sup>1). A kernel from X to X′ over Y is an object of D(X ×<sub>Y</sub> X′). Kernels compose by convolution and form a 2-category. The object A is f-suave if, as a kernel from X to Y, it is a left adjoint. For f the identity, suave means dualizable, and 𝔻<sub>f</sub>(A) is the usual dual Hom(A, 1).
+
+**Problem.** Let A be f-suave with right adjoint B. Then B is f-suave with right adjoint A. There is a natural isomorphism B ⊗ f<sup>\*</sup>M ≅ Hom(A, f<sup>!</sup>M) for M in D(Y), so B is the Verdier dual 𝔻<sub>f</sub>(A). The biduality map from A to 𝔻<sub>f</sub>(𝔻<sub>f</sub>(A)) is an isomorphism. The formation of 𝔻<sub>f</sub>(A) commutes with every base change Y′ → Y.
+
+**How the definition helps.** Each part is a property of adjunctions. The functor from kernels to categories sends A to f<sub>!</sub>(A ⊗ −) and B to B ⊗ f<sup>\*</sup>(−), and it keeps the adjunction. The right adjoint of f<sub>!</sub>(A ⊗ −) is also Hom(A, f<sup>!</sup>(−)), so the two agree. The 2-category of kernels is its own opposite, because D(X × X′) is symmetric in X and X′. This symmetry gives the first part. The second part, used twice, gives biduality, and base change is a functor of 2-categories. For A = 1 the result is f<sup>!</sup> = f<sup>!</sup>1 ⊗ f<sup>\*</sup>. The work is to show that A is suave. The notes give a test, with p and q the first and second projections of X ×<sub>Y</sub> X: the natural map p<sup>\*</sup>A ⊗ q<sup>\*</sup>𝔻<sub>f</sub>(A) → Hom(q<sup>\*</sup>A, p<sup>!</sup>A) is an isomorphism.
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “In particular, B≅ℋom(A,f<sup>!</sup>(1<sub>Y</sub>)) = 𝔻<sub>f</sub>(A) is the (relative) Verdier dual of A. … The Verdier biduality map A→𝔻<sub>f</sub>(𝔻<sub>f</sub>(A)) is an isomorphism.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
 
 ### The spherical condition makes a twist an autoequivalence, unlike exceptional objects
 
@@ -43335,6 +44086,97 @@ $$”
 **Sources:**
 
 - [R. W. Thomason, The classification of triangulated subcategories, Compositio Math. 105 (1997) 1–27](https://doi.org/10.1023/A:1017932514274)
+
+### Two checks on a ring stack give a six-functor formalism on all separated schemes of finite type
+
+**Remember:** A ring stack R turns X into the stack X<sup>R</sup> with points X(R(A)), and the new formalism is D(X) = D<sub>qc</sub>(X<sup>R</sup>); two checks on R alone make it a six-functor formalism.
+
+*True by definition.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 14A20, 14A30. arXiv math.AG. Level 4: research.
+
+**Definition.** A stack is here a sheaf on test rings, viewed as a space; the notes use analytic stacks over a base S, whose test rings carry a notion of completeness. Let k be a ring. A k-algebra stack, or ring stack, is a stack R whose values R(A) are k-algebras. The transmutation of a separated scheme X of finite type over k is the stack X<sup>R</sup>, the sheafification of A ↦ X(R(A)); for the affine line it is R. The new formalism is D(X) = D<sub>qc</sub>(X<sup>R</sup>). A map f is cohomologically étale if f<sup>!</sup> = f<sup>\*</sup>, cohomologically proper if f<sub>!</sub> = f<sub>\*</sub>, and cohomologically smooth if f<sup>!</sup> is f<sup>\*</sup> tensored with an invertible object.
+
+**Problem.** Assume: (1) the map f: R → ∗ has a lower shriek, is cohomologically smooth, and 1 → f<sub>!</sub>f<sup>!</sup>1 is an isomorphism, so R has trivial homology; (2) the zero section i: ∗ → R is a closed immersion, the units j: R<sup>×</sup> → R form an open immersion, and j<sub>!</sub>1 → 1 → i<sub>\*</sub>1 is a fibre sequence. Then X ↦ X<sup>R</sup> keeps finite limits and Zariski gluing, and sends étale, proper and smooth maps to cohomologically étale, proper and smooth maps. So X ↦ D<sub>qc</sub>(X<sup>R</sup>) is a six-functor formalism.
+
+**How the definition helps.** An affine scheme of finite type is cut out of 𝔸ⁿ by equations, and transmutation keeps fibre products, so X<sup>R</sup> is cut out of Rⁿ by the same equations. In the proof, 𝔾ₘ ⊂ 𝔸¹ gives the open immersions, an étale map of the line is deformed to a linear one, and proper maps use Ayoub's theorem on projective space. Smallest case: the dualizing object of R → ∗ is pulled back from an object L of D<sub>qc</sub>(S), the Tate twist. So 𝔸ᵈ has the dualizing object L ⊗ … ⊗ L with d factors (our own step). The Betti stack of ℂ, whose quasi-coherent sheaves are the sheaves on X(ℂ), passes both checks. The algebraic de Rham, crystalline and prismatic ring stacks do not.
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “Moreover, the functor X↦X<sub>R</sub> sends étale maps to cohomologically étale maps, proper maps to cohomologically proper maps, and smooth maps to cohomologically smooth maps, and thus X↦D<sub>qc</sub>(X<sub>R</sub>) yields a six-functor formalism with these properties.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+
+### Two maps and two triangle identities prove Poincaré duality in any six-functor formalism
+
+**Remember:** To prove that f is cohomologically smooth, give an invertible L, a unit α: Δ<sub>!</sub>1 → q<sup>\*</sup>L and a counit β: f<sub>!</sub>L → 1, and check the two triangle identities; then f<sup>!</sup> = L ⊗ f<sup>\*</sup>.
+
+*True by definition.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 55M05, 14F20. arXiv math.AG, math.AT. Level 4: research.
+
+**Definition.** Let D be a six-functor formalism on spaces over a base Y in which every map has a pushforward with compact support: D(X) has a tensor product with unit 1, and f: X → Y has f<sup>\*</sup>, f<sub>!</sub> and its right adjoint f<sup>!</sup>. The map f is cohomologically smooth if f<sup>!</sup>1 is invertible, f<sup>!</sup>B = f<sup>!</sup>1 ⊗ f<sup>\*</sup>B for all B, and both stay true, compatibly, after every base change. Let Δ be the diagonal of X, and p and q the first and second projections of X × X; products are over Y. A kernel from X to X′ is an object K of D(X × X′). It acts by A ↦ q<sub>!</sub>(p<sup>\*</sup>A ⊗ K), and kernels compose by convolution.
+
+**Problem.** The map f is cohomologically smooth if and only if there are an invertible object L of D(X) and maps α: Δ<sub>!</sub>1 → q<sup>\*</sup>L and β: f<sub>!</sub>L → 1 such that two composites are the identity. The first is 1 ≅ p<sub>!</sub>Δ<sub>!</sub>1 → p<sub>!</sub>q<sup>\*</sup>L ≅ f<sup>\*</sup>f<sub>!</sub>L → 1. The second is L ≅ q<sub>!</sub>(p<sup>\*</sup>L ⊗ Δ<sub>!</sub>1) → q<sub>!</sub>(p<sup>\*</sup>L ⊗ q<sup>\*</sup>L) ≅ f<sup>\*</sup>f<sub>!</sub>L ⊗ L → L. It is enough that both composites are isomorphisms. Then L = f<sup>!</sup>1.
+
+**How the definition helps.** The two maps are the unit and the counit of an adjunction of kernels, and the two composites are its triangle identities. The unit of D(X) acts as f<sub>!</sub>, and L, as a kernel back, acts as L ⊗ f<sup>\*</sup>. Adjoint kernels give adjoint functors, so f<sup>!</sup> = L ⊗ f<sup>\*</sup>, and base change keeps the adjunction. So f is cohomologically smooth exactly when 1 is f-suave with an invertible dual. For ℝ → point the notes take L = ℤ\[1\], and β comes from H¹<sub>c</sub>(ℝ, ℤ) = ℤ; their proof swaps the names α and β. For étale sheaves with ℓ invertible, they take L = ℤₗ(1)\[2\] on 𝔸¹ and get α from a first Chern class. The work is the 2-category of kernels, which the notes only sketch.
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “The goal of this lecture is to show that in fact, it is enough to construct a surprisingly small amount of data (and check the commutativity of two diagrams), and this data involves only some very simple sheaves on X, Y and X×<sub>Y</sub> X.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+
+### Universal descent along upper shriek functors implies descent along pullbacks
+
+**Remember:** Descent says that D(X) is the limit of D over the iterated fibre products of a cover; \*-descent takes the limit along g<sup>\*</sup>, !-descent along g<sup>!</sup>, and universal means after every base change.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F08 (Derived categories of sheaves, dg categories, and related constructions in algebraic geometry), 18F20, 18N60. arXiv math.AG, math.CT. Level 4: research.
+
+**Definition.** Let D be a six-functor formalism with presentable categories D(X) (they have all colimits and are generated under colimits by a set of small objects), pullbacks g<sup>\*</sup>, and, for g in a class E, functors g<sub>!</sub> with right adjoints g<sup>!</sup>. For f : X′ → X in E, form the fibre products X′, X′ ×<sub>X</sub> X′, X′ ×<sub>X</sub> X′ ×<sub>X</sub> X′, and so on. The map f satisfies \*-descent if D(X) is the limit of D of these fibre products along the functors g<sup>\*</sup>: an object of D(X) is an object of D(X′) with gluing data. It satisfies !-descent if the same holds along the functors g<sup>!</sup>. Universal means: also after base change along every map Y → X. Smallest case (our own): X is a union of open sets U and V, and X′ is their disjoint union. Then g<sup>!</sup> = g<sup>\*</sup>, and both conditions say that sheaves on U and on V glue along U ∩ V.
+
+**Problem.** Let f : X′ → X be a map in E. Suppose that for every map Y → X in E, the base change X′ ×<sub>X</sub> Y → Y satisfies !-descent. Then for every map Y → X of spaces, the base change satisfies both \*-descent and !-descent.
+
+**How the definition helps.** !-descent is the form of descent that sees lower shriek: a limit of presentable categories along the right adjoints g<sup>!</sup> is the colimit along the left adjoints g<sub>!</sub>. The notes pass to a 2-category of presentable categories with an action of D. There pullback along a map of E has one functor that is both its left and its right adjoint. The hypothesis is equivalent to the full faithfulness of one pullback functor there, tested with the left adjoint. Tested with the right adjoint, the same full faithfulness gives \*-descent, and it survives every base change. The work is the construction of this 2-category. Use: X ↦ D(X) is a sheaf for the D-covers, the covers in E with universal !-descent.
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “… universal !-descent implies universal \*-descent, and to prove universal !-descent, it is enough to prove !-descent after pullback along maps Y′ → Y in E.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+
+### A filtration with Griffiths transversality gives a t-connection on its Rees module: the connection at t = 1 and the Higgs field of the graded pieces at t = 0
+
+**Remember:** A t-connection obeys ∇(fe) = t·df ⊗ e + f·∇e: at t = 1 it is a connection, and at t = 0 it is 𝒪-linear, a Higgs field.
+
+*True by definition. Confidence: medium.* MSC 14F10 (Differentials and other special sheaves; D-modules; Bernstein-Sato ideals and polynomials), 14D07, 14C30. arXiv math.AG. Level 4: research.
+
+**Definition.** Let X be a smooth scheme over a field k of characteristic 0, and let t be a scalar or the coordinate of the line 𝔸¹. A t-connection on a vector bundle E, also called a λ-connection (a notion of Deligne), is a k-linear map ∇ : E → Ω¹ ⊗ E with ∇(fe) = t·df ⊗ e + f·∇e. It is flat if ∇ ∘ ∇ = 0. At t = 1 it is a flat connection. At t = 0 it is an 𝒪-linear map with ∇ ∧ ∇ = 0, a Higgs field. A filtration of E by subbundles … ⊃ Fⁱ ⊃ Fⁱ⁺¹ ⊃ … satisfies Griffiths transversality for a flat connection ∇ if ∇(Fⁱ) ⊂ Ω¹ ⊗ Fⁱ⁻¹.
+
+**Problem.** Let ∇ be a flat connection on E, and F a finite filtration by subbundles with Griffiths transversality. Then t∇ is a flat t-connection on the Rees module ⊕ Fⁱ·t⁻ⁱ (our own argument). At t = 1 it is (E, ∇). At t = 0 it is ⊕ grⁱ E with the Higgs field that ∇ induces, from grⁱ to Ω¹ ⊗ grⁱ⁻¹. The notes state, without proof, that this is the restriction from the filtered de Rham stack X<sup>dR,+</sup> to its fibre at t = 0, the Hodge stack (Remark 2.3.7).
+
+**How the definition helps.** The definition is the standard one, in our own words; the notes do not use the word. By Griffiths transversality, t∇ maps Fⁱ·t⁻ⁱ into Ω¹ ⊗ Fⁱ⁻¹·t⁻ⁱ⁺¹, so it preserves the Rees module. The product rule for ∇ gives the scaled product rule for t∇. At t = 0 the induced map is 𝒪-linear, because the term df ⊗ e lies in Ω¹ ⊗ Fⁱ and so vanishes in Ω¹ ⊗ grⁱ⁻¹. Smallest example: on the affine line take E = 𝒪e₀ ⊕ 𝒪e₁ with ∇e₁ = dx ⊗ e₀ and ∇e₀ = 0, and F⁰ = E, F¹ = 𝒪e₁, F² = 0. At t = 0 the Higgs field sends e₁ to dx ⊗ e₀ and e₀ to 0. The work is the identification of bundles on X<sup>dR,+</sup> with such triples, which the notes do not prove.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [The Hodge filtration on nonabelian cohomology](https://arxiv.org/abs/alg-geom/9604005). It says: “Under these descriptions, the restriction functor Vect(X<sup>dR,+</sup>) → Vect(X<sup>Hodge</sup>) carries (E, ∇, F<sup>∗</sup>) to the graded vector bundle M = ⊕<sub>i</sub> M<sub>i</sub> where M<sub>i</sub> = gr<sup>−i</sup><sub>F</sub> E with the Higgs field Θ induced by ∇.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [C. Simpson, The Hodge filtration on nonabelian cohomology, arXiv:alg-geom/9604005](https://arxiv.org/abs/alg-geom/9604005)
+
+### On de Rham stacks a closed immersion behaves like an open one, and this is Kashiwara's lemma for D-modules
+
+**Remember:** A D-module on X is a quasi-coherent sheaf on the de Rham stack, whose points with values in R are the points of X with values in R modulo nilpotents, so infinitely near points become equal.
+
+*True by definition.* MSC 14F10 (Differentials and other special sheaves; D-modules; Bernstein-Sato ideals and polynomials), 14F08, 32C38. arXiv math.AG. Level 4: research.
+
+**Definition.** Let k be a field of characteristic 0 and X a separated scheme of finite type over k. A stack is here a sheaf on k-algebras, viewed as a space. The de Rham stack X<sup>dR</sup> sends a k-algebra R to X(R<sub>red</sub>), where R<sub>red</sub> is R modulo its nilpotent elements. Define Dmod(X) = D<sub>qc</sub>(X<sup>dR</sup>), the quasi-coherent sheaves on X<sup>dR</sup>; for smooth X these are modules over the differential operators. The six functors come from quasi-coherent sheaves in the version where every map of schemes counts as proper. For every map f of such schemes, the map f<sup>dR</sup> has a lower shriek. It is cohomologically proper for étale f and cohomologically smooth for proper f.
+
+**Problem.** Let j: Z → X be a closed subscheme with open complement i: U → X (the letters of the notes). Then for every A in Dmod(X) the triangle j<sub>!</sub>j<sup>\*</sup>A → A → i<sub>\*</sub>i<sup>\*</sup>A is exact, where j<sub>!</sub> is the left adjoint of j<sup>\*</sup>. This is Kashiwara's lemma: it cuts Dmod(X) into Dmod(Z) and Dmod(U).
+
+**How the definition helps.** Pull the triangle back along the cover X → X<sup>dR</sup>. The part of X over U<sup>dR</sup> is U. The part over Z<sup>dR</sup> is the formal completion of X along Z, and its quasi-coherent sheaves are the complexes on X that vanish outside Z. So the triangle becomes local cohomology along Z, A, and restriction to U. Smallest case: X = Spec k\[T\] and Z the origin. Then j<sub>!</sub> of the unit is k\[T, T⁻¹\]/k\[T\] in degree 1, the D-module of the delta function (our own name). The work is that X → X<sup>dR</sup> is a cover with descent, because nilpotent thickenings are descendable. For X smooth of dimension d the notes show that the self-duality of coherent D-modules sends the unit to the unit shifted by \[−2d\]; the last step, from local to global, is sketched. On the affine line the dual of the unit is the unit in degree 2.
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “For any A∈Dmod(X), the triangle j<sub>!</sub> j<sup>\*</sup> A→A→i<sub>\*</sub> i<sup>\*</sup> A is exact, yielding a semi-orthogonal decomposition of Dmod(X) into Dmod(Z) and Dmod(U).”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
 
 ### Seeing the exponential D-module as a character makes the Fourier transform of D-modules a Cartier duality
 
@@ -43725,6 +44567,25 @@ $$”
 - [Fouvry, Kowalski, Michel and Sawin, Lectures on applied ℓ-adic cohomology](https://people.math.ethz.ch/~kowalski/applied-ell-adic.pdf)
 - [Deligne, La conjecture de Weil II](https://www.numdam.org/item/PMIHES_1980__52__137_0/)
 
+### Universally locally acyclic étale sheaves are the suave objects, so duality preserves them for formal reasons
+
+**Remember:** Universally locally acyclic means that, after any base change, the stalk at x equals the cohomology of the nearby fibre near x; for étale sheaves this is the same as being f-suave, a left adjoint kernel from X to the base.
+
+*True by definition.* MSC 14F20 (Étale and other Grothendieck topologies and (co)homologies), 14F08. arXiv math.AG. Level 4: research.
+
+**Definition.** Let f: X → S be a separated map of finite presentation of quasi-compact quasi-separated schemes on which a prime ℓ is invertible, and Λ a ring killed by a power of ℓ. Let A be a perfect-constructible complex of étale sheaves of Λ-modules on X: on the pieces of a finite stratification it is locally constant with perfect stalks. Following Deligne, A is universally locally acyclic if the following holds after every base change in S. Take a geometric point x of X over s in S, and a geometric point t of S that specializes to s. Then the stalk of A at x maps isomorphically to the cohomology of A on the part over t of the strict henselization of X at x. Kernels from X to X′ are the objects of D(X ×<sub>S</sub> X′), and they form a 2-category. The object A is f-suave if, as a kernel from X to S, it is a left adjoint.
+
+**Problem.** For such f and A, Hansen and Scholze prove, after Lu and Zheng, that A is universally locally acyclic if and only if the pair (X, A) is dualizable in the symmetric monoidal 2-category of cohomological correspondences over S. By their Proposition 3.1 this means that A is f-suave. Then the relative Verdier dual Hom(A, f<sup>!</sup>Λ) is again universally locally acyclic, biduality holds, and the dual commutes with base change in S.
+
+**How the definition helps.** The three consequences are properties of an adjunction, which every base change keeps. The work is the equivalence with Deligne's definition. Smallest case: for f the identity, suave means dualizable, so A is locally constant with perfect stalks. The extension by zero of Λ from 𝔾ₘ to 𝔸¹ fails this at the origin: its stalk there is 0, and the nearby cohomology is Λ (our own example). Over a geometric point, the notes say that suave means constructible.
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [Categorical traces and a relative Lefschetz-Verdier formula](https://arxiv.org/abs/2005.08522), [Relative Perversity](https://arxiv.org/abs/2109.06766). It says: “In particular, f-suave objects are exactly the “universally locally acyclic” (ULA) objects in the sense of Deligne. … We show that local acyclicity is equivalent to dualizability and deduce that duality preserves local acyclicity.”
+
+**Sources:**
+
+- [D. Hansen and P. Scholze, Relative perversity, arXiv:2109.06766 (2021)](https://arxiv.org/abs/2109.06766)
+- [Q. Lu and W. Zheng, Categorical traces and a relative Lefschetz–Verdier formula, Forum Math. Sigma 10 (2022), e10, arXiv:2005.08522](https://arxiv.org/abs/2005.08522)
+
 ### Étale sheaves defined inside v-sheaves make sense on every small v-stack and can be tested on one v-cover
 
 **Remember:** An étale sheaf is a v-sheaf that looks étale on every strictly totally disconnected test space.
@@ -43742,6 +44603,62 @@ $$”
 **Sources:**
 
 - [P. Scholze, Étale cohomology of diamonds, arXiv:1709.07343 (2017)](https://arxiv.org/abs/1709.07343)
+
+### A prismatic F-gauge is a gauge glued along Frobenius, so it has an underlying prismatic F-crystal
+
+**Remember:** Glue the two open copies of X<sup>Δ</sup> inside X<sup>𝒩</sup> to get X<sup>Syn</sup>; an F-gauge is a quasi-coherent complex on X<sup>Syn</sup>, that is, a gauge whose two restrictions to X<sup>Δ</sup> are identified.
+
+*True by definition. Confidence: medium.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 14D23, 14F08. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let X be a bounded p-adic formal scheme. Its prismatization X<sup>Δ</sup> and Nygaard filtered prismatization X<sup>𝒩</sup> are stacks (sheaves of groupoids on rings). Quasi-coherent complexes on X<sup>Δ</sup> are prismatic crystals, and those on X<sup>𝒩</sup> are gauges. The syntomification X<sup>Syn</sup> glues the two open copies of X<sup>Δ</sup> in X<sup>𝒩</sup>, the images of the de Rham immersion j<sub>dR</sub> and the Hodge–Tate immersion j<sub>HT</sub>. A prismatic F-gauge on X is a quasi-coherent complex on X<sup>Syn</sup>: a gauge E with an isomorphism j<sub>dR</sub><sup>\*</sup>E ≅ j<sub>HT</sub><sup>\*</sup>E. Smallest case: for a perfect field k, k<sup>Syn</sup> glues the open points t ≠ 0 and u ≠ 0 of Spf(W(k)\[u, t\]/(ut − p))/𝔾ₘ by the Frobenius of W(k). So it has one open point Spf W(k) and one closed point B𝔾ₘ over k.
+
+**Problem.** Let X be quasi-syntomic (a mild condition on singularities, met by smooth formal schemes over ℤₚ). Then a perfect complex on X<sup>Syn</sup> gives a prismatic F-crystal: its restriction E to X<sup>Δ</sup>, with an isomorphism φ<sup>\*</sup>E ≅ E after the ideal I of each prism is inverted. The notes give this construction briefly (Remark 6.3.4).
+
+**How the definition helps.** The gluing produces the Frobenius, because π ∘ j<sub>dR</sub> is the identity and π ∘ j<sub>HT</sub> is Frobenius for the structure map π : X<sup>𝒩</sup> → X<sup>Δ</sup>. So for a perfect gauge M, φ<sup>\*</sup>π<sub>\*</sub>M maps to φ<sup>\*</sup>j<sub>dR</sub><sup>\*</sup>M and to j<sub>HT</sub><sup>\*</sup>M. A local computation shows that both become isomorphisms when I is inverted. For an F-gauge the two targets are one crystal E, so φ<sup>\*</sup>E ≅ E with I inverted. The other realizations are pullbacks too. The de Rham map gives a filtered module with a connection (Construction 5.3.13). Pullback to the special fibre gives the crystalline one (Remark 6.1.5). Inverting I and taking Frobenius fixed points gives the étale one, a local system on the generic fibre.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “The stack X<sup>𝒩</sup> contains two open substacks isomorphic to X<sup>Δ</sup> as in Remark 3.4.2. Write X<sup>Syn</sup> for the result of glueing these two open substacks together, i.e., we have a pushout square …”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [V. Drinfeld, Prismatization, preprint (2020), arXiv:2005.04746](https://arxiv.org/abs/2005.04746)
+
+### A ring stack turns every scheme into a stack, and the crystalline miracle becomes a property of one ring stack
+
+**Remember:** Transmutation puts the ring stack A inside the functor of points: the new stack has the points X(A(S)).
+
+*True by definition.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 14A20, 14F40. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** A stack is a functor from rings to groupoids. A ring stack A is a stack with the structure of a ring: it sends each test ring S to a ring A(S), which may be a derived ring (a ring with higher homotopy groups). Transmutation, the notes' informal name, sends a scheme X to the stack X<sup>A</sup> with points X<sup>A</sup>(S) = X(A(S)), the maps Spec A(S) → X. It sends the affine line to A. Each ring stack gives a cohomology theory X ↦ RΓ(X<sup>A</sup>, 𝒪). In characteristic 0, 𝔾ₐ modulo its nilpotent elements gives de Rham cohomology. For p-adic formal schemes the ring stack 𝔾ₐ<sup>dR</sup> = 𝔾ₐ/𝔾ₐ<sup>♯</sup> gives it, where 𝔾ₐ<sup>♯</sup> is the group of elements x with divided powers xⁿ/n!.
+
+**Problem.** Crystalline miracle. Let V be a p-complete ring without p-torsion, and X a smooth, quasi-compact and quasi-separated p-adic formal scheme over V. Then the de Rham cohomology RΓ(X, Ω<sup>•</sup>) of X over V depends, in a functorial way, only on the reduction of X modulo p (Corollary 2.5.10 of the notes).
+
+**How the definition helps.** By transmutation the theorem is about one ring stack. De Rham cohomology is the cohomology of the stack with points the maps Spec 𝔾ₐ<sup>dR</sup>(R) → X over V. The ring 𝔾ₐ<sup>dR</sup>(R) is an algebra over V/p in a functorial way. So such a map is the same as a map to the reduction of X modulo p, and the stack depends only on that reduction. Why p is zero in 𝔾ₐ<sup>dR</sup>(R): p has divided powers in ℤₚ, so 𝔾ₐ<sup>♯</sup>(ℤₚ) = pℤₚ. The cone of pℤₚ → ℤₚ is 𝔽ₚ, and it maps to every 𝔾ₐ<sup>dR</sup>(R). The notes prove this step in full. The work is the comparison theorem: the cohomology of this stack is de Rham cohomology (Theorem 2.5.6, whose proof the notes sketch). The notes do not claim that every cohomology theory comes from a ring stack; they build each theory they need from a chosen one.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “Namely, given a ring R, a scheme B, and an animated R-algebra stack A on B-schemes, we obtain a functor from schemes over R to stacks over B by carrying an R-scheme X to the B-stack X<sup>A</sup> given by X<sup>A</sup>(Spec(S) → B) = X(A(S)); one can then contemplate the cohomology theory on R-schemes defined by, e.g., X ↦ RΓ(X<sup>A</sup>, 𝒪\_{X<sup>A</sup>}).”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+
+### A sheaf on the Hodge–Tate divisor is a complex with a Sen operator Θ such that Θᵖ − Θ is locally nilpotent modulo p
+
+**Remember:** The Hodge–Tate divisor is where a₀ = 0; it is one point V(1) with automorphism group 𝔾ₘ<sup>♯</sup>, and Θ is the derivative of that action.
+
+*True by definition.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 14L15, 14D23. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** A Cartier–Witt divisor on a ring R in which p is nilpotent is a map α : I → W(R) from an invertible module to the Witt vectors (a₀, a₁, …) of R; locally it sends a generator to a vector with a₀ nilpotent and a₁ a unit. The Cartier–Witt stack ℤₚ<sup>Δ</sup> sends R to these divisors. The Hodge–Tate divisor ℤₚ<sup>HT</sup> is its closed substack where a₀ = 0. Its basic point η is multiplication by V(1) = (0, 1, 0, …). If ε² = 0 in R, multiplication by the Witt vector 1 + (ε, 0, 0, …) is an automorphism of every point of ℤₚ<sup>HT</sup>. It acts on a quasi-coherent complex E on ℤₚ<sup>HT</sup> as 1 + εΘ, and Θ is the Sen operator of E.
+
+**Problem.** The Hodge–Tate divisor is the classifying stack of the group scheme 𝔾ₘ<sup>♯</sup> of units u of W with F(u) = 1, for the Witt vector Frobenius F (Proposition 5.1.14). Bhatt and Lurie prove that E ↦ (η<sup>\*</sup>E, Θ) is a fully faithful functor to complexes of ℤ\[Θ\]-modules (Theorem 3.5.8). Its image is the p-complete complexes M such that Θᵖ − Θ acts locally nilpotently on the cohomology of the derived tensor product M ⊗ 𝔽ₚ.
+
+**How the definition helps.** Where a₀ = 0, a generator of I goes to V(u) for a unit u. After a flat cover u = F(u′), and V(F(u′)) = u′·V(1), so every point is locally η. An automorphism of η is a unit u with V(F(u)) = V(1), that is, F(u) = 1. So sheaves on ℤₚ<sup>HT</sup> are representations of 𝔾ₘ<sup>♯</sup>. The work is Cartier duality: modulo pᵏ, the dual of 𝔾ₘ<sup>♯</sup> is the Θ-line completed along the zeros of Θᵖ − Θ. Smallest cases: 𝒪 is (ℤₚ, Θ = 0), the Breuil–Kisin twist 𝒪{n} is (ℤₚ, Θ = n), and cohomology is the fibre of Θ. For X smooth over W(k), the pullback of Hodge–Tate cohomology along η has a conjugate filtration with graded pieces Ωⁱ\[−i\], and Θ acts on the i-th piece by −i (Bhatt and Lurie, Section 4.7).
+
+**Paper or page:** [Absolute prismatic cohomology](https://arxiv.org/abs/2201.06120), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “Quasi-coherent complexes on WCart<sup>HT</sup> are easy to analyze: they can be identified with pairs (M, Θ), where M is a p-complete complex of abelian groups and Θ is an endomorphism of M satisfying a certain integrality condition (see Theorem 3.5.8).”
+
+**Sources:**
+
+- [B. Bhatt and J. Lurie, Absolute prismatic cohomology, preprint (2022), arXiv:2201.06120](https://arxiv.org/abs/2201.06120)
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
 
 ### A single chart turns Cartier–Witt sheaves into modules with one operator
 
@@ -43761,6 +44678,43 @@ $$”
 
 - [Zeyu Liu, On the prismatization of 𝒪K beyond the Hodge-Tate locus, preprint (2024), arXiv:2409.02051](https://arxiv.org/abs/2409.02051)
 - [B. Bhatt and J. Lurie, Absolute prismatic cohomology, preprint (2022), arXiv:2201.06120](https://arxiv.org/abs/2201.06120)
+
+### A site without coordinates shows that the q-de Rham complex does not depend on the coordinates
+
+**Remember:** Replace the derivative by the difference quotient (f(qT) − f(T))/(qT − T), which sends Tⁿ to (1 + q + … + qⁿ⁻¹)Tⁿ⁻¹; at q = 1 it is the derivative.
+
+*True by definition.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 14F40, 05A30. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let A = ℤₚ\[\[q − 1\]\] and \[n\]<sub>q</sub> = 1 + q + … + qⁿ⁻¹. Let R be a p-completely smooth ℤₚ-algebra with a framing: coordinates T₁, …, T<sub>d</sub> that give a p-completely étale map from the polynomial ring to R. On R\[\[q − 1\]\], let γ<sub>i</sub> be the automorphism that sends T<sub>i</sub> to qT<sub>i</sub>, fixes the other coordinates and is the identity modulo q − 1. The q-derivative is ∇<sub>i</sub>(f) = (γ<sub>i</sub>(f) − f)/(qT<sub>i</sub> − T<sub>i</sub>), so ∇(Tⁿ) = \[n\]<sub>q</sub>Tⁿ⁻¹ in one variable. The q-de Rham complex is the Koszul complex of the commuting operators ∇<sub>i</sub>. Modulo q − 1 it is the de Rham complex of R.
+
+**Problem.** Bhatt and Scholze: (A, (\[p\]<sub>q</sub>)) with φ(q) = qᵖ is a prism: a ring with a Frobenius lift and an invertible ideal I, complete for (p, I), with p in I + φ(I)A. Here A/\[p\]<sub>q</sub> = ℤₚ\[ζₚ\] for a primitive p-th root of unity ζₚ. The q-de Rham complex of a framed R is canonically isomorphic to the prismatic cohomology of Spf(R ⊗ ℤₚ\[ζₚ\]) over this prism. So, up to canonical quasi-isomorphism, it does not depend on the framing, as Scholze had conjectured.
+
+**How the definition helps.** Prismatic cohomology is the cohomology of a site of prisms, defined with no coordinates. So once the complex computes it, independence is free. The complex itself changes with the coordinates, since the q-derivative has no chain rule (our own remark). Smallest case: for one coordinate T, the class of Tⁿ⁻¹dT in H¹ is killed by \[n\]<sub>q</sub>, where in de Rham cohomology it is killed by n (our own computation). The work is in two comparisons with a q-crystalline site, built from q-divided powers. Theorem 16.18 identifies its cohomology with prismatic cohomology, by reduction modulo q − 1 to the crystalline comparison. Theorem 16.22 identifies it with the q-de Rham complex, by a q-analogue of the Poincaré lemma.
+
+**Paper or page:** [Prisms and prismatic cohomology](https://arxiv.org/abs/1905.08229). It says: “we construct in §16 a canonical isomorphism qΩ<sup>□<sub>R</sub></sup> ≅ RΓ\_Δ(X/A) with the q-de Rham complexes from \[Sch17\], proving \[Sch17, Conjecture 1.1\] on the independence (up to canonical quasi-isomorphism) of qΩ<sup>□<sub>R</sub></sup> from the choice of □.”
+
+**Sources:**
+
+- [B. Bhatt and P. Scholze, Prisms and prismatic cohomology, arXiv:1905.08229](https://arxiv.org/abs/1905.08229)
+
+### A vector bundle gauge over a perfect field is a pair of W(k)-lattices that agree after inverting p
+
+**Remember:** A gauge is a ladder of W(k)-modules Mⁱ in which t steps down from Mⁱ⁺¹ to Mⁱ, u steps up from Mⁱ to Mⁱ⁺¹, and a step down and a step up, in either order, compose to multiplication by p.
+
+*True by definition.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 13F35, 14D23. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** A gauge over a perfect field k of characteristic p is a quasi-coherent complex on the stack k<sup>𝒩</sup> = Spf(W\[u, t\]/(ut − p))/𝔾ₘ, where W = W(k) is the ring of Witt vectors (ℤₚ when k = 𝔽ₚ). So it is a p-complete graded complex over W\[u, t\]/(ut − p): W-complexes Mⁱ, for i in ℤ, with maps t : Mⁱ⁺¹ → Mⁱ and u : Mⁱ → Mⁱ⁺¹ such that ut = tu = p. In the ring t has degree 1 and u has degree −1, so Mⁱ sits in degree −i. The smallest example is 𝒪: Mⁱ = pⁱW for i ≥ 0 and Mⁱ = W for i ≤ 0, t is the inclusion and u is multiplication by p. The colimit along t is M<sub>t</sub>, the restriction to the open point t ≠ 0. The colimit along u is M<sub>u</sub>, the restriction to u ≠ 0.
+
+**Problem.** Restriction to the two open points is an equivalence from vector bundles on k<sup>𝒩</sup> to triples (M<sub>u</sub>, M<sub>t</sub>, Ψ): two finite free W-modules and an isomorphism Ψ from M<sub>u</sub>\[1/p\] to M<sub>t</sub>\[1/p\]. The inverse sends a triple to the gauge Mⁱ = pⁱM<sub>u</sub> ∩ M<sub>t</sub>, with t the inclusion and u multiplication by p. The line bundle 𝒪(n) is the triple (W, pⁿW), so an integer classifies the line bundles up to isomorphism.
+
+**How the definition helps.** A vector bundle on a regular scheme of dimension 2 is determined by its restriction to the complement of a closed point (purity). Here the complement of the point u = t = 0 is the union of the loci u ≠ 0 and t ≠ 0. Each is a copy of Spec W, and they meet in Spec W\[1/p\]. So a bundle is two lattices identified after p is inverted. The work is purity and a comparison: the formal stack k<sup>𝒩</sup> has the same vector bundles as Spec(W\[u, t\]/(ut − p))/𝔾ₘ. The cohomology of a smooth quasi-compact k-scheme gives a gauge in which Mⁱ is the i-th step of the Nygaard filtration. This picture is due to Fontaine and Jannsen.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [Frobenius gauges and a new theory of p-torsion sheaves in characteristic p. I](https://arxiv.org/abs/1304.3740). It says: “We have chosen cohomological indexing for the Mⁱ’s, to be consistent with the indexing for the Nygaard filtration. Thus, the behaviour of t and u is swapped: the map t decreases degree by 1, while the map u increases degree by 1.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [J.-M. Fontaine and U. Jannsen, Frobenius gauges and a new theory of p-torsion sheaves in characteristic p. I, arXiv:1304.3740](https://arxiv.org/abs/1304.3740)
 
 ### A weakly final object turns prismatic cohomology into a Čech complex
 
@@ -43800,6 +44754,25 @@ $$”
 - [Ildar Gaisin and Teruhisa Koshikawa, Relative Ainf-cohomology, arXiv:2206.07983 (2022)](https://arxiv.org/abs/2206.07983)
 - [Bhargav Bhatt, Matthew Morrow and Peter Scholze, Integral p-adic Hodge theory, Publications Mathématiques de l'IHÉS (2018)](https://doi.org/10.1007/s10240-019-00102-z)
 
+### An effective F-gauge twisted into negative weight has no cohomology, so syntomic cohomology vanishes below weight 0
+
+**Remember:** An F-gauge over k is a gauge, a ladder Mⁱ with t down, u up and ut = p, with an isomorphism from the Frobenius pullback of its u-end to its t-end.
+
+*True by definition.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 14F42, 13F35. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** An F-gauge over a perfect field k of characteristic p is a quasi-coherent complex on k<sup>Syn</sup>, the syntomification of k. Let W = W(k) be the ring of Witt vectors (ℤₚ when k = 𝔽ₚ) and φ its Frobenius. The stack k<sup>𝒩</sup> = Spf(W\[u, t\]/(ut − p))/𝔾ₘ has two open points, u ≠ 0 and t ≠ 0, and k<sup>Syn</sup> glues them by φ. A gauge, a complex on k<sup>𝒩</sup>, is a family of W-complexes Mⁱ with maps t : Mⁱ⁺¹ → Mⁱ and u : Mⁱ → Mⁱ⁺¹ such that ut = tu = p. Let M<sub>t</sub> be the p-completed colimit along t and M<sub>u</sub> that along u. An F-gauge is a gauge with an isomorphism τ from φ<sup>\*</sup>M<sub>u</sub> to M<sub>t</sub>. It is effective if t : Mⁱ → Mⁱ⁻¹ is an isomorphism for all i ≤ 0. The cohomology of a smooth quasi-compact k-scheme is an effective F-gauge, with Mⁱ the i-th Nygaard step.
+
+**Problem.** Let E be an effective F-gauge over k, and let i &gt; 0. Let E{−i} be the twist of E by the i-th power of the Breuil–Kisin line bundle 𝒪{−1}. As a gauge, it has Mʲ⁻ⁱ in place of Mʲ. Then RΓ(k<sup>Syn</sup>, E{−i}) = 0. So for a smooth k-scheme X, the syntomic cohomology RΓ(X<sup>Syn</sup>, 𝒪{−i}) is 0 for all i &gt; 0.
+
+**How the definition helps.** The ladder turns the vanishing into one map that is invertible modulo p. The cohomology of an F-gauge is the fibre of a map from M⁰ to M<sub>t</sub>: the t-maps minus the u-maps followed by φ and τ. For E{−1} the source is M<sup>−1</sup>. Since E is effective, the t-maps below index 0 are isomorphisms, so the first map is an isomorphism. Since ut = p, the u-maps below index 0 are p times the inverses of the t-maps, so the second map is divisible by p. The difference is an isomorphism modulo p, so it is an isomorphism, because all complexes are p-complete. The work is the formula for the cohomology, which comes from the gluing. For X = Spec k only weight 0 has cohomology.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “If E is effective, then RΓ(k<sup>Syn</sup>, E{−i}) = 0 for i &gt; 0. Dually, if E is anti-effective, then RΓ(k<sup>Syn</sup>, E{i}) = 0 for any i &gt; 0.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [J.-M. Fontaine and U. Jannsen, Frobenius gauges and a new theory of p-torsion sheaves in characteristic p. I, arXiv:1304.3740](https://arxiv.org/abs/1304.3740)
+
 ### Crystalline prisms make the crystalline comparison a statement about one complex
 
 **Remember:** In a crystalline prism, p generates the prism ideal.
@@ -43820,6 +44793,25 @@ $$”
 
 - [B. Bhatt and P. Scholze, Prisms and prismatic cohomology, Annals of Mathematics 196 (2022) 1135–1275](https://doi.org/10.4007/annals.2022.196.3.5)
 - [S. Li and T. Liu, Comparison of prismatic cohomology and derived de Rham cohomology, arXiv preprint 2012.14064](https://arxiv.org/abs/2012.14064)
+
+### Dividing 𝔾ₐ by its elements with divided powers gives the de Rham stack of a p-adic formal scheme, and its cohomology is de Rham cohomology
+
+**Remember:** A point of the p-adic de Rham stack in R is a point of X in R modulo its elements with divided powers, as a derived quotient.
+
+*True by definition.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 14F40, 14A20. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let V be a p-complete ring with bounded p-power torsion, such as ℤₚ or 𝔽ₚ. Let X be a smooth p-adic formal scheme over V, a space glued from formal spectra of p-complete V-algebras. The group scheme 𝔾ₐ<sup>♯</sup> has as points the elements x with all divided powers xⁿ/n!. The ring stack 𝔾ₐ<sup>dR</sup> is the cone of 𝔾ₐ<sup>♯</sup> → 𝔾ₐ, a quotient in the derived sense. For a V-algebra R in which p is nilpotent, 𝔾ₐ<sup>dR</sup>(R) is a derived ring with homotopy in degrees 0 and 1. The de Rham stack (X/V)<sup>dR</sup> sends R to the maps Spec 𝔾ₐ<sup>dR</sup>(R) → X over V. A filtered version (X/V)<sup>dR,+</sup> lies over the stack 𝔸¹/𝔾ₘ, the line with coordinate t modulo scaling.
+
+**Problem.** Let X be a smooth, quasi-compact and quasi-separated p-adic formal scheme over V, and π : (X/V)<sup>dR,+</sup> → 𝔸¹/𝔾ₘ the filtered de Rham stack. Then π<sub>\*</sub>𝒪 is a quasi-coherent complex on 𝔸¹/𝔾ₘ, that is, a filtered complex, and it is complete. It is the de Rham complex RΓ(X, Ω<sup>•</sup>) of X over V with its Hodge filtration (Theorem 2.5.6 of the notes, which only sketch the proof). Over t ≠ 0 this gives RΓ((X/V)<sup>dR</sup>, 𝒪) ≃ RΓ(X, Ω<sup>•</sup>).
+
+**How the definition helps.** The definition copies characteristic 0, where one divides by the nilpotent elements. It works because the representations of 𝔾ₐ<sup>♯</sup> are known over ℤ: they are the modules with a locally nilpotent endomorphism. Smallest example (our own check): for the p-adic affine line the stack is the quotient of the line by 𝔾ₐ<sup>♯</sup>, and the endomorphism is d/dx. So the cohomology is the p-adic completion of the complex V\[x\] → V\[x\] with differential d/dx. With étale coordinates x₁, …, xₙ, the stack is X modulo n copies of 𝔾ₐ<sup>♯</sup>, acting through the derivatives. The work is the proof that X → (X/V)<sup>dR</sup> is a cover for the flat topology, and the computation of the classifying stack of 𝔾ₐ<sup>♯</sup>.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “Passing to underlying stacks in Theorem 2.5.6, we learn that RΓ((X/V)<sup>dR</sup>, 𝒪) ≃ RΓ(X, Ω<sup>•</sup><sub>X/V</sub>).”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [V. Drinfeld, A stacky approach to crystals, arXiv:1810.11853](https://arxiv.org/abs/1810.11853)
 
 ### Décalage along ζₚ − 1 turns Hodge–Tate cohomology into twisted differential forms
 
@@ -43878,6 +44870,25 @@ $$”
 - [The Stacks Project, Tag 0F7U](https://stacks.math.columbia.edu/tag/0F7U)
 - [Bhargav Bhatt, Matthew Morrow and Peter Scholze, Integral p-adic Hodge theory, Publications Mathématiques de l'IHÉS (2018)](https://doi.org/10.1007/s10240-019-00102-z)
 
+### Every map of Cartier–Witt divisors is an isomorphism, so the prismatization of a perfect field k is Spf W(k)
+
+**Remember:** A Cartier–Witt divisor is a map α : I → W(R) from an invertible module that becomes pW(k) ⊂ W(k) over every perfect field k, that is, a₀ nilpotent and a₁ a unit.
+
+*True by definition.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 13F35, 14D23. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let R be a ring in which p is nilpotent, and W(R) its ring of p-typical Witt vectors (a₀, a₁, …). For a perfect field k of characteristic p, W(k) is the complete discrete valuation ring with uniformizer p and residue field k. A Cartier–Witt divisor on R is an invertible W(R)-module I with a linear map α : I → W(R) whose base change along each map from R to a perfect field k is the inclusion pW(k) ⊂ W(k). Equivalently, α sends each local generator of I to a Witt vector with a₀ nilpotent and a₁ a unit. The prismatization ℤₚ<sup>Δ</sup>, or Cartier–Witt stack, is the stack (a sheaf of groupoids on such rings) that sends R to these divisors.
+
+**Problem.** Every morphism of Cartier–Witt divisors on R, a linear map I → J compatible with the maps to W(R), is an isomorphism (Lemma 5.1.5). So the prismatization of a perfect field k of characteristic p is Spf W(k) (Example 5.1.9). Here a point of k<sup>Δ</sup> over R is a Cartier–Witt divisor (I, α) with a ring map from k to W(R)/I, the cone of α.
+
+**How the definition helps.** Over each perfect field k, a map I → J becomes an isomorphism of two copies of pW(k). Every closed point of Spec W(R) lies in Spec R, so by Nakayama's lemma the map is onto. A surjection of invertible modules is an isomorphism. For k<sup>Δ</sup>, the map k → W(R)/I lifts in one way to a Frobenius-compatible map W(k) → W(R). This lift is a morphism from the divisor p : W(R) → W(R) to (I, α), so the two are isomorphic. What is left is a map W(k) → R. The work is Proposition 5.1.2, which matches the two forms of the definition. Smallest case: over a perfect field k, every Cartier–Witt divisor is p : W(k) → W(k) with only the identity automorphism, so ℤₚ<sup>Δ</sup> has one point there (our own check).
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “For a p-nilpotent ring R, the category WCart(R) is a groupoid, i.e., any map (I –α→ W(R)) → (J –β→ W(R)) in WCart(R) is an isomorphism.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [B. Bhatt and J. Lurie, Absolute prismatic cohomology, preprint (2022), arXiv:2201.06120](https://arxiv.org/abs/2201.06120)
+
 ### Filtered prismatization turns the Nygaard filtration into a pushforward
 
 **Remember:** A filtration is a sheaf on 𝔸¹/𝔾ₘ, so push forward.
@@ -43899,6 +44910,25 @@ $$”
 - [M. Hauck, An arithmetic étale-crystalline comparison with coefficients in crystalline local systems, preprint (2025), arXiv:2505.03294](https://arxiv.org/abs/2505.03294)
 - [B. Bhatt and J. Lurie, Absolute prismatic cohomology, preprint (2022), arXiv:2201.06120](https://arxiv.org/abs/2201.06120)
 
+### For a quasi-regular semiperfectoid ring, the filtered prismatization is the Rees stack of the Nygaard filtration
+
+**Remember:** For a quasi-regular semiperfectoid S, S<sup>𝒩</sup> is the Rees stack of Filⁱ = {x : φ(x) ∈ Iⁱ}: put Filⁱ in degree −i and divide the formal spectrum by 𝔾ₘ.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 14D23, 14G45. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let S be a quasi-regular semiperfectoid ring: a p-complete ring with a map from a perfectoid ring and surjective Frobenius modulo p, under a condition on its cotangent complex. Example: a perfectoid ring modulo a regular sequence. Its prism (Δ<sub>S</sub>, I) is the initial ring with a Frobenius lift φ and an invertible ideal I, complete for (p, I), with a map from S to Δ<sub>S</sub>/I. The Nygaard filtration is Filⁱ Δ<sub>S</sub> = {x : φ(x) ∈ Iⁱ}. Its Rees algebra is ⊕ Filⁱ Δ<sub>S</sub> · t<sup>−i</sup> inside Δ<sub>S</sub>\[t, t<sup>−1</sup>\], with t in degree 1. The Rees stack is the formal spectrum of this ring divided by the 𝔾ₘ-action of the grading. Smallest case: for a perfect field k, Δ = W(k), I = (p), Filⁱ = pⁱW(k), and the Rees algebra is W(k)\[u, t\]/(ut − p) with u = p·t<sup>−1</sup>.
+
+**Problem.** For every quasi-regular semiperfectoid ring S, the Nygaard filtered prismatization S<sup>𝒩</sup>, a stack defined with module schemes over the Witt vectors, is isomorphic to the Rees stack of the Nygaard filtration over 𝔸¹/𝔾ₘ. Only one such isomorphism restricts over the open point 𝔾ₘ/𝔾ₘ to the isomorphism S<sup>Δ</sup> ≅ Spf(Δ<sub>S</sub>) (Corollary 5.5.11). The notes sketch the proof; details are to appear in work of Bhatt and Lurie.
+
+**How the definition helps.** The theorem replaces module schemes by a graded ring, so a gauge on S, a quasi-coherent complex on S<sup>𝒩</sup>, is a filtered complex over the Nygaard filtration (Remark 5.5.4). The work is in the proof. The Nygaard-filtered prismatic cohomology of S gives a map from S<sup>𝒩</sup> to the Rees stack. It is an isomorphism on each of three strata: t ≠ 0, then t = 0 and u ≠ 0, then u = t = 0. There both sides are the prismatization, the Hodge–Tate stack and the Hodge stack. So one stack passes from prismatic cohomology at t ≠ 0 to the Nygaard graded pieces at t = 0.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “For any qrsp ring R, there is a natural isomorphism c<sub>R</sub> : R<sup>𝒩</sup> ≃ ℛ(Fil<sup>•</sup><sub>𝒩</sub> Δ<sub>R</sub>) of stacks over 𝔸¹/𝔾ₘ (via the Rees map), uniquely determined by the requirement that it restricts over 𝔾ₘ/𝔾ₘ ⊂ 𝔸¹/𝔾ₘ to the isomorphism R<sup>Δ</sup> ≃ Spf(Δ<sub>R</sub>) from Theorem 5.5.7.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [V. Drinfeld, Prismatization, preprint (2020), arXiv:2005.04746](https://arxiv.org/abs/2005.04746)
+
 ### Frobenius perfection is universal
 
 **Remember:** First invert Frobenius, then complete so maps still land in prisms.
@@ -43918,6 +44948,25 @@ $$”
 - [Galois representations, (φ, Γ)-modules and prismatic F-crystals](https://arxiv.org/abs/2104.12105v4)
 - [Bhargav Bhatt and Peter Scholze, Prisms and Prismatic Cohomology (2022)](https://doi.org/10.4007/annals.2022.196.3.5)
 
+### Gluing the two open points of the filtered prismatization by Frobenius gives a stack whose structure sheaf computes p-adic étale cohomology
+
+**Remember:** k<sup>Syn</sup> is k<sup>𝒩</sup> with its two open copies of Spf W(k), t ≠ 0 and u ≠ 0, glued by Frobenius, so a sheaf on k<sup>Syn</sup> is a gauge whose two ends are identified up to Frobenius.
+
+*True by definition.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 14F20, 14D23. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** The syntomification X<sup>Syn</sup> of a smooth scheme X over a perfect field k of characteristic p is a stack glued from the filtered prismatization X<sup>𝒩</sup>. For X = Spec k, k<sup>𝒩</sup> = Spf(W\[u, t\]/(ut − p))/𝔾ₘ, where W = W(k) is the ring of Witt vectors (ℤₚ when k = 𝔽ₚ). It has two open points, u ≠ 0 and t ≠ 0, each a copy of Spf W. The stack k<sup>Syn</sup> is the pushout that identifies them: by a W-linear map on u ≠ 0, and by a map over the inverse of the Frobenius of W on t ≠ 0. In general X<sup>𝒩</sup> has two open copies of the prismatization X<sup>Δ</sup>, and X<sup>Syn</sup> identifies them. So k<sup>Syn</sup> has two points: the open point Spf W and a closed point B𝔾ₘ over k. It is a stack over ℤₚ, not over W.
+
+**Problem.** Let X be a smooth k-scheme, and let φ be the map that the Frobenius of X gives on prismatic cohomology RΓ(X<sup>Δ</sup>, 𝒪). Then RΓ(X<sup>Syn</sup>, 𝒪) is the fibre of φ − 1 on prismatic cohomology. This fibre is RΓ(X, ℤₚ), the p-adic étale cohomology of X.
+
+**How the definition helps.** A sheaf on the pushout is a sheaf on X<sup>𝒩</sup> with an identification of its two restrictions to X<sup>Δ</sup>. So the sections on X<sup>Syn</sup> are the fibre of the difference of the two restriction maps. For 𝒪, the sections on X<sup>𝒩</sup> are Fil⁰ of the Nygaard filtration, which is all of prismatic cohomology up to a Frobenius twist. The two restrictions become φ and the identity. Modulo p, prismatic cohomology becomes de Rham cohomology, and φ kills the forms of positive degree. So the fibre of φ − 1 becomes the fibre of f ↦ fᵖ − f on 𝒪, which is 𝔽ₚ by the Artin–Schreier sequence. The notes only sketch this last step. For X = Spec 𝔽ₚ, φ − 1 is zero on ℤₚ, so the cohomology is ℤₚ in degrees 0 and 1, like that of a circle.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “The stack X<sup>𝒩</sup> contains two open substacks isomorphic to X<sup>Δ</sup> as in Remark 3.4.2. Write X<sup>Syn</sup> for the result of glueing these two open substacks together, i.e., we have a pushout square … where all maps are étale (and even local isomorphisms).”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [V. Drinfeld, Prismatization, arXiv:2005.04746](https://arxiv.org/abs/2005.04746)
+
 ### Hodge–Tate crystals over p-adic integers have cohomology in degrees 0 and 1
 
 **Remember:** One operator θ, so cohomology is the two-term complex of θ.
@@ -43935,6 +44984,24 @@ $$”
 **Sources:**
 
 - [H. Gao, Y. Min and Y. Wang, Hodge–Tate prismatic crystals and Sen theory, preprint (2023), arXiv:2311.07024](https://arxiv.org/abs/2311.07024)
+
+### Inverting I and taking Frobenius fixed points in prismatic cohomology gives the étale cohomology of the generic fibre
+
+**Remember:** Over a perfect prism, reduce modulo pⁿ, invert I and keep the fixed points of φ: on the tilt of a perfectoid ring, φ − 1 is the Artin–Schreier map x ↦ xᵖ − x.
+
+*Makes the theorem clean to state or prove.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 14F20, 14G45. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** A prism (A, I) is a ring A with a lift φ of the Frobenius of A/p (more exactly, a δ-ring) and an invertible ideal I, such that A is complete for the ideal (p, I) and p lies in I + φ(I)A. It is perfect if φ is bijective. Then I = (d) is principal, R = A/I is a perfectoid ring. For a p-adic formal scheme X over R, prismatic cohomology RΓ<sub>Δ</sub>(X/A) is the cohomology of the sheaf (B, J) ↦ B on prisms over (A, I) with a map Spf(B/J) → X. The generic fibre X<sub>η</sub> is the adic space over R\[1/p\] attached to X. The fixed points of φ on a complex M are the fibre of φ − 1: M → M.
+
+**Problem.** Bhatt and Scholze: let (A, (d)) be a perfect prism, R = A/d, and X a smooth p-adic formal scheme over R. For every n ≥ 0, the étale cohomology RΓ(X<sub>η</sub>, ℤ/pⁿ) is canonically isomorphic to the fixed points of φ on RΓ<sub>Δ</sub>(X/A)\[1/d\]/pⁿ, as commutative algebras in the derived category of ℤ/pⁿ-modules.
+
+**How the definition helps.** So the operation is: reduce modulo pⁿ, invert I, take the fixed points of φ. Smallest case: R = 𝒪<sub>C</sub>, the integers of a complete algebraically closed extension C of ℚₚ, and X = Spf(R). Then RΓ<sub>Δ</sub>(X/A) = A. Take n = 1: the ring A\[1/d\]/p is the tilt C♭, an algebraically closed field. On it φ − 1 is x ↦ xᵖ − x. Its kernel is 𝔽ₚ, and it is onto because C♭ is algebraically closed. So the answer is 𝔽ₚ in degree 0, the cohomology of the point Spec C (our own check). In general, for a perfectoid ring S over R, prismatic cohomology is W(S♭), the Witt vectors of the tilt. Artin–Schreier–Witt theory gives the étale cohomology of Spec S♭\[1/d\], and tilting identifies it with that of Spec S\[1/p\]. The work is the reduction to perfectoid rings: both sides are sheaves for the arc topology, in which every ring is locally perfectoid.
+
+**Paper or page:** [Prisms and prismatic cohomology](https://arxiv.org/abs/1905.08229). It says: “For any n ≥ 0, there is a canonical isomorphism RΓ\_ét(X\_η, ℤ/pⁿℤ) ≅ (RΓ\_Δ(X/A)/pⁿ\[1/I\])<sup>φ=1</sup> of commutative algebras in D(ℤ/pⁿ).”
+
+**Sources:**
+
+- [B. Bhatt and P. Scholze, Prisms and prismatic cohomology, arXiv:1905.08229](https://arxiv.org/abs/1905.08229)
 
 ### Laurent F-crystals are étale ℤₚ-local systems on the generic fibre
 
@@ -43972,6 +45039,24 @@ $$”
 
 - [N. Imai, H. Kato and A. Youcis, An integral analogue of Fontaine's crystalline functor, preprint (2025), arXiv:2504.16282](https://arxiv.org/abs/2504.16282)
 
+### Modulo I, the cohomology sheaves of prismatic cohomology are differential forms with a Breuil–Kisin twist
+
+**Remember:** Reduce prismatic cohomology modulo I: its i-th cohomology sheaf is Ωⁱ twisted −i times by I/I², and the Bockstein map of I plays the part of d.
+
+*Makes the theorem clean to state or prove.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 14F40. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let (A, I) be a bounded prism: a ring A with a Frobenius lift φ and an invertible ideal I, complete for (p, I), with p in I + φ(I)A and bounded p-power torsion in A/I. Let X be a smooth p-adic formal scheme over A/I. Its prismatic cohomology, the cohomology of the sheaf (B, J) ↦ B on prisms over (A, I) with a map Spf(B/J) → X, localizes to a complex Δ of sheaves on the étale site of X. Hodge–Tate cohomology Δ̄ is the derived reduction of Δ modulo I. For an A/I-module M, the Breuil–Kisin twist M{i} is M tensored with the i-th tensor power of I/I². The extensions of Iⁱ/Iⁱ⁺¹ by Iⁱ⁺¹/Iⁱ⁺² give Bockstein maps β from Hⁱ(Δ̄){i} to Hⁱ⁺¹(Δ̄){i+1}. The comparison map sends a form f·dg to f·β(g).
+
+**Problem.** Bhatt and Scholze: for every bounded prism (A, I) and every smooth p-adic formal scheme X over A/I, the comparison maps from Ωⁱ, the sheaf of differential i-forms of X over A/I, to Hⁱ(Δ̄){i} are isomorphisms for all i. So Hⁱ(Δ̄) ≅ Ωⁱ{−i}, and Δ̄ is a perfect complex.
+
+**How the definition helps.** The twist and the Bockstein map make the statement possible without coordinates. The groups Hⁱ(Δ̄){i} with β form a commutative differential graded algebra, so the universal property of the de Rham complex gives the map. The operation is reduction modulo I, and it passes from prismatic cohomology to Hodge cohomology. Smallest cases: for X = Spf(A/I), Δ̄ is A/I; for the affine line, H⁰ is 𝒪, H¹ is Ω¹{−1}, and the rest is 0. The work is to prove that the map is an isomorphism. For I = (p), the crystalline comparison and the Cartier isomorphism give it (Corollary 5.5). A general prism is reduced to that case through a map from the universal oriented prism to a crystalline prism.
+
+**Paper or page:** [Prisms and prismatic cohomology](https://arxiv.org/abs/1905.08229). It says: “The Hodge-Tate comparison maps Ωⁱ<sub>X/(A/I)</sub> → Hⁱ(Δ̄<sub>X/A</sub>){i} of sheaves on X\_ét from Construction 4.9 are isomorphisms.”
+
+**Sources:**
+
+- [B. Bhatt and P. Scholze, Prisms and prismatic cohomology, arXiv:1905.08229](https://arxiv.org/abs/1905.08229)
+
 ### One Ainf-cohomology shows étale torsion is at most crystalline torsion
 
 **Remember:** One décalage complex specializes to both étale and crystalline cohomology.
@@ -43991,6 +45076,43 @@ $$”
 - [Bhargav Bhatt, Matthew Morrow and Peter Scholze, Integral p-adic Hodge theory, Publications Mathématiques de l'IHÉS (2018)](https://doi.org/10.1007/s10240-019-00102-z)
 - [Bounding crystalline torsion from étale torsion, arXiv:2506.13543 (2025)](https://arxiv.org/abs/2506.13543)
 
+### Over a crystalline prism the Hodge–Tate comparison is the Cartier isomorphism
+
+**Remember:** When I = (p), the pullback of prismatic cohomology along the Frobenius of A is crystalline cohomology: prismatic cohomology is crystalline cohomology with one Frobenius taken off.
+
+*True by definition.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 14G17. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** A crystalline prism is a pair (A, (p)), where A is a p-complete ring without p-torsion with a ring map φ: A → A that lifts the Frobenius of A/p. Example: A = ℤₚ with φ the identity. For a smooth A/p-algebra S, prismatic cohomology RΓ<sub>Δ</sub>(S/A) is the cohomology of the sheaf B ↦ B on the prisms (B, pB) over A with a map S → B/p. The crystalline comparison of Bhatt and Scholze says that the completed pullback of RΓ<sub>Δ</sub>(S/A) along φ is the crystalline cohomology of S over A, compatibly with Frobenius. So the operation is: take I = (p), then pull back along φ.
+
+**Problem.** Let (A, (p)) be a crystalline prism and S a smooth A/p-algebra. Then for every i, the i-th cohomology of the derived reduction of RΓ<sub>Δ</sub>(S/A) modulo p is Ωⁱ{−i}, where Ωⁱ is the module of differential i-forms of S over A/p. Here the twist is trivial, since p generates the ideal. This is the Hodge–Tate comparison for I = (p).
+
+**How the definition helps.** With the crystalline comparison the proof is short. Étale localization and base change reduce it to A = ℤₚ and S = 𝔽ₚ\[x₁, …, xₙ\]. There φ is the identity, so the prismatic cohomology of S is its crystalline cohomology, the p-completed de Rham complex of ℤₚ\[x₁, …, xₙ\]. Modulo p this is the de Rham complex of S. The Cartier isomorphism says that its i-th cohomology is Ωⁱ of S. For n = 1, the complex 𝔽ₚ\[x\] → 𝔽ₚ\[x\]dx has H⁰ = 𝔽ₚ\[xᵖ\], and H¹ is spanned over 𝔽ₚ\[xᵖ\] by xᵖ⁻¹dx; both are free of rank 1 over 𝔽ₚ\[xᵖ\] ≅ S (our own computation). The work is the crystalline comparison. Its key input: in a δ-ring without p-torsion, freely adjoining φ(f)/p gives the divided power envelope of (f), when f is a nonzerodivisor modulo p (Corollary 2.39).
+
+**Paper or page:** [Prisms and prismatic cohomology](https://arxiv.org/abs/1905.08229). It says: “For any smooth A/p-algebra S, the comparison map from Theorem 4.11 yields an isomorphism Hⁱ(Δ̄<sub>S/A</sub>) ≅ Ωⁱ<sub>S/(A/p)</sub>{−i}.”
+
+**Sources:**
+
+- [B. Bhatt and P. Scholze, Prisms and prismatic cohomology, arXiv:1905.08229](https://arxiv.org/abs/1905.08229)
+
+### Over a perfect field the prismatization comes from the ring stack W/p, and its Frobenius pullback gives crystalline cohomology
+
+**Remember:** A point of the prismatization X<sup>Δ</sup> with values in R is a map from Spec(W(R)/p) to X, so the prismatization of Spec k is Spf W(k).
+
+*True by definition.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 13F35, 14A20. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let k be a perfect field of characteristic p and W = W(k) its ring of Witt vectors (ℤₚ when k = 𝔽ₚ): the complete discrete valuation ring with uniformizer p and residue field k. The prismatization X<sup>Δ</sup> of a smooth k-scheme X is a stack, a functor to groupoids on the W-algebras R in which p is nilpotent. Its value on R is the space of maps of k-schemes from Spec(W(R)/p) to X. Here W(R)/p is the cone of p on the Witt vectors of R, a ring up to homotopy. It is a k-algebra because W(k)/p = k. The prismatic cohomology of X is the cohomology of 𝒪 on X<sup>Δ</sup>. For X = Spec k the stack is Spf W, and the prismatic cohomology is W.
+
+**Problem.** Let X be smooth over k, and φ the Frobenius of W. The pullback of X<sup>Δ</sup> along φ is the crystallization of X: the stack of maps from Spec 𝔾ₐ<sup>dR</sup>(R) to X, where 𝔾ₐ<sup>dR</sup> is the ring stack of de Rham cohomology. So φ<sup>\*</sup> of prismatic cohomology is the cohomology of the crystallization, and its reduction modulo p is the de Rham cohomology of X. The notes take the cohomology of the crystallization as their definition of crystalline cohomology. They state without proof that it agrees with the usual one.
+
+**How the definition helps.** The comparison is an isomorphism of ring stacks, which carries over to the stacks of maps into X. The notes prove that 𝔾ₐ<sup>dR</sup>, the cone of 𝔾ₐ<sup>♯</sup> → 𝔾ₐ, is W/p with scalars acting through the Witt vector Frobenius F. Here 𝔾ₐ<sup>♯</sup> is the divided power envelope of 0 in 𝔾ₐ. The work is the exact sequence 0 → 𝔾ₐ<sup>♯</sup> → W → W → 0 of flat sheaves, whose second map is F. The reduction of X<sup>Δ</sup> modulo p is the Hodge–Tate stack, a gerbe over X. It gives prismatic cohomology modulo p an increasing filtration with graded pieces RΓ(X, Ωⁱ)\[−i\], with no Frobenius twist.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “The ring stack 𝔾ₐ<sup>Δ</sup> := W/p can be regarded as a k-algebra stack on p-nilpotent W-algebras: the canonical map W(k)/p → k is an isomorphism as k is perfect. … We refer to X<sup>Δ</sup> as the prismatization of X, and write RΓ<sub>Δ</sub>(X/W) := RΓ(X<sup>Δ</sup>, 𝒪) for its prismatic cohomology.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [V. Drinfeld, Prismatization, arXiv:2005.04746](https://arxiv.org/abs/2005.04746)
+
 ### Overconvergence gives the affine line primitives
 
 **Remember:** Extra radius absorbs the denominators from integration.
@@ -44008,6 +45130,24 @@ $$”
 **Sources:**
 
 - [Paul Monsky and Gerard Washnitzer, Formal Cohomology I (1968)](https://doi.org/10.2307/1970571)
+
+### Prismatic cohomology is one complex with a Frobenius, and the Frobenius is an isomorphism once I is inverted
+
+**Remember:** Probe X with all prisms (B, IB) over (A, I) that carry a map Spf(B/IB) → X, and take the cohomology of the sheaf (B, IB) ↦ B.
+
+*Makes the theorem clean to state or prove.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 14G45. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Fix a prime p. A prism (A, I) is a ring A with a lift φ of the Frobenius of A/p (more exactly, a δ-ring) and an invertible ideal I, such that A is complete for the ideal (p, I) and p lies in I + φ(I)A. It is bounded if one power of p kills the p-power torsion of A/I. Let (A, I) be a bounded prism and X a smooth p-adic formal scheme over A/I. The prismatic site of X over A consists of the prisms (B, J) over (A, I) with a map Spf(B/J) → X over Spf(A/I); then J = IB. Its covers are the faithfully flat maps. Prismatic cohomology RΓ<sub>Δ</sub>(X/A) is the cohomology of the sheaf (B, J) ↦ B. The Frobenius lifts of the rings B give it a φ-linear endomorphism φ.
+
+**Problem.** Bhatt and Scholze: RΓ<sub>Δ</sub>(X/A) is a commutative algebra in the derived category of A-modules. The A-linear map φ<sub>A</sub><sup>\*</sup>RΓ<sub>Δ</sub>(X/A) → RΓ<sub>Δ</sub>(X/A) given by φ becomes an isomorphism after I is inverted. If X is proper, RΓ<sub>Δ</sub>(X/A) is a perfect complex of A-modules.
+
+**How the definition helps.** The definition uses no coordinates and no lift of X. So the product, the Frobenius and the functoriality in X and in the prism come with it. Four operations give the classical theories. Reduce modulo I: Hodge–Tate cohomology, whose cohomology sheaves are differential forms. Pull back along φ of A, then reduce modulo I: de Rham cohomology of X over A/I. If I = (p), pull back along φ: crystalline cohomology. If φ is bijective, reduce modulo pⁿ, invert I and take the fixed points of φ: étale cohomology of the generic fibre with coefficients ℤ/pⁿ. Smallest case: for X = Spf(A/I), the prism (A, I) is a final object of the site, so the answer is A (our own check). The work is the Hodge–Tate comparison. It gives perfectness modulo I for proper X, and completeness lifts it to A.
+
+**Paper or page:** [Prisms and prismatic cohomology](https://arxiv.org/abs/1905.08229). It says: “The linearization φ<sub>A</sub><sup>\*RΓ\_Δ</sup>(X/A) → RΓ\_Δ(X/A) of φ becomes an isomorphism after inverting I.”
+
+**Sources:**
+
+- [B. Bhatt and P. Scholze, Prisms and prismatic cohomology, arXiv:1905.08229](https://arxiv.org/abs/1905.08229)
 
 ### Prismatic cohomology preserves derived pushouts
 
@@ -44105,6 +45245,268 @@ $$”
 
 - [Logan Hyslop, Special Values without Semi-Simplicity Via K-Theory, arXiv:2404.18367 (2025)](https://arxiv.org/abs/2404.18367)
 
+### Syntomic cohomology of a perfectoid ring is Tate-twisted étale cohomology of its generic fibre, and in weight 1 it is the cohomology of the multiplicative group of any p-complete ring
+
+**Remember:** ℤₚ(n) is the part of the n-th Nygaard step of n times twisted prismatic cohomology on which the Frobenius divided by the n-th power of the ideal agrees with the inclusion.
+
+*Makes the theorem clean to state or prove.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 14F42, 19E15. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** A prism (B, J) is a ring B with a Frobenius lift φ and an invertible ideal J, complete for (p, J), with p in J + φ(J)B. Its Breuil–Kisin twist B{1} is an invertible B-module, equal to J/J² modulo J. Let R be a p-complete ring. The absolute prismatic complex Δ<sub>R</sub>{n} is the cohomology of the sheaf (B, J) ↦ B{n} on all prisms with a map R → B/J. The n-th step Filⁿ of its Nygaard filtration consists, roughly, of the classes x with φ(x) divisible by Jⁿ. This gives a divided Frobenius φ{n}: Filⁿ Δ<sub>R</sub>{n} → Δ<sub>R</sub>{n}. The syntomic complex ℤₚ(n)(R) is the fibre of φ{n} − ι, where ι is the inclusion of Filⁿ.
+
+**Problem.** Bhatt and Scholze: for a perfectoid ring R and n ≥ 1, ℤₚ(n)(R) is the étale cohomology of Spec R\[1/p\] with coefficients in the Tate twist ℤₚ(n). Bhatt and Lurie: for every p-complete commutative ring R, a first Chern class map identifies the derived p-completion of RΓ(Spec R, 𝔾ₘ)\[−1\], the étale cohomology of the multiplicative group shifted by one degree, with ℤₚ(1)(R).
+
+**How the definition helps.** The definition by a divided Frobenius makes both statements possible for every p-complete ring, in mixed characteristic too. In motivic cohomology the complex of weight 1 is 𝔾ₘ shifted by one, so syntomic cohomology behaves as p-adic étale motivic cohomology, with the Breuil–Kisin twist in the part of the Tate twist. Smallest cases: for R the integers of a complete algebraically closed extension of ℚₚ, ℤₚ(n)(R) is ℤₚ(n) in degree 0. For R = ℤₚ with p odd, the units ℤₚ<sup>×</sup> are the only étale cohomology of 𝔾ₘ, and their p-completion is 1 + pℤₚ. So ℤₚ(1)(ℤₚ) is 1 + pℤₚ in degree 1 (our own check). The work for weight 1 is the reduction to characteristic p and to crystalline cohomology.
+
+**Paper or page:** [Absolute prismatic cohomology](https://arxiv.org/abs/2201.06120). It says: “Let R be a p-complete animated commutative ring. Then the morphism ĉ₁<sup>syn</sup> : RΓ\_ét(Spec(R), 𝔾<sub>m</sub>)<sup>∧</sup>\[−1\] → RΓ<sub>syn</sub>(Spf(R), ℤ<sub>p</sub>(1)) is an isomorphism (in the derived ∞-category D̂(ℤ<sub>p</sub>)).”
+
+**Sources:**
+
+- [B. Bhatt and J. Lurie, Absolute prismatic cohomology, arXiv:2201.06120](https://arxiv.org/abs/2201.06120)
+- [B. Bhatt and P. Scholze, Prisms and prismatic cohomology, arXiv:1905.08229](https://arxiv.org/abs/1905.08229)
+
+### Tate twists of ℂₚ split p-adic étale cohomology into Hodge groups, so the Galois action knows the Hodge numbers
+
+**Remember:** Tensor the étale Hⁿ with ℂₚ: it becomes the sum of the Hodge groups H<sup>n−i</sup>(X, Ωⁱ), and the Galois group acts on the i-th one through the −i-th power of the cyclotomic character.
+
+*Makes the theorem clean to state or prove.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 11F80, 14G20. arXiv math.NT, math.AG. Level 4: research.
+
+**Definition.** Let K be a finite extension of ℚₚ, G its absolute Galois group, and ℂₚ the completion of an algebraic closure of K, on which G acts. The cyclotomic character χ sends g in G to the p-adic unit χ(g) such that g raises every root of unity of p-power order to the power χ(g). The Tate twist ℂₚ(i) is ℂₚ with the action g·z = χ(g)ⁱg(z). A finite-dimensional ℂₚ-vector space with a semilinear action of G is Hodge–Tate if it is a direct sum of twists ℂₚ(i). A representation V of G over ℚₚ is Hodge–Tate if V ⊗ ℂₚ is.
+
+**Problem.** Faltings, as Tate conjectured: let X be a smooth proper variety over K. For every n there is an isomorphism, compatible with G, from the étale cohomology Hⁿ of X over the algebraic closure with coefficients ℚₚ, tensored with ℂₚ, to the direct sum over i of H<sup>n−i</sup>(X, Ωⁱ) ⊗ ℂₚ(−i), with the tensor product over K. So the étale cohomology is Hodge–Tate, and the number of summands ℂₚ(−i) is the Hodge number dim H<sup>n−i</sup>(X, Ωⁱ).
+
+**How the definition helps.** The twists make the theorem statable, and a theorem of Tate makes the decomposition unique: the elements of ℂₚ(i) fixed by G are K for i = 0 and 0 for i ≠ 0. So the fixed vectors of Hⁿ ⊗ ℂₚ(i) are H<sup>n−i</sup>(X, Ωⁱ) (our own deduction), and the Galois representation alone gives the Hodge numbers. Smallest case: X = ℙ¹, n = 2. The étale H² is ℚₚ(−1), and the Hodge side is H¹(ℙ¹, Ω¹) ⊗ ℂₚ(−1). For an elliptic curve E, H¹ ⊗ ℂₚ is the sum of H¹(E, 𝒪) ⊗ ℂₚ and H⁰(E, Ω¹) ⊗ ℂₚ(−1). This bridges étale and Hodge cohomology; over the prism Ainf it matches reduction modulo the ideal of the prism, the Hodge–Tate comparison (our own remark). The work is the comparison map, which Faltings built with almost étale extensions.
+
+**Wikipedia:** [P-adic Hodge theory](https://en.wikipedia.org/wiki/P-adic_Hodge_theory), [Hodge–Tate module](https://en.wikipedia.org/wiki/Hodge%E2%80%93Tate_module). It says: “In the mid sixties, Tate conjectured that a similar isomorphism should hold for proper smooth schemes X over K between algebraic de Rham cohomology and p-adic étale cohomology (the Hodge–Tate conjecture, also called C<sub>HT</sub>).”
+
+**Sources:**
+
+- [G. Faltings, p-adic Hodge theory, Journal of the American Mathematical Society 1 (1988), 255–299](https://doi.org/10.2307/1990970)
+
+### The Breuil–Kisin twist descends to the syntomification as an F-gauge of Hodge–Tate weight −1
+
+**Remember:** The Hodge–Tate weights of a gauge are the degrees in its pullback to X × B𝔾ₘ; in these notes Ωⁱ has weight i, 𝒪{n} has weight −n, and 𝒪{1} realizes to ℤₚ(1).
+
+*True by definition. Confidence: medium.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 11F80, 14D23. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let X be a bounded p-adic formal scheme and X<sup>𝒩</sup> its Nygaard filtered prismatization, a stack with a Rees map t to 𝔸¹/𝔾ₘ. A gauge is a quasi-coherent complex E on X<sup>𝒩</sup>. There is a map ι : X × B𝔾ₘ → X<sup>𝒩</sup>, where B𝔾ₘ is the classifying stack of 𝔾ₘ. A sheaf on X × B𝔾ₘ is a graded sheaf on X, so ι<sup>\*</sup>E is a sum of pieces M<sub>i</sub>. The Hodge–Tate weights of E are the i with M<sub>i</sub> ≠ 0; an F-gauge has the weights of its gauge. The Breuil–Kisin twist is a line bundle 𝒪{1} on ℤₚ<sup>Δ</sup> with F<sup>\*</sup>𝒪{1} ≅ ℐ<sup>−1</sup> ⊗ 𝒪{1}, where F is the Frobenius and ℐ the ideal of the Hodge–Tate divisor. On ℤₚ<sup>𝒩</sup> it is π<sup>\*</sup>𝒪{1} ⊗ t<sup>\*</sup>𝒪(−1), for the structure map π to ℤₚ<sup>Δ</sup>.
+
+**Problem.** The restrictions j<sub>dR</sub><sup>\*</sup>𝒪{1} and j<sub>HT</sub><sup>\*</sup>𝒪{1} to the two open copies of ℤₚ<sup>Δ</sup> in ℤₚ<sup>𝒩</sup> are naturally isomorphic. So 𝒪{1} descends to the syntomification ℤₚ<sup>Syn</sup>, which glues the two copies: it is an F-gauge (Example 6.1.8). In the sign convention of the notes its Hodge–Tate weight is −1. The notes state without proof that its étale realization is ℤₚ(1) (Theorem 1.3.1, Example 6.3.3).
+
+**How the definition helps.** Along j<sub>dR</sub>, π is the identity and t is invertible, so the restriction is 𝒪{1}. Along j<sub>HT</sub>, π is F and t<sup>\*</sup>𝒪(−1) becomes ℐ, so the restriction is F<sup>\*</sup>𝒪{1} ⊗ ℐ ≅ 𝒪{1}. The work is 𝒪{1} on ℤₚ<sup>Δ</sup>. The sign is our own reading of the notes' examples: twisting by 𝒪{−1} raises weights by 1 (Lemma 6.5.17), and 𝒪{i} has weights at most −(p + 1) for i &gt; p (Example 6.5.13). For a smooth map f : Y → X of relative dimension d, the notes say that Rf<sub>\*</sub>𝒪 has Rf<sub>\*</sub>Ωⁱ\[−i\] in weight i, so its weights lie in {0, …, d} (Remark 5.3.14). Smallest case, computed in the notes assuming later facts: H¹(ℤₚ<sup>Syn</sup>, 𝒪{1}) is the p-adic completion of ℤₚ<sup>×</sup> (Example 1.3.2).
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “In particular, given a gauge E ∈ D<sub>qc</sub>(X<sup>𝒩</sup>), the pullback ι<sup>\*</sup>E can be regarded as a graded quasi-coherent complex ⊕<sub>i</sub> M<sub>i</sub> on X. The set {i ∈ ℤ \| M<sub>i</sub> ≠ 0} is called the set of Hodge–Tate weights of E.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [V. Drinfeld, Prismatization, preprint (2020), arXiv:2005.04746](https://arxiv.org/abs/2005.04746)
+
+### The Breuil–Kisin twist of a prism is a limit of products of Frobenius pullbacks of its ideal, so it is I/I² modulo I and one pullback divides it by I
+
+**Remember:** A{1} behaves like the infinite tensor product of I with all its pullbacks along powers of φ: modulo I it is I/I², and one more pullback along φ removes the first factor I.
+
+*Makes the theorem clean to state or prove.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 13F35, 14G45. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** A prism (A, I) is a ring A with a lift φ of the Frobenius of A/p (more exactly, a δ-ring) and an invertible ideal I, such that A is complete for the ideal (p, I) and p lies in I + φ(I)A. It is transversal if A/I has no p-torsion. For a transversal prism, let I<sub>r</sub> be the product of the ideals I, φ(I)A, …, φʳ⁻¹(I)A. The Breuil–Kisin twist A{1} of Bhatt and Lurie is the inverse limit of the modules I<sub>r</sub>/I<sub>r</sub>² for r ≥ 1. The map from level r + 1 to level r is the natural map divided by p. For any prism, A{1} is the base change of A₀{1} along any map from a transversal prism (A₀, I₀).
+
+**Problem.** Bhatt and Lurie: for every prism (A, I), A{1} is an invertible A-module, functorial in the prism. There are canonical isomorphisms A{1}/IA{1} ≅ I/I² and φ<sup>\*</sup>A{1} ≅ I⁻¹ ⊗ A{1}. So A{1} is trivial exactly when I is principal. The inverse A{−1} is the relative prismatic cohomology group H² of the projective line over A.
+
+**How the definition helps.** Heuristically (Bhatt and Lurie), A{1} is the infinite tensor product of I and all its pullbacks along powers of φ. A pullback along φ moves every factor one place, so the first factor I is lost: this is φ<sup>\*</sup>A{1} ≅ I⁻¹ ⊗ A{1}. In the limit, modulo I<sub>r</sub> the ideal φʳ(I)A is generated by p (Lemma 2.2.8), and the division by p in the transition maps removes it. So modulo I only I/I² remains (our own reading). So the Hodge–Tate twist I/I² lifts to A, with a Frobenius. Smallest case: a crystalline prism (A, (p)), such as (ℤₚ, (p)). It is not transversal. But q ↦ 1 maps the q-de Rham prism to it, and the q-de Rham generator gives a generator e of A{1} with φ(e) = e/p (Example 2.6.4). The work is the divisibility by p and the extension to all prisms.
+
+**Paper or page:** [Absolute prismatic cohomology](https://arxiv.org/abs/2201.06120). It says: “Let (A, I) be a transversal prism. We let A{1} denote the inverse limit of the diagram of surjections ⋯ ↠ I₄/I₄² ↠ I₃/I₃² ↠ I₂/I₂² ↠ I/I², where the transition maps are given by division by p (Corollary 2.2.10).”
+
+**Sources:**
+
+- [B. Bhatt and J. Lurie, Absolute prismatic cohomology, arXiv:2201.06120](https://arxiv.org/abs/2201.06120)
+
+### The choice of prism selects the classical theory, and base change of the prism joins the theories
+
+**Remember:** Crystalline prism: I = (p); perfect prism: Ainf with the kernel of θ; Breuil–Kisin prism: W(k)\[\[u\]\] with the kernel of u ↦ π; q-de Rham prism: ℤₚ\[\[q − 1\]\] with I = (1 + q + … + qᵖ⁻¹).
+
+*Makes the theorem clean to state or prove.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 14G45. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** A prism (A, I) is a ring A with a Frobenius lift φ and an invertible ideal I, complete for (p, I), with p in I + φ(I)A. (1) Crystalline: A has no p-torsion and I = (p). (2) Perfect: φ is bijective; these are the pairs (Ainf(R), ker θ) for perfectoid rings R, with θ Fontaine's map from the Witt vectors of the tilt onto R. (3) Breuil–Kisin: A = W(k)\[\[u\]\] with φ(u) = uᵖ, and I the kernel of the map u ↦ π onto 𝒪<sub>K</sub>, for K complete discretely valued over ℚₚ, with perfect residue field k and uniformizer π. (4) q-de Rham: A = ℤₚ\[\[q − 1\]\] with φ(q) = qᵖ and I generated by \[p\]<sub>q</sub> = 1 + q + … + qᵖ⁻¹.
+
+**Problem.** Bhatt and Scholze: let (A, I) → (B, J) be a map of bounded prisms, X a smooth p-adic formal scheme over A/I, and Y its base change to B/J. Then the completed derived base change to B of the prismatic cohomology of X over A is the prismatic cohomology of Y over B.
+
+**How the definition helps.** Base change follows from the Hodge–Tate comparison, since differential forms commute with base change, and completeness lifts it from B/J to B. The paper also proves: (1) The Frobenius pullback is crystalline cohomology. (2) For Ainf(𝒪<sub>C</sub>), C complete and algebraically closed over ℚₚ, and X smooth over 𝒪<sub>C</sub>, the Frobenius pullback is the Ainf-cohomology of Bhatt, Morrow and Scholze. (3) For X smooth over 𝒪<sub>K</sub>, it is their Breuil–Kisin cohomology. (4) For a framed smooth ℤₚ-algebra R and X = Spf(R ⊗ ℤₚ\[ζₚ\]), it is the q-de Rham complex of R. Base change along the map (Ainf, ker θ) → (Acrys, (p)) and (1) give the comparison of Ainf-cohomology with crystalline cohomology over Acrys. Smallest case: q ↦ 1 maps the q-de Rham prism to (ℤₚ, (p)) and turns the q-de Rham complex into the de Rham complex (our own remark).
+
+**Paper or page:** [Prisms and prismatic cohomology](https://arxiv.org/abs/1905.08229). It says: “Let (A, I) → (B, J) be a map of bounded prisms, and let Y = X ×<sub>Spf(A/I)</sub> Spf(B/J). Then the natural map induces an isomorphism RΓ\_Δ(X/A) ⊗̂ᴸ<sub>A</sub> B ≅ RΓ\_Δ(Y/B), where the completion on the left is the derived (p, J)-adic completion.”
+
+**Sources:**
+
+- [B. Bhatt and P. Scholze, Prisms and prismatic cohomology, arXiv:1905.08229](https://arxiv.org/abs/1905.08229)
+
+### The de Rham–Witt complex computes crystalline cohomology on the variety itself, and the Cartier isomorphism is the only input
+
+**Remember:** Take the de Rham complex of a lift with a Frobenius lift φ, put F = φ/pⁱ on i-forms so that dF = pFd, then saturate and complete: the result depends only on the variety.
+
+*True by definition.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 13F35, 14F40. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let k be a perfect field of characteristic p and W(k) its ring of Witt vectors. A Dieudonné complex is a cochain complex (M\*, d) with a map F of graded groups such that dF = pFd. Example: for a smooth k-algebra R, take a p-complete flat W(k)-algebra R̃ with R̃/p = R and a ring map φ of R̃ that lifts the Frobenius of R; on the p-completed de Rham complex of R̃ put F = φ/pⁱ in degree i. A Dieudonné complex is saturated if it has no p-torsion and F is a bijection onto the elements x with dx divisible by p; then V = pF⁻¹ is defined. The de Rham–Witt complex WΩ\* of R is the saturation of the example, completed for V.
+
+**Problem.** Bhatt, Lurie and Mathew reprove two theorems of Illusie, using only the Cartier isomorphism. For a smooth variety X over k, WΩ\*/p is quasi-isomorphic to the de Rham complex of X over k. If X lifts to a smooth formal scheme over W(k) with a Frobenius lift, the de Rham complex of the lift is quasi-isomorphic to WΩ\*. Since the de Rham complex of a lift computes crystalline cohomology, so does WΩ\*.
+
+**How the definition helps.** A Dieudonné complex M without p-torsion is of Cartier type if F induces an isomorphism from M\*/p to the cohomology of (M\*/p, d). For the example this is the Cartier isomorphism. The key theorem: for M of Cartier type with p-complete terms, the map from M to its completed saturation is a quasi-isomorphism. So the de Rham complex of the lift maps quasi-isomorphically to WΩ\*, and modulo p this gives the first statement. A universal property shows that WΩ\* depends only on R. For R = k, WΩ\* is W(k) in degree 0. For R = 𝔽ₚ\[x\], with lift the p-completion of ℤₚ\[x\] and φ(x) = xᵖ: F(x) = xᵖ, F(dx) = xᵖ⁻¹dx and d(Fx) = p·F(dx) (our own check). The work is the homological algebra of saturation.
+
+**Paper or page:** [Revisiting the de Rham-Witt complex](https://arxiv.org/abs/1805.05501). It says: “We introduce a category of cochain complexes equipped with an endomorphism F of underlying graded abelian groups satisfying dF = pFd, whose homological algebra we study in detail. To any such object satisfying an abstract analog of the Cartier isomorphism, an elementary homological process associates a generalization of the de Rham-Witt construction.”
+
+**Sources:**
+
+- [B. Bhatt, J. Lurie and A. Mathew, Revisiting the de Rham–Witt complex, arXiv:1805.05501](https://arxiv.org/abs/1805.05501)
+- [L. Illusie, Complexe de de Rham–Witt et cohomologie cristalline, Annales scientifiques de l'École normale supérieure 12 (1979), 501–661](https://doi.org/10.24033/asens.1374)
+
+### The filtered prismatization of a perfect field is the Rees stack of the p-adic filtration, and its loci give crystalline, prismatic, de Rham and Hodge cohomology
+
+**Remember:** k<sup>𝒩</sup> is Spf(W\[u, t\]/(ut − p))/𝔾ₘ: the open point t ≠ 0 gives crystalline cohomology, u ≠ 0 gives prismatic cohomology, the line u = 0 the Hodge filtration, the line t = 0 the conjugate filtration, and the closed point Hodge cohomology.
+
+*True by definition.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 14D23, 13F35. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** The filtered prismatization k<sup>𝒩</sup> of a perfect field k of characteristic p is the stack Spf(W\[u, t\]/(ut − p))/𝔾ₘ. Here W = W(k) is the ring of Witt vectors (ℤₚ when k = 𝔽ₚ), and t has degree 1 and u degree −1. The ring is the Rees algebra of the p-adic filtration of W: its part of degree −i is pⁱW for i ≥ 0 and W for i ≤ 0, and u = p/t. The stack has two open points, t ≠ 0 and u ≠ 0, each a copy of Spf W. Its divisors u = 0 and t = 0 are copies of 𝔸¹/𝔾ₘ over k, and they meet in the closed point B𝔾ₘ.
+
+**Problem.** Let X be a smooth quasi-compact k-scheme with filtered prismatization π : X<sup>𝒩</sup> → k<sup>𝒩</sup>, and put ℋ = Rπ<sub>\*</sub>𝒪. The pullback of ℋ to t ≠ 0 is the crystalline cohomology of X over W. The pullback to u ≠ 0 is prismatic cohomology, whose Frobenius pullback is crystalline cohomology. On the line u = 0, ℋ is de Rham cohomology with the Hodge filtration. On the line t = 0 it is the Frobenius twist of de Rham cohomology with the conjugate filtration. At the closed point it is Hodge cohomology. As a filtered complex, ℋ is crystalline cohomology with its Nygaard filtration.
+
+**How the definition helps.** Each comparison is the restriction of one sheaf to a locus. X<sup>𝒩</sup> sends a ring R over k<sup>𝒩</sup> to the maps from Spec 𝔾ₐ<sup>𝒩</sup>(R) to X, for a ring stack 𝔾ₐ<sup>𝒩</sup> built from Witt vectors. On each locus it restricts to the ring stack of the theory named above. The ring W\[u, t\]/(ut − p) is regular, so restriction to each locus commutes with the pushforward along π. Modulo p the ring k\[u, t\]/(ut) is not regular, so the notes work over W. The work is in the earlier theorems that give the Hodge and conjugate filtrations from ring stacks. For X = Spec k, ℋ is 𝒪, the Rees algebra itself.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “Let k<sup>𝒩</sup> be the associated Rees stack on p-nilpotent W-algebras, i.e., k<sup>𝒩</sup> := Spf(W\[u, t\]/(ut − p))/𝔾ₘ. We shall refer to k<sup>𝒩</sup> as the filtered prismatization of Spec(k).”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [V. Drinfeld, Prismatization, arXiv:2005.04746](https://arxiv.org/abs/2005.04746)
+
+### The filtered prismatization of a perfect field k is Spf(W(k)\[u, t\]/(ut − p))/𝔾ₘ
+
+**Remember:** A filtered Cartier–Witt divisor is a map M → W from an extension of F<sub>\*</sub>M′ by a line; over a perfect field it is a line L with maps R → L → R whose composite is p.
+
+*True by definition.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 14D23, 13F35. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let R be a ring in which p is nilpotent, W the scheme of Witt vectors over R, F its Frobenius and 𝔾ₐ<sup>♯</sup> the kernel of F. A Cartier–Witt divisor is a W-linear map M′ → W, with M′ locally isomorphic to W, that is p times a unit over every perfect field. A filtered Cartier–Witt divisor is a W-linear map d : M → W from an extension 0 → V(L)<sup>♯</sup> → M → F<sub>\*</sub>M′ → 0 whose induced map M′ → W is a Cartier–Witt divisor. Here V(L)<sup>♯</sup> is 𝔾ₐ<sup>♯</sup> twisted by a line bundle L on R. The stack ℤₚ<sup>𝒩</sup> sends R to these maps. For a bounded p-adic formal scheme X, a point of the Nygaard filtered prismatization X<sup>𝒩</sup> is such a d with a map Spec((W/M)(R)) → X.
+
+**Problem.** Let k be a perfect field of characteristic p. Then k<sup>𝒩</sup> is the Rees stack Spf(W(k)\[u, t\]/(ut − p))/𝔾ₘ of the p-adic filtration, with t in degree 1 and u in degree −1 (Proposition 5.4.2). A point over R is a line bundle L with maps u : R → L and t : L → R such that tu = p. The stack has two open points, t ≠ 0 and u ≠ 0, each a copy of Spf W(k), and one closed point u = t = 0, the classifying stack B𝔾ₘ over k.
+
+**How the definition helps.** A point of k<sup>𝒩</sup> is a filtered Cartier–Witt divisor d : M → W with a map k → (W/M)(R). This map lifts in one way to W(k) → W(R), and the lift is a morphism from the divisor p : W → W to d. On the ♯-parts it gives maps 𝔾ₐ<sup>♯</sup> → V(L)<sup>♯</sup> → 𝔾ₐ<sup>♯</sup> with composite p, that is, u and t. The other parts match by rigidity of Cartier–Witt divisors. The work is the computation of maps between 𝔾ₐ<sup>♯</sup>, W and F<sub>\*</sub>W. For X smooth over k, X<sup>𝒩</sup> gives crystalline cohomology with its Nygaard filtration, and on u = 0 de Rham cohomology with the Hodge filtration (Theorem 3.3.5).
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “Given a p-nilpotent ring R, a filtered Cartier-Witt divisor over R consists of an admissible W-module scheme M over R and a map d : M → W of W-modules such that the induced map F<sub>\*</sub>M′ → F<sub>\*</sub>W of associated invertible F<sub>\*</sub>W-modules comes from (after undoing F<sub>\*</sub>) a Cartier–Witt divisor over R via the construction in Remark 5.2.3.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [V. Drinfeld, Prismatization, preprint (2020), arXiv:2005.04746](https://arxiv.org/abs/2005.04746)
+
+### The inverse of the Breuil–Kisin twist is the F-crystal W with Frobenius p, and in weight 1 syntomic cohomology is the cohomology of the multiplicative group
+
+**Remember:** 𝒪{−1} is W with Frobenius equal to p, the second cohomology of the projective line, and the weight i syntomic cohomology of X is the cohomology of 𝒪{i} on X<sup>Syn</sup>.
+
+*True by definition. Confidence: medium.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 14F42, 14F20. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** The Breuil–Kisin twist 𝒪{−1} is a line bundle on 𝔽ₚ<sup>Syn</sup>, the syntomification of 𝔽ₚ, and on every X<sup>Syn</sup> by pullback. Let k be a perfect field of characteristic p and W = W(k) its ring of Witt vectors (ℤₚ when k = 𝔽ₚ), with Frobenius φ. A vector bundle on k<sup>Syn</sup> is an F-crystal: a finite free W-module M with an isomorphism τ from φ<sup>\*</sup>M\[1/p\] to M\[1/p\]. The twist 𝒪{−1} is M = W with τ(1) = p. It is the second cohomology of the projective line. The bundle 𝒪{i} is the tensor power of 𝒪{−1} with exponent −i. The weight i syntomic cohomology of a smooth k-scheme X is RΓ(X<sup>Syn</sup>, 𝒪{i}).
+
+**Problem.** Let X be a smooth k-scheme. In weight 0, RΓ(X<sup>Syn</sup>, 𝒪) is RΓ(X, ℤₚ), the p-adic étale cohomology. The notes state that in weight 1, RΓ(X<sup>Syn</sup>, 𝒪{1}) is the p-adic completion of RΓ(X, 𝔾ₘ)\[−1\], the étale cohomology of the multiplicative group shifted by one. They prove this only modulo p and for a smooth affine scheme over 𝔽ₚ, and they grant one fact on p-curvature.
+
+**How the definition helps.** A weight is a line bundle on one stack, so weight 1 becomes a computation with the F-gauge ℋ of X. Modulo p, the filtered prismatization of k is two lines glued at a point. So 0 → 𝒪/p → 𝒪/t ⊕ 𝒪/u → 𝒪/(u, t) → 0 is exact. Tensoring it with ℋ and taking the part of degree 1 gives weight 1 syntomic cohomology modulo p as the map 1 − C from closed 1-forms to 1-forms, shifted by one. Here C is the Cartier operator, with C(x<sup>p−1</sup>dx) = dx. Cartier's exact sequence 0 → 𝔾ₘ/p (units modulo p-th powers) → closed 1-forms → 1-forms → 0, with the maps f ↦ df/f and C − 1, identifies this with 𝔾ₘ/p shifted by one. The granted fact gives exactness in the middle. For X = Spec k, weight 1 has no cohomology (Example 4.4.5).
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “For a smooth k-scheme X and an integer i, we define its weight i syntomic cohomology as RΓ<sub>Syn</sub>(X, ℤₚ(i)) := RΓ(X<sup>Syn</sup>, 𝒪{i}).”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [B. Bhatt, M. Morrow and P. Scholze, Topological Hochschild homology and integral p-adic Hodge theory, arXiv:1802.03261](https://arxiv.org/abs/1802.03261)
+
+### The open point, the two lines and the closed point of the syntomification give the realizations of an F-gauge, and the two lines detect perfect complexes
+
+**Remember:** On the syntomification, the open point gives the prismatic crystal (crystalline up to a Frobenius twist), the line u = 0 gives de Rham with the Hodge filtration, the line t = 0 gives de Rham with the conjugate filtration, and the closed point gives Hodge cohomology.
+
+*True by definition.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 14F40, 14D23. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** A realization of an F-gauge is its pullback to a locus of the syntomification. Let X be a smooth scheme over a perfect field k of characteristic p. An F-gauge on X is a quasi-coherent complex on the stack X<sup>Syn</sup>, which lies over k<sup>Syn</sup>. Here k<sup>Syn</sup> is Spf(W\[u, t\]/(ut − p))/𝔾ₘ with its two open points glued by Frobenius. For a vector bundle F-gauge, the pullback to the open point is a prismatic crystal, a sheaf on the prismatization X<sup>Δ</sup>. The pullback to the line u = 0 is a bundle with a flat connection and a Griffiths transversal Hodge filtration. The pullback to the line t = 0 has a conjugate filtration. The pullback to the closed point is a nilpotent Higgs bundle.
+
+**Problem.** Let X be smooth and proper of dimension d over k, with π : X<sup>Syn</sup> → k<sup>Syn</sup>. Then the F-gauge ℋ = Rπ<sub>\*</sub>𝒪 is a perfect complex with Tor amplitude in \[0, 2d\]: locally it is a complex of vector bundles in degrees 0 to 2d. If the crystalline cohomology groups of X have no p-torsion and the Hodge-to-de Rham spectral sequence of X degenerates, each cohomology sheaf of ℋ is a vector bundle.
+
+**How the definition helps.** The realizations detect perfect complexes. The map from Spf(W\[u, t\]/(ut − p))/𝔾ₘ to k<sup>Syn</sup> is a local isomorphism, so one can test there, and by p-completeness modulo p. Modulo p the stack is the union of the lines u = 0 and t = 0. A complex on it is perfect when its restrictions to both lines are. These restrictions of ℋ are de Rham cohomology with the Hodge filtration and with the conjugate filtration. As X is proper, each is a finite filtration with perfect graded pieces, so it is perfect on 𝔸¹/𝔾ₘ. The work is the theorem that computes them. For the second statement, the fibres of ℋ at all points have the same dimension in each degree.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “Thanks to this picture, we often regard an F-gauge as a universal coefficient object for p-adic cohomology theories on X, and the aforementioned pullback functors can be regarded as “realization functors”.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+
+### The prismatization of a quasi-regular semiperfectoid ring is the formal spectrum of its prism
+
+**Remember:** A point of X<sup>Δ</sup> over R is a Cartier–Witt divisor I → W(R) together with a point of X with values in the quotient W(R)/I.
+
+*True by definition.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 14D23, 14G45. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let R be a ring in which p is nilpotent. A Cartier–Witt divisor on R is a map α : I → W(R) from an invertible module over the Witt vectors that becomes pW(k) ⊂ W(k) over every perfect field k under R. Let X be a p-adic formal scheme with bounded p-power torsion. Its prismatization X<sup>Δ</sup> is the stack (a sheaf of groupoids on such rings R) whose points over R are a Cartier–Witt divisor (I, α) with a map Spec(W(R)/I) → X. Here W(R)/I is the cone of α. Smallest cases: k<sup>Δ</sup> = Spf W(k) for a perfect field k of characteristic p. For a k-scheme X, a point over a W(k)-algebra R is a map Spec(W(R)/p) → X over k.
+
+**Problem.** Let S be a quasi-regular semiperfectoid ring: a p-complete ring with a map from a perfectoid ring, surjective Frobenius modulo p, and a condition on its cotangent complex. Its prism (Δ<sub>S</sub>, I) is the initial ring with a Frobenius lift φ and an invertible ideal I of a special kind, complete for (p, I), with a map S → Δ<sub>S</sub>/I. Then the prismatization of Spf S is Spf(Δ<sub>S</sub>) (Theorem 5.5.7). The notes sketch the proof and cite Bhatt and Lurie for details.
+
+**How the definition helps.** The definition makes every prism over X a point of X<sup>Δ</sup>. The Witt vectors are right adjoint to forgetting the structure that encodes a Frobenius lift. So a prism (A, I) has a ring map A → W(A), and along it I gives a Cartier–Witt divisor (our own summary). For A = Δ<sub>S</sub> this is the map of the theorem. The work is the case of a perfectoid ring modulo a regular sequence, to which the notes reduce. Quasi-regular semiperfectoid rings form a basis of the quasi-syntomic site. For quasi-syntomic X, Bhatt and Lurie prove that quasi-coherent complexes on X<sup>Δ</sup> are prismatic crystals and, under conditions they state, that the cohomology of 𝒪 is absolute prismatic cohomology.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “There is a natural isomorphism Spf(Δ<sub>R</sub>) ≃ R<sup>Δ</sup>, where we use the (p, I)-adic topology on Δ<sub>R</sub> on the left.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [B. Bhatt and J. Lurie, The prismatization of p-adic formal schemes, preprint (2022), arXiv:2201.06124](https://arxiv.org/abs/2201.06124)
+
+### The prismatization sits twice in the filtered prismatization, once directly and once through Frobenius
+
+**Remember:** The de Rham copy is where t is invertible and π ∘ j<sub>dR</sub> is the identity; the Hodge–Tate copy is where M is invertible and π ∘ j<sub>HT</sub> is Frobenius; over k they are t ≠ 0 and u ≠ 0.
+
+*True by definition.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 14D23. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Over a ring R in which p is nilpotent, a point of ℤₚ<sup>Δ</sup> is a Cartier–Witt divisor: a map M′ → W of modules over the Witt vector scheme W, with M′ locally isomorphic to W, that is p times a unit over each perfect field. A point of ℤₚ<sup>𝒩</sup> is a filtered Cartier–Witt divisor d : M → W, where M is an extension of F<sub>\*</sub>M′ by V(L)<sup>♯</sup> for a Cartier–Witt divisor M′ → W. Here F is the Frobenius of W, and V(L)<sup>♯</sup> is its kernel twisted by a line bundle L. The map π : ℤₚ<sup>𝒩</sup> → ℤₚ<sup>Δ</sup> sends d to M′ → W, and the Rees parameter t is the map L → R that d induces. The Hodge–Tate immersion j<sub>HT</sub> regards a Cartier–Witt divisor as a filtered one with M invertible. The de Rham immersion j<sub>dR</sub> is the inverse of π where t is invertible. Both extend to X<sup>Δ</sup> → X<sup>𝒩</sup> for bounded p-adic formal schemes X.
+
+**Problem.** Both maps are open immersions with disjoint images (Remark 5.3.6; the notes leave the openness of j<sub>HT</sub> to the reader). They satisfy π ∘ j<sub>dR</sub> = identity and π ∘ j<sub>HT</sub> = Frobenius (Remark 5.3.11). For a perfect field k of characteristic p, where k<sup>𝒩</sup> is Spf(W(k)\[u, t\]/(ut − p))/𝔾ₘ, the image of j<sub>dR</sub> is the locus t ≠ 0 and the image of j<sub>HT</sub> is the locus u ≠ 0 (Remark 3.4.2 and Example 5.5.6).
+
+**How the definition helps.** On the image of j<sub>dR</sub>, t is an isomorphism. On the image of j<sub>HT</sub>, t is the map I ⊗ R → R of a Cartier–Witt divisor, which is nilpotent. So the images are disjoint. When M = I ⊗ W is invertible, its quotient F<sub>\*</sub>M′ is formed with F, so M′ is the Frobenius pullback of I; this gives π ∘ j<sub>HT</sub> = Frobenius. Over k, u = 1 forces t = p and t = 1 forces u = p, so each locus is Spf W(k). For X smooth over k, X<sup>𝒩</sup> gives crystalline cohomology on t ≠ 0, and the same complex with W(k) acting through Frobenius on u ≠ 0 (Theorem 3.3.5).
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “For instance, we have π<sub>X</sub> ∘ j<sub>dR</sub> = id<sub>X</sub><sup>Δ</sup>, that π<sub>X</sub> ∘ j<sub>HT</sub> = F<sub>X</sub> (where F<sub>X</sub> is the Frobenius from Remark 5.1.10), that t<sub>X</sub> ∘ j<sub>dR</sub> factors over 𝔾ₘ/𝔾ₘ ⊂ 𝔸¹/𝔾ₘ, and that t<sub>X</sub> ∘ j<sub>HT</sub> : X<sup>Δ</sup> → 𝔸¹/𝔾ₘ is classified by the map ℐ → 𝒪<sub>X</sub><sup>Δ</sup> given by the Hodge–Tate ideal sheaf (Remark 5.1.16).”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [V. Drinfeld, Prismatization, preprint (2020), arXiv:2005.04746](https://arxiv.org/abs/2005.04746)
+
+### The reduced locus of the syntomification of ℤₚ has Serre duality in dimension 2
+
+**Remember:** The reduced locus is p = v₁ = 0 in ℤₚ<sup>Syn</sup>; since v₁ = uᵖt, it has a Hodge–Tate component t = 0 and a de Rham component uᵖ = 0.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 14D23, 11S25. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let ℤₚ<sup>Syn</sup> be the syntomification of Spf ℤₚ, the stack of prismatic F-gauges over ℤₚ. It carries the Breuil–Kisin line bundle 𝒪{1} and a section v₁ of 𝒪{p − 1}/p. The reduced locus Z is the closed substack where p = 0 and v₁ = 0. Over a perfectoid ring with prism (A, (d)), the filtered prismatization is Spf(A\[u, t\]/(ut − φ<sup>−1</sup>(d)))/𝔾ₘ, and v₁ is uᵖt modulo p there. So before the gluing Z has a Hodge–Tate component t = 0 and a de Rham component uᵖ = 0. Points (Drinfeld): Z has an open part B𝔾ₘ<sup>♯</sup> over 𝔽ₚ, where 𝔾ₘ<sup>♯</sup> is the divided power envelope of 1 in 𝔾ₘ. Its closed complement, where the components meet, is the classifying stack of F<sub>\*</sub>𝔾ₐ<sup>♯</sup> ⋊ 𝔾ₘ.
+
+**Problem.** For every perfect complex E on Z there is a natural isomorphism RΓ(Z, E) ≅ RΓ(Z, E<sup>\*</sup>{p}\[2\])<sup>∨</sup>, where E<sup>\*</sup> is the dual, {p} is the twist by 𝒪{p} and ∨ is the dual over 𝔽ₚ. So Z has Serre duality in dimension 2, and Z and ℤₚ<sup>Syn</sup> have cohomological dimension at most 2 (Proposition 6.5.12). The notes print a dual on both sides, a misprint: their proof and Example 6.5.13 give the form above. The inputs have proof ideas only.
+
+**How the definition helps.** On Z, sheaves are linear algebra. By Cartier duality a complex on the open part is an 𝔽ₚ-complex with a Sen operator Θ such that Θᵖ − Θ is locally nilpotent, and its cohomology is the fibre of Θ. The open and closed parts have duality in dimension 1, each component restricts to them as a Lagrangian half, and gluing gives dimension 2. Smallest example: RΓ(Z, 𝒪) = 𝔽ₚ ⊕ 𝔽ₚ\[−1\], and dually RΓ(Z, 𝒪{p}) = 𝔽ₚ\[−1\] ⊕ 𝔽ₚ\[−2\]. What Z is for: modulo p, the powers of v₁ filter an F-gauge with graded pieces on Z, and inverting v₁ gives Galois cohomology. So duality on Z gives a filtered local Tate duality (Theorem 6.5.20).
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “The reduced locus ℤ<sub>p,red</sub><sup>Syn</sup> ⊂ ℤₚ<sup>Syn</sup> is defined to be the common zero locus (ℤₚ<sup>Syn</sup>)<sub>p=0,v₁=0</sub> of (p, v₁); the pullback of this closed substack to ℤₚ<sup>𝒩</sup> is called the reduced locus of ℤₚ<sup>𝒩</sup> and denoted ℤ<sub>p,red</sub><sup>𝒩</sup>.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [V. Drinfeld, Prismatization, preprint (2020), arXiv:2005.04746](https://arxiv.org/abs/2005.04746)
+
+### The syntomification of 𝔽ₚ has Serre duality of dimension 1, like a circle
+
+**Remember:** On 𝔽ₚ<sup>Syn</sup> the cohomology of 𝒪 is ℤₚ in degrees 0 and 1, like that of a circle, and the cohomology of E is the dual of the cohomology of the dual of E, shifted by one.
+
+*Makes the theorem clean to state or prove.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 14G15, 14F20. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Serre duality on 𝔽ₚ<sup>Syn</sup> is a duality for the cohomology of perfect complexes on one stack. The stack 𝔽ₚ<sup>Syn</sup>, the syntomification of 𝔽ₚ, is Spf(ℤₚ\[u, t\]/(ut − p))/𝔾ₘ with its two open points, u ≠ 0 and t ≠ 0, glued together. A perfect complex E on it is a perfect F-gauge over 𝔽ₚ: a graded complex over ℤₚ\[u, t\]/(ut − p) with an isomorphism between its restrictions to u ≠ 0 and to t ≠ 0. The dual of E is the complex of maps from E to 𝒪. The line bundles 𝒪{i} are the powers of the Breuil–Kisin twist 𝒪{−1}, which is ℤₚ with Frobenius p.
+
+**Problem.** First, RΓ(𝔽ₚ<sup>Syn</sup>, 𝒪) is ℤₚ ⊕ ℤₚ\[−1\]. Second, let E be a perfect complex on 𝔽ₚ<sup>Syn</sup> with dual D. Pair RΓ(𝔽ₚ<sup>Syn</sup>, E) with RΓ(𝔽ₚ<sup>Syn</sup>, D), and project RΓ(𝔽ₚ<sup>Syn</sup>, 𝒪) to ℤₚ\[−1\]. This pairing is perfect: RΓ(𝔽ₚ<sup>Syn</sup>, E) is the dual of RΓ(𝔽ₚ<sup>Syn</sup>, D), shifted by \[−1\], as perfect complexes of ℤₚ-modules.
+
+**How the definition helps.** The first statement is weight 0: the p-adic étale cohomology of Spec 𝔽ₚ, that is, the cohomology of its Galois group, generated by Frobenius, acting trivially on ℤₚ. The proof of duality must leave the perfect complexes. Let 𝒞 be the class of quasi-coherent complexes for which the duality map is an isomorphism. It contains 𝒪, and 𝒪{i} for i ≠ 0, where both sides are 0. A computation shows that it contains the pushforward of 𝒪 from the open point. Triangles from the gluing then give all perfect complexes. With Theorem 4.5.3, Poincaré duality for F-gauges, the notes deduce Milne's duality for X smooth and proper of dimension d over 𝔽ₚ. It says that RΓ(X<sup>Syn</sup>, 𝒪{i}) is dual to RΓ(X<sup>Syn</sup>, 𝒪{d − i}), shifted by \[−2d − 1\]. The notes state Theorem 4.5.3 without proof, and only for geometrically connected X.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “For any E ∈ Perf(𝔽ₚ<sup>Syn</sup>), the pairing RΓ(𝔽ₚ<sup>Syn</sup>, E) ⊗ RΓ(𝔽ₚ<sup>Syn</sup>, E<sup>∨</sup>) → RΓ(𝔽ₚ<sup>Syn</sup>, 𝒪) → ℤₚ\[−1\] coming from (1) induces an isomorphism RΓ(𝔽ₚ<sup>Syn</sup>, E) ≃ RΓ(𝔽ₚ<sup>Syn</sup>, E<sup>∨</sup>)<sup>∨</sup>\[−1\] in Perf(ℤₚ).”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [J. S. Milne, Duality in the flat cohomology of a surface, Ann. Sci. École Norm. Sup. 9 (1976) 171–201](https://doi.org/10.24033/asens.1309)
+
 ### Truncated Barsotti–Tate groups are bundles on the syntomification
 
 **Remember:** Weights zero and one on the syntomic stack give truncated p-divisible groups.
@@ -44122,6 +45524,64 @@ $$”
 **Sources:**
 
 - [An algebraicity conjecture of Drinfeld and the moduli of p-divisible groups, arXiv:2412.10226](https://arxiv.org/abs/2412.10226)
+
+### Two properties fix the Nygaard filtration: it is complete, and Frobenius matches its graded pieces with the steps of the conjugate filtration
+
+**Remember:** The Nygaard filtration is the complete filtration on whose i-th step Frobenius is divisible by pⁱ, and whose i-th graded piece is the i-th step of the conjugate filtration.
+
+*True by definition.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 14F40. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** The Nygaard filtration is a decreasing filtration on the Frobenius pullback of crystalline cohomology. Let k be a perfect field of characteristic p, W = W(k) its ring of Witt vectors (ℤₚ when k = 𝔽ₚ) with Frobenius φ, X a smooth k-scheme and K its crystalline cohomology over W. Frobenius gives a W-linear map from φ<sup>\*</sup>K to K. It is a filtration Filⁱ on φ<sup>\*</sup>K with a filtered map to the p-adic filtration pⁱK that refines Frobenius. For X = Spec k it is the filtration of W by the ideals pⁱW. Suppose X is affine, with a lift to W and a lift of Frobenius. Then Filⁱ is the subcomplex of the pulled-back de Rham complex of the lift with p<sup>i−j</sup> times the j-forms for j ≤ i and all j-forms for j &gt; i.
+
+**Problem.** For a smooth affine k-scheme X there is a natural filtered map from Filⁱ on φ<sup>\*</sup>K to pⁱK that refines Frobenius, and two properties characterize it uniquely. First, the filtration is complete: φ<sup>\*</sup>K is the limit of its quotients by the Filⁱ. Second, the map identifies grⁱ with the part of pⁱK/pⁱ⁺¹K in cohomological degrees at most i. This part is the i-th step of the conjugate filtration on the de Rham complex of X.
+
+**How the definition helps.** The two properties make the Nygaard filtration a truncation, and a truncation is unique. In the Beilinson t-structure a filtered complex is connective when each grⁱ lies in degrees at most i. The second property says that the filtration is connective and maps to the connective cover of the p-adic filtration by an isomorphism on graded pieces. Both sides are complete, so this map is an isomorphism. The work is existence. Theorem 3.3.5 constructs it as the pushforward of 𝒪 from a stack over Spf(W\[u, t\]/(ut − p))/𝔾ₘ. The explicit subcomplexes need the lift of Frobenius.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “For any smooth affine k-scheme X, there is a natural filtered refinement φ<sup>\*</sup><sub>X/W</sub> : Fil<sup>•</sup><sub>𝒩</sub> φ<sup>\*</sup>RΓ<sub>crys</sub>(X/W) → p<sup>•</sup>RΓ<sub>crys</sub>(X/W) of the crystalline Frobenius φ<sup>\*</sup>RΓ<sub>crys</sub>(X/W) → RΓ<sub>crys</sub>(X/W), uniquely characterized by the following properties: … The filtration Fil<sup>•</sup><sub>𝒩</sub> φ<sup>\*</sup>RΓ<sub>crys</sub>(X/W) is called the Nygaard filtration.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [N. O. Nygaard, Slopes of powers of Frobenius on crystalline cohomology, Ann. Sci. École Norm. Sup. 14 (1981) 369–401](https://doi.org/10.24033/asens.1411)
+
+### Vector bundles on the syntomification of a perfect field are F-crystals, and Dieudonné modules are those whose ladder moves only between two steps
+
+**Remember:** A Dieudonné module is a vector bundle F-gauge whose ladder changes only between M⁰ and M¹: there u is F, t is V, and ut = tu = p is FV = VF = p.
+
+*True by definition. Confidence: medium.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 14L05, 13F35. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** An F-crystal over a perfect field k of characteristic p is a pair (M, τ). Here M is a finite free module over W = W(k), the ring of Witt vectors (ℤₚ when k = 𝔽ₚ), and τ is an isomorphism from φ<sup>\*</sup>M\[1/p\] to M\[1/p\], where φ is the Frobenius of W. It is effective if τ sends φ<sup>\*</sup>M into M. A Dieudonné module is a finite free W-module with a φ-linear map F and a φ<sup>−1</sup>-linear map V such that FV = VF = p. It is the same as an F-crystal with pM ⊂ τ(φ<sup>\*</sup>M) ⊂ M: take F = τ and V = pτ<sup>−1</sup>. An F-gauge over k is a complex on k<sup>Syn</sup>, which is Spf(W\[u, t\]/(ut − p))/𝔾ₘ with its two open points glued by φ. Its ladder has W-modules Mⁱ with t : Mⁱ⁺¹ → Mⁱ and u : Mⁱ → Mⁱ⁺¹, and ut = tu = p.
+
+**Problem.** The category of vector bundles on k<sup>Syn</sup> is equivalent to the category of F-crystals over k. A bundle is effective (t : Mⁱ → Mⁱ⁻¹ is an isomorphism for all i ≤ 0) exactly when τ sends φ<sup>\*</sup>M into M.
+
+**How the definition helps.** Both sides are two lattices and a Frobenius. A vector bundle on Spf(W\[u, t\]/(ut − p))/𝔾ₘ is two lattices M<sub>u</sub> and M<sub>t</sub> identified after p is inverted, with Mⁱ = pⁱM<sub>u</sub> ∩ M<sub>t</sub>. The gluing by φ adds an isomorphism from φ<sup>\*</sup>M<sub>u</sub> to M<sub>t</sub>. With M = M<sub>u</sub> this is an F-crystal whose τ has image M<sub>t</sub>. The work is purity for vector bundles on a regular surface. The rest is our own and is not in the notes. If pM<sub>u</sub> ⊂ M<sub>t</sub> ⊂ M<sub>u</sub>, then Mⁱ = M<sub>t</sub> for i ≤ 0 and Mⁱ = pⁱM<sub>u</sub> for i ≥ 1. So t : Mⁱ → Mⁱ⁻¹ is an isomorphism for i ≤ 0, and u : Mⁱ → Mⁱ⁺¹ is one for i ≥ 1. With M⁰ = M<sub>t</sub> ≅ φ<sup>\*</sup>M and M¹ = pM ≅ M, u becomes F and t becomes V. By classical Dieudonné theory, which the notes do not use, these modules classify the p-divisible groups over k.
+
+**Wikipedia:** [Dieudonné module](https://en.wikipedia.org/wiki/Dieudonn%C3%A9_module). It says: “The Dieudonné ring, often denoted by E<sub>k</sub> or D<sub>k</sub>, is the non-commutative ring over W(k) generated by 2 elements F and V subject to the relations FV = VF = p, Fw = w<sup>σ</sup>F, wV = Vw<sup>σ</sup>.”
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “The category Vect(k<sup>Syn</sup>) is identified with the category of (not necessarily effective) F-crystals, i.e., pairs (M, τ : φ<sup>\*</sup>M\[1/p\] ≃ M\[1/p\]), where M is a finite projective W-module and τ is an isomorphism of W\[1/p\]-modules.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+
+### When the cohomology gauge is a vector bundle, the crystalline Frobenius determines the Hodge filtration (Mazur's theorem)
+
+**Remember:** The j-th step of the Hodge filtration is the reduction modulo p of the crystalline classes whose Frobenius is divisible by pʲ.
+
+*True by definition.* MSC 14F30 (p-adic cohomology, crystalline cohomology), 14F40, 14G17. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Mazur's theorem recovers the Hodge filtration on de Rham cohomology from the Frobenius on crystalline cohomology. Let k be a perfect field of characteristic p, W = W(k) its ring of Witt vectors (ℤₚ when k = 𝔽ₚ), and X a smooth proper k-scheme. The crystalline cohomology group H = Hⁿ(X/W) is a finitely generated W-module. Its Frobenius φ is semilinear over the Frobenius of W and bijective after p is inverted. The gauge of X is ℋ = Rπ<sub>\*</sub>𝒪 on k<sup>𝒩</sup> = Spf(W\[u, t\]/(ut − p))/𝔾ₘ, where π : X<sup>𝒩</sup> → k<sup>𝒩</sup> is the filtered prismatization of X.
+
+**Problem.** Let X be smooth and proper over k. Assume that its crystalline cohomology has no p-torsion and that its Hodge-to-de Rham spectral sequence degenerates. Then for all n and j, the step Filʲ of the Hodge filtration on Hⁿ(X, Ω<sup>•</sup>) is the image of the set of x in H with φ(x) in pʲH, under the reduction H → H/p ≅ Hⁿ(X, Ω<sup>•</sup>).
+
+**How the definition helps.** Under the two assumptions each cohomology sheaf of ℋ is a vector bundle, because its fibres (crystalline, de Rham and Hodge cohomology) have the same dimensions. A vector bundle on k<sup>𝒩</sup> is two lattices M<sub>u</sub> and M<sub>t</sub>, with Mʲ = pʲM<sub>u</sub> ∩ M<sub>t</sub>. Here M<sub>t</sub> = H at t ≠ 0, M<sub>u</sub> is its Frobenius twist at u ≠ 0, and φ identifies them. So Mʲ is the set of x with φ(x) in pʲH. On the line u = 0 the gauge gives the Hodge filtration, and the theorem follows. The work is the comparison theorem for ℋ and purity for vector bundles. For ℙ¹ and n = 2, H = W and φ = p, so Fil¹ is everything and Fil² is 0. If φ has elementary divisors p<sup>a</sup>, the number of them with a = j is the dimension of grʲ, so the Hodge polygon of (H, φ) is that of X (our own). The notes only point to Mazur's papers for its use in a conjecture of Katz on the Newton and Hodge polygons.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “Assume that the crystalline cohomology of X is p-torsionfree, and that the Hodge-to-de Rham spectral sequence degenerates. Then the F-crystal φ<sub>X/W</sub> : H<sup>n</sup><sub>crys</sub> → φ<sub>\*</sub>H<sup>n</sup><sub>crys</sub> determines the Hodge filtration on H<sup>n</sup><sub>dR</sub> := Hⁿ(X, Ω<sup>•</sup><sub>X/k</sub>) for all n.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [B. Mazur, Frobenius and the Hodge filtration (estimates), Ann. of Math. 98 (1973)](https://doi.org/10.2307/1970906)
 
 ### Augmentation powers bound integral length
 
@@ -44176,6 +45636,25 @@ $$”
 **Sources:**
 
 - [Ben Moore, The de Rham period map for punctured elliptic curves and the KZB equation](https://arxiv.org/abs/2306.02171)
+
+### A lift to W₂(k) grades the de Rham complex by weights modulo p, and p consecutive degrees split
+
+**Remember:** A lift to W₂(k) makes μₚ act with weight −i on the i-th cohomology sheaf; p consecutive weights are different modulo p, so p consecutive degrees split.
+
+*True by definition. Confidence: medium.* MSC 14F40 (de Rham cohomology and algebraic geometry), 14G17, 14D15. arXiv math.AG. Level 4: research.
+
+**Definition.** The Deligne–Illusie theorem splits the de Rham complex of a smooth scheme in characteristic p that lifts modulo p². Let k be a perfect field of characteristic p and W₂(k) its ring of Witt vectors of length 2 (ℤ/p² when k = 𝔽ₚ). A flat lift of a smooth k-scheme X is a flat W₂(k)-scheme whose reduction modulo p is X. Let F : X → X′ be the relative Frobenius to the Frobenius twist. The sheaf ℋⁱ(F<sub>\*</sub>Ω<sup>•</sup>) on X′ is the sheaf of i-forms on X′. An action of μₚ, the group scheme of p-th roots of unity, on a complex is a grading of it by weights in ℤ/p.
+
+**Problem.** Let X be a smooth scheme over a perfect field k of characteristic p with a flat lift to W₂(k). The notes sketch a proof of Drinfeld's form of the theorem: μₚ acts on F<sub>\*</sub>Ω<sup>•</sup>, with weight −i on ℋⁱ. So for integers a ≤ b ≤ a + p − 1, the part of F<sub>\*</sub>Ω<sup>•</sup> in degrees a to b is the sum of its shifted cohomology sheaves. If X is also proper of dimension less than p, the Hodge-to-de Rham spectral sequence of X degenerates. The notes state this step only in a remark.
+
+**How the definition helps.** The weights do the splitting. In p consecutive degrees the sheaves ℋⁱ have p different weights, so each weight part holds one cohomology sheaf in its degree. If dim X &lt; p, the degrees 0 to dim X are at most p consecutive degrees, so F<sub>\*</sub>Ω<sup>•</sup> is the sum of the sheaves of forms on X′. Then the Hodge numbers add up to the de Rham Betti numbers, so the spectral sequence degenerates (our own summary). The work is the action. The notes build a stack of maps from a ring stack to X whose pushforward of 𝒪 is F<sub>\*</sub>Ω<sup>•</sup> with its conjugate filtration. A Witt vector model of this ring stack has a μₚ-action as a W₂(k)-algebra stack. The lift lets this action act on the maps into X.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “Let X be a smooth k-scheme equipped with a flat lift to W₂(k). … In particular, for any integers a ≤ b ≤ a + p − 1, the truncation τ<sup>\[a,b\]</sup>F<sub>X/k,\*</sub>Ω<sup>•</sup><sub>X/k</sub> is naturally split.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [P. Deligne and L. Illusie, Relèvements modulo p² et décomposition du complexe de de Rham, Invent. Math. 89 (1987) 247–270](https://doi.org/10.1007/BF01389078)
 
 ### Ainf-cohomology specializes to de Rham cohomology at q equal to 1
 
@@ -44308,6 +45787,42 @@ $$”
 
 - [Javier Fresán, Claude Sabbah, Jeng-Daw Yu, Quadratic relations between periods of connections](https://arxiv.org/abs/2005.11525v4)
 
+### One stack made of two lines through a point holds the Hodge filtration, the conjugate filtration and their common graded pieces
+
+**Remember:** C is two copies of 𝔸¹/𝔾ₘ glued at the closed point: the line u = 0 carries the decreasing Hodge filtration, the line t = 0 carries the increasing conjugate filtration, and the shared point carries the graded pieces.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F40 (de Rham cohomology and algebraic geometry), 14G17, 14D23. arXiv math.AG. Level 4: research.
+
+**Definition.** C is the stack Spec(k\[u, t\]/(ut))/𝔾ₘ over a perfect field k of characteristic p, where t has degree 1 and u has degree −1. It is the union of two lines, u = 0 and t = 0. Each line is a copy of 𝔸¹/𝔾ₘ, the line modulo scaling, and the two lines meet in the closed point B𝔾ₘ. A quasi-coherent complex on 𝔸¹/𝔾ₘ is a filtered complex: the open point gives the complex and the closed point gives the graded pieces. So a bounded-above quasi-coherent complex on C is a complex with a decreasing filtration (on u = 0), a complex with an increasing filtration (on t = 0), and an isomorphism between their graded pieces (on B𝔾ₘ).
+
+**Problem.** Let X be a smooth variety over k, and φ the Frobenius of k. There is a stack X<sup>C</sup> over C, the mod p filtered prismatization, with pushforward ℋ of 𝒪. On the line u = 0, ℋ is RΓ(X, Ω<sup>•</sup>) with the Hodge filtration. On the line t = 0, it is the Frobenius twist φ<sup>\*</sup>RΓ(X, Ω<sup>•</sup>) with the conjugate filtration. At the closed point it is Hodge cohomology, the sum of the complexes RΓ(X, Ωⁱ)\[−i\]. The notes give only comments on the proof of this theorem.
+
+**How the definition helps.** C has the shape of this linear algebra, so one sheaf holds all of it. X<sup>C</sup> sends R to the points of X with values in 𝔾ₐ<sup>C</sup>(R), a ring stack built from Witt vectors. The missing step is that the pushforward commutes with restriction to each line. This is not automatic, because C is not regular. The notes resolve it later on the regular stack Spf(W(k)\[u, t\]/(ut − p))/𝔾ₘ, whose reduction modulo p is C. Gluing the two open points of C by φ identifies the fibres at u ≠ 0 and t ≠ 0 up to a Frobenius twist. The notes remark that vector spaces with these structures are called F-zips. For X = Spec k, ℋ is 𝒪.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “The stack C is a union of two components C<sub>u=0</sub> and C<sub>t=0</sub>, each of which is isomorphic to 𝔸¹/𝔾ₘ via the choice of co-ordinates t and u respectively (…); the intersection of these components is a copy of B𝔾ₘ. In particular, the stack C has 3 points: two open copies of Spec(k), and one closed k-point with stabilizer 𝔾ₘ.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+
+### Over ℂ the analytic de Rham stack of the affine line is the Betti stack of ℂ, and this is the Riemann–Hilbert correspondence
+
+**Remember:** Divide the complex-analytic affine line by the overconvergent neighbourhood of 0, the points that lie in every disc around 0, and what is left is the topological space ℂ: analytic D-modules become sheaves on X(ℂ).
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 14F40 (de Rham cohomology and algebraic geometry), 32C38, 14A20. arXiv math.AG. Level 4: research.
+
+**Definition.** A ring stack R turns a scheme X into the stack A ↦ X(R(A)), whose quasi-coherent sheaves form a six-functor formalism. The Betti stack of a finite-dimensional locally compact Hausdorff space T sends a test ring S to the continuous maps from the underlying space of S to T. Its quasi-coherent sheaves are the sheaves of complexes of abelian groups on T. Let K be a complete valued field of characteristic 0. The overconvergent neighbourhood of 0 is the intersection of all discs around 0. Its functions are the power series Σ a<sub>n</sub> Tⁿ whose coefficients grow at most exponentially. The analytic de Rham stack of the affine line is the quotient of the analytic affine line, the union of all discs, by this neighbourhood. Its quasi-coherent sheaves are a kind of analytic D-module.
+
+**Problem.** For K = ℂ, the analytic de Rham stack of the affine line is the base change to ℂ of the Betti stack of the topological ring ℂ. By transmutation a similar statement holds for every scheme X of finite type over ℂ, with the Betti stack of the space X(ℂ). The notes state this in an example, call it the analytic Riemann–Hilbert correspondence, and refer to Scholze's text on real local Langlands.
+
+**How the definition helps.** Both theories come from ring stacks, so the affine line is enough (our own framing). The analytic line maps to its underlying topological space, which gives a map of ring stacks to the Betti stack of ℂ. Its fibre over 0, the part of the line that maps to the point 0, is the overconvergent neighbourhood of 0. So the Betti stack is the quotient. The algebraic de Rham stack divides by the smaller formal neighbourhood. So over ℂ the two formalisms have the same six functors; on the affine line, as on ℝ², the dualizing object is the constant sheaf in degree −2 (our own reading).
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “If K=ℂ, it turns out that 𝔸<sup>1,an</sup><sub>dR,ℂ</sub> = ℂ<sub>Betti</sub> ×<sub>Spec(ℤ)</sub> AnSpec(ℂ) is just a base change of the Betti stack from the first example!”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+
 ### Period pairings make Bessel matrices invertible
 
 **Remember:** Perfect pairings have invertible matrices, and Bessel moments form one.
@@ -44402,6 +45917,97 @@ $$”
 
 - [Huber and Müller-Stach, Periods and Nori Motives](https://link.springer.com/book/10.1007/978-3-319-50926-6)
 
+### The conjugate filtration is the pushforward of the structure sheaf of a stack over 𝔸¹/𝔾ₘ
+
+**Remember:** The conjugate filtration is the truncation filtration of the de Rham complex on the Frobenius twist: it is increasing, and its i-th graded piece is the i-forms of the twist in degree i.
+
+*True by definition.* MSC 14F40 (de Rham cohomology and algebraic geometry), 14G17, 14D23. arXiv math.AG. Level 4: research.
+
+**Definition.** The conjugate filtration is an increasing filtration on de Rham cohomology in characteristic p. Let X be smooth over a ring k in which p = 0, let X′ be its Frobenius twist (the base change along the p-th power map of k), and let F : X → X′ be the relative Frobenius. Then F<sub>\*</sub>Ω<sup>•</sup> is 𝒪-linear on X′. Its step Fil<sub>i</sub> is the canonical truncation in degree i: the terms below degree i, the kernel of d in degree i, and zero above. The i-th graded piece is ℋⁱ in degree i, which is the sheaf of i-forms on X′ by the Cartier isomorphism. For X = 𝔸¹, Fil<sub>0</sub> is k\[xᵖ\] and Fil<sub>1</sub> is the whole complex.
+
+**Problem.** Let X be smooth and finitely presented over a ring k in which p = 0. A quasi-coherent complex on the stack 𝔸¹/𝔾ₘ (the line modulo scaling) is a filtered complex: the open point gives the complex and the closed point gives the graded pieces. There is a stack (X/k)<sup>dR,c</sup> over 𝔸¹/𝔾ₘ whose pushforward of 𝒪 is quasi-coherent and complete. As a filtered complex it is RΓ(X, Ω<sup>•</sup>) with the conjugate filtration.
+
+**How the definition helps.** The filtration becomes a pushforward of 𝒪. The stack sends R to the maps from Spec 𝔾ₐ<sup>dR,c</sup>(R) to X, for a ring stack 𝔾ₐ<sup>dR,c</sup> over 𝔸¹/𝔾ₘ. Over the open point it is 𝔾ₐ<sup>dR</sup>, which gives de Rham cohomology. The stack (X/k)<sup>dR,c</sup> is a torsor over X′ × 𝔸¹/𝔾ₘ under a classifying stack BG. A truncation filtration is fixed by two properties: it is complete, and ℋⁱ twisted by i is constant along 𝔸¹/𝔾ₘ. The cohomology sheaves of a BG-torsor do not depend on the torsor, so the notes check both on the trivial torsor. The work is the construction of 𝔾ₐ<sup>dR,c</sup>. Over the open point, the conjugate filtration is the Leray filtration of the map from (X/k)<sup>dR</sup> to X′. In the later stacks this 𝔸¹/𝔾ₘ is the line t = 0, with coordinate u.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “The Leray filtration on RΓ((X/k)<sup>dR</sup>, 𝒪) induced via map ν coincides with the conjugate filtration on RΓ(X, Ω<sup>•</sup><sub>X/k</sub>) via the isomorphism of Theorem 2.5.6.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+
+### The de Rham stack of X takes the points of X in reduced rings, and the cohomology of its structure sheaf is de Rham cohomology
+
+**Remember:** A point of the de Rham stack in a ring R is a point of X in R modulo its nilpotent elements.
+
+*True by definition.* MSC 14F40 (de Rham cohomology and algebraic geometry), 14A20, 14F10. arXiv math.AG. Level 4: research.
+
+**Definition.** Let k be a field of characteristic 0 and X a k-scheme. The de Rham stack X<sup>dR</sup>, which the notes call the de Rham space, is the functor that sends a finite type k-algebra R to X(R<sub>red</sub>). Here R<sub>red</sub> is R modulo its nilpotent elements. There is a map X → X<sup>dR</sup>. For smooth X it is surjective, because a point with values in R<sub>red</sub> lifts to R. For the affine line, X<sup>dR</sup> is the quotient 𝔾ₐ/Ĝₐ of the additive group by its formal completion at 0, whose points are the nilpotent elements.
+
+**Problem.** For a smooth k-scheme X, the cohomology of the structure sheaf of X<sup>dR</sup> is the algebraic de Rham cohomology of X: RΓ(X<sup>dR</sup>, 𝒪) ≃ RΓ(X, Ω<sup>•</sup>), where Ω<sup>•</sup> is the complex 𝒪 → Ω¹ → Ω² → … of differential forms (Theorem 2.3.3 of the notes, due to Simpson). Pullback along X → X<sup>dR</sup> is the projection to RΓ(X, 𝒪). The notes only sketch the proof, through the filtered Theorem 2.3.6.
+
+**How the definition helps.** A sheaf on X<sup>dR</sup> is a sheaf on X with an identification of its fibres at any two points that differ by a nilpotent. To first order such an identification is a derivative, so the sheaf gets a flat connection (our own summary; the notes state that vector bundles on X<sup>dR</sup> are vector bundles with a flat connection). Smallest example: for the affine line the stack is 𝔾ₐ/Ĝₐ. The action of Ĝₐ on k\[x\] is the endomorphism d/dx, so the cohomology is the complex k\[x\] → k\[x\] with differential d/dx, the de Rham complex of the line. The work is the cohomology of the classifying stack of Ĝₐ, which needs characteristic 0, and the reduction of a smooth X to affine space by étale coordinates.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “Our goal is to explain a geometrization procedure (due to Simpson) to recover algebraic de Rham cohomology of smooth k-schemes X as the 𝒪-cohomology of an auxiliary geometric object X<sup>dR</sup>. In fact, the procedure naturally accommodates coefficients too: vector bundles on X<sup>dR</sup> identify with vector bundles equipped with a flat connection on X.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+
+### The filtered de Rham stack lies over 𝔸¹/𝔾ₘ, and the pushforward of its structure sheaf is de Rham cohomology with the Hodge filtration
+
+**Remember:** A point of X<sup>dR,+</sup> is a point of X in R modulo t times the nilpotent elements: t = 1 gives the de Rham stack, and t = 0 gives the Hodge stack.
+
+*True by definition.* MSC 14F40 (de Rham cohomology and algebraic geometry), 14C30, 14A20. arXiv math.AG. Level 4: research.
+
+**Definition.** Let k be a field of characteristic 0. The stack 𝔸¹/𝔾ₘ is the line with coordinate t modulo scaling (a stack is a functor from rings to groupoids). A map Spec R → 𝔸¹/𝔾ₘ is a line bundle L on Spec R with a linear map t : L → R. The notes define a ring stack 𝔾ₐ<sup>dR,+</sup> over it. Its value on (R, L, t) is the cone of t : Nil(R) ⊗ L → R, where Nil(R) is the set of nilpotent elements. The cone is a derived ring: its π₀ is the cokernel and its π₁ is the kernel. For a smooth k-scheme X, the points of the filtered de Rham stack X<sup>dR,+</sup> over (R, L, t) are the maps from the spectrum of this cone to X. Where t is invertible the cone is R<sub>red</sub>, so the fibre is the de Rham stack X<sup>dR</sup>. The fibre over t = 0 is the Hodge stack X<sup>Hodge</sup>.
+
+**Problem.** Let X be a smooth variety over k and π : X<sup>dR,+</sup> → 𝔸¹/𝔾ₘ the structure map. Then π<sub>\*</sub>𝒪 is a quasi-coherent complex on 𝔸¹/𝔾ₘ, that is, a filtered complex, and it is complete. It is the de Rham cohomology RΓ(X, Ω<sup>•</sup>) with its Hodge filtration, whose i-th step comes from the forms of degree at least i (Theorem 2.3.6 of the notes, due to Simpson; the notes only sketch the proof).
+
+**How the definition helps.** A stack over 𝔸¹/𝔾ₘ is a filtration on its fibre over the open point, with the fibre over the closed point as graded pieces. So two cohomology theories are two fibres of one family: de Rham cohomology at t = 1, and Hodge cohomology, the sum of the groups Hʲ(X, Ωⁱ), at t = 0. Smallest example: for the affine line, π<sub>\*</sub>𝒪 is the complex of graded k\[t\]-modules k\[t, x\] → k\[t, x\](1) with differential t·d/dx. At t = 1 it is the de Rham complex, and at t = 0 the differential is zero. The work is local. Étale locally X<sup>dR,+</sup> is the quotient of X × 𝔸¹/𝔾ₘ by a formal group, and a check on the affine line shows that the differential is d/dx.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “In general, the filtered stack π : X<sup>dR,+</sup> → 𝔸¹/𝔾ₘ recovers X<sup>dR</sup> over the open substack 𝔾ₘ/𝔾ₘ ⊂ 𝔸¹/𝔾ₘ, so we can regard it as a filtration on X<sup>dR</sup> with associated graded X<sup>Hodge</sup>, following the principle enunciated in Remark 2.2.10. … Moroever, the corresponding object of D̂F(k) identifies with the Hodge-filtered de Rham cohomology Fil<sup>∗</sup><sub>H</sub> RΓ(X, Ω<sup>•</sup><sub>X/k</sub>).”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [C. Simpson, The Hodge filtration on nonabelian cohomology, arXiv:alg-geom/9604005](https://arxiv.org/abs/alg-geom/9604005)
+
+### The Frobenius pullback of prismatic cohomology, reduced modulo I, is de Rham cohomology
+
+**Remember:** First pull back along the Frobenius of A, then reduce modulo I: the result is the de Rham complex of X over A/I.
+
+*Makes the theorem clean to state or prove.* MSC 14F40 (de Rham cohomology and algebraic geometry), 14F30. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let (A, I) be a bounded prism: a ring A with a Frobenius lift φ and an invertible ideal I, complete for (p, I), with p in I + φ(I)A and bounded p-power torsion in A/I. Let X be a smooth p-adic formal scheme over A/I. Its prismatic cohomology RΓ<sub>Δ</sub>(X/A) is the cohomology of the sheaf (B, J) ↦ B on prisms over (A, I) with a map Spf(B/J) → X, and it has a Frobenius φ. Its Frobenius twist is its completed derived base change along φ: A → A.
+
+**Problem.** Bhatt and Scholze: for every bounded prism (A, I) and every smooth p-adic formal scheme X over A/I, the p-completed derived reduction modulo I of the Frobenius twist of RΓ<sub>Δ</sub>(X/A) is canonically isomorphic to RΓ<sub>dR</sub>(X/(A/I)), the de Rham cohomology of X over A/I.
+
+**How the definition helps.** Without the twist, reduction modulo I gives Hodge–Tate cohomology. Its cohomology sheaves are the twisted forms Ωⁱ{−i}, but it has no de Rham differential. The twist supplies the differential. Bhatt and Scholze prove that φ identifies the twist with the décalage of prismatic cohomology along I. The décalage keeps in degree i the elements divisible by Iⁱ whose differential is divisible by Iⁱ⁺¹. Modulo I, the décalage of a complex K is the complex of the cohomology groups of K/I with the Bockstein differential. By the Hodge–Tate comparison this is the de Rham complex. Smallest case: A = ℤₚ, I = (p), X smooth over 𝔽ₚ. Then φ is the identity, so the twist changes nothing, and prismatic cohomology is crystalline cohomology (our own reading of the crystalline comparison). The theorem then says that crystalline cohomology modulo p is the de Rham complex. The work is the isomorphism with the décalage (Theorem 15.3), which uses the Nygaard filtration.
+
+**Paper or page:** [Prisms and prismatic cohomology](https://arxiv.org/abs/1905.08229). It says: “There is a canonical isomorphism RΓ<sub>dR</sub>(X/(A/I)) ≅ RΓ\_Δ(X/A) ⊗̂ᴸ<sub>A,φ<sub>A</sub></sub> A/I”
+
+**Sources:**
+
+- [B. Bhatt and P. Scholze, Prisms and prismatic cohomology, arXiv:1905.08229](https://arxiv.org/abs/1905.08229)
+
+### The Hodge stack is the classifying stack of the formal tangent bundle, so its sheaves are Higgs modules and its cohomology is Hodge cohomology
+
+**Remember:** The Hodge stack is the classifying stack of the formal tangent bundle of X, so its sheaves are sheaves on X with a Higgs field.
+
+*True by definition.* MSC 14F40 (de Rham cohomology and algebraic geometry), 14F10, 14C30. arXiv math.AG. Level 4: research.
+
+**Definition.** Let X be a smooth scheme over a field k of characteristic 0. The Hodge stack X<sup>Hodge</sup> is the fibre of the filtered de Rham stack X<sup>dR,+</sup> → 𝔸¹/𝔾ₘ over the closed point B𝔾ₘ, a point modulo the multiplicative group (a stack is a functor from rings to groupoids). Its points in a ring R are the maps to X from the spectrum of the derived ring R ⊕ Nil(R)(−1)\[1\]. The notes identify X<sup>Hodge</sup> with the classifying stack, over X × B𝔾ₘ, of the formal completion of the tangent bundle T<sub>X</sub> twisted by 𝒪(−1). A Higgs field on a sheaf M on X is an 𝒪-linear map Θ : M → Ω¹ ⊗ M with Θ ∧ Θ = 0, that is, an action of the symmetric algebra of T<sub>X</sub>.
+
+**Problem.** The pushforward of the structure sheaf of X<sup>Hodge</sup> to B𝔾ₘ is the Hodge cohomology of X as a graded object: the sum of the complexes RΓ(X, Ωⁱ)\[−i\], each tensored with the line bundle 𝒪(i) (step 2 of the proof of Theorem 2.3.6, which the notes sketch). The notes also state, without proof, that vector bundles on X<sup>Hodge</sup> are graded Higgs bundles: graded bundles ⊕ Mᵢ with a Higgs field that sends Mᵢ to Ω¹ ⊗ Mᵢ₊₁ (Remark 2.3.7).
+
+**How the definition helps.** A sheaf on the classifying stack of a group is a representation. In characteristic 0 a representation of the formal completion of a vector bundle E is a module over the symmetric algebra of E. For E = T<sub>X</sub> this is a Higgs field. The cohomology is RHom from 𝒪 to 𝒪 over this algebra, and the Koszul resolution gives the sum of the sheaves Ωⁱ in degree i, with no differential. Smallest example: for the affine line the answer is k\[x\] in degree 0 and k\[x\]·dx in degree 1. The work is the identification with the classifying stack, by deformation theory. The lifts of a point of X to R ⊕ N\[1\] form the classifying stack of T<sub>X</sub> ⊗ N.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “It follows by derived deformation theory that we can identify X<sup>Hodge</sup> with the classifying stack B V̂(T<sub>X/k</sub>(−1)) over X × B𝔾ₘ, where T<sub>X/k</sub>(−1) is shorthand for pr₁<sup>\*</sup>T<sub>X/k</sub> ⊗ pr₂<sup>\*</sup>𝒪<sub>B𝔾ₘ</sub>(−1).”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+
 ### Twisted exactness kills weighted integrals
 
 **Remember:** Differentiate the exponential weight as well as the form.
@@ -44475,6 +46081,24 @@ $$”
 
 - [N. Naumann, M. Spitzweck and P. A. Østvær, Motivic Landweber exactness, Documenta Mathematica 14 (2009) 551–593](https://doi.org/10.4171/dm/282)
 - [M. Spitzweck and P. A. Østvær, The Bott inverted infinite projective space is homotopy algebraic K-theory, Bulletin of the London Mathematical Society 41 (2009) 281–292](https://doi.org/10.1112/blms/bdn124)
+
+### A ring stack that passes two checks gives a realization functor on motivic sheaves, and only one
+
+**Remember:** If the ring stack R is smooth with the homology of a point and splits into 0 and its units, motives map to D<sub>qc</sub>(X<sup>R</sup>) in exactly one way.
+
+*True by definition. Confidence: medium.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14A20. arXiv math.AG. Level 4: research.
+
+**Definition.** SH(X) is the stable motivic homotopy category of a scheme X. A map of six-functor formalisms from SH to a formalism D is a family of functors SH(X) → D(X) that respect tensor products, pullbacks f<sup>\*</sup> and pushforwards with compact support f<sub>!</sub>; it is a realization of motives. A ring stack R over a base S is a stack (a sheaf on test rings, viewed as a space) whose values R(A) are k-algebras. It turns a scheme X into the stack X<sup>R</sup> with points X(R(A)), and gives the formalism D(X) = D<sub>qc</sub>(X<sup>R</sup>), the quasi-coherent sheaves on X<sup>R</sup>.
+
+**Problem.** Let R be a k-algebra stack over an analytic stack S. Assume (1) f: R → ∗ has a lower shriek, is cohomologically smooth, and 1 → f<sub>!</sub>f<sup>!</sup>1 is an isomorphism, and (2) the zero section i is a closed immersion, the units j: R<sup>×</sup> → R form an open immersion, and j<sub>!</sub>1 → 1 → i<sub>\*</sub>1 is a fibre sequence. Then there is a unique map of six-functor formalisms SH(X) → D<sub>qc</sub>(X<sup>R</sup>) on separated schemes X of finite type over ℤ.
+
+**How the definition helps.** Two theorems of the notes meet. The theorem on ring stacks (Lecture X) makes X ↦ D<sub>qc</sub>(X<sup>R</sup>) a six-functor formalism with excision, with duality for smooth maps, and with trivial homology of the affine line. The theorem of Drew and Gallauer, in the notes' version, says that SH is the initial formalism with these properties. So the map exists and is unique; the work is in the two theorems. Smallest case: the Betti stack of ℂ gives the realization into sheaves on X(ℂ), where the affine line has dualizing object ℤ\[2\] (our own). Lecture XII sketches, without proofs, a tempered ring stack over ℚₚ that passes the checks and gives schemes over 𝔽ₚ a formalism close to arithmetic D-modules. Algebraic D-modules do not fit: the notes warn that their adjoints go in the wrong direction.
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “Then there is a unique map of six-functor formalisms SH(X)→D<sub>qc</sub>(X<sub>R</sub>) on separated schemes of finite type X over ℤ.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
 
 ### A scheme and its reduction have the same stable motivic homotopy category
 
@@ -46007,6 +47631,25 @@ $$”
 - [D.-C. Cisinski and F. Déglise, Triangulated categories of mixed motives, Springer Monographs in Mathematics, Springer, 2019](https://doi.org/10.1007/978-3-030-33242-6)
 - [M. Hoyois, The six operations in equivariant motivic homotopy theory, Adv. Math. 305 (2017)](https://doi.org/10.1016/j.aim.2016.09.031)
 - [B. Drew and M. Gallauer, The universal six-functor formalism, Ann. K-Theory 7 (2022)](https://doi.org/10.2140/akt.2022.7.599)
+
+### The stable motivic homotopy category is the initial six-functor formalism with smooth duality, excision and a contractible affine line
+
+**Remember:** SH is the first six-functor formalism with duality for smooth maps, excision and a homologically trivial affine line, built by forcing Nisnevich descent, 𝔸¹-invariance and an invertible Tate object.
+
+*True by definition.* MSC 14F42 (Motivic cohomology; motivic homotopy theory), 14F08, 18N60. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Let k be a noetherian ring of finite Krull dimension and X a separated scheme of finite type over k. SH(X) is the stable motivic homotopy category of Morel and Voevodsky. Start with sheaves of spectra on smooth X-schemes for the Nisnevich topology, between the Zariski and étale topologies. Keep those with equal values on U and U × 𝔸¹. Then invert the Tate object T: apply the left adjoint of p<sup>\*</sup> to s<sub>\*</sub>1, for the zero section s and the projection p of the affine line. Every map has a lower shriek. A map f is cohomologically smooth if f<sup>!</sup> is f<sup>\*</sup> tensored with an invertible object, after every base change.
+
+**Problem.** Consider functors D from these schemes to presentable stable ∞-categories with a tensor product (categories whose maps between two objects form a space). Ask: (0) pullback has a left adjoint for open immersions and a right adjoint for proper maps, both with base change and the projection formula; (1) smooth maps are cohomologically smooth; (2) j<sub>!</sub>1 → 1 → i<sub>\*</sub>1 is exact for an open j with closed complement i; (3) for π: 𝔸¹ → ∗, the map 1 → π<sub>!</sub>π<sup>!</sup>1 is an isomorphism. Then X ↦ SH(X) is the initial such functor. This is the notes' version of the theorem of Drew and Gallauer.
+
+**How the definition helps.** The notes sketch the proof; it is the construction of SH read backwards. Smooth pullbacks have left adjoints, which give an object for each smooth X-scheme. Excision forces Nisnevich descent. Condition (3) forces invariance under 𝔸¹. Duality for smooth maps forces T to be invertible. The work is that SH has the four properties (Ayoub, Cisinski and Déglise). Drew and Gallauer ask instead for left adjoints of smooth pullbacks and an invertible T. Smallest case: for the affine line π, the dualizing object π<sup>!</sup>1 is the pullback of T (our own calculation).
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “This ∞-category contains an initial object, which is the motivic 6-functor formalism SH<sub>k</sub> of Morel–Voevodsky.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+- [B. Drew and M. Gallauer, The universal six-functor formalism, arXiv:2009.13610](https://arxiv.org/abs/2009.13610)
 
 ### The Suslin complex recovers zero-cycles modulo rational equivalence for projective varieties
 
@@ -48737,6 +50380,25 @@ $$”
 
 - [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 
+### Every admissible module over the Witt vectors is locally a pushout of W along one scalar
+
+**Remember:** Admissible means an extension of a twist of F<sub>\*</sub>W by a twist of 𝔾ₐ<sup>♯</sup>, just as W itself is an extension of F<sub>\*</sub>W by 𝔾ₐ<sup>♯</sup> = ker F.
+
+*True by definition.* MSC 14L15 (Group schemes), 13F35, 14F30. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** Let R be a ring in which p is nilpotent, W the ring scheme of p-typical Witt vectors over R, and F its Frobenius. Write F<sub>\*</sub>W for W as a W-module through F. The kernel of F is 𝔾ₐ<sup>♯</sup>, the divided power envelope of the origin in 𝔾ₐ, so 0 → 𝔾ₐ<sup>♯</sup> → W → F<sub>\*</sub>W → 0 is exact. A W-module scheme is invertible if it is fpqc locally isomorphic to W. It is ♯-invertible if it is locally isomorphic to 𝔾ₐ<sup>♯</sup>; then it is V(L)<sup>♯</sup>, the twist of 𝔾ₐ<sup>♯</sup> by a line bundle L on R. An affine W-module scheme M is admissible if it is an extension 0 → V(L)<sup>♯</sup> → M → F<sub>\*</sub>M′ → 0 with M′ invertible.
+
+**Problem.** For an admissible M this sequence is unique up to unique isomorphism, so one can test locally whether a module is admissible (Remark 5.2.5). Locally on R for the fpqc topology, M is the pushout of the sequence 0 → 𝔾ₐ<sup>♯</sup> → W → F<sub>\*</sub>W → 0 along a map 𝔾ₐ<sup>♯</sup> → V(L)<sup>♯</sup> (Lemma 5.2.8). After a trivialization of L, this map is multiplication by an element u of R.
+
+**How the definition helps.** The definition fixes only the two outer terms, and two computations do the rest (Proposition 5.2.1). First, every W-linear map 𝔾ₐ<sup>♯</sup> → F<sub>\*</sub>W is zero, so every map of admissible modules respects the two sequences. This gives uniqueness. Second, every W-linear map 𝔾ₐ<sup>♯</sup> → 𝔾ₐ<sup>♯</sup> is multiplication by a function u. Locally, u classifies the extensions of F<sub>\*</sub>W by 𝔾ₐ<sup>♯</sup>, up to adding a section of 𝔾ₐ<sup>♯</sup>. So locally M is the pushout M<sub>u</sub>. Smallest cases: u = 1 gives W, and u = 0 gives the split module 𝔾ₐ<sup>♯</sup> ⊕ F<sub>\*</sub>W. The work is in these divided power computations. Its use (our own summary): a filtered Cartier–Witt divisor is a map M → W with M admissible; over a perfect field, u and t are the coordinates of W(k)\[u, t\]/(ut − p).
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “An admissible W-module over R is an affine W-module scheme M which can be realized an extension of an invertible F<sub>\*</sub>W-module by a ♯-invertible W-module.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [V. Drinfeld, Prismatization, preprint (2020), arXiv:2005.04746](https://arxiv.org/abs/2005.04746)
+
 ### For a suave group, the maps to GL₁ are the Gestalt of its homology with the convolution product
 
 **Remember:** The characters of a group are the points of its group algebra.
@@ -48774,6 +50436,24 @@ $$”
 - [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
 - [S. Mukai, Duality between D(X) and D(X̂) with its application to Picard sheaves, Nagoya Mathematical Journal 81 (1981) 153–175](https://doi.org/10.1017/S002776300001922X)
 
+### In characteristic 0 a representation of the formal additive group is a module with one endomorphism t, and its cohomology is the fibre of t
+
+**Remember:** Differentiate the action of the formal additive group to get one endomorphism t; the series exp(tx) gives the action back.
+
+*True by definition.* MSC 14L15 (Group schemes), 14A20, 14F40. arXiv math.AG, math.RT. Level 4: research.
+
+**Definition.** Let k be a field of characteristic 0. The formal additive group Ĝₐ is the formal completion of the additive group 𝔾ₐ at 0. Its points in a k-algebra S are the nilpotent elements of S. Its classifying stack BĜₐ is a point modulo Ĝₐ (a stack is a functor from rings to groupoids). A quasi-coherent sheaf on BĜₐ is a k-module M with an action of Ĝₐ. Such an action has the form m ↦ exp(tx)(m) = Σ tⁱ(m)·xⁱ/i!, a power series in the coordinate x, for one endomorphism t of M. In characteristic 0, sheaves on B𝔾ₐ are modules with a locally nilpotent endomorphism (Variant 2.2.16). Over ℤ the same holds for B𝔾ₐ<sup>♯</sup>, where 𝔾ₐ<sup>♯</sup> has the functions ℤ\[x, x²/2!, …\] (Proposition 2.4.4).
+
+**Problem.** There is an equivalence Φ from the quasi-coherent complexes on BĜₐ to the derived category of modules over the polynomial ring k\[t\], and Φ does not change the underlying complex (Example 2.2.12 of the notes, a case of Proposition 2.2.13, whose proof the notes sketch). Φ sends the structure sheaf to k with t = 0. So RΓ(BĜₐ, M) is the fibre of t : M → M, the complex M → M in degrees 0 and 1.
+
+**How the definition helps.** The cohomology is the derived invariants, and Φ turns them into maps from k = k\[t\]/(t). The resolution of k by t on k\[t\] gives the two-term complex. Ĝₐ acts on the line Spec k\[x\] by translation, the endomorphism is d/dx, and the quotient stack 𝔾ₐ/Ĝₐ has cohomology k\[x\] → k\[x\], the de Rham complex of the line. The work is the duality between the functions on Ĝₐ, the power series k\[\[x\]\], and the polynomial ring k\[t\]. Over ℤ, the series exp(tx) needs the divided powers xⁱ/i! as functions on the group, and it needs t to be locally nilpotent so that the sum is finite (our own explanation).
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “Thus, the equivalence is observing that a Ĝₐ-representation carries a functorial endomorphism t that complete determines the representation, and moreover that there are no additional constraints on the endomorphism t.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+
 ### Right-invariant derivations are determined by their values at the identity
 
 **Remember:** Evaluate at the identity and use translations to recover the rest.
@@ -48809,6 +50489,25 @@ $$”
 **Sources:**
 
 - [P. Scholze, Geometry and Higher Category Theory, lecture notes for a course in Winter 2025/26 on joint work with G. Stefanich (February 2026)](https://people.mpim-bonn.mpg.de/scholze/Gestalten.pdf)
+
+### The divided power envelope of 0 in the additive group is the kernel of Frobenius on the Witt vectors
+
+**Remember:** A point of 𝔾ₐ<sup>♯</sup> is an element x with all its divided powers xⁿ/n!; over the integers localized at p, these are the Witt vectors that Frobenius kills.
+
+*True by definition.* MSC 14L15 (Group schemes), 13F35, 14F30. arXiv math.AG, math.NT. Level 4: research.
+
+**Definition.** The group scheme 𝔾ₐ<sup>♯</sup> is the divided power envelope of the origin in the additive group 𝔾ₐ over ℤ. Its ring of functions is ℤ\[t, t²/2!, t³/3!, …\], so a point of 𝔾ₐ<sup>♯</sup> in a ring R is an element of R with a compatible system of divided powers. The map 𝔾ₐ<sup>♯</sup> → 𝔾ₐ is an isomorphism over ℚ, so in characteristic 0 the group is all of 𝔾ₐ. For an 𝔽ₚ-algebra R it is injective on R-points exactly when R is reduced. Smallest example: 𝔾ₐ<sup>♯</sup>(ℤₚ) = pℤₚ. The ring scheme W of p-typical Witt vectors has as R-points the sequences (x₀, x₁, …) in R, with Witt's ring operations. It has a Frobenius F : W → W that lifts the p-th power map, and a projection W → 𝔾ₐ to x₀.
+
+**Problem.** Over the integers localized at p, the Frobenius F : W → W is faithfully flat, and its kernel W\[F\] is 𝔾ₐ<sup>♯</sup>: the projection W\[F\] → 𝔾ₐ lifts in exactly one way to an isomorphism W\[F\] ≃ 𝔾ₐ<sup>♯</sup> (Lemma 2.6.1 of the notes, which credit Drinfeld and Bhatt–Lurie and sketch the proof). So 0 → 𝔾ₐ<sup>♯</sup> → W → W → 0, with second map F, is exact for the flat topology. Consequence: for a ring R in which p is nilpotent, the flat cohomology of Spec R with coefficients in 𝔾ₐ<sup>♯</sup> lies in degrees 0 and 1 (Lemma 2.4.7).
+
+**How the definition helps.** The sequence is exact on the right because F is faithfully flat. The bound follows, because W has no higher flat cohomology on Spec R: it is a limit of extensions of copies of 𝔾ₐ. The work is the lemma that the kernel of F has divided powers. The notes use the coordinates xᵢ = δⁱ(x) of δ-rings (rings with a Frobenius lift φ(x) = xᵖ + p·δ(x)). In them W\[F\] has the relations x₀ᵖ + p·x₁ = 0, x₁ᵖ + p·x₂ = 0, and so on. So x₁ = −x₀ᵖ/p is a unit times the divided power x₀ᵖ/p!. In the same way xₙ is a unit times the pⁿ-th divided power of x₀. A lemma on δ-rings gives all the other divided powers.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “The Frobenius F : W → W is faithfully flat. Moreover, the composition W\[F\] ⊂ W →<sup>R</sup> 𝔾ₐ lifts uniquely to an isomorphism W\[F\] ≃ 𝔾ₐ<sup>♯</sup>.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [V. Drinfeld, Prismatization, arXiv:2005.04746](https://arxiv.org/abs/2005.04746)
 
 ### Two checks compute the Cartier dual of a group Gestalt
 
@@ -53840,6 +55539,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Sources:** none listed.
 
+### The Leibniz rule makes the cohomology of a differential graded algebra a graded algebra
+
+**Remember:** A graded algebra with a map d of degree 1 such that d² = 0 and d(ab) = (da)b + (−1)ᵖ a(db) for a of degree p.
+
+*True by definition.* MSC 16E45 (Differential graded algebras and applications (associative algebraic aspects)), 18G35, 55N45. arXiv math.KT, math.AT. Level 3: graduate.
+
+**Definition.** A graded algebra over a commutative ring k is a k-algebra A that is the direct sum of submodules Aⁿ, one for each integer n, with 1 in A⁰ and A<sup>p</sup> · A<sup>q</sup> ⊆ A<sup>p+q</sup>. A differential graded algebra is a graded algebra with k-linear maps d : Aⁿ → Aⁿ⁺¹ such that d² = 0 and d(ab) = (da)b + (−1)<sup>p</sup> a(db) for a in A<sup>p</sup>. The second rule is the graded Leibniz rule. Many books let d lower the degree instead. A cocycle is an element with da = 0, and a coboundary is an element of the form dc. The cohomology H(A) is the cocycles modulo the coboundaries, in each degree.
+
+**Problem.** For every differential graded algebra A, the product of A induces a product on H(A), and with it H(A) is a graded algebra. Two examples. The differential forms on a smooth manifold, with the wedge product and the exterior derivative, give the de Rham cohomology ring. The singular cochains of a space, the functions on maps of simplices into it, with the cup product, give the singular cohomology ring.
+
+**How the definition helps.** The Leibniz rule is exactly what the proof needs. If da = 0 and db = 0, then d(ab) = (da)b ± a(db) = 0, so a product of cocycles is a cocycle. If also a = dc, then ab = (dc)b = d(cb), because the other term of d(cb) contains db = 0. So a coboundary times a cocycle is a coboundary, and the same holds on the other side. So the class of ab depends only on the classes of a and b (our own account). The rule also gives d(1) = 0, and the associative law passes to H(A). No step is hard. The work is to check the Leibniz rule in each example, for the cup product by the faces of a simplex. The cup product of cochains is not graded commutative, but the product on cohomology is, and that needs a separate proof.
+
+**Wikipedia:** [Differential graded algebra](https://en.wikipedia.org/wiki/Differential_graded_algebra). It says: “In fact, the homology groups form a DGA with zero differential. Analogously, one can define the cohomology groups of a cochain complex, which also form a graded algebra with zero differential.”
+
+**Paper or page:** [Differential Graded Algebra, Definition 22.3.1](https://stacks.math.columbia.edu/tag/061V). It says: “a cochain complex A<sup>•</sup> of R-modules endowed with R-bilinear maps A<sup>n</sup> × A<sup>m</sup> → A<sup>n+m</sup>, (a, b) ↦ ab such that d<sup>n+m</sup>(ab) = d<sup>n</sup>(a)b + (−1)<sup>n</sup> a d<sup>m</sup>(b) and such that ⨁ A<sup>n</sup> becomes an associative and unital R-algebra.”
+
+**Sources:** none listed.
+
 ### Pseudo-inverses make commutative von Neumann regular rings a variety
 
 **Remember:** Ask the inverse to be regular too, and it becomes unique.
@@ -57978,6 +59695,40 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Sources:** none listed.
 
+### A one-sided inverse of either map splits a short exact sequence of modules as a direct sum
+
+**Remember:** A split sequence is the direct sum sequence A → A ⊕ C → C in disguise.
+
+*True by definition.* MSC 18E10 (Abelian categories, Grothendieck categories), 16D10, 20E22. arXiv math.AC, math.CT. Level 2: later undergraduate.
+
+**Definition.** A short exact sequence of modules 0 → A → B → C → 0 has maps f : A → B and g : B → C, with f one-to-one, g onto, and the image of f equal to the kernel of g. It splits if an isomorphism B ≅ A ⊕ C turns f into the inclusion a ↦ (a, 0) and g into the projection (a, c) ↦ c. A left splitting is a map t : B → A with tf = id. A right splitting is a map s : C → B with gs = id.
+
+**Problem.** The splitting lemma: for a short exact sequence of modules over any ring, three conditions are equivalent. The sequence splits; it has a left splitting; it has a right splitting. The sequence 0 → ℤ → ℤ → ℤ/2 → 0, with first map multiplication by 2, does not split. For groups that are not abelian, a right splitting gives only a semidirect product. Let A₃ be the subgroup of order 3 in the symmetric group S₃. Then 1 → A₃ → S₃ → ℤ/2 → 1 has a right splitting, but S₃ is not A₃ × ℤ/2.
+
+**How the definition helps.** One map in one direction is easier to find than an isomorphism, and the lemma says that it is enough. Given s, write b = (b − sg(b)) + sg(b). The first term lies in the kernel of g, which is f(A). The second lies in s(C). The two submodules meet only in 0, because gs = id. So B = f(A) ⊕ s(C). Given t, write b = ft(b) + (b − ft(b)), and the same argument gives B = f(A) ⊕ ker t (our own account). No step is hard; the work is to find a splitting. In the example every map ℤ/2 → ℤ is zero, so there is no s. For groups the proof fails at one point: s(C) need not be a normal subgroup, which the quote says.
+
+**Wikipedia:** [Splitting lemma](https://en.wikipedia.org/wiki/Splitting_lemma). It says: “However, if a short exact sequence of groups is right split (2.), then it need not be left split or a direct sum (neither 1. nor 3. follows): the problem is that the image of the right splitting need not be normal.”
+
+**Paper or page:** [Homological Algebra, Lemma 12.5.10](https://stacks.math.columbia.edu/tag/010G). It says: “Given a morphism π : B → A left inverse to A → B, there exists a unique s : C → B such that (s, π) splits the short exact sequence as in Definition 12.5.9.”
+
+**Sources:** none listed.
+
+### Along a short exact sequence, dimensions add and orders multiply
+
+**Remember:** At each place the image of the map coming in equals the kernel of the map going out.
+
+*True by definition.* MSC 18E10 (Abelian categories, Grothendieck categories), 16D10. arXiv math.AC, math.CT. Level 2: later undergraduate.
+
+**Definition.** A sequence of modules and module maps … → A → B → C → … is exact at B if the image of A → B equals the kernel of B → C. It is exact if it is exact at every place. A short exact sequence is an exact sequence 0 → A → B → C → 0. With f : A → B and g : B → C, this says three things: f is one-to-one, g is onto, and the image of f is the kernel of g. So f(A) ≅ A is a submodule of B, and C ≅ B/f(A).
+
+**Problem.** Let 0 → A → B → C → 0 be a short exact sequence. For finite-dimensional vector spaces, dim B = dim A + dim C. For finite abelian groups, \|B\| = \|A\| · \|C\|. More generally, let 0 → V₁ → V₂ → … → Vₙ → 0 be an exact sequence of finite-dimensional vector spaces. Then the alternating sum dim V₁ − dim V₂ + dim V₃ − … is zero.
+
+**How the definition helps.** A short exact sequence is a submodule and its quotient written on one line. So the count is the first isomorphism theorem: the rank–nullity theorem gives the dimensions, and Lagrange's theorem gives the orders (our own account). For the long sequence, let Kᵢ be the image of Vᵢ₋₁ → Vᵢ. Exactness makes each 0 → Kᵢ → Vᵢ → Kᵢ₊₁ → 0 a short exact sequence. So dim Vᵢ = dim Kᵢ + dim Kᵢ₊₁, and the alternating sum cancels in pairs (our own). The quote gives the general form: the length of a module, the number of steps in a longest chain of submodules, adds along short exact sequences. No step is hard. These counts cannot recover B from A and C: both ℤ/4 and ℤ/2 ⊕ ℤ/2 sit in a short exact sequence between two copies of ℤ/2.
+
+**Wikipedia:** [Length of a module](https://en.wikipedia.org/wiki/Length_of_a_module), [Exact sequence](https://en.wikipedia.org/wiki/Exact_sequence). It says: “Suppose 0 → L → M → N → 0 is a short exact sequence of R-modules. Then M has finite length if and only if L and N have finite length, and we have length<sub>R</sub>(M) = length<sub>R</sub>(L) + length<sub>R</sub>(N)”
+
+**Sources:** none listed.
+
 ### Defining Ext¹ by extensions makes its vanishing detect projective modules
 
 **Remember:** If every extension of A splits, then every surjection onto A splits.
@@ -57993,6 +59744,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Wikipedia:** [Ext functor](https://en.wikipedia.org/wiki/Ext_functor). It says: “An extension of A by B is called split if it is equivalent to the trivial extension”
 
 **Sources:** none listed.
+
+### A bounded chain complex and its homology have the same alternating sum of dimensions
+
+**Remember:** Two boundary maps in a row give zero, so every boundary is a cycle, and homology is cycles modulo boundaries.
+
+*True by definition. Confidence: medium.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 55U15. arXiv math.AT, math.KT. Level 2: later undergraduate.
+
+**Definition.** A chain complex C is a sequence of modules Cₙ, one for each integer n, with maps ∂ : Cₙ → Cₙ₋₁, called boundary maps, such that ∂∂ = 0. A cycle is an element of the kernel Zₙ of ∂ on Cₙ. A boundary is an element of the image Bₙ of ∂ : Cₙ₊₁ → Cₙ. Since ∂∂ = 0, every boundary is a cycle. The n-th homology group is Hₙ(C) = Zₙ/Bₙ. The complex is bounded if only finitely many Cₙ are nonzero.
+
+**Problem.** Let C be a bounded chain complex of finite-dimensional vector spaces over a field k. Then the alternating sum of the numbers dim Cₙ equals the alternating sum of the numbers dim Hₙ(C). Both sums give the n-th term the sign (−1)ⁿ. Example: the boundary of a triangle has 3 vertices and 3 edges, so its complex is k³ → k³. Its homology has dimension 1 in degree 0 and in degree 1, and 3 − 3 = 1 − 1.
+
+**How the definition helps.** The definition cuts each Cₙ into pieces that can be counted. The rank–nullity theorem for ∂ on Cₙ gives dim Cₙ = dim Zₙ + dim Bₙ₋₁. The definition of homology gives dim Zₙ = dim Hₙ(C) + dim Bₙ. So dim Cₙ = dim Hₙ(C) + dim Bₙ + dim Bₙ₋₁. In the alternating sum each dim Bₙ appears twice with opposite signs, so the boundaries cancel (our own account). The common value is the Euler characteristic of the quote. No step is hard. The work is in the uses. For a finite cell complex, a space glued from finitely many discs, the left side counts cells. One must prove separately that the homology depends only on the space. Then V − E + F is the same for every way to cut a surface into cells (our own).
+
+**Wikipedia:** [Euler characteristic](https://en.wikipedia.org/wiki/Euler_characteristic), [Chain complex](https://en.wikipedia.org/wiki/Chain_complex). It says: “More generally, one can define the Euler characteristic of any chain complex to be the alternating sum of the ranks of the homology groups of the chain complex, assuming that all these ranks are finite and only finitely many are non-zero.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+- [C. A. Weibel, An Introduction to Homological Algebra, Cambridge Studies in Advanced Mathematics 38, Cambridge University Press, 1994](https://doi.org/10.1017/CBO9781139644136)
 
 ### Defining split exactness by direct sums makes exact vector-space complexes contractible
 
@@ -58044,6 +59814,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **How the definition helps.** The terminal graph has one vertex and its chosen loop (our own). A map to G chooses the vertex image, and preservation of chosen loops forces its edge image (our own). Every vertex gives such a map (our own).
 
 **nLab:** [reflexive graph](https://ncatlab.org/nlab/show/reflexive+graph). It says: “One advantage of RefGph is that the set of vertices of a reflexive quiver G is representable: it is naturally isomorphic to hom(1,G).”
+
+**Sources:** none listed.
+
+### Hom out of a module is left exact and the tensor product is right exact, and neither is exact in general
+
+**Remember:** Left exact keeps the 0 on the left of a short exact sequence, right exact keeps the 0 on the right, and exact keeps both.
+
+*True by definition.* MSC 18A22 (Special properties of functors (faithful, full, etc.)), 18E10, 16D40. arXiv math.CT, math.AC. Level 3: graduate.
+
+**Definition.** A sequence of modules is exact if at each place the image of the map coming in equals the kernel of the map going out. Let F be an additive functor between categories of modules: it sends modules to modules and maps to maps, and it keeps composites, identity maps and sums of maps. F is left exact if for every short exact sequence 0 → A → B → C → 0 the sequence 0 → F(A) → F(B) → F(C) is exact. F is right exact if F(A) → F(B) → F(C) → 0 is exact. F is exact if it is both.
+
+**Problem.** For every module M over a commutative ring, the functor Hom(M, −) is left exact and the functor M ⊗ − is right exact. Neither is exact in general. Take M = ℤ/2 and the sequence 0 → ℤ → ℤ → ℤ/2 → 0, with first map multiplication by 2. The map from Hom(ℤ/2, ℤ) = 0 to Hom(ℤ/2, ℤ/2) = ℤ/2 is not onto. The map ℤ/2 ⊗ ℤ → ℤ/2 ⊗ ℤ is zero on ℤ/2, so it is not one-to-one.
+
+**How the definition helps.** The definitions name exactly what survives. Left exactness of Hom(M, −) restates what a kernel is: a map M → B whose composite to C is zero is the same as a map M → A (our own account). Right exactness of M ⊗ − needs no work with tensors. Maps M ⊗ B → N match maps B → Hom(M, N). So for every N the sequence 0 → Hom(M ⊗ C, N) → Hom(M ⊗ B, N) → Hom(M ⊗ A, N) is exact, and this implies that M ⊗ A → M ⊗ B → M ⊗ C → 0 is exact (our own). The quote gives the general rule for adjoint functors. The work moves to the question of when the lost 0 comes back. Hom(M, −) is exact exactly when M is projective. M ⊗ − is exact exactly when M is flat, which is the definition of a flat module. Ext and Tor measure what is lost.
+
+**Wikipedia:** [Exact functor](https://en.wikipedia.org/wiki/Exact_functor). It says: “Left and right exact functors are ubiquitous mainly because of the following fact: if the functor F is left adjoint to G, then F is right exact and G is left exact.”
+
+**Paper or page:** [Homological Algebra, Lemma 12.7.2](https://stacks.math.columbia.edu/tag/010N). It says: “F is left exact if and only if for every short exact sequence 0 → A → B → C → 0 the sequence 0 → F(A) → F(B) → F(C) is exact.”
 
 **Sources:** none listed.
 
@@ -59300,6 +61088,26 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [A. Grothendieck, Sur quelques points d'algèbre homologique, Tôhoku Math. J. 9 (1957) 119–221](https://doi.org/10.2748/tmj/1178244839)
 
+### A map of pairs that is a homology isomorphism on the spaces and on the subspaces is one on the pairs
+
+**Remember:** In a ladder with two exact rows of five terms, if the four outer vertical maps are isomorphisms, then the middle one is an isomorphism.
+
+*True by definition.* MSC 18E10 (Abelian categories, Grothendieck categories), 55N10. arXiv math.AT, math.CT. Level 3: graduate.
+
+**Definition.** A sequence of modules is exact if at each place the image of the map coming in equals the kernel of the map going out. The five lemma is about a commutative diagram with exact rows A₁ → A₂ → A₃ → A₄ → A₅ and B₁ → B₂ → B₃ → B₄ → B₅ and vertical maps fᵢ : Aᵢ → Bᵢ. It says: if f₂ and f₄ are isomorphisms, f₁ is onto and f₅ is one-to-one, then f₃ is an isomorphism.
+
+**Problem.** For a space X and a subspace A, the relative homology Hₙ(X, A) is the homology of the singular chains of X, the formal sums of maps of simplices into X, modulo those of A. Let f : X → Y be a map that sends A into a subspace B of Y. If f induces isomorphisms Hₙ(X) → Hₙ(Y) and Hₙ(A) → Hₙ(B) for all n, then it induces isomorphisms Hₙ(X, A) → Hₙ(Y, B) for all n. More generally, if two of the three families of maps are isomorphisms, so is the third.
+
+**How the definition helps.** The lemma turns the theorem into bookkeeping. Each pair has a long exact sequence … → Hₙ(A) → Hₙ(X) → Hₙ(X, A) → Hₙ₋₁(A) → Hₙ₋₁(X) → …, and f maps the sequence of (X, A) to that of (Y, B) by a commutative ladder. Take five terms with Hₙ(X, A) in the middle. The four outer maps are isomorphisms, so the lemma applies (our own account). The lemma is two short diagram chases. The map f₃ is one-to-one if f₂ and f₄ are one-to-one and f₁ is onto. It is onto if f₂ and f₄ are onto and f₅ is one-to-one. The work is to have a map between the two rows at all. Without one, isomorphic outer terms prove nothing: ℤ/4 and ℤ/2 ⊕ ℤ/2 both sit between two copies of ℤ/2.
+
+**Wikipedia:** [Five lemma](https://en.wikipedia.org/wiki/Five_lemma). It says: “The five lemma states that, if the rows are exact, m and p are isomorphisms, l is an epimorphism, and q is a monomorphism, then n is also an isomorphism.”
+
+**Paper or page:** [Homological Algebra, Lemma 12.5.20](https://stacks.math.columbia.edu/tag/05QB). It says: “If β, δ are isomorphisms, ϵ is injective, and α is surjective then γ is an isomorphism.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
 ### A reflective embedding into modules makes every Grothendieck category complete
 
 **Remember:** Reflective inside modules, so limits come from modules.
@@ -60010,6 +61818,26 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [The Stacks Project, Sites Modules, Lemma 18.19.2.](https://stacks.math.columbia.edu/tag/03DI)
 
+### Global sections of an exact sequence of sheaves are only left exact: on the punctured plane the function z has no logarithm
+
+**Remember:** A sequence of sheaves is exact when it is exact on every stalk; a surjection of sheaves lifts sections near each point, not on the whole space.
+
+*True by definition.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 55N30, 32C35. arXiv math.AT, math.CV. Level 3: graduate.
+
+**Definition.** A sheaf A of abelian groups on a space X gives a group A(U) of sections for each open set U, and sections that agree on overlaps glue in exactly one way. Its stalk A<sub>x</sub> at a point x is the group of germs: sections near x, counted as equal when they agree near x. A sequence of sheaves A → B → C is exact if A<sub>x</sub> → B<sub>x</sub> → C<sub>x</sub> is exact for every x: the image of the first map is the kernel of the second.
+
+**Problem.** For an exact sequence 0 → A → B → C → 0 of sheaves of abelian groups, the sequence 0 → A(X) → B(X) → C(X) is exact, but the last map need not be onto. On X = ℂ ∖ {0}, let 𝒪 be the sheaf of holomorphic functions, 𝒪<sup>×</sup> the sheaf of holomorphic functions without zeros under multiplication, and ℤ the sheaf of locally constant integer functions. The sequence 0 → ℤ → 𝒪 → 𝒪<sup>×</sup> → 0, with n ↦ 2πin and f ↦ exp(f), is exact. The function z in 𝒪<sup>×</sup>(X) is not exp(f) for any f in 𝒪(X).
+
+**How the definition helps.** Exactness on stalks is the definition that makes the exponential sequence exact. On a disc, a holomorphic function without zeros has a logarithm, so exp is onto on every stalk. If exp(f) = 1, then f is locally a constant in 2πiℤ. Left exactness uses only gluing. A section of B that maps to 0 in C comes from A near each point. These local sections agree on overlaps because A → B is injective, so they glue (our own account). The function z has no logarithm on X: if z = exp(f), then f′ = 1/z, but the integral of 1/z around the unit circle is 2πi and not 0 (our own). The work moves to sheaf cohomology, where H¹(X, A) measures the failure of B(X) → C(X) to be onto.
+
+**Wikipedia:** [Exponential sheaf sequence](https://en.wikipedia.org/wiki/Exponential_sheaf_sequence). It says: “The exponential mapping here is not always a surjective map on sections; this can be seen for example when M is a punctured disk in the complex plane. The exponential map is surjective on the stalks: Given a germ g of an holomorphic function at a point P such that g(P) ≠ 0, one can take the logarithm of g in a neighborhood of P.”
+
+**Paper or page:** [Sheaves of Modules, Lemma 17.3.1](https://stacks.math.columbia.edu/tag/01AG). It says: “Moreover a complex ℱ → 𝒢 → ℋ is exact at 𝒢 if and only if for all x ∈ X the complex ℱ<sub>x</sub> → 𝒢<sub>x</sub> → ℋ<sub>x</sub> is exact at 𝒢<sub>x</sub>.”
+
+**Sources:**
+
+- [G. E. Bredon, Sheaf Theory, second edition, Graduate Texts in Mathematics, Springer, 1997](https://doi.org/10.1007/978-1-4612-0647-7)
+
 ### Inverse image defined as a left adjoint makes inverse images compose
 
 **Remember:** Direct images compose, so their left adjoints compose in reverse order.
@@ -60136,6 +61964,26 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [A. Vistoli, Notes on Grothendieck topologies, fibered categories and descent theory, arXiv:math/0412512](https://arxiv.org/abs/math/0412512)
 - [G. Laumon and L. Moret-Bailly, Champs algébriques, Springer, 2000](https://doi.org/10.1007/978-3-540-24899-6)
+
+### The stalk of an inverse image sheaf at x is the stalk at f(x), so the inverse image functor is exact
+
+**Remember:** The direct image takes sections over preimages; the inverse image is its left adjoint, and its stalk at x is the stalk at f(x).
+
+*True by definition.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 54B40, 55N30. arXiv math.AT, math.AG. Level 3: graduate.
+
+**Definition.** Let f : X → Y be a continuous map. A sheaf gives a set of sections for each open set, and sections that agree on overlaps glue in exactly one way. The stalk at a point is the set of germs: sections near the point, counted as equal when they agree near it. The direct image of a sheaf F on X is the sheaf f<sub>\*</sub>F on Y with (f<sub>\*</sub>F)(V) = F(f⁻¹(V)). The inverse image f⁻¹G of a sheaf G on Y is the sheaf associated with the presheaf that sends U to the direct limit of G(V) over the open sets V that contain f(U). The associated sheaf is the nearest sheaf to a presheaf, and it has the same stalks. Maps f⁻¹G → F are the same as maps G → f<sub>\*</sub>F.
+
+**Problem.** For every point x of X, the stalk of f⁻¹G at x is the stalk of G at f(x). So f⁻¹ sends exact sequences of sheaves of abelian groups to exact sequences. The functor f<sub>\*</sub> is only left exact. For the map from X to a point, the inverse image of a set A is the constant sheaf with value A, and the direct image of F is the set F(X) of global sections.
+
+**How the definition helps.** The definition of f⁻¹ uses the open sets around f(U). As U shrinks to x, these become the open sets around f(x), so the presheaf has the stalk of G at f(x). The associated sheaf has the same stalk. A sequence of sheaves is exact exactly when it is exact on all stalks, so f⁻¹ is exact. The work is the associated sheaf, and it is needed: for the map to a point, the presheaf gives the set A to every open set, and that is not a sheaf. The direct image is not exact, because for the map to a point it takes global sections (our own).
+
+**Wikipedia:** [Inverse image functor](https://en.wikipedia.org/wiki/Inverse_image_functor), [Direct image functor](https://en.wikipedia.org/wiki/Direct_image_functor). It says: “While f⁻¹ is more complicated to define than f<sub>\*</sub>, the stalks are easier to compute: given a point x ∈ X, one has (f⁻¹𝒢)<sub>x</sub> ≅ 𝒢<sub>f(x)</sub>. f⁻¹ is an exact functor, as can be seen by the above calculation of the stalks.”
+
+**Paper or page:** [Sheaves on Spaces, Lemma 6.21.5](https://stacks.math.columbia.edu/tag/008H), [Sheaves on Spaces, Lemma 6.21.8](https://stacks.math.columbia.edu/tag/008K), [Sheaves of Modules, Lemma 17.3.3](https://stacks.math.columbia.edu/tag/01AJ). It says: “Let x ∈ X. Let 𝒢 be a sheaf of sets on Y. There is a canonical bijection of stalks (f⁻¹𝒢)<sub>x</sub> = 𝒢<sub>f(x)</sub>.”
+
+**Sources:**
+
+- [B. Iversen, Cohomology of Sheaves, Universitext, Springer, 1986](https://doi.org/10.1007/978-3-642-82783-9)
 
 ### Defining K₀ of triangulated categories by triangles makes shifts negate classes
 
@@ -60454,6 +62302,44 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [B. Banaschewski, G. Bruns, Categorical characterization of the MacNeille completion, Archiv der Mathematik 18 (1967) 369–377](https://doi.org/10.1007/BF01898828)
 
+### A left exact functor is exact exactly when its first right derived functor is zero
+
+**Remember:** Apply the functor to an injective resolution and take cohomology; for a left derived functor, use a projective resolution and take homology.
+
+*True by definition.* MSC 18G10 (Resolutions; derived functors (category-theoretic aspects)), 13D07. arXiv math.CT, math.KT. Level 3: graduate.
+
+**Definition.** An additive functor F from modules over a ring to abelian groups is left exact if it sends each exact sequence 0 → A → B → C to an exact sequence 0 → F(A) → F(B) → F(C). A module I is injective if every map from a submodule of a module M to I extends to M. An injective resolution of X is an exact sequence 0 → X → I⁰ → I¹ → ⋯ in which every Iⁿ is injective. The right derived functor RⁿF(X) is the cohomology, kernel modulo image, at F(Iⁿ) of the complex 0 → F(I⁰) → F(I¹) → ⋯. The left derived functors LₙG of a right exact functor G use a resolution ⋯ → P₁ → P₀ → X → 0 by projective modules, the direct summands of free modules, and take homology.
+
+**Problem.** The functor R⁰F is naturally isomorphic to F. Each short exact sequence 0 → A → B → C → 0 gives a long exact sequence 0 → F(A) → F(B) → F(C) → R¹F(A) → R¹F(B) → ⋯. So F keeps every short exact sequence exact exactly when R¹F = 0. For example, F = Hom(ℤ/2, −) on abelian groups has R¹F(ℤ) ≅ ℤ/2, so it is not exact.
+
+**How the definition helps.** The definition gives R⁰F(X) as the kernel of F(I⁰) → F(I¹). Left exactness, applied to 0 → X → I⁰ → I¹, says that this kernel is F(X). If R¹F = 0, the long exact sequence stops at F(C) → 0. If F is exact, the complex F(I⁰) → F(I¹) → ⋯ is exact after its first term, so RⁿF = 0 for n ≥ 1. In the example, apply F to the injective resolution 0 → ℤ → ℚ → ℚ/ℤ → 0: Hom(ℤ/2, ℚ) = 0 and Hom(ℤ/2, ℚ/ℤ) ≅ ℤ/2 (our own). The work is in two theorems. The groups RⁿF(X) do not depend on the resolution. A short exact sequence has compatible resolutions, and these give the long exact sequence.
+
+**Wikipedia:** [Derived functor](https://en.wikipedia.org/wiki/Derived_functor). It says: “From this we see that F is an exact functor if and only if R¹F=0; so in a sense the right derived functors of F measure "how far" F is from being exact. … Note that left exactness means that 0 → F(X) → F(I⁰) → F(I¹) is exact, so R⁰F(X) = F(X), so we only get something interesting for i&gt;0.”
+
+**Sources:**
+
+- [Henri Cartan and Samuel Eilenberg, Homological Algebra, Princeton University Press (1956)](https://doi.org/10.1515/9781400883844)
+- [C. A. Weibel, An Introduction to Homological Algebra, Cambridge University Press (1994)](https://doi.org/10.1017/CBO9781139644136)
+
+### A module map lifts to a chain map of projective resolutions, and two lifts are chain homotopic
+
+**Remember:** An exact sequence … → P₁ → P₀ → M → 0 in which every Pₙ is projective.
+
+*True by definition.* MSC 18G10 (Resolutions; derived functors (category-theoretic aspects)), 18G05, 16E05. arXiv math.KT, math.AC. Level 3: graduate.
+
+**Definition.** A module P is projective if every map from P to the target of a surjection lifts through the surjection: for g : B → C onto and u : P → C there is v : P → B with gv = u. Free modules are projective. A projective resolution of a module M is an exact sequence … → P₂ → P₁ → P₀ → M → 0 in which every Pₙ is projective. Exact means that at each place the image of the map coming in equals the kernel of the map going out.
+
+**Problem.** The comparison theorem. Let … → P₁ → P₀ → M → 0 be a projective resolution, and let … → Q₁ → Q₀ → N → 0 be any exact sequence. Then every module map M → N lifts to a chain map: maps fₙ : Pₙ → Qₙ that commute with the maps of the two sequences. Any two lifts differ by ∂h + h∂ for some maps hₙ : Pₙ → Qₙ₊₁, where ∂ stands for the maps of the sequences. So two projective resolutions of M are chain homotopy equivalent. For an additive functor F, the homology of … → F(P₁) → F(P₀) → 0 then does not depend on the resolution. For F = − ⊗ A it is Torₙ(M, A).
+
+**How the definition helps.** The two halves of the definition work on different sides: projective on the source, exact on the target. Build fₙ by induction. The map P₀ → M → N lifts through the surjection Q₀ → N. Given fₙ₋₁, the composite fₙ₋₁∂ : Pₙ → Qₙ₋₁ lands in the kernel of ∂, because ∂fₙ₋₁∂ = fₙ₋₂∂∂ = 0. By exactness Qₙ maps onto this kernel, so fₙ₋₁∂ lifts to fₙ (our own account). The maps hₙ come in the same way. The Stacks Project lemma is the general form, numbered upwards. 'Projective' is needed: ℤ/2 is a resolution of itself with one term, and it gives zero in degree 1 after − ⊗ ℤ/2. The free resolution 0 → ℤ → ℤ → ℤ/2 → 0 gives Tor₁(ℤ/2, ℤ/2) = ℤ/2.
+
+**Paper or page:** [Derived Categories, Lemma 13.19.6](https://stacks.math.columbia.edu/tag/0649), [Derived Categories, Lemma 13.19.7](https://stacks.math.columbia.edu/tag/064A). It says: “… where P<sup>•</sup> is bounded above and consists of projective objects, and α is a quasi-isomorphism. There exists a map of complexes β making the diagram commute up to homotopy.”
+
+**Sources:**
+
+- [H. Cartan and S. Eilenberg, Homological Algebra, Princeton University Press, 1956](https://doi.org/10.1515/9781400883844)
+- [C. A. Weibel, An Introduction to Homological Algebra, Cambridge Studies in Advanced Mathematics 38, Cambridge University Press, 1994](https://doi.org/10.1017/CBO9781139644136)
+
 ### A two-term product complex makes higher derived limits of towers vanish
 
 **Remember:** R lim lives on two terms, so nothing survives above degree one.
@@ -60729,6 +62615,44 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Sources:** none listed.
 
+### Ext¹ of ℤ/m and B is B/mB, so ℤ/p has exactly p classes of extensions by ℤ/p
+
+**Remember:** Apply Hom(−, B) to a projective resolution of A and take cohomology; in degree 1 the result counts the extensions of A by B.
+
+*True by definition.* MSC 18G15 (Ext and Tor, generalizations, Künneth formula (category-theoretic aspects)), 13D07, 20K35. arXiv math.KT, math.AC. Level 3: graduate.
+
+**Definition.** Let A and B be modules over a commutative ring R. A projective resolution of A is an exact sequence ⋯ → P₁ → P₀ → A → 0 in which every Pᵢ is projective, that is, a direct summand of a free module. The group Extⁱ(A, B) is the cohomology in degree i, kernel modulo image, of the complex 0 → Hom(P₀, B) → Hom(P₁, B) → ⋯. It does not depend on the resolution, and Ext⁰(A, B) = Hom(A, B).
+
+**Problem.** Let u be an element of R that is not a zero divisor. Then Ext¹(R/(u), B) ≅ B/uB. So Ext¹(ℤ/m, B) ≅ B/mB for m ≥ 1, and Ext¹(ℤ/p, ℤ/p) ≅ ℤ/p for a prime p. An extension of A by B is a short exact sequence 0 → B → E → A → 0. Two extensions are equivalent if an isomorphism of the middle terms commutes with the maps from B and to A. The elements of Ext¹(A, B) match the equivalence classes of extensions one to one. So ℤ/p has exactly p classes of extensions by ℤ/p.
+
+**How the definition helps.** The definition reduces the computation to one cokernel. The sequence 0 → R → R → R/(u) → 0, with first map multiplication by u, is a free resolution. Applying Hom(−, B) gives the complex B → B, multiplication by u, and its cohomology in degree 1 is B/uB. The work is in two theorems: Ext does not depend on the resolution, and the extension classes match Ext¹. The count can be checked by hand (our own). One class is the split extension, with E = ℤ/p ⊕ ℤ/p. The other p − 1 classes have E = ℤ/p². If the first map sends 1 to pa and the second sends 1 to b, the class is fixed by the nonzero product ab modulo p.
+
+**Wikipedia:** [Ext functor](https://en.wikipedia.org/wiki/Ext_functor). It says: “There is a one-to-one correspondence between equivalence classes of extensions of A by B and elements of Ext<sub>R</sub><sup>1</sup>(A,B).”
+
+**Sources:**
+
+- [Reinhold Baer, Erweiterung von Gruppen und ihren Isomorphismen, Mathematische Zeitschrift 38 (1934) 375–416](https://doi.org/10.1007/BF01170643)
+- [Samuel Eilenberg and Saunders MacLane, Group extensions and homology, Annals of Mathematics 43 (1942), beginning on page 757](https://doi.org/10.2307/1968966)
+
+### For an injective module E, the derived adjunction of tensor and Hom gives Hom(Tor(M, N), E) ≅ Ext(M, Hom(N, E))
+
+**Remember:** Replace the first module by a projective resolution; then tensor, or take Hom, and keep the whole complex.
+
+*True by definition.* MSC 18G15 (Ext and Tor, generalizations, Künneth formula (category-theoretic aspects)), 18G80, 13D07. arXiv math.KT, math.AC. Level 3: graduate.
+
+**Definition.** Let M and N be modules over a commutative ring R. Choose a projective resolution P of M: an exact sequence ⋯ → P₁ → P₀ → M → 0 with projective terms. The derived tensor product M ⊗ᴸ N is the complex P ⊗ N, and RHom(M, N) is the complex Hom(P, N). Another resolution gives a quasi-isomorphic complex: a chain map joins the two and is an isomorphism on cohomology. So each is one object of the derived category D(R), where quasi-isomorphisms are inverted. Their cohomology groups are Torᵢ(M, N), in degree −i, and Extⁱ(M, N). Both constructions extend to all complexes of modules.
+
+**Problem.** For all complexes K, L and M of R-modules there is a natural isomorphism RHom(K ⊗ᴸ L, M) ≅ RHom(K, RHom(L, M)) in D(R). Now let M and N be modules, and let E be an injective module, so that Hom(−, E) keeps exact sequences exact. Then cohomology in degree i gives Hom(Torᵢ(M, N), E) ≅ Extⁱ(M, Hom(N, E)). So if N is flat, that is, − ⊗ N keeps exact sequences exact, then Hom(N, E) is injective.
+
+**How the definition helps.** Each definition keeps the resolution inside the object, so the adjunction for modules, Hom(A ⊗ B, C) ≅ Hom(A, Hom(B, C)), passes to the derived functors. For the special case, let P be a projective resolution of M (our own account). The adjunction in each degree gives an isomorphism of complexes Hom(P ⊗ N, E) ≅ Hom(P, Hom(N, E)). The left complex has cohomology Hom(Hᵢ(P ⊗ N), E) in degree i, because Hom(−, E) is exact. This is Hom(Torᵢ(M, N), E). The right complex has cohomology Extⁱ(M, Hom(N, E)) by definition. If N is flat, Tor₁(M, N) = 0, so Ext¹(M, Hom(N, E)) = 0 for all M, and Hom(N, E) is injective. The work is to define both functors on complexes that are not bounded.
+
+**Paper or page:** [More on Algebra, Lemma 15.75.1](https://stacks.math.columbia.edu/tag/0A65). It says: “Let R be a ring. Let K, L, M be objects of D(R). There is a canonical isomorphism RHom<sub>R</sub>(K, RHom<sub>R</sub>(L, M)) = RHom<sub>R</sub>(K ⊗<sub>R</sub><sup>𝐋</sup> L, M) in D(R) functorial in K, L, M which recovers (15.75.0.1) by taking H⁰.”
+
+**Sources:**
+
+- [Henri Cartan and Samuel Eilenberg, Homological Algebra, Princeton University Press (1956)](https://doi.org/10.1515/9781400883844)
+- [R. Hartshorne, Residues and Duality, Lecture Notes in Mathematics, Springer (1966)](https://doi.org/10.1007/BFb0080482)
+
 ### Hereditary rings make the Künneth theorem a short exact sequence
 
 **Remember:** Resolutions of length one leave room for only one Tor term.
@@ -60821,6 +62745,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Samuel Eilenberg and Saunders MacLane, Group extensions and homology, Annals of Mathematics 43 (1942), 757–831](https://doi.org/10.2307/1968966)
+
+### Tor₁ of ℤ/m and an abelian group B is the m-torsion subgroup of B
+
+**Remember:** Tensor a projective resolution of the first module with the second module and take homology.
+
+*True by definition.* MSC 18G15 (Ext and Tor, generalizations, Künneth formula (category-theoretic aspects)), 13D07. arXiv math.KT, math.AC. Level 3: graduate.
+
+**Definition.** Let A and B be modules over a commutative ring R, and write ⊗ for the tensor product over R. A projective resolution of A is an exact sequence ⋯ → P₁ → P₀ → A → 0 in which every Pᵢ is projective, that is, a direct summand of a free module. The group Torᵢ(A, B) is the homology in degree i, kernel modulo image, of the complex ⋯ → P₁ ⊗ B → P₀ ⊗ B → 0. It does not depend on the resolution, and Tor₀(A, B) = A ⊗ B.
+
+**Problem.** Let u be an element of R that is not a zero divisor: ur = 0 only for r = 0. Then Tor₁(R/(u), B) is the u-torsion submodule {x ∈ B : ux = 0}, and Torᵢ(R/(u), B) = 0 for i ≥ 2. This is the reason for the name Tor. For R = ℤ and m ≥ 1, Tor₁(ℤ/m, B) is the subgroup of elements x of B with mx = 0. So Tor₁(ℤ/m, ℤ/n) ≅ ℤ/d, where d is the greatest common divisor of m and n. Also Tor₁(ℤ/m, B) = 0 when B has no nonzero element of finite order.
+
+**How the definition helps.** The definition reduces the theorem to one kernel. Since u is not a zero divisor, the sequence 0 → R → R → R/(u) → 0, with first map multiplication by u, is a free resolution of R/(u). Tensoring it with B gives the complex B → B, multiplication by u, in degrees 1 and 0. Its homology in degree 1 is {x : ux = 0}. Its homology in degree 0 is B/uB, which is R/(u) ⊗ B. The work is the theorem that Tor does not depend on the resolution: any two projective resolutions are chain homotopy equivalent.
+
+**Wikipedia:** [Tor functor](https://en.wikipedia.org/wiki/Tor_functor). It says: “where B\[u\] = {x ∈ B : ux = 0} is the u-torsion subgroup of B. This is the explanation for the name Tor.”
+
+**Sources:**
+
+- [Eduard Čech, Les groupes de Betti d'un complexe infini, Fundamenta Mathematicae 25 (1935) 33–44](https://doi.org/10.4064/fm-25-1-33-44)
+- [Henri Cartan and Samuel Eilenberg, Homological Algebra, Princeton University Press (1956)](https://doi.org/10.1515/9781400883844)
 
 ### Vanishing Ext² makes every bounded complex split into its cohomology
 
@@ -61093,6 +63036,86 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [Paul G. Goerss and John F. Jardine, Simplicial Homotopy Theory, Progress in Mathematics 174, Birkhäuser (1999)](https://doi.org/10.1007/978-3-0348-8707-6)
 
+### A contractible complex stays exact after every additive functor
+
+**Remember:** A chain homotopy is a family of maps h one degree up with ∂h + h∂ = f − g; a complex is contractible when its identity map is ∂h + h∂.
+
+*True by definition. Confidence: medium.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 55U15. arXiv math.AT, math.KT. Level 3: graduate.
+
+**Definition.** A chain complex C is a sequence of modules Cₙ with maps ∂ : Cₙ → Cₙ₋₁ such that ∂∂ = 0. Its homology Hₙ(C) is the kernel of ∂ on Cₙ modulo the image of ∂ from Cₙ₊₁. A chain map f : C → D is a family of maps fₙ : Cₙ → Dₙ with ∂f = f∂. A chain homotopy between chain maps f and g is a family of maps hₙ : Cₙ → Dₙ₊₁ with ∂h + h∂ = f − g. The complex C is contractible if its identity map is chain homotopic to zero: ∂h + h∂ = id for some h.
+
+**Problem.** A contractible complex is exact: all its homology groups are zero. It stays exact after every additive functor F, that is, a functor between categories of modules that keeps sums of maps, such as M ⊗ − or Hom(M, −). An exact complex that is not contractible can lose exactness. The complex 0 → ℤ → ℤ → ℤ/2 → 0, with first map multiplication by 2, is exact. After − ⊗ ℤ/2 it becomes 0 → ℤ/2 → ℤ/2 → ℤ/2 → 0 with first map zero, which is not exact.
+
+**How the definition helps.** Contractible is an equation between maps, and an additive functor keeps equations. If z is a cycle, then z = ∂h(z) + h∂(z) = ∂(h(z)), so z is a boundary. An additive functor F keeps composites, sums and identity maps. So F(∂)F(h) + F(h)F(∂) = id, and F(C) is contractible again (our own account). Exactness alone is a statement about kernels and images, and F need not keep those. The quote makes the same point for chain homotopic maps: they induce equal maps on homology. The work is to find h. A complex is contractible exactly when it is exact and each module of cycles Zₙ is a direct summand of Cₙ (our own). The example fails this test: its cycles 2ℤ are not a direct summand of ℤ.
+
+**Wikipedia:** [Chain complex](https://en.wikipedia.org/wiki/Chain_complex), [Homotopy category of chain complexes](https://en.wikipedia.org/wiki/Homotopy_category_of_chain_complexes). It says: “The map hd<sub>A</sub> + d<sub>B</sub>h is easily verified to induce the zero map on homology, for any h. It immediately follows that f and g induce the same map on homology.”
+
+**Sources:**
+
+- [C. A. Weibel, An Introduction to Homological Algebra, Cambridge Studies in Advanced Mathematics 38, Cambridge University Press, 1994](https://doi.org/10.1017/CBO9781139644136)
+
+### A first-quadrant double complex with exact rows has an exact total complex, so a resolution of either variable computes Tor
+
+**Remember:** A grid of modules whose rows and columns are chain complexes; the total complex adds up each diagonal p + q = n.
+
+*True by definition.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 18G15, 18G40. arXiv math.KT, math.AC. Level 3: graduate.
+
+**Definition.** A chain complex has maps ∂ that lower the degree by 1, with ∂∂ = 0. It is exact if each image equals the next kernel. A double complex is a grid of modules C<sub>p,q</sub> with horizontal maps ∂′, which lower p by 1, and vertical maps ∂″, which lower q by 1, such that ∂′∂′ = 0, ∂″∂″ = 0 and ∂′∂″ = ∂″∂′. It is first-quadrant if C<sub>p,q</sub> = 0 unless p ≥ 0 and q ≥ 0. Its total complex has in degree n the direct sum of the C<sub>p,q</sub> with p + q = n, with boundary ∂′ + (−1)<sup>p</sup> ∂″ on C<sub>p,q</sub>. Some books take ∂′∂″ = −∂″∂′ and drop the sign.
+
+**Problem.** Let C be a first-quadrant double complex. If every row is exact, or every column is exact, then the total complex is exact. An exact row is also exact at its end, so ∂′ is onto in the column p = 0. Now let P → A and Q → B be projective resolutions over a commutative ring. Then P ⊗ B, A ⊗ Q and the total complex of the double complex P<sub>p</sub> ⊗ Q<sub>q</sub> have the same homology. So a resolution of either variable computes Torₙ(A, B).
+
+**How the definition helps.** Exact rows clear a diagonal one entry at a time. Let x be a cycle of degree n in the total complex. Its row is exact, so its entry at (0, n) is ∂′y for some y. Subtract the total boundary of y. Then the entry at (1, n − 1) is a cycle of its row, so the step repeats. After n + 1 steps nothing is left, so x is a boundary (our own account). For Tor, add P ⊗ B to the grid as a new row q = −1. Each column becomes P<sub>p</sub> ⊗ (… → Q₀ → B → 0), which is exact because P<sub>p</sub> is projective, so flat. So the enlarged total complex is exact. It has P ⊗ B as a subcomplex, with quotient the total complex of P ⊗ Q shifted by one. The long exact sequence of homology matches the two. A new column A ⊗ Q handles the other variable (our own). The Stacks Project lemma is this enlarged form, numbered upwards.
+
+**Wikipedia:** [Tor functor](https://en.wikipedia.org/wiki/Tor_functor), [Double complex](https://en.wikipedia.org/wiki/Double_complex). It says: “Cartan and Eilenberg showed that these constructions are independent of the choice of projective resolution, and that both constructions yield the same Tor groups.”
+
+**Paper or page:** [Homological Algebra, Lemma 12.25.4](https://stacks.math.columbia.edu/tag/0133), [Homological Algebra, Definition 12.18.3](https://stacks.math.columbia.edu/tag/012Z). It says: “The complex A<sup>p,•</sup> is exact in all degrees q ≠ 0 and the morphism K<sup>p</sup> → A<sup>p,0</sup> induces an isomorphism K<sup>p</sup> → Ker(d<sub>2</sub><sup>p,0</sup>). Then α induces a quasi-isomorphism K<sup>•</sup> ⟶ Tot(A<sup>•,•</sup>) of complexes.”
+
+**Sources:**
+
+- [H. Cartan and S. Eilenberg, Homological Algebra, Princeton University Press, 1956](https://doi.org/10.1515/9781400883844)
+- [C. A. Weibel, An Introduction to Homological Algebra, Cambridge Studies in Advanced Mathematics 38, Cambridge University Press, 1994](https://doi.org/10.1017/CBO9781139644136)
+
+### A quasi-isomorphism between bounded below complexes of projective modules has an inverse up to chain homotopy
+
+**Remember:** A chain map that induces an isomorphism on every homology group.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 18G05, 18G80. arXiv math.KT, math.CT. Level 3: graduate.
+
+**Definition.** A chain complex C is a sequence of modules Cₙ with maps ∂ : Cₙ → Cₙ₋₁ such that ∂∂ = 0, and its homology Hₙ(C) is the kernel of ∂ modulo the image of ∂. A chain map f : C → D is a family of maps Cₙ → Dₙ that commute with ∂. It is a quasi-isomorphism if each induced map Hₙ(C) → Hₙ(D) is an isomorphism. A chain homotopy equivalence is a chain map f with a chain map g back such that gf and fg each differ from the identity by a map of the form ∂h + h∂. Every chain homotopy equivalence is a quasi-isomorphism.
+
+**Problem.** A module P is projective if every map from P lifts through every surjection. Let f : P → Q be a quasi-isomorphism of complexes of projective modules, with Pₙ = Qₙ = 0 for all n below some bound. Then f is a chain homotopy equivalence. This fails without projective modules. Let C have C₁ = C₀ = ℤ with ∂ multiplication by 2, and let D be ℤ/2 in degree 0. The quotient map C → D is a quasi-isomorphism. Every chain map D → C is zero, so C → D has no inverse up to chain homotopy.
+
+**How the definition helps.** The definition asks only what homology can see, so it is easy to check and hard to invert. The proof has two steps. First, the mapping cone of f, the complex with terms Pₙ₋₁ ⊕ Qₙ, is exact exactly when f is a quasi-isomorphism. Second, a bounded below exact complex of projective modules is contractible: its identity map is ∂h + h∂. One builds h from the bottom degree up, by lifting maps from projective modules. This is the quoted lemma for the identity map of the cone; its 'bounded above' is 'bounded below' here, because the Stacks Project numbers degrees upwards. A contraction of the cone gives g and both homotopies (our own account). In the example C is projective, but D is not.
+
+**Wikipedia:** [Quasi-isomorphism](https://en.wikipedia.org/wiki/Quasi-isomorphism), [Homotopy category of chain complexes](https://en.wikipedia.org/wiki/Homotopy_category_of_chain_complexes). It says: “In particular a homotopy equivalence is a quasi-isomorphism. (The converse is false in general.)”
+
+**Paper or page:** [Derived Categories, Lemma 13.19.4](https://stacks.math.columbia.edu/tag/0647). It says: “Let K<sup>•</sup> be an acyclic complex. Let P<sup>•</sup> be bounded above and consisting of projective objects. Any morphism P<sup>•</sup> → K<sup>•</sup> is homotopic to zero.”
+
+**Sources:**
+
+- [C. A. Weibel, An Introduction to Homological Algebra, Cambridge Studies in Advanced Mathematics 38, Cambridge University Press, 1994](https://doi.org/10.1017/CBO9781139644136)
+
+### A short exact sequence of chain complexes gives a long exact sequence of homology groups
+
+**Remember:** Lift a cycle of C to B, take its boundary, and pull the result back to A.
+
+*Makes the theorem clean to state or prove.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 18E10, 55N10. arXiv math.AT, math.KT. Level 3: graduate.
+
+**Definition.** A chain complex C is a sequence of modules Cₙ with maps ∂ : Cₙ → Cₙ₋₁ such that ∂∂ = 0. Its homology Hₙ(C) is the cycles (the kernel of ∂) modulo the boundaries (the image of ∂). A short exact sequence of chain complexes 0 → A → B → C → 0 is a pair of maps i and p that commute with ∂, such that in each degree i is one-to-one, p is onto, and the image of i is the kernel of p. The connecting homomorphism δ : Hₙ(C) → Hₙ₋₁(A) sends the class of a cycle c to the class of a, where p(b) = c and i(a) = ∂b.
+
+**Problem.** For every short exact sequence of chain complexes 0 → A → B → C → 0, the sequence … → Hₙ(A) → Hₙ(B) → Hₙ(C) → Hₙ₋₁(A) → Hₙ₋₁(B) → … is exact, with δ as the map Hₙ(C) → Hₙ₋₁(A). The snake lemma is the case of complexes with two nonzero terms. A map between two short exact sequences of modules, with vertical maps α, β, γ, gives an exact sequence 0 → ker α → ker β → ker γ → coker α → coker β → coker γ → 0.
+
+**How the definition helps.** The diagram forces the definition of δ, and each step uses one part of exactness. The lift b exists because p is onto. The element ∂b maps to ∂c = 0 in C, so it is i(a) for exactly one a. This a is a cycle, because i(∂a) = ∂∂b = 0 and i is one-to-one. Another choice of b, or of c in its class, changes a by a boundary. The work is the diagram chase that proves exactness at the three kinds of places (our own account). Homology does not keep short exact sequences exact: Hₙ(B) → Hₙ(C) need not be onto, and δ records what is missed. The long exact sequence of a pair of spaces comes from this theorem, and so do those of Tor and Ext.
+
+**Wikipedia:** [Snake lemma](https://en.wikipedia.org/wiki/Snake_lemma), [Zig-zag lemma](https://en.wikipedia.org/wiki/Zig-zag_lemma). It says: “The important statement of the lemma is that a connecting homomorphism d exists which completes the exact sequence.”
+
+**Paper or page:** [Homological Algebra, Lemma 12.13.6](https://stacks.math.columbia.edu/tag/0111), [Homological Algebra, Lemma 12.5.17](https://stacks.math.columbia.edu/tag/010H). It says: “Suppose that 0 → A<sub>•</sub> → B<sub>•</sub> → C<sub>•</sub> → 0 is a short exact sequence of chain complexes of 𝒜. Then there is a canonical long exact homology sequence”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+- [C. A. Weibel, An Introduction to Homological Algebra, Cambridge Studies in Advanced Mathematics 38, Cambridge University Press, 1994](https://doi.org/10.1017/CBO9781139644136)
+
 ### Defining cones by maps out of them makes null homotopies extend
 
 **Remember:** A map out of the cone carries its own null homotopy.
@@ -61183,6 +63206,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [C. A. Weibel, An Introduction to Homological Algebra, Cambridge University Press (1994)](https://doi.org/10.1017/CBO9781139644136)
 
+### Over a field, the cohomology of the dual complex is the dual of the homology
+
+**Remember:** Apply Hom(−, G) to every term and turn every arrow around, so the maps now raise the degree.
+
+*True by definition.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 55U20, 55N10. arXiv math.AT, math.KT. Level 3: graduate.
+
+**Definition.** A chain complex C is a sequence of modules Cₙ with maps ∂ : Cₙ → Cₙ₋₁ such that ∂∂ = 0. Its homology is Hₙ(C) = Zₙ/Bₙ, where Zₙ is the kernel of ∂ on Cₙ (the cycles) and Bₙ is the image of ∂ from Cₙ₊₁ (the boundaries). A cochain complex has maps δ : Cⁿ → Cⁿ⁺¹ with δδ = 0 instead. Its cohomology Hⁿ is the kernel of δ (the cocycles) modulo the image of δ (the coboundaries). The dual of C with coefficients in a module G is the cochain complex with Cⁿ = Hom(Cₙ, G) and δ(φ) = φ∘∂. Its cohomology is written Hⁿ(C; G).
+
+**Problem.** Let C be a chain complex of vector spaces over a field k. Then evaluation of cocycles on cycles gives an isomorphism Hⁿ(C; k) ≅ Hom(Hₙ(C), k) for every n. Over ℤ this fails. Let C have C₁ = C₀ = ℤ with ∂ multiplication by 2. Then H₀(C) = ℤ/2 and H₁(C) = 0, so Hom(Hₙ(C), ℤ) = 0 for all n. But H¹(C; ℤ) = ℤ/2.
+
+**How the definition helps.** Over a field every linear map on a subspace extends to the whole space, and the proof needs only this. A cocycle is a map Cₙ → k that vanishes on Bₙ, since δ(φ) = φ∘∂. A coboundary vanishes on Zₙ, and a map that vanishes on Zₙ factors through Cₙ/Zₙ ≅ Bₙ₋₁. It is a coboundary exactly when its map on Bₙ₋₁ extends to Cₙ₋₁, and over a field it always does. Also every map Zₙ/Bₙ → k extends to Cₙ/Bₙ. So the cohomology is Hom(Zₙ/Bₙ, k) (our own account). Over ℤ maps need not extend. In the example the map 2ℤ → ℤ that sends 2 to 1 does not extend to ℤ, and it gives the nonzero class in H¹. The group Ext¹(Hₙ₋₁(C), G) measures this failure. For a complex of free abelian groups it is the first term of the quoted exact sequence. Here Ext¹(ℤ/2, ℤ) = ℤ/2.
+
+**Wikipedia:** [Universal coefficient theorem](https://en.wikipedia.org/wiki/Universal_coefficient_theorem), [Chain complex](https://en.wikipedia.org/wiki/Chain_complex). It says: “There is a universal coefficient theorem for cohomology involving the Ext functor, which asserts that there is a natural short exact sequence 0 → Ext<sub>R</sub><sup>1</sup>(H<sub>i−1</sub>(X; R), G) → H<sup>i</sup>(X; G) → Hom<sub>R</sub>(H<sub>i</sub>(X; R), G) → 0.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
 ### Pretriangulated dg categories give triangulated homotopy categories and exact functors
 
 **Remember:** Take cones at the dg level, and ho(A) gets its triangles free.
@@ -61261,6 +63302,64 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [A. I. Bondal and M. M. Kapranov, Enhanced triangulated categories, Math. USSR Sbornik (1991)](https://doi.org/10.1070/SM1991v070n01ABEH001253)
 
+### The cone of the inclusion into a mapping cone is the shift of the source, up to chain homotopy equivalence
+
+**Remember:** The shift moves a complex one place to the left and changes the sign of d; the cone of f is the shift of the source plus the target, with f added to d.
+
+*True by definition. Confidence: medium.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 18G80. arXiv math.CT, math.KT. Level 3: graduate.
+
+**Definition.** Let f : A → B be a chain map of complexes of modules, with differentials d : Aⁿ → Aⁿ⁺¹ and d : Bⁿ → Bⁿ⁺¹. The shift A\[1\] has Aⁿ⁺¹ in degree n and differential −d. The mapping cone C(f) has Aⁿ⁺¹ ⊕ Bⁿ in degree n and differential (a, b) ↦ (−da, f(a) + db). The inclusion i : B → C(f), b ↦ (0, b), and the projection p : C(f) → A\[1\], (a, b) ↦ a, are chain maps. Some authors use other signs.
+
+**Problem.** For every chain map f : A → B, the mapping cone C(i) of the inclusion i : B → C(f) is chain homotopy equivalent to A\[1\]. The equivalence is the projection q : C(i) → A\[1\], (b′, a, b) ↦ a, and q composed with the inclusion C(f) → C(i) is p. So repeated cones give the sequence A → B → C(f) → A\[1\] → B\[1\] → ⋯, in which A\[1\] → B\[1\] is −f in each degree. In general C(i) is not isomorphic to A\[1\] as a complex.
+
+**How the definition helps.** The two formulas make the proof an explicit check (our own account). C(i) has Bⁿ⁺¹ ⊕ Aⁿ⁺¹ ⊕ Bⁿ in degree n, with differential (b′, a, b) ↦ (−db′, −da, b′ + f(a) + db). The map s : A\[1\] → C(i), a ↦ (−f(a), a, 0), is a chain map, and q ∘ s is the identity. The maps h(b′, a, b) = (b, 0, 0) satisfy d ∘ h + h ∘ d = identity − s ∘ q. So q is a chain homotopy equivalence. The sign −d in the shift is what makes p, q and s chain maps. The theorem is the rotation axiom of a triangulated category, for complexes with chain maps up to homotopy. It fails before homotopy is used: for A = 0 and B ≠ 0, C(i) is the cone of the identity of B, which is not zero. The work is the homotopy h.
+
+**Wikipedia:** [Homotopy category of chain complexes](https://en.wikipedia.org/wiki/Homotopy_category_of_chain_complexes), [Mapping cone (homological algebra)](https://en.wikipedia.org/wiki/Mapping_cone_%28homological_algebra%29). It says: “Furthermore, the rotation of a distinguished triangle is obviously not distinguished in Kom(A), but (less obviously) is distinguished in K(A).”
+
+**Sources:**
+
+- [S. I. Gelfand and Yu. I. Manin, Methods of Homological Algebra, Springer Monographs in Mathematics (2003)](https://doi.org/10.1007/978-3-662-12492-5)
+- [C. A. Weibel, An Introduction to Homological Algebra, Cambridge University Press (1994)](https://doi.org/10.1017/CBO9781139644136)
+
+### The homology of the Hom complex in degree 0 is the group of chain homotopy classes of chain maps
+
+**Remember:** In degree n put all families of maps that raise the degree by n, with no condition, and let the boundary of f be ∂f − (−1)ⁿ f∂.
+
+*True by definition.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 16E45. arXiv math.KT, math.CT. Level 3: graduate.
+
+**Definition.** A chain complex C is a sequence of modules Cₙ with maps ∂ : Cₙ → Cₙ₋₁ such that ∂∂ = 0. Its homology is the kernel of ∂ (the cycles) modulo the image of ∂ (the boundaries). For chain complexes C and D, the Hom complex Hom(C, D) has in degree n all families f of module maps fᵢ : Cᵢ → Dᵢ₊ₙ, one for each integer i, with no condition linking f to ∂. The boundary of f is ∂f − (−1)<sup>n</sup> f∂, of degree n − 1. A chain map is a family f of degree 0 with ∂f = f∂. Chain maps f and g are chain homotopic if f − g = ∂h + h∂ for a family h of degree 1.
+
+**Problem.** The Hom complex is a chain complex. Its cycles of degree 0 are exactly the chain maps C → D. Its boundaries of degree 0 are exactly the chain maps that are chain homotopic to zero. So H₀(Hom(C, D)) is the group of chain homotopy classes of chain maps C → D.
+
+**How the definition helps.** The sign in the boundary is chosen so that both classical notions fall out. For f of degree 0 the boundary is ∂f − f∂, which is zero exactly when f is a chain map. For h of degree 1 the boundary is ∂h + h∂, the general map that is chain homotopic to zero. Homology is cycles modulo boundaries, so H₀ is chain maps modulo chain homotopy (our own account). The quoted Stacks Project formula says this in every degree, with degrees numbered upwards; K(R) there is the category of complexes and homotopy classes of chain maps. The one check is that the boundary of a boundary is zero: the sign makes the two terms ∂f∂ cancel. The work moves to computing this homology. If C is a projective resolution of a module M and D is a module N in degree 0, then H₋ₙ(Hom(C, D)) is Extⁿ(M, N) (our own).
+
+**Wikipedia:** [Chain complex](https://en.wikipedia.org/wiki/Chain_complex). It says: “Moreover, the category of chain complexes of K-modules also has internal Hom: given chain complexes V and W, the internal Hom of V and W, denoted Hom(V,W), is the chain complex with degree n elements given by Π<sub>i</sub> Hom<sub>K</sub>(V<sub>i</sub>, W<sub>i+n</sub>) and differential given by (∂f)(v) = ∂(f(v)) − (−1)<sup>\|f\|</sup> f(∂(v)).”
+
+**Paper or page:** [More on Algebra, Section 15.73](https://stacks.math.columbia.edu/tag/0A8H). It says: “It follows immediately from the construction that we have H<sup>n</sup>(Hom<sup>•</sup>(L<sup>•</sup>, M<sup>•</sup>)) = Hom<sub>K(R)</sub>(L<sup>•</sup>, M<sup>•</sup>\[n\]) for all n ∈ ℤ.”
+
+**Sources:**
+
+- [C. A. Weibel, An Introduction to Homological Algebra, Cambridge Studies in Advanced Mathematics 38, Cambridge University Press, 1994](https://doi.org/10.1017/CBO9781139644136)
+
+### The sign (−1)ᵖ in the boundary of a ⊗ b makes the tensor product of two chain complexes a chain complex
+
+**Remember:** ∂(a ⊗ b) = ∂a ⊗ b + (−1)ᵖ a ⊗ ∂b for a of degree p: when ∂ moves past a, it picks up the sign of the degree of a.
+
+*True by definition.* MSC 18G35 (Chain complexes (category-theoretic aspects), dg categories), 55U25, 55U15. arXiv math.AT, math.KT. Level 3: graduate.
+
+**Definition.** A chain complex C is a sequence of modules Cₙ with maps ∂ : Cₙ → Cₙ₋₁ such that ∂∂ = 0. Its homology is the kernel of ∂ (the cycles) modulo the image of ∂ (the boundaries). Let C and D be chain complexes over a commutative ring. Their tensor product C ⊗ D has in degree n the direct sum of the modules C<sub>p</sub> ⊗ D<sub>q</sub> with p + q = n. Its boundary map is ∂(a ⊗ b) = ∂a ⊗ b + (−1)<sup>p</sup> a ⊗ ∂b for a in C<sub>p</sub> and b in D<sub>q</sub>.
+
+**Problem.** With this sign, ∂∂ = 0 on C ⊗ D, so C ⊗ D is a chain complex. The product of two cycles is a cycle, and the product of a cycle and a boundary is a boundary. So there is a map H<sub>p</sub>(C) ⊗ H<sub>q</sub>(D) → H<sub>p+q</sub>(C ⊗ D). Without the sign, ∂∂(a ⊗ b) = 2 ∂a ⊗ ∂b, which is not zero in general. Example: the interval has end points v and w and one edge e with ∂e = w − v. The rule gives ∂(e ⊗ e) = (w − v) ⊗ e − e ⊗ (w − v). These are the four sides of the square, taken once around it.
+
+**How the definition helps.** The sign makes the two cross terms cancel. Apply ∂ twice to a ⊗ b. The terms ∂∂a ⊗ b and a ⊗ ∂∂b are zero. The term ∂a ⊗ ∂b appears twice: once with the sign (−1)<sup>p−1</sup>, because ∂a has degree p − 1, and once with the sign (−1)<sup>p</sup>. The two cancel (our own account). The same rule, a sign (−1)<sup>pq</sup> when symbols of degrees p and q change places, makes the swap a ⊗ b ↦ (−1)<sup>pq</sup> b ⊗ a a chain map, as the quote says. The work moves to spaces. Let X and Y be CW complexes, spaces glued from discs called cells, with X × Y again a CW complex, as when Y is finite. Their cellular chains have one generator for each cell. Those of X × Y are the tensor product of those of X and Y (our own). For singular chains the Eilenberg–Zilber theorem gives this up to chain homotopy.
+
+**Wikipedia:** [Chain complex](https://en.wikipedia.org/wiki/Chain_complex). It says: “… and differential given by ∂(a ⊗ b) = ∂a ⊗ b + (−1)<sup>\|a\|</sup> a ⊗ ∂b where a and b are any two homogeneous vectors in V and W respectively, and \|a\| denotes the degree of a. … The sign is necessary for the braiding to be a chain map.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+- [C. A. Weibel, An Introduction to Homological Algebra, Cambridge Studies in Advanced Mathematics 38, Cambridge University Press, 1994](https://doi.org/10.1017/CBO9781139644136)
+
 ### Truncating at kernels and quotients makes bounded-cohomology complexes bounded
 
 **Remember:** Keep the kernel or the quotient where the complex meets the cutoff.
@@ -61294,6 +63393,46 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [A. I. Bondal and M. M. Kapranov, Enhanced triangulated categories, Math. USSR Sbornik (1991)](https://doi.org/10.1070/SM1991v070n01ABEH001253)
+
+### A convergent first-quadrant spectral sequence gives a five-term exact sequence in low degrees
+
+**Remember:** The last page lists the successive quotients of a chain of subgroups of each target group.
+
+*True by definition.* MSC 18G40 (Spectral sequences, hypercohomology), 20J06, 55T05. arXiv math.KT, math.AT. Level 3: graduate.
+
+**Definition.** A first-quadrant spectral sequence, in the cohomological convention, has groups E<sub>r</sub><sup>p,q</sup> for r ≥ 2, zero unless p ≥ 0 and q ≥ 0, and maps d<sub>r</sub> : E<sub>r</sub><sup>p,q</sup> → E<sub>r</sub><sup>p+r,q−r+1</sup>. Each page is the homology of the page before. For fixed p and q, E<sub>r</sub><sup>p,q</sup> stops changing for large r, at E<sub>∞</sub><sup>p,q</sup>. The spectral sequence converges to groups Hⁿ, the abutment, written E<sub>2</sub><sup>p,q</sup> ⇒ H<sup>p+q</sup>, if each Hⁿ has subgroups Hⁿ = F⁰Hⁿ ⊇ F¹Hⁿ ⊇ ⋯ ⊇ Fⁿ⁺¹Hⁿ = 0 with FᵖHⁿ/Fᵖ⁺¹Hⁿ ≅ E<sub>∞</sub><sup>p,n−p</sup> for all p.
+
+**Problem.** Let E<sub>2</sub><sup>p,q</sup> ⇒ H<sup>p+q</sup> be a convergent first-quadrant spectral sequence. Then there is an exact sequence 0 → E<sub>2</sub><sup>1,0</sup> → H¹ → E<sub>2</sub><sup>0,1</sup> → E<sub>2</sub><sup>2,0</sup> → H², in which the map E<sub>2</sub><sup>0,1</sup> → E<sub>2</sub><sup>2,0</sup> is d₂. For a group G with a normal subgroup N and a G-module A, the Lyndon–Hochschild–Serre spectral sequence gives in this way the inflation–restriction sequence 0 → H¹(G/N, A<sup>N</sup>) → H¹(G, A) → H¹(N, A)<sup>G/N</sup> → H²(G/N, A<sup>N</sup>) → H²(G, A). Here A<sup>N</sup> is the part of A that N fixes.
+
+**How the definition helps.** Convergence says how the last page sits in H¹ and H², and the first quadrant makes its corner easy. No nonzero differential enters or leaves the place (1, 0), so E<sub>∞</sub><sup>1,0</sup> = E<sub>2</sub><sup>1,0</sup>. Only d₂ leaves the place (0, 1) and only d₂ enters the place (2, 0). So E<sub>∞</sub><sup>0,1</sup> is the kernel of d₂ : E<sub>2</sub><sup>0,1</sup> → E<sub>2</sub><sup>2,0</sup>, and E<sub>∞</sub><sup>2,0</sup> is its cokernel. Convergence gives the exact sequence 0 → E<sub>∞</sub><sup>1,0</sup> → H¹ → E<sub>∞</sub><sup>0,1</sup> → 0 and an injection E<sub>∞</sub><sup>2,0</sup> → H². Convergence gives the abutment only up to extension problems: if E<sub>∞</sub><sup>1,0</sup> and E<sub>∞</sub><sup>0,1</sup> are both ℤ/2, then H¹ can be ℤ/4 or ℤ/2 ⊕ ℤ/2 (our own example). The work is the proof of convergence for each spectral sequence.
+
+**Wikipedia:** [Five-term exact sequence](https://en.wikipedia.org/wiki/Five-term_exact_sequence), [Spectral sequence](https://en.wikipedia.org/wiki/Spectral_sequence). It says: “The sequence is a consequence of the definition of convergence of a spectral sequence.”
+
+**Sources:**
+
+- [C. A. Weibel, An Introduction to Homological Algebra, Cambridge University Press (1994)](https://doi.org/10.1017/CBO9781139644136)
+- [John McCleary, A User's Guide to Spectral Sequences, Cambridge University Press (2000)](https://doi.org/10.1017/CBO9780511626289)
+
+### A first-quadrant spectral sequence with two nonzero rows gives a long exact sequence
+
+**Remember:** Each page is a grid of groups with a differential d<sub>r</sub> that moves r columns right and r − 1 rows down, and the next page is the homology of this one.
+
+*True by definition.* MSC 18G40 (Spectral sequences, hypercohomology), 55T05. arXiv math.AT, math.KT. Level 3: graduate.
+
+**Definition.** This entry uses the cohomological convention. A spectral sequence that starts at page 2 is a family of abelian groups E<sub>r</sub><sup>p,q</sup>, for r ≥ 2 and all integers p and q, with maps d<sub>r</sub> : E<sub>r</sub><sup>p,q</sup> → E<sub>r</sub><sup>p+r,q−r+1</sup> such that d<sub>r</sub> ∘ d<sub>r</sub> = 0. The page r + 1 is the homology of the page r: E<sub>r+1</sub><sup>p,q</sup> is the kernel of d<sub>r</sub> on E<sub>r</sub><sup>p,q</sup> modulo the image of d<sub>r</sub>. The spectral sequence is in the first quadrant if E<sub>2</sub><sup>p,q</sup> = 0 when p &lt; 0 or q &lt; 0. Then every d<sub>r</sub> into or out of E<sub>r</sub><sup>p,q</sup> is zero once r &gt; max(p, q + 1), so E<sub>r</sub><sup>p,q</sup> reaches a final group E<sub>∞</sub><sup>p,q</sup>.
+
+**Problem.** Let a first-quadrant spectral sequence have E<sub>2</sub><sup>p,q</sup> = 0 outside the two rows q = 0 and q = n, for one n ≥ 1. Let it converge to groups Hᵏ: each Hᵏ has a subgroup isomorphic to E<sub>∞</sub><sup>k,0</sup> with quotient isomorphic to E<sub>∞</sub><sup>k−n,n</sup>. Then there is a long exact sequence ⋯ → E<sub>2</sub><sup>k,0</sup> → Hᵏ → E<sub>2</sub><sup>k−n,n</sup> → E<sub>2</sub><sup>k+1,0</sup> → Hᵏ⁺¹ → ⋯. The map E<sub>2</sub><sup>k−n,n</sup> → E<sub>2</sub><sup>k+1,0</sup> is the differential of the page n + 1. The Gysin sequence of an oriented sphere bundle arises in this way from the Serre spectral sequence.
+
+**How the definition helps.** The definition fixes how far each differential moves, and this forces almost all differentials to vanish. The map d<sub>r</sub> goes from row q to row q − r + 1. From row n to row 0 this needs r = n + 1, and no other d<sub>r</sub> joins two nonzero rows. So the pages 2 to n + 1 are equal, and the page n + 2 is final. Hence E<sub>∞</sub><sup>k−n,n</sup> is the kernel of the differential of the page n + 1 on E<sub>2</sub><sup>k−n,n</sup>, and E<sub>∞</sub><sup>k+1,0</sup> is its cokernel. Joining these to the short exact sequences 0 → E<sub>∞</sub><sup>k,0</sup> → Hᵏ → E<sub>∞</sub><sup>k−n,n</sup> → 0 gives the long exact sequence. The work is to build the spectral sequence and prove that it converges (our own remark).
+
+**Wikipedia:** [Spectral sequence](https://en.wikipedia.org/wiki/Spectral_sequence). It says: “Next, let E<sup>r</sup><sub>p,q</sub> be a spectral sequence whose second page consists only of two lines q = 0, 1. This need not degenerate at the second page but it still degenerates at the third page as the differentials there have degree (-3, 2).”
+
+**Paper or page:** [Homological Algebra, Definition 12.20.1](https://stacks.math.columbia.edu/tag/011N). It says: “A spectral sequence in 𝒜 is given by a system (E<sub>r</sub>, d<sub>r</sub>)<sub>r ≥ 1</sub> where each E<sub>r</sub> is an object of 𝒜, each d<sub>r</sub> : E<sub>r</sub> → E<sub>r</sub> is a morphism such that d<sub>r</sub> ∘ d<sub>r</sub> = 0 and E<sub>r+1</sub> = Ker(d<sub>r</sub>)/Im(d<sub>r</sub>) for r ≥ 1.”
+
+**Sources:**
+
+- [John McCleary, A User's Guide to Spectral Sequences, Cambridge University Press (2000)](https://doi.org/10.1017/CBO9780511626289)
+- [C. A. Weibel, An Introduction to Homological Algebra, Cambridge University Press (1994)](https://doi.org/10.1017/CBO9781139644136)
 
 ### Algebraic de Rham cohomology as hypercohomology recovers a curve's whole H¹
 
@@ -61396,6 +63535,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 - [Alfred Frölicher, Relations between the cohomology groups of Dolbeault and topological invariants, Proceedings of the National Academy of Sciences 41 (1955) 641–644](https://doi.org/10.1073/pnas.41.9.641)
 - [Phillip Griffiths and Joseph Harris, Principles of Algebraic Geometry, Wiley (1978; reprinted 1994)](https://doi.org/10.1002/9781118032527)
 
+### Filtering the singular cochains of a finite-dimensional CW complex by skeleta gives one row, so cellular cochains compute cohomology
+
+**Remember:** A complex with a decreasing chain of subcomplexes; the first page is the cohomology of the successive quotients.
+
+*True by definition. Confidence: medium.* MSC 18G40 (Spectral sequences, hypercohomology), 55N10, 55T05. arXiv math.AT, math.KT. Level 3: graduate.
+
+**Definition.** A filtered complex is a complex K of abelian groups, with d : Kⁿ → Kⁿ⁺¹, and a decreasing chain of subcomplexes ⋯ ⊇ FᵖK ⊇ Fᵖ⁺¹K ⊇ ⋯. Its spectral sequence, in the cohomological convention, has groups E<sub>r</sub><sup>p,q</sup> and maps d<sub>r</sub> : E<sub>r</sub><sup>p,q</sup> → E<sub>r</sub><sup>p+r,q−r+1</sup>. The first page is E<sub>1</sub><sup>p,q</sup> = H<sup>p+q</sup>(FᵖK/Fᵖ⁺¹K). Suppose that in each degree the chain starts at Kⁿ and ends at 0. Then each E<sub>r</sub><sup>p,q</sup> stops changing for large r, at E<sub>∞</sub><sup>p,q</sup>, and each Hⁿ(K) has a finite chain of subgroups whose successive quotients are the E<sub>∞</sub><sup>p,q</sup> with p + q = n.
+
+**Problem.** Let X be a finite-dimensional CW complex, a space built by attaching cells; its p-skeleton Xᵖ is the union of the cells of dimension at most p. Let Kⁿ be the group of singular n-cochains, the functions from the set of continuous maps Δⁿ → X to ℤ. Let FᵖK be the cochains that vanish on the maps into Xᵖ⁻¹. Then E<sub>1</sub><sup>p,q</sup> is the cohomology group H<sup>p+q</sup>(Xᵖ, Xᵖ⁻¹) of the pair. It is zero for q ≠ 0, and for q = 0 it is the group of all functions from the set of p-cells to ℤ. The map d₁ is the coboundary of the triple (Xᵖ⁺¹, Xᵖ, Xᵖ⁻¹). So the first page is one row, the cellular cochain complex, and Hⁿ(X; ℤ) is its cohomology in degree n.
+
+**How the definition helps.** The filtration cuts the cochains into pieces with known cohomology, and the spectral sequence joins them. The quotient FᵖK/Fᵖ⁺¹K is the cochain complex of the pair (Xᵖ, Xᵖ⁻¹). Excision reduces its cohomology to that of a wedge of p-spheres, which lies in degree p only. The work is here and in the general convergence theorem. Finite dimension makes the chain end at 0 in each degree. The map d₁ stays in the row q = 0, and each d<sub>r</sub> with r ≥ 2 leaves the row, so it is zero. So the page 2 is final, and Hⁿ(X; ℤ) has one nonzero quotient, E<sub>2</sub><sup>n,0</sup> (our own account).
+
+**Paper or page:** [Homological Algebra, Lemma 12.24.2](https://stacks.math.columbia.edu/tag/012M), [Homological Algebra, Lemma 12.24.11](https://stacks.math.columbia.edu/tag/012W). It says: “There is a spectral sequence (E<sub>r</sub>, d<sub>r</sub>)<sub>r ≥ 0</sub> in the category of bigraded objects of 𝒜 associated to (K<sup>•</sup>, F) such that d<sub>r</sub> has bidegree (r, −r + 1) and such that E<sub>r</sub> has bigraded pieces E<sub>r</sub><sup>p,q</sup> and maps d<sub>r</sub><sup>p,q</sup> : E<sub>r</sub><sup>p,q</sup> → E<sub>r</sub><sup>p+r,q−r+1</sup> as given above. Furthermore, we have E<sub>0</sub><sup>p,q</sup> = gr<sup>p</sup>(K<sup>p+q</sup>), d<sub>0</sub><sup>p,q</sup> = gr<sup>p</sup>(d<sup>p+q</sup>), and E<sub>1</sub><sup>p,q</sup> = H<sup>p+q</sup>(gr<sup>p</sup>(K<sup>•</sup>)).”
+
+**Sources:**
+
+- [Allen Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+- [John McCleary, A User's Guide to Spectral Sequences, Cambridge University Press (2000)](https://doi.org/10.1017/CBO9780511626289)
+
 ### Finite filtrations make an isomorphism on one page a quasi-isomorphism
 
 **Remember:** Finite filtrations let pages decide cohomology.
@@ -61412,6 +63570,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **Sources:**
 
+- [C. A. Weibel, An Introduction to Homological Algebra, Cambridge University Press (1994)](https://doi.org/10.1017/CBO9781139644136)
+
+### Over a field, a first-quadrant spectral sequence degenerates at a page exactly when that page has the dimension of the abutment in every degree
+
+**Remember:** From some page on, every differential is zero, so that page is already the last page.
+
+*True by definition. Confidence: medium.* MSC 18G40 (Spectral sequences, hypercohomology), 55T10. arXiv math.AT, math.KT. Level 3: graduate.
+
+**Definition.** A spectral sequence, in the cohomological convention, has groups E<sub>r</sub><sup>p,q</sup> for r ≥ 2 and maps d<sub>r</sub> : E<sub>r</sub><sup>p,q</sup> → E<sub>r</sub><sup>p+r,q−r+1</sup>, and each page is the homology of the page before. It degenerates at the page s if d<sub>r</sub> = 0 for all r ≥ s. It collapses at the page s ≥ 2 if E<sub>s</sub><sup>p,q</sup> is zero outside one row or one column. A collapsed spectral sequence degenerates, because each d<sub>r</sub> with r ≥ 2 changes both the row and the column.
+
+**Problem.** Let E<sub>2</sub><sup>p,q</sup> = 0 unless p ≥ 0 and q ≥ 0. Let the spectral sequence converge to groups Hⁿ: each Hⁿ has a finite chain of subgroups whose successive quotients are the E<sub>∞</sub><sup>p,q</sup> with p + q = n. If E<sub>2</sub><sup>p,q</sup> = 0 for all q ≠ 0, then Hⁿ ≅ E<sub>2</sub><sup>n,0</sup>. Now let all groups be vector spaces of finite dimension over a field, and let s ≥ 2. Then dim Hⁿ is at most the sum of dim E<sub>s</sub><sup>p,q</sup> over p + q = n. Equality for all n holds exactly when the spectral sequence degenerates at the page s. The Serre spectral sequence of the Hopf fibration S¹ → S³ → S², over a field, does not degenerate at the page 2.
+
+**How the definition helps.** Degeneration at the page s makes this page the final one. If the page 2 has one nonzero row, each chain of subgroups has one nonzero quotient. Over a field, dim Hⁿ is the sum of dim E<sub>∞</sub><sup>p,q</sup> over p + q = n. Also dim E<sub>r+1</sub><sup>p,q</sup> is dim E<sub>r</sub><sup>p,q</sup> minus the ranks of the two maps d<sub>r</sub> at that place. So no dimension drops after the page s exactly when d<sub>r</sub> = 0 for all r ≥ s (our own account). For the Hopf fibration, E<sub>2</sub><sup>p,q</sup> = H<sup>p</sup>(S²; H<sup>q</sup>(S¹)) has dimension 1 at (0, 0), (2, 0), (0, 1) and (2, 1), while the cohomology of S³ has total dimension 2 (our own). The work is to prove in each case that the differentials vanish.
+
+**Wikipedia:** [Spectral sequence](https://en.wikipedia.org/wiki/Spectral_sequence), [Serre spectral sequence](https://en.wikipedia.org/wiki/Serre_spectral_sequence). It says: “The spectral sequence is regular or degenerates at r₀ if the differentials d<sub>r</sub><sup>p,q</sup> are zero for all r ≥ r₀. If in particular there is r₀ ≥ 2, such that the r₀<sup>th</sup> sheet is concentrated on a single row or a single column, then we say it collapses.”
+
+**Sources:**
+
+- [John McCleary, A User's Guide to Spectral Sequences, Cambridge University Press (2000)](https://doi.org/10.1017/CBO9780511626289)
 - [C. A. Weibel, An Introduction to Homological Algebra, Cambridge University Press (1994)](https://doi.org/10.1017/CBO9781139644136)
 
 ### Requiring injectives to go to acyclics gives the Grothendieck spectral sequence
@@ -61449,6 +63626,27 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Paper or page:** [Stacks Project, Homology, Lemma 12.21.2](https://stacks.math.columbia.edu/tag/011R). It says: “d = g ∘ f : E → E so that d ∘ d = 0”
 
 **Sources:** none listed.
+
+### The two spectral sequences of the Čech–de Rham double complex identify de Rham cohomology with Čech cohomology
+
+**Remember:** Take cohomology along the columns and then along the rows, or in the other order; both lead to the cohomology of the total complex.
+
+*True by definition.* MSC 18G40 (Spectral sequences, hypercohomology), 58A12, 55N05. arXiv math.AT, math.DG. Level 3: graduate.
+
+**Definition.** A double complex is a grid of abelian groups K<sup>p,q</sup> with maps d′ : K<sup>p,q</sup> → K<sup>p+1,q</sup> and d″ : K<sup>p,q</sup> → K<sup>p,q+1</sup> such that d′ ∘ d′ = 0, d″ ∘ d″ = 0 and d′ ∘ d″ = d″ ∘ d′. Its total complex Tot has in degree n the sum of the K<sup>p,q</sup> with p + q = n, with differential d′ + (−1)<sup>p</sup> d″. Filtering Tot by p, or by q, gives two spectral sequences. The second page of one is the cohomology for d″ and then for d′. The other uses the opposite order. If K<sup>p,q</sup> = 0 unless p ≥ 0 and q ≥ 0, both converge to the cohomology of Tot: each final page lists the successive quotients of a finite chain of subgroups of Hⁿ(Tot).
+
+**Problem.** Let M be a smooth manifold with an open cover U whose nonempty finite intersections are all contractible. Let K<sup>p,q</sup> be the product, over the intersections of p + 1 sets of U, of the spaces of differential q-forms on them. Let d′ be the alternating sum of restrictions and d″ the exterior derivative. Then one second page is the de Rham cohomology of M, in the column p = 0. The other is the Čech cohomology of U with real coefficients, in the row q = 0. So the two are isomorphic in each degree.
+
+**How the definition helps.** Each spectral sequence collapses for its own reason. For fixed q, the row of q-forms is exact except at p = 0, where the kernel of d′ is the q-forms on M. A partition of unity proves this. For fixed p, the column is exact except at q = 0, where the kernel of d″ is the locally constant functions, one real number for each intersection. The Poincaré lemma, with homotopy invariance for contractible sets, proves this, and these numbers form the Čech complex. A page with one row or one column has no later nonzero differential, so both second pages are the cohomology of Tot (our own account, after Bott and Tu). The work is in these two lemmas.
+
+**Wikipedia:** [Čech cohomology](https://en.wikipedia.org/wiki/%C4%8Cech_cohomology). It says: “If X is a differentiable manifold and the cover 𝒰 of X is a "good cover" (i.e. all the sets U<sub>α</sub> are contractible to a point, and all finite intersections of sets in 𝒰 are either empty or contractible to a point), then Ȟ<sup>\*</sup>(𝒰;ℝ) is isomorphic to the de Rham cohomology.”
+
+**Paper or page:** [Homological Algebra, Lemma 12.25.3](https://stacks.math.columbia.edu/tag/0132), [Homological Algebra, Lemma 12.25.1](https://stacks.math.columbia.edu/tag/0130). It says: “Assume that for every n ∈ 𝐙 there are only finitely many nonzero K<sup>p,q</sup> with p + q = n. Then … the spectral sequences (′E<sub>r</sub>, ′d<sub>r</sub>)<sub>r ≥ 0</sub> and (″E<sub>r</sub>, ″d<sub>r</sub>)<sub>r ≥ 0</sub> converge to H<sup>\*</sup>(Tot(K<sup>•,•</sup>))”
+
+**Sources:**
+
+- [Raoul Bott and Loring W. Tu, Differential Forms in Algebraic Topology, Graduate Texts in Mathematics, Springer (1982)](https://doi.org/10.1007/978-1-4757-3951-0)
+- [André Weil, Sur les théorèmes de de Rham, Commentarii Mathematici Helvetici 26 (1952) 119–145](https://doi.org/10.1007/BF02564296)
 
 ### Weak Serre subcategories let finiteness pass from a page to cohomology
 
@@ -61535,6 +63733,27 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Wikipedia:** [Stable module category](https://en.wikipedia.org/wiki/Stable_module_category). It says: “One can show that there exist isomorphisms H̲o̲m̲(Ωⁿ(M), N) ≅ Extⁿ<sub>kG</sub>(M,N) ≅ H̲o̲m̲(M, Ω⁻ⁿ(N)) for every positive integer n.”
 
 **Sources:** none listed.
+
+### A map of distinguished triangles that is an isomorphism at two places is an isomorphism at the third
+
+**Remember:** A shift and a class of triangles X → Y → Z → X\[1\], closed under rotation, in which every map has a cone and every square extends to a map of triangles.
+
+*True by definition.* MSC 18G80 (Derived categories, triangulated categories). arXiv math.CT, math.KT. Level 3: graduate.
+
+**Definition.** A triangulated category is an additive category with a shift functor X ↦ X\[1\] that is an equivalence and a class of distinguished triangles X → Y → Z → X\[1\]. The class is closed under isomorphism and contains X → X → 0 → X\[1\], with first map the identity. Every morphism f is the first map of a distinguished triangle, and Z is then called a cone of f. A triangle (f, g, h) is distinguished exactly when its rotation (g, h, −f\[1\]) is. A commutative square between the first maps of two distinguished triangles extends to a map of triangles. The octahedral axiom relates the cones of f, g and g ∘ f.
+
+**Problem.** Let (a, b, c) be a map from a distinguished triangle X → Y → Z → X\[1\] to a distinguished triangle X′ → Y′ → Z′ → X′\[1\]. If two of a, b and c are isomorphisms, then so is the third. So a cone of f is unique up to isomorphism, but the isomorphism is not unique. Also, f is an isomorphism exactly when its cone is zero. For complexes up to chain homotopy: a chain map is a chain homotopy equivalence exactly when the identity of its mapping cone is homotopic to zero.
+
+**How the definition helps.** The axioms make each functor Hom(W, −) turn a distinguished triangle, continued by rotation, into a long exact sequence of abelian groups. If a and b are isomorphisms, the five lemma shows that composition with c is a bijection Hom(W, Z) → Hom(W, Z′) for every W. The cases W = Z′ and W = Z give an inverse of c. Two distinguished triangles with the same first map are joined by a map (identity, identity, c), by the axiom on squares, but the axiom does not make c unique (our own summary). The work is to check the axioms in each example, above all the rotation axiom.
+
+**Wikipedia:** [Triangulated category](https://en.wikipedia.org/wiki/Triangulated_category). It says: “It follows from the other axioms that an exact triangle (and in particular the object Z) is determined up to isomorphism by the morphism X→Y, although not always up to a unique isomorphism.”
+
+**Paper or page:** [Derived Categories, Lemma 13.4.3](https://stacks.math.columbia.edu/tag/014A), [Derived Categories, Lemma 13.4.9](https://stacks.math.columbia.edu/tag/05QR). It says: “Let 𝒟 be a pre-triangulated category. Let (a, b, c) : (X, Y, Z, f, g, h) → (X′, Y′, Z′, f′, g′, h′) be a morphism of distinguished triangles. If two among a, b, c are isomorphisms so is the third.”
+
+**Sources:**
+
+- [Amnon Neeman, Triangulated Categories, Princeton University Press (2001)](https://doi.org/10.1515/9781400837212)
+- [R. Hartshorne, Residues and Duality, Lecture Notes in Mathematics, Springer (1966)](https://doi.org/10.1007/BFb0080482)
 
 ### A right adjoint to the inclusion makes a triangulated subcategory thick
 
@@ -61692,6 +63911,48 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Paper or page:** [Injectives, Lemma 19.13.4](https://stacks.math.columbia.edu/tag/07D9). It says: “Let A be a Grothendieck abelian category. Then (1) D(A) has both direct sums and products, (2) direct sums are obtained by taking termwise direct sums of any complexes, (3) products are obtained by taking termwise products of K-injective complexes.”
 
 **Sources:** none listed.
+
+### Maps in the derived category into a bounded below complex of injectives are chain maps up to homotopy
+
+**Remember:** Keep all complexes, and give every chain map that is an isomorphism on cohomology an inverse.
+
+*True by definition.* MSC 18G80 (Derived categories, triangulated categories), 18G10. arXiv math.CT, math.KT. Level 3: graduate.
+
+**Definition.** Let A be an abelian category, for example the modules over a ring. A quasi-isomorphism is a chain map of complexes that induces isomorphisms on all cohomology groups. The derived category D(A) has the complexes in A as objects. A morphism X → Y in D(A) is a pair of chain maps X ← X′ → Y, taken up to chain homotopy, in which X′ → X is a quasi-isomorphism. Two pairs give the same morphism if a third pair maps to both compatibly.
+
+**Problem.** Let I be a bounded below complex of injective objects: Iⁿ = 0 for all small n, and every map from a subobject of an object M to Iⁿ extends to M. Then for every complex X, the morphisms X → I in D(A) are the chain maps X → I modulo chain homotopy. Let B → I be an injective resolution of an object B, that is, a quasi-isomorphism from B in degree 0 to such a complex I. Let B\[n\] be B placed in degree −n. So for every object M, the morphisms M → B\[n\] in D(A) form Extⁿ(M, B), which is Hⁿ(Hom(M, I)).
+
+**How the definition helps.** The definition inverts the quasi-isomorphisms, and maps into I already treat them as invertible. The reason is that every chain map from an exact complex to I is homotopic to zero. Injectivity builds this homotopy degree by degree, from where I starts (our own account). So for a quasi-isomorphism s : X′ → X, every chain map X′ → I is homotopic to g ∘ s for a chain map g : X → I, unique up to homotopy. Hence each pair X ← X′ → I equals g in D(A). The lower bound is needed (our own example). Over the ring ℤ/4, the complex with ℤ/4 in every degree and every map multiplication by 2 is exact, and its terms are injective. It is zero in D(A), but its identity map is not homotopic to zero.
+
+**Wikipedia:** [Derived category](https://en.wikipedia.org/wiki/Derived_category). It says: “A morphism in the derived category with codomain being a bounded below complex of injective objects is the same as a morphism to this complex in the homotopy category; this follows from termwise injectivity.”
+
+**Paper or page:** [Derived Categories, Lemma 13.18.8](https://stacks.math.columbia.edu/tag/05TG), [Derived Categories, Proposition 13.23.1](https://stacks.math.columbia.edu/tag/013V). It says: “Let 𝒜 be an abelian category. Let I<sup>•</sup> be bounded below complex consisting of injective objects. Let L<sup>•</sup> ∈ K(𝒜). Then Mor<sub>K(𝒜)</sub>(L<sup>•</sup>, I<sup>•</sup>) = Mor<sub>D(𝒜)</sub>(L<sup>•</sup>, I<sup>•</sup>).”
+
+**Sources:**
+
+- [R. Hartshorne, Residues and Duality, Lecture Notes in Mathematics, Springer (1966)](https://doi.org/10.1007/BFb0080482)
+- [C. A. Weibel, An Introduction to Homological Algebra, Cambridge University Press (1994)](https://doi.org/10.1017/CBO9781139644136)
+
+### Maps out of a fixed object turn every distinguished triangle into a long exact sequence
+
+**Remember:** A functor to abelian groups that sends each distinguished triangle X → Y → Z → X\[1\] to an exact sequence H(X) → H(Y) → H(Z).
+
+*True by definition.* MSC 18G80 (Derived categories, triangulated categories), 18G15. arXiv math.CT, math.KT. Level 3: graduate.
+
+**Definition.** A triangulated category is an additive category with a shift functor X ↦ X\[1\] and a class of distinguished triangles X → Y → Z → X\[1\], subject to axioms. An example is the complexes of modules up to chain homotopy, with mapping cone sequences as triangles. An additive functor H from a triangulated category to abelian groups is cohomological if it sends every distinguished triangle to an exact sequence H(X) → H(Y) → H(Z). This entry follows Wikipedia, which cites Weibel. The Stacks Project calls such a functor homological.
+
+**Problem.** For every object W of a triangulated category, the functor Hom(W, −) is cohomological. So each distinguished triangle X → Y → Z → X\[1\] gives a long exact sequence ⋯ → Hom(W, X\[i\]) → Hom(W, Y\[i\]) → Hom(W, Z\[i\]) → Hom(W, X\[i+1\]) → ⋯. In the derived category of modules over a ring R, the case W = R is the long exact sequence of the cohomology groups of a triangle. For a module W and the triangle of a short exact sequence of modules, it is the long exact sequence of Ext groups.
+
+**How the definition helps.** The definition asks for exactness at one place only, and the rotation axiom moves every place of the long sequence to that place. For Hom(W, −) the proof uses the axiom that a commutative square between the first maps of two distinguished triangles extends to a map of triangles. Applied to X → X → 0 → X\[1\] and the given triangle, it gives g ∘ f = 0. If u : W → Y has g ∘ u = 0, the same axiom, applied to rotations of the given triangle and of W → W → 0 → W\[1\], gives v : W → X with f ∘ v = u. The two examples are our own: in the derived category, maps R → X\[i\] form Hⁱ(X), and maps W → X\[i\] form Extⁱ(W, X). The work is to prove the axioms for the derived category.
+
+**Wikipedia:** [Triangulated category](https://en.wikipedia.org/wiki/Triangulated_category). It says: “A key example is: for each object B in a triangulated category D, the functors Hom(B, -) and Hom(-, B) are cohomological, with values in the category of abelian groups.”
+
+**Paper or page:** [Derived Categories, Lemma 13.4.2](https://stacks.math.columbia.edu/tag/0149), [Derived Categories, Definition 13.3.5](https://stacks.math.columbia.edu/tag/0147). It says: “Let 𝒟 be a pre-triangulated category. For any object W of 𝒟 the functor Hom<sub>𝒟</sub>(W, −) is homological, and the functor Hom<sub>𝒟</sub>(−, W) is cohomological.”
+
+**Sources:**
+
+- [C. A. Weibel, An Introduction to Homological Algebra, Cambridge University Press (1994)](https://doi.org/10.1017/CBO9781139644136)
+- [Amnon Neeman, Triangulated Categories, Princeton University Press (2001)](https://doi.org/10.1515/9781400837212)
 
 ### Non-degeneracy makes the cohomology functors of a t-structure detect isomorphisms
 
@@ -62492,6 +64753,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Ronald Brown, Fibrations of groupoids, Journal of Algebra 15 (1970) 103–132](https://doi.org/10.1016/0021-8693(70)90089-X)
+
+### A simplicial set is a functor on the finite ordered sets, and the simplicial identities say the same thing with face and degeneracy maps
+
+**Remember:** A set Xₙ for each n, and a map Xₙ → Xₘ for each order-preserving map from 0 &lt; 1 &lt; … &lt; m to 0 &lt; 1 &lt; … &lt; n, in a way that respects composition.
+
+*True by definition.* MSC 18N50 (Simplicial sets, simplicial objects), 55U10. arXiv math.AT, math.CT. Level 3: graduate.
+
+**Definition.** Let Δ be the category whose objects are the ordered sets \[n\] of the integers 0, 1, …, n, for n ≥ 0, and whose morphisms are the maps f with f(i) ≤ f(j) for i ≤ j. A simplicial set X is a functor from the opposite category of Δ to sets. So X gives a set Xₙ of n-simplices for each n, and a map Xₙ → Xₘ for each morphism \[m\] → \[n\], in a way that respects composition. The face map d<sub>i</sub> : Xₙ → Xₙ₋₁ comes from the injection \[n − 1\] → \[n\] that misses i. The degeneracy map s<sub>i</sub> : Xₙ → Xₙ₊₁ comes from the surjection \[n + 1\] → \[n\] that takes the value i twice.
+
+**Problem.** The face and degeneracy maps of a simplicial set satisfy the simplicial identities: d<sub>i</sub> d<sub>j</sub> = d<sub>j−1</sub> d<sub>i</sub> for i &lt; j; s<sub>i</sub> s<sub>j</sub> = s<sub>j+1</sub> s<sub>i</sub> for i ≤ j; d<sub>i</sub> s<sub>j</sub> = s<sub>j−1</sub> d<sub>i</sub> for i &lt; j; d<sub>i</sub> s<sub>j</sub> is the identity for i = j and for i = j + 1; d<sub>i</sub> s<sub>j</sub> = s<sub>j</sub> d<sub>i−1</sub> for i &gt; j + 1. Conversely, sets Xₙ with maps d<sub>i</sub> and s<sub>i</sub> that satisfy these identities come from exactly one simplicial set. A map of simplicial sets, that is, a natural transformation, is a family of maps Xₙ → Yₙ that commutes with every d<sub>i</sub> and every s<sub>i</sub>.
+
+**How the definition helps.** The functor definition holds all the compatibilities at once. For a space T, the n-simplices of Sing(T) are the continuous maps from the standard simplex Δⁿ to T. A morphism \[m\] → \[n\] acts through the affine map Δᵐ → Δⁿ that it gives on the vertices, so Sing(T) is a simplicial set with no identities to check (our own example). The identities are equalities between composites in Δ. The work is the converse. Every morphism of Δ factors in exactly one way as a surjection followed by an injection. So the injections that miss one value and the surjections that repeat one value generate Δ, and the identities give all the relations between them (our own).
+
+**Wikipedia:** [Simplicial set](https://en.wikipedia.org/wiki/Simplicial_set). It says: “Conversely, given a sequence of sets Xₙ together with maps d<sub>n,i</sub> : Xₙ → Xₙ₋₁ and s<sub>n,i</sub> : Xₙ → Xₙ₊₁ that satisfy the simplicial identities, there is a unique simplicial set X that has these face and degeneracy maps. So the identities provide an alternative way to define simplicial sets.”
+
+**Sources:**
+
+- [S. Eilenberg and J. A. Zilber, Semi-simplicial complexes and singular homology, Annals of Mathematics 51 (1950) 499–513](https://doi.org/10.2307/1969364)
 
 ### Augmented simplicial sets make the join preserve colimits in each variable
 
@@ -64448,6 +66727,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 - [Peter Scholze (with Dustin Clausen), Lectures on Condensed Mathematics, lecture notes, University of Bonn (2019)](https://www.math.uni-bonn.de/people/scholze/Condensed.pdf)
 - [Duality for condensed cohomology of the Weil group of a p-adic field, arXiv:2402.05565](https://arxiv.org/abs/2402.05565)
 - [Bhargav Bhatt and Peter Scholze, The pro-étale topology for schemes, Astérisque 369 (2015), 99–201](https://doi.org/10.24033/ast.960)
+
+### Sheaves on a locally compact Hausdorff space descend along covers by profinite sets, so the same recipe defines sheaves on every condensed anima
+
+**Remember:** Probe X by profinite sets S: a sheaf on X is a compatible family of modules over the rings of continuous functions S → ℤ.
+
+*True by definition. Confidence: medium.* MSC 18F20 (Presheaves and sheaves, stacks, descent conditions (category-theoretic aspects)), 55N30, 18F10. arXiv math.AT, math.AG. Level 4: research.
+
+**Definition.** A profinite set is a compact, totally disconnected Hausdorff space. For a profinite set S, D(S) is the category of sheaves on S with values in D(ℤ), the derived category of abelian groups. It is the derived category of modules over the ring of continuous functions S → ℤ. A condensed anima is a sheaf of anima (spaces up to homotopy) on profinite sets, where a cover is a finite, jointly surjective family. For a condensed anima X, D(X) is the limit of the categories D(S) over all maps S → X. Between profinite sets every map has a lower shriek, the plain pushforward f<sub>\*</sub>.
+
+**Problem.** Call a family of maps X<sub>i</sub> → X of locally compact Hausdorff spaces a cover if each compact subset of X is a finite union of images of compact subsets of the X<sub>i</sub>. Let Ŝhv(X) be the left-completed sheaves on X with values in D(ℤ): the limit over n of the sheaves with no cohomology below degree −n. Then Ŝhv is a hypersheaf of categories for these covers. Each X has such a cover by a disjoint union of profinite sets. For ℝⁿ, Ŝhv is the usual derived category of sheaves.
+
+**How the definition helps.** The theorem shows that the limit over profinite sets gives the known answer on a space: a sheaf on X is a sheaf on a profinite cover with gluing data (our own reading). Smallest case: binary expansion maps the Cantor set onto \[0, 1\], and this is a cover. The proof uses proper base change to check descent at the points of X, where a cover splits; this is the work. The notes state without proof that lower shriek is then defined for finite-dimensional compact Hausdorff spaces and behaves as expected, but not for the Hilbert cube. So ℝⁿ keeps the dualizing object ℤ\[n\] (our own reading of "as expected"). Open immersions of locally profinite sets are cohomologically étale.
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “Then X ↦ Ŝhv(X, D(ℤ)) defines a hypersheaf of ∞-categories on C, which agrees with the sheafification of X ↦ Shv(X, D(ℤ)).”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+- [C. Heyer and L. Mann, 6-Functor Formalisms and Smooth Representations, arXiv:2410.13038](https://arxiv.org/abs/2410.13038)
 
 ### Small presheaves give the free cocompletion of a large category
 
@@ -66844,6 +69142,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [B. Day, On closed categories of functors, Reports of the Midwest Category Seminar IV, Lecture Notes in Mathematics 137 (1970)](https://doi.org/10.1007/BFb0060438)
 
+### The lax monoidal structure of a 3-functor formalism is the exterior product, and it contains the projection formula
+
+**Remember:** Lax gives the exterior product D(X) × D(Y) → D(X × Y), which need not be an equivalence; its pullback along the diagonal is ⊗, and X × Y ← X → Y read in two ways is the projection formula.
+
+*True by definition.* MSC 18M05 (Monoidal categories, symmetric monoidal categories), 14F08, 18N60. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** A functor F between categories with tensor products is lax symmetric monoidal if it comes with maps 1 → F(1) and F(X) ⊗ F(Y) → F(X ⊗ Y), natural and compatible with the unit, commutativity and associativity rules. The maps need not be invertible; if they are, F is symmetric monoidal. A 3-functor formalism is a lax symmetric monoidal functor D from correspondences X ← W → Y, with tensor product X × Y, to ∞-categories (categories in which maps between two objects form a space), with the product of categories. D sends X ← W → Y, with legs f and g, to g<sub>!</sub>f<sup>\*</sup>. The lax structure is a functor D(X) × D(Y) → D(X × Y), the exterior product A ⊠ B. Pullback along the diagonal Δ of X gives the tensor product: A ⊗ B = Δ<sup>\*</sup>(A ⊠ B). Lax is the right word: for X = Y a point, the lax map D(∗) × D(∗) → D(∗) is ⊗, which is not an equivalence.
+
+**Problem.** Every 3-functor formalism satisfies the projection formula. Let f : X → Y be a map in E, let A be in D(X) and B in D(Y). Then f<sub>!</sub>A ⊗ B ≅ f<sub>!</sub>(A ⊗ f<sup>\*</sup>B), naturally in A and B.
+
+**How the definition helps.** The formula says that D respects one composite, written in two ways. Take the correspondence X × Y ← X → Y, with legs (id, f) and f, from the pair (X, Y) to Y. First way: apply X = X → Y to the first entry, then the diagonal correspondence Y × Y ← Y = Y. On objects: (A, B) ↦ (f<sub>!</sub>A, B) ↦ f<sub>!</sub>A ⊗ B. Second way: apply X × Y ← X = X, then X = X → Y. On objects: (A, B) ↦ A ⊗ f<sup>\*</sup>B ↦ f<sub>!</sub>(A ⊗ f<sup>\*</sup>B). Both composites are the same correspondence, because the fibre product of X × Y → Y × Y with the diagonal of Y is X. The work went into lax functors between ∞-categories and into building D.
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “The lax symmetric monoidal structure defines a natural “exterior tensor product” functor D(X) ⊗ D(X) → D(X × X). Together with the (diagonal) pullback defined just below, this defines the tensor product ⊗ on D(X).”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+- [L. Mann, A p-adic 6-functor formalism in rigid-analytic geometry, arXiv:2206.02022 (2022)](https://arxiv.org/abs/2206.02022)
+
 ### Defining negligible maps by traces makes the quotient's trace pairings nondegenerate
 
 **Remember:** Remove exactly the maps that no trace can detect.
@@ -68309,6 +70626,25 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 - [J. Lurie, Higher Topos Theory, Annals of Mathematics Studies 170, Princeton University Press, 2009](https://doi.org/10.1515/9781400830558)
 - [J. E. Bergner, A model category structure on the category of simplicial categories, Transactions of the American Mathematical Society 359 (2007) 2043–2058](https://doi.org/10.1090/S0002-9947-06-03987-0)
 
+### Truncated maps let the two adjoints of pullback be compared by induction on the diagonal
+
+**Remember:** A map is n-truncated when its diagonal is (n−1)-truncated, and (−2)-truncated means isomorphism: after n + 2 diagonals one reaches an isomorphism.
+
+*True by definition.* MSC 18N60 ((∞,1)-categories (quasi-categories, Segal spaces, etc.); ∞-topoi, stable ∞-categories), 14F08. arXiv math.CT, math.AG. Level 4: research.
+
+**Definition.** Let C be an ∞-category with finite limits (a category in which maps between two objects form a space). A map f : X → Y is (−2)-truncated if it is an isomorphism. For n ≥ −1 it is n-truncated if its diagonal X → X ×<sub>Y</sub> X is (n−1)-truncated. So (−1)-truncated means monomorphism, such as an open or a closed immersion. In an ordinary category every map is 0-truncated, because every diagonal is a monomorphism. For the classifying stack BG of a finite group G, the map BG → point is 1-truncated: its diagonal has the finite set G as fibre.
+
+**Problem.** Let I and P be classes of maps that contain the isomorphisms and are stable under pullback, composition and diagonals. For f in I let f<sup>\*</sup> have a left adjoint f<sub>!</sub>, and for f in P a right adjoint f<sub>\*</sub>, with base change and the projection formula. For each pullback square of j in I and g in P, with pullbacks j′ and g′, let the natural map j<sub>!</sub>g′<sub>\*</sub> → g<sub>\*</sub>j′<sub>!</sub> be an isomorphism. Then every truncated map f in both I and P has a natural isomorphism f<sub>!</sub> ≅ f<sub>\*</sub>.
+
+**How the definition helps.** Truncation gives the induction a first step and an end. If n = −2, f is an isomorphism and both adjoints are the inverse of f<sup>\*</sup>. In general let g and h be the projections X ×<sub>Y</sub> X → X. The diagonal Δ is in I and P and is (n−1)-truncated, so Δ<sub>!</sub> ≅ Δ<sub>\*</sub> by induction. Then f<sub>!</sub> = f<sub>!</sub>g<sub>\*</sub>Δ<sub>\*</sub> ≅ f<sub>!</sub>g<sub>\*</sub>Δ<sub>!</sub> ≅ f<sub>\*</sub>h<sub>!</sub>Δ<sub>!</sub> = f<sub>\*</sub>. The outer steps use g∘Δ = id = h∘Δ, and the third step is the exchange condition. Smallest case (our own): a covering map with finitely many sheets, with I the local homeomorphisms and P the proper maps. Its diagonal is the inclusion of an open and closed subset, where extension by zero is both adjoints of restriction.
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “For any f ∈ I ∩ P, there is a natural isomorphism f<sub>!</sub> ≅ f<sub>\*</sub> between the left and the right adjoint of f<sup>\*</sup>. Indeed, we argue by induction on n such that f is n-truncated.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+- [J. Lurie, Higher Topos Theory, Annals of Mathematics Studies 170, Princeton University Press, 2009](https://doi.org/10.1515/9781400830558)
+
 ### A Stefanich ring is a string of categories, so commutative rings embed by construction
 
 **Remember:** Each level is the endomorphisms of the unit of the next level.
@@ -68493,6 +70829,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [Tom Leinster, A Survey of Definitions of n-Category, arXiv:math/0107188 (2001)](https://arxiv.org/abs/math/0107188)
+
+### A symmetric monoidal ∞-category is a fibration over finite sets, and a lax monoidal functor is a map of fibrations
+
+**Remember:** A symmetric monoidal ∞-category is a functor from finite sets with partial maps to ∞-categories that sends I to the I-fold power of one category; the map I → ∗ gives the tensor product.
+
+*Makes the theorem clean to state or prove.* MSC 18N70 (∞-operads and higher algebra), 18M05, 18N60. arXiv math.CT, math.AT. Level 4: research.
+
+**Definition.** Let Fin be the category of finite sets and partially defined maps. A commutative monoid in an ∞-category C (a category in which maps between two objects form a space) is a functor X : Fin → C such that X(I) is the product of the X({i}), through the partial maps I ⇢ {i} that keep only i. Smallest case: for a commutative monoid M in sets, X(I) = M<sup>I</sup>, the map I → ∗ adds all entries, and ∅ → ∗ gives 0. A symmetric monoidal ∞-category is a commutative monoid in ∞-categories. The notes encode it as a coCartesian fibration T → Fin. An object of T is a family (X<sub>i</sub>) indexed by a finite set I. A map to (Y<sub>j</sub>) is a partial map f : I ⇢ J with, for each j, a map to Y<sub>j</sub> from the tensor product of the X<sub>i</sub> with f(i) = j.
+
+**Problem.** Let C be a symmetric monoidal ∞-category with fibration T → Fin, and D an ∞-category with finite products. Then lax symmetric monoidal functors from C to D with the product are the same as functors F : T → D that send each family (X<sub>i</sub>) to the product of the F(X<sub>i</sub>). The notes state this and cite Lurie's Higher Algebra. So a 3-functor formalism is one functor with one condition.
+
+**How the definition helps.** For ordinary categories, a symmetric monoidal structure needs associativity and commutativity isomorphisms with axioms, and for ∞-categories such a list has no end. The fibration needs no list: the two ways to bracket three objects are two ways to factor {1, 2, 3} → ∗ through a set with two elements. A functor of such fibrations is lax symmetric monoidal if it preserves the universal (coCartesian) lifts of the maps I ⇢ {i}. It need not preserve the lift of I → ∗; what remains is the map F(X) ⊗ F(Y) → F(X ⊗ Y). The work is Lurie's straightening theorem, which turns such fibrations into functors.
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “A symmetric monoidal ∞-category is a coCartesian fibration C<sup>⊗</sup> → Fin<sup>part</sup> such that, denoting C = C<sup>⊗</sup><sub>∗</sub> the fibre over the one-element set ∗ ∈ Fin<sup>part</sup>, for all finite sets I the functor C<sup>⊗</sup><sub>I</sub> → ∏<sub>i∈I</sub> C, induced by the partially defined maps I ⇢ {i} sending i to i (and the rest nowhere), is an equivalence.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
 
 ### Defining 2-rings as commutative algebras makes the finite spectra the initial 2-ring
 
@@ -71010,6 +73364,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [D. Clausen, A. Mathew and M. Morrow, K-theory and topological cyclic homology of henselian pairs, Journal of the American Mathematical Society 34 (2021) 411–473](https://doi.org/10.1090/jams/961)
+
+### The filtration of TP by even degrees, descended from rings where TP is even, has prismatic cohomology as its graded pieces
+
+**Remember:** Locally in the quasisyntomic topology TP lives in even degrees; keep the degrees from 2n up and descend, and the n-th graded piece is prismatic cohomology, twisted n times and shifted by 2n.
+
+*True by definition.* MSC 19D55 (K-theory and homology; cyclic homology and cohomology), 14F30, 55P43. arXiv math.AG, math.KT. Level 4: research.
+
+**Definition.** Topological Hochschild homology THH(A) of a commutative ring A is Hochschild homology over the sphere spectrum in the place of ℤ (a spectrum is the homotopy-theoretic version of a chain complex). It is a ring spectrum with an action of the circle, and TP(A), periodic topological cyclic homology, is its Tate construction for that action. A ring is quasisyntomic if it is p-complete with bounded p-power torsion and its cotangent complex has p-complete Tor-amplitude in degrees −1 and 0. The n-th step of the motivic filtration of the p-completion TP(A; ℤₚ): cover A in the quasisyntomic topology, keep the part of TP in degrees 2n and above, and descend.
+
+**Problem.** Bhatt, Morrow and Scholze: let A be a quasisyntomic ring. Locally for the quasisyntomic topology, the p-completed THH and TP have homotopy groups in even degrees only. The n-th graded piece of TP(A; ℤₚ) is Δ̂<sub>A</sub>{n}\[2n\], and the induced filtration of topological cyclic homology has the syntomic complexes ℤₚ(n)(A)\[2n\] as graded pieces. Here Δ̂<sub>A</sub> is a complex that Bhatt and Scholze later identified with prismatic cohomology, completed for its Nygaard filtration, and {n} a Breuil–Kisin twist.
+
+**How the definition helps.** Where TP is even, the filtration by degree has the homotopy groups as graded pieces. Quasiregular semiperfectoid rings are such rings, and they form a basis of the quasisyntomic topology. So descent defines the filtration for every quasisyntomic ring. Smallest case: A = 𝔽ₚ. By Bökstedt's theorem the homotopy of THH(𝔽ₚ) is 𝔽ₚ\[u\] with u in degree 2. The homotopy of TP(𝔽ₚ) is ℤₚ\[σ, 1/σ\] with σ in degree 2, and each graded piece is ℤₚ, the crystalline cohomology of a point (our own account). The work is flat descent for THH and the computation for perfectoid rings.
+
+**Paper or page:** [Topological Hochschild homology and integral p-adic Hodge theory](https://arxiv.org/abs/1802.03261). It says: “Locally on qSyn<sub>A</sub>, the spectra THH(−; ℤ<sub>p</sub>), TC⁻(−; ℤ<sub>p</sub>) and TP(−; ℤ<sub>p</sub>) are concentrated in even degrees.”
+
+**Sources:**
+
+- [B. Bhatt, M. Morrow and P. Scholze, Topological Hochschild homology and integral p-adic Hodge theory, arXiv:1802.03261](https://arxiv.org/abs/1802.03261)
 
 ### The Laurent quotient shifts degrees
 
@@ -78788,6 +81160,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 - [R. Frigerio, Bounded Cohomology of Discrete Groups, Mathematical Surveys and Monographs 227, AMS, 2017](https://doi.org/10.1090/surv/227)
 
+### Restriction to a Sylow p-subgroup is injective on the p-primary part of the cohomology of a finite group
+
+**Remember:** Restriction reads a cocycle of G on the subgroup K; corestriction sums over the cosets of K; restriction then corestriction is multiplication by the index.
+
+*True by definition. Confidence: medium.* MSC 20J06 (Cohomology of groups), 20D20. arXiv math.GR, math.KT. Level 3: graduate.
+
+**Definition.** Let K be a subgroup of a group G and M a G-module, an abelian group with an additive action of G. The group Hⁿ(G, M) is the n-th cohomology of the complex of functions Gⁿ → M with the standard coboundary. Restriction res : Hⁿ(G, M) → Hⁿ(K, M) restricts such a function to Kⁿ. If K has finite index, corestriction, also called transfer, is a map cor : Hⁿ(K, M) → Hⁿ(G, M). In degree 0 it sends an element m fixed by K to the sum of g·m over representatives g of the cosets gK. In higher degrees it is the one extension that commutes with the connecting maps of long exact sequences. Then cor ∘ res is multiplication by the index \[G : K\].
+
+**Problem.** Let G be a finite group, p a prime, and P a Sylow p-subgroup, a subgroup whose order is the largest power of p that divides \|G\|. For every G-module M and every n ≥ 1, restriction Hⁿ(G, M) → Hⁿ(P, M) is injective on the elements whose order is a power of p. For the symmetric group S₃ and the field 𝔽₂ with trivial action, Hⁿ(S₃, 𝔽₂) has at most 2 elements for every n.
+
+**How the definition helps.** The identity cor ∘ res = \[G : P\] does the work. Let x have order a power of p, with res(x) = 0. Then \[G : P\]·x = 0, and \[G : P\] is prime to p, so x = 0 (our own account of the proof; the quote only names the two maps). In Hⁿ(S₃, 𝔽₂) every element has order 1 or 2. A Sylow 2-subgroup of S₃ has order 2, and Hⁿ of a group of order 2 with coefficients 𝔽₂ is 𝔽₂ (our own). The work is the construction of corestriction in all degrees and the proof of the identity, which reduces to degree 0.
+
+**Wikipedia:** [Group cohomology](https://en.wikipedia.org/wiki/Group_cohomology). It says: “This map is called the restriction map. If the index of H in G is finite, there is also a map in the opposite direction, called transfer map, cor<sub>H</sub><sup>G</sup> : Hⁿ(H, M) → Hⁿ(G, M).”
+
+**Sources:**
+
+- [K. S. Brown, Cohomology of Groups, Graduate Texts in Mathematics, Springer, 1982](https://doi.org/10.1007/978-1-4684-9327-6)
+
 ### Tate cohomology joins homology and cohomology so reciprocity is one isomorphism
 
 **Remember:** Glue homology below and cohomology above with the norm map.
@@ -78895,6 +81285,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Sources:**
 
 - [A. Borel and J.-P. Serre, Corners and arithmetic groups, 1973](https://doi.org/10.1007/bf02566134)
+
+### With the standard cochains, the first cohomology of a trivial module is the group of homomorphisms from G to M
+
+**Remember:** An n-cochain is any function Gⁿ → M; a 1-cochain f is a cocycle when f(gh) = f(g) + g·f(h).
+
+*True by definition.* MSC 20J06 (Cohomology of groups), 20J05. arXiv math.GR, math.KT. Level 3: graduate.
+
+**Definition.** Let G be a group and M a G-module, an abelian group on which G acts by additive maps. A standard n-cochain is any function φ : Gⁿ → M. Its coboundary is the (n + 1)-cochain dφ with (dφ)(g₁, …, gₙ₊₁) = g₁·φ(g₂, …, gₙ₊₁) + Σ (−1)<sup>i</sup> φ(g₁, …, g<sub>i</sub> g<sub>i+1</sub>, …, gₙ₊₁) + (−1)ⁿ⁺¹ φ(g₁, …, gₙ), with the sum over i from 1 to n. Then d ∘ d = 0, and Hⁿ(G, M) is the kernel of d on n-cochains modulo the image of d. These cochains are the module maps into M from the bar resolution, a free resolution of ℤ over the group ring ℤ\[G\] whose term in degree n has basis Gⁿ.
+
+**Problem.** The group H⁰(G, M) is the group of elements of M that G fixes. If G acts trivially on M, then H¹(G, M) = Hom(G, M), the group of homomorphisms from G to M. So, for the trivial action on ℤ, H¹(G, ℤ) = 0 for every finite group G, and H¹(ℤⁿ, ℤ) ≅ ℤⁿ.
+
+**How the definition helps.** In degrees 0 and 1 the coboundary formula can be read at sight. A 0-cochain is an element m of M, and (dm)(g) = g·m − m, so the 0-cocycles are the fixed elements. A 1-cochain f is a cocycle exactly when f(gh) = f(g) + g·f(h). For a trivial action this says that f is a homomorphism, and every coboundary g ↦ g·m − m is 0. A homomorphism from a finite group to ℤ is 0, because 0 is the only element of finite order in ℤ (our own). The work is the theorem that these cochains compute the derived functors of the fixed elements, which are the groups Ext over ℤ\[G\] from ℤ to M. For this one proves that the bar resolution is exact.
+
+**Wikipedia:** [Group cohomology](https://en.wikipedia.org/wiki/Group_cohomology). It says: “If the action of G on M is trivial, then the above boils down to H¹(G,M) = Hom(G, M), the group of group homomorphisms G → M, since the crossed homomorphisms are then just ordinary homomorphisms and the coboundaries (i.e. the principal crossed homomorphisms) must have image identically zero: hence there is only the zero coboundary.”
+
+**Sources:**
+
+- [K. S. Brown, Cohomology of Groups, Graduate Texts in Mathematics, Springer, 1982](https://doi.org/10.1007/978-1-4684-9327-6)
 
 ### Defining free groupoids by a universal property makes them preserve pushouts
 
@@ -81548,6 +83956,24 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 **Paper or page:** [Representations of SL₂(F)](https://arxiv.org/abs/2404.11188). It says: “The smooth dual of iᴳ′₍B′₎(χ) is iᴳ′₍B′₎(χ⁻¹).”
 
 **Sources:** none listed.
+
+### On the classifying stack of a locally profinite group, suave means admissible and prim means compact
+
+**Remember:** A smooth representation of G is a sheaf on the classifying stack ∗/G: it is suave when its invariants under every compact open subgroup of finite cohomological dimension are perfect, and prim when it is a compact object.
+
+*Makes the theorem clean to state or prove.* MSC 22E50 (Representations of Lie and linear algebraic groups over local fields), 14F08, 20J06. arXiv math.RT, math.AG. Level 4: research.
+
+**Definition.** Let G be a locally profinite group, such as GLₙ(ℚₚ), and Λ a commutative ring. A smooth representation is a Λ-module with a linear action of G in which every vector has an open stabilizer. Heyer and Mann build a six-functor formalism X ↦ D(X, Λ) on condensed anima, which contain the locally compact Hausdorff spaces and the quotient ∗/G of a point by G. Suppose G has locally finite Λ-cohomological dimension: some open profinite subgroup K has finite Λ-cohomological dimension. Then D(∗/G, Λ) is the derived category of smooth representations. An object V is admissible if V<sup>K</sup> is a perfect complex for every compact open K of finite Λ-cohomological dimension.
+
+**Problem.** Let G have locally finite Λ-cohomological dimension, and let f: ∗/G → ∗ be the map to the point. An object V of D(∗/G, Λ) is f-suave if and only if it is admissible, and f-prim if and only if it is a compact object (Hom(V, −) commutes with filtered colimits). Here f-suave, or f-prim, means that V, as a kernel from ∗/G to the point, is a left, or a right, adjoint.
+
+**How the definition helps.** Heyer and Mann call the proof an easy application of the general results on suave and prim objects. The representations compactly induced from the trivial representation of compact open subgroups K of finite cohomological dimension are compact and prim, and they generate. The work is the construction of the formalism. Smallest case (our own): take the discrete group ℤ and a field Λ. The only compact open subgroup is trivial, and a representation is a module over Λ\[t, 1/t\]. Prim means perfect over Λ\[t, 1/t\], and suave means perfect over Λ. The regular representation Λ\[t, 1/t\] is prim and not suave.
+
+**Paper or page:** [6-Functor Formalisms and Smooth Representations](https://arxiv.org/abs/2410.13038), [6-Functor Formalisms and Smooth Representations](https://arxiv.org/abs/2410.13038). It says: “An object of D(∗/G, Λ) is: (i) f-prim if and only if it is compact. (ii) f-suave if and only if it is admissible.”
+
+**Sources:**
+
+- [C. Heyer and L. Mann, 6-Functor Formalisms and Smooth Representations, arXiv:2410.13038 (2024)](https://arxiv.org/abs/2410.13038)
 
 ### Order selects Langlands quotients
 
@@ -135489,6 +137915,44 @@ a parallelogram.”
 
 - [Some notes on induced functions and group actions on hyperspaces](https://arxiv.org/abs/2104.12904v1)
 
+### A map of sheaves is an isomorphism exactly when it is a bijection on every stalk
+
+**Remember:** A germ at x is a section near x, where two sections count as equal if they agree on some smaller neighbourhood of x; the stalk is the set of germs at x.
+
+*True by definition.* MSC 54B40 (Presheaves and sheaves in general topology), 18F20. arXiv math.AT, math.AG. Level 3: graduate.
+
+**Definition.** Let F be a presheaf on a space X: it gives a set F(U) of sections for each open set U, with restriction maps to smaller open sets. A germ of F at a point x is a section over some open neighbourhood of x, where two sections give the same germ if they agree on some smaller neighbourhood of x. The stalk F<sub>x</sub> is the set of germs at x. A map φ : F → G gives a map φ<sub>x</sub> : F<sub>x</sub> → G<sub>x</sub> for each x. A sheaf is a presheaf in which sections that agree on overlaps glue in exactly one way.
+
+**Problem.** A map φ : F → G of sheaves of sets on X is an isomorphism exactly when φ<sub>x</sub> : F<sub>x</sub> → G<sub>x</sub> is a bijection for every point x. This fails for presheaves: the inclusion of the bounded continuous functions on ℝ in all continuous functions on ℝ is a bijection on every stalk, but it is not onto over ℝ.
+
+**How the definition helps.** The two halves of the sheaf condition give the two halves of the proof. Injective: if φ(s) = φ(t) over U, then s and t have the same germ at each point. So they agree near each point, and s = t because gluing is unique. Surjective: let t be a section of G over U. Each point of U has a neighbourhood with a section of F that φ sends to t. These local sections agree on overlaps, by the injectivity just proved, so they glue to a section that φ sends to t (our own account of the proof). The theorem needs a map between the sheaves. On the circle, the constant sheaf with values 1 and −1 and the sheaf of continuous square roots of z both have two germs at every point. They are not isomorphic, because only the first has a section over the whole circle (our own).
+
+**Wikipedia:** [Stalk (sheaf)](https://en.wikipedia.org/wiki/Stalk_%28sheaf%29). It says: “A morphism of sheaves is an isomorphism, epimorphism, or monomorphism, respectively, if and only if the induced morphisms on all stalks have the same property. … Both statements are false for presheaves.”
+
+**Paper or page:** [Sheaves on Spaces, Lemma 6.16.1](https://stacks.math.columbia.edu/tag/007T). It says: “The map φ is an isomorphism in the category of sheaves if and only if for all x ∈ X the map φ<sub>x</sub> : ℱ<sub>x</sub> → 𝒢<sub>x</sub> is bijective.”
+
+**Sources:**
+
+- [R. Hartshorne, Algebraic Geometry, Graduate Texts in Mathematics 52, Springer, 1977](https://doi.org/10.1007/978-1-4757-3849-0)
+
+### A sheaf is determined by its sections over a basis of open sets, and a presheaf is not
+
+**Remember:** A presheaf restricts sections to smaller open sets; a sheaf also glues sections that agree on overlaps, in exactly one way.
+
+*True by definition.* MSC 54B40 (Presheaves and sheaves in general topology), 18F20. arXiv math.AT, math.AG. Level 3: graduate.
+
+**Definition.** A presheaf F of sets on a topological space X gives a set F(U) for each open set U and a restriction map F(U) → F(V) for each open V ⊆ U. Restriction from U to U is the identity, and two restrictions in a row equal the direct one. The elements of F(U) are called sections over U. F is a sheaf if, for every cover of an open set U by open sets U<sub>i</sub>, sections s<sub>i</sub> in F(U<sub>i</sub>) that agree on all overlaps U<sub>i</sub> ∩ U<sub>j</sub> come from exactly one section over U. Bounded continuous functions on ℝ form a presheaf that is not a sheaf: the function x is bounded on each interval (−n, n), but it is not bounded on ℝ.
+
+**Problem.** Let B be a basis for the topology of X. A sheaf on X is determined by its sections over the sets of B and the restriction maps between them. More exactly, restriction to B is an equivalence between the category of sheaves on X and the category of sheaves on B.
+
+**How the definition helps.** Gluing rebuilds the missing values. Every open set U is a union of sets of B. A section over U is the same as a family of sections over the basis sets inside U that agree under restriction, because such a family glues in exactly one way (our own account of the proof). A presheaf has no such rule. On ℝ, the presheaf with F(U) = ℤ for every nonempty open set U and the sheaf of locally constant integer functions agree on all open intervals, which form a basis. They differ on (0, 1) ∪ (2, 3), where the sheaf has ℤ² (our own). The work is in the definition of a sheaf on a basis: its gluing condition must cover each overlap U<sub>i</sub> ∩ U<sub>j</sub> by basis sets, because the overlap need not lie in B.
+
+**Wikipedia:** [Sheaf (mathematics)](https://en.wikipedia.org/wiki/Sheaf_%28mathematics%29). It says: “Let X = ℝ be the real line, and let F(U) be the set of bounded continuous functions on U. This is not a sheaf because it is not always possible to glue.”
+
+**Paper or page:** [Sheaves on Spaces, Lemma 6.30.7](https://stacks.math.columbia.edu/tag/009O), [Sheaves on Spaces, Lemma 6.30.6](https://stacks.math.columbia.edu/tag/009N). It says: “Let ℬ be a basis for the topology on X. … There is an equivalence of categories Sh(X) ⟶ Sh(ℬ) which assigns to a sheaf on X its restriction to the members of ℬ.”
+
+**Sources:** none listed.
+
 ### Defining proper maps by compact preimages makes them extend to one-point compactifications
 
 **Remember:** Pulling back a compact complement gives a neighborhood of infinity.
@@ -135556,6 +138020,24 @@ a parallelogram.”
 **Wikipedia:** [Hemicompact space](https://en.wikipedia.org/wiki/Hemicompact_space). It says: “defines a metric on C(X,M) which induces the compact-open topology.”
 
 **Sources:** none listed.
+
+### With the compact-open topology, a homotopy of maps out of a locally compact Hausdorff space is a path in the space of maps
+
+**Remember:** A basic test asks that a map sends one compact set K into one open set U.
+
+*True by definition.* MSC 54C35 (Function spaces in general topology), 54D45, 55Q05. arXiv math.GN, math.AT. Level 3: graduate.
+
+**Definition.** Let C(Y, Z) be the set of continuous maps Y → Z. For a compact subset K of Y and an open subset U of Z, let V(K, U) be the set of maps g with g(K) ⊆ U. The compact-open topology on C(Y, Z) is the topology generated by the sets V(K, U): its open sets are the unions of finite intersections of such sets. A homotopy between two maps Y → Z is a continuous map Y × \[0, 1\] → Z that equals one map at time 0 and the other at time 1.
+
+**Problem.** Let Y be a locally compact Hausdorff space, and let X and Z be any spaces. Then a function f : X × Y → Z is continuous exactly when the function x ↦ f(x, −) is a continuous map X → C(Y, Z). So a homotopy between two maps Y → Z is the same thing as a path in C(Y, Z) from one to the other, and the homotopy classes of maps Y → Z are the path components of C(Y, Z). Also, for any space X, a homotopy X × \[0, 1\] → Z is the same thing as a map from X to the space of paths C(\[0, 1\], Z).
+
+**How the definition helps.** The definition tests a map on a whole compact set at once, and both directions need this (our own account). Suppose f is continuous and f(x, y) lies in U for all y in K. Then the tube lemma gives an open set W around x with f(W × K) ⊆ U. This needs no condition on Y. The converse needs the evaluation map (g, y) ↦ g(y) from C(Y, Z) × Y to Z to be continuous. If g(y) lies in U, then y has a compact neighbourhood K with g(K) ⊆ U, because Y is locally compact Hausdorff. So the open set V(K, U) × (interior of K) maps into U. Local compactness cannot be dropped: for Y = ℚ and Z = \[0, 1\] the evaluation map is not continuous, although it corresponds to the identity map of C(ℚ, \[0, 1\]) (our own).
+
+**Wikipedia:** [Compact-open topology](https://en.wikipedia.org/wiki/Compact-open_topology). It says: “If X is locally compact, then X × − from the category of topological spaces has a right adjoint Hom(X, −). This adjoint coincides with the compact-open topology and may be used to uniquely define it.”
+
+**Sources:**
+
+- [R. H. Fox, On topologies for function spaces, Bulletin of the American Mathematical Society 51 (1945) 429–432](https://doi.org/10.1090/S0002-9904-1945-08370-0)
 
 ### Retracts preserve neighborhood extension
 
@@ -136781,6 +139263,24 @@ a parallelogram.”
 
 - [Allen Hatcher, Algebraic Topology, §2.1](https://pi.math.cornell.edu/~hatcher/AT/ATch2.pdf)
 
+### H₀ of a space is the free abelian group on its path components
+
+**Remember:** A 0-chain is a sum of points, a path makes its two end points equal in H₀, and the augmentation adds up the coefficients.
+
+*True by definition. Confidence: medium.* MSC 55N10 (Singular homology and cohomology theory). arXiv math.AT. Level 2: later undergraduate.
+
+**Definition.** A singular n-simplex of a space X is a continuous map from the standard n-simplex Δⁿ to X. The singular chain group Cₙ(X) is the free abelian group on these maps. The boundary ∂ is the alternating sum of the restrictions to the faces, and Hₙ(X) is the kernel of ∂ modulo the image of ∂. A singular 0-simplex is a point of X. A singular 1-simplex is a path, and its boundary is its end point minus its start point. The augmentation ε : C₀(X) → ℤ sends a 0-chain, an integer combination of points, to the sum of its coefficients.
+
+**Problem.** For every space X, H₀(X) is the free abelian group with one generator for each path component of X. If X is nonempty and path-connected, ε induces an isomorphism H₀(X) ≅ ℤ. The closed topologist's sine curve is connected but has two path components, so its H₀ is ℤ².
+
+**How the definition helps.** In degree 0 the definition leaves one thing to check: two points differ by a boundary exactly when a path joins them. Δⁿ is path-connected, so each singular simplex lies in one path component. So the chain complex of X is the direct sum of the chain complexes of its path components. It is enough to take X path-connected, with a base point x₀. Then ε is onto, and ε∂ = 0. A 0-chain c = Σ n<sub>i</sub> x<sub>i</sub> with ε(c) = 0 equals Σ n<sub>i</sub> (x<sub>i</sub> − x₀). A path from x₀ to x<sub>i</sub> has boundary x<sub>i</sub> − x₀, so c is a boundary (our own account of the proof). The work of singular homology is in higher degrees: homotopy invariance and excision.
+
+**Wikipedia:** [Singular homology](https://en.wikipedia.org/wiki/Singular_homology). It says: “In particular, if X is a connected contractible space, then all its homology groups are 0, except H₀(X) ≅ ℤ. More generally, H₀(X) counts path components.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
 ### Local homology makes dimension visible at one point
 
 **Remember:** Remove a point to expose the dimension.
@@ -136829,6 +139329,61 @@ a parallelogram.”
 
 **Sources:** none listed.
 
+### The homology of a retract is a direct summand, so the Möbius band does not retract onto its boundary circle
+
+**Remember:** A retraction is a map from X onto a subspace A that fixes every point of A.
+
+*True by definition. Confidence: medium.* MSC 55N10 (Singular homology and cohomology theory), 54C15. arXiv math.AT, math.GN. Level 2: later undergraduate.
+
+**Definition.** Let A be a subspace of a space X, with inclusion i : A → X. A retraction of X onto A is a continuous map r : X → A with r(a) = a for all a in A, that is, r ∘ i = id<sub>A</sub>. If a retraction exists, A is a retract of X. The definition asks for no deformation: every point of a nonempty space is a retract of it.
+
+**Problem.** Singular homology gives each space X abelian groups Hₙ(X) and each map f homomorphisms f<sub>\*</sub>, and it respects composition. Let A be a retract of X. Then for every n the map i<sub>\*</sub> : Hₙ(A) → Hₙ(X) is injective, and Hₙ(X) is the direct sum of the image of i<sub>\*</sub> and the kernel of r<sub>\*</sub>. So the boundary circle of a Möbius band is not a retract of the band, and the sphere Sⁿ⁻¹ is not a retract of the disc Dⁿ. Also, a retract of a Hausdorff space is a closed subset.
+
+**How the definition helps.** The definition is an equation between maps, and every functor keeps it: r<sub>\*</sub> ∘ i<sub>\*</sub> is the identity of Hₙ(A) (our own account). So i<sub>\*</sub> has a left inverse, which gives the direct sum. The work is in computing the homology groups. For the disc with n ≥ 2, the group Hₙ₋₁(Sⁿ⁻¹) ≅ ℤ cannot embed in Hₙ₋₁(Dⁿ) = 0. For n = 1, the disc is connected and S⁰ is not. For the Möbius band both groups H₁ are ℤ. The boundary circle runs twice around the core circle, so i<sub>\*</sub> is multiplication by 2. Then r<sub>\*</sub>(2) = 2 · r<sub>\*</sub>(1) can never be 1 (our own). For the last claim, A is the set where the maps i ∘ r and the identity agree, and such a set is closed in a Hausdorff space. So the open interval (0, 1) is not a retract of ℝ.
+
+**Wikipedia:** [Retraction (topology)](https://en.wikipedia.org/wiki/Retraction_%28topology%29). It says: “If X is Hausdorff, then A must be a closed subset of X. … The boundary of the n-dimensional ball, that is, the (n−1)-sphere, is not a retract of the ball.”
+
+**Sources:**
+
+- [K. Borsuk, Sur les rétractes, Fundamenta Mathematicae 17 (1931) 152–170](https://doi.org/10.4064/fm-17-1-152-170)
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### A contractible space is homotopy equivalent to a point, and any two maps into it are homotopic
+
+**Remember:** The identity map deforms to a constant map.
+
+*True by definition.* MSC 55P10 (Homotopy equivalences in algebraic topology), 55Q05. arXiv math.AT. Level 2: later undergraduate.
+
+**Definition.** A homotopy between maps f, g : X → Y is a continuous map H : X × \[0, 1\] → Y with H(x, 0) = f(x) and H(x, 1) = g(x). A space X is contractible if its identity map is homotopic to a constant map, a map that sends all of X to one point x₀. Such a homotopy is a contraction. The definition does not ask that x₀ stays fixed during the contraction.
+
+**Problem.** A space X is contractible exactly when the map from X to a point is a homotopy equivalence, a map with an inverse up to homotopy. Any two maps from any space into a contractible space are homotopic. The cone on a nonempty space W, which is W × \[0, 1\] with the points (w, 1) collapsed to one point, is contractible. The comb space is the union in the plane of the segment from (0, 0) to (1, 0) and the vertical segments of height 1 at x = 0 and at x = 1/n for n = 1, 2, …. It is contractible, but no contraction of it keeps the point (0, 1) fixed.
+
+**How the definition helps.** The definition is a single homotopy, and composing with it does the easy work (our own account). If H contracts Y to y₀ and f : X → Y is a map, then (x, t) ↦ H(f(x), t) deforms f to the constant map at y₀. The cone contracts by sliding each point up to the tip. The work is in showing that a space is not contractible: for the circle one needs an invariant such as the fundamental group. In the comb space, suppose a contraction keeps (0, 1) fixed. By continuity and the compactness of \[0, 1\], points near (0, 1) then stay in a small disc around (0, 1) at all times. So for large n the point (1/n, 1) moves to (0, 1) along a path in that disc. But every such path in the comb space passes through the bottom segment (our own).
+
+**Wikipedia:** [Contractible space](https://en.wikipedia.org/wiki/Contractible_space), [Comb space](https://en.wikipedia.org/wiki/Comb_space). It says: “A contractible space is precisely one with the homotopy type of a point. … The comb space is homotopic to a point but does not admit a strong deformation retract onto a point for every choice of basepoint that lies in the segment {0} × (0,1\]”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### A functor that cannot tell homotopic maps apart sends homotopy equivalences to isomorphisms
+
+**Remember:** A map with an inverse up to homotopy: g ∘ f and f ∘ g deform to the identity maps.
+
+*True by definition.* MSC 55P10 (Homotopy equivalences in algebraic topology), 55N10. arXiv math.AT. Level 2: later undergraduate.
+
+**Definition.** Two maps X → Y are homotopic, written ≃, if a continuous map X × \[0, 1\] → Y equals the first map at time 0 and the second at time 1. A map f : X → Y is a homotopy equivalence if there is a map g : Y → X with g ∘ f ≃ id<sub>X</sub> and f ∘ g ≃ id<sub>Y</sub>. Then X and Y are homotopy equivalent, or have the same homotopy type. In other words, f is an isomorphism in the homotopy category, whose maps are the homotopy classes of maps.
+
+**Problem.** Let F be a functor from spaces to any category such that F(f) = F(g) whenever f ≃ g. Then F sends every homotopy equivalence to an isomorphism. Singular homology, which gives each space abelian groups Hₙ(X) that count its n-dimensional holes, is such a functor. So homotopy equivalent spaces have isomorphic homology groups. For example, ℝⁿ minus the origin is homotopy equivalent to Sⁿ⁻¹. The Möbius band and the annulus are both homotopy equivalent to the circle, but they are not homeomorphic.
+
+**How the definition helps.** The definition is the definition of an isomorphism with = replaced by ≃. So a functor that turns ≃ into = turns a homotopy equivalence into an isomorphism. Indeed F(g) ∘ F(f) = F(g ∘ f) = F(id<sub>X</sub>), which is an identity, and in the same way F(f) ∘ F(g) is an identity (our own account). The work is to show that a given functor sends homotopic maps to equal maps. For singular homology this is a real theorem: one cuts the prism Δⁿ × \[0, 1\] into simplices to compare the two induced maps (our own). Homotopy type forgets dimension and compactness: ℝⁿ is homotopy equivalent to a point.
+
+**Wikipedia:** [Homotopy](https://en.wikipedia.org/wiki/Homotopy). It says: “Two topological spaces X and Y are isomorphic in this category if and only if they are homotopy equivalent. Then a functor on the category of topological spaces is homotopy invariant if it can be expressed as a functor on the homotopy category.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
 ### Sliding onto a subspace gives a homotopy equivalence
 
 **Remember:** A deformation retraction gives a way back and a way to slide back.
@@ -136876,6 +139431,42 @@ a parallelogram.”
 **nLab:** [van Kampen theorem](https://ncatlab.org/nlab/show/van+Kampen+theorem). It says: “is a pushout square in Grp.”
 
 **Sources:** none listed.
+
+### A map is null-homotopic exactly when it factors through a contractible space
+
+**Remember:** The map deforms to a constant map; the cone on X holds every such deformation.
+
+*True by definition. Confidence: medium.* MSC 55Q05 (Homotopy groups, general; sets of homotopy classes), 55P10. arXiv math.AT. Level 2: later undergraduate.
+
+**Definition.** A homotopy between maps f, g : X → Y is a continuous map H : X × \[0, 1\] → Y with H(x, 0) = f(x) and H(x, 1) = g(x). A map f : X → Y is null-homotopic if it is homotopic to a constant map, and such a homotopy is a null-homotopy. A space is contractible if its identity map is null-homotopic. The cone CX on a nonempty space X is X × \[0, 1\] with the top end, the points (x, 1), collapsed to one point, the tip. X lies in CX as the base, the points (x, 0).
+
+**Problem.** Let X be a nonempty space. A map f : X → Y is null-homotopic exactly when f is a composite X → Z → Y of two maps with Z contractible, and one can always take Z = CX. So every map from any space into the sphere Sⁿ that misses at least one point is null-homotopic, because Sⁿ minus a point is homeomorphic to ℝⁿ, which is contractible.
+
+**How the definition helps.** A null-homotopy H is constant on the top end. So, by the definition of the cone as a quotient, H is the same thing as a map CX → Y that equals f on the base. The cone is contractible, because its points slide along the segments to the tip. So f factors through a contractible space (our own account). Conversely, let f = g ∘ h with h : X → Z, and let K be a homotopy from the identity of Z to a constant map. Then (x, t) ↦ g(K(h(x), t)) is a null-homotopy of f. The theorem moves the work to finding Z. For k &lt; n every map Sᵏ → Sⁿ is null-homotopic, but the theorem does not give this at once: for k ≥ 1 such a map can be onto, by a space-filling curve. One first deforms the map until it misses a point, by simplicial or smooth approximation (our own).
+
+**Wikipedia:** [Homotopy](https://en.wikipedia.org/wiki/Homotopy), [Cone (topology)](https://en.wikipedia.org/wiki/Cone_%28topology%29). It says: “A function f is said to be null-homotopic if it is homotopic to a constant function. … The cone is used in algebraic topology precisely because it embeds a space as a subspace of a contractible space.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### A path between two base points gives an isomorphism of fundamental groups, unique up to an inner automorphism
+
+**Remember:** A path homotopy deforms a path with both end points held fixed; a path h moves the base point by \[f\] ↦ \[h⁻¹·f·h\].
+
+*True by definition.* MSC 55Q05 (Homotopy groups, general; sets of homotopy classes), 57M05. arXiv math.AT. Level 2: later undergraduate.
+
+**Definition.** A path in a space X is a continuous map f : \[0, 1\] → X. A path homotopy is a continuous family of paths f<sub>t</sub>, for t in \[0, 1\], with both end points held fixed. The product f·g runs f first and then g. The fundamental group π₁(X, x₀) is the set of path homotopy classes of loops at x₀, the paths from x₀ to x₀, with this product. Let h be a path from x₀ to x₁, and let h⁻¹ be h run backwards. The change of base point β<sub>h</sub> : π₁(X, x₀) → π₁(X, x₁) sends \[f\] to \[h⁻¹·f·h\].
+
+**Problem.** Each β<sub>h</sub> is an isomorphism of groups, and it depends only on the path homotopy class of h. If k is a second path from x₀ to x₁, then β<sub>k</sub>(a) = g⁻¹·β<sub>h</sub>(a)·g for every a, where g = \[h⁻¹·k\] lies in π₁(X, x₁). So in a path-connected space the fundamental groups at any two points are isomorphic. The isomorphism is fixed up to an inner automorphism, a conjugation by one element. If the group is abelian, the isomorphism does not depend on the path.
+
+**How the definition helps.** A path homotopy fixes the end points, so the product of classes is well defined. Three facts hold up to path homotopy: the product is associative, a constant path is a unit, and h·h⁻¹ deforms to a constant path. They make β<sub>h</sub> a homomorphism, because \[h⁻¹·f·h\]\[h⁻¹·f′·h\] = \[h⁻¹·f·f′·h\]. The map for h⁻¹ is its inverse. The formula for β<sub>k</sub> is the same cancellation (our own account of the proof). The work is the three facts, which need explicit homotopies that change the speed of a path.
+
+**Wikipedia:** [Fundamental group](https://en.wikipedia.org/wiki/Fundamental_group). It says: “This isomorphism is, in general, not unique: it depends on the choice of path up to homotopy. However changing the path results in changing the isomorphism between the two fundamental groups only by composition with an inner automorphism.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
 
 ### Collapsing a spanning tree makes a graph group free
 
@@ -136943,6 +139534,42 @@ a parallelogram.”
 
 - [Ronald Brown, Groupoids and Van Kampen’s Theorem (1967)](https://doi.org/10.1112/plms/s3-17.3.385)
 
+### Homotopy is an equivalence relation that respects composition, so homotopy classes of maps form a category
+
+**Remember:** A homotopy is one continuous map X × \[0, 1\] → Y that is f at time 0 and g at time 1.
+
+*True by definition.* MSC 55Q05 (Homotopy groups, general; sets of homotopy classes), 55U40. arXiv math.AT. Level 2: later undergraduate.
+
+**Definition.** Let f, g : X → Y be continuous maps. A homotopy from f to g is a continuous map H : X × \[0, 1\] → Y with H(x, 0) = f(x) and H(x, 1) = g(x) for all x. The maps are homotopic, written f ≃ g, if a homotopy exists. For a subset A of X, the homotopy is relative to A if H(a, t) = f(a) for all a in A and all t. H must be continuous in both variables together, not only in x for each fixed t.
+
+**Problem.** Being homotopic is an equivalence relation on the maps X → Y, and so is being homotopic relative to A. If f ≃ g : X → Y and h ≃ k : Y → Z, then h ∘ f ≃ k ∘ g. So spaces and homotopy classes of maps form a category, the homotopy category. Any two maps from a space X into a convex subset C of ℝⁿ are homotopic relative to the set where they agree.
+
+**How the definition helps.** The definition puts the whole deformation into one map, so each claim is one formula (our own account). The constant homotopy H(x, t) = f(x) gives reflexivity, and H(x, 1 − t) gives symmetry. For transitivity, run a homotopy from f to g at double speed on \[0, ½\], and a homotopy from g to a third map on \[½, 1\]. The result is continuous by the gluing lemma: a function that is continuous on each of two closed sets that cover a space is continuous. This lemma is where the work is. For composition, h ∘ H is a homotopy from h ∘ f to h ∘ g. If K is a homotopy from h to k, then K(g(x), t) is a homotopy from h ∘ g to k ∘ g. In a convex set, the straight-line homotopy (1 − t) f(x) + t g(x) stays in C. It does not move the points where f and g agree.
+
+**Wikipedia:** [Homotopy](https://en.wikipedia.org/wiki/Homotopy). It says: “Being homotopic is an equivalence relation on the set of all continuous functions from X to Y. This homotopy relation is compatible with function composition in the following sense: if f₁, g₁ : X → Y are homotopic, and f₂, g₂ : Y → Z are homotopic, then their compositions f₂ ∘ f₁ and g₂ ∘ g₁ : X → Z are also homotopic.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### In a simply connected space any two paths with the same end points are homotopic with the end points fixed
+
+**Remember:** The space is path-connected, and every loop shrinks to a point while its base point stays fixed.
+
+*True by definition.* MSC 55Q05 (Homotopy groups, general; sets of homotopy classes), 54D05. arXiv math.AT, math.GN. Level 2: later undergraduate.
+
+**Definition.** A loop at x₀ in a space X is a continuous map f : \[0, 1\] → X with f(0) = f(1) = x₀. Two paths with the same end points are path-homotopic if one deforms into the other through paths with these end points. The space X is simply connected if it is path-connected and every loop at x₀ is path-homotopic to the constant loop. That is, the fundamental group π₁(X, x₀) is trivial. In a path-connected space the choice of x₀ does not matter.
+
+**Problem.** In a simply connected space, any two paths with the same end points are path-homotopic. Conversely, a path-connected space with this property is simply connected. The sphere Sⁿ is simply connected for every n ≥ 2. The circle S¹ is path-connected and not simply connected: its fundamental group is ℤ.
+
+**How the definition helps.** The definition is the case of the theorem in which one path is constant, and the general case takes one line. Let f and g be paths from x to y, and let g⁻¹ be g run backwards. The loop f·g⁻¹ is path-homotopic to the constant loop. So f is path-homotopic to f·g⁻¹·g, and then to g (our own account). The work is to show that a given space is simply connected. A loop in Sⁿ may pass through every point. So one first moves it off a point x other than the base point. Near x, one replaces finitely many pieces of the loop by paths on a small sphere around x. This small sphere is a copy of Sⁿ⁻¹, which is path-connected when n ≥ 2. Then Sⁿ without x is a copy of ℝⁿ, where straight lines shrink every loop (our own summary). For n = 1 the small sphere is two points, and the argument fails.
+
+**Wikipedia:** [Simply connected space](https://en.wikipedia.org/wiki/Simply_connected_space). It says: “An equivalent formulation is this: X is simply connected if and only if it is path-connected, and whenever p : \[0, 1\] → X and q : \[0, 1\] → X are two paths (that is, continuous maps) with the same start and endpoint (p(0) = q(0) and p(1) = q(1)), then p can be continuously deformed into q while keeping both endpoints fixed.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
 ### Pointwise loop multiplication makes a group’s fundamental group abelian
 
 **Remember:** Multiply at the same time to see why loop order does not matter.
@@ -136958,6 +139585,24 @@ a parallelogram.”
 **nLab:** [Eckmann-Hilton argument](https://ncatlab.org/nlab/show/Eckmann-Hilton+argument). It says: “then the two structures actually coincide and the resulting monoid is commutative.”
 
 **Sources:** none listed.
+
+### The wedge sum is the coproduct of pointed spaces, so a pointed map out of X ∨ Y is a pair of pointed maps
+
+**Remember:** Glue the spaces at their base points and identify nothing else.
+
+*True by definition.* MSC 55Q05 (Homotopy groups, general; sets of homotopy classes), 54B17, 18A30. arXiv math.AT. Level 2: later undergraduate.
+
+**Definition.** A pointed space is a space with a chosen base point. A pointed map sends base point to base point. A pointed homotopy is a homotopy through pointed maps, so the base point stays fixed at all times. The wedge sum X ∨ Y of pointed spaces X and Y, with base points x₀ and y₀, is the disjoint union of X and Y with x₀ and y₀ glued to one point, the new base point. It has the quotient topology. The wedge sum of any family of pointed spaces is defined in the same way.
+
+**Problem.** For pointed spaces X, Y and Z, restriction to X and to Y is a bijection from the pointed maps X ∨ Y → Z to the pairs of pointed maps X → Z and Y → Z. The same holds for the sets \[X, Z\]<sub>\*</sub> of pointed homotopy classes of pointed maps: \[X ∨ Y, Z\]<sub>\*</sub> = \[X, Z\]<sub>\*</sub> × \[Y, Z\]<sub>\*</sub>. So a pointed map from the figure eight S¹ ∨ S¹ to Z is a pair of loops at the base point of Z.
+
+**How the definition helps.** The quotient topology makes the first claim true by definition. A map out of a quotient of the disjoint union X ⊔ Y is a map out of X ⊔ Y that respects the identifications, and the only identification is x₀ ∼ y₀ (our own account). Homotopy classes need one more step. Two pointed homotopies, one on X and one on Y, must glue to a continuous map on (X ∨ Y) × \[0, 1\]. They do, because the product of a quotient map with the identity of \[0, 1\] is again a quotient map, as \[0, 1\] is locally compact Hausdorff. This lemma is where the work is (our own). The quotient topology matters for infinite wedge sums. The Hawaiian earring is the union of the circles of radius 1/n in the plane that all touch at one point. It is not the wedge sum of countably many circles: it is compact, and the wedge sum is not.
+
+**Wikipedia:** [Wedge sum](https://en.wikipedia.org/wiki/Wedge_sum), [Pointed space](https://en.wikipedia.org/wiki/Pointed_space). It says: “The wedge sum can be understood as the coproduct in the category of pointed spaces.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
 
 ### Van Kampen's theorem works for a set of base points
 
@@ -137028,6 +139673,43 @@ a parallelogram.”
 **Wikipedia:** [Simplicial homology](https://en.wikipedia.org/wiki/Simplicial_homology). It says: “we declare that each oriented simplex is equal to the negative of the simplex with the opposite orientation.”
 
 **Sources:** none listed.
+
+### The homology of a finite simplicial complex is computed from finitely many integer matrices
+
+**Remember:** A k-chain is an integer combination of k-simplices, and the boundary of a simplex is the alternating sum of its faces.
+
+*True by definition.* MSC 55U10 (Simplicial sets and complexes in algebraic topology), 55N10. arXiv math.AT. Level 2: later undergraduate.
+
+**Definition.** A finite simplicial complex K is a finite set of vertices with a family of nonempty subsets, called simplices. Each one-point set is a simplex, and each nonempty subset of a simplex is a simplex. A simplex with k + 1 vertices is a k-simplex. Fix an order of the vertices. The chain group Cₖ(K) is the free abelian group on the k-simplices. The boundary map ∂ sends the simplex v₀ &lt; … &lt; vₖ to the sum over i of (−1)<sup>i</sup> times the face without v<sub>i</sub>. Then ∂∂ = 0. The homology group Hₖ(K) is the kernel of ∂ on Cₖ(K) modulo the image of ∂ on Cₖ₊₁(K).
+
+**Problem.** For a finite simplicial complex K, each boundary map is a matrix of integers. Row and column operations over ℤ write each Hₖ(K) as a direct sum of copies of ℤ and of finite cyclic groups. For the hollow triangle, with three vertices and three edges, the one nonzero matrix is 3 × 3 of rank 2. So H₀ ≅ ℤ and H₁ ≅ ℤ, as for the circle, and the other groups are 0.
+
+**How the definition helps.** The chain groups have finite rank, so homology is linear algebra over ℤ. The rank of Hₖ(K) is the rank of Cₖ(K) minus the ranks of the two boundary matrices next to it. Row and column operations bring the matrix of ∂ out of Cₖ₊₁(K) to a diagonal form, the Smith normal form. Its diagonal entries larger than 1 are the orders of the cyclic summands of Hₖ(K) (our own account). The work went into the theorem that Hₖ(K) depends only on the underlying space, because it agrees with singular homology. Singular chain groups have infinite rank, so they give no such algorithm (our own).
+
+**Wikipedia:** [Simplicial homology](https://en.wikipedia.org/wiki/Simplicial_homology). It says: “Simplicial homology is defined by a simple recipe for any abstract simplicial complex. It is a remarkable fact that simplicial homology only depends on the associated topological space.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### Lefschetz duality makes the Euler characteristic of a boundary even
+
+**Remember:** Cohomology of M modulo its boundary in degree k matches homology of M in degree n − k.
+
+*Makes the theorem clean to state or prove.* MSC 55M05 (Duality in algebraic topology), 57N65. arXiv math.AT, math.GT. Level 3: graduate.
+
+**Definition.** A compact n-manifold with boundary M is a compact Hausdorff space in which each point has a neighbourhood homeomorphic to ℝⁿ or to a closed half-space of ℝⁿ. The points with no neighbourhood of the first kind form the boundary ∂M, a closed (n − 1)-manifold. Relative homology Hₖ(M, ∂M) uses the chains of M modulo the chains of ∂M. An orientation of M is a consistent choice of generators of the local homology groups of M ∖ ∂M, and it gives a fundamental class \[M\] in Hₙ(M, ∂M; ℤ). Lefschetz duality says that the cap product with \[M\] gives isomorphisms Hᵏ(M, ∂M; ℤ) ≅ Hₙ₋ₖ(M; ℤ) and Hᵏ(M; ℤ) ≅ Hₙ₋ₖ(M, ∂M; ℤ).
+
+**Problem.** Lefschetz duality holds for every compact oriented manifold with boundary, and with coefficients ℤ/2 for every compact manifold with boundary. So the boundary of a compact manifold has even Euler characteristic. ℝP², ℝP⁴ and ℂP² have Euler characteristics 1, 1 and 3, so none of them is a boundary.
+
+**How the definition helps.** Relative groups make the theorem possible to state. Without them the disc fails: for n ≥ 1, Hⁿ(Dⁿ) = 0 but H₀(Dⁿ) = ℤ, while Hⁿ(Dⁿ, Sⁿ⁻¹) = ℤ. Let χ be the Euler characteristic, the alternating sum of the dimensions of the homology groups with coefficients ℤ/2. Duality and the universal coefficient theorem over ℤ/2 give χ(M, ∂M) = (−1)ⁿ χ(M). The long exact sequence of the pair gives χ(M) = χ(∂M) + χ(M, ∂M). So χ(∂M) = (1 − (−1)ⁿ) χ(M), which is 2χ(M) for odd n and 0 for even n (our own argument). The work is the proof of duality, which a collar of ∂M reduces to Poincaré duality for M ∖ ∂M.
+
+**Wikipedia:** [Lefschetz duality](https://en.wikipedia.org/wiki/Lefschetz_duality). It says: “Furthermore, this gives rise to isomorphisms of Hᵏ(M,∂(M); ℤ) with H<sub>n−k</sub>(M; ℤ), and of Hₖ(M,∂(M); ℤ) with H<sup>n−k</sup>(M; ℤ) for all k.”
+
+**Sources:**
+
+- [S. Lefschetz, Transformations of manifolds with a boundary, Proceedings of the National Academy of Sciences 12 (1926) 737–739](https://doi.org/10.1073/pnas.12.12.737)
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
 
 ### Defining the Lefschetz number by the diagonal class makes fixed points necessary
 
@@ -137149,6 +139831,43 @@ a parallelogram.”
 **Wikipedia:** [Degree of a continuous mapping](https://en.wikipedia.org/wiki/Degree_of_a_continuous_mapping). It says: “If deg(f, Ω̄, p) ≠ 0, then there exists x ∈ Ω such that f(x) = p.”
 
 **Sources:** none listed.
+
+### A space covered by n open sets that are contractible in it has no nonzero cup product of n classes of positive degree
+
+**Remember:** The cup length is the largest number of classes of positive degree with a nonzero product.
+
+*True by definition.* MSC 55M30 (Lyusternik-Shnirel'man category of a space, topological complexity à la Farber, topological robotics (topological aspects)), 55N45. arXiv math.AT. Level 3: graduate.
+
+**Definition.** Let R be a commutative ring and X a space. The cup product multiplies classes in the cohomology ring H<sup>\*</sup>(X; R) and adds their degrees. The cup length of X over R is the largest number k for which there are classes a<sub>1</sub>, …, a<sub>k</sub> of positive degree with a<sub>1</sub> ⌣ … ⌣ a<sub>k</sub> ≠ 0. A subset U of X is contractible in X if the inclusion U → X is homotopic to a constant map. The set U itself need not be contractible.
+
+**Problem.** If X is the union of n open sets, each contractible in X, then every cup product of n classes of positive degree is 0. So the cup length of X is at most n − 1. The torus Tⁿ, a product of n circles, has n classes of degree 1 with nonzero product, so it needs at least n + 1 such sets. So do ℝPⁿ, with coefficients ℤ/2, and ℂPⁿ.
+
+**How the definition helps.** The definition turns a question about covers into algebra. Let U<sub>i</sub> be one of the sets and a<sub>i</sub> a class of positive degree. The inclusion U<sub>i</sub> → X is homotopic to a constant map, so a<sub>i</sub> restricts to 0 on U<sub>i</sub>. By the long exact sequence of the pair (X, U<sub>i</sub>), a<sub>i</sub> comes from a class in the relative group H<sup>\*</sup>(X, U<sub>i</sub>; R), built from the cochains that vanish on chains in U<sub>i</sub>. The product of these relative classes lies in H<sup>\*</sup>(X, U<sub>1</sub> ∪ … ∪ U<sub>n</sub>; R) = H<sup>\*</sup>(X, X; R) = 0, and it maps to a<sub>1</sub> ⌣ … ⌣ a<sub>n</sub> (our own account of the proof). The work is the relative cup product H<sup>\*</sup>(X, A; R) × H<sup>\*</sup>(X, B; R) → H<sup>\*</sup>(X, A ∪ B; R) for open A and B, which needs the subdivision argument of excision. The least number of such sets is the Lusternik–Schnirelmann category of X; some authors subtract 1 (our own).
+
+**Wikipedia:** [Cohomology ring](https://en.wikipedia.org/wiki/Cohomology_ring), [Lusternik–Schnirelmann category](https://en.wikipedia.org/wiki/Lusternik%E2%80%93Schnirelmann_category). It says: “A numerical invariant derived from the cohomology ring is the cup-length, which means the maximum number of graded elements of degree ≥ 1 that when multiplied give a non-zero result. … In the modern normalization, the cup-length is a lower bound for the LS-category.”
+
+**Sources:**
+
+- [O. Cornea, G. Lupton, J. Oprea and D. Tanré, Lusternik–Schnirelmann Category, Mathematical Surveys and Monographs 103, American Mathematical Society, 2003](https://doi.org/10.1090/surv/103)
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### Two arcs that cover the circle give first Čech cohomology ℤ, read off from the sections on the overlap
+
+**Remember:** A Čech 1-cocycle is a section f<sub>ij</sub> on each overlap U<sub>i</sub> ∩ U<sub>j</sub> with f<sub>ij</sub> + f<sub>jk</sub> = f<sub>ik</sub> on triple overlaps; it is a coboundary when f<sub>ij</sub> = h<sub>j</sub> − h<sub>i</sub>.
+
+*True by definition. Confidence: medium.* MSC 55N05 (?ech types), 55N30, 18F20. arXiv math.AT, math.AG. Level 3: graduate.
+
+**Definition.** Let F be a sheaf of abelian groups on a space X: each open set U has a group F(U) of sections, and sections that agree on overlaps glue in exactly one way. Let open sets U<sub>i</sub> cover X. A Čech 0-cochain is a family h<sub>i</sub> in F(U<sub>i</sub>). A 1-cochain is a family f<sub>ij</sub> in F(U<sub>i</sub> ∩ U<sub>j</sub>), one for each ordered pair of indices. The coboundaries are (δh)<sub>ij</sub> = h<sub>j</sub> − h<sub>i</sub> and (δf)<sub>ijk</sub> = f<sub>jk</sub> − f<sub>ik</sub> + f<sub>ij</sub> on U<sub>i</sub> ∩ U<sub>j</sub> ∩ U<sub>k</sub>. A cocycle is a cochain with coboundary 0. The Čech cohomology of the cover in degree q is the q-cocycles modulo the coboundaries of (q − 1)-cochains.
+
+**Problem.** For a cover of X by two open sets U and V, the first Čech cohomology is F(U ∩ V) modulo the differences h<sub>V</sub> − h<sub>U</sub> with h<sub>U</sub> in F(U) and h<sub>V</sub> in F(V). Cover the circle by two open arcs that meet in two disjoint arcs. For the sheaf of locally constant integer functions, the first Čech cohomology of this cover is ℤ. For the sheaf of continuous real functions it is 0.
+
+**How the definition helps.** The definition reduces the computation to the overlap. For two sets the cocycle condition gives f<sub>UU</sub> = f<sub>VV</sub> = 0 and f<sub>VU</sub> = −f<sub>UV</sub>, so a 1-cocycle is one section over U ∩ V. On the circle, a locally constant function on the overlap is a pair of integers (a, b). The differences h<sub>V</sub> − h<sub>U</sub> are the pairs (c, c), so the quotient is ℤ. A continuous function f on the overlap is always a difference: take a partition of unity ρ<sub>U</sub> + ρ<sub>V</sub> = 1, and put h<sub>V</sub> = ρ<sub>U</sub> f and h<sub>U</sub> = −ρ<sub>V</sub> f, extended by zero (these computations are our own). The work is the comparison with sheaf cohomology. The two agree when the sheaf has no higher cohomology on the finite intersections of the cover.
+
+**Wikipedia:** [Čech cohomology](https://en.wikipedia.org/wiki/%C4%8Cech_cohomology). It says: “A 0-cocycle f is a collection of local sections of ℱ satisfying a compatibility relation on every intersecting A, B ∈ 𝒰: f(A)\|<sub>A∩B</sub> = f(B)\|<sub>A∩B</sub>. A 1-cocycle f satisfies for every non-empty U = A∩B∩C with A, B, C ∈ 𝒰: f(B∩C)\|<sub>U</sub> − f(A∩C)\|<sub>U</sub> + f(A∩B)\|<sub>U</sub> = 0”
+
+**Sources:**
+
+- [R. Bott and L. W. Tu, Differential Forms in Algebraic Topology, Graduate Texts in Mathematics, Springer, 1982](https://doi.org/10.1007/978-1-4757-3951-0)
 
 ### Čech cohomology makes Alexander duality hold for every compact subset
 
@@ -137323,6 +140042,79 @@ a parallelogram.”
 **Sources:**
 
 - [Allen Hatcher, Algebraic Topology, Cambridge University Press (2002), Corollary 2.25](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### The first cohomology group of a path-connected space is the group of homomorphisms out of its fundamental group
+
+**Remember:** A cochain is any function on singular simplices, and cohomology is cocycles modulo coboundaries.
+
+*True by definition.* MSC 55N10 (Singular homology and cohomology theory). arXiv math.AT. Level 3: graduate.
+
+**Definition.** Let G be an abelian group. A singular n-simplex of a space X is a continuous map from the n-simplex Δⁿ to X. A singular n-cochain is any function from the singular n-simplices to G; it need not be continuous. The coboundary δφ of an n-cochain φ takes a simplex to the alternating sum of the values of φ on its faces. Then δδ = 0. The cohomology group Hⁿ(X; G) is the cocycles, the φ with δφ = 0, modulo the coboundaries δψ. A map f : X → Y sends φ to σ ↦ φ(f ∘ σ), so it induces f<sup>\*</sup> : Hⁿ(Y; G) → Hⁿ(X; G) in the opposite direction.
+
+**Problem.** For a path-connected space X with base point x₀, H¹(X; G) ≅ Hom(π₁(X, x₀), G), the group of homomorphisms from the fundamental group to G. So H¹(S¹; ℤ) ≅ ℤ, H¹(ℝP²; ℤ) = 0 and H¹(ℝP²; ℤ/2) ≅ ℤ/2. Also H¹(X; ℤ) has no elements of finite order.
+
+**How the definition helps.** A 1-cochain is a function φ on paths. The cocycle condition on 2-simplices makes φ additive on composite paths and equal on paths that are homotopic with fixed end points. So φ gives a homomorphism on loops at x₀. A coboundary δψ takes the value ψ(end) − ψ(start) on a path, so it is 0 on loops. If φ is 0 on all loops, then ψ(x) = φ(a path from x₀ to x) is well defined and φ = δψ. Each homomorphism extends to a cocycle once a path from x₀ to each point is chosen (our own account of the proof). The work is small. The usual proof uses H¹(X; G) ≅ Hom(H₁(X), G) and the Hurewicz theorem that H₁(X) is π₁ made abelian. The quoted article states the result for connected CW complexes.
+
+**Wikipedia:** [Cohomology](https://en.wikipedia.org/wiki/Cohomology). It says: “(Equivalently, an i-cochain on X can be identified with a function from the set of singular i-simplices in X to A.) … For X connected, it follows that H¹(X,A) is isomorphic to Hom(π₁(X),A), where π₁(X) is the fundamental group of X.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### The homology of a mapping telescope is the direct limit of the homology groups
+
+**Remember:** Join the mapping cylinders of the maps end to end.
+
+*True by definition. Confidence: medium.* MSC 55N10 (Singular homology and cohomology theory), 55P60. arXiv math.AT. Level 3: graduate.
+
+**Definition.** Let X₀ → X₁ → X₂ → … be a sequence of maps fᵢ : Xᵢ → Xᵢ₊₁. Its mapping telescope T is the disjoint union of the cylinders Xᵢ × \[i, i + 1\], with each point (x, i + 1) of the cylinder on Xᵢ identified with the point (fᵢ(x), i + 1) of the next cylinder. The direct limit of a sequence of abelian groups G₀ → G₁ → … consists of the elements of all the Gᵢ, where two elements are equal when they have the same image in some later group.
+
+**Problem.** For every sequence of spaces and maps and every k, the singular homology group Hₖ(T) is the direct limit of the sequence Hₖ(X₀) → Hₖ(X₁) → …. For example, let every Xᵢ be the sphere Sⁿ with n ≥ 1, and let every fᵢ be a map of degree p ≥ 2. Then Hₙ(T) ≅ ℤ\[1/p\], the group of rational numbers whose denominator is a power of p, and the other homology groups of T are those of a point.
+
+**How the definition helps.** The telescope is an increasing union of simple pieces. Let Tₘ be the part of T at heights at most m. It deformation retracts onto its last end, a copy of Xₘ, by sliding along the cylinders. Under these retractions the inclusion of Tₘ in Tₘ₊₁ becomes the map fₘ. So Hₖ(Tₘ) ≅ Hₖ(Xₘ). The interiors of the Tₘ are open sets that increase and cover T, so every compact subset of T lies in some Tₘ. A singular chain lies in a compact subset, so Hₖ(T) is the direct limit of the groups Hₖ(Tₘ) (our own account, after Hatcher). This last step carries the work. In the example a map of degree p induces multiplication by p on Hₙ(Sⁿ) ≅ ℤ. The direct limit of ℤ → ℤ → …, each map multiplication by p, is ℤ\[1/p\].
+
+**Wikipedia:** [Mapping cylinder](https://en.wikipedia.org/wiki/Mapping_cylinder). It says: “The mapping telescope is a sequence of mapping cylinders, joined end-to-end.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### The Mayer–Vietoris sequence computes the homology of the Klein bottle from two Möbius bands
+
+**Remember:** Homology of the overlap, then of the two pieces, then of the whole space, then down one degree to the overlap.
+
+*True by definition.* MSC 55N10 (Singular homology and cohomology theory). arXiv math.AT. Level 3: graduate.
+
+**Definition.** Let A and B be subspaces of a space X whose interiors cover X. Let i and j include A ∩ B in A and in B, and let k and l include A and B in X. The Mayer–Vietoris sequence is the sequence of singular homology groups, the homology built from continuous maps of simplices: … → Hₙ(A ∩ B) → Hₙ(A) ⊕ Hₙ(B) → Hₙ(X) → Hₙ₋₁(A ∩ B) → … → H₀(X) → 0. The first map is x ↦ (i<sub>\*</sub>x, j<sub>\*</sub>x), and the second is (a, b) ↦ k<sub>\*</sub>a − l<sub>\*</sub>b. The third map sends the class of a cycle u + v, with u a chain in A and v a chain in B, to the class of ∂u.
+
+**Problem.** The Mayer–Vietoris sequence is exact: the image of each map is the kernel of the next. The Klein bottle K is the union of two Möbius bands A and B that overlap in an annulus around their common boundary circle. A, B and A ∩ B are each homotopy equivalent to a circle, and the sequence gives H₁(K) ≅ ℤ ⊕ ℤ/2 and H₂(K) = 0.
+
+**How the definition helps.** The sequence is the long exact sequence of the short exact sequence of chain complexes 0 → C(A ∩ B) → C(A) ⊕ C(B) → C(A + B) → 0, so exactness is formal. Here C(A + B) holds the sums of a chain in A and a chain in B (our own account). The work is the theorem that C(A + B) and the singular chains of X have the same homology. Its proof cuts each simplex into small pieces, and it needs the interiors to cover X. For K, the map H₁(A ∩ B) → H₁(A) ⊕ H₁(B) is 1 ↦ (2, −2), because the boundary circle wraps twice around the core. It is injective, so H₂(K) = 0. The map on H₀ is injective, so H₁(K) is its cokernel ℤ ⊕ ℤ/2. Without the condition on interiors the sequence fails: for A one point of the circle and B its complement, it would give H₁(S¹) = 0 (our own).
+
+**Wikipedia:** [Mayer–Vietoris sequence](https://en.wikipedia.org/wiki/Mayer%E2%80%93Vietoris_sequence). It says: “The central map α sends 1 to (2,−2) since the boundary circle of a Möbius band wraps twice around the core circle. In particular, α is injective, so the homology of dimension 2 also vanishes.”
+
+**Sources:**
+
+- [W. Mayer, Über abstrakte Topologie, Monatshefte für Mathematik und Physik 36 (1929) 1–42](https://doi.org/10.1007/BF02307601)
+- [L. Vietoris, Über die Homologiegruppen der Vereinigung zweier Komplexe, Monatshefte für Mathematik und Physik 37 (1930) 159–162](https://doi.org/10.1007/BF01696765)
+
+### With ℤ/2 coefficients, real projective n-space has homology ℤ/2 in every degree from 0 to n
+
+**Remember:** Tensor the chain groups with G first, then take homology.
+
+*True by definition.* MSC 55N10 (Singular homology and cohomology theory), 55U20. arXiv math.AT. Level 3: graduate.
+
+**Definition.** A chain complex is a sequence of abelian groups Cₙ with maps ∂ : Cₙ → Cₙ₋₁ such that ∂∂ = 0. Its homology is the kernel of ∂ modulo the image of ∂. The singular chain group Cₙ(X) is the free abelian group on the continuous maps from the n-simplex to X. For an abelian group G, the homology with coefficients Hₙ(X; G) is the homology of the groups Cₙ(X) ⊗ G with the maps ∂ ⊗ id. In general Hₙ(X; G) is not Hₙ(X; ℤ) ⊗ G.
+
+**Problem.** Let ℝPⁿ be the space of lines through the origin in ℝⁿ⁺¹. Then Hₖ(ℝPⁿ; ℤ/2) ≅ ℤ/2 for every k from 0 to n. The integral groups Hₖ(ℝPⁿ; ℤ) are less regular: ℤ for k = 0, ℤ/2 for odd k with 0 &lt; k &lt; n, ℤ for k = n when n is odd, and 0 otherwise.
+
+**How the definition helps.** The coefficients enter before homology is taken, so they can kill boundary maps. ℝPⁿ is a CW complex, a space built by gluing cells, with one cell in each dimension from 0 to n. Its cellular chain complex has ℤ in each of these degrees. The boundary map out of degree k is multiplication by 1 + (−1)<sup>k</sup>: by 2 for even k and by 0 for odd k. Tensoring with ℤ/2 makes every boundary map 0, so each degree keeps ℤ/2. Over ℤ, multiplication by 2 leaves no cycles in even degrees and leaves ℤ/2 in odd degrees below n (our own account). The work is the theorem that the cellular chain complex tensored with G computes Hₖ(X; G). The universal coefficient theorem, Hₖ(X; G) ≅ Hₖ(X; ℤ) ⊗ G ⊕ Tor(Hₖ₋₁(X; ℤ), G), explains the difference. The torsion product Tor(ℤ/2, ℤ/2) ≅ ℤ/2 gives the classes in even degrees.
+
+**Wikipedia:** [Real projective space](https://en.wikipedia.org/wiki/Real_projective_space). It says: “The cellular chain complex associated to the above CW structure has 1 cell in each dimension 0, ..., n. … In odd (resp. even) dimensions, this has degree 0 (resp. 2)”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
 
 ### Chiral symmetry makes one-dimensional gapped Hamiltonians loops of invertible matrices
 
@@ -137703,6 +140495,104 @@ a parallelogram.”
 
 **Sources:** none listed.
 
+### On a locally connected space, the locally constant sheaves of sets are the sheaves of sections of covering spaces
+
+**Remember:** The sections of a constant sheaf are the locally constant functions to a fixed set; a locally constant sheaf is of this form near every point.
+
+*True by definition.* MSC 55N25 (Homology with local coefficients, equivariant cohomology), 54B40, 57M10. arXiv math.AT, math.GN. Level 3: graduate.
+
+**Definition.** A sheaf of sets on a space X gives a set of sections for each open set, with restriction maps, such that sections that agree on overlaps glue in exactly one way. For a set A, the sections of the constant sheaf with value A over U are the locally constant functions U → A. A sheaf F is locally constant if every point has an open neighbourhood on which F is isomorphic to a constant sheaf.
+
+**Problem.** Let X be a locally connected space. A covering space of X is a map p : E → X such that every point has an open neighbourhood U whose preimage is a disjoint union of open sets, each mapped homeomorphically onto U. The sheaf of continuous sections of a covering space is locally constant. Every locally constant sheaf of sets on X arises in this way, and this is an equivalence of categories. On the circle, the sections of the covering z ↦ z² form a locally constant sheaf that is not constant.
+
+**How the definition helps.** The two definitions say the same thing near a point. Over U as above, the preimage is U × A for a discrete set A. A continuous section over an open V ⊆ U is a locally constant function V → A. So on U the sheaf of sections is the constant sheaf with value A. Conversely, a locally constant sheaf F gives the space of all its germs, where a germ at x is a section near x up to agreement near x. Over U this space is U × A, so it is a covering space, and its sheaf of sections is F (our own account of the proof). The work is this space of germs. The sheaf of z ↦ z² is not constant: a section over the whole circle would be a continuous square root of z, and there is none.
+
+**Wikipedia:** [Local system](https://en.wikipedia.org/wiki/Local_system), [Constant sheaf](https://en.wikipedia.org/wiki/Constant_sheaf). It says: “If X is locally connected, the adjunction between the category of presheaves and bundles restricts to an equivalence between the category of locally constant sheaves and the category of covering spaces of X.”
+
+**Sources:**
+
+- [T. Szamuely, Galois Groups and Fundamental Groups, Cambridge University Press, 2009](https://doi.org/10.1017/CBO9780511627064)
+
+### A sheaf that is constant with perfect stalks on the strata of a good stratification is equal to its double Verdier dual
+
+**Remember:** Constructible: locally constant on each stratum of a decomposition into locally closed pieces; with perfect stalks on a good stratification it is suave, so its double Verdier dual is itself.
+
+*Rules out counterexamples.* MSC 55N30 (Sheaf cohomology in algebraic topology), 32S60, 14F20. arXiv math.AT, math.AG. Level 3: graduate.
+
+**Definition.** Classically, a sheaf on X is constructible if X is a finite union of locally closed subsets on each of which it is locally constant. Lecture VII uses this derived version. Let X be a euclidean neighbourhood retract: a retract of an open subset of some ℝⁿ. Let A be in the derived category of sheaves of abelian groups on X. Suppose that X has a locally finite decomposition into locally closed subsets X<sub>i</sub>, the strata, such that the closure of each stratum is a union of strata and a neighbourhood retract. Suppose also that A restricted to each X<sub>i</sub> is the constant sheaf on a perfect complex, that is, on a bounded complex of finitely generated free abelian groups.
+
+**Problem.** Let p: X → pt be the map to a point, ω<sub>X</sub> = p<sup>!</sup>ℤ the dualizing complex and D(A) = Hom(A, ω<sub>X</sub>) the Verdier dual, with the internal Hom. Every A as above is p-suave. So the natural map A → D(D(A)) is an isomorphism, and Hom(A, p<sup>!</sup>B) ≅ D(A) ⊗ p<sup>\*</sup>B for every complex of abelian groups B.
+
+**How the definition helps.** An object is p-suave if it is a left adjoint in the 2-category of kernels, whose maps from X to Y are the objects of D(X × Y) (Lecture VI). Its right adjoint is D(A), and the right adjoint of D(A) is A again. The work is to show that A is p-suave, and this is formal. The constant sheaf is suave on a euclidean neighbourhood retract, suaveness is local and closed under exact triangles, and pushforward along a closed immersion keeps it. Smallest cases (our own). On a point the condition means perfect, and RHom(−, ℤ) is a duality on perfect complexes. On ℝ with strata {0} and ℝ∖{0}, with inclusions i and j: D(i<sub>\*</sub>ℤ) = i<sub>\*</sub>ℤ, and D exchanges j<sub>!</sub>ℤ\[1\] and j<sub>\*</sub>ℤ.
+
+**Wikipedia:** [Constructible sheaf](https://en.wikipedia.org/wiki/Constructible_sheaf), [Verdier duality](https://en.wikipedia.org/wiki/Verdier_duality). It says: “a constructible sheaf is a sheaf of abelian groups over some topological space X, such that X is the union of a finite number of locally closed subsets on each of which the sheaf is a locally constant sheaf”
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “Let X be a euclidean neighborhood retract, and let A ∈ D(X) be such that there is a locally finite stratification of X into locally closed subsets X<sub>i</sub> ⊂ X whose closures X̄<sub>i</sub> ⊂ X are neighborhood retracts, and such that A\|<sub>X<sub>i</sub></sub> is a constant sheaf on a perfect complex of abelian groups. Then A is f-suave for f: X → ∗.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+
+### Base change and the projection formula give the Künneth formula for cohomology with compact support
+
+**Remember:** RΓ<sub>c</sub>(X × Y, A ⊠ B) ≅ RΓ<sub>c</sub>(X, A) ⊗ RΓ<sub>c</sub>(Y, B), by the projection formula, then base change, then the projection formula again.
+
+*True by definition. Confidence: medium.* MSC 55N30 (Sheaf cohomology in algebraic topology), 55U25. arXiv math.AT, math.AG. Level 3: graduate.
+
+**Definition.** Let X and Y be finite-dimensional locally compact Hausdorff spaces. Let p<sub>1</sub> and p<sub>2</sub> be the projections of X × Y, and p<sub>X</sub> and p<sub>Y</sub> the maps from X and Y to a point. For A in D(X) and B in D(Y), derived categories of sheaves of abelian groups, the exterior tensor product is A ⊠ B = p<sub>1</sub><sup>\*</sup>A ⊗ p<sub>2</sub><sup>\*</sup>B in D(X × Y). Write RΓ<sub>c</sub>(X, A) for the direct image with compact support of A along p<sub>X</sub>. The Künneth formula is the isomorphism RΓ<sub>c</sub>(X × Y, A ⊠ B) ≅ RΓ<sub>c</sub>(X, A) ⊗ RΓ<sub>c</sub>(Y, B), with the derived tensor product of complexes of abelian groups.
+
+**Problem.** The Künneth formula holds for all such X, Y, A and B. For A = B = ℤ it computes Hᵏ<sub>c</sub>(X × Y; ℤ) from the groups Hⁱ<sub>c</sub>(X; ℤ) ⊗ Hʲ<sub>c</sub>(Y; ℤ) with i + j = k and from Tor groups. For compact X and Y it is the Künneth formula for ordinary cohomology.
+
+**How the definition helps.** The proof uses only the rules for lower shriek. The map from X × Y to a point is p<sub>X</sub> ∘ p<sub>1</sub>. So the left side is RΓ<sub>c</sub> of X applied to (p<sub>1</sub>)<sub>!</sub>(p<sub>1</sub><sup>\*</sup>A ⊗ p<sub>2</sub><sup>\*</sup>B). The projection formula for p<sub>1</sub> makes this A ⊗ (p<sub>1</sub>)<sub>!</sub>p<sub>2</sub><sup>\*</sup>B. Base change for the square of X × Y, X, Y and the point gives (p<sub>1</sub>)<sub>!</sub>p<sub>2</sub><sup>\*</sup>B ≅ p<sub>X</sub><sup>\*</sup>RΓ<sub>c</sub>(Y, B). The projection formula for p<sub>X</sub> finishes. Scholze writes these steps for compact X and Y, with direct images; with lower shriek they work for all X and Y (our own). The work is in base change and the projection formula. Check on ℝᵐ × ℝⁿ: ℤ\[−m\] ⊗ ℤ\[−n\] = ℤ\[−m−n\]. Without compact supports the formula fails (our own): for the discrete space ℕ, H⁰(ℕ × ℕ; ℤ) holds all integer matrices, but the tensor square of H⁰(ℕ; ℤ) gives only the matrices of finite rank.
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “For proper X and Y, there is a natural isomorphism RΓ(X,ℤ) ⊗ RΓ(Y,ℤ) ≅ RΓ(X × Y,ℤ).”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+
+### Base change reads the stalk of a direct image on the fibre, so a proper map with acyclic fibres preserves cohomology
+
+**Remember:** g<sup>\*</sup>f<sub>!</sub> ≅ f′<sub>!</sub>g′<sup>\*</sup> for a pullback square: the stalk of f<sub>!</sub>A at y is the cohomology with compact support of the fibre over y.
+
+*True by definition. Confidence: medium.* MSC 55N30 (Sheaf cohomology in algebraic topology), 14F08. arXiv math.AT, math.AG. Level 3: graduate.
+
+**Definition.** Let f: X → Y and g: Y′ → Y be continuous maps of finite-dimensional locally compact Hausdorff spaces. Let X′ = X ×<sub>Y</sub> Y′ be the fibre product, with projections f′: X′ → Y′ and g′: X′ → X. Base change is the natural isomorphism g<sup>\*</sup>f<sub>!</sub> ≅ f′<sub>!</sub>g′<sup>\*</sup> of functors on derived categories of sheaves of abelian groups, with f<sub>!</sub> the direct image with compact support. For a proper f, where f<sub>!</sub> = f<sub>\*</sub>, this is the proper base change theorem. When g is the inclusion of a point y, it says that the stalk of f<sub>!</sub>A at y is the cohomology with compact support of the fibre X<sub>y</sub> = f⁻¹(y).
+
+**Problem.** Let f: X → Y be a proper map of such spaces. Suppose that every fibre has the cohomology of a point: H⁰(X<sub>y</sub>; ℤ) = ℤ and Hⁱ(X<sub>y</sub>; ℤ) = 0 for i &gt; 0. Then f<sup>\*</sup>: Hⁱ(Y; ℤ) → Hⁱ(X; ℤ) is an isomorphism for all i. This is the Vietoris–Begle theorem for sheaf cohomology. For the projection Y × \[0, 1\] → Y it gives the homotopy invariance of cohomology.
+
+**How the definition helps.** Base change turns a question about the sheaf f<sub>\*</sub>ℤ into one question for each fibre. The unit map ℤ → f<sub>\*</sub>f<sup>\*</sup>ℤ on Y has stalk ℤ → RΓ(X<sub>y</sub>, ℤ) at y, and the condition says that this is an isomorphism. A map of complexes of sheaves that is an isomorphism on all stalks is an isomorphism. So ℤ ≅ f<sub>\*</sub>ℤ, and global sections over Y give the theorem (our own account of a classical proof). For Y × \[0, 1\] → Y, the two ends of the cylinder are sections of the projection, so they induce the same map on cohomology. The work is proper base change, which Scholze proves in Lecture VII. Properness is needed: for the inclusion j of ℝ∖{0} in ℝ, the stalk of j<sub>\*</sub>ℤ at 0 is ℤ², but the fibre is empty.
+
+**Wikipedia:** [Base change theorems](https://en.wikipedia.org/wiki/Base_change_theorems), [Vietoris–Begle mapping theorem](https://en.wikipedia.org/wiki/Vietoris%E2%80%93Begle_mapping_theorem). It says: “The proper base change theorem mentioned above has the following generalization: there is a quasi-isomorphism g<sup>\*</sup> Rf<sub>!</sub> ℱ → Rf′<sub>!</sub> g′<sup>\*</sup> ℱ.”
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “In fact, if one replaces f<sub>\*</sub> by f<sub>!</sub> in proper base change and the projection formula, they are true without the hypothesis that f is proper!”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+- [B. Iversen, Cohomology of Sheaves, Universitext, Springer, 1986](https://doi.org/10.1007/978-3-642-82783-9)
+
+### Borel–Moore homology is the dual of cohomology with compact support, by the adjunction between lower shriek and upper shriek
+
+**Remember:** Pull ℤ back from the point by p<sup>\*</sup> (cohomology) or p<sup>!</sup> (homology); push forward by p<sub>\*</sub> (all sections) or p<sub>!</sub> (compact support).
+
+*True by definition.* MSC 55N30 (Sheaf cohomology in algebraic topology), 55N35, 55M05. arXiv math.AT, math.AG. Level 3: graduate.
+
+**Definition.** Let X be a finite-dimensional locally compact Hausdorff space, such as a locally closed subset of ℝⁿ, and p: X → pt the map to a point. Sheaves on a point are complexes of abelian groups. Cohomology is p<sub>\*</sub>p<sup>\*</sup>ℤ. Cohomology with compact support is p<sub>!</sub>p<sup>\*</sup>ℤ. Borel–Moore homology is p<sub>\*</sub>p<sup>!</sup>ℤ. Homology is p<sub>!</sub>p<sup>!</sup>ℤ. Here p<sup>\*</sup>ℤ is the constant sheaf, p<sub>\*</sub> takes derived global sections, p<sub>!</sub> takes derived sections with compact support, and p<sup>!</sup> is the right adjoint of p<sub>!</sub>. A homology group of degree k sits in degree −k. For a retract of an open subset of ℝⁿ, p<sub>!</sub>p<sup>!</sup>ℤ is singular homology.
+
+**Problem.** For every such X, Borel–Moore homology is the derived dual of cohomology with compact support: p<sub>\*</sub>p<sup>!</sup>ℤ ≅ RHom(p<sub>!</sub>p<sup>\*</sup>ℤ, ℤ). So for each k there is an exact sequence 0 → Ext¹(Hᵏ⁺¹<sub>c</sub>(X; ℤ), ℤ) → B<sub>k</sub>(X) → Hom(Hᵏ<sub>c</sub>(X; ℤ), ℤ) → 0, where B<sub>k</sub>(X) is the Borel–Moore homology group of degree k. No manifold condition is needed.
+
+**How the definition helps.** The theorem is the adjunction between p<sub>!</sub> and p<sup>!</sup> in its internal form, RHom(p<sub>!</sub>A, B) ≅ p<sub>\*</sub>Hom(A, p<sup>!</sup>B), with A = p<sup>\*</sup>ℤ and B = ℤ. The exact sequence is the universal coefficient sequence for the dual of a complex; Wikipedia states it for Borel–Moore homology. Smallest cases (our own). For a point all four are ℤ. For X = ℝⁿ, p<sup>!</sup>ℤ = ℤ\[n\]. Cohomology and homology are ℤ in degree 0, and the other two are ℤ in degree n. On an oriented n-manifold p<sup>!</sup> = p<sup>\*</sup>\[n\], which matches the four theories in pairs: this is Poincaré duality. On a compact space p<sub>!</sub> = p<sub>\*</sub>, which matches them the other way.
+
+**Wikipedia:** [Borel–Moore homology](https://en.wikipedia.org/wiki/Borel%E2%80%93Moore_homology). It says: “For any locally compact space X, Borel–Moore homology with integral coefficients is defined as the cohomology of the dual of the chain complex which computes sheaf cohomology with compact support.”
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “Note first that if X is a euclidean neighborhood retract, then the homology of X is given by f<sub>!</sub> f<sup>!</sup> ℤ (where f: X → ∗ denotes the projection).”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+- [A. Borel and J. C. Moore, Homology theory for locally compact spaces, Michigan Mathematical Journal 7 (1960)](https://doi.org/10.1307/mmj/1028998385)
+
 ### Cohomology with supports in a closed set depends only near it
 
 **Remember:** Sections vanishing off Z glue with zero, so only near Z matters.
@@ -137915,6 +140805,27 @@ a parallelogram.”
 
 - [Glen E. Bredon, Sheaf Theory, 2nd edition, Graduate Texts in Mathematics 170, Springer (1997)](https://doi.org/10.1007/978-1-4612-0647-7)
 
+### Lower shriek preserves all direct sums, so it has a right adjoint; the plain direct image does not
+
+**Remember:** To get f<sub>!</sub>, extend by zero along an open immersion (the left adjoint of pullback), then push forward along a proper map (the right adjoint of pullback).
+
+*True by definition.* MSC 55N30 (Sheaf cohomology in algebraic topology), 14F08. arXiv math.AT, math.AG. Level 3: graduate.
+
+**Definition.** Let f: X → Y be a continuous map of finite-dimensional locally compact Hausdorff spaces, and D(X) the derived category of sheaves of abelian groups on X. Lower shriek, the direct image with compact support, is a functor f<sub>!</sub>: D(X) → D(Y). It is the derived functor of sections with proper support. Write f = g ∘ j with j: X → W an open immersion and g: W → Y proper: preimages of compact sets are compact. Then f<sub>!</sub> = g<sub>\*</sub>j<sub>!</sub>. Here j<sub>!</sub> is extension by zero, the left adjoint of the restriction j<sup>\*</sup>, and g<sub>\*</sub> is the direct image, the right adjoint of g<sup>\*</sup>. So f<sub>!</sub> = f<sub>\*</sub> for a proper f, and f<sub>!</sub> = j<sub>!</sub> for an open immersion.
+
+**Problem.** The functor f<sub>!</sub> does not depend on the factorization, and it preserves all direct sums. So it has a right adjoint, the functor f<sup>!</sup>. The direct image f<sub>\*</sub> does not preserve infinite direct sums in general, and then it has no right adjoint.
+
+**How the definition helps.** A functor with a right adjoint preserves direct sums. Here the converse holds too, by the adjoint functor theorem. The factorization shows the property: j<sub>!</sub> is a left adjoint, and g<sub>\*</sub> preserves all colimits when g is proper. The second fact is the work. Scholze proves it in part (1) of the proper base change theorem of Lecture VII. Lecture IV shows that f<sub>!</sub> does not depend on the factorization. Smallest cases (our own). For ℝ → pt, take for W the closed interval or the circle: both give p<sub>!</sub>ℤ = ℤ\[−1\]. On the discrete space ℕ a sheaf is a family (A<sub>n</sub>). Then p<sub>!</sub> is the direct sum of the A<sub>n</sub>, and p<sub>\*</sub> is the product. The right adjoint p<sup>!</sup> sends B to the family with B at every point.
+
+**Wikipedia:** [Direct image with compact support](https://en.wikipedia.org/wiki/Direct_image_with_compact_support). It says: “If f is proper, then f<sub>!</sub> equals f<sub>\*</sub>. If f is an open embedding, then f<sub>!</sub> identifies with the extension by zero functor.”
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “Let f: X → Y be a proper map of locally compact Hausdorff spaces. … The functor f<sub>\*</sub>: D(X) → D(Y) commutes with all colimits.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+- [B. Iversen, Cohomology of Sheaves, Universitext, Springer, 1986](https://doi.org/10.1007/978-3-642-82783-9)
+
 ### On irreducible spaces constant sheaves are flasque, so their higher cohomology vanishes
 
 **Remember:** All open sets overlap, so constant sections extend everywhere.
@@ -137975,6 +140886,25 @@ a parallelogram.”
 
 - [Birger Iversen, Cohomology of Sheaves, Universitext, Springer (1986)](https://doi.org/10.1007/978-3-642-82783-9)
 
+### Reading sheaves on closed subsets makes proper pushforward commute with colimits, which gives locally compact Hausdorff spaces six functors
+
+**Remember:** D(X) is sheaves of complexes on X; lower shriek is extension by zero along an open set followed by pushforward along a proper map; on ℝⁿ the dualizing object is ℤ\[n\], that is ℤ in degree −n.
+
+*True by definition.* MSC 55N30 (Sheaf cohomology in algebraic topology), 18F20. arXiv math.AT, math.AG. Level 3: graduate.
+
+**Definition.** The spaces are the locally compact Hausdorff spaces. D(X) is the category of sheaves on X with values in D(ℤ), the derived category of abelian groups. Each map f has a pullback f<sup>\*</sup> with right adjoint f<sub>\*</sub>. Every map also has a lower shriek f<sub>!</sub>, the pushforward with compact support: write f = p∘j with j an open immersion and p proper, and set f<sub>!</sub> = p<sub>\*</sub>j<sub>!</sub>, where j<sub>!</sub> is extension by zero. Its right adjoint is f<sup>!</sup>. Manifold bundles are cohomologically smooth: f<sup>!</sup>A ≅ f<sup>\*</sup>A ⊗ f<sup>!</sup>ℤ with f<sup>!</sup>ℤ invertible. For an n-manifold over a point, f<sup>!</sup>ℤ is the orientation sheaf in degree −n.
+
+**Problem.** Let f: X → Y be a proper map of locally compact Hausdorff spaces: preimages of compact sets are compact. Then f<sub>\*</sub> commutes with all colimits, satisfies the projection formula f<sub>\*</sub>A ⊗ B ≅ f<sub>\*</sub>(A ⊗ f<sup>\*</sup>B), and commutes with base change along every map Y′ → Y. So the construction theorem of Liu–Zheng and Mann applies, and X ↦ D(X) is a six-functor formalism.
+
+**How the definition helps.** On a compact space a sheaf F has a value F(K) on each closed subset K, the colimit of F(U) over the open sets U ⊃ K. Sheaves are the functors on closed subsets for which F(K ∪ L) is the fibre product of F(K) and F(L) over F(K ∩ L) and F of a decreasing intersection is the colimit of the values. Here (f<sub>\*</sub>F)(K) = F(f⁻¹(K)), and colimits keep both properties, so f<sub>\*</sub> commutes with colimits. The projection formula then needs a check only on the generators j<sub>!</sub>ℤ. Base change follows from it and a check on stalks. The work is this description by closed subsets. The formalism adds this: three facts give f<sub>!</sub> for all maps with all its compatibilities (our own summary). Smoothness of manifold bundles reduces to ℝ → point, where f<sup>!</sup>ℤ = ℤ\[1\].
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “In this alternative description, the pushforward is given by (f<sub>\*</sub>ℱ)(K)=ℱ(f<sup>-1</sup>(K)), noting that this does in fact satisfy all required conditions. Moreover, arbitrary colimits in ℱ also respect the conditions, yielding (1).”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+- [M. Volpe, The six operations in topology, arXiv:2110.10212](https://arxiv.org/abs/2110.10212)
+
 ### Sheaf cohomology vanishes above covering dimension, which singular cohomology fails
 
 **Remember:** Covers of dimension n leave no room for cohomology above n.
@@ -138034,6 +140964,63 @@ a parallelogram.”
 
 - [Glen E. Bredon, Sheaf Theory, 2nd edition, Graduate Texts in Mathematics 170, Springer (1997)](https://doi.org/10.1007/978-1-4612-0647-7)
 
+### The projection formula for lower shriek gives the universal coefficient theorem for cohomology with compact support
+
+**Remember:** f<sub>!</sub>(A ⊗ f<sup>\*</sup>B) ≅ f<sub>!</sub>A ⊗ B: lower shriek is linear over the sheaves that come from the target.
+
+*True by definition.* MSC 55N30 (Sheaf cohomology in algebraic topology), 14F08. arXiv math.AT, math.AG. Level 3: graduate.
+
+**Definition.** Let f: X → Y be a continuous map of finite-dimensional locally compact Hausdorff spaces. On derived categories of sheaves of abelian groups, let f<sup>\*</sup> be the pullback, ⊗ the derived tensor product and f<sub>!</sub> the direct image with compact support. The projection formula is the natural isomorphism f<sub>!</sub>A ⊗ B ≅ f<sub>!</sub>(A ⊗ f<sup>\*</sup>B), for A in D(X) and B in D(Y). For a proper map, where f<sub>!</sub> = f<sub>\*</sub>, it says that the natural map f<sub>\*</sub>A ⊗ B → f<sub>\*</sub>(A ⊗ f<sup>\*</sup>B) is an isomorphism.
+
+**Problem.** Let p: X → pt be the map to a point, so that p<sub>!</sub> = RΓ<sub>c</sub> takes derived sections with compact support. For every complex of abelian groups M, RΓ<sub>c</sub>(X; M) ≅ RΓ<sub>c</sub>(X; ℤ) ⊗ M. So for an abelian group M there are exact sequences 0 → Hᵏ<sub>c</sub>(X; ℤ) ⊗ M → Hᵏ<sub>c</sub>(X; M) → Tor(Hᵏ⁺¹<sub>c</sub>(X; ℤ), M) → 0. For cohomology without supports the natural map RΓ(X; ℤ) ⊗ M → RΓ(X; M) is not an isomorphism in general.
+
+**How the definition helps.** Put A = ℤ and B = M in the formula for p: p<sub>!</sub>p<sup>\*</sup>M ≅ p<sub>!</sub>ℤ ⊗ M. The exact sequences are the Künneth sequences for the derived tensor product of a complex with M (our own step). Smallest cases (our own). For X = ℝⁿ, p<sub>!</sub>ℤ = ℤ\[−n\], so Hⁿ<sub>c</sub>(ℝⁿ; M) = M. For the discrete space ℕ, p<sub>!</sub>ℤ is a direct sum of copies of ℤ, and the formula holds. But p<sub>\*</sub>ℤ is the product. With M = ℚ, the product of copies of ℤ, tensored with ℚ, misses the element (1, 1/2, 1/3, …) of the product of copies of ℚ. The work: for an open immersion j the formula is formal, because j<sub>!</sub> is left adjoint to j<sup>\*</sup>. For a proper map Scholze proves it in Lecture VII, by reducing to B = j<sub>!</sub>ℤ for open subsets of Y.
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “For A ∈ D(X) and B ∈ D(Y), the projection formula map f<sub>\*</sub> A ⊗ B → f<sub>\*</sub>(A ⊗ f<sup>\*</sup> B) is an isomorphism.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+
+### The stalks of the dualizing complex are the local homology groups, so a space with the local homology of a manifold has Poincaré duality
+
+**Remember:** ω<sub>X</sub> = p<sup>!</sup>ℤ for the map p from X to a point; its stalk at x is the homology of X relative to X∖{x}.
+
+*True by definition.* MSC 55N30 (Sheaf cohomology in algebraic topology), 57P05, 55M05. arXiv math.AT, math.AG. Level 3: graduate.
+
+**Definition.** Let X be a finite-dimensional locally compact Hausdorff space and p: X → pt the map to a point. The dualizing complex of X is ω<sub>X</sub> = p<sup>!</sup>ℤ. Here p<sup>!</sup> is the right adjoint of p<sub>!</sub>, the functor of derived sections with compact support. The Verdier dual of A is the internal Hom(A, ω<sub>X</sub>). Suppose that X is a euclidean neighbourhood retract, that is, a retract of an open subset of some ℝⁿ. Then the stalk of ω<sub>X</sub> at x is the relative homology of the pair (X, X∖{x}), with H<sub>i</sub> in degree −i. For a point ω = ℤ, and for ℝⁿ ω = ℤ\[n\].
+
+**Problem.** Let X be a euclidean neighbourhood retract. Suppose that for one d and all x, H<sub>i</sub>(X, X∖{x}; ℤ) is ℤ for i = d and zero for i ≠ d. Then ω<sub>X</sub> is locally isomorphic to ℤ\[d\]. So ω<sub>X</sub> is invertible for ⊗, and X → pt is cohomologically smooth: p<sup>!</sup>B ≅ p<sup>\*</sup>B ⊗ ω<sub>X</sub> for all B, also after base change. Such an X is called a homology manifold, and it need not be a manifold.
+
+**How the definition helps.** The definition makes ω<sub>X</sub> local: an open immersion j has j<sup>!</sup> = j<sup>\*</sup>, so ω<sub>X</sub> restricts to ω<sub>U</sub> on an open subset U. For a euclidean neighbourhood retract, p<sub>!</sub>p<sup>!</sup>ℤ is the homology of X, and this gives the stalks. The work is to pass from stalks to a local isomorphism. Scholze uses that the constant sheaf ℤ on such an X is suave, a finiteness condition of Lecture VI, which gives Hom(ω<sub>X</sub>, ω<sub>X</sub>) = ℤ. A smallest case that fails (our own): for the closed half-line \[0, ∞), ω = j<sub>!</sub>ℤ\[1\], the extension by zero from the open half-line (0, ∞). Its stalk at 0 is zero, because \[0, ∞) and (0, ∞) are both contractible. So ω is not invertible, and the closed half-line is not cohomologically smooth.
+
+**Wikipedia:** [Verdier duality](https://en.wikipedia.org/wiki/Verdier_duality), [Homology manifold](https://en.wikipedia.org/wiki/Homology_manifold). It says: “The dualizing complex D<sub>X</sub> on X is defined to be ω<sub>X</sub> = p<sup>!</sup>(k), where p is the map from X to a point.”
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “It follows that the stalk (f<sup>!</sup> ℤ)<sub>x</sub> at a point x ∈ X is given by the relative homology of the pair (X, X ∖ {x}). … Then f<sup>!</sup>ℤ is locally isomorphic to ℤ\[d\], and hence invertible.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+
+### The triangle for sections with support in a closed set gives Alexander duality for every closed subset of ℝⁿ
+
+**Remember:** j<sub>!</sub>j<sup>\*</sup>A → A → i<sub>\*</sub>i<sup>\*</sup>A extends the open part by zero; i<sub>\*</sub>i<sup>!</sup>A → A → j<sub>\*</sub>j<sup>\*</sup>A starts with the sections with support in the closed part.
+
+*True by definition. Confidence: medium.* MSC 55N30 (Sheaf cohomology in algebraic topology), 55M05. arXiv math.AT, math.AG. Level 3: graduate.
+
+**Definition.** Let X be a finite-dimensional locally compact Hausdorff space, j: U → X the inclusion of an open subset and i: Z → X the inclusion of its closed complement. For every A in the derived category of sheaves of abelian groups on X there are two exact triangles. The first is j<sub>!</sub>j<sup>\*</sup>A → A → i<sub>\*</sub>i<sup>\*</sup>A. The second is i<sub>\*</sub>i<sup>!</sup>A → A → j<sub>\*</sub>j<sup>\*</sup>A. Here j<sub>!</sub> is extension by zero, left adjoint to j<sup>\*</sup> = j<sup>!</sup>, and i<sup>!</sup> takes sections with support in Z, right adjoint to i<sub>\*</sub> = i<sub>!</sub>. The first gives the long exact sequence … → Hᵏ<sub>c</sub>(U) → Hᵏ<sub>c</sub>(X) → Hᵏ<sub>c</sub>(Z) → … of cohomology with compact support. The second gives … → Hᵏ<sub>Z</sub>(X) → Hᵏ(X) → Hᵏ(U) → …, where Hᵏ<sub>Z</sub> is cohomology with support in Z.
+
+**Problem.** Let Z be a closed subset of ℝⁿ and k ≥ 1. Then Hᵏ(ℝⁿ∖Z; ℤ) is isomorphic to the Borel–Moore homology of Z in degree n − k − 1, that is, to the cohomology in degree k + 1 − n of q<sub>\*</sub>q<sup>!</sup>ℤ for q: Z → pt. So it depends only on Z, and not on how Z lies in ℝⁿ. For a knot Z in ℝ³, a closed subset homeomorphic to a circle, the complement has H¹ = ℤ and H² = ℤ.
+
+**How the definition helps.** Take derived sections over ℝⁿ of the second triangle for A = ℤ. The middle term is RΓ(ℝⁿ, ℤ) = ℤ, and the third is RΓ(ℝⁿ∖Z, ℤ). For the first term, upper shriek composes. Let p: ℝⁿ → pt, so q = p ∘ i and q<sup>!</sup>ℤ = i<sup>!</sup>p<sup>!</sup>ℤ = i<sup>!</sup>ℤ\[n\]. So RΓ(Z, i<sup>!</sup>ℤ) is q<sub>\*</sub>q<sup>!</sup>ℤ shifted by −n. Since Hᵏ(ℝⁿ) = 0 for k ≥ 1, the long exact sequence gives the theorem (our own account). Smallest case: Z = {0}. Then q<sub>\*</sub>q<sup>!</sup>ℤ = ℤ, and among the degrees k ≥ 1 only k = n − 1 has Hᵏ(ℝⁿ∖{0}) = ℤ, as for a sphere. The work is in p<sup>!</sup>ℤ = ℤ\[n\], which is Poincaré duality for ℝⁿ.
+
+**Wikipedia:** [Image functors for sheaves](https://en.wikipedia.org/wiki/Image_functors_for_sheaves), [Borel–Moore homology](https://en.wikipedia.org/wiki/Borel%E2%80%93Moore_homology), [Alexander duality](https://en.wikipedia.org/wiki/Alexander_duality). It says: “In the particular situation of a closed subspace i: Z ⊂ X and the complementary open subset j: U ⊂ X, the situation simplifies insofar that for j<sup>\*</sup>=j<sup>!</sup> and i<sub>!</sub>=i<sub>\*</sub> and for any sheaf F on X, one gets exact sequences 0 → j<sub>!</sub>j<sup>\*</sup> F → F → i<sub>\*</sub>i<sup>\*</sup> F → 0. Its Verdier dual reads i<sub>\*</sub>Ri<sup>!</sup> F → F → Rj<sub>\*</sub>j<sup>\*</sup> F → i<sub>\*</sub>Ri<sup>!</sup> F\[1\], a distinguished triangle in the derived category of sheaves on X.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+- [B. Iversen, Cohomology of Sheaves, Universitext, Springer, 1986](https://doi.org/10.1007/978-3-642-82783-9)
+
 ### Twisting by the orientation sheaf gives Poincaré duality on non-orientable manifolds
 
 **Remember:** Twist by orientations, and duality needs no orientability.
@@ -138051,6 +141038,27 @@ a parallelogram.”
 **Sources:**
 
 - [Birger Iversen, Cohomology of Sheaves, Universitext, Springer (1986)](https://doi.org/10.1007/978-3-642-82783-9)
+
+### Upper shriek composes, so cohomology with support in a closed submanifold is the cohomology of the submanifold shifted by the codimension
+
+**Remember:** Upper shriek is the right adjoint of lower shriek: j<sup>\*</sup> for an open immersion, sections with support for a closed one, p<sup>\*</sup>\[n\] for an oriented n-manifold over a point.
+
+*True by definition. Confidence: medium.* MSC 55N30 (Sheaf cohomology in algebraic topology), 57N65, 14F08. arXiv math.AT, math.AG. Level 3: graduate.
+
+**Definition.** For a continuous map f: X → Y of finite-dimensional locally compact Hausdorff spaces, on derived categories of sheaves of abelian groups: upper shriek, the exceptional inverse image f<sup>!</sup>: D(Y) → D(X), is the right adjoint of the direct image with compact support f<sub>!</sub>. Three cases. For an open immersion j, j<sub>!</sub> is extension by zero, the left adjoint of j<sup>\*</sup>, so j<sup>!</sup> = j<sup>\*</sup>. For a closed immersion i: Z → X, i<sub>!</sub> = i<sub>\*</sub>, and i<sup>!</sup>A takes the sections of A with support in Z. So RΓ(Z, i<sup>!</sup>A) is the cohomology of X with support in Z. For the map p from an oriented n-manifold to a point, p<sup>!</sup>B = p<sup>\*</sup>B\[n\].
+
+**Problem.** Let X be an oriented manifold of dimension n, and i: Z → X the inclusion of a closed subset that is an oriented manifold of dimension m. Then i<sup>!</sup>ℤ ≅ ℤ\[m − n\]. So the cohomology of X with support in Z in degree k is H<sup>k−c</sup>(Z; ℤ), where c = n − m is the codimension. For a point of ℝⁿ: the cohomology of ℝⁿ with support in {0} is ℤ in degree n and zero in all other degrees.
+
+**How the definition helps.** Lower shriek composes, (g ∘ f)<sub>!</sub> = g<sub>!</sub>f<sub>!</sub>, so the right adjoints compose in the opposite order: (g ∘ f)<sup>!</sup> = f<sup>!</sup>g<sup>!</sup>. Let p and q be the maps from X and Z to a point. Then q = p ∘ i, so q<sup>!</sup> = i<sup>!</sup>p<sup>!</sup>, and ℤ\[m\] = q<sup>!</sup>ℤ = i<sup>!</sup>(ℤ\[n\]). This gives i<sup>!</sup>ℤ = ℤ\[m − n\] (our own account). This is the Thom isomorphism, with no tubular neighbourhood needed. Check for {0} in ℝ: the cohomology with support in {0} is the fibre of the restriction RΓ(ℝ, ℤ) → RΓ(ℝ∖{0}, ℤ), the diagonal map ℤ → ℤ². So it is ℤ in degree 1. The work is the existence of f<sup>!</sup> and the value p<sup>!</sup>ℤ = ℤ\[n\], which is Poincaré duality in the form of Verdier.
+
+**Wikipedia:** [Exceptional inverse image functor](https://en.wikipedia.org/wiki/Exceptional_inverse_image_functor), [Image functors for sheaves](https://en.wikipedia.org/wiki/Image_functors_for_sheaves). It says: “It is defined to be the right adjoint of the total derived functor Rf<sub>!</sub> of the direct image with compact support.”
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “Again, there is a right adjoint f<sup>!</sup>: D(Y,ℤ) → D(X,ℤ) (the final sixth functor!) called the “exceptional inverse image” functor.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+- [B. Iversen, Cohomology of Sheaves, Universitext, Springer, 1986](https://doi.org/10.1007/978-3-642-82783-9)
 
 ### Interleaving distance equals bottleneck distance for pointwise finite-dimensional modules
 
@@ -138146,6 +141154,25 @@ a parallelogram.”
 
 - [Samuel Eilenberg and Norman E. Steenrod, Axiomatic approach to homology theory, Proceedings of the National Academy of Sciences 31 (1945) 117–120](https://doi.org/10.1073/pnas.31.4.117)
 
+### By the projection formula, a map of degree 1 between closed connected oriented manifolds is onto in homology
+
+**Remember:** Evaluate the cochain on the front face of a simplex and keep the back face.
+
+*True by definition.* MSC 55N45 (Products and intersections in homology and cohomology), 55M05, 57N65. arXiv math.AT. Level 3: graduate.
+
+**Definition.** Let R be a commutative ring. A singular n-simplex of X is a continuous map σ : Δⁿ → X. An n-chain is a finite sum of n-simplices with coefficients in R, and a q-cochain is an R-valued function on q-simplices. For q ≤ n, the cap product σ ⌢ φ is the (n − q)-chain φ(front q-face of σ) · (back (n − q)-face of σ). It induces a product Hₙ(X; R) × H<sup>q</sup>(X; R) → H<sub>n−q</sub>(X; R).
+
+**Problem.** For a map f : X → Y, a homology class x of X and a cohomology class a of Y, the projection formula f<sub>\*</sub>(x ⌢ f<sup>\*</sup>a) = f<sub>\*</sub>(x) ⌢ a holds. Let M and N be closed connected oriented n-manifolds. Their orientations pick generators \[M\] and \[N\] of the top groups Hₙ(−; ℤ) ≅ ℤ, the fundamental classes. If f : M → N has degree 1, that is f<sub>\*</sub>\[M\] = \[N\], then f<sub>\*</sub> is surjective on every Hₖ(−; ℤ) and f<sup>\*</sup> is injective on every Hᵏ(−; ℤ).
+
+**How the definition helps.** The projection formula holds already for chains and cochains, by the definition: the faces of f ∘ σ are f composed with the faces of σ. Poincaré duality says that a ↦ \[N\] ⌢ a is an isomorphism Hᵏ(N; ℤ) → Hₙ₋ₖ(N; ℤ). So each homology class y of N is \[N\] ⌢ a for some a. Then y = f<sub>\*</sub>\[M\] ⌢ a = f<sub>\*</sub>(\[M\] ⌢ f<sup>\*</sup>a) lies in the image of f<sub>\*</sub>. If f<sup>\*</sup>a = 0, the same formula gives \[N\] ⌢ a = 0, so a = 0 (our own account of the proof). The work is Poincaré duality. For example, no map from S² to the torus T² has degree 1, because H₁(S²) = 0 and H₁(T²) = ℤ². Collapsing the complement of an open disc gives a map T² → S² of degree 1 (our own).
+
+**Wikipedia:** [Cap product](https://en.wikipedia.org/wiki/Cap_product). It says: “For a closed R-orientable n-manifold M with fundamental class \[M\] in Hₙ(M; R) (which we can choose to be any generator of Hₙ(M; R)), the cap product map Hᵏ(M; R) → H<sub>n−k</sub>(M; R), α ↦ \[M\] ⌢ α is an isomorphism for all k.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+- [G. E. Bredon, Topology and Geometry, Graduate Texts in Mathematics 139, Springer, 1993](https://doi.org/10.1007/978-1-4757-6848-0)
+
 ### Cup-product intersection forms are symmetric in even and skew in odd degree
 
 **Remember:** Swapping two classes of degree n costs the sign (−1)ⁿ.
@@ -138179,6 +141206,62 @@ a parallelogram.”
 **Wikipedia:** [Pontryagin product](https://en.wikipedia.org/wiki/Pontryagin_product). It says: “is a product on the homology of a topological space induced by a product on the topological space.”
 
 **Sources:** none listed.
+
+### The cup product is commutative up to a sign, so twice the square of a class of odd degree is zero
+
+**Remember:** Swapping classes of degrees p and q costs the sign (−1)<sup>pq</sup>, which is −1 only when both degrees are odd.
+
+*Makes the theorem clean to state or prove.* MSC 55N45 (Products and intersections in homology and cohomology). arXiv math.AT. Level 3: graduate.
+
+**Definition.** A graded ring is a ring that is a direct sum of groups A⁰, A¹, A², … with the product of A<sup>p</sup> and A<sup>q</sup> inside A<sup>p+q</sup>. It is graded commutative if ab = (−1)<sup>pq</sup> ba for a in A<sup>p</sup> and b in A<sup>q</sup>. Here the ring is H<sup>\*</sup>(X; R), the cohomology of a space X with coefficients in a commutative ring R. Its product is the cup product: φ ⌣ ψ takes a singular simplex σ, a continuous map from a simplex to X, to φ(front p-face of σ) times ψ(back q-face of σ).
+
+**Problem.** For every space X and every commutative ring R, a ⌣ b = (−1)<sup>pq</sup> b ⌣ a for a of degree p and b of degree q. So a class a of odd degree has a ⌣ a = −(a ⌣ a), that is, 2(a ⌣ a) = 0. The factor 2 is needed: the generator of H¹(ℝP²; ℤ/2) has a nonzero square.
+
+**How the definition helps.** The sign rule is the right statement, because the cup product is neither commutative nor anticommutative. It turns computations into algebra: when H<sup>\*</sup>(X; R) has no elements of order 2, classes of odd degree square to 0 (our own). The work is the proof, because the product of cochains is not commutative: φ ⌣ ψ evaluates φ on the front face. The proof reverses the order of the vertices of each simplex and multiplies by a sign that depends only on its dimension. This chain map is chain homotopic to the identity. It relates φ ⌣ ψ to ψ ⌣ φ with the sign (−1)<sup>pq</sup> (our own account of Hatcher's proof of Theorem 3.11).
+
+**Wikipedia:** [Cup product](https://en.wikipedia.org/wiki/Cup_product), [Cohomology ring](https://en.wikipedia.org/wiki/Cohomology_ring). It says: “The cup product operation in cohomology satisfies the identity α<sup>p</sup> ⌣ β<sup>q</sup> = (−1)<sup>pq</sup>(β<sup>q</sup> ⌣ α<sup>p</sup>) so that the corresponding multiplication is graded-commutative.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### The cup product is the exterior product pulled back along the diagonal, so pullback is a homomorphism of graded-commutative rings
+
+**Remember:** A ⊠ B = p<sub>1</sub><sup>\*</sup>A ⊗ p<sub>2</sub><sup>\*</sup>B on X × Y, and A ⊗ B = Δ<sup>\*</sup>(A ⊠ B): the cup product is the exterior product restricted to the diagonal.
+
+*True by definition. Confidence: medium.* MSC 55N45 (Products and intersections in homology and cohomology), 55N30, 18M05. arXiv math.AT, math.AG. Level 3: graduate.
+
+**Definition.** Let X and Y be topological spaces, p<sub>1</sub> and p<sub>2</sub> the projections of X × Y, and D(X) the derived category of sheaves of abelian groups with its derived tensor product. The exterior tensor product of A in D(X) and B in D(Y) is A ⊠ B = p<sub>1</sub><sup>\*</sup>A ⊗ p<sub>2</sub><sup>\*</sup>B in D(X × Y). Let Δ: X → X × X be the diagonal. Then Δ<sup>\*</sup>(A ⊠ B) ≅ A ⊗ B, because pullback commutes with ⊗ and p<sub>1</sub> ∘ Δ and p<sub>2</sub> ∘ Δ are the identity. A class in Hⁱ(X; ℤ) is a map a: ℤ → ℤ\[i\] in D(X). The cup product of a with b: ℤ → ℤ\[j\] is Δ<sup>\*</sup>(a ⊠ b) = a ⊗ b, a map ℤ → ℤ\[i + j\].
+
+**Problem.** For every continuous map f: X → Y, the pullback f<sup>\*</sup> from H<sup>•</sup>(Y; ℤ) to H<sup>•</sup>(X; ℤ) respects cup products and units, so it is a ring homomorphism. The cup product is associative and graded commutative: a ∪ b = (−1)<sup>ij</sup> b ∪ a for a of degree i and b of degree j.
+
+**How the definition helps.** Each property is a property of ⊗ and of f<sup>\*</sup>, read on maps ℤ → ℤ\[i\] (our own account). Pullback commutes with ⊗ and f<sup>\*</sup>ℤ = ℤ, so f<sup>\*</sup>(a ⊗ b) = f<sup>\*</sup>a ⊗ f<sup>\*</sup>b. Associativity is that of ⊗. Graded commutativity is the symmetry of ⊗: the swap of ℤ\[i\] ⊗ ℤ\[j\] is multiplication by (−1)<sup>ij</sup> on ℤ\[i + j\], the sign rule for complexes. With singular cochains the product is not commutative on the nose, and the proof needs a chain homotopy. The work is to build D(X) with a symmetric tensor product that pullback respects, and to compare it with singular cohomology. Smallest example: on the torus S¹ × S¹, let x and y generate H¹ of the two circles. Then x ⊠ y = p<sub>1</sub><sup>\*</sup>x ∪ p<sub>2</sub><sup>\*</sup>y generates H², and the square of p<sub>1</sub><sup>\*</sup>x is p<sub>1</sub><sup>\*</sup>(x ∪ x) = 0.
+
+**Wikipedia:** [Cup product](https://en.wikipedia.org/wiki/Cup_product). It says: “The cup product is functorial, in the following sense: if f: X → Y is a continuous function, and f<sup>\*</sup>: H<sup>\*</sup>(Y) → H<sup>\*</sup>(X) is the induced homomorphism in cohomology, then f<sup>\*</sup>(α ⌣ β) = f<sup>\*</sup>(α) ⌣ f<sup>\*</sup>(β), for all classes α, β in H<sup>\*</sup>(Y).”
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf), [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “The lax symmetric monoidal structure defines a natural “exterior tensor product” functor D(X) ⊗ D(X) → D(X × X). Together with the (diagonal) pullback defined just below, this defines the tensor product ⊗ on D(X).”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
+
+### The cup product tells ℂP² from S² ∨ S⁴, which have the same homology groups
+
+**Remember:** Evaluate one cochain on the front face of a simplex and the other on the back face, and multiply.
+
+*True by definition.* MSC 55N45 (Products and intersections in homology and cohomology), 55N10. arXiv math.AT. Level 3: graduate.
+
+**Definition.** Let R be a commutative ring. A singular n-cochain on X is a function to R on the singular n-simplices, the continuous maps Δⁿ → X. Hⁿ(X; R) is the cocycles modulo the coboundaries. The cup product φ ⌣ ψ of a p-cochain φ and a q-cochain ψ takes a simplex σ to φ(front p-face of σ) times ψ(back q-face of σ). The rule δ(φ ⌣ ψ) = δφ ⌣ ψ + (−1)<sup>p</sup> φ ⌣ δψ makes the product pass to classes. So H<sup>\*</sup>(X; R), the direct sum of all Hⁿ(X; R), is a ring, and each map f induces a ring homomorphism f<sup>\*</sup>.
+
+**Problem.** The complex projective plane ℂP² and the wedge S² ∨ S⁴, two spheres joined at one point, have the same homology and cohomology groups: ℤ in degrees 0, 2 and 4, and 0 otherwise. They are not homotopy equivalent. A generator a of H²(ℂP²; ℤ) has a ⌣ a ≠ 0, and every class of degree 2 on S² ∨ S⁴ has square 0.
+
+**How the definition helps.** Homotopic maps induce the same map on cohomology, and f<sup>\*</sup> respects products. So a homotopy equivalence induces an isomorphism of cohomology rings, and one product settles the question. On S² ∨ S⁴, each class b of degree 2 is pulled back from S² along the map that collapses S⁴ to the base point. So b ⌣ b is pulled back from H⁴(S²; ℤ) = 0 (our own account). The work is the computation H<sup>\*</sup>(ℂP²; ℤ) = ℤ\[a\]/(a³), which uses Poincaré duality. So the Hopf map S³ → S², which attaches the 4-cell of ℂP², is not homotopic to a constant map: otherwise ℂP² would be homotopy equivalent to S² ∨ S⁴ (our own).
+
+**Wikipedia:** [Cup product](https://en.wikipedia.org/wiki/Cup_product). It says: “Cup products may be used to distinguish manifolds from wedges of spaces with identical cohomology groups.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
 
 ### Equivariant formality makes fixed points carry all the Betti numbers
 
@@ -138285,6 +141368,99 @@ a parallelogram.”
 
 - [M. F. Atiyah and R. Bott, The moment map and equivariant cohomology, Topology 23 (1984) 1–28](https://doi.org/10.1016/0040-9383(84)90021-1)
 
+### A CW complex and any subcomplex have the homotopy extension property
+
+**Remember:** A subcomplex is a closed subspace that is a union of cells.
+
+*Rules out counterexamples.* MSC 55P05 (Homotopy extension properties, cofibrations in algebraic topology), 57Q05. arXiv math.AT. Level 3: graduate.
+
+**Definition.** A CW complex X is a space built by gluing discs Dⁿ, the n-cells, along their boundary spheres, in order of dimension. A subcomplex is a closed subspace A of X that is a union of cells of X. Then A is a CW complex, and X arises from A by gluing on the other cells in order of dimension. The pair (X, A) is called a CW pair. A homotopy is a continuous map A × \[0, 1\] → Y, seen as a family of maps f<sub>t</sub> : A → Y.
+
+**Problem.** Every CW pair (X, A) has the homotopy extension property: for every space Y, every map F : X → Y and every homotopy f<sub>t</sub> : A → Y with f₀ equal to F on A, there is a homotopy F<sub>t</sub> : X → Y with F₀ = F that restricts to f<sub>t</sub> on A. So if one map A → Y extends over X, then every map homotopic to it extends over X.
+
+**How the definition helps.** The definition reduces the theorem to one disc. The cylinder Dⁿ × \[0, 1\] retracts onto its bottom and its side, Dⁿ × {0} ∪ Sⁿ⁻¹ × \[0, 1\], by projection from the point (0, 2) above the centre. Compose with this retraction to extend a homotopy over one cell. Do this for all n-cells outside A at once, for n = 0, 1, 2, … in turn. The union of these extensions is continuous, because X × \[0, 1\] has the weak topology of its cells (our own account, after Hatcher). That fact carries the work. A closed subspace that is not a subcomplex can fail. Take X = \[0, 1\] and A = {0, 1, 1/2, 1/3, …}. A pair with the property has a retraction of X × \[0, 1\] onto X × {0} ∪ A × \[0, 1\]. Such a retraction must send a point of the top edge between 1/(n + 1) and 1/n to the bottom edge, and these points tend to the fixed point (0, 1). So there is none (our own).
+
+**Wikipedia:** [Homotopy extension property](https://en.wikipedia.org/wiki/Homotopy_extension_property), [CW complex](https://en.wikipedia.org/wiki/CW_complex). It says: “Any CW pair (X,A) (that is, X is a cell complex and A is a subcomplex of X) has the homotopy extension property.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### A map induces isomorphisms on homology exactly when its mapping cone has no reduced homology
+
+**Remember:** Glue the base of the cone on X to Y along f; the cone fills in the image of f.
+
+*True by definition.* MSC 55P05 (Homotopy extension properties, cofibrations in algebraic topology), 55N10. arXiv math.AT. Level 3: graduate.
+
+**Definition.** Let f : X → Y be a continuous map, with X nonempty. The cone CX is X × \[0, 1\] with the bottom end, the points (x, 0), collapsed to one point. The mapping cone C(f), also called the homotopy cofibre of f, is the disjoint union of CX and Y with each point (x, 1) identified with f(x). So C(f) contains Y, and a map out of C(f) is a map g out of Y together with a deformation of g ∘ f to a constant map.
+
+**Problem.** Write H̃ₙ for reduced singular homology: H̃ₙ = Hₙ for n ≥ 1, and H̃₀(X) is the kernel of H₀(X) → H₀(point). For every map f : X → Y there is a long exact sequence … → H̃ₙ(X) → H̃ₙ(Y) → H̃ₙ(C(f)) → H̃ₙ₋₁(X) → …. Exact means that the image of each map is the kernel of the next. The first map is f<sub>\*</sub>, the map that f induces. So f induces isomorphisms on all homology groups exactly when all groups H̃ₙ(C(f)) are zero. For the map f(z) = z² of the circle, C(f) is the real projective plane ℝP², and the sequence gives H₁(ℝP²) ≅ ℤ/2 and H₂(ℝP²) = 0.
+
+**How the definition helps.** The mapping cone replaces the quotient of Y by the image of f, which loses too much: for f(z) = z² that quotient is one point (our own account). First replace Y by the mapping cylinder M(f), which is X × \[0, 1\] glued to Y by sending (x, 1) to f(x). It can be pushed down onto Y, so it has the homology of Y. The mapping cone is M(f) with the far end, the points (x, 0), collapsed. That end has the neighbourhood X × \[0, ½), which can be pushed back onto it. So the excision theorem, which is where the work is, turns the long exact sequence of the pair (M(f), X) into the sequence above. In the example, f<sub>\*</sub> on H̃₁(S¹) = ℤ is multiplication by 2, which is injective with cokernel ℤ/2.
+
+**Wikipedia:** [Mapping cone (topology)](https://en.wikipedia.org/wiki/Mapping_cone_%28topology%29). It says: “Let H<sub>\*</sub> be a fixed homology theory. The map f: X → Y induces isomorphisms on H<sub>\*</sub>, if and only if the map {pt} ↪︎ C<sub>f</sub> induces an isomorphism on H<sub>\*</sub>, i.e., H<sub>\*</sub>(C<sub>f</sub>, pt) = 0.”
+
+**Sources:**
+
+- [D. Puppe, Homotopiemengen und ihre induzierten Abbildungen. I, Mathematische Zeitschrift 69 (1958) 299–344](https://doi.org/10.1007/BF01187411)
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### Collapsing a contractible subspace with the homotopy extension property keeps the homotopy type
+
+**Remember:** A homotopy on A extends over X as soon as its starting map does.
+
+*Rules out counterexamples. Confidence: medium.* MSC 55P05 (Homotopy extension properties, cofibrations in algebraic topology), 55P10, 54C20. arXiv math.AT. Level 3: graduate.
+
+**Definition.** A homotopy is a continuous map A × \[0, 1\] → Y, seen as a family of maps from A to Y. A pair (X, A), a space X with a subspace A, has the homotopy extension property if, for every space Y and every map F : X → Y, every homotopy on A that starts at the restriction of F extends to a homotopy on X that starts at F. An inclusion A → X with this property is a cofibration. This is the Hurewicz convention; some books also ask that A be closed in X.
+
+**Problem.** Let (X, A) have the homotopy extension property, and let A be contractible: the identity map of A is homotopic to a constant map. Then the quotient map X → X/A, which collapses A to a point, is a homotopy equivalence. For example, let X be the sphere S² with an arc A attached that joins the two poles. Then X is homotopy equivalent to X/A, the sphere with its two poles identified.
+
+**How the definition helps.** The property is exactly what the proof uses. Extend the contraction of A to a homotopy g<sub>t</sub> : X → X that starts at the identity of X. Each g<sub>t</sub> maps A into A, so it gives a map of X/A to itself. The last map g₁ sends A to one point, so it gives a map X/A → X. This map is a homotopy inverse of the quotient map, and the maps g<sub>t</sub> give both homotopies (our own account, after Hatcher). The work is to prove that a pair has the property; a CW complex with a subcomplex does. The property excludes this pair. Let X be the closed topologist's sine curve: the graph of sin(1/x) for 0 &lt; x ≤ 1 with the segment A = {0} × \[−1, 1\]. Then A is contractible, and the x-coordinate makes X/A homeomorphic to \[0, 1\]. But X is not path-connected. So X → X/A is not a homotopy equivalence (our own).
+
+**Wikipedia:** [Homotopy extension property](https://en.wikipedia.org/wiki/Homotopy_extension_property), [Cofibration](https://en.wikipedia.org/wiki/Cofibration). It says: “That is, the pair (X,A) has the homotopy extension property if any map G : ((X×{0}) ∪ (A×I)) → Y can be extended to a map G′ : X×I → Y (i.e. G and G′ agree on their common domain).”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+- [T. tom Dieck, Algebraic Topology, EMS Textbooks in Mathematics, European Mathematical Society, 2008](https://doi.org/10.4171/048)
+
+### For a well-pointed space the reduced suspension is homotopy equivalent to the suspension
+
+**Remember:** A homotopy of the base point extends to a homotopy of the whole space.
+
+*Rules out counterexamples. Confidence: medium.* MSC 55P05 (Homotopy extension properties, cofibrations in algebraic topology), 55P40. arXiv math.AT. Level 3: graduate.
+
+**Definition.** A pointed space is a space X with a chosen base point x₀. It is well-pointed, or x₀ is a nondegenerate base point, if the pair (X, {x₀}) has the homotopy extension property: for every map F : X → Y and every path in Y that starts at F(x₀), there is a homotopy F<sub>t</sub> : X → Y with F₀ = F that moves x₀ along the path. Some books also ask that x₀ be a closed point, as in every Hausdorff space. The suspension SX is X × \[0, 1\] with X × {0} collapsed to one point and X × {1} to another. The reduced suspension ΣX is SX with the segment {x₀} × \[0, 1\] collapsed as well.
+
+**Problem.** If X is well-pointed, then the quotient map SX → ΣX is a homotopy equivalence. A CW complex with a 0-cell as base point is well-pointed. The convergent sequence X = {0, 1, 1/2, 1/3, …} with base point 0 is not: ΣX is the Hawaiian earring, whose fundamental group is uncountable, and the fundamental group of SX is countable.
+
+**How the definition helps.** The definition gives the hypothesis of the collapsing theorem: if a pair (Z, J) has the homotopy extension property and J is contractible, then Z → Z/J is a homotopy equivalence. Take Z = SX and J the segment. If X is well-pointed, then the pair (X × \[0, 1\], X × {0, 1} ∪ {x₀} × \[0, 1\]) has the property, by a product theorem of Strøm. The property passes to the quotient pair (SX, J) (our own account). The work is in the product theorem. In the example, ΣX is compact, and its circles shrink to the base point, so it is the Hawaiian earring. SX is a union of arcs between two cone points, one arc for each point of X. By uniform continuity a loop runs from one cone point to the other only finitely often, and the rest of it deforms into the cone points. So every loop is homotopic to a finite chain of arcs, and the fundamental group of SX is countable (our own).
+
+**Wikipedia:** [Glossary of algebraic topology](https://en.wikipedia.org/wiki/Glossary_of_algebraic_topology), [Suspension (topology)](https://en.wikipedia.org/wiki/Suspension_%28topology%29), [Hawaiian earring](https://en.wikipedia.org/wiki/Hawaiian_earring). It says: “A based space is well pointed (or non-degenerately based) if the inclusion of the base point is a cofibration.”
+
+**Sources:**
+
+- [A. Strøm, Note on cofibrations II, Mathematica Scandinavica 22 (1968)](https://doi.org/10.7146/math.scand.a-10877)
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### The homotopy pushout keeps its homotopy type when its three spaces are replaced by homotopy equivalent ones
+
+**Remember:** Do not glue A to C along B directly: join them by the cylinder B × \[0, 1\].
+
+*Rules out counterexamples.* MSC 55P05 (Homotopy extension properties, cofibrations in algebraic topology), 55P10, 18A30. arXiv math.AT, math.CT. Level 3: graduate.
+
+**Definition.** Let f : B → A and g : B → C be maps. The ordinary pushout is the disjoint union of A and C with f(b) identified with g(b) for every b in B. The homotopy pushout, or double mapping cylinder, is the disjoint union of A, B × \[0, 1\] and C with (b, 0) identified with f(b) and (b, 1) with g(b). The homotopy pullback of two maps X → Z and Y → Z is the dual construction: the space of triples of a point x, a point y and a path in Z from the image of x to the image of y.
+
+**Problem.** Take maps A → A′, B → B′ and C → C′ that are homotopy equivalences and that commute with the maps of two diagrams A ← B → C and A′ ← B′ → C′. Then the induced map of homotopy pushouts is a homotopy equivalence. The ordinary pushout fails this. For D² ← S¹ → D², with both maps the inclusion of the boundary circle, it is S². For ∗ ← S¹ → ∗ it is a point. The homotopy pushout is S² in both cases.
+
+**How the definition helps.** The cylinder replaces both maps by inclusions that homotopies respect. The two ends B × {0, 1} have the homotopy extension property in B × \[0, 1\]: a homotopy on the ends extends over the cylinder as soon as its start does. So the homotopy pushout is a space glued along a subspace with this property, and for such gluings homotopy equivalences of the pieces give a homotopy equivalence of the results. This gluing theorem carries the work (our own account, after tom Dieck). In the example, the homotopy pushout of ∗ ← S¹ → ∗ is S¹ × \[0, 1\] with each end collapsed to a point. This is the suspension of S¹, a sphere S². For the two discs it is two discs joined by a cylinder, again S².
+
+**Wikipedia:** [Homotopy colimit and limit](https://en.wikipedia.org/wiki/Homotopy_colimit_and_limit). It says: “It can be shown that the homotopy pushout does not share the defect of the ordinary pushout: replacing A, B and / or C by a homotopic space, the homotopy pushout will also be homotopic.”
+
+**Sources:**
+
+- [T. tom Dieck, Algebraic Topology, EMS Textbooks in Mathematics, European Mathematical Society, 2008](https://doi.org/10.4171/048)
+
 ### The path-space test makes Hurewicz cofibrations stable under pushout
 
 **Remember:** A homotopy extension problem becomes a square against path evaluation.
@@ -138356,6 +141532,62 @@ a parallelogram.”
 - [Tammo tom Dieck, Algebraic Topology, EMS Textbooks in Mathematics, 2008](https://doi.org/10.4171/048)
 - [Graeme Segal, Categories and cohomology theories, Topology 13 (1974) 293–312, appendix A](https://doi.org/10.1016/0040-9383(74)90022-6)
 
+### A homology equivalence between simply connected CW complexes is a homotopy equivalence
+
+**Remember:** A homology equivalence is a map that induces isomorphisms on all integral homology groups; an acyclic space has the homology of a point.
+
+*Makes the theorem clean to state or prove.* MSC 55P10 (Homotopy equivalences in algebraic topology), 55N10. arXiv math.AT. Level 3: graduate.
+
+**Definition.** A map f : X → Y is a homology equivalence if the induced map f<sub>\*</sub> : Hₙ(X) → Hₙ(Y) on homology with integer coefficients is an isomorphism for every n ≥ 0. A space X is acyclic if it is not empty and the map from X to a point is a homology equivalence: H₀(X) ≅ ℤ and Hₙ(X) = 0 for n ≥ 1. A homotopy equivalence is a map with an inverse up to homotopy (deformation of maps); it is always a homology equivalence.
+
+**Problem.** Let X and Y be simply connected CW complexes (spaces built from cells): path-connected, with trivial fundamental group. Then every homology equivalence f : X → Y is a homotopy equivalence. So a simply connected acyclic CW complex is contractible. The condition that the spaces are simply connected is needed. Attach two 2-cells to a wedge of two circles a and b along the words a⁵b⁻³ and b³(ab)⁻². The result is acyclic, and its fundamental group, the binary icosahedral group, has order 120. So it is not contractible. A map is needed too: ℂP² and S² ∨ S⁴ have isomorphic homology groups, but their cohomology rings differ, so no map between them is a homology equivalence.
+
+**How the definition helps.** Homology can be computed from cells, so the theorem gives a test that one can carry out. For the proof, one may take f to be the inclusion of a subcomplex, so the relative homology groups Hₙ(Y, X) vanish. Since X and Y are simply connected, the relative Hurewicz theorem shows, one degree at a time, that the relative homotopy groups πₙ(Y, X) vanish. So f is an isomorphism on all homotopy groups, and Whitehead's theorem makes it a homotopy equivalence (our own summary of Hatcher's proof). In the example, the exponent sums (5, −3) and (−2, 1) of the words have determinant −1, so H₁ = H₂ = 0 (our own).
+
+**Wikipedia:** [Whitehead theorem](https://en.wikipedia.org/wiki/Whitehead_theorem), [Acyclic space](https://en.wikipedia.org/wiki/Acyclic_space). It says: “Combining this with the Hurewicz theorem yields a useful corollary: a continuous map f : X → Y between simply connected CW complexes that induces an isomorphism on all integral homology groups is a homotopy equivalence. … For example, the punctured Poincaré homology sphere is an acyclic, 3-dimensional manifold which is not contractible.”
+
+**Sources:**
+
+- [J. H. C. Whitehead, Combinatorial homotopy. I, Bulletin of the American Mathematical Society 55 (1949) 213–245](https://doi.org/10.1090/S0002-9904-1949-09175-9)
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### A weak homotopy equivalence induces a bijection on homotopy classes of maps from every CW complex
+
+**Remember:** The map is a bijection on path components and an isomorphism on every homotopy group at every base point.
+
+*True by definition. Confidence: medium.* MSC 55P10 (Homotopy equivalences in algebraic topology), 55Q05. arXiv math.AT. Level 3: graduate.
+
+**Definition.** The homotopy group πₙ(X, x), for n ≥ 1, is the group of classes of maps Sⁿ → X that send a chosen point to x, up to homotopies that keep doing so. The set π₀(X) is the set of path components. A map f : X → Y is a weak homotopy equivalence if it induces a bijection π₀(X) → π₀(Y) and an isomorphism πₙ(X, x) → πₙ(Y, f(x)) for every n ≥ 1 and every x in X. Every homotopy equivalence, a map with an inverse up to homotopy, is one. The converse fails.
+
+**Problem.** Let f : X → Y be a weak homotopy equivalence, and let K be a CW complex, a space built by attaching discs along their boundary spheres in order of dimension. Then composition with f is a bijection \[K, X\] → \[K, Y\], where \[K, X\] is the set of homotopy classes of maps K → X. The Warsaw circle W shows that K must be a CW complex. It is the graph of sin(1/x) for 0 &lt; x ≤ 1 with its limit segment, closed up by an arc. The map from W to a point is a weak homotopy equivalence, so every map from a CW complex to W is null-homotopic. But the identity map of W is not.
+
+**How the definition helps.** The definition tests f on spheres, and a CW complex is made of discs glued along spheres. So the test passes to K one cell at a time. One first replaces Y by the mapping cylinder of f, which makes f an inclusion. The long exact sequence of homotopy groups of the pair (Y, X) then shows that every map of a disc into Y with boundary in X deforms into X with the boundary fixed. Cell by cell, this deforms each map K → Y into X, and each homotopy between maps into X as well (our own account, after Hatcher's proof). The work is this cell by cell step. The theorem gives no map back from Y to X. Whitehead's theorem gives one when X and Y are CW complexes.
+
+**Wikipedia:** [Whitehead theorem](https://en.wikipedia.org/wiki/Whitehead_theorem). It says: “For example, the Warsaw circle, a compact subset of the plane, has all homotopy groups zero, but the map from the Warsaw circle to a single point is not a homotopy equivalence.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### Attaching a cell along homotopic maps gives homotopy equivalent spaces, so the dunce hat is contractible
+
+**Remember:** Glue a disc to the space: each point of the boundary sphere goes to its image under the attaching map.
+
+*True by definition. Confidence: medium.* MSC 55P10 (Homotopy equivalences in algebraic topology), 54B17, 57Q05. arXiv math.AT. Level 3: graduate.
+
+**Definition.** Let A be a subspace of Y and f : A → X a continuous map. The adjunction space X ∪<sub>f</sub> Y is the disjoint union of X and Y with each point a of A identified with f(a). It has the quotient topology, so a continuous map out of it is a pair of continuous maps on X and on Y that agree under f. To attach an n-cell to X along f : Sⁿ⁻¹ → X is to form X ∪<sub>f</sub> Dⁿ, where Sⁿ⁻¹ is the boundary of the disc Dⁿ.
+
+**Problem.** Let X be any space, and let f, g : Sⁿ⁻¹ → X be homotopic, that is, joined by a continuous map H : Sⁿ⁻¹ × \[0, 1\] → X. Then X ∪<sub>f</sub> Dⁿ and X ∪<sub>g</sub> Dⁿ are homotopy equivalent: there are maps both ways that are inverse to each other up to homotopy. For example, the dunce hat is a triangle with its three sides glued to one circle, two sides in one direction and the third in the reverse direction. Its attaching map S¹ → S¹ is homotopic to the identity, so the dunce hat is homotopy equivalent to the disc, and so to a point.
+
+**How the definition helps.** A map out of an adjunction space is a pair of maps, so the homotopy H is itself an attaching map. It glues Dⁿ × \[0, 1\] to X along Sⁿ⁻¹ × \[0, 1\] (our own account, after Hatcher). Call the result W. The part of W at time 0 is X ∪<sub>f</sub> Dⁿ, and the part at time 1 is X ∪<sub>g</sub> Dⁿ. Projection from a point above the top of the cylinder Dⁿ × \[0, 1\] pushes it onto its bottom and its side, and keeps these fixed at all times. In the same way it can be pushed onto its top and its side. Both deformations pass to W, so W is homotopy equivalent to each of the two spaces. The work is the picture of the cylinder. In this way one may replace an attaching map by a simpler homotopic map, as for the dunce hat.
+
+**Wikipedia:** [Dunce hat (topology)](https://en.wikipedia.org/wiki/Dunce_hat_%28topology%29), [Adjunction space](https://en.wikipedia.org/wiki/Adjunction_space). It says: “Alternatively, note that the dunce hat is the CW-complex obtained by gluing the boundary of a 2-cell onto the circle. The gluing map is homotopic to the identity map on the circle and so the complex is homotopy equivalent to the disc.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+- [E. C. Zeeman, On the dunce hat, Topology 2 (1963) 341–358](https://doi.org/10.1016/0040-9383(63)90014-4)
+
 ### Defining the join as a homotopy pushout makes it the suspension of the smash product
 
 **Remember:** The ordinary pushout of the projections is a point; the homotopy pushout remembers a suspension.
@@ -138374,6 +141606,24 @@ a parallelogram.”
 
 - [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
 
+### Every space has a CW approximation, unique up to homotopy equivalence
+
+**Remember:** A CW approximation of X is a CW complex Z with a map Z → X that is a bijection on path components and on all homotopy groups.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 55P10 (Homotopy equivalences in algebraic topology), 57Q05, 55P15. arXiv math.AT. Level 3: graduate.
+
+**Definition.** A CW complex is a space built by gluing discs along their boundary spheres, in order of dimension. The homotopy group πₙ(X, x) is the set of homotopy classes of maps Sⁿ → X that send the base point to x. A map f : Z → X is a weak homotopy equivalence if it induces a bijection on path components and a bijection πₙ(Z, z) → πₙ(X, f(z)) for every n ≥ 1 and every point z. A CW approximation of X is a weak homotopy equivalence f : Z → X from a CW complex Z.
+
+**Problem.** Every space X has a CW approximation. If f : Z → X and g : W → X are two CW approximations, there is a homotopy equivalence h : Z → W with g ∘ h homotopic to f. For example, the Cantor set with the discrete topology is a CW approximation of the Cantor set, by the identity map, and this map is not a homotopy equivalence.
+
+**How the definition helps.** The definition asks only for what maps of spheres detect. To build Z, start with one point for each path component of X and attach cells in order of dimension. Some (n + 1)-cells kill the kernel of πₙ(Z) → πₙ(X); others, attached by constant maps, make the map on πₙ₊₁ surjective. For uniqueness, a weak homotopy equivalence W → X induces a bijection on homotopy classes of maps from every CW complex. So there is a map h : Z → W with g ∘ h homotopic to f. Then h is a weak homotopy equivalence of CW complexes, and Whitehead's theorem makes it a homotopy equivalence (our own account, after Hatcher). The work is in these two theorems. In the Cantor set every path is constant, so the identity map from the discrete set is a weak homotopy equivalence. It has no homotopy inverse. A map from the compact Cantor set to a discrete space has finite image, and homotopic maps into a discrete space are equal (our own).
+
+**Wikipedia:** [Cellular approximation theorem](https://en.wikipedia.org/wiki/Cellular_approximation_theorem), [Weak equivalence (homotopy theory)](https://en.wikipedia.org/wiki/Weak_equivalence_%28homotopy_theory%29). It says: “For every space X one can construct a CW complex Z and a weak homotopy equivalence f : Z → X that is called a CW approximation to X.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
 ### Defining weak homotopy type by zigzags makes it an equivalence relation
 
 **Remember:** Join spaces by weak equivalences pointing either way.
@@ -138391,6 +141641,62 @@ a parallelogram.”
 **Sources:**
 
 - [Michael C. McCord, Singular homology groups and homotopy groups of finite topological spaces, Duke Math. J. 33 (1966) 465–474](https://doi.org/10.1215/S0012-7094-66-03352-7)
+
+### Wedge sums of Moore spaces realize every sequence of abelian groups as the homology of a CW complex
+
+**Remember:** One homology group only: Hₙ is G and the other groups in positive degrees are zero.
+
+*True by definition. Confidence: medium.* MSC 55P15 (Classification of homotopy type), 55N10. arXiv math.AT. Level 3: graduate.
+
+**Definition.** Let G be an abelian group and n ≥ 1. A CW complex is a space built from cells. A Moore space M(G, n) is a path-connected CW complex X whose homology groups with integer coefficients are Hₙ(X) ≅ G and Hᵢ(X) = 0 for all other i ≥ 1. For n ≥ 2 we also ask that X is simply connected, as Moore and Hatcher do. The sphere Sⁿ is an M(ℤ, n). The projective plane ℝP² is an M(ℤ/2, 1). An (n + 1)-cell attached to Sⁿ by a map of degree m ≥ 2 gives an M(ℤ/m, n).
+
+**Problem.** For every abelian group G and every n ≥ 1 a Moore space M(G, n) exists. So for every sequence G₁, G₂, G₃, … of abelian groups there is a path-connected CW complex X with Hₙ(X) ≅ Gₙ for all n ≥ 1. It is the wedge sum of the spaces M(Gₙ, n): their union with the base points glued to one point. For n ≥ 2, any two Moore spaces M(G, n) are homotopy equivalent.
+
+**How the definition helps.** The second claim follows at once from the first: in each degree n ≥ 1, the homology of a wedge sum of CW complexes is the direct sum of the homology of the pieces. The work is the construction. Write G as F/R with F free abelian; then R is free abelian too. Take a wedge of n-spheres, one for each basis element of F. Attach one (n + 1)-cell for each basis element of R by a map that represents it. The cellular chain complex, which computes homology from the cells, is the injection R → F, so the homology is G in degree n only (our own account of Hatcher's construction). Uniqueness for n ≥ 2 uses the Hurewicz theorem and the homology form of Whitehead's theorem. Unlike K(G, n), maps of Moore spaces are not fixed by homology: for n ≥ 3, twice the identity of M(ℤ/2, n) induces zero on homology but is not null-homotopic, since the identity has order 4 (our own).
+
+**Wikipedia:** [Moore space (algebraic topology)](https://en.wikipedia.org/wiki/Moore_space_%28algebraic_topology%29). It says: “In algebraic topology, a branch of mathematics, Moore space is the name given to a particular type of topological space that is the homology analogue of the Eilenberg–Maclane spaces of homotopy theory, in the sense that it has only one nonzero homology (rather than homotopy) group. … It's also sensible to require (as Moore did) that X be simply-connected if n&gt;1.”
+
+**Sources:**
+
+- [J. C. Moore, On homotopy groups of spaces with a single non-vanishing homology group, Annals of Mathematics 59 (1954) 549–557](https://doi.org/10.2307/1969718)
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### A connected CW complex is aspherical exactly when its universal cover is contractible, and then its fundamental group fixes its homotopy type
+
+**Remember:** No sphere of dimension 2 or more wraps around anything: πₙ(X) = 0 for all n ≥ 2.
+
+*True by definition.* MSC 55P20 (Eilenberg-Mac Lane spaces), 57M10. arXiv math.AT, math.GT. Level 3: graduate.
+
+**Definition.** The homotopy group πₙ(X) of a space X with a base point is the set of maps Sⁿ → X that respect base points, up to homotopy (deformation). A path-connected space X is aspherical if πₙ(X) = 0 for every n ≥ 2. A CW complex is a space built from cells. The universal cover of a connected CW complex X is a simply connected space (path-connected, with trivial π₁) with a covering map to X: each point of X has an open neighbourhood U whose preimage is a disjoint union of copies of U.
+
+**Problem.** A connected CW complex is aspherical exactly when its universal cover is contractible. So the torus Tⁿ, which ℝⁿ covers, is aspherical, and so is every closed surface other than S² and ℝP², since ℝ² covers it. Let X be a connected CW complex with a 0-cell x₀, and let Y be an aspherical connected CW complex. Then every homomorphism π₁(X, x₀) → π₁(Y, y₀) is induced by a map (X, x₀) → (Y, y₀), and this map is unique up to homotopy that fixes x₀. So aspherical CW complexes with isomorphic fundamental groups are homotopy equivalent.
+
+**How the definition helps.** A covering map induces isomorphisms on πₙ for n ≥ 2, because maps and homotopies of spheres of dimension n ≥ 2 lift to the cover. So X is aspherical exactly when all homotopy groups of its universal cover vanish. Whitehead's theorem, which carries the work, makes such a cover contractible. The map into Y is built cell by cell. The homomorphism says where the 1-cells go. Each 2-cell extends, because its boundary loop is trivial in π₁(X) and so goes to a trivial loop. Each cell of dimension n + 1 ≥ 3 extends because πₙ(Y) = 0, which is the definition (our own summary of Hatcher's proof).
+
+**Wikipedia:** [Aspherical space](https://en.wikipedia.org/wiki/Aspherical_space). It says: “If one works with CW complexes, one can reformulate this condition: an aspherical CW complex is a CW complex whose universal cover is contractible. Indeed, contractibility of a universal cover is the same, by Whitehead's theorem, as asphericality of it.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### The loop space of a K(G, n) is a K(G, n − 1), and a CW complex of type K(G, n) is unique up to homotopy equivalence
+
+**Remember:** One homotopy group only: πₙ is G and all the others are zero.
+
+*True by definition.* MSC 55P20 (Eilenberg-Mac Lane spaces), 55P35. arXiv math.AT. Level 3: graduate.
+
+**Definition.** The homotopy group πₖ(X) of a space X with a base point is the set of maps Sᵏ → X that respect base points, up to homotopy (deformation). Let n ≥ 1, and let G be a group, abelian if n ≥ 2. An Eilenberg–MacLane space of type K(G, n) is a path-connected space X with πₙ(X) ≅ G and πₖ(X) = 0 for every other k ≥ 1. The circle is a K(ℤ, 1). The infinite real projective space ℝP<sup>∞</sup> is a K(ℤ/2, 1). The infinite complex projective space ℂP<sup>∞</sup> is a K(ℤ, 2).
+
+**Problem.** Let n ≥ 2 and let X be a K(G, n). Then the loop space ΩX, the space of loops in X that start and end at the base point, is a K(G, n − 1). For every n and G there is a CW complex (a space built from cells) that is a K(G, n). Any two CW complexes of type K(G, n) are homotopy equivalent: there are maps both ways whose composites are homotopic to the identity maps.
+
+**How the definition helps.** The first claim is the definition and one fact: a map Sᵏ → ΩX that respects base points is the same as such a map Sᵏ⁺¹ → X. So πₖ(ΩX) ≅ πₖ₊₁(X) for k ≥ 0, and the one nonzero group moves down one degree (our own account). The work is in the other two claims. To build a K(G, n), take one n-sphere for each generator of G, attach (n + 1)-cells for the relations, and then attach higher cells to kill the higher homotopy groups. For uniqueness, one maps this complex, cell by cell, to any other CW complex of type K(G, n) by a map that is an isomorphism on πₙ. By Whitehead's theorem, a map of connected CW complexes that is an isomorphism on all homotopy groups is a homotopy equivalence (our own summary of Hatcher's proof).
+
+**Wikipedia:** [Eilenberg–MacLane space](https://en.wikipedia.org/wiki/Eilenberg%E2%80%93MacLane_space). It says: “Assuming that G is abelian in the case that n &gt; 1, Eilenberg–MacLane spaces of type K(G,n) always exist, and are all weak homotopy equivalent. … Since taking the loop space lowers the homotopy groups by one slot, we have a canonical homotopy equivalence K(G,n) ≃ ΩK(G,n+1), …”
+
+**Sources:**
+
+- [S. Eilenberg and S. MacLane, Relations between homology and homotopy groups of spaces, Annals of Mathematics 46 (1945) 480–509](https://doi.org/10.2307/1969165)
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
 
 ### Spanier–Whitehead duality is monoidal duality in the stable homotopy category
 
@@ -138426,6 +141732,24 @@ a parallelogram.”
 **nLab:** [free loop space of classifying space](https://ncatlab.org/nlab/show/free+loop+space+of+classifying+space). It says: “This shows that the hom-groupoid is the action groupoid of the conjugation action”
 
 **Sources:** none listed.
+
+### Pointed maps out of the reduced suspension are pointed maps into the loop space, so πₙ₊₁(Y) is πₙ of the loop space
+
+**Remember:** The space of loops at the base point; a map into it is a continuous family of loops.
+
+*True by definition.* MSC 55P35 (Loop spaces), 55P40, 55Q05. arXiv math.AT. Level 3: graduate.
+
+**Definition.** Let Y be a pointed space, a space with a base point y₀. The loop space ΩY is the set of loops at y₀, the continuous maps γ : \[0, 1\] → Y with γ(0) = γ(1) = y₀. It has the compact-open topology, generated by the sets of loops that send a given compact subset of \[0, 1\] into a given open subset of Y. Its base point is the constant loop. For a pointed space X, the reduced suspension ΣX is X × \[0, 1\] with the two ends, the points (x, 0) and (x, 1), and the segment of points (x₀, t) collapsed to one point.
+
+**Problem.** For all pointed spaces X and Y, with no further condition, the rule g(x)(t) = f(x, t) is a bijection between the pointed maps f : ΣX → Y and the pointed maps g : X → ΩY. Here pointed means that base points go to base points. The bijection respects homotopy through pointed maps. Since ΣSⁿ is Sⁿ⁺¹, this gives πₙ₊₁(Y) ≅ πₙ(ΩY) for every n ≥ 0, where πₙ is the set of pointed homotopy classes of maps from Sⁿ. For n ≥ 1 this is an isomorphism of groups. For n = 0 it says that the path components of ΩY are the elements of the fundamental group π₁(Y).
+
+**How the definition helps.** A loop for each point of X is a function on X × \[0, 1\]. The collapsed parts of ΣX say exactly that each g(x) is a loop at y₀ and that g(x₀) is the constant loop (our own account). The work is the continuity: f is continuous on X × \[0, 1\] exactly when g is continuous for the compact-open topology. This holds for every space X because \[0, 1\] is compact Hausdorff. For homotopies, ΣX × \[0, 1\] is again a quotient of X × \[0, 1\] × \[0, 1\], for the same reason. Conditions on X enter only if one asks the bijection to be a homeomorphism between spaces of maps (our own).
+
+**Wikipedia:** [Loop space](https://en.wikipedia.org/wiki/Loop_space), [Suspension (topology)](https://en.wikipedia.org/wiki/Suspension_%28topology%29). It says: “As a functor, the free loop space construction is right adjoint to cartesian product with the circle, while the loop space construction is right adjoint to the reduced suspension.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
 
 ### Defining cofibers as homotopy pushouts makes the second cofiber a suspension
 
@@ -138463,6 +141787,43 @@ a parallelogram.”
 
 - [F. Morel and V. Voevodsky, 𝔸¹-homotopy theory of schemes, Publ. Math. IHÉS 90 (1999), 45–143](https://doi.org/10.1007/BF02698831)
 
+### Suspension is an isomorphism on πₖ of an (n − 1)-connected CW complex for k &lt; 2n − 1, so πₙ(Sⁿ) ≅ ℤ
+
+**Remember:** Suspend the map: the class of f : Sᵏ → X goes to the class of Σf : Sᵏ⁺¹ → ΣX, and nothing is lost while k &lt; 2n − 1.
+
+*Makes the theorem clean to state or prove.* MSC 55P40 (Suspensions), 55Q40. arXiv math.AT. Level 3: graduate.
+
+**Definition.** Let X be a space with base point x₀. Its reduced suspension ΣX is X × \[0, 1\] with the two ends X × 0 and X × 1 and the segment x₀ × \[0, 1\] crushed to one point. So ΣSᵏ is the sphere Sᵏ⁺¹, and a map f : Sᵏ → X gives a map Σf : Sᵏ⁺¹ → ΣX. The homotopy group πₖ(X) is the set of maps Sᵏ → X that respect base points, up to homotopy (deformation). The suspension homomorphism E : πₖ(X) → πₖ₊₁(ΣX) sends the class of f to the class of Σf. The stable range is the range of k in which E is an isomorphism.
+
+**Problem.** This is the Freudenthal suspension theorem. Let X be a CW complex, a space built from cells, with a 0-cell as base point. Let n ≥ 1, and suppose that X is (n − 1)-connected: X is path-connected and πᵢ(X) = 0 for 1 ≤ i &lt; n. Then E : πₖ(X) → πₖ₊₁(ΣX) is an isomorphism for k &lt; 2n − 1 and is onto for k = 2n − 1. So πₙ(Sⁿ) ≅ ℤ for every n ≥ 1, generated by the identity map. At the edge of the range, E : π₃(S²) → π₄(S³) is a map from ℤ onto ℤ/2.
+
+**How the definition helps.** Since E is defined on maps, it sends the identity of Sⁿ to the identity of Sⁿ⁺¹. The sphere Sⁿ is (n − 1)-connected. So E : πₙ(Sⁿ) → πₙ₊₁(Sⁿ⁺¹) is onto for n = 1 and an isomorphism for n ≥ 2. Since π₁(S¹) ≅ ℤ, the group π₂(S²) is cyclic and generated by the identity. The degree, the integer by which a map multiplies H₂(S²) ≅ ℤ, sends the identity to 1, so π₂(S²) ≅ ℤ (our own account of the corollary). The work is the theorem itself, which the quoted article derives from the homotopy excision theorem. The quoted statement starts from an n-connected space, so its bounds read k ≤ 2n and k = 2n + 1.
+
+**Wikipedia:** [Freudenthal suspension theorem](https://en.wikipedia.org/wiki/Freudenthal_suspension_theorem). It says: “The theorem is a corollary of the homotopy excision theorem. … The suspension theorem then states that the induced map on homotopy groups is an isomorphism if k ≤ 2n and an epimorphism if k = 2n + 1.”
+
+**Sources:**
+
+- [H. Freudenthal, Über die Klassen der Sphärenabbildungen I. Große Dimensionen, Compositio Mathematica 5 (1938) 299–314](http://www.numdam.org/item?id=CM_1938__5__299_0)
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### The suspension of Sⁿ is Sⁿ⁺¹, and for a CW complex the reduced suspension has the same homotopy type
+
+**Remember:** Two cones on X glued along X; the reduced suspension also collapses the segment over the base point.
+
+*True by definition.* MSC 55P40 (Suspensions), 55P05. arXiv math.AT. Level 3: graduate.
+
+**Definition.** The suspension SX of a space X is X × \[0, 1\] with the bottom end, the points (x, 0), collapsed to one point, and the top end, the points (x, 1), collapsed to another point. It is two cones on X glued along their bases. If X has a base point x₀, the reduced suspension ΣX is SX with the segment of points (x₀, t) also collapsed to a point, which is the base point of ΣX.
+
+**Problem.** The suspension of the sphere Sⁿ is homeomorphic to Sⁿ⁺¹ for every n ≥ 0. Let X be a CW complex, a space built by attaching discs of growing dimension along their boundary spheres, and let the base point x₀ be one of its 0-dimensional cells. Then the quotient map SX → ΣX is a homotopy equivalence, a map with an inverse up to homotopy. The reduced suspension ΣSⁿ is also homeomorphic to Sⁿ⁺¹.
+
+**How the definition helps.** The two collapsed ends are the two poles of the sphere (our own account). The map (x, t) ↦ (sin(πt) x, cos(πt)) sends Sⁿ × \[0, 1\] onto the unit sphere in ℝⁿ⁺¹ × ℝ. It identifies only the points that SSⁿ identifies. So it gives a continuous bijection from the compact space SSⁿ to the Hausdorff space Sⁿ⁺¹, and such a map is a homeomorphism. ΣSⁿ is this sphere with an arc from pole to pole collapsed, which is again a sphere (our own). For the second claim, SX is a CW complex, and the segment over x₀ is a contractible subcomplex. Collapsing a contractible subcomplex of a CW complex is a homotopy equivalence. The work is in that theorem. It rests on the homotopy extension property: a homotopy of maps given on a subcomplex extends to the whole complex.
+
+**Wikipedia:** [Suspension (topology)](https://en.wikipedia.org/wiki/Suspension_%28topology%29). It says: “In rough terms, S increases the dimension of a space by one: for example, it takes an n-sphere to an (n + 1)-sphere for n ≥ 0. … For well-behaved spaces, such as CW complexes, the reduced suspension of X is homotopy equivalent to the unbased suspension.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
 ### Adding infinite spectra makes Brown representability hold in the stable homotopy category
 
 **Remember:** Brown attaches infinitely many cells, so allow infinite spectra.
@@ -138498,6 +141859,24 @@ a parallelogram.”
 **nLab:** [dualizable object](https://ncatlab.org/nlab/show/dualizable+object). It says: “a spectrum is dualizable in the stable homotopy category with its smash product precisely if it is a finite spectrum.”
 
 **Sources:** none listed.
+
+### For an Ω-spectrum E the group πₙ(E) is πₙ₊ₖ(Eₖ) for every k, so complex K-theory has homotopy groups in negative degrees
+
+**Remember:** A spectrum is spaces E₀, E₁, E₂, … with maps ΣEₖ → Eₖ₊₁, and πₙ(E) is the limit of the groups πₙ₊ₖ(Eₖ) as k grows.
+
+*True by definition.* MSC 55P42 (Stable homotopy theory, spectra), 55N20. arXiv math.AT. Level 3: graduate.
+
+**Definition.** A spectrum E is a sequence of spaces with base points E₀, E₁, E₂, … and structure maps ΣEₖ → Eₖ₊₁. Here ΣX is the reduced suspension: X × \[0, 1\] with both ends and the segment over the base point crushed to a point. The homotopy group πₘ(X) is the set of maps Sᵐ → X that respect base points, up to homotopy. Suspending a map Sᵐ → Eₖ and then applying the structure map gives a map πₘ(Eₖ) → πₘ₊₁(Eₖ₊₁). For every integer n, positive or negative, πₙ(E) is the direct limit of the groups πₙ₊ₖ(Eₖ) as k grows. A structure map is the same as a map Eₖ → ΩEₖ₊₁ into the space of loops at the base point. E is an Ω-spectrum if each of these maps is a weak homotopy equivalence: a bijection on path components and an isomorphism on all homotopy groups.
+
+**Problem.** Let E be an Ω-spectrum. Then every map in the direct limit is a bijection, so πₙ(E) ≅ πₙ₊ₖ(Eₖ) for every k ≥ 0 with n + k ≥ 0. The spectrum of complex K-theory is an Ω-spectrum with E₂ₖ = ℤ × BU and E₂ₖ₊₁ = U, where U is the infinite unitary group and BU is its classifying space. So it has πₙ ≅ ℤ for every even n and πₙ = 0 for every odd n, in negative degrees as well. By contrast the sphere spectrum, with Eₖ = Sᵏ, has πₙ = 0 for all n &lt; 0.
+
+**How the definition helps.** For an Ω-spectrum the map πₘ(Eₖ) → πₘ₊₁(Eₖ₊₁) is the map that Eₖ → ΩEₖ₊₁ induces on πₘ, followed by the isomorphism πₘ(ΩEₖ₊₁) ≅ πₘ₊₁(Eₖ₊₁). The first map is a bijection by the definition of an Ω-spectrum (our own account). The work is to build Ω-spectra. For complex K-theory, Bott periodicity gives the weak homotopy equivalence ℤ × BU → ΩU. The other map, U → Ω(ℤ × BU), needs no Bott periodicity: the loops lie in one component BU, and ΩBU ≃ U holds for every classifying space of a group (our own).
+
+**Wikipedia:** [Spectrum (topology)](https://en.wikipedia.org/wiki/Spectrum_%28topology%29). It says: “Given a spectrum E define the homotopy group πₙ(E) as the colimit πₙ(E) = lim<sub>→k</sub> πₙ₊ₖ(Eₖ) … A spectrum is said to be connective if its πₖ are zero for negative k.”
+
+**Sources:**
+
+- [G. W. Whitehead, Generalized homology theories, Transactions of the American Mathematical Society 102 (1962) 227–283](https://doi.org/10.1090/S0002-9947-1962-0137117-6)
 
 ### For orthogonal spectra, naive stable homotopy groups detect stable equivalences
 
@@ -138572,6 +141951,25 @@ a parallelogram.”
 
 - [Stefan Schwede and Brooke Shipley, Stable model categories are categories of modules, Topology 42 (2003) 103–153](https://doi.org/10.1016/S0040-9383(02)00006-X)
 - [Brooke Shipley, HZ-algebra spectra are differential graded algebras, American Journal of Mathematics 129 (2007) 351–379](https://doi.org/10.1353/ajm.2007.0014)
+
+### The fundamental group of an H-space is abelian, with no need for inverses or associativity
+
+**Remember:** A space with a continuous product that has a two-sided unit up to homotopy.
+
+*True by definition.* MSC 55P45 (H-spaces and duals), 55Q05, 55Q25. arXiv math.AT. Level 3: graduate.
+
+**Definition.** An H-space is a space X with a point e and a continuous map μ : X × X → X such that μ(e, e) = e, and the maps x ↦ μ(x, e) and x ↦ μ(e, x) are both homotopic to the identity of X through maps that send e to e. Homotopic means joined by a continuous deformation. So e is a two-sided unit up to homotopy. The definition asks neither for inverses nor for associativity. Some books ask that e is an exact unit; for a CW complex with e a 0-cell, the two definitions give the same spaces.
+
+**Problem.** The fundamental group π₁(X, e) of an H-space is abelian. This covers every topological group, and also spaces that are not groups: the sphere S⁷ with the product of octonions of norm 1, and the space of loops in any pointed space with the composition of loops. By a theorem of Adams, the sphere Sⁿ is an H-space only for n = 0, 1, 3 and 7.
+
+**How the definition helps.** The unit is all that the proof uses (our own account; it is the Eckmann–Hilton argument). Write α · β for the loop α followed by the loop β, c for the constant loop at e, and μ(α, β) for the loop t ↦ μ(α(t), β(t)). Then μ(α · c, c · β) = μ(α, c) · μ(c, β), and the unit condition deforms the right side to α · β. In the same way μ(c · α, β · c) deforms to β · α. Both left sides deform to μ(α, β), because α · c and c · α deform to α. So α · β and β · α have the same class. The definition does none of the work for Adams's theorem. For n ≥ 2, an H-space structure on Sⁿ⁻¹ gives a map S²ⁿ⁻¹ → Sⁿ of Hopf invariant ±1, an integer invariant of such maps. Adams proved that such a map exists only for n = 2, 4 and 8.
+
+**Wikipedia:** [H-space](https://en.wikipedia.org/wiki/H-space), [Hopf invariant](https://en.wikipedia.org/wiki/Hopf_invariant). It says: “The fundamental group of an H-space is abelian. … Adams' Hopf invariant one theorem, named after Frank Adams, states that S⁰, S¹, S³, and S⁷ are the only spheres that are H-spaces.”
+
+**Sources:**
+
+- [J. F. Adams, On the non-existence of elements of Hopf invariant one, Annals of Mathematics 72 (1960), from page 20](https://doi.org/10.2307/1970147)
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
 
 ### Evaluating a Γ-space on spheres gives a spectrum, and every connective spectrum arises in this way
 
@@ -138833,6 +142231,115 @@ a parallelogram.”
 
 - [A. D. Elmendorf, Systems of fixed point sets, Trans. Amer. Math. Soc. 277 (1983) 275–284](https://doi.org/10.1090/S0002-9947-1983-0690052-0)
 
+### The join of the spheres Sᵐ and Sⁿ is the sphere Sᵐ⁺ⁿ⁺¹, and the join with two points is the suspension
+
+**Remember:** Join every point of X to every point of Y by a segment.
+
+*True by definition. Confidence: medium.* MSC 55P99 (Homotopy theory), 54B17, 55P40. arXiv math.AT. Level 3: graduate.
+
+**Definition.** Let X and Y be nonempty spaces. The join X ∗ Y is the quotient of X × Y × \[0, 1\] in which all points (x, y, 0) with the same x are identified, and all points (x, y, 1) with the same y are identified. So X ∗ Y contains X at t = 0 and Y at t = 1, and the points (x, y, t) with x and y fixed form a segment from x to y. One writes the point (x, y, t) as the formal sum (1 − t)x + ty.
+
+**Problem.** The join Sᵐ ∗ Sⁿ is homeomorphic to the sphere Sᵐ⁺ⁿ⁺¹ for all m, n ≥ 0. The join of X with one point is the cone on X. The join of X with the two-point space S⁰ is the suspension of X, which is two cones on X glued along X. So the suspension of Sⁿ is Sⁿ⁺¹. The case S¹ ∗ S¹ shows the sphere S³ as two solid tori glued along the torus t = ½.
+
+**How the definition helps.** The formal sum (1 − t)x + ty is close to a formula for a point of a sphere (our own account). Send (x, y, t) to the point (cos(πt/2) x, sin(πt/2) y) of ℝᵐ⁺¹ × ℝⁿ⁺¹. The image is the unit sphere Sᵐ⁺ⁿ⁺¹. At t = 0 the image forgets y, at t = 1 it forgets x, and no other points have the same image. So the map gives a continuous bijection from the compact space Sᵐ ∗ Sⁿ to a Hausdorff space, and such a map is a homeomorphism. The cone and the suspension come from the definition: if Y is one point, nothing is identified at t = 0, and the end t = 1 becomes one point. In S¹ ∗ S¹ the part with t ≤ ½ is S¹ times a cone on S¹, which is a solid torus. The join is associative for locally compact Hausdorff spaces, but not for all spaces.
+
+**Wikipedia:** [Join (topology)](https://en.wikipedia.org/wiki/Join_%28topology%29). It says: “The cone of a topological space X, denoted CX, is a join of X with a single point. The suspension of a topological space X, denoted SX, is a join of X with S⁰ (the 0-dimensional sphere, or, the discrete space with two points).”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### The smash product of one-point compactifications is the one-point compactification of the product, so Sᵐ ∧ Sⁿ is Sᵐ⁺ⁿ
+
+**Remember:** Collapse the two axes through the base point of X × Y to one point.
+
+*True by definition.* MSC 55P99 (Homotopy theory), 54D35, 54B15. arXiv math.AT, math.GN. Level 3: graduate.
+
+**Definition.** Let X and Y be pointed spaces, that is, spaces with chosen base points x₀ and y₀. Inside X × Y, the two axes are the points (x, y₀) and the points (x₀, y). Together they form the wedge sum X ∨ Y, the two spaces glued at their base points. The smash product X ∧ Y is the quotient space (X × Y)/(X ∨ Y), in which the two axes become one point. That point is the base point of X ∧ Y.
+
+**Problem.** Let X and Y be locally compact Hausdorff spaces. The one-point compactification X⁺ is X with one new point, whose neighbourhoods are the complements of the compact subsets of X. Take the new points as base points. Then X⁺ ∧ Y⁺ is homeomorphic to (X × Y)⁺. The sphere Sⁿ is the one-point compactification of ℝⁿ, so the smash product Sᵐ ∧ Sⁿ is homeomorphic to Sᵐ⁺ⁿ for all m, n ≥ 0. In particular S¹ ∧ S¹, the torus with a figure eight collapsed, is the sphere S².
+
+**How the definition helps.** The definition collapses exactly the points that have a coordinate at infinity, and what is left is X × Y (our own account). The space X⁺ × Y⁺ is compact Hausdorff and X⁺ ∨ Y⁺ is closed in it, so the quotient X⁺ ∧ Y⁺ is compact Hausdorff. It contains X × Y as an open subspace whose complement is one point. A compact Hausdorff space is the one-point compactification of the complement of any one of its points, so X⁺ ∧ Y⁺ is (X × Y)⁺. The work is this uniqueness of the one-point compactification. A sphere has a homeomorphism that takes any point to any other point, so every choice of base points gives the same result. Without local compactness the smash product misbehaves: it is not associative for X = Y = ℚ and Z = ℕ (Puppe's example).
+
+**Wikipedia:** [Smash product](https://en.wikipedia.org/wiki/Smash_product), [Alexandroff extension](https://en.wikipedia.org/wiki/Alexandroff_extension). It says: “More generally, the smash product of two spheres Sᵐ and Sⁿ is homeomorphic to the sphere Sᵐ⁺ⁿ. … If X and Y are locally compact Hausdorff, then (X × Y)\* = X\* ∧ Y\* where ∧ is the smash product.”
+
+**Sources:**
+
+- [D. Puppe, Homotopiemengen und ihre induzierten Abbildungen. I, Mathematische Zeitschrift 69 (1958) 299–344](https://doi.org/10.1007/BF01187411)
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### A covering map induces isomorphisms on πₙ for n ≥ 2, so the circle and the torus have no higher homotopy groups
+
+**Remember:** πₙ(X, x₀) is the set of maps from the sphere Sⁿ to X that send a chosen point to x₀, up to deformations that keep doing so.
+
+*True by definition.* MSC 55Q05 (Homotopy groups, general; sets of homotopy classes), 57M10, 55Q52. arXiv math.AT. Level 3: graduate.
+
+**Definition.** Choose a point s₀ of the sphere Sⁿ and a point x₀ of a space X. For n ≥ 1, the homotopy group πₙ(X, x₀) is the set of maps Sⁿ → X that send s₀ to x₀, up to homotopy through such maps. To add two classes, collapse an equator through s₀ to a point, which gives two spheres joined at a point, and use one map on each sphere. For n = 1 this is the fundamental group. A map p : E → X induces a homomorphism p<sub>\*</sub> by composition.
+
+**Problem.** Let p : E → X be a covering map: each point of X has an open neighbourhood whose preimage is a union of disjoint open sets, each mapped homeomorphically onto it. Then p<sub>\*</sub> : πₙ(E, e₀) → πₙ(X, p(e₀)) is an isomorphism for every n ≥ 2. So πₙ(S¹) = 0 for n ≥ 2, because ℝ covers the circle and is contractible. Likewise the torus, which ℝ² covers, has πₙ = 0 for n ≥ 2. Also πₙ(ℝPᵏ) ≅ πₙ(Sᵏ) for n ≥ 2.
+
+**How the definition helps.** The sphere in the definition is the reason. For n ≥ 2 the sphere Sⁿ is path-connected, locally path-connected and simply connected: every loop in it shrinks to a point. By the lifting criterion, a map from such a space lifts through every covering map, with any allowed value at one point. So every map Sⁿ → X that sends s₀ to p(e₀) is p ∘ g with g(s₀) = e₀, and p<sub>\*</sub> is onto. A homotopy from p ∘ g to p ∘ g′ also lifts, starting from g. The lift keeps s₀ at e₀, because the points over p(e₀) form a discrete set. It ends at a lift of p ∘ g′ that agrees with g′ at s₀, so it ends at g′. So p<sub>\*</sub> is one-to-one (our own account of the proof). The work is the lifting criterion and the proof that Sⁿ is simply connected.
+
+**Wikipedia:** [Homotopy group](https://en.wikipedia.org/wiki/Homotopy_group). It says: “In the case of a cover space, when the fiber is discrete, we have that πₙ(E) is isomorphic to πₙ(B) for n &gt; 1, that πₙ(E) embeds injectively into πₙ(B) for all positive n, and that the subgroup of π₁(B) that corresponds to the embedding of π₁(E) has cosets in bijection with the elements of the fiber.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### Every map from a CW complex of dimension at most n to an n-connected space is null-homotopic
+
+**Remember:** The space is nonempty, and every map of a sphere Sᵏ with k ≤ n into it extends over the disc Dᵏ⁺¹.
+
+*True by definition.* MSC 55Q05 (Homotopy groups, general; sets of homotopy classes), 54C20. arXiv math.AT. Level 3: graduate.
+
+**Definition.** Let n ≥ 0. A space X is n-connected if it is nonempty and πₖ(X, x₀) is trivial for all k ≤ n and all x₀. Here πₖ(X, x₀) is the set of classes of maps Sᵏ → X that send a chosen point to x₀, up to homotopies that keep doing so; π₀ is the set of path components. So 0-connected means path-connected. A map f : X → Y is n-connected if the induced map πₖ(X, x₀) → πₖ(Y, f(x₀)) is a bijection for k &lt; n and onto for k = n, for every x₀. This is the convention of the quote; some authors shift n by one.
+
+**Problem.** A nonempty space X is n-connected exactly when every map Sᵏ → X with 0 ≤ k ≤ n extends to a map of the disc Dᵏ⁺¹. So let X be n-connected, and let K be a CW complex of dimension at most n: a space built by attaching discs of dimension at most n along their boundary spheres. Then every map K → X is null-homotopic: it deforms to a constant map. For example, Sⁿ⁺¹ is n-connected.
+
+**How the definition helps.** The extension test turns the theorem into an induction over cells. A map K → X is null-homotopic exactly when it extends to the cone on K, which is K × \[0, 1\] with its top end collapsed to a point. The cone is K and the cone point with one disc of dimension k + 1 attached for each k-cell of K. To extend the map over these discs in order of dimension, one needs only that maps Sᵏ → X with k ≤ n extend over Dᵏ⁺¹ (our own account). The work is the match between the two forms of the definition. A map of Sᵏ extends over Dᵏ⁺¹ exactly when it is null-homotopic, since the disc is the cone on the sphere. The null-homotopy can keep the base point fixed, because the disc contracts to any point of its boundary. That Sⁿ⁺¹ is n-connected is a separate theorem.
+
+**Wikipedia:** [Homotopical connectivity](https://en.wikipedia.org/wiki/Homotopical_connectivity). It says: “n-connectivity for spaces can in turn be defined in terms of n-connectivity of maps: a space X with basepoint x₀ is an n-connected space if and only if the inclusion of the basepoint x₀ ↪︎ X is an n-connected map.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### Every map of CW complexes is homotopic to a cellular map, so πₖ(Sⁿ) = 0 for k &lt; n
+
+**Remember:** A cellular map sends the n-skeleton into the n-skeleton for every n.
+
+*Makes the theorem clean to state or prove.* MSC 55Q05 (Homotopy groups, general; sets of homotopy classes), 57Q05, 55Q40. arXiv math.AT. Level 3: graduate.
+
+**Definition.** A CW complex X is a space built by gluing discs Dⁿ, called n-cells, along their boundary spheres, in order of dimension. Its n-skeleton Xⁿ is the union of the cells of dimension at most n. A map f : X → Y of CW complexes is cellular if f(Xⁿ) ⊆ Yⁿ for every n. Two maps are homotopic if a continuous family of maps joins them.
+
+**Problem.** Every map f : X → Y of CW complexes is homotopic to a cellular map. If f is already cellular on a subcomplex A, a closed union of cells, then the homotopy can be chosen to be fixed on A. So πₖ(Sⁿ) = 0 for k &lt; n: every map Sᵏ → Sⁿ that sends base point to base point is homotopic, with the base point fixed, to a constant map.
+
+**How the definition helps.** The definition lets one compare dimensions. Give Sᵏ one 0-cell and one k-cell, and Sⁿ one 0-cell and one n-cell, with the base points as 0-cells. A map of base points is cellular on the 0-cell. A cellular map Sᵏ → Sⁿ sends Sᵏ into the k-skeleton of Sⁿ, and for k &lt; n this is the base point alone. The work is in the theorem. A map of a k-cell can cover a cell of higher dimension, as a space-filling curve covers a square (our own remark). The main step deforms the map, with no change on the lower skeleton, until it misses one point of the higher cell. Then one pushes the image off that cell. Compactness shows that the image of a cell meets only finitely many cells, so finitely many such steps are enough.
+
+**Wikipedia:** [Cellular approximation theorem](https://en.wikipedia.org/wiki/Cellular_approximation_theorem). It says: “The cellular approximation theorem states that any continuous map f : X → Y between CW-complexes X and Y is homotopic to a cellular map, and if f is already cellular on a subcomplex A of X, then we can furthermore choose the homotopy to be stationary on A.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### Free homotopy classes of maps from Sⁿ to a path-connected space are the orbits of π₁ on πₙ
+
+**Remember:** A loop acts on a map of a sphere by dragging the base point of the map once around the loop; a space is simple when this never changes the class.
+
+*True by definition.* MSC 55Q05 (Homotopy groups, general; sets of homotopy classes), 55S37. arXiv math.AT. Level 3: graduate.
+
+**Definition.** Let πₙ(X, x₀) be the classes of maps Sⁿ → X that send a chosen point s₀ to x₀, up to homotopies that keep s₀ at x₀; π₁ is the fundamental group. For a loop c at x₀ and such a map f, \[c\]·\[f\] is the class of a map g joined to f by a homotopy h<sub>t</sub> that moves the base point along c: h<sub>t</sub>(s₀) = c(t). This defines an action of π₁(X, x₀) on πₙ(X, x₀) by automorphisms; for n = 1 it is conjugation. A path-connected space is simple, or abelian, if the action is trivial for every n ≥ 1.
+
+**Problem.** Let X be path-connected and n ≥ 1. Forgetting the base point gives a bijection from the orbits of π₁(X, x₀) on πₙ(X, x₀) to the set \[Sⁿ, X\] of free homotopy classes: the classes of all maps Sⁿ → X up to all homotopies. For n = 1 these are the conjugacy classes. The real projective plane ℝP² is not simple: π₂(ℝP²) ≅ ℤ, and the nontrivial element of π₁(ℝP²) ≅ ℤ/2 acts by −1. So the free homotopy classes of maps S² → ℝP² match the integers k ≥ 0.
+
+**How the definition helps.** The action is defined by free homotopies, so the theorem is close to the definition. If a free homotopy h<sub>t</sub> joins g to f, both sending s₀ to x₀, then t ↦ h<sub>t</sub>(s₀) is a loop c, and \[g\] = \[c\]·\[f\] by definition. So two classes become equal in \[Sⁿ, X\] exactly when they lie in one orbit. Every map is freely homotopic to one that sends s₀ to x₀: drag the image of s₀ along a path. The work is to show that the action is well defined. For ℝP², the covering map S² → ℝP² identifies π₂(ℝP²) with π₂(S²) ≅ ℤ, measured by degree. Lifting the free homotopy shows that the loop acts through the antipodal map of S², which has degree −1 (our own account).
+
+**Wikipedia:** [Homotopy group](https://en.wikipedia.org/wiki/Homotopy_group). It says: “The set of homotopy classes of maps from a sphere to a path connected space is not the homotopy group, but is essentially the set of orbits of the fundamental group on the homotopy group, and in general has no natural group structure.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
 ### Moore paths have variable length, so they compose strictly
 
 **Remember:** Let each path keep its own length, and lengths just add.
@@ -138868,6 +142375,60 @@ a parallelogram.”
 **Sources:**
 
 - [Allen Hatcher, Algebraic Topology, §4.1](https://pi.math.cornell.edu/~hatcher/AT/ATch4.pdf)
+
+### The Hurewicz homomorphism makes H₁ the abelianized fundamental group, and it is an isomorphism πₙ → Hₙ for an (n − 1)-connected space with n ≥ 2
+
+**Remember:** Push the generator of Hₙ(Sⁿ) forward along the map: the class of f goes to f<sub>\*</sub>(u).
+
+*Makes the theorem clean to state or prove.* MSC 55Q05 (Homotopy groups, general; sets of homotopy classes), 55N10. arXiv math.AT. Level 3: graduate.
+
+**Definition.** Let X be a path-connected space with a base point. The homotopy group πₙ(X) is the set of maps Sⁿ → X that respect base points, up to homotopy (deformation) through such maps. The homology group Hₙ(X) has integer coefficients here. Fix a generator u of Hₙ(Sⁿ) ≅ ℤ. The Hurewicz homomorphism h : πₙ(X) → Hₙ(X) sends the class of f to f<sub>\*</sub>(u), where f<sub>\*</sub> is the map that f induces on homology. Homotopic maps induce the same map on homology, so h is well defined.
+
+**Problem.** Let X be path-connected. For n = 1, the map h is onto and its kernel is the commutator subgroup, so H₁(X) is π₁(X) made abelian. For n ≥ 2, suppose that X is (n − 1)-connected: πᵢ(X) = 0 for 1 ≤ i &lt; n. Then Hᵢ(X) = 0 for 0 &lt; i &lt; n, and h : πₙ(X) → Hₙ(X) is an isomorphism. The sphere Sⁿ is (n − 1)-connected, so πₙ(Sⁿ) ≅ ℤ for n ≥ 2. The condition is needed: the torus has π₂ = 0 and H₂ ≅ ℤ.
+
+**How the definition helps.** The definition gives one map for all spaces at once, so the theorem is a statement about that map. The map h commutes with every map g : X → Y, because (g ∘ f)<sub>\*</sub> = g<sub>\*</sub> ∘ f<sub>\*</sub>. It is additive because the sum of two classes factors through the map from Sⁿ to two copies of Sⁿ joined at a point that crushes the equator, and this map sends u to (u, u) (our own account). The work is the proof that h is an isomorphism. One replaces X by a CW complex, a space built from cells, with one 0-cell and no other cells below dimension n. Then both groups are computed from the n-cells and the (n + 1)-cells (our own summary of Hatcher's proof).
+
+**Wikipedia:** [Hurewicz theorem](https://en.wikipedia.org/wiki/Hurewicz_theorem). It says: “It is given in the following way: choose a canonical generator uₙ ∈ Hₙ(Sⁿ), then a homotopy class of maps f ∈ πₙ(X) is taken to f<sub>\*</sub>(uₙ) ∈ Hₙ(X).”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### The n-skeleton of a CW complex has the homotopy groups of the complex below degree n
+
+**Remember:** The n-skeleton is the union of the cells of dimension at most n; the dimension is the largest dimension of a cell.
+
+*True by definition.* MSC 55Q05 (Homotopy groups, general; sets of homotopy classes), 57Q05. arXiv math.AT. Level 3: graduate.
+
+**Definition.** A CW complex X is a space built by gluing discs Dᵏ, called k-cells, along their boundary spheres, in order of dimension. The n-skeleton Xⁿ is the union of the cells of dimension at most n. The dimension of X is the largest dimension of a cell of X, or infinity if there is no largest one. The homotopy group πₖ(X, x₀) is the set of maps Sᵏ → X that send the base point to x₀, up to homotopy through such maps. For k = 1 it is the fundamental group.
+
+**Problem.** Let X be a CW complex and x₀ a point of Xⁿ. The inclusion Xⁿ → X induces a bijection πₖ(Xⁿ, x₀) → πₖ(X, x₀) for k &lt; n and a surjection for k = n. So the fundamental group of X is that of its 2-skeleton. For example, ℝP² is the 2-skeleton of ℝPⁿ, so π₁(ℝPⁿ) ≅ π₁(ℝP²) ≅ ℤ/2 for n ≥ 2.
+
+**How the definition helps.** The definition reduces the theorem to cellular approximation: every map of CW complexes is homotopic to a cellular map, one that sends each skeleton into the skeleton of the same dimension, by a homotopy fixed on a subcomplex where the map is cellular already. Let x₀ be a 0-cell; a path in Xⁿ moves any other base point to one. A map Sᵏ → X with k ≤ n is homotopic to a map into Xᵏ ⊆ Xⁿ. This gives the surjection. Two maps Sᵏ → Xⁿ may be taken cellular. A homotopy between them in X that fixes the base point is a map of the CW complex Sᵏ × \[0, 1\], of dimension k + 1. For k &lt; n it deforms into Xᵏ⁺¹ ⊆ Xⁿ, fixed on the two ends and on the segment of the base point. This gives the injection (our own account; the quote uses the exact sequence of the pair). The work is the approximation theorem. The 1-skeleton does not give π₁: the disc D² has 1-skeleton S¹.
+
+**Wikipedia:** [Cellular approximation theorem](https://en.wikipedia.org/wiki/Cellular_approximation_theorem), [N-skeleton](https://en.wikipedia.org/wiki/N-skeleton). It says: “We have in particular that (X,Xⁿ) is n-connected, so it follows from the long exact sequence of homotopy groups for the pair (X,Xⁿ) that we have isomorphisms πᵢ(Xⁿ) → πᵢ(X) for all i &lt; n and a surjection πₙ(Xⁿ) → πₙ(X).”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### The relative homotopy groups of a pair join the homotopy groups of the space and of the subspace in a long exact sequence
+
+**Remember:** A class is a map of the disc Dⁿ to X that sends the boundary sphere into A and one boundary point to x₀, up to deformations that keep doing so.
+
+*True by definition.* MSC 55Q05 (Homotopy groups, general; sets of homotopy classes). arXiv math.AT. Level 3: graduate.
+
+**Definition.** Let A be a subspace of X, x₀ a point of A, and s₀ a point of the boundary sphere Sⁿ⁻¹ of the disc Dⁿ. For n ≥ 1, πₙ(X, A, x₀) is the set of maps Dⁿ → X that send Sⁿ⁻¹ into A and s₀ to x₀, up to homotopy through such maps. It is a group for n ≥ 2 and abelian for n ≥ 3. For n = 1 it is only a set with a base point, the class of the constant map. If A is the point x₀, it is the homotopy group πₙ(X, x₀) of classes of maps Sⁿ → X that send a chosen point to x₀.
+
+**Problem.** The sequence … → πₙ(A, x₀) → πₙ(X, x₀) → πₙ(X, A, x₀) → πₙ₋₁(A, x₀) → … → π₁(X, A, x₀) → π₀(A) → π₀(X) is exact: the image of each map is the kernel of the next. The first two maps come from inclusions, and the third restricts a map of Dⁿ to Sⁿ⁻¹. Here π₀ is the set of path components. The last three terms are only sets with a base point, and there the kernel is the preimage of the base point. For example, πₙ(Dⁿ, Sⁿ⁻¹, s₀) ≅ πₙ₋₁(Sⁿ⁻¹, s₀) for n ≥ 2, because the disc is contractible.
+
+**How the definition helps.** The definition makes exactness a direct translation. A map Sⁿ⁻¹ → A deforms to a constant map inside X exactly when it extends to a map Dⁿ → X, and such an extension is a class in πₙ(X, A, x₀). This is exactness at πₙ₋₁(A, x₀). A class in πₙ(X, A, x₀) is trivial exactly when its map deforms, with Sⁿ⁻¹ held in A, into A; this is the compression criterion. It gives exactness at πₙ(X, x₀). At πₙ(X, A, x₀), a class comes from πₙ(X, x₀) exactly when its boundary map deforms to a constant map inside A (our own account of the proof). The work is the compression criterion, and the check that the maps are homomorphisms.
+
+**Wikipedia:** [Homotopy group](https://en.wikipedia.org/wiki/Homotopy_group). It says: “These groups are abelian for n ≥ 3 but for n = 2 form the top group of a crossed module with bottom group π₁(A). There is also a long exact sequence of relative homotopy groups that can be obtained via the Puppe sequence: ⋯ → πₙ(A) → πₙ(X) → πₙ(X,A) → πₙ₋₁(A) → ⋯”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
 
 ### Defining stable homotopy groups as a colimit makes suspension an isomorphism
 
@@ -138955,6 +142516,25 @@ a parallelogram.”
 
 - [Hopf, H. (1931). Über die Abbildungen der dreidimensionalen Sphäre auf die Kugelfläche. Mathematische Annalen 104, 637–665.](https://doi.org/10.1007/BF01457962)
 
+### The Hopf fibration S¹ → S³ → S² gives π₃(S²) ≅ ℤ
+
+**Remember:** Send a unit vector (z₁, z₂) of ℂ² to the complex line through it; the fibres are circles.
+
+*True by definition.* MSC 55Q40 (Homotopy groups of spheres), 55R10, 55R25. arXiv math.AT. Level 3: graduate.
+
+**Definition.** The Hopf map p : S³ → S² sends a point (z₁, z₂) of the unit sphere S³ of ℂ² to the complex line through it. This line is a point of the complex projective line ℂP¹, which is homeomorphic to S². Two points have the same image exactly when they differ by a factor λ in the unit circle S¹. So every fibre is a circle. The map p is a fibre bundle with fibre S¹: over the set where z₁ ≠ 0, and over the set where z₂ ≠ 0, it is the projection of a product with S¹. The homotopy group πₙ(X) is the set of maps Sⁿ → X that preserve base points, up to homotopy that fixes the base point.
+
+**Problem.** The Hopf map induces an isomorphism πₙ(S³) → πₙ(S²) for every n ≥ 3, and π₂(S²) ≅ π₁(S¹) ≅ ℤ. Since π₃(S³) ≅ ℤ, this gives π₃(S²) ≅ ℤ, and the class of the Hopf map is a generator. So S² has a nonzero homotopy group above its dimension, although all its homology groups above its dimension are zero.
+
+**How the definition helps.** A fibre bundle has a long exact sequence … → πₙ(S¹) → πₙ(S³) → πₙ(S²) → πₙ₋₁(S¹) → …; exact means that the image of each map is the kernel of the next. The circle has the contractible universal cover ℝ, so πₙ(S¹) = 0 for n ≥ 2. For n ≥ 3 the groups on both sides of πₙ(S³) → πₙ(S²) vanish, so this map is an isomorphism. Since π₂(S³) = π₁(S³) = 0, the map π₂(S²) → π₁(S¹) is an isomorphism too. The identity map of S³ generates π₃(S³), and p sends its class to the class of p. The work is in three inputs: the exact sequence of a fibre bundle, πₖ(S³) = 0 for k &lt; 3, and π₃(S³) ≅ ℤ, which comes from the degree of a map or from the Hurewicz theorem (this list of inputs is our own).
+
+**Wikipedia:** [Hopf fibration](https://en.wikipedia.org/wiki/Hopf_fibration), [Fibration](https://en.wikipedia.org/wiki/Fibration). It says: “Hopf himself proved that the Hopf map has Hopf invariant 1, and therefore is not null-homotopic. In fact it generates the homotopy group π₃(S²) and has infinite order.”
+
+**Sources:**
+
+- [H. Hopf, Über die Abbildungen der dreidimensionalen Sphäre auf die Kugelfläche, Mathematische Annalen 104 (1931), 637–665](https://doi.org/10.1007/BF01457962)
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
 ### Defining Toda brackets as sets makes their indeterminacy a coset
 
 **Remember:** Take every choice at once, and the bracket becomes a well-defined coset.
@@ -138972,6 +142552,25 @@ a parallelogram.”
 **Sources:**
 
 - [H. Toda, Composition Methods in Homotopy Groups of Spheres, Annals of Mathematics Studies 49, Princeton University Press, 1962](https://doi.org/10.1515/9781400882625)
+
+### A Serre fibration has a long exact sequence of homotopy groups
+
+**Remember:** A homotopy in the base lifts as soon as its start is lifted: from all spaces (Hurewicz) or from all discs (Serre).
+
+*True by definition.* MSC 55R05 (Fiber spaces in algebraic topology), 55Q05. arXiv math.AT. Level 3: graduate.
+
+**Definition.** A map p : E → B has the homotopy lifting property for a space X if, for every homotopy h : X × \[0, 1\] → B and every map g : X → E with p(g(x)) = h(x, 0), there is a homotopy X × \[0, 1\] → E that starts at g and that p sends to h. A Hurewicz fibration has this property for all spaces X. A Serre fibration has it for all discs Dⁿ, or equivalently for all CW complexes. The fibre over b₀ is F = p⁻¹(b₀). The homotopy group πₙ(X, x) is the set of homotopy classes of maps Sⁿ → X that send the base point to x.
+
+**Problem.** Let p : E → B be a Serre fibration, b₀ a point of B, F the fibre over b₀ and e₀ a point of F. Then there is an exact sequence … → πₙ(F, e₀) → πₙ(E, e₀) → πₙ(B, b₀) → πₙ₋₁(F, e₀) → … → π₀(F, e₀) → π₀(E, e₀) → π₀(B, b₀). The first two maps come from the inclusion of F and from p. The sets π₀ are not groups; there, exact means that the image of one map is the preimage of the base point under the next.
+
+**How the definition helps.** The lifting property proves one statement, and the sequence follows: p induces a bijection πₙ(E, F, e₀) → πₙ(B, b₀) for n ≥ 1. Here πₙ(E, F, e₀) is the set of classes of maps Dⁿ → E that send the boundary sphere into F and the base point to e₀. A map Sⁿ → B at b₀ is a homotopy of maps of an (n − 1)-cube that starts and ends at the constant map. Lift it to E, from the constant map at e₀, with the sides of the cube kept at e₀; lifting for discs allows this. The lift ends in F. This gives the surjection; lifting a homotopy between two such maps gives the injection (our own account). Every pair (E, F) has a long exact sequence … → πₙ(F) → πₙ(E) → πₙ(E, F) → πₙ₋₁(F) → …, and the bijection puts πₙ(B) in the place of πₙ(E, F). The work is to check that a given map is a Serre fibration.
+
+**Wikipedia:** [Fibration](https://en.wikipedia.org/wiki/Fibration), [Homotopy lifting property](https://en.wikipedia.org/wiki/Homotopy_lifting_property). It says: “For a Serre fibration p : E → B there exists a long exact sequence of homotopy groups.”
+
+**Sources:**
+
+- [J.-P. Serre, Homologie singulière des espaces fibrés, Annals of Mathematics 54 (1951)](https://doi.org/10.2307/1969485)
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
 
 ### Defining homotopy fibers as pullbacks makes base change preserve them
 
@@ -139063,6 +142662,79 @@ a parallelogram.”
 
 **Sources:** none listed.
 
+### The path space turns every map into a fibration, so every map has a long exact sequence of homotopy groups
+
+**Remember:** Replace a point x by a pair: x and a path in Y that starts at f(x); send the pair to the end of the path.
+
+*True by definition.* MSC 55R05 (Fiber spaces in algebraic topology), 55P35. arXiv math.AT. Level 3: graduate.
+
+**Definition.** Let f : X → Y be a map. The mapping path space E<sub>f</sub> is the space of pairs (x, γ), where x is a point of X and γ is a path \[0, 1\] → Y that starts at f(x). Spaces of paths have the compact-open topology. The map p : E<sub>f</sub> → Y sends (x, γ) to the end point γ(1). Take base points x₀ of X and y₀ = f(x₀) of Y. The fibre F<sub>f</sub> = p⁻¹(y₀) is the homotopy fibre of f: its points are the pairs (x, γ) with γ a path from f(x) to y₀. If X is a point that f sends to y₀, then E<sub>f</sub> is the space PY of paths that start at y₀, and the fibre is the loop space ΩY.
+
+**Problem.** The map p : E<sub>f</sub> → Y is a Hurewicz fibration: it lifts every homotopy whose start is lifted. The map X → E<sub>f</sub> that sends x to the pair of x and the constant path at f(x) is a homotopy equivalence, and p composed with it is f. So every map f has an exact sequence … → πₙ(F<sub>f</sub>) → πₙ(X) → πₙ(Y) → πₙ₋₁(F<sub>f</sub>) → … of homotopy groups. For X a point this gives πₙ(ΩY) ≅ πₙ₊₁(Y), because PY is contractible.
+
+**How the definition helps.** To lift a homotopy, one only makes the paths longer. Given a homotopy h in Y and a lift (x, γ) of its start, keep x, and at time t take the path that runs along γ and then along h from time 0 to time t. This rule is continuous for the compact-open topology, because \[0, 1\] is locally compact and Hausdorff (our own account). The homotopy equivalence shrinks each path γ to its starting point. The exact sequence is then the one of the fibration p, with πₙ(X) in the place of πₙ(E<sub>f</sub>). So the work is the exact sequence of a fibration, which comes from the lifting property. The space PY contracts to the constant path by the same shrinking.
+
+**Wikipedia:** [Path space fibration](https://en.wikipedia.org/wiki/Path_space_fibration), [Fibration](https://en.wikipedia.org/wiki/Fibration), [Homotopy fiber](https://en.wikipedia.org/wiki/Homotopy_fiber). It says: “Clearly, φ is a homotopy equivalence; thus, the above decomposition says that any map is a fibration up to homotopy equivalence.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### A principal bundle is trivial exactly when it has a section
+
+**Remember:** G acts on the total space, and locally the bundle is U × G with G acting on itself from the right.
+
+*True by definition.* MSC 55R10 (Fiber bundles in algebraic topology), 57R22. arXiv math.AT, math.DG. Level 3: graduate.
+
+**Definition.** Let G be a topological group. A principal G-bundle is a map p : P → B with a continuous right action of G on P that maps each fibre p⁻¹(b) to itself, such that every point of B has an open neighbourhood U and a homeomorphism φ : p⁻¹(U) → U × G with first coordinate p and with φ(y·g) = φ(y)·g. Here G acts on U × G by right multiplication on G. So G acts freely on P, and its orbits are the fibres. The bundle is trivial if a homeomorphism P → B × G commutes with the action and with the maps to B. A section is a map s : B → P with p ∘ s the identity.
+
+**Problem.** A principal G-bundle p : P → B is trivial exactly when it has a section. For example, the Hopf map S³ → S² is a principal bundle for the circle group, and it has no section: otherwise S³ would be homeomorphic to S² × S¹, which has fundamental group ℤ. Vector bundles behave differently: each one has the zero section.
+
+**How the definition helps.** A section chooses an identity element in every fibre. The map B × G → P that sends (b, g) to s(b)·g commutes with the action. It is a bijection, because G acts freely and its orbits are the fibres. Over a set U with a local trivialization φ, write φ(s(b)) = (b, h(b)). There the map is (b, g) ↦ (b, h(b)g), with the continuous inverse (b, g) ↦ (b, h(b)⁻¹g). So it is a homeomorphism. Conversely, B × G has the section b ↦ (b, 1) (our own account of the proof). The work went into the definition: the local trivializations that commute with the action make the inverse continuous. The same argument shows that every map between principal G-bundles over B that commutes with the action and with the maps to B is an isomorphism.
+
+**Wikipedia:** [Principal bundle](https://en.wikipedia.org/wiki/Principal_bundle). It says: “A principal bundle is trivial if and only if it admits a global section.”
+
+**Sources:**
+
+- [D. Husemoller, Fibre Bundles, Graduate Texts in Mathematics, Springer, 1994](https://doi.org/10.1007/978-1-4757-2261-1)
+
+### Every fibre bundle is a Serre fibration
+
+**Remember:** Over small open sets of the base, the map is the projection U × F → U.
+
+*True by definition.* MSC 55R10 (Fiber bundles in algebraic topology), 55R05. arXiv math.AT. Level 3: graduate.
+
+**Definition.** A fibre bundle with fibre F is a map p : E → B such that every point of B has an open neighbourhood U and a homeomorphism φ : p⁻¹(U) → U × F whose first coordinate is p. Such a φ is a local trivialization. A fibre bundle with a discrete fibre is a covering map. A Serre fibration is a map p : E → B that lifts homotopies of discs: for every homotopy h : Dⁿ × \[0, 1\] → B and every map g : Dⁿ → E with p(g(x)) = h(x, 0), there is a homotopy in E that starts at g and that p sends to h.
+
+**Problem.** Every fibre bundle p : E → B is a Serre fibration. So it has the long exact sequence of homotopy groups … → πₖ(F) → πₖ(E) → πₖ(B) → πₖ₋₁(F) → …. If B is paracompact and Hausdorff, then p lifts homotopies of all spaces: it is a Hurewicz fibration. For example, the quotient map S²ⁿ⁺¹ → ℂPⁿ is a fibre bundle with fibre S¹, and πₖ(S¹) = 0 for k ≥ 2, so πₖ(ℂPⁿ) ≅ πₖ(S²ⁿ⁺¹) for k ≥ 3.
+
+**How the definition helps.** Local triviality lets one lift in small steps. A projection U × F → U lifts every homotopy: keep the F-coordinate of the start. For a homotopy h of a cube Iⁿ, compactness gives a subdivision of Iⁿ × \[0, 1\] into small boxes, each of which h maps into one set U with a trivialization. Lift over the boxes one at a time. Each step extends a lift that is given on some faces of a box, and this is possible because the box retracts onto those faces (our own account). The work is the order of this induction. For the Hurewicz statement one must glue lifts over an open cover of an arbitrary space; this needs partitions of unity on B, and paracompact Hausdorff spaces have them (our own).
+
+**Wikipedia:** [Fibration](https://en.wikipedia.org/wiki/Fibration), [Fiber bundle](https://en.wikipedia.org/wiki/Fiber_bundle). It says: “Every fiber bundle p : E → B satisfies the homotopy lifting property for every CW-complex. A fiber bundle with a paracompact and Hausdorff base space satisfies the homotopy lifting property for all spaces.”
+
+**Sources:**
+
+- [N. Steenrod, The Topology of Fibre Bundles, Princeton University Press, 1951](https://doi.org/10.1515/9781400883875)
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### Transfer after pullback is multiplication by the number of sheets, so rational cohomology of a quotient is the invariant part
+
+**Remember:** Send a simplex of the base to the sum of its n lifts.
+
+*True by definition. Confidence: medium.* MSC 55R12 (Transfer for fiber spaces and bundles in algebraic topology), 57M10, 55N10. arXiv math.AT. Level 3: graduate.
+
+**Definition.** A covering map p : Y → X is a map such that each point of X has an open neighbourhood U whose preimage is a disjoint union of open sets, each mapped homeomorphically onto U. It is n-sheeted if each point has n preimages. A singular simplex σ : Δᵏ → X then has exactly n lifts to Y, because Δᵏ is simply connected and locally path-connected. The transfer on chains sends σ to the sum of its n lifts. It commutes with the boundary, so it induces τ<sub>\*</sub> : Hₖ(X; A) → Hₖ(Y; A) and τ<sup>\*</sup> : Hᵏ(Y; A) → Hᵏ(X; A) for each abelian group A.
+
+**Problem.** For an n-sheeted covering map p, p<sub>\*</sub> ∘ τ<sub>\*</sub> and τ<sup>\*</sup> ∘ p<sup>\*</sup> are multiplication by n. Let a group G of order n act on Y so that each point has a neighbourhood U whose images g(U) are disjoint, and let X = Y/G. Let F be a field of characteristic 0 or a prime that does not divide n. Then p<sup>\*</sup> maps Hᵏ(X; F) isomorphically onto the classes in Hᵏ(Y; F) that G fixes. For Sᵐ → ℝPᵐ with m ≥ 1, this gives Hᵐ(ℝPᵐ; ℚ) ≅ ℚ for odd m and 0 for even m.
+
+**How the definition helps.** Both formulas hold on chains, because p sends each lift of σ back to σ. For the quotient by G, the lifts of a simplex are the images of one lift under G. So p<sup>\*</sup> ∘ τ<sup>\*</sup> is the sum of the maps g<sup>\*</sup> over G. Each p<sup>\*</sup>(a) is fixed by G, because p ∘ g = p. A class b that G fixes has p<sup>\*</sup>(τ<sup>\*</sup>(b)) = nb, so b = p<sup>\*</sup>(τ<sup>\*</sup>(b)/n). And p<sup>\*</sup> is injective because τ<sup>\*</sup> ∘ p<sup>\*</sup> = n (our own account of Hatcher's proof). The work is in lifting simplices. In the example the antipodal map has degree (−1)<sup>m+1</sup> on Sᵐ. With F = ℤ/2 the statement fails: H¹(ℝP²; ℤ/2) ≠ 0 but H¹(S²; ℤ/2) = 0. The quote is about fibre bundles; the case of a covering, whose fibre of n points has Euler characteristic n, is our own.
+
+**Wikipedia:** [Euler characteristic](https://en.wikipedia.org/wiki/Euler_characteristic). It says: “For fiber bundles, this can also be understood in terms of a transfer map τ: H<sub>\*</sub>(B) → H<sub>\*</sub>(E) – note that this is a lifting and goes "the wrong way" – whose composition with the projection map p<sub>\*</sub>: H<sub>\*</sub>(E) → H<sub>\*</sub>(B) is multiplication by the Euler class of the fiber”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
 ### Numerable bundles let the classification theorems work over every base space
 
 **Remember:** Numerable means the trivializing cover comes with a partition of unity.
@@ -139097,6 +142769,24 @@ a parallelogram.”
 
 **Sources:** none listed.
 
+### Complex vector bundles of rank k over Sⁿ match homotopy classes of maps Sⁿ⁻¹ → GLₖ(ℂ)
+
+**Remember:** Glue two trivial bundles over the hemispheres by a map from the equator to the invertible matrices.
+
+*True by definition. Confidence: medium.* MSC 55R25 (Sphere bundles and vector bundles in algebraic topology), 55R15, 57R22. arXiv math.AT, math.KT. Level 3: graduate.
+
+**Definition.** A complex vector bundle of rank k over B is a map E → B whose fibres are complex vector spaces of dimension k and which is locally a product with ℂᵏ. Write Sⁿ as the union of two closed hemispheres D₊ and D₋ that meet in the equator Sⁿ⁻¹. A clutching function is a map f : Sⁿ⁻¹ → GL<sub>k</sub>(ℂ) to the group of invertible k × k matrices. It gives a bundle E<sub>f</sub> over Sⁿ: glue D₊ × ℂᵏ to D₋ × ℂᵏ by identifying (x, v) with (x, f(x)v) for x on the equator.
+
+**Problem.** For n ≥ 1 and k ≥ 1, the rule f ↦ E<sub>f</sub> is a bijection from the homotopy classes of maps Sⁿ⁻¹ → GL<sub>k</sub>(ℂ) to the isomorphism classes of complex vector bundles of rank k over Sⁿ. The homotopies need not fix a base point; based classes give the same set, since GL<sub>k</sub>(ℂ) is a path-connected group. For example, complex line bundles over S² match the homotopy classes of maps from S¹ to the nonzero complex numbers, that is, the integers. For real bundles the same holds for oriented bundles, isomorphisms that keep the orientation, and real matrices of positive determinant; GL<sub>k</sub>(ℝ) has two components.
+
+**How the definition helps.** The construction reduces a bundle to one map. Every bundle over a hemisphere is trivial, because it is contractible and compact. Choose a trivialization over each hemisphere. On the equator the two differ by a map f to GL<sub>k</sub>(ℂ), and the bundle is E<sub>f</sub>. A homotopy of clutching functions gives a bundle over Sⁿ × \[0, 1\], so homotopic functions give isomorphic bundles. Another choice of trivializations multiplies f by maps that extend over a hemisphere. Such a map is homotopic to the constant map at the identity, because GL<sub>k</sub>(ℂ) is path-connected. So the homotopy class of f depends only on the bundle (our own account, after Hatcher). The work is the homotopy invariance of bundles over compact Hausdorff spaces.
+
+**Wikipedia:** [Clutching construction](https://en.wikipedia.org/wiki/Clutching_construction). It says: “Given trivialized fiber bundles with fiber F and structure group G over the two hemispheres, then given a map f : Sⁿ⁻¹ → G (called the clutching map), glue the two trivial bundles together via f.”
+
+**Sources:**
+
+- [A. Hatcher, Vector Bundles and K-Theory, book in progress, author's web page](https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html)
+
 ### Defining Thom spaces by compactification turns exterior sums into smash products
 
 **Remember:** One point at infinity turns products into smash products.
@@ -139112,6 +142802,80 @@ a parallelogram.”
 **nLab:** [Thom space](https://ncatlab.org/nlab/show/Thom+space). It says: “For X a compact topological space, Th(V) is a model for the one-point compactification of the total space V.”
 
 **Sources:** none listed.
+
+### Every real vector bundle over a simply connected, locally path-connected space is orientable
+
+**Remember:** Orient every fibre so that the choices match in local product charts; the two orientations of each fibre form a double cover of the base.
+
+*True by definition. Confidence: medium.* MSC 55R25 (Sphere bundles and vector bundles in algebraic topology), 57R22, 57M10. arXiv math.AT, math.GT. Level 3: graduate.
+
+**Definition.** An orientation of a real vector space of dimension n ≥ 1 is one of its two classes of ordered bases; two bases are in one class if the change of basis matrix has positive determinant. Let E → B be a real vector bundle of rank n ≥ 1: a family of n-dimensional vector spaces E<sub>x</sub> that is a product U × ℝⁿ over small open sets U. An orientation of E is a choice of orientation of every fibre E<sub>x</sub> such that every point has a neighbourhood U with a product chart that carries the chosen orientations to the standard orientation of ℝⁿ. The bundle is orientable if it has an orientation.
+
+**Problem.** The orientations of all fibres of E form a two-sheeted covering space of B, and an orientation of E is a continuous section of it. So every real vector bundle over a simply connected, locally path-connected space is orientable, for example over Sⁿ with n ≥ 2. An orientable bundle over a connected base has exactly two orientations. The open Möbius band, a line bundle over the circle, is not orientable.
+
+**How the definition helps.** The definition is local, so it builds a covering space. Over an open set U with a product chart, the orientations of the fibres form two copies of U, one for each orientation of ℝⁿ. The local condition in the definition says that a choice of orientations is a continuous section of this covering (our own account). Over a simply connected, locally path-connected space every covering space is trivial, by the lifting criterion, so a section exists. A trivial double cover of a connected space has exactly two sections. Over the circle, one turn reverses the orientation of the fibre of the Möbius band. So its covering is connected and has no section (our own).
+
+**Wikipedia:** [Orientation of a vector bundle](https://en.wikipedia.org/wiki/Orientation_of_a_vector_bundle). It says: “given a real vector bundle π: E →B, an orientation of E means: for each fiber E<sub>x</sub>, there is an orientation of the vector space E<sub>x</sub> and one demands that each trivialization map (which is a bundle map) φ<sub>U</sub> : π⁻¹(U) → U × ℝⁿ is fiberwise orientation-preserving, where ℝⁿ is given the standard orientation.”
+
+**Sources:**
+
+- [J. W. Milnor and J. D. Stasheff, Characteristic Classes, Annals of Mathematics Studies 76, Princeton University Press, 1974](https://doi.org/10.1515/9781400881826)
+
+### In odd rank the map v ↦ −v reverses the Thom class, so twice the Euler class is zero
+
+**Remember:** The Thom class restricts to the orientation generator on every fibre; the Euler class is the Thom class pulled back along the zero section.
+
+*True by definition. Confidence: medium.* MSC 55R25 (Sphere bundles and vector bundles in algebraic topology), 57R20, 55R40. arXiv math.AT, math.DG. Level 3: graduate.
+
+**Definition.** Let π : E → B be a real vector bundle of rank n ≥ 1 with an orientation: an orientation of each fibre that matches the standard orientation of ℝⁿ in local product charts. Let E₀ be the set of nonzero vectors of E. A Thom class is a class u in Hⁿ(E, E₀; ℤ) that restricts, on each fibre F, to the generator of Hⁿ(F, F ∖ {0}; ℤ) ≅ ℤ given by the orientation. The Thom isomorphism theorem says that exactly one such u exists, and that b ↦ π<sup>\*</sup>b ⌣ u is an isomorphism Hᵏ(B; ℤ) → Hᵏ⁺ⁿ(E, E₀; ℤ). The Euler class e(E) in Hⁿ(B; ℤ) is the pullback of u along the zero section B → E.
+
+**Problem.** Reversing the orientation of E changes e(E) to −e(E). If the rank n is odd, then 2e(E) = 0. For example, let M be a closed, connected, oriented manifold of odd dimension n. Then Hⁿ(M; ℤ) ≅ ℤ has no element of order 2, so the Euler class of the tangent bundle of M is zero.
+
+**How the definition helps.** Uniqueness of the Thom class does the work. The opposite orientation has the Thom class −u, so its Euler class is −e. The map v ↦ −v is an isomorphism of E onto itself. On each fibre it is minus the identity, with determinant (−1)ⁿ, so for odd n it reverses the orientation. It therefore pulls u back to −u. It fixes the zero section, so e = −e, and 2e = 0 (our own account). The work is the Thom isomorphism theorem, which gives the uniqueness of u. Its proof starts with trivial bundles and glues with Mayer–Vietoris sequences. The Euler class can also be defined as an obstruction to a nonzero section, or by a spectral sequence; with those definitions the sign rule is not so direct.
+
+**Wikipedia:** [Euler class](https://en.wikipedia.org/wiki/Euler_class), [Orientation of a vector bundle](https://en.wikipedia.org/wiki/Orientation_of_a_vector_bundle). It says: “The Euler class e(E) is the image of u under the composition of these maps. … Orientation: If Ē is E with the opposite orientation, then e(Ē) = −e(E).”
+
+**Sources:**
+
+- [J. W. Milnor and J. D. Stasheff, Characteristic Classes, Annals of Mathematics Studies 76, Princeton University Press, 1974](https://doi.org/10.1515/9781400881826)
+
+### Pullbacks of a vector bundle along homotopic maps from a paracompact space are isomorphic
+
+**Remember:** Over a point a, the pullback along f has the fibre of E over f(a).
+
+*True by definition. Confidence: medium.* MSC 55R25 (Sphere bundles and vector bundles in algebraic topology), 55R10, 57R22. arXiv math.AT. Level 3: graduate.
+
+**Definition.** A real vector bundle of rank k over B is a map p : E → B whose fibres p⁻¹(b) are real vector spaces of dimension k, such that every point of B has an open neighbourhood U and a homeomorphism p⁻¹(U) → U × ℝᵏ over U that is linear on each fibre. For a map f : A → B, the pullback f<sup>\*</sup>E is the space of pairs (a, e) in A × E with f(a) = p(e), with the map (a, e) ↦ a to A. It is a vector bundle over A, and its fibre over a is the fibre of E over f(a). Two bundles over A are isomorphic if a homeomorphism between them respects the maps to A and is linear on each fibre.
+
+**Problem.** Let E → B be a vector bundle and let f₀, f₁ : A → B be homotopic maps, where A is paracompact and Hausdorff. Then the bundles f₀<sup>\*</sup>E and f₁<sup>\*</sup>E over A are isomorphic. So every vector bundle over a contractible paracompact Hausdorff space, such as ℝⁿ or a disc, is trivial: it is isomorphic to a product bundle.
+
+**How the definition helps.** The pullback turns a homotopy of maps into one bundle. A homotopy F : A × \[0, 1\] → B from f₀ to f₁ gives the bundle F<sup>\*</sup>E over A × \[0, 1\]. Its restrictions to the two ends A × {0} and A × {1} are f₀<sup>\*</sup>E and f₁<sup>\*</sup>E. So the theorem follows from one statement, which carries the work: a vector bundle over A × \[0, 1\] has isomorphic restrictions to the two ends. The bundle is trivial over U × \[0, 1\] for the sets U of an open cover of A, and a partition of unity for this cover moves one end to the other in steps (our own account, after Hatcher). A paracompact Hausdorff space has such a partition for every open cover. On a contractible space the identity map is homotopic to a constant map, and a pullback along a constant map is a product.
+
+**Wikipedia:** [Pullback bundle](https://en.wikipedia.org/wiki/Pullback_bundle), [Fiber bundle](https://en.wikipedia.org/wiki/Fiber_bundle). It says: “The fiber of f<sup>\*</sup>E over a point b′ in B′ is just the fiber of E over f(b′).”
+
+**Sources:**
+
+- [A. Hatcher, Vector Bundles and K-Theory, book in progress, author's web page](https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html)
+- [D. Husemoller, Fibre Bundles, Graduate Texts in Mathematics, Springer, 1994](https://doi.org/10.1007/978-1-4757-2261-1)
+
+### For a discrete group G, the classifying space BG is a K(G, 1), and maps into it classify principal G-bundles
+
+**Remember:** BG is a contractible space EG with a free action of G, divided by G.
+
+*True by definition.* MSC 55R35 (Classifying spaces of groups and H-spaces in algebraic topology), 57M10. arXiv math.AT, math.GR. Level 3: graduate.
+
+**Definition.** Let G be a discrete group. Let EG be a contractible CW complex (a space built from cells) on which G acts by permuting the cells, so that only the identity element maps a cell to itself. The classifying space is the quotient BG = EG/G. A principal G-bundle over X is a covering map P → X (each point of X has an open neighbourhood U whose preimage is a disjoint union of copies of U) with an action of G on P that maps each fibre to itself, freely and transitively. The quotient map EG → BG is one.
+
+**Problem.** BG is an Eilenberg–MacLane space K(G, 1): it is path-connected, its fundamental group is G, and πₙ(BG) = 0 for n ≥ 2. The pullback of EG along a map φ : X → BG is the space of pairs (x, y) in X × EG with y over φ(x). For every CW complex X, pullback gives a one-to-one correspondence between homotopy classes of maps X → BG and isomorphism classes of principal G-bundles over X. For connected X with base point x₀, both sets match the homomorphisms π₁(X, x₀) → G up to conjugation in G. For G = ℤ/2, take EG = S<sup>∞</sup> and BG = ℝP<sup>∞</sup>: double covers of X match H¹(X; ℤ/2).
+
+**How the definition helps.** The first claim is covering space theory applied to the definition. By the condition on the cells, EG → BG is a covering map. Since EG is simply connected, π₁(BG) ≅ G. A covering map induces isomorphisms on πₙ for n ≥ 2, and πₙ(EG) = 0. The work is in two places. First, EG must exist: one model has an n-simplex for each list (g₀, …, gₙ) of elements of G, and G acts by left multiplication. Second, homotopic maps give isomorphic pullbacks, and for a bundle P a map P → EG that commutes with G is built cell by cell, because EG is contractible. A bundle gives a homomorphism by lifting loops at x₀; another choice of lift of x₀ conjugates it (our own summary).
+
+**Wikipedia:** [Classifying space](https://en.wikipedia.org/wiki/Classifying_space). It says: “Thus the action of G on EG is a covering space action and the quotient map EG → EG/G is the universal cover of the orbit space BG = EG/G, and BG is a K(G,1).”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+- [J. Milnor, Construction of universal bundles, II, Annals of Mathematics 63 (1956)](https://doi.org/10.2307/1970012)
 
 ### Naturality identifies characteristic classes with classes on the classifying space
 
@@ -139185,6 +142949,24 @@ a parallelogram.”
 
 - [Allen Hatcher, Algebraic Topology, Theorem 4.57](https://pi.math.cornell.edu/~hatcher/AT/ATch4.pdf)
 - [Allen Hatcher, Algebraic Topology, §4.L, Proposition 4L.1](https://pi.math.cornell.edu/~hatcher/AT/ATch4.4.pdf)
+
+### The cup square is a cohomology operation that is not a homomorphism
+
+**Remember:** One function Hⁿ(X; π) → Hᵐ(X; G) for each space X, and these functions commute with the maps that continuous maps induce.
+
+*True by definition.* MSC 55S05 (Primary cohomology operations in algebraic topology), 55N10. arXiv math.AT. Level 3: graduate.
+
+**Definition.** Write Hⁿ(X; π) for the cohomology of a space X in degree n with coefficients in an abelian group π. A cohomology operation is a natural transformation θ from the functor Hⁿ(−; π) to the functor Hᵐ(−; G), where both functors take values in sets. So θ gives a function Hⁿ(X; π) → Hᵐ(X; G) for every space X, and θ(f<sup>\*</sup>y) = f<sup>\*</sup>θ(y) for every map f : X → Y and every class y on Y. Here f<sup>\*</sup> is the map that f induces on cohomology. The definition does not ask that θ is a homomorphism of groups.
+
+**Problem.** Let R be a commutative ring, so that the cup product ⌣ makes the cohomology of a space with coefficients in R a graded ring. For every n, the cup square x ↦ x ⌣ x is a cohomology operation from Hⁿ(−; R) to H²ⁿ(−; R). For R = ℤ and n = 2 it is not a homomorphism. On S² × S², let a and b be the pullbacks of a generator of H²(S²; ℤ) along the two projections. Then a² = b² = 0 and (a + b)² = 2ab, which is not zero. For R = ℤ/2 the cup square is a homomorphism in every degree, because yx = xy and 2xy = 0 there. It is the Steenrod square Sqⁿ.
+
+**How the definition helps.** Naturality is immediate: f<sup>\*</sup> is a ring homomorphism for the cup product, so f<sup>\*</sup>(x ⌣ x) = f<sup>\*</sup>x ⌣ f<sup>\*</sup>x. The cup square counts as an operation only because the definition asks for functions and not for homomorphisms. The work is the cup product itself: its definition on cochains and the proof that induced maps respect it. On S² × S², the Künneth formula gives the cohomology ring ℤ\[a, b\]/(a², b²), so ab generates H⁴ ≅ ℤ (our own).
+
+**Wikipedia:** [Steenrod algebra](https://en.wikipedia.org/wiki/Steenrod_algebra). It says: “For example, if we take cohomology with coefficients in a ring R, the cup product squaring operation yields a family of cohomology operations: Hⁿ(X;R) → H²ⁿ(X;R) x ↦ x ⌣ x. Cohomology operations need not be homomorphisms of graded rings; see the Cartan formula below.”
+
+**Sources:**
+
+- [J.-P. Serre, Cohomologie modulo 2 des complexes d'Eilenberg–MacLane, Commentarii Mathematici Helvetici 27 (1953) 198–232](https://doi.org/10.1007/BF02564562)
 
 ### Admissible sequences of small excess give the cohomology of K(ℤ/2, n)
 
@@ -139290,6 +143072,62 @@ a parallelogram.”
 **Sources:**
 
 - [W. S. Massey, Higher order linking numbers, Journal of Knot Theory and Its Ramifications 7 (1998), 393–414](https://doi.org/10.1142/S0218216598000206)
+
+### A map on the n-skeleton extends over the (n + 1)-skeleton, after a change on the n-cells, exactly when its obstruction class in Hⁿ⁺¹(X; πₙ(Y)) is zero
+
+**Remember:** Send each (n + 1)-cell to the class in πₙ(Y) of the map on its boundary sphere.
+
+*True by definition. Confidence: medium.* MSC 55S35 (Obstruction theory in algebraic topology), 55S36. arXiv math.AT. Level 3: graduate.
+
+**Definition.** A CW complex X is a space built from cells. Its n-skeleton Xⁿ is the union of the cells of dimension at most n, and each (n + 1)-cell e is attached by a map φ<sub>e</sub> : Sⁿ → Xⁿ. Let n ≥ 1, and let Y be a path-connected space that is n-simple: π₁(Y) acts trivially on πₙ(Y), the group of homotopy classes of maps Sⁿ → Y. Then each map Sⁿ → Y has a class in πₙ(Y) that does not depend on base points. Simply connected spaces are n-simple. For a map f : Xⁿ → Y, the obstruction cochain c(f) sends each oriented (n + 1)-cell e to the class of f ∘ φ<sub>e</sub>. It is a cellular cochain in Cⁿ⁺¹(X; πₙ(Y)).
+
+**Problem.** Let X, Y, n and f be as above. (1) c(f) = 0 exactly when f extends to Xⁿ⁺¹. (2) c(f) is a cocycle. (3) Its class in Hⁿ⁺¹(X; πₙ(Y)) is zero exactly when the restriction of f to Xⁿ⁻¹ extends to a map Xⁿ⁺¹ → Y. Example: ℂP² is S² with a 4-cell attached by the Hopf map η, a generator of π₃(S²) ≅ ℤ. Take n = 3, so Xⁿ = S², and let f be the identity of S². Then c(f) sends the 4-cell to η. There are no 3-cells, so its class is not zero. By (3), S² is not a retract of ℂP².
+
+**How the definition helps.** Claim (1) is the definition, cell by cell: a map on the boundary sphere of a disc extends over the disc exactly when it is null-homotopic. The work is in (2) and (3). Two maps on Xⁿ that agree on Xⁿ⁻¹ differ on each n-cell by an element of πₙ(Y). This gives a difference cochain in Cⁿ(X; πₙ(Y)), and the two obstruction cochains differ by its coboundary. Every n-cochain arises in this way (our own summary of the proof in Bredon). The quoted text numbers the skeleta one lower: its n-cochain has coefficients in πₙ₋₁(Y).
+
+**Wikipedia:** [Obstruction theory](https://en.wikipedia.org/wiki/Obstruction_theory). It says: “These assignments define an n-cochain with coefficients in πₙ₋₁(Y). Amazingly, this cochain turns out to be a cocycle and so defines a cohomology class in the nth cohomology group of X with coefficients in πₙ₋₁(Y).”
+
+**Sources:**
+
+- [S. Eilenberg, Cohomology and continuous mappings, Annals of Mathematics 41 (1940)](https://doi.org/10.2307/1968828)
+- [G. E. Bredon, Topology and Geometry, Graduate Texts in Mathematics 139, Springer, 1993](https://doi.org/10.1007/978-1-4757-6848-0)
+
+### In a Postnikov tower of fibrations, the fibre of the n-th stage over the stage below is a K(πₙ(X), n)
+
+**Remember:** The stage Xₙ keeps the homotopy groups of X up to degree n and has none above.
+
+*True by definition.* MSC 55S45 (Postnikov systems, k-invariants), 55P20. arXiv math.AT. Level 3: graduate.
+
+**Definition.** The homotopy group πᵢ(X) of a space X with a base point is the set of maps Sⁱ → X that respect base points, up to homotopy (deformation). A Postnikov tower of a path-connected space X is a sequence of spaces and maps … → X₃ → X₂ → X₁ with maps X → Xₙ that commute with the maps of the sequence. Two conditions hold for each n ≥ 1. The map X → Xₙ induces isomorphisms on πᵢ for i ≤ n, and πᵢ(Xₙ) = 0 for i &gt; n. This follows Hatcher; some authors also ask that each map Xₙ → Xₙ₋₁ is a fibration.
+
+**Problem.** Every connected CW complex X (a space built from cells) has a Postnikov tower. The maps Xₙ → Xₙ₋₁ can be chosen to be fibrations, maps along which homotopies lift. Then for n ≥ 2 the fibre of Xₙ → Xₙ₋₁, the preimage of the base point, is an Eilenberg–MacLane space K(πₙ(X), n): it is path-connected, and its only nonzero homotopy group is πₙ(X) in degree n. The stage X₁ is a K(π₁(X), 1). For X = S², one can take X₂ = ℂP<sup>∞</sup>.
+
+**How the definition helps.** The two conditions give the fibre F through one exact sequence. A fibration has a long exact sequence … → πᵢ₊₁(Xₙ₋₁) → πᵢ(F) → πᵢ(Xₙ) → πᵢ(Xₙ₋₁) → …. The map πᵢ(Xₙ) → πᵢ(Xₙ₋₁) is an isomorphism for i &lt; n, because both groups are πᵢ(X). Above n both groups vanish, and πₙ(Xₙ₋₁) = 0. So πₙ(F) ≅ πₙ(X), and the other homotopy groups of F vanish (our own account). The work is the construction: one attaches cells of dimension n + 2 and higher to X to kill the homotopy groups above n. The tower holds more than the groups: S² and S³ × ℂP<sup>∞</sup> have isomorphic homotopy groups and are not homotopy equivalent (our own).
+
+**Wikipedia:** [Postnikov system](https://en.wikipedia.org/wiki/Postnikov_system). It says: “Each map pₙ : Xₙ → Xₙ₋₁ is a fibration, and so the fiber Fₙ is an Eilenberg–MacLane space, K(πₙ(X),n). … Postnikov systems exist on connected CW complexes, and there is a weak homotopy-equivalence between X and its inverse limit, …”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### The universal cover is the 1-connected cover, and the Hopf map S³ → S² is the 2-connected cover of the 2-sphere
+
+**Remember:** The n-connected cover kills the homotopy groups up to degree n and keeps those above.
+
+*True by definition.* MSC 55S45 (Postnikov systems, k-invariants), 57M10. arXiv math.AT. Level 3: graduate.
+
+**Definition.** The homotopy group πᵢ(X) of a space X with a base point is the set of maps Sⁱ → X that respect base points, up to homotopy (deformation). A space is n-connected if it is path-connected and πᵢ = 0 for 1 ≤ i ≤ n. An n-connected cover of a path-connected space X is a map X⟨n⟩ → X from an n-connected space that induces isomorphisms on πᵢ for all i &gt; n. Some authors write X⟨n + 1⟩ for this space. A Whitehead tower of X is a sequence of fibrations (maps along which homotopies lift) … → X⟨2⟩ → X⟨1⟩ → X in which each composite X⟨n⟩ → X is an n-connected cover.
+
+**Problem.** Let X be a path-connected space with a universal cover: a simply connected space with a covering map to X, a map under which each point has an open neighbourhood U whose preimage is a disjoint union of copies of U. This map is a 1-connected cover of X. The Hopf map S³ → S² is a 2-connected cover of S². Every connected CW complex (a space built from cells) has a Whitehead tower. For n ≥ 2, the fibre of X⟨n⟩ → X⟨n − 1⟩ is an Eilenberg–MacLane space K(πₙ(X), n − 1): its only nonzero homotopy group is πₙ(X), in degree n − 1.
+
+**How the definition helps.** Both examples are checked against the definition. A covering map induces isomorphisms on πᵢ for i ≥ 2, because maps and homotopies from spheres of dimension at least 2 lift to the cover. The Hopf map is a fibre bundle with fibre S¹, and πᵢ(S¹) = 0 for i ≥ 2. So its long exact sequence of homotopy groups gives πᵢ(S³) ≅ πᵢ(S²) for i ≥ 3, and S³ is 2-connected. The same sequence gives the fibre in general (our own account). The work is the existence of the tower. One maps X⟨n − 1⟩ to a K(πₙ(X), n) by a map that is an isomorphism on πₙ, turns this map into a fibration, and takes its fibre.
+
+**Wikipedia:** [Postnikov system](https://en.wikipedia.org/wiki/Postnikov_system). It says: “Instead of killing off all higher homotopy groups, the Whitehead tower iteratively kills off lower homotopy groups. … Notice X₁ → X is the universal cover of X since it is a covering space with a simply connected cover.”
+
+**Sources:**
+
+- [G. W. Whitehead, Fiber spaces and the Eilenberg homology groups, Proceedings of the National Academy of Sciences 38 (1952) 426–430](https://doi.org/10.1073/pnas.38.5.426)
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
 
 ### Truncation keeps lower cutoff
 
@@ -139554,6 +143392,25 @@ a parallelogram.”
 
 - [J. H. C. Whitehead, Combinatorial homotopy. I, Bulletin of the American Mathematical Society 55 (1949) 213–245](https://doi.org/10.1090/S0002-9904-1949-09175-9)
 
+### A natural transformation gives a homotopy of classifying spaces, so a category with an initial object has a contractible classifying space
+
+**Remember:** The n-simplices of the nerve are the strings of n composable arrows.
+
+*True by definition.* MSC 55U10 (Simplicial sets and complexes in algebraic topology), 18N50. arXiv math.AT, math.CT. Level 3: graduate.
+
+**Definition.** The nerve N(C) of a small category C is the simplicial set whose n-simplices are the strings c₀ → c₁ → … → cₙ of n composable morphisms; the 0-simplices are the objects. A simplicial set is a sequence of sets with face and degeneracy maps between them. Here a face map leaves out one object: inside the string it composes the two morphisms that meet there, and at an end it drops a morphism. A degeneracy map puts in an identity morphism. The classifying space BC is the geometric realization of N(C): one simplex Δⁿ for each n-simplex, glued along these maps.
+
+**Problem.** A functor F : C → D of small categories induces a map of nerves and a continuous map BF : BC → BD. Every map of simplicial sets N(C) → N(D) comes from exactly one functor. A natural transformation from F to G induces a homotopy from BF to BG. So adjoint functors induce homotopy equivalences. If C has an initial object (one with exactly one morphism to each object) or, dually, a terminal object, then BC is contractible.
+
+**How the definition helps.** The definition turns a natural transformation into a homotopy. Let \[1\] be the category with objects 0 and 1 and one morphism 0 → 1 besides the identities. A natural transformation from F to G is a functor C × \[1\] → D that is F at 0 and G at 1. The nerve of a product is the product of the nerves, and B\[1\] is the interval \[0, 1\]. So one gets a homotopy BC × \[0, 1\] → BD from BF to BG. If c is an initial object, the morphisms c → x form a natural transformation from the constant functor at c to the identity functor. So the identity of BC is homotopic to a constant map (our own account of Segal's argument). The work is the fact that realization takes this product of nerves to the product BC × \[0, 1\].
+
+**Wikipedia:** [Nerve (category theory)](https://en.wikipedia.org/wiki/Nerve_%28category_theory%29). It says: “Moreover, a natural transformation between two such functors induces a homotopy between the induced maps. … In particular, if C has an initial or final object, its nerve is contractible.”
+
+**Sources:**
+
+- [G. Segal, Classifying spaces and spectral sequences, Publications Mathématiques de l'IHÉS 34 (1968) 105–112](https://doi.org/10.1007/BF02684591)
+- [D. Quillen, Higher algebraic K-theory: I, in Higher K-Theories, Lecture Notes in Mathematics 341, Springer, 1973, 85–147](https://doi.org/10.1007/BFb0067053)
+
 ### Allowing subdivision lets every continuous map become simplicial up to homotopy
 
 **Remember:** Cut the domain finely enough, and any map becomes simplicial.
@@ -139737,6 +143594,61 @@ a parallelogram.”
 
 - [Daniel Quillen, Homotopical Algebra, Lecture Notes in Mathematics 43, Springer (1967)](https://doi.org/10.1007/BFb0097438)
 - [Simon Henry, Edoardo Lanari, On the homotopy hypothesis in dimension 3, Theory Appl. Categ. 39 (2023) 735–768, arXiv:1905.05625](https://arxiv.org/abs/1905.05625)
+
+### A mod p homology class is the reduction of an integral class exactly when the integral Bockstein homomorphism sends it to zero
+
+**Remember:** Lift a mod p cycle to an integral chain, take its boundary and divide by p.
+
+*True by definition.* MSC 55U20 (Universal coefficient theorems, Bockstein operator), 55S05. arXiv math.AT. Level 3: graduate.
+
+**Definition.** Fix a prime p. Hₙ(X; G) is the homology of the singular chain groups of X tensored with G. Tensoring them with 0 → ℤ → ℤ → ℤ/p → 0, whose first map is multiplication by p, gives a short exact sequence of chain complexes. The integral Bockstein homomorphism B : Hₙ(X; ℤ/p) → Hₙ₋₁(X; ℤ) is its connecting map. Lift a mod p cycle to an integral chain c; then ∂c is divisible by p, and B sends the class of the cycle to the class of ∂c/p. The Bockstein β : Hₙ(X; ℤ/p) → Hₙ₋₁(X; ℤ/p) is the connecting map of 0 → ℤ/p → ℤ/p² → ℤ/p → 0. It equals B followed by reduction mod p.
+
+**Problem.** The sequence … → Hₙ(X; ℤ) → Hₙ(X; ℤ) → Hₙ(X; ℤ/p) → Hₙ₋₁(X; ℤ) → … is exact, with maps multiplication by p, reduction mod p and B. So a mod p class is the reduction of an integral class exactly when B sends it to 0. The image of B is the set of x in Hₙ₋₁(X; ℤ) with px = 0. Also ββ = 0.
+
+**How the definition helps.** Defining B as a connecting map puts it in a long exact sequence, because every short exact sequence of chain complexes gives one. Tensoring keeps the coefficient sequence exact because singular chain groups are free, which is the condition in the quote. And ββ = 0, because β is B followed by reduction, and reduction followed by B is 0 by exactness (our own account). The work is to compute B in examples. For ℝP² and p = 2, the 2-cell is a mod 2 cycle whose integral boundary is twice the 1-cell. So B sends the generator of H₂(ℝP²; ℤ/2) to the generator of H₁(ℝP²; ℤ) ≅ ℤ/2. So that generator is not a reduction, in accord with H₂(ℝP²; ℤ) = 0 (our own).
+
+**Wikipedia:** [Bockstein homomorphism](https://en.wikipedia.org/wiki/Bockstein_homomorphism). It says: “To be more precise, C should be a complex of free, or at least torsion-free, abelian groups, and the homology is of the complexes formed by tensor product with C (some flat module condition should enter). The construction of β is by the usual argument (snake lemma).”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### Over a field, the cross product gives H\*(X × Y) as a tensor product when each Hᵏ(Y) has finite dimension
+
+**Remember:** Pull a class back from each factor and take the cup product on X × Y.
+
+*True by definition. Confidence: medium.* MSC 55U25 (Homology of a product, Künneth formula), 55N45. arXiv math.AT. Level 3: graduate.
+
+**Definition.** Let F be a field, and let p and q be the projections of X × Y to X and to Y. The cross product of cohomology classes a on X and b on Y is a × b = p<sup>\*</sup>(a) ⌣ q<sup>\*</sup>(b). Here ⌣ is the cup product, and p<sup>\*</sup> and q<sup>\*</sup> are the induced maps. The cross product is bilinear, so it gives a map H<sup>\*</sup>(X; F) ⊗ H<sup>\*</sup>(Y; F) → H<sup>\*</sup>(X × Y; F). The tensor product is a graded ring with (a ⊗ b)(c ⊗ d) = (−1)<sup>jk</sup> ac ⊗ bd for b of degree j and c of degree k.
+
+**Problem.** Let X and Y be CW complexes, spaces built by gluing cells, such that Hᵏ(Y; F) has finite dimension for every k. Then the cross product is an isomorphism of graded rings H<sup>\*</sup>(X; F) ⊗ H<sup>\*</sup>(Y; F) ≅ H<sup>\*</sup>(X × Y; F). The condition is needed: for infinite discrete X and Y, H⁰(X × Y; F) holds all F-valued functions on X × Y, and finite sums of products a(x)b(y) do not give them all. In homology over F no condition is needed.
+
+**How the definition helps.** The definition by pullbacks makes the cross product a ring homomorphism at once: p<sup>\*</sup> and q<sup>\*</sup> are ring homomorphisms, and the sign (−1)<sup>jk</sup> comes from moving b past c. So the proof only has to show a bijection. Fix Y and compare two functors of X: H<sup>\*</sup>(X; F) ⊗ H<sup>\*</sup>(Y; F) and H<sup>\*</sup>(X × Y; F). Both satisfy the axioms of a cohomology theory. The first keeps exact sequences because tensoring over a field is exact. It turns disjoint unions into products because each Hᵏ(Y; F) has finite dimension. The cross product is a natural map between them and an isomorphism when X is a point, so it is an isomorphism for every CW complex X (our own account of Hatcher's proof of Theorem 3.15). The quote puts the condition on X; swapping the factors gives the same theorem.
+
+**Wikipedia:** [Cohomology](https://en.wikipedia.org/wiki/Cohomology), [Künneth theorem](https://en.wikipedia.org/wiki/K%C3%BCnneth_theorem). It says: “More generally, let R be a commutative ring, and let X and Y be any topological spaces such that H<sup>\*</sup>(X,R) is a finitely generated free R-module in each degree. (No assumption is needed on Y.) Then the Künneth formula gives that the cohomology ring of the product space X × Y is a tensor product of R-algebras”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### The singular chains of X × Y are chain homotopy equivalent to the tensor product of the singular chains
+
+**Remember:** Chains on a product are the tensor product of chains, up to a natural chain homotopy, because products of simplices are contractible.
+
+*True by definition.* MSC 55U25 (Homology of a product, Künneth formula), 55U15, 55N10. arXiv math.AT, math.KT. Level 3: graduate.
+
+**Definition.** A chain complex is a sequence of abelian groups Cₙ with maps ∂ : Cₙ → Cₙ₋₁ such that ∂∂ = 0. The singular chain complex C(X) has in degree n the free abelian group on the continuous maps Δⁿ → X. The tensor product C(X) ⊗ C(Y) has in degree n the direct sum of the groups C<sub>p</sub>(X) ⊗ C<sub>q</sub>(Y) with p + q = n, and ∂(a ⊗ b) = ∂a ⊗ b + (−1)<sup>p</sup> a ⊗ ∂b for a of degree p. Two chain maps f and g are chain homotopic if f − g = ∂h + h∂ for maps h that raise degree by 1.
+
+**Problem.** For all spaces X and Y there are chain maps C(X × Y) → C(X) ⊗ C(Y) and back, natural in X and Y, whose two composites are chain homotopic to the identity maps. So Hₙ(X × Y) is the homology of the tensor product complex, which algebra computes from the homology of X and of Y. For example H₃(ℝP² × ℝP²; ℤ) ≅ ℤ/2, although ℝP² has no homology above degree 1.
+
+**How the definition helps.** The method of acyclic models gives the maps without a formula. Both functors are free on models. A basis element of Cₙ(X × Y) is the image of the diagonal Δⁿ → Δⁿ × Δⁿ under a pair of maps. A basis element of C<sub>p</sub>(X) ⊗ C<sub>q</sub>(Y) is the image of the identity maps of Δ<sup>p</sup> and Δ<sup>q</sup>. On the models both complexes have zero homology in positive degrees, because Δ<sup>p</sup>, Δ<sup>q</sup> and Δ<sup>p</sup> × Δ<sup>q</sup> are contractible. So one builds the maps and the chain homotopies one degree at a time, from (x, y) ↦ x ⊗ y. Each step fills a cycle on a model, and naturality carries the choice to all spaces (our own account). The work is the acyclic models theorem and the algebraic Künneth theorem for free complexes. In the example ℤ/2 is Tor(H₁(ℝP²), H₁(ℝP²)), the torsion product of two copies of ℤ/2.
+
+**Wikipedia:** [Eilenberg–Zilber theorem](https://en.wikipedia.org/wiki/Eilenberg%E2%80%93Zilber_theorem), [Künneth theorem](https://en.wikipedia.org/wiki/K%C3%BCnneth_theorem). It says: “Then the theorem says that we have chain maps F: C<sub>\*</sub>(X × Y) → C<sub>\*</sub>(X) ⊗ C<sub>\*</sub>(Y), G: C<sub>\*</sub>(X) ⊗ C<sub>\*</sub>(Y) → C<sub>\*</sub>(X × Y) such that FG is the identity and GF is chain-homotopic to the identity. Moreover, the maps are natural in X and Y.”
+
+**Sources:**
+
+- [S. Eilenberg and J. A. Zilber, On products of complexes, American Journal of Mathematics 75 (1953)](https://doi.org/10.2307/2372629)
+- [S. Eilenberg and S. MacLane, Acyclic models, American Journal of Mathematics 75 (1953)](https://doi.org/10.2307/2372628)
 
 ### Defining homotopy limits as derived functors makes them homotopy invariant
 
@@ -140529,6 +144441,24 @@ a parallelogram.”
 **Sources:**
 
 - [J. Peter May et al., Equivariant Homotopy and Cohomology Theory, CBMS Regional Conference Series in Mathematics 91, AMS (1996)](https://doi.org/10.1090/cbms/091)
+
+### On the classifying space of a finite group, lower shriek is group homology, lower star is group cohomology, and the map between them is the norm
+
+**Remember:** A sheaf on BG is an object with a G-action; lower shriek takes coinvariants (homology), lower star takes invariants (cohomology), and the norm map compares them.
+
+*True by definition. Confidence: medium.* MSC 55N91 (Equivariant homology and cohomology in algebraic topology), 20J06, 18N60. arXiv math.AT, math.CT. Level 4: research.
+
+**Definition.** Let V be a presentable stable ∞-category with a tensor product, such as the derived category D(ℤ) of abelian groups; an ∞-category is a category whose maps between two objects form a space. The notes define a six-functor formalism on anima (spaces up to homotopy) by D(X) = Fun(X, V), the families of objects of V parametrized by X. Every map f has a lower shriek, the left adjoint of f<sup>\*</sup>. So f<sup>!</sup> = f<sup>\*</sup>: every map is cohomologically étale, and the dualizing object is the unit. For a finite group G, the classifying space BG is the quotient of a point by G. D(BG) is the objects of V with a G-action; for V = D(ℤ) it is the derived category of G-modules.
+
+**Problem.** Let f: BG → ∗. Then f<sub>!</sub> is group homology and f<sub>\*</sub> is group cohomology. There is a natural map f<sub>!</sub> → f<sub>\*</sub>, and it is the norm map; in degree 0 it sends m to the sum of gm over g in G. If the order of G is invertible in the endomorphisms of the unit of V, the norm map is an isomorphism, so f is cohomologically proper: f<sub>!</sub> = f<sub>\*</sub>. The notes state this without proof.
+
+**How the definition helps.** The two adjoints of f<sup>\*</sup> are, by definition, derived coinvariants and derived invariants. The diagonal of BG → ∗ has the finite set G as fibre. A finite covering is cohomologically proper when V is stable, because finite sums are finite products. By Lecture VI, a map with cohomologically proper diagonal has a natural map f<sub>!</sub> → f<sub>\*</sub>, an isomorphism exactly when the map is cohomologically proper. Smallest case: G of order 2 acting trivially on ℤ. The norm ℤ → ℤ is multiplication by 2, so f is not cohomologically proper for V = D(ℤ); it is for V = D(ℚ) (our own example). A group acting on a space gives equivariant sheaves on the quotient stack in the same way (our own gloss). The work is the formalism on anima.
+
+**Paper or page:** [P. Scholze, Six-Functor Formalisms (lecture notes, October 2025)](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf). It says: “In particular, for a finite group G and f: BG→∗, one has an identification between D(BG) and G-equivariant objects in D (in practice, this is the derived category of G-representations), and f<sub>!</sub> is G-homology, f<sub>\*</sub> is G-cohomology, and f<sub>!</sub>→f<sub>\*</sub> yields the norm map from G-homology to G-cohomology.”
+
+**Sources:**
+
+- [P. Scholze, Six-Functor Formalisms, lecture notes for a course in Winter 2022/23, updated October 2025](https://people.mpim-bonn.mpg.de/scholze/SixFunctors.pdf)
 
 ### The GKM condition turns equivariant cohomology into polynomials on a graph
 
@@ -142999,6 +146929,78 @@ a parallelogram.”
 
 **Sources:** none listed.
 
+### A covering is normal exactly when its subgroup of the fundamental group is a normal subgroup
+
+**Remember:** A deck transformation is a homeomorphism d of E with p ∘ d = p, and the covering is normal when these maps carry any point of a fibre to any other.
+
+*True by definition.* MSC 57M10 (Covering spaces and low-dimensional topology), 20F34. arXiv math.AT, math.GR. Level 2: later undergraduate.
+
+**Definition.** A covering map p : E → X is a continuous map such that each point of X has an open neighbourhood whose preimage is a union of disjoint open sets, each mapped homeomorphically onto it. A deck transformation of p is a homeomorphism d : E → E with p ∘ d = p. The deck transformations form a group. The covering is normal (or regular, or Galois) if, for each x in X and any two points e and e′ over x, some deck transformation sends e to e′.
+
+**Problem.** Let X be path-connected and locally path-connected: each point has arbitrarily small path-connected open neighbourhoods. Let p : E → X be a covering map with E path-connected and e₀ over x₀. Let H be the image of π₁(E, e₀) in the fundamental group π₁(X, x₀), the group of loops up to deformation. Then p is normal exactly when H is a normal subgroup. In that case the deck group is isomorphic to π₁(X, x₀)/H. So every such covering with two sheets is normal. The figure eight, two circles joined at a point, has coverings with three sheets that are not normal.
+
+**How the definition helps.** A deck transformation that sends e₀ to e₁ is a lift of p through p that has an inverse. By the lifting criterion, a test for lifts in terms of π₁, it exists exactly when the image of π₁(E, e₀) equals the image of π₁(E, e₁). That image is g⁻¹Hg, where g is the class of the image of a path from e₀ to e₁. Every g arises in this way. So deck transformations join all points over x₀ exactly when H is normal. Other fibres follow by lifting paths (our own account). The work is the lifting criterion, which needs local path-connectedness. The quote leaves that condition out.
+
+**Wikipedia:** [Covering space](https://en.wikipedia.org/wiki/Covering_space). It says: “Let H = p<sub>\#</sub>(π₁(E)) be a subgroup of π₁(X), then p is a normal covering iff H is a normal subgroup of π₁(X). If p: E → X is a normal covering and H = p<sub>\#</sub>(π₁(E)), then Deck(p) ≅ π₁(X)/H.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### A covering map lifts homotopies, so it is injective on fundamental groups
+
+**Remember:** Over a small open set U of the base, the map is the projection of a stack of disjoint copies of U.
+
+*True by definition.* MSC 57M10 (Covering spaces and low-dimensional topology), 55Q05. arXiv math.AT, math.GN. Level 2: later undergraduate.
+
+**Definition.** Let p : E → X be a continuous map. An open set U of X is evenly covered if p⁻¹(U) is a union of disjoint open sets of E, the sheets over U, each of which p maps homeomorphically onto U. The map p is a covering map if every point of X has an evenly covered open neighbourhood. Some books also require p to be onto. An example is the map ℝ → S¹ that sends t to (cos 2πt, sin 2πt).
+
+**Problem.** Let p : E → X be a covering map, let F : Y × \[0, 1\] → X be a homotopy (a continuous map), and let g : Y → E satisfy p(g(y)) = F(y, 0). Then exactly one homotopy G : Y × \[0, 1\] → E satisfies p ∘ G = F and G(y, 0) = g(y). As a result, p induces an injective homomorphism p<sub>\*</sub> : π₁(E, e₀) → π₁(X, p(e₀)) of fundamental groups, the groups of loops up to deformation with fixed ends.
+
+**How the definition helps.** Lifting with Y an interval is what injectivity needs. Let f be a loop at e₀ such that p ∘ f deforms to the constant loop with its ends fixed. Lift this deformation, starting from f. Each end of the loop moves along a path that lies over one point of X. Such a path is constant, because the points over one point form a discrete set. So the lift deforms f to the constant loop (our own account of the proof). The work is the lifting. One cuts Y × \[0, 1\], near each point of Y, into small pieces that map into evenly covered sets, and lifts each piece through one sheet. A local homeomorphism is not enough. The same formula on the half-line (0, ∞) gives one, and the loop that runs once clockwise from p(1/2) has no lift from 1/2: the lift would have to pass through 0 (our own check).
+
+**Wikipedia:** [Covering space](https://en.wikipedia.org/wiki/Covering_space). It says: “If X is a path-connected space and p: E → X a connected covering, then the induced group homomorphism p<sub>\#</sub>: π₁(E) → π₁(X) with p<sub>\#</sub>(\[γ\]) = \[p ∘ γ\], is injective and the subgroup p<sub>\#</sub>(π₁(E)) of π₁(X) consists of the homotopy classes of loops in X, whose lifts are loops in E.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### A free action of a finite group on a Hausdorff space is a covering space action
+
+**Remember:** Each point has an open neighbourhood U that every group element except the identity moves off itself: gU ∩ U is empty.
+
+*True by definition. Confidence: medium.* MSC 57M10 (Covering spaces and low-dimensional topology), 57S30, 54H15. arXiv math.AT, math.GN. Level 2: later undergraduate.
+
+**Definition.** Let a group G act on a space Y by homeomorphisms. The action is a covering space action if each point of Y has an open neighbourhood U with gU ∩ U empty for every g other than the identity. This is Hatcher's name. Many books call it properly discontinuous, but others, like the quote, use that name for a different condition. For such an action, the map from Y onto the orbit space Y/G is a covering map: over the image of U it is the stack of disjoint copies gU.
+
+**Problem.** An action is free if only the identity fixes a point. Every free action of a finite group on a Hausdorff space is a covering space action. For example, x ↦ −x makes the group of order 2 act on the sphere Sⁿ, so Sⁿ → ℝPⁿ is a covering map with two sheets. The orbit space need not be Hausdorff. The action n·(x, y) = (2ⁿx, 2⁻ⁿy) of ℤ on the plane without the origin is a covering space action, and its orbit space is not Hausdorff.
+
+**How the definition helps.** The definition asks for one open set, and a finite group lets one build it. Take y in Y. The points gy are all different, because the action is free. They are finitely many, so the Hausdorff property gives disjoint open sets V<sub>g</sub> with gy in V<sub>g</sub>. Let U be the intersection of the sets g⁻¹V<sub>g</sub>. Then U lies in V<sub>e</sub>, for the identity e, and gU lies in V<sub>g</sub>. So gU misses U when g ≠ e (our own proof). The work is the proof that the orbit map is a covering map. In the example, the set where \|a\|/√2 &lt; \|x\| &lt; √2·\|a\| works for a point (a, b) with a ≠ 0, and likewise when b ≠ 0. Every neighbourhood of (1, 0) holds a point (1, 2⁻ⁿ). It is in the orbit of (2⁻ⁿ, 1), which is near (0, 1). So these two orbits have no disjoint neighbourhoods (our own check).
+
+**Wikipedia:** [Group action](https://en.wikipedia.org/wiki/Group_action). It says: “The action is properly discontinuous if for every compact subset K ⊂ X there are only finitely many g ∈ G such that (g·K) ∩ K ≠ ∅. This is strictly stronger than wandering; for instance the action of ℤ on ℝ²∖{(0,0)} given by n·(x,y) = (2ⁿx, 2⁻ⁿy) is wandering and free but not properly discontinuous.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### A simply connected covering space covers every path-connected covering space of the same base
+
+**Remember:** It is the covering space that is simply connected: path-connected, with every loop shrinking to a point.
+
+*True by definition.* MSC 57M10 (Covering spaces and low-dimensional topology), 55Q05. arXiv math.AT. Level 2: later undergraduate.
+
+**Definition.** A covering map p : E → X is a continuous map such that each point of X has an open neighbourhood whose preimage is a union of disjoint open sets, each mapped homeomorphically onto it. Then E is a covering space of X. A space is simply connected if it is path-connected and every loop in it deforms to a constant loop with its ends fixed. A universal covering space of X is a covering space that is simply connected. An example is ℝ over the circle S¹.
+
+**Problem.** Let X be path-connected and locally path-connected (each point has arbitrarily small path-connected open neighbourhoods). Let p : Z → X be a universal covering space, and let q : E → X be a covering map with E path-connected. Choose z₀ in Z and e₀ in E over the same point of X. Then exactly one map a : Z → E satisfies q ∘ a = p and a(z₀) = e₀, and a is a covering map onto E.
+
+**How the definition helps.** With this definition the theorem is one use of the lifting criterion. It says that a map f from a path-connected, locally path-connected space lifts through q exactly when f sends the fundamental group π₁, the group of loops up to deformation, into the image of π₁(E, e₀). Take f = p. The space Z is locally path-connected because X is, and π₁(Z) is trivial, so the lift a exists. Lifting paths from e₀ shows that a is onto. Over a path-connected open set that p and q both cover evenly, a maps each sheet of p homeomorphically onto a sheet of q, so a is a covering map (our own account). The work is the lifting criterion. The definition does not give existence: the Hawaiian earring, the circles of radius 1/n in the plane that touch at one point, has no simply connected covering space.
+
+**Wikipedia:** [Covering space](https://en.wikipedia.org/wiki/Covering_space). It says: “A universal covering is a simply connected covering. If they exist, they are unique up to isomorphism.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
 ### Closed lifts identify the subgroup of a covering
 
 **Remember:** The loops that return upstairs are the ones from upstairs.
@@ -143083,6 +147085,24 @@ a parallelogram.”
 
 **Sources:** none listed.
 
+### Every map from Sⁿ to the circle with n ≥ 2 lifts to the line, so it is null-homotopic
+
+**Remember:** A map lifts to the covering space exactly when every loop that it makes in the base is the image of a loop in the covering space.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 57M10 (Covering spaces and low-dimensional topology), 55Q05. arXiv math.AT. Level 2: later undergraduate.
+
+**Definition.** A covering map p : E → X is a continuous map such that each point of X has an open neighbourhood whose preimage is a union of disjoint open sets, each mapped homeomorphically onto it. A lift of a map f : Y → X is a map g : Y → E with p ∘ g = f. Choose y₀ in Y and e₀ in E with f(y₀) = p(e₀) = x₀. Let f<sub>\*</sub> and p<sub>\*</sub> be the homomorphisms that f and p induce into the fundamental group π₁(X, x₀), the group of loops at x₀ up to deformation with fixed ends.
+
+**Problem.** Let Y be path-connected and locally path-connected (each point has arbitrarily small path-connected open neighbourhoods). Then f has a lift g with g(y₀) = e₀ exactly when f<sub>\*</sub>(π₁(Y, y₀)) lies in p<sub>\*</sub>(π₁(E, e₀)), and this lift is unique. For n ≥ 2 the sphere Sⁿ meets these conditions and has trivial fundamental group. So every map Sⁿ → S¹ lifts to the covering space ℝ of the circle. Since ℝ is contractible, the map is null-homotopic: it deforms to a constant map.
+
+**How the definition helps.** The proof builds the lift along paths. For y in Y, choose a path a from y₀ to y, lift f ∘ a from e₀, and let g(y) be the end of the lift. A second path b gives the loop a·b⁻¹ at y₀. The two lifts have the same end exactly when the image of this loop under f lifts to a loop at e₀, that is, when its class lies in the image of p<sub>\*</sub>. So the condition makes g(y) independent of the path, and local path-connectedness makes g continuous (our own account). The work is the unique lifting of paths and of their deformations. Local path-connectedness is needed. The Warsaw circle is the graph of sin(1/x) for 0 &lt; x ≤ 1 with its limit segment, closed up by an arc. Its π₁ is trivial, but collapsing the limit segment gives a map onto S¹ with no lift to ℝ (an exercise in Hatcher's section 1.3).
+
+**Wikipedia:** [Homotopy groups of spheres](https://en.wikipedia.org/wiki/Homotopy_groups_of_spheres). It says: “In addition, because S² is simply connected, by the lifting criterion, any map from S² to S¹ can be lifted to a map into the real line and the nullhomotopy descends to the downstairs space (via composition).”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
 ### Pairs with matching images let coverings change base spaces
 
 **Remember:** Keep exactly the sheets lying over the image of each point.
@@ -143114,6 +147134,24 @@ a parallelogram.”
 **nLab:** [universal covering space](https://ncatlab.org/nlab/show/universal+covering+space). It says: “whose points are homotopy classes of paths in X starting at x₀, with the projection X⁽¹⁾ → X projecting to the endpoint of a path.”
 
 **Sources:** none listed.
+
+### The number of sheets of a path-connected covering space equals the index of its subgroup in the fundamental group
+
+**Remember:** Count the points of the covering space that lie over one point of the base.
+
+*True by definition.* MSC 57M10 (Covering spaces and low-dimensional topology), 57M05. arXiv math.AT. Level 2: later undergraduate.
+
+**Definition.** A covering map p : E → X is a continuous map such that each point of X has an open neighbourhood U whose preimage is a union of disjoint open sets, the sheets over U, each mapped homeomorphically onto U. The number of points of the fibre p⁻¹(x), finite or infinite, is the same for all x in U. So it is constant when X is connected, and it is then the number of sheets, or the degree, of the covering.
+
+**Problem.** Let p : E → X be a covering map with E and X path-connected, and let e₀ lie over x₀. Let H be the image of π₁(E, e₀) in the fundamental group π₁(X, x₀), the group of loops at x₀ up to deformation with fixed ends. Then the number of sheets equals the index of H. So a path-connected covering space of a simply connected space has one sheet, and the covering map is a homeomorphism. Since π₁(ℝPⁿ) has order 2 for n ≥ 2, a path-connected covering space of real projective space ℝPⁿ has one or two sheets.
+
+**How the definition helps.** Lifting loops counts the fibre. A loop f at x₀ has exactly one lift that starts at e₀. Its end lies over x₀ and depends only on the class of f, because deformations lift too. Every point e over x₀ is such an end: take the image of a path in E from e₀ to e. Two loops f and f′ give the same end exactly when f followed by the reverse of f′ lifts to a loop at e₀, that is, when \[f\]\[f′\]⁻¹ lies in H. So the points over x₀ match the cosets Hg (our own account of the proof). The work is the unique lifting of paths and of their deformations. In the quote, X<sub>H</sub> is the covering space that belongs to H.
+
+**Wikipedia:** [Covering space](https://en.wikipedia.org/wiki/Covering_space). It says: “For a subgroup H ⊂ π₁(X) with index \[π₁(X):H\] = d, the covering α: X<sub>H</sub> → X has degree d.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
 
 ### Allowing the empty manifold makes it a manifold of every dimension
 
@@ -144535,6 +148573,24 @@ a parallelogram.”
 
 - [Kenneth S. Brown, Cohomology of Groups, Graduate Texts in Mathematics 87, Springer, 1982](https://doi.org/10.1007/978-1-4684-9327-6)
 
+### Monodromy classifies the n-sheeted covering spaces of the circle by the partitions of n
+
+**Remember:** A loop in the base moves a point of the fibre to the end of the lift of the loop that starts at that point.
+
+*True by definition.* MSC 57M10 (Covering spaces and low-dimensional topology), 55R15. arXiv math.AT. Level 3: graduate.
+
+**Definition.** A covering map p : E → X is a continuous map such that each point of X has an open neighbourhood whose preimage is a union of disjoint open sets, each mapped homeomorphically onto it. Paths in X lift uniquely from a given starting point. For e over x₀ and a loop f at x₀, let e·\[f\] be the end of the lift of f that starts at e. It depends only on the class \[f\] in the fundamental group π₁(X, x₀) of loops up to deformation. This right action of π₁(X, x₀) on the fibre p⁻¹(x₀) is the monodromy action.
+
+**Problem.** Let X be path-connected, locally path-connected and semi-locally simply connected: each point x has a neighbourhood U in which every loop at x deforms to a constant loop inside X. Then the covering spaces of X with n points in each fibre, up to homeomorphisms that commute with the maps to X, match the homomorphisms from π₁(X, x₀) to the group Sym(n) of permutations of n things, up to conjugation. For the circle, π₁ is ℤ, so a homomorphism is one permutation, and the classes match the partitions of n. A cycle of length k is the component S¹ → S¹, z ↦ zᵏ.
+
+**How the definition helps.** The definition turns a covering into algebra: a set on which π₁(X, x₀) acts. Numbering the fibre makes the action a homomorphism to Sym(n), with permutations composed from left to right. A new numbering conjugates it. A homeomorphism over X commutes with lifting, so it respects the actions. The work is the converse. Every action comes from a covering space, built from a simply connected covering space of X, which the third condition provides. Every bijection of fibres that respects the actions comes from a homeomorphism; this needs the second condition. The circle example is our own. The quote assumes more: a locally simply connected space.
+
+**Wikipedia:** [Covering space](https://en.wikipedia.org/wiki/Covering_space). It says: “Let X be a connected and locally simply connected space, x ∈ X and G = π₁(X,x) be the fundamental group of X. Since G defines, by lifting of paths and evaluating at the endpoint of the lift, a group action on the fiber of a covering, the functor F: Cov(X) ⟶ G-Set: p ↦ p⁻¹(x) is an equivalence of categories.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
 ### Working with homeomorphisms makes the mapping class group of a ball trivial by coning
 
 **Remember:** Shrink the map toward the centre until nothing of it is left.
@@ -144573,6 +148629,24 @@ a parallelogram.”
 - [B. Mazur, On embeddings of spheres, Bull. AMS 65 (1959) 59–65](https://doi.org/10.1090/S0002-9904-1959-10274-3)
 - [J. W. Alexander, An example of a simply connected surface bounding a region which is not simply connected, PNAS 10 (1924) 8–10](https://doi.org/10.1073/pnas.10.1.8)
 
+### A closed connected n-manifold is orientable exactly when its top integral homology group is ℤ
+
+**Remember:** An orientation chooses a generator of the local homology at each point, and the fundamental class restricts to all the chosen generators.
+
+*True by definition.* MSC 57N65 (Algebraic topology of manifolds), 55M05, 55N10. arXiv math.AT, math.GT. Level 3: graduate.
+
+**Definition.** An n-manifold M is a Hausdorff space in which each point has a neighbourhood homeomorphic to ℝⁿ. It is closed if it is compact. For a point x, the local homology group Hₙ(M, M ∖ x; ℤ) is the homology of the chains of M modulo the chains that miss x, and it is ℤ. A local orientation at x is one of its two generators. An orientation of M is a locally constant choice of local orientations: near each point, they are all images of one class in Hₙ(M, M ∖ B; ℤ) for a small ball B. A fundamental class is a class \[M\] in Hₙ(M; ℤ) whose image in Hₙ(M, M ∖ x; ℤ) is a generator for every x.
+
+**Problem.** Let M be a closed connected n-manifold. If M is orientable, then Hₙ(M; ℤ) ≅ ℤ, and each generator is a fundamental class. If M is not orientable, then Hₙ(M; ℤ) = 0. With coefficients ℤ/2 there is no sign to choose, and Hₙ(M; ℤ/2) ≅ ℤ/2 for every such M. For example ℝPⁿ is orientable exactly when n is odd, so Hₙ(ℝPⁿ; ℤ) = 0 for even n ≥ 2.
+
+**How the definition helps.** The definition uses only homology near a point, so it needs no smooth structure and no triangulation. A fundamental class is by definition a class that restricts to a generator everywhere. The proof is a gluing lemma. For compact K in M, each locally constant choice of elements of Hₙ(M, M ∖ x; ℤ) for x in K comes from exactly one class in Hₙ(M, M ∖ K; ℤ). One proves it for a compact convex set in a chart, then for finite unions with the Mayer–Vietoris sequence, then for every compact K. Take K = M. On connected M such a choice is ± one integer m at every point. If m ≠ 0, dividing by m gives an orientation, so m = 0 when M is not orientable (our own account of Hatcher's proof).
+
+**Wikipedia:** [Fundamental class](https://en.wikipedia.org/wiki/Fundamental_class). It says: “When M is a connected orientable closed manifold of dimension n, the top homology group is infinite cyclic: Hₙ(M;ℤ) ≅ ℤ, and an orientation is a choice of generator, a choice of isomorphism ℤ → Hₙ(M;ℤ). The generator is called the fundamental class.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
 ### Mod 2 orientations give Poincaré duality on every closed manifold
 
 **Remember:** Modulo two, each local homology group has just one generator.
@@ -144608,6 +148682,44 @@ a parallelogram.”
 **Sources:**
 
 - [Allen Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### The signature of a closed oriented 4k-manifold that bounds a compact oriented manifold is zero
+
+**Remember:** Diagonalize the cup product form on the middle real cohomology, and subtract the number of entries −1 from the number of entries +1.
+
+*True by definition.* MSC 57N65 (Algebraic topology of manifolds), 57R75, 55N45. arXiv math.AT, math.GT. Level 3: graduate.
+
+**Definition.** Let M be a closed oriented manifold of dimension 4k: compact, without boundary, with a chosen orientation. The orientation gives a fundamental class \[M\] in H₄ₖ(M; ℝ). The cup product gives a bilinear form on H²ᵏ(M; ℝ): the pair (a, b) goes to the value of a ⌣ b on \[M\]. The form is symmetric, because classes of even degree commute. It is nondegenerate by Poincaré duality. In a suitable basis its matrix is diagonal with r entries 1 and s entries −1. The signature is σ(M) = r − s.
+
+**Problem.** If M is the boundary of a compact oriented (4k + 1)-manifold W, then σ(M) = 0. For ℂP², H²(ℂP²; ℝ) = ℝ and the form is (1) or (−1), so σ(ℂP²) = ±1. So ℂP² is not the boundary of a compact oriented 5-manifold.
+
+**How the definition helps.** With this definition the theorem is linear algebra once duality for W is known. Let L be the image of the restriction H²ᵏ(W; ℝ) → H²ᵏ(M; ℝ). The form is 0 on L. For classes a and b on W, the value of a ⌣ b on \[M\] is its value on the image of \[M\] in the homology of W, and that image is 0 because \[M\] is the boundary of the fundamental class of W. Lefschetz duality for W and the long exact sequence of the pair (W, M) show that L has half the dimension of H²ᵏ(M; ℝ). A nondegenerate symmetric form that is 0 on a subspace of half the dimension has r = s (our own account of the proof). The work is the two duality theorems. Applied to M and N with reversed orientation, this shows that σ is an invariant of oriented cobordism, as Thom proved.
+
+**Wikipedia:** [Signature (topology)](https://en.wikipedia.org/wiki/Signature_%28topology%29). It says: “If M is an oriented boundary, then σ(M)=0. René Thom (1954) showed that the signature of a manifold is a cobordism invariant, and in particular is given by some linear combination of its Pontryagin numbers.”
+
+**Sources:**
+
+- [R. Thom, Quelques propriétés globales des variétés différentiables, Commentarii Mathematici Helvetici 28 (1954) 17–86](https://doi.org/10.1007/BF02566923)
+- [J. W. Milnor and J. D. Stasheff, Characteristic Classes, Annals of Mathematics Studies 76, Princeton University Press, 1974](https://doi.org/10.1515/9781400881826)
+
+### A map out of a CW complex is continuous exactly when it is continuous on each closed cell
+
+**Remember:** Glue discs along their boundary spheres, in order of dimension; a set is closed when it meets each closed cell in a closed set.
+
+*True by definition.* MSC 57Q05 (General topology of complexes), 54B17. arXiv math.AT, math.GN. Level 3: graduate.
+
+**Definition.** A CW complex is a space X built in steps. Start with a discrete set X⁰, the 0-cells. Get the n-skeleton Xⁿ from Xⁿ⁻¹ by gluing copies of the closed disc Dⁿ along maps Sⁿ⁻¹ → Xⁿ⁻¹ of their boundary spheres. Each disc gives a map Φ : Dⁿ → X, its characteristic map, and the image of Φ is a closed cell. The space X is the union of the Xⁿ with the weak topology: a subset is closed exactly when it meets each closed cell in a closed set.
+
+**Problem.** Let X be a CW complex and Y any space. A function f : X → Y is continuous exactly when its restriction to each closed cell is continuous, that is, when f ∘ Φ is continuous for every characteristic map Φ. The same holds for a function X × \[0, 1\] → Y and the maps Φ × id. So one can build maps and homotopies one cell at a time.
+
+**How the definition helps.** The weak topology is the statement. If C is closed in Y, then f⁻¹(C) meets each closed cell in a closed set, so f⁻¹(C) is closed (our own account). The work is elsewhere. One must find cells in the spaces of interest. For homotopies one must show that X × \[0, 1\] has the matching weak topology; this holds because \[0, 1\] is compact and Hausdorff (our own). The Hawaiian earring shows what the weak topology excludes. It is the union of the circles in the plane with centre (1/n, 0) and radius 1/n, for n = 1, 2, …. Give the same set the weak topology of these circles; this is the wedge of the circles. The identity map from the Hawaiian earring to the wedge is continuous on each circle. It is not continuous, because the Hawaiian earring is compact and the wedge is not (our own).
+
+**Wikipedia:** [CW complex](https://en.wikipedia.org/wiki/CW_complex). It says: “(weak topology) A subset of X is closed if and only if it meets each closed cell in a closed set.”
+
+**Sources:**
+
+- [J. H. C. Whitehead, Combinatorial homotopy. I, Bulletin of the American Mathematical Society 55 (1949), 213–245](https://doi.org/10.1090/S0002-9904-1949-09175-9)
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
 
 ### Simple homotopy type separates lens spaces that ordinary homotopy cannot
 
@@ -144757,6 +148869,43 @@ a parallelogram.”
 
 - [Ieke Moerdijk, Orbifolds as Groupoids: an Introduction, Contemp. Math. 310 (2002) 205–222, arXiv:math/0203100](https://arxiv.org/abs/math/0203100)
 - [Ieke Moerdijk, Dorette Pronk, Orbifolds, sheaves and groupoids, K-theory 12 (1997) 3–21](https://doi.org/10.1023/A:1007767628271)
+
+### A characteristic class of positive degree is zero on every trivial vector bundle
+
+**Remember:** A vector bundle is a family of vector spaces that is locally a product; a characteristic class gives each bundle a cohomology class of the base and commutes with pullback.
+
+*True by definition. Confidence: medium.* MSC 57R20 (Characteristic classes and numbers in differential topology), 55R40, 55R25. arXiv math.AT, math.DG. Level 3: graduate.
+
+**Definition.** A real vector bundle of rank k over a space X is a map π : E → X with a k-dimensional real vector space structure on each fibre π⁻¹(x). Every point must have a neighbourhood U and a homeomorphism from π⁻¹(U) to U × ℝᵏ that is linear on each fibre. The bundle is trivial if it is isomorphic to X × ℝᵏ. A map f : Y → X gives the pullback bundle f<sup>\*</sup>E over Y, whose fibre over y is the fibre of E over f(y). A characteristic class c of degree j gives each vector bundle E over each space X a class c(E) in Hʲ(X; A), for a fixed coefficient group A. Isomorphic bundles get the same class, and c(f<sup>\*</sup>E) = f<sup>\*</sup>c(E) for every map f.
+
+**Problem.** Every characteristic class of positive degree is zero on every trivial bundle. So a bundle with a nonzero class of positive degree is not trivial. For example, the first Stiefel–Whitney class of the tautological line bundle over ℝPⁿ, whose fibre over a line is that line, is the nonzero element of H¹(ℝPⁿ; ℤ/2) for n ≥ 1. For n = 1 it is the open Möbius band.
+
+**How the definition helps.** The rule for pullbacks is the whole proof. The trivial bundle X × ℝᵏ is the pullback of the bundle ℝᵏ over a point along the map from X to the point. So its class is the pullback of a class of the point, and the cohomology of a point is zero in positive degrees (our own account). The work is to build a characteristic class that is not zero. The Stiefel–Whitney classes come from the cohomology of the Grassmannian of k-dimensional subspaces of ℝ<sup>∞</sup>, because every bundle of rank k over a paracompact space is pulled back from it. The quote speaks of principal bundles, such as the bundle of frames of E.
+
+**Wikipedia:** [Characteristic class](https://en.wikipedia.org/wiki/Characteristic_class), [Vector bundle](https://en.wikipedia.org/wiki/Vector_bundle). It says: “In other words, a characteristic class associates to each principal G-bundle P → X in b<sub>G</sub>(X) an element c(P) in H\*(X) such that, if f : Y → X is a continuous map, then c(f\*P) = f\*c(P).”
+
+**Sources:**
+
+- [J. W. Milnor and J. D. Stasheff, Characteristic Classes, Annals of Mathematics Studies 76, Princeton University Press, 1974](https://doi.org/10.1515/9781400881826)
+
+### By the splitting principle, an identity between Chern classes holds for all bundles if it holds for sums of line bundles
+
+**Remember:** Pull the bundle back to a space where it splits into line bundles and where the pullback loses no cohomology class.
+
+*True by definition.* MSC 57R20 (Characteristic classes and numbers in differential topology), 55R40. arXiv math.AT, math.AG. Level 3: graduate.
+
+**Definition.** A complex vector bundle E over a paracompact space X has Chern classes c<sub>i</sub>(E) in H<sup>2i</sup>(X; ℤ). They commute with pullback, c₀(E) = 1, c<sub>i</sub>(E) = 0 when i is larger than the rank of E, and the total class c = 1 + c₁ + c₂ + … satisfies c(E ⊕ F) = c(E) ⌣ c(F). A line bundle is a bundle of rank 1. The splitting principle says: for E of rank n there are a space Y and a map p : Y → X such that p<sup>\*</sup> is injective on integral cohomology and p<sup>\*</sup>E is a direct sum of line bundles L₁ ⊕ … ⊕ Lₙ. So c(p<sup>\*</sup>E) is the product of the factors 1 + x<sub>i</sub>, with x<sub>i</sub> = c₁(L<sub>i</sub>).
+
+**Problem.** Suppose that both sides of an identity between Chern classes commute with pullback, and that the identity holds for all direct sums of line bundles. Then it holds for all complex vector bundles over paracompact spaces. For example, for E of rank n and a line bundle L, c₁(E ⊗ L) = c₁(E) + n·c₁(L).
+
+**How the definition helps.** The two properties of p make the reduction formal. Pull both sides of the identity back along p. They become the two sides for p<sup>\*</sup>E, a sum of line bundles, so they are equal in the cohomology of Y. Since p<sup>\*</sup> is injective, they are equal on X. For the example, (L₁ ⊕ … ⊕ Lₙ) ⊗ L is the sum of the bundles L<sub>i</sub> ⊗ L, and c₁(L<sub>i</sub> ⊗ L) = x<sub>i</sub> + c₁(L). By the sum formula, the first Chern class of the sum is x₁ + … + xₙ + n·c₁(L) (our own example). The work is the construction of Y. Take the bundle P(E) of lines in the fibres of E. Over it, the pullback of E has a tautological line subbundle, and the Leray–Hirsch theorem shows that the pullback is injective on cohomology. Repeat with the quotient bundle.
+
+**Wikipedia:** [Splitting principle](https://en.wikipedia.org/wiki/Splitting_principle). It says: “There exists a space Y = Fl(E), called the flag bundle associated to E, and a map p : Y → X such that the induced cohomology homomorphism p\*: H\*(X) → H\*(Y) is injective, and the pullback bundle p\*ξ : p\*E → Y breaks up as a direct sum of line bundles: p\*(E) = L₁ ⊕ L₂ ⊕ ⋯ ⊕ Lₙ.”
+
+**Sources:**
+
+- [R. Bott and L. W. Tu, Differential Forms in Algebraic Topology, Graduate Texts in Mathematics, Springer, 1982](https://doi.org/10.1007/978-1-4757-3951-0)
+- [A. Hatcher, Vector Bundles and K-Theory, book in progress](https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html)
 
 ### Chern–Weil forms make the Chern character multiplicative on tensor products
 
@@ -144974,6 +149123,24 @@ a parallelogram.”
 **Sources:**
 
 - [Milnor, J. W.; Stasheff, J. D. (1974). Characteristic Classes. Annals of Mathematics Studies 76. Princeton University Press.](https://doi.org/10.1515/9781400881826)
+
+### The Whitney sum formula gives the tangent bundle of ℝPⁿ the class (1 + a)ⁿ⁺¹, so it can be trivial only when n + 1 is a power of 2
+
+**Remember:** The classes w<sub>i</sub>(E) in Hⁱ(X; ℤ/2) commute with pullback, and the total class 1 + w₁ + w₂ + … turns a direct sum of bundles into a cup product.
+
+*True by definition. Confidence: medium.* MSC 57R20 (Characteristic classes and numbers in differential topology), 55R40, 57R25. arXiv math.AT, math.DG. Level 3: graduate.
+
+**Definition.** A real vector bundle E over a space X is a family of real vector spaces, one over each point, that is locally a product. Its Stiefel–Whitney classes w<sub>i</sub>(E) lie in Hⁱ(X; ℤ/2), for i ≥ 0. On paracompact spaces four rules determine them. First, w₀(E) = 1, and w<sub>i</sub>(E) = 0 when i is larger than the rank of E. Second, w<sub>i</sub>(f<sup>\*</sup>E) = f<sup>\*</sup>w<sub>i</sub>(E) for the pullback along a map f. Third, the total class w = 1 + w₁ + w₂ + … satisfies the Whitney sum formula w(E ⊕ F) = w(E) ⌣ w(F). Fourth, w₁ of the tautological line bundle over ℝP¹, the open Möbius band, is not zero.
+
+**Problem.** Let a be the nonzero element of H¹(ℝPⁿ; ℤ/2). The total Stiefel–Whitney class of the tangent bundle of ℝPⁿ is (1 + a)ⁿ⁺¹. So if the tangent bundle of ℝPⁿ is trivial, then n + 1 is a power of 2. For example, the total classes for ℝP² and ℝP⁴ are 1 + a + a² and 1 + a + a⁴, so their tangent bundles are not trivial.
+
+**How the definition helps.** The sum formula turns one isomorphism of bundles into a product of classes. The tangent bundle T plus a trivial line bundle is isomorphic to the sum of n + 1 copies of the tautological line bundle L, because a tangent vector at a line ℓ is a linear map from ℓ to its orthogonal complement. The rules give w(L) = 1 + a and w = 1 for a trivial bundle, so w(T) = (1 + a)ⁿ⁺¹. In H<sup>\*</sup>(ℝPⁿ; ℤ/2), the polynomials in a modulo aⁿ⁺¹, this is 1 exactly when the binomial coefficients of n + 1, except the two at the ends, are all even. That holds exactly when n + 1 is a power of 2 (our own account). The work is the existence of the classes and the cohomology ring of ℝPⁿ. The converse fails: by a much deeper theorem, only ℝP¹, ℝP³ and ℝP⁷ have trivial tangent bundles.
+
+**Wikipedia:** [Stiefel–Whitney class](https://en.wikipedia.org/wiki/Stiefel%E2%80%93Whitney_class). It says: “Whitney product formula: w(E⊕F) = w(E) ⌣ w(F), that is, the Whitney class of a direct sum is the cup product of the summands' classes.”
+
+**Sources:**
+
+- [J. W. Milnor and J. D. Stasheff, Characteristic Classes, Annals of Mathematics Studies 76, Princeton University Press, 1974](https://doi.org/10.1515/9781400881826)
 
 ### Thom-class Euler classes make self-intersection numbers equal normal Euler numbers
 
@@ -148833,6 +153000,24 @@ a parallelogram.”
 
 **Sources:** none listed.
 
+### A closed form that is not exact shows that the first de Rham cohomology of the punctured plane is not zero
+
+**Remember:** A form is closed when dω = 0 and exact when ω = dη; de Rham cohomology is the closed forms modulo the exact forms.
+
+*True by definition.* MSC 58A12 (de Rham theory in global analysis), 58A10. arXiv math.DG, math.AT. Level 2: later undergraduate.
+
+**Definition.** Let M be a smooth manifold. The exterior derivative d sends k-forms to (k + 1)-forms, and d ∘ d = 0. A k-form ω is closed if dω = 0. It is exact if ω = dη for some (k − 1)-form η. Every exact form is closed. The k-th de Rham cohomology Hᵏ(M) is the real vector space of closed k-forms modulo the exact k-forms.
+
+**Problem.** On the plane without the origin, the 1-form ω = (x dy − y dx)/(x² + y²) is closed and not exact. So the first de Rham cohomology of the punctured plane is not zero. In fact it has dimension 1, and the class of ω spans it.
+
+**How the definition helps.** The definition turns a fact of calculus into a nonzero class, and one integral proves it. A direct computation gives dω = 0. On the unit circle x = cos t, y = sin t, the form ω is dt, so its integral around the circle is 2π. The integral of an exact form df around a closed curve is 0, by the fundamental theorem of calculus. So ω is not exact (our own account). On the right half-plane, ω is the differential of the polar angle arctan(y/x). But no angle function is continuous on the whole punctured plane. The dimension 1 takes more work: a closed 1-form whose integral around the circle is 0 is exact.
+
+**Wikipedia:** [Closed and exact differential forms](https://en.wikipedia.org/wiki/Closed_and_exact_differential_forms). It says: “A simple example of a form that is closed but not exact is the 1-form dθ given by the derivative of argument on the punctured plane ℝ²∖{0}. … The form dθ generates the de Rham cohomology group H¹<sub>dR</sub>(ℝ²∖{0}) ≅ ℝ, meaning that any closed form ω is the sum of an exact form df and a multiple of dθ”
+
+**Sources:**
+
+- [R. Bott and L. W. Tu, Differential Forms in Algebraic Topology, Graduate Texts in Mathematics, Springer, 1982](https://doi.org/10.1007/978-1-4757-3951-0)
+
 ### A continuous unit normal makes signed surface flux well defined
 
 **Remember:** One continuous normal gives one sign for flux across the whole surface.
@@ -149021,6 +153206,24 @@ a parallelogram.”
 
 **Sources:** none listed.
 
+### A partition of unity makes the Mayer–Vietoris sequence of differential forms exact
+
+**Remember:** Restrict a form to U and to V, then take the difference on U ∩ V: these two maps form a short exact sequence.
+
+*True by definition.* MSC 58A12 (de Rham theory in global analysis), 58A10. arXiv math.DG, math.AT. Level 3: graduate.
+
+**Definition.** Let M be a smooth manifold and U, V open subsets with M = U ∪ V. Write Ωᵏ(W) for the smooth k-forms on W. The Mayer–Vietoris sequence of forms is 0 → Ωᵏ(M) → Ωᵏ(U) ⊕ Ωᵏ(V) → Ωᵏ(U ∩ V) → 0. The first map restricts a form to U and to V. The second map sends (α, β) to β − α on U ∩ V. A sequence is exact if the image of each map is the kernel of the next map. The de Rham cohomology Hᵏ is the closed k-forms (dω = 0) modulo the exact ones (ω = dη).
+
+**Problem.** The sequence of forms is exact for all such U and V. So there is a long exact sequence … → Hᵏ(M) → Hᵏ(U) ⊕ Hᵏ(V) → Hᵏ(U ∩ V) → Hᵏ⁺¹(M) → …. For n ≥ 1 it gives Hᵏ(Sⁿ) ≅ ℝ for k = 0 and k = n, and Hᵏ(Sⁿ) = 0 for all other k.
+
+**How the definition helps.** Only the last map needs an idea, and a partition of unity gives it. Take smooth functions ρ<sub>U</sub> and ρ<sub>V</sub> with ρ<sub>U</sub> + ρ<sub>V</sub> = 1, where ρ<sub>U</sub> is zero outside a closed subset of M that lies in U, and ρ<sub>V</sub> likewise for V. Let ω be a form on U ∩ V. Then ρ<sub>V</sub> ω extends by zero to a form on U, and ρ<sub>U</sub> ω extends by zero to a form on V. The pair (−ρ<sub>V</sub> ω, ρ<sub>U</sub> ω) maps to ω. The rest holds because two forms that agree on U ∩ V glue to a form on M. Homological algebra then gives the long exact sequence. The work is the existence of partitions of unity, which uses that M is Hausdorff and second countable. For Sⁿ, remove each pole in turn. Each piece is diffeomorphic to ℝⁿ, which has the cohomology of a point by the Poincaré lemma. The two pieces meet in a set with the cohomology of Sⁿ⁻¹, so induction on n applies (our own account).
+
+**Wikipedia:** [Mayer–Vietoris sequence](https://en.wikipedia.org/wiki/Mayer%E2%80%93Vietoris_sequence). It says: “Then ρ<sub>V</sub> ω extends by zero to a p-form on U, and ρ<sub>U</sub> ω extends by zero to a p-form on V. … The same computation applied to the short exact sequences of vector spaces of differential forms 0 → Ωⁿ(X) → Ωⁿ(U) ⊕ Ωⁿ(V) → Ωⁿ(U∩V) → 0 yields the Mayer–Vietoris sequence for de Rham cohomology.”
+
+**Sources:**
+
+- [R. Bott and L. W. Tu, Differential Forms in Algebraic Topology, Graduate Texts in Mathematics, Springer, 1982](https://doi.org/10.1007/978-1-4757-3951-0)
+
 ### Closed twists square to zero
 
 **Remember:** Closedness removes the derivative of the twist, and odd degree removes its square.
@@ -149052,6 +153255,24 @@ a parallelogram.”
 **nLab:** [equivariant de Rham cohomology](https://ncatlab.org/nlab/show/equivariant+de+Rham+cohomology). It says: “Equip this graded vector space Ω•(G, 𝔥∗\[1\])ᴳ with a differential d by”
 
 **Sources:** none listed.
+
+### Smoothly homotopic maps induce the same map on de Rham cohomology
+
+**Remember:** The pullback feeds a form the images of tangent vectors; it commutes with d, so it acts on closed forms modulo exact forms.
+
+*True by definition.* MSC 58A12 (de Rham theory in global analysis), 58A10. arXiv math.DG, math.AT. Level 3: graduate.
+
+**Definition.** Let f : M → N be a smooth map of smooth manifolds and ω a k-form on N. The pullback f<sup>\*</sup>ω is the k-form on M whose value on tangent vectors v₁, …, vₖ at a point p is the value of ω on their images under the derivative of f at p. Pullback commutes with the exterior derivative: f<sup>\*</sup>(dω) = d(f<sup>\*</sup>ω). So it sends closed forms (dω = 0) to closed forms and exact forms (ω = dη) to exact forms. Thus it gives a linear map f<sup>\*</sup> : Hᵏ(N) → Hᵏ(M) on de Rham cohomology, the closed k-forms modulo the exact ones.
+
+**Problem.** Let f, g : M → N be smoothly homotopic: there is a smooth map H : M × \[0, 1\] → N with H(x, 0) = f(x) and H(x, 1) = g(x). Then f<sup>\*</sup> = g<sup>\*</sup> on de Rham cohomology. So smoothly homotopy equivalent manifolds have isomorphic de Rham cohomology. For example, Hᵏ(ℝⁿ ∖ {0}) ≅ Hᵏ(Sⁿ⁻¹), and ℝⁿ has the de Rham cohomology of a point.
+
+**How the definition helps.** Since pullback commutes with d, it is enough to find linear maps K from k-forms on N to (k − 1)-forms on M with g<sup>\*</sup>ω − f<sup>\*</sup>ω = dKω + Kdω. Then for a closed form ω the difference g<sup>\*</sup>ω − f<sup>\*</sup>ω is d(Kω), which is exact. To get Kω, pull ω back along H, insert the vector field ∂/∂t in the first slot, and integrate in t from 0 to 1. The work is the proof of the formula for K, by the fundamental theorem of calculus in t (our own account; the quote only names the method). For ℝⁿ ∖ {0}, the inclusion of the unit sphere and the map x ↦ x/\|x\| are inverse to each other up to the smooth homotopy (x, t) ↦ tx + (1 − t)x/\|x\| (our own).
+
+**Wikipedia:** [Pullback (differential geometry)](https://en.wikipedia.org/wiki/Pullback_%28differential_geometry%29), [Closed and exact differential forms](https://en.wikipedia.org/wiki/Closed_and_exact_differential_forms). It says: “It is compatible with the exterior derivative d: if α is a differential form on N then φ<sup>\*</sup>(dα) = d(φ<sup>\*</sup>α). … Using contracting homotopies similar to the one used in the proof of the Poincaré lemma, it can be shown that de Rham cohomology is homotopy-invariant.”
+
+**Sources:**
+
+- [R. Bott and L. W. Tu, Differential Forms in Algebraic Topology, Graduate Texts in Mathematics, Springer, 1982](https://doi.org/10.1007/978-1-4757-3951-0)
 
 ### Boundary Hodge spectra pair up
 

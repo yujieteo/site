@@ -599,6 +599,78 @@
 
 **Sources:** none listed.
 
+### A covering is normal exactly when its subgroup of the fundamental group is a normal subgroup
+
+**Remember:** A deck transformation is a homeomorphism d of E with p ∘ d = p, and the covering is normal when these maps carry any point of a fibre to any other.
+
+*True by definition.* MSC 57M10 (Covering spaces and low-dimensional topology), 20F34. arXiv math.AT, math.GR. Level 2: later undergraduate.
+
+**Definition.** A covering map p : E → X is a continuous map such that each point of X has an open neighbourhood whose preimage is a union of disjoint open sets, each mapped homeomorphically onto it. A deck transformation of p is a homeomorphism d : E → E with p ∘ d = p. The deck transformations form a group. The covering is normal (or regular, or Galois) if, for each x in X and any two points e and e′ over x, some deck transformation sends e to e′.
+
+**Problem.** Let X be path-connected and locally path-connected: each point has arbitrarily small path-connected open neighbourhoods. Let p : E → X be a covering map with E path-connected and e₀ over x₀. Let H be the image of π₁(E, e₀) in the fundamental group π₁(X, x₀), the group of loops up to deformation. Then p is normal exactly when H is a normal subgroup. In that case the deck group is isomorphic to π₁(X, x₀)/H. So every such covering with two sheets is normal. The figure eight, two circles joined at a point, has coverings with three sheets that are not normal.
+
+**How the definition helps.** A deck transformation that sends e₀ to e₁ is a lift of p through p that has an inverse. By the lifting criterion, a test for lifts in terms of π₁, it exists exactly when the image of π₁(E, e₀) equals the image of π₁(E, e₁). That image is g⁻¹Hg, where g is the class of the image of a path from e₀ to e₁. Every g arises in this way. So deck transformations join all points over x₀ exactly when H is normal. Other fibres follow by lifting paths (our own account). The work is the lifting criterion, which needs local path-connectedness. The quote leaves that condition out.
+
+**Wikipedia:** [Covering space](https://en.wikipedia.org/wiki/Covering_space). It says: “Let H = p<sub>\#</sub>(π₁(E)) be a subgroup of π₁(X), then p is a normal covering iff H is a normal subgroup of π₁(X). If p: E → X is a normal covering and H = p<sub>\#</sub>(π₁(E)), then Deck(p) ≅ π₁(X)/H.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### A covering map lifts homotopies, so it is injective on fundamental groups
+
+**Remember:** Over a small open set U of the base, the map is the projection of a stack of disjoint copies of U.
+
+*True by definition.* MSC 57M10 (Covering spaces and low-dimensional topology), 55Q05. arXiv math.AT, math.GN. Level 2: later undergraduate.
+
+**Definition.** Let p : E → X be a continuous map. An open set U of X is evenly covered if p⁻¹(U) is a union of disjoint open sets of E, the sheets over U, each of which p maps homeomorphically onto U. The map p is a covering map if every point of X has an evenly covered open neighbourhood. Some books also require p to be onto. An example is the map ℝ → S¹ that sends t to (cos 2πt, sin 2πt).
+
+**Problem.** Let p : E → X be a covering map, let F : Y × \[0, 1\] → X be a homotopy (a continuous map), and let g : Y → E satisfy p(g(y)) = F(y, 0). Then exactly one homotopy G : Y × \[0, 1\] → E satisfies p ∘ G = F and G(y, 0) = g(y). As a result, p induces an injective homomorphism p<sub>\*</sub> : π₁(E, e₀) → π₁(X, p(e₀)) of fundamental groups, the groups of loops up to deformation with fixed ends.
+
+**How the definition helps.** Lifting with Y an interval is what injectivity needs. Let f be a loop at e₀ such that p ∘ f deforms to the constant loop with its ends fixed. Lift this deformation, starting from f. Each end of the loop moves along a path that lies over one point of X. Such a path is constant, because the points over one point form a discrete set. So the lift deforms f to the constant loop (our own account of the proof). The work is the lifting. One cuts Y × \[0, 1\], near each point of Y, into small pieces that map into evenly covered sets, and lifts each piece through one sheet. A local homeomorphism is not enough. The same formula on the half-line (0, ∞) gives one, and the loop that runs once clockwise from p(1/2) has no lift from 1/2: the lift would have to pass through 0 (our own check).
+
+**Wikipedia:** [Covering space](https://en.wikipedia.org/wiki/Covering_space). It says: “If X is a path-connected space and p: E → X a connected covering, then the induced group homomorphism p<sub>\#</sub>: π₁(E) → π₁(X) with p<sub>\#</sub>(\[γ\]) = \[p ∘ γ\], is injective and the subgroup p<sub>\#</sub>(π₁(E)) of π₁(X) consists of the homotopy classes of loops in X, whose lifts are loops in E.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### A free action of a finite group on a Hausdorff space is a covering space action
+
+**Remember:** Each point has an open neighbourhood U that every group element except the identity moves off itself: gU ∩ U is empty.
+
+*True by definition. Confidence: medium.* MSC 57M10 (Covering spaces and low-dimensional topology), 57S30, 54H15. arXiv math.AT, math.GN. Level 2: later undergraduate.
+
+**Definition.** Let a group G act on a space Y by homeomorphisms. The action is a covering space action if each point of Y has an open neighbourhood U with gU ∩ U empty for every g other than the identity. This is Hatcher's name. Many books call it properly discontinuous, but others, like the quote, use that name for a different condition. For such an action, the map from Y onto the orbit space Y/G is a covering map: over the image of U it is the stack of disjoint copies gU.
+
+**Problem.** An action is free if only the identity fixes a point. Every free action of a finite group on a Hausdorff space is a covering space action. For example, x ↦ −x makes the group of order 2 act on the sphere Sⁿ, so Sⁿ → ℝPⁿ is a covering map with two sheets. The orbit space need not be Hausdorff. The action n·(x, y) = (2ⁿx, 2⁻ⁿy) of ℤ on the plane without the origin is a covering space action, and its orbit space is not Hausdorff.
+
+**How the definition helps.** The definition asks for one open set, and a finite group lets one build it. Take y in Y. The points gy are all different, because the action is free. They are finitely many, so the Hausdorff property gives disjoint open sets V<sub>g</sub> with gy in V<sub>g</sub>. Let U be the intersection of the sets g⁻¹V<sub>g</sub>. Then U lies in V<sub>e</sub>, for the identity e, and gU lies in V<sub>g</sub>. So gU misses U when g ≠ e (our own proof). The work is the proof that the orbit map is a covering map. In the example, the set where \|a\|/√2 &lt; \|x\| &lt; √2·\|a\| works for a point (a, b) with a ≠ 0, and likewise when b ≠ 0. Every neighbourhood of (1, 0) holds a point (1, 2⁻ⁿ). It is in the orbit of (2⁻ⁿ, 1), which is near (0, 1). So these two orbits have no disjoint neighbourhoods (our own check).
+
+**Wikipedia:** [Group action](https://en.wikipedia.org/wiki/Group_action). It says: “The action is properly discontinuous if for every compact subset K ⊂ X there are only finitely many g ∈ G such that (g·K) ∩ K ≠ ∅. This is strictly stronger than wandering; for instance the action of ℤ on ℝ²∖{(0,0)} given by n·(x,y) = (2ⁿx, 2⁻ⁿy) is wandering and free but not properly discontinuous.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### A simply connected covering space covers every path-connected covering space of the same base
+
+**Remember:** It is the covering space that is simply connected: path-connected, with every loop shrinking to a point.
+
+*True by definition.* MSC 57M10 (Covering spaces and low-dimensional topology), 55Q05. arXiv math.AT. Level 2: later undergraduate.
+
+**Definition.** A covering map p : E → X is a continuous map such that each point of X has an open neighbourhood whose preimage is a union of disjoint open sets, each mapped homeomorphically onto it. Then E is a covering space of X. A space is simply connected if it is path-connected and every loop in it deforms to a constant loop with its ends fixed. A universal covering space of X is a covering space that is simply connected. An example is ℝ over the circle S¹.
+
+**Problem.** Let X be path-connected and locally path-connected (each point has arbitrarily small path-connected open neighbourhoods). Let p : Z → X be a universal covering space, and let q : E → X be a covering map with E path-connected. Choose z₀ in Z and e₀ in E over the same point of X. Then exactly one map a : Z → E satisfies q ∘ a = p and a(z₀) = e₀, and a is a covering map onto E.
+
+**How the definition helps.** With this definition the theorem is one use of the lifting criterion. It says that a map f from a path-connected, locally path-connected space lifts through q exactly when f sends the fundamental group π₁, the group of loops up to deformation, into the image of π₁(E, e₀). Take f = p. The space Z is locally path-connected because X is, and π₁(Z) is trivial, so the lift a exists. Lifting paths from e₀ shows that a is onto. Over a path-connected open set that p and q both cover evenly, a maps each sheet of p homeomorphically onto a sheet of q, so a is a covering map (our own account). The work is the lifting criterion. The definition does not give existence: the Hawaiian earring, the circles of radius 1/n in the plane that touch at one point, has no simply connected covering space.
+
+**Wikipedia:** [Covering space](https://en.wikipedia.org/wiki/Covering_space). It says: “A universal covering is a simply connected covering. If they exist, they are unique up to isomorphism.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
 ### Closed lifts identify the subgroup of a covering
 
 **Remember:** The loops that return upstairs are the ones from upstairs.
@@ -683,6 +755,24 @@
 
 **Sources:** none listed.
 
+### Every map from Sⁿ to the circle with n ≥ 2 lifts to the line, so it is null-homotopic
+
+**Remember:** A map lifts to the covering space exactly when every loop that it makes in the base is the image of a loop in the covering space.
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 57M10 (Covering spaces and low-dimensional topology), 55Q05. arXiv math.AT. Level 2: later undergraduate.
+
+**Definition.** A covering map p : E → X is a continuous map such that each point of X has an open neighbourhood whose preimage is a union of disjoint open sets, each mapped homeomorphically onto it. A lift of a map f : Y → X is a map g : Y → E with p ∘ g = f. Choose y₀ in Y and e₀ in E with f(y₀) = p(e₀) = x₀. Let f<sub>\*</sub> and p<sub>\*</sub> be the homomorphisms that f and p induce into the fundamental group π₁(X, x₀), the group of loops at x₀ up to deformation with fixed ends.
+
+**Problem.** Let Y be path-connected and locally path-connected (each point has arbitrarily small path-connected open neighbourhoods). Then f has a lift g with g(y₀) = e₀ exactly when f<sub>\*</sub>(π₁(Y, y₀)) lies in p<sub>\*</sub>(π₁(E, e₀)), and this lift is unique. For n ≥ 2 the sphere Sⁿ meets these conditions and has trivial fundamental group. So every map Sⁿ → S¹ lifts to the covering space ℝ of the circle. Since ℝ is contractible, the map is null-homotopic: it deforms to a constant map.
+
+**How the definition helps.** The proof builds the lift along paths. For y in Y, choose a path a from y₀ to y, lift f ∘ a from e₀, and let g(y) be the end of the lift. A second path b gives the loop a·b⁻¹ at y₀. The two lifts have the same end exactly when the image of this loop under f lifts to a loop at e₀, that is, when its class lies in the image of p<sub>\*</sub>. So the condition makes g(y) independent of the path, and local path-connectedness makes g continuous (our own account). The work is the unique lifting of paths and of their deformations. Local path-connectedness is needed. The Warsaw circle is the graph of sin(1/x) for 0 &lt; x ≤ 1 with its limit segment, closed up by an arc. Its π₁ is trivial, but collapsing the limit segment gives a map onto S¹ with no lift to ℝ (an exercise in Hatcher's section 1.3).
+
+**Wikipedia:** [Homotopy groups of spheres](https://en.wikipedia.org/wiki/Homotopy_groups_of_spheres). It says: “In addition, because S² is simply connected, by the lifting criterion, any map from S² to S¹ can be lifted to a map into the real line and the nullhomotopy descends to the downstairs space (via composition).”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
 ### Pairs with matching images let coverings change base spaces
 
 **Remember:** Keep exactly the sheets lying over the image of each point.
@@ -714,6 +804,24 @@
 **nLab:** [universal covering space](https://ncatlab.org/nlab/show/universal+covering+space). It says: “whose points are homotopy classes of paths in X starting at x₀, with the projection X⁽¹⁾ → X projecting to the endpoint of a path.”
 
 **Sources:** none listed.
+
+### The number of sheets of a path-connected covering space equals the index of its subgroup in the fundamental group
+
+**Remember:** Count the points of the covering space that lie over one point of the base.
+
+*True by definition.* MSC 57M10 (Covering spaces and low-dimensional topology), 57M05. arXiv math.AT. Level 2: later undergraduate.
+
+**Definition.** A covering map p : E → X is a continuous map such that each point of X has an open neighbourhood U whose preimage is a union of disjoint open sets, the sheets over U, each mapped homeomorphically onto U. The number of points of the fibre p⁻¹(x), finite or infinite, is the same for all x in U. So it is constant when X is connected, and it is then the number of sheets, or the degree, of the covering.
+
+**Problem.** Let p : E → X be a covering map with E and X path-connected, and let e₀ lie over x₀. Let H be the image of π₁(E, e₀) in the fundamental group π₁(X, x₀), the group of loops at x₀ up to deformation with fixed ends. Then the number of sheets equals the index of H. So a path-connected covering space of a simply connected space has one sheet, and the covering map is a homeomorphism. Since π₁(ℝPⁿ) has order 2 for n ≥ 2, a path-connected covering space of real projective space ℝPⁿ has one or two sheets.
+
+**How the definition helps.** Lifting loops counts the fibre. A loop f at x₀ has exactly one lift that starts at e₀. Its end lies over x₀ and depends only on the class of f, because deformations lift too. Every point e over x₀ is such an end: take the image of a path in E from e₀ to e. Two loops f and f′ give the same end exactly when f followed by the reverse of f′ lifts to a loop at e₀, that is, when \[f\]\[f′\]⁻¹ lies in H. So the points over x₀ match the cosets Hg (our own account of the proof). The work is the unique lifting of paths and of their deformations. In the quote, X<sub>H</sub> is the covering space that belongs to H.
+
+**Wikipedia:** [Covering space](https://en.wikipedia.org/wiki/Covering_space). It says: “For a subgroup H ⊂ π₁(X) with index \[π₁(X):H\] = d, the covering α: X<sub>H</sub> → X has degree d.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
 
 ### Allowing the empty manifold makes it a manifold of every dimension
 
@@ -2135,6 +2243,24 @@
 
 - [Kenneth S. Brown, Cohomology of Groups, Graduate Texts in Mathematics 87, Springer, 1982](https://doi.org/10.1007/978-1-4684-9327-6)
 
+### Monodromy classifies the n-sheeted covering spaces of the circle by the partitions of n
+
+**Remember:** A loop in the base moves a point of the fibre to the end of the lift of the loop that starts at that point.
+
+*True by definition.* MSC 57M10 (Covering spaces and low-dimensional topology), 55R15. arXiv math.AT. Level 3: graduate.
+
+**Definition.** A covering map p : E → X is a continuous map such that each point of X has an open neighbourhood whose preimage is a union of disjoint open sets, each mapped homeomorphically onto it. Paths in X lift uniquely from a given starting point. For e over x₀ and a loop f at x₀, let e·\[f\] be the end of the lift of f that starts at e. It depends only on the class \[f\] in the fundamental group π₁(X, x₀) of loops up to deformation. This right action of π₁(X, x₀) on the fibre p⁻¹(x₀) is the monodromy action.
+
+**Problem.** Let X be path-connected, locally path-connected and semi-locally simply connected: each point x has a neighbourhood U in which every loop at x deforms to a constant loop inside X. Then the covering spaces of X with n points in each fibre, up to homeomorphisms that commute with the maps to X, match the homomorphisms from π₁(X, x₀) to the group Sym(n) of permutations of n things, up to conjugation. For the circle, π₁ is ℤ, so a homomorphism is one permutation, and the classes match the partitions of n. A cycle of length k is the component S¹ → S¹, z ↦ zᵏ.
+
+**How the definition helps.** The definition turns a covering into algebra: a set on which π₁(X, x₀) acts. Numbering the fibre makes the action a homomorphism to Sym(n), with permutations composed from left to right. A new numbering conjugates it. A homeomorphism over X commutes with lifting, so it respects the actions. The work is the converse. Every action comes from a covering space, built from a simply connected covering space of X, which the third condition provides. Every bijection of fibres that respects the actions comes from a homeomorphism; this needs the second condition. The circle example is our own. The quote assumes more: a locally simply connected space.
+
+**Wikipedia:** [Covering space](https://en.wikipedia.org/wiki/Covering_space). It says: “Let X be a connected and locally simply connected space, x ∈ X and G = π₁(X,x) be the fundamental group of X. Since G defines, by lifting of paths and evaluating at the endpoint of the lift, a group action on the fiber of a covering, the functor F: Cov(X) ⟶ G-Set: p ↦ p⁻¹(x) is an equivalence of categories.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
 ### Working with homeomorphisms makes the mapping class group of a ball trivial by coning
 
 **Remember:** Shrink the map toward the centre until nothing of it is left.
@@ -2173,6 +2299,24 @@
 - [B. Mazur, On embeddings of spheres, Bull. AMS 65 (1959) 59–65](https://doi.org/10.1090/S0002-9904-1959-10274-3)
 - [J. W. Alexander, An example of a simply connected surface bounding a region which is not simply connected, PNAS 10 (1924) 8–10](https://doi.org/10.1073/pnas.10.1.8)
 
+### A closed connected n-manifold is orientable exactly when its top integral homology group is ℤ
+
+**Remember:** An orientation chooses a generator of the local homology at each point, and the fundamental class restricts to all the chosen generators.
+
+*True by definition.* MSC 57N65 (Algebraic topology of manifolds), 55M05, 55N10. arXiv math.AT, math.GT. Level 3: graduate.
+
+**Definition.** An n-manifold M is a Hausdorff space in which each point has a neighbourhood homeomorphic to ℝⁿ. It is closed if it is compact. For a point x, the local homology group Hₙ(M, M ∖ x; ℤ) is the homology of the chains of M modulo the chains that miss x, and it is ℤ. A local orientation at x is one of its two generators. An orientation of M is a locally constant choice of local orientations: near each point, they are all images of one class in Hₙ(M, M ∖ B; ℤ) for a small ball B. A fundamental class is a class \[M\] in Hₙ(M; ℤ) whose image in Hₙ(M, M ∖ x; ℤ) is a generator for every x.
+
+**Problem.** Let M be a closed connected n-manifold. If M is orientable, then Hₙ(M; ℤ) ≅ ℤ, and each generator is a fundamental class. If M is not orientable, then Hₙ(M; ℤ) = 0. With coefficients ℤ/2 there is no sign to choose, and Hₙ(M; ℤ/2) ≅ ℤ/2 for every such M. For example ℝPⁿ is orientable exactly when n is odd, so Hₙ(ℝPⁿ; ℤ) = 0 for even n ≥ 2.
+
+**How the definition helps.** The definition uses only homology near a point, so it needs no smooth structure and no triangulation. A fundamental class is by definition a class that restricts to a generator everywhere. The proof is a gluing lemma. For compact K in M, each locally constant choice of elements of Hₙ(M, M ∖ x; ℤ) for x in K comes from exactly one class in Hₙ(M, M ∖ K; ℤ). One proves it for a compact convex set in a chart, then for finite unions with the Mayer–Vietoris sequence, then for every compact K. Take K = M. On connected M such a choice is ± one integer m at every point. If m ≠ 0, dividing by m gives an orientation, so m = 0 when M is not orientable (our own account of Hatcher's proof).
+
+**Wikipedia:** [Fundamental class](https://en.wikipedia.org/wiki/Fundamental_class). It says: “When M is a connected orientable closed manifold of dimension n, the top homology group is infinite cyclic: Hₙ(M;ℤ) ≅ ℤ, and an orientation is a choice of generator, a choice of isomorphism ℤ → Hₙ(M;ℤ). The generator is called the fundamental class.”
+
+**Sources:**
+
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
 ### Mod 2 orientations give Poincaré duality on every closed manifold
 
 **Remember:** Modulo two, each local homology group has just one generator.
@@ -2208,6 +2352,44 @@
 **Sources:**
 
 - [Allen Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
+
+### The signature of a closed oriented 4k-manifold that bounds a compact oriented manifold is zero
+
+**Remember:** Diagonalize the cup product form on the middle real cohomology, and subtract the number of entries −1 from the number of entries +1.
+
+*True by definition.* MSC 57N65 (Algebraic topology of manifolds), 57R75, 55N45. arXiv math.AT, math.GT. Level 3: graduate.
+
+**Definition.** Let M be a closed oriented manifold of dimension 4k: compact, without boundary, with a chosen orientation. The orientation gives a fundamental class \[M\] in H₄ₖ(M; ℝ). The cup product gives a bilinear form on H²ᵏ(M; ℝ): the pair (a, b) goes to the value of a ⌣ b on \[M\]. The form is symmetric, because classes of even degree commute. It is nondegenerate by Poincaré duality. In a suitable basis its matrix is diagonal with r entries 1 and s entries −1. The signature is σ(M) = r − s.
+
+**Problem.** If M is the boundary of a compact oriented (4k + 1)-manifold W, then σ(M) = 0. For ℂP², H²(ℂP²; ℝ) = ℝ and the form is (1) or (−1), so σ(ℂP²) = ±1. So ℂP² is not the boundary of a compact oriented 5-manifold.
+
+**How the definition helps.** With this definition the theorem is linear algebra once duality for W is known. Let L be the image of the restriction H²ᵏ(W; ℝ) → H²ᵏ(M; ℝ). The form is 0 on L. For classes a and b on W, the value of a ⌣ b on \[M\] is its value on the image of \[M\] in the homology of W, and that image is 0 because \[M\] is the boundary of the fundamental class of W. Lefschetz duality for W and the long exact sequence of the pair (W, M) show that L has half the dimension of H²ᵏ(M; ℝ). A nondegenerate symmetric form that is 0 on a subspace of half the dimension has r = s (our own account of the proof). The work is the two duality theorems. Applied to M and N with reversed orientation, this shows that σ is an invariant of oriented cobordism, as Thom proved.
+
+**Wikipedia:** [Signature (topology)](https://en.wikipedia.org/wiki/Signature_%28topology%29). It says: “If M is an oriented boundary, then σ(M)=0. René Thom (1954) showed that the signature of a manifold is a cobordism invariant, and in particular is given by some linear combination of its Pontryagin numbers.”
+
+**Sources:**
+
+- [R. Thom, Quelques propriétés globales des variétés différentiables, Commentarii Mathematici Helvetici 28 (1954) 17–86](https://doi.org/10.1007/BF02566923)
+- [J. W. Milnor and J. D. Stasheff, Characteristic Classes, Annals of Mathematics Studies 76, Princeton University Press, 1974](https://doi.org/10.1515/9781400881826)
+
+### A map out of a CW complex is continuous exactly when it is continuous on each closed cell
+
+**Remember:** Glue discs along their boundary spheres, in order of dimension; a set is closed when it meets each closed cell in a closed set.
+
+*True by definition.* MSC 57Q05 (General topology of complexes), 54B17. arXiv math.AT, math.GN. Level 3: graduate.
+
+**Definition.** A CW complex is a space X built in steps. Start with a discrete set X⁰, the 0-cells. Get the n-skeleton Xⁿ from Xⁿ⁻¹ by gluing copies of the closed disc Dⁿ along maps Sⁿ⁻¹ → Xⁿ⁻¹ of their boundary spheres. Each disc gives a map Φ : Dⁿ → X, its characteristic map, and the image of Φ is a closed cell. The space X is the union of the Xⁿ with the weak topology: a subset is closed exactly when it meets each closed cell in a closed set.
+
+**Problem.** Let X be a CW complex and Y any space. A function f : X → Y is continuous exactly when its restriction to each closed cell is continuous, that is, when f ∘ Φ is continuous for every characteristic map Φ. The same holds for a function X × \[0, 1\] → Y and the maps Φ × id. So one can build maps and homotopies one cell at a time.
+
+**How the definition helps.** The weak topology is the statement. If C is closed in Y, then f⁻¹(C) meets each closed cell in a closed set, so f⁻¹(C) is closed (our own account). The work is elsewhere. One must find cells in the spaces of interest. For homotopies one must show that X × \[0, 1\] has the matching weak topology; this holds because \[0, 1\] is compact and Hausdorff (our own). The Hawaiian earring shows what the weak topology excludes. It is the union of the circles in the plane with centre (1/n, 0) and radius 1/n, for n = 1, 2, …. Give the same set the weak topology of these circles; this is the wedge of the circles. The identity map from the Hawaiian earring to the wedge is continuous on each circle. It is not continuous, because the Hawaiian earring is compact and the wedge is not (our own).
+
+**Wikipedia:** [CW complex](https://en.wikipedia.org/wiki/CW_complex). It says: “(weak topology) A subset of X is closed if and only if it meets each closed cell in a closed set.”
+
+**Sources:**
+
+- [J. H. C. Whitehead, Combinatorial homotopy. I, Bulletin of the American Mathematical Society 55 (1949), 213–245](https://doi.org/10.1090/S0002-9904-1949-09175-9)
+- [A. Hatcher, Algebraic Topology, Cambridge University Press, 2002](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html)
 
 ### Simple homotopy type separates lens spaces that ordinary homotopy cannot
 
@@ -2357,6 +2539,43 @@
 
 - [Ieke Moerdijk, Orbifolds as Groupoids: an Introduction, Contemp. Math. 310 (2002) 205–222, arXiv:math/0203100](https://arxiv.org/abs/math/0203100)
 - [Ieke Moerdijk, Dorette Pronk, Orbifolds, sheaves and groupoids, K-theory 12 (1997) 3–21](https://doi.org/10.1023/A:1007767628271)
+
+### A characteristic class of positive degree is zero on every trivial vector bundle
+
+**Remember:** A vector bundle is a family of vector spaces that is locally a product; a characteristic class gives each bundle a cohomology class of the base and commutes with pullback.
+
+*True by definition. Confidence: medium.* MSC 57R20 (Characteristic classes and numbers in differential topology), 55R40, 55R25. arXiv math.AT, math.DG. Level 3: graduate.
+
+**Definition.** A real vector bundle of rank k over a space X is a map π : E → X with a k-dimensional real vector space structure on each fibre π⁻¹(x). Every point must have a neighbourhood U and a homeomorphism from π⁻¹(U) to U × ℝᵏ that is linear on each fibre. The bundle is trivial if it is isomorphic to X × ℝᵏ. A map f : Y → X gives the pullback bundle f<sup>\*</sup>E over Y, whose fibre over y is the fibre of E over f(y). A characteristic class c of degree j gives each vector bundle E over each space X a class c(E) in Hʲ(X; A), for a fixed coefficient group A. Isomorphic bundles get the same class, and c(f<sup>\*</sup>E) = f<sup>\*</sup>c(E) for every map f.
+
+**Problem.** Every characteristic class of positive degree is zero on every trivial bundle. So a bundle with a nonzero class of positive degree is not trivial. For example, the first Stiefel–Whitney class of the tautological line bundle over ℝPⁿ, whose fibre over a line is that line, is the nonzero element of H¹(ℝPⁿ; ℤ/2) for n ≥ 1. For n = 1 it is the open Möbius band.
+
+**How the definition helps.** The rule for pullbacks is the whole proof. The trivial bundle X × ℝᵏ is the pullback of the bundle ℝᵏ over a point along the map from X to the point. So its class is the pullback of a class of the point, and the cohomology of a point is zero in positive degrees (our own account). The work is to build a characteristic class that is not zero. The Stiefel–Whitney classes come from the cohomology of the Grassmannian of k-dimensional subspaces of ℝ<sup>∞</sup>, because every bundle of rank k over a paracompact space is pulled back from it. The quote speaks of principal bundles, such as the bundle of frames of E.
+
+**Wikipedia:** [Characteristic class](https://en.wikipedia.org/wiki/Characteristic_class), [Vector bundle](https://en.wikipedia.org/wiki/Vector_bundle). It says: “In other words, a characteristic class associates to each principal G-bundle P → X in b<sub>G</sub>(X) an element c(P) in H\*(X) such that, if f : Y → X is a continuous map, then c(f\*P) = f\*c(P).”
+
+**Sources:**
+
+- [J. W. Milnor and J. D. Stasheff, Characteristic Classes, Annals of Mathematics Studies 76, Princeton University Press, 1974](https://doi.org/10.1515/9781400881826)
+
+### By the splitting principle, an identity between Chern classes holds for all bundles if it holds for sums of line bundles
+
+**Remember:** Pull the bundle back to a space where it splits into line bundles and where the pullback loses no cohomology class.
+
+*True by definition.* MSC 57R20 (Characteristic classes and numbers in differential topology), 55R40. arXiv math.AT, math.AG. Level 3: graduate.
+
+**Definition.** A complex vector bundle E over a paracompact space X has Chern classes c<sub>i</sub>(E) in H<sup>2i</sup>(X; ℤ). They commute with pullback, c₀(E) = 1, c<sub>i</sub>(E) = 0 when i is larger than the rank of E, and the total class c = 1 + c₁ + c₂ + … satisfies c(E ⊕ F) = c(E) ⌣ c(F). A line bundle is a bundle of rank 1. The splitting principle says: for E of rank n there are a space Y and a map p : Y → X such that p<sup>\*</sup> is injective on integral cohomology and p<sup>\*</sup>E is a direct sum of line bundles L₁ ⊕ … ⊕ Lₙ. So c(p<sup>\*</sup>E) is the product of the factors 1 + x<sub>i</sub>, with x<sub>i</sub> = c₁(L<sub>i</sub>).
+
+**Problem.** Suppose that both sides of an identity between Chern classes commute with pullback, and that the identity holds for all direct sums of line bundles. Then it holds for all complex vector bundles over paracompact spaces. For example, for E of rank n and a line bundle L, c₁(E ⊗ L) = c₁(E) + n·c₁(L).
+
+**How the definition helps.** The two properties of p make the reduction formal. Pull both sides of the identity back along p. They become the two sides for p<sup>\*</sup>E, a sum of line bundles, so they are equal in the cohomology of Y. Since p<sup>\*</sup> is injective, they are equal on X. For the example, (L₁ ⊕ … ⊕ Lₙ) ⊗ L is the sum of the bundles L<sub>i</sub> ⊗ L, and c₁(L<sub>i</sub> ⊗ L) = x<sub>i</sub> + c₁(L). By the sum formula, the first Chern class of the sum is x₁ + … + xₙ + n·c₁(L) (our own example). The work is the construction of Y. Take the bundle P(E) of lines in the fibres of E. Over it, the pullback of E has a tautological line subbundle, and the Leray–Hirsch theorem shows that the pullback is injective on cohomology. Repeat with the quotient bundle.
+
+**Wikipedia:** [Splitting principle](https://en.wikipedia.org/wiki/Splitting_principle). It says: “There exists a space Y = Fl(E), called the flag bundle associated to E, and a map p : Y → X such that the induced cohomology homomorphism p\*: H\*(X) → H\*(Y) is injective, and the pullback bundle p\*ξ : p\*E → Y breaks up as a direct sum of line bundles: p\*(E) = L₁ ⊕ L₂ ⊕ ⋯ ⊕ Lₙ.”
+
+**Sources:**
+
+- [R. Bott and L. W. Tu, Differential Forms in Algebraic Topology, Graduate Texts in Mathematics, Springer, 1982](https://doi.org/10.1007/978-1-4757-3951-0)
+- [A. Hatcher, Vector Bundles and K-Theory, book in progress](https://pi.math.cornell.edu/~hatcher/VBKT/VBpage.html)
 
 ### Chern–Weil forms make the Chern character multiplicative on tensor products
 
@@ -2574,6 +2793,24 @@
 **Sources:**
 
 - [Milnor, J. W.; Stasheff, J. D. (1974). Characteristic Classes. Annals of Mathematics Studies 76. Princeton University Press.](https://doi.org/10.1515/9781400881826)
+
+### The Whitney sum formula gives the tangent bundle of ℝPⁿ the class (1 + a)ⁿ⁺¹, so it can be trivial only when n + 1 is a power of 2
+
+**Remember:** The classes w<sub>i</sub>(E) in Hⁱ(X; ℤ/2) commute with pullback, and the total class 1 + w₁ + w₂ + … turns a direct sum of bundles into a cup product.
+
+*True by definition. Confidence: medium.* MSC 57R20 (Characteristic classes and numbers in differential topology), 55R40, 57R25. arXiv math.AT, math.DG. Level 3: graduate.
+
+**Definition.** A real vector bundle E over a space X is a family of real vector spaces, one over each point, that is locally a product. Its Stiefel–Whitney classes w<sub>i</sub>(E) lie in Hⁱ(X; ℤ/2), for i ≥ 0. On paracompact spaces four rules determine them. First, w₀(E) = 1, and w<sub>i</sub>(E) = 0 when i is larger than the rank of E. Second, w<sub>i</sub>(f<sup>\*</sup>E) = f<sup>\*</sup>w<sub>i</sub>(E) for the pullback along a map f. Third, the total class w = 1 + w₁ + w₂ + … satisfies the Whitney sum formula w(E ⊕ F) = w(E) ⌣ w(F). Fourth, w₁ of the tautological line bundle over ℝP¹, the open Möbius band, is not zero.
+
+**Problem.** Let a be the nonzero element of H¹(ℝPⁿ; ℤ/2). The total Stiefel–Whitney class of the tangent bundle of ℝPⁿ is (1 + a)ⁿ⁺¹. So if the tangent bundle of ℝPⁿ is trivial, then n + 1 is a power of 2. For example, the total classes for ℝP² and ℝP⁴ are 1 + a + a² and 1 + a + a⁴, so their tangent bundles are not trivial.
+
+**How the definition helps.** The sum formula turns one isomorphism of bundles into a product of classes. The tangent bundle T plus a trivial line bundle is isomorphic to the sum of n + 1 copies of the tautological line bundle L, because a tangent vector at a line ℓ is a linear map from ℓ to its orthogonal complement. The rules give w(L) = 1 + a and w = 1 for a trivial bundle, so w(T) = (1 + a)ⁿ⁺¹. In H<sup>\*</sup>(ℝPⁿ; ℤ/2), the polynomials in a modulo aⁿ⁺¹, this is 1 exactly when the binomial coefficients of n + 1, except the two at the ends, are all even. That holds exactly when n + 1 is a power of 2 (our own account). The work is the existence of the classes and the cohomology ring of ℝPⁿ. The converse fails: by a much deeper theorem, only ℝP¹, ℝP³ and ℝP⁷ have trivial tangent bundles.
+
+**Wikipedia:** [Stiefel–Whitney class](https://en.wikipedia.org/wiki/Stiefel%E2%80%93Whitney_class). It says: “Whitney product formula: w(E⊕F) = w(E) ⌣ w(F), that is, the Whitney class of a direct sum is the cup product of the summands' classes.”
+
+**Sources:**
+
+- [J. W. Milnor and J. D. Stasheff, Characteristic Classes, Annals of Mathematics Studies 76, Princeton University Press, 1974](https://doi.org/10.1515/9781400881826)
 
 ### Thom-class Euler classes make self-intersection numbers equal normal Euler numbers
 

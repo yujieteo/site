@@ -10313,6 +10313,25 @@
 - [M. Eichler, Eine Verallgemeinerung der Abelschen Integrale, Math. Z. 67 (1957), 267–298](https://doi.org/10.1007/BF01258863)
 - [G. Shimura, Sur les intégrales attachées aux formes automorphes, J. Math. Soc. Japan 11 (1959), 291–311](https://doi.org/10.2969/jmsj/01140291)
 
+### Cohomology of a coherent F-gauge over ℤₚ is the Bloch–Kato part of Galois cohomology after p is inverted
+
+**Remember:** H¹<sub>f</sub> is the span of the crystalline extensions of ℚₚ by V; with p inverted it is exactly H¹ of the F-gauge on ℤₚ<sup>Syn</sup>.
+
+*True by definition.* MSC 11F80 (Galois representations), 11S25, 14F30. arXiv math.NT, math.AG. Level 4: research.
+
+**Definition.** Let G be the absolute Galois group of ℚₚ and V a continuous representation of G on a finite-dimensional ℚₚ-vector space. The group H¹(G, V) classifies the extensions 0 → V → E → ℚₚ → 0. A representation is crystalline if it meets Fontaine's condition, stated with the period ring B<sub>crys</sub>. The Bloch–Kato Selmer group H¹<sub>f</sub>(G, V) is the subspace of H¹(G, V) spanned by the crystalline extensions E. Also H⁰<sub>f</sub> = H⁰ and Hⁱ<sub>f</sub> = 0 for i ≥ 2. Smallest example: for V = ℚₚ(1), Kummer theory makes H¹(G, V) the p-adic completion of ℚₚ<sup>×</sup> tensored with ℚₚ, of dimension 2. H¹<sub>f</sub> comes from the units ℤₚ<sup>×</sup> and has dimension 1 (classical; also Example 1.3.2 with Proposition 6.7.3).
+
+**Problem.** Let M be a coherent sheaf on ℤₚ<sup>Syn</sup>, the stack of prismatic F-gauges over ℤₚ, and T its étale realization. The comparison map Hⁱ(ℤₚ<sup>Syn</sup>, M)\[1/p\] → Hⁱ(G, T)\[1/p\] is an isomorphism for i = 0. For i = 1 it is injective, with image spanned by the crystalline extensions of ℚₚ by T\[1/p\]. The group H²(ℤₚ<sup>Syn</sup>, M)\[1/p\] is zero. So Hⁱ(ℤₚ<sup>Syn</sup>, M)\[1/p\] is Hⁱ<sub>f</sub>(G, T\[1/p\]) for all i (Proposition 6.7.3).
+
+**How the definition helps.** On the stack, H¹ classifies extensions of F-gauges, so a crystalline extension is one that exists on ℤₚ<sup>Syn</sup>. After p is inverted one may take M reflexive (Proposition 6.7.1). Reflexive F-gauges are the lattices in crystalline representations (Theorem 6.6.13). Full faithfulness gives i = 0 and injectivity for i = 1. The inverse equivalence sends an exact sequence of lattices to one that is exact up to p-power torsion, which gives the image. The vanishing of H² is not formal: it uses the fibre sequence of Corollary 6.5.22, and it fails before p is inverted, since H²(ℤₚ<sup>Syn</sup>, 𝒪{p}) ≠ 0.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “A reformulation of Proposition 6.7.3 is thus that the étale realization functor induces isomorphisms H<sup>i</sup>(ℤₚ<sup>Syn</sup>, M)\[1/p\] ≃ H<sup>i</sup><sub>f</sub>(G<sub>ℚₚ</sub>, T<sub>et</sub>(M))\[1/p\], for all i.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [S. Bloch and K. Kato, L-functions and Tamagawa numbers of motives, in The Grothendieck Festschrift, Progress in Mathematics, Birkhäuser](https://doi.org/10.1007/978-0-8176-4574-8_9)
+
 ### Crystalline periods detect good reduction
 
 **Remember:** At p, crystalline replaces unramified as the test for good reduction.
@@ -10572,6 +10591,25 @@
 
 - [Eisenstein degeneration of Euler systems](https://arxiv.org/abs/2201.02078v2)
 
+### Reflexive F-gauges over the integers of a p-adic field are the lattices in crystalline Galois representations
+
+**Remember:** A reflexive F-gauge is a vector bundle away from the closed locus u = t = 0, extended across it with no new sections, so its F-crystal determines it.
+
+*Makes the theorem clean to state or prove.* MSC 11F80 (Galois representations), 14F30, 14G45. arXiv math.NT, math.AG. Level 4: research.
+
+**Definition.** Let K be a complete discretely valued extension of ℚₚ with perfect residue field, 𝒪<sub>K</sub> its integers, C a completed algebraic closure, and G<sub>K</sub> the Galois group. An F-gauge on 𝒪<sub>K</sub> is a quasi-coherent complex on its syntomification. The prism of 𝒪<sub>C</sub> is a ring A with a Frobenius automorphism φ and an element d with A/d = 𝒪<sub>C</sub>. A perfect F-gauge on 𝒪<sub>C</sub> is a graded perfect complex E over A\[u, t\]/(ut − φ<sup>−1</sup>(d)) with a Frobenius identification of the degree 0 parts of E\[1/u\] and E\[1/t\]. It is reflexive if its restriction to the prismatization is a vector bundle and its Koszul complex for u and t has cohomology in one degree only. An F-gauge on 𝒪<sub>K</sub> is reflexive if its pullback to 𝒪<sub>C</sub> is.
+
+**Problem.** Three categories are equivalent (Theorem 6.6.13): crystalline representations of G<sub>K</sub> on finite free ℤₚ-modules; prismatic F-crystals in vector bundles on 𝒪<sub>K</sub>; reflexive F-gauges on 𝒪<sub>K</sub>. The functors are restriction to the prismatization and then the étale realization. The first equivalence is the theorem of Bhatt and Scholze, and the notes prove the second. Footnote 71 credits the statement to Gee and Scholze, in work with Boxer and Emerton.
+
+**How the definition helps.** Reflexive means that the sheaf has nothing at u = t = 0 beyond what its open part, an F-crystal, forces (Proposition 6.6.3). The loci u ≠ 0 and t ≠ 0 give vector bundles M and N over A that agree once the prism ideal I is inverted. Up to a Frobenius twist, a reflexive E is the Rees module of Filⁱ N = IⁱM ∩ N. This is the largest filtration that the Frobenius of the F-crystal carries into the powers of I. So the F-crystal fixes the filtration, which descends from 𝒪<sub>C</sub> to 𝒪<sub>K</sub>. The work is the theorem of Bhatt and Scholze, and a lemma that base change from 𝒪<sub>C</sub> keeps this largest filtration (Lemma 6.6.10).
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [Prismatic F-crystals and crystalline Galois representations](https://arxiv.org/abs/2106.14735). It says: “We shall explain the relationship between F-gauges over 𝒪<sub>K</sub> and crystalline Galois representations of G<sub>K</sub>: the latter correspond to “reflexive coherent sheaves” on 𝒪<sub>K</sub><sup>Syn</sup> (Theorem 6.6.13).”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [B. Bhatt and P. Scholze, Prismatic F-crystals and crystalline Galois representations, preprint (2021), arXiv:2106.14735](https://arxiv.org/abs/2106.14735)
+
 ### Requiring an étale Frobenius makes φ-modules match Galois representations
 
 **Remember:** Invertible linearized Frobenius excludes multiplication by p.
@@ -10609,6 +10647,25 @@
 
 - [P. Deligne, Formes modulaires et représentations ℓ-adiques, Séminaire Bourbaki vol. 1968/69, Exposés 347–363, Lecture Notes in Mathematics, Springer, 139–172](https://doi.org/10.1007/BFb0058810)
 - [P. Deligne and J.-P. Serre, Formes modulaires de poids 1, Annales scientifiques de l'École normale supérieure 7 (1974), 507–530](https://doi.org/10.24033/asens.1277)
+
+### The Galois representation of a coherent prismatic F-gauge over ℤₚ is crystalline once p is inverted
+
+**Remember:** Étale realization: restrict the F-gauge to a perfectoid ring, invert the prism ideal I, and take the fixed points of Frobenius.
+
+*True by definition.* MSC 11F80 (Galois representations), 14F30, 14G45. arXiv math.NT, math.AG. Level 4: research.
+
+**Definition.** A prismatic F-gauge over ℤₚ is a quasi-coherent complex on ℤₚ<sup>Syn</sup>, the syntomification of Spf ℤₚ. Let G be the absolute Galois group of ℚₚ. The étale realization T<sub>et</sub> sends perfect complexes on ℤₚ<sup>Syn</sup> to bounded complexes of continuous representations of G on finitely generated ℤₚ-modules. First, pull the F-gauge back to a perfectoid ring S, whose prism is a ring A with a Frobenius lift φ and an ideal I such that A/I = S. Second, invert I and complete at p: this gives a perfect complex N with an isomorphism φ<sup>\*</sup>N ≅ N. Third, take the fixed points of Frobenius: by Artin–Schreier theory these are ℤₚ-local systems on Spec S\[1/p\]. Descent from S to ℤₚ gives the action of G.
+
+**Problem.** For every coherent sheaf M on ℤₚ<sup>Syn</sup>, the representation T<sub>et</sub>(M)\[1/p\] of G is crystalline (Corollary 6.7.2). The notes also state, without proof, that T<sub>et</sub> sends the Breuil–Kisin twist 𝒪{1} to the Tate twist ℤₚ(1).
+
+**How the definition helps.** For a Galois representation, crystalline is Fontaine's condition, stated with his period ring. For an F-gauge it only asks for a coherent sheaf on all of ℤₚ<sup>Syn</sup> (our own reading). The proof replaces M by its quotient without p-torsion and then by its reflexive hull (Proposition 6.7.1). This changes M by p-power torsion and by a sheaf that a power of (p, v₁) kills, and the realization with p inverted kills both (Remark 6.3.5, which the notes sketch). A reflexive F-gauge restricts on ℤₚ<sup>Δ</sup> to a prismatic F-crystal in vector bundles. By the theorem of Bhatt and Scholze, the étale realizations of these are the lattices in crystalline representations. That theorem is the work. Smallest example: 𝒪 goes to the trivial representation ℤₚ.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [Prismatic F-crystals and crystalline Galois representations](https://arxiv.org/abs/2106.14735). It says: “For any M ∈ Coh(ℤₚ<sup>Syn</sup>), the G<sub>ℚₚ</sub>-representation T<sub>et</sub>(M)\[1/p\] is crystalline.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
+- [B. Bhatt and P. Scholze, Prismatic F-crystals and crystalline Galois representations, preprint (2021), arXiv:2106.14735](https://arxiv.org/abs/2106.14735)
 
 ### The self-product prism gives a one-line criterion for crystalline lattices
 
@@ -14845,6 +14902,24 @@
 
 - [J.-M. Fontaine, Sur certains types de représentations p-adiques du groupe de Galois d'un corps local; construction d'un anneau de Barsotti–Tate, Annals of Mathematics 115 (1982) 529–577](https://doi.org/10.2307/2007012)
 - [J. T. Tate, p-Divisible groups, in Proceedings of a Conference on Local Fields (Driebergen, 1966), Springer, 1967, 158–183](https://doi.org/10.1007/978-3-642-87942-5_12)
+
+### Syntomic cohomology of an F-gauge over ℤₚ is a Lagrangian half of Galois cohomology for Tate duality
+
+**Remember:** Syntomic cohomology maps to Galois cohomology by the étale realization, and the cone of this map is the ℤₚ-dual of the syntomic cohomology of E<sup>\*</sup>{1}\[2\].
+
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 11S25 (Galois cohomology), 14F30, 11F80. arXiv math.NT, math.AG. Level 4: research.
+
+**Definition.** Let ℤₚ<sup>Syn</sup> be the syntomification of Spf ℤₚ, the stack whose quasi-coherent complexes are the prismatic F-gauges over ℤₚ. The syntomic cohomology of a perfect complex E on it is RΓ(ℤₚ<sup>Syn</sup>, E), the complex of maps from 𝒪 to E. Let G be the absolute Galois group of ℚₚ and T<sub>et</sub>(E) the étale realization of E. Applying T<sub>et</sub> to maps 𝒪 → E gives the comparison map RΓ(ℤₚ<sup>Syn</sup>, E) → RΓ(G, T<sub>et</sub>(E)). Modulo p it inverts a section v₁ of 𝒪{p − 1}/p: the colimit along v₁ of the cohomology of E{i(p − 1)} is RΓ(G, T<sub>et</sub>(E)). This filters Galois cohomology, and step 0 is syntomic cohomology.
+
+**Problem.** For every perfect complex E on ℤₚ<sup>Syn</sup> there is a natural fibre sequence RΓ(ℤₚ<sup>Syn</sup>, E) → RΓ(G, T<sub>et</sub>(E)) → RHom(RΓ(ℤₚ<sup>Syn</sup>, E<sup>\*</sup>{1}\[2\]), ℤₚ) (Corollary 6.5.22). Here E<sup>\*</sup> is the dual of E and {1} the Breuil–Kisin twist. The first map is the comparison map; the second is the dual of the comparison map for E<sup>\*</sup>{1}, with local Tate duality. The notes call this a Lagrangian refinement of Tate duality and sketch the proof.
+
+**How the definition helps.** Modulo p, the graded pieces of the filtration are cohomology on the locus p = v₁ = 0, which has Serre duality in dimension 2. The fundamental class lies in step 1, not step 0. So Tate duality pairs step 0 for E with the quotient by step 0 for E<sup>\*</sup>{1}. The work is the duality on that locus. With p inverted this gives Bloch and Kato's result that H¹<sub>f</sub> of V and of V<sup>\*</sup>(1) annihilate each other exactly (Remark 6.4.9). Smallest example, computed in the notes assuming later facts (Example 1.3.2): for E = 𝒪{1}, in degree 1 the sequence is the p-adic completion of 0 → ℤₚ<sup>×</sup> → ℚₚ<sup>×</sup> → ℤ → 0, with the valuation as last map.
+
+**Paper or page:** [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf), [B. Bhatt, Prismatic F-gauges (lecture notes, Fall 2022)](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf). It says: “For any E ∈ Perf(ℤₚ<sup>Syn</sup>), there is a natural fibre sequence RΓ(ℤₚ<sup>Syn</sup>, E) → RΓ(G<sub>ℚₚ</sub>, T<sub>et</sub>(E)) → RHom<sub>ℤₚ</sub>(RΓ(ℤₚ<sup>Syn</sup>, E<sup>\*</sup>{1}\[2\]), ℤₚ), where E<sup>\*</sup> denotes the 𝒪-linear dual, the first map is induced by the functor T<sub>et</sub> for E, while the second map is induced by T<sub>et</sub> for E<sup>\*</sup> as well Tate duality.”
+
+**Sources:**
+
+- [B. Bhatt, Prismatic F-gauges, lecture notes for a course at Princeton University, Fall 2022](https://www.math.ias.edu/~bhatt/teaching/mat549f22/lectures.pdf)
 
 ### Drinfeld division points detect norms
 

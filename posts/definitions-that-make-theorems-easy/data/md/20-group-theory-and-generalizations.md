@@ -5184,6 +5184,24 @@
 
 - [R. Frigerio, Bounded Cohomology of Discrete Groups, Mathematical Surveys and Monographs 227, AMS, 2017](https://doi.org/10.1090/surv/227)
 
+### Restriction to a Sylow p-subgroup is injective on the p-primary part of the cohomology of a finite group
+
+**Remember:** Restriction reads a cocycle of G on the subgroup K; corestriction sums over the cosets of K; restriction then corestriction is multiplication by the index.
+
+*True by definition. Confidence: medium.* MSC 20J06 (Cohomology of groups), 20D20. arXiv math.GR, math.KT. Level 3: graduate.
+
+**Definition.** Let K be a subgroup of a group G and M a G-module, an abelian group with an additive action of G. The group Hⁿ(G, M) is the n-th cohomology of the complex of functions Gⁿ → M with the standard coboundary. Restriction res : Hⁿ(G, M) → Hⁿ(K, M) restricts such a function to Kⁿ. If K has finite index, corestriction, also called transfer, is a map cor : Hⁿ(K, M) → Hⁿ(G, M). In degree 0 it sends an element m fixed by K to the sum of g·m over representatives g of the cosets gK. In higher degrees it is the one extension that commutes with the connecting maps of long exact sequences. Then cor ∘ res is multiplication by the index \[G : K\].
+
+**Problem.** Let G be a finite group, p a prime, and P a Sylow p-subgroup, a subgroup whose order is the largest power of p that divides \|G\|. For every G-module M and every n ≥ 1, restriction Hⁿ(G, M) → Hⁿ(P, M) is injective on the elements whose order is a power of p. For the symmetric group S₃ and the field 𝔽₂ with trivial action, Hⁿ(S₃, 𝔽₂) has at most 2 elements for every n.
+
+**How the definition helps.** The identity cor ∘ res = \[G : P\] does the work. Let x have order a power of p, with res(x) = 0. Then \[G : P\]·x = 0, and \[G : P\] is prime to p, so x = 0 (our own account of the proof; the quote only names the two maps). In Hⁿ(S₃, 𝔽₂) every element has order 1 or 2. A Sylow 2-subgroup of S₃ has order 2, and Hⁿ of a group of order 2 with coefficients 𝔽₂ is 𝔽₂ (our own). The work is the construction of corestriction in all degrees and the proof of the identity, which reduces to degree 0.
+
+**Wikipedia:** [Group cohomology](https://en.wikipedia.org/wiki/Group_cohomology). It says: “This map is called the restriction map. If the index of H in G is finite, there is also a map in the opposite direction, called transfer map, cor<sub>H</sub><sup>G</sup> : Hⁿ(H, M) → Hⁿ(G, M).”
+
+**Sources:**
+
+- [K. S. Brown, Cohomology of Groups, Graduate Texts in Mathematics, Springer, 1982](https://doi.org/10.1007/978-1-4684-9327-6)
+
 ### Tate cohomology joins homology and cohomology so reciprocity is one isomorphism
 
 **Remember:** Glue homology below and cohomology above with the norm map.
@@ -5291,6 +5309,24 @@
 **Sources:**
 
 - [A. Borel and J.-P. Serre, Corners and arithmetic groups, 1973](https://doi.org/10.1007/bf02566134)
+
+### With the standard cochains, the first cohomology of a trivial module is the group of homomorphisms from G to M
+
+**Remember:** An n-cochain is any function Gⁿ → M; a 1-cochain f is a cocycle when f(gh) = f(g) + g·f(h).
+
+*True by definition.* MSC 20J06 (Cohomology of groups), 20J05. arXiv math.GR, math.KT. Level 3: graduate.
+
+**Definition.** Let G be a group and M a G-module, an abelian group on which G acts by additive maps. A standard n-cochain is any function φ : Gⁿ → M. Its coboundary is the (n + 1)-cochain dφ with (dφ)(g₁, …, gₙ₊₁) = g₁·φ(g₂, …, gₙ₊₁) + Σ (−1)<sup>i</sup> φ(g₁, …, g<sub>i</sub> g<sub>i+1</sub>, …, gₙ₊₁) + (−1)ⁿ⁺¹ φ(g₁, …, gₙ), with the sum over i from 1 to n. Then d ∘ d = 0, and Hⁿ(G, M) is the kernel of d on n-cochains modulo the image of d. These cochains are the module maps into M from the bar resolution, a free resolution of ℤ over the group ring ℤ\[G\] whose term in degree n has basis Gⁿ.
+
+**Problem.** The group H⁰(G, M) is the group of elements of M that G fixes. If G acts trivially on M, then H¹(G, M) = Hom(G, M), the group of homomorphisms from G to M. So, for the trivial action on ℤ, H¹(G, ℤ) = 0 for every finite group G, and H¹(ℤⁿ, ℤ) ≅ ℤⁿ.
+
+**How the definition helps.** In degrees 0 and 1 the coboundary formula can be read at sight. A 0-cochain is an element m of M, and (dm)(g) = g·m − m, so the 0-cocycles are the fixed elements. A 1-cochain f is a cocycle exactly when f(gh) = f(g) + g·f(h). For a trivial action this says that f is a homomorphism, and every coboundary g ↦ g·m − m is 0. A homomorphism from a finite group to ℤ is 0, because 0 is the only element of finite order in ℤ (our own). The work is the theorem that these cochains compute the derived functors of the fixed elements, which are the groups Ext over ℤ\[G\] from ℤ to M. For this one proves that the bar resolution is exact.
+
+**Wikipedia:** [Group cohomology](https://en.wikipedia.org/wiki/Group_cohomology). It says: “If the action of G on M is trivial, then the above boils down to H¹(G,M) = Hom(G, M), the group of group homomorphisms G → M, since the crossed homomorphisms are then just ordinary homomorphisms and the coboundaries (i.e. the principal crossed homomorphisms) must have image identically zero: hence there is only the zero coboundary.”
+
+**Sources:**
+
+- [K. S. Brown, Cohomology of Groups, Graduate Texts in Mathematics, Springer, 1982](https://doi.org/10.1007/978-1-4684-9327-6)
 
 ### Defining free groupoids by a universal property makes them preserve pushouts
 
