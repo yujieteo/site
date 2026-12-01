@@ -31,4 +31,4 @@ The **Human table** uses the same agreement with two through five players. For a
 
 [Open the practice table](/hanabi/). For your second game, give your own first clue. Before you confirm it, name the card you expect your teammate to play.
 
-The tutor uses written suit names and shapes as well as colour. You can operate it with a keyboard and open card details to read all the possibilities. The [source and offline version](https://github.com/yujieteo/hanabi-tutor) are available under GPLv3. [Hanabi Live](https://github.com/Hanabi-Live/hanabi-live) was an interface reference.
+The tutor uses written suit names and shapes as well as colour. You can operate it with a keyboard and open card details to read all the possibilities. You can [download the game for local hosting](https://github.com/yujieteo/hanabi-tutor/releases/latest/download/hanabi-tutor-static.zip) or use the [source and Docker instructions](https://github.com/yujieteo/hanabi-tutor). The tutor is licensed under GPLv3. [Hanabi Live](https://github.com/Hanabi-Live/hanabi-live) was an interface reference.

@@ -1,5 +1,9 @@
-'use strict';
-importScripts('./tutor.js');
-self.onmessage=({data})=>{
-  ({s,possible,literalPossible,discards,lastSignal,relayTail,players,rules}=data);cached=null;postMessage(evaluate(true).rows)
- };
+// SPDX-License-Identifier: GPL-3.0-only
+import { evaluate, game } from "./core.js";
+import { initEngine } from "./engine.js";
+const ready = initEngine(new URL("./engine.wasm", import.meta.url));
+self.onmessage = async (event) => {
+    await ready;
+    Object.assign(game, event.data, { cached: null });
+    self.postMessage(evaluate(true).rows);
+};
