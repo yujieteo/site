@@ -44,11 +44,11 @@ export function memoryMove(w, explain = false) {
             critical |= 1 << c;
     }
     if (w.signal >= 0 && (own[w.signal] & ready)) {
-        return result(["play", w.signal], "The player just before you gave a colour clue. Play its newest match now.");
+        return result(["play", w.signal], "Play the newest card touched by the last colour clue.");
     }
     const certain = own.findIndex((m) => (m & live) && !(m & live & ~ready));
     if (certain >= 0) {
-        return result(["play", certain], "Everything this slot can hold is ready on a stack.");
+        return result(["play", certain], "Every card this slot could hold fits a stack now.");
     }
     const spare = own.findIndex((m) => (m & live) && !(m & live & ~spent));
     let usefulRank = null;
@@ -56,7 +56,7 @@ export function memoryMove(w, explain = false) {
         for (const c of w.h[next]) {
             const a = ["color", suit(c), next], i = conventionSlot(a, w);
             if (i >= 0 && playable(w, w.h[next][i])) {
-                return result(a, "The newest card touched by this colour fits its stack. Your next teammate can score immediately.");
+                return result(a, "Your next teammate can play the newest card of this colour.");
             }
         }
         for (let d = 1; d < n && (w.last < 0 || d < w.last); d++) {
@@ -66,7 +66,7 @@ export function memoryMove(w, explain = false) {
                 if (!(mask & ~rankMasks[r]))
                     continue;
                 if (w.loss[c] && d === 1 && r === 5) {
-                    return result(["rank", r, seat], "This teammate holds a reachable last copy. A number clue helps them keep it.");
+                    return result(["rank", r, seat], "Each colour has only one five. Mark this one so your teammate can keep it.");
                 }
                 if (!usefulRank && playable(w, c))
                     usefulRank = ["rank", r, seat];
@@ -74,14 +74,14 @@ export function memoryMove(w, explain = false) {
         }
     }
     if (w.k < 8 && spare >= 0) {
-        return result(["discard", spare], "Every possible card in this slot is already played or blocked. Discard it to recover a clue.");
+        return result(["discard", spare], "Every possible card here is played or blocked. Discard it for a clue token.");
     }
     if (usefulRank) {
-        return result(usefulRank, "This number identifies a card the stacks need. Its holder can play once their clues establish that it fits.");
+        return result(usefulRank, "This number marks a card the stacks need. Its holder can play once they know it fits.");
     }
     const safe = own.findIndex((m) => (m & live) && !(m & critical));
     if (w.k < 8 && safe >= 0) {
-        return result(["discard", safe], "The discard pile and stacks show that no possible card here is a reachable last copy.");
+        return result(["discard", safe], "Discarding this card keeps every reachable rank in play.");
     }
     if (w.k >= 4 && w.last !== 1) {
         for (let d = 1; d < n && (w.last < 0 || d < w.last); d++) {
@@ -89,17 +89,17 @@ export function memoryMove(w, explain = false) {
             for (let i = 0; i < w.h[seat].length; i++) {
                 const r = rank(w.h[seat][i]);
                 if (w.know[seat][i] & live & ~rankMasks[r]) {
-                    return result(["rank", r, seat], "Give fresh number information while the available discards could cost a last copy.");
+                    return result(["rank", r, seat], "This number gives a teammate new information. Discarding could lose a last copy.");
                 }
             }
         }
     }
     if (w.k === 8) {
-        return result(["rank", rank(w.h[next][0]), next], "Clues are full. A number clue is a legal information move.");
+        return result(["rank", rank(w.h[next][0]), next], "All eight clue tokens are available. Give a number clue.");
     }
     const unmarked = own.findIndex((m) => m === allMask);
     const uncertain = own.findIndex((m) => m & live & ~critical);
-    return result(["discard", unmarked >= 0 ? unmarked : uncertain >= 0 ? uncertain : 0], "There is no certain play or proven safe discard. Prefer an unmarked card, oldest first. A last copy can still be lost.");
+    return result(["discard", unmarked >= 0 ? unmarked : uncertain >= 0 ? uncertain : 0], "A discard could lose a last copy. Prefer the oldest unmarked card when you must take that risk.");
 }
 export function memoryAdvice() {
     const remaining = game.discards.map((v, c) => counts[rank(c)] - v - Number(rank(c) <= game.s.t[suit(c)]));
