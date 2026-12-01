@@ -70,7 +70,6 @@ export function botSeat(p) {
 export const game = {
     s: { p: 0, h: [], d: [], t: [], k: 8, f: 3, last: -1 },
     log: [],
-    sel: null,
     review: null,
     round: 0,
     notes: [],
@@ -95,7 +94,5 @@ export const game = {
     logSeat: 0,
     autoPicking: false,
     pickError: false,
-    clueSeat: null,
-    clueChoice: null,
     reviewAgreement: null,
 };

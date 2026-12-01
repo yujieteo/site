@@ -1,4 +1,4 @@
-import { clueMasks, counts, evaluate, game, icons, inks, material, name, playable, rank, rankedIds, sharedPlan, suit, suits, who, } from "./core.js";
+import { botSeat, clueMasks, counts, evaluate, game, icons, inks, material, name, playable, rank, rankedIds, sharedPlan, suit, suits, who, } from "./core.js";
 export function discardGuide() {
     const { risk, stock, own } = evaluate();
     const copyTable = "<details><summary>Remaining copies</summary><table><thead><tr><th>Colour</th>" +
@@ -48,14 +48,22 @@ export function shade(col, num) {
     const light = .2126 * rgb[0] + .7152 * rgb[1] + .0722 * rgb[2];
     return fill.slice(1) + "-" + (light > .179 ? "dark" : "light");
 }
-export function cardRow(b, p, ctx, view, replay) {
+export function cardRow(b, p, ctx, view, replay, selectedCard = null) {
     const hidden = p === view && !replay;
+    const interactive = !replay && !game.ended && !game.curtain && !game.pending &&
+        !game.autoPicking && view === b.p && !botSeat(view);
+    const clue = game.pending?.a;
+    const owner = who(p);
+    const holder = (p === view && !replay) || owner === "You" ? "Your" : owner + "’s";
+    const instruction = interactive
+        ? (hidden ? ' aria-description="Select a card to play or discard."' : ' aria-description="Select a card for clue options."')
+        : "";
     const rem = ctx.discards.map((n, id) => counts[rank(id)] - n - Number(rank(id) <= b.t[suit(id)])), stock = material(b.t, rem);
     const exactSets = [];
     const unmarkedHand = ctx.possible[p].every((ids) => ids.length === 25);
     const risks = hidden ? evaluate().risk : [];
-    const row = '<div class="handrow" role="group" aria-label="Cards held by ' +
-        who(p) + '">' + b.h[p].map((c, i) => {
+    const row = '<div class="handrow" role="group" aria-label="' + holder + ' hand' +
+        '"' + instruction + '>' + b.h[p].map((c, i) => {
         const allowed = ctx.possible[p][i], cols = [...new Set(allowed.map(suit))], nums = [...new Set(allowed.map(rank))].sort();
         const correlated = allowed.length < cols.length * nums.length;
         if (correlated) {
@@ -63,15 +71,16 @@ export function cardRow(b, p, ctx, view, replay) {
                 "</li>");
         }
         const col = hidden ? (cols.length === 1 ? cols[0] : null) : suit(c), num = hidden ? (nums.length === 1 ? nums[0] : "?") : rank(c);
-        const tag = hidden && !game.pending ? "button" : "div";
+        const tag = interactive ? "button" : "div";
+        const selected = !replay && selectedCard?.seat === p && selectedCard.slot === i;
         const colour = cols.length === 1
             ? suits[cols[0]]
             : cols.map((v) => suits[v][0]).join("/");
         const ranks = nums.join("/");
         const signalled = game.useSignal && p === b.p && ctx.lastSignal === i;
         const discardRisk = risks[i];
-        const critical = discardRisk
-            ? discardRisk.prob >= 1 - 1e-10
+        const critical = hidden
+            ? (discardRisk?.prob ?? 0) >= 1 - 1e-10
             : stock.loss[c] > 0;
         const ready = allowed.every((id) => playable(b, id));
         const spent = allowed.every((id) => rank(id) <= b.t[suit(id)]);
@@ -95,9 +104,9 @@ export function cardRow(b, p, ctx, view, replay) {
             clueText = "Unmarked";
         if (!hidden && marks.length)
             clueText = "Knows " + clueText;
-        const info = [clueText, ...status].filter(Boolean).join(" · "), preview = !replay && game.clueChoice && game.clueChoice[2] === p &&
-            (game.clueChoice[0] === "rank" ? rank(c) : suit(c)) ===
-                game.clueChoice[1];
+        const info = [clueText, ...status].filter(Boolean).join(" · "), preview = !hidden && !replay && clue && clue[2] === p &&
+            (clue[0] === "rank" ? rank(c) : suit(c)) ===
+                clue[1];
         const id = "hand-" + p + "-slot-" + i;
         const age = i === b.h[p].length - 1 ? "newest" : i === 0 ? "oldest" : "";
         const actual = hidden
@@ -111,7 +120,7 @@ export function cardRow(b, p, ctx, view, replay) {
             : cols.map((v) => suits[v]).join(" or ")) +
             ", " + (nums.length === 5 ? "any rank" : "rank " + nums.join(" or "));
         const description = [
-            "Slot " + (i + 1) + (age ? ", " + age : ""),
+            holder + " slot " + (i + 1) + (age ? ", " + age : ""),
             actual,
             "Clues allow " + knowledgeText,
             correlated ? "See exact possibilities below this hand" : "",
@@ -120,13 +129,13 @@ export function cardRow(b, p, ctx, view, replay) {
             preview ? "Touched by the selected clue" : "",
         ].filter(Boolean).join(". ");
         const control = tag === "button"
-            ? 'type="button" data-click="select-card" data-slot="' + i +
-                '" aria-pressed="' + (game.sel === i) + '"'
+            ? 'type="button" data-click="select-card" data-seat="' + p + '" data-slot="' + i +
+                '" aria-pressed="' + selected + '"'
             : 'role="group"';
         const tip = "Possible cards: " + allowed.map(name).join(", ") + ".";
         const faceColour = col === null ? "" : "<span>" + pip(col) + suits[col] + "</span>";
         return "<" + tag + ' id="' + id + '" class="slot ' +
-            (hidden && game.sel === i ? "pick " : "") + (preview ? "marked" : "") +
+            (selected ? "pick " : "") + (preview ? "marked" : "") +
             '" ' + control + ' aria-label="' + description + '" title="' + tip +
             '"><span class="face" data-tone="' + shade(col, num) + '"><small>#' +
             (i + 1) + (age === "newest" ? " · Newest" : "") +

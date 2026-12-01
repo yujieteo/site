@@ -43,12 +43,9 @@ function setReview(i) {
     document.getElementById("decision")?.focus();
 }
 function turn(a, advice = null) {
-    actionChoice = null;
+    selectedCard = null;
     previewOrigin = "";
     game.pending = null;
-    game.clueChoice = null;
-    game.clueSeat = null;
-    game.sel = null;
     game.curtain = false;
     act(a, advice);
     advance();
@@ -280,15 +277,6 @@ function autoPick() {
         }
         const row = recommendedRow(rows), a = row.a, explanation = coach(a);
         const reason = explanation[1];
-        if (a.length === 3) {
-            game.clueChoice = a;
-            game.clueSeat = a[2];
-            game.sel = null;
-        }
-        else {
-            game.sel = a[1];
-            game.clueChoice = null;
-        }
         game.pending = {
             a,
             advice: ["Computer suggestion", reason],
@@ -312,6 +300,8 @@ function propose(a, advice = coach(a)) {
 }
 function finish() {
     stopRatings();
+    selectedCard = null;
+    game.pending = null;
     game.ended = true;
     game.review = game.log.length ? 0 : null;
     clearReviewSearch();
@@ -322,6 +312,7 @@ function setStrategyMode(value) {
         return;
     }
     stopRatings();
+    selectedCard = null;
     game.strategyMode = value;
     game.customGuidelines = value === "custom";
     game.rules = seatGuidelines(game.players);
@@ -330,8 +321,6 @@ function setStrategyMode(value) {
     game.pending = null;
     game.autoPicking = false;
     game.pickError = false;
-    game.clueChoice = null;
-    game.clueSeat = null;
     render();
 }
 function strategyPanel() {
@@ -412,8 +401,8 @@ function changeRule(input) {
     if (["single", "newest", "relay", "fives"].includes(key) && input.checked) {
         game.rules.coded = false;
     }
+    selectedCard = null;
     game.rules[key] = input.checked;
-    game.clueChoice = null;
     game.useSignal = Object.values(game.rules).some(Boolean);
     stopRatings();
     game.autoPicking = false;
@@ -423,12 +412,7 @@ function changeRule(input) {
     render();
     document.getElementById(input.id)?.focus();
 }
-function selectClue(p) {
-    game.clueSeat = p;
-    game.clueChoice = null;
-    render();
-}
-let actionChoice = null;
+let selectedCard = null;
 let previewOrigin = "";
 let historyWorker = null;
 let historyEntry = null;
@@ -464,101 +448,83 @@ function loadHistoryOdds(entry) {
     };
     current.postMessage(entry.context);
 }
+function cardId(card) {
+    return "hand-" + card.seat + "-slot-" + card.slot;
+}
+function cancelCard() {
+    const previous = selectedCard;
+    selectedCard = null;
+    render();
+    if (previous)
+        document.getElementById(cardId(previous))?.focus();
+}
 function rememberPreviewOrigin() {
     const active = document.activeElement;
-    previewOrigin = active instanceof HTMLElement ? active.id : "";
+    previewOrigin = selectedCard
+        ? cardId(selectedCard)
+        : active instanceof HTMLElement
+            ? active.id
+            : "";
 }
 function backFromPreview() {
     game.pending = null;
-    game.clueChoice = null;
     render();
-    const target = document.getElementById(previewOrigin) ||
-        document.getElementById("your-move");
-    target?.focus();
+    (document.getElementById(previewOrigin) ||
+        document.getElementById("your-move"))?.focus();
 }
-function chooseAction(choice) {
-    actionChoice = choice;
-    game.sel = null;
-    game.clueChoice = null;
-    render();
-    document.getElementById("target-heading")?.focus({ preventScroll: true });
+function suggestion() {
+    if (game.pending || game.autoPicking)
+        return "";
+    return '<button id="suggest-move" class="btn" data-click="' +
+        (game.rules.human ? "human-move" : "score-move") +
+        '">Suggest a move</button>' +
+        (game.pickError
+            ? '<p role="alert">Scores are unavailable. Choose a card or try again.</p>'
+            : "");
 }
-function slotTargets(b, kind) {
-    const cards = game.possible[b.p];
-    const title = kind === "play" ? "Card to play" : "Card to discard";
-    const choices = cards.map((allowed, i) => {
-        const colours = [...new Set(allowed.map(suit))], ranks = [...new Set(allowed.map(rank))].sort();
-        const colour = colours.length === 1 ? colours[0] : null;
-        const number = ranks.length === 1 ? ranks[0] : "?";
-        const knownColour = colour !== null
-            ? suits[colour]
-            : colours.length === 5
-                ? "Any colour"
-                : colours.map((c) => suits[c][0]).join("/");
-        const knownRank = ranks.length === 5 ? "1–5" : ranks.join("/");
-        const age = i === cards.length - 1 ? "Newest" : i === 0 ? "Oldest" : "";
-        const label = "Preview " + kind + " from slot " + (i + 1) +
-            (age ? ", " + age : "") + ". " +
-            (colours.length === 5
-                ? "Any colour"
-                : colours.map((c) => suits[c]).join(" or ")) +
-            ". Rank " + knownRank + ".";
-        return '<button type="button" class="slot target-slot" id="target-slot-' +
-            i + '" data-click="target-slot" data-slot="' + i + '" aria-label="' +
-            label + '">' +
-            '<span class="face" data-tone="' + shade(colour, number) +
-            '"><small>Slot ' + (i + 1) + "</small><b>" + number + "</b></span>" +
-            '<span class="knowledge">' + knownColour + " · " + knownRank + "</span>" +
-            (age ? "<small>" + age + "</small>" : "") + "</button>";
-    }).join("");
-    return '<h3 id="target-heading" tabindex="-1">' + title +
-        '</h3><div class="target-hand" role="group" aria-labelledby="target-heading">' +
-        choices + "</div>";
-}
-function clueTargets(b) {
-    const plan = game.rules.coded ? livePlan() : null;
-    const seat = plan?.recipient ??
-        (game.clueSeat !== null && game.clueSeat !== b.p
-            ? game.clueSeat
-            : (b.p + 1) % b.h.length);
-    game.clueSeat = seat;
-    const options = b.h.map((_, i) => i === b.p
-        ? ""
-        : '<option value="' + i + '" ' + (i === seat ? "selected" : "") + ">" +
-            who(i) + "</option>").join("");
-    const recipient = '<label>Teammate <select id="clue-recipient" data-change="choose-recipient" ' +
-        (plan ? "disabled" : "") + ">" + options + "</select></label>";
-    const cards = b.h[seat].map((c, i) => '<span class="face" data-tone="' + shade(suit(c), rank(c)) + '"><small>#' +
-        (i + 1) + "</small> " + suits[suit(c)] + " " + rank(c) + "</span>").join(" ");
-    const choices = moves(b).filter((a) => a.length === 3 && a[2] === seat && (!plan || matchesCode(a, plan)));
-    function values(type, title) {
-        const matches = choices.filter((a) => a[0] === type);
-        if (!matches.length)
-            return "";
-        const controls = matches.map(([, v]) => {
-            const value = type === "rank" ? v : suits[v];
-            const touched = b.h[seat].flatMap((c, i) => (type === "rank" ? rank(c) : suit(c)) === v ? [i + 1] : []);
-            const description = "Preview " + (type === "rank" ? "rank " : "colour ") +
-                value + " clue for " + who(seat) + ". Touches " +
-                (touched.length === 1 ? "slot " : "slots ") + touched.join(", ") + ".";
-            return '<button class="chip" id="target-clue-' + type + "-" + v +
-                '" data-click="choose-clue" data-type="' + type + '" data-value="' + v +
-                '" data-recipient="' + seat + '" aria-label="' + description + '">' +
-                value + "</button>";
+function cardActions(b, card) {
+    const { seat, slot } = card;
+    const own = seat === b.p;
+    const title = own
+        ? "Your slot " + (slot + 1)
+        : "Clue " + who(seat) + " · slot " + (slot + 1);
+    let choices;
+    if (own) {
+        choices = '<button class="btn" data-click="play-card">Play</button>' +
+            '<button class="btn" data-click="discard-card" ' +
+            (b.k === 8 ? 'disabled aria-describedby="discard-reason"' : "") +
+            ">Discard</button>" +
+            (b.k === 8 ? '<small id="discard-reason">Clues are full.</small>' : "");
+    }
+    else {
+        const face = b.h[seat][slot];
+        const plan = game.rules.coded ? livePlan() : null;
+        choices = moves(b).filter((a) => a.length === 3 && a[2] === seat &&
+            (a[0] === "rank" ? rank(face) : suit(face)) === a[1] &&
+            (!plan || matchesCode(a, plan))).map((a) => {
+            const [kind, value] = a;
+            const touched = b.h[seat].flatMap((c, i) => (kind === "rank" ? rank(c) : suit(c)) === value ? [i + 1] : []);
+            return '<button class="btn" data-click="choose-clue" data-type="' + kind +
+                '" data-value="' + value + '" data-recipient="' + seat + '">Clue ' +
+                (kind === "rank" ? value : suits[value]) +
+                "<small>Touches " + (touched.length === 1 ? "slot " : "slots ") +
+                touched.join(", ") + "</small></button>";
         }).join("");
-        return '<div class="clue-values" role="group" aria-label="' + title +
-            '"><small>' + title + "</small>" + controls + "</div>";
+        if (!choices) {
+            choices = "<small>" + (!b.k ? "No clue tokens left." : plan
+                ? "The table code calls for a " +
+                    (plan.type === "rank" ? "number" : "colour") + " clue to " +
+                    who(plan.recipient) + "."
+                : "No clue available.") +
+                "</small>";
+        }
     }
-    return '<h3 id="target-heading" tabindex="-1">Clue to give</h3><div class="clue-targets">' +
-        recipient +
-        '<div class="clue-hand" role="group" aria-label="' + who(seat) +
-        '’s cards, oldest to newest">' + cards + "</div>" +
-        values("color", "Colour") + values("rank", "Number") + "</div>";
+    return '<section class="card-actions" aria-labelledby="card-actions-title"><h3 id="card-actions-title" tabindex="-1">' +
+        title +
+        '</h3><div class="buttons card-action-buttons">' + choices +
+        '<button class="btn" data-click="cancel-card">Cancel</button></div></section>';
 }
-function actions(b) {
-    if (game.autoPicking) {
-        return '<section id="your-move" class="panel move-picker" role="status"><h2>Finding a move…</h2></section>';
-    }
+function preview(b) {
     if (game.pending) {
         const row = game.pending.row, key = game.useSignal ? "focus" : "literal";
         const hint = selectionHint(row, key);
@@ -587,32 +553,7 @@ function actions(b) {
             rankPair(row, evaluate().rows, false, key) +
             "</details></section>";
     }
-    const option = (type, title, disabled, why) => {
-        const id = "action-" + type, explain = disabled ? ' aria-describedby="' + id + '-reason"' : "";
-        return '<button class="btn" type="button" id="' + id +
-            '" data-click="choose-action" data-type="' + type + '" aria-pressed="' +
-            (actionChoice === type) + '" aria-controls="move-targets" ' +
-            (disabled ? "disabled" : "") + explain + ">" + title + "</button>" +
-            (disabled ? '<small id="' + id + '-reason">' + why + "</small>" : "");
-    };
-    const targets = actionChoice === "clue" && b.k
-        ? clueTargets(b)
-        : actionChoice === "play" || (actionChoice === "discard" && b.k < 8)
-            ? slotTargets(b, actionChoice)
-            : "";
-    return '<section id="your-move" class="panel move-picker" tabindex="-1" aria-labelledby="your-move-title"><h2 id="your-move-title">Your move</h2>' +
-        '<div class="buttons move-types" role="group" aria-label="Choose an action">' +
-        option("play", "Play", false, "") +
-        option("clue", "Clue", !b.k, "No clues left.") +
-        option("discard", "Discard", b.k === 8, "Clues are full.") + "</div>" +
-        '<div id="move-targets" class="move-targets">' + targets + "</div>" +
-        '<div class="move-help"><button id="suggest-move" class="btn" data-click="' +
-        (game.rules.human ? "human-move" : "score-move") +
-        '">Suggest a move</button></div>' +
-        (game.pickError
-            ? '<p role="alert">Scores are unavailable. Choose a move or try again.</p>'
-            : "") +
-        "</section>";
+    return "";
 }
 function tableSettings() {
     const botCount = game.players - game.humanCount, people = game.humanCount + " human" + (game.humanCount === 1 ? "" : "s") +
@@ -686,10 +627,6 @@ function render() {
     let html = '<header class="stats toolbar turn-bar"><b id="turn-owner">' +
         turnOwner + " · Turn " + turnNo + "</b><span>" + score(b) +
         "/25 points · " + b.k + " clues · " + b.f + " fuses</span></header>";
-    if (!game.ended) {
-        html += actions(b) +
-            (!game.pending && !game.autoPicking ? latestMoveInspector() : "");
-    }
     if (game.ended) {
         html += scoreBreakdown();
     }
@@ -699,23 +636,47 @@ function render() {
                 game.log.map((v, i) => '<option value="' + i + '" ' + (i === game.review ? "selected" : "") +
                     ">Turn " + (i + 1) + " · " + who(v.s.p) + "</option>").join("") + "</select></label></div>";
     }
+    const pendingSeat = game.pending ? game.pending.a[2] ?? view : null;
     html +=
-        '<div class="tablelayout"><aside class="felt"><h2>Shared stacks</h2><div class="stackgrid">' +
-            b.t.map((v, i) => '<div class="pile" data-tone="' + shade(i, v) + '"><span>' + pip(i) +
-                suits[i] + "</span><b>" + v + "</b><small>" +
-                (v === 5 ? "Complete" : "Next " + (v + 1)) + "</small></div>").join("") + "</div><p><b>" + b.d.length + "</b> in deck" +
-            (b.last >= 0 ? " · " + b.last + " final turns" : "") + "</p>" +
-            (game.ended ? "" : "<details><summary>Remaining turns</summary>" +
-                drawBudget(b, ctx.discards) + "</details>") +
-            pileView(b, ctx, e ? (game.review ?? 0) : game.log.length) +
-            '</aside><div class="hands"><h2>Hands</h2>';
-    for (const p of [...b.h.keys()].filter((p) => p !== view).concat(view)) {
-        const title = who(p) === "You" ? "Your hand" : who(p);
-        const role = botSeat(p) ? " <small>Bot</small>" : "";
-        html += '<section class="seat"><h3>' + title + role + "</h3>" +
-            cardRow(b, p, ctx, view, game.ended) + "</section>";
+        '<div class="hands card-first-hands" id="your-move" tabindex="-1" aria-label="Hands">';
+    if (!game.ended) {
+        html += '<div class="card-guide">' +
+            (game.autoPicking
+                ? '<p role="status">Finding a move…</p>'
+                : game.pending
+                    ? ""
+                    : "<p>Choose your card to play or discard, or a teammate’s card to give a clue.</p>" +
+                        suggestion()) +
+            "</div>";
     }
-    html += "</div></div>";
+    for (const p of [view, ...[...b.h.keys()].filter((p) => p !== view)]) {
+        const title = p === view
+            ? (who(p) === "You" ? "Your hand" : who(p) + "’s hand")
+            : who(p);
+        const role = botSeat(p) ? " <small>Bot</small>" : "";
+        html += '<section class="seat"><h2>' + title + role + "</h2>" +
+            cardRow(b, p, ctx, view, game.ended, selectedCard) +
+            (!game.ended && p === pendingSeat
+                ? preview(b)
+                : !game.ended && !game.pending && !game.autoPicking &&
+                    selectedCard?.seat === p
+                    ? cardActions(b, selectedCard)
+                    : "") +
+            "</section>";
+    }
+    html += "</div>" +
+        (!game.ended && !game.pending && !game.autoPicking
+            ? latestMoveInspector()
+            : "");
+    html += '<aside class="felt"><h2>Shared stacks</h2><div class="stackgrid">' +
+        b.t.map((v, i) => '<div class="pile" data-tone="' + shade(i, v) + '"><span>' + pip(i) +
+            suits[i] + "</span><b>" + v + "</b><small>" +
+            (v === 5 ? "Complete" : "Next " + (v + 1)) + "</small></div>").join("") + "</div><p><b>" + b.d.length + "</b> in deck" +
+        (b.last >= 0 ? " · " + b.last + " final turns" : "") + "</p>" +
+        (game.ended ? "" : "<details><summary>Remaining turns</summary>" +
+            drawBudget(b, ctx.discards) + "</details>") +
+        pileView(b, ctx, e ? (game.review ?? 0) : game.log.length) +
+        "</aside>";
     if (!game.ended && game.log.length) {
         html += '<div class="caption"><b>Last move</b> · ' +
             describe(game.log[game.log.length - 1]) +
@@ -827,7 +788,7 @@ function selectElement(id) {
 }
 function newGame() {
     stopHistoryRatings();
-    actionChoice = null;
+    selectedCard = null;
     previewOrigin = "";
     stopRatings();
     clearReviewSearch();
@@ -843,19 +804,7 @@ function connectControls() {
             }
         },
         "cancel-preview": backFromPreview,
-        "choose-action"(el) {
-            const type = el.dataset.type;
-            if (type === "play" || type === "discard" || type === "clue") {
-                chooseAction(type);
-            }
-        },
-        "target-slot"(el) {
-            if (actionChoice !== "play" && actionChoice !== "discard")
-                return;
-            const slot = Number(el.dataset.slot);
-            game.sel = slot;
-            propose([actionChoice, slot]);
-        },
+        "cancel-card": cancelCard,
         "inspect-odds"(el) {
             const index = Number(el.dataset.turn), entry = game.log[index];
             if (!entry || el.closest("details")?.open)
@@ -885,14 +834,7 @@ function connectControls() {
                 return;
             }
             const clue = [type, Number(value), Number(recipient)];
-            game.clueChoice = clue;
             propose(clue);
-        },
-        "choose-recipient"(el) {
-            if (el instanceof HTMLSelectElement) {
-                selectClue(Number(el.value));
-                document.getElementById("clue-recipient")?.focus();
-            }
         },
         "confirm-move"() {
             if (game.pending) {
@@ -901,8 +843,8 @@ function connectControls() {
         },
         "deal": deal,
         "discard-card"() {
-            if (game.sel !== null) {
-                propose(["discard", game.sel]);
+            if (selectedCard?.seat === game.s.p) {
+                propose(["discard", selectedCard.slot]);
             }
         },
         "filter-history"(el) {
@@ -918,7 +860,10 @@ function connectControls() {
                 render();
             }
         },
-        "human-move": selectMemoryMove,
+        "human-move"() {
+            selectedCard = null;
+            selectMemoryMove();
+        },
         "jump-turn"(el) {
             setReview(Number(el.dataset.turn));
         },
@@ -929,8 +874,8 @@ function connectControls() {
             }
         },
         "play-card"() {
-            if (game.sel !== null) {
-                propose(["play", game.sel]);
+            if (selectedCard?.seat === game.s.p) {
+                propose(["play", selectedCard.slot]);
             }
         },
         "restart": newGame,
@@ -946,19 +891,24 @@ function connectControls() {
                 render();
             }
         },
-        "score-move": autoPick,
+        "score-move"() {
+            selectedCard = null;
+            autoPick();
+        },
         "seat-count"(el) {
             if (el instanceof HTMLSelectElement) {
                 humanOptions(Number(el.value));
             }
         },
         "select-card"(el) {
-            const slot = Number(el.dataset.slot);
-            if (actionChoice !== "play" && actionChoice !== "discard") {
-                actionChoice = "play";
+            const slot = Number(el.dataset.slot), seat = Number(el.dataset.seat);
+            if (selectedCard?.seat === seat && selectedCard.slot === slot) {
+                cancelCard();
+                return;
             }
-            game.sel = slot;
-            propose([actionChoice, slot]);
+            selectedCard = { seat, slot };
+            render();
+            document.getElementById("card-actions-title")?.focus();
         },
         "show-table"() {
             game.curtain = false;
@@ -975,6 +925,10 @@ function connectControls() {
         if (event.key === "Escape" && game.pending) {
             event.preventDefault();
             backFromPreview();
+        }
+        else if (event.key === "Escape" && selectedCard && !game.autoPicking) {
+            event.preventDefault();
+            cancelCard();
         }
     });
     for (const kind of ["click", "change"]) {
