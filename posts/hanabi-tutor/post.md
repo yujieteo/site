@@ -17,4 +17,6 @@ Swap those cards and the same clue would cost a fuse. Tap a teammate’s card to
 
 Discarding earns a clue. If blue is at 3, a blue 2 is safe to discard. A blue 4 is still useful. Check the discard pile: if the other blue 4 is there, losing this one also puts the blue 5 out of reach.
 
+Before giving a clue, check whether your teammate already knows what to play. A number clue can sometimes identify two different scoring cards at once. With one turn left and two fuses, try for a point if you can: a miss leaves the team’s score intact.
+
 After a move, open its odds and rankings to compare what you could know then with what worked on that deal.
