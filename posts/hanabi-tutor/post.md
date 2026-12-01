@@ -11,7 +11,7 @@ You can see everyone’s cards except your own. Build each colour from 1 to 5. B
 
 Red needs a 2. Alex goes next and holds a red 4 on the left and a red 2 on the right. A red clue touches both. Alex plays the rightmost match, the 2, and scores.
 
-Swap those cards and the same clue would cost a fuse. Try a clue on your own deal. If the tutor spots a risk, you can change your move before you commit.
+Swap those cards and the same clue would cost a fuse. Tap a teammate’s card to try a colour or number clue. If the tutor spots a risk, you can change your move before you commit.
 
 ## Can I discard it?
 
