@@ -1,4 +1,14 @@
 import { botSeat, clueMasks, counts, evaluate, game, icons, inks, material, name, playable, rank, rankedIds, sharedPlan, suit, suits, who, } from "./core.js";
+export function finalTurnOrder(b) {
+    if (b.last < 0)
+        return b.d.length === 1 ? "One card left to draw. Whoever draws it takes the last turn." : "";
+    if (b.last === 0)
+        return "";
+    if (b.last === 1)
+        return "Last turn · " + who(b.p);
+    const order = Array.from({ length: b.last }, (_, offset) => who((b.p + offset) % b.h.length));
+    return "Final " + b.last + " turns · " + order.join(", then ");
+}
 export function discardGuide() {
     const { risk, stock, own } = evaluate();
     const copyTable = "<details><summary>Remaining copies</summary><table><thead><tr><th>Colour</th>" +
