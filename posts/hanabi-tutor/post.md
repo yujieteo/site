@@ -19,6 +19,8 @@ With three or more players, you can also agree on **Colour play clues to anyone*
 
 In 1,024 five-player bot deals played both ways, this agreement raised the average from 18.93 to 19.76. The bots left fewer reachable points unbuilt, 3.51 per game versus 4.16, although they lost more reachable fives. You can try the rule in the three-player clue exercise, then turn it on for your own table. When you review a lost last copy, the tutor shows what risk you could see before the discard. [Replay the lost fives](https://github.com/yujieteo/hanabi-tutor/releases/download/v1.21.0/five-loss-replay-audit.zip). [Download the paired deals and comparison](https://github.com/yujieteo/hanabi-tutor/releases/download/v1.21.0/colour-agreement-benchmark.zip).
 
+On the last round, each teammate has at most one play left. In a five-player replay, Dara could already play Blue 5. Cluing Bea’s White 2 let both players score. Giving the same clue to Dara left Bea without a play. [Compare both finishes](https://github.com/yujieteo/hanabi-tutor/releases/download/v1.23.0/clue-timing.zip).
+
 ## Can I discard it?
 
 Discarding earns a clue. If blue is at 3, a blue 2 is safe to discard. A blue 4 is still useful. Check the discard pile: if the other blue 4 is there, losing this one also puts the blue 5 out of reach.
