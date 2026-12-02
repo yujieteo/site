@@ -1,4 +1,4 @@
-import { botSeat, clueMasks, counts, evaluate, game, icons, inks, material, name, playable, rank, rankedIds, sharedPlan, suit, suits, who, } from "./core.js";
+import { botSeat, clueMasks, counts, evaluate, game, icons, inks, material, name, playable, rank, rankedIds, sharedPlan, sharedUnseenCopies, suit, suits, who, } from "./core.js";
 function turnNames(first, count, players) {
     return Array.from({ length: count }, (_, i) => who((first + i) % players)).join(", then ");
 }
@@ -107,14 +107,19 @@ export function cardRow(b, p, ctx, view, replay, selectedCard = null) {
         ? (hidden ? ' aria-description="Select a card to play or discard."' : ' aria-description="Select a card for clue options."')
         : "";
     const rem = ctx.discards.map((n, id) => counts[rank(id)] - n - Number(rank(id) <= b.t[suit(id)])), stock = material(b.t, rem);
+    const common = hidden ? null : sharedUnseenCopies(rem, b.h, view, p);
     const exactSets = [];
     const unmarkedHand = ctx.possible[p].every((ids) => ids.length === 25);
     const own = hidden ? evaluate() : null;
     const row = '<div class="handrow" role="group" aria-label="' + holder + ' hand' +
         '"' + instruction + '>' + b.h[p].map((c, i) => {
-        const allowed = ctx.possible[p][i], cols = [...new Set(allowed.map(suit))], nums = [...new Set(allowed.map(rank))].sort();
+        const marked = ctx.possible[p][i];
+        const feasible = common ? marked.filter(id => common[id] > 0) : marked;
+        const deducedFace = marked.length > 1 && feasible.length === 1;
+        const allowed = deducedFace ? feasible : marked, cols = [...new Set(allowed.map(suit))], nums = [...new Set(allowed.map(rank))].sort();
         const literal = ctx.literalPossible[p][i];
-        const inferredRank = nums.length === 1 && literal.some(id => rank(id) !== nums[0]);
+        const inferredRank = nums.length === 1 && marked.every(id => rank(id) === nums[0]) &&
+            literal.some(id => rank(id) !== nums[0]);
         const correlated = allowed.length < cols.length * nums.length;
         if (correlated) {
             exactSets.push("<li><b>Slot " + (i + 1) + "</b> · " + allowed.map(name).join(", ") +
@@ -136,7 +141,7 @@ export function cardRow(b, p, ctx, view, replay, selectedCard = null) {
             : stock.loss[c] > 0;
         const ready = own
             ? own.own[i].every((weight, card) => weight === 0 || playable(b, card))
-            : allowed.every((id) => playable(b, id));
+            : feasible.length > 0 && feasible.every((id) => playable(b, id));
         const spent = allowed.every((id) => rank(id) <= b.t[suit(id)]);
         const unusable = allowed.every(id => rank(id) <= b.t[suit(id)] || rank(id) > stock.tops[suit(id)]);
         const playSecond = game.useSignal && ctx.relayTail === i &&
@@ -144,7 +149,7 @@ export function cardRow(b, p, ctx, view, replay, selectedCard = null) {
         const keep = b.last !== 1 && game.useSignal && game.rules.fives && nums.length === 1 && nums[0] === 5;
         const status = [
             signalled ? "Play now" : playSecond ? "Play second" : "",
-            !signalled && !playSecond && ready ? "Ready" : spent ? "Already built" : unusable ? "Blocked" : keep ? "Keep" : "",
+            !signalled && !playSecond && ready ? (hidden || allowed.length === 1 ? "Ready" : "Knows it plays") : spent ? "Already built" : unusable ? "Blocked" : keep ? "Keep" : "",
         ].filter(Boolean);
         // A face describes the actual card; the strip describes its holder's clues.
         // On one's own cards, the face already shows every fully known attribute.
@@ -157,7 +162,9 @@ export function cardRow(b, p, ctx, view, replay, selectedCard = null) {
             clueText += (clueText ? " · " : "") + allowed.length + " possible";
         if (!clueText && !hidden && !unmarkedHand)
             clueText = "Unmarked";
-        if (!hidden && marks.length)
+        if (deducedFace)
+            clueText = "Knows " + name(feasible[0]);
+        else if (!hidden && marks.length)
             clueText = "Knows " + clueText;
         const info = [clueText, inferredRank ? "Rank from agreement" : "", ...status].filter(Boolean).join(" · "), preview = !hidden && !replay && clue && clue[2] === p &&
             (clue[0] === "rank" ? rank(c) : suit(c)) ===
@@ -177,7 +184,7 @@ export function cardRow(b, p, ctx, view, replay, selectedCard = null) {
         const description = [
             holder + " slot " + (i + 1) + (age ? ", " + age : ""),
             actual,
-            (literal.length === allowed.length ? "Clues allow " : "With the table agreement, ") + knowledgeText,
+            (deducedFace ? "Clues and visible copies allow " : literal.length === marked.length ? "Clues allow " : "With the table agreement, ") + knowledgeText,
             correlated ? "See exact possibilities below this hand" : "",
             ...status,
             critical ? "Last copy" : "",
