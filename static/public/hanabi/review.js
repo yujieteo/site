@@ -42,6 +42,8 @@ export function whatToLearn(e, r, key) {
                 ? "Playing it would have earned one more point."
                 : "Playing it was worth " + pointAmount(play.gain) + " more points on average.");
         }
+        const agreement = r[`${key}Restriction`];
+        return "Every discard ends the game at " + score(e.s) + "." + (agreement ? " " + agreement : "");
     }
     if (type === "discard" && r[`${key}Rated`]) {
         const tempo = supportedTempo(r, key);
@@ -195,12 +197,17 @@ export function drawBudget(b, gone) {
     return "<p>" + budget + " Clues preserve the deck until the final round.</p>";
 }
 export function scoreBreakdown() {
-    const built = game.s.t.reduce((a, b) => a + b, 0), ceiling = material(game.s.t, Array.from({ length: 25 }, (_, c) => counts[rank(c)] - game.discards[c] -
+    const last = game.log.at(-1);
+    const terminalDiscard = last?.s.last === 1 && last.a[0] === "discard";
+    const discards = terminalDiscard ? last.context.discards : game.discards;
+    const built = game.s.t.reduce((a, b) => a + b, 0), ceiling = material(game.s.t, Array.from({ length: 25 }, (_, c) => counts[rank(c)] - discards[c] -
         Number(rank(c) <= game.s.t[suit(c)]))).ceiling;
     const losses = [];
     let lessonTurn = -1, lesson = "", largestAvoidableLoss = 0;
     for (let i = 0; i < game.log.length; i++) {
         const e = game.log[i], [t, x] = e.a, b = e.s, c = b.h[b.p][x];
+        if (t === "discard" && b.last === 1)
+            continue;
         if (t !== "discard" && (t !== "play" || playable(b, c))) {
             continue;
         }
@@ -223,7 +230,6 @@ export function scoreBreakdown() {
                 "</button> Lost points: " + loss + ".</li>");
         }
     }
-    const last = game.log.at(-1);
     if (lessonTurn < 0 && last?.s.last === 1 && last.a[0] !== "play") {
         const plays = last.rows.filter((r) => r.a[0] === "play");
         const sure = plays.find((r) => r.certainPlay);
@@ -275,7 +281,7 @@ export function scoreBreakdown() {
         (25 - ceiling) + " points lost with last copies · " + (ceiling - built) +
         (ceiling - built === 1 ? " unbuilt point still had" : " unbuilt points still had") +
         " the copies needed " +
-        (over(game.s) ? "when the game ended." : "when practice stopped.") +
+        (terminalDiscard ? "before the final discard." : over(game.s) ? "when the game ended." : "when practice stopped.") +
         (game.s.f === 0
             ? " The third blown fuse reset the score to zero."
             : "") +
@@ -457,7 +463,10 @@ function pointAmount(points) {
     return points > 0 && points < .01 ? "<0.01" : points.toFixed(2);
 }
 /** Odds from the actor's information at decision time, never from the actual draw. */
-export function oddsText(row, key, rules = game.rules, alternatives = []) {
+export function oddsText(row, key, rules = game.rules, alternatives = [], state = game.s) {
+    if (row.a[0] === "discard" && state.last === 1) {
+        return "Every discard ends the game at " + score(state) + ". No one has another turn to play the card.";
+    }
     let text = key === "literal" && row.literalDetail ? row.literalDetail : row.detail;
     if (row.a[0] === "play") {
         const odds = key === "literal" ? row.literalPlayOdds ?? row.playOdds : row.playOdds;
@@ -548,7 +557,7 @@ function committedInspector(turn) {
     }
     return '<details class="move-inspector" id="move-inspector-' + turn +
         '"><summary data-click="inspect-odds" data-turn="' + turn +
-        '">Odds and rankings · turn ' + (turn + 1) + '</summary><p>' + oddsText(row, key, entry.context.rules, entry.rows) +
+        '">Odds and rankings · turn ' + (turn + 1) + '</summary><p>' + oddsText(row, key, entry.context.rules, entry.rows, entry.s) +
         '</p>' + ranks + '</details>';
 }
 export function latestMoveInspector() {
@@ -616,6 +625,9 @@ export function eventMarker(v) {
     if (!e) {
         return "";
     }
+    if (e.last && v.s.last === 1 && v.a[0] === "discard") {
+        return ' <strong class="copyflag">Last copy discarded · score unchanged</strong>';
+    }
     const text = e.last
         ? "Last copy lost · " +
             (e.loss
@@ -632,7 +644,9 @@ export function pileView(b, ctx, upto) {
     for (const entry of game.log.slice(0, upto)) {
         const e = copyEvent(entry);
         if (e?.last) {
-            losses.set(e.c, e.loss);
+            losses.set(e.c, entry.s.last === 1 && entry.a[0] === "discard"
+                ? "Last copy discarded · score unchanged"
+                : "Last copy lost · −" + e.loss + " pts");
         }
     }
     const lines = ctx.discards.flatMap((n, c) => {
@@ -640,7 +654,7 @@ export function pileView(b, ctx, upto) {
             return [];
         }
         const status = losses.has(c)
-            ? "Last copy lost · −" + losses.get(c) + " pts"
+            ? losses.get(c)
             : stock.loss[c]
                 ? "! One copy left"
                 : rank(c) <= b.t[suit(c)]
