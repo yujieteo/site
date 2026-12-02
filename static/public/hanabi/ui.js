@@ -39,10 +39,17 @@ function advance() {
         advance();
     });
 }
-function setReview(i) {
+let explicitReviewIndex = null;
+function setReview(i, fromSelector = false) {
+    explicitReviewIndex = i;
     game.review = i;
     render();
-    document.getElementById("decision")?.focus();
+    if (fromSelector) {
+        document.querySelector('[data-change="review-turn"]')?.focus();
+    }
+    else {
+        document.getElementById("decision")?.focus();
+    }
 }
 function turn(a, advice = null) {
     selectedCard = null;
@@ -152,6 +159,7 @@ function propose(a, advice = null) {
     document.getElementById("coaching")?.focus();
 }
 function finish() {
+    explicitReviewIndex = null;
     stopRatings();
     selectedCard = null;
     game.pending = null;
@@ -462,7 +470,7 @@ function openPractice() {
     if (practice || game.autoPicking || game.curtain && !game.ended)
         return;
     const exercise = game.ended
-        ? initialReviewPractice(game.logSeat < game.humanCount ? createPersonalPractice(game.log, game.logSeat) : null)
+        ? initialReviewPractice(game.logSeat < game.humanCount ? createPersonalPractice(game.log, game.logSeat, explicitReviewIndex) : null, explicitReviewIndex)
         : initialPractice(nextPracticeRound);
     const root = tableRoot(), table = document.createElement("div");
     table.id = "paused-table";
@@ -716,6 +724,7 @@ function selectElement(id) {
     return element;
 }
 function newGame() {
+    explicitReviewIndex = null;
     stopHistoryRatings();
     selectedCard = null;
     previewOrigin = "";
@@ -821,6 +830,7 @@ function connectControls() {
         "finish": finish,
         "highlight-player"(el) {
             if (el instanceof HTMLSelectElement) {
+                explicitReviewIndex = null;
                 game.logSeat = Number(el.value);
                 render();
             }
@@ -852,8 +862,7 @@ function connectControls() {
         },
         "review-turn"(el) {
             if (el instanceof HTMLSelectElement) {
-                game.review = Number(el.value);
-                render();
+                setReview(Number(el.value), true);
             }
         },
         "score-move"() {

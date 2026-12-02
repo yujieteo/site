@@ -79,11 +79,11 @@ export function initialPractice(round = 0) {
         correctCount: 0,
     };
 }
-export function initialReviewPractice(personal) {
+export function initialReviewPractice(personal, selectedIndex = null) {
     if (personal) {
         return {
             ...initialPractice(),
-            reviewHand: { ...personal, fromGame: true },
+            reviewHand: { ...personal, source: selectedIndex !== null && personal.turn !== selectedIndex + 1 ? "alternative" : "game" },
         };
     }
     const sample = practiceCases[1];
@@ -91,7 +91,7 @@ export function initialReviewPractice(personal) {
         ...initialPractice(),
         reviewHand: {
             ...sample,
-            fromGame: false,
+            source: "sample",
             players: 3,
             clues: 0,
             cards: sample.cards.map((card) => ({
@@ -269,9 +269,11 @@ export function practiceView(state) {
                     : "<p>" + state.correctCount + " of 2 safe choices.</p>") +
                 "</div>";
     }
-    const heading = review
-        ? (review.fromGame ? "Your game · Turn " + review.turn : "Sample hand")
-        : "Try a discard · " + (state.index + 1) + " of 2";
+    let heading = "Try a discard · " + (state.index + 1) + " of 2";
+    if (review) {
+        heading = review.source === "sample" ? "Sample hand" :
+            (review.source === "alternative" ? "Another turn from your game" : "Your game") + " · Turn " + review.turn;
+    }
     const subtitle = review
         ? review.players + " players · " + review.clues +
             (review.clues === 1 ? " clue token" : " clue tokens")
