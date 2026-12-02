@@ -428,6 +428,14 @@ function humanOptions(n) {
     const el = selectElement("humans"), v = Math.min(n, +el.value);
     el.innerHTML = Array.from({ length: n }, (_, i) => opt(i + 1, v)).join("");
 }
+const practiceRoundKey = "hanabi-practice-next-round-v1";
+let nextPracticeRound = 0;
+try {
+    nextPracticeRound = window.localStorage.getItem(practiceRoundKey) === "1" ? 1 : 0;
+}
+catch {
+    // Private browsing can still rotate rounds during this visit.
+}
 let practice = null;
 let tableNeedsUpdate = false;
 function showPractice(focusId) {
@@ -452,7 +460,7 @@ function openPractice() {
     panel.className = "panel";
     panel.setAttribute("aria-labelledby", "practice-title");
     root.append(table, panel);
-    practice = initialPractice();
+    practice = initialPractice(nextPracticeRound);
     tableNeedsUpdate = false;
     showPractice("practice-title");
 }
@@ -694,7 +702,7 @@ function connectControls() {
         "practice-open": openPractice,
         "practice-close": closePractice,
         "practice-card"(el) {
-            if (!practice)
+            if (!practice || practice.committed)
                 return;
             const input = document.getElementById("practice-reason");
             if (input instanceof HTMLInputElement)
@@ -704,12 +712,21 @@ function connectControls() {
             document.querySelector('#discard-practice [aria-pressed="true"]')?.focus();
         },
         "practice-check"() {
-            if (!practice)
+            if (!practice || practice.committed)
                 return;
             const input = document.getElementById("practice-reason");
             if (input instanceof HTMLInputElement)
                 practice.reason = input.value;
             practice = commitPractice(practice);
+            if (practice.index === 1 && practice.committed) {
+                nextPracticeRound = practice.round === 0 ? 1 : 0;
+                try {
+                    window.localStorage.setItem(practiceRoundKey, String(nextPracticeRound));
+                }
+                catch {
+                    // Keep the in-memory round when persistence is unavailable.
+                }
+            }
             showPractice("practice-feedback");
         },
         "practice-next"() {
@@ -828,6 +845,17 @@ function connectControls() {
                 return;
             }
             selectedCard = { seat, slot };
+            if (seat === game.s.p && game.s.k < 8) {
+                const { rows, risk } = evaluate();
+                if (risk[slot].prob > 0 && !rows[0].literalRated && activeRows !== rows) {
+                    // Start while the player chooses an action. Refresh only an open preview
+                    // so completing the comparison leaves the card menu's focus intact.
+                    requestRatings(rows, snapshot(), () => {
+                        if (game.pending)
+                            render();
+                    });
+                }
+            }
             render();
             document.getElementById("card-actions-title")?.focus();
         },
