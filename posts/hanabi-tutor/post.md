@@ -13,6 +13,8 @@ Red needs a 2. Alex goes next and holds a red 4 on the left and a red 2 on the r
 
 Swap those cards and the same clue would cost a fuse. Tap a teammate’s card to try a colour or number clue. If the tutor spots a risk, you can change your move before you commit.
 
+For another way to set up a play, turn on **Number play clues** in Table settings before anyone moves. Suppose Alex holds a playable blue 2 in slot 2 and a newer blue 3. A 2 clue asks Alex to play if it touches only that blue 2. This agreement works for 2s, 3s and 4s outside the oldest slot.
+
 ## Can I discard it?
 
 Discarding earns a clue. If blue is at 3, a blue 2 is safe to discard. A blue 4 is still useful. Check the discard pile: if the other blue 4 is there, losing this one also puts the blue 5 out of reach.
