@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-only
 import { allMask, counts, maskFor, material, rank, rankMasks, suit, } from "./cards.js";
-import { clueMasks, conventionSlot, findRelay, relayCue, sharedClue, } from "./conventions.js";
+import { clueMasks, conventionSlot, remembersColour, findRelay, relayCue, sharedClue, } from "./conventions.js";
 import { moves, playable } from "./engine.js";
 import { endPlayOdds } from "./probability.js";
 import { game } from "./state.js";
@@ -89,7 +89,8 @@ function humanClue(w, ready) {
                         newPlays++;
                     }
                 }
-                const signal = conventionSlot([type, value, p], w) >= 0;
+                const memory = type === "color" && remembersColour(game.rules, n);
+                const signal = memory || conventionSlot([type, value, p], w) >= 0;
                 const focus = hand[newest];
                 if (signal) {
                     if (!playable(w, focus))
@@ -115,7 +116,8 @@ function humanClue(w, ready) {
                 const reason = newPlays > 1 ? "One clue sets up more than one scoring card." :
                     signal ? (type === "rank"
                         ? "This number clues a single card outside the oldest slot. Your next teammate can play it."
-                        : "Your next teammate can play the newest card of this colour.") :
+                        : memory ? "The newest card of this colour matches the next rank on its stack. Your teammate can remember that rank."
+                            : "Your next teammate can play the newest card of this colour.") :
                         save || saveFive ? "Mark the last copy before its holder might discard it." :
                             "This clue lets a teammate identify a scoring card.";
                 best = { action: [type, value, p], value: priority, reason };

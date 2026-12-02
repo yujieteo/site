@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-only
 import { copy, counts, material, name, rank, suit, suits } from "./cards.js";
-import { decodedEntry, livePlan, matchesCode, sharedExplanation, signalsAfter, } from "./conventions.js";
+import { decodedEntry, falseRememberedColour, rememberedColour, remembersColour, livePlan, matchesCode, sharedExplanation, signalsAfter, } from "./conventions.js";
 import { next, playable } from "./engine.js";
 import { evaluate, selectable } from "./ratings.js";
 import { game, who } from "./state.js";
@@ -60,7 +60,8 @@ export function label(s, [t, x, p], reveal = true) {
 }
 export function chooseBot() {
     const remaining = Array.from({ length: 25 }, (_, c) => counts[rank(c)] - game.discards[c] - Number(rank(c) <= game.s.t[suit(c)]));
-    const know = game.possible.map((hand) => hand.map((list) => list.reduce((mask, c) => mask | (1 << c), 0)));
+    const knowledge = !game.useSignal && remembersColour(game.rules, game.players) ? game.literalPossible : game.possible;
+    const know = knowledge.map((hand) => hand.map((list) => list.reduce((mask, c) => mask | (1 << c), 0)));
     return continuation({
         ...game.s,
         remaining,
@@ -71,6 +72,10 @@ export function chooseBot() {
 }
 export function act(a, advice = null) {
     const [t, x, p] = a;
+    const mark = game.useSignal ? rememberedColour(a, game.s) : null;
+    if (mark && falseRememberedColour(a, game.s)) {
+        throw Error("The newest touched card does not match the next rank of this colour.");
+    }
     const advanced = next(game.s, a);
     const plan = game.rules.coded && a.length === 3 ? livePlan() : null;
     if (plan && !matchesCode(a, plan)) {
@@ -114,6 +119,8 @@ export function act(a, advice = null) {
             if (property(c) === x)
                 game.notes[p][i][t === "color" ? 0 : 1] = x;
         });
+        if (mark)
+            game.possible[p][mark.slot] = [mark.card];
     }
     else {
         if (t === "discard" || !playable(game.s, game.s.h[game.s.p][x])) {

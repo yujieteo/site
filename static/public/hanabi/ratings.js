@@ -1,12 +1,15 @@
 // SPDX-License-Identifier: GPL-3.0-only
-import { allMask, counts, material, rank, suit, updateKnowledge, } from "./cards.js";
-import { clueMasks, completesRelay, conventionSlot, livePlan, matchesCode, mergeShared, relayCue, sharedExplanation, sharedPlan, signalsAfter, validRelay, } from "./conventions.js";
+import { allMask, counts, material, name, rank, suit, updateKnowledge, } from "./cards.js";
+import { clueMasks, completesRelay, conventionSlot, falseRememberedColour, rememberedColour, remembersColour, livePlan, matchesCode, mergeShared, relayCue, sharedExplanation, sharedPlan, signalsAfter, validRelay, } from "./conventions.js";
 import { moves, next, over, playable, score } from "./engine.js";
 import { chance, distribution, visitOrders } from "./probability.js";
 import { game } from "./state.js";
 import { continuation, fiveSaveSeat, isSaveAction } from "./strategy.js";
 export function policyReason(a, signal, own, loss, saveSeat = -1, risks = null) {
     const [t, i, p] = a, odds = t === "play" ? chance(own[i], (c) => playable(game.s, c)) : 0;
+    if (signal && falseRememberedColour(a, game.s)) {
+        return "The newest touched card does not match the rank this colour clue promises.";
+    }
     const requested = signal && game.lastSignal !== null &&
         chance(own[game.lastSignal], (c) => playable(game.s, c)) > 0;
     if (requested) {
@@ -140,6 +143,9 @@ export function simulate(world, knowledge, remaining, first, agreement, initialS
             }
             const seat = action[2];
             updateKnowledge(w.know[seat], w.h[seat], type, slot);
+            const mark = agreement ? rememberedColour(action, w) : null;
+            if (mark && !falseRememberedColour(action, w))
+                w.know[seat][mark.slot] = 1 << mark.card;
         }
         else {
             w.know[w.p].splice(slot, 1);
@@ -279,7 +285,9 @@ export function pairedRatings(rows, model, signalModel, remaining, own, conditio
         const code = signal && game.rules.coded ? livePlan() : null;
         const truthful = code
             ? rows.filter((r) => r.a.length !== 3 || matchesCode(r.a, code))
-            : rows;
+            : signal && remembersColour(game.rules, game.players)
+                ? rows.filter((r) => !falseRememberedColour(r.a, game.s))
+                : rows;
         for (const r of rows) {
             r[`${key}Deal`] = simulate(actual, knowledge, remaining, r.a, signal, game.lastSignal ?? -1);
         }
@@ -310,10 +318,10 @@ export function pairedRatings(rows, model, signalModel, remaining, own, conditio
         const pool = selectable(rows, key), eligible = new Set(pool);
         const top = rows.indexOf(pool.reduce((best, r) => r[key] > best[key] ? r : best));
         if (game.s.last === 1) {
-            const legalMax = Math.max(...rows.map((r) => r[key]));
+            const legalMax = Math.max(...truthful.map((r) => r[key]));
             for (const r of rows) {
                 r[`${key}LegalMax`] = legalMax;
-                r[`${key}LegalBest`] = Math.abs(r[key] - legalMax) < 1e-10;
+                r[`${key}LegalBest`] = truthful.includes(r) && Math.abs(r[key] - legalMax) < 1e-10;
             }
         }
         rows.forEach((r, i) => {
@@ -335,7 +343,7 @@ export function pairedRatings(rows, model, signalModel, remaining, own, conditio
     }
 }
 export function evaluate(run = false) {
-    if (!game.rules.coded)
+    if (!game.rules.coded && !remembersColour(game.rules, game.players))
         return evaluateView(run);
     if (game.cached && (!run || game.cached.rows[0].focusRated)) {
         return game.cached;
@@ -493,7 +501,8 @@ export function evaluateView(run = false, only = null) {
                     ? "Both relay plays score in order."
                     : "At least one relay play would miss.";
             }
-            const slot = conventionSlot(a, game.s);
+            const mark = rememberedColour(a, game.s);
+            const slot = mark?.slot ?? conventionSlot(a, game.s);
             if (slot >= 0 && canAct) {
                 const ready = fits(game.s.h[p][slot]), odds = chance(after.prob[slot], fits);
                 playSignal = ready;
@@ -511,6 +520,10 @@ export function evaluateView(run = false, only = null) {
                     ? "This play signal adds " + extra.toFixed(2) +
                         " bits about whether the card can score."
                     : "Following this signal would cost a fuse.";
+                if (mark)
+                    comparison = ready
+                        ? "The newest touched card is " + name(mark.card) + ". Its rank stays the same if the stack advances."
+                        : "The newest touched card does not match the promised rank.";
             }
         }
         function copyExposure(probabilities) {

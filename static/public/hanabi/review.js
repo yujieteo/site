@@ -1,4 +1,4 @@
-import { conventionSlot, counts, evaluate, memoryAdvice, game, label, material, name, next, over, playable, rank, relayCue, score, suit, suits, who, } from "./core.js";
+import { conventionSlot, counts, evaluate, memoryAdvice, game, label, material, name, next, over, playable, rank, relayCue, rememberedColour, score, suit, suits, who, } from "./core.js";
 /** A final discard banks the current score. Its opportunity cost is exact
  * before the ratings worker runs, using the acting seat's public odds. */
 function finalScoringPlay(state, rows, key) {
@@ -117,14 +117,18 @@ export function whatToLearn(e, r, key) {
 function allLegalDiscard(e) {
     return e.a[0] === "discard" && e.context.rules.human;
 }
+function legalRows(rows, key) {
+    return rows.filter((row) => !row[`${key}Rated`] || row[`${key}DealRank`] !== null);
+}
 function legalRank(row, rows, key) {
     return 1 + rows.filter((other) => other[key] > row[key] + 1e-9).length;
 }
 export function compareMoves(e, key) {
     const allLegal = allLegalDiscard(e);
-    const ranked = e.rows.map((row) => ({
+    const legal = legalRows(e.rows, key);
+    const ranked = legal.map((row) => ({
         row,
-        place: !row[`${key}Rated`] ? null : allLegal ? legalRank(row, e.rows, key) : row[`${key}Rank`],
+        place: !row[`${key}Rated`] ? null : allLegal ? legalRank(row, legal, key) : row[`${key}Rank`],
     })).sort((left, right) => (left.place ?? Infinity) - (right.place ?? Infinity));
     return "<details><summary>Compare legal moves</summary>" +
         (allLegal ? "<p>At-time ranks compare the expected final score of every legal move. Equal scores share a rank.</p>" : "") +
@@ -147,13 +151,14 @@ export function reviewLessons(e, r, key) {
         { title: "In hindsight", metric: `${key}Deal`, rankKey: `${key}DealRank` },
     ];
     const wholePool = allLegalDiscard(e);
+    const legal = legalRows(e.rows, key);
     return (wholePool ? "" : finalTurnGap(r, key)) + '<div class="leaders">' +
         entries.map(({ title, metric, rankKey }) => {
             const allLegal = wholePool && metric === key;
-            const place = (v) => allLegal ? legalRank(v, e.rows, key) : v[rankKey];
-            const top = e.rows.filter((v) => place(v) === 1), gap = top[0][metric] - r[metric];
+            const place = (v) => allLegal ? legalRank(v, legal, key) : v[rankKey];
+            const top = legal.filter((v) => place(v) === 1), gap = top[0][metric] - r[metric];
             const yourRank = place(r);
-            const count = allLegal ? e.rows.length : metric === key ? r[`${key}Count`] : r[`${key}DealCount`];
+            const count = allLegal ? legal.length : metric === key ? r[`${key}Count`] : r[`${key}DealCount`];
             const yourPlace = yourRank
                 ? "Your move #" + yourRank + " of " + count + (allLegal ? " legal moves" : "") +
                     (gap > 0 ? " · " + gap.toFixed(metric === key ? 2 : 0) + " points behind" : "")
@@ -373,7 +378,9 @@ export function selectionHint(row, key, useHumanRule = true) {
         if (conventionSlot(humanMove, game.s) >= 0) {
             return humanMove[0] === "rank"
                 ? "Could a single number match set up a play for the next teammate?"
-                : "Could a colour clue set up a play for the next teammate?";
+                : game.rules.rememberColour && game.players >= 3
+                    ? "Could a colour clue give a teammate a scoring play?"
+                    : "Could a colour clue set up a play for the next teammate?";
         }
         return "";
     }
@@ -434,7 +441,7 @@ export function oddsText(row, key, rules = game.rules, alternatives = []) {
             const orders = row[`${key}Orders`];
             const basis = row[`${key}Exact`] ? orders > 0 ? "all " + orders + " possible orders" : "exact final-turn odds"
                 : orders + " paired sampled deals";
-            text += " Compared all " + (key === "focus" && rules.coded ? "truthful " : "") + "legal moves under " + policy + " using " + basis + ".";
+            text += " Compared all " + (key === "focus" && (rules.coded || rules.rememberColour) ? "truthful " : "") + "legal moves under " + policy + " using " + basis + ".";
             if (evidence) {
                 const kind = evidence.alternative[0];
                 const alternative = kind === "play" ? "A safer play" : kind === "discard" ? "A safer discard" : "A safer clue";
@@ -471,6 +478,7 @@ function recentOwnTurn() {
     return game.log.findLastIndex((entry) => entry.s.p === seat);
 }
 function atTimePlace(row, rows, key, human = game.rules.human) {
+    rows = legalRows(rows, key);
     if (human && row.a[0] === "discard") {
         return "#" + legalRank(row, rows, key) + " of " + rows.length + " legal moves";
     }
@@ -630,6 +638,10 @@ export function describe(v) {
             return line + "<details><summary>Decode clue</summary>" + v.codeNote + "</details>";
         if (!v.context.useSignal)
             return line;
+        const marked = rememberedColour(v.a, v.s, v.context.rules);
+        if (marked && marked.card >= 0)
+            return line + "<small>Slot " + (marked.slot + 1) +
+                " was marked as " + name(marked.card) + ".</small>";
         const relay = v.context.rules.relay ? relayCue(v.a, v.s) : null;
         if (relay)
             return line + "<small>Relay: " + who(relay.first) + " #" + (relay.lead + 1) +

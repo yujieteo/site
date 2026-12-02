@@ -50,6 +50,25 @@ export function findRelay(b) {
     }
     return best;
 }
+export function remembersColour(rules, players) {
+    return Boolean(rules.human && rules.rememberColour && !rules.coded && players >= 3);
+}
+// The engine exposes the same touched positions that a human recipient sees.
+export function rememberedColour(a, state, rules = game.rules) {
+    if (a[0] !== "color" || !remembersColour(rules, state.h.length))
+        return null;
+    const [, colour, seat] = a;
+    const slot = state.h[seat]?.findLastIndex((card) => suit(card) === colour) ?? -1;
+    if (slot < 0)
+        return null;
+    const height = state.t[colour];
+    return { slot, card: height < 5 ? colour * 5 + height : -1 };
+}
+// Truthfulness is checked by the giver, who can see the recipient's hand.
+export function falseRememberedColour(a, state, rules = game.rules) {
+    const mark = rememberedColour(a, state, rules);
+    return !!mark && a[2] !== undefined && state.h[a[2]][mark.slot] !== mark.card;
+}
 export function signalsAfter(b, a, current, tail, agreed) {
     if (!agreed)
         return [-1, -1];
