@@ -75,6 +75,8 @@ export function cardRow(b, p, ctx, view, replay, selectedCard = null) {
     const row = '<div class="handrow" role="group" aria-label="' + holder + ' hand' +
         '"' + instruction + '>' + b.h[p].map((c, i) => {
         const allowed = ctx.possible[p][i], cols = [...new Set(allowed.map(suit))], nums = [...new Set(allowed.map(rank))].sort();
+        const literal = ctx.literalPossible[p][i];
+        const inferredRank = nums.length === 1 && literal.some(id => rank(id) !== nums[0]);
         const correlated = allowed.length < cols.length * nums.length;
         if (correlated) {
             exactSets.push("<li><b>Slot " + (i + 1) + "</b> · " + allowed.map(name).join(", ") +
@@ -117,7 +119,7 @@ export function cardRow(b, p, ctx, view, replay, selectedCard = null) {
             clueText = "Unmarked";
         if (!hidden && marks.length)
             clueText = "Knows " + clueText;
-        const info = [clueText, ...status].filter(Boolean).join(" · "), preview = !hidden && !replay && clue && clue[2] === p &&
+        const info = [clueText, inferredRank ? "Rank from agreement" : "", ...status].filter(Boolean).join(" · "), preview = !hidden && !replay && clue && clue[2] === p &&
             (clue[0] === "rank" ? rank(c) : suit(c)) ===
                 clue[1];
         const id = "hand-" + p + "-slot-" + i;
@@ -135,7 +137,7 @@ export function cardRow(b, p, ctx, view, replay, selectedCard = null) {
         const description = [
             holder + " slot " + (i + 1) + (age ? ", " + age : ""),
             actual,
-            "Clues allow " + knowledgeText,
+            (literal.length === allowed.length ? "Clues allow " : "With the table agreement, ") + knowledgeText,
             correlated ? "See exact possibilities below this hand" : "",
             ...status,
             critical ? "Last copy" : "",
