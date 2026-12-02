@@ -67,6 +67,9 @@ export function conventionSlot(a, state) {
     const property = type === "rank" ? rank : suit;
     const slots = state.h[p].flatMap((c, i) => property(c) === x ? [i] : []);
     if (game.rules.human) {
+        if (game.rules.numberPlay && type === "rank" && x >= 2 && x <= 4 &&
+            slots.length === 1 && slots[0] > 0)
+            return slots[0];
         return type === "color" && slots.length ? slots[slots.length - 1] : -1;
     }
     if (game.rules.fives && type === "rank" && x === 5)
