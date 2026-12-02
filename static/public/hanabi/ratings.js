@@ -153,7 +153,34 @@ export function simulate(world, knowledge, remaining, first, agreement, initialS
     }
     return score(w);
 }
-// Enumerate distinct orders of the public unseen multiset. Every order of the
+function compareDiscards(rows, permitted, results, key, exact) {
+    const epsilon = 1e-9;
+    rows.forEach((picked, i) => {
+        if (picked.a[0] !== "discard" || picked[`${key}CopyRisk`] <= epsilon)
+            return;
+        let largestLowerGap = epsilon;
+        rows.forEach((other, j) => {
+            if (!permitted.has(other))
+                return;
+            const riskSaved = picked[`${key}CopyRisk`] - other[`${key}CopyRisk`];
+            const lossSaved = picked[`${key}CopyLoss`] - other[`${key}CopyLoss`];
+            if (Math.min(riskSaved, lossSaved) < -epsilon || Math.max(riskSaved, lossSaved) <= epsilon)
+                return;
+            const gap = other[key] - picked[key];
+            if (gap <= largestLowerGap)
+                return;
+            // Each pair plays out on identical worlds. Use a conservative sampling
+            // margin because several alternatives are inspected for each discard.
+            const n = results[i].length;
+            const squared = exact ? 0 : results[i].reduce((sum, v, k) => sum + (results[j][k] - v - gap) ** 2, 0);
+            const margin = exact ? 0 : 4.5 * Math.sqrt(squared / (n * (n - 1)));
+            if (gap - margin > largestLowerGap) {
+                largestLowerGap = gap - margin;
+                picked[`${key}DiscardEvidence`] = { alternative: other.a, gap, margin };
+            }
+        });
+    });
+}
 export function pairedRatings(rows, model, signalModel, remaining, own, conditional, unseenCounts, only) {
     const knowledge = game.possible.map((h) => h.map((list) => list.reduce((mask, c) => mask | (1 << c), 0)));
     let seed = 136917;
@@ -166,8 +193,9 @@ export function pairedRatings(rows, model, signalModel, remaining, own, conditio
         const results = rows.map(() => []), signal = key === "focus";
         // Reuse a fixed random stream for the alternative interpretation and all candidate moves.
         seed = game.possible[game.s.p].reduce((v, slot) => Math.imul(v, 31) + slot.reduce((m, c) => m + (1 << c), 0) >>> 0, 136917 + game.s.k + 31 * game.s.f + 127 * game.s.d.length);
-        const exactEnd = game.s.d.length === 0;
-        if (exactEnd && game.s.last > 1) {
+        const deckSize = game.s.d.length;
+        let exactEnd = deckSize === 0;
+        if (deckSize <= 2 && game.s.last !== 1) {
             const masks = knowledge[game.s.p].slice();
             if (signal && signalModel?.total) {
                 const ready = game.s.t.reduce((mask, top, i) => top === 5 ? mask : mask | (1 << (5 * i + top)), 0);
@@ -177,11 +205,25 @@ export function pairedRatings(rows, model, signalModel, remaining, own, conditio
                     masks[game.lastSignal] &= Array.from({ length: 25 }, (_, c) => completesRelay(game.s, c, second) ? 1 << c : 0).reduce((a, b) => a | b, 0);
                 }
             }
-            visitOrders(unseenCounts.slice(), masks, (hand) => {
-                const hands = game.s.h.slice();
-                hands[game.s.p] = hand;
-                rows.forEach((r, i) => results[i].push(simulate({ h: hands, d: [] }, knowledge, remaining, r.a, signal, game.lastSignal ?? -1)));
+            // Each complete order of the unseen multiset has equal weight, including
+            // the order of draws. Enumerating hands alone would bias duplicate cards.
+            const handSize = masks.length;
+            masks.push(...Array(deckSize).fill(allMask));
+            const orders = [];
+            const exactLimit = 192;
+            visitOrders(unseenCounts.slice(), masks, (order) => {
+                if (orders.length <= exactLimit)
+                    orders.push(order.slice());
             });
+            exactEnd = orders.length <= exactLimit;
+            if (exactEnd) {
+                for (const order of orders) {
+                    const hands = game.s.h.slice();
+                    hands[game.s.p] = order.slice(0, handSize);
+                    const world = { h: hands, d: order.slice(handSize).reverse() };
+                    rows.forEach((r, i) => results[i].push(simulate(world, knowledge, remaining, r.a, signal, game.lastSignal ?? -1)));
+                }
+            }
         }
         for (let n = 0; n < samples && !exactEnd; n++) {
             const sampler = signal && signalModel?.total ? signalModel : model;
@@ -230,6 +272,22 @@ export function pairedRatings(rows, model, signalModel, remaining, own, conditio
                 : null;
             r[`${key}DealCount`] = truthful.length;
         }
+        // Rank every legal first move, but never coach the player to issue a false
+        // play signal or ignore a viable request that their table agreed to follow.
+        const coachingAlternatives = truthful.filter(({ a }) => {
+            if (!signal)
+                return true;
+            if (signalModel?.total)
+                return a[0] === "play" && a[1] === game.lastSignal;
+            if (a[2] === undefined)
+                return true;
+            const relay = relayCue(a, game.s);
+            if (relay)
+                return validRelay(relay, game.s);
+            const slot = conventionSlot(a, game.s);
+            return slot < 0 || playable(game.s, game.s.h[a[2]][slot]);
+        });
+        compareDiscards(rows, new Set(coachingAlternatives), results, key, exactEnd);
         const pool = selectable(rows, key), eligible = new Set(pool);
         const top = rows.indexOf(pool.reduce((best, r) => r[key] > best[key] ? r : best));
         if (game.s.last === 1) {
@@ -423,11 +481,29 @@ export function evaluateView(run = false, only = null) {
                     : "Following this signal would cost a fuse.";
             }
         }
+        function copyExposure(probabilities) {
+            if (p !== undefined)
+                return [0, 0];
+            let probability = 0, expected = 0;
+            probabilities[x].forEach((weight, card) => {
+                const loss = stock.loss[card];
+                if (!loss || (type === "play" && fits(card)))
+                    return;
+                probability += weight;
+                expected += weight * loss;
+            });
+            return [probability, expected];
+        }
+        const [literalCopyRisk, literalCopyLoss] = copyExposure(own);
+        const [focusCopyRisk, focusCopyLoss] = conditional?.total
+            ? copyExposure(conditional.prob)
+            : [literalCopyRisk, literalCopyLoss];
         return {
             a,
             literal,
             focus,
             ...unrated,
+            literalCopyRisk, literalCopyLoss, focusCopyRisk, focusCopyLoss,
             usefulClue,
             playSignal,
             playOdds: type === "play" ? chance(own[x], fits) : undefined,
