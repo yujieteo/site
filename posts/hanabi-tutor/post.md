@@ -19,4 +19,4 @@ Discarding earns a clue. If blue is at 3, a blue 2 is safe to discard. A blue 4 
 
 Before giving a clue, check whether your teammate already knows what to play. A number clue can sometimes identify two different scoring cards at once. With one turn left and two fuses, try for a point if you can: a miss leaves the team’s score intact.
 
-After a move, open its odds and rankings to compare what you could know then with what worked on that deal.
+Choose **Try a discard** to practise reading the stacks and counting copies without spending a turn. After a move, open its odds and rankings to compare what you could know then with what worked on that deal.
