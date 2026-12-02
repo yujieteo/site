@@ -8,12 +8,12 @@ function lastPlayGain(state, odds) {
 }
 /** A final discard banks the current score. Its opportunity cost is exact
  * before the ratings worker runs, using the acting seat's public odds. */
-function finalScoringPlay(state, rows, key) {
+function finalScoringPlay(state, rows, key, includeRestricted = false) {
     if (state.last !== 1)
         return null;
     let best = null;
     for (const row of rows) {
-        if (row.a[0] !== "play" || row[`${key}Restriction`])
+        if (row.a[0] !== "play" || (!includeRestricted && row[`${key}Restriction`]))
             continue;
         const odds = publicPlayOdds(row, key);
         if (odds === undefined)
@@ -31,9 +31,9 @@ function supportedTempo(row, key) {
         ? evidence : undefined;
 }
 export function whatToLearn(e, r, key) {
-    const moveRank = r[`${key}Rank`], actual = r[`${key}DealRank`], [type, i, p] = e.a;
+    const moveRank = key === "literal" && r.literalRated ? legalRank(r, e.rows, key) : r[`${key}Rank`], actual = r[`${key}DealRank`], [type, i, p] = e.a;
     if (type === "discard" && e.s.last === 1) {
-        const play = finalScoringPlay(e.s, e.rows, key);
+        const play = finalScoringPlay(e.s, e.rows, key, key === "literal");
         if (play) {
             const safety = r[`${key}CopyRisk`] === 0 ? " Your clues ruled out losing a needed last copy." : "";
             return "Discarding ended the game at " + score(e.s) + "." + safety +
@@ -42,7 +42,7 @@ export function whatToLearn(e, r, key) {
                 ? "Playing it would have earned one more point."
                 : "Playing it was worth " + pointAmount(play.gain) + " more points on average.");
         }
-        const agreement = r[`${key}Restriction`];
+        const agreement = key === "focus" && r.focusRestriction;
         return "Every discard ends the game at " + score(e.s) + "." + (agreement ? " " + agreement : "");
     }
     if (type === "discard" && r[`${key}Rated`]) {
@@ -81,7 +81,7 @@ export function whatToLearn(e, r, key) {
             ? "Your move ranked first both before and after the reveal."
             : "Your move ranked first with what you knew. The reveal favoured another move.";
     }
-    if (r[`${key}Close`] && !r[`${key}Exact`]) {
+    if (closeToDisplayedLeader(r, e.rows, key)) {
         return "The estimated scores are too close to call.";
     }
     if (e.context.rules.human && key === "focus" && e.humanChoice === e.a.join()) {
@@ -105,8 +105,8 @@ export function whatToLearn(e, r, key) {
             lesson =
                 "Which teammate gained a playable card from this signal?";
         }
-        else if (r.detail.startsWith("0.00 bits")) {
-            lesson =
+        else if ((key === "literal" ? r.literalDetail ?? r.detail : r.detail).startsWith("0.00 bits")) {
+            lesson = key === "literal" ? "The clue repeated information your teammate already had." :
                 "The matches were already known. Did your agreement give the clue a new meaning?";
         }
         else {
@@ -121,21 +121,48 @@ export function whatToLearn(e, r, key) {
         ? "Your move ranked first after the reveal. "
         : "") + lesson;
 }
-function allLegalDiscard(e) {
-    return e.a[0] === "discard" && e.context.rules.human;
+function usesLegalRanks(key, move, human) {
+    return key === "literal" || (human && move[0] === "discard");
 }
 function legalRows(rows, key) {
-    return rows.filter((row) => !row[`${key}Rated`] || row[`${key}DealRank`] !== null);
+    return key === "literal" ? rows : rows.filter((row) => !row.focusRated || row.focusDealRank !== null);
 }
 function legalRank(row, rows, key) {
-    return 1 + rows.filter((other) => other[key] > row[key] + 1e-9).length;
+    let place = 1;
+    for (const other of rows)
+        if (other[key] > row[key] + 1e-9)
+            place++;
+    return place;
+}
+// The worker estimates sampling uncertainty against its recommendation leader.
+// Use that interval in a literal ranking only if it also leads all legal moves.
+function closeToDisplayedLeader(row, rows, key) {
+    if (row[`${key}Exact`] || !row[`${key}Close`])
+        return false;
+    if (key !== "literal")
+        return true;
+    const policyMax = row.literal + row.literalGap;
+    return !rows.some(other => other.literal > policyMax + 1e-9);
+}
+// For a full comparison, sort once and count moves with strictly higher scores.
+function legalPlaces(rows, key) {
+    const ordered = rows.filter(row => row[`${key}Rated`]).sort((a, b) => b[key] - a[key]);
+    const places = new Map();
+    let ahead = 0;
+    for (const row of ordered) {
+        while (ordered[ahead][key] > row[key] + 1e-9)
+            ahead++;
+        places.set(row, ahead + 1);
+    }
+    return places;
 }
 export function compareMoves(e, key) {
-    const allLegal = allLegalDiscard(e);
+    const allLegal = usesLegalRanks(key, e.a, e.context.rules.human);
     const legal = legalRows(e.rows, key);
+    const places = allLegal ? legalPlaces(legal, key) : null;
     const ranked = legal.map((row) => ({
         row,
-        place: !row[`${key}Rated`] ? null : allLegal ? legalRank(row, legal, key) : row[`${key}Rank`],
+        place: !row[`${key}Rated`] ? null : places ? places.get(row) ?? null : row[`${key}Rank`],
     })).sort((left, right) => (left.place ?? Infinity) - (right.place ?? Infinity));
     return "<details><summary>Compare legal moves</summary>" +
         (allLegal ? "<p>At-time ranks compare the expected final score of every legal move. Equal scores share a rank.</p>" : "") +
@@ -157,12 +184,13 @@ export function reviewLessons(e, r, key) {
         },
         { title: "In hindsight", metric: `${key}Deal`, rankKey: `${key}DealRank` },
     ];
-    const wholePool = allLegalDiscard(e);
+    const wholePool = usesLegalRanks(key, e.a, e.context.rules.human);
     const legal = legalRows(e.rows, key);
+    const places = wholePool ? legalPlaces(legal, key) : null;
     return (wholePool ? "" : finalTurnGap(r, key)) + '<div class="leaders">' +
         entries.map(({ title, metric, rankKey }) => {
-            const allLegal = wholePool && metric === key;
-            const place = (v) => allLegal ? legalRank(v, legal, key) : v[rankKey];
+            const allLegal = places && metric === key;
+            const place = (v) => allLegal ? places.get(v) ?? null : v[rankKey];
             const top = legal.filter((v) => place(v) === 1), gap = top[0][metric] - r[metric];
             const yourRank = place(r);
             const count = allLegal ? legal.length : metric === key ? r[`${key}Count`] : r[`${key}DealCount`];
@@ -510,7 +538,7 @@ export function oddsText(row, key, rules = game.rules, alternatives = [], state 
         }
     }
     const perfect = row[`${key}Perfect`];
-    if (row[`${key}Rated`] && Number.isFinite(perfect) && row[`${key}Rank`] !== null) {
+    if (row[`${key}Rated`] && Number.isFinite(perfect) && (key === "literal" || row.focusRank !== null)) {
         const n = row[`${key}Orders`];
         text += row[`${key}Exact`]
             ? " Chance of 25/25 under this policy: " + percentChance(perfect) + "."
@@ -527,7 +555,7 @@ function recentOwnTurn() {
 }
 function atTimePlace(row, rows, key, human = game.rules.human) {
     rows = legalRows(rows, key);
-    if (human && row.a[0] === "discard") {
+    if (usesLegalRanks(key, row.a, human)) {
         return "#" + legalRank(row, rows, key) + " of " + rows.length + " legal moves";
     }
     const rank = row[`${key}Rank`];
@@ -766,7 +794,7 @@ export function best(s) {
 }
 export function finalTurnGap(r, key) {
     const max = r[`${key}LegalMax`];
-    if (max === undefined) {
+    if (key === "literal" || max === undefined) {
         return "";
     }
     const policyMax = r[key] + r[`${key}Gap`];
@@ -783,7 +811,7 @@ export function rankPair(r, rows, replay, key, human = game.rules.human) {
     const rated = r[`${key}Rated`];
     const box = (title, value, sub) => "<div><small>" + title + "</small><b>" + value + "</b><small>" + sub +
         "</small></div>";
-    return (human && r.a[0] === "discard" ? "" : finalTurnGap(r, key)) + '<div class="ratings">' +
+    return (usesLegalRanks(key, r.a, human) ? "" : finalTurnGap(r, key)) + '<div class="ratings">' +
         box("At the time", rated ? atTimePlace(r, rows, key, human) : "…", rated ? r[key].toFixed(2) + " expected points" : "Calculating") +
         box("In hindsight", replay && rated
             ? (r[`${key}DealRank`] ? "#" + r[`${key}DealRank`] + " of " + r[`${key}DealCount`] : "Outside agreement")
@@ -792,7 +820,7 @@ export function rankPair(r, rows, replay, key, human = game.rules.human) {
             : "After you confirm") + "</div>" +
         (r.error
             ? "<p>Ranks unavailable for this turn.</p>"
-            : rated && r.a[0] !== "discard" && !r[`${key}Exact`] && r[`${key}Close`]
+            : rated && r.a[0] !== "discard" && closeToDisplayedLeader(r, rows, key)
                 ? "<small>Too close to separate from the estimated leader.</small>"
                 : "");
 }
