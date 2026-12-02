@@ -1,5 +1,16 @@
 export const suits = ["Red", "Yellow", "Green", "Blue", "White"], icons = ["◆", "☀", "♣", "●", "✦"], inks = ["#b62037", "#ffdb35", "#17612c", "#174ab6", "#ffffff"], faces = ["#fff", "#21201c", "#fff", "#fff", "#21201c"], counts = [0, 3, 2, 2, 2, 1];
 export const suit = (c) => Math.floor(c / 5), rank = (c) => c % 5 + 1, name = (c) => suits[suit(c)] + " " + rank(c), copy = (value) => structuredClone(value);
+export function groupedFaces(ids) {
+    if (ids.length < 4)
+        return;
+    if (ids.every(id => rank(id) === rank(ids[0]))) {
+        const colours = ids.length === suits.length ? "any colour" : ids.map(id => suits[suit(id)]).join(", ");
+        return "Rank " + rank(ids[0]) + " · " + colours;
+    }
+    if (ids.every(id => suit(id) === suit(ids[0]))) {
+        return suits[suit(ids[0])] + " · " + (ids.length === 5 ? "any rank" : "ranks " + ids.map(rank).join(", "));
+    }
+}
 export const colours = 5;
 export function material(stacks, remaining) {
     const tops = stacks.map((top, i) => {
