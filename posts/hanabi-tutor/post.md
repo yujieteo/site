@@ -17,6 +17,8 @@ For another way to set up a play, turn on **Number play clues** in Table setting
 
 With three or more players, you can also agree on **Colour play clues to anyone**. Suppose red needs a 2 and Alex goes after Sam. You clue Alex red. Alex remembers “my rightmost red is a 2.” If Sam plays red 2 first, Alex can discard theirs.
 
+In 1,024 five-player bot deals played both ways, this agreement raised the average from 18.93 to 19.76. The bots left fewer reachable points unbuilt, 3.51 per game versus 4.16, although they lost more reachable fives. You can try the rule in the three-player clue exercise, then turn it on for your own table. [Download the paired deals and comparison](https://github.com/yujieteo/hanabi-tutor/releases/download/v1.21.0/colour-agreement-benchmark.zip).
+
 ## Can I discard it?
 
 Discarding earns a clue. If blue is at 3, a blue 2 is safe to discard. A blue 4 is still useful. Check the discard pile: if the other blue 4 is there, losing this one also puts the blue 5 out of reach.
