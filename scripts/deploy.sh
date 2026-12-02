@@ -29,22 +29,30 @@ ssh deploy@10.8.0.1 site < "${archive}"
 pages=(/ /llms.txt /api/ /api/manifest.json /deals/ /calls/ /speed-read/)
 for dir in "${src}"/dist/essays/*/; do pages+=("/essays/$(basename "${dir}")/"); done
 failed=0
-for path in "${pages[@]}"; do
-  headers=$(curl -sS -o /dev/null -D - --max-time 20 "${site}${path}" | tr -d '\r' | tr '[:upper:]' '[:lower:]')
-  status=$(head -n 1 <<< "${headers}" | cut -d ' ' -f 2)
-  if [[ "${status}" != 200 ]]; then
-    echo "FAIL ${path}: HTTP ${status}"
-    failed=1
-    continue
-  fi
-  if [[ "${path}" = "/" ]]; then
-    for header in content-security-policy strict-transport-security x-content-type-options cache-control last-modified; do
-      grep -q "^${header}:" <<< "${headers}" || { echo "FAIL ${path}: no ${header} header"; failed=1; }
-    done
-  fi
+raw_headers=$(curl -sS -o /dev/null -D - --max-time 20 "${site}/" | tr -d '\r')
+headers=$(tr '[:upper:]' '[:lower:]' <<< "${raw_headers}")
+status=$(head -n 1 <<< "${headers}" | cut -d ' ' -f 2)
+if [[ "${status}" != 200 ]]; then
+  echo "FAIL /: HTTP ${status}"
+  failed=1
+else
+  for header in content-security-policy strict-transport-security x-content-type-options cache-control last-modified; do
+    grep -q "^${header}:" <<< "${headers}" || { echo "FAIL /: no ${header} header"; failed=1; }
+  done
+fi
+# Check all remaining key pages in one curl call so HTTP/1.1 keep-alive reuses a single TCP connection.
+curl_args=()
+for path in "${pages[@]:1}"; do
+  curl_args+=(-o /dev/null "${site}${path}")
 done
+while read -r url code; do
+  if [[ "${code}" != 200 ]]; then
+    echo "FAIL ${url#"${site}"}: HTTP ${code}"
+    failed=1
+  fi
+done < <(curl -sS --max-time 20 -w '%{url_effective} %{http_code}\n' "${curl_args[@]}")
 # A repeat request is answered with 304, so a reader's cache works.
-modified=$(curl -sS -o /dev/null -D - "${site}/" | tr -d '\r' | sed -n 's/^[Ll]ast-[Mm]odified: //p')
+modified=$(sed -n 's/^[Ll]ast-[Mm]odified: //p' <<< "${raw_headers}")
 code=$(curl -sS -o /dev/null -w '%{http_code}' -H "If-Modified-Since: ${modified}" "${site}/")
 [[ "${code}" = 304 ]] || { echo "FAIL /: a repeat request got ${code}, not 304"; failed=1; }
 # The live manifest names the commit that was just sent.
