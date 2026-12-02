@@ -2,6 +2,22 @@
 import { counts, groupedFaces, material, name, rank, suit, suits } from "./cards.js";
 import { rememberedColour, remembersColour } from "./conventions.js";
 import { distribution } from "./probability.js";
+export function emptyPracticeHistory() {
+    return { turns: new Set(), decisions: new Set() };
+}
+function decisionKey(cards) {
+    const keys = cards.map(card => {
+        const outcomes = card.possibilities.map((id, i) => [id, card.losses[i]])
+            .sort((a, b) => a[0] - b[0]);
+        // Equivalent sums of probabilities can differ by floating-point roundoff.
+        return JSON.stringify([outcomes, card.risk.toPrecision(15)]);
+    });
+    return JSON.stringify(keys.sort());
+}
+export function recordPractice(history, hand) {
+    history.turns.add(hand.turn);
+    history.decisions.add(decisionKey(hand.cards));
+}
 // Walk the slot back through draws so a replacement never inherits a clue.
 function clueForCard(log, index, seat, slot, id) {
     for (let i = index - 1; i >= 0; i--) {
@@ -37,7 +53,7 @@ function explain(id, loss, remaining, tops, stacks) {
 }
 // The caller selects the reviewing human's seat. Only pre-turn public evidence
 // enters this exercise, including the other hands visible to that seat.
-export function createPersonalPractice(log, seat, selectedIndex = null) {
+export function createPersonalPractice(log, seat, selectedIndex = null, history) {
     let best = null;
     let shortest = Infinity;
     const indices = [...log.keys()];
@@ -46,6 +62,8 @@ export function createPersonalPractice(log, seat, selectedIndex = null) {
         indices.unshift(selectedIndex);
     }
     for (const index of indices) {
+        if (history?.turns.has(index + 1))
+            continue;
         const entry = log[index];
         const { s, discards, literalPossible, rules, lastSignal, relayTail, players } = entry.context;
         if (s.p !== seat || s.k >= 8 || lastSignal !== null || relayTail >= 0 || rules.coded)
@@ -91,6 +109,8 @@ export function createPersonalPractice(log, seat, selectedIndex = null) {
             for (const other of cards.filter((card) => card.risk > 0)) {
                 const length = safe.possibilities.length + other.possibilities.length;
                 if (length >= shortest)
+                    continue;
+                if (history?.decisions.size && history.decisions.has(decisionKey([safe, other])))
                     continue;
                 shortest = length;
                 best = {
