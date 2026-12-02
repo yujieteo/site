@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-only
-import { choosePracticeCard, commitPractice, initialPractice, nextPractice, practiceView } from "./transfer.js";
+import { createPersonalPractice } from "./personal-practice.js";
+import { initialReviewPractice, choosePracticeCard, commitPractice, initialPractice, nextPractice, practiceView } from "./transfer.js";
 import { initEngine } from "./engine.js";
 import { act, botSeat, chooseBot, evaluate, game, label, levels, livePlan, matchesCode, memoryAdvice, moves, next, over, rank, recommendedRow, ruleOptions, score, seatGuidelines, selectBotMove, snapshot, start as resetDeal, suit, suits, who, } from "./core.js";
 import { best, clearReviewSearch, compareMoves, describe, drawBudget, eventMarker, latestMoveInspector, moveLog, oddsText, pileView, rankPair, reviewLessons, scoreBreakdown, selectionHint, } from "./review.js";
@@ -460,6 +461,9 @@ function showPractice(focusId) {
 function openPractice() {
     if (practice || game.autoPicking || game.curtain && !game.ended)
         return;
+    const exercise = game.ended
+        ? initialReviewPractice(game.logSeat < game.humanCount ? createPersonalPractice(game.log, game.logSeat) : null)
+        : initialPractice(nextPracticeRound);
     const root = tableRoot(), table = document.createElement("div");
     table.id = "paused-table";
     table.hidden = true;
@@ -469,7 +473,7 @@ function openPractice() {
     panel.className = "panel";
     panel.setAttribute("aria-labelledby", "practice-title");
     root.append(table, panel);
-    practice = initialPractice(nextPracticeRound);
+    practice = exercise;
     tableNeedsUpdate = false;
     showPractice("practice-title");
 }
@@ -730,7 +734,7 @@ function connectControls() {
             if (input instanceof HTMLInputElement)
                 practice.reason = input.value;
             practice = commitPractice(practice);
-            if (practice.index === 1 && practice.committed) {
+            if (!practice.reviewHand && practice.index === 1 && practice.committed) {
                 nextPracticeRound = practice.round === 0 ? 1 : 0;
                 try {
                     window.localStorage.setItem(practiceRoundKey, String(nextPracticeRound));

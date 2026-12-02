@@ -214,7 +214,23 @@ export function scoreBreakdown() {
 /** Pre-move evidence only. Safe to show before the player commits. */
 export function selectionHint(row, key, useHumanRule = true) {
     const [action, value, seat] = row.a;
+    const human = useHumanRule && key === "focus" && game.rules.human;
+    const advice = human ? memoryAdvice() : null;
+    const humanMove = advice?.a;
+    const finalPlan = advice?.finalPlan;
+    // This is a human rule of thumb. A rated move with an equal or better
+    // expected score deserves no warning for departing from it.
+    if (finalPlan && row.focusRated) {
+        const preferred = evaluate().rows.find(other => other.a.join() === humanMove?.join());
+        if (preferred?.focusRated && !row.focusRestriction && row.focus >= preferred.focus)
+            return "";
+    }
     if (action === "discard") {
+        if (finalPlan) {
+            return finalPlan === "shot"
+                ? "Two turns remain with three fuses. Could you take a scoring chance before passing?"
+                : "Can a clue give your final teammate a scoring play?";
+        }
         const evidence = row[`${key}DiscardEvidence`];
         if (!row[`${key}Rated`] || !evidence)
             return "";
@@ -225,8 +241,6 @@ export function selectionHint(row, key, useHumanRule = true) {
             return "Compare the remaining copies across your slots before giving one up.";
         return "Before risking a last copy, check what your teammate can learn from the cards you see.";
     }
-    const human = useHumanRule && key === "focus" && game.rules.human;
-    const humanMove = human ? memoryAdvice().a : null;
     // The human rule and the rollout model can prefer different moves.
     if (humanMove?.join() === row.a.join())
         return "";
@@ -243,10 +257,13 @@ export function selectionHint(row, key, useHumanRule = true) {
         if (action === "play") {
             if (playOdds === undefined || playOdds >= 1 - 1e-10)
                 return "";
-            if (game.s.last === 1 && game.s.f > 1) {
+            if (finalPlan === "clue") {
+                return "Could a clue set up a point for the teammate taking the last turn?";
+            }
+            if ((game.s.last === 1 && game.s.f > 1) || finalPlan === "shot") {
                 const preferred = humanMove[0] === "play" ? evaluate().rows.find((other) => other.a[0] === "play" && other.a[1] === humanMove[1]) : null;
                 return (preferred?.signalPlayOdds ?? preferred?.playOdds ?? 0) > playOdds + 1e-10
-                    ? "On this last turn, compare each slot’s chance to score." : "";
+                    ? "Compare the chances of scoring with the fuses left." : "";
             }
             return "Could this card miss? The human rule waits for certainty or a play signal.";
         }
@@ -262,6 +279,9 @@ export function selectionHint(row, key, useHumanRule = true) {
             }
             if (focus >= 0 || row.usefulClue)
                 return "";
+        }
+        if (finalPlan === "shot") {
+            return "Two turns remain. Would spending a spare fuse give the team a chance to score?";
         }
         if (humanMove[0] === "play")
             return game.s.last === 1 && game.s.f > 1
