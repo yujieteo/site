@@ -53,6 +53,8 @@ export function policyReason(a, signal, own, loss, saveSeat = -1, risks = null) 
             return "";
         if (game.s.last === 1 && game.s.f > 1 && odds > 0)
             return "";
+        if (signal && game.rules.human && game.s.last === 2 && game.s.f > 2 && odds > 0)
+            return "";
         if (signal && game.rules.risk && game.s.f >= 2 && odds >= .8)
             return "";
         return "This card might miss. The table agreement requires better odds.";
