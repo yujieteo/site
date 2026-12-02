@@ -67,6 +67,14 @@ export function whatToLearn(e, r, key) {
         if (followUp)
             return followUp;
     }
+    if (e.s.last === 1 && type === "play" && !playable(e.s, e.s.h[e.s.p][i])) {
+        const odds = publicPlayOdds(r, key);
+        const outcome = e.s.f === 1 ? "The miss used the last fuse and reset the score to zero." :
+            "The miss used a spare fuse. The team finished on " + score(e.s) + "/25.";
+        const ranking = moveRank === 1 ? " This move ranked first with what you knew." : "";
+        return (odds === undefined ? outcome : "Before the reveal, this slot had a " + percentChance(odds) +
+            " chance to score. " + outcome) + ranking;
+    }
     if (type === "discard" && e.s.last === 1) {
         const play = finalScoringPlay(e.s, e.rows, key, key === "literal");
         if (play) {
@@ -305,9 +313,15 @@ export function drawBudget(b, gone) {
         : "The remaining turns cap the score at " + (target + slack) + "/25.";
     return "<p>" + budget + " Clues preserve the deck until the final round.</p>";
 }
+function endsWithDiscardedCard(entry) {
+    const { a, s } = entry;
+    if (a[0] === "discard")
+        return s.last === 1;
+    return a[0] === "play" && (s.last === 1 || s.f === 1) && !playable(s, s.h[s.p][a[1]]);
+}
 export function scoreBreakdown() {
     const last = game.log.at(-1);
-    const terminalDiscard = last?.s.last === 1 && last.a[0] === "discard";
+    const terminalDiscard = last && endsWithDiscardedCard(last);
     const discards = terminalDiscard ? last.context.discards : game.discards;
     const built = game.s.t.reduce((a, b) => a + b, 0), ceiling = material(game.s.t, Array.from({ length: 25 }, (_, c) => counts[rank(c)] - discards[c] -
         Number(rank(c) <= game.s.t[suit(c)]))).ceiling;
@@ -315,7 +329,7 @@ export function scoreBreakdown() {
     let lessonTurn = -1, lesson = "", largestAvoidableLoss = 0;
     for (let i = 0; i < game.log.length; i++) {
         const e = game.log[i], [t, x] = e.a, b = e.s, c = b.h[b.p][x];
-        if (t === "discard" && b.last === 1)
+        if (endsWithDiscardedCard(e))
             continue;
         if (t !== "discard" && (t !== "play" || playable(b, c))) {
             continue;
@@ -390,7 +404,7 @@ export function scoreBreakdown() {
         (25 - ceiling) + " points lost with last copies · " + (ceiling - built) +
         (ceiling - built === 1 ? " unbuilt point still had" : " unbuilt points still had") +
         " the copies needed " +
-        (terminalDiscard ? "before the final discard." : over(game.s) ? "when the game ended." : "when practice stopped.") +
+        (terminalDiscard ? (last.a[0] === "discard" ? "before the final discard." : "before the missed play ended the game.") : over(game.s) ? "when the game ended." : "when practice stopped.") +
         (game.s.f === 0
             ? " The third blown fuse reset the score to zero."
             : "") +
@@ -754,8 +768,11 @@ export function copyEvent(v) {
     };
 }
 function copyStatus(v, e) {
-    if (e.last && v.s.last === 1 && v.a[0] === "discard")
-        return "Last copy discarded · score unchanged";
+    if (e.last && endsWithDiscardedCard(v)) {
+        if (v.a[0] === "discard")
+            return "Last copy discarded · score unchanged";
+        return v.s.f === 1 ? "Last copy · last fuse used" : "Last copy · spare fuse used";
+    }
     if (e.blockedBy !== undefined)
         return (e.last ? "Last copy" : "One copy left") + " · blocked by missing " + name(e.blockedBy);
     if (!e.last)
@@ -777,7 +794,7 @@ export function pileView(b, ctx, upto) {
         const e = copyEvent(entry);
         if (e?.last) {
             lastCopies.set(e.c, copyStatus(entry, e));
-            if (entry.s.last !== 1 || entry.a[0] !== "discard")
+            if (!endsWithDiscardedCard(entry))
                 pointsLost += e.loss;
         }
     }
