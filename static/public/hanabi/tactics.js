@@ -206,14 +206,46 @@ const endgame = {
         },
     ],
 };
+const lastFuse = {
+    title: "The last fuse",
+    rule: "On the final turn, a miss with your last fuse scores zero. Compare the two moves by their average final score.",
+    hands: [
+        {
+            facts: "Final turn, 23 points, one fuse. Yellow needs a 4. You know slot 1 is Yellow 2. Slot 2 is equally likely to be Yellow 1 or Yellow 4.",
+            question: "Which move has the higher average final score?",
+            choices: ["Play slot 2", "Discard slot 1"], correct: 1,
+            hint: "Count the whole score you would lose if slot 2 were Yellow 1.",
+            reason: "Discarding banks 23. Playing has equal chances of 24 and zero, averaging 12 points.",
+        },
+        {
+            facts: "Final turn, 23 points, two fuses. Yellow needs a 4. Slot 1 is Yellow 2. Slot 2 is equally likely to be Yellow 1 or Yellow 4.",
+            question: "Which move has the higher average final score?",
+            choices: ["Discard slot 1", "Play slot 2"], correct: 1,
+            hint: "Count how many fuses would remain after a miss.",
+            reason: "A miss leaves one fuse and 23 points. A hit scores 24. Playing averages 23.5 points. Discarding banks 23.",
+        },
+        {
+            facts: "Final turn, 16 points, one fuse. Blue is built to 3. Your clues tell you that slot 3 is Blue 4.",
+            question: "Which move earns the higher final score?",
+            choices: ["Play Blue 4", "Discard"], correct: 0,
+            hint: "Compare the card’s known rank with the top of its stack.",
+            reason: "Blue 4 is a sure play for 17. Discarding ends the game at 16.",
+        },
+    ],
+};
+function inExtension(state) {
+    return state.endgameActive || state.fuseActive;
+}
 function freshHand(progress, hand) {
-    const hasChoices = progress.level < tactics.length || progress.reviewing || progress.endgameActive;
+    const hasChoices = progress.level < tactics.length || progress.reviewing || inExtension(progress);
     return { ...progress, hand, choice: null, flipped: hasChoices && Math.random() < 0.5 };
 }
 function skillIndex(state) {
     return state.reviewing ? state.missed[0] : state.level;
 }
 function currentSkill(state) {
+    if (state.fuseActive)
+        return lastFuse;
     return state.endgameActive ? endgame : tactics[skillIndex(state)];
 }
 function isCorrect(state, hand) {
@@ -227,23 +259,27 @@ export function initialTactics(saved) {
             const reviewing = s.reviewing === undefined ? false : s.reviewing;
             const endgameActive = s.endgameActive === undefined ? false : s.endgameActive;
             const endgameCompleted = s.endgameCompleted === undefined ? false : s.endgameCompleted;
+            const fuseActive = s.fuseActive === undefined ? false : s.fuseActive;
+            const fuseCompleted = s.fuseCompleted === undefined ? false : s.fuseCompleted;
+            const validFuse = typeof fuseActive === "boolean" && typeof fuseCompleted === "boolean" &&
+                (!(fuseActive || fuseCompleted) || endgameCompleted) && !(fuseActive && (reviewing || endgameActive));
             const validEndgame = typeof endgameActive === "boolean" && typeof endgameCompleted === "boolean" &&
                 (!(endgameActive || endgameCompleted) || s.level === tactics.length) && !(endgameActive && reviewing);
             const validMisses = Array.isArray(missed) && missed.every((id, i) => Number.isInteger(id) && id >= 0 && id < tactics.length && id <= s.level &&
                 (i === 0 || id > missed[i - 1]));
-            const validHand = endgameActive ? s.hand >= 0 && s.hand < endgame.hands.length : reviewing
+            const validHand = endgameActive || fuseActive ? s.hand >= 0 && s.hand < endgame.hands.length : reviewing
                 ? s.level === tactics.length && validMisses && missed.length > 0 && s.hand >= 1 && s.hand <= 3
                 : s.level === tactics.length ? s.hand === 0 && s.choice === null : s.hand >= 0 && s.hand < 3;
             if (Number.isInteger(s.level) && s.level >= 0 && s.level <= tactics.length &&
-                Number.isInteger(s.hand) && validHand && validEndgame && validMisses && typeof reviewing === "boolean" &&
+                Number.isInteger(s.hand) && validHand && validEndgame && validFuse && validMisses && typeof reviewing === "boolean" &&
                 (s.choice === null || s.choice === 0 || s.choice === 1) &&
                 (s.flipped === undefined || typeof s.flipped === "boolean")) {
-                return { level: s.level, hand: s.hand, choice: s.choice, flipped: s.flipped ?? false, missed, reviewing, endgameActive, endgameCompleted };
+                return { level: s.level, hand: s.hand, choice: s.choice, flipped: s.flipped ?? false, missed, reviewing, endgameActive, endgameCompleted, fuseActive, fuseCompleted };
             }
         }
         catch { /* A damaged save starts a new course. */ }
     }
-    return freshHand({ level: 0, missed: [], reviewing: false, endgameActive: false, endgameCompleted: false }, 0);
+    return freshHand({ level: 0, missed: [], reviewing: false, endgameActive: false, endgameCompleted: false, fuseActive: false, fuseCompleted: false }, 0);
 }
 export function reviewTactic(state) {
     if (!tacticsComplete(state) || !state.missed.length)
@@ -255,17 +291,22 @@ export function startEndgame(state) {
         return state;
     return freshHand({ ...state, endgameActive: true }, 0);
 }
-export function leaveEndgame(state) {
-    if (!state.endgameActive)
+export function startLastFuse(state) {
+    if (!tacticsComplete(state) || !state.endgameCompleted)
         return state;
-    return freshHand({ ...state, endgameActive: false }, 0);
+    return freshHand({ ...state, fuseActive: true }, 0);
+}
+export function leaveEndgame(state) {
+    if (!inExtension(state))
+        return state;
+    return freshHand({ ...state, endgameActive: false, fuseActive: false }, 0);
 }
 export function chooseTactic(state, choice) {
     const level = skillIndex(state), skill = currentSkill(state);
     if (!skill || state.choice !== null || (choice !== 0 && choice !== 1))
         return state;
     const answered = { ...state, choice };
-    if (!state.endgameActive && !isCorrect(answered, skill.hands[state.hand]) && !state.missed.includes(level)) {
+    if (!inExtension(state) && !isCorrect(answered, skill.hands[state.hand]) && !state.missed.includes(level)) {
         answered.missed = [...state.missed, level];
     }
     return answered;
@@ -279,6 +320,8 @@ export function nextTactic(state) {
         return freshHand({ ...state, reviewing: false, missed: state.missed.slice(1) }, 0);
     if (state.hand === 0)
         return correct ? freshHand(state, 1) : { ...state, choice: null };
+    if (correct && state.fuseActive)
+        return leaveEndgame({ ...state, fuseCompleted: true });
     if (correct && state.endgameActive)
         return leaveEndgame({ ...state, endgameCompleted: true });
     if (correct)
@@ -314,7 +357,7 @@ function clueHandView(state, hand) {
     return '<p id="tactic-hand-label">Next player’s hand</p><ol class="tactic-hand" role="list" aria-labelledby="tactic-hand-label">' + row + '</ol>';
 }
 export function tacticsComplete(state) {
-    return state.level === tactics.length && !state.reviewing && !state.endgameActive;
+    return state.level === tactics.length && !state.reviewing && !inExtension(state);
 }
 export function tacticsView(state, personalTurn, exhausted = false) {
     const close = '<button class="btn" data-click="tactic-close">Back to table</button>';
@@ -325,13 +368,15 @@ export function tacticsView(state, personalTurn, exhausted = false) {
         const personal = personalTurn === undefined ? "" : '<button class="btn" id="tactic-personal" data-click="tactic-personal">Try a discard from turn ' + personalTurn + '</button>';
         const extension = '<button class="btn" id="tactic-endgame" data-click="tactic-endgame">' +
             (state.endgameCompleted ? 'Replay the endgame' : 'Play the endgame') + '</button>';
+        const fuse = state.endgameCompleted ? '<button class="btn" id="tactic-fuse" data-click="tactic-fuse">' +
+            (state.fuseCompleted ? 'Replay the last fuse' : 'Practise the last fuse') + '</button>' : '';
         return '<h2 id="tactic-title" tabindex="-1">Five tactics complete</h2>' +
-            (exhausted ? '<p>You’ve checked the available discards from this game.</p>' : '<p>You solved a check for each skill.</p>') + review + personal + extension + close +
+            (exhausted ? '<p>You’ve checked the available discards from this game.</p>' : '<p>You solved a check for each skill.</p>') + review + personal + fuse + extension + close +
             '<button class="btn" data-click="tactic-restart">Practise again</button>';
     }
     const hand = skill.hands[state.hand], answered = state.choice !== null;
     const title = '<h2 id="tactic-title" tabindex="-1">' + skill.title + '</h2>';
-    const progress = state.endgameActive ? '<p>Two players · ' + (state.hand === 0 ? 'Guided hand' : 'Your check') + '</p>' :
+    const progress = inExtension(state) ? '<p>Two players · ' + (state.hand === 0 ? 'Guided hand' : 'Your check') + '</p>' :
         state.reviewing ? '<p>Review hand</p>' : '<p>Tactic ' + (state.level + 1) + ' of ' + tactics.length + ' · ' +
             (state.hand === 0 ? 'Guided hand' : 'Your check') + '</p>';
     const rule = state.hand === 0 ? '<p>' + skill.rule + '</p>' : level === 3
@@ -346,13 +391,13 @@ export function tacticsView(state, personalTurn, exhausted = false) {
         const playedExample = correct && state.endgameActive && state.hand > 0
             ? '<details><summary>See a played example</summary><p>At 22 points, a Blue clue let the partner play Blue 4 and draw the last card. Red 5 and Blue 5 finished the game at 25. On the same deal, playing Red 5 first left the same bots at 24.</p></details>' : '';
         const next = correct && state.reviewing ? 'Finish review' : correct ? (state.hand === 0 ? 'Try a new hand' :
-            state.endgameActive ? 'Finish endgame' : state.level === tactics.length - 1 ? 'Finish tactics' : 'Next tactic') :
+            state.fuseActive ? 'Finish last fuse' : state.endgameActive ? 'Finish endgame' : state.level === tactics.length - 1 ? 'Finish tactics' : 'Next tactic') :
             state.hand === 0 ? 'Try again' : 'Try another hand';
         feedback = '<div class="practice-result"><h3 id="tactic-feedback" tabindex="-1">' +
             (correct ? 'Correct' : 'Look again') + '</h3><p>' + (correct ? hand.reason : hand.hint) +
             '</p>' + playedExample + '<button class="btn primary" data-click="tactic-next">' + next + '</button></div>';
     }
-    const back = state.endgameActive ? '<button class="btn" data-click="tactic-endgame-back">Back to tactics</button>' : '';
+    const back = inExtension(state) ? '<button class="btn" data-click="tactic-endgame-back">Back to tactics</button>' : '';
     return title + progress + rule + '<p>' + hand.facts + '</p><h3 id="tactic-question">' + hand.question +
         '</h3>' + clueHandView(state, hand) + actions + feedback + back + close;
 }
