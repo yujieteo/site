@@ -69,7 +69,8 @@ export function createPersonalPractice(log, seat, selectedIndex = null, history)
             continue;
         const entry = log[index];
         const { s, discards, literalPossible, rules, lastSignal, relayTail, players } = entry.context;
-        if (s.p !== seat || s.k >= 8 || lastSignal !== null || relayTail >= 0 || rules.coded)
+        // Every final-turn discard banks the same score, even if a needed copy is lost.
+        if (s.last === 1 || s.p !== seat || s.k >= 8 || lastSignal !== null || relayTail >= 0 || rules.coded)
             continue;
         const remaining = discards.map((gone, id) => counts[rank(id)] - gone - Number(rank(id) <= s.t[suit(id)]));
         const pool = remaining.slice();
@@ -111,7 +112,7 @@ export function createPersonalPractice(log, seat, selectedIndex = null, history)
         }
         for (const preferred of cards) {
             const bothRisky = preferred.risk > 0;
-            if (bothRisky && (bestSafe || s.last === 1 || preferred.possibilities.length > 3))
+            if (bothRisky && (bestSafe || preferred.possibilities.length > 3))
                 continue;
             for (const other of cards) {
                 if (!other.risk)
