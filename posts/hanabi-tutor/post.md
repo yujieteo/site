@@ -15,6 +15,8 @@ Swap those cards and the same clue would cost a fuse. Tap a teammate’s card to
 
 For another way to set up a play, turn on **Number play clues** in Table settings before anyone moves. Suppose Alex holds a playable blue 2 in slot 2 and a newer blue 3. A 2 clue asks Alex to play if it touches only that blue 2. This agreement works for 2s, 3s and 4s outside the oldest slot.
 
+With three or more players, you can also agree on **Colour play clues to anyone**. Suppose red needs a 2 and Alex goes after Sam. You clue Alex red. Alex remembers “my rightmost red is a 2.” If Sam plays red 2 first, Alex can discard theirs.
+
 ## Can I discard it?
 
 Discarding earns a clue. If blue is at 3, a blue 2 is safe to discard. A blue 4 is still useful. Check the discard pile: if the other blue 4 is there, losing this one also puts the blue 5 out of reach.

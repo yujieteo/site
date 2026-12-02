@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-only
 import { counts, material, name, rank, suit, suits } from "./cards.js";
+import { remembersColour } from "./conventions.js";
 import { distribution } from "./probability.js";
 function explain(id, loss, remaining, tops, stacks) {
     const card = name(id), colour = suit(id), value = rank(id);
@@ -37,7 +38,10 @@ export function createPersonalPractice(log, seat, selectedIndex = null) {
                 for (const id of hand)
                     pool[id]--;
         });
-        const law = distribution(literalPossible[seat], pool);
+        // A remembered colour rank was public at clue time, just like the literal marks.
+        const knowledge = entry.context.useSignal && remembersColour(rules, players)
+            ? entry.context.possible : literalPossible;
+        const law = distribution(knowledge[seat], pool);
         if (!law.total)
             continue;
         const { loss, tops } = material(s.t, remaining);

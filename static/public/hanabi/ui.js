@@ -2,7 +2,7 @@
 import { createPersonalPractice } from "./personal-practice.js";
 import { initialReviewPractice, choosePracticeCard, commitPractice, initialPractice, nextPractice, practiceView } from "./transfer.js";
 import { initEngine } from "./engine.js";
-import { act, botSeat, chooseBot, evaluate, game, label, levels, livePlan, matchesCode, memoryAdvice, moves, next, over, rank, recommendedRow, ruleOptions, score, seatGuidelines, selectBotMove, snapshot, start as resetDeal, suit, suits, who, } from "./core.js";
+import { act, botSeat, chooseBot, evaluate, falseRememberedColour, game, label, levels, livePlan, matchesCode, memoryAdvice, moves, next, over, rank, recommendedRow, ruleOptions, score, seatGuidelines, selectBotMove, snapshot, start as resetDeal, suit, suits, who, } from "./core.js";
 import { best, clearReviewSearch, compareMoves, describe, drawBudget, eventMarker, latestMoveInspector, moveLog, oddsText, pileView, rankPair, reviewLessons, scoreBreakdown, selectionHint, } from "./review.js";
 import { cardRow, dealGuide, discardGuide, pip, scaleLegend, shade, } from "./table.js";
 function advance() {
@@ -193,7 +193,9 @@ function strategyPanel() {
             ? "Algorithmic table"
             : "Custom table";
     const rule = game.rules.human
-        ? "A colour clue to the next player means “play the rightmost match.”" +
+        ? (game.rules.rememberColour && game.players >= 3
+            ? "A colour clue to anyone marks the rightmost match as the rank that colour needs now."
+            : "A colour clue to the next player means “play the rightmost match.”") +
             (game.rules.numberPlay ? "" : " All other clues give information.")
         : game.rules.coded
             ? "One clue narrows a card in every teammate’s hand. The tutor shows which clues fit the code."
@@ -219,6 +221,11 @@ function strategyOptions() {
             ? '<div class="rulegrid"><label><input type="checkbox" id="rule-numberPlay" data-change="table-rule" ' +
                 (game.rules.numberPlay ? "checked " : "") + (locked ? "disabled " : "") +
                 '><span><b>Number play clues</b><small>A 2, 3 or 4 clue to the next player asks them to play if it touches exactly one card and that card is outside slot 1 (the leftmost, oldest card). Other number clues give information.</small></span></label></div>'
+            : "") +
+        (game.rules.human && game.players >= 3
+            ? '<div class="rulegrid"><label><input type="checkbox" id="rule-rememberColour" data-change="table-rule" ' +
+                (game.rules.rememberColour ? "checked " : "") + (locked ? "disabled " : "") +
+                '><span><b>Colour play clues to anyone</b><small>Remember the rank at the time of the clue. If someone plays it first, the marked card is safe to discard.</small></span></label></div>'
             : "") +
         (game.rules.human && !game.ended && !game.pending
             ? '<button id="compare-score" class="btn" data-click="score-move">Compare by score</button>'
@@ -261,7 +268,9 @@ function changeRule(input) {
     const key = input.id.slice(5);
     if (key === "numberPlay" && !game.rules.human)
         return;
-    if (key !== "numberPlay")
+    if (key === "rememberColour" && (!game.rules.human || game.players < 3))
+        return;
+    if (key !== "numberPlay" && key !== "rememberColour")
         game.customGuidelines = true;
     if (key === "coded" && input.checked) {
         for (const k of ["single", "newest", "relay", "fives"]) {
@@ -353,6 +362,9 @@ function suggestion() {
             ? '<p role="alert">Scores are unavailable. Choose a card or try again.</p>'
             : "");
 }
+function decisionTitle(b, title) {
+    return game.local ? who(b.p) + " · " + title : title;
+}
 function cardActions(b, card) {
     const { seat, slot } = card;
     const own = seat === b.p;
@@ -375,11 +387,12 @@ function cardActions(b, card) {
             (!plan || matchesCode(a, plan))).map((a) => {
             const [kind, value] = a;
             const touched = b.h[seat].flatMap((c, i) => (kind === "rank" ? rank(c) : suit(c)) === value ? [i + 1] : []);
-            return '<button class="btn" data-click="choose-clue" data-type="' + kind +
+            const falsePromise = game.useSignal && falseRememberedColour(a, b);
+            return '<button class="btn" ' + (falsePromise ? "disabled " : "") + 'data-click="choose-clue" data-type="' + kind +
                 '" data-value="' + value + '" data-recipient="' + seat + '">Clue ' +
                 (kind === "rank" ? value : suits[value]) +
                 "<small>Touches " + (touched.length === 1 ? "slot " : "slots ") +
-                touched.join(", ") + "</small></button>";
+                touched.join(", ") + (falsePromise ? " · Rightmost match cannot play now" : "") + "</small></button>";
         }).join("");
         if (!choices) {
             choices = "<small>" + (!b.k ? "No clue tokens left." : plan
@@ -391,7 +404,7 @@ function cardActions(b, card) {
         }
     }
     return '<section class="card-actions" aria-labelledby="card-actions-title"><h3 id="card-actions-title" tabindex="-1">' +
-        title +
+        decisionTitle(b, title) +
         '</h3><div class="buttons card-action-buttons">' + choices +
         '<button class="btn" data-click="cancel-card">Cancel</button></div></section>';
 }
@@ -420,7 +433,7 @@ function preview(b) {
                 ? [i + 1]
                 : []).join(", ");
         return '<section class="panel coaching" id="coaching" tabindex="-1" aria-labelledby="coaching-title"><h2 id="coaching-title">' +
-            label(b, selected, false) + "</h2>" +
+            decisionTitle(b, label(b, selected, false)) + "</h2>" +
             (matched
                 ? "<small>Touches " + (matched.includes(",") ? "slots " : "slot ") +
                     matched + "</small>"
@@ -707,7 +720,10 @@ function deal() {
     game.players = +selectElement("players").value;
     if (!game.customGuidelines) {
         const keepNumberPlay = game.rules.human && game.rules.numberPlay;
+        const keepRememberColour = game.rules.human && game.rules.rememberColour;
         game.rules = seatGuidelines(game.players);
+        if (keepRememberColour && game.rules.human && game.players >= 3)
+            game.rules.rememberColour = true;
         if (keepNumberPlay && game.rules.human)
             game.rules.numberPlay = true;
         game.useSignal = true;
@@ -904,7 +920,9 @@ function connectControls() {
                 }
             }
             render();
-            document.getElementById("card-actions-title")?.focus();
+            const title = document.getElementById("card-actions-title");
+            title?.focus({ preventScroll: true });
+            title?.closest(".seat")?.scrollIntoView({ block: "nearest", inline: "nearest" });
         },
         "show-table"() {
             game.curtain = false;
