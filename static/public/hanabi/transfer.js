@@ -101,7 +101,7 @@ export function initialReviewPractice(personal, selectedIndex = null) {
                 losses: card.slot === sample.safeSlot ? [0] : [2, 0],
                 explanation: card.slot === sample.safeSlot
                     ? "Green 1 is already on its stack. Discarding it keeps every reachable point."
-                    : "Slot 1 could be the last Yellow 4. Losing it would also block Yellow 5, while the Green 1 in slot 3 is already built.",
+                    : "Slot 1 could be the last Yellow 4. Losing it would also block Yellow 5.",
             })),
         },
     };
@@ -197,7 +197,8 @@ function reviewFeedback(state, hand) {
     if (!state.committed)
         return "";
     const chosen = hand.cards.find((card) => card.slot === state.choice);
-    if (!chosen)
+    const safe = hand.cards.find((card) => card.slot === hand.safeSlot);
+    if (!chosen || !safe)
         return "";
     const odds = hand.cards.map(card => {
         const percent = card.risk * 100;
@@ -207,8 +208,10 @@ function reviewFeedback(state, hand) {
     }).join("");
     return '<div class="practice-result"><h3 id="practice-feedback" tabindex="-1">' +
         (chosen.slot === hand.safeSlot ? "Safe discard" : "Slot " + hand.safeSlot + " was safe to discard") +
-        "</h3><p>" + chosen.explanation + "</p>" + personalReason(state.reason) +
-        "<details><summary>Discard odds</summary><ul>" + odds + "</ul></details></div>";
+        "</h3><p>" + safe.explanation + "</p>" + personalReason(state.reason) +
+        "<details><summary>Discard odds</summary>" +
+        (chosen === safe ? "" : "<p>Your slot " + chosen.slot + " · " + chosen.explanation + "</p>") +
+        "<ul>" + odds + "</ul></details></div>";
 }
 export function practiceView(state) {
     const review = state.reviewHand;
