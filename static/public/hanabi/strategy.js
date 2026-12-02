@@ -2,7 +2,7 @@
 import { allMask, counts, maskFor, material, rank, rankMasks, suit, } from "./cards.js";
 import { clueMasks, conventionSlot, remembersColour, findRelay, relayCue, sharedClue, } from "./conventions.js";
 import { moves, playable } from "./engine.js";
-import { endPlayOdds } from "./probability.js";
+import { endPlayOdds, visitOrders } from "./probability.js";
 import { game } from "./state.js";
 // Automatic choices require public evidence. A high rollout average cannot authorize a blind play.
 // Only the other seats are inspected. A rank clue marks every matching five at once.
@@ -181,10 +181,20 @@ function playThatSetsUpNext(w, slots, unseen, ready) {
     const common = liveMask(unseenCopies(w, next));
     const nextHand = w.know[next].map((mask) => mask & common);
     const hasSurePlay = (playableMask) => nextHand.some((mask) => mask !== 0 && !(mask & ~playableMask));
-    if (hasSurePlay(ready))
+    let own = w.know[w.p];
+    if (w.last === 2 && w.d.length === 0) {
+        // With the deck empty the unseen copies are exactly our own hand, in unknown order.
+        // A play may consume the very rank the final teammate was ready to play.
+        const possible = own.map(() => 0);
+        visitOrders(unseenCopies(w, w.p), own, hand => {
+            hand.forEach((card, i) => { possible[i] |= 1 << card; });
+        });
+        own = possible;
+    }
+    else if (hasSurePlay(ready))
         return slots[0];
     for (const slot of slots) {
-        let possible = w.know[w.p][slot] & unseen & ready;
+        let possible = own[slot] & unseen & ready;
         if (!possible)
             continue;
         // An ambiguous sure play sets up the next seat only if every possible
@@ -202,9 +212,13 @@ function playThatSetsUpNext(w, slots, unseen, ready) {
     return slots[0];
 }
 function clueBeforeLastDraw(w, ownPlay, ready) {
-    if (w.h.length !== 2 || w.d.length !== 1 || w.k === 0)
+    if (w.d.length !== 1 || w.k === 0)
         return null;
-    const partner = 1 - w.p;
+    const partner = (w.p + 1) % w.h.length;
+    // Other seats act before us after the draw. They could score a duplicate first.
+    if (w.h.some((hand, seat) => seat !== partner && seat !== w.p &&
+        hand.some(card => ownPlay & (1 << card))))
+        return null;
     const visible = liveMask(unseenCopies(w, partner));
     if (w.know[partner].some(mask => (mask & visible) && !(mask & visible & ~ready)))
         return null;
