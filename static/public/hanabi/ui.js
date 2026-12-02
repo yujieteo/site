@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-only
 const script = document.createElement("script");
 script.src = new URL("./start.js?v=9d2702b18d0cfa9e", import.meta.url).href;
-script.dataset.game = "./game.js?v=33cdbb43a2b4b2bc";
+script.dataset.game = "./game.js?v=c9c353bb03bb9dbc";
 document.head.append(script);

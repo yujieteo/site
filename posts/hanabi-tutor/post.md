@@ -3,7 +3,7 @@ title: Learn Hanabi with one table agreement
 date: 2026-12-02
 summary: Use a colour clue to tell the next player which card to play. Try it with a practice hand.
 ---
-[Play Hanabi](/hanabi/)
+[Play Hanabi](/hanabi/) · [Learn through tactics](/hanabi/?mode=tactics)
 
 You can see everyone’s cards except your own. Build each colour from 1 to 5. Before you start, agree on one rule: **a colour clue to the next player means play the newest card it touches.** Put new draws on the right. All other clues give information.
 
