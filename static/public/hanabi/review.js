@@ -473,7 +473,7 @@ export function oddsText(row, key, rules = game.rules, alternatives = []) {
     }
     return text;
 }
-function liveReviewSeat() {
+export function liveReviewSeat() {
     return game.ended ? game.logSeat : game.s.p;
 }
 function recentOwnTurn() {

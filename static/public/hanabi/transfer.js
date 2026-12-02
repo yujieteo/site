@@ -215,7 +215,7 @@ function reviewFeedback(state, hand) {
         "</h3><p>" + safe.explanation + "</p>" + personalReason(state.reason) +
         "<details><summary>Discard odds</summary><ul>" + odds + "</ul></details></div>";
 }
-export function practiceView(state) {
+export function practiceView(state, backToTactics = false) {
     const review = state.reviewHand;
     const deal = review ?? practiceRounds[state.round][state.index], first = state.index === 0, introductory = !review && state.round === 0;
     const facts = review
@@ -304,5 +304,5 @@ export function practiceView(state) {
             : "") +
         result +
         '<button class="btn" data-click="practice-close">' +
-        (review ? "Back to review" : "Back to table") + "</button>";
+        (backToTactics ? "Back to tactics" : review ? "Back to review" : "Back to table") + "</button>";
 }
