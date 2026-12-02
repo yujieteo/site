@@ -395,13 +395,17 @@ function cardActions(b, card) {
         '</h3><div class="buttons card-action-buttons">' + choices +
         '<button class="btn" data-click="cancel-card">Cancel</button></div></section>';
 }
+function awaitingDiscardComparison(row) {
+    const key = game.useSignal ? "focus" : "literal";
+    return row.a[0] === "discard" && !row[`${key}Rated`] && !row.error &&
+        (row[`${key}CopyRisk`] > 0 || row[`${key}CheckTempo`] === true);
+}
 function preview(b) {
     if (game.pending) {
         const row = game.pending.row, key = game.useSignal ? "focus" : "literal";
         const hint = selectionHint(row, key, game.pending.advice?.[0] !== "Computer suggestion");
-        const checkingDiscard = row.a[0] === "discard" && row[`${key}CopyRisk`] > 0 &&
-            !row[`${key}Rated`] && !row.error;
-        const status = checkingDiscard ? "Checking safer moves…" :
+        const checkingDiscard = awaitingDiscardComparison(row);
+        const status = checkingDiscard ? (row[`${key}CopyRisk`] > 0 ? "Checking safer moves…" : "Comparing moves…") :
             row.error && row.a[0] === "discard" ? "Move comparison unavailable. You can still confirm." : hint;
         const legal = evaluate().rows;
         const odds = oddsText(row, key, game.rules, legal);
@@ -542,8 +546,8 @@ function render() {
         return;
     }
     if (game.curtain && !game.ended) {
-        root.innerHTML = '<section class="panel handoff"><h2>Pass to ' + who(view) +
-            '</h2><button class="btn primary" data-click="show-table">Show table</button></section>';
+        root.innerHTML = '<section class="panel handoff"><h2 id="handoff-recipient">Pass to ' + who(view) +
+            '</h2><button class="btn primary" data-click="show-table" aria-describedby="handoff-recipient">Show table</button></section>';
         return;
     }
     const key = (game.reviewAgreement ?? e?.context.useSignal ?? game.useSignal) ? "focus" : "literal";
@@ -553,8 +557,11 @@ function render() {
         : who(view) === "You"
             ? "Your turn"
             : who(view) + "’s turn";
-    let html = '<header class="stats toolbar turn-bar"><b id="turn-owner">' +
-        turnOwner + " · Turn " + turnNo + "</b><span>" + score(b) +
+    const turnText = turnOwner + " · Turn " + turnNo;
+    const turnLabel = game.local && !game.ended
+        ? '<h2 id="turn-owner" tabindex="-1">' + turnText + "</h2>"
+        : '<b id="turn-owner">' + turnText + "</b>";
+    let html = '<header class="stats toolbar turn-bar">' + turnLabel + "<span>" + score(b) +
         "/25 points · " + b.k + " clues · " + b.f + " fuses</span></header>";
     if (game.ended) {
         html += scoreBreakdown() + practiceEntry;
@@ -731,7 +738,10 @@ function newGame() {
     stopRatings();
     clearReviewSearch();
     resetDeal();
-    render();
+    if (game.local)
+        advance();
+    else
+        render();
 }
 function connectControls() {
     const handlers = {
@@ -811,7 +821,7 @@ function connectControls() {
             propose(clue);
         },
         "confirm-move"() {
-            if (game.pending) {
+            if (game.pending && !awaitingDiscardComparison(game.pending.row)) {
                 turn(game.pending.a, game.pending.advice);
             }
         },
@@ -882,8 +892,9 @@ function connectControls() {
             }
             selectedCard = { seat, slot };
             if (seat === game.s.p && game.s.k < 8) {
-                const { rows, risk } = evaluate();
-                if (risk[slot].prob > 0 && !rows[0].literalRated && activeRows !== rows) {
+                const { rows } = evaluate();
+                const discard = rows.find(({ a }) => a[0] === "discard" && a[1] === slot);
+                if (discard && awaitingDiscardComparison(discard) && activeRows !== rows) {
                     // Start while the player chooses an action. Refresh only an open preview
                     // so completing the comparison leaves the card menu's focus intact.
                     requestRatings(rows, snapshot(), () => {
@@ -898,7 +909,7 @@ function connectControls() {
         "show-table"() {
             game.curtain = false;
             render();
-            document.getElementById("your-move")?.focus();
+            document.getElementById("turn-owner")?.focus();
         },
         "table-rule"(el) {
             if (el instanceof HTMLInputElement) {

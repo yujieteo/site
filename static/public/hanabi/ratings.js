@@ -155,19 +155,32 @@ export function simulate(world, knowledge, remaining, first, agreement, initialS
     }
     return score(w);
 }
-function compareDiscards(rows, permitted, results, key, exact) {
+function compareDiscards(rows, permitted, results, key, exact, tempoMoves) {
     const epsilon = 1e-9;
     rows.forEach((picked, i) => {
-        if (picked.a[0] !== "discard" || picked[`${key}CopyRisk`] <= epsilon)
+        if (picked.a[0] !== "discard")
+            return;
+        const copySafe = picked[`${key}CopyRisk`] === 0;
+        if (copySafe) {
+            if (!picked[`${key}CheckTempo`])
+                return;
+        }
+        else if (picked[`${key}CopyRisk`] <= epsilon)
             return;
         let largestLowerGap = epsilon;
         rows.forEach((other, j) => {
             if (!permitted.has(other))
                 return;
-            const riskSaved = picked[`${key}CopyRisk`] - other[`${key}CopyRisk`];
-            const lossSaved = picked[`${key}CopyLoss`] - other[`${key}CopyLoss`];
-            if (Math.min(riskSaved, lossSaved) < -epsilon || Math.max(riskSaved, lossSaved) <= epsilon)
-                return;
+            if (copySafe) {
+                if (other[`${key}Restriction`] || !tempoMoves.has(other.a))
+                    return;
+            }
+            else {
+                const riskSaved = picked[`${key}CopyRisk`] - other[`${key}CopyRisk`];
+                const lossSaved = picked[`${key}CopyLoss`] - other[`${key}CopyLoss`];
+                if (Math.min(riskSaved, lossSaved) < -epsilon || Math.max(riskSaved, lossSaved) <= epsilon)
+                    return;
+            }
             const gap = other[key] - picked[key];
             if (gap <= largestLowerGap)
                 return;
@@ -178,12 +191,16 @@ function compareDiscards(rows, permitted, results, key, exact) {
             const margin = exact ? 0 : 4.5 * Math.sqrt(squared / (n * (n - 1)));
             if (gap - margin > largestLowerGap) {
                 largestLowerGap = gap - margin;
-                picked[`${key}DiscardEvidence`] = { alternative: other.a, gap, margin };
+                const evidence = { alternative: other.a, gap, margin };
+                if (copySafe)
+                    picked[`${key}TempoEvidence`] = evidence;
+                else
+                    picked[`${key}DiscardEvidence`] = evidence;
             }
         });
     });
 }
-export function pairedRatings(rows, model, signalModel, remaining, own, conditional, unseenCounts, only) {
+export function pairedRatings(rows, model, signalModel, remaining, own, conditional, unseenCounts, only, tempoMoves = { focus: new Set(), literal: new Set() }) {
     const knowledge = game.possible.map((h) => h.map((list) => list.reduce((mask, c) => mask | (1 << c), 0)));
     let seed = 136917;
     function random() {
@@ -289,7 +306,7 @@ export function pairedRatings(rows, model, signalModel, remaining, own, conditio
             const slot = conventionSlot(a, game.s);
             return slot < 0 || playable(game.s, game.s.h[a[2]][slot]);
         });
-        compareDiscards(rows, new Set(coachingAlternatives), results, key, exactEnd);
+        compareDiscards(rows, new Set(coachingAlternatives), results, key, exactEnd, tempoMoves[key]);
         const pool = selectable(rows, key), eligible = new Set(pool);
         const top = rows.indexOf(pool.reduce((best, r) => r[key] > best[key] ? r : best));
         if (game.s.last === 1) {
@@ -421,6 +438,10 @@ export function evaluateView(run = false, only = null) {
     });
     const knowledge = clueMasks(game.possible);
     const saveSeat = fiveSaveSeat(game.s, knowledge, stock.loss);
+    // Countdown turns have their own guidance. An outstanding play request
+    // already determines the human table's response.
+    const checkTempo = game.rules.human && game.lastSignal === null && game.s.last < 0;
+    const tempoMoves = { focus: new Set(), literal: new Set() };
     const rows = moves(game.s).map((a) => {
         const [type, x, p] = a;
         let literal = NaN, focus = NaN, detail, comparison, usefulClue = false, playSignal = false;
@@ -476,6 +497,15 @@ export function evaluateView(run = false, only = null) {
             if (slot >= 0 && canAct) {
                 const ready = fits(game.s.h[p][slot]), odds = chance(after.prob[slot], fits);
                 playSignal = ready;
+                if (checkTempo && ready && !usefulClue) {
+                    const teachesPlay = chance(prior.prob[slot], fits) < 1 - 1e-10;
+                    // An already-established play signal can still change what the
+                    // recipient knows about a reachable card elsewhere in their hand.
+                    const teachesIdentity = prior.prob.some((before, i) => before.some((weight, c) => rank(c) > game.s.t[suit(c)] && rank(c) <= stock.tops[suit(c)] &&
+                        Math.abs(after.prob[i][c] - weight) > 1e-10));
+                    if (teachesPlay || teachesIdentity)
+                        tempoMoves.focus.add(a);
+                }
                 const extra = ready ? Math.max(0, -Math.log2(Math.min(1, odds))) : 0;
                 comparison = ready
                     ? "This play signal adds " + extra.toFixed(2) +
@@ -496,6 +526,11 @@ export function evaluateView(run = false, only = null) {
             });
             return [probability, expected];
         }
+        const certainPlay = type === "play" && chance(own[x], fits) >= 1 - 1e-10;
+        if (checkTempo && (certainPlay || usefulClue)) {
+            tempoMoves.literal.add(a);
+            tempoMoves.focus.add(a);
+        }
         const [literalCopyRisk, literalCopyLoss] = copyExposure(own);
         const [focusCopyRisk, focusCopyLoss] = conditional?.total
             ? copyExposure(conditional.prob)
@@ -512,7 +547,7 @@ export function evaluateView(run = false, only = null) {
             signalPlayOdds: type === "play" && conditional?.total
                 ? chance(conditional.prob[x], fits)
                 : undefined,
-            certainPlay: type === "play" && chance(own[x], fits) >= 1 - 1e-10,
+            certainPlay,
             expectedLoss: type === "discard" ? risk[x].mean : 0,
             literalRestriction: policyReason(a, false, own, stock.loss),
             focusRestriction: policyReason(a, true, own, stock.loss, saveSeat, risk),
@@ -523,9 +558,16 @@ export function evaluateView(run = false, only = null) {
     });
     for (const key of ["literal", "focus"]) {
         applyDiscardRules(rows, key, risk);
+        if (rows.some((r) => tempoMoves[key].has(r.a) && !r[`${key}Restriction`])) {
+            for (const row of rows) {
+                if (row.a[0] === "discard" && row[`${key}CopyRisk`] === 0 && !row[`${key}Restriction`]) {
+                    row[`${key}CheckTempo`] = true;
+                }
+            }
+        }
     }
     if (run) {
-        pairedRatings(rows, model, conditional, publicPool, own, conditional?.prob, pool, only);
+        pairedRatings(rows, model, conditional, publicPool, own, conditional?.prob, pool, only, tempoMoves);
     }
     game.cached = { rows, own, risk, stock };
     return game.cached;

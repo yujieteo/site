@@ -19,6 +19,12 @@ function finalScoringPlay(state, rows, key) {
     }
     return best;
 }
+function supportedTempo(row, key) {
+    const evidence = row[`${key}TempoEvidence`];
+    return row.a[0] === "discard" && row[`${key}Rated`] && !row.error &&
+        row[`${key}CopyRisk`] === 0 && !row[`${key}Restriction`] && evidence && evidence.gap > evidence.margin + 1e-9
+        ? evidence : undefined;
+}
 export function whatToLearn(e, r, key) {
     const moveRank = r[`${key}Rank`], actual = r[`${key}DealRank`], [type, i, p] = e.a;
     if (type === "discard" && e.s.last === 1) {
@@ -33,6 +39,13 @@ export function whatToLearn(e, r, key) {
         }
     }
     if (type === "discard" && r[`${key}Rated`]) {
+        const tempo = supportedTempo(r, key);
+        if (tempo) {
+            return "Your clues ruled out losing a needed last copy. " + label(e.s, tempo.alternative, false) +
+                " scored " + pointAmount(tempo.gap) + " more points on average across " +
+                (r[`${key}Exact`] ? "all " + r[`${key}Orders`] + " feasible card orders" : r[`${key}Orders`] + " paired deals") +
+                " consistent with what you knew.";
+        }
         const remaining = e.context.discards.map((count, card) => counts[rank(card)] - count - Number(rank(card) <= e.s.t[suit(card)]));
         const card = e.s.h[e.s.p][i], lost = material(e.s.t, remaining).loss[card];
         const outcome = lost
@@ -295,6 +308,12 @@ export function selectionHint(row, key, useHumanRule = true) {
                 ? "Two turns remain with three fuses. Could you take a scoring chance before passing?"
                 : "Can a clue give your final teammate a scoring play?";
         }
+        if (supportedTempo(row, key)) {
+            if (game.pending?.row === row && game.pending.advice?.[0] === "Human suggestion") {
+                return "This discard follows your table rule. The model gives another move a higher expected score.";
+            }
+            return "This discard looks copy-safe. Could a play or clue use this turn better?";
+        }
         const evidence = row[`${key}DiscardEvidence`];
         if (!row[`${key}Rated`] || !evidence)
             return "";
@@ -427,7 +446,11 @@ export function oddsText(row, key, rules = game.rules, alternatives = []) {
                         ", averaging " + pointAmount(safer[`${key}CopyLoss`]) + " reachable points lost.";
             }
             else {
-                text += " No safer move under this policy had a clear scoring advantage.";
+                const tempo = supportedTempo(row, key);
+                text += tempo
+                    ? " Using the turn for a play or clue gained " + pointAmount(tempo.gap) +
+                        " points on average" + (row[`${key}Exact`] ? "." : " (±" + pointAmount(tempo.margin) + " points, 4.5 standard errors).")
+                    : " No safer move under this policy had a clear scoring advantage.";
             }
         }
     }
