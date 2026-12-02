@@ -17,6 +17,8 @@ export function policyReason(a, signal, own, loss, saveSeat = -1, risks = null) 
             ? ""
             : "Your teammate signalled a play. Follow it this turn.";
     }
+    if (t === "discard" && game.s.last === 1)
+        return "";
     if (signal && game.rules.coded && a.length === 3) {
         return matchesCode(a, livePlan())
             ? ""
@@ -314,7 +316,8 @@ export function pairedRatings(rows, model, signalModel, remaining, own, conditio
             const slot = conventionSlot(a, game.s);
             return slot < 0 || playable(game.s, game.s.h[a[2]][slot]);
         });
-        compareDiscards(rows, new Set(coachingAlternatives), results, key, exactEnd, tempoMoves[key]);
+        if (game.s.last !== 1)
+            compareDiscards(rows, new Set(coachingAlternatives), results, key, exactEnd, tempoMoves[key]);
         const pool = selectable(rows, key), eligible = new Set(pool);
         const top = rows.indexOf(pool.reduce((best, r) => r[key] > best[key] ? r : best));
         if (game.s.last === 1) {
@@ -458,10 +461,11 @@ export function evaluateView(run = false, only = null) {
             detail = type === "play"
                 ? percent(chance(row, fits)) +
                     " chance to score, given your clues and the visible cards."
-                : percent(risk[x].prob) + " chance of losing a needed last copy, including " +
-                    percent(risk[x].five) + " for a five. Up to " + risk[x].max +
-                    (risk[x].max === 1 ? " point" : " points") + " at risk (" +
-                    risk[x].mean.toFixed(2) + " on average).";
+                : game.s.last === 1 ? "Every discard ends the game at " + score(game.s) + "."
+                    : percent(risk[x].prob) + " chance of losing a needed last copy, including " +
+                        percent(risk[x].five) + " for a five. Up to " + risk[x].max +
+                        (risk[x].max === 1 ? " point" : " points") + " at risk (" +
+                        risk[x].mean.toFixed(2) + " on average).";
             if (conditional) {
                 comparison = conditional.total
                     ? "This estimate assumes the last play signal was accurate."
@@ -570,7 +574,8 @@ export function evaluateView(run = false, only = null) {
         };
     });
     for (const key of ["literal", "focus"]) {
-        applyDiscardRules(rows, key, risk);
+        if (game.s.last !== 1)
+            applyDiscardRules(rows, key, risk);
         if (rows.some((r) => tempoMoves[key].has(r.a) && !r[`${key}Restriction`])) {
             for (const row of rows) {
                 if (row.a[0] === "discard" && row[`${key}CopyRisk`] === 0 && !row[`${key}Restriction`]) {
