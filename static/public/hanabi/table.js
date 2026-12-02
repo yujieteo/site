@@ -1,4 +1,7 @@
 import { botSeat, clueMasks, counts, evaluate, game, icons, inks, material, name, playable, rank, rankedIds, sharedPlan, suit, suits, who, } from "./core.js";
+function turnNames(first, count, players) {
+    return Array.from({ length: count }, (_, i) => who((first + i) % players)).join(", then ");
+}
 export function finalTurnOrder(b) {
     if (b.last < 0)
         return b.d.length === 1 ? "One card left to draw. Whoever draws it takes the last turn." : "";
@@ -6,8 +9,16 @@ export function finalTurnOrder(b) {
         return "";
     if (b.last === 1)
         return "Last turn · " + who(b.p);
-    const order = Array.from({ length: b.last }, (_, offset) => who((b.p + offset) % b.h.length));
-    return "Final " + b.last + " turns · " + order.join(", then ");
+    return "Final " + b.last + " turns · " + turnNames(b.p, b.last, b.h.length);
+}
+export function lastDrawPreview(b, move) {
+    if (b.last >= 0 || b.d.length !== 1)
+        return "";
+    if (move[0] === "rank" || move[0] === "color") {
+        return "A clue leaves the last card in the deck. The final round starts when someone draws it.";
+    }
+    return "If the game continues after this draw, the final turn order is " +
+        turnNames(b.p + 1, b.h.length, b.h.length) + ".";
 }
 export function discardGuide() {
     const { risk, stock, own } = evaluate();
