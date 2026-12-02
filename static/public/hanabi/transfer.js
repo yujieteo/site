@@ -80,10 +80,11 @@ export function initialPractice(round = 0) {
     };
 }
 export function initialReviewPractice(personal, selectedIndex = null) {
+    const reverseChoices = Math.random() < 0.5;
     if (personal) {
         return {
             ...initialPractice(),
-            reviewHand: { ...personal, source: selectedIndex !== null && personal.turn !== selectedIndex + 1 ? "alternative" : "game" },
+            reviewHand: { ...personal, reverseChoices, source: selectedIndex !== null && personal.turn !== selectedIndex + 1 ? "alternative" : "game" },
         };
     }
     const sample = practiceCases[1];
@@ -91,6 +92,7 @@ export function initialReviewPractice(personal, selectedIndex = null) {
         ...initialPractice(),
         reviewHand: {
             ...sample,
+            reverseChoices,
             source: "sample",
             players: 3,
             clues: 0,
@@ -233,6 +235,8 @@ export function practiceView(state) {
     const choices = introductory && first
         ? [1, "keep"]
         : deal.cards.map((card) => card.slot);
+    if (review?.reverseChoices)
+        choices.reverse();
     const cards = choices.map((slot) => {
         const card = deal.cards.find((v) => v.slot === slot);
         const title = slot === "keep" ? "Keep slot 1" : "Discard slot " + slot;
