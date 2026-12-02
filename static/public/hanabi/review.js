@@ -6,6 +6,13 @@ function lastPlayGain(state, odds) {
     const banked = score(state);
     return state.f === 1 ? odds * (banked + 1) - banked : odds;
 }
+function betterBankingMove(e, row, key) {
+    const odds = publicPlayOdds(row, key);
+    if (e.s.last !== 1 || e.s.f !== 1 || row.a[0] !== "play" || odds === undefined ||
+        odds <= 0 || lastPlayGain(e.s, odds) >= -1e-9)
+        return undefined;
+    return e.rows.find(other => other.a[0] !== "play" && (key === "literal" || !other.focusRestriction));
+}
 /** A final discard banks the current score. Its opportunity cost is exact
  * before the ratings worker runs, using the acting seat's public odds. */
 function finalScoringPlay(state, rows, key, includeRestricted = false) {
@@ -66,6 +73,15 @@ export function whatToLearn(e, r, key) {
         const followUp = followUpLesson(e, r);
         if (followUp)
             return followUp;
+    }
+    const bank = betterBankingMove(e, r, key);
+    if (bank && playable(e.s, e.s.h[e.s.p][i])) {
+        const odds = publicPlayOdds(r, key);
+        const banked = score(e.s);
+        const result = actual === 1 ? "The play scored and ranked first after the reveal." : "The play scored.";
+        return result + " With one fuse, its " + percentChance(odds) +
+            " chance of scoring meant an average finish of " + Number(((banked + 1) * odds).toFixed(2)) +
+            ". " + (bank.a[0] === "discard" ? "Discarding" : "Giving a clue") + " guaranteed " + banked + ".";
     }
     if (e.s.last === 1 && type === "play" && !playable(e.s, e.s.h[e.s.p][i])) {
         const odds = publicPlayOdds(r, key);
@@ -224,6 +240,8 @@ export function compareMoves(e, key) {
 export function recommendedTactic(e, r, key) {
     if (!r[`${key}Rated`] || r.error || r.a.join() !== e.a.join())
         return null;
+    if (betterBankingMove(e, r, key))
+        return "last-fuse";
     const epsilon = 1e-9;
     const eligible = (row) => row[`${key}Rated`] && !row.error &&
         (key === "literal" || !row.focusRestriction);
@@ -273,7 +291,7 @@ export function reviewLessons(e, r, key) {
     const legal = legalRows(e.rows, key);
     const places = wholePool ? legalPlaces(legal, key) : null;
     const skill = recommendedTactic(e, r, key);
-    const practiceLabels = { 0: "Practise a sure play", 2: "Practise protecting the last copy", 4: "Practise weighing a discard" };
+    const practiceLabels = { "last-fuse": "Practise the last fuse", 0: "Practise a sure play", 2: "Practise protecting the last copy", 4: "Practise weighing a discard" };
     const practice = skill === null ? "" : '<button class="btn" id="review-tactic" data-click="review-tactic" data-skill="' +
         skill + '">' + practiceLabels[skill] + '</button>';
     return (wholePool ? "" : finalTurnGap(r, key)) + '<div class="leaders">' +
