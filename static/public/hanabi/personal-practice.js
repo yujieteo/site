@@ -6,8 +6,10 @@ export function emptyPracticeHistory() {
     return { turns: new Set(), decisions: new Set() };
 }
 function decisionKey(cards) {
+    const bothRisky = cards.every(card => card.risk > 0);
     const keys = cards.map(card => {
-        const outcomes = card.possibilities.map((id, i) => [id, card.losses[i]])
+        const outcomes = card.possibilities.map((id, i) => bothRisky
+            ? [id, card.losses[i], Number(card.weights[i].toPrecision(15))] : [id, card.losses[i]])
             .sort((a, b) => a[0] - b[0]);
         // Equivalent sums of probabilities can differ by floating-point roundoff.
         return JSON.stringify([outcomes, card.risk.toPrecision(15)]);
@@ -54,8 +56,9 @@ function explain(id, loss, remaining, tops, stacks) {
 // The caller selects the reviewing human's seat. Only pre-turn public evidence
 // enters this exercise, including the other hands visible to that seat.
 export function createPersonalPractice(log, seat, selectedIndex = null, history) {
-    let best = null;
-    let shortest = Infinity;
+    let bestSafe = null;
+    let bestRisky = null;
+    let shortestSafe = Infinity, shortestRisky = Infinity;
     const indices = [...log.keys()];
     if (selectedIndex !== null && log[selectedIndex]) {
         indices.splice(selectedIndex, 1);
@@ -96,6 +99,7 @@ export function createPersonalPractice(log, seat, selectedIndex = null, history)
             cards.push({
                 slot: slot + 1,
                 possibilities,
+                weights: possibilities.map(id => row[id]),
                 clue: knowledge !== literalPossible && possibilities.length === 1 && literalPossible[seat][slot].length > 1
                     ? clueForCard(log, index, seat, slot, possibilities[0]) : undefined,
                 losses: possibilities.map((id) => loss[id]),
@@ -105,25 +109,43 @@ export function createPersonalPractice(log, seat, selectedIndex = null, history)
                 explanation,
             });
         }
-        for (const safe of cards.filter((card) => !card.risk)) {
-            for (const other of cards.filter((card) => card.risk > 0)) {
-                const length = safe.possibilities.length + other.possibilities.length;
-                if (length >= shortest)
+        for (const preferred of cards) {
+            const bothRisky = preferred.risk > 0;
+            if (bothRisky && (bestSafe || s.last === 1 || preferred.possibilities.length > 3))
+                continue;
+            for (const other of cards) {
+                if (!other.risk)
                     continue;
-                if (history?.decisions.size && history.decisions.has(decisionKey([safe, other])))
+                if (bothRisky && (other.possibilities.length > 3 ||
+                    other.expectedLoss - preferred.expectedLoss < 0.05 - 1e-9))
                     continue;
-                shortest = length;
-                best = {
+                const length = preferred.possibilities.length + other.possibilities.length;
+                if (length >= (bothRisky ? shortestRisky : shortestSafe))
+                    continue;
+                const pair = [preferred, other];
+                if (history?.decisions.size && history.decisions.has(decisionKey(pair)))
+                    continue;
+                const exercise = {
                     turn: index + 1, players, clues: s.k, stacks: s.t.slice(), discards: discards.slice(),
-                    safeSlot: safe.slot, cards: [safe, other].sort((a, b) => a.slot - b.slot),
+                    safeSlot: bothRisky ? null : preferred.slot, preferredSlot: preferred.slot,
+                    cards: pair.sort((a, b) => a.slot - b.slot),
                 };
-                if (shortest === 2)
-                    return best;
+                if (bothRisky) {
+                    bestRisky = exercise;
+                    shortestRisky = length;
+                }
+                else {
+                    bestSafe = exercise;
+                    shortestSafe = length;
+                    if (length === 2)
+                        return exercise;
+                }
             }
         }
-        // Prefer a comparison from the selected turn even when a later hand is simpler.
-        if (index === selectedIndex && best)
-            return best;
+        // The selected turn is visited first. An automatic check keeps the
+        // familiar zero-risk comparison whenever the game contains an unused one.
+        if (index === selectedIndex && (bestSafe || bestRisky))
+            return bestSafe ?? bestRisky;
     }
-    return best;
+    return bestSafe ?? bestRisky;
 }
