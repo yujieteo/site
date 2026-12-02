@@ -11,6 +11,17 @@ export function groupedFaces(ids) {
         return suits[suit(ids[0])] + " · " + (ids.length === 5 ? "any rank" : "ranks " + ids.map(rank).join(", "));
     }
 }
+// A clue giver and recipient both see every hand except their own two.
+export function sharedUnseenCopies(remaining, hands, viewer, holder) {
+    const copies = remaining.slice();
+    for (const [seat, hand] of hands.entries()) {
+        if (seat !== viewer && seat !== holder) {
+            for (const card of hand)
+                copies[card]--;
+        }
+    }
+    return copies;
+}
 export const colours = 5;
 export function material(stacks, remaining) {
     const tops = stacks.map((top, i) => {

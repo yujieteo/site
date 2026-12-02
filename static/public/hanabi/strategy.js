@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-only
-import { allMask, counts, maskFor, material, rank, rankMasks, suit, } from "./cards.js";
+import { allMask, counts, sharedUnseenCopies, maskFor, material, rank, rankMasks, suit, } from "./cards.js";
 import { clueMasks, conventionSlot, remembersColour, findRelay, relayCue, sharedClue, } from "./conventions.js";
 import { moves, playable } from "./engine.js";
 import { endPlayOdds, visitOrders } from "./probability.js";
@@ -40,14 +40,7 @@ function oldestUnmarked(hand) {
 // Both players can do this count. A clue giver must leave their own hand
 // among the unknowns when estimating what a teammate can already deduce.
 function unseenCopies(w, holder) {
-    const copies = w.remaining.slice();
-    for (let seat = 0; seat < w.h.length; seat++) {
-        if (seat !== holder && seat !== w.p) {
-            for (const card of w.h[seat])
-                copies[card]--;
-        }
-    }
-    return copies;
+    return sharedUnseenCopies(w.remaining, w.h, w.p, holder);
 }
 function liveMask(copies) {
     return copies.reduce((mask, count, card) => count > 0 ? mask | (1 << card) : mask, 0);
