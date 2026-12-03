@@ -18596,7 +18596,7 @@ $$x + y = z$”
 
 **How the definition helps.** Expanding \|F\|²ˢ = FˢF̄ˢ gives one term for each ordered pair of lists of s integers from 1 through N (our own). The integral of exp(2πimα) over \[0,1\] is one if the integer m is zero and zero otherwise. So each term integrates to one when the two lists have equal jth power sums for every j ≤ k, and to zero otherwise (our own).
 
-**Paper or page:** [Decoupling estimates in Fourier analysis](https://arxiv.org/abs/2207.00652v1). It says: “For any finite set A ⊂ ℤᵈ, ∫<sub>\[0,1\]<sup>d</sub></sup> \|f<sub>A</sub>(x)\|<sup>2s</sup> dx = E<sub>s</sub>(A).”
+**Paper or page:** [Decoupling estimates in Fourier analysis](https://arxiv.org/abs/2207.00652v1). It says: “For any finite set A ⊂ ℤᵈ, ∫<sub>\[0,1\]<sup>d</sup></sub> \|f<sub>A</sub>(x)\|<sup>2s</sup> dx = E<sub>s</sub>(A).”
 
 **Sources:**
 
@@ -45030,7 +45030,7 @@ $$”
 
 **Definition.** Let X be a quasi-smooth derived scheme, whose cotangent complex is perfect in degrees −1 and 0, with virtual tangent bundle T<sup>vir</sup>. Toën defines the virtual class \[X\]<sup>vir</sup> as Td(T<sup>vir</sup>)⁻¹ ∩ τ(\[X\]). Here \[X\] is the K-theoretic virtual class and τ is the Riemann–Roch map from coherent K-theory to rational Chow groups.
 
-**Problem.** If the underlying classical scheme t₀X is proper, then every vector bundle V on it satisfies the virtual Riemann–Roch formula χ(\[X\] ⊗ V) = ∫<sub>\[X\]<sup>vir</sub></sup> ch(V) Td(T<sup>vir</sup>).
+**Problem.** If the underlying classical scheme t₀X is proper, then every vector bundle V on it satisfies the virtual Riemann–Roch formula χ(\[X\] ⊗ V) = ∫<sub>\[X\]<sup>vir</sup></sub> ch(V) Td(T<sup>vir</sup>).
 
 **How the definition helps.** The Riemann–Roch map satisfies τ(F ⊗ V) = ch(V) τ(F), and its degree-zero part computes χ(F) on a proper scheme (our own). Substituting τ(\[X\]) = Td(T<sup>vir</sup>) ∩ \[X\]<sup>vir</sup> gives the formula in one line (our own). The work moved into showing that this class agrees with the Behrend–Fantechi virtual class (our own). For that class, Fantechi and Göttsche, and also Ciocan-Fontanine and Kapranov, proved virtual Riemann–Roch directly (our own).
 
@@ -47005,7 +47005,7 @@ $$”
 
 **How the definition helps.** Since A has no p-torsion, the ideal (p) has canonical divided powers, so A is also a base for crystalline cohomology of A/p-algebras (our own). The crystalline comparison theorem identifies the two complexes after completed Frobenius pullback.
 
-**nLab:** [prismatic cohomology](https://ncatlab.org/nlab/show/prismatic+cohomology). It says: “Let A,(p) be a bounded prism and let R be a smooth A/p-algebra. There exists a canonical isomorphism φ<sub>A</sub><sup>\*Δ<sub>R</sup>/A</sub><sup>∧</sup> ≅ RΓ<sub>crys</sub>(R/A) in D(A), compatible with the action of Frobenius on both sides.”
+**nLab:** [prismatic cohomology](https://ncatlab.org/nlab/show/prismatic+cohomology). It says: “Let A,(p) be a bounded prism and let R be a smooth A/p-algebra. There exists a canonical isomorphism φ<sub>A</sub><sup>\*</sup>Δ<sub>R/A</sub><sup>∧</sup> ≅ RΓ<sub>crys</sub>(R/A) in D(A), compatible with the action of Frobenius on both sides.”
 
 **Paper or page:** [Comparison of prismatic cohomology and derived de Rham cohomology](https://arxiv.org/abs/2012.14064). It says: “Let (A,I,γ) be a bounded PD prism. Then for any p-completely smooth A/I-algebra R, there is a natural isomorphism in CAlg(A): RΓ\_Δ(R/A) ⊗̂<sub>A,φ<sub>A</sub></sub> A ≅ RΓ<sub>crys</sub>(R/(A,I,γ)),”
 
@@ -47946,7 +47946,7 @@ $$”
 
 **How the definition helps.** Because dR is defined for the quotient map A → A/I, it can serve as the coefficient algebra of the comparison. After Frobenius pullback, prismatic cohomology tensored with this algebra gives dR(X/A), functorially in X (our own explanation).
 
-**Paper or page:** [Comparison of prismatic cohomology and derived de Rham cohomology](https://arxiv.org/abs/2012.14064). It says: “Let (A,I) be a bounded prism, and let X be a smooth proper (p-adic) formal scheme over Spf(A/I). Then we have a functorial isomorphism RΓ\_Δ(X/A) ⊗ᴸ<sub>A, φ<sub>A</sub></sub> A ⊗ᴸ<sub>A</sub> dR<sup>∧<sub></sup>(A/I)/A</sub> ≅ RΓ(X, dR<sup>∧<sub>−</sup>/A</sub>),”
+**Paper or page:** [Comparison of prismatic cohomology and derived de Rham cohomology](https://arxiv.org/abs/2012.14064). It says: “Let (A,I) be a bounded prism, and let X be a smooth proper (p-adic) formal scheme over Spf(A/I). Then we have a functorial isomorphism RΓ\_Δ(X/A) ⊗ᴸ<sub>A, φ<sub>A</sub></sub> A ⊗ᴸ<sub>A</sub> dR<sup>∧</sup><sub>(A/I)/A</sub> ≅ RΓ(X, dR<sup>∧</sup><sub>−/A</sub>),”
 
 **Sources:**
 
@@ -53037,7 +53037,7 @@ $$”
 
 **Definition.** The Behrend function ν<sub>M</sub> of a scheme M is an integer-valued constructible function built from M alone. It is the local Euler obstruction of a cycle made from the intrinsic normal cone of M. If M is locally the critical locus of f on a smooth n-dimensional space, then ν<sub>M</sub>(p) = (−1)ⁿ(1 − χ(F<sub>p</sub>)), with F<sub>p</sub> the Milnor fibre of f at p.
 
-**Problem.** For a proper scheme M with a symmetric obstruction theory, the virtual count ∫<sub>\[M\]<sup>vir</sub></sup> 1 equals the weighted Euler characteristic χ(M, ν<sub>M</sub>) = Σ<sub>k</sub> k·χ({ν<sub>M</sub> = k}). In particular, any two symmetric obstruction theories on M give the same count.
+**Problem.** For a proper scheme M with a symmetric obstruction theory, the virtual count ∫<sub>\[M\]<sup>vir</sup></sub> 1 equals the weighted Euler characteristic χ(M, ν<sub>M</sub>) = Σ<sub>k</sub> k·χ({ν<sub>M</sub> = k}). In particular, any two symmetric obstruction theories on M give the same count.
 
 **How the definition helps.** The weighted Euler characteristic never mentions the obstruction theory, so the independence is immediate (our own). The work went into Behrend's theorem that the two sides agree (our own). Its proof uses microlocal geometry: for a symmetric theory, the obstruction cone is a conic Lagrangian cycle in the cotangent bundle (our own).
 
@@ -53108,7 +53108,7 @@ $$”
 
 *True by definition.* MSC 14N35 (Gromov-Witten invariants, quantum cohomology, Gopakumar-Vafa invariants, Donaldson-Thomas invariants (algebro-geometric aspects)), 14J32, 14D20. arXiv math.AG. Level 4: research.
 
-**Definition.** Thomas defined the Donaldson–Thomas invariant of a proper moduli space M of stable sheaves on a Calabi–Yau threefold as ∫<sub>\[M\]<sup>vir</sub></sup> 1. The virtual class comes from the obstruction theory given by Ext groups of the sheaves.
+**Definition.** Thomas defined the Donaldson–Thomas invariant of a proper moduli space M of stable sheaves on a Calabi–Yau threefold as ∫<sub>\[M\]<sup>vir</sup></sub> 1. The virtual class comes from the obstruction theory given by Ext groups of the sheaves.
 
 **Problem.** For a smooth family Y<sub>t</sub> of Calabi–Yau threefolds, Thomas's invariants do not depend on t.
 
@@ -53313,7 +53313,7 @@ $$”
 
 **Definition.** A perfect obstruction theory on M is a two-term complex E of vector bundles with a map to the cotangent complex of M. The map is an isomorphism on h⁰ and onto on h⁻¹. The theory is symmetric when it has an isomorphism E ≅ E<sup>∨</sup>\[1\] that equals its own shifted dual.
 
-**Problem.** Let M be smooth and proper of dimension n, with a symmetric obstruction theory. Then its virtual count is ∫<sub>\[M\]<sup>vir</sub></sup> 1 = (−1)ⁿ χ(M), where χ is the topological Euler characteristic.
+**Problem.** Let M be smooth and proper of dimension n, with a symmetric obstruction theory. Then its virtual count is ∫<sub>\[M\]<sup>vir</sup></sub> 1 = (−1)ⁿ χ(M), where χ is the topological Euler characteristic.
 
 **How the definition helps.** Symmetry makes the obstruction sheaf h¹(E<sup>∨</sup>) equal to h⁰(E), which is the cotangent sheaf Ω<sub>M</sub>. On smooth M the virtual class is the top Chern class of the obstruction bundle, here Ω<sub>M</sub> (our own). Since c<sub>n</sub>(Ω<sub>M</sub>) = (−1)ⁿ c<sub>n</sub>(T<sub>M</sub>), the Gauss–Bonnet theorem gives (−1)ⁿ χ(M) (our own). The work went into Behrend's theorem, which extends this to singular M with a weight function in place of the sign (our own).
 
@@ -89707,7 +89707,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **How the definition helps.** Convolving the powers tᵅ⁻¹ and tᵝ⁻¹ gives tᵅ⁺ᵝ⁻¹ times the beta integral Γ(α)Γ(β)/Γ(α + β), so dividing by Γ(α)Γ(β) leaves exactly the kernel of order α + β (our own). Substituting s = tu reduces the convolution to this integral on \[0, 1\] (our own).
 
-**Paper or page:** [An extension of the Cartwright-McMullen theorem in fractional calculus for the smooth Stieltjes case](https://arxiv.org/abs/2309.07148v1). It says: “The Index Law holds. That is, $J<sub>a<sup>+</sub><sup>\\alpha</sup> </sup> \\circ J<sub>a<sup>+</sub><sup>\\beta</sup> </sup>=J<sub>a<sup>+</sub><sup>\\alpha</sup> +\\beta </sup>$ for all $\\alpha ,\\beta &gt; 0$.”
+**Paper or page:** [An extension of the Cartwright-McMullen theorem in fractional calculus for the smooth Stieltjes case](https://arxiv.org/abs/2309.07148v1). It says: “The Index Law holds. That is, $J<sub>a<sup>+</sup></sub><sup>\\alpha</sup> \\circ J<sub>a<sup>+</sup></sub><sup>\\beta</sup>=J<sub>a<sup>+</sup></sub><sup>\\alpha +\\beta</sup>$ for all $\\alpha ,\\beta &gt; 0$.”
 
 **Sources:** none listed.
 
@@ -119148,7 +119148,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 **How the definition helps.** Every f in the ball gives \|f(x)\| ≤ ‖x‖, so the supremum is at most ‖x‖ (our own). For nonzero x, the Hahn–Banach theorem extends tx ↦ t‖x‖ from the line through x to a map in the ball, which attains ‖x‖.
 
-**Paper or page:** [Norm in terms of Normed Dual Space](https://proofwiki.org/wiki/Norm_in_terms_of_Normed_Dual_Space). It says: “$\\ds \\norm x = \\sup\_{f \\in B<sub>X<sup>\\ast</sub>^-}</sup> \\cmod {\\map f x}$”
+**Paper or page:** [Norm in terms of Normed Dual Space](https://proofwiki.org/wiki/Norm_in_terms_of_Normed_Dual_Space). It says: “$\\ds \\norm x = \\sup\_{f \\in B<sub>X<sup>\\ast</sup></sub><sup>-</sup> \\cmod {\\map f x}$”
 
 **Sources:** none listed.
 
@@ -137301,7 +137301,7 @@ a parallelogram.”
 
 **How the definition helps.** Twisting by b makes the curvature W·1 (our own). The A∞ relation makes the square of the twisted m₁ a signed difference of m₂ with the curvature on the left and right (our own). The strict unit makes these two terms cancel, so the square is zero (our own).
 
-**Paper or page:** [Curved Fukaya algebras and the Dubrovin spectrum](https://arxiv.org/abs/2401.13603v1). It says: “if $D\\in \\operatorname{MC} ^B(L)$ then $(m<sup>1<sub>B</sup>,D</sub>)<sup>2=0$</sup>”
+**Paper or page:** [Curved Fukaya algebras and the Dubrovin spectrum](https://arxiv.org/abs/2401.13603v1). It says: “if $D\\in \\operatorname{MC} ^B(L)$ then $(m<sup>1</sup><sub>B,D</sub>)<sup>2</sup>=0$”
 
 **Sources:**
 
@@ -173420,7 +173420,7 @@ a parallelogram.”
 
 **How the definition helps.** Applying D to the update of E removes the curl term, since DC\* = −(CG)\* = 0 (our own explanation). It leaves the rate of change −DJ, with the same projected current in both updates (our own explanation). Integrating in time gives DE(t) = ρ(t). The paper’s Lemma 13 supplies CG = 0 for its mesh spaces.
 
-**Paper or page:** [A polytopal discrete de Rham complex on manifolds, with application to the Maxwell equations](https://arxiv.org/abs/2401.16130v3), [A polytopal discrete de Rham complex on manifolds, with application to the Maxwell equations](https://arxiv.org/abs/2401.16130v3). It says: “\\langle \\underline{E}<sub>h</sub>(t),\\underline{{\\mathrm{d}}}<sup>0<sub>r</sup>,h</sub>\\underline{{v}}<sub>h</sub><sup>0\\rangle</sup> = -\\langle \\rho \_h(t),\\underline{{v}}<sub>h</sub><sup>0\\rangle</sup>”
+**Paper or page:** [A polytopal discrete de Rham complex on manifolds, with application to the Maxwell equations](https://arxiv.org/abs/2401.16130v3), [A polytopal discrete de Rham complex on manifolds, with application to the Maxwell equations](https://arxiv.org/abs/2401.16130v3). It says: “\\langle \\underline{E}<sub>h</sub>(t),\\underline{{\\mathrm{d}}}<sup>0</sup><sub>r,h</sub>\\underline{{v}}<sub>h</sub><sup>0\\rangle</sup> = -\\langle \\rho \_h(t),\\underline{{v}}<sub>h</sub><sup>0\\rangle</sup>”
 
 **Sources:**
 

@@ -31,11 +31,16 @@ export function lineDay(file: string, needles: readonly string[]): string {
 }
 
 // The day a file or folder last changed in a commit.
+const changedCache = new Map<string, string>();
 export function lastChanged(path: string): string {
+  const hit = changedCache.get(path);
+  if (hit) return hit;
   const run = Bun.spawnSync(["git", "log", "-1", "--format=%cs", "--", path]);
   const day = run.exitCode === 0 ? run.stdout.toString().trim() : "";
   const dirty = Bun.spawnSync(["git", "status", "--porcelain", "--", path]).stdout.toString().trim() !== "";
-  return dirty || day === "" ? today() : day;
+  const result = dirty || day === "" ? today() : day;
+  changedCache.set(path, result);
+  return result;
 }
 
 // The commit the site is built from and its time, so two builds of one commit give the same bytes.

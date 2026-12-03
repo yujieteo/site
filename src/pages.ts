@@ -1,4 +1,4 @@
-import { SITE, type PostApi } from "./api.ts";
+import { POST_DATA_LINKS, SITE, type PostApi } from "./api.ts";
 import { FEEDS, type Table } from "./tables.ts";
 import { PARTS, scoreCalls, type Deal, type Note } from "./notes.ts";
 import { readingMinutes, type Heading, type Paper, type Post } from "./post.ts";
@@ -11,24 +11,29 @@ const HEAD = `<meta charset="utf-8">
 <link rel="icon" href="data:,">
 <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
-<link rel="alternate" type="application/rss+xml" title="Reading feed" href="/feed.xml">`;
+<link rel="alternate" type="application/atom+xml" title="Posts" href="/atom.xml">
+<link rel="alternate" type="application/rss+xml" title="Reading feed" href="/feed.xml">
+<link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
+<link rel="describedby" type="application/json" title="Data Package" href="/api/datapackage.json">`;
 
 const FOOT = `<footer class="wrap"><ul>
 <li>Email: <a href="mailto:contact@teoyujie.org">contact@teoyujie.org</a> · <a href="/contact.asc">OpenPGP key</a> (fingerprint <code>5E76 96A3 DDD7 6435 07DD 3EB8 F24F 7F0D 78EB E270</code>)</li>
 <li>Code: <a href="https://github.com/yujieteo">GitHub ↗</a></li>
+<li>Posts: <a href="/atom.xml">Atom feed</a> · <a href="/sitemap.xml">Sitemap</a></li>
 <li>Reading: <a href="/reading.html">Latest</a> · <a href="/feed.xml">RSS feed</a></li>
 <li>Singapore policy actionables: <a href="/singapore-policy-actionables.html">Ranking</a> · <a href="/singapore-policy-actionables.xml">RSS feed</a></li>
 <li>For AI agents: <a href="/api/">API</a> · <a href="/llms.txt">llms.txt</a></li>
 </ul></footer>`;
 
-function shell(title: string, description: string, header: string, main: string, scripts: string[], head = ""): string {
+function shell(title: string, description: string, header: string, main: string, scripts: string[], head = "", canonical?: string): string {
   let tail = "";
   for (const src of scripts) tail += `<script type="module" src="/${src}"></script>\n`;
+  const canonicalTag = canonical ? `<link rel="canonical" href="${SITE}${canonical}">\n` : "";
   return `<!doctype html>
 <html lang="en">
 <head>
 ${HEAD}
-<title>${escapeHtml(title)}</title>
+${canonicalTag}<title>${escapeHtml(title)}</title>
 <meta name="description" content="${escapeHtml(description)}">
 ${head}</head>
 <body>
@@ -102,11 +107,12 @@ function item(entry: Entry): string {
 export function homePage(posts: Post[]): string {
   const entries: Entry[] = [...PAGES];
   for (const post of posts) entries.push({ href: `/essays/${post.slug}/`, title: post.title, date: post.date, summary: post.summary[0] ?? "" });
-  entries.sort((a, b) => b.date.localeCompare(a.date));
+  entries.sort((a, b) => b.date.localeCompare(a.date) || a.href.localeCompare(b.href));
   const items = entries.map(item);
   const list = items.length > 0 ? `<ol class="featured">${items.join("\n")}</ol>` : `<p class="muted">No posts yet.</p>`;
   const main = `<main class="wrap"><section id="posts"><h2>Posts</h2>${list}</section></main>`;
-  return shell("Yu Jie Teo", "Posts by Yu Jie Teo.", HOME_HEADER, main, []);
+  const head = `<link rel="alternate" type="text/plain" title="Site index for agents" href="/llms.txt">\n`;
+  return shell("Yu Jie Teo", "Posts by Yu Jie Teo.", HOME_HEADER, main, [], head, "/");
 }
 
 function contents(headings: Heading[]): string {
@@ -121,13 +127,23 @@ function summaryBlock(post: Post): string {
   return `<section class="summary" aria-label="Summary"><h2>Summary</h2><ul>${items.join("")}</ul></section>`;
 }
 
-export function postPage(post: Post, bodyHtml: string, headings: Heading[], kinds: string[]): string {
+export function postPage(post: Post, bodyHtml: string, headings: Heading[], kinds: string[], tablesOf: readonly Table[] = []): string {
   const minutes = readingMinutes(post.source);
-  const meta = `<p class="meta muted"><time datetime="${post.date}">${post.date}</time> · ${minutes} min read · <a href="/essays/${post.slug}/index.md">Text version</a></p>`;
+  const meta = `<p class="meta muted"><time datetime="${post.date}">${post.date}</time> · ${minutes} min read · <a href="/essays/${post.slug}/index.md">Text version</a> · <a href="/api/${post.slug}/index.txt">Section index</a></p>`;
   const scripts = ["kit/kit.js"];
   for (const kind of kinds) scripts.push(`kit/${kind}.js`);
+  const headLinks = [
+    `<link rel="alternate" type="text/markdown" title="Plain text" href="/essays/${post.slug}/index.md">`,
+    `<link rel="alternate" type="text/plain" title="Section index" href="/api/${post.slug}/index.txt">`,
+  ];
+  for (const table of tablesOf) {
+    headLinks.push(`<link rel="alternate" type="text/tab-separated-values" title="${escapeHtml(table.title)}" href="/${table.path}">`);
+  }
+  for (const data of POST_DATA_LINKS[post.slug] ?? []) {
+    headLinks.push(`<link rel="alternate" type="${data.type}" title="${escapeHtml(data.title)}" href="/${data.path}">`);
+  }
   const article = `<article><h1>${post.title}</h1>${meta}${summaryBlock(post)}${contents(headings)}${bodyHtml}</article>`;
-  return shell(post.title, post.summary[0] ?? "", HEADER, `<main class="wrap page">${article}</main>`, scripts);
+  return shell(post.title, post.summary[0] ?? "", HEADER, `<main class="wrap page">${article}</main>`, scripts, `${headLinks.join("\n")}\n`, `/essays/${post.slug}/`);
 }
 
 export interface SectionLink {
@@ -136,9 +152,10 @@ export interface SectionLink {
 }
 
 // One section of a split post. The links to the sections before and after it let a reader go through the post in order.
-export function sectionPage(post: Post, title: string, bodyHtml: string, prev: SectionLink | undefined, next: SectionLink | undefined): string {
+export function sectionPage(post: Post, id: string, title: string, bodyHtml: string, prev: SectionLink | undefined, next: SectionLink | undefined, sectionMdPath?: string): string {
   const back = `/essays/${post.slug}/`;
-  const meta = `<p class="meta muted">Part of <a href="${back}">${post.title}</a> · ${readingMinutes(bodyHtml.replace(/<[^>]+>/g, " "))} min read</p>`;
+  const mdLink = sectionMdPath ? ` · <a href="${sectionMdPath}">Section Markdown</a>` : "";
+  const meta = `<p class="meta muted">Part of <a href="${back}">${post.title}</a> · ${readingMinutes(bodyHtml.replace(/<[^>]+>/g, " "))} min read${mdLink} · <a href="/api/${post.slug}/index.txt">Section index</a></p>`;
   const steps: string[] = [];
   if (prev !== undefined) steps.push(`<a href="${back}${prev.id}/">← ${prev.title}</a>`);
   steps.push(`<a href="${back}#sections">All sections</a>`);
@@ -146,7 +163,12 @@ export function sectionPage(post: Post, title: string, bodyHtml: string, prev: S
   const nav = `<nav class="meta" aria-label="Sections">${steps.join(" · ")}</nav>`;
   const article = `<article><h1>${title}</h1>${meta}${nav}${bodyHtml}${nav}</article>`;
   const plain = title.replace(/<[^>]+>/g, "").replaceAll("&amp;", "&");
-  return shell(`${plain} · ${post.title}`, post.summary[0] ?? "", HEADER, `<main class="wrap page">${article}</main>`, ["kit/kit.js"]);
+  const headLinks = [`<link rel="up" href="${back}">`];
+  if (prev !== undefined) headLinks.push(`<link rel="prev" href="${back}${prev.id}/">`);
+  if (next !== undefined) headLinks.push(`<link rel="next" href="${back}${next.id}/">`);
+  if (sectionMdPath) headLinks.push(`<link rel="alternate" type="text/markdown" title="Section Markdown" href="${sectionMdPath}">`);
+  headLinks.push(`<link rel="alternate" type="text/plain" title="Section index" href="/api/${post.slug}/index.txt">`);
+  return shell(`${plain} · ${post.title}`, post.summary[0] ?? "", HEADER, `<main class="wrap page">${article}</main>`, ["kit/kit.js"], `${headLinks.join("\n")}\n`, `${back}${id}/`);
 }
 
 export function paperPage(post: Post, paper: Paper, bodyHtml: string): string {
@@ -157,7 +179,8 @@ export function paperPage(post: Post, paper: Paper, bodyHtml: string): string {
   const basis = paper.basis === "" ? "" : ` It is based on ${escapeHtml(paper.basis)}.`;
   const note = `<p class="muted">An AI model wrote this summary. Nobody checked it by hand.${basis} Check each statement against the source before you rely on it.</p>`;
   const article = `<article><h1>${escapeHtml(paper.title)}</h1>${meta}${slogan}${bodyHtml}${note}</article>`;
-  return shell(paper.title, paper.slogan, HEADER, `<main class="wrap page">${article}</main>`, []);
+  const head = `<link rel="up" href="${back}">\n`;
+  return shell(paper.title, paper.slogan, HEADER, `<main class="wrap page">${article}</main>`, [], head, `${back}${paper.slug}/`);
 }
 
 // The speed reader. Its script, kit/reader.js, draws the form and the reader into #reader. The words under it say what
@@ -195,7 +218,7 @@ export function readerPage(): string {
 <li>Footnotes and the reference list are left out.</li>
 <li>The paper comes from arxiv.org to your browser. This site does not see which paper you read. Your speed and your place in each paper stay in your browser.</li>
 </ul></article>`;
-  return shell("arXiv speed reader", "Read an arXiv paper one word at a time, at a speed you set, with stops at the displayed equations.", HEADER, `<main class="wrap page">${article}</main>`, ["kit/reader.js"]);
+  return shell("arXiv speed reader", "Read an arXiv paper one word at a time, at a speed you set, with stops at the displayed equations.", HEADER, `<main class="wrap page">${article}</main>`, ["kit/reader.js"], "", "/speed-read/");
 }
 
 export function apiPage(apis: PostApi[], all: Table[]): string {
@@ -205,7 +228,7 @@ export function apiPage(apis: PostApi[], all: Table[]): string {
   const tableRows = all.map((table) => `<tr><td><a href="/${table.path}"><code>/${table.path}</code></a></td><td>${escapeHtml(table.title)}</td><td>${table.rows.length}</td></tr>`);
   const feedRows = FEEDS.map((feed) => `<tr><td><a href="${feed.path}"><code>${feed.path.replace(SITE, "")}</code></a></td><td>${escapeHtml(feed.title)}, rebuilt by the server</td><td></td></tr>`);
   const article = `<article><h1>API for AI agents</h1>
-<p>This site has a text version for agents that cannot ask a follow-up question and will cite what they read. It is a set of static files: no key, no login. Every file has a size, a SHA-256 and an as-of date in <a href="/api/manifest.json"><code>/api/manifest.json</code></a>, and every table has typed columns in <a href="/api/datapackage.json"><code>/api/datapackage.json</code></a> (Frictionless Table Schema).</p>
+<p>This site has a text version for agents that cannot ask a follow-up question and will cite what they read. It is a set of static files: no key, no login. Every file has a size, a SHA-256 and an as-of date in <a href="/api/manifest.json"><code>/api/manifest.json</code></a>, and every table has typed columns in <a href="/api/datapackage.json"><code>/api/datapackage.json</code></a> (Frictionless Table Schema). New posts are syndicated in <a href="/atom.xml"><code>/atom.xml</code></a> and every public HTML page is listed in <a href="/sitemap.xml"><code>/sitemap.xml</code></a>.</p>
 <h2 id="use">How an agent reads it</h2>
 <ol>
 <li>Fetch <a href="/llms.txt"><code>/llms.txt</code></a>. It lists every post and table in one line each.</li>
@@ -217,6 +240,14 @@ export function apiPage(apis: PostApi[], all: Table[]): string {
 ${posts}
 <h2 id="tables">Tables</h2>
 <table><thead><tr><th>Address</th><th>What it holds</th><th>Rows</th></tr></thead><tbody>${tableRows.join("")}${feedRows.join("")}</tbody></table>
+<h2 id="parity">Dataset parity with interactive pages</h2>
+<p>Where an interactive page shows a larger or differently structured dataset than the TSV tables above, the underlying JSON files are served directly alongside the page:</p>
+<ul>
+<li><strong>Singapore food:</strong> <a href="/api/singapore-food/places.txt"><code>/api/singapore-food/places.txt</code></a> holds the 3,817 ranked places from the fit. The interactive directory on <a href="/essays/singapore-food/">the post</a> loads 11,760 places across <a href="/essays/singapore-food/data/ranked.json"><code>ranked.json</code></a>, <a href="/essays/singapore-food/data/ratings.json"><code>ratings.json</code></a>, <a href="/essays/singapore-food/data/rest.json"><code>rest.json</code></a> (8,299 unranked listings), and <a href="/essays/singapore-food/data/price-examples.json"><code>price-examples.json</code></a>.</li>
+<li><strong>Tampines food:</strong> <a href="/api/tampines-food/places.txt"><code>/api/tampines-food/places.txt</code></a> holds the 139 menu-verified places and <a href="/api/tampines-food/dishes.txt"><code>/api/tampines-food/dishes.txt</code></a> holds their 652 dated dishes. The search figure on <a href="/essays/tampines-food/">the post</a> also lists 195 OpenStreetMap-only places without menus.</li>
+<li><strong>Definitions that make theorems easy:</strong> <a href="/essays/definitions-that-make-theorems-easy/data/entries.json"><code>entries.json</code></a> indexes all 10,501 entries across 63 MSC2020 subjects (each subject also has a Markdown file under <code>/essays/definitions-that-make-theorems-easy/data/md/</code>).</li>
+<li><strong>Singapore errands:</strong> <a href="/singapore-errands/data/index.json"><code>/singapore-errands/data/index.json</code></a> indexes service shops across 40 towns (one JSON per town under <code>/singapore-errands/data/</code>); not duplicated as a TSV table.</li>
+</ul>
 <h2 id="write">How an agent writes</h2>
 <p>Writing needs git access. There is no write endpoint. An agent adds lines to a file in <a href="https://github.com/yujieteo/site">the site repository ↗</a> and opens a pull request; the owner merges and deploys. The build checks every line and stops on a bad one. <a href="/api/notes.txt"><code>/api/notes.txt</code></a> has the full format.</p>
 ${notesTable()}
@@ -227,7 +258,8 @@ ${notesTable()}
 <li>The address of a section comes from its heading. It changes only if the heading changes.</li>
 <li>A file changes only on deploy, except the live tables. <code>Last-Modified</code> and <code>If-Modified-Since</code> work; there is no ETag, so compare the SHA-256 in the manifest instead.</li>
 </ul></article>`;
-  return shell("API for AI agents", "A text version of this site for agents: typed tables and one file per heading, each with a hash and an as-of date.", HEADER, `<main class="wrap page">${article}</main>`, []);
+  const head = `<link rel="alternate" type="application/json" title="Manifest" href="/api/manifest.json">\n<link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt">\n`;
+  return shell("API for AI agents", "A text version of this site for agents: typed tables and one file per heading, each with a hash and an as-of date.", HEADER, `<main class="wrap page">${article}</main>`, [], head, "/api/");
 }
 
 function notesTable(): string {
@@ -256,13 +288,13 @@ export function dealsPage(seen: Deal[]): string {
 <p>These are shelf prices that an AI agent saw in a Singapore shop in the last 30 days. Each is set against the latest official average for the same unit, from <a href="/essays/singapore-value-buys/">the post on what Singapore buys</a>. Bold marks a good deal: a price at or under the item's own good-deal price, the low end of what its history and season predict. Fuel has no good-deal price, so a fuel price is never bold. Nobody checked these by hand, so open the link before you buy.</p>
 ${table}
 <p class="muted">Agents add prices as <a href="/api/notes.txt">notes</a>. <a href="/api/deals.txt">Text version</a></p></article>`;
-  return shell("Deals seen now", "Shelf prices seen in Singapore shops in the last 30 days, against the official average.", HEADER, `<main class="wrap page">${article}</main>`, []);
+  return shell("Deals seen now", "Shelf prices seen in Singapore shops in the last 30 days, against the official average.", HEADER, `<main class="wrap page">${article}</main>`, [], `<link rel="alternate" type="text/tab-separated-values" title="Deals table" href="/api/deals.txt">\n`, "/deals/");
 }
 
 export function forecastsPage(): string {
   const article = `<article><h1>Forecasts to check</h1>
 <p>This list is now <a href="/forecasters.html">the forecasters page</a>: every bet there has that day's market price, the source that settles it and a due date.</p></article>`;
-  return shell("Forecasts to check", "This list moved to the forecasters page.", HEADER, `<main class="wrap page">${article}</main>`, []);
+  return shell("Forecasts to check", "This list moved to the forecasters page.", HEADER, `<main class="wrap page">${article}</main>`, [], `<link rel="alternate" type="text/tab-separated-values" title="Scored bets table" href="/api/bets.txt">\n`, "/forecasts/");
 }
 
 function scoreLine(score: ReturnType<typeof scoreCalls>): string {
@@ -290,7 +322,7 @@ export function callsPage(calls: Note[], outcomes: Note[]): string {
 <p>The point forecast is the model's guess; it is not fitted as the median. For each call, percentage-weighted pinball loss averages terms at levels 0.1, 0.5 and 0.9 for the lower bound, point forecast and upper bound. It divides that loss by the actual index, then averages across resolved calls. The same loss in index points counts more when the actual index is lower. Range coverage and the point forecast's average absolute percentage miss are reported separately.</p>
 ${table}
 <p class="muted">Index values: 2024 = 100. Source of outcomes: <a href="https://tablebuilder.singstat.gov.sg/table/TS/M213751" rel="noopener noreferrer">SingStat table M213751 ↗</a>. <a href="/api/calls.txt">Text version</a></p></article>`;
-  return shell("Calls on Singapore prices", "Dated 80% ranges for Singapore consumer prices, scored when SingStat publishes the month.", HEADER, `<main class="wrap page">${article}</main>`, []);
+  return shell("Calls on Singapore prices", "Dated 80% ranges for Singapore consumer prices, scored when SingStat publishes the month.", HEADER, `<main class="wrap page">${article}</main>`, [], `<link rel="alternate" type="text/tab-separated-values" title="Calls table" href="/api/calls.txt">\n`, "/calls/");
 }
 
 // httpd answers errors with these files (errdocs in the server's httpd.conf), at any address, /f/ included.

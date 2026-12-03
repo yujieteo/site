@@ -2,9 +2,10 @@ import { relative, resolve, sep } from "node:path";
 import { cpSync, existsSync, mkdirSync, renameSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { apiPage, callsPage, dealsPage, errorPage, forecastsPage, homePage, notFoundPage, paperPage, postPage, readerPage, sectionPage } from "./pages.ts";
 import { SITE, deals, loadNotes, notesGuide, today, type Note } from "./notes.ts";
-import { postApi, writeApi, writeManifest } from "./api.ts";
+import { POST_TABLES, postApi, sitemapXml, writeApi, writeManifest } from "./api.ts";
+import { headCommit } from "./blame.ts";
 import { checkBets, scoreBets } from "./bets.ts";
-import { tables } from "./tables.ts";
+import { tables, type Table } from "./tables.ts";
 import { figureKinds, figures, footnoteHtml, footnotes, headings, linkPapers, loadPapers, parsePost, textVersion, type Paper, type Post } from "./post.ts";
 import { FIGURE_KINDS } from "./figures.ts";
 import { useLifeNotes } from "./kit/life.ts";
@@ -17,7 +18,7 @@ function loadPosts(dir: string, drafts: boolean): Post[] {
     const post = parsePost(slug, readFileSync(`${dir}/${slug}/post.md`, "utf8"));
     if (drafts || !post.draft) posts.push(post);
   }
-  return posts.sort((a, b) => b.date.localeCompare(a.date));
+  return posts.sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug));
 }
 
 function renderBody(post: Post): { html: string; toc: ReturnType<typeof headings> } {
@@ -86,24 +87,45 @@ async function renderSite(out: string, postsDir: string, posts: Post[]): Promise
   // The notes come first: the Singapore prices post draws its product checks, products and advice from them.
   const notes = loadNotes("notes", out);
   useLifeNotes({ checks: notes.checks ?? [], products: notes.products ?? [], advice: notes.advice ?? [] });
+  const all = writeNotes(out, notes);
+  const builtDay = headCommit().at.slice(0, 10);
   writeFileSync(`${out}/index.html`, homePage(posts));
   mkdirSync(`${out}/errdocs`, { recursive: true });
   writeFileSync(`${out}/errdocs/404.html`, notFoundPage());
   writeFileSync(`${out}/errdocs/err.html`, errorPage());
   mkdirSync(`${out}/speed-read`, { recursive: true });
   writeFileSync(`${out}/speed-read/index.html`, readerPage());
-  for (const post of posts) {
+  const sitemapEntries: { path: string; lastmod: string }[] = [
+    { path: "/", lastmod: builtDay },
+    { path: "/api/", lastmod: builtDay },
+    { path: "/calls/", lastmod: builtDay },
+    { path: "/deals/", lastmod: builtDay },
+    { path: "/forecasts/", lastmod: builtDay },
+    { path: "/speed-read/", lastmod: builtDay },
+    { path: "/hanabi/", lastmod: builtDay },
+    { path: "/singapore-errands/", lastmod: builtDay },
+    { path: "/tampines-errands/", lastmod: builtDay },
+  ];
+  const apis = posts.map((post) => {
     const papers = loadPapers(`${postsDir}/${post.slug}/papers`, post);
     post.source = linkPapers(post, papers);
-    writePost(out, post);
-    for (const paper of papers) writePaper(out, post, paper);
+    const tablesOf = all.filter((table) => POST_TABLES[post.slug]?.includes(table.name));
+    const api = postApi(post, postsDir);
+    const lastmod = api.asOf >= post.date ? api.asOf : post.date;
+    const sectionIds = writePost(out, post, postsDir, tablesOf);
+    sitemapEntries.push({ path: `/essays/${post.slug}/`, lastmod });
+    for (const id of sectionIds) sitemapEntries.push({ path: `/essays/${post.slug}/${id}/`, lastmod });
+    for (const paper of papers) {
+      writePaper(out, post, paper);
+      sitemapEntries.push({ path: `/essays/${post.slug}/${paper.slug}/`, lastmod });
+    }
     // A post's data/ folder holds files its figures load, such as the index of a long list.
     if (existsSync(`${postsDir}/${post.slug}/data`)) cpSync(`${postsDir}/${post.slug}/data`, `${out}/essays/${post.slug}/data`, { recursive: true });
-  }
-  const apis = posts.map((post) => postApi(post, postsDir));
-  const all = writeNotes(out, notes);
+    return api;
+  });
   writeApi(out, apis, all);
   writeFileSync(`${out}/api/index.html`, apiPage(apis, all));
+  writeFileSync(`${out}/sitemap.xml`, sitemapXml(sitemapEntries));
   writeManifest(out, apis, all);
 }
 
@@ -123,22 +145,31 @@ function writeNotes(out: string, notes: Record<string, Note[]>): ReturnType<type
   return tables({ calls: notes.calls ?? [], outcomes: notes.outcomes ?? [], seen, bets: scoreBets(notes.forecasts ?? []) });
 }
 
-function writePost(out: string, post: Post): void {
+function writePost(out: string, post: Post, postsDir: string, tablesOf: readonly Table[]): string[] {
   const body = renderBody(post);
   const kinds = figureKinds(post.source);
   const dir = `${out}/essays/${post.slug}`;
   mkdirSync(dir, { recursive: true });
+  const sectionIds: string[] = [];
   if (post.split) {
     const split = splitSections(body.html, post.slug);
-    writeFileSync(`${dir}/index.html`, postPage(post, split.main, headings(split.main), kinds));
+    writeFileSync(`${dir}/index.html`, postPage(post, split.main, headings(split.main), kinds, tablesOf));
     split.sections.forEach((section, i) => {
+      sectionIds.push(section.id);
       mkdirSync(`${dir}/${section.id}`, { recursive: true });
-      writeFileSync(`${dir}/${section.id}/index.html`, sectionPage(post, section.title, section.html, split.sections[i - 1], split.sections[i + 1]));
+      const mdPath = existsSync(`${postsDir}/${post.slug}/data/md/${section.id}.md`) ? `/essays/${post.slug}/data/md/${section.id}.md` : undefined;
+      writeFileSync(`${dir}/${section.id}/index.html`, sectionPage(post, section.id, section.title, section.html, split.sections[i - 1], split.sections[i + 1], mdPath));
     });
   } else {
-    writeFileSync(`${dir}/index.html`, postPage(post, body.html, body.toc, kinds));
+    writeFileSync(`${dir}/index.html`, postPage(post, body.html, body.toc, kinds, tablesOf));
   }
   writeFileSync(`${dir}/index.md`, textVersion(post));
+  return sectionIds;
+}
+
+// Promote headings inside a split section by one level (h3->h2, h4->h3, ...) because the section's h2 becomes h1.
+function promoteHeadings(html: string): string {
+  return html.replace(/<(\/?)h([3-6])(?=[\s>])/g, (_m, slash: string, level: string) => `<${slash}h${Number(level) - 1}`);
 }
 
 // A long post can be too big for one page. With "split: true", each h2 section that holds h3 entries moves to
@@ -171,7 +202,7 @@ function splitSections(html: string, slug: string): { main: string; sections: { 
   const items = sections.map((s) => `<li><a href="/essays/${slug}/${s.id}/">${s.title}</a> <span class="muted">· ${s.count} ${s.count === 1 ? "entry" : "entries"}</span></li>`);
   const list = `<h2 id="sections">Sections</h2>\n<ol>${items.join("")}</ol>\n`;
   if (sections.length > 0) main.splice(listAt, 0, list);
-  return { main: relink(main.join(""), ""), sections: sections.map((s) => ({ id: s.id, title: s.title, html: relink(s.html, s.id) })) };
+  return { main: relink(main.join(""), ""), sections: sections.map((s) => ({ id: s.id, title: s.title, html: promoteHeadings(relink(s.html, s.id)) })) };
 }
 
 function writePaper(out: string, post: Post, paper: Paper): void {

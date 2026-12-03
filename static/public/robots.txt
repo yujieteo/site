@@ -1,5 +1,8 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://teoyujie.org/sitemap.xml
+
 # For language models and agents: https://teoyujie.org/llms.txt
+# Posts Atom feed: https://teoyujie.org/atom.xml
 # Every file of the agent API, with its SHA-256: https://teoyujie.org/api/manifest.json
