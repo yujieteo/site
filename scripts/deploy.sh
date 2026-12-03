@@ -26,7 +26,7 @@ COPYFILE_DISABLE=1 tar --no-xattrs -czf "${archive}" -C "${src}/dist" .
 ssh deploy@10.8.0.1 site < "${archive}"
 
 # The key pages deployed by this repo: the home page, every post, and the agent entry points.
-pages=(/ /llms.txt /api/ /api/manifest.json /deals/ /calls/ /speed-read/)
+pages=(/ /llms.txt /api/ /api/manifest.json /deals/ /calls/ /speed-read/ /hanabi/ /singapore-errands/ /tampines-errands/)
 for dir in "${src}"/dist/essays/*/; do pages+=("/essays/$(basename "${dir}")/"); done
 failed=0
 raw_headers=$(curl -sS -o /dev/null -D - --max-time 20 "${site}/" | tr -d '\r')

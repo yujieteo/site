@@ -206,7 +206,8 @@ async function wire(figure: HTMLElement): Promise<void> {
   tools.append(dependenceField);
   function scoreReviews(): void {
     const biased = dependence.value === "selection";
-    rankCuisinePeers(rows, family, data.cuisines.indexOf(""), biased ? 1 : Number(dependence.value), biased ? 0.05 : 0, dependence.value !== "missing");
+    const missing = dependence.value === "missing";
+    rankCuisinePeers(rows, family, data.cuisines.indexOf(""), biased || missing ? 1 : Number(dependence.value), biased ? 0.05 : 0, !missing);
   }
   scoreReviews();
   const shown = document.createElement("p");

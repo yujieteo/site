@@ -94,7 +94,7 @@ export const PARTS: readonly Part[] = [
       made: { need: true, test: STAMP, help: "when the item was posted, as YYYY-MM-DDTHH:MM:SSZ, from the site's API" },
       edited: { need: false, test: DATE, date: "past", help: "the last edit the site reports, if more than a day after posting, as YYYY-MM-DD" },
       sha256: { need: true, test: /^[0-9a-f]{64}$/, help: "the SHA-256 of the item's text on the record day, as scripts/bets/bets.py defines it" },
-      archive: { need: false, test: URL, help: "an optional archive.org snapshot of the url" },
+      archive: { need: true, test: URL, help: "the first archive.org snapshot of the url after posting" },
       claim: { need: true, test: SAFE_TEXT, help: "the question that the market resolves, as the market words it" },
       p: { need: false, test: /^0?\.\d{1,4}$/, help: "the chance of YES that the person stated, from 0 to 1. Leave it out if they stated none, and give side." },
       side: { need: false, test: /^(yes|no)$/, help: "the side the person takes, yes or no, when they stated no chance" },
