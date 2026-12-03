@@ -91,8 +91,8 @@ function size(n: number): string {
   return n < 10000 ? `${n.toLocaleString("en-US")} bytes` : `${Math.round(n / 1000).toLocaleString("en-US")} kB`;
 }
 
-// Which tables belong to which post, for its index.
-const POST_TABLES: Record<string, readonly string[]> = {
+// Which tables belong to which post, for its index and page discovery links.
+export const POST_TABLES: Record<string, readonly string[]> = {
   "singapore-value-buys": ["prices", "products", "checks", "advice", "calls", "deals"],
   "tampines-food": ["tampines-places", "tampines-dishes"],
   "singapore-food": ["singapore-food-places"],
@@ -100,14 +100,36 @@ const POST_TABLES: Record<string, readonly string[]> = {
   "lw-forecasters": ["bets"],
 };
 
+export interface DataLink {
+  path: string;
+  title: string;
+  type: string;
+  note: string;
+}
+
+// Human-facing interactive JSON datasets whose scope differs from (or supplements) the TSV tables in /api/.
+export const POST_DATA_LINKS: Record<string, readonly DataLink[]> = {
+  "singapore-food": [
+    { path: "essays/singapore-food/data/ranked.json", title: "Singapore food ranked directory (JSON)", type: "application/json", note: "Ranked directory backing the interactive figure (with 30 Nov directory audit; 3,817 ranked places plus town/cuisine metadata)." },
+    { path: "essays/singapore-food/data/ratings.json", title: "Singapore food review ratings (JSON)", type: "application/json", note: "Cuisine-adjusted Google review ratings for ranked places." },
+    { path: "essays/singapore-food/data/rest.json", title: "Singapore food unranked directory places (JSON)", type: "application/json", note: "8,299 additional directory listings beyond the 3,817 ranked places in /api/singapore-food/places.txt." },
+    { path: "essays/singapore-food/data/price-examples.json", title: "Singapore food price examples (JSON)", type: "application/json", note: "Dated menu price examples and withheld/unrepresentative flags." },
+  ],
+  "definitions-that-make-theorems-easy": [
+    { path: "essays/definitions-that-make-theorems-easy/data/entries.json", title: "Definitions index (JSON)", type: "application/json", note: "Structured index of all 10,501 entries across 63 MSC2020 subjects (each subject also has a Markdown file under data/md/)." },
+  ],
+};
+
 function postIndex(api: PostApi, tablesOf: Table[]): string {
   const { post } = api;
   const whole = bytes(textVersion(post));
   const lines = [`# ${post.title}`, "", `Published: ${post.date}`, `Text as of: ${api.asOf}`, `Page for people: ${SITE}/essays/${post.slug}/`, `Whole post in one file: ${SITE}/api/${post.slug}/whole-post.txt (${size(whole)})`, "", "## Summary", ""];
   for (const item of post.summary) lines.push(`- ${item}`);
-  if (tablesOf.length > 0) {
-    lines.push("", "## Tables", "", `Typed in ${SITE}/api/datapackage.json. Every row has as_of and source: cite both.`, "");
+  const dataLinks = POST_DATA_LINKS[post.slug] ?? [];
+  if (tablesOf.length > 0 || dataLinks.length > 0) {
+    lines.push("", "## Tables", "", `Typed in ${SITE}/api/datapackage.json. Every row of a TSV table has as_of and source: cite both.`, "");
     for (const table of tablesOf) lines.push(`- [${table.title}](${SITE}/${table.path}): ${table.rows.length} rows. ${table.description}`);
+    for (const data of dataLinks) lines.push(`- [${data.title}](${SITE}/${data.path}): ${data.note}`);
   }
   lines.push("", "## Sections", "", "Fetch only the sections you need. Each line gives the file size.", "");
   for (const part of api.parts) lines.push(`${part.depth === 3 ? "  " : ""}- [${part.label}](${SITE}/api/${post.slug}/${part.file}): ${size(bytes(part.text))}`);
@@ -142,8 +164,13 @@ function llmsText(apis: PostApi[], all: Table[], files: Map<string, string>): st
   }
   lines.push("", "## Live tables", "", `Written by the server, not on deploy. Tab-separated, no header row; lines that start with # are comments, and the first gives the build time. Hashes: ${SITE}/feeds-manifest.json.`, "");
   for (const feed of FEEDS) lines.push(`- [${feed.title}](${feed.path}): ${feed.description} Columns: ${feed.columns.map((c) => c.name).join(", ")}.`);
+  lines.push("", "## Interactive datasets (JSON)", "", "Some interactive pages load JSON datasets whose scope is broader than the TSV tables above (documented for parity):", "");
+  lines.push(`- [Singapore food directory](${SITE}/essays/singapore-food/data/ranked.json): full 11,760-place directory (3,817 ranked in ranked.json and ratings.json + 8,299 unranked in rest.json + price-examples.json); /api/singapore-food/places.txt holds the 3,817 ranked places from the fit.`);
+  lines.push(`- [Definitions index](${SITE}/essays/definitions-that-make-theorems-easy/data/entries.json): structured index of all 10,501 entries across 63 MSC2020 subjects (each subject also has a Markdown file under /essays/definitions-that-make-theorems-easy/data/md/).`);
+  lines.push(`- [Singapore errands index](${SITE}/singapore-errands/data/index.json): service shops across 40 towns in Singapore (one JSON per town under /singapore-errands/data/). Not duplicated as a TSV table.`);
+  lines.push(`- Tampines food parity note: /api/tampines-food/places.txt holds the 139 menu-verified places; the interactive search figure on /essays/tampines-food/ also includes 195 OpenStreetMap-only places without menus.`);
   lines.push("", "## Write", "", `- [How to write notes](${SITE}/api/notes.txt): writing needs git access. An agent adds lines to notes/PART.tsv in ${REPO} and opens a pull request; the owner merges and deploys. There is no write endpoint. Read this first.`);
-  lines.push("", "## Optional", "", `- [Table schemas](${SITE}/api/datapackage.json): Frictionless Table Schema for every table above.`, `- [Page for people](${SITE}/api/): this API explained.`);
+  lines.push("", "## Optional", "", `- [Posts Atom feed](${SITE}/atom.xml): RFC 4287 Atom 1.0 feed of teoyujie.org's own posts (distinct from the reading feed at ${SITE}/feed.xml).`, `- [Sitemap](${SITE}/sitemap.xml): Sitemaps 0.9 XML index of all canonical HTML pages.`, `- [Table schemas](${SITE}/api/datapackage.json): Frictionless Table Schema for every table above.`, `- [Page for people](${SITE}/api/): this API explained.`);
   return `${lines.join("\n")}\n`;
 }
 
@@ -158,11 +185,15 @@ function field(column: Column): Record<string, unknown> {
   return out;
 }
 
-// TSV cells never hold a tab or a line break, and are never quoted: a quote mark is text.
-const DIALECT = { delimiter: "\t", quoteChar: "\u0000", doubleQuote: false, header: true };
+// IANA TSV (text/tab-separated-values): cells never hold a tab or a line break, and are never quoted.
+const DIALECT = { delimiter: "\t", header: true };
 
 function sha256(data: string | Buffer): string {
   return createHash("sha256").update(data).digest("hex");
+}
+
+function escapeXml(text: string): string {
+  return text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;");
 }
 
 function datapackage(all: Table[], files: Map<string, string>, built: string): string {
@@ -170,14 +201,14 @@ function datapackage(all: Table[], files: Map<string, string>, built: string): s
     const body = files.get(table.path) ?? "";
     return {
       name: table.name, path: table.path.replace(/^api\//, ""), title: table.title, description: table.description,
-      profile: "tabular-data-resource", format: "csv", mediatype: "text/tab-separated-values", encoding: "utf-8",
+      profile: "tabular-data-resource", format: "tsv", mediatype: "text/tab-separated-values", encoding: "utf-8",
       bytes: bytes(body), hash: `sha256:${sha256(body)}`, dialect: DIALECT, sources: table.sources,
       schema: { fields: table.columns.map(field), missingValues: [""], ...(table.primaryKey ? { primaryKey: table.primaryKey } : {}) },
     };
   });
   const feeds = FEEDS.map((feed) => ({
     name: feed.name, path: feed.path, title: feed.title, description: feed.description,
-    profile: "tabular-data-resource", format: "csv", mediatype: "text/tab-separated-values", encoding: "utf-8",
+    profile: "tabular-data-resource", format: "tsv", mediatype: "text/tab-separated-values", encoding: "utf-8",
     dialect: { ...DIALECT, header: false, commentChar: "#" },
     schema: { fields: feed.columns.map(field), missingValues: [""] },
   }));
@@ -187,6 +218,56 @@ function datapackage(all: Table[], files: Map<string, string>, built: string): s
     resources: [...resources, ...feeds],
   };
   return `${JSON.stringify(pack, null, 1)}\n`;
+}
+
+// RFC 4287 Atom 1.0 feed of teoyujie.org's own posts (distinct from the reading feed at /feed.xml).
+export function atomFeed(apis: PostApi[]): string {
+  const dates = apis.map((api) => (api.asOf >= api.post.date ? api.asOf : api.post.date)).sort();
+  const feedUpdated = `${dates.at(-1) ?? "1970-01-01"}T00:00:00Z`;
+  const lines = [
+    `<?xml version="1.0" encoding="utf-8"?>`,
+    `<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">`,
+    `  <id>${SITE}/atom.xml</id>`,
+    `  <title>Yu Jie Teo</title>`,
+    `  <subtitle>Posts by Yu Jie Teo.</subtitle>`,
+    `  <updated>${feedUpdated}</updated>`,
+    `  <author><name>Yu Jie Teo</name><uri>${SITE}/</uri></author>`,
+    `  <link rel="self" type="application/atom+xml" href="${SITE}/atom.xml"/>`,
+    `  <link rel="alternate" type="text/html" href="${SITE}/"/>`,
+  ];
+  for (const api of apis) {
+    const { post } = api;
+    const url = `${SITE}/essays/${post.slug}/`;
+    const updated = api.asOf >= post.date ? api.asOf : post.date;
+    lines.push(
+      `  <entry>`,
+      `    <id>${url}</id>`,
+      `    <title>${escapeXml(post.title)}</title>`,
+      `    <link rel="alternate" type="text/html" href="${url}"/>`,
+      `    <link rel="alternate" type="text/markdown" title="Plain text" href="${url}index.md"/>`,
+      `    <link rel="alternate" type="text/plain" title="Section index" href="${SITE}/api/${post.slug}/index.txt"/>`,
+      `    <published>${post.date}T00:00:00Z</published>`,
+      `    <updated>${updated}T00:00:00Z</updated>`,
+      `    <summary type="text">${escapeXml(post.summary.join(" "))}</summary>`,
+      `  </entry>`,
+    );
+  }
+  lines.push(`</feed>`);
+  return `${lines.join("\n")}\n`;
+}
+
+// Sitemaps 0.9 XML listing every canonical public HTML URL.
+export function sitemapXml(entries: readonly { path: string; lastmod: string }[]): string {
+  const sorted = [...entries].sort((a, b) => a.path.localeCompare(b.path));
+  const lines = [
+    `<?xml version="1.0" encoding="utf-8"?>`,
+    `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">`,
+  ];
+  for (const entry of sorted) {
+    lines.push(`  <url><loc>${escapeXml(`${SITE}${entry.path}`)}</loc><lastmod>${escapeXml(entry.lastmod)}</lastmod></url>`);
+  }
+  lines.push(`</urlset>`);
+  return `${lines.join("\n")}\n`;
 }
 
 function walk(dir: string, base = dir): string[] {
@@ -201,9 +282,10 @@ function walk(dir: string, base = dir): string[] {
 
 // Every file of the API with its size, hash, format and as-of date. The manifest cannot hold its own hash.
 function manifest(out: string, apis: PostApi[], all: Table[], built: ReturnType<typeof headCommit>): string {
-  const paths = ["llms.txt", "robots.txt", ...walk(`${out}/api`).map((p) => `api/${p}`), ...walk(`${out}/notes`).map((p) => `notes/${p}`)].filter((p) => p !== "api/manifest.json").sort();
+  const paths = ["atom.xml", "llms.txt", "robots.txt", "sitemap.xml", ...walk(`${out}/api`).map((p) => `api/${p}`), ...walk(`${out}/notes`).map((p) => `notes/${p}`)].filter((p) => p !== "api/manifest.json").sort();
   const byTable = new Map(all.map((table) => [table.path, table]));
   const day = built.at.slice(0, 10);
+  const latestPost = apis.map((api) => (api.asOf >= api.post.date ? api.asOf : api.post.date)).sort().at(-1) ?? day;
   const files = paths.map((path) => {
     const data = readFileSync(`${out}/${path}`);
     const table = byTable.get(path);
@@ -215,6 +297,8 @@ function manifest(out: string, apis: PostApi[], all: Table[], built: ReturnType<
     else if (post) [format, asOf] = [path.endsWith("/index.txt") ? "text; post index" : "text; Markdown section", post.asOf];
     else if (part) [format, asOf] = [`notes lines; rules ${SITE}/api/notes.txt#${part}`, lastChanged(`notes/${part}.tsv`)];
     else if (path === "api/notes.txt") [format, asOf] = ["text; rules for notes", lastChanged("src/notes.ts")];
+    else if (path === "atom.xml") [format, asOf] = ["atom; posts feed", latestPost];
+    else if (path === "sitemap.xml") [format, asOf] = ["xml; sitemap", day];
     else if (path.endsWith(".json")) [format, asOf] = ["json", day];
     else if (path.endsWith(".html")) [format, asOf] = ["html; for people", day];
     else [format, asOf] = ["text", day];
@@ -255,6 +339,7 @@ export function writeApi(out: string, apis: PostApi[], all: Table[]): void {
     for (const part of api.parts) writeFileSync(`${dir}/${part.file}`, part.text);
   }
   writeFileSync(`${out}/llms.txt`, llmsText(apis, all, files));
+  writeFileSync(`${out}/atom.xml`, atomFeed(apis));
   writeFileSync(`${out}/api/datapackage.json`, datapackage(all, files, built.at));
 }
 

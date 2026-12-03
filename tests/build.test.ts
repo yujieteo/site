@@ -39,19 +39,57 @@ test("the built site passes the release checks", () => {
   try {
     const built = Bun.spawnSync([process.execPath, "src/build.ts", "--out", out]);
     expect(built.exitCode).toBe(0);
-    const pages = [...new Bun.Glob("**/*.html").scanSync(out)].filter((page) => !page.startsWith("errdocs/"));
+    const allPages = [...new Bun.Glob("**/*.html").scanSync(out)];
     const ids = new Map<string, Set<string>>();
     const html = new Map<string, string>();
-    for (const page of pages) {
-      const text = readFileSync(join(out, page), "utf8");
-      html.set(page, text);
-      ids.set(page, new Set([...text.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1] ?? "")));
-    }
     const problems: string[] = [];
+    for (const page of allPages) {
+      const text = readFileSync(join(out, page), "utf8");
+      // Strict CSP (script-src 'self'; style-src 'self'): no inline styles, scripts or event handlers.
+      if (/\sstyle\s*=/i.test(text)) problems.push(`${page}: inline style attribute violates strict CSP`);
+      if (/<style[\s>]/i.test(text)) problems.push(`${page}: inline <style> block violates strict CSP`);
+      if (/<script(?![^>]*\bsrc=)[^>]*>/i.test(text)) problems.push(`${page}: inline <script> violates strict CSP`);
+      if (/\son[a-z]+\s*=/i.test(text)) problems.push(`${page}: inline event handler violates strict CSP`);
+      if (!/<meta name="viewport" content="[^"]+">/i.test(text)) problems.push(`${page}: missing viewport meta`);
+      if (!/<meta name="description" content="[^"]+">/i.test(text)) problems.push(`${page}: missing description meta`);
+      if (/\[\^\w+\]/.test(text)) problems.push(`${page}: unresolved footnote marker`);
+      if (/::figure\s+kind=/.test(text)) problems.push(`${page}: unexpanded ::figure directive`);
+      for (const m of text.matchAll(/<a\b[^>]*target="_blank"[^>]*>/gi)) {
+        if (!/rel="[^"]*noopener/i.test(m[0])) problems.push(`${page}: target="_blank" link missing rel="noopener"`);
+      }
+      for (const m of text.matchAll(/<button\b[^>]*>/gi)) {
+        if (!/\btype=/i.test(m[0])) problems.push(`${page}: <button> missing explicit type attribute`);
+      }
+      for (const m of text.matchAll(/<img\b[^>]*>/gi)) {
+        if (!/\balt=/i.test(m[0])) problems.push(`${page}: <img> missing alt attribute`);
+      }
+      if (/\ssrc="http:\/\//i.test(text)) problems.push(`${page}: mixed-content http:// src`);
+      if (page.startsWith("errdocs/")) continue;
+      html.set(page, text);
+      const pageIds = new Set<string>();
+      for (const m of text.matchAll(/\sid="([^"]+)"/g)) {
+        const id = m[1] ?? "";
+        if (pageIds.has(id)) problems.push(`${page}: duplicate id "${id}"`);
+        pageIds.add(id);
+      }
+      ids.set(page, pageIds);
+    }
     for (const [page, text] of html) {
       if ((text.match(/<h1[\s>]/g) ?? []).length !== 1) problems.push(`${page}: needs exactly one h1`);
       if (!/<html lang="[a-z]/.test(text)) problems.push(`${page}: no lang`);
       if (!/<title>[^<]+<\/title>/.test(text)) problems.push(`${page}: no title`);
+      const isSplitSection = text.includes('<p class="meta muted">Part of <a href=');
+      const headingHtml = text
+        .replace(/<section class="summary"[\s\S]*?<\/section>/g, "")
+        .replace(/<nav class="toc"[\s\S]*?<\/nav>/g, "");
+      let prevHeading = 0;
+      for (const m of headingHtml.matchAll(/<h([1-6])[\s>]/g)) {
+        const level = Number(m[1]);
+        if (prevHeading > 0 && level > prevHeading + 1 && !(isSplitSection && prevHeading === 1 && level === 3)) {
+          problems.push(`${page}: skipped heading level h${prevHeading} -> h${level}`);
+        }
+        prevHeading = level;
+      }
       for (const m of text.matchAll(/\s(?:href|src)="([^"]+)"/g)) {
         const link = (m[1] ?? "").replaceAll("&amp;", "&");
         if (/^(?:[a-z]+:|\/\/)/i.test(link)) continue;
@@ -71,7 +109,7 @@ test("the built site passes the release checks", () => {
   } finally {
     rmSync(out, { recursive: true, force: true });
   }
-});
+}, 30_000);
 
 test("number columns line up on the right, and only number columns", async () => {
   const { markTables } = await import("../src/pages.ts");
@@ -106,4 +144,75 @@ test("bundled hanabi-tutor stays in portable mode for strict CSP", async () => {
   expect(readFileSync(modeFile, "utf8")).toContain('export const engineMode = "portable";');
   const mod = (await import(modeFile)) as { engineMode?: unknown };
   expect(mod.engineMode).toBe("portable");
+});
+
+test("parsePost rejects invalid slugs, dates, unknown keys, YAML lists and bad flags", async () => {
+  const { parsePost } = await import("../src/post.ts");
+  const valid = "---\ntitle: Good\ndate: 2026-11-29\nsummary: One line.\n---\nBody\n";
+  expect(parsePost("good-slug", valid).date).toBe("2026-11-29");
+  expect(() => parsePost("Bad_Slug", valid)).toThrow("slug");
+  expect(() => parsePost("bad-date", valid.replace("2026-11-29", "2026-02-30"))).toThrow("real YYYY-MM-DD");
+  expect(() => parsePost("bad-date-fmt", valid.replace("2026-11-29", "Nov 29, 2026"))).toThrow("real YYYY-MM-DD");
+  expect(() => parsePost("unknown-key", valid.replace("summary:", "tags: math\nsummary:"))).toThrow('unknown front matter key "tags"');
+  expect(() => parsePost("yaml-list", "---\ntitle: Bad\ndate: 2026-11-29\nsummary:\n  - item\n---\nBody\n")).toThrow("malformed front matter line");
+  expect(() => parsePost("bad-split", valid.replace("summary:", "split: yes\nsummary:"))).toThrow("split must be true or false");
+});
+
+test("owned client scripts do not emit inline style attributes or inject style/script tags", () => {
+  const root = join(import.meta.dir, "..");
+  const files = [
+    ...[...new Bun.Glob("src/**/*.ts").scanSync(root)],
+    ...[...new Bun.Glob("static/public/**/*.js").scanSync(root)].filter((f) => !f.startsWith("static/public/hanabi/")),
+  ];
+  const problems: string[] = [];
+  for (const file of files) {
+    const text = readFileSync(join(root, file), "utf8");
+    if (/createElement\s*\(\s*["'`]\s*(?:style|script)\s*["'`]\s*\)/.test(text)) problems.push(`${file}: injects <style> or <script>`);
+    if (/<[a-z][^>]*\sstyle\s*=\s*["'`]/i.test(text)) problems.push(`${file}: embeds inline style attribute in HTML string`);
+  }
+  expect(problems).toEqual([]);
+});
+
+test("scripts/deploy.sh probes every listed top-level page and static app", () => {
+  const root = join(import.meta.dir, "..");
+  const deploy = readFileSync(join(root, "scripts/deploy.sh"), "utf8");
+  const probed = new Set((deploy.match(/^pages=\(([^)]+)\)/m)?.[1] ?? "").trim().split(/\s+/));
+  const pagesTs = readFileSync(join(root, "src/pages.ts"), "utf8");
+  const pagesBlock = pagesTs.match(/const PAGES:[\s\S]*?\n\];/)?.[0] ?? "";
+  const listed = [...pagesBlock.matchAll(/href:\s*"(\/[^"]+\/)"/g)].map((m) => m[1] ?? "");
+  const staticApps = [...new Bun.Glob("static/public/*/index.html").scanSync(root)].map((p) => `/${p.split("/")[2]}/`);
+  const missing = [...new Set([...listed, ...staticApps])].filter((path) => !probed.has(path));
+  expect(missing).toEqual([]);
+});
+
+test("source and content files contain no local machine or agent session paths", () => {
+  const root = join(import.meta.dir, "..");
+  const pattern = /(?:\/private\/tmp\/claude-[^\s"'`]+|claude\.ai\/code\/session_[^\s"'`]+|(?<![a-zA-Z0-9.-])\/Users\/[a-zA-Z0-9_-]+\/|(?<![a-zA-Z0-9.-])\/home\/[a-zA-Z0-9_-]+\/)/g;
+  const leaks: string[] = [];
+  for (const dir of ["src", "posts", "scripts", "prompts", "notes", "research"]) {
+    for (const file of new Bun.Glob(`${dir}/**/*`).scanSync(root)) {
+      if (/\.(?:wasm|woff2|gz|png|jpg|jpeg|webp|pdf|xlsx|zip|json|jsonl|pyc)$/.test(file) || file.includes("__pycache__")) continue;
+      let text: string;
+      try {
+        text = readFileSync(join(root, file), "utf8");
+      } catch {
+        continue;
+      }
+      for (const m of text.matchAll(pattern)) {
+        const before = text.slice(Math.max(0, m.index - 50), m.index);
+        if (/https?:\/\/[^\s]*$/.test(before)) continue;
+        leaks.push(`${file}: ${m[0]}`);
+      }
+    }
+  }
+  expect(leaks).toEqual([]);
+});
+
+test("src/api.ts FIGURE_DATA paths exist on disk", () => {
+  const root = join(import.meta.dir, "..");
+  const apiSrc = readFileSync(join(root, "src/api.ts"), "utf8");
+  const block = apiSrc.match(/const FIGURE_DATA:[\s\S]*?\n\};/)?.[0] ?? "";
+  const paths = [...block.matchAll(/"((?:src|notes)\/[^"]+)"/g)].map((m) => m[1] ?? "");
+  expect(paths.length).toBeGreaterThan(0);
+  expect(paths.filter((p) => !existsSync(join(root, p)))).toEqual([]);
 });

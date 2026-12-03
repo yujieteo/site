@@ -29,27 +29,43 @@ export interface Heading {
 
 const WORDS_PER_MINUTE = 220;
 
+const ALLOWED_KEYS = new Set(["title", "date", "summary", "draft", "split"]);
+
+function isRealDate(date: string): boolean {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return false;
+  const [y = 0, m = 0, d = 0] = date.split("-").map(Number);
+  const made = new Date(Date.UTC(y, m - 1, d));
+  return made.getUTCFullYear() === y && made.getUTCMonth() === m - 1 && made.getUTCDate() === d;
+}
+
 export function parsePost(slug: string, raw: string): Post {
+  if (!/^[a-z0-9-]+$/.test(slug)) throw new Error(`${slug}: slug must be lowercase letters, digits and hyphens`);
   raw = raw.replaceAll("\r\n", "\n");
   if (!raw.startsWith("---\n") || !raw.includes("\n---\n", 3)) throw new Error(`${slug}: missing front matter delimiter`);
   const parts = raw.split("\n---\n");
   const head = (parts[0] ?? "").replace(/^---\n/, "");
   const post: Post = { slug, title: "", date: "", draft: false, split: false, summary: [], source: parts.slice(1).join("\n---\n").trim() };
   for (const line of head.split("\n")) {
+    if (line.trim() === "") continue;
     const at = line.indexOf(": ");
-    if (at < 0) continue;
+    if (at < 1) throw new Error(`${slug}: malformed front matter line "${line}" (use repeated "summary: ..." lines, not YAML lists)`);
     const key = line.slice(0, at);
+    if (!ALLOWED_KEYS.has(key)) throw new Error(`${slug}: unknown front matter key "${key}"`);
     const value = line.slice(at + 2).trim();
     if (key === "title") post.title = value;
     if (key === "date") post.date = value;
-    if (key === "summary") post.summary.push(value);
-    if (key === "split") post.split = value === "true";
+    if (key === "summary" && value !== "") post.summary.push(value);
+    if (key === "split") {
+      if (value !== "true" && value !== "false") throw new Error(`${slug}: split must be true or false`);
+      post.split = value === "true";
+    }
     if (key === "draft") {
       if (value !== "true" && value !== "false") throw new Error(`${slug}: draft must be true or false`);
       post.draft = value === "true";
     }
   }
   if (post.title === "" || post.date === "" || post.summary.length === 0) throw new Error(`${slug}: a post needs title, date and summary`);
+  if (!isRealDate(post.date)) throw new Error(`${slug}: date "${post.date}" must be a real YYYY-MM-DD date`);
   return post;
 }
 
