@@ -62,8 +62,8 @@ To roll back, run `scripts/deploy.sh COMMIT` with the last good commit. It build
 The checks in `scripts/deploy.sh` are enough after a deploy. Do not run
 `bun scripts/api/verify.ts` against the live site then. It fetches every file
 in the manifest with parallel requests, on top of the deploy script's own
-requests, and the server's connection limit then blocks your address for
-about a day.
+requests, and the server's connection limit can then block your address for
+about 15 minutes.
 
 The verifier requires both the static and live manifests.
 For a static preview without live feeds, run
