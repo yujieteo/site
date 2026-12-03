@@ -74,6 +74,9 @@ test("an arXiv number is found in a link, a file name or bare text", () => {
   expect(arxivId("https://arxiv.org/html/math/0211159v1")).toBe("math/0211159v1");
   expect(arxivId("hep-th/9901001")).toBe("hep-th/9901001");
   expect(arxivId("math.AG/0601001")).toBe("math.AG/0601001");
+  expect(arxivId("https://arxiv.org/abs/cond-mat.mes-hall/0501001")).toBe("cond-mat.mes-hall/0501001");
+  expect(arxivId("https://arxiv.org/abs/cond-mat.stat-mech/0501001v2")).toBe("cond-mat.stat-mech/0501001v2");
+  expect(arxivId("physics.chem-ph/0501001")).toBe("physics.chem-ph/0501001");
   expect(arxivId("0704.0001")).toBe("0704.0001");
   expect(arxivId("the entropy formula")).toBeNull();
   expect(arxivId("12345.123456")).toBeNull();

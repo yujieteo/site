@@ -100,3 +100,10 @@ test("a good with no good-deal price has an empty cell and is never a good deal"
   const note = { id: "diesel-per-litre", points: 0, text: "Diesel", fields: { price: "0.01", shop: "Shop", date: "2026-11-25", url: "https://example.invalid/" } };
   expect(deals([note], "2026-11-25")[0]?.good).toBe(false);
 });
+
+test("bundled hanabi-tutor stays in portable mode for strict CSP", async () => {
+  const modeFile = join(import.meta.dir, "..", "static", "public", "hanabi", "engine-mode.js");
+  expect(readFileSync(modeFile, "utf8")).toContain('export const engineMode = "portable";');
+  const mod = (await import(modeFile)) as { engineMode?: unknown };
+  expect(mod.engineMode).toBe("portable");
+});

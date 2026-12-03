@@ -1,8 +1,8 @@
 // Invert Hoeffding's one-sided KL bound for independent variables bounded in [0,1].
 // The Bernoulli KL appears in the bound even though star scores can take five values.
 export function reviewFloor(stars: number, count: number | null, family: number, blockSize = 1): number | undefined {
-  if (!Number.isSafeInteger(count) || count === null || count < 1 || family < 1 ||
-      !Number.isFinite(stars) || stars < 1 || stars > 5 || blockSize < 1) return undefined;
+  if (!Number.isSafeInteger(count) || count === null || count < 1 || !Number.isFinite(family) || family < 1 ||
+      !Number.isFinite(stars) || stars < 1 || stars > 5 || !Number.isFinite(blockSize) || blockSize < 1) return undefined;
   const mean = Math.max(0, (stars - 0.05 - 1) / 4);
   const target = Math.log(family / 0.05) * blockSize / count;
   return 1 + 4 * lowerProbability(mean, target);

@@ -70,3 +70,33 @@ test("every limit in src/kit/limits.ts matches its row in research/bets/limits.t
     expect(row?.source_url, key).toBe(limit.url);
   }
 });
+
+test("forecasts.tsv archive requirement agrees between loadNotes, checkBets and tableTsv", async () => {
+  const { mkdtempSync, mkdirSync, rmSync, writeFileSync } = await import("node:fs");
+  const { tmpdir } = await import("node:os");
+  const { join } = await import("node:path");
+  const { loadNotes } = await import("../src/notes.ts");
+  const { checkBets } = await import("../src/bets.ts");
+  const { tables, tableTsv } = await import("../src/tables.ts");
+
+  const dir = mkdtempSync(join(tmpdir(), "bets-archive-"));
+  try {
+    const notesDir = join(dir, "notes");
+    const outDir = join(dir, "out");
+    mkdirSync(notesDir, { recursive: true });
+    mkdirSync(outDir, { recursive: true });
+    const base = `deadbeef\t0\tTest quote\tby=Zvi\turl=https://example.com/1\tmade=2025-01-01T00:00:00Z\tsha256=${"a".repeat(64)}\tclaim=Test?\tside=yes\tmarket=https://example.com/m\tprice=0.5\tprice_at=2025-01-01T00:00:00Z\tdue=2026-01-01\tfermi=none\toutcome=open`;
+    writeFileSync(join(notesDir, "forecasts.tsv"), `${base}\n`);
+    expect(() => loadNotes(notesDir, outDir)).toThrow("the field archive is missing");
+
+    writeFileSync(join(notesDir, "forecasts.tsv"), `${base}\tarchive=https://web.archive.org/web/20250101000000/https://example.com/1\n`);
+    const loaded = loadNotes(notesDir, outDir);
+    const forecasts = loaded.forecasts ?? [];
+    checkBets(forecasts);
+    const betsTable = tables({ calls: [], outcomes: [], seen: [], bets: scoreBets(forecasts) }).find((t) => t.name === "bets");
+    expect(betsTable).toBeDefined();
+    expect(tableTsv(betsTable!)).toContain("https://web.archive.org/web/20250101000000/https://example.com/1");
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
