@@ -95,7 +95,7 @@ interface Entry {
 }
 
 const PAGES: readonly Entry[] = [
-  { href: "/wordle-solver/", title: "Wordle solver", date: "2026-12-04", summary: "A remake of Jonathan Olson’s Wordle solver on the 2026 NYT dictionary: 3,209 expanded answers, all 14,855 valid words, and a live fallback for any starting word." },
+  { href: "/wordle-solver/", title: "Wordle solver", date: "2026-12-04", summary: "A remake of Jonathan Olson’s Wordle solver on the 2026 NYT dictionary: 3,209 expanded answers, all 14,855 valid words, and average plus adversarial minimax trees in normal and hard mode." },
   { href: "/speed-read/", title: "arXiv speed reader", date: "2026-11-29", summary: "Read an arXiv paper one word at a time, at a speed you set. It stops at each displayed equation and waits for you." },
   { href: "/singapore-errands/", title: "Singapore errands", date: "2026-11-29", summary: "Service shops in every town in Singapore, ranked, with phone numbers, a map and what to check before you go." },
   { href: "/tampines-errands/", title: "Tampines errands", date: "2026-11-09", summary: "Service shops in Tampines, with phone numbers, a map and the prices I could find." },
@@ -227,37 +227,44 @@ export function readerPage(): string {
 // and falls back to an in-browser entropy solver for custom words or widened dictionaries.
 export function wordlePage(): string {
   const article = `<article><h1>Wordle solver</h1>
-<p class="meta muted">Optimal decision trees on the 2026 NYT Wordle dictionary · <a href="https://github.com/yujieteo/wordle-solver" rel="noopener noreferrer">Source on GitHub ↗</a></p>
-<p>Pick a starting word, or type your own. Click each letter tile to cycle its colour (absent, present, correct) to match your Wordle board, or click any miniature colouring below to jump straight to the next guess. This remakes <a href="https://jonathanolson.net/wordle-solver/" rel="noopener noreferrer">Jonathan Olson’s Wordle solver ↗</a> on the 2026 New York Times dictionaries.</p>
+<p class="meta muted">Average and adversarial minimax decision trees on the 2026 NYT Wordle dictionary · <a href="https://github.com/yujieteo/wordle-solver" rel="noopener noreferrer">Source on GitHub ↗</a></p>
+<p>Pick a starting word, or type your own. Click each letter tile to cycle its colour (absent, present, correct) to match your Wordle board, or click any miniature colouring below to jump straight to the next guess. This remakes <a href="https://jonathanolson.net/wordle-solver/" rel="noopener noreferrer">Jonathan Olson’s Wordle solver ↗</a> on the 2026 New York Times dictionaries, adding strict minimax trees for adversarial Wordle in both normal and hard mode.</p>
 <div id="wordle-solver"><noscript><p>The interactive solver needs JavaScript. The 2026 dictionaries and pre-computed decision trees are served directly under <a href="/wordle-solver/data/manifest.json"><code>/wordle-solver/data/manifest.json</code></a> and on <a href="https://github.com/yujieteo/wordle-solver" rel="noopener noreferrer">GitHub ↗</a>.</p></noscript></div>
+<h2 id="adversarial">Adversarial Wordle (minimax trees)</h2>
+<p>An adversarial Wordle (such as Absurdle or a worst-case adversary that breaks ties randomly among deepest branches) waits for your guess before choosing the colouring pattern that forces the longest remaining game. Standard average-case starters like <code>TARSE</code> or <code>SALET</code> leave deep traps under an adversary.</p>
+<p>The <strong>Adversarial (normal)</strong> and <strong>Adversarial (hard)</strong> trees are optimised lexicographically: first minimise the <strong>maximum depth</strong> across every word in the dictionary (strict minimax guarantee), then minimise the <strong>number of words reaching that worst-case depth</strong> (shrinking the adversary’s pool of worst-case trees when it picks randomly among them), then minimise total guesses. Underlined colouring thumbnails mark the worst-case branches at each step. Turning on <strong>Adversarial: on</strong> in the custom-word bar switches the live fallback to minimax bucket-size minimisation too.</p>
 <h2 id="dictionary">Why the 2022 dictionary breaks</h2>
 <p>Jonathan Olson’s solver was built in early 2022 against Josh Wardle’s original 2,315-word answer list and 12,972 valid guesses. Since then, the New York Times expanded the valid guess list to <strong>14,855</strong> words (a strict superset of the 12,915 five-letter Collins Scrabble Words CSW21), expanded WordleBot’s curated answer pool to <strong>3,209</strong> words (adding words such as <code>BALSA</code>, <code>GUANO</code>, <code>SNAFU</code>, <code>KAZOO</code>, <code>BENTO</code>, <code>BLOOP</code> and <code>YAHOO</code>), and in February 2026 began reusing past answers. Any puzzle outside the original 2,315 words hits “no match found” on the 2022 trees.</p>
 <p>Here you can switch between three 2026 dictionaries (snapshot <code>2026-06-03</code>): <strong>NYT 2026 expanded</strong> (3,209 answers, including <code>-ED</code> forms), <strong>All NYT valid words</strong> (all 14,855 NYT-accepted words as potential answers), and <strong>NYT 2026 core</strong> (2,983 answers without <code>-ED</code> past tenses). If a board pattern has no match in the 3,209-word list, the solver checks all 14,855 words and offers a one-click widen without clearing your guesses.</p>
 <h2 id="benchmarks">Tree benchmarks</h2>
-<p>Every pre-computed tree is independently verified against 100% of its target dictionary, including exact NYT Hard Mode legality (green letters stay fixed; every green and yellow letter appears at least as many times in all later guesses).</p>
-<table><thead><tr><th>Dictionary</th><th>Mode</th><th>Starter</th><th>Avg guesses</th><th>Max</th><th>Solved in 1–6+</th></tr></thead><tbody>
-<tr><td>NYT 2026 expanded (3,209)</td><td>Fastest average</td><td><code>TARSE</code></td><td>3.5562</td><td>6</td><td>0 / 68 / 1464 / 1507 / 164 / 6</td></tr>
-<tr><td>NYT 2026 expanded (3,209)</td><td>Fastest average</td><td><code>SALET</code></td><td>3.5631</td><td>6</td><td>0 / 80 / 1402 / 1571 / 152 / 4</td></tr>
-<tr><td>NYT 2026 expanded (3,209)</td><td>Fewest 5+</td><td><code>RATEL</code></td><td>3.5996</td><td>5</td><td>0 / 69 / 1254 / 1779 / 107</td></tr>
-<tr><td>NYT 2026 expanded (3,209)</td><td>Hard mode</td><td><code>TARSE</code></td><td>3.6878</td><td>6</td><td>0 / 139 / 1200 / 1464 / 336 / 70</td></tr>
-<tr><td>NYT 2026 core (2,983)</td><td>Fastest average</td><td><code>TARSE</code></td><td>3.5112</td><td>6</td><td>0 / 68 / 1438 / 1363 / 112 / 2</td></tr>
-<tr><td>NYT 2026 core (2,983)</td><td>Hard mode</td><td><code>CRAMP</code></td><td>3.7050</td><td>6</td><td>1 / 92 / 1039 / 1538 / 280 / 33</td></tr>
-<tr><td>All NYT valid words (14,855)</td><td>Fastest average</td><td><code>SALET</code></td><td>4.1115</td><td>7</td><td>1 / 52 / 2502 / 8428 / 3482 / 386 / 4</td></tr>
-<tr><td>All NYT valid words (14,855)</td><td>Hard mode</td><td><code>CRAMP</code></td><td>4.5044</td><td>13</td><td>14,114 / 14,855 in 6 or fewer</td></tr>
+<p>All 46 pre-computed trees are independently verified against 100% of their target dictionary, including exact NYT Hard Mode legality (green letters stay fixed; every green and yellow letter appears at least as many times in all later guesses).</p>
+<table><thead><tr><th>Dictionary</th><th>Mode</th><th>Starter</th><th>Avg guesses</th><th>Max</th><th>Worst-case words</th></tr></thead><tbody>
+<tr><td>NYT 2026 expanded (3,209)</td><td>Fastest average</td><td><code>TARSE</code></td><td>3.5562</td><td>6</td><td>6 in 6</td></tr>
+<tr><td>NYT 2026 expanded (3,209)</td><td>Adversarial (normal)</td><td><code>RATED</code></td><td>3.6064</td><td>5</td><td>106 in 5 (0 sixes)</td></tr>
+<tr><td>NYT 2026 expanded (3,209)</td><td>Adversarial (normal)</td><td><code>RATEL</code></td><td>3.5996</td><td>5</td><td>107 in 5 (0 sixes)</td></tr>
+<tr><td>NYT 2026 expanded (3,209)</td><td>Hard mode (average)</td><td><code>TARSE</code></td><td>3.6878</td><td>6</td><td>70 in 6</td></tr>
+<tr><td>NYT 2026 expanded (3,209)</td><td>Adversarial (hard)</td><td><code>CLAMP</code></td><td>3.7806</td><td>6</td><td>12 in 6 (0 sevens)</td></tr>
+<tr><td>NYT 2026 expanded (3,209)</td><td>Adversarial (hard)</td><td><code>CRAMP</code></td><td>3.7840</td><td>6</td><td>20 in 6 (0 sevens)</td></tr>
+<tr><td>NYT 2026 core (2,983)</td><td>Fastest average</td><td><code>TARSE</code></td><td>3.5112</td><td>6</td><td>2 in 6</td></tr>
+<tr><td>NYT 2026 core (2,983)</td><td>Adversarial (normal)</td><td><code>RATED</code></td><td>3.5840</td><td>5</td><td>64 in 5 (0 sixes)</td></tr>
+<tr><td>NYT 2026 core (2,983)</td><td>Adversarial (hard)</td><td><code>SCAMP</code></td><td>3.7442</td><td>6</td><td>2 in 6 (0 sevens)</td></tr>
+<tr><td>All NYT valid words (14,855)</td><td>Fastest average</td><td><code>SALET</code></td><td>4.1115</td><td>7</td><td>4 in 7</td></tr>
+<tr><td>All NYT valid words (14,855)</td><td>Adversarial (normal)</td><td><code>TARES</code></td><td>4.1068</td><td>7</td><td>5 in 7</td></tr>
+<tr><td>All NYT valid words (14,855)</td><td>Adversarial (hard)</td><td><code>THUMP</code></td><td>4.5786</td><td>11</td><td>19 in 11</td></tr>
 </tbody></table>
 <h2 id="how">How it works</h2>
 <ul>
-<li><strong>Pre-computed trees:</strong> A C++20 branch-and-bound solver in <a href="https://github.com/yujieteo/wordle-solver" rel="noopener noreferrer"><code>yujieteo/wordle-solver</code> ↗</a> ranks candidate guesses by exact Shannon entropy and searches with optimistic lower-bound pruning. On the 3,209-word expanded pool, all six “Fewest 5+” trees solve every word in at most 5 guesses, and all four Hard Mode trees solve 100% of words in at most 6 guesses.</li>
-<li><strong>Live fallback:</strong> If you type your own starting word, click “Change word” on any step, or widen to all 14,855 words mid-game, an in-browser TypeScript solver computes the highest-information next guess locally with no network requests.</li>
+<li><strong>Pre-computed trees:</strong> A C++20 branch-and-bound solver in <a href="https://github.com/yujieteo/wordle-solver" rel="noopener noreferrer"><code>yujieteo/wordle-solver</code> ↗</a> ranks candidate guesses by Shannon entropy (for average mode) and blended worst-bucket / entropy search with exact 2-step split checks (for adversarial minimax mode).</li>
+<li><strong>Live fallback:</strong> If you type your own starting word, click “Change word” on any step, or widen to all 14,855 words mid-game, an in-browser TypeScript solver computes the next guess locally (either maximum entropy or minimax worst-bucket size) with no network requests.</li>
 <li><strong>Keyboard shortcuts:</strong> Focus any letter tile and press <code>0</code> or <code>B</code> (absent), <code>1</code> or <code>Y</code> (present), or <code>2</code> or <code>G</code> (correct) to fill tiles left to right.</li>
 </ul>
 <h2 id="limits">What it leaves out</h2>
 <ul>
-<li>The pre-computed trees use beam-bounded branch-and-bound search rather than an exhaustive proof across all 14,855 starting words, so a different starter or deeper search could shave a few thousandths off the average.</li>
+<li>The pre-computed trees use beam-bounded branch-and-bound search rather than an exhaustive proof across all 14,855 starting words, so a wider search could shave a few worst-case leaves or find a shallower hard-mode tree on the 14,855-word pool.</li>
 <li>The New York Times edits its curated answer pool without public notice. When a daily answer falls outside the 2026-06-03 snapshot of 3,209 words, widening to all 14,855 valid guesses still covers it.</li>
 <li>All tree lookups and live solving run locally in your browser; this site sees nothing you enter.</li>
 </ul></article>`;
-  return shell("Wordle solver", "Optimal decision-tree Wordle solver on the 2026 NYT dictionary (3,209 expanded answers and all 14,855 valid words), remaking Jonathan Olson’s solver.", HEADER, `<main class="wrap page">${article}</main>`, ["kit/wordle.js"], "", "/wordle-solver/");
+  return shell("Wordle solver", "Optimal average and adversarial minimax Wordle decision trees on the 2026 NYT dictionary (3,209 expanded answers and all 14,855 valid words), in normal and hard mode.", HEADER, `<main class="wrap page">${article}</main>`, ["kit/wordle.js"], "", "/wordle-solver/");
 }
 
 export function apiPage(apis: PostApi[], all: Table[]): string {
@@ -286,7 +293,7 @@ ${posts}
 <li><strong>Tampines food:</strong> <a href="/api/tampines-food/places.txt"><code>/api/tampines-food/places.txt</code></a> holds the 139 menu-verified places and <a href="/api/tampines-food/dishes.txt"><code>/api/tampines-food/dishes.txt</code></a> holds their 652 dated dishes. The search figure on <a href="/essays/tampines-food/">the post</a> also lists 195 OpenStreetMap-only places without menus.</li>
 <li><strong>Definitions that make theorems easy:</strong> <a href="/essays/definitions-that-make-theorems-easy/data/entries.json"><code>entries.json</code></a> indexes all 10,501 entries across 63 MSC2020 subjects (each subject also has a Markdown file under <code>/essays/definitions-that-make-theorems-easy/data/md/</code>).</li>
 <li><strong>Singapore errands:</strong> <a href="/singapore-errands/data/index.json"><code>/singapore-errands/data/index.json</code></a> indexes service shops across 40 towns (one JSON per town under <code>/singapore-errands/data/</code>); not duplicated as a TSV table.</li>
-<li><strong>Wordle solver:</strong> <a href="/wordle-solver/data/manifest.json"><code>/wordle-solver/data/manifest.json</code></a> indexes the 2026 NYT dictionaries (3,209 expanded answers, 2,983 core answers, 14,855 valid words) and 28 verified decision trees under <code>/wordle-solver/data/</code>.</li>
+<li><strong>Wordle solver:</strong> <a href="/wordle-solver/data/manifest.json"><code>/wordle-solver/data/manifest.json</code></a> indexes the 2026 NYT dictionaries (3,209 expanded answers, 2,983 core answers, 14,855 valid words) and 46 verified average and adversarial decision trees under <code>/wordle-solver/data/</code>.</li>
 </ul>
 <h2 id="write">How an agent writes</h2>
 <p>Writing needs git access. There is no write endpoint. An agent adds lines to a file in <a href="https://github.com/yujieteo/site">the site repository ↗</a> and opens a pull request; the owner merges and deploys. The build checks every line and stops on a bad one. <a href="/api/notes.txt"><code>/api/notes.txt</code></a> has the full format.</p>
