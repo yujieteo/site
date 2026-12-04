@@ -42,6 +42,11 @@ const MODELS: readonly ModelInfo[] = [
     desc: "Strict minimax adversary: minimises guaranteed maximum guesses, then fewest worst-case leaves.",
   },
   {
+    id: "greedy",
+    label: "Greedy (4-guess)",
+    desc: "Absurdle-style largest-bucket adversary (with random tie-break): forces exact 4-guess wins on the 3,209 and 2,983 lists in both Normal and Hard Mode.",
+  },
+  {
     id: "weighted",
     label: "Size-weighted",
     desc: "Best all-around hedge for unknown randomness: assumes the adversary picks buckets with probability proportional to |B|².",
@@ -201,6 +206,7 @@ function describePattern(pat: string): string {
 function treeModel(t: TreeMeta): LiveStrategy {
   if (t.group === "avg" || t.group === "hard") return "avg";
   if (t.group === "adv" || t.group === "adv-hard") return "minimax";
+  if (t.file.includes(".greedy.")) return "greedy";
   if (t.file.includes(".weighted.")) return "weighted";
   if (t.file.includes(".top3.")) return "top3";
   if (t.file.includes(".uniform.")) return "uniform";
@@ -570,6 +576,7 @@ async function mountWordle(root: HTMLElement): Promise<void> {
     const m = treeModel(t);
     if (m === "avg") return `${t.avg.toFixed(2)} avg`;
     if (m === "minimax") return `max ${t.maxDepth} (${t.counts[t.maxDepth - 1] ?? 0})`;
+    if (m === "greedy") return t.dict === "all-14855" ? `5 greedy` : `4 greedy`;
     if (m === "p3") {
       const p3 = (((t.counts[0] ?? 0) + (t.counts[1] ?? 0) + (t.counts[2] ?? 0)) / t.words) * 100;
       return `${p3.toFixed(1)}% ≤3`;
