@@ -1,7 +1,8 @@
 // Interactive Wordle decision-tree solver at /wordle-solver/.
 // Remakes Jonathan Olson's solver on the 2026 NYT Wordle dictionary (3,209 expanded answers,
-// 2,983 core answers, and all 14,855 NYT-accepted words) with pre-computed average and
-// adversarial (minimax) trees in both Normal and Hard Mode, plus a live in-browser fallback.
+// 2,983 core answers, and all 14,855 NYT-accepted words) with pre-computed average, strict
+// minimax, and randomised-adversary luck trees in both Normal and Hard Mode, plus a live
+// in-browser solver matching every randomness toggle.
 import {
   ALL_GREEN,
   computeSubtreeStats,
@@ -15,7 +16,6 @@ import {
   type LiveStrategy,
   type Manifest,
   type TreeFile,
-  type TreeGroup,
   type TreeMeta,
 } from "../wordle/engine.ts";
 
@@ -24,19 +24,59 @@ const STATE_NAMES = ["Absent", "Present", "Correct"] as const;
 const MAX_INLINE_WORDS = 18;
 const MAX_DRAWER_WORDS = 240;
 
+interface ModelInfo {
+  id: LiveStrategy;
+  label: string;
+  desc: string;
+}
+
+const MODELS: readonly ModelInfo[] = [
+  {
+    id: "avg",
+    label: "Average",
+    desc: "Standard Wordle (uniform random target word): minimises average guesses across the whole dictionary.",
+  },
+  {
+    id: "minimax",
+    label: "Worst-case",
+    desc: "Strict minimax adversary: minimises guaranteed maximum guesses, then fewest worst-case leaves.",
+  },
+  {
+    id: "weighted",
+    label: "Size-weighted",
+    desc: "Best all-around hedge for unknown randomness: assumes the adversary picks buckets with probability proportional to |B|².",
+  },
+  {
+    id: "top3",
+    label: "Top-3 random",
+    desc: "Assumes the adversary picks uniformly at random among the 3 largest non-winning buckets each turn.",
+  },
+  {
+    id: "uniform",
+    label: "Uniform pattern",
+    desc: "Assumes the adversary picks uniformly at random among all non-winning colouring patterns each turn.",
+  },
+  {
+    id: "p3",
+    label: "Max ≤3 wins",
+    desc: "Maximises the probability of winning in 3 guesses or fewer while keeping a strict worst-case depth cap.",
+  },
+];
+
 const RULES = `
 .ws { --ws-absent: var(--muted); --ws-present: #8f6b0c; --ws-correct: var(--grass); display: grid; gap: 16px; margin: 24px 0 36px; }
 .ws [hidden] { display: none !important; }
 .ws .button { min-height: var(--tap); padding: 8px 12px; font-size: var(--small); }
 .ws-panel { padding: 18px 20px; background: var(--card); border-radius: 12px; box-shadow: inset 0 0 0 1px var(--card-edge); }
 .ws-head { display: grid; gap: 12px; }
-.ws-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.ws-section { display: grid; gap: 6px; }
+.ws-section + .ws-section { padding-top: 12px; border-top: 1px solid var(--line); }
+.ws-section-label { font-size: 0.75rem; font-weight: 550; color: var(--muted); letter-spacing: 0.02em; text-transform: uppercase; }
+.ws-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.ws-bar .button { min-height: 36px; padding: 6px 11px; font-size: 0.8125rem; }
 .ws-note { font-size: var(--small); line-height: var(--leading); color: var(--muted); }
-.ws-groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 14px; padding-top: 12px; border-top: 1px solid var(--line); }
-.ws-group { display: flex; flex-direction: column; gap: 6px; }
-.ws-group-title { font-size: 0.75rem; font-weight: 550; color: var(--muted); letter-spacing: 0.02em; text-transform: uppercase; }
-.ws-starter-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; }
-.ws-starter { display: flex; align-items: baseline; justify-content: space-between; gap: 6px; width: 100%; min-height: 36px; padding: 6px 9px; text-align: left;
+.ws-starter-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.ws-starter { display: flex; align-items: baseline; justify-content: space-between; gap: 6px; width: 100%; min-height: 38px; padding: 6px 10px; text-align: left;
   background: var(--gray1); border: 1px solid var(--gray3); border-radius: var(--radius); color: var(--ink); cursor: pointer;
   transition: transform var(--press-duration) var(--ease-out), background-color var(--fade-duration), border-color var(--fade-duration); }
 .ws-starter::after { width: 100%; height: 100%; }
@@ -44,7 +84,7 @@ const RULES = `
 .ws-starter-stat { font-size: 0.75rem; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .ws-starter[data-active=true] { background: var(--gray3); border-color: var(--gray7); }
 .ws-starter:focus-visible, .ws-tile:focus-visible, .ws-opt:focus-visible, .ws-custom input:focus-visible, .ws-word-chip:focus-visible { outline: 2px solid transparent; box-shadow: var(--focus-ring); }
-.ws-custom { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding-top: 12px; border-top: 1px solid var(--line); }
+.ws-custom { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .ws-custom label { font-size: var(--small); color: var(--muted); }
 .ws-custom input { width: 7.5em; min-height: var(--tap); padding: 8px 10px; font: 600 16px/1.3 var(--mono); letter-spacing: 0.08em; text-transform: uppercase;
   color: var(--ink); background: var(--bg); border: 1px solid var(--gray7); border-radius: var(--radius); }
@@ -96,7 +136,7 @@ const RULES = `
 .ws-drawer-body { margin-top: 10px; }
 .ws-deadend { display: grid; justify-items: center; gap: 10px; padding: 16px; text-align: center; background: var(--chip); border-radius: var(--radius); box-shadow: inset 0 0 0 1px var(--line); }
 .ws-deadend p { font-size: var(--small); color: var(--muted); }
-.ws-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 18px; font-size: 0.8125rem; color: var(--muted); }
+.ws-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 18px; font-size: 0.8125rem; color: var(--muted); padding-top: 8px; border-top: 1px solid var(--line); }
 .ws-legend-item { display: inline-flex; align-items: center; gap: 6px; }
 .ws-swatch { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
 .ws-swatch[data-s="0"] { background: var(--ws-absent); }
@@ -111,7 +151,7 @@ const RULES = `
 }
 @media (max-width: 600px) {
   .ws-panel, .ws-step { padding: 14px; }
-  .ws-groups { grid-template-columns: 1fr; gap: 12px; }
+  .ws-starter-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .ws-tile { width: 52px; height: 52px; font-size: 1.375rem; }
 }
 `;
@@ -156,6 +196,24 @@ function describePattern(pat: string): string {
     .split("")
     .map((d) => STATE_NAMES[Number(d) ?? 0] ?? "Absent")
     .join(", ");
+}
+
+function treeModel(t: TreeMeta): LiveStrategy {
+  if (t.group === "avg" || t.group === "hard") return "avg";
+  if (t.group === "adv" || t.group === "adv-hard") return "minimax";
+  if (t.file.includes(".weighted.")) return "weighted";
+  if (t.file.includes(".top3.")) return "top3";
+  if (t.file.includes(".uniform.")) return "uniform";
+  if (t.file.includes(".p3.")) return "p3";
+  return "weighted";
+}
+
+function isModelId(value: string | null): value is LiveStrategy {
+  return MODELS.some((m) => m.id === value);
+}
+
+function getModelInfo(id: LiveStrategy): ModelInfo {
+  return MODELS.find((m) => m.id === id) ?? MODELS[0]!;
 }
 
 async function fetchJson<T>(url: string): Promise<T> {
@@ -236,6 +294,9 @@ async function mountWordle(root: HTMLElement): Promise<void> {
   }
   const qWord = params.get("word")?.trim().toLowerCase() ?? "";
   const qGroup = params.get("group");
+  const qModel = params.get("model");
+  const qHard = params.get("hard");
+  const qTree = params.get("tree");
 
   const panel = el("section", "ws-panel");
   const chainEl = el("div", "ws-chain");
@@ -245,11 +306,9 @@ async function mountWordle(root: HTMLElement): Promise<void> {
     return manifest.dictionaries.find((d) => d.id === id) ?? manifest.dictionaries[0]!;
   }
 
-  function isAdversarialActive(): boolean {
-    return (
-      strategy === "minimax" ||
-      activeTreeMeta?.group === "adv" ||
-      activeTreeMeta?.group === "adv-hard"
+  function matchingTrees(dictId: string, useHard: boolean, useModel: LiveStrategy): TreeMeta[] {
+    return manifest.trees.filter(
+      (t) => t.dict === dictId && t.hard === useHard && treeModel(t) === useModel,
     );
   }
 
@@ -257,11 +316,13 @@ async function mountWordle(root: HTMLElement): Promise<void> {
     try {
       const url = new URL(window.location.href);
       url.searchParams.set("dict", activeDictId);
+      url.searchParams.set("model", strategy);
+      url.searchParams.set("hard", hardMode ? "1" : "0");
       const first = steps[0]?.guess;
       if (first) url.searchParams.set("word", first);
       else url.searchParams.delete("word");
-      if (activeTreeMeta) url.searchParams.set("group", activeTreeMeta.group);
-      else url.searchParams.set("group", hardMode ? (strategy === "minimax" ? "adv-hard" : "hard") : strategy === "minimax" ? "adv" : "avg");
+      url.searchParams.delete("group");
+      url.searchParams.delete("tree");
       window.history.replaceState(null, "", url.toString());
     } catch {
       // Ignore history errors in restricted frames
@@ -277,7 +338,7 @@ async function mountWordle(root: HTMLElement): Promise<void> {
       activeDictId = meta.dict;
       activeTreeMeta = meta;
       hardMode = meta.hard;
-      strategy = meta.group === "adv" || meta.group === "adv-hard" ? "minimax" : "avg";
+      strategy = treeModel(meta);
       steps = [
         {
           guess: meta.word,
@@ -313,16 +374,7 @@ async function mountWordle(root: HTMLElement): Promise<void> {
       render();
       return;
     }
-    const targetGroup: TreeGroup = useHard
-      ? useStrategy === "minimax"
-        ? "adv-hard"
-        : "hard"
-      : useStrategy === "minimax"
-        ? "adv"
-        : "avg";
-    const exactMatch = manifest.trees.find(
-      (t) => t.dict === activeDictId && t.word === word && t.group === targetGroup,
-    );
+    const exactMatch = matchingTrees(activeDictId, useHard, useStrategy).find((t) => t.word === word);
     if (exactMatch) {
       await selectTree(exactMatch);
       return;
@@ -345,22 +397,22 @@ async function mountWordle(root: HTMLElement): Promise<void> {
     render();
   }
 
-  async function switchDictionary(newDictId: string): Promise<void> {
-    if (newDictId === activeDictId) return;
-    const preferredGroup: TreeGroup = activeTreeMeta?.group ?? (hardMode ? (strategy === "minimax" ? "adv-hard" : "hard") : strategy === "minimax" ? "adv" : "avg");
-    activeDictId = newDictId;
+  async function selectConfig(dictId: string, useHard: boolean, useModel: LiveStrategy): Promise<void> {
+    activeDictId = dictId;
+    hardMode = useHard;
+    strategy = useModel;
     customError = "";
-    const defaultTree =
-      manifest.trees.find((t) => t.dict === newDictId && t.group === preferredGroup) ??
-      manifest.trees.find((t) => t.dict === newDictId && t.group === "avg") ??
-      manifest.trees.find((t) => t.dict === newDictId);
-    if (defaultTree) {
-      await selectTree(defaultTree);
-    } else {
-      await loadDictWords(newDictId);
-      steps = [];
-      render();
+    const trees = matchingTrees(dictId, useHard, useModel);
+    if (trees.length > 0) {
+      await selectTree(trees[0]!);
+      return;
     }
+    // No pre-computed tree for this exact (dict, hard, model) combo (e.g. 14,855 Hard + Size-weighted):
+    // start seamlessly in live mode using the best starter for that dict + hard mode.
+    const fallbackStarter =
+      manifest.trees.find((t) => t.dict === dictId && t.hard === useHard)?.word ??
+      (dictId === "all-14855" ? "tares" : "taler");
+    await startCustomWord(fallbackStarter, useHard, useModel);
   }
 
   async function widenToAllWords(): Promise<void> {
@@ -514,20 +566,33 @@ async function mountWordle(root: HTMLElement): Promise<void> {
     return null;
   }
 
+  function starterStat(t: TreeMeta): string {
+    const m = treeModel(t);
+    if (m === "avg") return `${t.avg.toFixed(2)} avg`;
+    if (m === "minimax") return `max ${t.maxDepth} (${t.counts[t.maxDepth - 1] ?? 0})`;
+    if (m === "p3") {
+      const p3 = (((t.counts[0] ?? 0) + (t.counts[1] ?? 0) + (t.counts[2] ?? 0)) / t.words) * 100;
+      return `${p3.toFixed(1)}% ≤3`;
+    }
+    return `max ${t.maxDepth} · ${t.avg.toFixed(2)}`;
+  }
+
   function renderPanel(): void {
     const head = el("div", "ws-head");
 
+    // 1. Dictionary selector
+    const dictSec = el("div", "ws-section");
+    dictSec.append(el("div", "ws-section-label", "Dictionary"));
     const dictBar = el("div", "ws-bar");
     for (const d of manifest.dictionaries) {
       const b = btn(`${d.label} (${d.words.toLocaleString("en-US")})`);
       b.dataset.active = String(d.id === activeDictId);
       b.addEventListener("click", () => {
-        void switchDictionary(d.id);
+        if (d.id !== activeDictId) void selectConfig(d.id, hardMode, strategy);
       });
       dictBar.append(b);
     }
-    head.append(dictBar);
-
+    dictSec.append(dictBar);
     const dm = getDictMeta(activeDictId);
     const diffText =
       dm.id === "nyt-3209"
@@ -535,57 +600,84 @@ async function mountWordle(root: HTMLElement): Promise<void> {
         : dm.id === "all-14855"
           ? " · every NYT-accepted 5-letter word can be the answer"
           : "";
-    head.append(
+    dictSec.append(
       el(
         "p",
         "ws-note",
         `${dm.note} (${dm.words.toLocaleString("en-US")} answers, ${manifest.guesses.toLocaleString("en-US")} valid guesses${diffText}.)`,
       ),
     );
+    head.append(dictSec);
 
-    const dictTrees = manifest.trees.filter((t) => t.dict === activeDictId);
-    const groups: { key: TreeGroup; title: string; fmt: (t: TreeMeta) => string }[] = [
-      { key: "avg", title: "Fastest average (normal)", fmt: (t) => `${t.avg.toFixed(2)} avg` },
-      {
-        key: "adv",
-        title: "Adversarial (normal · minimax)",
-        fmt: (t) => `max ${t.maxDepth} (${t.counts[t.maxDepth - 1] ?? 0})`,
-      },
-      { key: "hard", title: "Hard mode (average)", fmt: (t) => `${t.avg.toFixed(2)} avg` },
-      {
-        key: "adv-hard",
-        title: "Adversarial (hard · minimax)",
-        fmt: (t) => `max ${t.maxDepth} (${t.counts[t.maxDepth - 1] ?? 0})`,
-      },
-    ];
-    const activeGroups = groups.filter((g) => dictTrees.some((t) => t.group === g.key));
-    const groupsEl = el("div", "ws-groups");
-    for (const g of activeGroups) {
-      const col = el("div", "ws-group");
-      col.append(el("div", "ws-group-title", g.title));
+    // 2. Rules + Adversary / Randomness toggles
+    const modeSec = el("div", "ws-section");
+    modeSec.append(el("div", "ws-section-label", "Rules & adversary randomness"));
+    const modeBar = el("div", "ws-bar");
+
+    const normalBtn = btn("Normal");
+    normalBtn.dataset.active = String(!hardMode);
+    normalBtn.addEventListener("click", () => {
+      if (hardMode) void selectConfig(activeDictId, false, strategy);
+    });
+    const hardBtn = btn("Hard mode");
+    hardBtn.dataset.active = String(hardMode);
+    hardBtn.addEventListener("click", () => {
+      if (!hardMode) void selectConfig(activeDictId, true, strategy);
+    });
+    modeBar.append(normalBtn, hardBtn);
+
+    for (const m of MODELS) {
+      const mb = btn(m.label);
+      mb.dataset.active = String(strategy === m.id);
+      mb.title = m.desc;
+      mb.addEventListener("click", () => {
+        if (strategy !== m.id || activeTreeMeta === null) {
+          void selectConfig(activeDictId, hardMode, m.id);
+        }
+      });
+      modeBar.append(mb);
+    }
+    modeSec.append(modeBar);
+
+    const activeInfo = getModelInfo(strategy);
+    const trees = matchingTrees(activeDictId, hardMode, strategy);
+    const liveHint =
+      trees.length === 0
+        ? " Using live in-browser solver for this combination."
+        : "";
+    modeSec.append(el("p", "ws-note", `${activeInfo.desc}${liveHint}`));
+    head.append(modeSec);
+
+    // 3. Matching pre-computed starters + custom word
+    const startSec = el("div", "ws-section");
+    if (trees.length > 0) {
+      startSec.append(
+        el(
+          "div",
+          "ws-section-label",
+          `Pre-computed starters (${hardMode ? "Hard" : "Normal"} · ${activeInfo.label})`,
+        ),
+      );
       const list = el("div", "ws-starter-list");
-      for (const t of dictTrees.filter((x) => x.group === g.key)) {
+      for (const t of trees) {
         const sb = el("button", "ws-starter");
         sb.type = "button";
         sb.dataset.active = String(activeTreeMeta !== null && activeTreeMeta.file === t.file);
         sb.title = `${t.word.toUpperCase()}: max ${t.maxDepth} (${t.counts[t.maxDepth - 1] ?? 0} worst-case words), ${t.avg.toFixed(4)} avg, dist ${t.counts.join("/")}`;
         sb.append(
           el("span", "ws-starter-word", t.word),
-          el("span", "ws-starter-stat", g.fmt(t)),
+          el("span", "ws-starter-stat", starterStat(t)),
         );
         sb.addEventListener("click", () => {
           void selectTree(t);
         });
         list.append(sb);
       }
-      col.append(list);
-      groupsEl.append(col);
+      startSec.append(list);
     }
-    head.append(groupsEl);
 
-    // Custom starting word + Hard Mode + Strategy controls
     const customForm = el("form", "ws-custom");
-    const customLabel = el("label", "", "Custom word:");
+    const customLabel = el("label", "", "Or start with any word:");
     const inputId = "ws-custom-start";
     customLabel.htmlFor = inputId;
     const input = el("input");
@@ -599,33 +691,18 @@ async function mountWordle(root: HTMLElement): Promise<void> {
 
     const goBtn = btn("Use word");
     goBtn.type = "submit";
-
-    const stratToggle = btn(strategy === "minimax" ? "Adversarial: on" : "Adversarial: off");
-    stratToggle.dataset.active = String(strategy === "minimax");
-    stratToggle.addEventListener("click", () => {
-      const nextStrat: LiveStrategy = strategy === "minimax" ? "avg" : "minimax";
-      const w = input.value.trim() || steps[0]?.guess || "tarse";
-      void startCustomWord(w, hardMode, nextStrat);
-    });
-
-    const hardToggle = btn(hardMode ? "Hard mode: on" : "Hard mode: off");
-    hardToggle.dataset.active = String(hardMode);
-    hardToggle.addEventListener("click", () => {
-      const nextHard = !hardMode;
-      const w = input.value.trim() || steps[0]?.guess || "tarse";
-      void startCustomWord(w, nextHard, strategy);
-    });
-
     customForm.addEventListener("submit", (e) => {
       e.preventDefault();
       void startCustomWord(input.value, hardMode, strategy);
     });
-    customForm.append(customLabel, input, goBtn, stratToggle, hardToggle);
+    customForm.append(customLabel, input, goBtn);
     if (customError !== "") {
       customForm.append(el("div", "ws-custom-err", customError));
     }
-    head.append(customForm);
+    startSec.append(customForm);
+    head.append(startSec);
 
+    // 4. Legend
     const legend = el("div", "ws-legend");
     for (let s = 0; s < 3; s++) {
       const item = el("span", "ws-legend-item");
@@ -651,7 +728,8 @@ async function mountWordle(root: HTMLElement): Promise<void> {
     const baseWords = wordCache.get(activeDictId);
     if (!baseWords || steps.length === 0) return;
 
-    const advMode = isAdversarialActive();
+    const advMode = strategy !== "avg";
+    const modelLabel = getModelInfo(strategy).label.toLowerCase();
     let candidates = baseWords;
     const history: { guess: string; pattern: string }[] = [];
 
@@ -668,7 +746,7 @@ async function mountWordle(root: HTMLElement): Promise<void> {
 
       const top = el("div", "ws-step-top");
       const tags: string[] = [];
-      if (advMode) tags.push("adversarial");
+      if (advMode) tags.push(modelLabel);
       if (hardMode) tags.push("hard mode");
       if (step.treeNode === null) tags.push("live");
       const suffix = tags.length > 0 ? ` · ${tags.join(" · ")}` : "";
@@ -794,7 +872,6 @@ async function mountWordle(root: HTMLElement): Promise<void> {
           );
         }
       } else {
-        // Live mode: highlight the largest bucket(s) as worst-case
         let maxB = 0;
         for (const [pat, list] of partitions) {
           if (pat !== ALL_GREEN && list.length > maxB) maxB = list.length;
@@ -979,26 +1056,34 @@ async function mountWordle(root: HTMLElement): Promise<void> {
     renderChain();
   }
 
-  const initialTree =
-    (qWord
-      ? manifest.trees.find(
-          (t) =>
-            t.dict === activeDictId &&
-            t.word === qWord &&
-            (qGroup ? t.group === qGroup : true),
-        )
-      : qGroup
-        ? manifest.trees.find((t) => t.dict === activeDictId && t.group === qGroup)
-        : undefined) ??
-    manifest.trees.find((t) => t.dict === activeDictId && t.group === "avg") ??
-    manifest.trees[0];
+  // Resolve initial state from URL params (?dict=...&model=...&hard=1&word=... or legacy ?group=...)
+  if (qTree) {
+    const byFile = manifest.trees.find((t) => t.file === qTree);
+    if (byFile) {
+      await selectTree(byFile);
+      return;
+    }
+  }
 
-  if (qWord && (!initialTree || initialTree.word !== qWord)) {
-    const useHard = qGroup === "hard" || qGroup === "adv-hard";
-    const useStrat: LiveStrategy = qGroup === "adv" || qGroup === "adv-hard" ? "minimax" : "avg";
-    await startCustomWord(qWord, useHard, useStrat);
-  } else if (initialTree) {
-    await selectTree(initialTree);
+  let initHard = qHard === "1" || qHard === "true" || qGroup === "hard" || qGroup === "adv-hard" || qGroup === "luck-hard";
+  let initModel: LiveStrategy = "avg";
+  if (isModelId(qModel)) {
+    initModel = qModel;
+  } else if (qGroup === "adv" || qGroup === "adv-hard") {
+    initModel = "minimax";
+  } else if (qGroup === "luck" || qGroup === "luck-hard") {
+    initModel = "weighted";
+  }
+
+  if (qWord) {
+    const exact = matchingTrees(activeDictId, initHard, initModel).find((t) => t.word === qWord);
+    if (exact) {
+      await selectTree(exact);
+    } else {
+      await startCustomWord(qWord, initHard, initModel);
+    }
+  } else {
+    await selectConfig(activeDictId, initHard, initModel);
   }
 }
 
