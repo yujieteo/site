@@ -15,7 +15,8 @@
     "/singapore-errands/",
     "/sitemap.xml",
     "/speed-read/",
-    "/tampines-errands/"
+    "/tampines-errands/",
+    "/wordle-solver/"
   ],
   "posts": [
     "/api/definitions-that-make-theorems-easy/index.txt",
