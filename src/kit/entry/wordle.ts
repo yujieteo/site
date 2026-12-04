@@ -49,7 +49,7 @@ const MODELS: readonly ModelInfo[] = [
   {
     id: "weighted",
     label: "Size-weighted",
-    desc: "Best all-around hedge for unknown randomness: assumes the adversary picks buckets with probability proportional to |B|².",
+    desc: "Assumes the adversary picks buckets with probability proportional to |B|² (TALER 4.20 exp / 76.5% ≤4 and LAYER 4.20 exp / 77.6% ≤4 in Normal; RATEL 4.49 exp in Hard). Note: linear |B|-weighted randomness is mathematically identical to Average mode.",
   },
   {
     id: "top3",
@@ -59,7 +59,7 @@ const MODELS: readonly ModelInfo[] = [
   {
     id: "uniform",
     label: "Uniform pattern",
-    desc: "Assumes the adversary picks uniformly at random among all non-winning colouring patterns each turn.",
+    desc: "Assumes the adversary picks uniformly at random among all non-winning colouring patterns each turn. Rare-letter singleton openers like JAMBU (2.67 exp, 99.5% ≤4, 40.3% in 2) and WIZZO crush standard openers.",
   },
   {
     id: "p3",
@@ -577,6 +577,7 @@ async function mountWordle(root: HTMLElement): Promise<void> {
     if (m === "avg") return `${t.avg.toFixed(2)} avg`;
     if (m === "minimax") return `max ${t.maxDepth} (${t.counts[t.maxDepth - 1] ?? 0})`;
     if (m === "greedy") return t.dict === "all-14855" ? `5 greedy` : `4 greedy`;
+    if ((m === "uniform" || m === "weighted") && typeof t.stochExp === "number") return `${t.stochExp.toFixed(2)} exp`;
     if (m === "p3") {
       const p3 = (((t.counts[0] ?? 0) + (t.counts[1] ?? 0) + (t.counts[2] ?? 0)) / t.words) * 100;
       return `${p3.toFixed(1)}% ≤3`;
