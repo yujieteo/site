@@ -73,6 +73,7 @@ function collectRoutes(out: string): RouteBaseline {
     "/sitemap.xml",
     "/speed-read/",
     "/tampines-errands/",
+    "/wordle-solver/",
   ].filter((route) => existsSync(routeToFile(out, route))).sort();
 
   const posts: string[] = [];
