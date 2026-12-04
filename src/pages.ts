@@ -236,9 +236,9 @@ export function wordlePage(): string {
 <li><strong>Average:</strong> standard Wordle (uniform random target word), minimising expected guesses.</li>
 <li><strong>Worst-case:</strong> strict minimax adversary that always forces the longest remaining game — minimises guaranteed max guesses, then fewest worst-case leaves.</li>
 <li><strong>Greedy (4-guess):</strong> Absurdle-style largest-bucket adversary (with random tie-break on max size). Uses exact Hard-Mode-legal 4-guess lines (<code>LAYER → TONUS → WHOMP</code> and <code>SAYER → CUNIT → ALBUM</code>) on the 3,209 and 2,983 pools, and 5-guess greedy play on all 14,855 words.</li>
-<li><strong>Size-weighted (|B|²):</strong> best all-around hedge when you do not know how the adversary uses randomness — assumes it picks buckets with probability proportional to bucket size squared.</li>
+<li><strong>Size-weighted (|B|²):</strong> best all-around hedge when you do not know how the adversary uses randomness — assumes it picks buckets with probability proportional to bucket size squared (<code>TALER</code> 4.20 exp / 76.5% ≤4 and <code>LAYER</code> 4.20 exp / 77.6% ≤4 in normal mode; <code>RATEL</code> 4.49 exp / 55.4% ≤4 in hard mode). Linear size-weighted randomness (<code>P ∝ |B|</code>) is mathematically identical to <strong>Average</strong> mode.</li>
 <li><strong>Top-3 random:</strong> assumes the adversary picks uniformly at random among the 3 largest non-winning buckets each turn.</li>
-<li><strong>Uniform pattern:</strong> assumes the adversary picks uniformly at random among all non-winning colouring patterns each turn.</li>
+<li><strong>Uniform pattern:</strong> assumes the adversary picks uniformly at random among all non-winning colouring patterns each turn. Rare-letter singleton openers like <code>JAMBU</code> (2.67 expected guesses, 99.5% ≤4, 92.7% ≤3, 40.3% in 2 in normal mode; 2.73 expected, 99.0% ≤4 in hard mode) and <code>WIZZO</code> (2.78 expected on all 14,855 words) dominate standard entropy openers.</li>
 <li><strong>Max ≤3 wins:</strong> maximises the probability of solving in 3 guesses or fewer while keeping a strict worst-case depth cap.</li>
 </ul>
 <p>Every tree is still a complete decision tree covering 100% of the dictionary, so even if the game deviates from the assumed randomness model on any turn, you never hit a dead end. Underlined colouring thumbnails mark worst-case branches at each step, and the same seven models power the live in-browser solver for any custom starting word.</p>
@@ -247,12 +247,14 @@ export function wordlePage(): string {
 <table><thead><tr><th>Mode &amp; tree</th><th>Max</th><th>Top-3 exp</th><th>Top-3 ≤4</th><th>|B|² exp</th><th>Uniform pat</th><th>≤3 wins</th></tr></thead><tbody>
 <tr><td>Normal · Size-weighted (<code>TALER</code>)</td><td>5</td><td>4.259</td><td>74.1%</td><td>4.200</td><td>2.989</td><td>39.9%</td></tr>
 <tr><td>Normal · Top-3 random (<code>TALER</code>)</td><td>6</td><td>4.222</td><td>77.8%</td><td>4.252</td><td>2.984</td><td>41.2%</td></tr>
-<tr><td>Normal · Uniform pattern (<code>SALET</code>)</td><td>6</td><td>4.827</td><td>22.2%</td><td>4.496</td><td>2.878</td><td>44.6%</td></tr>
+<tr><td>Normal · Uniform pattern (<code>JAMBU</code>)</td><td>8</td><td>5.428</td><td>7.4%</td><td>5.713</td><td>2.675</td><td>14.4%</td></tr>
+<tr><td>Normal · Uniform pattern (<code>SALET</code>)</td><td>8</td><td>5.123</td><td>11.1%</td><td>5.722</td><td>2.850</td><td>30.1%</td></tr>
 <tr><td>Normal · Max ≤3 wins (<code>TRACE</code>)</td><td>5</td><td>4.926</td><td>7.4%</td><td>4.494</td><td>2.941</td><td>47.5%</td></tr>
 <tr><td>Normal · Worst-case (<code>RATED</code>)</td><td>5</td><td>4.296</td><td>70.4%</td><td>4.223</td><td>2.971</td><td>40.5%</td></tr>
 <tr><td>Hard · Size-weighted (<code>TALER</code>)</td><td>7</td><td>4.481</td><td>51.9%</td><td>4.490</td><td>3.160</td><td>35.1%</td></tr>
 <tr><td>Hard · Top-3 random (<code>TALER</code>)</td><td>11</td><td>4.358</td><td>66.7%</td><td>4.788</td><td>3.140</td><td>36.3%</td></tr>
-<tr><td>Hard · Uniform pattern (<code>CLAMP</code>)</td><td>8</td><td>5.147</td><td>7.4%</td><td>4.932</td><td>2.908</td><td>31.4%</td></tr>
+<tr><td>Hard · Uniform pattern (<code>JAMBU</code>)</td><td>10</td><td>5.448</td><td>0.0%</td><td>6.018</td><td>2.730</td><td>13.9%</td></tr>
+<tr><td>Hard · Uniform pattern (<code>CLAMP</code>)</td><td>9</td><td>5.288</td><td>14.8%</td><td>6.344</td><td>2.887</td><td>24.5%</td></tr>
 <tr><td>Hard · Max ≤3 wins (<code>TARSE</code>)</td><td>6</td><td>5.259</td><td>3.7%</td><td>4.949</td><td>3.205</td><td>43.0%</td></tr>
 <tr><td>Hard · Worst-case (<code>CLAMP</code>)</td><td>6</td><td>4.975</td><td>7.4%</td><td>4.749</td><td>2.954</td><td>34.2%</td></tr>
 <tr><td>Hard · Worst-case (<code>RANTS</code>)</td><td>6</td><td>4.802</td><td>22.2%</td><td>4.627</td><td>3.085</td><td>38.4%</td></tr>
@@ -261,7 +263,7 @@ export function wordlePage(): string {
 <p>Jonathan Olson’s solver was built in early 2022 against Josh Wardle’s original 2,315-word answer list and 12,972 valid guesses. Since then, the New York Times expanded the valid guess list to <strong>14,855</strong> words (a strict superset of the 12,915 five-letter Collins Scrabble Words CSW21), expanded WordleBot’s curated answer pool to <strong>3,209</strong> words (adding words such as <code>BALSA</code>, <code>GUANO</code>, <code>SNAFU</code>, <code>KAZOO</code>, <code>BENTO</code>, <code>BLOOP</code> and <code>YAHOO</code>), and in February 2026 began reusing past answers. Any puzzle outside the original 2,315 words hits “no match found” on the 2022 trees.</p>
 <p>Here you can switch between three 2026 dictionaries (snapshot <code>2026-06-03</code>): <strong>NYT 2026 expanded</strong> (3,209 answers, including <code>-ED</code> forms), <strong>All NYT valid words</strong> (all 14,855 NYT-accepted words as potential answers), and <strong>NYT 2026 core</strong> (2,983 answers without <code>-ED</code> past tenses). If a board pattern has no match in the 3,209-word list, the solver checks all 14,855 words and offers a one-click widen without clearing your guesses.</p>
 <h2 id="benchmarks">Tree benchmarks</h2>
-<p>All 77 pre-computed trees are independently verified against 100% of their target dictionary, including exact NYT Hard Mode legality (green letters stay fixed; every green and yellow letter appears at least as many times in all later guesses).</p>
+<p>All 94 pre-computed trees are independently verified against 100% of their target dictionary, including exact NYT Hard Mode legality (green letters stay fixed; every green and yellow letter appears at least as many times in all later guesses).</p>
 <table><thead><tr><th>Dictionary</th><th>Mode</th><th>Starter</th><th>Avg guesses</th><th>Max</th><th>Worst-case words</th></tr></thead><tbody>
 <tr><td>NYT 2026 expanded (3,209)</td><td>Fastest average</td><td><code>TARSE</code></td><td>3.5562</td><td>6</td><td>6 in 6</td></tr>
 <tr><td>NYT 2026 expanded (3,209)</td><td>Adversarial (normal)</td><td><code>RATED</code></td><td>3.6064</td><td>5</td><td>106 in 5 (0 sixes)</td></tr>
@@ -317,7 +319,7 @@ ${posts}
 <li><strong>Tampines food:</strong> <a href="/api/tampines-food/places.txt"><code>/api/tampines-food/places.txt</code></a> holds the 139 menu-verified places and <a href="/api/tampines-food/dishes.txt"><code>/api/tampines-food/dishes.txt</code></a> holds their 652 dated dishes. The search figure on <a href="/essays/tampines-food/">the post</a> also lists 195 OpenStreetMap-only places without menus.</li>
 <li><strong>Definitions that make theorems easy:</strong> <a href="/essays/definitions-that-make-theorems-easy/data/entries.json"><code>entries.json</code></a> indexes all 10,501 entries across 63 MSC2020 subjects (each subject also has a Markdown file under <code>/essays/definitions-that-make-theorems-easy/data/md/</code>).</li>
 <li><strong>Singapore errands:</strong> <a href="/singapore-errands/data/index.json"><code>/singapore-errands/data/index.json</code></a> indexes service shops across 40 towns (one JSON per town under <code>/singapore-errands/data/</code>); not duplicated as a TSV table.</li>
-<li><strong>Wordle solver:</strong> <a href="/wordle-solver/data/manifest.json"><code>/wordle-solver/data/manifest.json</code></a> indexes the 2026 NYT dictionaries (3,209 expanded answers, 2,983 core answers, 14,855 valid words) and 77 verified average, minimax, and stochastic-luck decision trees under <code>/wordle-solver/data/</code>.</li>
+<li><strong>Wordle solver:</strong> <a href="/wordle-solver/data/manifest.json"><code>/wordle-solver/data/manifest.json</code></a> indexes the 2026 NYT dictionaries (3,209 expanded answers, 2,983 core answers, 14,855 valid words) and 94 verified average, minimax, and stochastic-luck decision trees under <code>/wordle-solver/data/</code>.</li>
 </ul>
 <h2 id="write">How an agent writes</h2>
 <p>Writing needs git access. There is no write endpoint. An agent adds lines to a file in <a href="https://github.com/yujieteo/site">the site repository ↗</a> and opens a pull request; the owner merges and deploys. The build checks every line and stops on a bad one. <a href="/api/notes.txt"><code>/api/notes.txt</code></a> has the full format.</p>

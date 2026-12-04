@@ -48,7 +48,7 @@ test("live solver splits trap families across all six strategies", () => {
 test("bundled 2026 Wordle manifest and average + adversarial + luck trees verify against their dictionaries", () => {
   const manifest = JSON.parse(readFileSync(join(DATA_DIR, "manifest.json"), "utf8")) as Manifest;
   expect(manifest.guesses).toBe(14855);
-  expect(manifest.trees.length).toBe(77);
+  expect(manifest.trees.length).toBe(94);
 
   const allWords = readFileSync(join(DATA_DIR, "words-all-14855.txt"), "utf8").trim().split(/\r?\n/);
   const nyt3209 = readFileSync(join(DATA_DIR, "words-nyt-3209.txt"), "utf8").trim().split(/\r?\n/);
@@ -66,10 +66,16 @@ test("bundled 2026 Wordle manifest and average + adversarial + luck trees verify
     "nyt-3209.luck.greedy.layer.json",
     "nyt-3209.luck.greedy.sayer.json",
     "nyt-3209.luck.weighted.taler.json",
+    "nyt-3209.luck.weighted.layer.json",
+    "nyt-3209.luck.weighted.rated.json",
     "nyt-3209.luck.top3.taler.json",
+    "nyt-3209.luck.uniform.jambu.json",
+    "nyt-3209.luck.uniform.zanja.json",
     "nyt-3209.luck.uniform.salet.json",
     "nyt-3209.luck.p3.trace.json",
     "nyt-3209.luck-hard.greedy.layer.json",
+    "nyt-3209.luck-hard.weighted.ratel.json",
+    "nyt-3209.luck-hard.uniform.jambu.json",
     "nyt-3209.luck-hard.top3.taler.json",
     "nyt-3209.luck-hard.p3.tarse.json",
   ]) {
