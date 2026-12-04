@@ -5,12 +5,17 @@
 // in-browser solver matching every randomness toggle.
 import {
   ALL_GREEN,
+  bayesPosterior,
   computeSubtreeStats,
+  createBayesBelief,
   filterCandidates,
   filterHardAllowed,
   hardCompatible,
   partitionWords,
   rankLiveGuesses,
+  updateBayesBelief,
+  type AdversaryHypothesis,
+  type BayesBelief,
   type CompactTree,
   type DictionaryMeta,
   type LiveStrategy,
@@ -32,6 +37,11 @@ interface ModelInfo {
 
 const MODELS: readonly ModelInfo[] = [
   {
+    id: "bayes",
+    label: "Adaptive (Bayes)",
+    desc: "Learns your adversary locally in your browser via Bayes’ rule across turns and games (Uniform α=0, Linear |B|, Squared |B|², Top-3, Greedy), choosing every next guess to maximise posterior-predictive P(win ≤ 4).",
+  },
+  {
     id: "avg",
     label: "Average",
     desc: "Standard Wordle (uniform random target word): minimises average guesses across the whole dictionary.",
@@ -49,7 +59,7 @@ const MODELS: readonly ModelInfo[] = [
   {
     id: "weighted",
     label: "Size-weighted",
-    desc: "Assumes the adversary picks buckets with probability proportional to |B|² (TALER 4.20 exp / 76.5% ≤4 and LAYER 4.20 exp / 77.6% ≤4 in Normal; RATEL 4.49 exp in Hard). Note: linear |B|-weighted randomness is mathematically identical to Average mode.",
+    desc: "Exact Bellman P(win ≤ 4) trees for |B|² randomness (LAYER 79.6% ≤4 and TALER 77.0% ≤4 in Normal; ALTER 58.9% ≤4 and TALER 58.7% ≤4 in Hard). Note: linear |B|-weighted randomness is mathematically identical to Average mode.",
   },
   {
     id: "top3",
@@ -59,13 +69,21 @@ const MODELS: readonly ModelInfo[] = [
   {
     id: "uniform",
     label: "Uniform pattern",
-    desc: "Assumes the adversary picks uniformly at random among all non-winning colouring patterns each turn. Rare-letter singleton openers like JAMBU (2.67 exp, 99.5% ≤4, 40.3% in 2) and WIZZO crush standard openers.",
+    desc: "Assumes the adversary picks uniformly at random among all non-winning colouring patterns each turn. Exact Bellman P(≤ 4) champion CLAMP hits 99.96% ≤4 (99.70% Hard); mean-optimal JAMBU averages 2.67 guesses (40.3% in 2).",
   },
   {
     id: "p3",
     label: "Max ≤3 wins",
     desc: "Maximises the probability of winning in 3 guesses or fewer while keeping a strict worst-case depth cap.",
   },
+];
+
+const HYP_LABELS: readonly { id: AdversaryHypothesis; label: string }[] = [
+  { id: "uniform", label: "Uniform α=0" },
+  { id: "linear", label: "Linear |B|" },
+  { id: "weighted", label: "Squared |B|²" },
+  { id: "top3", label: "Top-3" },
+  { id: "greedy", label: "Greedy α=∞" },
 ];
 
 const RULES = `
@@ -142,6 +160,13 @@ const RULES = `
 .ws-deadend { display: grid; justify-items: center; gap: 10px; padding: 16px; text-align: center; background: var(--chip); border-radius: var(--radius); box-shadow: inset 0 0 0 1px var(--line); }
 .ws-deadend p { font-size: var(--small); color: var(--muted); }
 .ws-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 18px; font-size: 0.8125rem; color: var(--muted); padding-top: 8px; border-top: 1px solid var(--line); }
+.ws-bayes { display: grid; gap: 8px; padding: 12px 14px; background: var(--chip); border-radius: var(--radius); box-shadow: inset 0 0 0 1px var(--line); }
+.ws-bayes-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.ws-bayes-title { font-size: 0.8125rem; font-weight: 550; color: var(--ink); font-variant-numeric: tabular-nums; }
+.ws-bayes-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+.ws-bayes-pill { display: inline-flex; align-items: baseline; gap: 5px; padding: 3px 8px; font-size: 0.75rem; font-variant-numeric: tabular-nums;
+  background: var(--bg); border: 1px solid var(--line); border-radius: 5px; color: var(--muted); }
+.ws-bayes-pill[data-lead=true] { border-color: var(--ink); color: var(--ink); font-weight: 600; background: var(--card); }
 .ws-legend-item { display: inline-flex; align-items: center; gap: 6px; }
 .ws-swatch { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
 .ws-swatch[data-s="0"] { background: var(--ws-absent); }
@@ -292,6 +317,36 @@ async function mountWordle(root: HTMLElement): Promise<void> {
   let customError = "";
   let busyMessage = "";
   let steps: StepState[] = [];
+  let sessionBelief: BayesBelief = createBayesBelief();
+
+  function computeLiveBelief(): BayesBelief {
+    const baseWords = wordCache.get(activeDictId);
+    if (!baseWords) return sessionBelief;
+    let b = sessionBelief;
+    let cands: readonly string[] = baseWords;
+    for (let i = 0; i < steps.length; i++) {
+      const s = steps[i]!;
+      if (s.pattern === null || s.pattern === ALL_GREEN) break;
+      b = updateBayesBelief(b, cands, s.guess, s.pattern);
+      cands = filterCandidates(cands, s.guess, s.pattern);
+    }
+    return b;
+  }
+
+  function recommendedBayesStarter(dictId: string, useHard: boolean, belief: BayesBelief): string {
+    if (belief.turns === 0) return dictId === "all-14855" ? "tares" : "layer";
+    const post = bayesPosterior(belief);
+    let top: AdversaryHypothesis = "uniform";
+    for (const h of HYP_LABELS) {
+      if (post[h.id] > post[top]) top = h.id;
+    }
+    if (post[top] < 0.55) return dictId === "all-14855" ? "serai" : "shunt";
+    if (top === "uniform") return dictId === "all-14855" ? "wizzo" : "clamp";
+    if (top === "greedy") return dictId === "all-14855" ? (useHard ? "chomp" : "aloes") : "layer";
+    if (top === "weighted") return dictId === "all-14855" ? (useHard ? "chomp" : "lares") : useHard ? "alter" : "layer";
+    if (top === "top3") return dictId === "all-14855" ? "tares" : "taler";
+    return dictId === "all-14855" ? (useHard ? "cramp" : "salet") : "tarse";
+  }
 
   const params = new URLSearchParams(window.location.search);
   const qDict = params.get("dict");
@@ -408,6 +463,10 @@ async function mountWordle(root: HTMLElement): Promise<void> {
     hardMode = useHard;
     strategy = useModel;
     customError = "";
+    if (useModel === "bayes") {
+      await startCustomWord(recommendedBayesStarter(dictId, useHard, sessionBelief), useHard, "bayes");
+      return;
+    }
     const trees = matchingTrees(dictId, useHard, useModel);
     if (trees.length > 0) {
       await selectTree(trees[0]!);
@@ -452,7 +511,11 @@ async function mountWordle(root: HTMLElement): Promise<void> {
     const last = steps[steps.length - 1];
     if (last && last.pattern !== null && last.pattern !== ALL_GREEN && cands.length > 0) {
       const allowed = hardMode ? filterHardAllowed(allGuesses, history) : allGuesses;
-      const next = rankLiveGuesses(cands, allowed, 1, strategy)[0];
+      const liveOpts =
+        strategy === "bayes"
+          ? { bayesWeights: bayesPosterior(computeLiveBelief()), remainingGuesses: Math.max(1, 4 - history.length) }
+          : undefined;
+      const next = rankLiveGuesses(cands, allowed, 1, strategy, liveOpts)[0];
       if (next) {
         steps.push({
           guess: next.guess,
@@ -527,7 +590,11 @@ async function mountWordle(root: HTMLElement): Promise<void> {
 
     const allGuesses = await loadAllGuesses();
     const allowed = hardMode ? filterHardAllowed(allGuesses, history) : allGuesses;
-    const best = rankLiveGuesses(cands, allowed, 1, strategy)[0];
+    const liveOpts =
+      strategy === "bayes"
+        ? { bayesWeights: bayesPosterior(computeLiveBelief()), remainingGuesses: Math.max(1, 4 - history.length) }
+        : undefined;
+    const best = rankLiveGuesses(cands, allowed, 1, strategy, liveOpts)[0];
     if (best) {
       steps.push({
         guess: best.guess,
@@ -577,6 +644,7 @@ async function mountWordle(root: HTMLElement): Promise<void> {
     if (m === "avg") return `${t.avg.toFixed(2)} avg`;
     if (m === "minimax") return `max ${t.maxDepth} (${t.counts[t.maxDepth - 1] ?? 0})`;
     if (m === "greedy") return t.dict === "all-14855" ? `5 greedy` : `4 greedy`;
+    if (typeof t.p4 === "number") return `${(t.p4 * 100).toFixed(t.p4 >= 0.99 ? 2 : 1)}% ≤4`;
     if ((m === "uniform" || m === "weighted") && typeof t.stochExp === "number") return `${t.stochExp.toFixed(2)} exp`;
     if (m === "p3") {
       const p3 = (((t.counts[0] ?? 0) + (t.counts[1] ?? 0) + (t.counts[2] ?? 0)) / t.words) * 100;
@@ -650,15 +718,101 @@ async function mountWordle(root: HTMLElement): Promise<void> {
     const activeInfo = getModelInfo(strategy);
     const trees = matchingTrees(activeDictId, hardMode, strategy);
     const liveHint =
-      trees.length === 0
+      strategy !== "bayes" && trees.length === 0
         ? " Using live in-browser solver for this combination."
         : "";
     modeSec.append(el("p", "ws-note", `${activeInfo.desc}${liveHint}`));
+
+    if (strategy === "bayes") {
+      const liveBelief = computeLiveBelief();
+      const post = bayesPosterior(liveBelief);
+      let leadId: AdversaryHypothesis = "uniform";
+      for (const h of HYP_LABELS) {
+        if (post[h.id] > post[leadId]) leadId = h.id;
+      }
+      const box = el("div", "ws-bayes");
+      const top = el("div", "ws-bayes-top");
+      const titleText =
+        liveBelief.turns === 0
+          ? "Live adversary belief (uniform prior — enter tile colours to calibrate)"
+          : `Live adversary belief (${liveBelief.turns} turn${liveBelief.turns === 1 ? "" : "s"} observed locally)`;
+      top.append(el("div", "ws-bayes-title", titleText));
+      const actions = el("div", "ws-bar");
+      const nextGameBtn = btn("New game (keep belief)");
+      nextGameBtn.addEventListener("click", () => {
+        const committed = computeLiveBelief();
+        sessionBelief = {
+          logL: { ...committed.logL },
+          turns: committed.turns,
+          games: committed.games + (committed.turns > sessionBelief.turns ? 1 : 0),
+        };
+        const nextStarter = recommendedBayesStarter(activeDictId, hardMode, sessionBelief);
+        void startCustomWord(nextStarter, hardMode, "bayes");
+      });
+      const resetBeliefBtn = btn("Reset belief");
+      resetBeliefBtn.addEventListener("click", () => {
+        sessionBelief = createBayesBelief();
+        const nextStarter = recommendedBayesStarter(activeDictId, hardMode, sessionBelief);
+        void startCustomWord(nextStarter, hardMode, "bayes");
+      });
+      actions.append(nextGameBtn, resetBeliefBtn);
+      top.append(actions);
+      box.append(top);
+
+      const pills = el("div", "ws-bayes-pills");
+      for (const h of HYP_LABELS) {
+        const pct = post[h.id] * 100;
+        const pctStr = pct > 0 && pct < 0.5 ? "<1%" : `${pct.toFixed(0)}%`;
+        const pill = el("span", "ws-bayes-pill", `${h.label}: ${pctStr}`);
+        pill.dataset.lead = String(liveBelief.turns > 0 && h.id === leadId);
+        pills.append(pill);
+      }
+      box.append(pills);
+      modeSec.append(box);
+    }
     head.append(modeSec);
 
     // 3. Matching pre-computed starters + custom word
     const startSec = el("div", "ws-section");
-    if (trees.length > 0) {
+    if (strategy === "bayes") {
+      startSec.append(
+        el(
+          "div",
+          "ws-section-label",
+          `Diagnostic & adaptive starters (${hardMode ? "Hard" : "Normal"} · Adaptive Bayes)`,
+        ),
+      );
+      const probeList: readonly { word: string; note: string }[] =
+        activeDictId === "all-14855"
+          ? [
+              { word: "tares", note: "balanced" },
+              { word: "serai", note: "KL probe" },
+              { word: "wizzo", note: "α=0 sniper" },
+              { word: "lares", note: "|B|² opt" },
+              { word: "chomp", note: "hard safe" },
+              { word: "salet", note: "linear |B|" },
+            ]
+          : [
+              { word: "layer", note: "best all-round" },
+              { word: "shunt", note: "KL α-probe" },
+              { word: "clamp", note: "99.96% α=0" },
+              { word: "jambu", note: "40% in 2 (α=0)" },
+              { word: "taler", note: "max 5 / |B|²" },
+              { word: "solus", note: "dict probe" },
+            ];
+      const list = el("div", "ws-starter-list");
+      for (const p of probeList) {
+        const sb = el("button", "ws-starter");
+        sb.type = "button";
+        sb.dataset.active = String(steps[0]?.guess === p.word);
+        sb.append(el("span", "ws-starter-word", p.word), el("span", "ws-starter-stat", p.note));
+        sb.addEventListener("click", () => {
+          void startCustomWord(p.word, hardMode, "bayes");
+        });
+        list.append(sb);
+      }
+      startSec.append(list);
+    } else if (trees.length > 0) {
       startSec.append(
         el(
           "div",
