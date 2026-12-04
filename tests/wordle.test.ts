@@ -26,36 +26,47 @@ test("Wordle scoring handles duplicate letters and hard-mode rules", () => {
   expect(hardCompatible("crane", "eerie", "11000")).toBe(false);
 });
 
-test("live solver splits trap families efficiently", () => {
+test("live solver splits trap families efficiently in both average and minimax strategies", () => {
   const candidates = ["batch", "catch", "hatch", "match", "patch", "watch"];
   const allowed = [...candidates, "chomp", "plumb", "chump"];
-  const ranked = rankLiveGuesses(candidates, allowed, 3);
-  expect(ranked.length).toBeGreaterThan(0);
-  expect(["chomp", "chump"]).toContain(ranked[0]!.guess);
-  expect(ranked[0]!.expectedRemaining).toBeLessThan(2.5);
+  const avgRanked = rankLiveGuesses(candidates, allowed, 3, "avg");
+  expect(avgRanked.length).toBeGreaterThan(0);
+  expect(["chomp", "chump"]).toContain(avgRanked[0]!.guess);
+  expect(avgRanked[0]!.expectedRemaining).toBeLessThan(2.5);
+
+  const advCands = ["batch", "hatch", "match", "patch", "watch"];
+  const advRanked = rankLiveGuesses(advCands, [...advCands, "wombs"], 3, "minimax");
+  expect(advRanked.length).toBeGreaterThan(0);
+  expect(advRanked[0]!.guess).toBe("wombs");
+  expect(advRanked[0]!.maxBucket).toBe(2);
 });
 
-test("bundled 2026 Wordle manifest and decision trees verify against their dictionaries", () => {
+test("bundled 2026 Wordle manifest and average + adversarial trees verify against their dictionaries", () => {
   const manifest = JSON.parse(readFileSync(join(DATA_DIR, "manifest.json"), "utf8")) as Manifest;
   expect(manifest.guesses).toBe(14855);
-  expect(manifest.trees.length).toBe(28);
+  expect(manifest.trees.length).toBe(46);
 
   const allWords = readFileSync(join(DATA_DIR, "words-all-14855.txt"), "utf8").trim().split(/\r?\n/);
   const nyt3209 = readFileSync(join(DATA_DIR, "words-nyt-3209.txt"), "utf8").trim().split(/\r?\n/);
   expect(allWords.length).toBe(14855);
   expect(nyt3209.length).toBe(3209);
-  // Spot-check recent NYT additions missing from 2022 lists
   for (const w of ["yahoo", "guano", "balsa", "snafu", "kazoo", "bento", "bloop"]) {
     expect(nyt3209).toContain(w);
   }
 
-  // Independently verify default NYT 2026 expanded tree and Hard Mode tree end-to-end
-  for (const file of ["nyt-3209.avg.tarse.json", "nyt-3209.few5.ratel.json", "nyt-3209.hard.tarse.json"]) {
+  for (const file of [
+    "nyt-3209.avg.tarse.json",
+    "nyt-3209.adv.rated.json",
+    "nyt-3209.hard.tarse.json",
+    "nyt-3209.adv-hard.clamp.json",
+  ]) {
     const tf = JSON.parse(readFileSync(join(DATA_DIR, file), "utf8")) as TreeFile;
     const stats = computeSubtreeStats(tf.tree, nyt3209);
     expect(stats.words).toBe(3209);
     expect(stats.total).toBe(tf.total);
     expect(stats.maxDepth).toBe(tf.maxDepth);
+    expect(stats.worstCount).toBe(tf.counts[tf.maxDepth - 1]!);
+    expect(stats.worstPatterns.size).toBeGreaterThan(0);
 
     for (const ans of nyt3209) {
       let node: CompactTree = tf.tree;
@@ -81,7 +92,13 @@ test("bundled 2026 Wordle manifest and decision trees verify against their dicti
     }
   }
 
-  // Verify candidate filtering works on a concrete modern NYT answer ("yahoo")
+  // Adversarial normal on 3,209 solves every word in <= 5 guesses; adversarial hard solves every word in <= 6.
+  const advNormal = JSON.parse(readFileSync(join(DATA_DIR, "nyt-3209.adv.rated.json"), "utf8")) as TreeFile;
+  expect(advNormal.maxDepth).toBe(5);
+  const advHard = JSON.parse(readFileSync(join(DATA_DIR, "nyt-3209.adv-hard.clamp.json"), "utf8")) as TreeFile;
+  expect(advHard.maxDepth).toBe(6);
+  expect(advHard.counts[5]).toBeLessThanOrEqual(15);
+
   const after1 = filterCandidates(nyt3209, "tarse", computeScore("yahoo", "tarse"));
   expect(after1).toContain("yahoo");
 });
