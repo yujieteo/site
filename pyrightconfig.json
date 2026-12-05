@@ -1,0 +1,6 @@
+{
+  "executionEnvironments": [
+    { "root": "scripts/errands", "extraPaths": ["scripts/errands"] },
+    { "root": "scripts/singapore-food", "extraPaths": ["scripts/singapore-food"] }
+  ]
+}

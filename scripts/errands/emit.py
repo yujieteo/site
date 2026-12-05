@@ -203,7 +203,7 @@ def _emit_town(ctx: _EmitContext, town: str) -> dict[str, Any]:
     away: dict[str, list[str]] = {}
     extra: dict[str, tuple[dict[str, Any], set[str]]] = {}
     for s in build.SV:
-        sid = s["id"]
+        sid = str(s["id"])
         local = order([p for p in ps if sid in p["entries"]], sid)
         if local:
             lists[sid] = [p["id"] for p in local]
@@ -216,7 +216,9 @@ def _emit_town(ctx: _EmitContext, town: str) -> dict[str, Any]:
             for p in cand:
                 extra.setdefault(p["id"], (p, set()))[1].add(sid)
     shops = [
-        _serialize_shop(p, [s["id"] for s in build.SV if s["id"] in p["entries"]])
+        _serialize_shop(
+            p, [str(s["id"]) for s in build.SV if str(s["id"]) in p["entries"]]
+        )
         for p in ps
     ]
     shops += [
@@ -248,17 +250,18 @@ def _build_services(
 ) -> list[dict[str, Any]]:
     services: list[dict[str, Any]] = []
     for s in build.SV:
-        r = [p for p in rows if s["id"] in p["entries"]]
+        sid = str(s["id"])
+        r = [p for p in rows if sid in p["entries"]]
         rated = [p for p in r if p["rating"] is not None]
         services.append(
             dict(
-                id=s["id"],
+                id=sid,
                 label=s["label"],
                 words=s["words"],
                 callout=s["callout"],
                 shops=len(r),
-                advice=advice.get(s["id"], []),
-                mean=round(prior[s["id"]], 2),
+                advice=advice.get(sid, []),
+                mean=round(prior[sid], 2),
                 high=round(
                     100 * sum(1 for p in rated if p["rating"] >= 4.8) / len(rated)
                 )
