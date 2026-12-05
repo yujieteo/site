@@ -149,8 +149,96 @@ function runNodes(runs: Run[], display = false): Node[] {
   });
 }
 
-function wire(box: HTMLElement): void {
-  // The form.
+function computeAheadWeights(tokens: readonly Token[]): Float64Array<ArrayBuffer> {
+  const ahead = new Float64Array(tokens.length + 1);
+  for (let i = tokens.length - 1; i >= 0; i--) {
+    const token = tokens[i];
+    ahead[i] = (ahead[i + 1] ?? 0) + (token === undefined || token.stop ? 0 : token.weight);
+  }
+  return ahead;
+}
+
+function buildEquationNode(block: Block | undefined): HTMLElement {
+  const node = make("div", "rd-eq");
+  const table = make("table");
+  for (const line of block?.rows ?? []) {
+    const tr = make("tr");
+    for (const cell of line.cells) {
+      const td = make("td");
+      td.dataset.align = cell.align;
+      td.append(...runNodes(cell.runs, true));
+      tr.append(td);
+    }
+    if (line.tag !== "") tr.append(make("td", "rd-tag", line.tag));
+    table.append(tr);
+  }
+  node.append(table);
+  return node;
+}
+
+function buildLineNode(token: Token): HTMLElement {
+  const node = make("div", "rd-line");
+  node.dataset.kind = token.kind;
+  if (token.kind === "recall") {
+    node.append(
+      make("b", "", `End of “${String(token.parts[0] ?? "")}”`),
+      document.createTextNode("Look away and say its main point in your own words. Then go on."),
+    );
+  } else {
+    node.append(...runNodes(token.parts));
+  }
+  return node;
+}
+
+function buildContextParagraph(
+  tokens: readonly Token[],
+  blockIndex: number,
+  activeIndex: number,
+  activeSentence: number,
+): HTMLElement {
+  const text = make("p");
+  for (let i = locate(tokens as Token[], blockIndex, 0); i < tokens.length && tokens[i]?.block === blockIndex; i++) {
+    const item = tokens[i];
+    if (item === undefined || (item.kind !== "word" && item.kind !== "math")) continue;
+    const span = make("span");
+    span.dataset.i = String(i);
+    span.append(...runNodes(item.parts));
+    span.toggleAttribute("data-in", item.sentence === activeSentence);
+    span.toggleAttribute("data-now", i === activeIndex);
+    text.append(span, document.createTextNode(" "));
+  }
+  return text;
+}
+
+function buildContextFooter(paperId: string, anchor: string): HTMLElement {
+  const foot = make("p");
+  foot.append(document.createTextNode("Click a word to go on from it."));
+  if (paperId !== "") {
+    const link = make("a", "", "Open this place in the paper ↗");
+    link.href = `${htmlUrl(paperId)}#${encodeURIComponent(anchor)}`;
+    link.rel = "noopener noreferrer";
+    link.target = "_blank";
+    foot.append(document.createTextNode(" "), link);
+  }
+  return foot;
+}
+
+function parseArticleRoot(html: string): HTMLElement {
+  // Only the article is parsed. The rest of an arXiv page is its menus, and this site's policy would refuse each of
+  // their inline scripts and report it in the console.
+  const from = html.search(/<article[\s>]/i);
+  const to = html.lastIndexOf("</article>");
+  const slice = from >= 0 && to > from ? html.slice(from, to + "</article>".length) : html;
+  const page = new DOMParser().parseFromString(slice, "text/html");
+  return (
+    page.querySelector<HTMLElement>("article.ltx_document") ??
+    page.querySelector<HTMLElement>(".ltx_page_content, .ltx_page_main") ??
+    page.querySelector<HTMLElement>("article, main") ??
+    page.body
+  );
+}
+
+function buildLoadForm() {
   const form = make("form", "rd-load");
   const label = make("label", "", "arXiv link or number");
   label.htmlFor = "rd-input";
@@ -176,8 +264,10 @@ function wire(box: HTMLElement): void {
   const status = make("p", "rd-status");
   status.setAttribute("role", "status");
   form.append(label, row, fileLine, status);
+  return { form, input, read, pick, file, status };
+}
 
-  // The paper.
+function buildPaperView() {
   const view = make("section", "rd-paper");
   view.hidden = true;
   view.setAttribute("aria-label", "Paper");
@@ -194,6 +284,7 @@ function wire(box: HTMLElement): void {
   focus.setAttribute("aria-hidden", "true");
   const hint = make("p", "rd-hint");
   stage.append(envLine, focus, hint);
+
   const word = make("div", "rd-word");
   const before = document.createTextNode("");
   const mark = document.createTextNode("");
@@ -231,17 +322,17 @@ function wire(box: HTMLElement): void {
   const options = make("div", "rd-options");
   options.setAttribute("role", "group");
   options.setAttribute("aria-label", "Options");
-  function check(text: string): HTMLInputElement {
+  const addCheck = (text: string): HTMLInputElement => {
     const node = make("input");
     node.type = "checkbox";
     const wrap = make("label");
     wrap.append(node, document.createTextNode(text));
     options.append(wrap);
     return node;
-  }
-  const waitBox = check("Stop at each displayed equation and wait for me");
-  const recallBox = check("Stop at the end of each section and ask me to recall it");
-  const proofsBox = check("Skip the proofs (a first pass over the statements)");
+  };
+  const waitBox = addCheck("Stop at each displayed equation and wait for me");
+  const recallBox = addCheck("Stop at the end of each section and ask me to recall it");
+  const proofsBox = addCheck("Skip the proofs (a first pass over the statements)");
 
   const outline = make("details", "rd-outline");
   const outlineHead = make("summary");
@@ -249,6 +340,21 @@ function wire(box: HTMLElement): void {
   outline.append(outlineHead, outlineList);
 
   view.append(title, by, stats, stage, progress, place, bar, context, options, outline);
+  return {
+    view, title, by, stats, stage, envLine, focus, hint, word, before, mark, after,
+    progress, place, back, play, forward, slower, faster, rate, context,
+    waitBox, recallBox, proofsBox, outline, outlineHead, outlineList,
+  };
+}
+
+function wire(box: HTMLElement): void {
+  const { form, input, read, pick, file, status } = buildLoadForm();
+  const {
+    view, title, by, stats, stage, envLine, focus, hint, word, before, mark, after,
+    progress, place, back, play, forward, slower, faster, rate, context,
+    waitBox, recallBox, proofsBox, outline, outlineHead, outlineList,
+  } = buildPaperView();
+
   box.replaceChildren(form, view);
   box.classList.add("rd");
 
@@ -304,11 +410,7 @@ function wire(box: HTMLElement): void {
   function adopt(next: Token[]): void {
     tokens = next;
     unit = unitMs(tokens, wpm);
-    ahead = new Float64Array(tokens.length + 1);
-    for (let i = tokens.length - 1; i >= 0; i--) {
-      const token = tokens[i];
-      ahead[i] = (ahead[i + 1] ?? 0) + (token === undefined || token.stop ? 0 : token.weight);
-    }
+    ahead = computeAheadWeights(tokens);
     progress.max = String(Math.max(0, tokens.length - 1));
   }
 
@@ -329,53 +431,40 @@ function wire(box: HTMLElement): void {
     } else if (onMark && width <= room * 0.7) node.setAttribute("data-on-mark", "");
   }
 
-  function draw(): void {
-    const token = tokens[index];
-    if (token === undefined || paper === null) return;
-    const block = blockOf(token);
-    focus.dataset.kind = token.kind;
+  function drawWord(token: Token): void {
+    const text = String(token.parts[0] ?? "");
+    const chars = Array.from(text);
+    const at = pivot(text);
+    before.data = chars.slice(0, at).join("");
+    mark.data = chars[at] ?? "";
+    after.data = chars.slice(at + 1).join("");
+    word.style.fontSize = chars.length > WIDE_WORD ? `calc(var(--rd-size) * ${(WIDE_WORD / chars.length).toFixed(3)})` : "";
+    if (word.parentNode !== focus) focus.replaceChildren(word);
+  }
+
+  function drawToken(token: Token, block: Block | undefined): void {
     if (token.kind === "word") {
-      const text = String(token.parts[0] ?? "");
-      const chars = Array.from(text);
-      const at = pivot(text);
-      before.data = chars.slice(0, at).join("");
-      mark.data = chars[at] ?? "";
-      after.data = chars.slice(at + 1).join("");
-      word.style.fontSize = chars.length > WIDE_WORD ? `calc(var(--rd-size) * ${(WIDE_WORD / chars.length).toFixed(3)})` : "";
-      if (word.parentNode !== focus) focus.replaceChildren(word);
+      drawWord(token);
     } else if (token.kind === "math") {
       const node = make("div", "rd-math");
       node.append(...runNodes(token.parts));
       focus.replaceChildren(node);
       fit(node, true);
     } else if (token.kind === "equation") {
-      const node = make("div", "rd-eq");
-      const table = make("table");
-      for (const line of block?.rows ?? []) {
-        const tr = make("tr");
-        for (const cell of line.cells) {
-          const td = make("td");
-          td.dataset.align = cell.align;
-          td.append(...runNodes(cell.runs, true));
-          tr.append(td);
-        }
-        if (line.tag !== "") tr.append(make("td", "rd-tag", line.tag));
-        table.append(tr);
-      }
-      node.append(table);
+      const node = buildEquationNode(block);
       focus.replaceChildren(node);
       fit(node, false);
-    } else if (token.kind === "recall") {
-      const node = make("div", "rd-line");
-      node.dataset.kind = "recall";
-      node.append(make("b", "", `End of “${String(token.parts[0] ?? "")}”`), document.createTextNode("Look away and say its main point in your own words. Then go on."));
-      focus.replaceChildren(node);
     } else {
-      const node = make("div", "rd-line");
-      node.dataset.kind = token.kind;
-      node.append(...runNodes(token.parts));
-      focus.replaceChildren(node);
+      focus.replaceChildren(buildLineNode(token));
     }
+  }
+
+  function draw(): void {
+    const token = tokens[index];
+    if (token === undefined || paper === null) return;
+    const block = blockOf(token);
+    focus.dataset.kind = token.kind;
+    drawToken(token, block);
     const section = block === undefined ? undefined : paper.outline[block.section];
     // Above the unit: the section and the theorem or proof it is in. A heading does not repeat itself there.
     const where = token.kind === "recall" ? [] : [token.kind === "heading" ? "" : (section?.title ?? ""), token.kind === "label" ? "" : (block?.env ?? "")].filter((part) => part !== "");
@@ -423,27 +512,10 @@ function wire(box: HTMLElement): void {
       context.hidden = true;
       return;
     }
-    const text = make("p");
-    for (let i = locate(tokens, blockIndex, 0); i < tokens.length && tokens[i]?.block === blockIndex; i++) {
-      const item = tokens[i];
-      if (item === undefined || (item.kind !== "word" && item.kind !== "math")) continue;
-      const span = make("span");
-      span.dataset.i = String(i);
-      span.append(...runNodes(item.parts));
-      span.toggleAttribute("data-in", item.sentence === token.sentence);
-      span.toggleAttribute("data-now", i === index);
-      text.append(span, document.createTextNode(" "));
-    }
-    const foot = make("p");
-    foot.append(document.createTextNode("Click a word to go on from it."));
-    if (paperId !== "") {
-      const link = make("a", "", "Open this place in the paper ↗");
-      link.href = `${htmlUrl(paperId)}#${encodeURIComponent(block.anchor)}`;
-      link.rel = "noopener noreferrer";
-      link.target = "_blank";
-      foot.append(document.createTextNode(" "), link);
-    }
-    context.replaceChildren(text, foot);
+    context.replaceChildren(
+      buildContextParagraph(tokens, blockIndex, index, token.sentence),
+      buildContextFooter(paperId, block.anchor),
+    );
     context.hidden = false;
   }
 
@@ -584,21 +656,7 @@ function wire(box: HTMLElement): void {
     drawState();
   }
 
-  // Loading.
-  function show(next: Paper, id: string, name: string): void {
-    stop();
-    paper = next;
-    paperId = id;
-    paperKey = id !== "" ? id.replace(/v\d+$/, "") : name;
-    title.textContent = next.title || name || "Paper";
-    by.textContent = next.authors.join(", ");
-    by.hidden = next.authors.length === 0;
-    adopt(tokenize(next, settings));
-    const kept = stored<{ block: number; at: number }>(`reader:place:${paperKey}`);
-    index = kept !== null && Number.isInteger(kept.block) && Number.isInteger(kept.at) ? locate(tokens, kept.block, kept.at) : 0;
-    waiting = tokens[index]?.stop === true;
-    exact = true;
-
+  function rebuildOutline(next: Paper): void {
     sectionButtons.clear();
     outlineList.replaceChildren();
     next.outline.forEach((section, i) => {
@@ -618,7 +676,24 @@ function wire(box: HTMLElement): void {
     });
     outlineHead.textContent = `Outline: ${count(sectionButtons.size, "section", "sections")}. Read it first.`;
     outline.hidden = sectionButtons.size === 0;
+  }
 
+  // Loading.
+  function show(next: Paper, id: string, name: string): void {
+    stop();
+    paper = next;
+    paperId = id;
+    paperKey = id !== "" ? id.replace(/v\d+$/, "") : name;
+    title.textContent = next.title || name || "Paper";
+    by.textContent = next.authors.join(", ");
+    by.hidden = next.authors.length === 0;
+    adopt(tokenize(next, settings));
+    const kept = stored<{ block: number; at: number }>(`reader:place:${paperKey}`);
+    index = kept !== null && Number.isInteger(kept.block) && Number.isInteger(kept.at) ? locate(tokens, kept.block, kept.at) : 0;
+    waiting = tokens[index]?.stop === true;
+    exact = true;
+
+    rebuildOutline(next);
     view.hidden = false;
     draw();
     drawStats();
@@ -627,13 +702,7 @@ function wire(box: HTMLElement): void {
   }
 
   function open(html: string, id: string, name: string): boolean {
-    // Only the article is parsed. The rest of an arXiv page is its menus, and this site's policy would refuse each of
-    // their inline scripts and report it in the console.
-    const from = html.search(/<article[\s>]/i);
-    const to = html.lastIndexOf("</article>");
-    const page = new DOMParser().parseFromString(from >= 0 && to > from ? html.slice(from, to + "</article>".length) : html, "text/html");
-    const root = page.querySelector("article.ltx_document") ?? page.querySelector(".ltx_page_content, .ltx_page_main") ?? page.querySelector("article, main") ?? page.body;
-    const next = extract(root);
+    const next = extract(parseArticleRoot(html));
     const prose = next.blocks.filter((block) => block.kind === "text").length;
     if (prose < 3) return false;
     show(next, id, name);
@@ -686,57 +755,7 @@ function wire(box: HTMLElement): void {
     }
   }
 
-  // The controls.
-  form.addEventListener("submit", (event) => {
-    event.preventDefault();
-    const id = arxivId(input.value);
-    if (id === null) {
-      say("That is not an arXiv link or number. A number looks like 2506.20028 or math/0211159.", true);
-      return;
-    }
-    void load(id);
-  });
-  pick.addEventListener("click", () => file.click());
-  file.addEventListener("change", () => {
-    const chosen = file.files?.[0];
-    if (chosen) void loadFile(chosen);
-    file.value = "";
-  });
-  form.addEventListener("dragover", (event) => {
-    event.preventDefault();
-    form.toggleAttribute("data-over", true);
-  });
-  form.addEventListener("dragleave", () => form.toggleAttribute("data-over", false));
-  form.addEventListener("drop", (event) => {
-    event.preventDefault();
-    form.toggleAttribute("data-over", false);
-    const dropped = event.dataTransfer?.files[0];
-    if (dropped) void loadFile(dropped);
-  });
-
-  stage.addEventListener("click", toggle);
-  play.addEventListener("click", toggle);
-  back.addEventListener("click", () => go(previousSentence(tokens, index)));
-  forward.addEventListener("click", () => go(nextSentence(tokens, index)));
-  slower.addEventListener("click", () => setSpeed(wpm - WPM.step));
-  faster.addEventListener("click", () => setSpeed(wpm + WPM.step));
-  progress.addEventListener("input", () => {
-    stop();
-    go(sentenceStart(tokens, Number(progress.value)));
-  });
-  context.addEventListener("click", (event) => {
-    const span = event.target instanceof Element ? event.target.closest<HTMLElement>("span[data-i]") : null;
-    if (span) go(Number(span.dataset.i));
-  });
-  for (const [node, key] of [[waitBox, "waitAtEquations"], [recallBox, "recall"], [proofsBox, "skipProofs"]] as const) {
-    node.addEventListener("change", () => {
-      settings[key] = node.checked;
-      saveOptions();
-      retokenize();
-    });
-  }
-
-  document.addEventListener("keydown", (event) => {
+  function handleKeydown(event: KeyboardEvent): void {
     if (paper === null || event.altKey || event.ctrlKey || event.metaKey) return;
     const target = event.target instanceof Element ? event.target : null;
     if (target?.closest("input, textarea, select, a, [contenteditable]")) return;
@@ -759,15 +778,70 @@ function wire(box: HTMLElement): void {
       event.preventDefault();
       setSpeed(wpm - WPM.step);
     }
-  });
-  // A hidden tab gets no frames, so the clock stops with it.
-  document.addEventListener("visibilitychange", () => {
-    if (document.hidden) stop();
-  });
-  window.addEventListener("pagehide", savePlace);
-  window.addEventListener("resize", () => {
-    if (!playing) draw();
-  });
+  }
+
+  function bindControls(): void {
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const id = arxivId(input.value);
+      if (id === null) {
+        say("That is not an arXiv link or number. A number looks like 2506.20028 or math/0211159.", true);
+        return;
+      }
+      void load(id);
+    });
+    pick.addEventListener("click", () => file.click());
+    file.addEventListener("change", () => {
+      const chosen = file.files?.[0];
+      if (chosen) void loadFile(chosen);
+      file.value = "";
+    });
+    form.addEventListener("dragover", (event) => {
+      event.preventDefault();
+      form.toggleAttribute("data-over", true);
+    });
+    form.addEventListener("dragleave", () => form.toggleAttribute("data-over", false));
+    form.addEventListener("drop", (event) => {
+      event.preventDefault();
+      form.toggleAttribute("data-over", false);
+      const dropped = event.dataTransfer?.files[0];
+      if (dropped) void loadFile(dropped);
+    });
+
+    stage.addEventListener("click", toggle);
+    play.addEventListener("click", toggle);
+    back.addEventListener("click", () => go(previousSentence(tokens, index)));
+    forward.addEventListener("click", () => go(nextSentence(tokens, index)));
+    slower.addEventListener("click", () => setSpeed(wpm - WPM.step));
+    faster.addEventListener("click", () => setSpeed(wpm + WPM.step));
+    progress.addEventListener("input", () => {
+      stop();
+      go(sentenceStart(tokens, Number(progress.value)));
+    });
+    context.addEventListener("click", (event) => {
+      const span = event.target instanceof Element ? event.target.closest<HTMLElement>("span[data-i]") : null;
+      if (span) go(Number(span.dataset.i));
+    });
+    for (const [node, key] of [[waitBox, "waitAtEquations"], [recallBox, "recall"], [proofsBox, "skipProofs"]] as const) {
+      node.addEventListener("change", () => {
+        settings[key] = node.checked;
+        saveOptions();
+        retokenize();
+      });
+    }
+
+    document.addEventListener("keydown", handleKeydown);
+    // A hidden tab gets no frames, so the clock stops with it.
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden) stop();
+    });
+    window.addEventListener("pagehide", savePlace);
+    window.addEventListener("resize", () => {
+      if (!playing) draw();
+    });
+  }
+
+  bindControls();
 
   const asked = arxivId(new URLSearchParams(location.search).get("arxiv") ?? "");
   if (asked !== null) {
