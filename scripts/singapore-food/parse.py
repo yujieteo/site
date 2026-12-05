@@ -198,7 +198,6 @@ LEAD = {
     "tried",
     "came",
     "comes",
-    "came",
     "which",
     "what",
     "where",

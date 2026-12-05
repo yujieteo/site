@@ -33,7 +33,6 @@ def load_queries(raw=None):
 
 
 RATING = re.compile(r"^(\d\.\d)\(([\d,]+)\)$")
-PHONE = re.compile(r"(?:\+65 ?)?([3689]\d{3}) ?(\d{4})$")
 
 
 def parse_card(c):

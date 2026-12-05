@@ -282,14 +282,6 @@ STUFF = RX(
 INDUSTRIAL = RX(
     r"industrial|techplace|tech ?park|bizhub|biz ?hub|enterprise (hub|one|centre)|warehouse|food ?xchange|north ?star|autobay|auto ?point|motor ?hub|carros|workshop|factory|wcega|vertex|oxley biz|win ?5|primz|e9 premium|nordcom|north ?spring|woodlands (spectrum|horizon|11|bizhub)|kaki bukit|ubi (ave|avenue|road|rd|crescent|cres|techpark)|sin ming (lane|drive|dr|autocity)|defu lane|toh guan|tagore|mandai (estate|link|foodlink)|loyang (way|dr|drive|lane|cres)|changi south|tuas|gul |joo koon|pioneer (road|sector|cres)|senoko|gambas|yishun industrial|admiralty st|bukit batok (crescent|cres|st(reet)? 2[2-4])|ang mo kio (industrial|st(reet)? 6[1-6])|eunos (ave|avenue)|tai seng|macpherson (rd|road)|genting lane|kallang (way|pudding|place)|tannery|playfair|harper rd|pandan (loop|cres)|jalan (pemimpin|besut|tukang)|penjuru|soon lee|boon lay way|sungei kadut|kranji|alexandra (terrace|village)|bukit merah (lane|central)|henderson rd|leng kee|pasir panjang|chin bee|benoi|neythal|woodlands (close|loop|link|walk|industrial|terrace)|serangoon north ave [45]|yio chu kang rd|upper paya lebar|aljunied (ave|rd|road)|paya lebar (cres|way)|tampines (st(reet)? 9[23]|north drive|industrial)|bedok (industrial|north (ave 4|st(reet)? 5)|south rd)|chai chee (lane|rd|road)"
 )
-STREET_END = r"(st|street|ave|avenue|rd|road|dr|drive|cres|crescent|central|lane|ln|walk|link|ring|rise|pl|place|way|close|cl|north|south|east|west|n|s|e|w|park|view|field|field walk|field ln|grove|green|heights|terrace|ter|loop|circle|cir|bahru|besar|kechil|\d{1,3})"
-PLAIN_ADDR = RX(
-    r"^(blk\.?|block)? ?\d+[a-z]? [a-z .']+?"
-    + STREET_END
-    + r"( "
-    + STREET_END
-    + r")*( \d{1,3})?(,? singapore)?( \d{6})?$"
-)
 UNIT = RX(r"#? ?(b?\d{1,2}) ?- ?([\w/]+)")
 
 
