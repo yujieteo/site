@@ -38,6 +38,7 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from typing import Any
 
 ROOT = Path(__file__).resolve().parents[2]
 LEDGER = ROOT / "notes" / "forecasts.tsv"
@@ -137,13 +138,12 @@ PAUSE = {
 }
 
 
-def fetch(
+def fetch_raw(
     url: str,
     data: bytes | None = None,
-    headers: dict | None = None,
-    raw: bool = False,
+    headers: dict[str, str] | None = None,
     tries: int = 4,
-):
+) -> tuple[bytes, str, dict[str, str]]:
     host = url.split("/")[2]
     for attempt in range(tries):
         wait = _last.get(host, 0) + PAUSE.get(host, 0.5) - time.time()
@@ -155,21 +155,45 @@ def fetch(
         )
         try:
             with urllib.request.urlopen(req, timeout=120) as r:
-                body = r.read()
-                return (body, r.geturl(), dict(r.headers)) if raw else json.loads(body)
+                body: bytes = r.read()
+                return body, str(r.geturl()), dict(r.headers)
+        except (
+            urllib.error.URLError,
+            TimeoutError,
+            ConnectionError,
+        ) as e:
+            if getattr(e, "code", None) in (400, 401, 403, 404, 410):
+                raise
+            if attempt + 1 < tries:
+                time.sleep(10 * 2**attempt)
+    raise RuntimeError(f"gave up on {url}")
+
+
+def fetch(
+    url: str,
+    data: bytes | None = None,
+    headers: dict[str, str] | None = None,
+    tries: int = 4,
+) -> Any:
+    for attempt in range(tries):
+        try:
+            body, _, _ = fetch_raw(url, data=data, headers=headers, tries=1)
+            return json.loads(body)
         except (
             urllib.error.URLError,
             TimeoutError,
             json.JSONDecodeError,
             ConnectionError,
+            RuntimeError,
         ) as e:
             if getattr(e, "code", None) in (400, 401, 403, 404, 410):
                 raise
-            time.sleep(10 * 2**attempt)
+            if attempt + 1 < tries:
+                time.sleep(10 * 2**attempt)
     raise RuntimeError(f"gave up on {url}")
 
 
-def lw(query: str) -> dict:
+def lw(query: str) -> dict[str, Any]:
     body = json.dumps({"query": query}).encode()
     for attempt in range(5):
         r = fetch(
@@ -184,7 +208,7 @@ def lw(query: str) -> dict:
 
 
 # --- Items: the text as its site serves it now ------------------------------------------------------
-def item(url: str) -> dict:
+def item(url: str) -> dict[str, Any]:
     """{by, html, made, edited}: the item's author, HTML, when it was posted and when last edited (or None)."""
     u = urllib.parse.urlparse(url)
     if u.netloc == "news.ycombinator.com":
@@ -221,7 +245,7 @@ def item(url: str) -> dict:
 
 
 # --- Markets ----------------------------------------------------------------------------------------
-def market(url: str) -> dict | None:
+def market(url: str) -> dict[str, Any] | None:
     """{platform, key, question, close, resolution, resolved_at, url} for a binary market."""
     u = urllib.parse.urlparse(url)
     parts = [p for p in u.path.split("/") if p]
@@ -284,7 +308,7 @@ def end_of_day(t: float) -> float:
     return datetime(d.year, d.month, d.day, tzinfo=timezone.utc).timestamp()
 
 
-def price(m: dict, t: float) -> tuple[float, float] | None:
+def price(m: dict[str, Any], t: float) -> tuple[float, float] | None:
     """(YES price, time of that price) just before t, by the rule in the docstring."""
     if m["platform"] == "manifold":
         ms = int(t * 1000)
@@ -331,7 +355,7 @@ def archive(url: str, made: float) -> str:
     if len(rows) > 1:
         snap = f"https://web.archive.org/web/{rows[1][1]}/{rows[1][2]}"
     else:
-        _, final, headers = fetch(f"https://web.archive.org/save/{url}", raw=True)
+        _, final, headers = fetch_raw(f"https://web.archive.org/save/{url}")
         loc = headers.get("Content-Location") or urllib.parse.urlparse(final).path
         m = re.search(
             r"/web/(\d{14})/",
@@ -401,8 +425,8 @@ def _format_prob(value: float) -> str:
 
 
 def _validate_proposal(
-    prop: dict, have: set[str], items: dict[str, dict]
-) -> tuple[str | None, dict | None]:
+    prop: dict[str, Any], have: set[str], items: dict[str, dict[str, Any]]
+) -> tuple[str | None, dict[str, Any] | None]:
     """Validate one proposal. Returns (skip_reason, resolved_bundle) or (None, None) if already recorded."""
     if GRADING.search(urllib.parse.urlparse(prop["url"]).path):
         return "the item grades earlier predictions", None
@@ -433,7 +457,9 @@ def _validate_proposal(
     return None, {"bid": bid, "m": m, "it": it, "text": text, "quote": quote, "pr": pr}
 
 
-def _build_ledger_fields(prop: dict, bundle: dict) -> tuple[str | None, dict[str, str]]:
+def _build_ledger_fields(
+    prop: dict[str, Any], bundle: dict[str, Any]
+) -> tuple[str | None, dict[str, str]]:
     m, it, pr = bundle["m"], bundle["it"], bundle["pr"]
     p = prop.get("p")
     fields = {
@@ -471,7 +497,7 @@ def record(proposals: Path):
         fields_of(line)[0][0] for line in lines if line and not line.startswith("#")
     }
     out, skipped = [], []
-    items: dict[str, dict] = {}
+    items: dict[str, dict[str, Any]] = {}
     for raw_line in proposals.read_text().splitlines():
         if not raw_line.strip():
             continue
@@ -532,7 +558,7 @@ def check():
         snap = f["archive"]
         if snap not in pages:
             raw = re.sub(r"/web/(\d{14})/", r"/web/\1id_/", snap, count=1)
-            body = fetch(raw, raw=True)[0]
+            body = fetch_raw(raw)[0]
             if (
                 body[:2] == b"\x1f\x8b"
             ):  # an id_ snapshot keeps the original gzip encoding
