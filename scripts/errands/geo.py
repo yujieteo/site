@@ -58,56 +58,81 @@ def area(ring):
     )
 
 
-def load():
-    els = json.load(open(paths.cache() / "osm_background.json"))["elements"]
-    roads = [[], []]
-    rail = []
-    parks = []
-    malls = []
-    for e in els:
-        t = e.get("tags", {})
-        g = [(p["lon"], p["lat"]) for p in e.get("geometry", []) if p]
-        if e["type"] == "way" and t.get("highway") in ("motorway", "trunk", "primary"):
+PRIMARY_HIGHWAYS = frozenset(("motorway", "trunk", "primary"))
+STATION_EXCLUDED_PREFIXES = frozenset(
+    ("construction", "proposed", "disused", "abandoned")
+)
+
+
+def _mall_entry(e, t, g):
+    name = t.get("name:en") or t["name"]
+    if e["type"] == "node":
+        return (name, e["lon"], e["lat"], 0)
+    if g:
+        return (
+            name,
+            sum(x for x, _ in g) / len(g),
+            sum(y for _, y in g) / len(g),
+            area(g),
+        )
+    if "bounds" in e:
+        b = e["bounds"]
+        return (
+            name,
+            (b["minlon"] + b["maxlon"]) / 2,
+            (b["minlat"] + b["maxlat"]) / 2,
+            (b["maxlon"] - b["minlon"]) * (b["maxlat"] - b["minlat"]) * 0.6,
+        )
+    return None
+
+
+def _add_background_element(e, roads, rail, parks, malls):
+    t = e.get("tags", {})
+    g = [(p["lon"], p["lat"]) for p in e.get("geometry", []) if p]
+    if e["type"] == "way":
+        highway = t.get("highway")
+        if highway in PRIMARY_HIGHWAYS:
             roads[0].append(g)
-        elif e["type"] == "way" and t.get("highway") == "secondary":
+            return
+        if highway == "secondary":
             roads[1].append(g)
-        elif (
-            e["type"] == "way"
-            and t.get("railway") in ("subway", "light_rail")
+            return
+        if (
+            t.get("railway") in ("subway", "light_rail")
             and t.get("tunnel") != "building_passage"
         ):
             rail.append(g)
-        elif (
-            e["type"] == "way"
-            and t.get("leisure") in ("park", "nature_reserve")
+            return
+        if (
+            t.get("leisure") in ("park", "nature_reserve")
             and len(g) > 3
+            and area(g) > 4e-6
         ):
-            if area(g) > 4e-6:
-                parks.append(g)  # about 5 hectares and up
-        elif t.get("shop") == "mall" and t.get("name"):
-            if e["type"] == "node":
-                malls.append((t.get("name:en") or t["name"], e["lon"], e["lat"], 0))
-            elif g:
-                malls.append(
-                    (
-                        t.get("name:en") or t["name"],
-                        sum(x for x, _ in g) / len(g),
-                        sum(y for _, y in g) / len(g),
-                        area(g),
-                    )
-                )
-            elif "bounds" in e:
-                b = e["bounds"]
-                malls.append(
-                    (
-                        t.get("name:en") or t["name"],
-                        (b["minlon"] + b["maxlon"]) / 2,
-                        (b["minlat"] + b["maxlat"]) / 2,
-                        (b["maxlon"] - b["minlon"]) * (b["maxlat"] - b["minlat"]) * 0.6,
-                    )
-                )
+            parks.append(g)  # about 5 hectares and up
+            return
+    if t.get("shop") == "mall" and t.get("name"):
+        entry = _mall_entry(e, t, g)
+        if entry is not None:
+            malls.append(entry)
+
+
+def _station_coords(e):
+    if e["type"] == "node":
+        return e["lon"], e["lat"]
+    if "center" in e:
+        return e["center"]["lon"], e["center"]["lat"]
+    g = [p for p in e.get("geometry", []) if p]
+    if g:
+        return sum(p["lon"] for p in g) / len(g), sum(p["lat"] for p in g) / len(g)
+    if "bounds" in e:
+        b = e["bounds"]
+        return (b["minlon"] + b["maxlon"]) / 2, (b["minlat"] + b["maxlat"]) / 2
+    return None
+
+
+def _load_stations(elements):
     stations = {}
-    for e in json.load(open(paths.cache() / "osm_stations.json"))["elements"]:
+    for e in elements:
         t = e.get("tags", {})
         if (
             t.get("railway") != "station"
@@ -116,64 +141,69 @@ def load():
         ):
             continue
         if (
-            any(
-                k.split(":")[0] in ("construction", "proposed", "disused", "abandoned")
-                for k in t
-            )
+            any(k.split(":")[0] in STATION_EXCLUDED_PREFIXES for k in t)
             or t.get("opening_date", "") > "2026-11"
         ):
             continue
-        name = t.get("name:en") or t["name"]
-        g = [p for p in e.get("geometry", []) if p]
-        if e["type"] == "node":
-            lon, lat = e["lon"], e["lat"]
-        elif "center" in e:
-            lon, lat = e["center"]["lon"], e["center"]["lat"]
-        elif g:
-            lon, lat = (
-                sum(p["lon"] for p in g) / len(g),
-                sum(p["lat"] for p in g) / len(g),
-            )
-        elif "bounds" in e:
-            b = e["bounds"]
-            lon, lat = (b["minlon"] + b["maxlon"]) / 2, (b["minlat"] + b["maxlat"]) / 2
-        else:
+        coords = _station_coords(e)
+        if coords is None:
             continue
-        stations.setdefault(name, []).append((lon, lat))
-    st = [
+        name = t.get("name:en") or t["name"]
+        stations.setdefault(name, []).append(coords)
+    return [
         (n, sum(x for x, _ in v) / len(v), sum(y for _, y in v) / len(v))
         for n, v in stations.items()
     ]
+
+
+def load():
+    with (paths.cache() / "osm_background.json").open() as f:
+        bg_elements = json.load(f)["elements"]
+    roads = [[], []]
+    rail = []
+    parks = []
+    malls = []
+    for e in bg_elements:
+        _add_background_element(e, roads, rail, parks, malls)
+    with (paths.cache() / "osm_stations.json").open() as f:
+        st_elements = json.load(f)["elements"]
+    st = _load_stations(st_elements)
     return dict(roads=roads, rail=rail, parks=parks, malls=malls, stations=st)
+
+
+def _endpoint_key(p):
+    return (round(p[0], 5), round(p[1], 5))
+
+
+def _grow_polyline(cur, lines, ends, used, grow_end):
+    while True:
+        k = _endpoint_key(cur[-1] if grow_end else cur[0])
+        nxt = [j for j in ends.get(k, []) if not used[j]]
+        if len(nxt) != 1:
+            return cur
+        j = nxt[0]
+        used[j] = True
+        seg = lines[j]
+        if grow_end:
+            cur += seg[1:] if _endpoint_key(seg[0]) == k else seg[-2::-1]
+        else:
+            cur = (seg[:-1] if _endpoint_key(seg[-1]) == k else seg[:0:-1]) + cur
 
 
 def join(lines):
     """Join segments that share an end point into longer lines, so simplifying removes more points."""
-    key = lambda p: (round(p[0], 5), round(p[1], 5))
     ends = {}
-    for i, l in enumerate(lines):
-        ends.setdefault(key(l[0]), []).append(i)
-        ends.setdefault(key(l[-1]), []).append(i)
+    for i, line in enumerate(lines):
+        ends.setdefault(_endpoint_key(line[0]), []).append(i)
+        ends.setdefault(_endpoint_key(line[-1]), []).append(i)
     used = [False] * len(lines)
     out = []
-    for i, l in enumerate(lines):
+    for i, line in enumerate(lines):
         if used[i]:
             continue
         used[i] = True
-        cur = list(l)
-        for grow_end in (True, False):
-            while True:
-                k = key(cur[-1] if grow_end else cur[0])
-                nxt = [j for j in ends.get(k, []) if not used[j]]
-                if len(nxt) != 1:
-                    break
-                j = nxt[0]
-                used[j] = True
-                seg = lines[j]
-                if grow_end:
-                    cur += seg[1:] if key(seg[0]) == k else seg[-2::-1]
-                else:
-                    cur = (seg[:-1] if key(seg[-1]) == k else seg[:0:-1]) + cur
+        cur = _grow_polyline(list(line), lines, ends, used, grow_end=True)
+        cur = _grow_polyline(cur, lines, ends, used, grow_end=False)
         out.append(cur)
     return out
 
