@@ -320,6 +320,104 @@ def full_sample(
     }
 
 
+def _driver_groups(
+    drivers: list[tuple],
+    price: dict[int, float],
+    cpi: dict[str, dict[int, float]],
+    pink: dict[str, dict[int, float]],
+    trade: dict[tuple[str, int], dict[int, float]],
+) -> dict[str, tuple[list, list]]:
+    # Two signals, tested apart: world prices (and, for hawker food, the grocery CPI), and Singapore's own
+    # import value per kg. The first is the one planned; the second was added when its data came in.
+    groups: dict[str, tuple[list, list]] = {"world": ([], []), "import": ([], [])}
+    for d in drivers:
+        if d[0] == "wb":
+            groups["world"][0].append((pink_column(pink, d[1]), d[2]))
+            groups["world"][1].append(d[1].strip())
+            continue
+        if d[0] == "cpi":
+            groups["world"][0].append((cpi[d[1]], d[2]))
+            groups["world"][1].append(f"CPI {d[1]} food at home")
+            continue
+        if d[0] == "ct":
+            s = trade.get((d[1], d[2]))
+            # Only test import values that run to within 6 months of the newest CPI month.
+            if s and len(s) > 48 and max(s) >= max(price) - 6:
+                groups["import"][0].append((s, d[3]))
+                groups["import"][1].append(f"HS {d[1]} import value/kg")
+    return groups
+
+
+def _format_backtest_row(
+    good: str,
+    series: str,
+    names: list[str],
+    group: str,
+    spec: str,
+    h: int,
+    r: dict,
+    keep: bool,
+    desc: dict,
+) -> str:
+    return "\t".join(
+        str(x)
+        for x in [
+            good,
+            series,
+            " + ".join(names),
+            f"{group} {spec}",
+            h,
+            r["n"],
+            f"{r['same']:.2f}",
+            f"{r['baseline']:.2f}",
+            r.get("n_cost", 0),
+            f"{r.get('baseline_on_cost_months', math.nan):.2f}",
+            f"{r.get('cost', math.nan):.2f}",
+            "yes" if keep else "no",
+            f"{desc.get('passthrough', math.nan):.2f}",
+            desc.get("best_lag"),
+            f"{desc.get('best_r', math.nan):.2f}",
+        ]
+    )
+
+
+def _evaluate_good(
+    good: str,
+    series: str,
+    drivers: list[tuple],
+    cpi: dict[str, dict[int, float]],
+    pink: dict[str, dict[int, float]],
+    trade: dict[tuple[str, int], dict[int, float]],
+) -> tuple[list[str], tuple]:
+    price = cpi[series]
+    groups = _driver_groups(drivers, price, cpi, pink, trade)
+    chosen = None
+    lines = []
+    for group, (parts, names) in groups.items():
+        if not parts:
+            continue
+        cost, _ = composite(parts)
+        for spec, edges in WINDOWS.items():
+            desc = full_sample(price, cost, edges=edges)
+            results = {h: backtest(price, cost, h, edges) for h in HORIZONS}
+            keep = all(
+                "cost" in r and r["cost"] < r["baseline_on_cost_months"]
+                for r in results.values()
+            )
+            if keep and chosen is None:
+                chosen = (spec, cost, f"{group}-{spec}".lower(), names)
+            lines.extend(
+                _format_backtest_row(good, series, names, group, spec, h, r, keep, desc)
+                for h, r in results.items()
+            )
+    model = (
+        (series, price, chosen[1], chosen[0], chosen[2])
+        if chosen
+        else (series, price, None, None, "baseline")
+    )
+    return lines, model
+
+
 def main() -> None:
     out_dir = (
         Path(sys.argv[sys.argv.index("--out") + 1]) if "--out" in sys.argv else None
@@ -339,64 +437,10 @@ def main() -> None:
     ]
     models = {}
     for good, (series, drivers) in GOODS.items():
-        price = cpi[series]
-        # Two signals, tested apart: world prices (and, for hawker food, the grocery CPI), and Singapore's own
-        # import value per kg. The first is the one planned; the second was added when its data came in.
-        groups: dict[str, tuple[list, list]] = {"world": ([], []), "import": ([], [])}
-        for d in drivers:
-            if d[0] == "wb":
-                groups["world"][0].append((pink_column(pink, d[1]), d[2]))
-                groups["world"][1].append(d[1].strip())
-            elif d[0] == "ct":
-                s = trade.get((d[1], d[2]))
-                # Only test import values that run to within 6 months of the newest CPI month.
-                if s and len(s) > 48 and max(s) >= max(price) - 6:
-                    groups["import"][0].append((s, d[3]))
-                    groups["import"][1].append(f"HS {d[1]} import value/kg")
-            elif d[0] == "cpi":
-                groups["world"][0].append((cpi[d[1]], d[2]))
-                groups["world"][1].append(f"CPI {d[1]} food at home")
-        chosen = None
-        for group, (parts, names) in groups.items():
-            if not parts:
-                continue
-            cost, _ = composite(parts)
-            for spec, edges in WINDOWS.items():
-                desc = full_sample(price, cost, edges=edges)
-                results = {h: backtest(price, cost, h, edges) for h in HORIZONS}
-                keep = all(
-                    "cost" in r and r["cost"] < r["baseline_on_cost_months"]
-                    for r in results.values()
-                )
-                if keep and chosen is None:
-                    chosen = (spec, cost, f"{group}-{spec}".lower(), names)
-                for h, r in results.items():
-                    lines.append(
-                        "\t".join(
-                            str(x)
-                            for x in [
-                                good,
-                                series,
-                                " + ".join(names),
-                                f"{group} {spec}",
-                                h,
-                                r["n"],
-                                f"{r['same']:.2f}",
-                                f"{r['baseline']:.2f}",
-                                r.get("n_cost", 0),
-                                f"{r.get('baseline_on_cost_months', math.nan):.2f}",
-                                f"{r.get('cost', math.nan):.2f}",
-                                "yes" if keep else "no",
-                                f"{desc.get('passthrough', math.nan):.2f}",
-                                desc.get("best_lag"),
-                                f"{desc.get('best_r', math.nan):.2f}",
-                            ]
-                        )
-                    )
-        if chosen:
-            models[good] = (series, price, chosen[1], chosen[0], chosen[2])
-        else:
-            models[good] = (series, price, None, None, "baseline")
+        good_lines, models[good] = _evaluate_good(
+            good, series, drivers, cpi, pink, trade
+        )
+        lines.extend(good_lines)
     text = "\n".join(lines) + "\n"
     print(text)
     calls = forecast_calls(models, made)
@@ -424,6 +468,96 @@ def singapore_today() -> str:
     return datetime.now(timezone(timedelta(hours=8))).date().isoformat()
 
 
+def _fit_cost_adjustment(
+    lp: dict[int, float],
+    cost: dict[int, float] | None,
+    origin: int,
+    h: int,
+    base: float,
+    edges: tuple[int, ...],
+) -> float | None:
+    f = features_at(cost, origin, edges)
+    if f is None:
+        return None
+    X, Y = [], []
+    for t in sorted(lp):
+        ft = features_at(cost, t, edges)
+        if t + h <= origin and t + h in lp and ft is not None:
+            X.append(ft)
+            Y.append(lp[t + h] - lp[t] - base)
+    if len(X) < MIN_TRAIN:
+        return None
+    beta, *_ = np.linalg.lstsq(np.array(X), np.array(Y), rcond=None)
+    return float(np.dot(beta, f))
+
+
+def _forecast_interval(
+    good: str,
+    price: dict[int, float],
+    lp: dict[int, float],
+    drift: float,
+    cost: dict[int, float] | None,
+    chosen: str | None,
+    label: str,
+    origin: int,
+    h: int,
+) -> tuple[float, float, float, float, str]:
+    base = 0.5 * drift * h
+    edges = WINDOWS[chosen] if chosen else None
+    r = backtest(price, cost, h, edges or WINDOWS["A"], keep_errors=True)
+    guess, misses, model = base, r["signed"]["baseline"], "baseline"
+    if edges:
+        adjustment = _fit_cost_adjustment(lp, cost, origin, h, base, edges)
+        if adjustment is not None:
+            guess += adjustment
+            misses, model = r["signed"]["cost"], label
+    # As in the post: the middle is the model's guess, and the range is where 80% of its past misses
+    # fell, widened where needed to hold the middle.
+    lo, hi = np.quantile(misses, [0.1, 0.9])
+    lo, med, hi = min(lo, 0.0), 0.0, max(hi, 0.0)
+    known = tariff_quarter(origin), tariff_quarter(origin + h)
+    if good == "electricity" and all(q in TARIFF for q in known):
+        # The tariff for the target quarter is already set. Of a tariff change, about 65% reached the
+        # CPI in July 2026 (tariff +17.0%, CPI +10.8%); the rest are households on fixed-price plans.
+        # One quarter is a thin base, so the range runs from 40% to 90% of the change.
+        step = math.log(TARIFF[known[1]] / TARIFF[known[0]])
+        lo, hi = sorted((0.9 * step, 0.4 * step))
+        return 0.0, lo, 0.65 * step, hi, "tariff"
+    return guess, lo, med, hi, model
+
+
+def _format_call_row(
+    good: str,
+    series: str,
+    price: dict[int, float],
+    origin: int,
+    target: int,
+    guess: float,
+    lo: float,
+    med: float,
+    hi: float,
+    model: str,
+    made: str,
+) -> str:
+    low = price[origin] * math.exp(guess + lo)
+    mid = price[origin] * math.exp(guess + med)
+    high = price[origin] * math.exp(guess + hi)
+    return "\t".join(
+        [
+            f"{good.replace(' ', '-')}-{month_name(target)}",
+            "0",
+            f"The CPI for {good} in {month_name(target)} will be between {low:.1f} and {high:.1f}, from {price[origin]:.1f} in {month_name(origin)}.",
+            f"series={series}",
+            f"month={month_name(target)}",
+            f"low={low:.2f}",
+            f"mid={mid:.2f}",
+            f"high={high:.2f}",
+            f"model={model.replace(' ', '-')}",
+            f"made={made}",
+        ]
+    )
+
+
 def forecast_calls(models: dict, made: str) -> str:
     """An 80% range for each good, 3 and 12 months past its last CPI month, from the model the backtest kept.
     The range is the 10th to 90th percentile of that model's past misses at the same horizon. made is the day
@@ -435,56 +569,22 @@ def forecast_calls(models: dict, made: str) -> str:
         steps = [lp[k] - lp[k - 1] for k in sorted(lp) if k - 1 in lp]
         drift = sum(steps) / len(steps)
         for h in HORIZONS:
-            base = 0.5 * drift * h
-            edges = WINDOWS[chosen] if chosen else None
-            r = backtest(price, cost, h, edges or WINDOWS["A"], keep_errors=True)
-            guess, misses, model = base, r["signed"]["baseline"], "baseline"
-            if edges:
-                f = features_at(cost, origin, edges)
-                X, Y = [], []
-                for t in sorted(lp):
-                    ft = features_at(cost, t, edges)
-                    if t + h <= origin and t + h in lp and ft is not None:
-                        X.append(ft)
-                        Y.append(lp[t + h] - lp[t] - base)
-                if f is not None and len(X) >= MIN_TRAIN:
-                    beta, *_ = np.linalg.lstsq(np.array(X), np.array(Y), rcond=None)
-                    guess += float(np.dot(beta, f))
-                    misses, model = r["signed"]["cost"], label
-            # As in the post: the middle is the model's guess, and the range is where 80% of its past misses
-            # fell, widened where needed to hold the middle.
-            lo, hi = np.quantile(misses, [0.1, 0.9])
-            lo, med, hi = min(lo, 0.0), 0.0, max(hi, 0.0)
-            target = origin + h
-            known = tariff_quarter(origin), tariff_quarter(target)
-            if good == "electricity" and all(q in TARIFF for q in known):
-                # The tariff for the target quarter is already set. Of a tariff change, about 65% reached the
-                # CPI in July 2026 (tariff +17.0%, CPI +10.8%); the rest are households on fixed-price plans.
-                # One quarter is a thin base, so the range runs from 40% to 90% of the change.
-                step = math.log(TARIFF[known[1]] / TARIFF[known[0]])
-                guess, lo, med, hi, model = (
-                    0.0,
-                    0.9 * step,
-                    0.65 * step,
-                    0.4 * step,
-                    "tariff",
-                )
-                lo, hi = min(lo, hi), max(lo, hi)
-            mid = price[origin] * math.exp(guess + med)
+            guess, lo, med, hi, model = _forecast_interval(
+                good, price, lp, drift, cost, chosen, label, origin, h
+            )
             out.append(
-                "\t".join(
-                    [
-                        f"{good.replace(' ', '-')}-{month_name(target)}",
-                        "0",
-                        f"The CPI for {good} in {month_name(target)} will be between {price[origin] * math.exp(guess + lo):.1f} and {price[origin] * math.exp(guess + hi):.1f}, from {price[origin]:.1f} in {month_name(origin)}.",
-                        f"series={series}",
-                        f"month={month_name(target)}",
-                        f"low={price[origin] * math.exp(guess + lo):.2f}",
-                        f"mid={mid:.2f}",
-                        f"high={price[origin] * math.exp(guess + hi):.2f}",
-                        f"model={model.replace(' ', '-')}",
-                        f"made={made}",
-                    ]
+                _format_call_row(
+                    good,
+                    series,
+                    price,
+                    origin,
+                    origin + h,
+                    guess,
+                    lo,
+                    med,
+                    hi,
+                    model,
+                    made,
                 )
             )
     return "\n".join(out) + "\n"
