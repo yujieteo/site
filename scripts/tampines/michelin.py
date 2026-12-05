@@ -1,4 +1,5 @@
 """Read manually reviewed outcome evidence, never a partial release or guessed page format."""
+
 import json
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -8,11 +9,17 @@ def official_url(url: object) -> bool:
     if not isinstance(url, str) or any(c.isspace() for c in url):
         return False
     parsed = urlsplit(url)
-    return parsed.scheme == "https" and parsed.netloc == "guide.michelin.com" and parsed.path not in ("", "/")
+    return (
+        parsed.scheme == "https"
+        and parsed.netloc == "guide.michelin.com"
+        and parsed.path not in ("", "/")
+    )
 
 
 def read_selection(
-    path: Path, edition: int, place_ids: set[str],
+    path: Path,
+    edition: int,
+    place_ids: set[str],
 ) -> tuple[set[str], tuple[str, ...]] | None:
     """Return the union only when both complete categories were checked against official sources."""
     try:

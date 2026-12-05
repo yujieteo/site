@@ -1,4 +1,5 @@
 """Repeat the published fit and omit each source of endorsements in turn."""
+
 import argparse
 import csv
 from collections import defaultdict
@@ -21,9 +22,13 @@ def without(data, publication):
     g = data.outlets.index(publication)
     keep = data.pair_outlet != g
     ids = data.pair_outlet[keep]
-    return replace(data, outlets=[o for o in data.outlets if o != publication],
-                   pair_outlet=ids - (ids > g), pair_place=data.pair_place[keep],
-                   pair_named=data.pair_named[keep])
+    return replace(
+        data,
+        outlets=[o for o in data.outlets if o != publication],
+        pair_outlet=ids - (ids > g),
+        pair_place=data.pair_place[keep],
+        pair_named=data.pair_named[keep],
+    )
 
 
 def orders(meta, rows):
@@ -44,13 +49,25 @@ def summarise(writer, label, scenario, values, sub, meta):
     order = ranks(values, np.arange(len(sub)))
     lead = np.argmax(np.median(values, axis=0))
     for j, pid in enumerate(ids):
-        lo, mid, hi = np.quantile(order[:, j], [.1, .5, .9])
+        lo, mid, hi = np.quantile(order[:, j], [0.1, 0.5, 0.9])
         wins = (values[:, j, None] > values).mean(axis=0)
         probabilities = {key: f"{wins[k]:.4f}" for k, key in enumerate(ids) if k != j}
-        writer.writerow([label, scenario, len(sub), pid, places[sub[j]].name, ids[lead],
-                         int(lo), int(mid), int(hi), probabilities.get(ids[lead], ""),
-                         int(j == lead or wins[lead] >= .2),
-                         *[probabilities.get(p, "") for p in FOCUS]])
+        writer.writerow(
+            [
+                label,
+                scenario,
+                len(sub),
+                pid,
+                places[sub[j]].name,
+                ids[lead],
+                int(lo),
+                int(mid),
+                int(hi),
+                probabilities.get(ids[lead], ""),
+                int(j == lead or wins[lead] >= 0.2),
+                *[probabilities.get(p, "") for p in FOCUS],
+            ]
+        )
 
 
 def accepted_draws(data, label):
@@ -68,8 +85,9 @@ def reviewed_mentions(data, places):
     # explicitly lists these stalls as still to try in its introduction.
     untried = {"p001", "p005", "p010", "p011", "p012", "p014"}
     indices = [i for i, place in enumerate(places) if place.id in untried]
-    mask = ((data.pair_outlet == data.outlets.index("Daniel Food Diary"))
-            & np.isin(data.pair_place, indices))
+    mask = (data.pair_outlet == data.outlets.index("Daniel Food Diary")) & np.isin(
+        data.pair_place, indices
+    )
     named = data.pair_named.copy()
     named[mask] = 0
     return replace(data, pair_named=named)
@@ -80,7 +98,9 @@ def write_comparisons(writer, data, meta, label, order_groups):
     observed = np.array([dish_prices(data, i)[1] for i in sub])
     q = accepted_draws(data, label)
     summarise(writer, label, "common basket", q["value"][:, sub], sub, meta)
-    summarise(writer, label, "own menu median", 10 * q["pct"][:, sub] / observed, sub, meta)
+    summarise(
+        writer, label, "own menu median", 10 * q["pct"][:, sub] / observed, sub, meta
+    )
     for group, rows in order_groups.items():
         subset, prices = orders(meta, rows)
         values = 10 * q["pct"][:, subset] / prices
@@ -90,9 +110,16 @@ def write_comparisons(writer, data, meta, label, order_groups):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
-    mode.add_argument("--matched", action="store_true", help="audit portion choices and incidental guide mentions")
-    mode.add_argument("--all-evidence", action="store_true",
-                      help="also remove each publication's menu observations and article age evidence")
+    mode.add_argument(
+        "--matched",
+        action="store_true",
+        help="audit portion choices and incidental guide mentions",
+    )
+    mode.add_argument(
+        "--all-evidence",
+        action="store_true",
+        help="also remove each publication's menu observations and article age evidence",
+    )
     args = parser.parse_args()
     data, meta = assemble(write_watch=False)
     groups = defaultdict(list)
@@ -116,13 +143,28 @@ def main():
         pending = Path(tmp) / out.name
         with pending.open("w", newline="") as f:
             writer = csv.writer(f, delimiter="\t", lineterminator="\n")
-            writer.writerow(["omitted_backing_source", "prices", "field", "id", "name", "leader",
-                             "rank10", "rank50", "rank90", "p_beat_leader", "in_leading_group",
-                             *["p_beat_" + p for p in FOCUS]])
+            writer.writerow(
+                [
+                    "omitted_backing_source",
+                    "prices",
+                    "field",
+                    "id",
+                    "name",
+                    "leader",
+                    "rank10",
+                    "rank50",
+                    "rank90",
+                    "p_beat_leader",
+                    "in_leading_group",
+                    *["p_beat_" + p for p in FOCUS],
+                ]
+            )
             for label in labels:
                 sample = data
                 if args.all_evidence:
-                    sample, _ = assemble(omit_menu_and_age_from=label, write_watch=False)
+                    sample, _ = assemble(
+                        omit_menu_and_age_from=label, write_watch=False
+                    )
                 if label == "a037 untried stalls":
                     sample = reviewed_mentions(sample, meta["places"])
                 elif label != "none":

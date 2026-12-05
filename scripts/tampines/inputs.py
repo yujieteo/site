@@ -2,6 +2,7 @@
 
 Every exclusion is a rule here, counted in the filter report written next to the outputs.
 """
+
 from __future__ import annotations
 
 import csv
@@ -53,7 +54,11 @@ def read(name: str) -> list[dict[str, str]]:
     if not path.exists():
         return []
     with path.open(newline="") as f:
-        return [row for row in csv.DictReader(f, delimiter="\t") if not (row.get(next(iter(row)), "") or "").startswith("#")]
+        return [
+            row
+            for row in csv.DictReader(f, delimiter="\t")
+            if not (row.get(next(iter(row)), "") or "").startswith("#")
+        ]
 
 
 @dataclass
@@ -75,7 +80,22 @@ class Place:
 def places() -> list[Place]:
     out = []
     for r in read("places.tsv"):
-        out.append(Place(r["id"], r["name"], r["kind"], r["cuisine"], r["venue"], r["place"], r["unit"], r["status"], float(r["typical_sgd"]), int(r["shared"]), r["form"], int(r["bib_2026"])))
+        out.append(
+            Place(
+                r["id"],
+                r["name"],
+                r["kind"],
+                r["cuisine"],
+                r["venue"],
+                r["place"],
+                r["unit"],
+                r["status"],
+                float(r["typical_sgd"]),
+                int(r["shared"]),
+                r["form"],
+                int(r["bib_2026"]),
+            )
+        )
     return out
 
 
@@ -93,10 +113,16 @@ def cpi() -> tuple[dict[tuple[str, str], float], str]:
 
 
 def gst_fixes() -> dict[tuple[str, str, str], float]:
-    return {(r["place_name"], r["dish"], r["date"]): float(r["corrected_price"]) for r in read("gst2023.tsv") if r["mark"] in ("++", "+")}
+    return {
+        (r["place_name"], r["dish"], r["date"]): float(r["corrected_price"])
+        for r in read("gst2023.tsv")
+        if r["mark"] in ("++", "+")
+    }
 
 
-def items(report: Counter, omit_domains: Set[str] = frozenset()) -> list[tuple[int, int, float, str, str, float]]:
+def items(
+    report: Counter, omit_domains: Set[str] = frozenset()
+) -> list[tuple[int, int, float, str, str, float]]:
     """(place index, type index, log deflated price, dish, date, deflated price) for every compared row that passes."""
     table, latest = cpi()
     fixes = gst_fixes()
@@ -105,7 +131,10 @@ def items(report: Counter, omit_domains: Set[str] = frozenset()) -> list[tuple[i
         report["rows set aside on the page (other)"] += len(x.get("other") or [])
         for dish, price, stamp, url in x["items"]:
             report["compared rows read"] += 1
-            if omit_domains and urlsplit(url).hostname.removeprefix("www.") in omit_domains:
+            if (
+                omit_domains
+                and urlsplit(url).hostname.removeprefix("www.") in omit_domains
+            ):
                 report["dropped: held-out publication"] += 1
                 continue
             if stamp == "" or stamp < "2023":
@@ -131,7 +160,16 @@ def items(report: Counter, omit_domains: Set[str] = frozenset()) -> list[tuple[i
                 report["dropped: no CPI for month"] += 1
                 continue
             real = price * table[(series, latest)] / base
-            out.append((p, TYPES.index(dish_type(dish, x["cu"])), float(np.log(real)), dish, stamp, real))
+            out.append(
+                (
+                    p,
+                    TYPES.index(dish_type(dish, x["cu"])),
+                    float(np.log(real)),
+                    dish,
+                    stamp,
+                    real,
+                )
+            )
             report["rows used"] += 1
     return out
 
@@ -139,7 +177,11 @@ def items(report: Counter, omit_domains: Set[str] = frozenset()) -> list[tuple[i
 def scope_filter(scope: str):
     if scope.startswith("single="):
         return None
-    rules = [] if scope in ("", "all") else [part.split("=", 1) for part in scope.split(";")]
+    rules = (
+        []
+        if scope in ("", "all")
+        else [part.split("=", 1) for part in scope.split(";")]
+    )
 
     def keep(pl: Place) -> bool:
         for key, value in rules:
@@ -154,7 +196,9 @@ def scope_filter(scope: str):
     return keep
 
 
-def guide_pairs(pls: list[Place], report: Counter) -> tuple[list[str], list[tuple[int, int, int]], dict]:
+def guide_pairs(
+    pls: list[Place], report: Counter
+) -> tuple[list[str], list[tuple[int, int, int]], dict]:
     articles = read("articles.tsv")
     named = defaultdict(set)
     for m in read("mentions.tsv"):
@@ -174,16 +218,26 @@ def guide_pairs(pls: list[Place], report: Counter) -> tuple[list[str], list[tupl
         report["articles modelled"] += 1
         inside = {i for i, pl in enumerate(pls) if keep(pl)}
         found = {index[pid] for pid in named[a["article_id"]] if pid in index}
-        report["mentions outside the stated scope (treated as in scope)"] += len(found - inside)
+        report["mentions outside the stated scope (treated as in scope)"] += len(
+            found - inside
+        )
         scope[a["outlet"]] |= inside | found
         hit[a["outlet"]] |= found
     outlets = sorted(o for o in scope if scope[o])
-    pairs = [(p, g, int(p in hit[o])) for g, o in enumerate(outlets) for p in sorted(scope[o])]
+    pairs = [
+        (p, g, int(p in hit[o]))
+        for g, o in enumerate(outlets)
+        for p in sorted(scope[o])
+    ]
     # Michelin: one item, all places, the 2026 list.
     lists = {r["year"]: r for r in read("michelin_lists.tsv")}
     meta = {"michelin_2026_checked": lists.get("2026", {}).get("checked") == "1"}
     if meta["michelin_2026_checked"]:
-        listed = {r["place_id"] for r in read("michelin.tsv") if r["year"] == "2026" and r["distinction"] in ("bib", "star")}
+        listed = {
+            r["place_id"]
+            for r in read("michelin.tsv")
+            if r["year"] == "2026" and r["distinction"] in ("bib", "star")
+        }
         g = len(outlets)
         outlets.append("Michelin")
         pairs += [(i, g, int(pl.id in listed)) for i, pl in enumerate(pls)]
@@ -200,13 +254,19 @@ def years_since(day: str) -> float | None:
     return max((FIT_DAY - start).days / 365.25, 0.25)
 
 
-GENERIC = set("pte ltd llp limited co company restaurant restaurants kitchen cafe café food foods house eating enterprise enterprises trading the and of tampines sg singapore group holdings management f&b fnb seafood western thai indian express bakery creamery coffee shop stall delights concept concepts".split())
+GENERIC = set(
+    "pte ltd llp limited co company restaurant restaurants kitchen cafe café food foods house eating enterprise enterprises trading the and of tampines sg singapore group holdings management f&b fnb seafood western thai indian express bakery creamery coffee shop stall delights concept concepts".split()
+)
 
 
 def tokens(name: str) -> set[str]:
     words = re.findall(r"[a-z0-9']+", name.lower().replace("&", " "))
     clean = {w.strip("'") for w in words}
-    return {w[:-1] if w.endswith("s") and len(w) > 3 else w for w in clean if len(w) > 1 and w not in GENERIC}
+    return {
+        w[:-1] if w.endswith("s") and len(w) > 3 else w
+        for w in clean
+        if len(w) > 1 and w not in GENERIC
+    }
 
 
 def same_name(a: str, b: str) -> bool:
@@ -215,7 +275,9 @@ def same_name(a: str, b: str) -> bool:
     return bool(ta) and bool(tb) and (ta <= tb or tb <= ta)
 
 
-def acra_matches(pls: list[Place], report: Counter | None = None) -> dict[str, list[dict[str, str]]]:
+def acra_matches(
+    pls: list[Place], report: Counter | None = None
+) -> dict[str, list[dict[str, str]]]:
     """Valid ACRA matches under the tightened rule (see the 15 November deviation in prereg.md):
     same postal code (from the collection), a food and beverage SSIC (56xxx), and the same name
     by distinctive words. Unit-only matches do not count. Ceased entities stay: an earlier
@@ -237,7 +299,9 @@ def acra_matches(pls: list[Place], report: Counter | None = None) -> dict[str, l
     return out
 
 
-def survival(pls: list[Place], report: Counter, omit_outlet: str | None = None) -> tuple[list[tuple[int, float]], list[tuple[int, float]], np.ndarray]:
+def survival(
+    pls: list[Place], report: Counter, omit_outlet: str | None = None
+) -> tuple[list[tuple[int, float]], list[tuple[int, float]], np.ndarray]:
     acra = acra_matches(pls, report)
     floors: dict[str, list[float]] = defaultdict(list)
     for r in read("osm.tsv"):
@@ -246,7 +310,11 @@ def survival(pls: list[Place], report: Counter, omit_outlet: str | None = None) 
         y = years_since(r.get("first_version", "")[:10])
         if y:
             floors[r["place_id"]].append(y)
-    published = {a["article_id"]: a["published"] for a in read("articles.tsv") if a["outlet"] != omit_outlet}
+    published = {
+        a["article_id"]: a["published"]
+        for a in read("articles.tsv")
+        if a["outlet"] != omit_outlet
+    }
     for m in read("mentions.tsv"):
         y = years_since(published.get(m["article_id"], ""))
         if y:
@@ -260,11 +328,15 @@ def survival(pls: list[Place], report: Counter, omit_outlet: str | None = None) 
         if pl.status == "closed":
             report["survival: closed before the study, left out"] += 1
             continue
-        ages = [y for r in acra.get(pl.id, []) if (y := years_since(r["registration_date"]))]
+        ages = [
+            y for r in acra.get(pl.id, []) if (y := years_since(r["registration_date"]))
+        ]
         floor = max(floors[pl.id], default=0.0)
         if ages and max(ages) < floor:
             # A dated guide shows the place before its earliest registration: a re-registration.
-            report[f"survival: ACRA date later than a guide, kept as a lower bound ({pl.kind})"] += 1
+            report[
+                f"survival: ACRA date later than a guide, kept as a lower bound ({pl.kind})"
+            ] += 1
             ages = []
         if ages:
             y = max(ages)
@@ -287,8 +359,19 @@ def write_acra_watch(pls: list[Place]) -> None:
     for pid, ms in sorted(acra_matches(pls).items()):
         live = [r for r in ms if r["status"].startswith("Live")]
         if live:
-            best = max(live, key=lambda r: (float(r["name_score"] or 0), r["registration_date"]))
-            rows.append([pid, best["uen"], best["entity_name"], best["status"], best["registration_date"]])
+            best = max(
+                live,
+                key=lambda r: (float(r["name_score"] or 0), r["registration_date"]),
+            )
+            rows.append(
+                [
+                    pid,
+                    best["uen"],
+                    best["entity_name"],
+                    best["status"],
+                    best["registration_date"],
+                ]
+            )
     out = ROOT / "research/tampines/derived/acra_watch.tsv"
     out.parent.mkdir(parents=True, exist_ok=True)
     with out.open("w", newline="") as f:
@@ -297,11 +380,16 @@ def write_acra_watch(pls: list[Place]) -> None:
         w.writerows(rows)
 
 
-def assemble(*, omit_menu_and_age_from: str | None = None, write_watch: bool = True) -> tuple[Inputs, dict]:
+def assemble(
+    *, omit_menu_and_age_from: str | None = None, write_watch: bool = True
+) -> tuple[Inputs, dict]:
     report: Counter = Counter()
     pls = places()
-    domains = {urlsplit(a["url"]).hostname.removeprefix("www.") for a in read("articles.tsv")
-               if a["outlet"] == omit_menu_and_age_from}
+    domains = {
+        urlsplit(a["url"]).hostname.removeprefix("www.")
+        for a in read("articles.tsv")
+        if a["outlet"] == omit_menu_and_age_from
+    }
     rows = items(report, domains)
     outlets, pairs, meta = guide_pairs(pls, report)
     exact, cens, age_now = survival(pls, report, omit_menu_and_age_from)
@@ -313,14 +401,30 @@ def assemble(*, omit_menu_and_age_from: str | None = None, write_watch: bool = T
         return np.array([r[j] for r in seq], dtype=dtype)
 
     data = Inputs(
-        n_places=len(pls), kind=kind, outlets=outlets,
-        pair_place=col(pairs, 0, int), pair_outlet=col(pairs, 1, int), pair_named=col(pairs, 2, int),
-        surv_place=col(exact, 0, int), surv_log=col(exact, 1, float),
-        cens_place=col(cens, 0, int), cens_log=col(cens, 1, float),
-        item_place=col(rows, 0, int), item_type=col(rows, 1, int), item_log=col(rows, 2, float),
+        n_places=len(pls),
+        kind=kind,
+        outlets=outlets,
+        pair_place=col(pairs, 0, int),
+        pair_outlet=col(pairs, 1, int),
+        pair_named=col(pairs, 2, int),
+        surv_place=col(exact, 0, int),
+        surv_log=col(exact, 1, float),
+        cens_place=col(cens, 0, int),
+        cens_log=col(cens, 1, float),
+        item_place=col(rows, 0, int),
+        item_type=col(rows, 1, int),
+        item_log=col(rows, 2, float),
         types=list(TYPES),
     )
-    meta.update({"places": pls, "rows": rows, "report": report, "age_now": age_now, "cpi_month": cpi()[1]})
+    meta.update(
+        {
+            "places": pls,
+            "rows": rows,
+            "report": report,
+            "age_now": age_now,
+            "cpi_month": cpi()[1],
+        }
+    )
     return data, meta
 
 
@@ -328,5 +432,21 @@ if __name__ == "__main__":
     data, meta = assemble()
     for key, value in sorted(meta["report"].items()):
         print(f"{value:5d}  {key}")
-    print("outlets", data.outlets, "pairs", len(data.pair_named), "named", int(data.pair_named.sum()) if len(data.pair_named) else 0)
-    print("CPI month", meta["cpi_month"], "items", len(data.item_log), "exact ages", len(data.surv_log), "floors", len(data.cens_log))
+    print(
+        "outlets",
+        data.outlets,
+        "pairs",
+        len(data.pair_named),
+        "named",
+        int(data.pair_named.sum()) if len(data.pair_named) else 0,
+    )
+    print(
+        "CPI month",
+        meta["cpi_month"],
+        "items",
+        len(data.item_log),
+        "exact ages",
+        len(data.surv_log),
+        "floors",
+        len(data.cens_log),
+    )

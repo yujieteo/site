@@ -4,6 +4,7 @@ Writes $SGFOOD_CACHE/urls/OUTLET.tsv with columns url and lastmod. Run:
 
     python3 scripts/singapore-food/sitemaps.py [outlet ...]
 """
+
 import re
 import sys
 
@@ -13,12 +14,21 @@ from web import CACHE, fetch
 OUTLETS = {
     "eatbook": ("https://eatbook.sg/sitemap_index.xml", r"post-sitemap"),
     "sethlui": ("https://sethlui.com/sitemap_index.xml", r"post-sitemap"),
-    "danielfooddiary": ("https://danielfooddiary.com/sitemap.xml", r"sitemap-pt-post|post-sitemap"),
+    "danielfooddiary": (
+        "https://danielfooddiary.com/sitemap.xml",
+        r"sitemap-pt-post|post-sitemap",
+    ),
     "hungrygowhere": ("https://hungrygowhere.com/sitemap_index.xml", r"post-sitemap"),
-    "ieatishootipost": ("https://ieatishootipost.sg/sitemap_index.xml", r"post-sitemap"),
+    "ieatishootipost": (
+        "https://ieatishootipost.sg/sitemap_index.xml",
+        r"post-sitemap",
+    ),
     "misstamchiak": ("https://www.misstamchiak.com/sitemap-index.xml", r"."),
     "ladyironchef": ("https://www.ladyironchef.com/sitemap.xml", r"."),
-    "thesmartlocal": ("https://thesmartlocal.com/sitemap_index.xml", r"post-sitemap|read-sitemap"),
+    "thesmartlocal": (
+        "https://thesmartlocal.com/sitemap_index.xml",
+        r"post-sitemap|read-sitemap",
+    ),
 }
 
 LOC = re.compile(r"<url>(.*?)</url>|<sitemap>(.*?)</sitemap>", re.S)
@@ -28,12 +38,16 @@ def entries(xml: str) -> tuple[list[tuple[str, str]], list[str]]:
     urls, maps = [], []
     for m in LOC.finditer(xml):
         block = m[1] or m[2]
-        loc = re.search(r"<loc>\s*(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?\s*</loc>", block, re.S)
+        loc = re.search(
+            r"<loc>\s*(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?\s*</loc>", block, re.S
+        )
         mod = re.search(r"<lastmod>\s*(.*?)\s*</lastmod>", block, re.S)
         if not loc:
             continue
         if m[1] is not None:
-            urls.append((loc[1].strip().replace("&amp;", "&"), mod[1][:10] if mod else ""))
+            urls.append(
+                (loc[1].strip().replace("&amp;", "&"), mod[1][:10] if mod else "")
+            )
         else:
             maps.append(loc[1].strip().replace("&amp;", "&"))
     return urls, maps

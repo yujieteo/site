@@ -1,4 +1,5 @@
 """Fetch pages with a disk cache outside the repository and at most one request a second per host."""
+
 import hashlib
 import json
 import os
@@ -32,7 +33,9 @@ def fetch(url: str, offline: bool = False) -> tuple[str, dict]:
     key = path_of(url)
     meta = key.with_suffix(".json")
     if key.exists():
-        return key.read_text(errors="replace"), json.loads(meta.read_text()) if meta.exists() else {"status": 200}
+        return key.read_text(errors="replace"), json.loads(
+            meta.read_text()
+        ) if meta.exists() else {"status": 200}
     if offline:
         return "", {"status": 0}
     host = urllib.parse.urlsplit(url).netloc
@@ -46,8 +49,22 @@ def fetch(url: str, offline: bool = False) -> tuple[str, dict]:
         # curl, not urllib: some of these hosts refuse Python's TLS handshake.
         try:
             run = subprocess.run(
-                ["curl", "-sL", "--compressed", "-m", "60", "-A", UA, "-H", "Accept-Language: en-SG,en;q=0.9", "-w", "\n%{http_code} %{url_effective}", url],
-                capture_output=True, timeout=90,
+                [
+                    "curl",
+                    "-sL",
+                    "--compressed",
+                    "-m",
+                    "60",
+                    "-A",
+                    UA,
+                    "-H",
+                    "Accept-Language: en-SG,en;q=0.9",
+                    "-w",
+                    "\n%{http_code} %{url_effective}",
+                    url,
+                ],
+                capture_output=True,
+                timeout=90,
             )
             body, _, tail = run.stdout.rpartition(b"\n")
             code, _, final = tail.decode().partition(" ")

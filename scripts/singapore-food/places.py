@@ -10,6 +10,7 @@ map files in $SGFOOD_CACHE/geo (geo.py fetches them). Writes research/singapore-
 
 Run:  python3 scripts/singapore-food/places.py
 """
+
 from __future__ import annotations
 
 import csv
@@ -28,56 +29,153 @@ ROOT = Path(__file__).resolve().parents[2]
 RAW = ROOT / "research/singapore-food/raw"
 WINDOW = "2023-01-01"
 NAMES = {
-    "eatbook": "Eatbook", "sethlui": "Seth Lui", "danielfooddiary": "Daniel Food Diary", "ieatishootipost": "ieatishootipost",
-    "thesmartlocal": "TheSmartLocal", "honeycombers": "Honeycombers", "misstamchiak": "Miss Tam Chiak", "hungrygowhere": "HungryGoWhere",
+    "eatbook": "Eatbook",
+    "sethlui": "Seth Lui",
+    "danielfooddiary": "Daniel Food Diary",
+    "ieatishootipost": "ieatishootipost",
+    "thesmartlocal": "TheSmartLocal",
+    "honeycombers": "Honeycombers",
+    "misstamchiak": "Miss Tam Chiak",
+    "hungrygowhere": "HungryGoWhere",
 }
 # An outlet whose "modified" dates come from a mass edit: only the published date counts (see prereg Deviations).
 MASS_EDIT_SHARE = 0.25
 
 SPONSORED_CLASS = re.compile(r"advertorial|category-chope$|sponsored")
-NEWS_CLASS = re.compile(r"^category-(?:news|new-openings|deals|recipes|feature-new-hot|feature-recipe|feature-product|quizzes)$|^group-recipe$")
+NEWS_CLASS = re.compile(
+    r"^category-(?:news|new-openings|deals|recipes|feature-new-hot|feature-recipe|feature-product|quizzes)$|^group-recipe$"
+)
 HAWKER_CLASS = re.compile(r"hawker|coffee-?shop|street-food|zi-char|kopitiam")
-CAFE_CLASS = re.compile(r"cafe|dessert|bakery|bubble-tea|confectionary|ice-cream|coffee$|-tea$")
-REST_CLASS = re.compile(r"restaurant|casual-dining|fine-dining|buffet|omakase|bar$|nightlife")
-FAST = re.compile(r"^(?:mcdonald'?s|kfc|burger king|subway|jollibee|mos burger|texas chicken|popeyes|wingstop|pizza hut|domino'?s|long john silver'?s|a&w|shake shack|five guys|4 ?fingers|carl'?s jr|wendy'?s|taco bell|marrybrown|chick-fil-a|guzman y gomez|wok hey|stuff'?d|old chang kee|yoshinoya|sukiya)\b", re.I)
-HAWKER_WORD = re.compile(r"\b(?:food centre|food center|hawker|market|kopitiam|coffee ?shop|coffeeshop|food ?court|eating house|koufu|foodfare|food republic|kimly|broadway|canteen|food village|food hub|foodhub|makansutra|timbre\+)\b", re.I)
-REST_WORD = re.compile(r"\b(?:restaurant|ristorante|bistro|bar|grill|izakaya|omakase|steakhouse|dining|brasserie|trattoria|osteria|pub|tavern|kappo|sushi|yakiniku|teppanyaki|hotpot|hot pot|steamboat|buffet|lounge)\b", re.I)
-HAWKER_DISH = re.compile(r"\b(?:chicken rice|duck rice|noodles?|mee|kway teow|kway chap|bee hoon|prata|nasi lemak|nasi padang|porridge|fish ?ball|wan ?t[oa]n|satay|rojak|popiah|carrot cake|lor mee|laksa|bak kut teh|yong tau foo|western food|economic|cai fan|fish soup|chwee kueh|hokkien|roasted? (?:meat|delight)|char siew|claypot rice|ban mian|mee hoon kueh|thunder tea|fried kway|oyster omelette|goreng pisang|you tiao|tau huay|soya bean)\b", re.I)
+CAFE_CLASS = re.compile(
+    r"cafe|dessert|bakery|bubble-tea|confectionary|ice-cream|coffee$|-tea$"
+)
+REST_CLASS = re.compile(
+    r"restaurant|casual-dining|fine-dining|buffet|omakase|bar$|nightlife"
+)
+FAST = re.compile(
+    r"^(?:mcdonald'?s|kfc|burger king|subway|jollibee|mos burger|texas chicken|popeyes|wingstop|pizza hut|domino'?s|long john silver'?s|a&w|shake shack|five guys|4 ?fingers|carl'?s jr|wendy'?s|taco bell|marrybrown|chick-fil-a|guzman y gomez|wok hey|stuff'?d|old chang kee|yoshinoya|sukiya)\b",
+    re.I,
+)
+HAWKER_WORD = re.compile(
+    r"\b(?:food centre|food center|hawker|market|kopitiam|coffee ?shop|coffeeshop|food ?court|eating house|koufu|foodfare|food republic|kimly|broadway|canteen|food village|food hub|foodhub|makansutra|timbre\+)\b",
+    re.I,
+)
+REST_WORD = re.compile(
+    r"\b(?:restaurant|ristorante|bistro|bar|grill|izakaya|omakase|steakhouse|dining|brasserie|trattoria|osteria|pub|tavern|kappo|sushi|yakiniku|teppanyaki|hotpot|hot pot|steamboat|buffet|lounge)\b",
+    re.I,
+)
+HAWKER_DISH = re.compile(
+    r"\b(?:chicken rice|duck rice|noodles?|mee|kway teow|kway chap|bee hoon|prata|nasi lemak|nasi padang|porridge|fish ?ball|wan ?t[oa]n|satay|rojak|popiah|carrot cake|lor mee|laksa|bak kut teh|yong tau foo|western food|economic|cai fan|fish soup|chwee kueh|hokkien|roasted? (?:meat|delight)|char siew|claypot rice|ban mian|mee hoon kueh|thunder tea|fried kway|oyster omelette|goreng pisang|you tiao|tau huay|soya bean)\b",
+    re.I,
+)
 TITLE_KIND = [
-    ("h", re.compile(r"\bhawker|food centre|\bmarket\b|kopitiam|coffee ?shop|food ?court|\bstalls?\b", re.I)),
-    ("c", re.compile(r"\bcaf[eé]s?\b|\bbaker|dessert|\bcoffee\b|gelato|ice[- ]cream", re.I)),
-    ("r", re.compile(r"\brestaurants?\b|omakase|fine dining|buffet|\bbars?\b|steakhouse", re.I)),
+    (
+        "h",
+        re.compile(
+            r"\bhawker|food centre|\bmarket\b|kopitiam|coffee ?shop|food ?court|\bstalls?\b",
+            re.I,
+        ),
+    ),
+    (
+        "c",
+        re.compile(
+            r"\bcaf[eé]s?\b|\bbaker|dessert|\bcoffee\b|gelato|ice[- ]cream", re.I
+        ),
+    ),
+    (
+        "r",
+        re.compile(
+            r"\brestaurants?\b|omakase|fine dining|buffet|\bbars?\b|steakhouse", re.I
+        ),
+    ),
 ]
-CAFE_WORD = re.compile(r"\b(?:caf[eé]|coffee|roasters?|bakery|bakehouse|bakes|patisserie|p[aâ]tisserie|gelato|ice ?cream|creamery|dessert|desserts|tea ?house|bubble tea|boulangerie|donuts?|doughnuts?|waffles?|toast|espresso|matcha)\b", re.I)
+CAFE_WORD = re.compile(
+    r"\b(?:caf[eé]|coffee|roasters?|bakery|bakehouse|bakes|patisserie|p[aâ]tisserie|gelato|ice ?cream|creamery|dessert|desserts|tea ?house|bubble tea|boulangerie|donuts?|doughnuts?|waffles?|toast|espresso|matcha)\b",
+    re.I,
+)
 
 CUISINES = [
-    ("Japanese", r"japan|sushi|ramen|izakaya|omakase|donburi|udon|soba|tonkatsu|yakiniku|tempura|unagi|gyudon|yakitori|teppan|\bdon\b|katsu"),
-    ("Korean", r"korea|kimchi|bibimbap|tteok|jjigae|\bkbbq\b|k-bbq|bingsu|seoul|jjajang|gimbap|kimbap"),
+    (
+        "Japanese",
+        r"japan|sushi|ramen|izakaya|omakase|donburi|udon|soba|tonkatsu|yakiniku|tempura|unagi|gyudon|yakitori|teppan|\bdon\b|katsu",
+    ),
+    (
+        "Korean",
+        r"korea|kimchi|bibimbap|tteok|jjigae|\bkbbq\b|k-bbq|bingsu|seoul|jjajang|gimbap|kimbap",
+    ),
     ("Thai", r"\bthai|tom ?yum|mookata|boat noodle|pad thai|bangkok|siam\b"),
     ("Vietnamese", r"vietnam|\bpho\b|banh ?mi|saigon|hanoi"),
-    ("Indian", r"india|prata|thosai|dosa|biryani|briyani|tandoor|naan|masala|curry house|murtabak|chapati"),
-    ("Malay", r"malay|nasi lemak|nasi padang|mee rebus|mee soto|lontong|satay|ayam|penyet|rendang|warong|warung|muslim|indonesia|bakso|gepuk|kampong|kampung"),
+    (
+        "Indian",
+        r"india|prata|thosai|dosa|biryani|briyani|tandoor|naan|masala|curry house|murtabak|chapati",
+    ),
+    (
+        "Malay",
+        r"malay|nasi lemak|nasi padang|mee rebus|mee soto|lontong|satay|ayam|penyet|rendang|warong|warung|muslim|indonesia|bakso|gepuk|kampong|kampung",
+    ),
     ("Italian", r"ital|pizza|pasta|trattoria|osteria|pizzeria|gelato"),
     ("Mexican", r"mexic|taco|burrito|quesadilla"),
-    ("Middle Eastern", r"middle eastern|turkish|kebab|lebanese|shawarma|mediterranean|persian"),
-    ("Dessert", r"dessert|ice ?cream|gelato|waffle|bingsu|tau huay|beancurd|chendol|ice kachang|cake shop|creamery|churros|mochi|tang yuan"),
-    ("Bakery", r"baker|bakehouse|patisserie|boulangerie|croissant|sourdough|donut|doughnut|bread|bagel|tart\b|tarts\b|puff|pastry|confection"),
+    (
+        "Middle Eastern",
+        r"middle eastern|turkish|kebab|lebanese|shawarma|mediterranean|persian",
+    ),
+    (
+        "Dessert",
+        r"dessert|ice ?cream|gelato|waffle|bingsu|tau huay|beancurd|chendol|ice kachang|cake shop|creamery|churros|mochi|tang yuan",
+    ),
+    (
+        "Bakery",
+        r"baker|bakehouse|patisserie|boulangerie|croissant|sourdough|donut|doughnut|bread|bagel|tart\b|tarts\b|puff|pastry|confection",
+    ),
     ("Coffee", r"coffee|espresso|roaster|kopi\b"),
-    ("Drinks", r"bubble tea|\bbbt\b|milk tea|juice|\btea\b|bar\b|brewery|cocktail|wine"),
+    (
+        "Drinks",
+        r"bubble tea|\bbbt\b|milk tea|juice|\btea\b|bar\b|brewery|cocktail|wine",
+    ),
     ("Seafood", r"seafood|crab|fish head|oyster|lobster|zi char|tze char|cze char"),
-    ("Western", r"western|burger|steak|grill|bistro|brunch|american|french|british|fish (?:and|&|n) chips|chop|european|spanish|german|sandwich|deli\b|smokehouse|bbq"),
-    ("Local", r"bak chor mee|minced (?:meat|pork) noodle|laksa|hokkien mee|char kway teow|carrot cake|kolo mee|wan ?ton|chicken rice|kway chap|lor mee|prawn (?:noodle|mee)|fish ?ball|mee pok|rojak|popiah|chwee kueh|yong tau foo|nasi|economic|cai fan|kaya|nanyang|hainanese|peranakan|nyonya|singapore"),
-    ("Chinese", r"chinese|dim sum|porridge|congee|teochew|cantonese|hokkien|sichuan|szechuan|mala|hot ?pot|steamboat|la mian|lamian|xiao long bao|dumpling|roast(?:ed)? (?:meat|duck)|duck rice|bak kut teh|hong kong|taiwan|shanghai|claypot|ban mian|noodle|fried rice|bao\b|pau\b|soup|herbal"),
+    (
+        "Western",
+        r"western|burger|steak|grill|bistro|brunch|american|french|british|fish (?:and|&|n) chips|chop|european|spanish|german|sandwich|deli\b|smokehouse|bbq",
+    ),
+    (
+        "Local",
+        r"bak chor mee|minced (?:meat|pork) noodle|laksa|hokkien mee|char kway teow|carrot cake|kolo mee|wan ?ton|chicken rice|kway chap|lor mee|prawn (?:noodle|mee)|fish ?ball|mee pok|rojak|popiah|chwee kueh|yong tau foo|nasi|economic|cai fan|kaya|nanyang|hainanese|peranakan|nyonya|singapore",
+    ),
+    (
+        "Chinese",
+        r"chinese|dim sum|porridge|congee|teochew|cantonese|hokkien|sichuan|szechuan|mala|hot ?pot|steamboat|la mian|lamian|xiao long bao|dumpling|roast(?:ed)? (?:meat|duck)|duck rice|bak kut teh|hong kong|taiwan|shanghai|claypot|ban mian|noodle|fried rice|bao\b|pau\b|soup|herbal",
+    ),
 ]
 CUISINE_RE = [(c, re.compile(p, re.I)) for c, p in CUISINES]
 CLASS_CUISINE = [
-    ("Japanese", "japan"), ("Korean", "korea"), ("Thai", "thai"), ("Vietnamese", "vietnam"), ("Indian", "india"), ("Malay", "malay"), ("Malay", "indonesia"),
-    ("Italian", "ital"), ("Mexican", "mexic"), ("Western", "western"), ("Western", "european"), ("Chinese", "chinese"), ("Chinese", "cantonese"), ("Chinese", "teochew"),
-    ("Chinese", "taiwan"), ("Chinese", "hong-kong"), ("Local", "singaporean"), ("Local", "singapore-food"), ("Dessert", "dessert"), ("Bakery", "bakery"),
-    ("Bakery", "confection"), ("Drinks", "bubble-tea"), ("Fusion", "fusion"),
+    ("Japanese", "japan"),
+    ("Korean", "korea"),
+    ("Thai", "thai"),
+    ("Vietnamese", "vietnam"),
+    ("Indian", "india"),
+    ("Malay", "malay"),
+    ("Malay", "indonesia"),
+    ("Italian", "ital"),
+    ("Mexican", "mexic"),
+    ("Western", "western"),
+    ("Western", "european"),
+    ("Chinese", "chinese"),
+    ("Chinese", "cantonese"),
+    ("Chinese", "teochew"),
+    ("Chinese", "taiwan"),
+    ("Chinese", "hong-kong"),
+    ("Local", "singaporean"),
+    ("Local", "singapore-food"),
+    ("Dessert", "dessert"),
+    ("Bakery", "bakery"),
+    ("Bakery", "confection"),
+    ("Drinks", "bubble-tea"),
+    ("Fusion", "fusion"),
 ]
 
-GENERIC = set("the restaurant restaurants cafe coffee stall kitchen singapore sg pte ltd bar bistro eating house food foods co and by at outlet original famous traditional authentic delights delight shop store express cuisine of a".split())
+GENERIC = set(
+    "the restaurant restaurants cafe coffee stall kitchen singapore sg pte ltd bar bistro eating house food foods co and by at outlet original famous traditional authentic delights delight shop store express cuisine of a".split()
+)
 
 
 def norm(s: str) -> str:
@@ -97,7 +195,9 @@ def same_name(a: str, b: str) -> bool:
         return norm(a) == norm(b)
     if "".join(ta) == "".join(tb):
         return True
-    small, big = (set(ta), set(tb)) if len(set(ta)) <= len(set(tb)) else (set(tb), set(ta))
+    small, big = (
+        (set(ta), set(tb)) if len(set(ta)) <= len(set(tb)) else (set(tb), set(ta))
+    )
     if small <= big:
         return len(small) >= 2 or len(next(iter(small))) >= 6
     return False
@@ -105,13 +205,19 @@ def same_name(a: str, b: str) -> bool:
 
 # ---------------------------------------------------------------- map
 
+
 def load_geo():
     geo = CACHE / "geo"
     table: dict[str, list[tuple[float, float]]] = defaultdict(list)
     with (geo / "osm_postcodes.csv").open() as f:
         for line in f:
             parts = line.rstrip("\n").split("\t")
-            if len(parts) == 3 and re.fullmatch(r"\d{6}", parts[0]) and parts[1] and parts[2]:
+            if (
+                len(parts) == 3
+                and re.fullmatch(r"\d{6}", parts[0])
+                and parts[1]
+                and parts[2]
+            ):
                 table[parts[0]].append((float(parts[1]), float(parts[2])))
     hawker = {}
     for ft in json.load(open(geo / "hawker.geojson"))["features"]:
@@ -191,6 +297,7 @@ def metres(a: tuple[float, float], b: tuple[float, float]) -> float:
 
 # ---------------------------------------------------------------- articles
 
+
 def load_classes() -> dict[str, set[str]]:
     out = {}
     for path in (CACHE / "posts").glob("*.classes.jsonl"):
@@ -206,24 +313,66 @@ def load_articles():
     for path in sorted((CACHE / "parsed").glob("*.jsonl")):
         rows = [json.loads(line) for line in path.open()]
         # The share of articles published before the window that carry a modified date inside it.
-        full = next((q for q in (CACHE / "posts" / f"{path.stem}.titles.jsonl", CACHE / "posts" / f"{path.stem}.jsonl") if q.exists()), None)
-        dates = [(json.loads(line)["date"], json.loads(line)["modified"]) for line in full.open()] if full else []
+        full = next(
+            (
+                q
+                for q in (
+                    CACHE / "posts" / f"{path.stem}.titles.jsonl",
+                    CACHE / "posts" / f"{path.stem}.jsonl",
+                )
+                if q.exists()
+            ),
+            None,
+        )
+        dates = (
+            [
+                (json.loads(line)["date"], json.loads(line)["modified"])
+                for line in full.open()
+            ]
+            if full
+            else []
+        )
         before = [m for d, m in dates if d < WINDOW]
-        mass = bool(before) and sum(m >= WINDOW for m in before) / len(before) > MASS_EDIT_SHARE
+        mass = (
+            bool(before)
+            and sum(m >= WINDOW for m in before) / len(before) > MASS_EDIT_SHARE
+        )
         for r in rows:
             c = classes.get(r["url"], set())
             r["classes"] = c
             if r["published"] < WINDOW and mass:
                 continue
-            if r["notfood"] or (r["outlet"] == "sethlui" and c and ("section-food" not in c or ("country-singapore" not in c and any(x.startswith("country-") for x in c)))):
+            if r["notfood"] or (
+                r["outlet"] == "sethlui"
+                and c
+                and (
+                    "section-food" not in c
+                    or (
+                        "country-singapore" not in c
+                        and any(x.startswith("country-") for x in c)
+                    )
+                )
+            ):
                 continue
-            if any(re.search(r"overseas|malaysia|indonesia|thailand|hongkong|bangkok|seoul|taipei|tokyo|sydney|london|jakarta", x) for x in c if x.startswith("category-")):
+            if any(
+                re.search(
+                    r"overseas|malaysia|indonesia|thailand|hongkong|bangkok|seoul|taipei|tokyo|sydney|london|jakarta",
+                    x,
+                )
+                for x in c
+                if x.startswith("category-")
+            ):
                 continue
-            r["sponsored"] = int(r["sponsored"] or any(SPONSORED_CLASS.search(x) for x in c))
+            r["sponsored"] = int(
+                r["sponsored"] or any(SPONSORED_CLASS.search(x) for x in c)
+            )
             r["closed"] = int(r["closed"] or "tag-closed" in c)
             r["news"] = int(r["news"] or any(NEWS_CLASS.search(x) for x in c))
             arts.append(r)
-        print(f"{path.stem}: {len(rows)} parsed, {sum(1 for a in arts if a['outlet'] == path.stem)} kept{' (modified dates ignored: mass edit)' if mass else ''}", flush=True)
+        print(
+            f"{path.stem}: {len(rows)} parsed, {sum(1 for a in arts if a['outlet'] == path.stem)} kept{' (modified dates ignored: mass edit)' if mass else ''}",
+            flush=True,
+        )
     return arts
 
 
@@ -257,7 +406,9 @@ def learn_venues(arts, hawker) -> dict[str, str]:
     return out
 
 
-VENUE_GENERIC = set("food centre center hawker market and mall plaza the shopping village point square city hub building complex tower towers junction place walk hotel airport terminal galleria arcade blk block of at 1 2 3 4".split())
+VENUE_GENERIC = set(
+    "food centre center hawker market and mall plaza the shopping village point square city hub building complex tower towers junction place walk hotel airport terminal galleria arcade blk block of at 1 2 3 4".split()
+)
 
 
 def specific(name: str) -> bool:
@@ -267,12 +418,23 @@ def specific(name: str) -> bool:
     return len(words) >= 2 and len(own) >= 1 and not all(w.isdigit() for w in own)
 
 
-STREET = re.compile(r"\b(\d{1,4}[A-Z]?)\s+((?:[A-Z][A-Za-z']*\.?\s+){1,4}?(?:Road|Rd|Street|St|Avenue|Ave|Drive|Dr|Lane|Lorong|Lor|Crescent|Cres|Walk|Way|Link|Boulevard|Blvd|Quay|Terrace|Close|Rise|Place|Central|View|Green|Park|Hill|Square|Bahru|Heights|Gardens|Grove|Circle|Loop)\b\.?(?:\s+\d{1,2}[A-Z]?\b)?|(?:Lorong|Jalan|Lor|Jln)\s+(?:\d{1,2}\s+)?[A-Z][A-Za-z']*(?:\s+[A-Z][A-Za-z']*){0,2})")
-SHORT = {"rd": "road", "st": "street", "ave": "avenue", "dr": "drive", "lor": "lorong", "cres": "crescent", "blvd": "boulevard", "jln": "jalan"}
+STREET = re.compile(
+    r"\b(\d{1,4}[A-Z]?)\s+((?:[A-Z][A-Za-z']*\.?\s+){1,4}?(?:Road|Rd|Street|St|Avenue|Ave|Drive|Dr|Lane|Lorong|Lor|Crescent|Cres|Walk|Way|Link|Boulevard|Blvd|Quay|Terrace|Close|Rise|Place|Central|View|Green|Park|Hill|Square|Bahru|Heights|Gardens|Grove|Circle|Loop)\b\.?(?:\s+\d{1,2}[A-Z]?\b)?|(?:Lorong|Jalan|Lor|Jln)\s+(?:\d{1,2}\s+)?[A-Z][A-Za-z']*(?:\s+[A-Z][A-Za-z']*){0,2})"
+)
+SHORT = {
+    "rd": "road",
+    "st": "street",
+    "ave": "avenue",
+    "dr": "drive",
+    "lor": "lorong",
+    "cres": "crescent",
+    "blvd": "boulevard",
+    "jln": "jalan",
+}
 
 
 def street_key(text: str) -> str:
-    """"Blk 137 Tampines St 11" and "137 Tampines Street 11" give the same key."""
+    """ "Blk 137 Tampines St 11" and "137 Tampines Street 11" give the same key."""
     m = STREET.search(text)
     if not m:
         return ""
@@ -290,7 +452,11 @@ def learn_streets(arts) -> dict[str, str]:
                     key = street_key(ad["line"])
                     if key:
                         votes[key][ad["postal"]] += 1
-    return {k: c.most_common(1)[0][0] for k, c in votes.items() if c.most_common(1)[0][1] / sum(c.values()) >= 0.6}
+    return {
+        k: c.most_common(1)[0][0]
+        for k, c in votes.items()
+        if c.most_common(1)[0][1] / sum(c.values()) >= 0.6
+    }
 
 
 def venue_postal(text: str, venues: dict[str, str]) -> str:
@@ -305,6 +471,7 @@ def venue_postal(text: str, venues: dict[str, str]) -> str:
 
 
 # ---------------------------------------------------------------- places
+
 
 def main() -> None:
     geo = Geo()
@@ -322,17 +489,23 @@ def main() -> None:
                     report["addresses with no postal code"] += 1
                     code = venue_postal(ad.get("venue") or "", venues)
                     if code:
-                        report["addresses with no postal code, placed by the building name"] += 1
+                        report[
+                            "addresses with no postal code, placed by the building name"
+                        ] += 1
                     else:
                         code = streets.get(street_key(ad.get("venue") or ""), "")
                         if code:
-                            report["addresses with no postal code, placed by the street address"] += 1
+                            report[
+                                "addresses with no postal code, placed by the street address"
+                            ] += 1
                     if not code and ad.get("unit"):
                         if title_code is None:
                             title_code = venue_postal(a["title"], venues)
                         code = title_code
                         if code:
-                            report["addresses with no postal code, placed by the building in the title"] += 1
+                            report[
+                                "addresses with no postal code, placed by the building in the title"
+                            ] += 1
                 if not code:
                     continue
                 lat, lon, town, how = geo.find(code)
@@ -340,7 +513,20 @@ def main() -> None:
                     report["addresses with a postal code that could not be placed"] += 1
                     continue
                 report[f"addresses placed: {how}"] += 1
-                mentions.append({"a": ai, "name": it["name"], "postal": code, "unit": (ad.get("unit") or "").upper().replace(" ", ""), "lat": lat, "lon": lon, "town": town, "line": ad.get("line") or ad.get("venue") or "", "it": id(it), "prices": it["prices"]})
+                mentions.append(
+                    {
+                        "a": ai,
+                        "name": it["name"],
+                        "postal": code,
+                        "unit": (ad.get("unit") or "").upper().replace(" ", ""),
+                        "lat": lat,
+                        "lon": lon,
+                        "town": town,
+                        "line": ad.get("line") or ad.get("venue") or "",
+                        "it": id(it),
+                        "prices": it["prices"],
+                    }
+                )
     print(f"{len(mentions)} mentions with a place on the map", flush=True)
 
     # Union mentions of the same name at the same postal code or within 300 m.
@@ -356,24 +542,49 @@ def main() -> None:
     for i, m in enumerate(mentions):
         grid[(int(m["lat"] / 0.003), int(m["lon"] / 0.003))].append(i)
     for (gy, gx), cell in grid.items():
-        near = [j for dy in (-1, 0, 1) for dx in (-1, 0, 1) for j in grid.get((gy + dy, gx + dx), [])]
+        near = [
+            j
+            for dy in (-1, 0, 1)
+            for dx in (-1, 0, 1)
+            for j in grid.get((gy + dy, gx + dx), [])
+        ]
         byname: dict[str, list[int]] = defaultdict(list)
         for j in near:
             for t in set(tokens(mentions[j]["name"])) or {norm(mentions[j]["name"])}:
                 byname[t].append(j)
         for i in cell:
             mi = mentions[i]
-            cands = {j for t in (set(tokens(mi["name"])) or {norm(mi["name"])}) for j in byname.get(t, []) if j > i}
+            cands = {
+                j
+                for t in (set(tokens(mi["name"])) or {norm(mi["name"])})
+                for j in byname.get(t, [])
+                if j > i
+            }
             # squashed spellings ("Raja Rani" and "Rajarani") share no word: compare them directly at the same postal code
-            for j in cands | {j for j in near if j > i and mentions[j]["postal"] == mi["postal"] and "".join(tokens(mentions[j]["name"])) == "".join(tokens(mi["name"]))}:
+            for j in cands | {
+                j
+                for j in near
+                if j > i
+                and mentions[j]["postal"] == mi["postal"]
+                and "".join(tokens(mentions[j]["name"])) == "".join(tokens(mi["name"]))
+            }:
                 mj = mentions[j]
                 if find(i) == find(j):
                     continue
-                if mj["postal"] != mi["postal"] and metres((mi["lat"], mi["lon"]), (mj["lat"], mj["lon"])) > 300:
+                if (
+                    mj["postal"] != mi["postal"]
+                    and metres((mi["lat"], mi["lon"]), (mj["lat"], mj["lon"])) > 300
+                ):
                     continue
                 if not same_name(mi["name"], mj["name"]):
                     continue
-                if mi["unit"] and mj["unit"] and mi["unit"] != mj["unit"] and norm(mi["name"]) != norm(mj["name"]) and "".join(tokens(mi["name"])) != "".join(tokens(mj["name"])):
+                if (
+                    mi["unit"]
+                    and mj["unit"]
+                    and mi["unit"] != mj["unit"]
+                    and norm(mi["name"]) != norm(mj["name"])
+                    and "".join(tokens(mi["name"])) != "".join(tokens(mj["name"]))
+                ):
                     continue
                 parent[find(j)] = find(i)
     groups: dict[int, list[int]] = defaultdict(list)
@@ -385,7 +596,17 @@ def main() -> None:
         ms = [mentions[i] for i in members]
         name = Counter(m["name"] for m in ms).most_common(1)[0][0]
         postal = Counter(m["postal"] for m in ms).most_common(1)[0][0]
-        unit = next(iter([u for u, _ in Counter(m["unit"] for m in ms if m["unit"] and m["postal"] == postal).most_common(1)]), "")
+        unit = next(
+            iter(
+                [
+                    u
+                    for u, _ in Counter(
+                        m["unit"] for m in ms if m["unit"] and m["postal"] == postal
+                    ).most_common(1)
+                ]
+            ),
+            "",
+        )
         lat, lon, town, how = geo.find(postal)
         a_idx = sorted({m["a"] for m in ms})
         # kind and cuisine by votes
@@ -408,9 +629,12 @@ def main() -> None:
             cl = " ".join(sorted(a["classes"]))
             title = a["title"]
             if single:
-                if HAWKER_CLASS.search(cl): kind["h"] += 3
-                if CAFE_CLASS.search(cl): kind["c"] += 2
-                if REST_CLASS.search(cl): kind["r"] += 2
+                if HAWKER_CLASS.search(cl):
+                    kind["h"] += 3
+                if CAFE_CLASS.search(cl):
+                    kind["c"] += 2
+                if REST_CLASS.search(cl):
+                    kind["r"] += 2
                 for c, key in CLASS_CUISINE:
                     if key in cl:
                         cui[c] += 3
@@ -427,11 +651,32 @@ def main() -> None:
             if n:
                 cui[c] += min(n, 3)
         # Ties go to fast food, then hawker, then cafe, then restaurant. A place with no vote is a restaurant.
-        k = max("fhcr", key=lambda x: (kind[x], -"fhcr".index(x))) if max(kind.values(), default=0) > 0 else "r"
+        k = (
+            max("fhcr", key=lambda x: (kind[x], -"fhcr".index(x)))
+            if max(kind.values(), default=0) > 0
+            else "r"
+        )
         cuisine = cui.most_common(1)[0][0] if cui else ("Local" if k == "h" else "")
         dates = sorted(arts[ai]["date"] for ai in a_idx)
         closed = any(arts[ai]["closed"] and len(arts[ai]["items"]) == 1 for ai in a_idx)
-        places.append({"members": members, "name": name, "postal": postal, "unit": unit, "lat": lat, "lon": lon, "town": town, "geo": how, "kind": k, "cuisine": cuisine, "first": dates[0], "last": dates[-1], "closed": int(closed), "arts": a_idx})
+        places.append(
+            {
+                "members": members,
+                "name": name,
+                "postal": postal,
+                "unit": unit,
+                "lat": lat,
+                "lon": lon,
+                "town": town,
+                "geo": how,
+                "kind": k,
+                "cuisine": cuisine,
+                "first": dates[0],
+                "last": dates[-1],
+                "closed": int(closed),
+                "arts": a_idx,
+            }
+        )
     places.sort(key=lambda p: (p["town"], norm(p["name"]), p["postal"]))
     for n, p in enumerate(places):
         p["id"] = f"s{n:05d}"
@@ -452,22 +697,108 @@ def main() -> None:
             n_places[m["a"]] += 1
             f.write("\t".join(pair) + "\n")
     with (RAW / "articles.tsv").open("w") as f:
-        w = csv.writer(f, delimiter="\t", lineterminator="\n", quoting=csv.QUOTE_NONE, escapechar="\\")
-        w.writerow(["article_id", "outlet", "date", "published", "modified", "places", "guide", "sponsored", "news", "closed", "url", "title"])
+        w = csv.writer(
+            f,
+            delimiter="\t",
+            lineterminator="\n",
+            quoting=csv.QUOTE_NONE,
+            escapechar="\\",
+        )
+        w.writerow(
+            [
+                "article_id",
+                "outlet",
+                "date",
+                "published",
+                "modified",
+                "places",
+                "guide",
+                "sponsored",
+                "news",
+                "closed",
+                "url",
+                "title",
+            ]
+        )
         for ai in used:
             a = arts[ai]
             guide = int(n_places[ai] >= 3 and not a["sponsored"] and not a["news"])
             a["guide"] = guide
-            w.writerow([aid[ai], NAMES[a["outlet"]], a["date"], a["published"], a["modified"], n_places[ai], guide, a["sponsored"], a["news"], a["closed"], a["url"], a["title"].replace("\t", " ")])
+            w.writerow(
+                [
+                    aid[ai],
+                    NAMES[a["outlet"]],
+                    a["date"],
+                    a["published"],
+                    a["modified"],
+                    n_places[ai],
+                    guide,
+                    a["sponsored"],
+                    a["news"],
+                    a["closed"],
+                    a["url"],
+                    a["title"].replace("\t", " "),
+                ]
+            )
     with (RAW / "places.tsv").open("w") as f:
-        w = csv.writer(f, delimiter="\t", lineterminator="\n", quoting=csv.QUOTE_NONE, escapechar="\\")
-        w.writerow(["id", "name", "kind", "cuisine", "town", "postal", "unit", "lat", "lon", "geo", "closed", "first_seen", "last_seen", "articles", "guides", "outlets_naming"])
+        w = csv.writer(
+            f,
+            delimiter="\t",
+            lineterminator="\n",
+            quoting=csv.QUOTE_NONE,
+            escapechar="\\",
+        )
+        w.writerow(
+            [
+                "id",
+                "name",
+                "kind",
+                "cuisine",
+                "town",
+                "postal",
+                "unit",
+                "lat",
+                "lon",
+                "geo",
+                "closed",
+                "first_seen",
+                "last_seen",
+                "articles",
+                "guides",
+                "outlets_naming",
+            ]
+        )
         for p in places:
             g = [ai for ai in p["arts"] if arts[ai].get("guide")]
-            w.writerow([p["id"], p["name"].replace("\t", " "), p["kind"], p["cuisine"], p["town"], p["postal"], p["unit"], f"{p['lat']:.5f}", f"{p['lon']:.5f}", p["geo"], p["closed"], p["first"], p["last"], len(p["arts"]), len(g), len({arts[ai]["outlet"] for ai in g})])
+            w.writerow(
+                [
+                    p["id"],
+                    p["name"].replace("\t", " "),
+                    p["kind"],
+                    p["cuisine"],
+                    p["town"],
+                    p["postal"],
+                    p["unit"],
+                    f"{p['lat']:.5f}",
+                    f"{p['lon']:.5f}",
+                    p["geo"],
+                    p["closed"],
+                    p["first"],
+                    p["last"],
+                    len(p["arts"]),
+                    len(g),
+                    len({arts[ai]["outlet"] for ai in g}),
+                ]
+            )
     rows = 0
     with (RAW / "prices.tsv").open("w") as f:
-        w = csv.writer(f, delimiter="\t", lineterminator="\n", quoting=csv.QUOTE_NONE, escapechar="\\")
+        w = csv.writer(
+            f,
+            delimiter="\t",
+            lineterminator="\n",
+            quoting=csv.QUOTE_NONE,
+            escapechar="\\",
+        )
         w.writerow(["place_id", "dish", "sgd", "mark", "note", "date", "article_id"])
         done = set()
         for i, m in enumerate(mentions):
@@ -478,15 +809,40 @@ def main() -> None:
             if a.get("festive"):
                 continue  # festive menus and promotions are not everyday prices
             for dish, price, mark, note in m["prices"]:
-                w.writerow([place_of[i], dish.replace("\t", " "), price, mark, note.replace("\t", " "), a["published"], aid[m["a"]]])
+                w.writerow(
+                    [
+                        place_of[i],
+                        dish.replace("\t", " "),
+                        price,
+                        mark,
+                        note.replace("\t", " "),
+                        a["published"],
+                        aid[m["a"]],
+                    ]
+                )
                 rows += 1
     guides = sum(1 for ai in used if arts[ai].get("guide"))
-    print(f"{len(places)} places, {len(used)} articles ({guides} guides), {len(seen_pairs)} mentions, {rows} price rows")
+    print(
+        f"{len(places)} places, {len(used)} articles ({guides} guides), {len(seen_pairs)} mentions, {rows} price rows"
+    )
     for k, v in sorted(report.items()):
         print(f"  {k}: {v}")
-    print("  guides by outlet:", dict(Counter(NAMES[arts[ai]["outlet"]] for ai in used if arts[ai].get("guide"))))
+    print(
+        "  guides by outlet:",
+        dict(
+            Counter(NAMES[arts[ai]["outlet"]] for ai in used if arts[ai].get("guide"))
+        ),
+    )
     print("  places by kind:", dict(Counter(p["kind"] for p in places)))
-    print("  places by number of outlets naming them in a guide:", sorted(Counter(len({arts[ai]["outlet"] for ai in p["arts"] if arts[ai].get("guide")}) for p in places).items()))
+    print(
+        "  places by number of outlets naming them in a guide:",
+        sorted(
+            Counter(
+                len({arts[ai]["outlet"] for ai in p["arts"] if arts[ai].get("guide")})
+                for p in places
+            ).items()
+        ),
+    )
 
 
 if __name__ == "__main__":

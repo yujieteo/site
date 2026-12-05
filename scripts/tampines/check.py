@@ -15,6 +15,7 @@ research/tampines/status.tsv (one row per place: closed evidence so far). It nev
 forecasts.tsv. Outlets without a search API (Miss Tam Chiak, HungryGoWhere, the small blogs)
 are not covered.
 """
+
 from __future__ import annotations
 
 import csv
@@ -39,12 +40,27 @@ ROOT = Path(__file__).resolve().parents[2]
 RES = ROOT / "research/tampines"
 RAW = RES / "raw"
 # Places found closed after the freeze but closed before it began: their closure forecasts are not scored.
-CLOSED_BEFORE_FREEZE = {"p019": "Xing Yun Kway Chap, reported closed by Miss Tam Chiak in 2016"}
+CLOSED_BEFORE_FREEZE = {
+    "p019": "Xing Yun Kway Chap, reported closed by Miss Tam Chiak in 2016"
+}
 TODAY = date.today().isoformat()
 START = "2026-11-16"
 END = "2027-11-15"
-WP = {"Eatbook": "eatbook.sg", "Seth Lui": "sethlui.com", "Daniel Food Diary": "danielfooddiary.com", "ieatishootipost": "ieatishootipost.sg"}
-VENUES = {"round market": "Round Market", "our tampines hub": "Our Tampines Hub", "oth": "Our Tampines Hub", "tampines mall": "Tampines Mall", "tampines 1": "Tampines 1", "tampines one": "Tampines 1", "century square": "Century Square"}
+WP = {
+    "Eatbook": "eatbook.sg",
+    "Seth Lui": "sethlui.com",
+    "Daniel Food Diary": "danielfooddiary.com",
+    "ieatishootipost": "ieatishootipost.sg",
+}
+VENUES = {
+    "round market": "Round Market",
+    "our tampines hub": "Our Tampines Hub",
+    "oth": "Our Tampines Hub",
+    "tampines mall": "Tampines Mall",
+    "tampines 1": "Tampines 1",
+    "tampines one": "Tampines 1",
+    "century square": "Century Square",
+}
 UA = guides.UA
 
 
@@ -52,7 +68,12 @@ def read(path: Path) -> list[dict[str, str]]:
     if not path.exists():
         return []
     with path.open(newline="") as f:
-        return [r for r in csv.DictReader((line for line in f if not line.startswith("#")), delimiter="\t")]
+        return [
+            r
+            for r in csv.DictReader(
+                (line for line in f if not line.startswith("#")), delimiter="\t"
+            )
+        ]
 
 
 def append(path: Path, header: list[str], rows: list[list]) -> None:
@@ -82,7 +103,7 @@ def get_json(url: str, tries: int = 6):
         except urllib.error.HTTPError as e:
             if e.code != 429 or attempt == tries - 1:
                 raise
-            time.sleep(10 * 2 ** attempt)
+            time.sleep(10 * 2**attempt)
 
 
 def brier(pairs: list[tuple[float, int]]) -> float:
@@ -108,16 +129,28 @@ def scope_of(title: str) -> str | None:
 
 
 def article_pages(host: str):
-    query = urllib.parse.urlencode({
-        "search": "tampines", "after": START + "T00:00:00", "before": END + "T23:59:59",
-        "per_page": 50, "_fields": "date,link,title", "order": "asc", "orderby": "date",
-    })
+    query = urllib.parse.urlencode(
+        {
+            "search": "tampines",
+            "after": START + "T00:00:00",
+            "before": END + "T23:59:59",
+            "per_page": 50,
+            "_fields": "date,link,title",
+            "order": "asc",
+            "orderby": "date",
+        }
+    )
     page = 1
     while True:
         try:
             posts = get_json(f"https://{host}/wp-json/wp/v2/posts?{query}&page={page}")
         except urllib.error.HTTPError as error:
-            if page > 1 and error.code == 400 and json.loads(error.read()).get("code") == "rest_post_invalid_page_number":
+            if (
+                page > 1
+                and error.code == 400
+                and json.loads(error.read()).get("code")
+                == "rest_post_invalid_page_number"
+            ):
                 return
             raise
         yield from posts
@@ -150,13 +183,29 @@ def new_articles(places, known: set[str]) -> list[list]:
             sponsored, _ = guides.sponsorship(text)
             scope = scope_of(title)
             named = guides.find_mentions(text, places, pats, scope or "all")
-            inside = [p["id"] for p in places if scope and guides.in_scope(p, scope, areas)]
+            inside = [
+                p["id"] for p in places if scope and guides.in_scope(p, scope, areas)
+            ]
             known.add(url)
-            out.append([TODAY, outlet, url, day, title, scope or "single", int(bool(sponsored)), " ".join(sorted(named)), " ".join(inside)])
+            out.append(
+                [
+                    TODAY,
+                    outlet,
+                    url,
+                    day,
+                    title,
+                    scope or "single",
+                    int(bool(sponsored)),
+                    " ".join(sorted(named)),
+                    " ".join(inside),
+                ]
+            )
     return out
 
 
-def score_articles(rows: list[dict[str, str]], forecasts: list[dict[str, str]]) -> list[list]:
+def score_articles(
+    rows: list[dict[str, str]], forecasts: list[dict[str, str]]
+) -> list[list]:
     by = {(f["outlet"], f["id"]): f for f in forecasts if f["target"] == "named_by"}
     model, base = [], []
     for r in rows:
@@ -169,7 +218,15 @@ def score_articles(rows: list[dict[str, str]], forecasts: list[dict[str, str]]) 
                 y = int(pid in named)
                 model.append((float(f["p_model"]), y))
                 base.append((float(f["p_baseline"]), y))
-    return [[TODAY, "named_by", len(model), *score_line(model, base), f"{len({r['url'] for r in rows})} new articles seen so far"]]
+    return [
+        [
+            TODAY,
+            "named_by",
+            len(model),
+            *score_line(model, base),
+            f"{len({r['url'] for r in rows})} new articles seen so far",
+        ]
+    ]
 
 
 def score_line(model, base) -> list:
@@ -179,10 +236,14 @@ def score_line(model, base) -> list:
 
 
 def acra_dataset_ids() -> dict[str, str]:
-    meta = get_json("https://api-production.data.gov.sg/v2/public/api/collections/2/metadata")["data"]["collectionMetadata"]
+    meta = get_json(
+        "https://api-production.data.gov.sg/v2/public/api/collections/2/metadata"
+    )["data"]["collectionMetadata"]
     out = {}
     for ds in meta["childDatasets"]:
-        name = get_json(f"https://api-production.data.gov.sg/v2/public/api/datasets/{ds}/metadata")["data"]["name"]
+        name = get_json(
+            f"https://api-production.data.gov.sg/v2/public/api/datasets/{ds}/metadata"
+        )["data"]["name"]
         m = re.search(r"\(([A-Z]|Others)\)|'([A-Z]|Others)'|\b([A-Z])\)?$", name)
         key = next((g for g in m.groups() if g), "Others") if m else "Others"
         out[key] = ds
@@ -203,7 +264,9 @@ ACRA_CLOSED = {
     "Cancelled",
     "Cancelled (Non-Renewal)",
 }
-ACRA_CLOSED_PREFIX = "Dissolved"  # "Dissolved", "Dissolved - Members Voluntary Winding Up", and so on
+ACRA_CLOSED_PREFIX = (
+    "Dissolved"  # "Dissolved", "Dissolved - Members Voluntary Winding Up", and so on
+)
 # Not closures: the business still exists, or the status can still change back.
 ACRA_OPEN = {
     "Live",
@@ -234,13 +297,23 @@ def acra_status(rows: list[dict[str, str]]) -> dict[str, str]:
     for r in chosen:
         letter = r["entity_name"][:1].upper()
         ds = ids.get(letter if letter.isalpha() else "Others", ids.get("Others"))
-        q = urllib.parse.urlencode({"resource_id": ds, "filters": json.dumps({"uen": r["uen"]})})
+        q = urllib.parse.urlencode(
+            {"resource_id": ds, "filters": json.dumps({"uen": r["uen"]})}
+        )
         try:
-            records = get_json(f"https://data.gov.sg/api/action/datastore_search?{q}")["result"]["records"]
+            records = get_json(f"https://data.gov.sg/api/action/datastore_search?{q}")[
+                "result"
+            ]["records"]
             if records == []:
                 raise ValueError("no matching record; closure unresolved")
-            if not isinstance(records, list) or len(records) != 1 or not isinstance(records[0], dict):
-                raise ValueError("expected a single matching record; closure unresolved")
+            if (
+                not isinstance(records, list)
+                or len(records) != 1
+                or not isinstance(records[0], dict)
+            ):
+                raise ValueError(
+                    "expected a single matching record; closure unresolved"
+                )
             status = records[0].get("entity_status_description")
             if not isinstance(status, str) or not status.strip():
                 raise ValueError("missing or invalid status; closure unresolved")
@@ -254,16 +327,24 @@ def acra_status(rows: list[dict[str, str]]) -> dict[str, str]:
         if kind == "closed":
             out[r["place_id"]] = f"ACRA {r['status']} -> {status}"
         elif kind == "open":
-            print(f"  ACRA {r['uen']}: status {status!r} is not a closure", file=sys.stderr)
+            print(
+                f"  ACRA {r['uen']}: status {status!r} is not a closure",
+                file=sys.stderr,
+            )
         else:
-            print(f"  ACRA {r['uen']}: unknown status {status!r}, not counted as a closure; review it", file=sys.stderr)
+            print(
+                f"  ACRA {r['uen']}: unknown status {status!r}, not counted as a closure; review it",
+                file=sys.stderr,
+            )
     return out
 
 
 def osm_status(rows: list[dict[str, str]]) -> dict[str, str]:
     out = {}
     for r in rows:
-        url = f"https://api.openstreetmap.org/api/0.6/{r['osm_type']}/{r['osm_id']}.json"
+        url = (
+            f"https://api.openstreetmap.org/api/0.6/{r['osm_type']}/{r['osm_id']}.json"
+        )
         try:
             el = get_json(url)["elements"][0]
         except urllib.error.HTTPError as e:
@@ -277,7 +358,9 @@ def osm_status(rows: list[dict[str, str]]) -> dict[str, str]:
         if any(k.startswith(("disused:", "was:")) for k in tags):
             out[r["place_id"]] = "OSM disused/was prefix"
         elif tags.get("name", "") != r["osm_name"]:
-            out[r["place_id"]] = f"OSM name {r['osm_name']!r} -> {tags.get('name', '')!r}"
+            out[r["place_id"]] = (
+                f"OSM name {r['osm_name']!r} -> {tags.get('name', '')!r}"
+            )
     return out
 
 
@@ -286,9 +369,25 @@ def main() -> None:
     forecasts = read(RES / "forecasts.tsv")
     if not forecasts:
         sys.exit("no frozen forecasts yet")
-    known = {u["url"] for u in guides.read_urls()[0]} | {r["url"] for r in read(RES / "new_articles.tsv")}
+    known = {u["url"] for u in guides.read_urls()[0]} | {
+        r["url"] for r in read(RES / "new_articles.tsv")
+    }
     fresh = new_articles(places, known)
-    append(RES / "new_articles.tsv", ["seen", "outlet", "url", "published", "title", "scope", "sponsored", "named", "in_scope"], fresh)
+    append(
+        RES / "new_articles.tsv",
+        [
+            "seen",
+            "outlet",
+            "url",
+            "published",
+            "title",
+            "scope",
+            "sponsored",
+            "named",
+            "in_scope",
+        ],
+        fresh,
+    )
     rows = read(RES / "new_articles.tsv")
     scores = score_articles(rows, forecasts)
 
@@ -300,34 +399,93 @@ def main() -> None:
     status_rows = []
     for p in places:
         why = closed.get(p["id"]) or prev.get(p["id"], {}).get("evidence", "")
-        status_rows.append([p["id"], p["name"], why, first_seen(prev.get(p["id"], {}), why, TODAY)])
+        status_rows.append(
+            [p["id"], p["name"], why, first_seen(prev.get(p["id"], {}), why, TODAY)]
+        )
     with (RES / "status.tsv").open("w", newline="") as f:
         w = csv.writer(f, delimiter="\t", lineterminator="\n")
         w.writerow(["id", "name", "evidence", "first_seen"])
         w.writerows(status_rows)
     if TODAY >= END:
-        scored = [f for f in forecasts if f["target"] == "closed_by" and f["id"] not in CLOSED_BEFORE_FREEZE]
-        dates = read_event_dates(RES / "closure-dates-reviewed.tsv", {f["id"] for f in scored})
-        y, waiting = settle([f["id"] for f in scored], {r[0]: (r[2], r[3]) for r in status_rows}, dates, END)
+        scored = [
+            f
+            for f in forecasts
+            if f["target"] == "closed_by" and f["id"] not in CLOSED_BEFORE_FREEZE
+        ]
+        dates = read_event_dates(
+            RES / "closure-dates-reviewed.tsv", {f["id"] for f in scored}
+        )
+        y, waiting = settle(
+            [f["id"] for f in scored],
+            {r[0]: (r[2], r[3]) for r in status_rows},
+            dates,
+            END,
+        )
         if waiting:
-            scores.append([TODAY, "closed_by", len(waiting), "", "", "", f"awaiting reviewed closure dates for: {' '.join(waiting)}"])
+            scores.append(
+                [
+                    TODAY,
+                    "closed_by",
+                    len(waiting),
+                    "",
+                    "",
+                    "",
+                    f"awaiting reviewed closure dates for: {' '.join(waiting)}",
+                ]
+            )
         else:
             pairs = [(float(f["p_model"]), y[f["id"]]) for f in scored]
             base = [(float(f["p_baseline"]), y[f["id"]]) for f in scored]
-            scores.append([TODAY, "closed_by", len(pairs), *score_line(pairs, base), "resolved"])
+            scores.append(
+                [TODAY, "closed_by", len(pairs), *score_line(pairs, base), "resolved"]
+            )
     else:
-        scores.append([TODAY, "closed_by", sum(1 for r in status_rows if r[2]), "", "", "", f"places with closure evidence so far; ACRA lookups failed this run: {len(ACRA_FAILED)}; resolves {END}"])
+        scores.append(
+            [
+                TODAY,
+                "closed_by",
+                sum(1 for r in status_rows if r[2]),
+                "",
+                "",
+                "",
+                f"places with closure evidence so far; ACRA lookups failed this run: {len(ACRA_FAILED)}; resolves {END}",
+            ]
+        )
 
     mf = [f for f in forecasts if f["target"] == "michelin_next"]
-    selection = read_selection(RES / "michelin-2027-reviewed.json", 2027, {f["id"] for f in mf})
+    selection = read_selection(
+        RES / "michelin-2027-reviewed.json", 2027, {f["id"] for f in mf}
+    )
     if selection is not None:
         listed, sources = selection
         pairs = [(float(f["p_model"]), int(f["id"] in listed)) for f in mf]
         base = [(float(f["p_baseline"]), int(f["id"] in listed)) for f in mf]
-        scores.append([TODAY, "michelin_next", len(pairs), *score_line(pairs, base), f"from {' '.join(sources)}; Tampines entries: {' '.join(sorted(listed)) or 'none'}"])
+        scores.append(
+            [
+                TODAY,
+                "michelin_next",
+                len(pairs),
+                *score_line(pairs, base),
+                f"from {' '.join(sources)}; Tampines entries: {' '.join(sorted(listed)) or 'none'}",
+            ]
+        )
     else:
-        scores.append([TODAY, "michelin_next", 0, "", "", "", "awaiting reviewed 2027 Bib Gourmand and star lists"])
-    append(RES / "scores.tsv", ["run", "target", "n", "brier_model", "brier_baseline", "skill", "note"], scores)
+        scores.append(
+            [
+                TODAY,
+                "michelin_next",
+                0,
+                "",
+                "",
+                "",
+                "awaiting reviewed 2027 Bib Gourmand and star lists",
+            ]
+        )
+    append(
+        RES / "scores.tsv",
+        ["run", "target", "n", "brier_model", "brier_baseline", "skill", "note"],
+        scores,
+    )
     for s in scores:
         print("\t".join(str(x) for x in s))
 

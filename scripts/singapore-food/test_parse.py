@@ -1,4 +1,5 @@
 """Tests of the extraction rules: place names, addresses, dish prices and the same-name rule."""
+
 import sys
 import unittest
 from pathlib import Path
@@ -43,18 +44,55 @@ def items(html, title="10 places", url=""):
 
 class Names(unittest.TestCase):
     def test_real_names_pass(self):
-        for name in ["The Only Burger", "New Deli", "Song Han Carrot Cake", "328 Katong Laksa", "PS.Cafe", "Rajarani Thosai", "Paradise Now", "dipndip", "Birds Of Paradise"]:
+        for name in [
+            "The Only Burger",
+            "New Deli",
+            "Song Han Carrot Cake",
+            "328 Katong Laksa",
+            "PS.Cafe",
+            "Rajarani Thosai",
+            "Paradise Now",
+            "dipndip",
+            "Birds Of Paradise",
+        ]:
             self.assertEqual(parse.heading_name(name), name)
 
     def test_taglines_and_generic_words_fail(self):
-        for text in ["Hidden away in an industrial complex", "Viral milk tea from China", "Desserts", "Final thoughts", "Tekka Centre", "Bugis", "Why we like it", "October 2026", "Best for", "20 February 2026", "87 Club Street", "51 Upper Bukit Timah Road",
-                     "New Sichuan Claypot Restaurant In Jurong East With", "25 Places For Japanese Bakes", "KOMA's Anniversary Menu", "The Smart Local"]:
+        for text in [
+            "Hidden away in an industrial complex",
+            "Viral milk tea from China",
+            "Desserts",
+            "Final thoughts",
+            "Tekka Centre",
+            "Bugis",
+            "Why we like it",
+            "October 2026",
+            "Best for",
+            "20 February 2026",
+            "87 Club Street",
+            "51 Upper Bukit Timah Road",
+            "New Sichuan Claypot Restaurant In Jurong East With",
+            "25 Places For Japanese Bakes",
+            "KOMA's Anniversary Menu",
+            "The Smart Local",
+        ]:
             self.assertEqual(parse.heading_name(text), "", text)
 
     def test_number_and_tagline_are_cut(self):
-        self.assertEqual(parse.heading_name("3. Tip Top Western – old-school fish and chips"), "Tip Top Western")
-        self.assertEqual(parse.heading_name("Honolulu Cafe has handmade taro tarts and buns"), "Honolulu Cafe")
-        self.assertEqual(parse.title_name("MukJja Review: Family-Run Korean Restaurant With Popular Jjajangmyeon"), "MukJja")
+        self.assertEqual(
+            parse.heading_name("3. Tip Top Western – old-school fish and chips"),
+            "Tip Top Western",
+        )
+        self.assertEqual(
+            parse.heading_name("Honolulu Cafe has handmade taro tarts and buns"),
+            "Honolulu Cafe",
+        )
+        self.assertEqual(
+            parse.title_name(
+                "MukJja Review: Family-Run Korean Restaurant With Popular Jjajangmyeon"
+            ),
+            "MukJja",
+        )
 
     def test_same_name(self):
         self.assertTrue(same_name("Rajarani Thosai", "Raja Rani Thosai"))
@@ -67,23 +105,37 @@ class Names(unittest.TestCase):
 class Guides(unittest.TestCase):
     def test_heading_layout(self):
         got = items(GUIDE)
-        self.assertEqual([it["name"] for it in got], ["Meat N' Chill", "Tip Top Western"])
+        self.assertEqual(
+            [it["name"] for it in got], ["Meat N' Chill", "Tip Top Western"]
+        )
         self.assertEqual(got[0]["addrs"][0]["postal"], "279883")
         self.assertEqual(got[0]["addrs"][0]["unit"], "#01-04")
-        self.assertEqual([p[:3] for p in got[0]["prices"]], [["Angus Ribeye", 36.0, "++"], ["Pork Ribs", 22.0, "++"]])  # "Signature" is a lead word, not part of the dish
+        self.assertEqual(
+            [p[:3] for p in got[0]["prices"]],
+            [["Angus Ribeye", 36.0, "++"], ["Pork Ribs", 22.0, "++"]],
+        )  # "Signature" is a lead word, not part of the dish
         # The place between them has no address: its prices go to nobody. The set for two is left out.
         self.assertEqual([p[:3] for p in got[1]["prices"]], [["Fish & Chips", 8.0, ""]])
 
     def test_address_first_layout(self):
         got = items(ADDRESS_FIRST)
-        self.assertEqual([it["name"] for it in got], ["Baristart Coffee Singapore", "Sugar Thieves"])
+        self.assertEqual(
+            [it["name"] for it in got], ["Baristart Coffee Singapore", "Sugar Thieves"]
+        )
         self.assertEqual([p[0] for p in got[0]["prices"]], ["Shiro Kuma"])
-        self.assertEqual([p[0] for p in got[1]["prices"]], ["Strawberry Watermelon Cake"])
+        self.assertEqual(
+            [p[0] for p in got[1]["prices"]], ["Strawberry Watermelon Cake"]
+        )
 
     def test_unit_in_heading(self):
         got = items(HAWKER, "11 best hawker stalls at Zion Riverside Food Centre")
-        self.assertEqual([it["name"] for it in got], ["Chey Sua Carrot Cake", "Come Daily Fried Hokkien Prawn Mee"])
-        self.assertEqual(got[0]["addrs"][0], {"postal": "", "unit": "#02-30", "venue": ""})
+        self.assertEqual(
+            [it["name"] for it in got],
+            ["Chey Sua Carrot Cake", "Come Daily Fried Hokkien Prawn Mee"],
+        )
+        self.assertEqual(
+            got[0]["addrs"][0], {"postal": "", "unit": "#02-30", "venue": ""}
+        )
         # Three sizes: the middle one.
         self.assertEqual(got[0]["prices"][0][:2], ["White Carrot Cake", 4.0])
         self.assertEqual(got[1]["prices"][0][:2], ["Fried Hokkien Prawn Mee", 8.0])
@@ -91,19 +143,34 @@ class Guides(unittest.TestCase):
 
 class Prices(unittest.TestCase):
     def test_marks_and_promotions(self):
-        got = parse.prices_in("Try the Truffle Cream Pasta ($21+) and the Wagyu Don ($18.90 nett). The Lobster Roll ($20, U.P. $28) is on promotion.")
-        self.assertEqual([p[:3] for p in got], [["Truffle Cream Pasta", 21.0, "+"], ["Wagyu Don", 18.9, ""]])
+        got = parse.prices_in(
+            "Try the Truffle Cream Pasta ($21+) and the Wagyu Don ($18.90 nett). The Lobster Roll ($20, U.P. $28) is on promotion."
+        )
+        self.assertEqual(
+            [p[:3] for p in got],
+            [["Truffle Cream Pasta", 21.0, "+"], ["Wagyu Don", 18.9, ""]],
+        )
 
     def test_whole_dish_names(self):
-        got = parse.prices_in("Add some doughy You Tiao (S$1.20). The bowls are Chili Chicken Liver + Gizzard (S$8.90). Choose Small ($3) or Large ($8).")
-        self.assertEqual([p[:2] for p in got], [["You Tiao", 1.2], ["Chili Chicken Liver + Gizzard", 8.9]])
+        got = parse.prices_in(
+            "Add some doughy You Tiao (S$1.20). The bowls are Chili Chicken Liver + Gizzard (S$8.90). Choose Small ($3) or Large ($8)."
+        )
+        self.assertEqual(
+            [p[:2] for p in got],
+            [["You Tiao", 1.2], ["Chili Chicken Liver + Gizzard", 8.9]],
+        )
 
     def test_outlet_label_is_not_a_name(self):
         html = "<h3>5. Sushidan</h3><p>Sushidan serves omakase.</p><p>Parkway Parade<br />Address: 80 Marine Parade Road, #01-10, Parkway Parade, Singapore 449269<br />Opening hours: Daily 11am to 10pm</p><h3>6. Kappo Other</h3><p>Text.</p><p>Address: 1 Other Road, Singapore 123456</p><h3>7. Third Place</h3><p>Address: 2 Third Road, Singapore 234567</p>"
-        self.assertEqual([it["name"] for it in items(html)], ["Sushidan", "Kappo Other", "Third Place"])
+        self.assertEqual(
+            [it["name"] for it in items(html)],
+            ["Sushidan", "Kappo Other", "Third Place"],
+        )
 
     def test_sentence_start_is_not_part_of_the_dish(self):
-        got = parse.prices_in("We ate at Dhoby Ghaut. Their Pho Beef Noodle Soup ($14.90+) was good.")
+        got = parse.prices_in(
+            "We ate at Dhoby Ghaut. Their Pho Beef Noodle Soup ($14.90+) was good."
+        )
         self.assertEqual(got[0][0], "Pho Beef Noodle Soup")
 
 

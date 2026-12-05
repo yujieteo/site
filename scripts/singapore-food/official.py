@@ -5,6 +5,7 @@ research/singapore-food/raw/cpi.tsv and singstat_dishes.tsv.
 
 Run:  PRICES_CACHE=$HOME/.cache/singapore-food/singstat python3 scripts/singapore-food/official.py
 """
+
 import sys
 from pathlib import Path
 

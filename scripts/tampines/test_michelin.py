@@ -1,4 +1,5 @@
 """Run with python -m unittest discover -s scripts/tampines."""
+
 import json
 from pathlib import Path
 import tempfile
@@ -28,23 +29,38 @@ class MichelinEvidenceTest(unittest.TestCase):
         self.assertIsNone(self.selection(None))
         bib_only = {"edition": 2027, "bib": checked(BIB, ["bib-place"])}
         self.assertIsNone(self.selection(bib_only))
-        self.assertIsNone(self.selection({
-            **bib_only, "stars": {**checked(STARS, []), "checked": False},
-        }))
+        self.assertIsNone(
+            self.selection(
+                {
+                    **bib_only,
+                    "stars": {**checked(STARS, []), "checked": False},
+                }
+            )
+        )
 
     def test_complete_selection_accepts_bib_and_star_but_not_selected(self):
-        listed, sources = self.selection({
-            "edition": 2027, "bib": checked(BIB, ["bib-place"]),
-            "stars": checked(STARS, ["star-place"]),
-            "selected": checked(STARS, ["selected-place"]),
-        })
+        listed, sources = self.selection(
+            {
+                "edition": 2027,
+                "bib": checked(BIB, ["bib-place"]),
+                "stars": checked(STARS, ["star-place"]),
+                "selected": checked(STARS, ["selected-place"]),
+            }
+        )
         self.assertEqual(listed, {"bib-place", "star-place"})
         self.assertEqual(sources, (BIB, STARS))
 
     def test_checked_empty_categories_can_share_one_official_source(self):
-        self.assertEqual(self.selection({
-            "edition": 2027, "bib": checked(BIB, []), "stars": checked(BIB, []),
-        }), (set(), (BIB,)))
+        self.assertEqual(
+            self.selection(
+                {
+                    "edition": 2027,
+                    "bib": checked(BIB, []),
+                    "stars": checked(BIB, []),
+                }
+            ),
+            (set(), (BIB,)),
+        )
 
     def test_wrong_edition_unofficial_source_or_unknown_id_stays_open(self):
         for edition, source, ids in (
@@ -56,10 +72,15 @@ class MichelinEvidenceTest(unittest.TestCase):
             (2027, BIB, None),
         ):
             with self.subTest(edition=edition, source=source, ids=ids):
-                self.assertIsNone(self.selection({
-                    "edition": edition, "bib": checked(BIB, []),
-                    "stars": checked(source, ids),
-                }))
+                self.assertIsNone(
+                    self.selection(
+                        {
+                            "edition": edition,
+                            "bib": checked(BIB, []),
+                            "stars": checked(source, ids),
+                        }
+                    )
+                )
 
     def test_invalid_json_stays_open(self):
         with tempfile.TemporaryDirectory() as tmp:

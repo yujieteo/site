@@ -14,6 +14,7 @@ Re-running reuses the cache; delete it to refetch.
 Sources: OneMap (SLA), ACRA Information on Corporate Entities and URA Master Plan 2025 planning area
 boundaries (data.gov.sg, Open Data Licence), OpenStreetMap API (ODbL).
 """
+
 import csv, json, math, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from collections import Counter, defaultdict
 from datetime import date
@@ -25,17 +26,44 @@ ROOT = Path(__file__).resolve().parents[2]
 RAW = ROOT / "research/tampines/raw"
 CACHE = Path(os.environ.get("SURVIVAL_CACHE", Path.home() / ".cache/tampines-survival"))
 UA = "tampines-food-study/1.0 (research script; python-urllib)"
-ACRA_COLLECTION = "https://api-production.data.gov.sg/v2/public/api/collections/2/metadata"
+ACRA_COLLECTION = (
+    "https://api-production.data.gov.sg/v2/public/api/collections/2/metadata"
+)
 ONEMAP = "https://www.onemap.gov.sg/api/common/elastic/search"
 OSM = "https://api.openstreetmap.org/api/0.6"
 URA_PLANNING_AREAS = "d_2cc750190544007400b2cfd5d7f53209"  # Master Plan 2025 Planning Area Boundary (No Sea)
 SNAPSHOT = None  # set from the ACRA metadata lastUpdatedAt
 NAME_MIN = 0.6
 OSM_RADIUS_M = 150
-FOOD_AMENITY = {"restaurant", "fast_food", "cafe", "food_court", "ice_cream", "bar", "pub", "biergarten"}
-FOOD_SHOP = {"bakery", "pastry", "confectionery", "coffee", "tea", "beverages", "deli", "chocolate", "dairy", "bubble_tea"}
+FOOD_AMENITY = {
+    "restaurant",
+    "fast_food",
+    "cafe",
+    "food_court",
+    "ice_cream",
+    "bar",
+    "pub",
+    "biergarten",
+}
+FOOD_SHOP = {
+    "bakery",
+    "pastry",
+    "confectionery",
+    "coffee",
+    "tea",
+    "beverages",
+    "deli",
+    "chocolate",
+    "dairy",
+    "bubble_tea",
+}
 LIVE = {"Live", "Live Company", "Registered"}
-NOT_A_CLOSURE = {"Converted To LLP", "Amalgamated", "Removed (Applied To Be Revoked)", "Suspended"}  # left out of the rates
+NOT_A_CLOSURE = {
+    "Converted To LLP",
+    "Amalgamated",
+    "Removed (Applied To Be Revoked)",
+    "Suspended",
+}  # left out of the rates
 
 _last_call = defaultdict(float)
 
@@ -61,7 +89,9 @@ def fetch(url, cache_file=None, gap=0.5, want_json=True, tries=8):
     for attempt in range(tries):
         polite(host, gap)
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
+            req = urllib.request.Request(
+                url, headers={"User-Agent": UA, "Accept": "application/json"}
+            )
             with urllib.request.urlopen(req, timeout=120) as r:
                 data = r.read()
             out = json.loads(data) if want_json else data
@@ -79,7 +109,12 @@ def fetch(url, cache_file=None, gap=0.5, want_json=True, tries=8):
             ra = e.headers.get("Retry-After")
             log(f"  HTTP {e.code} from {host}; backing off {ra or delay}s")
             time.sleep(float(ra) if ra and ra.isdigit() else delay)
-        except (json.JSONDecodeError, urllib.error.URLError, TimeoutError, ConnectionError) as e:
+        except (
+            json.JSONDecodeError,
+            urllib.error.URLError,
+            TimeoutError,
+            ConnectionError,
+        ) as e:
             log(f"  {type(e).__name__} from {host}; backing off {delay}s")
             time.sleep(delay)
         delay = min(delay * 2, 120)
@@ -115,6 +150,7 @@ def places():
 
 # ---------------------------------------------------------------- units
 
+
 def norm_part(s):
     s = s.strip().upper()
     m = re.fullmatch(r"([A-Z]*)0*(\d+)([A-Z]*)", s)
@@ -123,27 +159,42 @@ def norm_part(s):
 
 def parse_unit(u):
     """'#01-39' -> ('01', ['39']); '#05-05/06/07 (x)' -> ('05', ['05','06','07']); '#B1-K2 to K3' -> ('B1', ['K2','K3'])."""
-    m = re.search(r"#?\s*(B?\d+)\s*-\s*([A-Z]*\d+[A-Z]?(?:\s*(?:/|to|&|,)\s*[A-Z]*\d+[A-Z]?)*)", u or "", re.I)
+    m = re.search(
+        r"#?\s*(B?\d+)\s*-\s*([A-Z]*\d+[A-Z]?(?:\s*(?:/|to|&|,)\s*[A-Z]*\d+[A-Z]?)*)",
+        u or "",
+        re.I,
+    )
     if not m:
         return "", []
     level = m.group(1).upper()
     units = []
-    for x in (x.upper() for x in re.split(r"\s*(?:/|to|&|,)\s*", m.group(2), flags=re.I) if x):
+    for x in (
+        x.upper() for x in re.split(r"\s*(?:/|to|&|,)\s*", m.group(2), flags=re.I) if x
+    ):
         prev = re.match(r"[A-Z]+", units[-1]) if units else None
-        units.append(prev.group(0) + x if prev and x.isdigit() else x)  # 'K17/18' -> K17, K18
+        units.append(
+            prev.group(0) + x if prev and x.isdigit() else x
+        )  # 'K17/18' -> K17, K18
     return level, units
 
 
 # ---------------------------------------------------------------- OpenStreetMap
 
+
 def osm_map(lat, lon, half=0.0014):
     """All OSM data in a box of about 2 x 155 m around a point (OSM API map call)."""
     bbox = f"{lon - half:.5f},{lat - half:.5f},{lon + half:.5f},{lat + half:.5f}"
-    return fetch(f"{OSM}/map.json?bbox={bbox}", CACHE / "osm/map" / f"{bbox}.json", gap=1.5)
+    return fetch(
+        f"{OSM}/map.json?bbox={bbox}", CACHE / "osm/map" / f"{bbox}.json", gap=1.5
+    )
 
 
 def element_coords(data):
-    nodes = {e["id"]: (e["lat"], e["lon"]) for e in data["elements"] if e["type"] == "node" and "lat" in e}
+    nodes = {
+        e["id"]: (e["lat"], e["lon"])
+        for e in data["elements"]
+        if e["type"] == "node" and "lat" in e
+    }
     out = {}
     for e in data["elements"]:
         if e["type"] == "node" and "lat" in e:
@@ -151,7 +202,10 @@ def element_coords(data):
         elif e["type"] == "way":
             pts = [nodes[n] for n in e.get("nodes", []) if n in nodes]
             if pts:
-                out[("way", e["id"])] = (sum(p[0] for p in pts) / len(pts), sum(p[1] for p in pts) / len(pts))
+                out[("way", e["id"])] = (
+                    sum(p[0] for p in pts) / len(pts),
+                    sum(p[1] for p in pts) / len(pts),
+                )
     return out
 
 
@@ -166,14 +220,30 @@ def is_food(tags):
 
 
 def osm_names(tags):
-    return [v for k, v in tags.items() if k in ("name", "name:en", "brand", "old_name", "was:name", "disused:name", "official_name", "alt_name")]
+    return [
+        v
+        for k, v in tags.items()
+        if k
+        in (
+            "name",
+            "name:en",
+            "brand",
+            "old_name",
+            "was:name",
+            "disused:name",
+            "official_name",
+            "alt_name",
+        )
+    ]
 
 
 def tampines_polygon():
     """URA Master Plan 2025 planning area boundary (no sea), data.gov.sg, as rings of (lat, lon)."""
     path = CACHE / "ura/mp2025_planning_area.geojson"
     if not path.exists():
-        base = f"https://api-open.data.gov.sg/v1/public/api/datasets/{URA_PLANNING_AREAS}"
+        base = (
+            f"https://api-open.data.gov.sg/v1/public/api/datasets/{URA_PLANNING_AREAS}"
+        )
         fetch(f"{base}/initiate-download", gap=3)
         url = None
         for _ in range(60):
@@ -190,7 +260,11 @@ def tampines_polygon():
             raise RuntimeError(f"failed to download URA planning area from {url}")
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(raw)
-    feats = [f for f in json.loads(path.read_text())["features"] if f["properties"].get("PLN_AREA_N") == "TAMPINES"]
+    feats = [
+        f
+        for f in json.loads(path.read_text())["features"]
+        if f["properties"].get("PLN_AREA_N") == "TAMPINES"
+    ]
     assert len(feats) == 1, "expected one TAMPINES planning area"
     geom = feats[0]["geometry"]
     polys = [geom["coordinates"]] if geom["type"] == "Polygon" else geom["coordinates"]
@@ -201,17 +275,22 @@ def inside(rings, lat, lon):
     hit = False
     for ring in rings:
         for (y1, x1), (y2, x2) in zip(ring, ring[1:]):
-            if (y1 > lat) != (y2 > lat) and lon < (x2 - x1) * (lat - y1) / (y2 - y1) + x1:
+            if (y1 > lat) != (y2 > lat) and lon < (x2 - x1) * (lat - y1) / (
+                y2 - y1
+            ) + x1:
                 hit = not hit
     return hit
 
 
 # ---------------------------------------------------------------- OneMap
 
+
 def onemap(q, pages=3):
     results = []
     for page in range(1, pages + 1):
-        url = f"{ONEMAP}?" + urllib.parse.urlencode({"searchVal": q, "returnGeom": "Y", "getAddrDetails": "Y", "pageNum": page})
+        url = f"{ONEMAP}?" + urllib.parse.urlencode(
+            {"searchVal": q, "returnGeom": "Y", "getAddrDetails": "Y", "pageNum": page}
+        )
         key = re.sub(r"[^A-Za-z0-9]+", "_", q).strip("_")[:80] + f"_p{page}.json"
         d = fetch(url, CACHE / "onemap" / key, gap=1.0)
         if not d:
@@ -244,7 +323,11 @@ def stage_postal(rows):
         lat, lon = float(p["lat"]), float(p["lon"])
         k = (p["place"], p["lat"], p["lon"])
         if k not in memo:
-            q, hit, how = p["place"], nearest_onemap(p["place"], lat, lon, 150), "onemap:place"
+            q, hit, how = (
+                p["place"],
+                nearest_onemap(p["place"], lat, lon, 150),
+                "onemap:place",
+            )
             if hit is None:
                 data = osm_map(lat, lon)
                 if data:
@@ -254,7 +337,12 @@ def stage_postal(rows):
                         t = e.get("tags", {})
                         c = coords.get((e["type"], e["id"]))
                         if c and t.get("addr:housenumber") and t.get("addr:street"):
-                            cands.append((metres(lat, lon, *c), f'{t["addr:housenumber"]} {t["addr:street"]}'))
+                            cands.append(
+                                (
+                                    metres(lat, lon, *c),
+                                    f"{t['addr:housenumber']} {t['addr:street']}",
+                                )
+                            )
                     for d, addr in sorted(cands):
                         if d > 60:
                             break
@@ -264,7 +352,11 @@ def stage_postal(rows):
                             break
             if hit is None:  # same coordinates as a place resolved directly by OneMap
                 for k2, v2 in memo.items():
-                    if k2[1:] == k[1:] and v2[1] is not None and v2[2] == "onemap:place":
+                    if (
+                        k2[1:] == k[1:]
+                        and v2[1] is not None
+                        and v2[2] == "onemap:place"
+                    ):
                         q, hit, how = v2[0], v2[1], f"same-coordinates-as:{k2[0]}"
                         break
             memo[k] = (q, hit, how)
@@ -272,22 +364,63 @@ def stage_postal(rows):
         level, units = parse_unit(p["unit"])
         if hit:
             d, r = hit
-            res = f'{how}: {r["SEARCHVAL"]} | {r["ADDRESS"]} | {d:.0f}m'
-            out.append([p["id"], r["POSTAL"], r["BLK_NO"], r["ROAD_NAME"], level, "/".join(units), q, res])
+            res = f"{how}: {r['SEARCHVAL']} | {r['ADDRESS']} | {d:.0f}m"
+            out.append(
+                [
+                    p["id"],
+                    r["POSTAL"],
+                    r["BLK_NO"],
+                    r["ROAD_NAME"],
+                    level,
+                    "/".join(units),
+                    q,
+                    res,
+                ]
+            )
         else:
-            out.append([p["id"], "", "", "", level, "/".join(units), q, "no OneMap result within 150 m"])
-    write_tsv(RAW / "postal.tsv", ["place_id", "postal", "block", "road", "level", "unit", "onemap_query", "onemap_result"], out)
+            out.append(
+                [
+                    p["id"],
+                    "",
+                    "",
+                    "",
+                    level,
+                    "/".join(units),
+                    q,
+                    "no OneMap result within 150 m",
+                ]
+            )
+    write_tsv(
+        RAW / "postal.tsv",
+        [
+            "place_id",
+            "postal",
+            "block",
+            "road",
+            "level",
+            "unit",
+            "onemap_query",
+            "onemap_result",
+        ],
+        out,
+    )
     return out
 
 
 # ---------------------------------------------------------------- ACRA
 
+
 def acra_files():
     global SNAPSHOT
-    meta = fetch(ACRA_COLLECTION, CACHE / "acra/collection.json")["data"]["collectionMetadata"]
+    meta = fetch(ACRA_COLLECTION, CACHE / "acra/collection.json")["data"][
+        "collectionMetadata"
+    ]
     files = []
     for ds in meta["childDatasets"]:
-        dmeta = fetch(f"https://api-production.data.gov.sg/v2/public/api/datasets/{ds}/metadata", CACHE / f"acra/{ds}.meta.json")["data"]
+        dmeta = fetch(
+            f"https://api-production.data.gov.sg/v2/public/api/datasets/{ds}/metadata",
+            CACHE / f"acra/{ds}.meta.json",
+        )["data"]
         SNAPSHOT = max(SNAPSHOT or "", dmeta["lastUpdatedAt"][:10])
         path = CACHE / f"acra/{ds}.csv"
         if not path.exists():
@@ -315,7 +448,11 @@ def acra_rows(postals, sectors):
     """Stream every ACRA CSV once; keep rows whose postal code is a place's or lies in the given sectors."""
     cache = CACHE / "acra/filtered.json"
     files = acra_files()
-    key = {"postals": sorted(postals), "sectors": sorted(sectors), "files": [str(p.stat().st_size) for _, _, p in files]}
+    key = {
+        "postals": sorted(postals),
+        "sectors": sorted(sectors),
+        "files": [str(p.stat().st_size) for _, _, p in files],
+    }
     if cache.exists():
         c = json.loads(cache.read_text())
         if c["key"] == key:
@@ -329,10 +466,17 @@ def acra_rows(postals, sectors):
                 total += 1
                 pc = (r.get("postal_code") or "").strip()
                 if pc in postals or (len(pc) == 6 and pc[:2] in sectors):
-                    r = {k: v for k, v in r.items() if v not in ("", "na", None) and not k.startswith(("uen_of_audit", "name_of_audit"))}
+                    r = {
+                        k: v
+                        for k, v in r.items()
+                        if v not in ("", "na", None)
+                        and not k.startswith(("uen_of_audit", "name_of_audit"))
+                    }
                     keep.append(r)
         log(f"  scanned {name}: {total} rows so far, {len(keep)} kept")
-    cache.write_text(json.dumps({"key": key, "rows": keep, "fields": fields, "total": total}))
+    cache.write_text(
+        json.dumps({"key": key, "rows": keep, "fields": fields, "total": total})
+    )
     return keep, fields, total
 
 
@@ -352,36 +496,93 @@ def stage_acra(rows, postal_rows, acra):
         cands = []
         for e in by_postal.get(postal, []) if postal else []:
             lv, un = e.get("level_no", ""), e.get("unit_no", "")
-            unit_hit = bool(level and units and norm_part(lv) == norm_part(level) and norm_part(un) in units)
+            unit_hit = bool(
+                level
+                and units
+                and norm_part(lv) == norm_part(level)
+                and norm_part(un) in units
+            )
             s = score(e.get("entity_name", ""), p["name"])
             name_hit = s >= NAME_MIN
             if not (unit_hit or name_hit):
                 continue
-            rule = "unit+name" if unit_hit and name_hit else ("unit" if unit_hit else "name")
+            rule = (
+                "unit+name"
+                if unit_hit and name_hit
+                else ("unit" if unit_hit else "name")
+            )
             cands.append((e, rule, s, unit_hit))
         # chosen: unit match, then live status, then similarity; ties -> F&B SSIC (56xxx), then latest registration
-        cands.sort(key=lambda c: (c[3], is_live(c[0].get("entity_status_description", "")), c[2],
-                                  c[0].get("primary_ssic_code", "").startswith("56"),
-                                  c[0].get("registration_incorporation_date", "")), reverse=True)
+        cands.sort(
+            key=lambda c: (
+                c[3],
+                is_live(c[0].get("entity_status_description", "")),
+                c[2],
+                c[0].get("primary_ssic_code", "").startswith("56"),
+                c[0].get("registration_incorporation_date", ""),
+            ),
+            reverse=True,
+        )
         for i, (e, rule, s, _) in enumerate(cands):
-            out.append([p["id"], e["uen"], e.get("entity_name", ""), e.get("entity_type_description", ""),
-                        e.get("entity_status_description", ""), e.get("registration_incorporation_date", ""), "",
-                        e.get("level_no", ""), e.get("unit_no", ""), e.get("postal_code", ""), rule, f"{s:.2f}",
-                        1 if i == 0 else 0, e.get("primary_ssic_code", "")])
-    write_tsv(RAW / "acra.tsv", ["place_id", "uen", "entity_name", "entity_type", "status", "registration_date", "status_date",
-                                 "level_no", "unit_no", "postal", "match_rule", "name_score", "chosen", "ssic"], out)
+            out.append(
+                [
+                    p["id"],
+                    e["uen"],
+                    e.get("entity_name", ""),
+                    e.get("entity_type_description", ""),
+                    e.get("entity_status_description", ""),
+                    e.get("registration_incorporation_date", ""),
+                    "",
+                    e.get("level_no", ""),
+                    e.get("unit_no", ""),
+                    e.get("postal_code", ""),
+                    rule,
+                    f"{s:.2f}",
+                    1 if i == 0 else 0,
+                    e.get("primary_ssic_code", ""),
+                ]
+            )
+    write_tsv(
+        RAW / "acra.tsv",
+        [
+            "place_id",
+            "uen",
+            "entity_name",
+            "entity_type",
+            "status",
+            "registration_date",
+            "status_date",
+            "level_no",
+            "unit_no",
+            "postal",
+            "match_rule",
+            "name_score",
+            "chosen",
+            "ssic",
+        ],
+        out,
+    )
     return out
 
 
 def stage_fnb(acra, rings):
     """Tampines F&B universe: primary SSIC 56xxx, postal code geocoded (OneMap) inside the Tampines planning area."""
-    fnb = [r for r in acra if r.get("primary_ssic_code", "").startswith("56") and len(r.get("postal_code", "")) == 6]
+    fnb = [
+        r
+        for r in acra
+        if r.get("primary_ssic_code", "").startswith("56")
+        and len(r.get("postal_code", "")) == 6
+    ]
+
     # Which postal sectors does Tampines use? Geocode every distinct F&B postal code in sector 52, and an evenly
     # sample (first, middle, last) of every 3-digit prefix in the neighbouring sectors; a prefix with any sampled
     # code inside the polygon is geocoded in full.
     def geocode(pc):
         hits = [x for x in onemap(pc, pages=1) if x.get("POSTAL") == pc]
-        return (float(hits[0]["LATITUDE"]), float(hits[0]["LONGITUDE"])) if hits else None
+        return (
+            (float(hits[0]["LATITUDE"]), float(hits[0]["LONGITUDE"])) if hits else None
+        )
+
     by_prefix = defaultdict(list)
     for pc in sorted({r["postal_code"] for r in fnb}):
         by_prefix[pc[:3]].append(pc)
@@ -397,7 +598,9 @@ def stage_fnb(acra, rings):
     fnb = [r for r in fnb if r["postal_code"] in geo]
     sector = defaultdict(Counter)
     for pc, c in geo.items():
-        sector[pc[:2]]["ungeocoded" if c is None else ("in" if inside(rings, *c) else "out")] += 1
+        sector[pc[:2]][
+            "ungeocoded" if c is None else ("in" if inside(rings, *c) else "out")
+        ] += 1
     out = []
     for r in fnb:
         c = geo[r["postal_code"]]
@@ -407,11 +610,35 @@ def stage_fnb(acra, rings):
             rule = "ssic56+sector52-ungeocoded"
         else:
             continue
-        out.append([r["uen"], r.get("entity_name", ""), r.get("entity_type_description", ""), r.get("entity_status_description", ""),
-                    r.get("registration_incorporation_date", ""), "", r["postal_code"], r["primary_ssic_code"], rule])
+        out.append(
+            [
+                r["uen"],
+                r.get("entity_name", ""),
+                r.get("entity_type_description", ""),
+                r.get("entity_status_description", ""),
+                r.get("registration_incorporation_date", ""),
+                "",
+                r["postal_code"],
+                r["primary_ssic_code"],
+                rule,
+            ]
+        )
     out.sort(key=lambda x: (x[4], x[0]))
-    write_tsv(RAW / "acra_tampines_fnb.tsv", ["uen", "entity_name", "entity_type", "status", "registration_date", "status_date",
-                                              "postal", "ssic", "rule"], out)
+    write_tsv(
+        RAW / "acra_tampines_fnb.tsv",
+        [
+            "uen",
+            "entity_name",
+            "entity_type",
+            "status",
+            "registration_date",
+            "status_date",
+            "postal",
+            "ssic",
+            "rule",
+        ],
+        out,
+    )
     return out, sector
 
 
@@ -420,13 +647,17 @@ def rates(fnb, snapshot):
     constant-hazard rate that fits those current-status observations (each entity observed once, alive or not)."""
     T = date.fromisoformat(snapshot)
     # SSIC 2020 classes, as the descriptions in the data itself label them
-    kinds = {"all 56xxx": lambda s: True,
-             "restaurant (56111 restaurants)": lambda s: s == "56111",
-             "cafe (56112 cafes, coffee houses, snack bars)": lambda s: s == "56112",
-             "fast food (56121 fast food outlets)": lambda s: s == "56121",
-             "hawker (56140 food stalls)": lambda s: s == "56140",
-             "coffee shop / food court operator (56122)": lambda s: s == "56122",
-             "other (56123 kiosks, 56130 pubs, 56200 caterers)": lambda s: s in ("56123", "56130", "56200")}
+    kinds = {
+        "all 56xxx": lambda s: True,
+        "restaurant (56111 restaurants)": lambda s: s == "56111",
+        "cafe (56112 cafes, coffee houses, snack bars)": lambda s: s == "56112",
+        "fast food (56121 fast food outlets)": lambda s: s == "56121",
+        "hawker (56140 food stalls)": lambda s: s == "56140",
+        "coffee shop / food court operator (56122)": lambda s: s == "56122",
+        "other (56123 kiosks, 56130 pubs, 56200 caterers)": lambda s: (
+            s in ("56123", "56130", "56200")
+        ),
+    }
     out = []
     for kname, kf in kinds.items():
         obs = []
@@ -444,10 +675,25 @@ def rates(fnb, snapshot):
         for y in range(2016, T.year + 1):
             c = [o for o in obs if o[0] == y]
             if c:
-                out.append([kname, f"cohort {y}", len(c), sum(o[2] for o in c), f"{sum(o[2] for o in c) / len(c):.3f}", f"{sum(o[1] for o in c) / len(c):.2f}", "", ""])
+                out.append(
+                    [
+                        kname,
+                        f"cohort {y}",
+                        len(c),
+                        sum(o[2] for o in c),
+                        f"{sum(o[2] for o in c) / len(c):.3f}",
+                        f"{sum(o[1] for o in c) / len(c):.2f}",
+                        "",
+                        "",
+                    ]
+                )
+
         # MLE of h for current-status data: alive -> exp(-h a), dead -> 1 - exp(-h a). Golden-section on log h.
         def nll(h):
-            return -sum(math.log(1 - math.exp(-h * a)) if dead else -h * a for _, a, dead in obs)
+            return -sum(
+                math.log(1 - math.exp(-h * a)) if dead else -h * a for _, a, dead in obs
+            )
+
         if obs and any(o[2] for o in obs) and not all(o[2] for o in obs):
             lo, hi = math.log(1e-4), math.log(5.0)
             g = (math.sqrt(5) - 1) / 2
@@ -458,14 +704,37 @@ def rates(fnb, snapshot):
                 else:
                     lo = a
             h = math.exp((lo + hi) / 2)
-            out.append([kname, "registered 2016+, constant hazard", len(obs), sum(o[2] for o in obs),
-                        f"{sum(o[2] for o in obs) / len(obs):.3f}", f"{sum(o[1] for o in obs) / len(obs):.2f}", f"{h:.4f}", f"{1 - math.exp(-h):.3f}"])
-    write_tsv(RAW / "survival_rates.tsv", ["kind", "group", "entities", "not_live_at_snapshot", "share_not_live", "mean_age_at_snapshot_y",
-                                           "hazard_per_entity_year", "annual_closure_prob"], out)
+            out.append(
+                [
+                    kname,
+                    "registered 2016+, constant hazard",
+                    len(obs),
+                    sum(o[2] for o in obs),
+                    f"{sum(o[2] for o in obs) / len(obs):.3f}",
+                    f"{sum(o[1] for o in obs) / len(obs):.2f}",
+                    f"{h:.4f}",
+                    f"{1 - math.exp(-h):.3f}",
+                ]
+            )
+    write_tsv(
+        RAW / "survival_rates.tsv",
+        [
+            "kind",
+            "group",
+            "entities",
+            "not_live_at_snapshot",
+            "share_not_live",
+            "mean_age_at_snapshot_y",
+            "hazard_per_entity_year",
+            "annual_closure_prob",
+        ],
+        out,
+    )
     return out
 
 
 # ---------------------------------------------------------------- OSM matching
+
 
 def stage_osm(rows):
     out = []
@@ -490,18 +759,55 @@ def stage_osm(rows):
         if best is None:
             continue
         d, s, e = best
-        hist_data = fetch(f"{OSM}/{e['type']}/{e['id']}/history.json", CACHE / f"osm/history/{e['type']}{e['id']}.json", gap=1.5)
+        hist_data = fetch(
+            f"{OSM}/{e['type']}/{e['id']}/history.json",
+            CACHE / f"osm/history/{e['type']}{e['id']}.json",
+            gap=1.5,
+        )
         if not hist_data or not hist_data.get("elements"):
             continue
         hist = hist_data["elements"]
-        names = {v.get("tags", {}).get("name", "").strip().casefold() for v in hist} - {""}
+        names = {v.get("tags", {}).get("name", "").strip().casefold() for v in hist} - {
+            ""
+        }
         last = hist[-1]
         lt = last.get("tags", {})
-        disused = int(last.get("visible") is False or any(k.startswith(("disused:", "was:", "abandoned:", "removed:")) for k in lt))
-        out.append([p["id"], e["type"], e["id"], e.get("tags", {}).get("name", ""), f"{d:.0f}", f"{s:.2f}",
-                    hist[0]["timestamp"], last["timestamp"], int(len(names) > 1), disused])
-    write_tsv(RAW / "osm.tsv", ["place_id", "osm_type", "osm_id", "osm_name", "distance_m", "name_score", "first_version",
-                                "last_version", "name_changed", "disused"], out)
+        disused = int(
+            last.get("visible") is False
+            or any(
+                k.startswith(("disused:", "was:", "abandoned:", "removed:")) for k in lt
+            )
+        )
+        out.append(
+            [
+                p["id"],
+                e["type"],
+                e["id"],
+                e.get("tags", {}).get("name", ""),
+                f"{d:.0f}",
+                f"{s:.2f}",
+                hist[0]["timestamp"],
+                last["timestamp"],
+                int(len(names) > 1),
+                disused,
+            ]
+        )
+    write_tsv(
+        RAW / "osm.tsv",
+        [
+            "place_id",
+            "osm_type",
+            "osm_id",
+            "osm_name",
+            "distance_m",
+            "name_score",
+            "first_version",
+            "last_version",
+            "name_changed",
+            "disused",
+        ],
+        out,
+    )
     return out
 
 
@@ -511,13 +817,23 @@ def main():
     postal_rows = stage_postal(rows)
     rings = tampines_polygon()
     postals = {r[1] for r in postal_rows if r[1]}
-    acra, fields, total = acra_rows(postals, {"46", "47", "48", "49", "50", "51", "52", "53", "54", "82"})
-    log(f"ACRA: {total} entities scanned; fields: {', '.join(f for f in fields if not f.startswith(('former', 'uen_of', 'name_of')))}")
+    acra, fields, total = acra_rows(
+        postals, {"46", "47", "48", "49", "50", "51", "52", "53", "54", "82"}
+    )
+    log(
+        f"ACRA: {total} entities scanned; fields: {', '.join(f for f in fields if not f.startswith(('former', 'uen_of', 'name_of')))}"
+    )
     log(f"ACRA snapshot (latest dataset update): {SNAPSHOT}")
-    log("ACRA status values in kept rows:", dict(Counter(r.get("entity_status_description", "") for r in acra)))
+    log(
+        "ACRA status values in kept rows:",
+        dict(Counter(r.get("entity_status_description", "") for r in acra)),
+    )
     stage_acra(rows, postal_rows, acra)
     fnb, sector = stage_fnb(acra, rings)
-    log("F&B postal codes by sector (in / out of Tampines polygon):", {k: dict(v) for k, v in sorted(sector.items())})
+    log(
+        "F&B postal codes by sector (in / out of Tampines polygon):",
+        {k: dict(v) for k, v in sorted(sector.items())},
+    )
     rates(fnb, SNAPSHOT)
     stage_osm(rows)
     summary(rows)
@@ -525,7 +841,9 @@ def main():
 
 def summary(rows):
     """Counts quoted in README-survival.md, read back from the written TSVs."""
-    rd = lambda n: list(csv.DictReader((RAW / n).open(encoding="utf-8"), delimiter="\t"))
+    rd = lambda n: list(
+        csv.DictReader((RAW / n).open(encoding="utf-8"), delimiter="\t")
+    )
     acra, osm = rd("acra.tsv"), rd("osm.tsv")
     chosen = {a["place_id"]: a for a in acra if a["chosen"] == "1"}
     om = {o["place_id"]: o for o in osm}
@@ -533,11 +851,19 @@ def summary(rows):
         ids = [p["id"] for p in rows if p["kind"] == k]
         m = [chosen[i] for i in ids if i in chosen]
         rule = Counter(a["match_rule"] for a in m)
-        log(f"kind {k}: {len(ids)} places | ACRA chosen {len(m)} (unit+name {rule['unit+name']}, unit {rule['unit']}, name {rule['name']}); "
+        log(
+            f"kind {k}: {len(ids)} places | ACRA chosen {len(m)} (unit+name {rule['unit+name']}, unit {rule['unit']}, name {rule['name']}); "
             f"of which live {sum(is_live(a['status']) for a in m)}, SSIC 56 {sum(a['ssic'].startswith('56') for a in m)}, "
             f"live and SSIC 56 {sum(is_live(a['status']) and a['ssic'].startswith('56') for a in m)} | unmatched {len(ids) - len(m)} | "
-            f"OSM matched {sum(i in om for i in ids)} (score >= 0.8: {sum(i in om and float(om[i]['name_score']) >= 0.8 for i in ids)})")
-    log(f"ACRA candidate rows {len(acra)}: " + ", ".join(f"{k} {v}" for k, v in Counter(a["match_rule"] for a in acra).items()))
+            f"OSM matched {sum(i in om for i in ids)} (score >= 0.8: {sum(i in om and float(om[i]['name_score']) >= 0.8 for i in ids)})"
+        )
+    log(
+        f"ACRA candidate rows {len(acra)}: "
+        + ", ".join(
+            f"{k} {v}" for k, v in Counter(a["match_rule"] for a in acra).items()
+        )
+    )
+
 
 if __name__ == "__main__":
     main()

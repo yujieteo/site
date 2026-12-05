@@ -1,4 +1,5 @@
 """Regression checks for extracting from a guide that the address parser reduced to one venue."""
+
 import csv
 import json
 import tempfile
@@ -14,7 +15,11 @@ class PriceScopeTest(unittest.TestCase):
     def scope(self, source, unit="#B1-02"):
         ad = {"postal": "608532", "unit": unit}
         item = {"name": "Tan Yu", "addrs": [ad]}
-        post = {"title": "Tan Yu and other places at Westgate", "url": "https://example.sg/tan-yu-westgate/", "html": source}
+        post = {
+            "title": "Tan Yu and other places at Westgate",
+            "url": "https://example.sg/tan-yu-westgate/",
+            "html": source,
+        }
         return branch_section(post, {"items": [item]}, item, ad, plain(source))
 
     def test_guide_classified_from_original_headings(self):
@@ -31,7 +36,10 @@ class PriceScopeTest(unittest.TestCase):
         self.assertEqual("", self.scope(source))
 
     def test_single_branch_article(self):
-        self.assertIn("Whole fish", self.scope("<p>Whole fish ($52) at Tan Yu. Singapore 608532 #B1-02.</p>"))
+        self.assertIn(
+            "Whole fish",
+            self.scope("<p>Whole fish ($52) at Tan Yu. Singapore 608532 #B1-02.</p>"),
+        )
 
     def test_main_recovers_quoted_and_flags_ambiguous(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -93,7 +101,9 @@ class PriceScopeTest(unittest.TestCase):
                     ],
                 },
             ]
-            (cache / "parsed/eatbook.jsonl").write_text("\n".join(json.dumps(x) for x in parsed_lines) + "\n")
+            (cache / "parsed/eatbook.jsonl").write_text(
+                "\n".join(json.dumps(x) for x in parsed_lines) + "\n"
+            )
             (cache / "posts/eatbook.jsonl").write_text(
                 json.dumps(
                     {
@@ -121,8 +131,13 @@ class PriceScopeTest(unittest.TestCase):
             with (raw / "ambiguous_prices.tsv").open() as f:
                 ambig = list(csv.DictReader(f, delimiter="\t"))
             reasons = {(r["place_id"], r["dish"]): r["reason"] for r in ambig}
-            self.assertEqual(reasons[("s00001", "200g")], "label gives only a date or a weight")
-            self.assertEqual(reasons[("s00002", "Chicken Rice")], "multiple outlet addresses in source item")
+            self.assertEqual(
+                reasons[("s00001", "200g")], "label gives only a date or a weight"
+            )
+            self.assertEqual(
+                reasons[("s00002", "Chicken Rice")],
+                "multiple outlet addresses in source item",
+            )
 
 
 if __name__ == "__main__":

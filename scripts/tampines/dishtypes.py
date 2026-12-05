@@ -4,21 +4,38 @@ The first matching rule wins. Form rules come first (dessert, buffet, pasta and 
 ramen, porridge), then the cuisine types the pre-registration names (Korean, Thai, Mexican and
 Middle Eastern), then the general forms. Anything left is "other".
 """
+
 import re
 
 TYPES = [
-    "noodles", "rice", "porridge_soup", "bread_prata", "small_plates", "burger_sandwich",
-    "pasta_pizza", "jp_bowl_sushi", "ramen", "western_main", "korean", "thai", "mex_me",
-    "dessert_snack", "other",
+    "noodles",
+    "rice",
+    "porridge_soup",
+    "bread_prata",
+    "small_plates",
+    "burger_sandwich",
+    "pasta_pizza",
+    "jp_bowl_sushi",
+    "ramen",
+    "western_main",
+    "korean",
+    "thai",
+    "mex_me",
+    "dessert_snack",
+    "other",
 ]
+
 
 def _has(name: str, words: str) -> bool:
     return re.search(rf"\b(?:{words})", name) is not None
 
+
 PASTA = r"pasta|spaghetti|fettuccine|rigatoni|tagliatelle|pappardelle|linguine|lasagn|agnolotti|ravioli|orecchiette|tagliolini|gigli|paccheri|mafaldine|aglio (?:e )?olio|carbonara|bolognese|bolognaise|vongole|marinara|arrabbiata|orzo|mac (?:&|and) cheese|pizza|cacio e pepe"
 NOODLE = r"noodle|mee|mie\b|hor ?fun|kway teow|bee hoon|laksa|ban mian|pho\b|udon|soba|kolo|wanton|lor mee|jjajangmyeon|jjapagetti|naengmyeon|kway chap|bun noodle|ramyeon"
 RICE = r"rice|nasi|\bdon\b|don\b|bowl|biryani|briyani|lontong|bibimbap|bokkeumbab|penyet|gepuk|set meal|value set|rendang set|goreng set|trotter set|paella|risotto"
-PORRIDGE = r"porridge|congee|soup|double boiled|stew|jjigae|gukbap|daktoritang|bak kut teh"
+PORRIDGE = (
+    r"porridge|congee|soup|double boiled|stew|jjigae|gukbap|daktoritang|bak kut teh"
+)
 BREAD = r"thosai|dosai|prata|murtabak|roti|naan|chapati"
 SMALL = r"dim sum|kang ?kong|lala|coffee pork|chilli crab|salted egg|pig liver|prawn paste|stingray|nachos|wings combo|rojak|carrot cake|tofu|bean curd|tokpokki|k-chicken|meatball|fu rong|har lok"
 WESTERN = r"steak|chop|chicken|fish|salmon|lamb|duck|benedict|shakshuka|breakfast|porchetta|peposo|guazzetto|bangers|rosti|cutlet|dory|seabass|hake|lobster|beef cheek|waffle|platter|teppan|hamburg"

@@ -7,6 +7,7 @@ Writes $SGFOOD_CACHE/parsed/OUTLET.jsonl, one line per article in the window:
 
 Run:  uv run --no-project --with beautifulsoup4 --with lxml python scripts/singapore-food/parse.py [outlet ...]
 """
+
 from __future__ import annotations
 
 import csv
@@ -25,7 +26,14 @@ from guides import page_dates, sponsorship, title_of, BODY_SELECTORS, _densest  
 from web import CACHE, path_of  # noqa: E402
 
 WINDOW = "2023-01-01"
-API_OUTLETS = ["eatbook", "sethlui", "danielfooddiary", "ieatishootipost", "thesmartlocal", "honeycombers"]
+API_OUTLETS = [
+    "eatbook",
+    "sethlui",
+    "danielfooddiary",
+    "ieatishootipost",
+    "thesmartlocal",
+    "honeycombers",
+]
 PAGE_OUTLETS = ["misstamchiak", "hungrygowhere"]
 
 POSTAL = re.compile(r"(?:\bSingapore|\bS['’]?pore|\bSG|\bS)\s*[\(,]?\s*(\d{6})\b")
@@ -56,15 +64,149 @@ NOT_FOOD = re.compile(
     r"credit cards?|airlines?|flights?|cruises?|itinerary|instant noodles|snacks? to buy|cooking classes?|baking classes?|workshops?|wholesale|suppliers?)\b",
     re.I,
 )
-FESTIVE = re.compile(r"\b(?:christmas|xmas|cny|chinese new year|lunar new year|reunion|mooncakes?|mid[- ]autumn|rice dumplings?|bak chang|hari raya|ramadan|iftar|deepavali|valentine|mother'?s day|father'?s day|national day|log ?cakes?|yu ?sheng|pen ?cai|turkeys?|festive|1[- ]for[- ]1|one[- ]for[- ]one|promo(?:tion)?s?|deals?|discounts?|\d+% off|vouchers?|giveaway|takeaways?|deliver(?:y|ies))\b", re.I)
-CLOSED = re.compile(r"\b(?:has closed|have closed|is closing|are closing|to close|closes (?:down|for good|after)|closing (?:down|for good|after|its doors)|closed (?:down|for good|permanently)|shut(?:s|ting)? down|last day|ceas(?:e|es|ing) operations?|calls? it quits|bids? farewell)\b", re.I)
+FESTIVE = re.compile(
+    r"\b(?:christmas|xmas|cny|chinese new year|lunar new year|reunion|mooncakes?|mid[- ]autumn|rice dumplings?|bak chang|hari raya|ramadan|iftar|deepavali|valentine|mother'?s day|father'?s day|national day|log ?cakes?|yu ?sheng|pen ?cai|turkeys?|festive|1[- ]for[- ]1|one[- ]for[- ]one|promo(?:tion)?s?|deals?|discounts?|\d+% off|vouchers?|giveaway|takeaways?|deliver(?:y|ies))\b",
+    re.I,
+)
+CLOSED = re.compile(
+    r"\b(?:has closed|have closed|is closing|are closing|to close|closes (?:down|for good|after)|closing (?:down|for good|after|its doors)|closed (?:down|for good|permanently)|shut(?:s|ting)? down|last day|ceas(?:e|es|ing) operations?|calls? it quits|bids? farewell)\b",
+    re.I,
+)
 
 # Headings that are never a place.
-NOT_NAME = re.compile(r"^(?:the verdict|find out more|is it worth|ambience at|food at|what we (?:ate|tried|liked)|how to|where to|why |our (?:verdict|thoughts)|final verdict|worth (?:a|the)|directions?|getting here|parking|reservations?|book (?:a|now)|stall details|restaurant details|details|information|info|table of contents|contents|key takeaways|tl;?dr|read (?:this|our)|check out|conclusion|final thoughts?|verdict|summary|introduction|overview|faq|frequently asked|how to get|getting there|what to (?:eat|order|expect)|menu|price|prices|food|ambien[ct]e|service|the food|the place|address|opening hours|other related|related|also read|read (?:more|also)|you may|expected damage|our rating|rating|pros|cons|recommended dishes|photos?|video|map|contact|about|in summary|honourable mentions?|bonus|monday|tuesday|wednesday|thursday|friday|saturday|sunday)\b", re.I)
-ADDR_START = re.compile(r"^(?:address\b|addr\b|location\b|where\b|blk\b|block\b|\d|#|[A-Z]?\d+[A-Z]?\s)", re.I)
-ADDR_WORD = re.compile(r"\b(?:road|rd|street|st|avenue|ave|drive|dr|lane|lorong|lor|jalan|jln|crescent|cres|place|walk|way|link|boulevard|blvd|central|quay|terrace|close|rise|hill|park|square|view|green|bukit|tanjong|upper|north|south|east|west)\b\.?", re.I)
+NOT_NAME = re.compile(
+    r"^(?:the verdict|find out more|is it worth|ambience at|food at|what we (?:ate|tried|liked)|how to|where to|why |our (?:verdict|thoughts)|final verdict|worth (?:a|the)|directions?|getting here|parking|reservations?|book (?:a|now)|stall details|restaurant details|details|information|info|table of contents|contents|key takeaways|tl;?dr|read (?:this|our)|check out|conclusion|final thoughts?|verdict|summary|introduction|overview|faq|frequently asked|how to get|getting there|what to (?:eat|order|expect)|menu|price|prices|food|ambien[ct]e|service|the food|the place|address|opening hours|other related|related|also read|read (?:more|also)|you may|expected damage|our rating|rating|pros|cons|recommended dishes|photos?|video|map|contact|about|in summary|honourable mentions?|bonus|monday|tuesday|wednesday|thursday|friday|saturday|sunday)\b",
+    re.I,
+)
+ADDR_START = re.compile(
+    r"^(?:address\b|addr\b|location\b|where\b|blk\b|block\b|\d|#|[A-Z]?\d+[A-Z]?\s)",
+    re.I,
+)
+ADDR_WORD = re.compile(
+    r"\b(?:road|rd|street|st|avenue|ave|drive|dr|lane|lorong|lor|jalan|jln|crescent|cres|place|walk|way|link|boulevard|blvd|central|quay|terrace|close|rise|hill|park|square|view|green|bukit|tanjong|upper|north|south|east|west)\b\.?",
+    re.I,
+)
 
-LEAD = {"the", "their", "a", "an", "our", "my", "try", "get", "order", "go", "for", "opt", "have", "enjoy", "also", "other", "others", "each", "every", "and", "or", "but", "with", "from", "this", "that", "these", "those", "its", "it", "we", "i", "you", "if", "while", "when", "at", "on", "in", "as", "like", "including", "include", "includes", "such", "both", "either", "pair", "add", "choose", "pick", "grab", "share", "start", "end", "finish", "then", "there", "here", "priced", "signature", "popular", "classic", "famous", "new", "house", "homemade", "handmade", "special", "is", "are", "was", "were", "be", "no", "not", "only", "just", "even", "more", "most", "plus", "of", "to", "by", "his", "her", "your", "one", "two", "three", "between", "namely", "especially", "particularly", "whereas", "though", "although", "because", "since", "so", "do", "don't", "must-try", "ordered", "had", "got", "tried", "came", "comes", "came", "which", "what", "where", "who", "how", "u.p", "usual"}
+LEAD = {
+    "the",
+    "their",
+    "a",
+    "an",
+    "our",
+    "my",
+    "try",
+    "get",
+    "order",
+    "go",
+    "for",
+    "opt",
+    "have",
+    "enjoy",
+    "also",
+    "other",
+    "others",
+    "each",
+    "every",
+    "and",
+    "or",
+    "but",
+    "with",
+    "from",
+    "this",
+    "that",
+    "these",
+    "those",
+    "its",
+    "it",
+    "we",
+    "i",
+    "you",
+    "if",
+    "while",
+    "when",
+    "at",
+    "on",
+    "in",
+    "as",
+    "like",
+    "including",
+    "include",
+    "includes",
+    "such",
+    "both",
+    "either",
+    "pair",
+    "add",
+    "choose",
+    "pick",
+    "grab",
+    "share",
+    "start",
+    "end",
+    "finish",
+    "then",
+    "there",
+    "here",
+    "priced",
+    "signature",
+    "popular",
+    "classic",
+    "famous",
+    "new",
+    "house",
+    "homemade",
+    "handmade",
+    "special",
+    "is",
+    "are",
+    "was",
+    "were",
+    "be",
+    "no",
+    "not",
+    "only",
+    "just",
+    "even",
+    "more",
+    "most",
+    "plus",
+    "of",
+    "to",
+    "by",
+    "his",
+    "her",
+    "your",
+    "one",
+    "two",
+    "three",
+    "between",
+    "namely",
+    "especially",
+    "particularly",
+    "whereas",
+    "though",
+    "although",
+    "because",
+    "since",
+    "so",
+    "do",
+    "don't",
+    "must-try",
+    "ordered",
+    "had",
+    "got",
+    "tried",
+    "came",
+    "comes",
+    "came",
+    "which",
+    "what",
+    "where",
+    "who",
+    "how",
+    "u.p",
+    "usual",
+}
 CONNECT = r"with|and|of|in|on|the|a|de|la|le|e|al|con|di|du|au|aux|n['’]|&|\+|w/|x|à|ala|à la|or"
 WORD = r"[A-Z0-9À-Þ][\w'’\-&/éèêàùçñöüÉ]*(?:\.\w+)*"
 DISH = re.compile(
@@ -72,12 +214,24 @@ DISH = re.compile(
     r"[\(\[]\s*((?:from|fr|frm|starting from|starts from|starts at|about|approx\.?|~)?\s*S?\$\s?\d{1,3}(?:[.,]\d{1,2})?(?:\s?\+{1,2})?(?:\s*(?:/|,|or|to|-|–)\s*S?\$?\s?\d{1,3}(?:[.,]\d{1,2})?(?:\s?\+{1,2})?)*)([^\)\]]{0,60})[\)\]]"
 )
 ONE_PRICE = re.compile(r"\$?\s?(\d{1,3}(?:[.,]\d{1,2})?)\s?(\+{0,2})")
-SHARED = re.compile(r"\b(?:for (?:two|three|four|five|six|2|3|4|5|6|\d+ ?pax)|serves|good for|feeds|\d+ ?(?:-|to) ?\d+ ?pax|per (?:kg|100 ?g|dozen|bottle|jug|tower|bucket|box)|/ ?(?:kg|100 ?g)|whole|buffet|set for)\b", re.I)
-PROMO = re.compile(r"\b(?:u\.?p\.?|usual|promo|promotion|discount|off|happy hour|student|member|voucher|deal|1-for-1)\b", re.I)
+SHARED = re.compile(
+    r"\b(?:for (?:two|three|four|five|six|2|3|4|5|6|\d+ ?pax)|serves|good for|feeds|\d+ ?(?:-|to) ?\d+ ?pax|per (?:kg|100 ?g|dozen|bottle|jug|tower|bucket|box)|/ ?(?:kg|100 ?g)|whole|buffet|set for)\b",
+    re.I,
+)
+PROMO = re.compile(
+    r"\b(?:u\.?p\.?|usual|promo|promotion|discount|off|happy hour|student|member|voucher|deal|1-for-1)\b",
+    re.I,
+)
 
 
 def clean(s: str) -> str:
-    s = unicodedata.normalize("NFKC", s).replace("’", "'").replace("‘", "'").replace("“", '"').replace("”", '"')
+    s = (
+        unicodedata.normalize("NFKC", s)
+        .replace("’", "'")
+        .replace("‘", "'")
+        .replace("“", '"')
+        .replace("”", '"')
+    )
     return re.sub(r"[ \t\xa0]+", " ", s).strip()
 
 
@@ -87,7 +241,20 @@ def blocks_of(html: str) -> list[tuple[str, str]]:
         soup = BeautifulSoup(html, "lxml")
     except Exception:
         soup = BeautifulSoup(html, "html.parser")
-    for tag in soup.find_all(["script", "style", "noscript", "iframe", "form", "figure", "figcaption", "svg", "nav", "aside"]):
+    for tag in soup.find_all(
+        [
+            "script",
+            "style",
+            "noscript",
+            "iframe",
+            "form",
+            "figure",
+            "figcaption",
+            "svg",
+            "nav",
+            "aside",
+        ]
+    ):
         tag.decompose()
     for br in soup.find_all("br"):
         br.replace_with(BR)
@@ -124,49 +291,139 @@ SENTENCE = re.compile(
     r"get|enjoy|love|loved|taking|refuel|excellent|comes?|brings?|returns?|debuts?|arrives?|lands?|should|don't|not|more|off|free|only|just|every|also|their|its|it's|they|from|over|"
     r"best|top|cheap|affordable|new|things|reasons|ways|tips|guide|review|verdict|thoughts|menu|price|prices|promo|deal|deals)\b|[%$?!]"
 )
-STARTER = re.compile(r"^(?:Why|How|What|Where|When|Viral|Inventor|Inside|An Inside|A Look|From|This|These|Things|Reasons|Review|Here|There|Do I|Is It|We|If|Get|At|On|For|Order|Background|Exclusive|Notes|Tips|Update|Updated|Editor|Photo|Photos|Image|Credit|Source|Read|See|Also|More|Other|Others|Check|Reserve|Visit|Follow|Website|Facebook|Instagram|Address|Opening|Hours|Price|Prices|Menu|The World's|World's|Singapore's|Asia's|(?:January|February|March|April|May|June|July|August|September|October|November|December) 20\d\d)\b")
-AREA_NAME = re.compile(r"(?:bugis|chinatown|orchard|katong|joo chiat|tiong bahru|holland village|dempsey|sentosa|jurong|jurong east|jurong west|tampines|bedok|yishun|woodlands|punggol|sengkang|hougang|serangoon|ang mo kio|bishan|toa payoh|clementi|bukit timah|bukit batok|bukit panjang|bukit merah|queenstown|geylang|kallang|novena|marine parade|pasir ris|changi|sembawang|choa chu kang|upper thomson|thomson|east coast|river valley|robertson quay|clarke quay|boat quay|tanjong pagar|telok ayer|raffles place|marina bay|city hall|dhoby ghaut|somerset|little india|kampong glam|haji lane|arab street|jalan besar|lavender|farrer park|balestier|macpherson|paya lebar|eunos|kembangan|siglap|tanjong katong|newton|bukit timah road|buona vista|one-north|harbourfront|vivocity|east siders|west siders|north siders)", re.I)
-VERB_CUT = re.compile(r"\s+(?:has|have|is|are|opens?|reopens?|reopening|closes?|moves?|opening|to open|launch(?:es|ed)?|serves?|sells?|offers?|returns?|brings?|now (?:open|has|in|at)|will|review)\b.*$", re.I)
+STARTER = re.compile(
+    r"^(?:Why|How|What|Where|When|Viral|Inventor|Inside|An Inside|A Look|From|This|These|Things|Reasons|Review|Here|There|Do I|Is It|We|If|Get|At|On|For|Order|Background|Exclusive|Notes|Tips|Update|Updated|Editor|Photo|Photos|Image|Credit|Source|Read|See|Also|More|Other|Others|Check|Reserve|Visit|Follow|Website|Facebook|Instagram|Address|Opening|Hours|Price|Prices|Menu|The World's|World's|Singapore's|Asia's|(?:January|February|March|April|May|June|July|August|September|October|November|December) 20\d\d)\b"
+)
+AREA_NAME = re.compile(
+    r"(?:bugis|chinatown|orchard|katong|joo chiat|tiong bahru|holland village|dempsey|sentosa|jurong|jurong east|jurong west|tampines|bedok|yishun|woodlands|punggol|sengkang|hougang|serangoon|ang mo kio|bishan|toa payoh|clementi|bukit timah|bukit batok|bukit panjang|bukit merah|queenstown|geylang|kallang|novena|marine parade|pasir ris|changi|sembawang|choa chu kang|upper thomson|thomson|east coast|river valley|robertson quay|clarke quay|boat quay|tanjong pagar|telok ayer|raffles place|marina bay|city hall|dhoby ghaut|somerset|little india|kampong glam|haji lane|arab street|jalan besar|lavender|farrer park|balestier|macpherson|paya lebar|eunos|kembangan|siglap|tanjong katong|newton|bukit timah road|buona vista|one-north|harbourfront|vivocity|east siders|west siders|north siders)",
+    re.I,
+)
+VERB_CUT = re.compile(
+    r"\s+(?:has|have|is|are|opens?|reopens?|reopening|closes?|moves?|opening|to open|launch(?:es|ed)?|serves?|sells?|offers?|returns?|brings?|now (?:open|has|in|at)|will|review)\b.*$",
+    re.I,
+)
 
 
-LOWER_OK = {"and", "by", "of", "the", "at", "de", "la", "le", "du", "di", "da", "el", "in", "on", "n", "x", "&", "@", "a", "to", "for", "with", "e", "y", "van", "von", "al"}
-GENERIC_NAME = re.compile(r"(?:snacks?|desserts?|mains?|drinks?|food|lunch|dinner|breakfast|brunch|supper|sides?|starters?|appetisers?|appetizers?|beverages?|coffee|tea|cocktails?|ambience|service|interior|location|overall|others?|bonus|noodles?|rice|seafood|sweets?|pastries|bakes|cakes?|western|chinese|japanese|korean|thai|indian|malay|halal|vegetarian|central|north|south|east|west|north-?east|town|cbd|orchard|"
-    r"ice kacang|ice kachang|chendol|hum chim peng(?: with glutinous rice)?|you tiao|kaya toast|curry puff|egg tarts?|soya beancurd|tau huay|chee cheong fun|economic rice|mixed rice|yong tau foo|oyster omelette|fried rice|fried bee hoon|wanton noodles?|minced meat noodles?|fishball noodles?|braised duck|roast meat|western food|indian food|malay food|thai food|korean food|japanese food|fish head steamboat|chicken rice|nasi lemak|bak chor mee|laksa|hokkien mee|char kway teow|wanton mee|carrot cake|fish soup|prawn noodles?|roti prata|satay|dim sum|bak kut teh|kway chap|lor mee|duck rice|mookata|hotpot|ramen|sushi|pizza|pasta|burgers?|steak)", re.I)
-VENUE_NAME = re.compile(r"\b(?:hawker centre|food centre|food center|market|mall|shopping centre|food village|mrt|plaza|interchange)$", re.I)
+LOWER_OK = {
+    "and",
+    "by",
+    "of",
+    "the",
+    "at",
+    "de",
+    "la",
+    "le",
+    "du",
+    "di",
+    "da",
+    "el",
+    "in",
+    "on",
+    "n",
+    "x",
+    "&",
+    "@",
+    "a",
+    "to",
+    "for",
+    "with",
+    "e",
+    "y",
+    "van",
+    "von",
+    "al",
+}
+GENERIC_NAME = re.compile(
+    r"(?:snacks?|desserts?|mains?|drinks?|food|lunch|dinner|breakfast|brunch|supper|sides?|starters?|appetisers?|appetizers?|beverages?|coffee|tea|cocktails?|ambience|service|interior|location|overall|others?|bonus|noodles?|rice|seafood|sweets?|pastries|bakes|cakes?|western|chinese|japanese|korean|thai|indian|malay|halal|vegetarian|central|north|south|east|west|north-?east|town|cbd|orchard|"
+    r"ice kacang|ice kachang|chendol|hum chim peng(?: with glutinous rice)?|you tiao|kaya toast|curry puff|egg tarts?|soya beancurd|tau huay|chee cheong fun|economic rice|mixed rice|yong tau foo|oyster omelette|fried rice|fried bee hoon|wanton noodles?|minced meat noodles?|fishball noodles?|braised duck|roast meat|western food|indian food|malay food|thai food|korean food|japanese food|fish head steamboat|chicken rice|nasi lemak|bak chor mee|laksa|hokkien mee|char kway teow|wanton mee|carrot cake|fish soup|prawn noodles?|roti prata|satay|dim sum|bak kut teh|kway chap|lor mee|duck rice|mookata|hotpot|ramen|sushi|pizza|pasta|burgers?|steak)",
+    re.I,
+)
+VENUE_NAME = re.compile(
+    r"\b(?:hawker centre|food centre|food center|market|mall|shopping centre|food village|mrt|plaza|interchange)$",
+    re.I,
+)
 
 
-COMMON_WORD = set("customisable customizable admission computer africa asia europe america overrun the yes okay ok no and or but with for from this that here there what why how when where who which more most best top new old good great nice big small hot cold sweet savoury spicy fresh cheap free open closed daily weekly today tomorrow tonight now soon later first second third last next final other others another all some any each every both one two three four five six seven eight nine ten price prices menu food foods drink drinks dish dishes meal meals set sets item items option options verdict review reviews summary conclusion intro overview note notes tips tip update updates bonus extra extras special specials signature signatures highlights highlight favourites favourite must try picks pick staff location address hours contact website instagram facebook parking halal vegetarian vegan takeaway delivery dine reservations reservation promotion promotions deals deal".split())
+COMMON_WORD = set(
+    "customisable customizable admission computer africa asia europe america overrun the yes okay ok no and or but with for from this that here there what why how when where who which more most best top new old good great nice big small hot cold sweet savoury spicy fresh cheap free open closed daily weekly today tomorrow tonight now soon later first second third last next final other others another all some any each every both one two three four five six seven eight nine ten price prices menu food foods drink drinks dish dishes meal meals set sets item items option options verdict review reviews summary conclusion intro overview note notes tips tip update updates bonus extra extras special specials signature signatures highlights highlight favourites favourite must try picks pick staff location address hours contact website instagram facebook parking halal vegetarian vegan takeaway delivery dine reservations reservation promotion promotions deals deal".split()
+)
 
 
 def plausible(t: str) -> str:
-    t = re.sub(r"^(?:Make a reservation (?:for|at)|Reserve a table at|Book a table at)\s+", "", t)
+    t = re.sub(
+        r"^(?:Make a reservation (?:for|at)|Reserve a table at|Book a table at)\s+",
+        "",
+        t,
+    )
     t = VERB_CUT.sub("", t)
     t = re.sub(r"\s*[\(\[][^\)\]]*[\)\]]\s*$", "", t)
     t = re.sub(r"\s*\$\d.*$", "", t)
     t = re.sub(r",\s+.*$", "", t) if len(t.split(",")[0]) >= 3 else t
     t = clean(t).strip(" .,:;-–*")
-    if not t or len(t) > 60 or len(t.split()) > 8 or NOT_NAME.match(t) or SENTENCE.search(t) or STARTER.match(t) or AREA_NAME.fullmatch(t):
+    if (
+        not t
+        or len(t) > 60
+        or len(t.split()) > 8
+        or NOT_NAME.match(t)
+        or SENTENCE.search(t)
+        or STARTER.match(t)
+        or AREA_NAME.fullmatch(t)
+    ):
         return ""
-    if not re.search(r"[A-Za-z]", t) or (not re.match(r"[A-Z0-9À-Þ'\"(]", t) and not (re.fullmatch(r"[a-z][\w.&'-]{3,}", t) and t not in COMMON_WORD)):
+    if not re.search(r"[A-Za-z]", t) or (
+        not re.match(r"[A-Z0-9À-Þ'\"(]", t)
+        and not (re.fullmatch(r"[a-z][\w.&'-]{3,}", t) and t not in COMMON_WORD)
+    ):
         return ""
     words = [w for w in re.split(r"[\s\-]+", t) if w and w.lower() not in LOWER_OK]
     if any(w[0].islower() for w in words[1:]):
         return ""  # a tagline in sentence case, not a name: after the first word, a name has no word in lower case
-    if GENERIC_NAME.fullmatch(t) or VENUE_NAME.search(t) or ";" in t or re.search(r"\b(?:From|Officially|Deal|Deals|Delivery|Hotel Singapore|Supermarket|Food Street|Centre|Museum|School|Fragrances|Outfitters|Guide|Complex|Collection|Chef|Edition|Temple|Gallery|Catering|Station|Food Fair|Christmas|City|Version|Options?|Items?|Dishes|Picks?|Mentions?)$", t):
+    if (
+        GENERIC_NAME.fullmatch(t)
+        or VENUE_NAME.search(t)
+        or ";" in t
+        or re.search(
+            r"\b(?:From|Officially|Deal|Deals|Delivery|Hotel Singapore|Supermarket|Food Street|Centre|Museum|School|Fragrances|Outfitters|Guide|Complex|Collection|Chef|Edition|Temple|Gallery|Catering|Station|Food Fair|Christmas|City|Version|Options?|Items?|Dishes|Picks?|Mentions?)$",
+            t,
+        )
+    ):
         return ""
     if len(t.split()) == 1 and (len(t) < 3 or t.lower() in COMMON_WORD):
         return ""
-    if re.search(r"\s(?:In|With|For|To|From|Has|Have|Is|Are|Opens|That|Which|Where|You|Your|This|Under|Below|Near|Till|Until|Including)(?:\s|$)", t):
+    if re.search(
+        r"\s(?:In|With|For|To|From|Has|Have|Is|Are|Opens|That|Which|Where|You|Your|This|Under|Below|Near|Till|Until|Including)(?:\s|$)",
+        t,
+    ):
         return ""  # a headline in title case, not a name
-    if re.match(r"\d+\+? (?:Best|Places|Eateries|Restaurants|Cafes|Stalls|Things|New|Must|Food|Hawker|Spots|Dishes|Ways|Reasons|Affordable|Cheap|Halal|Popular|Famous)\b", t) or re.match(r"(?:Buy \d|The Smart Local|TheSmartLocal|Eatbook|Seth Lui|Daniel Food Diary|Honeycombers|Miss Tam Chiak|HungryGoWhere|MasterChef|Ex-)", t, re.I):
+    if re.match(
+        r"\d+\+? (?:Best|Places|Eateries|Restaurants|Cafes|Stalls|Things|New|Must|Food|Hawker|Spots|Dishes|Ways|Reasons|Affordable|Cheap|Halal|Popular|Famous)\b",
+        t,
+    ) or re.match(
+        r"(?:Buy \d|The Smart Local|TheSmartLocal|Eatbook|Seth Lui|Daniel Food Diary|Honeycombers|Miss Tam Chiak|HungryGoWhere|MasterChef|Ex-)",
+        t,
+        re.I,
+    ):
         return ""
-    if re.search(r"(?:'s|') (?:Anniversary|New|Latest|First|Second|Third|Japanese|Korean|Summer|Winter|Christmas)\b", t) or re.search(r"\b(?:Menu|Outlet|Festival|Anniversary|Finalist|Pop-Up|Popup)$", t):
+    if re.search(
+        r"(?:'s|') (?:Anniversary|New|Latest|First|Second|Third|Japanese|Korean|Summer|Winter|Christmas)\b",
+        t,
+    ) or re.search(r"\b(?:Menu|Outlet|Festival|Anniversary|Finalist|Pop-Up|Popup)$", t):
         return ""
-    if re.match(r"(?:best for\b|best \w+(?: \w+){0,3} in singapore|otherwise\b)", t, re.I) or t.count("(") != t.count(")"):
+    if re.match(
+        r"(?:best for\b|best \w+(?: \w+){0,3} in singapore|otherwise\b)", t, re.I
+    ) or t.count("(") != t.count(")"):
         return ""
-    if re.match(r"\d{1,2}(?:\s*(?:to|-|–)\s*\d{1,2})? (?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\b", t, re.I) or POSTAL.search(t):
+    if re.match(
+        r"\d{1,2}(?:\s*(?:to|-|–)\s*\d{1,2})? (?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\b",
+        t,
+        re.I,
+    ) or POSTAL.search(t):
         return ""
-    if re.match(r"\d", t) and re.search(r"\b(?:road|rd|street|st|avenue|ave|drive|dr|lane|ln|lorong|crescent|cres|walk|way|link|boulevard|blvd|quay|terrace|close|rise|place|central|view|green|park)\.?$", t, re.I):
+    if re.match(r"\d", t) and re.search(
+        r"\b(?:road|rd|street|st|avenue|ave|drive|dr|lane|ln|lorong|crescent|cres|walk|way|link|boulevard|blvd|quay|terrace|close|rise|place|central|view|green|park)\.?$",
+        t,
+        re.I,
+    ):
         return ""  # a street address, not a name
     return t
 
@@ -175,7 +432,9 @@ def heading_name(text: str) -> str:
     m = re.search(r"\(([^()#]{3,60}),\s*#\s?B?\d", text)
     if m:
         text = m[1]
-    t = re.sub(r"^\s*(?:#?\d{1,3}\s*[\.\):\-–]\s*|\(\d{1,3}\)\s*)", "", text.replace("⏎", " "))
+    t = re.sub(
+        r"^\s*(?:#?\d{1,3}\s*[\.\):\-–]\s*|\(\d{1,3}\)\s*)", "", text.replace("⏎", " ")
+    )
     for n, part in enumerate(re.split(r"\s+[–—|]\s+|\s+-\s+|:\s+", t)[:2]):
         name = plausible(part)
         if name and (n == 0 or len(name.split()) <= 4):
@@ -191,12 +450,19 @@ def first_line_name(block: str) -> str:
         # "88 Congee, Blk 127 Lorong 1 Toa Payoh #02-29 Singapore 310127": a name, a comma, then the address.
         m = re.match(r"^([^,:|]{3,60})[,:]\s*(?:blk|block|\d|#)", block, re.I)
         if m and not ADDR_START.match(m[1]) and not ADDR_WORD.search(m[1]):
-            return heading_name(re.sub(r"\s+(?:Unit|Address|Location)$", "", m[1].strip()))
+            return heading_name(
+                re.sub(r"\s+(?:Unit|Address|Location)$", "", m[1].strip())
+            )
         return ""
     first = lines[0]
     if re.match(r"^address updated", first, re.I) and len(lines) > 2:
         first = lines[1]
-    if POSTAL.search(first) or UNIT.search(first) or ADDR_START.match(first) or re.search(r"\d{4}\s?\d{4}|\bam\b|\bpm\b|https?:|www\.", first, re.I):
+    if (
+        POSTAL.search(first)
+        or UNIT.search(first)
+        or ADDR_START.match(first)
+        or re.search(r"\d{4}\s?\d{4}|\bam\b|\bpm\b|https?:|www\.", first, re.I)
+    ):
         return ""
     return heading_name(first)
 
@@ -211,19 +477,49 @@ def prices_in(text: str) -> list[list]:
     out, seen = [], set()
     for m in DISH.finditer(text):
         words = m[1].split()
-        while words and (words[0].lower().strip(".,'") in LEAD or not words[0][0].isupper() and not words[0][0].isdigit()):
+        while words and (
+            words[0].lower().strip(".,'") in LEAD
+            or not words[0][0].isupper()
+            and not words[0][0].isdigit()
+        ):
             if words[0] == "You" and words[1:2] == ["Tiao"]:
                 break
             words.pop(0)
-        while words and words[-1].lower() in ("with", "and", "of", "in", "on", "the", "a", "or", "&", "x", "w/"):
+        while words and words[-1].lower() in (
+            "with",
+            "and",
+            "of",
+            "in",
+            "on",
+            "the",
+            "a",
+            "or",
+            "&",
+            "x",
+            "w/",
+        ):
             words.pop()
         dish = " ".join(words).strip(" .,:;-")
-        if len(dish) < 3 or len(words) > 9 or not re.search(r"[a-z]", dish) or re.fullmatch(r"[\d\s.]+", dish):
+        if (
+            len(dish) < 3
+            or len(words) > 9
+            or not re.search(r"[a-z]", dish)
+            or re.fullmatch(r"[\d\s.]+", dish)
+        ):
             continue
-        if re.fullmatch(r"(?:small|medium|regular|large|big|single|double|half|whole|full|hot|cold|iced|dine-in|takeaway|adult|adults|child|children|kids?|weekdays?|weekends?|lunch|dinner|\d+ ?(?:pcs?|pieces?|pax))", dish, re.I):
+        if re.fullmatch(
+            r"(?:small|medium|regular|large|big|single|double|half|whole|full|hot|cold|iced|dine-in|takeaway|adult|adults|child|children|kids?|weekdays?|weekends?|lunch|dinner|\d+ ?(?:pcs?|pieces?|pax))",
+            dish,
+            re.I,
+        ):
             continue  # a size or a sitting, not a dish
         note = clean(m[3])
-        if SHARED.search(note) or SHARED.search(dish) or PROMO.search(note) or PROMO.search(m[2]):
+        if (
+            SHARED.search(note)
+            or SHARED.search(dish)
+            or PROMO.search(note)
+            or PROMO.search(m[2])
+        ):
             continue
         found = ONE_PRICE.findall(m[2])
         vals = []
@@ -235,21 +531,47 @@ def prices_in(text: str) -> list[list]:
         if not vals:
             continue
         marks = [mk for _, mk in vals if mk]
-        mark = marks[0] if marks else ("++" if re.match(r"\s*\+\+", m[3]) else "+" if re.match(r"\s*\+", m[3]) else "")
+        mark = (
+            marks[0]
+            if marks
+            else (
+                "++"
+                if re.match(r"\s*\+\+", m[3])
+                else "+"
+                if re.match(r"\s*\+", m[3])
+                else ""
+            )
+        )
         if re.search(r"\bnett\b", note, re.I):
             mark = ""
         vals.sort()
-        price = vals[len(vals) // 2 if len(vals) % 2 else len(vals) // 2 - 1][0]  # the middle size; the lower of two
+        price = vals[len(vals) // 2 if len(vals) % 2 else len(vals) // 2 - 1][
+            0
+        ]  # the middle size; the lower of two
         key = norm(dish)
         if key in seen:
             continue
         seen.add(key)
-        out.append([dish, price, mark, ("from; " if re.match(r"\s*(?:from|fr|frm|start)", m[2], re.I) else "") + ("sizes; " if len(vals) > 1 else "") + note[:30]])
+        out.append(
+            [
+                dish,
+                price,
+                mark,
+                ("from; " if re.match(r"\s*(?:from|fr|frm|start)", m[2], re.I) else "")
+                + ("sizes; " if len(vals) > 1 else "")
+                + note[:30],
+            ]
+        )
     return out
 
 
 def title_name(title: str) -> str:
-    title = re.sub(r"^\s*[\[\(]\s*(?:closed|permanently closed|moved|relocated)[^\]\)]*[\]\)]\s*", "", title, flags=re.I)
+    title = re.sub(
+        r"^\s*[\[\(]\s*(?:closed|permanently closed|moved|relocated)[^\]\)]*[\]\)]\s*",
+        "",
+        title,
+        flags=re.I,
+    )
     return heading_name(re.split(r"\s+Review\b", title)[0])
 
 
@@ -269,7 +591,13 @@ def is_address(t: str) -> bool:
     if not m or len(t) > 260:
         return False
     line = next(x for x in t.split("⏎") if UNIT.search(x))
-    return len(line) <= 130 and len(line.split()) <= 18 and not re.search(r"\b(?:is|are|was|were|has|have|you|we|i|their|this|that)\b", line, re.I)
+    return (
+        len(line) <= 130
+        and len(line.split()) <= 18
+        and not re.search(
+            r"\b(?:is|are|was|were|has|have|you|we|i|their|this|that)\b", line, re.I
+        )
+    )
 
 
 def venue_hint(t: str) -> str:
@@ -286,11 +614,43 @@ OUTLET_LINE = re.compile(r"\b(?:outlet|branch|flagship|store|location)s?$", re.I
 
 def slug_name(url: str, text: str) -> str:
     """The place name as the article writes it, found from the words of the address slug (for titles that do not start with the name)."""
-    drop = {"review", "singapore", "sg", "opens", "reopens", "new", "outlet", "jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"}
-    slug = [w for w in re.split(r"[^a-z0-9]+", url.rstrip("/").rsplit("/", 1)[-1].lower()) if w and w not in drop and not re.fullmatch(r"20\d\d", w)]
+    drop = {
+        "review",
+        "singapore",
+        "sg",
+        "opens",
+        "reopens",
+        "new",
+        "outlet",
+        "jan",
+        "feb",
+        "mar",
+        "apr",
+        "may",
+        "jun",
+        "jul",
+        "aug",
+        "sep",
+        "oct",
+        "nov",
+        "dec",
+    }
+    slug = [
+        w
+        for w in re.split(r"[^a-z0-9]+", url.rstrip("/").rsplit("/", 1)[-1].lower())
+        if w and w not in drop and not re.fullmatch(r"20\d\d", w)
+    ]
     if not 2 <= len(slug) <= 7:
         return ""
-    m = re.search(r"\b" + r"[^A-Za-z0-9\n]{1,4}(?:(?:and|&)[^A-Za-z0-9\n]{1,3})?".join(re.escape(w) for w in slug) + r"\b", text, re.I)
+    m = re.search(
+        r"\b"
+        + r"[^A-Za-z0-9\n]{1,4}(?:(?:and|&)[^A-Za-z0-9\n]{1,3})?".join(
+            re.escape(w) for w in slug
+        )
+        + r"\b",
+        text,
+        re.I,
+    )
     return heading_name(m[0]) if m else ""
 
 
@@ -306,11 +666,20 @@ def extract(blocks: list[tuple[str, str]], title: str, url: str = "") -> list[di
     """Items of an article: each is a name, its addresses and the dish prices in its text."""
     # Cut the tail of cross-links.
     for i, (_, t) in enumerate(blocks):
-        if i > len(blocks) * 0.3 and re.match(r"(?:people also read|other related entries|check out our other|related posts|related articles|you may also like|you might also like|read next)", t, re.I):
+        if i > len(blocks) * 0.3 and re.match(
+            r"(?:people also read|other related entries|check out our other|related posts|related articles|you may also like|you might also like|read next)",
+            t,
+            re.I,
+        ):
             blocks = blocks[:i]
             break
     # A heading that carries a unit number, such as "2. Chey Sua Carrot Cake (#02-30)", is its own address.
-    addr = [i for i, (tag, t) in enumerate(blocks) if (tag == "p" and is_address(t)) or (tag == "h" and UNIT.search(t) and heading_name(UNIT.sub("", t)))]
+    addr = [
+        i
+        for i, (tag, t) in enumerate(blocks)
+        if (tag == "p" and is_address(t))
+        or (tag == "h" and UNIT.search(t) and heading_name(UNIT.sub("", t)))
+    ]
     if not addr:
         return []
     heads = [i for i, (tag, t) in enumerate(blocks) if tag == "h" and heading_name(t)]
@@ -327,10 +696,29 @@ def extract(blocks: list[tuple[str, str]], title: str, url: str = "") -> list[di
         if blocks[i][0] == "h":
             named.append((i, heading_name(UNIT.sub("", text)), "heading"))
             continue
-        labelled = re.search(r"⏎\s*Address\s*:", text, re.I)  # "Parkway Parade ⏎ Address: 80 Marine Parade Road": an outlet label, then the address
-        own = "" if labelled or re.match(r"^\s*(?:address|location|where)\b", text, re.I) or (OPEN_LINE.search(text) and not POSTAL.search(text) and not UNIT.search(text)) else first_line_name(text)
+        labelled = re.search(
+            r"⏎\s*Address\s*:", text, re.I
+        )  # "Parkway Parade ⏎ Address: 80 Marine Parade Road": an outlet label, then the address
+        own = (
+            ""
+            if labelled
+            or re.match(r"^\s*(?:address|location|where)\b", text, re.I)
+            or (
+                OPEN_LINE.search(text)
+                and not POSTAL.search(text)
+                and not UNIT.search(text)
+            )
+            else first_line_name(text)
+        )
         head = last_heading[i][1]
-        if own and head and (OUTLET_LINE.search(own) or norm(own).split()[:1] == norm(head).split()[:1]):
+        if (
+            own
+            and head
+            and (
+                OUTLET_LINE.search(own)
+                or norm(own).split()[:1] == norm(head).split()[:1]
+            )
+        ):
             own = ""  # "Bukit Timah outlet", or the heading's name again with a branch: an outlet of the heading's place
         if own and OUTLET_LINE.search(own):
             own = ""
@@ -344,16 +732,44 @@ def extract(blocks: list[tuple[str, str]], title: str, url: str = "") -> list[di
     names = {norm(n) for _, n, _ in named if n}
     if not postals and not names:
         return []
-    if (not names and postals) or (len(postals) == 1 and len(addr) == sum(1 for i in addr if POSTAL.search(blocks[i][1])) and len(names) <= 1 and all(h != "line" for _, _, h in named) and not heads[:1] < [addr[0]]):
+    if (not names and postals) or (
+        len(postals) == 1
+        and len(addr) == sum(1 for i in addr if POSTAL.search(blocks[i][1]))
+        and len(names) <= 1
+        and all(h != "line" for _, _, h in named)
+        and not heads[:1] < [addr[0]]
+    ):
         # A one-place article with no name of its own in the text: the subject of the title is the place.
         nm = article_name(title, url, "\n".join(t for _, t in blocks))
         if not nm:
             return []
         units = UNIT.findall(" ".join(blocks[i][1] for i in addr))
-        addrs = [{"postal": p, "unit": "", "line": next((clean(x)[:140] for i in addr for x in blocks[i][1].split("⏎") if p in x), "")} for p in sorted(postals)]
+        addrs = [
+            {
+                "postal": p,
+                "unit": "",
+                "line": next(
+                    (
+                        clean(x)[:140]
+                        for i in addr
+                        for x in blocks[i][1].split("⏎")
+                        if p in x
+                    ),
+                    "",
+                ),
+            }
+            for p in sorted(postals)
+        ]
         if len(postals) == 1 and units:
             addrs[0]["unit"] = "#%s-%s" % units[0]
-        return [{"name": nm, "how": "title", "addrs": addrs, "prices": prices_in(" . ".join(t for _, t in blocks))}]
+        return [
+            {
+                "name": nm,
+                "how": "title",
+                "addrs": addrs,
+                "prices": prices_in(" . ".join(t for _, t in blocks)),
+            }
+        ]
     # Consecutive address blocks with the same name are one item with several outlets.
     items: list[dict] = []
     for i, nm, how in named:
@@ -363,21 +779,68 @@ def extract(blocks: list[tuple[str, str]], title: str, url: str = "") -> list[di
         us = UNIT.findall(blocks[i][1])
         if ps:
             lines = [x for x in blocks[i][1].split("⏎") if POSTAL.search(x)]
-            addrs = [{"postal": p, "unit": ("#%s-%s" % us[k]) if len(us) == len(ps) else (("#%s-%s" % us[0]) if len(ps) == 1 and us else ""), "line": clean(lines[k] if len(lines) == len(ps) else lines[0])[:140]} for k, p in enumerate(ps)]
+            addrs = [
+                {
+                    "postal": p,
+                    "unit": ("#%s-%s" % us[k])
+                    if len(us) == len(ps)
+                    else (("#%s-%s" % us[0]) if len(ps) == 1 and us else ""),
+                    "line": clean(lines[k] if len(lines) == len(ps) else lines[0])[
+                        :140
+                    ],
+                }
+                for k, p in enumerate(ps)
+            ]
         elif us:
-            addrs = [{"postal": "", "unit": "#%s-%s" % us[0], "venue": "" if blocks[i][0] == "h" else venue_hint(blocks[i][1])}]
+            addrs = [
+                {
+                    "postal": "",
+                    "unit": "#%s-%s" % us[0],
+                    "venue": "" if blocks[i][0] == "h" else venue_hint(blocks[i][1]),
+                }
+            ]
         else:
             first = clean(blocks[i][1].split("⏎")[0])
             bare = UNIT_BARE.findall(first)
-            addrs = [{"postal": "", "unit": ("#%s-%s" % bare[0]) if bare else "", "venue": first[:140]}]
+            addrs = [
+                {
+                    "postal": "",
+                    "unit": ("#%s-%s" % bare[0]) if bare else "",
+                    "venue": first[:140],
+                }
+            ]
         if items and norm(items[-1]["name"]) == norm(nm):
-            items[-1]["addrs"] += [a for a in addrs if (a["postal"], a["unit"]) not in {(x["postal"], x["unit"]) for x in items[-1]["addrs"]}]
+            items[-1]["addrs"] += [
+                a
+                for a in addrs
+                if (a["postal"], a["unit"])
+                not in {(x["postal"], x["unit"]) for x in items[-1]["addrs"]}
+            ]
             items[-1]["last"] = i
         else:
-            items.append({"name": nm, "how": how, "addrs": addrs, "first": i, "last": i, "head": i if blocks[i][0] == "h" else last_heading[i][0] if how == "heading" else -1})
+            items.append(
+                {
+                    "name": nm,
+                    "how": how,
+                    "addrs": addrs,
+                    "first": i,
+                    "last": i,
+                    "head": i
+                    if blocks[i][0] == "h"
+                    else last_heading[i][0]
+                    if how == "heading"
+                    else -1,
+                }
+            )
     if not items:
         return []
-    if len(items) == 1 and len(addr) == 1 and items[0]["how"] == "heading" and items[0]["head"] != items[0]["first"] and not re.match(r"^\d+\s", title):
+    if (
+        len(items) == 1
+        and len(addr) == 1
+        and items[0]["how"] == "heading"
+        and items[0]["head"] != items[0]["first"]
+        and not re.match(r"^\d+\s", title)
+    ):
         nm = article_name(title, url, "\n".join(t for _, t in blocks))
         if nm:
             items[0]["name"], items[0]["how"] = nm, "title"
@@ -389,7 +852,12 @@ def extract(blocks: list[tuple[str, str]], title: str, url: str = "") -> list[di
         def count(name: str, lo: int, hi: int) -> int:
             key = norm(name).split()
             key = " ".join(key[:2]) if len(key) > 1 else (key[0] if key else "")
-            return sum(norm(t).count(key) for _, t in blocks[max(lo, 0):hi]) if key else 0
+            return (
+                sum(norm(t).count(key) for _, t in blocks[max(lo, 0) : hi])
+                if key
+                else 0
+            )
+
         before = after = 0
         for k, it in enumerate(items):
             lo = items[k - 1]["last"] + 1 if k else 0
@@ -444,11 +912,19 @@ def page_addresses(url: str) -> list[dict]:
             if code not in seen and len(out) < 3:
                 seen.add(code)
                 us = UNIT.findall(chunk)
-                out.append({"postal": code, "unit": ("#%s-%s" % us[0]) if us else "", "line": chunk[:140]})
+                out.append(
+                    {
+                        "postal": code,
+                        "unit": ("#%s-%s" % us[0]) if us else "",
+                        "line": chunk[:140],
+                    }
+                )
     return out
 
 
-def record(outlet: str, url: str, pub: str, mod: str, title: str, html: str) -> dict | None:
+def record(
+    outlet: str, url: str, pub: str, mod: str, title: str, html: str
+) -> dict | None:
     pub, mod = pub[:10], (mod or pub)[:10]
     if max(pub, mod) < WINDOW or not html:
         return None
@@ -456,14 +932,39 @@ def record(outlet: str, url: str, pub: str, mod: str, title: str, html: str) -> 
     text = "\n".join(t for _, t in blocks)
     sponsored, evidence = sponsorship(text)
     items = extract(blocks, clean(title), url)
-    if outlet == "sethlui" and not any(a.get("postal") for it in items for a in it["addrs"]):
+    if outlet == "sethlui" and not any(
+        a.get("postal") for it in items for a in it["addrs"]
+    ):
         addrs = page_addresses(url)
         name = article_name(clean(title), url, text)
         if addrs and name:
-            items = [{"name": name, "how": "title", "addrs": addrs, "prices": prices_in(" . ".join(t for _, t in blocks))}]
+            items = [
+                {
+                    "name": name,
+                    "how": "title",
+                    "addrs": addrs,
+                    "prices": prices_in(" . ".join(t for _, t in blocks)),
+                }
+            ]
     return {
-        "outlet": outlet, "url": url, "date": pub if pub >= WINDOW else mod, "published": pub, "modified": mod, "title": clean(title),
-        "sponsored": sponsored, "evidence": evidence, "news": int(bool(NEWS.search(title))), "festive": int(bool(FESTIVE.search(title))), "food": int(bool(FOOD.search(title))), "notfood": int(bool(NOT_FOOD.search(title))), "closed": int(bool(CLOSED.search(title) or re.match(r"\s*[\[\(]\s*(?:permanently )?closed", title, re.I))),
+        "outlet": outlet,
+        "url": url,
+        "date": pub if pub >= WINDOW else mod,
+        "published": pub,
+        "modified": mod,
+        "title": clean(title),
+        "sponsored": sponsored,
+        "evidence": evidence,
+        "news": int(bool(NEWS.search(title))),
+        "festive": int(bool(FESTIVE.search(title))),
+        "food": int(bool(FOOD.search(title))),
+        "notfood": int(bool(NOT_FOOD.search(title))),
+        "closed": int(
+            bool(
+                CLOSED.search(title)
+                or re.match(r"\s*[\[\(]\s*(?:permanently )?closed", title, re.I)
+            )
+        ),
         "items": items,
     }
 
@@ -498,7 +999,9 @@ def _api(args):
 
 
 def main() -> None:
-    names = [a for a in sys.argv[1:] if not a.startswith("--")] or API_OUTLETS + PAGE_OUTLETS
+    names = [
+        a for a in sys.argv[1:] if not a.startswith("--")
+    ] or API_OUTLETS + PAGE_OUTLETS
     out_dir = CACHE / "parsed"
     out_dir.mkdir(parents=True, exist_ok=True)
     with Pool(8) as pool:
@@ -512,7 +1015,9 @@ def main() -> None:
                 if not src.exists():
                     print(f"{name}: no downloaded articles", flush=True)
                     continue
-                results = pool.imap(_api, ((line, name) for line in src.open()), chunksize=20)
+                results = pool.imap(
+                    _api, ((line, name) for line in src.open()), chunksize=20
+                )
             n = with_items = places = prices = 0
             with (out_dir / f"{name}.jsonl").open("w") as f:
                 for rec in results:
@@ -523,7 +1028,10 @@ def main() -> None:
                     places += len(rec["items"])
                     prices += sum(len(it["prices"]) for it in rec["items"])
                     f.write(json.dumps(rec, ensure_ascii=False) + "\n")
-            print(f"{name}: {n} articles in the window, {with_items} with a place, {places} place mentions, {prices} price rows", flush=True)
+            print(
+                f"{name}: {n} articles in the window, {with_items} with a place, {places} place mentions, {prices} price rows",
+                flush=True,
+            )
 
 
 if __name__ == "__main__":

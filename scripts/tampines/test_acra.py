@@ -2,6 +2,7 @@
 
 They import check.py, so they need beautifulsoup4, as check.py does.
 """
+
 import contextlib
 import io
 from pathlib import Path
@@ -9,7 +10,12 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-WATCH = {"place_id": "fixture", "entity_name": "Example", "uen": "test-uen", "status": "Live"}
+WATCH = {
+    "place_id": "fixture",
+    "entity_name": "Example",
+    "uen": "test-uen",
+    "status": "Live",
+}
 
 # Spelled as in the data.gov.sg ACRA datasets on 21 November 2026.
 CLOSED = (
@@ -39,11 +45,21 @@ OPEN = (
     "Ceased Registration (Transferred to Singapore)",
 )
 # Statuses outside the list, and wrong spellings, are printed for review and never count.
-UNKNOWN = ("Amalgamated", "Cancellation In Progress", "To Be Ceased", "struck off", "Gazetted to be Struck Off")
+UNKNOWN = (
+    "Amalgamated",
+    "Cancellation In Progress",
+    "To Be Ceased",
+    "struck off",
+    "Gazetted to be Struck Off",
+)
 
 
 def response(*statuses):
-    return {"result": {"records": [{"entity_status_description": status} for status in statuses]}}
+    return {
+        "result": {
+            "records": [{"entity_status_description": status} for status in statuses]
+        }
+    }
 
 
 class AcraStatusTests(unittest.TestCase):
@@ -52,7 +68,9 @@ class AcraStatusTests(unittest.TestCase):
 
         stderr = io.StringIO()
         with (
-            patch.object(check, "acra_dataset_ids", return_value={"E": "fixture-dataset"}),
+            patch.object(
+                check, "acra_dataset_ids", return_value={"E": "fixture-dataset"}
+            ),
             patch.object(check, "get_json", return_value=result),
             patch.object(check, "ACRA_FAILED", []) as failed,
             contextlib.redirect_stderr(stderr),
@@ -63,7 +81,10 @@ class AcraStatusTests(unittest.TestCase):
     def test_final_statuses_are_closures(self):
         for status in CLOSED:
             with self.subTest(status=status):
-                self.assertEqual(self.classify(response(status)), ({"fixture": f"ACRA Live -> {status}"}, [], ""))
+                self.assertEqual(
+                    self.classify(response(status)),
+                    ({"fixture": f"ACRA Live -> {status}"}, [], ""),
+                )
 
     def test_provisional_statuses_are_not_closures(self):
         for status in OPEN:
@@ -88,7 +109,10 @@ class AcraStatusTests(unittest.TestCase):
             (response(None), "invalid status"),
             (response("  "), "invalid status"),
             ({"result": {"records": [{}]}}, "invalid status"),
-            ({"result": {"records": {"entity_status_description": "Struck Off"}}}, "single matching record"),
+            (
+                {"result": {"records": {"entity_status_description": "Struck Off"}}},
+                "single matching record",
+            ),
             (response("Struck Off", "Live"), "single matching record"),
         ):
             with self.subTest(result=result):
@@ -99,21 +123,40 @@ class AcraStatusTests(unittest.TestCase):
     def test_provisional_responses_do_not_persist_into_later_live_run(self):
         import check
 
-        for provisional in (response(), response("Gazetted To Be Struck Off"), response("Amalgamated")):
-            with self.subTest(provisional=provisional), tempfile.TemporaryDirectory() as tmp:
+        for provisional in (
+            response(),
+            response("Gazetted To Be Struck Off"),
+            response("Amalgamated"),
+        ):
+            with (
+                self.subTest(provisional=provisional),
+                tempfile.TemporaryDirectory() as tmp,
+            ):
                 res = Path(tmp)
                 (res / "derived").mkdir()
-                (res / "forecasts.tsv").write_text("id\ttarget\tp_model\tp_baseline\nfixture\tclosed_by\t0.1\t0.2\n")
+                (res / "forecasts.tsv").write_text(
+                    "id\ttarget\tp_model\tp_baseline\nfixture\tclosed_by\t0.1\t0.2\n"
+                )
                 (res / "derived/acra_watch.tsv").write_text(
                     "place_id\tentity_name\tuen\tstatus\nfixture\tExample\ttest-uen\tLive\n"
                 )
                 with (
-                    patch.multiple(check, RES=res, RAW=res, TODAY="2027-01-01", ACRA_FAILED=[]),
-                    patch.object(check.guides, "load_places", return_value=[{"id": "fixture", "name": "Example"}]),
+                    patch.multiple(
+                        check, RES=res, RAW=res, TODAY="2027-01-01", ACRA_FAILED=[]
+                    ),
+                    patch.object(
+                        check.guides,
+                        "load_places",
+                        return_value=[{"id": "fixture", "name": "Example"}],
+                    ),
                     patch.object(check.guides, "read_urls", return_value=([], [])),
                     patch.object(check, "new_articles", return_value=[]),
-                    patch.object(check, "acra_dataset_ids", return_value={"E": "fixture-dataset"}),
-                    patch.object(check, "get_json", side_effect=[provisional, response("Live")]),
+                    patch.object(
+                        check, "acra_dataset_ids", return_value={"E": "fixture-dataset"}
+                    ),
+                    patch.object(
+                        check, "get_json", side_effect=[provisional, response("Live")]
+                    ),
                     contextlib.redirect_stderr(io.StringIO()),
                     contextlib.redirect_stdout(io.StringIO()),
                 ):
@@ -121,8 +164,14 @@ class AcraStatusTests(unittest.TestCase):
                         check.ACRA_FAILED.clear()
                         check.main()
                         status = check.read(res / "status.tsv")[0]
-                        self.assertEqual((status["evidence"], status["first_seen"]), ("", ""))
-                        closed = [s for s in check.read(res / "scores.tsv") if s["target"] == "closed_by"][-1]
+                        self.assertEqual(
+                            (status["evidence"], status["first_seen"]), ("", "")
+                        )
+                        closed = [
+                            s
+                            for s in check.read(res / "scores.tsv")
+                            if s["target"] == "closed_by"
+                        ][-1]
                         self.assertEqual(closed["n"], "0")
 
 

@@ -1,4 +1,5 @@
 """Where the errands scripts read and write."""
+
 import os
 import sys
 from pathlib import Path
@@ -14,5 +15,7 @@ def cache():
     """The folder for downloads. It must be outside the repository."""
     c = os.environ.get("ERRANDS_CACHE")
     if not c:
-        sys.exit("Set ERRANDS_CACHE to a folder outside the repository. fetch.py fills it.")
+        sys.exit(
+            "Set ERRANDS_CACHE to a folder outside the repository. fetch.py fills it."
+        )
     return Path(c)

@@ -10,6 +10,7 @@ list it fetches each address in the sitemap list. Run after sitemaps.py:
 
 Each line: {"id", "url", "date", "modified", "title", "html"}. A second run adds only what is missing.
 """
+
 import csv
 import os
 import json
@@ -34,7 +35,22 @@ PER = 50
 
 
 def get(url: str) -> tuple[int, str]:
-    run = subprocess.run(["curl", "-s", "--compressed", "-m", "120", "-A", UA, "-w", "\n%{http_code}", url], capture_output=True, timeout=150)
+    run = subprocess.run(
+        [
+            "curl",
+            "-s",
+            "--compressed",
+            "-m",
+            "120",
+            "-A",
+            UA,
+            "-w",
+            "\n%{http_code}",
+            url,
+        ],
+        capture_output=True,
+        timeout=150,
+    )
     body, _, code = run.stdout.rpartition(b"\n")
     return int(code or 0), body.decode("utf-8", errors="replace")
 
@@ -51,7 +67,11 @@ def from_api(name: str, titles_only: bool, only: set[int] | None = None) -> None
     out.parent.mkdir(parents=True, exist_ok=True)
     have = seen(out)
     fields = "id,link,date,modified,title" + ("" if titles_only else ",content")
-    batches = [None] if only is None else [sorted(only)[i:i + PER] for i in range(0, len(only), PER)]
+    batches = (
+        [None]
+        if only is None
+        else [sorted(only)[i : i + PER] for i in range(0, len(only), PER)]
+    )
     with out.open("a") as f:
         for batch in batches:
             page = 1
@@ -63,11 +83,19 @@ def from_api(name: str, titles_only: bool, only: set[int] | None = None) -> None
                 if code == 400:  # past the last page
                     break
                 if code != 200:
-                    print(f"  {name} page {page}: HTTP {code}; waiting", file=sys.stderr, flush=True)
+                    print(
+                        f"  {name} page {page}: HTTP {code}; waiting",
+                        file=sys.stderr,
+                        flush=True,
+                    )
                     time.sleep(20)
                     code, body = get(url)
                     if code != 200:
-                        print(f"  {name} page {page}: HTTP {code} again; skipped", file=sys.stderr, flush=True)
+                        print(
+                            f"  {name} page {page}: HTTP {code} again; skipped",
+                            file=sys.stderr,
+                            flush=True,
+                        )
                         page += 1
                         if page > 2000:
                             break
@@ -79,11 +107,21 @@ def from_api(name: str, titles_only: bool, only: set[int] | None = None) -> None
                     if r["link"] in have:
                         continue
                     have.add(r["link"])
-                    f.write(json.dumps({
-                        "id": r["id"], "url": r["link"], "date": r["date"][:10], "modified": r["modified"][:10],
-                        "title": unescape(re.sub(r"<[^>]+>", "", r["title"]["rendered"])),
-                        "html": "" if titles_only else r["content"]["rendered"],
-                    }) + "\n")
+                    f.write(
+                        json.dumps(
+                            {
+                                "id": r["id"],
+                                "url": r["link"],
+                                "date": r["date"][:10],
+                                "modified": r["modified"][:10],
+                                "title": unescape(
+                                    re.sub(r"<[^>]+>", "", r["title"]["rendered"])
+                                ),
+                                "html": "" if titles_only else r["content"]["rendered"],
+                            }
+                        )
+                        + "\n"
+                    )
                 f.flush()
                 if page % 20 == 0:
                     print(f"  {name}: page {page}, {len(have)} articles", flush=True)
@@ -101,19 +139,40 @@ def classes(name: str) -> None:
     page = 1
     with out.open("w") as f:
         while True:
-            code, body = get(f"{API[name]}?per_page=100&page={page}&orderby=id&order=asc&_fields=id,link,class_list")
+            code, body = get(
+                f"{API[name]}?per_page=100&page={page}&orderby=id&order=asc&_fields=id,link,class_list"
+            )
             if code != 200:
                 break
             rows = json.loads(body)
             for r in rows:
                 cl = r.get("class_list") or []
                 cl = list(cl.values()) if isinstance(cl, dict) else cl
-                f.write(json.dumps({"id": r["id"], "url": r["link"], "classes": [c for c in cl if "-" in c and not c.startswith(("post-", "status-", "format-", "has-", "type-"))]}) + "\n")
+                f.write(
+                    json.dumps(
+                        {
+                            "id": r["id"],
+                            "url": r["link"],
+                            "classes": [
+                                c
+                                for c in cl
+                                if "-" in c
+                                and not c.startswith(
+                                    ("post-", "status-", "format-", "has-", "type-")
+                                )
+                            ],
+                        }
+                    )
+                    + "\n"
+                )
             if len(rows) < 100:
                 break
             page += 1
             time.sleep(1.05)
-    print(f"{name}: classes of {page * 100 - 100 + len(rows) if code == 200 else 0} articles", flush=True)
+    print(
+        f"{name}: classes of {page * 100 - 100 + len(rows) if code == 200 else 0} articles",
+        flush=True,
+    )
 
 
 def from_pages(name: str, only: list[str] | None = None) -> None:
@@ -138,11 +197,22 @@ def main() -> None:
         if "--classes" in sys.argv:
             classes(name)
         elif "--page-list" in sys.argv:
-            from_pages(name, (CACHE / "posts" / f"{os.environ.get('SGFOOD_PAGELIST', name)}.pagelist").read_text().split())
+            from_pages(
+                name,
+                (
+                    CACHE
+                    / "posts"
+                    / f"{os.environ.get('SGFOOD_PAGELIST', name)}.pagelist"
+                )
+                .read_text()
+                .split(),
+            )
         elif "--pages" in sys.argv:
             from_pages(name)
         elif "--ids" in sys.argv:
-            ids = {int(x) for x in (CACHE / "posts" / f"{name}.ids").read_text().split()}
+            ids = {
+                int(x) for x in (CACHE / "posts" / f"{name}.ids").read_text().split()
+            }
             from_api(name, False, ids)
         else:
             from_api(name, "--titles" in sys.argv)

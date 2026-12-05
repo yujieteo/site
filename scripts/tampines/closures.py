@@ -2,6 +2,7 @@
 
 The rule is in the 21 November 2026 entry under Deviations in research/tampines/prereg.md.
 """
+
 import csv
 from datetime import date
 from pathlib import Path
@@ -28,18 +29,32 @@ def read_event_dates(path: Path, place_ids: set[str]) -> dict[str, str]:
     """Reviewed closure dates by place ID. A bad row, or two rows for one place, gives no date."""
     try:
         with path.open(newline="", encoding="utf-8") as f:
-            rows = list(csv.DictReader((line for line in f if not line.startswith("#")), delimiter="\t"))
+            rows = list(
+                csv.DictReader(
+                    (line for line in f if not line.startswith("#")), delimiter="\t"
+                )
+            )
     except OSError:
         return {}
     dates: dict[str, str] = {}
     bad: set[str] = set()
     for r in rows:
-        pid, day, source = r.get("id"), iso_day(r.get("closed_on")), r.get("source_url") or ""
+        pid, day, source = (
+            r.get("id"),
+            iso_day(r.get("closed_on")),
+            r.get("source_url") or "",
+        )
         try:
             parts = urlsplit(source) if not any(c.isspace() for c in source) else None
         except ValueError:
             parts = None
-        if pid not in place_ids or day is None or not parts or parts.scheme != "https" or not parts.netloc:
+        if (
+            pid not in place_ids
+            or day is None
+            or not parts
+            or parts.scheme != "https"
+            or not parts.netloc
+        ):
             if pid:
                 bad.add(pid)
             continue
@@ -50,7 +65,10 @@ def read_event_dates(path: Path, place_ids: set[str]) -> dict[str, str]:
 
 
 def settle(
-    ids: list[str], status: dict[str, tuple[str, str]], event_dates: dict[str, str], end: str,
+    ids: list[str],
+    status: dict[str, tuple[str, str]],
+    event_dates: dict[str, str],
+    end: str,
 ) -> tuple[dict[str, int], list[str]]:
     """Return each place's outcome (1 closed by `end`, else 0) and the places still waiting for a date.
 

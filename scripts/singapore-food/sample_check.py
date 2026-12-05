@@ -6,6 +6,7 @@ research/singapore-food/raw/eye_check.tsv.
 
 Run:  PYTENSOR_FLAGS=cxx= uv run --no-project -p 3.13 --with-requirements scripts/tampines/requirements.txt --with lxml python scripts/singapore-food/sample_check.py
 """
+
 from __future__ import annotations
 
 import csv
@@ -21,12 +22,21 @@ from web import CACHE, path_of  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 S = ROOT / "research/singapore-food"
-OUTLET = {"Eatbook": "eatbook", "Seth Lui": "sethlui", "Daniel Food Diary": "danielfooddiary", "ieatishootipost": "ieatishootipost", "TheSmartLocal": "thesmartlocal", "Honeycombers": "honeycombers"}
+OUTLET = {
+    "Eatbook": "eatbook",
+    "Seth Lui": "sethlui",
+    "Daniel Food Diary": "danielfooddiary",
+    "ieatishootipost": "ieatishootipost",
+    "TheSmartLocal": "thesmartlocal",
+    "Honeycombers": "honeycombers",
+}
 
 
 def read(path: Path) -> list[dict[str, str]]:
     with path.open(newline="") as f:
-        return list(csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE, escapechar="\\"))
+        return list(
+            csv.DictReader(f, delimiter="\t", quoting=csv.QUOTE_NONE, escapechar="\\")
+        )
 
 
 def texts(wanted: dict[str, str]) -> dict[str, str]:
@@ -43,12 +53,19 @@ def texts(wanted: dict[str, str]) -> dict[str, str]:
                 if r["url"] in urls:
                     out[r["url"]] = "\n".join(t for _, t in parse.blocks_of(r["html"]))
                     if key == "sethlui":
-                        out[r["url"]] += "\n" + " | ".join(a["line"] for a in parse.page_addresses(r["url"]))
+                        out[r["url"]] += "\n" + " | ".join(
+                            a["line"] for a in parse.page_addresses(r["url"])
+                        )
         else:
             for url in urls:
                 p = path_of(url)
                 if p.exists():
-                    out[url] = "\n".join(t for _, t in parse.blocks_of(parse.page_body(p.read_text(errors="replace"))[3]))
+                    out[url] = "\n".join(
+                        t
+                        for _, t in parse.blocks_of(
+                            parse.page_body(p.read_text(errors="replace"))[3]
+                        )
+                    )
     return out
 
 
@@ -56,37 +73,69 @@ def around(text: str, needle: str, width: int = 260) -> str:
     i = text.lower().find(needle.lower())
     if i < 0:
         return "(not found in the text)"
-    return re.sub(r"\s+", " ", text[max(0, i - width): i + len(needle) + width])
+    return re.sub(r"\s+", " ", text[max(0, i - width) : i + len(needle) + width])
 
 
 def main() -> None:
     # The ranked places and the fitted price rows depend on the inputs alone, not on the fit.
     import numpy as np
     from inputs import assemble
+
     data, meta = assemble()
     rng = random.Random(int(sys.argv[1]) if len(sys.argv) > 1 else 20261129)
     counts = np.bincount(data.item_place, minlength=data.n_places)
     pls = meta["places"]
-    places = [{"id": pl.id, "name": pl.name, "kind": pl.kind, "cuisine": pl.cuisine, "town": pl.town, "postal": pl.postal, "unit": pl.unit} for i, pl in enumerate(pls) if pl.form == "m" and counts[i] >= 3]
+    places = [
+        {
+            "id": pl.id,
+            "name": pl.name,
+            "kind": pl.kind,
+            "cuisine": pl.cuisine,
+            "town": pl.town,
+            "postal": pl.postal,
+            "unit": pl.unit,
+        }
+        for i, pl in enumerate(pls)
+        if pl.form == "m" and counts[i] >= 3
+    ]
     arts = {a["article_id"]: a for a in read(S / "raw/articles.tsv")}
     first_art: dict[str, str] = {}
     for m in read(S / "raw/mentions.tsv"):
         first_art.setdefault(m["place_id"], m["article_id"])
-    dishes = [{"place_id": pls[r[0]].id, "dish": r[3], "sgd_latest": f"{r[5]:.2f}", "date": r[4], "article_id": r[6]} for r in meta["rows"]]
+    dishes = [
+        {
+            "place_id": pls[r[0]].id,
+            "dish": r[3],
+            "sgd_latest": f"{r[5]:.2f}",
+            "date": r[4],
+            "article_id": r[6],
+        }
+        for r in meta["rows"]
+    ]
     name = {pl.id: {"name": pl.name} for pl in pls}
     sp = rng.sample(places, 100)
     sd = rng.sample(dishes, 100)
-    wanted = {arts[first_art[p["id"]]]["url"]: arts[first_art[p["id"]]]["outlet"] for p in sp}
-    wanted.update({arts[d["article_id"]]["url"]: arts[d["article_id"]]["outlet"] for d in sd})
+    wanted = {
+        arts[first_art[p["id"]]]["url"]: arts[first_art[p["id"]]]["outlet"] for p in sp
+    }
+    wanted.update(
+        {arts[d["article_id"]]["url"]: arts[d["article_id"]]["outlet"] for d in sd}
+    )
     text = texts(wanted)
     lines = ["# Sample for the check by eye", "", "## Places", ""]
     for n, p in enumerate(sp, 1):
         a = arts[first_art[p["id"]]]
-        lines += [f"P{n:03d} {p['id']} | {p['name']} | {p['kind']} {p['cuisine']} | {p['town']} {p['postal']} {p['unit']} | {a['url'].split('//')[1][:70]}", f"    {a['title'][:90]} || {around(text.get(a['url'], ''), p['postal'], 95)}"]
+        lines += [
+            f"P{n:03d} {p['id']} | {p['name']} | {p['kind']} {p['cuisine']} | {p['town']} {p['postal']} {p['unit']} | {a['url'].split('//')[1][:70]}",
+            f"    {a['title'][:90]} || {around(text.get(a['url'], ''), p['postal'], 95)}",
+        ]
     lines += ["## Price rows", ""]
     for n, d in enumerate(sd, 1):
         a = arts[d["article_id"]]
-        lines += [f"D{n:03d} {name[d['place_id']]['name']} | {d['dish']} | S${d['sgd_latest']} ({d['date']}) | {a['url'].split('//')[1][:60]}", f"    {around(text.get(a['url'], ''), d['dish'], 70)}"]
+        lines += [
+            f"D{n:03d} {name[d['place_id']]['name']} | {d['dish']} | S${d['sgd_latest']} ({d['date']}) | {a['url'].split('//')[1][:60]}",
+            f"    {around(text.get(a['url'], ''), d['dish'], 70)}",
+        ]
     out = CACHE / "check"
     out.mkdir(parents=True, exist_ok=True)
     (out / "sample.md").write_text("\n".join(lines))

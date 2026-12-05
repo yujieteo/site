@@ -43,12 +43,22 @@ def check_atom(out: Path) -> None:
         raise AssertionError("atom.xml has 0 entries")
     for entry in parsed.entries:
         if not entry.get("title") or not entry.get("link") or not entry.get("summary"):
-            raise AssertionError(f"atom.xml entry missing required fields: {entry.get('id')}")
-        types = {link.get("type") for link in entry.get("links", []) if link.get("rel") == "alternate"}
+            raise AssertionError(
+                f"atom.xml entry missing required fields: {entry.get('id')}"
+            )
+        types = {
+            link.get("type")
+            for link in entry.get("links", [])
+            if link.get("rel") == "alternate"
+        }
         for required_type in ("text/html", "text/markdown", "text/plain"):
             if required_type not in types:
-                raise AssertionError(f"atom.xml entry {entry.get('id')} missing alternate {required_type}")
-    print(f"feedparser OK: atom.xml bozo=0 version={parsed.version} entries={len(parsed.entries)}")
+                raise AssertionError(
+                    f"atom.xml entry {entry.get('id')} missing alternate {required_type}"
+                )
+    print(
+        f"feedparser OK: atom.xml bozo=0 version={parsed.version} entries={len(parsed.entries)}"
+    )
 
 
 def check_sitemap(out: Path) -> None:
@@ -74,11 +84,17 @@ def check_sitemap(out: Path) -> None:
             raise AssertionError(f"sitemap.xml duplicate <loc>: {loc}")
         seen.add(loc)
         if mod_el is None or not mod_el.text or not DATE_RE.match(mod_el.text):
-            raise AssertionError(f"sitemap.xml invalid <lastmod> for {loc}: {mod_el.text if mod_el is not None else None}")
+            raise AssertionError(
+                f"sitemap.xml invalid <lastmod> for {loc}: {mod_el.text if mod_el is not None else None}"
+            )
         rel = loc[len(SITE) + 1 :]
-        target = out / rel / "index.html" if rel == "" or rel.endswith("/") else out / rel
+        target = (
+            out / rel / "index.html" if rel == "" or rel.endswith("/") else out / rel
+        )
         if not target.is_file():
-            raise AssertionError(f"sitemap.xml points to missing file: {loc} -> {target}")
+            raise AssertionError(
+                f"sitemap.xml points to missing file: {loc} -> {target}"
+            )
     print(f"sitemap OK: {len(seen)} canonical URLs verified on disk")
 
 
@@ -95,10 +111,14 @@ def check_tables(out: Path) -> None:
         raw = fpath.read_bytes()
         expected_bytes = res.get("bytes")
         if len(raw) != expected_bytes:
-            raise AssertionError(f"{res['name']}: bytes={len(raw)} != datapackage {expected_bytes}")
+            raise AssertionError(
+                f"{res['name']}: bytes={len(raw)} != datapackage {expected_bytes}"
+            )
         actual_hash = f"sha256:{hashlib.sha256(raw).hexdigest()}"
         if actual_hash != res.get("hash"):
-            raise AssertionError(f"{res['name']}: hash={actual_hash} != datapackage {res.get('hash')}")
+            raise AssertionError(
+                f"{res['name']}: hash={actual_hash} != datapackage {res.get('hash')}"
+            )
 
         dialect = res.get("dialect", {})
         delim = dialect.get("delimiter", "\t")
@@ -113,30 +133,53 @@ def check_tables(out: Path) -> None:
         duck_cols = [desc[0] for desc in rel_duck.description]
         duck_rows = len(rel_duck.fetchall())
         if duck_cols != expected_cols:
-            raise AssertionError(f"{res['name']}: duckdb columns {duck_cols} != schema {expected_cols}")
+            raise AssertionError(
+                f"{res['name']}: duckdb columns {duck_cols} != schema {expected_cols}"
+            )
 
         # 2. SQLite3 .import in unquoted ASCII mode with tab/newline separators.
         sql = f'.mode ascii\n.separator "\\t" "\\n"\n.import {fpath} t\nSELECT count(*) FROM t;\n'
-        sq = subprocess.run(["sqlite3", ":memory:"], input=sql, capture_output=True, text=True, check=False)
+        sq = subprocess.run(
+            ["sqlite3", ":memory:"],
+            input=sql,
+            capture_output=True,
+            text=True,
+            check=False,
+        )
         if sq.returncode != 0 or sq.stderr.strip():
-            raise AssertionError(f"{res['name']}: sqlite3 error rc={sq.returncode} err={sq.stderr.strip()}")
+            raise AssertionError(
+                f"{res['name']}: sqlite3 error rc={sq.returncode} err={sq.stderr.strip()}"
+            )
         sq_rows = int(sq.stdout.strip())
         if sq_rows != duck_rows:
-            raise AssertionError(f"{res['name']}: sqlite3 rows={sq_rows} != duckdb rows={duck_rows}")
+            raise AssertionError(
+                f"{res['name']}: sqlite3 rows={sq_rows} != duckdb rows={duck_rows}"
+            )
 
         # 3. awk -F'\t' column-count check across every line (header + data).
         awk = subprocess.run(
-            ["awk", "-F\t", f'NF != {len(expected_cols)} {{ print NR ":" NF }}', str(fpath)],
+            [
+                "awk",
+                "-F\t",
+                f'NF != {len(expected_cols)} {{ print NR ":" NF }}',
+                str(fpath),
+            ],
             capture_output=True,
             text=True,
             check=False,
         )
         if awk.returncode != 0 or awk.stdout.strip():
-            raise AssertionError(f"{res['name']}: awk NF mismatch: {awk.stdout.strip()[:200]}")
+            raise AssertionError(
+                f"{res['name']}: awk NF mismatch: {awk.stdout.strip()[:200]}"
+            )
 
-        print(f"  table {res['name']:24s} rows={duck_rows:5d} cols={len(expected_cols):2d} (duckdb=sqlite3=awk OK)")
+        print(
+            f"  table {res['name']:24s} rows={duck_rows:5d} cols={len(expected_cols):2d} (duckdb=sqlite3=awk OK)"
+        )
         checked += 1
-    print(f"tables OK: {checked} local /api/ tables verified via duckdb, sqlite3, and awk")
+    print(
+        f"tables OK: {checked} local /api/ tables verified via duckdb, sqlite3, and awk"
+    )
 
 
 def main() -> int:

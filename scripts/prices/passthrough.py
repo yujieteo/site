@@ -42,7 +42,11 @@ import numpy as np
 import openpyxl
 
 PRICES_DIR = os.environ.get("PRICES_DIR")
-ROOT = (Path(PRICES_DIR) if PRICES_DIR is not None else Path.home() / "data/library/sg-prices") / "upstream"
+ROOT = (
+    Path(PRICES_DIR)
+    if PRICES_DIR is not None
+    else Path.home() / "data/library/sg-prices"
+) / "upstream"
 START_EVAL = (2020, 1)
 HORIZONS = (3, 12)
 MIN_TRAIN = 36
@@ -50,19 +54,51 @@ MIN_TRAIN = 36
 # good: (CPI series number, [drivers]). A driver is ("wb", Pink Sheet column, delay in months) or
 # ("ct", HS code, partner code or 0 for all, delay).
 GOODS = {
-    "eggs": ("1.01.4.4", [("wb", "Maize", 1), ("wb", "Soybean meal", 1), ("ct", "0407", 0, 3)]),
+    "eggs": (
+        "1.01.4.4",
+        [("wb", "Maize", 1), ("wb", "Soybean meal", 1), ("ct", "0407", 0, 3)],
+    ),
     "rice": ("1.01.1.1", [("wb", "Rice, Thai 5% ", 1), ("ct", "1006", 0, 3)]),
-    "chicken": ("1.01.2.4", [("wb", "Maize", 1), ("wb", "Soybean meal", 1), ("wb", "Chicken **", 1), ("ct", "0207", 0, 3)]),
+    "chicken": (
+        "1.01.2.4",
+        [
+            ("wb", "Maize", 1),
+            ("wb", "Soybean meal", 1),
+            ("wb", "Chicken **", 1),
+            ("ct", "0207", 0, 3),
+        ],
+    ),
     "fresh fish": ("1.01.3.1", [("ct", "0302", 0, 3), ("wb", "Crude oil, Brent", 1)]),
-    "coffee": ("1.01.10.2", [("wb", "Coffee, Robusta", 1), ("wb", "Coffee, Arabica", 1), ("ct", "0901", 0, 3)]),
-    "cooking oil": ("1.01.5.1", [("wb", "Palm oil", 1), ("wb", "Soybean oil", 1), ("wb", "Sunflower oil", 1), ("wb", "Rapeseed oil", 1)]),
+    "coffee": (
+        "1.01.10.2",
+        [
+            ("wb", "Coffee, Robusta", 1),
+            ("wb", "Coffee, Arabica", 1),
+            ("ct", "0901", 0, 3),
+        ],
+    ),
+    "cooking oil": (
+        "1.01.5.1",
+        [
+            ("wb", "Palm oil", 1),
+            ("wb", "Soybean oil", 1),
+            ("wb", "Sunflower oil", 1),
+            ("wb", "Rapeseed oil", 1),
+        ],
+    ),
     "milk": ("1.01.4.1", [("ct", "0401", 0, 3)]),
     "bread": ("1.01.1.3", [("wb", "Wheat, US HRW", 1), ("ct", "1101", 0, 3)]),
-    "electricity": ("1.03.2.3", [("wb", "Liquefied natural gas, Japan", 1), ("wb", "Crude oil, Brent", 1)]),
+    "electricity": (
+        "1.03.2.3",
+        [("wb", "Liquefied natural gas, Japan", 1), ("wb", "Crude oil, Brent", 1)],
+    ),
     "petrol": ("1.06.1.5", [("wb", "Crude oil, Brent", 1)]),
     "hawker food": ("1.11.3.1", [("cpi", "1.01", 1)]),
 }
-MONTHS = {m: i + 1 for i, m in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split())}
+MONTHS = {
+    m: i + 1
+    for i, m in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split())
+}
 
 
 def newest(name: str) -> Path:
@@ -92,7 +128,9 @@ def load_cpi() -> dict[str, dict[int, float]]:
 
 def load_fx() -> dict[int, float]:
     """S$ per US$, monthly."""
-    raw = json.load(gzip.open(newest("fx-monthly.json.gz")))["SGD=X"]["chart"]["result"][0]
+    raw = json.load(gzip.open(newest("fx-monthly.json.gz")))["SGD=X"]["chart"][
+        "result"
+    ][0]
     out = {}
     for t, v in zip(raw["timestamp"], raw["indicators"]["quote"][0]["close"]):
         if v:
@@ -102,7 +140,9 @@ def load_fx() -> dict[int, float]:
 
 
 def load_pink(fx: dict[int, float]) -> dict[str, dict[int, float]]:
-    ws = openpyxl.load_workbook(newest("worldbank-pink-sheet-monthly.xlsx"), read_only=True)["Monthly Prices"]
+    ws = openpyxl.load_workbook(
+        newest("worldbank-pink-sheet-monthly.xlsx"), read_only=True
+    )["Monthly Prices"]
     rows = list(ws.iter_rows(values_only=True))
     head = [str(h).strip() if h else "" for h in rows[4]]
     out: dict[str, dict[int, float]] = {h: {} for h in head[1:] if h}
@@ -129,7 +169,11 @@ def pink_column(pink: dict, name: str) -> dict[int, float]:
 def load_comtrade(fx: dict[int, float]) -> dict[tuple[str, int], dict[int, float]]:
     """Import value per kg in S$, by (HS code, partner)."""
     records = []
-    for f in sorted((ROOT / "comtrade").glob("*.json.gz")) if (ROOT / "comtrade").exists() else []:
+    for f in (
+        sorted((ROOT / "comtrade").glob("*.json.gz"))
+        if (ROOT / "comtrade").exists()
+        else []
+    ):
         records += json.load(gzip.open(f))
     sums: dict[tuple[str, int], dict[int, list[float]]] = {}
     for r in records:
@@ -139,13 +183,19 @@ def load_comtrade(fx: dict[int, float]) -> dict[tuple[str, int], dict[int, float
         k = mi(int(p[:4]), int(p[4:]))
         if k not in fx:
             continue
-        cell = sums.setdefault((r["cmdCode"], int(r["partnerCode"])), {}).setdefault(k, [0.0, 0.0])
+        cell = sums.setdefault((r["cmdCode"], int(r["partnerCode"])), {}).setdefault(
+            k, [0.0, 0.0]
+        )
         cell[0] += r["primaryValue"] * fx[k]
         cell[1] += r["netWgt"]
-    return {key: {k: v / w for k, (v, w) in s.items() if w > 0} for key, s in sums.items()}
+    return {
+        key: {k: v / w for k, (v, w) in s.items() if w > 0} for key, s in sums.items()
+    }
 
 
-def composite(drivers: list[tuple[dict[int, float], int]]) -> tuple[dict[int, float], int]:
+def composite(
+    drivers: list[tuple[dict[int, float], int]],
+) -> tuple[dict[int, float], int]:
     """Mean log level of the drivers, each shifted by its delay to the month it becomes known.
     Returns the series indexed by the month it is known, and the delay of the slowest driver."""
     known: dict[int, list[float]] = {}
@@ -154,19 +204,29 @@ def composite(drivers: list[tuple[dict[int, float], int]]) -> tuple[dict[int, fl
             if v > 0:
                 known.setdefault(k + delay, []).append(math.log(v))
     full = len(drivers)
-    return {k: sum(v) / full for k, v in known.items() if len(v) == full}, max(d for _, d in drivers)
+    return {k: sum(v) / full for k, v in known.items() if len(v) == full}, max(
+        d for _, d in drivers
+    )
 
 
 WINDOWS = {"A": (0, 6, 12), "B": (0, 6, 12, 18)}
 
 
-def features_at(cost: dict[int, float] | None, t: int, edges: tuple[int, ...]) -> list[float] | None:
+def features_at(
+    cost: dict[int, float] | None, t: int, edges: tuple[int, ...]
+) -> list[float] | None:
     if cost is None or any(t - e not in cost for e in edges):
         return None
     return [cost[t - a] - cost[t - b] for a, b in zip(edges, edges[1:])]
 
 
-def backtest(price: dict[int, float], cost: dict[int, float] | None, h: int, edges: tuple[int, ...] = WINDOWS["A"], keep_errors: bool = False) -> dict:
+def backtest(
+    price: dict[int, float],
+    cost: dict[int, float] | None,
+    h: int,
+    edges: tuple[int, ...] = WINDOWS["A"],
+    keep_errors: bool = False,
+) -> dict:
     months = sorted(price)
     last = months[-1]
     lp = {k: math.log(v) for k, v in price.items()}
@@ -221,7 +281,12 @@ def backtest(price: dict[int, float], cost: dict[int, float] | None, h: int, edg
     return out
 
 
-def full_sample(price: dict[int, float], cost: dict[int, float], h: int = 12, edges: tuple[int, ...] = WINDOWS["A"]) -> dict:
+def full_sample(
+    price: dict[int, float],
+    cost: dict[int, float],
+    h: int = 12,
+    edges: tuple[int, ...] = WINDOWS["A"],
+) -> dict:
     """Long-run pass-through and best lag, on all months. Descriptive: not used to pick anything above."""
     lp = {k: math.log(v) for k, v in price.items()}
     X, Y = [], []
@@ -231,7 +296,11 @@ def full_sample(price: dict[int, float], cost: dict[int, float], h: int = 12, ed
             if f is not None:
                 X.append(f)
                 Y.append(lp[t + h] - lp[t])
-    beta = np.linalg.lstsq(np.c_[np.ones(len(X)), np.array(X)], np.array(Y), rcond=None)[0] if len(X) > 24 else [math.nan] * len(edges)
+    beta = (
+        np.linalg.lstsq(np.c_[np.ones(len(X)), np.array(X)], np.array(Y), rcond=None)[0]
+        if len(X) > 24
+        else [math.nan] * len(edges)
+    )
     best = (math.nan, None)
     for lag in range(0, 19):
         a, b = [], []
@@ -243,18 +312,31 @@ def full_sample(price: dict[int, float], cost: dict[int, float], h: int = 12, ed
             r = float(np.corrcoef(a, b)[0, 1])
             if best[1] is None or r > best[0]:
                 best = (r, lag)
-    return {"passthrough": float(sum(beta[1:])), "best_lag": best[1], "best_r": best[0], "pairs": len(X)}
+    return {
+        "passthrough": float(sum(beta[1:])),
+        "best_lag": best[1],
+        "best_r": best[0],
+        "pairs": len(X),
+    }
 
 
 def main() -> None:
-    out_dir = Path(sys.argv[sys.argv.index("--out") + 1]) if "--out" in sys.argv else None
-    made = sys.argv[sys.argv.index("--made") + 1] if "--made" in sys.argv else singapore_today()
+    out_dir = (
+        Path(sys.argv[sys.argv.index("--out") + 1]) if "--out" in sys.argv else None
+    )
+    made = (
+        sys.argv[sys.argv.index("--made") + 1]
+        if "--made" in sys.argv
+        else singapore_today()
+    )
     datetime.strptime(made, "%Y-%m-%d")  # stops on a date that is not YYYY-MM-DD
     fx = load_fx()
     cpi = load_cpi()
     pink = load_pink(fx)
     trade = load_comtrade(fx)
-    lines = ["good\tcpi_series\tdrivers\twindows\th\tmonths\tsame_as_today\tbaseline\tcost_months\tbaseline_same_months\tcost\tkeep\tpassthrough_12m\tbest_lag\tbest_r"]
+    lines = [
+        "good\tcpi_series\tdrivers\twindows\th\tmonths\tsame_as_today\tbaseline\tcost_months\tbaseline_same_months\tcost\tkeep\tpassthrough_12m\tbest_lag\tbest_r"
+    ]
     models = {}
     for good, (series, drivers) in GOODS.items():
         price = cpi[series]
@@ -282,15 +364,35 @@ def main() -> None:
             for spec, edges in WINDOWS.items():
                 desc = full_sample(price, cost, edges=edges)
                 results = {h: backtest(price, cost, h, edges) for h in HORIZONS}
-                keep = all("cost" in r and r["cost"] < r["baseline_on_cost_months"] for r in results.values())
+                keep = all(
+                    "cost" in r and r["cost"] < r["baseline_on_cost_months"]
+                    for r in results.values()
+                )
                 if keep and chosen is None:
                     chosen = (spec, cost, f"{group}-{spec}".lower(), names)
                 for h, r in results.items():
-                    lines.append("\t".join(str(x) for x in [
-                        good, series, " + ".join(names), f"{group} {spec}", h, r["n"], f"{r['same']:.2f}", f"{r['baseline']:.2f}",
-                        r.get("n_cost", 0), f"{r.get('baseline_on_cost_months', math.nan):.2f}", f"{r.get('cost', math.nan):.2f}",
-                        "yes" if keep else "no", f"{desc.get('passthrough', math.nan):.2f}", desc.get("best_lag"), f"{desc.get('best_r', math.nan):.2f}",
-                    ]))
+                    lines.append(
+                        "\t".join(
+                            str(x)
+                            for x in [
+                                good,
+                                series,
+                                " + ".join(names),
+                                f"{group} {spec}",
+                                h,
+                                r["n"],
+                                f"{r['same']:.2f}",
+                                f"{r['baseline']:.2f}",
+                                r.get("n_cost", 0),
+                                f"{r.get('baseline_on_cost_months', math.nan):.2f}",
+                                f"{r.get('cost', math.nan):.2f}",
+                                "yes" if keep else "no",
+                                f"{desc.get('passthrough', math.nan):.2f}",
+                                desc.get("best_lag"),
+                                f"{desc.get('best_r', math.nan):.2f}",
+                            ]
+                        )
+                    )
         if chosen:
             models[good] = (series, price, chosen[1], chosen[0], chosen[2])
         else:
@@ -360,15 +462,31 @@ def forecast_calls(models: dict, made: str) -> str:
                 # CPI in July 2026 (tariff +17.0%, CPI +10.8%); the rest are households on fixed-price plans.
                 # One quarter is a thin base, so the range runs from 40% to 90% of the change.
                 step = math.log(TARIFF[known[1]] / TARIFF[known[0]])
-                guess, lo, med, hi, model = 0.0, 0.9 * step, 0.65 * step, 0.4 * step, "tariff"
+                guess, lo, med, hi, model = (
+                    0.0,
+                    0.9 * step,
+                    0.65 * step,
+                    0.4 * step,
+                    "tariff",
+                )
                 lo, hi = min(lo, hi), max(lo, hi)
             mid = price[origin] * math.exp(guess + med)
-            out.append("\t".join([
-                f"{good.replace(' ', '-')}-{month_name(target)}", "0",
-                f"The CPI for {good} in {month_name(target)} will be between {price[origin] * math.exp(guess + lo):.1f} and {price[origin] * math.exp(guess + hi):.1f}, from {price[origin]:.1f} in {month_name(origin)}.",
-                f"series={series}", f"month={month_name(target)}", f"low={price[origin] * math.exp(guess + lo):.2f}",
-                f"mid={mid:.2f}", f"high={price[origin] * math.exp(guess + hi):.2f}", f"model={model.replace(' ', '-')}", f"made={made}",
-            ]))
+            out.append(
+                "\t".join(
+                    [
+                        f"{good.replace(' ', '-')}-{month_name(target)}",
+                        "0",
+                        f"The CPI for {good} in {month_name(target)} will be between {price[origin] * math.exp(guess + lo):.1f} and {price[origin] * math.exp(guess + hi):.1f}, from {price[origin]:.1f} in {month_name(origin)}.",
+                        f"series={series}",
+                        f"month={month_name(target)}",
+                        f"low={price[origin] * math.exp(guess + lo):.2f}",
+                        f"mid={mid:.2f}",
+                        f"high={price[origin] * math.exp(guess + hi):.2f}",
+                        f"model={model.replace(' ', '-')}",
+                        f"made={made}",
+                    ]
+                )
+            )
     return "\n".join(out) + "\n"
 
 
@@ -393,7 +511,12 @@ STACK = {
 def shelf_rows() -> list[dict]:
     import subprocess
 
-    out = subprocess.run(["bun", str(Path(__file__).with_name("history.ts"))], capture_output=True, text=True, check=True).stdout.splitlines()
+    out = subprocess.run(
+        ["bun", str(Path(__file__).with_name("history.ts"))],
+        capture_output=True,
+        text=True,
+        check=True,
+    ).stdout.splitlines()
     head = out[0].split("\t")
     return [dict(zip(head, line.split("\t"))) for line in out[1:]]
 
@@ -403,17 +526,27 @@ def stack_table() -> str:
     trade = load_comtrade(fx)
     rows = shelf_rows()
     day = max(r["day"] for r in rows)
-    lines = ["good\ths\timport_months\timport_sgd_per_kg\tshelf_kind\tshelf_products\tshelf_sgd_per_unit\tunit\timport_share_%"]
+    lines = [
+        "good\ths\timport_months\timport_sgd_per_kg\tshelf_kind\tshelf_products\tshelf_sgd_per_unit\tunit\timport_share_%"
+    ]
     for good, (hs, shelf_good, kind) in STACK.items():
         series = trade.get((hs, 0), {})
         last = sorted(series)[-12:]
         value = sum(series[k] for k in last) / len(last) if last else math.nan
-        picks = [r for r in rows if r["day"] == day and r["good"] == shelf_good and (kind is None or r["kind"] == kind)]
+        picks = [
+            r
+            for r in rows
+            if r["day"] == day
+            and r["good"] == shelf_good
+            and (kind is None or r["kind"] == kind)
+        ]
         if shelf_good == "eggs":
             # Egg packs give a count; Comtrade gives kg. Use packs that state grams too, at their stated weight.
             per = []
             for r in picks:
-                m = re.search(r"(\d+)\s?g", r["pack"].lower()) or re.search(r"(\d+)\s?g", r["name"].lower())
+                m = re.search(r"(\d+)\s?g", r["pack"].lower()) or re.search(
+                    r"(\d+)\s?g", r["name"].lower()
+                )
                 if m:
                     per.append(float(r["paid"]) / (int(m.group(1)) / 1000))
             by_unit = {"kg": per}
@@ -425,11 +558,25 @@ def stack_table() -> str:
                     by_unit[unit] = per
         for unit, per in (by_unit or {"": []}).items():
             shelf = float(np.median(per)) if per else math.nan
-            share = f"{100 * value / shelf:.0f}" if unit == "kg" and per and last else "nan"
-            lines.append("\t".join(str(x) for x in [
-                good, hs, len(last), f"{value:.2f}", kind or "all", len(per),
-                f"{shelf:.2f}", unit, share,
-            ]))
+            share = (
+                f"{100 * value / shelf:.0f}" if unit == "kg" and per and last else "nan"
+            )
+            lines.append(
+                "\t".join(
+                    str(x)
+                    for x in [
+                        good,
+                        hs,
+                        len(last),
+                        f"{value:.2f}",
+                        kind or "all",
+                        len(per),
+                        f"{shelf:.2f}",
+                        unit,
+                        share,
+                    ]
+                )
+            )
     return "\n".join(lines) + "\n"
 
 
