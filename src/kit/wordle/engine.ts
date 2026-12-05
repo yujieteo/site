@@ -1,3 +1,11 @@
+/**
+ * Core Wordle scoring, decision-tree tracing, Bayesian opponent tracking, and live solver.
+ *
+ * Vendored from `yujieteo/wordle-solver` (`src/engine.ts`, the authoritative upstream) so the
+ * static site bundle (`src/kit/entry/wordle.ts` -> `/kit/wordle.js`) stays self-contained with no
+ * cross-repo build dependency. Keep pure engine logic aligned with upstream.
+ */
+
 export type CompactTree = string | [string, Record<string, CompactTree>];
 
 export type TreeGroup = "avg" | "adv" | "luck" | "hard" | "adv-hard" | "luck-hard";
@@ -90,6 +98,14 @@ export function createBayesBelief(): BayesBelief {
   };
 }
 
+const UNIFORM_BAYES_WEIGHTS: Record<AdversaryHypothesis, number> = {
+  uniform: 0.2,
+  linear: 0.2,
+  weighted: 0.2,
+  top3: 0.2,
+  greedy: 0.2,
+};
+
 export function bayesPosterior(belief: BayesBelief): Record<AdversaryHypothesis, number> {
   let maxLL = -Infinity;
   for (const h of ADVERSARY_HYPOTHESES) {
@@ -108,9 +124,7 @@ export function bayesPosterior(belief: BayesBelief): Record<AdversaryHypothesis,
     exps[h] = e;
     z += e;
   }
-  if (z <= 0) {
-    return { uniform: 0.2, linear: 0.2, weighted: 0.2, top3: 0.2, greedy: 0.2 };
-  }
+  if (z <= 0) return { ...UNIFORM_BAYES_WEIGHTS };
   for (const h of ADVERSARY_HYPOTHESES) exps[h] /= z;
   return exps;
 }
@@ -317,6 +331,23 @@ export function partitionWords(words: readonly string[], guess: string): Map<str
   return buckets;
 }
 
+function traceAnswer(root: CompactTree, answer: string): { depth: number; firstPat: string } {
+  let cur: CompactTree = root;
+  let depth = 0;
+  let firstPat = "";
+  while (true) {
+    depth++;
+    const guess = typeof cur === "string" ? cur : cur[0];
+    const pat = computeScore(answer, guess);
+    if (depth === 1) firstPat = pat;
+    if (pat === ALL_GREEN || typeof cur === "string") break;
+    const next: CompactTree | undefined = cur[1][pat];
+    if (next === undefined) break;
+    cur = next;
+  }
+  return { depth, firstPat };
+}
+
 /** Exact subtree statistics for any node in a pre-computed CompactTree given its remaining `candidates`. */
 export function computeSubtreeStats(node: CompactTree, candidates: readonly string[]): SubtreeStats {
   if (typeof node === "string") {
@@ -329,23 +360,8 @@ export function computeSubtreeStats(node: CompactTree, candidates: readonly stri
   const patMaxDepth = new Map<string, number>();
 
   for (let i = 0; i < candidates.length; i++) {
-    const ans = candidates[i]!;
-    let cur: CompactTree = node;
-    let depth = 0;
-    let firstPat = "";
-    while (true) {
-      depth++;
-      const guess = typeof cur === "string" ? cur : cur[0];
-      const pat = computeScore(ans, guess);
-      if (depth === 1) {
-        firstPat = pat;
-        firstPatterns.add(pat);
-      }
-      if (pat === ALL_GREEN || typeof cur === "string") break;
-      const next: CompactTree | undefined = cur[1][pat];
-      if (next === undefined) break;
-      cur = next;
-    }
+    const { depth, firstPat } = traceAnswer(node, candidates[i]!);
+    firstPatterns.add(firstPat);
     total += depth;
     const prevPatMax = patMaxDepth.get(firstPat) ?? 0;
     if (depth > prevPatMax) patMaxDepth.set(firstPat, depth);
@@ -380,16 +396,7 @@ function estimateRemaining(bucketSize: number): number {
   return 1 + 0.36 * Math.log2(bucketSize);
 }
 
-/**
- * Fast live solver for arbitrary custom guesses or mid-game overrides.
- * - "avg": sorts by expected remaining guesses (then entropy).
- * - "minimax": sorts by smallest worst-case bucket size (then fewest max-size buckets).
- * - "weighted": minimises expected remaining guesses under a size-weighted (|B|^2) adversary.
- * - "top3": minimises expected remaining guesses under a uniform top-3 largest-bucket adversary.
- * - "uniform": minimises expected remaining guesses under a uniform non-winning pattern adversary.
- * - "p3": maximises singleton buckets + in-candidate hit probability (for <=3-guess wins).
- */
-interface RankedLiveSuggestion extends LiveSuggestion {
+interface RankedCandidate extends LiveSuggestion {
   maxBucketTies: number;
   weightedExp: number;
   top3Exp: number;
@@ -397,14 +404,6 @@ interface RankedLiveSuggestion extends LiveSuggestion {
   singletons: number;
   bayesP4: number;
 }
-
-const DEFAULT_BAYES_WEIGHTS: Record<AdversaryHypothesis, number> = {
-  uniform: 0.2,
-  linear: 0.2,
-  weighted: 0.2,
-  top3: 0.2,
-  greedy: 0.2,
-};
 
 const BAYES_ANCHOR_GUESSES = [
   "layer",
@@ -421,17 +420,16 @@ const BAYES_ANCHOR_GUESSES = [
 ];
 
 // When candidate pool is huge (> 800), pre-score guesses by letter-position frequency to keep JS < 40 ms.
-function selectGuessPool(
+function prefilterGuessPool(
   candidates: readonly string[],
   allowedGuesses: readonly string[],
   strategy: LiveStrategy,
 ): readonly string[] {
-  const n = candidates.length;
-  if (n <= 800 || allowedGuesses.length <= 600) return allowedGuesses;
+  if (candidates.length <= 800 || allowedGuesses.length <= 600) return allowedGuesses;
 
   const posFreq = new Int32Array(5 * 26);
   const anyFreq = new Int32Array(26);
-  for (let i = 0; i < n; i++) {
+  for (let i = 0; i < candidates.length; i++) {
     const w = candidates[i]!;
     let seenMask = 0;
     for (let p = 0; p < 5; p++) {
@@ -478,15 +476,14 @@ function selectGuessPool(
   return scored.slice(0, 400).map((x) => x.w);
 }
 
-function bucketWinProb(c: number, rem: number): number {
-  if (c <= 1) return 1;
-  if (rem <= 2) return 0; // exact r=2: only singletons win on the final guess!
-  if (c === 2) return 1;
-  if (rem === 3) {
-    if (c <= 10) return 0.985 - 0.004 * (c - 2);
-    return Math.max(0.05, 1 - 0.013 * (c - 6));
+function bucketWinProb(bucketSize: number, remainingGuesses: number): number {
+  if (bucketSize <= 1) return 1;
+  if (remainingGuesses <= 2) return 0; // exact r=2: only singletons win on the final guess
+  if (bucketSize === 2) return 1;
+  if (remainingGuesses === 3) {
+    return bucketSize <= 10 ? 0.985 - 0.004 * (bucketSize - 2) : Math.max(0.05, 1 - 0.013 * (bucketSize - 6));
   }
-  return Math.max(0.1, 1 - 0.0014 * c);
+  return Math.max(0.1, 1 - 0.0014 * bucketSize);
 }
 
 function computeBayesWinProb(
@@ -495,13 +492,12 @@ function computeBayesWinProb(
   maxBucket: number,
   maxBucketTies: number,
   wDenom: number,
-  t1: number,
-  t2: number,
-  t3: number,
+  topSizes: readonly [number, number, number],
   topK: number,
   remBudget: number,
-  bayesW: Record<AdversaryHypothesis, number>,
+  weights: Record<AdversaryHypothesis, number>,
 ): number {
+  if (nonWinCount === 0) return 0;
   let uWin = 0;
   let lWin = 0;
   let lDen = 0;
@@ -518,6 +514,7 @@ function computeBayesWinProb(
     wWin += c * c * v;
     if (c === maxBucket) gWin += v;
   }
+  const [t1, t2, t3] = topSizes;
   const pU = uWin / nonWinCount;
   const pL = lDen > 0 ? lWin / lDen : 1;
   const pW = wDenom > 0 ? wWin / wDenom : 1;
@@ -530,11 +527,11 @@ function computeBayesWinProb(
       : 1;
   const pG = maxBucketTies > 0 ? gWin / maxBucketTies : 1;
   return (
-    bayesW.uniform * pU +
-    bayesW.linear * pL +
-    bayesW.weighted * pW +
-    bayesW.top3 * pT +
-    bayesW.greedy * pG
+    weights.uniform * pU +
+    weights.linear * pL +
+    weights.weighted * pW +
+    weights.top3 * pT +
+    weights.greedy * pG
   );
 }
 
@@ -547,7 +544,7 @@ function evaluateLiveGuess(
   strategy: LiveStrategy,
   remBudget: number,
   bayesW: Record<AdversaryHypothesis, number>,
-): RankedLiveSuggestion | null {
+): RankedCandidate | null {
   const n = candidates.length;
   counts.fill(0);
   let maxBucket = 0;
@@ -611,20 +608,8 @@ function evaluateLiveGuess(
     (t3 > 0 ? estimateRemaining(t3) : 0);
   const top3Exp = 1 + (topK > 0 ? topSum / topK : 0);
   const bayesP4 =
-    strategy === "bayes" && nonWinCount > 0
-      ? computeBayesWinProb(
-          counts,
-          nonWinCount,
-          maxBucket,
-          maxBucketTies,
-          wDenom,
-          t1,
-          t2,
-          t3,
-          topK,
-          remBudget,
-          bayesW,
-        )
+    strategy === "bayes"
+      ? computeBayesWinProb(counts, nonWinCount, maxBucket, maxBucketTies, wDenom, [t1, t2, t3], topK, remBudget, bayesW)
       : 0;
 
   return {
@@ -643,55 +628,66 @@ function evaluateLiveGuess(
   };
 }
 
-function compareRankedGuesses(
-  strategy: LiveStrategy,
-  a: RankedLiveSuggestion,
-  b: RankedLiveSuggestion,
-): number {
-  if (strategy === "bayes") {
-    if (Math.abs(a.bayesP4 - b.bayesP4) > 1e-9) return b.bayesP4 - a.bayesP4;
-    if (a.maxBucket !== b.maxBucket) return a.maxBucket - b.maxBucket;
-    return b.entropy - a.entropy;
+function compareRankedCandidates(strategy: LiveStrategy): (a: RankedCandidate, b: RankedCandidate) => number {
+  switch (strategy) {
+    case "bayes":
+      return (a, b) => {
+        if (Math.abs(a.bayesP4 - b.bayesP4) > 1e-9) return b.bayesP4 - a.bayesP4;
+        if (a.maxBucket !== b.maxBucket) return a.maxBucket - b.maxBucket;
+        return b.entropy - a.entropy;
+      };
+    case "minimax":
+    case "greedy":
+      return (a, b) => {
+        if (a.maxBucket !== b.maxBucket) return a.maxBucket - b.maxBucket;
+        if (a.maxBucketTies !== b.maxBucketTies) return a.maxBucketTies - b.maxBucketTies;
+        if (Math.abs(a.expectedRemaining - b.expectedRemaining) > 1e-9) return a.expectedRemaining - b.expectedRemaining;
+        if (a.inCandidates !== b.inCandidates) return a.inCandidates ? -1 : 1;
+        return b.entropy - a.entropy;
+      };
+    case "weighted":
+      return (a, b) => {
+        if (Math.abs(a.weightedExp - b.weightedExp) > 1e-9) return a.weightedExp - b.weightedExp;
+        if (a.maxBucket !== b.maxBucket) return a.maxBucket - b.maxBucket;
+        return b.entropy - a.entropy;
+      };
+    case "top3":
+      return (a, b) => {
+        if (Math.abs(a.top3Exp - b.top3Exp) > 1e-9) return a.top3Exp - b.top3Exp;
+        if (a.maxBucket !== b.maxBucket) return a.maxBucket - b.maxBucket;
+        return b.entropy - a.entropy;
+      };
+    case "uniform":
+      return (a, b) => {
+        if (Math.abs(a.uniformExp - b.uniformExp) > 1e-9) return a.uniformExp - b.uniformExp;
+        return b.buckets - a.buckets;
+      };
+    case "p3":
+      return (a, b) => {
+        const sa = a.singletons + (a.inCandidates ? 1 : 0);
+        const sb = b.singletons + (b.inCandidates ? 1 : 0);
+        if (sa !== sb) return sb - sa;
+        if (Math.abs(a.expectedRemaining - b.expectedRemaining) > 1e-9) return a.expectedRemaining - b.expectedRemaining;
+        return b.entropy - a.entropy;
+      };
+    case "avg":
+      return (a, b) => {
+        if (Math.abs(a.expectedRemaining - b.expectedRemaining) > 1e-9) return a.expectedRemaining - b.expectedRemaining;
+        if (a.inCandidates !== b.inCandidates) return a.inCandidates ? -1 : 1;
+        return b.entropy - a.entropy;
+      };
   }
-  if (strategy === "minimax" || strategy === "greedy") {
-    if (a.maxBucket !== b.maxBucket) return a.maxBucket - b.maxBucket;
-    if (a.maxBucketTies !== b.maxBucketTies) return a.maxBucketTies - b.maxBucketTies;
-    if (Math.abs(a.expectedRemaining - b.expectedRemaining) > 1e-9) {
-      return a.expectedRemaining - b.expectedRemaining;
-    }
-    if (a.inCandidates !== b.inCandidates) return a.inCandidates ? -1 : 1;
-    return b.entropy - a.entropy;
-  }
-  if (strategy === "weighted") {
-    if (Math.abs(a.weightedExp - b.weightedExp) > 1e-9) return a.weightedExp - b.weightedExp;
-    if (a.maxBucket !== b.maxBucket) return a.maxBucket - b.maxBucket;
-    return b.entropy - a.entropy;
-  }
-  if (strategy === "top3") {
-    if (Math.abs(a.top3Exp - b.top3Exp) > 1e-9) return a.top3Exp - b.top3Exp;
-    if (a.maxBucket !== b.maxBucket) return a.maxBucket - b.maxBucket;
-    return b.entropy - a.entropy;
-  }
-  if (strategy === "uniform") {
-    if (Math.abs(a.uniformExp - b.uniformExp) > 1e-9) return a.uniformExp - b.uniformExp;
-    return b.buckets - a.buckets;
-  }
-  if (strategy === "p3") {
-    const sa = a.singletons + (a.inCandidates ? 1 : 0);
-    const sb = b.singletons + (b.inCandidates ? 1 : 0);
-    if (sa !== sb) return sb - sa;
-    if (Math.abs(a.expectedRemaining - b.expectedRemaining) > 1e-9) {
-      return a.expectedRemaining - b.expectedRemaining;
-    }
-    return b.entropy - a.entropy;
-  }
-  if (Math.abs(a.expectedRemaining - b.expectedRemaining) > 1e-9) {
-    return a.expectedRemaining - b.expectedRemaining;
-  }
-  if (a.inCandidates !== b.inCandidates) return a.inCandidates ? -1 : 1;
-  return b.entropy - a.entropy;
 }
 
+/**
+ * Fast live solver for arbitrary custom guesses or mid-game overrides.
+ * - "avg": sorts by expected remaining guesses (then entropy).
+ * - "minimax": sorts by smallest worst-case bucket size (then fewest max-size buckets).
+ * - "weighted": minimises expected remaining guesses under a size-weighted (|B|^2) adversary.
+ * - "top3": minimises expected remaining guesses under a uniform top-3 largest-bucket adversary.
+ * - "uniform": minimises expected remaining guesses under a uniform non-winning pattern adversary.
+ * - "p3": maximises singleton buckets + in-candidate hit probability (for <=3-guess wins).
+ */
 export function rankLiveGuesses(
   candidates: readonly string[],
   allowedGuesses: readonly string[],
@@ -702,71 +698,35 @@ export function rankLiveGuesses(
   const n = candidates.length;
   if (n === 0) return [];
   if (n === 1) {
-    return [
-      {
-        guess: candidates[0]!,
-        entropy: 0,
-        expectedRemaining: 1,
-        buckets: 1,
-        maxBucket: 1,
-        inCandidates: true,
-      },
-    ];
+    return [{ guess: candidates[0]!, entropy: 0, expectedRemaining: 1, buckets: 1, maxBucket: 1, inCandidates: true }];
   }
   if (n === 2) {
     return [
-      {
-        guess: candidates[0]!,
-        entropy: 1,
-        expectedRemaining: 1.5,
-        buckets: 2,
-        maxBucket: 1,
-        inCandidates: true,
-      },
-      {
-        guess: candidates[1]!,
-        entropy: 1,
-        expectedRemaining: 1.5,
-        buckets: 2,
-        maxBucket: 1,
-        inCandidates: true,
-      },
+      { guess: candidates[0]!, entropy: 1, expectedRemaining: 1.5, buckets: 2, maxBucket: 1, inCandidates: true },
+      { guess: candidates[1]!, entropy: 1, expectedRemaining: 1.5, buckets: 2, maxBucket: 1, inCandidates: true },
     ].slice(0, limit);
   }
 
   const candSet = new Set(candidates);
   const counts = new Int32Array(PATTERNS);
   const invN = 1 / n;
-  const pool = selectGuessPool(candidates, allowedGuesses, strategy);
-  const bayesW = options?.bayesWeights ?? DEFAULT_BAYES_WEIGHTS;
+  const pool = prefilterGuessPool(candidates, allowedGuesses, strategy);
+  const bayesW = options?.bayesWeights ?? UNIFORM_BAYES_WEIGHTS;
   const remBudget = options?.remainingGuesses ?? 4;
 
-  const results: RankedLiveSuggestion[] = [];
+  const results: RankedCandidate[] = [];
   for (let i = 0; i < pool.length; i++) {
-    const ranked = evaluateLiveGuess(
-      pool[i]!,
-      candidates,
-      candSet,
-      counts,
-      invN,
-      strategy,
-      remBudget,
-      bayesW,
-    );
-    if (ranked !== null) results.push(ranked);
+    const evaluated = evaluateLiveGuess(pool[i]!, candidates, candSet, counts, invN, strategy, remBudget, bayesW);
+    if (evaluated) results.push(evaluated);
   }
 
-  results.sort((a, b) => compareRankedGuesses(strategy, a, b));
-
-  return results.slice(0, limit).map(
-    ({
-      maxBucketTies: _ties,
-      weightedExp: _we,
-      top3Exp: _t3,
-      uniformExp: _ue,
-      singletons: _s,
-      bayesP4: _bp4,
-      ...rest
-    }) => rest,
-  );
+  results.sort(compareRankedCandidates(strategy));
+  return results.slice(0, limit).map(({ guess, entropy, expectedRemaining, buckets, maxBucket, inCandidates }) => ({
+    guess,
+    entropy,
+    expectedRemaining,
+    buckets,
+    maxBucket,
+    inCandidates,
+  }));
 }
