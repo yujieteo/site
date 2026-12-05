@@ -46,6 +46,25 @@ test("live solver splits trap families across all six strategies", () => {
     expect(res[0]!.guess, strat).toBe("wombs");
     expect(res[0]!.maxBucket, strat).toBe(2);
   }
+
+  expect(rankLiveGuesses([], advPool)).toEqual([]);
+  expect(rankLiveGuesses(["crane"], advPool)).toEqual([
+    { guess: "crane", entropy: 0, expectedRemaining: 1, buckets: 1, maxBucket: 1, inCandidates: true },
+  ]);
+  expect(rankLiveGuesses(["crane", "slate"], advPool, 1)).toEqual([
+    { guess: "crane", entropy: 1, expectedRemaining: 1.5, buckets: 2, maxBucket: 1, inCandidates: true },
+  ]);
+});
+
+test("live solver pre-scoring pool runs deterministically on large candidate sets", () => {
+  const nyt3209 = readFileSync(join(DATA_DIR, "words-nyt-3209.txt"), "utf8").trim().split(/\r?\n/);
+  const subset = nyt3209.slice(0, 900);
+  for (const strat of ["avg", "uniform", "bayes"] as LiveStrategy[]) {
+    const first = rankLiveGuesses(subset, subset, 3, strat);
+    const second = rankLiveGuesses(subset, subset, 3, strat);
+    expect(first.length, strat).toBe(3);
+    expect(first, strat).toEqual(second);
+  }
 });
 
 test("Bayesian opponent belief separates uniform-pattern from greedy adversaries", () => {
