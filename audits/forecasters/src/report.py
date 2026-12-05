@@ -5,7 +5,6 @@
 
 import csv
 import json
-import math
 import sys
 from pathlib import Path
 
@@ -41,10 +40,6 @@ def fmt_p(x):
     if x in ("", None):
         return ""
     return f"{float(x):.4f}"
-
-
-def mc(p, n=10000):
-    return math.sqrt(p * (1 - p) / n)
 
 
 def main():

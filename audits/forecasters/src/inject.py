@@ -51,7 +51,7 @@ def null_top(site, sims, rng):
 
 def fake_rows(rows, n_list, rng):
     fakes = []
-    for di, delta in enumerate(DELTAS):
+    for delta in DELTAS:
         for j in range(PER_DELTA):
             name = f"fake:{delta}:{j}"
             for _ in range(int(rng.choice(n_list))):

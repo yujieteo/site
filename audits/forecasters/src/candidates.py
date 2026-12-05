@@ -15,7 +15,6 @@ Writes, under data/ (no texts):
 
 import collections
 import csv
-import json
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -219,7 +218,7 @@ def lw_dump(d: Path):
 
 # --- Out-of-sample, from the APIs -----------------------------------------------------------
 def hn_api(d: Path):
-    units, gaps, edits = [], [], []
+    units = []
     start = ts(HN_IN[1] + "T00:00:00Z")
     end = ts(FREEZE + "T00:00:00Z")
     for u in HN_PEOPLE:
@@ -471,7 +470,7 @@ def main():
     d = dumps_dir()
     hn_units, hn_counts, hn_pool, hn_flow = hn_dump(d)
     print("hn dump", hn_flow, flush=True)
-    lw_units, lw_counts, lw_pool, lw_flow, lw_names = lw_dump(d)
+    lw_units, lw_counts, lw_pool, lw_flow, _lw_names = lw_dump(d)
     print("lw dump", lw_flow, flush=True)
     out_units = hn_api(d) + lw_api(d)
     print("api units", len(out_units), flush=True)

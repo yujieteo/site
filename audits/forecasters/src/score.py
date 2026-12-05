@@ -156,7 +156,7 @@ class Site:
         k = self.person_sum(np.nan_to_num(hits))
         hx, hs2 = hit_x(k, self.m)
         ok = self.m > 0
-        hpost, hpvar, _, _ = eb(hx[:, ok], hs2[ok])
+        hpost, _, _, _ = eb(hx[:, ok], hs2[ok])
         hfull = np.full(hx.shape, np.nan)
         hfull[:, ok] = hpost
         return dict(

@@ -395,7 +395,7 @@ def alfred():
         series = [(d, v) for d, v in pts if d >= cutoff]
         changes = []
         j = 0
-        for i, (d0, v0) in enumerate(series):
+        for d0, v0 in series:
             while j < len(series) and (series[j][0] - d0).days < horizon:
                 j += 1
             if j < len(series):
