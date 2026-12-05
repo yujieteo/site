@@ -4,6 +4,7 @@ Usage: uv run python -I src/rank.py
 Reads data/entries/*.json, data/scores_rater1.tsv, data/scores_rater2.tsv, data/counts_raw.tsv, data/hitcheck.tsv,
 data/plants.tsv. Writes data/ranking.tsv, data/sensitivity.tsv, data/agreement.json, data/plants_result.tsv.
 """
+
 import json
 import math
 from pathlib import Path
@@ -29,7 +30,12 @@ def write_tsv(path, rows, cols):
 
 
 def entries():
-    return {e["id"]: e for e in (json.loads(p.read_text()) for p in sorted((DATA / "entries").glob("*.json")))}
+    return {
+        e["id"]: e
+        for e in (
+            json.loads(p.read_text()) for p in sorted((DATA / "entries").glob("*.json"))
+        )
+    }
 
 
 def plants(es):
@@ -43,10 +49,19 @@ def plants(es):
         else:
             passed = None
         if p["id"] == "nordstrom-tire" and cls == "unsupported":
-            ok &= True  # DEVIATIONS.md 4: the owner kept this failed plant and continued
+            ok &= (
+                True  # DEVIATIONS.md 4: the owner kept this failed plant and continued
+            )
         else:
             ok &= passed is not False
-        out.append(dict(id=p["id"], expected=p["expected"], got=cls, passed={True: "yes", False: "NO", None: "open"}[passed]))
+        out.append(
+            dict(
+                id=p["id"],
+                expected=p["expected"],
+                got=cls,
+                passed={True: "yes", False: "NO", None: "open"}[passed],
+            )
+        )
     write_tsv(DATA / "plants_result.tsv", out, ["id", "expected", "got", "passed"])
     return ok
 
@@ -55,7 +70,9 @@ def estimates():
     """n = scaled distinct units x share of tellings (T or N) in the hand-check sample."""
     labels = {}
     for r in read_tsv(DATA / "hitcheck.tsv"):
-        labels.setdefault((r["id"], r["collection"]), []).append(r["label"].strip().upper())
+        labels.setdefault((r["id"], r["collection"]), []).append(
+            r["label"].strip().upper()
+        )
     n, info = {}, {}
     for r in read_tsv(DATA / "counts_raw.tsv"):
         k = (r["id"], r["collection"])
@@ -63,7 +80,9 @@ def estimates():
         share = sum(x in ("T", "N") for x in ls) / len(ls) if ls else 0.0
         dshare = sum(x == "D" for x in ls) / len(ls) if ls else 0.0
         n[k] = int(r["units_scaled"]) * share
-        info[k] = dict(units=int(r["units_scaled"]), sample=len(ls), share=share, dshare=dshare)
+        info[k] = dict(
+            units=int(r["units_scaled"]), sample=len(ls), share=share, dshare=dshare
+        )
     return n, info
 
 
@@ -113,7 +132,9 @@ def cohen(a, b):
 def main():
     es = entries()
     if not plants(es):
-        raise SystemExit("A planted case failed (data/plants_result.tsv). METHOD.md section 8: stop and report.")
+        raise SystemExit(
+            "A planted case failed (data/plants_result.tsv). METHOD.md section 8: stop and report."
+        )
     r1 = {r["id"]: r for r in read_tsv(DATA / "scores_rater1.tsv")}
     r2 = {r["id"]: r for r in read_tsv(DATA / "scores_rater2.tsv")}
     n, info = estimates()
@@ -121,13 +142,24 @@ def main():
     top = {c: max([n.get((i, c), 0) for i in ids] + [0]) for c in COLLS}
     rows = []
     for i in ids:
-        f1 = sum((math.log10(1 + n.get((i, c), 0)) / math.log10(1 + top[c])) if top[c] else 0 for c in COLLS) / len(COLLS)
+        f1 = sum(
+            (math.log10(1 + n.get((i, c), 0)) / math.log10(1 + top[c])) if top[c] else 0
+            for c in COLLS
+        ) / len(COLLS)
         a = int(r1[i]["part_a"]) + int(r1[i]["part_b"])
         b = int(r2[i]["part_a"]) + int(r2[i]["part_b"])
         f2 = (a + b) / 2
         s = lambda x: math.sqrt(f1 * x / 4)  # noqa: E731
-        row = dict(id=i, f1=round(f1, 4), f2_rater1=a, f2_rater2=b, f2=f2, score=round(s(f2), 4),
-                   low=round(s(min(a, b)), 4), high=round(s(max(a, b)), 4))
+        row = dict(
+            id=i,
+            f1=round(f1, 4),
+            f2_rater1=a,
+            f2_rater2=b,
+            f2=f2,
+            score=round(s(f2), 4),
+            low=round(s(min(a, b)), 4),
+            high=round(s(max(a, b)), 4),
+        )
         for c in COLLS:
             row[f"n_{c}"] = round(n.get((i, c), 0), 1)
             row[f"units_{c}"] = info.get((i, c), {}).get("units", 0)
@@ -140,8 +172,18 @@ def main():
     for r in rows:
         r["tied"] = "yes" if sum(o["rank"] == r["rank"] for o in rows) > 1 else ""
     shown = rows[:LIMIT]
-    cols = ["rank", "tied", "id", "score", "low", "high", "f1", "f2", "f2_rater1", "f2_rater2"] + \
-        [f"{k}_{c}" for c in COLLS for k in ("n", "units", "tell_share", "doubt_share")]
+    cols = [
+        "rank",
+        "tied",
+        "id",
+        "score",
+        "low",
+        "high",
+        "f1",
+        "f2",
+        "f2_rater1",
+        "f2_rater2",
+    ] + [f"{k}_{c}" for c in COLLS for k in ("n", "units", "tell_share", "doubt_share")]
     write_tsv(DATA / "ranking.tsv", shown, cols)
 
     # Weight changes.
@@ -156,19 +198,37 @@ def main():
     for name, fn in variants.items():
         alt = [fn(r) for r in shown]
         order = sorted(shown, key=lambda r: (-fn(r), r["id"]))
-        moves = [f"{r['id']}:{main_pos[r['id']]}->{k}" for k, r in enumerate(order, 1) if abs(main_pos[r["id"]] - k) >= 3]
-        sens.append(dict(weights=name, kendall_tau=round(kendall(main_scores, alt), 3), moves_3_or_more="; ".join(moves)))
-    write_tsv(DATA / "sensitivity.tsv", sens, ["weights", "kendall_tau", "moves_3_or_more"])
+        moves = [
+            f"{r['id']}:{main_pos[r['id']]}->{k}"
+            for k, r in enumerate(order, 1)
+            if abs(main_pos[r["id"]] - k) >= 3
+        ]
+        sens.append(
+            dict(
+                weights=name,
+                kendall_tau=round(kendall(main_scores, alt), 3),
+                moves_3_or_more="; ".join(moves),
+            )
+        )
+    write_tsv(
+        DATA / "sensitivity.tsv", sens, ["weights", "kendall_tau", "moves_3_or_more"]
+    )
 
     both = [i for i in ids if i in r1 and i in r2]
     fa = [int(r1[i]["part_a"]) + int(r1[i]["part_b"]) for i in both]
     fb = [int(r2[i]["part_a"]) + int(r2[i]["part_b"]) for i in both]
-    agree = dict(entries=len(both),
-                 exact=round(sum(x == y for x, y in zip(fa, fb)) / len(both), 3),
-                 within_1=round(sum(abs(x - y) <= 1 for x, y in zip(fa, fb)) / len(both), 3),
-                 quadratic_kappa_f2=round(qwk(fa, fb), 3),
-                 part_a_exact=round(sum(r1[i]["part_a"] == r2[i]["part_a"] for i in both) / len(both), 3),
-                 cohen_kappa_part_b=round(cohen([r1[i]["part_b"] for i in both], [r2[i]["part_b"] for i in both]), 3))
+    agree = dict(
+        entries=len(both),
+        exact=round(sum(x == y for x, y in zip(fa, fb)) / len(both), 3),
+        within_1=round(sum(abs(x - y) <= 1 for x, y in zip(fa, fb)) / len(both), 3),
+        quadratic_kappa_f2=round(qwk(fa, fb), 3),
+        part_a_exact=round(
+            sum(r1[i]["part_a"] == r2[i]["part_a"] for i in both) / len(both), 3
+        ),
+        cohen_kappa_part_b=round(
+            cohen([r1[i]["part_b"] for i in both], [r2[i]["part_b"] for i in both]), 3
+        ),
+    )
     (DATA / "agreement.json").write_text(json.dumps(agree, indent=2) + "\n")
     print(json.dumps(agree), len(shown), "ranked")
 

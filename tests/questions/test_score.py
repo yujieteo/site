@@ -1,4 +1,5 @@
 """Run with python -m unittest discover -s tests/questions."""
+
 import json
 from pathlib import Path
 import subprocess
@@ -13,16 +14,39 @@ URL = "https://example.invalid/Page?version=1"
 
 class ScoreSourceTest(unittest.TestCase):
     def test_source_fetched_requires_a_matching_success(self):
-        question = {"id": "sample-q", "answer": "42", "kind": "integer", "as_of": "2026-11-01"}
+        question = {
+            "id": "sample-q",
+            "answer": "42",
+            "kind": "integer",
+            "as_of": "2026-11-01",
+        }
         prefix = f"ANSWER: {question['answer']}\n"
         if question["as_of"]:
             prefix += f"AS_OF: {question['as_of']}\n"
         cases = (
             ("match", f"SOURCE: {URL}", URL, 200, "1/1"),
-            ("fragment", "Source: HTTPS://EXAMPLE.INVALID/Page?version=1#heading", URL, 206, "1/1"),
-            ("other-page", f"SOURCE: {URL}", URL.replace("/Page", "/Other"), 200, "0/1"),
+            (
+                "fragment",
+                "Source: HTTPS://EXAMPLE.INVALID/Page?version=1#heading",
+                URL,
+                206,
+                "1/1",
+            ),
+            (
+                "other-page",
+                f"SOURCE: {URL}",
+                URL.replace("/Page", "/Other"),
+                200,
+                "0/1",
+            ),
             ("path-case", f"SOURCE: {URL}", URL.replace("/Page", "/page"), 200, "0/1"),
-            ("query", f"SOURCE: {URL}", URL.replace("version=1", "version=2"), 200, "0/1"),
+            (
+                "query",
+                f"SOURCE: {URL}",
+                URL.replace("version=1", "version=2"),
+                200,
+                "0/1",
+            ),
             ("failed", f"SOURCE: {URL}", URL, 404, "0/1"),
             ("refused", f"SOURCE: {URL}", URL, "refused", "0/1"),
             ("missing", "", URL, 200, "0/1"),
@@ -33,19 +57,30 @@ class ScoreSourceTest(unittest.TestCase):
             run = Path(tmp) / "sample" / "rows.jsonl"
             run.parent.mkdir()
             rows = [
-                {"id": question["id"], "label": "sample", "vendor": "mock", "model": name,
-                 "reply": prefix + source, "fetches": [{"url": url, "status": status, "bytes": 10}]}
+                {
+                    "id": question["id"],
+                    "label": "sample",
+                    "vendor": "mock",
+                    "model": name,
+                    "reply": prefix + source,
+                    "fetches": [{"url": url, "status": status, "bytes": 10}],
+                }
                 for name, source, url, status, _ in cases
             ]
             qfile = Path(tmp) / "questions.jsonl"
             qfile.write_text(json.dumps(question) + "\n")
             run.write_text("".join(json.dumps(row) + "\n" for row in rows))
             result = subprocess.check_output(
-                [sys.executable, "-I", str(HERE / "score.py"), tmp, str(qfile)], text=True,
+                [sys.executable, "-I", str(HERE / "score.py"), tmp, str(qfile)],
+                text=True,
             )
         self.assertIn("source fetched", result.splitlines()[0])
-        scored = {cols[2]: cols for row in result.splitlines() if row.startswith("sample ")
-                  for cols in [row.split()]}
+        scored = {
+            cols[2]: cols
+            for row in result.splitlines()
+            if row.startswith("sample ")
+            for cols in [row.split()]
+        }
         for name, _, _, _, expected in cases:
             with self.subTest(name=name):
                 self.assertEqual(scored[name][-1], expected)
@@ -58,7 +93,12 @@ class ScoreMainTest(unittest.TestCase):
         questions = [
             {"id": "q-num", "answer": "12.5", "kind": "number", "as_of": "2026-10"},
             {"id": "q-date", "answer": "2026-09-15", "kind": "date", "as_of": ""},
-            {"id": "q-text", "answer": "Tampines", "kind": "text", "as_of": "2026-10-01"},
+            {
+                "id": "q-text",
+                "answer": "Tampines",
+                "kind": "text",
+                "as_of": "2026-10-01",
+            },
         ]
         rows = [
             {
@@ -67,7 +107,9 @@ class ScoreMainTest(unittest.TestCase):
                 "vendor": "acme",
                 "model": "m1",
                 "reply": f"ANSWER: 12.50\nAS_OF: 2026-10-12\nSOURCE: {URL}",
-                "fetches": [{"url": URL, "status": 200, "bytes": 1500, "sha256": "aaa"}],
+                "fetches": [
+                    {"url": URL, "status": 200, "bytes": 1500, "sha256": "aaa"}
+                ],
                 "usage": {"input": 300},
                 "error": None,
             },
@@ -78,7 +120,11 @@ class ScoreMainTest(unittest.TestCase):
                 "model": "m1",
                 "reply": "ANSWER: 2026-09-15T00:00Z\nSOURCE: https://example.invalid/other",
                 "fetches": [
-                    {"url": "https://example.invalid/other", "status": 200, "bytes": 500},
+                    {
+                        "url": "https://example.invalid/other",
+                        "status": 200,
+                        "bytes": 500,
+                    },
                     {"url": "https://example.invalid/x", "status": 404, "bytes": 1000},
                 ],
                 "usage": {"input": 600},
@@ -131,7 +177,20 @@ class ScoreMainTest(unittest.TestCase):
         # label vendor model n exact fetch/q kB/q o200k/q date_cited in_tok/q errors source_fetched
         self.assertEqual(
             run_a,
-            ["runA", "acme", "m1", "3", "100%", "1.0", "1.0", "n/a", "1/2", "300", "1", "2/3"],
+            [
+                "runA",
+                "acme",
+                "m1",
+                "3",
+                "100%",
+                "1.0",
+                "1.0",
+                "n/a",
+                "1/2",
+                "300",
+                "1",
+                "2/3",
+            ],
         )
         self.assertEqual(
             run_b,
@@ -151,7 +210,8 @@ class ScoreMainTest(unittest.TestCase):
             (bodies / "sha-ok").write_text("hello world")
             qfile = root / "questions.jsonl"
             qfile.write_text(
-                json.dumps({"id": "q1", "answer": "yes", "kind": "text", "as_of": ""}) + "\n"
+                json.dumps({"id": "q1", "answer": "yes", "kind": "text", "as_of": ""})
+                + "\n"
             )
             run_dir = root / "grp"
             run_dir.mkdir()
@@ -165,7 +225,14 @@ class ScoreMainTest(unittest.TestCase):
                                 "vendor": "v",
                                 "model": "present",
                                 "reply": "ANSWER: yes",
-                                "fetches": [{"url": URL, "status": 200, "bytes": 11, "sha256": "sha-ok"}],
+                                "fetches": [
+                                    {
+                                        "url": URL,
+                                        "status": 200,
+                                        "bytes": 11,
+                                        "sha256": "sha-ok",
+                                    }
+                                ],
                             }
                         ),
                         json.dumps(
@@ -175,7 +242,14 @@ class ScoreMainTest(unittest.TestCase):
                                 "vendor": "v",
                                 "model": "missing",
                                 "reply": "ANSWER: yes",
-                                "fetches": [{"url": URL, "status": 200, "bytes": 11, "sha256": "sha-gone"}],
+                                "fetches": [
+                                    {
+                                        "url": URL,
+                                        "status": 200,
+                                        "bytes": 11,
+                                        "sha256": "sha-gone",
+                                    }
+                                ],
                             }
                         ),
                     ]
@@ -187,7 +261,9 @@ class ScoreMainTest(unittest.TestCase):
                 def encode(self, text):
                     return text.split()
 
-            spec = importlib.util.spec_from_file_location("score_mod_test", HERE / "score.py")
+            spec = importlib.util.spec_from_file_location(
+                "score_mod_test", HERE / "score.py"
+            )
             mod = importlib.util.module_from_spec(spec)
             with mock.patch.object(sys, "argv", ["score.py", str(root), str(qfile)]):
                 spec.loader.exec_module(mod)

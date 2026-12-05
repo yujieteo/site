@@ -9,7 +9,14 @@ Downloads are cached in $PRICES_CACHE (default: <tmpdir>/tampines-prices-cache),
 Usage: python3 scripts/tampines/prices.py [A] [B] [C]   (no argument runs all three)
 """
 
-import csv, html, json, os, re, subprocess, sys, tempfile
+import csv
+import html
+import json
+import os
+import re
+import subprocess
+import sys
+import tempfile
 from datetime import date
 from hashlib import sha1
 from pathlib import Path

@@ -15,22 +15,30 @@ import time
 import urllib.parse
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))  # run with python -I: our own folder only
+sys.path.insert(
+    0, str(Path(__file__).resolve().parent)
+)  # run with python -I: our own folder only
 from common import HN_PEOPLE, LW_PEOPLE, dumps_dir, get, write_jsonl
 
-ALGOLIA_PAUSE = 1.0  # Algolia allows 10,000 requests an hour; one a second stays far under it.
+ALGOLIA_PAUSE = (
+    1.0  # Algolia allows 10,000 requests an hour; one a second stays far under it.
+)
 LW_PAUSE = 2.0  # The same pause feed-update keeps for LessWrong.
 
 
 def hn_history(user: str):
     before, seen = 2**31, set()
     while True:
-        q = urllib.parse.urlencode({
-            "tags": f"author_{user},(story,comment)",
-            "hitsPerPage": 1000,
-            "numericFilters": f"created_at_i<{before}",
-        })
-        hits = get(f"https://hn.algolia.com/api/v1/search_by_date?{q}", ALGOLIA_PAUSE)["hits"]
+        q = urllib.parse.urlencode(
+            {
+                "tags": f"author_{user},(story,comment)",
+                "hitsPerPage": 1000,
+                "numericFilters": f"created_at_i<{before}",
+            }
+        )
+        hits = get(f"https://hn.algolia.com/api/v1/search_by_date?{q}", ALGOLIA_PAUSE)[
+            "hits"
+        ]
         new = [h for h in hits if h["objectID"] not in seen]
         if not new:
             return
@@ -45,16 +53,23 @@ def hn_history(user: str):
         before = min(h["created_at_i"] for h in new) + 1
 
 
-LW_COMMENT = ("_id postedAt lastEditedAt deleted deletedPublic retracted postId parentCommentId "
-              "shortform pageUrl contents { html editedAt version } post { title postedAt }")
+LW_COMMENT = (
+    "_id postedAt lastEditedAt deleted deletedPublic retracted postId parentCommentId "
+    "shortform pageUrl contents { html editedAt version } post { title postedAt }"
+)
 LW_POST = "_id postedAt modifiedAt title pageUrl draft question contents { html editedAt version }"
 
 
 def lw_query(kind, terms, fields):
-    query = f'{{ {kind}(input:{{terms:{{{terms}}}}}) {{ results {{ {fields} }} }} }}'
+    query = f"{{ {kind}(input:{{terms:{{{terms}}}}}) {{ results {{ {fields} }} }} }}"
     body = json.dumps({"query": query}).encode()
     for attempt in range(5):
-        r = get("https://www.lesswrong.com/graphql", LW_PAUSE, data=body, headers={"content-type": "application/json"})
+        r = get(
+            "https://www.lesswrong.com/graphql",
+            LW_PAUSE,
+            data=body,
+            headers={"content-type": "application/json"},
+        )
         if (r.get("data") or {}).get(kind) is not None:
             return r["data"][kind]["results"]
         time.sleep(10 * (attempt + 1))  # a server error comes back as data null
@@ -69,7 +84,11 @@ def lw_pages(kind: str, user_id: str):
             terms = f'view:"allRecentComments", userId:"{user_id}", limit:500'
             if before:
                 terms += f', before:"{before}"'
-            rows = [r for r in lw_query("comments", terms, LW_COMMENT) if r["_id"] not in seen]
+            rows = [
+                r
+                for r in lw_query("comments", terms, LW_COMMENT)
+                if r["_id"] not in seen
+            ]
             if not rows:
                 return
             for row in rows:
@@ -81,9 +100,14 @@ def lw_pages(kind: str, user_id: str):
         offset = 0
         while True:
             if offset >= 2000:
-                raise RuntimeError(f"{user_id} has over 2,000 posts; page posts by date")
-            rows = lw_query("posts", f'view:"userPosts", userId:"{user_id}", limit:500, offset:{offset}, sortedBy:"new"',
-                            LW_POST)
+                raise RuntimeError(
+                    f"{user_id} has over 2,000 posts; page posts by date"
+                )
+            rows = lw_query(
+                "posts",
+                f'view:"userPosts", userId:"{user_id}", limit:500, offset:{offset}, sortedBy:"new"',
+                LW_POST,
+            )
             for row in rows:
                 row["fetched_at"] = int(time.time())
                 yield row
@@ -104,7 +128,9 @@ def main():
             for kind in ("comments", "posts"):
                 if (d / "lw-api" / f"{uid}.{kind}.jsonl.done").exists():
                     continue
-                n = write_jsonl(d / "lw-api" / f"{uid}.{kind}.jsonl", lw_pages(kind, uid))
+                n = write_jsonl(
+                    d / "lw-api" / f"{uid}.{kind}.jsonl", lw_pages(kind, uid)
+                )
                 (d / "lw-api" / f"{uid}.{kind}.jsonl.done").write_text(f"{n}\n")
                 print(f"lw {name} {kind}: {n}", flush=True)
 

@@ -2,11 +2,16 @@
 Usage: pack.py COLLECTOR_FILE [COLLECTOR_FILE ...]
 It keeps the best record of each search, drops adverts, and drops review text, which the guide does not use."""
 
-import gzip, io, json, re, sys
+import gzip
+import io
+import json
+import re
+import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import parse, paths
+import parse
+import paths
 
 ICON = re.compile(r"[\ue000-\uf8ff]")
 CUT = ("Suggest an edit", "Review summary", "Add missing information", "Photos\n")

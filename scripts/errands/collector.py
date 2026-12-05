@@ -1,6 +1,7 @@
 """Usage: collector.py OUTFILE. Local collector for scripts/errands/page.js: appends each POST body as one line to a JSONL file. Listens on 127.0.0.1 only."""
 
-import sys, json
+import sys
+import json
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
 OUT = sys.argv[1]

@@ -26,21 +26,48 @@ def dumps_dir() -> Path:
 
 # The 40 people, in published rank order. HN accounts by username, LessWrong writers by user id.
 HN_PEOPLE = [
-    "stcredzero", "wmf", "gojomo", "adventured", "jonnathanson", "earl", "Zigurd", "gbog",
-    "nostrademons", "potatolicious", "dasil003", "snowwrestler", "nl", "jsjenkins168",
-    "Samuel_Michon", "bane", "bryanlarsen", "SwellJoe", "tptacek", "btilly",
+    "stcredzero",
+    "wmf",
+    "gojomo",
+    "adventured",
+    "jonnathanson",
+    "earl",
+    "Zigurd",
+    "gbog",
+    "nostrademons",
+    "potatolicious",
+    "dasil003",
+    "snowwrestler",
+    "nl",
+    "jsjenkins168",
+    "Samuel_Michon",
+    "bane",
+    "bryanlarsen",
+    "SwellJoe",
+    "tptacek",
+    "btilly",
 ]
 LW_PEOPLE = [
-    ("Zvi", "N9zj5qpTfqmbn9dro"), ("gwern", "BtbwfsEyeT4P2eqXu"),
-    ("Daniel Kokotajlo", "YLFQfGzNdGA4NFcKS"), ("Matthew Barnett", "TWDkQT6f9mgyNXQ4p"),
-    ("Rohin Shah", "du6SPHKnnPrPmxWNT"), ("Richard_Kennaway", "tumpuMka2DnK7zW73"),
-    ("paulfchristiano", "gb44edJjXhte8DA3A"), ("knb", "YEwEAL5Mu6YxaX4rD"),
-    ("Costanza", "cXudnoTp54SYgqfgF"), ("jsteinhardt", "EF8W65G6RaXxZjLBX"),
-    ("Mati_Roy", "Tw9etd8rMnHLeSQ9q"), ("orthonormal", "4fh2AAe3n7oBviyxx"),
-    ("Cthulhoo", "9Bn8KsjZrr5DmFNHW"), ("mfb", "Ze9tyaDB9MZDh9XKZ"),
-    ("JoshuaZ", "fmTiLqp6mmXeLjwfN"), ("Liam Donovan", "HeRKphdWzJhkfWuJh"),
-    ("Dagon", "3EiFeonpTS34c3vzZ"), ("Kevin", "8GnKujYLZ2ZZLs5zk"),
-    ("TheRev", "Qf7dawgKSDMJ3BjkN"), ("AspiringKnitter", "wyuRmEzfzp3zGgSNK"),
+    ("Zvi", "N9zj5qpTfqmbn9dro"),
+    ("gwern", "BtbwfsEyeT4P2eqXu"),
+    ("Daniel Kokotajlo", "YLFQfGzNdGA4NFcKS"),
+    ("Matthew Barnett", "TWDkQT6f9mgyNXQ4p"),
+    ("Rohin Shah", "du6SPHKnnPrPmxWNT"),
+    ("Richard_Kennaway", "tumpuMka2DnK7zW73"),
+    ("paulfchristiano", "gb44edJjXhte8DA3A"),
+    ("knb", "YEwEAL5Mu6YxaX4rD"),
+    ("Costanza", "cXudnoTp54SYgqfgF"),
+    ("jsteinhardt", "EF8W65G6RaXxZjLBX"),
+    ("Mati_Roy", "Tw9etd8rMnHLeSQ9q"),
+    ("orthonormal", "4fh2AAe3n7oBviyxx"),
+    ("Cthulhoo", "9Bn8KsjZrr5DmFNHW"),
+    ("mfb", "Ze9tyaDB9MZDh9XKZ"),
+    ("JoshuaZ", "fmTiLqp6mmXeLjwfN"),
+    ("Liam Donovan", "HeRKphdWzJhkfWuJh"),
+    ("Dagon", "3EiFeonpTS34c3vzZ"),
+    ("Kevin", "8GnKujYLZ2ZZLs5zk"),
+    ("TheRev", "Qf7dawgKSDMJ3BjkN"),
+    ("AspiringKnitter", "wyuRmEzfzp3zGgSNK"),
 ]
 
 # Selection windows of the published rankings (UTC, start inclusive, end exclusive).
@@ -76,13 +103,19 @@ PREDICTION_THREAD = re.compile(r"\bpredictions?\b", re.I)
 
 # --- Prefilter (F): only texts that could get a price go to the AI ------------------------
 STATED = re.compile(
-    "|".join([
-        r"\d{1,3}(?:\.\d+)?\s?%", r"\bpercent\b",
-        r"\b\d{1,3}\s?(?:to|:)\s?\d{1,3}\s+(?:odds|against|on)\b", r"\bodds\s+(?:of|are|at)\s+\d",
-        r"\bp\s?[=:]\s?0?\.\d+", r"\bP\([^)]{1,80}\)\s?[=≈~]\s?0?\.\d+",
-        r"\bprobability\s+(?:of\s+)?0?\.\d+", r"\b1\s+in\s+\d+\b",
-        r"\b(?:even\s+odds|even\s+money|50/50|fifty-fifty|coin\s?flip)\b",
-    ]),
+    "|".join(
+        [
+            r"\d{1,3}(?:\.\d+)?\s?%",
+            r"\bpercent\b",
+            r"\b\d{1,3}\s?(?:to|:)\s?\d{1,3}\s+(?:odds|against|on)\b",
+            r"\bodds\s+(?:of|are|at)\s+\d",
+            r"\bp\s?[=:]\s?0?\.\d+",
+            r"\bP\([^)]{1,80}\)\s?[=≈~]\s?0?\.\d+",
+            r"\bprobability\s+(?:of\s+)?0?\.\d+",
+            r"\b1\s+in\s+\d+\b",
+            r"\b(?:even\s+odds|even\s+money|50/50|fifty-fifty|coin\s?flip)\b",
+        ]
+    ),
     re.I,
 )
 MACRO = re.compile(
@@ -114,7 +147,9 @@ def plain(text_html: str) -> str:
     return "\n".join(lines)
 
 
-def windows(text: str, pattern: re.Pattern, width: int = 600, cap: int = 20) -> list[str]:
+def windows(
+    text: str, pattern: re.Pattern, width: int = 600, cap: int = 20
+) -> list[str]:
     """Spans of +-width characters around each match, merged when they overlap, at most cap."""
     spans = []
     for m in pattern.finditer(text):
@@ -143,7 +178,13 @@ UA = "forecaster-audit/1.0 (+https://teoyujie.org/forecasters.html)"
 _last: dict[str, float] = {}
 
 
-def get(url: str, pause: float, data: bytes | None = None, headers: dict | None = None, tries: int = 4):
+def get(
+    url: str,
+    pause: float,
+    data: bytes | None = None,
+    headers: dict | None = None,
+    tries: int = 4,
+):
     """GET or POST with a fixed pause per host and retries with backoff. Returns parsed JSON."""
     host = url.split("/")[2]
     for attempt in range(tries):
@@ -151,7 +192,9 @@ def get(url: str, pause: float, data: bytes | None = None, headers: dict | None 
         if wait > 0:
             time.sleep(wait)
         _last[host] = time.time()
-        req = urllib.request.Request(url, data=data, headers={"User-Agent": UA, **(headers or {})})
+        req = urllib.request.Request(
+            url, data=data, headers={"User-Agent": UA, **(headers or {})}
+        )
         try:
             with urllib.request.urlopen(req, timeout=60) as r:
                 return json.loads(r.read())

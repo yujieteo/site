@@ -1,6 +1,10 @@
 """Parse the saved Google Maps result cards (research/errands/raw/searches.jsonl.gz) into one row per place. Stdlib only."""
 
-import gzip, json, re, sys, collections
+import gzip
+import json
+import re
+import sys
+import collections
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))

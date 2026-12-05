@@ -23,7 +23,9 @@ LW_NAME = {uid: name for name, uid in LW_PEOPLE}
 def table(path, key="fid"):
     if not path.exists():
         return {}
-    return {r[key]: r for r in csv.DictReader(open(path, encoding="utf-8"), delimiter="\t")}
+    return {
+        r[key]: r for r in csv.DictReader(open(path, encoding="utf-8"), delimiter="\t")
+    }
 
 
 def norm(claim):
@@ -47,22 +49,40 @@ def main():
         if why:
             skipped[why] = skipped.get(why, 0) + 1
             continue
-        person = u["author"] if u["site"] == "hn" else LW_NAME.get(u["author"], u["author"])
+        person = (
+            u["author"] if u["site"] == "hn" else LW_NAME.get(u["author"], u["author"])
+        )
         key = (u["site"], person, norm(f["claim"]))
         if key in seen:
-            skipped["repeat of an earlier claim"] = skipped.get("repeat of an earlier claim", 0) + 1
+            skipped["repeat of an earlier claim"] = (
+                skipped.get("repeat of an earlier claim", 0) + 1
+            )
             continue
         stated = f.get("stated_p")
         price = prices.get(f["fid"])
         if stated is not None:
             kind, p = "stated", float(stated)
-            ref, src = (float(price["ref"]), "market:" + price["market"]) if price else (0.5, "coin")
+            ref, src = (
+                (float(price["ref"]), "market:" + price["market"])
+                if price
+                else (0.5, "coin")
+            )
             asserted = 1 if p > 0.5 else 0 if p < 0.5 else ""
         elif price:
-            kind, p, ref, src = "bet", "", float(price["ref"]), "market:" + price["market"]
+            kind, p, ref, src = (
+                "bet",
+                "",
+                float(price["ref"]),
+                "market:" + price["market"],
+            )
             asserted = 1 if f.get("asserted", True) else 0
         elif f["fid"] in alfred:
-            kind, p, ref, src = "bet", "", float(alfred[f["fid"]]["ref"]), "alfred:" + alfred[f["fid"]]["series"]
+            kind, p, ref, src = (
+                "bet",
+                "",
+                float(alfred[f["fid"]]["ref"]),
+                "alfred:" + alfred[f["fid"]]["series"],
+            )
             asserted = 1 if f.get("asserted", True) else 0
         else:
             skipped["no price"] = skipped.get("no price", 0) + 1
@@ -70,11 +90,27 @@ def main():
         seen.add(key)
         window_end = (HN_IN if u["site"] == "hn" else LW_IN)[1]
         sample = u.get("sample") or ("in" if u["made"] < window_end else "out")
-        rows.append(dict(site=u["site"], person=person, call_id=f["fid"], made=u["made"], sample=sample,
-                         kind=kind, p=p, ref=ref, ref_source=src, asserted=asserted,
-                         outcome={"true": "1", "false": "0", "partly": "partly"}[outcome],
-                         due=f.get("due") or "", settled_on=f["settled_on"], claim=f["claim"],
-                         source=f.get("source") or "", planted=int(bool(u.get("planted"))), url=u.get("url", "")))
+        rows.append(
+            dict(
+                site=u["site"],
+                person=person,
+                call_id=f["fid"],
+                made=u["made"],
+                sample=sample,
+                kind=kind,
+                p=p,
+                ref=ref,
+                ref_source=src,
+                asserted=asserted,
+                outcome={"true": "1", "false": "0", "partly": "partly"}[outcome],
+                due=f.get("due") or "",
+                settled_on=f["settled_on"],
+                claim=f["claim"],
+                source=f.get("source") or "",
+                planted=int(bool(u.get("planted"))),
+                url=u.get("url", ""),
+            )
+        )
     keys = list(rows[0].keys()) if rows else ["site"]
     with open(DATA / "calls.tsv", "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, keys, delimiter="\t", lineterminator="\n")

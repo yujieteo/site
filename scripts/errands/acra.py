@@ -1,7 +1,11 @@
 """Match places to live entities in the ACRA business register by exact normalised name plus the same street or building.
 acra.py index  -> writes acra_live.tsv (live entities only) into $ERRANDS_CACHE;  the build imports match()."""
 
-import csv, glob, re, sys, collections
+import csv
+import glob
+import re
+import sys
+import collections
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))

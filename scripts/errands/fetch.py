@@ -3,11 +3,17 @@ Usage: ERRANDS_CACHE=DIR python3 scripts/errands/fetch.py
 data.gov.sg limits requests without a key, so the script waits 8 seconds between calls and backs off on HTTP 429.
 The ACRA register is 27 files and about 670 MB."""
 
-import json, sys, time, urllib.error, urllib.parse, urllib.request
+import json
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import acra, paths
+import acra
+import paths
 
 UA = "errands-guide-research/1.0"
 DATASETS = {

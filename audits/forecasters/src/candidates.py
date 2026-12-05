@@ -24,8 +24,24 @@ import duckdb
 import pyarrow.parquet as pq
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import (CANDIDATE, DATA, FREEZE, HN_IN, HN_PEOPLE, LW_IN, LW_PEOPLE, MACRO,  # noqa: E402
-                    PREDICTION_THREAD, STATED, dumps_dir, plain, read_jsonl, sha256, windows, write_jsonl)
+from common import (
+    CANDIDATE,
+    DATA,
+    FREEZE,
+    HN_IN,
+    HN_PEOPLE,
+    LW_IN,
+    LW_PEOPLE,
+    MACRO,  # noqa: E402
+    PREDICTION_THREAD,
+    STATED,
+    dumps_dir,
+    plain,
+    read_jsonl,
+    sha256,
+    windows,
+    write_jsonl,
+)
 
 HN_POOL_MIN = 8
 # A coarse first pass for DuckDB; the exact rule is CANDIDATE on the plain text.
@@ -71,12 +87,30 @@ def hn_dump(d: Path):
     units = []
     for item_id, by, t, body, _ in pooled:
         for k, w in enumerate(cut(body, False)):
-            units.append(unit("hn", "in", item_id, k, by, t, titles.get(item_id, ""), w,
-                              f"https://news.ycombinator.com/item?id={item_id}"))
+            units.append(
+                unit(
+                    "hn",
+                    "in",
+                    item_id,
+                    k,
+                    by,
+                    t,
+                    titles.get(item_id, ""),
+                    w,
+                    f"https://news.ycombinator.com/item?id={item_id}",
+                )
+            )
     total = con.execute(f"""select count(*), count(distinct "by") from read_parquet('{glob}')
         where type = 2 and deleted = 0 and dead = 0 and time >= TIMESTAMP '{lo}' and time < TIMESTAMP '{hi}'""").fetchone()
-    flow = dict(comments=total[0], commenters=total[1], candidates=len(cands), accounts=len(per_account),
-                pool=len(pool), pool_candidates=len(pooled), units=len(units))
+    flow = dict(
+        comments=total[0],
+        commenters=total[1],
+        candidates=len(cands),
+        accounts=len(per_account),
+        pool=len(pool),
+        pool_candidates=len(pooled),
+        units=len(units),
+    )
     return units, per_account, pool, flow
 
 
@@ -84,10 +118,14 @@ def hn_titles(con, glob, parent_of: dict) -> dict:
     """Climb each candidate's parent chain to its story and take the story title."""
     con.execute("create temp table cur (cid ubigint, pid ubigint)")
     con.executemany("insert into cur values (?, ?)", list(parent_of.items()))
-    con.execute(f"create temp table items as select id, parent, type, title from read_parquet('{glob}')")
+    con.execute(
+        f"create temp table items as select id, parent, type, title from read_parquet('{glob}')"
+    )
     titles = {}
     for _ in range(40):
-        got = con.execute("""select c.cid, i.parent, i.type, i.title from cur c join items i on i.id = c.pid""").fetchall()
+        got = con.execute(
+            """select c.cid, i.parent, i.type, i.title from cur c join items i on i.id = c.pid"""
+        ).fetchall()
         nxt = []
         for cid, parent, typ, title in got:
             if typ == 1 or not parent:
@@ -119,14 +157,32 @@ def lw_dump(d: Path):
                 items = []
                 pu = post.get("user") or {}
                 if post.get("postedAt") and pu.get("_id"):
-                    items.append(("post", post["_id"], pu, post["postedAt"], post.get("htmlBody") or "", False,
-                                  post.get("pageUrl") or ""))
+                    items.append(
+                        (
+                            "post",
+                            post["_id"],
+                            pu,
+                            post["postedAt"],
+                            post.get("htmlBody") or "",
+                            False,
+                            post.get("pageUrl") or "",
+                        )
+                    )
                 for c in row["comments"] or []:
                     cu = c.get("user") or {}
                     if c.get("deleted") or not cu.get("_id") or not c.get("postedAt"):
                         continue
-                    items.append(("comment", c["_id"], cu, c["postedAt"], c.get("htmlBody") or "", thread,
-                                  c.get("pageUrl") or ""))
+                    items.append(
+                        (
+                            "comment",
+                            c["_id"],
+                            cu,
+                            c["postedAt"],
+                            c.get("htmlBody") or "",
+                            thread,
+                            c.get("pageUrl") or "",
+                        )
+                    )
                 for kind, item_id, user, posted, body_html, in_thread, url in items:
                     t = ts(posted)
                     if not lo <= t < hi:
@@ -136,15 +192,28 @@ def lw_dump(d: Path):
                     body = plain(body_html)
                     if CANDIDATE.search(body) or in_thread:
                         per_author[user["_id"]] += 1
-                        names[user["_id"]] = user.get("displayName") or user.get("username") or user["_id"]
-                        cands.append((item_id, user["_id"], t, title, body, in_thread, url))
+                        names[user["_id"]] = (
+                            user.get("displayName")
+                            or user.get("username")
+                            or user["_id"]
+                        )
+                        cands.append(
+                            (item_id, user["_id"], t, title, body, in_thread, url)
+                        )
     pool = set(per_author) | {uid for _, uid in LW_PEOPLE}
     units = []
     for item_id, uid, t, title, body, in_thread, url in cands:
         for k, w in enumerate(cut(body, in_thread)):
             units.append(unit("lw", "in", item_id, k, uid, t, title, w, url))
-    flow = dict(items=total_items, authors=len(authors_all), candidates=len(cands), accounts=len(per_author),
-                pool=len(pool), pool_candidates=len(cands), units=len(units))
+    flow = dict(
+        items=total_items,
+        authors=len(authors_all),
+        candidates=len(cands),
+        accounts=len(per_author),
+        pool=len(pool),
+        pool_candidates=len(cands),
+        units=len(units),
+    )
     return units, per_author, pool, flow, names
 
 
@@ -164,8 +233,19 @@ def hn_api(d: Path):
             body = plain(h.get("comment_text") or "")
             if CANDIDATE.search(body):
                 for k, w in enumerate(cut(body, False)):
-                    units.append(unit("hn", "out", int(h["objectID"]), k, u, t, h.get("story_title") or "", w,
-                                      f"https://news.ycombinator.com/item?id={h['objectID']}"))
+                    units.append(
+                        unit(
+                            "hn",
+                            "out",
+                            int(h["objectID"]),
+                            k,
+                            u,
+                            t,
+                            h.get("story_title") or "",
+                            w,
+                            f"https://news.ycombinator.com/item?id={h['objectID']}",
+                        )
+                    )
     return units
 
 
@@ -182,20 +262,47 @@ def lw_api(d: Path):
                 t = ts(r["postedAt"])
                 if not start <= t < end:
                     continue
-                title = (r.get("post") or {}).get("title") if kind == "comments" else r.get("title")
+                title = (
+                    (r.get("post") or {}).get("title")
+                    if kind == "comments"
+                    else r.get("title")
+                )
                 title = title or ""
                 body = plain((r.get("contents") or {}).get("html") or "")
                 in_thread = kind == "comments" and bool(PREDICTION_THREAD.search(title))
                 if CANDIDATE.search(body) or in_thread:
                     for k, w in enumerate(cut(body, in_thread)):
-                        units.append(unit("lw", "out", r["_id"], k, uid, t, title, w, r.get("pageUrl") or ""))
+                        units.append(
+                            unit(
+                                "lw",
+                                "out",
+                                r["_id"],
+                                k,
+                                uid,
+                                t,
+                                title,
+                                w,
+                                r.get("pageUrl") or "",
+                            )
+                        )
     return units
 
 
 def unit(site, sample, item_id, k, author, t, title, text, url):
-    return dict(id=f"{site}:{item_id}:{k}", site=site, sample=sample, item=str(item_id), author=author,
-                made=iso(t), title=title, text=text, url=url, sha256=sha256(text),
-                stated=bool(STATED.search(text)), macro=bool(MACRO.search(text)))
+    return dict(
+        id=f"{site}:{item_id}:{k}",
+        site=site,
+        sample=sample,
+        item=str(item_id),
+        author=author,
+        made=iso(t),
+        title=title,
+        text=text,
+        url=url,
+        sha256=sha256(text),
+        stated=bool(STATED.search(text)),
+        macro=bool(MACRO.search(text)),
+    )
 
 
 # --- Crawl gaps and edits for the 40, in-sample ---------------------------------------------
@@ -205,9 +312,12 @@ def hn_gaps(d: Path, dump_units):
     con = duckdb.connect()
     lo, hi = HN_IN
     people = ",".join("'" + u + "'" for u in HN_PEOPLE)
-    dump = {r[0]: (r[1], r[2]) for r in con.execute(f"""
+    dump = {
+        r[0]: (r[1], r[2])
+        for r in con.execute(f"""
         select id, "by", text from read_parquet('{glob}') where type = 2 and deleted = 0 and dead = 0
-        and "by" in ({people}) and time >= TIMESTAMP '{lo}' and time < TIMESTAMP '{hi}'""").fetchall()}
+        and "by" in ({people}) and time >= TIMESTAMP '{lo}' and time < TIMESTAMP '{hi}'""").fetchall()
+    }
     a, b = ts(lo + "T00:00:00Z"), ts(hi + "T00:00:00Z")
     api = {}
     for u in HN_PEOPLE:
@@ -220,17 +330,45 @@ def hn_gaps(d: Path, dump_units):
         mine_a = {i for i, (by, _) in api.items() if by == u}
         both = mine_d & mine_a
         changed = sum(1 for i in both if plain(dump[i][1]) != plain(api[i][1]))
-        rows.append(dict(site="hn", person=u, dump=len(mine_d), api=len(mine_a), both=len(both),
-                         only_dump=len(mine_d - mine_a), only_api=len(mine_a - mine_d), text_differs=changed))
+        rows.append(
+            dict(
+                site="hn",
+                person=u,
+                dump=len(mine_d),
+                api=len(mine_a),
+                both=len(both),
+                only_dump=len(mine_d - mine_a),
+                only_api=len(mine_a - mine_d),
+                text_differs=changed,
+            )
+        )
     cand_items = {int(x["item"]) for x in dump_units if x["author"] in HN_PEOPLE}
     for i in sorted(cand_items):
         if i in dump and i in api:
             same = plain(dump[i][1]) == plain(api[i][1])
-            edits.append(dict(site="hn", item=i, person=dump[i][0], in_api=1, text_same=int(same),
-                              version="", edited_after_hours=""))
+            edits.append(
+                dict(
+                    site="hn",
+                    item=i,
+                    person=dump[i][0],
+                    in_api=1,
+                    text_same=int(same),
+                    version="",
+                    edited_after_hours="",
+                )
+            )
         elif i in dump:
-            edits.append(dict(site="hn", item=i, person=dump[i][0], in_api=0, text_same="", version="",
-                              edited_after_hours=""))
+            edits.append(
+                dict(
+                    site="hn",
+                    item=i,
+                    person=dump[i][0],
+                    in_api=0,
+                    text_same="",
+                    version="",
+                    edited_after_hours="",
+                )
+            )
     return rows, edits
 
 
@@ -240,15 +378,26 @@ def lw_gaps(d: Path, dump_units):
     dump_items = collections.defaultdict(set)
     # Every dump item of the 20 in the window.
     for f in sorted((d / "lw-dump" / "data" / "raw").glob("*.parquet")):
-        for batch in pq.ParquetFile(f).iter_batches(batch_size=200, columns=["post", "comments"]):
+        for batch in pq.ParquetFile(f).iter_batches(
+            batch_size=200, columns=["post", "comments"]
+        ):
             for row in batch.to_pylist():
                 post = row["post"] or {}
                 pu = (post.get("user") or {}).get("_id")
-                if pu in ids and post.get("postedAt") and lo <= ts(post["postedAt"]) < hi:
+                if (
+                    pu in ids
+                    and post.get("postedAt")
+                    and lo <= ts(post["postedAt"]) < hi
+                ):
                     dump_items[pu].add(post["_id"])
                 for c in row["comments"] or []:
                     cu = (c.get("user") or {}).get("_id")
-                    if cu in ids and not c.get("deleted") and c.get("postedAt") and lo <= ts(c["postedAt"]) < hi:
+                    if (
+                        cu in ids
+                        and not c.get("deleted")
+                        and c.get("postedAt")
+                        and lo <= ts(c["postedAt"]) < hi
+                    ):
                         dump_items[cu].add(c["_id"])
     rows, edits = [], []
     api_meta = {}
@@ -262,20 +411,48 @@ def lw_gaps(d: Path, dump_units):
                 c = r.get("contents") or {}
                 api_meta[r["_id"]] = (t, c.get("editedAt"), c.get("version"))
         mine_d = dump_items[uid]
-        rows.append(dict(site="lw", person=name, dump=len(mine_d), api=len(mine_a), both=len(mine_d & mine_a),
-                         only_dump=len(mine_d - mine_a), only_api=len(mine_a - mine_d), text_differs=""))
+        rows.append(
+            dict(
+                site="lw",
+                person=name,
+                dump=len(mine_d),
+                api=len(mine_a),
+                both=len(mine_d & mine_a),
+                only_dump=len(mine_d - mine_a),
+                only_api=len(mine_a - mine_d),
+                text_differs="",
+            )
+        )
     for x in dump_units:
         if x["author"] not in ids or x["id"].split(":")[-1] != "0":
             continue
         meta = api_meta.get(x["item"])
         if not meta:
-            edits.append(dict(site="lw", item=x["item"], person=x["author"], in_api=0, text_same="", version="",
-                              edited_after_hours=""))
+            edits.append(
+                dict(
+                    site="lw",
+                    item=x["item"],
+                    person=x["author"],
+                    in_api=0,
+                    text_same="",
+                    version="",
+                    edited_after_hours="",
+                )
+            )
             continue
         t, edited, version = meta
         after = (ts(edited) - t) / 3600 if edited else ""
-        edits.append(dict(site="lw", item=x["item"], person=x["author"], in_api=1, text_same="",
-                          version=version or "", edited_after_hours=round(after, 2) if after != "" else ""))
+        edits.append(
+            dict(
+                site="lw",
+                item=x["item"],
+                person=x["author"],
+                in_api=1,
+                text_same="",
+                version=version or "",
+                edited_after_hours=round(after, 2) if after != "" else "",
+            )
+        )
     return rows, edits
 
 
@@ -300,16 +477,49 @@ def main():
     print("api units", len(out_units), flush=True)
     units = hn_units + lw_units + out_units
     write_jsonl(d / "derived" / "units.jsonl", units)
-    pop = [dict(site="hn", account=a, candidates=c, in_pool=int(a in hn_pool)) for a, c in sorted(hn_counts.items())]
-    pop += [dict(site="lw", account=a, candidates=c, in_pool=int(a in lw_pool)) for a, c in sorted(lw_counts.items())]
+    pop = [
+        dict(site="hn", account=a, candidates=c, in_pool=int(a in hn_pool))
+        for a, c in sorted(hn_counts.items())
+    ]
+    pop += [
+        dict(site="lw", account=a, candidates=c, in_pool=int(a in lw_pool))
+        for a, c in sorted(lw_counts.items())
+    ]
     write_tsv(DATA / "search_population.tsv", pop)
-    write_tsv(DATA / "units_index.tsv", [{k: u[k] for k in ("id", "site", "sample", "author", "made", "url",
-                                                             "sha256", "stated", "macro")} for u in units])
+    write_tsv(
+        DATA / "units_index.tsv",
+        [
+            {
+                k: u[k]
+                for k in (
+                    "id",
+                    "site",
+                    "sample",
+                    "author",
+                    "made",
+                    "url",
+                    "sha256",
+                    "stated",
+                    "macro",
+                )
+            }
+            for u in units
+        ],
+    )
     flow = [dict(site="hn", step=k, count=v) for k, v in hn_flow.items()]
     flow += [dict(site="lw", step=k, count=v) for k, v in lw_flow.items()]
-    flow += [dict(site=s, step="published_candidates", count=n) for s, n in (("hn", 3048), ("lw", 3843))]
-    flow += [dict(site=s, step="out_of_sample_units", count=sum(1 for u in out_units if u["site"] == s))
-             for s in ("hn", "lw")]
+    flow += [
+        dict(site=s, step="published_candidates", count=n)
+        for s, n in (("hn", 3048), ("lw", 3843))
+    ]
+    flow += [
+        dict(
+            site=s,
+            step="out_of_sample_units",
+            count=sum(1 for u in out_units if u["site"] == s),
+        )
+        for s in ("hn", "lw")
+    ]
     write_tsv(DATA / "flow.tsv", flow)
     g1, e1 = hn_gaps(d, hn_units)
     g2, e2 = lw_gaps(d, lw_units)

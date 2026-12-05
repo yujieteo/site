@@ -1,6 +1,9 @@
 """Export the 139 researched places from src/kit/food-data.ts to research/tampines/raw/places.tsv."""
 
-import csv, json, re, sys
+import csv
+import json
+import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]

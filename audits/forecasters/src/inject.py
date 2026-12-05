@@ -4,9 +4,9 @@
 # ///
 """Injection test (METHOD.md section 10).
 
-  inject.py synthetic   fake forecasters with known skill -> data/inject_synthetic.tsv
-  inject.py planted     the 64 planted units against the AI verdicts -> data/inject_planted.tsv
-  inject.py propagate   the measured AI error rates applied to the real calls -> data/inject_propagate.tsv
+inject.py synthetic   fake forecasters with known skill -> data/inject_synthetic.tsv
+inject.py planted     the 64 planted units against the AI verdicts -> data/inject_planted.tsv
+inject.py propagate   the measured AI error rates applied to the real calls -> data/inject_propagate.tsv
 """
 
 import csv
@@ -19,7 +19,7 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import DATA, HN_PEOPLE, LW_PEOPLE, read_jsonl  # noqa: E402
-from score import (Site, load_calls, ranks_desc, site_rows, variant, write_tsv)  # noqa: E402
+from score import Site, load_calls, ranks_desc, site_rows, variant, write_tsv  # noqa: E402
 
 SEED = 20261116
 REPS = 1000
@@ -41,7 +41,10 @@ def null_top(site, sims, rng):
     """Chance's order statistics for the real pool (both nulls), for p-values of the fakes."""
     out = {}
     for null in ("coin", "market"):
-        ts = [np.sort(st["post"], axis=1)[:, ::-1][:, :20] for st in site.simulate(null, sims, rng)]
+        ts = [
+            np.sort(st["post"], axis=1)[:, ::-1][:, :20]
+            for st in site.simulate(null, sims, rng)
+        ]
         out[null] = np.concatenate(ts)
     return out
 
@@ -105,19 +108,41 @@ def synthetic():
                 acc[delta]["rank"].append(r)
                 acc[delta]["top"].append(r <= 20)
                 for null in ("coin", "market"):
-                    acc[delta]["p_" + null].append((1 + (tops[null][:, k] >= post[i] - 1e-12).sum()) / (1 + len(tops[null])))
+                    acc[delta]["p_" + null].append(
+                        (1 + (tops[null][:, k] >= post[i] - 1e-12).sum())
+                        / (1 + len(tops[null]))
+                    )
                 ds.append(delta)
                 ths.append(post[i])
             if len(set(ths)) > 1:
                 rho.append(spearman(ds, ths))
         for d in DELTAS:
             a = acc[d]
-            out.append(dict(site=site_name, delta=d, fakes=PER_DELTA, reps=REPS, pool=len(real.people) + 20,
-                            median_rank=float(np.median(a["rank"])),
-                            rank_q25=float(np.percentile(a["rank"], 25)), rank_q75=float(np.percentile(a["rank"], 75)),
-                            share_top20=round(float(np.mean(a["top"])), 3),
-                            share_p05_both=round(float(np.mean([max(x, y) < 0.05 for x, y in zip(a["p_coin"], a["p_market"])])), 3),
-                            spearman_delta_skill=round(float(np.mean(rho)), 3) if rho else ""))
+            out.append(
+                dict(
+                    site=site_name,
+                    delta=d,
+                    fakes=PER_DELTA,
+                    reps=REPS,
+                    pool=len(real.people) + 20,
+                    median_rank=float(np.median(a["rank"])),
+                    rank_q25=float(np.percentile(a["rank"], 25)),
+                    rank_q75=float(np.percentile(a["rank"], 75)),
+                    share_top20=round(float(np.mean(a["top"])), 3),
+                    share_p05_both=round(
+                        float(
+                            np.mean(
+                                [
+                                    max(x, y) < 0.05
+                                    for x, y in zip(a["p_coin"], a["p_market"])
+                                ]
+                            )
+                        ),
+                        3,
+                    ),
+                    spearman_delta_skill=round(float(np.mean(rho)), 3) if rho else "",
+                )
+            )
         print(site_name, "synthetic done")
     write_tsv(DATA / "inject_synthetic.tsv", out)
 
@@ -138,11 +163,28 @@ def side_hit(p, outcome):
 
 
 def planted():
-    index = {r["unit"]: r["token"] for r in csv.DictReader(open(DATA / "batch_index.tsv"), delimiter="\t")}
+    index = {
+        r["unit"]: r["token"]
+        for r in csv.DictReader(open(DATA / "batch_index.tsv"), delimiter="\t")
+    }
     verdicts = verdicts_by_token()
-    stats = dict(forecast_units=0, detected=0, nonforecast_units=0, false_positive=0,
-                 p_truth=0, p_found=0, p_exact=0, p_none_truth=0, p_none_ok=0,
-                 decided_truth=0, ai_decided=0, ai_hit_right=0, ai_unclear=0, due_truth=0, due_ok=0)
+    stats = dict(
+        forecast_units=0,
+        detected=0,
+        nonforecast_units=0,
+        false_positive=0,
+        p_truth=0,
+        p_found=0,
+        p_exact=0,
+        p_none_truth=0,
+        p_none_ok=0,
+        decided_truth=0,
+        ai_decided=0,
+        ai_hit_right=0,
+        ai_unclear=0,
+        due_truth=0,
+        due_ok=0,
+    )
     per = []
     for u in read_jsonl(DATA / "planted.jsonl"):
         fc = verdicts.get(index.get(u["id"]), None)
@@ -153,7 +195,13 @@ def planted():
         if not truth:
             stats["nonforecast_units"] += 1
             stats["false_positive"] += bool(fc)
-            per.append(dict(unit=u["id"], author=u["author"], status="false positive" if fc else "ok"))
+            per.append(
+                dict(
+                    unit=u["id"],
+                    author=u["author"],
+                    status="false positive" if fc else "ok",
+                )
+            )
             continue
         t = truth[0]
         stats["forecast_units"] += 1
@@ -170,12 +218,17 @@ def planted():
             stats["p_truth"] += 1
             if ap is not None:
                 stats["p_found"] += 1
-                stats["p_exact"] += abs(max(ap, 1 - ap) - max(t["stated_p"], 1 - t["stated_p"])) <= 0.02
+                stats["p_exact"] += (
+                    abs(max(ap, 1 - ap) - max(t["stated_p"], 1 - t["stated_p"])) <= 0.02
+                )
         if t["due"]:
             stats["due_truth"] += 1
             if a.get("due"):
                 from datetime import date
-                dd = abs((date.fromisoformat(a["due"]) - date.fromisoformat(t["due"])).days)
+
+                dd = abs(
+                    (date.fromisoformat(a["due"]) - date.fromisoformat(t["due"])).days
+                )
                 stats["due_ok"] += dd <= 31
         if t["outcome"] in ("true", "false"):
             stats["decided_truth"] += 1
@@ -184,11 +237,23 @@ def planted():
                 # Compare what matters for the score: did the author's side come true?
                 ta = t["stated_p"] if t["stated_p"] is not None else 0.9
                 aa = ap if ap is not None else (0.9 if a.get("asserted", True) else 0.1)
-                stats["ai_hit_right"] += side_hit(ta, t["outcome"]) == side_hit(aa, a["outcome"])
+                stats["ai_hit_right"] += side_hit(ta, t["outcome"]) == side_hit(
+                    aa, a["outcome"]
+                )
             else:
                 stats["ai_unclear"] += 1
-        per.append(dict(unit=u["id"], author=u["author"], status="detected", ai_claim=a.get("claim"),
-                        ai_p=ap, truth_p=t["stated_p"], ai_outcome=a.get("outcome"), truth_outcome=t["outcome"]))
+        per.append(
+            dict(
+                unit=u["id"],
+                author=u["author"],
+                status="detected",
+                ai_claim=a.get("claim"),
+                ai_p=ap,
+                truth_p=t["stated_p"],
+                ai_outcome=a.get("outcome"),
+                truth_outcome=t["outcome"],
+            )
+        )
     s = stats
     rates = dict(
         detection=ratio(s["detected"], s["forecast_units"]),
@@ -201,7 +266,9 @@ def planted():
         outcome_right_when_decided=ratio(s["ai_hit_right"], s["ai_decided"]),
     )
     rank = planted_ranks()
-    (DATA / "inject_planted.json").write_text(json.dumps(dict(counts=s, rates=rates, ranks=rank), indent=1) + "\n")
+    (DATA / "inject_planted.json").write_text(
+        json.dumps(dict(counts=s, rates=rates, ranks=rank), indent=1) + "\n"
+    )
     write_tsv(DATA / "inject_planted.tsv", per)
     print(json.dumps(rates, indent=1))
 
@@ -219,12 +286,29 @@ def planted_ranks():
         for t in u["truth"]:
             if t["stated_p"] is None or t["outcome"] not in ("true", "false"):
                 continue
-            truth_rows.append(dict(site=u["site"], person=u["author"], kind="stated", p=str(t["stated_p"]), ref="0.5",
-                                   ref_source="coin", asserted="", outcome="1" if t["outcome"] == "true" else "0",
-                                   sample="in", planted="1"))
+            truth_rows.append(
+                dict(
+                    site=u["site"],
+                    person=u["author"],
+                    kind="stated",
+                    p=str(t["stated_p"]),
+                    ref="0.5",
+                    ref_source="coin",
+                    asserted="",
+                    outcome="1" if t["outcome"] == "true" else "0",
+                    sample="in",
+                    planted="1",
+                )
+            )
     for site_name, order in ORDERS.items():
         real = variant(site_rows(calls, site_name, "in"), "primary")
-        ai = [r for r in calls if r["site"] == site_name and r.get("planted") == "1" and r["outcome"] in ("0", "1")]
+        ai = [
+            r
+            for r in calls
+            if r["site"] == site_name
+            and r.get("planted") == "1"
+            and r["outcome"] in ("0", "1")
+        ]
         tr = [r for r in truth_rows if r["site"] == site_name]
         res = {}
         for label, extra in (("ai", ai), ("truth", tr)):
@@ -235,8 +319,11 @@ def planted_ranks():
             rank = ranks_desc(obs["post"][0])
             for i, p in enumerate(site.people):
                 if p.startswith("planted-"):
-                    res.setdefault(p, {})[label] = dict(rank=float(rank[i]), n=int(site.n[i]),
-                                                        shrunk_skill=round(float(obs["post"][0, i]), 4))
+                    res.setdefault(p, {})[label] = dict(
+                        rank=float(rank[i]),
+                        n=int(site.n[i]),
+                        shrunk_skill=round(float(obs["post"][0, i]), 4),
+                    )
         out[site_name] = dict(pool=len(set(r["person"] for r in real)), fakes=res)
     return out
 
@@ -261,7 +348,9 @@ def propagate():
         for _ in range(300):
             new = []
             for r in rows:
-                if rng.random() < miss + spur:  # a call that should not be there, or a lost one
+                if (
+                    rng.random() < miss + spur
+                ):  # a call that should not be there, or a lost one
                     continue
                 r = dict(r)
                 if rng.random() < flip:
@@ -277,10 +366,18 @@ def propagate():
                     shifts[p].append(abs(rk[i] - base_rank[p]))
         for p in order:
             v = shifts[p]
-            out.append(dict(site=site_name, person=p, published_rank=order.index(p) + 1,
-                            base_rank=base_rank.get(p, ""), median_abs_shift=float(np.median(v)) if v else "",
-                            p90_abs_shift=float(np.percentile(v, 90)) if v else "",
-                            flip_rate=round(flip, 4), drop_rate=round(miss + spur, 4)))
+            out.append(
+                dict(
+                    site=site_name,
+                    person=p,
+                    published_rank=order.index(p) + 1,
+                    base_rank=base_rank.get(p, ""),
+                    median_abs_shift=float(np.median(v)) if v else "",
+                    p90_abs_shift=float(np.percentile(v, 90)) if v else "",
+                    flip_rate=round(flip, 4),
+                    drop_rate=round(miss + spur, 4),
+                )
+            )
     write_tsv(DATA / "inject_propagate.tsv", out)
 
 

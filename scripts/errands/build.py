@@ -1,11 +1,19 @@
 """Build the all-Singapore errands data: towns, services, remarks, rank. Stdlib only.
 Usage: build.py   (prints a report and samples of each remark; emit.py writes the files)"""
 
-import json, re, sys, math, csv, collections, datetime
+import json
+import re
+import sys
+import math
+import csv
+import collections
+import datetime
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import parse, acra, paths
+import parse
+import acra
+import paths
 
 RX = lambda s: re.compile(s, re.I)
 

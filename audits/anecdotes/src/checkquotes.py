@@ -3,6 +3,7 @@
 Usage: uv run python -I src/checkquotes.py [ID ...]
 Writes data/quotecheck.tsv and exits 1 if any quote fails.
 """
+
 import hashlib
 import html
 import json
@@ -14,11 +15,32 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent.parent
 DATA = HERE / "data"
-STORE = Path(os.environ.get("AA_DATA", Path.home() / "data/library/datasets/anecdote-audit"))
+STORE = Path(
+    os.environ.get("AA_DATA", Path.home() / "data/library/datasets/anecdote-audit")
+)
 
-SAME = str.maketrans({"‘": "'", "’": "'", "‚": "'", "‛": "'", "′": "'", "`": "'",
-                      "“": '"', "”": '"', "„": '"', "″": '"', "«": '"', "»": '"',
-                      "–": "-", "—": "-", "‒": "-", "−": "-", "­": "", " ": " "})
+SAME = str.maketrans(
+    {
+        "‘": "'",
+        "’": "'",
+        "‚": "'",
+        "‛": "'",
+        "′": "'",
+        "`": "'",
+        "“": '"',
+        "”": '"',
+        "„": '"',
+        "″": '"',
+        "«": '"',
+        "»": '"',
+        "–": "-",
+        "—": "-",
+        "‒": "-",
+        "−": "-",
+        "­": "",
+        " ": " ",
+    }
+)
 
 
 def norm(t):

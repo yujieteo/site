@@ -1,6 +1,8 @@
 """Cut the OpenStreetMap background (roads, rail, parks, stations, malls) into one small set per town. Stdlib only."""
 
-import json, math, sys
+import json
+import math
+import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))

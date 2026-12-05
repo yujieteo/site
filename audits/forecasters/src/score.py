@@ -46,15 +46,22 @@ def call_scores(kind, p, ref, asserted):
     stated = kind == "stated"
     s1, s0 = np.log(p) - np.log(ref), np.log1p(-p) - np.log1p(-ref)
     q_true, q_false = ref, 1 - ref  # price of the side "claim true" / "claim false"
-    b1 = np.where(asserted == 1, np.log(1 - LAMBDA + LAMBDA / q_true), math.log(1 - LAMBDA))
-    b0 = np.where(asserted == 1, math.log(1 - LAMBDA), np.log(1 - LAMBDA + LAMBDA / q_false))
+    b1 = np.where(
+        asserted == 1, np.log(1 - LAMBDA + LAMBDA / q_true), math.log(1 - LAMBDA)
+    )
+    b0 = np.where(
+        asserted == 1, math.log(1 - LAMBDA), np.log(1 - LAMBDA + LAMBDA / q_false)
+    )
     return np.where(stated, s1, b1), np.where(stated, s0, b0)
 
 
 def asserted_side(kind, p, asserted):
     """1 if the person says the claim comes true, 0 if not, nan for a stated 50%."""
-    side = np.where(np.asarray(kind) == "stated", np.where(p > 0.5, 1.0, np.where(p < 0.5, 0.0, np.nan)),
-                    np.asarray(asserted, dtype=float))
+    side = np.where(
+        np.asarray(kind) == "stated",
+        np.where(p > 0.5, 1.0, np.where(p < 0.5, 0.0, np.nan)),
+        np.asarray(asserted, dtype=float),
+    )
     return side
 
 
@@ -76,7 +83,10 @@ def eb(x, s2, iters=80):
 
     zero = np.zeros(x.shape[0])
     q0, _ = q(zero)
-    lo, hi = zero.copy(), np.full(x.shape[0], float(x.var(1).max() * 10 + s2.max() * 10 + 1e-9))
+    lo, hi = (
+        zero.copy(),
+        np.full(x.shape[0], float(x.var(1).max() * 10 + s2.max() * 10 + 1e-9)),
+    )
     for _ in range(iters):
         mid = (lo + hi) / 2
         qm, _ = q(mid)
@@ -105,10 +115,16 @@ class Site:
         self.n = np.bincount(self.pi, minlength=len(self.people))
         self.starts = np.searchsorted(self.pi, np.arange(len(self.people)))
         self.kind = np.array([r["kind"] for r in rows])
-        self.p = np.array([float(r["p"]) if r["p"] not in ("", None) else np.nan for r in rows])
+        self.p = np.array(
+            [float(r["p"]) if r["p"] not in ("", None) else np.nan for r in rows]
+        )
         self.ref = clip([float(r["ref"]) for r in rows])
-        self.asserted = np.array([float(r["asserted"]) if r["asserted"] not in ("", None) else np.nan
-                                  for r in rows])
+        self.asserted = np.array(
+            [
+                float(r["asserted"]) if r["asserted"] not in ("", None) else np.nan
+                for r in rows
+            ]
+        )
         self.y = np.array([float(r["outcome"]) for r in rows])
         self.d1, self.d0 = call_scores(self.kind, self.p, self.ref, self.asserted)
         self.side = asserted_side(self.kind, self.p, self.asserted)
@@ -119,13 +135,19 @@ class Site:
         # Null variance of d per call when outcomes follow ref; fixed, so sigma2 is fixed.
         var = self.ref * (1 - self.ref) * (self.d1 - self.d0) ** 2
         self.s2 = self.person_sum(var)[0] / np.maximum(self.n, 1) ** 2
-        self.m = np.bincount(self.pi, weights=~np.isnan(self.side), minlength=len(self.people))
+        self.m = np.bincount(
+            self.pi, weights=~np.isnan(self.side), minlength=len(self.people)
+        )
         self.published = [p for p in people_order if p in idx]
         self.order = people_order
 
     def person_sum(self, a):
         a = np.atleast_2d(a)
-        return np.add.reduceat(a, self.starts, axis=1) if a.shape[1] else np.zeros((a.shape[0], 0))
+        return (
+            np.add.reduceat(a, self.starts, axis=1)
+            if a.shape[1]
+            else np.zeros((a.shape[0], 0))
+        )
 
     def stats(self, d, hits):
         """Shrunk skill and shrunk hit rate, for one (C,) or many (S, C) outcome draws."""
@@ -137,7 +159,15 @@ class Site:
         hpost, hpvar, _, _ = eb(hx[:, ok], hs2[ok])
         hfull = np.full(hx.shape, np.nan)
         hfull[:, ok] = hpost
-        return dict(dbar=dbar, post=post, pvar=pvar, mu=mu, tau2=tau2, k=k, hit=np.sin(hfull) ** 2)
+        return dict(
+            dbar=dbar,
+            post=post,
+            pvar=pvar,
+            mu=mu,
+            tau2=tau2,
+            k=k,
+            hit=np.sin(hfull) ** 2,
+        )
 
     def observed(self):
         y = self.y
@@ -157,13 +187,17 @@ class Site:
                 d_keep = np.where(y == 1, self.d1, self.d0)
                 d_flip = np.where(y == 1, self.f1, self.f0)
                 d = np.where(keep, d_keep, d_flip)
-                real_hit = np.where(np.isnan(self.side), np.nan, (y == self.side).astype(float))
+                real_hit = np.where(
+                    np.isnan(self.side), np.nan, (y == self.side).astype(float)
+                )
                 hits = np.where(keep, real_hit, 1 - real_hit)
             else:
                 # Outcomes follow the reference price; the person's sides and confidence stay real.
                 ys = (rng.random((s, len(y))) < self.ref).astype(float)
                 d = np.where(ys == 1, self.d1, self.d0)
-                hits = np.where(np.isnan(self.side), np.nan, (ys == self.side).astype(float))
+                hits = np.where(
+                    np.isnan(self.side), np.nan, (ys == self.side).astype(float)
+                )
             yield self.stats(d, hits)
             done += s
 
@@ -215,7 +249,9 @@ def null_test(site, theta, t_obs, order, sims, rng):
                 if p in theta:
                     exceed_pub[p] += int((t[:, r] >= theta[p] - 1e-12).sum())
                 else:
-                    exceed_pub[p] += t.shape[0]  # no scored call: chance always does as well
+                    exceed_pub[p] += t.shape[
+                        0
+                    ]  # no scored call: chance always does as well
         top_sum = np.concatenate(top_sum)
         res[null] = dict(
             p_rank=(1 + exceed_rank) / (1 + sims),
@@ -281,7 +317,11 @@ def variant(rows, name):
 
 def site_rows(rows, site, sample):
     """A site's scored calls in one sample; planted test calls are left to inject.py."""
-    return [r for r in rows if r["site"] == site and r["sample"] == sample and r.get("planted", "0") != "1"]
+    return [
+        r
+        for r in rows
+        if r["site"] == site and r["sample"] == sample and r.get("planted", "0") != "1"
+    ]
 
 
 def main():
@@ -300,25 +340,49 @@ def main():
         rank = ranks_desc(obs["post"][0])
         t_obs = top_obs(obs)
         res = null_test(site, theta_of(site, obs), t_obs, order, SIMS, rng)
-        summary[site_name] = dict(pool=len(site.people), calls=len(rows), mu=float(obs["mu"][0]),
-                                  tau2=float(obs["tau2"][0]),
-                                  p_topsum={k: v["p_topsum"] for k, v in res.items()})
+        summary[site_name] = dict(
+            pool=len(site.people),
+            calls=len(rows),
+            mu=float(obs["mu"][0]),
+            tau2=float(obs["tau2"][0]),
+            p_topsum={k: v["p_topsum"] for k, v in res.items()},
+        )
         for i, p in enumerate(site.people):
             pub = order.index(p) + 1 if p in order else ""
-            scores.append(dict(
-                site=site_name, person=p, published_rank=pub, n=int(site.n[i]), asserted=int(site.m[i]),
-                hits=int(obs["k"][0, i]), mean_skill=round(float(obs["dbar"][0, i]), 4),
-                shrunk_skill=round(float(obs["post"][0, i]), 4), sd=round(math.sqrt(obs["pvar"][0, i]), 4),
-                shrunk_hit=round(float(obs["hit"][0, i]), 4) if not np.isnan(obs["hit"][0, i]) else "",
-                rank=float(rank[i]), rank_lo=float(lo[i]), rank_hi=float(hi[i]),
-                log_e=round(float(site.person_sum(d)[0, i]), 4)))
+            scores.append(
+                dict(
+                    site=site_name,
+                    person=p,
+                    published_rank=pub,
+                    n=int(site.n[i]),
+                    asserted=int(site.m[i]),
+                    hits=int(obs["k"][0, i]),
+                    mean_skill=round(float(obs["dbar"][0, i]), 4),
+                    shrunk_skill=round(float(obs["post"][0, i]), 4),
+                    sd=round(math.sqrt(obs["pvar"][0, i]), 4),
+                    shrunk_hit=round(float(obs["hit"][0, i]), 4)
+                    if not np.isnan(obs["hit"][0, i])
+                    else "",
+                    rank=float(rank[i]),
+                    rank_lo=float(lo[i]),
+                    rank_hi=float(hi[i]),
+                    log_e=round(float(site.person_sum(d)[0, i]), 4),
+                )
+            )
         for r in range(len(t_obs)):
             pub = order[r] if r < len(order) else ""
-            nulls.append(dict(
-                site=site_name, rank=r + 1, t_obs=round(float(t_obs[r]), 4),
-                p_rank_coin=res["coin"]["p_rank"][r], p_rank_market=res["market"]["p_rank"][r],
-                published_person=pub, p_pub_coin=res["coin"]["p_pub"].get(pub, ""),
-                p_pub_market=res["market"]["p_pub"].get(pub, "")))
+            nulls.append(
+                dict(
+                    site=site_name,
+                    rank=r + 1,
+                    t_obs=round(float(t_obs[r]), 4),
+                    p_rank_coin=res["coin"]["p_rank"][r],
+                    p_rank_market=res["market"]["p_rank"][r],
+                    published_person=pub,
+                    p_pub_coin=res["coin"]["p_pub"].get(pub, ""),
+                    p_pub_market=res["market"]["p_pub"].get(pub, ""),
+                )
+            )
         print(f"{site_name}: pool {len(site.people)}, calls {len(rows)}")
     write_tsv(DATA / "scores.tsv", scores)
     write_tsv(DATA / "null.tsv", nulls)
@@ -336,22 +400,48 @@ def oos(calls, orders):
         for p in order:
             mine = [r for r in rows if r["person"] == p]
             if not mine:
-                rows_out.append(dict(site=site_name, person=p, n=0, log_e="", e_value=""))
+                rows_out.append(
+                    dict(site=site_name, person=p, n=0, log_e="", e_value="")
+                )
                 continue
             # Only the sum of d is needed; shrinkage over one person is undefined.
             kind = np.array([r["kind"] for r in mine])
-            pp = np.array([float(r["p"]) if r["p"] not in ("", None) else np.nan for r in mine])
+            pp = np.array(
+                [float(r["p"]) if r["p"] not in ("", None) else np.nan for r in mine]
+            )
             ref = np.array([float(r["ref"]) for r in mine])
-            asr = np.array([float(r["asserted"]) if r["asserted"] not in ("", None) else np.nan for r in mine])
+            asr = np.array(
+                [
+                    float(r["asserted"]) if r["asserted"] not in ("", None) else np.nan
+                    for r in mine
+                ]
+            )
             y = np.array([float(r["outcome"]) for r in mine])
             d1, d0 = call_scores(kind, pp, ref, asr)
             le = float(np.where(y == 1, d1, d0).sum())
             total += le
-            rows_out.append(dict(site=site_name, person=p, n=len(mine), log_e=round(le, 4),
-                                 e_value=f"{math.exp(le):.4g}"))
-        rows_out.append(dict(site=site_name, person="ALL 20", n=sum(r["n"] for r in rows_out
-                                                                     if r["site"] == site_name and r["person"] != "ALL 20"),
-                             log_e=round(total, 4), e_value=f"{math.exp(total):.4g}"))
+            rows_out.append(
+                dict(
+                    site=site_name,
+                    person=p,
+                    n=len(mine),
+                    log_e=round(le, 4),
+                    e_value=f"{math.exp(le):.4g}",
+                )
+            )
+        rows_out.append(
+            dict(
+                site=site_name,
+                person="ALL 20",
+                n=sum(
+                    r["n"]
+                    for r in rows_out
+                    if r["site"] == site_name and r["person"] != "ALL 20"
+                ),
+                log_e=round(total, 4),
+                e_value=f"{math.exp(total):.4g}",
+            )
+        )
     write_tsv(DATA / "oos.tsv", rows_out)
 
 
@@ -368,13 +458,29 @@ def sensitivity(calls, orders, rng):
             rank = ranks_desc(obs["post"][0])
             for r, p in enumerate(order[:3]):
                 rk = rank[site.people.index(p)] if p in site.people else ""
-                out.append(dict(variant=name, site=site_name, published_rank=r + 1, person=p, rank=rk,
-                                p_pub_coin=res["coin"]["p_pub"][p], p_pub_market=res["market"]["p_pub"][p]))
+                out.append(
+                    dict(
+                        variant=name,
+                        site=site_name,
+                        published_rank=r + 1,
+                        person=p,
+                        rank=rk,
+                        p_pub_coin=res["coin"]["p_pub"][p],
+                        p_pub_market=res["market"]["p_pub"][p],
+                    )
+                )
     # Search size: chance gets a turn for every searched account, not only the pool.
     extra_path = DATA / "search_population.tsv"
     if extra_path.exists():
-        extra = [dict(site=r["site"], account=r["account"], candidates=int(r["candidates"]),
-                      in_pool=r["in_pool"] == "1") for r in load_calls(extra_path)]
+        extra = [
+            dict(
+                site=r["site"],
+                account=r["account"],
+                candidates=int(r["candidates"]),
+                in_pool=r["in_pool"] == "1",
+            )
+            for r in load_calls(extra_path)
+        ]
         for site_name, order in orders.items():
             rows = variant(site_rows(calls, site_name, "in"), "primary")
             ex = [e for e in extra if e["site"] == site_name]
@@ -387,9 +493,17 @@ def sensitivity(calls, orders, rng):
             rank = ranks_desc(obs["post"][0])
             for r, p in enumerate(order[:3]):
                 rk = rank[real.people.index(p)] if p in real.people else ""
-                out.append(dict(variant="search_population", site=site_name, published_rank=r + 1, person=p,
-                                rank=rk, p_pub_coin=res["coin"]["p_pub"][p],
-                                p_pub_market=res["market"]["p_pub"][p]))
+                out.append(
+                    dict(
+                        variant="search_population",
+                        site=site_name,
+                        published_rank=r + 1,
+                        person=p,
+                        rank=rk,
+                        p_pub_coin=res["coin"]["p_pub"][p],
+                        p_pub_market=res["market"]["p_pub"][p],
+                    )
+                )
     write_tsv(DATA / "sensitivity.tsv", out)
 
 

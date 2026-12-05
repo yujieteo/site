@@ -2,7 +2,8 @@
 Usage: missing.py [COLLECTOR_FILE]   (default: the packed file in the repository)
 A search that opened one shop directly counts as saved."""
 
-import json, sys
+import json
+import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
