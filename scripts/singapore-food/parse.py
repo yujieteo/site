@@ -661,17 +661,225 @@ def article_name(title: str, url: str, text: str) -> str:
     return slug_name(url, text) or title_name(title)
 
 
+RELATED_TAIL = re.compile(
+    r"(?:people also read|other related entries|check out our other|related posts|related articles|you may also like|you might also like|read next)",
+    re.I,
+)
+
+
+def _strip_related_tail(blocks: list[tuple[str, str]]) -> list[tuple[str, str]]:
+    for i, (_, t) in enumerate(blocks):
+        if i > len(blocks) * 0.3 and RELATED_TAIL.match(t):
+            return blocks[:i]
+    return blocks
+
+
+def _name_address_blocks(
+    blocks: list[tuple[str, str]],
+    addr: list[int],
+    last_heading: dict[int, tuple[int, str]],
+) -> list[tuple[int, str, str]]:
+    """Name each address block: its own first line, else the heading above it."""
+    named: list[tuple[int, str, str]] = []
+    for i in addr:
+        tag, text = blocks[i]
+        if tag == "h":
+            named.append((i, heading_name(UNIT.sub("", text)), "heading"))
+            continue
+        labelled = re.search(
+            r"⏎\s*Address\s*:", text, re.I
+        )  # "Parkway Parade ⏎ Address: 80 Marine Parade Road": an outlet label, then the address
+        skip_own = (
+            labelled
+            or re.match(r"^\s*(?:address|location|where)\b", text, re.I)
+            or (
+                OPEN_LINE.search(text)
+                and not POSTAL.search(text)
+                and not UNIT.search(text)
+            )
+        )
+        own = "" if skip_own else first_line_name(text)
+        head = last_heading[i][1]
+        if own and OUTLET_LINE.search(own):
+            own = ""
+        elif own and head and norm(own).split()[:1] == norm(head).split()[:1]:
+            own = ""  # the heading's name again with a branch: an outlet of the heading's place
+        if own:
+            named.append((i, own, "line"))
+        elif head:
+            named.append((i, head, "heading"))
+        else:
+            named.append((i, "", ""))
+    return named
+
+
+def _extract_title_item(
+    blocks: list[tuple[str, str]],
+    addr: list[int],
+    postals: set[str],
+    title: str,
+    url: str,
+) -> list[dict]:
+    nm = article_name(title, url, "\n".join(t for _, t in blocks))
+    if not nm:
+        return []
+    units = UNIT.findall(" ".join(blocks[i][1] for i in addr))
+    addrs = [
+        {
+            "postal": p,
+            "unit": "",
+            "line": next(
+                (
+                    clean(x)[:140]
+                    for i in addr
+                    for x in blocks[i][1].split("⏎")
+                    if p in x
+                ),
+                "",
+            ),
+        }
+        for p in sorted(postals)
+    ]
+    if len(postals) == 1 and units:
+        addrs[0]["unit"] = "#%s-%s" % units[0]
+    return [
+        {
+            "name": nm,
+            "how": "title",
+            "addrs": addrs,
+            "prices": prices_in(" . ".join(t for _, t in blocks)),
+        }
+    ]
+
+
+def _parse_block_addrs(tag: str, text: str) -> list[dict]:
+    ps = POSTAL.findall(text)
+    us = UNIT.findall(text)
+    if ps:
+        lines = [x for x in text.split("⏎") if POSTAL.search(x)]
+        return [
+            {
+                "postal": p,
+                "unit": ("#%s-%s" % us[k])
+                if len(us) == len(ps)
+                else (("#%s-%s" % us[0]) if len(ps) == 1 and us else ""),
+                "line": clean(lines[k] if len(lines) == len(ps) else lines[0])[:140],
+            }
+            for k, p in enumerate(ps)
+        ]
+    if us:
+        return [
+            {
+                "postal": "",
+                "unit": "#%s-%s" % us[0],
+                "venue": "" if tag == "h" else venue_hint(text),
+            }
+        ]
+    first = clean(text.split("⏎")[0])
+    bare = UNIT_BARE.findall(first)
+    return [
+        {
+            "postal": "",
+            "unit": ("#%s-%s" % bare[0]) if bare else "",
+            "venue": first[:140],
+        }
+    ]
+
+
+def _group_named_items(
+    blocks: list[tuple[str, str]],
+    named: list[tuple[int, str, str]],
+    last_heading: dict[int, tuple[int, str]],
+) -> list[dict]:
+    """Consecutive address blocks with the same name are one item with several outlets."""
+    items: list[dict] = []
+    for i, nm, how in named:
+        if not nm:
+            continue
+        addrs = _parse_block_addrs(blocks[i][0], blocks[i][1])
+        if items and norm(items[-1]["name"]) == norm(nm):
+            seen_keys = {(x["postal"], x["unit"]) for x in items[-1]["addrs"]}
+            items[-1]["addrs"] += [
+                a for a in addrs if (a["postal"], a["unit"]) not in seen_keys
+            ]
+            items[-1]["last"] = i
+            continue
+        head = (
+            i if blocks[i][0] == "h" else last_heading[i][0] if how == "heading" else -1
+        )
+        items.append(
+            {
+                "name": nm,
+                "how": how,
+                "addrs": addrs,
+                "first": i,
+                "last": i,
+                "head": head,
+            }
+        )
+    return items
+
+
+def _name_mentions_in_span(
+    blocks: list[tuple[str, str]], name: str, lo: int, hi: int
+) -> int:
+    words = norm(name).split()
+    key = " ".join(words[:2]) if len(words) > 1 else (words[0] if words else "")
+    if not key:
+        return 0
+    return sum(norm(t).count(key) for _, t in blocks[max(lo, 0) : hi])
+
+
+def _item_price_window(
+    it: dict,
+    addr: list[int],
+    heads: list[int],
+    n_blocks: int,
+    forward: bool,
+    reach: int,
+) -> tuple[int, int]:
+    prev_addr = max((i for i in addr if i < it["first"]), default=-1)
+    next_addr = min((i for i in addr if i > it["last"]), default=n_blocks)
+    next_head = min((i for i in heads if i > it["last"]), default=n_blocks)
+    if it["how"] == "heading" and it["head"] == it["first"]:
+        # The heading is the address: the item runs to the next heading.
+        return it["head"], min(next_head, it["head"] + 40)
+    if it["how"] == "heading" and it["first"] - it["head"] > 1:
+        # Heading, text, address: the item runs from its heading to the next heading.
+        hi = max(min(next_head, next_addr, it["last"] + reach), it["last"] + 1)
+        return it["head"], hi
+    if it["how"] == "heading":
+        # Text, heading, address: the item is the text since the address before it.
+        return max(prev_addr + 1, it["head"] - reach), it["last"] + 1
+    if forward:
+        return it["first"], min(next_addr, it["last"] + reach)
+    return max(prev_addr + 1, it["first"] - reach), it["last"] + 1
+
+
+def _assign_multi_item_prices(
+    items: list[dict],
+    blocks: list[tuple[str, str]],
+    addr: list[int],
+    heads: list[int],
+) -> None:
+    # Which way does the text of an item lie: before its address or after it? The place's own name votes.
+    before = after = 0
+    for k, it in enumerate(items):
+        lo = items[k - 1]["last"] + 1 if k else 0
+        hi = items[k + 1]["first"] if k + 1 < len(items) else len(blocks)
+        before += _name_mentions_in_span(blocks, it["name"], lo, it["first"])
+        after += _name_mentions_in_span(blocks, it["name"], it["last"] + 1, hi)
+    forward = after > before * 1.5
+    gaps = [addr[k + 1] - addr[k] for k in range(len(addr) - 1)] or [12]
+    reach = int(sorted(gaps)[len(gaps) // 2] * 2) + 2
+    for it in items:
+        lo, hi = _item_price_window(it, addr, heads, len(blocks), forward, reach)
+        it["prices"] = prices_in(" . ".join(t for _, t in blocks[lo:hi]))
+
+
 def extract(blocks: list[tuple[str, str]], title: str, url: str = "") -> list[dict]:
     """Items of an article: each is a name, its addresses and the dish prices in its text."""
-    # Cut the tail of cross-links.
-    for i, (_, t) in enumerate(blocks):
-        if i > len(blocks) * 0.3 and re.match(
-            r"(?:people also read|other related entries|check out our other|related posts|related articles|you may also like|you might also like|read next)",
-            t,
-            re.I,
-        ):
-            blocks = blocks[:i]
-            break
+    blocks = _strip_related_tail(blocks)
     # A heading that carries a unit number, such as "2. Chey Sua Carrot Cake (#02-30)", is its own address.
     addr = [
         i
@@ -682,155 +890,32 @@ def extract(blocks: list[tuple[str, str]], title: str, url: str = "") -> list[di
     if not addr:
         return []
     heads = [i for i, (tag, t) in enumerate(blocks) if tag == "h" and heading_name(t)]
+    head_set = set(heads)
     last_heading: dict[int, tuple[int, str]] = {}
     cur = (-1, "")
-    for i, (tag, t) in enumerate(blocks):
-        if i in heads:
+    for i, (_, t) in enumerate(blocks):
+        if i in head_set:
             cur = (i, heading_name(t))
         last_heading[i] = cur
-    # Name each address block: its own first line, else the heading above it.
-    named: list[tuple[int, str, str]] = []  # (block index, name, how)
-    for i in addr:
-        text = blocks[i][1]
-        if blocks[i][0] == "h":
-            named.append((i, heading_name(UNIT.sub("", text)), "heading"))
-            continue
-        labelled = re.search(
-            r"⏎\s*Address\s*:", text, re.I
-        )  # "Parkway Parade ⏎ Address: 80 Marine Parade Road": an outlet label, then the address
-        own = (
-            ""
-            if labelled
-            or re.match(r"^\s*(?:address|location|where)\b", text, re.I)
-            or (
-                OPEN_LINE.search(text)
-                and not POSTAL.search(text)
-                and not UNIT.search(text)
-            )
-            else first_line_name(text)
-        )
-        head = last_heading[i][1]
-        if (
-            own
-            and head
-            and (
-                OUTLET_LINE.search(own)
-                or norm(own).split()[:1] == norm(head).split()[:1]
-            )
-        ):
-            own = ""  # "Bukit Timah outlet", or the heading's name again with a branch: an outlet of the heading's place
-        if own and OUTLET_LINE.search(own):
-            own = ""
-        if own:
-            named.append((i, own, "line"))
-        elif head:
-            named.append((i, head, "heading"))
-        else:
-            named.append((i, "", ""))
+
+    named = _name_address_blocks(blocks, addr, last_heading)
     postals = {p for i in addr for p in POSTAL.findall(blocks[i][1])}
     names = {norm(n) for _, n, _ in named if n}
     if not postals and not names:
         return []
-    if (not names and postals) or (
+
+    is_single_unnamed = (not names and postals) or (
         len(postals) == 1
         and len(addr) == sum(1 for i in addr if POSTAL.search(blocks[i][1]))
         and len(names) <= 1
         and all(h != "line" for _, _, h in named)
         and not heads[:1] < [addr[0]]
-    ):
+    )
+    if is_single_unnamed:
         # A one-place article with no name of its own in the text: the subject of the title is the place.
-        nm = article_name(title, url, "\n".join(t for _, t in blocks))
-        if not nm:
-            return []
-        units = UNIT.findall(" ".join(blocks[i][1] for i in addr))
-        addrs = [
-            {
-                "postal": p,
-                "unit": "",
-                "line": next(
-                    (
-                        clean(x)[:140]
-                        for i in addr
-                        for x in blocks[i][1].split("⏎")
-                        if p in x
-                    ),
-                    "",
-                ),
-            }
-            for p in sorted(postals)
-        ]
-        if len(postals) == 1 and units:
-            addrs[0]["unit"] = "#%s-%s" % units[0]
-        return [
-            {
-                "name": nm,
-                "how": "title",
-                "addrs": addrs,
-                "prices": prices_in(" . ".join(t for _, t in blocks)),
-            }
-        ]
-    # Consecutive address blocks with the same name are one item with several outlets.
-    items: list[dict] = []
-    for i, nm, how in named:
-        if not nm:
-            continue
-        ps = POSTAL.findall(blocks[i][1])
-        us = UNIT.findall(blocks[i][1])
-        if ps:
-            lines = [x for x in blocks[i][1].split("⏎") if POSTAL.search(x)]
-            addrs = [
-                {
-                    "postal": p,
-                    "unit": ("#%s-%s" % us[k])
-                    if len(us) == len(ps)
-                    else (("#%s-%s" % us[0]) if len(ps) == 1 and us else ""),
-                    "line": clean(lines[k] if len(lines) == len(ps) else lines[0])[
-                        :140
-                    ],
-                }
-                for k, p in enumerate(ps)
-            ]
-        elif us:
-            addrs = [
-                {
-                    "postal": "",
-                    "unit": "#%s-%s" % us[0],
-                    "venue": "" if blocks[i][0] == "h" else venue_hint(blocks[i][1]),
-                }
-            ]
-        else:
-            first = clean(blocks[i][1].split("⏎")[0])
-            bare = UNIT_BARE.findall(first)
-            addrs = [
-                {
-                    "postal": "",
-                    "unit": ("#%s-%s" % bare[0]) if bare else "",
-                    "venue": first[:140],
-                }
-            ]
-        if items and norm(items[-1]["name"]) == norm(nm):
-            items[-1]["addrs"] += [
-                a
-                for a in addrs
-                if (a["postal"], a["unit"])
-                not in {(x["postal"], x["unit"]) for x in items[-1]["addrs"]}
-            ]
-            items[-1]["last"] = i
-        else:
-            items.append(
-                {
-                    "name": nm,
-                    "how": how,
-                    "addrs": addrs,
-                    "first": i,
-                    "last": i,
-                    "head": i
-                    if blocks[i][0] == "h"
-                    else last_heading[i][0]
-                    if how == "heading"
-                    else -1,
-                }
-            )
+        return _extract_title_item(blocks, addr, postals, title, url)
+
+    items = _group_named_items(blocks, named, last_heading)
     if not items:
         return []
     if (
@@ -843,57 +928,20 @@ def extract(blocks: list[tuple[str, str]], title: str, url: str = "") -> list[di
         nm = article_name(title, url, "\n".join(t for _, t in blocks))
         if nm:
             items[0]["name"], items[0]["how"] = nm, "title"
+
     if len(items) == 1:
         # One place: all of the article is about it.
         items[0]["prices"] = prices_in(" . ".join(t for _, t in blocks))
     else:
-        # Which way does the text of an item lie: before its address or after it? The place's own name votes.
-        def count(name: str, lo: int, hi: int) -> int:
-            key = norm(name).split()
-            key = " ".join(key[:2]) if len(key) > 1 else (key[0] if key else "")
-            return (
-                sum(norm(t).count(key) for _, t in blocks[max(lo, 0) : hi])
-                if key
-                else 0
-            )
+        _assign_multi_item_prices(items, blocks, addr, heads)
 
-        before = after = 0
-        for k, it in enumerate(items):
-            lo = items[k - 1]["last"] + 1 if k else 0
-            hi = items[k + 1]["first"] if k + 1 < len(items) else len(blocks)
-            before += count(it["name"], lo, it["first"])
-            after += count(it["name"], it["last"] + 1, hi)
-        forward = after > before * 1.5
-        gaps = [addr[k + 1] - addr[k] for k in range(len(addr) - 1)] or [12]
-        reach = int(sorted(gaps)[len(gaps) // 2] * 2) + 2
-        for it in items:
-            prev_addr = max((i for i in addr if i < it["first"]), default=-1)
-            next_addr = min((i for i in addr if i > it["last"]), default=len(blocks))
-            next_head = min((i for i in heads if i > it["last"]), default=len(blocks))
-            if it["how"] == "heading" and it["head"] == it["first"]:
-                # The heading is the address: the item runs to the next heading.
-                lo, hi = it["head"], min(next_head, it["head"] + 40)
-            elif it["how"] == "heading" and it["first"] - it["head"] > 1:
-                # Heading, text, address: the item runs from its heading to the next heading.
-                lo, hi = it["head"], min(next_head, next_addr, it["last"] + reach)
-                hi = max(hi, it["last"] + 1)
-            elif it["how"] == "heading":
-                # Text, heading, address: the item is the text since the address before it.
-                lo, hi = max(prev_addr + 1, it["head"] - reach), it["last"] + 1
-            elif forward:
-                lo, hi = it["first"], min(next_addr, it["last"] + reach)
-            else:
-                lo, hi = max(prev_addr + 1, it["first"] - reach), it["last"] + 1
-            it["prices"] = prices_in(" . ".join(t for _, t in blocks[lo:hi]))
+    only_postal = next(iter(postals)) if len(postals) == 1 else ""
     for it in items:
         for key in ("first", "last", "head"):
             it.pop(key)
-    if len(postals) == 1:
-        only = next(iter(postals))
-        for it in items:
+        if only_postal:
             for a in it["addrs"]:
-                if not a["postal"]:
-                    a["postal"] = only
+                a["postal"] = a["postal"] or only_postal
     return items
 
 
