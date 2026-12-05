@@ -1,6 +1,6 @@
 import { relative, resolve, sep } from "node:path";
 import { cpSync, existsSync, mkdirSync, renameSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
-import { apiPage, callsPage, dealsPage, errorPage, forecastsPage, homePage, notFoundPage, paperPage, postPage, readerPage, sectionPage, wordlePage } from "./pages.ts";
+import { apiPage, callsPage, dealsPage, errorPage, homePage, notFoundPage, paperPage, postPage, readerPage, sectionPage, wordlePage } from "./pages.ts";
 import { SITE, deals, loadNotes, notesGuide, today, type Note } from "./notes.ts";
 import { POST_TABLES, postApi, sitemapXml, writeApi, writeManifest } from "./api.ts";
 import { headCommit } from "./blame.ts";
@@ -102,7 +102,6 @@ async function renderSite(out: string, postsDir: string, posts: Post[]): Promise
     { path: "/api/", lastmod: builtDay },
     { path: "/calls/", lastmod: builtDay },
     { path: "/deals/", lastmod: builtDay },
-    { path: "/forecasts/", lastmod: builtDay },
     { path: "/speed-read/", lastmod: builtDay },
     { path: "/wordle-solver/", lastmod: builtDay },
     { path: "/hanabi/", lastmod: builtDay },
@@ -141,10 +140,8 @@ function writeNotes(out: string, notes: Record<string, Note[]>): ReturnType<type
   writeFileSync(`${out}/deals/index.html`, dealsPage(seen));
   mkdirSync(`${out}/calls`, { recursive: true });
   writeFileSync(`${out}/calls/index.html`, callsPage(notes.calls ?? [], notes.outcomes ?? []));
-  mkdirSync(`${out}/forecasts`, { recursive: true });
-  // The bets move to /forecasters.html, which the server builds from api/bets.txt. The old address points there.
+  // The bets live at /forecasters.html (built by the server from api/bets.txt); /forecasts/ 301-redirects there in httpd.conf.
   checkBets(notes.forecasts ?? []);
-  writeFileSync(`${out}/forecasts/index.html`, forecastsPage());
   return tables({ calls: notes.calls ?? [], outcomes: notes.outcomes ?? [], seen, bets: scoreBets(notes.forecasts ?? []) });
 }
 

@@ -365,12 +365,6 @@ ${table}
   return shell("Deals seen now", "Shelf prices seen in Singapore shops in the last 30 days, against the official average.", HEADER, `<main class="wrap page">${article}</main>`, [], `<link rel="alternate" type="text/tab-separated-values" title="Deals table" href="/api/deals.txt">\n`, "/deals/");
 }
 
-export function forecastsPage(): string {
-  const article = `<article><h1>Forecasts to check</h1>
-<p>This list is now <a href="/forecasters.html">the forecasters page</a>: every bet there has that day's market price, the source that settles it and a due date.</p></article>`;
-  return shell("Forecasts to check", "This list moved to the forecasters page.", HEADER, `<main class="wrap page">${article}</main>`, [], `<link rel="alternate" type="text/tab-separated-values" title="Scored bets table" href="/api/bets.txt">\n`, "/forecasts/");
-}
-
 function scoreLine(score: ReturnType<typeof scoreCalls>): string {
   if (score.resolved === 0) return "No call has an outcome yet.";
   return `${score.resolved} of ${score.rows.length} calls have an outcome. ${score.inside} of ${score.resolved} fell inside their 80% range, where about ${Math.round(score.resolved * 0.8)} would if the ranges were right. The point forecast missed by ${score.miss.toFixed(2)}% on average. Percentage-weighted pinball loss: ${score.pinball.toFixed(3)}% (lower is better).`;

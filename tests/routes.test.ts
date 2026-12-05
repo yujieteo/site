@@ -65,7 +65,6 @@ function collectRoutes(out: string): RouteBaseline {
     "/atom.xml",
     "/calls/",
     "/deals/",
-    "/forecasts/",
     "/hanabi/",
     "/llms.txt",
     "/robots.txt",

@@ -66,6 +66,10 @@ build_temp() {
   bun src/build.ts --out "${built_tmp}"
 }
 
+check_leaks() {
+  bun scripts/check-leaks.ts "${built_tmp}"
+}
+
 check_xml() {
   if command -v xmllint >/dev/null 2>&1; then
     xmllint --noout "${built_tmp}/atom.xml" "${built_tmp}/sitemap.xml"
@@ -108,6 +112,7 @@ check_vnu() {
 
 run "bun test" bun test
 run "build into temp dir" build_temp
+run "privacy leak and link check" check_leaks
 run "xml well-formedness" check_xml
 run "independent parsers" check_parsers
 run "frictionless validate" check_frictionless

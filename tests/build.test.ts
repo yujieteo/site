@@ -96,7 +96,11 @@ test("the built site passes the release checks", () => {
         const [path = "", fragment] = link.split("#");
         const base = `/${page}`.replace(/[^/]*$/, "");
         const target = path === "" ? `/${page}` : new URL(path, `https://site${base}`).pathname;
-        if (SERVER_PATHS.includes(target) || target.startsWith("/f/")) continue;
+        if (target === "/f" || target.startsWith("/f/")) {
+          problems.push(`${page}: private /f/ leak in link ${link}`);
+          continue;
+        }
+        if (SERVER_PATHS.includes(target)) continue;
         const file = target.endsWith("/") ? `${target}index.html` : target;
         if (!existsSync(join(out, decodeURIComponent(file)))) {
           problems.push(`${page}: broken link ${link}`);
@@ -215,4 +219,27 @@ test("src/api.ts FIGURE_DATA paths exist on disk", () => {
   const paths = [...block.matchAll(/"((?:src|notes)\/[^"]+)"/g)].map((m) => m[1] ?? "");
   expect(paths.length).toBeGreaterThan(0);
   expect(paths.filter((p) => !existsSync(join(root, p)))).toEqual([]);
+});
+
+test("post-build check-leaks catches synthetic /f/ leaks and broken internal links", async () => {
+  const { checkBuiltSite } = await import("../scripts/check-leaks.ts");
+  const dir = mkdtempSync(join(tmpdir(), "site-leak-test-"));
+  try {
+    writeFileSync(join(dir, "index.html"), '<!doctype html><html lang="en"><body><a href="/">Home</a><a href="https://teoyujie.org/forecasters.txt">Forecasters</a></body></html>');
+    writeFileSync(join(dir, "robots.txt"), "User-agent: *\nAllow: /\n");
+    writeFileSync(join(dir, "sitemap.xml"), '<urlset><url><loc>https://teoyujie.org/</loc></url></urlset>');
+    expect(checkBuiltSite(dir).problems).toEqual([]);
+
+    // Synthetic /f/ leaks in HTML, robots.txt, and sitemap.xml plus a broken internal link.
+    writeFileSync(join(dir, "index.html"), '<!doctype html><html lang="en"><body><a href="/f/deadbeef/secret.pdf">Secret</a><a href="/missing/">Missing</a></body></html>');
+    writeFileSync(join(dir, "robots.txt"), "User-agent: *\nDisallow: /f/\n");
+    writeFileSync(join(dir, "sitemap.xml"), '<urlset><url><loc>https://teoyujie.org/f/deadbeef/</loc></url></urlset>');
+    const res = checkBuiltSite(dir);
+    expect(res.problems.some((p) => p.includes("index.html") && p.includes("/f/"))).toBe(true);
+    expect(res.problems.some((p) => p.includes("robots.txt") && p.includes("/f/"))).toBe(true);
+    expect(res.problems.some((p) => p.includes("sitemap.xml") && p.includes("/f/"))).toBe(true);
+    expect(res.problems.some((p) => p.includes("broken internal link /missing/"))).toBe(true);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
 });
