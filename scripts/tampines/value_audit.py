@@ -107,7 +107,23 @@ def write_comparisons(writer, data, meta, label, order_groups):
         summarise(writer, label, group, values, subset, meta)
 
 
-def main():
+AUDIT_HEADER = [
+    "omitted_backing_source",
+    "prices",
+    "field",
+    "id",
+    "name",
+    "leader",
+    "rank10",
+    "rank50",
+    "rank90",
+    "p_beat_leader",
+    "in_leading_group",
+    *["p_beat_" + p for p in FOCUS],
+]
+
+
+def _parse_args():
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument(
@@ -120,55 +136,49 @@ def main():
         action="store_true",
         help="also remove each publication's menu observations and article age evidence",
     )
-    args = parser.parse_args()
-    data, meta = assemble(write_watch=False)
+    return parser.parse_args()
+
+
+def _load_audit_plan(args, data):
     groups = defaultdict(list)
     if args.all_evidence:
-        out = OUT / "value_source_deletion.tsv"
-        labels = data.outlets
-    else:
-        with ORDERS.open() as f:
-            groups["documented order"] = list(csv.DictReader(f, delimiter="\t"))
-        out = OUT / "value_audit.tsv"
-        labels = ["none", *data.outlets]
-        if args.matched:
-            out = OUT / "value_matched.tsv"
-            labels = ["none", "a037 untried stalls"]
-            with ORDERS.with_name("value_matched_orders.tsv").open() as f:
-                for row in csv.DictReader(f, delimiter="\t"):
-                    groups[row["comparison"]].append(row)
+        return OUT / "value_source_deletion.tsv", data.outlets, groups
+    with ORDERS.open() as f:
+        groups["documented order"] = list(csv.DictReader(f, delimiter="\t"))
+    if args.matched:
+        with ORDERS.with_name("value_matched_orders.tsv").open() as f:
+            for row in csv.DictReader(f, delimiter="\t"):
+                groups[row["comparison"]].append(row)
+        return OUT / "value_matched.tsv", ["none", "a037 untried stalls"], groups
+    return OUT / "value_audit.tsv", ["none", *data.outlets], groups
+
+
+def _sample_for_label(data, meta, label, all_evidence):
+    sample = (
+        assemble(omit_menu_and_age_from=label, write_watch=False)[0]
+        if all_evidence
+        else data
+    )
+    if label == "a037 untried stalls":
+        return reviewed_mentions(sample, meta["places"])
+    if label != "none":
+        return without(sample, label)
+    return sample
+
+
+def main():
+    args = _parse_args()
+    data, meta = assemble(write_watch=False)
+    out, labels, groups = _load_audit_plan(args, data)
 
     # Publish only when all fits pass. Keep the last complete table on failure.
     with TemporaryDirectory(dir=OUT) as tmp:
         pending = Path(tmp) / out.name
         with pending.open("w", newline="") as f:
             writer = csv.writer(f, delimiter="\t", lineterminator="\n")
-            writer.writerow(
-                [
-                    "omitted_backing_source",
-                    "prices",
-                    "field",
-                    "id",
-                    "name",
-                    "leader",
-                    "rank10",
-                    "rank50",
-                    "rank90",
-                    "p_beat_leader",
-                    "in_leading_group",
-                    *["p_beat_" + p for p in FOCUS],
-                ]
-            )
+            writer.writerow(AUDIT_HEADER)
             for label in labels:
-                sample = data
-                if args.all_evidence:
-                    sample, _ = assemble(
-                        omit_menu_and_age_from=label, write_watch=False
-                    )
-                if label == "a037 untried stalls":
-                    sample = reviewed_mentions(sample, meta["places"])
-                elif label != "none":
-                    sample = without(sample, label)
+                sample = _sample_for_label(data, meta, label, args.all_evidence)
                 write_comparisons(writer, sample, meta, label, groups)
         pending.replace(out)
 

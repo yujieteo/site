@@ -15,7 +15,16 @@ Sources: OneMap (SLA), ACRA Information on Corporate Entities and URA Master Pla
 boundaries (data.gov.sg, Open Data Licence), OpenStreetMap API (ODbL).
 """
 
-import csv, json, math, os, re, sys, time, urllib.error, urllib.parse, urllib.request
+import csv
+import json
+import math
+import os
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
 from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
@@ -312,6 +321,67 @@ def nearest_onemap(q, lat, lon, max_m):
     return best
 
 
+def _osm_address_fallback(lat, lon):
+    data = osm_map(lat, lon)
+    if not data:
+        return None
+    coords = element_coords(data)
+    cands = []
+    for e in data["elements"]:
+        t = e.get("tags", {})
+        c = coords.get((e["type"], e["id"]))
+        if c and t.get("addr:housenumber") and t.get("addr:street"):
+            cands.append(
+                (metres(lat, lon, *c), f"{t['addr:housenumber']} {t['addr:street']}")
+            )
+    for d, addr in sorted(cands):
+        if d > 60:
+            break
+        hit = nearest_onemap(addr, lat, lon, 150)
+        if hit:
+            return addr, hit, f"osm-address({d:.0f}m)->onemap"
+    return None
+
+
+def _same_coords_fallback(coord_key, memo):
+    for k2, v2 in memo.items():
+        if k2[1:] == coord_key and v2[1] is not None and v2[2] == "onemap:place":
+            return v2[0], v2[1], f"same-coordinates-as:{k2[0]}"
+    return None
+
+
+def _resolve_postal(place, lat, lon, coord_key, memo):
+    hit = nearest_onemap(place, lat, lon, 150)
+    if hit is not None:
+        return place, hit, "onemap:place"
+    osm_hit = _osm_address_fallback(lat, lon)
+    if osm_hit is not None:
+        return osm_hit
+    same_hit = _same_coords_fallback(coord_key, memo)
+    if same_hit is not None:
+        return same_hit
+    return place, None, "onemap:place"
+
+
+def _format_postal_row(p, q, hit, how):
+    level, units = parse_unit(p["unit"])
+    unit_str = "/".join(units)
+    if hit:
+        d, r = hit
+        res = f"{how}: {r['SEARCHVAL']} | {r['ADDRESS']} | {d:.0f}m"
+        return [
+            p["id"],
+            r["POSTAL"],
+            r["BLK_NO"],
+            r["ROAD_NAME"],
+            level,
+            unit_str,
+            q,
+            res,
+        ]
+    return [p["id"], "", "", "", level, unit_str, q, "no OneMap result within 150 m"]
+
+
 def stage_postal(rows):
     """One OneMap lookup per distinct (place, lat, lon); results nearest the place's coordinates win.
 
@@ -320,76 +390,13 @@ def stage_postal(rows):
     identical coordinates that OneMap resolved directly. Places are processed in file order."""
     out, memo = [], {}
     for p in rows:
-        lat, lon = float(p["lat"]), float(p["lon"])
         k = (p["place"], p["lat"], p["lon"])
         if k not in memo:
-            q, hit, how = (
-                p["place"],
-                nearest_onemap(p["place"], lat, lon, 150),
-                "onemap:place",
+            memo[k] = _resolve_postal(
+                p["place"], float(p["lat"]), float(p["lon"]), k[1:], memo
             )
-            if hit is None:
-                data = osm_map(lat, lon)
-                if data:
-                    coords = element_coords(data)
-                    cands = []
-                    for e in data["elements"]:
-                        t = e.get("tags", {})
-                        c = coords.get((e["type"], e["id"]))
-                        if c and t.get("addr:housenumber") and t.get("addr:street"):
-                            cands.append(
-                                (
-                                    metres(lat, lon, *c),
-                                    f"{t['addr:housenumber']} {t['addr:street']}",
-                                )
-                            )
-                    for d, addr in sorted(cands):
-                        if d > 60:
-                            break
-                        hit2 = nearest_onemap(addr, lat, lon, 150)
-                        if hit2:
-                            q, hit, how = addr, hit2, f"osm-address({d:.0f}m)->onemap"
-                            break
-            if hit is None:  # same coordinates as a place resolved directly by OneMap
-                for k2, v2 in memo.items():
-                    if (
-                        k2[1:] == k[1:]
-                        and v2[1] is not None
-                        and v2[2] == "onemap:place"
-                    ):
-                        q, hit, how = v2[0], v2[1], f"same-coordinates-as:{k2[0]}"
-                        break
-            memo[k] = (q, hit, how)
         q, hit, how = memo[k]
-        level, units = parse_unit(p["unit"])
-        if hit:
-            d, r = hit
-            res = f"{how}: {r['SEARCHVAL']} | {r['ADDRESS']} | {d:.0f}m"
-            out.append(
-                [
-                    p["id"],
-                    r["POSTAL"],
-                    r["BLK_NO"],
-                    r["ROAD_NAME"],
-                    level,
-                    "/".join(units),
-                    q,
-                    res,
-                ]
-            )
-        else:
-            out.append(
-                [
-                    p["id"],
-                    "",
-                    "",
-                    "",
-                    level,
-                    "/".join(units),
-                    q,
-                    "no OneMap result within 150 m",
-                ]
-            )
+        out.append(_format_postal_row(p, q, hit, how))
     write_tsv(
         RAW / "postal.tsv",
         [
@@ -841,9 +848,11 @@ def main():
 
 def summary(rows):
     """Counts quoted in README-survival.md, read back from the written TSVs."""
-    rd = lambda n: list(
-        csv.DictReader((RAW / n).open(encoding="utf-8"), delimiter="\t")
-    )
+
+    def rd(n):
+        with (RAW / n).open(encoding="utf-8") as f:
+            return list(csv.DictReader(f, delimiter="\t"))
+
     acra, osm = rd("acra.tsv"), rd("osm.tsv")
     chosen = {a["place_id"]: a for a in acra if a["chosen"] == "1"}
     om = {o["place_id"]: o for o in osm}

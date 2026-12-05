@@ -10,7 +10,17 @@ Run:  uv run --with beautifulsoup4 python scripts/tampines/guides.py [--michelin
 Only facts are stored: names, dates, URLs, flags, numbers; evidence phrases are <= 10 words.
 """
 
-import csv, hashlib, json, os, re, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
+import csv
+import hashlib
+import json
+import os
+import re
+import sys
+import time
+import unicodedata
+import urllib.error
+import urllib.parse
+import urllib.request
 from datetime import date
 from pathlib import Path
 
@@ -194,12 +204,15 @@ def _densest(soup):
     if not score:
         return soup.body or soup
     best = max(score.values(), key=lambda x: x[0])[1]
+
     # climb while the parent holds clearly more paragraph text (articles split into many blocks)
-    ptext = lambda n: sum(
-        len(p.get_text(" ", strip=True))
-        for p in n.find_all(["p", "h2", "h3", "li"])
-        if len(p.get_text(" ", strip=True)) >= 25
-    )
+    def ptext(n):
+        return sum(
+            len(p.get_text(" ", strip=True))
+            for p in n.find_all(["p", "h2", "h3", "li"])
+            if len(p.get_text(" ", strip=True)) >= 25
+        )
+
     while (
         best.parent is not None
         and best.parent.name not in ("body", "html", "[document]")
@@ -774,7 +787,9 @@ def _subject_name(text, places, pid):
 
 
 def _write(path, hdr, rows):
-    clean = lambda v: re.sub(r"[\t\r\n]+", " ", str(v)).strip()
+    def clean(v):
+        return re.sub(r"[\t\r\n]+", " ", str(v)).strip()
+
     with path.open("w", encoding="utf-8") as f:
         for r in [hdr] + rows:
             f.write("\t".join(clean(v) for v in r) + "\n")
@@ -793,11 +808,7 @@ CLOSED_OVERRIDES = {
 # ---------------------------------------------------------------- Michelin
 
 
-def michelin(places):
-    """Write michelin.tsv from the hand-confirmed entries below, re-checking that each source page
-    still names the place next to a Tampines address; warn about any other Tampines entry on the
-    year lists in michelin_lists.tsv (source_url is a space-separated list)."""
-    pats = build_patterns(places)
+def _verify_confirmed_michelin(pats):
     out = []
     for (pid, year), (dist, src) in sorted(MICHELIN_CONFIRMED.items()):
         html, _ = fetch(src)
@@ -809,22 +820,37 @@ def michelin(places):
         if not ok:
             print(f"  michelin: {pid} {year} not confirmed on {src}", file=sys.stderr)
         out.append([pid, year, dist, src])
+    return out
+
+
+def _warn_unconfirmed_in_text(text, year, src, pats):
+    for t in re.finditer(r"tampines", text, re.I):
+        seg = norm(text[max(0, t.start() - 120) : t.end()])
+        for pid, rx in pats.items():
+            if rx.search(seg) and (pid, year) not in MICHELIN_CONFIRMED:
+                print(
+                    f"  michelin: unconfirmed Tampines entry {pid} on {year} list {src}",
+                    file=sys.stderr,
+                )
+
+
+def _scan_michelin_lists(pats):
     with (RAW / "michelin_lists.tsv").open() as f:
-        for row in csv.DictReader(f, delimiter="\t"):
-            for src in row["source_url"].split():
-                html, _ = fetch(src)
-                text = body_text(BeautifulSoup(html, "html.parser")) if html else ""
-                for t in re.finditer(r"tampines", text, re.I):
-                    seg = norm(text[max(0, t.start() - 120) : t.end()])
-                    for pid, rx in pats.items():
-                        if (
-                            rx.search(seg)
-                            and (pid, row["year"]) not in MICHELIN_CONFIRMED
-                        ):
-                            print(
-                                f"  michelin: unconfirmed Tampines entry {pid} on {row['year']} list {src}",
-                                file=sys.stderr,
-                            )
+        rows = list(csv.DictReader(f, delimiter="\t"))
+    for row in rows:
+        for src in row["source_url"].split():
+            html, _ = fetch(src)
+            text = body_text(BeautifulSoup(html, "html.parser")) if html else ""
+            _warn_unconfirmed_in_text(text, row["year"], src, pats)
+
+
+def michelin(places):
+    """Write michelin.tsv from the hand-confirmed entries below, re-checking that each source page
+    still names the place next to a Tampines address; warn about any other Tampines entry on the
+    year lists in michelin_lists.tsv (source_url is a space-separated list)."""
+    pats = build_patterns(places)
+    out = _verify_confirmed_michelin(pats)
+    _scan_michelin_lists(pats)
     _write(RAW / "michelin.tsv", ["place_id", "year", "distinction", "source_url"], out)
 
 
