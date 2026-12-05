@@ -32,10 +32,10 @@ export interface ReviewPeer {
   cuisine: number;
   kind: string;
   named: number;
-  rating?: { stars: number; reviews: number | null };
-  reviewScore?: number;
-  interval?: [number, number];
-  comparison?: { adjusted: number; wins: number; losses: number; total: number; rated: number };
+  rating?: { stars: number; reviews: number | null } | undefined;
+  reviewScore?: number | undefined;
+  interval?: [number, number] | undefined;
+  comparison?: { adjusted: number; wins: number; losses: number; total: number; rated: number } | undefined;
 }
 
 // Match the directory's mixture of venue types and guide visibility within each cuisine.

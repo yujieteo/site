@@ -46,13 +46,13 @@ interface Dishes {
 
 interface Row extends ReviewPeer {
   id: string; name: string; kind: string; cuisine: number; town: number; unit: string; q50: number; named: number; michelin: string; rows: number; typical: number;
-  example?: Example;
+  example?: Example | undefined;
   withheld?: boolean;
   awardChanged?: boolean;
-  sampleIssue?: [string, string];
+  sampleIssue?: [string, string] | undefined;
   ranked?: Ranked;
-  rating?: Rating;
-  reviewScore?: number;
+  rating?: Rating | undefined;
+  reviewScore?: number | undefined;
   words: string;
 }
 
