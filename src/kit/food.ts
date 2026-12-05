@@ -125,10 +125,15 @@ function priceBlock(item: Spread): string {
   return `<span class="food-sub">No verified price</span>`;
 }
 
+function menuItemRow(dish: string, price: number, date: string, url: string, kind = ""): string {
+  const label = kind === "" ? escapeHtml(dish) : `${escapeHtml(dish)} (${escapeHtml(kind)})`;
+  return `<li><a href="${escapeHtml(url)}" target="_blank" rel="noopener">${label}</a><span>${money(price)}</span><small>${monthOf(date)}</small></li>`;
+}
+
 function menuList(item: Spread): string {
-  const rows = item.items.slice(0, MENU_LIMIT).map(([dish, price, date, url]) => `<li><a href="${escapeHtml(url)}" target="_blank" rel="noopener">${escapeHtml(dish)}</a><span>${money(price)}</span><small>${monthOf(date)}</small></li>`);
+  const rows = item.items.slice(0, MENU_LIMIT).map(([dish, price, date, url]) => menuItemRow(dish, price, date, url));
   const more = item.items.length > MENU_LIMIT ? `<p class="food-sub">And ${item.items.length - MENU_LIMIT} more dishes.</p>` : "";
-  const other = (item.other ?? []).map(([dish, price, date, url, kind]) => `<li><a href="${escapeHtml(url)}" target="_blank" rel="noopener">${escapeHtml(dish)} (${escapeHtml(kind)})</a><span>${money(price)}</span><small>${monthOf(date)}</small></li>`);
+  const other = (item.other ?? []).map(([dish, price, date, url, kind]) => menuItemRow(dish, price, date, url, kind));
   const compared = rows.length > 0 ? `<ul class="food-menu">${rows.join("")}</ul>${more}` : `<p class="food-sub">I found no comparable dated price from 2023 or later.</p>`;
   return compared + (other.length ? `<p class="food-sub">Other items, not included in this comparison</p><ul class="food-menu">${other.join("")}</ul>` : "");
 }
@@ -276,21 +281,23 @@ export function spreadSvg(width: number): string {
   return `${svgHead(width, bottom + 26)}${out}</svg>`;
 }
 
+function cuisineRow(name: string, items: Spread[]): string {
+  const values = items.map((item) => item.typ);
+  const top = [...items].sort(byRating)[0];
+  const best = top ? rating(top) : null;
+  const lead = top && best ? `Best rated: ${escapeHtml(top.n)}, ${best.s.toFixed(1)} on ${escapeHtml(best.p)}` : "No rated place with a comparable price";
+  const left = logPosition(Math.min(...values));
+  const span = Math.max(1, logPosition(Math.max(...values)) - left);
+  return `<li class="food-count"><span class="food-name">${escapeHtml(name)}</span><span class="food-price">${money(median(values))}</span><span class="food-track"><span class="food-range" data-k="h" data-css="left:${left.toFixed(1)}%;width:${span.toFixed(1)}%"></span><i class="food-tick" data-css="left:${logPosition(median(values)).toFixed(1)}%"></i></span><span class="food-sub food-wide">${items.length} ${items.length === 1 ? "place" : "places"} · ${lead}</span></li>`;
+}
+
 function cuisineFigure(): string {
   const groups = new Map<string, Spread[]>();
   for (const item of SPREADS) {
     if (!perPerson(item) || item.f !== "m") continue;
     groups.set(item.cu, [...(groups.get(item.cu) ?? []), item]);
   }
-  const rows = [...groups].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0])).map(([name, items]) => {
-    const values = items.map((item) => item.typ);
-    const top = [...items].sort(byRating)[0];
-    const best = top ? rating(top) : null;
-    const lead = top && best ? `Best rated: ${escapeHtml(top.n)}, ${best.s.toFixed(1)} on ${escapeHtml(best.p)}` : "No rated place with a comparable price";
-    const left = logPosition(Math.min(...values));
-    const span = Math.max(1, logPosition(Math.max(...values)) - left);
-    return `<li class="food-count"><span class="food-name">${escapeHtml(name)}</span><span class="food-price">${money(median(values))}</span><span class="food-track"><span class="food-range" data-k="h" data-css="left:${left.toFixed(1)}%;width:${span.toFixed(1)}%"></span><i class="food-tick" data-css="left:${logPosition(median(values)).toFixed(1)}%"></i></span><span class="food-sub food-wide">${items.length} ${items.length === 1 ? "place" : "places"} · ${lead}</span></li>`;
-  });
+  const rows = [...groups].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0])).map(([name, items]) => cuisineRow(name, items));
   return `<ol class="food-rows">${rows.join("")}</ol>`;
 }
 
@@ -325,29 +332,31 @@ function nearestArea(point: MapPoint): string {
 
 const AREA_OF = new Map<MapPoint, string>(POINTS.map((point) => [point, nearestArea(point)]));
 
-function boxOf(area: string): Box {
-  if (area === "all") return WHOLE;
-  const members = POINTS.filter((point) => AREA_OF.get(point) === area);
-  const pad = 0.0012;
-  let west = Math.min(...members.map((point) => point.lon)) - pad;
-  let east = Math.max(...members.map((point) => point.lon)) + pad;
-  let south = Math.min(...members.map((point) => point.lat)) - pad;
-  let north = Math.max(...members.map((point) => point.lat)) + pad;
+function aspectPadBox(west: number, south: number, east: number, north: number): Box {
   const wide = (east - west) * LATITUDE;
   const tall = north - south;
   if (tall < wide * TALL) {
     const grow = (wide * TALL - tall) / 2;
-    south -= grow;
-    north += grow;
-  } else {
-    const grow = (tall / TALL - wide) / 2 / LATITUDE;
-    west -= grow;
-    east += grow;
+    return [west, south - grow, east, north + grow];
   }
-  return [west, south, east, north];
+  const grow = (tall / TALL - wide) / 2 / LATITUDE;
+  return [west - grow, south, east + grow, north];
 }
 
-function projector(width: number, area: string): { height: number; project: (lon: number, lat: number) => readonly [number, number] } {
+function boxOf(area: string): Box {
+  if (area === "all") return WHOLE;
+  const members = POINTS.filter((point) => AREA_OF.get(point) === area);
+  const pad = 0.0012;
+  const west = Math.min(...members.map((point) => point.lon)) - pad;
+  const east = Math.max(...members.map((point) => point.lon)) + pad;
+  const south = Math.min(...members.map((point) => point.lat)) - pad;
+  const north = Math.max(...members.map((point) => point.lat)) + pad;
+  return aspectPadBox(west, south, east, north);
+}
+
+type ProjectFn = (lon: number, lat: number) => readonly [number, number];
+
+function projector(width: number, area: string): { height: number; project: ProjectFn } {
   const [west, south, east, north] = boxOf(area);
   const unit = width / ((east - west) * LATITUDE);
   const height = Math.ceil((north - south) * unit);
@@ -368,6 +377,17 @@ function areaPins(width: number, kind: string): Marker[] {
   return pins;
 }
 
+function addToCluster(found: Marker[], x: number, y: number, point: MapPoint): void {
+  const near = found.find((marker) => (marker.x - x) ** 2 + (marker.y - y) ** 2 < JOIN_PX * JOIN_PX);
+  if (!near) {
+    found.push({ x, y, points: [point], area: "" });
+    return;
+  }
+  near.x = (near.x * near.points.length + x) / (near.points.length + 1);
+  near.y = (near.y * near.points.length + y) / (near.points.length + 1);
+  near.points.push(point);
+}
+
 export function markers(width: number, area: string, kind: string): Marker[] {
   if (area === "all") return areaPins(width, kind);
   const { height, project } = projector(width, area);
@@ -376,17 +396,12 @@ export function markers(width: number, area: string, kind: string): Marker[] {
     if (kind !== "all" && point.kind !== kind) continue;
     const [x, y] = project(point.lon, point.lat);
     if (x < EDGE || y < EDGE || x > width - EDGE || y > height - EDGE) continue;
-    const near = found.find((marker) => (marker.x - x) ** 2 + (marker.y - y) ** 2 < JOIN_PX * JOIN_PX);
-    if (near) {
-      near.x = (near.x * near.points.length + x) / (near.points.length + 1);
-      near.y = (near.y * near.points.length + y) / (near.points.length + 1);
-      near.points.push(point);
-    } else found.push({ x, y, points: [point], area: "" });
+    addToCluster(found, x, y, point);
   }
   return found;
 }
 
-function linePath(line: readonly (readonly [number, number])[], project: (lon: number, lat: number) => readonly [number, number]): string {
+function linePath(line: readonly (readonly [number, number])[], project: ProjectFn): string {
   let path = "";
   line.forEach((point, index) => {
     const [x, y] = project(point[0], point[1]);
@@ -395,11 +410,11 @@ function linePath(line: readonly (readonly [number, number])[], project: (lon: n
   return path;
 }
 
-function layer(lines: readonly (readonly (readonly [number, number])[])[], project: (lon: number, lat: number) => readonly [number, number]): string {
+function layer(lines: readonly (readonly (readonly [number, number])[])[], project: ProjectFn): string {
   return lines.map((line) => linePath(line, project)).join("");
 }
 
-function baseMap(width: number, height: number, area: string, project: (lon: number, lat: number) => readonly [number, number]): string {
+function baseMap(width: number, height: number, area: string, project: ProjectFn): string {
   const zoomed = area !== "all";
   const widths = zoomed ? [5, 3.5, 2.5, 1.5] : [3, 1.75, 1, 0];
   let roads = "";
@@ -437,12 +452,15 @@ function placeLabel(name: string, x: number, y: number, blocked: Rect[], width: 
   return "";
 }
 
-function landmarks(area: string, project: (lon: number, lat: number) => readonly [number, number], width: number, height: number, list: Marker[]): string {
-  let out = "";
-  const blocked: Rect[] = list.map((marker) => {
+function blockedForMarkers(list: readonly Marker[]): Rect[] {
+  return list.map((marker) => {
     const radius = marker.area !== "" ? 30 : marker.points.length > 1 ? 13 : 6;
     return { x: marker.x - radius, y: marker.y - radius, w: radius * 2, h: radius * 2 };
   });
+}
+
+function stationLandmarks(area: string, project: ProjectFn, width: number, height: number, blocked: Rect[]): string {
+  let out = "";
   for (const [name, lon, lat] of STATIONS) {
     const [x, y] = project(lon, lat);
     if (x < 6 || y < 6 || x > width - 6 || y > height - 6) continue;
@@ -450,7 +468,11 @@ function landmarks(area: string, project: (lon: number, lat: number) => readonly
     blocked.push({ x: x - 6, y: y - 6, w: 12, h: 12 });
     if (area !== "all") out += placeLabel(`${name} MRT`, x, y, blocked, width, height);
   }
-  if (area === "all") return out;
+  return out;
+}
+
+function zoomedLandmarks(project: ProjectFn, width: number, height: number, blocked: Rect[]): string {
+  let out = "";
   for (const centre of CENTRES) {
     const [x, y] = project(centre.lon, centre.lat);
     const label = centre.st.startsWith("Existing") ? (centre.n.includes("Round") ? "Round Market" : "Our Tampines Hub") : "Tampines North Hawker Centre (planned)";
@@ -463,15 +485,24 @@ function landmarks(area: string, project: (lon: number, lat: number) => readonly
   return out;
 }
 
+function landmarks(area: string, project: ProjectFn, width: number, height: number, list: Marker[]): string {
+  const blocked = blockedForMarkers(list);
+  const stations = stationLandmarks(area, project, width, height, blocked);
+  return area === "all" ? stations : stations + zoomedLandmarks(project, width, height, blocked);
+}
+
+function areaPinMark(marker: Marker, index: number, x: string, y: string): string {
+  const count = marker.points.length;
+  const name = AREAS[marker.area]?.[0] ?? "";
+  return `<g data-i="${index}" role="button" tabindex="0" aria-label="Zoom to ${escapeHtml(name)}, ${count} places"><circle cx="${x}" cy="${y}" r="24" fill="var(--ink)" stroke="var(--card)" stroke-width="2"></circle><text x="${x}" y="${(marker.y + 5).toFixed(1)}" text-anchor="middle" class="food-num food-big">${count}</text><text class="food-halo" x="${x}" y="${(marker.y + 40).toFixed(1)}" text-anchor="middle">${escapeHtml(name)}</text></g>`;
+}
+
 function markerMark(marker: Marker, index: number): string {
   const x = marker.x.toFixed(1);
   const y = marker.y.toFixed(1);
+  if (marker.area !== "") return areaPinMark(marker, index, x, y);
   const count = marker.points.length;
   const first = marker.points[0];
-  if (marker.area !== "") {
-    const name = AREAS[marker.area]?.[0] ?? "";
-    return `<g data-i="${index}" role="button" tabindex="0" aria-label="Zoom to ${escapeHtml(name)}, ${count} places"><circle cx="${x}" cy="${y}" r="24" fill="var(--ink)" stroke="var(--card)" stroke-width="2"></circle><text x="${x}" y="${(marker.y + 5).toFixed(1)}" text-anchor="middle" class="food-num food-big">${count}</text><text class="food-halo" x="${x}" y="${(marker.y + 40).toFixed(1)}" text-anchor="middle">${escapeHtml(name)}</text></g>`;
-  }
   const label = count === 1 && first ? first.name : `${count} places`;
   const radius = count === 1 ? 5 : Math.min(13, 8 + Math.log2(count));
   const ring = `<circle class="food-ring" cx="${x}" cy="${y}" r="${(radius + 4).toFixed(1)}" fill="none" stroke="var(--ink)" stroke-width="2"></circle>`;
@@ -511,12 +542,23 @@ function extraRow(item: Mapped): string {
   return `<li><a class="food-row press" href="${mapsUrl(item.n, item.a === "" ? "Tampines" : item.a)}" target="_blank" rel="noopener"><span class="food-body"><span class="food-name">${escapeHtml(item.n)}</span><span class="food-sub">${parts}${old}</span></span><span class="food-end"><span class="food-sub">No menu checked</span></span></a></li>`;
 }
 
+function matchesFind(state: FindState, words: string, kind: string, cuisine: string, price: number, haystack: string): boolean {
+  if (state.kind !== "all" && kind !== state.kind) return false;
+  if (state.cuisine !== "all" && cuisine !== state.cuisine) return false;
+  if (state.budget !== 0 && (price <= 0 || price > state.budget)) return false;
+  return words === "" || haystack.toLowerCase().includes(words);
+}
+
+function spreadHaystack(item: Spread): string {
+  const dishes = [...item.items, ...(item.other ?? [])].map((menu) => menu[0]).join(" ");
+  return `${item.n} ${item.cu} ${item.p} ${dishes}`;
+}
+
 export function findRows(state: FindState): { html: string; total: number } {
   const words = state.words.trim().toLowerCase();
-  const fits = (kind: string, cuisine: string, price: number, haystack: string): boolean => (state.kind === "all" || kind === state.kind) && (state.cuisine === "all" || cuisine === state.cuisine) && (state.budget === 0 || (price > 0 && price <= state.budget)) && (words === "" || haystack.toLowerCase().includes(words));
-  const spreads = SPREADS.filter((item) => fits(item.k, item.cu, item.sh === 1 ? 0 : item.typ, `${item.n} ${item.cu} ${item.p} ${[...item.items, ...(item.other ?? [])].map((menu) => menu[0]).join(" ")}`));
+  const spreads = SPREADS.filter((item) => matchesFind(state, words, item.k, item.cu, item.sh === 1 ? 0 : item.typ, spreadHaystack(item)));
   spreads.sort(state.budget > 0 ? (a, b) => a.typ - b.typ : byRating);
-  const extras = state.budget > 0 ? [] : EXTRAS.filter((item) => fits(item.k, item.cu, 0, `${item.n} ${item.cu} ${item.a}`));
+  const extras = state.budget > 0 ? [] : EXTRAS.filter((item) => matchesFind(state, words, item.k, item.cu, 0, `${item.n} ${item.cu} ${item.a}`));
   const rows = [...spreads.map(row), ...extras.map(extraRow)];
   return { html: rows.slice(0, state.shown).join(""), total: rows.length };
 }
