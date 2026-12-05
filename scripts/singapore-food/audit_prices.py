@@ -158,6 +158,166 @@ def save(filename, columns, rows):
         w.writerows(sorted(rows))
 
 
+def _amount_pattern(amount):
+    return re.escape(f"{amount:g}") + (
+        r"(?:\.0{1,2})?" if amount == int(amount) else r"0?"
+    )
+
+
+def _record_quoted(result, place, dish, amount, mark, article, quote):
+    row = (
+        place["name"],
+        place["postal"],
+        place["unit"],
+        dish,
+        f"{amount:.2f}",
+        mark,
+        article["published"],
+        article["url"],
+        quote,
+    )
+    key = (place["id"], norm(dish))
+    if key not in result or row[6:8] > result[key][6:8]:
+        result[key] = row
+
+
+def _flag_multi_outlet_prices(article, articles, historical, ambiguous):
+    aid = articles[article["url"]]["article_id"]
+    for it in article["items"]:
+        if len({(ad["postal"], ad["unit"]) for ad in it["addrs"]}) <= 1:
+            continue
+        for dish, *_ in it["prices"]:
+            for pid in historical[aid, norm(dish)]:
+                ambiguous.add(
+                    (pid, aid, dish, "multiple outlet addresses in source item")
+                )
+
+
+def _load_parsed_outlet(path, articles, historical, ambiguous):
+    parsed = {}
+    with path.open() as f:
+        for line in f:
+            a = json.loads(line)
+            if a["url"] not in articles:
+                continue
+            if a["published"] and a["published"] >= "2023" and not a["festive"]:
+                parsed[a["url"]] = a
+            _flag_multi_outlet_prices(a, articles, historical, ambiguous)
+    return parsed
+
+
+def _verify_section_prices(section, place_id, aid, prices, verified):
+    """The legacy extractor always reads a parenthesised price after the dish.
+    Recheck the same pair in this branch section, including ranges and sizes."""
+    for dish, amount, _mark, _note in prices:
+        value = _amount_pattern(amount)
+        scope_price = re.compile(
+            r"(?<!\w)" + re.escape(dish) + r"\s*[([]([^()\[\]]{0,100})[)\]]",
+            re.I,
+        )
+        for match in scope_price.finditer(section):
+            if "$" in match[1] and re.search(
+                r"(?<![.\d])" + value + r"(?![.\d])", match[1]
+            ):
+                verified.add((place_id, aid, norm(dish)))
+                break
+
+
+def _collect_section_quotations(
+    section, place, name, article, prices, bad_pairs, result
+):
+    for dish, amount, mark, quote in extra_items(section):
+        if (name, norm(dish)) not in bad_pairs:
+            _record_quoted(result, place, dish, amount, mark, article, quote)
+    for dish, amount, mark, note in prices:
+        if (name, norm(dish)) in bad_pairs:
+            continue
+        if not MENU.search(dish) or note or not 0.5 <= amount <= 150:
+            continue
+        pat = re.compile(
+            r"(?<!\w)"
+            + re.escape(dish)
+            + r"\s*\(\s*S?\$\s*"
+            + _amount_pattern(amount)
+            + r"\s*"
+            + re.escape(mark)
+            + r"\s*\)",
+            re.I,
+        )
+        spans = list(pat.finditer(section))
+        if len(spans) == 1:
+            _record_quoted(result, place, dish, amount, mark, article, spans[0][0])
+
+
+def _audit_post_item(
+    post,
+    article,
+    it,
+    body,
+    normalized_body,
+    branch,
+    bad_names,
+    bad_pairs,
+    articles,
+    verified,
+    result,
+):
+    ads = it["addrs"]
+    if len(ads) != 1 or not ads[0]["postal"]:
+        return
+    ad = ads[0]
+    matches = [
+        p
+        for p in branch[norm(it["name"]), ad["postal"]]
+        if not p["unit"] or p["unit"] == ad["unit"]
+    ]
+    if len(matches) != 1:
+        return
+    place = matches[0]
+    name = norm(it["name"])
+    if name in bad_names or len(name) < 3 or name not in normalized_body:
+        return
+    if it["how"] == "title" and name not in norm(article["url"].split("/")[-2]):
+        return
+    section = branch_section(post, article, it, ad, body)
+    if not section:
+        return
+    aid = articles[article["url"]]["article_id"]
+    _verify_section_prices(section, place["id"], aid, it["prices"], verified)
+    _collect_section_quotations(
+        section, place, name, article, it["prices"], bad_pairs, result
+    )
+
+
+def _audit_outlet_posts(
+    original, parsed, branch, bad_names, bad_pairs, articles, verified, result
+):
+    with original.open() as f:
+        for line in f:
+            post = json.loads(line)
+            article = parsed.get(post["url"])
+            if not article:
+                continue
+            body = plain(post["html"])
+            if FOREIGN.search(body):
+                continue
+            normalized_body = norm(body)
+            for it in article["items"]:
+                _audit_post_item(
+                    post,
+                    article,
+                    it,
+                    body,
+                    normalized_body,
+                    branch,
+                    bad_names,
+                    bad_pairs,
+                    articles,
+                    verified,
+                    result,
+                )
+
+
 def main():
     if (
         not (CACHE / "parsed/eatbook.jsonl").is_file()
@@ -171,8 +331,9 @@ def main():
     for p in places:
         branch[norm(p["name"]), p["postal"]].append(p)
     articles = {r["url"]: r for r in read(RAW / "articles.tsv")}
+    fit_rows = read(ROOT / "research/singapore-food/derived/dishes.tsv")
     historical = defaultdict(set)
-    for r in read(ROOT / "research/singapore-food/derived/dishes.tsv"):
+    for r in fit_rows:
         historical[r["article_id"], norm(r["dish"])].add(r["place_id"])
     with (RAW / "eye_check.tsv").open() as f:
         checks = list(csv.DictReader(f, delimiter="\t"))
@@ -200,7 +361,7 @@ def main():
     }
     ambiguous = set()
     place_names = {p["id"]: norm(p["name"]) for p in places}
-    for d in read(ROOT / "research/singapore-food/derived/dishes.tsv"):
+    for d in fit_rows:
         name = place_names[d["place_id"]]
         if NON_DISH.fullmatch(d["dish"]):
             ambiguous.add(
@@ -220,139 +381,22 @@ def main():
                     "publisher attribution rejected in eye check",
                 )
             )
-    fit_rows = read(ROOT / "research/singapore-food/derived/dishes.tsv")
     verified = set()
     result = {}
     for path in sorted((CACHE / "parsed").glob("*.jsonl")):
+        parsed = _load_parsed_outlet(path, articles, historical, ambiguous)
         original = CACHE / "posts" / path.name
-        parsed = {}
-        for line in path.open():
-            a = json.loads(line)
-            if (
-                a["url"] in articles
-                and a["published"]
-                and a["published"] >= "2023"
-                and not a["festive"]
-            ):
-                parsed[a["url"]] = a
-            if a["url"] not in articles:
-                continue
-            for it in a["items"]:
-                if len({(ad["postal"], ad["unit"]) for ad in it["addrs"]}) > 1:
-                    aid = articles[a["url"]]["article_id"]
-                    for dish, *_ in it["prices"]:
-                        for pid in historical[aid, norm(dish)]:
-                            ambiguous.add(
-                                (
-                                    pid,
-                                    aid,
-                                    dish,
-                                    "multiple outlet addresses in source item",
-                                )
-                            )
-        if not original.exists():
-            continue
-        for line in original.open():
-            post = json.loads(line)
-            a = parsed.get(post["url"])
-            if not a:
-                continue
-            body = plain(post["html"])
-            normalized_body = norm(body)
-            if FOREIGN.search(body):
-                continue
-            for it in a["items"]:
-                ads = it["addrs"]
-                if len(ads) != 1 or not ads[0]["postal"]:
-                    continue
-                ad = ads[0]
-                matches = [
-                    p
-                    for p in branch[norm(it["name"]), ad["postal"]]
-                    if not p["unit"] or p["unit"] == ad["unit"]
-                ]
-                if len(matches) != 1:
-                    continue
-                p = matches[0]
-                name = norm(it["name"])
-                if name in bad_names or len(name) < 3 or name not in normalized_body:
-                    continue
-                if it["how"] == "title" and name not in norm(a["url"].split("/")[-2]):
-                    continue
-                section = branch_section(post, a, it, ad, body)
-                if not section:
-                    continue
-                aid = articles[a["url"]]["article_id"]
-                for dish, amount, mark, note in it["prices"]:
-                    # The legacy extractor always reads a parenthesised price after the dish.
-                    # Recheck the same pair in this branch section, including ranges and sizes.
-                    value = re.escape(f"{amount:g}") + (
-                        r"(?:\.0{1,2})?" if amount == int(amount) else r"0?"
-                    )
-                    scope_price = re.compile(
-                        r"(?<!\w)"
-                        + re.escape(dish)
-                        + r"\s*[([]([^()\[\]]{0,100})[)\]]",
-                        re.I,
-                    )
-                    for match in scope_price.finditer(section):
-                        if "$" in match[1] and re.search(
-                            r"(?<![.\d])" + value + r"(?![.\d])", match[1]
-                        ):
-                            verified.add((p["id"], aid, norm(dish)))
-                            break
-                for dish, amount, mark, quote in extra_items(section):
-                    if (name, norm(dish)) in bad_pairs:
-                        continue
-                    row = (
-                        p["name"],
-                        p["postal"],
-                        p["unit"],
-                        dish,
-                        f"{amount:.2f}",
-                        mark,
-                        a["published"],
-                        a["url"],
-                        quote,
-                    )
-                    key = (p["id"], norm(dish))
-                    if key not in result or row[6:8] > result[key][6:8]:
-                        result[key] = row
-                for dish, amount, mark, note in it["prices"]:
-                    if (name, norm(dish)) in bad_pairs:
-                        continue
-                    if not MENU.search(dish) or note or not 0.5 <= amount <= 150:
-                        continue
-                    val = re.escape(f"{amount:g}") + (
-                        r"(?:\.0{1,2})?" if amount == int(amount) else r"0?"
-                    )
-                    pat = re.compile(
-                        r"(?<!\w)"
-                        + re.escape(dish)
-                        + r"\s*\(\s*S?\$\s*"
-                        + val
-                        + r"\s*"
-                        + re.escape(mark)
-                        + r"\s*\)",
-                        re.I,
-                    )
-                    spans = list(pat.finditer(section))
-                    if len(spans) != 1:
-                        continue
-                    row = (
-                        p["name"],
-                        p["postal"],
-                        p["unit"],
-                        dish,
-                        f"{amount:.2f}",
-                        mark,
-                        a["published"],
-                        a["url"],
-                        spans[0][0],
-                    )
-                    key = (p["id"], norm(dish))
-                    if key not in result or row[6:8] > result[key][6:8]:
-                        result[key] = row
+        if original.exists():
+            _audit_outlet_posts(
+                original,
+                parsed,
+                branch,
+                bad_names,
+                bad_pairs,
+                articles,
+                verified,
+                result,
+            )
     already_flagged = {(pid, aid, norm(dish)) for pid, aid, dish, _ in ambiguous}
     for d in fit_rows:
         key = d["place_id"], d["article_id"], norm(d["dish"])
