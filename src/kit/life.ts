@@ -27,6 +27,7 @@ const SHOPS_SHOWN = 3;
 const WIDE_PRICE = 30;
 const CALENDAR_HOME = "Food at home";
 const LINK = /\[([^\]]+)\]\(([^)\s]+)\)/g;
+const MONEY = /^(about\s+|around\s+|from\s+)?S\$([\d,]+(?:\.\d+)?)(?:\s+to\s+S\$([\d,]+(?:\.\d+)?))?/i;
 // Headings that the post had before it became one list. Links to them still land on the list.
 const OLD_LIST = ["explore-any-item", "how-to-read-the-tables", "everything-else-in-daily-life", "look-up-an-item", "the-price-calendar", "when-to-buy"];
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -34,8 +35,60 @@ const LETTERS = ["J", "F", "M", "A", "M", "J", "J", "A", "S", "O", "N", "D"];
 
 type Verdict = "pass" | "fail" | "recorded" | "unknown" | "none";
 
+interface ShelfItem {
+  item: string;
+  product: string;
+  url: string;
+  shop: string;
+  price: string;
+  pack: string;
+  unitPrice: string;
+  listing: boolean;
+  seen: string;
+  until: string | null;
+}
+
+interface OfficialRecord {
+  name: string;
+  now: string;
+  year: string;
+  longRun: string;
+  forecast: string;
+  deal: string;
+  pattern: string;
+}
+
+interface SeriesRecord {
+  name: string;
+  now: string;
+  year: string;
+  since: string;
+  forecast: string;
+  pattern: string;
+}
+
+interface StrongestRecord {
+  name: string;
+  low: string;
+  high: string;
+  gap: string;
+  years: string;
+}
+
+interface GoodCheck {
+  label: string;
+  mode: "pass" | "record";
+}
+
+interface ParsedMoney {
+  prefix: string;
+  lowText: string;
+  highText: string | undefined;
+  rest: string;
+}
+
 interface Buy {
-  shelf: Shelf;
+  shelf: ShelfItem;
   main: string;
   value: number;
   high: number;
@@ -45,7 +98,39 @@ interface Buy {
   verdict: Verdict;
   fact: string;
   source: string;
-  seen: string;
+}
+
+function parseShelf(raw: Shelf, seen = "", until: string | null = null): ShelfItem {
+  const [item, product, url, shop, price, pack, unitPrice, listing] = raw;
+  return { item, product, url, shop, price, pack, unitPrice, listing: listing === 1, seen, until };
+}
+
+function parseOfficial(raw: Official): OfficialRecord {
+  const [name, now, year, longRun, forecast, deal, pattern] = raw;
+  return { name, now, year, longRun, forecast, deal, pattern };
+}
+
+function parseSeries(raw: Series): SeriesRecord {
+  const [name, now, year, since, forecast, pattern] = raw;
+  return { name, now, year, since, forecast, pattern };
+}
+
+function parseStrongest(raw: readonly [string, string, string, string, string]): StrongestRecord {
+  const [name, low, high, gap, years] = raw;
+  return { name, low, high, gap, years };
+}
+
+function checkFor(item: string): GoodCheck | undefined {
+  const raw = GOOD_CHECKS[item];
+  if (!raw) return undefined;
+  const [label, mode] = raw;
+  return { label, mode };
+}
+
+function parseMoney(text: string): ParsedMoney | undefined {
+  const found = MONEY.exec(text);
+  if (!found) return undefined;
+  return { prefix: found[1] ?? "", lowText: found[2] ?? "", highText: found[3], rest: text.slice(found[0].length) };
 }
 
 // The notes that agents write for this page: product checks, products and advice. The build sets them before
@@ -91,8 +176,8 @@ interface Bucket {
   moves: (Move & { note?: Note })[];
   notes: string[];
   sets: GoodSet[];
-  official: Official[];
-  series: Series[];
+  official: OfficialRecord[];
+  series: SeriesRecord[];
 }
 
 function linked(text: string): string {
@@ -104,16 +189,11 @@ export function slug(name: string): string {
   return name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 }
 
-function seriesAt(name: string): number {
-  const found = PRICES.findIndex((item) => item.name === name);
-  if (found < 0) throw new Error(`life: no official series is named "${name}"`);
-  return found;
-}
-
-function seriesItem(name: string): PriceItem {
-  const item = PRICES[seriesAt(name)];
-  if (!item) throw new Error(`life: no official series is named "${name}"`);
-  return item;
+function findSeries(name: string): { index: number; item: PriceItem } {
+  const index = PRICES.findIndex((item) => item.name === name);
+  const item = PRICES[index];
+  if (index < 0 || !item) throw new Error(`life: no official series is named "${name}"`);
+  return { index, item };
 }
 
 function percent(text: string): number {
@@ -146,14 +226,14 @@ function itemId(name: string): string {
 }
 
 // The id of a product in the notes: its item and its name.
-function productId(shelf: Shelf): string {
-  return slug(`${shelf[0]} ${shelf[1]}`).slice(0, 80).replace(/-$/, "");
+function productId(shelf: ShelfItem): string {
+  return slug(`${shelf.item} ${shelf.product}`).slice(0, 80).replace(/-$/, "");
 }
 
-function verdictOf(shelf: Shelf, read: Note | undefined): Verdict {
+function verdictOf(shelf: ShelfItem, read: Note | undefined): Verdict {
   const verdict = read?.fields.verdict;
   if (verdict === "pass" || verdict === "fail" || verdict === "recorded") return verdict;
-  return GOOD_CHECKS[shelf[0]] ? "unknown" : "none";
+  return checkFor(shelf.item) ? "unknown" : "none";
 }
 
 function shortDate(date: string): string {
@@ -162,8 +242,8 @@ function shortDate(date: string): string {
 }
 
 // The unit that the rows of an item share, such as "/100 g" or " per month". Empty where they share none.
-function unitOf(rows: readonly Shelf[]): string {
-  const tails = rows.map((row) => buyOf(row, "").tail);
+function unitOf(rows: readonly ShelfItem[]): string {
+  const tails = rows.map((row) => buyOf(row).tail);
   const first = tails[0] ?? "";
   return tails.every((tail) => tail.toLowerCase() === first.toLowerCase()) ? first : "";
 }
@@ -184,58 +264,65 @@ const UNIT_SIZES: Record<string, { of: string; size: number }> = { "/kg": { of: 
 // Derives the unit price from price and pack when the item's unit is a matching weight or volume.
 function derivePer(price: string, pack: string, unit: string): string | undefined {
   const base = UNIT_SIZES[unit.trim().toLowerCase()];
-  const amount = amountOf(pack);
-  if (!base || !amount || amount.of !== base.of) return undefined;
-  return ((Number(price) / amount.size) * base.size).toFixed(2);
+  const parsed = amountOf(pack);
+  if (!base || !parsed || parsed.of !== base.of) return undefined;
+  return ((Number(price) / parsed.size) * base.size).toFixed(2);
 }
 
 // The shop rows of a set of goods, with the product notes applied. A note with the link of a row replaces
-// that row. Any other note adds a row to its item. The map gives the day a noted row was seen.
-// The note behind each noted shop row, for its offer end date.
-const noted = new WeakMap<Shelf, Note>();
-
-function applyProductNote(rows: Shelf[], seen: Map<Shelf, string>, category: LifeCategory, note: Note): void {
-  const same = category.shelf.filter((row) => itemId(row[0]) === note.id);
+// that row. Any other note adds a row to its item.
+function applyProductNote(rows: ShelfItem[], base: readonly ShelfItem[], note: Note): void {
+  const same = base.filter((row) => itemId(row.item) === note.id);
   const first = same[0];
   if (!first) return;
-  const { price = "", pack = "", per = "", shop = "", url = "", date = "", until = "" } = note.fields;
+  const { price = "", pack = "", per = "", shop = "", url = "", date = "", until } = note.fields;
+  const untilText = until ?? "";
   const unit = unitOf(same);
   const resolvedPer = unit === "" ? "" : (derivePer(price, pack, unit) ?? per);
   if (unit !== "" && resolvedPer === "") throw new Error(`notes/products.tsv: "${note.text}" needs the field per, its unit price for "${unit.trim()}"`);
-  const matches = (row: Shelf): boolean => row[0] === first[0] && row[2] === url;
+  const matches = (row: ShelfItem): boolean => row.item === first.item && row.url === url;
   const at = rows.findIndex(matches);
   if (at !== rows.findLastIndex(matches)) {
     throw new Error(`notes/products.tsv: item ${note.id} has multiple listings at ${url}. Update the specific listing in the base data.`);
   }
   // A refreshed product keeps its name, so the id of its check stays the same.
-  const name = rows[at]?.[1] ?? note.text;
-  const row: Shelf = [first[0], name, url, shop, `S$${price}${until === "" ? "" : ` (till ${shortDate(until)})`}`, pack, resolvedPer === "" ? "n/a" : `S$${resolvedPer}${unit}`, 0];
+  const product = rows[at]?.product ?? note.text;
+  const row: ShelfItem = {
+    item: first.item,
+    product,
+    url,
+    shop,
+    price: `S$${price}${untilText === "" ? "" : ` (till ${shortDate(untilText)})`}`,
+    pack,
+    unitPrice: resolvedPer === "" ? "n/a" : `S$${resolvedPer}${unit}`,
+    listing: false,
+    seen: date,
+    until: until ?? null,
+  };
   if (at < 0) rows.push(row);
   else rows[at] = row;
-  seen.set(row, date);
-  noted.set(row, note);
 }
 
-function shelfOf(category: LifeCategory, products: readonly Note[]): { rows: Shelf[]; seen: Map<Shelf, string> } {
-  const rows = [...category.shelf];
-  const seen = new Map<Shelf, string>();
-  for (const note of products) applyProductNote(rows, seen, category, note);
-  return { rows, seen };
+function shelfOf(category: LifeCategory, products: readonly Note[]): ShelfItem[] {
+  const base = category.shelf.map((raw) => parseShelf(raw));
+  const rows = [...base];
+  for (const note of products) applyProductNote(rows, base, note);
+  return rows;
 }
 
 // The figure a row is ranked on: its unit price where the row has one, and its price where it does not.
 // The tail is the unit, such as "/pc" or " per month". A plain price has no tail. The low and top figures keep
 // the digits of the source, so a summary reads the same as its rows.
-function buyOf(shelf: Shelf, seen: string): Buy {
-  const byUnit = /\d/.test(shelf[6]);
-  const main = byUnit ? shelf[6] : shelf[4];
-  const found = /^(?:(?:about|around|from)\s+)?S\$([\d,]+(?:\.\d+)?)(?:\s+to\s+S\$([\d,]+(?:\.\d+)?))?(.*)$/i.exec(main);
-  const low = found?.[1] ?? "";
-  const top = found?.[2] ?? low;
-  const tail = byUnit ? ((found?.[3] ?? "").split(";")[0] ?? "").replace(/\([^)]*\)/g, "").trimEnd() : "";
+function buyOf(shelf: ShelfItem): Buy {
+  const byUnit = /\d/.test(shelf.unitPrice);
+  const main = byUnit ? shelf.unitPrice : shelf.price;
+  const parsed = parseMoney(main);
+  const low = parsed?.lowText ?? "";
+  const top = parsed?.highText ?? low;
+  const tail = byUnit && parsed ? (parsed.rest.split(";")[0] ?? "").replace(/\([^)]*\)/g, "").trimEnd() : "";
   const id = productId(shelf);
   const read = notes.checks.find((note) => note.id === id);
-  return { shelf, main, value: found ? amount(low) : Number.NaN, high: found ? amount(top) : Number.NaN, low, top, tail, verdict: verdictOf(shelf, read), fact: read?.text ?? "", source: read?.fields.url ?? "", seen };
+  return { shelf, main, value: parsed ? amount(low) : Number.NaN, high: parsed ? amount(top) : Number.NaN, low, top, tail, verdict: verdictOf(shelf, read), fact: read?.text ?? "", source: read?.fields.url ?? "" };
 }
 
 function comparableBuys(buys: readonly Buy[]): boolean {
@@ -245,7 +332,7 @@ function comparableBuys(buys: readonly Buy[]): boolean {
 
 function finalizeGroup(group: Group, day: string): void {
   // Keep every dated observation, but never recommend a price after its final Singapore day.
-  group.eligible = group.buys.filter((buy) => (noted.get(buy.shelf)?.fields.until ?? day) >= day);
+  group.eligible = group.buys.filter((buy) => (buy.shelf.until ?? day) >= day);
   group.ranked = group.eligible.length > 0 && comparableBuys(group.eligible);
   const passing = group.eligible.filter((buy) => buy.verdict === "pass");
   if (group.ranked) group.eligible.sort((a, b) => a.value - b.value);
@@ -259,15 +346,14 @@ function finalizeGroup(group: Group, day: string): void {
 // products may not be equals. An item whose check no product shows has no pick either.
 function groupsOf(category: LifeCategory, day: string): Group[] {
   const groups: Group[] = [];
-  const { rows, seen } = shelfOf(category, notes.products);
-  for (const shelf of rows) {
-    let group = groups.find((g) => g.name === shelf[0]);
+  for (const shelf of shelfOf(category, notes.products)) {
+    let group = groups.find((g) => g.name === shelf.item);
     if (!group) {
-      const check = GOOD_CHECKS[shelf[0]];
-      group = { name: shelf[0], buys: [], eligible: [], ranked: false, check: check?.[0] ?? "", passes: check?.[1] === "pass", pick: undefined };
+      const check = checkFor(shelf.item);
+      group = { name: shelf.item, buys: [], eligible: [], ranked: false, check: check?.label ?? "", passes: check?.mode === "pass", pick: undefined };
       groups.push(group);
     }
-    group.buys.push(buyOf(shelf, seen.get(shelf) ?? ""));
+    group.buys.push(buyOf(shelf));
   }
   for (const group of groups) finalizeGroup(group, day);
   return groups;
@@ -283,8 +369,14 @@ function bucketOf(buckets: Bucket[], key: string, fallback: string): Bucket {
 function addCategoryToBuckets(buckets: Bucket[], category: LifeCategory, day: string): void {
   for (const move of [...category.moves, ...category.checks]) bucketOf(buckets, move.lead, category.spend).moves.push(move);
   bucketOf(buckets, "", category.spend).notes.push(...category.notes);
-  for (const row of category.official) bucketOf(buckets, row[0], category.spend).official.push(row);
-  for (const row of category.series) bucketOf(buckets, row[0], category.spend).series.push(row);
+  for (const raw of category.official) {
+    const row = parseOfficial(raw);
+    bucketOf(buckets, row.name, category.spend).official.push(row);
+  }
+  for (const raw of category.series) {
+    const row = parseSeries(raw);
+    bucketOf(buckets, row.name, category.spend).series.push(row);
+  }
   for (const group of groupsOf(category, day)) {
     const bucket = bucketOf(buckets, group.name, category.spend);
     let set = bucket.sets.find((s) => s.name === category.name);
@@ -299,9 +391,10 @@ function addCategoryToBuckets(buckets: Bucket[], category: LifeCategory, day: st
 function addAdviceNotesToBuckets(buckets: Bucket[]): void {
   // Advice from notes follows the advice of the post, highest points first.
   for (const note of [...notes.advice].sort((a, b) => b.points - a.points)) {
-    const lever = LEVERS.find(([key]) => key === note.fields.lever)?.[0];
+    const entry = LEVERS.find(([key]) => key === note.fields.lever);
     const bucket = buckets.find((b) => b.id === note.id);
-    if (!lever || !bucket) continue;
+    if (!entry || !bucket) continue;
+    const [lever] = entry;
     bucket.moves.push({ note, lever, lead: note.text, text: `${note.fields.why ?? ""} [Source](${note.fields.url ?? ""})`, worth: note.fields.worth ?? "" });
   }
 }
@@ -324,24 +417,24 @@ const DOT: Record<Verdict, string> = { pass: " life-pass", fail: " life-fail", r
 function factOf(buy: Buy): string {
   if (buy.verdict === "none") return "";
   if (buy.verdict === "unknown") return "check not shown on the page";
-  const source = buy.source !== "" && buy.source !== buy.shelf[2] ? ` (<a href="${escapeHtml(buy.source)}">source ↗</a>)` : "";
+  const source = buy.source !== "" && buy.source !== buy.shelf.url ? ` (<a href="${escapeHtml(buy.source)}">source ↗</a>)` : "";
   const lead = buy.verdict === "pass" ? "passes: " : buy.verdict === "fail" ? "fails: " : "";
   return `${lead}${escapeHtml(buy.fact)}${source}`;
 }
 
 function buyDetail(buy: Buy): string {
   const { shelf } = buy;
-  const pack = /^\d+$/.test(shelf[5]);
-  const covers = shelf[5] === "1" ? "" : pack ? `${shelf[5]} for ${shelf[4]}` : shelf[5];
-  const price = pack || buy.main.startsWith(shelf[4]) ? "" : shelf[4];
-  const parts = [shelf[3], covers, price, shelf[7] === 1 ? "listing" : "", buy.seen === "" ? "" : `read ${shortDate(buy.seen)}`].filter((part) => part !== "").map(escapeHtml);
+  const pack = /^\d+$/.test(shelf.pack);
+  const covers = shelf.pack === "1" ? "" : pack ? `${shelf.pack} for ${shelf.price}` : shelf.pack;
+  const price = pack || buy.main.startsWith(shelf.price) ? "" : shelf.price;
+  const parts = [shelf.shop, covers, price, shelf.listing ? "listing" : "", shelf.seen === "" ? "" : `read ${shortDate(shelf.seen)}`].filter((part) => part !== "").map(escapeHtml);
   return [...parts, factOf(buy)].filter((part) => part !== "").join(" · ");
 }
 
 // A row with the item as its name stands alone. A row inside an opened item starts with the product.
 function buyRow(buy: Buy, label: string, picked: boolean): string {
   const { shelf } = buy;
-  const link = `<a href="${escapeHtml(shelf[2])}">${escapeHtml(shelf[1])} ↗</a>`;
+  const link = `<a href="${escapeHtml(shelf.url)}">${escapeHtml(shelf.product)} ↗</a>`;
   const name = label === "" ? `<b>${link}</b>` : `<b>${escapeHtml(label)}</b><small>${link}</small>`;
   const wide = buy.main.length > WIDE_PRICE;
   const price = wide ? `<span>${escapeHtml(buy.main)}</span>` : `<span class="life-end">${escapeHtml(buy.main)}${picked ? "<small>the pick</small>" : ""}</span>`;
@@ -358,7 +451,7 @@ function track(group: Group, top: number): string {
 
 function shopList(group: Group): string {
   const shops: string[] = [];
-  for (const buy of group.buys) if (!shops.includes(buy.shelf[3])) shops.push(buy.shelf[3]);
+  for (const buy of group.buys) if (!shops.includes(buy.shelf.shop)) shops.push(buy.shelf.shop);
   const more = shops.length > SHOPS_SHOWN ? ` and ${shops.length - SHOPS_SHOWN} more` : "";
   return `${shops.slice(0, SHOPS_SHOWN).join(", ")}${more}`;
 }
@@ -426,10 +519,10 @@ function monthAt(text: string): number {
 
 // A month pattern as advice: buy in the cheapest month. Its twelve cells show each month against the level of
 // the year: blue below, orange above, deeper for more, up to 8% either way. A ring marks the two months.
-function calendarRow(row: readonly [string, string, string, string, string]): string {
-  const item = seriesItem(row[0]);
-  const low = monthAt(row[1]);
-  const high = monthAt(row[2]);
+function calendarRow(row: StrongestRecord): string {
+  const { item } = findSeries(row.name);
+  const low = monthAt(row.low);
+  const high = monthAt(row.high);
   let cells = "";
   for (let month = 0; month < 12; month++) {
     const value = item.season[month] ?? 0;
@@ -437,9 +530,9 @@ function calendarRow(row: readonly [string, string, string, string, string]): st
     const kind = `${month === low || month === high ? " life-edge" : ""}${depth > CELL_DEEP ? " life-deep" : ""}`;
     cells += `<i class="${value < 0 ? "life-down" : "life-up"}${kind}" data-css="--d:${depth.toFixed(2)}">${LETTERS[month] ?? ""}</i>`;
   }
-  const good = packOf(row[0]).good.toLowerCase().replace("spanish", "Spanish");
-  const move: Move = { lever: "when", lead: `Buy ${good} in ${row[1]}, not ${row[2]}`, text: `The gap between the two months is ${row[3]}. The pattern held in ${row[4]} years.`, worth: `gap ${row[3]}` };
-  return moveRow(move, `<span class="life-cells" role="img" aria-label="Cheapest in ${row[1]}, dearest in ${row[2]}">${cells}</span>`);
+  const good = packOf(row.name).good.toLowerCase().replace("spanish", "Spanish");
+  const move: Move = { lever: "when", lead: `Buy ${good} in ${row.low}, not ${row.high}`, text: `The gap between the two months is ${row.gap}. The pattern held in ${row.years} years.`, worth: `gap ${row.gap}` };
+  return moveRow(move, `<span class="life-cells" role="img" aria-label="Cheapest in ${row.low}, dearest in ${row.high}">${cells}</span>`);
 }
 
 function sparkY(value: number): number {
@@ -494,41 +587,42 @@ function monthBars(item: PriceItem, pattern: string): string {
 }
 
 // A price row opens to its full chart. The script draws the chart when the row first opens.
-function priceRow(name: string, visual: string, end: string, sub: string, kind: string): string {
+function priceRow(name: string, seriesIndex: number, visual: string, end: string, sub: string, kind: string): string {
   const summary = `<summary class="life-row life-series${visual === "" ? " life-plain" : ""}"><b>${escapeHtml(packOf(name).good)}${chevron()}</b>${visual}${end}<small>${escapeHtml(sub)}</small></summary>`;
-  return `<li><details class="life-item life-price ${kind}" data-s="${seriesAt(name)}">${summary}<div class="life-chart"><p class="life-note">The chart of this price since 2015 loads here.</p></div></details></li>`;
+  return `<li><details class="life-item life-price ${kind}" data-s="${seriesIndex}">${summary}<div class="life-chart"><p class="life-note">The chart of this price since 2015 loads here.</p></div></details></li>`;
 }
 
 function rangeOf(forecast: string): string {
   return /\((.+)\)/.exec(forecast)?.[1] ?? "";
 }
 
-function officialRow(row: Official): string {
-  const [name, now, year, , forecast, deal, pattern] = row;
-  const steady = pattern.includes(" low");
-  const gap = Number(/\((\d+)%\)/.exec(pattern)?.[1] ?? 0);
-  const sub = [packOf(name).pack, `${year} in a year`, `forecast ${rangeOf(forecast)}`, steady ? pattern : ""].filter((part) => part !== "").join(" · ");
-  const end = `<span class="life-end">${escapeHtml(now)}${deal === "" ? "" : `<small>deal at ${escapeHtml(deal)}</small>`}</span>`;
-  return priceRow(name, steady && gap >= BAR_GAP ? monthBars(seriesItem(name), pattern) : "", end, sub, "life-average");
+function officialRow(row: OfficialRecord): string {
+  const { index, item } = findSeries(row.name);
+  const steady = row.pattern.includes(" low");
+  const gap = Number(/\((\d+)%\)/.exec(row.pattern)?.[1] ?? 0);
+  const sub = [packOf(row.name).pack, `${row.year} in a year`, `forecast ${rangeOf(row.forecast)}`, steady ? row.pattern : ""].filter((part) => part !== "").join(" · ");
+  const end = `<span class="life-end">${escapeHtml(row.now)}${row.deal === "" ? "" : `<small>deal at ${escapeHtml(row.deal)}</small>`}</span>`;
+  return priceRow(row.name, index, steady && gap >= BAR_GAP ? monthBars(item, row.pattern) : "", end, sub, "life-average");
 }
 
-function outlook(series: Series): string {
-  const now = Number.parseFloat(series[1]);
-  const range = /\(([\d.]+) to ([\d.]+)\)/.exec(series[4]);
+function outlook(series: SeriesRecord): string {
+  const now = Number.parseFloat(series.now);
+  const range = /\(([\d.]+) to ([\d.]+)\)/.exec(series.forecast);
   if (!range) return "";
   return `forecast ${signed((Number(range[1]) / now - 1) * 100)} to ${signed((Number(range[2]) / now - 1) * 100)}`;
 }
 
-function seriesRow(series: Series): string {
-  const since = series[3] === "n/a" ? "began in 2024" : `${series[3]} since 2015`;
-  const pattern = series[5].includes(" low") ? series[5] : "";
+function seriesRow(series: SeriesRecord): string {
+  const { index, item } = findSeries(series.name);
+  const since = series.since === "n/a" ? "began in 2024" : `${series.since} since 2015`;
+  const pattern = series.pattern.includes(" low") ? series.pattern : "";
   const sub = [since, outlook(series), pattern].filter((part) => part !== "").join(" · ");
-  const end = `<span class="life-end">${escapeHtml(series[2])}<small>in a year</small></span>`;
-  return priceRow(series[0], spark(seriesItem(series[0])), end, sub, "life-index");
+  const end = `<span class="life-end">${escapeHtml(series.year)}<small>in a year</small></span>`;
+  return priceRow(series.name, index, spark(item), end, sub, "life-index");
 }
 
-function byRise(a: Series, b: Series): number {
-  return percent(b[2]) - percent(a[2]);
+function byRise(a: SeriesRecord, b: SeriesRecord): number {
+  return percent(b.year) - percent(a.year);
 }
 
 const SHOP_KEY = `<p class="life-key"><span><i class="life-pass"></i>passes the check</span><span><i class="life-hollow"></i>check not shown</span><span><i class="life-fail"></i>fails</span><span><i></i>no check for this item</span><span><i class="life-ring"></i>the pick</span></p>`;
@@ -541,7 +635,7 @@ function part(heading: string, id: string, key: string, rows: string, after: str
 function leverParts(bucket: Bucket): string {
   let out = "";
   LEVERS.forEach(([lever, name], index) => {
-    const calendar = lever === "when" && bucket.name === CALENDAR_HOME ? STRONGEST.map(calendarRow).join("") : "";
+    const calendar = lever === "when" && bucket.name === CALENDAR_HOME ? STRONGEST.map((raw) => calendarRow(parseStrongest(raw))).join("") : "";
     const rows = bucket.moves.filter((move) => move.lever === lever).map((move) => moveRow(move, "")).join("") + calendar;
     out += part(`<i class="life-step">${index + 1}</i>${escapeHtml(name)}`, "", "", rows, rows === "" ? `<p class="life-note">None found.</p>` : "");
   });
@@ -593,13 +687,14 @@ function registerCategoryIds(
   checked: Map<string, "pass" | "record">,
   advice: Map<string, Set<string>>,
 ): void {
-  for (const row of category.shelf) {
-    const id = itemId(row[0]);
-    if ((items.get(id) ?? row[0]) !== row[0]) throw new Error(`life: the items "${items.get(id)}" and "${row[0]}" share the id ${id}`);
-    items.set(id, row[0]);
+  for (const raw of category.shelf) {
+    const row = parseShelf(raw);
+    const id = itemId(row.item);
+    if ((items.get(id) ?? row.item) !== row.item) throw new Error(`life: the items "${items.get(id)}" and "${row.item}" share the id ${id}`);
+    items.set(id, row.item);
   }
-  for (const row of shelfOf(category, products).rows) {
-    const answer = GOOD_CHECKS[row[0]]?.[1];
+  for (const row of shelfOf(category, products)) {
+    const answer = checkFor(row.item)?.mode;
     if (!answer) continue;
     const id = productId(row);
     if (checked.has(id)) throw new Error(`life: two products share the id ${id}`);
@@ -630,25 +725,23 @@ const BASE_READ = "2026-11";
 const BASE_MOVED = "2026-11-11";
 // The spending shares are from the Household Expenditure Survey 2023.
 const SHARE_YEAR = "2023";
-const MONEY = /^(about\s+|around\s+|from\s+)?S\$([\d,]+(?:\.\d+)?)(?:\s+to\s+S\$([\d,]+(?:\.\d+)?))?/i;
 
 // The low and high of a price as written, such as "About S$2.90 to S$3.50". "From S$5" has no high. Anything
 // that does not start with one price or one range, such as a multi-buy, gives no number.
 function money(text: string): [number | null, number | null] {
-  const found = MONEY.exec(text.trim());
-  if (!found) return [null, null];
-  const rest = text.trim().slice(found[0].length);
-  if (/S\$|[;+]|\bfee\b|GST|\boff\b/i.test(rest)) return [null, null];
-  const low = Number((found[2] ?? "").replaceAll(",", ""));
-  if (found[3]) return [low, Number(found[3].replaceAll(",", ""))];
-  return [low, /^from/i.test(found[1] ?? "") ? null : low];
+  const parsed = parseMoney(text.trim());
+  if (!parsed) return [null, null];
+  if (/S\$|[;+]|\bfee\b|GST|\boff\b/i.test(parsed.rest)) return [null, null];
+  const low = amount(parsed.lowText);
+  if (parsed.highText) return [low, amount(parsed.highText)];
+  return [low, /^from/i.test(parsed.prefix) ? null : low];
 }
 
 // What a unit price is per, as its display string gives it: "/kg", "/100 ml", " per month".
 function perOf(text: string): string | null {
-  const found = MONEY.exec(text.trim());
-  if (!found) return null;
-  const tail = text.trim().slice(found[0].length).split(/[;(]/)[0]?.trim() ?? "";
+  const parsed = parseMoney(text.trim());
+  if (!parsed) return null;
+  const tail = parsed.rest.split(/[;(]/)[0]?.trim() ?? "";
   return tail === "" ? null : tail;
 }
 
@@ -656,9 +749,9 @@ function literal(text: string): string {
   return JSON.stringify(text).slice(1, -1);
 }
 
-function shelfDay(buy: Buy): string {
-  if (buy.seen !== "") return buy.seen;
-  const day = lineDay(DATA_FILE, [`"${literal(buy.shelf[2])}"`, literal(buy.shelf[1])]);
+function shelfDay(shelf: ShelfItem): string {
+  if (shelf.seen !== "") return shelf.seen;
+  const day = lineDay(DATA_FILE, [`"${literal(shelf.url)}"`, literal(shelf.product)]);
   return day <= BASE_MOVED ? BASE_READ : day;
 }
 
@@ -666,47 +759,46 @@ function newest(a: string, b: string): string {
   return a.localeCompare(b) >= 0 ? a : b;
 }
 
-function eachBucketGroup(): { bucket: Bucket; group: Group }[] {
-  const entries: { bucket: Bucket; group: Group }[] = [];
-  for (const bucket of bucketsOf()) {
-    for (const set of bucket.sets) {
-      for (const group of set.groups) entries.push({ bucket, group });
-    }
-  }
-  return entries;
-}
-
 function productRow(bucketName: string, group: Group, unit: string, buy: Buy): Row {
   const { shelf } = buy;
-  const [low, high] = money(shelf[4]);
-  const [perLow, perHigh] = money(shelf[6]);
-  return { id: itemId(group.name), item: group.name, group: bucketName, unit, product: shelf[1], shop: shelf[3], price: shelf[4], pack: shelf[5], unit_price: shelf[6], url: shelf[2], price_low_sgd: low, price_high_sgd: high, unit_price_low_sgd: perLow, unit_price_high_sgd: perHigh, as_of: shelfDay(buy), pick: buy === group.pick, listing: shelf[7] === 1, unit_price_per: perLow === null ? null : perOf(shelf[6]), until: noted.get(shelf)?.fields.until ?? null };
+  const [low, high] = money(shelf.price);
+  const [perLow, perHigh] = money(shelf.unitPrice);
+  return { id: itemId(group.name), item: group.name, group: bucketName, unit, product: shelf.product, shop: shelf.shop, price: shelf.price, pack: shelf.pack, unit_price: shelf.unitPrice, url: shelf.url, price_low_sgd: low, price_high_sgd: high, unit_price_low_sgd: perLow, unit_price_high_sgd: perHigh, as_of: shelfDay(shelf), pick: buy === group.pick, listing: shelf.listing, unit_price_per: perLow === null ? null : perOf(shelf.unitPrice), until: shelf.until };
 }
 
 // Every product on the page, under the id of its item. The display columns stay as they were; the numbers
 // beside them are read from the same strings, and stay empty where the string holds no single price or range.
 export function productRows(): Row[] {
   const rows: Row[] = [];
-  for (const { bucket, group } of eachBucketGroup()) {
-    const unit = unitOf(group.buys.map((buy) => buy.shelf)).trim();
-    for (const buy of group.buys) rows.push(productRow(bucket.name, group, unit, buy));
+  for (const bucket of bucketsOf()) {
+    for (const set of bucket.sets) {
+      for (const group of set.groups) {
+        const unit = unitOf(group.buys.map((buy) => buy.shelf)).trim();
+        for (const buy of group.buys) rows.push(productRow(bucket.name, group, unit, buy));
+      }
+    }
   }
   return rows;
 }
 
 function checkRow(group: Group, buy: Buy): Row {
-  const read = notes.checks.find((note) => note.id === productId(buy.shelf));
+  const { shelf } = buy;
+  const read = notes.checks.find((note) => note.id === productId(shelf));
   const verdict = buy.verdict === "pass" || buy.verdict === "fail" || buy.verdict === "recorded" ? buy.verdict : null;
-  const listed = shelfDay(buy);
-  return { id: productId(buy.shelf), item: group.name, product: buy.shelf[1], shop: buy.shelf[3], url: buy.shelf[2], check: group.check, answer: group.passes ? "pass or fail" : "recorded", now: buy.verdict === "unknown" ? "" : `${buy.verdict}: ${buy.fact}`, verdict, fact: read ? read.text : null, as_of: read ? newest(listed, read.fields.date ?? "") : listed, source: read?.fields.url ?? buy.shelf[2], verdict_as_of: read?.fields.date ?? null };
+  const listed = shelfDay(shelf);
+  return { id: productId(shelf), item: group.name, product: shelf.product, shop: shelf.shop, url: shelf.url, check: group.check, answer: group.passes ? "pass or fail" : "recorded", now: buy.verdict === "unknown" ? "" : `${buy.verdict}: ${buy.fact}`, verdict, fact: read ? read.text : null, as_of: read ? newest(listed, read.fields.date ?? "") : listed, source: read?.fields.url ?? shelf.url, verdict_as_of: read?.fields.date ?? null };
 }
 
 // Every product of an item that has a quality check, with what a page showed, if anyone has read one.
 export function checkRows(): Row[] {
   const rows: Row[] = [];
-  for (const { group } of eachBucketGroup()) {
-    if (group.check === "") continue;
-    for (const buy of group.buys) rows.push(checkRow(group, buy));
+  for (const bucket of bucketsOf()) {
+    for (const set of bucket.sets) {
+      for (const group of set.groups) {
+        if (group.check === "") continue;
+        for (const buy of group.buys) rows.push(checkRow(group, buy));
+      }
+    }
   }
   return rows;
 }
@@ -765,8 +857,8 @@ function bucketText(bucket: Bucket, api: string): string[] {
     lines.push(...table(["Month", "Usually cheapest", "Usually dearest"], MONTH_TABLE));
   }
   for (const note of bucket.notes) lines.push("", marked(note));
-  lines.push(...table(["Item", "Sep 2026", "1 year", "Long run a year", "Sep 2027 forecast", "Good deal at", "Month pattern"], bucket.official));
-  lines.push(...table(["Official series", "Index, Sep 2026", "1 year", "Since Sep 2015", "Sep 2027 forecast", "Month pattern"], bucket.series));
+  lines.push(...table(["Item", "Sep 2026", "1 year", "Long run a year", "Sep 2027 forecast", "Good deal at", "Month pattern"], bucket.official.map((row) => [row.name, row.now, row.year, row.longRun, row.forecast, row.deal, row.pattern])));
+  lines.push(...table(["Official series", "Index, Sep 2026", "1 year", "Since Sep 2015", "Sep 2027 forecast", "Month pattern"], bucket.series.map((row) => [row.name, row.now, row.year, row.since, row.forecast, row.pattern])));
   return lines;
 }
 
