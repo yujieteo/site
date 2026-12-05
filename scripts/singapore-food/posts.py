@@ -62,11 +62,86 @@ def seen(path) -> set[str]:
         return {json.loads(line)["url"] for line in f if line.strip()}
 
 
+def _fetch_api_page(name: str, url: str, page: int) -> tuple[str, list | None]:
+    """Fetch one WordPress API page, retrying once after 20 s on transient non-200 errors.
+    Returns ('done', None) on HTTP 400 / empty, ('skip', None) on repeated failure, or ('ok', rows)."""
+    code, body = get(url)
+    if code == 400:  # past the last page
+        return "done", None
+    if code != 200:
+        print(
+            f"  {name} page {page}: HTTP {code}; waiting",
+            file=sys.stderr,
+            flush=True,
+        )
+        time.sleep(20)
+        code, body = get(url)
+        if code != 200:
+            print(
+                f"  {name} page {page}: HTTP {code} again; skipped",
+                file=sys.stderr,
+                flush=True,
+            )
+            return "skip", None
+    rows = json.loads(body)
+    return ("ok", rows) if rows else ("done", None)
+
+
+def _write_api_rows(f, rows: list, have: set[str], titles_only: bool) -> None:
+    for r in rows:
+        if r["link"] in have:
+            continue
+        have.add(r["link"])
+        f.write(
+            json.dumps(
+                {
+                    "id": r["id"],
+                    "url": r["link"],
+                    "date": r["date"][:10],
+                    "modified": r["modified"][:10],
+                    "title": unescape(re.sub(r"<[^>]+>", "", r["title"]["rendered"])),
+                    "html": "" if titles_only else r["content"]["rendered"],
+                }
+            )
+            + "\n"
+        )
+    f.flush()
+
+
+def _fetch_api_batch(
+    name: str,
+    batch: list[int] | None,
+    fields: str,
+    per_page: int,
+    titles_only: bool,
+    have: set[str],
+    f,
+) -> None:
+    page = 1
+    include = "" if batch is None else "&include=" + ",".join(str(i) for i in batch)
+    while page <= 2000:
+        url = f"{API[name]}?per_page={per_page}&page={page}&orderby=id&order=asc&_fields={fields}{include}"
+        status, rows = _fetch_api_page(name, url, page)
+        if status == "done":
+            return
+        if status == "skip":
+            page += 1
+            continue
+        _write_api_rows(f, rows, have, titles_only)
+        if page % 20 == 0:
+            print(f"  {name}: page {page}, {len(have)} articles", flush=True)
+        if len(rows) < per_page or batch is not None:
+            return
+        page += 1
+        time.sleep(1.05)
+
+
 def from_api(name: str, titles_only: bool, only: set[int] | None = None) -> None:
     out = CACHE / "posts" / (f"{name}.titles.jsonl" if titles_only else f"{name}.jsonl")
     out.parent.mkdir(parents=True, exist_ok=True)
     have = seen(out)
     fields = "id,link,date,modified,title" + ("" if titles_only else ",content")
+    per_page = 100 if titles_only else PER
     batches = (
         [None]
         if only is None
@@ -74,61 +149,7 @@ def from_api(name: str, titles_only: bool, only: set[int] | None = None) -> None
     )
     with out.open("a") as f:
         for batch in batches:
-            page = 1
-            while True:
-                url = f"{API[name]}?per_page={100 if titles_only else PER}&page={page}&orderby=id&order=asc&_fields={fields}"
-                if batch is not None:
-                    url += "&include=" + ",".join(str(i) for i in batch)
-                code, body = get(url)
-                if code == 400:  # past the last page
-                    break
-                if code != 200:
-                    print(
-                        f"  {name} page {page}: HTTP {code}; waiting",
-                        file=sys.stderr,
-                        flush=True,
-                    )
-                    time.sleep(20)
-                    code, body = get(url)
-                    if code != 200:
-                        print(
-                            f"  {name} page {page}: HTTP {code} again; skipped",
-                            file=sys.stderr,
-                            flush=True,
-                        )
-                        page += 1
-                        if page > 2000:
-                            break
-                        continue
-                rows = json.loads(body)
-                if not rows:
-                    break
-                for r in rows:
-                    if r["link"] in have:
-                        continue
-                    have.add(r["link"])
-                    f.write(
-                        json.dumps(
-                            {
-                                "id": r["id"],
-                                "url": r["link"],
-                                "date": r["date"][:10],
-                                "modified": r["modified"][:10],
-                                "title": unescape(
-                                    re.sub(r"<[^>]+>", "", r["title"]["rendered"])
-                                ),
-                                "html": "" if titles_only else r["content"]["rendered"],
-                            }
-                        )
-                        + "\n"
-                    )
-                f.flush()
-                if page % 20 == 0:
-                    print(f"  {name}: page {page}, {len(have)} articles", flush=True)
-                if len(rows) < (100 if titles_only else PER) or batch is not None:
-                    break
-                page += 1
-                time.sleep(1.05)
+            _fetch_api_batch(name, batch, fields, per_page, titles_only, have, f)
             time.sleep(1.05)
     print(f"{name}: {len(have)} articles in {out.name}", flush=True)
 
