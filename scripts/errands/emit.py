@@ -1,11 +1,19 @@
 """Write the page's data files: data/index.json, data/<town>.json, geo/<town>.json.
 Usage: emit.py [OUTDIR]   (default: static/public/singapore-errands)"""
 
-import json, re, sys, csv, collections, statistics, difflib
+import collections
+import csv
+import difflib
+import json
+import re
+import statistics
+import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import build, geo, paths
+import build
+import geo
+import paths
 
 B36 = "0123456789abcdefghijklmnopqrstuvwxyz"
 
@@ -30,7 +38,8 @@ def dump(path, obj):
 
 def mas_match(rows):
     """Mark money changers that match the MAS list of licensed money changers (name and place)."""
-    g = json.load(open(paths.cache() / "moneychangers.geojson"))["features"]
+    with open(paths.cache() / "moneychangers.geojson") as f:
+        g = json.load(f)["features"]
     mas = [
         dict(
             name=f["properties"]["NAME"],
@@ -39,11 +48,14 @@ def mas_match(rows):
         )
         for f in g
     ]
-    norm = lambda s: re.sub(
-        r"\b(pte|ltd|llp|money ?changer|trading|enterprise|exchange|the)\b|[^a-z0-9 ]",
-        " ",
-        s.lower(),
-    ).split()
+
+    def norm(s):
+        return re.sub(
+            r"\b(pte|ltd|llp|money ?changer|trading|enterprise|exchange|the)\b|[^a-z0-9 ]",
+            " ",
+            s.lower(),
+        ).split()
+
     n = 0
     for p in rows:
         if "money" not in p["entries"]:
@@ -78,25 +90,24 @@ def order(ps, sid):
     )
 
 
-def main(out):
-    out = Path(out)
-    rows, towns, prior, Q = build.build(report=False)
-    licensed, mas_n = mas_match(rows)
-    rows.sort(key=lambda p: p["fid"])
-    for i, p in enumerate(rows):
-        p["id"] = b36(i)
+def _load_advice():
     advice = collections.defaultdict(list)
-    for r in csv.DictReader(open(paths.ADVICE), delimiter="\t"):
-        for c in (
-            ["money", "pawn"]
-            if r["cat"] == "money"
-            and "pawn" in r["remark"].lower()
-            and "money changer" not in r["remark"].lower()
-            else [r["cat"]]
-        ):
-            advice[c].append([r["remark"], r["source"] or ""])
+    with open(paths.ADVICE) as f:
+        for r in csv.DictReader(f, delimiter="\t"):
+            low = r["remark"].lower()
+            cats = (
+                ["money", "pawn"]
+                if r["cat"] == "money" and "pawn" in low and "money changer" not in low
+                else [r["cat"]]
+            )
+            for c in cats:
+                advice[c].append([r["remark"], r["source"] or ""])
     advice["pawn"] = [a for a in advice["pawn"] if "pawn" in a[0].lower()]
     advice["money"] = [a for a in advice["money"] if "money changer" in a[0].lower()]
+    return advice
+
+
+def _index_town_metadata(towns, rows):
     rings = collections.defaultdict(list)
     areas = collections.defaultdict(list)
     for t in towns:
@@ -113,87 +124,95 @@ def main(out):
         )
         for t, ps in by_town.items()
     }
-    G = geo.load()
+    return rings, areas, by_town, centre
 
-    def shop(p, sids, away=None):
-        rem = []
-        sv = {}
-        for sid in sids:
-            e = p["entries"][sid]
-            idx = []
-            for r in e["remarks"]:
-                if r not in rem:
-                    rem.append(r)
-                idx.append(rem.index(r))
-            sv[sid] = idx
-        d = dict(
-            id=p["id"],
-            n=p["name"],
-            a=p["addr"] or "",
-            y=round(p["lat"], 5),
-            x=round(p["lon"], 5),
-            g=p["gcat"] or "",
-            pid=p["pid"] or "",
-            rem=rem,
-            sv=sv,
-        )
-        if p["phone"]:
-            d["p"] = p["phone"]
-        if p["hours"]:
-            d["h"] = p["hours"]
-        if p["rating"] is not None:
-            d["r"] = p["rating"]
-            d["c"] = p["count"]
-        if away:
-            d["t"] = away
-        return d
 
-    index_towns = []
-    for t in sorted(by_town):
-        ps = by_town[t]
-        lists = {}
-        away = {}
-        extra = {}
-        cy, cx = centre[t]
-        for s in build.SV:
-            sid = s["id"]
-            local = order([p for p in ps if sid in p["entries"]], sid)
-            if local:
-                lists[sid] = [p["id"] for p in local]
-            good = sum(1 for p in local if tier(p, sid) == 0)
-            if good < 3:
-                cand = [
-                    p
-                    for p in rows
-                    if p["town"] != t and sid in p["entries"] and tier(p, sid) == 0
-                ]
-                here = dict(lat=cy, lon=cx)
-                cand = sorted(cand, key=lambda p: build.metres(p, here))[: 3 - good]
-                cand = [p for p in cand if build.metres(p, here) < 7000]
-                if cand:
-                    away[sid] = [p["id"] for p in cand]
-                    for p in cand:
-                        extra.setdefault(p["id"], (p, set()))[1].add(sid)
-        shops = [
-            shop(p, [s["id"] for s in build.SV if s["id"] in p["entries"]]) for p in ps
-        ]
-        shops += [shop(p, sorted(sids), away=p["town"]) for p, sids in extra.values()]
-        dump(
-            out / "data" / f"{slug(t)}.json",
-            dict(town=t, shops=shops, lists=lists, away=away),
-        )
-        dump(out / "geo" / f"{slug(t)}.json", geo.for_town(G, rings[t]))
-        index_towns.append(
-            dict(
-                slug=slug(t),
-                name=t,
-                areas=sorted(a for a in areas[t] if a != t),
-                shops=len(ps),
-                phones=sum(1 for p in ps if p["phone"]),
-                c=[round(cy, 4), round(cx, 4)],
-                per={sid: len(v) for sid, v in lists.items()},
-            )
-        )
+def _serialize_shop(p, sids, away=None):
+    rem = []
+    sv = {}
+    for sid in sids:
+        idx = []
+        for r in p["entries"][sid]["remarks"]:
+            if r not in rem:
+                rem.append(r)
+            idx.append(rem.index(r))
+        sv[sid] = idx
+    d = dict(
+        id=p["id"],
+        n=p["name"],
+        a=p["addr"] or "",
+        y=round(p["lat"], 5),
+        x=round(p["lon"], 5),
+        g=p["gcat"] or "",
+        pid=p["pid"] or "",
+        rem=rem,
+        sv=sv,
+    )
+    if p["phone"]:
+        d["p"] = p["phone"]
+    if p["hours"]:
+        d["h"] = p["hours"]
+    if p["rating"] is not None:
+        d["r"] = p["rating"]
+        d["c"] = p["count"]
+    if away:
+        d["t"] = away
+    return d
+
+
+def _away_candidates(rows, town, sid, here, limit):
+    cand = [
+        p
+        for p in rows
+        if p["town"] != town and sid in p["entries"] and tier(p, sid) == 0
+    ]
+    nearest = sorted(cand, key=lambda p: build.metres(p, here))[:limit]
+    return [p for p in nearest if build.metres(p, here) < 7000]
+
+
+def _emit_town(out, town, ps, rows, centre, town_rings, town_areas, geo_data):
+    lists = {}
+    away = {}
+    extra = {}
+    cy, cx = centre
+    here = dict(lat=cy, lon=cx)
+    for s in build.SV:
+        sid = s["id"]
+        local = order([p for p in ps if sid in p["entries"]], sid)
+        if local:
+            lists[sid] = [p["id"] for p in local]
+        good = sum(1 for p in local if tier(p, sid) == 0)
+        if good >= 3:
+            continue
+        cand = _away_candidates(rows, town, sid, here, 3 - good)
+        if cand:
+            away[sid] = [p["id"] for p in cand]
+            for p in cand:
+                extra.setdefault(p["id"], (p, set()))[1].add(sid)
+    shops = [
+        _serialize_shop(p, [s["id"] for s in build.SV if s["id"] in p["entries"]])
+        for p in ps
+    ]
+    shops += [
+        _serialize_shop(p, sorted(sids), away=p["town"]) for p, sids in extra.values()
+    ]
+    dump(
+        out / "data" / f"{slug(town)}.json",
+        dict(town=town, shops=shops, lists=lists, away=away),
+    )
+    dump(out / "geo" / f"{slug(town)}.json", geo.for_town(geo_data, town_rings))
+    return dict(
+        slug=slug(town),
+        name=town,
+        areas=sorted(a for a in town_areas if a != town),
+        shops=len(ps),
+        phones=sum(1 for p in ps if p["phone"]),
+        c=[round(cy, 4), round(cx, 4)],
+        per={sid: len(v) for sid, v in lists.items()},
+    )
+
+
+def _build_services(rows, prior, advice):
     services = []
     for s in build.SV:
         r = [p for p in rows if s["id"] in p["entries"]]
@@ -214,14 +233,18 @@ def main(out):
                 else 0,
             )
         )
-    times = sorted(r["at"] for r in Q.values())
-    stats = dict(
+    return services
+
+
+def _build_stats(rows, town_count, queries, licensed, mas_n):
+    times = sorted(r["at"] for r in queries.values())
+    return dict(
         shops=len(rows),
         phones=sum(1 for p in rows if p["phone"]),
         rated=sum(1 for p in rows if p["rating"] is not None),
-        towns=len(index_towns),
-        searches=len(Q),
-        failed=sum(1 for r in Q.values() if r.get("fail")),
+        towns=town_count,
+        searches=len(queries),
+        failed=sum(1 for r in queries.values() if r.get("fail")),
         first=times[0] if times else "",
         last=times[-1] if times else "",
         warned=sum(1 for p in rows if any(e["warn"] for e in p["entries"].values())),
@@ -229,6 +252,24 @@ def main(out):
         mas_matched=licensed,
         mas_list=mas_n,
     )
+
+
+def main(out):
+    out = Path(out)
+    rows, towns, prior, Q = build.build(report=False)
+    licensed, mas_n = mas_match(rows)
+    rows.sort(key=lambda p: p["fid"])
+    for i, p in enumerate(rows):
+        p["id"] = b36(i)
+    advice = _load_advice()
+    rings, areas, by_town, centre = _index_town_metadata(towns, rows)
+    G = geo.load()
+    index_towns = [
+        _emit_town(out, t, by_town[t], rows, centre[t], rings[t], areas[t], G)
+        for t in sorted(by_town)
+    ]
+    services = _build_services(rows, prior, advice)
+    stats = _build_stats(rows, len(index_towns), Q, licensed, mas_n)
     dump(
         out / "data" / "index.json",
         dict(checked="29 Nov 2026", stats=stats, services=services, towns=index_towns),
