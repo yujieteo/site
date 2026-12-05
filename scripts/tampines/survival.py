@@ -343,13 +343,6 @@ def _osm_address_fallback(lat, lon):
     return None
 
 
-def _same_coords_fallback(coord_key, memo):
-    for k2, v2 in memo.items():
-        if k2[1:] == coord_key and v2[1] is not None and v2[2] == "onemap:place":
-            return v2[0], v2[1], f"same-coordinates-as:{k2[0]}"
-    return None
-
-
 def _resolve_postal(place, lat, lon, coord_key, memo):
     hit = nearest_onemap(place, lat, lon, 150)
     if hit is not None:
@@ -357,9 +350,9 @@ def _resolve_postal(place, lat, lon, coord_key, memo):
     osm_hit = _osm_address_fallback(lat, lon)
     if osm_hit is not None:
         return osm_hit
-    same_hit = _same_coords_fallback(coord_key, memo)
-    if same_hit is not None:
-        return same_hit
+    for k2, v2 in memo.items():
+        if k2[1:] == coord_key and v2[1] is not None and v2[2] == "onemap:place":
+            return v2[0], v2[1], f"same-coordinates-as:{k2[0]}"
     return place, None, "onemap:place"
 
 

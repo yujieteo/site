@@ -3,12 +3,14 @@ Usage: emit.py [OUTDIR]   (default: static/public/singapore-errands)"""
 
 import collections
 import csv
+from dataclasses import dataclass
 import difflib
 import json
+from pathlib import Path
 import re
 import statistics
 import sys
-from pathlib import Path
+from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build
@@ -18,7 +20,23 @@ import paths
 B36 = "0123456789abcdefghijklmnopqrstuvwxyz"
 
 
-def b36(n):
+@dataclass(frozen=True)
+class _TownIndex:
+    rings: dict[str, list[Any]]
+    areas: dict[str, list[str]]
+    by_town: dict[str, list[dict[str, Any]]]
+    centre: dict[str, tuple[float, float]]
+
+
+@dataclass(frozen=True)
+class _EmitContext:
+    out: Path
+    rows: list[dict[str, Any]]
+    index: _TownIndex
+    geo_data: Any
+
+
+def b36(n: int) -> str:
     s = ""
     while True:
         s = B36[n % 36] + s
@@ -27,16 +45,16 @@ def b36(n):
             return s
 
 
-def slug(name):
+def slug(name: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
 
 
-def dump(path, obj):
+def dump(path: Path, obj: Any) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")))
 
 
-def mas_match(rows):
+def mas_match(rows: list[dict[str, Any]]) -> tuple[int, int]:
     """Mark money changers that match the MAS list of licensed money changers (name and place)."""
     with open(paths.cache() / "moneychangers.geojson") as f:
         g = json.load(f)["features"]
@@ -49,7 +67,7 @@ def mas_match(rows):
         for f in g
     ]
 
-    def norm(s):
+    def norm(s: str) -> list[str]:
         return re.sub(
             r"\b(pte|ltd|llp|money ?changer|trading|enterprise|exchange|the)\b|[^a-z0-9 ]",
             " ",
@@ -60,7 +78,7 @@ def mas_match(rows):
     for p in rows:
         if "money" not in p["entries"]:
             continue
-        best = 0
+        best = 0.0
         for m in mas:
             d = build.metres(p, m)
             if d > 150:
@@ -79,19 +97,19 @@ def mas_match(rows):
     return n, len(mas)
 
 
-def tier(p, sid):
+def tier(p: dict[str, Any], sid: str) -> int:
     e = p["entries"][sid]
     return 2 if e["warn"] else (1 if e["score"] is None else 0)
 
 
-def order(ps, sid):
+def order(ps: list[dict[str, Any]], sid: str) -> list[dict[str, Any]]:
     return sorted(
         ps, key=lambda p: (tier(p, sid), -(p["entries"][sid]["score"] or 0), p["name"])
     )
 
 
-def _load_advice():
-    advice = collections.defaultdict(list)
+def _load_advice() -> dict[str, list[list[str]]]:
+    advice: dict[str, list[list[str]]] = collections.defaultdict(list)
     with open(paths.ADVICE) as f:
         for r in csv.DictReader(f, delimiter="\t"):
             low = r["remark"].lower()
@@ -107,14 +125,16 @@ def _load_advice():
     return advice
 
 
-def _index_town_metadata(towns, rows):
-    rings = collections.defaultdict(list)
-    areas = collections.defaultdict(list)
+def _index_town_metadata(
+    towns: list[dict[str, Any]], rows: list[dict[str, Any]]
+) -> _TownIndex:
+    rings: dict[str, list[Any]] = collections.defaultdict(list)
+    areas: dict[str, list[str]] = collections.defaultdict(list)
     for t in towns:
         rings[t["name"]].extend(t["rings"])
         if t["area"] not in areas[t["name"]]:
             areas[t["name"]].append(t["area"])
-    by_town = collections.defaultdict(list)
+    by_town: dict[str, list[dict[str, Any]]] = collections.defaultdict(list)
     for p in rows:
         by_town[p["town"]].append(p)
     centre = {
@@ -124,20 +144,22 @@ def _index_town_metadata(towns, rows):
         )
         for t, ps in by_town.items()
     }
-    return rings, areas, by_town, centre
+    return _TownIndex(rings=rings, areas=areas, by_town=by_town, centre=centre)
 
 
-def _serialize_shop(p, sids, away=None):
-    rem = []
-    sv = {}
+def _serialize_shop(
+    p: dict[str, Any], sids: list[str], away: str | None = None
+) -> dict[str, Any]:
+    rem: list[Any] = []
+    sv: dict[str, list[int]] = {}
     for sid in sids:
-        idx = []
+        idx: list[int] = []
         for r in p["entries"][sid]["remarks"]:
             if r not in rem:
                 rem.append(r)
             idx.append(rem.index(r))
         sv[sid] = idx
-    d = dict(
+    d: dict[str, Any] = dict(
         id=p["id"],
         n=p["name"],
         a=p["addr"] or "",
@@ -160,22 +182,26 @@ def _serialize_shop(p, sids, away=None):
     return d
 
 
-def _away_candidates(rows, town, sid, here, limit):
+def _away_candidates(
+    ctx: _EmitContext, town: str, sid: str, limit: int
+) -> list[dict[str, Any]]:
+    cy, cx = ctx.index.centre[town]
+    here = {"lat": cy, "lon": cx}
     cand = [
         p
-        for p in rows
+        for p in ctx.rows
         if p["town"] != town and sid in p["entries"] and tier(p, sid) == 0
     ]
     nearest = sorted(cand, key=lambda p: build.metres(p, here))[:limit]
     return [p for p in nearest if build.metres(p, here) < 7000]
 
 
-def _emit_town(out, town, ps, rows, centre, town_rings, town_areas, geo_data):
-    lists = {}
-    away = {}
-    extra = {}
-    cy, cx = centre
-    here = dict(lat=cy, lon=cx)
+def _emit_town(ctx: _EmitContext, town: str) -> dict[str, Any]:
+    ps = ctx.index.by_town[town]
+    cy, cx = ctx.index.centre[town]
+    lists: dict[str, list[str]] = {}
+    away: dict[str, list[str]] = {}
+    extra: dict[str, tuple[dict[str, Any], set[str]]] = {}
     for s in build.SV:
         sid = s["id"]
         local = order([p for p in ps if sid in p["entries"]], sid)
@@ -184,7 +210,7 @@ def _emit_town(out, town, ps, rows, centre, town_rings, town_areas, geo_data):
         good = sum(1 for p in local if tier(p, sid) == 0)
         if good >= 3:
             continue
-        cand = _away_candidates(rows, town, sid, here, 3 - good)
+        cand = _away_candidates(ctx, town, sid, 3 - good)
         if cand:
             away[sid] = [p["id"] for p in cand]
             for p in cand:
@@ -197,14 +223,17 @@ def _emit_town(out, town, ps, rows, centre, town_rings, town_areas, geo_data):
         _serialize_shop(p, sorted(sids), away=p["town"]) for p, sids in extra.values()
     ]
     dump(
-        out / "data" / f"{slug(town)}.json",
+        ctx.out / "data" / f"{slug(town)}.json",
         dict(town=town, shops=shops, lists=lists, away=away),
     )
-    dump(out / "geo" / f"{slug(town)}.json", geo.for_town(geo_data, town_rings))
+    dump(
+        ctx.out / "geo" / f"{slug(town)}.json",
+        geo.for_town(ctx.geo_data, ctx.index.rings[town]),
+    )
     return dict(
         slug=slug(town),
         name=town,
-        areas=sorted(a for a in town_areas if a != town),
+        areas=sorted(a for a in ctx.index.areas[town] if a != town),
         shops=len(ps),
         phones=sum(1 for p in ps if p["phone"]),
         c=[round(cy, 4), round(cx, 4)],
@@ -212,8 +241,12 @@ def _emit_town(out, town, ps, rows, centre, town_rings, town_areas, geo_data):
     )
 
 
-def _build_services(rows, prior, advice):
-    services = []
+def _build_services(
+    rows: list[dict[str, Any]],
+    prior: dict[str, float],
+    advice: dict[str, list[list[str]]],
+) -> list[dict[str, Any]]:
+    services: list[dict[str, Any]] = []
     for s in build.SV:
         r = [p for p in rows if s["id"] in p["entries"]]
         rated = [p for p in r if p["rating"] is not None]
@@ -236,7 +269,13 @@ def _build_services(rows, prior, advice):
     return services
 
 
-def _build_stats(rows, town_count, queries, licensed, mas_n):
+def _build_stats(
+    rows: list[dict[str, Any]],
+    town_count: int,
+    queries: dict[str, dict[str, Any]],
+    mas_counts: tuple[int, int],
+) -> dict[str, Any]:
+    licensed, mas_n = mas_counts
     times = sorted(r["at"] for r in queries.values())
     return dict(
         shops=len(rows),
@@ -254,28 +293,25 @@ def _build_stats(rows, town_count, queries, licensed, mas_n):
     )
 
 
-def main(out):
-    out = Path(out)
+def main(out: str | Path) -> None:
+    out_path = Path(out)
     rows, towns, prior, Q = build.build(report=False)
-    licensed, mas_n = mas_match(rows)
+    mas_counts = mas_match(rows)
     rows.sort(key=lambda p: p["fid"])
     for i, p in enumerate(rows):
         p["id"] = b36(i)
     advice = _load_advice()
-    rings, areas, by_town, centre = _index_town_metadata(towns, rows)
-    G = geo.load()
-    index_towns = [
-        _emit_town(out, t, by_town[t], rows, centre[t], rings[t], areas[t], G)
-        for t in sorted(by_town)
-    ]
+    index = _index_town_metadata(towns, rows)
+    ctx = _EmitContext(out=out_path, rows=rows, index=index, geo_data=geo.load())
+    index_towns = [_emit_town(ctx, t) for t in sorted(index.by_town)]
     services = _build_services(rows, prior, advice)
-    stats = _build_stats(rows, len(index_towns), Q, licensed, mas_n)
+    stats = _build_stats(rows, len(index_towns), Q, mas_counts)
     dump(
-        out / "data" / "index.json",
+        out_path / "data" / "index.json",
         dict(checked="29 Nov 2026", stats=stats, services=services, towns=index_towns),
     )
     sizes = sorted(
-        ((f.stat().st_size, f.name) for f in (out / "data").glob("*.json")),
+        ((f.stat().st_size, f.name) for f in (out_path / "data").glob("*.json")),
         reverse=True,
     )
     print(stats)
@@ -284,19 +320,19 @@ def main(out):
         "total bytes:",
         sum(s for s, _ in sizes),
         "geo bytes:",
-        sum(f.stat().st_size for f in (out / "geo").glob("*.json")),
+        sum(f.stat().st_size for f in (out_path / "geo").glob("*.json")),
     )
 
 
-def check(out):
+def check(out: str | Path) -> None:
     """Stop if the written files disagree with each other."""
-    out = Path(out)
-    idx = json.loads((out / "data/index.json").read_text())
+    out_path = Path(out)
+    idx = json.loads((out_path / "data/index.json").read_text())
     ids = {s["id"] for s in idx["services"]}
     shops = phones = 0
     for t in idx["towns"]:
-        d = json.loads((out / "data" / (t["slug"] + ".json")).read_text())
-        assert (out / "geo" / (t["slug"] + ".json")).exists(), t["slug"]
+        d = json.loads((out_path / "data" / (t["slug"] + ".json")).read_text())
+        assert (out_path / "geo" / (t["slug"] + ".json")).exists(), t["slug"]
         by = {s["id"]: s for s in d["shops"]}
         local = [s for s in d["shops"] if "t" not in s]
         assert len(local) == t["shops"], t["name"]
