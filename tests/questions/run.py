@@ -208,7 +208,9 @@ def main():
     out = runs / args.label / f"{args.vendor}--{args.model.replace('/', '_')}.jsonl"
     out.parent.mkdir(parents=True, exist_ok=True)
     questions = [
-        json.loads(l) for l in (HERE / "questions.jsonl").read_text().splitlines() if l
+        json.loads(raw)
+        for raw in (HERE / "questions.jsonl").read_text().splitlines()
+        if raw
     ]
     if args.only:
         questions = [q for q in questions if q["id"] in args.only.split(",")]

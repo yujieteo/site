@@ -54,9 +54,15 @@ def eligible(u, market_start, fred):
     return u["stated"] or u["made"][:10] >= market_start or (fred and u["macro"])
 
 
-def recall_sample(d: Path, rng: random.Random):
-    """Random in-sample texts of the 40 that rule C did not pick."""
-    out = []
+def _iter_lw_dump_rows(d: Path):
+    for f in sorted((d / "lw-dump" / "data" / "raw").glob("*.parquet")):
+        for batch in pq.ParquetFile(f).iter_batches(
+            batch_size=200, columns=["post", "comments"]
+        ):
+            yield from batch.to_pylist()
+
+
+def _hn_recall_sample(d: Path, rng: random.Random):
     glob = str(d / "hn-dump" / "data" / "*" / "*.parquet")
     people = ",".join("'" + u + "'" for u in HN_PEOPLE)
     lo, hi = HN_IN
@@ -69,6 +75,7 @@ def recall_sample(d: Path, rng: random.Random):
         .fetchall()
     )
     rows = [r for r in rows if not CANDIDATE.search(plain(r[3]))]
+    out = []
     for item_id, by, made, text in rng.sample(rows, min(RECALL_PER_SITE, len(rows))):
         body = plain(text)[:1200]
         out.append(
@@ -87,36 +94,41 @@ def recall_sample(d: Path, rng: random.Random):
                 url=f"https://news.ycombinator.com/item?id={item_id}",
             )
         )
+    return out
+
+
+def _lw_recall_pool(d: Path):
     ids = {uid for _, uid in LW_PEOPLE}
     pool = []
-    for f in sorted((d / "lw-dump" / "data" / "raw").glob("*.parquet")):
-        for batch in pq.ParquetFile(f).iter_batches(
-            batch_size=200, columns=["post", "comments"]
-        ):
-            for row in batch.to_pylist():
-                post = row["post"] or {}
-                title = post.get("title") or ""
-                if PREDICTION_THREAD.search(title):
-                    continue
-                for c in row["comments"] or []:
-                    cu = (c.get("user") or {}).get("_id")
-                    if (
-                        cu in ids
-                        and not c.get("deleted")
-                        and LW_IN[0] <= (c.get("postedAt") or "")[:10] < LW_IN[1]
-                    ):
-                        pool.append(
-                            (
-                                c["_id"],
-                                cu,
-                                c["postedAt"],
-                                title,
-                                c.get("htmlBody") or "",
-                                c.get("pageUrl") or "",
-                            )
-                        )
+    for row in _iter_lw_dump_rows(d):
+        post = row["post"] or {}
+        title = post.get("title") or ""
+        if PREDICTION_THREAD.search(title):
+            continue
+        for c in row["comments"] or []:
+            cu = (c.get("user") or {}).get("_id")
+            if (
+                cu in ids
+                and not c.get("deleted")
+                and LW_IN[0] <= (c.get("postedAt") or "")[:10] < LW_IN[1]
+            ):
+                pool.append(
+                    (
+                        c["_id"],
+                        cu,
+                        c["postedAt"],
+                        title,
+                        c.get("htmlBody") or "",
+                        c.get("pageUrl") or "",
+                    )
+                )
     pool.sort()
-    pool = [p for p in pool if not CANDIDATE.search(plain(p[4]))]
+    return [p for p in pool if not CANDIDATE.search(plain(p[4]))]
+
+
+def _lw_recall_sample(d: Path, rng: random.Random):
+    pool = _lw_recall_pool(d)
+    out = []
     for item_id, uid, made, title, h, url in rng.sample(
         pool, min(RECALL_PER_SITE, len(pool))
     ):
@@ -138,6 +150,11 @@ def recall_sample(d: Path, rng: random.Random):
             )
         )
     return out
+
+
+def recall_sample(d: Path, rng: random.Random):
+    """Random in-sample texts of the 40 that rule C did not pick."""
+    return _hn_recall_sample(d, rng) + _lw_recall_sample(d, rng)
 
 
 def main():

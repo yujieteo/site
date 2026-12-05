@@ -26,7 +26,7 @@ questions_path = (
 )
 questions = {
     q["id"]: q
-    for q in (json.loads(l) for l in questions_path.read_text().splitlines() if l)
+    for q in (json.loads(raw) for raw in questions_path.read_text().splitlines() if raw)
 }
 try:
     import tiktoken
@@ -98,6 +98,31 @@ def correct(q, answer):
     return answer.strip().lower().rstrip(".") == str(q["answer"]).lower()
 
 
+def _add_fetch_tokens(totals, fetches):
+    for fetched in fetches:
+        count = tokens(fetched.get("sha256"))
+        if count is None:
+            totals["tokens"] = None
+        elif totals["tokens"] is not None:
+            totals["tokens"] += count
+
+
+def _accumulate_row(totals, q, row):
+    totals["n"] += 1
+    totals["errors"] += row.get("error") is not None
+    totals["exact"] += correct(q, line(row["reply"], "ANSWER"))
+    totals["fetches"] += len(row["fetches"])
+    totals["source_fetched"] += source_fetched(row["reply"], row["fetches"])
+    totals["input"] += (row.get("usage") or {}).get("input", 0) or 0
+    totals["bytes"] += sum(f["bytes"] for f in row["fetches"])
+    _add_fetch_tokens(totals, row["fetches"])
+    if q["as_of"]:
+        totals["dated"] += 1
+        totals["cited"] += (
+            line(row["reply"], "AS_OF").strip()[: len(q["as_of"])] == q["as_of"]
+        )
+
+
 def main():
     table = collections.defaultdict(
         lambda: {
@@ -119,25 +144,7 @@ def main():
             q = questions.get(row["id"])
             if not q:
                 continue
-            t = table[(row["label"], row["vendor"], row["model"])]
-            t["n"] += 1
-            t["errors"] += row.get("error") is not None
-            t["exact"] += correct(q, line(row["reply"], "ANSWER"))
-            t["fetches"] += len(row["fetches"])
-            t["source_fetched"] += source_fetched(row["reply"], row["fetches"])
-            t["input"] += (row.get("usage") or {}).get("input", 0) or 0
-            t["bytes"] += sum(f["bytes"] for f in row["fetches"])
-            for fetched in row["fetches"]:
-                count = tokens(fetched.get("sha256"))
-                if count is None:
-                    t["tokens"] = None
-                elif t["tokens"] is not None:
-                    t["tokens"] += count
-            if q["as_of"]:
-                t["dated"] += 1
-                t["cited"] += (
-                    line(row["reply"], "AS_OF").strip()[: len(q["as_of"])] == q["as_of"]
-                )
+            _accumulate_row(table[(row["label"], row["vendor"], row["model"])], q, row)
 
     print(
         f"{'label':<10} {'vendor':<9} {'model':<28} {'n':>3} {'exact':>6} {'fetch/q':>8} {'kB/q':>7} {'o200k/q':>8} {'date cited':>10} {'in tok/q':>9} {'errors':>6} {'source fetched':>14}"

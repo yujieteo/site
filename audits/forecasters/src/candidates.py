@@ -139,6 +139,44 @@ def hn_titles(con, glob, parent_of: dict) -> dict:
 
 
 # --- LessWrong, in-sample, from the dump ----------------------------------------------------
+def _iter_lw_dump_rows(d: Path):
+    for f in sorted((d / "lw-dump" / "data" / "raw").glob("*.parquet")):
+        for batch in pq.ParquetFile(f).iter_batches(
+            batch_size=200, columns=["post", "comments"]
+        ):
+            yield from batch.to_pylist()
+
+
+def _lw_dump_row_items(row: dict):
+    post = row["post"] or {}
+    title = post.get("title") or ""
+    thread = bool(PREDICTION_THREAD.search(title))
+    pu = post.get("user") or {}
+    if post.get("postedAt") and pu.get("_id"):
+        yield (
+            post["_id"],
+            pu,
+            post["postedAt"],
+            post.get("htmlBody") or "",
+            title,
+            False,
+            post.get("pageUrl") or "",
+        )
+    for c in row["comments"] or []:
+        cu = c.get("user") or {}
+        if c.get("deleted") or not cu.get("_id") or not c.get("postedAt"):
+            continue
+        yield (
+            c["_id"],
+            cu,
+            c["postedAt"],
+            c.get("htmlBody") or "",
+            title,
+            thread,
+            c.get("pageUrl") or "",
+        )
+
+
 def lw_dump(d: Path):
     lo, hi = (ts(x + "T00:00:00Z") for x in LW_IN)
     per_author = collections.Counter()
@@ -146,64 +184,34 @@ def lw_dump(d: Path):
     cands = []
     total_items = 0
     authors_all = set()
-    for f in sorted((d / "lw-dump" / "data" / "raw").glob("*.parquet")):
-        pf = pq.ParquetFile(f)
-        for batch in pf.iter_batches(batch_size=200, columns=["post", "comments"]):
-            for row in batch.to_pylist():
-                post = row["post"] or {}
-                title = post.get("title") or ""
-                thread = bool(PREDICTION_THREAD.search(title))
-                items = []
-                pu = post.get("user") or {}
-                if post.get("postedAt") and pu.get("_id"):
-                    items.append(
-                        (
-                            "post",
-                            post["_id"],
-                            pu,
-                            post["postedAt"],
-                            post.get("htmlBody") or "",
-                            False,
-                            post.get("pageUrl") or "",
-                        )
-                    )
-                for c in row["comments"] or []:
-                    cu = c.get("user") or {}
-                    if c.get("deleted") or not cu.get("_id") or not c.get("postedAt"):
-                        continue
-                    items.append(
-                        (
-                            "comment",
-                            c["_id"],
-                            cu,
-                            c["postedAt"],
-                            c.get("htmlBody") or "",
-                            thread,
-                            c.get("pageUrl") or "",
-                        )
-                    )
-                for kind, item_id, user, posted, body_html, in_thread, url in items:
-                    t = ts(posted)
-                    if not lo <= t < hi:
-                        continue
-                    total_items += 1
-                    authors_all.add(user["_id"])
-                    body = plain(body_html)
-                    if CANDIDATE.search(body) or in_thread:
-                        per_author[user["_id"]] += 1
-                        names[user["_id"]] = (
-                            user.get("displayName")
-                            or user.get("username")
-                            or user["_id"]
-                        )
-                        cands.append(
-                            (item_id, user["_id"], t, title, body, in_thread, url)
-                        )
+    for row in _iter_lw_dump_rows(d):
+        for (
+            item_id,
+            user,
+            posted,
+            body_html,
+            title,
+            in_thread,
+            url,
+        ) in _lw_dump_row_items(row):
+            t = ts(posted)
+            if not lo <= t < hi:
+                continue
+            total_items += 1
+            authors_all.add(user["_id"])
+            body = plain(body_html)
+            if CANDIDATE.search(body) or in_thread:
+                per_author[user["_id"]] += 1
+                names[user["_id"]] = (
+                    user.get("displayName") or user.get("username") or user["_id"]
+                )
+                cands.append((item_id, user["_id"], t, title, body, in_thread, url))
     pool = set(per_author) | {uid for _, uid in LW_PEOPLE}
-    units = []
-    for item_id, uid, t, title, body, in_thread, url in cands:
-        for k, w in enumerate(cut(body, in_thread)):
-            units.append(unit("lw", "in", item_id, k, uid, t, title, w, url))
+    units = [
+        unit("lw", "in", item_id, k, uid, t, title, w, url)
+        for item_id, uid, t, title, body, in_thread, url in cands
+        for k, w in enumerate(cut(body, in_thread))
+    ]
     flow = dict(
         items=total_items,
         authors=len(authors_all),
@@ -248,42 +256,38 @@ def hn_api(d: Path):
     return units
 
 
+def _lw_api_file_units(path: Path, uid: str, kind: str, start: float, end: float):
+    units = []
+    for r in read_jsonl(path):
+        if r.get("deleted") or (kind == "posts" and r.get("draft")):
+            continue
+        t = ts(r["postedAt"])
+        if not start <= t < end:
+            continue
+        title = (
+            (r.get("post") or {}).get("title") if kind == "comments" else r.get("title")
+        ) or ""
+        body = plain((r.get("contents") or {}).get("html") or "")
+        in_thread = kind == "comments" and bool(PREDICTION_THREAD.search(title))
+        if not (CANDIDATE.search(body) or in_thread):
+            continue
+        url = r.get("pageUrl") or ""
+        for k, w in enumerate(cut(body, in_thread)):
+            units.append(unit("lw", "out", r["_id"], k, uid, t, title, w, url))
+    return units
+
+
 def lw_api(d: Path):
     units = []
     start = ts(LW_IN[1] + "T00:00:00Z")
     end = ts(FREEZE + "T00:00:00Z")
-    for name, uid in LW_PEOPLE:
+    for _, uid in LW_PEOPLE:
         for kind in ("comments", "posts"):
-            p = d / "lw-api" / f"{uid}.{kind}.jsonl"
-            for r in read_jsonl(p):
-                if r.get("deleted") or (kind == "posts" and r.get("draft")):
-                    continue
-                t = ts(r["postedAt"])
-                if not start <= t < end:
-                    continue
-                title = (
-                    (r.get("post") or {}).get("title")
-                    if kind == "comments"
-                    else r.get("title")
+            units.extend(
+                _lw_api_file_units(
+                    d / "lw-api" / f"{uid}.{kind}.jsonl", uid, kind, start, end
                 )
-                title = title or ""
-                body = plain((r.get("contents") or {}).get("html") or "")
-                in_thread = kind == "comments" and bool(PREDICTION_THREAD.search(title))
-                if CANDIDATE.search(body) or in_thread:
-                    for k, w in enumerate(cut(body, in_thread)):
-                        units.append(
-                            unit(
-                                "lw",
-                                "out",
-                                r["_id"],
-                                k,
-                                uid,
-                                t,
-                                title,
-                                w,
-                                r.get("pageUrl") or "",
-                            )
-                        )
+            )
     return units
 
 
@@ -371,44 +375,46 @@ def hn_gaps(d: Path, dump_units):
     return rows, edits
 
 
+def _lw_dump_items_in_window(d: Path, ids: set[str], lo: float, hi: float):
+    dump_items = collections.defaultdict(set)
+    for row in _iter_lw_dump_rows(d):
+        post = row["post"] or {}
+        pu = (post.get("user") or {}).get("_id")
+        if pu in ids and post.get("postedAt") and lo <= ts(post["postedAt"]) < hi:
+            dump_items[pu].add(post["_id"])
+        for c in row["comments"] or []:
+            cu = (c.get("user") or {}).get("_id")
+            if (
+                cu in ids
+                and not c.get("deleted")
+                and c.get("postedAt")
+                and lo <= ts(c["postedAt"]) < hi
+            ):
+                dump_items[cu].add(c["_id"])
+    return dump_items
+
+
+def _lw_api_window_and_meta(d: Path, uid: str, lo: float, hi: float, api_meta: dict):
+    mine_a = set()
+    for kind in ("comments", "posts"):
+        for r in read_jsonl(d / "lw-api" / f"{uid}.{kind}.jsonl"):
+            t = ts(r["postedAt"])
+            if lo <= t < hi and not r.get("deleted"):
+                mine_a.add(r["_id"])
+            c = r.get("contents") or {}
+            api_meta[r["_id"]] = (t, c.get("editedAt"), c.get("version"))
+    return mine_a
+
+
 def lw_gaps(d: Path, dump_units):
     lo, hi = (ts(x + "T00:00:00Z") for x in LW_IN)
     ids = {uid for _, uid in LW_PEOPLE}
-    dump_items = collections.defaultdict(set)
     # Every dump item of the 20 in the window.
-    for f in sorted((d / "lw-dump" / "data" / "raw").glob("*.parquet")):
-        for batch in pq.ParquetFile(f).iter_batches(
-            batch_size=200, columns=["post", "comments"]
-        ):
-            for row in batch.to_pylist():
-                post = row["post"] or {}
-                pu = (post.get("user") or {}).get("_id")
-                if (
-                    pu in ids
-                    and post.get("postedAt")
-                    and lo <= ts(post["postedAt"]) < hi
-                ):
-                    dump_items[pu].add(post["_id"])
-                for c in row["comments"] or []:
-                    cu = (c.get("user") or {}).get("_id")
-                    if (
-                        cu in ids
-                        and not c.get("deleted")
-                        and c.get("postedAt")
-                        and lo <= ts(c["postedAt"]) < hi
-                    ):
-                        dump_items[cu].add(c["_id"])
+    dump_items = _lw_dump_items_in_window(d, ids, lo, hi)
     rows, edits = [], []
     api_meta = {}
     for name, uid in LW_PEOPLE:
-        mine_a = set()
-        for kind in ("comments", "posts"):
-            for r in read_jsonl(d / "lw-api" / f"{uid}.{kind}.jsonl"):
-                t = ts(r["postedAt"])
-                if lo <= t < hi and not r.get("deleted"):
-                    mine_a.add(r["_id"])
-                c = r.get("contents") or {}
-                api_meta[r["_id"]] = (t, c.get("editedAt"), c.get("version"))
+        mine_a = _lw_api_window_and_meta(d, uid, lo, hi, api_meta)
         mine_d = dump_items[uid]
         rows.append(
             dict(

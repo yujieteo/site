@@ -129,9 +129,10 @@ def overview(es, takeaways, names):
     n = len(es)
     cls = {c: sum(e["class"] == c for e in es) for c in SHORT}
     false = [e for e in es if e["class"] in RANKED]
-    st = lambda group, s: sum(
-        (e.get("lesson_verdict") or {}).get("status") == s for e in group
-    )  # noqa: E731
+
+    def st(group, s):
+        return sum((e.get("lesson_verdict") or {}).get("status") == s for e in group)
+
     lines = [
         "## At a glance",
         "",

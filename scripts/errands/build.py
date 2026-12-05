@@ -15,7 +15,10 @@ import parse
 import acra
 import paths
 
-RX = lambda s: re.compile(s, re.I)
+
+def RX(s):
+    return re.compile(s, re.I)
+
 
 # id, label, search words for the page, core Google categories, "maybe" categories (kept only when the
 # service's own search found the place, and shown with a remark), name words that rescue a vague category,

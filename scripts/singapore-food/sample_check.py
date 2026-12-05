@@ -39,6 +39,33 @@ def read(path: Path) -> list[dict[str, str]]:
         )
 
 
+def _api_outlet_texts(key: str, urls: set[str]) -> dict[str, str]:
+    out = {}
+    with (CACHE / "posts" / f"{key}.jsonl").open() as f:
+        for line in f:
+            r = json.loads(line)
+            if r["url"] not in urls:
+                continue
+            body = "\n".join(t for _, t in parse.blocks_of(r["html"]))
+            if key == "sethlui":
+                body += "\n" + " | ".join(
+                    a["line"] for a in parse.page_addresses(r["url"])
+                )
+            out[r["url"]] = body
+    return out
+
+
+def _page_outlet_texts(urls: set[str]) -> dict[str, str]:
+    out = {}
+    for url in urls:
+        p = path_of(url)
+        if not p.exists():
+            continue
+        html = parse.page_body(p.read_text(errors="replace"))[3]
+        out[url] = "\n".join(t for _, t in parse.blocks_of(html))
+    return out
+
+
 def texts(wanted: dict[str, str]) -> dict[str, str]:
     """url -> the article text, for the wanted urls (url -> outlet name)."""
     out = {}
@@ -47,25 +74,7 @@ def texts(wanted: dict[str, str]) -> dict[str, str]:
         by_outlet.setdefault(outlet, set()).add(url)
     for outlet, urls in by_outlet.items():
         key = OUTLET.get(outlet)
-        if key:
-            for line in (CACHE / "posts" / f"{key}.jsonl").open():
-                r = json.loads(line)
-                if r["url"] in urls:
-                    out[r["url"]] = "\n".join(t for _, t in parse.blocks_of(r["html"]))
-                    if key == "sethlui":
-                        out[r["url"]] += "\n" + " | ".join(
-                            a["line"] for a in parse.page_addresses(r["url"])
-                        )
-        else:
-            for url in urls:
-                p = path_of(url)
-                if p.exists():
-                    out[url] = "\n".join(
-                        t
-                        for _, t in parse.blocks_of(
-                            parse.page_body(p.read_text(errors="replace"))[3]
-                        )
-                    )
+        out.update(_api_outlet_texts(key, urls) if key else _page_outlet_texts(urls))
     return out
 
 

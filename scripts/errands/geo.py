@@ -244,12 +244,15 @@ def for_town(G, rings, pad=0.003):
     ys = [y for r in rings for _, y in r]
     box = (min(xs) - pad, min(ys) - pad, max(xs) + pad, max(ys) + pad)
     w, s, e, n = box
-    inb = lambda x, y: w <= x <= e and s <= y <= n
+
+    def inb(x, y):
+        return w <= x <= e and s <= y <= n
+
     roads = []
     for cls in G["roads"]:
         cut = [c for line in cls for c in clip(line, box)]
         lines = [c2 for c in join(cut) for c2 in [rnd(dp(c, 0.00012))] if len(c2) > 1]
-        roads.append([pack(l) for l in lines])
+        roads.append([pack(line) for line in lines])
     rail = [c for line in G["rail"] for c in clip(line, box)]
     rail = [pack(c2) for c in join(rail) for c2 in [rnd(dp(c, 0.00008))] if len(c2) > 1]
     parks = [rnd(dp(p, 0.00015)) for p in G["parks"] if any(inb(x, y) for x, y in p)]

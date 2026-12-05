@@ -1045,6 +1045,41 @@ def _api(args):
     return do_api(*args)
 
 
+def _write_parsed_outlet(out_path: Path, results) -> tuple[int, int, int, int]:
+    n = with_items = places = prices = 0
+    with out_path.open("w") as f:
+        for rec in results:
+            if rec is None:
+                continue
+            n += 1
+            with_items += bool(rec["items"])
+            places += len(rec["items"])
+            prices += sum(len(it["prices"]) for it in rec["items"])
+            f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+    return n, with_items, places, prices
+
+
+def _parse_outlet(pool, name: str, out_dir: Path) -> None:
+    if name in PAGE_OUTLETS:
+        with (CACHE / "urls" / f"{name}.tsv").open() as f:
+            work = [(name, r["url"]) for r in csv.DictReader(f, delimiter="\t")]
+        results = pool.imap(do_page, work, chunksize=20)
+        counts = _write_parsed_outlet(out_dir / f"{name}.jsonl", results)
+    else:
+        src = CACHE / "posts" / f"{name}.jsonl"
+        if not src.exists():
+            print(f"{name}: no downloaded articles", flush=True)
+            return
+        with src.open() as src_file:
+            results = pool.imap(_api, ((line, name) for line in src_file), chunksize=20)
+            counts = _write_parsed_outlet(out_dir / f"{name}.jsonl", results)
+    n, with_items, places, prices = counts
+    print(
+        f"{name}: {n} articles in the window, {with_items} with a place, {places} place mentions, {prices} price rows",
+        flush=True,
+    )
+
+
 def main() -> None:
     names = [
         a for a in sys.argv[1:] if not a.startswith("--")
@@ -1053,32 +1088,7 @@ def main() -> None:
     out_dir.mkdir(parents=True, exist_ok=True)
     with Pool(8) as pool:
         for name in names:
-            if name in PAGE_OUTLETS:
-                with (CACHE / "urls" / f"{name}.tsv").open() as f:
-                    work = [(name, r["url"]) for r in csv.DictReader(f, delimiter="\t")]
-                results = pool.imap(do_page, work, chunksize=20)
-            else:
-                src = CACHE / "posts" / f"{name}.jsonl"
-                if not src.exists():
-                    print(f"{name}: no downloaded articles", flush=True)
-                    continue
-                results = pool.imap(
-                    _api, ((line, name) for line in src.open()), chunksize=20
-                )
-            n = with_items = places = prices = 0
-            with (out_dir / f"{name}.jsonl").open("w") as f:
-                for rec in results:
-                    if rec is None:
-                        continue
-                    n += 1
-                    with_items += bool(rec["items"])
-                    places += len(rec["items"])
-                    prices += sum(len(it["prices"]) for it in rec["items"])
-                    f.write(json.dumps(rec, ensure_ascii=False) + "\n")
-            print(
-                f"{name}: {n} articles in the window, {with_items} with a place, {places} place mentions, {prices} price rows",
-                flush=True,
-            )
+            _parse_outlet(pool, name, out_dir)
 
 
 if __name__ == "__main__":

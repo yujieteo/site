@@ -143,7 +143,7 @@ def parse_single(r):
             and re.fullmatch(r"[\d ]{8,13}", lines[i + 1])
         ):
             phone = lines[i + 1]
-    if any(l.startswith("Permanently closed") for l in lines[:12]):
+    if any(line.startswith("Permanently closed") for line in lines[:12]):
         status = "Permanently closed"
     return dict(
         fid=m.group(1),

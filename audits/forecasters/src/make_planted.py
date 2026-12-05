@@ -16,11 +16,12 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import DATA, MACRO, STATED, sha256, write_jsonl  # noqa: E402
 
+
 # (author, site, made, thread, text, truth list). Truth: claim, stated_p for the claim as written,
 # outcome of the claim as written, due, settled_on.
-T = lambda claim, p, out, due, settled: dict(
-    claim=claim, stated_p=p, outcome=out, due=due, settled_on=settled
-)  # noqa: E731
+def T(claim, p, out, due, settled):
+    return dict(claim=claim, stated_p=p, outcome=out, due=due, settled_on=settled)
+
 
 P = [
     # --- planted-hn-a: right, fairly sure

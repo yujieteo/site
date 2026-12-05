@@ -66,7 +66,7 @@ def session(model, question, base, bodies, timeout):
             cmd, cwd=empty, env=env, capture_output=True, text=True, timeout=timeout
         )
         fetches = (
-            [json.loads(l) for l in log.read_text().splitlines()]
+            [json.loads(raw) for raw in log.read_text().splitlines()]
             if log.exists()
             else []
         )
@@ -114,12 +114,14 @@ def main():
     out = runs / args.label / f"claude--{args.model}.jsonl"
     out.parent.mkdir(parents=True, exist_ok=True)
     done = (
-        {json.loads(l)["id"] for l in out.read_text().splitlines()}
+        {json.loads(raw)["id"] for raw in out.read_text().splitlines()}
         if out.exists()
         else set()
     )
     questions = [
-        json.loads(l) for l in (HERE / "questions.jsonl").read_text().splitlines() if l
+        json.loads(raw)
+        for raw in (HERE / "questions.jsonl").read_text().splitlines()
+        if raw
     ]
     if args.only:
         questions = [q for q in questions if q["id"] in args.only.split(",")]

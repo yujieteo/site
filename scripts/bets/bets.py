@@ -583,7 +583,9 @@ def seed(dumps: Path, out: Path):
 
     for name in HN:
         path = dumps / "hn-api" / f"{name}.jsonl"
-        for row in (json.loads(l) for l in path.read_text().split("\n") if l.strip()):
+        for row in (
+            json.loads(raw) for raw in path.read_text().split("\n") if raw.strip()
+        ):
             add(
                 name,
                 f"https://news.ycombinator.com/item?id={row['objectID']}",
@@ -594,7 +596,7 @@ def seed(dumps: Path, out: Path):
         for kind in ("posts", "comments"):
             path = dumps / "lw-api" / f"{uid}.{kind}.jsonl"
             for row in (
-                json.loads(l) for l in path.read_text().split("\n") if l.strip()
+                json.loads(raw) for raw in path.read_text().split("\n") if raw.strip()
             ):
                 add(
                     name,
