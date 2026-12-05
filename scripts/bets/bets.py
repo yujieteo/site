@@ -393,88 +393,102 @@ def line_of(head: list[str], f: dict[str, str]) -> str:
     )
 
 
+RANKED_AUTHORS = frozenset(HN + [name for name, _ in LW])
+
+
+def _format_prob(value: float) -> str:
+    return f"{min(max(value, 0.0001), 0.9999):.4f}".rstrip("0")
+
+
+def _validate_proposal(
+    prop: dict, have: set[str], items: dict[str, dict]
+) -> tuple[str | None, dict | None]:
+    """Validate one proposal. Returns (skip_reason, resolved_bundle) or (None, None) if already recorded."""
+    if GRADING.search(urllib.parse.urlparse(prop["url"]).path):
+        return "the item grades earlier predictions", None
+    m = market(prop["market"])
+    if not m:
+        return "not a binary Manifold or Polymarket market", None
+    bid = bet_id(prop["url"], m["url"])
+    if bid in have:
+        return None, None
+    it = items.get(prop["url"]) or items.setdefault(prop["url"], item(prop["url"]))
+    text = text_of(it["html"])
+    quote = " ".join(html.unescape(prop["quote"]).split())
+    if prop.get("by") != it["by"] or it["by"] not in RANKED_AUTHORS:
+        return "proposal must name the ranked author of the item", None
+    if not quote or quote not in text:
+        return "quote not in the text", None
+    if len(quote) > 300 or re.search(r"[<>\x00-\x1f]", quote):
+        return "quote longer than 300 characters or holds < or >", None
+    if m["close"] and m["close"] < it["made"]:
+        return "market closed before the item", None
+    if m["resolution"] and m["resolved_at"] and m["resolved_at"] < it["made"]:
+        return "market resolved before the item", None
+    if prop.get("p") is None and prop.get("side") not in ("yes", "no"):
+        return "neither a stated probability nor a side", None
+    pr = price(m, it["made"])
+    if pr is None:
+        return "no price that day", None
+    return None, {"bid": bid, "m": m, "it": it, "text": text, "quote": quote, "pr": pr}
+
+
+def _build_ledger_fields(prop: dict, bundle: dict) -> tuple[str | None, dict[str, str]]:
+    m, it, pr = bundle["m"], bundle["it"], bundle["pr"]
+    p = prop.get("p")
+    fields = {
+        "by": it["by"],
+        "url": prop["url"],
+        "made": iso(it["made"]),
+        "edited": day(it["edited"]) if it["edited"] else "",
+        "sha256": sha256(bundle["text"]),
+        "archive": archive(prop["url"], it["made"]),
+        "claim": clean(m["question"]),
+        "p": _format_prob(p) if p is not None else "",
+        "side": "" if p is not None else prop["side"],
+        "market": m["url"],
+        "price": _format_prob(pr[0]),
+        "price_at": iso(pr[1]),
+        "source": m["url"],
+        "due": day(m["close"]) if m["close"] else "",
+        "fermi": prop.get("fermi") or "none",
+        "outcome": m["resolution"] or "open",
+        "revises": prop.get("revises") or "",
+    }
+    if m["resolution"] and not m["resolved_at"]:
+        return "market has no resolution date", fields
+    if m["resolution"]:
+        fields["settled"], fields["evidence"] = day(m["resolved_at"]), m["url"]
+    if not fields["due"]:
+        return "market has no close date", fields
+    return None, fields
+
+
 def record(proposals: Path):
     """Each proposal: {by, url, quote, market, p (0-1 or null), side (yes/no or null), fermi?, revises?}."""
     lines = read_ledger()
-    have = {fields_of(l)[0][0] for l in lines if l and not l.startswith("#")}
+    have = {
+        fields_of(line)[0][0] for line in lines if line and not line.startswith("#")
+    }
     out, skipped = [], []
     items: dict[str, dict] = {}
-    for prop in (
-        json.loads(l) for l in proposals.read_text().splitlines() if l.strip()
-    ):
-        why = None
-        m = (
-            None
-            if GRADING.search(urllib.parse.urlparse(prop["url"]).path)
-            else market(prop["market"])
-        )
-        if GRADING.search(urllib.parse.urlparse(prop["url"]).path):
-            why = "the item grades earlier predictions"
-        elif not m:
-            why = "not a binary Manifold or Polymarket market"
-        else:
-            bid = bet_id(prop["url"], m["url"])
-            if bid in have:
-                continue
-            it = items.get(prop["url"]) or items.setdefault(
-                prop["url"], item(prop["url"])
-            )
-            text = text_of(it["html"])
-            quote = " ".join(html.unescape(prop["quote"]).split())
-            if prop.get("by") != it["by"] or it["by"] not in HN + [
-                name for name, _ in LW
-            ]:
-                why = "proposal must name the ranked author of the item"
-            elif not quote or quote not in text:
-                why = "quote not in the text"
-            elif len(quote) > 300 or re.search(r"[<>\x00-\x1f]", quote):
-                why = "quote longer than 300 characters or holds < or >"
-            elif m["close"] and m["close"] < it["made"]:
-                why = "market closed before the item"
-            elif m["resolution"] and m["resolved_at"] and m["resolved_at"] < it["made"]:
-                why = "market resolved before the item"
-            elif prop.get("p") is None and prop.get("side") not in ("yes", "no"):
-                why = "neither a stated probability nor a side"
-            else:
-                pr = price(m, it["made"])
-                if pr is None:
-                    why = "no price that day"
+    for raw_line in proposals.read_text().splitlines():
+        if not raw_line.strip():
+            continue
+        prop = json.loads(raw_line)
+        why, bundle = _validate_proposal(prop, have, items)
         if why:
             skipped.append({**prop, "why": why})
             print("skip:", why, prop["url"], prop["market"], file=sys.stderr)
             continue
-        p = prop.get("p")
-        f = {
-            "by": it["by"],
-            "url": prop["url"],
-            "made": iso(it["made"]),
-            "edited": day(it["edited"]) if it["edited"] else "",
-            "sha256": sha256(text),
-            "archive": archive(prop["url"], it["made"]),
-            "claim": clean(m["question"]),
-            "p": f"{min(max(p, 0.0001), 0.9999):.4f}".rstrip("0")
-            if p is not None
-            else "",
-            "side": "" if p is not None else prop["side"],
-            "market": m["url"],
-            "price": f"{min(max(pr[0], 0.0001), 0.9999):.4f}".rstrip("0"),
-            "price_at": iso(pr[1]),
-            "source": m["url"],
-            "due": day(m["close"]) if m["close"] else "",
-            "fermi": prop.get("fermi") or "none",
-            "outcome": m["resolution"] or "open",
-            "revises": prop.get("revises") or "",
-        }
-        if m["resolution"] and not m["resolved_at"]:
-            skipped.append({**prop, "why": "market has no resolution date"})
+        if bundle is None:
             continue
-        if m["resolution"]:
-            f["settled"], f["evidence"] = day(m["resolved_at"]), m["url"]
-        if not f["due"]:
-            skipped.append({**prop, "why": "market has no close date"})
+        late_why, fields = _build_ledger_fields(prop, bundle)
+        if late_why:
+            skipped.append({**prop, "why": late_why})
             continue
-        out.append(line_of([bid, "0", quote], f))
-        have.add(bid)
+        out.append(line_of([bundle["bid"], "0", bundle["quote"]], fields))
+        have.add(bundle["bid"])
     if not lines:
         lines = [
             "# One bet per line: id, points, quote, then key=value fields, split by tabs. Built by scripts/bets/bets.py."
