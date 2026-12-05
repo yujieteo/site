@@ -127,6 +127,23 @@ function squash(text: string): string {
   return text.replace(/[ \t\n\r\f]+/g, " ");
 }
 
+function firstMathChild(node: Dom): MathTree | string | null {
+  for (const kid of kidsOf(node)) {
+    const tree = mathTree(kid);
+    if (tree !== null) return tree;
+  }
+  return null;
+}
+
+function mathAttrs(node: Dom): Record<string, string> {
+  const attrs: Record<string, string> = {};
+  for (const name of MATH_ATTRS) {
+    const value = node.getAttribute?.(name);
+    if (value !== null && value !== undefined) attrs[name] = value;
+  }
+  return attrs;
+}
+
 // The MathML of a formula as a tree of allowed tags. An element that is not on the list becomes its text.
 export function mathTree(node: Dom): MathTree | string | null {
   if (node.nodeType === TEXT) {
@@ -136,28 +153,17 @@ export function mathTree(node: Dom): MathTree | string | null {
   if (node.nodeType !== ELEMENT) return null;
   const tag = tagOf(node);
   if (tag === "annotation" || tag === "annotation-xml") return null;
-  if (tag === "semantics") {
-    for (const kid of kidsOf(node)) {
-      const tree = mathTree(kid);
-      if (tree !== null) return tree;
-    }
-    return null;
-  }
+  if (tag === "semantics") return firstMathChild(node);
   if (!MATH_TAGS.has(tag)) {
     const text = squash(textOf(node)).trim();
     return text === "" ? null : { tag: "mtext", attrs: {}, kids: [text] };
-  }
-  const attrs: Record<string, string> = {};
-  for (const name of MATH_ATTRS) {
-    const value = node.getAttribute?.(name);
-    if (value !== null && value !== undefined) attrs[name] = value;
   }
   const kids: (MathTree | string)[] = [];
   for (const kid of kidsOf(node)) {
     const tree = mathTree(kid);
     if (tree !== null) kids.push(tree);
   }
-  return { tag, attrs, kids };
+  return { tag, attrs: mathAttrs(node), kids };
 }
 
 // How much there is to read in a formula. A symbol, a number or a word counts 1, and a bracket or a comma a quarter.
@@ -265,31 +271,66 @@ function isEquationTable(tag: string, classes: string[]): boolean {
   return tag === "table" && (classes.includes("ltx_equation") || classes.includes("ltx_equationgroup") || classes.includes("ltx_eqn_table"));
 }
 
+function isSkippedClass(classes: readonly string[]): boolean {
+  return classes.some((name) => SKIP_CLASSES.includes(name));
+}
+
+function isOpaqueMedia(tag: string, classes: readonly string[]): boolean {
+  return tag === "svg" || tag === "img" || tag === "picture" || tag === "canvas" || tag === "video" || tag === "table" || classes.includes("ltx_tabular");
+}
+
+function isRunInHeading(classes: readonly string[]): boolean {
+  return classes.includes("ltx_title_theorem") || classes.includes("ltx_title_proof") || classes.includes("ltx_title_paragraph") || classes.includes("ltx_title_subparagraph");
+}
+
+function headingLevel(classes: readonly string[], tag: string): number {
+  let level = classes.includes("ltx_title_abstract") ? 1 : -1;
+  for (const name of classes) {
+    const found = LEVELS[name.replace("ltx_title_", "")];
+    if (name.startsWith("ltx_title_") && found !== undefined) level = found;
+  }
+  if (level >= 0) return level;
+  return /^h[1-6]$/.test(tag) ? Math.max(1, Number(tag[1]) - 1) : 4;
+}
+
+function blockEnvRole(classes: readonly string[]): Role | null {
+  if (classes.includes("ltx_theorem")) return "statement";
+  if (classes.includes("ltx_proof")) return "proof";
+  if (classes.includes("ltx_abstract")) return "abstract";
+  return null;
+}
+
+function equationRow(tr: Dom): Row | null {
+  const row: Row = { cells: [], tag: "" };
+  for (const cell of kidsOf(tr)) {
+    const cellTag = tagOf(cell);
+    if (cellTag !== "td" && cellTag !== "th") continue;
+    const classes = classesOf(cell);
+    if (classes.includes("ltx_eqn_center_padleft") || classes.includes("ltx_eqn_center_padright")) continue;
+    const runs: Run[] = [];
+    inline(cell, runs);
+    const trimmed = trimRuns(runs);
+    if (classes.includes("ltx_eqn_eqno")) {
+      row.tag = plain(trimmed);
+      continue;
+    }
+    if (trimmed.length === 0) continue;
+    const align = classes.includes("ltx_align_right") ? "right" : classes.includes("ltx_align_left") ? "left" : "center";
+    row.cells.push({ align, runs: trimmed });
+  }
+  return row.cells.length > 0 ? row : null;
+}
+
 function equationRows(table: Dom): Row[] {
   const rows: Row[] = [];
   const visit = (node: Dom): void => {
     for (const kid of kidsOf(node)) {
-      if (tagOf(kid) !== "tr") {
-        if (kid.nodeType === ELEMENT) visit(kid);
-        continue;
+      if (tagOf(kid) === "tr") {
+        const row = equationRow(kid);
+        if (row !== null) rows.push(row);
+      } else if (kid.nodeType === ELEMENT) {
+        visit(kid);
       }
-      const row: Row = { cells: [], tag: "" };
-      for (const cell of kidsOf(kid)) {
-        if (tagOf(cell) !== "td" && tagOf(cell) !== "th") continue;
-        const classes = classesOf(cell);
-        if (classes.includes("ltx_eqn_center_padleft") || classes.includes("ltx_eqn_center_padright")) continue;
-        const runs: Run[] = [];
-        inline(cell, runs);
-        const trimmed = trimRuns(runs);
-        if (classes.includes("ltx_eqn_eqno")) {
-          row.tag = plain(trimmed);
-          continue;
-        }
-        if (trimmed.length === 0) continue;
-        const align = classes.includes("ltx_align_right") ? "right" : classes.includes("ltx_align_left") ? "left" : "center";
-        row.cells.push({ align, runs: trimmed });
-      }
-      if (row.cells.length > 0) rows.push(row);
     }
   };
   visit(table);
@@ -345,7 +386,7 @@ export function extract(root: Dom): Paper {
     }
     if (text === "") return;
     flush();
-    if (classes.includes("ltx_title_theorem") || classes.includes("ltx_title_proof") || classes.includes("ltx_title_paragraph") || classes.includes("ltx_title_subparagraph")) {
+    if (isRunInHeading(classes)) {
       // A run-in heading: "Theorem 1 (Kegel)." or "Proof." It names what follows until the theorem or the proof ends.
       const label = text.replace(/[.:]\s*$/, "");
       const current = env();
@@ -356,14 +397,33 @@ export function extract(root: Dom): Paper {
       add("label", [label], [], anchor);
       return;
     }
-    let level = classes.includes("ltx_title_abstract") ? 1 : -1;
-    for (const name of classes) {
-      const found = LEVELS[name.replace("ltx_title_", "")];
-      if (name.startsWith("ltx_title_") && found !== undefined) level = found;
-    }
-    if (level < 0) level = /^h[1-6]$/.test(tag) ? Math.max(1, Number(tag[1]) - 1) : 4;
-    paper.outline.push({ title: text, level, block: paper.blocks.length });
+    paper.outline.push({ title: text, level: headingLevel(classes, tag), block: paper.blocks.length });
     add("heading", line, [], anchor);
+  }
+
+  function visitMath(node: Dom, id: string): void {
+    const run = mathRun(node);
+    if (run === null) return;
+    if (node.getAttribute?.("display") === "block") {
+      flush();
+      add("equation", [], [{ cells: [{ align: "center", runs: [run] }], tag: "" }], id || anchor);
+      return;
+    }
+    if (runs.length === 0) runsAnchor = anchor;
+    runs.push(run);
+  }
+
+  function visitBlock(node: Dom, classes: string[], id: string): void {
+    const outer = anchor;
+    if (id !== "") anchor = id;
+    const role = blockEnvRole(classes);
+    if (role !== null) within({ label: "", role }, node);
+    else {
+      flush();
+      for (const kid of kidsOf(node)) visit(kid);
+      flush();
+    }
+    anchor = outer;
   }
 
   function visit(node: Dom): void {
@@ -380,7 +440,7 @@ export function extract(root: Dom): Paper {
       collectAuthors(node, paper.authors);
       return;
     }
-    if (classes.some((name) => SKIP_CLASSES.includes(name))) return;
+    if (isSkippedClass(classes)) return;
     if (classes.includes("ltx_tag_item")) {
       // A bullet says nothing. A number or a letter does: "(2)" is what the text refers to later.
       const text = squash(textOf(node)).trim();
@@ -388,18 +448,8 @@ export function extract(root: Dom): Paper {
       return;
     }
     const id = node.getAttribute?.("id") ?? "";
-    const outer = anchor;
-
     if (tag === "math") {
-      const run = mathRun(node);
-      if (run === null) return;
-      if (node.getAttribute?.("display") === "block") {
-        flush();
-        add("equation", [], [{ cells: [{ align: "center", runs: [run] }], tag: "" }], id || anchor);
-      } else {
-        if (runs.length === 0) runsAnchor = anchor;
-        runs.push(run);
-      }
+      visitMath(node, id);
       return;
     }
     if (isEquationTable(tag, classes)) {
@@ -413,7 +463,7 @@ export function extract(root: Dom): Paper {
       figure(node, id || anchor);
       return;
     }
-    if (tag === "svg" || tag === "img" || tag === "picture" || tag === "canvas" || tag === "video" || tag === "table" || classes.includes("ltx_tabular")) {
+    if (isOpaqueMedia(tag, classes)) {
       // A drawing or a table of data cannot be read a word at a time. The reader names it and links to the paper.
       flush();
       add("label", [tag === "table" || classes.includes("ltx_tabular") ? "Table: see the paper" : "Picture: see the paper"], [], id || anchor);
@@ -436,16 +486,7 @@ export function extract(root: Dom): Paper {
       for (const kid of kidsOf(node)) visit(kid);
       return;
     }
-    if (id !== "") anchor = id;
-    if (classes.includes("ltx_theorem")) within({ label: "", role: "statement" }, node);
-    else if (classes.includes("ltx_proof")) within({ label: "", role: "proof" }, node);
-    else if (classes.includes("ltx_abstract")) within({ label: "", role: "abstract" }, node);
-    else {
-      flush();
-      for (const kid of kidsOf(node)) visit(kid);
-      flush();
-    }
-    anchor = outer;
+    visitBlock(node, classes, id);
   }
 
   // A figure gives its number and its caption. The picture itself stays in the paper.
