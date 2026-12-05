@@ -220,7 +220,9 @@ def load_geo():
             ):
                 table[parts[0]].append((float(parts[1]), float(parts[2])))
     hawker = {}
-    for ft in json.load(open(geo / "hawker.geojson"))["features"]:
+    with (geo / "hawker.geojson").open() as f:
+        hawker_features = json.load(f)["features"]
+    for ft in hawker_features:
         p = ft["properties"]
         lon, lat = ft["geometry"]["coordinates"][:2]
         code = str(p.get("ADDRESSPOSTALCODE") or "").zfill(6)
@@ -231,7 +233,9 @@ def load_geo():
         pts.sort()
         known[code] = pts[len(pts) // 2]
     areas = []
-    for ft in json.load(open(geo / "planning.geojson"))["features"]:
+    with (geo / "planning.geojson").open() as f:
+        planning_features = json.load(f)["features"]
+    for ft in planning_features:
         p = ft["properties"]
         name = "Central Area" if p.get("CA_IND") == "Y" else p["PLN_AREA_N"].title()
         g = ft["geometry"]
@@ -301,9 +305,10 @@ def metres(a: tuple[float, float], b: tuple[float, float]) -> float:
 def load_classes() -> dict[str, set[str]]:
     out = {}
     for path in (CACHE / "posts").glob("*.classes.jsonl"):
-        for line in path.open():
-            r = json.loads(line)
-            out[r["url"]] = set(r["classes"])
+        with path.open() as f:
+            for line in f:
+                r = json.loads(line)
+                out[r["url"]] = set(r["classes"])
     return out
 
 
@@ -311,7 +316,8 @@ def load_articles():
     classes = load_classes()
     arts = []
     for path in sorted((CACHE / "parsed").glob("*.jsonl")):
-        rows = [json.loads(line) for line in path.open()]
+        with path.open() as f:
+            rows = [json.loads(line) for line in f]
         # The share of articles published before the window that carry a modified date inside it.
         full = next(
             (
@@ -324,14 +330,12 @@ def load_articles():
             ),
             None,
         )
-        dates = (
-            [
-                (json.loads(line)["date"], json.loads(line)["modified"])
-                for line in full.open()
-            ]
-            if full
-            else []
-        )
+        dates = []
+        if full:
+            with full.open() as f:
+                for line in f:
+                    row = json.loads(line)
+                    dates.append((row["date"], row["modified"]))
         before = [m for d, m in dates if d < WINDOW]
         mass = (
             bool(before)
@@ -382,22 +386,25 @@ VENUE_END = r"(?:Food Centre|Food Center|Hawker Centre|Market & Food Centre|Mark
 VENUE_RE = re.compile(rf"\b((?:[A-Z0-9][\w'&+@.-]*\s+){{0,5}}{VENUE_END})\b")
 
 
+def _iter_postal_addrs(arts):
+    for a in arts:
+        for it in a["items"]:
+            for ad in it["addrs"]:
+                if ad.get("postal") and ad.get("line"):
+                    yield ad
+
+
 def learn_venues(arts, hawker) -> dict[str, str]:
     """Building and hawker centre names -> postal code, learned from address lines that carry both."""
     votes: dict[str, Counter] = defaultdict(Counter)
     for code, (name, _, _) in hawker.items():
         if name:
             votes[norm(name)][code] += 5
-    for a in arts:
-        for it in a["items"]:
-            for ad in it["addrs"]:
-                if not ad.get("postal") or not ad.get("line"):
-                    continue
-                for seg in re.split(r",|\(|\)|⏎", ad["line"]):
-                    seg = seg.strip()
-                    m = VENUE_RE.search(seg)
-                    if m and not re.match(r"^\d", m[1]):
-                        votes[norm(m[1])][ad["postal"]] += 1
+    for ad in _iter_postal_addrs(arts):
+        for seg in re.split(r",|\(|\)|⏎", ad["line"]):
+            m = VENUE_RE.search(seg.strip())
+            if m and not re.match(r"^\d", m[1]):
+                votes[norm(m[1])][ad["postal"]] += 1
     out = {}
     for name, c in votes.items():
         code, n = c.most_common(1)[0]
@@ -445,13 +452,10 @@ def street_key(text: str) -> str:
 def learn_streets(arts) -> dict[str, str]:
     """House number and street -> postal code, learned from address lines that carry both."""
     votes: dict[str, Counter] = defaultdict(Counter)
-    for a in arts:
-        for it in a["items"]:
-            for ad in it["addrs"]:
-                if ad.get("postal") and ad.get("line"):
-                    key = street_key(ad["line"])
-                    if key:
-                        votes[key][ad["postal"]] += 1
+    for ad in _iter_postal_addrs(arts):
+        key = street_key(ad["line"])
+        if key:
+            votes[key][ad["postal"]] += 1
     return {
         k: c.most_common(1)[0][0]
         for k, c in votes.items()
@@ -473,39 +477,40 @@ def venue_postal(text: str, venues: dict[str, str]) -> str:
 # ---------------------------------------------------------------- places
 
 
-def main() -> None:
-    geo = Geo()
-    arts = load_articles()
-    venues = learn_venues(arts, geo.hawker)
-    streets = learn_streets(arts)
-    report = Counter()
+def _resolve_postal(ad, article_title, title_code_box, venues, streets, report) -> str:
+    code = ad.get("postal") or ""
+    if code:
+        return code
+    report["addresses with no postal code"] += 1
+    venue_text = ad.get("venue") or ""
+    code = venue_postal(venue_text, venues)
+    if code:
+        report["addresses with no postal code, placed by the building name"] += 1
+        return code
+    code = streets.get(street_key(venue_text), "")
+    if code:
+        report["addresses with no postal code, placed by the street address"] += 1
+        return code
+    if not ad.get("unit"):
+        return ""
+    if title_code_box[0] is None:
+        title_code_box[0] = venue_postal(article_title, venues)
+    if title_code_box[0]:
+        report[
+            "addresses with no postal code, placed by the building in the title"
+        ] += 1
+    return title_code_box[0]
+
+
+def _collect_mentions(arts, geo, venues, streets, report) -> list[dict]:
     mentions = []  # dicts: article index, name, postal, unit, lat, lon, prices, line
     for ai, a in enumerate(arts):
-        title_code = None
+        title_code_box: list[str | None] = [None]
         for it in a["items"]:
             for ad in it["addrs"]:
-                code = ad.get("postal") or ""
-                if not code:
-                    report["addresses with no postal code"] += 1
-                    code = venue_postal(ad.get("venue") or "", venues)
-                    if code:
-                        report[
-                            "addresses with no postal code, placed by the building name"
-                        ] += 1
-                    else:
-                        code = streets.get(street_key(ad.get("venue") or ""), "")
-                        if code:
-                            report[
-                                "addresses with no postal code, placed by the street address"
-                            ] += 1
-                    if not code and ad.get("unit"):
-                        if title_code is None:
-                            title_code = venue_postal(a["title"], venues)
-                        code = title_code
-                        if code:
-                            report[
-                                "addresses with no postal code, placed by the building in the title"
-                            ] += 1
+                code = _resolve_postal(
+                    ad, a["title"], title_code_box, venues, streets, report
+                )
                 if not code:
                     continue
                 lat, lon, town, how = geo.find(code)
@@ -527,9 +532,34 @@ def main() -> None:
                         "prices": it["prices"],
                     }
                 )
-    print(f"{len(mentions)} mentions with a place on the map", flush=True)
+    return mentions
 
-    # Union mentions of the same name at the same postal code or within 300 m.
+
+def _mention_tokens(name: str) -> set[str]:
+    return set(tokens(name)) or {norm(name)}
+
+
+def _can_merge_mentions(mi: dict, mj: dict) -> bool:
+    if (
+        mj["postal"] != mi["postal"]
+        and metres((mi["lat"], mi["lon"]), (mj["lat"], mj["lon"])) > 300
+    ):
+        return False
+    if not same_name(mi["name"], mj["name"]):
+        return False
+    if (
+        mi["unit"]
+        and mj["unit"]
+        and mi["unit"] != mj["unit"]
+        and norm(mi["name"]) != norm(mj["name"])
+        and "".join(tokens(mi["name"])) != "".join(tokens(mj["name"]))
+    ):
+        return False
+    return True
+
+
+def _cluster_mentions(mentions: list[dict]) -> dict[int, list[int]]:
+    """Union mentions of the same name at the same postal code or within 300 m."""
     parent = list(range(len(mentions)))
 
     def find(x: int) -> int:
@@ -541,6 +571,7 @@ def main() -> None:
     grid: dict[tuple[int, int], list[int]] = defaultdict(list)
     for i, m in enumerate(mentions):
         grid[(int(m["lat"] / 0.003), int(m["lon"] / 0.003))].append(i)
+
     for (gy, gx), cell in grid.items():
         near = [
             j
@@ -550,143 +581,136 @@ def main() -> None:
         ]
         byname: dict[str, list[int]] = defaultdict(list)
         for j in near:
-            for t in set(tokens(mentions[j]["name"])) or {norm(mentions[j]["name"])}:
-                byname[t].append(j)
+            for tok in _mention_tokens(mentions[j]["name"]):
+                byname[tok].append(j)
         for i in cell:
             mi = mentions[i]
+            squashed_i = "".join(tokens(mi["name"]))
             cands = {
                 j
-                for t in (set(tokens(mi["name"])) or {norm(mi["name"])})
-                for j in byname.get(t, [])
+                for tok in _mention_tokens(mi["name"])
+                for j in byname.get(tok, [])
                 if j > i
             }
             # squashed spellings ("Raja Rani" and "Rajarani") share no word: compare them directly at the same postal code
-            for j in cands | {
+            cands |= {
                 j
                 for j in near
                 if j > i
                 and mentions[j]["postal"] == mi["postal"]
-                and "".join(tokens(mentions[j]["name"])) == "".join(tokens(mi["name"]))
-            }:
-                mj = mentions[j]
-                if find(i) == find(j):
-                    continue
-                if (
-                    mj["postal"] != mi["postal"]
-                    and metres((mi["lat"], mi["lon"]), (mj["lat"], mj["lon"])) > 300
-                ):
-                    continue
-                if not same_name(mi["name"], mj["name"]):
-                    continue
-                if (
-                    mi["unit"]
-                    and mj["unit"]
-                    and mi["unit"] != mj["unit"]
-                    and norm(mi["name"]) != norm(mj["name"])
-                    and "".join(tokens(mi["name"])) != "".join(tokens(mj["name"]))
-                ):
-                    continue
-                parent[find(j)] = find(i)
+                and "".join(tokens(mentions[j]["name"])) == squashed_i
+            }
+            for j in cands:
+                if find(i) != find(j) and _can_merge_mentions(mi, mentions[j]):
+                    parent[find(j)] = find(i)
+
     groups: dict[int, list[int]] = defaultdict(list)
     for i in range(len(mentions)):
         groups[find(i)].append(i)
+    return groups
 
-    places = []
-    for members in groups.values():
-        ms = [mentions[i] for i in members]
-        name = Counter(m["name"] for m in ms).most_common(1)[0][0]
-        postal = Counter(m["postal"] for m in ms).most_common(1)[0][0]
-        unit = next(
-            iter(
-                [
-                    u
-                    for u, _ in Counter(
-                        m["unit"] for m in ms if m["unit"] and m["postal"] == postal
-                    ).most_common(1)
-                ]
-            ),
-            "",
-        )
-        lat, lon, town, how = geo.find(postal)
-        a_idx = sorted({m["a"] for m in ms})
-        # kind and cuisine by votes
-        kind = Counter()
-        cui = Counter()
-        if postal in geo.hawker:
-            kind["h"] += 6
-        if FAST.search(name):
-            kind["f"] += 8
-        if CAFE_WORD.search(name):
-            kind["c"] += 3
-        if REST_WORD.search(name):
-            kind["r"] += 3
-        if HAWKER_DISH.search(name):
-            kind["h"] += 2
-        kind["h"] += min(6, 3 * sum(1 for m in ms if HAWKER_WORD.search(m["line"])))
-        for ai in a_idx:
-            a = arts[ai]
-            single = len(a["items"]) == 1
-            cl = " ".join(sorted(a["classes"]))
-            title = a["title"]
-            if single:
-                if HAWKER_CLASS.search(cl):
-                    kind["h"] += 3
-                if CAFE_CLASS.search(cl):
-                    kind["c"] += 2
-                if REST_CLASS.search(cl):
-                    kind["r"] += 2
-                for c, key in CLASS_CUISINE:
-                    if key in cl:
-                        cui[c] += 3
-            # A title votes only when it names one kind: "40 Best Cafes, Restaurants And Stalls" says nothing.
-            said = [k for k, rx in TITLE_KIND if rx.search(title)]
-            if len(said) == 1:
-                kind[said[0]] += 2 if single else 1
-        for c, rx in CUISINE_RE:
-            if rx.search(name):
-                cui[c] += 4
-        dishes = " ".join(p[0] for m in ms for p in m["prices"])
-        for c, rx in CUISINE_RE:
-            n = len(rx.findall(dishes))
-            if n:
-                cui[c] += min(n, 3)
-        # Ties go to fast food, then hawker, then cafe, then restaurant. A place with no vote is a restaurant.
-        k = (
-            max("fhcr", key=lambda x: (kind[x], -"fhcr".index(x)))
-            if max(kind.values(), default=0) > 0
-            else "r"
-        )
-        cuisine = cui.most_common(1)[0][0] if cui else ("Local" if k == "h" else "")
-        dates = sorted(arts[ai]["date"] for ai in a_idx)
-        closed = any(arts[ai]["closed"] and len(arts[ai]["items"]) == 1 for ai in a_idx)
-        places.append(
-            {
-                "members": members,
-                "name": name,
-                "postal": postal,
-                "unit": unit,
-                "lat": lat,
-                "lon": lon,
-                "town": town,
-                "geo": how,
-                "kind": k,
-                "cuisine": cuisine,
-                "first": dates[0],
-                "last": dates[-1],
-                "closed": int(closed),
-                "arts": a_idx,
-            }
-        )
-    places.sort(key=lambda p: (p["town"], norm(p["name"]), p["postal"]))
-    for n, p in enumerate(places):
-        p["id"] = f"s{n:05d}"
-    place_of = {i: p["id"] for p in places for i in p["members"]}
 
+def _vote_article(a: dict, kind: Counter, cui: Counter) -> None:
+    single = len(a["items"]) == 1
+    if single:
+        cl = " ".join(sorted(a["classes"]))
+        if HAWKER_CLASS.search(cl):
+            kind["h"] += 3
+        if CAFE_CLASS.search(cl):
+            kind["c"] += 2
+        if REST_CLASS.search(cl):
+            kind["r"] += 2
+        for c, key in CLASS_CUISINE:
+            if key in cl:
+                cui[c] += 3
+    # A title votes only when it names one kind: "40 Best Cafes, Restaurants And Stalls" says nothing.
+    said = [k for k, rx in TITLE_KIND if rx.search(a["title"])]
+    if len(said) == 1:
+        kind[said[0]] += 2 if single else 1
+
+
+def _build_place(
+    members: list[int], mentions: list[dict], arts: list[dict], geo: Geo
+) -> dict:
+    ms = [mentions[i] for i in members]
+    name = Counter(m["name"] for m in ms).most_common(1)[0][0]
+    postal = Counter(m["postal"] for m in ms).most_common(1)[0][0]
+    unit_counts = Counter(
+        m["unit"] for m in ms if m["unit"] and m["postal"] == postal
+    ).most_common(1)
+    unit = unit_counts[0][0] if unit_counts else ""
+    lat, lon, town, how = geo.find(postal)
+    a_idx = sorted({m["a"] for m in ms})
+
+    kind: Counter = Counter()
+    cui: Counter = Counter()
+    if postal in geo.hawker:
+        kind["h"] += 6
+    if FAST.search(name):
+        kind["f"] += 8
+    if CAFE_WORD.search(name):
+        kind["c"] += 3
+    if REST_WORD.search(name):
+        kind["r"] += 3
+    if HAWKER_DISH.search(name):
+        kind["h"] += 2
+    kind["h"] += min(6, 3 * sum(1 for m in ms if HAWKER_WORD.search(m["line"])))
+    for ai in a_idx:
+        _vote_article(arts[ai], kind, cui)
+    for c, rx in CUISINE_RE:
+        if rx.search(name):
+            cui[c] += 4
+    dishes = " ".join(p[0] for m in ms for p in m["prices"])
+    for c, rx in CUISINE_RE:
+        n = len(rx.findall(dishes))
+        if n:
+            cui[c] += min(n, 3)
+
+    # Ties go to fast food, then hawker, then cafe, then restaurant. A place with no vote is a restaurant.
+    k = (
+        max("fhcr", key=lambda x: (kind[x], -"fhcr".index(x)))
+        if max(kind.values(), default=0) > 0
+        else "r"
+    )
+    cuisine = cui.most_common(1)[0][0] if cui else ("Local" if k == "h" else "")
+    dates = sorted(arts[ai]["date"] for ai in a_idx)
+    closed = any(arts[ai]["closed"] and len(arts[ai]["items"]) == 1 for ai in a_idx)
+    return {
+        "members": members,
+        "name": name,
+        "postal": postal,
+        "unit": unit,
+        "lat": lat,
+        "lon": lon,
+        "town": town,
+        "geo": how,
+        "kind": k,
+        "cuisine": cuisine,
+        "first": dates[0],
+        "last": dates[-1],
+        "closed": int(closed),
+        "arts": a_idx,
+    }
+
+
+def _tsv_writer(f):
+    return csv.writer(
+        f,
+        delimiter="\t",
+        lineterminator="\n",
+        quoting=csv.QUOTE_NONE,
+        escapechar="\\",
+    )
+
+
+def _write_tables(places: list[dict], mentions: list[dict], arts: list[dict]):
     RAW.mkdir(parents=True, exist_ok=True)
+    place_of = {i: p["id"] for p in places for i in p["members"]}
     used = sorted({m["a"] for m in mentions})
     aid = {ai: f"a{n:05d}" for n, ai in enumerate(used)}
-    n_places = Counter()
+    n_places: Counter = Counter()
     seen_pairs = set()
+
     with (RAW / "mentions.tsv").open("w") as f:
         f.write("article_id\tplace_id\n")
         for i, m in enumerate(mentions):
@@ -696,14 +720,9 @@ def main() -> None:
             seen_pairs.add(pair)
             n_places[m["a"]] += 1
             f.write("\t".join(pair) + "\n")
+
     with (RAW / "articles.tsv").open("w") as f:
-        w = csv.writer(
-            f,
-            delimiter="\t",
-            lineterminator="\n",
-            quoting=csv.QUOTE_NONE,
-            escapechar="\\",
-        )
+        w = _tsv_writer(f)
         w.writerow(
             [
                 "article_id",
@@ -740,14 +759,9 @@ def main() -> None:
                     a["title"].replace("\t", " "),
                 ]
             )
+
     with (RAW / "places.tsv").open("w") as f:
-        w = csv.writer(
-            f,
-            delimiter="\t",
-            lineterminator="\n",
-            quoting=csv.QUOTE_NONE,
-            escapechar="\\",
-        )
+        w = _tsv_writer(f)
         w.writerow(
             [
                 "id",
@@ -790,15 +804,10 @@ def main() -> None:
                     len({arts[ai]["outlet"] for ai in g}),
                 ]
             )
+
     rows = 0
     with (RAW / "prices.tsv").open("w") as f:
-        w = csv.writer(
-            f,
-            delimiter="\t",
-            lineterminator="\n",
-            quoting=csv.QUOTE_NONE,
-            escapechar="\\",
-        )
+        w = _tsv_writer(f)
         w.writerow(["place_id", "dish", "sgd", "mark", "note", "date", "article_id"])
         done = set()
         for i, m in enumerate(mentions):
@@ -821,6 +830,25 @@ def main() -> None:
                     ]
                 )
                 rows += 1
+    return used, seen_pairs, rows
+
+
+def main() -> None:
+    geo = Geo()
+    arts = load_articles()
+    venues = learn_venues(arts, geo.hawker)
+    streets = learn_streets(arts)
+    report: Counter = Counter()
+    mentions = _collect_mentions(arts, geo, venues, streets, report)
+    print(f"{len(mentions)} mentions with a place on the map", flush=True)
+
+    groups = _cluster_mentions(mentions)
+    places = [_build_place(members, mentions, arts, geo) for members in groups.values()]
+    places.sort(key=lambda p: (p["town"], norm(p["name"]), p["postal"]))
+    for n, p in enumerate(places):
+        p["id"] = f"s{n:05d}"
+
+    used, seen_pairs, rows = _write_tables(places, mentions, arts)
     guides = sum(1 for ai in used if arts[ai].get("guide"))
     print(
         f"{len(places)} places, {len(used)} articles ({guides} guides), {len(seen_pairs)} mentions, {rows} price rows"
