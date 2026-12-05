@@ -194,30 +194,32 @@ function derivePer(price: string, pack: string, unit: string): string | undefine
 // The note behind each noted shop row, for its offer end date.
 const noted = new WeakMap<Shelf, Note>();
 
+function applyProductNote(rows: Shelf[], seen: Map<Shelf, string>, category: LifeCategory, note: Note): void {
+  const same = category.shelf.filter((row) => itemId(row[0]) === note.id);
+  const first = same[0];
+  if (!first) return;
+  const { price = "", pack = "", per = "", shop = "", url = "", date = "", until = "" } = note.fields;
+  const unit = unitOf(same);
+  const resolvedPer = unit === "" ? "" : (derivePer(price, pack, unit) ?? per);
+  if (unit !== "" && resolvedPer === "") throw new Error(`notes/products.tsv: "${note.text}" needs the field per, its unit price for "${unit.trim()}"`);
+  const matches = (row: Shelf): boolean => row[0] === first[0] && row[2] === url;
+  const at = rows.findIndex(matches);
+  if (at !== rows.findLastIndex(matches)) {
+    throw new Error(`notes/products.tsv: item ${note.id} has multiple listings at ${url}. Update the specific listing in the base data.`);
+  }
+  // A refreshed product keeps its name, so the id of its check stays the same.
+  const name = rows[at]?.[1] ?? note.text;
+  const row: Shelf = [first[0], name, url, shop, `S$${price}${until === "" ? "" : ` (till ${shortDate(until)})`}`, pack, resolvedPer === "" ? "n/a" : `S$${resolvedPer}${unit}`, 0];
+  if (at < 0) rows.push(row);
+  else rows[at] = row;
+  seen.set(row, date);
+  noted.set(row, note);
+}
+
 function shelfOf(category: LifeCategory, products: readonly Note[]): { rows: Shelf[]; seen: Map<Shelf, string> } {
   const rows = [...category.shelf];
   const seen = new Map<Shelf, string>();
-  for (const note of products) {
-    const same = category.shelf.filter((row) => itemId(row[0]) === note.id);
-    const first = same[0];
-    if (!first) continue;
-    const { price = "", pack = "", per = "", shop = "", url = "", date = "", until = "" } = note.fields;
-    const unit = unitOf(same);
-    const resolvedPer = unit === "" ? "" : (derivePer(price, pack, unit) ?? per);
-    if (unit !== "" && resolvedPer === "") throw new Error(`notes/products.tsv: "${note.text}" needs the field per, its unit price for "${unit.trim()}"`);
-    const matches = (row: Shelf): boolean => row[0] === first[0] && row[2] === url;
-    const at = rows.findIndex(matches);
-    if (at !== rows.findLastIndex(matches)) {
-      throw new Error(`notes/products.tsv: item ${note.id} has multiple listings at ${url}. Update the specific listing in the base data.`);
-    }
-    // A refreshed product keeps its name, so the id of its check stays the same.
-    const name = rows[at]?.[1] ?? note.text;
-    const row: Shelf = [first[0], name, url, shop, `S$${price}${until === "" ? "" : ` (till ${shortDate(until)})`}`, pack, resolvedPer === "" ? "n/a" : `S$${resolvedPer}${unit}`, 0];
-    if (at < 0) rows.push(row);
-    else rows[at] = row;
-    seen.set(row, date);
-    noted.set(row, note);
-  }
+  for (const note of products) applyProductNote(rows, seen, category, note);
   return { rows, seen };
 }
 
@@ -236,6 +238,22 @@ function buyOf(shelf: Shelf, seen: string): Buy {
   return { shelf, main, value: found ? amount(low) : Number.NaN, high: found ? amount(top) : Number.NaN, low, top, tail, verdict: verdictOf(shelf, read), fact: read?.text ?? "", source: read?.fields.url ?? "", seen };
 }
 
+function comparableBuys(buys: readonly Buy[]): boolean {
+  const tail = (buys[0]?.tail ?? "").toLowerCase();
+  return buys.every((buy) => Number.isFinite(buy.value) && buy.tail.toLowerCase() === tail);
+}
+
+function finalizeGroup(group: Group, day: string): void {
+  // Keep every dated observation, but never recommend a price after its final Singapore day.
+  group.eligible = group.buys.filter((buy) => (noted.get(buy.shelf)?.fields.until ?? day) >= day);
+  group.ranked = group.eligible.length > 0 && comparableBuys(group.eligible);
+  const passing = group.eligible.filter((buy) => buy.verdict === "pass");
+  if (group.ranked) group.eligible.sort((a, b) => a.value - b.value);
+  if (comparableBuys(group.buys)) group.buys.sort((a, b) => a.value - b.value);
+  // Where prices cannot be ranked, a lone product that passes is still the pick.
+  if (group.passes && (group.ranked || passing.length === 1)) group.pick = group.eligible.find((buy) => buy.verdict === "pass");
+}
+
 // Rows are ranked only when every row of the item has a figure in the same unit. The pick is the cheapest
 // product that passes the item's check. An item with no pass mark has no pick, only a lowest price: its
 // products may not be equals. An item whose check no product shows has no pick either.
@@ -251,20 +269,7 @@ function groupsOf(category: LifeCategory, day: string): Group[] {
     }
     group.buys.push(buyOf(shelf, seen.get(shelf) ?? ""));
   }
-  for (const group of groups) {
-    const comparable = (buys: readonly Buy[]): boolean => {
-      const tail = (buys[0]?.tail ?? "").toLowerCase();
-      return buys.every((buy) => Number.isFinite(buy.value) && buy.tail.toLowerCase() === tail);
-    };
-    // Keep every dated observation, but never recommend a price after its final Singapore day.
-    group.eligible = group.buys.filter((buy) => (noted.get(buy.shelf)?.fields.until ?? day) >= day);
-    group.ranked = group.eligible.length > 0 && comparable(group.eligible);
-    const passing = group.eligible.filter((buy) => buy.verdict === "pass");
-    if (group.ranked) group.eligible.sort((a, b) => a.value - b.value);
-    if (comparable(group.buys)) group.buys.sort((a, b) => a.value - b.value);
-    // Where prices cannot be ranked, a lone product that passes is still the pick.
-    if (group.passes && (group.ranked || passing.length === 1)) group.pick = group.eligible.find((buy) => buy.verdict === "pass");
-  }
+  for (const group of groups) finalizeGroup(group, day);
   return groups;
 }
 
@@ -275,25 +280,23 @@ function bucketOf(buckets: Bucket[], key: string, fallback: string): Bucket {
   return found;
 }
 
-// Puts every move, shop item and official price into its one spending group.
-function bucketsOf(): Bucket[] {
-  const day = buildDay || today();
-  const buckets: Bucket[] = SPENDING.map(([name, dollars, share]) => ({ name, id: slug(name), dollars, share, moves: [], notes: [], sets: [], official: [], series: [] }));
-  for (const category of LIFE) {
-    for (const move of [...category.moves, ...category.checks]) bucketOf(buckets, move.lead, category.spend).moves.push(move);
-    bucketOf(buckets, "", category.spend).notes.push(...category.notes);
-    for (const row of category.official) bucketOf(buckets, row[0], category.spend).official.push(row);
-    for (const row of category.series) bucketOf(buckets, row[0], category.spend).series.push(row);
-    for (const group of groupsOf(category, day)) {
-      const bucket = bucketOf(buckets, group.name, category.spend);
-      let set = bucket.sets.find((s) => s.name === category.name);
-      if (!set) {
-        set = { name: category.name, id: bucket.name === category.spend ? category.id : "", groups: [] };
-        bucket.sets.push(set);
-      }
-      set.groups.push(group);
+function addCategoryToBuckets(buckets: Bucket[], category: LifeCategory, day: string): void {
+  for (const move of [...category.moves, ...category.checks]) bucketOf(buckets, move.lead, category.spend).moves.push(move);
+  bucketOf(buckets, "", category.spend).notes.push(...category.notes);
+  for (const row of category.official) bucketOf(buckets, row[0], category.spend).official.push(row);
+  for (const row of category.series) bucketOf(buckets, row[0], category.spend).series.push(row);
+  for (const group of groupsOf(category, day)) {
+    const bucket = bucketOf(buckets, group.name, category.spend);
+    let set = bucket.sets.find((s) => s.name === category.name);
+    if (!set) {
+      set = { name: category.name, id: bucket.name === category.spend ? category.id : "", groups: [] };
+      bucket.sets.push(set);
     }
+    set.groups.push(group);
   }
+}
+
+function addAdviceNotesToBuckets(buckets: Bucket[]): void {
   // Advice from notes follows the advice of the post, highest points first.
   for (const note of [...notes.advice].sort((a, b) => b.points - a.points)) {
     const lever = LEVERS.find(([key]) => key === note.fields.lever)?.[0];
@@ -301,6 +304,14 @@ function bucketsOf(): Bucket[] {
     if (!lever || !bucket) continue;
     bucket.moves.push({ note, lever, lead: note.text, text: `${note.fields.why ?? ""} [Source](${note.fields.url ?? ""})`, worth: note.fields.worth ?? "" });
   }
+}
+
+// Puts every move, shop item and official price into its one spending group.
+function bucketsOf(): Bucket[] {
+  const day = buildDay || today();
+  const buckets: Bucket[] = SPENDING.map(([name, dollars, share]) => ({ name, id: slug(name), dollars, share, moves: [], notes: [], sets: [], official: [], series: [] }));
+  for (const category of LIFE) addCategoryToBuckets(buckets, category, day);
+  addAdviceNotesToBuckets(buckets);
   return buckets;
 }
 
@@ -575,6 +586,28 @@ export function lifeFigure(id: string): string {
   return `${anchors}${find}${count}<ol class="life-cats" aria-label="ALT" data-css="--life-base:${base}px">${buckets.map((bucket) => bucketRow(bucket, widest)).join("")}</ol>`;
 }
 
+function registerCategoryIds(
+  category: LifeCategory,
+  products: readonly Note[],
+  items: Map<string, string>,
+  checked: Map<string, "pass" | "record">,
+  advice: Map<string, Set<string>>,
+): void {
+  for (const row of category.shelf) {
+    const id = itemId(row[0]);
+    if ((items.get(id) ?? row[0]) !== row[0]) throw new Error(`life: the items "${items.get(id)}" and "${row[0]}" share the id ${id}`);
+    items.set(id, row[0]);
+  }
+  for (const row of shelfOf(category, products).rows) {
+    const answer = GOOD_CHECKS[row[0]]?.[1];
+    if (!answer) continue;
+    const id = productId(row);
+    if (checked.has(id)) throw new Error(`life: two products share the id ${id}`);
+    checked.set(id, answer);
+  }
+  for (const move of [...category.moves, ...category.checks]) advice.get(slug(REHOME[move.lead] ?? category.spend))?.add(move.lead.toLowerCase());
+}
+
 // The ids that a note may use: the products of items that have a quality check, every shop item, and every
 // spending group. A product comes with how its check is answered, and a group with the advice the post gives
 // it, in lower case. Two things with one id stop the build.
@@ -582,21 +615,7 @@ export function lifeIds(products: readonly Note[]): { checks: Map<string, "pass"
   const items = new Map<string, string>();
   const checked = new Map<string, "pass" | "record">();
   const advice = new Map(SPENDING.map(([name]) => [slug(name), new Set<string>()]));
-  for (const category of LIFE) {
-    for (const row of category.shelf) {
-      const id = itemId(row[0]);
-      if ((items.get(id) ?? row[0]) !== row[0]) throw new Error(`life: the items "${items.get(id)}" and "${row[0]}" share the id ${id}`);
-      items.set(id, row[0]);
-    }
-    for (const row of shelfOf(category, products).rows) {
-      const answer = GOOD_CHECKS[row[0]]?.[1];
-      if (!answer) continue;
-      const id = productId(row);
-      if (checked.has(id)) throw new Error(`life: two products share the id ${id}`);
-      checked.set(id, answer);
-    }
-    for (const move of [...category.moves, ...category.checks]) advice.get(slug(REHOME[move.lead] ?? category.spend))?.add(move.lead.toLowerCase());
-  }
+  for (const category of LIFE) registerCategoryIds(category, products, items, checked, advice);
   return { checks: checked, products: new Set(items.keys()), advice };
 }
 
@@ -647,43 +666,57 @@ function newest(a: string, b: string): string {
   return a.localeCompare(b) >= 0 ? a : b;
 }
 
+function eachBucketGroup(): { bucket: Bucket; group: Group }[] {
+  const entries: { bucket: Bucket; group: Group }[] = [];
+  for (const bucket of bucketsOf()) {
+    for (const set of bucket.sets) {
+      for (const group of set.groups) entries.push({ bucket, group });
+    }
+  }
+  return entries;
+}
+
+function productRow(bucketName: string, group: Group, unit: string, buy: Buy): Row {
+  const { shelf } = buy;
+  const [low, high] = money(shelf[4]);
+  const [perLow, perHigh] = money(shelf[6]);
+  return { id: itemId(group.name), item: group.name, group: bucketName, unit, product: shelf[1], shop: shelf[3], price: shelf[4], pack: shelf[5], unit_price: shelf[6], url: shelf[2], price_low_sgd: low, price_high_sgd: high, unit_price_low_sgd: perLow, unit_price_high_sgd: perHigh, as_of: shelfDay(buy), pick: buy === group.pick, listing: shelf[7] === 1, unit_price_per: perLow === null ? null : perOf(shelf[6]), until: noted.get(shelf)?.fields.until ?? null };
+}
+
 // Every product on the page, under the id of its item. The display columns stay as they were; the numbers
 // beside them are read from the same strings, and stay empty where the string holds no single price or range.
 export function productRows(): Row[] {
   const rows: Row[] = [];
-  for (const bucket of bucketsOf()) {
-    for (const set of bucket.sets) {
-      for (const group of set.groups) {
-        const unit = unitOf(group.buys.map((buy) => buy.shelf)).trim();
-        for (const buy of group.buys) {
-          const { shelf } = buy;
-          const [low, high] = money(shelf[4]);
-          const [perLow, perHigh] = money(shelf[6]);
-          rows.push({ id: itemId(group.name), item: group.name, group: bucket.name, unit, product: shelf[1], shop: shelf[3], price: shelf[4], pack: shelf[5], unit_price: shelf[6], url: shelf[2], price_low_sgd: low, price_high_sgd: high, unit_price_low_sgd: perLow, unit_price_high_sgd: perHigh, as_of: shelfDay(buy), pick: buy === group.pick, listing: shelf[7] === 1, unit_price_per: perLow === null ? null : perOf(shelf[6]), until: noted.get(shelf)?.fields.until ?? null });
-        }
-      }
-    }
+  for (const { bucket, group } of eachBucketGroup()) {
+    const unit = unitOf(group.buys.map((buy) => buy.shelf)).trim();
+    for (const buy of group.buys) rows.push(productRow(bucket.name, group, unit, buy));
   }
   return rows;
+}
+
+function checkRow(group: Group, buy: Buy): Row {
+  const read = notes.checks.find((note) => note.id === productId(buy.shelf));
+  const verdict = buy.verdict === "pass" || buy.verdict === "fail" || buy.verdict === "recorded" ? buy.verdict : null;
+  const listed = shelfDay(buy);
+  return { id: productId(buy.shelf), item: group.name, product: buy.shelf[1], shop: buy.shelf[3], url: buy.shelf[2], check: group.check, answer: group.passes ? "pass or fail" : "recorded", now: buy.verdict === "unknown" ? "" : `${buy.verdict}: ${buy.fact}`, verdict, fact: read ? read.text : null, as_of: read ? newest(listed, read.fields.date ?? "") : listed, source: read?.fields.url ?? buy.shelf[2], verdict_as_of: read?.fields.date ?? null };
 }
 
 // Every product of an item that has a quality check, with what a page showed, if anyone has read one.
 export function checkRows(): Row[] {
   const rows: Row[] = [];
-  for (const bucket of bucketsOf()) {
-    for (const set of bucket.sets) {
-      for (const group of set.groups) {
-        if (group.check === "") continue;
-        for (const buy of group.buys) {
-          const read = notes.checks.find((note) => note.id === productId(buy.shelf));
-          const verdict = buy.verdict === "pass" || buy.verdict === "fail" || buy.verdict === "recorded" ? buy.verdict : null;
-          const listed = shelfDay(buy);
-          rows.push({ id: productId(buy.shelf), item: group.name, product: buy.shelf[1], shop: buy.shelf[3], url: buy.shelf[2], check: group.check, answer: group.passes ? "pass or fail" : "recorded", now: buy.verdict === "unknown" ? "" : `${buy.verdict}: ${buy.fact}`, verdict, fact: read ? read.text : null, as_of: read ? newest(listed, read.fields.date ?? "") : listed, source: read?.fields.url ?? buy.shelf[2], verdict_as_of: read?.fields.date ?? null });
-        }
-      }
-    }
+  for (const { group } of eachBucketGroup()) {
+    if (group.check === "") continue;
+    for (const buy of group.buys) rows.push(checkRow(group, buy));
   }
   return rows;
+}
+
+function adviceRow(bucket: Bucket, move: Move & { note?: Note }): Row {
+  const link = [...move.text.matchAll(LINK)][0]?.[2];
+  const why = move.text.replace(LINK, "$1").replace(/\s*\bSource\b\s*$/, "").trim();
+  const blamed = move.note ? lineDay("notes/advice.tsv", [`${move.note.id}\t`, `\t${move.note.text}\t`]) : lineDay(DATA_FILE, [`lead: "${literal(move.lead)}"`]);
+  const day = !move.note && blamed <= BASE_MOVED ? BASE_READ : blamed;
+  return { id: bucket.id, group: bucket.name, share: bucket.share, lever: move.lever, advice: move.lead, why: why === "" ? null : why, worth: move.worth === "" ? null : move.worth, as_of: day, source: move.note?.fields.url ?? link ?? POST_URL, share_as_of: SHARE_YEAR };
 }
 
 // Every spending group and the advice it has, with the reason and the page the reason comes from. Advice the
@@ -691,15 +724,8 @@ export function checkRows(): Row[] {
 export function adviceRows(): Row[] {
   const rows: Row[] = [];
   for (const bucket of bucketsOf()) {
-    const share = bucket.share;
-    if (bucket.moves.length === 0) rows.push({ id: bucket.id, group: bucket.name, share, lever: null, advice: null, why: null, worth: null, as_of: null, source: null, share_as_of: SHARE_YEAR });
-    for (const move of bucket.moves) {
-      const link = [...move.text.matchAll(LINK)][0]?.[2];
-      const why = move.text.replace(LINK, "$1").replace(/\s*\bSource\b\s*$/, "").trim();
-      const blamed = move.note ? lineDay("notes/advice.tsv", [`${move.note.id}\t`, `\t${move.note.text}\t`]) : lineDay(DATA_FILE, [`lead: "${literal(move.lead)}"`]);
-      const day = !move.note && blamed <= BASE_MOVED ? BASE_READ : blamed;
-      rows.push({ id: bucket.id, group: bucket.name, share, lever: move.lever, advice: move.lead, why: why === "" ? null : why, worth: move.worth === "" ? null : move.worth, as_of: day, source: move.note?.fields.url ?? link ?? POST_URL, share_as_of: SHARE_YEAR });
-    }
+    if (bucket.moves.length === 0) rows.push({ id: bucket.id, group: bucket.name, share: bucket.share, lever: null, advice: null, why: null, worth: null, as_of: null, source: null, share_as_of: SHARE_YEAR });
+    for (const move of bucket.moves) rows.push(adviceRow(bucket, move));
   }
   return rows;
 }
@@ -717,29 +743,38 @@ function table(head: readonly string[], rows: readonly (readonly string[])[]): s
   return ["", `| ${head.join(" | ")} |`, `|${head.map(() => "---").join("|")}|`, ...rows.map((row) => `| ${row.map(cell).join(" | ")} |`)];
 }
 
+function bucketText(bucket: Bucket, api: string): string[] {
+  const products = shopCount(bucket);
+  const lines: string[] = [
+    "",
+    `### ${bucket.name}`,
+    "",
+    `Share of household spending: ${bucket.share.toFixed(1)}%, S$${bucket.dollars} a month.`,
+    "",
+    `Shop prices: ${products} rows of ${api}/products.txt where group is "${bucket.name}". Quality checks of those products: ${api}/checks.txt. The advice below is also in ${api}/advice.txt with a date on every row.`,
+  ];
+  LEVERS.forEach(([lever, name], index) => {
+    const moves = bucket.moves.filter((move) => move.lever === lever);
+    lines.push("", `${index + 1}. ${name}:`, "");
+    if (moves.length === 0) lines.push("- None found.");
+    for (const move of moves) lines.push(`- **${move.lead}**${move.worth === "" ? "" : ` (${move.worth})`}. ${marked(move.text)}`);
+  });
+  if (bucket.name === CALENDAR_HOME) {
+    lines.push(...table(["Item", "Cheapest", "Dearest", "Gap", "Years it held"], STRONGEST));
+    lines.push("", "The same patterns by month, for gaps of 3% or more. The figure in brackets is the gap between that good's cheapest and dearest month.");
+    lines.push(...table(["Month", "Usually cheapest", "Usually dearest"], MONTH_TABLE));
+  }
+  for (const note of bucket.notes) lines.push("", marked(note));
+  lines.push(...table(["Item", "Sep 2026", "1 year", "Long run a year", "Sep 2027 forecast", "Good deal at", "Month pattern"], bucket.official));
+  lines.push(...table(["Official series", "Index, Sep 2026", "1 year", "Since Sep 2015", "Sep 2027 forecast", "Month pattern"], bucket.series));
+  return lines;
+}
+
 // The same data as text, for the text version of the post and the agent API. Shop rows, checks and advice
 // are not repeated here: each has its one copy in a table with a date and a source on every row.
 export function lifeText(): string[] {
   const lines: string[] = [];
   const api = "https://teoyujie.org/api";
-  for (const bucket of bucketsOf()) {
-    const products = bucket.sets.reduce((n, set) => n + set.groups.reduce((m, group) => m + group.buys.length, 0), 0);
-    lines.push("", `### ${bucket.name}`, "", `Share of household spending: ${bucket.share.toFixed(1)}%, S$${bucket.dollars} a month.`, "");
-    lines.push(`Shop prices: ${products} rows of ${api}/products.txt where group is "${bucket.name}". Quality checks of those products: ${api}/checks.txt. The advice below is also in ${api}/advice.txt with a date on every row.`);
-    LEVERS.forEach(([lever, name], index) => {
-      const moves = bucket.moves.filter((move) => move.lever === lever);
-      lines.push("", `${index + 1}. ${name}:`, "");
-      if (moves.length === 0) lines.push("- None found.");
-      for (const move of moves) lines.push(`- **${move.lead}**${move.worth === "" ? "" : ` (${move.worth})`}. ${marked(move.text)}`);
-    });
-    if (bucket.name === CALENDAR_HOME) {
-      lines.push(...table(["Item", "Cheapest", "Dearest", "Gap", "Years it held"], STRONGEST));
-      lines.push("", "The same patterns by month, for gaps of 3% or more. The figure in brackets is the gap between that good's cheapest and dearest month.");
-      lines.push(...table(["Month", "Usually cheapest", "Usually dearest"], MONTH_TABLE));
-    }
-    for (const note of bucket.notes) lines.push("", marked(note));
-    lines.push(...table(["Item", "Sep 2026", "1 year", "Long run a year", "Sep 2027 forecast", "Good deal at", "Month pattern"], bucket.official));
-    lines.push(...table(["Official series", "Index, Sep 2026", "1 year", "Since Sep 2015", "Sep 2027 forecast", "Month pattern"], bucket.series));
-  }
+  for (const bucket of bucketsOf()) lines.push(...bucketText(bucket, api));
   return lines;
 }
