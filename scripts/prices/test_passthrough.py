@@ -107,9 +107,11 @@ class MainAndForecastCallsTest(unittest.TestCase):
         cost_log, _ = passthrough.composite([(cost_raw, 1)])
 
         models = {
-            "coffee": ("1.01.10.2", price, cost_log, "A", "world-a"),
-            "milk": ("1.01.4.1", price, None, None, "baseline"),
-            "electricity": ("1.03.2.3", price, None, None, "baseline"),
+            "coffee": passthrough.ModelChoice(
+                "1.01.10.2", price, cost_log, "A", "world-a"
+            ),
+            "milk": passthrough.ModelChoice("1.01.4.1", price),
+            "electricity": passthrough.ModelChoice("1.03.2.3", price),
         }
         calls_text = passthrough.forecast_calls(models, "2026-11-25")
         rows = [line.split("\t") for line in calls_text.strip().splitlines()]
@@ -139,12 +141,19 @@ class MainAndForecastCallsTest(unittest.TestCase):
         # Stale import series ends > 6 months before max(price) and must be skipped
         stale_import = {k: v for k, v in good_cost.items() if k <= max(price) - 10}
         goods = {
-            "coffee": (
+            "coffee": passthrough.GoodSpec(
                 "1.01.10.2",
-                [("wb", "Coffee, Robusta", 1), ("ct", "0901", 0, 3)],
+                (
+                    passthrough.DriverSpec("wb", "Coffee, Robusta", 1),
+                    passthrough.DriverSpec("ct", "0901", 3, partner=0),
+                ),
             ),
-            "hawker food": ("1.11.3.1", [("cpi", "1.01", 1)]),
-            "milk": ("1.01.4.1", [("ct", "0401", 0, 3)]),
+            "hawker food": passthrough.GoodSpec(
+                "1.11.3.1", (passthrough.DriverSpec("cpi", "1.01", 1),)
+            ),
+            "milk": passthrough.GoodSpec(
+                "1.01.4.1", (passthrough.DriverSpec("ct", "0401", 3, partner=0),)
+            ),
         }
         cpi = {
             "1.01.10.2": price,
