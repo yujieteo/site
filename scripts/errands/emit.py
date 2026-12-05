@@ -149,7 +149,6 @@ def main(out):
         return d
 
     index_towns = []
-    total_listed = set()
     for t in sorted(by_town):
         ps = by_town[t]
         lists = {}
@@ -179,7 +178,6 @@ def main(out):
             shop(p, [s["id"] for s in build.SV if s["id"] in p["entries"]]) for p in ps
         ]
         shops += [shop(p, sorted(sids), away=p["town"]) for p, sids in extra.values()]
-        total_listed.update(p["id"] for p in ps)
         dump(
             out / "data" / f"{slug(t)}.json",
             dict(town=t, shops=shops, lists=lists, away=away),
