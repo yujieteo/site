@@ -20,7 +20,7 @@ class PriceScopeTest(unittest.TestCase):
             "url": "https://example.sg/tan-yu-westgate/",
             "html": source,
         }
-        return branch_section(post, {"items": [item]}, item, ad, plain(source))
+        return branch_section(post, {"items": [item]}, item, plain(source))
 
     def test_guide_classified_from_original_headings(self):
         source = """<h2>1. Other shop</h2><p>Beef Bibimbap ($8).</p>

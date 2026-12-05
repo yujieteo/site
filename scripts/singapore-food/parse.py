@@ -11,6 +11,7 @@ Run:  uv run --no-project --with beautifulsoup4 --with lxml python scripts/singa
 from __future__ import annotations
 
 import csv
+from functools import partial
 import json
 import re
 import sys
@@ -667,13 +668,6 @@ RELATED_TAIL = re.compile(
 )
 
 
-def _strip_related_tail(blocks: list[tuple[str, str]]) -> list[tuple[str, str]]:
-    for i, (_, t) in enumerate(blocks):
-        if i > len(blocks) * 0.3 and RELATED_TAIL.match(t):
-            return blocks[:i]
-    return blocks
-
-
 def _name_address_blocks(
     blocks: list[tuple[str, str]],
     addr: list[int],
@@ -879,7 +873,10 @@ def _assign_multi_item_prices(
 
 def extract(blocks: list[tuple[str, str]], title: str, url: str = "") -> list[dict]:
     """Items of an article: each is a name, its addresses and the dish prices in its text."""
-    blocks = _strip_related_tail(blocks)
+    for i, (_, t) in enumerate(blocks):
+        if i > len(blocks) * 0.3 and RELATED_TAIL.match(t):
+            blocks = blocks[:i]
+            break
     # A heading that carries a unit number, such as "2. Chey Sua Carrot Cake (#02-30)", is its own address.
     addr = [
         i
@@ -1041,10 +1038,6 @@ def do_page(args):
         return None
 
 
-def _api(args):
-    return do_api(*args)
-
-
 def _write_parsed_outlet(out_path: Path, results) -> tuple[int, int, int, int]:
     n = with_items = places = prices = 0
     with out_path.open("w") as f:
@@ -1071,7 +1064,7 @@ def _parse_outlet(pool, name: str, out_dir: Path) -> None:
             print(f"{name}: no downloaded articles", flush=True)
             return
         with src.open() as src_file:
-            results = pool.imap(_api, ((line, name) for line in src_file), chunksize=20)
+            results = pool.imap(partial(do_api, outlet=name), src_file, chunksize=20)
             counts = _write_parsed_outlet(out_dir / f"{name}.jsonl", results)
     n, with_items, places, prices = counts
     print(

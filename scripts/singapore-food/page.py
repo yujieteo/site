@@ -9,13 +9,15 @@ The order of the fields of a place is the order that src/kit/entry/sgfood.ts rea
 
 from __future__ import annotations
 
+from collections import Counter, defaultdict
 import csv
+from dataclasses import dataclass
 import json
+from pathlib import Path
 import re
 import statistics
 import sys
-from collections import Counter, defaultdict
-from pathlib import Path
+from typing import Any
 
 from directory_identity import directory_identity
 
@@ -28,6 +30,30 @@ MICHELIN = {
     "star2": "2 stars",
     "star3": "3 stars",
 }
+
+
+@dataclass(frozen=True)
+class _DirectorySpec:
+    summary: dict[str, Any]
+    outlets: list[str]
+    towns: list[str]
+    cuisines: list[str]
+
+
+@dataclass(frozen=True)
+class _PriceEvidence:
+    quoted: dict[str, list[dict[str, str]]]
+    examples: dict[str, list[Any]]
+    unrepresentative: dict[str, list[str]]
+    ambiguous: set[tuple[str, str, str]]
+    withheld_ids: set[str]
+
+
+@dataclass(frozen=True)
+class _TownDishData:
+    by_town: dict[str, dict[str, list[dict[str, str]]]]
+    quoted: dict[str, list[dict[str, str]]]
+    arts: dict[str, str]
 
 
 def arg(name: str, default: Path) -> Path:
@@ -58,11 +84,11 @@ def directory_places(
 ) -> list[dict[str, str]]:
     """Overlay reviewed branch labels for browsing while preserving the fit and its tables."""
 
-    def branch(p):
+    def branch(p: dict[str, str]) -> tuple[str, str, str]:
         return p["name"], p["postal"], p["unit"]
 
     counts = Counter(branch(p) for p in study)
-    reviewed = {}
+    reviewed: dict[tuple[str, str, str], dict[str, str]] = {}
     for label in labels:
         key = branch(label)
         if key in reviewed:
@@ -76,7 +102,7 @@ def directory_places(
     ]
 
 
-def _write_json(path: Path, payload) -> None:
+def _write_json(path: Path, payload: Any) -> None:
     path.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")))
 
 
@@ -87,17 +113,15 @@ def _outlet_mask(place: dict[str, str], outlets: list[str]) -> int:
 
 def _partition_directory(
     directory: list[dict[str, str]],
-    summary: dict,
-    outlets: list[str],
-    towns: list[str],
-    cuisines: list[str],
-) -> tuple[list[list], list[list]]:
-    ti = {t: i for i, t in enumerate(towns)}
-    ci = {c: i for i, c in enumerate(cuisines)}
-    lead_v = set(summary["leaders_value"])
-    lead_b = set(summary["leaders_backing"])
-    top_col = f"p_top{summary.get('top', 20)}_value"
-    ranked, rest = [], []
+    spec: _DirectorySpec,
+) -> tuple[list[list[Any]], list[list[Any]]]:
+    ti = {t: i for i, t in enumerate(spec.towns)}
+    ci = {c: i for i, c in enumerate(spec.cuisines)}
+    lead_v = set(spec.summary["leaders_value"])
+    lead_b = set(spec.summary["leaders_backing"])
+    top_col = f"p_top{spec.summary.get('top', 20)}_value"
+    ranked: list[list[Any]] = []
+    rest: list[list[Any]] = []
     for p in directory:
         if p["ranked"] == "1":
             ranked.append(
@@ -129,7 +153,7 @@ def _partition_directory(
                     num(p[top_col], 3),
                     int(p["id"] in lead_v),
                     int(p["id"] in lead_b),
-                    _outlet_mask(p, outlets),
+                    _outlet_mask(p, spec.outlets),
                     p["michelin"],
                 ]
             )
@@ -143,7 +167,7 @@ def _partition_directory(
                     ti[p["town"]],
                     p["unit"],
                     num(p["pct_p50"]),
-                    _outlet_mask(p, outlets),
+                    _outlet_mask(p, spec.outlets),
                     p["michelin"],
                     int(p["price_rows"]),
                     num(p["own_median"], 2) if p["own_median"] else 0,
@@ -154,19 +178,16 @@ def _partition_directory(
 
 
 def _build_head(
-    summary: dict,
     places: list[dict[str, str]],
-    outlets: list[str],
-    towns: list[str],
-    cuisines: list[str],
-) -> dict:
+    spec: _DirectorySpec,
+) -> dict[str, Any]:
     return {
-        "asof": summary["asof"],
-        "cpi": summary["cpi"],
-        "outlets": outlets,
-        "towns": towns,
-        "slugs": [slug(t) for t in towns],
-        "cuisines": cuisines,
+        "asof": spec.summary["asof"],
+        "cpi": spec.summary["cpi"],
+        "outlets": spec.outlets,
+        "towns": spec.towns,
+        "slugs": [slug(t) for t in spec.towns],
+        "cuisines": spec.cuisines,
         "top": 20,
         "directoryAudit": directory_identity(places),
         "approximateTown": {
@@ -188,15 +209,16 @@ def _index_branches(
 
 
 def _build_ratings(
-    branch_ids: dict[tuple[str, str, str], list[str]], directory_audit: dict
-) -> dict:
-    ratings = {}
+    branch_ids: dict[tuple[str, str, str], list[str]],
+    directory_audit: dict[str, dict[str, Any]],
+) -> dict[str, dict[str, Any]]:
+    ratings: dict[str, dict[str, Any]] = {}
     for r in read(RAW / "ratings.tsv"):
         ids = branch_ids[r["name"], r["postal"], r["unit"]]
         if len(ids) != 1:
             continue
         pid = ids[0]
-        entry = {
+        entry: dict[str, Any] = {
             "stars": float(r["stars"]),
             "reviews": int(r["reviews"]) if r["reviews"] else None,
             "url": r["url"],
@@ -215,7 +237,7 @@ def _build_ratings(
 
 def _load_quoted_prices(
     branch_ids: dict[tuple[str, str, str], list[str]],
-) -> tuple[dict[str, list[dict[str, str]]], dict[str, list]]:
+) -> tuple[dict[str, list[dict[str, str]]], dict[str, list[Any]]]:
     quoted: dict[str, list[dict[str, str]]] = defaultdict(list)
     for d in [
         *read(RAW / "quoted_prices.tsv"),
@@ -224,7 +246,7 @@ def _load_quoted_prices(
         ids = branch_ids[d["name"], d["postal"], d["unit"]]
         if len(ids) == 1:
             quoted[ids[0]].append(d)
-    examples: dict[str, list] = {}
+    examples: dict[str, list[Any]] = {}
     for pid, observations in quoted.items():
         # An example is the alphabetically first item from the latest article for this branch.
         latest = max((d["published"], d["url"]) for d in observations)
@@ -232,7 +254,7 @@ def _load_quoted_prices(
             (d for d in observations if (d["published"], d["url"]) == latest),
             key=lambda d: d["dish"],
         )
-        entry: list = [
+        entry: list[Any] = [
             float(example["sgd"]),
             example["mark"],
             example["dish"],
@@ -247,7 +269,7 @@ def _load_quoted_prices(
 def _apply_main_price_overrides(
     branch_ids: dict[tuple[str, str, str], list[str]],
     quoted: dict[str, list[dict[str, str]]],
-    examples: dict[str, list],
+    examples: dict[str, list[Any]],
 ) -> dict[str, dict[str, str]]:
     main_prices: dict[str, dict[str, str]] = {}
     overrides = RAW / "main_price_overrides.tsv"
@@ -275,7 +297,7 @@ def _apply_main_price_overrides(
 def _load_unrepresentative(
     branch_ids: dict[tuple[str, str, str], list[str]],
     main_prices: dict[str, dict[str, str]],
-    examples: dict[str, list],
+    examples: dict[str, list[Any]],
 ) -> dict[str, list[str]]:
     unrepresentative: dict[str, list[str]] = {}
     for d in read(RAW / "unrepresentative_prices.tsv"):
@@ -291,24 +313,27 @@ def _collect_town_dishes(
     derived: Path,
     places: list[dict[str, str]],
     arts: dict[str, str],
-    ambiguous: set[tuple[str, str, str]],
-    withheld_ids: set[str],
-    examples: dict[str, list],
-    unrepresentative: dict[str, list[str]],
-) -> dict[str, dict[str, list]]:
+    evidence: _PriceEvidence,
+) -> dict[str, dict[str, list[dict[str, str]]]]:
     town_of = {p["id"]: p["town"] for p in places}
     place_by_id = {p["id"]: p for p in places}
-    by_town: dict[str, dict[str, list]] = defaultdict(lambda: defaultdict(list))
+    by_town: dict[str, dict[str, list[dict[str, str]]]] = defaultdict(
+        lambda: defaultdict(list)
+    )
     fit_items = {
         (r["name"], r["postal"], r["unit"], r["dish"], r["published"], r["url"])
         for r in read(RAW / "reviewed_fit_items.tsv")
     }
     for d in read(derived / "dishes.tsv"):
         pid = d["place_id"]
-        if (pid, d["article_id"], d["dish"].casefold()) in ambiguous:
+        if (pid, d["article_id"], d["dish"].casefold()) in evidence.ambiguous:
             continue
         by_town[town_of[pid]][pid].append(d)
-        if pid not in withheld_ids or pid in examples or pid in unrepresentative:
+        if (
+            pid not in evidence.withheld_ids
+            or pid in evidence.examples
+            or pid in evidence.unrepresentative
+        ):
             continue
         p = place_by_id[pid]
         url = arts.get(d["article_id"], "")
@@ -320,7 +345,7 @@ def _collect_town_dishes(
             d["date"],
             url,
         ) in fit_items:
-            examples[pid] = [
+            evidence.examples[pid] = [
                 float(d["sgd_latest"]),
                 "",
                 d["dish"],
@@ -342,11 +367,11 @@ def _build_town_dishes_payload(
     per: dict[str, list[dict[str, str]]],
     quoted: dict[str, list[dict[str, str]]],
     arts: dict[str, str],
-) -> dict:
+) -> dict[str, Any]:
     urls: list[str] = []
     at: dict[str, int] = {}
-    body = {}
-    quotations = {}
+    body: dict[str, list[list[Any]]] = {}
+    quotations: dict[str, list[list[Any]]] = {}
     for pid, rows in per.items():
         body[pid] = [
             [
@@ -378,16 +403,16 @@ def _build_town_dishes_payload(
 def _write_town_dishes(
     out: Path,
     towns: list[str],
-    by_town: dict[str, dict[str, list]],
-    quoted: dict[str, list[dict[str, str]]],
-    arts: dict[str, str],
+    dishes: _TownDishData,
 ) -> None:
     dishes_dir = out / "dishes"
     dishes_dir.mkdir(exist_ok=True)
     for old in dishes_dir.glob("*.json"):
         old.unlink()
     for town in towns:
-        payload = _build_town_dishes_payload(by_town[town], quoted, arts)
+        payload = _build_town_dishes_payload(
+            dishes.by_town[town], dishes.quoted, dishes.arts
+        )
         _write_json(dishes_dir / f"{slug(town)}.json", payload)
 
 
@@ -521,10 +546,10 @@ def _cuisines_table(
 def _counts_section(
     places: list[dict[str, str]],
     ranked: list[dict[str, str]],
-    lead_v: set[str],
-    lead_b: set[str],
-    towns: list[str],
+    spec: _DirectorySpec,
 ) -> list[str]:
+    lead_v = set(spec.summary["leaders_value"])
+    lead_b = set(spec.summary["leaders_backing"])
     return [
         "",
         "## Counts",
@@ -536,27 +561,25 @@ def _counts_section(
         f"- by number of outlets naming: {sorted(Counter(len(p['named_by'].split(';')) if p['named_by'] else 0 for p in places).items())}",
         f"- on the Michelin list: {sum(1 for p in places if p['michelin'])}, of which ranked: {sum(1 for p in ranked if p['michelin'])}",
         f"- leading group on value: {len(lead_v)}; on backing: {len(lead_b)}",
-        f"- towns: {len(towns)}",
+        f"- towns: {len(spec.towns)}",
     ]
 
 
 def _build_tables_markdown(
-    summary: dict,
     places: list[dict[str, str]],
-    outlets: list[str],
-    towns: list[str],
+    spec: _DirectorySpec,
 ) -> str:
     ranked = [p for p in places if p["ranked"] == "1"]
-    lead_v, lead_b = set(summary["leaders_value"]), set(summary["leaders_backing"])
+    lead_v = set(spec.summary["leaders_value"])
     lines = [
-        f"# Tables for the post, fit of {summary['asof']}",
+        f"# Tables for the post, fit of {spec.summary['asof']}",
         "",
         *_value_tables(ranked, lead_v),
-        *_backing_table(ranked, len(outlets)),
-        *_towns_table(places, ranked, towns),
+        *_backing_table(ranked, len(spec.outlets)),
+        *_towns_table(places, ranked, spec.towns),
         *_kinds_table(places, ranked),
         *_cuisines_table(places, ranked),
-        *_counts_section(places, ranked, lead_v, lead_b, towns),
+        *_counts_section(places, ranked, spec),
     ]
     return "\n".join(lines) + "\n"
 
@@ -570,9 +593,12 @@ def main() -> None:
     towns = sorted({p["town"] for p in places})
     directory = directory_places(places, read(RAW / "directory_labels.tsv"))
     cuisines = sorted({p["cuisine"] for p in directory})
+    spec = _DirectorySpec(
+        summary=summary, outlets=outlets, towns=towns, cuisines=cuisines
+    )
 
-    ranked, rest = _partition_directory(directory, summary, outlets, towns, cuisines)
-    head = _build_head(summary, places, outlets, towns, cuisines)
+    ranked, rest = _partition_directory(directory, spec)
+    head = _build_head(places, spec)
     out.mkdir(parents=True, exist_ok=True)
     _write_json(out / "ranked.json", {**head, "places": ranked})
     _write_json(out / "rest.json", rest)
@@ -592,12 +618,17 @@ def main() -> None:
     }
     withheld = sorted({pid for pid, _, _ in ambiguous})
     unrepresentative = _load_unrepresentative(branch_ids, main_prices, examples)
+    evidence = _PriceEvidence(
+        quoted=quoted,
+        examples=examples,
+        unrepresentative=unrepresentative,
+        ambiguous=ambiguous,
+        withheld_ids=set(withheld),
+    )
 
     # Dishes by town, with the address of the article that gives each price.
     arts = {a["article_id"]: a["url"] for a in read(RAW / "articles.tsv")}
-    by_town = _collect_town_dishes(
-        derived, places, arts, ambiguous, set(withheld), examples, unrepresentative
-    )
+    by_town = _collect_town_dishes(derived, places, arts, evidence)
     _write_json(
         out / "price-examples.json",
         {
@@ -609,11 +640,9 @@ def main() -> None:
     town_of = {p["id"]: p["town"] for p in places}
     for pid in quoted:
         by_town[town_of[pid]].setdefault(pid, [])
-    _write_town_dishes(out, towns, by_town, quoted, arts)
+    _write_town_dishes(out, towns, _TownDishData(by_town, quoted, arts))
 
-    (derived / "tables.md").write_text(
-        _build_tables_markdown(summary, places, outlets, towns)
-    )
+    (derived / "tables.md").write_text(_build_tables_markdown(places, spec))
     sizes = {f.name: f.stat().st_size for f in out.glob("*.json")}
     print(
         f"{len(ranked)} ranked, {len(rest)} other places, {len(by_town)} town dish files; sizes {sizes}; dishes total {sum(f.stat().st_size for f in (out / 'dishes').glob('*.json'))}"

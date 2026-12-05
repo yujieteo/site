@@ -6,14 +6,17 @@ dish/price pair occurring only once in the article. Audit ambiguous branches
 separately, without editing the historical statistical fit.
 """
 
+from collections import defaultdict
+from collections.abc import Iterable, Iterator
 import csv
+from dataclasses import dataclass
 import html
 import json
 import os
-import re
-import unicodedata
-from collections import defaultdict
 from pathlib import Path
+import re
+from typing import Any
+import unicodedata
 
 from page import RAW, ROOT, read
 
@@ -28,12 +31,49 @@ FOREIGN = re.compile(
 TAG = re.compile("<[^>]*>")
 
 
-def norm(s):
+@dataclass(frozen=True)
+class _AuditContext:
+    branch: dict[tuple[str, str], list[dict[str, str]]]
+    articles: dict[str, dict[str, str]]
+    bad_names: set[str]
+    bad_pairs: set[tuple[str, str]]
+    verified: set[tuple[str, str, str]]
+    result: dict[tuple[str, str], tuple[str, ...]]
+
+
+@dataclass(frozen=True)
+class _PostContext:
+    post: dict[str, Any]
+    article: dict[str, Any]
+    body: str
+    normalized_body: str
+
+
+@dataclass(frozen=True)
+class _QuotedPrice:
+    dish: str
+    amount: float
+    mark: str
+    quote: str
+    published: str
+    url: str
+
+
+@dataclass(frozen=True)
+class _SectionTarget:
+    section: str
+    place: dict[str, str]
+    name: str
+    article: dict[str, Any]
+    article_id: str
+
+
+def norm(s: str) -> str:
     s = unicodedata.normalize("NFKD", s).casefold().replace("&", "and")
     return "".join(c for c in s if c.isalnum())
 
 
-def plain(s):
+def plain(s: str) -> str:
     s = re.sub(r"<(?:/p|/h[1-6]|br)\b[^>]*>", " . ", s, flags=re.I)
     return " ".join(html.unescape(TAG.sub(" ", s)).replace("’", "'").split())
 
@@ -81,16 +121,23 @@ NON_DISH = re.compile(
 )
 
 
-def units(text):
+def units(text: str) -> set[str]:
     return {f"#{floor}-{unit}".upper() for floor, unit in UNIT.findall(text)}
 
 
-def branch_section(post, a, it, ad, body):
+def branch_section(
+    post: dict[str, Any],
+    a: dict[str, Any],
+    it: dict[str, Any],
+    body: str | None = None,
+) -> str:
+    ad = it["addrs"][0]
+    body_text = plain(post["html"]) if body is None else body
     name = norm(it["name"])
     source = BOLD_HEADER.sub(r"<h3>\1</h3>", post["html"])
     headings = list(HEADING.finditer(source))
     titles = [plain(h[1]) for h in headings]
-    codes = set(POSTAL.findall(body))
+    codes = set(POSTAL.findall(body_text))
     for i, h in enumerate(headings):
         if norm(NUMBERED.sub("", titles[i])) != name:
             continue
@@ -114,7 +161,7 @@ def branch_section(post, a, it, ad, body):
         or (codes and codes != {ad["postal"]})
         or sum(bool(NUMBERED.match(t)) for t in titles) >= 2
         or GUIDE.search(post["title"])
-        or len(units(body)) > 1
+        or len(units(body_text)) > 1
     ):
         return ""
     title_match = name in norm(plain(post["title"]))
@@ -123,11 +170,11 @@ def branch_section(post, a, it, ad, body):
     # SethLui keeps a reviewed outlet's full address in structured venue
     # metadata outside the WordPress body. Both title and slug must then agree.
     if (title_match and slug_match) or (codes and slug_match and opening_match):
-        return body
+        return body_text
     return ""
 
 
-def extra_items(section):
+def extra_items(section: str) -> Iterator[tuple[str, float, str, str]]:
     for pattern in EXPRESSIONS:
         for m in pattern.finditer(section):
             dish = STOP.sub("", m[1]).strip(" -")
@@ -145,7 +192,7 @@ def extra_items(section):
             yield dish, float(m[2]), m[3], m[0]
 
 
-def save(filename, columns, rows):
+def save(filename: str, columns: list[str], rows: Iterable[tuple[str, ...]]) -> None:
     with (RAW / filename).open("w", newline="") as f:
         w = csv.writer(
             f,
@@ -158,30 +205,39 @@ def save(filename, columns, rows):
         w.writerows(sorted(rows))
 
 
-def _amount_pattern(amount):
+def _amount_pattern(amount: float) -> str:
     return re.escape(f"{amount:g}") + (
         r"(?:\.0{1,2})?" if amount == int(amount) else r"0?"
     )
 
 
-def _record_quoted(result, place, dish, amount, mark, article, quote):
+def _record_quoted(
+    result: dict[tuple[str, str], tuple[str, ...]],
+    place: dict[str, str],
+    quoted: _QuotedPrice,
+) -> None:
     row = (
         place["name"],
         place["postal"],
         place["unit"],
-        dish,
-        f"{amount:.2f}",
-        mark,
-        article["published"],
-        article["url"],
-        quote,
+        quoted.dish,
+        f"{quoted.amount:.2f}",
+        quoted.mark,
+        quoted.published,
+        quoted.url,
+        quoted.quote,
     )
-    key = (place["id"], norm(dish))
+    key = (place["id"], norm(quoted.dish))
     if key not in result or row[6:8] > result[key][6:8]:
         result[key] = row
 
 
-def _flag_multi_outlet_prices(article, articles, historical, ambiguous):
+def _flag_multi_outlet_prices(
+    article: dict[str, Any],
+    articles: dict[str, dict[str, str]],
+    historical: dict[tuple[str, str], set[str]],
+    ambiguous: set[tuple[str, str, str, str]],
+) -> None:
     aid = articles[article["url"]]["article_id"]
     for it in article["items"]:
         if len({(ad["postal"], ad["unit"]) for ad in it["addrs"]}) <= 1:
@@ -193,8 +249,13 @@ def _flag_multi_outlet_prices(article, articles, historical, ambiguous):
                 )
 
 
-def _load_parsed_outlet(path, articles, historical, ambiguous):
-    parsed = {}
+def _load_parsed_outlet(
+    path: Path,
+    articles: dict[str, dict[str, str]],
+    historical: dict[tuple[str, str], set[str]],
+    ambiguous: set[tuple[str, str, str, str]],
+) -> dict[str, dict[str, Any]]:
+    parsed: dict[str, dict[str, Any]] = {}
     with path.open() as f:
         for line in f:
             a = json.loads(line)
@@ -206,7 +267,11 @@ def _load_parsed_outlet(path, articles, historical, ambiguous):
     return parsed
 
 
-def _verify_section_prices(section, place_id, aid, prices, verified):
+def _verify_section_prices(
+    target: _SectionTarget,
+    prices: list[Any],
+    verified: set[tuple[str, str, str]],
+) -> None:
     """The legacy extractor always reads a parenthesised price after the dish.
     Recheck the same pair in this branch section, including ranges and sizes."""
     for dish, amount, _mark, _note in prices:
@@ -215,22 +280,30 @@ def _verify_section_prices(section, place_id, aid, prices, verified):
             r"(?<!\w)" + re.escape(dish) + r"\s*[([]([^()\[\]]{0,100})[)\]]",
             re.I,
         )
-        for match in scope_price.finditer(section):
+        for match in scope_price.finditer(target.section):
             if "$" in match[1] and re.search(
                 r"(?<![.\d])" + value + r"(?![.\d])", match[1]
             ):
-                verified.add((place_id, aid, norm(dish)))
+                verified.add((target.place["id"], target.article_id, norm(dish)))
                 break
 
 
 def _collect_section_quotations(
-    section, place, name, article, prices, bad_pairs, result
-):
-    for dish, amount, mark, quote in extra_items(section):
-        if (name, norm(dish)) not in bad_pairs:
-            _record_quoted(result, place, dish, amount, mark, article, quote)
+    ctx: _AuditContext,
+    target: _SectionTarget,
+    prices: list[Any],
+) -> None:
+    published = target.article["published"]
+    url = target.article["url"]
+    for dish, amount, mark, quote in extra_items(target.section):
+        if (target.name, norm(dish)) not in ctx.bad_pairs:
+            _record_quoted(
+                ctx.result,
+                target.place,
+                _QuotedPrice(dish, amount, mark, quote, published, url),
+            )
     for dish, amount, mark, note in prices:
-        if (name, norm(dish)) in bad_pairs:
+        if (target.name, norm(dish)) in ctx.bad_pairs:
             continue
         if not MENU.search(dish) or note or not 0.5 <= amount <= 150:
             continue
@@ -244,54 +317,58 @@ def _collect_section_quotations(
             + r"\s*\)",
             re.I,
         )
-        spans = list(pat.finditer(section))
+        spans = list(pat.finditer(target.section))
         if len(spans) == 1:
-            _record_quoted(result, place, dish, amount, mark, article, spans[0][0])
+            _record_quoted(
+                ctx.result,
+                target.place,
+                _QuotedPrice(dish, amount, mark, spans[0][0], published, url),
+            )
 
 
 def _audit_post_item(
-    post,
-    article,
-    it,
-    body,
-    normalized_body,
-    branch,
-    bad_names,
-    bad_pairs,
-    articles,
-    verified,
-    result,
-):
+    ctx: _AuditContext,
+    post_ctx: _PostContext,
+    it: dict[str, Any],
+) -> None:
     ads = it["addrs"]
     if len(ads) != 1 or not ads[0]["postal"]:
         return
     ad = ads[0]
     matches = [
         p
-        for p in branch[norm(it["name"]), ad["postal"]]
+        for p in ctx.branch[norm(it["name"]), ad["postal"]]
         if not p["unit"] or p["unit"] == ad["unit"]
     ]
     if len(matches) != 1:
         return
     place = matches[0]
     name = norm(it["name"])
-    if name in bad_names or len(name) < 3 or name not in normalized_body:
+    if name in ctx.bad_names or len(name) < 3 or name not in post_ctx.normalized_body:
         return
-    if it["how"] == "title" and name not in norm(article["url"].split("/")[-2]):
+    if it["how"] == "title" and name not in norm(
+        post_ctx.article["url"].split("/")[-2]
+    ):
         return
-    section = branch_section(post, article, it, ad, body)
+    section = branch_section(post_ctx.post, post_ctx.article, it, post_ctx.body)
     if not section:
         return
-    aid = articles[article["url"]]["article_id"]
-    _verify_section_prices(section, place["id"], aid, it["prices"], verified)
-    _collect_section_quotations(
-        section, place, name, article, it["prices"], bad_pairs, result
+    target = _SectionTarget(
+        section=section,
+        place=place,
+        name=name,
+        article=post_ctx.article,
+        article_id=ctx.articles[post_ctx.article["url"]]["article_id"],
     )
+    _verify_section_prices(target, it["prices"], ctx.verified)
+    _collect_section_quotations(ctx, target, it["prices"])
 
 
 def _audit_outlet_posts(
-    original, parsed, branch, bad_names, bad_pairs, articles, verified, result
-):
+    ctx: _AuditContext,
+    original: Path,
+    parsed: dict[str, dict[str, Any]],
+) -> None:
     with original.open() as f:
         for line in f:
             post = json.loads(line)
@@ -301,24 +378,17 @@ def _audit_outlet_posts(
             body = plain(post["html"])
             if FOREIGN.search(body):
                 continue
-            normalized_body = norm(body)
+            post_ctx = _PostContext(
+                post=post,
+                article=article,
+                body=body,
+                normalized_body=norm(body),
+            )
             for it in article["items"]:
-                _audit_post_item(
-                    post,
-                    article,
-                    it,
-                    body,
-                    normalized_body,
-                    branch,
-                    bad_names,
-                    bad_pairs,
-                    articles,
-                    verified,
-                    result,
-                )
+                _audit_post_item(ctx, post_ctx, it)
 
 
-def main():
+def main() -> None:
     if (
         not (CACHE / "parsed/eatbook.jsonl").is_file()
         or not (CACHE / "posts/eatbook.jsonl").is_file()
@@ -327,12 +397,12 @@ def main():
             "The parsed archive and original publisher posts are required."
         )
     places = read(ROOT / "research/singapore-food/derived/places.tsv")
-    branch = defaultdict(list)
+    branch: dict[tuple[str, str], list[dict[str, str]]] = defaultdict(list)
     for p in places:
         branch[norm(p["name"]), p["postal"]].append(p)
     articles = {r["url"]: r for r in read(RAW / "articles.tsv")}
     fit_rows = read(ROOT / "research/singapore-food/derived/dishes.tsv")
-    historical = defaultdict(set)
+    historical: dict[tuple[str, str], set[str]] = defaultdict(set)
     for r in fit_rows:
         historical[r["article_id"], norm(r["dish"])].add(r["place_id"])
     with (RAW / "eye_check.tsv").open() as f:
@@ -359,7 +429,7 @@ def main():
         for c in checks
         if c["kind"] == "price" and c["verdict"] == "wrong"
     }
-    ambiguous = set()
+    ambiguous: set[tuple[str, str, str, str]] = set()
     place_names = {p["id"]: norm(p["name"]) for p in places}
     for d in fit_rows:
         name = place_names[d["place_id"]]
@@ -381,26 +451,23 @@ def main():
                     "publisher attribution rejected in eye check",
                 )
             )
-    verified = set()
-    result = {}
+    ctx = _AuditContext(
+        branch=branch,
+        articles=articles,
+        bad_names=bad_names,
+        bad_pairs=bad_pairs,
+        verified=set(),
+        result={},
+    )
     for path in sorted((CACHE / "parsed").glob("*.jsonl")):
         parsed = _load_parsed_outlet(path, articles, historical, ambiguous)
         original = CACHE / "posts" / path.name
         if original.exists():
-            _audit_outlet_posts(
-                original,
-                parsed,
-                branch,
-                bad_names,
-                bad_pairs,
-                articles,
-                verified,
-                result,
-            )
+            _audit_outlet_posts(ctx, original, parsed)
     already_flagged = {(pid, aid, norm(dish)) for pid, aid, dish, _ in ambiguous}
     for d in fit_rows:
         key = d["place_id"], d["article_id"], norm(d["dish"])
-        if key not in verified and key not in already_flagged:
+        if key not in ctx.verified and key not in already_flagged:
             ambiguous.add(
                 (
                     key[0],
@@ -422,7 +489,7 @@ def main():
             "url",
             "quotation",
         ],
-        result.values(),
+        ctx.result.values(),
     )
     save(
         "ambiguous_prices.tsv", ["place_id", "article_id", "dish", "reason"], ambiguous
