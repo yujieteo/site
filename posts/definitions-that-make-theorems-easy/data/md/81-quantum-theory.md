@@ -2,7 +2,7 @@
 
 **Remember:** A density operator has trace one and is positive semidefinite; its partial trace over part B matches the whole state's expectations on A alone.
 
-*Makes the theorem clean to state or prove.* MSC 81P16 (Quantum state spaces, operational and probabilistic concepts), 81S22, 81P40. arXiv quant-ph. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 81P16 (Quantum state spaces, operational and probabilistic concepts), 81S22, 81P40. arXiv quant-ph. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A density operator is a positive semidefinite operator of trace one on a system’s Hilbert space, such as the projection onto a unit vector ψ. The partial trace over part B of a composite system sends each density operator of the whole to an operator on part A. It is the operator that gives the same expectation as the whole state for every measurement on A alone.
 
@@ -21,7 +21,7 @@
 
 **Remember:** A Schmidt form writes a unit vector in a two-factor tensor product as ∑ᵢ sᵢ uᵢ ⊗ vᵢ with sᵢ &gt; 0, orthonormal uᵢ in the first factor, and orthonormal vᵢ in the second.
 
-*True by definition.* MSC 81P40 (Quantum coherence, entanglement, quantum correlations). arXiv quant-ph. Level 2: later undergraduate.
+*True by definition.* MSC 81P40 (Quantum coherence, entanglement, quantum correlations). arXiv quant-ph. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A Schmidt form of a unit vector in a tensor product of two finite-dimensional spaces writes it as ∑ᵢ sᵢ uᵢ ⊗ vᵢ. Here each sᵢ &gt; 0, the uᵢ are orthonormal in the first space and the vᵢ are orthonormal in the second.
 
@@ -37,7 +37,7 @@
 
 **Remember:** Partial transpose sends A ⊗ B to A ⊗ Bᵀ linearly, while a separable state is a probability mixture of product density matrices A ⊗ B.
 
-*True by definition.* MSC 81P42 (Entanglement measures, concurrencies, separability criteria). arXiv quant-ph. Level 2: later undergraduate.
+*True by definition.* MSC 81P42 (Entanglement measures, concurrencies, separability criteria). arXiv quant-ph. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The partial transpose transposes only the second factor: in a fixed basis it sends A ⊗ B to A ⊗ Bᵀ and extends linearly. A separable state is a probability mixture of product states A ⊗ B, with A and B density matrices.
 
@@ -55,7 +55,7 @@
 
 **Remember:** In units m = ω = ℏ = 1, the lowering operator a = (x + ip)/√2 and raising operator a† satisfy aa† − a†a = I with H = a†a + ½I.
 
-*True by definition.* MSC 81Q05 (Closed and approximate solutions to the Schrödinger, Dirac, Klein-Gordon and other equations of quantum mechanics). arXiv quant-ph, math-ph. Level 2: later undergraduate.
+*True by definition.* MSC 81Q05 (Closed and approximate solutions to the Schrödinger, Dirac, Klein-Gordon and other equations of quantum mechanics). arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For the harmonic oscillator in units m = ω = ℏ = 1, the lowering operator is a = (x + ip)/√2, and its adjoint a† is the raising operator. They satisfy aa† − a†a = I and factor the Hamiltonian as H = a†a + ½I.
 
@@ -71,7 +71,7 @@
 
 **Remember:** Normal ordering moves creation operators left of annihilation operators without commutators and adds a minus sign for each fermion swap.
 
-*True by definition.* MSC 81Q12 (Nonselfadjoint operator theory in quantum theory including creation and destruction operators), 81T10. arXiv hep-th, math-ph. Level 2: later undergraduate.
+*True by definition.* MSC 81Q12 (Nonselfadjoint operator theory in quantum theory including creation and destruction operators), 81T10. arXiv hep-th, math-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Normal ordering rewrites a product of creation and annihilation operators with all creation operators to the left of all annihilation operators. It adds no commutator terms, and it puts a minus sign for each exchange of two fermion operators. The vacuum is the state that every annihilation operator sends to zero.
 
@@ -89,7 +89,7 @@
 
 **Remember:** In a local hidden-variable model, each observer outputs ±1 using only their own 0/1 setting, private randomness, and setting-independent shared randomness.
 
-*Rules out counterexamples.* MSC 81Q65 (Alternative quantum mechanics (including hidden variables, etc.)). arXiv quant-ph. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 81Q65 (Alternative quantum mechanics (including hidden variables, etc.)). arXiv quant-ph. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** In a local hidden-variable model, two observers share randomness that is independent of their settings, and each setting is 0 or 1. Each observer outputs a sign, +1 or −1, that depends only on the shared randomness, their own setting and their own private randomness.
 
@@ -108,7 +108,7 @@
 
 **Remember:** The holonomy of charge q around an oriented closed loop C is the phase exp(iq∮<sub>C</sub> A·dℓ/ℏ) of the vector potential A along the loop.
 
-*Makes the theorem clean to state or prove.* MSC 81Q70 (Differential geometric methods, including holonomy, Berry and Hannay phases, Aharonov-Bohm effect, etc. in quantum theory). arXiv quant-ph, math-ph. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 81Q70 (Differential geometric methods, including holonomy, Berry and Hannay phases, Aharonov-Bohm effect, etc. in quantum theory). arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The holonomy of a charge q around an oriented closed loop C is the phase exp(iq∮<sub>C</sub> A·dℓ/ℏ), where A is the magnetic vector potential. It depends on A along the whole loop, not on the magnetic field at the loop.
 
@@ -126,7 +126,7 @@
 
 **Remember:** The Jordan–Wigner operator aⱼ multiplies the lowering operator at site j by a diagonal ±1 sign operator at every earlier site.
 
-*Rules out counterexamples.* MSC 81T25 (Quantum field theory on lattices), 81R15. arXiv quant-ph, math-ph. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 81T25 (Quantum field theory on lattices), 81R15. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** On an ordered finite chain of two-state spins, the Jordan–Wigner operator aⱼ is a product of operators at site j and at all earlier sites. At site j it is the lowering operator L, which sends the upper state to the lower state and the lower state to zero. At every earlier site it is the diagonal sign operator with entries +1 and −1.
 
@@ -144,7 +144,7 @@
 
 **Remember:** N particles are indistinguishable when every permutation σ of arguments multiplies their nonzero wavefunction ψ by a phase s(σ) with \|s(σ)\| = 1.
 
-*True by definition. Confidence: medium.* MSC 81V72 (Particle exchange symmetries in quantum theory (general)), 81V73, 81V74. arXiv quant-ph, math-ph. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 81V72 (Particle exchange symmetries in quantum theory (general)), 81V73, 81V74. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** N particles are indistinguishable if permuting the arguments of their nonzero wavefunction ψ only multiplies it by a phase. That is, σψ = s(σ)ψ with \|s(σ)\| = 1 for every permutation σ.
 
@@ -162,7 +162,7 @@
 
 **Remember:** A state of N identical particles is antisymmetric when swapping two basis labels reverses the sign of its coefficient.
 
-*True by definition.* MSC 81V74 (Fermionic systems in quantum theory), 81S05, 15A75. arXiv quant-ph, math-ph. Level 2: later undergraduate.
+*True by definition.* MSC 81V74 (Fermionic systems in quantum theory), 81S05, 15A75. arXiv quant-ph, math-ph. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A state of N identical particles has one coefficient for each list of N one-particle basis labels. The state is antisymmetric if swapping two entries of the list reverses the sign of the coefficient. Identical fermions, such as electrons, have antisymmetric states.
 
@@ -178,7 +178,7 @@
 
 **Remember:** A finite-outcome quantum instrument gives one completely positive map per outcome summing to trace-preserving, outputting probability times conditional state.
 
-*True by definition.* MSC 81P15 (Quantum measurement theory, state operations, state preparations). arXiv quant-ph. Level 3: graduate.
+*True by definition.* MSC 81P15 (Quantum measurement theory, state operations, state preparations). arXiv quant-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A finite-outcome quantum instrument gives one completely positive linear map on density matrices per outcome, and these maps sum to a trace-preserving map. Completely positive means positive even when the map acts on part of a larger system. The output of each map is unnormalized: it is the outcome probability times the conditional state.
 
@@ -196,7 +196,7 @@
 
 **Remember:** A discrete POVM is a finite or countable family of effects 0 ≤ E ≤ I summing weakly to I, on which a noncontextual rule assigns fixed probabilities summing to 1.
 
-*Rules out counterexamples.* MSC 81P15 (Quantum measurement theory, state operations, state preparations), 81P16. arXiv quant-ph. Level 3: graduate.
+*Rules out counterexamples.* MSC 81P15 (Quantum measurement theory, state operations, state preparations), 81P16. arXiv quant-ph. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** An effect is an operator E with 0 ≤ E ≤ I. A discrete POVM, a generalized measurement, is a finite or countable family of effects that sums weakly to I. A noncontextual probability rule assigns each effect one number in \[0,1\], whatever POVM contains it, and these numbers sum to one on each discrete POVM.
 
@@ -215,7 +215,7 @@
 
 **Remember:** Pure states are unit vectors up to phase, so symmetries form a projective unitary representation U(g)U(h) = ω(g,h)U(gh) with \|ω(g,h)\| = 1.
 
-*Makes the theorem clean to state or prove.* MSC 81P16 (Quantum state spaces, operational and probabilistic concepts), 81R05, 81R25. arXiv quant-ph, math-ph. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 81P16 (Quantum state spaces, operational and probabilistic concepts), 81R05, 81R25. arXiv quant-ph, math-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A pure state is a ray, a unit vector up to a phase, so a symmetry need only act on vectors up to phases. In a projective unitary representation, U(g)U(h) = ω(g,h)U(gh) with \|ω(g,h)\| = 1 for all g and h.
 
@@ -233,7 +233,7 @@
 
 **Remember:** The entanglement of formation of a finite-dimensional bipartite state is the infimum over pure-state mixtures of the average reduced-state entropy −∑ p log₂ p.
 
-*True by definition.* MSC 81P42 (Entanglement measures, concurrencies, separability criteria). arXiv quant-ph. Level 3: graduate.
+*True by definition.* MSC 81P42 (Entanglement measures, concurrencies, separability criteria). arXiv quant-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A decomposition of a finite-dimensional bipartite state writes it as a probability mixture of pure states. The entanglement of formation of the state is the infimum, over all decompositions, of the average entanglement of the pure states. The entanglement of a pure state is the entropy −∑ p log₂ p of the eigenvalues p of either reduced state.
 
@@ -251,7 +251,7 @@
 
 **Remember:** A finite-dimensional bipartite state is separable when it is a finite probability mixture ∑ᵢ pᵢ αᵢ ⊗ βᵢ of product density operators.
 
-*True by definition.* MSC 81P42 (Entanglement measures, concurrencies, separability criteria), 81P48. arXiv quant-ph. Level 3: graduate.
+*True by definition.* MSC 81P42 (Entanglement measures, concurrencies, separability criteria), 81P48. arXiv quant-ph. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A finite-dimensional bipartite state ρ is separable if it is a finite mixture of products, ρ = ∑ᵢ pᵢ αᵢ ⊗ βᵢ. Here the pᵢ are probabilities, and αᵢ and βᵢ are density operators of the two parties.
 
@@ -269,7 +269,7 @@
 
 **Remember:** The partial trace over Alice of a joint state ρ is Bob's reduced state σ satisfying trace(σY) = trace(ρ(I ⊗ Y)) for every observable Y of Bob.
 
-*True by definition. Confidence: medium.* MSC 81P45 (Quantum information, communication, networks (quantum-theoretic aspects)), 81P40, 81P16. arXiv quant-ph. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 81P45 (Quantum information, communication, networks (quantum-theoretic aspects)), 81P40, 81P16. arXiv quant-ph. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Bob’s reduced state σ is the partial trace of the joint state ρ over Alice’s space. It is the matrix on Bob’s space with trace(σY) = trace(ρ(I ⊗ Y)) for each observable Y of Bob. So σ records only the statistics of operators I ⊗ Y, which act trivially on Alice.
 
@@ -287,7 +287,7 @@
 
 **Remember:** The diamond norm of a linear map Φ on matrices is the supremum of the trace norm of (Φ ⊗ Iₙ)(X) over all idle sizes n and X of trace norm at most 1.
 
-*True by definition.* MSC 81P47 (Quantum channels, fidelity). arXiv quant-ph. Level 3: graduate.
+*True by definition.* MSC 81P47 (Quantum channels, fidelity). arXiv quant-ph. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** The diamond norm of a linear map Φ on matrices is the supremum of the trace norm of (Φ ⊗ Iₙ)(X). The supremum is over every size n of idle system and every X of trace norm at most one. Here Iₙ is the identity map on n-by-n matrices, and the trace norm is the sum of singular values.
 
@@ -303,7 +303,7 @@
 
 **Remember:** The fidelity of two states is the maximum overlap \|⟨u, v⟩\| between unit-vector purifications u and v on a larger system reducing to those states.
 
-*True by definition. Confidence: medium.* MSC 81P47 (Quantum channels, fidelity). arXiv quant-ph. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 81P47 (Quantum channels, fidelity). arXiv quant-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A purification of a state is a unit vector on a larger system whose reduced state is the given state. The fidelity of two states is the largest overlap \|⟨u, v⟩\| between purifications u and v of the two states on one larger system.
 
@@ -321,7 +321,7 @@
 
 **Remember:** A measure-and-prepare channel prepares a state chosen from a measurement outcome; a channel breaks entanglement when its joint output with any reference is a product mixture.
 
-*True by definition.* MSC 81P47 (Quantum channels, fidelity). arXiv quant-ph. Level 3: graduate.
+*True by definition.* MSC 81P47 (Quantum channels, fidelity). arXiv quant-ph. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A measure-and-prepare channel measures its input and then prepares an output state chosen only from the recorded classical outcome. A channel breaks entanglement if, for every untouched reference system, the joint output is a mixture of product states.
 
@@ -339,7 +339,7 @@
 
 **Remember:** The Choi matrix of a map Φ has (i, j) block Φ(\|i⟩⟨j\|), while a Kraus list represents Φ(X) as a finite sum ∑ₖ EₖXEₖ†.
 
-*True by definition.* MSC 81P47 (Quantum channels, fidelity). arXiv quant-ph. Level 3: graduate.
+*True by definition.* MSC 81P47 (Quantum channels, fidelity). arXiv quant-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Choi matrix of a linear map Φ on matrices, in a fixed input basis, is the block matrix whose (i, j) block is Φ(\|i⟩⟨j\|). A Kraus list for Φ is a finite list of matrices Eₖ with Φ(X) = ∑ₖ EₖXEₖ† for all X.
 
@@ -357,7 +357,7 @@
 
 **Remember:** A matrix-algebra map φ is completely positive when id ⊗ φ preserves positive semidefinite k×k block matrices for every k, and its Choi matrix has (i, j) block φ(Eᵢⱼ).
 
-*Rules out counterexamples.* MSC 81P47 (Quantum channels, fidelity), 46L07. arXiv quant-ph, math.OA. Level 3: graduate.
+*Rules out counterexamples.* MSC 81P47 (Quantum channels, fidelity), 46L07. arXiv quant-ph, math.OA. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A linear map φ between matrix algebras is completely positive if it stays positive when applied to one part of a larger system. That is, id ⊗ φ sends positive semidefinite k×k block matrices to positive semidefinite ones, for every k. The Choi matrix of φ has (i, j) block φ(Eᵢⱼ), where Eᵢⱼ has entry 1 at (i, j) and 0 elsewhere.
 
@@ -376,7 +376,7 @@
 
 **Remember:** The trace distance of two states is the largest total variation distance between outcome distributions of one measurement, meaning the largest probability gap on one event.
 
-*True by definition. Confidence: medium.* MSC 81P47 (Quantum channels, fidelity), 81P18. arXiv quant-ph. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 81P47 (Quantum channels, fidelity), 81P18. arXiv quant-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The trace distance of two quantum states is the largest total variation distance between the outcome distributions of one measurement applied to both. Total variation is the largest difference between the probabilities of one event.
 
@@ -392,7 +392,7 @@
 
 **Remember:** A channel broadcasts a family of states if every ρ in the family yields a two-part output whose two possibly correlated reduced states both equal ρ.
 
-*Rules out counterexamples.* MSC 81P50 (Quantum state estimation, approximate cloning). arXiv quant-ph. Level 3: graduate.
+*Rules out counterexamples.* MSC 81P50 (Quantum state estimation, approximate cloning). arXiv quant-ph. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A channel broadcasts a family of states if, for every state ρ in the family, both reduced states of its two-part output equal ρ. The two parts of the output may be correlated.
 
@@ -410,7 +410,7 @@
 
 **Remember:** A stabilizer code is the n-qubit subspace fixed by every check in a commuting group of ±1, ±i Pauli tensor products excluding −I.
 
-*True by definition.* MSC 81P73 (Computational stability and error-correcting codes for quantum computation and communication processing), 81P70. arXiv quant-ph, cs.IT. Level 3: graduate.
+*True by definition.* MSC 81P73 (Computational stability and error-correcting codes for quantum computation and communication processing), 81P70. arXiv quant-ph, cs.IT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Pauli operators on n qubits are tensor products of I, X, Y and Z, times ±1 or ±i. A stabilizer code is the space of n-qubit states fixed by every element of a commuting group of Pauli operators that excludes −I. Each element of the group is called a check, and it has value +1 on the code.
 
@@ -426,7 +426,7 @@
 
 **Remember:** Errors satisfy the Knill–Laflamme condition for an orthogonal code projection P when PA†BP is a scalar multiple of P for all pairs A, B.
 
-*True by definition.* MSC 81P73 (Computational stability and error-correcting codes for quantum computation and communication processing). arXiv quant-ph. Level 3: graduate.
+*True by definition.* MSC 81P73 (Computational stability and error-correcting codes for quantum computation and communication processing). arXiv quant-ph. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Let P be the orthogonal projection onto a code, a subspace of the state space. A list of errors satisfies the Knill–Laflamme condition if PA†BP is a scalar multiple of P for all A, B in the list.
 
@@ -444,7 +444,7 @@
 
 **Remember:** The toric code on a d × d torus grid puts qubits on the edges and consists of states fixed by every four-edge vertex X check A<sub>v</sub> and plaquette Z check B<sub>p</sub>.
 
-*True by definition.* MSC 81P73 (Computational stability and error-correcting codes for quantum computation and communication processing). arXiv quant-ph, cond-mat.str-el. Level 3: graduate.
+*True by definition.* MSC 81P73 (Computational stability and error-correcting codes for quantum computation and communication processing). arXiv quant-ph, cond-mat.str-el. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Put one qubit on each edge of a d × d square grid drawn on a torus, 2d<sup>2</sup> qubits in all. The vertex check A<sub>v</sub> is the product of the Pauli X operators on the four edges at the vertex v, and the plaquette check B<sub>p</sub> is the product of the Pauli Z operators on the four edges around the face p. The code space is the set of states that every check fixes.
 
@@ -462,7 +462,7 @@
 
 **Remember:** A stabilizer group is a commuting group of n-qubit ±1 or ±i Pauli tensor products excluding −I, and its stabilizer code is the subspace fixed by every element.
 
-*Rules out counterexamples. Confidence: medium.* MSC 81P73 (Computational stability and error-correcting codes for quantum computation and communication processing). arXiv quant-ph. Level 3: graduate.
+*Rules out counterexamples. Confidence: medium.* MSC 81P73 (Computational stability and error-correcting codes for quantum computation and communication processing). arXiv quant-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Pauli operators on n qubits are tensor products of I, X, Y and Z, times ±1 or ±i. A stabilizer group is a commuting group of n-qubit Pauli operators that does not contain −I. Its stabilizer code is the space of vectors fixed by every element of the group.
 
@@ -480,7 +480,7 @@
 
 **Remember:** Time reversal is an antiunitary map T, meaning a conjugate-linear bijection of a Hilbert space with ⟨Tu, Tw⟩ = ⟨w, u⟩ for all u and w.
 
-*True by definition.* MSC 81Q10 (Selfadjoint operator theory in quantum theory, including spectral analysis), 81S05. arXiv quant-ph, math-ph. Level 3: graduate.
+*True by definition.* MSC 81Q10 (Selfadjoint operator theory in quantum theory, including spectral analysis), 81S05. arXiv quant-ph, math-ph. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An antiunitary map is a conjugate-linear bijection T of a Hilbert space with ⟨Tu, Tw⟩ = ⟨w, u⟩ for all vectors u and w. Time reversal is an antiunitary map T.
 
@@ -496,7 +496,7 @@
 
 **Remember:** Flattening an invertible Hermitian H gives sign(H) = H\|H\|⁻¹, ±1 by eigenvalue sign, and a symmetry class is unitaries or antiunitaries commuting or anticommuting with H.
 
-*True by definition.* MSC 81Q10 (Selfadjoint operator theory in quantum theory, including spectral analysis), 55R50. arXiv math-ph, cond-mat.mes-hall. Level 3: graduate.
+*True by definition.* MSC 81Q10 (Selfadjoint operator theory in quantum theory, including spectral analysis), 55R50. arXiv math-ph, cond-mat.mes-hall. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The flattening of a gapped Hamiltonian, which is an invertible Hermitian matrix H, is sign(H) = H\|H\|⁻¹. It is +1 on eigenvectors with positive eigenvalue and −1 on the others. A symmetry class is a set of unitary or antiunitary operators that commute or anticommute with H.
 
@@ -512,7 +512,7 @@
 
 **Remember:** A finite metric graph gives edges positive finite lengths, and its free Laplacian comes from summed ∫\|f′\|² on vertex-consistent functions with square-integrable edge derivatives.
 
-*Rules out counterexamples.* MSC 81Q35 (Quantum mechanics on special spaces: manifolds, fractals, graphs, lattices), 81Q10. arXiv math-ph. Level 3: graduate.
+*Rules out counterexamples.* MSC 81Q35 (Quantum mechanics on special spaces: manifolds, fractals, graphs, lattices), 81Q10. arXiv math-ph. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A finite metric graph is a finite graph whose edges are intervals of positive finite length. Its free Laplacian is the operator that comes from the energy ∫\|f′\|², summed over edges. The energy is defined on functions with square-integrable derivatives on each edge and one common value at each vertex.
 
@@ -530,7 +530,7 @@
 
 **Remember:** On a finite metric graph, the energy ∑∫\|f′\|² on functions with common vertex values and square-integrable edge derivatives defines A by ⟨Af, g⟩ = ∑∫f′ conj(g′).
 
-*True by definition.* MSC 81Q35 (Quantum mechanics on special spaces: manifolds, fractals, graphs, lattices), 81Q10. arXiv math-ph. Level 3: graduate.
+*True by definition.* MSC 81Q35 (Quantum mechanics on special spaces: manifolds, fractals, graphs, lattices), 81Q10. arXiv math-ph. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** On a finite metric graph, whose edges are intervals of positive finite length, the energy of f is ∫\|f′\|² summed over edges. The energy is defined on functions with square-integrable derivatives that take one common value at each vertex. The associated operator A is defined by ⟨Af, g⟩ = ∫f′ conj(g′), summed over edges, for every such function g.
 
@@ -548,7 +548,7 @@
 
 **Remember:** The k-th free graph Laplacian eigenvalue is the min–max of summed ∫\|f′\|² over k-dimensional trial spaces with common vertex values and square-integrable edge derivatives.
 
-*True by definition.* MSC 81Q35 (Quantum mechanics on special spaces: manifolds, fractals, graphs, lattices), 81Q10. arXiv math-ph. Level 3: graduate.
+*True by definition.* MSC 81Q35 (Quantum mechanics on special spaces: manifolds, fractals, graphs, lattices), 81Q10. arXiv math-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Give each edge of a finite graph a positive finite length. A trial function has a square-integrable derivative on each edge and one common value at each vertex. The k-th eigenvalue of the free graph Laplacian is the min–max value of the energy ∫\|f′\|² over k-dimensional spaces of trial functions.
 
@@ -566,7 +566,7 @@
 
 **Remember:** For a self-adjoint operator Q swapping orthogonal even and odd spaces with H = Q², the Witten index at inverse temperature β is the even trace minus odd trace of exp(−βH).
 
-*True by definition.* MSC 81Q60 (Supersymmetry and quantum mechanics). arXiv hep-th, math-ph. Level 3: graduate.
+*True by definition.* MSC 81Q60 (Supersymmetry and quantum mechanics). arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** In supersymmetric quantum mechanics, the state space splits into orthogonal even and odd parts. A self-adjoint operator Q swaps the two parts, and Q² = H is the energy operator. The Witten index at inverse temperature β is the signed trace: the trace of exp(−βH) on even states minus that on odd states.
 
@@ -584,7 +584,7 @@
 
 **Remember:** Berry transport moves a unit vector ψ(t) along a closed loop of eigenlines P(t) with P(t)ψ′(t) = 0, and the Berry phase factor is the end-to-start scalar ratio.
 
-*True by definition.* MSC 81Q70 (Differential geometric methods, including holonomy, Berry and Hannay phases, Aharonov-Bohm effect, etc. in quantum theory), 53C05. arXiv quant-ph, math-ph. Level 3: graduate.
+*True by definition.* MSC 81Q70 (Differential geometric methods, including holonomy, Berry and Hannay phases, Aharonov-Bohm effect, etc. in quantum theory), 53C05. arXiv quant-ph, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Take a smooth closed loop of lines, each the eigenspace of an isolated simple eigenvalue, with P(t) the projection onto the line at parameter t. Berry transport moves a unit vector ψ(t) in the line so that P(t)ψ′(t) = 0. The Berry phase factor is the scalar by which the vector at the end of the loop differs from the starting vector.
 
@@ -603,7 +603,7 @@
 
 **Remember:** Angular momentum about an axis, for spin or orbital motion, is iħ times the zero-angle derivative of that axis's unitary rotation operator.
 
-*True by definition.* MSC 81R05 (Finite-dimensional groups and algebras motivated by physics and their representations), 81S05, 22E70. arXiv quant-ph, math-ph. Level 3: graduate.
+*True by definition.* MSC 81R05 (Finite-dimensional groups and algebras motivated by physics and their representations), 81S05, 22E70. arXiv quant-ph, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Angular momentum about an axis is the generator of rotations: iħ times the derivative at zero angle of the unitary rotation operator about that axis. This definition covers spin as well as orbital motion.
 
@@ -619,7 +619,7 @@
 
 **Remember:** The Weyl relations require two vector-continuous one-parameter unitary groups U(s) and V(t) to obey U(s)V(t) = exp(icst)V(t)U(s) for all real s, t and fixed real c ≠ 0.
 
-*Rules out counterexamples.* MSC 81S05 (Commutation relations and statistics as related to quantum mechanics (general)), 81R15. arXiv math-ph, quant-ph. Level 3: graduate.
+*Rules out counterexamples.* MSC 81S05 (Commutation relations and statistics as related to quantum mechanics (general)), 81R15. arXiv math-ph, quant-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Weyl relations concern two one-parameter unitary groups U(s) and V(t), for position and momentum, each continuous on every vector. They require U(s)V(t) = exp(icst)V(t)U(s) for all real s and t, with a fixed real c ≠ 0.
 
@@ -638,7 +638,7 @@
 
 **Remember:** A completely positive trace-preserving map Φ is a primitive quantum channel when one fixed power Φᴺ makes Φᴺ(ρ) positive definite for every state ρ.
 
-*Rules out counterexamples.* MSC 81S22 (Open systems, reduced dynamics, master equations, decoherence). arXiv quant-ph, math-ph. Level 3: graduate.
+*Rules out counterexamples.* MSC 81S22 (Open systems, reduced dynamics, master equations, decoherence). arXiv quant-ph, math-ph. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A quantum channel Φ is a completely positive trace-preserving linear map on matrices. It is primitive if one fixed number N of steps sends every state to a full-rank state. That is, Φᴺ(ρ) is positive definite for every state ρ.
 
@@ -657,7 +657,7 @@
 
 **Remember:** The Moyal product f ⋆ g pulls back operator composition as W⁻¹(W(f)W(g)) under one-to-one Weyl quantization W of smooth rapidly decaying phase-space functions.
 
-*True by definition.* MSC 81S30 (Phase-space methods including Wigner distributions, etc. applied to problems in quantum mechanics). arXiv math-ph, hep-th. Level 3: graduate.
+*True by definition.* MSC 81S30 (Phase-space methods including Wigner distributions, etc. applied to problems in quantum mechanics). arXiv math-ph, hep-th. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Weyl quantization W turns each smooth rapidly decaying function on phase space into an operator on wavefunctions, and W is one to one. The Moyal product of two such functions f and g is the function whose quantization is the composition of theirs. In symbols, f ⋆ g = W⁻¹(W(f)W(g)).
 
@@ -675,7 +675,7 @@
 
 **Remember:** The Wigner function W(ψ, φ) of square-integrable states on ℝⁿ is (2πℏ)⁻ⁿ times the Weyl symbol of v ↦ ψ⟨φ, v⟩, whose star product mirrors composition.
 
-*True by definition.* MSC 81S30 (Phase-space methods including Wigner distributions, etc. applied to problems in quantum mechanics). arXiv math-ph. Level 3: graduate.
+*True by definition.* MSC 81S30 (Phase-space methods including Wigner distributions, etc. applied to problems in quantum mechanics). arXiv math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Weyl symbol of an operator on wavefunctions is the function of position and momentum that Weyl quantization turns into that operator. The star product of two Weyl symbols is the symbol of the composition of their operators. The Wigner function W(ψ,φ) of square-integrable ψ and φ on ℝⁿ is (2πℏ)⁻ⁿ times the symbol of the rank-one map v ↦ ψ⟨φ,v⟩.
 
@@ -693,7 +693,7 @@
 
 **Remember:** The Wigner function of a normalized smooth rapidly decaying ψ on ℝ is W(x,p) = (2π)⁻¹∫ exp(−ipy) ψ(x+y/2) conj(ψ(x−y/2)) dy.
 
-*True by definition.* MSC 81S30 (Phase-space methods including Wigner distributions, etc. applied to problems in quantum mechanics). arXiv math-ph, quant-ph. Level 3: graduate.
+*True by definition.* MSC 81S30 (Phase-space methods including Wigner distributions, etc. applied to problems in quantum mechanics). arXiv math-ph, quant-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Wigner function of a normalized smooth rapidly decaying wavefunction ψ on ℝ, in units ℏ = 1, is W(x,p) = (2π)⁻¹∫ exp(−ipy) ψ(x+y/2) conj(ψ(x−y/2)) dy. The two arguments sit symmetrically about x, so one Fourier integral sees both position and momentum.
 
@@ -711,7 +711,7 @@
 
 **Remember:** A free scalar field satisfies \[φ(f), φ(g)\] = i⟨f, (Gᵣ − Gₐ)g⟩I on real compactly supported smooth tests, where Gᵣ and Gₐ propagate sources into causal future and past.
 
-*True by definition.* MSC 81T05 (Axiomatic quantum field theory; operator algebras), 81T20. arXiv math-ph, hep-th. Level 3: graduate.
+*True by definition.* MSC 81T05 (Axiomatic quantum field theory; operator algebras), 81T20. arXiv math-ph, hep-th. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The retarded and advanced propagators Gᵣ and Gₐ of the field equation spread a source only into its causal future and its causal past. The free scalar field is defined to satisfy \[φ(f), φ(g)\] = i⟨f,(Gᵣ−Gₐ)g⟩I, in units ℏ = 1. Here f and g are real smooth compactly supported tests, φ(f) is the field averaged against f, and ⟨,⟩ integrates over spacetime.
 
@@ -729,7 +729,7 @@
 
 **Remember:** A local net assigns bounded-operator algebras to open regions that commute when spacelike, and is locally cyclic if each nonempty algebra applied to the vacuum is dense.
 
-*Rules out counterexamples.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 3: graduate.
+*Rules out counterexamples.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A local net assigns an algebra of bounded operators to each open region of spacetime, and the algebras of spacelike separated regions commute. The net is locally cyclic if the algebra of each nonempty open region, applied to the vacuum vector, gives a dense set of vectors.
 
@@ -745,7 +745,7 @@
 
 **Remember:** The spectrum condition puts every joint spectral value (E, k) of the translation generators in the forward cone E ≥ ‖k‖.
 
-*Rules out counterexamples.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 3: graduate.
+*Rules out counterexamples.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let U(x) = exp(iP·x) be a strongly continuous unitary representation of spacetime translations, with the pairing (E,k)·(s,v) = Es − ⟨k,v⟩. The spectrum condition requires every joint spectral value p = (E,k) of the generators P to lie in the forward cone E ≥ ‖k‖.
 
@@ -761,7 +761,7 @@
 
 **Remember:** A ground state comes from a cyclic unit vector fixed by a unitary group implementing time evolution with nonnegative generator.
 
-*True by definition.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 3: graduate.
+*True by definition.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A state ω on an algebra is a ground state for the time evolution αₜ if some representation π has two properties. First, a cyclic unit vector Ω gives ω(a) = ⟨Ω,π(a)Ω⟩, where cyclic means that the vectors π(a)Ω are dense. Second, a strongly continuous unitary group U(t) fixes Ω, has nonnegative generator and satisfies U(t)π(a)U(t)\* = π(αₜ(a)).
 
@@ -779,7 +779,7 @@
 
 **Remember:** An inclusion M ⊂ N of von Neumann algebras is split when a type I factor F satisfies M ⊂ F ⊂ N.
 
-*Makes the theorem clean to state or prove.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A type I factor acts as all bounded operators on one tensor factor of the Hilbert space and trivially on the other. An inclusion M ⊂ N of von Neumann algebras is split if some type I factor F satisfies M ⊂ F ⊂ N. The commutant N′ is the set of bounded operators commuting with N.
 
@@ -797,7 +797,7 @@
 
 **Remember:** Reflected covariance is 𝔼\[X(f ∘ θ)X(g)\] on positive-time tests, and reflection positivity requires 𝔼\[conj(F ∘ θ)F\] ≥ 0.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T08 (Constructive quantum field theory). arXiv math-ph. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T08 (Constructive quantum field theory). arXiv math-ph. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** Let X be a centered real Gaussian random distribution whose law is invariant under time reflection θ. Its reflected covariance is B(f,g) = 𝔼\[X(f ∘ θ)X(g)\] for real smooth compactly supported positive-time tests f and g. Reflection positivity asks 𝔼\[conj(F ∘ θ)F\] ≥ 0 for every bounded measurable F of finitely many positive-time evaluations.
 
@@ -815,7 +815,7 @@
 
 **Remember:** A field law invariant under time reversal θ is reflection positive if 𝔼\[conj(F ∘ θ)F\] ≥ 0 for bounded continuous positive-time F.
 
-*True by definition. Confidence: medium.* MSC 81T08 (Constructive quantum field theory). arXiv math-ph. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 81T08 (Constructive quantum field theory). arXiv math-ph. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A random field is a random continuous linear functional on rapidly decreasing smooth test functions on Euclidean space. Let θ reverse time, and let the law of the field be invariant under θ. The law is reflection positive if 𝔼\[conj(F ∘ θ)F\] ≥ 0 for every bounded continuous function F of finitely many field evaluations on positive-time tests.
 
@@ -833,7 +833,7 @@
 
 **Remember:** For a bounded nonnegative positive-time weight w, the split-weighted law under time reversal θ has density w(w ∘ θ)/𝔼\[w(w ∘ θ)\].
 
-*True by definition. Confidence: medium.* MSC 81T08 (Constructive quantum field theory). arXiv math-ph. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 81T08 (Constructive quantum field theory). arXiv math-ph. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Let a field law be invariant under time reversal θ, and call a function of the field at positive times a future observation. The law is reflection positive if 𝔼\[conj(F ∘ θ)F\] ≥ 0 for every bounded measurable future observation F. For a bounded nonnegative future observation w with Z = 𝔼\[w(w ∘ θ)\] &gt; 0, the split-weighted law has density w(w ∘ θ)/Z.
 
@@ -849,7 +849,7 @@
 
 **Remember:** The Wick square of a cutoff Gaussian field φₙ at a point x is φₙ(x)² − 𝔼\[φₙ(x)²\], the pointwise square minus its expectation.
 
-*Rules out counterexamples.* MSC 81T08 (Constructive quantum field theory). arXiv math-ph. Level 3: graduate.
+*Rules out counterexamples.* MSC 81T08 (Constructive quantum field theory). arXiv math-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** On a flat two-dimensional torus, take the centered Gaussian field with covariance (−Δ + m²)⁻¹, m &gt; 0. Let φₙ be this field cut off to Fourier frequencies of length at most n. The Wick square of φₙ at a point x is φₙ(x)² − 𝔼\[φₙ(x)²\], the square minus its mean.
 
@@ -867,7 +867,7 @@
 
 **Remember:** A degree-two differential character assigns an additive ℝ/ℤ phase to each 1-cycle that equals normalized magnetic flux mod ℤ on boundaries.
 
-*Rules out counterexamples.* MSC 81T13 (Yang-Mills and other gauge theories in quantum field theory). arXiv hep-th, math-ph. Level 3: graduate.
+*Rules out counterexamples.* MSC 81T13 (Yang-Mills and other gauge theories in quantum field theory). arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Away from a magnetic source, a degree-two differential character assigns a phase in ℝ/ℤ to each smooth integral one-cycle, additively in the cycle. On a boundary, the phase must equal the normalized magnetic flux through the spanning chain, modulo integers.
 
@@ -888,7 +888,7 @@
 
 **Remember:** Field strength F is the commutator DᵢDⱼ − DⱼDᵢ of covariant derivatives, which conjugate as UDU⁻¹ under a gauge change U.
 
-*True by definition.* MSC 81T13 (Yang-Mills and other gauge theories in quantum field theory), 53C05. arXiv hep-th, math-ph. Level 3: graduate.
+*True by definition.* MSC 81T13 (Yang-Mills and other gauge theories in quantum field theory), 53C05. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A gauge change U is a position-dependent change of basis for the internal field values, and a covariant derivative D changes to UDU⁻¹ under it. The field strength F in two coordinate directions is the commutator DᵢDⱼ − DⱼDᵢ, which is a matrix acting at each point.
 
@@ -904,7 +904,7 @@
 
 **Remember:** A Wilson loop is the trace, in a chosen representation, of a connection's parallel transport around a closed path.
 
-*True by definition.* MSC 81T13 (Yang-Mills and other gauge theories in quantum field theory), 53C05. arXiv hep-th, math-ph. Level 3: graduate.
+*True by definition.* MSC 81T13 (Yang-Mills and other gauge theories in quantum field theory), 53C05. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Parallel transport along a path is the linear map between the internal vector spaces at its ends given by a connection. A Wilson loop is the trace, in a chosen representation, of the parallel transport around a closed path.
 
@@ -924,7 +924,7 @@
 
 **Remember:** The differential extension of \|x\|⁻⁴ at scale μ &gt; 0 in ℝ⁴ is the distributional Laplacian −¼ Δ\[log(μ²\|x\|²)/\|x\|²\].
 
-*True by definition. Confidence: medium.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** In four Euclidean dimensions the scalar bubble kernel \|x\|⁻⁴ is not integrable at zero, so it needs an extension to a distribution. The differential extension at scale μ &gt; 0 is T(μ) = −¼ Δ\[log(μ²\|x\|²)/\|x\|²\], the distributional Laplacian of a locally integrable function. Away from zero, T(μ) equals \|x\|⁻⁴.
 
@@ -942,7 +942,7 @@
 
 **Remember:** A diagram G is an orbit of pairings under relabellings fixing external labels, and Aut(G) is one pairing's stabilizer.
 
-*True by definition.* MSC 81T18 (Feynman diagrams). arXiv math-ph, hep-th. Level 3: graduate.
+*True by definition.* MSC 81T18 (Feynman diagrams). arXiv math-ph, hep-th. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The relabelling group permutes identical vertices and the ends at each vertex, and it fixes the external labels. A diagram G is an orbit of this group on pairings of field occurrences, and Aut(G) is the stabilizer of one pairing in G. The formal Gaussian expansion sums over pairings and divides by the order of the relabelling group.
 
@@ -958,7 +958,7 @@
 
 **Remember:** For f homogeneous of degree −n on positive ℝⁿ, the projective form fω contracts radial x into the first slot of the volume form.
 
-*True by definition.* MSC 81T18 (Feynman diagrams), 81Q30. arXiv hep-th, math-ph. Level 3: graduate.
+*True by definition.* MSC 81T18 (Feynman diagrams), 81Q30. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let f be homogeneous of degree −n on the positive vectors of ℝⁿ. Let ω be the coordinate volume form with the radial vector x inserted into its first slot. The projective form fω is unchanged by positive scaling and vanishes on radial directions, so it is a form on the space of rays.
 
@@ -976,7 +976,7 @@
 
 **Remember:** The nth Wick power of a centered Gaussian X is n! times the tⁿ coefficient of exp(tX − t² Var(X)/2).
 
-*Rules out counterexamples.* MSC 81T18 (Feynman diagrams). arXiv math-ph, hep-th. Level 3: graduate.
+*Rules out counterexamples.* MSC 81T18 (Feynman diagrams). arXiv math-ph, hep-th. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Give each vertex one centered variable, all jointly Gaussian. The nth Wick power of such a variable X is n! times the coefficient of tⁿ in exp(tX − t² Var(X)/2). A pairing groups all the factors of a product into pairs and contributes the product of the covariances of the pairs.
 
@@ -994,7 +994,7 @@
 
 **Remember:** The time-ordered product sums all disjoint pairwise contractions of F and G with ℏ times the Feynman kernel, matching T = exp(ℏC/2).
 
-*True by definition.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph. Level 3: graduate.
+*True by definition.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A regular polynomial functional is a polynomial in a field with smooth compactly supported coefficients, where the field need not solve the field equation. The operator C contracts the second functional derivative with the symmetric Feynman kernel, and T = exp(ℏC/2) with ℏ a formal parameter. The time-ordered product of F and G sums over all sets of disjoint pairs, one field from each, contracted with ℏ times the kernel.
 
@@ -1010,7 +1010,7 @@
 
 **Remember:** A test class labeling a smeared Klein–Gordon field is a smooth compactly supported function f modulo Ph for compactly supported smooth h.
 
-*Rules out counterexamples.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph. Level 3: graduate.
+*Rules out counterexamples.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let P be the real Klein–Gordon operator on a globally hyperbolic spacetime without boundary, and let E be its retarded minus advanced solution operator. A test class is a compactly supported smooth real function f, taken up to adding Ph with h compactly supported and smooth. Each test class labels one smeared field.
 
@@ -1028,7 +1028,7 @@
 
 **Remember:** A scalar Hadamard two-point function has wave front set (k, −k′) where k is future lightlike and k′ is parallel-transported along the ray.
 
-*Rules out counterexamples.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds), 35A27. arXiv math-ph. Level 3: graduate.
+*Rules out counterexamples.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds), 35A27. arXiv math-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A scalar Hadamard two-point function is a distribution whose singular directions, its wave front set, all point to the future in the first argument. They are exactly the pairs (k, −k′), where k is a future-directed lightlike covector and k′ is its parallel transport along the light ray.
 
@@ -1046,7 +1046,7 @@
 
 **Remember:** A scalar Hadamard two-point function has wave front set (k, −k′) for nonzero future lightlike k parallel-transported along a light ray to k′.
 
-*Makes the theorem clean to state or prove.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds), 35A27. arXiv math-ph. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds), 35A27. arXiv math-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A scalar Hadamard two-point function is a distribution whose singular directions, its wave front set, are exactly the pairs (k, −k′) along light rays. Here k is a nonzero future-directed lightlike covector and k′ is its parallel transport along the ray, so both entries are lightlike.
 
@@ -1064,7 +1064,7 @@
 
 **Remember:** A distribution W passes the Hadamard test if its wave front set lies in pairs (k, −k′) of future lightlike k and its ray transport k′.
 
-*True by definition.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds), 35A27. arXiv math-ph. Level 3: graduate.
+*True by definition.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds), 35A27. arXiv math-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let C be the set of pairs (k, −k′), where k is a future-directed lightlike covector and k′ is its parallel transport along a light ray. A scalar two-point distribution W passes the Hadamard test if its wave front set, the directions in which it is singular, lies in C.
 
@@ -1082,7 +1082,7 @@
 
 **Remember:** An orbifold CFT keeps G-fixed states across g-twisted sectors, with torus partition function (1/\|G\|) Σ Z(g, h) over commuting pairs (g, h).
 
-*True by definition. Confidence: medium.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 81T30. arXiv hep-th, math-ph. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 81T30. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let a finite group G act by symmetries on a two-dimensional conformal field theory. The orbifold theory keeps only the states that G fixes, and for each g in G it adds a twisted sector: states of a closed string whose field returns to itself only up to the action of g. Its partition function on the torus is Z = (1/\|G\|) Σ Z(g, h), a sum over the commuting pairs (g, h), where Z(g, h) is the trace over the sector twisted by g with h inserted.
 
@@ -1101,7 +1101,7 @@
 
 **Remember:** A Segal theory assigns state spaces to circles and linear operators to conformal annuli so sewing annuli along a circle composes their operators.
 
-*True by definition.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics). arXiv math-ph. Level 3: graduate.
+*True by definition.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics). arXiv math-ph. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Segal theory without anomaly gives each parametrized circle a state space. It gives each annulus between two circles, up to conformal equivalence, a linear operator between their state spaces. Its sewing axiom says that sewing two annuli along a matching circle composes their operators.
 
@@ -1119,7 +1119,7 @@
 
 **Remember:** The Sugawara translation operator is L₋₁ = (1/(k+h∨)) Σₐ Σₘ≥₀ Jᵃ₋₁₋ₘ Jᵃₘ, and a primary vector is killed by all positive-index modes.
 
-*True by definition.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 17B67, 32G34. arXiv math.QA, math-ph. Level 3: graduate.
+*True by definition.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 17B67, 32G34. arXiv math.QA, math-ph. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let Jᵃₘ be the modes of an affine Lie algebra at level k, for an orthonormal basis of 𝔤, and let h∨ be the dual Coxeter number. The Sugawara construction sets L₋₁ = (1/(k+h∨)) Σₐ Σₘ≥₀ Jᵃ₋₁₋ₘ Jᵃₘ, and this L₋₁ is the translation operator. A primary vector is a vector killed by all modes of positive index.
 
@@ -1137,7 +1137,7 @@
 
 **Remember:** The Chern–Simons action at integer level k is Sₖ(A) = (k/4π)∫tr(A∧dA + ⅔A∧A∧A), with quantum phase exp(iSₖ(A)).
 
-*Rules out counterexamples.* MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv hep-th, math-ph. Level 3: graduate.
+*Rules out counterexamples.* MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** On a closed oriented three-manifold, the Chern–Simons action of an SU(2) connection A at level k is Sₖ(A) = (k/4π)∫tr(A∧dA + ⅔A∧A∧A). The quantum phase of A is exp(iSₖ(A)). The theory requires the level k to be an integer.
 
@@ -1157,7 +1157,7 @@
 
 **Remember:** The Chern–Simons line is a line bundle with connection over connections on a closed surface, integrating the universal degree-four class.
 
-*True by definition.* MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv hep-th, math-ph. Level 3: graduate.
+*True by definition.* MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv hep-th, math-ph. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Fix a compact simply connected simple gauge group, a nonzero integer level and the normalized invariant inner product. The Chern–Simons line is a line bundle with connection over the space of connections on a closed oriented surface. It is the integral over the surface of the universal degree-four class, whose curvature pairs two curvature forms by the inner product.
 
@@ -1175,7 +1175,7 @@
 
 **Remember:** The BV operator Δ on polyvector fields transports the de Rham differential across contraction with the weighted volume form μ<sub>S</sub> = e<sup>S/ħ</sup>μ.
 
-*True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods), 58A12. arXiv math-ph, math.DG. Level 3: graduate.
+*True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods), 58A12. arXiv math-ph, math.DG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let X be a closed connected oriented n-manifold with volume form μ<sub>S</sub> = e<sup>S/ħ</sup>μ. Contraction with μ<sub>S</sub> matches k-vector fields with (n − k)-forms. The BV operator Δ on polyvector fields is the de Rham differential moved across this matching.
 
@@ -1191,7 +1191,7 @@
 
 **Remember:** A prefactorization algebra assigns spaces F(U) with composable maps ⊗F(Uᵢ) → F(V) for disjoint opens Uᵢ ⊂ V, locally constant if interval inclusions give isomorphisms.
 
-*True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods), 18M60. arXiv math.QA, math-ph. Level 3: graduate.
+*True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods), 18M60. arXiv math.QA, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A prefactorization algebra F on ℝ gives a vector space F(U) for each open set U. It also gives a map F(U₁) ⊗ … ⊗ F(Uₙ) → F(V) whenever the Uᵢ are pairwise disjoint opens inside V, and these maps compose. F is locally constant if F(I) → F(J) is an isomorphism for every inclusion of open intervals I ⊂ J.
 
@@ -1209,7 +1209,7 @@
 
 **Remember:** The bosonic spectral action of a self-adjoint Dirac operator D at scale Λ &gt; 0 is Tr f(D/Λ) for a bounded Borel f making f(D/Λ) trace class.
 
-*True by definition.* MSC 81T75 (Noncommutative geometry methods in quantum field theory), 58B34. arXiv math-ph, math.OA. Level 3: graduate.
+*True by definition.* MSC 81T75 (Noncommutative geometry methods in quantum field theory), 58B34. arXiv math-ph, math.OA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The bosonic spectral action of a self-adjoint Dirac operator D at scale Λ &gt; 0 is the trace Tr f(D/Λ) of a function of D. Here f is a bounded Borel function for which f(D/Λ) is trace class, that is, its singular values have finite sum.
 
@@ -1227,7 +1227,7 @@
 
 **Remember:** A braid is a collision-free planar particle motion modulo endpoint-fixing deformation, mapped multiplicatively to unit complex numbers by a scalar exchange rule.
 
-*Makes the theorem clean to state or prove.* MSC 81V27 (Anyons). arXiv quant-ph, hep-th. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 81V27 (Anyons). arXiv quant-ph, hep-th. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A braid is a motion of indistinguishable particles in the plane, up to deformation without collisions and with fixed endpoints. A scalar exchange rule gives each braid a unit complex number and multiplies these numbers when motions follow one another. Unlike a permutation, a braid remembers the direction of each exchange, so an exchange done twice is not undone.
 
@@ -1245,7 +1245,7 @@
 
 **Remember:** Exchange statistics is a homomorphism from the fundamental group of N-element subsets of ℝ<sup>d</sup> to the unit circle, giving each configuration loop's phase.
 
-*Makes the theorem clean to state or prove.* MSC 81V27 (Anyons), 20F36, 55R80. arXiv math-ph, cond-mat.mes-hall. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 81V27 (Anyons), 20F36, 55R80. arXiv math-ph, cond-mat.mes-hall. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The configuration space of N identical particles in ℝ<sup>d</sup> is the set of subsets of ℝ<sup>d</sup> with N elements, so a swap of two particles gives the same point. Its fundamental group is the group of loops of configurations, up to continuous deformation. An exchange statistics is a homomorphism from this group to the unit circle: it gives the phase that the wave function gains along each loop of configurations. The older definition asks how the wave function changes under the permutations in the symmetric group S<sub>N</sub>.
 
@@ -1264,7 +1264,7 @@
 
 **Remember:** Bosonic Fock space is the Hilbert direct sum of symmetric tensor powers including degree zero, with an orthonormal basis of occupation vectors.
 
-*True by definition. Confidence: medium.* MSC 81V73 (Bosonic systems in quantum theory). arXiv math-ph, quant-ph. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 81V73 (Bosonic systems in quantum theory). arXiv math-ph, quant-ph. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The bosonic Fock space of a one-particle Hilbert space is the Hilbert direct sum of its symmetric tensor powers, including degree zero. For an orthonormal basis of the one-particle space, it has an orthonormal basis of occupation vectors, which record how many particles occupy each basis state.
 
@@ -1280,7 +1280,7 @@
 
 **Remember:** The Bohr topos of a C\*-algebra A is the topos of covariant functors on unital commutative subalgebras, where states are restriction-compatible families.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 81P10 (Logical foundations of quantum mechanics; quantum logic (quantum-theoretic aspects)), 18B25, 46L30. arXiv quant-ph, math.OA. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 81P10 (Logical foundations of quantum mechanics; quantum logic (quantum-theoretic aspects)), 18B25, 46L30. arXiv quant-ph, math.OA. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** The Bohr topos of a C\*-algebra A is the topos of covariant functors on its contexts, the unital commutative C\*-subalgebras, ordered by inclusion. Its internal commutative algebra gives each context itself, so its states are externally families of states on all contexts that agree under restriction.
 
@@ -1299,7 +1299,7 @@
 
 **Remember:** The spectral presheaf assigns each unital commutative von Neumann subalgebra its characters V → ℂ, and a global element picks restriction-compatible choices.
 
-*Makes the theorem clean to state or prove.* MSC 81P10 (Logical foundations of quantum mechanics; quantum logic (quantum-theoretic aspects)), 18B25, 46L05. arXiv quant-ph, math.OA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 81P10 (Logical foundations of quantum mechanics; quantum logic (quantum-theoretic aspects)), 18B25, 46L05. arXiv quant-ph, math.OA. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** The spectral presheaf of B(H) gives each unital commutative von Neumann subalgebra V its characters, the nonzero multiplicative linear maps V → ℂ. It restricts characters along inclusions, and a global element chooses one character on every V so that the choices agree under restriction.
 
@@ -1318,7 +1318,7 @@
 
 **Remember:** Conditional min-entropy Hₘᵢₙ(X\|B) is −log₂ of the best guessing chance max ∑ₓ pₓ tr(Mₓρₓ) over positive operators Mₓ summing to the identity.
 
-*True by definition. Confidence: medium.* MSC 81P17 (Quantum entropies), 81P47. arXiv quant-ph, cs.IT. Level 4: research.
+*True by definition. Confidence: medium.* MSC 81P17 (Quantum entropies), 81P47. arXiv quant-ph, cs.IT. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Take a finite ensemble in which label x has probability pₓ and system B is then in state ρₓ. The conditional min-entropy Hₘᵢₙ(X\|B) = −log₂ max ∑ₓ pₓ tr(Mₓρₓ) is minus log₂ of the best chance of guessing x by measuring B. The maximum ranges over all families of positive operators Mₓ on B summing to the identity.
 
@@ -1336,7 +1336,7 @@
 
 **Remember:** X and Y are p-separated given Z if replacing cycle-breaking edges u → v by a source s → v and postselection from u, s d-separates them given Z and all postselection nodes.
 
-*Makes the theorem clean to state or prove.* MSC 81P45 (Quantum information, communication, networks (quantum-theoretic aspects)), 62H22. arXiv quant-ph, cs.AI. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 81P45 (Quantum information, communication, networks (quantum-theoretic aspects)), 62H22. arXiv quant-ph, cs.AI. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Choose edges whose removal breaks all directed cycles. Replace each chosen edge u → v by a fresh source feeding v and a postselection node receiving inputs from u and that source. X and Y are p-separated given Z if some such expansion d-separates them given Z and all postselection nodes.
 
@@ -1354,7 +1354,7 @@
 
 **Remember:** A retrodiction functor maps each channel Φ(ρ) = σ between faithful prior states on finite-dimensional systems to one from σ to ρ, keeping identities and reversing composition.
 
-*Makes the theorem clean to state or prove.* MSC 81P45 (Quantum information, communication, networks (quantum-theoretic aspects)), 18A22. arXiv quant-ph, math.CT. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 81P45 (Quantum information, communication, networks (quantum-theoretic aspects)), 18A22. arXiv quant-ph, math.CT. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Objects are finite-dimensional systems with a faithful prior state, and arrows from ρ to σ are quantum channels Φ with Φ(ρ) = σ. A retrodiction functor gives each arrow a reverse arrow from σ to ρ, preserving identities and reversing composition.
 
@@ -1372,7 +1372,7 @@
 
 **Remember:** The quantum generator of a symplectic generator commuting with oscillator rotation is the self-adjoint generator of its flow lifted to the metaplectic double cover.
 
-*True by definition.* MSC 81R05 (Finite-dimensional groups and algebras motivated by physics and their representations), 81Q05. arXiv math-ph. Level 4: research.
+*True by definition.* MSC 81R05 (Finite-dimensional groups and algebras motivated by physics and their representations), 81Q05. arXiv math-ph. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The metaplectic group is the double cover of the symplectic group, and it acts by unitary operators on wavefunctions. The unitary Lie algebra consists of the symplectic generators X that commute with the isotropic oscillator flow, a scalar rotation of phase space. The quantum generator of X is the self-adjoint generator of the lift of t ↦ exp(tX) to the metaplectic group, starting at the identity.
 
@@ -1390,7 +1390,7 @@
 
 **Remember:** In the Bargmann Gaussian-norm space of orthogonal monomials, a unitary g has two metaplectic lifts multiplying f(g⁻¹z) by an inverse square root of det g.
 
-*True by definition.* MSC 81R05 (Finite-dimensional groups and algebras motivated by physics and their representations), 81Q10. arXiv math-ph. Level 4: research.
+*True by definition.* MSC 81R05 (Finite-dimensional groups and algebras motivated by physics and their representations), 81Q10. arXiv math-ph. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Bargmann transform turns oscillator wavefunctions into holomorphic functions of z with a Gaussian norm, where the monomials form an orthogonal basis. A unitary matrix g acts by substituting g⁻¹z for z and multiplying by an inverse square root of det g. The two square roots give the two metaplectic lifts of g.
 
@@ -1408,7 +1408,7 @@
 
 **Remember:** A unitary operator matrix U = (Uᵢⱼ) on finite-dimensional K is biunitary when (Uᵢⱼ\*) is unitary, and a state φ averages x to (φ ⊗ id)(U(I ⊗ x)U\*).
 
-*Rules out counterexamples.* MSC 81R50 (Quantum groups and related algebraic methods applied to problems in quantum theory), 81R15. arXiv math-ph, quant-ph. Level 4: research.
+*Rules out counterexamples.* MSC 81R50 (Quantum groups and related algebraic methods applied to problems in quantum theory), 81R15. arXiv math-ph, quant-ph. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A unitary matrix U = (Uᵢⱼ) with operator entries on a finite-dimensional space K is biunitary if the matrix of entrywise adjoints (Uᵢⱼ\*) is also unitary. For a state φ on the matrix index, the averaged map sends each x on K to (φ ⊗ id)(U(I ⊗ x)U\*).
 
@@ -1426,7 +1426,7 @@
 
 **Remember:** In a split inclusion N ⊂ M with Ω cyclic and separating for N, M, and A = N ∨ M′, the canonical intermediate type I factor is N ∨ JNJ via the modular conjugation J of A.
 
-*True by definition. Confidence: medium.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research.
+*True by definition. Confidence: medium.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In a split inclusion N ⊂ M of factors, a type I factor, a copy of some B(H), lies between N and M. Let a vector Ω be cyclic and separating for N, M and A = N ∨ M′, generated by N and the commutant of M. The canonical intermediate type I factor is F = N ∨ JNJ, where J is the modular conjugation of A for Ω.
 
@@ -1444,7 +1444,7 @@
 
 **Remember:** A localized charge is a unital \*-endomorphism fixing observables spacelike to one double cone, transportable by equivalence to any cone, and fused by composition.
 
-*True by definition.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research.
+*True by definition.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A localized charge is a unital \*-endomorphism of the observable algebra that fixes every observable spacelike separated from some double cone. It is transportable if every double cone has an equivalent charge localized there. Fusion of charges is composition of these maps of one algebra to itself.
 
@@ -1462,7 +1462,7 @@
 
 **Remember:** A vacuum is cyclic when products of test-function-smeared fields applied to it span a dense subspace, with vacuum expectations giving the correlation functions.
 
-*Rules out counterexamples.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, hep-th. Level 4: research.
+*Rules out counterexamples.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, hep-th. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A smeared field is a field averaged against a smooth test function. The vacuum is cyclic if the vectors obtained by applying products of smeared fields to it span a dense subspace. The vacuum correlation functions are the vacuum expectations of such products.
 
@@ -1480,7 +1480,7 @@
 
 **Remember:** A state φ is β-KMS for automorphisms α<sub>t</sub> when φ(a α<sub>t</sub>(b)) and φ(α<sub>t</sub>(b) a) are the two boundary values of one analytic function on a width-β strip.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T05 (Axiomatic quantum field theory; operator algebras), 81T20, 46L60. arXiv math-ph, gr-qc. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T05 (Axiomatic quantum field theory; operator algebras), 81T20, 46L60. arXiv math-ph, gr-qc. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A state φ is a KMS state at inverse temperature β for a one-parameter group of automorphisms α<sub>t</sub> if, for all a and b, the functions t ↦ φ(a α<sub>t</sub>(b)) and t ↦ φ(α<sub>t</sub>(b) a) are the two boundary values of one analytic function on a strip of width β. For a finite quantum system with energy operator H, this holds exactly for the Gibbs state, whose density operator is proportional to exp(−βH). Tomita–Takesaki theory gives each faithful normal state on a von Neumann algebra a one-parameter group, its modular flow.
 
@@ -1500,7 +1500,7 @@
 
 **Remember:** A symmetric monoidal theory maps spacetimes to unital algebras and embeddings to unital algebra maps functorially, identifying A(M ⊔ N) with A(M) ⊗ A(N) compatibly.
 
-*True by definition.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research.
+*True by definition.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A symmetric monoidal theory assigns unital algebras to spacetimes and unital algebra maps to allowed embeddings, preserving identities and composition. It identifies A(M ⊔ N) with A(M) ⊗ A(N), compatibly with the embeddings of M and N into M ⊔ N.
 
@@ -1516,7 +1516,7 @@
 
 **Remember:** Closed real K is standard if K ∩ iK = {0} and K + iK is dense; a closed conjugate-linear involution S is closed, densely defined, maps its domain to itself, and has S² = id.
 
-*True by definition.* MSC 81T05 (Axiomatic quantum field theory; operator algebras), 81R15. arXiv math-ph. Level 4: research.
+*True by definition.* MSC 81T05 (Axiomatic quantum field theory; operator algebras), 81R15. arXiv math-ph. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A closed real subspace K of a complex Hilbert space is standard if K ∩ iK = {0} and K + iK is dense. A closed conjugate-linear involution is a closed, densely defined conjugate-linear map S that preserves its domain and satisfies S²x = x there.
 
@@ -1534,7 +1534,7 @@
 
 **Remember:** On the Weyl algebra W(h)W(k) = exp(−iβ(h,k))W(h+k), the centered Gaussian state of positive symmetric α with \|β(h,k)\|² ≤ α(h,h)α(k,k) gives W(h) expectation exp(−α(h,h)/2).
 
-*True by definition.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research.
+*True by definition.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** On a real symplectic space with form β, the Weyl algebra is generated by unitaries with W(h)W(k) = exp(−iβ(h,k))W(h+k). The centered Gaussian state with covariance α, a positive symmetric form with \|β(h,k)\|² ≤ α(h,h)α(k,k), is the unique state with expectation exp(−α(h,h)/2) on each W(h).
 
@@ -1552,7 +1552,7 @@
 
 **Remember:** In a local net of spacelike-commuting operator algebras, Haag duality makes each double cone's algebra equal to all bounded operators commuting with its spacelike exterior.
 
-*Rules out counterexamples. Confidence: medium.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research.
+*Rules out counterexamples. Confidence: medium.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A local net assigns algebras of bounded operators to spacetime regions, with commuting algebras for spacelike separated regions. Haag duality requires each double cone, the region between two timelike separated events, to have as algebra every bounded operator commuting with its spacelike exterior.
 
@@ -1570,7 +1570,7 @@
 
 **Remember:** Two von Neumann algebras, weakly closed unital \*-algebras on one Hilbert space, satisfy Haag duality when each is all bounded operators commuting with the other.
 
-*Rules out counterexamples.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, quant-ph. Level 4: research.
+*Rules out counterexamples.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, quant-ph. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** Two von Neumann algebras on one Hilbert space satisfy Haag duality when each is exactly the set of bounded operators commuting with the other. Here a von Neumann algebra is a weakly closed unital \*-algebra of bounded operators.
 
@@ -1588,7 +1588,7 @@
 
 **Remember:** A microcausal polynomial observable has compactly supported distributional coefficients on Xⁿ whose wave front sets contain no tuple wholly in the closed future or closed past cone.
 
-*Makes the theorem clean to state or prove.* MSC 81T05 (Axiomatic quantum field theory; operator algebras), 81T20, 46F10. arXiv math-ph, math.AP. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 81T05 (Axiomatic quantum field theory; operator algebras), 81T20, 46F10. arXiv math-ph, math.AP. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** A microcausal polynomial field observable has compactly supported distributional coefficients on each spacetime power Xⁿ. The wave front set of each coefficient, its singular directions, contains no tuple whose components all lie in the closed future cone. It also contains none with all components in the closed past cone, zero included.
 
@@ -1607,7 +1607,7 @@
 
 **Remember:** The universal C\*-algebra of a circle net completes the interval algebras, with their relations and inclusions, under the supremum seminorm over compatible representations.
 
-*True by definition.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research.
+*True by definition.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** The universal C\*-algebra of a circle net is generated by its interval algebras, subject only to their own relations and the inclusion relations. Concretely, give each polynomial in the generators the supremum of its norms in all compatible Hilbert space representations, quotient by seminorm zero and complete.
 
@@ -1625,7 +1625,7 @@
 
 **Remember:** A perturbative local net assigns causal regions unital \*-algebras of formal power series in ℏ and the coupling, with compatible embeddings and spacelike commutation.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T05 (Axiomatic quantum field theory; operator algebras), 81T15, 81T20. arXiv math-ph, hep-th. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T05 (Axiomatic quantum field theory; operator algebras), 81T15, 81T20. arXiv math-ph, hep-th. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A perturbative local net assigns each causal region a unital \*-algebra over formal power series in ℏ and the coupling. Inclusions induce compatible unital embeddings, and observables from spacelike separated subregions commute in any common region.
 
@@ -1643,7 +1643,7 @@
 
 **Remember:** An inclusion-respecting circle net of interval von Neumann algebras is strongly additive when any interior cut yields two intervals whose algebras generate the whole with weak limits.
 
-*True by definition. Confidence: medium.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research.
+*True by definition. Confidence: medium.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A circle net assigns a von Neumann algebra of bounded operators to each proper open interval, respecting inclusions. It is strongly additive if removing any interior point from an interval leaves two intervals whose algebras generate the original algebra, with weak limits.
 
@@ -1659,7 +1659,7 @@
 
 **Remember:** A closed real subspace K is standard if K + iK is dense and K ∩ iK = {0}, and its symplectic complement K′ is all vectors whose inner products with K have zero imaginary part.
 
-*True by definition.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research.
+*True by definition.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A closed real subspace K of a complex Hilbert space is standard if K + iK is dense and K ∩ iK = {0}. Its symplectic complement K′ is the set of vectors whose inner products with K have zero imaginary part. So K′ is the real orthogonal complement of iK.
 
@@ -1675,7 +1675,7 @@
 
 **Remember:** For closed real H, R(H) is the symmetric-Fock von Neumann algebra of Weyl unitaries W(h)W(k) = exp(−i Im ⟨h,k⟩)W(h+k), and H′ is all k with Im ⟨k,h⟩ = 0 for h ∈ H.
 
-*Makes the theorem clean to state or prove.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For a closed real subspace H, R(H) is the von Neumann algebra on symmetric Fock space generated by the Weyl unitaries W(h), h ∈ H. These satisfy W(h)W(k) = exp(−i Im ⟨h,k⟩)W(h+k). The symplectic complement H′ is the set of vectors k with Im ⟨k,h⟩ = 0 for all h ∈ H.
 
@@ -1693,7 +1693,7 @@
 
 **Remember:** An algebraic quantum system is a C\*-algebra 𝔄 of observables, where each state, a norm-1 positive linear functional, induces a Hilbert space representation via GNS.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T05 (Axiomatic quantum field theory; operator algebras), 46L60, 81R15. arXiv math-ph, math.OA. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T05 (Axiomatic quantum field theory; operator algebras), 46L60, 81R15. arXiv math-ph, math.OA. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In the algebraic approach, a quantum system is a C\*-algebra 𝔄 of observables, and a state is a positive linear functional of norm 1 on 𝔄. Each state gives a representation of 𝔄 on a Hilbert space by the Gelfand–Naimark–Segal construction, so the Hilbert space is derived and not chosen first. The older definition fixes one Hilbert space and the operators on it.
 
@@ -1712,7 +1712,7 @@
 
 **Remember:** A Minkowski wedge is a Poincaré image of x₁ &gt; \|t\|, opposite wedges get commutant von Neumann algebras, and a bounded region takes the intersection of containing wedge algebras.
 
-*True by definition.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research.
+*True by definition.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Minkowski wedge is a Poincaré image of the region x₁ &gt; \|t\|, and its opposite wedge is its spacelike complement. Opposite wedges get von Neumann algebras that are each other’s commutants. A bounded region gets the intersection of the algebras of all wedges containing it.
 
@@ -1730,7 +1730,7 @@
 
 **Remember:** A centered stationary real Gaussian field with covariance K is reflection positive if K(s + t) for s, t &gt; 0 forms a nonnegative quadratic form on smooth real tests supported at t &gt; 0.
 
-*Rules out counterexamples.* MSC 81T08 (Constructive quantum field theory). arXiv math-ph. Level 4: research.
+*Rules out counterexamples.* MSC 81T08 (Constructive quantum field theory). arXiv math-ph. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A centered stationary real Gaussian field on the time line, with covariance kernel K, is reflection positive if the reflected kernel is also positive. Precisely, K(s + t) for s, t &gt; 0 must give a nonnegative quadratic form on real smooth tests supported at positive times.
 
@@ -1748,7 +1748,7 @@
 
 **Remember:** For an isometric reflection θ across a fixed boundary and C(x,y) the kernel of (−Δ + m²)⁻¹ with m &gt; 0, the even mirror sum and odd mirror difference are C(x,y) ± C(θx,y).
 
-*Makes the theorem clean to state or prove.* MSC 81T08 (Constructive quantum field theory). arXiv math-ph. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 81T08 (Constructive quantum field theory). arXiv math-ph. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let θ be a distance-preserving reflection of a complete connected Riemannian manifold that swaps two halves and fixes their smooth common boundary pointwise. Let C(x,y) be the kernel of (−Δ + m²)⁻¹ with m &gt; 0. The even mirror sum is C(x,y) + C(θx,y), and the odd mirror difference is C(x,y) − C(θx,y).
 
@@ -1766,7 +1766,7 @@
 
 **Remember:** For positive-time observables F, G under time reversal θ, reflection positivity requires the reflected pairing B(F,G) = 𝔼\[conj(F ∘ θ)G\] to satisfy B(F,F) ≥ 0 for all F.
 
-*Rules out counterexamples.* MSC 81T08 (Constructive quantum field theory). arXiv math-ph, hep-th. Level 4: research.
+*Rules out counterexamples.* MSC 81T08 (Constructive quantum field theory). arXiv math-ph, hep-th. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For positive-time observables F, G, the reflected pairing is B(F,G) = 𝔼\[conj(F ∘ θ)G\], where θ reverses time. Reflection positivity requires B(F,F) ≥ 0 for every F in the complex vector space of positive-time observables.
 
@@ -1784,7 +1784,7 @@
 
 **Remember:** On the flat 2-torus under Gaussian μ(b) of covariance (−Δ+b)⁻¹ for b &gt; 0, the integrated Wick square Q is the mean-square limit of μ(b)-centered truncated square integrals.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T08 (Constructive quantum field theory). arXiv math-ph. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T08 (Constructive quantum field theory). arXiv math-ph. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** On the flat two-dimensional torus, μ(b) is the centered Gaussian law with covariance (−Δ+b)⁻¹, b &gt; 0. Truncate the field at frequency n, integrate its square over the torus, and subtract the mean under μ(b). The integrated Wick square Q is the mean-square limit of these centered integrals as n grows.
 
@@ -1809,7 +1809,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** On target 𝔤\[1\] with Chevalley–Eilenberg Q and degree-2 invariant inner product, an AKSZ field on closed oriented 3-manifold M is a total-degree-1 superfield 𝒜 in Ω•(M) ⊗ 𝔤.
 
-*True by definition.* MSC 81T13 (Yang-Mills and other gauge theories in quantum field theory), 81T70, 57R56. arXiv math-ph, hep-th. Level 4: research.
+*True by definition.* MSC 81T13 (Yang-Mills and other gauge theories in quantum field theory), 81T70, 57R56. arXiv math-ph, hep-th. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a Lie algebra 𝔤 with an invariant inner product, take the graded target 𝔤\[1\], with the Chevalley–Eilenberg differential as Q and the inner product as a symplectic form of degree 2. An AKSZ field on a closed oriented 3-manifold M is a superfield 𝒜 in Ω•(M) ⊗ 𝔤 of total degree 1. It packs the ghost, the connection and their two antifields into one form.
 
@@ -1827,7 +1827,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** With Haar edge weights on an oriented surface graph in a bi-invariant compact Lie group, the density multiplies each disk face's area-time heat kernel at its boundary product.
 
-*True by definition.* MSC 81T13 (Yang-Mills and other gauge theories in quantum field theory). arXiv math-ph, math.DG. Level 4: research.
+*True by definition.* MSC 81T13 (Yang-Mills and other gauge theories in quantum field theory). arXiv math-ph, math.DG. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Give a compact connected Lie group a bi-invariant metric, and put independent Haar-random elements on the edges of an oriented surface graph. Each disk face contributes the heat kernel at time equal to its area, evaluated on the ordered boundary product, with inverses for reversed edges. The density relative to product Haar probability is the product of these factors.
 
@@ -1845,7 +1845,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** On closed oriented 5-manifold M, degree-3 differential cohomology flux shifts Uₐ of flat odd order obey UₐUᵦUₐ⁻¹Uᵦ⁻¹ = exp(2πi∫<sub>M</sub> a∪b) with the integral in ℝ/ℤ.
 
-*Makes the theorem clean to state or prove.* MSC 81T13 (Yang-Mills and other gauge theories in quantum field theory). arXiv hep-th, math-ph. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 81T13 (Yang-Mills and other gauge theories in quantum field theory). arXiv hep-th, math-ph. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a self-dual two-form field on a closed oriented spatial five-manifold M, flux shift operators Uₐ are labelled by degree-three differential cohomology classes a. For flat shifts a and b of odd order, Heisenberg quantization prescribes UₐUᵦUₐ⁻¹Uᵦ⁻¹ = exp(2πi∫<sub>M</sub> a∪b), with the integral in ℝ/ℤ. This integral sees torsion classes, which have finite order, even at zero curvature.
 
@@ -1863,7 +1863,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** For action exponential E = exp(I/ℏ) and linear differential D with D² = 0, the exponential quantum master equation is DE = 0, with pairing changes acting linearly on E via R.
 
-*True by definition.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory), 81T70. arXiv hep-th, math-ph. Level 4: research.
+*True by definition.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory), 81T70. arXiv hep-th, math-ph. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The quantum master equation for an interaction I, in exponential form, is DE = 0. Here E = exp(I/ℏ) is the action exponential, and D is a linear differential with D² = 0. A change of pairing acts on E by a linear map R.
 
@@ -1881,7 +1881,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A perturbative S-matrix maps local interactions to formal observable series, obeying causal factorization S(F+G) = S(F)S(G) when no point of supp F lies in supp G's causal past.
 
-*True by definition.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
+*True by definition.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A perturbative S-matrix maps local interactions to formal series of observables. Its causal factorization axiom requires S(F+G) = S(F)S(G) whenever no point of supp F lies in the causal past of supp G.
 
@@ -1899,7 +1899,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A pole space is a multiplicatively closed complement to power series with projection P along them, and a graph character assigns Laurent series sending disjoint unions to products.
 
-*Rules out counterexamples.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
+*Rules out counterexamples.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** A pole space is a subspace of Laurent series that is complementary to the power series and closed under multiplication. Let P project Laurent series onto the pole space along the power series. A character assigns a Laurent series to each graph and turns disjoint unions into products.
 
@@ -1917,7 +1917,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A minimal-subtraction factorization of a Connes–Kreimer character φ is φ = C⁻¹ ⋆ R, with characters C and R mapping positive-degree graphs to strict pole parts and power series.
 
-*Makes the theorem clean to state or prove.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A character of the connected graded Connes–Kreimer graph Hopf algebra assigns a Laurent series to each graph and turns disjoint unions into products. A minimal-subtraction factorization of a character φ is φ = C⁻¹ ⋆ R, with characters C and R and ⋆ the convolution product. On graphs of positive degree, C takes values in strict pole parts and R takes values in power series.
 
@@ -1935,7 +1935,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** On graphs staying connected after any one internal edge cut, insertion x ⊳ y sums type-matched insertions of y into x, and is right pre-Lie if (x⊳y)⊳z − x⊳(y⊳z) is symmetric in y, z.
 
-*Makes the theorem clean to state or prove.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Take the span of the graphs that stay connected after cutting any one internal edge. Graph insertion x ⊳ y sums over all insertions of y into x at sites with matching external edge types. The product ⊳ is right pre-Lie if the defect (x⊳y)⊳z − x⊳(y⊳z) is symmetric in y and z.
 
@@ -1953,7 +1953,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** For 0 &lt; a &lt; b, Costello's ½-weighted two-field contraction D(a,b) using heat-kernel propagator P(a,b) defines effective interaction W(a,b,I) = ℏ log(exp(ℏD(a,b)) exp(I/ℏ)).
 
-*True by definition.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
+*True by definition.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For 0 &lt; a &lt; b, P(a,b) is Costello’s heat-kernel propagator integrated over times from a to b. D(a,b) contracts two field factors with it, with the usual factor ½. The effective interaction W(a,b,I) = ℏ log(exp(ℏD(a,b)) exp(I/ℏ)) applies the contraction to the exponential of I.
 
@@ -1971,7 +1971,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** In graph Hopf algebra H, a graded ideal I is a Hopf ideal if coproduct, counit, and antipode descend to H/I; a character is a unital multiplicative linear map H → Laurent series.
 
-*True by definition.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
+*True by definition.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** Let H be a connected graded graph Hopf algebra. A graded Hopf ideal I of H is a graded ideal for which the coproduct, counit and antipode descend to H/I. A character is a linear map from H to Laurent series that preserves products and sends one to one.
 
@@ -1989,7 +1989,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A proper forest holds nested-or-disjoint proper superficially divergent subgraphs surviving edge cuts; T(γ) is the zero-momentum Taylor polynomial up to γ's superficial divergence.
 
-*True by definition. Confidence: medium.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
+*True by definition. Confidence: medium.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** In massive Euclidean momentum subtraction, fix a connected graph that stays connected after any single internal edge cut. A proper forest consists of proper superficially divergent subgraphs with that connectivity property, every pair nested or disjoint. T(γ) takes the Taylor polynomial at zero in the external momenta through the superficial degree of divergence of γ.
 
@@ -2007,7 +2007,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** The Connes–Kreimer coproduct sums γ ⊗ G/γ over ∅, G, and admissible divergent one-particle-irreducible unions contracted to residues, and convolution multiplies factor maps.
 
-*Makes the theorem clean to state or prove.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Connes–Kreimer coproduct sends G to the sum of γ ⊗ G/γ over admissible subgraphs γ, including the empty and full ones. A proper admissible γ is a disjoint union of superficially divergent one-particle-irreducible pieces with allowed residues, and G/γ contracts each piece to its residue. Convolution applies one linear rule to each tensor factor and multiplies in order.
 
@@ -2025,7 +2025,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** The finite part projects onto holomorphic germs along polar terms with orthogonal numerators over positive powers of independent linear forms, evaluated at zero.
 
-*Rules out counterexamples.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
+*Rules out counterexamples.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Fix an inner product on linear forms and consider meromorphic germs at zero with linear poles. A polar term divides a holomorphic numerator by positive powers of independent linear forms, with all numerator variables orthogonal to those forms. The finite part projects onto holomorphic germs along the span of polar terms and evaluates at zero.
 
@@ -2043,7 +2043,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A normalized Birkhoff factorization writes a graph-character loop Φ = C⁻¹ ⋆ R with R holomorphic inside the circle and C holomorphic outside, equaling the identity at ∞.
 
-*Rules out counterexamples.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
+*Rules out counterexamples.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A graph character assigns a complex number to each Feynman graph, multiplicatively on disjoint unions. A normalized Birkhoff factorization of a loop Φ of graph characters on a circle writes Φ = C⁻¹ ⋆ R under convolution. As characters, R extends holomorphically over the closed inside and C over the closed outside, including infinity, where C must equal the identity character.
 
@@ -2061,7 +2061,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** The running coupling Z(λ) is the unique local interaction redefinition satisfying λ·S = S ∘ Z(λ) when spacetime scaling transforms a scattering prescription S to λ·S.
 
-*True by definition.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
+*True by definition.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A renormalization prescription S assigns a formal scattering operator to each local interaction, one depending on fields and their derivatives at a point. Scaling spacetime by λ, with masses and inputs transformed to match, gives the prescription λ·S. The running coupling map Z(λ) is the unique local change of interaction with λ·S = S ∘ Z(λ).
 
@@ -2079,7 +2079,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** In Costello’s heat-kernel scheme, counterterms subtracted in the cutoff ε must lie in a chosen linear complement to functions with a finite limit as ε → 0.
 
-*Rules out counterexamples.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
+*Rules out counterexamples.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In Costello’s heat-kernel scheme, a counterterm is a function of the cutoff ε, subtracted at each order before ε → 0. Among the allowed functions of ε, choose a linear complement to those with a finite limit at zero. Every counterterm must lie in this purely singular part.
 
@@ -2097,7 +2097,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** An adiabatic switching function is a smooth compactly supported factor multiplying the interaction density, taken equal to 1 near a bounded region’s causal closure.
 
-*Rules out counterexamples. Confidence: medium.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory), 81T05. arXiv math-ph. Level 4: research.
+*Rules out counterexamples. Confidence: medium.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory), 81T05. arXiv math-ph. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An adiabatic switching function g is a smooth compactly supported function on spacetime that multiplies the interaction density. Compact support switches the interaction off far away. For a bounded region, take g equal to 1 near its causal closure, so the interaction is fully on wherever the region can be influenced.
 
@@ -2116,7 +2116,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A right torsor for a group G is a nonempty set X with a right G-action where each pair x, y in X has a unique g in G with x·g = y.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A right torsor for a group G is a nonempty set X with a right G-action in which each point reaches each other point by exactly one group element. That is, for all x and y in X, exactly one g in G satisfies x·g = y.
 
@@ -2136,7 +2136,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** For A the convolution inverse of a minimal-subtraction counterterm character in z and θ(t) multiplying loop-n values by exp(tzn), running F(t) is A⁻¹ ⋆ θ(t)A at z = 0 if regular.
 
-*True by definition. Confidence: medium.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
+*True by definition. Confidence: medium.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let A be the convolution inverse of a minimal-subtraction counterterm character, whose graph values have only negative powers of the regulator z. Let θ(t) multiply each value on a graph of loop number n by exp(tzn). The running F(t) is A⁻¹ ⋆ θ(t)A evaluated at z = 0, whenever every graph value is regular there.
 
@@ -2154,7 +2154,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A smooth compactly supported test on ℝᵈ is flat to order r if derivatives up to order r vanish at zero, and u has scaling degree inf{s : λˢu(λ·) → 0 as λ ↓ 0}.
 
-*True by definition.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
+*True by definition.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A smooth compactly supported test function on ℝᵈ is flat to order r if its derivatives of order at most r vanish at zero. The scaling degree of a distribution u is the infimum of the s for which λˢu(λ·) tends to zero as λ decreases to zero.
 
@@ -2172,7 +2172,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** In the Bruned–Hou algebra, Φ maps diagrams to vertex-degree monomials, and its symmetry-weighted adjoint P sums all labelled edge-end pairings with multiplicities.
 
-*True by definition.* MSC 81T18 (Feynman diagrams). arXiv math-ph, hep-th. Level 4: research.
+*True by definition.* MSC 81T18 (Feynman diagrams). arXiv math-ph, hep-th. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** In the Bruned–Hou diagram algebra, Φ sends each diagram to the monomial counting its vertices of each degree. P is the adjoint of Φ for the symmetry-weighted inner products. It sends a monomial to the sum of all diagrams formed by pairing its labelled edge ends, with pairing multiplicities.
 
@@ -2190,7 +2190,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** The affine motivic period space of G is spanned by motivic periods pairing the fixed simplex Betti class σ with every de Rham class of G’s affine relative cohomology.
 
-*True by definition.* MSC 81T18 (Feynman diagrams), 14C30. arXiv hep-th, math.NT. Level 4: research.
+*True by definition.* MSC 81T18 (Feynman diagrams), 14C30. arXiv hep-th, math.NT. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** A motivic period formally records the integral of a de Rham class ω over a Betti class σ of one cohomology space. For a graph G, fix its affine relative cohomology and the Betti class σ of integration over the simplex. The affine motivic period space of G is spanned by the motivic periods with this σ and any de Rham class of this cohomology.
 
@@ -2209,7 +2209,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A relative period of (X, D) integrates a de Rham class on a chain bounded in D, with X the blow-up off the hypersurface’s strict transform and D coordinate plus exceptional boundary.
 
-*Makes the theorem clean to state or prove.* MSC 81T18 (Feynman diagrams), 14C30. arXiv hep-th, math.NT. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 81T18 (Feynman diagrams), 14C30. arXiv hep-th, math.NT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A relative period of a pair (X,D) integrates a relative de Rham class over a chain in X whose boundary lies in D. For the graph blow-up, X is the blown-up space minus the strict transform of the graph hypersurface, where the integrand has poles. D is the rest of the coordinate boundary, exceptional divisors included.
 
@@ -2230,7 +2230,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** For prime p and ≥ 3 vertices, the c₂ invariant divides the Kirchhoff polynomial’s affine 𝔽<sub>p</sub>-zero count by p² modulo p, where Kirchhoff sums products of edges outside spanning trees.
 
-*Makes the theorem clean to state or prove.* MSC 81T18 (Feynman diagrams), 05C31. arXiv hep-th, math.CO. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 81T18 (Feynman diagrams), 05C31. arXiv hep-th, math.CO. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Kirchhoff polynomial of a graph sums, over spanning trees, the product of the edge variables outside the tree. For a prime p and a graph with at least three vertices, count its affine zeros over the field with p elements. The c₂ invariant at p is this count divided by p², reduced modulo p.
 
@@ -2248,7 +2248,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A primitive φ⁴ graph is connected, degree-4 with 4 external ends, with edges &gt; 2·cycles on every nonempty proper internal subset; completion joins its 4 ends at one new vertex.
 
-*Makes the theorem clean to state or prove.* MSC 81T18 (Feynman diagrams), 81Q30. arXiv hep-th, math-ph. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 81T18 (Feynman diagrams), 81Q30. arXiv hep-th, math-ph. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A primitive φ⁴ graph is a connected graph in which every vertex has degree four, counting four external ends in total. Every nonempty proper subset of its internal edges has more edges than twice its cycle count. Its completion joins the four external ends at one new vertex, so no vertex is marked.
 
@@ -2267,7 +2267,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A Dodgson polynomial is a signed minor of \[diag(xₑ), B; −Bᵀ, 0\], where B drops one vertex column of signed incidence, removing equal edge rows and columns and zeroing some xₑ.
 
-*True by definition.* MSC 81T18 (Feynman diagrams), 05C31. arXiv hep-th, math-ph. Level 4: research.
+*True by definition.* MSC 81T18 (Feynman diagrams), 05C31. arXiv hep-th, math-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Orient a connected graph and drop one vertex column from its signed edge-by-vertex incidence matrix B. Form the block matrix with blocks diag(xₑ) and B on top, −Bᵀ and 0 below. A Dodgson polynomial is its signed determinant after deleting equally many edge rows and columns and setting some surviving weights to zero.
 
@@ -2285,7 +2285,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A polynomial is completely nonvanishing on positive inputs when it and every face polynomial, keeping terms on a nonempty Newton-polytope face, never vanish on positive inputs.
 
-*Rules out counterexamples.* MSC 81T18 (Feynman diagrams). arXiv math-ph, hep-th. Level 4: research.
+*Rules out counterexamples.* MSC 81T18 (Feynman diagrams). arXiv math-ph, hep-th. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A polynomial p is completely nonvanishing on positive inputs if p and each of its face polynomials have no zero there. A face polynomial keeps only the terms whose exponents lie on one nonempty face of the Newton polytope, the convex hull of the exponents. These are the terms that dominate near a boundary (our own gloss).
 
@@ -2303,7 +2303,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A Dodgson polynomial is a signed minor of the graph matrix—diagonal weights, zero vertex block, and reduced B, −Bᵀ—deleting equal edge rows and columns and zeroing chosen weights.
 
-*True by definition.* MSC 81T18 (Feynman diagrams), 05C31. arXiv hep-th, math-ph. Level 4: research.
+*True by definition.* MSC 81T18 (Feynman diagrams), 05C31. arXiv hep-th, math-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The graph matrix of an oriented graph has diagonal edge weights, a zero vertex block, and incidence blocks B and −Bᵀ, with one vertex omitted. A Dodgson polynomial is a signed minor of this single matrix: delete equally many edge rows and columns and set selected weights to zero.
 
@@ -2321,7 +2321,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** On a connected graph with ≥ 2 vertices, zero-sum momenta are nonexceptional if every spanning two-forest has nonzero squared tree momentum in the second Symanzik polynomial.
 
-*Rules out counterexamples. Confidence: medium.* MSC 81T18 (Feynman diagrams). arXiv math-ph, hep-th. Level 4: research.
+*Rules out counterexamples. Confidence: medium.* MSC 81T18 (Feynman diagrams). arXiv math-ph, hep-th. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Give each vertex of a finite connected massless graph with at least two vertices a Euclidean momentum, with total zero. The second Symanzik polynomial sums, over spanning two-forests, the product of edge variables outside the forest times the squared total momentum in either tree. The momenta are nonexceptional if this squared momentum is nonzero for every spanning two-forest.
 
@@ -2339,7 +2339,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** The first Symanzik polynomial Ψ sums edge-weight products outside spanning trees; when edges are twice cycles, the period integrates 1/Ψ² over positive weights with one set to 1.
 
-*True by definition.* MSC 81T18 (Feynman diagrams), 81Q30. arXiv hep-th, math-ph. Level 4: research.
+*True by definition.* MSC 81T18 (Feynman diagrams), 81Q30. arXiv hep-th, math-ph. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a connected graph, the first Symanzik polynomial Ψ sums, over spanning trees, the product of the edge weights outside the tree. When the edge count is twice the cycle count, the period integrates 1/Ψ² over positive weights with one weight fixed at one.
 
@@ -2358,7 +2358,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A connected graph with ≥ 1 edge and edge count twice its cycle count is primitive if every nonempty proper edge subset has more edges than twice its cycle count.
 
-*Rules out counterexamples.* MSC 81T18 (Feynman diagrams). arXiv math-ph, hep-th. Level 4: research.
+*Rules out counterexamples.* MSC 81T18 (Feynman diagrams). arXiv math-ph, hep-th. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Take a connected graph with at least one edge and twice as many edges as independent cycles. It is primitive if no proper subgraph diverges on its own: every nonempty proper edge subset has more edges than twice its cycle count.
 
@@ -2376,7 +2376,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** With ω(S) the propagator-exponent sum minus D/2·cycles, S has corrected power ω(S) − ω(G) when S contains all massive edges and one component carries all nonzero momenta, else ω(S).
 
-*Makes the theorem clean to state or prove.* MSC 81T18 (Feynman diagrams), 81Q30. arXiv hep-th, math-ph. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 81T18 (Feynman diagrams), 81Q30. arXiv hep-th, math-ph. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For an edge set S of a diagram G, let ω(S) be the sum of its propagator exponents minus D/2 times its cycle count. Here D is the dimension, and the corrected power of S is ω(S) in general. It is ω(S) − ω(G) when S contains every massive edge and one component of S carries every nonzero momentum insertion.
 
@@ -2394,7 +2394,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A finite connected graph’s first Symanzik polynomial Ψ sums edge-variable products outside spanning trees, while quotient G/γ contracts connected γ to one vertex and drops its edges.
 
-*True by definition.* MSC 81T18 (Feynman diagrams). arXiv math-ph, hep-th. Level 4: research.
+*True by definition.* MSC 81T18 (Feynman diagrams). arXiv math-ph, hep-th. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The first Symanzik polynomial Ψ of a finite connected graph G sums, over all spanning trees, the product of the edge variables outside the tree. For a connected subgraph γ, the quotient G/γ contracts γ to one vertex and discards its edges.
 
@@ -2413,7 +2413,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A completed primitive graph is 4-regular with all vertex deletions primitive φ⁴—edges twice cycles, nonempty proper subsets &gt; 2·cycles—and period any deletion’s scale-free integral.
 
-*Makes the theorem clean to state or prove.* MSC 81T18 (Feynman diagrams), 81Q30. arXiv hep-th, math-ph. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 81T18 (Feynman diagrams), 81Q30. arXiv hep-th, math-ph. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A completed primitive graph is a four-regular graph whose vertex deletions are primitive φ⁴ graphs. Such a deletion has edge count twice its cycle count, and every nonempty proper edge subset has more edges than twice its cycle count. Its period is the scale-free integral of any vertex deletion.
 
@@ -2432,7 +2432,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** The first Symanzik polynomial sums weight products outside spanning trees; the second sums them over spanning two-forests times one tree’s squared Euclidean external momentum.
 
-*True by definition. Confidence: medium.* MSC 81T18 (Feynman diagrams), 05C31. arXiv hep-th, math-ph. Level 4: research.
+*True by definition. Confidence: medium.* MSC 81T18 (Feynman diagrams), 05C31. arXiv hep-th, math-ph. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The second Symanzik polynomial of a massless diagram sums over spanning two-forests, the spanning forests with exactly two trees. Each term is the product of the weights outside the forest times the squared Euclidean norm of the total external momentum in one tree. The first Symanzik polynomial sums, over spanning trees, the product of the weights outside the tree.
 
@@ -2450,7 +2450,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** The f-alphabet writes level-6 cyclotomic motivic periods as sums of words in fixed letters with 2πi powers, and the coaction splits each word at every position into prefix and suffix.
 
-*Makes the theorem clean to state or prove.* MSC 81T18 (Feynman diagrams), 11M32. arXiv hep-th, math.NT. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 81T18 (Feynman diagrams), 11M32. arXiv hep-th, math.NT. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The f-alphabet representation writes a cyclotomic motivic period of level six as a sum of words in fixed letters, with coefficients involving powers of 2πi. Such periods are formal versions of numbers built from polylogarithms at sixth roots of unity (our own). In this representation the coaction cuts each word at every position into a prefix and a suffix.
 
@@ -2469,7 +2469,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A causal embedding is a time-orientation-preserving isometric embedding of boundaryless globally hyperbolic spacetimes with open image keeping all causal curves between its points.
 
-*Makes the theorem clean to state or prove.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A causal embedding is an isometric embedding between time-oriented, globally hyperbolic spacetimes without boundary that preserves time orientation and has open, causally convex image. Causally convex means that every causal curve joining two image points stays inside the image.
 
@@ -2488,7 +2488,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A free real scalar’s Wick square subtracts the local Hadamard parametrix from the point-split product and takes the diagonal, fixing length and curvature terms for all spacetimes.
 
-*Rules out counterexamples.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph. Level 4: research.
+*Rules out counterexamples.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Wick square of a free real scalar field subtracts the Hadamard parametrix, built only from the local geometry, from the point-split field product. It then takes the diagonal value, with the subtraction length and finite local curvature terms fixed once for all spacetimes.
 
@@ -2506,7 +2506,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A two-point distribution is Hadamard when its wave front set is all pairs (x, k; y, −l) along a null geodesic from x to y, with k future-directed tangent and l its parallel transport.
 
-*True by definition.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph, hep-th. Level 4: research.
+*True by definition.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph, hep-th. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A two-point distribution is Hadamard if its wave front set is exactly the pairs (x,k; y,−l) where a null geodesic joins x to y. Here k is future-directed and tangent to it, and l is the parallel transport of k to y. So its singular directions point to the future in the first argument and to the past in the second.
 
@@ -2524,7 +2524,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A centered quasifree state has zero odd and ordered-pair two-point even correlations, and is Hadamard when two-point singularities are future-first, reversed-second light-ray pairs.
 
-*Makes the theorem clean to state or prove.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph. Level 4: research. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A centered quasifree state has vanishing odd correlations. Each even correlation is a sum over pairings of its arguments, with one two-point function per pair in order. The state is Hadamard when the singular directions of its two-point function are light-ray pairs, future-directed first and reversed second.
 
@@ -2542,7 +2542,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** Source-free Maxwell test classes on a globally hyperbolic 4-spacetime are compactly supported 2-forms modulo dα + δβ, and the reduced space quotients out the skew pairing’s radical.
 
-*Rules out counterexamples.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph. Level 4: research.
+*Rules out counterexamples.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The test classes of the source-free Maxwell field are the compactly supported smooth two-forms modulo sums dα + δβ of compactly supported forms. The spacetime is oriented, time-oriented, globally hyperbolic and four-dimensional. The reduced space is the quotient of the test classes by the radical, the classes whose skew pairing with every test class is zero.
 
@@ -2560,7 +2560,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** For a spacelike slicing with unit normal covector n, the lapse turns coordinate time to normal proper time, and lapse rotation by θ gives the complex metric g + (1 − exp(−2iθ)) n ⊗ n.
 
-*True by definition.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph. Level 4: research.
+*True by definition.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Fix a slicing of spacetime by spacelike hypersurfaces, with unit normal covector n, for a Lorentzian metric g with negative time direction. The lapse is the factor that converts coordinate time to proper time along the normal. The lapse rotation by an angle θ is the complex metric g + (1 − exp(−2iθ)) n ⊗ n.
 
@@ -2578,7 +2578,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** The time slice axiom makes an inclusion’s observable-algebra map invertible whenever a subregion holds a Cauchy surface of the larger, meeting every inextendible causal path once.
 
-*Makes the theorem clean to state or prove.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds), 81T05. arXiv math-ph. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds), 81T05. arXiv math-ph. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Consider a theory that assigns an algebra of observables to each spacetime and a map to each causal inclusion. The time slice axiom makes the inclusion map invertible whenever the smaller region contains a Cauchy surface of the larger. A Cauchy surface meets every inextendible causal path exactly once.
 
@@ -2596,7 +2596,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A relative Wess–Zumino field is a target gerbe with connection of 3-form curvature H trivialized on the boundary brane, yielding a brane 2-form B with dB equal to H restricted there.
 
-*True by definition. Confidence: medium.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 81T40. arXiv hep-th, math-ph. Level 4: research.
+*True by definition. Confidence: medium.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 81T40. arXiv hep-th, math-ph. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A gerbe with connection is the analogue of a line bundle with connection that gives phases to closed surfaces, with curvature a three-form H. A relative Wess–Zumino field is such a gerbe on the target with a trivialization over the brane, the submanifold where surface boundaries may lie. The trivialization gives a two-form B on the brane with dB equal to the restriction of H.
 
@@ -2615,7 +2615,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A twisted differential K-character χ maps each compatible geometric K-cycle z—a compact manifold with vector bundle and spacetime map—to ℝ/ℤ, giving Wess–Zumino phase exp(2πiχ(z)).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 19L50. arXiv hep-th, math.KT. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 19L50. arXiv hep-th, math.KT. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A twisted differential K-character χ on a spacetime assigns a value χ(z) in ℝ/ℤ to every geometric K-cycle z compatible with the twist. A geometric K-cycle is a compact manifold with a vector bundle and a map to spacetime, which is how a brane is modelled. The character models the Ramond–Ramond field, and the Wess–Zumino phase of z is exp(2πiχ(z)).
 
@@ -2633,7 +2633,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** For circle bundles P, Q with connection, a cup-product differential T-duality pair includes a geometric trivialization equating their differential first Chern product to a global 3-form.
 
-*True by definition.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 19L50. arXiv hep-th. Level 4: research.
+*True by definition.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 19L50. arXiv hep-th. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Let P and Q be principal circle bundles with connection on one smooth manifold. A differential T-duality pair in the cup-product model includes a geometric trivialization of the product of their differential first Chern classes. This trivialization identifies the product with the class of a global three-form.
 
@@ -2652,7 +2652,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** For B((x,y),(u,v)) = x·u − y·v on ℝᵈ × ℝᵈ, a full lattice Λ is even if B(a,a) ∈ 2ℤ and self-dual if Λ = {b : B(a,b) ∈ ℤ for all a ∈ Λ}.
 
-*Rules out counterexamples.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 81T40. arXiv hep-th. Level 4: research.
+*Rules out counterexamples.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 81T40. arXiv hep-th. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** On ℝᵈ × ℝᵈ use the form B((x,y),(u,v)) = x·u − y·v. A full lattice Λ is even if every B(a,a) is an even integer. It is self-dual if Λ is exactly the set of vectors b with B(a,b) ∈ ℤ for all a in Λ.
 
@@ -2670,7 +2670,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A geometric T-duality correspondence relates two torus bundles and gerbes with connections via a fiber-product gerbe isomorphism shifting curving by the connection two-form ρ.
 
-*True by definition. Confidence: medium.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 53C08. arXiv hep-th. Level 4: research.
+*True by definition. Confidence: medium.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 53C08. arXiv hep-th. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A geometric T-duality correspondence includes two torus bundles with connection, a gerbe with connection on each, and a gerbe isomorphism on their fiber product. The isomorphism identifies the first pulled-back gerbe with the second one, with curving shifted by ρ. Here ρ is the two-form on the fiber product built from the two connections, and a curving is the two-form part of a gerbe connection.
 
@@ -2688,7 +2688,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A differential T-duality pair on two circle bundles with connection trivializes their differential first Chern product by a global three-form, up to connection-preserving automorphisms.
 
-*Makes the theorem clean to state or prove.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 53C08. arXiv hep-th, math.DG. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 53C08. arXiv hep-th, math.DG. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Take two circle bundles with connection on one base. A differential T-duality pair is a geometric trivialization identifying the product of their differential first Chern classes with the class of a global three-form. Two pairs are equivalent if connection-preserving automorphisms of the bundles carry one to the other.
 
@@ -2706,7 +2706,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** The jump line bundle glues admissible sectors Uᵢ via transition functions gᵢⱼ defined on overlaps by Zᵢ = gᵢⱼ Zⱼ for the normalized conifold sector sums.
 
-*True by definition.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 14N35. arXiv math-ph, math.AG. Level 4: research.
+*True by definition.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 14N35. arXiv math-ph, math.AG. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** On each admissible sector Uᵢ, let Zᵢ be the normalized sector sum of the resolved conifold partition series. The jump gᵢⱼ on an overlap is defined by Zᵢ = gᵢⱼ Zⱼ. The jump line bundle uses it as transition function, identifying (z,u) in chart j with (z,gᵢⱼ(z)u) in chart i.
 
@@ -2724,7 +2724,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A differential T-duality pair has two dual-group torus bundles with connection plus one geometric trivialization of their characteristic differential cup product by a global three-form.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 19L50. arXiv hep-th, math.KT. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 19L50. arXiv hep-th, math.KT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A differential T-duality pair consists of two torus bundles with connection whose structure groups are dual. It includes one geometric trivialization of the differential cup product of their characteristic classes by a global three-form.
 
@@ -2742,7 +2742,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** On the orbifold point for finite group G, composable arrows form Gⁿ with no positive forms, so a gerbe cocycle is a circle-valued ω on G² with ω(a,b)ω(ab,c) = ω(b,c)ω(a,bc).
 
-*True by definition.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 53C08, 57R18. arXiv hep-th. Level 4: research.
+*True by definition.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 53C08, 57R18. arXiv hep-th. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The orbifold point with finite symmetry group G is a single point on which G acts. Its spaces of n composable arrows are the finite sets Gⁿ, which carry no differential forms of positive degree. A gerbe cocycle there is a circle-valued function ω on G² with ω(a,b)ω(ab,c) = ω(b,c)ω(a,bc) for all a, b, c in G.
 
@@ -2760,7 +2760,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A split invariant metric on a principal torus bundle with connection orthogonally pairs a pulled-back base metric horizontally with a smooth Lie-algebra inner product vertically.
 
-*True by definition.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 53C08. arXiv hep-th, math.DG. Level 4: research.
+*True by definition.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 53C08. arXiv hep-th, math.DG. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Given a connection on a principal torus bundle, a split invariant metric makes horizontal and vertical vectors orthogonal. It is a pulled-back base metric on horizontal vectors and a smoothly varying inner product on the torus Lie algebra on vertical vectors.
 
@@ -2778,7 +2778,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** The fusion coefficient N(A,B,C) is the dimension of conformal blocks for simple A, B, and graded dual C at 0, 1, ∞, functionals killing global meromorphic fields regular off the marks.
 
-*True by definition.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 17B69. arXiv math.QA, math-ph. Level 4: research.
+*True by definition.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 17B69. arXiv math.QA, math-ph. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For simple modules A, B and C, put A at 0, B at 1 and the graded dual of C at ∞ on the sphere. The fusion coefficient N(A,B,C) is the dimension of the space of conformal blocks for these marks. A conformal block is a functional on the tensor product that kills the action of every global meromorphic field regular away from the marks.
 
@@ -2796,7 +2796,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** An equivariant Wess–Zumino field for H acting on M is a degree-three differential cohomology class on the differential quotient stack, pulling back to a gerbe with connection.
 
-*Makes the theorem clean to state or prove.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 81T50. arXiv hep-th, math-ph. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 81T50. arXiv hep-th, math-ph. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a group H acting on a target M, an equivariant Wess–Zumino field is a degree-three differential cohomology class on the differential quotient stack. On a manifold, the fields of this stack are principal H-bundles with connection plus sections of the associated M-bundle. Pulling back along such a field gives a gerbe with connection there, up to isomorphism.
 
@@ -2814,7 +2814,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** An open TCFT maps D-brane intervals to complexes and open surfaces to chain maps, with universal open–closed extension as homotopy left Kan extension into open–closed bordisms.
 
-*True by definition. Confidence: medium.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 16E40, 18G70. arXiv math.QA, math.AT. Level 4: research.
+*True by definition. Confidence: medium.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 16E40, 18G70. arXiv math.QA, math.AT. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** An open topological conformal field theory assigns chain complexes to intervals, with boundary labels called D-branes, and chain maps to open surfaces. Costello showed that these are Calabi–Yau A∞-categories. The universal open–closed extension is the homotopy left Kan extension along the inclusion of open into open–closed bordisms.
 
@@ -2832,7 +2832,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A modular functor gives a holomorphic bundle of conformal blocks on the surface moduli stack, with a projectively flat connection transporting fiber lines by path homotopy.
 
-*True by definition.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 18M20. arXiv math-ph, math.QA. Level 4: research.
+*True by definition.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 18M20. arXiv math-ph, math.QA. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A modular functor gives a holomorphic vector bundle of conformal blocks over the moduli stack of labelled surfaces with parametrized boundary. This stack is a space that also records the symmetries of each surface. A projectively flat connection on the bundle transports the lines in a fiber along paths, depending only on the homotopy class of the path.
 
@@ -2850,7 +2850,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A Frobenius algebra with multiplication m and comultiplication Δ is normalized special if a split followed by a merge is the identity, m ∘ Δ = id.
 
-*Rules out counterexamples.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 18M20. arXiv math.QA, math-ph. Level 4: research.
+*Rules out counterexamples.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 18M20. arXiv math.QA, math-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In the ribbon diagrams for rational conformal field theory, a Frobenius algebra labels each merge by its multiplication m and each split by its comultiplication Δ. The Frobenius rule lets a merge slide through a split. The algebra is normalized special if a split followed by a merge is the identity, m ∘ Δ = id.
 
@@ -2868,7 +2868,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A Wess–Zumino character assigns an additive ℝ/ℤ phase to each smooth two-cycle, matching on boundaries the integral of a curvature three-form over a spanning chain mod ℤ.
 
-*True by definition.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 81T13. arXiv hep-th, math-ph. Level 4: research.
+*True by definition.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 81T13. arXiv hep-th, math-ph. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A Wess–Zumino character assigns an additive phase in ℝ/ℤ to every smooth two-cycle in the target, not only to boundaries. On a boundary, its phase is the integral of a fixed curvature three-form over a spanning chain, modulo integers.
 
@@ -2887,7 +2887,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** The fusion coefficient N(A,B,C) is the dimension of conformal blocks for simple A, B, and graded dual C at 0, 1, ∞, functionals killing global meromorphic fields regular off the marks.
 
-*True by definition.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 17B69. arXiv math.QA, math-ph. Level 4: research.
+*True by definition.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 17B69. arXiv math.QA, math-ph. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For simple modules A, B and C, put A at 0, B at 1 and the graded dual of C at ∞ on the sphere. The fusion coefficient N(A,B,C) is the dimension of the space of conformal blocks for these marks. A conformal block is a functional on the tensor product that kills the action of every global meromorphic field regular away from the marks.
 
@@ -2905,7 +2905,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A conformal net on the line maps intervals to operator algebras with a unitary Möbius-cover action U, obeying scalar full-turn if U(2π-lift) is a scalar multiple of the identity.
 
-*Makes the theorem clean to state or prove.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics). arXiv math-ph, hep-th. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics). arXiv math-ph, hep-th. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A conformal net on the line assigns an algebra of operators to each interval. It carries a unitary representation U of the universal cover of the Möbius group, its lifted symmetries. It satisfies the scalar full-turn condition if U sends the lift of rotation by 2π to a scalar multiple of the identity.
 
@@ -2923,7 +2923,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** The fusion coefficient N(A,B,C) is the dimension of conformal blocks for simple A, B, and graded dual C at 0, 1, ∞, functionals killing global meromorphic fields regular off the marks.
 
-*True by definition.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 17B69. arXiv math.QA, math-ph. Level 4: research.
+*True by definition.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 17B69. arXiv math.QA, math-ph. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For simple modules A, B and C, put A at 0, B at 1 and the graded dual of C at ∞ on the sphere. The fusion coefficient N(A,B,C) is the dimension of the space of conformal blocks for these marks. A conformal block is a functional on the tensor product that kills the action of every global meromorphic field regular away from the marks.
 
@@ -2941,7 +2941,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A horizontal trivialization of a complex line bundle with connection is a nowhere-zero parallel section s with ∇s = 0, used for level-one SU(2) Chern–Simons boundary-line vectors.
 
-*True by definition.* MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv math-ph, math.DG. Level 4: research.
+*True by definition.* MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv math-ph, math.DG. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A horizontal trivialization of a complex line bundle with connection is a nowhere-zero parallel section s, one with ∇s = 0. In level-one SU(2) Chern–Simons theory, the exponentiated action gives each bulk connection a vector in the line over its boundary connection.
 
@@ -2959,7 +2959,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** For unital trace algebras A and commutative C with unital i : C → Z(A) and adjoint j, the Cardy condition requires i(j(a)) = ∑ᵣ eʳaeᵣ for all a ∈ A and trace-dual bases (eᵣ), (eʳ).
 
-*True by definition.* MSC 81T45 (Topological field theories in quantum mechanics). arXiv math.QA. Level 4: research.
+*True by definition.* MSC 81T45 (Topological field theories in quantum mechanics). arXiv math.QA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Take finite-dimensional unital complex algebras A and C, with C commutative, both with nondegenerate symmetric trace pairings. Let i be a unital homomorphism from C to the center of A, with adjoint j for these pairings. The Cardy condition requires i(j(a)) = ∑ᵣ eʳaeᵣ for every a in A, for any trace-dual bases (eᵣ) and (eʳ) of A.
 
@@ -2977,7 +2977,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A degree-four differential character assigns a bundle with connection an additive ℝ/ℤ phase on three-cycles, equaling the curvature polynomial integral over bounding four-chains mod ℤ.
 
-*True by definition.* MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv hep-th, math-ph. Level 4: research.
+*True by definition.* MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv hep-th, math-ph. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a compact gauge group, fix an integral degree-four characteristic class and its curvature polynomial. Its differential character gives each bundle with connection an additive phase in ℝ/ℤ on smooth three-cycles. On the boundary of a smooth four-chain, the phase is the integral of the curvature polynomial over that chain, modulo integers.
 
@@ -2996,7 +2996,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** An unoriented Frobenius algebra is a commutative finite-dimensional complex Frobenius algebra with trace-preserving involution p and element Q obeying p(Qa) = Qa and Q² = ∑ᵢ p(aⁱ)aᵢ.
 
-*Rules out counterexamples.* MSC 81T45 (Topological field theories in quantum mechanics). arXiv math.QA. Level 4: research.
+*Rules out counterexamples.* MSC 81T45 (Topological field theories in quantum mechanics). arXiv math.QA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An unoriented Frobenius algebra is a commutative unital finite-dimensional complex algebra with nondegenerate trace ε, a trace-preserving algebra involution p and an element Q. The element Q is the state of the Möbius band, and it satisfies p(Qa) = Qa for every a. It also satisfies the crosscap condition Q² = ∑ᵢ p(aⁱ)aᵢ for trace-dual bases (aᵢ) and (aⁱ).
 
@@ -3014,7 +3014,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** On a closed oriented three-manifold, the level-two abelian Chern–Simons action S(x) of a degree-two differential class x integrates the cup square x ∪ x modulo integers.
 
-*True by definition.* MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv hep-th, math-ph. Level 4: research.
+*True by definition.* MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv hep-th, math-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** On a closed oriented three-manifold, the level-two abelian Chern–Simons action S(x) integrates the cup square x ∪ x modulo integers. Here x is a degree-two differential class, such as a circle bundle with connection. The cup product of differential classes is bilinear and commutative in even degree.
 
@@ -3033,7 +3033,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** In level-one SU(2) Chern–Simons, a boundary connection gives a complex line holding the compact 3-manifold action vector, and reversing boundary orientation dualizes the line.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv math-ph, math.DG. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv math-ph, math.DG. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** In level-one SU(2) Chern–Simons theory, a boundary connection determines a complex line. The exponentiated action of a compact oriented three-manifold with that boundary is a vector in this line. Reversing the boundary orientation gives the dual line, so the two sides of a cut carry vectors that pair to a number.
 
@@ -3051,7 +3051,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** On a closed oriented 3-manifold, mixed abelian Chern–Simons of two flat circle connections integrates their differential cup product mod ℤ, with H¹(M; ℝ/ℤ) phases giving torsion c₁.
 
-*True by definition. Confidence: medium.* MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv hep-th, math-ph. Level 4: research.
+*True by definition. Confidence: medium.* MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv hep-th, math-ph. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The mixed abelian Chern–Simons action of two flat circle connections on a closed oriented three-manifold integrates their differential cup product modulo integers. A flat connection has zero curvature but still has loop phases, a class in H¹(M; ℝ/ℤ) whose connecting-map image is its torsion first Chern class.
 
@@ -3070,7 +3070,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** The level of Chern–Simons theory for a compact or finite gauge group G is a degree-four integral cohomology class in H⁴(BG; ℤ) of the classifying space BG.
 
-*True by definition.* MSC 81T45 (Topological field theories in quantum mechanics), 20J06, 55R35. arXiv math-ph, math.AT. Level 4: research.
+*True by definition.* MSC 81T45 (Topological field theories in quantum mechanics), 20J06, 55R35. arXiv math-ph, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The level of Chern–Simons theory with compact gauge group G is a class in H⁴(BG; ℤ), the degree-four integral cohomology of the classifying space BG. The same definition applies when G is finite.
 
@@ -3088,7 +3088,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A spin filling is a compact spin 4-manifold bounding a spin 3-manifold with extended spin structure, line bundle, and connection, with level-k action ∫ kF ∧ F/2 mod ℤ for c₁-normalized F.
 
-*Rules out counterexamples.* MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv hep-th, math-ph. Level 4: research.
+*Rules out counterexamples.* MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv hep-th, math-ph. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A spin filling of a closed spin three-manifold is a compact spin four-manifold it bounds, with the spin structure, line bundle and connection extended. At integer level k the action integrates kF ∧ F/2 over it modulo integers, with F the curvature normalized to represent the first Chern class.
 
@@ -3106,7 +3106,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** For ω ∈ H³(G; U(1)), twisted Dijkgraaf–Witten assigns the circle vector bundles on G's inertia groupoid of G-elements and conjugation arrows, twisted by transgressed 2-cocycle τ(ω).
 
-*True by definition. Confidence: medium.* MSC 81T45 (Topological field theories in quantum mechanics), 20C25, 20J06. arXiv math.QA, math.AT. Level 4: research.
+*True by definition. Confidence: medium.* MSC 81T45 (Topological field theories in quantum mechanics), 20C25, 20J06. arXiv math.QA, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Twisted Dijkgraaf–Witten theory with ω ∈ H³(G; U(1)) gives the circle a category of twisted vector bundles on the groupoid of G-bundles on the circle. This is the inertia groupoid: its objects are the elements of G, and conjugation gives its arrows. Transgression turns ω into a 2-cocycle τ(ω) on this groupoid.
 
@@ -3125,7 +3125,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** In a spherical fusion category over ℂ, the Turaev–Viro tetrahedron weight is a matrix coefficient of the triple-tensor associator, normalized by trace pairings on triangle spaces.
 
-*Makes the theorem clean to state or prove.* MSC 81T45 (Topological field theories in quantum mechanics). arXiv math.QA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 81T45 (Topological field theories in quantum mechanics). arXiv math.QA. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Turaev–Viro weight of a tetrahedron is a matrix coefficient of the associator, the map that rebrackets a triple tensor product. The category is spherical fusion over ℂ, with finitely many simple labels, duals and equal left and right traces. Trace pairings on triangle spaces normalize the weights.
 
@@ -3143,7 +3143,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A unitary oriented surface theory gives closed curves finite-dimensional ℂ-Hilbert spaces and surfaces maps whose reversal is adjoint, with pants giving a commutative circle algebra.
 
-*Rules out counterexamples.* MSC 81T45 (Topological field theories in quantum mechanics). arXiv math.QA. Level 4: research.
+*Rules out counterexamples.* MSC 81T45 (Topological field theories in quantum mechanics). arXiv math.QA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A unitary oriented surface theory assigns finite-dimensional complex Hilbert spaces to closed curves and linear maps to surfaces, and reversing a surface gives the adjoint. The pair of pants gives the circle space a commutative multiplication, which makes it the circle algebra.
 
@@ -3161,7 +3161,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** On a closed oriented 8-manifold, a characteristic lift λ is an integral degree-four class reducing mod 2 to the fourth Wu class, detecting square parity via ∫ x² ≡ ∫ x ∪ λ mod 2.
 
-*Rules out counterexamples.* MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv hep-th, math-ph. Level 4: research.
+*Rules out counterexamples.* MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv hep-th, math-ph. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** On a closed oriented eight-manifold, a characteristic lift λ is an integral degree-four class that reduces modulo two to the fourth Wu class. Then λ detects the parity of squares: ∫ x² ≡ ∫ x ∪ λ modulo two for every integral degree-four class x.
 
@@ -3180,7 +3180,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A twisted differential string structure equates the difference of spin and gauge degree-four classes with connection to the trivial field of a global three-form H of curvature dH.
 
-*True by definition.* MSC 81T50 (Anomalies in quantum field theory). arXiv hep-th, math-ph. Level 4: research.
+*True by definition.* MSC 81T50 (Anomalies in quantum field theory). arXiv hep-th, math-ph. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A twisted differential string structure identifies two degree-four fields with connection. One is the difference of the spin and gauge characteristic classes with connection. The other is the trivial field of a global three-form H, whose curvature is dH.
 
@@ -3199,7 +3199,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** Sign holonomy of a flat real line bundle is its homotopy-invariant loop sign; the Pfaffian real line over gauge fields mod gauge transformations holds the fermion path integral.
 
-*Makes the theorem clean to state or prove.* MSC 81T50 (Anomalies in quantum field theory). arXiv hep-th, math-ph. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 81T50 (Anomalies in quantum field theory). arXiv hep-th, math-ph. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The sign holonomy of a flat real line bundle is the sign by which transport around a based loop acts on the base fiber. Flatness makes this sign depend only on the homotopy class of the loop. The Pfaffian line is the real line bundle over gauge fields modulo gauge transformations in which the fermion path integral takes its values.
 
@@ -3218,7 +3218,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A geometric Green–Schwarz trivialization writes spin-minus-gauge differential cohomology ½p₁ − c₂ as one global three-form's field, keeping integral class and curvature.
 
-*Rules out counterexamples.* MSC 81T50 (Anomalies in quantum field theory). arXiv hep-th, math-ph. Level 4: research.
+*Rules out counterexamples.* MSC 81T50 (Anomalies in quantum field theory). arXiv hep-th, math-ph. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A geometric Green–Schwarz trivialization writes ½p₁ − c₂, the difference of the spin and gauge characteristic fields, as the field of one global three-form. Here a field is a class in differential cohomology, which has an underlying integral class and a curvature form.
 
@@ -3236,7 +3236,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** For G = (Spin × SU(8))/⟨(−1, −I)⟩, a bordism character is a U(1)-homomorphism from 5D G-bordism, equating closed G-manifolds whose oriented difference bounds a compact G-manifold.
 
-*Makes the theorem clean to state or prove.* MSC 81T50 (Anomalies in quantum field theory), 57R56. arXiv math-ph. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 81T50 (Anomalies in quantum field theory), 57R56. arXiv math-ph. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let G be the quotient of Spin × SU(8) by the subgroup generated by (−1, −I). A bordism character is a homomorphism to U(1) from five-dimensional G-bordism, where closed G-manifolds are bordant if their oriented difference bounds a compact G-manifold.
 
@@ -3254,7 +3254,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** In M-theory, the C-field flux is a four-form G on spin spacetime satisfying shifted quantization: \[G\] + λ/2 is integral for the integral spin class λ = p₁/2.
 
-*Rules out counterexamples.* MSC 81T50 (Anomalies in quantum field theory), 81T30. arXiv hep-th, math-ph. Level 4: research.
+*Rules out counterexamples.* MSC 81T50 (Anomalies in quantum field theory), 81T30. arXiv hep-th, math-ph. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** In M-theory, the C-field flux is a four-form G on spin spacetime that satisfies a shifted quantization condition. The condition is that the class \[G\] + λ/2 is integral, where λ = p₁/2 is the integral spin characteristic class.
 
@@ -3273,7 +3273,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** For an n-dimensional theory F relative to an invertible (n+1)-theory α, F(M) lies in the line α(M), and a compact filling X with boundary M gives Z<sub>X</sub>(M) = α(X̄)(F(M)).
 
-*True by definition. Confidence: medium.* MSC 81T50 (Anomalies in quantum field theory), 57R56, 58J28. arXiv math-ph, hep-th. Level 4: research.
+*True by definition. Confidence: medium.* MSC 81T50 (Anomalies in quantum field theory), 57R56, 58J28. arXiv math-ph, hep-th. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let α be an invertible (n+1)-dimensional theory, and F an n-dimensional theory relative to it, so F(M) lies in the line α(M). A compact (n+1)-manifold X with boundary M gives the reversed manifold X̄, a bordism from M to the empty set, and so a functional α(X̄) on α(M). The filling turns F(M) into the number Z<sub>X</sub>(M) = α(X̄)(F(M)).
 
@@ -3292,7 +3292,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** The anomaly A(X) = X̂W of an effective action W on connections is its change along the bracket-preserving gauge vector field X̂.
 
-*True by definition.* MSC 81T50 (Anomalies in quantum field theory), 17B56, 81T70. arXiv hep-th, math-ph. Level 4: research.
+*True by definition.* MSC 81T50 (Anomalies in quantum field theory), 17B56, 81T70. arXiv hep-th, math-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let the gauge Lie algebra 𝔤 act on the space 𝒜 of connections by vector fields X ↦ X̂, with signs chosen to preserve brackets. If W is the effective action, a function on 𝒜, its anomaly is A(X) = X̂W, the change of W under the infinitesimal gauge transformation X.
 
@@ -3310,7 +3310,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A topological B-twisted spinᶜ structure on an oriented brane M identifies the spinᶜ-obstruction gerbe of TM with the restricted B-field gerbe.
 
-*Rules out counterexamples.* MSC 81T50 (Anomalies in quantum field theory). arXiv hep-th, math-ph. Level 4: research.
+*Rules out counterexamples.* MSC 81T50 (Anomalies in quantum field theory). arXiv hep-th, math-ph. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** On an oriented brane M, a topological B-twisted spinᶜ structure identifies the gerbe obstructing a spinᶜ lift of TM with the restricted B-field gerbe. The first gerbe has class W₃, the integral Bockstein of w₂(TM).
 
@@ -3328,7 +3328,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A topological anomaly theory for n-dimensional theories is a spectrum map α: MTH → Σⁿ⁺¹ I\_ℂˣ, and a cancellation is a homotopy from α to the constant map.
 
-*True by definition.* MSC 81T50 (Anomalies in quantum field theory), 55P42, 57R56. arXiv math-ph, math.AT. Level 4: research.
+*True by definition.* MSC 81T50 (Anomalies in quantum field theory), 55P42, 57R56. arXiv math-ph, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** In the Freed–Hopkins model, a topological anomaly theory for n-dimensional theories is a map of spectra α: MTH → Σⁿ⁺¹ I\_ℂˣ. Here MTH is the bordism spectrum for the structure H, and I\_ℂˣ is the spectrum with \[X, Σᵏ I\_ℂˣ\] = Hom(πₖX, ℂˣ). A cancellation, or trivialization, of α is a homotopy from α to the constant map.
 
@@ -3347,7 +3347,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** The Coulomb branch is the spectrum of a G(𝒪)-equivariant Borel–Moore homology ring A, where H\*<sub>G</sub>(pt) = ℂ\[𝔱\]<sup>W</sup> sits inside A and gives a map to 𝔱/W.
 
-*True by definition. Confidence: medium.* MSC 81T60 (Supersymmetric field theories in quantum mechanics), 55N91, 53D17. arXiv math.RT, hep-th. Level 4: research.
+*True by definition. Confidence: medium.* MSC 81T60 (Supersymmetric field theories in quantum mechanics), 55N91, 53D17. arXiv math.RT, hep-th. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Coulomb branch of Braverman, Finkelberg and Nakajima is the spectrum of a ring A of G(𝒪)-equivariant Borel–Moore homology, and a quantization A\_ħ gives A a Poisson bracket (our own). The equivariant cohomology of a point, H\*<sub>G</sub>(pt) = ℂ\[𝔱\]<sup>W</sup> for the Cartan subalgebra 𝔱 and Weyl group W, sits inside A and inside A\_ħ. This inclusion gives a map from the Coulomb branch to 𝔱/W.
 
@@ -3365,7 +3365,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** For complex reductive G and matter N, the Coulomb branch is the spectrum of G(𝒪)-equivariant Borel–Moore homology of triples ℛ under convolution.
 
-*True by definition.* MSC 81T60 (Supersymmetric field theories in quantum mechanics), 55N91, 22E67. arXiv math.RT, hep-th. Level 4: research.
+*True by definition.* MSC 81T60 (Supersymmetric field theories in quantum mechanics), 55N91, 22E67. arXiv math.RT, hep-th. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let G be a complex reductive group and N a representation, called the matter. Braverman, Finkelberg and Nakajima define the Coulomb branch as the spectrum of the G(𝒪)-equivariant Borel–Moore homology of a space ℛ of triples, with convolution product. For N = 0, ℛ is the affine Grassmannian of G.
 
@@ -3383,7 +3383,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A (1\|1) Euclidean field theory assigns operators on a ℤ/2-graded space to super intervals (t,θ) multiplying by (t + t′ + θθ′, θ + θ′), and Z(t) is its circle supertrace.
 
-*True by definition. Confidence: medium.* MSC 81T60 (Supersymmetric field theories in quantum mechanics), 58J20, 58A50. arXiv math-ph, math.AT. Level 4: research.
+*True by definition. Confidence: medium.* MSC 81T60 (Supersymmetric field theories in quantum mechanics), 58J20, 58A50. arXiv math-ph, math.AT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A (1\|1)-dimensional Euclidean field theory assigns an operator E(I<sub>t,θ</sub>) on a ℤ/2-graded space to each super interval, with length t &gt; 0 and odd parameter θ. Gluing makes super intervals a super semigroup with product (t,θ)(t′,θ′) = (t + t′ + θθ′, θ + θ′). The partition function Z(t) is the value on the circle of length t, a supertrace.
 
@@ -3401,7 +3401,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A (2\|1)-dimensional Euclidean field theory is a smooth symmetric monoidal functor on (2\|1) Euclidean bordisms whose partition function Z(τ) evaluates it on ℂ/(ℤ + ℤτ).
 
-*True by definition. Confidence: medium.* MSC 81T60 (Supersymmetric field theories in quantum mechanics), 11F11, 55N34. arXiv math.AT, math-ph. Level 4: research.
+*True by definition. Confidence: medium.* MSC 81T60 (Supersymmetric field theories in quantum mechanics), 11F11, 55N34. arXiv math.AT, math-ph. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Stolz and Teichner define a (2\|1)-dimensional Euclidean field theory as a smooth symmetric monoidal functor from bordisms of (2\|1)-dimensional Euclidean supermanifolds to topological vector spaces. Its partition function Z(τ) is its value on the flat torus ℂ/(ℤ + ℤτ), a closed bordism. So Z is a function on tori up to isometry.
 
@@ -3419,7 +3419,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** For closed oriented (n+1)-manifold Σ and degree-n symplectic X with Q² = 0, the AKSZ action on Maps(T\[1\]Σ, X) is a Hamiltonian for d\_Σ + Q under transgressed ω.
 
-*True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods), 58A50, 81T45. arXiv math-ph, hep-th. Level 4: research.
+*True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods), 58A50, 81T45. arXiv math-ph, hep-th. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let Σ be a closed oriented (n+1)-manifold and X a graded manifold with a symplectic form ω of degree n and a homological vector field Q, one with Q² = 0, that preserves ω. The AKSZ field space is the graded mapping space Maps(T\[1\]Σ, X). Transgressing ω gives it a symplectic form of degree −1, and the AKSZ action S is a Hamiltonian for the vector field d\_Σ + Q.
 
@@ -3437,7 +3437,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** The classical BV complex for S on X is the algebra of polyvector fields in degrees −k with differential contracting dS, matching T\*\[−1\]X with {S, −}.
 
-*True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods), 53D17, 14A30. arXiv math-ph, math.AG. Level 4: research.
+*True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods), 53D17, 14A30. arXiv math-ph, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a function S on a smooth manifold X, the classical BV complex is the algebra of polyvector fields, with k-vector fields in degree −k and differential contraction with dS. These are the functions on the derived critical locus of S, which is the shifted cotangent bundle T\*\[−1\]X with differential {S, −}.
 
@@ -3453,7 +3453,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** For degree-one charge S with {S,S} = 0 and Q = {S, ·}, degree-two local cohomology is Q-closed degree-two local boundary functionals modulo Q of degree-one ones.
 
-*Makes the theorem clean to state or prove.* MSC 81T70 (Quantization in field theory; cohomological methods), 81T50. arXiv math-ph. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 81T70 (Quantization in field theory; cohomological methods), 81T50. arXiv math-ph. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Let S be the degree-one charge of an exact degree-zero boundary symplectic structure, with {S,S} = 0, and let Q = {S, ·}. Degree-two local cohomology is the degree-two local boundary functionals killed by Q, modulo Q of degree-one ones.
 
@@ -3471,7 +3471,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** For degree-zero Batalin–Vilkovisky action S with {S,S} = 0 and Q = {S, ·}, degree-one BRST cohomology is Q-closed degree-one local functionals modulo Q of degree-zero ones.
 
-*Makes the theorem clean to state or prove.* MSC 81T70 (Quantization in field theory; cohomological methods), 81T50. arXiv math-ph. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 81T70 (Quantization in field theory; cohomological methods), 81T50. arXiv math-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let S be a degree-zero classical Batalin–Vilkovisky action with {S,S} = 0 for the odd Poisson bracket, and let Q = {S, ·}. Degree-one BRST cohomology is the degree-one local functionals killed by Q, modulo Q of degree-zero ones.
 
@@ -3489,7 +3489,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A half-density σ scales by the square root of volume change to integrate over oriented Lagrangians, and is closed when Δσ = 0.
 
-*Makes the theorem clean to state or prove.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math-ph. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math-ph. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A half-density σ is closed when Δσ = 0, where Δ is the canonical operator that sums mixed derivatives in standard paired coordinates. A half-density scales by the square root of the volume change. So it integrates over each oriented Lagrangian, a submanifold equal to its own orthogonal complement for the odd symplectic form.
 
@@ -3507,7 +3507,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A degree-zero unital chain map of derived BV algebras over formal power series in t is a morphism when each partition-defined n-input cumulant has factor tⁿ⁻¹.
 
-*True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math.QA, math-ph. Level 4: research.
+*True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math.QA, math-ph. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Take a degree-zero unital linear map, commuting with the differentials, between derived Batalin–Vilkovisky algebras over formal power series in t over a characteristic-zero field. Its cumulants are defined recursively: its value on each product is the sum over partitions of the inputs of graded-signed products of block cumulants. The map is a morphism when its n-input cumulant is divisible by tⁿ⁻¹ for every n ≥ 1.
 
@@ -3525,7 +3525,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A locally constant unital prefactorization algebra maps disjoint open inclusions to coherent multilinear maps that are isomorphisms from disks into disks or the plane.
 
-*Makes the theorem clean to state or prove.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math.QA, math-ph. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math.QA, math-ph. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A unital prefactorization algebra gives each open set a vector space, and each finite disjoint family of opens inside a larger one a multilinear map. These maps respect identities, permutations, nesting and empty families. It is locally constant when the map for each inclusion of a disk into a disk, or into the plane, is an isomorphism.
 
@@ -3543,7 +3543,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** An exact half-density on an odd symplectic manifold is σ = Δτ, where Δ sums mixed even–odd Darboux derivatives and half-densities integrate on Lagrangians.
 
-*Makes the theorem clean to state or prove.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math-ph. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math-ph. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** On an odd symplectic manifold, a half-density σ is exact if σ = Δτ, where Δ sums mixed even–odd derivatives in paired Darboux coordinates. A half-density scales by the square root of the Berezinian, so it gives an integration density on each oriented Lagrangian.
 
@@ -3561,7 +3561,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** An exact shift changes an even action S satisfying ΔW = 0 for W = exp(iS/ħ) and odd Δ² = 0 by δS = W⁻¹Δ(FW) for odd F.
 
-*True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math-ph. Level 4: research.
+*True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math-ph. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The quantum master equation for an even action S is ΔW = 0, where W = exp(iS/ħ) is the weight. Here Δ is an odd operator with Δ² = 0. An exact shift changes S by δS = W⁻¹Δ(FW) for an odd F, with an overall scalar absorbed into F.
 
@@ -3579,7 +3579,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A defect along D in M is a factorization algebra on M, combining disjoint opens and gluing on finite-subset covers, isomorphic to the original algebra on M ∖ D.
 
-*Makes the theorem clean to state or prove.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math-ph. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math-ph. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A defect along D in M is a factorization algebra on M with an isomorphism to the original algebra on M ∖ D. Such an algebra combines observables from disjoint opens and glues over covers that contain each finite subset in one member.
 
@@ -3597,7 +3597,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** On odd symplectic X × Y, the fiber integral integrates a half-density’s Y factor over an oriented Lagrangian L in Y, while a linear master solution satisfies Δσ = 0.
 
-*True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math-ph. Level 4: research.
+*True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math-ph. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** On a product X × Y of odd symplectic manifolds, the fiber integral integrates a half-density’s Y factor over an oriented Lagrangian L in Y. A solution of the linear master equation is a half-density σ with Δσ = 0. Here Δ sums mixed even–odd derivatives in paired Darboux coordinates, so on the product it splits as Δ<sub>X</sub> + Δ<sub>Y</sub> (our own).
 
@@ -3615,7 +3615,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A Weiss cover of U contains every finite subset in one member, and a vector-space factorization algebra combines disjoint opens and glues across Weiss covers.
 
-*Rules out counterexamples.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math-ph. Level 4: research.
+*Rules out counterexamples.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math-ph. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A Weiss cover of U is a cover in which each finite subset of U lies in a single member. A vector-space factorization algebra F combines inputs from disjoint opens and glues across Weiss covers. Gluing takes the direct sum of the cover values and identifies images from pairwise overlaps.
 
@@ -3633,7 +3633,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** The canonical Batalin–Vilkovisky operator Δ acts on half-densities by summing mixed derivatives ∂²/∂xᵢ∂θᵢ in paired even–odd coordinates xᵢ and θᵢ.
 
-*Rules out counterexamples.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math-ph. Level 4: research.
+*Rules out counterexamples.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math-ph. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The canonical Batalin–Vilkovisky operator Δ acts on half-densities, which scale by the square root of the volume change. Take local coordinates pairing each even xᵢ with an odd θᵢ in the standard odd symplectic form. There Δ applies the sum of the mixed derivatives ∂²/∂xᵢ∂θᵢ to the coefficient of the half-density.
 
@@ -3651,7 +3651,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** For a stable quantum master interaction m with 2g − 2 + n &gt; 0 at each vertex, the transferred interaction via Gaussian integration ⟨·⟩ is ħ log ⟨exp(m/ħ)⟩.
 
-*True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math.QA, math-ph. Level 4: research.
+*True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math.QA, math-ph. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Fix a finite-dimensional Batalin–Vilkovisky complex with a contraction onto homology, and let ⟨·⟩ be normalized formal Gaussian integration over the complementary variables. For a stable quantum master interaction m, the transferred interaction is ħ log ⟨exp(m/ħ)⟩. Stable means each genus-g vertex with n ends has 2g − 2 + n &gt; 0.
 
@@ -3669,7 +3669,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** A Beilinson–Drinfeld algebra over ℝ\[\[ħ\]\] has a differential Δ and degree-one Poisson bracket satisfying Δ(ab) = (Δa)b + (−1)<sup>\|a\|</sup>aΔb + ħ{a,b}.
 
-*True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods), 17B63. arXiv math-ph, math.QA. Level 4: research.
+*True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods), 17B63. arXiv math-ph, math.QA. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** A Beilinson–Drinfeld algebra is a graded commutative algebra over ℝ\[\[ħ\]\] with a differential Δ and a Poisson bracket {−,−} of degree one. They satisfy Δ(ab) = (Δa)b + (−1)<sup>\|a\|</sup>aΔb + ħ{a,b}. Costello and Gwilliam use these algebras for quantum observables in the Batalin–Vilkovisky formalism.
 
@@ -3687,7 +3687,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 **Remember:** Given a degree-one odd Poisson bracket and degree-zero action S satisfying the master equation {S,S} = 0, the Batalin–Vilkovisky differential is df = {S,f}.
 
-*True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods), 81T13. arXiv hep-th, math-ph. Level 4: research.
+*True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods), 81T13. arXiv hep-th, math-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Take a real or complex graded algebra of classical observables with a degree-one odd Poisson bracket, and a degree-zero action S with {S,S} = 0. The Batalin–Vilkovisky differential d sends each observable f to df = {S,f}, and {S,S} = 0 is called the master equation.
 

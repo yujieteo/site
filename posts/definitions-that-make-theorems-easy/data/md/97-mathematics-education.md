@@ -2,7 +2,7 @@
 
 **Remember:** For x ≥ 0, the floor ⌊x⌋ is the number of positive integers at most x.
 
-*True by definition.* MSC 97F40 (Integers, rational numbers (educational aspects)), 11A07. arXiv math.HO. Level 1: early undergraduate.
+*True by definition.* MSC 97F40 (Integers, rational numbers (educational aspects)), 11A07. arXiv math.HO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For x ≥ 0, read ⌊x⌋ as the number of positive integers at most x.
 
@@ -20,7 +20,7 @@
 
 **Remember:** For fractions a/b and c/d with positive denominators, the mediant (a + c)/(b + d) corresponds to the sum of integer vectors (b, a) and (d, c).
 
-*True by definition.* MSC 97F40 (Integers, rational numbers (educational aspects)), 11B57. arXiv math.HO. Level 1: early undergraduate.
+*True by definition.* MSC 97F40 (Integers, rational numbers (educational aspects)), 11B57. arXiv math.HO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The mediant of two fractions a/b and c/d with positive denominators is (a + c)/(b + d). Treat each fraction a/b as the integer vector (b, a). Then the mediant is the sum of the two vectors.
 
@@ -36,7 +36,7 @@
 
 **Remember:** A number has a terminating decimal when it equals an integer divided by 10ᵏ for some k ≥ 0, giving k decimal places of 10⁻ᵏ.
 
-*True by definition.* MSC 97F40 (Integers, rational numbers (educational aspects)), 11A63. arXiv math.HO. Level 1: early undergraduate.
+*True by definition.* MSC 97F40 (Integers, rational numbers (educational aspects)), 11A63. arXiv math.HO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A number has a terminating decimal if it equals an integer divided by 10ᵏ for some k ≥ 0. Its k decimal places then count units of 10⁻ᵏ.
 
@@ -54,7 +54,7 @@
 
 **Remember:** The angle of a point on the complex unit circle is its counterclockwise turn from 1, measured in turns modulo one turn.
 
-*True by definition.* MSC 97F50 (Real numbers, complex numbers (educational aspects)), 12D05. arXiv math.HO. Level 1: early undergraduate.
+*True by definition.* MSC 97F50 (Real numbers, complex numbers (educational aspects)), 12D05. arXiv math.HO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The angle of a point on the unit circle of the complex plane is its counterclockwise angle from 1. Measure the angle in turns and count it modulo one turn.
 
@@ -70,7 +70,7 @@
 
 **Remember:** The signed area of triangle PQR is half the determinant of Q − P and R − P, positive when counterclockwise and negating when vertex order reverses.
 
-*Makes the theorem clean to state or prove.* MSC 97G30 (Area and volume (educational aspects)), 51N20, 01A50. arXiv math.HO. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove.* MSC 97G30 (Area and volume (educational aspects)), 51N20, 01A50. arXiv math.HO. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The signed area of a triangle PQR is half the determinant of the vectors Q − P and R − P. It is positive when the vertices run counterclockwise and changes sign when their order reverses.
 
@@ -86,7 +86,7 @@
 
 **Remember:** A triangle's Euler line joins its circumcenter, the center of the circle through its vertices, to its centroid, the average of its vertices, when distinct.
 
-*Rules out counterexamples.* MSC 97G40 (Plane and solid geometry (educational aspects)), 01A50, 51M04. arXiv math.HO. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 97G40 (Plane and solid geometry (educational aspects)), 01A50, 51M04. arXiv math.HO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The circumcenter of a triangle is the center of the circle through its three vertices. The centroid is the average of the three vertices. The Euler line is the line through the circumcenter and the centroid, when these two points differ.
 
@@ -102,7 +102,7 @@
 
 **Remember:** A rhombus is a simple quadrilateral of positive area having four equal sides, including squares.
 
-*Makes the theorem clean to state or prove.* MSC 97G40 (Plane and solid geometry (educational aspects)), 01A20, 51M04. arXiv math.HO. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove.* MSC 97G40 (Plane and solid geometry (educational aspects)), 01A20, 51M04. arXiv math.HO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A rhombus is a simple quadrilateral of positive area with four equal sides, squares included.
 
@@ -122,7 +122,7 @@
 
 **Remember:** Two plane figures are similar if a positive-factor dilation, possibly by one, followed by a rigid motion maps one onto the other.
 
-*True by definition.* MSC 97G50 (Transformation geometry (educational aspects)), 51M05. arXiv math.HO. Level 1: early undergraduate.
+*True by definition.* MSC 97G50 (Transformation geometry (educational aspects)), 51M05. arXiv math.HO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Two plane figures are similar if a dilation by some positive factor, possibly one, followed by a rigid motion maps one onto the other.
 
@@ -138,7 +138,7 @@
 
 **Remember:** A great circle is where a plane through a sphere's center cuts the sphere, and antipodal points are the two ends of a diameter.
 
-*True by definition.* MSC 97G60 (Plane and spherical trigonometry (educational aspects)), 51M09. arXiv math.HO. Level 1: early undergraduate.
+*True by definition.* MSC 97G60 (Plane and spherical trigonometry (educational aspects)), 51M09. arXiv math.HO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A great circle is the intersection of a sphere with a plane through its center. Antipodal points are the two ends of a diameter.
 
@@ -154,7 +154,7 @@
 
 **Remember:** Each ray from a vertex has a counterclockwise direction from a fixed ray, and the directed angle from A to B is B's direction minus A's modulo 360°.
 
-*True by definition. Confidence: medium.* MSC 97G60 (Plane and spherical trigonometry (educational aspects)), 51M04. arXiv math.HO. Level 1: early undergraduate.
+*True by definition. Confidence: medium.* MSC 97G60 (Plane and spherical trigonometry (educational aspects)), 51M04. arXiv math.HO. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Give each ray from a common vertex a direction, its counterclockwise angle from one fixed ray. The directed angle from ray A to ray B is the direction of B minus the direction of A, modulo 360°.
 
@@ -170,7 +170,7 @@
 
 **Remember:** The dot product of (a, b) and (c, d) is ac + bd, and a direction vector of a line is any nonzero vector along it.
 
-*True by definition.* MSC 97G70 (Analytic geometry, vector algebra (educational aspects)), 51N20. arXiv math.HO. Level 1: early undergraduate.
+*True by definition.* MSC 97G70 (Analytic geometry, vector algebra (educational aspects)), 51N20. arXiv math.HO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The dot product of plane vectors (a, b) and (c, d) is ac + bd. A direction vector of a line is any nonzero vector along the line.
 
@@ -186,7 +186,7 @@
 
 **Remember:** The rank of a matrix A is the smallest k with A = BC where B has k columns and C has k rows, taking k = 0 for the zero matrix.
 
-*True by definition.* MSC 97H60 (Linear algebra (educational aspects)), 15A03. arXiv math.HO. Level 1: early undergraduate.
+*True by definition.* MSC 97H60 (Linear algebra (educational aspects)), 15A03. arXiv math.HO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The rank of a matrix A is the smallest k with A = BC, where B has k columns and C has k rows. Take k = 0 for the zero matrix.
 
@@ -204,7 +204,7 @@
 
 **Remember:** A composition writes n as an ordered positive-integer sum, and each odd part 2k + 1 encodes into a length-n tiling of 1-squares and 2-dominoes as k dominoes then one square.
 
-*True by definition.* MSC 97K20 (Combinatorics (educational aspects)), 11B39. arXiv math.HO. Level 1: early undergraduate.
+*True by definition.* MSC 97K20 (Combinatorics (educational aspects)), 11B39. arXiv math.HO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A composition of n is a way to write n as an ordered sum of positive integers, called parts. A tiling of length n covers a row of n cells with squares of length one and dominoes of length two. Encode a composition into odd parts as a tiling: each part 2k + 1 becomes k dominoes followed by one square.
 
@@ -222,7 +222,7 @@
 
 **Remember:** In a rooted tree, each nonroot vertex has a parent edge, the first edge on its unique path to the root, pairing every nonroot vertex with one edge.
 
-*True by definition.* MSC 97K30 (Graph theory (educational aspects)), 05C05. arXiv math.HO. Level 1: early undergraduate.
+*True by definition.* MSC 97K30 (Graph theory (educational aspects)), 05C05. arXiv math.HO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Pick a root of a tree, and give each other vertex its parent edge, the first edge on its unique path to the root. This pairs each nonroot vertex with one edge.
 
@@ -242,7 +242,7 @@
 
 **Remember:** In an inner product space, a vector's squared length ‖x‖² is its inner product ⟨x, x⟩ with itself.
 
-*True by definition.* MSC 97H60 (Linear algebra (educational aspects)), 46C05. arXiv math.HO. Level 2: later undergraduate.
+*True by definition.* MSC 97H60 (Linear algebra (educational aspects)), 46C05. arXiv math.HO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In an inner product space, the squared length ‖x‖² of a vector x is its inner product ⟨x, x⟩ with itself.
 
@@ -262,7 +262,7 @@
 
 **Remember:** An LU factorization with row swaps of a square matrix A writes PA = LU with a permutation matrix P, lower triangular L having ones on its diagonal, and upper triangular U.
 
-*Makes the theorem clean to state or prove.* MSC 97H60 (Linear algebra (educational aspects)), 15A23. arXiv math.HO. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 97H60 (Linear algebra (educational aspects)), 15A23. arXiv math.HO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An LU factorization with row swaps of a square matrix A is an equation PA = LU. Here P is a permutation matrix, so PA is A with its rows reordered. L is lower triangular with ones on its diagonal, and U is upper triangular.
 
@@ -282,7 +282,7 @@
 
 **Remember:** A bounded function on a closed interval is Darboux integrable if every ε &gt; 0 admits a finite partition with ∑ width × (sup − inf) &lt; ε.
 
-*True by definition.* MSC 97I50 (Integral calculus (educational aspects)), 26A42. arXiv math.HO. Level 2: later undergraduate.
+*True by definition.* MSC 97I50 (Integral calculus (educational aspects)), 26A42. arXiv math.HO. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The oscillation of a bounded function on an interval is its supremum minus its infimum there. For a finite partition of a closed interval, add up width times oscillation over the subintervals. The function is Darboux integrable if, for every ε &gt; 0, some partition makes this sum less than ε.
 

@@ -2,7 +2,7 @@
 
 **Remember:** Green–Lagrange strain E = ½(FᵀF − I) uses the deformation derivative F to measure half the squared-length change.
 
-*True by definition.* MSC 74A05 (Kinematics of deformation). arXiv physics.class-ph. Level 2: later undergraduate.
+*True by definition.* MSC 74A05 (Kinematics of deformation). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Green–Lagrange strain is E = ½(FᵀF − I), where F is the derivative of the deformation map. It measures half the change in squared length: a small material vector dX has squared length dX · (FᵀF)dX after deformation.
 
@@ -20,7 +20,7 @@
 
 **Remember:** Reference density is mass per initial volume, equaling current density times the volume ratio det Dx(t, X).
 
-*True by definition.* MSC 74A05 (Kinematics of deformation). arXiv physics.class-ph, math.AP. Level 2: later undergraduate.
+*True by definition.* MSC 74A05 (Kinematics of deformation). arXiv physics.class-ph, math.AP. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Label each parcel by its initial position X, with current position x(t, X). The reference density is mass per unit reference volume: the current density times the volume ratio det Dx(t, X).
 
@@ -38,7 +38,7 @@
 
 **Remember:** Bond forces are central when the two end forces are equal, opposite, and along the line through the deformed ends.
 
-*Rules out counterexamples.* MSC 74A70 (Peridynamics). arXiv physics.class-ph. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 74A70 (Peridynamics). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** In a bond model of a solid, pairs of material points form bonds, and each bond carries a force on each of its two ends. The bond forces are central if the two end forces are equal and opposite and act along the line joining the deformed ends.
 
@@ -56,7 +56,7 @@
 
 **Remember:** Airy’s stress function φ defines planar stresses by σₓ = ∂²φ/∂y², σᵧ = ∂²φ/∂x², and shear σₓᵧ = −∂²φ/∂x∂y.
 
-*True by definition.* MSC 74B05 (Classical linear elasticity), 74G05. arXiv physics.class-ph. Level 2: later undergraduate.
+*True by definition.* MSC 74B05 (Classical linear elasticity), 74G05. arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Airy’s stress function φ gives planar stresses as second derivatives in crossed directions: σₓ = ∂²φ/∂y², σᵧ = ∂²φ/∂x², and shear σₓᵧ = −∂²φ/∂x∂y.
 
@@ -72,7 +72,7 @@
 
 **Remember:** Symmetric bilinear energy form a gives stored energy ½a(u, u), with equilibrium u satisfying a(u, v) = P(v) for every allowed v.
 
-*True by definition.* MSC 74B05 (Classical linear elasticity). arXiv physics.class-ph. Level 2: later undergraduate.
+*True by definition.* MSC 74B05 (Classical linear elasticity). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The energy form a of a linear elastic body is the symmetric bilinear form for which ½a(u,u) is the stored energy of displacement u. A displacement u is in equilibrium under load P if a(u,v) = P(v), the work of P through v, for every allowed test displacement v.
 
@@ -88,7 +88,7 @@
 
 **Remember:** Elastic stiffness is the Hessian matrix of stored energy on the six-dimensional space of symmetric strains.
 
-*True by definition.* MSC 74B05 (Classical linear elasticity). arXiv physics.class-ph. Level 2: later undergraduate.
+*True by definition.* MSC 74B05 (Classical linear elasticity). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The elastic stiffness is the matrix of second derivatives, or Hessian, of the stored energy, taken on the six-dimensional space of symmetric strains.
 
@@ -106,7 +106,7 @@
 
 **Remember:** A nominal stress law P is hyperelastic when P(F) = ∂W/∂F for one single-valued stored energy density W at every admissible F.
 
-*True by definition.* MSC 74B20 (Nonlinear elasticity). arXiv physics.class-ph. Level 2: later undergraduate.
+*True by definition.* MSC 74B20 (Nonlinear elasticity). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A nominal stress law P is hyperelastic if P(F) = ∂W/∂F for one single-valued stored energy density W, at every admissible deformation gradient F.
 
@@ -122,7 +122,7 @@
 
 **Remember:** Deviatoric stress subtracts one third of the trace times I, and von Mises predicts permanent deformation when the sum of its squared entries reaches a threshold.
 
-*True by definition.* MSC 74C05 (Small-strain, rate-independent theories of plasticity (including rigid-plastic and elasto-plastic materials)). arXiv physics.class-ph. Level 2: later undergraduate.
+*True by definition.* MSC 74C05 (Small-strain, rate-independent theories of plasticity (including rigid-plastic and elasto-plastic materials)). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The deviatoric stress is the stress minus its mean normal stress, one third of the trace, times the identity. The von Mises criterion predicts the onset of permanent deformation when the sum of squares of the deviatoric entries reaches a material threshold.
 
@@ -138,7 +138,7 @@
 
 **Remember:** The Kelvin–Voigt model pairs a spring and damper in parallel at shared strain, summing stresses proportional to strain and strain rate.
 
-*Rules out counterexamples.* MSC 74D05 (Linear constitutive equations for materials with memory). arXiv cond-mat.mtrl-sci. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 74D05 (Linear constitutive equations for materials with memory). arXiv cond-mat.mtrl-sci. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Kelvin–Voigt model puts a spring and a viscous damper in parallel, so both share one strain, a relative change in length. The total stress is the spring stress, proportional to strain, plus the damper stress, proportional to strain rate.
 
@@ -154,7 +154,7 @@
 
 **Remember:** Effective length of an axially compressed uniform column is half the wavelength between zeros of its extended first sinusoidal buckling moment.
 
-*Makes the theorem clean to state or prove.* MSC 74G60 (Bifurcation and buckling). arXiv physics.class-ph. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 74G60 (Bifurcation and buckling). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For an ideal straight uniform column under axial compression, the first buckling mode has a sinusoidal bending moment. The effective length is half its wavelength, the gap between consecutive zeros, extending the sinusoid past the ends if needed.
 
@@ -170,7 +170,7 @@
 
 **Remember:** Complementary energy at load F is the maximum of Fq − U(q) over the chosen displacement interval, the Legendre transform of U.
 
-*True by definition.* MSC 74G65 (Energy minimization in equilibrium problems in solid mechanics). arXiv physics.class-ph. Level 2: later undergraduate.
+*True by definition.* MSC 74G65 (Energy minimization in equilibrium problems in solid mechanics). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let U(q) be the stored energy at displacement q, with force F = U′(q). The complementary energy at load F is the maximum of Fq − U(q) over the chosen displacement interval, the Legendre transform of U.
 
@@ -186,7 +186,7 @@
 
 **Remember:** Timoshenko beams allow independent section rotation with shear strain equal to centerline slope minus rotation; Euler–Bernoulli sets them equal.
 
-*Makes the theorem clean to state or prove.* MSC 74K10 (Rods (beams, columns, shafts, arches, rings, etc.)). arXiv physics.class-ph. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 74K10 (Rods (beams, columns, shafts, arches, rings, etc.)). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** In a Timoshenko beam, cross-section rotation varies independently of centerline slope, and shear strain is the slope minus that rotation. The Euler–Bernoulli model sets the two equal, which makes the shear strain zero.
 
@@ -202,7 +202,7 @@
 
 **Remember:** Kirchhoff–Love plates keep straight middle-surface normals straight and normal, zeroing the angle change of transverse shear.
 
-*True by definition.* MSC 74K20 (Plates). arXiv physics.class-ph. Level 2: later undergraduate.
+*True by definition.* MSC 74K20 (Plates). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** In the Kirchhoff–Love plate model, lines that start straight and normal to the middle surface stay straight and normal as the plate bends. Transverse shear strain measures the change of that right angle.
 
@@ -220,7 +220,7 @@
 
 **Remember:** Compatible planar strain is one global symmetric gradient, and Saint-Venant requires ∂²a/∂y² + ∂²b/∂x² = 2∂²c/∂x∂y for diagonal a, b and off-diagonal c.
 
-*Rules out counterexamples.* MSC 74A05 (Kinematics of deformation), 74B05. arXiv math.AP, physics.class-ph. Level 3: graduate.
+*Rules out counterexamples.* MSC 74A05 (Kinematics of deformation), 74B05. arXiv math.AP, physics.class-ph. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A planar strain is compatible if it is the symmetric gradient of one single-valued displacement on the whole region. The Saint-Venant condition on a strain with diagonal entries a, b and off-diagonal entry c is ∂²a/∂y² + ∂²b/∂x² = 2∂²c/∂x∂y.
 
@@ -238,7 +238,7 @@
 
 **Remember:** The second Piola–Kirchhoff stress S = (det F)F⁻¹σF⁻ᵀ pulls both indices of current stress σ back via orientation-preserving F.
 
-*True by definition.* MSC 74A10 (Stress). arXiv physics.class-ph. Level 3: graduate.
+*True by definition.* MSC 74A10 (Stress). arXiv physics.class-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let F be the invertible, orientation-preserving derivative of a deformation and σ the current stress matrix. The second Piola–Kirchhoff stress S = (det F)F⁻¹σF⁻ᵀ pulls both indices of σ back, with F⁻¹ and its transpose on the two sides.
 
@@ -254,7 +254,7 @@
 
 **Remember:** Planar stress σ weakly balances point force b at x₀ when ∫ σ:∇v dA = b·v(x₀) for every smooth compactly supported test field v.
 
-*Rules out counterexamples.* MSC 74A10 (Stress). arXiv math.AP. Level 3: graduate.
+*Rules out counterexamples.* MSC 74A10 (Stress). arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A planar stress σ balances a point force b at x₀ weakly if ∫ σ:∇v dA = b·v(x₀) for every test displacement v. A test displacement is smooth and vanishes outside a compact subset of the body. Here σ:∇v sums the products of matching entries.
 
@@ -272,7 +272,7 @@
 
 **Remember:** Elastic energy W is objective when W(RF) = W(F) for every proper rotation R, a symmetry captured by the squared stretch FᵀF.
 
-*True by definition. Confidence: medium.* MSC 74A20 (Theory of constitutive functions in solid mechanics), 74B20. arXiv physics.class-ph. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 74A20 (Theory of constitutive functions in solid mechanics), 74B20. arXiv physics.class-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** An elastic energy W is objective if W(RF) = W(F) for every proper rotation R, where F is the derivative of the deformation map. The squared stretch matrix FᵀF records stretch and forgets any such rotation (our own).
 
@@ -288,7 +288,7 @@
 
 **Remember:** Infinitesimal strain is the symmetric displacement gradient, and clamped displacements are mean-square limits with derivatives of boundary-vanishing smooth fields.
 
-*Rules out counterexamples.* MSC 74B05 (Classical linear elasticity), 74G45. arXiv math.AP, physics.class-ph. Level 3: graduate.
+*Rules out counterexamples.* MSC 74B05 (Classical linear elasticity), 74G45. arXiv math.AP, physics.class-ph. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Infinitesimal strain is the symmetric part of the displacement gradient. A clamped displacement is a limit of smooth displacements that vanish near the boundary, in mean square for the field and its first derivatives.
 
@@ -304,7 +304,7 @@
 
 **Remember:** With in-plane strain fixed, plane stress makes out-of-plane force per area vanish, while plane strain sets out-of-plane strain to zero.
 
-*True by definition. Confidence: medium.* MSC 74B05 (Classical linear elasticity). arXiv physics.class-ph. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 74B05 (Classical linear elasticity). arXiv physics.class-ph. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Fix the in-plane strain components and let the out-of-plane strain components vary. Plane stress chooses them so that the force per unit area across the plane vanishes, and plane strain sets them to zero.
 
@@ -320,7 +320,7 @@
 
 **Remember:** Deformation strain is the distance from its deformation gradient, the first-derivative matrix, to the determinant-one rotations.
 
-*Rules out counterexamples.* MSC 74B20 (Nonlinear elasticity). arXiv math.AP. Level 3: graduate.
+*Rules out counterexamples.* MSC 74B20 (Nonlinear elasticity). arXiv math.AP. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The strain of a deformation is the distance from its deformation gradient to the proper rotations, the rotations with determinant one. The deformation gradient is the matrix of first derivatives of the new position.
 
@@ -338,7 +338,7 @@
 
 **Remember:** A volume-only energy has W(F) = h(det F), being polyconvex if convex in all minors of F and rank-one convex if convex along rank-one lines.
 
-*True by definition.* MSC 74B20 (Nonlinear elasticity). arXiv math.AP, physics.class-ph. Level 3: graduate.
+*True by definition.* MSC 74B20 (Nonlinear elasticity). arXiv math.AP, physics.class-ph. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A volume-only energy has W(F) = h(det F) for every real square matrix F of a fixed size. W is polyconvex if it is a convex function of the list of all minors of F, which includes det F. W is rank-one convex if it is convex along every line whose direction is a matrix of rank one.
 
@@ -356,7 +356,7 @@
 
 **Remember:** Under convex dissipation D, the flow law requires the negative stored-energy gradient ξ at actual rate v to satisfy D(w) ≥ D(v) + ξ·(w − v) for all w a.e.
 
-*True by definition.* MSC 74C05 (Small-strain, rate-independent theories of plasticity (including rigid-plastic and elasto-plastic materials)). arXiv math.AP. Level 3: graduate.
+*True by definition.* MSC 74C05 (Small-strain, rate-independent theories of plasticity (including rigid-plastic and elasto-plastic materials)). arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a convex dissipation potential D, a force ξ is allowed at rate v if the plane through D(v) with slope ξ lies below D. In symbols, D(w) ≥ D(v) + ξ·(w − v) for every rate w. The flow law requires the negative stored-energy gradient to be an allowed force at the actual rate, at almost every time.
 
@@ -374,7 +374,7 @@
 
 **Remember:** Symmetric stress S lies in the Tresca region with threshold T ≥ 0 when its eigenvalue spread is at most T, i.e., uᵀSu − vᵀSv ≤ T for unit u, v.
 
-*True by definition.* MSC 74C05 (Small-strain, rate-independent theories of plasticity (including rigid-plastic and elasto-plastic materials)). arXiv cond-mat.mtrl-sci. Level 3: graduate.
+*True by definition.* MSC 74C05 (Small-strain, rate-independent theories of plasticity (including rigid-plastic and elasto-plastic materials)). arXiv cond-mat.mtrl-sci. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A symmetric stress S is in the Tresca elastic region with threshold T ≥ 0 if its extreme eigenvalues differ by at most T. Equivalently, uᵀSu − vᵀSv ≤ T for all unit vectors u and v, a family of linear inequalities in S (our own).
 
@@ -390,7 +390,7 @@
 
 **Remember:** On clamped-boundary trials, trial value is force work minus stored energy, while the force's work is evaluated at equilibrium.
 
-*True by definition.* MSC 74G65 (Energy minimization in equilibrium problems in solid mechanics). arXiv math.AP. Level 3: graduate.
+*True by definition.* MSC 74G65 (Energy minimization in equilibrium problems in solid mechanics). arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a fixed boundary force, the trial value of a displacement is the applied work of the force through it minus its stored energy. Trial displacements vanish on the clamped boundary. The work of the force is its work through the equilibrium displacement.
 
@@ -406,7 +406,7 @@
 
 **Remember:** Helmholtz potentials of a planar displacement are two scalars whose gradient and right-angle-rotated gradient sum to the displacement.
 
-*Makes the theorem clean to state or prove.* MSC 74J10 (Bulk waves in solid mechanics). arXiv math.AP. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 74J10 (Bulk waves in solid mechanics). arXiv math.AP. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Helmholtz potentials of a planar displacement are two scalar functions that build it. The displacement is the gradient of the first plus the gradient of the second rotated through a right angle.
 
@@ -422,7 +422,7 @@
 
 **Remember:** Incompressible deformations have det = 1 derivative a.e., and flow variations push deformed points along a smooth bounded divergence-free velocity with bounded derivatives.
 
-*True by definition.* MSC 74K20 (Plates). arXiv math.AP. Level 3: graduate.
+*True by definition.* MSC 74K20 (Plates). arXiv math.AP. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An incompressible deformation has a derivative with determinant one almost everywhere. A flow variation of it moves each deformed point along the flow of a smooth, bounded, divergence-free velocity field with bounded first derivatives.
 
@@ -440,7 +440,7 @@
 
 **Remember:** For flat-plate in-plane displacement u and height w, membrane strain is the symmetric gradient of u plus the slope outer product ½∇w ⊗ ∇w.
 
-*Rules out counterexamples.* MSC 74K20 (Plates). arXiv math.AP. Level 3: graduate.
+*Rules out counterexamples.* MSC 74K20 (Plates). arXiv math.AP. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a flat plate with in-plane displacement u and height w, membrane strain is the symmetric gradient of u plus ½∇w ⊗ ∇w, an outer product. The slope term records the stretching forced by bending the plate into the height w (our own).
 
@@ -458,7 +458,7 @@
 
 **Remember:** Rice’s J-integral integrates W nₓ − (Pn)·∂u/∂x along a contour from the lower to upper face around a straight crack tip along x.
 
-*True by definition.* MSC 74R10 (Brittle fracture), 74B20. arXiv physics.class-ph. Level 3: graduate.
+*True by definition.* MSC 74R10 (Brittle fracture), 74B20. arXiv physics.class-ph. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Rice’s J-integral is ∫\_Γ \[W nₓ − (Pn)·∂u/∂x\] ds over a contour Γ around a straight crack tip, from the lower to the upper face. Here W is stored energy density, P nominal stress, u displacement and n the outward unit normal, in reference coordinates with x along the crack.
 
@@ -476,7 +476,7 @@
 
 **Remember:** The size-indexed path sends each attained crack size s to the crack state Σ(t) at any time t where crack size L(t) equals s.
 
-*Makes the theorem clean to state or prove.* MSC 74R10 (Brittle fracture). arXiv math.AP. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 74R10 (Brittle fracture). arXiv math.AP. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let Σ(t) be the crack state and L(t) its size, its length in the plane or area in three dimensions. The size-indexed path assigns to each attained size s the state Σ(t) at any time t with L(t) = s.
 
@@ -494,7 +494,7 @@
 
 **Remember:** Stress intensity is the coefficient of each fixed opening or sliding angular mode growing like inverse square root of distance at a crack tip.
 
-*True by definition. Confidence: medium.* MSC 74R10 (Brittle fracture). arXiv physics.class-ph. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 74R10 (Brittle fracture). arXiv physics.class-ph. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Near a sharp crack tip, the leading stress term is a sum of a few fixed angular patterns of opening or sliding. Each pattern grows like one over the square root of distance, and its stress intensity is its coefficient in this sum.
 
@@ -510,7 +510,7 @@
 
 **Remember:** Pressure normalization restricts square-integrable stresses on a bounded connected Lipschitz body to a closed linear subspace excluding I.
 
-*Rules out counterexamples.* MSC 74A10 (Stress). arXiv math.AP. Level 4: research.
+*Rules out counterexamples.* MSC 74A10 (Stress). arXiv math.AP. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Pressure normalization restricts square-integrable stress fields on a bounded connected Lipschitz body to a closed linear subspace excluding the identity matrix, a uniform pressure.
 
@@ -528,7 +528,7 @@
 
 **Remember:** The Dirichlet-to-Neumann map sends sphere trace g to the outgoing exterior elastic wave's outward traction, which the transparent boundary condition enforces.
 
-*True by definition.* MSC 74J20 (Wave scattering in solid mechanics), 65N30. arXiv math.NA, math.AP. Level 4: research.
+*True by definition.* MSC 74J20 (Wave scattering in solid mechanics), 65N30. arXiv math.NA, math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** On an artificial sphere around the obstacle, the Dirichlet-to-Neumann operator takes a boundary displacement g. It returns the traction, for the normal out of the sphere, of the outgoing solution of the homogeneous elastic wave equation outside with trace g. The transparent boundary condition requires the scattered field’s traction on the sphere to equal this operator applied to its trace (our own).
 
@@ -546,7 +546,7 @@
 
 **Remember:** For a fixed affine displacement, a cell’s energy is the infimum of its bulk energy over displacements matching that affine map near the boundary.
 
-*True by definition.* MSC 74Q05 (Homogenization in equilibrium problems of solid mechanics). arXiv math.AP. Level 4: research.
+*True by definition.* MSC 74Q05 (Homogenization in equilibrium problems of solid mechanics). arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Fix an affine displacement, a linear map plus a constant. A cell’s energy is the infimum of its bulk energy over displacements equal to this map near the cell’s boundary.
 
@@ -564,7 +564,7 @@
 
 **Remember:** Divergence set U∞ is where \|uⱼ\| → ∞, and uⱼ → u in measure outside U∞ when the volume outside U∞ where \|uⱼ − u\| &gt; ε tends to 0 for every ε &gt; 0.
 
-*Makes the theorem clean to state or prove.* MSC 74R10 (Brittle fracture). arXiv math.AP. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 74R10 (Brittle fracture). arXiv math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The divergence set U∞ of displacements uⱼ on a body U is the set of points where \|uⱼ\| tends to infinity. Convergence in measure to u outside U∞ means: for every ε &gt; 0, the volume outside U∞ where \|uⱼ − u\| &gt; ε tends to zero.
 

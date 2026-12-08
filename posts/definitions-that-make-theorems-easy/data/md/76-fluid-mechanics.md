@@ -2,7 +2,7 @@
 
 **Remember:** A flow map takes initial positions to time-t positions, and the local volume ratio is the determinant of its derivative in initial position.
 
-*Makes the theorem clean to state or prove.* MSC 76A02 (Foundations of fluid mechanics). arXiv physics.flu-dyn. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 76A02 (Foundations of fluid mechanics). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A flow map sends each initial position to its position at time t. The local volume ratio is the determinant of its derivative in the initial position.
 
@@ -18,7 +18,7 @@
 
 **Remember:** A single-valued velocity potential is one scalar on the whole region whose gradient is velocity; loop circulation is velocity’s closed-loop integral.
 
-*Rules out counterexamples.* MSC 76B47 (Vortex flows for incompressible inviscid fluids). arXiv physics.flu-dyn. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 76B47 (Vortex flows for incompressible inviscid fluids). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A velocity potential is a scalar function whose gradient is the fluid velocity. It is single-valued if it is one function on the whole fluid region. The circulation around a closed loop is the line integral of velocity around it.
 
@@ -34,7 +34,7 @@
 
 **Remember:** Irrotational flow has zero curl, and for constant density the Bernoulli quantity sums half the squared speed, pressure over density, and potential energy per unit mass.
 
-*Rules out counterexamples.* MSC 76B99 (Incompressible inviscid fluids). arXiv physics.flu-dyn. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 76B99 (Incompressible inviscid fluids). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Irrotational flow means the velocity field has zero curl. For constant density, the Bernoulli quantity is half the squared speed plus pressure over density plus potential energy per unit mass.
 
@@ -50,7 +50,7 @@
 
 **Remember:** In 2D flow, the stream function ψ is a scalar whose rotated gradient gives the velocity u = (∂ψ/∂y, −∂ψ/∂x).
 
-*True by definition.* MSC 76B99 (Incompressible inviscid fluids). arXiv physics.flu-dyn. Level 2: later undergraduate.
+*True by definition.* MSC 76B99 (Incompressible inviscid fluids). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** In a two-dimensional flow, the stream function ψ is the scalar whose rotated gradient is the velocity: u = (∂ψ/∂y, −∂ψ/∂x).
 
@@ -66,7 +66,7 @@
 
 **Remember:** Creeping Stokes flow is incompressible Newtonian flow without inertia: ∇·u = 0 and −∇p + μΔu + f = 0 for velocity u, pressure p, constant viscosity μ, and body force f.
 
-*Rules out counterexamples.* MSC 76D07 (Stokes and related (Oseen, etc.) flows). arXiv physics.flu-dyn. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 76D07 (Stokes and related (Oseen, etc.) flows). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Creeping (Stokes) flow is incompressible Newtonian flow with inertia neglected: ∇·u = 0 and −∇p + μΔu + f = 0 at each instant. Here u is velocity, p pressure, μ constant viscosity and f body force per unit volume.
 
@@ -82,7 +82,7 @@
 
 **Remember:** For density ρ with positive mean, the Favre mean velocity is U = E\[ρu\]/E\[ρ\], and the Favre fluctuation is u′ = u − U.
 
-*True by definition.* MSC 76F50 (Compressibility effects in turbulence). arXiv physics.flu-dyn. Level 2: later undergraduate.
+*True by definition.* MSC 76F50 (Compressibility effects in turbulence). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For density ρ with positive mean E\[ρ\], the Favre mean velocity is the density-weighted mean U = E\[ρu\]/E\[ρ\]. The Favre fluctuation is u′ = u − U.
 
@@ -100,7 +100,7 @@
 
 **Remember:** The Reynolds number Re = ρUL/μ is the ratio of inertial to viscous forces for constant density ρ, speed scale U, length scale L, and viscosity μ.
 
-*Makes the theorem clean to state or prove.* MSC 76M55 (Dimensional analysis and similarity applied to problems in fluid mechanics), 76D05. arXiv physics.flu-dyn. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 76M55 (Dimensional analysis and similarity applied to problems in fluid mechanics), 76D05. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Reynolds number Re = ρUL/μ is the ratio of inertial to viscous forces. Here ρ is the constant density, μ the viscosity, U a speed scale and L a length scale.
 
@@ -118,7 +118,7 @@
 
 **Remember:** A fluid is barotropic when its pressure p is a differentiable function of its density ρ alone.
 
-*Rules out counterexamples.* MSC 76N15 (Gas dynamics (general theory)), 76B47. arXiv physics.flu-dyn. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 76N15 (Gas dynamics (general theory)), 76B47. arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A fluid is barotropic when its pressure p is a differentiable function of density ρ alone.
 
@@ -134,7 +134,7 @@
 
 **Remember:** For constant density ρ and uniform gravity g, hydraulic head h = z + p/(ρg) adds elevation z and pressure height p/(ρg).
 
-*True by definition.* MSC 76S05 (Flows in porous media; filtration; seepage). arXiv physics.flu-dyn. Level 2: later undergraduate.
+*True by definition.* MSC 76S05 (Flows in porous media; filtration; seepage). arXiv physics.flu-dyn. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a liquid of constant density ρ under uniform gravity g, hydraulic head h = z + p/(ρg) adds elevation z and pressure height p/(ρg). Its gradient measures the combined push of pressure and gravity (our own).
 
@@ -150,7 +150,7 @@
 
 **Remember:** Circulation integrates tangential velocity around a wing section, and the Kutta condition picks the circulation that keeps flow speed finite at its sharp rear tip.
 
-*Rules out counterexamples.* MSC 76B10 (Jets and cavities, cavitation, free-streamline theory, water-entry problems, airfoil and hydrofoil theory, sloshing). arXiv physics.flu-dyn. Level 3: graduate.
+*Rules out counterexamples.* MSC 76B10 (Jets and cavities, cavitation, free-streamline theory, water-entry problems, airfoil and hydrofoil theory, sloshing). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Circulation is the integral of tangential velocity around a wing section. The Kutta condition picks the circulation that keeps the flow speed finite at the section’s sharp rear tip.
 
@@ -166,7 +166,7 @@
 
 **Remember:** For a smooth coordinate map F with det DF &gt; 0, the Piola transform of velocity u is det DF(X) · DF(X)⁻¹ u(F(X)), preserving surface flux.
 
-*True by definition.* MSC 76B15 (Water waves, gravity waves; dispersion and scattering, nonlinear interaction). arXiv math.AP, physics.flu-dyn. Level 3: graduate.
+*True by definition.* MSC 76B15 (Water waves, gravity waves; dispersion and scattering, nonlinear interaction). arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Let F be a smooth coordinate change from a flat reference region to the fluid region, with det DF &gt; 0. The Piola transform of a fluid velocity u is the reference field det DF(X) · DF(X)⁻¹ u(F(X)). Its flux through each reference surface equals the flux of u through the image surface (our own).
 
@@ -184,7 +184,7 @@
 
 **Remember:** Wave action density is wave energy density divided by intrinsic angular frequency, the frequency seen by an observer moving with the local mean current.
 
-*Makes the theorem clean to state or prove.* MSC 76B15 (Water waves, gravity waves; dispersion and scattering, nonlinear interaction). arXiv physics.flu-dyn. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 76B15 (Water waves, gravity waves; dispersion and scattering, nonlinear interaction). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Wave action density is wave energy density divided by the intrinsic angular frequency. The intrinsic frequency is the frequency seen by an observer moving with the local mean current.
 
@@ -202,7 +202,7 @@
 
 **Remember:** Distributional vorticity ω of locally integrable velocity u satisfies ⟨ω, φ⟩ = ∫ u · curl φ dV for all smooth compactly supported test fields φ.
 
-*True by definition.* MSC 76B47 (Vortex flows for incompressible inviscid fluids). arXiv physics.flu-dyn. Level 3: graduate.
+*True by definition.* MSC 76B47 (Vortex flows for incompressible inviscid fluids). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The distributional vorticity ω of a locally integrable velocity u is its curl taken against test fields. That is, ⟨ω,φ⟩ = ∫u·curl φ dV for every smooth compactly supported field φ. Unlike the pointwise curl, it keeps the boundary terms that integration by parts produces where u jumps.
 
@@ -218,7 +218,7 @@
 
 **Remember:** On a compact oriented boundaryless Riemannian surface, a smooth tangent field is harmonic when its divergence and curl both vanish.
 
-*Makes the theorem clean to state or prove.* MSC 76B47 (Vortex flows for incompressible inviscid fluids), 58A14. arXiv math.AP, physics.flu-dyn. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 76B47 (Vortex flows for incompressible inviscid fluids), 58A14. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** On a compact oriented Riemannian surface without boundary, a smooth tangent field is harmonic if its divergence and curl both vanish. These are exactly the fields that can be added to a velocity without changing its divergence or its vorticity.
 
@@ -236,7 +236,7 @@
 
 **Remember:** The vorticity two-form is the exterior derivative dν of the velocity one-form ν, whose integral along any curve gives circulation.
 
-*True by definition.* MSC 76B47 (Vortex flows for incompressible inviscid fluids). arXiv math.AP, physics.flu-dyn. Level 3: graduate.
+*True by definition.* MSC 76B47 (Vortex flows for incompressible inviscid fluids). arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The vorticity two-form is the exterior derivative dν of the velocity one-form ν. The integral of ν along a curve is the circulation of the velocity along that curve.
 
@@ -254,7 +254,7 @@
 
 **Remember:** On a bounded domain, the Stokes operator A on the L²-closure H of divergence-free H¹₀ fields V satisfies ⟨Au, v⟩ = ∫ ∇u : ∇v for all v ∈ V.
 
-*True by definition.* MSC 76D07 (Stokes and related (Oseen, etc.) flows), 35P05, 35Q30. arXiv math.AP. Level 3: graduate.
+*True by definition.* MSC 76D07 (Stokes and related (Oseen, etc.) flows), 35P05, 35Q30. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** On a bounded domain, let V be the divergence-free fields in H¹₀, the space of fields with square-integrable gradient and zero boundary values. Let H be the closure of V in L², the square-integrable fields. The Stokes operator A on H is defined by its energy form: ⟨Au, v⟩ = ∫∇u : ∇v for all v in V.
 
@@ -270,7 +270,7 @@
 
 **Remember:** Viscous dissipation integrates squared symmetric gradient times positive viscosity, and a Stokes velocity minimizes it among divergence-free fields with equal boundary values.
 
-*True by definition.* MSC 76D07 (Stokes and related (Oseen, etc.) flows), 76M30. arXiv math.AP, physics.flu-dyn. Level 3: graduate.
+*True by definition.* MSC 76D07 (Stokes and related (Oseen, etc.) flows), 76M30. arXiv math.AP, physics.flu-dyn. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Viscous dissipation of a velocity field is the integral of the squared symmetric part of its gradient, times a constant positive viscosity. For steady flow without body force, a Stokes velocity is a divergence-free field that minimizes dissipation among divergence-free fields with the same boundary values.
 
@@ -286,7 +286,7 @@
 
 **Remember:** Squire’s transformation maps wave numbers (α &gt; 0, β) to (k, 0) with k = √(α² + β²), keeping complex phase speed and scaling Reynolds number by α/k ≤ 1.
 
-*True by definition.* MSC 76E05 (Parallel shear flows in hydrodynamic stability). arXiv physics.flu-dyn. Level 3: graduate.
+*True by definition.* MSC 76E05 (Parallel shear flows in hydrodynamic stability). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A disturbance mode has wave number α &gt; 0 along the flow and β across it. Squire’s transformation replaces (α, β) by (k, 0), where k = √(α² + β²). It keeps the complex phase speed and multiplies the Reynolds number by α/k ≤ 1.
 
@@ -304,7 +304,7 @@
 
 **Remember:** Velocity u is in geostrophic balance when Coriolis force balances pressure force everywhere: 2Ω × u = −∇p/ρ for angular velocity Ω, pressure p, and density ρ.
 
-*Makes the theorem clean to state or prove.* MSC 76U05 (General theory of rotating fluids). arXiv physics.flu-dyn. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 76U05 (General theory of rotating fluids). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A velocity u is in geostrophic balance when the Coriolis force balances the pressure force. In symbols, 2Ω × u = −∇p/ρ at every point, for angular velocity Ω, pressure p and density ρ.
 
@@ -320,7 +320,7 @@
 
 **Remember:** Ertel’s potential vorticity is ωₐ·∇θ/ρ for density ρ, absolute vorticity ωₐ summing velocity curl and twice frame angular velocity, and conserved potential temperature θ.
 
-*Makes the theorem clean to state or prove.* MSC 76U60 (Geophysical flows). arXiv physics.flu-dyn. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 76U60 (Geophysical flows). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Ertel’s potential vorticity is ωₐ·∇θ/ρ, for absolute vorticity ωₐ, potential temperature θ and density ρ. Absolute vorticity is the curl of velocity plus twice the frame’s angular velocity. Potential temperature is a function of pressure and density that each parcel keeps without heating.
 
@@ -338,7 +338,7 @@
 
 **Remember:** Magnetic helicity of B is ∫ A·B over a region for any vector potential A with curl A = B, and B is tangent to the boundary when B·n = 0.
 
-*Rules out counterexamples.* MSC 76W05 (Magnetohydrodynamics and electrohydrodynamics). arXiv physics.flu-dyn. Level 3: graduate.
+*Rules out counterexamples.* MSC 76W05 (Magnetohydrodynamics and electrohydrodynamics). arXiv physics.flu-dyn. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The magnetic helicity of a field B on a region is ∫A·B over the region, where A is any vector potential with curl A = B. The field is tangent to the boundary when B·n = 0 there, for the unit normal n.
 
@@ -356,7 +356,7 @@
 
 **Remember:** A parcel map is a volume-preserving diffeomorphism, and a geodesic path of parcel maps makes the time integral of ½∫\|parcel speed\|² stationary with fixed endpoints.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 76A02 (Foundations of fluid mechanics), 58D05. arXiv physics.flu-dyn. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 76A02 (Foundations of fluid mechanics), 58D05. arXiv physics.flu-dyn. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A parcel map is a volume-preserving diffeomorphism, a smooth map with smooth inverse, that sends each fluid parcel to its current position. A geodesic of parcel maps is a path of them whose action is stationary under variations with fixed endpoints. The action is the time integral of the kinetic energy ½∫\|parcel speed\|².
 
@@ -374,7 +374,7 @@
 
 **Remember:** Wave variables of shallow water are r = (ζ + v)/2 and s = (ζ − v)/2, with scaled height ζ and v = Fμ\[∂ₓψ\] for surface velocity potential ψ and Fourier multiplier Fμ.
 
-*True by definition.* MSC 76B15 (Water waves, gravity waves; dispersion and scattering, nonlinear interaction), 76M45. arXiv math.AP, physics.flu-dyn. Level 4: research.
+*True by definition.* MSC 76B15 (Water waves, gravity waves; dispersion and scattering, nonlinear interaction), 76M45. arXiv math.AP, physics.flu-dyn. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The wave variables of a shallow-water state are r = (ζ + v)/2 and s = (ζ − v)/2. Here ζ is the scaled surface height and v = Fμ\[∂ₓψ\], with ψ the surface velocity potential and Fμ the model’s Fourier multiplier.
 
@@ -390,7 +390,7 @@
 
 **Remember:** A vortex patch has indicator vorticity on bounded D(t), and striated regularity means differentiating along tangent Hölder field X yields a negative-order Hölder distribution.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 76B47 (Vortex flows for incompressible inviscid fluids), 35Q31, 76B03. arXiv math.AP. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 76B47 (Vortex flows for incompressible inviscid fluids), 35Q31, 76B03. arXiv math.AP. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A vortex patch is a planar Euler flow whose vorticity is the indicator function of a bounded domain D(t). Take a Hölder vector field X tangent to the boundary of D(t). The patch has striated regularity if the derivative of the vorticity along X is a Hölder distribution of negative order.
 
@@ -408,7 +408,7 @@
 
 **Remember:** For kinematic viscosity ν, the weighted sum adds mean vorticity magnitude to mean squared speed divided by √2 ν so viscous decay outpaces vorticity growth.
 
-*Makes the theorem clean to state or prove.* MSC 76F05 (Isotropic turbulence; homogeneous turbulence). arXiv math.AP, physics.flu-dyn. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 76F05 (Isotropic turbulence; homogeneous turbulence). arXiv math.AP, physics.flu-dyn. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The weighted sum is the mean vorticity magnitude plus the mean squared speed divided by √2 ν, where ν is the kinematic viscosity. The weight is chosen so the viscous loss of energy outpaces the fastest growth of mean vorticity magnitude that vortex stretching allows (our own).
 
@@ -426,7 +426,7 @@
 
 **Remember:** In 1D shallow water, equilibrium variables are discharge hu and total head b + h + u²/(2g) from depth h, velocity u, bed height b, and gravity g.
 
-*Makes the theorem clean to state or prove.* MSC 76M12 (Finite volume methods applied to problems in fluid mechanics). arXiv math.NA, physics.flu-dyn. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 76M12 (Finite volume methods applied to problems in fluid mechanics). arXiv math.NA, physics.flu-dyn. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For one-dimensional shallow water, let h be depth, u velocity, b bed height and g gravity. The equilibrium variables are the discharge hu and the total head b + h + u²/(2g). A scheme that reconstructs them rebuilds point values from these two quantities, not from depth and velocity.
 
@@ -444,7 +444,7 @@
 
 **Remember:** A transport term is in skew-symmetric form when written as ∂ₓ(AU) + Aᵀ∂ₓU for state U and matrix A, paired with quadratic energy ½∫UᵀU.
 
-*True by definition.* MSC 76N06 (Compressible Navier-Stokes equations). arXiv math.AP, physics.flu-dyn. Level 4: research.
+*True by definition.* MSC 76N06 (Compressible Navier-Stokes equations). arXiv math.AP, physics.flu-dyn. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A transport term is in skew-symmetric form when it is written as ∂ₓ(AU) + Aᵀ∂ₓU, for state vector U and coefficient matrix A. The energy is quadratic: half the integral of UᵀU.
 
@@ -462,7 +462,7 @@
 
 **Remember:** Relative energy between (ρ, u) and (r, v) integrates ρ\|u − v\|²/2 + H(ρ) − H(r) − H′(r)(ρ − r), the gap from internal energy H to its tangent at r.
 
-*Makes the theorem clean to state or prove.* MSC 76N10 (Existence, uniqueness, and regularity theory for compressible fluids and gas dynamics). arXiv math.AP, physics.flu-dyn. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 76N10 (Existence, uniqueness, and regularity theory for compressible fluids and gas dynamics). arXiv math.AP, physics.flu-dyn. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The relative energy compares density ρ and velocity u with a comparison pair r, v. It is the integral of ρ\|u − v\|²/2 + H(ρ) − H(r) − H′(r)(ρ − r), with H the internal energy per volume. This adds the kinetic energy of the velocity difference to the gap between H and its tangent line at r.
 
@@ -480,7 +480,7 @@
 
 **Remember:** The good unknown G = Df − (∂<sub>z</sub> f)Dη corrects the fourth-order tangential derivative Df in flattened coordinates by removing the vertical coordinate map η’s derivative.
 
-*True by definition.* MSC 76N30 (Waves in compressible fluids). arXiv math.AP, physics.flu-dyn. Level 4: research.
+*True by definition.* MSC 76N30 (Waves in compressible fluids). arXiv math.AP, physics.flu-dyn. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The good unknown G = Df − (∂zf)Dη corrects the fourth-order tangential derivative Df of a field f in flattened coordinates. It removes the part (∂zf)Dη that comes from differentiating the vertical coordinate map η, where ∂zf is the physical vertical derivative.
 
@@ -498,7 +498,7 @@
 
 **Remember:** Pair coordinates of distinct planar velocities v, w are their average (v + w)/2, relative speed \|v − w\|, and the angle θ of v − w.
 
-*Makes the theorem clean to state or prove.* MSC 76P05 (Rarefied gas flows, Boltzmann equation in fluid mechanics). arXiv math.AP, physics.flu-dyn. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 76P05 (Rarefied gas flows, Boltzmann equation in fluid mechanics). arXiv math.AP, physics.flu-dyn. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The pair coordinates of two distinct planar velocities v, w are their average (v + w)/2, their relative speed \|v − w\| and the angle θ of v − w. Exchanging the particles shifts θ by π.
 
@@ -516,7 +516,7 @@
 
 **Remember:** Sorted density rearranges fluid vertically with heaviest at the bottom keeping each density range’s volume, and excess energy is gravitational energy above it.
 
-*Makes the theorem clean to state or prove.* MSC 76S05 (Flows in porous media; filtration; seepage). arXiv math.AP, physics.flu-dyn. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 76S05 (Flows in porous media; filtration; seepage). arXiv math.AP, physics.flu-dyn. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The sorted density rearranges the fluid vertically, heaviest at the bottom, keeping the volume of each density range. Excess energy is the gravitational energy above that of the sorted state, the lowest energy any volume-preserving transport can reach (our own).
 
@@ -534,7 +534,7 @@
 
 **Remember:** Relative energy between (ρ, u, φ) and (v, ψ) integrates ρ\|u − v\|²/2 + \|Λˢ(φ − ψ)\|²/2 + Φ(φ) − Φ(ψ) − Φ′(ψ)(φ − ψ) for convex composition energy Φ and frequency-power multiplier Λˢ.
 
-*Makes the theorem clean to state or prove.* MSC 76T06 (Liquid-liquid two component flows), 76D05. arXiv math.AP, physics.flu-dyn. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 76T06 (Liquid-liquid two component flows), 76D05. arXiv math.AP, physics.flu-dyn. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The relative energy compares a solution with composition φ, density ρ and velocity u to a reference with composition ψ and velocity v. It is ∫ ρ\|u − v\|²/2 + \|Λˢ(φ − ψ)\|²/2 + Φ(φ) − Φ(ψ) − Φ′(ψ)(φ − ψ). Here Λˢ multiplies each Fourier mode by its frequency magnitude to the power s, and Φ is the convex composition energy density.
 

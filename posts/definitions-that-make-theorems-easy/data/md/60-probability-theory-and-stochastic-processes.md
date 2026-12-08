@@ -2,7 +2,7 @@
 
 **Remember:** The odds of H are P(H)/P(not H), and the posterior odds given E are the conditional ratio P(H \| E)/P(not H \| E).
 
-*True by definition.* MSC 60A05 (Axioms; other general questions in probability). arXiv math.PR. Level 1: early undergraduate.
+*True by definition.* MSC 60A05 (Axioms; other general questions in probability). arXiv math.PR. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The odds of a hypothesis H are P(H)/P(not H), the chance for it divided by the chance against it. The posterior odds after evidence E are the same ratio of conditional probabilities, P(H \| E)/P(not H \| E).
 
@@ -18,7 +18,7 @@
 
 **Remember:** A probability measure assigns nonnegative numbers to events, gives the whole space 1, and sums probabilities over countably many disjoint events.
 
-*True by definition.* MSC 60A05 (Axioms; other general questions in probability). arXiv math.PR. Level 1: early undergraduate.
+*True by definition.* MSC 60A05 (Axioms; other general questions in probability). arXiv math.PR. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A probability measure assigns each event a nonnegative number and assigns 1 to the whole space. It is countably additive: the probability of a union of countably many disjoint events is the sum of their probabilities.
 
@@ -34,7 +34,7 @@
 
 **Remember:** An event indicator equals 1 if the event occurs and 0 otherwise, so its average is the event’s probability and indicator sums count occurrences.
 
-*True by definition. Confidence: medium.* MSC 60A05 (Axioms; other general questions in probability). arXiv math.PR. Level 1: early undergraduate.
+*True by definition. Confidence: medium.* MSC 60A05 (Axioms; other general questions in probability). arXiv math.PR. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An event indicator equals 1 when its event occurs and 0 otherwise, so its average is the event’s probability. The number of events that occur is the sum of their indicators.
 
@@ -50,7 +50,7 @@
 
 **Remember:** The variance of X with finite second moment and mean μ is the expected squared deviation E\[(X − μ)²\].
 
-*True by definition. Confidence: medium.* MSC 60A05 (Axioms; other general questions in probability), 62A01. arXiv math.PR, math.ST. Level 1: early undergraduate.
+*True by definition. Confidence: medium.* MSC 60A05 (Axioms; other general questions in probability), 62A01. arXiv math.PR, math.ST. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The variance of a real random variable X with finite second moment and mean μ is its average squared distance from the mean, E\[(X − μ)²\].
 
@@ -66,7 +66,7 @@
 
 **Remember:** Random variables are mutually independent when for every finite set of distinct indices and measurable sets, the joint probability equals the product of individual probabilities.
 
-*Rules out counterexamples.* MSC 60A05 (Axioms; other general questions in probability), 60A10. arXiv math.PR. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 60A05 (Axioms; other general questions in probability), 60A10. arXiv math.PR. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** Random variables are mutually independent if every finite subfamily passes a product test, not just every pair. For distinct indices and a measurable set for each, the probability that all variables fall in their sets must equal the product of the individual probabilities.
 
@@ -84,7 +84,7 @@
 
 **Remember:** Conditioning on an event B with P(B) &gt; 0 restricts each event A to B and divides by P(B), defining P(A \| B) = P(A ∩ B)/P(B).
 
-*True by definition.* MSC 60A05 (Axioms; other general questions in probability). arXiv math.PR. Level 1: early undergraduate.
+*True by definition.* MSC 60A05 (Axioms; other general questions in probability). arXiv math.PR. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Conditioning on an event B with P(B) &gt; 0 keeps only the part of each event inside B and rescales by P(B): P(A \| B) = P(A ∩ B)/P(B).
 
@@ -100,7 +100,7 @@
 
 **Remember:** Events A and B are independent when P(A ∩ B) = P(A)P(B), which needs no division and equals P(A \| B) = P(A) whenever P(B) &gt; 0.
 
-*True by definition.* MSC 60A05 (Axioms; other general questions in probability). arXiv math.PR. Level 1: early undergraduate.
+*True by definition.* MSC 60A05 (Axioms; other general questions in probability). arXiv math.PR. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Events A and B are independent if P(A ∩ B) = P(A)P(B), a condition with no division that is symmetric in A and B. When P(B) &gt; 0 it is equivalent to the conditional test P(A \| B) = P(A).
 
@@ -116,7 +116,7 @@
 
 **Remember:** Events A and B are independent when Pr(A ∩ B) = Pr(A) Pr(B), avoiding division by Pr(B) unlike the conditional form Pr(A \| B) = Pr(A).
 
-*Makes the theorem clean to state or prove.* MSC 60A05 (Axioms; other general questions in probability). arXiv math.PR. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove.* MSC 60A05 (Axioms; other general questions in probability). arXiv math.PR. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Events A and B are independent when they satisfy the product rule Pr(A ∩ B) = Pr(A) Pr(B), which needs no division. The conditional definition Pr(A \| B) = Pr(A) needs Pr(B) &gt; 0.
 
@@ -136,7 +136,7 @@
 
 **Remember:** Variance is the mean squared distance of X from its mean, and X is constant almost surely when it equals a single constant with probability one.
 
-*Rules out counterexamples.* MSC 60A10 (Probabilistic measure theory). arXiv math.PR. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 60A10 (Probabilistic measure theory). arXiv math.PR. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Variance is the mean squared distance of X from its mean, so it ignores what X does on events of probability zero (our own). X is constant almost surely if it equals one constant with probability one.
 
@@ -152,7 +152,7 @@
 
 **Remember:** Given a finite partition into positive-probability cells, the conditional expectation of X averages X on each cell with probabilities rescaled to one.
 
-*True by definition.* MSC 60A10 (Probabilistic measure theory). arXiv math.PR. Level 1: early undergraduate.
+*True by definition.* MSC 60A10 (Probabilistic measure theory). arXiv math.PR. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Split the outcomes into finitely many disjoint groups, each with positive probability. Given the group, the conditional expectation of X is the average of X over that group, with probabilities rescaled to total one.
 
@@ -168,7 +168,7 @@
 
 **Remember:** The covariance of X and Y is E\[(X − E\[X\])(Y − E\[Y\])\], and X and Y are uncorrelated when their covariance is zero.
 
-*True by definition.* MSC 60A10 (Probabilistic measure theory). arXiv math.PR. Level 1: early undergraduate.
+*True by definition.* MSC 60A10 (Probabilistic measure theory). arXiv math.PR. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The covariance of X and Y is the average product of their deviations from their means, E\[(X − E\[X\])(Y − E\[Y\])\]. X and Y are uncorrelated when this is zero.
 
@@ -184,7 +184,7 @@
 
 **Remember:** The centered variable X − E\[X\] measures the deviation of X from its mean and always has mean zero.
 
-*True by definition. Confidence: medium.* MSC 60A10 (Probabilistic measure theory). arXiv math.PR. Level 1: early undergraduate.
+*True by definition. Confidence: medium.* MSC 60A10 (Probabilistic measure theory). arXiv math.PR. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The centered variable X − E\[X\] is the deviation of X from its mean, and it has mean zero.
 
@@ -200,7 +200,7 @@
 
 **Remember:** A random variable X has an expectation only if max(X, 0) and max(−X, 0) both have finite averages, with the expectation equal to the first minus the second.
 
-*Rules out counterexamples.* MSC 60A10 (Probabilistic measure theory), 60E05. arXiv math.PR. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 60A10 (Probabilistic measure theory), 60E05. arXiv math.PR. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A random variable X has an expectation only if its positive part max(X, 0) and its negative part max(−X, 0) both have finite averages. The expectation is then the first average minus the second.
 
@@ -216,7 +216,7 @@
 
 **Remember:** Real random variables Xₙ converge in distribution to X when their distribution functions satisfy Fₙ(x) → F(x) at every point x where F has no jump.
 
-*Rules out counterexamples.* MSC 60B10 (Convergence of probability measures), 60E05. arXiv math.PR. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 60B10 (Convergence of probability measures), 60E05. arXiv math.PR. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Real random variables Xₙ converge in distribution to X if their distribution functions satisfy Fₙ(x) → F(x) at every point x where F has no jump.
 
@@ -232,7 +232,7 @@
 
 **Remember:** Top-k truncation keeps P’s k largest probabilities rescaled to sum to 1, and total variation distance is the largest probability difference on any single event.
 
-*True by definition.* MSC 60B10 (Convergence of probability measures), 68T07. arXiv cs.LG, math.PR. Level 1: early undergraduate.
+*True by definition.* MSC 60B10 (Convergence of probability measures), 68T07. arXiv cs.LG, math.PR. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Top-k truncation of an attention distribution P over n positions keeps the k largest probabilities and rescales them to sum to 1. Total variation distance is the largest difference between the probabilities that two distributions give to one event.
 
@@ -250,7 +250,7 @@
 
 **Remember:** A median of X is any number m satisfying P(X ≤ m) ≥ ½ and P(X ≥ m) ≥ ½, placing at least half the probability on each side.
 
-*Makes the theorem clean to state or prove.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A median of X is any number m with P(X ≤ m) ≥ ½ and P(X ≥ m) ≥ ½. So at least half the probability lies on each side, and the medians may fill a whole interval.
 
@@ -266,7 +266,7 @@
 
 **Remember:** A binomial variable counts successes in n independent trials with equal success probability p, summing n independent indicators.
 
-*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate.
+*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A binomial variable X counts successes in n independent trials, each with the same success probability p. So X is a sum of n independent indicators, each equal to 1 with probability p (our own).
 
@@ -282,7 +282,7 @@
 
 **Remember:** The cumulative distribution function at x is the probability of a value at or below x, counting the endpoint x itself.
 
-*Rules out counterexamples.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The cumulative distribution function at x is the probability of a value at or below x, so it counts the point x itself.
 
@@ -298,7 +298,7 @@
 
 **Remember:** For independent trials with success probability 0 &lt; p ≤ 1, a negative binomial wait counts trials through success r, splitting into r geometric waits.
 
-*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate.
+*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Trials are independent with the same success probability p, where 0 &lt; p ≤ 1. The negative binomial wait counts trials through the rth success, for a positive integer r. Cut at each success, it splits into r geometric waits, each counting trials through the next success (our own).
 
@@ -314,7 +314,7 @@
 
 **Remember:** The distribution function F(x) = P(X ≤ x) has jump at x equal to F(x) minus the left-hand limit of F(y) as y approaches x from below.
 
-*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate.
+*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The distribution function of a real random variable X is F(x) = P(X ≤ x), which counts the point x itself. Its jump at x is F(x) minus the limit of F(y) as y approaches x from below.
 
@@ -330,7 +330,7 @@
 
 **Remember:** An exponential wait of rate λ &gt; 0 is a waiting time X satisfying P(X &gt; t) = exp(−λt) for every t ≥ 0.
 
-*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate.
+*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An exponential wait of rate λ &gt; 0 is a waiting time X whose chance of lasting past each time t ≥ 0 is P(X &gt; t) = exp(−λt).
 
@@ -346,7 +346,7 @@
 
 **Remember:** An exponential wait of rate λ &gt; 0 is a waiting time X whose chance of lasting past each t ≥ 0 is P(X &gt; t) = exp(−λt).
 
-*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate.
+*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An exponential wait of rate λ &gt; 0 is a waiting time X whose chance of lasting past each time t ≥ 0 is P(X &gt; t) = exp(−λt).
 
@@ -362,7 +362,7 @@
 
 **Remember:** For a nonnegative integer X, the kth factorial moment is E\[X(X − 1)⋯(X − k + 1)\], averaging ordered k-lists of distinct items.
 
-*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate.
+*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a nonnegative integer variable X, the kth factorial moment is E\[X(X − 1)⋯(X − k + 1)\]. When X counts items, this product is the number of ordered lists of k distinct items, so the moment is their average number.
 
@@ -380,7 +380,7 @@
 
 **Remember:** A geometric wait is the number of independent trials, each with success probability p &gt; 0, up to and including the first success.
 
-*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate.
+*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The geometric wait is the number of independent trials, each with the same success probability p &gt; 0, up to and including the first success.
 
@@ -396,7 +396,7 @@
 
 **Remember:** A binomial count is the number of successes in a fixed number of independent trials, each with the same success probability p.
 
-*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate.
+*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A binomial count is the number of successes in a fixed number of independent trials, each with the same success probability p.
 
@@ -412,7 +412,7 @@
 
 **Remember:** Real variables X and Y are jointly normal if every linear combination aX + bY is normal, counting constants as normal of variance zero.
 
-*Rules out counterexamples.* MSC 60E05 (Probability distributions: general theory), 62H05. arXiv math.PR. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 60E05 (Probability distributions: general theory), 62H05. arXiv math.PR. Level 1: early undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** Real random variables X and Y are jointly normal if every linear combination aX + bY is normal, counting constants as normal of variance zero (our own).
 
@@ -428,7 +428,7 @@
 
 **Remember:** For variables with finite positive variances, correlation averages the product of values standardized by subtracting the mean and dividing by the standard deviation.
 
-*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate.
+*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The correlation of two variables with finite positive variances is the average product of their standardized values. A standardized value is the variable minus its mean, divided by its standard deviation, so it has no origin and no units.
 
@@ -444,7 +444,7 @@
 
 **Remember:** A hypergeometric count is the number of elements shared by two independent uniform subsets of sizes K and n in a population of size N.
 
-*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate.
+*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The hypergeometric count is the number of elements shared by two independent, uniformly random subsets of a population of size N. One subset is the marked set, of size K, and the other is the sample, of size n.
 
@@ -460,7 +460,7 @@
 
 **Remember:** The quantile function of a distribution function F is Q(p) = inf{x : F(x) ≥ p} for p ∈ (0, 1), the smallest x where F reaches p.
 
-*True by definition.* MSC 60E05 (Probability distributions: general theory), 65C10. arXiv math.PR, stat.CO. Level 1: early undergraduate.
+*True by definition.* MSC 60E05 (Probability distributions: general theory), 65C10. arXiv math.PR, stat.CO. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The quantile function of a distribution function F is Q(p) = inf{x : F(x) ≥ p} for p in (0, 1). So Q(p) is the smallest x at which F reaches p.
 
@@ -476,7 +476,7 @@
 
 **Remember:** The probability generating function of a nonnegative integer X is G(s) = ∑ₖ P(X = k)sᵏ for −1 &lt; s &lt; 1, with kth coefficient P(X = k).
 
-*True by definition.* MSC 60E10 (Characteristic functions; other transforms), 60E05. arXiv math.PR. Level 1: early undergraduate.
+*True by definition.* MSC 60E10 (Characteristic functions; other transforms), 60E05. arXiv math.PR. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The probability generating function of a nonnegative integer count X is the power series G(s) = ∑ₖ P(X = k)sᵏ, whose kth coefficient is the chance that X = k. It converges for −1 &lt; s &lt; 1.
 
@@ -492,7 +492,7 @@
 
 **Remember:** The variance of X is E\[(X − μ)²\], the mean squared deviation of X from its mean μ.
 
-*True by definition.* MSC 60E15 (Inequalities; stochastic orderings). arXiv math.PR. Level 1: early undergraduate.
+*True by definition.* MSC 60E15 (Inequalities; stochastic orderings). arXiv math.PR. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The variance of X is E\[(X − μ)²\], the mean of the nonnegative variable (X − μ)², where μ is the mean of X.
 
@@ -508,7 +508,7 @@
 
 **Remember:** A chain is aperiodic when every state i has period one, the greatest common divisor of return times n ≥ 1 with Pⁿ(i, i) &gt; 0.
 
-*Rules out counterexamples.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)). arXiv math.PR. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)). arXiv math.PR. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The period of a state i with possible returns is the greatest common divisor of the times n ≥ 1 with Pⁿ(i,i) &gt; 0. A chain is aperiodic if every state has period one, so its returns are not locked to a fixed rhythm.
 
@@ -524,7 +524,7 @@
 
 **Remember:** A distribution π satisfies detailed balance for transitions Pᵢⱼ when πᵢPᵢⱼ = πⱼPⱼᵢ for every pair of states i and j.
 
-*True by definition.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)). arXiv math.PR. Level 1: early undergraduate.
+*True by definition.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)). arXiv math.PR. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A distribution π satisfies detailed balance for transition probabilities Pᵢⱼ when πᵢPᵢⱼ = πⱼPⱼᵢ for every pair of states i, j. In words, the probability flow from i to j equals the flow back from j to i.
 
@@ -542,7 +542,7 @@
 
 **Remember:** For a time-homogeneous finite Markov chain, the n-step transition matrix P⁽ⁿ⁾ has entry (i, j) equal to the n-step chance from i to j.
 
-*True by definition.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)). arXiv math.PR. Level 1: early undergraduate.
+*True by definition.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)). arXiv math.PR. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a finite Markov chain whose step rules do not change with time, the n-step transition matrix P⁽ⁿ⁾ has entry (i, j) equal to the chance of moving from i to j in n steps. By the Markov property, the future after any time depends only on the state at that time.
 
@@ -560,7 +560,7 @@
 
 **Remember:** Probability is countably additive when the probability of any countable disjoint union of events equals the sum of their probabilities.
 
-*Rules out counterexamples.* MSC 60A05 (Axioms; other general questions in probability), 01A60. arXiv math.PR, math.HO. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 60A05 (Axioms; other general questions in probability), 01A60. arXiv math.PR, math.HO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Kolmogorov’s probability is countably additive: the probability of a union of countably many disjoint events is the sum of their probabilities, not only for finite unions.
 
@@ -578,7 +578,7 @@
 
 **Remember:** Sub-σ-algebras 𝒜 and ℬ are independent when P(A ∩ B) = P(A)P(B) for all A ∈ 𝒜, B ∈ ℬ; X and Y are independent when σ(X) and σ(Y) are.
 
-*True by definition.* MSC 60A05 (Axioms; other general questions in probability), 60A10. arXiv math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 60A05 (Axioms; other general questions in probability), 60A10. arXiv math.PR. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** Two sub-σ-algebras 𝒜 and ℬ are independent if P(A ∩ B) = P(A)P(B) for every A in 𝒜 and B in ℬ. Random variables X and Y are independent when σ(X) and σ(Y) are, where σ(X) holds the events {X ∈ U} for measurable U.
 
@@ -596,7 +596,7 @@
 
 **Remember:** The expectation E\[X\] is the Lebesgue integral of X over the sample space with respect to the probability measure.
 
-*True by definition. Confidence: medium.* MSC 60A10 (Probabilistic measure theory). arXiv math.PR. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 60A10 (Probabilistic measure theory). arXiv math.PR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The expectation E\[X\] is the Lebesgue integral of X over the sample space, with respect to the probability measure. All variables on that space are integrated against the same measure, whatever their dependence.
 
@@ -612,7 +612,7 @@
 
 **Remember:** For joint density f and marginal g(x) = ∫ f(x, y) dy with 0 &lt; g(x) &lt; ∞, the conditional density of Y given X = x is f(x, y)/g(x).
 
-*Makes the theorem clean to state or prove.* MSC 60A10 (Probabilistic measure theory). arXiv math.PR. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 60A10 (Probabilistic measure theory). arXiv math.PR. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Let real variables X and Y have joint density f, and let g(x) = ∫ f(x, y) dy be the marginal density of X. The conditional density of Y given X = x is the slice y ↦ f(x, y) divided by its area g(x). The rule applies wherever 0 &lt; g(x) &lt; ∞.
 
@@ -628,7 +628,7 @@
 
 **Remember:** Real variables X and Y are independent when their joint law is the product law giving each rectangle A × B probability P(X ∈ A)P(Y ∈ B).
 
-*True by definition.* MSC 60A10 (Probabilistic measure theory). arXiv math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 60A10 (Probabilistic measure theory). arXiv math.PR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Real variables X and Y are independent when their joint law is the product of their separate laws, which gives each rectangle A × B the probability P(X ∈ A)P(Y ∈ B).
 
@@ -644,7 +644,7 @@
 
 **Remember:** The law of a random element X is the image measure giving each measurable set B in its target space probability P(X ∈ B).
 
-*True by definition. Confidence: medium.* MSC 60A10 (Probabilistic measure theory). arXiv math.PR. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 60A10 (Probabilistic measure theory). arXiv math.PR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The law of a random element X is the image measure that gives each measurable set B in its target space the probability P(X ∈ B).
 
@@ -660,7 +660,7 @@
 
 **Remember:** The covariance matrix C of real variables X₁, …, Xₙ with means μ₁, …, μₙ has entry (i, j) equal to E\[(Xᵢ − μᵢ)(Xⱼ − μⱼ)\].
 
-*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The covariance matrix C of real variables X₁, …, Xₙ with means μ₁, …, μₙ has entry (i, j) equal to E\[(Xᵢ − μᵢ)(Xⱼ − μⱼ)\]. It records the average product of each pair of centered variables, like a table of inner products.
 
@@ -676,7 +676,7 @@
 
 **Remember:** A normal law with mean μ and variance σ² &gt; 0 has moment generating function M(t) = E\[exp(tX)\] = exp(μt + σ²t²/2).
 
-*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The moment generating function of X is M(t) = E\[exp(tX)\]. A normal law with mean μ and variance σ² &gt; 0 has M(t) = exp(μt + σ²t²/2), the exponential of a quadratic in t.
 
@@ -692,7 +692,7 @@
 
 **Remember:** A gamma law with shape α &gt; 0 and rate β &gt; 0 has moment generating function M(t) = E\[exp(tX)\] = (1 − t/β)⁻ᵅ for t &lt; β.
 
-*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The moment generating function of X is M(t) = E\[exp(tX)\]. A gamma law with shape α &gt; 0 and rate β &gt; 0 has M(t) = (1 − t/β)⁻ᵅ for t &lt; β, a base fixed by the rate raised to a power fixed by the shape.
 
@@ -708,7 +708,7 @@
 
 **Remember:** A Poisson variable of parameter λ takes k = 0, 1, 2, … with probability exp(−λ)λᵏ/k!, and its second factorial moment is E\[X(X − 1)\].
 
-*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a count X, the second factorial moment E\[X(X − 1)\] is the average number of ordered pairs of distinct items. A Poisson variable of parameter λ takes each value k = 0, 1, 2, … with probability exp(−λ)λᵏ/k!.
 
@@ -724,7 +724,7 @@
 
 **Remember:** A variable X is log-normal when X = exp(Y) for a normal variable Y with mean μ and variance σ² &gt; 0, giving every real power Xⁿ = exp(nY).
 
-*True by definition.* MSC 60E05 (Probability distributions: general theory), 62E15. arXiv math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 60E05 (Probability distributions: general theory), 62E15. arXiv math.PR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A variable X is log-normal if X = exp(Y) for a normal variable Y with mean μ and variance σ², where σ &gt; 0. Then every real power Xⁿ is exp(nY) (our own).
 
@@ -740,7 +740,7 @@
 
 **Remember:** A variable X is log-normal when X = exp(Y) for a normal variable Y, so products exp(Y₁)exp(Y₂) equal exp(Y₁ + Y₂).
 
-*True by definition.* MSC 60E05 (Probability distributions: general theory), 62E15. arXiv math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 60E05 (Probability distributions: general theory), 62E15. arXiv math.PR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A variable X is log-normal if X = exp(Y) for a normal variable Y, called its logarithm. A product exp(Y₁)exp(Y₂) is then exp(Y₁ + Y₂) (our own).
 
@@ -756,7 +756,7 @@
 
 **Remember:** The Poisson law of parameter λ &gt; 0 has probability generating function G(s) = E\[sᴺ\] = exp(λ(s − 1)) for 0 &lt; s &lt; 1.
 
-*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The probability generating function of a count N is G(s) = E\[sᴺ\] for 0 &lt; s &lt; 1. Define the Poisson law of parameter λ &gt; 0 as the law with G(s) = exp(λ(s − 1)), so λ sits in the exponent.
 
@@ -772,7 +772,7 @@
 
 **Remember:** The convolution of laws μ and ν is the image of μ ⊗ ν under addition, giving A the μ ⊗ ν measure of pairs (x, y) with x + y ∈ A.
 
-*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The convolution of laws μ and ν is the image of the product measure μ ⊗ ν under addition. It gives a set A the μ ⊗ ν measure of the pairs (x, y) with x + y in A.
 
@@ -788,7 +788,7 @@
 
 **Remember:** The first marginal of the joint law of real variables (X, Y) gives each measurable set A the joint probability of the strip A × ℝ.
 
-*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The first marginal of the joint law of real variables (X, Y) gives each measurable set A the joint probability of the strip A × ℝ. That strip holds the pairs whose first coordinate lies in A.
 
@@ -804,7 +804,7 @@
 
 **Remember:** The Pearson correlation of variables with finite positive variances is E\[UV\], where U and V are each variable minus its mean divided by its standard deviation.
 
-*Rules out counterexamples.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Pearson correlation of two variables with finite positive variances is E\[UV\], where U and V are their standardized values. Standardizing subtracts the mean and divides by the standard deviation, so E\[U²\] = E\[V²\] = 1 (our own).
 
@@ -820,7 +820,7 @@
 
 **Remember:** The characteristic function of a real random variable X is φ(t) = E\[exp(itX)\] for real t, which always exists since \|exp(itX)\| = 1.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 60E10 (Characteristic functions; other transforms), 60F05. arXiv math.PR. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 60E10 (Characteristic functions; other transforms), 60F05. arXiv math.PR. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The characteristic function of a real random variable X is φ(t) = E\[exp(itX)\] for each real t, where i² = −1. The integrand exp(itX) has absolute value one, so the expectation always exists.
 
@@ -836,7 +836,7 @@
 
 **Remember:** The characteristic function of a real variable X is φ(t) = E\[exp(itX)\] for real t, where exp(it(x + y)) = exp(itx)exp(ity).
 
-*True by definition.* MSC 60E10 (Characteristic functions; other transforms). arXiv math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 60E10 (Characteristic functions; other transforms). arXiv math.PR. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The characteristic function of a real random variable X is φ(t) = E\[exp(itX)\] for real t, where i² = −1. Because exp(it(x + y)) = exp(itx)exp(ity), the exponential turns sums into products (our own explanation).
 
@@ -852,7 +852,7 @@
 
 **Remember:** The moment generating function of X is M(t) = E\[exp(tX)\], turning sums X + Y into products exp(tX)exp(tY).
 
-*True by definition.* MSC 60E10 (Characteristic functions; other transforms), 60E05. arXiv math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 60E10 (Characteristic functions; other transforms), 60E05. arXiv math.PR. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The moment generating function of X is M(t) = E\[exp(tX)\]. The exponential turns a sum into a product, since exp(t(X + Y)) = exp(tX)exp(tY) (our own).
 
@@ -868,7 +868,7 @@
 
 **Remember:** When M(t) = E\[exp(tX)\] is finite on an open interval around zero, the nth cumulant of X is n! times the tⁿ coefficient of log M(t) at zero.
 
-*True by definition.* MSC 60E10 (Characteristic functions; other transforms), 62E10. arXiv math.PR, math.ST. Level 2: later undergraduate.
+*True by definition.* MSC 60E10 (Characteristic functions; other transforms), 62E10. arXiv math.PR, math.ST. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** When M(t) = E\[exp(tX)\] is finite on an open interval around zero, the cumulants of X are read from the Taylor series of log M(t) at zero. The nth cumulant is n! times the coefficient of tⁿ.
 
@@ -884,7 +884,7 @@
 
 **Remember:** The probability generating function of a nonnegative integer X is G(z) = E\[z<sup>X</sup>\] for 0 ≤ z ≤ 1 with 0⁰ = 1.
 
-*True by definition.* MSC 60E10 (Characteristic functions; other transforms). arXiv math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 60E10 (Characteristic functions; other transforms). arXiv math.PR. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The probability generating function of a nonnegative integer variable X is G(z), the average of z raised to the power X, for 0 ≤ z ≤ 1 with 0⁰ = 1. A sum of n independent copies of X then has generating function G(z)ⁿ.
 
@@ -902,7 +902,7 @@
 
 **Remember:** The moment generating function of X is M(t) = E\[exp(tX)\], defined for every real t where this expectation is finite.
 
-*True by definition.* MSC 60E10 (Characteristic functions; other transforms), 60E05. arXiv math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 60E10 (Characteristic functions; other transforms), 60E05. arXiv math.PR. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The moment generating function of X is M(t) = E\[exp(tX)\], defined for each real t where this average is finite.
 
@@ -918,7 +918,7 @@
 
 **Remember:** Random variables Xₙ converge in law to a constant c when E\[f(Xₙ)\] tends to f(c) for every bounded continuous function f.
 
-*Rules out counterexamples.* MSC 60F05 (Central limit and other weak theorems), 60B10. arXiv math.PR. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 60F05 (Central limit and other weak theorems), 60B10. arXiv math.PR. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** Random variables Xₙ converge in law to a constant c when E\[f(Xₙ)\] tends to f(c) for every bounded continuous function f.
 
@@ -934,7 +934,7 @@
 
 **Remember:** The characteristic function of X is φ(t) = E\[exp(itX)\] for every real t, turning sums of independent variables into products.
 
-*True by definition.* MSC 60F05 (Central limit and other weak theorems), 60E10. arXiv math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 60F05 (Central limit and other weak theorems), 60E10. arXiv math.PR. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The characteristic function of a random variable X is φ(t) = E\[exp(itX)\] for each real t, where i² = −1. For independent variables, the characteristic function of the sum is the product of theirs.
 
@@ -952,7 +952,7 @@
 
 **Remember:** The limit inferior of a sequence of events is the outcomes belonging to every event from some index onward.
 
-*Makes the theorem clean to state or prove.* MSC 60F15 (Strong limit theorems). arXiv math.PR. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 60F15 (Strong limit theorems). arXiv math.PR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The limit inferior of a sequence of events is the set of outcomes that lie in every event from some index on. It is the union over n of the intersections of the events from n onward.
 
@@ -968,7 +968,7 @@
 
 **Remember:** The limit superior of a sequence of events is the outcomes in infinitely many of them, hitting every tail union.
 
-*Makes the theorem clean to state or prove.* MSC 60F15 (Strong limit theorems). arXiv math.PR. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 60F15 (Strong limit theorems). arXiv math.PR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The limit superior of a sequence of events is the set of outcomes in infinitely many of them. It is the intersection over n of the unions of the events from n onward.
 
@@ -984,7 +984,7 @@
 
 **Remember:** The weighted partial sum through n is ∑ₖ₌₁ⁿ (Xₖ − μ)/k, dividing each observation minus the mean μ by its index.
 
-*True by definition.* MSC 60F15 (Strong limit theorems), 60G42. arXiv math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 60F15 (Strong limit theorems), 60G42. arXiv math.PR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The weighted partial sum through n is ∑ₖ₌₁ⁿ (Xₖ − μ)/k, the first n observations minus their common mean μ, each divided by its index.
 
@@ -1002,7 +1002,7 @@
 
 **Remember:** A tail event of X₁, X₂, … is an event in σ(Xₙ, Xₙ₊₁, …) for every n ≥ 1, decided after any finite beginning.
 
-*Makes the theorem clean to state or prove.* MSC 60F20 (Zero-one laws), 60A05. arXiv math.PR. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 60F20 (Zero-one laws), 60A05. arXiv math.PR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a sequence X₁, X₂, …, an event A is a tail event if it lies in σ(Xₙ, Xₙ₊₁, …) for every n ≥ 1. So A is decided by the terms after any finite beginning.
 
@@ -1018,7 +1018,7 @@
 
 **Remember:** Mean square convergence means the expected squared error tends to zero.
 
-*True by definition.* MSC 60F25 (L<sup>p-limit</sup> theorems), 60F05. arXiv math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 60F25 (L<sup>p-limit</sup> theorems), 60F05. arXiv math.PR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A sequence converges in mean square to a number when its expected squared distance from that number tends to zero.
 
@@ -1034,7 +1034,7 @@
 
 **Remember:** A stopping time is a random time T in {0, 1, 2, …} where the first n steps decide if T ≤ n, so T ≥ k is known before step k.
 
-*Rules out counterexamples.* MSC 60G40 (Stopping times; optimal stopping problems; gambling theory), 60G50. arXiv math.PR. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 60G40 (Stopping times; optimal stopping problems; gambling theory), 60G50. arXiv math.PR. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A stopping time is a random time T in {0, 1, 2, …} such that the first n steps decide whether T ≤ n. So whether step k is included, the event T ≥ k, is known before step k is seen.
 
@@ -1050,7 +1050,7 @@
 
 **Remember:** A stopping time τ is a random time whose event {τ ≤ n} is decided by the information 𝓕ₙ at time n for every n.
 
-*Rules out counterexamples.* MSC 60G40 (Stopping times; optimal stopping problems; gambling theory), 60G42. arXiv math.PR. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 60G40 (Stopping times; optimal stopping problems; gambling theory), 60G42. arXiv math.PR. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A stopping time τ is a random time such that, for every n, the event {τ ≤ n} is decided by the information 𝓕ₙ known at time n. So the decision to stop at time n uses no knowledge of the future.
 
@@ -1066,7 +1066,7 @@
 
 **Remember:** In discrete time, a process A is predictable when each Aₙ is measurable with respect to 𝓕ₙ₋₁ for every n ≥ 1.
 
-*Makes the theorem clean to state or prove.* MSC 60G42 (Martingales with discrete parameter), 60G07. arXiv math.PR. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 60G42 (Martingales with discrete parameter), 60G07. arXiv math.PR. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In discrete time, a process A is predictable if each Aₙ is known one step early, that is, measurable with respect to 𝓕ₙ₋₁ for every n ≥ 1.
 
@@ -1082,7 +1082,7 @@
 
 **Remember:** A stake for step k is predictable when fixed by the information at time k − 1 before the step’s outcome.
 
-*Rules out counterexamples.* MSC 60G42 (Martingales with discrete parameter). arXiv math.PR. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 60G42 (Martingales with discrete parameter). arXiv math.PR. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A stake for step k is predictable if the information at time k − 1 fixes it, before the step’s outcome. The gain on step k is the stake times the martingale’s increment, which has conditional mean zero given the past.
 
@@ -1098,7 +1098,7 @@
 
 **Remember:** In a simple square-grid random walk with four equiprobable independent steps, the diagonal coordinates of (x, y) are x + y and x − y.
 
-*True by definition.* MSC 60G50 (Sums of independent random variables; random walks), 60J10. arXiv math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 60G50 (Sums of independent random variables; random walks), 60J10. arXiv math.PR. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In a simple random walk on the square grid, each step goes to one of the four neighbors with equal chance, independently of earlier steps. The diagonal coordinates of a grid point (x, y) are x + y and x − y.
 
@@ -1116,7 +1116,7 @@
 
 **Remember:** The first crossing time is the first step where the absolute partial sum reaches t, or infinity if it never does.
 
-*True by definition.* MSC 60G50 (Sums of independent random variables; random walks), 60E15. arXiv math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 60G50 (Sums of independent random variables; random walks), 60E15. arXiv math.PR. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The first crossing time is the first step at which the absolute partial sum reaches the threshold t, or infinity if this never happens. The event that some partial sum reaches t splits into the disjoint events that the first crossing is at step k (our own).
 
@@ -1132,7 +1132,7 @@
 
 **Remember:** The joint probability generating function of counts U and V is the average of s<sup>U</sup> t<sup>V</sup>, factoring in s and t exactly when they are independent.
 
-*True by definition.* MSC 60G55 (Point processes (e.g., Poisson, Cox, Hawkes processes)), 60E10. arXiv math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 60G55 (Point processes (e.g., Poisson, Cox, Hawkes processes)), 60E10. arXiv math.PR. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The joint probability generating function of counts U and V is the average of s raised to U times t raised to V. Its coefficients are the joint probabilities, so it is a function of s times a function of t exactly when U and V are independent (our own).
 
@@ -1148,7 +1148,7 @@
 
 **Remember:** A rate-λ Poisson process N starts at 0 with independent Poisson counts of mean λ times length on disjoint intervals, compensated by Nₜ − λt.
 
-*True by definition.* MSC 60G55 (Point processes (e.g., Poisson, Cox, Hawkes processes)), 60G42. arXiv math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 60G55 (Point processes (e.g., Poisson, Cox, Hawkes processes)), 60G42. arXiv math.PR. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A rate-λ Poisson process N starts at zero and has independent Poisson counts on disjoint intervals, each with mean λ times the length. The compensated count Nₜ − λt subtracts that mean, so each future increment is independent of the past and has mean zero (our own).
 
@@ -1164,7 +1164,7 @@
 
 **Remember:** A rate-λ &gt; 0 Poisson process on an interval of length T draws a Poisson count of mean λT, then sorts that many independent uniform points.
 
-*True by definition.* MSC 60G55 (Point processes (e.g., Poisson, Cox, Hawkes processes)). arXiv math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 60G55 (Point processes (e.g., Poisson, Cox, Hawkes processes)). arXiv math.PR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Define a Poisson process of rate λ &gt; 0 on an interval of length T in two steps. First draw a Poisson count with mean λT. Then place that many independent uniform points in the interval and sort them to get the arrival times.
 
@@ -1180,7 +1180,7 @@
 
 **Remember:** Random variables form a Markov chain X → Y → Z when X and Z are conditionally independent given Y.
 
-*True by definition.* MSC 60J05 (Discrete-time Markov processes on general state spaces), 94A17. arXiv math.IT, math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 60J05 (Discrete-time Markov processes on general state spaces), 94A17. arXiv math.IT, math.PR. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Random variables form a Markov chain X → Y → Z if X and Z are conditionally independent given Y. So once Y is known, Z carries no more information about X (our own).
 
@@ -1196,7 +1196,7 @@
 
 **Remember:** A return cycle runs from a visit to state i to just before the next, and the cycle occupation law divides expected cycle visits by mean cycle length.
 
-*True by definition.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)). arXiv math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)). arXiv math.PR. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A return cycle runs from a visit to state i up to, but not including, the next visit to i, so it visits i exactly once (our own). The cycle occupation law gives each state its expected number of visits per cycle divided by the mean cycle length.
 
@@ -1214,7 +1214,7 @@
 
 **Remember:** The visit count of a state is how many times n ≥ 0 the chain started there occupies it, whose mean sums the time-n probabilities of being there.
 
-*Makes the theorem clean to state or prove.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)). arXiv math.PR. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)). arXiv math.PR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The visit count of a state is the number of times n ≥ 0 at which the chain started there is in that state, possibly infinite. Its mean is the sum over n of the probabilities of being there at time n.
 
@@ -1232,7 +1232,7 @@
 
 **Remember:** The n-step hitting probability is the chance of reaching a target set by step n counting time 0, updated outside the target by averaging one transition.
 
-*Rules out counterexamples.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)). arXiv math.PR. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)). arXiv math.PR. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The n-step hitting probability is the chance of reaching a target set by step n, counting time zero. These start at the target indicator, and each step updates states outside the target by averaging over one transition.
 
@@ -1250,7 +1250,7 @@
 
 **Remember:** A return gap is the step count between successive visits to a state after the first visit, giving independent and identically distributed gaps.
 
-*True by definition.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)), 60F15. arXiv math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)), 60F15. arXiv math.PR. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A return gap is the number of steps between successive visits to a given state, counted after the first visit. At each return the chain starts afresh at that state, so the gaps are independent and identically distributed (our own).
 
@@ -1268,7 +1268,7 @@
 
 **Remember:** An irreducible chain reaches every state from every other in finitely many steps, and a positive recurrent one has finite mean return time Eᵢ\[Tᵢ\] for every state i.
 
-*Rules out counterexamples.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)). arXiv math.PR. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)). arXiv math.PR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An irreducible chain can reach every state from every other state in finitely many steps. A state i is positive recurrent if the chain started at i has finite mean return time Eᵢ\[Tᵢ\]. The chain is positive recurrent if every state is.
 
@@ -1284,7 +1284,7 @@
 
 **Remember:** A stationary law is a probability vector unchanged by one transition, and the Cesàro average is the arithmetic mean of the laws from time 0 to n − 1.
 
-*True by definition.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)). arXiv math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)). arXiv math.PR. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A stationary law is a probability vector that one transition leaves unchanged. The Cesàro average is the arithmetic mean of the laws at times 0 through n − 1.
 
@@ -1300,7 +1300,7 @@
 
 **Remember:** For a finite chain with an inescapable set reachable from every state and Q the transitions outside it, the fundamental matrix is I + Q + Q² + ⋯.
 
-*True by definition.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)). arXiv math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)). arXiv math.PR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Take a finite Markov chain and a set that the chain can reach from every state and cannot leave. Let Q hold the transition probabilities among the states outside this set. The fundamental matrix is the sum I + Q + Q² + ⋯ of all powers of Q.
 
@@ -1316,7 +1316,7 @@
 
 **Remember:** In a finite continuous-time chain weighted by a positive equilibrium π, detailed balance means π(x)q(x, y) = π(y)q(y, x) for all states x, y.
 
-*True by definition.* MSC 60J27 (Continuous-time Markov processes on discrete state spaces), 82C31. arXiv math-ph, cond-mat.stat-mech. Level 2: later undergraduate.
+*True by definition.* MSC 60J27 (Continuous-time Markov processes on discrete state spaces), 82C31. arXiv math-ph, cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For a finite continuous-time Markov chain, weight the inner product of state functions by a positive equilibrium distribution π. Detailed balance says the flow π(x)q(x,y) from x to y, probability times jump rate, equals the flow back π(y)q(y,x) for every pair of states.
 
@@ -1334,7 +1334,7 @@
 
 **Remember:** With one ancestor and independent identically distributed offspring of finite mean m &gt; 0, the normalized population is generation n’s size divided by mⁿ.
 
-*True by definition.* MSC 60J80 (Branching processes (Galton-Watson, birth-and-death, etc.)), 60G42. arXiv math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 60J80 (Branching processes (Galton-Watson, birth-and-death, etc.)), 60G42. arXiv math.PR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Start with one ancestor, and let each individual independently have a random number of children with the same law and finite positive mean m. The normalized population is the size of generation n divided by mⁿ. The division cancels the average growth by a factor m in each generation (our own).
 
@@ -1352,7 +1352,7 @@
 
 **Remember:** In a Galton–Watson process, individuals independently have children with a common law, excluding the law giving everyone exactly one child.
 
-*Rules out counterexamples.* MSC 60J80 (Branching processes (Galton-Watson, birth-and-death, etc.)). arXiv math.PR. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 60J80 (Branching processes (Galton-Watson, birth-and-death, etc.)). arXiv math.PR. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** In a Galton–Watson process, each individual independently has a random number of children with the same law. Exclude the law that gives every individual exactly one child, which has mean one yet never dies out.
 
@@ -1368,7 +1368,7 @@
 
 **Remember:** The offspring generating function f(s) is the mean of s raised to the child count for 0 ≤ s ≤ 1, with s⁰ = 1.
 
-*True by definition.* MSC 60J80 (Branching processes (Galton-Watson, birth-and-death, etc.)), 60E10. arXiv math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 60J80 (Branching processes (Galton-Watson, birth-and-death, etc.)), 60E10. arXiv math.PR. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The offspring generating function f(s) is the mean of s raised to the child count, for 0 ≤ s ≤ 1, with s⁰ = 1.
 
@@ -1384,7 +1384,7 @@
 
 **Remember:** A conditional probability of A given Y is a measurable function q whose integral over every measurable set B against Y’s law is P(A ∩ {Y ∈ B}).
 
-*Rules out counterexamples.* MSC 60A10 (Probabilistic measure theory), 28A50. arXiv math.PR. Level 3: graduate.
+*Rules out counterexamples.* MSC 60A10 (Probabilistic measure theory), 28A50. arXiv math.PR. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A conditional probability of A given an observation Y is a measurable function q of the observed value. Its integral over each measurable set B of values, against the law of Y, must be P(A ∩ {Y ∈ B}) (our own).
 
@@ -1402,7 +1402,7 @@
 
 **Remember:** For square-integrable X and sub-σ-algebra ℋ, E(X \| ℋ) is X’s orthogonal projection onto square-integrable ℋ-measurable variables, nearest in mean square.
 
-*True by definition.* MSC 60A10 (Probabilistic measure theory), 60G25. arXiv math.PR. Level 3: graduate.
+*True by definition.* MSC 60A10 (Probabilistic measure theory), 60G25. arXiv math.PR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For square-integrable X and a sub-σ-algebra ℋ, the conditional expectation E(X \| ℋ) is the orthogonal projection of X onto the square-integrable ℋ-measurable variables. These variables form a closed subspace, and the projection is its point nearest to X in mean square.
 
@@ -1418,7 +1418,7 @@
 
 **Remember:** For square-integrable X and sub-σ-algebra G, E\[X \| G\] projects X orthogonally onto square-integrable G-measurable variables, leaving X − E\[X \| G\] perpendicular to them.
 
-*True by definition.* MSC 60A10 (Probabilistic measure theory), 46N30. arXiv math.PR. Level 3: graduate.
+*True by definition.* MSC 60A10 (Probabilistic measure theory), 46N30. arXiv math.PR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For square-integrable X and a sub-σ-algebra G, the conditional expectation E\[X \| G\] is the orthogonal projection of X onto the square-integrable G-measurable variables. So the residual X − E\[X \| G\] is perpendicular to every such variable, including the centered prediction E\[X \| G\] − E\[X\] (our own).
 
@@ -1434,7 +1434,7 @@
 
 **Remember:** For integrable X and sub-σ-algebra 𝓗, E(X \| 𝓗) is an integrable 𝓗-measurable variable sharing X’s integral over every event in 𝓗, the density of A ↦ E\[X 1<sub>A</sub>\].
 
-*Makes the theorem clean to state or prove.* MSC 60A10 (Probabilistic measure theory), 28A50. arXiv math.PR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 60A10 (Probabilistic measure theory), 28A50. arXiv math.PR. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For integrable X and a sub-σ-algebra 𝓗, a conditional expectation E(X \| 𝓗) is an integrable 𝓗-measurable variable. It has the same integral as X over every event in 𝓗. So it is a density, with respect to P on 𝓗, of the signed measure A ↦ E\[X 1<sub>A</sub>\] (our own).
 
@@ -1452,7 +1452,7 @@
 
 **Remember:** For integrable X and sub-σ-algebra G, E\[X \| G\] is the almost surely unique G-measurable integrable variable with the same integral as X on every event in G.
 
-*True by definition.* MSC 60A10 (Probabilistic measure theory). arXiv math.PR. Level 3: graduate.
+*True by definition.* MSC 60A10 (Probabilistic measure theory). arXiv math.PR. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For integrable X and a sub-σ-algebra G, the conditional expectation E\[X \| G\] is a G-measurable integrable variable. It has the same integral as X over every event in G. Any two such variables agree almost surely.
 
@@ -1470,7 +1470,7 @@
 
 **Remember:** Random elements Xₙ of a metric space converge in distribution to X when E f(Xₙ) → E f(X) for every bounded continuous real function f.
 
-*True by definition.* MSC 60B10 (Convergence of probability measures), 60B05. arXiv math.PR. Level 3: graduate.
+*True by definition.* MSC 60B10 (Convergence of probability measures), 60B05. arXiv math.PR. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Random elements Xₙ of a metric space converge in distribution to X if E f(Xₙ) tends to E f(X) for every bounded continuous real function f.
 
@@ -1488,7 +1488,7 @@
 
 **Remember:** The Lévy–Prokhorov distance between Borel probability measures μ, ν on a metric space is the infimum of ε &gt; 0 with μ(A) ≤ ν(Aᵋ) + ε and ν(A) ≤ μ(Aᵋ) + ε for all Borel A.
 
-*Makes the theorem clean to state or prove.* MSC 60B10 (Convergence of probability measures), 60B05. arXiv math.PR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 60B10 (Convergence of probability measures), 60B05. arXiv math.PR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Lévy–Prokhorov distance between Borel probability measures μ and ν on a metric space is the infimum of the ε &gt; 0 that pass a test. For every Borel set A, the test asks μ(A) ≤ ν(Aᵋ) + ε and ν(A) ≤ μ(Aᵋ) + ε, where Aᵋ is the set of points closer than ε to A. So the test allows moving mass by less than ε and losing mass ε (our own).
 
@@ -1506,7 +1506,7 @@
 
 **Remember:** The total variation distance between probability laws P and Q is the supremum of \|P(A) − Q(A)\| over all measurable events A.
 
-*True by definition.* MSC 60B10 (Convergence of probability measures), 62B10. arXiv math.PR, math.ST. Level 3: graduate.
+*True by definition.* MSC 60B10 (Convergence of probability measures), 62B10. arXiv math.PR, math.ST. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The total variation distance between probability laws P and Q is the supremum of \|P(A) − Q(A)\| over all measurable events A.
 
@@ -1522,7 +1522,7 @@
 
 **Remember:** A family of probability measures is tight when for every ε &gt; 0 one compact set has measure at least 1 − ε under every member.
 
-*Rules out counterexamples.* MSC 60B10 (Convergence of probability measures), 60B05, 28A33. arXiv math.PR. Level 3: graduate.
+*Rules out counterexamples.* MSC 60B10 (Convergence of probability measures), 60B05, 28A33. arXiv math.PR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A family of probability measures is tight if no mass escapes to infinity uniformly. For each ε &gt; 0, one compact set K must have probability at least 1 − ε under every measure in the family.
 
@@ -1540,7 +1540,7 @@
 
 **Remember:** On a compact metric space, probability measures are positive linear functionals sending 1 to 1, converging weakly when they converge on each continuous f.
 
-*True by definition. Confidence: medium.* MSC 60B10 (Convergence of probability measures), 28A33. arXiv math.PR, math.FA. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 60B10 (Convergence of probability measures), 28A33. arXiv math.PR, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A Borel probability measure on a compact metric space integrates continuous real functions, giving a positive linear functional with value one at the constant one. These functionals lie in the dual unit ball, and weak convergence is weak-star convergence, that is, convergence at every continuous f.
 
@@ -1556,7 +1556,7 @@
 
 **Remember:** A countable group G is amenable if any finite F ⊂ G moves some unit vector in ℓ²(G) by less than ε via left translation, and the spectral radius is limsup μ<sup>\*2n</sup>(e)<sup>1/2n</sup>.
 
-*True by definition. Confidence: medium.* MSC 60B15 (Probability measures on groups or semigroups, Fourier transforms, factorization), 43A07, 05C81. arXiv math.PR, math.GR. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 60B15 (Probability measures on groups or semigroups, Fourier transforms, factorization), 43A07, 05C81. arXiv math.PR, math.GR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A countable group G is amenable, in Dixmier's form, if for every finite set F ⊂ G and every ε &gt; 0 there is a unit vector f in ℓ²(G) with ‖λ(g)f − f‖ &lt; ε for all g in F, where λ is left translation. For a symmetric probability measure μ on G, the spectral radius of the random walk with step law μ is ρ = limsup μ<sup>\*2n</sup>(e)<sup>1/2n</sup>, the exponential decay rate of the probability of return to the start.
 
@@ -1574,7 +1574,7 @@
 
 **Remember:** The characteristic function of a random vector X is φ(t) = E\[exp(i t·X)\], using the dot product t·X.
 
-*True by definition. Confidence: medium.* MSC 60E10 (Characteristic functions; other transforms), 60B10. arXiv math.PR. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 60E10 (Characteristic functions; other transforms), 60B10. arXiv math.PR. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The characteristic function of a random vector X is φ(t) = E\[exp(i t·X)\], where t·X is the dot product and i² = −1.
 
@@ -1590,7 +1590,7 @@
 
 **Remember:** X stochastically dominates Y when a coupling pairs copies X′ and Y′ with their laws so that X′ ≥ Y′ almost surely.
 
-*True by definition.* MSC 60E15 (Inequalities; stochastic orderings). arXiv math.PR. Level 3: graduate.
+*True by definition.* MSC 60E15 (Inequalities; stochastic orderings). arXiv math.PR. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A real variable X stochastically dominates Y if some joint sampling of copies with their laws, called a coupling, gives X′ ≥ Y′ almost surely.
 
@@ -1610,7 +1610,7 @@
 
 **Remember:** A mean-zero variable X has sub-Gaussian variance proxy s² when E\[exp(tX)\] ≤ exp(s²t²/2) for every real t.
 
-*True by definition.* MSC 60E15 (Inequalities; stochastic orderings). arXiv math.PR. Level 3: graduate.
+*True by definition.* MSC 60E15 (Inequalities; stochastic orderings). arXiv math.PR. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A mean-zero variable X has sub-Gaussian variance proxy s² if its exponential moments are at most those of a normal variable with variance s². That is, E\[exp(tX)\] ≤ exp(s²t²/2) for all real t.
 
@@ -1628,7 +1628,7 @@
 
 **Remember:** For bounded payoffs, X dominates Y in first order if E\[u(X)\] ≥ E\[u(Y)\] for all nondecreasing u, and in second order for nondecreasing concave u.
 
-*True by definition.* MSC 60E15 (Inequalities; stochastic orderings), 91B06. arXiv econ.TH, math.PR. Level 3: graduate.
+*True by definition.* MSC 60E15 (Inequalities; stochastic orderings), 91B06. arXiv econ.TH, math.PR. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For bounded payoffs, X dominates Y in the first order if every nondecreasing utility u gives E\[u(X)\] ≥ E\[u(Y)\]. Second-order dominance asks this only for nondecreasing concave u, so it uses fewer tests.
 
@@ -1644,7 +1644,7 @@
 
 **Remember:** Second-order dominance asks E\[u(A)\] ≥ E\[u(B)\] for all nondecreasing concave u; B is a mean-preserving spread of A if distributed as A plus noise of conditional mean zero given A.
 
-*True by definition.* MSC 60E15 (Inequalities; stochastic orderings), 91B06. arXiv econ.TH, math.PR. Level 3: graduate.
+*True by definition.* MSC 60E15 (Inequalities; stochastic orderings), 91B06. arXiv econ.TH, math.PR. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For bounded payoffs, A dominates B in the second order when every nondecreasing concave utility gives A at least as much expected utility. B is a mean-preserving spread of A if B has the law of A plus noise whose conditional mean given A is zero.
 
@@ -1662,7 +1662,7 @@
 
 **Remember:** Laws of n particles are chaotic with limit μ when, as n grows, any fixed k labeled particles converge jointly in law to k independent draws from μ.
 
-*Makes the theorem clean to state or prove.* MSC 60F05 (Central limit and other weak theorems), 82B21. arXiv math.PR, math-ph. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 60F05 (Central limit and other weak theorems), 82B21. arXiv math.PR, math-ph. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Laws of n particles are chaotic with limit μ if any fixed group of particles becomes independent with law μ as n grows. That is, for each fixed k, k labeled particles converge jointly in law to k independent samples from μ.
 
@@ -1680,7 +1680,7 @@
 
 **Remember:** A rate function I into \[0, ∞\] has closed sublevel sets {I ≤ a}, and a large deviation principle makes exp(−inf I/ε) an open lower and closed upper probability bound as ε → 0.
 
-*Rules out counterexamples. Confidence: medium.* MSC 60F10 (Large deviations). arXiv math.PR. Level 3: graduate.
+*Rules out counterexamples. Confidence: medium.* MSC 60F10 (Large deviations). arXiv math.PR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A rate function I maps a metric space into \[0,∞\] and is lower semicontinuous: every sublevel set {x ∣ I(x) ≤ a} is closed. A large deviation principle with rate function I says that a set has probability about exp(−inf I/ε) as the scale ε tends to 0. Here the infimum is over the set, as a lower bound for open sets and an upper bound for closed sets.
 
@@ -1696,7 +1696,7 @@
 
 **Remember:** X\_ε satisfies the Laplace principle with rate I if ε log E\[exp(−h(X\_ε)/ε)\] → −inf(h + I) for all bounded continuous h, and I ≥ 0 is good if {I ≤ c} is compact for finite c.
 
-*True by definition.* MSC 60F10 (Large deviations). arXiv math.PR. Level 3: graduate.
+*True by definition.* MSC 60F10 (Large deviations). arXiv math.PR. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Random elements Xε of a metric space satisfy the Laplace principle with rate I if a limit holds for every bounded continuous h. The limit is that ε log E\[exp(−h(Xε)/ε)\] tends to −inf(h + I) as ε tends to zero. The rate I is good if it is nonnegative and each set {I ≤ c} with c finite is compact.
 
@@ -1716,7 +1716,7 @@
 
 **Remember:** A family of random variables is uniformly integrable if the tail expectation sup E(\|X\|·1{\|X\| ≥ K}) tends to 0 as K → ∞.
 
-*Makes the theorem clean to state or prove.* MSC 60F25 (L<sup>p-limit</sup> theorems), 28A20. arXiv math.PR, math.CA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 60F25 (L<sup>p-limit</sup> theorems), 28A20. arXiv math.PR, math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A family of random variables is uniformly integrable if the part of the mean coming from large values vanishes uniformly. That is, sup E(\|X\|·1{\|X\| ≥ K}) over the family tends to 0 as K → ∞.
 
@@ -1734,7 +1734,7 @@
 
 **Remember:** A Markov kernel from E to F assigns a probability measure K(x, ·) on F to each x ∈ E such that x ↦ K(x, A) is measurable for every measurable A ⊆ F.
 
-*Makes the theorem clean to state or prove.* MSC 60G05 (Foundations of stochastic processes), 28A35, 60J05. arXiv math.PR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 60G05 (Foundations of stochastic processes), 28A35, 60J05. arXiv math.PR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Markov kernel from E to F assigns to each point x of E a probability measure K(x,·) on F. Each map x ↦ K(x,A), for measurable A ⊆ F, must be measurable. With E the space of past histories, it gives the next step’s law given the past.
 
@@ -1750,7 +1750,7 @@
 
 **Remember:** A process X is progressively measurable if (s, ω) ↦ X<sub>s</sub>(ω) is jointly measurable on \[0, t\] × Ω with Borel sets and F<sub>t</sub> for every t.
 
-*True by definition.* MSC 60G07 (General theory of stochastic processes), 60G40. arXiv math.PR. Level 3: graduate.
+*True by definition.* MSC 60G07 (General theory of stochastic processes), 60G40. arXiv math.PR. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A process X is progressively measurable if, for each t, the map (s, ω) ↦ Xₛ(ω) on \[0, t\] × Ω is jointly measurable. Here \[0, t\] carries its Borel sets and Ω carries Fₜ, the σ-algebra of events known by time t. This is stronger than adapted, which asks only that each Xₜ be Fₜ-measurable.
 
@@ -1768,7 +1768,7 @@
 
 **Remember:** A real centered stationary mean-square continuous Gaussian process has a finite spectral measure whose Fourier transform is the covariance; an atom is a frequency with positive mass.
 
-*Makes the theorem clean to state or prove.* MSC 60G10 (Stationary stochastic processes), 60G15. arXiv math.PR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 60G10 (Stationary stochastic processes), 60G15. arXiv math.PR. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Take a real centered stationary Gaussian process on ℝ that is continuous in mean square. Its spectral measure is the finite measure on frequencies whose Fourier transform is the covariance function. An atom of the spectral measure is a frequency with positive mass.
 
@@ -1786,7 +1786,7 @@
 
 **Remember:** A process (X<sub>n</sub>) for n ≥ 0 is stationary if the law of its whole path is unchanged by the left shift that drops the first entry.
 
-*True by definition.* MSC 60G10 (Stationary stochastic processes), 37A50. arXiv math.PR, math.DS. Level 3: graduate.
+*True by definition.* MSC 60G10 (Stationary stochastic processes), 37A50. arXiv math.PR, math.DS. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A process (Xₙ) with n ≥ 0 is stationary if the law of its whole path is unchanged by the left shift, which drops the first entry.
 
@@ -1802,7 +1802,7 @@
 
 **Remember:** Gaussian white noise on the positive half-line is a centered jointly Gaussian family W(h) on square-integrable h with covariances equal to inner products, giving B(t) = W(1\_\[0,t\]).
 
-*True by definition. Confidence: medium.* MSC 60G15 (Gaussian processes), 60J65. arXiv math.PR. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 60G15 (Gaussian processes), 60J65. arXiv math.PR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Gaussian white noise on the positive half-line is a centered jointly Gaussian family W(h), indexed by square-integrable functions h, with covariances equal to inner products. Applying it to indicators of intervals gives the process B(t) = W(1\_\[0,t\]).
 
@@ -1818,7 +1818,7 @@
 
 **Remember:** For centered jointly Gaussian X₁,…,Xₙ and S = t₁X₁ + ⋯ + tₙXₙ, the Wick product is the t₁⋯tₙ coefficient of exp(S − Var(S)/2), and 1 when empty.
 
-*True by definition.* MSC 60G15 (Gaussian processes). arXiv math.PR. Level 3: graduate.
+*True by definition.* MSC 60G15 (Gaussian processes). arXiv math.PR. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For centered jointly Gaussian X₁,…,Xₙ and formal variables t₁,…,tₙ, put S = t₁X₁ + ⋯ + tₙXₙ. The ordinary product is the coefficient of t₁⋯tₙ in exp(S) (our own), and the Wick product is that coefficient in exp(S − Var(S)/2). The empty Wick product is one.
 
@@ -1838,7 +1838,7 @@
 
 **Remember:** A modification of a process X is a process X̃ agreeing with X almost surely at each fixed time t.
 
-*Makes the theorem clean to state or prove.* MSC 60G17 (Sample path properties), 60J65. arXiv math.PR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 60G17 (Sample path properties), 60J65. arXiv math.PR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A modification (or version) of a process X is a process X̃ with X̃ₜ = Xₜ with probability 1 at each fixed time t. It has the same finite-dimensional laws as X, which are all a moment bound can see, but its paths can look very different.
 
@@ -1854,7 +1854,7 @@
 
 **Remember:** Brownian motion starts at 0 with a.s. continuous paths and independent centered Gaussian increments of variance Δt; modifications match a.s. per t, indistinguishable ones off one null set.
 
-*Makes the theorem clean to state or prove.* MSC 60G17 (Sample path properties), 60J65. arXiv math.PR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 60G17 (Sample path properties), 60J65. arXiv math.PR. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Brownian motion starts at zero, has independent centered Gaussian increments with variance equal to elapsed time, and has continuous paths almost surely. Two processes are modifications of each other if they agree almost surely at each fixed time. They are indistinguishable if they agree at all times outside one null set.
 
@@ -1872,7 +1872,7 @@
 
 **Remember:** Càdlàg paths are right-continuous on \[0,1) with left limits on (0,1\]; x<sub>n</sub> → x in Skorokhod J<sub>1</sub> if increasing homeomorphisms λ<sub>n</sub> on \[0,1\] have λ<sub>n</sub> → id and x<sub>n</sub> ∘ λ<sub>n</sub> → x uniformly.
 
-*Makes the theorem clean to state or prove.* MSC 60G17 (Sample path properties), 60F17, 60B10. arXiv math.PR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 60G17 (Sample path properties), 60F17, 60B10. arXiv math.PR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A càdlàg path on \[0,1\] is right-continuous before 1 and has a left limit at every positive time. Paths xₙ converge to x in the Skorokhod J₁ sense if, after a small change of clock, they are uniformly close to x. Precisely, increasing homeomorphisms λₙ of \[0,1\] must exist with λₙ → identity and xₙ ∘ λₙ → x, both uniformly.
 
@@ -1890,7 +1890,7 @@
 
 **Remember:** Superharmonic functions are continuous and ≥ their small-ball averages; the least superharmonic majorant u of ψ is the smallest one ≥ ψ with boundary values ψ and contact set {u = ψ}.
 
-*Makes the theorem clean to state or prove.* MSC 60G40 (Stopping times; optimal stopping problems; gambling theory), 35R35. arXiv math.PR, math.AP. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 60G40 (Stopping times; optimal stopping problems; gambling theory), 35R35. arXiv math.PR, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A continuous function is superharmonic if its value at each point is at least its average over each small ball around the point. For a continuous payoff ψ on a bounded domain, the least superharmonic majorant u is the smallest superharmonic function above ψ with boundary values ψ. Its contact set is {u = ψ}.
 
@@ -1906,7 +1906,7 @@
 
 **Remember:** For a filtration (F<sub>t</sub>) of increasing σ-algebras, a random time τ is a stopping time if {τ ≤ t} ∈ F<sub>t</sub> for every t.
 
-*True by definition.* MSC 60G40 (Stopping times; optimal stopping problems; gambling theory). arXiv math.PR. Level 3: graduate.
+*True by definition.* MSC 60G40 (Stopping times; optimal stopping problems; gambling theory). arXiv math.PR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A filtration (Fₜ) is an increasing family of σ-algebras. A random time τ is a stopping time if, for every t, the event {τ ≤ t} that τ has happened by t lies in Fₜ.
 
@@ -1922,7 +1922,7 @@
 
 **Remember:** Usual conditions mean F<sub>t</sub> = ⋂<sub>s&gt;t</sub> F<sub>s</sub> and F<sub>0</sub> holds every subset of every null event; progressive measurability is joint measurability on \[0,t\] × Ω with F<sub>t</sub>.
 
-*Makes the theorem clean to state or prove.* MSC 60G40 (Stopping times; optimal stopping problems; gambling theory), 60G07. arXiv math.PR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 60G40 (Stopping times; optimal stopping problems; gambling theory), 60G07. arXiv math.PR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A filtration satisfies the usual conditions if it is right-continuous and complete. Right-continuous means each Fₜ is the intersection of all Fₛ with s &gt; t, and complete means F₀ contains every subset of every null event. A process is progressively measurable if, for each t, it is jointly measurable in time and outcome on \[0,t\] × Ω, with Fₜ on Ω.
 
@@ -1940,7 +1940,7 @@
 
 **Remember:** For a stopping time τ, meaning {τ ≤ t} ∈ F<sub>t</sub> for all t, the σ-algebra at τ consists of all events A with A ∩ {τ ≤ t} ∈ F<sub>t</sub> for every t.
 
-*Makes the theorem clean to state or prove.* MSC 60G40 (Stopping times; optimal stopping problems; gambling theory), 60J25. arXiv math.PR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 60G40 (Stopping times; optimal stopping problems; gambling theory), 60J25. arXiv math.PR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A stopping time τ is a random time with each event {τ ≤ t} in Fₜ, the σ-algebra of events known at time t. The σ-algebra at τ holds the events known by time τ. These are the events A for which A ∩ {τ ≤ t} is in Fₜ, for every t.
 
@@ -1959,7 +1959,7 @@
 
 **Remember:** Conditional expectation given F orthogonally projects onto square-integrable F-measurable variables; an adapted L² martingale projects each step onto the past as its prior value.
 
-*True by definition. Confidence: medium.* MSC 60G42 (Martingales with discrete parameter). arXiv math.PR. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 60G42 (Martingales with discrete parameter). arXiv math.PR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For square-integrable variables, conditional expectation given F is orthogonal projection onto the square-integrable F-measurable variables. A square-integrable martingale is an adapted sequence whose projection at each step onto the previous information is the previous value.
 
@@ -1977,7 +1977,7 @@
 
 **Remember:** A càdlàg submartingale Z is of class D if its values Z\_τ over all finite stopping times τ form a uniformly integrable family.
 
-*Makes the theorem clean to state or prove.* MSC 60G44 (Martingales with continuous parameter), 60G40. arXiv math.PR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 60G44 (Martingales with continuous parameter), 60G40. arXiv math.PR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A càdlàg submartingale Z is of class D if its values Zτ at all finite stopping times τ form a uniformly integrable family. So no Zτ hides much mass in its tail.
 
@@ -1995,7 +1995,7 @@
 
 **Remember:** The quadratic variation \[M\]<sub>t</sub> of a continuous local martingale M is the limit in probability of sums of squared increments over \[0, t\] as partition mesh tends to zero.
 
-*Makes the theorem clean to state or prove.* MSC 60G44 (Martingales with continuous parameter), 60H05, 60J65. arXiv math.PR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 60G44 (Martingales with continuous parameter), 60H05, 60J65. arXiv math.PR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The quadratic variation \[M\]ₜ of a continuous local martingale M is the sum of its squared increments over \[0,t\]. Precisely, it is the limit in probability along deterministic partitions whose mesh tends to zero.
 
@@ -2013,7 +2013,7 @@
 
 **Remember:** For a continuous local martingale M from 0, ⟨M⟩ is the continuous adapted increasing process from 0 making M² − ⟨M⟩ a local martingale, with clock time T<sub>t</sub> = inf{s ≥ 0 ∣ ⟨M⟩<sub>s</sub> &gt; t}.
 
-*Makes the theorem clean to state or prove.* MSC 60G44 (Martingales with continuous parameter), 60H05, 60J65. arXiv math.PR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 60G44 (Martingales with continuous parameter), 60H05, 60J65. arXiv math.PR. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The quadratic variation ⟨M⟩ of a continuous local martingale M from zero is a continuous adapted increasing process from zero. It is the one that makes M² − ⟨M⟩ a local martingale. The clock time Tₜ = inf{s ≥ 0 ∣ ⟨M⟩ₛ &gt; t}, with inf ∅ = ∞, is the first time ⟨M⟩ passes t.
 
@@ -2031,7 +2031,7 @@
 
 **Remember:** Good integrators are adapted càdlàg with ∫ H dX bounded in probability on \[0,t\] for simple predictable \|H\| ≤ 1; semimartingales sum a local martingale and adapted locally finite variation.
 
-*True by definition.* MSC 60G48 (Generalizations of martingales), 60H05. arXiv math.PR. Level 3: graduate.
+*True by definition.* MSC 60G48 (Generalizations of martingales), 60H05. arXiv math.PR. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** An adapted càdlàg process X is a good integrator if integrals against X of simple predictable integrands bounded by one stay bounded in probability. This must hold over \[0,t\] for each finite time t. A semimartingale is an adapted càdlàg process that is a local martingale plus an adapted process of locally finite variation.
 
@@ -2049,7 +2049,7 @@
 
 **Remember:** A semimartingale is adapted càdlàg, a local martingale plus an adapted locally finite-variation process; Q is absolutely continuous with respect to P if every P-null event is Q-null.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 60G48 (Generalizations of martingales), 60H05. arXiv math.PR. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 60G48 (Generalizations of martingales), 60H05. arXiv math.PR. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A semimartingale is an adapted càdlàg process that is a local martingale, the noise, plus an adapted process of finite variation, the drift. Finite variation is required on every bounded time interval. A measure Q is absolutely continuous with respect to P if every P-null event is Q-null.
 
@@ -2067,7 +2067,7 @@
 
 **Remember:** An adapted càdlàg process X is a good integrator if integrals ∫ H dX of simple predictable integrands \|H\| ≤ 1 stay bounded in probability on \[0, t\] for every finite t.
 
-*True by definition. Confidence: medium.* MSC 60G48 (Generalizations of martingales), 60H05. arXiv math.PR. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 60G48 (Generalizations of martingales), 60H05. arXiv math.PR. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** An adapted càdlàg process X is a good integrator if integrals against X of simple predictable integrands bounded by one stay bounded in probability. This must hold over \[0,t\] for every finite t. So it is a test on integrands built only from the filtration's information (our own explanation).
 
@@ -2085,7 +2085,7 @@
 
 **Remember:** A Lévy process starts at 0 with independent stationary increments and continuity in probability, meaning P(\|X<sub>t+h</sub> − X<sub>t</sub>\| &gt; ε) → 0 as h → 0 for all ε &gt; 0.
 
-*Rules out counterexamples. Confidence: medium.* MSC 60G51 (Processes with independent increments; Lévy processes), 60E07. arXiv math.PR. Level 3: graduate.
+*Rules out counterexamples. Confidence: medium.* MSC 60G51 (Processes with independent increments; Lévy processes), 60E07. arXiv math.PR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Lévy process starts at 0, has independent and stationary increments, and is continuous in probability, so small time steps make large moves unlikely. Precisely, for every ε &gt; 0, the probability that \|Xₜ₊ₕ − Xₜ\| &gt; ε tends to 0 as h tends to 0.
 
@@ -2101,7 +2101,7 @@
 
 **Remember:** A Lévy process starts at 0, is continuous in probability, and has independent stationary increments; an infinitely divisible law is the law of a sum of n i.i.d. variables for each n.
 
-*Makes the theorem clean to state or prove.* MSC 60G51 (Processes with independent increments; Lévy processes), 60E07. arXiv math.PR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 60G51 (Processes with independent increments; Lévy processes), 60E07. arXiv math.PR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Lévy process starts at 0, is continuous in probability, and has independent stationary increments. So increments over disjoint steps of equal length are independent copies of one another. A law is infinitely divisible if, for each n, it is the law of a sum of n independent identically distributed variables.
 
@@ -2119,7 +2119,7 @@
 
 **Remember:** A Feller process is time-homogeneous Markov with P<sub>t</sub>: C<sub>0</sub> → C<sub>0</sub> and ‖P<sub>t</sub> f − f‖<sub>∞</sub> → 0 as t ↓ 0; an augmented filtration is right-continuous with all subsets of null events from time 0.
 
-*Makes the theorem clean to state or prove.* MSC 60G53 (Feller processes), 60G40, 60J25. arXiv math.PR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 60G53 (Feller processes), 60G40, 60J25. arXiv math.PR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Feller process is a time-homogeneous Markov process whose transition operators Pₜ map C₀ into itself, where C₀ is the continuous functions vanishing at infinity. Also ‖Pₜf − f‖∞ must tend to zero as t decreases to zero, for every f in C₀. An augmented filtration is right-continuous and contains, from time zero, all subsets of null events.
 
@@ -2137,7 +2137,7 @@
 
 **Remember:** A finite determinantal process with kernel K is a random set of sites containing any subset A with probability equal to K's principal minor on A.
 
-*True by definition.* MSC 60G55 (Point processes (e.g., Poisson, Cox, Hawkes processes)). arXiv math.PR, math-ph. Level 3: graduate.
+*True by definition.* MSC 60G55 (Point processes (e.g., Poisson, Cox, Hawkes processes)). arXiv math.PR, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A finite determinantal process with kernel K is a random set of sites, where K is a matrix indexed by the sites. Any given sites are all occupied with probability equal to the principal minor of K on their rows and columns.
 
@@ -2155,7 +2155,7 @@
 
 **Remember:** A finite determinantal process with kernel K contains site set A with probability det(K<sub>A</sub>), and W\*W, WW\* are kernels whenever W has singular values ≤ 1.
 
-*True by definition.* MSC 60G55 (Point processes (e.g., Poisson, Cox, Hawkes processes)). arXiv math.PR, math-ph. Level 3: graduate.
+*True by definition.* MSC 60G55 (Point processes (e.g., Poisson, Cox, Hawkes processes)). arXiv math.PR, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A finite determinantal process with kernel K is a random set of sites that contains each given set A with probability det(K<sub>A</sub>). Here K is a matrix indexed by the sites, and K<sub>A</sub> is its block on the rows and columns in A. For a rectangular matrix W with singular values at most one, W\*W and WW\* are such kernels, where W\* is the conjugate transpose.
 
@@ -2173,7 +2173,7 @@
 
 **Remember:** A Poisson point process with mean measure Λ is a random counting measure with independent counts N(A) on disjoint measurable sets, Poisson(Λ(A)) if Λ(A) &lt; ∞ and ∞ almost surely if not.
 
-*True by definition.* MSC 60G55 (Point processes (e.g., Poisson, Cox, Hawkes processes)). arXiv math.PR. Level 3: graduate.
+*True by definition.* MSC 60G55 (Point processes (e.g., Poisson, Cox, Hawkes processes)). arXiv math.PR. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A Poisson point process with mean measure Λ is described by its counts: a random counting measure N whose counts on disjoint measurable sets are independent. Each count N(A) is Poisson with mean Λ(A) if this is finite, and is infinite almost surely otherwise.
 
@@ -2193,7 +2193,7 @@
 
 **Remember:** A Poisson point process with mean measure Λ is a random counting measure with independent Poisson(Λ(A)) counts on disjoint measurable sets, or ∞ almost surely when Λ(A) = ∞.
 
-*True by definition.* MSC 60G55 (Point processes (e.g., Poisson, Cox, Hawkes processes)), 60G57. arXiv math.PR. Level 3: graduate.
+*True by definition.* MSC 60G55 (Point processes (e.g., Poisson, Cox, Hawkes processes)), 60G57. arXiv math.PR. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A Poisson point process with mean measure Λ is described by its counts: a random counting measure with independent counts on disjoint measurable sets. Each measurable set A has a Poisson count with mean Λ(A) if this is finite, and an infinite count almost surely otherwise.
 
@@ -2211,7 +2211,7 @@
 
 **Remember:** For real γ and S a sum of n independent jointly measurable centered Gaussian layers on a finite measure space, the Wick exponential is exp(γS − γ²Var(S)/2).
 
-*True by definition.* MSC 60G57 (Random measures), 60G60. arXiv math.PR. Level 3: graduate.
+*True by definition.* MSC 60G57 (Random measures), 60G60. arXiv math.PR. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Wick exponential of a centered Gaussian variable S, for a fixed real γ, is exp(γS − γ²Var(S)/2). It is exp(γS) divided by its own mean. Take S at each point of a finite measure space to be the sum of n independent centered Gaussian layers, jointly measurable.
 
@@ -2229,7 +2229,7 @@
 
 **Remember:** On a bounded smooth planar domain, the zero-boundary Gaussian free field is centered Gaussian with (−Δ)⁻¹ covariance and energy space of L²-gradient functions zero on the boundary.
 
-*Rules out counterexamples.* MSC 60G60 (Random fields). arXiv math.PR. Level 3: graduate.
+*Rules out counterexamples.* MSC 60G60 (Random fields). arXiv math.PR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** On a bounded smooth planar domain, the zero-boundary Gaussian free field is a centered Gaussian random distribution. Its covariance is the inverse of −Δ with zero boundary values. Its energy space, the completion of smooth compactly supported functions in the L² norm of their gradients, holds finite-energy functions that vanish on the boundary.
 
@@ -2247,7 +2247,7 @@
 
 **Remember:** On bounded smooth D ⊂ ℝ², the zero-boundary Gaussian free field is centered Gaussian with gradient-L² covariance on its energy space, embedding smooth U with closure in D by zero.
 
-*True by definition.* MSC 60G60 (Random fields). arXiv math.PR. Level 3: graduate.
+*True by definition.* MSC 60G60 (Random fields). arXiv math.PR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The energy space of a bounded smooth planar domain D is the completion of smooth compactly supported functions under the L² norm of the gradient. The zero-boundary Gaussian free field on D is a centered Gaussian family indexed by the energy space, with covariance the gradient inner product. For a smooth subdomain U with closure inside D, extending by zero makes the energy space of U a closed subspace of that of D (our own).
 
@@ -2266,7 +2266,7 @@
 
 **Remember:** The stochastic exponential of a continuous semimartingale X is the unique continuous adapted process Z solving Z(t) = 1 + ∫₀ᵗ Z(s) dX(s) for all t almost surely.
 
-*True by definition.* MSC 60H05 (Stochastic integrals), 60G44. arXiv math.PR. Level 3: graduate.
+*True by definition.* MSC 60H05 (Stochastic integrals), 60G44. arXiv math.PR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The stochastic exponential of a continuous semimartingale X is the unique continuous adapted process Z that solves an integral equation. The equation is Z(t) = 1 + ∫₀ᵗ Z(s) dX(s) for all t, almost surely. So Z − 1 is a stochastic integral against X (our own explanation).
 
@@ -2284,7 +2284,7 @@
 
 **Remember:** The Itô integral sums left-endpoint coefficients times increments, extending from simple to locally bounded predictable integrands against local martingales.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 60H05 (Stochastic integrals), 60G44. arXiv math.PR. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 60H05 (Stochastic integrals), 60G44. arXiv math.PR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For a simple predictable integrand, the Itô integral sums each coefficient, fixed by information at the left endpoint, times the following increment of the integrator. The stochastic integration theorem extends it to locally bounded predictable integrands, those measurable for the σ-algebra generated by left-continuous adapted processes, against local martingales.
 
@@ -2302,7 +2302,7 @@
 
 **Remember:** The Brownian Itô integral sums step values times Brownian increments on predictable step processes, extending to square-integrable predictable H as the L² limit of step integrals.
 
-*True by definition.* MSC 60H05 (Stochastic integrals). arXiv math.PR. Level 3: graduate.
+*True by definition.* MSC 60H05 (Stochastic integrals). arXiv math.PR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a predictable step process H, the Brownian Itô integral sums each step value times the Brownian increment over that step. For a square-integrable predictable H, choose step processes that approximate H in L² of time and probability. The Itô integral of H is the L² limit of their step integrals.
 
@@ -2318,7 +2318,7 @@
 
 **Remember:** The Stratonovich integral of continuous semimartingales H and X is the limit in probability of endpoint-averaged H times X-increments along deterministic partitions with mesh → 0.
 
-*True by definition.* MSC 60H05 (Stochastic integrals), 60J65. arXiv math.PR. Level 3: graduate.
+*True by definition.* MSC 60H05 (Stochastic integrals), 60J65. arXiv math.PR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For continuous semimartingales H and X, sum the increments of X times the average of H at each interval’s two endpoints. The Stratonovich integral on \[0,t\] is the limit in probability of these sums along deterministic partitions with mesh tending to zero.
 
@@ -2336,7 +2336,7 @@
 
 **Remember:** On L² of a centered inner-product Gaussian family W, second quantization Γ(P) applies orthogonal projection P to every argument of each symmetric chaos tensor and fixes constants.
 
-*True by definition.* MSC 60H07 (Stochastic calculus of variations and the Malliavin calculus). arXiv math.PR. Level 3: graduate.
+*True by definition.* MSC 60H07 (Stochastic calculus of variations and the Malliavin calculus). arXiv math.PR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let W be a centered Gaussian family indexed by a real separable Hilbert space, with covariance the inner product. Each square-integrable function of W has a chaos expansion, a sum over n of terms given by symmetric tensors with n arguments. The second quantization Γ(P) of an orthogonal projection P applies P to every argument of every tensor and leaves constants unchanged.
 
@@ -2354,7 +2354,7 @@
 
 **Remember:** A McKean–Vlasov equation dXₜ = b(Xₜ, μₜ) dt + σ(Xₜ, μₜ) dWₜ has coefficients Lipschitz in state and in the solution's law μₜ under W₂, the minimal L² distance between couplings.
 
-*Makes the theorem clean to state or prove.* MSC 60H10 (Stochastic ordinary differential equations (aspects of stochastic analysis)), 35Q84. arXiv math.PR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 60H10 (Stochastic ordinary differential equations (aspects of stochastic analysis)), 35Q84. arXiv math.PR. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A McKean–Vlasov equation dXₜ = b(Xₜ, μₜ) dt + σ(Xₜ, μₜ) dWₜ has coefficients that depend on μₜ, the law of the solution itself. The coefficients are Lipschitz in the point and in the law. Laws are compared by the Wasserstein distance W₂, the least L² distance between random variables with those laws.
 
@@ -2372,7 +2372,7 @@
 
 **Remember:** A weak SDE solution supplies a filtered space, Brownian motion B, and adapted solution X, while a strong solution is adapted to a prescribed Brownian motion's augmented filtration.
 
-*Makes the theorem clean to state or prove.* MSC 60H10 (Stochastic ordinary differential equations (aspects of stochastic analysis)). arXiv math.PR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 60H10 (Stochastic ordinary differential equations (aspects of stochastic analysis)). arXiv math.PR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A weak solution of a stochastic differential equation consists of a filtered probability space, a Brownian motion B on it, and an adapted process X. Here X must solve the integral equation with B almost surely, so the solution chooses its own noise. A strong solution from a fixed start is adapted to the augmented filtration of a prescribed Brownian motion, making X a function of the noise.
 
@@ -2390,7 +2390,7 @@
 
 **Remember:** For cylindrical Wiener process W on Hilbert U, ∫Φ dW of Φ(s): U → H is defined when the squared Hilbert–Schmidt norm ∫∑ᵢ ‖Φ(s)eᵢ‖² ds is finite for an orthonormal basis (eᵢ) of U.
 
-*Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 35R60, 35K05. arXiv math.PR, math.AP. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 35R60, 35K05. arXiv math.PR, math.AP. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let W be a cylindrical Wiener process on a Hilbert space U, a model of white noise whose covariance is the identity. The stochastic integral ∫Φ dW of operators Φ(s) from U to a Hilbert space H is defined exactly when ∫‖Φ(s)‖²HS ds is finite. Here ‖Φ‖²HS, the squared Hilbert–Schmidt norm, is the sum of ‖Φeᵢ‖² over an orthonormal basis (eᵢ) of U.
 
@@ -2411,7 +2411,7 @@
 
 **Remember:** A mild solution of ∂ₜφ = Δφ + F(φ) + ξ satisfies φ(t) = exp(tΔ)φ₀ + ∫₀ᵗ exp((t−s)Δ)F(φ(s)) ds + Z(t), where exp(tΔ) is the heat semigroup and Z solves the linear ξ-equation.
 
-*Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 35K57, 35R60. arXiv math.PR, math.AP. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 35K57, 35R60. arXiv math.PR, math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A mild solution of ∂ₜφ = Δφ + F(φ) + ξ satisfies φ(t) = exp(tΔ)φ₀ + ∫₀ᵗ exp((t−s)Δ)F(φ(s)) ds + Z(t), where exp(tΔ) is the heat semigroup. Here Z, the stochastic convolution, solves the linear equation driven by the noise ξ. No derivative of φ appears, so φ needs only to be a continuous function.
 
@@ -2430,7 +2430,7 @@
 
 **Remember:** In a Gelfand triple V ⊂ H ⊂ V\* with V reflexive in Hilbert H, a variational solution of du = A(u) dt + B(u) dW lies in L²(0,T;V) with continuous H-paths and holds in V\*.
 
-*Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 47H05, 35K92. arXiv math.PR, math.AP. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 47H05, 35K92. arXiv math.PR, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A variational solution of du = A(u) dt + B(u) dW uses a Gelfand triple V ⊂ H ⊂ V\*. Here V is a reflexive space inside a Hilbert space H, and H is identified with its own dual. The solution lies in L²(0,T;V), has continuous paths in H, and satisfies the equation as an identity in V\*.
 
@@ -2448,7 +2448,7 @@
 
 **Remember:** Gaussian white noise on ℝⁿ is a random tempered distribution whose values on real rapidly decreasing smooth tests are jointly centered Gaussian with L² inner-product covariance.
 
-*Rules out counterexamples.* MSC 60H40 (White noise theory), 60G60. arXiv math.PR. Level 3: graduate.
+*Rules out counterexamples.* MSC 60H40 (White noise theory), 60G60. arXiv math.PR. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Gaussian white noise on ℝⁿ is a random tempered distribution, a continuous linear functional on smooth test functions that decrease rapidly with all their derivatives. Its values on real tests are jointly centered Gaussian with covariance equal to their L² inner product, so orthonormal tests give independent standard normals (our own).
 
@@ -2466,7 +2466,7 @@
 
 **Remember:** A Harris chain visits a measurable set A infinitely often almost surely from every start, with P(x, C) ≥ ερ(C) for x ∈ A, measurable C, some ε &gt; 0, and probability measure ρ.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 60J05 (Discrete-time Markov processes on general state spaces). arXiv math.PR. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 60J05 (Discrete-time Markov processes on general state spaces). arXiv math.PR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Harris chain has a measurable region A that it visits infinitely often almost surely from every start, and from which it can restart afresh. Precisely, some ε &gt; 0 and probability measure ρ make the transition probability P(x,C) ≥ ερ(C) for every x in A and measurable C.
 
@@ -2482,7 +2482,7 @@
 
 **Remember:** A Markov chain with transition P and stationary law π satisfies detailed balance when π(x)P(x, y) = π(y)P(y, x) for all states x and y.
 
-*Rules out counterexamples.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)), 82C31. arXiv math.PR, cond-mat.stat-mech. Level 3: graduate.
+*Rules out counterexamples.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)), 82C31. arXiv math.PR, cond-mat.stat-mech. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Markov chain with transition probabilities P and stationary law π balances the total probability flowing into and out of each state. Detailed balance asks more: in equilibrium each one-step move x → y is as likely as its reverse. That is, π(x)P(x,y) = π(y)P(y,x) for all states x and y.
 
@@ -2498,7 +2498,7 @@
 
 **Remember:** A process is Markov when its past and future are conditionally independent given its present value.
 
-*True by definition.* MSC 60J25 (Continuous-time Markov processes on general state spaces), 60J10. arXiv math.PR. Level 3: graduate.
+*True by definition.* MSC 60J25 (Continuous-time Markov processes on general state spaces), 60J10. arXiv math.PR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A process is Markov if, given its present value, its past and its future are conditionally independent. This condition is symmetric in past and future. The usual one-sided form says instead that the law of the future given the past depends only on the present.
 
@@ -2514,7 +2514,7 @@
 
 **Remember:** A coupling of laws P, Q is a pair (X, Y) on one space with those laws, and on a countable set their total variation distance is the least probability that X ≠ Y over all couplings.
 
-*True by definition.* MSC 60J27 (Continuous-time Markov processes on discrete state spaces), 60B10. arXiv math.PR. Level 3: graduate.
+*True by definition.* MSC 60J27 (Continuous-time Markov processes on discrete state spaces), 60B10. arXiv math.PR. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A coupling of laws P and Q is a pair (X, Y) on one probability space with those separate laws. For laws on a countable set, the total variation distance is the least probability that X ≠ Y over all couplings. So the disagreement probability of any one coupling bounds it (our own).
 
@@ -2532,7 +2532,7 @@
 
 **Remember:** For Brownian motion B from 0, Tanaka local time at 0 is L(t) = \|B(t)\| − ∫₀ᵗ sgn(B(s)) dB(s), what \|B\| has beyond its martingale part.
 
-*True by definition. Confidence: medium.* MSC 60J55 (Local time and additive functionals), 60J65. arXiv math.PR. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 60J55 (Local time and additive functionals), 60J65. arXiv math.PR. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Tanaka local time at zero is what \|B\| has beyond its martingale part, for Brownian motion B started at zero. That is, L(t) = \|B(t)\| − ∫₀ᵗ sgn(B(s)) dB(s). Here sgn is 1 on positive numbers and −1 on negative numbers, and we may take it to be zero at zero.
 
@@ -2550,7 +2550,7 @@
 
 **Remember:** Started at 0 for θ, σ &gt; 0, the Ornstein–Uhlenbeck process is the continuous centered Gaussian process fixed in law by covariance (σ²/2θ)(exp(−θ\|t−s\|) − exp(−θ(t+s))) for s, t ≥ 0.
 
-*True by definition.* MSC 60J60 (Diffusion processes), 60G15. arXiv math.PR. Level 3: graduate.
+*True by definition.* MSC 60J60 (Diffusion processes), 60G15. arXiv math.PR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For θ, σ &gt; 0, the Ornstein–Uhlenbeck process started at zero is the continuous centered Gaussian process with covariance (σ²/2θ)(exp(−θ\|t−s\|) − exp(−θ(t+s))) for s, t ≥ 0. A continuous centered Gaussian process is determined in law by its covariance, so matching covariances identifies it.
 
@@ -2566,7 +2566,7 @@
 
 **Remember:** Brownian motion is the centered Gaussian process with continuous paths and covariance min(s, t).
 
-*True by definition.* MSC 60J65 (Brownian motion), 60G15. arXiv math.PR. Level 3: graduate.
+*True by definition.* MSC 60J65 (Brownian motion), 60G15. arXiv math.PR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Brownian motion is the centered Gaussian process with continuous paths and covariance min(s, t). Gaussian means that every finite linear combination of its values is normal, so the covariance fixes the law.
 
@@ -2584,7 +2584,7 @@
 
 **Remember:** The standard Brownian bridge is Brownian motion W on \[0, 1\] minus the straight line to its endpoint: B(t) = W(t) − t·W(1).
 
-*True by definition.* MSC 60J65 (Brownian motion), 60G15. arXiv math.PR. Level 3: graduate.
+*True by definition.* MSC 60J65 (Brownian motion), 60G15. arXiv math.PR. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The standard Brownian bridge is Brownian motion on \[0, 1\] with the straight line to its endpoint removed: B(t) = W(t) − t·W(1). This avoids conditioning on the event W(1) = 0, which has probability zero.
 
@@ -2602,7 +2602,7 @@
 
 **Remember:** For independent positive waiting times with law F, the renewal measure U sums the laws of all arrival times, including δ₀ at time zero.
 
-*True by definition. Confidence: medium.* MSC 60K05 (Renewal theory), 45E10. arXiv math.PR. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 60K05 (Renewal theory), 45E10. arXiv math.PR. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Take independent positive waiting times with common law F. The renewal measure U sums the laws of all arrival times, counting the start as an arrival. So it includes the unit mass δ₀ at time zero.
 
@@ -2618,7 +2618,7 @@
 
 **Remember:** For a continuous bounded-variation path x in ℝᵈ on \[s, t\], its signature is the tensor series with level zero 1 and level k = ∫ dx(t₁) ⊗ ⋯ ⊗ dx(tₖ) over s &lt; t₁ &lt; ⋯ &lt; tₖ &lt; t.
 
-*True by definition.* MSC 60L20 (Rough paths), 15A69. arXiv math.PR. Level 3: graduate.
+*True by definition.* MSC 60L20 (Rough paths), 15A69. arXiv math.PR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The signature of a continuous bounded-variation path x in ℝᵈ on \[s, t\] is the series of its iterated integrals. Level zero is 1, and level k integrates dx(t₁) ⊗ ⋯ ⊗ dx(tₖ) over s &lt; t₁ &lt; ⋯ &lt; tₖ &lt; t. It lies in the completed tensor algebra, the formal series of tensors of all levels over ℝᵈ.
 
@@ -2637,7 +2637,7 @@
 
 **Remember:** In a Markov category, a Kolmogorov product is an infinite product with deterministic finite projections where compatible finite marginals fix a unique arrow, also after tensoring.
 
-*Makes the theorem clean to state or prove.* MSC 60A05 (Axioms; other general questions in probability), 18M05, 60F20. arXiv math.PR, math.CT. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 60A05 (Axioms; other general questions in probability), 18M05, 60F20. arXiv math.PR, math.CT. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** A Markov category is a category whose arrows behave like Markov kernels, with a tensor product for joint systems. A Kolmogorov product in it is an infinite product with deterministic projections onto all finite subproducts. Every compatible family of finite marginals from any object must determine a unique arrow into it, also after tensoring with any object.
 
@@ -2655,7 +2655,7 @@
 
 **Remember:** A quasi-Borel space is a set X with a family M of maps ℝ → X containing constants, closed under Borel precomposition ℝ → ℝ and gluing along countable Borel partitions of ℝ.
 
-*Makes the theorem clean to state or prove.* MSC 60A05 (Axioms; other general questions in probability), 28A05, 18D15. arXiv cs.PL, math.PR. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 60A05 (Axioms; other general questions in probability), 28A05, 18D15. arXiv cs.PL, math.PR. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A quasi-Borel space is a set X described by its random elements, a chosen family M of maps ℝ → X. M contains every constant map and is closed under precomposition by Borel maps ℝ → ℝ. M is also closed under gluing its members along every countable Borel partition of ℝ.
 
@@ -2673,7 +2673,7 @@
 
 **Remember:** In the category of couplings, objects are standard Borel spaces with probability laws, and arrows (X, p) → (Y, q) are couplings on X × Y with marginals p and q.
 
-*True by definition.* MSC 60A10 (Probabilistic measure theory), 28A50, 18M35. arXiv math.PR, math.CT. Level 4: research.
+*True by definition.* MSC 60A10 (Probabilistic measure theory), 28A50, 18M35. arXiv math.PR, math.CT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The category of couplings has standard Borel spaces with probability laws as objects. An arrow from (X, p) to (Y, q) is a coupling, a joint law on X × Y with marginals p and q. Disintegration identifies such an arrow with a kernel taking p to q, unique up to p-almost sure equality.
 
@@ -2691,7 +2691,7 @@
 
 **Remember:** For a μ-walk on G with n-step return probability pₙ, the return radius is λ(G, μ) = limsup pₙ¹⁄ⁿ, and abelianization Ḡ quotients G by its commutator subgroup with image law μ̄.
 
-*Makes the theorem clean to state or prove.* MSC 60B15 (Probability measures on groups or semigroups, Fourier transforms, factorization), 43A07. arXiv math.GR, math.PR. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 60B15 (Probability measures on groups or semigroups, Fourier transforms, factorization), 43A07. arXiv math.GR, math.PR. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let pₙ be the probability that a random walk on a group G with step law μ is back at its start at step n. The return radius λ(G, μ), usually called the spectral radius, is limsup pₙ¹⁄ⁿ. The abelianization Ḡ is the quotient of G by its commutator subgroup, and μ̄ is the image of μ on Ḡ.
 
@@ -2709,7 +2709,7 @@
 
 **Remember:** Countable G is Reiter-amenable if probability measures μ<sub>n</sub> satisfy ‖gμ<sub>n</sub> − μ<sub>n</sub>‖<sub>1</sub> → 0 for all g ∈ G, and μ is Liouville if every bounded f with f(g) = ∑<sub>h</sub> f(gh)μ(h) is constant.
 
-*True by definition. Confidence: medium.* MSC 60B15 (Probability measures on groups or semigroups, Fourier transforms, factorization), 60J50, 43A07. arXiv math.PR, math.GR. Level 4: research.
+*True by definition. Confidence: medium.* MSC 60B15 (Probability measures on groups or semigroups, Fourier transforms, factorization), 60J50, 43A07. arXiv math.PR, math.GR. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A countable group G is amenable, in Reiter's form, if there are probability measures μ<sub>n</sub> on G with ‖gμ<sub>n</sub> − μ<sub>n</sub>‖<sub>1</sub> → 0 for every g in G, where gμ<sub>n</sub> is the left translate of μ<sub>n</sub>. A probability measure μ on G has the Liouville property if every bounded μ-harmonic function, that is, every bounded f with f(g) = Σ<sub>h</sub> f(gh)μ(h), is constant; equivalently, its Poisson boundary is trivial.
 
@@ -2727,7 +2727,7 @@
 
 **Remember:** For a finite centered Gaussian vector X and positive weights pⱼ, the normalized mass is M(X) = ∑ⱼ pⱼ exp(Xⱼ − Var(Xⱼ)/2), giving mean ∑ⱼ pⱼ regardless of covariance.
 
-*Makes the theorem clean to state or prove.* MSC 60E15 (Inequalities; stochastic orderings), 60G60. arXiv math.PR. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 60E15 (Inequalities; stochastic orderings), 60G60. arXiv math.PR. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a finite centered Gaussian vector X and fixed positive weights pⱼ, the mass is M(X) = ∑ⱼ pⱼ exp(Xⱼ − Var(Xⱼ)/2). Each term is normalized to mean one, so the mean of M(X) is ∑ⱼ pⱼ, whatever the covariance.
 
@@ -2745,7 +2745,7 @@
 
 **Remember:** A Borel data structure gives finite label sets standard Borel spaces and injections reverse compatible measurable restrictions; laws are exchangeable if preserved by restrictions.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 60G09 (Exchangeability for stochastic processes), 18A05, 28A05. arXiv math.PR. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 60G09 (Exchangeability for stochastic processes), 18A05, 28A05. arXiv math.PR. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Borel data structure gives each finite label set a standard Borel space of data. It gives each injection of label sets a measurable restriction map in the reverse direction, compatible with identities and composites. A family of laws is exchangeable if every restriction carries it to the law on the smaller label set.
 
@@ -2763,7 +2763,7 @@
 
 **Remember:** A law on Xᴺ is exchangeable when finite permutations preserve it, and the iid sampling map sends p ∈ P X to an iid sequence with law p.
 
-*Makes the theorem clean to state or prove.* MSC 60G09 (Exchangeability for stochastic processes), 60A05, 18M05. arXiv math.PR, math.CT. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 60G09 (Exchangeability for stochastic processes), 60A05, 18M05. arXiv math.PR, math.CT. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** A probability measure on the sequence space Xᴺ is exchangeable if finite permutations of the coordinates leave it unchanged. Let P X be the space of probability measures on X. The iid sampling map from P X to Xᴺ sends p to the law of an independent sequence whose terms all have law p.
 
@@ -2782,7 +2782,7 @@
 
 **Remember:** A delayed Skorokhod embedding of ν with delay σ is a stopping time τ ≥ σ such that B\_τ has law ν.
 
-*Makes the theorem clean to state or prove.* MSC 60G40 (Stopping times; optimal stopping problems; gambling theory), 60J65, 60G44. arXiv math.PR. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 60G40 (Stopping times; optimal stopping problems; gambling theory), 60J65, 60G44. arXiv math.PR. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Fix Brownian motion B, a target law ν, and a stopping time σ, the delay. A delayed Skorokhod embedding is a stopping time τ ≥ σ such that Bτ has law ν. So the previous stage's stopping time can serve as the delay.
 
@@ -2800,7 +2800,7 @@
 
 **Remember:** A generalized Feller semigroup on B\_ρ(E) is a family of positive bounded operators P(t) with P(0) = I, P(t + s) = P(t)P(s), norms bounded near 0, and P(t)f(x) → f(x) as t ↓ 0.
 
-*Rules out counterexamples. Confidence: medium.* MSC 60G53 (Feller processes), 47D07, 60J35. arXiv math.PR, math.FA. Level 4: research.
+*Rules out counterexamples. Confidence: medium.* MSC 60G53 (Feller processes), 47D07, 60J35. arXiv math.PR, math.FA. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let Bρ(E) complete the bounded continuous functions on a space E in the norm sup \|f\|/ρ, for a positive weight ρ with compact sublevel sets. A generalized Feller semigroup is a family of positive bounded operators P(t) on Bρ(E) with P(0) = I and P(t + s) = P(t)P(s). Their norms must stay bounded near zero, and P(t)f(x) must tend to f(x) as t decreases to zero, for every f and x.
 
@@ -2818,7 +2818,7 @@
 
 **Remember:** Operators A<sub>n</sub> on a Hilbert space converge strongly to A when ‖A<sub>n</sub> f − Af‖ → 0 for every vector f.
 
-*Makes the theorem clean to state or prove.* MSC 60G55 (Point processes (e.g., Poisson, Cox, Hawkes processes)), 60B20, 47A10. arXiv math-ph, math.PR. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 60G55 (Point processes (e.g., Poisson, Cox, Hawkes processes)), 60B20, 47A10. arXiv math-ph, math.PR. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Operators Aₙ on one Hilbert space converge strongly to A if ‖Aₙf − Af‖ tends to zero for every vector f. Here the operators are the scaled determinantal kernels, viewed as spectral projections of rescaled Sturm–Liouville operators.
 
@@ -2836,7 +2836,7 @@
 
 **Remember:** The zero-boundary Gaussian free field is the centered jointly Gaussian family on the gradient-L² energy space with covariance ∫∇f·∇g.
 
-*True by definition. Confidence: medium.* MSC 60G60 (Random fields), 60G15, 81T40. arXiv math.PR, math-ph. Level 4: research.
+*True by definition. Confidence: medium.* MSC 60G60 (Random fields), 60G15, 81T40. arXiv math.PR, math-ph. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The energy space of a planar domain is the completion of smooth compactly supported functions under the L² norm of the gradient. The zero-boundary Gaussian free field is the centered jointly Gaussian family indexed by the energy space. Its covariance is the Dirichlet inner product ∫∇f·∇g, so its law depends only on that inner product.
 
@@ -2854,7 +2854,7 @@
 
 **Remember:** The Wick product of variables X<sub>j</sub> is the ∏<sub>j</sub> t<sub>j</sub> coefficient in the formal series exp(S)/𝔼\[exp(S)\] for S = ∑<sub>j</sub> t<sub>j</sub> X<sub>j</sub>.
 
-*Makes the theorem clean to state or prove.* MSC 60G60 (Random fields). arXiv math.PR. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 60G60 (Random fields). arXiv math.PR. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a finite block of real variables with all moments, give each occurrence its own formal variable tⱼ and set S = ∑ⱼ tⱼXⱼ. The Wick product is the coefficient of the product of all tⱼ in exp(S)/𝔼\[exp(S)\], with expectation taken coefficient by coefficient. Dividing by 𝔼\[exp(S)\] strips the block's own cumulants from the generating series.
 
@@ -2877,7 +2877,7 @@
 
 **Remember:** A semigroup is asymptotically strong Feller at x if for some t<sub>n</sub> → ∞, transitions from near x get close in Wasserstein distances for metrics d<sub>n</sub> increasing to 1 on distinct points.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 37L40, 76D05. arXiv math.PR. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 37L40, 76D05. arXiv math.PR. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Markov semigroup is asymptotically strong Feller at x if, for some times tₙ → ∞, transition probabilities from points near x become close as n grows. Closeness is measured by Wasserstein distances for metrics dₙ that increase to the metric equal to 1 for all distinct points. It asks for smoothing only in the limit of long times, not at a fixed time.
 
@@ -2895,7 +2895,7 @@
 
 **Remember:** The Cole–Hopf solution of KPZ is h = log Z, where Z solves the Itô stochastic heat equation ∂ₜZ = ∂ₓ²Z + Zξ with Z(0) = exp(h(0)).
 
-*Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 35R60, 82C24. arXiv math.PR. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 35R60, 82C24. arXiv math.PR. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Cole–Hopf solution of the KPZ equation ∂ₜh = ∂ₓ²h + (∂ₓh)² + ξ, with ξ space-time white noise, is h = log Z. Here Z solves the linear stochastic heat equation ∂ₜZ = ∂ₓ²Z + Zξ in the Itô sense, with Z(0) = exp(h(0)). This avoids the square of ∂ₓh, a distribution with no square.
 
@@ -2914,7 +2914,7 @@
 
 **Remember:** In regularity structures, a model is the noise-built data Π giving meaning to local products, and renormalisation alters Π by subtracting diverging constants.
 
-*Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 81T08, 60L30. arXiv math.PR, math-ph. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 81T08, 60L30. arXiv math.PR, math-ph. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** In regularity structures, a model is the random data Π, built from the noise, that give meaning to the products in local expansions of the solution. Renormalisation is a change of model that subtracts diverging constants inside Π. Solutions built from the changed model solve the same equation with explicit extra terms.
 
@@ -2932,7 +2932,7 @@
 
 **Remember:** A kinetic solution u is one whose kinetic function, the indicator of {ξ &lt; u(t,x)}, solves a linear transport equation with noise and ∂\_ξ m for a random measure m ≥ 0.
 
-*Rules out counterexamples.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 35L65, 35R60. arXiv math.AP, math.PR. Level 4: research.
+*Rules out counterexamples.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 35L65, 35R60. arXiv math.AP, math.PR. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The kinetic function of u is the indicator of the set {ξ &lt; u(t,x)} in the variables (t,x,ξ). A kinetic solution of du + div(A(u)) dt = Φ(u) dW is a u whose kinetic function solves a linear transport equation. The equation has noise terms and a term ∂ξm, where the random measure m ≥ 0 records the entropy lost at shocks.
 
@@ -2950,7 +2950,7 @@
 
 **Remember:** A martingale solution of a stochastic PDE consists of a probability space, a filtration, a Wiener process, and a process solving the equation with that noise.
 
-*Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 35Q30, 35R60. arXiv math.PR, math.AP. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 35Q30, 35R60. arXiv math.PR, math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A martingale solution of a stochastic PDE is a probability space with a filtration, a Wiener process and a process solving the equation with that noise. The probability space and the noise are part of the solution, so a compactness argument may produce them.
 
@@ -2968,7 +2968,7 @@
 
 **Remember:** Dalang's condition requires ∫ 1/(1 + \|ξ\|²) dμ &lt; ∞, where the spectral measure μ has the noise's spatial covariance as its Fourier transform.
 
-*Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 35R60, 35L05. arXiv math.PR. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 35R60, 35L05. arXiv math.PR. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Gaussian noise that is white in time and spatially homogeneous is described by a spectral measure μ. This is the measure whose Fourier transform is the spatial covariance of the noise. Dalang's condition says that the integral of 1/(1 + \|ξ\|²) against μ is finite.
 
@@ -2986,7 +2986,7 @@
 
 **Remember:** An energy solution of stochastic Burgers has white-noise law at each time, nonlinearity lim ∂ₓ((ρ\_ε ∗ u)²), an energy estimate, and forward and time-reversed martingale conditions.
 
-*Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 82C22, 35R60. arXiv math.PR. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 82C22, 35R60. arXiv math.PR. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An energy solution of the stochastic Burgers equation ∂ₜu = ∂ₓ²u + λ∂ₓ(u²) + ∂ₓξ is a process with the law of white noise at each time. Its nonlinear term is the limit of ∂ₓ((ρε∗u)²) for smoothings ρε, and it satisfies an energy estimate and martingale conditions, also for the time-reversed process. It asks only for properties that particle systems keep in the limit.
 
@@ -3004,7 +3004,7 @@
 
 **Remember:** In the stochastic transport equation du + b·∇u dt + σ·∇u ∘ dW = 0, the Stratonovich integral ∘ obeys the ordinary chain rule so every smooth β(u) also solves it.
 
-*True by definition. Confidence: medium.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 35R60, 35F10. arXiv math.PR, math.AP. Level 4: research.
+*True by definition. Confidence: medium.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 35R60, 35F10. arXiv math.PR, math.AP. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In the stochastic transport equation du + b·∇u dt + σ·∇u ∘ dW = 0, the noise enters through the Stratonovich integral ∘. This integral obeys the ordinary chain rule. So the equation keeps the form of a transport equation, and β(u) solves the same equation for every smooth β.
 
@@ -3022,7 +3022,7 @@
 
 **Remember:** P<sub>t</sub> is strong Feller if P<sub>t</sub> maps bounded measurable functions to continuous ones for t &gt; 0, and irreducible if it enters every open set with positive probability from every start.
 
-*Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 37L40. arXiv math.PR. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 37L40. arXiv math.PR. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Markov semigroup Pₜ is strong Feller if Pₜ maps every bounded measurable function to a continuous function, for each t &gt; 0. It is irreducible if, from every starting point, the process enters every open set with positive probability.
 
@@ -3041,7 +3041,7 @@
 
 **Remember:** Writing φ = Z + ψ with Z the linear noise solution, the Wick powers :Z²: and :Z³: are limits of Z\_δ² − C\_δ and Z\_δ³ − 3C\_δ Z\_δ for smoothed noise with variance C\_δ.
 
-*Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 81T08, 35K57. arXiv math.PR, math.AP. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 81T08, 35K57. arXiv math.PR, math.AP. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** On the two-dimensional torus, write the solution of ∂ₜφ = Δφ + φ − φ³ + ξ as φ = Z + ψ, with Z the linear solution driven by the noise. The Wick powers :Z²: and :Z³: are the limits of Zδ² − Cδ and Zδ³ − 3CδZδ for smoothed noise, where Cδ is the diverging variance of Zδ. They are random distributions in the Hölder–Besov space of order −α for every α &gt; 0.
 
@@ -3061,7 +3061,7 @@
 
 **Remember:** A strong stationary time τ is a randomized stopping time where X\_τ has stationary law π and is independent of τ; it is optimal when P(τ &gt; t) is minimal for all t.
 
-*Makes the theorem clean to state or prove.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)), 60G40. arXiv math.PR. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)), 60G40. arXiv math.PR. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a Markov chain with stationary law π started from α, a strong stationary time τ is a randomized stopping time with two properties. The state Xτ has law π, and Xτ is independent of τ. It is optimal if P(τ &gt; t) is as small as possible among all such times, for every t.
 
@@ -3079,7 +3079,7 @@
 
 **Remember:** The mean reversiblization of generator L at π sets off-diagonal rates to M(L(x,y), π(y)L(y,x)/π(x)) for a symmetric degree-one homogeneous mean M, with zero row sums.
 
-*True by definition.* MSC 60J27 (Continuous-time Markov processes on discrete state spaces), 60J35. arXiv math.PR. Level 4: research.
+*True by definition.* MSC 60J27 (Continuous-time Markov processes on discrete state spaces), 60J35. arXiv math.PR. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Fix a finite-state generator L, a strictly positive law π, and a symmetric mean M that is homogeneous of degree one on nonnegative numbers. The mean reversiblization averages each rate with its π-reversed rate: for x ≠ y the new rate is M(L(x,y), π(y)L(y,x)/π(x)). Each diagonal entry is minus the sum of the rest of its row.
 
@@ -3097,7 +3097,7 @@
 
 **Remember:** A weak Poincaré inequality bounds Var\_π(f) ≤ α(r)⟨f,(I − P\*P)f⟩ + r(sup f − inf f)² for all bounded f and r &gt; 0, with finite α(r).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 60J46 (Dirichlet form methods in Markov processes), 60J05, 60J22. arXiv math.ST, stat.CO. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 60J46 (Dirichlet form methods in Markov processes), 60J05, 60J22. arXiv math.ST, stat.CO. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For a Markov operator P preserving π, let Q = P\*P on L²(π), where P\* is its adjoint. A weak Poincaré inequality bounds variance by energy up to a remainder of any size r &gt; 0. It says Varπ(f) ≤ α(r)⟨f,(I−Q)f⟩ + r(sup f − inf f)² for every bounded real f, with α(r) finite.
 
@@ -3115,7 +3115,7 @@
 
 **Remember:** For 2 &lt; p &lt; 3, enhanced Brownian motion pairs Brownian increments with second iterated Stratonovich integrals, measured in p-variation and p/2-variation.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 60L20 (Rough paths), 60F10, 60H10. arXiv math.PR. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 60L20 (Rough paths), 60F10, 60H10. arXiv math.PR. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** For 2 &lt; p &lt; 3, enhanced Brownian motion records each Brownian increment together with its second iterated Stratonovich integral. In its p-variation topology, level one converges in p-variation and level two in p/2-variation.
 
@@ -3134,7 +3134,7 @@
 
 **Remember:** A geometric p-rough path is a limit of smooth-path signatures truncated at level ⌊p⌋, where each level k converges in p/k-variation.
 
-*True by definition. Confidence: medium.* MSC 60L20 (Rough paths), 60H05. arXiv math.PR. Level 4: research.
+*True by definition. Confidence: medium.* MSC 60L20 (Rough paths), 60H05. arXiv math.PR. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The signature of a smooth path is the sequence of its iterated integrals, one level for each number of integrations. For p ≥ 1, a geometric p-rough path is a limit of signatures of smooth paths, truncated after level ⌊p⌋. Here each level k from 1 to ⌊p⌋ converges in p/k-variation.
 
@@ -3152,7 +3152,7 @@
 
 **Remember:** Two paths from 0 are tree-like equivalent if the first followed by the translated reverse of the second is a continuous image of a loop in a real tree.
 
-*Rules out counterexamples.* MSC 60L20 (Rough paths), 26A45. arXiv math.CA, math.PR. Level 4: research.
+*Rules out counterexamples.* MSC 60L20 (Rough paths), 26A45. arXiv math.CA, math.PR. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A real tree is a metric space in which any two points are joined by a unique arc. A loop is tree-like if it factors as φ ∘ h, where h is a continuous loop in a real tree and φ is continuous. Two paths from zero are tree-like equivalent if the first followed by the translated reverse of the second is a tree-like loop.
 
@@ -3171,7 +3171,7 @@
 
 **Remember:** A modelled distribution f of order γ assigns a symbol f(x) to each x whose local expansions Π<sub>x</sub> f(x) differ near y by order \|x − y\|<sup>γ</sup>.
 
-*Makes the theorem clean to state or prove.* MSC 60L30 (Regularity structures), 60H15. arXiv math.PR, math.AP. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 60L30 (Regularity structures), 60H15. arXiv math.PR, math.AP. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A model gives, at each point x, a map Πₓ from abstract symbols to distributions, with maps Γₓᵧ that re-expand around x an expansion based at y. A modelled distribution f of order γ assigns a symbol f(x) to each point x. Its local expansions Πₓ f(x) at nearby points differ by errors of order \|x − y\| to the power γ, as Taylor jets do.
 

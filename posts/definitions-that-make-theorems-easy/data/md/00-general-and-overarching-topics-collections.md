@@ -2,7 +2,7 @@
 
 **Remember:** March-based numbering keeps months 3–12 in their year and counts January and February as months 13 and 14 of the prior year.
 
-*Makes the theorem clean to state or prove.* MSC 00A08 (Recreational mathematics), 01A55, 11A07. arXiv math.HO. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove.* MSC 00A08 (Recreational mathematics), 01A55, 11A07. arXiv math.HO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The March-based numbering counts March to December as months 3 to 12 of their own year. It counts January and February as months 13 and 14 of the previous year. The adjusted year of a date is the year that this numbering gives it.
 
@@ -20,7 +20,7 @@
 
 **Remember:** The parity invariant of a 15 puzzle is the permutation sign of the 15 tiles and blank times +1 for a white blank square or −1 for black.
 
-*True by definition.* MSC 00A08 (Recreational mathematics), 05A05. arXiv math.HO. Level 1: early undergraduate.
+*True by definition.* MSC 00A08 (Recreational mathematics), 05A05. arXiv math.HO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The parity invariant of a 15 puzzle board is the product of two signs. The first is the sign of the permutation of the fifteen tiles and the blank. The second is +1 if the blank's square is white on a checkerboard colouring, and −1 if it is black.
 
@@ -41,7 +41,7 @@
 
 **Remember:** A derived dimension is integer powers of 1D base-dimension spaces, and a quantity scales the corresponding product of basis units.
 
-*True by definition.* MSC 00A79 (Physics). arXiv math-ph. Level 3: graduate.
+*True by definition.* MSC 00A79 (Physics). arXiv math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Each base dimension, such as length or time, is a one-dimensional real vector space, and a unit is a basis vector of it. A derived dimension is a list of integer powers of the base dimensions. A quantity of a derived dimension is a number times the product of the base units raised to those powers.
 

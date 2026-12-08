@@ -2,7 +2,7 @@
 
 **Remember:** A nullary operation takes no inputs and names a constant, and a homomorphism preserves every operation, including nullary constants.
 
-*Rules out counterexamples.* MSC 08A05 (Structure theory of algebraic structures). arXiv math.RA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 08A05 (Structure theory of algebraic structures). arXiv math.RA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A nullary operation is an operation with no inputs, so it names one constant element. A homomorphism is a map that preserves each operation, including the nullary ones.
 
@@ -20,7 +20,7 @@
 
 **Remember:** A congruence on an algebra is an equivalence relation preserved by every operation, sending equivalent inputs to equivalent outputs.
 
-*Rules out counterexamples.* MSC 08A30 (Subalgebras, congruence relations). arXiv math.LO. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 08A30 (Subalgebras, congruence relations). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A congruence on an algebra is an equivalence relation such that every operation sends equivalent inputs to equivalent outputs.
 
@@ -38,7 +38,7 @@
 
 **Remember:** A quasi-identity is an implication saying that whenever a finite list of equations holds for an assignment, another equation holds.
 
-*Makes the theorem clean to state or prove.* MSC 08C15 (Quasivarieties). arXiv math.RA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 08C15 (Quasivarieties). arXiv math.RA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A quasi-identity is an implication: if a finite list of equations holds for an assignment of the variables, then one more equation holds.
 
@@ -54,7 +54,7 @@
 
 **Remember:** A quasi-identity says a finite list of equations implies another; a quasivariety is defined by quasi-identities, and a variety by hypothesis-free identities.
 
-*Makes the theorem clean to state or prove.* MSC 08C15 (Quasivarieties), 03C05. arXiv math.LO. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 08C15 (Quasivarieties), 03C05. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A quasi-identity is an implication: if a finite list of equations holds for an assignment, then one more equation holds. A quasivariety is a class defined by quasi-identities, and a variety is one defined by identities, the quasi-identities with no hypotheses.
 
@@ -70,7 +70,7 @@
 
 **Remember:** A closure c is finitary when c(A) is the union of c(F) over finite F ⊆ A; a complete lattice is algebraic when every element joins compact elements lying below finite subjoins.
 
-*True by definition.* MSC 08A30 (Subalgebras, congruence relations), 06B23. arXiv math.RA. Level 3: graduate.
+*True by definition.* MSC 08A30 (Subalgebras, congruence relations), 06B23. arXiv math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A closure operator c on subsets is finitary if c(A) is the union of c(F) over the finite subsets F of A. A lattice element is compact if, whenever it lies below a join, it lies below the join of finitely many of the joined elements. A complete lattice is algebraic if every element is a join of compact elements.
 
@@ -90,7 +90,7 @@
 
 **Remember:** The join of congruences is the least congruence containing them all, while the path description links two elements by a finite chain of steps from those congruences.
 
-*True by definition.* MSC 08A30 (Subalgebras, congruence relations). arXiv math.RA. Level 3: graduate.
+*True by definition.* MSC 08A30 (Subalgebras, congruence relations). arXiv math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The join of a family of congruences is the least congruence containing them all. The path description relates two elements when a finite chain links them, each step related by one of the given congruences.
 
@@ -106,7 +106,7 @@
 
 **Remember:** A finite algebra is polynomially complete when every finitary operation is built from variables, constants, and operations; the discriminator d(x, y, z) returns z if x = y, else x.
 
-*True by definition.* MSC 08A40 (Operations and polynomials in algebraic structures, primal algebras). arXiv math.LO. Level 3: graduate.
+*True by definition.* MSC 08A40 (Operations and polynomials in algebraic structures, primal algebras). arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A finite algebra is polynomially complete if every operation with finitely many inputs is a polynomial, an expression built from variables, fixed elements and the operations. The discriminator d(x,y,z) returns z when x = y and x otherwise, so it is an equality test.
 
@@ -122,7 +122,7 @@
 
 **Remember:** On an equationally defined variety, a natural n-input operation assigns an n-ary function f<sub>A</sub> to each algebra A satisfying h(f<sub>A</sub>(a)) = f<sub>B</sub>(h(a)) for every homomorphism h.
 
-*True by definition.* MSC 08A40 (Operations and polynomials in algebraic structures, primal algebras). arXiv math.LO. Level 3: graduate.
+*True by definition.* MSC 08A40 (Operations and polynomials in algebraic structures, primal algebras). arXiv math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A variety is a class of algebras defined by equations. A natural n-input operation on a variety picks a function f<sub>A</sub> on n-tuples in each algebra A and commutes with every homomorphism h. That is, h(f<sub>A</sub>(a)) = f<sub>B</sub>(h(a)), with h acting coordinatewise.
 
@@ -138,7 +138,7 @@
 
 **Remember:** A majority operation returns the shared value when two of three inputs agree, and preserves a relation by keeping coordinatewise applications on three tuples in the relation.
 
-*Rules out counterexamples.* MSC 08A40 (Operations and polynomials in algebraic structures, primal algebras). arXiv cs.CC, math.LO. Level 3: graduate.
+*Rules out counterexamples.* MSC 08A40 (Operations and polynomials in algebraic structures, primal algebras). arXiv cs.CC, math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A majority operation m takes three inputs and returns the repeated value whenever two agree. It preserves a relation if applying m coordinate by coordinate to three tuples of the relation gives a tuple of the relation.
 
@@ -156,7 +156,7 @@
 
 **Remember:** Two algebras on one set are term equivalent when each basic operation of either is a term operation of the other, built from basic operations and projections.
 
-*True by definition.* MSC 08A40 (Operations and polynomials in algebraic structures, primal algebras), 08A30. arXiv math.RA, math.LO. Level 3: graduate.
+*True by definition.* MSC 08A40 (Operations and polynomials in algebraic structures, primal algebras), 08A30. arXiv math.RA, math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Two algebras on the same set are term equivalent if each basic operation of either is a term operation of the other. A term operation is a composite of basic operations and coordinate projections.
 
@@ -172,7 +172,7 @@
 
 **Remember:** An essentially algebraic theory has operations defined only where inputs satisfy given equations, like category composition requiring matching target and source.
 
-*Makes the theorem clean to state or prove.* MSC 08A55 (Partial algebras). arXiv math.CT, math.LO. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 08A55 (Partial algebras). arXiv math.CT, math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An essentially algebraic theory allows operations defined only on inputs that satisfy given equations. For categories, composition is defined on pairs of arrows where the target of the first equals the source of the second.
 
@@ -188,7 +188,7 @@
 
 **Remember:** A pp formula uses ∧, ∃, =, and relations; a promise template A → B pp-defines (A′, B′) on the same domains when one pp formula per new relation defines it in A′ from A and B′ from B.
 
-*True by definition. Confidence: medium.* MSC 08A70 (Applications of universal algebra in computer science), 03C13, 68Q25. arXiv cs.CC, cs.LO. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 08A70 (Applications of universal algebra in computer science), 03C13, 68Q25. arXiv cs.CC, cs.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A primitive positive (pp) formula is built from atomic relations and equality using only conjunction and existential quantifiers. A promise template is a pair (A, B) of relational structures with the same relation names and a homomorphism from A to B. It pp-defines (A′, B′) on the same domains if one pp formula per new relation defines that relation in A′ from A and in B′ from B.
 
@@ -207,7 +207,7 @@
 
 **Remember:** A Mal'cev term is a ternary term t satisfying t(x, y, y) = x and t(x, x, y) = y for all x and y.
 
-*True by definition.* MSC 08B05 (Equational logic, Mal'tsev conditions), 08B10. arXiv math.RA. Level 3: graduate.
+*True by definition.* MSC 08B05 (Equational logic, Mal'tsev conditions), 08B10. arXiv math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Mal'cev term is a ternary term t satisfying t(x,y,y) = x and t(x,x,y) = y for all x and y.
 
@@ -225,7 +225,7 @@
 
 **Remember:** An identity is a universally satisfied equation between terms, and a variety is the class of all algebras of a fixed signature satisfying given identities.
 
-*True by definition.* MSC 08B05 (Equational logic, Mal'tsev conditions). arXiv math.RA, math.LO. Level 3: graduate.
+*True by definition.* MSC 08B05 (Equational logic, Mal'tsev conditions). arXiv math.RA, math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An identity is an equation between terms that holds for every assignment of their variables. A variety consists of all algebras of a fixed signature satisfying a specified set of identities.
 
@@ -243,7 +243,7 @@
 
 **Remember:** In a quasivariety, the algebra presented by generators X and equations Σ is the free algebra on X modulo the least congruence forcing Σ with quotient in the quasivariety.
 
-*True by definition.* MSC 08B05 (Equational logic, Mal'tsev conditions). arXiv math.LO. Level 3: graduate.
+*True by definition.* MSC 08B05 (Equational logic, Mal'tsev conditions). arXiv math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A quasivariety is a class of algebras defined by implications between equations. In it, the algebra presented by generators X and equations Σ is the most general member generated by X in which Σ holds. It is the free algebra on X modulo the least congruence that imposes Σ with a quotient in the quasivariety.
 
@@ -261,7 +261,7 @@
 
 **Remember:** A Malcev term p satisfies p(x, x, z) = z and p(x, z, z) = x, and a compatible relation is closed coordinatewise under all operations.
 
-*Rules out counterexamples.* MSC 08B05 (Equational logic, Mal'tsev conditions). arXiv math.RA. Level 3: graduate.
+*Rules out counterexamples.* MSC 08B05 (Equational logic, Mal'tsev conditions). arXiv math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Malcev term is a three-input term p with p(x,x,z) = z and p(x,z,z) = x. A compatible relation is closed under applying the operations, and hence p, coordinate by coordinate.
 
@@ -277,7 +277,7 @@
 
 **Remember:** In a finite monoid, the ω-power of x is the eventual value of x raised to n! for large n, and profinite identities allow ω-powers alongside ordinary words.
 
-*Makes the theorem clean to state or prove.* MSC 08B05 (Equational logic, Mal'tsev conditions). arXiv math.RA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 08B05 (Equational logic, Mal'tsev conditions). arXiv math.RA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The ω-power of an element x of a finite monoid is the value that x raised to n! takes for all large n. A profinite identity may use ω-powers as well as ordinary words.
 
@@ -297,7 +297,7 @@
 
 **Remember:** The congruences of an algebra are distributive when C ∩ (D ∨ E) = (C ∩ D) ∨ (C ∩ E) for all congruences C, D, E, where D ∨ E is the least congruence containing both.
 
-*Rules out counterexamples. Confidence: medium.* MSC 08B10 (Congruence modularity, congruence distributivity). arXiv math.RA. Level 3: graduate.
+*Rules out counterexamples. Confidence: medium.* MSC 08B10 (Congruence modularity, congruence distributivity). arXiv math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The congruences of an algebra are distributive if C ∩ (D ∨ E) = (C ∩ D) ∨ (C ∩ E) for all congruences C, D and E. Here D ∨ E is the least congruence containing both.
 
@@ -315,7 +315,7 @@
 
 **Remember:** A majority term returns x whenever two of three inputs equal x, while the join S ∨ T links elements by a finite path of steps in S or T.
 
-*Rules out counterexamples.* MSC 08B10 (Congruence modularity, congruence distributivity). arXiv math.RA. Level 3: graduate.
+*Rules out counterexamples.* MSC 08B10 (Congruence modularity, congruence distributivity). arXiv math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A majority term m returns x whenever at least two of its three inputs equal x. The join S ∨ T relates two elements linked by a finite path whose steps lie in S or T.
 
@@ -333,7 +333,7 @@
 
 **Remember:** A free algebra on S in a class K is an F ∈ K with a map i : S → F such that every assignment S → A into A ∈ K extends uniquely along i to a homomorphism F → A.
 
-*True by definition. Confidence: medium.* MSC 08B20 (Free algebras), 08C15. arXiv math.RA, math.LO. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 08B20 (Free algebras), 08C15. arXiv math.RA, math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A free algebra on S in a class K is a member F with a map i from S to F. For every A in K, each assignment from S to A extends uniquely along i to a homomorphism from F to A.
 
@@ -351,7 +351,7 @@
 
 **Remember:** The variety generated by an algebra A is the class of all algebras satisfying every equation that holds in A.
 
-*True by definition.* MSC 08B20 (Free algebras). arXiv math.RA. Level 3: graduate.
+*True by definition.* MSC 08B20 (Free algebras). arXiv math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The variety generated by an algebra A is the class of algebras satisfying every equation valid in A.
 
@@ -369,7 +369,7 @@
 
 **Remember:** A Steiner quasigroup has a commutative product with xx = x and x(xy) = y, and a generating set is free when every assignment into one extends uniquely to a homomorphism.
 
-*True by definition.* MSC 08B20 (Free algebras). arXiv math.LO. Level 3: graduate.
+*True by definition.* MSC 08B20 (Free algebras). arXiv math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A Steiner quasigroup has a commutative product with xx = x and x(xy) = y. A generating set is free if every assignment of it into a Steiner quasigroup extends uniquely to a homomorphism.
 
@@ -387,7 +387,7 @@
 
 **Remember:** A Jónsson–Tarski algebra has a bijective pairing operation with two coordinate operations, and free generator maps extend uniquely.
 
-*True by definition.* MSC 08B20 (Free algebras). arXiv math.RA. Level 3: graduate.
+*True by definition.* MSC 08B20 (Free algebras). arXiv math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Jónsson–Tarski algebra has a pairing operation that is a bijection from ordered pairs to elements, with two operations recovering the coordinates. In a free algebra on a set, every assignment of the generators extends uniquely to a homomorphism.
 
@@ -403,7 +403,7 @@
 
 **Remember:** A magma is uniquely decomposable if products determine both factors, and well founded if every element builds finitely from non-products.
 
-*Rules out counterexamples.* MSC 08B20 (Free algebras). arXiv math.RA. Level 3: graduate.
+*Rules out counterexamples.* MSC 08B20 (Free algebras). arXiv math.RA. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A magma, a set with a binary operation, is uniquely decomposable if each product determines both its factors. It is well founded if every element is built in finitely many steps from the elements that are not products.
 
@@ -421,7 +421,7 @@
 
 **Remember:** A reflexive pair f, g shares a section s with fs = gs = id<sub>B</sub>, and its coequalizer is the most general quotient merging every f(a) with g(a).
 
-*Rules out counterexamples.* MSC 08B25 (Products, amalgamated products, and other kinds of limits and colimits). arXiv math.CT, math.RA. Level 3: graduate.
+*Rules out counterexamples.* MSC 08B25 (Products, amalgamated products, and other kinds of limits and colimits). arXiv math.CT, math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Parallel homomorphisms f, g from A to B form a reflexive pair if they share a section. This is a homomorphism s from B to A with fs = gs = id<sub>B</sub>. The coequalizer of f and g is the most general quotient algebra of B that merges f(a) with g(a) for every a.
 
@@ -437,7 +437,7 @@
 
 **Remember:** A subdirect product of A and B is a subalgebra of A × B with onto projections, and a Malcev variety has a term p with p(x,x,z) = z and p(x,z,z) = x.
 
-*Makes the theorem clean to state or prove.* MSC 08B26 (Subdirect products and subdirect irreducibility). arXiv math.RA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 08B26 (Subdirect products and subdirect irreducibility). arXiv math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A subdirect product of A and B is a subalgebra R of A × B whose projections are onto. A Malcev variety is a variety with a term p such that p(x,x,z) = z and p(x,z,z) = x.
 
@@ -453,7 +453,7 @@
 
 **Remember:** A nontrivial algebra is subdirectly irreducible when it has a least congruence strictly above equality, so every product embedding onto each factor has an injective projection.
 
-*True by definition.* MSC 08B26 (Subdirect products and subdirect irreducibility). arXiv math.LO. Level 3: graduate.
+*True by definition.* MSC 08B26 (Subdirect products and subdirect irreducibility). arXiv math.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A nontrivial algebra is subdirectly irreducible if it has a least congruence strictly above equality. Equivalently, every embedding into a product that maps onto each factor has an injective projection.
 
@@ -471,7 +471,7 @@
 
 **Remember:** A subdirect product is a subalgebra of a product onto each factor, and a nontrivial algebra is subdirectly irreducible if every such representation has an injective coordinate map.
 
-*Makes the theorem clean to state or prove.* MSC 08B26 (Subdirect products and subdirect irreducibility). arXiv math.LO. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 08B26 (Subdirect products and subdirect irreducibility). arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A subdirect product is a subalgebra of a product that maps onto each factor. A nontrivial algebra is subdirectly irreducible if every such representation has an injective coordinate map.
 
@@ -489,7 +489,7 @@
 
 **Remember:** P is a retract of F if ri = id<sub>P</sub> for homomorphisms i: P → F and r: F → P, and P lifts maps through surjections if every g: P → C factors as qh through any surjection q: B → C.
 
-*True by definition.* MSC 08B30 (Injectives, projectives). arXiv math.LO. Level 3: graduate.
+*True by definition.* MSC 08B30 (Injectives, projectives). arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An algebra P is a retract of F if homomorphisms i from P to F and r from F to P satisfy ri = id<sub>P</sub>. P lifts maps through surjections if every homomorphism g from P to C factors as g = qh through every surjective homomorphism q from B onto C.
 
@@ -505,7 +505,7 @@
 
 **Remember:** A regular epimorphism is a coequalizer e of some parallel pair u, v, meaning eu = ev and every h with hu = hv factors uniquely as h = h′e.
 
-*Rules out counterexamples.* MSC 08C05 (Categories of algebras). arXiv math.RA. Level 3: graduate.
+*Rules out counterexamples.* MSC 08C05 (Categories of algebras). arXiv math.RA. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A regular epimorphism is a homomorphism e that is a coequalizer of some parallel pair u, v. That is, eu = ev, and every homomorphism h with hu = hv factors uniquely as h = h′e.
 
@@ -521,7 +521,7 @@
 
 **Remember:** A quasivariety is a class defined by finite-premise equational implications, and a congruence is relative to it when its quotient stays in the class.
 
-*Rules out counterexamples.* MSC 08C15 (Quasivarieties). arXiv math.LO. Level 3: graduate.
+*Rules out counterexamples.* MSC 08C15 (Quasivarieties). arXiv math.LO. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A quasivariety is a class defined by implications from finite lists of equations to one equation. A congruence is relative to the class when its quotient lies in the class.
 
@@ -537,7 +537,7 @@
 
 **Remember:** A polymorphism preserves every basic relation coordinatewise, and a primitive positive formula is built from basic relations, equality, and falsity using ∧ and ∃.
 
-*Makes the theorem clean to state or prove.* MSC 08A40 (Operations and polynomials in algebraic structures, primal algebras). arXiv math.LO. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 08A40 (Operations and polynomials in algebraic structures, primal algebras). arXiv math.LO. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A polymorphism of a structure is an operation that preserves every basic relation: applied coordinatewise to member tuples, it gives a member tuple. A primitive positive formula is built from basic relations, equality and falsity by conjunction and existential quantifiers.
 
@@ -555,7 +555,7 @@
 
 **Remember:** For odd L ≥ 3, an alternating polymorphism Hᴸ → H̃ is a homomorphism invariant under permuting odd or even positions and replacing equal last inputs by another equal pair.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 08A70 (Applications of universal algebra in computer science), 08A40, 68Q25. arXiv cs.CC, math.RA. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 08A70 (Applications of universal algebra in computer science), 08A40, 68Q25. arXiv cs.CC, math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For relational structures H and H̃, an L-input polymorphism from H to H̃ is a homomorphism from the power Hᴸ to H̃. For odd L ≥ 3 it is alternating if permuting the odd positions, or the even positions, never changes its value. Replacing equal last two inputs by another equal pair must not change its value either.
 
@@ -574,7 +574,7 @@
 
 **Remember:** A cyclic polymorphism of A is a coordinatewise relation-preserving map f: Aⁿ → A satisfying f(x₁, …, xₙ) = f(x₂, …, xₙ, x₁).
 
-*Makes the theorem clean to state or prove.* MSC 08A70 (Applications of universal algebra in computer science), 08A40, 68Q25. arXiv cs.CC, math.RA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 08A70 (Applications of universal algebra in computer science), 08A40, 68Q25. arXiv cs.CC, math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A polymorphism of a structure A is a map from Aⁿ to A that preserves every relation of A coordinatewise. A polymorphism f is cyclic when rotating its inputs one place never changes its value: f(x₁, x₂, …, xₙ) = f(x₂, …, xₙ, x₁).
 
@@ -594,7 +594,7 @@
 
 **Remember:** A minion is a set of operations closed under variable-reassignment minors, and a minion homomorphism preserves input count and commutes with minors.
 
-*Makes the theorem clean to state or prove.* MSC 08A70 (Applications of universal algebra in computer science), 08A40, 68Q25. arXiv cs.CC, math.RA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 08A70 (Applications of universal algebra in computer science), 08A40, 68Q25. arXiv cs.CC, math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A minor of an n-input operation f assigns one of m variables to each input, so it may merge or permute inputs. A minion is a set of operations closed under minors, such as the polymorphisms Pol(A,A′), the homomorphisms from powers Aⁿ to A′. A minion homomorphism is a map between minions that keeps the number of inputs and commutes with taking minors.
 
@@ -613,7 +613,7 @@
 
 **Remember:** A finite structure C is a core if every self-homomorphism is bijective, naming constants adds each {a}, and a polymorphism preserves every basic relation coordinatewise.
 
-*Rules out counterexamples.* MSC 08A70 (Applications of universal algebra in computer science). arXiv math.LO. Level 4: research.
+*Rules out counterexamples.* MSC 08A70 (Applications of universal algebra in computer science). arXiv math.LO. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A finite structure C is a core if every homomorphism from C to itself is a bijection. To name the constants of C, add the one-element relation {a} for each element a of C. A polymorphism is an operation that preserves every basic relation coordinatewise.
 
@@ -629,7 +629,7 @@
 
 **Remember:** An equational variety is polarized if one unary term t(x) is constant on every member with an idempotent value, fixed by every operation on all-equal inputs.
 
-*Makes the theorem clean to state or prove.* MSC 08B05 (Equational logic, Mal'tsev conditions). arXiv math.RA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 08B05 (Equational logic, Mal'tsev conditions). arXiv math.RA. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A variety is a class of algebras defined by equations. An element of an algebra is idempotent if every basic operation returns it when all inputs equal it. The variety is polarized if some term t(x), an expression in x and the basic operations, is constant on each member with an idempotent value.
 
@@ -647,7 +647,7 @@
 
 **Remember:** A 1-ideal contains 1 and is closed under t(x,y) for y in the set whenever t(x,1) = 1; a residuated-lattice filter is nonempty, upward closed, and product-closed.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 08B05 (Equational logic, Mal'tsev conditions), 08A30, 06F05. arXiv math.LO, math.RA. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 08B05 (Equational logic, Mal'tsev conditions), 08A30, 06F05. arXiv math.LO, math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** With a designated constant 1, an ideal term t(x,y) in tuples x and y satisfies t(x,1) = 1 identically. A 1-ideal is a set that contains 1 and is closed under every ideal term whose y-inputs come from the set, with any x-inputs. In a residuated lattice, a filter is a nonempty upward closed set that is closed under the product.
 
@@ -665,7 +665,7 @@
 
 **Remember:** A loop condition seeks a term with t(x₁,…,xₙ) = t(y₁,…,yₙ) along pattern-graph edges xᵢ → yᵢ, and a digraph on an algebra is compatible if operations preserve edges coordinatewise.
 
-*Makes the theorem clean to state or prove.* MSC 08B05 (Equational logic, Mal'tsev conditions). arXiv math.LO. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 08B05 (Equational logic, Mal'tsev conditions). arXiv math.LO. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A loop condition asks for one term t with t(x₁,…,xₙ) = t(y₁,…,yₙ) identically, for two given lists of variables. Its pattern graph has the variables as vertices and an edge from each xᵢ to yᵢ. A directed graph on an algebra is compatible if applying any operation coordinatewise to edges gives another edge.
 
@@ -683,7 +683,7 @@
 
 **Remember:** A theory is Malcev if some term satisfies p(x,x,y) = y and p(x,y,y) = x, and a simplicial set is Kan if every horn in positive dimension extends to a full simplex.
 
-*Makes the theorem clean to state or prove.* MSC 08B05 (Equational logic, Mal'tsev conditions), 18N50. arXiv math.AT, math.RA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 08B05 (Equational logic, Mal'tsev conditions), 18N50. arXiv math.AT, math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A theory is Malcev if some ternary term p satisfies p(x,x,y) = y and p(x,y,y) = x for all x and y. A simplicial set is Kan if, in every positive dimension, every horn, a simplex boundary with one face missing, extends to a full simplex.
 
@@ -701,7 +701,7 @@
 
 **Remember:** A pseudovariety of finite algebras is closed under quotients, subalgebras, and finite products, and uniformly locally finite when k-generated subalgebra size is bounded purely by k.
 
-*Makes the theorem clean to state or prove.* MSC 08B05 (Equational logic, Mal'tsev conditions). arXiv math.LO. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 08B05 (Equational logic, Mal'tsev conditions). arXiv math.LO. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A pseudovariety is a class of finite algebras with the same operations, closed under quotients, subalgebras and finite products. It is uniformly locally finite if every subalgebra generated by k elements has size bounded by a number depending only on k.
 
@@ -719,7 +719,7 @@
 
 **Remember:** A polynomial f absorbs a if f(x) = f(a) whenever x shares a coordinate with a, and the higher commutator of α₁,…,α<sub>k</sub> is generated by (f(a),f(b)) with f absorbing a and (aᵢ,bᵢ) ∈ αᵢ.
 
-*True by definition.* MSC 08B10 (Congruence modularity, congruence distributivity). arXiv math.RA. Level 4: research.
+*True by definition.* MSC 08B10 (Congruence modularity, congruence distributivity). arXiv math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A polynomial of an algebra is an operation built from the basic operations and fixed elements. A k-input polynomial f absorbs a tuple a if f(x) = f(a) whenever x agrees with a in at least one coordinate. With a Malcev term, the higher commutator of congruences α₁,…,α<sub>k</sub> is the congruence generated by all (f(a),f(b)) with f absorbing a and each (aᵢ,bᵢ) in αᵢ.
 
@@ -737,7 +737,7 @@
 
 **Remember:** A congruence-distributive variety has distributive congruence lattices; a nontrivial algebra is subdirectly irreducible if any onto-factor product embedding has an injective projection.
 
-*Makes the theorem clean to state or prove.* MSC 08B26 (Subdirect products and subdirect irreducibility). arXiv math.RA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 08B26 (Subdirect products and subdirect irreducibility). arXiv math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A variety, a class of algebras defined by equations, is congruence-distributive if each member's lattice of congruences satisfies the distributive law. A nontrivial algebra is subdirectly irreducible if it cannot be split: every embedding into a product with surjective coordinate maps has an injective coordinate map.
 
@@ -757,7 +757,7 @@
 
 **Remember:** A class K of algebras is equationally Noetherian if every system of equations in finitely many variables has a finite subsystem with the same solutions in every member of K.
 
-*True by definition.* MSC 08C15 (Quasivarieties), 08A45. arXiv math.RA. Level 4: research.
+*True by definition.* MSC 08C15 (Quasivarieties), 08A45. arXiv math.RA. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Take a class K of algebras with the same operations, and systems of equations in finitely many variables. The class K is equationally Noetherian if every such system has a finite subsystem with the same solutions in each member of K.
 
@@ -775,7 +775,7 @@
 
 **Remember:** A quasivariety is defined by finite-premise equational implications, and is structurally complete if no smaller quasivariety contains its countably infinitely generated free algebra.
 
-*True by definition.* MSC 08C15 (Quasivarieties). arXiv math.LO. Level 4: research.
+*True by definition.* MSC 08C15 (Quasivarieties). arXiv math.LO. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A quasivariety is a class of algebras defined by implications from finitely many equations to one equation. It is structurally complete if it is the smallest quasivariety containing its own free algebra on countably infinitely many generators.
 

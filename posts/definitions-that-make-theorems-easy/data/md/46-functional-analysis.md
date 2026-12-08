@@ -2,7 +2,7 @@
 
 **Remember:** For 0 &lt; p ≤ 1, ℓᵖ consists of scalar sequences x with ∑ᵢ \|xᵢ\|ᵖ &lt; ∞ under the rootless metric d(x,y) = ∑ᵢ \|xᵢ − yᵢ\|ᵖ.
 
-*Rules out counterexamples. Confidence: medium.* MSC 46B20 (Geometry and structure of normed linear spaces), 54E35. arXiv math.FA. Level 1: early undergraduate.
+*Rules out counterexamples. Confidence: medium.* MSC 46B20 (Geometry and structure of normed linear spaces), 54E35. arXiv math.FA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For 0 &lt; p ≤ 1, ℓᵖ is the space of scalar sequences x with ∑ᵢ \|xᵢ\|ᵖ finite. Its distance is d(x,y) = ∑ᵢ \|xᵢ − yᵢ\|ᵖ, with no p-th root.
 
@@ -18,7 +18,7 @@
 
 **Remember:** An inner product space is a real vector space with a symmetric positive definite bilinear form ⟨−,−⟩, where \|v\| = √⟨v,v⟩ and v ⊥ w means ⟨v,w⟩ = 0.
 
-*True by definition.* MSC 46C05 (Hilbert and pre-Hilbert spaces: geometry and topology (including spaces with semidefinite inner product)), 51F20. arXiv math.FA, math.MG. Level 1: early undergraduate.
+*True by definition.* MSC 46C05 (Hilbert and pre-Hilbert spaces: geometry and topology (including spaces with semidefinite inner product)), 51F20. arXiv math.FA, math.MG. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An inner product space is a real vector space with a symmetric, positive definite bilinear form ⟨−,−⟩. Length and perpendicularity both come from it: \|v\| = √⟨v,v⟩, and v ⊥ w means ⟨v,w⟩ = 0.
 
@@ -34,7 +34,7 @@
 
 **Remember:** For real a &lt; b, C\[a,b\] is the space of continuous real functions on \[a,b\] equipped with the norm ‖x‖₁ = ∫ₐᵇ \|x(t)\| dt.
 
-*Rules out counterexamples.* MSC 46E05 (Lattices of continuous, differentiable or analytic functions), 46B20, 26A42. arXiv math.FA, math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 46E05 (Lattices of continuous, differentiable or analytic functions), 46B20, 26A42. arXiv math.FA, math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For real a &lt; b, C\[a,b\] is the space of continuous real functions on \[a,b\], with ‖x‖₁ = ∫ₐᵇ \|x(t)\| dt.
 
@@ -52,7 +52,7 @@
 
 **Remember:** The graph norm of a linear map T between normed spaces X and Y is ‖x‖ + ‖Tx‖ on X, matching the norm of (x,Tx) in X × Y.
 
-*True by definition.* MSC 46A30 (Open mapping and closed graph theorems; completeness (including B-, B<sub>r</sub>-completeness)), 47A05. arXiv math.FA. Level 2: later undergraduate.
+*True by definition.* MSC 46A30 (Open mapping and closed graph theorems; completeness (including B-, B<sub>r</sub>-completeness)), 47A05. arXiv math.FA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The graph norm of a linear map T from a normed space X to a normed space Y is ‖x‖ + ‖Tx‖ on X. It is the norm of the pair (x,Tx) in X × Y.
 
@@ -68,7 +68,7 @@
 
 **Remember:** The dual unit ball of a normed space is the set of linear scalar-valued maps f satisfying \|f(y)\| ≤ ‖y‖ for every vector y.
 
-*Makes the theorem clean to state or prove.* MSC 46B10 (Duality and reflexivity in normed linear and Banach spaces). arXiv math.FA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 46B10 (Duality and reflexivity in normed linear and Banach spaces). arXiv math.FA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The dual unit ball of a normed space is the set of linear scalar-valued maps f with \|f(y)\| ≤ ‖y‖ for every vector y. These are the tests that never report more than the norm, and such maps are automatically bounded.
 
@@ -84,7 +84,7 @@
 
 **Remember:** The annihilator of M is the bounded functionals vanishing on M, and the quotient norm of x + M is inf ‖x + m‖ over m ∈ M.
 
-*Makes the theorem clean to state or prove.* MSC 46B10 (Duality and reflexivity in normed linear and Banach spaces). arXiv math.FA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 46B10 (Duality and reflexivity in normed linear and Banach spaces). arXiv math.FA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The annihilator of a subspace M of a normed space X is the set of bounded functionals on X that vanish on M. The quotient norm of a coset x + M is the infimum of ‖x + m‖ over m in M.
 
@@ -100,7 +100,7 @@
 
 **Remember:** The operator norm of a bounded linear map T is the supremum of ‖Tx‖ over the unit ball ‖x‖ ≤ 1.
 
-*Makes the theorem clean to state or prove.* MSC 46B28 (Spaces of operators; tensor products; approximation properties), 47A05. arXiv math.FA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 46B28 (Spaces of operators; tensor products; approximation properties), 47A05. arXiv math.FA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The operator norm of a bounded linear map T is the supremum of ‖Tx‖ over ‖x‖ ≤ 1. So it gives one error bound for the whole unit ball at once.
 
@@ -116,7 +116,7 @@
 
 **Remember:** The quotient seminorm of x + M is the distance from x to the subspace M, vanishing exactly on the closure of M.
 
-*Rules out counterexamples.* MSC 46B99 (Normed linear spaces and Banach spaces; Banach lattices). arXiv math.FA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 46B99 (Normed linear spaces and Banach spaces; Banach lattices). arXiv math.FA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The quotient seminorm of a coset x + M is the distance from x to the subspace M. It is zero exactly when x lies in the closure of M.
 
@@ -132,7 +132,7 @@
 
 **Remember:** A Banach space is a normed space where every Cauchy sequence converges, and pointwise bounded operators have bounded values at each fixed vector.
 
-*Rules out counterexamples.* MSC 46B99 (Normed linear spaces and Banach spaces; Banach lattices). arXiv math.FA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 46B99 (Normed linear spaces and Banach spaces; Banach lattices). arXiv math.FA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Banach space is a normed space in which every Cauchy sequence converges, so the Baire category theorem applies to it. A family of operators is pointwise bounded when its values at each fixed vector form a bounded set.
 
@@ -150,7 +150,7 @@
 
 **Remember:** For a closed subspace M, the quotient norm of a coset x + M is the infimum of the norms of its vectors.
 
-*True by definition.* MSC 46B99 (Normed linear spaces and Banach spaces; Banach lattices). arXiv math.FA. Level 2: later undergraduate.
+*True by definition.* MSC 46B99 (Normed linear spaces and Banach spaces; Banach lattices). arXiv math.FA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The quotient norm of a coset x + M, for a closed subspace M, is the infimum of the norms of its vectors. So a coset has norm below r exactly when some vector in it has norm below r (our own).
 
@@ -166,7 +166,7 @@
 
 **Remember:** For a closed subspace M, the quotient norm of x + M is the infimum of representative norms, so cosets of norm under r have vectors of norm under r.
 
-*Makes the theorem clean to state or prove.* MSC 46B99 (Normed linear spaces and Banach spaces; Banach lattices). arXiv math.FA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 46B99 (Normed linear spaces and Banach spaces; Banach lattices). arXiv math.FA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The quotient norm of a coset x + M, for a closed subspace M, is the infimum of the norms of its representatives. So every coset of norm below r has a representative of norm below r.
 
@@ -182,7 +182,7 @@
 
 **Remember:** An orthonormal basis is a set of mutually perpendicular unit vectors whose finite linear combinations are dense.
 
-*Makes the theorem clean to state or prove.* MSC 46C05 (Hilbert and pre-Hilbert spaces: geometry and topology (including spaces with semidefinite inner product)). arXiv math.FA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 46C05 (Hilbert and pre-Hilbert spaces: geometry and topology (including spaces with semidefinite inner product)). arXiv math.FA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An orthonormal basis is a set of mutually perpendicular unit vectors whose finite linear combinations are dense, so they approximate every vector as closely as we like.
 
@@ -198,7 +198,7 @@
 
 **Remember:** An orthonormal basis consists of mutually perpendicular unit vectors whose finite linear combinations are dense.
 
-*Makes the theorem clean to state or prove.* MSC 46C05 (Hilbert and pre-Hilbert spaces: geometry and topology (including spaces with semidefinite inner product)). arXiv math.FA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 46C05 (Hilbert and pre-Hilbert spaces: geometry and topology (including spaces with semidefinite inner product)). arXiv math.FA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An orthonormal basis is a set of mutually perpendicular unit vectors whose finite linear combinations are dense.
 
@@ -214,7 +214,7 @@
 
 **Remember:** A sequence converges weakly to x when its inner products with every fixed vector y converge to ⟨x, y⟩.
 
-*Makes the theorem clean to state or prove.* MSC 46C05 (Hilbert and pre-Hilbert spaces: geometry and topology (including spaces with semidefinite inner product)). arXiv math.FA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 46C05 (Hilbert and pre-Hilbert spaces: geometry and topology (including spaces with semidefinite inner product)). arXiv math.FA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A sequence converges weakly to x when, for each fixed test vector y, its inner products with y converge to ⟨x, y⟩. So it asks only that some sequences of numbers converge, and bounded sequences of numbers have convergent subsequences.
 
@@ -230,7 +230,7 @@
 
 **Remember:** The orthogonal projection of x onto a finite-dimensional subspace is the point p in it making x − p perpendicular to that subspace.
 
-*True by definition.* MSC 46C05 (Hilbert and pre-Hilbert spaces: geometry and topology (including spaces with semidefinite inner product)). arXiv math.FA. Level 2: later undergraduate.
+*True by definition.* MSC 46C05 (Hilbert and pre-Hilbert spaces: geometry and topology (including spaces with semidefinite inner product)). arXiv math.FA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The orthogonal projection of x onto a finite-dimensional subspace is the point p in it for which x − p is perpendicular to the subspace. For orthonormal vectors e₁, …, eₙ spanning it, p = ∑ ⟨x, eᵢ⟩eᵢ.
 
@@ -246,7 +246,7 @@
 
 **Remember:** On locally compact Hausdorff X, continuous f vanishes at infinity when {\|f\| ≥ ε} is compact for ε &gt; 0, and p's neighbourhoods in X ∪ {p} are p plus compact-set complements.
 
-*True by definition. Confidence: medium.* MSC 46E05 (Lattices of continuous, differentiable or analytic functions), 54D35. arXiv math.GN, math.FA. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 46E05 (Lattices of continuous, differentiable or analytic functions), 54D35. arXiv math.GN, math.FA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A continuous scalar function f on a locally compact Hausdorff space X vanishes at infinity if, for every ε &gt; 0, the set where \|f\| ≥ ε is compact. The one-point compactification X ∪ {p} adds a point p, and each open neighbourhood of p is p together with the complement in X of a compact set.
 
@@ -265,7 +265,7 @@
 
 **Remember:** The C¹ norm of a continuously differentiable function f on \[0, 1\] is sup\|f\| + sup\|f′\|, requiring both f and f′ to converge uniformly.
 
-*Rules out counterexamples.* MSC 46E15 (Banach spaces of continuous, differentiable or analytic functions). arXiv math.FA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 46E15 (Banach spaces of continuous, differentiable or analytic functions). arXiv math.FA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The C¹ norm of a continuously differentiable function f on \[0,1\] is sup\|f\| + sup\|f′\|. So a sequence converges in this norm exactly when both the functions and their derivatives converge uniformly.
 
@@ -281,7 +281,7 @@
 
 **Remember:** A set A of functions separates points when for any distinct x and y, some function p in A satisfies p(x) ≠ p(y).
 
-*Makes the theorem clean to state or prove.* MSC 46E25 (Rings and algebras of continuous, differentiable or analytic functions), 41A65. arXiv math.FA, math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 46E25 (Rings and algebras of continuous, differentiable or analytic functions), 41A65. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A set A of functions on X separates points when, for any two different points x and y of X, some function p in A has p(x) ≠ p(y).
 
@@ -299,7 +299,7 @@
 
 **Remember:** For 1 ≤ p &lt; ∞, Lᵖ is the completion under (∫\|f\|ᵖ)¹ᐟᵖ of simple functions vanishing outside finite-measure sets, modulo equality almost everywhere.
 
-*True by definition.* MSC 46E30 (Spaces of measurable functions (L<sup>p-spaces</sup>, Orlicz spaces, Köthe function spaces, Lorentz spaces, rearrangement invariant spaces, ideal spaces, etc.)), 28A25. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 46E30 (Spaces of measurable functions (L<sup>p-spaces</sup>, Orlicz spaces, Köthe function spaces, Lorentz spaces, rearrangement invariant spaces, ideal spaces, etc.)), 28A25. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For 1 ≤ p &lt; ∞, take the simple functions that vanish outside a set of finite measure, with norm (∫\|f\|ᵖ)¹ᐟᵖ, identifying functions equal almost everywhere. Lᵖ is the completion of this normed space, so every Cauchy sequence has a limit by construction (our own).
 
@@ -315,7 +315,7 @@
 
 **Remember:** Assign degree a to M(a) = L¹⁄ᵃ for real a &gt; 0 and degree 0 to M(0) = L∞, so each space Lᵖ gets reciprocal degree 1/p.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46E30 (Spaces of measurable functions (L<sup>p-spaces</sup>, Orlicz spaces, Köthe function spaces, Lorentz spaces, rearrangement invariant spaces, ideal spaces, etc.)), 26D15. arXiv math.FA, math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46E30 (Spaces of measurable functions (L<sup>p-spaces</sup>, Orlicz spaces, Köthe function spaces, Lorentz spaces, rearrangement invariant spaces, ideal spaces, etc.)), 26D15. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** On a fixed measure space, give the space M(a) = L¹⁄ᵃ degree a for each real a &gt; 0, and give M(0) = L∞ degree 0. So the degree of Lᵖ is the reciprocal exponent 1/p.
 
@@ -331,7 +331,7 @@
 
 **Remember:** For 1 ≤ p &lt; ∞, Lᵖ(S, μ) holds measurable functions with finite ∫\|f\|ᵖ dμ, identifying functions that agree almost everywhere.
 
-*Makes the theorem clean to state or prove.* MSC 46E30 (Spaces of measurable functions (L<sup>p-spaces</sup>, Orlicz spaces, Köthe function spaces, Lorentz spaces, rearrangement invariant spaces, ideal spaces, etc.)). arXiv math.FA, math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 46E30 (Spaces of measurable functions (L<sup>p-spaces</sup>, Orlicz spaces, Köthe function spaces, Lorentz spaces, rearrangement invariant spaces, ideal spaces, etc.)). arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For 1 ≤ p &lt; ∞, Lᵖ(S,μ) consists of measurable functions f with ∫\|f\|ᵖ dμ finite, where two functions count as equal when they agree almost everywhere. This identification makes ∫\|f\|ᵖ = 0 happen only for f = 0.
 
@@ -349,7 +349,7 @@
 
 **Remember:** Functions gₙ converge to f in mean square, or the L² norm, when the integrated squared error ∫\|gₙ − f\|² tends to 0.
 
-*Makes the theorem clean to state or prove.* MSC 46E30 (Spaces of measurable functions (L<sup>p-spaces</sup>, Orlicz spaces, Köthe function spaces, Lorentz spaces, rearrangement invariant spaces, ideal spaces, etc.)), 42A20. arXiv math.FA, math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 46E30 (Spaces of measurable functions (L<sup>p-spaces</sup>, Orlicz spaces, Köthe function spaces, Lorentz spaces, rearrangement invariant spaces, ideal spaces, etc.)), 42A20. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A sequence of functions gₙ converges to f in mean square, or in the L² norm, when the integral of the squared error ∫\|gₙ − f\|² tends to 0. This norm comes from an inner product, so projections and Pythagoras apply.
 
@@ -367,7 +367,7 @@
 
 **Remember:** L² is the Lebesgue-measurable functions with finite Lebesgue integral ∫\|f\|², identified almost everywhere, with inner product ⟨f, g⟩ = ∫ f̄g.
 
-*Makes the theorem clean to state or prove.* MSC 46E30 (Spaces of measurable functions (L<sup>p-spaces</sup>, Orlicz spaces, Köthe function spaces, Lorentz spaces, rearrangement invariant spaces, ideal spaces, etc.)), 46C05. arXiv math.FA, math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 46E30 (Spaces of measurable functions (L<sup>p-spaces</sup>, Orlicz spaces, Köthe function spaces, Lorentz spaces, rearrangement invariant spaces, ideal spaces, etc.)), 46C05. arXiv math.FA, math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** L² consists of the Lebesgue-measurable functions f with Lebesgue integral ∫\|f\|² finite, identified when they agree almost everywhere, with inner product ⟨f,g⟩ = ∫ f̄g. Using the Lebesgue integral admits limit functions that are not Riemann integrable.
 
@@ -383,7 +383,7 @@
 
 **Remember:** A locally integrable f defines the distribution T(φ) = ∫ fφ on smooth compactly supported test functions, with derivative T′(φ) = −T(φ′).
 
-*True by definition.* MSC 46F10 (Operations with distributions and generalized functions), 01A60. arXiv math.FA, math.HO. Level 2: later undergraduate.
+*True by definition.* MSC 46F10 (Operations with distributions and generalized functions), 01A60. arXiv math.FA, math.HO. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A locally integrable function f defines a distribution T(φ) = ∫ fφ on smooth compactly supported test functions φ. Its derivative moves the derivative onto the test function: T′(φ) = −T(φ′).
 
@@ -401,7 +401,7 @@
 
 **Remember:** A locally convex space is a topological vector space whose topology comes from seminorms, or a base of convex neighbourhoods of zero.
 
-*Rules out counterexamples. Confidence: medium.* MSC 46A03 (General theory of locally convex spaces), 46A22. arXiv math.FA. Level 3: graduate.
+*Rules out counterexamples. Confidence: medium.* MSC 46A03 (General theory of locally convex spaces), 46A22. arXiv math.FA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A locally convex space is a topological vector space whose topology comes from a family of seminorms. Equivalently, it has a base of convex neighbourhoods of zero.
 
@@ -419,7 +419,7 @@
 
 **Remember:** A barrel is a closed, convex, balanced, absorbing set, and a locally convex space is barrelled when every barrel is a neighbourhood of zero.
 
-*True by definition.* MSC 46A08 (Barrelled spaces, bornological spaces). arXiv math.FA. Level 3: graduate.
+*True by definition.* MSC 46A08 (Barrelled spaces, bornological spaces). arXiv math.FA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A barrel is a closed convex set B that is balanced (tB ⊆ B for \|t\| ≤ 1) and absorbing (every vector lies in some multiple of B). A locally convex space is barrelled when every barrel is a neighbourhood of zero.
 
@@ -437,7 +437,7 @@
 
 **Remember:** A locally convex space is bornological when every convex balanced set absorbing all bounded sets is a neighbourhood of zero.
 
-*True by definition.* MSC 46A08 (Barrelled spaces, bornological spaces). arXiv math.FA. Level 3: graduate.
+*True by definition.* MSC 46A08 (Barrelled spaces, bornological spaces). arXiv math.FA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A set is bounded when every neighbourhood of zero absorbs it after scaling. A locally convex space is bornological when every convex balanced set that absorbs all bounded sets is a neighbourhood of zero.
 
@@ -453,7 +453,7 @@
 
 **Remember:** A locally convex space is nuclear when each continuous seminorm p has a continuous seminorm q ≥ p with nuclear map X<sub>q</sub> → X<sub>p</sub>, a sum of rank-one maps with summable norms.
 
-*Makes the theorem clean to state or prove.* MSC 46A11 (Spaces determined by compactness or summability properties (nuclear spaces, Schwartz spaces, Montel spaces, etc.)), 46A32, 46F05. arXiv math.FA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 46A11 (Spaces determined by compactness or summability properties (nuclear spaces, Schwartz spaces, Montel spaces, etc.)), 46A32, 46F05. arXiv math.FA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A locally convex space X is nuclear if each continuous seminorm p has a continuous seminorm q ≥ p with nuclear natural map X<sub>q</sub> → X<sub>p</sub>. Here X<sub>p</sub> is the completion of X modulo the vectors where p vanishes. A nuclear map is a sum of rank-one maps whose norms have finite sum.
 
@@ -471,7 +471,7 @@
 
 **Remember:** The inductive limit topology on all polynomials 𝒫 is the finest topology making each inclusion of degree-≤n polynomials 𝒫ₙ continuous.
 
-*True by definition. Confidence: medium.* MSC 46A13 (Spaces defined by inductive or projective limits (LB, LF, etc.)), 33C45. arXiv math.CA, math.FA. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 46A13 (Spaces defined by inductive or projective limits (LB, LF, etc.)), 33C45. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** Let 𝒫ₙ be the space of polynomials of degree at most n, with its usual finite-dimensional topology. The inductive limit topology on the space 𝒫 of all polynomials is the finest topology in which each inclusion of 𝒫ₙ is continuous. So a linear functional on 𝒫 is continuous exactly when it is continuous on every 𝒫ₙ.
 
@@ -489,7 +489,7 @@
 
 **Remember:** For 0 &lt; p &lt; 1, Lᵖ\[0, 1\] consists of measurable functions with finite ∫\|f\|ᵖ modulo equality almost everywhere, under metric d(f, g) = ∫\|f − g\|ᵖ.
 
-*Makes the theorem clean to state or prove.* MSC 46A16 (Not locally convex spaces (metrizable topological linear spaces, locally bounded spaces, quasi-Banach spaces, etc.)), 46E30. arXiv math.FA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 46A16 (Not locally convex spaces (metrizable topological linear spaces, locally bounded spaces, quasi-Banach spaces, etc.)), 46E30. arXiv math.FA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let 0 &lt; p &lt; 1. The space Lᵖ\[0, 1\] is the set of measurable functions f on \[0, 1\] with ∫\|f\|ᵖ finite, where functions that agree almost everywhere count as equal. The expression (∫\|f\|ᵖ)<sup>1/p</sup> is not a norm: for the indicator functions f of \[0, ½\] and g of \[½, 1\] it is 1 for f + g but 2<sup>−1/p</sup> for each of f and g, and 2·2<sup>−1/p</sup> &lt; 1. Instead one uses the distance d(f, g) = ∫\|f − g\|ᵖ, without the root. It obeys the triangle inequality because (a + b)ᵖ ≤ aᵖ + bᵖ for a, b ≥ 0, and it makes Lᵖ\[0, 1\] a complete metric space in which addition and scalar multiplication are continuous.
 
@@ -507,7 +507,7 @@
 
 **Remember:** The weak-\* topology on X′ has the fewest open sets making every evaluation map f ↦ f(x) for x ∈ X continuous.
 
-*Makes the theorem clean to state or prove.* MSC 46A20 (Duality theory for topological vector spaces), 46A50. arXiv math.FA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 46A20 (Duality theory for topological vector spaces), 46A50. arXiv math.FA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The weak-\* topology on the dual X′ of a normed space X is the topology with the fewest open sets in which each evaluation f ↦ f(x), for x in X, is continuous. So functionals converge exactly when they converge at each vector, as in a product of copies of the scalars.
 
@@ -525,7 +525,7 @@
 
 **Remember:** For an open convex set C containing 0, the Minkowski gauge is p(x) = inf{t &gt; 0 : x ∈ tC}, a sublinear function with C = {p &lt; 1}.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46A22 (Theorems of Hahn-Banach type; extension and lifting of functionals and operators), 46A55. arXiv math.FA. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46A22 (Theorems of Hahn-Banach type; extension and lifting of functionals and operators), 46A55. arXiv math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For an open convex set C containing 0 in a real normed space, the Minkowski gauge p(x) is the infimum of the t &gt; 0 with x in tC. It is sublinear, meaning p(x + y) ≤ p(x) + p(y) and p(sx) = sp(x) for s ≥ 0, and C is exactly the set where p &lt; 1.
 
@@ -541,7 +541,7 @@
 
 **Remember:** A Banach space is a normed space where every Cauchy sequence converges, and an open map sends open sets to open sets.
 
-*Rules out counterexamples.* MSC 46A30 (Open mapping and closed graph theorems; completeness (including B-, B<sub>r</sub>-completeness)), 47B01. arXiv math.FA. Level 3: graduate.
+*Rules out counterexamples.* MSC 46A30 (Open mapping and closed graph theorems; completeness (including B-, B<sub>r</sub>-completeness)), 47B01. arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Banach space is a normed space that is complete: every Cauchy sequence converges, so every series whose terms have summable norms has a sum. An open map sends open sets to open sets.
 
@@ -557,7 +557,7 @@
 
 **Remember:** A topological vector space is locally convex when every zero-neighbourhood contains a convex one; an extreme point of convex K lies strictly between no two other points of K.
 
-*Rules out counterexamples.* MSC 46A55 (Convex sets in topological linear spaces; Choquet theory), 46A03. arXiv math.FA. Level 3: graduate.
+*Rules out counterexamples.* MSC 46A55 (Convex sets in topological linear spaces; Choquet theory), 46A03. arXiv math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A topological vector space is locally convex when every neighbourhood of zero contains a convex neighbourhood of zero. An extreme point of a convex set K is a point of K that is not strictly between two other points of K.
 
@@ -576,7 +576,7 @@
 
 **Remember:** A surjective isometry maps onto the target while preserving all distances, and an affine map preserves every weighted average of two points.
 
-*Rules out counterexamples.* MSC 46B04 (Isometric theory of Banach spaces). arXiv math.FA. Level 3: graduate.
+*Rules out counterexamples.* MSC 46B04 (Isometric theory of Banach spaces). arXiv math.FA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A surjective isometry is a map onto the target that keeps all distances, so its inverse is an isometry too. An affine map keeps every weighted average of two points.
 
@@ -594,7 +594,7 @@
 
 **Remember:** In the category Ban, the morphisms between Banach spaces are short linear maps, meaning linear maps with operator norm ‖f‖ ≤ 1.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46B04 (Isometric theory of Banach spaces), 18D15. arXiv math.FA, math.CT. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46B04 (Isometric theory of Banach spaces), 18D15. arXiv math.FA, math.CT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** In the category Ban, the morphisms between Banach spaces are the short linear maps, those with operator norm ‖f‖ ≤ 1, which never stretch a vector.
 
@@ -610,7 +610,7 @@
 
 **Remember:** A Banach space X is reflexive when the canonical map sending x to evaluation at x on X′ is onto the bidual, not just some isomorphism.
 
-*Rules out counterexamples.* MSC 46B10 (Duality and reflexivity in normed linear and Banach spaces), 46B50. arXiv math.FA. Level 3: graduate.
+*Rules out counterexamples.* MSC 46B10 (Duality and reflexivity in normed linear and Banach spaces), 46B50. arXiv math.FA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The canonical map sends each x in a Banach space X to the functional 'evaluate at x' on the dual. X is reflexive when this particular map into the bidual is onto, and another isomorphism of X with its bidual does not count.
 
@@ -628,7 +628,7 @@
 
 **Remember:** In a Banach space where Cauchy sequences converge, a Schauder basis is a sequence (eₙ) giving every vector a unique norm-convergent sum ∑ aₙeₙ.
 
-*Rules out counterexamples.* MSC 46B15 (Summability and bases; functional analytic aspects of frames in Banach and Hilbert spaces). arXiv math.FA. Level 3: graduate.
+*Rules out counterexamples.* MSC 46B15 (Summability and bases; functional analytic aspects of frames in Banach and Hilbert spaces). arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Banach space is a normed space where every Cauchy sequence converges. A Schauder basis is a sequence (eₙ) in it such that each vector x equals ∑ aₙeₙ in norm for exactly one scalar sequence (aₙ).
 
@@ -644,7 +644,7 @@
 
 **Remember:** A Riesz basis of a Hilbert space is a sequence (vₙ) with dense span satisfying A‖c‖₂ ≤ ‖∑ cₙvₙ‖ ≤ B‖c‖₂ for fixed constants A, B &gt; 0.
 
-*Rules out counterexamples.* MSC 46B15 (Summability and bases; functional analytic aspects of frames in Banach and Hilbert spaces). arXiv math.FA. Level 3: graduate.
+*Rules out counterexamples.* MSC 46B15 (Summability and bases; functional analytic aspects of frames in Banach and Hilbert spaces). arXiv math.FA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Riesz basis of a Hilbert space is a sequence (vₙ) with dense span whose finite sums satisfy A‖c‖₂ ≤ ‖∑ cₙvₙ‖ ≤ B‖c‖₂ for fixed constants A, B &gt; 0. So building a vector from coefficients, and reading them back, change sizes by bounded factors.
 
@@ -660,7 +660,7 @@
 
 **Remember:** A series in a normed space converges unconditionally when every reordering of its terms converges to the same sum.
 
-*Makes the theorem clean to state or prove.* MSC 46B15 (Summability and bases; functional analytic aspects of frames in Banach and Hilbert spaces), 40A05. arXiv math.FA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 46B15 (Summability and bases; functional analytic aspects of frames in Banach and Hilbert spaces), 40A05. arXiv math.FA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A series in a normed space converges unconditionally when every reordering of its terms converges, all to the same sum.
 
@@ -678,7 +678,7 @@
 
 **Remember:** A Banach space is a normed space where every Cauchy sequence converges, and ∑ aₙ converges absolutely when ∑ ‖aₙ‖ converges.
 
-*True by definition. Confidence: medium.* MSC 46B20 (Geometry and structure of normed linear spaces), 46B15. arXiv math.FA. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 46B20 (Geometry and structure of normed linear spaces), 46B15. arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Banach space is a normed space in which every Cauchy sequence converges. A series ∑ aₙ converges absolutely when the number series ∑ ‖aₙ‖ converges, and this makes its partial sums Cauchy.
 
@@ -697,7 +697,7 @@
 
 **Remember:** A normed space is strictly convex if distinct unit vectors give ‖x + y‖ &lt; 2, and a Hahn–Banach extension extends f keeping its norm.
 
-*Rules out counterexamples.* MSC 46B20 (Geometry and structure of normed linear spaces), 46A22. arXiv math.FA. Level 3: graduate.
+*Rules out counterexamples.* MSC 46B20 (Geometry and structure of normed linear spaces), 46A22. arXiv math.FA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A normed space is strictly convex when its unit sphere contains no line segment, that is, ‖x + y‖ &lt; 2 for any two different unit vectors x and y. A Hahn–Banach extension of a functional f on a subspace is a functional on the whole space that agrees with f and has the same norm.
 
@@ -715,7 +715,7 @@
 
 **Remember:** The ℓ¹ direct sum of Banach spaces Xᵢ consists of families (xᵢ) with xᵢ ∈ Xᵢ normed by the finite sum ∑ᵢ ‖xᵢ‖.
 
-*True by definition.* MSC 46B20 (Geometry and structure of normed linear spaces). arXiv math.FA. Level 3: graduate.
+*True by definition.* MSC 46B20 (Geometry and structure of normed linear spaces). arXiv math.FA. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The ℓ¹ direct sum of Banach spaces Xᵢ consists of the families (xᵢ), with xᵢ in Xᵢ, whose norms have finite sum ∑ᵢ ‖xᵢ‖. That sum is the norm of the family.
 
@@ -731,7 +731,7 @@
 
 **Remember:** A Banach space is uniformly convex if each ε &gt; 0 has a δ &gt; 0 so unit vectors at least ε apart have midpoint norm at most 1 − δ.
 
-*Makes the theorem clean to state or prove.* MSC 46B20 (Geometry and structure of normed linear spaces). arXiv math.FA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 46B20 (Geometry and structure of normed linear spaces). arXiv math.FA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Banach space is uniformly convex if, for each ε &gt; 0, some δ &gt; 0 makes the midpoint of any two unit vectors at least ε apart have norm at most 1 − δ. So two far-apart points of nearly equal length have a markedly shorter midpoint.
 
@@ -749,7 +749,7 @@
 
 **Remember:** A Banach space is uniformly convex if each ε &gt; 0 fixes δ &gt; 0 so unit vectors at least ε apart have midpoint norm at most 1 − δ.
 
-*Makes the theorem clean to state or prove.* MSC 46B20 (Geometry and structure of normed linear spaces). arXiv math.FA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 46B20 (Geometry and structure of normed linear spaces). arXiv math.FA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Banach space is uniformly convex if, for each ε &gt; 0, some δ &gt; 0 makes the midpoint of any two unit vectors at least ε apart have norm at most 1 − δ. So far-apart unit vectors have midpoints well inside the ball, at a depth that depends only on how far apart they are.
 
@@ -768,7 +768,7 @@
 
 **Remember:** A Banach space is uniformly convex if each ε &gt; 0 gives δ &gt; 0 with midpoint norm ≤ 1 − δ for unit vectors ≥ ε apart.
 
-*Makes the theorem clean to state or prove.* MSC 46B20 (Geometry and structure of normed linear spaces). arXiv math.FA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 46B20 (Geometry and structure of normed linear spaces). arXiv math.FA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Banach space is uniformly convex if, for each ε &gt; 0, some δ &gt; 0 makes the midpoint of any two unit vectors at least ε apart have norm at most 1 − δ. Equivalently, unit vectors whose midpoints have norms tending to 1 must get close to each other.
 
@@ -786,7 +786,7 @@
 
 **Remember:** A Banach space has the approximation property when bounded finite-rank operators approximate the identity uniformly on every compact set.
 
-*True by definition.* MSC 46B28 (Spaces of operators; tensor products; approximation properties), 47B07. arXiv math.FA. Level 3: graduate.
+*True by definition.* MSC 46B28 (Spaces of operators; tensor products; approximation properties), 47B07. arXiv math.FA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Banach space X has the approximation property if finite-rank maps approximate its identity uniformly on compact sets. That is, for every compact K ⊆ X and ε &gt; 0, some bounded finite-rank T has ‖Tx − x‖ &lt; ε on K.
 
@@ -805,7 +805,7 @@
 
 **Remember:** The injective tensor product completes V ⊗ W under the injective norm sup \|(λ ⊗ μ)(t)\| over functionals λ on V and μ on W of norm ≤ 1.
 
-*True by definition. Confidence: medium.* MSC 46B28 (Spaces of operators; tensor products; approximation properties), 46A22. arXiv math.FA. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 46B28 (Spaces of operators; tensor products; approximation properties), 46A22. arXiv math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let λ and μ range over linear functionals of norm at most one on Banach spaces V and W respectively. The injective norm of a tensor t in V ⊗ W is the supremum of \|(λ ⊗ μ)(t)\|. The injective tensor product is the completion of V ⊗ W in this norm.
 
@@ -821,7 +821,7 @@
 
 **Remember:** The projective tensor product V ⊗̂ W completes V ⊗ W under the projective norm inf ∑ᵢ ‖vᵢ‖‖wᵢ‖ over decompositions t = ∑ᵢ vᵢ ⊗ wᵢ.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46B28 (Spaces of operators; tensor products; approximation properties), 46M05, 18D15. arXiv math.FA, math.CT. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46B28 (Spaces of operators; tensor products; approximation properties), 46M05, 18D15. arXiv math.FA, math.CT. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The projective norm of a tensor t is the infimum of ∑ᵢ ‖vᵢ‖‖wᵢ‖ over all ways to write t = ∑ᵢ vᵢ ⊗ wᵢ. The projective tensor product V ⊗̂ W of Banach spaces V and W is the completion of V ⊗ W in this norm.
 
@@ -839,7 +839,7 @@
 
 **Remember:** A family in L¹ is uniformly integrable if each ε &gt; 0 has δ &gt; 0 keeping ∫<sub>E</sub> \|u\| &lt; ε for E of measure &lt; δ, and tight if one finite-measure set keeps all but ε of each ∫\|u\|.
 
-*Rules out counterexamples.* MSC 46B50 (Compactness in Banach (or normed) spaces), 46E30. arXiv math.FA. Level 3: graduate.
+*Rules out counterexamples.* MSC 46B50 (Compactness in Banach (or normed) spaces), 46E30. arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A family F in L¹ is uniformly integrable if, for each ε &gt; 0, some δ &gt; 0 makes ∫<sub>E</sub> \|u\| &lt; ε for every u in F and every set E of measure below δ, so no mass piles up on small sets. It is tight if, for each ε &gt; 0, one set of finite measure carries all but ε of the integral of every \|u\|, so no mass escapes to infinity.
 
@@ -857,7 +857,7 @@
 
 **Remember:** T has weak type (p,p) for 1 ≤ p &lt; ∞ if one C gives μ{\|Tf\| &gt; λ} ≤ (C‖f‖ₚ/λ)ᵖ for all f ∈ Lᵖ and λ &gt; 0, and means L∞-boundedness when p = ∞.
 
-*Makes the theorem clean to state or prove.* MSC 46B70 (Interpolation between normed linear spaces), 42B25. arXiv math.FA, math.CA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 46B70 (Interpolation between normed linear spaces), 42B25. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An operator T has weak type (p,p), for finite p ≥ 1, if one constant C gives μ{\|Tf\| &gt; λ} ≤ (C‖f‖ₚ/λ)ᵖ for every f in Lᵖ and every λ &gt; 0. This bounds only the size of each level set of Tf, so it can hold where an Lᵖ norm bound fails. At p = ∞, weak type means boundedness on L∞.
 
@@ -875,7 +875,7 @@
 
 **Remember:** A Hilbert space is an inner product space that is complete, meaning every Cauchy sequence in the inner product distance converges in the space.
 
-*Rules out counterexamples.* MSC 46C05 (Hilbert and pre-Hilbert spaces: geometry and topology (including spaces with semidefinite inner product)). arXiv math.FA. Level 3: graduate.
+*Rules out counterexamples.* MSC 46C05 (Hilbert and pre-Hilbert spaces: geometry and topology (including spaces with semidefinite inner product)). arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Hilbert space is an inner product space that is complete: every Cauchy sequence for the inner product distance converges to a point of the space. So the limits of minimizing sequences stay in the space.
 
@@ -891,7 +891,7 @@
 
 **Remember:** In a real Hilbert space, (xₙ) is an Opial sequence for nonempty C if ‖xₙ − c‖ converges for every c ∈ C, and a weak cluster point is a subsequence's weak limit.
 
-*Makes the theorem clean to state or prove.* MSC 46C05 (Hilbert and pre-Hilbert spaces: geometry and topology (including spaces with semidefinite inner product)), 46B10. arXiv math.OC, math.FA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 46C05 (Hilbert and pre-Hilbert spaces: geometry and topology (including spaces with semidefinite inner product)), 46B10. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A sequence (xₙ) in a real Hilbert space is an Opial sequence for a nonempty set C if ‖xₙ − c‖ converges for each point c of C. A weak cluster point is the weak limit of a subsequence.
 
@@ -910,7 +910,7 @@
 
 **Remember:** K on A is positive definite if finite (K(xᵢ, xⱼ)) are positive semidefinite, and is a reproducing kernel of a function Hilbert space H if K(·, x) ∈ H gives f(x) = ⟨f, K(·, x)⟩.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46E22 (Hilbert spaces with reproducing kernels (= (proper) functional Hilbert spaces, including de Branges-Rovnyak and other structured spaces)). arXiv math.FA. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46E22 (Hilbert spaces with reproducing kernels (= (proper) functional Hilbert spaces, including de Branges-Rovnyak and other structured spaces)). arXiv math.FA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A kernel K on a set A is positive definite if every matrix (K(xᵢ, xⱼ)) from finitely many points is positive semidefinite. A Hilbert space H of functions on A has reproducing kernel K if each function Kₓ = K(·, x) lies in H and reproduces values. That is, f(x) = ⟨f, Kₓ⟩ for every f in H and x in A.
 
@@ -929,7 +929,7 @@
 
 **Remember:** A reproducing kernel Hilbert space is a Hilbert space of functions on X where every point evaluation f ↦ f(x) is a continuous linear functional.
 
-*True by definition.* MSC 46E22 (Hilbert spaces with reproducing kernels (= (proper) functional Hilbert spaces, including de Branges-Rovnyak and other structured spaces)). arXiv math.FA. Level 3: graduate.
+*True by definition.* MSC 46E22 (Hilbert spaces with reproducing kernels (= (proper) functional Hilbert spaces, including de Branges-Rovnyak and other structured spaces)). arXiv math.FA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A reproducing kernel Hilbert space is a Hilbert space H of functions on a set X in which, for every x in X, evaluation f ↦ f(x) is a continuous linear functional.
 
@@ -947,7 +947,7 @@
 
 **Remember:** For kernel rows kₓ in real L² and L(g)(x) = ⟨g, kₓ⟩, the range norm of an output is the smallest norm of an input g with Lg equal to it.
 
-*True by definition.* MSC 46E22 (Hilbert spaces with reproducing kernels (= (proper) functional Hilbert spaces, including de Branges-Rovnyak and other structured spaces)), 45P05. arXiv math.FA. Level 3: graduate.
+*True by definition.* MSC 46E22 (Hilbert spaces with reproducing kernels (= (proper) functional Hilbert spaces, including de Branges-Rovnyak and other structured spaces)), 45P05. arXiv math.FA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For each point x fix a real square-integrable function kₓ, called a kernel row. The operator L sends a square-integrable input g to the function x ↦ ⟨g, kₓ⟩. The range norm of an output is the smallest norm of an input that L sends to it.
 
@@ -963,7 +963,7 @@
 
 **Remember:** Decreasing rearrangement f\*(t) = inf{a ≥ 0 : μ{\|f\| &gt; a} ≤ t} preserves \|f\|'s superlevel measures, and the Lorentz quasinorm is the L<sup>q</sup>(dt/t) norm of t<sup>(1/p)</sup>f\*(t).
 
-*True by definition.* MSC 46E30 (Spaces of measurable functions (L<sup>p-spaces</sup>, Orlicz spaces, Köthe function spaces, Lorentz spaces, rearrangement invariant spaces, ideal spaces, etc.)), 28A25. arXiv math.FA, math.CA. Level 3: graduate.
+*True by definition.* MSC 46E30 (Spaces of measurable functions (L<sup>p-spaces</sup>, Orlicz spaces, Köthe function spaces, Lorentz spaces, rearrangement invariant spaces, ideal spaces, etc.)), 28A25. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The decreasing rearrangement f\* of f is the right-continuous decreasing function on (0,∞) whose superlevel sets have the same measures as those of \|f\|. Explicitly, f\*(t) = inf{a ≥ 0 : μ{\|f\| &gt; a} ≤ t}, with inf ∅ = ∞. For 0 &lt; p &lt; ∞ and 0 &lt; q ≤ ∞, the Lorentz quasinorm of f is the Lᑫ norm of t¹⁄ᵖf\*(t) for the measure dt/t.
 
@@ -979,7 +979,7 @@
 
 **Remember:** For convex increasing Φ ≥ 0 with Φ(0) = 0 and Φ(t) → ∞, the Orlicz norm is the least λ &gt; 0 with ∫Φ(\|f\|/λ) ≤ 1, and Φ is doubling if Φ(2t) ≤ CΦ(t).
 
-*Rules out counterexamples.* MSC 46E30 (Spaces of measurable functions (L<sup>p-spaces</sup>, Orlicz spaces, Köthe function spaces, Lorentz spaces, rearrangement invariant spaces, ideal spaces, etc.)). arXiv math.FA. Level 3: graduate.
+*Rules out counterexamples.* MSC 46E30 (Spaces of measurable functions (L<sup>p-spaces</sup>, Orlicz spaces, Köthe function spaces, Lorentz spaces, rearrangement invariant spaces, ideal spaces, etc.)). arXiv math.FA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let Φ be finite, convex and increasing on \[0,∞), with Φ(0) = 0 and Φ(t) → ∞. The Orlicz space holds the measurable f with ∫Φ(\|f\|/λ) ≤ 1 for some λ &gt; 0, normed by the least such λ. Φ is doubling if Φ(2t) ≤ CΦ(t) for one constant C and all t ≥ 0.
 
@@ -995,7 +995,7 @@
 
 **Remember:** For Banach embeddings X₀ ⊂ X ⊂ X₁ with X₀ ⊂ X compact, W consists of u ∈ L<sup>p</sup>(0, T; X₀) whose time derivative lies in L<sup>q</sup>(0, T; X₁) with 1 ≤ q ≤ ∞.
 
-*Makes the theorem clean to state or prove.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 46E40, 35K55. arXiv math.AP, math.FA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 46E40, 35K55. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let X₀ ⊂ X ⊂ X₁ be Banach spaces, with X₀ compactly embedded in X and X continuously embedded in X₁. The space W holds the functions u in Lᵖ(0, T; X₀) whose time derivative lies in L<sup>q</sup>(0, T; X₁), where 1 ≤ q ≤ ∞. So W controls the time derivative only in the large space X₁.
 
@@ -1013,7 +1013,7 @@
 
 **Remember:** For 1 ≤ p &lt; ∞ on bounded Lipschitz Ω, W<sup>1,p</sup>(Ω) norms L<sup>p</sup> functions plus their weak derivatives, and a trace is a bounded linear map to L<sup>p</sup>(∂Ω) restricting smooth functions.
 
-*Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA, math.AP. Level 3: graduate.
+*Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For 1 ≤ p &lt; ∞, the Sobolev space W¹,ᵖ(Ω) on a bounded Lipschitz domain Ω holds the Lᵖ functions with first weak derivatives in Lᵖ. Its norm adds the Lᵖ norms of the function and of these derivatives. A trace is a bounded linear map into Lᵖ(∂Ω) that restricts each function smooth up to the boundary.
 
@@ -1029,7 +1029,7 @@
 
 **Remember:** An L<sup>p</sup>(Ω) function is absolutely continuous on lines if a representative is so on almost every axis-parallel segment, matching W<sup>1,p</sup>(Ω) when classical partials are in L<sup>p</sup>.
 
-*True by definition.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 26B30. arXiv math.FA, math.AP. Level 3: graduate.
+*True by definition.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 26B30. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A function u in Lᵖ(Ω) is absolutely continuous on lines if a representative is absolutely continuous on almost every axis-parallel segment in Ω. By Nikodym's characterization, W¹,ᵖ(Ω) holds exactly these u whose classical partial derivatives lie in Lᵖ. The weak and classical partial derivatives then agree almost everywhere.
 
@@ -1045,7 +1045,7 @@
 
 **Remember:** A function u is Campanato of order α ∈ (0, 1) if its mean oscillation, the ball average of \|u − mean<sub>B</sub>(u)\|, is at most K r<sup>α</sup> on every radius-r ball.
 
-*True by definition.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 26A16. arXiv math.FA, math.AP. Level 3: graduate.
+*True by definition.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 26A16. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A function u is Campanato of order α ∈ (0, 1) if its mean oscillation on balls of radius r is at most K rᵅ. The mean oscillation on B is the mean over B of \|u − m(B)\|, where m(B) is the mean of u on B.
 
@@ -1063,7 +1063,7 @@
 
 **Remember:** A domain is a connected open set in ℝⁿ, meaning no two disjoint nonempty open sets cover it, and W<sup>1,p</sup>(Ω) holds L<sup>p</sup> functions with weak gradient in L<sup>p</sup>.
 
-*Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 26D10. arXiv math.FA, math.AP. Level 3: graduate.
+*Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 26D10. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A domain is a connected open subset of ℝⁿ. Connected means that it is not the union of two disjoint nonempty open sets. Here W¹,ᵖ(Ω) holds the Lᵖ functions on Ω whose weak gradient ∇u is in Lᵖ.
 
@@ -1079,7 +1079,7 @@
 
 **Remember:** A locally integrable u on ℝⁿ has bounded mean oscillation if averages of \|u − mean<sub>B</sub>(u)\| over all balls B have a finite supremum, its BMO seminorm.
 
-*Makes the theorem clean to state or prove.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 42B35. arXiv math.FA, math.CA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 42B35. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A locally integrable u on ℝⁿ has bounded mean oscillation if the mean of \|u − m(B)\| over B is bounded over all balls B. Here m(B) is the mean of u over B, and the least bound is the BMO seminorm of u.
 
@@ -1097,7 +1097,7 @@
 
 **Remember:** A domain Ω ⊂ ℝⁿ is a W<sup>1,p</sup> extension domain if a bounded linear map E sends W<sup>1,p</sup>(Ω) into W<sup>1,p</sup>(ℝⁿ) with Eu = u on Ω.
 
-*Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA, math.AP. Level 3: graduate.
+*Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let W¹,ᵖ(Ω) hold the Lᵖ functions on Ω with weak gradient in Lᵖ. A domain Ω ⊂ ℝⁿ is a W¹,ᵖ extension domain if a bounded linear map E sends W¹,ᵖ(Ω) to W¹,ᵖ(ℝⁿ) with Eu = u on Ω.
 
@@ -1115,7 +1115,7 @@
 
 **Remember:** For real s, the circle Sobolev space H<sup>s</sup> holds distributions f with finite ∑ₙ (1 + n²)<sup>s</sup> \|f̂(n)\|², normed by the square root of that sum.
 
-*True by definition. Confidence: medium.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 42A16. arXiv math.AP, math.FA. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 42A16. arXiv math.AP, math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For real s, the circle Sobolev space Hˢ holds the distributions f on the circle with ∑ₙ (1 + n²)ˢ\|f̂(n)\|² finite. Here f̂(n) is the nth Fourier coefficient, and the norm is the square root of that sum.
 
@@ -1131,7 +1131,7 @@
 
 **Remember:** For real s, H<sup>s</sup>(ℝⁿ) holds tempered distributions u whose Fourier transform û satisfies ∫(1 + \|ξ\|²)<sup>s</sup> \|û(ξ)\|² dξ &lt; ∞.
 
-*True by definition. Confidence: medium.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 46F12. arXiv math.AP. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 46F12. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For real s, Hˢ(ℝⁿ) holds the tempered distributions u whose Fourier transform û, multiplied by (1 + \|ξ\|²) to the power s/2, is square-integrable. So u lies in Hˢ exactly when ∫(1 + \|ξ\|²)ˢ\|û(ξ)\|² dξ is finite.
 
@@ -1147,7 +1147,7 @@
 
 **Remember:** For s &gt; 0, H<sup>s</sup>(ℝⁿ) holds f ∈ L² whose Fourier transform f̂ gives (1 + \|ξ\|²)<sup>(s/2)</sup> f̂ in L², normed by the L² norm of that weighted transform.
 
-*True by definition. Confidence: medium.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 42B10. arXiv math.AP. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 42B10. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For s &gt; 0, Hˢ(ℝⁿ) holds the f in L² for which w f̂ is in L², where f̂ is the Fourier transform. Here w(ξ) = (1 + \|ξ\|²) to the power s/2, and the Hˢ norm of f is the L² norm of w f̂.
 
@@ -1163,7 +1163,7 @@
 
 **Remember:** H<sup>r</sup>(ℝⁿ) holds tempered u with (1 + \|ξ\|²)<sup>(r/2)</sup> û ∈ L², and a constant-coefficient order-m operator multiplying û by P(ξ) is elliptic if P's degree-m part has no real zero ξ ≠ 0.
 
-*True by definition. Confidence: medium.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 35B65, 35J30. arXiv math.AP. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 35B65, 35J30. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The space Hʳ(ℝⁿ) holds the tempered distributions u for which (1 + \|ξ\|²) to the power r/2 times û is in L². A constant-coefficient operator P of order m multiplies Fourier transforms by a polynomial P(ξ). It is elliptic if the degree-m part of P(ξ) has no real zero ξ ≠ 0.
 
@@ -1179,7 +1179,7 @@
 
 **Remember:** For s &gt; 0, H<sup>s</sup>(ℝⁿ) holds f ∈ L² with (1 + \|ξ\|²)<sup>(s/2)</sup> f̂ ∈ L², and the trace of a smooth function f is its restriction to the hyperplane xₙ = 0.
 
-*True by definition. Confidence: medium.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 42B10. arXiv math.AP. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 42B10. arXiv math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For s &gt; 0, Hˢ(ℝⁿ) holds the L² functions f for which (1 + \|ξ\|²) to the power s/2 times f̂ is in L². The trace of a smooth f is its restriction to the hyperplane xₙ = 0.
 
@@ -1195,7 +1195,7 @@
 
 **Remember:** H<sup>s</sup>(ℝⁿ) holds u ∈ L² normed by the L² norm of ⟨ξ⟩<sup>s</sup> û(ξ), where û is the Fourier transform and ⟨ξ⟩ = √(1 + \|ξ\|²).
 
-*Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 42B10. arXiv math.FA, math.AP. Level 3: graduate.
+*Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 42B10. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Hˢ(ℝⁿ) holds the L² functions u with ⟨ξ⟩ˢ û(ξ) in L², where û is the Fourier transform and ⟨ξ⟩ = √(1 + \|ξ\|²). The Hˢ norm of u is the L² norm of ⟨ξ⟩ˢ û.
 
@@ -1215,7 +1215,7 @@
 
 **Remember:** For 1 &lt; p &lt; ∞ and Ω ⊂ ℝⁿ, W<sup>1−1/p, p</sup>(∂Ω) holds g ∈ L<sup>p</sup>(∂Ω) with finite Gagliardo integral ∫∫ \|g(x) − g(y)\|<sup>p</sup> / \|x − y\|<sup>(n+p−2)</sup> over ∂Ω × ∂Ω.
 
-*Makes the theorem clean to state or prove.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA, math.AP. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For 1 &lt; p &lt; ∞, the boundary space W¹⁻¹ᐟᵖ,ᵖ(∂Ω) holds the g in Lᵖ(∂Ω) whose Gagliardo double integral is finite. That integral is ∫∫\|g(x) − g(y)\|ᵖ/\|x − y\|ⁿ⁺ᵖ⁻² over ∂Ω × ∂Ω, for Ω in ℝⁿ. It is an Lᵖ form of Hölder continuity of order 1 − 1/p.
 
@@ -1231,7 +1231,7 @@
 
 **Remember:** De Giorgi's perimeter of a measurable set E ⊂ ℝⁿ is the total variation of its indicator, the supremum of ∫<sub>E</sub> div φ over smooth compactly supported φ with \|φ\| ≤ 1.
 
-*Makes the theorem clean to state or prove.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 49Q20, 26B30. arXiv math.FA, math.AP. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 49Q20, 26B30. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** De Giorgi's perimeter of a measurable set E ⊂ ℝⁿ is the total variation of its indicator. It is the supremum of ∫ div φ over E, for smooth compactly supported vector fields φ with \|φ\| ≤ 1.
 
@@ -1249,7 +1249,7 @@
 
 **Remember:** On open Ω, W<sup>1,2</sup>(Ω) holds u ∈ L² with weak derivatives gⱼ ∈ L² giving ∫u∂ⱼφ = −∫gⱼφ for smooth compactly supported φ, and W₀<sup>1,2</sup>(Ω) is the closure of such φ.
 
-*Makes the theorem clean to state or prove.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 35J25, 49J05. arXiv math.FA, math.AP. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 35J25, 49J05. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For open Ω, W¹,²(Ω) holds the u ∈ L² with weak derivatives gⱼ in L², so that ∫u∂ⱼφ = −∫gⱼφ for every test function φ. Here a test function is smooth with compact support, and W₀¹,²(Ω) is the closure of the test functions in W¹,².
 
@@ -1267,7 +1267,7 @@
 
 **Remember:** On open Ω ⊆ ℝⁿ, W₀<sup>1,p</sup>(Ω) is the closure of smooth compactly supported functions in the W<sup>1,p</sup> norm summing the L<sup>p</sup> norms of u and its first weak derivatives.
 
-*True by definition.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA, math.AP. Level 3: graduate.
+*True by definition.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The zero-boundary Sobolev space W₀¹,ᵖ(Ω) of an open Ω ⊆ ℝⁿ is the closure of the smooth functions with compact support in Ω. The closure is taken in the W¹,ᵖ norm, the sum of the Lᵖ norms of a function and its first weak derivatives.
 
@@ -1283,7 +1283,7 @@
 
 **Remember:** The Sobolev space H completes the finite-norm smooth functions under the Lᵖ norm sum of derivatives up to order k.
 
-*True by definition.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA, math.AP. Level 3: graduate.
+*True by definition.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** On an open Ω ⊆ ℝⁿ, the Sobolev norm sums the Lᵖ norms of all derivatives up to order k, for 1 ≤ p &lt; ∞. The space H is the completion of the smooth functions on Ω of finite norm. The space W holds the Lᵖ functions whose weak derivatives up to order k lie in Lᵖ.
 
@@ -1301,7 +1301,7 @@
 
 **Remember:** For convex φ ≥ 0 with φ(0) = 0, the Orlicz space norms measurable u by inf{λ &gt; 0 : ∫φ(\|u\|/λ) ≤ 1}, using exp(\|t\|<sup>(n/(n−1))</sup>) − 1 here.
 
-*Makes the theorem clean to state or prove.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 46E30. arXiv math.FA, math.AP. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 46E30. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Orlicz space of a convex function φ ≥ 0 with φ(0) = 0 holds the measurable u with ∫φ(\|u\|/λ) ≤ 1 for some λ &gt; 0. Its norm is the infimum of such λ. The exponential Orlicz space takes φ(t) = exp(\|t\| to the power n/(n − 1)) − 1.
 
@@ -1319,7 +1319,7 @@
 
 **Remember:** The Bessel potential (I − Δ)<sup>(−s/2)</sup> of order s &gt; 0 on ℝᵈ divides the Fourier transform by (1 + 4π²\|ξ\|²)<sup>(s/2)</sup>.
 
-*True by definition.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 31B15. arXiv math.FA, math.AP. Level 3: graduate.
+*True by definition.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 31B15. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Bessel potential of order s &gt; 0 on ℝᵈ is (I − Δ) to the power −s/2, where Δ is the Laplacian. It acts by dividing the Fourier transform by (1 + 4π²\|ξ\|²) to the power s/2, a power of one fixed weight.
 
@@ -1337,7 +1337,7 @@
 
 **Remember:** On a bounded Lipschitz domain Ω, the quotient norm ‖g‖ of a trace g is the infimum of H¹(Ω) norms ‖u‖ among functions with trace g.
 
-*True by definition. Confidence: medium.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 46C05. arXiv math.FA, math.AP. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 46C05. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let Ω be a bounded Lipschitz domain and give H¹(Ω) its Hilbert norm on a function and its first weak derivatives. For each boundary value g of the trace map, the functions with trace g form a translate of the trace map's closed kernel. The quotient norm ‖g‖ is the infimum of ‖u‖ over that translate.
 
@@ -1353,7 +1353,7 @@
 
 **Remember:** The segment condition gives each boundary point of open Ω a neighbourhood U and nonzero y with z + ty ∈ Ω for z in the closure of Ω ∩ U and 0 &lt; t &lt; 1.
 
-*Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA, math.AP. Level 3: graduate.
+*Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An open set Ω has the segment condition if each boundary point has a neighbourhood U and a nonzero vector y. These must satisfy z + ty ∈ Ω for every z in the closure of Ω ∩ U and every 0 &lt; t &lt; 1. So a small shift moves the nearby part of the closure of Ω into Ω.
 
@@ -1371,7 +1371,7 @@
 
 **Remember:** W¹,ᵖ(Ω) holds Lᵖ functions whose weak derivatives gⱼ in Lᵖ satisfy ∫u∂ⱼφ = −∫gⱼφ for smooth compactly supported φ, summing all Lᵖ norms.
 
-*True by definition.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA, math.AP. Level 3: graduate.
+*True by definition.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The weak derivative of u in direction j is the function gⱼ with ∫u∂ⱼφ = −∫gⱼφ for every smooth compactly supported φ. W¹,ᵖ(Ω) holds the Lᵖ functions with first weak derivatives in Lᵖ, normed by the sum of the Lᵖ norms of the function and these derivatives.
 
@@ -1387,7 +1387,7 @@
 
 **Remember:** A weak derivative g of u satisfies ∫u∂ᵢφ = −∫gφ for smooth compactly supported φ, placing Lipschitz functions in W¹,ᵖ for p &gt; n on bounded open sets.
 
-*True by definition.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 26B05. arXiv math.FA, math.CA. Level 3: graduate.
+*True by definition.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 26B05. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A weak derivative of u is a function g with ∫u ∂ᵢφ = −∫gφ for every smooth compactly supported φ. A Lipschitz function has weak first derivatives in L∞, since its difference quotients are bounded and have weak-star convergent subsequences. So it lies in W¹,ᵖ on every bounded open set, for every p &gt; n.
 
@@ -1403,7 +1403,7 @@
 
 **Remember:** A p-weak upper gradient is measurable g ≥ 0 giving \|f(x) − f(y)\| ≤ ∫\_γ g on rectifiable curves off a family where one nonnegative Lᵖ function integrates to ∞.
 
-*Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 28A75. arXiv math.FA, math.MG. Level 3: graduate.
+*Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 28A75. arXiv math.FA, math.MG. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** An upper gradient of f is a nonnegative measurable g with \|f(x) − f(y)\| ≤ ∫\_γ g along every rectifiable curve γ from x to y. A p-weak upper gradient needs this bound only off a family of curves of p-modulus zero. Such a family is one along every curve of which some nonnegative Lᵖ function has infinite line integral.
 
@@ -1419,7 +1419,7 @@
 
 **Remember:** W₀¹,ᵖ(Ω) is the closure of smooth compactly supported functions in W¹,ᵖ(Ω), normed by summing the Lᵖ norms of function and weak gradient.
 
-*Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 26D10. arXiv math.FA, math.AP. Level 3: graduate.
+*Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 26D10. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** W₀¹,ᵖ(Ω) is the closure in W¹,ᵖ(Ω) of the smooth functions with compact support in Ω, here called test functions. W¹,ᵖ(Ω) holds the Lᵖ functions with weak gradient in Lᵖ, with the sum of the two Lᵖ norms as norm.
 
@@ -1435,7 +1435,7 @@
 
 **Remember:** H₀¹(Ω) is the closure of smooth compactly supported functions on Ω under the Sobolev norm adding the L² norms of function and weak gradient.
 
-*Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA. Level 3: graduate.
+*Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** H₀¹(Ω) is the closure of the smooth functions with compact support in Ω. The closure is taken in the Sobolev norm, which adds the L² norms of a function and its weak gradient.
 
@@ -1451,7 +1451,7 @@
 
 **Remember:** H₀¹(Ω) is the closure of smooth compactly supported functions inside H¹(Ω), the space of L² functions on Ω with L² weak gradient.
 
-*Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 35J25. arXiv math.FA, math.AP. Level 3: graduate.
+*Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 35J25. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** H¹(Ω) holds the L² functions on Ω with weak gradient in L². H₀¹(Ω) is the closure in H¹(Ω) of the smooth functions with compact support in Ω.
 
@@ -1467,7 +1467,7 @@
 
 **Remember:** H₀¹(Ω) is the closure of smooth compactly supported functions in H¹(Ω), the L² functions with weak first derivatives in L².
 
-*Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 35J25. arXiv math.AP. Level 3: graduate.
+*Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 35J25. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** H¹(Ω) holds the L² functions whose first weak derivatives, defined by integration by parts against smooth compactly supported test functions, are also in L². The zero boundary space H₀¹(Ω) is the closure in H¹ of the smooth functions with compact support inside Ω.
 
@@ -1483,7 +1483,7 @@
 
 **Remember:** A Schwartz function on ℝⁿ is smooth with every derivative, including the function itself, bounded when multiplied by any polynomial.
 
-*True by definition.* MSC 46F05 (Topological linear spaces of test functions, distributions and ultradistributions), 42B10. arXiv math.CA, math.FA. Level 3: graduate.
+*True by definition.* MSC 46F05 (Topological linear spaces of test functions, distributions and ultradistributions), 42B10. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Schwartz space holds the smooth functions on ℝⁿ for which every polynomial times every derivative, including the function itself, is bounded.
 
@@ -1499,7 +1499,7 @@
 
 **Remember:** Distributions are continuous linear functionals on smooth bounded-support φ, converging pointwise on each φ with T′(φ) = −T(φ′).
 
-*True by definition.* MSC 46F05 (Topological linear spaces of test functions, distributions and ultradistributions), 46F10. arXiv math.FA. Level 3: graduate.
+*True by definition.* MSC 46F05 (Topological linear spaces of test functions, distributions and ultradistributions), 46F10. arXiv math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A distribution is a continuous linear functional on test functions, which are smooth functions that vanish outside a bounded set. Say Tₙ → T when Tₙ(φ) → T(φ) for each test function φ. Define the derivative by T′(φ) = −T(φ′).
 
@@ -1515,7 +1515,7 @@
 
 **Remember:** When u or v has compact support on ℝⁿ, u ∗ v sends φ to (u ⊗ v)(χ(x, y)φ(x + y)) for a smooth cutoff χ, with (u ⊗ v)(f(x)g(y)) = u(f)v(g).
 
-*True by definition. Confidence: medium.* MSC 46F10 (Operations with distributions and generalized functions). arXiv math.FA. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 46F10 (Operations with distributions and generalized functions). arXiv math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let u and v be distributions on ℝⁿ, at least one with compact support. Their tensor product u ⊗ v is the distribution on ℝⁿ × ℝⁿ that sends f(x)g(y) to u(f)v(g). Their convolution u ∗ v sends each test function φ to (u ⊗ v)(χ(x, y)φ(x + y)), with a suitable smooth cutoff χ.
 
@@ -1531,7 +1531,7 @@
 
 **Remember:** A distribution is a continuous linear functional on smooth bounded-support test functions φ, with partial derivative (∂ᵢT)(φ) = −T(∂ᵢφ).
 
-*True by definition.* MSC 46F10 (Operations with distributions and generalized functions). arXiv math.FA. Level 3: graduate.
+*True by definition.* MSC 46F10 (Operations with distributions and generalized functions). arXiv math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A distribution is a continuous linear functional on test functions, smooth functions that vanish outside a bounded set. Its partial derivative moves the derivative onto the test function: (∂ᵢT)(φ) = −T(∂ᵢφ).
 
@@ -1547,7 +1547,7 @@
 
 **Remember:** A distribution is a continuous linear functional T on smooth compactly supported φ, and its derivative is T′(φ) = −T(φ′).
 
-*True by definition.* MSC 46F10 (Operations with distributions and generalized functions), 46F05. arXiv math.FA. Level 3: graduate.
+*True by definition.* MSC 46F10 (Operations with distributions and generalized functions), 46F05. arXiv math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A distribution is a continuous linear functional T on test functions, smooth functions with compact support. Its derivative is T′(φ) = −T(φ′), which is again a distribution because φ ↦ φ′ is continuous on test functions.
 
@@ -1563,7 +1563,7 @@
 
 **Remember:** The principal value PV(1/x) sends each smooth compactly supported φ on ℝ to lim<sub>ε→0</sub> ∫<sub>\|x\|&gt;ε</sub> φ(x)/x dx.
 
-*Makes the theorem clean to state or prove.* MSC 46F10 (Operations with distributions and generalized functions), 26A42. arXiv math.FA, math.CA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 46F10 (Operations with distributions and generalized functions), 26A42. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The principal value PV(1/x) sends a test function φ to the limit of ∫ φ(x)/x over \|x\| &gt; ε as ε → 0. A test function is a smooth function on ℝ with compact support.
 
@@ -1579,7 +1579,7 @@
 
 **Remember:** For compactly supported v, u ⋆ v satisfies (u ⋆ v) ⋆ f = u ⋆ (v ⋆ f) for all smooth compactly supported f, with (u ⋆ f)(x) = u(y ↦ f(x − y)).
 
-*True by definition.* MSC 46F10 (Operations with distributions and generalized functions). arXiv math.FA, math.AP. Level 3: graduate.
+*True by definition.* MSC 46F10 (Operations with distributions and generalized functions). arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** For a distribution u and a test function f, u ⋆ f is the smooth function x ↦ u(y ↦ f(x − y)). For compactly supported v, u ⋆ v is the distribution with (u ⋆ v) ⋆ f = u ⋆ (v ⋆ f) for every smooth compactly supported f.
 
@@ -1595,7 +1595,7 @@
 
 **Remember:** A tempered distribution u is a continuous linear functional on the Schwartz space of smooth rapidly decaying functions, with Fourier transform û(f) = u(f̂).
 
-*True by definition.* MSC 46F12 (Integral transforms in distribution spaces), 46F05, 42A38. arXiv math.CA, math.FA. Level 3: graduate.
+*True by definition.* MSC 46F12 (Integral transforms in distribution spaces), 46F05, 42A38. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A tempered distribution is a continuous linear functional on the Schwartz space, the smooth functions that, with all their derivatives, decay faster than any power. Its Fourier transform û is defined by û(f) = u(f̂), which makes sense because the Fourier transform maps the Schwartz space to itself.
 
@@ -1613,7 +1613,7 @@
 
 **Remember:** A tempered distribution S on ℝⁿ is homogeneous of degree m if S(φₜ) = tᵐS(φ) for Schwartz φ, t &gt; 0, and φₜ(x) = t⁻ⁿφ(x/t), with Ŝ(φ) = S(φ̂).
 
-*True by definition. Confidence: medium.* MSC 46F12 (Integral transforms in distribution spaces), 46F10. arXiv math.FA, math.CA. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 46F12 (Integral transforms in distribution spaces), 46F10. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** On ℝⁿ let φₜ(x) = t⁻ⁿφ(x/t), the dilation of a Schwartz function φ that keeps its integral. A tempered distribution S is homogeneous of degree m if S(φₜ) = tᵐS(φ) for all φ and t &gt; 0. Its Fourier transform is Ŝ(φ) = S(φ̂).
 
@@ -1629,7 +1629,7 @@
 
 **Remember:** A tempered distribution T is a continuous linear functional on smooth rapidly decreasing φ, with T̂(φ) = T(φ̂) where φ̂(ξ) = ∫φ(x) exp(−2πix·ξ) dx.
 
-*True by definition.* MSC 46F12 (Integral transforms in distribution spaces), 42B10. arXiv math.FA, math.CA. Level 3: graduate.
+*True by definition.* MSC 46F12 (Integral transforms in distribution spaces), 42B10. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A tempered distribution T is a continuous linear functional on the Schwartz space of smooth, rapidly decreasing functions. Its Fourier transform is T̂(φ) = T(φ̂), where φ̂(ξ) = ∫φ(x) exp(−2πix·ξ) dx.
 
@@ -1647,7 +1647,7 @@
 
 **Remember:** A tempered distribution u is a continuous linear functional on Schwartz φ, with (∂ⱼu)(φ) = −u(∂ⱼφ) and û(φ) = u(φ̂) using kernel exp(−2πix·ξ).
 
-*True by definition.* MSC 46F12 (Integral transforms in distribution spaces), 42B10. arXiv math.FA, math.CA. Level 3: graduate.
+*True by definition.* MSC 46F12 (Integral transforms in distribution spaces), 42B10. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A tempered distribution u is a continuous linear functional on the Schwartz space of smooth, rapidly decreasing functions. Define (∂ⱼu)(φ) = −u(∂ⱼφ) and û(φ) = u(φ̂), with the Fourier integral with kernel exp(−2πix·ξ) on test functions.
 
@@ -1663,7 +1663,7 @@
 
 **Remember:** A map f between normed spaces is Fréchet differentiable at x if some bounded linear A gives f(x + h) = f(x) + Ah + r(h) with ‖r(h)‖/‖h‖ → 0 as h → 0.
 
-*Rules out counterexamples.* MSC 46G05 (Derivatives of functions in infinite-dimensional spaces), 26B05. arXiv math.FA, math.CA. Level 3: graduate.
+*Rules out counterexamples.* MSC 46G05 (Derivatives of functions in infinite-dimensional spaces), 26B05. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A map f between normed spaces is Fréchet differentiable at x if some bounded linear map A satisfies f(x + h) = f(x) + Ah + r(h). Here the remainder must satisfy ‖r(h)‖/‖h‖ → 0 as h → 0, uniformly over all directions of h.
 
@@ -1681,7 +1681,7 @@
 
 **Remember:** A Banach-space-valued function is strongly measurable if it is an almost-everywhere limit of finitely-valued measurable simple functions.
 
-*Rules out counterexamples.* MSC 46G10 (Vector-valued measures and integration), 46E40. arXiv math.FA. Level 3: graduate.
+*Rules out counterexamples.* MSC 46G10 (Vector-valued measures and integration), 46E40. arXiv math.FA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A function from a measure space into a Banach space is strongly measurable if it is an almost-everywhere limit of finitely-valued measurable functions. These simple functions are what the Bochner integral is built from. Weak measurability only tests the scalar functions φ ∘ f for bounded linear functionals φ.
 
@@ -1697,7 +1697,7 @@
 
 **Remember:** A Banach-space-valued f is Pettis integrable when every continuous linear φ integrates φ ∘ f and each measurable A has e<sub>A</sub> with φ(e<sub>A</sub>) = ∫<sub>A</sub> φ(f) dμ.
 
-*True by definition.* MSC 46G10 (Vector-valued measures and integration), 28B05. arXiv math.FA. Level 3: graduate.
+*True by definition.* MSC 46G10 (Vector-valued measures and integration), 28B05. arXiv math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A Banach-space-valued f is Pettis integrable if φ ∘ f is integrable for every continuous linear functional φ, with each integral given by one vector. That is, each measurable set A has a vector e<sub>A</sub> with φ(e<sub>A</sub>) = ∫<sub>A</sub> φ(f(x)) dμ(x) for every φ. So the integral is defined only through what continuous functionals see.
 
@@ -1713,7 +1713,7 @@
 
 **Remember:** A complex Banach division algebra is a nonzero associative unital complex algebra with a complete submultiplicative norm where every nonzero element is invertible.
 
-*Rules out counterexamples. Confidence: medium.* MSC 46H05 (General theory of topological algebras), 46H20. arXiv math.FA. Level 3: graduate.
+*Rules out counterexamples. Confidence: medium.* MSC 46H05 (General theory of topological algebras), 46H20. arXiv math.FA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A complex Banach division algebra is a nonzero associative unital complex algebra with a complete submultiplicative norm in which every nonzero element has an inverse.
 
@@ -1729,7 +1729,7 @@
 
 **Remember:** In a commutative unital complex Banach algebra, the spectrum of a is {φ(a)} over all characters, the nonzero multiplicative linear functionals to ℂ.
 
-*True by definition. Confidence: medium.* MSC 46H05 (General theory of topological algebras), 47A10. arXiv math.FA, math.SP. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 46H05 (General theory of topological algebras), 47A10. arXiv math.FA, math.SP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** In a commutative unital complex Banach algebra, a character is a nonzero multiplicative linear functional to ℂ. Define the spectrum of a as the set of values φ(a) over all characters φ, so the spectrum is read one character at a time.
 
@@ -1745,7 +1745,7 @@
 
 **Remember:** A seminormed ring is a commutative unital ring with \|·\| ≥ 0 obeying \|0\| = 0, \|−1\| ≤ 1, \|xy\| ≤ \|x\|\|y\|, \|x+y\| ≤ \|x\|+\|y\|, and maps \|f(x)\| ≤ \|x\|.
 
-*True by definition.* MSC 46J05 (General theory of commutative topological algebras), 13A18. arXiv math.AG, math.FA. Level 3: graduate.
+*True by definition.* MSC 46J05 (General theory of commutative topological algebras), 13A18. arXiv math.AG, math.FA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A seminormed ring is a commutative ring R with a unit and a map \|·\|<sub>R</sub> from R to the real numbers ≥ 0 such that \|0\|<sub>R</sub> = 0, \|−1\|<sub>R</sub> ≤ 1, \|xy\|<sub>R</sub> ≤ \|x\|<sub>R</sub> \|y\|<sub>R</sub> and \|x + y\|<sub>R</sub> ≤ \|x\|<sub>R</sub> + \|y\|<sub>R</sub> for all x and y. A map of seminormed rings is a ring map f : R → S that does not increase the seminorm: \|f(x)\|<sub>S</sub> ≤ \|x\|<sub>R</sub> for all x.
 
@@ -1764,7 +1764,7 @@
 
 **Remember:** A Banach ring R is uniform when \|x\|<sub>R</sub> = sup ‖x‖<sub>s</sub> over all multiplicative seminorms s ≤ \|·\|<sub>R</sub> in its Berkovich spectrum ℳ(R).
 
-*True by definition.* MSC 46J05 (General theory of commutative topological algebras), 14G22, 13J10. arXiv math.AG, math.FA. Level 3: graduate.
+*True by definition.* MSC 46J05 (General theory of commutative topological algebras), 14G22, 13J10. arXiv math.AG, math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Banach ring R is uniform if its norm is the supremum of the sizes at the points of its Berkovich spectrum: \|x\|<sub>R</sub> = sup ‖x‖<sub>s</sub> over all s in ℳ(R), for every x. The points s are the multiplicative seminorms on R that are bounded by \|·\|<sub>R</sub>. In other words, the Gelfand transform, which sends x to its images in all the residue fields K(s), keeps the norm.
 
@@ -1782,7 +1782,7 @@
 
 **Remember:** An idempotent e<sup>2</sup> = e of a Banach ring R has vanishing locus {s ∈ ℳ(R) : ‖e‖<sub>s</sub> = 0} among multiplicative seminorms bounded by \|·\|<sub>R</sub>.
 
-*Makes the theorem clean to state or prove.* MSC 46J05 (General theory of commutative topological algebras), 14G22, 16U40. arXiv math.AG, math.FA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 46J05 (General theory of commutative topological algebras), 14G22, 16U40. arXiv math.AG, math.FA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** An idempotent element of a ring R is an element e with e<sup>2</sup> = e. For a Banach ring R, the vanishing locus of e is the set of points s of the Berkovich spectrum ℳ(R) with ‖e‖<sub>s</sub> = 0. Here ℳ(R) is the compact Hausdorff space of the multiplicative seminorms ‖·‖<sub>s</sub> on R that are bounded by the norm of R.
 
@@ -1801,7 +1801,7 @@
 
 **Remember:** The spectral norm of x in a Banach ring R is sup ‖x‖<sub>s</sub> over all multiplicative seminorms s in ℳ(R) bounded by \|·\|<sub>R</sub>.
 
-*Makes the theorem clean to state or prove.* MSC 46J05 (General theory of commutative topological algebras), 46H05, 14G22. arXiv math.FA, math.AG. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 46J05 (General theory of commutative topological algebras), 46H05, 14G22. arXiv math.FA, math.AG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The spectral norm of an element x of a Banach ring R is the supremum of ‖x‖<sub>s</sub> over all points s of the Berkovich spectrum ℳ(R). The points s are the multiplicative seminorms ‖·‖<sub>s</sub> on R that are bounded by the norm \|·\|<sub>R</sub>. So the spectral norm of x is the largest size that x has at a point.
 
@@ -1822,7 +1822,7 @@
 
 **Remember:** At a bounded multiplicative seminorm s ∈ ℳ(R) of a Banach ring R, completing R for ‖·‖<sub>s</sub>, taking fractions, and completing gives the residue field K(s).
 
-*Makes the theorem clean to state or prove.* MSC 46J20 (Ideals, maximal ideals, boundaries), 14G22, 43A50. arXiv math.FA, math.AG. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 46J20 (Ideals, maximal ideals, boundaries), 14G22, 43A50. arXiv math.FA, math.AG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let s be a point of the Berkovich spectrum ℳ(R) of a Banach ring R. So s is a multiplicative seminorm ‖·‖<sub>s</sub> on R that is bounded by the norm of R. Complete R for ‖·‖<sub>s</sub>, take the fraction field, and complete again. The result K(s) is the residue field at s. It is a Banach field, which is a complete field with a multiplicative norm, and ‖f‖<sub>s</sub> is the norm of the image of f under the map R → K(s).
 
@@ -1843,7 +1843,7 @@
 
 **Remember:** A Banach ring is a commutative unital ring with \|·\| ≥ 0 obeying \|0\| = 0, \|−1\| ≤ 1, \|xy\| ≤ \|x\|\|y\|, \|x+y\| ≤ \|x\|+\|y\|, and unique Cauchy limits.
 
-*Rules out counterexamples.* MSC 46J20 (Ideals, maximal ideals, boundaries), 13J10. arXiv math.FA, math.AC. Level 3: graduate.
+*Rules out counterexamples.* MSC 46J20 (Ideals, maximal ideals, boundaries), 13J10. arXiv math.FA, math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Banach ring is a seminormed ring that is complete: every Cauchy sequence has exactly one limit. A seminormed ring is a commutative ring with a unit and a map \|·\|<sub>R</sub> to the real numbers ≥ 0 with \|0\|<sub>R</sub> = 0, \|−1\|<sub>R</sub> ≤ 1, \|xy\|<sub>R</sub> ≤ \|x\|<sub>R</sub> \|y\|<sub>R</sub> and \|x + y\|<sub>R</sub> ≤ \|x\|<sub>R</sub> + \|y\|<sub>R</sub>. Because limits are unique, \|x\|<sub>R</sub> = 0 holds only for x = 0.
 
@@ -1862,7 +1862,7 @@
 
 **Remember:** The unitization A⁺ = A ⊕ ℂ uses (a, z)(b, w) = (ab + wa + zb, zw), and K₀(A) is the kernel of K₀(A⁺) → ℤ induced by (a, z) ↦ z.
 
-*Makes the theorem clean to state or prove.* MSC 46L05 (General theory of C<sup>\*-algebras</sup>), 46L80. arXiv math.OA, math.KT. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 46L05 (General theory of C<sup>\*-algebras</sup>), 46L80. arXiv math.OA, math.KT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The unitization A⁺ of a C\*-algebra A is A ⊕ ℂ with product (a, z)(b, w) = (ab + wa + zb, zw). For unital B, K₀(B) is the group of formal differences of finitely generated projective B-modules. Define K₀(A) as the kernel of the map K₀(A⁺) → ℤ induced by the scalar projection (a, z) ↦ z.
 
@@ -1878,7 +1878,7 @@
 
 **Remember:** The Gelfand spectrum of a commutative C\*-algebra is its nonzero \*-homomorphisms to ℂ under pointwise convergence.
 
-*True by definition.* MSC 46L05 (General theory of C<sup>\*-algebras</sup>), 46J25. arXiv math.OA, math.FA. Level 3: graduate.
+*True by definition.* MSC 46L05 (General theory of C<sup>\*-algebras</sup>), 46J25. arXiv math.OA, math.FA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The spectrum of a commutative C\*-algebra A is the set of nonzero \*-homomorphisms from A to ℂ. It carries the weak-\* topology, the topology of pointwise convergence on A.
 
@@ -1894,7 +1894,7 @@
 
 **Remember:** A positive element of a C\*-algebra is any element equal to b\*b for some element b.
 
-*True by definition. Confidence: medium.* MSC 46L05 (General theory of C<sup>\*-algebras</sup>). arXiv math.OA. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 46L05 (General theory of C<sup>\*-algebras</sup>). arXiv math.OA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Call an element of a C\*-algebra positive if it equals b\*b for some element b of the algebra.
 
@@ -1910,7 +1910,7 @@
 
 **Remember:** An isometric star satisfies ‖A\*‖ = ‖A‖, turning the C\*-identity ‖A\*A‖ = ‖A\*‖‖A‖ into the B\*-identity ‖A\*A‖ = ‖A‖².
 
-*True by definition. Confidence: medium.* MSC 46L05 (General theory of C<sup>\*-algebras</sup>). arXiv math.OA. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 46L05 (General theory of C<sup>\*-algebras</sup>). arXiv math.OA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The involution of a Banach \*-algebra is isometric when ‖A\*‖ = ‖A‖ for every A. The C\*-identity asks ‖A\*A‖ = ‖A\*‖‖A‖ for every A, and the B\*-identity asks ‖A\*A‖ = ‖A‖².
 
@@ -1928,7 +1928,7 @@
 
 **Remember:** A C\*-algebra is a complex Banach \*-algebra with ‖x\*x‖ = ‖x‖², whose Gelfand transform sends a to f ↦ f(a) on nonzero homomorphisms to ℂ.
 
-*Rules out counterexamples.* MSC 46L05 (General theory of C<sup>\*-algebras</sup>), 46J25. arXiv math.OA, math.FA. Level 3: graduate.
+*Rules out counterexamples.* MSC 46L05 (General theory of C<sup>\*-algebras</sup>), 46J25. arXiv math.OA, math.FA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A C\*-algebra is a complex Banach algebra with an involution such that ‖x\*x‖ = ‖x‖². A character of a commutative one is a nonzero homomorphism to ℂ. The Gelfand transform sends a to the function f ↦ f(a) on the character space.
 
@@ -1946,7 +1946,7 @@
 
 **Remember:** For n ≥ 2, the Cuntz algebra Oₙ is the universal unital C\*-algebra generated by s₁,…,sₙ with sᵢ\*sᵢ = 1 and ∑ᵢ sᵢsᵢ\* = 1.
 
-*True by definition.* MSC 46L05 (General theory of C<sup>\*-algebras</sup>), 46L55. arXiv math.OA. Level 3: graduate.
+*True by definition.* MSC 46L05 (General theory of C<sup>\*-algebras</sup>), 46L55. arXiv math.OA. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** For an integer n ≥ 2, the Cuntz algebra Oₙ has generators s₁,…,sₙ satisfying sᵢ\*sᵢ = 1 for every i and ∑ᵢ sᵢsᵢ\* = 1. Every family satisfying these relations in a unital C\*-algebra is the image of the generators under exactly one unital \*-homomorphism.
 
@@ -1964,7 +1964,7 @@
 
 **Remember:** The multiplier algebra M(A) contains A as an essential ideal, with only 0 annihilating A, and receives a unique \*-homomorphism fixing A from any C\*-algebra with closed ideal A.
 
-*True by definition.* MSC 46L05 (General theory of C<sup>\*-algebras</sup>). arXiv math.OA. Level 3: graduate.
+*True by definition.* MSC 46L05 (General theory of C<sup>\*-algebras</sup>). arXiv math.OA. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A closed ideal A of a C\*-algebra D is essential if no nonzero element of D multiplies all of A to zero. The multiplier algebra M(A) contains A as an essential ideal. For each C\*-algebra D containing A as a closed ideal, exactly one adjoint-preserving homomorphism D → M(A) restricts to the identity on A.
 
@@ -1980,7 +1980,7 @@
 
 **Remember:** Nuclear means every tensor product with it has one C\*-norm.
 
-*True by definition. Confidence: medium.* MSC 46L06 (Tensor products of C<sup>\*-algebras</sup>). arXiv math.OA. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 46L06 (Tensor products of C<sup>\*-algebras</sup>). arXiv math.OA. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A C\*-algebra A is nuclear if, for every C\*-algebra B, the algebraic tensor product A ⊗ B has only one C\*-norm. Equivalently, its minimal and maximal completions agree: A ⊗min B = A ⊗max B.
 
@@ -1998,7 +1998,7 @@
 
 **Remember:** Complete positivity preserves positivity at every matrix size.
 
-*Rules out counterexamples.* MSC 46L07 (Operator spaces and completely bounded maps), 46L05, 47A20. arXiv math.OA, math.FA. Level 3: graduate.
+*Rules out counterexamples.* MSC 46L07 (Operator spaces and completely bounded maps), 46L05, 47A20. arXiv math.OA, math.FA. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A linear map Φ between C\*-algebras is positive when it sends positive elements to positive elements. It is completely positive when Φ applied entrywise to n × n matrices is positive for every n.
 
@@ -2017,7 +2017,7 @@
 
 **Remember:** A countably generated Hilbert B-module has a countable subset generating a dense submodule, while standard ℓ²(B) has sequences (bᵢ) in B with ∑ bᵢ\*bᵢ converging in B.
 
-*Rules out counterexamples.* MSC 46L08 (C<sup>\*-modules</sup>), 19K35. arXiv math.OA. Level 3: graduate.
+*Rules out counterexamples.* MSC 46L08 (C<sup>\*-modules</sup>), 19K35. arXiv math.OA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Hilbert B-module over a C\*-algebra B is a right B-module with a B-valued inner product, complete in the induced norm. It is countably generated when some countable subset generates a dense submodule. The standard module ℓ²(B) consists of the sequences (bᵢ) in B for which the sum of the bᵢ\*bᵢ converges in B.
 
@@ -2035,7 +2035,7 @@
 
 **Remember:** A and B are strongly Morita equivalent when A ≅ 𝒦(E), the closed span of z ↦ x⟨y,z⟩, on a full Hilbert B-module E whose values ⟨x,y⟩ have dense span in B.
 
-*True by definition.* MSC 46L08 (C<sup>\*-modules</sup>), 46L85. arXiv math.OA. Level 3: graduate.
+*True by definition.* MSC 46L08 (C<sup>\*-modules</sup>), 46L85. arXiv math.OA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A Hilbert B-module E, a right B-module with a complete B-valued inner product, is full if the values ⟨x,y⟩ span a dense subset of B. Its compact operators 𝒦(E) are the closed span of the maps z ↦ x⟨y,z⟩. Two C\*-algebras A and B are strongly Morita equivalent if A ≅ 𝒦(E) for some full Hilbert B-module E.
 
@@ -2053,7 +2053,7 @@
 
 **Remember:** A W\*-algebra is a C\*-algebra A isometrically isomorphic to the dual E\* of some Banach space E, which is called a predual of A.
 
-*Makes the theorem clean to state or prove.* MSC 46L10 (General theory of von Neumann algebras). arXiv math.OA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 46L10 (General theory of von Neumann algebras). arXiv math.OA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A W\*-algebra is a C\*-algebra A for which some Banach space E admits an isometric linear isomorphism A ≅ E\*. Such an E is a predual of A.
 
@@ -2071,7 +2071,7 @@
 
 **Remember:** A von Neumann algebra is a unital \*-subalgebra M ⊆ B(H) equal to its double commutant (M′)′, where S′ is all operators in B(H) commuting with S.
 
-*True by definition.* MSC 46L10 (General theory of von Neumann algebras). arXiv math.OA. Level 3: graduate.
+*True by definition.* MSC 46L10 (General theory of von Neumann algebras). arXiv math.OA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For S ⊆ B(H), its commutant S′ consists of all bounded operators on H commuting with every member of S. A unital \*-subalgebra M of B(H) is a von Neumann algebra if M = (M′)′.
 
@@ -2089,7 +2089,7 @@
 
 **Remember:** A unital AF algebra is a unital sequential inductive limit of finite-dimensional C\*-algebras, whose ordered K₀ invariant is K₀ with positive matrix-projection cone and \[1\].
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L35 (Classifications of C<sup>\*-algebras</sup>), 46L80. arXiv math.OA, math.KT. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L35 (Classifications of C<sup>\*-algebras</sup>), 46L80. arXiv math.OA, math.KT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A unital AF algebra is a unital C\*-algebra that is a sequential inductive limit of finite-dimensional C\*-algebras. Its ordered K₀ invariant is the group K₀, the positive cone of classes of projections in matrices over the algebra, and the class \[1\].
 
@@ -2107,7 +2107,7 @@
 
 **Remember:** A locally compact group G is amenable when finite sums of ⟨λ(g)ξ,ξ⟩ in the left regular representation λ on L²(G) uniformly approximate 1 on every compact K ⊆ G.
 
-*True by definition. Confidence: medium.* MSC 46L55 (Noncommutative dynamical systems), 22D25, 43A07. arXiv math.OA, math.GR. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 46L55 (Noncommutative dynamical systems), 22D25, 43A07. arXiv math.OA, math.GR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A locally compact group G is amenable if its trivial representation is weakly contained in its left regular representation λ on L²(G). For every compact K ⊆ G and ε &gt; 0, some finite sum of functions g ↦ ⟨λ(g)ξ,ξ⟩ approximates 1 uniformly within ε on K.
 
@@ -2125,7 +2125,7 @@
 
 **Remember:** A system of imprimitivity on G/H for a unitary representation U of G is a nondegenerate \*-representation M of C₀(G/H) with U(g)M(f)U(g)\* = M(g·f) for (g·f)(xH) = f(g⁻¹xH).
 
-*True by definition.* MSC 46L55 (Noncommutative dynamical systems), 22D30, 46L08. arXiv math.OA, math.RT. Level 3: graduate.
+*True by definition.* MSC 46L55 (Noncommutative dynamical systems), 22D30, 46L08. arXiv math.OA, math.RT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A system of imprimitivity based on G/H, for a unitary representation U of G, is a nondegenerate \*-representation M of C₀(G/H) on the same Hilbert space. It must satisfy U(g)M(f)U(g)\* = M(g·f) for every g and f, where (g·f)(xH) = f(g⁻¹xH).
 
@@ -2146,7 +2146,7 @@
 
 **Remember:** The full crossed product A ⋊ G has representations given by covariant pairs (π, U) with U(s)π(a)U(s)\* = π(s·a), as in the Schrödinger translation-and-character pair on L²(G).
 
-*True by definition.* MSC 46L55 (Noncommutative dynamical systems), 22D25, 81S05. arXiv math.OA, math.RT. Level 3: graduate.
+*True by definition.* MSC 46L55 (Noncommutative dynamical systems), 22D25, 81S05. arXiv math.OA, math.RT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The full crossed product A ⋊ G is the C\*-algebra whose representations are the covariant pairs (π, U) on one Hilbert space. Here π is a nondegenerate \*-representation of A and U is a strongly continuous unitary representation of G with U(s)π(a)U(s)\* = π(s·a). The Schrödinger pair on L²(G) is translation, (U(s)f)(x) = f(xs), with multiplication by characters, (V(γ)f)(x) = γ(x)f(x).
 
@@ -2167,7 +2167,7 @@
 
 **Remember:** The noncommutative torus A(θ) is the universal unital C\*-algebra generated by two unitaries U, V satisfying VU = exp(2πiθ)UV.
 
-*True by definition.* MSC 46L55 (Noncommutative dynamical systems), 46L85. arXiv math.OA. Level 3: graduate.
+*True by definition.* MSC 46L55 (Noncommutative dynamical systems), 46L85. arXiv math.OA. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** For θ ∈ ℝ, A(θ) is the universal unital C\*-algebra generated by unitaries U,V satisfying VU = λUV, where λ = exp(2πiθ). Every pair satisfying this relation in a unital C\*-algebra determines a unique unital \*-homomorphism sending U,V to that pair.
 
@@ -2187,7 +2187,7 @@
 
 **Remember:** State ω obeys the Kubo–Martin–Schwinger condition for α, β &gt; 0 if A, B give bounded continuous F on 0 ≤ Im z ≤ β, holomorphic inside, with F(t) = ω(Aαₜ(B)) and F(t+iβ) = ω(αₜ(B)A).
 
-*True by definition.* MSC 46L60 (Applications of selfadjoint operator algebras to physics). arXiv math.OA, math-ph. Level 3: graduate.
+*True by definition.* MSC 46L60 (Applications of selfadjoint operator algebras to physics). arXiv math.OA, math-ph. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let α be a strongly continuous automorphism group of a unital C\*-algebra and β &gt; 0. A state ω satisfies the Kubo–Martin–Schwinger condition if each pair A, B has one bounded continuous function F on the strip 0 ≤ Im z ≤ β, holomorphic inside. Its edges carry the two orders of multiplication: F(t) = ω(Aαₜ(B)) and F(t+iβ) = ω(αₜ(B)A) for every real t.
 
@@ -2205,7 +2205,7 @@
 
 **Remember:** A compact matrix quantum group C is generated by uᵢⱼ with coproduct Δ(uᵢⱼ) = ∑ₖ uᵢₖ ⊗ uₖⱼ, and its coefficient algebra C₀ consists of \*-polynomials in uᵢⱼ.
 
-*Makes the theorem clean to state or prove.* MSC 46L67 (Quantum groups (operator algebraic aspects)), 16T05. arXiv math.QA, math.OA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 46L67 (Quantum groups (operator algebraic aspects)), 16T05. arXiv math.QA, math.OA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A compact matrix quantum group is a unital C\*-algebra C generated by the entries uᵢⱼ of a matrix u, with a coproduct Δ. The coproduct is a \*-homomorphism C → C ⊗ C with Δ(uᵢⱼ) = ∑ₖ uᵢₖ ⊗ uₖⱼ, and an invertibility condition on u that we omit (our own). The coefficient algebra C₀ is the \*-subalgebra of polynomials in the uᵢⱼ and their adjoints.
 
@@ -2225,7 +2225,7 @@
 
 **Remember:** A Haar state h satisfies h⋆φ = h = φ⋆h for every state φ, where convolution is φ⋆ψ = (φ⊗ψ)∘Δ.
 
-*True by definition.* MSC 46L67 (Quantum groups (operator algebraic aspects)), 58B32. arXiv math.OA, math.QA. Level 3: graduate.
+*True by definition.* MSC 46L67 (Quantum groups (operator algebraic aspects)), 58B32. arXiv math.OA, math.QA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The convolution of two states φ, ψ on a compact quantum group with coproduct Δ is φ⋆ψ = (φ⊗ψ)∘Δ. A Haar state is a state h that absorbs every state φ from both sides: h⋆φ = h = φ⋆h.
 
@@ -2243,7 +2243,7 @@
 
 **Remember:** A compact quantum group is a unital C\*-algebra C with coassociative unital \*-homomorphism Δ: C → C ⊗ C such that (C⊗1)Δ(C) and (1⊗C)Δ(C) each have dense span in C ⊗ C.
 
-*Rules out counterexamples. Confidence: medium.* MSC 46L67 (Quantum groups (operator algebraic aspects)), 22C05. arXiv math.OA, math.QA. Level 3: graduate.
+*Rules out counterexamples. Confidence: medium.* MSC 46L67 (Quantum groups (operator algebraic aspects)), 22C05. arXiv math.OA, math.QA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A compact quantum group is a unital C\*-algebra C with a coassociative unital \*-homomorphism Δ: C → C ⊗ C that satisfies two density axioms (our own). These axioms ask that the linear spans of (C⊗1)Δ(C) and of (1⊗C)Δ(C) are dense in C ⊗ C. Without them the object is only a compact quantum semigroup.
 
@@ -2259,7 +2259,7 @@
 
 **Remember:** For A⁺ with an adjoined unit, K₀(A) is the kernel of K₀(A⁺) → K₀(ℂ) induced by the scalar map A⁺ → ℂ, matching K⁰(X) as the kernel at the added point of X⁺.
 
-*True by definition.* MSC 46L80 (K-theory and operator algebras (including cyclic theory)), 19K99, 55N15. arXiv math.OA, math.KT. Level 3: graduate.
+*True by definition.* MSC 46L80 (K-theory and operator algebras (including cyclic theory)), 19K99, 55N15. arXiv math.OA, math.KT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a C\*-algebra A, let A⁺ be A with a new unit adjoined, even if A already has one. Then K₀(A) is the kernel of the map K₀(A⁺) → K₀(ℂ) = ℤ induced by the scalar part A⁺ → ℂ. Compactly supported K⁰(X) is likewise the kernel of restriction from K⁰(X⁺) to the added point of the one-point compactification X⁺.
 
@@ -2277,7 +2277,7 @@
 
 **Remember:** For a unital C\*-algebra A, K₁(A) consists of unitary matrices over A identified whenever adding identity blocks lets a continuous path of unitaries join them.
 
-*True by definition. Confidence: medium.* MSC 46L80 (K-theory and operator algebras (including cyclic theory)), 19K99. arXiv math.OA, math.KT. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 46L80 (K-theory and operator algebras (including cyclic theory)), 19K99. arXiv math.OA, math.KT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a unital C\*-algebra A, K₁(A) is the set of classes of unitary matrices over A. Two unitaries have the same class when, after adding identity blocks to reach one size, a continuous path of unitaries joins them.
 
@@ -2293,7 +2293,7 @@
 
 **Remember:** For a unital C\*-algebra A, K₀(A) is the group completion under block sum of matrix projections p = p² = p\* modulo p = v\*v and q = vv\* for rectangular matrices v.
 
-*True by definition. Confidence: medium.* MSC 46L80 (K-theory and operator algebras (including cyclic theory)), 19K99. arXiv math.OA, math.KT. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 46L80 (K-theory and operator algebras (including cyclic theory)), 19K99. arXiv math.OA, math.KT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** For a unital C\*-algebra A, K₀(A) is built from projections p = p² = p\* in matrices of every finite size over A. Two projections p and q are equivalent when p = v\*v and q = vv\* for a rectangular matrix v over A. K₀(A) is the group completion of the equivalence classes under block sum.
 
@@ -2309,7 +2309,7 @@
 
 **Remember:** The multiplier algebra M(A) is the C\*-algebra containing A as an essential ideal, meeting every nonzero closed ideal, into which every other such algebra embeds uniquely fixing A.
 
-*True by definition.* MSC 46L85 (Noncommutative topology), 54D35, 46L05. arXiv math.OA, math.GN. Level 3: graduate.
+*True by definition.* MSC 46L85 (Noncommutative topology), 54D35, 46L05. arXiv math.OA, math.GN. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The multiplier algebra M(A) is the largest C\*-algebra containing A as an essential ideal, an ideal that meets every nonzero closed ideal nontrivially. Largest means that every C\*-algebra containing A as an essential ideal embeds uniquely into M(A) by a \*-homomorphism fixing A.
 
@@ -2327,7 +2327,7 @@
 
 **Remember:** A \*-homomorphism φ: A → B between C\*-algebras is nondegenerate when the products φ(a)b span a dense subset of B.
 
-*Rules out counterexamples.* MSC 46L85 (Noncommutative topology), 46L05, 54D45. arXiv math.OA, math.GN. Level 3: graduate.
+*Rules out counterexamples.* MSC 46L85 (Noncommutative topology), 46L05, 54D45. arXiv math.OA, math.GN. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A \*-homomorphism φ: A → B of C\*-algebras is nondegenerate when the products φ(a)b span a dense subset of B.
 
@@ -2343,7 +2343,7 @@
 
 **Remember:** The noncommutative torus A(θ) is generated by unitaries U, V with VU = exp(2πiθ)UV, mapping uniquely by a unital \*-homomorphism to any other such pair.
 
-*True by definition.* MSC 46L85 (Noncommutative topology), 46L55. arXiv math.OA. Level 3: graduate.
+*True by definition.* MSC 46L85 (Noncommutative topology), 46L55. arXiv math.OA. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** For θ ∈ ℝ, A(θ) is the universal unital C\*-algebra generated by unitaries U, V with VU = λUV, where λ = exp(2πiθ). Universal means that any two unitaries with this relation in a unital C\*-algebra are the images of U and V under one unital \*-homomorphism.
 
@@ -2363,7 +2363,7 @@
 
 **Remember:** A convex function on a real normed space is closed when it is the pointwise supremum of all continuous affine functions below it, each a continuous linear functional plus a constant.
 
-*True by definition. Confidence: medium.* MSC 46N10 (Applications of functional analysis in optimization, convex analysis, mathematical programming, economics), 49J45. arXiv math.FA, math.OC. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 46N10 (Applications of functional analysis in optimization, convex analysis, mathematical programming, economics), 49J45. arXiv math.FA, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Call a convex function on a real normed space closed if it is the pointwise supremum of the continuous affine functions below it. A continuous affine function is a continuous linear functional plus a constant.
 
@@ -2379,7 +2379,7 @@
 
 **Remember:** A locally convex space is Mackey complete when every sequence whose late differences xₘ − xₙ shrink into εB for one bounded absolutely convex set B converges.
 
-*Makes the theorem clean to state or prove.* MSC 46A03 (General theory of locally convex spaces), 58B10. arXiv math.FA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 46A03 (General theory of locally convex spaces), 58B10. arXiv math.FA. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A locally convex space is Mackey complete if every Mackey–Cauchy sequence converges. A sequence is Mackey–Cauchy if, for one bounded absolutely convex set B, its late differences xₘ − xₙ lie in εB for arbitrarily small ε &gt; 0.
 
@@ -2397,7 +2397,7 @@
 
 **Remember:** A webbed locally convex space has a countable-branching covering tree of absolutely convex sets C(s) where each branch has λₙ &gt; 0 making ∑λₙxₙ converge for xₙ in its nth set.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46A30 (Open mapping and closed graph theorems; completeness (including B-, B<sub>r</sub>-completeness)). arXiv math.FA. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46A30 (Open mapping and closed graph theorems; completeness (including B-, B<sub>r</sub>-completeness)). arXiv math.FA. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A web on a locally convex space is a family of absolutely convex sets C(s), indexed by the nonempty finite lists s of positive integers. The sets C(n) cover the space, and the sets C(s, n) cover C(s). A webbed space has a web in which, along every branch, some positive λₙ make ∑λₙxₙ converge for all xₙ in the nth set.
 
@@ -2413,7 +2413,7 @@
 
 **Remember:** A Banach space X has the UMD property when some 1 &lt; p &lt; ∞ and C &lt; ∞ bound every finite Lᵖ martingale difference sequence (dⱼ) and signs εⱼ = ±1 by ‖∑εⱼdⱼ‖ₚ ≤ C‖∑dⱼ‖ₚ.
 
-*Makes the theorem clean to state or prove.* MSC 46B09 (Probabilistic methods in Banach space theory), 42B30, 60G46. arXiv math.FA, math.CA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 46B09 (Probabilistic methods in Banach space theory), 42B30, 60G46. arXiv math.FA, math.CA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Banach space X has UMD (unconditional martingale differences) if changing the signs of martingale steps costs at most a fixed factor. For some 1 &lt; p &lt; ∞ and C &lt; ∞, every finite X-valued Lᵖ martingale difference sequence (dⱼ) and signs εⱼ = ±1 satisfy ‖∑εⱼdⱼ‖ₚ ≤ C‖∑dⱼ‖ₚ.
 
@@ -2431,7 +2431,7 @@
 
 **Remember:** A Banach space has type 2 if 𝔼‖∑εᵢxᵢ‖² ≤ C∑‖xᵢ‖² and cotype 2 if ∑‖xᵢ‖² ≤ D𝔼‖∑εᵢxᵢ‖² for uniform random signs εᵢ and universal constants C, D.
 
-*Makes the theorem clean to state or prove.* MSC 46B09 (Probabilistic methods in Banach space theory), 46C15. arXiv math.FA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 46B09 (Probabilistic methods in Banach space theory), 46C15. arXiv math.FA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let εᵢ be independent uniform random signs, and compare 𝔼‖∑εᵢxᵢ‖² with ∑‖xᵢ‖² for finite lists of vectors xᵢ. A Banach space has type 2 if 𝔼‖∑εᵢxᵢ‖² ≤ C∑‖xᵢ‖², with one constant C for all finite lists. It has cotype 2 if ∑‖xᵢ‖² ≤ D𝔼‖∑εᵢxᵢ‖², with one constant D.
 
@@ -2450,7 +2450,7 @@
 
 **Remember:** A Smith space is a complete Hausdorff compactly generated locally convex space containing a universal compact set K such that every compact subset lies in tK for some t &gt; 0.
 
-*Rules out counterexamples.* MSC 46B10 (Duality and reflexivity in normed linear and Banach spaces), 46A20. arXiv math.FA. Level 4: research.
+*Rules out counterexamples.* MSC 46B10 (Duality and reflexivity in normed linear and Banach spaces), 46A20. arXiv math.FA. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** A Smith space is a complete Hausdorff locally convex space whose topology is compactly generated and which contains a universal compact set K. Every compact subset must lie in tK for some t &gt; 0.
 
@@ -2469,7 +2469,7 @@
 
 **Remember:** A Banach space X is a Grothendieck space when every weak-\* convergent sequence in X\*, tested against X, also converges weakly against all of X\*\*.
 
-*True by definition. Confidence: medium.* MSC 46B10 (Duality and reflexivity in normed linear and Banach spaces). arXiv math.FA. Level 4: research.
+*True by definition. Confidence: medium.* MSC 46B10 (Duality and reflexivity in normed linear and Banach spaces). arXiv math.FA. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A Banach space X is a Grothendieck space if every weak-\* convergent sequence in the dual X\* also converges weakly. Weak-\* convergence tests against the elements of X, and weak convergence tests against all elements of X\*\*.
 
@@ -2488,7 +2488,7 @@
 
 **Remember:** For orthogonal projections P, Q onto closed Hilbert subspaces M, N, the angles from M to N are those in \[0, π/2\] whose squared cosines form the spectrum of PQ restricted to M.
 
-*True by definition.* MSC 46C05 (Hilbert and pre-Hilbert spaces: geometry and topology (including spaces with semidefinite inner product)), 47A15, 47A75. arXiv math.NA, math.FA. Level 4: research.
+*True by definition.* MSC 46C05 (Hilbert and pre-Hilbert spaces: geometry and topology (including spaces with semidefinite inner product)), 47A15, 47A75. arXiv math.NA, math.FA. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let P and Q be the orthogonal projections onto closed subspaces M and N of a Hilbert space. The operator PQ restricted to M is self-adjoint on M. The angles from M to N are the angles in \[0, π/2\] whose squared cosines are the points of its spectrum.
 
@@ -2506,7 +2506,7 @@
 
 **Remember:** A reproducing kernel K evaluates each entire function f of exponential type ≤ πΔ via f(w) = ⟨f, K(w,·)⟩ in the weighted Hilbert space.
 
-*True by definition. Confidence: medium.* MSC 46E22 (Hilbert spaces with reproducing kernels (= (proper) functional Hilbert spaces, including de Branges-Rovnyak and other structured spaces)), 11M41. arXiv math.NT, math.FA. Level 4: research.
+*True by definition. Confidence: medium.* MSC 46E22 (Hilbert spaces with reproducing kernels (= (proper) functional Hilbert spaces, including de Branges-Rovnyak and other structured spaces)), 11M41. arXiv math.NT, math.FA. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let H be the Hilbert space of entire functions of exponential type at most πΔ, with squared norm ∫ \|f(x)\|² W<sub>G</sub>(x) dx over ℝ. Here W<sub>G</sub> is the weight from the one-level density estimate. Its reproducing kernel K gives each point value as an inner product: f(w) = ⟨f, K(w,·)⟩.
 
@@ -2524,7 +2524,7 @@
 
 **Remember:** A kernel k has the complete Pick property when a norm-≤1 matrix multiplier takes xᵢ to Wᵢ iff \[k(xᵢ,xⱼ)(I − WᵢWⱼ\*)\] is positive semidefinite.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46E22 (Hilbert spaces with reproducing kernels (= (proper) functional Hilbert spaces, including de Branges-Rovnyak and other structured spaces)), 32E30, 47B32. arXiv math.CV, math.FA. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46E22 (Hilbert spaces with reproducing kernels (= (proper) functional Hilbert spaces, including de Branges-Rovnyak and other structured spaces)), 32E30, 47B32. arXiv math.CV, math.FA. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A multiplier of a reproducing kernel space with kernel k is a function that multiplies the space into itself. Take finitely many distinct points xᵢ and square matrices Wᵢ of one size. The complete Pick property says that a matrix-valued multiplier of norm at most one with values Wᵢ at xᵢ exists exactly when \[k(xᵢ,xⱼ)(I − WᵢWⱼ\*)\] is positive semidefinite.
 
@@ -2542,7 +2542,7 @@
 
 **Remember:** The largest-K norm \|u\|<sub>K</sub> of u ∈ L¹(Ω) is the supremum of ∫<sub>A</sub> \|u\| over measurable sets A of measure at most K.
 
-*True by definition.* MSC 46E30 (Spaces of measurable functions (L<sup>p-spaces</sup>, Orlicz spaces, Köthe function spaces, Lorentz spaces, rearrangement invariant spaces, ideal spaces, etc.)), 90C26. arXiv math.OC, math.FA. Level 4: research.
+*True by definition.* MSC 46E30 (Spaces of measurable functions (L<sup>p-spaces</sup>, Orlicz spaces, Köthe function spaces, Lorentz spaces, rearrangement invariant spaces, ideal spaces, etc.)), 90C26. arXiv math.OC, math.FA. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For u ∈ L¹(Ω) and K &gt; 0, the largest-K norm \|u\|<sub>K</sub> is the most mass of \|u\| that one set of measure at most K can hold. In symbols, it is the supremum of ∫<sub>A</sub> \|u\| over measurable sets A with μ(A) ≤ K.
 
@@ -2560,7 +2560,7 @@
 
 **Remember:** The H¹ capacity of an open G ⊂ ℝⁿ is inf ‖v‖² over v ≥ 1 a.e. on G, and for general sets is the infimum over open supersets.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 31B15. arXiv math.FA, math.AP. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 31B15. arXiv math.FA, math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The capacity of an open G ⊂ ℝⁿ is the infimum of ‖v‖² in H¹(ℝⁿ) over all v ≥ 1 almost everywhere on G. Any other set gets the infimum of the capacities of the open sets containing it.
 
@@ -2578,7 +2578,7 @@
 
 **Remember:** An ε-chain upper gradient g ≥ 0 bounds \|u(xₙ) − u(x₀)\| by ∑ᵢ d(xᵢ₋₁,xᵢ)(g(xᵢ₋₁)+g(xᵢ))/2 along every chain of steps ≤ ε.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 53C23. arXiv math.MG, math.FA. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 53C23. arXiv math.MG, math.FA. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An ε-chain upper gradient of u bounds the change of u along every chain of short steps, so it needs no continuous curves. For every list x₀,…,xₙ with step lengths dᵢ = d(xᵢ₋₁,xᵢ) ≤ ε, the nonnegative Borel function g must satisfy \|u(xₙ) − u(x₀)\| ≤ ∑ᵢ dᵢ(g(xᵢ₋₁)+g(xᵢ))/2. The chain Sobolev space is defined from these gradients by a limit as ε → 0, which we omit.
 
@@ -2596,7 +2596,7 @@
 
 **Remember:** Hˢ(Ω) restricts Hˢ(ℝⁿ) to Ω, Hˢ₀(Ω) closes compactly supported smooth functions in Hˢ(Ω), and ũ extends u by 0 outside Ω.
 
-*Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA, math.AP. Level 4: research.
+*Rules out counterexamples.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA, math.AP. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** On a bounded smooth domain Ω, Hˢ(Ω) holds the restrictions to Ω of functions in Hˢ(ℝⁿ). Hˢ₀(Ω) is the closure in Hˢ(Ω) of the smooth functions with compact support in Ω. The zero extension ũ equals u on Ω and 0 elsewhere.
 
@@ -2612,7 +2612,7 @@
 
 **Remember:** E is the H¹ᐟ²(Ω) functions whose first partials act continuously on H¹ᐟ²(Ω), and its trace extends smooth boundary restriction to L²(Γ).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 35J25, 35J67. arXiv math.AP. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems), 35J25, 35J67. arXiv math.AP. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The space E holds the functions v in H¹ᐟ²(Ω) whose first partial derivatives extend to continuous linear functionals on H¹ᐟ²(Ω). Its norm is the H¹ᐟ² norm plus the dual norms of these derivatives. The trace on E is the continuous extension to E of the restriction of smooth functions to the boundary Γ, with values in L²(Γ).
 
@@ -2630,7 +2630,7 @@
 
 **Remember:** The normalized Gagliardo integral multiplies ∫∫ \|u(x) − u(y)\|ᵖ/\|x − y\|ⁿ⁺ˢᵖ over Ω × Ω by (1 − s) for 0 &lt; s &lt; 1, 1 &lt; p &lt; ∞.
 
-*Makes the theorem clean to state or prove.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA, math.AP. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 46E35 (Sobolev spaces and other spaces of \`\`smooth'' functions, embedding theorems, trace theorems). arXiv math.FA, math.AP. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For 0 &lt; s &lt; 1 and 1 &lt; p &lt; ∞, the Gagliardo integral of u is ∫∫\|u(x) − u(y)\|ᵖ/\|x − y\|ⁿ⁺ˢᵖ over Ω × Ω. The normalized Gagliardo integral of Bourgain, Brezis and Mironescu is 1 − s times this integral.
 
@@ -2649,7 +2649,7 @@
 
 **Remember:** A Borel g ≥ 0 is an upper gradient of u if \|u(x) − u(y)\| ≤ ∫\_γ g on every rectifiable curve γ, and N¹,ᵖ is Lᵖ functions with g ∈ Lᵖ.
 
-*Makes the theorem clean to state or prove.* MSC 46E36 (Sobolev (and similar kinds of) spaces of functions on metric spaces; analysis on metric spaces), 30L99. arXiv math.FA, math.MG. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 46E36 (Sobolev (and similar kinds of) spaces of functions on metric spaces; analysis on metric spaces), 30L99. arXiv math.FA, math.MG. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Borel function g ≥ 0 is an upper gradient of u if \|u(x) − u(y)\| ≤ ∫\_γ g for every rectifiable curve γ from x to y. This uses only distances, curve lengths and a measure. The Newtonian space N¹,ᵖ consists of the u in Lᵖ that have an upper gradient in Lᵖ.
 
@@ -2669,7 +2669,7 @@
 
 **Remember:** The scaling degree of u at 0 is inf {ω ∈ ℝ : λ<sup>ω</sup> u(λ·) → 0 as λ ↓ 0 away from 0}, and its degree of divergence subtracts dimension n.
 
-*Rules out counterexamples. Confidence: medium.* MSC 46F10 (Operations with distributions and generalized functions), 81T15. arXiv math.AP, math-ph. Level 4: research.
+*Rules out counterexamples. Confidence: medium.* MSC 46F10 (Operations with distributions and generalized functions), 81T15. arXiv math.AP, math-ph. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The scaling degree of a distribution u at zero measures how fast u blows up there. It is the infimum of the real ω with λ<sup>ω</sup> u(λ·) → 0 as λ ↓ 0, as distributions away from zero. The degree of divergence is the scaling degree minus the dimension n.
 
@@ -2687,7 +2687,7 @@
 
 **Remember:** The special Colombeau algebra on Ω quotients smooth nets (u\_ε) with O(ε⁻ᴺ) derivatives on compact sets by those O(εᵐ) for all m.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46F30 (Generalized functions for nonlinear analysis (Rosinger, Colombeau, nonstandard, etc.)). arXiv math.FA, math.AP. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46F30 (Generalized functions for nonlinear analysis (Rosinger, Colombeau, nonstandard, etc.)). arXiv math.FA, math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** On an open set Ω ⊆ ℝⁿ, the special Colombeau algebra is a quotient of nets (u\_ε) of smooth functions, indexed by 0 &lt; ε &lt; 1. A net is moderate if on each compact set every derivative is O(ε⁻ᴺ) for some N, and negligible if it is O(εᵐ) for every m. The algebra is the moderate nets modulo the negligible nets.
 
@@ -2703,7 +2703,7 @@
 
 **Remember:** The Gelfand transform maps a Banach ring R into the Banach product ∏ K(s) of complete residue fields over its Berkovich spectrum ℳ(R).
 
-*True by definition.* MSC 46J05 (General theory of commutative topological algebras), 14G22, 54D35. arXiv math.AG, math.FA. Level 4: research.
+*True by definition.* MSC 46J05 (General theory of commutative topological algebras), 14G22, 54D35. arXiv math.AG, math.FA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Gelfand transform of a Banach ring R is the map from R to the product of the residue fields K(s), taken over all points s of the Berkovich spectrum ℳ(R). It sends x to the tuple of its images x<sub>s</sub>. The product is taken among Banach rings: it holds the tuples whose norms ‖x<sub>s</sub>‖ have a bound that does not depend on s, and its norm is the supremum of these norms. Each K(s) is the complete field with a multiplicative norm that the point s defines.
 
@@ -2724,7 +2724,7 @@
 
 **Remember:** The Banach product of complete multiplicatively normed fields K<sub>i</sub> is all uniformly bounded tuples (x<sub>i</sub>) under the norm sup<sub>i</sub> \|x<sub>i</sub>\|.
 
-*Makes the theorem clean to state or prove.* MSC 46J05 (General theory of commutative topological algebras), 54D35, 03C20. arXiv math.AG, math.FA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 46J05 (General theory of commutative topological algebras), 54D35, 03C20. arXiv math.AG, math.FA. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Banach field is a field that is complete for a multiplicative norm. The Banach product of Banach fields K<sub>i</sub>, for i in a set I, is the ring of all families (x<sub>i</sub>) with x<sub>i</sub> in K<sub>i</sub> and with the norms \|x<sub>i</sub>\| bounded independently of i. Its norm is the supremum of the \|x<sub>i</sub>\|, and it is the product in the category of Banach rings (rings complete for a norm).
 
@@ -2744,7 +2744,7 @@
 
 **Remember:** An operator system S is nuclear when its identity factors within ε on finite sets via unital completely positive maps S → Mₙ → S.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L07 (Operator spaces and completely bounded maps), 18A30. arXiv math.OA, math.FA. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L07 (Operator spaces and completely bounded maps), 18A30. arXiv math.OA, math.FA. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An operator system S, a unital self-adjoint space of bounded operators, is nuclear if its identity map factors approximately through matrix algebras (our own). That is, for every finite F ⊆ S and ε &gt; 0 there are unital completely positive maps u: S → Mₙ and v: Mₙ → S. They must satisfy ‖v(u(x)) − x‖ &lt; ε for every x ∈ F.
 
@@ -2762,7 +2762,7 @@
 
 **Remember:** A C\*-algebra A is σ-unital if it has a countable approximate unit: positive contractions eₙ with ‖eₙa − a‖ → 0 for all a ∈ A.
 
-*Rules out counterexamples.* MSC 46L08 (C<sup>\*-modules</sup>), 46L80. arXiv math.OA. Level 4: research.
+*Rules out counterexamples.* MSC 46L08 (C<sup>\*-modules</sup>), 46L80. arXiv math.OA. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A C\*-algebra A is σ-unital if it has a countable approximate unit. This is a sequence of positive contractions eₙ in A with ‖eₙa − a‖ → 0 for every a ∈ A.
 
@@ -2780,7 +2780,7 @@
 
 **Remember:** A C\*-probability space (A,ρ) with A ≠ ℂ and faithful GNS is selfless if its reduced free product with (C\*ᵣ(F∞),τ) embeds state-preservingly over A into an ultrapower.
 
-*Makes the theorem clean to state or prove.* MSC 46L09 (Free products of C<sup>\*-algebras</sup>), 46L35, 46L54. arXiv math.OA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 46L09 (Free products of C<sup>\*-algebras</sup>), 46L35, 46L54. arXiv math.OA. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A C\*-probability space (A,ρ), a unital C\*-algebra with a state, is selfless if an ultrapower of it already contains a free partner for A. Precisely, A ≠ ℂ, the GNS representation of ρ is faithful, and the reduced free product of (A,ρ) with (C\*ᵣ(F∞),τ) embeds into an ultrapower of (A,ρ). The embedding must preserve the states and restrict to the diagonal embedding on A.
 
@@ -2800,7 +2800,7 @@
 
 **Remember:** A natural transformation t between W\*-functors is bounded when a single constant C bounds every component norm ‖tₓ‖ ≤ C.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L10 (General theory of von Neumann algebras), 46L05, 18D20. arXiv math.OA, math.CT. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L10 (General theory of von Neumann algebras), 46L05, 18D20. arXiv math.OA, math.CT. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A natural transformation t between W\*-functors F, G is bounded if one finite constant C bounds every component: ‖tₓ‖ ≤ C for every object X.
 
@@ -2818,7 +2818,7 @@
 
 **Remember:** The Fuglede–Kadison determinant of T under normalized trace τ is Δ(T) = lim<sub>ε↓0</sub> exp(τ(log(√(T\*T) + εI))).
 
-*True by definition.* MSC 46L10 (General theory of von Neumann algebras), 11R06. arXiv math.OA, math.NT. Level 4: research.
+*True by definition.* MSC 46L10 (General theory of von Neumann algebras), 11R06. arXiv math.OA, math.NT. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Fuglede–Kadison determinant of an operator T in a finite von Neumann algebra with normalized trace τ is the exponential of the trace of log\|T\|, where \|T\| = √(T\*T). To allow a kernel, one takes Δ(T) = lim<sub>ε↓0</sub> exp(τ(log(\|T\|+εI))).
 
@@ -2836,7 +2836,7 @@
 
 **Remember:** An eigenstate of x with eigenvalue λ is a positive unital functional E satisfying E(yx) = λE(y) for all y, or equivalently E((x − λ)\*(x − λ)) = 0.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L30 (States of selfadjoint operator algebras), 47A10. arXiv math.OA, math.FA. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L30 (States of selfadjoint operator algebras), 47A10. arXiv math.OA, math.FA. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A state on a unital C\*-algebra is a positive linear functional E with E(1) = 1. An eigenstate of x with eigenvalue λ is a state E that sees x as the scalar λ: E(yx) = λE(y) for every y. Equivalently, E((x − λ)\*(x − λ)) = 0.
 
@@ -2854,7 +2854,7 @@
 
 **Remember:** A lax natural transformation between category-valued functors F, G gives T<sub>A</sub>: F(A) → G(A) and coherent comparisons G(f)T<sub>A</sub> ⇒ T<sub>B</sub> F(f).
 
-*Makes the theorem clean to state or prove.* MSC 46L30 (States of selfadjoint operator algebras), 18N10. arXiv math.OA, math.CT. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 46L30 (States of selfadjoint operator algebras), 18N10. arXiv math.OA, math.CT. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A lax natural transformation between two functors F and G into categories gives a functor T<sub>A</sub>: F(A) → G(A) for each object A. For each arrow f: A → B it also gives a comparison G(f)T<sub>A</sub> ⇒ T<sub>B</sub> F(f), which need not be an isomorphism. The comparisons are identities on identity arrows and compatible with composites.
 
@@ -2873,7 +2873,7 @@
 
 **Remember:** Connes's invariant S(M) is the intersection of the spectra of modular operators Δ\_φ over all faithful normal semifinite weights φ on M.
 
-*True by definition.* MSC 46L36 (Classification of factors), 46L10. arXiv math.OA. Level 4: research.
+*True by definition.* MSC 46L36 (Classification of factors), 46L10. arXiv math.OA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Each faithful normal semifinite weight φ on a von Neumann algebra M, for example a faithful normal state, has a modular operator Δ<sub>φ</sub>. It is a positive operator, and conjugation with its powers Δ<sub>φ</sub><sup>it</sup> is the modular flow. Connes's invariant S(M) is the intersection of the spectra of the operators Δ<sub>φ</sub> over all such φ.
 
@@ -2891,7 +2891,7 @@
 
 **Remember:** The crossed product M ⋊ ℝ is generated by M and unitaries implementing modular flow σ, with dual ℝ-action θ fixing M and multiplying them by phases.
 
-*Makes the theorem clean to state or prove.* MSC 46L36 (Classification of factors), 46L55, 46L10. arXiv math.OA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 46L36 (Classification of factors), 46L55, 46L10. arXiv math.OA. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a von Neumann algebra M with modular flow σ, the crossed product N = M ⋊ ℝ by σ is generated by M and unitaries that implement σ. It carries the dual action θ of ℝ, which fixes M and multiplies those unitaries by phases. B(L<sup>2</sup>(ℝ)) is the algebra of all bounded operators on L<sup>2</sup>(ℝ).
 
@@ -2910,7 +2910,7 @@
 
 **Remember:** For type II<sub>1</sub> factors N ⊂ M, the subfactor index \[M:N\] is the tracial dimension dim<sub>N</sub>(L<sup>2</sup>(M)) of M completed under ⟨a, b⟩ = tr(b\*a).
 
-*Makes the theorem clean to state or prove.* MSC 46L37 (Subfactors and their classification), 46L10. arXiv math.OA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 46L37 (Subfactors and their classification), 46L10. arXiv math.OA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A type II<sub>1</sub> factor is an infinite-dimensional factor with a tracial state; the tracial state tr is unique. The trace gives each Hilbert space on which M acts a dimension dim<sub>M</sub> in \[0, ∞\], which can be any non-negative real value. For a type II<sub>1</sub> factor N inside M, the index \[M:N\] is dim<sub>N</sub>(L<sup>2</sup>(M)), where L<sup>2</sup>(M) is the completion of M in the inner product ⟨a, b⟩ = tr(b\*a). For the von Neumann algebras of a group and a subgroup, when both are factors, this is the usual index of the subgroup.
 
@@ -2928,7 +2928,7 @@
 
 **Remember:** A trace τ ≥ 0 is additive with τ(ca) = cτ(a) and τ(a\*a) = τ(aa\*); type I and II factors have a faithful normal semifinite trace, type III none.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L51 (Noncommutative measure and integration), 46L10, 81P17. arXiv math.OA, quant-ph. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L51 (Noncommutative measure and integration), 46L10, 81P17. arXiv math.OA, quant-ph. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A trace on a von Neumann algebra is an additive map τ from its positive elements to \[0, ∞\] with τ(ca) = cτ(a) for c ≥ 0 and τ(a\*a) = τ(aa\*). A factor is a von Neumann algebra whose centre is the scalars. A factor of type I or II has a faithful normal trace that is finite on enough elements (a semifinite trace); a factor of type III has none.
 
@@ -2947,7 +2947,7 @@
 
 **Remember:** In a type II<sub>1</sub> factor with unique tracial state tr, a normal state φ(a) = tr(ρa) with ρ ≥ 0 and tr(ρ) = 1 has entropy S(φ) = −tr(ρ log ρ).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L51 (Noncommutative measure and integration), 81P17. arXiv math.OA, hep-th. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L51 (Noncommutative measure and integration), 81P17. arXiv math.OA, hep-th. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A type II<sub>1</sub> factor has a unique tracial state tr, a normal state with tr(ab) = tr(ba). Each normal state φ has a density operator ρ ≥ 0 with φ(a) = tr(ρa) and tr(ρ) = 1, and its entropy is S(φ) = −tr(ρ log ρ). In the algebra of N × N matrices with the usual trace, which has trace N on the identity, the same formula gives entropies from 0 to log N.
 
@@ -2966,7 +2966,7 @@
 
 **Remember:** A unital completely positive map F: B → A is ω-a.e. deterministic if F(bc)p = F(b)F(c)p for all b, c ∈ B and support projection p of ω.
 
-*Makes the theorem clean to state or prove.* MSC 46L53 (Noncommutative probability and statistics), 46L30, 81P45. arXiv math.OA, quant-ph. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 46L53 (Noncommutative probability and statistics), 46L30, 81P45. arXiv math.OA, quant-ph. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let F: B → A be a unital completely positive map and ω a state on A with support projection p. The map F is ω-almost everywhere deterministic if it preserves products wherever ω can see. In symbols, F(bc)p = F(b)F(c)p for all b, c ∈ B.
 
@@ -2984,7 +2984,7 @@
 
 **Remember:** Two maps G, H into B agree ξ-almost everywhere if G(a)p = H(a)p for all a, where p is the smallest projection with ξ(p) = 1.
 
-*Rules out counterexamples.* MSC 46L53 (Noncommutative probability and statistics), 46L30, 81P45. arXiv math.OA, quant-ph. Level 4: research.
+*Rules out counterexamples.* MSC 46L53 (Noncommutative probability and statistics), 46L30, 81P45. arXiv math.OA, quant-ph. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let ξ be a state on a finite-dimensional C\*-algebra B, with support projection p, the smallest projection with ξ(p) = 1. Two maps G and H into B agree ξ-almost everywhere if they agree wherever ξ can see. In symbols, G(a)p = H(a)p for every input a.
 
@@ -3002,7 +3002,7 @@
 
 **Remember:** For faithful states φ, ψ represented by ξ, η in the standard cone, Araki relative entropy is ∫ −log λ dμ(λ) for ξ's spectral measure μ of S\*S with S closing xξ ↦ x\*η.
 
-*True by definition.* MSC 46L53 (Noncommutative probability and statistics), 46L10. arXiv math.OA. Level 4: research.
+*True by definition.* MSC 46L53 (Noncommutative probability and statistics), 46L10. arXiv math.OA. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Represent faithful normal states φ and ψ of a von Neumann algebra M by unit vectors ξ and η in its standard positive cone. The relative modular operator is S\*S, where S is the closure of the antilinear map xξ ↦ x\*η. The Araki relative entropy is ∫ −log λ dμ(λ), where μ is the spectral measure of S\*S in the vector ξ.
 
@@ -3020,7 +3020,7 @@
 
 **Remember:** The entropy of a normal state ω relative to a faithful normal tracial state τ on M is sup {ω(h) − log τ(exp h) : h = h\* ∈ M}.
 
-*True by definition.* MSC 46L53 (Noncommutative probability and statistics). arXiv math.OA. Level 4: research.
+*True by definition.* MSC 46L53 (Noncommutative probability and statistics). arXiv math.OA. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let τ be a faithful normal tracial state on a von Neumann algebra M. The entropy of a normal state ω relative to τ is the best score over a set of tests. It is the supremum of ω(h) − log τ(exp h) over self-adjoint h ∈ M.
 
@@ -3036,7 +3036,7 @@
 
 **Remember:** A generalized Boolean dynamical system satisfies Condition (L) if its topological graph has no nonempty open set of base points of cycles without entrances.
 
-*Rules out counterexamples.* MSC 46L55 (Noncommutative dynamical systems), 46L05, 05C20. arXiv math.OA. Level 4: research.
+*Rules out counterexamples.* MSC 46L55 (Noncommutative dynamical systems), 46L05, 05C20. arXiv math.OA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A generalized Boolean dynamical system is a Boolean algebra with a family of actions indexed by labels, and it generalizes a directed graph. It satisfies Condition (L) if, in its associated topological graph, no nonempty open set of vertices consists of base points of cycles without entrances.
 
@@ -3057,7 +3057,7 @@
 
 **Remember:** An étale groupoid G with local homeomorphism source s and range r is effective when the interior of {g ∈ G : s(g) = r(g)} is the unit space.
 
-*Rules out counterexamples.* MSC 46L55 (Noncommutative dynamical systems), 22A22, 46L05. arXiv math.OA, math.DS. Level 4: research.
+*Rules out counterexamples.* MSC 46L55 (Noncommutative dynamical systems), 22A22, 46L05. arXiv math.OA, math.DS. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An étale groupoid is a groupoid G whose source map s and range map r are local homeomorphisms. It is effective if the interior of {g ∈ G : s(g) = r(g)} is the unit space. So no open set of loops contains anything beyond units.
 
@@ -3075,7 +3075,7 @@
 
 **Remember:** The Kronecker flow on 𝕋² sends (x,y) to (x+t, y+θt) with algebra C(𝕋²) ⋊ ℝ, and a complete transversal is a closed curve across flow lines meeting every orbit.
 
-*True by definition. Confidence: medium.* MSC 46L55 (Noncommutative dynamical systems), 46L85, 57R30. arXiv math.OA, math.DS. Level 4: research.
+*True by definition. Confidence: medium.* MSC 46L55 (Noncommutative dynamical systems), 46L85, 57R30. arXiv math.OA, math.DS. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Kronecker flow of slope θ on the torus 𝕋² = ℝ²/ℤ² sends (x,y) to (x+t, y+θt) at time t. Its C\*-algebra is the crossed product C(𝕋²) ⋊ ℝ. A complete transversal of the flow is a closed curve across the flow lines that meets every orbit.
 
@@ -3093,7 +3093,7 @@
 
 **Remember:** An equivalence of topological groupoids Γ, Λ is a space Z with commuting free proper left Γ- and right Λ-actions inducing Z/Λ ≅ Γ⁽⁰⁾ and Γ∖Z ≅ Λ⁽⁰⁾.
 
-*True by definition.* MSC 46L55 (Noncommutative dynamical systems), 22A22, 46L08. arXiv math.OA. Level 4: research.
+*True by definition.* MSC 46L55 (Noncommutative dynamical systems), 22A22, 46L08. arXiv math.OA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An equivalence between topological groupoids Γ and Λ is a space Z with a free and proper left action of Γ and a free and proper right action of Λ. The two actions commute. The anchor maps must induce homeomorphisms Z/Λ ≅ Γ⁽⁰⁾ and Γ∖Z ≅ Λ⁽⁰⁾, where ⁽⁰⁾ marks the unit space.
 
@@ -3111,7 +3111,7 @@
 
 **Remember:** An étale groupoid is minimal if every orbit is dense in the unit space, and effective if the interior of loops with equal source and range is the units.
 
-*Rules out counterexamples.* MSC 46L55 (Noncommutative dynamical systems), 22A22, 37A55. arXiv math.OA, math.DS. Level 4: research.
+*Rules out counterexamples.* MSC 46L55 (Noncommutative dynamical systems), 22A22, 37A55. arXiv math.OA, math.DS. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An étale groupoid is minimal if every orbit is dense in its unit space, so no nonempty proper open set of units is invariant. It is effective if the interior of the arrows with equal source and range consists exactly of the units.
 
@@ -3129,7 +3129,7 @@
 
 **Remember:** The outer modular flow of M sends time t to the modular flow σₜ of a faithful normal state modulo inner unitary conjugations in M.
 
-*True by definition.* MSC 46L55 (Noncommutative dynamical systems), 46L10. arXiv math.OA. Level 4: research.
+*True by definition.* MSC 46L55 (Noncommutative dynamical systems), 46L10. arXiv math.OA. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Tomita–Takesaki theory attaches to each faithful normal state on a von Neumann algebra M an automorphism group σₜ, its modular flow. The outer modular flow of M sends each time t to the class of σₜ modulo inner automorphisms, which are conjugations by unitaries of M.
 
@@ -3147,7 +3147,7 @@
 
 **Remember:** The dual action of Ĝ on A ⋊ G makes each character γ fix A and scale each implementing unitary uₛ by γ(s).
 
-*Makes the theorem clean to state or prove.* MSC 46L55 (Noncommutative dynamical systems), 46L05. arXiv math.OA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 46L55 (Noncommutative dynamical systems), 46L05. arXiv math.OA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let a locally compact abelian group G act strongly continuously on a C\*-algebra A, with crossed product A ⋊ G. The dual action is an action of the character group Ĝ on A ⋊ G. A character γ fixes the canonical copy of A and multiplies each implementing unitary uₛ by the number γ(s).
 
@@ -3165,7 +3165,7 @@
 
 **Remember:** A β-KMS state satisfies φ(aσ<sub>iβ</sub>(b)) = φ(ba), while the Bost–Connes flow scales isometries μₙ by n<sup>it</sup> and fixes ℚ/ℤ unitaries e(r).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L55 (Noncommutative dynamical systems), 11M06, 82B10. arXiv math.OA, math.NT. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L55 (Noncommutative dynamical systems), 11M06, 82B10. arXiv math.OA, math.NT. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let A be a C\*-algebra with a group σₜ of automorphisms, the time evolution. A KMS state at inverse temperature β is a state φ (a positive linear functional with φ(1) = 1) with φ(a·σ<sub>iβ</sub>(b)) = φ(ba) for all a, b in a dense subalgebra on which σₜ extends to complex t; for matrices it is the Gibbs state. The Bost–Connes algebra is the universal C\*-algebra with isometries μₙ (n ≥ 1) and unitaries e(r) (r in ℚ/ℤ) such that μₙμₘ = μₙₘ, μₙ\*μₘ = μₘμₙ\* for coprime n and m, e(r)e(s) = e(r + s), and μₙe(r)μₙ\* is the mean of the e(s) with ns = r. It acts on the Hilbert space with basis ε₁, ε₂, … by μₙε<sub>k</sub> = ε<sub>nk</sub> and e(r)ε<sub>k</sub> = exp(2πikr)ε<sub>k</sub>. Its time evolution is σₜ(μₙ) = n<sup>it</sup>μₙ, σₜ(e(r)) = e(r), given by the operator H with Hε<sub>k</sub> = (log k)ε<sub>k</sub>.
 
@@ -3183,7 +3183,7 @@
 
 **Remember:** The continuous core of M is its crossed product by the modular flow σₜ, generated by M and unitaries λₜ satisfying λₜxλₜ\* = σₜ(x).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L55 (Noncommutative dynamical systems), 46L10. arXiv math.OA. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L55 (Noncommutative dynamical systems), 46L10. arXiv math.OA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Tomita–Takesaki theory attaches to each faithful normal state on a von Neumann algebra M an automorphism group σₜ, its modular flow. The continuous core is the crossed product of M by σ, generated by M and unitaries λₜ with λₜxλₜ\* = σₜ(x). For each real s, its dual action fixes M and multiplies each λₜ by exp(ist).
 
@@ -3201,7 +3201,7 @@
 
 **Remember:** The crossed product M ⋊ ℝ by the modular flow σ<sub>t</sub> adjoins unitaries λ<sub>t</sub> = h<sup>it</sup> implementing σ<sub>t</sub>, with dual action θ<sub>s</sub> scaling h by exp(−s).
 
-*Makes the theorem clean to state or prove.* MSC 46L55 (Noncommutative dynamical systems), 46L10, 81T05. arXiv math.OA, hep-th. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 46L55 (Noncommutative dynamical systems), 46L10, 81T05. arXiv math.OA, hep-th. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Tomita–Takesaki theory gives each faithful normal state φ on a von Neumann algebra M a one-parameter group of automorphisms σ<sub>t</sub>, the modular flow. The crossed product M ⋊ ℝ by this flow is generated by M and a one-parameter unitary group λ<sub>t</sub> = h<sup>it</sup>, with h a positive operator and λ<sub>t</sub> a λ<sub>t</sub>\* = σ<sub>t</sub>(a). Its dual action θ<sub>s</sub> fixes M and multiplies λ<sub>t</sub> by exp(−ist), so it sends h to exp(−s)h.
 
@@ -3220,7 +3220,7 @@
 
 **Remember:** In A ⋊ G with u<sub>g</sub> a u<sub>g</sub>\* = g·a, the dual action of Ĝ makes each character χ fix A and multiply each u<sub>g</sub> by χ(g).
 
-*Makes the theorem clean to state or prove.* MSC 46L55 (Noncommutative dynamical systems), 46L10. arXiv math.OA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 46L55 (Noncommutative dynamical systems), 46L10. arXiv math.OA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let a locally compact abelian group G act on a von Neumann algebra A. The crossed product A ⋊ G is generated by a copy of A and unitaries u<sub>g</sub>, one for each g in G, with u<sub>g</sub> a u<sub>g</sub>\* = g·a. The dual action is an action of the character group Ĝ on A ⋊ G: a character χ fixes every element of A and multiplies each u<sub>g</sub> by the number χ(g).
 
@@ -3239,7 +3239,7 @@
 
 **Remember:** A state ω is β-KMS for α if each pair A, B has a bounded continuous F on 0 ≤ Im z ≤ β, holomorphic inside, with F(t) = ω(Aαₜ(B)) and F(t+iβ) = ω(αₜ(B)A).
 
-*Makes the theorem clean to state or prove.* MSC 46L60 (Applications of selfadjoint operator algebras to physics), 82B10. arXiv math.OA, math-ph. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 46L60 (Applications of selfadjoint operator algebras to physics), 82B10. arXiv math.OA, math-ph. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let α be a weakly continuous automorphism group on B(H), and let β &gt; 0. A state ω is β-KMS if each pair A, B has one bounded continuous function F on the strip 0 ≤ Im z ≤ β, holomorphic inside. Its edges carry the two orders of multiplication: F(t) = ω(Aαₜ(B)) and F(t+iβ) = ω(αₜ(B)A) for every real t.
 
@@ -3257,7 +3257,7 @@
 
 **Remember:** The Rieffel deformation A(Θ) of a C\*-algebra A with an ℝⁿ-action consists of the multipliers of A ⋊ ℝⁿ fixed by the Θ-twisted dual action.
 
-*True by definition.* MSC 46L65 (Quantizations, deformations for selfadjoint operator algebras), 46L80. arXiv math.OA, math.KT. Level 4: research.
+*True by definition.* MSC 46L65 (Quantizations, deformations for selfadjoint operator algebras), 46L80. arXiv math.OA, math.KT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Rieffel deformation A(Θ) of a C\*-algebra A with an action of ℝⁿ depends on a real skew matrix Θ. Kasprzak builds A(Θ) inside the multipliers of the crossed product B = A ⋊ ℝⁿ. It consists of the multipliers fixed by the dual action twisted by Θ, with continuity conditions that we omit.
 
@@ -3276,7 +3276,7 @@
 
 **Remember:** A C\*-algebra is nuclear when its algebraic tensor product with any C\*-algebra has a unique C\*-norm, and Rieffel deformation A(Θ) twists A's product by a real skew matrix Θ.
 
-*True by definition. Confidence: medium.* MSC 46L65 (Quantizations, deformations for selfadjoint operator algebras), 46L05. arXiv math.OA. Level 4: research.
+*True by definition. Confidence: medium.* MSC 46L65 (Quantizations, deformations for selfadjoint operator algebras), 46L05. arXiv math.OA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A C\*-algebra is nuclear if its algebraic tensor product with every C\*-algebra has a unique C\*-norm. The Rieffel deformation A(Θ) of a C\*-algebra A with an action of ℝⁿ twists the product of A by a real skew matrix Θ.
 
@@ -3294,7 +3294,7 @@
 
 **Remember:** A strict deformation quantization on ħ = 1/N gives linear adjoint-preserving maps Qħ from a dense Poisson \*-algebra into C\*-algebras recovering norms, products, and {f,g} as N → ∞.
 
-*Makes the theorem clean to state or prove.* MSC 46L65 (Quantizations, deformations for selfadjoint operator algebras), 53D50. arXiv math.OA, math.SG. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 46L65 (Quantizations, deformations for selfadjoint operator algebras), 53D50. arXiv math.OA, math.SG. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A strict deformation quantization on the values ħ = 1/N gives, for each N, a C\*-algebra and a linear adjoint-preserving map Qħ into it. The map is defined on a dense Poisson \*-algebra of functions, and its image generates the C\*-algebra. As N → ∞, norms, products and commutators must become classical: ‖Qħ(f)‖ → ‖f‖∞, ‖Qħ(f)Qħ(g) − Qħ(fg)‖ → 0 and ‖\[Qħ(f),Qħ(g)\]/(iħ) − Qħ({f,g})‖ → 0.
 
@@ -3314,7 +3314,7 @@
 
 **Remember:** Rieffel deformation A(Θ) of a C\*-algebra A with a 𝕋ⁿ-action multiplies ab for a ∈ A(p), b ∈ A(q) by exp(2πi⟨Θp,q⟩) and completes the span in a C\*-norm.
 
-*True by definition. Confidence: medium.* MSC 46L65 (Quantizations, deformations for selfadjoint operator algebras), 46L85. arXiv math.OA. Level 4: research.
+*True by definition. Confidence: medium.* MSC 46L65 (Quantizations, deformations for selfadjoint operator algebras), 46L85. arXiv math.OA. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let the torus 𝕋ⁿ act on a C\*-algebra A, and let A(p) be the elements that transform by the character p ∈ ℤⁿ. Rieffel deformation by a real skew matrix Θ replaces the product ab of a ∈ A(p) and b ∈ A(q) by exp(2πi⟨Θp,q⟩)ab. The deformed algebra A(Θ) is the completion of the span of the subspaces A(p) in a suitable C\*-norm.
 
@@ -3332,7 +3332,7 @@
 
 **Remember:** A convolution semigroup on 𝔾 is a weak-\* continuous family of states μₜ for t ≥ 0 with μ₀ the counit and μₛ⋆μₜ = μₛ₊ₜ, adjoint-invariant if Γ's adjoint action fixes each μₜ.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L65 (Quantizations, deformations for selfadjoint operator algebras), 46L67. arXiv math.OA. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L65 (Quantizations, deformations for selfadjoint operator algebras), 46L67. arXiv math.OA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let Γ be an abelian closed subgroup of a locally compact quantum group 𝔾. A convolution semigroup on 𝔾 is a weak-\* continuous family of states μₜ, t ≥ 0, with μ₀ the counit and μₛ⋆μₜ = μₛ₊ₜ. It is adjoint-invariant if the adjoint action of Γ leaves each μₜ unchanged.
 
@@ -3350,7 +3350,7 @@
 
 **Remember:** An idempotent state φ on a compact quantum group obeys φ⋆φ = φ, is a Haar idempotent when pulled back from a quantum subgroup's Haar state, and has null space {f : φ(f\*f) = 0}.
 
-*Rules out counterexamples. Confidence: medium.* MSC 46L67 (Quantum groups (operator algebraic aspects)), 60B15. arXiv math.OA, math.QA. Level 4: research.
+*Rules out counterexamples. Confidence: medium.* MSC 46L67 (Quantum groups (operator algebraic aspects)), 60B15. arXiv math.OA, math.QA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An idempotent state φ on a compact quantum group is one with φ⋆φ = φ. It is a Haar idempotent when it is the Haar state of a quantum subgroup H, pulled back along C(G) → C(H). Its null space is the set of f with φ(f\*f) = 0, which is always a left ideal.
 
@@ -3370,7 +3370,7 @@
 
 **Remember:** The quantum automorphism group of (B, ψ) carries the universal action α preserving ψ via (ψ⊗id)α(b) = ψ(b)1, factoring every other ψ-preserving action uniquely.
 
-*Rules out counterexamples. Confidence: medium.* MSC 46L67 (Quantum groups (operator algebraic aspects)), 58B32. arXiv math.OA, math.QA. Level 4: research.
+*Rules out counterexamples. Confidence: medium.* MSC 46L67 (Quantum groups (operator algebraic aspects)), 58B32. arXiv math.OA, math.QA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An action α of a compact quantum group on a C\*-algebra B preserves a state ψ if (ψ⊗id)α(b) = ψ(b)1 for all b ∈ B. A ψ-preserving action is universal if every other ψ-preserving action comes from it by a unique compact quantum group morphism. The acting quantum group is then the quantum automorphism group of (B, ψ).
 
@@ -3388,7 +3388,7 @@
 
 **Remember:** Monoidal equivalence equates finite-dimensional unitary representation C\*-tensor categories, and fusion rules count irreducibles inside tensor products of irreducibles.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L67 (Quantum groups (operator algebraic aspects)), 18M05. arXiv math.OA, math.QA. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L67 (Quantum groups (operator algebraic aspects)), 18M05. arXiv math.OA, math.QA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Two compact quantum groups are monoidally equivalent if their finite-dimensional unitary representation categories are equivalent as C\*-tensor categories. The fusion rules of a compact quantum group are the multiplicities of irreducible representations in tensor products of irreducible representations.
 
@@ -3406,7 +3406,7 @@
 
 **Remember:** A locally compact quantum group is a von Neumann algebra M with coassociative Δ: M → M ⊗̄ M and faithful normal semifinite Haar weights obeying φ((ω⊗id)Δx) = ω(1)φ(x) and its mirror.
 
-*Makes the theorem clean to state or prove.* MSC 46L67 (Quantum groups (operator algebraic aspects)), 58B32. arXiv math.OA, math.QA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 46L67 (Quantum groups (operator algebraic aspects)), 58B32. arXiv math.OA, math.QA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A locally compact quantum group is a von Neumann algebra M with a normal unital coassociative \*-homomorphism Δ: M → M ⊗̄ M. Its axioms require a left-invariant and a right-invariant faithful normal semifinite weight, the quantum Haar weights, which build the regular representation. Left invariance means φ((ω⊗id)Δx) = ω(1)φ(x) for normal positive ω and positive x with φ(x) &lt; ∞, and right invariance is the mirror condition.
 
@@ -3424,7 +3424,7 @@
 
 **Remember:** The reduced algebra Cᵣ(G) of a compact quantum group is the GNS image of C(G) for its Haar state h, dividing out elements a with h(a\*a) = 0.
 
-*Rules out counterexamples.* MSC 46L67 (Quantum groups (operator algebraic aspects)), 46L30. arXiv math.OA. Level 4: research.
+*Rules out counterexamples.* MSC 46L67 (Quantum groups (operator algebraic aspects)), 46L30. arXiv math.OA. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The reduced algebra Cᵣ(G) of a compact quantum group is the image of C(G) in the GNS representation of its Haar state h. This divides out the elements a with h(a\*a) = 0, the ones that h cannot see.
 
@@ -3440,7 +3440,7 @@
 
 **Remember:** A dense subalgebra 𝒜 ⊂ A is closed under holomorphic functional calculus if f(a) ∈ 𝒜 whenever a ∈ 𝒜 and f is holomorphic near the spectrum of a.
 
-*Makes the theorem clean to state or prove.* MSC 46L80 (K-theory and operator algebras (including cyclic theory)), 58B34, 46H30. arXiv math.OA, math.KT. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 46L80 (K-theory and operator algebras (including cyclic theory)), 58B34, 46H30. arXiv math.OA, math.KT. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** Let 𝒜 be a dense subalgebra of a C\*-algebra A. It is closed under holomorphic functional calculus if f(a) ∈ 𝒜 for every a ∈ 𝒜 and every f holomorphic near the spectrum of a. An example is C∞(M) inside C(M) for a compact manifold M (our own).
 
@@ -3458,7 +3458,7 @@
 
 **Remember:** In rotation algebra A<sub>θ</sub> with VU = exp(2πiθ)UV and unique trace τ, the integrated density of states at a gap E of h = U+U\*+λ(V+V\*) is τ(P<sub>E</sub>) for the (−∞, E\] projection P<sub>E</sub>.
 
-*True by definition. Confidence: medium.* MSC 46L80 (K-theory and operator algebras (including cyclic theory)), 47B36, 81Q10. arXiv math.OA, math-ph. Level 4: research.
+*True by definition. Confidence: medium.* MSC 46L80 (K-theory and operator algebras (including cyclic theory)), 47B36, 81Q10. arXiv math.OA, math-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For irrational θ, the rotation algebra A<sub>θ</sub> is generated by unitaries U and V with VU = exp(2πiθ)UV, and it has a unique tracial state τ. Let h = U + U\* + λ(V + V\*). If E lies in a gap of the spectrum of h, the spectral projection P<sub>E</sub> of h for (−∞, E\] is a continuous function of h, so it lies in A<sub>θ</sub>. The integrated density of states at E is defined as τ(P<sub>E</sub>); the older definition counts the eigenvalues below E per unit length in large boxes.
 
@@ -3478,7 +3478,7 @@
 
 **Remember:** The stabilization of a C\*-algebra A is its spatial tensor product A ⊗ 𝒦 with the compact operators 𝒦 on a separable infinite-dimensional Hilbert space.
 
-*Rules out counterexamples.* MSC 46L80 (K-theory and operator algebras (including cyclic theory)), 19D50. arXiv math.KT, math.OA. Level 4: research.
+*Rules out counterexamples.* MSC 46L80 (K-theory and operator algebras (including cyclic theory)), 19D50. arXiv math.KT, math.OA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The stabilization of a C\*-algebra A is A ⊗ 𝒦, its spatial tensor product with the compact operators 𝒦 on a separable infinite-dimensional Hilbert space.
 
@@ -3497,7 +3497,7 @@
 
 **Remember:** The Pimsner–Voiculescu Toeplitz algebra of an automorphism α of A is generated by a ⊗ 1 and au ⊗ S for a ∈ A, with u ∈ A ⋊α ℤ implementing α and unilateral shift S.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L80 (K-theory and operator algebras (including cyclic theory)), 46L55. arXiv math.OA, math.KT. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L80 (K-theory and operator algebras (including cyclic theory)), 46L55. arXiv math.OA, math.KT. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Pimsner–Voiculescu Toeplitz algebra of an automorphism α of a C\*-algebra A is generated by a ⊗ 1 and au ⊗ S for a ∈ A. Here u is the unitary in A ⋊α ℤ that implements α, and S is the unilateral shift.
 
@@ -3515,7 +3515,7 @@
 
 **Remember:** An A-correspondence E is a right Hilbert A-module with adjointable left A-action; for separable A, countably generated E, and compact left action, (E, 0) gives \[E\] ∈ KK(A,A).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L80 (K-theory and operator algebras (including cyclic theory)), 19K35, 46L08. arXiv math.OA, math.KT. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 46L80 (K-theory and operator algebras (including cyclic theory)), 19K35, 46L08. arXiv math.OA, math.KT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An A-correspondence is a right Hilbert A-module E with a left action of A by adjointable operators. Suppose A is separable, E is countably generated and A acts by compact operators. Then (E, 0) is a Kasparov cycle, so E gives a class \[E\] in KK(A,A), which acts on K∗(A) by the Kasparov product.
 
@@ -3533,7 +3533,7 @@
 
 **Remember:** Prim(A) consists of the kernels of irreducible representations of A, carrying the hull–kernel topology whose closed sets are the primitive ideals containing a given ideal.
 
-*True by definition.* MSC 46L85 (Noncommutative topology), 46L08. arXiv math.OA. Level 4: research.
+*True by definition.* MSC 46L85 (Noncommutative topology), 46L08. arXiv math.OA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The primitive ideal space Prim(A) of a C\*-algebra A is the set of kernels of its irreducible representations. It carries the hull–kernel topology: each closed set consists of the primitive ideals that contain a given ideal.
 
@@ -3551,7 +3551,7 @@
 
 **Remember:** The noncommutative torus A(θ) for θ ≠ 0 is the crossed product C(ℝ/ℤ) ⋊ θℤ where θℤ acts on ℝ/ℤ by rotation by 2πθ.
 
-*True by definition.* MSC 46L85 (Noncommutative topology), 46L55, 58B34. arXiv math.OA. Level 4: research.
+*True by definition.* MSC 46L85 (Noncommutative topology), 46L55, 58B34. arXiv math.OA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For real θ ≠ 0, the noncommutative torus A(θ) is the crossed product C(ℝ/ℤ) ⋊ θℤ, in which θ rotates the circle ℝ/ℤ through the angle 2πθ. So A(θ) comes from the line ℝ and two lattices: ℤ divides it out and θℤ acts on the quotient (our own).
 
@@ -3572,7 +3572,7 @@
 
 **Remember:** Liquidification L left-adjoins the inclusion of liquid condensed ℂ-vector spaces, making L(V) and L(W) have liquid tensor product L(V ⊗ W), with O(D) germs near closed disc D.
 
-*Makes the theorem clean to state or prove.* MSC 46M05 (Tensor products in functional analysis), 46A32, 32A38. arXiv math.FA, math.CV. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 46M05 (Tensor products in functional analysis), 46A32, 32A38. arXiv math.FA, math.CV. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** Condensed complex vector spaces are a substitute for topological vector spaces, and liquidification L is the left adjoint to the inclusion of the liquid ones. For condensed complex vector spaces V and W, the liquid tensor product of L(V) and L(W) is L(V ⊗ W). Let O(D) be the space of germs of holomorphic functions near a closed disc D.
 
@@ -3591,7 +3591,7 @@
 
 **Remember:** The almost unit ball of a Banach A-module is its closed unit ball, treating modules killed by all pⁿ-th roots of the topologically nilpotent unit ϖ as zero.
 
-*Rules out counterexamples. Confidence: medium.* MSC 46S10 (Functional analysis over fields other than ℝ or ℂ or the quaternions; non-Archimedean functional analysis), 46H25, 13J10. arXiv math.NT, math.FA. Level 4: research.
+*Rules out counterexamples. Confidence: medium.* MSC 46S10 (Functional analysis over fields other than ℝ or ℂ or the quaternions; non-Archimedean functional analysis), 46H25, 13J10. arXiv math.NT, math.FA. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let A be a Banach ring with a norm-multiplicative, topologically nilpotent unit ϖ, ‖ϖ‖ ≤ 1, with compatible pⁿ-th roots of norm ‖ϖ‖<sup>(1/pⁿ)</sup>. The almost unit ball of a Banach A-module is its closed unit ball, with modules killed by all roots of ϖ treated as zero.
 
@@ -3609,7 +3609,7 @@
 
 **Remember:** The derived solid tensor product ⊗ᴸ solidifies the derived condensed tensor product, and a solid A-complex M is derived I-complete if M → Rlimₙ(M ⊗ᴸ<sub>A</sub> A/Iⁿ) is an equivalence.
 
-*Rules out counterexamples.* MSC 46S10 (Functional analysis over fields other than ℝ or ℂ or the quaternions; non-Archimedean functional analysis), 13J10, 13D09. arXiv math.AG, math.AC. Level 4: research.
+*Rules out counterexamples.* MSC 46S10 (Functional analysis over fields other than ℝ or ℂ or the quaternions; non-Archimedean functional analysis), 13J10, 13D09. arXiv math.AG, math.AC. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Solid modules are a class of condensed modules, and solidification is the left adjoint to their inclusion. The derived solid tensor product ⊗ᴸ is the solidification of the derived condensed tensor product. A complex M of solid A-modules is derived I-complete, for an ideal I of A, if M → Rlimₙ(M ⊗ᴸ<sub>A</sub> A/Iⁿ) is an equivalence.
 
@@ -3628,7 +3628,7 @@
 
 **Remember:** A condensed abelian group is solid if every map from a profinite set S = lim Sᵢ into it extends uniquely to a homomorphism from the completed free group ℤ\[S\]■ = lim ℤ\[Sᵢ\].
 
-*True by definition.* MSC 46S10 (Functional analysis over fields other than ℝ or ℂ or the quaternions; non-Archimedean functional analysis), 18F20. arXiv math.AG, math.FA. Level 4: research.
+*True by definition.* MSC 46S10 (Functional analysis over fields other than ℝ or ℂ or the quaternions; non-Archimedean functional analysis), 18F20. arXiv math.AG, math.FA. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** For a profinite set S = lim Sᵢ, let ℤ\[S\]■ = lim ℤ\[Sᵢ\], the completed free group on S. A condensed abelian group, a sheaf of abelian groups on profinite sets, is solid if every map from S into it extends uniquely to a group map from ℤ\[S\]■.
 

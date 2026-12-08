@@ -2,7 +2,7 @@
 
 **Remember:** Inversion in the unit circle sends each nonzero plane point x to x/‖x‖², on the same ray at reciprocal distance.
 
-*True by definition.* MSC 51B10 (Möbius geometries). arXiv math.MG. Level 1: early undergraduate.
+*True by definition.* MSC 51B10 (Möbius geometries). arXiv math.MG. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Inversion in the unit circle sends each nonzero point x of the plane to x/‖x‖², the point on the same ray at the reciprocal distance.
 
@@ -18,7 +18,7 @@
 
 **Remember:** A glide reflection reflects the plane across a line and then translates by a nonzero glide vector parallel to that line.
 
-*Rules out counterexamples.* MSC 51F15 (Reflection groups, reflection geometries). arXiv math.MG, math.GR. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 51F15 (Reflection groups, reflection geometries). arXiv math.MG, math.GR. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A glide reflection reflects the plane across a line and then shifts it by a nonzero vector parallel to that line, the glide vector. The reflection leaves the glide vector unchanged.
 
@@ -34,7 +34,7 @@
 
 **Remember:** The dot product of two vectors u and v is defined from lengths by u·v = ½(\|u\|² + \|v\|² − \|u − v\|²), where \|u\| is distance from the origin.
 
-*True by definition. Confidence: medium.* MSC 51F20 (Congruence and orthogonality in metric geometry), 20H15. arXiv math.GR, math.MG. Level 1: early undergraduate.
+*True by definition. Confidence: medium.* MSC 51F20 (Congruence and orthogonality in metric geometry), 20H15. arXiv math.GR, math.MG. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The dot product of two vectors u and v is defined from lengths by u·v = ½(\|u\|² + \|v\|² − \|u − v\|²). Here \|u\| is the distance from the origin to u. Expanding \|u − v\|² shows that the formula agrees with the coordinate dot product (our own).
 
@@ -50,7 +50,7 @@
 
 **Remember:** A cyclic quadrilateral ABCD consists of four distinct points ordered around a circle, so AC and BD join opposite vertices as diagonals.
 
-*Rules out counterexamples.* MSC 51M04 (Elementary problems in Euclidean geometries). arXiv math.MG. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 51M04 (Elementary problems in Euclidean geometries). arXiv math.MG. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A cyclic quadrilateral ABCD has four distinct points on a circle, named in their order around the circle. This order makes AC and BD join opposite vertices, so they are the diagonals.
 
@@ -66,7 +66,7 @@
 
 **Remember:** The angle between nonzero vectors u and v is the θ ∈ \[0, π\] with cos θ = u·v/(\|u\|\|v\|), where u·v sums coordinate products and \|u\| = √(u·u).
 
-*True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries), 15A63. arXiv math.MG, math.HO. Level 1: early undergraduate.
+*True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries), 15A63. arXiv math.MG, math.HO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The angle between nonzero vectors u and v is the number θ in \[0,π\] with cos θ = u·v/(\|u\|\|v\|). Here u·v is the sum of the products of matching coordinates, and \|u\| = √(u·u). The Cauchy–Schwarz inequality puts this quotient in \[−1,1\], so θ exists.
 
@@ -84,7 +84,7 @@
 
 **Remember:** A regular convex polygon has both equal sides and equal angles, unlike a merely equilateral polygon.
 
-*Rules out counterexamples.* MSC 51M04 (Elementary problems in Euclidean geometries). arXiv math.MG. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 51M04 (Elementary problems in Euclidean geometries). arXiv math.MG. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A regular convex polygon has equal sides and equal angles, so walking around it takes equal steps and the same turn at every vertex. Equal sides alone give only an equilateral polygon.
 
@@ -102,7 +102,7 @@
 
 **Remember:** The perpendicular bisector of segment AB is the set of points P with PA = PB.
 
-*True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries). arXiv math.MG, math.HO. Level 1: early undergraduate.
+*True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries). arXiv math.MG, math.HO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Define the perpendicular bisector of a segment AB as the set of points P with PA = PB. Subtracting the squared-distance equations in coordinates shows that this set is the line through the midpoint of AB at right angles to AB.
 
@@ -118,7 +118,7 @@
 
 **Remember:** The internal angle bisector at a vertex consists of the vertex and all points inside the angle equidistant from its two side lines.
 
-*True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries). arXiv math.MG. Level 1: early undergraduate.
+*True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries). arXiv math.MG. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The internal angle bisector at a vertex is the vertex together with the points inside the angle equally distant from its two side lines. Congruent right triangles show that this agrees with splitting the angle into two equal angles (our own).
 
@@ -136,7 +136,7 @@
 
 **Remember:** The midpoint of a segment PQ is the average (P + Q)/2 of its endpoints' position vectors.
 
-*True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries), 51N10. arXiv math.MG. Level 1: early undergraduate.
+*True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries), 51N10. arXiv math.MG. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The midpoint of a segment PQ is the average (P + Q)/2 of the position vectors of its endpoints.
 
@@ -152,7 +152,7 @@
 
 **Remember:** The signed length of AB on a directed line is the coordinate of B minus the coordinate of A.
 
-*Makes the theorem clean to state or prove.* MSC 51M04 (Elementary problems in Euclidean geometries), 51A20. arXiv math.MG. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove.* MSC 51M04 (Elementary problems in Euclidean geometries), 51A20. arXiv math.MG. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The signed length AB of a segment on a directed line is the coordinate of B minus the coordinate of A. So a ratio such as AF/FB is positive when F lies between A and B and negative when F lies outside.
 
@@ -170,7 +170,7 @@
 
 **Remember:** The power of a point P for a circle with center O and radius r is \|PO\|² − r².
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 51M04 (Elementary problems in Euclidean geometries). arXiv math.MG. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 51M04 (Elementary problems in Euclidean geometries). arXiv math.MG. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a circle with center O and radius r, the power of P is Π(P) = \|PO\|² − r². It is positive outside, zero on the circle and negative inside.
 
@@ -189,7 +189,7 @@
 
 **Remember:** The centroid of triangle ABC is the average (A + B + C)/3 of its vertex position vectors.
 
-*True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries), 51N10. arXiv math.MG, math.HO. Level 1: early undergraduate.
+*True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries), 51N10. arXiv math.MG, math.HO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The centroid G of triangle ABC is the average (A + B + C)/3 of its vertices, taken as position vectors.
 
@@ -207,7 +207,7 @@
 
 **Remember:** Positive vertex weights a, b, c give an interior point (aA + bB + cC)/(a + b + c) of a nondegenerate triangle, unique up to scale.
 
-*True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries), 51N10. arXiv math.MG. Level 1: early undergraduate.
+*True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries), 51N10. arXiv math.MG. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Give the vertices of a nondegenerate triangle ABC positive weights a, b, c. Their weighted average is the point P = (aA + bB + cC)/(a + b + c). Every interior point is such a weighted average, for weights unique up to scale.
 
@@ -223,7 +223,7 @@
 
 **Remember:** The circumcenter of a triangle is the point equally far from its three vertices, giving vertex vectors of equal length from it.
 
-*True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries). arXiv math.MG. Level 1: early undergraduate.
+*True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries). arXiv math.MG. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The circumcenter of a triangle is the point equally far from its three vertices. With the origin there, the vertex vectors a, b, c have equal lengths.
 
@@ -239,7 +239,7 @@
 
 **Remember:** Two labelled triangles are congruent when an isometry, a distance-preserving plane map, sends each vertex to its matching vertex.
 
-*True by definition.* MSC 51M05 (Euclidean geometries (general) and generalizations), 97G40. arXiv math.MG, math.HO. Level 1: early undergraduate.
+*True by definition.* MSC 51M05 (Euclidean geometries (general) and generalizations), 97G40. arXiv math.MG, math.HO. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Two labelled triangles are congruent if an isometry, a map of the plane that preserves all distances, takes each vertex to its matching vertex.
 
@@ -255,7 +255,7 @@
 
 **Remember:** A regular polyhedron is a convex solid with congruent regular polygon faces and the same number meeting at every vertex.
 
-*Rules out counterexamples.* MSC 51M20 (Polyhedra and polytopes; regular figures, division of spaces), 52B15. arXiv math.MG. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 51M20 (Polyhedra and polytopes; regular figures, division of spaces), 52B15. arXiv math.MG. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A regular polyhedron is a convex solid whose faces are congruent regular polygons, with the same number of faces meeting at every vertex.
 
@@ -271,7 +271,7 @@
 
 **Remember:** A simple polygon is a closed chain of finitely many line segments that never crosses or touches itself.
 
-*Rules out counterexamples. Confidence: medium.* MSC 51M20 (Polyhedra and polytopes; regular figures, division of spaces), 51M04. arXiv math.MG, cs.CG. Level 1: early undergraduate.
+*Rules out counterexamples. Confidence: medium.* MSC 51M20 (Polyhedra and polytopes; regular figures, division of spaces), 51M04. arXiv math.MG, cs.CG. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A simple polygon is a closed chain of finitely many line segments that does not cross or touch itself. So it is a Jordan curve made of segments, and it has one inside.
 
@@ -289,7 +289,7 @@
 
 **Remember:** An affine map of real affine spaces satisfies f(∑wᵢPᵢ) = ∑wᵢf(Pᵢ) for all weights summing to 1, negative weights included.
 
-*True by definition.* MSC 51N10 (Affine analytic geometry), 15A04. arXiv math.MG. Level 1: early undergraduate.
+*True by definition.* MSC 51N10 (Affine analytic geometry), 15A04. arXiv math.MG. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An affine map of real affine spaces is a map f with f(∑wᵢPᵢ) = ∑wᵢf(Pᵢ) whenever the weights wᵢ sum to 1, negative weights allowed. In coordinates these are exactly the maps x ↦ Ax + b.
 
@@ -305,7 +305,7 @@
 
 **Remember:** A parallelogram has ordered vertices p, p + u, p + u + v, p + v for a point p and independent edge vectors u, v.
 
-*True by definition.* MSC 51N10 (Affine analytic geometry). arXiv math.MG. Level 1: early undergraduate.
+*True by definition.* MSC 51N10 (Affine analytic geometry). arXiv math.MG. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A parallelogram is a quadrilateral with vertices p, p + u, p + u + v and p + v in order. Here p is a point, and u and v are independent vectors, the edge vectors. Its opposite sides are then parallel, two copies of u and two of v (our own).
 
@@ -321,7 +321,7 @@
 
 **Remember:** The barycentric coordinates of P for nondegenerate triangle ABC are the signed area ratios of PBC, APC, and ABP to ABC.
 
-*True by definition.* MSC 51N10 (Affine analytic geometry). arXiv math.MG. Level 1: early undergraduate.
+*True by definition.* MSC 51N10 (Affine analytic geometry). arXiv math.MG. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The barycentric coordinates of a point P for a nondegenerate triangle ABC are three ratios of signed areas. The coordinate at A is the signed area of PBC divided by that of ABC, and likewise with P in place of B or C. Signed area is positive for counterclockwise order, negative for clockwise order and zero for collinear points.
 
@@ -339,7 +339,7 @@
 
 **Remember:** The distance bisector of a circle with center O and a tangent line is the points equidistant from both, outside the open disk and on or on O's side of the line.
 
-*True by definition.* MSC 51N20 (Euclidean analytic geometry), 51M04. arXiv math.MG. Level 1: early undergraduate.
+*True by definition.* MSC 51N20 (Euclidean analytic geometry), 51M04. arXiv math.MG. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Take a circle with center O and radius r, and a line tangent to it. Their distance bisector is the set of points equally distant from the circle and the line. Only points outside the open disk, on the line or on the same side of it as O, are taken.
 
@@ -357,7 +357,7 @@
 
 **Remember:** The circle with center (a, b) and radius r &gt; 0 is the points (x, y) satisfying (x − a)² + (y − b)² = r².
 
-*True by definition.* MSC 51N20 (Euclidean analytic geometry), 97G70. arXiv math.MG, math.HO. Level 1: early undergraduate.
+*True by definition.* MSC 51N20 (Euclidean analytic geometry), 97G70. arXiv math.MG, math.HO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In coordinates, the circle with centre (a,b) and radius r &gt; 0 is the set of points (x,y) with (x − a)² + (y − b)² = r². This is the distance definition rewritten by the Pythagorean theorem.
 
@@ -375,7 +375,7 @@
 
 **Remember:** A parabola is the set of points equidistant from a focus F and a directrix line not passing through F.
 
-*Makes the theorem clean to state or prove.* MSC 51N20 (Euclidean analytic geometry). arXiv math.MG. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove.* MSC 51N20 (Euclidean analytic geometry). arXiv math.MG. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A parabola is the set of points equally distant from a focus F and a line, the directrix, that does not pass through F.
 
@@ -391,7 +391,7 @@
 
 **Remember:** A filled ellipse is the points whose distances to two foci sum to at most a bound larger than the distance between the foci.
 
-*True by definition.* MSC 51N20 (Euclidean analytic geometry). arXiv math.MG. Level 1: early undergraduate.
+*True by definition.* MSC 51N20 (Euclidean analytic geometry). arXiv math.MG. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A filled ellipse is the set of points whose distances to two fixed points, the foci, sum to at most a fixed bound. The bound is larger than the distance between the foci.
 
@@ -409,7 +409,7 @@
 
 **Remember:** An orthonormal frame is a point with two perpendicular unit vectors, while a rigid motion is a distance-preserving map of the plane.
 
-*True by definition.* MSC 51N20 (Euclidean analytic geometry), 97G70. arXiv math.MG, math.HO. Level 1: early undergraduate.
+*True by definition.* MSC 51N20 (Euclidean analytic geometry), 97G70. arXiv math.MG, math.HO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An orthonormal frame is a point with two perpendicular unit vectors, and it gives each point of the plane unique coordinates (our own). A rigid motion is a map of the plane that preserves distances.
 
@@ -427,7 +427,7 @@
 
 **Remember:** Stereographic projection maps each unit circle point (x, y) ≠ (0, 1) along the line through (0, 1) to x/(1 − y) on the horizontal axis.
 
-*True by definition.* MSC 51N20 (Euclidean analytic geometry). arXiv math.MG. Level 1: early undergraduate.
+*True by definition.* MSC 51N20 (Euclidean analytic geometry). arXiv math.MG. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Stereographic projection sends each point of the unit circle other than (0, 1) to the horizontal axis, along the line through (0, 1). The point (x, y) goes to t = x/(1 − y), and t comes back to (2t/(1 + t²), (t² − 1)/(1 + t²)).
 
@@ -443,7 +443,7 @@
 
 **Remember:** The signed area of an ordered triangle is its area, positive if counterclockwise, negative if clockwise, and zero if collinear.
 
-*True by definition.* MSC 51N20 (Euclidean analytic geometry), 51M04. arXiv math.MG. Level 1: early undergraduate.
+*True by definition.* MSC 51N20 (Euclidean analytic geometry), 51M04. arXiv math.MG. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The signed area of a triangle with ordered vertices is its area with a sign. The sign is positive when the vertices run counterclockwise and negative when they run clockwise, and the signed area of collinear points is zero.
 
@@ -459,7 +459,7 @@
 
 **Remember:** Reflection in a point p maps each x to 2p − x, making p the midpoint of x and its image.
 
-*True by definition.* MSC 51N20 (Euclidean analytic geometry). arXiv math.MG. Level 1: early undergraduate.
+*True by definition.* MSC 51N20 (Euclidean analytic geometry). arXiv math.MG. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Reflection in a point p sends x to 2p − x, the point that makes p the midpoint of x and its image.
 
@@ -475,7 +475,7 @@
 
 **Remember:** An Apollonius circle is the set of points P with PA = k·PB for distinct fixed points A, B and a fixed ratio k &gt; 0, k ≠ 1.
 
-*Rules out counterexamples.* MSC 51N20 (Euclidean analytic geometry). arXiv math.MG. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 51N20 (Euclidean analytic geometry). arXiv math.MG. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** An Apollonius circle is the set of points P with PA = k·PB, for two distinct fixed points A and B and a fixed positive ratio k ≠ 1. The ratio must differ from one, because equal distances give the perpendicular bisector, a line (our own).
 
@@ -491,7 +491,7 @@
 
 **Remember:** The real projective plane adds one point per parallel direction, forming a line at infinity so any two distinct lines meet once.
 
-*Makes the theorem clean to state or prove.* MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51A20, 51N15. arXiv math.MG. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51A20, 51N15. arXiv math.MG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The real projective plane is the Euclidean plane with one extra point for each direction of parallel lines, where all lines of that direction meet. The extra points form one new line, the line at infinity, so any two distinct lines meet in exactly one point.
 
@@ -507,7 +507,7 @@
 
 **Remember:** The real projective plane adds a point at infinity for each parallel direction, forming one new line so any two distinct lines meet in one point.
 
-*Makes the theorem clean to state or prove.* MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51A20, 14H50. arXiv math.MG, math.AG. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51A20, 14H50. arXiv math.MG, math.AG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The real projective plane is the Euclidean plane with one extra point for each direction of parallel lines, where all lines of that direction meet. The extra points form one new line, the line at infinity, so any two distinct lines meet in exactly one point.
 
@@ -523,7 +523,7 @@
 
 **Remember:** Projective duality swaps points and lines, sending concurrent lines to collinear points and a conic's tangents to a dual conic's points.
 
-*True by definition.* MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51N15. arXiv math.MG. Level 2: later undergraduate.
+*True by definition.* MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51N15. arXiv math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Projective duality swaps points and lines: each line becomes a point, each point becomes a line, and lines through one point become points on one line. The tangent lines of a nondegenerate conic become the points of another conic, its dual.
 
@@ -541,7 +541,7 @@
 
 **Remember:** A projective plane has every two distinct points on one line, every two distinct lines meeting once, and four points with no three collinear.
 
-*True by definition.* MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51A10. arXiv math.MG. Level 2: later undergraduate.
+*True by definition.* MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51A10. arXiv math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A projective plane is a set of points and a set of lines with three axioms. Every two distinct points lie on exactly one line, and every two distinct lines meet in exactly one point. Also, some four points have no three on one line.
 
@@ -557,7 +557,7 @@
 
 **Remember:** A projective plane is points and lines where two distinct points lie on one line, two distinct lines meet once, and four points have no three collinear.
 
-*Rules out counterexamples. Confidence: medium.* MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51E15. arXiv math.MG, math.CO. Level 2: later undergraduate.
+*Rules out counterexamples. Confidence: medium.* MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51E15. arXiv math.MG, math.CO. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A projective plane is a system of points and lines with three properties. Every two distinct points lie on exactly one line, and every two distinct lines meet in exactly one point. Some four points have no three on one line.
 
@@ -573,7 +573,7 @@
 
 **Remember:** Projective duality swaps points and lines while preserving incidence, turning collinear points into concurrent lines and vice versa.
 
-*True by definition.* MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51A20. arXiv math.MG. Level 2: later undergraduate.
+*True by definition.* MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51A20. arXiv math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Projective duality swaps points and lines and keeps incidence: a point lies on a line exactly when the dual line passes through the dual point. So collinear points become concurrent lines, and the reverse.
 
@@ -591,7 +591,7 @@
 
 **Remember:** A harmonic quadruple A, B, C, D comes from a quadrangle, four points with no three collinear, whose opposite side pairs meet at A, at B, and on AB at C and D.
 
-*True by definition.* MSC 51A20 (Configuration theorems in linear incidence geometry), 51A30, 51N15. arXiv math.MG. Level 2: later undergraduate.
+*True by definition.* MSC 51A20 (Configuration theorems in linear incidence geometry), 51A30, 51N15. arXiv math.MG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Four distinct collinear points A, B, C, D of a projective plane form a harmonic quadruple when some quadrangle draws them. A quadrangle is four points with no three collinear, and its six joining lines form three opposite pairs. It draws them when one pair meets at A, another pair meets at B, and the third pair meets line AB at C and D.
 
@@ -607,7 +607,7 @@
 
 **Remember:** A generalised circle in the plane extended by a point at infinity is any ordinary circle or any line, viewed as passing through infinity.
 
-*Makes the theorem clean to state or prove.* MSC 51B10 (Möbius geometries), 30C20. arXiv math.MG, math.CV. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 51B10 (Möbius geometries), 30C20. arXiv math.MG, math.CV. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Add one point at infinity to the plane and let every line pass through it. A generalised circle is a circle or a line in this extended plane, so a line counts as a circle through infinity.
 
@@ -623,7 +623,7 @@
 
 **Remember:** A generalized circle on the Riemann sphere is a Möbius image of ℝ ∪ {∞}; the cross-ratio of four distinct points is the fourth's image when the first three map to 0, 1, ∞.
 
-*True by definition.* MSC 51B10 (Möbius geometries), 30C20. arXiv math.CV, math.MG. Level 2: later undergraduate.
+*True by definition.* MSC 51B10 (Möbius geometries), 30C20. arXiv math.CV, math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A generalized circle on the Riemann sphere is a Möbius image of the extended real line ℝ ∪ {∞}; these are the circles and the lines with ∞ added. The cross-ratio of four distinct points is the image of the fourth under the Möbius map sending the first three to 0, 1 and ∞.
 
@@ -641,7 +641,7 @@
 
 **Remember:** The cross-ratio of four distinct points on the Riemann sphere is the fourth's image under the unique Möbius map sending the first three to 0, 1, ∞.
 
-*True by definition.* MSC 51B10 (Möbius geometries), 30C20. arXiv math.CV, math.MG. Level 2: later undergraduate.
+*True by definition.* MSC 51B10 (Möbius geometries), 30C20. arXiv math.CV, math.MG. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The cross-ratio of four distinct points on the Riemann sphere is the image of the fourth under the unique Möbius map sending the first three to 0, 1 and ∞.
 
@@ -659,7 +659,7 @@
 
 **Remember:** Absolute geometry is plane geometry built from Hilbert’s incidence, order, congruence, and continuity axioms with no parallel axiom.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 51F05 (Absolute planes in metric geometry), 51M05. arXiv math.MG. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 51F05 (Absolute planes in metric geometry), 51M05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Absolute geometry is plane geometry from Hilbert’s incidence, order, congruence and continuity axioms, with no parallel axiom. Both the Euclidean and the hyperbolic plane satisfy all of these axioms.
 
@@ -675,7 +675,7 @@
 
 **Remember:** Reflection in the line through p at angle α to the real axis sends z to p + (cos 2α + i sin 2α) times the conjugate of z − p.
 
-*True by definition.* MSC 51F15 (Reflection groups, reflection geometries). arXiv math.MG, math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 51F15 (Reflection groups, reflection geometries). arXiv math.MG, math.GR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In complex coordinates, take the line through p at angle α to the real axis, and write w = z − p. The reflection in this line sends z to p + (cos 2α + i sin 2α)·w̄, where the bar is complex conjugation.
 
@@ -691,7 +691,7 @@
 
 **Remember:** The moved subspace of an orthogonal linear map A on finite-dimensional Euclidean space is the set of all displacements x − Ax.
 
-*Makes the theorem clean to state or prove.* MSC 51F15 (Reflection groups, reflection geometries). arXiv math.MG, math.GR. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 51F15 (Reflection groups, reflection geometries). arXiv math.MG, math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The moved subspace of an orthogonal linear map A on finite-dimensional Euclidean space is the set of all displacements x − Ax.
 
@@ -709,7 +709,7 @@
 
 **Remember:** A rotation of ℝ³ about the origin is a linear map whose matrix A satisfies AᵀA = I and det A = 1.
 
-*True by definition.* MSC 51F25 (Orthogonal and unitary groups in metric geometry), 20G20. arXiv math.MG, math.RA. Level 2: later undergraduate.
+*True by definition.* MSC 51F25 (Orthogonal and unitary groups in metric geometry), 20G20. arXiv math.MG, math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A rotation of ℝ³ about the origin is a linear map whose matrix A has AᵀA = I and det A = 1. The first condition keeps lengths, and the second keeps orientation.
 
@@ -725,7 +725,7 @@
 
 **Remember:** A proper orthogonal map is a linear map that preserves dot products and has determinant +1.
 
-*Rules out counterexamples.* MSC 51F25 (Orthogonal and unitary groups in metric geometry), 20H15. arXiv math.GR, math.MG. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 51F25 (Orthogonal and unitary groups in metric geometry), 20H15. arXiv math.GR, math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A proper orthogonal map is a linear map A that preserves dot products and has determinant +1, so it keeps lengths and handedness.
 
@@ -743,7 +743,7 @@
 
 **Remember:** Quaternion conjugation by a unit quaternion q rotates a vector v ∈ ℝ³ with zero real part to qvq⁻¹.
 
-*True by definition.* MSC 51F25 (Orthogonal and unitary groups in metric geometry), 20H15. arXiv math.GR, math.MG. Level 2: later undergraduate.
+*True by definition.* MSC 51F25 (Orthogonal and unitary groups in metric geometry), 20H15. arXiv math.GR, math.MG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Quaternion conjugation by a unit quaternion q sends a vector v of ℝ³, written as a quaternion with zero real part, to qvq⁻¹. Conjugation by q is a rotation of ℝ³ about the origin.
 
@@ -759,7 +759,7 @@
 
 **Remember:** The unit quaternion q = cos(θ/2) + u sin(θ/2) rotates vectors v with zero real part about unit axis u by θ via v ↦ qvq⁻¹.
 
-*True by definition.* MSC 51F25 (Orthogonal and unitary groups in metric geometry), 20G20. arXiv math.MG, math.RA. Level 2: later undergraduate.
+*True by definition.* MSC 51F25 (Orthogonal and unitary groups in metric geometry), 20G20. arXiv math.MG, math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A unit quaternion q rotates a vector v, written as a quaternion with zero real part, by v ↦ qvq⁻¹. The rotation about unit axis u through angle θ comes from cos(θ/2) + u sin(θ/2), so the vector part points along the axis.
 
@@ -775,7 +775,7 @@
 
 **Remember:** The directed angle from line ℓ to line m is the counterclockwise turn carrying ℓ onto m modulo 180°.
 
-*Makes the theorem clean to state or prove.* MSC 51M04 (Elementary problems in Euclidean geometries), 97G40. arXiv math.MG, math.HO. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 51M04 (Elementary problems in Euclidean geometries), 97G40. arXiv math.MG, math.HO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The directed angle from line ℓ to line m is the counterclockwise turn that carries ℓ onto m, counted modulo 180°. Turns that differ by 180° count as equal, since a line has no preferred direction.
 
@@ -793,7 +793,7 @@
 
 **Remember:** The radical axis of two circles with different centres is the set of points P sharing equal power \|PM\|² − r² for each centre M and radius r.
 
-*True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries), 51M15. arXiv math.MG, math.HO. Level 2: later undergraduate.
+*True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries), 51M15. arXiv math.MG, math.HO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The power of a point P for a circle with centre M and radius r is \|PM\|² − r². The radical axis of two circles with different centres is the set of points with equal power for both; it is a line perpendicular to the line of centres.
 
@@ -809,7 +809,7 @@
 
 **Remember:** Eudoxus defines a:b = c:d for same-kind positive magnitudes when ma compares to nb just as mc compares to nd for all integers m, n ≥ 1.
 
-*True by definition. Confidence: medium.* MSC 51M04 (Elementary problems in Euclidean geometries), 01A20. arXiv math.HO, math.MG. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 51M04 (Elementary problems in Euclidean geometries), 01A20. arXiv math.HO, math.MG. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** Take positive magnitudes a, b of one kind and c, d of one kind. In Eudoxus’s definition, the ratios a:b and c:d are equal when a test holds for all positive integers m and n. The test is that ma is less than, equal to or greater than nb exactly as mc is to nd.
 
@@ -827,7 +827,7 @@
 
 **Remember:** The nine-point circle shrinks a triangle's circumcircle by half toward its orthocenter H, taking all midpoints of HP.
 
-*True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries). arXiv math.MG. Level 2: later undergraduate.
+*True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries). arXiv math.MG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let H be the orthocenter of a triangle, where its altitudes meet. The nine-point circle is the circumcircle shrunk by half toward H: the set of midpoints of HP for P on the circumcircle.
 
@@ -843,7 +843,7 @@
 
 **Remember:** Inversion in the unit circle about A maps each point X ≠ A to the point X′ on ray AX satisfying AX·AX′ = 1.
 
-*True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries), 51B10. arXiv math.MG. Level 2: later undergraduate.
+*True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries), 51B10. arXiv math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Inversion in the unit circle about A sends each point X ≠ A to the point X′ on ray AX with AX·AX′ = 1.
 
@@ -861,7 +861,7 @@
 
 **Remember:** A line is Dedekind complete when every nonempty bounded-above set of its coordinates has a least upper bound.
 
-*Rules out counterexamples.* MSC 51M05 (Euclidean geometries (general) and generalizations), 51F05. arXiv math.MG. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 51M05 (Euclidean geometries (general) and generalizations), 51F05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A line is Dedekind complete when every nonempty set of its coordinates that is bounded above has a least upper bound. Completeness fills gaps such as √3, where circles over the rational line could pass through each other without meeting (our own).
 
@@ -879,7 +879,7 @@
 
 **Remember:** An ideal vertex of a hyperbolic triangle is a point at infinity where two sides approach without meeting, counting as angle zero.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries), 51M25. arXiv math.MG. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries), 51M25. arXiv math.MG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An ideal vertex of a hyperbolic triangle is a point at infinity where two sides approach each other but never meet. The angle at an ideal vertex counts as zero.
 
@@ -895,7 +895,7 @@
 
 **Remember:** In the upper half-plane, a horocycle is a horizontal line if based at ∞, or a Euclidean circle tangent to the real axis minus its contact point.
 
-*True by definition.* MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries). arXiv math.MG. Level 2: later undergraduate.
+*True by definition.* MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries). arXiv math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In the upper half-plane, a horocycle based at a real boundary point is a Euclidean circle in the half-plane tangent to the real axis there, with the point of contact removed. A horocycle based at ∞ is a horizontal line.
 
@@ -911,7 +911,7 @@
 
 **Remember:** In the Beltrami–Klein model, points are interior disk points, lines are open chords between boundary points, and parallels never cross inside.
 
-*True by definition.* MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries), 51M10. arXiv math.MG. Level 2: later undergraduate.
+*True by definition.* MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries), 51M10. arXiv math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In the Beltrami–Klein model, the points are the interior points of a Euclidean disk, and the lines are open chords, straight segments between two distinct boundary points. Two lines are parallel when their chords do not cross inside the disk.
 
@@ -929,7 +929,7 @@
 
 **Remember:** In the Poincaré half-plane y &gt; 0 with length ∫\|dz\|/y, an orthogonal arc is a vertical line or boundary-centered semicircle meeting the boundary at right angles.
 
-*Makes the theorem clean to state or prove.* MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries), 51B10. arXiv math.MG. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries), 51B10. arXiv math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Poincaré half-plane is the upper half-plane y &gt; 0, where the length of a path is ∫\|dz\|/y. An orthogonal arc is a semicircle centered on the boundary or a vertical line. These are the arcs of circles or lines that meet the boundary at right angles.
 
@@ -945,7 +945,7 @@
 
 **Remember:** A proper spherical triangle has vertices not on one great circle, shorter-arc sides, and angles &lt; π; its polar triangle takes each side's pole on the opposite vertex's side.
 
-*Rules out counterexamples. Confidence: medium.* MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries), 51M10. arXiv math.MG. Level 2: later undergraduate.
+*Rules out counterexamples. Confidence: medium.* MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries), 51M10. arXiv math.MG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** On the unit sphere, a proper triangle has three vertices not on one great circle and sides that are the shorter great-circle arcs between them. Its interior angles are below π. Its polar triangle has as vertices the poles of the three side circles, each on the same side as the opposite vertex.
 
@@ -963,7 +963,7 @@
 
 **Remember:** The Poincaré disk scales every tangent vector at z equally by 2/(1 − \|z\|²) times its Euclidean length.
 
-*True by definition.* MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries). arXiv math.MG. Level 2: later undergraduate.
+*True by definition.* MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries). arXiv math.MG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Poincaré disk measures a tangent vector at z by its Euclidean length times 2/(1 − \|z\|²). The factor is the same in every direction at z.
 
@@ -979,7 +979,7 @@
 
 **Remember:** In the Klein model, ideal points are the boundary ends of open-chord lines, and two distinct lines are limiting parallel when they share an ideal endpoint.
 
-*True by definition.* MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries). arXiv math.MG. Level 2: later undergraduate.
+*True by definition.* MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries). arXiv math.MG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** In the Klein model, a line is an open chord of a disk, and its two boundary endpoints are ideal points. Two distinct lines are limiting parallel when they share an ideal endpoint.
 
@@ -995,7 +995,7 @@
 
 **Remember:** The hyperbolic length of a piecewise smooth path in the upper half-plane y &gt; 0 is ∫\|dz\|/y, its Euclidean arc length divided by height.
 
-*True by definition.* MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries). arXiv math.MG. Level 2: later undergraduate.
+*True by definition.* MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries). arXiv math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The hyperbolic length of a piecewise smooth path in the upper half-plane y &gt; 0 is the integral ∫\|dz\|/y. This is the integral of its Euclidean arc length divided by its height.
 
@@ -1011,7 +1011,7 @@
 
 **Remember:** The elliptic plane identifies antipodal points on a sphere as points and takes great circles as lines.
 
-*Makes the theorem clean to state or prove.* MSC 51M10 (Hyperbolic and elliptic geometries (general) and generalizations), 51M09. arXiv math.MG. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 51M10 (Hyperbolic and elliptic geometries (general) and generalizations), 51M09. arXiv math.MG. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The elliptic plane is the sphere with each pair of antipodal (opposite) points glued into one point, and its lines are the great circles. Equivalently, its points are the lines through the sphere’s centre and its lines are the planes through the centre.
 
@@ -1027,7 +1027,7 @@
 
 **Remember:** An Archimedean solid is a vertex-transitive convex polyhedron with regular faces, excluding Platonic solids, prisms, and antiprisms.
 
-*Rules out counterexamples.* MSC 51M20 (Polyhedra and polytopes; regular figures, division of spaces), 52B15. arXiv math.MG. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 51M20 (Polyhedra and polytopes; regular figures, division of spaces), 52B15. arXiv math.MG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An Archimedean solid is a convex polyhedron with regular faces whose symmetries carry any vertex to any other vertex. The Platonic solids, the prisms and the antiprisms are left out. The same arrangement of faces at every vertex is not enough.
 
@@ -1045,7 +1045,7 @@
 
 **Remember:** The Schläfli symbol {p, q, r} builds a regular 4-polytope recursively: regular p-gons {p}, q per vertex in cell {p, q}, and r cells per edge.
 
-*Makes the theorem clean to state or prove.* MSC 51M20 (Polyhedra and polytopes; regular figures, division of spaces), 52B15, 52B11. arXiv math.MG. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 51M20 (Polyhedra and polytopes; regular figures, division of spaces), 52B15, 52B11. arXiv math.MG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Schläfli symbol is defined one dimension at a time. {p} is the regular polygon with p sides. {p, q} is the regular polyhedron whose faces are {p}, with q of them at each vertex; the cube is {4, 3}. {p, q, r} is the regular polytope of dimension 4 whose 3-dimensional faces, called cells, are {p, q}, with r of them around each edge; the cube of dimension 4 is {4, 3, 3}.
 
@@ -1063,7 +1063,7 @@
 
 **Remember:** An affine space over a field is a nonempty set with unit-sum weighted combination maps Cᵣ where unit weight picks one point and nested combinations multiply weights.
 
-*True by definition.* MSC 51N10 (Affine analytic geometry), 08B99. arXiv math.MG, math.CT. Level 2: later undergraduate.
+*True by definition.* MSC 51N10 (Affine analytic geometry), 08B99. arXiv math.MG, math.CT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An affine space over a field is a nonempty set with an operation Cᵣ for each finite list r of weights that sum to 1. The operation Cᵣ sends a list of points, one per weight, to one point, their weighted combination. Weight 1 at one place and 0 elsewhere returns that point, and a combination of combinations is one combination with the weights multiplied out.
 
@@ -1081,7 +1081,7 @@
 
 **Remember:** An affine space is the value-1 level set of a linear map onto k, and an affine map restricts a linear map preserving that value.
 
-*True by definition.* MSC 51N10 (Affine analytic geometry), 15A04. arXiv math.MG, math.CT. Level 2: later undergraduate.
+*True by definition.* MSC 51N10 (Affine analytic geometry), 15A04. arXiv math.MG, math.CT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An affine space is the level set where a linear map from a vector space onto its field k equals 1. An affine map is the restriction of a linear map that preserves the value in k. The affine space kⁿ is the slice t = 1 of kⁿ⁺¹, where t is the last coordinate.
 
@@ -1097,7 +1097,7 @@
 
 **Remember:** An ellipse is the image of the unit circle under an invertible affine map x ↦ Ax + b.
 
-*True by definition.* MSC 51N10 (Affine analytic geometry), 51M04. arXiv math.MG. Level 2: later undergraduate.
+*True by definition.* MSC 51N10 (Affine analytic geometry), 51M04. arXiv math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** An ellipse is the image of the unit circle under an invertible affine map x ↦ Ax + b. Such maps preserve midpoints, lines and parallel directions.
 
@@ -1115,7 +1115,7 @@
 
 **Remember:** An ellipse of semi-axes a, b is a rigid motion of (x, y) ↦ (ax, by) on the unit circle, with conjugate diameters each bisecting chords parallel to the other.
 
-*True by definition.* MSC 51N10 (Affine analytic geometry), 51M25. arXiv math.MG. Level 2: later undergraduate.
+*True by definition.* MSC 51N10 (Affine analytic geometry), 51M25. arXiv math.MG. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** An ellipse with semi-axes a and b is the image of the unit circle under the stretch (x,y) ↦ (ax,by), up to a rigid motion. Two diameters are conjugate when each bisects the chords parallel to the other.
 
@@ -1131,7 +1131,7 @@
 
 **Remember:** An affine transformation of ℝ² is x ↦ Mx + b with M invertible linear, and an affine frame is three ordered noncollinear points.
 
-*Rules out counterexamples.* MSC 51N10 (Affine analytic geometry). arXiv math.MG. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 51N10 (Affine analytic geometry). arXiv math.MG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An affine transformation of the real plane is a map x ↦ Mx + b with M an invertible linear map. An affine frame is an ordered triple of noncollinear points, so the two differences from its first point form a basis.
 
@@ -1147,7 +1147,7 @@
 
 **Remember:** In the real projective plane, an invertible linear map induces a projective map, and a projective frame is three basis-vector points followed by their sum.
 
-*True by definition.* MSC 51N15 (Projective analytic geometry), 51A05. arXiv math.MG. Level 2: later undergraduate.
+*True by definition.* MSC 51N15 (Projective analytic geometry), 51A05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In the real projective plane, a point is a nonzero vector up to scaling, and an invertible linear map induces a projective map. An ordered projective frame is the points of three basis vectors followed by the point of their sum. The sum fixes the relative scales of the three basis vectors.
 
@@ -1163,7 +1163,7 @@
 
 **Remember:** A nondegenerate real projective conic is pᵀQp = 0 for invertible symmetric Q, and its tangent at p meets the restricted equation with a double root.
 
-*Rules out counterexamples.* MSC 51N15 (Projective analytic geometry), 51N35. arXiv math.MG. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 51N15 (Projective analytic geometry), 51N35. arXiv math.MG. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A real projective conic is pᵀQp = 0 in homogeneous coordinates with Q symmetric, and it is nondegenerate when Q is invertible. A tangent at a conic point p is a line through p on which the restricted equation has a double root at p.
 
@@ -1179,7 +1179,7 @@
 
 **Remember:** A real nondegenerate conic is a nonempty set of projective points \[x\] satisfying xᵀQx = 0 for an invertible symmetric real matrix Q.
 
-*Makes the theorem clean to state or prove.* MSC 51N15 (Projective analytic geometry), 14H50. arXiv math.MG, math.AG. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 51N15 (Projective analytic geometry), 14H50. arXiv math.MG, math.AG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A real nondegenerate conic is a nonempty set of projective points \[x\] with xᵀQx = 0, for an invertible symmetric real matrix Q.
 
@@ -1195,7 +1195,7 @@
 
 **Remember:** A projective transformation is an invertible 3×3 matrix on scaled triples \[x:y:z\], separating affine points \[x:y:1\] from the line at infinity \[x:y:0\].
 
-*True by definition.* MSC 51N15 (Projective analytic geometry), 51N10. arXiv math.MG. Level 2: later undergraduate.
+*True by definition.* MSC 51N15 (Projective analytic geometry), 51N10. arXiv math.MG. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Real projective points are nonzero triples up to scaling; the affine plane is the points \[x:y:1\] and the line at infinity is the points \[x:y:0\]. A projective transformation is given by an invertible 3 × 3 matrix.
 
@@ -1211,7 +1211,7 @@
 
 **Remember:** In the projective plane over a field k, points are 1-dimensional subspaces of k³, lines are 2-dimensional subspaces, and incidence is containment.
 
-*True by definition.* MSC 51N15 (Projective analytic geometry), 51A05. arXiv math.MG, math.AG. Level 2: later undergraduate.
+*True by definition.* MSC 51N15 (Projective analytic geometry), 51A05. arXiv math.MG, math.AG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In the projective plane over a field k, points are the one-dimensional subspaces of k³ and lines are the two-dimensional subspaces, and a point lies on a line when it is contained in it.
 
@@ -1227,7 +1227,7 @@
 
 **Remember:** For a real projective conic xᵀMx = 0 with invertible symmetric M, the polar of \[p\] is the line of points \[x\] satisfying pᵀMx = 0.
 
-*True by definition.* MSC 51N15 (Projective analytic geometry), 51A50. arXiv math.MG, math.AG. Level 2: later undergraduate.
+*True by definition.* MSC 51N15 (Projective analytic geometry), 51A50. arXiv math.MG, math.AG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Represent each real projective point by a nonzero vector up to scaling. For a conic xᵀMx = 0 with M symmetric and invertible, the polar of \[p\] is the line of points \[x\] with pᵀMx = 0.
 
@@ -1245,7 +1245,7 @@
 
 **Remember:** The cross-ratio of four distinct points on a real projective line is where the fourth lands after the unique projective map sends the first three to ∞, 0, 1.
 
-*True by definition.* MSC 51N15 (Projective analytic geometry). arXiv math.MG. Level 2: later undergraduate.
+*True by definition.* MSC 51N15 (Projective analytic geometry). arXiv math.MG. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** On a real projective line, send the first three of four distinct points to ∞, 0 and 1 by the unique projective map that does so. The cross-ratio is the point where the fourth lands.
 
@@ -1261,7 +1261,7 @@
 
 **Remember:** In the dual projective plane, each point is a projective line ℓᵀx = 0 represented by its coefficient vector ℓ up to nonzero scaling.
 
-*Makes the theorem clean to state or prove.* MSC 51N15 (Projective analytic geometry), 51N35. arXiv math.MG. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 51N15 (Projective analytic geometry), 51N35. arXiv math.MG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The dual projective plane has the lines of the projective plane as its points. The line ℓᵀx = 0 is the point represented by its coefficient vector ℓ, up to a nonzero scalar.
 
@@ -1277,7 +1277,7 @@
 
 **Remember:** Projection from a point P on a nondegenerate real projective conic maps each other point Q to line PQ and maps P to its twice-meeting tangent.
 
-*Makes the theorem clean to state or prove.* MSC 51N15 (Projective analytic geometry). arXiv math.MG. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 51N15 (Projective analytic geometry). arXiv math.MG. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Projection from a point P of a nondegenerate real projective conic sends each other conic point Q to the line PQ. It sends P itself to the tangent at P, the line that meets the conic at P twice.
 
@@ -1293,7 +1293,7 @@
 
 **Remember:** For four projective points with no three collinear, each of the three splits into two pairs gives a diagonal point where the two pair-lines meet.
 
-*True by definition.* MSC 51N15 (Projective analytic geometry), 51A05. arXiv math.MG. Level 2: later undergraduate.
+*True by definition.* MSC 51N15 (Projective analytic geometry), 51A05. arXiv math.MG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Take four points in a projective plane over a field, no three on a line, and split them into two pairs. The diagonal point of the split is where the line joining one pair meets the line joining the other. The three splits give three diagonal points.
 
@@ -1309,7 +1309,7 @@
 
 **Remember:** A projective conic is the zero set of a nonzero homogeneous quadratic ax² + by² + cz² + dxy + exz + fyz, allowing degenerate cases.
 
-*True by definition.* MSC 51N35 (Questions of classical algebraic geometry), 51N15, 14N05. arXiv math.MG, math.AG. Level 2: later undergraduate.
+*True by definition.* MSC 51N35 (Questions of classical algebraic geometry), 51N15, 14N05. arXiv math.MG, math.AG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A projective conic is the zero set of a nonzero homogeneous quadratic ax² + by² + cz² + dxy + exz + fyz, so it has six coefficients up to scale. Degenerate conics, such as pairs of lines, are allowed.
 
@@ -1325,7 +1325,7 @@
 
 **Remember:** A holomorphic collineation of complex projective space is a locally complex-differentiable bijection preserving lines; a homography comes from an invertible complex-linear map.
 
-*Rules out counterexamples.* MSC 51A10 (Homomorphism, automorphism and dualities in linear incidence geometry). arXiv math.CV. Level 3: graduate.
+*Rules out counterexamples.* MSC 51A10 (Homomorphism, automorphism and dualities in linear incidence geometry). arXiv math.CV. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A holomorphic collineation of complex projective space is a bijection that sends lines to lines and is complex differentiable in local coordinates. A homography is a map induced by an invertible complex-linear map.
 
@@ -1341,7 +1341,7 @@
 
 **Remember:** On the Riemann sphere of nonzero vectors w ∈ ℂ² up to scaling, a generalized circle is where w\*Hw = 0 for a Hermitian matrix H with det H &lt; 0.
 
-*True by definition.* MSC 51B10 (Möbius geometries), 30C20. arXiv math.CV, math.MG. Level 3: graduate.
+*True by definition.* MSC 51B10 (Möbius geometries), 30C20. arXiv math.CV, math.MG. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Write points of the Riemann sphere as nonzero vectors w in ℂ² up to scaling, on which Möbius maps act by invertible 2×2 matrices. A generalized circle is the set where w\*Hw = 0, for a Hermitian matrix H, one equal to its conjugate transpose H\*, with det H &lt; 0.
 
@@ -1357,7 +1357,7 @@
 
 **Remember:** A thick generalized n-gon has incidence graph diameter n and shortest cycle 2n, with at least three lines on every point and at least three points on every line.
 
-*Rules out counterexamples.* MSC 51E12 (Generalized quadrangles and generalized polygons in finite geometry). arXiv math.CO. Level 3: graduate.
+*Rules out counterexamples.* MSC 51E12 (Generalized quadrangles and generalized polygons in finite geometry). arXiv math.CO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A generalized n-gon is a geometry of points and lines whose incidence graph has diameter n and shortest cycle length 2n. The incidence graph joins each point to the lines through it. The geometry is thick if every point lies on at least three lines and every line has at least three points.
 
@@ -1375,7 +1375,7 @@
 
 **Remember:** A Weyl distance δ(A,B) in a Coxeter group is 1 iff A = B; if δ(A,C) = s for generator s and w = δ(A,B), δ(C,B) is w or sw, with sw occurring for some C and for all C if longer.
 
-*True by definition.* MSC 51E24 (Buildings and the geometry of diagrams). arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 51E24 (Buildings and the geometry of diagrams). arXiv math.GR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Weyl distance gives each pair of chambers A, B an element δ(A,B) of a Coxeter group W, which is 1 exactly when A = B. For a generator s, an s-neighbor C of A has δ(A,C) = s, and then δ(C,B) is w or sw, where w = δ(A,B). Some s-neighbor always gives sw, and every s-neighbor gives sw when sw has greater word length than w.
 
@@ -1393,7 +1393,7 @@
 
 **Remember:** For a closed convex cone K with K ∩ −K = {0} and order v ≤ w when w − v ∈ K, the Hilbert distance of interior points v, w is log(M/m) for least M and greatest m with mw ≤ v ≤ Mw.
 
-*True by definition.* MSC 51F30 (Lipschitz and coarse geometry of metric spaces). arXiv math.MG. Level 3: graduate.
+*True by definition.* MSC 51F30 (Lipschitz and coarse geometry of metric spaces). arXiv math.MG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let K be a closed convex cone with nonempty interior in a finite-dimensional real space, with K and −K meeting only at zero. Write v ≤ w when w − v ∈ K. The Hilbert distance of interior vectors v, w is log(M/m), for the least M and greatest m with mw ≤ v ≤ Mw.
 
@@ -1409,7 +1409,7 @@
 
 **Remember:** The tight span of a metric space (X, d) is the pointwise-minimal functions f on X satisfying f(x) + f(y) ≥ d(x, y), equipped with the supremum distance.
 
-*True by definition. Confidence: medium.* MSC 51F30 (Lipschitz and coarse geometry of metric spaces), 54E35. arXiv math.MG. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 51F30 (Lipschitz and coarse geometry of metric spaces), 54E35. arXiv math.MG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The tight span of a metric space (X,d) is the set of minimal functions f on X with f(x) + f(y) ≥ d(x,y) for all x, y. Minimal means that no value of f can be lowered without breaking an inequality. The tight span carries the supremum distance, and each x ∈ X embeds as the function d(x,·).
 
@@ -1425,7 +1425,7 @@
 
 **Remember:** A quasi-isometry is a map f with d(x,y)/A − B ≤ d(f(x),f(y)) ≤ A·d(x,y) + B for some A ≥ 1, B ≥ 0 such that every target point lies within B of the image.
 
-*Makes the theorem clean to state or prove.* MSC 51F30 (Lipschitz and coarse geometry of metric spaces), 20F65. arXiv math.MG, math.GR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 51F30 (Lipschitz and coarse geometry of metric spaces), 20F65. arXiv math.MG, math.GR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A quasi-isometry is a map f between metric spaces that keeps distances within a fixed factor A ≥ 1 and additive error B ≥ 0: d(x,y)/A − B ≤ d(f(x),f(y)) ≤ A·d(x,y) + B. Also every target point lies within B of the image.
 
@@ -1443,7 +1443,7 @@
 
 **Remember:** A geodesic space is CAT(0) when any two points on a geodesic triangle are no farther apart than matching points on a Euclidean triangle with the same side lengths.
 
-*Makes the theorem clean to state or prove.* MSC 51F99 (Metric geometry). arXiv math.MG. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 51F99 (Metric geometry). arXiv math.MG. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A geodesic metric space is CAT(0) if its triangles are no fatter than Euclidean ones. For any two points on the sides of a geodesic triangle, their distance is at most that between the matching points of a Euclidean triangle with the same side lengths.
 
@@ -1461,7 +1461,7 @@
 
 **Remember:** A space is hyperconvex when closed balls B(xᵢ,rᵢ) with d(xᵢ,xⱼ) ≤ rᵢ + rⱼ always share a point, matching Rips faces of pairwise distance ≤ r with Čech faces where r/2-balls meet.
 
-*Rules out counterexamples.* MSC 51F99 (Metric geometry). arXiv math.MG. Level 3: graduate.
+*Rules out counterexamples.* MSC 51F99 (Metric geometry). arXiv math.MG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A metric space is hyperconvex if the closed balls B(xᵢ,rᵢ) of any family share a point whenever d(xᵢ,xⱼ) ≤ rᵢ + rⱼ for every pair. At scale r, sites span a Rips face if their pairwise distances are at most r. They span a Čech face if their closed balls of radius r/2 share a point.
 
@@ -1480,7 +1480,7 @@
 
 **Remember:** A locally compact length space is a metric space where each point has a compact neighborhood and every distance is the infimum of connecting path lengths.
 
-*Rules out counterexamples.* MSC 51F99 (Metric geometry). arXiv math.MG. Level 3: graduate.
+*Rules out counterexamples.* MSC 51F99 (Metric geometry). arXiv math.MG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A length space is a metric space in which the distance between two points is the infimum of the lengths of paths joining them. It is locally compact if each point has a compact neighborhood.
 
@@ -1496,7 +1496,7 @@
 
 **Remember:** A locally CAT(0) space has geodesic triangles no fatter than Euclidean ones in a neighborhood of each point, and is simply connected when path connected with every loop contractible.
 
-*Rules out counterexamples.* MSC 51F99 (Metric geometry). arXiv math.MG. Level 3: graduate.
+*Rules out counterexamples.* MSC 51F99 (Metric geometry). arXiv math.MG. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A CAT(0) space is a geodesic space whose triangles are no fatter than Euclidean triangles with the same side lengths. A space is locally CAT(0) if this comparison holds in a neighborhood of each point. It is simply connected if it is path connected and every loop contracts to a point.
 
@@ -1512,7 +1512,7 @@
 
 **Remember:** The Gromov–Hausdorff distance of compact spaces is half the infimal distortion sup \|d(x,x′) − d(y,y′)\| over correspondences matching every point of each space with the other.
 
-*True by definition.* MSC 51K05 (General theory of distance geometry). arXiv math.MG. Level 3: graduate.
+*True by definition.* MSC 51K05 (General theory of distance geometry). arXiv math.MG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A correspondence between compact metric spaces X and Y pairs every point of each space with at least one point of the other. Its distortion is the supremum of \|d(x,x′) − d(y,y′)\| over paired couples (x,y) and (x′,y′). The Gromov–Hausdorff distance is half the infimum of distortions.
 
@@ -1528,7 +1528,7 @@
 
 **Remember:** A family of metric spaces is uniformly totally bounded if one diameter bound D and, for each ε &gt; 0, one cover count N(ε) of ε-balls hold across all members.
 
-*Rules out counterexamples.* MSC 51K05 (General theory of distance geometry). arXiv math.MG. Level 3: graduate.
+*Rules out counterexamples.* MSC 51K05 (General theory of distance geometry). arXiv math.MG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A family of metric spaces is uniformly totally bounded if two bounds hold for all members at once. Every diameter is at most one number D. For each ε &gt; 0, at most N(ε) balls of radius ε cover each member, where N(ε) does not depend on the member.
 
@@ -1544,7 +1544,7 @@
 
 **Remember:** Tarski's elementary Euclidean geometry is the first-order theory of points with only betweenness and equal distance, restricting continuity to first-order definable sets.
 
-*Makes the theorem clean to state or prove.* MSC 51M05 (Euclidean geometries (general) and generalizations), 03C10, 03B25. arXiv math.LO, math.MG. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 51M05 (Euclidean geometries (general) and generalizations), 03C10, 03B25. arXiv math.LO, math.MG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Tarski's elementary Euclidean geometry is the first-order theory of points with only two basic relations, betweenness and equal distance. Its continuity axiom is a schema that speaks only about first-order definable sets (our own).
 
@@ -1562,7 +1562,7 @@
 
 **Remember:** Hyperbolic space is the sheet B(x,x) = −1 with x₀ &gt; 0 for the Minkowski form B(u,v) = −u₀v₀ + u₁v₁ + ⋯ + uₙvₙ on ℝⁿ⁺¹, with distance d(u,v) = arcosh(−B(u,v)).
 
-*True by definition.* MSC 51M10 (Hyperbolic and elliptic geometries (general) and generalizations), 22E43. arXiv math.MG, math.DG. Level 3: graduate.
+*True by definition.* MSC 51M10 (Hyperbolic and elliptic geometries (general) and generalizations), 22E43. arXiv math.MG, math.DG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Hyperbolic space is the sheet B(x,x) = −1 with x₀ &gt; 0, for the Minkowski form B(u,v) = −u₀v₀ + u₁v₁ + ⋯ + uₙvₙ on ℝⁿ⁺¹. Its distance is d(u,v) = arcosh(−B(u,v)), so it is computed from B alone.
 
@@ -1578,7 +1578,7 @@
 
 **Remember:** A Buekenhout projective line is a set ℓ equipped with a permutation group Λ(p,q) for each pair p, q, and is Desarguesian when each Λ(p,q) acts transitively off {p, q}.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51M35. arXiv math.MG. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51M35. arXiv math.MG. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A projective line in Buekenhout's sense is a set ℓ with a given permutation group Λ(p,q) of ℓ for each pair of points p, q. It is Desarguesian if each Λ(p,q) is transitive on the points other than p and q.
 
@@ -1596,7 +1596,7 @@
 
 **Remember:** Coarse amenability at infinity gives S &gt; 0 for R, ε &gt; 0 so L-bounded finite F outside K(L) carry probability measures μₓ supported within S of x with ‖μₓ − μᵧ‖₁ ≤ ε for d(x,y) ≤ R.
 
-*Makes the theorem clean to state or prove.* MSC 51F30 (Lipschitz and coarse geometry of metric spaces), 20F69, 20E26. arXiv math.GR, math.MG. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 51F30 (Lipschitz and coarse geometry of metric spaces), 20F69, 20E26. arXiv math.GR, math.MG. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A space is coarsely amenable at infinity if for all R, ε &gt; 0 there is S &gt; 0 with the following property. Each finite set F of diameter at most L, outside a finite set K that depends on L, carries probability measures μₓ on F. There is one μₓ for each point x of F, supported within S of x, with ‖μₓ − μᵧ‖₁ ≤ ε whenever d(x,y) ≤ R.
 
@@ -1614,7 +1614,7 @@
 
 **Remember:** Gromov–Hausdorff distance is half the least distortion, the largest \|d(x,x′) − d(y,y′)\| over paired points of a correspondence giving every point of both spaces a partner.
 
-*Makes the theorem clean to state or prove.* MSC 51K05 (General theory of distance geometry), 52A37. arXiv math.MG. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 51K05 (General theory of distance geometry), 52A37. arXiv math.MG. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A correspondence pairs points of two metric spaces so that every point has a partner. Its distortion is the largest difference \|d(x,x′) − d(y,y′)\| over paired couples (x,y) and (x′,y′). Gromov–Hausdorff distance is half the least distortion.
 
@@ -1630,7 +1630,7 @@
 
 **Remember:** Face or vertex-figure density is winding count around the center; polyhedron density is how often radially projected faces cover a generic point of the circumsphere.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 51M20 (Polyhedra and polytopes; regular figures, division of spaces), 55M25. arXiv math.MG. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 51M20 (Polyhedra and polytopes; regular figures, division of spaces), 55M25. arXiv math.MG. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The density of a face or vertex figure of a regular polyhedron is how many times it winds around its center; a pentagram has density 2. The density of the polyhedron is how many times its faces, projected radially onto the circumscribed sphere, cover a generic point.
 

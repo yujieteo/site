@@ -2,7 +2,7 @@
 
 **Remember:** A clock tree is a rooted tree with edge lengths where every tip lies at the exact same distance from the root.
 
-*Rules out counterexamples.* MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology). arXiv q-bio.PE. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology). arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A clock tree is a rooted tree with edge lengths in which every tip is at the same distance from the root. This models a strict evolutionary clock with all tips sampled at one time.
 
@@ -20,7 +20,7 @@
 
 **Remember:** On a rooted binary tree with fixed leaves, a vertex's Fitch set holds every state it takes in some subtree assignment with the fewest edge changes.
 
-*True by definition.* MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology). arXiv q-bio.PE, q-bio.QM. Level 2: later undergraduate.
+*True by definition.* MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology). arXiv q-bio.PE, q-bio.QM. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Take a rooted binary tree with known leaf states, where a change is an edge whose two ends have different states. The Fitch set of a vertex holds every state that the vertex takes in some assignment with the fewest changes within its subtree.
 
@@ -38,7 +38,7 @@
 
 **Remember:** The Robinson–Foulds distance between two unrooted trees on the same labeled tips counts the edge-cut tip bipartitions appearing in exactly one tree.
 
-*True by definition.* MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology). arXiv q-bio.PE. Level 2: later undergraduate.
+*True by definition.* MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology). arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For two unrooted evolutionary trees on the same labeled tips, list each tree’s splits, the two-part partitions of the tips made by cutting one edge. The Robinson–Foulds distance is the number of splits that appear in exactly one list.
 
@@ -56,7 +56,7 @@
 
 **Remember:** The distance between two tips in an evolutionary tree sums the lengths of their path edges, the edges whose removal separates them.
 
-*True by definition.* MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology). arXiv q-bio.PE. Level 2: later undergraduate.
+*True by definition.* MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology). arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The distance between two tips of an evolutionary tree is the total length of the edges on their path, that is, of the edges whose removal separates the two tips.
 
@@ -74,7 +74,7 @@
 
 **Remember:** A finite ±1 Hopfield network has symmetric loopless weights, pair energy −∑<sub>i&lt;j</sub> w<sub>ij</sub>s<sub>is</sub><sub>j</sub>, and asynchronous one-neuron updates to input sign, fixed at zero input.
 
-*Rules out counterexamples.* MSC 92B20 (Neural networks for/in biological studies, artificial life and related topics). arXiv q-bio.NC. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 92B20 (Neural networks for/in biological studies, artificial life and related topics). arXiv q-bio.NC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Hopfield network has finitely many neurons with states ±1, symmetric weights between pairs, and no self-connections. An asynchronous update sets one neuron to the sign of its weighted input and keeps its state at zero input. The energy of a state is minus the sum, over pairs of neurons, of the weight times the product of the two states.
 
@@ -93,7 +93,7 @@
 
 **Remember:** Genetic distance in morgans is the expected crossover count between two markers, while recombination fraction is the probability they come from different parental chromosomes.
 
-*True by definition.* MSC 92D10 (Genetics and epigenetics). arXiv q-bio.GN, q-bio.PE. Level 2: later undergraduate.
+*True by definition.* MSC 92D10 (Genetics and epigenetics). arXiv q-bio.GN, q-bio.PE. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Genetic distance in morgans is the expected number of crossovers, exchanges of segments between paired chromosomes, between two markers on a transmitted chromosome. The recombination fraction is instead the probability that the two markers come from different parental chromosomes.
 
@@ -109,7 +109,7 @@
 
 **Remember:** Linkage disequilibrium D equals the joint chromosome frequency of two variants minus the product of their separate frequencies.
 
-*True by definition.* MSC 92D10 (Genetics and epigenetics). arXiv q-bio.PE. Level 2: later undergraduate.
+*True by definition.* MSC 92D10 (Genetics and epigenetics). arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Linkage disequilibrium D is the frequency of chromosomes carrying both chosen variants at two positions, minus the product of the two variants’ separate frequencies. It measures the excess over independent pairing.
 
@@ -125,7 +125,7 @@
 
 **Remember:** When each descendant has one ancestor and at least one exists, an ancestor's relative fitness is its descendant count divided by the mean count per ancestor.
 
-*True by definition.* MSC 92D15 (Problems related to evolution). arXiv q-bio.PE. Level 2: later undergraduate.
+*True by definition.* MSC 92D15 (Problems related to evolution). arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Assign each descendant to one ancestor, and assume at least one descendant exists. An ancestor’s relative fitness is its descendant count divided by the mean count per ancestor, so relative fitnesses average to one (our own).
 
@@ -143,7 +143,7 @@
 
 **Remember:** In a Lotka–Volterra system without self-terms, each species' per capita growth rate is a constant plus multiples of other species' sizes, and log coordinates are log sizes.
 
-*True by definition.* MSC 92D25 (Population dynamics (general)). arXiv math.DS, q-bio.PE. Level 2: later undergraduate.
+*True by definition.* MSC 92D25 (Population dynamics (general)). arXiv math.DS, q-bio.PE. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In a Lotka–Volterra system, each species' per capita growth rate is a constant plus multiples of the species' sizes. Assume that no growth rate has a term in its own species' size. The log coordinates of the system are the logarithms of the population sizes.
 
@@ -161,7 +161,7 @@
 
 **Remember:** For an age projection matrix A with dominant eigenvalue λ, reproductive values form a positive left eigenvector w with wA = λw, and the weighted total dots w with age counts.
 
-*True by definition.* MSC 92D25 (Population dynamics (general)). arXiv q-bio.PE, math.DS. Level 2: later undergraduate.
+*True by definition.* MSC 92D25 (Population dynamics (general)). arXiv q-bio.PE, math.DS. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** An age projection matrix A sends the vector of age counts at one step to the vector at the next step. Its reproductive values are the entries of a positive left eigenvector w for its dominant eigenvalue λ, so wA = λw (our own). The weighted total adds each age count times its reproductive value.
 
@@ -180,7 +180,7 @@
 
 **Remember:** In the closed SIR model S′ = −βSI, I′ = βSI − γI with β, γ &gt; 0, the effective reproduction number is R = βS/γ, transmission rate per infected divided by recovery rate.
 
-*True by definition.* MSC 92D30 (Epidemiology). arXiv q-bio.PE. Level 2: later undergraduate.
+*True by definition.* MSC 92D30 (Epidemiology). arXiv q-bio.PE. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The closed SIR model is S′ = −βSI, I′ = βSI − γI, where S and I count susceptible and infected people and β, γ &gt; 0 are constants. Its effective reproduction number is R = βS/γ, the transmission rate per infected person divided by the recovery rate.
 
@@ -198,7 +198,7 @@
 
 **Remember:** Order-one Hill diversity is exp(H) for Shannon entropy H = −∑ p ln p over positive species frequencies p, equaling the count of equally common species giving entropy H.
 
-*True by definition.* MSC 92D40 (Ecology). arXiv q-bio.QM. Level 2: later undergraduate.
+*True by definition.* MSC 92D40 (Ecology). arXiv q-bio.QM. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For each species with positive frequency p, form −p ln p and sum over species to obtain Shannon entropy H. Define order-one Hill diversity as exp(H), the number of equally common species that would give the same entropy.
 
@@ -216,7 +216,7 @@
 
 **Remember:** With branch-length variance tip-to-root, sisters x, y of variances a, b give independent contrast (x − y)/√(a + b) and parent (bx + ay)/(a + b) of variance ab/(a + b) plus its branch.
 
-*True by definition.* MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology), 92B15. arXiv q-bio.QM. Level 3: graduate.
+*True by definition.* MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology), 92B15. arXiv q-bio.QM. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Independent contrasts are computed from the tips of a tree toward the root, where each branch adds trait variance equal to its length. For sister estimates x, y with variances a, b, the contrast is (x − y)/√(a + b). Their parent gets the weighted mean (bx + ay)/(a + b), with variance ab/(a + b) plus the variance of the branch above the parent.
 
@@ -234,7 +234,7 @@
 
 **Remember:** The Victor–Purpura distance at q ≥ 0 minimizes unpaired spikes plus q times total displacement over chronological spike pairings.
 
-*True by definition.* MSC 92C20 (Neural biology). arXiv q-bio.NC, q-bio.QM. Level 3: graduate.
+*True by definition.* MSC 92C20 (Neural biology). arXiv q-bio.NC, q-bio.QM. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For two finite spike trains, pair any subsets of their spikes one-to-one in chronological order. The Victor–Purpura distance at q ≥ 0 minimizes the number of unpaired spikes plus q times total absolute timing displacement over all such pairings.
 
@@ -252,7 +252,7 @@
 
 **Remember:** Watterson's estimator for n ≥ 2 gene copies divides the count of differing sites by 1 + 1/2 + ⋯ + 1/(n − 1).
 
-*True by definition.* MSC 92D10 (Genetics and epigenetics), 92B15. arXiv q-bio.PE, q-bio.GN. Level 3: graduate.
+*True by definition.* MSC 92D10 (Genetics and epigenetics), 92B15. arXiv q-bio.PE, q-bio.GN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Sample n ≥ 2 gene copies from one randomly mating population of constant size, and count the sites where at least two copies differ. Watterson's estimator divides this count by the harmonic sum H = 1 + 1/2 + ⋯ + 1/(n − 1) (our own).
 
@@ -270,7 +270,7 @@
 
 **Remember:** A strategy is evolutionarily stable if no alternative outscores it against itself, and it outscores any tying alternative against that alternative.
 
-*Rules out counterexamples.* MSC 92D15 (Problems related to evolution). arXiv q-bio.PE, math.DS. Level 3: graduate.
+*Rules out counterexamples.* MSC 92D15 (Problems related to evolution). arXiv q-bio.PE, math.DS. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A strategy of a symmetric game is evolutionarily stable if it earns more than each alternative in a population with a small enough positive share of that alternative. Equivalently, it does at least as well against itself as any alternative does, and in a tie it does strictly better against the alternative.
 
@@ -289,7 +289,7 @@
 
 **Remember:** A reaction network is weakly reversible if every complex arrow lies on a directed cycle, with deficiency counting complexes minus components minus reaction-span dimension.
 
-*Rules out counterexamples.* MSC 92E20 (Classical flows, reactions, etc. in chemistry), 92C42. arXiv q-bio.MN. Level 3: graduate.
+*Rules out counterexamples.* MSC 92E20 (Classical flows, reactions, etc. in chemistry), 92C42. arXiv q-bio.MN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A complex is the combination of species on one side of a reaction arrow. A reaction network is weakly reversible if every arrow between complexes lies on a directed cycle of arrows. Its deficiency is the number of complexes, minus the number of connected components of the reaction graph, minus the dimension spanned by the reaction change vectors.
 
@@ -307,7 +307,7 @@
 
 **Remember:** A rooted binary network is orchard if cherry reductions shrink it to one leaf by deleting a sibling leaf or cutting one leaf's branching parent to another's two-parent vertex.
 
-*Makes the theorem clean to state or prove.* MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology). arXiv q-bio.PE. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology). arXiv q-bio.PE. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A cherry reduction either deletes one of two leaves sharing a parent, or cuts the edge from one leaf's branching parent to the other leaf's two-parent vertex. Vertices left with one parent and one child, and a root left with one child, are then suppressed. A rooted binary network is orchard if some sequence of cherry reductions shrinks it to one leaf.
 
@@ -325,7 +325,7 @@
 
 **Remember:** A network is tree-child if every vertex with children has a single-parent child, and its cover lists each such vertex's set of child labels.
 
-*True by definition.* MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology). arXiv q-bio.PE. Level 4: research.
+*True by definition.* MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology). arXiv q-bio.PE. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A network is tree-child if every vertex with children has a child with exactly one parent. The paper encodes a network by its cover: the collection of sets of children's labels, one set for each vertex with children.
 
@@ -343,7 +343,7 @@
 
 **Remember:** Wald space encodes each positive-edge forest, distinctly labeled on all vertices of degree ≤ 2, via correlation exp(−d) at path distance d and 0 when disconnected.
 
-*True by definition.* MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology). arXiv q-bio.PE, q-bio.QM. Level 4: research.
+*True by definition.* MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology). arXiv q-bio.PE, q-bio.QM. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Wald space records each labeled forest with positive edge lengths by its correlation matrix. Connected labels get correlation exp(−d), where d is their path distance, and disconnected labels get zero. The forests have distinct labels on distinct vertices, and every vertex of degree at most two carries a label.
 
@@ -361,7 +361,7 @@
 
 **Remember:** A network is stack-free if no edge joins two multi-parent vertices, and its ancestral profile lists path counts from all ordered internal vertices to each leaf.
 
-*Rules out counterexamples.* MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology), 92D15. arXiv q-bio.PE. Level 4: research.
+*Rules out counterexamples.* MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology), 92D15. arXiv q-bio.PE. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A network is stack-free if no edge joins two vertices that both have several parents. Its ancestral profile lists, for each leaf label, the numbers of paths to that leaf from all internal vertices, in a common vertex order.
 
@@ -379,7 +379,7 @@
 
 **Remember:** Two identical pulse-coupled oscillators advance uniformly until one hits 1, resets to 0, and pushes the other via an increasing differentiable map F(x) fixing 0 and 1.
 
-*Makes the theorem clean to state or prove.* MSC 92B25 (Biological rhythms and synchronization), 92C20. arXiv q-bio.NC. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 92B25 (Biological rhythms and synchronization), 92C20. arXiv q-bio.NC. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Two identical pulse-coupled oscillators advance uniformly in phase. When one reaches phase one, it fires, resets to zero and moves the other's phase from x to F(x) = x + g(x). The map F is increasing, fixes 0 and 1, and is differentiable on \[0, 1\], one-sided at the ends.
 
@@ -397,7 +397,7 @@
 
 **Remember:** The ancestral process traces sampled labels back through one population pedigree, recording at each past generation which labels share an ancestor and its type.
 
-*True by definition.* MSC 92D10 (Genetics and epigenetics), 60J10. arXiv q-bio.PE. Level 4: research.
+*True by definition.* MSC 92D10 (Genetics and epigenetics), 60J10. arXiv q-bio.PE. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The ancestral process of a sample traces each sampled label back through one realized population pedigree. At each past generation it records which labels share an ancestor, and that ancestor's type.
 

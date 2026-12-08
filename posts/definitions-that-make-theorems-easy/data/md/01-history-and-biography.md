@@ -2,7 +2,7 @@
 
 **Remember:** The metric bisector of a circle-tangent horn angle is the points outside the open disk on the circle's side equally far from both.
 
-*True by definition.* MSC 01A20 (History of Greek and Roman mathematics), 51M04. arXiv math.HO, math.MG. Level 2: later undergraduate.
+*True by definition.* MSC 01A20 (History of Greek and Roman mathematics), 51M04. arXiv math.HO, math.MG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A horn angle is formed by a circle and one of its tangent lines. Its metric bisector is the set of points equally far from the circle and the tangent. Only points outside the open disk, on the circle's side of the tangent or on the tangent, are taken.
 
@@ -20,7 +20,7 @@
 
 **Remember:** Given a group of allowed transformations, a shape's symmetries are the allowed transformations mapping the whole shape onto itself.
 
-*True by definition.* MSC 01A55 (History of mathematics in the 19th century), 51N25. arXiv math.HO, math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 01A55 (History of mathematics in the 19th century), 51N25. arXiv math.HO, math.GR. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A geometry, in Klein's Erlangen program, fixes one group of allowed transformations. The symmetries of a shape are the allowed transformations that carry the whole shape onto itself.
 

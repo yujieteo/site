@@ -2,7 +2,7 @@
 
 **Remember:** A lower Dedekind cut is a nonempty proper subset of ℚ closed below with no greatest element, and the sum of two cuts is all sums a + b from them.
 
-*True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 12J15. arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 12J15. arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A lower Dedekind cut is a nonempty proper subset of ℚ that contains every rational below each member and has no greatest member. The sum of two cuts is the set of all sums a + b with a from the first cut and b from the second.
 
@@ -18,7 +18,7 @@
 
 **Remember:** A Cauchy real is a class of rational Cauchy sequences, whose late terms stay arbitrarily close, identified when their difference tends to zero.
 
-*True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 12J15. arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 12J15. arXiv math.CA. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A rational Cauchy sequence is one whose late terms all lie within any given tolerance of each other. A Cauchy real is a class of such sequences, where two sequences are in the same class when their difference tends to zero. Sums and products are taken term by term.
 
@@ -34,7 +34,7 @@
 
 **Remember:** An interval is a set of reals containing every number between any two of its elements, including single points and the empty set.
 
-*Makes the theorem clean to state or prove.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 26A15. arXiv math.CA. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 26A15. arXiv math.CA. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** An interval is a set of real numbers that contains every number between any two of its elements. So the empty set, single points and the whole real line are intervals.
 
@@ -50,7 +50,7 @@
 
 **Remember:** A closed interval \[a, b\] consists of all reals x with a ≤ x ≤ b, and intervals are nested when each one lies inside the previous.
 
-*Rules out counterexamples.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line). arXiv math.CA. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A closed interval \[a, b\] keeps its endpoints: it contains every real x with a ≤ x ≤ b. Intervals are nested when each lies inside the one before.
 
@@ -66,7 +66,7 @@
 
 **Remember:** The lim sup of a sequence is the limit of its tail suprema and the lim inf is the limit of its tail infima, both existing in the extended reals.
 
-*Makes the theorem clean to state or prove.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 40A05. arXiv math.CA. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 40A05. arXiv math.CA. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The limit superior of a sequence is the limit of the suprema of its tails, and the limit inferior is the limit of their infima. The suprema decrease, the infima increase, and every term lies between them, so both limits exist in the extended reals.
 
@@ -82,7 +82,7 @@
 
 **Remember:** A supremum or infimum is an upper or lower bound approached arbitrarily closely, and a closed set contains the limit of every convergent sequence in it.
 
-*True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line). arXiv math.CA. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A supremum is an upper bound that set members approach arbitrarily closely, and an infimum is a lower bound with the same property. A set is closed if it contains the limit of every convergent sequence of its members.
 
@@ -98,7 +98,7 @@
 
 **Remember:** The infimum of a set is defined by negating every member, taking the supremum of the negated set, and negating the result.
 
-*True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line). arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Define the infimum of a set by negation: negate every member, take the supremum, the least upper bound, and negate the result.
 
@@ -116,7 +116,7 @@
 
 **Remember:** A lower Dedekind cut is a set of some but not all rationals that contains every rational below each member and has no greatest member.
 
-*Rules out counterexamples.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 12J15. arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 12J15. arXiv math.CA. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A lower Dedekind cut is a set containing some but not all rationals, containing every rational below each member, and having no greatest member.
 
@@ -134,7 +134,7 @@
 
 **Remember:** The limit superior of a bounded real sequence is the limit of the least upper bounds of its tails from each index onward.
 
-*True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 40A05. arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 40A05. arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The limit superior of a bounded real sequence is the limit of the least upper bounds of its tails, the terms from some index onward.
 
@@ -150,7 +150,7 @@
 
 **Remember:** The supremum of a set is an upper bound s such that for every ε &gt; 0, some set member exceeds s − ε.
 
-*True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line). arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The supremum of a set is an upper bound s that members approach arbitrarily closely: for every ε &gt; 0, some member exceeds s − ε.
 
@@ -166,7 +166,7 @@
 
 **Remember:** A subset of ℝ is an interval if it contains every real number between any two of its members.
 
-*True by definition. Confidence: medium.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 54F05. arXiv math.CA, math.GN. Level 1: early undergraduate.
+*True by definition. Confidence: medium.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 54F05. arXiv math.CA, math.GN. Level 1: early undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A subset of ℝ is an interval if it contains every real number between any two of its members.
 
@@ -182,7 +182,7 @@
 
 **Remember:** The limit superior of a sequence is the limit of its tail suprema in the extended reals, with reciprocals 1/0 = +∞ and 1/(+∞) = 0.
 
-*Makes the theorem clean to state or prove.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 30B10. arXiv math.CA, math.CV. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 30B10. arXiv math.CA, math.CV. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The limit superior of a sequence is the limit of the suprema of its tails, which always exists in the extended reals. With the rules 1/0 = +∞ and 1/(+∞) = 0 for non-negative values, its reciprocal is always defined.
 
@@ -200,7 +200,7 @@
 
 **Remember:** A real as a lower Dedekind cut is a nonempty proper subset of ℚ closed downward with no greatest member, ordered by inclusion.
 
-*True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line). arXiv math.CA. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A lower Dedekind cut is a nonempty proper subset of ℚ that contains every rational below each member and has no greatest member. In the cut construction, a real number is a lower Dedekind cut, and reals are ordered by inclusion. So an upper bound of a set of cuts is a cut that contains all of them.
 
@@ -216,7 +216,7 @@
 
 **Remember:** A tagged Riemann sum adds piece length times value at any tag per piece, and the integral is their common limit for all tags as the longest piece shrinks.
 
-*True by definition. Confidence: medium.* MSC 26A06 (One-variable calculus), 26A42. arXiv math.CA. Level 1: early undergraduate.
+*True by definition. Confidence: medium.* MSC 26A06 (One-variable calculus), 26A42. arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A tagged Riemann sum adds, over the pieces of a partition, the piece length times the function value at a freely chosen tag there. The integral is the common limit of these sums, for every choice of tags, as the longest piece shrinks.
 
@@ -232,7 +232,7 @@
 
 **Remember:** A function f has sequential limit L at a if f(xₙ) tends to L for every sequence of domain points xₙ ≠ a tending to a.
 
-*True by definition.* MSC 26A06 (One-variable calculus). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26A06 (One-variable calculus). arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A real function f has sequential limit L at a if f(xₙ) tends to L whenever domain points xₙ distinct from a tend to a.
 
@@ -248,7 +248,7 @@
 
 **Remember:** A signed integral allows limits in either order, defining the integral from u to v as minus the integral from v to u for v &lt; u, and zero at u = v.
 
-*Makes the theorem clean to state or prove.* MSC 26A06 (One-variable calculus), 26A42. arXiv math.CA. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove.* MSC 26A06 (One-variable calculus), 26A42. arXiv math.CA. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A signed integral allows its limits in either order. For v &lt; u, the integral from u to v is minus the integral from v to u, and the integral from u to u is zero.
 
@@ -264,7 +264,7 @@
 
 **Remember:** The exponential function exp(x) is the sum of the series xⁿ/n! over n ≥ 0.
 
-*True by definition.* MSC 26A09 (Elementary functions). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26A09 (Elementary functions). arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The exponential function exp(x) is the sum of the series xⁿ/n! over n ≥ 0.
 
@@ -282,7 +282,7 @@
 
 **Remember:** Arcsine is the inverse of sine restricted to the symmetric interval \[−π/2, π/2\], where sine takes each value in \[−1, 1\] exactly once.
 
-*Rules out counterexamples.* MSC 26A09 (Elementary functions). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 26A09 (Elementary functions). arXiv math.CA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Arcsine is the inverse of sine restricted to \[−π/2, π/2\]. This interval is symmetric about zero, and sine takes each value in \[−1, 1\] exactly once on it (our own).
 
@@ -300,7 +300,7 @@
 
 **Remember:** For every positive real base b and real exponent x, the real power bˣ is defined as exp(x ln b).
 
-*Rules out counterexamples.* MSC 26A09 (Elementary functions). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 26A09 (Elementary functions). arXiv math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For every positive real b and every real exponent x, define bˣ = exp(x ln b).
 
@@ -316,7 +316,7 @@
 
 **Remember:** The exponential exp(x) is the power series sum of xⁿ/n! over n ≥ 0, converging absolutely for every real or complex x.
 
-*True by definition.* MSC 26A09 (Elementary functions), 33B10. arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26A09 (Elementary functions), 33B10. arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Define exp(x) as the power series sum of xⁿ/n! over n ≥ 0, which converges absolutely for every real or complex x.
 
@@ -332,7 +332,7 @@
 
 **Remember:** For a &gt; 0, the natural logarithm ln a is the area under 1/t from 1 to a, counted negative when a &lt; 1.
 
-*True by definition.* MSC 26A09 (Elementary functions), 26A42. arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26A09 (Elementary functions), 26A42. arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The natural logarithm ln a, for a &gt; 0, is the area under the curve 1/t from 1 to a, counted negative when a &lt; 1.
 
@@ -350,7 +350,7 @@
 
 **Remember:** The exponential equation is f(x+y) = f(x)f(y) on ℝ, and regularity means continuity at a point, monotonicity on a positive-length interval, or Lebesgue measurability.
 
-*Rules out counterexamples.* MSC 26A09 (Elementary functions), 39B22. arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 26A09 (Elementary functions), 39B22. arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A function f: ℝ → ℝ solves the exponential equation if f(x+y) = f(x)f(y) for all real x and y. A regularity condition on f is one of these: continuous at one point, monotone on an interval of positive length, or Lebesgue measurable.
 
@@ -368,7 +368,7 @@
 
 **Remember:** For x &gt; 0, the natural logarithm ln x is the integral ∫₁ˣ (1/t) dt, the area under 1/t from 1 to x.
 
-*True by definition.* MSC 26A09 (Elementary functions), 26A06. arXiv math.CA, math.HO. Level 1: early undergraduate.
+*True by definition.* MSC 26A09 (Elementary functions), 26A06. arXiv math.CA, math.HO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The natural logarithm ln x, for x &gt; 0, is ∫₁ˣ (1/t) dt, the area under the curve 1/t from 1 to x.
 
@@ -386,7 +386,7 @@
 
 **Remember:** For x &gt; 0, the natural logarithm ln x is the signed area under 1/t between 1 and x, counted negative when x &lt; 1.
 
-*True by definition. Confidence: medium.* MSC 26A09 (Elementary functions), 26D07. arXiv math.CA. Level 1: early undergraduate.
+*True by definition. Confidence: medium.* MSC 26A09 (Elementary functions), 26D07. arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For x &gt; 0, ln x is the signed area under the curve 1/t between 1 and x, counted negative when x &lt; 1.
 
@@ -404,7 +404,7 @@
 
 **Remember:** The radian measure of an oriented angle is its signed circular arc length divided by the radius, making a full turn 2π radians.
 
-*Makes the theorem clean to state or prove.* MSC 26A09 (Elementary functions), 97I40. arXiv math.CA, math.HO. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove.* MSC 26A09 (Elementary functions), 97I40. arXiv math.CA, math.HO. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The radian measure of an oriented angle is its signed arc length on a circle divided by the radius. A full turn is 2π radians.
 
@@ -420,7 +420,7 @@
 
 **Remember:** For b &gt; 0 and real x, the power bˣ is defined as exp(x ln b), where ln is the inverse of exp.
 
-*True by definition. Confidence: medium.* MSC 26A09 (Elementary functions), 26A24. arXiv math.CA. Level 1: early undergraduate.
+*True by definition. Confidence: medium.* MSC 26A09 (Elementary functions), 26A24. arXiv math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For b &gt; 0 and real x, the power bˣ is exp(x ln b), where ln is the inverse of exp.
 
@@ -436,7 +436,7 @@
 
 **Remember:** For x &gt; 0, the natural logarithm ln x is defined as the area under the curve 1/t from 1 to x.
 
-*True by definition.* MSC 26A09 (Elementary functions). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26A09 (Elementary functions). arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For x &gt; 0, the natural logarithm ln x is the area under the curve 1/t from 1 to x.
 
@@ -454,7 +454,7 @@
 
 **Remember:** The logarithm L(y) is the integral ∫₁ʸ dt/t for y &gt; 0, and exp is defined as the inverse of L.
 
-*True by definition.* MSC 26A09 (Elementary functions). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26A09 (Elementary functions). arXiv math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Here the logarithm L(y) is the area ∫₁ʸ dt/t for y &gt; 0, and exp is the inverse of L, not a power series.
 
@@ -470,7 +470,7 @@
 
 **Remember:** Since ln x is the area under 1/t from 1 to x for x &gt; 0, ln(1 + x) for x &gt; −1 is the signed area under 1/(1 + t) from 0 to x.
 
-*True by definition.* MSC 26A09 (Elementary functions). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26A09 (Elementary functions). arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For x &gt; 0, ln x is the area under 1/t from 1 to x. So ln(1 + x) is the signed area under 1/(1 + t) from 0 to x, for x &gt; −1.
 
@@ -486,7 +486,7 @@
 
 **Remember:** For every real x, sin x is defined by the convergent power series x − x³/3! + x⁵/5! − ⋯.
 
-*True by definition.* MSC 26A09 (Elementary functions), 33B10. arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26A09 (Elementary functions), 33B10. arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For real x, sin x is the sum of the power series x − x³/3! + x⁵/5! − ⋯, which converges for every x.
 
@@ -504,7 +504,7 @@
 
 **Remember:** The punctured limit of f at a is L when every ε &gt; 0 has δ &gt; 0 making \|f(x) − L\| &lt; ε for domain points with 0 &lt; \|x − a\| &lt; δ.
 
-*True by definition.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable). arXiv math.CA. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The punctured limit of f at a is the number L that f(x) approaches as x approaches a, ignoring the value at a itself. For every ε &gt; 0 some δ &gt; 0 gives \|f(x) − L\| &lt; ε at each domain point x with 0 &lt; \|x − a\| &lt; δ.
 
@@ -522,7 +522,7 @@
 
 **Remember:** A function f on D is continuous at x₀ ∈ D if every ε &gt; 0 has δ &gt; 0 giving \|f(x) − f(x₀)\| &lt; ε for all x ∈ D with \|x − x₀\| &lt; δ.
 
-*Rules out counterexamples. Confidence: medium.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples. Confidence: medium.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable). arXiv math.CA. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A function f with domain D is continuous at a point x₀ of D if for each ε &gt; 0 some δ &gt; 0 works. That is, \|f(x) − f(x₀)\| &lt; ε for all x in D with \|x − x₀\| &lt; δ. Only points of the domain are tested, so D need not contain an interval around x₀.
 
@@ -538,7 +538,7 @@
 
 **Remember:** Uniform continuity is continuity with one δ for the whole domain.
 
-*True by definition. Confidence: medium.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable), 26A42. arXiv math.CA. Level 1: early undergraduate.
+*True by definition. Confidence: medium.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable), 26A42. arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A function f on D ⊆ ℝ is uniformly continuous if one δ works at every point. That is, for every ε &gt; 0 there is δ &gt; 0 with \|f(x) − f(y)\| &lt; ε whenever x, y ∈ D and \|x − y\| &lt; δ.
 
@@ -556,7 +556,7 @@
 
 **Remember:** A real function f has derivative m at a when f(a + h) = f(a) + mh + r(h) with r(h)/h → 0 as h → 0.
 
-*True by definition.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A real function f has derivative m at a if f(a + h) = f(a) + mh + r(h), with an error r(h) that is small even compared with h. That is, r(h)/h → 0 as h → 0.
 
@@ -572,7 +572,7 @@
 
 **Remember:** Carathéodory says f has derivative q(a) at a if f(x) − f(a) = q(x)(x − a) on an open interval around a for some q continuous at a.
 
-*True by definition.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Let f be a real function on an open interval containing a. Carathéodory calls f differentiable at a if f(x) − f(a) = q(x)(x − a) on the interval, for some function q continuous at a. The derivative is q(a), and q is the slope function of f at a.
 
@@ -590,7 +590,7 @@
 
 **Remember:** The Lipschitz bound of f on an open interval is the supremum of \|f(x) − f(y)\|/\|x − y\| over all distinct x and y.
 
-*True by definition.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems), 26A15. arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems), 26A15. arXiv math.CA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Lipschitz bound of a real function f on an open interval is the supremum of \|f(x) − f(y)\|/\|x − y\| over distinct x and y. These quotients are the absolute chord slopes, and the supremum may be infinite. When it is finite, it is the smallest constant C with \|f(x) − f(y)\| ≤ C\|x − y\| for all x and y.
 
@@ -606,7 +606,7 @@
 
 **Remember:** The logarithmic derivative of a differentiable function f where f ≠ 0 is the derivative of ln \|f\|, namely f′/f.
 
-*True by definition.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The logarithmic derivative of a differentiable real function f, at points where f is nonzero, is the derivative of ln \|f\|. By the chain rule it equals f′/f.
 
@@ -622,7 +622,7 @@
 
 **Remember:** The order-n Taylor polynomial of f at c is ∑ₖ₌₀ⁿ f⁽ᵏ⁾(c)(x − c)ᵏ/k!, built from the normalized basis (x − c)ᵏ/k!.
 
-*True by definition.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The order-n Taylor polynomial at c of a function f with derivatives through order n at c is ∑ₖ₌₀ⁿ f⁽ᵏ⁾(c)(x − c)ᵏ/k!. It is written in the basis of the polynomials (x − c)ᵏ/k!.
 
@@ -638,7 +638,7 @@
 
 **Remember:** A partition of {1,…,n} splits it into disjoint nonempty blocks, tracking which differentiations land on each inner factor.
 
-*Makes the theorem clean to state or prove.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems), 05A18. arXiv math.CA, math.CO. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems), 05A18. arXiv math.CA, math.CO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A partition of {1,…,n} splits it into disjoint nonempty blocks. In the higher chain rule, each block lists the differentiations that land on one inner factor (our own).
 
@@ -656,7 +656,7 @@
 
 **Remember:** The two-sided derivative of f at a is the finite limit of (f(x) − f(a))/(x − a) as x → a from both left and right.
 
-*Rules out counterexamples.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The two-sided derivative of f at a is the finite limit of the slopes (f(x) − f(a))/(x − a) as x approaches a. The slopes from the left and from the right must approach the same number.
 
@@ -672,7 +672,7 @@
 
 **Remember:** Derivatives fₙ′ converge uniformly to g on I if every ε &gt; 0 has N with \|fₙ′(x) − g(x)\| &lt; ε for all n ≥ N and x ∈ I.
 
-*Rules out counterexamples. Confidence: medium.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems), 40A30. arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples. Confidence: medium.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems), 40A30. arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The derivatives fₙ′ converge uniformly to g on I if they come within any ε of g at all points of I at once. That is, for every ε &gt; 0 some N gives \|fₙ′(x) − g(x)\| &lt; ε for all n ≥ N and all x ∈ I.
 
@@ -688,7 +688,7 @@
 
 **Remember:** For continuous f on \[a, b\], the integral of f is F(b) − F(a), the net change of any antiderivative F of f.
 
-*True by definition. Confidence: medium.* MSC 26A36 (Antidifferentiation), 26A42. arXiv math.CA. Level 1: early undergraduate.
+*True by definition. Confidence: medium.* MSC 26A36 (Antidifferentiation), 26A42. arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For continuous f on \[a, b\], the integral of f is F(b) − F(a), the total change of any antiderivative F of f.
 
@@ -706,7 +706,7 @@
 
 **Remember:** For continuous f and any antiderivative F, the signed integral of f from u to v is F(v) − F(u).
 
-*True by definition. Confidence: medium.* MSC 26A36 (Antidifferentiation), 26A42. arXiv math.CA. Level 1: early undergraduate.
+*True by definition. Confidence: medium.* MSC 26A36 (Antidifferentiation), 26A42. arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let f be a continuous real function on an interval, and let F be any antiderivative of f. The signed integral of f from u to v is F(v) − F(u), the change of F between the two points.
 
@@ -722,7 +722,7 @@
 
 **Remember:** A bounded f on \[a, b\] is Darboux integrable when partitions make the length-weighted sup sum minus inf sum smaller than any ε &gt; 0.
 
-*True by definition. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate.
+*True by definition. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a bounded f on \[a,b\] and a partition, the upper sum adds each piece length times the supremum of f on that piece. The lower sum uses the infimum instead, and the integral of f lies between every lower sum and every upper sum. The function f is Darboux integrable if, for every ε &gt; 0, some partition makes the upper sum minus the lower sum smaller than ε.
 
@@ -738,7 +738,7 @@
 
 **Remember:** For integrable f on \[a, b\], the accumulated area at x is the integral of f from a to x, trapped by bounding Darboux rectangles.
 
-*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For an integrable f on \[a, b\], the accumulated area at x is the integral of f from a to x. Darboux sums trap the integral over any interval between rectangles whose heights bound f there.
 
@@ -754,7 +754,7 @@
 
 **Remember:** The Darboux gap sums each piece length times the spread sup \|f(x) − f(y)\|, and bounded f is integrable when partitions make it under any ε &gt; 0.
 
-*True by definition. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate.
+*True by definition. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The spread of a bounded f on a piece of a partition of \[a,b\] is the supremum of \|f(x) − f(y)\| there. The Darboux gap of the partition adds each spread times the piece length. The function f is integrable when, for every ε &gt; 0, some partition makes this gap smaller than ε.
 
@@ -770,7 +770,7 @@
 
 **Remember:** The Darboux gap sums piece length times the oscillation sup f − inf f, and bounded f is integrable when partitions make it under any ε &gt; 0.
 
-*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The oscillation of a bounded f on a piece of a partition of \[a,b\] is its supremum minus its infimum there. The Darboux gap of the partition adds each oscillation times the piece length. The function f is integrable when, for every ε &gt; 0, some partition makes this gap smaller than ε.
 
@@ -786,7 +786,7 @@
 
 **Remember:** A region has Jordan area A if finite unions of rectangles inside it and containing it both approach area A arbitrarily closely.
 
-*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A region has Jordan area A if finite unions of rectangles inside it and finite unions containing it both have areas arbitrarily close to A.
 
@@ -802,7 +802,7 @@
 
 **Remember:** A bounded f on \[a, b\] is Darboux integrable when the infimum of upper sup-sums equals the supremum of lower inf-sums.
 
-*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type), 26A48. arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type), 26A48. arXiv math.CA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For bounded f on \[a,b\] and a partition, the upper sum adds each piece length times the supremum of f there. The lower sum uses the infimum instead. The function f is Darboux integrable when the infimum of the upper sums equals the supremum of the lower sums.
 
@@ -818,7 +818,7 @@
 
 **Remember:** A bounded f on \[a, b\] is Darboux integrable if for every ε &gt; 0 some partition makes its upper sup-sum minus lower inf-sum under ε.
 
-*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a bounded f on \[a,b\] and a partition, the upper sum adds each piece length times the supremum of f on that piece. The lower sum uses the infimum instead. The function f is Darboux integrable if, for every ε &gt; 0, some partition makes the upper sum minus the lower sum smaller than ε.
 
@@ -836,7 +836,7 @@
 
 **Remember:** A bounded f on \[a, b\] is Darboux integrable when inf U(P) = sup L(P) over finite partitions for upper sup-sums U(P) and lower inf-sums L(P).
 
-*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For bounded f on \[a,b\] and a finite partition P, the upper sum U(P) adds each piece length times the supremum of f there. The lower sum L(P) uses the infimum instead. The function f is Darboux integrable when inf U(P) = sup L(P) over all partitions.
 
@@ -854,7 +854,7 @@
 
 **Remember:** Thomae’s function is 0 at every irrational and 1/q at each rational p/q in lowest terms with q &gt; 0.
 
-*Rules out counterexamples.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Thomae’s function is 0 at each irrational number and 1/q at each rational p/q in lowest terms with q &gt; 0.
 
@@ -870,7 +870,7 @@
 
 **Remember:** For a &lt; b, the signed integral from b to a is minus the integral from a to b, and the integral from a to a is zero.
 
-*Makes the theorem clean to state or prove.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type), 26A06. arXiv math.CA. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type), 26A06. arXiv math.CA. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a &lt; b, the integral from b to a is minus the integral from a to b, and the integral from a to a is zero. This makes the integral signed, so going from a to b and back again gives zero.
 
@@ -886,7 +886,7 @@
 
 **Remember:** The integral is I if Riemann sums S(P) of piece lengths times signed tag values come within any ε &gt; 0 of I when all pieces are shorter than some δ &gt; 0.
 
-*Rules out counterexamples.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A Riemann sum S(P) of a tagged partition P of \[a,b\] adds each piece length times the signed value of f at its tag. So negative values subtract. The integral is I if for every ε &gt; 0 some δ &gt; 0 gives \|S(P) − I\| &lt; ε whenever every piece is shorter than δ.
 
@@ -902,7 +902,7 @@
 
 **Remember:** A sequence fₙ converges uniformly to f on E if every ε &gt; 0 has N with \|fₙ(x) − f(x)\| &lt; ε for all n ≥ N and all x ∈ E.
 
-*Rules out counterexamples.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type), 40A30. arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type), 40A30. arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A sequence fₙ converges uniformly to f on E if the errors shrink everywhere at once. That is, for every ε &gt; 0 some N gives \|fₙ(x) − f(x)\| &lt; ε for all n ≥ N and all x in E.
 
@@ -920,7 +920,7 @@
 
 **Remember:** A real function f on an interval is convex if every chord lies on or above its graph, so f((1−t)u + tw) ≤ (1−t)f(u) + tf(w) for all u, w and t ∈ \[0, 1\].
 
-*True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations). arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A real function f on an interval is convex if every chord lies on or above the graph. In symbols, f((1−t)u + tw) ≤ (1−t)f(u) + tf(w) for all u, w in the interval and t ∈ \[0,1\].
 
@@ -936,7 +936,7 @@
 
 **Remember:** A function is convex if its epigraph, the points on or above its graph, contains the segment between any two of its points.
 
-*True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations). arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A function is convex if its epigraph, the set of points on or above its graph, contains the segment between any two of its points.
 
@@ -954,7 +954,7 @@
 
 **Remember:** A function f on an interval is convex when chord slopes rise left to right: for x &lt; y &lt; z, the slope on \[x, y\] is at most that on \[y, z\].
 
-*True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations), 26A24. arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations), 26A24. arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A function f on an interval is convex when its chord slopes rise from left to right. That is, for x &lt; y &lt; z, the slope from x to y is at most the slope from y to z. This agrees with the usual definition, that every chord lies on or above the graph (our own).
 
@@ -970,7 +970,7 @@
 
 **Remember:** A function on an interval is convex when the region on or above its graph is convex, and concave when the region on or below it is convex.
 
-*True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations). arXiv math.CA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A function on an interval is convex if the region on or above its graph is a convex set. It is concave if the region on or below its graph is a convex set.
 
@@ -986,7 +986,7 @@
 
 **Remember:** A real function on an interval is strictly convex if every chord between two distinct graph points lies strictly above the graph between them.
 
-*Rules out counterexamples.* MSC 26A51 (Convexity of real functions in one variable, generalizations). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 26A51 (Convexity of real functions in one variable, generalizations). arXiv math.CA. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A real function on an interval is strictly convex if each chord between two distinct graph points lies strictly above the graph between them.
 
@@ -1002,7 +1002,7 @@
 
 **Remember:** The total derivative of f at a is the linear map L with f(a + h) = f(a) + Lh + r(h) where r(h)/\|h\| → 0 as h → 0.
 
-*True by definition.* MSC 26B05 (Continuity and differentiation questions). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26B05 (Continuity and differentiation questions). arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The total derivative of a map f at a point a is the linear map L with f(a + h) = f(a) + Lh + r(h). Here the error r(h), divided by the length of h, tends to zero as h → 0. So one linear map approximates f in every direction at once.
 
@@ -1020,7 +1020,7 @@
 
 **Remember:** A map f from an open set in ℝⁿ to ℝᵐ is twice differentiable if its derivative df, sending x to the linear map dfₓ, is itself differentiable.
 
-*Rules out counterexamples.* MSC 26B05 (Continuity and differentiation questions). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 26B05 (Continuity and differentiation questions). arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A map f from an open set in ℝⁿ to ℝᵐ is twice differentiable if its derivative df is itself differentiable. Here df sends each point x to the linear map dfₓ from ℝⁿ to ℝᵐ. The second derivative d(df)ₓ takes two vectors v and w and is linear in each.
 
@@ -1036,7 +1036,7 @@
 
 **Remember:** For f on an open set in ℝⁿ, its directional slope at a along unit vector u is the limit of (f(a + tu) − f(a))/t as t → 0.
 
-*Makes the theorem clean to state or prove.* MSC 26B05 (Continuity and differentiation questions). arXiv math.CA. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove.* MSC 26B05 (Continuity and differentiation questions). arXiv math.CA. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let f be a real function on an open subset of ℝⁿ. Its directional slope at a point a along a unit vector u is the limit of (f(a + tu) − f(a))/t as t → 0. Unit vectors compare steps of equal length.
 
@@ -1054,7 +1054,7 @@
 
 **Remember:** A bilinear map takes two vectors to a vector and is linear in each input when the other is fixed.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 26B12 (Calculus of vector functions). arXiv math.CA. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 26B12 (Calculus of vector functions). arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A bilinear map B takes two vectors and gives a vector, and it is linear in each input when the other is held fixed. The product of numbers and the dot product are examples. Here all vector spaces are real and finite-dimensional.
 
@@ -1072,7 +1072,7 @@
 
 **Remember:** A curve γ is parametrized by arc length when it has unit speed, ‖γ′(s)‖ = 1 at every s.
 
-*True by definition.* MSC 26B12 (Calculus of vector functions). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26B12 (Calculus of vector functions). arXiv math.CA. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A curve γ is parametrized by arc length if it has unit speed, that is, ‖γ′(s)‖ = 1 at every s. Then the part of the curve over each parameter interval \[s, t\] has length t − s.
 
@@ -1088,7 +1088,7 @@
 
 **Remember:** The scalar line integral of continuous f along smooth γ on \[a, b\] is ∫ₐᵇ f(γ(t))‖γ′(t)‖ dt, weighting f by speed.
 
-*True by definition.* MSC 26B15 (Integration of real functions of several variables: length, area, volume). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26B15 (Integration of real functions of several variables: length, area, volume). arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The scalar line integral of a continuous function f along a smooth path γ on \[a, b\] is ∫ₐᵇ f(γ(t))‖γ′(t)‖ dt. It weights f by the speed ‖γ′‖, which has no direction.
 
@@ -1108,7 +1108,7 @@
 
 **Remember:** A boundary curve is positively oriented when walking along it keeps the region on your left, going clockwise around holes.
 
-*Rules out counterexamples.* MSC 26B20 (Integral formulas of real functions of several variables (Stokes, Gauss, Green, etc.)). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 26B20 (Integral formulas of real functions of several variables (Stokes, Gauss, Green, etc.)). arXiv math.CA. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A boundary curve is positively oriented if walking along it keeps the region on your left. This sends you counterclockwise around the outer boundary and clockwise around each hole.
 
@@ -1126,7 +1126,7 @@
 
 **Remember:** The differential df maps velocity v to ∇f · v, and its integral along a path γ integrates df(γ′(t)) over t.
 
-*True by definition.* MSC 26B20 (Integral formulas of real functions of several variables (Stokes, Gauss, Green, etc.)). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26B20 (Integral formulas of real functions of several variables (Stokes, Gauss, Green, etc.)). arXiv math.CA. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The differential df of a function f takes a velocity v and returns the rate of change of f in that direction, ∇f · v. The integral of df along a path γ is the integral of df(γ′(t)) over the time t.
 
@@ -1142,7 +1142,7 @@
 
 **Remember:** A function on a convex set is convex when it is convex along every line segment in the set, in every direction.
 
-*Rules out counterexamples.* MSC 26B25 (Convexity of real functions of several variables, generalizations). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 26B25 (Convexity of real functions of several variables, generalizations). arXiv math.CA. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A function on a convex set is convex if it is convex along every line segment in the set, in every direction. Convexity along lines parallel to the axes only, called separate convexity, is weaker.
 
@@ -1158,7 +1158,7 @@
 
 **Remember:** The multiplicity of a root a of a nonzero real polynomial p is the order of the first derivative of p nonzero at a.
 
-*True by definition.* MSC 26C05 (Real polynomials: analytic properties, etc.). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26C05 (Real polynomials: analytic properties, etc.). arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The multiplicity of a root a of a nonzero real polynomial p is the order of the first derivative of p that is not zero at a. So multiplicity k means that p and its derivatives up to order k − 1 are zero at a, and the k-th derivative is not.
 
@@ -1174,7 +1174,7 @@
 
 **Remember:** The multiplicity of a real root a of a nonzero real polynomial P is the largest m with P(x) = (x − a)ᵐQ(x) for some polynomial Q.
 
-*True by definition.* MSC 26C05 (Real polynomials: analytic properties, etc.). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26C05 (Real polynomials: analytic properties, etc.). arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The multiplicity of a real root a of a nonzero real polynomial P is the largest m with P(x) = (x − a)ᵐQ(x) for some polynomial Q.
 
@@ -1190,7 +1190,7 @@
 
 **Remember:** A differentiable function on an open interval is convex when its graph lies above every tangent line, f(y) ≥ f(x) + f′(x)(y − x).
 
-*True by definition.* MSC 26D07 (Inequalities involving other types of functions), 26A51. arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26D07 (Inequalities involving other types of functions), 26A51. arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A differentiable function f on an open interval is convex when its graph lies above every tangent line: f(y) ≥ f(x) + f′(x)(y − x) for all x, y there. It is concave when its graph lies below every tangent line.
 
@@ -1206,7 +1206,7 @@
 
 **Remember:** The covariance of two lists a and b of length n is half the average of (aᵢ − aⱼ)(bᵢ − bⱼ) over all n² ordered pairs (i, j).
 
-*True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The covariance of two lists a and b of length n is half the average, over all n² ordered pairs (i, j), of (aᵢ − aⱼ)(bᵢ − bⱼ). It equals the mean of the products aᵢbᵢ minus the product of the means.
 
@@ -1222,7 +1222,7 @@
 
 **Remember:** A function on an interval is strictly convex when its graph lies strictly below every chord except at the two ends.
 
-*Rules out counterexamples. Confidence: medium.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples. Confidence: medium.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A function on an interval is strictly convex if its graph lies strictly below every chord, except at the two ends of the chord. A chord joins two distinct points of the graph. So the graph has no straight piece.
 
@@ -1238,7 +1238,7 @@
 
 **Remember:** A list is strictly increasing when each entry is larger than the one before it, so no two entries tie.
 
-*Rules out counterexamples.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A list is strictly increasing if each entry is larger than the one before it, so no two entries tie.
 
@@ -1254,7 +1254,7 @@
 
 **Remember:** For p ≥ 1, the p-norm ‖x‖ is the infimum of s &gt; 0 scaling the unit ball ∑\|yᵢ\|ᵖ ≤ 1 to contain x.
 
-*Rules out counterexamples.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For p ≥ 1, let B be the set of vectors x with ∑\|xᵢ\|ᵖ ≤ 1, the unit ball. The p-norm ‖x‖ of a vector x is the infimum of the s &gt; 0 with x in sB, the ball scaled by s. This infimum equals (∑\|xᵢ\|ᵖ)¹⁄ᵖ.
 
@@ -1270,7 +1270,7 @@
 
 **Remember:** The ∞-norm ‖b‖∞ of a finite list b is its largest absolute entry, with 1/∞ read as 0.
 
-*Makes the theorem clean to state or prove.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The ∞-norm ‖b‖∞ of a finite list b is its largest absolute entry. With 1/∞ read as 0, the pair p = 1, q = ∞ satisfies 1/p + 1/q = 1, so Hölder’s inequality covers it.
 
@@ -1286,7 +1286,7 @@
 
 **Remember:** A real function is analytic at a point when near that point it equals the sum of a convergent power series centered there.
 
-*Rules out counterexamples.* MSC 26E05 (Real-analytic functions). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 26E05 (Real-analytic functions). arXiv math.CA. Level 1: early undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A real function is analytic at a point if, near that point, it equals the sum of a convergent power series centered there.
 
@@ -1304,7 +1304,7 @@
 
 **Remember:** For positive inputs and positive weights summing to 1, the weighted geometric mean exponentiates the weighted log average.
 
-*True by definition.* MSC 26E60 (Means), 26D15. arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 26E60 (Means), 26D15. arXiv math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For positive inputs and positive weights that sum to one, the weighted geometric mean is the exponential of the weighted average of the logarithms. It equals the product of the inputs raised to their weights (our own).
 
@@ -1322,7 +1322,7 @@
 
 **Remember:** For positive x₁, …, xₙ, the power mean Mₚ is the p-th root of the mean p-th power for p ≠ 0, with M₀ the geometric mean.
 
-*Makes the theorem clean to state or prove.* MSC 26E60 (Means), 26D15. arXiv math.CA. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove.* MSC 26E60 (Means), 26D15. arXiv math.CA. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For positive x₁, …, xₙ and real p ≠ 0, the power mean Mₚ is the p-th root of the average of the p-th powers. Set M₀ to the geometric mean, the limit of Mₚ as p → 0, and M₊∞ and M₋∞ to the maximum and the minimum.
 
@@ -1338,7 +1338,7 @@
 
 **Remember:** One Cauchy real exceeds another when, from some term on, its rational terms lead by at least a fixed positive rational.
 
-*Rules out counterexamples.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 12J15. arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 12J15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Cauchy real is a class of rational Cauchy sequences, two sequences being equal when their difference tends to zero. One class is larger than another if, from some term on, its terms exceed the other’s by at least a fixed positive rational.
 
@@ -1354,7 +1354,7 @@
 
 **Remember:** The extended nonnegative reals \[0, +∞\] adjoin +∞ to the nonnegative reals so every increasing sequence has a limit, with 0 · ∞ = 0.
 
-*Makes the theorem clean to state or prove.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 28A25. arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 28A25. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The extended nonnegative reals \[0, +∞\] add +∞ to the nonnegative reals, so that every increasing sequence has a limit, its supremum (our own). Measure theory sets 0 · ∞ = 0.
 
@@ -1370,7 +1370,7 @@
 
 **Remember:** A lower Dedekind cut is a nonempty proper subset of ℚ that is closed downward and has no largest element.
 
-*True by definition. Confidence: medium.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 03E10. arXiv math.CA. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 03E10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A real number is a lower Dedekind cut: a nonempty proper subset of ℚ that is closed downward and has no largest element. So each real is a subset of ℚ, and different reals are different subsets (our own).
 
@@ -1386,7 +1386,7 @@
 
 **Remember:** The Cauchy reals are the ring of rational Cauchy sequences quotiented by the null sequences tending to zero.
 
-*True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 12J15. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 12J15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Cauchy reals are the quotient of the ring of rational Cauchy sequences, with termwise operations, by the null sequences, those tending to zero. In the quotient, changing finitely many terms of a sequence does not change its class.
 
@@ -1402,7 +1402,7 @@
 
 **Remember:** A Cauchy real is an equivalence class of rational Cauchy sequences, two being equal when their difference tends to zero.
 
-*True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 12J15. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 12J15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Cauchy real is a class of rational Cauchy sequences, two being equal when their difference tends to zero. So each real comes with rational approximations, and a limit can be built from them.
 
@@ -1418,7 +1418,7 @@
 
 **Remember:** For a &gt; 0, extend aˣ from ℚ to ℝ by continuity and define ln a as its slope at x = 0, the limit of (aʰ − 1)/h as h → 0.
 
-*True by definition. Confidence: medium.* MSC 26A09 (Elementary functions), 26A24. arXiv math.CA. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 26A09 (Elementary functions), 26A24. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a &gt; 0, define aˣ for rational x by roots and powers and extend it to real x by continuity. Then define ln a as the slope of aˣ at x = 0, the limit of (aʰ − 1)/h as h → 0.
 
@@ -1434,7 +1434,7 @@
 
 **Remember:** A function is Cauchy continuous when it sends every Cauchy sequence to a Cauchy sequence.
 
-*True by definition. Confidence: medium.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable). arXiv math.CA. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable). arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A function is Cauchy continuous if it sends every Cauchy sequence, one whose terms eventually stay arbitrarily close together, to a Cauchy sequence.
 
@@ -1450,7 +1450,7 @@
 
 **Remember:** A real function is lower semicontinuous when every sublevel set {x : f(x) ≤ t} is closed.
 
-*True by definition. Confidence: medium.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable). arXiv math.CA. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable). arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A real function is lower semicontinuous if each sublevel set {x : f(x) ≤ t}, the points where f is at most t, is closed.
 
@@ -1466,7 +1466,7 @@
 
 **Remember:** A modulus of continuity for f is a nondecreasing ω on \[0, ∞) vanishing continuously at 0 with \|f(x) − f(y)\| ≤ ω(\|x − y\|).
 
-*True by definition.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable). arXiv math.CA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A modulus of continuity for f is a function ω with \|f(x) − f(y)\| ≤ ω(\|x − y\|) for all inputs x, y. Here ω is nondecreasing from \[0, ∞) to \[0, ∞), with ω(0) = 0 and ω(t) → 0 as t → 0.
 
@@ -1482,7 +1482,7 @@
 
 **Remember:** A map g into a real interval is continuous precisely when {g &gt; c} and {g &lt; c} are open in its domain for every cutoff c.
 
-*True by definition. Confidence: medium.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable). arXiv math.CA. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let g be a map into a real interval. It is continuous exactly when, for every cutoff c, the sets {g &gt; c} and {g &lt; c} are open in its domain. A set is open in the domain if it is the domain cut by an open subset of the line.
 
@@ -1498,7 +1498,7 @@
 
 **Remember:** The oscillation of f at x is the limit as r → 0 of the supremum of \|f(u) − f(v)\| over u, v in (x − r, x + r).
 
-*Makes the theorem clean to state or prove.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable), 26A21. arXiv math.CA, math.GN. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable), 26A21. arXiv math.CA, math.GN. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The oscillation of f at x is the limit, as r → 0, of the spread of f on (x − r, x + r). The spread of f on a set is the supremum of \|f(u) − f(v)\| over u, v in the set, and it may be +∞.
 
@@ -1514,7 +1514,7 @@
 
 **Remember:** The oscillation of f on a set is the supremum of \|f(x) − f(y)\| over x, y in the set, applied on punctured balls 0 &lt; \|x − a\| &lt; r.
 
-*Makes the theorem clean to state or prove.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable). arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable). arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The oscillation of f on a set is the supremum of \|f(x) − f(y)\| over x, y in the set, the width of its range there. Near a point a, write Pᵣ for the set of domain points x with 0 &lt; \|x − a\| &lt; r.
 
@@ -1530,7 +1530,7 @@
 
 **Remember:** For L-Lipschitz f on A, the McShane extension F(x) is the infimum of f(a) + L\|x − a\| over all a in A.
 
-*True by definition.* MSC 26A16 (Lipschitz (Hölder) classes). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26A16 (Lipschitz (Hölder) classes). arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let f on a set A satisfy \|f(a) − f(b)\| ≤ L\|a − b\|. Its McShane extension is F(x) = inf over a in A of f(a) + L\|x − a\|, the lowest of the slope-L cones above the known values.
 
@@ -1548,7 +1548,7 @@
 
 **Remember:** A real function has Baire class one when it is the pointwise limit of a sequence of continuous functions.
 
-*True by definition.* MSC 26A21 (Classification of real functions; Baire classification of sets and functions), 03E15, 26A24. arXiv math.CA, math.LO. Level 2: later undergraduate.
+*True by definition.* MSC 26A21 (Classification of real functions; Baire classification of sets and functions), 03E15, 26A24. arXiv math.CA, math.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A real function has Baire class one if it is the pointwise limit of a sequence of continuous functions.
 
@@ -1564,7 +1564,7 @@
 
 **Remember:** The determinant of plane vectors (u, v) and (s, t) is ut − vs, which is zero exactly when they are parallel or one is zero.
 
-*Makes the theorem clean to state or prove.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The determinant of plane vectors (u, v) and (s, t) is ut − vs. It is zero exactly when the vectors are parallel or one of them is zero, and it needs no division.
 
@@ -1580,7 +1580,7 @@
 
 **Remember:** A function f has derivative m at a when f(x) − f(a) = (x − a)q(x) near a for a slope function q continuous at a with q(a) = m.
 
-*True by definition. Confidence: medium.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A function f has derivative m at a if f(x) − f(a) = (x − a)q(x) near a, for a slope function q that is continuous at a with q(a) = m.
 
@@ -1596,7 +1596,7 @@
 
 **Remember:** A function f has strict derivative a at x when (f(y) − f(z))/(y − z) tends to a as y and z both tend to x with y ≠ z.
 
-*True by definition. Confidence: medium.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A function f has strict derivative a at x if the chord slope (f(y) − f(z))/(y − z) tends to a as y and z both tend to x with y ≠ z. The ordinary derivative fixes one end of the chord at x.
 
@@ -1612,7 +1612,7 @@
 
 **Remember:** A second-order Peano remainder is an error term r(h) satisfying r(h)/h² → 0 as h → 0.
 
-*True by definition.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A second-order Peano remainder is an error term r(h) that is small compared with h², which means r(h)/h² → 0 as h → 0.
 
@@ -1630,7 +1630,7 @@
 
 **Remember:** For 0 &lt; α &lt; 1 and I(g)(t) = ∫₀ᵗ (t − s)⁻ᵅ g(s) ds / Γ(1 − α) on t &gt; 0, the Caputo derivative of continuously differentiable f is I(f′).
 
-*True by definition.* MSC 26A33 (Fractional derivatives and integrals). arXiv math.CA, math.AP. Level 2: later undergraduate.
+*True by definition.* MSC 26A33 (Fractional derivatives and integrals). arXiv math.CA, math.AP. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Fix 0 &lt; α &lt; 1 and let I(g)(t) = ∫₀ᵗ (t − s)⁻ᵅ g(s) ds / Γ(1 − α) for t &gt; 0. For continuously differentiable f, the Caputo derivative I(f′) differentiates first, and the Riemann–Liouville derivative (I(f))′ integrates first.
 
@@ -1648,7 +1648,7 @@
 
 **Remember:** The Henstock integral is I when every ε &gt; 0 has a gauge δ(t) &gt; 0 keeping tagged Riemann sums within ε of I for pieces in (t − δ(t), t + δ(t)).
 
-*Makes the theorem clean to state or prove.* MSC 26A39 (Denjoy and Perron integrals, other special integrals). arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 26A39 (Denjoy and Perron integrals, other special integrals). arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A gauge δ gives each point of \[a, b\] a positive radius. A tagged partition is δ-fine if each piece lies in (t − δ(t), t + δ(t)) for its tag t, a point of that piece. The Henstock integral is I if for every ε &gt; 0 some gauge makes every δ-fine Riemann sum lie within ε of I.
 
@@ -1666,7 +1666,7 @@
 
 **Remember:** The Henstock integral is I when every ε &gt; 0 has a gauge δ(t) &gt; 0 keeping tagged Riemann sums within ε of I for pieces in (t − δ(t), t + δ(t)).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 26A39 (Denjoy and Perron integrals, other special integrals). arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 26A39 (Denjoy and Perron integrals, other special integrals). arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A gauge δ gives each point of \[a, b\] a positive radius. A tagged partition is δ-fine if each piece lies in (t − δ(t), t + δ(t)) for its tag t, a point of that piece. The Henstock integral is I if for every ε &gt; 0 some gauge makes every δ-fine Riemann sum lie within ε of I.
 
@@ -1684,7 +1684,7 @@
 
 **Remember:** The Riemann–Stieltjes integral ∫ f dg is the limit of partition sums f(t)(g(v) − g(u)) over pieces \[u, v\] as the longest piece shrinks.
 
-*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Riemann–Stieltjes sum weights the sample f(t) on each piece \[u, v\] of a partition by g(v) − g(u). The integral ∫ f dg is the limit of these sums as the longest piece shrinks.
 
@@ -1700,7 +1700,7 @@
 
 **Remember:** A bounded f on \[a, b\] is Riemann integrable if every ε &gt; 0 has a partition whose Darboux gap, summing (sup f − inf f) times piece length, is below ε.
 
-*True by definition. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A bounded f on \[a, b\] is Riemann integrable if for every ε &gt; 0 some partition has Darboux gap below ε. The gap is the sum over the pieces of the spread of f there, supremum minus infimum, times the piece length.
 
@@ -1716,7 +1716,7 @@
 
 **Remember:** For bounded f and nondecreasing g, the Stieltjes gap sums (sup f − inf f)(g(v) − g(u)) over \[u, v\], and the mesh criterion sends it to zero as the longest piece shrinks.
 
-*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For bounded f and nondecreasing g on \[a, b\], the Stieltjes gap of a partition adds, over the pieces \[u, v\], the spread sup f − inf f times the weight g(v) − g(u). The mesh criterion asks this gap to tend to zero as the longest piece shrinks.
 
@@ -1734,7 +1734,7 @@
 
 **Remember:** A bounded f on \[a, b\] is Darboux integrable when every ε &gt; 0 has a partition whose Darboux sums, using sup f and inf f on each piece, differ by less than ε.
 
-*Makes the theorem clean to state or prove.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a bounded f on \[a, b\] and a partition, the lower and upper Darboux sums use the infimum and supremum of f on each piece as heights. The function f is Darboux integrable if for every ε &gt; 0 some partition has upper sum minus lower sum below ε.
 
@@ -1750,7 +1750,7 @@
 
 **Remember:** A bounded function on \[a, b\] is Darboux integrable when lower and upper step functions on partitions squeeze it with arbitrarily close integrals.
 
-*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type), 28A25. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type), 28A25. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A bounded function on \[a, b\] is Darboux integrable if lower and upper step functions on partitions squeeze it, with integrals that differ by arbitrarily little.
 
@@ -1766,7 +1766,7 @@
 
 **Remember:** A bounded f on \[a, b\] is Darboux integrable when every ε &gt; 0 has a partition whose Darboux gap, summing piece length times (sup f − inf f), is below ε.
 
-*True by definition. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Darboux gap of a partition of \[a, b\] is the sum over the pieces of the piece length times the spread of f there, supremum minus infimum. A bounded f is Darboux integrable if for every ε &gt; 0 some partition has gap below ε.
 
@@ -1782,7 +1782,7 @@
 
 **Remember:** E's indicator is 1 on E, 0 off E; boundary points have every neighborhood meet E and its complement; length zero means countable interval covers of arbitrarily small total length.
 
-*Makes the theorem clean to state or prove.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The indicator of a set E is the function that is 1 on E and 0 elsewhere. The boundary of E is the set of points where every neighborhood meets both E and its complement. A set has length zero if countably many intervals of arbitrarily small total length cover it.
 
@@ -1800,7 +1800,7 @@
 
 **Remember:** The Riemann–Stieltjes integral ∫ f dg is the limit of partition sums f(t)(g(v) − g(u)) over pieces \[u, v\] as the longest piece shrinks.
 
-*Rules out counterexamples. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Riemann–Stieltjes sum weights the sample f(t) on each piece \[u, v\] of a partition by g(v) − g(u). The integral ∫ f dg is the limit of these sums as the longest piece shrinks.
 
@@ -1816,7 +1816,7 @@
 
 **Remember:** The refinement Stieltjes integral is L if every ε &gt; 0 has a partition P whose refinements, keeping all cuts of P, always yield tagged sums Σ f(t)(g(v) − g(u)) within ε of L.
 
-*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A Stieltjes sum adds f(t)(g(v) − g(u)) over the pieces \[u, v\] with tags t. A refinement of a partition P keeps all cuts of P. The refinement integral is L if each tolerance has a partition P whose every refinement gives sums within it of L, for all tags.
 
@@ -1832,7 +1832,7 @@
 
 **Remember:** The refinement Stieltjes integral is I when every ε &gt; 0 has a partition P whose refinements, keeping P's cuts, put all sums Σ f(t)(g(v) − g(u)) with t ∈ \[u, v\] within ε of I.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A tagged Stieltjes sum adds f(t)(g(v) − g(u)) over pieces \[u, v\] with tags t in \[u, v\]. A refinement of a partition P is a partition that keeps all cuts of P. The refinement integral equals I if for every ε &gt; 0 some P makes all tagged sums on all refinements of P lie within ε of I.
 
@@ -1848,7 +1848,7 @@
 
 **Remember:** For bounded f and nondecreasing g, the Stieltjes gap sums (sup f − inf f)(g(v) − g(u)) over \[u, v\], and the mesh criterion sends it to zero as the longest piece shrinks.
 
-*Rules out counterexamples. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For bounded f and nondecreasing g on \[a, b\], the Stieltjes gap of a partition adds, over the pieces \[u, v\], the spread sup f − inf f times the weight g(v) − g(u). The mesh criterion asks this gap to tend to zero as the longest piece shrinks.
 
@@ -1864,7 +1864,7 @@
 
 **Remember:** The Riemann–Stieltjes integral ∫ f dg is the limit of partition sums Σ f(t)(g(v) − g(u)) over pieces \[u, v\] as the longest piece shrinks.
 
-*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Riemann–Stieltjes sum weights the sample f(t) on each piece \[u, v\] of a partition by g(v) − g(u). The integral ∫ f dg is the limit of these sums as the longest piece shrinks.
 
@@ -1880,7 +1880,7 @@
 
 **Remember:** The Riemann–Stieltjes integral ∫ f dg is the limit of partition sums Σ f(t)(g(v) − g(u)) using f at tags t and g at cuts u, v as the longest piece shrinks.
 
-*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Riemann–Stieltjes sum weights the sample f(t) on each piece \[u, v\] by g(v) − g(u), and ∫ f dg is the limit of these sums as the longest piece shrinks. Only values of f at tags and of g at cuts enter the sum.
 
@@ -1896,7 +1896,7 @@
 
 **Remember:** The Riemann–Stieltjes integral ∫ f dg is the limit of partition sums Σ f(t)(g(v) − g(u)) using f at tags t and g at cuts u, v as the longest piece shrinks.
 
-*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Riemann–Stieltjes sum weights the sample f(t) on each piece \[u, v\] by g(v) − g(u), and ∫ f dg is the limit of these sums as the longest piece shrinks. Only values of f at tags and of g at cuts enter the sum.
 
@@ -1912,7 +1912,7 @@
 
 **Remember:** The Riemann–Stieltjes integral ∫ f dg is the limit of sums Σ f(t)(g(v) − g(u)) over pieces \[u, v\] as the longest piece shrinks, with g(v) − g(u) &gt; 0 for strictly increasing g.
 
-*Rules out counterexamples. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Riemann–Stieltjes sum weights the sample f(t) on each piece \[u, v\] by g(v) − g(u), and ∫ f dg is the limit of these sums as the longest piece shrinks. A strictly increasing g gives every piece of positive length a positive weight.
 
@@ -1928,7 +1928,7 @@
 
 **Remember:** The Riemann–Stieltjes integral ∫ f dg exists when all partition sums Σ f(t)(g(v) − g(u)) over pieces \[u, v\] approach one value as the longest piece shrinks.
 
-*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** On each piece \[u, v\], a Riemann–Stieltjes sum multiplies a sampled value of f by g(v) − g(u). The integral ∫ f dg exists if all such sums approach one value as the longest piece shrinks.
 
@@ -1944,7 +1944,7 @@
 
 **Remember:** A bounded f on \[a, b\] is integrable when every ε &gt; 0 has a finite partition whose Darboux gap, summing (sup f − inf f) times piece length, is below ε.
 
-*True by definition. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A bounded f on \[a, b\] is integrable if for every ε &gt; 0 some finite partition has Darboux gap below ε. The gap is the sum over the pieces of the spread of f there, supremum minus infimum, times the piece length.
 
@@ -1960,7 +1960,7 @@
 
 **Remember:** The Riemann–Stieltjes integral ∫ f dg is the limit of partition sums f(t)(g(v) − g(u)) over pieces \[u, v\] as the longest piece shrinks.
 
-*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Riemann–Stieltjes sum weights the sample f(t) on each piece \[u, v\] of a partition by g(v) − g(u). The integral ∫ f dg is the limit of these sums as the longest piece shrinks.
 
@@ -1978,7 +1978,7 @@
 
 **Remember:** A regulated function on \[a, b\] is a uniform limit of step functions, and its regulated integral is the limit of their step integrals.
 
-*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type), 40A30. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type), 40A30. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A regulated function on \[a, b\] is a uniform limit of step functions, and its integral is the limit of the step integrals. So the regulated integral is the continuous extension of the step integral to the uniform closure of the step functions.
 
@@ -1996,7 +1996,7 @@
 
 **Remember:** The Stieltjes integral ∫ f dg is the limit of Σ f(t)(g(v) − g(u)) over pieces \[u, v\] with tags t ∈ \[u, v\] as the largest piece shrinks, taking ±∞ limits separately on ℝ.
 
-*Makes the theorem clean to state or prove.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type), 60E05, 46E15. arXiv math.CA, math.PR. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type), 60E05, 46E15. arXiv math.CA, math.PR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Stieltjes integral ∫ f dg weights each value of f by the growth of g, not by interval length. It is the limit of the sums of f(t)(g(v)−g(u)) over the pieces \[u,v\] of a partition, with any tag t in each piece, as the largest piece shrinks to zero. On ℝ, take the limits at −∞ and +∞ separately.
 
@@ -2014,7 +2014,7 @@
 
 **Remember:** The supremum norm ‖f‖ on \[a, b\] is the least upper bound of \|f\|, bounding f between −‖f‖ and ‖f‖.
 
-*True by definition. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The supremum norm ‖f‖ is the least upper bound of \|f\| on \[a, b\], so f lies between the constant functions −‖f‖ and ‖f‖.
 
@@ -2030,7 +2030,7 @@
 
 **Remember:** Total variation of g on \[a, b\] is sup Σ \|g(v) − g(u)\| over partition pieces \[u, v\], finite for bounded variation, where g(v) − g(u) weights f in a Stieltjes sum.
 
-*True by definition. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type), 26A45. arXiv math.CA. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type), 26A45. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The total variation of g on \[a, b\] is the least upper bound of the sums of \|g(v) − g(u)\| over the pieces \[u, v\] of a partition. Bounded variation means that it is finite. A Stieltjes sum weights a sample of f on each piece by the increment g(v) − g(u).
 
@@ -2046,7 +2046,7 @@
 
 **Remember:** The arc length of a continuous path γ on \[a, b\] is the supremum of polygon lengths through ordered points γ(t₀), …, γ(tₖ) over partitions a = t₀ &lt; … &lt; tₖ = b.
 
-*True by definition. Confidence: medium.* MSC 26A45 (Functions of bounded variation, generalizations), 53A04. arXiv math.CA. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 26A45 (Functions of bounded variation, generalizations), 53A04. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The length of a continuous path γ on \[a, b\] is the supremum of the lengths of the polygons through γ(t₀), …, γ(tₖ), over partitions a = t₀ &lt; … &lt; tₖ = b. Each polygon uses only points of the path, in the order the path visits them.
 
@@ -2062,7 +2062,7 @@
 
 **Remember:** A function f on \[a, b\] has bounded variation when the supremum of Σ \|f(xᵢ) − f(xᵢ₋₁)\| over all partitions of \[a, b\] is finite.
 
-*Makes the theorem clean to state or prove.* MSC 26A45 (Functions of bounded variation, generalizations), 42A20. arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 26A45 (Functions of bounded variation, generalizations), 42A20. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A function f on \[a,b\] has bounded variation when its total up-and-down movement is finite. That movement is the supremum of Σ\|f(xᵢ) − f(xᵢ₋₁)\| over partitions of \[a,b\].
 
@@ -2080,7 +2080,7 @@
 
 **Remember:** A function f is bounded away from zero when some fixed constant M &gt; 0 satisfies \|f(x)\| ≥ M for every x.
 
-*Rules out counterexamples.* MSC 26A45 (Functions of bounded variation, generalizations). arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 26A45 (Functions of bounded variation, generalizations). arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A function f is bounded away from zero when one constant M &gt; 0 satisfies \|f(x)\| ≥ M for every x. This is stronger than never being zero.
 
@@ -2096,7 +2096,7 @@
 
 **Remember:** On a compact interval, a function of bounded variation is a difference of two bounded monotone functions, meaning Σ \|f(xᵢ) − f(xᵢ₋₁)\| has one finite bound over all partitions.
 
-*True by definition.* MSC 26A45 (Functions of bounded variation, generalizations), 26A48. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26A45 (Functions of bounded variation, generalizations), 26A48. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** On a compact interval, a function of bounded variation is a difference of two bounded monotone functions. This is equivalent to the usual finite bound on Σ\|f(xᵢ) − f(xᵢ₋₁)\| over all partitions.
 
@@ -2112,7 +2112,7 @@
 
 **Remember:** A function f on \[a, b\] is absolutely continuous when every ε &gt; 0 has δ &gt; 0 keeping Σ \|f(yᵢ) − f(xᵢ)\| &lt; ε for any finite disjoint subintervals (xᵢ, yᵢ) with Σ (yᵢ − xᵢ) &lt; δ.
 
-*Makes the theorem clean to state or prove.* MSC 26A46 (Absolutely continuous real functions in one variable), 26A42. arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 26A46 (Absolutely continuous real functions in one variable), 26A42. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A function f on \[a,b\] is absolutely continuous if intervals of small total length always give small total change in f. Precisely, for every ε &gt; 0 there is δ &gt; 0 such that Σ\|f(yᵢ) − f(xᵢ)\| &lt; ε for every finite family of disjoint subintervals (xᵢ, yᵢ) with Σ(yᵢ − xᵢ) &lt; δ.
 
@@ -2128,7 +2128,7 @@
 
 **Remember:** Lipschitz means \|f(x) − f(y)\| ≤ K\|x − y\| for some K; absolute continuity gives each ε &gt; 0 a δ &gt; 0 forcing total change under ε on finite disjoint intervals of total length under δ.
 
-*True by definition.* MSC 26A46 (Absolutely continuous real functions in one variable), 26A16. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26A46 (Absolutely continuous real functions in one variable), 26A16. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A function f is absolutely continuous on an interval if for every ε &gt; 0 there is a δ &gt; 0 with the following property. Finitely many disjoint subintervals of total length below δ always have total change of f below ε. A Lipschitz function is one with \|f(x) − f(y)\| ≤ K\|x − y\| for some constant K.
 
@@ -2144,7 +2144,7 @@
 
 **Remember:** For power series f = Σ aₙxⁿ and g = Σ bₙxⁿ with common radius r &gt; 0 and every bₙ &gt; 0, the coefficient ratios of f over g are the numbers aₙ/bₙ.
 
-*Rules out counterexamples.* MSC 26A48 (Monotonic functions, generalizations), 30B10. arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 26A48 (Monotonic functions, generalizations), 30B10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let f = Σaₙxⁿ and g = Σbₙxⁿ be power series with the same radius of convergence r &gt; 0, and with every bₙ &gt; 0. The coefficient ratios of f over g are the numbers aₙ/bₙ.
 
@@ -2160,7 +2160,7 @@
 
 **Remember:** At an interior domain point of a monotone real function, the jump interval is the open interval between the left and right limits there.
 
-*True by definition.* MSC 26A48 (Monotonic functions, generalizations), 26A15. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26A48 (Monotonic functions, generalizations), 26A15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** At an interior point of the domain of a monotone real function, the jump interval is the open interval between the left limit and the right limit there.
 
@@ -2176,7 +2176,7 @@
 
 **Remember:** A real function f on an interval is midpoint-convex when f((x + y)/2) ≤ (f(x) + f(y))/2 for all x, y in the interval.
 
-*Rules out counterexamples.* MSC 26A51 (Convexity of real functions in one variable, generalizations). arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 26A51 (Convexity of real functions in one variable, generalizations). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A real function f on an interval is midpoint-convex if f((x+y)/2) ≤ (f(x)+f(y))/2 for all x, y in the interval.
 
@@ -2194,7 +2194,7 @@
 
 **Remember:** A positive sequence aₙ is log-convex when the ratios aₙ₊₁/aₙ never decrease, equivalently aₙ² ≤ aₙ₋₁aₙ₊₁ for every interior n.
 
-*True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A positive sequence aₙ is log-convex if the ratios aₙ₊₁/aₙ never decrease. Equivalently, aₙ² ≤ aₙ₋₁aₙ₊₁ for every interior n.
 
@@ -2210,7 +2210,7 @@
 
 **Remember:** A positive function f on an interval is log-convex when log f is convex, meaning the chord slopes of log f increase from left to right.
 
-*Rules out counterexamples. Confidence: medium.* MSC 26A51 (Convexity of real functions in one variable, generalizations), 33B15. arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples. Confidence: medium.* MSC 26A51 (Convexity of real functions in one variable, generalizations), 33B15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A positive function f on an interval is log-convex if log f is convex, so the chord slopes of log f increase from left to right.
 
@@ -2226,7 +2226,7 @@
 
 **Remember:** A function on an interval is convex when for u &lt; v &lt; w, the chord slope from u to v is at most that from v to w.
 
-*True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations), 26A15. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations), 26A15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A function on an interval is convex if its chord slopes increase. That is, for u &lt; v &lt; w, the slope from u to v is at most the slope from v to w.
 
@@ -2244,7 +2244,7 @@
 
 **Remember:** A function on an interval is convex if its chord slope from u to v is at most that from v to w for all u &lt; v &lt; w.
 
-*True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations), 26A24. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations), 26A24. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A function on an interval is convex if its chord slopes increase. That is, for u &lt; v &lt; w, the slope from u to v is at most the slope from v to w.
 
@@ -2260,7 +2260,7 @@
 
 **Remember:** A positive function is log-convex if its value at any weighted mean is at most the weighted geometric mean of its endpoint values.
 
-*True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations), 26D15. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations), 26D15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A positive function f is log-convex if f((1−t)x + ty) ≤ f(x)¹⁻ᵗf(y)ᵗ for 0 ≤ t ≤ 1, so its value at a weighted mean is at most the weighted geometric mean of the end values. This is the same as log f being convex.
 
@@ -2276,7 +2276,7 @@
 
 **Remember:** A differentiable function on an open interval is convex when every tangent line lies on or below its graph.
 
-*True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations), 26A24. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations), 26A24. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A differentiable function f on an open interval is convex if every tangent line lies on or below the graph. In symbols, f(y) ≥ f(x) + f′(x)(y − x) for all x, y in the interval. This agrees with the usual chord definition.
 
@@ -2292,7 +2292,7 @@
 
 **Remember:** The partial derivatives of f are continuous at a when each coordinate slope ∂ᵢf(x) approaches ∂ᵢf(a) as x approaches a.
 
-*Rules out counterexamples.* MSC 26B05 (Continuity and differentiation questions). arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 26B05 (Continuity and differentiation questions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The partial derivative ∂ᵢf(x) is the slope of f along the ith coordinate direction at x. The partial derivatives are continuous at a when each ∂ᵢf(x) tends to ∂ᵢf(a) as x tends to a.
 
@@ -2310,7 +2310,7 @@
 
 **Remember:** A map is continuously differentiable, or C¹, when its derivative matrix depends continuously on the point.
 
-*True by definition.* MSC 26B05 (Continuity and differentiation questions). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26B05 (Continuity and differentiation questions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A map is continuously differentiable, or C¹, when its derivative matrix depends continuously on the point. In finite dimensions this means that every entry of the matrix is continuous.
 
@@ -2328,7 +2328,7 @@
 
 **Remember:** The total derivative of f at a is the linear map L approximating f with (f(a+h) − f(a) − Lh)/‖h‖ → 0 as nonzero h → 0.
 
-*True by definition.* MSC 26B05 (Continuity and differentiation questions). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26B05 (Continuity and differentiation questions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The total derivative of f at a is the linear map L that approximates f near a, with error f(a+h) − f(a) − Lh small compared with ‖h‖. Precisely, this error divided by ‖h‖ tends to zero as nonzero h tends to zero.
 
@@ -2346,7 +2346,7 @@
 
 **Remember:** A critical point with vanishing first derivative is nondegenerate when its Hessian of second partials has no zero eigenvalue.
 
-*Rules out counterexamples.* MSC 26B05 (Continuity and differentiation questions). arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 26B05 (Continuity and differentiation questions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A critical point, where the first derivative vanishes, is nondegenerate if its Hessian, the matrix of second partial derivatives, has no zero eigenvalue. Then every eigenvalue of the Hessian is strictly positive or strictly negative.
 
@@ -2362,7 +2362,7 @@
 
 **Remember:** The second total derivative D²f(a) differentiates Df into a map linear in two vectors, giving the t = 0 second derivative of f(a + th) on (h, h).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 26B05 (Continuity and differentiation questions). arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 26B05 (Continuity and differentiation questions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The second total derivative D²f(a) is the derivative of x ↦ Df(x), a map that takes two vectors and is linear in each. Applied to the same step h twice, it gives the second derivative of t ↦ f(a + th) at t = 0.
 
@@ -2378,7 +2378,7 @@
 
 **Remember:** The quotients (f(x+h,y) − f(x,y))/h converge uniformly to ∂ₓf(x,y) when one error bound tending to 0 with h works for all y in the interval.
 
-*Makes the theorem clean to state or prove.* MSC 26B05 (Continuity and differentiation questions), 26B15. arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 26B05 (Continuity and differentiation questions), 26B15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The difference quotients (f(x+h,y) − f(x,y))/h converge uniformly to ∂ₓf(x,y) when one error bound, tending to zero with h, works for every y in the integration interval.
 
@@ -2396,7 +2396,7 @@
 
 **Remember:** A C¹ diffeomorphism is a bijection between open sets where both the map and its inverse have continuous first derivatives.
 
-*Rules out counterexamples.* MSC 26B10 (Implicit function theorems, Jacobians, transformations with several variables). arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 26B10 (Implicit function theorems, Jacobians, transformations with several variables). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A C¹ diffeomorphism is a bijection between open sets such that both the map and its inverse have continuous first derivatives.
 
@@ -2414,7 +2414,7 @@
 
 **Remember:** For a C¹ coordinate change g, the local volume factor is the absolute Jacobian Jg = \|det Dg\|, discarding any orientation-reversing sign.
 
-*Rules out counterexamples.* MSC 26B10 (Implicit function theorems, Jacobians, transformations with several variables), 26B15. arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 26B10 (Implicit function theorems, Jacobians, transformations with several variables), 26B15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a C¹ coordinate change g, the local volume factor is the absolute Jacobian Jg = \|det Dg\|. Volume is never negative, while det Dg is negative where g reverses orientation.
 
@@ -2432,7 +2432,7 @@
 
 **Remember:** A map has constant rank r near a point when its derivative has image dimension r at every point in some neighborhood.
 
-*Rules out counterexamples.* MSC 26B10 (Implicit function theorems, Jacobians, transformations with several variables). arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 26B10 (Implicit function theorems, Jacobians, transformations with several variables). arXiv math.CA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The rank of a derivative is the dimension of its image. A map has constant rank r near a point when every derivative in some neighborhood has rank exactly r, so no new output direction appears nearby.
 
@@ -2450,7 +2450,7 @@
 
 **Remember:** A map is C¹ near a point when its total derivative exists throughout a neighborhood and varies continuously there.
 
-*Rules out counterexamples.* MSC 26B10 (Implicit function theorems, Jacobians, transformations with several variables). arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 26B10 (Implicit function theorems, Jacobians, transformations with several variables). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A map is C¹ near a point if its total derivative exists throughout a neighborhood and varies continuously there. So derivatives at nearby points stay close to the derivative at the point, which is stronger than having a derivative at each point.
 
@@ -2468,7 +2468,7 @@
 
 **Remember:** A map is C¹ when its total derivative is continuous, and Cᵏ for integer k &gt; 1 when its total derivative is Cᵏ⁻¹.
 
-*True by definition.* MSC 26B10 (Implicit function theorems, Jacobians, transformations with several variables). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26B10 (Implicit function theorems, Jacobians, transformations with several variables). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A map is C¹ when its total derivative is continuous, and for an integer k &gt; 1 it is Cᵏ when its total derivative, as a map to matrices, is Cᵏ⁻¹.
 
@@ -2484,7 +2484,7 @@
 
 **Remember:** Regular constraints have linearly independent gradients, and Lagrange multipliers are the coefficients writing the objective gradient as their combination.
 
-*Rules out counterexamples.* MSC 26B10 (Implicit function theorems, Jacobians, transformations with several variables). arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 26B10 (Implicit function theorems, Jacobians, transformations with several variables). arXiv math.CA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Equality constraints are regular at a point when their gradients there are linearly independent. Lagrange multipliers are the coefficients that write the objective’s gradient as a combination of the constraint gradients.
 
@@ -2500,7 +2500,7 @@
 
 **Remember:** A tangent vector to a level set F = c is the velocity of a differentiable curve inside it, and F = c is regular when DF is onto everywhere on it.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 26B10 (Implicit function theorems, Jacobians, transformations with several variables). arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 26B10 (Implicit function theorems, Jacobians, transformations with several variables). arXiv math.CA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A tangent vector to a level set at a point a is the velocity at a of a differentiable curve that stays in the level set. The level set F = c is regular if the derivative DF maps onto the output space at each of its points.
 
@@ -2516,7 +2516,7 @@
 
 **Remember:** For constraints G = 0, the Lagrangian L = f − λ·G equals f on G = 0, and at a critical point a with DG(a) onto, λ is chosen so DL(a) = 0.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 26B10 (Implicit function theorems, Jacobians, transformations with several variables), 26B05. arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 26B10 (Implicit function theorems, Jacobians, transformations with several variables), 26B05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For constraints G(x) = 0 and a multiplier vector λ, the Lagrangian L = f − λ·G equals f on the constraint set. At a constrained critical point a where DG(a) is onto, choose λ with DL(a) = 0. This choice removes the first-order term of L at a.
 
@@ -2534,7 +2534,7 @@
 
 **Remember:** The operator norm ‖A‖ of a linear map A is its largest stretch, the maximum of ‖Av‖ over vectors v with ‖v‖ ≤ 1.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 26B12 (Calculus of vector functions), 26B05. arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 26B12 (Calculus of vector functions), 26B05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The operator norm ‖A‖ of a linear map A between Euclidean spaces is its largest stretch, the greatest length of Av over vectors v of length at most one. So ‖Av‖ ≤ ‖A‖‖v‖ for every v.
 
@@ -2550,7 +2550,7 @@
 
 **Remember:** The Laplacian Δv is the divergence of the gradient ∇v, and the boundary normal derivative ∂ₙv is ∇v·n for the outward unit normal n.
 
-*True by definition.* MSC 26B20 (Integral formulas of real functions of several variables (Stokes, Gauss, Green, etc.)). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26B20 (Integral formulas of real functions of several variables (Stokes, Gauss, Green, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Laplacian Δv of a function v is the divergence of its gradient ∇v. The normal derivative ∂ₙv on the boundary of a region is ∇v·n, where n is the outward unit normal.
 
@@ -2566,7 +2566,7 @@
 
 **Remember:** In ℝ³, the flux form β(u, v) = det(F, u, v) measures parallelogram flux, and divergence div F satisfies dβ = (div F) times the volume form.
 
-*True by definition.* MSC 26B20 (Integral formulas of real functions of several variables (Stokes, Gauss, Green, etc.)). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26B20 (Integral formulas of real functions of several variables (Stokes, Gauss, Green, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a smooth field F in ℝ³, the flux form β sends vectors u, v to det(F, u, v), the flux of F through the parallelogram they span. The divergence div F is the function with dβ = (div F) times the volume form, where dβ is the exterior derivative of β.
 
@@ -2582,7 +2582,7 @@
 
 **Remember:** A domain is simply connected if it is path connected and every loop shrinks to a point inside it, and a field's potential has gradient equal to the field.
 
-*Rules out counterexamples.* MSC 26B20 (Integral formulas of real functions of several variables (Stokes, Gauss, Green, etc.)). arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 26B20 (Integral formulas of real functions of several variables (Stokes, Gauss, Green, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A domain is simply connected if it is path connected and every loop in it can shrink to a point inside it. A potential for a vector field is a function whose gradient is that field.
 
@@ -2598,7 +2598,7 @@
 
 **Remember:** In oriented ℝ³, the circulation 1-form α(u) = F·u defines curl F by dα(u, v) = det(curl F, u, v).
 
-*True by definition.* MSC 26B20 (Integral formulas of real functions of several variables (Stokes, Gauss, Green, etc.)). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26B20 (Integral formulas of real functions of several variables (Stokes, Gauss, Green, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a smooth field F in oriented ℝ³, the 1-form α(u) = F·u measures circulation. The curl of F is the field curl F with dα(u, v) = det(curl F, u, v), where dα is the exterior derivative of α. So the integral of dα over a surface is the flux of curl F through it.
 
@@ -2614,7 +2614,7 @@
 
 **Remember:** An equalizing transfer shifts weight from a larger to a smaller entry without reversing order, and x majorizes y via permutations and finitely many transfers.
 
-*True by definition.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 26D15. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 26D15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An equalizing transfer moves an amount from a larger entry to a smaller one without reversing their order. Say x majorizes y if permutations and finitely many such transfers turn x into y.
 
@@ -2630,7 +2630,7 @@
 
 **Remember:** The convex conjugate of f on nonempty D ⊆ ℝⁿ is f\*(p) = sup over x ∈ D of (⟨p, x⟩ − f(x)), the largest gap between ⟨p, ·⟩ and f.
 
-*True by definition.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 49N15. arXiv math.OC, math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 49N15. arXiv math.OC, math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let f be a real function on a nonempty set D ⊆ ℝⁿ. Its convex conjugate is f\*(p) = sup over x ∈ D of (⟨p,x⟩ − f(x)). This is the largest gap between the linear function ⟨p,·⟩ and f.
 
@@ -2648,7 +2648,7 @@
 
 **Remember:** A convex potential flow is x ↦ ∇f(x) for a differentiable strongly convex f that clears every tangent plane by c‖z − x‖² with fixed c &gt; 0.
 
-*True by definition.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 90C25. arXiv cs.LG, math.OC. Level 2: later undergraduate.
+*True by definition.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 90C25. arXiv cs.LG, math.OC. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A convex potential flow is the map x ↦ ∇f(x) for a differentiable strongly convex potential f. Strong convexity means f(z) ≥ f(x) + ⟨∇f(x),z−x⟩ + c‖z−x‖² for a fixed c &gt; 0. So f clears every tangent plane by a quadratic margin.
 
@@ -2666,7 +2666,7 @@
 
 **Remember:** The convex-analysis indicator ι of a set A equals 0 on A and +∞ outside A, ruling out points off A when added to f.
 
-*Makes the theorem clean to state or prove.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 90C25. arXiv math.OC, math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 90C25. arXiv math.OC, math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The convex-analysis indicator ι of a set A is zero on A and +∞ off A. Adding it to f leaves f unchanged on A and rules out every point outside A.
 
@@ -2684,7 +2684,7 @@
 
 **Remember:** The Hardy average of f at x &gt; 0 is (1/x)∫₀ˣ f(s) ds, which equals the dilation average ∫₀¹ f(tx) dt.
 
-*True by definition.* MSC 26D10 (Inequalities involving derivatives and differential and integral operators). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26D10 (Inequalities involving derivatives and differential and integral operators). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Hardy average of f at x &gt; 0 is (1/x)∫₀ˣ f(s) ds. Substituting s = tx writes it as ∫₀¹ f(tx) dt, an average over t of the dilations x ↦ f(tx) (our own).
 
@@ -2702,7 +2702,7 @@
 
 **Remember:** For p &gt; 1, the Hardy operator averages nonnegative f on \[0, x\], and log coordinates g(s) = exp(s/p) f(exp(s)) preserve the p-norm.
 
-*True by definition. Confidence: medium.* MSC 26D10 (Inequalities involving derivatives and differential and integral operators). arXiv math.CA. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 26D10 (Inequalities involving derivatives and differential and integral operators). arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For p &gt; 1, the Hardy operator H averages a nonnegative function f over each interval \[0, x\]. The logarithmic coordinates of f are g(s) = exp(s/p) f(exp(s)) for real s, and g has the same p-norm as f (our own).
 
@@ -2720,7 +2720,7 @@
 
 **Remember:** For p, q &gt; 1 with 1/p + 1/q = 1, the p-norm of continuous h ≥ 0 on \[0, 1\] is the largest ∫₀¹ hz over continuous z ≥ 0 with q-norm ≤ 1.
 
-*True by definition.* MSC 26D10 (Inequalities involving derivatives and differential and integral operators). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26D10 (Inequalities involving derivatives and differential and integral operators). arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** On \[0, 1\], take p, q &gt; 1 with 1/p + 1/q = 1, and let the q-norm of z be the usual (∫₀¹ zᑫ)<sup>(1/q)</sup>. Define the p-norm of a continuous nonnegative h as its largest pairing ∫₀¹ hz with a continuous nonnegative z of q-norm at most one.
 
@@ -2738,7 +2738,7 @@
 
 **Remember:** For f(t) = t log t and a, b &gt; 0, the perspective of f is P(a, b) = b f(a/b) = a log(a/b).
 
-*True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let f(t) = t log t. For positive a and b, the perspective of f is P(a, b) = b f(a/b) = a log(a/b). It applies f to the ratio a/b and weights the result by b.
 
@@ -2754,7 +2754,7 @@
 
 **Remember:** For 0 &lt; p &lt; 1, let U be nonnegative vectors with average pth power ≥ 1; the power mean of nonzero x is the largest t &gt; 0 with x/t ∈ U, and 0 for x = 0.
 
-*True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Fix 0 &lt; p &lt; 1. Let U be the set of nonnegative vectors whose pth powers average at least one, a convex set because t ↦ tᵖ is concave. The power mean of nonzero x is the largest t &gt; 0 with x/t in U, and the zero vector has mean zero.
 
@@ -2770,7 +2770,7 @@
 
 **Remember:** The decreasing step function of a finite nonnegative list equals its kth largest entry on \[k − 1, k) and 0 beyond the list.
 
-*True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The decreasing step function of a finite nonnegative list takes the kth largest entry on \[k − 1, k) and zero beyond the list.
 
@@ -2788,7 +2788,7 @@
 
 **Remember:** For nondecreasing f on \[0, A\] with f(0) = 0, its generalized inverse g(y) = inf{x : f(x) ≥ y} on \[0, f(A)\] gives the first x reaching height y.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let f be nondecreasing on \[0, A\] with f(0) = 0. Its generalized inverse is g(y) = inf{x : f(x) ≥ y} for 0 ≤ y ≤ f(A). This is the first point where the graph reaches height y, even when f jumps over y.
 
@@ -2804,7 +2804,7 @@
 
 **Remember:** For p &gt; 1 with 1/p + 1/q = 1, the p-norm of a real vector x is the largest \|x·z\| over vectors z with q-norm ≤ 1.
 
-*True by definition. Confidence: medium.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Take p &gt; 1 and q with 1/p + 1/q = 1, and let the q-norm of z be the usual (∑ \|zᵢ\|ᑫ)<sup>(1/q)</sup>. Define the p-norm of a real vector x as the largest \|x·z\| over vectors z with q-norm at most one. So the p-norm is a supremum of absolute values of linear functions of x.
 
@@ -2820,7 +2820,7 @@
 
 **Remember:** Vector a majorizes b when b is a convex mixture of permutations of a; the symmetric monomial average averages exponent-permuted monomials at positive x.
 
-*True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Say a majorizes b if b is a mixture of permutations of a, with nonnegative weights totaling one. For fixed positive inputs x, the symmetric monomial average of an exponent vector a averages the products ∏ᵢ xᵢ<sup>(a\_σ(i))</sup> over all permutations σ.
 
@@ -2838,7 +2838,7 @@
 
 **Remember:** The kth top sum of a list is the largest sum of any k entries, which equals the sum of its k largest entries.
 
-*True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The kth top sum of a list is the largest total of any k of its entries, which is the sum of its k largest entries.
 
@@ -2856,7 +2856,7 @@
 
 **Remember:** Vector x majorizes y when y is a weighted average of coordinate permutations of x with nonnegative weights summing to one.
 
-*True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Say x majorizes y if y is a weighted average of coordinate permutations of x, with nonnegative weights summing to one.
 
@@ -2875,7 +2875,7 @@
 
 **Remember:** For ∏(t + aᵢ) of degree n, the kth normalized coefficient Sₖ divides the tⁿ⁻ᵏ coefficient by (n choose k), averaging all products of k distinct aᵢ.
 
-*True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For the polynomial ∏(t + aᵢ) of degree n, the kth normalized coefficient Sₖ is the coefficient of tⁿ⁻ᵏ divided by (n choose k). It is the average of all products of k distinct aᵢ.
 
@@ -2893,7 +2893,7 @@
 
 **Remember:** A norm is strictly convex when its unit sphere contains no line segment, so the midpoint of two distinct unit vectors has norm less than 1.
 
-*Rules out counterexamples.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A norm is strictly convex if its unit sphere contains no line segment: the midpoint of two distinct unit vectors has norm less than one.
 
@@ -2911,7 +2911,7 @@
 
 **Remember:** For p, q &gt; 1 with 1/p + 1/q = 1, the weighted geometric mean of u, v ≥ 0 is the infimum of su/p + tv/q over s, t &gt; 0 with s<sup>(1/p)</sup>·t<sup>(1/q)</sup> = 1.
 
-*True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Take p, q &gt; 1 with 1/p + 1/q = 1. The weighted geometric mean of u, v ≥ 0 is the infimum of su/p + tv/q over positive scales s, t with s<sup>(1/p)</sup>·t<sup>(1/q)</sup> = 1.
 
@@ -2927,7 +2927,7 @@
 
 **Remember:** Sorted decreasingly, equal-length real lists satisfy x majorizes y when every k-prefix sum of x is at least y’s and both totals are equal.
 
-*Rules out counterexamples.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** Sort two equal-length real lists in decreasing order. Then x majorizes y if each sum of the first k entries of x is at least the matching sum for y, and the two totals are equal.
 
@@ -2945,7 +2945,7 @@
 
 **Remember:** The Copson operator C is the transpose of Hardy’s averaging matrix H, whose row n averages the first n entries, giving (Cb)ₙ = ∑ₖ≥ₙ bₖ/k.
 
-*True by definition. Confidence: medium.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The Copson operator C is the transpose of Hardy’s averaging matrix H, whose row n averages the first n entries. So (Cb)ₙ = ∑ₖ≥ₙ bₖ/k, and ⟨a, Cb⟩ = ⟨Ha, b⟩ for nonnegative sequences a and b.
 
@@ -2963,7 +2963,7 @@
 
 **Remember:** Equal-length real list x weakly majorizes y when x’s total excess ∑ max(xᵢ − c, 0) is at least y’s at every real threshold c.
 
-*True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** For equal-length real lists, x weakly majorizes y if at every threshold c the total excess ∑ max(xᵢ − c, 0) of x is at least that of y. This matches the usual test that compares the sums of the k largest entries.
 
@@ -2979,7 +2979,7 @@
 
 **Remember:** For continuous strictly increasing f, the f-mean applies f to each input, takes a weighted average with weights ≥ 0 summing to 1, then applies f⁻¹.
 
-*True by definition.* MSC 26E60 (Means), 26D15. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26E60 (Means), 26D15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Let f be continuous and strictly increasing on an interval. The f-mean applies f to each input, takes a weighted average with nonnegative weights summing to one, then applies the inverse of f. So it is the ordinary weighted mean in the coordinate u = f(x).
 
@@ -2997,7 +2997,7 @@
 
 **Remember:** For positive entries with S₀ = 1 and Sₖ averaging k-fold products, the kth Maclaurin mean is the geometric mean of Sⱼ/Sⱼ₋₁ for j ≤ k, or the kth root of Sₖ.
 
-*True by definition.* MSC 26E60 (Means), 26D15. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 26E60 (Means), 26D15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Let Sₖ be the average of all products of k distinct positive entries, with S₀ = 1. The kth Maclaurin mean is the geometric mean of the first k ratios Sⱼ/Sⱼ₋₁. It equals the kth root of Sₖ, a formula that extends it to nonnegative entries.
 
@@ -3015,7 +3015,7 @@
 
 **Remember:** A Eudoxus real is a bounded-difference class of almost homomorphisms f : ℤ → ℤ with f(m + n) − f(m) − f(n) bounded, multiplied by composition.
 
-*True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 12J15. arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 12J15. arXiv math.CA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An almost homomorphism is a map f from ℤ to ℤ with f(m + n) − f(m) − f(n) bounded over all integers m, n. A Eudoxus real is a class of almost homomorphisms whose differences are bounded, and two classes multiply by composing representatives.
 
@@ -3031,7 +3031,7 @@
 
 **Remember:** A two-sided Dedekind cut pairs nonempty open rational rays L &lt; U where a &lt; b gives a ∈ L or b ∈ U, with x &lt; y when Uₓ ∩ Lᵧ ≠ ∅.
 
-*True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 03F60. arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 03F60. arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A two-sided Dedekind cut is a pair of nonempty sets of rationals: a downward closed L with no greatest member, and an upward closed U with no least member. Every member of L lies below every member of U, and for rationals a &lt; b, either a ∈ L or b ∈ U. Set x &lt; y when Uₓ and Lᵧ share a rational.
 
@@ -3047,7 +3047,7 @@
 
 **Remember:** A positive measurable function f on a half-line varies regularly with index ρ when f(ax)/f(x) → a<sup>ρ</sup> as x → ∞ for every a &gt; 0.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 26A12 (Rate of growth of functions, orders of infinity, slowly varying functions). arXiv math.CA. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 26A12 (Rate of growth of functions, orders of infinity, slowly varying functions). arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A positive measurable function f on a half-line varies regularly with index ρ if, for every a &gt; 0, the ratio f(ax)/f(x) tends to a<sup>ρ</sup> as x → ∞. So stretching the input by a stretches the output by about a<sup>ρ</sup>.
 
@@ -3063,7 +3063,7 @@
 
 **Remember:** A function f is Dini continuous at x when ω(r)/r has finite integral near 0 for ω(r) = sup \|f(y) − f(x)\| over \|y − x\| ≤ r.
 
-*Rules out counterexamples.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable), 42A20. arXiv math.CA. Level 3: graduate.
+*Rules out counterexamples.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable), 42A20. arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let ω(r) be the supremum of \|f(y) − f(x)\| over points y within distance r of x. Then f is Dini continuous at x if ω(r)/r has finite integral near zero, so the slope (f(x + t) − f(x))/t is integrable near t = 0.
 
@@ -3079,7 +3079,7 @@
 
 **Remember:** A measurable real f is approximately continuous at x when for each ε &gt; 0, the fraction of \[x − h, x + h\] with \|f − f(x)\| &gt; ε tends to 0 as h → 0.
 
-*Rules out counterexamples.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable), 26A24. arXiv math.CA. Level 3: graduate.
+*Rules out counterexamples.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable), 26A24. arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A measurable real function f is approximately continuous at x if the following holds for each ε &gt; 0. As h → 0, the fraction of \[x − h, x + h\] where f differs from f(x) by more than ε tends to zero.
 
@@ -3095,7 +3095,7 @@
 
 **Remember:** A function f on I is uniformly continuous when its hyperreal extension f\* sends any two infinitely close points of I\* to infinitely close values.
 
-*True by definition. Confidence: medium.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable), 26E35. arXiv math.CA, math.LO. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable), 26E35. arXiv math.CA, math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Nonstandard analysis extends f on I to f\* on I\*, the hyperreal points of I, and calls two points infinitely close if their difference is infinitesimal. Then f is uniformly continuous on I if f\* sends any two infinitely close points of I\* to infinitely close values. Plain continuity asks this only when one of the two points is real.
 
@@ -3113,7 +3113,7 @@
 
 **Remember:** A real function is of Baire class one when it is the pointwise limit of a sequence of continuous functions.
 
-*Makes the theorem clean to state or prove.* MSC 26A21 (Classification of real functions; Baire classification of sets and functions), 26A15. arXiv math.CA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 26A21 (Classification of real functions; Baire classification of sets and functions), 26A15. arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A real function is of Baire class one if it is the pointwise limit of a sequence of continuous functions.
 
@@ -3129,7 +3129,7 @@
 
 **Remember:** The four Dini derivatives of f at t are the one-sided limsup and liminf of (f(t + h) − f(t))/h as h → 0⁺ or 0⁻, allowing ±∞.
 
-*Makes the theorem clean to state or prove.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems), 26A27. arXiv math.CA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems), 26A27. arXiv math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The four Dini derivatives of f at t are the upper and lower limits of the slope (f(t + h) − f(t))/h, with ±∞ allowed. Two take h to zero from the right, and two from the left. Unlike the derivative, they exist at every interior point.
 
@@ -3147,7 +3147,7 @@
 
 **Remember:** A point x is a Lebesgue point of locally integrable f when the average of \|f − f(x)\| over \[x − h, x + h\] tends to 0 as h → 0.
 
-*True by definition. Confidence: medium.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems), 28A15. arXiv math.CA. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems), 28A15. arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A point x is a Lebesgue point of a locally integrable f if the average of \|f − f(x)\| over \[x − h, x + h\] tends to zero as h → 0. This weakens continuity at x but still controls averages of f near x, which is what difference quotients of its integral are (our own).
 
@@ -3163,7 +3163,7 @@
 
 **Remember:** For a C¹ clock ψ with ψ′ &gt; 0 on \[a, b\] and α &gt; 0, the ψ-fractional integral of order α integrates f(s)ψ′(s)(ψ(t) − ψ(s))ᵅ⁻¹/Γ(α) on \[a, t\].
 
-*True by definition.* MSC 26A33 (Fractional derivatives and integrals), 45D05. arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 26A33 (Fractional derivatives and integrals), 45D05. arXiv math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Fix a clock ψ on \[a, b\], continuously differentiable with ψ′ &gt; 0. For α &gt; 0, the integral of order α for ψ integrates f(s) from a to t against ψ′(s)(ψ(t) − ψ(s))ᵅ⁻¹/Γ(α). With ψ(s) = s it is the usual Riemann–Liouville fractional integral of order α.
 
@@ -3181,7 +3181,7 @@
 
 **Remember:** For α &gt; 0, fractional integration of order α convolves f on \[0, t\] with the gamma-normalized kernel tᵅ⁻¹/Γ(α).
 
-*True by definition.* MSC 26A33 (Fractional derivatives and integrals), 44A35. arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 26A33 (Fractional derivatives and integrals), 44A35. arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For α &gt; 0, integration of order α convolves f on \[0, t\] with the kernel tᵅ⁻¹/Γ(α), where Γ is the gamma function. That is, it sends f to the function t ↦ ∫₀ᵗ (t − s)ᵅ⁻¹ f(s) ds / Γ(α).
 
@@ -3197,7 +3197,7 @@
 
 **Remember:** On L²(\[0, 1\]), half integration maps f to x ↦ ∫₀ˣ f(s)/√(π(x − s)) ds.
 
-*True by definition.* MSC 26A33 (Fractional derivatives and integrals), 45P05. arXiv math.CA, math.FA. Level 3: graduate.
+*True by definition.* MSC 26A33 (Fractional derivatives and integrals), 45P05. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** On L²(\[0, 1\]), half integration sends f to the function whose value at x is the integral of f(s)/√(π(x − s)) from zero to x.
 
@@ -3215,7 +3215,7 @@
 
 **Remember:** The McShane integral is the gauge integral on \[a, b\] with free tags tⱼ ∈ \[a, b\], requiring each interval Iⱼ to lie within δ(tⱼ) of tⱼ.
 
-*Makes the theorem clean to state or prove.* MSC 26A39 (Denjoy and Perron integrals, other special integrals), 28A25. arXiv math.CA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 26A39 (Denjoy and Perron integrals, other special integrals), 28A25. arXiv math.CA. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** The McShane integral is a gauge integral with free tags: each tag tⱼ may lie anywhere in \[a, b\], not only in its interval Iⱼ. For a gauge δ, which is a positive function on \[a, b\], a partition is fine if each Iⱼ lies within δ(tⱼ) of tⱼ. The integral is S if, for every ε &gt; 0, some δ makes every fine sum ∑ f(tⱼ)·length(Iⱼ) differ from S by less than ε.
 
@@ -3233,7 +3233,7 @@
 
 **Remember:** The Riemann–Stieltjes integral of f against g is the mesh-to-zero limit of ∑ f(cᵢ)(g(xᵢ) − g(xᵢ₋₁)) for tags cᵢ ∈ \[xᵢ₋₁, xᵢ\].
 
-*Makes the theorem clean to state or prove.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type), 28C05. arXiv math.CA, math.FA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type), 28C05. arXiv math.CA, math.FA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Riemann–Stieltjes integral of f against g weighs each piece \[xᵢ₋₁, xᵢ\] of a partition by g(xᵢ) − g(xᵢ₋₁) instead of its length. It is the limit of ∑ f(cᵢ)(g(xᵢ) − g(xᵢ₋₁)), for any tags cᵢ in the pieces, as the longest piece shrinks to zero.
 
@@ -3251,7 +3251,7 @@
 
 **Remember:** For a continuous curve on \[a, b\] of finite length L and prefix length ℓ(t), its variation clock is s(t) = (t − a + ℓ(t))/(b − a + L).
 
-*Makes the theorem clean to state or prove.* MSC 26A45 (Functions of bounded variation, generalizations), 26B12. arXiv math.CA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 26A45 (Functions of bounded variation, generalizations), 26B12. arXiv math.CA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Take a continuous curve in ℝⁿ on \[a, b\] with finite length L, and let ℓ(t) be its length up to time t. Its variation clock is s(t) = (t − a + ℓ(t))/(b − a + L), which rises strictly from zero to one.
 
@@ -3267,7 +3267,7 @@
 
 **Remember:** Locally bounded variation bounds total increments on compact intervals, giving a Stieltjes measure df with df((a, b\]) = f(b) − f(a) when f is right-continuous.
 
-*Rules out counterexamples.* MSC 26A45 (Functions of bounded variation, generalizations), 26A24. arXiv math.CA. Level 3: graduate.
+*Rules out counterexamples.* MSC 26A45 (Functions of bounded variation, generalizations), 26A24. arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A function of locally bounded variation, one whose sums of absolute increments stay bounded on each compact interval, has a signed Stieltjes measure df. For right-continuous f, df gives (a, b\] the mass f(b) − f(a). A jump puts mass at one point, so continuity means df has no point masses.
 
@@ -3283,7 +3283,7 @@
 
 **Remember:** A function f on \[a, b\] is absolutely continuous when it is an indefinite integral f(x) = f(a) + ∫ₐˣ g(t) dt for some Lebesgue integrable g.
 
-*True by definition. Confidence: medium.* MSC 26A46 (Absolutely continuous real functions in one variable), 26A42. arXiv math.CA. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 26A46 (Absolutely continuous real functions in one variable), 26A42. arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A function f on \[a, b\] is absolutely continuous if it is an indefinite integral: f(x) = f(a) + ∫ₐˣ g(t) dt on \[a, b\] for some Lebesgue integrable g.
 
@@ -3299,7 +3299,7 @@
 
 **Remember:** A function f on \[a, b\] is absolutely continuous when f(x) = f(a) + ∫ₐˣ g(t) dt for a Lebesgue integrable density g.
 
-*True by definition. Confidence: medium.* MSC 26A46 (Absolutely continuous real functions in one variable), 26A36. arXiv math.CA. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 26A46 (Absolutely continuous real functions in one variable), 26A36. arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A function f on \[a, b\] is absolutely continuous if it is an indefinite integral: f(x) = f(a) + ∫ₐˣ g(t) dt on \[a, b\] for some Lebesgue integrable g.
 
@@ -3315,7 +3315,7 @@
 
 **Remember:** An integrable g on (a, b) is the weak derivative of an integrable f when ∫fφ′ = −∫gφ for every compactly supported smooth φ on (a, b).
 
-*Makes the theorem clean to state or prove.* MSC 26A46 (Absolutely continuous real functions in one variable). arXiv math.CA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 26A46 (Absolutely continuous real functions in one variable). arXiv math.CA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** On (a, b), an integrable g is the weak derivative of an integrable f if ∫fφ′ = −∫gφ for every smooth φ with compact support in (a, b). This is the integration by parts formula, taken as the definition.
 
@@ -3331,7 +3331,7 @@
 
 **Remember:** A smooth real function is absolutely monotone on an interval when it and all its derivatives are nonnegative there.
 
-*Rules out counterexamples.* MSC 26A48 (Monotonic functions, generalizations), 26E05. arXiv math.CA. Level 3: graduate.
+*Rules out counterexamples.* MSC 26A48 (Monotonic functions, generalizations), 26E05. arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A smooth real function is absolutely monotone on an interval if it and all its derivatives are nonnegative there.
 
@@ -3347,7 +3347,7 @@
 
 **Remember:** A function f is completely monotone when f(x) = ∫ exp(−xt) dμ(t) is finite for all x &gt; 0 for some positive Borel measure μ on \[0, ∞).
 
-*True by definition. Confidence: medium.* MSC 26A48 (Monotonic functions, generalizations), 44A10. arXiv math.CA. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 26A48 (Monotonic functions, generalizations), 44A10. arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Call f completely monotone if f(x) = ∫ exp(−xt) dμ(t) for one positive Borel measure μ on \[0, ∞), with the integral finite for every x &gt; 0. So f is a mixture of the decaying exponentials exp(−xt), whose nth derivatives have sign (−1)ⁿ.
 
@@ -3365,7 +3365,7 @@
 
 **Remember:** An affine minorant of a function is a line lying below it, and a finite function on ℝ is convex when it is the supremum of countably many such lines.
 
-*True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations), 28A25. arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations), 28A25. arXiv math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** An affine minorant of a function is a straight line that lies below it. Call a finite function on the line convex if it is the supremum of countably many affine minorants. This is equivalent to the usual chord condition.
 
@@ -3381,7 +3381,7 @@
 
 **Remember:** A first-order Whitney jet on a closed Euclidean set pairs f(x) with continuous slope p(x) so \|f(y) − f(x) − p(x)·(y − x)\|/‖y − x‖ → 0 uniformly on compacta.
 
-*Rules out counterexamples.* MSC 26B05 (Continuity and differentiation questions). arXiv math.CA. Level 3: graduate.
+*Rules out counterexamples.* MSC 26B05 (Continuity and differentiation questions). arXiv math.CA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A first-order Whitney jet on a closed set in Euclidean space gives each point a value f(x) and a continuous slope vector p(x) that agree to first order. That is, on each compact subset, \|f(y) − f(x) − p(x)·(y − x)\|/‖y − x‖ tends to zero uniformly as distinct points approach each other.
 
@@ -3399,7 +3399,7 @@
 
 **Remember:** Map f has Lusin’s property N when it preserves Lebesgue null sets, and approximate derivative A at x satisfies f(x + h) − f(x) − Ah = o(‖h‖) as h → 0 in a set of density 1 at 0.
 
-*Rules out counterexamples.* MSC 26B15 (Integration of real functions of several variables: length, area, volume), 26B05. arXiv math.CA. Level 3: graduate.
+*Rules out counterexamples.* MSC 26B15 (Integration of real functions of several variables: length, area, volume), 26B05. arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A map f has Lusin’s property N if it sends every Lebesgue null set to a null set. An approximate derivative at x is a linear map A with f(x + h) − f(x) − Ah = o(‖h‖) as h → 0 through a set of density one at zero.
 
@@ -3415,7 +3415,7 @@
 
 **Remember:** For strictly convex differentiable F, Bregman divergence D(s‖x) is F's gap from its x-tangent at s, and X's center x\* has ∇F(x\*) = E\[∇F(X)\].
 
-*True by definition.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 62C05. arXiv cs.LG, stat.ML. Level 3: graduate.
+*True by definition.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 62C05. arXiv cs.LG, stat.ML. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Let F be differentiable and strictly convex on an open convex set. The Bregman divergence D(s‖x) = F(s) − F(x) − ⟨∇F(x), s − x⟩ is the gap at s between F and its tangent at x. The center of a random X is the point x\* whose gradient is the mean gradient, ∇F(x\*) = E\[∇F(X)\], when such a point exists.
 
@@ -3433,7 +3433,7 @@
 
 **Remember:** Proper means never −∞ and finite somewhere, lower semicontinuous means closed {f ≤ c}, and biconjugate f\*\* is the supremum of continuous affine functions below f.
 
-*Rules out counterexamples.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 49N15. arXiv math.OC, math.CA. Level 3: graduate.
+*Rules out counterexamples.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 49N15. arXiv math.OC, math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** An extended real function f is proper if it never takes −∞ and is finite somewhere. It is lower semicontinuous if each set {x : f(x) ≤ c} is closed. Its biconjugate f\*\* is the supremum of the continuous affine functions below f, which equals the conjugate of the conjugate of f (our own).
 
@@ -3452,7 +3452,7 @@
 
 **Remember:** For K ≥ 0, a function on a convex domain is K-semiconcave if subtracting K‖x‖²/2 leaves a concave function.
 
-*True by definition.* MSC 26B25 (Convexity of real functions of several variables, generalizations). arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 26B25 (Convexity of real functions of several variables, generalizations). arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For K ≥ 0, a function on a convex domain is K-semiconcave if subtracting K‖x‖²/2 leaves a concave function. This bounds second derivatives above by K without asking that they exist.
 
@@ -3468,7 +3468,7 @@
 
 **Remember:** A nonnegative function F is log-concave when F((1 − λ)x + λy) ≥ F(x)<sup>(1−λ)</sup>·F(y)<sup>λ</sup> for every λ ∈ (0, 1).
 
-*Makes the theorem clean to state or prove.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 26D15. arXiv math.CA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 26D15. arXiv math.CA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A nonnegative function F is log-concave if F((1 − λ)x + λy) ≥ F(x)<sup>(1−λ)</sup>·F(y)<sup>λ</sup> for every λ strictly between zero and one. Unlike asking that log F be concave, this allows zeros.
 
@@ -3484,7 +3484,7 @@
 
 **Remember:** The strict epigraph of f is the set of points (x, t) with t &gt; f(x), which is convex exactly when f is convex.
 
-*True by definition. Confidence: medium.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 90C25. arXiv math.OC. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 90C25. arXiv math.OC. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The strict epigraph of f is the set of points (x, t) with t &gt; f(x). A function is convex exactly when its strict epigraph is convex.
 
@@ -3500,7 +3500,7 @@
 
 **Remember:** For ρ &gt; 0, a function is strongly convex with constant ρ if subtracting ρ‖x‖²/2 leaves it convex, and a subgradient at x is the slope of a touching affine lower bound.
 
-*True by definition.* MSC 26B25 (Convexity of real functions of several variables, generalizations). arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 26B25 (Convexity of real functions of several variables, generalizations). arXiv math.CA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For ρ &gt; 0, a function on Euclidean space is strongly convex with constant ρ if subtracting ρ‖x‖²/2 leaves a convex function. A subgradient of a function at x is the slope p of an affine function that lies below the graph and touches it at x.
 
@@ -3516,7 +3516,7 @@
 
 **Remember:** The perspective of f is g(x, t) = t·f(x/t) for t &gt; 0 with x/t in the domain of f.
 
-*True by definition. Confidence: medium.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 52A41. arXiv math.OC. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 52A41. arXiv math.OC. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The perspective of f is g(x, t) = t·f(x/t) for t &gt; 0 and x/t in the domain of f.
 
@@ -3532,7 +3532,7 @@
 
 **Remember:** The variation of f on Ω integrates over t the perimeter of {f &gt; t} in Ω, where E's perimeter is sup ∫<sub>E</sub> div φ over smooth compactly supported vector fields φ on Ω with ‖φ‖ ≤ 1.
 
-*True by definition.* MSC 26B30 (Absolutely continuous real functions of several variables, functions of bounded variation). arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 26B30 (Absolutely continuous real functions of several variables, functions of bounded variation). arXiv math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The variation of f on Ω is the integral, over all heights t, of the perimeter of the level set {x ∈ Ω : f(x) &gt; t}. The perimeter of E is the supremum of ∫<sub>E</sub> div φ over smooth compactly supported vector fields φ on Ω with ‖φ‖ ≤ 1.
 
@@ -3548,7 +3548,7 @@
 
 **Remember:** Total variation of f is the mass of its integration-by-parts derivative measure Df; smoothing averages f's translates against a nonnegative smooth compact-support bump of integral 1.
 
-*True by definition.* MSC 26B30 (Absolutely continuous real functions of several variables, functions of bounded variation). arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 26B30 (Absolutely continuous real functions of several variables, functions of bounded variation). arXiv math.CA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The total variation of an integrable function f of bounded variation is the mass of its derivative Df, a vector measure defined by integration by parts. Smoothing f averages its translates against a nonnegative smooth bump with compact support and integral one.
 
@@ -3564,7 +3564,7 @@
 
 **Remember:** For f ∈ L¹(Ω), total variation is the supremum of ∫ f div φ over continuously differentiable compactly supported vector fields φ on Ω with \|φ\| ≤ 1.
 
-*True by definition.* MSC 26B30 (Absolutely continuous real functions of several variables, functions of bounded variation), 49J45. arXiv math.CA, math.AP. Level 3: graduate.
+*True by definition.* MSC 26B30 (Absolutely continuous real functions of several variables, functions of bounded variation), 49J45. arXiv math.CA, math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For f in L¹(Ω), the total variation is the supremum of ∫ f div φ over continuously differentiable vector fields φ with compact support in Ω and \|φ\| ≤ 1.
 
@@ -3580,7 +3580,7 @@
 
 **Remember:** The symmetric decreasing rearrangement of nonnegative f replaces each level set {f &gt; t} with the centered ball of the same volume.
 
-*Makes the theorem clean to state or prove.* MSC 26D15 (Inequalities for sums, series and integrals), 28A25. arXiv math.CA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 26D15 (Inequalities for sums, series and integrals), 28A25. arXiv math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The symmetric decreasing rearrangement of a nonnegative function f replaces each level set {f &gt; t} by the centered ball of the same volume. These nested balls are the level sets of the rearranged function.
 
@@ -3596,7 +3596,7 @@
 
 **Remember:** On a finite interval, an integrable function's concentration at length t is the supremum of its integrals over measurable subsets of length t.
 
-*True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** On a finite interval, the concentration of an integrable real function at a length t is the supremum of its integrals over measurable subsets of length t.
 
@@ -3614,7 +3614,7 @@
 
 **Remember:** Symmetric decreasing rearrangement replaces each upper level set {f &gt; t} of nonnegative f by the zero-centered ball of the same volume.
 
-*True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Symmetric decreasing rearrangement replaces each upper level set {f &gt; t} of a nonnegative function f by the ball of the same volume centered at zero. These nested balls are the upper level sets of a radially decreasing function, up to null sets (our own).
 
@@ -3630,7 +3630,7 @@
 
 **Remember:** For a finite sum P(t) = ∑ aⱼ exp(itλⱼ) with at least two distinct real frequencies, the frequency gap δ &gt; 0 is the minimum distance between any two λⱼ.
 
-*Rules out counterexamples.* MSC 26D15 (Inequalities for sums, series and integrals), 30B50. arXiv math.CA, math.NT. Level 3: graduate.
+*Rules out counterexamples.* MSC 26D15 (Inequalities for sums, series and integrals), 30B50. arXiv math.CA, math.NT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let P(t) = ∑ aⱼ exp(itλⱼ) be a finite sum of at least two terms with distinct real frequencies. The gap δ &gt; 0 is the smallest distance between two of the frequencies.
 
@@ -3650,7 +3650,7 @@
 
 **Remember:** In a finite sum P(t) = ∑ aⱼ exp(itλⱼ) with at least two distinct real frequencies, each term's local gap δⱼ is the distance from λⱼ to its nearest other frequency.
 
-*Makes the theorem clean to state or prove.* MSC 26D15 (Inequalities for sums, series and integrals), 30B50. arXiv math.CA, math.NT. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 26D15 (Inequalities for sums, series and integrals), 30B50. arXiv math.CA, math.NT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let P(t) = ∑ aⱼ exp(itλⱼ) be a finite sum of at least two terms with distinct real frequencies λⱼ. Each coefficient aⱼ carries its own gap δⱼ, the distance from λⱼ to its nearest other frequency.
 
@@ -3670,7 +3670,7 @@
 
 **Remember:** A Hausdorff locally convex space is convenient if curves c: ℝ → X are smooth when ℓ∘c is smooth for all continuous linear ℓ, and maps are smooth when preserving smooth curves.
 
-*Makes the theorem clean to state or prove.* MSC 26E15 (Calculus of functions on infinite-dimensional spaces), 58B10. arXiv math.FA, math.DG. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 26E15 (Calculus of functions on infinite-dimensional spaces), 58B10. arXiv math.FA, math.DG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A convenient vector space is a Hausdorff locally convex space X with the following property. A curve c from ℝ to X is smooth as soon as ℓ∘c is smooth for every continuous linear functional ℓ. A map between convenient spaces is smooth if it sends smooth curves to smooth curves.
 
@@ -3689,7 +3689,7 @@
 
 **Remember:** The monad of r ∈ ℝ is all hyperreals closer to r than every positive real, and a finite hyperreal's standard part is the unique real in whose monad it lies.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 26E35 (Nonstandard analysis), 54J05, 03H05. arXiv math.LO, math.CA. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 26E35 (Nonstandard analysis), 54J05, 03H05. arXiv math.LO, math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The monad of a real r is the set of hyperreals infinitely close to r, that is, closer to r than every positive real distance. The standard part of a finite hyperreal is the one real whose monad contains it.
 
@@ -3707,7 +3707,7 @@
 
 **Remember:** A function f has dense non-zeros on \[0, 1\] if every subinterval (a, b) ⊂ \[0, 1\] has a point c with \|f(c)\| &gt; 0, making f(c) known positive or negative.
 
-*Rules out counterexamples. Confidence: medium.* MSC 26E40 (Constructive real analysis), 03F60, 26A15. arXiv math.CA, math.LO. Level 3: graduate.
+*Rules out counterexamples. Confidence: medium.* MSC 26E40 (Constructive real analysis), 03F60, 26A15. arXiv math.CA, math.LO. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Say that f has dense non-zeros when every interval (a, b) inside \[0, 1\] contains a point c with \|f(c)\| &gt; 0. At such a point, f(c) is known to be positive or known to be negative (our own).
 
@@ -3726,7 +3726,7 @@
 
 **Remember:** A Dedekind real is inhabited rational sets L &lt; U, L downward closed with no max and U upward closed with no min, such that a &lt; b implies a ∈ L or b ∈ U.
 
-*Rules out counterexamples.* MSC 26E40 (Constructive real analysis), 03F60. arXiv math.LO, math.CA. Level 3: graduate.
+*Rules out counterexamples.* MSC 26E40 (Constructive real analysis), 03F60. arXiv math.LO, math.CA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A Dedekind real is given by all its rational bounds at once: an inhabited set L of lower bounds and an inhabited set U of upper bounds. L is downward closed with no largest member, and U is upward closed with no smallest member. Every member of L lies below every member of U, and for rationals a &lt; b, either a ∈ L or b ∈ U.
 
@@ -3744,7 +3744,7 @@
 
 **Remember:** A lower real is an inhabited downward-closed set of rationals with no largest member, ordered by inclusion with ℚ as +∞.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 26E40 (Constructive real analysis), 03F60. arXiv math.LO, math.CA. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 26E40 (Constructive real analysis), 03F60. arXiv math.LO, math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A lower real is a number known only by its rational lower bounds: an inhabited, downward-closed set L of rationals with no largest member. Lower reals are ordered by inclusion, and ℚ itself stands for +∞.
 
@@ -3762,7 +3762,7 @@
 
 **Remember:** A cogerm form's genuine integral is the gauge-fine limit of tagged sums, and it is o(dx) if for every ε &gt; 0 short intervals around t contribute at most ε(v − u) in magnitude.
 
-*True by definition. Confidence: medium.* MSC 26A39 (Denjoy and Perron integrals, other special integrals), 58A10. arXiv math.CA, math.DG. Level 4: research.
+*True by definition. Confidence: medium.* MSC 26A39 (Denjoy and Perron integrals, other special integrals), 58A10. arXiv math.CA, math.DG. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Along a smooth curve, a cogerm form has a contribution on each small interval \[u, v\] tagged at a point t of it. Its genuine integral is the limit of sums of these contributions over tagged partitions that are fine for a gauge. The form is o(dx) if, for each ε &gt; 0 and tag t, every short enough interval has contribution at most ε(v − u) in absolute value.
 
@@ -3778,7 +3778,7 @@
 
 **Remember:** The graph of a finite convex function f on Euclidean space contains a full line precisely when f is affine along some entire straight line.
 
-*Rules out counterexamples.* MSC 26B25 (Convexity of real functions of several variables, generalizations). arXiv math.CA. Level 4: research.
+*Rules out counterexamples.* MSC 26B25 (Convexity of real functions of several variables, generalizations). arXiv math.CA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The graph of a finite convex function f on Euclidean space contains a full line when f is affine along some entire straight line. Such a line lets a corner of f, like the crease of \|x\| in the plane, run on forever (our own).
 
@@ -3794,7 +3794,7 @@
 
 **Remember:** For proper closed convex f and compact slope set C containing some affine lower bound's slope, g is the supremum of all affine functions below f with slopes in C.
 
-*True by definition.* MSC 26B25 (Convexity of real functions of several variables, generalizations). arXiv math.CA. Level 4: research.
+*True by definition.* MSC 26B25 (Convexity of real functions of several variables, generalizations). arXiv math.CA. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let f be a proper closed convex function on Euclidean space, that is, convex, lower semicontinuous, never −∞ and finite somewhere. Let C be a compact set of slopes that contains the slope of at least one affine function below f. Let g be the supremum of all affine functions below f whose slopes lie in C.
 
@@ -3810,7 +3810,7 @@
 
 **Remember:** For positive lower semicontinuous w, the lift of f takes value f(x) on 0 &lt; t &lt; w(x), and f's weighted variation integrates w against Df's total variation measure.
 
-*Makes the theorem clean to state or prove.* MSC 26B30 (Absolutely continuous real functions of several variables, functions of bounded variation). arXiv math.CA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 26B30 (Absolutely continuous real functions of several variables, functions of bounded variation). arXiv math.CA. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let w be a positive weight on an open set, lower semicontinuous so that the region 0 &lt; t &lt; w(x) is open. The lift of f gives the value f(x) to every point (x, t) of this region. The weighted variation of f integrates w against the total variation measure of the distributional derivative of f.
 
@@ -3828,7 +3828,7 @@
 
 **Remember:** A function is in the Denjoy–Carleman class of weights Mₖ when one C ≥ 1 bounds every kth derivative by Cᵏ⁺¹Mₖ, with M₀ = 1, Mₖ/Mₖ₋₁ increasing to ∞, and ∑ Mₖ₋₁/Mₖ = ∞.
 
-*Rules out counterexamples.* MSC 26E10 (C<sup>∞</sup>-functions, quasi-analytic functions). arXiv math.CA. Level 4: research.
+*Rules out counterexamples.* MSC 26E10 (C<sup>∞</sup>-functions, quasi-analytic functions). arXiv math.CA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A function lies in the Denjoy–Carleman class of the weights Mₖ when one constant C ≥ 1 bounds its kth derivative everywhere by Cᵏ⁺¹Mₖ, for every k. The weights are positive with M₀ = 1, their successive ratios Mₖ/Mₖ₋₁ increase to infinity, and the reciprocals of these ratios have divergent sum.
 
@@ -3846,7 +3846,7 @@
 
 **Remember:** On the hyperreal extension \*D, fₙ converges to f at every hyperreal point when fₙ(x) is infinitely close to f(x) for all infinite n and all x ∈ \*D.
 
-*True by definition. Confidence: medium.* MSC 26E35 (Nonstandard analysis), 40A30, 26A15. arXiv math.CA, math.HO. Level 4: research.
+*True by definition. Confidence: medium.* MSC 26E35 (Nonstandard analysis), 40A30, 26A15. arXiv math.CA, math.HO. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Extend the functions fₙ and f on D to the hyperreals, which add infinite and infinitesimal numbers to ℝ. The sequence converges at every hyperreal point when fₙ(x) is infinitely close to f(x) for every infinite index n and every x in the extension \*D.
 
@@ -3865,7 +3865,7 @@
 
 **Remember:** The HoTT reals freely add limits to ℚ for Cauchy approximations x(ε) with x(ε), x(δ) within ε + δ, equating points within every rational ε &gt; 0.
 
-*True by definition.* MSC 26E40 (Constructive real analysis), 03B38. arXiv math.LO, math.CA. Level 4: research.
+*True by definition.* MSC 26E40 (Constructive real analysis), 03B38. arXiv math.LO, math.CA. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** The HoTT reals are ℚ with a limit freely added for every Cauchy approximation, a family x(ε) over positive rationals ε with x(ε) and x(δ) within ε + δ. Points within ε of each other for every positive rational ε are made equal.
 
@@ -3884,7 +3884,7 @@
 
 **Remember:** For continuous strictly increasing f, the f-mean applies f⁻¹ to a weighted average of f-values, making the f-scale midpoint H(u, v) = f((f⁻¹(u) + f⁻¹(v))/2).
 
-*Makes the theorem clean to state or prove.* MSC 26E60 (Means), 26B25. arXiv math.CA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 26E60 (Means), 26B25. arXiv math.CA. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For a continuous strictly increasing f on an interval, the f-mean of a list averages the f-values with nonnegative weights summing to one, then applies f⁻¹. In the f-scale, taking a midpoint becomes H(u, v) = f((f⁻¹(u) + f⁻¹(v))/2).
 

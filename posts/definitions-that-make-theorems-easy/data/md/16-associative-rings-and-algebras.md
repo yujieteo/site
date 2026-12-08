@@ -2,7 +2,7 @@
 
 **Remember:** An endomorphism of a group G is a homomorphism G → G, and the pointwise sum of endomorphisms f and g maps x to f(x)g(x).
 
-*Rules out counterexamples. Confidence: medium.* MSC 16S50 (Endomorphism rings; matrix rings), 20K30. arXiv math.RA, math.GR. Level 1: early undergraduate.
+*Rules out counterexamples. Confidence: medium.* MSC 16S50 (Endomorphism rings; matrix rings), 20K30. arXiv math.RA, math.GR. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An endomorphism of a group G is a homomorphism from G to itself. The pointwise sum of endomorphisms f and g is the map that sends x to f(x)g(x).
 
@@ -20,7 +20,7 @@
 
 **Remember:** A unital ring homomorphism preserves addition, multiplication, and 1, while a unit is an element u with uv = vu = 1 for some v.
 
-*Rules out counterexamples.* MSC 16U60 (Units, groups of units (associative rings and algebras)). arXiv math.RA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 16U60 (Units, groups of units (associative rings and algebras)). arXiv math.RA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A unital ring homomorphism preserves addition, multiplication and the identity 1. A unit is an element u with uv = vu = 1 for some v.
 
@@ -36,7 +36,7 @@
 
 **Remember:** Allowing 0 = 1 makes {0} the zero ring whose only element is both 0 and 1, and ring maps must send 1 to 1.
 
-*True by definition.* MSC 16B50 (Category-theoretic methods and results in associative algebras (except as in 16D90)), 18A30. arXiv math.RA, math.CT. Level 2: later undergraduate.
+*True by definition.* MSC 16B50 (Category-theoretic methods and results in associative algebras (except as in 16D90)), 18A30. arXiv math.RA, math.CT. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The usual definition of a ring with identity does not forbid 0 = 1, so the one-element set {0} is a ring, the zero ring. Ring maps must send 1 to 1, and the zero ring's only element is its 1.
 
@@ -52,7 +52,7 @@
 
 **Remember:** The characteristic of a unital ring R is the nonnegative n whose multiples nℤ form the kernel of the unique unital map ℤ → R, k ↦ k·1.
 
-*True by definition. Confidence: medium.* MSC 16B99 (General and miscellaneous), 13B10. arXiv math.RA, math.AC. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 16B99 (General and miscellaneous), 13B10. arXiv math.RA, math.AC. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The characteristic of a unital ring R is the nonnegative integer n such that nℤ is the kernel of the unique unital map ℤ → R, k ↦ k·1.
 
@@ -68,7 +68,7 @@
 
 **Remember:** A unital algebra over a commutative ring R is a unital ring A with a unital map η from R into the center of A, acting by ra = η(r)a.
 
-*True by definition.* MSC 16B99 (General and miscellaneous), 13B10. arXiv math.RA, math.AC. Level 2: later undergraduate.
+*True by definition.* MSC 16B99 (General and miscellaneous), 13B10. arXiv math.RA, math.AC. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A unital algebra over a commutative ring R is a unital ring A with a unital ring map η from R into its center. The scalar action is ra = η(r)a.
 
@@ -84,7 +84,7 @@
 
 **Remember:** A section of a surjective module map p: B → C is a linear map s: C → B satisfying p(s(c)) = c for every c in C.
 
-*True by definition.* MSC 16D10 (General module theory in associative algebras). arXiv math.RA. Level 2: later undergraduate.
+*True by definition.* MSC 16D10 (General module theory in associative algebras). arXiv math.RA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Let p: B → C be a surjective module map with kernel A. A section is a linear map s: C → B with p(s(c)) = c for every c, so each b has a C-part s(p(b)) inside B.
 
@@ -100,7 +100,7 @@
 
 **Remember:** A composition series is a finite submodule chain from 0 to M whose successive quotients are simple, nonzero with no proper nonzero submodule, giving M's length.
 
-*True by definition.* MSC 16D10 (General module theory in associative algebras). arXiv math.RA. Level 2: later undergraduate.
+*True by definition.* MSC 16D10 (General module theory in associative algebras). arXiv math.RA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A composition series of a module is a finite chain of submodules from 0 to the module whose successive quotients are simple. A simple module is nonzero and has no proper nonzero submodule. The length of the module is the number of steps, which is the same for every composition series by Jordan–Hölder.
 
@@ -116,7 +116,7 @@
 
 **Remember:** A unital left R-module structure on an abelian group M is a unital ring map from R into End(M), the endomorphism ring under pointwise addition and composition.
 
-*True by definition.* MSC 16D10 (General module theory in associative algebras). arXiv math.RA, math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 16D10 (General module theory in associative algebras). arXiv math.RA, math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let End(M) be the ring of group endomorphisms of an abelian group M, under pointwise addition and composition. A unital left R-module structure on M is a unital ring map R → End(M).
 
@@ -132,7 +132,7 @@
 
 **Remember:** The quotient B/A identifies elements differing by A and sends q: B → B/A so every linear map from B killing A factors uniquely through q.
 
-*True by definition.* MSC 16D10 (General module theory in associative algebras). arXiv math.RA. Level 2: later undergraduate.
+*True by definition.* MSC 16D10 (General module theory in associative algebras). arXiv math.RA. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The quotient B/A, where elements differing by an element of the submodule A become equal, comes with a map q: B → B/A. Every linear map from B that kills A factors uniquely through q.
 
@@ -148,7 +148,7 @@
 
 **Remember:** For f in a ring R, the left ideal generated by f is the intersection of all left ideals of R containing f.
 
-*Rules out counterexamples.* MSC 16D25 (Ideals in associative algebras), 13A15. arXiv math.RA, math.AC. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 16D25 (Ideals in associative algebras), 13A15. arXiv math.RA, math.AC. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** For f in a ring R, the left ideal generated by f is the intersection of all left ideals containing f.
 
@@ -166,7 +166,7 @@
 
 **Remember:** Over a nonzero unital ring R, the free module on a set S consists of the functions S → R nonzero at only finitely many points.
 
-*Rules out counterexamples.* MSC 16D40 (Free, projective, and flat modules and ideals in associative algebras). arXiv math.RA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 16D40 (Free, projective, and flat modules and ideals in associative algebras). arXiv math.RA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Over a nonzero ring R with 1, the free module on a set S consists of the functions S → R that are nonzero at only finitely many points. So each element is a finite sum ∑ r<sub>s</sub> e<sub>s</sub>, where e<sub>s</sub> is 1 at s and 0 elsewhere.
 
@@ -182,7 +182,7 @@
 
 **Remember:** The free module on S has a basis indexed by S, so every map from S into a module over the same ring extends uniquely to a linear map.
 
-*True by definition.* MSC 16D40 (Free, projective, and flat modules and ideals in associative algebras). arXiv math.RA. Level 2: later undergraduate.
+*True by definition.* MSC 16D40 (Free, projective, and flat modules and ideals in associative algebras). arXiv math.RA. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The free module on a set S has one basis element for each member of S. Equivalently, each assignment on those elements extends uniquely to a linear map into any module over the same ring.
 
@@ -198,7 +198,7 @@
 
 **Remember:** A semisimple module is a sum, not necessarily direct, of simple submodules, each nonzero with no proper nonzero submodule.
 
-*True by definition.* MSC 16D60 (Simple and semisimple modules, primitive rings and ideals in associative algebras). arXiv math.RA, math.RT. Level 2: later undergraduate.
+*True by definition.* MSC 16D60 (Simple and semisimple modules, primitive rings and ideals in associative algebras). arXiv math.RA, math.RT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Here a semisimple module is a sum, not necessarily direct, of simple submodules, those nonzero modules with no proper nonzero submodule.
 
@@ -214,7 +214,7 @@
 
 **Remember:** A unital ring is semisimple when every left module is a direct sum of simple modules, whereas a simple ring is nonzero with no proper nonzero two-sided ideal.
 
-*Rules out counterexamples.* MSC 16K99 (Division rings and semisimple Artin rings), 16D60. arXiv math.RA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 16K99 (Division rings and semisimple Artin rings), 16D60. arXiv math.RA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A unital ring is semisimple when every left module is a direct sum of simple modules, those nonzero with no proper nonzero submodule. A simple ring, one that is nonzero with no proper nonzero two-sided ideal, need not be semisimple.
 
@@ -232,7 +232,7 @@
 
 **Remember:** Construct ℤ from natural-number pairs (a, b) identified when a + d = b + c so the class of (a, b) represents the formal difference a − b.
 
-*True by definition. Confidence: medium.* MSC 16S10 (Associative rings determined by universal properties (free algebras, coproducts, adjunction of inverses, etc.)), 18A30. arXiv math.RA, math.CT. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 16S10 (Associative rings determined by universal properties (free algebras, coproducts, adjunction of inverses, etc.)), 18A30. arXiv math.RA, math.CT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** Construct ℤ from pairs of natural numbers, identifying (a,b) and (c,d) when a + d = b + c. The class of (a,b) represents the formal difference a − b, with the usual sum and product of differences.
 
@@ -248,7 +248,7 @@
 
 **Remember:** In an additively idempotent semiring, where x + x = x for all x, define the order x ≤ y to mean x + y = y.
 
-*True by definition. Confidence: medium.* MSC 16Y60 (Semirings), 06F05. arXiv math.RA. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 16Y60 (Semirings), 06F05. arXiv math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In an additively idempotent semiring, where x + x = x for all x, define x ≤ y to mean x + y = y.
 
@@ -264,7 +264,7 @@
 
 **Remember:** A semiring is a ring without negatives, keeping 0·x = 0, and idempotent if 1 + 1 = 1; the tropical semifield ℝ ∪ {−∞} takes sum max, product +, zero −∞, and one 0.
 
-*True by definition. Confidence: medium.* MSC 16Y60 (Semirings), 15A80, 12K10. arXiv math.RA, math.AG. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 16Y60 (Semirings), 15A80, 12K10. arXiv math.RA, math.AG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A semiring has an addition and a multiplication that satisfy the axioms of a ring with 1, except that elements need not have negatives, and 0·x = 0. It has characteristic one, or is idempotent, if 1 + 1 = 1; then x + x = x for every x. A semifield is a commutative semiring in which every nonzero element has an inverse for multiplication. The tropical semifield is ℝ ∪ {−∞} with the sum max(x, y) and the product x + y. Its zero is −∞ and its one is the number 0.
 
@@ -285,7 +285,7 @@
 
 **Remember:** An A-bimodule has commuting left and right A-actions agreeing on R, making it a module over the enveloping algebra A ⊗<sub>R</sub> Aᵒᵖ where Aᵒᵖ reverses multiplication.
 
-*True by definition.* MSC 16D20 (Bimodules in associative algebras), 16D90. arXiv math.RA. Level 3: graduate.
+*True by definition.* MSC 16D20 (Bimodules in associative algebras), 16D90. arXiv math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The enveloping algebra of an algebra A over a commutative ring R is A ⊗<sub>R</sub> Aᵒᵖ, where Aᵒᵖ is A with its multiplication reversed. An A-bimodule is a module with commuting left and right actions of A that agree on R.
 
@@ -301,7 +301,7 @@
 
 **Remember:** A projective cover of M is a surjection p: P → M from a projective P, meaning maps out lift through surjections, with superfluous kernel so no proper N satisfies N + ker p = P.
 
-*True by definition.* MSC 16D40 (Free, projective, and flat modules and ideals in associative algebras), 18G05. arXiv math.RA. Level 3: graduate.
+*True by definition.* MSC 16D40 (Free, projective, and flat modules and ideals in associative algebras), 18G05. arXiv math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A projective cover of M is a surjection p from a projective module P onto M with superfluous kernel. Projective means that maps out of P lift through every surjection. Superfluous means that no proper submodule N of P has N + ker p = P, so none still maps onto M.
 
@@ -321,7 +321,7 @@
 
 **Remember:** The free module on a set X is a module F with a map X → F such that every function from X into any module extends uniquely to a linear map from F.
 
-*True by definition.* MSC 16D40 (Free, projective, and flat modules and ideals in associative algebras), 15A69. arXiv math.RA, math.CT. Level 3: graduate.
+*True by definition.* MSC 16D40 (Free, projective, and flat modules and ideals in associative algebras), 15A69. arXiv math.RA, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The free module on a set X is a module F with a map X → F that is universal. Universal means that each function from X into a module extends uniquely to a linear map from F.
 
@@ -337,7 +337,7 @@
 
 **Remember:** A module M is projective when every linear map f from M to the target of a surjection p lifts to a linear map g from M with pg = f.
 
-*True by definition.* MSC 16D40 (Free, projective, and flat modules and ideals in associative algebras), 18G05. arXiv math.RA, math.CT. Level 3: graduate.
+*True by definition.* MSC 16D40 (Free, projective, and flat modules and ideals in associative algebras), 18G05. arXiv math.RA, math.CT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A module M is projective when every linear map f from M to the target of a surjection p lifts through p. Lifting means that some linear map g from M has pg = f.
 
@@ -355,7 +355,7 @@
 
 **Remember:** An injective hull of M is an injective module E, where maps from submodules extend, containing M essentially so every nonzero submodule of E meets M nontrivially.
 
-*Makes the theorem clean to state or prove.* MSC 16D50 (Injective modules, self-injective associative rings), 18G05. arXiv math.RA, math.CT. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 16D50 (Injective modules, self-injective associative rings), 18G05. arXiv math.RA, math.CT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An injective hull of M is an injective module E that contains M essentially, meaning every nonzero submodule of E meets M in a nonzero element. Injective means every map into E from a submodule extends to the whole module.
 
@@ -374,7 +374,7 @@
 
 **Remember:** An extension M ⊆ N is essential when every nonzero submodule of N meets M nontrivially, and M is injective when every submodule map into M extends to the ambient module.
 
-*Makes the theorem clean to state or prove.* MSC 16D50 (Injective modules, self-injective associative rings), 18G05. arXiv math.RA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 16D50 (Injective modules, self-injective associative rings), 18G05. arXiv math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An extension M ⊆ N is essential if every nonzero submodule of N intersects M nontrivially. A module is injective if every map into it from a submodule extends to the containing module.
 
@@ -392,7 +392,7 @@
 
 **Remember:** A simple module over a k-algebra is nonzero with no proper nonzero submodule, and is absolutely simple when its only endomorphisms are multiplications by elements of k.
 
-*True by definition.* MSC 16D60 (Simple and semisimple modules, primitive rings and ideals in associative algebras), 20C15. arXiv math.RT, math.RA. Level 3: graduate.
+*True by definition.* MSC 16D60 (Simple and semisimple modules, primitive rings and ideals in associative algebras), 20C15. arXiv math.RT, math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A simple module over a k-algebra is a nonzero module with no proper nonzero submodule. It is absolutely simple when its only module endomorphisms are multiplications by elements of the base field k.
 
@@ -408,7 +408,7 @@
 
 **Remember:** A left primitive ring has a faithful simple left module, and a simple ring is nonzero with only 0 and itself as two-sided ideals.
 
-*Rules out counterexamples.* MSC 16D60 (Simple and semisimple modules, primitive rings and ideals in associative algebras), 16N20. arXiv math.RA. Level 3: graduate.
+*Rules out counterexamples.* MSC 16D60 (Simple and semisimple modules, primitive rings and ideals in associative algebras), 16N20. arXiv math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A ring is left primitive if it has a faithful simple left module, one on which only 0 acts as zero. A simple ring is a nonzero ring whose only two-sided ideals are 0 and itself.
 
@@ -426,7 +426,7 @@
 
 **Remember:** A nonzero module is strongly indecomposable when its endomorphism ring is local, meaning noninvertible endomorphisms form an ideal.
 
-*Makes the theorem clean to state or prove.* MSC 16D70 (Structure and classification for modules, bimodules and ideals (except as in 16Gxx), direct sum decomposition and cancellation in associative algebras)), 16L30. arXiv math.RA, math.RT. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 16D70 (Structure and classification for modules, bimodules and ideals (except as in 16Gxx), direct sum decomposition and cancellation in associative algebras)), 16L30. arXiv math.RA, math.RT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A nonzero module is strongly indecomposable if its endomorphism ring is local. Local means that the noninvertible endomorphisms form an ideal, so a sum of noninvertible endomorphisms is never invertible.
 
@@ -444,7 +444,7 @@
 
 **Remember:** A finite-dimensional algebra is basic when it decomposes as a right module into pairwise non-isomorphic indecomposable summands.
 
-*Rules out counterexamples.* MSC 16D90 (Module categories in associative algebras). arXiv math.RA. Level 3: graduate.
+*Rules out counterexamples.* MSC 16D90 (Module categories in associative algebras). arXiv math.RA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A finite-dimensional algebra A is basic when A, as a right module over itself, is a direct sum of pairwise non-isomorphic indecomposable modules.
 
@@ -462,7 +462,7 @@
 
 **Remember:** A cocontinuous additive functor between module categories preserves all small colimits, namely cokernels and arbitrary direct sums.
 
-*Makes the theorem clean to state or prove.* MSC 16D90 (Module categories in associative algebras), 18E10. arXiv math.RA, math.CT. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 16D90 (Module categories in associative algebras), 18E10. arXiv math.RA, math.CT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An additive functor between module categories is cocontinuous when it preserves all small colimits. Equivalently, it preserves cokernels and arbitrary direct sums.
 
@@ -480,7 +480,7 @@
 
 **Remember:** An idempotent e with e² = e is full when the two-sided ideal ReR equals R, so 1 = ∑ aᵢebᵢ for finitely many aᵢ, bᵢ.
 
-*Rules out counterexamples.* MSC 16D90 (Module categories in associative algebras). arXiv math.RA. Level 3: graduate.
+*Rules out counterexamples.* MSC 16D90 (Module categories in associative algebras). arXiv math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An idempotent e, one with e² = e, is full when the two-sided ideal ReR is all of R, that is, 1 = ∑ aᵢebᵢ for finitely many aᵢ, bᵢ.
 
@@ -496,7 +496,7 @@
 
 **Remember:** The center of a module category is the ring of natural endomorphisms of its identity functor: a map per module commuting with all module maps.
 
-*True by definition.* MSC 16D90 (Module categories in associative algebras). arXiv math.RA. Level 3: graduate.
+*True by definition.* MSC 16D90 (Module categories in associative algebras). arXiv math.RA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The center of a module category is the ring of natural endomorphisms of its identity functor. Such an endomorphism is a choice of a map on every module that commutes with all module maps.
 
@@ -512,7 +512,7 @@
 
 **Remember:** Morita equivalent rings have module categories that are equivalent as additive categories.
 
-*True by definition.* MSC 16D90 (Module categories in associative algebras), 16B50. arXiv math.RA, math.CT. Level 3: graduate.
+*True by definition.* MSC 16D90 (Module categories in associative algebras), 16B50. arXiv math.RA, math.CT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Two rings are Morita equivalent when their module categories are equivalent as additive categories.
 
@@ -528,7 +528,7 @@
 
 **Remember:** An R–S bimodule P has commuting left R and right S actions, and its tensor functor sends right R-modules M to M ⊗<sub>R</sub> P and maps f to f ⊗ id.
 
-*True by definition.* MSC 16D90 (Module categories in associative algebras). arXiv math.RA. Level 3: graduate.
+*True by definition.* MSC 16D90 (Module categories in associative algebras). arXiv math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For unital rings R,S, an R–S bimodule P has commuting left R and right S actions. Its tensor functor sends each right R-module M to the right S-module M ⊗ᵣ P and each map f to f ⊗ id.
 
@@ -544,7 +544,7 @@
 
 **Remember:** The Hochschild dimension of a nonzero unital k-algebra A is its shortest projective resolution length as an A-bimodule, and A is separable when it is 0.
 
-*Makes the theorem clean to state or prove.* MSC 16E10 (Homological dimension in associative algebras), 16E40, 16H05. arXiv math.RA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 16E10 (Homological dimension in associative algebras), 16E40, 16H05. arXiv math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The projective dimension of a module is the shortest length of a resolution of it by projective modules. The Hochschild dimension of a nonzero unital algebra A over a field k is the projective dimension of A as an A-bimodule. A is separable when this dimension is 0.
 
@@ -560,7 +560,7 @@
 
 **Remember:** A finite-dimensional algebra's Cartan matrix has (i, j)-entry counting simple Sᵢ in a composition series of the indecomposable projective Pⱼ mapping onto Sⱼ.
 
-*True by definition.* MSC 16E10 (Homological dimension in associative algebras), 16G10, 16E20. arXiv math.RT, math.RA. Level 3: graduate.
+*True by definition.* MSC 16E10 (Homological dimension in associative algebras), 16G10, 16E20. arXiv math.RT, math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let S₁, …, Sₙ be the simple modules of a finite-dimensional algebra, and let Pⱼ be the indecomposable projective module that maps onto Sⱼ. The Cartan matrix has entry (i, j) equal to the number of times Sᵢ occurs in a composition series of Pⱼ.
 
@@ -578,7 +578,7 @@
 
 **Remember:** The weak global dimension of a nonzero ring R is the largest n, possibly ∞, with Torₙᴿ(M, N) ≠ 0 for some right module M and left module N.
 
-*True by definition.* MSC 16E10 (Homological dimension in associative algebras). arXiv math.RA. Level 3: graduate.
+*True by definition.* MSC 16E10 (Homological dimension in associative algebras). arXiv math.RA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The weak global dimension of a nonzero ring R is the largest n, possibly infinite, with Torₙᴿ(M, N) ≠ 0 for some right module M and left module N.
 
@@ -596,7 +596,7 @@
 
 **Remember:** For a finite-dimensional k-algebra of finite global dimension, the Euler form pairs Grothendieck classes by ⟨\[M\], \[N\]⟩ = ∑ᵢ (−1)ⁱ dimₖ Extⁱ(M, N).
 
-*True by definition.* MSC 16E20 (Grothendieck groups, K-theory, etc.), 16E35, 16E10. arXiv math.RT. Level 3: graduate.
+*True by definition.* MSC 16E20 (Grothendieck groups, K-theory, etc.), 16E35, 16E10. arXiv math.RT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a finite-dimensional k-algebra of finite global dimension, the Euler form pairs Grothendieck group classes by ⟨\[M\], \[N\]⟩ = ∑ᵢ (−1)ⁱ dimₖ Extⁱ(M, N). This is the alternating sum of the dimensions of maps from M to the shifts of N in the derived category.
 
@@ -614,7 +614,7 @@
 
 **Remember:** A perfect complex over a ring is quasi-isomorphic to a bounded complex of summands of finite free modules, meaning it is compact in the derived category.
 
-*True by definition.* MSC 16E35 (Derived categories and associative algebras). arXiv math.RA. Level 3: graduate.
+*True by definition.* MSC 16E35 (Derived categories and associative algebras). arXiv math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A perfect complex over a ring is one quasi-isomorphic to a bounded complex of summands of finite free modules. Equivalently, it is compact in the derived category: every map from it into a direct sum factors through a finite subsum.
 
@@ -632,7 +632,7 @@
 
 **Remember:** A tilting complex is a bounded complex T of finitely generated projectives generating all such complexes by shifts, cones, and summands, with Hom(T, T\[i\]) = 0 for i ≠ 0.
 
-*Makes the theorem clean to state or prove.* MSC 16E35 (Derived categories and associative algebras). arXiv math.RA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 16E35 (Derived categories and associative algebras). arXiv math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A tilting complex is a bounded complex T of finitely generated projective modules with Hom(T, T\[i\]) = 0 in the derived category for every i ≠ 0. It must also generate every such bounded complex by shifts, cones and direct summands.
 
@@ -650,7 +650,7 @@
 
 **Remember:** The bidimension of a k-algebra B is its projective dimension as a B-bimodule, that is, as a module over Bᵉ = B ⊗ₖ Bᵒᵖ.
 
-*Rules out counterexamples. Confidence: medium.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 16N20. arXiv math.RA. Level 3: graduate.
+*Rules out counterexamples. Confidence: medium.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 16N20. arXiv math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The bidimension of a k-algebra B is the projective dimension of B as a B-bimodule, that is, as a module over Bᵉ = B ⊗ₖ Bᵒᵖ.
 
@@ -666,7 +666,7 @@
 
 **Remember:** The conjugation groupoid of a discrete group G has the elements of G as objects and an arrow a: g → h whenever aga⁻¹ = h.
 
-*True by definition.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 55P35. arXiv math.AT. Level 3: graduate.
+*True by definition.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 55P35. arXiv math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a discrete group G, the conjugation groupoid has the elements of G as objects and an arrow a: g → h whenever aga⁻¹ = h.
 
@@ -684,7 +684,7 @@
 
 **Remember:** For a k-algebra A and A-bimodule M, Hochschild homology HHₙ(A, M) is Torₙ of A and M over Aᵉ = A ⊗ₖ Aᵒᵖ, and HHₙ(A) means HHₙ(A, A).
 
-*True by definition. Confidence: medium.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 19D55, 16D90. arXiv math.KT, math.RA. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 19D55, 16D90. arXiv math.KT, math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For an algebra A over a field k and an A-bimodule M, the Hochschild homology HHₙ(A, M) is Torₙ of A and M over Aᵉ = A ⊗ₖ Aᵒᵖ. Here A-bimodules are the same as Aᵉ-modules, and HHₙ(A) means HHₙ(A, A).
 
@@ -702,7 +702,7 @@
 
 **Remember:** A Hochschild extension of a k-algebra R by an R-bimodule N is a k-linearly split algebra surjection E → R whose kernel N has zero products and E-action via R.
 
-*True by definition.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)). arXiv math.RA, math.KT. Level 3: graduate.
+*True by definition.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)). arXiv math.RA, math.KT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Hochschild extension of a k-algebra R by an R-bimodule N is an algebra surjection E → R with a k-linear splitting and kernel N. The kernel has zero products, and E acts on it through R by the given bimodule actions. Equivalent extensions are isomorphic by a map that is the identity on R and N.
 
@@ -720,7 +720,7 @@
 
 **Remember:** For a k-algebra A free over its commutative ring k, Hochschild homology HHₙ(A) is Torₙ of A and A over Aᵉ = A ⊗ₖ Aᵒᵖ.
 
-*True by definition.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 13D03. arXiv math.KT, math.AC. Level 3: graduate.
+*True by definition.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 13D03. arXiv math.KT, math.AC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a k-algebra A that is free as a module over its commutative base ring k, Hochschild homology is HHₙ(A) = Torₙᴬᵉ(A,A), where Aᵉ = A ⊗ₖ Aᵒᵖ.
 
@@ -736,7 +736,7 @@
 
 **Remember:** For commutative k-algebra A, HHₙ(A) is Torₙ(A, A) over A ⊗ₖ A, Kähler differentials Ω¹ = I/I² for multiplication kernel I, and Ωⁿ is its nth exterior power.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 13D03, 19D55. arXiv math.KT, math.AC. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 13D03, 19D55. arXiv math.KT, math.AC. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a commutative k-algebra A, the Hochschild homology HHₙ(A) is Torₙ of A with itself over A ⊗ₖ A. The module of Kähler differentials is Ω¹ = I/I², where I is the kernel of multiplication A ⊗ₖ A → A. The module Ωⁿ is the nth exterior power of Ω¹ over A.
 
@@ -756,7 +756,7 @@
 
 **Remember:** Separable means A is projective as a bimodule over itself.
 
-*True by definition.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 16H05. arXiv math.RA. Level 3: graduate.
+*True by definition.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 16H05. arXiv math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A k-algebra A over a field k is separable when A is projective as a module over Aᵉ = A ⊗ₖ Aᵒᵖ. Modules over Aᵉ are the same as A-bimodules, that is, modules with commuting left and right actions of A.
 
@@ -772,7 +772,7 @@
 
 **Remember:** Smooth means finitely presented, with maps lifting across every square-zero ideal.
 
-*Rules out counterexamples.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 13D03. arXiv math.KT, math.AC. Level 3: graduate.
+*Rules out counterexamples.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 13D03. arXiv math.KT, math.AC. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A commutative k-algebra A is smooth when it is finitely presented and every k-algebra map A → C/J lifts to C, for every commutative k-algebra C and square-zero ideal J.
 
@@ -790,7 +790,7 @@
 
 **Remember:** For bilinear maps f, g on a vector space, the Gerstenhaber bracket is \[f, g\] = f ∘ g + g ∘ f with (f ∘ g)(a, b, c) = f(g(a, b), c) − f(a, g(b, c)).
 
-*True by definition.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 16S80. arXiv math.RA, math.QA. Level 3: graduate.
+*True by definition.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 16S80. arXiv math.RA, math.QA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Gerstenhaber bracket of two bilinear maps f, g on a vector space A is \[f,g\] = f ∘ g + g ∘ f. Here (f ∘ g)(a,b,c) = f(g(a,b),c) − f(a,g(b,c)) (our own).
 
@@ -808,7 +808,7 @@
 
 **Remember:** The derived category D(A) of a dg algebra A comes from dg A-modules by inverting all quasi-isomorphisms, maps inducing cohomology isomorphisms.
 
-*Makes the theorem clean to state or prove.* MSC 16E45 (Differential graded algebras and applications (associative algebraic aspects)), 18G80. arXiv math.KT, math.RA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 16E45 (Differential graded algebras and applications (associative algebraic aspects)), 18G80. arXiv math.KT, math.RA. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The derived category D(A) of a dg algebra A is made from dg A-modules by making every quasi-isomorphism invertible. A quasi-isomorphism is a map that is an isomorphism on cohomology.
 
@@ -824,7 +824,7 @@
 
 **Remember:** A differential graded algebra is a graded algebra with degree-1 d satisfying d² = 0 and d(ab) = (da)b + (−1)ᵖ a(db) for a in Aᵖ, whose cohomology is cocycles modulo coboundaries.
 
-*True by definition.* MSC 16E45 (Differential graded algebras and applications (associative algebraic aspects)), 18G35, 55N45. arXiv math.KT, math.AT. Level 3: graduate.
+*True by definition.* MSC 16E45 (Differential graded algebras and applications (associative algebraic aspects)), 18G35, 55N45. arXiv math.KT, math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A graded algebra over a commutative ring k is a k-algebra A that is the direct sum of submodules Aⁿ, one for each integer n, with 1 in A⁰ and A<sup>p</sup> · A<sup>q</sup> ⊆ A<sup>p+q</sup>. A differential graded algebra is a graded algebra with k-linear maps d : Aⁿ → Aⁿ⁺¹ such that d² = 0 and d(ab) = (da)b + (−1)<sup>p</sup> a(db) for a in A<sup>p</sup>. The second rule is the graded Leibniz rule. Many books let d lower the degree instead. A cocycle is an element with da = 0, and a coboundary is an element of the form dc. The cohomology H(A) is the cocycles modulo the coboundaries, in each degree.
 
@@ -842,7 +842,7 @@
 
 **Remember:** A ring is von Neumann regular when every a has some x with axa = a, and x is a pseudo-inverse of a when both axa = a and xax = x.
 
-*Makes the theorem clean to state or prove.* MSC 16E50 (von Neumann regular rings and generalizations (associative algebraic aspects)), 08B05. arXiv math.AC, math.RA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 16E50 (von Neumann regular rings and generalizations (associative algebraic aspects)), 08B05. arXiv math.AC, math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A pseudo-inverse of a is an element x that is a regular inverse of a and has a as its own regular inverse: axa = a and xax = x. A ring is von Neumann regular when every a has some x with axa = a.
 
@@ -860,7 +860,7 @@
 
 **Remember:** A ring is von Neumann regular when each a has x with axa = a, and has weak global dimension 0 when every left module is flat, so tensoring with it preserves injections.
 
-*Makes the theorem clean to state or prove.* MSC 16E50 (von Neumann regular rings and generalizations (associative algebraic aspects)), 16E10. arXiv math.RA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 16E50 (von Neumann regular rings and generalizations (associative algebraic aspects)), 16E10. arXiv math.RA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A ring R is von Neumann regular when each a ∈ R has some x with axa = a. A module is flat when tensoring with it preserves injective maps. A ring has weak global dimension 0 when every left module is flat.
 
@@ -878,7 +878,7 @@
 
 **Remember:** An Auslander algebra is an Artin algebra Γ with global dimension ≤ 2 and dominant dimension ≥ 2, so its first two minimal injective resolution terms are projective.
 
-*Makes the theorem clean to state or prove.* MSC 16G10 (Representations of associative Artinian rings), 16E10, 16G60. arXiv math.RT. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 16G10 (Representations of associative Artinian rings), 16E10, 16G60. arXiv math.RT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An Artin algebra Γ is an Auslander algebra when its global dimension is at most 2 and its dominant dimension is at least 2. The second bound means the first two terms I, J of a minimal injective resolution 0 → Γ → I → J of Γ are projective.
 
@@ -898,7 +898,7 @@
 
 **Remember:** A quiver has finite representation type when it has finitely many finite-dimensional indecomposable representations up to isomorphism.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16G20 (Representations of quivers and partially ordered sets), 16G60. arXiv math.RT, math.RA. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16G20 (Representations of quivers and partially ordered sets), 16G60. arXiv math.RT, math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A quiver has finite representation type when it has only finitely many indecomposable finite-dimensional representations up to isomorphism. A representation puts a vector space at each vertex and a linear map on each arrow, and it is indecomposable if it is nonzero and not a direct sum of two nonzero ones.
 
@@ -917,7 +917,7 @@
 
 **Remember:** A ring is hereditary when every module has a projective resolution of length at most 1, or equivalently every submodule of a projective module is projective.
 
-*Makes the theorem clean to state or prove.* MSC 16G20 (Representations of quivers and partially ordered sets), 16E10. arXiv math.RT. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 16G20 (Representations of quivers and partially ordered sets), 16E10. arXiv math.RT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A ring is hereditary when every module has a projective resolution of length at most 1. Equivalently, every submodule of a projective module is projective.
 
@@ -933,7 +933,7 @@
 
 **Remember:** The path algebra KΓ of a directed graph Γ over a field K has directed paths and length-zero paths eᵢ as basis, multiplying by concatenation when they meet and 0 otherwise.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16G20 (Representations of quivers and partially ordered sets), 16E60. arXiv math.RT, math.RA. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16G20 (Representations of quivers and partially ordered sets), 16E60. arXiv math.RT, math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A quiver Γ is a directed graph. Over a field K, its path algebra KΓ has the directed paths of Γ as a basis, with one length-zero path eᵢ at each vertex. Paths multiply by joining end to start when they meet, and the product is zero otherwise.
 
@@ -951,7 +951,7 @@
 
 **Remember:** Stable Hom is Hom modulo maps factoring through a projective module, and costable Hom is Hom modulo maps factoring through an injective module.
 
-*Rules out counterexamples.* MSC 16G70 (Auslander-Reiten sequences (almost split sequences) and Auslander-Reiten quivers), 18G65. arXiv math.RT. Level 3: graduate.
+*Rules out counterexamples.* MSC 16G70 (Auslander-Reiten sequences (almost split sequences) and Auslander-Reiten quivers), 18G65. arXiv math.RT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Stable Hom is Hom modulo the maps that factor through a projective module, and costable Hom is Hom modulo the maps that factor through an injective module. Over an Artin algebra, finitely generated over a commutative Artinian ring, D is the duality over the base ring and τ is the Auslander–Reiten translate.
 
@@ -969,7 +969,7 @@
 
 **Remember:** A map f: E → M to an indecomposable module is right almost split if it lacks a right inverse yet factors every map to M without one, and right minimal if fg = f forces g invertible.
 
-*Rules out counterexamples.* MSC 16G70 (Auslander-Reiten sequences (almost split sequences) and Auslander-Reiten quivers). arXiv math.RT. Level 3: graduate.
+*Rules out counterexamples.* MSC 16G70 (Auslander-Reiten sequences (almost split sequences) and Auslander-Reiten quivers). arXiv math.RT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A map f: E → M to an indecomposable module is right almost split when f has no right inverse but every map to M without a right inverse factors through f. It is right minimal when every endomorphism g of E with fg = f is invertible.
 
@@ -989,7 +989,7 @@
 
 **Remember:** An algebra A over a commutative ring R is Azumaya when it is finitely generated projective of positive rank at every prime and a ⊗ b ↦ (x ↦ axb) gives A ⊗ᵣ Aᵒᵖ ≅ Endᵣ(A).
 
-*True by definition.* MSC 16H05 (Separable algebras (e.g., quaternion algebras, Azumaya algebras, etc.)). arXiv math.RA. Level 3: graduate.
+*True by definition.* MSC 16H05 (Separable algebras (e.g., quaternion algebras, Azumaya algebras, etc.)). arXiv math.RA. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** An algebra A over a commutative ring R is Azumaya when it is finitely generated projective of positive rank at every prime, and multiplication a ⊗ b ↦ (x ↦ axb) is an isomorphism A ⊗ᵣ Aᵒᵖ ≅ Endᵣ(A).
 
@@ -1005,7 +1005,7 @@
 
 **Remember:** An algebra A over a field is separable when it is projective as an A-bimodule, meaning every surjective bimodule map onto A has a bimodule section.
 
-*True by definition.* MSC 16H05 (Separable algebras (e.g., quaternion algebras, Azumaya algebras, etc.)), 16E40. arXiv math.RA. Level 3: graduate.
+*True by definition.* MSC 16H05 (Separable algebras (e.g., quaternion algebras, Azumaya algebras, etc.)), 16E40. arXiv math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An algebra A over a field is separable when it is projective as a bimodule over itself, that is, when every surjective bimodule map onto A has a bimodule section.
 
@@ -1023,7 +1023,7 @@
 
 **Remember:** A finite-dimensional k-algebra is separable when it is a product of matrix algebras over division algebras whose centers are separable over k with distinct-root minimal polynomials.
 
-*Rules out counterexamples.* MSC 16H05 (Separable algebras (e.g., quaternion algebras, Azumaya algebras, etc.)). arXiv math.RA. Level 3: graduate.
+*Rules out counterexamples.* MSC 16H05 (Separable algebras (e.g., quaternion algebras, Azumaya algebras, etc.)). arXiv math.RA. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A finite-dimensional algebra over k is separable when it is a product of matrix algebras over division algebras whose centers are separable extensions of k, meaning every minimal polynomial there has distinct roots.
 
@@ -1041,7 +1041,7 @@
 
 **Remember:** Central simple K-algebras are finite-dimensional with center K and no proper nonzero two-sided ideals, and Brauer-equivalent ones are matrix algebras over the same division algebra.
 
-*Makes the theorem clean to state or prove.* MSC 16K50 (Brauer groups (algebraic aspects)), 11R52. arXiv math.RA, math.NT. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 16K50 (Brauer groups (algebraic aspects)), 11R52. arXiv math.RA, math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A central simple algebra over a field K is a finite-dimensional algebra with center K and no proper nonzero two-sided ideals. Two such algebras are Brauer equivalent when they are matrix algebras over the same division algebra.
 
@@ -1059,7 +1059,7 @@
 
 **Remember:** A central simple k-algebra is finite-dimensional with center k and no proper nonzero two-sided ideals.
 
-*Rules out counterexamples.* MSC 16K50 (Brauer groups (algebraic aspects)). arXiv math.RA. Level 3: graduate.
+*Rules out counterexamples.* MSC 16K50 (Brauer groups (algebraic aspects)). arXiv math.RA. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A finite-dimensional algebra over a field k is central simple when its center is exactly k and it has no proper nonzero two-sided ideals.
 
@@ -1075,7 +1075,7 @@
 
 **Remember:** The index of a central simple k-algebra Mₙ(D) with D a division algebra is d satisfying d² = dimₖ D.
 
-*Makes the theorem clean to state or prove.* MSC 16K50 (Brauer groups (algebraic aspects)). arXiv math.RA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 16K50 (Brauer groups (algebraic aspects)). arXiv math.RA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The index of a central simple k-algebra A ≅ Mₙ(D), with D a division algebra, is the number d with d² = dimₖ D. It is the size of A with the matrix factor removed.
 
@@ -1091,7 +1091,7 @@
 
 **Remember:** The reduced norm of an element in a central simple k-algebra is its determinant after extending k to make the algebra a full matrix algebra.
 
-*True by definition.* MSC 16K50 (Brauer groups (algebraic aspects)). arXiv math.RA. Level 3: graduate.
+*True by definition.* MSC 16K50 (Brauer groups (algebraic aspects)). arXiv math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a central simple algebra A over k, the reduced norm of a is the determinant of the matrix of a after a field extension that makes A a full matrix algebra.
 
@@ -1109,7 +1109,7 @@
 
 **Remember:** Local means one maximal left ideal, not one maximal two-sided ideal.
 
-*Rules out counterexamples.* MSC 16L30 (Noncommutative local and semilocal rings, perfect rings), 16N20. arXiv math.RA. Level 3: graduate.
+*Rules out counterexamples.* MSC 16L30 (Noncommutative local and semilocal rings, perfect rings), 16N20. arXiv math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A unital ring is local when it has exactly one maximal left ideal, not merely one maximal two-sided ideal.
 
@@ -1125,7 +1125,7 @@
 
 **Remember:** A unital ring R with Jacobson radical J is semiperfect when R/J is semisimple Artinian and every idempotent of R/J lifts to R.
 
-*Rules out counterexamples.* MSC 16L30 (Noncommutative local and semilocal rings, perfect rings), 16D40. arXiv math.RA. Level 3: graduate.
+*Rules out counterexamples.* MSC 16L30 (Noncommutative local and semilocal rings, perfect rings), 16D40. arXiv math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A unital ring R with Jacobson radical J is semiperfect when R/J is semisimple Artinian and every idempotent of R/J lifts to an idempotent of R.
 
@@ -1143,7 +1143,7 @@
 
 **Remember:** A finite-dimensional algebra is self-injective when injective as a module over itself, and its stable category mods out projective-factoring maps on finite-dimensional modules.
 
-*Rules out counterexamples.* MSC 16L60 (Quasi-Frobenius rings). arXiv math.RT, math.RA. Level 3: graduate.
+*Rules out counterexamples.* MSC 16L60 (Quasi-Frobenius rings). arXiv math.RT, math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A finite-dimensional algebra is self-injective when it is injective as a module over itself. Its stable module category has the finite-dimensional modules as objects and identifies two maps whose difference factors through a projective module.
 
@@ -1161,7 +1161,7 @@
 
 **Remember:** A Frobenius algebra A with multiplication m and bimodule coproduct Δ is special when m ∘ Δ = λ id for a nonzero scalar λ, and separable when m has an A-bimodule section.
 
-*True by definition.* MSC 16L60 (Quasi-Frobenius rings), 16D20. arXiv math.RA, math.QA. Level 3: graduate.
+*True by definition.* MSC 16L60 (Quasi-Frobenius rings), 16D20. arXiv math.RA, math.QA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let A be a Frobenius algebra over a field, with multiplication m and bimodule coproduct Δ. It is special if m ∘ Δ = λ id for some nonzero scalar λ. It is separable if m has an A-bimodule section.
 
@@ -1177,7 +1177,7 @@
 
 **Remember:** The Jacobson radical of a unital ring is the elements acting as zero on every simple left module, a nonzero module with no proper nonzero submodule.
 
-*True by definition.* MSC 16N20 (Jacobson radical, quasimultiplication). arXiv math.RA. Level 3: graduate.
+*True by definition.* MSC 16N20 (Jacobson radical, quasimultiplication). arXiv math.RA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Jacobson radical of a unital ring is the set of elements that act as zero on every simple left module, a nonzero module with no proper nonzero submodule.
 
@@ -1193,7 +1193,7 @@
 
 **Remember:** A nonzero unital ring R is prime when for any nonzero a and b, some r ∈ R satisfies arb ≠ 0.
 
-*Makes the theorem clean to state or prove.* MSC 16N60 (Prime and semiprime associative rings), 16D60. arXiv math.RA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 16N60 (Prime and semiprime associative rings), 16D60. arXiv math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A nonzero unital ring R is prime when, for any nonzero a and b, some r ∈ R gives arb ≠ 0.
 
@@ -1209,7 +1209,7 @@
 
 **Remember:** A unital ring is right Artinian when descending chains of right ideals stabilize, and right Noetherian when ascending chains do.
 
-*Rules out counterexamples.* MSC 16P20 (Artinian rings and modules (associative rings and algebras)), 16P40. arXiv math.RA. Level 3: graduate.
+*Rules out counterexamples.* MSC 16P20 (Artinian rings and modules (associative rings and algebras)), 16P40. arXiv math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A ring with identity is right Artinian when every descending chain of right ideals stabilizes, and right Noetherian when every ascending chain does.
 
@@ -1228,7 +1228,7 @@
 
 **Remember:** Semiprime means no nonzero square-zero ideal, and right Goldie means no infinite direct sum of nonzero right ideals plus ascending chain condition on right annihilators {r : Sr = 0}.
 
-*Rules out counterexamples.* MSC 16P60 (Chain conditions on annihilators and summands: Goldie-type conditions), 16N60. arXiv math.RA. Level 3: graduate.
+*Rules out counterexamples.* MSC 16P60 (Chain conditions on annihilators and summands: Goldie-type conditions), 16N60. arXiv math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A ring is semiprime when it has no nonzero ideal of square zero. It is right Goldie when it has no infinite direct sum of nonzero right ideals and its right annihilators {r : Sr = 0} satisfy the ascending chain condition.
 
@@ -1248,7 +1248,7 @@
 
 **Remember:** The symmetric algebra on a module M uniquely extends linear maps from M to commutative algebras as algebra maps, and the tensor algebra does the same for associative algebras.
 
-*True by definition. Confidence: medium.* MSC 16S10 (Associative rings determined by universal properties (free algebras, coproducts, adjunction of inverses, etc.)), 15A72. arXiv math.RA, math.AC. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 16S10 (Associative rings determined by universal properties (free algebras, coproducts, adjunction of inverses, etc.)), 15A72. arXiv math.RA, math.AC. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The symmetric algebra of a module M is the free commutative algebra on M: every linear map from M into a commutative algebra extends uniquely to an algebra map. The tensor algebra is the free associative algebra on M in the same sense.
 
@@ -1264,7 +1264,7 @@
 
 **Remember:** The tensor algebra T(M) of a module M is the free associative algebra on M, extending every linear map from M into an algebra uniquely to an algebra map.
 
-*True by definition.* MSC 16S10 (Associative rings determined by universal properties (free algebras, coproducts, adjunction of inverses, etc.)), 13B30. arXiv math.RA, math.AC. Level 3: graduate.
+*True by definition.* MSC 16S10 (Associative rings determined by universal properties (free algebras, coproducts, adjunction of inverses, etc.)), 13B30. arXiv math.RA, math.AC. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The tensor algebra T(M) of a module M is the free associative algebra on M: every linear map from M into an algebra extends uniquely to an algebra map.
 
@@ -1282,7 +1282,7 @@
 
 **Remember:** The free unital ring on X uniquely extends maps from X into unital rings as unital ring maps, while the monoid ring ℤ\[M\] takes finite integer combinations in M with extended M-product.
 
-*True by definition.* MSC 16S10 (Associative rings determined by universal properties (free algebras, coproducts, adjunction of inverses, etc.)), 20M25. arXiv math.RA. Level 3: graduate.
+*True by definition.* MSC 16S10 (Associative rings determined by universal properties (free algebras, coproducts, adjunction of inverses, etc.)), 20M25. arXiv math.RA. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The free unital ring on a set X is a ring with a map from X such that every function from X into a unital ring extends uniquely to a unital ring map. The monoid ring ℤ\[M\] has finite integer combinations of elements of a monoid M, multiplied by extending the product of M.
 
@@ -1298,7 +1298,7 @@
 
 **Remember:** The group algebra R\[G\] extends any group map from G to the units of a unital associative R-algebra B uniquely to an algebra map R\[G\] → B.
 
-*True by definition.* MSC 16S34 (Group rings), 16S10. arXiv math.RA, math.GR. Level 3: graduate.
+*True by definition.* MSC 16S34 (Group rings), 16S10. arXiv math.RA, math.GR. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The group algebra R\[G\] makes the elements of G into units freely: every group map from G to the units of a unital associative R-algebra B extends uniquely to an algebra map R\[G\] → B.
 
@@ -1314,7 +1314,7 @@
 
 **Remember:** A finite-dimensional k-algebra A is Frobenius when isomorphic as a right A-module to Homₖ(A, k) with action (f·a)(b) = f(ab).
 
-*True by definition.* MSC 16S34 (Group rings), 16D50, 16L60. arXiv math.RT, math.RA. Level 3: graduate.
+*True by definition.* MSC 16S34 (Group rings), 16D50, 16L60. arXiv math.RT, math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A finite-dimensional algebra A over a field k is Frobenius when A is isomorphic, as a right A-module, to its dual Homₖ(A, k). The action on the dual is (f·a)(b) = f(ab).
 
@@ -1330,7 +1330,7 @@
 
 **Remember:** A group G has unique products when for any finite nonempty subsets A and B, some element of AB is uniquely a product ab with a ∈ A and b ∈ B.
 
-*True by definition.* MSC 16S34 (Group rings), 20C07, 20F60. arXiv math.RA, math.GR. Level 3: graduate.
+*True by definition.* MSC 16S34 (Group rings), 20C07, 20F60. arXiv math.RA, math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A group G has unique products when, for any two finite nonempty subsets A and B of G, some element of the product set AB can be written as ab with a in A and b in B in only one way.
 
@@ -1348,7 +1348,7 @@
 
 **Remember:** A graded k-algebra A = k ⊕ A₁ ⊕ A₂ ⊕ ⋯ is Koszul when k admits a free resolution whose n-th term is generated in degree n.
 
-*True by definition.* MSC 16S37 (Quadratic and Koszul algebras). arXiv math.RA, math.RT. Level 3: graduate.
+*True by definition.* MSC 16S37 (Quadratic and Koszul algebras). arXiv math.RA, math.RT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A graded algebra A = k ⊕ A₁ ⊕ A₂ ⊕ ⋯ over a field k is Koszul when k has a linear free resolution, one whose n-th term is generated in degree n.
 
@@ -1366,7 +1366,7 @@
 
 **Remember:** A rng need not have an identity, and its Dorroh extension is ℤ × R with componentwise addition and product (n₁, r₁)(n₂, r₂) = (n₁n₂, n₁r₂ + n₂r₁ + r₁r₂).
 
-*True by definition.* MSC 16S70 (Extensions of associative rings by ideals), 16D25. arXiv math.RA. Level 3: graduate.
+*True by definition.* MSC 16S70 (Extensions of associative rings by ideals), 16D25. arXiv math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A rng is a ring that need not have an identity. The Dorroh extension of a rng R is ℤ × R with componentwise addition and product (n₁, r₁)(n₂, r₂) = (n₁n₂, n₁r₂ + n₂r₁ + r₁r₂).
 
@@ -1384,7 +1384,7 @@
 
 **Remember:** The Gerstenhaber bracket of bilinear maps f, g on a vector space A is \[f, g\] = f∘g + g∘f with (f∘g)(a,b,c) = f(g(a,b),c) − f(a,g(b,c)).
 
-*Makes the theorem clean to state or prove.* MSC 16S80 (Deformations of associative rings), 16E40, 53D55. arXiv math.QA, math.RA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 16S80 (Deformations of associative rings), 16E40, 53D55. arXiv math.QA, math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Gerstenhaber bracket of bilinear maps f, g on a vector space A is \[f, g\] = f∘g + g∘f. Here (f∘g)(a,b,c) = f(g(a,b),c) − f(a,g(b,c)).
 
@@ -1402,7 +1402,7 @@
 
 **Remember:** A multiplicative subset S of a ring R is left Ore when for r ∈ R and s ∈ S some t ∈ S, u ∈ R give tr = us, and ns = ms with s ∈ S gives tn = tm for some t ∈ S.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16S85 (Associative rings of fractions and localizations). arXiv math.RA. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16S85 (Associative rings of fractions and localizations). arXiv math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A multiplicative subset S of a ring R is left Ore when a right fraction can be rewritten as a left one, and cancellation can be moved to the left. Precisely, for r ∈ R and s ∈ S some t ∈ S and u ∈ R give tr = us, and if ns = ms with s ∈ S then tn = tm for some t ∈ S.
 
@@ -1420,7 +1420,7 @@
 
 **Remember:** A torsion class of finite-dimensional modules over a finite-dimensional algebra contains zero, is closed under quotients, and contains any module with submodule and quotient in it.
 
-*True by definition.* MSC 16S90 (Torsion theories; radicals on module categories (associative algebraic aspects)). arXiv math.RT, math.RA. Level 3: graduate.
+*True by definition.* MSC 16S90 (Torsion theories; radicals on module categories (associative algebraic aspects)). arXiv math.RT, math.RA. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A torsion class of finite-dimensional modules over a finite-dimensional algebra is a class that contains zero and is closed under quotients and extensions. Closed under extensions means a module is in the class when a submodule and the quotient by it are.
 
@@ -1436,7 +1436,7 @@
 
 **Remember:** An antipode of a bialgebra is a two-sided inverse of id under convolution f ⋆ g = m ∘ (f ⊗ g) ∘ Δ, with unit given by counit followed by algebra unit.
 
-*True by definition.* MSC 16T05 (Hopf algebras and their applications), 57T05. arXiv math.QA, math.AT. Level 3: graduate.
+*True by definition.* MSC 16T05 (Hopf algebras and their applications), 57T05. arXiv math.QA, math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An antipode of a bialgebra is a two-sided inverse of the identity map under convolution f ⋆ g = m ∘ (f ⊗ g) ∘ Δ. The unit of convolution is u, the counit followed by the algebra unit.
 
@@ -1452,7 +1452,7 @@
 
 **Remember:** For maps from coalgebra H to algebra K, convolution f ⋆ g = mₖ ∘ (f ⊗ g) ∘ Δₕ has unit counit-then-unit, and an antipode is a two-sided convolution inverse of id on a bialgebra.
 
-*True by definition.* MSC 16T05 (Hopf algebras and their applications). arXiv math.QA. Level 3: graduate.
+*True by definition.* MSC 16T05 (Hopf algebras and their applications). arXiv math.QA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For maps f, g from a coalgebra H to an algebra K, convolution is f ⋆ g = mₖ ∘ (f ⊗ g) ∘ Δₕ, with unit u given by the counit of H followed by the unit of K. An antipode is a two-sided convolution inverse of the identity on a bialgebra.
 
@@ -1468,7 +1468,7 @@
 
 **Remember:** A quasitriangular structure on a Hopf algebra H is a braiding on its left-module category: natural isomorphisms V ⊗ W → W ⊗ V satisfying both hexagon identities.
 
-*True by definition.* MSC 16T05 (Hopf algebras and their applications), 18M15. arXiv math.QA, math.CT. Level 3: graduate.
+*True by definition.* MSC 16T05 (Hopf algebras and their applications), 18M15. arXiv math.QA, math.CT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** In the module formulation, a quasitriangular structure on a Hopf algebra H is a braiding on its category of left modules. A braiding is a natural family of isomorphisms V ⊗ W → W ⊗ V satisfying both hexagon identities.
 
@@ -1486,7 +1486,7 @@
 
 **Remember:** For bialgebra endomorphisms with f ⋆ g = m ∘ (f ⊗ g) ∘ Δ and unit u as counit then algebra unit, an antipode S satisfies S ⋆ id = id ⋆ S = u.
 
-*True by definition.* MSC 16T05 (Hopf algebras and their applications). arXiv math.QA. Level 3: graduate.
+*True by definition.* MSC 16T05 (Hopf algebras and their applications). arXiv math.QA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For linear endomorphisms of a bialgebra with product m and coproduct Δ, define f ⋆ g = m ∘ (f ⊗ g) ∘ Δ. The convolution unit u is the counit followed by the algebra unit. An antipode S satisfies S ⋆ id = id ⋆ S = u.
 
@@ -1502,7 +1502,7 @@
 
 **Remember:** A Hopf ideal of a Hopf algebra H is a two-sided ideal I satisfying ε(I) = 0, S(I) ⊆ I, and Δ(I) ⊆ I ⊗ H + H ⊗ I.
 
-*Rules out counterexamples.* MSC 16T05 (Hopf algebras and their applications). arXiv math.RA. Level 3: graduate.
+*Rules out counterexamples.* MSC 16T05 (Hopf algebras and their applications). arXiv math.RA. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A Hopf ideal of a Hopf algebra H, with counit ε, antipode S and coproduct Δ, is a two-sided ideal I that these maps respect. That is, ε(I) = 0, S(I) ⊆ I, and Δ(I) ⊆ I ⊗ H + H ⊗ I.
 
@@ -1518,7 +1518,7 @@
 
 **Remember:** For Hopf algebra H coacting on E by algebra map ρ: E → E ⊗ H with coinvariants U where ρ(x) = x ⊗ 1, U ⊂ E is H-Galois when x ⊗ y ↦ (x ⊗ 1)ρ(y) is a bijection E ⊗ᵤ E → E ⊗ H.
 
-*True by definition.* MSC 16T05 (Hopf algebras and their applications), 58B32, 14L30. arXiv math.QA, math.AG. Level 3: graduate.
+*True by definition.* MSC 16T05 (Hopf algebras and their applications), 58B32, 14L30. arXiv math.QA, math.AG. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let a Hopf algebra H coact on an algebra E by an algebra map ρ: E → E ⊗ H. Let U be the subalgebra of coinvariants, the elements x with ρ(x) = x ⊗ 1. The extension U ⊂ E is H-Galois when the map E ⊗ᵤ E → E ⊗ H, x ⊗ y ↦ (x ⊗ 1)ρ(y), is bijective.
 
@@ -1538,7 +1538,7 @@
 
 **Remember:** A Hopf subalgebra K of H is normal when for h ∈ H with Δ(h) = ∑ a ⊗ b and x ∈ K, both adjoint actions ∑ a x S(b) and ∑ S(a) x b stay in K.
 
-*Rules out counterexamples.* MSC 16T05 (Hopf algebras and their applications). arXiv math.RA. Level 3: graduate.
+*Rules out counterexamples.* MSC 16T05 (Hopf algebras and their applications). arXiv math.RA. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A Hopf subalgebra K of H is normal when both adjoint actions, the Hopf version of conjugation, preserve it. That is, for h ∈ H with coproduct Δ(h) = ∑ a ⊗ b and x ∈ K, both ∑ a x S(b) and ∑ S(a) x b lie in K. Here S is the antipode of H.
 
@@ -1554,7 +1554,7 @@
 
 **Remember:** For finite-dimensional Hopf algebra H, the Drinfeld double D(H) is H\* ⊗ H with H and H\* acting mutually, whose modules are Yetter–Drinfeld H-modules with a compatible H-coaction.
 
-*True by definition.* MSC 16T05 (Hopf algebras and their applications), 18M15. arXiv math.QA, math.RT. Level 3: graduate.
+*True by definition.* MSC 16T05 (Hopf algebras and their applications), 18M15. arXiv math.QA, math.RT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let H be a finite-dimensional Hopf algebra. Its Drinfeld double D(H) is H\* ⊗ H with a product in which H and H\* act on each other. A D(H)-module is an H-module with a compatible H-coaction, called a Yetter–Drinfeld module.
 
@@ -1572,7 +1572,7 @@
 
 **Remember:** A Hopf algebra is a bialgebra with an antipode S inverting id on both sides under convolution f ⋆ g = m ∘ (f ⊗ g) ∘ Δ, whose unit is counit followed by unit.
 
-*Makes the theorem clean to state or prove.* MSC 16T05 (Hopf algebras and their applications), 18M05. arXiv math.QA, math.RA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 16T05 (Hopf algebras and their applications), 18M05. arXiv math.QA, math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Hopf algebra H is a bialgebra with an antipode S. The antipode is a two-sided inverse of the identity map under convolution f ⋆ g = m ∘ (f ⊗ g) ∘ Δ. The unit of convolution is the counit followed by the unit.
 
@@ -1590,7 +1590,7 @@
 
 **Remember:** A quasitriangular Hopf algebra has an invertible tensor R whose action followed by the flip braids module tensor products, and is triangular when its factor-swap R₂₁ equals R⁻¹.
 
-*Rules out counterexamples.* MSC 16T05 (Hopf algebras and their applications). arXiv math.RA. Level 3: graduate.
+*Rules out counterexamples.* MSC 16T05 (Hopf algebras and their applications). arXiv math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A quasitriangular Hopf algebra has an invertible tensor R whose action, followed by the flip, braids tensor products of modules. It is triangular when R₂₁ = R⁻¹, where R₂₁ is R with its two factors exchanged.
 
@@ -1606,7 +1606,7 @@
 
 **Remember:** A Hopf algebra is a vector space with associative unital m and η, coassociative counital algebra maps Δ and ε, and antipode S with m(S ⊗ id)Δ = ηε = m(id ⊗ S)Δ.
 
-*True by definition.* MSC 16T05 (Hopf algebras and their applications). arXiv math.QA. Level 3: graduate.
+*True by definition.* MSC 16T05 (Hopf algebras and their applications). arXiv math.QA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Hopf algebra is a vector space with multiplication m, unit η, coproduct Δ, counit ε and antipode S, whose axioms are all equations between composites of these maps. They say m is associative and unital, Δ is coassociative and counital, Δ and ε are algebra maps, and m(S ⊗ id)Δ = ηε = m(id ⊗ S)Δ.
 
@@ -1622,7 +1622,7 @@
 
 **Remember:** The finite dual A° of an algebra A is the union of (A/I)\* over all two-sided ideals I of finite codimension.
 
-*True by definition.* MSC 16T15 (Coalgebras and comodules; corings), 16T05. arXiv math.QA. Level 3: graduate.
+*True by definition.* MSC 16T15 (Coalgebras and comodules; corings), 16T05. arXiv math.QA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The finite dual A° of an algebra A over a field is the union of the duals (A/I)\* over all two-sided ideals I of finite codimension. These are the functionals that vanish on some such ideal.
 
@@ -1638,7 +1638,7 @@
 
 **Remember:** An R-matrix is an invertible map R on V ⊗ V satisfying R<sub>12</sub>R<sub>13</sub>R<sub>23</sub> = R<sub>23</sub>R<sub>13</sub>R<sub>12</sub>, so PR obeys the braid relation.
 
-*True by definition.* MSC 16T25 (Yang-Baxter equations), 20F36, 17B37. arXiv math.QA, math.RT. Level 3: graduate.
+*True by definition.* MSC 16T25 (Yang-Baxter equations), 20F36, 17B37. arXiv math.QA, math.RT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let P be the usual swap on V ⊗ V, which sends v ⊗ w to w ⊗ v. An R-matrix is an invertible map R of V ⊗ V that satisfies the Yang–Baxter equation R<sub>12</sub>R<sub>13</sub>R<sub>23</sub> = R<sub>23</sub>R<sub>13</sub>R<sub>12</sub> on V ⊗ V ⊗ V, where R<sub>ij</sub> acts on factors i and j, and its braiding Ř = PR is the swap modified by R. For Ř the equation reads (Ř ⊗ 1)(1 ⊗ Ř)(Ř ⊗ 1) = (1 ⊗ Ř)(Ř ⊗ 1)(1 ⊗ Ř), which says that the two ways of exchanging three factors agree.
 
@@ -1656,7 +1656,7 @@
 
 **Remember:** A group grading splitting a ring into additive pieces R<sub>g</sub> is strong when R<sub>g</sub> R<sub>h</sub> = R<sub>gh</sub> for all g and h.
 
-*Rules out counterexamples.* MSC 16W50 (Graded rings and modules (associative rings and algebras)). arXiv math.RA. Level 3: graduate.
+*Rules out counterexamples.* MSC 16W50 (Graded rings and modules (associative rings and algebras)). arXiv math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A group grading splits a ring into additive pieces R<sub>g</sub> with R<sub>g</sub> R<sub>h</sub> ⊆ R<sub>gh</sub>. It is strong when R<sub>g</sub> R<sub>h</sub> equals R<sub>gh</sub>, meaning finite sums of such products fill the piece.
 
@@ -1674,7 +1674,7 @@
 
 **Remember:** The ring completion of a semiring S is a ring C with a semiring map S → C through which every semiring map from S to a ring factors uniquely.
 
-*True by definition. Confidence: medium.* MSC 16Y60 (Semirings), 18A30. arXiv math.RA, math.CT. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 16Y60 (Semirings), 18A30. arXiv math.RA, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The ring completion of a semiring S adds negatives freely: it is a ring C with a semiring map S → C through which every semiring map from S to a ring factors uniquely.
 
@@ -1690,7 +1690,7 @@
 
 **Remember:** A possibly nonunital ring R is t-unital when R ⊗<sub>R</sub> R → R is an isomorphism, and a module P is t-unital when R ⊗<sub>R</sub> P → P is, or c-unital when P → Hom<sub>R</sub>(R, P) is.
 
-*Makes the theorem clean to state or prove.* MSC 16D10 (General module theory in associative algebras), 16D90. arXiv math.RA, math.CT. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 16D10 (General module theory in associative algebras), 16D90. arXiv math.RA, math.CT. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** A possibly nonunital ring R is t-unital when multiplication R ⊗ᵣ R → R is an isomorphism. A left module P is t-unital when the action R ⊗ᵣ P → P is an isomorphism, and c-unital when p ↦ (r ↦ rp) is an isomorphism P → Homᵣ(R, P).
 
@@ -1708,7 +1708,7 @@
 
 **Remember:** The defect w(F) of an additive functor F from left Λ-modules to abelian groups is the Λ-module of natural transformations from F to the forgetful functor Hom(Λ, −).
 
-*True by definition.* MSC 16D90 (Module categories in associative algebras), 18A25. arXiv math.RT, math.CT. Level 4: research.
+*True by definition.* MSC 16D90 (Module categories in associative algebras), 18A25. arXiv math.RT, math.CT. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** The defect w(F) of an additive functor F from left Λ-modules to abelian groups is the set of natural transformations from F to the forgetful functor. Since the forgetful functor is Hom(Λ, −), the action of Λ on itself makes w(F) a Λ-module.
 
@@ -1726,7 +1726,7 @@
 
 **Remember:** Dominant dimension of Γ counts leading projective terms in its minimal injective resolution, and a generator-cogenerator has every indecomposable projective and injective.
 
-*Makes the theorem clean to state or prove.* MSC 16E10 (Homological dimension in associative algebras), 16G10, 16D90. arXiv math.RT, math.RA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 16E10 (Homological dimension in associative algebras), 16G10, 16D90. arXiv math.RT, math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The dominant dimension of a finite-dimensional algebra Γ counts how many leading terms of the minimal injective resolution of Γ are also projective. A generator-cogenerator is a module that has every indecomposable projective and every indecomposable injective as a direct summand.
 
@@ -1742,7 +1742,7 @@
 
 **Remember:** Reflexive homology is the derived C₂-coinvariants of a reflexive module's Hochschild chain complex under its signed reflection action.
 
-*True by definition.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 19D55. arXiv math.AT. Level 4: research.
+*True by definition.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 19D55. arXiv math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Let C be the Hochschild chain complex of a reflexive module, with its signed reflection action by the two-element group C₂. Reflexive homology is the derived coinvariants of C. Concretely, it is the homology of P ⊗ C over k\[C₂\], where P is a projective resolution of the trivial module k.
 
@@ -1760,7 +1760,7 @@
 
 **Remember:** A homologically smooth algebra A is d-Calabi–Yau when its derived bimodule dual RHom(A, A ⊗ Aᵒᵖ) is isomorphic to A shifted by −d.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 16E65. arXiv math.RA, math.RT. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 16E65. arXiv math.RA, math.RT. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An algebra A is homologically smooth when, as an A-bimodule, it has a finite resolution by finitely generated projective bimodules. Such an A is Calabi–Yau of dimension d when its derived bimodule dual, RHom from A to A ⊗ Aᵒᵖ, is isomorphic to A shifted by −d.
 
@@ -1778,7 +1778,7 @@
 
 **Remember:** Factorization homology of a dg algebra A on an oriented 1-manifold M is the homotopy colimit assigning A to disjoint intervals and multiplying in orientation order when merged.
 
-*Makes the theorem clean to state or prove.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 81T45. arXiv math-ph. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 81T45. arXiv math-ph. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Factorization homology of a differential graded algebra A on an oriented one-manifold M places one tensor factor A on each interval of a finite disjoint union of intervals in M. When intervals merge, their factors multiply in the order the orientation gives, with units for empty products, and one takes the homotopy colimit. On the circle this order is cyclic, so the last factor also meets the first.
 
@@ -1796,7 +1796,7 @@
 
 **Remember:** For an n-Calabi–Yau algebra A, Δ on Hochschild cohomology is Connes' operator B on Hochschild homology carried across Van den Bergh duality HH<sub>i</sub>(A) ≅ HH<sup>n−i</sup>(A).
 
-*True by definition. Confidence: medium.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 17B63. arXiv math.KT, math.QA. Level 4: research.
+*True by definition. Confidence: medium.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 17B63. arXiv math.KT, math.QA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a Calabi–Yau algebra A of dimension n, in Ginzburg's sense, Van den Bergh duality gives isomorphisms HHᵢ(A) ≅ HHⁿ⁻ⁱ(A) between Hochschild homology and cohomology. Define Δ on Hochschild cohomology as Connes' operator B on Hochschild homology carried across these isomorphisms.
 
@@ -1814,7 +1814,7 @@
 
 **Remember:** Negative dihedral homology of an involutive dg algebra A is the homology of O(2)-homotopy fixed points of its Hochschild chains under rotation and factor-reversing involution.
 
-*Makes the theorem clean to state or prove.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 55P35. arXiv math.AT. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 55P35. arXiv math.AT. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Negative dihedral homology of an involutive dg algebra A is the homology of the homotopy fixed points of its Hochschild chains under the orthogonal group O(2), the full symmetry group of the circle. Rotations act through the cyclic structure, and the reflection reverses the order of factors and applies the involution.
 
@@ -1832,7 +1832,7 @@
 
 **Remember:** Hochschild cohomology of A is the graded ring of shifted self-maps of A in the derived category of A-bimodules, where A is the derived tensor unit.
 
-*True by definition.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)). arXiv math.KT, math.RA. Level 4: research.
+*True by definition.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)). arXiv math.KT, math.RA. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Hochschild cohomology of A is the graded ring of shifted self-maps of A in the derived category of A-bimodules. Here A is the unit for the derived tensor product over A.
 
@@ -1850,7 +1850,7 @@
 
 **Remember:** Hochschild cochains of A identify with coderivations of the tensor coalgebra of A\[1\], and their Gerstenhaber bracket is the graded commutator of those coderivations.
 
-*True by definition.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 17B55. arXiv math.KT, math.QA. Level 4: research.
+*True by definition.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 17B55. arXiv math.KT, math.QA. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Hochschild cochain of A is the same as a coderivation of the tensor coalgebra of A\[1\], the unique one whose length-one part is the cochain. A coderivation is a map D with ΔD = (D ⊗ id + id ⊗ D)Δ, where Δ cuts each word in all ways, with graded signs. The Gerstenhaber bracket is the graded commutator of coderivations (our own).
 
@@ -1868,7 +1868,7 @@
 
 **Remember:** The Hochschild cochain complex of A is the derived endomorphism complex of the unit A-bimodule A, and an E₂-algebra is an algebra over the little 2-disks operad.
 
-*True by definition. Confidence: medium.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 18N70, 55P48. arXiv math.AT, math.QA. Level 4: research.
+*True by definition. Confidence: medium.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 18N70, 55P48. arXiv math.AT, math.QA. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The Hochschild cochain complex of an associative algebra A is the derived endomorphism complex of A as an A-bimodule. In the monoidal category of A-bimodules under ⊗<sub>A</sub>, the bimodule A is the unit object. An E₂-algebra is an algebra over the little 2-disks operad.
 
@@ -1886,7 +1886,7 @@
 
 **Remember:** Hochschild cohomology HH<sup>n</sup>(A, A) is the group of maps A → A\[n\] in the derived category of A-bimodules, with composition as product.
 
-*True by definition. Confidence: medium.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 16E35, 18G80. arXiv math.RA, math.KT. Level 4: research.
+*True by definition. Confidence: medium.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 16E35, 18G80. arXiv math.RA, math.KT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Hochschild cohomology HHⁿ(A, A) is the group of maps from A to A\[n\] in the derived category of A-bimodules, with composition as product.
 
@@ -1904,7 +1904,7 @@
 
 **Remember:** An algebra A is quasi-free when the kernel Ω¹A of its multiplication map A ⊗ A → A is a projective A-bimodule.
 
-*True by definition. Confidence: medium.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 19D55. arXiv math.KT, math.RA. Level 4: research.
+*True by definition. Confidence: medium.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 19D55. arXiv math.KT, math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An algebra A is quasi-free if the bimodule Ω¹A, the kernel of multiplication A ⊗ A → A, is projective.
 
@@ -1923,7 +1923,7 @@
 
 **Remember:** An algebra A perfect over Aᵉ = A ⊗ Aᵒᵖ is d-Calabi–Yau when a bimodule quasi-isomorphism A → A!\[d\] to its shifted dual A! = RHom(A, Aᵉ) is homotopic to its own shifted dual.
 
-*True by definition.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 16E65. arXiv math.RA, math.KT. Level 4: research.
+*True by definition.* MSC 16E40 ((Co)homology of rings and associative algebras (e.g., Hochschild, cyclic, dihedral, etc.)), 16E65. arXiv math.RA, math.KT. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An algebra A is homologically smooth when it is perfect over Aᵉ = A ⊗ Aᵒᵖ, that is, quasi-isomorphic to a bounded complex of finitely generated projective bimodules. Its bimodule dual is A! = RHom over Aᵉ from A to Aᵉ. Such an A is Calabi–Yau of dimension d when there is a bimodule quasi-isomorphism A → A!\[d\] homotopic to its own shifted dual.
 
@@ -1941,7 +1941,7 @@
 
 **Remember:** An A∞-morphism consists of maps f<sub>n</sub>: A<sup>⊗n</sup> → B forming a dg coalgebra map on tensor coalgebras of A\[1\] and B\[1\], and is a quasi-isomorphism if f<sub>1</sub> induces a cohomology isomorphism.
 
-*Rules out counterexamples.* MSC 16E45 (Differential graded algebras and applications (associative algebraic aspects)). arXiv math.KT, math.AT. Level 4: research.
+*Rules out counterexamples.* MSC 16E45 (Differential graded algebras and applications (associative algebraic aspects)). arXiv math.KT, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** An A∞-morphism from A to B is a sequence of maps fₙ from n-fold tensors of A to B, for n ≥ 1. Together they form one coalgebra map between the tensor coalgebras of A\[1\] and B\[1\] that commutes with the A∞ differentials. It is a quasi-isomorphism when f₁ induces an isomorphism on cohomology.
 
@@ -1959,7 +1959,7 @@
 
 **Remember:** An A∞-algebra is a complex with operations m<sub>n</sub> of degree 2 − n where m<sub>1</sub> is the differential, m<sub>2</sub> is associative up to coherent homotopy, and minimal means m<sub>1</sub> = 0.
 
-*Makes the theorem clean to state or prove.* MSC 16E45 (Differential graded algebras and applications (associative algebraic aspects)), 55P62. arXiv math.KT, math.AT. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 16E45 (Differential graded algebras and applications (associative algebraic aspects)), 55P62. arXiv math.KT, math.AT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** An A∞-algebra is a complex with operations mₙ of degree 2 − n for n ≥ 1, where m₁ is the differential and m₂ is a product. The higher mₙ record how associativity of m₂ holds up to coherent homotopy. It is minimal when m₁ = 0.
 
@@ -1977,7 +1977,7 @@
 
 **Remember:** An A∞-morphism A → A′ is a degree-zero dg coalgebra map between the bar tensor coalgebras of A\[1\] and A′\[1\] with A∞ coderivations, with f<sub>1</sub> its length-one part.
 
-*True by definition.* MSC 16E45 (Differential graded algebras and applications (associative algebraic aspects)), 18N40. arXiv math.KT, math.RA. Level 4: research.
+*True by definition.* MSC 16E45 (Differential graded algebras and applications (associative algebraic aspects)), 18N40. arXiv math.KT, math.RA. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An A∞-morphism from A to A′ is a degree-zero map of differential graded coalgebras between their bar constructions, the tensor coalgebras of A\[1\] and A′\[1\] with the A∞ coderivations. Its first component f₁ is its part from words of length one to words of length one.
 
@@ -1997,7 +1997,7 @@
 
 **Remember:** The dg endomorphism algebra of K is the complex of graded maps K → K with commutator differential and composition; K is compact when derived maps out of K commute with direct sums.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16E45 (Differential graded algebras and applications (associative algebraic aspects)), 18G80. arXiv math.KT, math.AG. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16E45 (Differential graded algebras and applications (associative algebraic aspects)), 18G80. arXiv math.KT, math.AG. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The dg endomorphism algebra E of a complex K is the complex of all graded maps from K to K, with the commutator differential and composition as product. A complex K is compact when maps out of K in the derived category commute with direct sums.
 
@@ -2015,7 +2015,7 @@
 
 **Remember:** A weight grading on a dg algebra A is pure if weight-w cohomology lies only in degree w, and A is formal if dg quasi-isomorphisms zigzag between A and H(A) with zero differential.
 
-*True by definition. Confidence: medium.* MSC 16E45 (Differential graded algebras and applications (associative algebraic aspects)), 55P62. arXiv math.AT, math.KT. Level 4: research.
+*True by definition. Confidence: medium.* MSC 16E45 (Differential graded algebras and applications (associative algebraic aspects)), 55P62. arXiv math.AT, math.KT. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A weight grading splits a dg algebra A into pieces of integer weight, preserved by the differential and added by multiplication. It is pure when the cohomology of weight w sits only in degree w, for every w. Formality means a zigzag of dg algebra quasi-isomorphisms connects A to H(A) with zero differential.
 
@@ -2033,7 +2033,7 @@
 
 **Remember:** A graded algebra H is intrinsically formal when every dg algebra with cohomology H zigzags by dg quasi-isomorphisms to H; HH(n, m) is n-input Hochschild cohomology raising degree by m.
 
-*Makes the theorem clean to state or prove.* MSC 16E45 (Differential graded algebras and applications (associative algebraic aspects)), 16E40. arXiv math.KT, math.RA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 16E45 (Differential graded algebras and applications (associative algebraic aspects)), 16E40. arXiv math.KT, math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a graded algebra H, HH(n, m) is the part of Hochschild cohomology from cochains with n inputs that raise degree by m. A minimal A∞-structure on H adds to the product higher products mₙ for n ≥ 3, where mₙ has n inputs and raises degree by 2 − n (our own). H is intrinsically formal when every dg algebra with cohomology H connects to H by a zigzag of dg algebra quasi-isomorphisms.
 
@@ -2051,7 +2051,7 @@
 
 **Remember:** A two-sided Noetherian ring is Iwanaga–Gorenstein when it has finite left and right self-injective dimensions, and its finitistic dimension is the largest finite projective dimension.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16E65 (Homological conditions on associative rings (generalizations of regular, Gorenstein, Cohen-Macaulay rings, etc.)), 16E10. arXiv math.RA, math.RT. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16E65 (Homological conditions on associative rings (generalizations of regular, Gorenstein, Cohen-Macaulay rings, etc.)), 16E10. arXiv math.RA, math.RT. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A two-sided Noetherian ring is Iwanaga–Gorenstein if it has finite injective dimension as a left and as a right module over itself. Its finitistic dimension is the largest projective dimension among modules of finite projective dimension, so modules of infinite projective dimension are ignored.
 
@@ -2069,7 +2069,7 @@
 
 **Remember:** A connected graded k-algebra A is Artin–Schelter regular if it has finite global dimension d, polynomial growth, and two-sided Ext<sup>i</sup>(k, A) equals shifted k for i = d and 0 otherwise.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16E65 (Homological conditions on associative rings (generalizations of regular, Gorenstein, Cohen-Macaulay rings, etc.)), 16S38, 16W50. arXiv math.RA. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16E65 (Homological conditions on associative rings (generalizations of regular, Gorenstein, Cohen-Macaulay rings, etc.)), 16S38, 16W50. arXiv math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A connected graded k-algebra A is Artin–Schelter regular if it has finite global dimension d, polynomial growth, and the Gorenstein condition on both sides. The Gorenstein condition says that Extⁱ(k, A) is zero except in degree d, where it is k with a degree shift.
 
@@ -2087,7 +2087,7 @@
 
 **Remember:** A Gorenstein projective is a cycle in a Hom(−, R)-exact doubly infinite exact projective complex; the singularity category is D<sup>b</sup> of finitely generated modules modulo bounded projectives.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16E65 (Homological conditions on associative rings (generalizations of regular, Gorenstein, Cohen-Macaulay rings, etc.)), 18G80, 16G50. arXiv math.RT, math.RA. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16E65 (Homological conditions on associative rings (generalizations of regular, Gorenstein, Cohen-Macaulay rings, etc.)), 18G80, 16G50. arXiv math.RT, math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A finitely generated module is Gorenstein projective if it is a cycle in a complete resolution. A complete resolution is a doubly infinite exact complex of finitely generated projectives that stays exact under Hom(−, R). The singularity category is the bounded derived category of finitely generated modules modulo the bounded complexes of finitely generated projectives.
 
@@ -2105,7 +2105,7 @@
 
 **Remember:** A cellular algebra has a basis C\_λ(s, t) on a finite poset with an anti-involution swapping s and t, where left multiplication modulo lower cells changes only s, independently of t.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16G10 (Representations of associative Artinian rings), 16E10, 20C08. arXiv math.RT. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16G10 (Representations of associative Artinian rings), 16E10, 20C08. arXiv math.RT. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A cellular algebra has a basis Cλ(s,t), with λ in a finite poset and s, t in a finite set for λ, and an anti-involution that swaps s and t. Modulo lower cells, left multiplication by a changes only the first index, with coefficients that do not depend on t.
 
@@ -2123,7 +2123,7 @@
 
 **Remember:** A maximal green sequence is an unrefinable finite chain from 0 to all modules of torsion classes, classes containing 0 and closed under quotients and extensions.
 
-*Makes the theorem clean to state or prove.* MSC 16G10 (Representations of associative Artinian rings). arXiv math.RT, math.RA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 16G10 (Representations of associative Artinian rings). arXiv math.RT, math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A torsion class is a class of finite-dimensional modules over a finite-dimensional algebra that contains zero and is closed under quotients and extensions. A maximal green sequence is a finite chain of torsion classes from zero to all modules that cannot be refined, so each step adds as little as possible.
 
@@ -2139,7 +2139,7 @@
 
 **Remember:** A d-Auslander algebra has global dimension ≤ d + 1 ≤ dominant dimension; M is d-cluster tilting when Ext<sup>i</sup>(−, M) = 0 and Ext<sup>i</sup>(M, −) = 0 for 0 &lt; i &lt; d each equal summands of M<sup>n</sup>.
 
-*Makes the theorem clean to state or prove.* MSC 16G10 (Representations of associative Artinian rings), 16E10, 16G70. arXiv math.RT. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 16G10 (Representations of associative Artinian rings), 16E10, 16G70. arXiv math.RT. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A d-Auslander algebra is a finite-dimensional algebra with global dimension at most d + 1 and dominant dimension at least d + 1. A finite-dimensional module M is d-cluster tilting if two classes of modules both equal the summands of finite sums of copies of M. These are the modules X with Extⁱ(X, M) = 0 for 0 &lt; i &lt; d, and the modules X with Extⁱ(M, X) = 0 for 0 &lt; i &lt; d.
 
@@ -2157,7 +2157,7 @@
 
 **Remember:** Bricks are nonzero modules whose nonzero endomorphisms invert; semibricks have no nonzero maps between distinct bricks; wide subcategories close under kernels, cokernels, extensions.
 
-*Makes the theorem clean to state or prove.* MSC 16G10 (Representations of associative Artinian rings). arXiv math.RT, math.RA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 16G10 (Representations of associative Artinian rings). arXiv math.RT, math.RA. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** A brick is a nonzero finite-dimensional module whose nonzero endomorphisms are invertible. A semibrick is a set of bricks with no nonzero maps between distinct members, so they behave like simple modules under Schur's lemma. A wide subcategory is a full additive subcategory closed under isomorphisms, kernels, cokernels and extensions.
 
@@ -2173,7 +2173,7 @@
 
 **Remember:** The cluster category C<sub>Q</sub> of a finite acyclic quiver Q is the orbit category of D<sup>b</sup>(mod kQ) by F = τ⁻¹\[1\] for Auslander–Reiten translation τ, with morphisms ⊕<sub>n</sub> Hom(X, F<sup>n</sup> Y).
 
-*True by definition.* MSC 16G20 (Representations of quivers and partially ordered sets), 13F60, 18G80. arXiv math.RT, math.CT. Level 4: research.
+*True by definition.* MSC 16G20 (Representations of quivers and partially ordered sets), 13F60, 18G80. arXiv math.RT, math.CT. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a finite acyclic quiver Q over a field k, the cluster category C<sub>Q</sub> is the orbit category of Dᵇ(mod kQ) by F = τ⁻¹\[1\]. Here τ is the Auslander–Reiten translation. Morphisms X → Y are the direct sum of Hom(X, FⁿY) over all integers n, which forces F ≅ id.
 
@@ -2191,7 +2191,7 @@
 
 **Remember:** A Nakajima quiver variety is μ⁻¹(ζ)/G<sub>v</sub> for the hyperkähler moment map μ on framed doubled-quiver representations with G<sub>v</sub> = ∏ U(v<sub>i</sub>), and the quiver Cartan matrix is C = 2·1 − A.
 
-*True by definition. Confidence: medium.* MSC 16G20 (Representations of quivers and partially ordered sets), 53C26, 14D21. arXiv math.AG, math.RT. Level 4: research.
+*True by definition. Confidence: medium.* MSC 16G20 (Representations of quivers and partially ordered sets), 53C26, 14D21. arXiv math.AG, math.RT. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Fix a quiver with vertex set I, a dimension vector v and a framing vector w. A Nakajima quiver variety is μ⁻¹(ζ)/G<sub>v</sub>, where μ is the hyperkähler moment map on framed representations of the doubled quiver and G<sub>v</sub> = ∏ U(v<sub>i</sub>). The Cartan matrix of the quiver is C = 2·1 − A, where A<sub>ij</sub> counts the edges between i and j in either direction and a loop counts twice.
 
@@ -2209,7 +2209,7 @@
 
 **Remember:** An eventually constant tree labeling assigns integers ≥ 0 constant along infinite ends, and is a positive root when its Euler–Tits form of squared labels minus edge products equals 1.
 
-*Makes the theorem clean to state or prove.* MSC 16G20 (Representations of quivers and partially ordered sets), 16G60. arXiv math.RT. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 16G20 (Representations of quivers and partially ordered sets), 16G60. arXiv math.RT. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** On a tree, an eventually constant labeling gives each vertex a nonnegative integer, with the labels constant far out along every infinite end. Its Euler–Tits form is the sum of squared labels minus the products across edges, computed on a finite connected subtree that contains every branch point and every change of label. A positive root is such a labeling with form equal to one.
 
@@ -2228,7 +2228,7 @@
 
 **Remember:** For an Artin algebra A and M\* = Hom(M, A), a finitely generated module M is semi-Gorenstein-projective if Ext<sup>i</sup>(M, A) = 0 for all i &gt; 0, and reflexive if M → M\*\* is an isomorphism.
 
-*Rules out counterexamples. Confidence: medium.* MSC 16G50 (Cohen-Macaulay modules in associative algebras), 16E05. arXiv math.RT. Level 4: research.
+*Rules out counterexamples. Confidence: medium.* MSC 16G50 (Cohen-Macaulay modules in associative algebras), 16E05. arXiv math.RT. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Over an Artin algebra A, write M\* = Hom(M, A). A finitely generated module M is semi-Gorenstein-projective if Extⁱ(M, A) = 0 for all i &gt; 0. It is reflexive if the evaluation map M → M\*\* is an isomorphism.
 
@@ -2246,7 +2246,7 @@
 
 **Remember:** A τ-tilting pair (M, P) has Hom(M, τM) = 0, projective P with Hom(P, M) = 0, and distinct indecomposable summands of M and P summing in count to the simple modules.
 
-*Makes the theorem clean to state or prove.* MSC 16G70 (Auslander-Reiten sequences (almost split sequences) and Auslander-Reiten quivers). arXiv math.RT, math.RA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 16G70 (Auslander-Reiten sequences (almost split sequences) and Auslander-Reiten quivers). arXiv math.RT, math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A τ-tilting pair (M, P) over a finite-dimensional algebra is a finite-dimensional module M with Hom(M, τM) = 0 and a finitely generated projective P with Hom(P, M) = 0. Here τ is the Auslander–Reiten translate. The numbers of distinct indecomposable summands of M and of P must add up to the number of simple modules.
 
@@ -2264,7 +2264,7 @@
 
 **Remember:** A finite-dimensional module M is τ-rigid when Hom(M, τM) = 0 for the Auslander–Reiten translate τ, and rigid when Ext¹(M, M) = 0.
 
-*True by definition.* MSC 16G70 (Auslander-Reiten sequences (almost split sequences) and Auslander-Reiten quivers), 16G10. arXiv math.RT. Level 4: research.
+*True by definition.* MSC 16G70 (Auslander-Reiten sequences (almost split sequences) and Auslander-Reiten quivers), 16G10. arXiv math.RT. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A finite-dimensional module M is τ-rigid if Hom(M, τM) = 0, where τ is the Auslander–Reiten translate. It is rigid if Ext¹(M, M) = 0, so every short exact sequence of M by M splits.
 
@@ -2282,7 +2282,7 @@
 
 **Remember:** In the Morita bicategory of algebras and bimodules, A has dual A<sup>op</sup> with evaluation A, and A is separable if A is projective over A ⊗ A<sup>op</sup>.
 
-*True by definition.* MSC 16H05 (Separable algebras (e.g., quaternion algebras, Azumaya algebras, etc.)), 57R56, 18N10. arXiv math.QA, math.CT. Level 4: research.
+*True by definition.* MSC 16H05 (Separable algebras (e.g., quaternion algebras, Azumaya algebras, etc.)), 57R56, 18N10. arXiv math.QA, math.CT. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** In the Morita bicategory, objects are algebras and morphisms are bimodules. Every algebra A has dual A<sup>op</sup>, with evaluation and coevaluation both given by A as a bimodule. A is separable if A is projective as a module over A ⊗ A<sup>op</sup>.
 
@@ -2301,7 +2301,7 @@
 
 **Remember:** A Nakayama automorphism ν of a finite-dimensional Frobenius algebra A twists the right action as x·b = xν(b) so that A(ν) ≅ A\* as bimodules.
 
-*True by definition.* MSC 16L60 (Quasi-Frobenius rings), 16D20. arXiv math.RA, math.QA. Level 4: research.
+*True by definition.* MSC 16L60 (Quasi-Frobenius rings), 16D20. arXiv math.RA, math.QA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a finite-dimensional Frobenius algebra A and automorphism ν, give A(ν) the usual left action and right action x · b = xν(b). A Nakayama automorphism is an automorphism ν for which A(ν) is isomorphic to the dual bimodule A\*.
 
@@ -2319,7 +2319,7 @@
 
 **Remember:** A ring extension B ⊆ A with A a finitely generated projective left B-module is Frobenius when A ≅ Hom<sub>B</sub>(A, B) as (A, B)-bimodules under (a·f·b)(x) = f(xa)b.
 
-*True by definition.* MSC 16L60 (Quasi-Frobenius rings), 16D20. arXiv math.RA, math.QA. Level 4: research.
+*True by definition.* MSC 16L60 (Quasi-Frobenius rings), 16D20. arXiv math.RA, math.QA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let B ⊆ A be unital rings with A finitely generated projective as a left B-module. The extension is Frobenius if A is isomorphic, as an (A, B)-bimodule, to its B-dual Homᵦ(A, B) of left B-linear maps, with actions (a·f·b)(x) = f(xa)b.
 
@@ -2335,7 +2335,7 @@
 
 **Remember:** The generalized Bernstein filtration on the differential operators on a connected graded algebra R filters by deg(δ) + w·ord(δ) ≤ n with w exceeding all generator degrees.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16S32 (Rings of differential operators (associative algebraic aspects)), 16W70, 13N10. arXiv math.AC, math.RA. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16S32 (Rings of differential operators (associative algebraic aspects)), 16W70, 13N10. arXiv math.AC, math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The generalized Bernstein filtration is a filtration of the ring D of differential operators on a connected graded algebra R. Fix an integer w larger than the degrees of the homogeneous generators of R, and give each homogeneous operator δ the weight deg(δ) + w·ord(δ). Here deg is the degree shift and ord is the order, and step n of the filtration is the span of the operators of weight at most n.
 
@@ -2353,7 +2353,7 @@
 
 **Remember:** A left distributive ring R is weakly left s-unital if every a ∈ R is an integer combination of iterated products r₁(r₂(⋯(rₙa)⋯)) with n ≥ 1 and rᵢ ∈ R.
 
-*Rules out counterexamples. Confidence: medium.* MSC 16S36 (Ordinary and skew polynomial rings and semigroup rings), 17A01. arXiv math.RA. Level 4: research.
+*Rules out counterexamples. Confidence: medium.* MSC 16S36 (Ordinary and skew polynomial rings and semigroup rings), 17A01. arXiv math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A left distributive ring R is weakly left s-unital if every element a is rebuilt from its own left multiples, which acts as a local left identity. That is, a is an integer combination of products r₁(r₂(⋯(rₙa)⋯)) with n ≥ 1 and all rᵢ ∈ R.
 
@@ -2371,7 +2371,7 @@
 
 **Remember:** A connected graded k-algebra A is Koszul when Extⁱ(k, k) sits only in internal weight i for all i, with generator duals given positive weight.
 
-*True by definition.* MSC 16S37 (Quadratic and Koszul algebras), 16E45. arXiv math.RA, math.KT. Level 4: research.
+*True by definition.* MSC 16S37 (Quadratic and Koszul algebras), 16E45. arXiv math.RA, math.KT. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A connected graded algebra A over a field k is Koszul when Ext(k, k) lies on the diagonal: Extⁱ(k, k) sits only in internal weight i, for every i, with duals of generators given positive weight.
 
@@ -2389,7 +2389,7 @@
 
 **Remember:** A Noetherian connected graded algebra A satisfies χ when graded Extʲ(k, M), summed over all shifts, is finite-dimensional for every finitely generated graded module M and j ≥ 0.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16S38 (Rings arising from noncommutative algebraic geometry), 16E65, 14A22. arXiv math.RA. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16S38 (Rings arising from noncommutative algebraic geometry), 16E65, 14A22. arXiv math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Noetherian connected graded algebra A satisfies χ if graded Extʲ(k, M), summed over all internal shifts, is finite-dimensional for every finitely generated graded module M and every j ≥ 0.
 
@@ -2408,7 +2408,7 @@
 
 **Remember:** The Sklyanin algebra k⟨x,y,z⟩/(ayz+bzy+cx², azx+bxz+cy², axy+byx+cz²) for \[a:b:c\] ∈ ℙ² is non-degenerate outside 12 points: the 3 coordinate points and those with a³ = b³ = c³.
 
-*Rules out counterexamples.* MSC 16S38 (Rings arising from noncommutative algebraic geometry), 14A22, 14H52. arXiv math.RA, math.AG. Level 4: research.
+*Rules out counterexamples.* MSC 16S38 (Rings arising from noncommutative algebraic geometry), 14A22, 14H52. arXiv math.RA, math.AG. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Let \[a:b:c\] be a point of ℙ² over a field k with a primitive cube root of unity. The Sklyanin algebra is k⟨x,y,z⟩ modulo ayz + bzy + cx², azx + bxz + cy² and axy + byx + cz². It is non-degenerate when \[a:b:c\] avoids a set 𝔇 of 12 points: the three coordinate points and the points with a³ = b³ = c³.
 
@@ -2429,7 +2429,7 @@
 
 **Remember:** Over an algebra A generated in finite-dimensional degree one, a point module is a graded module M₀ ⊕ M₁ ⊕ ⋯ generated by M₀ with every Mₙ one-dimensional.
 
-*Makes the theorem clean to state or prove.* MSC 16S38 (Rings arising from noncommutative algebraic geometry), 14A22. arXiv math.RA, math.AG. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 16S38 (Rings arising from noncommutative algebraic geometry), 14A22. arXiv math.RA, math.AG. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let A be a graded algebra generated in degree one by a finite-dimensional space V. A point module is a graded module M₀ ⊕ M₁ ⊕ ⋯ generated by M₀ with every Mₙ one-dimensional.
 
@@ -2449,7 +2449,7 @@
 
 **Remember:** Artin–Schelter regular of dimension d means connected graded of global dimension d, polynomial growth, and Gorenstein: Extⁱ(k, A) is shifted k for i = d and 0 for i ≠ d.
 
-*True by definition.* MSC 16S38 (Rings arising from noncommutative algebraic geometry), 16E65. arXiv math.RA. Level 4: research.
+*True by definition.* MSC 16S38 (Rings arising from noncommutative algebraic geometry), 16E65. arXiv math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A connected graded algebra A is Artin–Schelter regular of dimension d if it has global dimension d, polynomial growth (dim Aₙ bounded by a polynomial in n) and the Gorenstein property. The Gorenstein property says that Extⁱ(k, A) is zero for i ≠ d and is k shifted by some degree l for i = d.
 
@@ -2467,7 +2467,7 @@
 
 **Remember:** The homological determinant of a graded automorphism of a Noetherian Artin–Schelter Gorenstein algebra A of injective dimension d is the inverse scalar on the socle of Hᵈ\_𝔪(A).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16S38 (Rings arising from noncommutative algebraic geometry), 16W22, 16E65. arXiv math.RA. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16S38 (Rings arising from noncommutative algebraic geometry), 16W22, 16E65. arXiv math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let A be a Noetherian connected graded Artin–Schelter Gorenstein algebra of injective dimension d, with positive-degree ideal 𝔪. The top local cohomology Hᵈ𝔪(A) has a one-dimensional socle, and a graded automorphism acts on it by a scalar; the homological determinant is the inverse of that scalar.
 
@@ -2485,7 +2485,7 @@
 
 **Remember:** A is twisted Calabi–Yau of dimension d if it has a finite resolution by finitely generated projective bimodules and Extⁱ(A, A⊗Aᵒᵖ) is 0 for i ≠ d and Nakayama-twisted Aν for i = d.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16S38 (Rings arising from noncommutative algebraic geometry), 16E40, 16E65. arXiv math.RA. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16S38 (Rings arising from noncommutative algebraic geometry), 16E40, 16E65. arXiv math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An algebra A is twisted Calabi–Yau of dimension d if two conditions hold. It has a finite resolution by finitely generated projective bimodules, and bimodule Extⁱ(A, A ⊗ Aᵒᵖ) is zero for i ≠ d and is Aν for i = d. Here Aν is A with the right action twisted by an automorphism ν, the Nakayama automorphism, and A is Calabi–Yau when ν can be taken inner (our own).
 
@@ -2504,7 +2504,7 @@
 
 **Remember:** The Zhang twist of a graded algebra A by graded automorphism σ keeps the graded space with product a ∗ b = aσᵐ(b) for deg(a) = m and module action v ∗ a = vσⁿ(a) for deg(v) = n.
 
-*True by definition.* MSC 16S38 (Rings arising from noncommutative algebraic geometry), 16W50. arXiv math.RA. Level 4: research.
+*True by definition.* MSC 16S38 (Rings arising from noncommutative algebraic geometry), 16W50. arXiv math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Zhang twist of a graded algebra A by a graded automorphism σ is the same graded vector space with a new product. The new product is a ∗ b = aσᵐ(b) for a of degree m. A graded module twists the same way, v ∗ a = vσⁿ(a) for v of degree n (our own).
 
@@ -2525,7 +2525,7 @@
 
 **Remember:** Condition (K) in a directed graph asks that no vertex v have exactly one return path, a nonempty path from v back to v not passing through v in between.
 
-*Rules out counterexamples. Confidence: medium.* MSC 16S88 (Leavitt path algebras), 16W50, 16D25. arXiv math.RA. Level 4: research.
+*Rules out counterexamples. Confidence: medium.* MSC 16S88 (Leavitt path algebras), 16W50, 16D25. arXiv math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A return path at a vertex v is a nonempty directed path from v back to v that does not pass through v in between. Condition (K) asks that no vertex has exactly one return path, so every cycle has a second way round.
 
@@ -2543,7 +2543,7 @@
 
 **Remember:** Condition (L) requires every cycle in a directed graph to have an exit, an edge emitted by a cycle vertex other than the next edge of the cycle.
 
-*Rules out counterexamples. Confidence: medium.* MSC 16S88 (Leavitt path algebras), 16D30, 05C20. arXiv math.RA. Level 4: research.
+*Rules out counterexamples. Confidence: medium.* MSC 16S88 (Leavitt path algebras), 16D30, 05C20. arXiv math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A cycle in a directed graph has an exit when some vertex on it emits an edge other than the next edge of the cycle. Condition (L) asks every cycle to have an exit.
 
@@ -2562,7 +2562,7 @@
 
 **Remember:** A Gabriel filter F of left ideals on R is nonempty, closed under larger ideals, finite intersections, and (I : r) ∈ F, with J ∈ F when some I ∈ F has (J : r) ∈ F for all r ∈ I.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16S90 (Torsion theories; radicals on module categories (associative algebraic aspects)), 18E10, 18E40. arXiv math.RA, math.CT. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16S90 (Torsion theories; radicals on module categories (associative algebraic aspects)), 18E10, 18E40. arXiv math.RA, math.CT. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** A Gabriel filter on a ring R is a nonempty family F of left ideals, closed under larger ideals and finite intersections, with two more rules. For I in F and r in R, the ideal (I : r) = {s ∈ R : sr ∈ I} is in F. A left ideal J is in F when some I in F has (J : r) in F for every r in I.
 
@@ -2583,7 +2583,7 @@
 
 **Remember:** A Hopf algebra is a bialgebra B with compatible m, η, Δ, ε and an antipode S: B → B satisfying m(S ⊗ id)Δ = ηε = m(id ⊗ S)Δ.
 
-*Rules out counterexamples. Confidence: medium.* MSC 16T05 (Hopf algebras and their applications), 16T15. arXiv math.QA, math.RA. Level 4: research.
+*Rules out counterexamples. Confidence: medium.* MSC 16T05 (Hopf algebras and their applications), 16T15. arXiv math.QA, math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Hopf algebra is a bialgebra B with an antipode. A bialgebra is an algebra with product m and unit η, and a compatible coproduct Δ and counit ε. An antipode is a linear map S from B to B with m(S ⊗ id)Δ = ηε = m(id ⊗ S)Δ.
 
@@ -2601,7 +2601,7 @@
 
 **Remember:** In power series in two noncommuting letters over characteristic zero, Φ is group-like if its constant term is 1 and ΔΦ = Φ ⊗ Φ for the continuous map Δ(a) = a ⊗ 1 + 1 ⊗ a.
 
-*True by definition.* MSC 16T05 (Hopf algebras and their applications), 17B01. arXiv math.QA. Level 4: research.
+*True by definition.* MSC 16T05 (Hopf algebras and their applications), 17B01. arXiv math.QA. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Take power series in two noncommuting letters over a field of characteristic zero. Let Δ be the continuous algebra map with Δ(a) = a ⊗ 1 + 1 ⊗ a for each letter a. A series Φ is group-like if its constant term is 1 and ΔΦ = Φ ⊗ Φ.
 
@@ -2621,7 +2621,7 @@
 
 **Remember:** An H-comodule algebra A with algebra-map coaction ρ: A → A ⊗ H is cleft when it admits a convolution-invertible comodule map γ: H → A.
 
-*Makes the theorem clean to state or prove.* MSC 16T05 (Hopf algebras and their applications), 58B32, 16S35. arXiv math.QA, math.RA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 16T05 (Hopf algebras and their applications), 58B32, 16S35. arXiv math.QA, math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An H-comodule algebra is an algebra A with a coaction ρ: A → A ⊗ H of a Hopf algebra H that is an algebra map. Its coinvariants are the subalgebra B of all a with ρ(a) = a ⊗ 1. Then A is cleft if it has a cleaving map, a comodule map γ: H → A that is invertible under convolution.
 
@@ -2639,7 +2639,7 @@
 
 **Remember:** The Nichols algebra of a Yetter–Drinfeld module V is T(V), with primitives v ∈ V, modulo the largest graded braided Hopf ideal in degrees two and higher.
 
-*True by definition.* MSC 16T05 (Hopf algebras and their applications), 17B37. arXiv math.QA. Level 4: research.
+*True by definition.* MSC 16T05 (Hopf algebras and their applications), 17B37. arXiv math.QA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let V be a Yetter–Drinfeld module, a vector space with a compatible action and coaction of a Hopf algebra. Its tensor algebra T(V) is a braided Hopf algebra in which each v in V is primitive, meaning Δ(v) = 1 ⊗ v + v ⊗ 1. The Nichols algebra of V is T(V) modulo the largest graded braided Hopf ideal in degrees two and higher.
 
@@ -2655,7 +2655,7 @@
 
 **Remember:** For a linear map φ on words with generating series ∑ φ(w) w, the coproduct Δ dual to shuffle or stuffle ∗ gives u ⊗ v in Δw the coefficient of w in u ∗ v.
 
-*True by definition.* MSC 16T05 (Hopf algebras and their applications), 11M32. arXiv math.QA, math.NT. Level 4: research.
+*True by definition.* MSC 16T05 (Hopf algebras and their applications), 11M32. arXiv math.QA, math.NT. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The generating series of a linear map φ on words is F = ∑ φ(w) w, summed over all words w. Let ∗ be the shuffle or the stuffle product of words. Its dual coproduct Δ gives u ⊗ v in Δw the coefficient that w has in u ∗ v.
 
@@ -2673,7 +2673,7 @@
 
 **Remember:** A left H-comodule algebra E with coinvariants U is H-Galois when x ⊗ y ↦ ρ(x)(1 ⊗ y) gives E ⊗<sub>U</sub> E ≅ H ⊗ E, and relative Hopf modules are E-modules with δ(em) = ρ(e)δ(m).
 
-*Makes the theorem clean to state or prove.* MSC 16T05 (Hopf algebras and their applications), 58B32. arXiv math.QA, math.RA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 16T05 (Hopf algebras and their applications), 58B32. arXiv math.QA, math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A left H-comodule algebra E has an algebra map ρ: E → H ⊗ E as coaction, and coinvariants U, the e with ρ(e) = 1 ⊗ e. It is H-Galois if x ⊗ y ↦ ρ(x)(1 ⊗ y) is a bijection from E ⊗ᵤ E to H ⊗ E. A relative Hopf module is a left E-module with a left H-coaction δ satisfying δ(em) = ρ(e)δ(m).
 
@@ -2691,7 +2691,7 @@
 
 **Remember:** A quantum torsor is an algebra T with a unital algebra map μ: T → T ⊗ Tᵒᵖ ⊗ T obeying (μ⊗id⊗id)μ = (id⊗id⊗μ)μ whose first-two and last-two factor products give 1 ⊗ t and t ⊗ 1.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16T05 (Hopf algebras and their applications), 58B32. arXiv math.QA, math.RA. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16T05 (Hopf algebras and their applications), 58B32. arXiv math.QA, math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A quantum torsor is an algebra T with a unital algebra map μ: T → T ⊗ Tᵒᵖ ⊗ T. The map μ is dual to the operation x y⁻¹ z of a group (our own gloss) and satisfies (μ⊗id⊗id)μ = (id⊗id⊗μ)μ. Multiplying the first two factors of μ(t) gives 1 ⊗ t, and multiplying the last two gives t ⊗ 1.
 
@@ -2709,7 +2709,7 @@
 
 **Remember:** Quasi-Hopf algebras are coassociative up to invertible φ in H⊗H⊗H; quasi-fiber functors to finite-dimensional vector spaces are faithful, exact, preserving ⊗ without associativity.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16T05 (Hopf algebras and their applications), 16T10, 18M15. arXiv math.QA, math.RA. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16T05 (Hopf algebras and their applications), 16T10, 18M15. arXiv math.QA, math.RA. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A quasi-Hopf algebra H is like a Hopf algebra, but its coproduct is coassociative only up to conjugation by an invertible φ in H⊗H⊗H. A quasi-fiber functor is a faithful exact linear functor F from a finite tensor category to finite-dimensional vector spaces. It has natural isomorphisms F(X)⊗F(Y) ≅ F(X⊗Y) and a unit isomorphism, which need not respect associativity.
 
@@ -2728,7 +2728,7 @@
 
 **Remember:** For a connected graded Hopf algebra H over ℚ with indecomposables Lₘ of weight m in H₊/H₊², D<sub>m</sub>: H → Lₘ ⊗ H applies Δ, projects the left factor to weight m, and passes to Lₘ.
 
-*True by definition.* MSC 16T05 (Hopf algebras and their applications), 11M32. arXiv math.QA, math.NT. Level 4: research.
+*True by definition.* MSC 16T05 (Hopf algebras and their applications), 11M32. arXiv math.QA, math.NT. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let H be a connected graded Hopf algebra over ℚ with positive-weight part H₊. Let Lₘ be the weight-m part of H₊/H₊², the indecomposables, where products become zero. The map D<sub>m</sub>: H → Lₘ ⊗ H applies the coproduct, then projects the left factor to weight m and takes its class in Lₘ.
 
@@ -2746,7 +2746,7 @@
 
 **Remember:** A bialgebra H is quasitriangular if it has an invertible R ∈ H ⊗ H with Δᵒᵖ(h) = R Δ(h) R⁻¹, (Δ ⊗ id)(R) = R₁₃R₂₃, and (id ⊗ Δ)(R) = R₁₃R₁₂.
 
-*True by definition.* MSC 16T10 (Bialgebras), 16T25, 18M15. arXiv math.QA, math.RA. Level 4: research.
+*True by definition.* MSC 16T10 (Bialgebras), 16T25, 18M15. arXiv math.QA, math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A bialgebra H is quasitriangular if it has an invertible R in H ⊗ H with two properties. It swaps the coproduct: Δᵒᵖ(h) = R Δ(h) R⁻¹ for all h, where Δᵒᵖ is Δ with its two factors exchanged. It splits under the coproduct: (Δ ⊗ id)(R) = R₁₃R₂₃ and (id ⊗ Δ)(R) = R₁₃R₁₂, where Rᵢⱼ puts R in factors i and j.
 
@@ -2765,7 +2765,7 @@
 
 **Remember:** A hyperfield has field axioms with reversible set-valued sum ⊞, Krasner 𝕂={0,1} has 1⊞1=𝕂, sign 𝕊={−1,0,1} has 1⊞(−1)=𝕊, and homomorphisms keep 0, 1, products with f(x+y) ∈ f(x)⊞f(y).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16Y20 (Hyperrings), 12K99, 14A15. arXiv math.AG, math.AC. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16Y20 (Hyperrings), 12K99, 14A15. arXiv math.AG, math.AC. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A hyperfield is like a field, except that the sum x ⊞ y is a nonempty set of elements. The nonzero elements form an abelian group under multiplication, 0·x = 0, ⊞ is commutative and associative, x ⊞ 0 = {x} and a(x ⊞ y) = ax ⊞ ay; each x has exactly one −x with 0 in x ⊞ (−x), and x ∈ y ⊞ z implies z ∈ x ⊞ (−y). The Krasner hyperfield 𝕂 is {0, 1} with 1 ⊞ 1 = {0, 1}. The sign hyperfield 𝕊 is {−1, 0, 1} with 1 ⊞ 1 = {1}, (−1) ⊞ (−1) = {−1} and 1 ⊞ (−1) = {−1, 0, 1}. A homomorphism f from a ring keeps 0, 1 and products, and f(x + y) lies in f(x) ⊞ f(y).
 
@@ -2784,7 +2784,7 @@
 
 **Remember:** Totally nonnegative integers S of a number field K are algebraic integers with σ(a) ≥ 0 at all real embeddings, and an S-module is reflexive when its double-dual map is an isomorphism.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16Y60 (Semirings), 11R29. arXiv math.AG, math.RA. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 16Y60 (Semirings), 11R29. arXiv math.AG, math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The totally nonnegative integers of a number field K are the algebraic integers a of K with σ(a) ≥ 0 for every real embedding σ. They form a semiring S, closed under sums and products but not under subtraction. An S-module is reflexive when the evaluation map to its S-linear double dual is an isomorphism.
 

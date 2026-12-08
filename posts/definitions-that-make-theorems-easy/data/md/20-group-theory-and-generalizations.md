@@ -2,7 +2,7 @@
 
 **Remember:** A left identity e satisfies ex = x for all x, and a left inverse of x relative to e is an element y satisfying yx = e.
 
-*Makes the theorem clean to state or prove.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A left identity of an operation is an element e with ex = x for every x. A left inverse of x, relative to e, is an element y with yx = e.
 
@@ -21,7 +21,7 @@
 
 **Remember:** A cyclic group is the integer powers of one element g, equivalently ℤ modulo the subgroup mℤ of exponents n with gⁿ the identity for some m ≥ 0.
 
-*True by definition.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 1: early undergraduate.
+*True by definition.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A cyclic group is the set of integer powers of one element g, with gᵃgᵇ = gᵃ⁺ᵇ. Equivalently, it is ℤ modulo the subgroup mℤ of exponents n with gⁿ the identity, for some m ≥ 0.
 
@@ -39,7 +39,7 @@
 
 **Remember:** A subset of a group is closed under right division when ab⁻¹ belongs to it whenever a and b do.
 
-*True by definition.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 1: early undergraduate.
+*True by definition.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A subset of a group is closed under right division if ab⁻¹ lies in it whenever a and b do.
 
@@ -55,7 +55,7 @@
 
 **Remember:** A left coset of a subgroup H in G is an equivalence class under right H-multiplication, so g's coset is the set gH of all products gh.
 
-*True by definition.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 1: early undergraduate.
+*True by definition.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a subgroup H of a group G, call two elements equivalent if they differ by right multiplication by an element of H. A left coset of H is an equivalence class, and the class of g is the set gH of products gh.
 
@@ -73,7 +73,7 @@
 
 **Remember:** The set product HK of two subgroups H and K is the set of all products hk with h ∈ H and k ∈ K.
 
-*Makes the theorem clean to state or prove.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The set product HK of two subgroups H and K is the set of all products hk with h in H and k in K.
 
@@ -89,7 +89,7 @@
 
 **Remember:** The index \[G:H\] of a subgroup H in G is the number of distinct left cosets gH of products gh with h ∈ H, defined even for infinite groups.
 
-*True by definition.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 1: early undergraduate.
+*True by definition.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The index \[G:H\] of a subgroup H is the number of distinct left cosets gH, the sets of products gh with h in H. It is defined even for infinite groups.
 
@@ -105,7 +105,7 @@
 
 **Remember:** An element’s order is the size of its subgroup of powers.
 
-*True by definition.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 1: early undergraduate.
+*True by definition.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The order of a group element g is the size of the cyclic subgroup that it generates, the set of all integer powers of g.
 
@@ -121,7 +121,7 @@
 
 **Remember:** A group homomorphism’s fiber is all inputs with one output, and its kernel is the fiber over the identity.
 
-*True by definition.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 1: early undergraduate.
+*True by definition.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A fiber of a group homomorphism f is the set of all inputs with one given output. The kernel of f is the fiber over the identity.
 
@@ -137,7 +137,7 @@
 
 **Remember:** A group subset is closed under products when it contains ab whenever it contains a and b.
 
-*Rules out counterexamples.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A subset of a group is closed under products if it contains ab whenever it contains a and b.
 
@@ -153,7 +153,7 @@
 
 **Remember:** A cyclic group is the image of a homomorphism from ℤ, with the image of 1 as its generator.
 
-*True by definition.* MSC 20A05 (Axiomatics and elementary properties of groups), 20K01. arXiv math.GR. Level 1: early undergraduate.
+*True by definition.* MSC 20A05 (Axiomatics and elementary properties of groups), 20K01. arXiv math.GR. Level 1: early undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** A cyclic group is the image of a homomorphism from the integers, a map that turns addition into multiplication. Its generator is the image of 1 (our own).
 
@@ -171,7 +171,7 @@
 
 **Remember:** The set product HK consists of all products hk from H and K, and H and K permute when HK = KH.
 
-*Rules out counterexamples.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For subgroups H and K, the set product HK is the set of all products hk with h in H and k in K. The subgroups permute when HK = KH, so any product kh can be rewritten as some h′k′.
 
@@ -187,7 +187,7 @@
 
 **Remember:** The order of a group element g is the least positive integer n with gⁿ the identity, or infinite if none exists.
 
-*True by definition.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 1: early undergraduate.
+*True by definition.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The order of a group element g is the least positive n with gⁿ the identity, or infinite if there is none.
 
@@ -203,7 +203,7 @@
 
 **Remember:** The subgroup generated by S is the intersection of all subgroups containing S, so it is the smallest such subgroup.
 
-*True by definition.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 1: early undergraduate.
+*True by definition.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 1: early undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The subgroup generated by S is the smallest subgroup containing S, the intersection of all subgroups containing S.
 
@@ -219,7 +219,7 @@
 
 **Remember:** A subgroup of a group G is a subset of G that forms a group under G’s operation.
 
-*Rules out counterexamples.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A subgroup of a group G is a subset that is a group under the operation of G.
 
@@ -239,7 +239,7 @@
 
 **Remember:** A subgroup H is normal when gH = Hg for every g, and its index is the number of distinct left cosets.
 
-*Rules out counterexamples.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A subgroup H is normal when each left coset gH equals the right coset Hg. The index of H is the number of distinct left cosets.
 
@@ -255,7 +255,7 @@
 
 **Remember:** The dihedral group of a regular n-gon is the group of distance-preserving plane maps sending the polygon to itself.
 
-*True by definition.* MSC 20B05 (General theory for finite permutation groups), 20A05. arXiv math.GR. Level 1: early undergraduate.
+*True by definition.* MSC 20B05 (General theory for finite permutation groups), 20A05. arXiv math.GR. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The dihedral group of a regular n-gon is the group of its symmetries, the distance-preserving maps of the plane that map the polygon to itself. Number the vertices 0, …, n − 1 around the boundary, as integers modulo n.
 
@@ -271,7 +271,7 @@
 
 **Remember:** A G-set is inhabited when it contains a point, and transitive when some group element sends any point to any other.
 
-*Rules out counterexamples. Confidence: medium.* MSC 20B05 (General theory for finite permutation groups), 20B07, 18B40. arXiv math.GR. Level 1: early undergraduate.
+*Rules out counterexamples. Confidence: medium.* MSC 20B05 (General theory for finite permutation groups), 20B07, 18B40. arXiv math.GR. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A G-set X is inhabited if it has at least one point. It is transitive if any point can be moved to any other: for all x, y ∈ X, some g ∈ G satisfies gx = y.
 
@@ -287,7 +287,7 @@
 
 **Remember:** An inversion of σ on {1, …, n} is a pair i &lt; j with σ(i) &gt; σ(j), and σ’s sign is +1 for an even count and −1 for an odd count.
 
-*True by definition. Confidence: medium.* MSC 20B30 (Symmetric groups). arXiv math.GR. Level 1: early undergraduate.
+*True by definition. Confidence: medium.* MSC 20B30 (Symmetric groups). arXiv math.GR. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** An inversion of a permutation σ of {1, …, n} is a pair i &lt; j that σ puts out of order, σ(i) &gt; σ(j). The sign of σ is +1 if σ has an even number of inversions and −1 if it has an odd number.
 
@@ -303,7 +303,7 @@
 
 **Remember:** A permutation’s disjoint cycles are the closed loops traced by repeated application, with cycle lengths counting their letters.
 
-*True by definition.* MSC 20B30 (Symmetric groups). arXiv math.GR. Level 1: early undergraduate.
+*True by definition.* MSC 20B30 (Symmetric groups). arXiv math.GR. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The disjoint cycles of a permutation of a finite set are the closed loops that the letters follow under repeated application. Each letter moves to the next letter of its cycle. The cycle lengths are the numbers of letters in the cycles.
 
@@ -319,7 +319,7 @@
 
 **Remember:** The orbit of a point under a finite-set permutation is the list of points reached by applying it repeatedly.
 
-*True by definition.* MSC 20B30 (Symmetric groups), 20B05. arXiv math.GR. Level 1: early undergraduate.
+*True by definition.* MSC 20B30 (Symmetric groups), 20B05. arXiv math.GR. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The orbit of a point under a permutation of a finite set is the list of points reached by applying the permutation again and again.
 
@@ -335,7 +335,7 @@
 
 **Remember:** In a permutation listed as its values on 1 to n, an inversion is a pair of positions where the larger value comes first.
 
-*Makes the theorem clean to state or prove.* MSC 20B30 (Symmetric groups), 05A05. arXiv math.GR. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove.* MSC 20B30 (Symmetric groups), 05A05. arXiv math.GR. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Write a permutation as the list of its values on 1 through n. An inversion is a pair of positions where the larger value comes first.
 
@@ -351,7 +351,7 @@
 
 **Remember:** The left translation by a group element g is the group permutation sending each x to gx.
 
-*True by definition.* MSC 20B35 (Subgroups of symmetric groups). arXiv math.GR. Level 1: early undergraduate.
+*True by definition.* MSC 20B35 (Subgroups of symmetric groups). arXiv math.GR. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The left translation by a group element g is the permutation x ↦ gx of the group.
 
@@ -367,7 +367,7 @@
 
 **Remember:** For prime p, a p-subgroup has only elements of p-power order, and a Sylow p-subgroup is a maximal p-subgroup.
 
-*True by definition.* MSC 20D20 (Sylow subgroups, Sylow properties, π-groups, π-structure). arXiv math.GR. Level 1: early undergraduate.
+*True by definition.* MSC 20D20 (Sylow subgroups, Sylow properties, π-groups, π-structure). arXiv math.GR. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a prime p, a p-subgroup is a subgroup whose elements all have order a power of p. A Sylow p-subgroup of G is a maximal p-subgroup, one that lies in no larger p-subgroup.
 
@@ -385,7 +385,7 @@
 
 **Remember:** The normal closure of a subset S of G is the subgroup generated by all conjugates gsg⁻¹ of elements s ∈ S.
 
-*True by definition.* MSC 20E07 (Subgroup theorems; subgroup growth). arXiv math.GR. Level 1: early undergraduate.
+*True by definition.* MSC 20E07 (Subgroup theorems; subgroup growth). arXiv math.GR. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The normal closure of a subset S of a group G is the subgroup generated by all conjugates gsg⁻¹ of elements s ∈ S.
 
@@ -401,7 +401,7 @@
 
 **Remember:** A subgroup N of G is normal when conjugation by every g ∈ G maps N onto itself, so gNg⁻¹ = N.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20E07 (Subgroup theorems; subgroup growth). arXiv math.GR. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20E07 (Subgroup theorems; subgroup growth). arXiv math.GR. Level 1: early undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A subgroup N of G is normal if conjugation by every g ∈ G maps N onto itself, gNg⁻¹ = N.
 
@@ -417,7 +417,7 @@
 
 **Remember:** The normalizer of a subgroup H in G consists of all g ∈ G with gHg⁻¹ = H, preserving H as a set.
 
-*True by definition.* MSC 20E07 (Subgroup theorems; subgroup growth). arXiv math.GR. Level 1: early undergraduate.
+*True by definition.* MSC 20E07 (Subgroup theorems; subgroup growth). arXiv math.GR. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The normalizer of a subgroup H in G consists of the elements g with gHg⁻¹ = H. This asks g to preserve H as a set, not to fix each element.
 
@@ -435,7 +435,7 @@
 
 **Remember:** A cyclic group is the image of ℤ under a group homomorphism n ↦ gⁿ for some generator g.
 
-*True by definition.* MSC 20E07 (Subgroup theorems; subgroup growth). arXiv math.GR. Level 1: early undergraduate.
+*True by definition.* MSC 20E07 (Subgroup theorems; subgroup growth). arXiv math.GR. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A cyclic group is the image of the integers under a group homomorphism n ↦ gⁿ, for a generator g.
 
@@ -451,7 +451,7 @@
 
 **Remember:** A group is simple when it has exactly two normal subgroups: the trivial subgroup and itself.
 
-*Rules out counterexamples.* MSC 20E32 (Simple groups), 20D30, 20D05. arXiv math.GR. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 20E32 (Simple groups), 20D30, 20D05. arXiv math.GR. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A group G is simple if it has exactly two normal subgroups, the trivial subgroup and G itself, so the trivial group is not simple.
 
@@ -469,7 +469,7 @@
 
 **Remember:** A subgroup H of G is characteristic when every automorphism of G maps H onto itself, whereas normality checks only conjugations.
 
-*Rules out counterexamples.* MSC 20F28 (Automorphism groups of groups). arXiv math.GR. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 20F28 (Automorphism groups of groups). arXiv math.GR. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A subgroup H of G is characteristic if every automorphism of G maps H onto itself. Normality asks this only for the conjugations by elements of G.
 
@@ -485,7 +485,7 @@
 
 **Remember:** A frieze group is a discrete plane symmetry group, with isolated identity, whose translations span one line.
 
-*Rules out counterexamples.* MSC 20H15 (Other geometric groups, including crystallographic groups). arXiv math.GR, math.MG. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 20H15 (Other geometric groups, including crystallographic groups). arXiv math.GR, math.MG. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A frieze group is a discrete group of plane symmetries whose translation vectors span one line, with one direction along it called positive. Discrete means that the identity is isolated, so the nonzero translations cannot be arbitrarily short.
 
@@ -501,7 +501,7 @@
 
 **Remember:** The dihedral group of a regular n-gon is generated by a one-step rotation r and reflection s satisfying srs = r⁻¹.
 
-*True by definition.* MSC 20H15 (Other geometric groups, including crystallographic groups). arXiv math.GR, math.MG. Level 1: early undergraduate.
+*True by definition.* MSC 20H15 (Other geometric groups, including crystallographic groups). arXiv math.GR, math.MG. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The dihedral group of a regular n-gon is generated by a one-step rotation r and a reflection s. They satisfy srs = r⁻¹, so conjugating a rotation by a reflection reverses it.
 
@@ -517,7 +517,7 @@
 
 **Remember:** A Euclidean isometry acts as x ↦ Ax + b for a dot-product-preserving orthogonal matrix A, with linear part A.
 
-*True by definition.* MSC 20H15 (Other geometric groups, including crystallographic groups). arXiv math.GR, math.MG. Level 1: early undergraduate.
+*True by definition.* MSC 20H15 (Other geometric groups, including crystallographic groups). arXiv math.GR, math.MG. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A Euclidean isometry has the form x ↦ Ax + b, with A an orthogonal matrix, one that preserves dot products. Its linear part is the matrix A, which forgets the shift b.
 
@@ -533,7 +533,7 @@
 
 **Remember:** A cyclic group is the image of additive ℤ under n ↦ gⁿ for a generator g, and so a quotient of ℤ.
 
-*True by definition.* MSC 20K01 (Finite abelian groups). arXiv math.GR. Level 1: early undergraduate.
+*True by definition.* MSC 20K01 (Finite abelian groups). arXiv math.GR. Level 1: early undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** A cyclic group is the image of the additive integers ℤ under n ↦ gⁿ, for a generator g, and hence a quotient of ℤ.
 
@@ -549,7 +549,7 @@
 
 **Remember:** A residue k generates ℤ/nℤ when adding and subtracting copies of k reaches every residue.
 
-*True by definition.* MSC 20K01 (Finite abelian groups), 20A05. arXiv math.GR. Level 1: early undergraduate.
+*True by definition.* MSC 20K01 (Finite abelian groups), 20A05. arXiv math.GR. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A residue k generates ℤ/nℤ if adding and subtracting copies of k reaches every residue.
 
@@ -565,7 +565,7 @@
 
 **Remember:** The direct product H × K of two groups is the set of pairs (h, k) multiplied coordinate by coordinate.
 
-*Rules out counterexamples.* MSC 20K25 (Direct sums, direct products, etc. for abelian groups). arXiv math.GR. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 20K25 (Direct sums, direct products, etc. for abelian groups). arXiv math.GR. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The direct product H × K of two groups is the set of pairs (h,k), multiplied coordinate by coordinate.
 
@@ -581,7 +581,7 @@
 
 **Remember:** Monoid powers set a⁰ = e and aⁿ⁺¹ = aⁿ ∘ a for n ≥ 0, with a⁻ⁿ = (a⁻¹)ⁿ for invertible a and n &gt; 0.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20M10 (General structure theory for semigroups), 20M17. arXiv math.RA. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20M10 (General structure theory for semigroups), 20M17. arXiv math.RA. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For a monoid element a, put a⁰ = e, the empty product, and aⁿ⁺¹ = aⁿ ∘ a for each integer n ≥ 0. If a is invertible, put a⁻ⁿ = (a⁻¹)ⁿ for each positive integer n.
 
@@ -599,7 +599,7 @@
 
 **Remember:** The abelianization of a group G is its quotient by the subgroup generated by all commutators x⁻¹y⁻¹xy.
 
-*True by definition.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The abelianization of G is its quotient by the subgroup generated by all commutators x⁻¹y⁻¹xy. A commutator is trivial exactly when x and y commute.
 
@@ -615,7 +615,7 @@
 
 **Remember:** The quotient G/N is a group with a homomorphism from G killing N through which every such homomorphism factors uniquely.
 
-*True by definition. Confidence: medium.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** Define G/N by its maps out: it is a group with a homomorphism from G that kills N. Every homomorphism from G that kills N factors through it in exactly one way.
 
@@ -631,7 +631,7 @@
 
 **Remember:** The order of a is the positive generator of the kernel of n ↦ aⁿ in ℤ, or infinite if that kernel is {0}.
 
-*True by definition. Confidence: medium.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The exponents n with aⁿ = e form a subgroup of ℤ, the kernel of n ↦ aⁿ. The order of a is the positive generator of this kernel, and a has infinite order if the kernel is {0}.
 
@@ -647,7 +647,7 @@
 
 **Remember:** Integer powers bⁿ in a group G are defined as h(n) for the unique homomorphism h: ℤ → G sending 1 to b.
 
-*True by definition. Confidence: medium.* MSC 20A05 (Axiomatics and elementary properties of groups), 97H20. arXiv math.GR, math.HO. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 20A05 (Axiomatics and elementary properties of groups), 97H20. arXiv math.GR, math.HO. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** For b in a group G, let h:ℤ → G be the unique homomorphism with h(1) = b. Define bⁿ = h(n) for each integer n.
 
@@ -663,7 +663,7 @@
 
 **Remember:** A subgroup N of G is normal when some homomorphism out of G has kernel N, the elements sent to the identity.
 
-*True by definition. Confidence: medium.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 20A05 (Axiomatics and elementary properties of groups). arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Call a subgroup N of G normal if it is the kernel of some group homomorphism out of G. The kernel is the set of elements sent to the identity.
 
@@ -679,7 +679,7 @@
 
 **Remember:** The coset action of G on an index-p subgroup H maps G to permutations of the p left cosets by left multiplication.
 
-*True by definition.* MSC 20B05 (General theory for finite permutation groups), 20A05. arXiv math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20B05 (General theory for finite permutation groups), 20A05. arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a subgroup H of index p in G, left multiplication permutes the p left cosets of H. The coset action is the resulting homomorphism from G to the group of permutations of these cosets.
 
@@ -695,7 +695,7 @@
 
 **Remember:** A transitive action on at least two points is primitive if its only invariant partitions are singletons and the whole set.
 
-*True by definition.* MSC 20B15 (Primitive groups), 20E28. arXiv math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20B15 (Primitive groups), 20E28. arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A transitive action on a set with at least two points is primitive if its only invariant partitions are the singletons and the whole set.
 
@@ -711,7 +711,7 @@
 
 **Remember:** The cycle type of a permutation is the multiset of its cycle lengths, including fixed points as length-one cycles.
 
-*Rules out counterexamples.* MSC 20B30 (Symmetric groups), 20B05. arXiv math.GR. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 20B30 (Symmetric groups), 20B05. arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The cycle type of a permutation is the multiset of its cycle lengths, counting fixed points as cycles of length one.
 
@@ -729,7 +729,7 @@
 
 **Remember:** An even permutation is a product of an even number of swaps, grouped into pairs of swaps.
 
-*True by definition.* MSC 20B30 (Symmetric groups), 20B05. arXiv math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20B30 (Symmetric groups), 20B05. arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An even permutation is a product of an even number of swaps, that is, a product of pairs of swaps (our own).
 
@@ -745,7 +745,7 @@
 
 **Remember:** For n ≥ 2, the sign in Sₙ is the permutation matrix determinant ±1, and the alternating group Aₙ is its kernel.
 
-*True by definition.* MSC 20B30 (Symmetric groups), 20B35. arXiv math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20B30 (Symmetric groups), 20B35. arXiv math.GR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For n ≥ 2, the sign of a permutation in Sₙ is the determinant of its permutation matrix, which is +1 or −1. The alternating group Aₙ is the kernel of this sign map.
 
@@ -761,7 +761,7 @@
 
 **Remember:** The left regular representation of a finite group has basis e<sub>g</sub> indexed by group elements g, with h sending e<sub>g</sub> to e<sub>hg</sub>.
 
-*True by definition.* MSC 20C05 (Group rings of finite groups and their modules (group-theoretic aspects)). arXiv math.RT. Level 2: later undergraduate.
+*True by definition.* MSC 20C05 (Group rings of finite groups and their modules (group-theoretic aspects)). arXiv math.RT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The left regular representation of a finite group has a basis e<sub>g</sub> indexed by the group elements g. Each group element h sends e<sub>g</sub> to e<sub>hg</sub>.
 
@@ -777,7 +777,7 @@
 
 **Remember:** A finite group's order \|G\| is invertible in a field k when \|G\|·1 ≠ 0 in k, letting you divide by \|G\| to average.
 
-*Rules out counterexamples.* MSC 20C05 (Group rings of finite groups and their modules (group-theoretic aspects)). arXiv math.RT. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 20C05 (Group rings of finite groups and their modules (group-theoretic aspects)). arXiv math.RT. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The order \|G\| of a finite group is invertible in a field k when \|G\|·1, the sum of \|G\| copies of 1, is nonzero in k. Then one can divide by \|G\| to take averages.
 
@@ -793,7 +793,7 @@
 
 **Remember:** Inducing from H to G places an H-space copy at each left coset tH, with g moving tH to gtH = sH via s⁻¹gt ∈ H.
 
-*True by definition.* MSC 20C05 (Group rings of finite groups and their modules (group-theoretic aspects)). arXiv math.RT. Level 2: later undergraduate.
+*True by definition.* MSC 20C05 (Group rings of finite groups and their modules (group-theoretic aspects)). arXiv math.RT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Induce from a subgroup H of G by placing one copy of the H-space at each left coset tH, for chosen representatives t. An element g carries the copy at tH to the copy at gtH = sH, acting there by s⁻¹gt ∈ H.
 
@@ -809,7 +809,7 @@
 
 **Remember:** The induced representation Ind V from H to G over 𝕂 is 𝕂\[G\] ⊗ V over 𝕂\[H\], with G acting by left multiplication on 𝕂\[G\].
 
-*True by definition.* MSC 20C05 (Group rings of finite groups and their modules (group-theoretic aspects)), 16D20. arXiv math.RT, math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20C05 (Group rings of finite groups and their modules (group-theoretic aspects)), 16D20. arXiv math.RT, math.GR. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** Let V be a representation of a subgroup H of G over a field 𝕂. The induced representation Ind V is 𝕂\[G\] ⊗ V over 𝕂\[H\], with G multiplying the first factor on the left.
 
@@ -827,7 +827,7 @@
 
 **Remember:** The group algebra k\[G\] over a field k is the vector space with basis G whose multiplication extends the group law linearly.
 
-*True by definition.* MSC 20C05 (Group rings of finite groups and their modules (group-theoretic aspects)). arXiv math.RT. Level 2: later undergraduate.
+*True by definition.* MSC 20C05 (Group rings of finite groups and their modules (group-theoretic aspects)). arXiv math.RT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The group algebra k\[G\] over a field k is the vector space with the group elements as a basis. Its multiplication is the group law, extended linearly.
 
@@ -843,7 +843,7 @@
 
 **Remember:** Induction from H to G takes k\[G\] ⊗ V modulo gh ⊗ v = g ⊗ hv, with G multiplying the first factor.
 
-*True by definition.* MSC 20C05 (Group rings of finite groups and their modules (group-theoretic aspects)). arXiv math.RT. Level 2: later undergraduate.
+*True by definition.* MSC 20C05 (Group rings of finite groups and their modules (group-theoretic aspects)). arXiv math.RT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Induction from H to G takes k\[G\] ⊗ V modulo the relations gh ⊗ v = g ⊗ hv, with G multiplying the first factor.
 
@@ -859,7 +859,7 @@
 
 **Remember:** The complex group algebra ℂ\[G\] has basis G with the group law extended bilinearly, and its modules are G-representations.
 
-*Makes the theorem clean to state or prove.* MSC 20C05 (Group rings of finite groups and their modules (group-theoretic aspects)), 16S34. arXiv math.RT, math.RA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 20C05 (Group rings of finite groups and their modules (group-theoretic aspects)), 16S34. arXiv math.RT, math.RA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The complex group algebra ℂ\[G\] of a finite group G has basis G, with the group law extended bilinearly. A complex representation of G is the same as a module over ℂ\[G\].
 
@@ -877,7 +877,7 @@
 
 **Remember:** Induction from H to G uses symbols \[g, v\] linear in v with \[gh, v\] = \[g, hv\] for h ∈ H, and G multiplying g on the left.
 
-*True by definition.* MSC 20C05 (Group rings of finite groups and their modules (group-theoretic aspects)). arXiv math.RT. Level 2: later undergraduate.
+*True by definition.* MSC 20C05 (Group rings of finite groups and their modules (group-theoretic aspects)). arXiv math.RT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Induction from a subgroup H of a finite group G uses symbols \[g, v\], linear in v, with \[gh, v\] = \[g, hv\] for h in H. The group G multiplies the first entry on the left.
 
@@ -895,7 +895,7 @@
 
 **Remember:** A character of a finite-dimensional complex G-representation maps g to its trace, the eigenvalue sum, with degree equal to the dimension.
 
-*True by definition. Confidence: medium.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The character of a finite-dimensional complex representation of a finite group sends each element g to the trace of the action of g. This trace is the sum of the eigenvalues of the action. The degree of the character is the dimension of the representation.
 
@@ -911,7 +911,7 @@
 
 **Remember:** The dual representation acts on linear functionals by (gφ)(v) = φ(g⁻¹v), giving inverse-transpose matrices and reciprocal eigenvalues.
 
-*True by definition.* MSC 20C15 (Ordinary representations and characters), 15A04. arXiv math.RT. Level 2: later undergraduate.
+*True by definition.* MSC 20C15 (Ordinary representations and characters), 15A04. arXiv math.RT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let a group G act on a finite-dimensional space V by matrices ρ(g). The dual representation is the action on linear functionals given by (gφ)(v) = φ(g⁻¹v). In the dual basis its matrices are the inverse transposes of the ρ(g). An eigenvalue α of ρ(g) becomes 1/α.
 
@@ -927,7 +927,7 @@
 
 **Remember:** A field is algebraically closed when every nonconstant polynomial over it has a root in the field.
 
-*Rules out counterexamples.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A field is algebraically closed if every nonconstant polynomial over it has a root in the field.
 
@@ -943,7 +943,7 @@
 
 **Remember:** A linear map S is an intertwining operator when Sρ(g) = π(g)S for all g; invertibility gives isomorphism, and characters are tr ρ(g).
 
-*True by definition.* MSC 20C15 (Ordinary representations and characters), 15A04. arXiv math.RT, math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20C15 (Ordinary representations and characters), 15A04. arXiv math.RT, math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let ρ and π be representations of a group G on vector spaces V and W. An intertwining operator from ρ to π is a linear map S from V to W that respects the two actions: Sρ(g) = π(g)S for every g in G. The representations are isomorphic if some intertwining operator is invertible. The character of a finite-dimensional representation sends g to the trace of ρ(g).
 
@@ -961,7 +961,7 @@
 
 **Remember:** Matrix coefficients of unitary G-representations are matrix entries in an orthonormal basis, and maps A: U → V average to the mean of V(g)AU(g⁻¹).
 
-*True by definition.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate.
+*True by definition.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let U be a finite-dimensional unitary representation of a finite group G, with an orthonormal basis. A matrix coefficient of U is an entry of the matrix of U(g), as a function of g. The average of a linear map A from U to another such representation V is the mean over g of V(g) A U(g⁻¹).
 
@@ -977,7 +977,7 @@
 
 **Remember:** The averaging operator of a complex finite-group representation is the mean of its action maps, and fixed vectors are fixed by every group element.
 
-*True by definition.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate.
+*True by definition.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a complex representation of a finite group, the averaging operator is the sum of the action maps divided by the group order. A fixed vector is a vector that every group element fixes.
 
@@ -993,7 +993,7 @@
 
 **Remember:** For a finite-dimensional irreducible complex representation π, central elements z act as scalars defining the central character into nonzero complex numbers.
 
-*True by definition.* MSC 20C15 (Ordinary representations and characters), 20C05. arXiv math.RT, math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20C15 (Ordinary representations and characters), 20C05. arXiv math.RT, math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let π be an irreducible finite-dimensional complex representation of a group G. Each element z of the centre of G commutes with every group element, so by Schur's lemma π(z) is a scalar multiple of the identity. The central character of π sends z to this scalar, and it is a homomorphism from the centre to the nonzero complex numbers. For GL<sub>n</sub>, the central elements are the scalar matrices zI.
 
@@ -1011,7 +1011,7 @@
 
 **Remember:** For an irreducible degree-d character χ of finite G, its character average on ρ is (d/\|G\|) ∑ c(g)ρ(g) with c(g) the conjugate of χ(g).
 
-*True by definition.* MSC 20C15 (Ordinary representations and characters), 20C05. arXiv math.RT. Level 2: later undergraduate.
+*True by definition.* MSC 20C15 (Ordinary representations and characters), 20C05. arXiv math.RT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let χ be an irreducible complex character of degree d of a finite group G, and ρ a representation of G. The character average of χ on ρ is the operator (d/\|G\|) ∑ c(g) ρ(g), summed over g in G. Here c(g) is the complex conjugate of χ(g).
 
@@ -1027,7 +1027,7 @@
 
 **Remember:** A class function is constant on conjugacy classes, its inner product averages f times g's conjugate, and a character is the action's trace.
 
-*True by definition.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate.
+*True by definition.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A class function on a finite group is a function that is constant on conjugacy classes. The inner product of two complex class functions is the group average of the first times the complex conjugate of the second. The character of a representation sends g to the trace of its action, and it is a class function.
 
@@ -1043,7 +1043,7 @@
 
 **Remember:** G acts on linear maps f: V → W by conjugation f ↦ σ(g)fρ(g⁻¹), and maps of representations satisfy σ(g)f = fρ(g) for all g.
 
-*True by definition. Confidence: medium.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let ρ and σ be representations of a finite group G on finite-dimensional complex spaces V and W. The conjugation action of G on linear maps f from V to W sends f to σ(g) f ρ(g⁻¹). A map of representations is a linear map f with σ(g) f = f ρ(g) for all g.
 
@@ -1059,7 +1059,7 @@
 
 **Remember:** The Schur inner product ⟨V, W⟩ is the dimension of G-commuting maps V → W, extending bilinearly to formal differences in the representation ring.
 
-*True by definition.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate.
+*True by definition.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let V and W be finite-dimensional complex representations of a finite group G. Their Schur inner product ⟨V,W⟩ is the dimension of the space of linear maps from V to W that commute with G. It extends by bilinearity to the representation ring, the group of formal differences of representations.
 
@@ -1075,7 +1075,7 @@
 
 **Remember:** The induced class function θᴳ of an H-character θ is defined by ⟨θᴳ, χ⟩ = ⟨θ, χ restricted to H⟩ for all irreducible characters χ of G.
 
-*True by definition.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT, math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT, math.GR. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** Let θ be a complex character of a subgroup H of a finite group G. The induced class function θᴳ on G has ⟨θᴳ,χ⟩ = ⟨θ,χ restricted to H⟩ for each irreducible character χ of G. Here ⟨·,·⟩ is the inner product of class functions, the group average of the first times the conjugate of the second.
 
@@ -1091,7 +1091,7 @@
 
 **Remember:** An algebraic integer is a root of a monic integer polynomial, and a character value at g is the action's trace, its eigenvalue sum.
 
-*True by definition.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate.
+*True by definition.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An algebraic integer is a complex number that is a root of a monic polynomial with integer coefficients. The character value at g is the trace of the action of g, which is the sum of its eigenvalues.
 
@@ -1107,7 +1107,7 @@
 
 **Remember:** The normalized character of a nonzero complex finite-group representation at g is the trace divided by degree, the eigenvalue average.
 
-*True by definition. Confidence: medium.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a nonzero complex representation of a finite group, the normalized character at g is the trace of g divided by the degree. It is the average of the eigenvalues of the action of g.
 
@@ -1123,7 +1123,7 @@
 
 **Remember:** The isotypic component of an irreducible W in V is the sum of all invariant subspaces of V isomorphic to W.
 
-*True by definition.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate.
+*True by definition.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The isotypic component of an irreducible representation W in a representation V is the sum of all invariant subspaces of V isomorphic to W. It takes every copy at once instead of choosing some.
 
@@ -1139,7 +1139,7 @@
 
 **Remember:** The Frobenius–Schur indicator of irreducible complex V is invariant symmetric minus alternating bilinear form dimensions, where invariance means B(gv, gw) = B(v, w).
 
-*True by definition.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate.
+*True by definition.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let V be an irreducible complex representation of a finite group G. A bilinear form B on V is invariant when B(gv,gw) = B(v,w) for all g, v, w. The Frobenius–Schur indicator of V is the dimension of its invariant symmetric forms minus that of its invariant alternating forms.
 
@@ -1155,7 +1155,7 @@
 
 **Remember:** The regular representation of finite G is the complex space ℂ\[G\] with basis G under left multiplication, and a G-map is a linear map commuting with G.
 
-*True by definition.* MSC 20C15 (Ordinary representations and characters), 16S34. arXiv math.RT. Level 2: later undergraduate.
+*True by definition.* MSC 20C15 (Ordinary representations and characters), 16S34. arXiv math.RT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The regular representation of a finite group G is the group algebra ℂ\[G\], the complex space with basis G, with G acting by left multiplication. A G-map is a linear map that commutes with the action of G.
 
@@ -1171,7 +1171,7 @@
 
 **Remember:** The augmentation subspace has zero coordinate sum, and a transitive action is doubly transitive when ordered pairs form two orbits: diagonal and distinct.
 
-*True by definition. Confidence: medium.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let a finite group act transitively on a finite set X, and so on the complex space with basis X. The augmentation subspace holds the vectors whose coordinates sum to zero. The action is doubly transitive when it has exactly two orbits on ordered pairs: the diagonal and the pairs of distinct points.
 
@@ -1187,7 +1187,7 @@
 
 **Remember:** The outer tensor product of representations V of G and W of H is V ⊗ W for G × H, where (g, h) acts as g on V and h on W.
 
-*Makes the theorem clean to state or prove.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The outer tensor product of representations V of G and W of H is the representation V ⊗ W of G × H. The pair (g, h) acts as g on V and h on W.
 
@@ -1203,7 +1203,7 @@
 
 **Remember:** Inflating a G/N-representation to G makes g act as its coset gN, and a character's kernel is the elements acting as the identity.
 
-*True by definition.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate.
+*True by definition.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** For a normal subgroup N of G, a representation of G/N inflates to G by letting each g act as its coset gN does. The kernel of a character is the set of elements that act as the identity in its representation.
 
@@ -1219,7 +1219,7 @@
 
 **Remember:** On V ⊗ V, the factor swap S cuts out the symmetric and exterior squares as its +1 and −1 eigenspaces via (1 ± S)/2.
 
-*True by definition.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate.
+*True by definition.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a finite-dimensional complex representation V, the swap S exchanges the two factors of V ⊗ V. The symmetric square and the exterior square are its +1 and −1 eigenspaces, cut out by the projections (1 + S)/2 and (1 − S)/2.
 
@@ -1235,7 +1235,7 @@
 
 **Remember:** The representation induced from a k\[H\]-module W to G is k\[G\] ⊗ W over k\[H\], with G multiplying the factor k\[G\] on the left.
 
-*True by definition.* MSC 20C15 (Ordinary representations and characters), 16S34. arXiv math.RT, math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20C15 (Ordinary representations and characters), 16S34. arXiv math.RT, math.GR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let k be a field and H a subgroup of a group G. The representation induced from a k\[H\]-module W is k\[G\] ⊗ W, with the tensor product taken over k\[H\]. The group G acts by left multiplication on the factor k\[G\].
 
@@ -1251,7 +1251,7 @@
 
 **Remember:** The tensor product representation of actions A(g) on V and B(g) on W sends v ⊗ w to A(g)v ⊗ B(g)w.
 
-*True by definition.* MSC 20C15 (Ordinary representations and characters), 15A69. arXiv math.RT. Level 2: later undergraduate.
+*True by definition.* MSC 20C15 (Ordinary representations and characters), 15A69. arXiv math.RT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let a group G act on spaces V and W by matrices A(g) and B(g). The tensor product representation is the action on V ⊗ W in which g sends v ⊗ w to A(g)v ⊗ B(g)w. If Av = αv and Bw = βw, then A ⊗ B sends v ⊗ w to αβ(v ⊗ w).
 
@@ -1267,7 +1267,7 @@
 
 **Remember:** On a finite group, a class function's squared norm averages its squared absolute value, and a virtual character is an integer combination of irreducible characters.
 
-*True by definition.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate.
+*True by definition.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For a finite group, the squared norm of a class function is the group average of its squared absolute value. A virtual character is an integer combination of irreducible characters.
 
@@ -1283,7 +1283,7 @@
 
 **Remember:** For a finite group G, the group algebra ℂ\[G\] extends G's product linearly on complex basis G, and its centre commutes with every element of ℂ\[G\].
 
-*True by definition. Confidence: medium.* MSC 20C15 (Ordinary representations and characters), 16S34. arXiv math.RT. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 20C15 (Ordinary representations and characters), 16S34. arXiv math.RT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The group algebra ℂ\[G\] of a finite group G is the complex space with basis G, with the product of G extended linearly. Its centre is the set of elements that commute with every element of ℂ\[G\].
 
@@ -1299,7 +1299,7 @@
 
 **Remember:** Scaling each conjugacy-class column C of the irreducible-character table by √(\|C\|/\|G\|) turns character inner products into row Hermitian inner products.
 
-*True by definition.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate.
+*True by definition.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In the character table, the rows are the irreducible characters and the columns are the conjugacy classes. Weight it by multiplying the column of each class C by √(\|C\|/\|G\|), so the character inner product becomes the ordinary Hermitian inner product of rows.
 
@@ -1315,7 +1315,7 @@
 
 **Remember:** A finite group is solvable if a chain from 1 to G, each normal in the next, has abelian quotients; composition factors are the simple quotients of an unrefinable chain.
 
-*True by definition.* MSC 20D10 (Finite solvable groups, theory of formations, Schunck classes, Fitting classes, π-length, ranks). arXiv math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20D10 (Finite solvable groups, theory of formations, Schunck classes, Fitting classes, π-length, ranks). arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A finite group G is solvable if a chain of subgroups runs from 1 to G, each normal in the next, with abelian quotients. Its composition factors are the quotients of a composition series, a chain that cannot be refined. So each factor is simple, with no proper nontrivial normal subgroup.
 
@@ -1333,7 +1333,7 @@
 
 **Remember:** For primes p &lt; q, a homomorphism α: C<sub>p</sub> → Aut(C<sub>q</sub>) defines a semidirect product on C<sub>q</sub> × C<sub>p</sub> with multiplication (x, a)(y, b) = (x·α(a)(y), ab).
 
-*Rules out counterexamples.* MSC 20D20 (Sylow subgroups, Sylow properties, π-groups, π-structure), 20E22. arXiv math.GR. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 20D20 (Sylow subgroups, Sylow properties, π-groups, π-structure), 20E22. arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let Cₙ denote the cyclic group of order n. For primes p &lt; q, a homomorphism α from Cₚ to Aut(C<sub>q</sub>) defines a semidirect product on the set C<sub>q</sub> × Cₚ. Its product is (x,a)(y,b) = (x·α(a)(y), ab).
 
@@ -1349,7 +1349,7 @@
 
 **Remember:** A Hall π-subgroup of a finite group has order using only primes in π and index using none.
 
-*Makes the theorem clean to state or prove.* MSC 20D20 (Sylow subgroups, Sylow properties, π-groups, π-structure), 20D10. arXiv math.GR. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 20D20 (Sylow subgroups, Sylow properties, π-groups, π-structure), 20D10. arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a set of primes π, a Hall π-subgroup of a finite group G has order using only primes in π and index using none. So it contains the full power of each prime in π that divides \|G\|, as a Sylow subgroup does for one prime (our own).
 
@@ -1367,7 +1367,7 @@
 
 **Remember:** A Sylow p-subgroup P of finite G has order the largest power of p dividing \|G\|, and Q fixes the left coset gP when qgP = gP for all q ∈ Q.
 
-*True by definition.* MSC 20D20 (Sylow subgroups, Sylow properties, π-groups, π-structure). arXiv math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20D20 (Sylow subgroups, Sylow properties, π-groups, π-structure). arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Sylow p-subgroup P of a finite group G is a subgroup whose order is the largest power of p dividing \|G\|. A subgroup Q fixes the left coset gP when qgP = gP for every q in Q.
 
@@ -1385,7 +1385,7 @@
 
 **Remember:** A Sylow p-subgroup of a finite group has p-power order and index, its number of cosets, prime to p.
 
-*True by definition.* MSC 20D20 (Sylow subgroups, Sylow properties, π-groups, π-structure). arXiv math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20D20 (Sylow subgroups, Sylow properties, π-groups, π-structure). arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a prime p, a Sylow p-subgroup of a finite group is a subgroup of p-power order whose index is prime to p. The index of a subgroup is the number of its cosets.
 
@@ -1401,7 +1401,7 @@
 
 **Remember:** A normal Hall subgroup N of a finite group G has order coprime to its index, and a complement is a subgroup K with N ∩ K trivial and NK = G.
 
-*Makes the theorem clean to state or prove.* MSC 20D20 (Sylow subgroups, Sylow properties, π-groups, π-structure), 20E22. arXiv math.GR. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 20D20 (Sylow subgroups, Sylow properties, π-groups, π-structure), 20E22. arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A normal Hall subgroup N of a finite group G is a normal subgroup whose order is coprime to its index. A complement of N is a subgroup K with N ∩ K trivial and NK = G. Then G is a semidirect product of N and K.
 
@@ -1417,7 +1417,7 @@
 
 **Remember:** A subgroup N of G is normal when gNg⁻¹ = N for all g ∈ G, and a Sylow p-subgroup of finite G has order the largest power of p dividing \|G\|.
 
-*Rules out counterexamples.* MSC 20D20 (Sylow subgroups, Sylow properties, π-groups, π-structure). arXiv math.GR. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 20D20 (Sylow subgroups, Sylow properties, π-groups, π-structure). arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A subgroup N of G is normal if gNg⁻¹ = N for every g in G. A Sylow p-subgroup of a finite group is a subgroup whose order is the largest power of p dividing the group order.
 
@@ -1433,7 +1433,7 @@
 
 **Remember:** The normalizer of P in G consists of all g with gPg⁻¹ = P, and a Sylow p-subgroup has order the largest power of p dividing the group order.
 
-*True by definition.* MSC 20D20 (Sylow subgroups, Sylow properties, π-groups, π-structure). arXiv math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20D20 (Sylow subgroups, Sylow properties, π-groups, π-structure). arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The normalizer of a subgroup P of G is its stabilizer when G acts on subgroups by conjugation: the elements g with gPg⁻¹ = P. A Sylow p-subgroup has order the largest power of p dividing the group order.
 
@@ -1451,7 +1451,7 @@
 
 **Remember:** Take all p-tuples of elements in finite G whose product is the identity, and rotate each by moving its first entry to the end.
 
-*True by definition.* MSC 20D20 (Sylow subgroups, Sylow properties, π-groups, π-structure). arXiv math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20D20 (Sylow subgroups, Sylow properties, π-groups, π-structure). arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a prime p and a finite group G, take the ordered lists of p elements of G whose product is the identity. Rotating such a list moves its first entry to the end and gives another such list (our own).
 
@@ -1469,7 +1469,7 @@
 
 **Remember:** For the largest power q of a prime p dividing \|G\|, G translates q-element subsets S to gS, and the stabilizer of S is all g with gS = S.
 
-*True by definition.* MSC 20D20 (Sylow subgroups, Sylow properties, π-groups, π-structure). arXiv math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20D20 (Sylow subgroups, Sylow properties, π-groups, π-structure). arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let q be the largest power of a prime p dividing the order of a finite group G. The translation action of G on its q-element subsets sends S to gS. The stabilizer of S is the subgroup of elements g with gS = S.
 
@@ -1487,7 +1487,7 @@
 
 **Remember:** The Frattini subgroup Φ(G) is the intersection of G's maximal subgroups, or G when none exist, and a non-generator x can be omitted whenever S ∪ {x} generates G.
 
-*True by definition.* MSC 20D25 (Special subgroups (Frattini, Fitting, etc.)), 20E28. arXiv math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20D25 (Special subgroups (Frattini, Fitting, etc.)), 20E28. arXiv math.GR. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The Frattini subgroup Φ(G) is the intersection of all maximal subgroups of G. It is G itself when G has no maximal subgroup, as an empty intersection. A non-generator is an element x such that every set S for which S ∪ {x} generates G already generates G.
 
@@ -1503,7 +1503,7 @@
 
 **Remember:** A reduced word in free-group generators has no adjacent inverse letters, and is cyclically reduced when nonempty with first and last letters not inverses.
 
-*Rules out counterexamples.* MSC 20E05 (Free nonabelian groups). arXiv math.GR. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 20E05 (Free nonabelian groups). arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A reduced word in the generators of a free group and their inverses has no letter next to its inverse. A reduced word is cyclically reduced if it is nonempty and its first and last letters are not inverses.
 
@@ -1519,7 +1519,7 @@
 
 **Remember:** The abelianization Gᵃᵇ is an abelian group with a homomorphism from G through which every map from G to an abelian group factors uniquely.
 
-*True by definition.* MSC 20E05 (Free nonabelian groups). arXiv math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20E05 (Free nonabelian groups). arXiv math.GR. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The abelianization of a group G is an abelian group Gᵃᵇ with a homomorphism from G. Every homomorphism from G to an abelian group factors through it in exactly one way. One model is G divided by its commutator subgroup, the subgroup generated by the elements xyx⁻¹y⁻¹.
 
@@ -1535,7 +1535,7 @@
 
 **Remember:** A group F is free with free basis S ⊂ F if every function from S to any group extends uniquely to a homomorphism out of F.
 
-*True by definition. Confidence: medium.* MSC 20E05 (Free nonabelian groups). arXiv math.GR. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 20E05 (Free nonabelian groups). arXiv math.GR. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** Let S be a subset of a group F. The subset S is a free basis of F if every function from S to a group extends uniquely to a homomorphism from F. A free group is a group that has a free basis.
 
@@ -1551,7 +1551,7 @@
 
 **Remember:** The free group F(S) on a set S contains S so that every function from S to a group extends to a unique homomorphism from F(S).
 
-*True by definition. Confidence: medium.* MSC 20E05 (Free nonabelian groups). arXiv math.GR. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 20E05 (Free nonabelian groups). arXiv math.GR. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The free group F(S) on a set S contains S, and every function from S to a group extends to exactly one homomorphism from F(S). So a homomorphism out of F(S) is just a choice of image for each element of S.
 
@@ -1567,7 +1567,7 @@
 
 **Remember:** The free groupoid on a directed graph has vertices as objects and reduced two-way paths, with no edge next to its reverse, as arrows, and reduced loops as vertex groups.
 
-*True by definition.* MSC 20E05 (Free nonabelian groups), 18B40. arXiv math.GR, math.AT. Level 2: later undergraduate.
+*True by definition.* MSC 20E05 (Free nonabelian groups), 18B40. arXiv math.GR, math.AT. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The free groupoid on a directed graph has the vertices as objects and the reduced paths as arrows. A path may use edges backwards, and a reduced path has no edge next to its own reverse. The vertex group at a vertex is the group of reduced loops at that vertex.
 
@@ -1586,7 +1586,7 @@
 
 **Remember:** The free group on S is the reduced words in S and formal inverses having no adjacent inverse letters, multiplied by joining and canceling inverse pairs.
 
-*True by definition.* MSC 20E05 (Free nonabelian groups), 20F10. arXiv math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20E05 (Free nonabelian groups), 20F10. arXiv math.GR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A reduced word on S is a string of letters from S and their formal inverses, with no letter next to its inverse. The free group on S is the set of reduced words. To multiply, join two words and cancel adjacent inverse pairs until none remain.
 
@@ -1602,7 +1602,7 @@
 
 **Remember:** Every map S → G extends uniquely to F(S) → G, and a presentation ⟨S \| R⟩ is F(S) modulo the normal closure of R, the smallest normal subgroup containing R.
 
-*True by definition.* MSC 20E05 (Free nonabelian groups), 20F05. arXiv math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20E05 (Free nonabelian groups), 20F05. arXiv math.GR. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The free group F(S) on a set S has a universal property. Every function from S to a group G extends to a unique homomorphism F(S) → G. A presentation ⟨S \| R⟩ is the quotient of F(S) by the normal closure of R, the smallest normal subgroup containing R.
 
@@ -1620,7 +1620,7 @@
 
 **Remember:** The free product of groups Gᵢ has a homomorphism from each Gᵢ so that any family of homomorphisms Gᵢ → H extends uniquely to the free product.
 
-*True by definition. Confidence: medium.* MSC 20E06 (Free products of groups, free products with amalgamation, Higman-Neumann-Neumann extensions, and generalizations). arXiv math.GR. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 20E06 (Free products of groups, free products with amalgamation, Higman-Neumann-Neumann extensions, and generalizations). arXiv math.GR. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The free product of groups Gᵢ is a group with a homomorphism from each Gᵢ. Any family of homomorphisms from the Gᵢ into one group H extends to exactly one homomorphism from the free product.
 
@@ -1636,7 +1636,7 @@
 
 **Remember:** The normal core of H in G is the intersection of all conjugates gHg⁻¹, and a ∈ G acts on left cosets of H by sending gH to agH.
 
-*True by definition.* MSC 20E07 (Subgroup theorems; subgroup growth). arXiv math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20E07 (Subgroup theorems; subgroup growth). arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The normal core of a subgroup H of G is the intersection of all its conjugates gHg⁻¹. An element a of G acts on the left cosets of H by sending gH to agH.
 
@@ -1654,7 +1654,7 @@
 
 **Remember:** A composition series is an unrefinable strict subnormal chain from the identity to the group, each subgroup normal in the next.
 
-*True by definition.* MSC 20E15 (Chains and lattices of subgroups, subnormal subgroups), 20E32. arXiv math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20E15 (Chains and lattices of subgroups, subnormal subgroups), 20E32. arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** In a subnormal chain of subgroups, each subgroup is normal in the next. A composition series is a strict subnormal chain from the identity to the group into which no further subgroup can be inserted.
 
@@ -1672,7 +1672,7 @@
 
 **Remember:** For a normal subgroup N of G, the projection π sends g to gN, and the full preimage π⁻¹(T) of a set T of cosets is the union of those cosets.
 
-*True by definition.* MSC 20E15 (Chains and lattices of subgroups, subnormal subgroups), 20A05. arXiv math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20E15 (Chains and lattices of subgroups, subnormal subgroups), 20A05. arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For N normal in G, the projection π sends g to its coset gN. The full preimage π⁻¹(T) of a set T of cosets is the union of those cosets.
 
@@ -1688,7 +1688,7 @@
 
 **Remember:** A surjective homomorphism q: G → H splits if it has a section, meaning a homomorphism s: H → G with q(s(h)) = h for every h ∈ H.
 
-*Rules out counterexamples.* MSC 20E22 (Extensions, wreath products, and other compositions of groups). arXiv math.GR. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 20E22 (Extensions, wreath products, and other compositions of groups). arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let q be a surjective homomorphism from G to H. A section of q is a homomorphism s from H to G with q(s(h)) = h for all h. The homomorphism q splits if it has a section.
 
@@ -1706,7 +1706,7 @@
 
 **Remember:** An H-action by automorphisms φ(h) on N with φ(hk) = φ(h)φ(k) defines the semidirect product on N × H via (n, h)(m, k) = (n·φ(h)(m), hk).
 
-*Rules out counterexamples.* MSC 20E22 (Extensions, wreath products, and other compositions of groups). arXiv math.GR. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 20E22 (Extensions, wreath products, and other compositions of groups). arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An action of a group H on a group N by automorphisms gives each h an automorphism φ(h) of N, with φ(hk) = φ(h)φ(k). The semidirect product multiplication on pairs in N × H is (n, h)(m, k) = (n·φ(h)(m), hk).
 
@@ -1724,7 +1724,7 @@
 
 **Remember:** G is the internal direct product of subgroups N and H when every element is uniquely nh with N commuting with H, making (n, h) ↦ nh an isomorphism.
 
-*Rules out counterexamples.* MSC 20E22 (Extensions, wreath products, and other compositions of groups). arXiv math.GR. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 20E22 (Extensions, wreath products, and other compositions of groups). arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** G is the internal direct product of subgroups N and H if each element is uniquely nh, with n in N and h in H. Also, every element of N commutes with every element of H, so (n, h) ↦ nh is an isomorphism from N × H to G.
 
@@ -1740,7 +1740,7 @@
 
 **Remember:** A group is residually finite if every nonidentity element survives in some finite quotient, and has the Hopf property if every self-surjection is injective.
 
-*True by definition. Confidence: medium.* MSC 20E26 (Residual properties and generalizations; residually finite groups), 20E36. arXiv math.GR. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 20E26 (Residual properties and generalizations; residually finite groups), 20E36. arXiv math.GR. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A group is residually finite if every element other than the identity has a nonidentity image in some finite quotient. It has the Hopf property if every surjective homomorphism from the group to itself is injective, hence an isomorphism.
 
@@ -1758,7 +1758,7 @@
 
 **Remember:** Under G's conjugation action sending x to gxg⁻¹, the orbit of x is its conjugacy class and its stabilizer is its centralizer, all elements commuting with x.
 
-*True by definition.* MSC 20E45 (Conjugacy classes for groups). arXiv math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20E45 (Conjugacy classes for groups). arXiv math.GR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Let G act on itself by conjugation, so g sends x to gxg⁻¹. The conjugacy class of x is its orbit, and the centralizer of x, the elements commuting with x, is its stabilizer (our own).
 
@@ -1774,7 +1774,7 @@
 
 **Remember:** A presented group quotients the free group on its generators by the normal closure of its relator words, the smallest normal subgroup containing them.
 
-*True by definition.* MSC 20F05 (Generators, relations, and presentations of groups), 20E05. arXiv math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20F05 (Generators, relations, and presentations of groups), 20E05. arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A presentation sets certain words in the generators, the relators, equal to the identity. The presented group is the free group on the generators divided by the normal closure of the relators, the smallest normal subgroup that contains them.
 
@@ -1790,7 +1790,7 @@
 
 **Remember:** Homomorphisms out of the group presented by generators S and relators R correspond to assignments S → H sending every word in R to the identity.
 
-*True by definition. Confidence: medium.* MSC 20F05 (Generators, relations, and presentations of groups). arXiv math.GR. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 20F05 (Generators, relations, and presentations of groups). arXiv math.GR. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The group with generators S and relators R is characterised by its maps out. For every group H, its homomorphisms to H match the assignments S → H under which every word in R evaluates to the identity.
 
@@ -1808,7 +1808,7 @@
 
 **Remember:** The group with generators S and relators R is defined by its maps to any group H matching assignments S → H that send all relators in R to the identity.
 
-*True by definition. Confidence: medium.* MSC 20F05 (Generators, relations, and presentations of groups), 20E06. arXiv math.GR. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 20F05 (Generators, relations, and presentations of groups), 20E06. arXiv math.GR. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The group with generators S and relators R is characterised by its maps out. For every group H, its homomorphisms to H match the assignments S → H under which every word in R evaluates to the identity.
 
@@ -1824,7 +1824,7 @@
 
 **Remember:** The derived series repeatedly takes the subgroup generated by commutators x⁻¹y⁻¹xy, and a group is solvable when this reaches the identity in finitely many steps.
 
-*True by definition.* MSC 20F16 (Solvable groups, supersolvable groups). arXiv math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20F16 (Solvable groups, supersolvable groups). arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The derived series of a group starts with the group and replaces each term by the subgroup generated by its commutators x⁻¹y⁻¹xy. A group is solvable when this series reaches the identity in finitely many steps.
 
@@ -1840,7 +1840,7 @@
 
 **Remember:** Solvable groups are the smallest class containing all abelian groups and closed under extensions with normal kernel and quotient.
 
-*True by definition.* MSC 20F16 (Solvable groups, supersolvable groups), 20E22. arXiv math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20F16 (Solvable groups, supersolvable groups), 20E22. arXiv math.GR. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** The solvable groups are the smallest class of groups that contains all abelian groups and is closed under extensions. Here G is an extension of Q by N when G has a normal subgroup isomorphic to N with quotient isomorphic to Q.
 
@@ -1856,7 +1856,7 @@
 
 **Remember:** A finite group is supersolvable when a normal subgroup chain from 1 to G has prime-order successive quotients.
 
-*Rules out counterexamples.* MSC 20F16 (Solvable groups, supersolvable groups). arXiv math.GR. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 20F16 (Solvable groups, supersolvable groups). arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A finite group G is supersolvable if it has a chain of normal subgroups from 1 to G whose successive quotients have prime order.
 
@@ -1872,7 +1872,7 @@
 
 **Remember:** A solvable group has a chain from 1 to G, each normal in the next with abelian quotients; radical solvability writes roots via field operations and n-th roots.
 
-*Makes the theorem clean to state or prove.* MSC 20F16 (Solvable groups, supersolvable groups), 12F10. arXiv math.GR, math.AC. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 20F16 (Solvable groups, supersolvable groups), 12F10. arXiv math.GR, math.AC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A group G is solvable if a chain of subgroups runs from 1 to G, each normal in the next, with abelian quotients. A polynomial equation is solvable by radicals if its roots can be written with field operations and n-th roots.
 
@@ -1890,7 +1890,7 @@
 
 **Remember:** The derived series iterates the subgroup generated by commutators x⁻¹y⁻¹xy, and a group is solvable when this reaches 1 in finitely many steps.
 
-*True by definition.* MSC 20F16 (Solvable groups, supersolvable groups). arXiv math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20F16 (Solvable groups, supersolvable groups). arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The derived series starts with the group and replaces each term by the subgroup generated by all commutators x⁻¹y⁻¹xy in that term. A group is solvable if this reaches the identity subgroup after finitely many steps.
 
@@ -1908,7 +1908,7 @@
 
 **Remember:** A group is nilpotent if finitely many central extensions, surjections with central kernel, build it from 1, the fewest steps being its class.
 
-*True by definition.* MSC 20F18 (Nilpotent groups), 20E22. arXiv math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20F18 (Nilpotent groups), 20E22. arXiv math.GR. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A group is nilpotent if a finite chain of central extensions builds it from the trivial group. Each step is a surjection onto the previous group whose kernel lies in the centre. The nilpotency class is the least number of such steps.
 
@@ -1924,7 +1924,7 @@
 
 **Remember:** The upper central series starts at 1 and lifts elements whose commutators with all of G lie in the previous term, reaching G finitely if nilpotent.
 
-*Rules out counterexamples.* MSC 20F18 (Nilpotent groups). arXiv math.GR. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 20F18 (Nilpotent groups). arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The upper central series of a group G starts with the identity subgroup. The term after Z consists of the elements g whose commutators ghg⁻¹h⁻¹ lie in Z for every h in G. A group is nilpotent if this series reaches the whole group in finitely many steps.
 
@@ -1940,7 +1940,7 @@
 
 **Remember:** Artin’s presentation of the braid group Bₙ uses generators σ₁, …, σₙ₋₁ where nonadjacent generators commute and adjacent ones obey σᵢσᵢ₊₁σᵢ = σᵢ₊₁σᵢσᵢ₊₁.
 
-*True by definition.* MSC 20F36 (Braid groups; Artin groups). arXiv math.GR, math.GT. Level 2: later undergraduate.
+*True by definition.* MSC 20F36 (Braid groups; Artin groups). arXiv math.GR, math.GT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Artin presentation of the braid group Bₙ has generators σ₁, …, σₙ₋₁. Nonadjacent generators commute, and adjacent ones satisfy σᵢσᵢ₊₁σᵢ = σᵢ₊₁σᵢσᵢ₊₁.
 
@@ -1958,7 +1958,7 @@
 
 **Remember:** In a finite Weyl group generated by root reflections, an element's sign is its determinant ±1 and its length ℓ(w) is the fewest simple reflections multiplying to w.
 
-*True by definition. Confidence: medium.* MSC 20F55 (Reflection and Coxeter groups (group-theoretic aspects)). arXiv math.GR. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 20F55 (Reflection and Coxeter groups (group-theoretic aspects)). arXiv math.GR. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A finite Weyl group W is the group generated by the reflections in the roots of a root system. The sign of an element w of W is its determinant, which is ±1. The length ℓ(w) is the least number of simple reflections, a fixed generating set of reflections, with product w.
 
@@ -1974,7 +1974,7 @@
 
 **Remember:** A Coxeter diagram gives order-2 generators for vertices that commute when unjoined and satisfy (st)ᵐ = 1 along m-labelled edges, except no relation for ∞.
 
-*True by definition.* MSC 20F55 (Reflection and Coxeter groups (group-theoretic aspects)). arXiv math.GR, math.MG. Level 2: later undergraduate.
+*True by definition.* MSC 20F55 (Reflection and Coxeter groups (group-theoretic aspects)). arXiv math.GR, math.MG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Coxeter diagram presents a group, its Coxeter group, with one generator of order two for each vertex. Generators s and t joined by an edge labelled m satisfy (st)ᵐ = 1, with no relation for the label ∞. Generators with no edge commute.
 
@@ -1990,7 +1990,7 @@
 
 **Remember:** In a finite real reflection group, mirrors are reflection hyperplanes cutting space into open chambers, and reflections in one chamber’s walls generate the group.
 
-*Makes the theorem clean to state or prove.* MSC 20F55 (Reflection and Coxeter groups (group-theoretic aspects)). arXiv math.GR, math.MG. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 20F55 (Reflection and Coxeter groups (group-theoretic aspects)). arXiv math.GR, math.MG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a finite real reflection group, a mirror is the fixed hyperplane of a reflection in the group. A chamber is one of the open regions cut out by all the mirrors. Fix a chamber C and generate the group by the reflections in the walls of C.
 
@@ -2006,7 +2006,7 @@
 
 **Remember:** The two-mirror Coxeter group has generators s and t with s² = t² = 1 and (st)ᵐ = 1, modeling mirrors at angle π/m with st rotating by 2π/m.
 
-*True by definition.* MSC 20F55 (Reflection and Coxeter groups (group-theoretic aspects)). arXiv math.GR, math.MG. Level 2: later undergraduate.
+*True by definition.* MSC 20F55 (Reflection and Coxeter groups (group-theoretic aspects)). arXiv math.GR, math.MG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The two-mirror Coxeter group is presented by generators s and t with relations s² = t² = 1 and (st)ᵐ = 1. It models two mirrors at angle π/m, where st is the rotation by 2π/m (our own).
 
@@ -2024,7 +2024,7 @@
 
 **Remember:** The standard representation of GLₙ over F acts on column vectors in Fⁿ by matrix multiplication, restricting to any matrix subgroup inside GLₙ.
 
-*True by definition. Confidence: medium.* MSC 20G05 (Representation theory for linear algebraic groups), 15A04. arXiv math.RT. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 20G05 (Representation theory for linear algebraic groups), 15A04. arXiv math.RT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The standard representation of GLₙ over a field F is the action of invertible n × n matrices on column vectors in Fⁿ by matrix multiplication. For GL₃, a 3 × 3 matrix acts on a three-dimensional space. Each matrix group inside GLₙ gets a standard representation by restriction.
 
@@ -2040,7 +2040,7 @@
 
 **Remember:** SL<sub>n</sub>(F) is the group of n × n matrices over F with determinant 1, the kernel of det on GL<sub>n</sub>(F), preserving oriented volume when F = ℝ.
 
-*True by definition.* MSC 20G15 (Linear algebraic groups over arbitrary fields), 15A15. arXiv math.GR, math.RA. Level 2: later undergraduate.
+*True by definition.* MSC 20G15 (Linear algebraic groups over arbitrary fields), 15A15. arXiv math.GR, math.RA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a field F, SL<sub>n</sub>(F) is the group of n × n matrices over F with determinant 1. It is the kernel of the determinant, a group homomorphism from GL<sub>n</sub>(F) onto the nonzero elements of F. Over the real numbers, \|det A\| is the factor by which A scales volume and the sign of det A says whether A keeps orientation, so SL<sub>n</sub>(ℝ) consists of the matrices that preserve oriented volume.
 
@@ -2056,7 +2056,7 @@
 
 **Remember:** Sp<sub>2n</sub>(F) is the group of 2n × 2n matrices A solving AᵀJA = J that preserve a nondegenerate bilinear form with ω(v, v) = 0.
 
-*True by definition.* MSC 20G15 (Linear algebraic groups over arbitrary fields), 15A63, 51A50. arXiv math.GR, math.RA. Level 2: later undergraduate.
+*True by definition.* MSC 20G15 (Linear algebraic groups over arbitrary fields), 15A63, 51A50. arXiv math.GR, math.RA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An alternating form ω on a vector space is a bilinear form with ω(v, v) = 0 for every v. It is nondegenerate if only v = 0 pairs to zero with every vector. Write ω(v, w) = vᵀJw. The symplectic group Sp<sub>2n</sub>(F) consists of the 2n × 2n matrices that preserve a nondegenerate alternating form on F<sup>2n</sup>, and the equation is AᵀJA = J. In dimension 2 one takes J with rows (0, 1) and (−1, 0).
 
@@ -2072,7 +2072,7 @@
 
 **Remember:** GL<sub>n</sub>(F) is the group of invertible n × n matrices over F, whose columns form ordered bases of F<sup>n</sup> one-to-one.
 
-*True by definition.* MSC 20G40 (Linear algebraic groups over finite fields), 15A04. arXiv math.GR, math.RA. Level 2: later undergraduate.
+*True by definition.* MSC 20G40 (Linear algebraic groups over finite fields), 15A04. arXiv math.GR, math.RA. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For a field F, GL<sub>n</sub>(F) is the group of invertible n × n matrices with entries in F. These are the possible changes of basis of F<sup>n</sup>. A matrix is invertible exactly when its columns form a basis, so the elements of GL<sub>n</sub>(F) match the ordered bases of F<sup>n</sup> one to one.
 
@@ -2088,7 +2088,7 @@
 
 **Remember:** A wallpaper group consists of plane isometries whose translations form a 2D integer lattice, and its point group is the linear parts A of x ↦ Ax + b.
 
-*True by definition.* MSC 20H15 (Other geometric groups, including crystallographic groups). arXiv math.GR, math.MG. Level 2: later undergraduate.
+*True by definition.* MSC 20H15 (Other geometric groups, including crystallographic groups). arXiv math.GR, math.MG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A wallpaper group is a group of plane isometries whose translation vectors form a lattice, the integer combinations of two independent periods. Its point group is the set of linear parts A of its isometries x ↦ Ax + b.
 
@@ -2104,7 +2104,7 @@
 
 **Remember:** A complex affine form is a plane map z ↦ az + b or z ↦ a z̄ + b with \|a\| = 1, where z̄ is complex conjugation.
 
-*True by definition.* MSC 20H15 (Other geometric groups, including crystallographic groups). arXiv math.GR, math.MG. Level 2: later undergraduate.
+*True by definition.* MSC 20H15 (Other geometric groups, including crystallographic groups). arXiv math.GR, math.MG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Use a complex coordinate z in the plane. A complex affine form is a map z ↦ az + b or z ↦ a z̄ + b with \|a\| = 1. Here z̄ is the complex conjugate of z, its mirror image in the real axis.
 
@@ -2120,7 +2120,7 @@
 
 **Remember:** A wallpaper group is a discrete group of plane isometries with two independent translations, meaning nonzero translations all have length ≥ ε &gt; 0.
 
-*Rules out counterexamples.* MSC 20H15 (Other geometric groups, including crystallographic groups). arXiv math.GR, math.MG. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 20H15 (Other geometric groups, including crystallographic groups). arXiv math.GR, math.MG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A wallpaper group is a discrete group of plane isometries that contains two independent translations. Discrete means the identity is isolated, so every nonzero translation vector has length at least some fixed ε &gt; 0.
 
@@ -2136,7 +2136,7 @@
 
 **Remember:** A wallpaper quotient’s orbifold signature scores handles 2, crosscaps or mirrors 1, order-n cones 1 − 1/n, and π/n mirror corners (1 − 1/n)/2.
 
-*Makes the theorem clean to state or prove.* MSC 20H15 (Other geometric groups, including crystallographic groups). arXiv math.GR, math.MG. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 20H15 (Other geometric groups, including crystallographic groups). arXiv math.GR, math.MG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An orbifold signature lists the features of the quotient of the plane by a wallpaper group: handles, crosscaps, mirror boundaries, cone points and mirror corners. A handle costs 2, a crosscap or a mirror boundary costs 1, and an order-n cone point costs 1 − 1/n. A mirror corner of angle π/n costs half of that.
 
@@ -2154,7 +2154,7 @@
 
 **Remember:** For a finite group G of 3D origin rotations, a pole is a unit vector fixed by some nonidentity g ∈ G, with stabilizer the subgroup fixing it.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20H15 (Other geometric groups, including crystallographic groups). arXiv math.GR, math.MG. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20H15 (Other geometric groups, including crystallographic groups). arXiv math.GR, math.MG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let G be a finite group of rotations about the origin in three-space. A pole of G is a unit vector fixed by a nonidentity element of G. The stabilizer of a pole is the subgroup of elements that fix it.
 
@@ -2170,7 +2170,7 @@
 
 **Remember:** A finite plane point group is a finite group of orthogonal plane maps, each a rotation about the origin or a reflection across a line through it.
 
-*Makes the theorem clean to state or prove.* MSC 20H15 (Other geometric groups, including crystallographic groups). arXiv math.GR, math.MG. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 20H15 (Other geometric groups, including crystallographic groups). arXiv math.GR, math.MG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A finite plane point group is a finite group of orthogonal maps of the plane. Each orthogonal map of the plane is a rotation about the origin or a reflection in a line through the origin (our own).
 
@@ -2186,7 +2186,7 @@
 
 **Remember:** A screw displacement is a rotation about an axis line followed by a shift along that same line, where either angle or shift may be zero.
 
-*Makes the theorem clean to state or prove.* MSC 20H15 (Other geometric groups, including crystallographic groups). arXiv math.GR, math.MG. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 20H15 (Other geometric groups, including crystallographic groups). arXiv math.GR, math.MG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A screw displacement is a rotation about a line, called the axis, followed by a shift along that line. The rotation angle or the shift may be zero.
 
@@ -2202,7 +2202,7 @@
 
 **Remember:** The translation lattice of a wallpaper pattern is all vectors shifting it onto itself, formed by integer combinations of two independent periods.
 
-*Rules out counterexamples.* MSC 20H15 (Other geometric groups, including crystallographic groups). arXiv math.GR, math.MG. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 20H15 (Other geometric groups, including crystallographic groups). arXiv math.GR, math.MG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The translation lattice of a wallpaper pattern is the set of vectors that shift the pattern onto itself. It consists of the integer combinations of two independent periods.
 
@@ -2218,7 +2218,7 @@
 
 **Remember:** A frieze group is plane isometries preserving a horizontal line with single-period translations, its point group being linear parts reversing x, y, both, or neither.
 
-*Makes the theorem clean to state or prove.* MSC 20H15 (Other geometric groups, including crystallographic groups). arXiv math.GR, math.MG. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 20H15 (Other geometric groups, including crystallographic groups). arXiv math.GR, math.MG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A frieze group is a group of plane isometries that preserves a horizontal line, with translations the integer multiples of one period. Its point group is the set of linear parts of its symmetries. It is a subgroup of the four maps that reverse x, y, both or neither.
 
@@ -2236,7 +2236,7 @@
 
 **Remember:** Invariant-factor form writes a finite abelian group as ℤ/d₁ ⊕ … ⊕ ℤ/dₖ with each dᵢ &gt; 1 and dᵢ dividing dᵢ₊₁.
 
-*Rules out counterexamples.* MSC 20K01 (Finite abelian groups). arXiv math.GR. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 20K01 (Finite abelian groups). arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The invariant-factor form writes a finite abelian group as ℤ/d₁ ⊕ … ⊕ ℤ/dₖ, with every dᵢ &gt; 1 and each dᵢ dividing dᵢ₊₁.
 
@@ -2252,7 +2252,7 @@
 
 **Remember:** For a prime p, the p-primary part of an abelian group is the set of all elements killed by some power of p.
 
-*Makes the theorem clean to state or prove.* MSC 20K01 (Finite abelian groups), 20K10. arXiv math.GR. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 20K01 (Finite abelian groups), 20K10. arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a prime p, the p-primary part of an abelian group is the set of elements killed by some power of p.
 
@@ -2268,7 +2268,7 @@
 
 **Remember:** For a finite abelian p-group A with pʲA = {pʲx : x ∈ A}, the kth successive quotient for k ≥ 1 is pᵏ⁻¹A/pᵏA.
 
-*True by definition.* MSC 20K01 (Finite abelian groups), 20K10. arXiv math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20K01 (Finite abelian groups), 20K10. arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let A be a finite abelian p-group, and write pʲA for the set of all pʲx with x in A. For k ≥ 1, the kth successive quotient of A is pᵏ⁻¹A/pᵏA.
 
@@ -2286,7 +2286,7 @@
 
 **Remember:** The integer quotient model of a cyclic group of order n is ℤ/nℤ, the integers added modulo n, with nℤ the multiples of n.
 
-*True by definition.* MSC 20K01 (Finite abelian groups), 20A05. arXiv math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20K01 (Finite abelian groups), 20A05. arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The integer quotient model of a cyclic group of order n is ℤ/nℤ, the integers added modulo n. Here nℤ is the set of multiples of n.
 
@@ -2304,7 +2304,7 @@
 
 **Remember:** In an abelian group, the torsion subgroup is all elements with mx = 0 for some m ≥ 1, and a group is torsion-free when only 0 has finite order.
 
-*Rules out counterexamples.* MSC 20K10 (Torsion groups, primary groups and generalized primary groups). arXiv math.GR. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 20K10 (Torsion groups, primary groups and generalized primary groups). arXiv math.GR. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In an abelian group A, the torsion subgroup T is the set of elements of finite order. An element x has finite order if mx = 0 for some m ≥ 1. A group is torsion-free if 0 is its only element of finite order.
 
@@ -2320,7 +2320,7 @@
 
 **Remember:** A unit modulo n is a residue in ℤ/nℤ with a multiplicative inverse, and a group automorphism is an invertible homomorphism from the group to itself.
 
-*True by definition.* MSC 20K30 (Automorphisms, homomorphisms, endomorphisms, etc. for abelian groups), 20A05. arXiv math.GR. Level 2: later undergraduate.
+*True by definition.* MSC 20K30 (Automorphisms, homomorphisms, endomorphisms, etc. for abelian groups), 20A05. arXiv math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A unit modulo n is a residue in ℤ/nℤ that has a multiplicative inverse. The units form a group under multiplication. An automorphism of a group is an invertible homomorphism from the group to itself.
 
@@ -2338,7 +2338,7 @@
 
 **Remember:** A monoid homomorphism preserves both products f(xy) = f(x)f(y) and identity f(1) = 1, whereas a semigroup homomorphism preserves only products.
 
-*Rules out counterexamples.* MSC 20M10 (General structure theory for semigroups), 08A05. arXiv math.RA, math.GR. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 20M10 (General structure theory for semigroups), 08A05. arXiv math.RA, math.GR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A monoid homomorphism f preserves both the product and the identity: f(xy) = f(x)f(y) and f(1) = 1. A semigroup homomorphism needs only to preserve products.
 
@@ -2354,7 +2354,7 @@
 
 **Remember:** The group completion of a commutative monoid M adds pairs (a, b) componentwise, equating (a, b) and (c, d) when a + d + k = b + c + k for some k ∈ M.
 
-*True by definition. Confidence: medium.* MSC 20M14 (Commutative semigroups), 19A99. arXiv math.GR, math.KT. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 20M14 (Commutative semigroups), 19A99. arXiv math.GR, math.KT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The group completion of a commutative monoid M consists of formal differences a − b, written as pairs (a, b) and added componentwise. Two pairs (a, b) and (c, d) are equal when a + d + k = b + c + k for some k ∈ M.
 
@@ -2370,7 +2370,7 @@
 
 **Remember:** A heap is a nonempty set with t(x,y,z) obeying t(x,x,y) = y = t(y,x,x) and t(t(a,b,c),d,e) = t(a,b,t(c,d,e)); a torsor is nonempty with a free transitive action.
 
-*Rules out counterexamples.* MSC 20N10 (Ternary systems (heaps, semiheaps, heapoids, etc.)), 20J15. arXiv math.GR, math.CT. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 20N10 (Ternary systems (heaps, semiheaps, heapoids, etc.)), 20J15. arXiv math.GR, math.CT. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A heap is a nonempty set with a ternary operation t(x, y, z), thought of as xy⁻¹z. It satisfies t(x, x, y) = y = t(y, x, x) and t(t(a, b, c), d, e) = t(a, b, t(c, d, e)) for all elements. A torsor for a group is a nonempty set on which the group acts freely and transitively.
 
@@ -2389,7 +2389,7 @@
 
 **Remember:** A G-set is a set with a G-action, and the mark of a subgroup H on a finite G-set X is how many points of X are fixed by all of H.
 
-*True by definition.* MSC 20B05 (General theory for finite permutation groups), 19A22. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20B05 (General theory for finite permutation groups), 19A22. arXiv math.GR. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A G-set is a set with an action of the group G. The mark of a subgroup H on a finite G-set X is the number of points of X fixed by every element of H.
 
@@ -2409,7 +2409,7 @@
 
 **Remember:** A linear G-action on V is irreducible if nonzero with only 0 and V preserved, and a composition series is a preserved chain from 0 to V with irreducible quotients.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20C05 (Group rings of finite groups and their modules (group-theoretic aspects)), 16D60. arXiv math.RT, math.RA. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20C05 (Group rings of finite groups and their modules (group-theoretic aspects)), 16D60. arXiv math.RT, math.RA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A representation of a group is a vector space with a linear action of the group. It is irreducible if it is not zero and the only subspaces preserved by every group element are zero and the whole space. For infinite-dimensional representations, such as those of the Langlands programme, one asks this only of closed preserved subspaces. A composition series of a representation V is a chain of preserved subspaces from zero up to V in which each quotient of one subspace by the one before it is irreducible.
 
@@ -2425,7 +2425,7 @@
 
 **Remember:** A Mackey functor maps finite G-set spans A ← U → B, composed by pullback, to an additive category, sending finite disjoint unions to products.
 
-*True by definition. Confidence: medium.* MSC 20C05 (Group rings of finite groups and their modules (group-theoretic aspects)), 18B10, 55N91. arXiv math.RT, math.AT. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 20C05 (Group rings of finite groups and their modules (group-theoretic aspects)), 18B10, 55N91. arXiv math.RT, math.AT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a finite group G, a span of finite G-sets is a pair of G-maps A ← U → B. The span category has finite G-sets as objects and isomorphism classes of spans as arrows, composed by pullback. A Mackey functor is a functor from the span category to an additive category that takes finite disjoint unions to products.
 
@@ -2445,7 +2445,7 @@
 
 **Remember:** The Temperley–Lieb algebra TLₙ(δ) has noncrossing pairings of n and n opposite rectangle points as basis, multiplied by stacking with each loop replaced by δ.
 
-*True by definition.* MSC 20C08 (Hecke algebras and their representations), 05A15. arXiv math.QA, math.CO. Level 3: graduate.
+*True by definition.* MSC 20C08 (Hecke algebras and their representations), 05A15. arXiv math.QA, math.CO. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Fix a field k and δ ∈ k. The Temperley–Lieb algebra TLₙ(δ) has as basis the noncrossing pairings of 2n points, n on each of two opposite sides of a rectangle. Multiply by stacking rectangles and replacing each closed loop by a factor δ.
 
@@ -2463,7 +2463,7 @@
 
 **Remember:** For a subgroup K of a finite group G, the Hecke algebra is the G-equivariant linear self-maps of the coset space k\[G/K\] under composition.
 
-*True by definition. Confidence: medium.* MSC 20C08 (Hecke algebras and their representations). arXiv math.RT. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 20C08 (Hecke algebras and their representations). arXiv math.RT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a subgroup K of a finite group G, the Hecke algebra is the set of G-equivariant linear self-maps of k\[G/K\], multiplied by composition. Here k is a field, and k\[G/K\] has the left cosets of K as basis, permuted by G.
 
@@ -2481,7 +2481,7 @@
 
 **Remember:** For a subgroup K of a finite group G, the Hecke algebra is the linear self-maps of the left-coset space ℂ\[G/K\] that commute with G.
 
-*True by definition.* MSC 20C08 (Hecke algebras and their representations), 20C15. arXiv math.RT. Level 3: graduate.
+*True by definition.* MSC 20C08 (Hecke algebras and their representations), 20C15. arXiv math.RT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let K be a subgroup of a finite group G, and let G permute the basis of left cosets of ℂ\[G/K\]. The Hecke algebra is the algebra of linear self-maps of ℂ\[G/K\] that commute with G.
 
@@ -2497,7 +2497,7 @@
 
 **Remember:** The central character of an irreducible complex representation V of a finite group G is the ring map sending each central element of ℂ\[G\] to its scalar on V.
 
-*True by definition. Confidence: medium.* MSC 20C15 (Ordinary representations and characters), 16S34. arXiv math.RT, math.GR. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 20C15 (Ordinary representations and characters), 16S34. arXiv math.RT, math.GR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let V be an irreducible complex representation of a finite group G. By Schur’s lemma, every central element of the group algebra ℂ\[G\] acts on V as a scalar. The central character of V is the resulting ring map ω from the centre of ℂ\[G\] to ℂ.
 
@@ -2513,7 +2513,7 @@
 
 **Remember:** For a subgroup H of a finite group G, (G, H) is a strong Gelfand pair when the elements of ℂ\[G\] commuting with H form a commutative algebra A<sub>H</sub>.
 
-*True by definition.* MSC 20C15 (Ordinary representations and characters), 43A90. arXiv math.RT. Level 3: graduate.
+*True by definition.* MSC 20C15 (Ordinary representations and characters), 43A90. arXiv math.RT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let H be a subgroup of a finite group G. The centralizer algebra A<sub>H</sub> is the set of elements of the group algebra ℂ\[G\] that commute with H. The pair (G, H) is a strong Gelfand pair when A<sub>H</sub> is commutative.
 
@@ -2529,7 +2529,7 @@
 
 **Remember:** A finite group G and subgroup H form a strong Gelfand pair when every irreducible complex representation of G restricts to H without repeated irreducible summands.
 
-*True by definition.* MSC 20C15 (Ordinary representations and characters), 43A90. arXiv math.RT. Level 3: graduate.
+*True by definition.* MSC 20C15 (Ordinary representations and characters), 43A90. arXiv math.RT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let H be a subgroup of a finite group G. The pair (G, H) is a strong Gelfand pair if each irreducible complex representation of G restricts to H without repeated irreducible summands.
 
@@ -2545,7 +2545,7 @@
 
 **Remember:** The representation ring of a finite group consists of formal differences \[V\] − \[W\] of finite-dimensional complex representations, with direct sum and tensor product.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT, math.GR. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20C15 (Ordinary representations and characters). arXiv math.RT, math.GR. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The representation ring of a finite group consists of formal differences \[V\] − \[W\] of finite-dimensional complex representations. Addition is direct sum and the product is tensor product, so elements are integer combinations with possibly negative coefficients.
 
@@ -2563,7 +2563,7 @@
 
 **Remember:** In characteristic p over an algebraically closed field, a Brauer character maps each element of order prime to p to the sum of its eigenvalues lifted to complex roots of unity.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20C20 (Modular representations and characters). arXiv math.RT, math.GR. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20C20 (Modular representations and characters). arXiv math.RT, math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let F be an algebraically closed field of characteristic p. A fixed group isomorphism lifts each root of unity of F to a complex root of unity of order prime to p. The Brauer character of a representation over F sends each element of order prime to p to the sum of its lifted eigenvalues.
 
@@ -2581,7 +2581,7 @@
 
 **Remember:** The Brauer lift of an 𝔽<sub>q</sub>-representation ρ sums injective homomorphism lifts θ(λᵢ) of ρ(g)’s eigenvalues to complex roots of unity; the Adams operation ψ<sup>k</sup> maps f to g ↦ f(g<sup>k</sup>).
 
-*True by definition. Confidence: medium.* MSC 20C20 (Modular representations and characters), 19L20, 19D06. arXiv math.RT, math.KT. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 20C20 (Modular representations and characters), 19L20, 19D06. arXiv math.RT, math.KT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let q be a power of a prime, and let K be an algebraic closure of 𝔽<sub>q</sub>. Fix a one-to-one homomorphism θ from the nonzero elements of K to the complex roots of unity. Let ρ be a representation of a finite group G by n × n matrices over 𝔽<sub>q</sub>. Its Brauer lift is the function χ on G with χ(g) = θ(λ₁) + … + θ(λₙ), where λ₁, …, λₙ are the eigenvalues of ρ(g) in K. The Adams operation ψ<sup>k</sup> sends a function f on G to the function g ↦ f(g<sup>k</sup>).
 
@@ -2600,7 +2600,7 @@
 
 **Remember:** A projective representation of G on V ≠ 0 maps G to GL(V) modulo nonzero scalars, and a central extension is a surjection E → G with kernel in the centre of E.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20C25 (Projective representations and multipliers), 20E22. arXiv math.RT, math.GR. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20C25 (Projective representations and multipliers), 20E22. arXiv math.RT, math.GR. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A projective representation of G on a nonzero vector space V over F is a homomorphism ρ from G to GL(V) modulo nonzero scalars. So each ρ(g) is a matrix known only up to a scalar factor. A central extension of G is a surjection E → G with kernel in the centre of E, which can absorb those scalars (our own).
 
@@ -2618,7 +2618,7 @@
 
 **Remember:** For a rank-n finite group G of Lie type, the Steinberg module is the top reduced homology H̃<sub>n−1</sub>(Δ; ℂ) of its (n − 1)-dimensional spherical building Δ under the G-action.
 
-*True by definition. Confidence: medium.* MSC 20C33 (Representations of finite groups of Lie type), 51E24, 20E42. arXiv math.RT, math.GR. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 20C33 (Representations of finite groups of Lie type), 51E24, 20E42. arXiv math.RT, math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let G be a finite group of Lie type of rank n over a field of characteristic p, and let Δ be its spherical building, a simplicial complex of dimension n − 1 on which G acts and whose top simplices are called chambers. The Steinberg module of G is the top reduced homology group H̃<sub>n−1</sub>(Δ; ℂ), with the action of G that comes from its action on Δ.
 
@@ -2637,7 +2637,7 @@
 
 **Remember:** The generalized Fitting subgroup F\*(G) of a finite group G is generated by its largest normal nilpotent subgroup F(G) and all perfect subnormal L with L/Z(L) nonabelian simple.
 
-*Makes the theorem clean to state or prove.* MSC 20D25 (Special subgroups (Frattini, Fitting, etc.)), 20D35. arXiv math.GR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20D25 (Special subgroups (Frattini, Fitting, etc.)), 20D35. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a finite group G, the generalized Fitting subgroup F\*(G) is generated by F(G), the largest normal nilpotent subgroup, and all components. A component is a subnormal subgroup L that is perfect, meaning L equals its commutator subgroup, with L/Z(L) nonabelian simple. Subnormal means that a chain of subgroups, each normal in the next, runs from L to G.
 
@@ -2655,7 +2655,7 @@
 
 **Remember:** A finite X-labelled folded graph acts as one partial injection per letter on a finite vertex set, covering the one-vertex X-loop graph exactly when each is a permutation.
 
-*True by definition. Confidence: medium.* MSC 20E05 (Free nonabelian groups), 20E26, 57M10. arXiv math.GR. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 20E05 (Free nonabelian groups), 20E26, 57M10. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A finite folded graph labelled by X is the same thing as a finite set of vertices with one partial injection for each letter x in X: the edges labelled x send some vertices to distinct vertices. The Stallings graph of a finitely generated subgroup H of F(X) is such a graph. It is a finite covering of the graph with one vertex and one loop for each letter exactly when every partial injection is a permutation.
 
@@ -2674,7 +2674,7 @@
 
 **Remember:** In a free group, U with no inverse pairs is Nielsen-reduced when u, v, w ∈ U ∪ U⁻¹ have u ≠ 1, \|uv\| ≥ max(\|u\|, \|v\|) if uv ≠ 1, and \|uvw\| &gt; \|u\| − \|v\| + \|w\| if uv, vw ≠ 1.
 
-*True by definition.* MSC 20E05 (Free nonabelian groups), 20F05. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20E05 (Free nonabelian groups), 20F05. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let \|w\| be the length of the reduced word w in a free group. A set U with no two elements inverse to each other is Nielsen-reduced if for all u, v, w in U ∪ U<sup>-1</sup>: (N0) u ≠ 1; (N1) if uv ≠ 1 then \|uv\| ≥ \|u\| and \|uv\| ≥ \|v\|; (N2) if uv ≠ 1 and vw ≠ 1 then \|uvw\| &gt; \|u\| − \|v\| + \|w\|.
 
@@ -2692,7 +2692,7 @@
 
 **Remember:** The product of two X-labelled graphs pairs vertices (u, v) and adds an x-edge (u, v) → (u′, v′) whenever both factors have x-edges u → u′ and v → v′.
 
-*True by definition.* MSC 20E05 (Free nonabelian groups), 20E07. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20E05 (Free nonabelian groups), 20E07. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The product of two graphs with edges labelled by X has as vertices the pairs (u, v) of one vertex from each graph. It has an edge labelled x from (u, v) to (u′, v′) whenever the first graph has an edge labelled x from u to u′ and the second has one from v to v′. It is applied to Stallings graphs: the Stallings graph of a finitely generated subgroup H of F(X) is a finite graph, with at most one edge of each label leaving and entering each vertex, whose reduced closed paths at a base vertex read exactly the reduced words in H.
 
@@ -2711,7 +2711,7 @@
 
 **Remember:** Subgroups H<sub>1</sub>, …, H<sub>k</sub> of G generate their free product when no nonempty product h<sub>1</sub>⋯h<sub>m</sub> with h<sub>i</sub> ≠ 1 and consecutive factors in different H<sub>j</sub> equals 1.
 
-*True by definition.* MSC 20E05 (Free nonabelian groups), 20E06. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20E05 (Free nonabelian groups), 20E06. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Subgroups H<sub>1</sub>, …, H<sub>k</sub> of a group G generate their free product in G when no reduced word is the identity of G. A reduced word is a nonempty product h<sub>1</sub> h<sub>2</sub> ⋯ h<sub>m</sub> in which every h<sub>i</sub> ≠ 1 lies in one of the subgroups and consecutive h<sub>i</sub> lie in different subgroups.
 
@@ -2729,7 +2729,7 @@
 
 **Remember:** The Schreier coset graph of H in F(X) has vertices Hg and x-edges Hg → Hgx; for finitely generated H, its Stallings graph is the finite subgraph of reduced closed paths at H.
 
-*True by definition. Confidence: medium.* MSC 20E05 (Free nonabelian groups), 20E07, 05C25. arXiv math.GR. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 20E05 (Free nonabelian groups), 20E07, 05C25. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Schreier coset graph of a subgroup H of the free group F(X) has the cosets Hg as vertices and an edge labelled x from Hg to Hgx for each letter x in X. The Stallings graph of a finitely generated subgroup H is the finite subgraph formed by the reduced closed paths at the base coset H.
 
@@ -2748,7 +2748,7 @@
 
 **Remember:** A folded graph has no two x-edges sharing a start or end; the Stallings graph of finitely generated H in F(X) is a finite folded graph whose base reduced closed paths read H.
 
-*True by definition.* MSC 20E05 (Free nonabelian groups), 20F10, 05C25. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20E05 (Free nonabelian groups), 20F10, 05C25. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A graph with edges labelled by the letters of X is folded if no two edges with the same label leave the same vertex and no two enter the same vertex. The Stallings graph of a finitely generated subgroup H of the free group F(X) is a finite folded graph with a base vertex, in which the labels of the reduced closed paths at the base vertex are exactly the reduced words in H. It is built from a wedge of loops, one reading each generator of H, by merging two edges whenever they have the same label and the same start, or the same label and the same end, until the graph is folded.
 
@@ -2767,7 +2767,7 @@
 
 **Remember:** Given an isomorphism α: H → K between subgroups of G, the HNN extension adjoins a generator t with relations t⁻¹ht = α(h) for all h ∈ H.
 
-*True by definition.* MSC 20E06 (Free products of groups, free products with amalgamation, Higman-Neumann-Neumann extensions, and generalizations). arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20E06 (Free products of groups, free products with amalgamation, Higman-Neumann-Neumann extensions, and generalizations). arXiv math.GR. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Given a group G and an isomorphism α between subgroups H and K, the HNN extension adjoins a generator t to G. Its additional relations are t⁻¹ht = α(h) for every h ∈ H.
 
@@ -2785,7 +2785,7 @@
 
 **Remember:** Each index-n subgroup of G is the stabilizer of 1 in (n − 1)! transitive G-actions on {1, …, n}, while a map out of the free group F<sub>k</sub> freely chooses k group elements.
 
-*True by definition.* MSC 20E07 (Subgroup theorems; subgroup growth), 20E05. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20E07 (Subgroup theorems; subgroup growth), 20E05. arXiv math.GR. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A subgroup of index n in a group G can be recorded as a transitive action of G on {1, …, n}: the subgroup is the stabilizer of 1, and each subgroup comes from exactly (n − 1)! such actions, one for each numbering of its other cosets by 2, …, n. A free group F<sub>k</sub> is defined by its maps out: a homomorphism from F<sub>k</sub> to any group is a free choice of k elements of that group.
 
@@ -2803,7 +2803,7 @@
 
 **Remember:** In the graph model, the k-generator free group is the fundamental group of one vertex with k loops, and an n-sheeted covering has n vertices with one in- and out-edge per loop.
 
-*True by definition.* MSC 20E07 (Subgroup theorems; subgroup growth), 57M10. arXiv math.GR, math.GT. Level 3: graduate.
+*True by definition.* MSC 20E07 (Subgroup theorems; subgroup growth), 57M10. arXiv math.GR, math.GT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The graph model views the free group on k generators as the fundamental group of a graph with one vertex and k loops. An n-sheeted covering graph of it has n vertices, and at each vertex one edge leaves and one enters for each loop.
 
@@ -2821,7 +2821,7 @@
 
 **Remember:** Acting on a tree without edge inversions swaps no edge’s endpoints; a graph of groups puts groups on vertices and edges with each edge group embedded in both endpoint groups.
 
-*Rules out counterexamples.* MSC 20E08 (Groups acting on trees). arXiv math.GR. Level 3: graduate.
+*Rules out counterexamples.* MSC 20E08 (Groups acting on trees). arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A group acts on a tree without edge inversions if no element swaps the two endpoints of an edge. A graph of groups puts a group on each vertex and edge of a graph, with each edge group embedded in both endpoint groups.
 
@@ -2839,7 +2839,7 @@
 
 **Remember:** The Bass–Serre tree of a graph of groups with fundamental group G has G acting without edge flips, quotienting to the graph, with vertex stabilizers the vertex-group conjugates.
 
-*True by definition.* MSC 20E08 (Groups acting on trees), 20E06. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20E08 (Groups acting on trees), 20E06. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Bass–Serre tree of a graph of groups with fundamental group G is a tree on which G acts without flipping an edge, with the given graph as quotient. The stabilizers of its vertices are exactly the conjugates of the vertex groups. For an amalgamated product A ∗<sub>C</sub> B, the vertices are the cosets gA and gB and the edges are the cosets gC.
 
@@ -2857,7 +2857,7 @@
 
 **Remember:** A group G has Serre’s property FA if every action of G on a tree by automorphisms without edge flips has a vertex fixed by all of G.
 
-*True by definition.* MSC 20E08 (Groups acting on trees), 20F65. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20E08 (Groups acting on trees), 20F65. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A group G has Serre's property FA if every action of G on a tree by graph automorphisms that flip no edge has a vertex that every element of G fixes.
 
@@ -2876,7 +2876,7 @@
 
 **Remember:** In Bass–Serre theory, a group is free when it acts on a tree with no non-identity element fixing a vertex or flipping an edge.
 
-*True by definition.* MSC 20E08 (Groups acting on trees), 20E06. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20E08 (Groups acting on trees), 20E06. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Bass–Serre theory gives a second definition of a free group: a group that acts on a tree so that no element except the identity fixes a vertex or flips an edge. This definition agrees with the usual one by a free basis.
 
@@ -2895,7 +2895,7 @@
 
 **Remember:** A graph of groups puts a group on each vertex and edge, embedded in both endpoint groups, building a fundamental group from those groups and the loops.
 
-*Makes the theorem clean to state or prove.* MSC 20E08 (Groups acting on trees), 20E06. arXiv math.GR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20E08 (Groups acting on trees), 20E06. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A graph of groups puts a group on each vertex and edge of a graph, with each edge group embedded in both endpoint groups. Its fundamental group is built from the vertex groups, the edge groups and the loops of the graph, by a construction that we omit.
 
@@ -2913,7 +2913,7 @@
 
 **Remember:** The tree of SL<sub>2</sub>(ℚ<sub>p</sub>) joins scaled ℤ<sub>p</sub>-lattices in ℚ<sub>p</sub><sup>2</sup> when M′ ⊂ M has \|M/M′\| = p, labelling M by the parity of n in \|M / p<sup>k</sup> L<sub>0</sub>\| = p<sup>n</sup> for large k.
 
-*True by definition. Confidence: medium.* MSC 20E08 (Groups acting on trees), 20G25, 20E06. arXiv math.GR, math.NT. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 20E08 (Groups acting on trees), 20G25, 20E06. arXiv math.GR, math.NT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The tree of SL<sub>2</sub>(ℚ<sub>p</sub>) has as vertices the ℤ<sub>p</sub>-lattices in ℚ<sub>p</sub><sup>2</sup> (the ℤ<sub>p</sub>-spans of bases) up to scaling, and two classes are joined by an edge when they have representatives M′ ⊂ M with M/M′ of order p. The label of the class of M is the parity of n, where \|M / p<sup>k</sup> L<sub>0</sub>\| = p<sup>n</sup> for a fixed lattice L<sub>0</sub> and any k so large that p<sup>k</sup> L<sub>0</sub> ⊂ M.
 
@@ -2932,7 +2932,7 @@
 
 **Remember:** SL<sub>2</sub>(ℚ<sub>p</sub>) acts on its tree of scaled ℤ<sub>p</sub>-lattices in ℚ<sub>p</sub><sup>2</sup>, joining two classes by an edge when representatives M′ ⊂ M have M/M′ of order p.
 
-*True by definition. Confidence: medium.* MSC 20E08 (Groups acting on trees), 22E40, 20G25. arXiv math.GR, math.NT. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 20E08 (Groups acting on trees), 22E40, 20G25. arXiv math.GR, math.NT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The tree of SL<sub>2</sub>(ℚ<sub>p</sub>) has as vertices the ℤ<sub>p</sub>-lattices in ℚ<sub>p</sub><sup>2</sup> (the ℤ<sub>p</sub>-spans of bases) up to scaling, and two classes are joined by an edge when they have representatives M′ ⊂ M with M/M′ of order p. The group SL<sub>2</sub>(ℚ<sub>p</sub>) acts on this graph by moving lattices.
 
@@ -2951,7 +2951,7 @@
 
 **Remember:** A group has Serre’s property FA if every flip-free tree action fixes a vertex; A ∗<sub>C</sub> B acts left on its Bass–Serre tree with edges gC joining gA to gB.
 
-*True by definition.* MSC 20E08 (Groups acting on trees), 20E06. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20E08 (Groups acting on trees), 20E06. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A group has Serre's property FA if every action of it on a tree that flips no edge fixes a vertex. The Bass–Serre tree of an amalgamated product G = A ∗<sub>C</sub> B has the cosets gA and gB as vertices and the cosets gC as edges, where gC joins gA to gB. The group G acts on it by left multiplication.
 
@@ -2970,7 +2970,7 @@
 
 **Remember:** For a locally finite tree T, Aut(T) carries the topology whose identity neighbourhood basis consists of the pointwise stabilisers of finite subtrees.
 
-*True by definition.* MSC 20E08 (Groups acting on trees), 22D05. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20E08 (Groups acting on trees), 22D05. arXiv math.GR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The automorphism group Aut(T) of a locally finite tree T carries the topology in which the pointwise stabilisers of finite subtrees form a basis of neighbourhoods of the identity. So two automorphisms are close when they agree on a large finite subtree.
 
@@ -2988,7 +2988,7 @@
 
 **Remember:** For the fundamental group G of a finite graph of finite groups, the rational Euler characteristic is χ(G) = Σ<sub>v</sub> 1/\|G<sub>v</sub>\| − Σ<sub>e</sub> 1/\|G<sub>e</sub>\| over vertex and edge groups.
 
-*True by definition. Confidence: medium.* MSC 20E08 (Groups acting on trees), 20J05, 20E06. arXiv math.GR. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 20E08 (Groups acting on trees), 20J05, 20E06. arXiv math.GR. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a finite graph of finite groups with fundamental group G, the rational Euler characteristic is χ(G) = Σ<sub>v</sub> 1/\|G<sub>v</sub>\| − Σ<sub>e</sub> 1/\|G<sub>e</sub>\|. Here v runs over the vertices and e over the edges, each edge counted once, and G<sub>v</sub> and G<sub>e</sub> are the vertex and edge groups.
 
@@ -3007,7 +3007,7 @@
 
 **Remember:** SL<sub>2</sub>(ℚ<sub>p</sub>) acts on its tree of scaled ℤ<sub>p</sub>-lattices in ℚ<sub>p</sub><sup>2</sup>, joining M′ ⊂ M with \|M/M′\| = p, and SL<sub>2</sub>(ℤ<sub>p</sub>) stabilizes the class of ℤ<sub>p</sub><sup>2</sup>.
 
-*True by definition. Confidence: medium.* MSC 20E08 (Groups acting on trees), 20G25, 22E40. arXiv math.GR, math.NT. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 20E08 (Groups acting on trees), 20G25, 22E40. arXiv math.GR, math.NT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The tree of SL<sub>2</sub>(ℚ<sub>p</sub>) has as vertices the ℤ<sub>p</sub>-lattices in ℚ<sub>p</sub><sup>2</sup> (the ℤ<sub>p</sub>-spans of bases) up to scaling, and two classes are joined by an edge when they have representatives M′ ⊂ M with M/M′ of order p. The group SL<sub>2</sub>(ℚ<sub>p</sub>) acts on it by moving lattices, and the stabilizer of the class of ℤ<sub>p</sub><sup>2</sup> is SL<sub>2</sub>(ℤ<sub>p</sub>).
 
@@ -3025,7 +3025,7 @@
 
 **Remember:** The profinite completion of G is the limit of its finite quotients in the product topology, while Hausdorff abelianization quotients by the closure of the commutator subgroup.
 
-*True by definition. Confidence: medium.* MSC 20E18 (Limits, profinite groups). arXiv math.GR. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 20E18 (Limits, profinite groups). arXiv math.GR. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The profinite completion of G is the limit of its finite quotients, with the topology from their product. Its continuous homomorphisms to a finite group F correspond exactly to the homomorphisms from G to F (our own). The Hausdorff abelianization of a topological group is its quotient by the closure of its commutator subgroup.
 
@@ -3041,7 +3041,7 @@
 
 **Remember:** The profinite completion of a group G is the limit of its finite quotients in the product topology, whose continuous homomorphisms to finite F match those from G.
 
-*True by definition.* MSC 20E18 (Limits, profinite groups). arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20E18 (Limits, profinite groups). arXiv math.GR. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The profinite completion of a group G is the limit of its finite quotients, with the topology from their product. Its continuous homomorphisms to a finite group F correspond exactly to the homomorphisms from G to F.
 
@@ -3059,7 +3059,7 @@
 
 **Remember:** The profinite completion Ĝ of G is the inverse limit of its finite quotients, and G's profinite topology has finite-index normal subgroups as basic identity neighbourhoods.
 
-*True by definition. Confidence: medium.* MSC 20E18 (Limits, profinite groups), 20E45. arXiv math.GR. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 20E18 (Limits, profinite groups), 20E45. arXiv math.GR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The profinite completion Ĝ of a group G is the inverse limit of its finite quotients. The profinite topology on G has the finite-index normal subgroups as basic neighbourhoods of the identity.
 
@@ -3075,7 +3075,7 @@
 
 **Remember:** A pro-p group is an inverse limit of finite p-groups, whose Frattini subgroup Φ(G) is the intersection of maximal open subgroups, making G/Φ(G) an 𝔽ₚ-vector space.
 
-*True by definition. Confidence: medium.* MSC 20E18 (Limits, profinite groups). arXiv math.GR. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 20E18 (Limits, profinite groups). arXiv math.GR. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A pro-p group is an inverse limit of finite groups of p-power order. Its Frattini subgroup Φ(G) is the intersection of its maximal open subgroups. The Frattini quotient G/Φ(G) is a vector space over 𝔽ₚ, because each maximal open subgroup is normal of index p (our own).
 
@@ -3091,7 +3091,7 @@
 
 **Remember:** The profinite completion Ĝ of G is the inverse limit of compatible coset families in its finite quotients G/N, with η(g) the family of cosets gN.
 
-*True by definition.* MSC 20E18 (Limits, profinite groups). arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20E18 (Limits, profinite groups). arXiv math.GR. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The profinite completion Ĝ of G is the inverse limit of its finite quotients G/N: the families of cosets that agree under the quotient maps. The map η sends g to its family of cosets gN.
 
@@ -3107,7 +3107,7 @@
 
 **Remember:** A profinite group is an inverse limit of finite discrete groups: tuples agreeing under every transition map, given the product topology.
 
-*True by definition.* MSC 20E18 (Limits, profinite groups), 22C05. arXiv math.GR, math.GN. Level 3: graduate.
+*True by definition.* MSC 20E18 (Limits, profinite groups), 22C05. arXiv math.GR, math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A profinite group is an inverse limit of finite discrete groups. Its elements are the tuples, one entry per group, that agree under every transition map, with the product topology.
 
@@ -3125,7 +3125,7 @@
 
 **Remember:** An inverse limit of groups collects tuples matching under system maps; a profinite group is such a limit of finite discrete groups with the product topology, hence compact.
 
-*True by definition.* MSC 20E18 (Limits, profinite groups). arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20E18 (Limits, profinite groups). arXiv math.GR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An inverse limit of groups is the set of tuples whose coordinates agree under the maps of the system. A profinite group is such a limit of finite discrete groups, with the product topology, and so it is compact (our own).
 
@@ -3141,7 +3141,7 @@
 
 **Remember:** A profinite group is a compact, Hausdorff, totally disconnected topological group whose only nonempty connected subsets are points.
 
-*True by definition.* MSC 20E18 (Limits, profinite groups), 22C05. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20E18 (Limits, profinite groups), 22C05. arXiv math.GR. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A profinite group is a compact, Hausdorff, totally disconnected topological group, where totally disconnected means that its only nonempty connected subsets are points.
 
@@ -3157,7 +3157,7 @@
 
 **Remember:** A group N is complete if every automorphism is conjugation by a unique element of N, meaning N has trivial centre and every automorphism is inner.
 
-*True by definition.* MSC 20E22 (Extensions, wreath products, and other compositions of groups). arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20E22 (Extensions, wreath products, and other compositions of groups). arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A group N is complete if every automorphism of N is conjugation by exactly one element of N. Equivalently, N has trivial centre and every automorphism is inner.
 
@@ -3173,7 +3173,7 @@
 
 **Remember:** An extension of G by A is E with normal subgroup A and E/A ≅ G, central if A ⊆ Z(E); equivalent extensions have an isomorphism fixing A and inducing the identity on G.
 
-*Makes the theorem clean to state or prove.* MSC 20E22 (Extensions, wreath products, and other compositions of groups), 20J06. arXiv math.GR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20E22 (Extensions, wreath products, and other compositions of groups), 20J06. arXiv math.GR. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** An extension of a group G by a group A is a group E that contains A as a normal subgroup, with an isomorphism E/A ≅ G. Two extensions are equivalent if some isomorphism E → E′ is the identity on A and induces the identity on G. An extension is central if A lies in the centre of E.
 
@@ -3189,7 +3189,7 @@
 
 **Remember:** For G acting on abelian M, a crossed homomorphism d: G → M satisfies d(gh) = d(g) + g·d(h), equivalently making g ↦ (d(g), g) a section into M ⋊ G.
 
-*True by definition.* MSC 20E22 (Extensions, wreath products, and other compositions of groups), 20J06. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20E22 (Extensions, wreath products, and other compositions of groups), 20J06. arXiv math.GR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let a group G act on an abelian group M. A crossed homomorphism is a map d: G → M with d(gh) = d(g) + g·d(h) for all g, h ∈ G. Equivalently, g ↦ (d(g), g) is a homomorphism from G to M ⋊ G, a section of the projection onto G (our own).
 
@@ -3205,7 +3205,7 @@
 
 **Remember:** A central extension of G is a surjection E → G with kernel in Z(E), and it is universal if it has a unique map over G to every central extension of G.
 
-*Makes the theorem clean to state or prove.* MSC 20E22 (Extensions, wreath products, and other compositions of groups), 20J05. arXiv math.GR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20E22 (Extensions, wreath products, and other compositions of groups), 20J05. arXiv math.GR. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A central extension of G is a surjection E → G whose kernel lies in the centre of E. It is universal if it has exactly one map over G to every other central extension of G.
 
@@ -3223,7 +3223,7 @@
 
 **Remember:** The unrestricted regular wreath product A Wr H is the semidirect product A<sup>H</sup> ⋊ H of pointwise functions H → A with H shifting arguments via (h·φ)(g) = φ(h⁻¹g).
 
-*Makes the theorem clean to state or prove.* MSC 20E22 (Extensions, wreath products, and other compositions of groups). arXiv math.GR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20E22 (Extensions, wreath products, and other compositions of groups). arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The unrestricted regular wreath product A Wr H is the semidirect product of the group A<sup>H</sup> of all functions from H to A, multiplied pointwise, by H, which acts by shifting the argument: (h·φ)(g) = φ(h<sup>-1</sup>g).
 
@@ -3241,7 +3241,7 @@
 
 **Remember:** The Grigorchuk group is generated on the infinite rooted binary tree by root-swap a and the automorphisms b = (a, c), c = (a, d), d = (1, b) acting on the two subtrees.
 
-*True by definition.* MSC 20E26 (Residual properties and generalizations; residually finite groups), 20E08, 20F50. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20E26 (Residual properties and generalizations; residually finite groups), 20E08, 20F50. arXiv math.GR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The Grigorchuk group is the group of automorphisms of the infinite rooted binary tree generated by four automorphisms a, b, c, d. Here a swaps the two subtrees below the root, and b, c, d act on the left and right subtrees by the rules b = (a, c), c = (a, d) and d = (1, b).
 
@@ -3259,7 +3259,7 @@
 
 **Remember:** A group is residually finite if every nonidentity element is nontrivial in some finite quotient, while the profinite completion map sends elements to their finite-quotient tuples.
 
-*Rules out counterexamples.* MSC 20E26 (Residual properties and generalizations; residually finite groups), 20E18. arXiv math.GR. Level 3: graduate.
+*Rules out counterexamples.* MSC 20E26 (Residual properties and generalizations; residually finite groups), 20E18. arXiv math.GR. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A group is residually finite if each element other than the identity has nontrivial image in some finite quotient. The profinite completion map sends each element to its tuple of images in all finite quotients.
 
@@ -3275,7 +3275,7 @@
 
 **Remember:** A quasisimple group is a perfect group, generated by its commutators, whose quotient by its centre is nonabelian simple.
 
-*Rules out counterexamples.* MSC 20E32 (Simple groups). arXiv math.GR. Level 3: graduate.
+*Rules out counterexamples.* MSC 20E32 (Simple groups). arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A quasisimple group is a perfect group, one generated by its commutators, whose quotient by its centre is nonabelian simple.
 
@@ -3293,7 +3293,7 @@
 
 **Remember:** A BN-pair in G has subgroups B, N generating G, T = B ∩ N normal in N, W = N/T generated by involutions S, and for s ∈ S, w ∈ W both sBw ⊆ BswB ∪ BwB and sBs ≠ B.
 
-*True by definition.* MSC 20E42 (Groups with a BN-pair; buildings), 51E24. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20E42 (Groups with a BN-pair; buildings), 51E24. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A BN-pair in a group G is a pair of subgroups B and N that generate G, with T = B ∩ N normal in N and the quotient W = N/T generated by a set S of elements of order 2. For each s ∈ S and each w ∈ W the axioms require sBw ⊆ BswB ∪ BwB and sBs ≠ B, where s and w also stand for representatives in N.
 
@@ -3311,7 +3311,7 @@
 
 **Remember:** A BN-pair in G has B, N generating G with B ∩ N normal in N, W = N/(B ∩ N) generated by involutions S, and every s ∈ S obeying sBw ⊆ BswB ∪ BwB and sBs⁻¹ ⊈ B.
 
-*Makes the theorem clean to state or prove.* MSC 20E42 (Groups with a BN-pair; buildings), 20D06. arXiv math.GR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20E42 (Groups with a BN-pair; buildings), 20D06. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A BN-pair in a group G is a pair of subgroups B and N that generate G, with B ∩ N normal in N. The quotient W = N/(B ∩ N) must be generated by a set S of involutions. Each s in S must satisfy sBw ⊆ BswB ∪ BwB for all w in W, and sBs⁻¹ ⊈ B.
 
@@ -3329,7 +3329,7 @@
 
 **Remember:** For an automorphism φ of G, the φ-twisted conjugates of x are hxφ(h)⁻¹, while G ⋊ ⟨t⟩ adjoins an infinite-order element t with tgt⁻¹ = φ(g).
 
-*True by definition.* MSC 20E45 (Conjugacy classes for groups). arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20E45 (Conjugacy classes for groups). arXiv math.GR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let φ be an automorphism of a group G. The φ-twisted conjugates of x in G are the elements hxφ(h)⁻¹ for h in G. The semidirect product G ⋊ ⟨t⟩ adjoins an element t of infinite order with tgt⁻¹ = φ(g) for all g in G.
 
@@ -3347,7 +3347,7 @@
 
 **Remember:** The deficiency of a finite presentation ⟨S \| R⟩ is \|S\| − \|R\|, and def(G) is the largest deficiency among all finite presentations of G.
 
-*Makes the theorem clean to state or prove.* MSC 20F05 (Generators, relations, and presentations of groups), 20J06. arXiv math.GR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20F05 (Generators, relations, and presentations of groups), 20J06. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The deficiency of a finite presentation ⟨S \| R⟩ is \|S\| − \|R\|, the number of generators minus the number of relators. The deficiency def(G) of a finitely presented group G is the largest deficiency of its finite presentations.
 
@@ -3365,7 +3365,7 @@
 
 **Remember:** A group G is compact if colim Hom(G, Dᵢ) → Hom(G, colim Dᵢ) is bijective for every small filtered diagram D, so maps factor through a stage and match at a later stage.
 
-*True by definition. Confidence: medium.* MSC 20F05 (Generators, relations, and presentations of groups), 18C35. arXiv math.GR, math.CT. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 20F05 (Generators, relations, and presentations of groups), 18C35. arXiv math.GR, math.CT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A group G is compact if every map from G into a filtered colimit of groups, such as an increasing union, factors through some stage. Two such factorizations that agree in the colimit must agree at a later stage. Equivalently, colim Hom(G, Dᵢ) → Hom(G, colim Dᵢ) is bijective for every small filtered diagram D.
 
@@ -3381,7 +3381,7 @@
 
 **Remember:** With ε: ℤF → ℤ summing coefficients on a free group F = ⟨xᵢ⟩, the Fox derivative ∂u/∂xᵢ is the (xᵢ − 1)-coordinate of u − ε(u) in ker(ε) as a free left ℤF-module.
 
-*True by definition. Confidence: medium.* MSC 20F05 (Generators, relations, and presentations of groups), 16S34. arXiv math.GR. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 20F05 (Generators, relations, and presentations of groups), 16S34. arXiv math.GR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let F be a free group on generators xᵢ, and let ε: ℤF → ℤ sum the coefficients. The kernel of ε is a free left ℤF-module with basis the elements xᵢ − 1. The Fox derivative ∂u/∂xᵢ of u in ℤF is the coordinate of u − ε(u) at xᵢ − 1 in this basis.
 
@@ -3399,7 +3399,7 @@
 
 **Remember:** A finitely generated group is recursively presented if it has finitely many generators and a set of relators a computer program can list, without deciding membership.
 
-*Makes the theorem clean to state or prove.* MSC 20F05 (Generators, relations, and presentations of groups), 20F10, 20E06. arXiv math.GR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20F05 (Generators, relations, and presentations of groups), 20F10, 20E06. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A finitely generated group is recursively presented when it has a presentation with finitely many generators and a set of relators that a computer program can list. The list may be infinite, and the program need not decide which words are relators.
 
@@ -3417,7 +3417,7 @@
 
 **Remember:** Closing cyclically reduced relators under cyclic shifts and inverses, a piece starts two distinct relators, and C′(λ) requires each piece starting a relator r to have length &lt; λ\|r\|.
 
-*Makes the theorem clean to state or prove.* MSC 20F06 (Cancellation theory of groups; application of van Kampen diagrams), 20F10. arXiv math.GR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20F06 (Cancellation theory of groups; application of van Kampen diagrams), 20F10. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Close the cyclically reduced relators under cyclic shifts and inverses. A piece is a nonempty word that begins two distinct relators of this set, so it is where two relators overlap. The condition C′(λ) requires every piece that begins a relator r to have length less than λ\|r\|.
 
@@ -3433,7 +3433,7 @@
 
 **Remember:** A van Kampen diagram for w is a finite, connected, simply connected planar 2-complex with boundary w and face boundaries reading relators or inverses; w's area is its fewest faces.
 
-*True by definition.* MSC 20F06 (Cancellation theory of groups; application of van Kampen diagrams), 20F65, 20F05. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20F06 (Cancellation theory of groups; application of van Kampen diagrams), 20F65, 20F05. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A van Kampen diagram for a word w over a group presentation is a finite, connected and simply connected planar 2-complex with labelled directed edges, in which the boundary reads w and the boundary of each face reads a relator or its inverse. The area of w is the least number of faces in such a diagram.
 
@@ -3451,7 +3451,7 @@
 
 **Remember:** A group rewriting system gives rules u → v generating equality; it is complete when terminating, with no infinite forward chain, and confluent, so any two forward chains rejoin.
 
-*True by definition.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 68Q42, 20F05. arXiv math.GR, cs.LO. Level 3: graduate.
+*True by definition.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 68Q42, 20F05. arXiv math.GR, cs.LO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A rewriting system for a group is a set of rules u → v between words in the generators and their inverses such that two words are equal in the group exactly when a chain of rule applications, forward or backward, connects them. It is complete when it is terminating, meaning no infinite chain of forward rewrites exists, and confluent, meaning any two chains of forward rewrites from one word can be continued to a common word.
 
@@ -3469,7 +3469,7 @@
 
 **Remember:** A group is conjugacy separable if non-conjugate elements have non-conjugate images in some finite quotient, equivalently every conjugacy class is closed in the profinite topology.
 
-*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 20E26. arXiv math.GR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 20E26. arXiv math.GR. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A group is conjugacy separable when any two elements that are not conjugate have non-conjugate images in some finite quotient of the group. Equivalently, every conjugacy class is closed in the profinite topology.
 
@@ -3487,7 +3487,7 @@
 
 **Remember:** An isomorphism-invariant property P of finitely presented groups is Markov if some finitely presented A\_+ has P and some finitely presented A\_- embeds in no such group with P.
 
-*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 03D40. arXiv math.GR, math.LO. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 03D40. arXiv math.GR, math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A property P of finitely presented groups is a Markov property when it is preserved by isomorphism, some finitely presented group A\_+ has P, and some finitely presented group A\_- embeds in no finitely presented group with P.
 
@@ -3505,7 +3505,7 @@
 
 **Remember:** For finite inverse-closed A generating G, an automatic structure has regular language L surjecting onto G and multiplier automata recognizing w<sub>1</sub> a = w<sub>2</sub> on L × L for a ∈ A ∪ {1}.
 
-*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 20F65, 68Q45. arXiv math.GR, cs.FL. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 20F65, 68Q45. arXiv math.GR, cs.FL. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An automatic structure on a group G with a finite generating set A, closed under inverses, is a regular language L of words in A, recognized by a finite automaton called the word acceptor, that contains at least one word for each element of G. For each a in A and for a = 1 it also has a finite automaton, called a multiplier, that accepts a pair (w<sub>1</sub>, w<sub>2</sub>) of words of L exactly when w<sub>1</sub> a = w<sub>2</sub> in G.
 
@@ -3523,7 +3523,7 @@
 
 **Remember:** A finitely generated group is recursively presented when a computer program can list its relators, even when no program can decide relator membership.
 
-*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 03D40, 20F05. arXiv math.GR, math.LO. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 03D40, 20F05. arXiv math.GR, math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A finitely generated group is recursively presented when a computer program can list its relators. Listing is weaker than deciding: a set of integers can be listable by a program while no program decides membership in it.
 
@@ -3541,7 +3541,7 @@
 
 **Remember:** A group is residually finite when every nonidentity element maps nontrivially into some finite quotient.
 
-*Rules out counterexamples.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 20E26. arXiv math.GR. Level 3: graduate.
+*Rules out counterexamples.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 20E26. arXiv math.GR. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A group is residually finite if every nonidentity element has nonidentity image in some finite quotient.
 
@@ -3559,7 +3559,7 @@
 
 **Remember:** Writing level-one-fixing tree automorphisms as subtree pairs (u, v), the Grigorchuk group is generated by subtree-swap a and b = (a, c), c = (a, d), d = (1, b).
 
-*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 20E08, 20F65. arXiv math.GR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 20E08, 20F65. arXiv math.GR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** An automorphism of the rooted binary tree that fixes the two vertices of level one is written as a pair (u, v): its actions on the left and right subtrees. The Grigorchuk group is generated by a, which swaps the two subtrees, and by b, c, d, which are given in terms of each other by b = (a, c), c = (a, d) and d = (1, b).
 
@@ -3577,7 +3577,7 @@
 
 **Remember:** A group S is simple when its only quotients are S and the trivial group, and a presentation is recursive when a program can list its relators.
 
-*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 20E32. arXiv math.GR, math.LO. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 20E32. arXiv math.GR, math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A group S is simple when its only quotient groups are S itself and the trivial group. A presentation is recursive when a computer program can list its set of relators.
 
@@ -3593,7 +3593,7 @@
 
 **Remember:** A group G is subgroup separable when every finitely generated subgroup H and g ∉ H satisfy q(g) ∉ q(H) for some map q onto a finite group.
 
-*Rules out counterexamples.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 20E26. arXiv math.GR. Level 3: graduate.
+*Rules out counterexamples.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 20E26. arXiv math.GR. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A group G is subgroup separable if finite quotients separate each finitely generated subgroup from every element outside it. That is, for every finitely generated subgroup H and every g ∉ H, some map q onto a finite group has q(g) ∉ q(H).
 
@@ -3609,7 +3609,7 @@
 
 **Remember:** The word problem W(G, X) is the language of words in X and X⁻¹ equalling the identity in G, and a language is regular when a finite automaton recognizes it.
 
-*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 68Q45. arXiv math.GR, cs.FL. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 68Q45. arXiv math.GR, cs.FL. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The word problem of a group G with finite generating set X is the formal language W(G, X) of all words in X and X<sup>-1</sup> that equal the identity in G. A language is regular when a finite automaton recognizes it.
 
@@ -3627,7 +3627,7 @@
 
 **Remember:** For finite generating set A of G, the word problem W(G, A) is the set of words in A and A⁻¹ representing the identity, solvable when a program decides membership.
 
-*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 03D40. arXiv math.GR, math.LO. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 03D40. arXiv math.GR, math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a group G with a finite generating set A, the word problem is the set W(G, A) of all words in the letters of A and their inverses that represent the identity of G. The word problem is solvable when a computer program decides whether a given word lies in this set.
 
@@ -3645,7 +3645,7 @@
 
 **Remember:** Groups G and H are isoclinic when isomorphisms G/Z(G) ≅ H/Z(H) and \[G, G\] ≅ \[H, H\] match the commutator of any two cosets with that of their images.
 
-*Makes the theorem clean to state or prove.* MSC 20F12 (Commutator calculus), 20C25. arXiv math.GR, math.RT. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20F12 (Commutator calculus), 20C25. arXiv math.GR, math.RT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Two groups G and H are isoclinic when they have the same commutator table. That is, isomorphisms G/Z(G) ≅ H/Z(H) and \[G, G\] ≅ \[H, H\] match the commutator of two cosets with the commutator of their images.
 
@@ -3663,7 +3663,7 @@
 
 **Remember:** The Magnus map sends x<sub>i</sub> ↦ 1 + X<sub>i</sub> in noncommuting power series, while γ<sub>1</sub> = F and γ<sub>k+1</sub> = \[γ<sub>k</sub>, F\] define the lower central series.
 
-*Makes the theorem clean to state or prove.* MSC 20F14 (Derived series, central series, and generalizations for groups), 20E26, 20E05. arXiv math.GR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20F14 (Derived series, central series, and generalizations for groups), 20E26, 20E05. arXiv math.GR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Magnus map sends the free group on x<sub>1</sub>, …, x<sub>n</sub> into the units of the ring of power series in noncommuting variables X<sub>1</sub>, …, X<sub>n</sub> by x<sub>i</sub> ↦ 1 + X<sub>i</sub> and x<sub>i</sub><sup>-1</sup> ↦ 1 − X<sub>i</sub> + X<sub>i</sub><sup>2</sup> − …. The lower central series is γ<sub>1</sub> = F and γ<sub>k+1</sub> = \[γ<sub>k</sub>, F\].
 
@@ -3681,7 +3681,7 @@
 
 **Remember:** A polycyclic group has a finite chain of subgroups from the identity to the whole group, each normal in the next with cyclic quotients.
 
-*Rules out counterexamples.* MSC 20F16 (Solvable groups, supersolvable groups), 20F05. arXiv math.GR. Level 3: graduate.
+*Rules out counterexamples.* MSC 20F16 (Solvable groups, supersolvable groups), 20F05. arXiv math.GR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A polycyclic group is one built from finitely many cyclic groups by repeated extensions. That is, a finite chain of subgroups runs from the identity to the whole group, each normal in the next, with every successive quotient cyclic.
 
@@ -3699,7 +3699,7 @@
 
 **Remember:** A group is virtually nilpotent when it has a nilpotent subgroup of finite index.
 
-*Makes the theorem clean to state or prove.* MSC 20F19 (Generalizations of solvable and nilpotent groups), 20F69. arXiv math.GR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20F19 (Generalizations of solvable and nilpotent groups), 20F69. arXiv math.GR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A group is virtually nilpotent if some subgroup of finite index is nilpotent.
 
@@ -3717,7 +3717,7 @@
 
 **Remember:** A linear group, a subgroup of GL(n, k) over a field k, is virtually solvable when it has a solvable subgroup of finite index.
 
-*Makes the theorem clean to state or prove.* MSC 20F19 (Generalizations of solvable and nilpotent groups), 20H20. arXiv math.GR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20F19 (Generalizations of solvable and nilpotent groups), 20H20. arXiv math.GR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A linear group, a subgroup of GL(n, k) for a field k, is virtually solvable if some subgroup of finite index is solvable.
 
@@ -3735,7 +3735,7 @@
 
 **Remember:** The braid group Bₙ is the fundamental group of the space of unordered sets of n distinct points in ℂ.
 
-*True by definition.* MSC 20F36 (Braid groups; Artin groups), 32G34, 81T40. arXiv math.GT, math.QA. Level 3: graduate.
+*True by definition.* MSC 20F36 (Braid groups; Artin groups), 32G34, 81T40. arXiv math.GT, math.QA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The braid group Bₙ is defined as the fundamental group of the space of unordered sets of n distinct points in ℂ. This replaces Artin's definition by generators σ₁, …, σₙ₋₁ and braid relations.
 
@@ -3756,7 +3756,7 @@
 
 **Remember:** The braid group Bₙ is the fundamental group of the space of unordered sets of n distinct points in the plane.
 
-*True by definition.* MSC 20F36 (Braid groups; Artin groups), 55R80. arXiv math.GT, math.GR. Level 3: graduate.
+*True by definition.* MSC 20F36 (Braid groups; Artin groups), 55R80. arXiv math.GT, math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The braid group Bₙ is the fundamental group of the space of unordered sets of n distinct points in the plane.
 
@@ -3774,7 +3774,7 @@
 
 **Remember:** The pure braid group Pₙ is the fundamental group of the space of ordered lists of n distinct points in the plane.
 
-*True by definition.* MSC 20F36 (Braid groups; Artin groups), 55R80. arXiv math.GT, math.GR. Level 3: graduate.
+*True by definition.* MSC 20F36 (Braid groups; Artin groups), 55R80. arXiv math.GT, math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The pure braid group Pₙ is the fundamental group of the space of ordered lists of n distinct points in the plane.
 
@@ -3792,7 +3792,7 @@
 
 **Remember:** The braid group Bₙ consists of homeomorphisms of an n-punctured disk fixing the boundary pointwise, up to isotopy through such maps.
 
-*True by definition.* MSC 20F36 (Braid groups; Artin groups), 57K20. arXiv math.GT, math.GR. Level 3: graduate.
+*True by definition.* MSC 20F36 (Braid groups; Artin groups), 57K20. arXiv math.GT, math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The braid group Bₙ is the group of homeomorphisms of an n-punctured disk that fix the boundary pointwise, taken up to isotopy through such maps. Each one fixes a boundary basepoint, so it acts on the fundamental group of the punctured disk, a free group.
 
@@ -3811,7 +3811,7 @@
 
 **Remember:** The reduced Burau representation acts on H₁(C, ℤ) via braid lifts fixing a boundary lift in the cover C where zero-total-winding loops lift to loops.
 
-*True by definition.* MSC 20F36 (Braid groups; Artin groups), 57M10. arXiv math.GT, math.GR. Level 3: graduate.
+*True by definition.* MSC 20F36 (Braid groups; Artin groups), 57M10. arXiv math.GT, math.GR. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let C be the cover of the n-punctured disk in which exactly the loops of total winding number zero about the punctures lift to loops. Fixing a lift of a boundary point picks one lift of each braid to C (our own). The reduced Burau representation is the action of these lifts on H₁(C, ℤ), with t acting as the positive deck transformation.
 
@@ -3827,7 +3827,7 @@
 
 **Remember:** Given a finite graph Γ, A\_Γ has vertex generators commuting on edges, and its Salvetti complex has one vertex, generator circles, and a k-torus per k pairwise adjacent vertices.
 
-*True by definition.* MSC 20F36 (Braid groups; Artin groups), 20F65, 57M07. arXiv math.GR, math.GT. Level 3: graduate.
+*True by definition.* MSC 20F36 (Braid groups; Artin groups), 20F65, 57M07. arXiv math.GR, math.GT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a finite graph Γ, the right-angled Artin group A<sub>Γ</sub> has one generator for each vertex and the relation uv = vu for each edge {u,v}. Its Salvetti complex has one vertex, one circle for each generator, and one k-dimensional torus (a k-cube with opposite faces glued) for each set of k pairwise adjacent vertices of Γ.
 
@@ -3845,7 +3845,7 @@
 
 **Remember:** For a prime p, a Tarski monster is an infinite group in which every subgroup except 1 and the whole group has order p.
 
-*True by definition.* MSC 20F50 (Periodic groups; locally finite groups), 20E32, 20F06. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20F50 (Periodic groups; locally finite groups), 20E32, 20F06. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a prime p, a Tarski monster is an infinite group in which every subgroup other than the trivial subgroup and the whole group has order p.
 
@@ -3863,7 +3863,7 @@
 
 **Remember:** A group has exponent n when x<sup>n</sup> = 1 for all x, and the free Burnside group B(m, n) is the rank-m free group modulo the normal subgroup generated by all n-th powers.
 
-*True by definition.* MSC 20F50 (Periodic groups; locally finite groups), 20F05. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20F50 (Periodic groups; locally finite groups), 20F05. arXiv math.GR. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A group has exponent n when x<sup>n</sup> = 1 for every element x. The free Burnside group B(m, n) is the largest group with m generators and exponent n: every group with m generators and exponent n is a quotient of it by a map that sends generators to generators. It can be built as the free group of rank m divided by the normal subgroup generated by all n-th powers.
 
@@ -3882,7 +3882,7 @@
 
 **Remember:** A Coxeter system has generators S with relations s² = 1 and (st)<sup>m</sup> = 1 for finite m = m(s,t) in {2, 3, …, ∞}, which its diagram records.
 
-*Makes the theorem clean to state or prove.* MSC 20F55 (Reflection and Coxeter groups (group-theoretic aspects)). arXiv math.GR, math.RT. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20F55 (Reflection and Coxeter groups (group-theoretic aspects)). arXiv math.GR, math.RT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Coxeter system is a group with a generating set S and a presentation of a special form. Its relations are s² = 1 for each s in S and (st)ᵐ = 1 for each pair s ≠ t with m = m(s,t) finite. Its diagram records the numbers m(s,t) in {2, 3, …, ∞}, so the diagram alone determines the group.
 
@@ -3901,7 +3901,7 @@
 
 **Remember:** The affine Weyl group is the semidirect product Q∨ ⋊ W of the coroot lattice Q∨ spanned by 2α/(α,α) and the finite Weyl group W, acting by x ↦ v + w(x).
 
-*True by definition. Confidence: medium.* MSC 20F55 (Reflection and Coxeter groups (group-theoretic aspects)), 17B22. arXiv math.GR, math.RT. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 20F55 (Reflection and Coxeter groups (group-theoretic aspects)), 17B22. arXiv math.GR, math.RT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The affine Weyl group of a reduced crystallographic root system is the semidirect product Q∨ ⋊ W, whose pairs (v, w) act by x ↦ v + w(x). Here Q∨ is the lattice spanned by the coroots 2α/(α,α), and W is the finite Weyl group, generated by the root reflections.
 
@@ -3917,7 +3917,7 @@
 
 **Remember:** For a finite graph Γ, the right-angled Coxeter group W\_Γ has order-2 vertex generators commuting on edges, and its Davis complex puts a k-cube on each coset wW\_σ of a k-clique σ.
 
-*True by definition. Confidence: medium.* MSC 20F55 (Reflection and Coxeter groups (group-theoretic aspects)), 20F65, 20F67. arXiv math.GR. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 20F55 (Reflection and Coxeter groups (group-theoretic aspects)), 20F65, 20F67. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a finite graph Γ, the right-angled Coxeter group W<sub>Γ</sub> has one generator of order 2 for each vertex and the relation uv = vu for each edge. A clique σ is a set of pairwise adjacent vertices, and it generates a clique subgroup W<sub>σ</sub> ≅ (ℤ/2)<sup>k</sup>, where k is the size of σ. The Davis complex is the cube complex with one vertex for each element of W<sub>Γ</sub> and, for each clique σ of size k and each coset wW<sub>σ</sub>, one k-cube with vertex set wW<sub>σ</sub>.
 
@@ -3935,7 +3935,7 @@
 
 **Remember:** The Tits representation of a Coxeter system (W, S) acts on the real space with basis e<sub>s</sub> and form B(e<sub>s</sub>, e<sub>t</sub>) = −cos(π/m(s,t)) by reflections v ↦ v − 2B(e<sub>s</sub>, v)e<sub>s</sub>.
 
-*True by definition.* MSC 20F55 (Reflection and Coxeter groups (group-theoretic aspects)), 20E26. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20F55 (Reflection and Coxeter groups (group-theoretic aspects)), 20E26. arXiv math.GR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a Coxeter system (W,S) with Coxeter matrix m(s,t), the Tits representation, also called the canonical representation, acts on the real vector space with basis e<sub>s</sub> (s ∈ S) and symmetric bilinear form B(e<sub>s</sub>,e<sub>t</sub>) = −cos(π/m(s,t)), which is −1 when m(s,t) = ∞. Each generator s acts as the reflection v ↦ v − 2B(e<sub>s</sub>,v)e<sub>s</sub>.
 
@@ -3953,7 +3953,7 @@
 
 **Remember:** In a finite Coxeter group W, word length ℓ(w) is the fewest simple reflections multiplying to w, and the unique element of greatest length is the longest element w<sub>0</sub>.
 
-*True by definition.* MSC 20F55 (Reflection and Coxeter groups (group-theoretic aspects)). arXiv math.GR, math.CO. Level 3: graduate.
+*True by definition.* MSC 20F55 (Reflection and Coxeter groups (group-theoretic aspects)). arXiv math.GR, math.CO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** In a finite Coxeter group W with set S of simple reflections, the length ℓ(w) of an element w is the least number of factors in a product of simple reflections equal to w. The longest element w<sub>0</sub> is the element of greatest length, and there is exactly one such element.
 
@@ -3971,7 +3971,7 @@
 
 **Remember:** A two-sided linearly ordered group is Archimedean if some g<sup>n</sup> &gt; h for all g, h &gt; 1, and a free action on ℝ by homeomorphisms orders elements via g(x) &lt; h(x).
 
-*True by definition.* MSC 20F60 (Ordered groups (group-theoretic aspects)), 37C85, 06F15. arXiv math.GR, math.DS. Level 3: graduate.
+*True by definition.* MSC 20F60 (Ordered groups (group-theoretic aspects)), 37C85, 06F15. arXiv math.GR, math.DS. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A linearly ordered group, with its order unchanged by multiplication on both sides, is Archimedean if for any two elements g and h above the identity some power g<sup>n</sup> is above h. For a group acting freely on the real line by homeomorphisms, which means that only the identity fixes a point, put g &lt; h when g(x) &lt; h(x) at a point x.
 
@@ -3989,7 +3989,7 @@
 
 **Remember:** A left order on a group G is a total order where g &lt; h implies fg &lt; fh for all f, g, h ∈ G, and G is left-orderable when one exists.
 
-*Makes the theorem clean to state or prove.* MSC 20F60 (Ordered groups (group-theoretic aspects)), 06F15, 37E05. arXiv math.GR, math.DS. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20F60 (Ordered groups (group-theoretic aspects)), 06F15, 37E05. arXiv math.GR, math.DS. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A left order on a group G is a total order that multiplication on the left preserves: g &lt; h implies fg &lt; fh for all f, g, h in G. Nothing is asked of multiplication on the right. A group is left-orderable when it has a left order.
 
@@ -4007,7 +4007,7 @@
 
 **Remember:** The restricted wreath product ℤ wr ℤ shifts finitely supported ℤ-indexed integer sequences via a semidirect product, and a bi-order is preserved on both sides.
 
-*Rules out counterexamples.* MSC 20F60 (Ordered groups (group-theoretic aspects)), 20E22. arXiv math.GR. Level 3: graduate.
+*Rules out counterexamples.* MSC 20F60 (Ordered groups (group-theoretic aspects)), 20E22. arXiv math.GR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The unrestricted wreath product of ℤ by ℤ is the semidirect product in which ℤ shifts all integer sequences indexed by ℤ. The restricted wreath product ℤ wr ℤ uses only the sequences with finitely many nonzero entries. A bi-order on a group is a total order preserved by multiplication on both sides.
 
@@ -4023,7 +4023,7 @@
 
 **Remember:** Thompson's group F consists of piecewise linear homeomorphisms of \[0, 1\] fixing 0 and 1 with finitely many dyadic breakpoints and power-of-2 slopes.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20F60 (Ordered groups (group-theoretic aspects)), 20F65, 06F15. arXiv math.GR. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20F60 (Ordered groups (group-theoretic aspects)), 20F65, 06F15. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Thompson's group F is the group of piecewise linear homeomorphisms of the interval \[0, 1\] that fix 0 and 1, have finitely many breakpoints, all at dyadic rationals, and have slopes that are powers of 2.
 
@@ -4039,7 +4039,7 @@
 
 **Remember:** A group is virtually ℤ<sup>n</sup> when it contains a finite-index subgroup isomorphic to ℤ<sup>n</sup>, since virtually means up to finite index.
 
-*Rules out counterexamples.* MSC 20F65 (Geometric group theory), 20F69, 20F18. arXiv math.GR. Level 3: graduate.
+*Rules out counterexamples.* MSC 20F65 (Geometric group theory), 20F69, 20F18. arXiv math.GR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A group is virtually ℤ<sup>n</sup> if it has a subgroup of finite index that is isomorphic to ℤ<sup>n</sup>. In general, virtually means up to a subgroup of finite index.
 
@@ -4058,7 +4058,7 @@
 
 **Remember:** Ends of a finitely generated group are ray classes in a finite-generating Cayley graph, equivalent when no finite vertex set separates their tails.
 
-*Makes the theorem clean to state or prove.* MSC 20F65 (Geometric group theory), 20E08. arXiv math.GR, math.GT. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20F65 (Geometric group theory), 20E08. arXiv math.GR, math.GT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** In a locally finite connected graph, two rays define the same end if no finite set of vertices separates their tails. The ends of a finitely generated group are the ends of its Cayley graph for a finite generating set.
 
@@ -4077,7 +4077,7 @@
 
 **Remember:** A real tree is a connected metric space that is 0-hyperbolic—its Gromov products obey (x, y)<sub>t</sub> ≥ min{(x, z)<sub>t</sub>, (y, z)<sub>t</sub>}—equivalent to geodesic tripod triangles.
 
-*True by definition.* MSC 20F65 (Geometric group theory), 53C23, 20E08. arXiv math.GR, math.MG. Level 3: graduate.
+*True by definition.* MSC 20F65 (Geometric group theory), 53C23, 20E08. arXiv math.GR, math.MG. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A real tree is a connected metric space that is 0-hyperbolic: for all points x, y, z, t, the Gromov product satisfies (x, y)<sub>t</sub> ≥ min{(x, z)<sub>t</sub>, (y, z)<sub>t</sub>}, where (x, y)<sub>t</sub> = ½(d(x, t) + d(y, t) − d(x, y)). This is equivalent to the definition as a geodesic space in which every triangle is a tripod.
 
@@ -4095,7 +4095,7 @@
 
 **Remember:** The Dehn function Dehn(n) is the max relator-conjugate area of trivial words of length at most n, up to f(n) ≤ C·g(Cn + C) + Cn + C equivalence.
 
-*True by definition.* MSC 20F65 (Geometric group theory), 20F10. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20F65 (Geometric group theory), 20F10. arXiv math.GR. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The area of a word w that equals 1 in a finitely presented group is the least number of conjugates of relators and their inverses whose product is w in the free group. The Dehn function Dehn(n) is the largest area of such words of length at most n. Two functions f and g are equivalent if f(n) ≤ C·g(Cn + C) + Cn + C and g(n) ≤ C·f(Cn + C) + Cn + C for some constant C and all n.
 
@@ -4113,7 +4113,7 @@
 
 **Remember:** A geometric action is isometric, properly discontinuous, and cocompact, and two groups are abstractly commensurable when they have isomorphic finite-index subgroups.
 
-*True by definition.* MSC 20F65 (Geometric group theory), 51F30. arXiv math.GR, math.MG. Level 3: graduate.
+*True by definition.* MSC 20F65 (Geometric group theory), 51F30. arXiv math.GR, math.MG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An action of a group on a metric space is geometric if it is by isometries, properly discontinuous and cocompact. Properly discontinuous means that each compact set meets only finitely many of its translates, and cocompact means that the quotient is compact. Two groups are abstractly commensurable if they have isomorphic subgroups of finite index.
 
@@ -4131,7 +4131,7 @@
 
 **Remember:** A cube complex glued from unit cubes along faces is nonpositively curved when every vertex link is a flag complex, where pairwise edge-joined vertices span a simplex.
 
-*True by definition.* MSC 20F65 (Geometric group theory), 57M07, 53C23. arXiv math.GR, math.GT. Level 3: graduate.
+*True by definition.* MSC 20F65 (Geometric group theory), 57M07, 53C23. arXiv math.GR, math.GT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A simplicial complex is a flag complex if every finite set of vertices that are pairwise joined by edges spans a simplex. A cube complex is built from unit Euclidean cubes glued along faces by isometries, and the link of a vertex is the complex formed by the corners of the cubes at that vertex. The cube complex is called nonpositively curved when every vertex link is a flag complex.
 
@@ -4150,7 +4150,7 @@
 
 **Remember:** A quasimorphism f from a group to ℝ has bounded defect \|f(xy) − f(x) − f(y)\| ≤ D, and is homogeneous when f(xⁿ) = n f(x) for all n ∈ ℤ.
 
-*Rules out counterexamples.* MSC 20F65 (Geometric group theory), 20J06. arXiv math.GR. Level 3: graduate.
+*Rules out counterexamples.* MSC 20F65 (Geometric group theory), 20J06. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A quasimorphism is a map f from a group to ℝ that is additive up to a bounded error D: \|f(xy) − f(x) − f(y)\| ≤ D. It is homogeneous if f(xⁿ) = n f(x) for every integer n, so a fixed error vanishes after dividing by n.
 
@@ -4168,7 +4168,7 @@
 
 **Remember:** A marked group carries an ordered list of k generators, and a sequence converges when every radius-R labeled Cayley-graph ball eventually matches the limit.
 
-*True by definition.* MSC 20F65 (Geometric group theory), 20F70. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20F65 (Geometric group theory), 20F70. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A marked group is a group with an ordered list of k generators, for a fixed k. A sequence of marked groups converges when, for each radius R, its labeled Cayley-graph balls of radius R eventually match the ball of the limit.
 
@@ -4184,7 +4184,7 @@
 
 **Remember:** An isometry g has translation length \|g\| = inf d(x, gx), is semisimple if attained, and a semisimple g is elliptic when \|g\| = 0 or hyperbolic when \|g\| &gt; 0.
 
-*True by definition. Confidence: medium.* MSC 20F65 (Geometric group theory), 20F67. arXiv math.GR. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 20F65 (Geometric group theory), 20F67. arXiv math.GR. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The translation length of an isometry g of a metric space X is \|g\| = inf{d(x,gx) : x ∈ X}. The isometry is semisimple if some point attains this infimum. A semisimple isometry is elliptic if \|g\| = 0, so that it fixes a point, and hyperbolic if \|g\| &gt; 0.
 
@@ -4202,7 +4202,7 @@
 
 **Remember:** The Gromov boundary of a proper geodesic hyperbolic space identifies quasi-geodesic rays from \[0, ∞)—maps with fixed scale and additive error—that stay within bounded distance.
 
-*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65, 51F30. arXiv math.GR, math.MG. Level 3: graduate.
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65, 51F30. arXiv math.GR, math.MG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A quasi-geodesic ray in a metric space X is a map from \[0, ∞) into X that changes distances by at most a fixed factor and a fixed additive error. The Gromov boundary of a proper geodesic hyperbolic space X is the set of quasi-geodesic rays in X, where two rays are identified when each stays within a bounded distance of the other. Two boundary points are close when rays from a base point that represent them stay close for a long time.
 
@@ -4222,7 +4222,7 @@
 
 **Remember:** For a finite generating set S, the cone type of g consists of words w in S and S⁻¹ continuing a geodesic for g so that \|gw\| = \|g\| + length(w).
 
-*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F10, 68Q45. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F10, 68Q45. arXiv math.GR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** For an element g of a group with a finite generating set S, the cone type of g is the set of words w in the elements of S and their inverses with \|gw\| = \|g\| + (length of w). These are the words that continue a geodesic word for g to a longer geodesic word.
 
@@ -4241,7 +4241,7 @@
 
 **Remember:** In a hyperbolic group G, an infinite-order g fixes g<sup>+</sup>, g<sup>−</sup> ∈ ∂G, and its elementary subgroup E(g) consists of all elements sending {g<sup>+</sup>, g<sup>−}</sup> to itself.
 
-*True by definition. Confidence: medium.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** In a hyperbolic group G, an element g of infinite order fixes exactly two points g<sup>+</sup> and g<sup>−</sup> of the Gromov boundary ∂G. Its elementary subgroup E(g) is the set of elements of G that send the set {g<sup>+</sup>, g<sup>−}</sup> to itself.
 
@@ -4260,7 +4260,7 @@
 
 **Remember:** A Dehn presentation closes relators under cyclic shifts and inverses so every nonempty reduced trivial word contains over half a relator, which Dehn's algorithm shortens.
 
-*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F10, 20F06. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F10, 20F06. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A finite presentation whose set of relators is closed under cyclic shifts and inverses is a Dehn presentation if every nonempty freely reduced word that equals 1 in the group contains more than half of some relator as a subword. Dehn's algorithm replaces such a piece v of a relator vu by the shorter word u<sup>−1</sup> and freely reduces, until no such piece is left.
 
@@ -4280,7 +4280,7 @@
 
 **Remember:** A CAT(0) group acts isometrically, properly, and cocompactly on a CAT(0) space, a geodesic space with triangles no fatter than flat triangles.
 
-*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A group G acts geometrically on a metric space X if it acts by isometries, properly (each point has a ball B around it with gB ∩ B ≠ ∅ for only finitely many g ∈ G) and cocompactly (some compact set K has G·K = X). A CAT(0) group is a group that acts geometrically on a CAT(0) space, a geodesic space whose triangles are no fatter than flat triangles with the same side lengths.
 
@@ -4298,7 +4298,7 @@
 
 **Remember:** A homeomorphism g of compact M has north–south dynamics if fixed points g<sup>∞</sup>, g<sup>−∞</sup> give g<sup>n</sup>(M − U\_−) ⊆ U\_+ and g<sup>−n</sup>(M − U\_+) ⊆ U\_− for large n and all neighborhoods U\_+, U\_−.
 
-*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20E05, 37B05. arXiv math.GR, math.DS. Level 3: graduate.
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20E05, 37B05. arXiv math.GR, math.DS. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A homeomorphism g of a compact space M has north–south dynamics if it has an attracting fixed point g<sup>∞</sup> and a repelling fixed point g<sup>−∞</sup> with the following property. For any neighbourhoods U\_+ of g<sup>∞</sup> and U\_− of g<sup>−∞</sup>, all large n satisfy g<sup>n</sup>(M − U\_−) ⊆ U\_+ and g<sup>−n</sup>(M − U\_+) ⊆ U\_−.
 
@@ -4317,7 +4317,7 @@
 
 **Remember:** A subgroup H is quasiconvex for a finite generating set of G if every Cayley-graph geodesic between elements of H stays within a constant C of H.
 
-*True by definition. Confidence: medium.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20E07, 20F65. arXiv math.GR. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20E07, 20F65. arXiv math.GR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A subgroup H of a group G with a finite generating set is quasiconvex if there is a constant C such that every geodesic in the Cayley graph of G between two elements of H stays within distance C of H.
 
@@ -4336,7 +4336,7 @@
 
 **Remember:** For G with a finite generating set's word metric and d &gt; 0, the Rips complex P<sub>d</sub>(G) has as simplices all finite subsets of G of diameter at most d.
 
-*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65, 57M07. arXiv math.GR, math.GT. Level 3: graduate.
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65, 57M07. arXiv math.GR, math.GT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a group G with the word metric of a finite generating set and a number d &gt; 0, the Rips complex P<sub>d</sub>(G) is the simplicial complex whose simplices are the finite subsets of G of diameter at most d. The group G acts on it by left multiplication.
 
@@ -4355,7 +4355,7 @@
 
 **Remember:** The stable translation length of an element g in a finitely generated group with a word metric is τ(g) = lim \|g<sup>n\|</sup>/n as n → ∞.
 
-*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For an element g of a finitely generated group with a word metric, the stable translation length is τ(g) = lim<sub>n→∞</sub> \|g<sup>n\|</sup>/n, the average distance per step that the powers of g move away from the identity.
 
@@ -4375,7 +4375,7 @@
 
 **Remember:** A group is automatic when a regular word language L hits every element with the fellow traveller property: words ≤ 1 generator apart in value stay within C at all prefixes.
 
-*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F10, 68Q45. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F10, 68Q45. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A regular language L of words in a finite generating set of a group, with at least one word for every element, has the fellow traveller property if there is a constant C as follows. For any two words u and v in L whose values are equal or differ by one generator, the prefixes of u and v of each length k are at most C apart in the Cayley graph. The group is automatic if it has such a language, which is then called an automatic structure.
 
@@ -4394,7 +4394,7 @@
 
 **Remember:** A finitely generated group is hyperbolic if some finite-generator Cayley graph has δ-thin geodesic triangles for some δ ≥ 0: each side stays within δ of the other two.
 
-*Makes the theorem clean to state or prove.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups). arXiv math.GR, math.MG. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups). arXiv math.GR, math.MG. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A finitely generated group is hyperbolic if some Cayley graph for a finite generating set has δ-thin geodesic triangles for some δ ≥ 0. That means each side lies within δ of the union of the other two sides.
 
@@ -4412,7 +4412,7 @@
 
 **Remember:** On a based tree's boundary ∂T, the visual metric gives rays α, β from the base point distance exp(−length(α ∩ β)), where α ∩ β is their shared initial segment.
 
-*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20E05. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20E05. arXiv math.GR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a tree T with base point x, the visual metric on the boundary ∂T puts two rays α and β from x at distance exp(−length(α ∩ β)), where α ∩ β is their common initial segment. For a free group F<sub>n</sub> with a free basis, the rays from the identity in the Cayley tree are the infinite reduced words in the basis.
 
@@ -4431,7 +4431,7 @@
 
 **Remember:** A graph satisfies a d-dimensional isoperimetric inequality when some C &gt; 0 guarantees every finite nonempty vertex set D has ≥ C·\|D\|<sup>(d−1)/d</sup> outside neighbors.
 
-*True by definition.* MSC 20F69 (Asymptotic properties of groups), 51F30. arXiv math.GR, math.MG. Level 3: graduate.
+*True by definition.* MSC 20F69 (Asymptotic properties of groups), 51F30. arXiv math.GR, math.MG. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A graph satisfies a d-dimensional isoperimetric inequality if, for some constant C &gt; 0, every finite nonempty set D of vertices has a boundary with at least C·\|D\|<sup>(d−1)/d</sup> elements. The boundary of D is the set of vertices outside D that are joined to D by an edge. The isoperimetric dimension of the graph is the supremum of such d.
 
@@ -4449,7 +4449,7 @@
 
 **Remember:** For a finite symmetric generating set, the growth function counts products of ≤ n generators, equivalent when a(n) ≤ b(Cn) and b(n) ≤ a(Cn) for some integer C ≥ 1.
 
-*True by definition.* MSC 20F69 (Asymptotic properties of groups), 20F65. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20F69 (Asymptotic properties of groups), 20F65. arXiv math.GR. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a finite symmetric generating set, the growth function counts the elements that are products of at most n generators. Two growth functions a and b are equivalent if a(n) ≤ b(Cn) and b(n) ≤ a(Cn) for some integer C ≥ 1 and all n ≥ 0. So a constant rescaling of the radius does not matter.
 
@@ -4467,7 +4467,7 @@
 
 **Remember:** The Dehn function D(n) is the largest minimal number of relator-or-inverse conjugates multiplying to an identity word of length ≤ n, up to Cg(Cn+C)+Cn+C equivalence.
 
-*Makes the theorem clean to state or prove.* MSC 20F69 (Asymptotic properties of groups), 20F67. arXiv math.GR, math.MG. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20F69 (Asymptotic properties of groups), 20F67. arXiv math.GR, math.MG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The area of a word equal to the identity is the fewest conjugates of relators or their inverses whose product is that word in the free group. The Dehn function D(n) is the largest area of such words of length at most n. Two functions f, g are equivalent if, for some integer C ≥ 1, f(n) ≤ Cg(Cn+C)+Cn+C and g(n) ≤ Cf(Cn+C)+Cn+C for all n.
 
@@ -4486,7 +4486,7 @@
 
 **Remember:** A finitely generated group's growth rate is the equivalence class of its word-length-≤-n element count under a(n/C) ≤ b(n) ≤ a(Cn) for some C ≥ 1 and all n ≥ 1.
 
-*True by definition.* MSC 20F69 (Asymptotic properties of groups), 53C20. arXiv math.GR, math.DG. Level 3: graduate.
+*True by definition.* MSC 20F69 (Asymptotic properties of groups), 53C20. arXiv math.GR, math.DG. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The growth function of a finitely generated group counts the elements of word length at most n. Two nondecreasing functions a and b are equivalent if a(n/C) ≤ b(n) ≤ a(Cn) for some constant C ≥ 1 and all n ≥ 1. The growth rate of the group is the equivalence class of its growth function, so it ignores any rescaling of the radius.
 
@@ -4504,7 +4504,7 @@
 
 **Remember:** A metric space, or word-metric group, has asymptotic dimension ≤ n if every R &gt; 0 admits a uniformly bounded-diameter cover with each R-ball meeting ≤ n + 1 sets.
 
-*True by definition.* MSC 20F69 (Asymptotic properties of groups), 51F30, 54F45. arXiv math.GR, math.MG. Level 3: graduate.
+*True by definition.* MSC 20F69 (Asymptotic properties of groups), 51F30, 54F45. arXiv math.GR, math.MG. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A metric space has asymptotic dimension at most n if, for every R &gt; 0, it has a cover by sets of uniformly bounded diameter such that every ball of radius R meets at most n + 1 of them. The asymptotic dimension asdim of a finitely generated group is that of the group with a word metric.
 
@@ -4522,7 +4522,7 @@
 
 **Remember:** Over an algebraically closed field, the unipotent radical of a linear algebraic group is its largest connected normal subgroup of elements with all eigenvalues 1.
 
-*True by definition. Confidence: medium.* MSC 20G05 (Representation theory for linear algebraic groups), 20G15. arXiv math.RT, math.GR. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 20G05 (Representation theory for linear algebraic groups), 20G15. arXiv math.RT, math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Over an algebraically closed field, a matrix is unipotent if all its eigenvalues equal 1. The unipotent radical of a linear algebraic group is its largest connected normal subgroup that consists of unipotent elements. For a group of block upper triangular matrices it is the part with identity diagonal blocks. For 2 × 2 upper triangular matrices it consists of the shear matrices sending (x, y) to (x + by, y).
 
@@ -4540,7 +4540,7 @@
 
 **Remember:** A Borel subgroup of a connected linear algebraic group over an algebraically closed field is a closed connected solvable subgroup B with complete quotient G/B.
 
-*True by definition.* MSC 20G07 (Structure theory for linear algebraic groups). arXiv math.AG, math.GR. Level 3: graduate.
+*True by definition.* MSC 20G07 (Structure theory for linear algebraic groups). arXiv math.AG, math.GR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a connected linear algebraic group G over an algebraically closed field, a Borel subgroup is a closed connected solvable subgroup B with G/B complete. A complete variety is the algebraic analogue of a compact space.
 
@@ -4558,7 +4558,7 @@
 
 **Remember:** The Langlands dual of a connected complex reductive group swaps characters with one-parameter subgroups and roots with coroots in its maximal torus's root datum.
 
-*True by definition.* MSC 20G07 (Structure theory for linear algebraic groups), 20G20. arXiv math.RT, math.AG. Level 3: graduate.
+*True by definition.* MSC 20G07 (Structure theory for linear algebraic groups), 20G20. arXiv math.RT, math.AG. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A root datum of a connected complex reductive group lists, for a maximal torus, its characters, its one-parameter subgroups, the roots and the coroots. The Langlands dual is the group whose root datum is the same list with characters swapped with one-parameter subgroups and roots swapped with coroots.
 
@@ -4578,7 +4578,7 @@
 
 **Remember:** Over an algebraically closed field, a closed subgroup P of a connected linear algebraic group G is parabolic when the quotient variety G/P is complete.
 
-*True by definition.* MSC 20G07 (Structure theory for linear algebraic groups), 14M17. arXiv math.AG, math.GR. Level 3: graduate.
+*True by definition.* MSC 20G07 (Structure theory for linear algebraic groups), 14M17. arXiv math.AG, math.GR. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let G be a connected linear algebraic group over an algebraically closed field. A closed subgroup P is parabolic if the variety G/P is complete, the algebraic analogue of compact. A Borel subgroup is a connected solvable parabolic subgroup.
 
@@ -4596,7 +4596,7 @@
 
 **Remember:** A unipotent algebraic group is one isomorphic to a closed subgroup of upper triangular matrices with ones on the diagonal.
 
-*True by definition.* MSC 20G07 (Structure theory for linear algebraic groups), 20F18. arXiv math.AG, math.GR. Level 3: graduate.
+*True by definition.* MSC 20G07 (Structure theory for linear algebraic groups), 20F18. arXiv math.AG, math.GR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A unipotent algebraic group is one isomorphic to a closed subgroup of the upper triangular matrices with ones on the diagonal.
 
@@ -4614,7 +4614,7 @@
 
 **Remember:** From a connected reductive group's root datum (X<sup>\*</sup>, Φ, X\_\*, Φ∨) of characters, roots, cocharacters, and coroots, its Langlands dual ᴸG has datum (X\_\*, Φ∨, X<sup>\*</sup>, Φ).
 
-*True by definition.* MSC 20G07 (Structure theory for linear algebraic groups), 22E46. arXiv math.RT, math.GR. Level 3: graduate.
+*True by definition.* MSC 20G07 (Structure theory for linear algebraic groups), 22E46. arXiv math.RT, math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A connected reductive group G has a root datum (X<sup>\*</sup>, Φ, X\_\*, Φ∨). Here X<sup>\*</sup> is the character lattice of a maximal torus, X\_\* its cocharacter lattice, Φ the roots and Φ∨ the coroots. The Langlands dual group ᴸG is the complex reductive group with root datum (X\_\*, Φ∨, X<sup>\*</sup>, Φ).
 
@@ -4630,7 +4630,7 @@
 
 **Remember:** The Langlands dual Ĝ of a split connected reductive group is the complex reductive group obtained by swapping character and cocharacter lattices and roots and coroots.
 
-*True by definition.* MSC 20G07 (Structure theory for linear algebraic groups), 11F70. arXiv math.RT, math.NT. Level 3: graduate.
+*True by definition.* MSC 20G07 (Structure theory for linear algebraic groups), 11F70. arXiv math.RT, math.NT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a split connected reductive group G, choose a maximal torus T, such as the diagonal matrices in GLₙ. The root datum of G is the lattice of characters of T and the lattice of cocharacters, paired with each other, with the roots in the first lattice and the coroots in the second. The Langlands dual group Ĝ is the complex reductive group whose root datum has the two lattices swapped and the roots swapped with the coroots. In the split case, Langlands parameters take values in Ĝ.
 
@@ -4648,7 +4648,7 @@
 
 **Remember:** A Borel subgroup is a maximal closed connected solvable subgroup of a linear algebraic group, exemplified in GL<sub>n</sub> by upper triangular stabilizers of a full flag.
 
-*Makes the theorem clean to state or prove.* MSC 20G15 (Linear algebraic groups over arbitrary fields), 14M15. arXiv math.GR, math.AG. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20G15 (Linear algebraic groups over arbitrary fields), 14M15. arXiv math.GR, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Borel subgroup of a linear algebraic group is a maximal subgroup among those that are closed, connected and solvable. For GL<sub>n</sub> the model is the group of invertible upper triangular matrices. These matrices preserve the standard full flag: the line spanned by e<sub>1</sub>, the plane spanned by e<sub>1</sub> and e<sub>2</sub>, and each larger coordinate subspace in turn.
 
@@ -4667,7 +4667,7 @@
 
 **Remember:** A parabolic subgroup of a connected reductive group G over k is a closed k-subgroup P whose quotient G/P is projective, matching flag stabilizers in GL<sub>n</sub>.
 
-*True by definition. Confidence: medium.* MSC 20G15 (Linear algebraic groups over arbitrary fields), 14M15. arXiv math.GR, math.AG. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 20G15 (Linear algebraic groups over arbitrary fields), 14M15. arXiv math.GR, math.AG. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A parabolic subgroup of a connected reductive group G over a field k is a closed subgroup P, defined over k, for which the quotient G/P is a projective variety. For GL<sub>n</sub> these are the stabilizers of flags, which are chains of subspaces of increasing dimension. In a suitable basis such a stabilizer is a group of invertible block upper triangular matrices. For example, the invertible 3 × 3 matrices that preserve the plane spanned by e<sub>1</sub> and e<sub>2</sub> form a parabolic subgroup, with blocks of sizes 2 and 1.
 
@@ -4686,7 +4686,7 @@
 
 **Remember:** A Levi subgroup of a parabolic subgroup P is a closed subgroup L splitting every element of P uniquely as ℓu with ℓ ∈ L and u in P's unipotent radical U.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20G15 (Linear algebraic groups over arbitrary fields), 20G05. arXiv math.GR, math.RT. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20G15 (Linear algebraic groups over arbitrary fields), 20G05. arXiv math.GR, math.RT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let P be a parabolic subgroup and U its unipotent radical, the largest connected normal subgroup whose elements have all eigenvalues equal to 1. A Levi subgroup of P is a closed subgroup L such that every element of P is a product ℓu in exactly one way, with ℓ in L and u in U. For block upper triangular matrices, the block diagonal part is a Levi subgroup. For blocks of sizes 2 and 1, its matrices consist of an invertible 2 × 2 block and a nonzero scalar. A Levi subgroup is not unique: its conjugates by elements of U are Levi subgroups too.
 
@@ -4704,7 +4704,7 @@
 
 **Remember:** A torus becomes a product of nonzero-scalar groups over the algebraic closure, and a maximal torus of G is one contained in no larger torus in G.
 
-*Makes the theorem clean to state or prove.* MSC 20G15 (Linear algebraic groups over arbitrary fields), 20G20. arXiv math.GR, math.AG. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20G15 (Linear algebraic groups over arbitrary fields), 20G20. arXiv math.GR, math.AG. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A torus is an algebraic group that becomes isomorphic to a product of copies of the group of nonzero scalars after the field is extended to its algebraic closure. A maximal torus of a linear algebraic group G is a torus in G that no larger torus in G contains. For GL<sub>n</sub> the model is the group of invertible diagonal matrices in one basis, where each coordinate direction scales independently. Over ℝ there are other maximal tori, such as the nonzero complex numbers acting on ℂ = ℝ<sup>2</sup> inside GL<sub>2</sub>(ℝ).
 
@@ -4722,7 +4722,7 @@
 
 **Remember:** A torus over K is a group scheme becoming 𝔾<sub>m</sub><sup>r</sup> over K<sup>s</sup>, and its character group X(T) of K<sup>s-homomorphisms</sup> T → 𝔾<sub>m</sub> is ℤ<sup>r</sup> with a Gal(K<sup>s</sup>/K)-action.
 
-*True by definition.* MSC 20G15 (Linear algebraic groups over arbitrary fields), 14L15. arXiv math.AG, math.GR. Level 3: graduate.
+*True by definition.* MSC 20G15 (Linear algebraic groups over arbitrary fields), 14L15. arXiv math.AG, math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let K be a field with separable closure Kˢ and G<sub>K</sub> = Gal(Kˢ/K). A torus over K is a group scheme T over K that becomes isomorphic to a product 𝔾ₘʳ of multiplicative groups over Kˢ. It is split if T ≅ 𝔾ₘʳ over K. The character group X(T) is the group of homomorphisms T → 𝔾ₘ over Kˢ. It is isomorphic to ℤʳ, and G<sub>K</sub> acts on it through a finite quotient.
 
@@ -4741,7 +4741,7 @@
 
 **Remember:** The Deligne torus S is the Weil restriction of G<sub>m</sub> from ℂ to ℝ, defined on any commutative ℝ-algebra A by S(A) = (A ⊗\_ℝ ℂ)<sup>×</sup>.
 
-*True by definition.* MSC 20G20 (Linear algebraic groups over the reals, the complexes, the quaternions), 14C30. arXiv math.AG, math.GR. Level 3: graduate.
+*True by definition.* MSC 20G20 (Linear algebraic groups over the reals, the complexes, the quaternions), 14C30. arXiv math.AG, math.GR. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** An algebraic group over ℝ is a group that polynomial equations with real coefficients define, so it has a group of points G(A) for every commutative ℝ-algebra A. The multiplicative group G<sub>m</sub> has G<sub>m</sub>(A) = A<sup>×</sup>, the invertible elements of A. The Deligne torus S is the Weil restriction of G<sub>m</sub> from ℂ to ℝ: by definition S(A) = (A ⊗<sub>ℝ</sub> ℂ)<sup>×</sup>. So S(ℝ) = ℂ<sup>×</sup>. In coordinates, S is the group of matrices with rows (a, −b), (b, a) and a² + b² invertible.
 
@@ -4759,7 +4759,7 @@
 
 **Remember:** For a K-torus T, T is split if Gal(K<sup>s</sup>/K) fixes all K<sup>s-characters</sup> T → 𝔾<sub>m</sub>, and anisotropic if it fixes only the trivial one.
 
-*True by definition. Confidence: medium.* MSC 20G25 (Linear algebraic groups over local fields and their integers), 20G15, 14L15. arXiv math.NT, math.GR. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 20G25 (Linear algebraic groups over local fields and their integers), 20G15, 14L15. arXiv math.NT, math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let K be a field with separable closure Kˢ. A torus T over K is a group scheme that becomes a product 𝔾ₘʳ of multiplicative groups over Kˢ. Its character group X(T), the group of homomorphisms T → 𝔾ₘ over Kˢ, is a copy of ℤʳ with an action of Gal(Kˢ/K). The characters defined over K are the fixed ones. T is split if every character is defined over K, and anisotropic if only the trivial character is.
 
@@ -4778,7 +4778,7 @@
 
 **Remember:** A k-point of the affine Grassmannian of GL<sub>n</sub> is a lattice, a free k\[\[t\]\]-submodule of rank n in k((t))<sup>n</sup>, whose GL<sub>n</sub>(k\[\[t\]\])-orbits record relative position with k\[\[t\]\]<sup>n</sup>.
 
-*True by definition.* MSC 20G25 (Linear algebraic groups over local fields and their integers), 14M15, 13F10. arXiv math.RT, math.AG. Level 3: graduate.
+*True by definition.* MSC 20G25 (Linear algebraic groups over local fields and their integers), 14M15, 13F10. arXiv math.RT, math.AG. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Let 𝒪 = k\[\[t\]\] and 𝒦 = k((t)). A k-point of the affine Grassmannian of GLₙ is a lattice: a free 𝒪-submodule of rank n in 𝒦ⁿ. The group GLₙ(𝒪) acts on lattices, and its orbits are the relative positions of a lattice and the standard lattice 𝒪ⁿ.
 
@@ -4794,7 +4794,7 @@
 
 **Remember:** An algebraic group G over ℚ has strong approximation when G(ℚ) is dense in G(A<sub>f</sub>), where A<sub>f</sub> is the ring of sequences of p-adic numbers integral at all but finitely many primes.
 
-*True by definition.* MSC 20G30 (Linear algebraic groups over global fields and their integers), 11F06, 14G35. arXiv math.NT, math.GR. Level 3: graduate.
+*True by definition.* MSC 20G30 (Linear algebraic groups over global fields and their integers), 11F06, 14G35. arXiv math.NT, math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The ring A<sub>f</sub> of finite adeles of ℚ is the set of sequences (x<sub>p</sub>), with one p-adic number x<sub>p</sub> for each prime p, such that x<sub>p</sub> is a p-adic integer for all but finitely many p. The subring Ẑ is the set of sequences with every x<sub>p</sub> a p-adic integer. An algebraic group G over ℚ has strong approximation if G(ℚ) is dense in G(A<sub>f</sub>). Kneser and Platonov proved that this holds when G is semisimple and simply connected and has no simple factor over ℚ whose group of real points is compact. The group SL₂ is the basic example. The group GL₂ does not have strong approximation, because the determinant would make ℚ<sup>×</sup> dense in the units of A<sub>f</sub>, and it is not.
 
@@ -4812,7 +4812,7 @@
 
 **Remember:** On the adeles of a semisimple group G over a global field k, the Tamagawa measure is a k-constant times the product of local Haar measures \|ω\|<sub>v</sub> from a nonzero invariant top k-form ω.
 
-*True by definition.* MSC 20G35 (Linear algebraic groups over adèles and other rings and schemes), 11R56. arXiv math.NT. Level 3: graduate.
+*True by definition.* MSC 20G35 (Linear algebraic groups over adèles and other rings and schemes), 11R56. arXiv math.NT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let G be a semisimple group over a global field k, and let ω be a nonzero invariant top-degree form on G defined over k. The Tamagawa measure on the adelic points of G is the product, over all places v, of the local Haar measures \|ω\|ᵥ. It also includes a standard constant factor that depends only on k.
 
@@ -4830,7 +4830,7 @@
 
 **Remember:** A congruence subgroup of a subgroup of GL<sub>m</sub>(A), for a finitely generated domain A, is the kernel of reduction mod an ideal with finite quotient, like Γ(n) in SL<sub>m</sub>(ℤ).
 
-*True by definition.* MSC 20H05 (Unimodular groups, congruence subgroups (group-theoretic aspects)), 20G30, 20E26. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20H05 (Unimodular groups, congruence subgroups (group-theoretic aspects)), 20G30, 20E26. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The principal congruence subgroup Γ(n) of SL<sub>m</sub>(ℤ) is the kernel of reduction modulo n, the map SL<sub>m</sub>(ℤ) → SL<sub>m</sub>(ℤ/nℤ). More generally, in a subgroup of GL<sub>m</sub>(A), for a finitely generated integral domain A, a congruence subgroup is the kernel of reduction modulo an ideal of A with finite quotient ring.
 
@@ -4848,7 +4848,7 @@
 
 **Remember:** A Fuchsian group is a discrete subgroup of Möbius maps PSL(2, ℂ) that preserves some open round disk Δ in the Riemann sphere.
 
-*Rules out counterexamples.* MSC 20H10 (Fuchsian groups and their generalizations (group-theoretic aspects)), 30F35, 30F40. arXiv math.CV, math.GT. Level 3: graduate.
+*Rules out counterexamples.* MSC 20H10 (Fuchsian groups and their generalizations (group-theoretic aspects)), 30F35, 30F40. arXiv math.CV, math.GT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Fuchsian group is a discrete group Γ of Möbius maps, that is, a discrete subgroup of PSL(2, ℂ), that maps some open round disk Δ in the Riemann sphere onto itself. The unit disk and the upper half-plane are the usual choices.
 
@@ -4866,7 +4866,7 @@
 
 **Remember:** A crystallographic group, or space group, of ℝ<sup>n</sup> is a discrete group of Euclidean isometries of ℝ<sup>n</sup> with compact quotient.
 
-*Rules out counterexamples.* MSC 20H15 (Other geometric groups, including crystallographic groups), 20F65. arXiv math.GR, math.MG. Level 3: graduate.
+*Rules out counterexamples.* MSC 20H15 (Other geometric groups, including crystallographic groups), 20F65. arXiv math.GR, math.MG. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A crystallographic group of ℝ<sup>n</sup>, also called a space group, is a discrete group of isometries of Euclidean space ℝ<sup>n</sup> with compact quotient. The definition asks for isometries, not for general affine maps.
 
@@ -4884,7 +4884,7 @@
 
 **Remember:** A finitely generated linear group is a group of fixed-size invertible matrices over a field that is generated by finitely many matrices.
 
-*Rules out counterexamples.* MSC 20H20 (Other matrix groups over fields), 20E26. arXiv math.GR. Level 3: graduate.
+*Rules out counterexamples.* MSC 20H20 (Other matrix groups over fields), 20E26. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A finitely generated linear group is a group of invertible matrices of one fixed size over a field, generated by finitely many matrices.
 
@@ -4900,7 +4900,7 @@
 
 **Remember:** G has type F<sub>n</sub> if a CW classifying space K(G,1) has finitely many cells of dimension ≤ n, and type FP<sub>n</sub> if ℤ has a projective ℤG-resolution finitely generated in degrees 0 to n.
 
-*True by definition.* MSC 20J05 (Homological methods in group theory), 57M07, 55P20. arXiv math.GR, math.AT. Level 3: graduate.
+*True by definition.* MSC 20J05 (Homological methods in group theory), 57M07, 55P20. arXiv math.GR, math.AT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A group G is of type F<sub>n</sub> if some classifying space K(G,1), a connected CW complex with fundamental group G and contractible universal cover, has finitely many cells of dimension at most n. It is of type FP<sub>n</sub> if the trivial ℤG-module ℤ has a projective resolution whose terms in degrees 0 to n are finitely generated.
 
@@ -4918,7 +4918,7 @@
 
 **Remember:** A group G has integral cohomological dimension at most n if H<sup>k</sup>(G, M) = 0 for every G-module M and every k &gt; n.
 
-*Makes the theorem clean to state or prove.* MSC 20J05 (Homological methods in group theory), 20E05, 20J06. arXiv math.GR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20J05 (Homological methods in group theory), 20E05, 20J06. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A group G has integral cohomological dimension at most n if Hᵏ(G, M) = 0 for every G-module M and every k &gt; n.
 
@@ -4937,7 +4937,7 @@
 
 **Remember:** A group of type FL has a finite resolution of ℤ by finitely generated free ℤG-modules of ranks r<sub>i</sub>, with χ(G) = Σ (−1)<sup>i</sup> r<sub>i</sub>.
 
-*True by definition. Confidence: medium.* MSC 20J05 (Homological methods in group theory), 20J06, 57M10. arXiv math.GR, math.AT. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 20J05 (Homological methods in group theory), 20J06, 57M10. arXiv math.GR, math.AT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A group G is of type FL if the trivial ℤG-module ℤ has a finite resolution by finitely generated free modules F<sub>i</sub> ≅ (ℤG)<sup>r<sub>i</sub></sup>. Its Euler characteristic is the alternating sum of the ranks, χ(G) = Σ (−1)<sup>i</sup> r<sub>i</sub>.
 
@@ -4955,7 +4955,7 @@
 
 **Remember:** The cohomological dimension cd(G) is the least length of a projective ℤG-resolution of ℤ, or ∞ if none is finite.
 
-*True by definition.* MSC 20J05 (Homological methods in group theory), 20J06. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20J05 (Homological methods in group theory), 20J06. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The cohomological dimension cd(G) of a group G is the least length of a projective resolution of the trivial ℤG-module ℤ, or infinity if there is no finite one. Equivalently, it is the largest degree in which some cohomology group H<sup>k</sup>(G; M) is nonzero.
 
@@ -4973,7 +4973,7 @@
 
 **Remember:** Second homology H₂(G, ℤ) is Tor₂ of ℤ with ℤ over ℤ\[G\], independent of any presentation G ≅ F/R with F free and R normal.
 
-*True by definition.* MSC 20J05 (Homological methods in group theory), 20F05, 20J06. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20J05 (Homological methods in group theory), 20F05, 20J06. arXiv math.GR. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The second homology H₂(G, ℤ) is Tor₂ of ℤ with ℤ over the group ring ℤ\[G\]. Any two projective resolutions of ℤ give the same answer, so it depends only on G. A presentation of G is a free group F with a normal subgroup R such that G ≅ F/R.
 
@@ -4992,7 +4992,7 @@
 
 **Remember:** A relator r is a proper power if r = sᵐ for m ≥ 2, and G's integral cohomological dimension is the top n with Hⁿ(G, M) ≠ 0 for some M, or ∞.
 
-*Rules out counterexamples.* MSC 20J05 (Homological methods in group theory), 20F05. arXiv math.GR. Level 3: graduate.
+*Rules out counterexamples.* MSC 20J05 (Homological methods in group theory), 20F05. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A relator r is a proper power if r = sᵐ in the free group for some element s and some integer m ≥ 2. The integral cohomological dimension of a group G is the largest n with Hⁿ(G, M) ≠ 0 for some G-module M, or infinity.
 
@@ -5010,7 +5010,7 @@
 
 **Remember:** A group G is of type FP<sub>n</sub> when the trivial ℤG-module ℤ has a projective resolution with P<sub>0</sub>, …, P<sub>n</sub> finitely generated.
 
-*True by definition.* MSC 20J05 (Homological methods in group theory), 20J06. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20J05 (Homological methods in group theory), 20J06. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A group G is of type FP<sub>n</sub> if the trivial ℤG-module ℤ has a projective resolution P whose terms P<sub>0</sub>, …, P<sub>n</sub> are finitely generated ℤG-modules.
 
@@ -5029,7 +5029,7 @@
 
 **Remember:** Group cohomology Hⁿ(G, M) is Extⁿ over ℤ\[G\] from ℤ to M, and the augmentation ideal is the kernel of ℤ\[G\] → ℤ sending every g to 1.
 
-*True by definition.* MSC 20J06 (Cohomology of groups), 20E05. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20J06 (Cohomology of groups), 20E05. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Group cohomology Hⁿ(G, M) is Extⁿ over ℤ\[G\] from ℤ to M, and any projective resolution of ℤ computes it. The augmentation ideal I is the kernel of the map ℤ\[G\] → ℤ that sends each group element to 1.
 
@@ -5047,7 +5047,7 @@
 
 **Remember:** An abstract kernel is a homomorphism G → Out(K), making the centre Z(K) a G-module because inner automorphisms act trivially on Z(K).
 
-*Makes the theorem clean to state or prove.* MSC 20J06 (Cohomology of groups), 20E22. arXiv math.GR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20J06 (Cohomology of groups), 20E22. arXiv math.GR. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** An abstract kernel is a homomorphism from a group G to Out(K), the automorphisms of a group K modulo the inner ones. Every extension 1 → K → E → G → 1 gives one by conjugation. Inner automorphisms fix the centre Z(K) pointwise, so an abstract kernel already makes Z(K) a G-module.
 
@@ -5066,7 +5066,7 @@
 
 **Remember:** A profinite group G is projective if every continuous profinite surjection onto G has a continuous section, equivalently H²(G, M) = 0 for torsion discrete M.
 
-*True by definition. Confidence: medium.* MSC 20J06 (Cohomology of groups), 20E18, 12G10. arXiv math.GR. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 20J06 (Cohomology of groups), 20E18, 12G10. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A profinite group G is projective if every continuous surjection from a profinite group onto G has a continuous homomorphic section. This is equivalent to cd(G) ≤ 1, that is, to H²(G, M) = 0 for every torsion discrete G-module M.
 
@@ -5084,7 +5084,7 @@
 
 **Remember:** The integral cohomology ring of discrete G is that of a classifying space BG, a connected cell complex with fundamental group G and contractible universal cover.
 
-*True by definition. Confidence: medium.* MSC 20J06 (Cohomology of groups). arXiv math.GR. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 20J06 (Cohomology of groups). arXiv math.GR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The integral cohomology ring of a discrete group G is the integer cohomology ring, under cup product, of a classifying space BG. Here BG is a connected cell complex with fundamental group G and contractible universal cover.
 
@@ -5100,7 +5100,7 @@
 
 **Remember:** The cohomological dimension of G over a nonzero ring R is the least length of a projective RG-resolution of R, or ∞ if no finite one exists.
 
-*True by definition.* MSC 20J06 (Cohomology of groups). arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20J06 (Cohomology of groups). arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The cohomological dimension of a group G over a nonzero ring R is the least length of a projective resolution of the trivial RG-module R. It is infinity if no such resolution is finite. Projective means a direct summand of a free module.
 
@@ -5116,7 +5116,7 @@
 
 **Remember:** For a left ℤ\[G\]-module M, Hⁿ(G, M) is Extⁿ over ℤ\[G\] from ℤ to M, the nth cohomology of Hom over ℤ\[G\] into M on a projective resolution of ℤ.
 
-*True by definition.* MSC 20J06 (Cohomology of groups), 18G15. arXiv math.GR, math.KT. Level 3: graduate.
+*True by definition.* MSC 20J06 (Cohomology of groups), 18G15. arXiv math.GR, math.KT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a group G and a left ℤ\[G\]-module M, Hⁿ(G, M) is Extⁿ over ℤ\[G\] from the trivial module ℤ to M. To compute it, apply Hom over ℤ\[G\] into M to a projective resolution of ℤ and take cohomology in degree n.
 
@@ -5135,7 +5135,7 @@
 
 **Remember:** On a discrete G-module, where open subgroups fix every element, continuous cohomology Hⁱ(G, M) is the direct limit of Hⁱ(G/U, Mᵁ) over open normal subgroups U.
 
-*Rules out counterexamples.* MSC 20J06 (Cohomology of groups), 20E18, 12G05. arXiv math.GR, math.NT. Level 3: graduate.
+*Rules out counterexamples.* MSC 20J06 (Cohomology of groups), 20E18, 12G05. arXiv math.GR, math.NT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A discrete module for a profinite group G is a G-module in which every element is fixed by an open subgroup. The continuous cohomology Hⁱ(G, M) is the direct limit of the groups Hⁱ(G/U, Mᵁ) of the finite quotients G/U, over the open normal subgroups U.
 
@@ -5153,7 +5153,7 @@
 
 **Remember:** Corestriction Hⁿ(H, M) → Hⁿ(G, M) for finite-index H sums over G/H coset representatives in degree 0 and extends uniquely to commute with connecting maps.
 
-*True by definition.* MSC 20J06 (Cohomology of groups). arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20J06 (Cohomology of groups). arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a subgroup H of finite index in G, the transfer, or corestriction, is a map from Hⁿ(H, M) to Hⁿ(G, M). In degree 0 it sends an H-fixed element m to the sum of gm over representatives g of the cosets of H. In higher degrees it is the unique extension of this map that commutes with the connecting maps of long exact sequences.
 
@@ -5171,7 +5171,7 @@
 
 **Remember:** For n ≥ 1, relative cohomology Hⁿ(G, H; M) is Extⁿ⁻¹ over ℤ\[G\] from D to M, where D is the kernel of the coset-coefficient sum ℤ\[G/H\] → ℤ.
 
-*True by definition.* MSC 20J06 (Cohomology of groups). arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20J06 (Cohomology of groups). arXiv math.GR. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a subgroup H of G, let D be the kernel of the map ℤ\[G/H\] → ℤ that sums the coefficients of the left cosets. The relative cohomology Hⁿ(G, H; M), for n ≥ 1, is Extⁿ⁻¹ over ℤ\[G\] from D to M.
 
@@ -5189,7 +5189,7 @@
 
 **Remember:** Group cohomology Hⁿ(G, A) is the nth right derived functor of the G-invariants functor A ↦ Aᴳ of G-fixed elements.
 
-*True by definition. Confidence: medium.* MSC 20J06 (Cohomology of groups), 18G10. arXiv math.GR, math.AT. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 20J06 (Cohomology of groups), 18G10. arXiv math.GR, math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For a group G and G-module A, the invariants Aᴳ are the elements fixed by every g in G. Define Hⁿ(G,A) as the nth right derived functor of invariants, equivalently Extⁿ over ℤ\[G\] from the trivial module ℤ to A.
 
@@ -5208,7 +5208,7 @@
 
 **Remember:** A quasimorphism f: G → ℝ has bounded defect sup \|f(gh) − f(g) − f(h)\| &lt; ∞, and is homogeneous when f(g<sup>n</sup>) = n·f(g) for all n ∈ ℤ.
 
-*True by definition.* MSC 20J06 (Cohomology of groups), 20F65. arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20J06 (Cohomology of groups), 20F65. arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A quasimorphism on a group G is a function f: G → ℝ whose defect D = sup \|f(gh) − f(g) − f(h)\| is finite. It is homogeneous if f(g<sup>n</sup>) = n·f(g) for all g in G and all integers n.
 
@@ -5226,7 +5226,7 @@
 
 **Remember:** Restriction restricts Gⁿ → M cochains to Kⁿ, and finite-index corestriction sums over gK-cosets in degree 0 and commutes with connecting maps.
 
-*True by definition. Confidence: medium.* MSC 20J06 (Cohomology of groups), 20D20. arXiv math.GR, math.KT. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 20J06 (Cohomology of groups), 20D20. arXiv math.GR, math.KT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let K be a subgroup of a group G and M a G-module, an abelian group with an additive action of G. The group Hⁿ(G, M) is the n-th cohomology of the complex of functions Gⁿ → M with the standard coboundary. Restriction res : Hⁿ(G, M) → Hⁿ(K, M) restricts such a function to Kⁿ. If K has finite index, corestriction, also called transfer, is a map cor : Hⁿ(K, M) → Hⁿ(G, M). In degree 0 it sends an element m fixed by K to the sum of g·m over representatives g of the cosets gK. In higher degrees it is the one extension that commutes with the connecting maps of long exact sequences. Then cor ∘ res is multiplication by the index \[G : K\].
 
@@ -5244,7 +5244,7 @@
 
 **Remember:** For finite G, Tate cohomology Ĥⁿ(G, A) is Hⁿ for n ≥ 1, H₋ₙ₋₁ for n ≤ −2, and the kernel and cokernel of the norm a ↦ Σ ga at −1 and 0.
 
-*Makes the theorem clean to state or prove.* MSC 20J06 (Cohomology of groups), 11S31. arXiv math.GR, math.NT. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20J06 (Cohomology of groups), 11S31. arXiv math.GR, math.NT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a finite group G, Tate cohomology Ĥⁿ(G, A) joins homology and cohomology into one sequence indexed by all integers n. It is Hⁿ(G, A) for n ≥ 1 and H₋ₙ₋₁(G, A) for n ≤ −2. In degrees −1 and 0 it is the kernel and cokernel of the norm a ↦ ∑ ga from coinvariants to invariants.
 
@@ -5262,7 +5262,7 @@
 
 **Remember:** For finite G, Tate cohomology Ĥⁿ(G, A) is the nth cohomology of Hom over ℤ\[G\] into A from a two-sided projective sequence resolving ℤ in degrees ≥ 0.
 
-*Makes the theorem clean to state or prove.* MSC 20J06 (Cohomology of groups). arXiv math.GR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20J06 (Cohomology of groups). arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a finite group G, a complete resolution is an exact sequence of projective ℤ\[G\]-modules, infinite in both directions, whose part in degrees ≥ 0 resolves ℤ. Tate cohomology Ĥⁿ(G, A) is the nth cohomology of Hom over ℤ\[G\] from it into A, for every integer n.
 
@@ -5281,7 +5281,7 @@
 
 **Remember:** For finite G, Tate cohomology Ĥⁿ is Hⁿ for n ≥ 1, H₋ₙ₋₁ for n ≤ −2, and kernel/cokernel of the norm a ↦ Σ ga from coinvariants to invariants at −1, 0.
 
-*Rules out counterexamples.* MSC 20J06 (Cohomology of groups). arXiv math.GR. Level 3: graduate.
+*Rules out counterexamples.* MSC 20J06 (Cohomology of groups). arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For finite G, Tate cohomology Ĥⁿ is ordinary Hⁿ for n ≥ 1 and homology H₋ₙ₋₁ for n ≤ −2. In degrees −1 and 0 it is the kernel and cokernel of the norm a ↦ ∑ ga from coinvariants to invariants, so Ĥ⁰ is invariants modulo norms.
 
@@ -5300,7 +5300,7 @@
 
 **Remember:** For finite cyclic G, the Herbrand quotient h(A) is \|Ĥ⁰(G, A)\| / \|Ĥ¹(G, A)\|, the order of invariants modulo norms over the order of H¹(G, A).
 
-*Makes the theorem clean to state or prove.* MSC 20J06 (Cohomology of groups), 11R37. arXiv math.NT, math.GR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20J06 (Cohomology of groups), 11R37. arXiv math.NT, math.GR. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Let G be a finite cyclic group and A a G-module with Ĥ⁰(G, A) and Ĥ¹(G, A) finite. The Herbrand quotient h(A) is the order of Ĥ⁰(G, A) divided by the order of Ĥ¹(G, A). Here Ĥ⁰(G, A) is the invariants modulo the norms ∑ ga, and Ĥ¹(G, A) is H¹(G, A).
 
@@ -5318,7 +5318,7 @@
 
 **Remember:** Group cohomology Hⁿ(G, M) is the nth right derived functor of M ↦ Mᴳ, which for normal N factors as N-invariants then G/N-invariants.
 
-*True by definition.* MSC 20J06 (Cohomology of groups). arXiv math.GR. Level 3: graduate.
+*True by definition.* MSC 20J06 (Cohomology of groups). arXiv math.GR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Group cohomology Hⁿ(G, M) is the nth right derived functor of invariants M ↦ Mᴳ, the elements fixed by all of G. For N normal in G, taking G-invariants is the same as taking N-invariants and then G/N-invariants (our own).
 
@@ -5334,7 +5334,7 @@
 
 **Remember:** The virtual cohomological dimension of G is the cohomological dimension of a finite-index torsion-free subgroup H, the top n with Hⁿ(H, M) ≠ 0 or ∞.
 
-*Rules out counterexamples.* MSC 20J06 (Cohomology of groups). arXiv math.GR. Level 3: graduate.
+*Rules out counterexamples.* MSC 20J06 (Cohomology of groups). arXiv math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Suppose a group G has a torsion-free subgroup H of finite index. The virtual cohomological dimension of G is the integral cohomological dimension of H. That is the largest degree in which H has nonzero cohomology with some module, or infinity.
 
@@ -5352,7 +5352,7 @@
 
 **Remember:** Standard n-cochains are functions Gⁿ → M from the bar resolution with alternating coboundary d on g₁ and adjacent products, giving Hⁿ(G, M) = ker d / im d.
 
-*True by definition.* MSC 20J06 (Cohomology of groups), 20J05. arXiv math.GR, math.KT. Level 3: graduate.
+*True by definition.* MSC 20J06 (Cohomology of groups), 20J05. arXiv math.GR, math.KT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let G be a group and M a G-module, an abelian group on which G acts by additive maps. A standard n-cochain is any function φ : Gⁿ → M. Its coboundary is the (n + 1)-cochain dφ with (dφ)(g₁, …, gₙ₊₁) = g₁·φ(g₂, …, gₙ₊₁) + Σ (−1)<sup>i</sup> φ(g₁, …, g<sub>i</sub> g<sub>i+1</sub>, …, gₙ₊₁) + (−1)ⁿ⁺¹ φ(g₁, …, gₙ), with the sum over i from 1 to n. Then d ∘ d = 0, and Hⁿ(G, M) is the kernel of d on n-cochains modulo the image of d. These cochains are the module maps into M from the bar resolution, a free resolution of ℤ over the group ring ℤ\[G\] whose term in degree n has basis Gⁿ.
 
@@ -5370,7 +5370,7 @@
 
 **Remember:** The free groupoid on a directed graph is a groupoid with a graph map through which every graph map to a groupoid extends uniquely as a functor.
 
-*True by definition.* MSC 20L05 (Groupoids (i.e. small categories in which all morphisms are isomorphisms)), 18A30. arXiv math.CT, math.GR. Level 3: graduate.
+*True by definition.* MSC 20L05 (Groupoids (i.e. small categories in which all morphisms are isomorphisms)), 18A30. arXiv math.CT, math.GR. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The free groupoid on a directed graph is a groupoid F, a category with all arrows invertible, with a map from the graph into F. Every map from the graph into a groupoid must extend uniquely to a functor from F. So the free groupoid is left adjoint to the functor that sends a groupoid to its underlying graph.
 
@@ -5386,7 +5386,7 @@
 
 **Remember:** A groupoid is a category where every arrow is invertible, and two groupoids are equivalent via a functor invertible up to natural isomorphism.
 
-*Makes the theorem clean to state or prove.* MSC 20L05 (Groupoids (i.e. small categories in which all morphisms are isomorphisms)), 18B40. arXiv math.CT, math.GR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 20L05 (Groupoids (i.e. small categories in which all morphisms are isomorphisms)), 18B40. arXiv math.CT, math.GR. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A groupoid is a category in which every arrow is invertible. Two groupoids are equivalent if some functor between them has an inverse up to natural isomorphism.
 
@@ -5402,7 +5402,7 @@
 
 **Remember:** A linear representation of a groupoid is a functor to vector spaces, assigning a vector space to each object and a linear isomorphism to each arrow.
 
-*True by definition.* MSC 20L05 (Groupoids (i.e. small categories in which all morphisms are isomorphisms)), 18B40. arXiv math.CT, math.RT. Level 3: graduate.
+*True by definition.* MSC 20L05 (Groupoids (i.e. small categories in which all morphisms are isomorphisms)), 18B40. arXiv math.CT, math.RT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A linear representation of a groupoid is a functor to vector spaces, giving a vector space for each object and a linear isomorphism for each arrow. Being a functor, it can be pulled back along any functor between groupoids.
 
@@ -5418,7 +5418,7 @@
 
 **Remember:** The action groupoid of G acting on S has points of S as objects and arrows (g, x): x → gx for g ∈ G, composing as (h, gx) ∘ (g, x) = (hg, x).
 
-*True by definition. Confidence: medium.* MSC 20L05 (Groupoids (i.e. small categories in which all morphisms are isomorphisms)), 18B40. arXiv math.GR, math.CT. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 20L05 (Groupoids (i.e. small categories in which all morphisms are isomorphisms)), 18B40. arXiv math.GR, math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For a left action of a group G on a set S, the action groupoid has the points of S as objects. It has one arrow (g,x) from x to gx for each g in G and each x in S. Arrows (g,x) and (h,gx) compose to (hg,x).
 
@@ -5434,7 +5434,7 @@
 
 **Remember:** The double coset groupoid of subgroups H, K ⊂ G has elements of G as objects and one arrow (h, k) from g to hgk⁻¹ for each pair in H × K.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20L05 (Groupoids (i.e. small categories in which all morphisms are isomorphisms)), 18N10. arXiv math.GR, math.CT. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20L05 (Groupoids (i.e. small categories in which all morphisms are isomorphisms)), 18N10. arXiv math.GR, math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** For subgroups H and K of a group G, let H × K act on G by (h,k)·g = hgk⁻¹. The double coset groupoid has the elements of G as objects and one arrow (h,k) from g to hgk⁻¹ for each pair. Unlike the set of double cosets, it records which pairs fix g.
 
@@ -5450,7 +5450,7 @@
 
 **Remember:** The loop groupoid of a group G has elements of G as objects and one arrow h: g → h⁻¹gh for each h ∈ G, composing labels as hk.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20L05 (Groupoids (i.e. small categories in which all morphisms are isomorphisms)), 20E45. arXiv math.GR, math.CT. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20L05 (Groupoids (i.e. small categories in which all morphisms are isomorphisms)), 20E45. arXiv math.GR, math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The loop groupoid of a group G has the elements of G as objects. For each g and h in G, it has one arrow labeled h from g to the conjugate h⁻¹gh. Labels h then k compose to hk, and an arrow is a loop at g exactly when h⁻¹gh = g.
 
@@ -5466,7 +5466,7 @@
 
 **Remember:** The group completion of a commutative monoid M is an abelian group K(M) with a map i: M → K(M) uniquely factoring every monoid map to an abelian group.
 
-*True by definition.* MSC 20M14 (Commutative semigroups), 18A40. arXiv math.RA, math.CT. Level 3: graduate.
+*True by definition.* MSC 20M14 (Commutative semigroups), 18A40. arXiv math.RA, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The group completion of a commutative monoid M is an abelian group K(M) with a monoid map i: M → K(M). Every monoid map from M to an abelian group must factor through i by a unique group homomorphism.
 
@@ -5484,7 +5484,7 @@
 
 **Remember:** An inverse semigroup gives each x a unique x⁻¹ with xx⁻¹x = x and x⁻¹xx⁻¹ = x⁻¹, or a unary x⁻¹ obeying xx⁻¹x = x, (x⁻¹)⁻¹ = x, (xy)⁻¹ = y⁻¹x⁻¹, and xx⁻¹yy⁻¹ = yy⁻¹xx⁻¹.
 
-*True by definition. Confidence: medium.* MSC 20M18 (Inverse semigroups), 08B20. arXiv math.GR. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 20M18 (Inverse semigroups), 08B20. arXiv math.GR. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** An inverse semigroup is a semigroup in which each element x has a unique inverse x⁻¹, with xx⁻¹x = x and x⁻¹xx⁻¹ = x⁻¹. Equivalently, it is a semigroup with a unary operation x ↦ x⁻¹ that satisfies four equations. They are xx⁻¹x = x, (x⁻¹)⁻¹ = x, (xy)⁻¹ = y⁻¹x⁻¹ and xx⁻¹yy⁻¹ = yy⁻¹xx⁻¹.
 
@@ -5500,7 +5500,7 @@
 
 **Remember:** Viewing a monoid M as a one-object category with multiplication as composition, left M-actions are functors to sets and action maps are natural transformations.
 
-*True by definition.* MSC 20M30 (Representation of semigroups; actions of semigroups on sets), 18F10. arXiv math.CT, math.RA. Level 3: graduate.
+*True by definition.* MSC 20M30 (Representation of semigroups; actions of semigroups on sets), 18F10. arXiv math.CT, math.RA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** View a monoid M as a one-object category with multiplication as composition. A left M-action is a functor from this category to sets, and a map of actions is a natural transformation.
 
@@ -5518,7 +5518,7 @@
 
 **Remember:** Syntactic congruence for L sets u \~ v when xuy ∈ L ⇔ xvy ∈ L for all words x, y, and the free monoid modulo \~ is the syntactic monoid.
 
-*True by definition.* MSC 20M35 (Semigroups in automata theory, linguistics, etc.), 68Q70. arXiv cs.FL, math.GR. Level 3: graduate.
+*True by definition.* MSC 20M35 (Semigroups in automata theory, linguistics, etc.), 68Q70. arXiv cs.FL, math.GR. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Two words u and v are syntactically congruent for a language L if xuy ∈ L exactly when xvy ∈ L, for all words x and y. The syntactic monoid of L is the free monoid divided by this congruence. A monoid N recognizes L if L is the preimage of a subset of N under a homomorphism from the free monoid.
 
@@ -5534,7 +5534,7 @@
 
 **Remember:** A quasigroup is a set with multiplication and two divisions /, ∖ obeying (x/y)y = x, (xy)/y = x, x(x∖y) = y, and x∖(xy) = y.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20N05 (Loops, quasigroups), 08B05. arXiv math.RA. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20N05 (Loops, quasigroups), 08B05. arXiv math.RA. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A quasigroup is a set with three binary operations: multiplication, right division / and left division ∖. They satisfy the equations (x/y)y = x, (xy)/y = x, x(x∖y) = y and x∖(xy) = y. So each division undoes multiplication on one side.
 
@@ -5552,7 +5552,7 @@
 
 **Remember:** For e ≥ 2, stripping all e-rim hooks from a multipartition's Uglov-merged partition leaves the e-core, and the number stripped is its e-weight.
 
-*Makes the theorem clean to state or prove.* MSC 20C08 (Hecke algebras and their representations), 05E10. arXiv math.RT, math.CO. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 20C08 (Hecke algebras and their representations), 05E10. arXiv math.RT, math.CO. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For e ≥ 2, the Uglov map turns a multipartition, a tuple of partitions, and its multicharge, one integer per partition, into a single partition. Strip rim hooks of e boxes from that partition until no more can be stripped. The e-core is what remains, and the e-weight is the number of hooks stripped.
 
@@ -5570,7 +5570,7 @@
 
 **Remember:** Soergel bimodules are direct summands of sums of shifts of R-tensor powers of R and reflection-invariant products R ⊗ R shifted down by 1.
 
-*True by definition. Confidence: medium.* MSC 20C08 (Hecke algebras and their representations), 20F55, 18N25. arXiv math.RT. Level 4: research.
+*True by definition. Confidence: medium.* MSC 20C08 (Hecke algebras and their representations), 20F55, 18N25. arXiv math.RT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Take S₂ = {1, s}. Let R = ℝ\[x\] with x in degree 2, let s send x to −x, and let R₀ = ℝ\[x²\] be the invariants. Let B be the graded R-bimodule R ⊗ R, tensored over R₀, with the grading moved down by 1. Soergel bimodules are the direct summands of direct sums of shifts of R, B, B ⊗ B, … (tensor over R). For a Coxeter group W, R is the polynomial ring of a representation and there is one such B for each simple reflection. The Hecke algebra of S₂ has basis 1, H over ℤ\[v, v⁻¹\], with H·H = (v⁻¹ − v)H + 1.
 
@@ -5589,7 +5589,7 @@
 
 **Remember:** The m-power character of ρ is g ↦ tr(ρ(gᵐ)), and two representations are potentially equivalent when they are isomorphic on a finite-index subgroup.
 
-*Makes the theorem clean to state or prove.* MSC 20C15 (Ordinary representations and characters), 11F80. arXiv math.NT, math.RT. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 20C15 (Ordinary representations and characters), 11F80. arXiv math.NT, math.RT. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The m-power character of a representation ρ is g ↦ tr(ρ(gᵐ)), which reads ρ only on m-th powers. Two representations are potentially equivalent if their restrictions to some finite-index subgroup are isomorphic.
 
@@ -5607,7 +5607,7 @@
 
 **Remember:** For a finite group G and field k, the stable module category stmod kG takes finitely generated kG-modules with maps modulo those factoring through projectives.
 
-*Makes the theorem clean to state or prove.* MSC 20C20 (Modular representations and characters), 20J06, 18G80. arXiv math.RT, math.CT. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 20C20 (Modular representations and characters), 20J06, 18G80. arXiv math.RT, math.CT. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let G be a finite group and k a field. The stable module category stmod kG has the finitely generated kG-modules as objects. Its maps are the module maps modulo those that factor through a projective module, so projective modules become zero.
 
@@ -5626,7 +5626,7 @@
 
 **Remember:** For nontrivial finitely generated H in a free group, trimming hanging trees gives core graph Γ<sub>H</sub>, and reduced rank rank(H) − 1 = −χ(Γ<sub>H</sub>) = Σ<sub>v</sub> (deg v − 2)/2.
 
-*True by definition. Confidence: medium.* MSC 20E05 (Free nonabelian groups), 20E07, 05C25. arXiv math.GR. Level 4: research.
+*True by definition. Confidence: medium.* MSC 20E05 (Free nonabelian groups), 20E07, 05C25. arXiv math.GR. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The core graph Γ<sub>H</sub> of a nontrivial finitely generated subgroup H of a free group is its Stallings graph with the hanging trees removed, so every vertex has degree at least 2. The reduced rank of H is rank(H) − 1, and it equals minus the Euler characteristic of Γ<sub>H</sub>, which is the sum over the vertices v of (deg v − 2)/2.
 
@@ -5645,7 +5645,7 @@
 
 **Remember:** A uniform tree is a locally finite tree that universally covers a finite graph, and a uniform lattice in Aut(X) is a discrete subgroup with finite quotient graph.
 
-*True by definition.* MSC 20E08 (Groups acting on trees), 22D05. arXiv math.GR. Level 4: research.
+*True by definition.* MSC 20E08 (Groups acting on trees), 22D05. arXiv math.GR. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A uniform tree is a locally finite tree that is the universal cover of a finite graph. A uniform lattice in the locally compact group Aut(X) of automorphisms of a tree X is a discrete subgroup with a finite quotient graph.
 
@@ -5663,7 +5663,7 @@
 
 **Remember:** A profinite group, an inverse limit of finite groups, is strongly complete when every finite-index subgroup is open.
 
-*True by definition.* MSC 20E18 (Limits, profinite groups). arXiv math.GR. Level 4: research.
+*True by definition.* MSC 20E18 (Limits, profinite groups). arXiv math.GR. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A profinite group, an inverse limit of finite groups, is strongly complete if every subgroup of finite index is open.
 
@@ -5683,7 +5683,7 @@
 
 **Remember:** A finitely generated group is fully residually free when every finite subset is mapped injectively into a free group by some homomorphism.
 
-*Rules out counterexamples.* MSC 20E26 (Residual properties and generalizations; residually finite groups), 20E05, 20F65. arXiv math.GR. Level 4: research.
+*Rules out counterexamples.* MSC 20E26 (Residual properties and generalizations; residually finite groups), 20E05, 20F65. arXiv math.GR. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A finitely generated group G is fully residually free if for every finite subset B of G there is a homomorphism from G to a free group that is injective on B. It is residually free if this holds for every subset B with two elements. The fully residually free groups are exactly the limit groups.
 
@@ -5702,7 +5702,7 @@
 
 **Remember:** A limit group is a finitely generated F<sub>n</sub>/N whose N holds elements in all large-i kernels onto a fixed free group, equivalently fully residually free.
 
-*True by definition.* MSC 20E26 (Residual properties and generalizations; residually finite groups), 20F65, 20E05. arXiv math.GR. Level 4: research.
+*True by definition.* MSC 20E26 (Residual properties and generalizations; residually finite groups), 20F65, 20E05. arXiv math.GR. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A limit group is a finitely generated group F<sub>n</sub>/N in which N is a limit of kernels N<sub>i</sub> of homomorphisms from F<sub>n</sub> onto a fixed free group; this means that each element of F<sub>n</sub> lies in N exactly when it lies in N<sub>i</sub> for all large i. Equivalently, it is a finitely generated group G that is fully residually free: for every finite subset B of G, some homomorphism from G to a free group is injective on B.
 
@@ -5721,7 +5721,7 @@
 
 **Remember:** A train track map sends vertices to vertices and edges to edge paths on a finite graph with no backtracking in any f<sup>n</sup>(e), and matrix M counts f(e<sub>j</sub>) crossing e<sub>i</sub>.
 
-*True by definition.* MSC 20E36 (Automorphisms of infinite groups), 20F65, 37E25. arXiv math.GR, math.DS. Level 4: research.
+*True by definition.* MSC 20E36 (Automorphisms of infinite groups), 20F65, 37E25. arXiv math.GR, math.DS. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A train track map is a map f from a finite graph Γ to itself that sends vertices to vertices and edges to edge paths, such that for every edge e and every n ≥ 1 the path f<sup>n</sup>(e) has no backtracking (no subpath h h<sup>-1</sup>). Its transition matrix M has entry m<sub>ij</sub> equal to the number of times f(e<sub>j</sub>) crosses e<sub>i</sub>.
 
@@ -5739,7 +5739,7 @@
 
 **Remember:** A one-relator group comes from free generators and one relator word, and the relator is a proper power when it equals uᵏ with k ≥ 2 in the free group.
 
-*Rules out counterexamples.* MSC 20F05 (Generators, relations, and presentations of groups). arXiv math.GR. Level 4: research.
+*Rules out counterexamples.* MSC 20F05 (Generators, relations, and presentations of groups). arXiv math.GR. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A one-relator group is given by free generators and one word set equal to the identity. The relator is a proper power if it equals, in the free group, a power uᵏ with k ≥ 2.
 
@@ -5757,7 +5757,7 @@
 
 **Remember:** With cyclically reduced relators closed under shifts and inverses, a piece starts two relators, C(4) bars &lt; 4 pieces per relator, and T(4) bars 3-cell vertex rings.
 
-*True by definition. Confidence: medium.* MSC 20F06 (Cancellation theory of groups; application of van Kampen diagrams), 20F67, 57M07. arXiv math.GR, math.GT. Level 4: research.
+*True by definition. Confidence: medium.* MSC 20F06 (Cancellation theory of groups; application of van Kampen diagrams), 20F67, 57M07. arXiv math.GR, math.GT. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Take a presentation with cyclically reduced relators and close the relators under cyclic shifts and inverses. A piece is a word that starts two different relators. The condition C(4) says that no relator is a product of fewer than 4 pieces, and T(4) says that three relator cells never fit together around a vertex: for relators r<sub>1</sub>, r<sub>2</sub>, r<sub>3</sub> with no r<sub>i+1</sub> equal to the inverse of r<sub>i</sub>, one of the products r<sub>1r</sub><sub>2</sub>, r<sub>2r</sub><sub>3</sub>, r<sub>3r</sub><sub>1</sub> has no cancellation.
 
@@ -5775,7 +5775,7 @@
 
 **Remember:** A set in a finitely generated virtually abelian group is coset-wise polyhedral if each finite-index ℤ<sup>n</sup> coset is a finite union of ℤ-linear equation, inequality, and congruence sets.
 
-*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 20F69, 68Q45. arXiv math.GR, cs.FL. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 20F69, 68Q45. arXiv math.GR, cs.FL. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** In a finitely generated virtually abelian group, fix a free abelian subgroup of finite index with a basis, and choose coset representatives. A subset is coset-wise polyhedral if, in each coset, its lattice coordinates form a finite union of sets cut out by finitely many integer-linear equations, inequalities and congruences.
 
@@ -5793,7 +5793,7 @@
 
 **Remember:** For finite generating set X of G, the word problem W(G, X) is words in X and X<sup>-1</sup> equaling 1, and a language is context-free when a one-stack finite automaton recognizes it.
 
-*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 68Q45, 20E08. arXiv math.GR, cs.FL. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 20F10 (Word problems, other decision problems, connections with logic and automata (group-theoretic aspects)), 68Q45, 20E08. arXiv math.GR, cs.FL. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The word problem of a group G with finite generating set X is the formal language W(G, X) of words in X and X<sup>-1</sup> that equal the identity. A language is context-free when a pushdown automaton (a finite automaton with one stack) recognizes it.
 
@@ -5811,7 +5811,7 @@
 
 **Remember:** An ideal I of a brace B is B-centrally nilpotent when a finite ideal chain from 0 to I has each factor K/J central in B/J, so a∘b = a+b = b+a = b∘a for all b ∈ B/J.
 
-*Rules out counterexamples.* MSC 20F18 (Nilpotent groups), 16T25. arXiv math.GR, math.QA. Level 4: research.
+*Rules out counterexamples.* MSC 20F18 (Nilpotent groups), 16T25. arXiv math.GR, math.QA. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A brace B is a set with two group operations + and ∘ linked by a distributive law. An ideal I of B is B-centrally nilpotent if a finite chain of ideals of B from 0 to I has each factor K/J central in B/J. Central means that each a in K/J satisfies a∘b = a+b = b+a = b∘a for every b in B/J.
 
@@ -5829,7 +5829,7 @@
 
 **Remember:** A skew bracoid consists of groups G and N with a transitive G-action on N satisfying g·(xy) = (g·x)(g·1)⁻¹(g·y) for all g ∈ G and x, y ∈ N.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20F29 (Representations of groups as automorphism groups of algebraic systems), 16T05, 12F10. arXiv math.GR, math.RA. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20F29 (Representations of groups as automorphism groups of algebraic systems), 16T05, 12F10. arXiv math.GR, math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A skew bracoid is a pair of groups G and N with a transitive action of G on the set N. The action must satisfy g·(xy) = (g·x)(g·1)⁻¹(g·y) for all g ∈ G and x, y ∈ N. Unlike for a skew brace, the action may have nontrivial stabilizers, so N can be a coset space G/H (our own).
 
@@ -5847,7 +5847,7 @@
 
 **Remember:** Garside groups are fraction groups of finitely generated cancellative monoids with bounded factorization length, lattice divisibility, and Δ with equal generating left/right divisors.
 
-*True by definition. Confidence: medium.* MSC 20F36 (Braid groups; Artin groups), 20F10, 20M05. arXiv math.GR. Level 4: research.
+*True by definition. Confidence: medium.* MSC 20F36 (Braid groups; Artin groups), 20F10, 20M05. arXiv math.GR. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Garside monoid M is a finitely generated cancellative monoid in which the factorizations of each element into generators have bounded length, left and right divisibility are lattice orders, and there is a Garside element Δ: the left divisors and the right divisors of Δ form the same set, and this set generates M. A Garside group is the group of fractions of a Garside monoid; braid groups and Artin groups of spherical type are examples.
 
@@ -5866,7 +5866,7 @@
 
 **Remember:** A Garside element Δ has equal generating left and right divisors, and a Garside monoid adds finite generation, cancellation, bounded factorization length, and lattice divisibility.
 
-*True by definition. Confidence: medium.* MSC 20F36 (Braid groups; Artin groups), 20M05. arXiv math.GR. Level 4: research.
+*True by definition. Confidence: medium.* MSC 20F36 (Braid groups; Artin groups), 20M05. arXiv math.GR. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An element Δ of a monoid M is a Garside element if its left divisors and its right divisors form the same set and this set generates M. A Garside monoid is a finitely generated cancellative monoid with a Garside element in which factorizations have bounded length and left and right divisibility are lattice orders; its group of fractions is a Garside group.
 
@@ -5885,7 +5885,7 @@
 
 **Remember:** The free restricted Burnside group B<sub>0</sub>(m, n) quotients the largest m-generator group B(m, n) satisfying x<sup>n</sup> = 1 by the intersection of all finite-index normal subgroups.
 
-*True by definition.* MSC 20F50 (Periodic groups; locally finite groups), 20F05. arXiv math.GR. Level 4: research.
+*True by definition.* MSC 20F50 (Periodic groups; locally finite groups), 20F05. arXiv math.GR. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** The free Burnside group B(m, n) is the largest group with m generators and exponent n, which means that x<sup>n</sup> = 1 for every element x. The free restricted Burnside group B<sub>0</sub>(m, n) is the quotient of B(m, n) by the intersection of all its normal subgroups of finite index.
 
@@ -5903,7 +5903,7 @@
 
 **Remember:** A group Γ acting by homeomorphisms on a compact metrizable space M is a convergence group if it acts properly discontinuously on the space Θ(M) of distinct triples in M.
 
-*Makes the theorem clean to state or prove.* MSC 20F65 (Geometric group theory), 30F35, 37E10. arXiv math.GR, math.GT. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 20F65 (Geometric group theory), 30F35, 37E10. arXiv math.GR, math.GT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A group Γ acting by homeomorphisms on a compact metrizable space M is a convergence group if every sequence of distinct elements has a subsequence that converges, uniformly on compact sets away from one point a, to a constant map with value b. Equivalently, Γ acts properly discontinuously on the space Θ(M) of triples of distinct points of M.
 
@@ -5923,7 +5923,7 @@
 
 **Remember:** Wallspaces split Y by walls, finitely many per pair; dual cube complex vertices pick pairwise-intersecting halfspaces differing finitely from a point, with 1-wall edges filling cubes.
 
-*True by definition. Confidence: medium.* MSC 20F65 (Geometric group theory), 20F67, 57M07. arXiv math.GR. Level 4: research.
+*True by definition. Confidence: medium.* MSC 20F65 (Geometric group theory), 20F67, 57M07. arXiv math.GR. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A wallspace is a set Y with a family of walls, each a partition of Y into two halfspaces, such that only finitely many walls separate any two points. A vertex of its dual cube complex is a choice of one halfspace from every wall such that any two chosen halfspaces intersect and the choice differs on only finitely many walls from the halfspaces that contain some point of Y. Two vertices span an edge when they differ on exactly one wall, and a cube is added wherever its edges are present.
 
@@ -5942,7 +5942,7 @@
 
 **Remember:** The Dehn function counts max relators for trivial words of length ≤ n, and the isoperimetric spectrum is real α ≥ 1 with Dehn function n<sup>α</sup> up to symmetric C·g(Cn + C) + Cn + C bounds.
 
-*Makes the theorem clean to state or prove.* MSC 20F65 (Geometric group theory), 20F69. arXiv math.GR. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 20F65 (Geometric group theory), 20F69. arXiv math.GR. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Dehn function of a finitely presented group gives, for each n, the largest number of relators needed to show that a word of length at most n equals 1. Two functions f and g are equivalent, written f ≈ g, if f(n) ≤ C·g(Cn + C) + Cn + C and g(n) ≤ C·f(Cn + C) + Cn + C for some constant C and all n. The isoperimetric spectrum is the set of real α ≥ 1 such that some finitely presented group has Dehn function ≈ n<sup>α</sup>.
 
@@ -5962,7 +5962,7 @@
 
 **Remember:** A nonpositively curved cube complex is special when hyperplanes are two-sided, never self-cross, never both cross and osculate, and never self-osculate in matching directions.
 
-*True by definition. Confidence: medium.* MSC 20F65 (Geometric group theory), 20F36, 57M07. arXiv math.GR, math.GT. Level 4: research.
+*True by definition. Confidence: medium.* MSC 20F65 (Geometric group theory), 20F36, 57M07. arXiv math.GR, math.GT. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A hyperplane of a nonpositively curved cube complex is a class of edges under the relation generated by being opposite sides of a square; two hyperplanes cross if some square has an edge from each, and osculate if an edge from each share a vertex but span no square. The complex is special (Haglund and Wise) if every hyperplane is two-sided (its edges can be oriented consistently across squares), no hyperplane crosses itself, no hyperplane osculates itself along two edges that both point into or both point out of the shared vertex, and no two hyperplanes both cross and osculate.
 
@@ -5981,7 +5981,7 @@
 
 **Remember:** Outer space X<sub>n</sub> is marked finite connected degree-≥-3 graphs with positive unit-sum lengths, and spine K<sub>n</sub> is the simplicial complex of lengthless chains by forest collapse.
 
-*True by definition.* MSC 20F65 (Geometric group theory), 20F28, 20J05. arXiv math.GR, math.GT. Level 4: research.
+*True by definition.* MSC 20F65 (Geometric group theory), 20F28, 20J05. arXiv math.GR, math.GT. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A point of outer space X<sub>n</sub> is a finite connected graph with all vertices of degree at least 3 and positive edge lengths of sum 1, together with a marking, which is a homotopy equivalence from the graph with one vertex and n loops; Out(F<sub>n</sub>) acts by changing the marking. The spine K<sub>n</sub> is the simplicial complex whose vertices are the marked graphs without lengths and whose simplices are the chains of marked graphs in which each is obtained from the one before by collapsing a forest.
 
@@ -5999,7 +5999,7 @@
 
 **Remember:** The translation length ℓ<sub>T</sub>(g) = inf<sub>x ∈ T</sub> d(x, gx) on an F<sub>n</sub>-tree T is conjugacy-invariant, mapping outer space into the projective space of ℝ<sup>C</sup> up to positive scalars.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20F65 (Geometric group theory), 20E08, 20F28. arXiv math.GR, math.GT. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20F65 (Geometric group theory), 20E08, 20F28. arXiv math.GR, math.GT. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For an action of F<sub>n</sub> by isometries on a real tree T, the translation length of g is ℓ<sub>T</sub>(g) = inf d(x, gx), the infimum over the points x of T. It depends only on the conjugacy class of g, so T gives a function ℓ<sub>T</sub> on the set C of nontrivial conjugacy classes. A point of outer space, seen as a free action of F<sub>n</sub> on a metric tree, thus gives a point of the projective space of ℝ<sup>C</sup>: the nonzero functions on C up to positive scalars.
 
@@ -6018,7 +6018,7 @@
 
 **Remember:** The ℓ²-Betti number b<sub>n</sub><sup>(2)</sup>(G) is the von Neumann dimension of universal-cover degree-n reduced ℓ²-homology, on closed G-invariant V ⊂ ℓ²(G)<sup>k</sup> as Σ<sub>i</sub> ⟨P δ<sub>i</sub>, δ<sub>i</sub>⟩ for projection P.
 
-*True by definition. Confidence: medium.* MSC 20F65 (Geometric group theory), 55N35, 46L10. arXiv math.GR, math.GT. Level 4: research.
+*True by definition. Confidence: medium.* MSC 20F65 (Geometric group theory), 55N35, 46L10. arXiv math.GR, math.GT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The ℓ²-Betti number b<sub>n</sub><sup>(2)</sup>(G) of a group G with a finite classifying space is the von Neumann dimension of the reduced ℓ²-homology of the universal cover in degree n. The von Neumann dimension of a closed G-invariant subspace V of ℓ²(G)<sup>k</sup> is the trace Σ<sub>i</sub> ⟨P δ<sub>i</sub>, δ<sub>i</sub>⟩ of the orthogonal projection P onto V, where δ<sub>i</sub> is the point mass at the identity in the i-th copy of ℓ²(G).
 
@@ -6036,7 +6036,7 @@
 
 **Remember:** Acylindrically hyperbolic groups act isometrically on a geodesic hyperbolic space having two loxodromics with disjoint boundary fixed pairs and ≤ N elements moving L-far pairs ≤ R per R.
 
-*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR. Level 4: research.
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A group is acylindrically hyperbolic if it has a non-elementary acylindrical action by isometries on a geodesic hyperbolic space. Acylindrical means that for every R there are L and N such that, for any two points at least L apart, at most N group elements move both of them by at most R. Non-elementary means that there are two loxodromic elements, which translate along quasi-geodesic lines, with disjoint pairs of fixed points on the boundary.
 
@@ -6054,7 +6054,7 @@
 
 **Remember:** An isometric action on a geodesic hyperbolic space is acylindrical if for every R ≥ 0 there exist L, N &gt; 0 so at most N elements move both x and y by ≤ R whenever d(x, y) ≥ L.
 
-*Rules out counterexamples. Confidence: medium.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR. Level 4: research.
+*Rules out counterexamples. Confidence: medium.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An isometric action of a group G on a geodesic hyperbolic space X is acylindrical if for every R ≥ 0 there are L, N &gt; 0 such that, for all points x and y with d(x, y) ≥ L, at most N elements of G move both x and y by at most R.
 
@@ -6073,7 +6073,7 @@
 
 **Remember:** Acylindrically hyperbolic groups act isometrically on a geodesic hyperbolic space with ≤ N elements moving L-far pairs ≤ R per R and two loxodromics with disjoint boundary fixed pairs.
 
-*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR. Level 4: research.
+*True by definition.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An isometric action of a group on a geodesic hyperbolic space is acylindrical if for every R there are L and N such that, for any two points at least L apart, at most N group elements move both points by at most R. A group is acylindrically hyperbolic if it has such an action with two loxodromic elements, which translate along quasi-geodesic lines, whose pairs of fixed points on the boundary are disjoint.
 
@@ -6092,7 +6092,7 @@
 
 **Remember:** A group Γ acting by homeomorphisms on a compact metrizable space M is a convergence group if it acts properly discontinuously on distinct triples of M, and uniform if also cocompact.
 
-*Makes the theorem clean to state or prove.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65, 37B05. arXiv math.GR, math.DS. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65, 37B05. arXiv math.GR, math.DS. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A group Γ acting by homeomorphisms on a compact metrizable space M is a convergence group if its action on the space of triples of distinct points of M is properly discontinuous. It is a uniform convergence group if this action on triples is also cocompact.
 
@@ -6112,7 +6112,7 @@
 
 **Remember:** For a hyperbolic subgroup H of a hyperbolic group G, a Cannon–Thurston map is a continuous map ∂H → ∂G combining with inclusion H → G into a continuous map H ∪ ∂H → G ∪ ∂G.
 
-*Makes the theorem clean to state or prove.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65, 57K32. arXiv math.GR, math.GT. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65, 57K32. arXiv math.GR, math.GT. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let H be a hyperbolic subgroup of a hyperbolic group G. A Cannon–Thurston map is a continuous map ∂H → ∂G which, together with the inclusion of H into G, gives a continuous map from H ∪ ∂H to G ∪ ∂G.
 
@@ -6131,7 +6131,7 @@
 
 **Remember:** Coning cosets gH of finitely generated G with length-1/2 edges makes G hyperbolic relative to H when the graph is hyperbolic and fine, having finitely many simple L-cycles per edge.
 
-*Rules out counterexamples.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR. Level 4: research.
+*Rules out counterexamples.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a subgroup H of a finitely generated group G, the coned-off Cayley graph adds one vertex for each left coset gH and joins it by edges of length 1/2 to every element of gH. Bowditch: G is hyperbolic relative to H if this graph is hyperbolic and fine, where fine means that for each L every edge lies in only finitely many simple cycles of length L. Farb's weak relative hyperbolicity asks only that the graph be hyperbolic.
 
@@ -6150,7 +6150,7 @@
 
 **Remember:** A convergence action is geometrically finite if points are conical, g<sub>n</sub> x → a ≠ b ← g<sub>n</sub> y, or bounded parabolic: stabilizer infinite, cocompact on M − {p}, no 2-fixed ∞-order element.
 
-*Makes the theorem clean to state or prove.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65, 37B05. arXiv math.GR, math.DS. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65, 37B05. arXiv math.GR, math.DS. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A convergence action of a group G on a compact metrizable space M, that is, an action that is properly discontinuous on triples of distinct points, is geometrically finite if every point of M is a conical limit point or a bounded parabolic point. A point x is a conical limit point if some sequence g<sub>n</sub> in G has g<sub>n</sub> x → a and g<sub>n</sub> y → b for every y ≠ x, with a ≠ b. A point p is bounded parabolic if its stabilizer is infinite, contains no element of infinite order with exactly two fixed points, and acts cocompactly on M − {p}.
 
@@ -6169,7 +6169,7 @@
 
 **Remember:** In an isometric action on a hyperbolic space, a loxodromic g is weakly properly discontinuous if for each ε &gt; 0 and x, some M leaves finitely many elements moving x and g<sup>M</sup> x by ≤ ε.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR, math.GT. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F65. arXiv math.GR, math.GT. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let a group G act by isometries on a hyperbolic space X. A loxodromic element g, one that translates along a quasi-geodesic line, satisfies WPD (weak proper discontinuity) if for every ε &gt; 0 and every point x there is M such that only finitely many elements of G move both x and g<sup>M</sup> x by at most ε.
 
@@ -6189,7 +6189,7 @@
 
 **Remember:** G is hyperbolic relative to H<sub>1</sub>,…,H<sub>k</sub> on a connected thin-triangle graph: finite edge stabilizers, edge-orbit count, and L-cycles/edge; infinite stabilizers are infinite-H<sub>i</sub> conjugates.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups). arXiv math.GR, math.MG. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups). arXiv math.GR, math.MG. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A group is hyperbolic relative to a finite family of subgroups if it acts suitably on a connected graph with uniformly thin geodesic triangles. The action has finitely many edge orbits and finite edge stabilizers, and each edge lies in finitely many simple circuits of each length. The infinite vertex stabilizers are exactly the conjugates of the infinite subgroups in the family (our own).
 
@@ -6208,7 +6208,7 @@
 
 **Remember:** G is hyperbolic relative to H when coning each H-coset makes the Cayley graph hyperbolic and fine, and Dehn filling quotients G by the normal closure of a normal subgroup of H.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F06, 57K32. arXiv math.GR, math.GT. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 20F06, 57K32. arXiv math.GR, math.GT. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A group G is hyperbolic relative to a subgroup H if its coned-off Cayley graph, with a cone point joined to each coset of H, is hyperbolic and fine, that is, each edge lies in finitely many simple cycles of each length. A Dehn filling of G along a normal subgroup N of H is the quotient G/⟨⟨N⟩⟩ of G by the normal closure of N.
 
@@ -6227,7 +6227,7 @@
 
 **Remember:** The conformal dimension of Z is the infimum of Hausdorff dimensions across its conformal gauge, the metric spaces quasisymmetric to Z.
 
-*True by definition. Confidence: medium.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 30L10, 51F30. arXiv math.GR, math.MG. Level 4: research.
+*True by definition. Confidence: medium.* MSC 20F67 (Hyperbolic groups and nonpositively curved groups), 30L10, 51F30. arXiv math.GR, math.MG. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The conformal gauge of a metric space Z is the class of all metric spaces quasisymmetric to Z; a quasisymmetric map is a homeomorphism that changes ratios of distances in a controlled way. The conformal dimension of Z is the infimum of the Hausdorff dimensions of the spaces in its gauge.
 
@@ -6247,7 +6247,7 @@
 
 **Remember:** The asymptotic cone of a finitely generated group G with word metric d is the limit of (G, d/n) along a non-principal ultrafilter ω.
 
-*True by definition.* MSC 20F69 (Asymptotic properties of groups), 20F18, 53C17. arXiv math.GR, math.MG. Level 4: research.
+*True by definition.* MSC 20F69 (Asymptotic properties of groups), 20F18, 53C17. arXiv math.GR, math.MG. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The asymptotic cone of a finitely generated group G with word metric d is the limit of the rescaled spaces (G, d/n) along a non-principal ultrafilter ω, a rule that gives every bounded sequence of real numbers a limit. Its points are classes of sequences (g<sub>n</sub>) with d(g<sub>n</sub>, 1)/n bounded, and the distance between two classes is the ω-limit of d(g<sub>n</sub>, h<sub>n</sub>)/n.
 
@@ -6266,7 +6266,7 @@
 
 **Remember:** A Carnot group is simply connected with nilpotent layers \[V<sub>1</sub>, V<sub>i</sub>\] = V<sub>i+1</sub>; its dilation δ\_λ scales V<sub>i</sub> by λ<sup>i</sup>, and its Carnot–Carathéodory metric uses V<sub>1</sub>-paths.
 
-*True by definition. Confidence: medium.* MSC 20F69 (Asymptotic properties of groups), 20F18, 22E25. arXiv math.GR, math.MG. Level 4: research.
+*True by definition. Confidence: medium.* MSC 20F69 (Asymptotic properties of groups), 20F18, 22E25. arXiv math.GR, math.MG. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Carnot group is a simply connected nilpotent Lie group whose Lie algebra splits into layers V<sub>1</sub> ⊕ … ⊕ V<sub>k</sub> with \[V<sub>1</sub>, V<sub>i</sub>\] = V<sub>i+1</sub> for i &lt; k and \[V<sub>1</sub>, V<sub>k</sub>\] = 0. Its dilation δ\_λ, for λ &gt; 0, is the group automorphism whose derivative multiplies each layer V<sub>i</sub> by λ<sup>i</sup>. A Carnot–Carathéodory distance is the least length of a path whose velocity stays in the left translates of V<sub>1</sub>, for a fixed norm on V<sub>1</sub>, and δ\_λ multiplies it by λ.
 
@@ -6285,7 +6285,7 @@
 
 **Remember:** The Grothendieck–Springer map projects pairs (x, 𝔟) with x in Borel 𝔟 to x ∈ 𝔤, and a proper map is small when the fibre-dimension ≥ d locus has codimension &gt; 2d for d &gt; 0.
 
-*True by definition.* MSC 20G05 (Representation theory for linear algebraic groups), 17B08, 32S60. arXiv math.RT, math.AG. Level 4: research.
+*True by definition.* MSC 20G05 (Representation theory for linear algebraic groups), 17B08, 32S60. arXiv math.RT, math.AG. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Grothendieck–Springer map π sends pairs (x, 𝔟), with 𝔟 a Borel subalgebra containing x, to x in 𝔤. Over the regular semisimple elements it is a Galois cover with group the Weyl group W. A proper map is small if, for each d &gt; 0, the points with fibre dimension at least d have codimension more than 2d.
 
@@ -6303,7 +6303,7 @@
 
 **Remember:** The Bruhat–Tits CAT(0) condition bounds triangle medians by Euclidean ones, and SL<sub>n</sub>(ℚ<sub>p</sub>)'s building has scaled ℤ<sub>p</sub>-lattice vertices and index-p chain maximal simplices.
 
-*True by definition.* MSC 20G25 (Linear algebraic groups over local fields and their integers), 51E24, 20E42. arXiv math.GR, math.RT. Level 4: research.
+*True by definition.* MSC 20G25 (Linear algebraic groups over local fields and their integers), 51E24, 20E42. arXiv math.GR, math.RT. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Bruhat–Tits non-positive curvature condition on a metric space is the CAT(0) inequality: in every geodesic triangle, the distance from a vertex to the midpoint of the opposite side is at most the corresponding distance in the Euclidean triangle with the same side lengths. The affine building of SL<sub>n</sub>(ℚ<sub>p</sub>) is the simplicial complex whose vertices are the ℤ<sub>p</sub>-lattices in ℚ<sub>p</sub><sup>n</sup> up to scaling, and whose maximal simplices are the chains p·L<sub>n</sub> ⊂ L<sub>1</sub> ⊂ … ⊂ L<sub>n</sub> in which each step has index p.
 
@@ -6322,7 +6322,7 @@
 
 **Remember:** Subgroups are commensurable when their intersection has finite index in both, and an arithmetic subgroup of G(ℚ) is commensurable with G(ℚ) ∩ GL<sub>n</sub>(ℤ) in some ℚ-embedding.
 
-*Makes the theorem clean to state or prove.* MSC 20G30 (Linear algebraic groups over global fields and their integers), 22E40, 11F06. arXiv math.GR, math.NT. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 20G30 (Linear algebraic groups over global fields and their integers), 22E40, 11F06. arXiv math.GR, math.NT. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Two subgroups of a group are commensurable if their intersection has finite index in both. For a linear algebraic group G over ℚ, a subgroup of G(ℚ) is arithmetic if it is commensurable with G(ℚ) ∩ GL<sub>n</sub>(ℤ) for some embedding of G in GL<sub>n</sub> defined over ℚ.
 
@@ -6340,7 +6340,7 @@
 
 **Remember:** For semisimple G over ℚ, the Tamagawa number τ(G) is the volume of G(𝔸)/G(ℚ) under the product measure of a rational invariant top form with Lebesgue on ℝ and vol(ℤₚ) = 1.
 
-*True by definition.* MSC 20G35 (Linear algebraic groups over adèles and other rings and schemes), 11R56, 22E40. arXiv math.NT, math.RT. Level 4: research.
+*True by definition.* MSC 20G35 (Linear algebraic groups over adèles and other rings and schemes), 11R56, 22E40. arXiv math.NT, math.RT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** Let G be a semisimple group of matrices defined over ℚ, such as SLₙ. The adele ring 𝔸 consists of the lists (x, x₂, x₃, x₅, …) with x real, x<sub>p</sub> in the p-adic numbers ℚₚ, and x<sub>p</sub> in ℤₚ for all but finitely many primes p. A nonzero invariant differential form ω of top degree on G with rational coefficients gives a measure on G(ℝ) and on each G(ℚₚ), using Lebesgue measure on ℝ and giving ℤₚ volume 1. Their product is the Tamagawa measure on G(𝔸). By the product formula it does not change when ω is multiplied by a nonzero rational number. The Tamagawa number τ(G) is the volume of G(𝔸)/G(ℚ).
 
@@ -6359,7 +6359,7 @@
 
 **Remember:** The congruence kernel C(Γ) is the kernel from the profinite completion of Γ onto its completion by subgroups containing a mod-m reduction kernel.
 
-*Makes the theorem clean to state or prove.* MSC 20H05 (Unimodular groups, congruence subgroups (group-theoretic aspects)), 20G30, 11F06. arXiv math.GR, math.NT. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 20H05 (Unimodular groups, congruence subgroups (group-theoretic aspects)), 20G30, 11F06. arXiv math.GR, math.NT. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For an arithmetic group Γ such as SL<sub>n</sub>(ℤ), a congruence subgroup is one that contains the kernel of reduction modulo some integer m ≥ 1. The congruence kernel C(Γ) is the kernel of the natural surjection from the profinite completion of Γ, built from all subgroups of finite index, onto its congruence completion, built from congruence subgroups only. Γ has the congruence subgroup property if C(Γ) is finite.
 
@@ -6378,7 +6378,7 @@
 
 **Remember:** Cohomological dimension cd(G) is the minimum length of a projective ℤG-resolution of the trivial module ℤ, and a virtually free group has a finite-index free subgroup.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20J05 (Homological methods in group theory), 20E05, 20F65. arXiv math.GR. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20J05 (Homological methods in group theory), 20E05, 20F65. arXiv math.GR. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The cohomological dimension cd(G) of a group G is the least length n of a projective resolution 0 → P<sub>n</sub> → … → P<sub>0</sub> → ℤ → 0 of the trivial ℤG-module ℤ, or infinity if there is none. A group is virtually free if it has a free subgroup of finite index.
 
@@ -6398,7 +6398,7 @@
 
 **Remember:** For a finite p-group G, generator rank d = dim H¹(G, 𝔽ₚ) is the fewest generators, and pro-p relation rank r = dim H²(G, 𝔽ₚ) is the fewest pro-p relators on d generators.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20J05 (Homological methods in group theory), 20D15, 20F05. arXiv math.GR, math.NT. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20J05 (Homological methods in group theory), 20D15, 20F05. arXiv math.GR, math.NT. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a finite p-group G, the generator rank d is the least number of generators. The pro-p relation rank r is the least number of relators in a pro-p presentation of G on d generators. Both are cohomology dimensions: d = dim H¹(G,𝔽ₚ) and r = dim H²(G,𝔽ₚ).
 
@@ -6416,7 +6416,7 @@
 
 **Remember:** G is FP<sub>n</sub> if ℤ has a projective ℤG-resolution finitely generated up to n; a finite flag complex's Bestvina–Brady group is the generator-to-1 kernel of its right-angled Artin group.
 
-*Makes the theorem clean to state or prove.* MSC 20J05 (Homological methods in group theory), 20F65, 57M07. arXiv math.GR, math.GT. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 20J05 (Homological methods in group theory), 20F65, 57M07. arXiv math.GR, math.GT. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A group G is of type FP<sub>n</sub> if the trivial ℤG-module ℤ has a projective resolution with finitely generated terms in degrees 0 to n; unlike finite presentability, this is a condition in homological algebra alone. Let L be a finite flag complex: a simplicial complex in which every set of pairwise adjacent vertices spans a simplex. The Bestvina–Brady group of L is the kernel of the map to ℤ that sends every generator to 1, from the right-angled Artin group of L, which has one generator for each vertex of L and one relation making two generators commute for each edge.
 
@@ -6434,7 +6434,7 @@
 
 **Remember:** A discrete group Γ is amenable if it has an invariant mean, a left-translation-invariant positive linear functional m on bounded functions Γ → ℝ with m(1) = 1.
 
-*True by definition.* MSC 20J06 (Cohomology of groups), 43A07. arXiv math.GR, math.FA. Level 4: research.
+*True by definition.* MSC 20J06 (Cohomology of groups), 43A07. arXiv math.GR, math.FA. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A discrete group Γ is amenable if it has an invariant mean. This is a positive linear functional m on the bounded real functions on Γ with m(1) = 1. Invariant means that m(h ↦ u(gh)) = m(u) for every bounded u and every g ∈ Γ.
 
@@ -6452,7 +6452,7 @@
 
 **Remember:** For a cohomological functor Tⁿ turning short exact sequences into long ones, its Mislin completion T̂ is the universal cohomological functor under T vanishing on projectives.
 
-*True by definition.* MSC 20J06 (Cohomology of groups), 18G15. arXiv math.GR, math.KT. Level 4: research.
+*True by definition.* MSC 20J06 (Cohomology of groups), 18G15. arXiv math.GR, math.KT. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** A cohomological functor is a family of functors Tⁿ, for all integers n, that turns short exact sequences into long exact sequences. Its Mislin completion T̂ is the universal such functor under T that vanishes on projective objects.
 
@@ -6471,7 +6471,7 @@
 
 **Remember:** The profinite completion Γ̂ is the inverse limit of finite quotients of Γ, and every homomorphism from Γ to a finite discrete group factors uniquely and continuously through Γ → Γ̂.
 
-*True by definition.* MSC 20J06 (Cohomology of groups), 20E18. arXiv math.GR. Level 4: research.
+*True by definition.* MSC 20J06 (Cohomology of groups), 20E18. arXiv math.GR. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** The profinite completion Γ̂ is the inverse limit of the finite quotients of Γ, with its canonical map ι from Γ. Every homomorphism from Γ to a finite discrete group factors uniquely through ι by a continuous homomorphism.
 
@@ -6490,7 +6490,7 @@
 
 **Remember:** A quasimorphism f: G → ℝ has finite defect sup \|f(gh) − f(g) − f(h)\|, and bounded cohomology H<sub>b</sub><sup>2</sup>(G; ℝ) computes H<sup>2</sup>(G; ℝ) using bounded cochains only.
 
-*True by definition. Confidence: medium.* MSC 20J06 (Cohomology of groups), 20F65. arXiv math.GR. Level 4: research.
+*True by definition. Confidence: medium.* MSC 20J06 (Cohomology of groups), 20F65. arXiv math.GR. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A quasimorphism on a group G is a function f: G → ℝ whose defect D(f) = sup \|f(gh) − f(g) − f(h)\| is finite. Bounded cohomology H<sub>b</sub><sup>2</sup>(G; ℝ) is computed like the group cohomology H<sup>2</sup>(G; ℝ), but from bounded cochains only; in both, the coboundary of a function f on G is the function (g, h) ↦ f(g) + f(h) − f(gh).
 
@@ -6508,7 +6508,7 @@
 
 **Remember:** A twisting Φ: S × S → ℕ satisfies Φ(a,b) + Φ(ab,c) = Φ(a,bc) + Φ(b,c) and twists M × S by (i,a)(j,b) = (i + j + Φ(a,b)q, ab) for commutative monoid M and q ∈ M.
 
-*True by definition.* MSC 20M10 (General structure theory for semigroups), 20M20. arXiv math.GR, math.RA. Level 4: research.
+*True by definition.* MSC 20M10 (General structure theory for semigroups), 20M20. arXiv math.GR, math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A twisting on a monoid S is a map Φ: S × S → ℕ with Φ(a,b) + Φ(ab,c) = Φ(a,bc) + Φ(b,c) for all a, b, c. Let M be an additive commutative monoid and q an element of M. The twisted product on M × S is (i,a)(j,b) = (i + j + Φ(a,b)q, ab).
 
@@ -6526,7 +6526,7 @@
 
 **Remember:** ACCP on a ∈ M stabilizes ascending principal two-sided ideal chains from MaM, and M is atomic if every nonunit is a finite product of atoms not splitting into two nonunits.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20M13 (Arithmetic theory of semigroups), 13A05. arXiv math.AC, math.RA. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 20M13 (Arithmetic theory of semigroups), 13A05. arXiv math.AC, math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An element a of a monoid M satisfies the ascending chain condition on principal ideals (ACCP) if every ascending chain of principal two-sided ideals starting at MaM stabilizes. A monoid is atomic if every nonunit is a finite product of atoms, nonunits that are not products of two nonunits.
 
@@ -6545,7 +6545,7 @@
 
 **Remember:** S is right coherent if finitely generated subacts of finitely presented right acts are finitely presented, and maps to mfp-pure A from finitely presented subacts of cyclic ones extend.
 
-*Makes the theorem clean to state or prove.* MSC 20M30 (Representation of semigroups; actions of semigroups on sets), 20M50. arXiv math.GR, math.RA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 20M30 (Representation of semigroups; actions of semigroups on sets), 20M50. arXiv math.GR, math.RA. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A monoid S is right coherent if every finitely generated subact of a finitely presented right S-act is finitely presented. A right act A is absolutely pure if every map into A from such a subact extends over its ambient act. It is mfp-pure if this holds for finitely presented subacts of cyclic finitely presented acts.
 
@@ -6563,7 +6563,7 @@
 
 **Remember:** Gromov's density-d random group has m ≥ 2 generators and (2m−1)<sup>dℓ</sup> uniform reduced length-ℓ relators, with overwhelming probability meaning probability → 1 as ℓ → ∞.
 
-*True by definition.* MSC 20P05 (Probabilistic methods in group theory), 20F67, 20F06. arXiv math.GR, math.PR. Level 4: research.
+*True by definition.* MSC 20P05 (Probabilistic methods in group theory), 20F67, 20F06. arXiv math.GR, math.PR. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** In Gromov's density model, a random group has m ≥ 2 generators and (2m−1)<sup>dℓ</sup> relators, chosen uniformly and independently among the reduced words of length ℓ; the number d between 0 and 1 is the density. A property holds with overwhelming probability if its probability tends to 1 as ℓ → ∞.
 

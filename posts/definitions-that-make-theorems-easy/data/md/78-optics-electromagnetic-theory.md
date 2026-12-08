@@ -2,7 +2,7 @@
 
 **Remember:** An object-space telecentric lens makes chief rays, the rays through the aperture stop’s center, parallel to the optical axis on the object side.
 
-*True by definition.* MSC 78A05 (Geometric optics). arXiv physics.optics. Level 2: later undergraduate.
+*True by definition.* MSC 78A05 (Geometric optics). arXiv physics.optics. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An object-space telecentric lens makes chief rays, the rays through the center of the aperture stop, parallel to the optical axis on the object side.
 
@@ -18,7 +18,7 @@
 
 **Remember:** Reduced radiance is radiance, power per projected area per solid angle, divided by the squared refractive index, or power per unit étendue.
 
-*True by definition.* MSC 78A05 (Geometric optics). arXiv physics.optics. Level 2: later undergraduate.
+*True by definition.* MSC 78A05 (Geometric optics). arXiv physics.optics. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Reduced radiance is radiance (power per projected area per solid angle) divided by the squared refractive index. This makes it power per unit étendue, the weighted size of a ray bundle.
 
@@ -34,7 +34,7 @@
 
 **Remember:** The reduced angle of a paraxial ray is nθ, its small angle θ to the axis times the refractive index n, pairing with height to describe the ray.
 
-*True by definition.* MSC 78A05 (Geometric optics). arXiv physics.optics. Level 2: later undergraduate.
+*True by definition.* MSC 78A05 (Geometric optics). arXiv physics.optics. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The reduced angle of a paraxial ray is nθ, the small angle θ to the axis times the refractive index n. Paraxial optics then describes the ray by its height and its reduced angle.
 
@@ -50,7 +50,7 @@
 
 **Remember:** A geometric ray is a path whose travel time is stationary, having zero first-order change under small path variations with fixed endpoints.
 
-*Makes the theorem clean to state or prove.* MSC 78A05 (Geometric optics). arXiv physics.optics. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 78A05 (Geometric optics). arXiv physics.optics. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A geometric ray is a path whose travel time is stationary, meaning its first-order change vanishes under small path changes with fixed endpoints. This replaces the least-time rule, so it also covers rays whose time is not a minimum.
 
@@ -66,7 +66,7 @@
 
 **Remember:** The complex beam parameter q = z + iz<sub>R</sub> of a Gaussian beam satisfies 1/q = 1/R − iλ/(πw²) for waist distance z and Rayleigh range z<sub>R</sub>.
 
-*True by definition.* MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate.
+*True by definition.* MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The complex beam parameter q of a Gaussian beam is defined by 1/q = 1/R − iλ/(πw²). Here w is the beam radius (intensity exp(−2) of the peak), R the wavefront curvature radius and λ the wavelength in the medium. Equivalently q = z + i z<sub>R</sub>, where z is the distance from the beam waist and z<sub>R</sub> is the fixed Rayleigh range.
 
@@ -84,7 +84,7 @@
 
 **Remember:** A Jones matrix is a 2×2 linear map acting on the two complex transverse field amplitudes of a polarized beam.
 
-*True by definition.* MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate.
+*True by definition.* MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Jones vector records the two complex transverse electric field amplitudes of a fully polarized beam at one frequency. A linear element that preserves full polarization acts on this vector as a 2 × 2 Jones matrix, that is, as a linear map.
 
@@ -102,7 +102,7 @@
 
 **Remember:** The Mueller matrix of a Jones matrix J expresses the map C ↦ JCJ† in the four real coordinates of the coherency matrix C.
 
-*True by definition.* MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate.
+*True by definition.* MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The coherency matrix C of a field E is the average of EE†, which pairs each field component with a conjugated one. A Jones matrix J acts on the field amplitudes, and it changes C by C ↦ JCJ† (our own). The Mueller matrix of J is this map written in the four real coordinates of C.
 
@@ -120,7 +120,7 @@
 
 **Remember:** Reflectance and transmittance are the reflected and transmitted fractions of normal power, the time-averaged normal energy flux.
 
-*True by definition.* MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate.
+*True by definition.* MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Reflectance and transmittance are the fractions of incident power that the interface reflects and transmits. Power here is normal power, the normal component of a wave’s time-averaged energy flow per unit area. Counting normal power, not field amplitude, includes the impedance and angle factors.
 
@@ -136,7 +136,7 @@
 
 **Remember:** The degree of coherence γ = ⟨E₁E₂\*⟩/√(I₁I₂) normalizes field correlation by intensities I₁, I₂, while fringe visibility is (Iₘₐₓ − Iₘᵢₙ)/(Iₘₐₓ + Iₘᵢₙ).
 
-*True by definition.* MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate.
+*True by definition.* MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The degree of coherence γ of two complex fields is their averaged correlation ⟨E₁E₂\*⟩ divided by √(I₁I₂), for average intensities I₁ and I₂. Fringe visibility is (Iₘₐₓ − Iₘᵢₙ)/(Iₘₐₓ + Iₘᵢₙ), for the largest and smallest detected intensities as the relative phase varies.
 
@@ -152,7 +152,7 @@
 
 **Remember:** The polarization matrix C averages EE† over transverse fields E, and its Stokes parameters are tr C, C₁₁ − C₂₂, 2 Re C₁₂, 2 Im C₁₂.
 
-*Rules out counterexamples.* MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The polarization matrix C is the average of EE† over the complex transverse field E, so it is positive semidefinite with trace equal to intensity. Its Stokes parameters are tr C, C₁₁ − C₂₂, 2 Re C₁₂ and 2 Im C₁₂, in one sign convention.
 
@@ -168,7 +168,7 @@
 
 **Remember:** The electromagnetic field strength of a smooth potential one-form A on spacetime is its exterior derivative F = dA.
 
-*True by definition.* MSC 78A25 (Electromagnetic theory (general)), 35Q61, 58A10. arXiv math-ph, physics.class-ph. Level 2: later undergraduate.
+*True by definition.* MSC 78A25 (Electromagnetic theory (general)), 35Q61, 58A10. arXiv math-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The field strength of a smooth electromagnetic potential one-form A on spacetime is its exterior derivative F = dA.
 
@@ -186,7 +186,7 @@
 
 **Remember:** The antisymmetric electromagnetic tensor F holds F⁰ⁱ = Eᵢ/c and (F²³, F³¹, F¹²) = B in inertial coordinates, with four-current (cρ, j).
 
-*True by definition.* MSC 78A25 (Electromagnetic theory (general)), 83A05. arXiv math-ph, physics.class-ph. Level 2: later undergraduate.
+*True by definition.* MSC 78A25 (Electromagnetic theory (general)), 83A05. arXiv math-ph, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The electromagnetic tensor F is the antisymmetric tensor that holds the electric field E and the magnetic field B. In inertial coordinates with x⁰ = ct, F⁰ⁱ = Eᵢ/c and (F²³, F³¹, F¹²) = B. The four-current (cρ, j) holds the charge density ρ and the current density j.
 
@@ -202,7 +202,7 @@
 
 **Remember:** The Lorenz gauge requires the four-potential (φ, A) to have zero four-divergence: ∇·A + (1/c²)∂φ/∂t = 0.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 78A25 (Electromagnetic theory (general)), 78A40. arXiv physics.class-ph, math-ph. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 78A25 (Electromagnetic theory (general)), 78A40. arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Lorenz gauge requires the four-potential to have zero four-divergence, ∇·A + (1/c²)∂φ/∂t = 0, for scalar potential φ and vector potential A.
 
@@ -220,7 +220,7 @@
 
 **Remember:** A transverse electromagnetic mode, or TEM mode, of a waveguide has electric and magnetic fields perpendicular to the guide axis.
 
-*Rules out counterexamples.* MSC 78A50 (Antennas, waveguides in optics and electromagnetic theory). arXiv physics.class-ph. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 78A50 (Antennas, waveguides in optics and electromagnetic theory). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A transverse electromagnetic (TEM) mode of a waveguide is a wave whose electric and magnetic fields are both perpendicular to the guide axis.
 
@@ -236,7 +236,7 @@
 
 **Remember:** The scattering matrix maps incoming to outgoing port power amplitudes, wave amplitudes scaled so squared magnitude equals power.
 
-*True by definition.* MSC 78A55 (Technical applications of optics and electromagnetic theory). arXiv physics.class-ph. Level 2: later undergraduate.
+*True by definition.* MSC 78A55 (Technical applications of optics and electromagnetic theory). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Power amplitudes are the incoming and outgoing wave amplitudes at each port, scaled so that the squared magnitude of each is its power. The scattering matrix maps the vector of incoming power amplitudes to the vector of outgoing ones.
 
@@ -254,7 +254,7 @@
 
 **Remember:** The étendue of a ray bundle crossing a surface is ∫n²\|cos θ\| dA dΩ, its phase-space volume in position and optical direction.
 
-*True by definition.* MSC 78A05 (Geometric optics). arXiv physics.optics. Level 3: graduate.
+*True by definition.* MSC 78A05 (Geometric optics). arXiv physics.optics. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The étendue of a ray bundle crossing a surface is ∫n²\|cos θ\| dA dΩ over its rays. Here n is the refractive index, dA area, dΩ solid angle and θ the angle to the normal. It equals the bundle’s volume in the phase space of ray positions and optical direction vectors (our own).
 
@@ -270,7 +270,7 @@
 
 **Remember:** In incoherent imaging, the optical transfer function is the Fourier transform of point intensity divided by its zero-frequency value.
 
-*True by definition.* MSC 78A10 (Physical optics). arXiv physics.optics. Level 3: graduate.
+*True by definition.* MSC 78A10 (Physical optics). arXiv physics.optics. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The optical transfer function of incoherent imaging is the Fourier transform of the nonzero integrable point intensity response, divided by its value at zero frequency. The point intensity is the squared magnitude of the point amplitude, and the pupil function gives amplitude and phase across the aperture.
 
@@ -286,7 +286,7 @@
 
 **Remember:** On oriented four-dimensional Lorentzian spacetime, α ∧ ⋆F = ⟨α, F⟩ vol defines the Hodge star ⋆F for Maxwell fields dF = 0, d⋆F = 0.
 
-*True by definition.* MSC 78A25 (Electromagnetic theory (general)). arXiv physics.class-ph. Level 3: graduate.
+*True by definition.* MSC 78A25 (Electromagnetic theory (general)). arXiv physics.class-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** On oriented four-dimensional Lorentzian spacetime, the Hodge star sends each two-form F to another two-form ⋆F. It is fixed by α ∧ ⋆F = ⟨α,F⟩ vol for every two-form α, with vol the volume form. The source-free Maxwell equations are dF = 0 and d⋆F = 0.
 
@@ -302,7 +302,7 @@
 
 **Remember:** A closed form F obeys dF = 0, and its fluxes on a compact oriented Riemannian manifold without boundary are its integrals over closed cycles.
 
-*Rules out counterexamples.* MSC 78A25 (Electromagnetic theory (general)). arXiv math-ph. Level 3: graduate.
+*Rules out counterexamples.* MSC 78A25 (Electromagnetic theory (general)). arXiv math-ph. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A closed form F is one with dF = 0. On a compact oriented Riemannian manifold without boundary, its fluxes are its integrals over all closed cycles of its degree.
 
@@ -318,7 +318,7 @@
 
 **Remember:** The current three-form J = ρ dx∧dy∧dz − dt∧(jₓ dy∧dz + jᵧ dz∧dx + j<sub>z</sub> dx∧dy) combines charge density ρ and current j.
 
-*True by definition.* MSC 78A25 (Electromagnetic theory (general)), 35Q61. arXiv math-ph, physics.class-ph. Level 3: graduate.
+*True by definition.* MSC 78A25 (Electromagnetic theory (general)), 35Q61. arXiv math-ph, physics.class-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The current three-form is J = ρ dx∧dy∧dz − dt∧(jₓ dy∧dz + jᵧ dz∧dx + j<sub>z</sub> dx∧dy). It packs the charge density ρ and the current density j into one form.
 
@@ -334,7 +334,7 @@
 
 **Remember:** Susceptibility χ(ω) Fourier-transforms a causal linear polarization kernel vanishing for t &lt; 0, separating dispersion and absorption.
 
-*Makes the theorem clean to state or prove.* MSC 78A40 (Waves and radiation in optics and electromagnetic theory). arXiv physics.optics. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 78A40 (Waves and radiation in optics and electromagnetic theory). arXiv physics.optics. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A causal response kernel gives the linear polarization response to an electric field and vanishes at negative times. The susceptibility χ(ω) is its Fourier transform, the integral of the kernel times exp(iωt). The real and imaginary parts of χ describe dispersion and absorption.
 
@@ -352,7 +352,7 @@
 
 **Remember:** A perfectly matched layer transforms Maxwell’s equations by continuing the normal coordinate into the complex plane with growing imaginary part.
 
-*True by definition.* MSC 78A40 (Waves and radiation in optics and electromagnetic theory). arXiv physics.optics, math-ph. Level 3: graduate.
+*True by definition.* MSC 78A40 (Waves and radiation in optics and electromagnetic theory). arXiv physics.optics, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A perfectly matched layer continues the coordinate normal to a plane interface into the complex plane. The new coordinate equals the real coordinate at the interface and gains an increasing imaginary part inside the layer. Maxwell’s equations are transformed by this coordinate change, so the outgoing wave is the same analytic function evaluated at complex points.
 
@@ -371,7 +371,7 @@
 
 **Remember:** For nonzero k with k·k = 0 in four-dimensional spacetime, a physical polarization is a complex amplitude a with k·a = 0 modulo multiples of k.
 
-*True by definition.* MSC 78A40 (Waves and radiation in optics and electromagnetic theory). arXiv physics.optics. Level 3: graduate.
+*True by definition.* MSC 78A40 (Waves and radiation in optics and electromagnetic theory). arXiv physics.optics. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Let k be a nonzero lightlike wave vector in four-dimensional spacetime, so k·k = 0. A physical polarization at k is a complex four-vector amplitude a with k·a = 0. Two amplitudes that differ by a complex multiple of k count as the same polarization.
 
@@ -387,7 +387,7 @@
 
 **Remember:** An outgoing field with k &gt; 0 obeys E(rŝ) = exp(ikr)E∞(ŝ)/r + O(r⁻²) uniformly outside the source, defining its far-field pattern E∞(ŝ).
 
-*Rules out counterexamples.* MSC 78A40 (Waves and radiation in optics and electromagnetic theory). arXiv physics.optics. Level 3: graduate.
+*Rules out counterexamples.* MSC 78A40 (Waves and radiation in optics and electromagnetic theory). arXiv physics.optics. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A field is outgoing if it radiates away from its source in the following sense. Outside the source, E(rŝ) = exp(ikr)E∞(ŝ)/r + O(r⁻²) uniformly over unit directions ŝ, with time factor exp(−iωt) and wave number k &gt; 0. Its far-field pattern E∞(ŝ) is the amplitude it carries to infinity in direction ŝ.
 
@@ -405,7 +405,7 @@
 
 **Remember:** The angular spectrum of a scalar field on a plane is its 2D Fourier transform, decomposing it into plane waves by transverse frequency.
 
-*True by definition.* MSC 78A45 (Diffraction, scattering). arXiv physics.optics. Level 3: graduate.
+*True by definition.* MSC 78A45 (Diffraction, scattering). arXiv physics.optics. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The angular spectrum of a scalar field on a plane is its two-dimensional Fourier transform. It writes the field as a sum of plane waves, one for each transverse spatial frequency.
 
@@ -421,7 +421,7 @@
 
 **Remember:** A Fibonacci stack multiplies the two previous 2×2 determinant-one transfer matrices, most recent first, with xₙ the nth trace.
 
-*Makes the theorem clean to state or prove.* MSC 78A48 (Composite media; random media in optics and electromagnetic theory). arXiv physics.optics. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 78A48 (Composite media; random media in optics and electromagnetic theory). arXiv physics.optics. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Fibonacci stack is built by joining the two previous stacks, most recent first, starting from two stacks whose 2×2 transfer matrices have determinant one. So each transfer matrix is the product of the previous two, and xₙ is the trace of the matrix of stack n.
 
@@ -439,7 +439,7 @@
 
 **Remember:** Transfer matrix T maps a wave’s value and derivative from left to right end, while reflection swaps ends and applies S = diag(1, −1).
 
-*True by definition.* MSC 78A48 (Composite media; random media in optics and electromagnetic theory). arXiv math-ph. Level 3: graduate.
+*True by definition.* MSC 78A48 (Composite media; random media in optics and electromagnetic theory). arXiv math-ph. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The transfer matrix T of a layer maps the value and derivative of a scalar wave at the left end to those at the right end. Mirror reflection of the layer swaps the two ends and changes the sign of the derivative, which is the matrix S = diag(1, −1).
 
@@ -457,7 +457,7 @@
 
 **Remember:** The real determinant-one transfer matrix T maps field and slope across one period, and its eigenvalues are the per-period growth factors.
 
-*Makes the theorem clean to state or prove.* MSC 78A48 (Composite media; random media in optics and electromagnetic theory). arXiv physics.optics. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 78A48 (Composite media; random media in optics and electromagnetic theory). arXiv physics.optics. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The transfer matrix T of a periodic scalar wave equation maps the field and its slope across one period. Its eigenvalues are the growth factors per period. We assume T is real with determinant one.
 
@@ -475,7 +475,7 @@
 
 **Remember:** The field envelope Mu = exp(ikz)u shifts away axial oscillation for real k, turning an operator A into the envelope operator MAM⁻¹.
 
-*True by definition.* MSC 78A50 (Antennas, waveguides in optics and electromagnetic theory). arXiv math.NA. Level 3: graduate.
+*True by definition.* MSC 78A50 (Antennas, waveguides in optics and electromagnetic theory). arXiv math.NA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The envelope of a field u removes a fixed oscillation along the axis: Mu = exp(ikz)u, for axial coordinate z and real wave number k. For an operator A on fields, the envelope operator is MAM⁻¹, with domain M applied to the domain of A.
 
@@ -493,7 +493,7 @@
 
 **Remember:** The transparent boundary map takes a sphere’s tangential electric trace to the tangential magnetic trace of the matching outgoing Maxwell field.
 
-*True by definition.* MSC 78A45 (Diffraction, scattering), 78M10. arXiv math.NA. Level 4: research.
+*True by definition.* MSC 78A45 (Diffraction, scattering), 78M10. arXiv math.NA. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The transparent boundary map acts on tangential electric fields on a sphere. Given such a field, take the outgoing Maxwell field outside the sphere with that tangential electric trace, at the given frequency. The map returns the tangential magnetic trace of this outgoing field.
 
@@ -511,7 +511,7 @@
 
 **Remember:** The Born approximation replaces the total interior field by the incoming plane wave, yielding a Born field linear in the contrast.
 
-*Makes the theorem clean to state or prove.* MSC 78A46 (Inverse problems (including inverse scattering) in optics and electromagnetic theory). arXiv physics.optics. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 78A46 (Inverse problems (including inverse scattering) in optics and electromagnetic theory). arXiv physics.optics. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Born approximation replaces the unknown total field inside the object by the known incoming plane wave. The resulting scattered field, the Born field, depends linearly on the contrast, the object’s departure from the background.
 
@@ -529,7 +529,7 @@
 
 **Remember:** In helix-following coordinates, a helical mode is a fixed cross-sectional shape times a phase advancing at propagation constant β.
 
-*Makes the theorem clean to state or prove.* MSC 78A50 (Antennas, waveguides in optics and electromagnetic theory). arXiv physics.optics. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 78A50 (Antennas, waveguides in optics and electromagnetic theory). arXiv physics.optics. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A helical mode is described in coordinates that follow the bending and twisting of the helix. In them it is a fixed cross-sectional shape times a phase that advances at a constant rate β along the guide. The rate β is the propagation constant.
 
@@ -547,7 +547,7 @@
 
 **Remember:** Compatible mesh derivatives satisfy CG = 0 with divergence D = −G\*, and mesh charge is ρ(t) = DE(0) − ∫₀ᵗ DJ(s) ds.
 
-*True by definition.* MSC 78M10 (Finite element, Galerkin and related methods applied to problems in optics and electromagnetic theory). arXiv math.NA. Level 4: research.
+*True by definition.* MSC 78M10 (Finite element, Galerkin and related methods applied to problems in optics and electromagnetic theory). arXiv math.NA. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Mesh derivatives are compatible when the mesh gradient G and mesh curl C satisfy CG = 0, just as curl grad = 0. The mesh divergence is D = −G\*, minus the adjoint of G in the mesh inner products. The mesh charge is ρ(t) = DE(0) − ∫₀ᵗ DJ(s) ds, with E the mesh electric field and J the projected current.
 
@@ -565,7 +565,7 @@
 
 **Remember:** Vertex quadrature approximates mass-matrix integrals by weighted sums at mesh vertices, where each basis field is nonzero at only one vertex.
 
-*True by definition.* MSC 78M10 (Finite element, Galerkin and related methods applied to problems in optics and electromagnetic theory). arXiv math.NA. Level 4: research.
+*True by definition.* MSC 78M10 (Finite element, Galerkin and related methods applied to problems in optics and electromagnetic theory). arXiv math.NA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Vertex quadrature computes each mass-matrix entry, the integral of a product of two basis fields, by a weighted sum of values at mesh vertices. Each of the paper’s basis fields is nonzero at just one of these vertices.
 
@@ -583,7 +583,7 @@
 
 **Remember:** The discrete cup product ∪ multiplies cubical-grid cochains so the grid derivative obeys d(a ∪ b) = da ∪ b ± a ∪ db.
 
-*True by definition.* MSC 78M20 (Finite difference methods applied to problems in optics and electromagnetic theory). arXiv physics.class-ph. Level 4: research.
+*True by definition.* MSC 78M20 (Finite difference methods applied to problems in optics and electromagnetic theory). arXiv physics.class-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A cochain assigns a number to each vertex, edge, face or cell of an oriented cubical grid. The discrete cup product ∪ multiplies cochains so that the grid derivative d obeys a product rule, d(a ∪ b) = da ∪ b ± a ∪ db (our own). Its exact formula, built from endpoint values on each edge and tensor products on cubes, is omitted here.
 
@@ -601,7 +601,7 @@
 
 **Remember:** Discrete curl C and divergence D on a grid are compatible when DC = 0 holds exactly.
 
-*True by definition.* MSC 78M20 (Finite difference methods applied to problems in optics and electromagnetic theory). arXiv math.NA. Level 4: research.
+*True by definition.* MSC 78M20 (Finite difference methods applied to problems in optics and electromagnetic theory). arXiv math.NA. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The discrete curl C and the discrete divergence D on a grid are compatible when DC = 0 holds exactly, as div curl = 0 does in the continuum.
 

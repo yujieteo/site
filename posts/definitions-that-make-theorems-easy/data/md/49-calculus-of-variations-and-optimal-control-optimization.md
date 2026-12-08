@@ -2,7 +2,7 @@
 
 **Remember:** A real path on a closed interval is absolutely continuous when it equals its starting value plus the integral of an integrable velocity.
 
-*Rules out counterexamples.* MSC 49J05 (Existence theories for free problems in one independent variable), 49K05. arXiv math.OC. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 49J05 (Existence theories for free problems in one independent variable), 49K05. arXiv math.OC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A real path on a closed interval is absolutely continuous if it equals its starting value plus the integral of an integrable velocity. Its velocity then integrates to its total change.
 
@@ -18,7 +18,7 @@
 
 **Remember:** A cost has compact sublevels when the points costing at most each real bound form a compact set.
 
-*Rules out counterexamples.* MSC 49J27 (Existence theories for problems in abstract spaces). arXiv math.OC. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 49J27 (Existence theories for problems in abstract spaces). arXiv math.OC. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A cost has compact sublevels if, for each real bound, the points costing at most that bound form a compact set. So every sequence with bounded cost lies in one compact set and has a convergent subsequence.
 
@@ -34,7 +34,7 @@
 
 **Remember:** A subgradient of convex f at x₀ is a slope c with f(x) − f(x₀) ≥ c(x − x₀) for all x, and the subdifferential is the set of all such slopes.
 
-*True by definition.* MSC 49J52 (Nonsmooth analysis), 26A51. arXiv math.OC, math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 49J52 (Nonsmooth analysis), 26A51. arXiv math.OC, math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A subgradient of a convex function f at x₀ is a slope c whose line through (x₀, f(x₀)) lies below the graph: f(x) − f(x₀) ≥ c(x − x₀) for all x. The subdifferential is the set of all such slopes; for \|x\| at 0 it is \[−1, 1\].
 
@@ -52,7 +52,7 @@
 
 **Remember:** The normal cone of a convex set Ω ⊆ ℝⁿ at z ∈ Ω is the vectors v satisfying ⟨v, y − z⟩ ≤ 0 for every y ∈ Ω.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 49J53 (Set-valued and variational analysis), 52A27, 90C25. arXiv math.OC. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 49J53 (Set-valued and variational analysis), 52A27, 90C25. arXiv math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Let z be a point of a convex set Ω in ℝⁿ. The normal cone of Ω at z is the set of vectors v with ⟨v, y − z⟩ ≤ 0 for all y in Ω. So v makes an angle of at least 90° with every move from z into Ω.
 
@@ -70,7 +70,7 @@
 
 **Remember:** With momentum p = ∂L/∂v and energy H = vp − L for slope v = y′, an upper-end shift (δx, δy) gives endpoint term p δy − H δx.
 
-*Makes the theorem clean to state or prove.* MSC 49K05 (Optimality conditions for free problems in one independent variable), 70H03. arXiv math.OC. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 49K05 (Optimality conditions for free problems in one independent variable), 70H03. arXiv math.OC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a smooth integrand L(x,y,v) along a curve with slope v = y′, the momentum is p = ∂L/∂v and the energy is H = vp − L. The endpoint term of a displacement (δx, δy) of the upper end is p δy − H δx.
 
@@ -86,7 +86,7 @@
 
 **Remember:** For C¹ y and smooth L with p = ∂L/∂y′ and q = ∂L/∂y, the corrected momentum m(x) = p(x) − ∫ₐˣ q(s) ds is constant in the integrated Euler–Lagrange equation.
 
-*Makes the theorem clean to state or prove.* MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For a C¹ curve y on \[a,b\] and a smooth integrand L, evaluate p = ∂L/∂y′ and q = ∂L/∂y along y. The corrected momentum is m(x) = p(x) − ∫ₐˣ q(s) ds, the momentum minus the accumulated force. The integrated Euler–Lagrange equation says that m is constant.
 
@@ -102,7 +102,7 @@
 
 **Remember:** For second variation ∫(P h′² + Q h²) dx with smooth P &gt; 0 and Q, c &gt; a is conjugate to a if a nonzero solution of the Jacobi equation (P h′)′ = Q h vanishes at a and c.
 
-*Makes the theorem clean to state or prove.* MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Suppose the second variation along a perturbation h is ∫(P h′² + Q h²) dx on \[a,b\], with smooth P, Q and P &gt; 0. A point c &gt; a is conjugate to a if a nonzero solution of the Jacobi equation (P h′)′ = Q h vanishes at both a and c.
 
@@ -118,7 +118,7 @@
 
 **Remember:** For second variation ∫(P h′² + Q h²) dx with smooth P &gt; 0 and Q on \[a,b\], a positive Jacobi field is a solution u &gt; 0 on \[a,b\] of (P u′)′ = Q u.
 
-*Makes the theorem clean to state or prove.* MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** On \[a,b\], suppose the second variation along each fixed-end perturbation h is ∫(P h′² + Q h²) dx with smooth P, Q and P &gt; 0. A positive Jacobi field is a solution u of (P u′)′ = Q u with u &gt; 0 on all of \[a,b\].
 
@@ -134,7 +134,7 @@
 
 **Remember:** An integrand F(q, v) is positively homogeneous of degree one in velocity when it ignores the curve parameter and satisfies F(q, sv) = sF(q, v) for all s &gt; 0.
 
-*Rules out counterexamples.* MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An integrand F(q,v) is positively homogeneous of degree one in velocity if F(q,sv) = sF(q,v) for every s &gt; 0, with no separate dependence on the curve parameter.
 
@@ -150,7 +150,7 @@
 
 **Remember:** Fixed-end y is a strong local minimizer if some δ &gt; 0 gives J\[z\] ≥ J\[y\] for admissible piecewise smooth z with sup\|z − y\| &lt; δ, while a weak one also needs \|z′ − y′\| &lt; δ where defined.
 
-*Rules out counterexamples.* MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A fixed-end curve y is a strong local minimizer if some δ &gt; 0 gives J\[z\] ≥ J\[y\] for every admissible piecewise smooth z with sup\|z − y\| &lt; δ, whatever the slopes of z. A weak local minimizer needs this only when the slopes also stay within δ uniformly wherever defined.
 
@@ -166,7 +166,7 @@
 
 **Remember:** For smooth L(x,y,v) with v = y′, p = ∂L/∂v, and H = vp − L, a displacement (δx, δy) gives endpoint term +(p δy − H δx) at an upper end and −(p δy − H δx) at a lower end.
 
-*Makes the theorem clean to state or prove.* MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a smooth integrand L(x,y,v) with slope v = y′, let p = ∂L/∂v and H = vp − L. The endpoint term of a displacement (δx, δy) is p δy − H δx at an upper end and −(p δy − H δx) at a lower end.
 
@@ -182,7 +182,7 @@
 
 **Remember:** For smooth L, J\[y\] = ∫L(x,y,y′) dx has first variation (d/dε)J\[y + εh\] at ε = 0, and variational derivative continuous G giving ∫Gh dx for every h vanishing near both ends.
 
-*Makes the theorem clean to state or prove.* MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** The first variation of J\[y\] = ∫L(x,y,y′) dx, with smooth L, in direction h is the derivative of J\[y + εh\] at ε = 0. The variational derivative is the continuous function G with first variation ∫Gh dx for every h vanishing near both ends.
 
@@ -198,7 +198,7 @@
 
 **Remember:** For an integrand L(x, y, v) with slope v = y′, the momentum is ∂L/∂v and the Lagrangian energy is H = v ∂L/∂v − L.
 
-*Makes the theorem clean to state or prove.* MSC 49K05 (Optimality conditions for free problems in one independent variable), 70H03. arXiv math.OC. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 49K05 (Optimality conditions for free problems in one independent variable), 70H03. arXiv math.OC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For an integrand L(x,y,v) with v = y′, the momentum is ∂L/∂v and the energy is H = v ∂L/∂v − L. So the energy is slope times momentum minus the integrand.
 
@@ -214,7 +214,7 @@
 
 **Remember:** For a smooth slope field v(x,y) with p = ∂L/∂v, the Weierstrass excess is L(x,y,w) − L(x,y,v) − p(w − v) and the Hilbert integral integrates p dy + (L(x,y,v) − vp) dx.
 
-*Makes the theorem clean to state or prove.* MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 49K05 (Optimality conditions for free problems in one independent variable). arXiv math.OC. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Fix a smooth slope field v(x,y) and let p = ∂L/∂v at the field slope. The Weierstrass excess E = L(x,y,w) − L(x,y,v) − p(w − v) is how far the integrand at a competing slope w lies above its tangent at the field slope. The Hilbert integral of a curve is the integral of p dy + (L − vp) dx along it, with L at the field slope.
 
@@ -230,7 +230,7 @@
 
 **Remember:** An integral constraint K\[y\] = c is regular at y when some fixed-end perturbation gives K a nonzero first derivative.
 
-*Rules out counterexamples.* MSC 49K21 (Optimality conditions for problems involving relations other than differential equations), 49K05. arXiv math.OC. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 49K21 (Optimality conditions for problems involving relations other than differential equations), 49K05. arXiv math.OC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An integral constraint K\[y\] = c is regular at y if some fixed-end perturbation changes K to first order, that is, gives a nonzero first derivative of K.
 
@@ -246,7 +246,7 @@
 
 **Remember:** A tangent variation to g(x,y,z) = 0 at fixed x is a displacement (δy, δz) perpendicular to the gradient of g in y and z.
 
-*Makes the theorem clean to state or prove.* MSC 49K21 (Optimality conditions for problems involving relations other than differential equations), 70H03. arXiv math.OC. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 49K21 (Optimality conditions for problems involving relations other than differential equations), 70H03. arXiv math.OC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** At fixed x, a tangent variation to the surface g(x,y,z) = 0 is a displacement (δy, δz) perpendicular to the gradient of g in y and z.
 
@@ -262,7 +262,7 @@
 
 **Remember:** When the current state fixes future rewards and allowed actions, its continuation value is the supremum of rewards over feasible remaining paths.
 
-*Makes the theorem clean to state or prove.* MSC 49L20 (Dynamic programming in optimal control and differential games). arXiv math.OC, cs.SY. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 49L20 (Dynamic programming in optimal control and differential games). arXiv math.OC, cs.SY. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The continuation value of a state at a decision time is the best total reward still reachable from it: the supremum of rewards over its feasible remaining paths. This needs a state that alone determines future rewards and allowed actions.
 
@@ -280,7 +280,7 @@
 
 **Remember:** Given an action rule and discount 0 ≤ γ &lt; 1, the Bellman update replaces each state's trial value by expected immediate reward plus γ times expected next-state value.
 
-*Rules out counterexamples.* MSC 49L20 (Dynamic programming in optimal control and differential games), 93E20. arXiv math.OC, cs.SY. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 49L20 (Dynamic programming in optimal control and differential games), 93E20. arXiv math.OC, cs.SY. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Fix a rule for choosing actions from the current state and a discount γ with 0 ≤ γ &lt; 1. A trial value assigns a real number to each state. The Bellman update replaces it, at each state, by the expected immediate reward plus γ times its expected value at the next state.
 
@@ -296,7 +296,7 @@
 
 **Remember:** A transport plan from μ to ν is a probability measure on pairs with marginals μ and ν, while a transport map is a measurable T with μ(T⁻¹(B)) = ν(B) for every measurable B.
 
-*Makes the theorem clean to state or prove.* MSC 49Q22 (Optimal transportation). arXiv math.OC. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 49Q22 (Optimal transportation). arXiv math.OC. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A transport plan from μ to ν is a probability measure on pairs with first marginal μ and second marginal ν. It may split the mass at one source point among many targets. A transport map is a measurable function T with μ(T⁻¹(B)) = ν(B) for every measurable B, so it sends all the mass at a point to one target.
 
@@ -312,7 +312,7 @@
 
 **Remember:** A relaxed control on finite interval I × A is a positive Borel measure with length-measure time marginal, reducing to an ordinary control via a point mass at almost every time.
 
-*Rules out counterexamples. Confidence: medium.* MSC 49J15 (Existence theories for optimal control problems involving ordinary differential equations). arXiv math.OC. Level 3: graduate.
+*Rules out counterexamples. Confidence: medium.* MSC 49J15 (Existence theories for optimal control problems involving ordinary differential equations). arXiv math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A relaxed control on a finite time interval I with action space A is a positive Borel measure on I × A whose time marginal is length measure. So it spreads each instant over a distribution of actions. An ordinary control is the special case with a point mass at its chosen action at almost every time.
 
@@ -328,7 +328,7 @@
 
 **Remember:** An ordinary control measurably picks one action per time, while a relaxed control measurably picks a probability distribution over actions to average velocity and running cost.
 
-*True by definition.* MSC 49J15 (Existence theories for optimal control problems involving ordinary differential equations). arXiv math.OC. Level 3: graduate.
+*True by definition.* MSC 49J15 (Existence theories for optimal control problems involving ordinary differential equations). arXiv math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An ordinary control picks one action, measurably, at each time. A relaxed control picks a probability distribution on actions at each time, measurably in time. It uses the average velocity and running cost under that distribution, so a point mass at one action gives back an ordinary control.
 
@@ -346,7 +346,7 @@
 
 **Remember:** For closed convex C in a real Hilbert space, a variational inequality asks for x ∈ C with ⟨F(x), y − x⟩ ≥ 0 for all y ∈ C, while Minty's form replaces F(x) by F(y).
 
-*True by definition.* MSC 49J40 (Variational inequalities). arXiv math.OC. Level 3: graduate.
+*True by definition.* MSC 49J40 (Variational inequalities). arXiv math.OC. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let C be a closed convex subset of a real Hilbert space and F map C into that space. The usual variational inequality asks for x ∈ C with ⟨F(x), y − x⟩ ≥ 0 for all y ∈ C. The Minty form asks for x ∈ C with ⟨F(y), y − x⟩ ≥ 0 for all y ∈ C instead.
 
@@ -362,7 +362,7 @@
 
 **Remember:** For continuous F on a compact convex set K ⊂ ℝⁿ, a variational inequality solution is an x ∈ K satisfying ⟨F(x), y − x⟩ ≥ 0 for every y ∈ K.
 
-*True by definition.* MSC 49J40 (Variational inequalities), 35J86. arXiv math.FA, math.AP. Level 3: graduate.
+*True by definition.* MSC 49J40 (Variational inequalities), 35J86. arXiv math.FA, math.AP. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Let K be a compact convex set in ℝⁿ and F a continuous map from K to ℝⁿ. A solution of the variational inequality is a point x of K with ⟨F(x), y − x⟩ ≥ 0 for all y in K.
 
@@ -380,7 +380,7 @@
 
 **Remember:** Costs Fₙ Γ-converge to F when every xₙ → x has liminf Fₙ(xₙ) ≥ F(x) and some xₙ → x has Fₙ(xₙ) → F(x), while compactness keeps a minimizer of each Fₙ in one compact set.
 
-*Rules out counterexamples.* MSC 49J45 (Methods involving semicontinuity and convergence; relaxation). arXiv math.OC. Level 3: graduate.
+*Rules out counterexamples.* MSC 49J45 (Methods involving semicontinuity and convergence; relaxation). arXiv math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Costs Fₙ Γ-converge to F if every sequence approaching x has lower limit of cost at least F(x), and some sequence approaching x has costs tending to F(x). The compactness condition asks one compact set to contain a minimizer of every Fₙ, so the minimizers cannot escape.
 
@@ -396,7 +396,7 @@
 
 **Remember:** On a metric space, the Γ-limit of Fₙ at x is the common value as r ↓ 0 of liminfₙ and limsupₙ of the infimum of Fₙ on the open ball B(x,r), when they agree.
 
-*True by definition.* MSC 49J45 (Methods involving semicontinuity and convergence; relaxation). arXiv math.AP, math.OC. Level 3: graduate.
+*True by definition.* MSC 49J45 (Methods involving semicontinuity and convergence; relaxation). arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Γ-limit of costs Fₙ on a metric space compares infima on shrinking balls. At x, let aₙ(r) be the infimum of Fₙ on the open ball B(x,r), and let r decrease to zero in liminfₙ aₙ(r) and limsupₙ aₙ(r). If these two limits agree at every x, their common value is the Γ-limit.
 
@@ -412,7 +412,7 @@
 
 **Remember:** Costs Fₙ on a metric space Γ-converge to F when at each x, every sequence xₙ → x satisfies liminfₙ Fₙ(xₙ) ≥ F(x) and some xₙ → x satisfies Fₙ(xₙ) → F(x).
 
-*Rules out counterexamples.* MSC 49J45 (Methods involving semicontinuity and convergence; relaxation). arXiv math.OC. Level 3: graduate.
+*Rules out counterexamples.* MSC 49J45 (Methods involving semicontinuity and convergence; relaxation). arXiv math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Costs Fₙ on a metric space Γ-converge to F if two tests hold at each point x. Every sequence xₙ → x has lower limit of Fₙ(xₙ) at least F(x). Some sequence xₙ → x has Fₙ(xₙ) tending to F(x).
 
@@ -428,7 +428,7 @@
 
 **Remember:** Costs Fₙ Γ-converge to F on a metric space when for each x, every moving sequence xₙ → x has liminfₙ Fₙ(xₙ) ≥ F(x) and some sequence xₙ → x has Fₙ(xₙ) → F(x).
 
-*Rules out counterexamples.* MSC 49J45 (Methods involving semicontinuity and convergence; relaxation). arXiv math.OC. Level 3: graduate.
+*Rules out counterexamples.* MSC 49J45 (Methods involving semicontinuity and convergence; relaxation). arXiv math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Costs Fₙ Γ-converge to F on a metric space if, at every x, each sequence xₙ → x has liminfₙ Fₙ(xₙ) ≥ F(x), and some sequence xₙ → x has Fₙ(xₙ) → F(x). The tests use moving points xₙ, not only the fixed point x.
 
@@ -444,7 +444,7 @@
 
 **Remember:** For finite F on a metric space, the local and global slopes at x are the limsup as y → x and supremum over y ≠ x of max(0, F(x) − F(y))/d(x,y), or 0 if no such y exists.
 
-*True by definition.* MSC 49J45 (Methods involving semicontinuity and convergence; relaxation). arXiv math.AP, math.OC. Level 3: graduate.
+*True by definition.* MSC 49J45 (Methods involving semicontinuity and convergence; relaxation). arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a finite function F on a metric space, let q(x,y) = max(0, F(x) − F(y))/d(x,y) be the rate of descent from x to y. The local slope at x is the limsup of q(x,y) as y → x, and the global slope is the supremum of q(x,y) over all y ≠ x. Each slope is zero when no such y exists.
 
@@ -460,7 +460,7 @@
 
 **Remember:** A cost F is lower semicontinuous if F(x) ≤ liminf F(xₙ) for all xₙ → x, while Fₙ Γ-converge to F if every xₙ → x has liminf Fₙ(xₙ) ≥ F(x) and some has Fₙ(xₙ) → F(x).
 
-*Rules out counterexamples.* MSC 49J45 (Methods involving semicontinuity and convergence; relaxation). arXiv math.OC. Level 3: graduate.
+*Rules out counterexamples.* MSC 49J45 (Methods involving semicontinuity and convergence; relaxation). arXiv math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A cost is lower semicontinuous if its value at a point never exceeds its lower limit along any sequence approaching that point. Costs Γ-converge to F if every sequence approaching x has lower limit of cost at least F(x), and some such sequence has costs tending to F(x).
 
@@ -476,7 +476,7 @@
 
 **Remember:** Closed convex sets Cₙ in a Hilbert space Mosco-converge to C when weak limits of sequences xₖ ∈ Cₙₖ for increasing nₖ lie in C and every x ∈ C is a norm limit of xₙ ∈ Cₙ.
 
-*Makes the theorem clean to state or prove.* MSC 49J45 (Methods involving semicontinuity and convergence; relaxation), 49J53. arXiv math.AP, math.OC. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 49J45 (Methods involving semicontinuity and convergence; relaxation), 49J53. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Closed convex sets Cₙ in a Hilbert space Mosco-converge to C if weak limits stay inside C and every point of C can be reached in norm. Precisely, whenever xₖ ∈ Cₙₖ for increasing nₖ converges weakly, its limit lies in C, and every x ∈ C is the norm limit of some xₙ ∈ Cₙ.
 
@@ -494,7 +494,7 @@
 
 **Remember:** A stored energy W on 3×3 matrices is polyconvex when W(F) = g(F, cof F, det F) for some convex function g possibly taking +∞.
 
-*Makes the theorem clean to state or prove.* MSC 49J45 (Methods involving semicontinuity and convergence; relaxation), 74B20, 35A15. arXiv math.AP, math.OC. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 49J45 (Methods involving semicontinuity and convergence; relaxation), 74B20, 35A15. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A stored energy W on 3×3 matrices is polyconvex if W(F) = g(F, cof F, det F) for a convex g, possibly +∞. Here cof F is the cofactor matrix. Convexity is asked only in these minors, which pass to weak limits, so W may blow up as det F decreases to 0.
 
@@ -512,7 +512,7 @@
 
 **Remember:** A matrix function is polyconvex if convex in all minors, and quasiconvex if perturbing a constant matrix by a smooth compactly supported gradient never lowers its average.
 
-*True by definition.* MSC 49J45 (Methods involving semicontinuity and convergence; relaxation). arXiv math.OC. Level 3: graduate.
+*True by definition.* MSC 49J45 (Methods involving semicontinuity and convergence; relaxation). arXiv math.OC. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A matrix function is polyconvex if it is a convex function of the list of all minors, the determinants of square submatrices. It is quasiconvex if adding the gradient of a smooth compactly supported map to a constant matrix never lowers the average cost.
 
@@ -528,7 +528,7 @@
 
 **Remember:** A function f on m×d matrices is quasiconvex when the unit-ball average of f(A + ∇φ) is at least f(A) for every matrix A and boundary-vanishing Lipschitz map φ.
 
-*Makes the theorem clean to state or prove.* MSC 49J45 (Methods involving semicontinuity and convergence; relaxation), 35A15, 35J50. arXiv math.AP, math.OC. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 49J45 (Methods involving semicontinuity and convergence; relaxation), 35A15, 35J50. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A function f on m×d matrices is quasiconvex if the average of f(A + ∇φ) over the unit ball is at least f(A). This must hold for every matrix A and every Lipschitz map φ that vanishes on the boundary of the ball. So the affine map x ↦ Ax has the least energy among maps with its boundary values.
 
@@ -547,7 +547,7 @@
 
 **Remember:** A Young measure is a measurable family of probability measures νₓ on ℝ for x ∈ \[0,1\], generated by uniformly bounded fₙ when F(fₙ) → ∫F(t) dνₓ(t) weak-\* in L∞ for continuous F.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 49J45 (Methods involving semicontinuity and convergence; relaxation), 28A33. arXiv math.OC, math.AP. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 49J45 (Methods involving semicontinuity and convergence; relaxation), 28A33. arXiv math.OC, math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Young measure is a measurable family of probability measures νₓ on ℝ, one for each x in \[0,1\]. A uniformly bounded sequence of functions fₙ on \[0,1\] generates it if νₓ records the limiting distribution of the values of fₙ near x. Precisely, for every continuous F on ℝ, F(fₙ) converges weak-\* in L∞ to x ↦ ∫F(t) dνₓ(t) (our own).
 
@@ -565,7 +565,7 @@
 
 **Remember:** With conjugate f⁎(p) = sup<sub>z</sub> (⟨p,z⟩ − f(z)) of proper closed convex f on ℝⁿ, p is a subgradient at finite f(x) when f(z) ≥ f(x) + ⟨p, z − x⟩ for all z, or f(x) + f⁎(p) = ⟨p,x⟩.
 
-*True by definition.* MSC 49J52 (Nonsmooth analysis), 52A41. arXiv math.OC. Level 3: graduate.
+*True by definition.* MSC 49J52 (Nonsmooth analysis), 52A41. arXiv math.OC. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let f be a proper closed convex function on ℝⁿ, with conjugate f⁎(p) = sup over z of ⟨p,z⟩ − f(z). A subgradient of f at a point x where f is finite is a vector p with f(z) ≥ f(x) + ⟨p, z − x⟩ for all z. Equivalently, x attains the supremum defining f⁎(p), so f(x) + f⁎(p) = ⟨p,x⟩.
 
@@ -581,7 +581,7 @@
 
 **Remember:** A function f on ℝⁿ is m-weakly convex for m ≥ 0 when f(x) + m‖x‖²/2 is convex, and its Moreau envelope for ρ &gt; 0 is inf<sub>y</sub> (f(y) + ρ‖y − x‖²/2).
 
-*Makes the theorem clean to state or prove.* MSC 49J52 (Nonsmooth analysis), 90C26. arXiv math.OC. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 49J52 (Nonsmooth analysis), 90C26. arXiv math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For m ≥ 0, a function f on ℝⁿ is m-weakly convex if f(x) + m‖x‖²/2 is convex, so it bends downward by at most m. Its Moreau envelope with parameter ρ &gt; 0 at x is the infimum over y of the inner cost f(y) + ρ‖y − x‖²/2.
 
@@ -600,7 +600,7 @@
 
 **Remember:** For locally Lipschitz f on ℝⁿ, the Clarke directional derivative f°(x,v) is limsup<sub>y→x, h↓0</sub> (f(y+hv) − f(y))/h, and a Clarke subgradient p satisfies ⟨p,v⟩ ≤ f°(x,v) for all v.
 
-*Rules out counterexamples.* MSC 49J52 (Nonsmooth analysis). arXiv math.OC. Level 3: graduate.
+*Rules out counterexamples.* MSC 49J52 (Nonsmooth analysis). arXiv math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For locally Lipschitz f on ℝⁿ, the Clarke directional derivative f°(x,v) = limsup (f(y + hv) − f(y))/h over y → x and h ↓ 0 lets the base point move as well as the step. A Clarke subgradient at x is a vector p with ⟨p,v⟩ ≤ f°(x,v) for every v.
 
@@ -618,7 +618,7 @@
 
 **Remember:** A Banach space is a complete normed vector space, and a subgradient of convex f at x is a continuous linear functional p satisfying f(z) ≥ f(x) + p(z − x) for all z.
 
-*Rules out counterexamples.* MSC 49J52 (Nonsmooth analysis), 52A41. arXiv math.OC, math.FA. Level 3: graduate.
+*Rules out counterexamples.* MSC 49J52 (Nonsmooth analysis), 52A41. arXiv math.OC, math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Banach space is a normed vector space that is complete: every Cauchy sequence converges in it. A subgradient of a convex function f at x is a continuous linear functional p with f(z) ≥ f(x) + p(z − x) for all z.
 
@@ -636,7 +636,7 @@
 
 **Remember:** The proximal map P of f sends x to the minimizer p of f(p) + ‖p − x‖²/2, equivalently giving f(z) ≥ f(p) + ⟨x − p, z − p⟩ for all z.
 
-*True by definition.* MSC 49J52 (Nonsmooth analysis). arXiv math.OC. Level 3: graduate.
+*True by definition.* MSC 49J52 (Nonsmooth analysis). arXiv math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The proximal map P of a function f sends x to the minimizer p = P(x) of f(p) + ‖p − x‖²/2. Equivalently, x − p is a subgradient of f at p: f(z) ≥ f(p) + ⟨x − p, z − p⟩ for all z.
 
@@ -652,7 +652,7 @@
 
 **Remember:** The relative interior of a convex set is its interior inside its affine hull, and its normal cone at x ∈ C consists of all p with ⟨p, y − x⟩ ≤ 0 for every y ∈ C.
 
-*Rules out counterexamples.* MSC 49J53 (Set-valued and variational analysis), 49J52. arXiv math.OC. Level 3: graduate.
+*Rules out counterexamples.* MSC 49J53 (Set-valued and variational analysis), 49J52. arXiv math.OC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** The relative interior of a convex set is its interior within its affine hull, the smallest affine subspace that contains it. At x ∈ C, the normal cone of C is the set of vectors p with ⟨p, y − x⟩ ≤ 0 for all y ∈ C.
 
@@ -670,7 +670,7 @@
 
 **Remember:** A maximum-principle multiplier is abnormal when its cost scalar is zero, and x′ = Ax + Bu is controllable when the columns of B, AB, …, Aⁿ⁻¹B span the n-dimensional state space.
 
-*Rules out counterexamples.* MSC 49K15 (Optimality conditions for problems involving ordinary differential equations). arXiv math.OC. Level 3: graduate.
+*Rules out counterexamples.* MSC 49K15 (Optimality conditions for problems involving ordinary differential equations). arXiv math.OC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** In the maximum principle, a multiplier is a time-dependent adjoint vector p together with a scalar on the cost. It is abnormal when that scalar is zero, so the cost plays no role. For x′ = Ax + Bu with constant matrices, controllability means the columns of B, AB, …, Aⁿ⁻¹B span the n-dimensional state space.
 
@@ -686,7 +686,7 @@
 
 **Remember:** Along x′ = f(x) on \[0,T\] with terminal cost C, the adjoint p solves p′ = −Df(x)ᵀp backward from p(T) = ∇C(x(T)).
 
-*True by definition.* MSC 49K40 (Sensitivity, stability, well-posedness), 49K15. arXiv math.OC. Level 3: graduate.
+*True by definition.* MSC 49K40 (Sensitivity, stability, well-posedness), 49K15. arXiv math.OC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Along a solution of x′ = f(x) on \[0,T\], the adjoint p solves the linear equation p′ = −Df(x)ᵀp backward from p(T) = ∇C(x(T)), where C is the terminal cost.
 
@@ -704,7 +704,7 @@
 
 **Remember:** The upper half-relaxed limit of uₖ at x is limsup<sub>y→x, k→∞</sub> uₖ(y), and upper semicontinuous u is a viscosity subsolution if H(x, ∇φ(x)) ≤ 0 where smooth φ touches u from above.
 
-*Makes the theorem clean to state or prove.* MSC 49L25 (Viscosity solutions to Hamilton-Jacobi equations in optimal control and differential games), 35D40. arXiv math.AP, math.OC. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 49L25 (Viscosity solutions to Hamilton-Jacobi equations in optimal control and differential games), 35D40. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The upper half-relaxed limit of a sequence uₖ at x is the largest value that uₖ(y) can approach as k → ∞ and y → x together. A viscosity subsolution is an upper semicontinuous function such that, wherever a smooth test function touches it from above at x, H(x, ∇test(x)) ≤ 0.
 
@@ -724,7 +724,7 @@
 
 **Remember:** For bounded Lipschitz g on Euclidean space and t &gt; 0, the Hopf–Lax formula u(t,x) = inf<sub>y</sub> (g(y) + ‖x − y‖²/(2t)) gives the viscosity solution of ∂u/∂t + ‖∇u‖²/2 = 0 with initial g.
 
-*True by definition. Confidence: medium.* MSC 49L25 (Viscosity solutions to Hamilton-Jacobi equations in optimal control and differential games), 49J45. arXiv math.AP, math.OC. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 49L25 (Viscosity solutions to Hamilton-Jacobi equations in optimal control and differential games), 49J45. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a bounded Lipschitz g on Euclidean space and t &gt; 0, the Hopf–Lax formula sets u(t,x) = inf over y of g(y) + ‖x − y‖²/(2t). It gives the viscosity solution of ∂u/∂t + ‖∇u‖²/2 = 0 with initial value g.
 
@@ -742,7 +742,7 @@
 
 **Remember:** Continuous V is a viscosity solution if ≤ holds where smooth φ touches from above and ≥ from below, while value V(x,t) = inf(∫ℓ + g(y(T))) splits at t + h by dynamic programming.
 
-*Makes the theorem clean to state or prove.* MSC 49L25 (Viscosity solutions to Hamilton-Jacobi equations in optimal control and differential games), 49L20, 35F21. arXiv math.OC, math.AP. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 49L25 (Viscosity solutions to Hamilton-Jacobi equations in optimal control and differential games), 49L20, 35F21. arXiv math.OC, math.AP. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A continuous V is a viscosity solution when it satisfies the equation with ≤ at smooth φ touching it from above, and with ≥ from below. The value V(x, t) is the infimum over controls of ∫ℓ(y, a) up to time T plus g(y(T)), with y′ = f(y, a) and y(t) = x. It obeys the dynamic programming principle: V(x, t) is the least cost up to time t + h plus V at the state reached then.
 
@@ -763,7 +763,7 @@
 
 **Remember:** For constraint g(x) ≤ 0 and weight ρ &gt; 0, the linear penalty adds ρ·max(0, g(x)) to the objective f, whereas a quadratic penalty adds ρ·max(0, g(x))².
 
-*Rules out counterexamples. Confidence: medium.* MSC 49N15 (Duality theory (optimization)), 49M37. arXiv math.OC. Level 3: graduate.
+*Rules out counterexamples. Confidence: medium.* MSC 49N15 (Duality theory (optimization)), 49M37. arXiv math.OC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The linear penalty for the constraint g(x) ≤ 0 adds ρ·max(0, g(x)) to the objective f, for a weight ρ &gt; 0. It is zero on feasible points and grows linearly with the violation. A quadratic penalty adds ρ·max(0, g(x))² instead.
 
@@ -779,7 +779,7 @@
 
 **Remember:** For f on ℝⁿ, a perturbation F(x,y) with y ∈ ℝᵏ and F(x,0) = f(x) defines v(y) = infₓ F(x,y), whose perturbation dual value is the supremum at 0 of affine functions below v.
 
-*True by definition.* MSC 49N15 (Duality theory (optimization)), 90C46, 90C25. arXiv math.OC. Level 3: graduate.
+*True by definition.* MSC 49N15 (Duality theory (optimization)), 90C46, 90C25. arXiv math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A perturbation function for the problem of minimizing f on ℝⁿ is a function F(x,y), with y ∈ ℝᵏ, such that F(x,0) = f(x). Its value function v(y) = infₓ F(x,y) is the optimal value at perturbation y. The perturbation dual value is the supremum of the values at zero of affine functions lying below v everywhere.
 
@@ -797,7 +797,7 @@
 
 **Remember:** A belief in a partially observed Markov decision process is the conditional probability vector over hidden states given all past actions and observations.
 
-*Makes the theorem clean to state or prove.* MSC 49N30 (Problems with incomplete information (optimization)), 93C41. arXiv math.OC, cs.SY. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 49N30 (Problems with incomplete information (optimization)), 93C41. arXiv math.OC, cs.SY. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In a partially observed Markov decision process, the belief is the vector of conditional probabilities of each hidden state given all past actions and observations.
 
@@ -815,7 +815,7 @@
 
 **Remember:** On the boundary ∂Ω of a bounded open set Ω in ℝⁿ, φ has the bounded slope condition with constant K if each point has affine bounds on φ matching φ there with gradient length ≤ K.
 
-*True by definition.* MSC 49N60 (Regularity of solutions in optimal control), 35B65, 35J20. arXiv math.AP, math.OC. Level 3: graduate.
+*True by definition.* MSC 49N60 (Regularity of solutions in optimal control), 35B65, 35J20. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let φ be a function on the boundary ∂Ω of a bounded open set Ω in ℝⁿ. It satisfies the bounded slope condition with constant K when each boundary point y has two affine functions equal to φ(y) at y, with gradients of length at most K. One lies above φ on all of ∂Ω, and the other lies below.
 
@@ -833,7 +833,7 @@
 
 **Remember:** The perimeter of a measurable set E in ℝⁿ is the supremum of ∫<sub>E</sub> div φ over smooth compactly supported vector fields φ with \|φ\| ≤ 1.
 
-*True by definition.* MSC 49Q20 (Variational problems in a geometric measure-theoretic setting), 26B30. arXiv math.AP, math.MG. Level 3: graduate.
+*True by definition.* MSC 49Q20 (Variational problems in a geometric measure-theoretic setting), 26B30. arXiv math.AP, math.MG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The perimeter of a measurable set E in ℝⁿ is the supremum of ∫ over E of div φ, taken over smooth compactly supported vector fields φ with \|φ\| ≤ 1.
 
@@ -849,7 +849,7 @@
 
 **Remember:** The Brenier map from μ to ν is the unique gradient of a convex function pushing μ forward to ν.
 
-*True by definition.* MSC 49Q22 (Optimal transportation), 35J96. arXiv math.AP. Level 3: graduate.
+*True by definition.* MSC 49Q22 (Optimal transportation), 35J96. arXiv math.AP. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Brenier map from μ to ν is the unique gradient of a convex function that pushes μ forward to ν, that is, carries μ onto ν.
 
@@ -867,7 +867,7 @@
 
 **Remember:** Kantorovich potentials for cost \|x − y\|²/2 are optimal pairs (ψ, φ) maximizing ∫ψ dμ + ∫φ dν subject to ψ(x) + φ(y) ≤ \|x − y\|²/2.
 
-*True by definition.* MSC 49Q22 (Optimal transportation), 35J96. arXiv math.AP, math.OC. Level 3: graduate.
+*True by definition.* MSC 49Q22 (Optimal transportation), 35J96. arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Kantorovich’s dual problem for the cost \|x − y\|²/2 maximizes ∫ψ dμ + ∫φ dν over pairs of functions with ψ(x) + φ(y) ≤ \|x − y\|²/2. Its optimal pairs are called Kantorovich potentials, and they satisfy ψ(x) = inf over y of (\|x − y\|²/2 − φ(y)). So paraboloids touch the graph of ψ from above.
 
@@ -887,7 +887,7 @@
 
 **Remember:** The p-Wasserstein distance is the pth root of the least mean pth-power travel distance over couplings of the two laws; the qth moment is the mean qth-power distance from the origin.
 
-*Rules out counterexamples.* MSC 49Q22 (Optimal transportation). arXiv math.OC. Level 3: graduate.
+*Rules out counterexamples.* MSC 49Q22 (Optimal transportation). arXiv math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The p-Wasserstein distance between two probability measures is the pth root of the least mean pth power of travel distance over joint laws with those coordinate laws. The qth moment of a measure is the mean qth power of distance from the origin.
 
@@ -903,7 +903,7 @@
 
 **Remember:** On a complete separable metric space, the Wasserstein distance W₁(μ, ν) of finite-first-moment laws is the supremum of ∫f dμ − ∫f dν over functions f with Lipschitz constant ≤ 1.
 
-*True by definition.* MSC 49Q22 (Optimal transportation), 60B10. arXiv math.PR, math.FA. Level 3: graduate.
+*True by definition.* MSC 49Q22 (Optimal transportation), 60B10. arXiv math.PR, math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let μ and ν be laws with finite first moments on a complete separable metric space. The Wasserstein distance W₁(μ,ν) is the supremum of ∫f dμ − ∫f dν over functions f with Lipschitz constant at most one.
 
@@ -921,7 +921,7 @@
 
 **Remember:** The first Wasserstein distance is the least mean travel distance over couplings with those marginals, and the image law φ(μ) is the law of φ(X) when X has law μ.
 
-*True by definition.* MSC 49Q22 (Optimal transportation). arXiv math.OC. Level 3: graduate.
+*True by definition.* MSC 49Q22 (Optimal transportation). arXiv math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The first Wasserstein distance between two laws is the least mean travel distance over couplings, joint distributions whose two coordinates have the given laws. The image φ(μ) of a law μ under a map φ is the law of φ(X) when X has law μ.
 
@@ -937,7 +937,7 @@
 
 **Remember:** A cost c(x, y) = h(x − y) is strictly convex if h is strictly convex on ℝⁿ; a transport plan is a coupling of μ and ν averaging cost c(x, y), and a transport map sits on y = T(x).
 
-*Rules out counterexamples.* MSC 49Q22 (Optimal transportation). arXiv math.AP, math.OC. Level 3: graduate.
+*Rules out counterexamples.* MSC 49Q22 (Optimal transportation). arXiv math.AP, math.OC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A transport cost is strictly convex if c(x, y) = h(x − y) for a strictly convex function h on ℝⁿ. A transport plan from μ to ν is a joint law of pairs (x, y) with marginals μ and ν, and its cost is the mean of c(x, y). A transport map T is a plan that sits on a graph y = T(x).
 
@@ -955,7 +955,7 @@
 
 **Remember:** On a complete separable metric space, W₁(p, q) is the supremum of ∫f dp − ∫f dq over 1-Lipschitz functions f, meaning functions changing by at most the input distance.
 
-*True by definition.* MSC 49Q22 (Optimal transportation), 60B10. arXiv math.PR, math.FA. Level 3: graduate.
+*True by definition.* MSC 49Q22 (Optimal transportation), 60B10. arXiv math.PR, math.FA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** On a complete separable metric space, the Wasserstein distance W₁(p,q) is the supremum of ∫f dp − ∫f dq over 1-Lipschitz functions f. A function is 1-Lipschitz if its values change by at most the distance between its inputs.
 
@@ -975,7 +975,7 @@
 
 **Remember:** The Wasserstein distance W₁(μ, ν) between probability measures is the supremum of ∫f dμ − ∫f dν over functions f with Lipschitz constant ≤ 1.
 
-*True by definition.* MSC 49Q22 (Optimal transportation), 60B10. arXiv math.PR, math.MG. Level 3: graduate.
+*True by definition.* MSC 49Q22 (Optimal transportation), 60B10. arXiv math.PR, math.MG. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Wasserstein distance W₁(μ,ν) between two probability measures is the supremum of ∫f dμ − ∫f dν over functions f with Lipschitz constant at most one.
 
@@ -991,7 +991,7 @@
 
 **Remember:** On finite nonempty sets with real cost c, a potential a has cost transform b(y) = min<sub>x</sub> (c(x, y) − a(x)), and a pair (x, y) is tight when a(x) + b(y) = c(x, y).
 
-*True by definition. Confidence: medium.* MSC 49Q22 (Optimal transportation), 49N15. arXiv math.OC. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 49Q22 (Optimal transportation), 49N15. arXiv math.OC. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Take finite nonempty source and target sets with real costs c(x,y), and a real function a on the source set, called a potential. Its cost transform is b(y) = minₓ(c(x,y) − a(x)), so a(x) + b(y) ≤ c(x,y) for every pair. A pair (x,y) is tight if equality holds.
 
@@ -1007,7 +1007,7 @@
 
 **Remember:** A set is c-cyclically monotone if cyclically shifting any finite list's destinations never lowers total cost, and a transport plan from μ to ν is a joint law with marginals μ and ν.
 
-*Makes the theorem clean to state or prove.* MSC 49Q22 (Optimal transportation). arXiv math.OC. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 49Q22 (Optimal transportation). arXiv math.OC. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A set of pairs is c-cyclically monotone if, for every finite list (x₁,y₁),…,(xₙ,yₙ) of its pairs, shifting the destinations cyclically never lowers the total cost. A transport plan from μ to ν is a probability measure on pairs with marginals μ and ν.
 
@@ -1026,7 +1026,7 @@
 
 **Remember:** A locally absolutely continuous path x solves the evolution variational inequality for F and λ if ½(d/dt)d(x(t),y)² + (λ/2)d(x(t),y)² ≤ F(y) − F(x(t)) for every y and almost every t &gt; 0.
 
-*True by definition.* MSC 49J45 (Methods involving semicontinuity and convergence; relaxation). arXiv math.AP, math.OC. Level 4: research.
+*True by definition.* MSC 49J45 (Methods involving semicontinuity and convergence; relaxation). arXiv math.AP, math.OC. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A locally absolutely continuous path x in a metric space solves the evolution variational inequality for F and λ if, for every point y and almost every t &gt; 0, ½·d/dt d(x(t),y)² + (λ/2)·d(x(t),y)² ≤ F(y) − F(x(t)). So every comparison point y bounds how fast the squared distance to y can grow, by the energy gap F(y) − F(x(t)).
 
@@ -1042,7 +1042,7 @@
 
 **Remember:** The radial cone of a convex set C at x ∈ C is the set of all vectors t(c − x) with c ∈ C and t ≥ 0.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 49J53 (Set-valued and variational analysis), 90C25, 90C46. arXiv math.OC. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 49J53 (Set-valued and variational analysis), 90C25, 90C46. arXiv math.OC. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The radial cone of a convex set C at a point x of C is the set of all t(c − x) with c in C and t ≥ 0. These are the directions in which a positive step from x stays in C. Unlike the tangent cone, the radial cone adds no limits of such directions.
 
@@ -1061,7 +1061,7 @@
 
 **Remember:** The lifted process of a decision process uses as its state the joint law of current state and total reward earned so far, updated one step per action.
 
-*Makes the theorem clean to state or prove.* MSC 49L20 (Dynamic programming in optimal control and differential games), 93E20. arXiv math.OC, cs.SY. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 49L20 (Dynamic programming in optimal control and differential games), 93E20. arXiv math.OC, cs.SY. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The lifted process of a decision process has as its state the joint distribution of the pair of current state and total reward earned so far. Each lifted action updates this distribution by one decision step. At the final time the lifted state is the joint law of final state and total reward.
 
@@ -1079,7 +1079,7 @@
 
 **Remember:** A continuous function on the closure of a bounded open set Ω is a constrained viscosity solution when it is a subsolution in Ω and a supersolution on the entire closure.
 
-*Makes the theorem clean to state or prove.* MSC 49L25 (Viscosity solutions to Hamilton-Jacobi equations in optimal control and differential games), 35F30, 49J15. arXiv math.OC, math.AP. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 49L25 (Viscosity solutions to Hamilton-Jacobi equations in optimal control and differential games), 35F30, 49J15. arXiv math.OC, math.AP. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** Let u be continuous on the closure of a bounded open set Ω. It is a constrained viscosity solution when it is a subsolution in Ω and a supersolution on the closure, boundary points included. No boundary values are prescribed: the supersolution test at boundary points replaces them.
 
@@ -1097,7 +1097,7 @@
 
 **Remember:** In a differential game, an Elliott–Kalton strategy maps opponent controls to yours using only history up to s; minimizer or maximizer response defines the lower or upper value.
 
-*Makes the theorem clean to state or prove.* MSC 49L25 (Viscosity solutions to Hamilton-Jacobi equations in optimal control and differential games), 49N70, 91A23. arXiv math.OC, math.AP. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 49L25 (Viscosity solutions to Hamilton-Jacobi equations in optimal control and differential games), 49N70, 91A23. arXiv math.OC, math.AP. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In a two-player zero-sum differential game, an Elliott–Kalton strategy is a nonanticipating map from the opponent's controls to one's own. The response up to time s depends only on the opponent's control up to time s. The lower value lets the minimizer answer with such a strategy, and the upper value lets the maximizer answer.
 
@@ -1115,7 +1115,7 @@
 
 **Remember:** The occupation measure of a rule in a decision process gives each state–action set its expected number of visits, while a randomized rule draws at the start which rule to follow.
 
-*True by definition.* MSC 49N25 (Impulsive optimal control problems), 93E20. arXiv math.OC, cs.SY. Level 4: research.
+*True by definition.* MSC 49N25 (Impulsive optimal control problems), 93E20. arXiv math.OC, cs.SY. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The occupation measure of a rule in a decision process gives, for each set of state–action pairs, the expected number of visits to that set. A randomized rule may draw at the start which rule to follow (our own).
 
@@ -1133,7 +1133,7 @@
 
 **Remember:** A k-varifold on an open set in ℝⁿ is a locally finite Radon measure V on point and unoriented k-plane pairs (x, S), stationary if ∫ div<sub>S</sub> X dV = 0 for smooth compactly supported X.
 
-*True by definition. Confidence: medium.* MSC 49Q15 (Geometric measure and integration theory, integral and normal currents in optimization), 58E12. arXiv math.DG, math.AP. Level 4: research.
+*True by definition. Confidence: medium.* MSC 49Q15 (Geometric measure and integration theory, integral and normal currents in optimization), 58E12. arXiv math.DG, math.AP. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A k-dimensional varifold on an open subset of ℝⁿ is a locally finite Radon measure V on pairs (x,S) of a point and an unoriented k-dimensional linear subspace. It is stationary if ∫ div<sub>S</sub> X(x) dV(x,S) = 0 for every smooth compactly supported vector field X. Here div<sub>S</sub> X is the trace of the derivative of X restricted to S.
 
@@ -1151,7 +1151,7 @@
 
 **Remember:** A martingale transport is a joint law with fixed time marginals where each conditional mean given the past equals the current value; an additive cost sums consecutive-pair costs.
 
-*Makes the theorem clean to state or prove.* MSC 49Q22 (Optimal transportation). arXiv math.OC. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 49Q22 (Optimal transportation). arXiv math.OC. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A martingale transport is a joint law of successive values with a prescribed law at each time. In it, the mean of the next value given the past equals the current value. An additive cost is a sum of costs of consecutive pairs.
 
@@ -1171,7 +1171,7 @@
 
 **Remember:** A martingale coupling of two laws on ℝ is a joint law with those marginals in which the mean of the destination given the source equals the source.
 
-*Rules out counterexamples.* MSC 49Q22 (Optimal transportation). arXiv math.OC. Level 4: research.
+*Rules out counterexamples.* MSC 49Q22 (Optimal transportation). arXiv math.OC. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A martingale coupling of two laws on the real line is a joint law of a source and a destination with those two laws. In it, the mean of the destination given the source equals the source.
 
@@ -1187,7 +1187,7 @@
 
 **Remember:** For a measure path of density ρ and velocity v, the momentum is m = ρv, making mass conservation the linear continuity equation ∂ₜρ + div m = 0 with kinetic energy density \|m\|²/ρ.
 
-*Makes the theorem clean to state or prove.* MSC 49Q22 (Optimal transportation). arXiv math.AP, math.OC. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 49Q22 (Optimal transportation). arXiv math.AP, math.OC. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The momentum of a path of measures with density ρ(t, x) and velocity field v(t, x) is m = ρv. In the variables (ρ, m), conservation of mass is the linear continuity equation ∂ₜρ + div m = 0, and the kinetic energy density is \|m\|²/ρ.
 
@@ -1205,7 +1205,7 @@
 
 **Remember:** A set G of finite-cost pairs is path bounded if, for each ordered pair of endpoints, the sums Σ<sub>i&lt;n</sub> (c(xᵢ, yᵢ) − c(xᵢ₊₁, yᵢ)) along paths in G between them are bounded above.
 
-*Makes the theorem clean to state or prove.* MSC 49Q22 (Optimal transportation), 26B25. arXiv math.OC. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 49Q22 (Optimal transportation), 26B25. arXiv math.OC. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** For a cost c valued in (−∞,∞\], let G be a set of finite-cost pairs, and give a path (x₀,y₀),…,(xₙ,yₙ) in G the sum of c(xᵢ,yᵢ) − c(xᵢ₊₁,yᵢ) over i &lt; n. G is path bounded if, for each ordered pair of endpoints, the sums of all paths between them have a finite upper bound (our own).
 
@@ -1223,7 +1223,7 @@
 
 **Remember:** The sliced unbalanced cost on ℝᵈ averages a 1D unbalanced cost of finite positive measures projected via x ↦ ⟨θ, x⟩ uniformly over unit θ, definite when zero only on equal measures.
 
-*True by definition.* MSC 49Q22 (Optimal transportation). arXiv cs.LG, math.OC. Level 4: research.
+*True by definition.* MSC 49Q22 (Optimal transportation). arXiv cs.LG, math.OC. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** An unbalanced transport cost compares two finite positive measures, which may have different total mass. It is definite if it is zero only between equal measures. The sliced unbalanced cost on ℝᵈ projects both measures to a line by x ↦ ⟨θ,x⟩, takes their one-dimensional unbalanced cost, and averages it uniformly over unit directions θ.
 
@@ -1241,7 +1241,7 @@
 
 **Remember:** Weak transport minimizes ∫C(x, π<sub>x</sub>) dμ(x) over couplings π of μ and ν via conditional laws π<sub>x</sub> given x; the quadratic barycentric cost is \|x − ∫y dπ<sub>x</sub>(y)\|².
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 49Q22 (Optimal transportation), 60B05, 52A41. arXiv math.PR, math.OC. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 49Q22 (Optimal transportation), 60B05, 52A41. arXiv math.PR, math.OC. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For laws μ and ν, weak transport minimizes ∫C(x,πₓ) dμ(x) over joint laws π with marginals μ and ν. Here πₓ is the conditional law of the destination given x, so the cost may depend on this whole law. The quadratic barycentric cost C(x,πₓ) = \|x − ∫y dπₓ(y)\|² charges only for the distance from x to the conditional mean.
 
@@ -1261,7 +1261,7 @@
 
 **Remember:** In the Euler–Lagrange complex, Lagrangians map to Euler–Lagrange source forms encoding field equations, and the next map, the Helmholtz operator, annihilates every Euler–Lagrange form.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 49S05 (Variational principles of physics), 58A20, 58E30. arXiv math.DG, math-ph. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 49S05 (Variational principles of physics), 58A20, 58E30. arXiv math.DG, math-ph. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A source form encodes a system of differential equations for fields, as the Euler–Lagrange form of a Lagrangian does. In the Euler–Lagrange complex, one map sends each Lagrangian to its Euler–Lagrange source form, and the next map, the Helmholtz operator, acts on source forms. The composite of these two maps is zero, so the Helmholtz operator annihilates every Euler–Lagrange form.
 

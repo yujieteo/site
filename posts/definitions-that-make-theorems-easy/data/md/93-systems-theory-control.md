@@ -2,7 +2,7 @@
 
 **Remember:** The dual of a linear system x′ = Ax + Bu, y = Cx uses Aᵀ for dynamics, Cᵀ for input, and Bᵀ for output.
 
-*True by definition.* MSC 93B05 (Controllability), 93B07. arXiv eess.SY, math.OC. Level 2: later undergraduate.
+*True by definition.* MSC 93B05 (Controllability), 93B07. arXiv eess.SY, math.OC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The dual of a continuous-time linear system x′ = Ax + Bu, y = Cx with constant real matrices transposes and swaps roles: it uses Aᵀ for dynamics, Cᵀ for input and Bᵀ for output.
 
@@ -18,7 +18,7 @@
 
 **Remember:** On a positive time interval, the observability Gramian W is the symmetric matrix making xᵀWx equal the integrated squared zero-input output norm from state x.
 
-*True by definition.* MSC 93B07 (Observability), 93C05. arXiv math.OC, eess.SY. Level 2: later undergraduate.
+*True by definition.* MSC 93B07 (Observability), 93C05. arXiv math.OC, eess.SY. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Fix a time interval of positive length. The observability Gramian W is the symmetric matrix for which xᵀWx is the integral of the squared output norm, when the system starts at x with zero input.
 
@@ -36,7 +36,7 @@
 
 **Remember:** Error coordinates replace the state-and-estimate pair (x, x̂) with the state and estimation error (x, e), where e = x − x̂.
 
-*True by definition.* MSC 93B52 (Feedback control), 93B53. arXiv eess.SY, cs.SY. Level 2: later undergraduate.
+*True by definition.* MSC 93B52 (Feedback control), 93B53. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The estimation error is e = x − x̂, the state x minus the observer's estimate x̂. Error coordinates describe the closed loop by x and e, instead of x and x̂.
 
@@ -54,7 +54,7 @@
 
 **Remember:** A scalar rational transfer function is proper when numerator degree ≤ denominator degree, and strictly proper when zero or numerator degree &lt; denominator degree.
 
-*Rules out counterexamples.* MSC 93B52 (Feedback control), 93C05. arXiv eess.SY, cs.SY. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 93B52 (Feedback control), 93C05. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A scalar rational transfer function is proper if its numerator has degree at most that of its denominator. It is strictly proper if it is zero or its numerator has smaller degree than its denominator. Equivalently, a strictly proper transfer function tends to zero at high frequency.
 
@@ -70,7 +70,7 @@
 
 **Remember:** For step size h &gt; 0, the bilinear transform maps each continuous rate s ≠ 2/h to the discrete multiplier z = (1 + hs/2)/(1 − hs/2).
 
-*Rules out counterexamples.* MSC 93C57 (Sampled-data control/observation systems), 93C80. arXiv eess.SY, cs.SY. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 93C57 (Sampled-data control/observation systems), 93C80. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For step size h &gt; 0, the bilinear transform sends a continuous rate s ≠ 2/h to the discrete multiplier z = (1 + hs/2)/(1 − hs/2).
 
@@ -86,7 +86,7 @@
 
 **Remember:** A discrete-time LTI system is minimum-phase if both it and its inverse are causal and bounded-input bounded-output stable.
 
-*Rules out counterexamples.* MSC 93C80 (Frequency-response methods in control theory), 93D25. arXiv eess.SY, cs.SY. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 93C80 (Frequency-response methods in control theory), 93D25. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A discrete-time linear time-invariant system is minimum-phase if both it and its inverse are causal, using only current and past inputs, and stable, mapping bounded inputs to bounded outputs.
 
@@ -102,7 +102,7 @@
 
 **Remember:** The information form of a nonsingular Gaussian replaces covariance and mean with the inverse-covariance precision matrix and precision-times-mean information vector.
 
-*True by definition.* MSC 93E11 (Filtering in stochastic control theory), 93E10. arXiv eess.SY, cs.SY. Level 2: later undergraduate.
+*True by definition.* MSC 93E11 (Filtering in stochastic control theory), 93E10. arXiv eess.SY, cs.SY. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The information form of a Gaussian with nonsingular covariance stores the precision matrix, the inverse covariance, and the information vector, the precision matrix times the mean. These are the coefficients of the quadratic and linear terms in the log density (our own).
 
@@ -118,7 +118,7 @@
 
 **Remember:** Point y is chain reachable from x if for all ε, T &gt; 0 a finite chain reaches y from x by following trajectories for at least T before each jump under ε.
 
-*True by definition.* MSC 93B03 (Attainable sets, reachability), 93B24. arXiv math.OC. Level 3: graduate.
+*True by definition.* MSC 93B03 (Attainable sets, reachability), 93B24. arXiv math.OC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In a metric state space, y is chain reachable from x if every ε,T &gt; 0 admit a finite chain from x to y. Each link follows an admissible trajectory for at least T, then jumps a distance less than ε.
 
@@ -136,7 +136,7 @@
 
 **Remember:** A constant-coefficient linear system is detectable if every zero-input trajectory with identically zero output tends to zero.
 
-*Rules out counterexamples.* MSC 93B07 (Observability), 93B53. arXiv eess.SY, cs.SY. Level 3: graduate.
+*Rules out counterexamples.* MSC 93B07 (Observability), 93B53. arXiv eess.SY, cs.SY. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A finite-dimensional continuous-time linear system with constant coefficients is detectable if every zero-input motion with identically zero output tends to zero. In words, whatever the output cannot see dies out by itself.
 
@@ -152,7 +152,7 @@
 
 **Remember:** A flat output is computed locally from state, input, and finite input derivatives, can vary freely, and determines state and input explicitly from finite derivatives.
 
-*True by definition.* MSC 93B18 (Linearizations), 93C10. arXiv eess.SY, math.OC. Level 3: graduate.
+*True by definition.* MSC 93B18 (Linearizations), 93C10. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A flat output is a signal computed locally from the state, the input and finitely many input derivatives. It can be chosen freely within its domain, and it and finitely many of its derivatives determine the state and input by explicit formulas.
 
@@ -170,7 +170,7 @@
 
 **Remember:** The Hankel map sends a finite input history from zero initial state to all subsequent zero-input outputs, and its rank counts independent future responses.
 
-*Makes the theorem clean to state or prove.* MSC 93B20 (Minimal systems representations), 93B15. arXiv eess.SY, cs.SY. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 93B20 (Minimal systems representations), 93B15. arXiv eess.SY, cs.SY. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Start a discrete-time linear system at zero and apply a finite input history. The Hankel map sends that history to all subsequent outputs when every subsequent input is zero. Its rank counts the independent future output sequences the past can produce.
 
@@ -188,7 +188,7 @@
 
 **Remember:** A realization of a transfer function is a state-space model matching its input-output map, and is minimal when inputs reach every state and outputs distinguish all initial states.
 
-*Rules out counterexamples.* MSC 93B20 (Minimal systems representations), 93D25. arXiv eess.SY, cs.SY. Level 3: graduate.
+*Rules out counterexamples.* MSC 93B20 (Minimal systems representations), 93D25. arXiv eess.SY, cs.SY. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A realization of a transfer function is a state-space model with that input-output behavior. It is minimal if its input can reach every state and its output can distinguish all starting states.
 
@@ -204,7 +204,7 @@
 
 **Remember:** The tangent cone of a closed set at x contains all limits of (y − x)/t over points y in the set and times t &gt; 0 tending to zero.
 
-*Rules out counterexamples.* MSC 93B27 (Geometric methods), 93C10. arXiv math.OC, eess.SY. Level 3: graduate.
+*Rules out counterexamples.* MSC 93B27 (Geometric methods), 93C10. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The tangent cone of a closed set at a point x holds the directions in which one can leave x and stay in the set to first order. Exactly, it contains the limits of (y − x)/t over points y of the set and times t &gt; 0 tending to zero.
 
@@ -220,7 +220,7 @@
 
 **Remember:** An input record is persistently exciting of order q when its overlapping length-q consecutive windows span all input sequences of length q.
 
-*Makes the theorem clean to state or prove.* MSC 93B30 (System identification), 93C55. arXiv eess.SY, math.OC. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 93B30 (System identification), 93C55. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An input record is persistently exciting of order q if its overlapping windows of q consecutive inputs span all input sequences of length q.
 
@@ -238,7 +238,7 @@
 
 **Remember:** A terminal set is invariant if from every point in it, some constraint-satisfying feedback move keeps the next state inside the set.
 
-*True by definition.* MSC 93B45 (Model predictive control), 93C55. arXiv eess.SY, math.OC. Level 3: graduate.
+*True by definition.* MSC 93B45 (Model predictive control), 93C55. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A predictive controller requires its finite plan to end in a terminal set. The set is invariant if, from each of its points, some feedback move that obeys the constraints keeps the state in the set.
 
@@ -258,7 +258,7 @@
 
 **Remember:** A tube adds a fixed error set to a planned path; the error set is invariant if errors starting inside it stay inside it next step under every allowed disturbance.
 
-*True by definition.* MSC 93B45 (Model predictive control), 93D09. arXiv math.OC, eess.SY. Level 3: graduate.
+*True by definition.* MSC 93B45 (Model predictive control), 93D09. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A tube around a planned trajectory adds a fixed error set to each planned state. The error set is invariant if the tracking policy keeps the next error in the set whenever the current error is in it, for every allowed disturbance.
 
@@ -276,7 +276,7 @@
 
 **Remember:** For symmetric Q and positive-definite R with G = BR⁻¹Bᵀ, a symmetric P solving AᵀP + PA − PGP + Q = 0 is stabilizing if every eigenvalue of A − GP has negative real part.
 
-*Rules out counterexamples.* MSC 93B52 (Feedback control), 93C05. arXiv math.OC, eess.SY. Level 3: graduate.
+*Rules out counterexamples.* MSC 93B52 (Feedback control), 93C05. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The algebraic Riccati equation asks for a symmetric matrix P with AᵀP + PA − PGP + Q = 0. Here G = BR⁻¹Bᵀ, Q and R are symmetric, and R is positive definite. A solution P is stabilizing if every eigenvalue of A − GP has negative real part.
 
@@ -292,7 +292,7 @@
 
 **Remember:** A weak solution of a homogeneous linear system is square-integrable and integrates to zero against any smooth interior test function once derivatives shift onto the test function.
 
-*True by definition.* MSC 93C05 (Linear systems in control theory). arXiv math.OC, eess.SY. Level 3: graduate.
+*True by definition.* MSC 93C05 (Linear systems in control theory). arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A weak solution of a homogeneous linear constant-coefficient differential system on an interval is a square-integrable signal that passes this test. Multiply the system by any smooth test function supported inside the interval, and move all derivatives onto the test function by integration by parts. Every resulting integral must vanish.
 
@@ -310,7 +310,7 @@
 
 **Remember:** A finite-step Lyapunov function V satisfies a‖x‖² ≤ V(x) ≤ b‖x‖², with every allowed x admitting an m-step block ending at V ≤ qV(x) for 0 &lt; q &lt; 1 and intermediate norms ≤ c‖x‖.
 
-*True by definition.* MSC 93D15 (Stabilization of systems by feedback), 93B45. arXiv math.OC, eess.SY. Level 3: graduate.
+*True by definition.* MSC 93D15 (Stabilization of systems by feedback), 93B45. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A finite-step Lyapunov function V need not decrease every step, only over blocks of m steps (our own). Fix a, b, c &gt; 0, an integer m ≥ 1 and 0 &lt; q &lt; 1, with a‖x‖² ≤ V(x) ≤ b‖x‖² at every allowed x. Each allowed x admits a feasible m-step block that ends with V at most qV(x) and keeps every intermediate norm at most c‖x‖.
 
@@ -328,7 +328,7 @@
 
 **Remember:** A common quadratic Lyapunov function for a switched linear system is one positive definite quadratic form whose derivative along every mode is negative away from zero.
 
-*True by definition.* MSC 93D23 (Exponential stability), 93C30. arXiv eess.SY, math.OC. Level 3: graduate.
+*True by definition.* MSC 93D23 (Exponential stability), 93C30. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A switched linear system follows, at each time, one of several linear equations called modes. A common quadratic Lyapunov function is one positive definite quadratic form whose derivative along every mode is negative away from zero.
 
@@ -344,7 +344,7 @@
 
 **Remember:** The joint spectral radius of a finite set of equal-sized square matrices is the limit of the kth roots of the largest operator norm over k-factor products.
 
-*Rules out counterexamples.* MSC 93D23 (Exponential stability), 93C30. arXiv eess.SY, math.OC. Level 3: graduate.
+*Rules out counterexamples.* MSC 93D23 (Exponential stability), 93C30. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The joint spectral radius of a finite nonempty set of square matrices of one size is the worst long-run growth per step of their products (our own). Exactly, it is the limit of the kth roots of the largest operator norm among products of k factors.
 
@@ -360,7 +360,7 @@
 
 **Remember:** A system is input-to-state stable if \|x(t)\| ≤ β(\|x₀\|,t) + γ(‖u‖∞) for continuous β, γ increasing strictly from 0 in norm and β decreasing to 0 in t.
 
-*Rules out counterexamples.* MSC 93D25 (Input-output approaches in control theory), 93D20, 93A13. arXiv math.OC, eess.SY. Level 3: graduate.
+*Rules out counterexamples.* MSC 93D25 (Input-output approaches in control theory), 93D20, 93A13. arXiv math.OC, eess.SY. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A system is input-to-state stable if a decaying term in the initial state plus a gain of the input size bounds its state. In symbols, \|x(t)\| ≤ β(\|x₀\|,t) + γ(‖u‖∞) for every initial state x₀, essentially bounded input u and time t ≥ 0. Here β and γ are continuous, γ and each β(·,t) increase strictly from zero, and each β(r,t) decreases to zero as t grows.
 
@@ -378,7 +378,7 @@
 
 **Remember:** A discrete-time system is scattering passive if a nonnegative stored energy increases each step by at most squared input norm minus squared output norm.
 
-*True by definition.* MSC 93D25 (Input-output approaches in control theory), 93B52. arXiv eess.SY, math.OC. Level 3: graduate.
+*True by definition.* MSC 93D25 (Input-output approaches in control theory), 93B52. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A discrete-time system is scattering passive if it has a nonnegative stored energy that obeys one bound. At each step, the stored energy increases by at most the squared input norm minus the squared output norm.
 
@@ -396,7 +396,7 @@
 
 **Remember:** The gain of a system is the least constant c such that ‖output‖ ≤ c‖input‖ on every finite time interval starting from rest.
 
-*Rules out counterexamples.* MSC 93D25 (Input-output approaches in control theory), 93B52. arXiv eess.SY, math.OC. Level 3: graduate.
+*Rules out counterexamples.* MSC 93D25 (Input-output approaches in control theory), 93B52. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The gain of a system is the least constant c with ‖output‖ ≤ c‖input‖ on every finite time interval, starting from rest. Connected inputs and outputs use compatible signal norms.
 
@@ -414,7 +414,7 @@
 
 **Remember:** A storage function is nonnegative and grows by at most net supplied energy; available storage is the supremum of net energy extractable over all continuations.
 
-*True by definition.* MSC 93D30 (Lyapunov and storage functions), 93D25. arXiv eess.SY, math.OC. Level 3: graduate.
+*True by definition.* MSC 93D30 (Lyapunov and storage functions), 93D25. arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A storage function assigns nonnegative energy to each time and state, and its increase along any trajectory is at most the net energy supplied. Available storage at a given time and state is the supremum of the net energy extracted, over all continuations. An immediate stop counts as a continuation that extracts zero.
 
@@ -432,7 +432,7 @@
 
 **Remember:** The innovation is the observation minus the integrated drift predicted from observations up to each time.
 
-*Makes the theorem clean to state or prove.* MSC 93E11 (Filtering in stochastic control theory). arXiv eess.SY, math.OC. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 93E11 (Filtering in stochastic control theory). arXiv eess.SY, math.OC. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The innovation is the part of the observations that the current estimate did not predict: V(t) = Y(t) − ∫₀ᵗ(H(s)X̂(s) + h(s)) ds. Here Y starts at zero, its drift is H(t)X(t) + h(t), and X̂(t) is the conditional mean of X(t) given the observations through t.
 
@@ -450,7 +450,7 @@
 
 **Remember:** The occupation measure of a rule counts its expected visits to each set of state-action pairs before reaching a target.
 
-*True by definition.* MSC 93E20 (Optimal stochastic control). arXiv math.OC, cs.SY. Level 3: graduate.
+*True by definition.* MSC 93E20 (Optimal stochastic control). arXiv math.OC, cs.SY. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** In a Markov decision process, where the next state is random given the current state and action, run a rule until it reaches a target. Its occupation measure counts the expected visits to each set of state and action pairs before stopping.
 
@@ -468,7 +468,7 @@
 
 **Remember:** The modified controllability Gramian integrates F(t)F(t)ᵀ from 0 to ∞ for F(t) = (exp(tA) − J)B when exp(tA) → J exponentially.
 
-*Rules out counterexamples.* MSC 93B11 (System structure simplification), 93C05. arXiv eess.SY, math.OC. Level 4: research.
+*Rules out counterexamples.* MSC 93B11 (System structure simplification), 93C05. arXiv eess.SY, math.OC. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Take a linear system x′ = Ax + Bu for which exp(tA) tends exponentially to a matrix J as t grows. Its modified controllability Gramian is P = ∫₀∞ F(t)F(t)ᵀ dt, where F(t) = (exp(tA) − J)B removes the steady part JB.
 
@@ -486,7 +486,7 @@
 
 **Remember:** A strong chain control set is a maximal set of full controlled trajectories in it whose points join by ≥ T pieces jumping &lt; ε(z) for all T &gt; 0 and continuous ε &gt; 0.
 
-*Makes the theorem clean to state or prove.* MSC 93B24 (Topological methods), 93C10. arXiv math.OC, math.DS. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 93B24 (Topological methods), 93C10. arXiv math.OC, math.DS. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A strong chain control set is a maximal set E such that every point of E lies on a full controlled trajectory inside E. E must also have chains that join any two of its points, for every T &gt; 0 and every positive continuous function ε. A chain consists of trajectory pieces lasting at least T each, and a piece ending at z jumps less than ε(z) to the next piece.
 
@@ -504,7 +504,7 @@
 
 **Remember:** A hybrid Filippov solution is an absolutely continuous curve in the reset-glued space whose velocity almost everywhere lies in the glued field's Filippov set.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 93C30 (Control/observation systems governed by functional relations other than differential equations (such as hybrid and switching systems)), 34A36. arXiv math.DS, math.OC. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 93C30 (Control/observation systems governed by functional relations other than differential equations (such as hybrid and switching systems)), 34A36. arXiv math.DS, math.OC. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Glue each point of a switching surface to its reset image, so that a reset becomes an ordinary crossing in one space. A hybrid Filippov solution is an absolutely continuous curve there whose velocity almost everywhere lies in the Filippov set of the glued field. That set intersects, over all radii and all deletions of measure-zero sets, the closed convex hulls of nearby velocities.
 
@@ -522,7 +522,7 @@
 
 **Remember:** The inner safe set is where b₀, …, b<sub>N</sub> ≥ 0, defining each bᵢ₊₁ as αᵢ(bᵢ) plus bᵢ's least input rate of change for increasing αᵢ vanishing at 0.
 
-*Rules out counterexamples.* MSC 93D15 (Stabilization of systems by feedback), 93C10. arXiv eess.SY, math.OC. Level 4: research.
+*Rules out counterexamples.* MSC 93D15 (Stabilization of systems by feedback), 93C10. arXiv eess.SY, math.OC. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The inner safe set is built from a smooth safety test b₀ and increasing functions αᵢ that vanish at zero. Define bᵢ₊₁(x) as αᵢ(bᵢ(x)) plus the least rate of change of bᵢ at x over all allowed inputs. The inner safe set is the set of states where b₀, …, b<sub>N</sub> are all nonnegative, for a fixed depth N.
 
@@ -540,7 +540,7 @@
 
 **Remember:** A map A is stable in a seminorm p, which may vanish on nonzero vectors, when p(Aᵏx) ≤ cρᵏp(x) for all x and k ≥ 0 with fixed c &gt; 0 and ρ ∈ (0,1).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 93D23 (Exponential stability), 93D30. arXiv cs.LG, math.OC. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 93D23 (Exponential stability), 93D30. arXiv cs.LG, math.OC. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A seminorm p on a finite-dimensional complex space is like a norm but may vanish on nonzero vectors, and those vectors form its kernel. The map A is stable in p if p(Aᵏx) ≤ cρᵏp(x) for every x and every integer k ≥ 0, with fixed c &gt; 0 and ρ ∈ (0,1).
 
@@ -558,7 +558,7 @@
 
 **Remember:** Shifted energy is half the squared distance to a steady state, and a maximally monotone damping operator keeps difference inner products ≥ 0 with no proper monotone extension.
 
-*True by definition.* MSC 93D30 (Lyapunov and storage functions), 93D25. arXiv math.OC, eess.SY. Level 4: research.
+*True by definition.* MSC 93D30 (Lyapunov and storage functions), 93D25. arXiv math.OC, eess.SY. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Shifted energy is half the squared distance of the state from a fixed steady state. A damping operator is monotone if the inner product of any state difference with the matching damping difference is nonnegative. It is maximally monotone if its graph has no proper monotone extension.
 
@@ -576,7 +576,7 @@
 
 **Remember:** An eigenvalue cycle is a group of nonzero eigenvalues whose ratios are roots of unity, and its period is the least n ≥ 1 making all their nth powers equal.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 93E11 (Filtering in stochastic control theory), 93E15, 93B60. arXiv math.OC, cs.SY. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 93E11 (Filtering in stochastic control theory), 93E15, 93B60. arXiv math.OC, cs.SY. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An eigenvalue cycle is a group of nonzero eigenvalues whose ratios are roots of unity, so their powers coincide again and again. Its period is the least n ≥ 1 for which all its eigenvalues have the same nth power (our own).
 
@@ -594,7 +594,7 @@
 
 **Remember:** A state-action measure has reachable support if it vanishes at every nonterminal state that no rule can visit with positive probability before stopping.
 
-*Rules out counterexamples. Confidence: medium.* MSC 93E20 (Optimal stochastic control). arXiv math.OC, cs.SY. Level 4: research.
+*Rules out counterexamples. Confidence: medium.* MSC 93E20 (Optimal stochastic control). arXiv math.OC, cs.SY. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Take a decision process with finitely many states and actions that starts from a fixed initial distribution and stops on reaching a target. A nonterminal state is reachable if some rule visits it with positive probability before stopping. A measure on nonterminal state and action pairs has reachable support if it vanishes at every unreachable state.
 

@@ -2,7 +2,7 @@
 
 **Remember:** Harmonic means locally the real part of something holomorphic.
 
-*True by definition.* MSC 31A05 (Harmonic, subharmonic, superharmonic functions in two dimensions), 30C35. arXiv math.CV. Level 2: later undergraduate.
+*True by definition.* MSC 31A05 (Harmonic, subharmonic, superharmonic functions in two dimensions), 30C35. arXiv math.CV. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Here a real function on a plane open set is harmonic if, near each point, it is the real part of a holomorphic function. This agrees with the usual definition by a vanishing Laplacian.
 
@@ -18,7 +18,7 @@
 
 **Remember:** A harmonic conjugate of real harmonic u on a planar domain is a real v making u + iv holomorphic, or a potential for (−∂u/∂y, ∂u/∂x).
 
-*Rules out counterexamples.* MSC 31A05 (Harmonic, subharmonic, superharmonic functions in two dimensions). arXiv math.CV. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 31A05 (Harmonic, subharmonic, superharmonic functions in two dimensions). arXiv math.CV. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A harmonic conjugate of a real harmonic function u on a planar domain is a real function v with u + iv holomorphic. Equivalently, v is a potential for the rotated gradient (−∂u/∂y, ∂u/∂x), a field whose curl is Δu = 0 (our own).
 
@@ -34,7 +34,7 @@
 
 **Remember:** The Poisson kernel for z in the disc and ζ on the circle is the real part of (ζ + z)/(ζ − z), equal to (1 − \|z\|²)/\|ζ − z\|².
 
-*True by definition.* MSC 31A10 (Integral representations, integral operators, integral equations methods in two dimensions), 30E20. arXiv math.CV, math.AP. Level 2: later undergraduate.
+*True by definition.* MSC 31A10 (Integral representations, integral operators, integral equations methods in two dimensions), 30E20. arXiv math.CV, math.AP. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For z in the disc and ζ on the circle, the Poisson kernel is the real part of (ζ + z)/(ζ − z), which is holomorphic in z. It equals (1 − \|z\|²)/\|ζ − z\|².
 
@@ -50,7 +50,7 @@
 
 **Remember:** A continuous function on a domain is subharmonic when each value is at most its average over every centered sphere whose closed ball lies inside.
 
-*True by definition.* MSC 31B05 (Harmonic, subharmonic, superharmonic functions in higher dimensions). arXiv math.AP. Level 2: later undergraduate.
+*True by definition.* MSC 31B05 (Harmonic, subharmonic, superharmonic functions in higher dimensions). arXiv math.AP. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A continuous function on a domain is subharmonic if its value at each point is at most its average over every sphere centred there. Only spheres whose closed balls lie in the domain count.
 
@@ -66,7 +66,7 @@
 
 **Remember:** A continuous real function on an open set is harmonic if each value equals its average over every centered sphere whose closed ball lies inside.
 
-*True by definition.* MSC 31B05 (Harmonic, subharmonic, superharmonic functions in higher dimensions), 31A05. arXiv math.AP, math.CV. Level 2: later undergraduate.
+*True by definition.* MSC 31B05 (Harmonic, subharmonic, superharmonic functions in higher dimensions), 31A05. arXiv math.AP, math.CV. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** Here a continuous real function on an open set is harmonic if it equals its own sphere averages. That is, its value at each point is its average over every sphere centered there whose closed ball lies in the set.
 
@@ -82,7 +82,7 @@
 
 **Remember:** A subharmonic function φ into ℝ ∪ {−∞} is upper semicontinuous and obeys φ ≤ h inside any domain ball when φ ≤ h on its sphere for continuous interior-harmonic h.
 
-*Makes the theorem clean to state or prove.* MSC 31A05 (Harmonic, subharmonic, superharmonic functions in two dimensions), 30H10. arXiv math.CV, math.CA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 31A05 (Harmonic, subharmonic, superharmonic functions in two dimensions), 30H10. arXiv math.CV, math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A subharmonic function φ on a domain takes values in ℝ ∪ {−∞} and is upper semicontinuous. Upper semicontinuous means that the upper limit of φ(w) as w tends to z is at most φ(z). For every closed ball in the domain and every continuous h on it that is harmonic inside, φ ≤ h on the boundary implies φ ≤ h inside.
 
@@ -100,7 +100,7 @@
 
 **Remember:** The harmonic replacement of continuous subharmonic u on a closed subdisk of the unit disk is continuous on it, harmonic inside, and equals u on its circle.
 
-*True by definition.* MSC 31A05 (Harmonic, subharmonic, superharmonic functions in two dimensions). arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 31A05 (Harmonic, subharmonic, superharmonic functions in two dimensions). arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let u be a continuous subharmonic function on the unit disk, and take a closed disk inside it. The harmonic replacement of u on that disk is the continuous function on the closed disk that equals u on the circle and is harmonic inside.
 
@@ -116,7 +116,7 @@
 
 **Remember:** The upper regularization v⋆ of v sets v⋆(z) to the limit as r → 0 of the supremum of v on the radius-r disk around z.
 
-*True by definition.* MSC 31A05 (Harmonic, subharmonic, superharmonic functions in two dimensions). arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 31A05 (Harmonic, subharmonic, superharmonic functions in two dimensions). arXiv math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The upper regularization v⋆ of a function v replaces each value of v by its upper limit nearby. So v⋆(z) is the limit, as r shrinks to 0, of the supremum of v on the disk of radius r about z.
 
@@ -132,7 +132,7 @@
 
 **Remember:** The Poisson integral of a finite positive circle measure μ is the disk harmonic function ∫ (1 − \|z\|²)/\|ζ − z\|² dμ(ζ).
 
-*Makes the theorem clean to state or prove.* MSC 31A10 (Integral representations, integral operators, integral equations methods in two dimensions), 30E20. arXiv math.CV. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 31A10 (Integral representations, integral operators, integral equations methods in two dimensions), 30E20. arXiv math.CV. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Poisson integral of a finite positive measure μ on the unit circle is the harmonic function ∫ (1 − \|z\|²)/\|ζ − z\|² dμ(ζ) on the disk.
 
@@ -148,7 +148,7 @@
 
 **Remember:** A condenser's capacity on a bounded domain between two disjoint smooth curves is inf ∫\|∇u\|² dA over interior-smooth boundary-continuous functions taking 0 and 1.
 
-*True by definition.* MSC 31A15 (Potentials and capacity, harmonic measure, extremal length and related notions in two dimensions). arXiv math.CV. Level 3: graduate.
+*True by definition.* MSC 31A15 (Potentials and capacity, harmonic measure, extremal length and related notions in two dimensions). arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A condenser is a bounded plane domain whose boundary consists of two disjoint smooth closed curves. Its capacity is the infimum of the Dirichlet energy ∫\|∇u\|² dA over test functions u. A test function is smooth inside, extends continuously to the closure, and equals 0 on one boundary curve and 1 on the other.
 
@@ -164,7 +164,7 @@
 
 **Remember:** Harmonic measure at an interior point x is the boundary measure whose integral of continuous boundary data gives their harmonic extension at x.
 
-*True by definition.* MSC 31A15 (Potentials and capacity, harmonic measure, extremal length and related notions in two dimensions). arXiv math.CV. Level 3: graduate.
+*True by definition.* MSC 31A15 (Potentials and capacity, harmonic measure, extremal length and related notions in two dimensions). arXiv math.CV. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Harmonic measure at an interior point x is the boundary measure that averages continuous boundary data to the value at x of their harmonic extension.
 
@@ -182,7 +182,7 @@
 
 **Remember:** Harmonic measure from p on a Jordan domain averages boundary data to their harmonic extension at p, pushing forward uniform circle measure by a conformal map 0 ↦ p.
 
-*True by definition. Confidence: medium.* MSC 31A15 (Potentials and capacity, harmonic measure, extremal length and related notions in two dimensions). arXiv math.DS. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 31A15 (Potentials and capacity, harmonic measure, extremal length and related notions in two dimensions). arXiv math.DS. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Harmonic measure from p on a Jordan domain is the boundary probability measure whose integral of continuous data gives their harmonic extension at p. Equivalently, it is the image of uniform circle measure under a conformal map from the disk sending 0 to p.
 
@@ -200,7 +200,7 @@
 
 **Remember:** The conformal radius at a of a proper simply connected planar domain is \|g′(0)\| for a conformal bijection g from the unit disk with g(0) = a.
 
-*True by definition.* MSC 31A15 (Potentials and capacity, harmonic measure, extremal length and related notions in two dimensions). arXiv math.CV. Level 3: graduate.
+*True by definition.* MSC 31A15 (Potentials and capacity, harmonic measure, extremal length and related notions in two dimensions). arXiv math.CV. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Let g be a conformal bijection from the unit disk onto a simply connected planar domain other than the plane, with g(0) = a. The conformal radius of the domain at a is \|g′(0)\|.
 
@@ -218,7 +218,7 @@
 
 **Remember:** Extremal length of a planar curve family Γ is sup L(ρ)²/∫ρ² dA over Borel weights ρ ≥ 0 of finite positive area, where L(ρ) is the infimum of ∫\_γ ρ ds over Γ.
 
-*True by definition.* MSC 31A15 (Potentials and capacity, harmonic measure, extremal length and related notions in two dimensions), 30C75. arXiv math.CV. Level 3: graduate.
+*True by definition.* MSC 31A15 (Potentials and capacity, harmonic measure, extremal length and related notions in two dimensions), 30C75. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The extremal length of a family Γ of curves in the plane is the supremum of squared ρ-length divided by ρ-area, over all weights ρ. A weight is a Borel function ρ ≥ 0 whose ρ-area A(ρ) = ∫ρ² dA is finite and positive. The ρ-length L(ρ) is the infimum of ∫\_γ ρ ds over the curves γ in Γ.
 
@@ -238,7 +238,7 @@
 
 **Remember:** At r &gt; 0, the circular average of D's Green function G with pole 0, positive harmonic on D∖{0}, \~−log\|z\| at 0, and 0 outside, averages G(re<sup>iθ</sup>) over 0 ≤ θ &lt; 2π.
 
-*Makes the theorem clean to state or prove.* MSC 31A15 (Potentials and capacity, harmonic measure, extremal length and related notions in two dimensions). arXiv math.CV. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 31A15 (Potentials and capacity, harmonic measure, extremal length and related notions in two dimensions). arXiv math.CV. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let G be the Green function with pole 0 of a bounded planar domain D containing 0, set to zero outside D. Inside D it is positive and harmonic away from 0, where it grows like −log\|z\|. The circular average of G at radius r &gt; 0 is the average of G(reⁱᶿ) over 0 ≤ θ &lt; 2π.
 
@@ -256,7 +256,7 @@
 
 **Remember:** For compact K with connected complement and zero-extended Green function g, g(z) = log\|z\| − log cap(K) + o(1) gives logarithmic capacity, and Green distance Γ is sup\_ℂ \|g₁ − g₂\|.
 
-*True by definition.* MSC 31A15 (Potentials and capacity, harmonic measure, extremal length and related notions in two dimensions). arXiv math.CV. Level 3: graduate.
+*True by definition.* MSC 31A15 (Potentials and capacity, harmonic measure, extremal length and related notions in two dimensions). arXiv math.CV. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Take a compact planar set K with connected complement, whose Green function g with pole at infinity extends continuously by zero on K. Its logarithmic capacity is read from the constant at infinity: g(z) = log\|z\| − log cap(K) + o(1) as z → ∞. The Green distance Γ between two such sets is the supremum over the plane of the absolute difference of their extended Green functions.
 
@@ -272,7 +272,7 @@
 
 **Remember:** For compact K with connected complement and zero-extended Green function g \~ log\|z\| − log cap(K) at ∞, the Green sublevel set K\_ε for ε &gt; 0 is {z : g(z) ≤ ε}.
 
-*True by definition.* MSC 31A15 (Potentials and capacity, harmonic measure, extremal length and related notions in two dimensions). arXiv math.CV. Level 3: graduate.
+*True by definition.* MSC 31A15 (Potentials and capacity, harmonic measure, extremal length and related notions in two dimensions). arXiv math.CV. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Take a compact planar set K with connected complement, whose Green function g with pole at infinity extends continuously by zero on K. Its logarithmic capacity is read from the constant at infinity: g(z) = log\|z\| − log cap(K) + o(1) as z → ∞. For ε &gt; 0, the Green sublevel set Kε consists of all z with g(z) ≤ ε.
 
@@ -290,7 +290,7 @@
 
 **Remember:** Harmonic measure of a domain at an interior point x is the distribution of the first exit point of Brownian motion started at x.
 
-*True by definition.* MSC 31A15 (Potentials and capacity, harmonic measure, extremal length and related notions in two dimensions). arXiv math.PR, math.CV. Level 3: graduate.
+*True by definition.* MSC 31A15 (Potentials and capacity, harmonic measure, extremal length and related notions in two dimensions). arXiv math.PR, math.CV. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Harmonic measure of a domain at an interior point x is the distribution of the point where Brownian motion started at x first leaves the domain.
 
@@ -308,7 +308,7 @@
 
 **Remember:** On a bounded smooth planar domain, harmonic measure at x is the boundary probability measure integrating continuous data to the Laplace solution at x.
 
-*True by definition.* MSC 31A15 (Potentials and capacity, harmonic measure, extremal length and related notions in two dimensions). arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 31A15 (Potentials and capacity, harmonic measure, extremal length and related notions in two dimensions). arXiv math.CA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** On a bounded smooth planar domain, solve Laplace's equation with continuous boundary data. Harmonic measure at x is the boundary probability measure whose integral of the data gives that solution at x.
 
@@ -324,7 +324,7 @@
 
 **Remember:** The transfinite diameter of compact nonempty K ⊂ ℂ is the limit as n → ∞ of the maximum geometric mean pairwise distance among n points of K.
 
-*True by definition. Confidence: medium.* MSC 31A15 (Potentials and capacity, harmonic measure, extremal length and related notions in two dimensions), 30C85. arXiv math.CV. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 31A15 (Potentials and capacity, harmonic measure, extremal length and related notions in two dimensions), 30C85. arXiv math.CV. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For compact nonempty K in the plane, let dₙ(K) be the largest geometric mean of the pairwise distances of n points of K. The transfinite diameter of K is the limit of dₙ(K) as n grows.
 
@@ -342,7 +342,7 @@
 
 **Remember:** A function φ is subharmonic if it is upper semicontinuous, not identically −∞, and φ ≤ h on a domain ball's boundary implies φ ≤ h inside for continuous interior-harmonic h.
 
-*True by definition. Confidence: medium.* MSC 31B05 (Harmonic, subharmonic, superharmonic functions in higher dimensions), 35B50. arXiv math.AP, math.CV. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 31B05 (Harmonic, subharmonic, superharmonic functions in higher dimensions), 35B50. arXiv math.AP, math.CV. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A function φ is subharmonic if it is upper semicontinuous, not identically −∞, and obeys harmonic comparison on each closed ball in the domain. That is, φ ≤ h on the boundary implies φ ≤ h inside, for every continuous h harmonic inside.
 
@@ -358,7 +358,7 @@
 
 **Remember:** A function φ is subharmonic if it is upper semicontinuous and φ ≤ h on the boundary of any closed ball in the domain implies φ ≤ h inside for continuous interior-harmonic h.
 
-*True by definition.* MSC 31B05 (Harmonic, subharmonic, superharmonic functions in higher dimensions), 35B50. arXiv math.AP, math.CV. Level 3: graduate.
+*True by definition.* MSC 31B05 (Harmonic, subharmonic, superharmonic functions in higher dimensions), 35B50. arXiv math.AP, math.CV. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A function φ is subharmonic if it is upper semicontinuous and obeys harmonic comparison on each closed ball in the domain. That is, φ ≤ h on the boundary implies φ ≤ h inside, for every continuous h harmonic inside.
 
@@ -374,7 +374,7 @@
 
 **Remember:** A continuous real function on an open domain is harmonic if each point value equals its volume average over every centered closed ball inside.
 
-*True by definition.* MSC 31B05 (Harmonic, subharmonic, superharmonic functions in higher dimensions), 35J05. arXiv math.AP, math.CA. Level 3: graduate.
+*True by definition.* MSC 31B05 (Harmonic, subharmonic, superharmonic functions in higher dimensions), 35J05. arXiv math.AP, math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Here a continuous real function is harmonic if, on every closed ball in its open domain, the volume average equals the value at the center.
 
@@ -392,7 +392,7 @@
 
 **Remember:** A continuous real function on an open domain is harmonic when every point value equals its volume average over each centered closed ball inside.
 
-*True by definition.* MSC 31B05 (Harmonic, subharmonic, superharmonic functions in higher dimensions), 35J05. arXiv math.AP, math.CA. Level 3: graduate.
+*True by definition.* MSC 31B05 (Harmonic, subharmonic, superharmonic functions in higher dimensions), 35J05. arXiv math.AP, math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Here a continuous real function is harmonic if, on every closed ball in its open domain, the volume average equals the value at the center.
 
@@ -408,7 +408,7 @@
 
 **Remember:** In dimension n ≥ 3, the Kelvin transform u\*(x) = \|x\|²⁻ⁿ u(x/\|x\|²) weights u composed with sphere inversion by \|x\|²⁻ⁿ for x ≠ 0.
 
-*Rules out counterexamples.* MSC 31B05 (Harmonic, subharmonic, superharmonic functions in higher dimensions). arXiv math.AP. Level 3: graduate.
+*Rules out counterexamples.* MSC 31B05 (Harmonic, subharmonic, superharmonic functions in higher dimensions). arXiv math.AP. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** In dimension n ≥ 3, the Kelvin transform u\* of a function u composes u with sphere inversion x ↦ x/\|x\|² and multiplies by the weight \|x\|²⁻ⁿ. So u\*(x) = \|x\|²⁻ⁿ u(x/\|x\|²) for x ≠ 0.
 
@@ -424,7 +424,7 @@
 
 **Remember:** In ℝⁿ for n ≥ 3, the harmonic pole at a is \|x − a\|²⁻ⁿ, and a function has smaller growth than the pole at a when its ratio to \|x − a\|²⁻ⁿ tends to 0 as x → a.
 
-*Rules out counterexamples.* MSC 31B05 (Harmonic, subharmonic, superharmonic functions in higher dimensions). arXiv math.CA. Level 3: graduate.
+*Rules out counterexamples.* MSC 31B05 (Harmonic, subharmonic, superharmonic functions in higher dimensions). arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** In ℝⁿ with n ≥ 3, the harmonic pole at a point a is \|x − a\|²⁻ⁿ. A function has smaller growth than the pole at a if its ratio to the pole tends to zero as x tends to a.
 
@@ -440,7 +440,7 @@
 
 **Remember:** A continuous real function on an open domain is harmonic when each point value equals its volume average over every centered closed ball in the domain.
 
-*True by definition.* MSC 31B05 (Harmonic, subharmonic, superharmonic functions in higher dimensions), 35B50. arXiv math.AP. Level 3: graduate.
+*True by definition.* MSC 31B05 (Harmonic, subharmonic, superharmonic functions in higher dimensions), 35B50. arXiv math.AP. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Here a continuous real function is harmonic if, on every closed ball in its open domain, the volume average equals the value at the center.
 
@@ -456,7 +456,7 @@
 
 **Remember:** A locally integrable function u is weakly harmonic if ∫ u Δφ = 0 for every smooth compactly supported test function φ.
 
-*True by definition.* MSC 31B05 (Harmonic, subharmonic, superharmonic functions in higher dimensions). arXiv math.AP. Level 3: graduate.
+*True by definition.* MSC 31B05 (Harmonic, subharmonic, superharmonic functions in higher dimensions). arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A locally integrable function u is weakly harmonic if ∫ u Δφ = 0 for every smooth compactly supported φ. So all derivatives sit on the test function, never on u.
 
@@ -472,7 +472,7 @@
 
 **Remember:** Harmonic measure from x in a ball is the first-exit law of Brownian motion started at x, continuous motion with independent mean-zero Gaussian increments of covariance tI.
 
-*True by definition.* MSC 31B10 (Integral representations, integral operators, integral equations methods in higher dimensions), 60J45. arXiv math.PR, math.AP. Level 3: graduate.
+*True by definition.* MSC 31B10 (Integral representations, integral operators, integral equations methods in higher dimensions), 60J45. arXiv math.PR, math.AP. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Harmonic measure from a point x of a ball is the law of the first point where Brownian motion started at x leaves the ball. Brownian motion is continuous random motion with independent mean-zero Gaussian increments of covariance tI.
 
@@ -488,7 +488,7 @@
 
 **Remember:** The Green kernel of 1 − Δ on ℝⁿ integrates the positive Gaussian heat kernel H<sub>t</sub>(x,y) over time with weight e⁻ᵗ: G(x,y) = ∫₀<sup>∞</sup> e⁻ᵗ H<sub>t</sub>(x,y) dt.
 
-*True by definition.* MSC 31B10 (Integral representations, integral operators, integral equations methods in higher dimensions). arXiv math.AP. Level 3: graduate.
+*True by definition.* MSC 31B10 (Integral representations, integral operators, integral equations methods in higher dimensions). arXiv math.AP. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Green kernel of 1 − Δ on ℝⁿ is the heat kernel summed over all times with weight e⁻ᵗ: G(x,y) = ∫₀<sup>∞</sup> e⁻ᵗ Hₜ(x,y) dt. The heat kernel Hₜ(x,y) is the positive Gaussian density of heat at x at time t from a unit source at y.
 
@@ -506,7 +506,7 @@
 
 **Remember:** On a bounded smooth domain, the Dirichlet Green kernel G(x,y) is the integral kernel of (−Δ)⁻¹ with u = 0 on the boundary, solving −Δu = f via ∫G(x,y)f(y) dy.
 
-*True by definition.* MSC 31B10 (Integral representations, integral operators, integral equations methods in higher dimensions). arXiv math.AP. Level 3: graduate.
+*True by definition.* MSC 31B10 (Integral representations, integral operators, integral equations methods in higher dimensions). arXiv math.AP. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** On a bounded smooth domain, the Dirichlet Green kernel G(x,y) is the integral kernel of the inverse of −Δ with zero boundary values. So u(x) = ∫G(x,y)f(y) dy solves −Δu = f with u = 0 on the boundary.
 
@@ -524,7 +524,7 @@
 
 **Remember:** For 1 &lt; p &lt; ∞, the relative p-capacity of compact K ⊂ Ω in bounded open Ω is inf ∫\_Ω \|∇u\|ᵖ over compactly supported Lipschitz functions u on Ω with u ≥ 1 near K.
 
-*True by definition.* MSC 31B15 (Potentials and capacities, extremal length and related notions in higher dimensions), 46E35. arXiv math.AP. Level 3: graduate.
+*True by definition.* MSC 31B15 (Potentials and capacities, extremal length and related notions in higher dimensions), 46E35. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The relative p-capacity of a compact set K in a bounded open set Ω, for 1 &lt; p &lt; ∞, is the infimum of the energies ∫\_Ω \|∇u\|ᵖ of test functions for K. A test function is a compactly supported Lipschitz function on Ω with u ≥ 1 near K.
 
@@ -542,7 +542,7 @@
 
 **Remember:** The relative p-capacity of a compact set in bounded open Ω is inf ∫\_Ω \|∇u\|ᵖ over smooth compactly supported cutoffs u on Ω equaling 1 near the set.
 
-*True by definition.* MSC 31B15 (Potentials and capacities, extremal length and related notions in higher dimensions), 46E35. arXiv math.AP. Level 3: graduate.
+*True by definition.* MSC 31B15 (Potentials and capacities, extremal length and related notions in higher dimensions), 46E35. arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The relative p-capacity of a compact set in a bounded open set Ω is the infimum of the energies ∫\_Ω \|∇u\|ᵖ of smooth cutoffs for the set. A cutoff is a smooth function with compact support in Ω that equals 1 near the set.
 
@@ -560,7 +560,7 @@
 
 **Remember:** A probability measure λ on compact K ⊂ ℝ³ has energy averaging 1/\|x − y\| over two independent λ-draws, and Newtonian capacity is 1 over the least energy, or 0 if infinite.
 
-*True by definition.* MSC 31B15 (Potentials and capacities, extremal length and related notions in higher dimensions). arXiv math.AP. Level 3: graduate.
+*True by definition.* MSC 31B15 (Potentials and capacities, extremal length and related notions in higher dimensions). arXiv math.AP. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The energy of a probability measure λ on a compact set in ℝ³ is the average of 1/\|x − y\| over two independent points drawn from λ. Newtonian capacity is 1 over the least energy of such measures, and 0 when every energy is infinite.
 
@@ -576,7 +576,7 @@
 
 **Remember:** The Riesz potential of order α multiplies the Fourier transform, defined with exp(−ix · ξ), by the frequency weight \|ξ\|⁻ᵅ.
 
-*True by definition.* MSC 31B15 (Potentials and capacities, extremal length and related notions in higher dimensions), 44A35. arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 31B15 (Potentials and capacities, extremal length and related notions in higher dimensions), 44A35. arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Riesz potential of order α multiplies the Fourier transform by the weight \|ξ\|⁻ᵅ, with the Fourier convention exp(−ix · ξ).
 
@@ -592,7 +592,7 @@
 
 **Remember:** For compact K ⊂ ℝⁿ with n ≥ 3, variational Newtonian capacity is inf ∫\|∇u\|² over compactly supported Lipschitz functions u with u ≥ 1 near K.
 
-*True by definition.* MSC 31B15 (Potentials and capacities, extremal length and related notions in higher dimensions). arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 31B15 (Potentials and capacities, extremal length and related notions in higher dimensions). arXiv math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For compact K ⊂ ℝⁿ with n ≥ 3, Newtonian capacity in the variational normalization is the infimum of the energies ∫\|∇u\|² of test functions for K. A test function is a compactly supported Lipschitz function with u ≥ 1 near K.
 
@@ -608,7 +608,7 @@
 
 **Remember:** A compact set in a ball has zero relative capacity when smooth cutoffs that are 1 near it and 0 near the sphere have arbitrarily small ∫\|∇φ\|².
 
-*True by definition. Confidence: medium.* MSC 31B15 (Potentials and capacities, extremal length and related notions in higher dimensions), 35D30. arXiv math.AP. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 31B15 (Potentials and capacities, extremal length and related notions in higher dimensions), 35D30. arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A compact set in a ball has zero relative capacity if cutoffs can hide it at arbitrarily small cost. A cutoff φ is smooth, equals 1 near the set and 0 near the sphere, and its cost is ∫\|∇φ\|².
 
@@ -624,7 +624,7 @@
 
 **Remember:** On a bounded smooth domain, a Dirichlet Green function with pole y vanishes on the boundary and satisfies ∫G·(−Δφ) = φ(y) for compactly supported smooth φ.
 
-*Rules out counterexamples.* MSC 31B20 (Boundary value and inverse problems for harmonic functions in higher dimensions). arXiv math.AP. Level 3: graduate.
+*Rules out counterexamples.* MSC 31B20 (Boundary value and inverse problems for harmonic functions in higher dimensions). arXiv math.AP. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A Dirichlet Green function with pole y on a bounded smooth domain is a function G with zero boundary values and a unit point source at y. The source condition is ∫G·(−Δφ) = φ(y) for every smooth φ with compact support in the domain.
 
@@ -640,7 +640,7 @@
 
 **Remember:** The Dirichlet energy of u on Ω is ½∫\_Ω \|∇u\|² for square-integrable ∇u, and a minimizer has least energy for given boundary values.
 
-*True by definition.* MSC 31B20 (Boundary value and inverse problems for harmonic functions in higher dimensions). arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 31B20 (Boundary value and inverse problems for harmonic functions in higher dimensions). arXiv math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Dirichlet energy of a function u on a domain Ω, with square-integrable first derivatives, is ½∫\_Ω \|∇u\|². A minimizer for given boundary data has those boundary values and the least energy among all such functions (our own).
 
@@ -656,7 +656,7 @@
 
 **Remember:** The Perron solution is the supremum of subharmonic v with limsup v ≤ φ on ∂Ω, and a boundary point is regular when it tends to φ there for all continuous φ.
 
-*Makes the theorem clean to state or prove.* MSC 31B20 (Boundary value and inverse problems for harmonic functions in higher dimensions), 31B15. arXiv math.AP, math.CA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 31B20 (Boundary value and inverse problems for harmonic functions in higher dimensions), 31B15. arXiv math.AP, math.CA. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Perron solution for continuous boundary data φ on a bounded domain is the supremum of all subharmonic v below φ at the boundary. Here below means limsup<sub>x→y</sub> v(x) ≤ φ(y) at every boundary point y. A boundary point is regular if the Perron solution tends to φ there for every continuous φ (our own).
 
@@ -675,7 +675,7 @@
 
 **Remember:** A barrier at a boundary point y is a positive superharmonic function on the domain near y tending to 0 at y and bounded away from 0 outside each neighborhood of y.
 
-*True by definition.* MSC 31B25 (Boundary behavior of harmonic functions in higher dimensions). arXiv math.AP. Level 3: graduate.
+*True by definition.* MSC 31B25 (Boundary behavior of harmonic functions in higher dimensions). arXiv math.AP. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A barrier at a boundary point y is a positive superharmonic function on the domain near y, one whose value at each center is at least its sphere averages. It tends to 0 at y and stays bounded away from 0 outside each neighborhood of y.
 
@@ -693,7 +693,7 @@
 
 **Remember:** A function u into \[−∞, ∞) is plurisubharmonic if it is upper semicontinuous and u∘φ is subharmonic or identically −∞ on every holomorphic disk φ from the unit disk.
 
-*True by definition.* MSC 31C10 (Pluriharmonic and plurisubharmonic functions). arXiv math.CV. Level 3: graduate.
+*True by definition.* MSC 31C10 (Pluriharmonic and plurisubharmonic functions). arXiv math.CV. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A holomorphic disk in a domain is a holomorphic map φ from the unit disk into the domain. An upper semicontinuous function u with values in \[−∞, ∞) is plurisubharmonic if u∘φ is subharmonic or identically −∞ for every holomorphic disk φ.
 
@@ -709,7 +709,7 @@
 
 **Remember:** An upper semicontinuous function into ℝ ∪ {−∞} is plurisubharmonic if its center value is at most the circle average on every closed complex-line disk in the domain.
 
-*True by definition.* MSC 31C10 (Pluriharmonic and plurisubharmonic functions). arXiv math.CV. Level 3: graduate.
+*True by definition.* MSC 31C10 (Pluriharmonic and plurisubharmonic functions). arXiv math.CV. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A function u with values in ℝ ∪ {−∞} is plurisubharmonic on a complex domain if it is upper semicontinuous and passes every line-disk test. The test asks that, on each closed disk in a complex line inside the domain, the center value is at most the circle average.
 
@@ -725,7 +725,7 @@
 
 **Remember:** A harmonic weight h is a finite positive function with ∑ᵧ P(x,y)h(y) = h(x), and its h-transform reweights each transition P(x,y) to P(x,y)h(y)/h(x).
 
-*True by definition.* MSC 31C20 (Discrete potential theory). arXiv math.PR. Level 3: graduate.
+*True by definition.* MSC 31C20 (Discrete potential theory). arXiv math.PR. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A harmonic weight h for a Markov chain with transitions P is a finite positive function equal to its own one-step average: ∑ᵧ P(x,y)h(y) = h(x). The h-transform reweights each step by the ratio of weights: P(x,y)h(y)/h(x).
 
@@ -741,7 +741,7 @@
 
 **Remember:** A symmetric Dirichlet form on real L² is a densely defined, closed, nonnegative symmetric bilinear form ℰ where clipping u to \[0,1\] stays in the domain without increasing ℰ(u,u).
 
-*Makes the theorem clean to state or prove.* MSC 31C25 (Dirichlet forms), 60J46, 47D07. arXiv math.AP, math.PR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 31C25 (Dirichlet forms), 60J46, 47D07. arXiv math.AP, math.PR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** On real L², a symmetric Dirichlet form is a densely defined, closed, nonnegative symmetric bilinear form ℰ with the clipping property. The property says that clipping the values of a domain element u to \[0,1\] gives a domain element v with energy ℰ(v,v) ≤ ℰ(u,u). Closed means that the domain is complete for the norm whose square is ℰ(u,u) + ‖u‖².
 
@@ -760,7 +760,7 @@
 
 **Remember:** For an irreducible transient Markov chain, the Martin kernel K(x,y) = G(x,y)/G(o,y) divides expected visits to y from x by those from a fixed base state o.
 
-*True by definition.* MSC 31C35 (Martin boundary theory). arXiv math.PR. Level 3: graduate.
+*True by definition.* MSC 31C35 (Martin boundary theory). arXiv math.PR. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For an irreducible transient Markov chain, let G(x,y) be the expected number of visits to y from x, counting time zero. The Martin kernel K(x,y) = G(x,y)/G(o,y) compares visits from x with visits from a fixed base state o.
 
@@ -776,7 +776,7 @@
 
 **Remember:** For 0 &lt; α ≤ 2 and n ≥ 3, Riesz energy is ∬\|x − y\|<sup>(α−n)</sup> dμ(x) dμ(y), and a sweep onto a closed set is the energy-nearest positive charge supported there.
 
-*True by definition.* MSC 31B15 (Potentials and capacities, extremal length and related notions in higher dimensions). arXiv math.CA. Level 4: research.
+*True by definition.* MSC 31B15 (Potentials and capacities, extremal length and related notions in higher dimensions). arXiv math.CA. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For 0 &lt; α ≤ 2 in dimension n ≥ 3, the Riesz energy of a charge μ, a signed measure, is ∬\|x − y\|<sup>(α−n)</sup> dμ(x) dμ(y). It is the square of an inner product norm on finite-energy charges, and the energy distance is the norm of a difference. The sweep of a positive finite-energy charge onto a closed set is the nearest positive finite-energy charge supported there.
 
@@ -794,7 +794,7 @@
 
 **Remember:** For 0 &lt; α ≤ 2 and α &lt; n, the sweep of positive finite-energy μ onto compact K is the positive finite-energy measure on K matching its α-Riesz potential outside zero capacity.
 
-*True by definition.* MSC 31B15 (Potentials and capacities, extremal length and related notions in higher dimensions). arXiv math.CA. Level 4: research.
+*True by definition.* MSC 31B15 (Potentials and capacities, extremal length and related notions in higher dimensions). arXiv math.CA. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Take 0 &lt; α ≤ 2 with α &lt; n, and let μ be a positive finite-energy measure on ℝⁿ. Its sweep onto a compact set K is the positive finite-energy measure on K whose α-Riesz potential equals that of μ nearly everywhere on K. Nearly everywhere means outside a zero-capacity set, one that carries no nonzero positive finite-energy measure.
 
@@ -812,7 +812,7 @@
 
 **Remember:** On a compact Hermitian manifold, a set is locally m-polar if each point has a connected neighborhood where it lies in the −∞ set of an m-subharmonic function not identically −∞.
 
-*True by definition.* MSC 31C15 (Potentials and capacities on other spaces). arXiv math.CV, math.AP. Level 4: research.
+*True by definition.* MSC 31C15 (Potentials and capacities on other spaces). arXiv math.CV, math.AP. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** On a compact Hermitian manifold of dimension n, fix 1 ≤ m ≤ n. A set is locally m-polar if each point has a connected neighborhood where the set lies in the −∞ set of an m-subharmonic function. The function must not be identically −∞, and we omit the definition of m-subharmonic functions, a class that contains the plurisubharmonic functions.
 
@@ -830,7 +830,7 @@
 
 **Remember:** The dual energy of probability measure μ on a compact Kähler manifold is J(μ) = sup\_φ (E(φ) − ∫φ dμ) over smooth ω + ddᶜφ ≥ 0, where E(φ) = ∑ ∫φ (ω+ddᶜφ)ʲ ∧ ωⁿ⁻ʲ / ((n+1)∫ωⁿ).
 
-*True by definition.* MSC 31C15 (Potentials and capacities on other spaces). arXiv math.CV. Level 4: research.
+*True by definition.* MSC 31C15 (Potentials and capacities on other spaces). arXiv math.CV. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let μ be a probability measure on a compact Kähler manifold of complex dimension n with Kähler form ω. Its dual energy is J(μ) = sup\_φ (E(φ) − ∫φ dμ), over smooth functions φ with ωᵩ = ω + ddᶜφ ≥ 0. Here E(φ) = ∑<sub>j=0</sub>ⁿ ∫φ ωᵩʲ ∧ ωⁿ⁻ʲ / ((n+1)V) with V = ∫ωⁿ (our own).
 
@@ -848,7 +848,7 @@
 
 **Remember:** A densely defined closed nonnegative form q on real L² is irreducible if Tₜ preserves vanishing outside B only when B or Bᶜ is null, and Beurling–Deny requires q(\|u\|) ≤ q(u).
 
-*Rules out counterexamples. Confidence: medium.* MSC 31C25 (Dirichlet forms), 47A07, 47D07. arXiv math.FA, math.SP. Level 4: research.
+*Rules out counterexamples. Confidence: medium.* MSC 31C25 (Dirichlet forms), 47A07, 47D07. arXiv math.FA, math.SP. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let q be a densely defined, closed, nonnegative symmetric form on real L², with semigroup Tₜ. It is irreducible if every Tₜ preserves the space of functions vanishing outside a set B only when B or its complement is null. The first Beurling–Deny criterion asks that \|u\| is in the domain with q(\|u\|) ≤ q(u) for every domain element u.
 
@@ -866,7 +866,7 @@
 
 **Remember:** The lower essential limit of u at x is the limit over shrinking balls about x of the essential infimum, the greatest lower bound holding off a null set.
 
-*True by definition.* MSC 31C45 (Other generalizations (nonlinear potential theory, etc.)), 35B65. arXiv math.AP. Level 4: research.
+*True by definition.* MSC 31C45 (Other generalizations (nonlinear potential theory, etc.)), 35B65. arXiv math.AP. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The essential infimum of u on a set is the largest lower bound that holds off a null set. The lower essential limit of u at x is the limit of the essential infimum of u on shrinking balls about x. It picks a point value for a function known only almost everywhere.
 
@@ -884,7 +884,7 @@
 
 **Remember:** For the fractional p-Laplacian, x₀ is regular if the upper Perron solution tends to g(x₀) for every bounded exterior datum continuous at x₀, using capped distance min(1, \|x − x₀\|).
 
-*True by definition.* MSC 31C45 (Other generalizations (nonlinear potential theory, etc.)), 35R11. arXiv math.AP. Level 4: research.
+*True by definition.* MSC 31C45 (Other generalizations (nonlinear potential theory, etc.)), 35R11. arXiv math.AP. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Consider the fractional p-Laplacian with 0 &lt; s &lt; 1 and 1 &lt; p &lt; ∞ on a bounded domain. A boundary point x₀ is regular if the upper Perron solution tends to g(x₀) at x₀ for every bounded exterior datum g continuous at x₀. The capped distance is d(x) = min(1, \|x − x₀\|).
 
@@ -902,7 +902,7 @@
 
 **Remember:** The Wiener test at a asks ∫₀¹ (cᵣ/rⁿ⁻ˢᵖ)<sup>(1/(p−1))</sup> dr/r = ∞, where cᵣ minimizes ∬\|u(x)−u(y)\|ᵖ/\|x−y\|ⁿ⁺ˢᵖ dx dy for smooth u ≥ 1 near B̄(a,r) ∖ Ω supported in B(a,2r).
 
-*True by definition.* MSC 31C45 (Other generalizations (nonlinear potential theory, etc.)), 35R11. arXiv math.AP. Level 4: research.
+*True by definition.* MSC 31C45 (Other generalizations (nonlinear potential theory, etc.)), 35R11. arXiv math.AP. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The Wiener test at a boundary point a asks that the capacities of the complement near a add up to infinity: ∫₀¹ (cᵣ/rⁿ⁻ˢᵖ)<sup>(1/(p−1))</sup> dr/r = ∞. Here cᵣ is the least energy ∬ \|u(x)−u(y)\|ᵖ/\|x−y\|ⁿ⁺ˢᵖ dx dy of a smooth cutoff supported in B(a,2r) with u ≥ 1 near B̄(a,r) ∖ Ω.
 

@@ -4,13 +4,14 @@
 // so the page itself stays small. "Copy as notes" fetches the Markdown of only the subjects it needs.
 // The order is the index order: subject, then level, then the finer code, then the title. Every filter keeps it.
 
-type Entry = [subject: number, title: string, remember: string, kind: number, level: number, msc: string, arxiv: string, sources: number];
+type Entry = [subject: number, title: string, remember: string, kind: number, level: number, msc: string, arxiv: string, sources: number, mechanism?: number];
 
 interface Data {
   subjects: [id: string, title: string][];
   msc: Record<string, string>;
   arxiv: Record<string, string>;
   levels: Record<string, string>;
+  mechanisms?: [id: string, name: string, slogan: string][];
   entries: Entry[];
 }
 
@@ -48,6 +49,7 @@ const RULES = `
 .defs-kind[data-active=false] .defs-dot { opacity: 0.3; }
 .defs-count { margin: 8px 0 4px; font-size: var(--small); color: var(--ink); }
 .defs-order { margin: 0 0 16px; font-size: var(--small); color: var(--muted); }
+.defs-mech-note { margin: -8px 0 16px; font-size: var(--small); color: var(--ink); }
 .defs-list { list-style: none; padding: 0; margin: 0; }
 .defs-list > li { border-bottom: 1px solid var(--line); content-visibility: auto; contain-intrinsic-size: auto 72px; }
 .defs-list > li.defs-subject { border-bottom: 0; padding: 28px 0 6px; font-weight: 550; contain-intrinsic-size: auto 56px; }
@@ -165,6 +167,16 @@ async function wire(figure: HTMLElement): Promise<void> {
   source.setAttribute("aria-label", "Source");
   source.append(option("", "All sources"));
   for (const s of SOURCES) source.append(option(s.key, s.label));
+  const mechanisms = data.mechanisms ?? [];
+  const mech = make("select");
+  mech.setAttribute("aria-label", "Unifying mechanism");
+  mech.append(option("", "All unifying mechanisms"));
+  const mechCount = tally(data.entries.map((e) => (e[8] === undefined ? "" : mechanisms[e[8]]?.[0] ?? "")).filter((id) => id !== ""));
+  for (const [id, name] of mechanisms) {
+    const n = mechCount.get(id) ?? 0;
+    if (n === 0) continue;
+    mech.append(option(id, `${name} (${n})`));
+  }
   const kinds = KINDS.map((k, i) => {
     const button = make("button", "button defs-kind");
     button.type = "button";
@@ -177,10 +189,12 @@ async function wire(figure: HTMLElement): Promise<void> {
   const copy = make("button", "button", "Copy as notes");
   copy.type = "button";
   copy.title = "Copy the entries that match, in page order, as Markdown notes";
-  tools.append(search, msc, arxiv, level, source, ...kinds, random, copy);
+  tools.append(search, ...(mechanisms.length > 0 ? [mech] : []), msc, arxiv, level, source, ...kinds, random, copy);
   const shown = make("p", "defs-count");
   shown.setAttribute("aria-live", "polite");
   const order = make("p", "defs-order", "Sorted by MSC subject, then level, then the finer MSC code, then title. Every filter keeps this order.");
+  const mechNote = make("p", "defs-mech-note");
+  mechNote.hidden = true;
   const notes = make("textarea", "defs-notes");
   notes.hidden = true;
   notes.readOnly = true;
@@ -210,15 +224,16 @@ async function wire(figure: HTMLElement): Promise<void> {
     details.append(summary, make("div", "defs-body"));
     item.append(details);
     list.append(item);
-    const words = clean(`${entry[1]} ${entry[2]} ${entry[5]} ${entry[6]} ${data.subjects[subject]?.[1] ?? ""}`);
+    const mechName = entry[8] === undefined ? "" : mechanisms[entry[8]]?.[1] ?? "";
+    const words = clean(`${entry[1]} ${entry[2]} ${entry[5]} ${entry[6]} ${data.subjects[subject]?.[1] ?? ""} ${mechName}`);
     rows.push({ entry, item, details, place, words, loaded: false });
   }
-  box.replaceChildren(tools, shown, order, notes, list);
+  box.replaceChildren(tools, shown, order, mechNote, notes, list);
 
   // The filters, read from and written to the address.
   const params = new URLSearchParams(location.search);
   search.value = params.get("q") ?? "";
-  for (const [select, key] of [[msc, "msc"], [arxiv, "arxiv"], [level, "level"], [source, "src"]] as const) {
+  for (const [select, key] of [[mech, "mech"], [msc, "msc"], [arxiv, "arxiv"], [level, "level"], [source, "src"]] as const) {
     const value = params.get(key) ?? "";
     if ([...select.options].some((o) => o.value === value)) select.value = value;
   }
@@ -239,11 +254,12 @@ async function wire(figure: HTMLElement): Promise<void> {
   function apply(): void {
     const words = clean(search.value).split(" ").filter((w) => w !== "");
     const bit = SOURCES.find((s) => s.key === source.value)?.bit ?? 0;
+    const mechIdx = mech.value === "" ? -1 : mechanisms.findIndex(([id]) => id === mech.value);
     const open = new Set<number>();
     let n = 0;
     for (const row of rows) {
       const e = row.entry;
-      const show = !off.has(e[3]) && (level.value === "" || String(e[4]) === level.value) && (bit === 0 || (e[7] & bit) !== 0)
+      const show = !off.has(e[3]) && (mechIdx < 0 || e[8] === mechIdx) && (level.value === "" || String(e[4]) === level.value) && (bit === 0 || (e[7] & bit) !== 0)
         && (msc.value === "" || mscCodes(e).includes(msc.value)) && (arxiv.value === "" || e[6].split(" ").includes(arxiv.value))
         && words.every((w) => row.words.includes(w));
       row.item.hidden = !show;
@@ -254,10 +270,18 @@ async function wire(figure: HTMLElement): Promise<void> {
     }
     heads.forEach((head, i) => (head.hidden = !open.has(i)));
     shown.textContent = n === rows.length ? `All ${count(n, "entry", "entries")}.` : `${count(n, "entry", "entries")} of ${rows.length.toLocaleString("en-US")} match, in ${count(open.size, "subject", "subjects")}.`;
+    const activeMech = mechIdx >= 0 ? mechanisms[mechIdx] : undefined;
+    if (activeMech) {
+      mechNote.replaceChildren(make("strong", "", `${activeMech[1]}: `), document.createTextNode(activeMech[2]));
+      mechNote.hidden = false;
+    } else {
+      mechNote.hidden = true;
+    }
     copy.disabled = n === 0;
     random.disabled = n === 0;
     const next = new URLSearchParams();
     if (search.value.trim() !== "") next.set("q", search.value.trim());
+    if (mech.value !== "") next.set("mech", mech.value);
     if (msc.value !== "") next.set("msc", msc.value);
     if (arxiv.value !== "") next.set("arxiv", arxiv.value);
     if (level.value !== "") next.set("level", level.value);
@@ -272,7 +296,7 @@ async function wire(figure: HTMLElement): Promise<void> {
     clearTimeout(typing);
     typing = setTimeout(apply, 120);
   });
-  for (const select of [msc, arxiv, level, source]) select.addEventListener("change", apply);
+  for (const select of [mech, msc, arxiv, level, source]) select.addEventListener("change", apply);
   kinds.forEach((button, i) =>
     button.addEventListener("click", () => {
       if (off.has(i)) off.delete(i);
@@ -358,7 +382,7 @@ async function wire(figure: HTMLElement): Promise<void> {
   function describe(): string {
     const parts: string[] = [];
     if (search.value.trim() !== "") parts.push(`search "${search.value.trim()}"`);
-    for (const select of [msc, arxiv, level, source]) if (select.value !== "") parts.push((select.selectedOptions[0]?.textContent ?? "").replace(/\s*\(\d+\)$/, "").trim());
+    for (const select of [mech, msc, arxiv, level, source]) if (select.value !== "") parts.push((select.selectedOptions[0]?.textContent ?? "").replace(/\s*\(\d+\)$/, "").trim());
     if (off.size > 0) parts.push(`kinds: ${KINDS.filter((_, i) => !off.has(i)).map((k) => k.title).join(", ")}`);
     return parts.length === 0 ? "all entries" : parts.join("; ");
   }

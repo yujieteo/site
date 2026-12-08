@@ -2,7 +2,7 @@
 
 **Remember:** The interior of a set is its largest open subset: open, inside the set, and containing every open subset.
 
-*True by definition.* MSC 54A05 (Topological spaces and generalizations (closure spaces, etc.)). arXiv math.GN. Level 1: early undergraduate.
+*True by definition.* MSC 54A05 (Topological spaces and generalizations (closure spaces, etc.)). arXiv math.GN. Level 1: early undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The interior of a set is its largest open subset: it is open, it lies in the set, and it contains every open subset of the set.
 
@@ -18,7 +18,7 @@
 
 **Remember:** The subspace topology on a subset S has as its open sets all intersections U ∩ S where U is open in the larger space.
 
-*True by definition.* MSC 54B05 (Subspaces in general topology). arXiv math.GN. Level 1: early undergraduate.
+*True by definition.* MSC 54B05 (Subspaces in general topology). arXiv math.GN. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The subspace topology on a subset S has as its open sets exactly the intersections U ∩ S, where U is open in the larger space.
 
@@ -34,7 +34,7 @@
 
 **Remember:** A map is continuous exactly when the preimage of every closed set is closed, matching the distance definition in metric spaces.
 
-*True by definition.* MSC 54C05 (Continuous maps), 54E35. arXiv math.GN. Level 1: early undergraduate.
+*True by definition.* MSC 54C05 (Continuous maps), 54E35. arXiv math.GN. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A map is continuous exactly when the preimage of every closed set is closed; in metric spaces this agrees with the distance definition.
 
@@ -50,7 +50,7 @@
 
 **Remember:** A map is continuous when every open set has an open preimage, where a set is open in S if it equals S ∩ U for some open U in the whole space.
 
-*True by definition.* MSC 54C05 (Continuous maps). arXiv math.GN. Level 1: early undergraduate.
+*True by definition.* MSC 54C05 (Continuous maps). arXiv math.GN. Level 1: early undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A map is continuous if the preimage of every open set is open. On a subset S, open means S intersected with an open set of the whole space.
 
@@ -66,7 +66,7 @@
 
 **Remember:** A map is continuous when it pulls every open set back to an open set.
 
-*True by definition.* MSC 54C05 (Continuous maps). arXiv math.GN. Level 1: early undergraduate.
+*True by definition.* MSC 54C05 (Continuous maps). arXiv math.GN. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A map is continuous if it pulls each open set back to an open set.
 
@@ -82,7 +82,7 @@
 
 **Remember:** A space is compact when any family of closed sets whose finite selections all intersect has a common point.
 
-*True by definition.* MSC 54D30 (Compactness). arXiv math.GN. Level 1: early undergraduate.
+*True by definition.* MSC 54D30 (Compactness). arXiv math.GN. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A space is compact if every family of closed sets in which each finite selection has a common point has a common point overall. Taking complements turns this into the open-cover test.
 
@@ -98,7 +98,7 @@
 
 **Remember:** A space is compact when every open cover of it has a finite subcover.
 
-*True by definition.* MSC 54D30 (Compactness). arXiv math.GN. Level 1: early undergraduate.
+*True by definition.* MSC 54D30 (Compactness). arXiv math.GN. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A space is compact if every open cover of it has a finite subcover.
 
@@ -114,7 +114,7 @@
 
 **Remember:** The sum metric on pairs of points adds the coordinate distances d(x, x′) + d(y, y′).
 
-*True by definition. Confidence: medium.* MSC 54E35 (Metric spaces, metrizability), 54E40. arXiv math.GN. Level 1: early undergraduate.
+*True by definition. Confidence: medium.* MSC 54E35 (Metric spaces, metrizability), 54E40. arXiv math.GN. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The sum metric on pairs of points adds the two coordinate distances: the distance from (x, y) to (x′, y′) is d(x, x′) + d(y, y′).
 
@@ -130,7 +130,7 @@
 
 **Remember:** The radius-r neighborhood of a nonempty set A consists of points whose infimum distance to points of A is less than r.
 
-*True by definition.* MSC 54E35 (Metric spaces, metrizability). arXiv math.GN. Level 1: early undergraduate.
+*True by definition.* MSC 54E35 (Metric spaces, metrizability). arXiv math.GN. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The distance from a point to a nonempty set A is the infimum of its distances to the points of A. The radius-r neighborhood of A consists of the points whose distance to A is less than r.
 
@@ -146,7 +146,7 @@
 
 **Remember:** The distance from a point to a nonempty set is the infimum of its distances to points in the set.
 
-*True by definition.* MSC 54E35 (Metric spaces, metrizability). arXiv math.GN. Level 1: early undergraduate.
+*True by definition.* MSC 54E35 (Metric spaces, metrizability). arXiv math.GN. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The distance from a point to a nonempty set is the infimum of its distances to the points of the set; no nearest point is needed.
 
@@ -162,7 +162,7 @@
 
 **Remember:** A metric assigns a nonnegative symmetric distance satisfying the triangle inequality that is zero only for equal points.
 
-*Rules out counterexamples.* MSC 54E35 (Metric spaces, metrizability), 54D10, 54A20. arXiv math.GN. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 54E35 (Metric spaces, metrizability), 54D10, 54A20. arXiv math.GN. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A metric gives every pair of points a nonnegative, symmetric distance that obeys the triangle inequality and is zero exactly for equal points.
 
@@ -182,7 +182,7 @@
 
 **Remember:** The maximum metric on a finite product of metric spaces equals the largest of the coordinate distances.
 
-*True by definition. Confidence: medium.* MSC 54E35 (Metric spaces, metrizability). arXiv math.GN. Level 1: early undergraduate.
+*True by definition. Confidence: medium.* MSC 54E35 (Metric spaces, metrizability). arXiv math.GN. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** On a finite product of metric spaces, the maximum metric takes the largest of the coordinate distances.
 
@@ -198,7 +198,7 @@
 
 **Remember:** The restricted metric on a subset A keeps original distances, so its open sets are unions of balls centered in A cut down to A.
 
-*True by definition. Confidence: medium.* MSC 54E35 (Metric spaces, metrizability), 54B05. arXiv math.GN. Level 1: early undergraduate.
+*True by definition. Confidence: medium.* MSC 54E35 (Metric spaces, metrizability), 54B05. arXiv math.GN. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The restricted metric on a subset A keeps the original distances. So a ball in A is an original ball centered in A, cut down to A (our own). A set in A is open for this metric if it is a union of such balls.
 
@@ -216,7 +216,7 @@
 
 **Remember:** A metric space is totally bounded when finitely many sets of diameter under ε cover it for every ε &gt; 0.
 
-*True by definition.* MSC 54E35 (Metric spaces, metrizability). arXiv math.GN. Level 1: early undergraduate.
+*True by definition.* MSC 54E35 (Metric spaces, metrizability). arXiv math.GN. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A metric space is totally bounded if, for every ε &gt; 0, finitely many sets of diameter less than ε cover it. The diameter of a set is the supremum of the distances within it.
 
@@ -234,7 +234,7 @@
 
 **Remember:** The truncated metric min(1, d(x, y)) caps every distance at 1 while leaving distances under 1 unchanged.
 
-*True by definition.* MSC 54E35 (Metric spaces, metrizability), 54E50. arXiv math.GN. Level 1: early undergraduate.
+*True by definition.* MSC 54E35 (Metric spaces, metrizability), 54E50. arXiv math.GN. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The truncated metric min(1, d(x, y)) caps every distance at one and leaves smaller distances unchanged.
 
@@ -250,7 +250,7 @@
 
 **Remember:** In a metric space, an open ball holds points at distance under r from its center, and an open set is any union of open balls.
 
-*True by definition.* MSC 54E35 (Metric spaces, metrizability). arXiv math.GN. Level 1: early undergraduate.
+*True by definition.* MSC 54E35 (Metric spaces, metrizability). arXiv math.GN. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** In a metric space, the open ball of radius r about x is the set of points at distance less than r from x. An open set is any union of open balls.
 
@@ -268,7 +268,7 @@
 
 **Remember:** A metric gives pairs of points a nonnegative symmetric distance obeying the triangle inequality that is zero only for equal points.
 
-*Rules out counterexamples.* MSC 54E35 (Metric spaces, metrizability), 54D10, 54A20. arXiv math.GN. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 54E35 (Metric spaces, metrizability), 54D10, 54A20. arXiv math.GN. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A metric gives each pair of points a nonnegative symmetric distance that satisfies the triangle inequality and is zero exactly when the points are equal.
 
@@ -287,7 +287,7 @@
 
 **Remember:** A map f between metric spaces is uniformly continuous when each ε &gt; 0 has one δ &gt; 0 keeping d(f(x), f(y)) &lt; ε for all d(x, y) &lt; δ.
 
-*Rules out counterexamples.* MSC 54E40 (Special maps on metric spaces), 26A15. arXiv math.GN. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 54E40 (Special maps on metric spaces), 26A15. arXiv math.GN. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A map f between metric spaces is uniformly continuous if one closeness bound works everywhere. For every ε &gt; 0 there is δ &gt; 0 such that d(x, y) &lt; δ implies d(f(x), f(y)) &lt; ε for all x, y.
 
@@ -305,7 +305,7 @@
 
 **Remember:** A subset of a metric space is sequentially compact when every sequence in it has a subsequence converging to a point of the subset.
 
-*Rules out counterexamples.* MSC 54E45 (Compact (locally compact) metric spaces), 54E35. arXiv math.GN. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 54E45 (Compact (locally compact) metric spaces), 54E35. arXiv math.GN. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A subset of a metric space is sequentially compact if every sequence in it has a subsequence that converges to a point of the subset.
 
@@ -321,7 +321,7 @@
 
 **Remember:** A sequence is Cauchy when for every ε &gt; 0 all terms past some index lie within ε, and a space is complete when every Cauchy sequence converges in it.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54E50 (Complete metric spaces), 40A05. arXiv math.GN, math.CA. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54E50 (Complete metric spaces), 40A05. arXiv math.GN, math.CA. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A sequence in a metric space is Cauchy if its terms eventually stay within any given ε of each other. That is, for every ε &gt; 0 some N gives d(xₘ, xₙ) &lt; ε for all m, n ≥ N. A metric space is complete if every Cauchy sequence converges in it.
 
@@ -337,7 +337,7 @@
 
 **Remember:** A subset of a metric space is closed when it contains the limit of every sequence in it that converges in the whole space.
 
-*True by definition.* MSC 54E50 (Complete metric spaces). arXiv math.GN. Level 1: early undergraduate.
+*True by definition.* MSC 54E50 (Complete metric spaces). arXiv math.GN. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A subset of a metric space is closed if it contains the limit of each of its sequences that converges in the whole space.
 
@@ -353,7 +353,7 @@
 
 **Remember:** The supremum metric on bounded real functions is d(f, g) = sup \|f − g\|, the least upper bound of \|f(x) − g(x)\| over all points.
 
-*Makes the theorem clean to state or prove.* MSC 54E50 (Complete metric spaces), 40A30. arXiv math.GN. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove.* MSC 54E50 (Complete metric spaces), 40A30. arXiv math.GN. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The supremum metric on the bounded real functions on a nonempty set is d(f, g) = sup \|f − g\|. This is the least upper bound of the differences \|f(x) − g(x)\| over all points x. So a small distance means a small error at every point at once.
 
@@ -371,7 +371,7 @@
 
 **Remember:** A metric space is uniformly discrete when one gap r &gt; 0 separates all distinct points with d(x, y) ≥ r.
 
-*Rules out counterexamples.* MSC 54E50 (Complete metric spaces), 54E35. arXiv math.GN. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 54E50 (Complete metric spaces), 54E35. arXiv math.GN. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A metric space is uniformly discrete if one positive gap separates all pairs of different points. That is, some r &gt; 0 has d(x, y) ≥ r whenever x ≠ y.
 
@@ -387,7 +387,7 @@
 
 **Remember:** A contraction is a self-map f satisfying d(f(x), f(y)) ≤ q d(x, y) for all x, y and some fixed factor 0 ≤ q &lt; 1.
 
-*Rules out counterexamples.* MSC 54E50 (Complete metric spaces). arXiv math.GN. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 54E50 (Complete metric spaces). arXiv math.GN. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A contraction of a metric space is a self-map f that shrinks all distances by one common factor q, with 0 ≤ q &lt; 1. That is, d(f(x), f(y)) ≤ q d(x, y) for all x and y.
 
@@ -403,7 +403,7 @@
 
 **Remember:** Two metrics are uniformly equivalent when the identity map between them is uniformly continuous in both directions.
 
-*Rules out counterexamples. Confidence: medium.* MSC 54E50 (Complete metric spaces). arXiv math.GN. Level 1: early undergraduate.
+*Rules out counterexamples. Confidence: medium.* MSC 54E50 (Complete metric spaces). arXiv math.GN. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Two metrics d and e on a set are uniformly equivalent if the identity map is uniformly continuous in both directions. That is, for every ε &gt; 0 some δ &gt; 0 makes e(x, y) &lt; ε whenever d(x, y) &lt; δ. The same holds with d and e exchanged.
 
@@ -419,7 +419,7 @@
 
 **Remember:** An open set is regular open when it equals the interior of its closure.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54A05 (Topological spaces and generalizations (closure spaces, etc.)), 06E10. arXiv math.GN, math.LO. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54A05 (Topological spaces and generalizations (closure spaces, etc.)), 06E10. arXiv math.GN, math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An open set U is regular open if it equals the interior of its closure. Equivalently, taking the interior of the complement twice gives back U (our own). For example, (0, 1) ∪ (1, 2) is not regular open, because the interior of its closure is (0, 2) (our own).
 
@@ -435,7 +435,7 @@
 
 **Remember:** The boundary ∂S of a set S is its closure minus its interior, which equals S minus its interior when S is closed.
 
-*Rules out counterexamples.* MSC 54A05 (Topological spaces and generalizations (closure spaces, etc.)), 54B10, 06D20. arXiv math.GN. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 54A05 (Topological spaces and generalizations (closure spaces, etc.)), 54B10, 06D20. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The boundary ∂S of a subset S is its closure minus its interior, so for a closed set it is the set minus its interior.
 
@@ -453,7 +453,7 @@
 
 **Remember:** A space is first-countable when each point has a countable list of open neighborhoods, one inside every neighborhood of the point.
 
-*Rules out counterexamples.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 54D70. arXiv math.GN. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 54D70. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A space is first-countable if each point has a countable list of open neighborhoods such that every neighborhood of the point contains one of them. Intersecting the first n of them makes the list shrink.
 
@@ -469,7 +469,7 @@
 
 **Remember:** For c in the closure of D, f has Bourbaki limit L at c when every neighborhood V of L contains f(U ∩ D) for some unpunctured neighborhood U of c.
 
-*Rules out counterexamples.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 54C05. arXiv math.GN, math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 54C05. arXiv math.GN, math.CA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Let c lie in the closure of the domain D of f. Then f tends to L at c in Bourbaki’s sense if every neighborhood V of L contains f(U ∩ D) for some neighborhood U of c. Unlike the usual limit, U is not punctured, so f(c) must lie in every such V when c ∈ D (our own).
 
@@ -485,7 +485,7 @@
 
 **Remember:** A net is a map from a nonempty preordered set where any two indices share an upper bound, converging to x when every neighborhood of x contains all later values.
 
-*Makes the theorem clean to state or prove.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)). arXiv math.GN. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)). arXiv math.GN. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A net is a function on a directed set, a nonempty preordered set in which any two indices have a common upper bound. It converges to x if each neighborhood of x contains all values from some index onward.
 
@@ -504,7 +504,7 @@
 
 **Remember:** A net is indexed by a nonempty preordered set where pairs of indices have upper bounds, converging to x when every neighborhood of x holds a tail.
 
-*Makes the theorem clean to state or prove.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)). arXiv math.GN. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)). arXiv math.GN. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A net is a family of points indexed by a directed set: a nonempty preordered set where any two indices have a common upper bound. One directed set is the neighbourhoods of a point, ordered by reverse inclusion (our own). A net converges to x if each neighbourhood of x contains all its points from some index onward.
 
@@ -522,7 +522,7 @@
 
 **Remember:** A subnet of a net x is a net in the same space that lies from some index onward in every set that x eventually stays in.
 
-*Makes the theorem clean to state or prove.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 54D30. arXiv math.GN. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 54D30. arXiv math.GN. Level 2: later undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A subnet of a net x is a net y in the same space that is eventually in every set that x is eventually in. A net is eventually in a set if all its values from some index on lie in that set.
 
@@ -540,7 +540,7 @@
 
 **Remember:** An ultrafilter on X is closed under finite intersections and supersets, holds exactly one of A and X ∖ A for each A ⊆ X, and converges to x when it holds all neighborhoods of x.
 
-*Makes the theorem clean to state or prove.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 54D30. arXiv math.GN. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 54D30. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An ultrafilter on X is a family of subsets, closed under finite intersections and supersets, that picks a side of every split. That is, for each A ⊆ X it contains exactly one of A and X ∖ A. It converges to x if it contains every neighbourhood of x.
 
@@ -559,7 +559,7 @@
 
 **Remember:** The product topology is the coarsest topology making all projections continuous, with basic open sets restricting finitely many coordinates to open sets.
 
-*True by definition.* MSC 54B10 (Product spaces in general topology), 54D05. arXiv math.GN. Level 2: later undergraduate.
+*True by definition.* MSC 54B10 (Product spaces in general topology), 54D05. arXiv math.GN. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The product topology is the coarsest topology that makes each coordinate projection continuous. Its basic open sets restrict finitely many coordinates to open sets and leave the other coordinates free.
 
@@ -575,7 +575,7 @@
 
 **Remember:** In the product topology, open sets are unions of basic open sets that restrict finitely many coordinates to open sets and leave the rest free.
 
-*Rules out counterexamples.* MSC 54B10 (Product spaces in general topology), 54D05. arXiv math.GN. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 54B10 (Product spaces in general topology), 54D05. arXiv math.GN. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In the product topology, a basic open set restricts only finitely many coordinates to open sets and leaves every other coordinate free. The open sets are the unions of these basic sets.
 
@@ -591,7 +591,7 @@
 
 **Remember:** A space is second-countable when countably many open sets form a base, and basic open sets in a product restrict finitely many coordinates to factor base sets.
 
-*Rules out counterexamples.* MSC 54B10 (Product spaces in general topology), 54D70. arXiv math.GN. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 54B10 (Product spaces in general topology), 54D70. arXiv math.GN. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A space is second-countable if countably many open sets form a base, so that every open set is a union of some of them. In the product topology, a basic open set restricts only finitely many coordinates, each to a basic open set of its factor.
 
@@ -607,7 +607,7 @@
 
 **Remember:** Basic open sets in the product topology restrict finitely many coordinates to open sets, whereas the box topology allows open restrictions in every coordinate.
 
-*Rules out counterexamples.* MSC 54B10 (Product spaces in general topology). arXiv math.GN. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 54B10 (Product spaces in general topology). arXiv math.GN. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** In the product topology, a basic open set restricts only finitely many coordinates and leaves the rest free. The box topology instead allows an open restriction in every coordinate.
 
@@ -625,7 +625,7 @@
 
 **Remember:** Open sets in the product topology on X × Y are unions of open rectangles U × V with U open in X and V open in Y.
 
-*True by definition.* MSC 54B10 (Product spaces in general topology). arXiv math.GN. Level 2: later undergraduate.
+*True by definition.* MSC 54B10 (Product spaces in general topology). arXiv math.GN. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The open sets of the product topology on X × Y are the unions of open rectangles. An open rectangle is a set U × V with U open in X and V open in Y.
 
@@ -641,7 +641,7 @@
 
 **Remember:** The product topology is the coarsest topology making every projection continuous, generated by sets fixing open sets in finitely many coordinates.
 
-*True by definition.* MSC 54B10 (Product spaces in general topology). arXiv math.GN. Level 2: later undergraduate.
+*True by definition.* MSC 54B10 (Product spaces in general topology). arXiv math.GN. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The product topology is the coarsest topology that makes every projection continuous. Its basic open sets fix open sets in finitely many coordinates and leave all other coordinates free.
 
@@ -657,7 +657,7 @@
 
 **Remember:** In a quotient space, a set of classes is closed exactly when their union is closed in the original space, and a space is T₁ when each point is closed.
 
-*True by definition.* MSC 54B15 (Quotient spaces, decompositions in general topology), 54D10. arXiv math.GN. Level 2: later undergraduate.
+*True by definition.* MSC 54B15 (Quotient spaces, decompositions in general topology), 54D10. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** In a quotient space, a set of classes is closed exactly when the union of those classes is closed in the original space. A space is T₁ if each single point is a closed set.
 
@@ -673,7 +673,7 @@
 
 **Remember:** A closed quotient map is a quotient map that sends every closed set to a closed set.
 
-*Rules out counterexamples.* MSC 54B15 (Quotient spaces, decompositions in general topology), 54D30. arXiv math.GN. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 54B15 (Quotient spaces, decompositions in general topology), 54D30. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A quotient map q is closed if it sends closed sets to closed sets.
 
@@ -689,7 +689,7 @@
 
 **Remember:** A closed equivalence relation on Y has its equivalent pairs closed in Y × Y, and an open quotient map sends open sets to open sets.
 
-*Rules out counterexamples.* MSC 54B15 (Quotient spaces, decompositions in general topology), 54C10. arXiv math.GN. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 54B15 (Quotient spaces, decompositions in general topology), 54C10. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An equivalence relation on a space Y is closed if the set of equivalent pairs is closed in Y × Y. So every inequivalent pair has an open rectangle U × V around it that contains no equivalent pair (our own). The quotient map is open if it sends open sets to open sets.
 
@@ -705,7 +705,7 @@
 
 **Remember:** In the quotient of \[0, 1\] gluing 0 and 1 into one point, a set is open exactly when its preimage in \[0, 1\] is open.
 
-*Makes the theorem clean to state or prove.* MSC 54B15 (Quotient spaces, decompositions in general topology), 54C05. arXiv math.GN. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 54B15 (Quotient spaces, decompositions in general topology), 54C05. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The quotient space of \[0,1\] with its endpoints glued has one point for {0,1} and one point for each other t. In the quotient topology, a set of these points is open exactly when its preimage in \[0,1\] is open.
 
@@ -721,7 +721,7 @@
 
 **Remember:** A quotient map is an onto continuous map where a target set is open, or equivalently closed, as soon as its preimage is.
 
-*True by definition.* MSC 54B15 (Quotient spaces, decompositions in general topology). arXiv math.GN. Level 2: later undergraduate.
+*True by definition.* MSC 54B15 (Quotient spaces, decompositions in general topology). arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A quotient map is an onto continuous map f such that a set V in the target is open as soon as f⁻¹(V) is open. Equivalently, V is closed as soon as f⁻¹(V) is closed.
 
@@ -737,7 +737,7 @@
 
 **Remember:** A quotient map is an onto map for which a target set is open exactly when its preimage is open.
 
-*True by definition.* MSC 54B15 (Quotient spaces, decompositions in general topology). arXiv math.GN. Level 2: later undergraduate.
+*True by definition.* MSC 54B15 (Quotient spaces, decompositions in general topology). arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A quotient map is an onto map for which a set in the target is open exactly when its preimage is open.
 
@@ -753,7 +753,7 @@
 
 **Remember:** For nonempty compact A, B ⊂ ℝⁿ, the distance function d<sub>A</sub>(x) is the distance from x to A, with uniform distance sup<sub>x</sub> \|d<sub>A</sub>(x) − d<sub>B</sub>(x)\|.
 
-*True by definition.* MSC 54B20 (Hyperspaces in general topology). arXiv math.MG, cs.CG. Level 2: later undergraduate.
+*True by definition.* MSC 54B20 (Hyperspaces in general topology). arXiv math.MG, cs.CG. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The distance function of a nonempty compact set A in ℝⁿ is d<sub>A</sub>, where d<sub>A</sub>(x) is the distance from x to A. The uniform distance between two distance functions d<sub>A</sub> and d<sub>B</sub> is the supremum of \|d<sub>A</sub>(x) − d<sub>B</sub>(x)\| over all x.
 
@@ -771,7 +771,7 @@
 
 **Remember:** The Hausdorff distance between nonempty compact sets A and B is the least r such that every point of each lies within r of the other.
 
-*Makes the theorem clean to state or prove.* MSC 54B20 (Hyperspaces in general topology), 54E35. arXiv math.GN, math.MG. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 54B20 (Hyperspaces in general topology), 54E35. arXiv math.GN, math.MG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Hausdorff distance between nonempty compact sets A and B of a metric space is the least r with two properties. Every point of A is within r of B, and every point of B is within r of A.
 
@@ -789,7 +789,7 @@
 
 **Remember:** The initial topology is the coarsest making outgoing maps continuous, and the final topology is the finest making incoming maps continuous.
 
-*True by definition. Confidence: medium.* MSC 54B30 (Categorical methods in general topology), 18A30, 18F60. arXiv math.GN, math.CT. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 54B30 (Categorical methods in general topology), 18A30, 18F60. arXiv math.GN, math.CT. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** The initial topology for maps pᵢ from a set S into spaces is the coarsest topology that makes every pᵢ continuous. Dually, the final topology for maps from spaces into a set is the finest topology that makes every map continuous.
 
@@ -807,7 +807,7 @@
 
 **Remember:** A continuous map f : X → Y is proper if every pullback along continuous g : Z → Y, projecting {(x, z) : f(x) = g(z)} to Z, maps closed sets to closed sets.
 
-*True by definition.* MSC 54C10 (Special maps on topological spaces (open, closed, perfect, etc.)), 54D30. arXiv math.GN. Level 2: later undergraduate.
+*True by definition.* MSC 54C10 (Special maps on topological spaces (open, closed, perfect, etc.)), 54D30. arXiv math.GN. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A continuous map f : X → Y is proper in Bourbaki's sense if it is universally closed. This means that every pullback of f sends closed sets to closed sets. The pullback along a continuous g : Z → Y is the projection to Z from the pairs (x, z) with f(x) = g(z).
 
@@ -826,7 +826,7 @@
 
 **Remember:** A perfect map is a continuous, onto, closed map whose point preimages are all compact.
 
-*Rules out counterexamples.* MSC 54C10 (Special maps on topological spaces (open, closed, perfect, etc.)), 54D30. arXiv math.GN. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 54C10 (Special maps on topological spaces (open, closed, perfect, etc.)), 54D30. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A perfect map is a continuous, onto, closed map whose fibres, the preimages of single points, are compact.
 
@@ -842,7 +842,7 @@
 
 **Remember:** A local homeomorphism maps a neighbourhood of each point homeomorphically onto an open set, and a map is proper if compact sets have compact preimages.
 
-*Rules out counterexamples.* MSC 54C10 (Special maps on topological spaces (open, closed, perfect, etc.)). arXiv math.GN. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 54C10 (Special maps on topological spaces (open, closed, perfect, etc.)). arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A local homeomorphism maps a neighbourhood of each point homeomorphically onto an open set. A map is proper if compact sets have compact preimages.
 
@@ -858,7 +858,7 @@
 
 **Remember:** A family F of real functions on X is equicontinuous if for every x and ε &gt; 0 one neighbourhood U of x gives \|f(y) − f(x)\| &lt; ε for all f ∈ F and y ∈ U.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54C35 (Function spaces in general topology), 54D30. arXiv math.GN, math.FA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54C35 (Function spaces in general topology), 54D30. arXiv math.GN, math.FA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A family F of real functions on X is equicontinuous if, at each point x, one neighbourhood serves every f ∈ F at once. That is, for every ε &gt; 0 some neighbourhood U of x gives \|f(y) − f(x)\| &lt; ε for all f ∈ F and y ∈ U.
 
@@ -874,7 +874,7 @@
 
 **Remember:** The connected components of a space are the equivalence classes of points that lie together in some connected subset.
 
-*True by definition.* MSC 54D05 (Connected and locally connected spaces (general aspects)). arXiv math.GN. Level 2: later undergraduate.
+*True by definition.* MSC 54D05 (Connected and locally connected spaces (general aspects)). arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Call two points of a space equivalent if some connected subset contains both. The connected components of the space are the classes of this equivalence relation.
 
@@ -890,7 +890,7 @@
 
 **Remember:** A space is connected if every continuous map from it to the discrete space {0, 1} is constant.
 
-*True by definition.* MSC 54D05 (Connected and locally connected spaces (general aspects)). arXiv math.GN. Level 2: later undergraduate.
+*True by definition.* MSC 54D05 (Connected and locally connected spaces (general aspects)). arXiv math.GN. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A space is connected if every continuous map from it to the discrete two-point space {0,1} is constant.
 
@@ -906,7 +906,7 @@
 
 **Remember:** A space is connected if no continuous map sends it onto discrete {0, 1}, or equivalently it is not a union of two nonempty sets each missing the other's closure.
 
-*True by definition.* MSC 54D05 (Connected and locally connected spaces (general aspects)), 54C05. arXiv math.GN. Level 2: later undergraduate.
+*True by definition.* MSC 54D05 (Connected and locally connected spaces (general aspects)), 54C05. arXiv math.GN. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A space T is connected if there is no continuous map from T onto the discrete space {0, 1}. Equivalently, T is not the union of two nonempty separated sets, which are sets that each miss the closure of the other.
 
@@ -925,7 +925,7 @@
 
 **Remember:** A space is connected if it is not the union of two disjoint nonempty open sets, and path-connected if any two points are joined by a continuous path.
 
-*True by definition.* MSC 54D05 (Connected and locally connected spaces (general aspects)). arXiv math.GN. Level 2: later undergraduate.
+*True by definition.* MSC 54D05 (Connected and locally connected spaces (general aspects)). arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A space is connected if it is not the union of two disjoint nonempty open sets. A space is path-connected if any two points are joined by a continuous path.
 
@@ -941,7 +941,7 @@
 
 **Remember:** A space is locally connected if every connected component of every open subset is open.
 
-*True by definition.* MSC 54D05 (Connected and locally connected spaces (general aspects)), 54B15. arXiv math.GN. Level 2: later undergraduate.
+*True by definition.* MSC 54D05 (Connected and locally connected spaces (general aspects)), 54B15. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Call a space locally connected if every connected component of every open subset is open.
 
@@ -957,7 +957,7 @@
 
 **Remember:** In a Hausdorff space distinct points have disjoint open neighbourhoods; a path is a continuous map from \[0, 1\], while an arc is an embedded copy of \[0, 1\].
 
-*Rules out counterexamples.* MSC 54D05 (Connected and locally connected spaces (general aspects)), 54F50. arXiv math.GN. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 54D05 (Connected and locally connected spaces (general aspects)), 54F50. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Hausdorff space gives any two distinct points disjoint open neighbourhoods. A path is any continuous map from \[0,1\], while an arc is a copy of \[0,1\] inside the space, the image of an embedding.
 
@@ -973,7 +973,7 @@
 
 **Remember:** A space is locally path-connected if every neighbourhood of each point contains an open neighbourhood where any two points are joined by a path inside it.
 
-*Rules out counterexamples.* MSC 54D05 (Connected and locally connected spaces (general aspects)). arXiv math.GN. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 54D05 (Connected and locally connected spaces (general aspects)). arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A space is locally path-connected if every neighbourhood of each point contains a path-connected open neighbourhood U of that point. Path-connected means that any two points of U are joined by a path in U.
 
@@ -991,7 +991,7 @@
 
 **Remember:** A loop cancellation of a path α is a union of disjoint open intervals (a, b) with α(a) = α(b), and it is maximal when no other has a strictly larger union.
 
-*Makes the theorem clean to state or prove.* MSC 54D05 (Connected and locally connected spaces (general aspects)), 54F50. arXiv math.GN. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 54D05 (Connected and locally connected spaces (general aspects)), 54F50. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A loop cancellation of a path α is a union of disjoint open parameter intervals (a,b), each with α(a) = α(b). So each interval is a loop that can be cut out. The loop cancellation is maximal if no other loop cancellation has a strictly larger union.
 
@@ -1009,7 +1009,7 @@
 
 **Remember:** In complex analysis, a domain is a nonempty open connected set, meaning it is not the union of two disjoint nonempty open sets.
 
-*Rules out counterexamples.* MSC 54D05 (Connected and locally connected spaces (general aspects)), 30B40. arXiv math.CV, math.GN. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 54D05 (Connected and locally connected spaces (general aspects)), 30B40. arXiv math.CV, math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** In complex analysis, a domain is a nonempty open set that is connected, meaning it is not the union of two disjoint nonempty open sets.
 
@@ -1025,7 +1025,7 @@
 
 **Remember:** Hausdorff means that 'equal' is a closed condition on pairs of points.
 
-*True by definition.* MSC 54D10 (Lower separation axioms (T<sub>0</sub>--T<sub>3</sub>, etc.)). arXiv math.GN. Level 2: later undergraduate.
+*True by definition.* MSC 54D10 (Lower separation axioms (T<sub>0</sub>--T<sub>3</sub>, etc.)). arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A space Y is Hausdorff if the diagonal, the set of pairs (y, y) of equal points, is closed in Y × Y. Equivalently, any two distinct points have disjoint open neighbourhoods.
 
@@ -1043,7 +1043,7 @@
 
 **Remember:** A T₄ space is a normal space with closed single points, where normal means disjoint closed sets have disjoint open neighbourhoods.
 
-*Rules out counterexamples.* MSC 54D15 (Higher separation axioms (completely regular, normal, perfectly or collectionwise normal, etc.)), 54D10. arXiv math.GN. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 54D15 (Higher separation axioms (completely regular, normal, perfectly or collectionwise normal, etc.)), 54D10. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A T₄ space is a normal space, one in which disjoint closed sets have disjoint open neighbourhoods, whose single points are also closed sets.
 
@@ -1059,7 +1059,7 @@
 
 **Remember:** A space is Tychonoff if it admits an embedding into some compact Hausdorff space.
 
-*True by definition. Confidence: medium.* MSC 54D15 (Higher separation axioms (completely regular, normal, perfectly or collectionwise normal, etc.)), 54D35, 54C25. arXiv math.GN. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 54D15 (Higher separation axioms (completely regular, normal, perfectly or collectionwise normal, etc.)), 54D35, 54C25. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A space is Tychonoff if it admits an embedding into some compact Hausdorff space.
 
@@ -1077,7 +1077,7 @@
 
 **Remember:** A space is completely normal when any two sets each missing the other's closure have disjoint open neighbourhoods, not just disjoint closed sets.
 
-*True by definition.* MSC 54D15 (Higher separation axioms (completely regular, normal, perfectly or collectionwise normal, etc.)), 54B05. arXiv math.GN. Level 2: later undergraduate.
+*True by definition.* MSC 54D15 (Higher separation axioms (completely regular, normal, perfectly or collectionwise normal, etc.)), 54B05. arXiv math.GN. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A space is completely normal if any two sets, each missing the other's closure, have disjoint open neighbourhoods. Normality asks this only for disjoint closed sets.
 
@@ -1093,7 +1093,7 @@
 
 **Remember:** A space is fully normal if every open cover has an open star refinement, where each member together with all members meeting it lies in one original set.
 
-*Makes the theorem clean to state or prove.* MSC 54D20 (Noncompact covering properties (paracompact, Lindelöf, etc.)), 54D15. arXiv math.GN. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 54D20 (Noncompact covering properties (paracompact, Lindelöf, etc.)), 54D15. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A space is fully normal if each open cover has an open star refinement. In a star refinement, each member together with all members meeting it lies in one original cover member.
 
@@ -1111,7 +1111,7 @@
 
 **Remember:** An open cover is locally finite if every point has a neighbourhood that meets only finitely many sets in the cover.
 
-*Rules out counterexamples.* MSC 54D20 (Noncompact covering properties (paracompact, Lindelöf, etc.)), 54D15. arXiv math.GN. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 54D20 (Noncompact covering properties (paracompact, Lindelöf, etc.)), 54D15. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An open cover {Uᵢ} of a space X is locally finite if each point has a neighbourhood that meets only finitely many Uᵢ.
 
@@ -1129,7 +1129,7 @@
 
 **Remember:** Locally metrizable gives each point a metrizable neighbourhood; paracompact gives every open cover an open refinement where each point has a neighbourhood meeting finitely many sets.
 
-*Rules out counterexamples.* MSC 54D20 (Noncompact covering properties (paracompact, Lindelöf, etc.)), 54E35. arXiv math.GN. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 54D20 (Noncompact covering properties (paracompact, Lindelöf, etc.)), 54E35. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A space is locally metrizable if each point has a neighbourhood whose topology comes from a metric. A space is paracompact if every open cover has a locally finite open refinement. Locally finite means that each point has a neighbourhood that meets only finitely many members.
 
@@ -1145,7 +1145,7 @@
 
 **Remember:** A space is compact if every open cover has a finite subcover, and Hausdorff if distinct points have disjoint open neighbourhoods.
 
-*Rules out counterexamples.* MSC 54D30 (Compactness), 54D10. arXiv math.GN. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 54D30 (Compactness), 54D10. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A space is compact if every open cover of it has a finite subcover. A space is Hausdorff if distinct points have disjoint open neighbourhoods.
 
@@ -1161,7 +1161,7 @@
 
 **Remember:** Compact means that projecting X away always keeps closed sets closed.
 
-*Makes the theorem clean to state or prove.* MSC 54D30 (Compactness), 54C10. arXiv math.GN. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 54D30 (Compactness), 54C10. arXiv math.GN. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A space X is compact if for every space Y the projection Y × X → Y sends every closed subset to a closed set.
 
@@ -1179,7 +1179,7 @@
 
 **Remember:** A Hausdorff space gives distinct points disjoint open neighbourhoods, strengthening the T₁ condition that every single point is closed.
 
-*Rules out counterexamples.* MSC 54D30 (Compactness), 54D10. arXiv math.GN. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 54D30 (Compactness), 54D10. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Hausdorff space gives distinct points disjoint open neighbourhoods, which is more than the T₁ condition that single points be closed.
 
@@ -1195,7 +1195,7 @@
 
 **Remember:** A Lebesgue number for an open cover of a metric space is a radius δ &gt; 0 such that every ball of radius δ lies inside some cover member.
 
-*True by definition.* MSC 54D30 (Compactness), 54E35. arXiv math.GN. Level 2: later undergraduate.
+*True by definition.* MSC 54D30 (Compactness), 54E35. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Lebesgue number for an open cover of a metric space is a radius δ &gt; 0 with one property. Every ball of radius δ lies inside some member of the cover.
 
@@ -1213,7 +1213,7 @@
 
 **Remember:** A space Y is compact when every open cover has a finite subcover, and a tube around the slice {x} × Y is U × Y for an open neighbourhood U of x.
 
-*Rules out counterexamples.* MSC 54D30 (Compactness), 54B10. arXiv math.GN. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 54D30 (Compactness), 54B10. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A space Y is compact if every open cover has a finite subcover. A tube around the slice {x} × Y is a set U × Y with U an open neighbourhood of x.
 
@@ -1229,7 +1229,7 @@
 
 **Remember:** A space is compact if every open cover has a finite subcover, and sequentially compact if every sequence has a convergent subsequence.
 
-*Makes the theorem clean to state or prove.* MSC 54D30 (Compactness), 54B10. arXiv math.GN. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 54D30 (Compactness), 54B10. arXiv math.GN. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A space is compact if every cover by open sets has a finite subcover. A space is sequentially compact if every sequence in it has a convergent subsequence.
 
@@ -1249,7 +1249,7 @@
 
 **Remember:** A space is pseudocompact if every continuous real function on it is bounded.
 
-*True by definition.* MSC 54D30 (Compactness), 54C30. arXiv math.GN. Level 2: later undergraduate.
+*True by definition.* MSC 54D30 (Compactness), 54C30. arXiv math.GN. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A space is pseudocompact if every continuous real function on it is bounded.
 
@@ -1267,7 +1267,7 @@
 
 **Remember:** The one-point extension X\* adjoins ∞ to X with open sets being those of X plus complements in X\* of closed compact sets of X.
 
-*Rules out counterexamples. Confidence: medium.* MSC 54D35 (Extensions of spaces (compactifications, supercompactifications, completions, etc.)), 54D30. arXiv math.GN. Level 2: later undergraduate.
+*Rules out counterexamples. Confidence: medium.* MSC 54D35 (Extensions of spaces (compactifications, supercompactifications, completions, etc.)), 54D30. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The one-point extension X\* of a space X adjoins one point ∞ to X. Its open sets are the open sets of X, together with the complements in X\* of the closed compact subsets of X.
 
@@ -1285,7 +1285,7 @@
 
 **Remember:** A Hausdorff space is locally compact when each point is interior to a compact set, and open neighborhoods of ∞ are complements of closed compact sets.
 
-*Rules out counterexamples.* MSC 54D35 (Extensions of spaces (compactifications, supercompactifications, completions, etc.)), 54D30, 54D45. arXiv math.GN. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 54D35 (Extensions of spaces (compactifications, supercompactifications, completions, etc.)), 54D30, 54D45. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** In the one-point extension, the open neighbourhoods of ∞ are the complements of closed compact subsets of the original space. A Hausdorff space is locally compact if each point lies in the interior of a compact set.
 
@@ -1301,7 +1301,7 @@
 
 **Remember:** A one-point compactification adds a point whose open neighborhoods are complements of compact sets, yielding a compact Hausdorff space with the original as a dense subspace.
 
-*True by definition.* MSC 54D35 (Extensions of spaces (compactifications, supercompactifications, completions, etc.)), 54D30. arXiv math.GN. Level 2: later undergraduate.
+*True by definition.* MSC 54D35 (Extensions of spaces (compactifications, supercompactifications, completions, etc.)), 54D30. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A one-point compactification adds one point to make a compact Hausdorff space in which the original space is dense and keeps its topology. In the explicit construction, open neighborhoods of the added point are complements of compact subsets of the original space.
 
@@ -1317,7 +1317,7 @@
 
 **Remember:** A space is weakly locally compact if every point has a compact neighborhood, a compact set containing an open neighborhood of the point.
 
-*Rules out counterexamples.* MSC 54D45 (Local compactness, σ-compactness), 54D10. arXiv math.GN. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 54D45 (Local compactness, σ-compactness), 54D10. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A compact neighborhood of x is a compact set containing an open neighborhood of x. A space is locally compact in the weak sense if every point has a compact neighborhood.
 
@@ -1333,7 +1333,7 @@
 
 **Remember:** A space is sequential if every sequentially closed set is closed, where sequentially closed means containing every limit of its convergent sequences.
 
-*True by definition.* MSC 54D55 (Sequential spaces), 54A20. arXiv math.GN. Level 2: later undergraduate.
+*True by definition.* MSC 54D55 (Sequential spaces), 54A20. arXiv math.GN. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A set is sequentially closed if it contains every limit of every convergent sequence in it. A space is sequential if every sequentially closed set is closed.
 
@@ -1351,7 +1351,7 @@
 
 **Remember:** A subbase for a topology is a family of open sets that generates every open set as a union of finite intersections of its members.
 
-*True by definition.* MSC 54D70 (Base properties of topological spaces), 54C05. arXiv math.GN. Level 2: later undergraduate.
+*True by definition.* MSC 54D70 (Base properties of topological spaces), 54C05. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A subbase for a topology is a family of open sets that generates it. Every open set is a union of finite intersections of subbase members.
 
@@ -1367,7 +1367,7 @@
 
 **Remember:** A base is σ-locally finite when it splits into countably many layers, each giving every point a neighborhood meeting only finitely many sets.
 
-*Makes the theorem clean to state or prove.* MSC 54D70 (Base properties of topological spaces), 54E35. arXiv math.GN. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 54D70 (Base properties of topological spaces), 54E35. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A base is σ-locally finite if it splits into countably many locally finite layers. In each layer, every point has a neighbourhood that meets only finitely many sets.
 
@@ -1386,7 +1386,7 @@
 
 **Remember:** A uniformity on X is a filter of relations called entourages that contain the diagonal, stay closed under inversion, and each contain V ∘ V for some V.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54E15 (Uniform structures and generalizations). arXiv math.GN. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54E15 (Uniform structures and generalizations). arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A uniformity, also called a uniform structure, on X is a filter of entourages, relations on X that say which pairs are close. Each entourage contains the diagonal, its inverse is again an entourage, and it contains V ∘ V for some entourage V.
 
@@ -1402,7 +1402,7 @@
 
 **Remember:** A Hausdorff completion of X is a complete Hausdorff uniform space with a dense uniformity-inducing map from X, where Cauchy filters converge and filter limits are unique.
 
-*Rules out counterexamples.* MSC 54E15 (Uniform structures and generalizations), 54D35. arXiv math.GN. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 54E15 (Uniform structures and generalizations), 54D35. arXiv math.GN. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** A Hausdorff completion of a uniform space X is a complete Hausdorff uniform space with a dense map from X. The map induces the uniformity of X. Complete means every Cauchy filter converges, and Hausdorff means each convergent filter has exactly one limit.
 
@@ -1420,7 +1420,7 @@
 
 **Remember:** A space is completely regular if continuous maps to \[0, 1\] separate points from closed sets; a pseudometric is a metric that can vanish on distinct points.
 
-*Makes the theorem clean to state or prove.* MSC 54E15 (Uniform structures and generalizations). arXiv math.GN. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 54E15 (Uniform structures and generalizations). arXiv math.GN. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A space is completely regular if continuous functions separate points from closed sets. That is, for closed F and x ∉ F, some continuous f : X → \[0,1\] has f(x) = 0 and f = 1 on F. A pseudometric is a metric that may be zero on distinct points, and a family of pseudometrics generates a uniform structure (our own).
 
@@ -1436,7 +1436,7 @@
 
 **Remember:** A set is totally bounded when finitely many sets of diameter under ε cover it for every ε &gt; 0, with diameter the supremum of distances in a set.
 
-*True by definition.* MSC 54E35 (Metric spaces, metrizability), 54E50. arXiv math.GN. Level 2: later undergraduate.
+*True by definition.* MSC 54E35 (Metric spaces, metrizability), 54E50. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A set is totally bounded if, for each ε &gt; 0, finitely many pieces of diameter less than ε cover it. The diameter of a piece is the supremum of distances between its points.
 
@@ -1452,7 +1452,7 @@
 
 **Remember:** The Kuratowski embedding maps x to t ↦ d(x, t) − d(p, t) for a chosen point p, where bounded functions are compared by the supremum of their absolute difference.
 
-*True by definition.* MSC 54E35 (Metric spaces, metrizability), 54C25. arXiv math.MG, math.GN. Level 2: later undergraduate.
+*True by definition.* MSC 54E35 (Metric spaces, metrizability), 54C25. arXiv math.MG, math.GN. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Kuratowski embedding of a metric space with a chosen point p sends each point x to the function t ↦ d(x,t) − d(p,t). The supremum distance between two bounded functions is the supremum of their absolute difference.
 
@@ -1470,7 +1470,7 @@
 
 **Remember:** A metric space self-map f is strictly shrinking if d(f(x), f(y)) &lt; d(x, y) for all x ≠ y, with displacement d(x, f(x)) at x.
 
-*True by definition.* MSC 54E40 (Special maps on metric spaces), 54E45, 47H10. arXiv math.GN. Level 2: later undergraduate.
+*True by definition.* MSC 54E40 (Special maps on metric spaces), 54E45, 47H10. arXiv math.GN. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A map f of a metric space to itself is strictly shrinking if d(f(x), f(y)) &lt; d(x,y) for all distinct x and y. Its displacement at x is d(x, f(x)), the distance that x moves.
 
@@ -1488,7 +1488,7 @@
 
 **Remember:** A family Fₛ is uniformly contractive if one factor q &lt; 1 satisfies d(Fₛ(x), Fₛ(y)) ≤ q d(x, y) for every parameter s and all points x, y.
 
-*Makes the theorem clean to state or prove.* MSC 54E40 (Special maps on metric spaces), 54E50, 47H10. arXiv math.GN. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 54E40 (Special maps on metric spaces), 54E50, 47H10. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A family of maps Fₛ is uniformly contractive if one factor q &lt; 1 works for all of them. That is, d(Fₛ(x), Fₛ(y)) ≤ q d(x,y) for every parameter s and all points x and y.
 
@@ -1504,7 +1504,7 @@
 
 **Remember:** A uniform embedding is an injective uniformly continuous map whose inverse on its image is also uniformly continuous.
 
-*Rules out counterexamples. Confidence: medium.* MSC 54E40 (Special maps on metric spaces), 54E50. arXiv math.GN. Level 2: later undergraduate.
+*Rules out counterexamples. Confidence: medium.* MSC 54E40 (Special maps on metric spaces), 54E50. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A uniform embedding is an injective map that is uniformly continuous in both directions. Both the map and its inverse on the image are uniformly continuous.
 
@@ -1520,7 +1520,7 @@
 
 **Remember:** A map is uniformly continuous if for every ε &gt; 0 one δ &gt; 0 makes d(x, y) &lt; δ give d(f(x), f(y)) &lt; ε; totally bounded means finite covers of diameter under ε for each ε &gt; 0.
 
-*Rules out counterexamples.* MSC 54E40 (Special maps on metric spaces), 54E35. arXiv math.GN. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 54E40 (Special maps on metric spaces), 54E35. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A map is uniformly continuous if each output tolerance ε &gt; 0 has one input radius δ &gt; 0 that works everywhere. That is, points less than δ apart have images less than ε apart. A metric space is totally bounded if, for each ε &gt; 0, finitely many pieces of diameter less than ε cover it.
 
@@ -1536,7 +1536,7 @@
 
 **Remember:** A Lebesgue number for an open cover of a metric space is a radius δ &gt; 0 so every δ-ball lies in one cover set.
 
-*Makes the theorem clean to state or prove.* MSC 54E45 (Compact (locally compact) metric spaces), 54E35. arXiv math.GN. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 54E45 (Compact (locally compact) metric spaces), 54E35. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Lebesgue number for an open cover of a metric space is a radius δ &gt; 0 with one property. Every ball of radius δ lies inside a single member of the cover.
 
@@ -1552,7 +1552,7 @@
 
 **Remember:** The distance d(A, B) between nonempty sets in a metric space is the infimum of d(a, B) over a ∈ A, where d(a, B) is the infimum of d(a, b) over b ∈ B.
 
-*Rules out counterexamples.* MSC 54E45 (Compact (locally compact) metric spaces), 54E35. arXiv math.GN. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 54E45 (Compact (locally compact) metric spaces), 54E35. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The distance d(A, B) between nonempty sets A and B of a metric space is the infimum over a in A of d(a, B). Here d(a, B) is the distance from a to B, the infimum of d(a, b) over b in B.
 
@@ -1568,7 +1568,7 @@
 
 **Remember:** A metric space is totally bounded when finitely many sets of diameter under ε cover it for every ε &gt; 0.
 
-*Rules out counterexamples.* MSC 54E45 (Compact (locally compact) metric spaces), 54E35. arXiv math.GN. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 54E45 (Compact (locally compact) metric spaces), 54E35. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A metric space is totally bounded if, for every ε &gt; 0, finitely many pieces of diameter less than ε cover it.
 
@@ -1586,7 +1586,7 @@
 
 **Remember:** A metric space is sequentially compact if every sequence has a subsequence converging in it; a subset is sequentially closed if it contains all limits of its convergent sequences.
 
-*True by definition.* MSC 54E45 (Compact (locally compact) metric spaces), 54E35. arXiv math.GN. Level 2: later undergraduate.
+*True by definition.* MSC 54E45 (Compact (locally compact) metric spaces), 54E35. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A metric space is sequentially compact if each sequence has a subsequence converging in the space. A subset is sequentially closed if it contains the limit of every convergent sequence of its points.
 
@@ -1604,7 +1604,7 @@
 
 **Remember:** A point of the completion of X is a class of Cauchy sequences up to termwise distances tending to zero, with distance equal to the limit of termwise distances.
 
-*True by definition.* MSC 54E50 (Complete metric spaces), 54E40. arXiv math.GN. Level 2: later undergraduate.
+*True by definition.* MSC 54E50 (Complete metric spaces), 54E40. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A point of the completion of X is a class of Cauchy sequences in X. Two sequences are equivalent when their termwise distances tend to zero. The distance between classes is the limit of the termwise distances.
 
@@ -1620,7 +1620,7 @@
 
 **Remember:** A completion point is a Cauchy sequence class modulo termwise distances tending to zero, with distance the limit of termwise distances and original points as constant sequences.
 
-*Makes the theorem clean to state or prove.* MSC 54E50 (Complete metric spaces). arXiv math.GN. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 54E50 (Complete metric spaces). arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A point of the completion is a class of Cauchy sequences, where sequences whose termwise distances tend to zero are identified. The distance between classes is the limit of termwise distances. Each original point is the class of its constant sequence.
 
@@ -1636,7 +1636,7 @@
 
 **Remember:** The completion of nonempty metric X is the supremum-norm closure in bounded real functions on X of the maps y ↦ d(x, y) − d(x₀, y) as x varies for fixed x₀ ∈ X.
 
-*True by definition.* MSC 54E50 (Complete metric spaces), 46E15. arXiv math.GN, math.MG. Level 2: later undergraduate.
+*True by definition.* MSC 54E50 (Complete metric spaces), 46E15. arXiv math.GN, math.MG. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The completion of a nonempty metric space X is a closure inside the bounded real functions on X, with the supremum norm. Fix x₀ in X and send each x to the function y ↦ d(x,y) − d(x₀,y). The completion is the closure of the image of this map.
 
@@ -1652,7 +1652,7 @@
 
 **Remember:** A space is completely metrizable if some complete metric induces its topology, and a Polish space is a separable completely metrizable space.
 
-*Makes the theorem clean to state or prove.* MSC 54E50 (Complete metric spaces), 54H05. arXiv math.GN. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 54E50 (Complete metric spaces), 54H05. arXiv math.GN. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A space is completely metrizable if at least one complete metric gives its topology, even when the metric in hand is not complete. For example, (0, 1) is homeomorphic to ℝ. A Polish space is a separable completely metrizable space.
 
@@ -1668,7 +1668,7 @@
 
 **Remember:** A metric space is totally bounded if for every ε &gt; 0 it is covered by finitely many sets of diameter less than ε.
 
-*True by definition.* MSC 54E50 (Complete metric spaces), 54E35. arXiv math.GN. Level 2: later undergraduate.
+*True by definition.* MSC 54E50 (Complete metric spaces), 54E35. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A metric space is totally bounded if, for every ε &gt; 0, finitely many pieces of diameter less than ε cover it.
 
@@ -1684,7 +1684,7 @@
 
 **Remember:** A set is nowhere dense if its closure contains no nonempty open set.
 
-*Rules out counterexamples.* MSC 54E50 (Complete metric spaces), 54E52. arXiv math.GN. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 54E50 (Complete metric spaces), 54E52. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A set is nowhere dense if its closure contains no nonempty open set.
 
@@ -1700,7 +1700,7 @@
 
 **Remember:** The diameter of a nonempty subset of a metric space is the supremum of distances between its points.
 
-*Makes the theorem clean to state or prove.* MSC 54E50 (Complete metric spaces). arXiv math.GN. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 54E50 (Complete metric spaces). arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The diameter of a nonempty set in a metric space is the supremum of the distances between its points.
 
@@ -1718,7 +1718,7 @@
 
 **Remember:** A metric completion of a metric space X is a complete metric space containing X as a dense subset with the same distances.
 
-*True by definition.* MSC 54E50 (Complete metric spaces), 54E40. arXiv math.GN. Level 2: later undergraduate.
+*True by definition.* MSC 54E50 (Complete metric spaces), 54E40. arXiv math.GN. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** A metric completion of a metric space X is a complete metric space that contains X as a dense subset with the same distances.
 
@@ -1734,7 +1734,7 @@
 
 **Remember:** Two norms on a vector space are equivalent when each is bounded by a constant multiple of the other.
 
-*True by definition.* MSC 54E50 (Complete metric spaces), 46B20. arXiv math.GN, math.FA. Level 2: later undergraduate.
+*True by definition.* MSC 54E50 (Complete metric spaces), 46B20. arXiv math.GN, math.FA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Two norms on a vector space are equivalent if each is at most a constant times the other.
 
@@ -1750,7 +1750,7 @@
 
 **Remember:** The weighted product metric on a countable product of metric spaces sums dₙ/(1 + dₙ) with weights 1/2ⁿ over the coordinate distances dₙ.
 
-*Makes the theorem clean to state or prove.* MSC 54E50 (Complete metric spaces), 54E35. arXiv math.GN. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 54E50 (Complete metric spaces), 54E35. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The weighted product metric on a countable product of metric spaces adds the capped coordinate distances dₙ/(1 + dₙ) with weights 1/2ⁿ. Here dₙ is the distance in the nth coordinate, and each capped distance is below one.
 
@@ -1766,7 +1766,7 @@
 
 **Remember:** A topological space is Baire if every countable intersection of dense open subsets is dense.
 
-*Makes the theorem clean to state or prove.* MSC 54E52 (Baire category, Baire spaces). arXiv math.GN. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 54E52 (Baire category, Baire spaces). arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A topological space is Baire if every countable intersection of dense open subsets is dense.
 
@@ -1784,7 +1784,7 @@
 
 **Remember:** A residual set contains a countable intersection of dense open sets, and a property of Cʳ(M, N) maps between manifolds is generic if it holds on a residual set.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54E52 (Baire category, Baire spaces), 37C20. arXiv math.GN, math.DS. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54E52 (Baire category, Baire spaces), 37C20. arXiv math.GN, math.DS. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** Let Cʳ(M, N) be the space of r times continuously differentiable maps between manifolds M and N. A property of such maps is generic if it holds on a residual set. A residual set is a set that contains a countable intersection of dense open sets.
 
@@ -1800,7 +1800,7 @@
 
 **Remember:** A linear continuum is a totally ordered set with more than one element that has a third element between any two and a least upper bound for any nonempty bounded-above subset.
 
-*Makes the theorem clean to state or prove.* MSC 54F05 (Linearly ordered topological spaces, generalized ordered spaces, and partially ordered spaces), 54D05. arXiv math.GN. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 54F05 (Linearly ordered topological spaces, generalized ordered spaces, and partially ordered spaces), 54D05. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A linear continuum is a totally ordered set with more than one element and with no jumps and no gaps. Between any two elements lies a third, and every nonempty subset bounded above has a least upper bound.
 
@@ -1816,7 +1816,7 @@
 
 **Remember:** An upper set in a preorder contains y whenever it contains x and x ≤ y, and the Alexandrov topology has exactly the upper sets as open sets.
 
-*True by definition.* MSC 54F05 (Linearly ordered topological spaces, generalized ordered spaces, and partially ordered spaces), 06A06. arXiv math.GN. Level 2: later undergraduate.
+*True by definition.* MSC 54F05 (Linearly ordered topological spaces, generalized ordered spaces, and partially ordered spaces), 06A06. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An upper set in a preorder contains y whenever it contains x and x ≤ y. The Alexandrov topology on the preorder has exactly the upper sets as its open sets.
 
@@ -1834,7 +1834,7 @@
 
 **Remember:** A continuum is a nonempty compact connected metric space.
 
-*Rules out counterexamples.* MSC 54F15 (Continua and generalizations), 54D05. arXiv math.GN. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 54F15 (Continua and generalizations), 54D05. arXiv math.GN. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A continuum is a nonempty compact connected metric space.
 
@@ -1850,7 +1850,7 @@
 
 **Remember:** A Peano continuum is a nonempty compact connected metric space where every point has arbitrarily small connected neighbourhoods.
 
-*Makes the theorem clean to state or prove.* MSC 54F15 (Continua and generalizations), 54D05. arXiv math.GN. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 54F15 (Continua and generalizations), 54D05. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Peano continuum is a nonempty compact connected metric space that is locally connected: every point has arbitrarily small connected neighbourhoods.
 
@@ -1868,7 +1868,7 @@
 
 **Remember:** The covering dimension of nonempty X is the least n letting every open cover refine to an open cover with at most n+1 sets per point.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54F45 (Dimension theory in general topology), 55M10. arXiv math.GN, math.AT. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54F45 (Dimension theory in general topology), 55M10. arXiv math.GN, math.AT. Level 2: later undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** An open refinement of a cover is a cover by open sets, each inside some original member. For nonempty X, the covering dimension is the least n letting every open cover refine to one with each point in at most n+1 sets. It is infinite if no such n exists.
 
@@ -1886,7 +1886,7 @@
 
 **Remember:** A Jordan curve is the image of a continuous injective map from the circle into the plane.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54F50 (Topological spaces of dimension ≤ 1; curves, dendrites), 54D05. arXiv math.GN, math.GT. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54F50 (Topological spaces of dimension ≤ 1; curves, dendrites), 54D05. arXiv math.GN, math.GT. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Jordan curve, or simple closed curve, is the image of a continuous injective map from the circle into the plane. So it is a closed loop that never crosses itself.
 
@@ -1904,7 +1904,7 @@
 
 **Remember:** A simple curve is the image of an interval or a circle under an injective continuous map.
 
-*Rules out counterexamples.* MSC 54F50 (Topological spaces of dimension ≤ 1; curves, dendrites), 54F45. arXiv math.GN. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 54F50 (Topological spaces of dimension ≤ 1; curves, dendrites), 54F45. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A simple curve is the image of an interval or a circle under an injective continuous map. So a simple curve does not cross itself.
 
@@ -1923,7 +1923,7 @@
 
 **Remember:** Brouwer's five conditions on a space are nonempty, compact, metrizable, no isolated points, and no connected subset with two points.
 
-*Makes the theorem clean to state or prove.* MSC 54F65 (Topological characterizations of particular spaces), 54D05, 54F45. arXiv math.GN. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 54F65 (Topological characterizations of particular spaces), 54D05, 54F45. arXiv math.GN. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Brouwer's five conditions on a space are: nonempty, compact, metrizable, perfect (no point is isolated) and totally disconnected (no connected subset has two points).
 
@@ -1941,7 +1941,7 @@
 
 **Remember:** A perfect subset of a space is closed and has no isolated points.
 
-*Makes the theorem clean to state or prove.* MSC 54H05 (Descriptive set theory (topological aspects of Borel, analytic, projective, etc. sets)), 03E15. arXiv math.GN, math.LO. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 54H05 (Descriptive set theory (topological aspects of Borel, analytic, projective, etc. sets)), 03E15. arXiv math.GN, math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A subset of a space is perfect if it is closed and has no isolated points, so removing its isolated points leaves it unchanged (our own).
 
@@ -1959,7 +1959,7 @@
 
 **Remember:** A topological group is a group with a topology making multiplication and inversion continuous.
 
-*True by definition.* MSC 54H11 (Topological groups (topological aspects)), 54D10, 46A03. arXiv math.GN, math.FA. Level 2: later undergraduate.
+*True by definition.* MSC 54H11 (Topological groups (topological aspects)), 54D10, 46A03. arXiv math.GN, math.FA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A topological group is a group with a topology in which multiplication and inversion are continuous.
 
@@ -1980,7 +1980,7 @@
 
 **Remember:** An ultrafilter is a proper filter, omitting ∅ and closed under supersets and finite intersections, picking each set or its complement; its image filter takes sets with preimage in it.
 
-*True by definition.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 54D80. arXiv math.GN. Level 3: graduate.
+*True by definition.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 54D80. arXiv math.GN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An ultrafilter on a set is a proper filter that contains each subset or its complement. A proper filter is closed under supersets and finite intersections and omits the empty set. The image filter under f holds the sets whose inverse images lie in the filter.
 
@@ -1996,7 +1996,7 @@
 
 **Remember:** An ultrafilter is a proper filter that omits ∅, closes under supersets and finite intersections, and picks each set or its complement.
 
-*True by definition.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 54D80. arXiv math.GN. Level 3: graduate.
+*True by definition.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 54D80. arXiv math.GN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An ultrafilter is a proper filter that contains, for each subset, either that subset or its complement. A proper filter is closed under supersets and finite intersections and omits the empty set.
 
@@ -2012,7 +2012,7 @@
 
 **Remember:** On nonempty compact subsets of X, the upper Vietoris topology has one basic open set per open U ⊆ X: all such subsets inside U.
 
-*True by definition.* MSC 54B20 (Hyperspaces in general topology). arXiv math.GN. Level 3: graduate.
+*True by definition.* MSC 54B20 (Hyperspaces in general topology). arXiv math.GN. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The upper Vietoris topology lives on the nonempty compact subsets of X. For each open U ⊆ X, it has a basic open set of all nonempty compact subsets that lie inside U.
 
@@ -2030,7 +2030,7 @@
 
 **Remember:** The Fell topology on closed subsets of X is generated by closed sets meeting an open set and closed sets missing a compact set.
 
-*True by definition.* MSC 54B20 (Hyperspaces in general topology). arXiv math.GN. Level 3: graduate.
+*True by definition.* MSC 54B20 (Hyperspaces in general topology). arXiv math.GN. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** The Fell topology on the closed subsets of X has two kinds of subbasic open sets. One kind holds the closed sets that meet a given open set, and the other holds those that miss a given compact set.
 
@@ -2048,7 +2048,7 @@
 
 **Remember:** Hausdorff distance between nonempty compact plane sets is the least r with each within r of the other; at distance 1, Mₜ is points within t of A and 1 − t of B.
 
-*True by definition.* MSC 54B20 (Hyperspaces in general topology), 68U05. arXiv cs.CG, math.MG. Level 3: graduate.
+*True by definition.* MSC 54B20 (Hyperspaces in general topology), 68U05. arXiv cs.CG, math.MG. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Hausdorff distance between nonempty compact plane sets is the least r such that each set lies within distance r of the other. Let A and B be at Hausdorff distance one, and let 0 ≤ t ≤ 1. The intermediate set Mₜ holds the points within t of A and within 1 − t of B.
 
@@ -2066,7 +2066,7 @@
 
 **Remember:** On closed subsets, the Fell topology tests meeting open sets and missing compact sets; a continuous map is proper when compact sets have compact preimages.
 
-*True by definition.* MSC 54B20 (Hyperspaces in general topology). arXiv math.GN. Level 3: graduate.
+*True by definition.* MSC 54B20 (Hyperspaces in general topology). arXiv math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Fell topology on closed subsets is generated by hit tests, meeting a given open set, and miss tests, missing a given compact set. A continuous map is proper if every compact set has compact inverse image.
 
@@ -2084,7 +2084,7 @@
 
 **Remember:** On nonempty closed sets, the lower Vietoris topology uses hit sets meeting open U, while f sends each closed C to the closure of f(C).
 
-*Rules out counterexamples. Confidence: medium.* MSC 54B20 (Hyperspaces in general topology). arXiv math.GN. Level 3: graduate.
+*Rules out counterexamples. Confidence: medium.* MSC 54B20 (Hyperspaces in general topology). arXiv math.GN. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The lower Vietoris topology on nonempty closed subsets is generated by hit tests: for each open U, the closed sets that meet U. A map f induces the map that sends a closed set C to the closure of f(C).
 
@@ -2102,7 +2102,7 @@
 
 **Remember:** A germ at x is a section near x, where two sections count as equal if they agree on some smaller neighbourhood of x; the stalk is the set of germs at x.
 
-*True by definition.* MSC 54B40 (Presheaves and sheaves in general topology), 18F20. arXiv math.AT, math.AG. Level 3: graduate.
+*True by definition.* MSC 54B40 (Presheaves and sheaves in general topology), 18F20. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let F be a presheaf on a space X: it gives a set F(U) of sections for each open set U, with restriction maps to smaller open sets. A germ of F at a point x is a section over some open neighbourhood of x, where two sections give the same germ if they agree on some smaller neighbourhood of x. The stalk F<sub>x</sub> is the set of germs at x. A map φ : F → G gives a map φ<sub>x</sub> : F<sub>x</sub> → G<sub>x</sub> for each x. A sheaf is a presheaf in which sections that agree on overlaps glue in exactly one way.
 
@@ -2122,7 +2122,7 @@
 
 **Remember:** A presheaf restricts sections to smaller open sets; a sheaf also glues sections that agree on overlaps, in exactly one way.
 
-*True by definition.* MSC 54B40 (Presheaves and sheaves in general topology), 18F20. arXiv math.AT, math.AG. Level 3: graduate.
+*True by definition.* MSC 54B40 (Presheaves and sheaves in general topology), 18F20. arXiv math.AT, math.AG. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A presheaf F of sets on a topological space X gives a set F(U) for each open set U and a restriction map F(U) → F(V) for each open V ⊆ U. Restriction from U to U is the identity, and two restrictions in a row equal the direct one. The elements of F(U) are called sections over U. F is a sheaf if, for every cover of an open set U by open sets U<sub>i</sub>, sections s<sub>i</sub> in F(U<sub>i</sub>) that agree on all overlaps U<sub>i</sub> ∩ U<sub>j</sub> come from exactly one section over U. Bounded continuous functions on ℝ form a presheaf that is not a sheaf: the function x is bounded on each interval (−n, n), but it is not bounded on ℝ.
 
@@ -2140,7 +2140,7 @@
 
 **Remember:** A continuous map is proper if the inverse image of every compact set is compact.
 
-*True by definition.* MSC 54C10 (Special maps on topological spaces (open, closed, perfect, etc.)), 54D35. arXiv math.GN. Level 3: graduate.
+*True by definition.* MSC 54C10 (Special maps on topological spaces (open, closed, perfect, etc.)), 54D35. arXiv math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A continuous map is proper if the inverse image of every compact set is compact.
 
@@ -2156,7 +2156,7 @@
 
 **Remember:** An end of X picks one connected component of the closure of X ∖ K compatibly as compact K ⊆ X grows; a continuous map is proper if compact sets have compact preimages.
 
-*Rules out counterexamples. Confidence: medium.* MSC 54C10 (Special maps on topological spaces (open, closed, perfect, etc.)), 55P57. arXiv math.GN, math.GT. Level 3: graduate.
+*Rules out counterexamples. Confidence: medium.* MSC 54C10 (Special maps on topological spaces (open, closed, perfect, etc.)), 55P57. arXiv math.GN, math.GT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An end of X picks, for each compact K ⊆ X, one connected component of the closure of X ∖ K, compatibly as K grows. The end space e(X) is the set of ends, as a subspace of the product of these discrete sets of components (our own). A continuous map is proper if every compact set has compact preimage.
 
@@ -2174,7 +2174,7 @@
 
 **Remember:** The compact-open topology on continuous maps X → Y has subbasic open sets {f ∣ f(K) ⊆ U} for compact K ⊆ X and open U ⊆ Y.
 
-*Rules out counterexamples.* MSC 54C35 (Function spaces in general topology). arXiv math.GN. Level 3: graduate.
+*Rules out counterexamples.* MSC 54C35 (Function spaces in general topology). arXiv math.GN. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The compact-open topology on continuous maps X → Y has subbasic sets {f ∣ f(K) ⊆ U} for compact K and open U. So one test controls a whole compact set of inputs.
 
@@ -2192,7 +2192,7 @@
 
 **Remember:** A Hausdorff space is hemicompact if it has compact sets K₁, K₂, … such that every compact subset lies inside some Kₙ.
 
-*Rules out counterexamples.* MSC 54C35 (Function spaces in general topology). arXiv math.GN. Level 3: graduate.
+*Rules out counterexamples.* MSC 54C35 (Function spaces in general topology). arXiv math.GN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Hausdorff space is hemicompact if it has compact subsets K₁, K₂, … such that every compact subset lies inside some Kₙ.
 
@@ -2208,7 +2208,7 @@
 
 **Remember:** On C(Y, Z), the compact-open topology is generated by {g ∣ g(K) ⊆ U} for compact K and open U; a homotopy is a continuous Y × \[0, 1\] → Z matching the two maps at 0 and 1.
 
-*True by definition.* MSC 54C35 (Function spaces in general topology), 54D45, 55Q05. arXiv math.GN, math.AT. Level 3: graduate.
+*True by definition.* MSC 54C35 (Function spaces in general topology), 54D45, 55Q05. arXiv math.GN, math.AT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Let C(Y, Z) be the set of continuous maps Y → Z. For a compact subset K of Y and an open subset U of Z, let V(K, U) be the set of maps g with g(K) ⊆ U. The compact-open topology on C(Y, Z) is the topology generated by the sets V(K, U): its open sets are the unions of finite intersections of such sets. A homotopy between two maps Y → Z is a continuous map Y × \[0, 1\] → Z that equals one map at time 0 and the other at time 1.
 
@@ -2226,7 +2226,7 @@
 
 **Remember:** Absolute neighborhood extensors extend maps on closed metric sets to open neighborhoods; metrizable absolute neighborhood retracts are neighborhood retracts in closed metric embeddings.
 
-*True by definition.* MSC 54C55 (Absolute neighborhood extensor, absolute extensor, absolute neighborhood retract (ANR), absolute retract spaces (general properties)). arXiv math.GN. Level 3: graduate.
+*True by definition.* MSC 54C55 (Absolute neighborhood extensor, absolute extensor, absolute neighborhood retract (ANR), absolute retract spaces (general properties)). arXiv math.GN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A space Y is an absolute neighbourhood extensor for metric spaces if it satisfies one extension condition. Every continuous map into Y from a closed subset A of a metric space extends continuously over some open neighbourhood of A. An absolute neighbourhood retract is a metrizable space that is a retract of a neighbourhood in every metric space containing it as a closed subset.
 
@@ -2244,7 +2244,7 @@
 
 **Remember:** A map F to subsets of a Banach space is lower semicontinuous if {x ∣ F(x) meets U} is open for all open U; a continuous selection is a continuous s with s(x) ∈ F(x).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54C65 (Selections in general topology), 54D20, 54B17. arXiv math.GN. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54C65 (Selections in general topology), 54D20, 54B17. arXiv math.GN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let F send each point x of X to a subset F(x) of a Banach space. F is lower semicontinuous if, for every open U, the points x where F(x) meets U form an open set. A continuous selection is a continuous s with s(x) ∈ F(x) for every x.
 
@@ -2262,7 +2262,7 @@
 
 **Remember:** The quasicomponent of x is the set of points lying in the exact same clopen sets as x.
 
-*True by definition. Confidence: medium.* MSC 54D05 (Connected and locally connected spaces (general aspects)), 54B15. arXiv math.GN. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 54D05 (Connected and locally connected spaces (general aspects)), 54B15. arXiv math.GN. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The quasicomponent of x is the set of points that lie in exactly the same clopen sets, sets both closed and open, as x.
 
@@ -2278,7 +2278,7 @@
 
 **Remember:** A sober space is homeomorphic to the points of a complete lattice where finite meets distribute over arbitrary joins: maps to {0, 1} preserving both, with opens {p ∣ p(a) = 1}.
 
-*True by definition.* MSC 54D10 (Lower separation axioms (T<sub>0</sub>--T<sub>3</sub>, etc.)), 18F70, 54B10. arXiv math.GN, math.CT. Level 3: graduate.
+*True by definition.* MSC 54D10 (Lower separation axioms (T<sub>0</sub>--T<sub>3</sub>, etc.)), 18F70, 54B10. arXiv math.GN, math.CT. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A space is sober if it is homeomorphic to the space of points of some locale. A locale is given by a frame, a complete lattice in which finite meets distribute over arbitrary joins. Its points are the maps to {0,1} preserving finite meets and arbitrary joins, with one open set {p ∣ p(a) = 1} per element a.
 
@@ -2294,7 +2294,7 @@
 
 **Remember:** A space is completely regular when its topology is the coarsest making its continuous real functions continuous, with subbasis f⁻¹(V) for open V ⊆ ℝ.
 
-*True by definition.* MSC 54D15 (Higher separation axioms (completely regular, normal, perfectly or collectionwise normal, etc.)), 54C05. arXiv math.GN. Level 3: graduate.
+*True by definition.* MSC 54D15 (Higher separation axioms (completely regular, normal, perfectly or collectionwise normal, etc.)), 54C05. arXiv math.GN. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Call a space X completely regular if its topology is the initial topology of its continuous real functions, the coarsest one making them all continuous. So the sets f⁻¹(V), for continuous real f on X and open V ⊆ ℝ, form a subbasis.
 
@@ -2310,7 +2310,7 @@
 
 **Remember:** A space is perfectly normal if every closed set is the zero set of some continuous real function.
 
-*True by definition.* MSC 54D15 (Higher separation axioms (completely regular, normal, perfectly or collectionwise normal, etc.)), 54B05. arXiv math.GN. Level 3: graduate.
+*True by definition.* MSC 54D15 (Higher separation axioms (completely regular, normal, perfectly or collectionwise normal, etc.)), 54B05. arXiv math.GN. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Call a space perfectly normal if every closed set is a zero set, the set where some continuous real function is zero.
 
@@ -2326,7 +2326,7 @@
 
 **Remember:** A Hausdorff space is H-closed if every open cover has finitely many members whose closures cover the space.
 
-*Rules out counterexamples.* MSC 54D25 (\`\`P-minimal'' and \`\`P-closed'' spaces). arXiv math.GN. Level 3: graduate.
+*Rules out counterexamples.* MSC 54D25 (\`\`P-minimal'' and \`\`P-closed'' spaces). arXiv math.GN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Hausdorff space is H-closed if every open cover has finitely many members whose closures cover the space.
 
@@ -2342,7 +2342,7 @@
 
 **Remember:** An ultrafilter closes under supersets and finite intersections with just one of each set-complement pair; it converges to x holding all neighborhoods of x, and a β-algebra maps βX → X.
 
-*Makes the theorem clean to state or prove.* MSC 54D30 (Compactness), 54A20, 18C15. arXiv math.GN, math.CT. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 54D30 (Compactness), 54A20, 18C15. arXiv math.GN, math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** An ultrafilter on X is a family of subsets, closed under supersets and finite intersections, that contains exactly one of each subset and its complement. It converges to a point x of a space X if it contains every neighbourhood of x. A β-algebra is a set X with a map from its set βX of ultrafilters to X, obeying two laws that we omit.
 
@@ -2361,7 +2361,7 @@
 
 **Remember:** T₁ spaces have closed points; a closed chain's union has a set closed if closed in each stage, and Y is small relative to closed T₁ inclusions if continuous maps from Y land in one stage.
 
-*Makes the theorem clean to state or prove.* MSC 54D30 (Compactness), 18C35, 18N40. arXiv math.GN, math.AT. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 54D30 (Compactness), 18C35, 18N40. arXiv math.GN, math.AT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Take a transfinite chain of closed inclusions of T₁ spaces, spaces whose points are closed. Its union has the topology in which a set is closed when it meets each stage in a closed set. A space Y is small relative to closed T₁ inclusions if every continuous map from Y into such a union lands in some stage.
 
@@ -2379,7 +2379,7 @@
 
 **Remember:** For Tychonoff X, a subspace of a compact Hausdorff space, Stone–Čech βX is compact Hausdorff, contains X densely, and uniquely extends continuous maps to compact Hausdorff spaces.
 
-*True by definition.* MSC 54D35 (Extensions of spaces (compactifications, supercompactifications, completions, etc.)), 54C20. arXiv math.GN. Level 3: graduate.
+*True by definition.* MSC 54D35 (Extensions of spaces (compactifications, supercompactifications, completions, etc.)), 54C20. arXiv math.GN. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A Stone–Čech compactification of a Tychonoff space X is a compact Hausdorff space βX that contains X as a dense subspace. Every continuous map from X to a compact Hausdorff space must extend uniquely to a continuous map on βX. Tychonoff means that X is a subspace of some compact Hausdorff space.
 
@@ -2397,7 +2397,7 @@
 
 **Remember:** Compact Hausdorff P is projective when continuous P → Y lift along compact Hausdorff surjections; compact Hausdorff βX holds discrete X densely, uniquely extending maps to such spaces.
 
-*True by definition.* MSC 54D35 (Extensions of spaces (compactifications, supercompactifications, completions, etc.)). arXiv math.GN. Level 3: graduate.
+*True by definition.* MSC 54D35 (Extensions of spaces (compactifications, supercompactifications, completions, etc.)). arXiv math.GN. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A compact Hausdorff space P is projective if every continuous map P → Y lifts along every continuous surjection Z → Y of compact Hausdorff spaces. The Stone–Čech compactification βX of a discrete space X is a compact Hausdorff space that contains X as a dense subspace. Every function from X into a compact Hausdorff space extends uniquely to a continuous map on βX.
 
@@ -2415,7 +2415,7 @@
 
 **Remember:** G's Bohr compactification is a universal continuous homomorphism to a compact Hausdorff group; Pontryagin duals are continuous homomorphisms to the circle with compact-open topology.
 
-*True by definition. Confidence: medium.* MSC 54D35 (Extensions of spaces (compactifications, supercompactifications, completions, etc.)), 43A40, 22B05. arXiv math.GN, math.FA. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 54D35 (Extensions of spaces (compactifications, supercompactifications, completions, etc.)), 43A40, 22B05. arXiv math.GN, math.FA. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The Bohr compactification of a topological group G is a continuous homomorphism b from G into a compact Hausdorff group. Every continuous homomorphism from G into a compact Hausdorff group must factor uniquely through b. The Pontryagin dual of a locally compact abelian group is its group of continuous homomorphisms to the circle, with the compact-open topology.
 
@@ -2431,7 +2431,7 @@
 
 **Remember:** A space is pseudocompact if every continuous real function is bounded, while βX is a compact Hausdorff space containing X densely to which every bounded continuous real function extends.
 
-*Makes the theorem clean to state or prove.* MSC 54D35 (Extensions of spaces (compactifications, supercompactifications, completions, etc.)). arXiv math.GN. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 54D35 (Extensions of spaces (compactifications, supercompactifications, completions, etc.)). arXiv math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a subspace X of a compact Hausdorff space, the Stone–Čech compactification βX is a compact Hausdorff space that contains X as a dense subspace. Every bounded continuous real function on X extends continuously to βX. A space is pseudocompact if every continuous real function on it is bounded.
 
@@ -2450,7 +2450,7 @@
 
 **Remember:** Wallman extension points are maximal closed-set filters—nonempty closed sets closed under finite intersections and closed supersets—with closed sets generated by F\* = {p ∣ F ∈ p}.
 
-*True by definition.* MSC 54D35 (Extensions of spaces (compactifications, supercompactifications, completions, etc.)). arXiv math.GN. Level 3: graduate.
+*True by definition.* MSC 54D35 (Extensions of spaces (compactifications, supercompactifications, completions, etc.)). arXiv math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Wallman extension of a space X has as points the maximal closed-set filters on X. A closed-set filter is a family of nonempty closed sets, closed under finite intersections and under taking larger closed sets. For each closed F, the set F\* of points containing F is closed, and these sets generate the closed sets.
 
@@ -2468,7 +2468,7 @@
 
 **Remember:** A space is core-compact if each point in an open set U has an open neighborhood V ≪ U, meaning every open cover of U finitely covers V.
 
-*Makes the theorem clean to state or prove.* MSC 54D45 (Local compactness, σ-compactness), 18F60, 06B35. arXiv math.GN, math.CT. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 54D45 (Local compactness, σ-compactness), 18F60, 06B35. arXiv math.GN, math.CT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Open V is way below open U, written V ≪ U, if every open cover of U has a finite subfamily covering V. A space is core-compact if every point x in every open U has an open neighborhood V with V ≪ U.
 
@@ -2487,7 +2487,7 @@
 
 **Remember:** A space is compactly generated when a set is open whenever its preimage under every continuous map from a compact Hausdorff space is open.
 
-*True by definition.* MSC 54D50 (k-spaces). arXiv math.GN. Level 3: graduate.
+*True by definition.* MSC 54D50 (k-spaces). arXiv math.GN. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** Here a space is compactly generated if a set is open whenever its preimage under every continuous map from a compact Hausdorff space is open.
 
@@ -2503,7 +2503,7 @@
 
 **Remember:** A space is compactly generated if a set is open exactly when its preimage under every continuous map from a compact Hausdorff space is open.
 
-*Makes the theorem clean to state or prove.* MSC 54D50 (k-spaces), 18F60, 55U40. arXiv math.GN, math.AT. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 54D50 (k-spaces), 18F60, 55U40. arXiv math.GN, math.AT. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A space X is compactly generated if continuous maps from compact Hausdorff spaces detect its open sets. Specifically, U ⊆ X is open exactly when every such map into X has open preimage of U.
 
@@ -2522,7 +2522,7 @@
 
 **Remember:** In the compactly generated product of Hausdorff spaces, a set is closed exactly when it meets every compact subset of the ordinary product in a closed set.
 
-*True by definition.* MSC 54D50 (k-spaces), 18F60, 55U40. arXiv math.GN, math.AT. Level 3: graduate.
+*True by definition.* MSC 54D50 (k-spaces), 18F60, 55U40. arXiv math.GN, math.AT. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** Let X and Y be Hausdorff spaces. The compactly generated product is the set X × Y with a topology finer than the ordinary product topology. A subset is closed exactly when it meets every compact subset of the ordinary product in a closed set.
 
@@ -2540,7 +2540,7 @@
 
 **Remember:** A space is Fréchet–Urysohn when every closure point of a set is a sequence limit from it, and sequential when sets containing all convergent sequence limits are closed.
 
-*True by definition.* MSC 54D55 (Sequential spaces). arXiv math.GN. Level 3: graduate.
+*True by definition.* MSC 54D55 (Sequential spaces). arXiv math.GN. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A space is Fréchet–Urysohn if every point in the closure of a set is the limit of a sequence from that set. A space is sequential if a set is closed whenever it contains the limits of all its convergent sequences.
 
@@ -2556,7 +2556,7 @@
 
 **Remember:** A space is realcompact if it embeds as a closed subset of a product of real lines, and pseudocompact if every continuous real function on it is bounded.
 
-*Rules out counterexamples.* MSC 54D60 (Realcompactness and realcompactification). arXiv math.GN. Level 3: graduate.
+*Rules out counterexamples.* MSC 54D60 (Realcompactness and realcompactification). arXiv math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A space is realcompact if it embeds as a closed subset of a product of real lines. A space is pseudocompact if every continuous real function on it is bounded.
 
@@ -2574,7 +2574,7 @@
 
 **Remember:** A space is realcompact when it is homeomorphic to a closed subspace of a product of copies of the real line.
 
-*True by definition.* MSC 54D60 (Realcompactness and realcompactification), 54B10. arXiv math.GN. Level 3: graduate.
+*True by definition.* MSC 54D60 (Realcompactness and realcompactification), 54B10. arXiv math.GN. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** Call a space realcompact if it is homeomorphic to a closed subspace of a product of copies of the real line.
 
@@ -2592,7 +2592,7 @@
 
 **Remember:** A completely regular Hausdorff space is realcompact if every maximal family of continuous real zero sets with the finite intersection property meets when all countable subfamilies do.
 
-*True by definition.* MSC 54D60 (Realcompactness and realcompactification). arXiv math.GN. Level 3: graduate.
+*True by definition.* MSC 54D60 (Realcompactness and realcompactification). arXiv math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A zero set is a set where a continuous real function vanishes. A z-ultrafilter is a maximal family of zero sets with the finite intersection property. A completely regular Hausdorff space is realcompact if every z-ultrafilter whose countable subfamilies all have common points has a common point.
 
@@ -2611,7 +2611,7 @@
 
 **Remember:** A compatible separated proximity classifies subset pairs as near or far like touching closures, keeps distinct points far, and has x ∈ cl(A) exactly when {x} is near A.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54E05 (Proximity structures and generalizations), 54D35. arXiv math.GN. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54E05 (Proximity structures and generalizations), 54D35. arXiv math.GN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A proximity on a set says which pairs of subsets are near, and calls all other pairs far. Its axioms, which we omit, copy the properties of the relation 'the closures meet' in a compact Hausdorff space. A proximity is separated if distinct points are far, and compatible with a topology if x ∈ cl(A) exactly when {x} is near A.
 
@@ -2629,7 +2629,7 @@
 
 **Remember:** A uniform space is complete if every Cauchy filter converges and totally bounded if every ultrafilter is Cauchy, meaning it contains some A with A×A ⊆ U for each entourage U.
 
-*True by definition.* MSC 54E15 (Uniform structures and generalizations), 54D30, 54A20. arXiv math.GN. Level 3: graduate.
+*True by definition.* MSC 54E15 (Uniform structures and generalizations), 54D30, 54A20. arXiv math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A filter on a uniform space is Cauchy if, for every entourage U, it contains a U-small set A, one with A×A ⊆ U. The space is complete if every Cauchy filter converges. It is totally bounded if every ultrafilter is Cauchy.
 
@@ -2645,7 +2645,7 @@
 
 **Remember:** An ultrametric pseudometric is a symmetric function d ≥ 0 with d(x,x) = 0, allowing d(x,y) = 0 for distinct points, that obeys d(x,z) ≤ max(d(x,y), d(y,z)).
 
-*True by definition.* MSC 54E15 (Uniform structures and generalizations), 54E35. arXiv math.GN, math.MG. Level 3: graduate.
+*True by definition.* MSC 54E15 (Uniform structures and generalizations), 54E35. arXiv math.GN, math.MG. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An ultrametric pseudometric on X is a symmetric function d ≥ 0 on pairs of points with d(x,x) = 0. It satisfies the strong triangle inequality d(x,z) ≤ max(d(x,y), d(y,z)). Distinct points may have distance 0.
 
@@ -2663,7 +2663,7 @@
 
 **Remember:** A pseudometric uniformity uses basic entourages of finitely many bounds d(x,y) &lt; ε, and is separated when every pair of distinct points has positive distance in some pseudometric.
 
-*True by definition. Confidence: medium.* MSC 54E15 (Uniform structures and generalizations), 54B15. arXiv math.GN. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 54E15 (Uniform structures and generalizations), 54B15. arXiv math.GN. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Here a uniformity on X is given by a family of pseudometrics, and its basic entourages impose finitely many bounds d(x,y) &lt; ε. The space is separated if each pair of distinct points has positive distance in some pseudometric of the family.
 
@@ -2679,7 +2679,7 @@
 
 **Remember:** On a compact Hausdorff space X, entourages are the neighborhoods of the diagonal {(x,x)} in X × X, and f is uniformly continuous if (f × f)⁻¹ pulls entourages back to entourages.
 
-*True by definition.* MSC 54E15 (Uniform structures and generalizations), 54D30. arXiv math.GN. Level 3: graduate.
+*True by definition.* MSC 54E15 (Uniform structures and generalizations), 54D30. arXiv math.GN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The uniformity of a compact Hausdorff space X has as entourages exactly the neighbourhoods of the diagonal in X × X. The diagonal is the set of pairs (x, x). A map f is uniformly continuous if (f × f)⁻¹ of every entourage is an entourage.
 
@@ -2695,7 +2695,7 @@
 
 **Remember:** A cover is uniform if one entourage U puts every point's U-ball inside some member, and a uniform space is totally bounded when every uniform cover has a finite subcover.
 
-*True by definition.* MSC 54E15 (Uniform structures and generalizations), 54D30. arXiv math.GN. Level 3: graduate.
+*True by definition.* MSC 54E15 (Uniform structures and generalizations), 54D30. arXiv math.GN. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A cover is uniform if a single entourage U makes the U-ball around each point fit inside some member. Here a space is totally bounded if every uniform cover has a finite subcover.
 
@@ -2711,7 +2711,7 @@
 
 **Remember:** A uniformity of point-pair entourages is metrizable when for some metric d the sets {(x,y) : d(x,y) &lt; ε} form a base, so every entourage contains one.
 
-*Makes the theorem clean to state or prove.* MSC 54E15 (Uniform structures and generalizations). arXiv math.GN. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 54E15 (Uniform structures and generalizations). arXiv math.GN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A uniformity describes closeness by entourages, which are sets of pairs of points. A base is a family of entourages such that every entourage contains one of them. A uniformity is metrizable if, for some metric d, the sets of pairs with d(x,y) &lt; ε form a base.
 
@@ -2727,7 +2727,7 @@
 
 **Remember:** A net is Cauchy if for any entourage U all pairs from some index on are U-close, and product basic entourages restrict finitely many coordinates by one entourage each.
 
-*True by definition.* MSC 54E15 (Uniform structures and generalizations). arXiv math.GN. Level 3: graduate.
+*True by definition.* MSC 54E15 (Uniform structures and generalizations). arXiv math.GN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A net is Cauchy if, for each entourage U, all pairs of terms are U-close from some index on. The product uniformity has basic entourages that impose one entourage condition on each of finitely many coordinates.
 
@@ -2745,7 +2745,7 @@
 
 **Remember:** A uniformity is non-Archimedean if every entourage contains an equivalence-relation entourage, and a cover is uniform if some entourage U puts each point's U-neighbors in one set.
 
-*True by definition.* MSC 54E15 (Uniform structures and generalizations). arXiv math.GN. Level 3: graduate.
+*True by definition.* MSC 54E15 (Uniform structures and generalizations). arXiv math.GN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A uniformity is non-Archimedean if every entourage contains an entourage that is an equivalence relation. A cover is uniform if, for some entourage U, the U-neighbours of each point fit inside one member.
 
@@ -2763,7 +2763,7 @@
 
 **Remember:** A Lawvere metric assigns each ordered pair a distance d(x,y) ∈ \[0, ∞\] with d(x,x) = 0 and d(x,z) ≤ d(x,y) + d(y,z), and a short map satisfies d(f(x),f(y)) ≤ d(x,y).
 
-*Rules out counterexamples.* MSC 54E35 (Metric spaces, metrizability), 54E40, 18D20. arXiv math.CT, math.MG. Level 3: graduate.
+*Rules out counterexamples.* MSC 54E35 (Metric spaces, metrizability), 54E40, 18D20. arXiv math.CT, math.MG. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A Lawvere metric on X assigns to each ordered pair a distance d(x,y) in \[0,∞\], where ∞ is allowed. It satisfies d(x,x) = 0 and d(x,z) ≤ d(x,y) + d(y,z). A short map f satisfies d(f(x),f(y)) ≤ d(x,y) for every pair.
 
@@ -2781,7 +2781,7 @@
 
 **Remember:** A generalized ordered space is totally ordered Hausdorff with a subbasis of open upper and lower sets; a linearly ordered topological space takes the open-ray order topology.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54F05 (Linearly ordered topological spaces, generalized ordered spaces, and partially ordered spaces), 54C25. arXiv math.GN. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54F05 (Linearly ordered topological spaces, generalized ordered spaces, and partially ordered spaces), 54C25. arXiv math.GN. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A generalized ordered space is a totally ordered Hausdorff space whose topology has a subbasis of open upper and lower sets. A linearly ordered topological space carries the order topology, generated by the open rays.
 
@@ -2799,7 +2799,7 @@
 
 **Remember:** A continuum is a nonempty compact connected metric space, and its cut points disconnect it when removed while its non-cut points leave it connected.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54F15 (Continua and generalizations), 54F50. arXiv math.GN. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54F15 (Continua and generalizations), 54F50. arXiv math.GN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A cut point of a connected space is a point whose removal leaves it disconnected, and a non-cut point leaves it connected. A continuum here is a nonempty compact connected metric space.
 
@@ -2817,7 +2817,7 @@
 
 **Remember:** A space has covering dimension at most n when every finite open cover has an open refinement of order at most n + 1, putting each point in at most n + 1 sets.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54F45 (Dimension theory in general topology), 54C25. arXiv math.GN. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54F45 (Dimension theory in general topology), 54C25. arXiv math.GN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An open cover has order n + 1 if some point lies in n + 1 of its sets but no point lies in more. A space has covering dimension at most n if every finite open cover has an open refinement of order at most n + 1.
 
@@ -2836,7 +2836,7 @@
 
 **Remember:** Only ∅ has small inductive dimension −1, and ind X ≤ n for n ≥ 0 means every point has arbitrarily small open neighborhoods with boundaries of dimension at most n − 1.
 
-*True by definition.* MSC 54F45 (Dimension theory in general topology). arXiv math.GN. Level 3: graduate.
+*True by definition.* MSC 54F45 (Dimension theory in general topology). arXiv math.GN. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Only the empty space has small inductive dimension −1. For integers n ≥ 0, ind X ≤ n means each point has arbitrarily small open neighborhoods with boundaries of dimension at most n−1.
 
@@ -2854,7 +2854,7 @@
 
 **Remember:** Small inductive dimension starts at −1 for the empty space, and is at most n when every point has arbitrarily small open neighborhoods with boundaries of dimension at most n − 1.
 
-*True by definition.* MSC 54F45 (Dimension theory in general topology). arXiv math.GN. Level 3: graduate.
+*True by definition.* MSC 54F45 (Dimension theory in general topology). arXiv math.GN. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A space has small inductive dimension at most n if every point has arbitrarily small open neighbourhoods whose boundaries have dimension at most n−1. The induction starts with the empty space, which has dimension −1.
 
@@ -2872,7 +2872,7 @@
 
 **Remember:** The sphere test for n extends closed-set continuous maps to Sⁿ on a normal space; covering dimension ≤ n refines finite open covers to finite open ones with ≤ n + 1 sets per point.
 
-*True by definition.* MSC 54F45 (Dimension theory in general topology). arXiv math.GN. Level 3: graduate.
+*True by definition.* MSC 54F45 (Dimension theory in general topology). arXiv math.GN. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A normal space passes the sphere test for n if every continuous map from a closed subset into the n-sphere extends over the whole space. Covering dimension at most n means every finite open cover has a finite open refinement with at most n + 1 sets through each point.
 
@@ -2890,7 +2890,7 @@
 
 **Remember:** A spectral space is quasi-compact with quasi-compact opens as a basis closed under finite ∩ and each irreducible closed set one point's closure; spectral maps continuously preserve them.
 
-*True by definition.* MSC 54F65 (Topological characterizations of particular spaces), 13A15, 14A05. arXiv math.AC, math.GN. Level 3: graduate.
+*True by definition.* MSC 54F65 (Topological characterizations of particular spaces), 13A15, 14A05. arXiv math.AC, math.GN. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A topological space X is spectral if it is quasi-compact (every open cover has a finite subcover), its quasi-compact open sets form a basis and are closed under finite intersections, and it is sober: every nonempty closed set that is not the union of two smaller closed sets is the closure of exactly one point. A spectral map is a continuous map under which the preimage of a quasi-compact open set is quasi-compact.
 
@@ -2908,7 +2908,7 @@
 
 **Remember:** In a spectral space, a Thomason subset is a union of closed sets with quasi-compact complements, and a specialization-closed set contains the closure of each of its points.
 
-*Rules out counterexamples. Confidence: medium.* MSC 54F65 (Topological characterizations of particular spaces), 13A15, 18G80. arXiv math.AC, math.CT. Level 3: graduate.
+*Rules out counterexamples. Confidence: medium.* MSC 54F65 (Topological characterizations of particular spaces), 13A15, 18G80. arXiv math.AC, math.CT. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A spectral space is a quasi-compact (every open cover has a finite subcover) sober (every irreducible closed set is the closure of one point) space whose quasi-compact open sets form a basis closed under finite intersections. In a spectral space X, a subset V is a Thomason subset if it is a union of closed sets Z whose complements X ∖ Z are quasi-compact. Equivalently, V is open in the Hochster dual of X, the space with the same points whose basic open sets are the complements of the quasi-compact open sets of X. A subset is closed under specialization if it contains the closure of each of its points.
 
@@ -2927,7 +2927,7 @@
 
 **Remember:** A compact Hausdorff space E is extremally disconnected if every continuous map E → Y lifts along every continuous surjection Z → Y of compact Hausdorff spaces.
 
-*True by definition.* MSC 54G05 (Extremally disconnected spaces, F-spaces, etc.), 54B30. arXiv math.GN. Level 3: graduate.
+*True by definition.* MSC 54G05 (Extremally disconnected spaces, F-spaces, etc.), 54B30. arXiv math.GN. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Call a compact Hausdorff space E extremally disconnected if it is projective among compact Hausdorff spaces. That is, every continuous map from E to Y lifts along every continuous surjection Z → Y of compact Hausdorff spaces.
 
@@ -2945,7 +2945,7 @@
 
 **Remember:** A space is scattered when every nonempty subset has an isolated point, one with a neighborhood meeting the subset in that point alone.
 
-*Rules out counterexamples. Confidence: medium.* MSC 54G12 (Scattered spaces), 28C15. arXiv math.GN. Level 3: graduate.
+*Rules out counterexamples. Confidence: medium.* MSC 54G12 (Scattered spaces), 28C15. arXiv math.GN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A space is scattered if every nonempty subset has an isolated point, one with a neighbourhood that meets the subset in that point alone. Total disconnectedness is weaker: it asks only that the connected components be single points.
 
@@ -2961,7 +2961,7 @@
 
 **Remember:** For a subgroup H of a topological group G, the coset space G/H has left cosets gH as points and takes a set of cosets to be open when its preimage in G is open.
 
-*Rules out counterexamples.* MSC 54H11 (Topological groups (topological aspects)), 54E35. arXiv math.GN. Level 3: graduate.
+*Rules out counterexamples.* MSC 54H11 (Topological groups (topological aspects)), 54E35. arXiv math.GN. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a subgroup H of a topological group G, the coset space G/H has the left cosets gH as points. A set of cosets is open when its preimage in G is open.
 
@@ -2977,7 +2977,7 @@
 
 **Remember:** A topological group's left uniformity calls x, y U-close if x⁻¹y ∈ U for neighborhoods U of 1; complete regularity separates points from disjoint closed sets by continuous maps to \[0, 1\].
 
-*True by definition.* MSC 54H11 (Topological groups (topological aspects)), 54D15, 54E15. arXiv math.GN, math.GR. Level 3: graduate.
+*True by definition.* MSC 54H11 (Topological groups (topological aspects)), 54D15, 54E15. arXiv math.GN, math.GR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The left uniformity of a topological group calls x and y U-close when x⁻¹y ∈ U, for each neighbourhood U of the identity. Completely regular means continuous functions into \[0, 1\] separate each point from each closed set that misses it.
 
@@ -2995,7 +2995,7 @@
 
 **Remember:** A pseudotopological space gives each ultrafilter limits with each principal ultrafilter at x having limit x, and continuous maps push ultrafilters to preserve those limits.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 18F60. arXiv math.GN, math.CT. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 18F60. arXiv math.GN, math.CT. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** Classically, a pseudotopological space assigns each ultrafilter on its underlying set a set of limits. For every x, the principal ultrafilter at x must have x among its limits. A map is continuous if it sends each convergent ultrafilter to an ultrafilter converging to the image of each original limit (our own).
 
@@ -3014,7 +3014,7 @@
 
 **Remember:** A sequential net assigns a nonempty set of values to each positive integer, and is Cauchy if every ε &gt; 0 gives N so any values at m, n ≥ N are less than ε apart.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 03F60, 54D55. arXiv math.GN, math.LO. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 03F60, 54D55. arXiv math.GN, math.LO. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A sequential net in X assigns a nonempty set of possible values in X to each positive integer. It is Cauchy if every ε&gt;0 admits N such that any values at indices m,n ≥ N are less than ε apart (our own).
 
@@ -3030,7 +3030,7 @@
 
 **Remember:** A subsequential space assigns sequence limits: constants converge to themselves, subsequences keep limits, and x is a limit if every subsequence has a further one converging to x.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 54B30, 18F60. arXiv math.GN, math.CT. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54A20 (Convergence in general topology (sequences, filters, limits, convergence spaces, nets, etc.)), 54B30, 18F60. arXiv math.GN, math.CT. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** A subsequential space specifies limits of sequences, subject to three rules. A constant sequence converges to its value, and every subsequence retains each limit of the original sequence. If every subsequence has a further subsequence converging to x, the original sequence converges to x.
 
@@ -3048,7 +3048,7 @@
 
 **Remember:** The Vietoris hyperspace 2ˣ of compact Hausdorff X holds nonempty closed sets, with basic opens of those inside U₁ ∪ … ∪ Uₙ meeting every Uᵢ, and 2ᶠ maps each closed set to its f-image.
 
-*True by definition. Confidence: medium.* MSC 54B20 (Hyperspaces in general topology), 54C10. arXiv math.DS, math.GN. Level 4: research.
+*True by definition. Confidence: medium.* MSC 54B20 (Hyperspaces in general topology), 54C10. arXiv math.DS, math.GN. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Vietoris hyperspace 2ˣ of a compact Hausdorff space X is the set of nonempty closed subsets. Its basic open set for open U₁,…,Uₙ holds the closed sets that lie in U₁ ∪ … ∪ Uₙ and meet each Uᵢ. A map f gives 2ᶠ, which sends each closed set to its image.
 
@@ -3066,7 +3066,7 @@
 
 **Remember:** Pointwise topology on sequences puts finitely many terms in open sets for basic opens; lower Vietoris topology on closed sets takes subbasic opens holding those meeting an open set.
 
-*True by definition.* MSC 54B20 (Hyperspaces in general topology). arXiv math.GN. Level 4: research.
+*True by definition.* MSC 54B20 (Hyperspaces in general topology). arXiv math.GN. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The pointwise topology on sequences in X has basic open sets that put finitely many terms in given open sets. The lower Vietoris topology on closed sets has subbasic open sets, each holding the closed sets that meet a given open set.
 
@@ -3084,7 +3084,7 @@
 
 **Remember:** The patch topology on a spectral space is generated by its compact open sets and their complements.
 
-*True by definition.* MSC 54B35 (Spectra in general topology). arXiv math.GN. Level 4: research.
+*True by definition.* MSC 54B35 (Spectra in general topology). arXiv math.GN. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A spectral space is compact, has a base of compact open sets closed under finite intersections, and is sober, a condition we omit. Its patch topology is generated by the compact open sets and their complements. A spectral map is a continuous map that pulls compact open sets back to compact open sets.
 
@@ -3102,7 +3102,7 @@
 
 **Remember:** A spectral map is a continuous map under which preimages of compact open sets stay compact open.
 
-*True by definition.* MSC 54B35 (Spectra in general topology). arXiv math.GN. Level 4: research.
+*True by definition.* MSC 54B35 (Spectra in general topology). arXiv math.GN. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** A spectral space is compact, has a base of compact open sets closed under finite intersections, and is sober, a condition we omit. Its patch topology is generated by the compact open sets and their complements. A spectral map is a continuous map that pulls compact open sets back to compact open sets.
 
@@ -3120,7 +3120,7 @@
 
 **Remember:** A space is open well-filtered if an open set containing the intersection of a nonempty ≪-filtered open family contains a member, where U ≪ V means any open cover of V finitely covers U.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54D10 (Lower separation axioms (T<sub>0</sub>--T<sub>3</sub>, etc.)), 06B35. arXiv math.GN. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54D10 (Lower separation axioms (T<sub>0</sub>--T<sub>3</sub>, etc.)), 06B35. arXiv math.GN. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For open sets, U is way below V, written U ≪ V, if every open cover of V has a finite subfamily covering U. A family of open sets is ≪-filtered if it is nonempty and any two members have a third member way below both. A space is open well-filtered if, whenever an open W contains the intersection of a ≪-filtered family, W contains a member.
 
@@ -3138,7 +3138,7 @@
 
 **Remember:** A map i : A → B has the left lifting property against p : E → F when each square pu = vi admits a continuous diagonal h : B → E with hi = u and ph = v.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54D10 (Lower separation axioms (T<sub>0</sub>--T<sub>3</sub>, etc.)), 54D15, 18A32. arXiv math.GN, math.CT. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54D10 (Lower separation axioms (T<sub>0</sub>--T<sub>3</sub>, etc.)), 54D15, 18A32. arXiv math.GN, math.CT. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** A map i:A→B has the left lifting property against p:E→F if each square pu=vi admits a continuous diagonal. For u:A→E and v:B→F, this means some h:B→E satisfies hi=u and ph=v.
 
@@ -3156,7 +3156,7 @@
 
 **Remember:** A map oscillates slowly if f(B(x, r)) has diameter &lt; ε outside a bounded set for all r, ε &gt; 0; the Higson compactification closes proper X in a \[0, 1\]-product for continuous such maps.
 
-*True by definition.* MSC 54D35 (Extensions of spaces (compactifications, supercompactifications, completions, etc.)). arXiv math.GN. Level 4: research.
+*True by definition.* MSC 54D35 (Extensions of spaces (compactifications, supercompactifications, completions, etc.)). arXiv math.GN. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A map f on a metric space oscillates slowly if it varies little on far-away balls of each fixed radius. Precisely, for each radius r and each ε &gt; 0, f(B(x,r)) has diameter below ε for all x outside some bounded set. The Higson compactification of a proper metric space X is its closure in a product of intervals, one for each continuous slowly oscillating map to \[0,1\].
 
@@ -3174,7 +3174,7 @@
 
 **Remember:** A realcompact space embeds as a closed subset of some product of copies of the real line ℝ.
 
-*True by definition.* MSC 54D60 (Realcompactness and realcompactification). arXiv math.GN. Level 4: research.
+*True by definition.* MSC 54D60 (Realcompactness and realcompactification). arXiv math.GN. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A realcompact space is one that embeds as a closed subset of a product of copies of the real line ℝ.
 
@@ -3192,7 +3192,7 @@
 
 **Remember:** For a preorder ≾, the upper topology is generated by complements of ↓x = {y ∣ y ≾ x}, the lower by complements of ↑x = {y ∣ x ≾ y}; lower continuity closes every ↓x, continuity both.
 
-*True by definition. Confidence: medium.* MSC 54F05 (Linearly ordered topological spaces, generalized ordered spaces, and partially ordered spaces), 54H12, 91B08. arXiv econ.TH, math.GN. Level 4: research.
+*True by definition. Confidence: medium.* MSC 54F05 (Linearly ordered topological spaces, generalized ordered spaces, and partially ordered spaces), 54H12, 91B08. arXiv econ.TH, math.GN. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** The upper topology of a preorder ≾ is generated by the complements of the sets ↓x = {y ∣ y ≾ x}. The lower topology is generated by the complements of the sets ↑x = {y ∣ x ≾ y}. The preorder is lower continuous for a topology if every ↓x is closed, and continuous if every ↑x is closed too.
 
@@ -3210,7 +3210,7 @@
 
 **Remember:** A nonempty space has small inductive dimension zero when its topology has a base of clopen sets, both closed and open.
 
-*Rules out counterexamples.* MSC 54F45 (Dimension theory in general topology). arXiv math.GN. Level 4: research.
+*Rules out counterexamples.* MSC 54F45 (Dimension theory in general topology). arXiv math.GN. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** A nonempty space has small inductive dimension zero when its clopen sets, those both closed and open, form a base for its topology.
 
@@ -3228,7 +3228,7 @@
 
 **Remember:** A continuous Lie group G-action is Palais proper if each x has a neighborhood U such that every y has a neighborhood V where {g ∈ G ∣ gU meets V} has compact closure.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54H15 (Transformation groups and semigroups (topological aspects)), 57S20, 55R10. arXiv math.GN, math.GT. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 54H15 (Transformation groups and semigroups (topological aspects)), 57S20, 55R10. arXiv math.GN, math.GT. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A continuous action of a Lie group G on a space X is Palais proper if each point x has a neighborhood U as follows. Every point y has a neighborhood V such that the elements g with gU meeting V form a subset of G with compact closure.
 

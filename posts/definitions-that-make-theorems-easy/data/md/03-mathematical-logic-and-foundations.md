@@ -2,7 +2,7 @@
 
 **Remember:** Two formulas are logically equivalent when every truth assignment to their letters gives both the same truth value.
 
-*True by definition.* MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 1: early undergraduate.
+*True by definition.* MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Two formulas are logically equivalent when they give the same truth value under every assignment of true or false to their letters. In other words, they compute the same truth function.
 
@@ -18,7 +18,7 @@
 
 **Remember:** A conjunctive normal form is an AND of clauses, where each clause is an OR of letters or negated letters.
 
-*True by definition.* MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 1: early undergraduate.
+*True by definition.* MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A conjunctive normal form is an AND of clauses. Each clause is an OR of letters or negated letters.
 
@@ -36,7 +36,7 @@
 
 **Remember:** A truth table lists every true-or-false assignment to a formula's finitely many letters alongside the formula's value.
 
-*True by definition.* MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 1: early undergraduate.
+*True by definition.* MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A truth table lists every assignment of true or false to the finitely many letters in a formula, with the formula's value in each row.
 
@@ -52,7 +52,7 @@
 
 **Remember:** A → B is false only when A is true and B is false, and a conclusion follows when no assignment makes all premises true and it false.
 
-*True by definition.* MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 1: early undergraduate.
+*True by definition.* MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The implication A → B is false exactly when A is true and B is false. A conclusion follows from premises when no assignment makes all the premises true and the conclusion false.
 
@@ -68,7 +68,7 @@
 
 **Remember:** A full disjunctive normal form is an OR of distinct AND-terms using every letter once, plain or negated, in fixed order.
 
-*True by definition.* MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 1: early undergraduate.
+*True by definition.* MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 1: early undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A full disjunctive normal form is an OR of distinct terms. Each term is an AND that uses every letter once, plain or negated, in a fixed order. An empty AND means true, and an empty OR means false.
 
@@ -86,7 +86,7 @@
 
 **Remember:** Modern logic reads 'all S are P' as ∀x (S(x) ⟹ P(x)) and 'no S are P' as ∀x (S(x) ⟹ ¬P(x)); contraries cannot both be true, nor subcontraries both false.
 
-*Rules out counterexamples.* MSC 03B10 (Classical first-order logic). arXiv math.LO. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 03B10 (Classical first-order logic). arXiv math.LO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The modern reading takes 'all S are P' as ∀x (S(x) ⟹ P(x)) and 'no S are P' as ∀x (S(x) ⟹ ¬P(x)). Two statements are contrary if they cannot both be true, and subcontrary if they cannot both be false.
 
@@ -105,7 +105,7 @@
 
 **Remember:** In modern logic, 'all S are P' means ∀x (S(x) ⟹ P(x)), carrying no existential import since it never asserts that some S exists.
 
-*Rules out counterexamples.* MSC 03B10 (Classical first-order logic). arXiv math.LO. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 03B10 (Classical first-order logic). arXiv math.LO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** In modern logic, 'all S are P' means ∀x (S(x) ⟹ P(x)). This reading has no existential import: it does not claim that some S exists.
 
@@ -125,7 +125,7 @@
 
 **Remember:** With distinct nonnegative integer labels on a countable set, a finite subset's binary code is the integer with 1-bits exactly at its members' labels.
 
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 1: early undergraduate.
+*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A set is countable when its elements carry distinct nonnegative integer labels. The binary code of a finite subset is the integer whose binary digits are 1 exactly at the labels of its members.
 
@@ -141,7 +141,7 @@
 
 **Remember:** The indicator of a subset of A is the function on A equal to 1 on the subset and 0 elsewhere.
 
-*True by definition.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 1: early undergraduate.
+*True by definition.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The indicator of a subset of A is the function on A that is 1 on the subset and 0 elsewhere.
 
@@ -157,7 +157,7 @@
 
 **Remember:** A set is countable if it is empty or the range of a natural-number-indexed list, with repeats allowed.
 
-*True by definition.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 1: early undergraduate.
+*True by definition.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A set is countable if it is empty or is the range of a list indexed by the natural numbers, with repeats allowed.
 
@@ -173,7 +173,7 @@
 
 **Remember:** Two sets have the same cardinality when a one-to-one correspondence pairs them off, regardless of subset containment.
 
-*True by definition.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 1: early undergraduate.
+*True by definition.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Two sets have the same cardinality when a one-to-one correspondence pairs them off. Size is measured only by pairing, not by whether one set contains the other.
 
@@ -191,7 +191,7 @@
 
 **Remember:** A set is countable when some injection maps it into the natural numbers, giving every element its own label.
 
-*True by definition.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 1: early undergraduate.
+*True by definition.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 1: early undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A set is countable if some injection sends it into the natural numbers, so that each element gets its own label.
 
@@ -207,7 +207,7 @@
 
 **Remember:** Identifying subsets of A with 0–1 indicator functions turns any map from A to its power set into an A-indexed table of 0–1 rows.
 
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 1: early undergraduate.
+*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Treat the power set of A as the set of indicator functions on A, which are 1 at members and 0 elsewhere. A function from A to the power set is then a table whose row x is a 0–1 sequence indexed by A.
 
@@ -223,7 +223,7 @@
 
 **Remember:** A right inverse of a product projection sends each factor value to a tuple whose coordinate at that factor equals that value.
 
-*Rules out counterexamples.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A point of a Cartesian product chooses one value in each factor, and a projection reads one coordinate. A right inverse of a projection sends each value of that factor to a point whose coordinate there is that value.
 
@@ -239,7 +239,7 @@
 
 **Remember:** The symmetric difference of two subsets of U is the subset whose 0–1 indicator function is the sum of their indicators modulo two.
 
-*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)), 06E20. arXiv math.LO, math.CO. Level 1: early undergraduate.
+*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)), 06E20. arXiv math.LO, math.CO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Describe a subset of U by its indicator, which is 1 on the subset and 0 elsewhere in U. The symmetric difference of two subsets is the subset whose indicator is the sum of their indicators modulo two.
 
@@ -259,7 +259,7 @@
 
 **Remember:** An equivalence relation R on S is reflexive with x R x for all x, symmetric, and transitive; the class of x is all y with x R y.
 
-*Rules out counterexamples.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)), 08A02. arXiv math.LO. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)), 08A02. arXiv math.LO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An equivalence relation R on a set S is reflexive (x R x for every x in S), symmetric and transitive. The class of x is the set of all y with x R y.
 
@@ -279,7 +279,7 @@
 
 **Remember:** The fiber of a value is the inputs mapping to it, and the domain's quotient has the nonempty fibers as its elements.
 
-*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate.
+*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The fiber of a value is the set of inputs that give it. The quotient of the domain has the nonempty fibers as its elements, one for each value in the image.
 
@@ -295,7 +295,7 @@
 
 **Remember:** A tuple is a function from coordinate labels to values, and tuples on disjoint label sets combine by uniting those functions.
 
-*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate.
+*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A tuple is a function from coordinate labels to values. Tuples on disjoint label sets combine by joining these functions into one, not by nesting them as ordered pairs.
 
@@ -313,7 +313,7 @@
 
 **Remember:** The indicator of a subset is the function equal to 1 on the subset and 0 outside it.
 
-*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate.
+*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The indicator of a subset is the function that is 1 on the subset and 0 off it.
 
@@ -331,7 +331,7 @@
 
 **Remember:** A function is injective when each output has at most one input, and a set's image is all outputs reached from it.
 
-*Rules out counterexamples.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A function is injective when each output has at most one input. The image of a set is the set of outputs reached from it.
 
@@ -347,7 +347,7 @@
 
 **Remember:** An integer is a class of natural-number pairs (a, b), with 0 allowed, read as a − b, equated by a + d = c + b and added coordinatewise.
 
-*True by definition. Confidence: medium.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)), 20M14. arXiv math.LO, math.GR. Level 1: early undergraduate.
+*True by definition. Confidence: medium.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)), 20M14. arXiv math.LO, math.GR. Level 1: early undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** An integer is a class of pairs (a, b) of natural numbers, with 0 allowed, read as a − b. Two pairs (a, b) and (c, d) are in the same class exactly when a + d = c + b. Addition adds pairs coordinate by coordinate.
 
@@ -366,7 +366,7 @@
 
 **Remember:** The Kuratowski ordered pair (a, b) is the set {{a}, {a, b}}.
 
-*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate.
+*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Kuratowski ordered pair (a, b) is the set {{a}, {a, b}}.
 
@@ -384,7 +384,7 @@
 
 **Remember:** A relation's image map sends each input subset to its related outputs, and composing relations composes their image maps.
 
-*True by definition. Confidence: medium.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate.
+*True by definition. Confidence: medium.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The image map of a relation from A to B sends each subset of A to the set of outputs related to its elements. The composite of two relations is the relation whose image map is the composite of their image maps.
 
@@ -400,7 +400,7 @@
 
 **Remember:** A mapping from X to Y is a relation R ⊆ X × Y pairing each x ∈ X with a unique y ∈ Y, satisfied vacuously by the empty relation when X is empty.
 
-*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)), 05A05. arXiv math.CO, math.LO. Level 1: early undergraduate.
+*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)), 05A05. arXiv math.CO, math.LO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A mapping from X to Y is a relation R ⊆ X × Y that relates each x in X to exactly one y in Y. When X is empty, the empty relation meets this condition vacuously.
 
@@ -421,7 +421,7 @@
 
 **Remember:** A quotient map q from S onto Q collapses equivalent elements so every class-constant function f on S factors uniquely as g ∘ q.
 
-*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate.
+*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** Let S be a set with an equivalence relation. A quotient map is a map q from S onto a set Q that sends equivalent elements to the same image. Every function f on S that is constant on classes must equal g ∘ q for exactly one function g on Q.
 
@@ -437,7 +437,7 @@
 
 **Remember:** Viewing subsets of U as yes–no membership tests makes union mean at least one yes, intersection mean all yes, and complement flip the answer.
 
-*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate.
+*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Identify a subset of a fixed set U with its yes-or-no membership test. Union asks whether at least one test says yes, intersection asks whether every test says yes, and complement reverses the answer.
 
@@ -453,7 +453,7 @@
 
 **Remember:** The reversed relation of f: A → B is all pairs (f(a), a), and a two-sided inverse is a map B → A undoing f in both orders.
 
-*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate.
+*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The reversed relation of a function f from A to B is the set of pairs (f(a), a) for a in A. A two-sided inverse of f is a function from B to A that undoes f in both orders.
 
@@ -469,7 +469,7 @@
 
 **Remember:** The disjoint union of an indexed family is all tagged pairs (i, x) with x in the i-th set, keeping shared elements distinct.
 
-*Rules out counterexamples.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The disjoint union of an indexed family consists of the pairs (i, x) with x in the i-th set, so each element carries a label saying which set it came from. An element shared by two sets becomes two different pairs.
 
@@ -485,7 +485,7 @@
 
 **Remember:** The intersection of a family of subsets of U is the points of U in every member, so the empty family imposes no condition and yields all of U.
 
-*Makes the theorem clean to state or prove.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)), 03B10. arXiv math.LO. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)), 03B10. arXiv math.LO. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The intersection of a family 𝓕 of subsets of U is the set of points of U that belong to every member of 𝓕. Each member is a requirement, so the empty family imposes none and its intersection is all of U.
 
@@ -504,7 +504,7 @@
 
 **Remember:** A function f is left cancellable when f ∘ u = f ∘ v forces u = v, and right cancellable when u ∘ f = v ∘ f forces u = v.
 
-*True by definition. Confidence: medium.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate.
+*True by definition. Confidence: medium.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 1: early undergraduate. Mechanism: Test Against Probes.
 
 **Definition.** A function f is left cancellable when f ∘ u = f ∘ v always forces u = v. It is right cancellable when u ∘ f = v ∘ f always forces u = v. Here u and v are any two functions that can be composed with f.
 
@@ -520,7 +520,7 @@
 
 **Remember:** A Dedekind algebra is a set N equal to its smallest subset containing o closed under an injective map s: N → N avoiding o.
 
-*True by definition.* MSC 03F30 (First-order arithmetic and fragments), 03E20. arXiv math.LO. Level 1: early undergraduate.
+*True by definition.* MSC 03F30 (First-order arithmetic and fragments), 03E20. arXiv math.LO. Level 1: early undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** A Dedekind algebra is a set N with an element o and an injective map s from N to N whose values never equal o. N must be the closure of o under s, the smallest set that contains o and is closed under s.
 
@@ -538,7 +538,7 @@
 
 **Remember:** Formulas are strings built from propositional variables, ⊥, and ⊤ via ¬B and bracketed (B ◦ C) for ◦ in {∧, ∨, →, ↔︎}.
 
-*Rules out counterexamples.* MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Formulas are the strings built from propositional variables, ⊥ and ⊤ by two rules. From B form ¬B, and from B and C form (B ◦ C), where ◦ is ∧, ∨, → or ↔︎. Each binary step adds its own pair of brackets.
 
@@ -556,7 +556,7 @@
 
 **Remember:** Implication introduction turns a proof of B from temporary assumption A, even if unused, into a proof of A → B with A discharged.
 
-*True by definition.* MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 2: later undergraduate.
+*True by definition.* MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** In natural deduction, the implication introduction rule turns a proof of B from a temporary assumption A into a proof of A → B. The rule discharges A, so the new proof no longer depends on A. The proof of B may leave A unused.
 
@@ -574,7 +574,7 @@
 
 **Remember:** A maximal consistent set proves no contradiction, turns inconsistent on adding any missing formula, and makes a letter true iff in it.
 
-*Rules out counterexamples.* MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** In classical propositional natural deduction, a set of formulas is consistent if no contradiction follows from it. It is maximal consistent if it is consistent and adding any missing formula makes it inconsistent. A maximal consistent set gives a truth assignment: a letter is true exactly when it belongs to the set.
 
@@ -590,7 +590,7 @@
 
 **Remember:** A natural deduction proof is a finite tree of rule steps with closed assumptions marked by their closing rule and unmarked leaves open.
 
-*True by definition.* MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 2: later undergraduate.
+*True by definition.* MSC 03B05 (Classical propositional logic). arXiv math.LO. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** In propositional natural deduction, a proof is a finite tree of rule applications, with each closed assumption marked by the rule that closes it. The unmarked leaves are the open assumptions.
 
@@ -608,7 +608,7 @@
 
 **Remember:** The valuation space is a product of two-point discrete spaces, one per variable, with each point a valuation giving their truth values.
 
-*True by definition.* MSC 03B05 (Classical propositional logic), 54B10. arXiv math.LO. Level 2: later undergraduate.
+*True by definition.* MSC 03B05 (Classical propositional logic), 54B10. arXiv math.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The valuation space is the product of two-point discrete spaces, one for each propositional variable. A valuation is a point of this space: its coordinates are the truth values of the variables.
 
@@ -624,7 +624,7 @@
 
 **Remember:** Proof-theoretic consequence means a finite-step proof derives it from premises; semantic consequence holds in every model of them.
 
-*True by definition.* MSC 03B10 (Classical first-order logic). arXiv math.LO. Level 2: later undergraduate.
+*True by definition.* MSC 03B10 (Classical first-order logic). arXiv math.LO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A formal proof is a finite list of steps. A sentence is a proof-theoretic consequence of premises if some formal proof derives it from them. It is a semantic consequence if it is true in every model of the premises.
 
@@ -640,7 +640,7 @@
 
 **Remember:** Universal introduction infers ∀x P(x) from P(c) only when constant c is fresh, appearing in neither P(x) nor any open assumption.
 
-*Rules out counterexamples.* MSC 03B10 (Classical first-order logic), 03C07. arXiv math.LO. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 03B10 (Classical first-order logic), 03C07. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A fresh name is a constant c that occurs neither in the open assumptions nor in P(x). In natural deduction, universal introduction infers ∀x P(x) from P(c) only when c is a fresh name. Such a name carries no information, so it can stand for any object.
 
@@ -656,7 +656,7 @@
 
 **Remember:** In standard first-order semantics, every structure has a nonempty domain D over which all individual variables range.
 
-*Rules out counterexamples.* MSC 03B10 (Classical first-order logic), 03B60. arXiv math.LO. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 03B10 (Classical first-order logic), 03B60. arXiv math.LO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** In standard first-order semantics, every structure has a domain D with at least one element, and individual variables range over D.
 
@@ -675,7 +675,7 @@
 
 **Remember:** In a sentence with quantifiers at the front, a Skolem function names an existential witness via a fresh function of prior universals, or a constant.
 
-*Makes the theorem clean to state or prove.* MSC 03B10 (Classical first-order logic), 03C07. arXiv math.LO. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 03B10 (Classical first-order logic), 03C07. arXiv math.LO. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Skolem function belongs to a sentence with all its quantifiers at the front. It names the witness for an existential variable as a function of the earlier universal variables. Each witness gets a fresh function symbol, or a fresh constant when no universal variable comes before it.
 
@@ -691,7 +691,7 @@
 
 **Remember:** The canonical Kripke model orders prime theories by ⊆ with atoms true by membership, where prime means consistent, proof-closed, and splitting B ∨ C.
 
-*Rules out counterexamples.* MSC 03B20 (Subsystems of classical logic (including intuitionistic logic)), 03F55. arXiv math.LO. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 03B20 (Subsystems of classical logic (including intuitionistic logic)), 03F55. arXiv math.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A prime theory is a consistent set of formulas that contains everything it proves, and contains B or C whenever it contains B ∨ C. The canonical Kripke model takes these theories as worlds, ordered by inclusion, with an atom true at a world exactly when the world contains it.
 
@@ -709,7 +709,7 @@
 
 **Remember:** The Church numeral for n is λf x. f(f(⋯(f x))), applying a given function f to x n times.
 
-*True by definition.* MSC 03B40 (Combinatory logic and lambda calculus), 68N18. arXiv cs.LO. Level 2: later undergraduate.
+*True by definition.* MSC 03B40 (Combinatory logic and lambda calculus), 68N18. arXiv cs.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Church numeral for n is λf x. f(f(⋯(f x))), the function that applies f to x n times.
 
@@ -727,7 +727,7 @@
 
 **Remember:** With Church numeral n applying a function n times, the Church product of m and n is λf. m (n f), repeating the n-fold iterate m times.
 
-*True by definition. Confidence: medium.* MSC 03B40 (Combinatory logic and lambda calculus). arXiv cs.LO, math.LO. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 03B40 (Combinatory logic and lambda calculus). arXiv cs.LO, math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Church numeral for n is the operation that applies a function n times. The Church product of m and n is λf. m (n f), which repeats the n-fold iterate m times.
 
@@ -743,7 +743,7 @@
 
 **Remember:** A Church list is its right fold taking combiner c and seed n, returning n when empty or c on x and tail's fold, so append is λc n. l c (r c n).
 
-*True by definition.* MSC 03B40 (Combinatory logic and lambda calculus), 68N18. arXiv cs.LO, math.LO. Level 2: later undergraduate.
+*True by definition.* MSC 03B40 (Combinatory logic and lambda calculus), 68N18. arXiv cs.LO, math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Church list is its own right fold: it takes a combining function c and a seed n. The empty list returns n, and x prepended to a tail returns c applied to x and the tail's fold. The append of lists l and r is λc n. l c (r c n).
 
@@ -759,7 +759,7 @@
 
 **Remember:** A Scott numeral takes zero and successor handlers, with zero Z = λz s. z and the successor of n as λz s. s n handing n straight to s.
 
-*True by definition.* MSC 03B40 (Combinatory logic and lambda calculus), 68N18. arXiv cs.LO, cs.PL. Level 2: later undergraduate.
+*True by definition.* MSC 03B40 (Combinatory logic and lambda calculus), 68N18. arXiv cs.LO, cs.PL. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Scott numeral takes a zero handler and a successor handler: zero is Z = λz s. z, and the successor of n is λz s. s n. So a successor hands its stored predecessor n straight to the successor handler.
 
@@ -775,7 +775,7 @@
 
 **Remember:** Substituting R for y in lambda term M is defined when no free variable of R falls under a λ in M binding it; α-equivalence renames bound variables.
 
-*Makes the theorem clean to state or prove.* MSC 03B40 (Combinatory logic and lambda calculus), 68N18. arXiv math.LO, cs.LO. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 03B40 (Combinatory logic and lambda calculus), 68N18. arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Substituting R for y in a lambda term M is defined only when no free variable of R falls under a λ in M that binds it. Two terms are α-equivalent when they differ only by renaming bound variables, as λx.x and λz.z do.
 
@@ -793,7 +793,7 @@
 
 **Remember:** A filtration through finite subformula-closed Γ merges Γ-agreeing worlds, keeps Γ-atoms, lets C see D if some member sees one, and requires □A ∈ Γ on C to give A on D.
 
-*True by definition.* MSC 03B45 (Modal logic (including the logic of norms)). arXiv math.LO, cs.LO. Level 2: later undergraduate.
+*True by definition.* MSC 03B45 (Modal logic (including the logic of norms)). arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A filtration of a Kripke model through a finite set Γ of formulas, closed under subformulas, merges worlds that agree on every formula in Γ. It keeps the truth values of atoms in Γ, and class C sees class D whenever a world in C sees a world in D. Class C may see class D only if A holds throughout D whenever □A in Γ holds throughout C.
 
@@ -811,7 +811,7 @@
 
 **Remember:** The canonical model of K takes maximal K-consistent sets as worlds, with w seeing v when v holds every A with □A ∈ w and atoms true by membership.
 
-*True by definition.* MSC 03B45 (Modal logic (including the logic of norms)). arXiv math.LO, cs.LO. Level 2: later undergraduate.
+*True by definition.* MSC 03B45 (Modal logic (including the logic of norms)). arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The canonical model of K has the maximal K-consistent sets of formulas as worlds. World w sees v when v contains every A with □A in w, and an atom holds at w when w contains it.
 
@@ -830,7 +830,7 @@
 
 **Remember:** A back-and-forth family is a nonempty set of finite-subset bijections preserving and reflecting basic formulas, each extendable in the family to any object on either side.
 
-*True by definition.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate.
+*True by definition.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A back-and-forth family is a nonempty set of bijections between finite subsets of two structures, each preserving and reflecting all basic formulas. Every map in the family extends, inside the family, to include any chosen object on either side.
 
@@ -846,7 +846,7 @@
 
 **Remember:** Capture-free substitution replaces free occurrences of x by t after renaming any capturing bound variable to a name absent from both formula and t.
 
-*Rules out counterexamples.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Capture-free substitution replaces the free occurrences of x by a term t, after renaming any bound variable that would bind a variable of t. The new name must be absent from both the formula and t.
 
@@ -862,7 +862,7 @@
 
 **Remember:** An elementary substructure matches the larger structure on first-order formulas with its parameters; an elementary chain has each stage elementary in every later one.
 
-*Rules out counterexamples.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A substructure is elementary if it agrees with the larger structure on all first-order formulas with parameters from the substructure. A chain of structures is elementary when each stage is an elementary substructure of every later stage.
 
@@ -880,7 +880,7 @@
 
 **Remember:** A definable set of a structure is the set of tuples satisfying some first-order formula, which may use quantifiers beyond basic facts with AND, OR, and NOT.
 
-*Rules out counterexamples.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A definable set of a fixed structure is the set of tuples that satisfy some first-order formula. The formula may use quantifiers, and not only basic facts joined by AND, OR and NOT.
 
@@ -898,7 +898,7 @@
 
 **Remember:** For each positive integer n, the size sentence says at least n pairwise distinct objects exist; a structure is infinite exactly when all hold.
 
-*Makes the theorem clean to state or prove.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For each positive integer n, the size sentence for n says that there are at least n pairwise distinct objects. A structure is infinite exactly when it satisfies every size sentence.
 
@@ -914,7 +914,7 @@
 
 **Remember:** In a language with equality, the size sentence for positive integer n asserts at least n pairwise distinct objects; all hold iff the structure is infinite.
 
-*Makes the theorem clean to state or prove.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** In a language with equality, the size sentence for a positive integer n says that there are at least n pairwise distinct objects. A structure is infinite exactly when it satisfies every size sentence.
 
@@ -930,7 +930,7 @@
 
 **Remember:** A reduct keeps the same set of objects and the same meanings for symbols of a smaller language, forgetting the rest.
 
-*Rules out counterexamples.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A reduct keeps the same set of objects and the same meanings for the symbols of a smaller language. It forgets the other symbols rather than removing objects.
 
@@ -946,7 +946,7 @@
 
 **Remember:** An isomorphism is a bijection respecting named constants and functions that both preserves and reflects every relation; a bijective homomorphism only preserves them.
 
-*Rules out counterexamples.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An isomorphism is a bijection that respects the named constants and functions and both preserves and reflects every relation. A bijective homomorphism only preserves relations.
 
@@ -964,7 +964,7 @@
 
 **Remember:** A substructure N of M passes the Tarski–Vaught test if every formula with parameters from N having a solution in M has one in N, with truth checked in M.
 
-*Makes the theorem clean to state or prove.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A substructure N of M passes the Tarski–Vaught test if, whenever a formula with parameters from N has a solution in M, some solution lies in N. Truth is always checked in M.
 
@@ -982,7 +982,7 @@
 
 **Remember:** The characteristic sentence of an n-object structure asserts distinct x₁, …, xₙ form the domain and satisfy all constant, function, and true-or-false relation facts.
 
-*Makes the theorem clean to state or prove.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The characteristic sentence of an n-object structure says that distinct x₁, …, xₙ exist and make up the whole domain (our own construction). It also says that they satisfy every recorded fact. The facts are all values of constants and functions and, for each relation and tuple, whether it holds or fails.
 
@@ -1002,7 +1002,7 @@
 
 **Remember:** In a language with equality, a structure's atomic diagram names every object and lists every true atomic statement and the negation of every false one.
 
-*Rules out counterexamples.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** In a language with equality, the atomic diagram of a structure gives each object its own name. It lists every true atomic statement about the named terms and the negation of every false one.
 
@@ -1018,7 +1018,7 @@
 
 **Remember:** A substructure is a subset containing all named constants and closed under all functions, with functions and relations restricted from the larger structure.
 
-*Rules out counterexamples.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A substructure is a subset that contains the named constants and is closed under the functions. Its functions and relations are exactly those of the larger structure, restricted to the subset.
 
@@ -1034,7 +1034,7 @@
 
 **Remember:** Satisfaction recursively relates formulas to variable assignments, with ∀x φ holding when all x-reassignments satisfy φ and sentences true under every assignment.
 
-*Makes the theorem clean to state or prove.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 03C07 (Basic properties of first-order languages and structures). arXiv math.LO. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Satisfaction is a relation between formulas and assignments, which give an object to each variable. It is defined by recursion on the formula: for example, an assignment satisfies ∀x φ when every reassignment of x satisfies φ. A sentence is true when every assignment satisfies it.
 
@@ -1050,7 +1050,7 @@
 
 **Remember:** True arithmetic is all first-order sentences true in ℕ; the extended theory adds a fresh constant c satisfying c &gt; 0, c &gt; 1, c &gt; 2, and so on.
 
-*Makes the theorem clean to state or prove.* MSC 03C62 (Models of arithmetic and set theory), 03C07. arXiv math.LO. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 03C62 (Models of arithmetic and set theory), 03C07. arXiv math.LO. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** True arithmetic is the set of all first-order sentences true in ℕ. The extended theory adds a fresh constant c and the sentences c &gt; 0, c &gt; 1, c &gt; 2, and so on.
 
@@ -1068,7 +1068,7 @@
 
 **Remember:** To a model M, a set a is countable when M contains an injection from a into M's own natural numbers.
 
-*True by definition.* MSC 03C62 (Models of arithmetic and set theory), 03C15. arXiv math.LO. Level 2: later undergraduate.
+*True by definition.* MSC 03C62 (Models of arithmetic and set theory), 03C15. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A model M regards a set a as countable if M contains an injection from a into M’s own natural numbers.
 
@@ -1084,7 +1084,7 @@
 
 **Remember:** A decision algorithm for a property of encoded sentences is a Turing machine halting on every code and accepting exactly those with the property.
 
-*Makes the theorem clean to state or prove.* MSC 03D10 (Turing machines and related notions), 03D35, 03B10. arXiv math.LO, cs.LO. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 03D10 (Turing machines and related notions), 03D35, 03B10. arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A decision algorithm for a property of encoded sentences is a Turing machine that halts on every sentence code. It accepts exactly the codes of sentences with that property.
 
@@ -1103,7 +1103,7 @@
 
 **Remember:** A numerical function is computable when a Turing machine halts with its value on the domain and diverges elsewhere, returning 1 for yes and 0 for no on decision problems.
 
-*Makes the theorem clean to state or prove.* MSC 03D10 (Turing machines and related notions), 03D35, 03B10. arXiv math.LO, cs.LO. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 03D10 (Turing machines and related notions), 03D35, 03B10. arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A numerical function is computable if some Turing machine halts with its value on every input in its domain and diverges elsewhere. For a decision problem, the function returns 1 for yes and 0 for no on every input.
 
@@ -1122,7 +1122,7 @@
 
 **Remember:** A nondeterministic Turing machine has finitely many move choices per step and accepts a word if some finite sequence of moves accepts.
 
-*True by definition.* MSC 03D10 (Turing machines and related notions). arXiv math.LO. Level 2: later undergraduate.
+*True by definition.* MSC 03D10 (Turing machines and related notions). arXiv math.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A nondeterministic Turing machine can have several possible next moves, with finitely many choices at each step. It recognizes a word if some finite sequence of moves reaches acceptance, regardless of what other sequences do.
 
@@ -1138,7 +1138,7 @@
 
 **Remember:** The self-halting set consists of the program codes e whose program e halts when run on input e.
 
-*True by definition.* MSC 03D10 (Turing machines and related notions). arXiv math.LO. Level 2: later undergraduate.
+*True by definition.* MSC 03D10 (Turing machines and related notions). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The self-halting set consists of the program codes e for which program e halts when run on its own code e.
 
@@ -1154,7 +1154,7 @@
 
 **Remember:** A disciplined Turing machine keeps its left end marker, halts in one state on the first input cell, and formats outputs like inputs.
 
-*True by definition.* MSC 03D10 (Turing machines and related notions). arXiv math.LO. Level 2: later undergraduate.
+*True by definition.* MSC 03D10 (Turing machines and related notions). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A disciplined Turing machine keeps its left end marker and never moves past it. It halts in one designated halt state with its head on the first input cell. Its numerical output uses the same tape format as a numerical input.
 
@@ -1170,7 +1170,7 @@
 
 **Remember:** A unary partial computable function halts on its domain and diverges outside it, and one program computes an effective list fₙ(x) from n and x.
 
-*Makes the theorem clean to state or prove.* MSC 03D20 (Recursive functions and relations, subrecursive hierarchies), 03D45. arXiv math.LO, cs.LO. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 03D20 (Recursive functions and relations, subrecursive hierarchies), 03D45. arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A unary partial computable function is one computed by a program that halts with its value on every input in its domain and diverges elsewhere. An effective list of such functions is a list f₀, f₁, … where one program computes fₙ(x) from n and x.
 
@@ -1188,7 +1188,7 @@
 
 **Remember:** A specialization of a register-machine program fixes its first inputs by loading them before running the instructions on the rest.
 
-*Makes the theorem clean to state or prove.* MSC 03D20 (Recursive functions and relations, subrecursive hierarchies), 03D10. arXiv math.LO. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 03D20 (Recursive functions and relations, subrecursive hierarchies), 03D10. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A specialization of a register-machine program fixes its first few inputs to given values. The specialized program loads those values, then runs the original instructions on the remaining inputs.
 
@@ -1204,7 +1204,7 @@
 
 **Remember:** In an acceptable numbering with universal simulation and specialization, a fixed point of F is an index e where programs e and F(e) compute the same partial function.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03D20 (Recursive functions and relations, subrecursive hierarchies), 03D45. arXiv math.LO, cs.LO. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03D20 (Recursive functions and relations, subrecursive hierarchies), 03D45. arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A fixed point of a program transformation F is an index e such that programs e and F(e) compute the same partial function. Indices come from an acceptable numbering, one with universal simulation and effective specialization of parameters.
 
@@ -1222,7 +1222,7 @@
 
 **Remember:** A computably enumerable set has a program accepting just its members, and a primitive recursive enumeration is a primitive recursive function with that range.
 
-*Rules out counterexamples.* MSC 03D25 (Recursively (computably) enumerable sets and degrees), 03D20. arXiv math.LO. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 03D25 (Recursively (computably) enumerable sets and degrees), 03D20. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A set is computably enumerable if some program accepts exactly its members. A primitive recursive enumeration of the set is a primitive recursive function whose range is exactly the set. Such a function is defined on every input, so every output must be a member.
 
@@ -1238,7 +1238,7 @@
 
 **Remember:** A sequence of sets is uniformly computably enumerable when one recognizer accepts a pair (n, x) precisely when x lies in the nth set.
 
-*Rules out counterexamples. Confidence: medium.* MSC 03D25 (Recursively (computably) enumerable sets and degrees), 03D10. arXiv math.LO. Level 2: later undergraduate.
+*Rules out counterexamples. Confidence: medium.* MSC 03D25 (Recursively (computably) enumerable sets and degrees), 03D10. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A sequence of sets is uniformly computably enumerable when one recognizer takes both the set number and the candidate member as input. It accepts exactly when that member is in the numbered set.
 
@@ -1254,7 +1254,7 @@
 
 **Remember:** A set of natural numbers is computably enumerable if it is the domain of a partial computable function, rather than a total computable range or empty.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03D25 (Recursively (computably) enumerable sets and degrees). arXiv math.LO, cs.LO. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03D25 (Recursively (computably) enumerable sets and degrees). arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A set S of natural numbers is computably enumerable if some partial computable function is defined exactly on S. An older definition says S is the range of a total computable function, or S is empty.
 
@@ -1272,7 +1272,7 @@
 
 **Remember:** A set of natural numbers is computably enumerable if it is the halting domain of some program, rather than a listing of outputs.
 
-*True by definition. Confidence: medium.* MSC 03D25 (Recursively (computably) enumerable sets and degrees). arXiv math.LO, cs.LO. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 03D25 (Recursively (computably) enumerable sets and degrees). arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A set of natural numbers is computably enumerable if it is the domain of a partial computable function, that is, the set of inputs on which some program halts. The listing definition uses the set of outputs instead.
 
@@ -1288,7 +1288,7 @@
 
 **Remember:** An increasing computable enumeration of a set is a total computable function with strictly increasing outputs whose range is that set.
 
-*True by definition.* MSC 03D25 (Recursively (computably) enumerable sets and degrees), 03D10. arXiv math.LO. Level 2: later undergraduate.
+*True by definition.* MSC 03D25 (Recursively (computably) enumerable sets and degrees), 03D10. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An increasing computable enumeration of a set is a total computable function whose outputs strictly increase and whose range is the set.
 
@@ -1304,7 +1304,7 @@
 
 **Remember:** A set is computably enumerable if a program halts exactly on its members, and the self-halting set consists of codes halting on their own code.
 
-*True by definition.* MSC 03D25 (Recursively (computably) enumerable sets and degrees), 03D10. arXiv math.LO. Level 2: later undergraduate.
+*True by definition.* MSC 03D25 (Recursively (computably) enumerable sets and degrees), 03D10. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A set is computably enumerable if some program halts exactly on its members. The self-halting set contains the codes of all programs that halt when given their own code.
 
@@ -1320,7 +1320,7 @@
 
 **Remember:** A many-one reduction from A to B is a total computable function f satisfying x ∈ A if and only if f(x) ∈ B.
 
-*Rules out counterexamples.* MSC 03D30 (Other degrees and reducibilities in computability and recursion theory), 03D10. arXiv math.LO. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 03D30 (Other degrees and reducibilities in computability and recursion theory), 03D10. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A many-one reduction from A to B is a computable function f defined on every input. It must satisfy x ∈ A exactly when f(x) ∈ B.
 
@@ -1336,7 +1336,7 @@
 
 **Remember:** A program property is semantic when it depends only on the computed partial function, and nontrivial when some programs have it and some do not.
 
-*Rules out counterexamples.* MSC 03D35 (Undecidability and degrees of sets of sentences), 03D20. arXiv math.LO, cs.LO. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 03D35 (Undecidability and degrees of sets of sentences), 03D20. arXiv math.LO, cs.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A property of programs is semantic if it depends only on the partial function that a program computes. It is nontrivial if some programs have it and some do not.
 
@@ -1354,7 +1354,7 @@
 
 **Remember:** A von Neumann ordinal contains every member of its elements and is well-ordered by ∈, with α &lt; β meaning α ∈ β and successor α ∪ {α}.
 
-*True by definition.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate.
+*True by definition.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A von Neumann ordinal is a set that contains every member of its elements and is well-ordered by membership. One ordinal is smaller than another when it is a member of it. The successor of α is α ∪ {α}.
 
@@ -1370,7 +1370,7 @@
 
 **Remember:** The cardinal power μ<sup>κ</sup> is the size of the set of all functions from a set of size κ to a set of size μ.
 
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** μ to the power κ is the size of the set of all functions from a set of size κ to a set of size μ. Defining powers by recursion, as repeated multiplication, works only for natural numbers.
 
@@ -1388,7 +1388,7 @@
 
 **Remember:** For cardinals μ and κ, μ<sup>κ</sup> is the size of the set of all functions from a set of size κ to a set of size μ.
 
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** μ to the power κ is the size of the set of all functions from a set of size κ to a set of size μ. Defining powers by recursion, as repeated multiplication, works only for natural numbers.
 
@@ -1406,7 +1406,7 @@
 
 **Remember:** For sets A and B of sizes a and b, the cardinal sum a + b is the size of their 0/1-tagged disjoint union, and ab is the size of A × B.
 
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For sets A and B of sizes a and b, the cardinal sum a + b is the size of their disjoint union. Each element of the disjoint union carries a tag 0 or 1 for its summand, even when A = B. The cardinal product ab is the size of A × B.
 
@@ -1424,7 +1424,7 @@
 
 **Remember:** A set is Dedekind-infinite when it is in one-to-one correspondence with a proper subset of itself, and Dedekind-finite otherwise.
 
-*Makes the theorem clean to state or prove.* MSC 03E10 (Ordinal and cardinal numbers), 03E25. arXiv math.LO. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 03E10 (Ordinal and cardinal numbers), 03E25. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A set is Dedekind-infinite if it is in one-to-one correspondence with a proper subset of itself. For example, the natural numbers correspond to the even numbers. A set is Dedekind-finite if this is not possible.
 
@@ -1442,7 +1442,7 @@
 
 **Remember:** With the axiom of choice, the cardinal of a set X is the least ordinal in bijection with X.
 
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers), 03E25. arXiv math.LO. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers), 03E25. arXiv math.LO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Assuming choice, the cardinal of a set X is the least ordinal in bijection with X.
 
@@ -1458,7 +1458,7 @@
 
 **Remember:** For ordinals α &gt; 0 and β, α<sup>β</sup> is the order type of functions from β to α with finitely many nonzero values, compared at the greatest differing index.
 
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The ordinal power α to the power β, for ordinals α &gt; 0 and β, is the order type of the following ordered set. Its elements are the functions from β to α with finitely many nonzero values. Two distinct functions are compared by their values at the greatest index where they differ.
 
@@ -1474,7 +1474,7 @@
 
 **Remember:** A set is countable when it is empty or covered by a sequence indexed by the natural numbers, with repeats allowed.
 
-*True by definition.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate.
+*True by definition.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A set is countable if it is empty or some list indexed by the natural numbers covers it, with repeats allowed.
 
@@ -1492,7 +1492,7 @@
 
 **Remember:** A Cantor normal form of α is a finite sum of terms ω<sup>β</sup> · c equal to α, with strictly decreasing ordinals β, positive integers c, and empty sum 0.
 
-*Rules out counterexamples.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Cantor normal form for α is a finite ordinal sum equal to α. Its terms have the form ωᵝ · c with strictly decreasing ordinal exponents β and positive integer coefficients c. The empty sum represents zero.
 
@@ -1510,7 +1510,7 @@
 
 **Remember:** Lexicographic order compares at the least differing index, whereas ordinal power α<sup>β</sup> orders functions β → α with finitely many nonzero values at the greatest.
 
-*Rules out counterexamples. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers), 06A05. arXiv math.LO. Level 2: later undergraduate.
+*Rules out counterexamples. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers), 06A05. arXiv math.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The lexicographic order compares two families at the least index where they differ, using the order of that factor. Cantor's ordinal power αᵝ uses only the functions from β to α with finitely many nonzero values. It compares two such functions at the greatest index where they differ.
 
@@ -1529,7 +1529,7 @@
 
 **Remember:** The ordinal product α · β is the order type of pairs (a, b) ∈ α × β ordered by second coordinate first, breaking ties by the first.
 
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Define α · β as the order type of the set of pairs (a, b) with a in α and b in β. Compare two pairs by their second coordinates first, and use the first coordinates only to break ties. The usual alternative defines α · β by recursion on β, adding a copy of α at each successor step.
 
@@ -1545,7 +1545,7 @@
 
 **Remember:** The ordinal sum α + β places a copy of β after a copy of α, while the product α · β replaces each point of β with an ordered copy of α.
 
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Define α · β by replacing each point of β with an ordered copy of α. Define α + β by placing a copy of β after a copy of α. The usual alternative defines both operations by transfinite recursion.
 
@@ -1561,7 +1561,7 @@
 
 **Remember:** The ordinal sum α + β is the order type of disjoint ordered copies of α and β with every element of α preceding every element of β.
 
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The ordinal sum α + β is the order type of disjoint copies of α and β with their original orders. Every point of the α copy precedes every point of the β copy.
 
@@ -1577,7 +1577,7 @@
 
 **Remember:** For ordinals α and β, the ordinal sum α + β is the order type of a copy of α followed by a copy of β.
 
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** For ordinals α and β, α + β is the order type of a copy of α followed by a copy of β (our own).
 
@@ -1593,7 +1593,7 @@
 
 **Remember:** A von Neumann ordinal contains every member of its elements and is well-ordered by ∈, and the natural numbers start at ∅ with successor n ∪ {n}.
 
-*True by definition.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate.
+*True by definition.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A von Neumann ordinal is a set that contains every member of its elements and is well-ordered by membership. The von Neumann natural numbers start at the empty set, and the successor of n is n ∪ {n}.
 
@@ -1609,7 +1609,7 @@
 
 **Remember:** The ternary code of a subset of the positive integers is a base-three fraction with nth digit 2 if n belongs to it and 0 otherwise.
 
-*Rules out counterexamples.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The ternary code of a subset of the positive integers is a real number written as a base-three fraction. Its digit in position n is 2 if n belongs to the subset, and 0 otherwise.
 
@@ -1627,7 +1627,7 @@
 
 **Remember:** A von Neumann ordinal is a transitive set well-ordered by ∈, and ordinals are ordered by inclusion so α ≤ β means α ⊆ β.
 
-*True by definition.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate.
+*True by definition.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A von Neumann ordinal is a transitive set, one containing every member of each of its elements, that membership well-orders. Ordinals are compared by inclusion, so α ≤ β means α ⊆ β.
 
@@ -1643,7 +1643,7 @@
 
 **Remember:** A von Neumann ordinal is a transitive set well-ordered by ∈, and a limit ordinal is a nonzero ordinal not of the form β ∪ {β}.
 
-*True by definition.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate.
+*True by definition.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A von Neumann ordinal is a transitive set that membership well-orders, where transitive means that every member of a member is a member. So each ordinal is the set of all smaller ordinals. A limit ordinal is a nonzero ordinal that is not a successor β ∪ {β} (our own).
 
@@ -1662,7 +1662,7 @@
 
 **Remember:** A von Neumann ordinal is a transitive set strictly well-ordered by ∈, so it equals the set of all ordinals below it.
 
-*Makes the theorem clean to state or prove.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A von Neumann ordinal is a transitive set that membership strictly well-orders. A set is transitive if it contains every element of each member (our own). So each ordinal is the set of the ordinals below it (our own).
 
@@ -1678,7 +1678,7 @@
 
 **Remember:** A von Neumann ordinal is a transitive set strictly well-ordered by ∈, where strictness forbids any ordinal from belonging to itself.
 
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A von Neumann ordinal is a transitive set that membership strictly well-orders. A set is transitive if it contains every element of each member (our own). Strictness means no member is a member of itself, so no ordinal belongs to itself (our own).
 
@@ -1694,7 +1694,7 @@
 
 **Remember:** A well-order is a total order in which every nonempty subset, or nonempty subclass for a class, has a least element.
 
-*True by definition.* MSC 03E10 (Ordinal and cardinal numbers), 06A05. arXiv math.LO. Level 2: later undergraduate.
+*True by definition.* MSC 03E10 (Ordinal and cardinal numbers), 06A05. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A well-order is a total order in which every nonempty subset, or every nonempty subclass for a class (our own), has a least element.
 
@@ -1715,7 +1715,7 @@
 
 **Remember:** A partition groups a set into nonempty blocks, and one refines another when its same-block relation lies inside the other's.
 
-*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 2: later undergraduate.
+*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)). arXiv math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A partition splits a set into nonempty blocks and is recorded as the relation of pairs lying in the same block. One partition refines another exactly when its relation is contained in the other's.
 
@@ -1731,7 +1731,7 @@
 
 **Remember:** A well-order gives every nonempty subset a least element, and an end extension keeps the old order while placing every new point after all old ones.
 
-*Rules out counterexamples.* MSC 03E25 (Axiom of choice and related propositions), 03E10. arXiv math.LO. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 03E25 (Axiom of choice and related propositions), 03E10. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A well-order is a total order in which every nonempty subset has a least element. An end extension of a well-ordered subset keeps the old order and places every new point after all old points.
 
@@ -1747,7 +1747,7 @@
 
 **Remember:** A right inverse of a surjection f picks one input from each fiber, the nonempty set of inputs mapped to a target value.
 
-*True by definition.* MSC 03E25 (Axiom of choice and related propositions), 03E20. arXiv math.LO. Level 2: later undergraduate.
+*True by definition.* MSC 03E25 (Axiom of choice and related propositions), 03E20. arXiv math.LO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The fiber of a surjection f over a target value y is the nonempty set of inputs that f sends to y. A right inverse of f picks one input from each fiber.
 
@@ -1763,7 +1763,7 @@
 
 **Remember:** The Cartesian product of an indexed family of sets is the set of functions choosing one element from each index's set.
 
-*True by definition.* MSC 03E25 (Axiom of choice and related propositions), 03E20. arXiv math.LO. Level 2: later undergraduate.
+*True by definition.* MSC 03E25 (Axiom of choice and related propositions), 03E20. arXiv math.LO. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Cartesian product of an indexed family of sets is the set of functions that pick, for each index, an element of that index's set.
 
@@ -1779,7 +1779,7 @@
 
 **Remember:** A family of subsets has finite character when a set lies in it exactly when all its finite subsets do.
 
-*True by definition.* MSC 03E25 (Axiom of choice and related propositions), 15A03. arXiv math.LO. Level 2: later undergraduate.
+*True by definition.* MSC 03E25 (Axiom of choice and related propositions), 15A03. arXiv math.LO. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A family of subsets of a set has finite character if a set belongs to it exactly when all its finite subsets belong.
 
@@ -1797,7 +1797,7 @@
 
 **Remember:** A chain in a partially ordered set is a subset of pairwise comparable elements, and those containing a given chain are ordered by inclusion.
 
-*True by definition.* MSC 03E25 (Axiom of choice and related propositions), 06A06. arXiv math.LO. Level 2: later undergraduate.
+*True by definition.* MSC 03E25 (Axiom of choice and related propositions), 06A06. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A chain in a partially ordered set is a subset in which every two elements are comparable. Order the chains that contain a given chain by inclusion.
 
@@ -1815,7 +1815,7 @@
 
 **Remember:** Zorn's lemma requires every chain of pairwise comparable elements in P to have an upper bound in P, including the empty chain that every element bounds.
 
-*True by definition.* MSC 03E25 (Axiom of choice and related propositions). arXiv math.LO. Level 2: later undergraduate.
+*True by definition.* MSC 03E25 (Axiom of choice and related propositions). arXiv math.LO. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Zorn's lemma requires every chain of P, a subset of pairwise comparable elements, to have an upper bound in P. This includes the empty chain, which every element of P bounds.
 
@@ -1833,7 +1833,7 @@
 
 **Remember:** A well-order is a total order where every nonempty subset has a least element, giving a canonical choice from each nonempty subset.
 
-*True by definition.* MSC 03E25 (Axiom of choice and related propositions), 03E10. arXiv math.LO. Level 2: later undergraduate.
+*True by definition.* MSC 03E25 (Axiom of choice and related propositions), 03E10. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A well-order is a total order in which each nonempty subset has a least element. So it chooses one element from every nonempty subset, its least one.
 
@@ -1849,7 +1849,7 @@
 
 **Remember:** A partially ordered set is inductive when every chain of pairwise comparable elements, including the empty chain, has an upper bound in it.
 
-*True by definition.* MSC 03E25 (Axiom of choice and related propositions). arXiv math.LO. Level 2: later undergraduate.
+*True by definition.* MSC 03E25 (Axiom of choice and related propositions). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A partially ordered set is inductive if every chain, meaning every subset of pairwise comparable elements, has an upper bound in it, the empty chain included.
 
@@ -1868,7 +1868,7 @@
 
 **Remember:** Separation carves from any given set A the subset of elements x ∈ A satisfying a set-theoretic formula φ(x) with fixed parameters.
 
-*Rules out counterexamples.* MSC 03E30 (Axiomatics of classical set theory and its fragments). arXiv math.LO. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 03E30 (Axiomatics of classical set theory and its fragments). arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For each set A and each set-theoretic formula φ(x) with fixed parameters, separation gives the set of exactly those x ∈ A satisfying φ(x).
 
@@ -1886,7 +1886,7 @@
 
 **Remember:** The axiom of regularity says every nonempty set A contains a member sharing no element with A, making membership ∈ well-founded.
 
-*Rules out counterexamples.* MSC 03E30 (Axiomatics of classical set theory and its fragments), 03E10. arXiv math.LO. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 03E30 (Axiomatics of classical set theory and its fragments), 03E10. arXiv math.LO. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** The axiom of regularity says that every nonempty set A has a member sharing no element with A, so membership ∈ is well-founded.
 
@@ -1904,7 +1904,7 @@
 
 **Remember:** Gentzen's LJ restricts the sequent calculus LK so that every sequent Γ ⊢ Δ has at most one formula in Δ.
 
-*Makes the theorem clean to state or prove.* MSC 03F05 (Cut-elimination and normal-form theorems), 03B20. arXiv math.LO. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 03F05 (Cut-elimination and normal-form theorems), 03B20. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Gentzen's LJ is the sequent calculus LK restricted so that each sequent Γ ⊢ Δ has at most one formula in Δ.
 
@@ -1922,7 +1922,7 @@
 
 **Remember:** A multiset sequent treats each side of a sequent as a multiset, keeping repetitions while ignoring order.
 
-*True by definition.* MSC 03F07 (Structure of proofs). arXiv math.LO. Level 2: later undergraduate.
+*True by definition.* MSC 03F07 (Structure of proofs). arXiv math.LO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Treat each side of a sequent as a multiset, a collection that keeps repetitions but ignores order.
 
@@ -1940,7 +1940,7 @@
 
 **Remember:** Peano's second-order induction axiom says every set of numbers containing 0 and closed under successor contains all numbers.
 
-*Rules out counterexamples.* MSC 03F35 (Second- and higher-order arithmetic and fragments), 03C85, 03C35. arXiv math.LO. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 03F35 (Second- and higher-order arithmetic and fragments), 03C85, 03C35. arXiv math.LO. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** Peano's induction axiom is second-order: every set of numbers that contains 0 and is closed under successor contains all numbers.
 
@@ -1956,7 +1956,7 @@
 
 **Remember:** A Gödel numbering effectively assigns distinct natural numbers to syntactic objects, such as multiplying successive primes raised to symbol codes.
 
-*Makes the theorem clean to state or prove.* MSC 03F40 (Gödel numberings and issues of incompleteness), 03F30. arXiv math.LO. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 03F40 (Gödel numberings and issues of incompleteness), 03F30. arXiv math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Gödel numbering effectively assigns distinct natural numbers to formulas, proofs and other syntactic objects. In prime-power coding, a sequence of positive symbol codes becomes the product of the successive primes raised to those codes (our own).
 
@@ -1974,7 +1974,7 @@
 
 **Remember:** A sentence φ is Rosser provable when some code p proves φ and no smaller code proves ¬φ, and the Rosser sentence ρ asserts its own Rosser unprovability.
 
-*Makes the theorem clean to state or prove.* MSC 03F40 (Gödel numberings and issues of incompleteness), 03F30. arXiv math.LO. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 03F40 (Gödel numberings and issues of incompleteness), 03F30. arXiv math.LO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A sentence φ is Rosser provable if some proof of φ has a code p and no code smaller than p proves ¬φ. The Rosser sentence ρ is a diagonal fixed point asserting that ρ is not Rosser provable (our own).
 
@@ -1993,7 +1993,7 @@
 
 **Remember:** A relation ≺ on S is well-founded when the only subset A of S containing x whenever all t ≺ x lie in A is S itself.
 
-*True by definition.* MSC 03F65 (Other constructive mathematics), 06A06. arXiv math.LO. Level 2: later undergraduate.
+*True by definition.* MSC 03F65 (Other constructive mathematics), 06A06. arXiv math.LO. Level 2: later undergraduate. Mechanism: Define by Universal Property.
 
 **Definition.** A subset A of a set S is ≺-inductive if x is in A whenever every t ≺ x is in A. A relation ≺ on S is well-founded if the only ≺-inductive subset of S is S itself.
 
@@ -2011,7 +2011,7 @@
 
 **Remember:** The Lindenbaum–Tarski algebra of a theory T takes sentences up to T-provable equivalence with connectives as operations, forming a Boolean algebra classically.
 
-*Makes the theorem clean to state or prove.* MSC 03G05 (Logical aspects of Boolean algebras), 06E05. arXiv math.LO. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 03G05 (Logical aspects of Boolean algebras), 06E05. arXiv math.LO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Lindenbaum–Tarski algebra of a theory T consists of the sentences up to provable equivalence in T, with the connectives as operations. For classical logic it is a Boolean algebra.
 
@@ -2027,7 +2027,7 @@
 
 **Remember:** Hilbert's ε-operator assigns a term εx.P(x) to each property P(x) obeying P(a) → P(εx.P(x)): if anything satisfies P, then εx.P(x) does.
 
-*True by definition.* MSC 03B10 (Classical first-order logic), 03E25. arXiv math.LO. Level 3: graduate.
+*True by definition.* MSC 03B10 (Classical first-order logic), 03E25. arXiv math.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Hilbert's ε-operator gives a term εx.P(x) for each property P(x), with the ε-axiom P(a) → P(εx.P(x)). In words: if anything has the property, then the chosen term εx.P(x) has it.
 
@@ -2045,7 +2045,7 @@
 
 **Remember:** An extension by definitions adds a symbol defined by an old-language formula, requiring the old theory to prove unique output for a function symbol.
 
-*Rules out counterexamples.* MSC 03B10 (Classical first-order logic). arXiv math.LO. Level 3: graduate.
+*Rules out counterexamples.* MSC 03B10 (Classical first-order logic). arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An extension by definitions adds a new symbol to a theory, with an axiom that defines it by a formula of the old language. For a function symbol, the old theory must prove that each input tuple has exactly one output satisfying the formula (our own).
 
@@ -2061,7 +2061,7 @@
 
 **Remember:** The higher inductive free group F(A) on a set A is freely generated by η : A → F(A), group operations, equality constructors for the group laws, and set truncation.
 
-*True by definition.* MSC 03B38 (Type theory), 20E05. arXiv math.LO, math.GR. Level 3: graduate.
+*True by definition.* MSC 03B38 (Type theory), 20E05. arXiv math.LO, math.GR. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A higher inductive type is generated freely by constructors for its points and for equalities between its points (our own). For a set A, the type F(A) has point constructors η : A → F(A), multiplication, unit and inverse. It also has one equality constructor for each group law, and one that makes F(A) a set.
 
@@ -2079,7 +2079,7 @@
 
 **Remember:** A type is n-connected when its n-truncation is contractible, where the n-truncation is the universal n-type receiving maps from it.
 
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 55P60. arXiv math.LO, math.AT. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 55P60. arXiv math.LO, math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A type A is n-connected if its n-truncation is contractible, that is, equivalent to a one-point type. The n-truncation of A is the n-type through which every map from A to an n-type factors uniquely. An n-type is a type with no nontrivial paths above dimension n (our own).
 
@@ -2097,7 +2097,7 @@
 
 **Remember:** The interval type is generated by endpoints 0, 1 and a path s between them, whose recursion rule sends s to any path p and maps 0 and 1 to p's endpoints judgmentally.
 
-*True by definition.* MSC 03B38 (Type theory). arXiv math.LO, cs.LO. Level 3: graduate.
+*True by definition.* MSC 03B38 (Type theory). arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The interval type is generated by two points 0 and 1 and a path s between them. Its recursion rule gives, for each path p from b to c in a type, a function from the interval that sends s to p. This function sends 0 to b and 1 to c judgmentally, that is, by computation and not only up to a path.
 
@@ -2116,7 +2116,7 @@
 
 **Remember:** A function f is an equivalence when every fiber of pairs (x, p) with p from f(x) to y is contractible, having a center with a path to every point.
 
-*True by definition.* MSC 03B38 (Type theory), 55U35. arXiv math.LO, math.AT. Level 3: graduate.
+*True by definition.* MSC 03B38 (Type theory), 55U35. arXiv math.LO, math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The fiber of a function f over y is the type of pairs (x, p) with p a path from f(x) to y. A type is contractible if it has a center with a path to every point. A function is an equivalence if all its fibers are contractible.
 
@@ -2134,7 +2134,7 @@
 
 **Remember:** A map f is an equivalence when every fiber at y, the type of pairs (x, p) with p a path from f(x) to y, has a center with a path to every point.
 
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory). arXiv math.LO. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03B38 (Type theory). arXiv math.LO. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The fiber of f at y consists of pairs (x, p) with p a path from f(x) to y. A map is an equivalence if each fiber has a center with a path to every point.
 
@@ -2152,7 +2152,7 @@
 
 **Remember:** A cubical path from x to y is an interval function with endpoints x and y, and a function f acts on a path p by sending it to i ↦ f(p(i)).
 
-*True by definition.* MSC 03B38 (Type theory). arXiv math.LO. Level 3: graduate.
+*True by definition.* MSC 03B38 (Type theory). arXiv math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A cubical path from x to y is an interval function with endpoints x and y. A function f sends a path p to the path i ↦ f(p(i)) (our own).
 
@@ -2170,7 +2170,7 @@
 
 **Remember:** A function f is an equivalence when every fiber (x, p) with p from f(x) to y is contractible, or equivalently when f has separate left and right homotopy inverses.
 
-*Rules out counterexamples.* MSC 03B38 (Type theory). arXiv math.LO, math.AT. Level 3: graduate.
+*Rules out counterexamples.* MSC 03B38 (Type theory). arXiv math.LO, math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A function f is an equivalence if every fiber of f is contractible, that is, has a center with a path to every point. The fiber over y is the type of pairs (x, p) with p a path from f(x) to y. Equivalently, f is bi-invertible: it has a left inverse and a separate right inverse, each up to homotopy.
 
@@ -2189,7 +2189,7 @@
 
 **Remember:** Raw terms over a signature form the inductive family generated by variables and operator constructors that take subterms and bind the specified variables.
 
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 03B40. arXiv math.LO, cs.LO. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 03B40. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** For a fixed signature, raw terms form the inductive family generated by variables and one constructor per operator. Each constructor takes the subterms and binds the variables specified by its operator (our own).
 
@@ -2207,7 +2207,7 @@
 
 **Remember:** The cofiber of f : A → B is freely generated by a point for every b ∈ B, one new basepoint, and a path from f(a) to the basepoint for each a ∈ A.
 
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 55U35. arXiv math.LO, math.AT. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 55U35. arXiv math.LO, math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The cofiber of f : A → B is the type freely generated by a point for each b ∈ B and one new basepoint (our own). It also has a path from f(a) to the basepoint for each a ∈ A (our own).
 
@@ -2225,7 +2225,7 @@
 
 **Remember:** The smash product of pointed types A and B is the pushout gluing A × B to a point along the wedge A ∨ B, the two axes through the basepoints.
 
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 55U35. arXiv math.LO, math.AT. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 55U35. arXiv math.LO, math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The wedge A ∨ B of pointed types A and B is the two axes through the basepoints inside A × B (our own). The smash product is the pushout that glues A × B to a single point along the wedge (our own).
 
@@ -2243,7 +2243,7 @@
 
 **Remember:** Unique existence of x with P(x) means the type of witness pairs (x, p) is contractible, having a center with a path to every point.
 
-*True by definition.* MSC 03B38 (Type theory). arXiv math.LO. Level 3: graduate.
+*True by definition.* MSC 03B38 (Type theory). arXiv math.LO. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Unique existence of x with P(x) means that the type of pairs (x, p), with p a witness of P(x), is contractible (our own). A type is contractible if it has a center with a path to each point (our own).
 
@@ -2262,7 +2262,7 @@
 
 **Remember:** A map f is an embedding when it sends paths x = y to paths f(x) = f(y) by an equivalence, and surjective when every fiber is merely inhabited.
 
-*Rules out counterexamples.* MSC 03B38 (Type theory). arXiv math.LO, cs.LO. Level 3: graduate.
+*Rules out counterexamples.* MSC 03B38 (Type theory). arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A map f is an embedding if, for all x and y, it induces an equivalence from paths x = y to paths f(x) = f(y) (our own). It is surjective if every fiber is merely inhabited, meaning nonempty with no chosen element (our own). It is injective if f(x) = f(y) implies x = y (our own).
 
@@ -2282,7 +2282,7 @@
 
 **Remember:** A type P is a mere proposition when every pair of elements of P has a path between them.
 
-*Rules out counterexamples.* MSC 03B38 (Type theory), 03F25. arXiv math.LO. Level 3: graduate.
+*Rules out counterexamples.* MSC 03B38 (Type theory), 03F25. arXiv math.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A type P is a mere proposition if every pair of elements of P admits a path between them.
 
@@ -2300,7 +2300,7 @@
 
 **Remember:** For a proposition-valued relation R on A, the set-quotient A/R is freely generated as a set by points q(a) for a ∈ A and paths from q(a) to q(b) per witness of R(a, b).
 
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 18A32. arXiv math.LO, cs.LO. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 18A32. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** For a proposition-valued relation R on A, the set-quotient A/R is freely generated as a set by points q(a) for all a ∈ A. For each witness of R(a, b), it has a path from q(a) to q(b) (our own).
 
@@ -2318,7 +2318,7 @@
 
 **Remember:** An ℕ-algebra is a type with a point and a self-map, and is homotopy-initial when the type of structure-preserving maps to any ℕ-algebra is contractible.
 
-*Makes the theorem clean to state or prove.* MSC 03B38 (Type theory), 18C15. arXiv math.LO, cs.LO. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 03B38 (Type theory), 18C15. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** An ℕ-algebra is a type with a point and a map to itself. It is homotopy-initial if, for every ℕ-algebra, the type of structure-preserving maps to that algebra is contractible. So there is one such map, unique up to a path (our own).
 
@@ -2338,7 +2338,7 @@
 
 **Remember:** An identity system (R, r₀) extends values at (a₀, r₀) of families over (b, r) to sections up to a path; contractible means a center with a path to every point.
 
-*Makes the theorem clean to state or prove.* MSC 03B38 (Type theory). arXiv math.LO, cs.LO. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 03B38 (Type theory). arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** Let r₀ be an element of R(a₀), for a family R of types over A. Call (R, r₀) an identity system if each value at (a₀, r₀) of a family over the pairs (b, r) extends to a section, up to a path (our own). A type is contractible if it has a center with a path to every point (our own).
 
@@ -2358,7 +2358,7 @@
 
 **Remember:** An untruncated existential witness for R(x, y) pairs y with a proof of R(x, y), and a dependent function witnessing it assigns such a pair to each x.
 
-*True by definition.* MSC 03B38 (Type theory), 03E25. arXiv math.LO. Level 3: graduate.
+*True by definition.* MSC 03B38 (Type theory), 03E25. arXiv math.LO. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** An untruncated existential witness for R(x, y) is a pair consisting of y and a proof of R(x, y). A dependent function witnessing this existence for every x assigns such a pair to each x (our own).
 
@@ -2376,7 +2376,7 @@
 
 **Remember:** The integers ℤ are inductively generated by 0 and an equivalence s : ℤ → ℤ, and maps out of ℤ specify an image of 0 and a target equivalence.
 
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory). arXiv math.LO. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03B38 (Type theory). arXiv math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** Present ℤ as the inductive type generated by 0 and an equivalence s : ℤ → ℤ, an invertible successor. To map out of it, one gives an image of 0 and an equivalence of the target.
 
@@ -2392,7 +2392,7 @@
 
 **Remember:** LF has function types without inductive types or case analysis, and encodes untyped lambda terms by a type tm with constants for application and abstraction over tm → tm.
 
-*Rules out counterexamples.* MSC 03B38 (Type theory), 03B40, 18C50. arXiv cs.LO, math.LO. Level 3: graduate.
+*Rules out counterexamples.* MSC 03B38 (Type theory), 03B40, 18C50. arXiv cs.LO, math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** LF is a typed lambda calculus with function types but no inductive types and no case analysis (our own). The LF encoding of untyped lambda terms has a base type tm and two constants (our own). Application takes two terms, and abstraction takes a function tm → tm (our own).
 
@@ -2410,7 +2410,7 @@
 
 **Remember:** A finite type is equivalent to {1, …, n} with no chosen equivalence, its cardinality \[A\] is its class in the set truncation, and \[A\] + \[B\] = \[A + B\].
 
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory). arXiv math.LO. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03B38 (Type theory). arXiv math.LO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A finite type is a type equivalent to {1, …, n} for some natural number n, with no equivalence chosen. The cardinality \[A\] of a finite type A is its class in the set truncation of the type of finite types, which identifies equivalent types (our own). The sum of two classes is defined as the class of the disjoint sum: \[A\] + \[B\] = \[A + B\] (our own).
 
@@ -2426,7 +2426,7 @@
 
 **Remember:** A family f₍A,B₎ : A × B → A is parametric if, for any relations R between A, C and S between B, D, a R c and b S d make f₍A,B₎(a, b) and f₍C,D₎(c, d) R-related.
 
-*True by definition.* MSC 03B38 (Type theory), 03B40, 68N18. arXiv cs.PL, cs.LO. Level 3: graduate.
+*True by definition.* MSC 03B38 (Type theory), 03B40, 68N18. arXiv cs.PL, cs.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** Let f be a family of maps f₍A,B₎ : A × B → A, one for each pair of sets A and B. Take any relation R between sets A and C and any relation S between sets B and D. The family is parametric if, whenever a R c and b S d, the outputs f₍A,B₎(a, b) and f₍C,D₎(c, d) are R-related (our own).
 
@@ -2444,7 +2444,7 @@
 
 **Remember:** T is local for 𝟚 → 𝟙 when T → T × T is an equivalence, and the localization \[A\] is a local type with a map from A through which maps to local types factor uniquely.
 
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 18N55. arXiv math.LO, math.AT. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 18N55. arXiv math.LO, math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A type T is local for 𝟚 → 𝟙, the map from the booleans to a point, if its diagonal T → T × T is an equivalence (our own). The localization \[A\] of a type A is a local type with a map from A (our own). Every map from A to a local type factors uniquely through this map (our own).
 
@@ -2462,7 +2462,7 @@
 
 **Remember:** A Church pair P for sets A, B gives P(h) ∈ R for every h : A × B → R, and is parametric if pointwise related maps give related outputs for any relation between targets.
 
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 68N15. arXiv cs.PL, cs.LO. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 68N15. arXiv cs.PL, cs.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A Church pair P for sets A and B gives an element P(h) of R for every set R and every map h : A × B → R. It is parametric if, for every relation between target sets, pointwise related maps give related outputs (our own).
 
@@ -2480,7 +2480,7 @@
 
 **Remember:** A family of maps Fₓ : X → X is parametric if, for every relation R between sets X and Y, R-related inputs x and y give R-related outputs Fₓ(x) and Fᵧ(y).
 
-*True by definition.* MSC 03B38 (Type theory), 68N15. arXiv cs.PL, cs.LO. Level 3: graduate.
+*True by definition.* MSC 03B38 (Type theory), 68N15. arXiv cs.PL, cs.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A family F of maps Fₓ : X → X, one for every set X, is parametric if, for every relation R between sets X and Y, R-related inputs x and y give R-related outputs Fₓ(x) and Fᵧ(y) (our own).
 
@@ -2498,7 +2498,7 @@
 
 **Remember:** A family F taking each endomorphism f of X to Fₓ(f) on X is parametric if Fₓ(f) and Fᵧ(g) preserve every relation R between their sets that f and g preserve.
 
-*True by definition.* MSC 03B38 (Type theory), 68N15. arXiv cs.PL, cs.LO. Level 3: graduate.
+*True by definition.* MSC 03B38 (Type theory), 68N15. arXiv cs.PL, cs.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A family F sends each endomorphism f of a set X to an endomorphism Fₓ(f) of X. It is parametric if, whenever f and g preserve a relation R between their sets, Fₓ(f) and Fᵧ(g) also preserve R (our own).
 
@@ -2516,7 +2516,7 @@
 
 **Remember:** A contractible type has a chosen center and satisfies singleton induction: in every type family over it, any value at the center extends to a section matching it there.
 
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory). arXiv math.LO. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03B38 (Type theory). arXiv math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A contractible type can be defined as a pointed type, one with a chosen center, that satisfies singleton induction. That is, for every type family over it, each value at the center extends to a section taking that value there.
 
@@ -2532,7 +2532,7 @@
 
 **Remember:** A stream coalgebra has a state set S with output S → A and next-state S → S, and streams form the terminal one with a unique map from each preserving both.
 
-*True by definition.* MSC 03B38 (Type theory). arXiv math.LO. Level 3: graduate.
+*True by definition.* MSC 03B38 (Type theory). arXiv math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A stream coalgebra is a set of states S with an output map S → A and a next-state map S → S. Streams form the terminal one: every stream coalgebra has exactly one map into streams that preserves output and next state (our own).
 
@@ -2550,7 +2550,7 @@
 
 **Remember:** A mere proposition has a path between any two elements, and the subtype of A cut out by a family P of mere propositions consists of pairs (x, p) with p in P(x).
 
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory). arXiv math.LO, cs.LO. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03B38 (Type theory). arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let P assign to each x in A a mere proposition, a type with a path between any two elements. The subtype of A cut out by P consists of pairs (x, p) with p a proof of P(x).
 
@@ -2570,7 +2570,7 @@
 
 **Remember:** The suspension of X is freely generated by two points, north and south, with a meridian path from north to south for each x in X, and basepoint north.
 
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 55P40, 55P35. arXiv math.LO, math.AT. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 55P40, 55P35. arXiv math.LO, math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The suspension of a type X has two points, north and south, and one path from north to south, called a meridian, for each point of X (our own). It is freely generated by these, and its chosen point is north (our own).
 
@@ -2588,7 +2588,7 @@
 
 **Remember:** The circle is freely made from one point and one loop, and nothing else.
 
-*Makes the theorem clean to state or prove. Confidence: low.* MSC 03B38 (Type theory), 55Q05. arXiv math.LO, math.AT. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: low.* MSC 03B38 (Type theory), 55Q05. arXiv math.LO, math.AT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The circle type is freely generated by a point base and a path loop from base to itself.
 
@@ -2607,7 +2607,7 @@
 
 **Remember:** The cumulative hierarchy V is the set freely generated by sup(f) for maps f from small types into V, equating sup(f) and sup(g) when f and g take the same values.
 
-*True by definition.* MSC 03B38 (Type theory), 03E30, 03E70. arXiv math.LO, cs.LO. Level 3: graduate.
+*True by definition.* MSC 03B38 (Type theory), 03E30, 03E70. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The cumulative hierarchy V is the set freely generated by elements sup(f), one for each map f from a small type into V. The values of f are the elements of the set sup(f) (our own). A path constructor makes sup(f) = sup(g) whenever every value of f is a value of g and conversely (our own).
 
@@ -2625,7 +2625,7 @@
 
 **Remember:** Set-indexed choice says that for a set X, where parallel paths are equal, if every set Y(x) is merely inhabited then a section of Y merely exists.
 
-*Rules out counterexamples.* MSC 03B38 (Type theory), 03E25. arXiv math.LO, cs.LO. Level 3: graduate.
+*Rules out counterexamples.* MSC 03B38 (Type theory), 03E25. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** Set-indexed choice says the following for a set X, a type where any two paths with the same endpoints are equal. If each set Y(x) is merely inhabited, known to be nonempty with no witness chosen, then a section of Y merely exists.
 
@@ -2643,7 +2643,7 @@
 
 **Remember:** Univalence is the axiom that the canonical map from equalities A = B in a universe to equivalences A ≃ B is itself an equivalence.
 
-*True by definition.* MSC 03B38 (Type theory). arXiv math.LO, cs.LO. Level 3: graduate.
+*True by definition.* MSC 03B38 (Type theory). arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Univalence is the axiom that the canonical map from equalities A = B in a universe to equivalences A ≃ B is itself an equivalence. So equivalences between types are the same as equalities between them.
 
@@ -2663,7 +2663,7 @@
 
 **Remember:** The univalence axiom states that for types A and B in a universe, the canonical map from identifications A = B to equivalences A ≃ B is an equivalence.
 
-*True by definition.* MSC 03B38 (Type theory). arXiv math.LO, math.AT. Level 3: graduate.
+*True by definition.* MSC 03B38 (Type theory). arXiv math.LO, math.AT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** The univalence axiom concerns the canonical map from identifications A = B to equivalences A ≃ B, for types A and B in a universe. It says that this map is itself an equivalence.
 
@@ -2683,7 +2683,7 @@
 
 **Remember:** A univalent category is a precategory in which, for any two objects, the canonical map from their equality type to their isomorphism type is an equivalence.
 
-*True by definition.* MSC 03B38 (Type theory), 18A05. arXiv math.LO, math.CT. Level 3: graduate.
+*True by definition.* MSC 03B38 (Type theory), 18A05. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A precategory is a category in type theory with no condition on when two objects are equal (our own). It is a univalent category if equalities of objects are the same as isomorphisms between them. Precisely, for every two objects, the canonical function from their equality type to their isomorphism type is an equivalence.
 
@@ -2702,7 +2702,7 @@
 
 **Remember:** Combinatory logic builds terms from constants S and K by application alone without binders, rewriting via K x y → x and S x y z → x z (y z).
 
-*True by definition. Confidence: medium.* MSC 03B40 (Combinatory logic and lambda calculus), 68Q42. arXiv cs.LO. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03B40 (Combinatory logic and lambda calculus), 68Q42. arXiv cs.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Combinatory logic builds terms by application alone from the constants S and K, with no variable binding. It rewrites by K x y → x and S x y z → x z (y z).
 
@@ -2720,7 +2720,7 @@
 
 **Remember:** A de Bruijn index replaces each bound variable with the number of λs back to its binder, counting the binder.
 
-*True by definition.* MSC 03B40 (Combinatory logic and lambda calculus), 68N18. arXiv cs.LO, cs.PL. Level 3: graduate.
+*True by definition.* MSC 03B40 (Combinatory logic and lambda calculus), 68N18. arXiv cs.LO, cs.PL. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A de Bruijn index replaces each bound variable by the number of λs between it and its binder, counting the binder, so λx. λy. x becomes λ λ 2.
 
@@ -2738,7 +2738,7 @@
 
 **Remember:** Parallel β-reduction M ⇒ M′ is the least relation fixing variables, acting on all immediate subterms at once, and taking (λx.M)N to M′\[x := N′\] for M ⇒ M′, N ⇒ N′.
 
-*Makes the theorem clean to state or prove.* MSC 03B40 (Combinatory logic and lambda calculus), 68N18. arXiv cs.LO, cs.PL. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 03B40 (Combinatory logic and lambda calculus), 68N18. arXiv cs.LO, cs.PL. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Parallel β-reduction M ⇒ M′ contracts any chosen set of redexes in M at once, possibly none. Formally, it is the least relation that fixes variables and acts on all immediate subterms at once. It also sends (λx.M)N to M′\[x := N′\] whenever M ⇒ M′ and N ⇒ N′ (our own).
 
@@ -2756,7 +2756,7 @@
 
 **Remember:** Reducible λ-terms are strongly normalizing, having no infinite reduction, at base types, and at U → V are terms t with t u reducible for every reducible u of type U.
 
-*Makes the theorem clean to state or prove.* MSC 03B40 (Combinatory logic and lambda calculus), 03B38. arXiv cs.LO, cs.PL. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 03B40 (Combinatory logic and lambda calculus), 03B38. arXiv cs.LO, cs.PL. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** Tait defines the reducible terms of the simply typed λ-calculus by induction on type. At a base type they are the strongly normalizing terms, those with no infinite reduction sequence. At U → V, a term t is reducible when t u is reducible for every reducible u of type U.
 
@@ -2774,7 +2774,7 @@
 
 **Remember:** A head normal form is a λ-term λx₁…xₙ. y M₁ … Mₖ with head variable y and n, k ≥ 0, and a λ-term is unsolvable if no β-reduction sequence reaches one.
 
-*Rules out counterexamples.* MSC 03B40 (Combinatory logic and lambda calculus), 68N18. arXiv cs.LO, cs.PL. Level 3: graduate.
+*Rules out counterexamples.* MSC 03B40 (Combinatory logic and lambda calculus), 68N18. arXiv cs.LO, cs.PL. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A head normal form is a λ-term λx₁…xₙ. y M₁ … Mₖ with a variable y at its head, where n, k ≥ 0 (our own). A λ-term is unsolvable if no sequence of β-reductions takes it to a head normal form (our own).
 
@@ -2792,7 +2792,7 @@
 
 **Remember:** A bisimulation relates worlds of two Kripke models agreeing on every propositional variable so each accessible successor of either has a related successor of the other.
 
-*True by definition. Confidence: medium.* MSC 03B45 (Modal logic (including the logic of norms)), 03B42, 68Q85. arXiv math.LO, cs.LO. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03B45 (Modal logic (including the logic of norms)), 03B42, 68Q85. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A bisimulation is a relation between worlds of two Kripke models such that related worlds agree on every propositional variable. For each accessibility relation, every successor of either related world must have a related successor of the other.
 
@@ -2810,7 +2810,7 @@
 
 **Remember:** Necessary means true in every world, possible means true in some world.
 
-*True by definition. Confidence: medium.* MSC 03B45 (Modal logic (including the logic of norms)), 03G30. arXiv math.LO, math.CT. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03B45 (Modal logic (including the logic of norms)), 03G30. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For propositions P indexed by worlds W, □P holds at a world when P(w) holds for all w ∈ W. ◇P holds at a world when P(w) holds for some w ∈ W, so neither depends on the current world (our own).
 
@@ -2829,7 +2829,7 @@
 
 **Remember:** A complete x-type of a classical theory T is an ultrafilter on x-formulas modulo T-provable equivalence, and each formula defines a basic open set of types containing it.
 
-*True by definition.* MSC 03C07 (Basic properties of first-order languages and structures), 06E15. arXiv math.LO. Level 3: graduate.
+*True by definition.* MSC 03C07 (Basic properties of first-order languages and structures), 06E15. arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A complete type in variables x of a classical first-order theory T is an ultrafilter on the Boolean algebra of x-formulas modulo provable equivalence in T. Each formula gives a basic open set: the types that contain it.
 
@@ -2845,7 +2845,7 @@
 
 **Remember:** The elementary diagram of a structure M is the set of all sentences true in M in the language expanded with a new constant naming each element of M.
 
-*True by definition.* MSC 03C07 (Basic properties of first-order languages and structures), 03C30. arXiv math.LO. Level 3: graduate.
+*True by definition.* MSC 03C07 (Basic properties of first-order languages and structures), 03C30. arXiv math.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The elementary diagram of a structure M is the set of all sentences true in M, in the language with a new constant naming each element of M.
 
@@ -2861,7 +2861,7 @@
 
 **Remember:** A model M of a theory T is existentially closed if every existential statement with parameters in M true in some T-model extension of M already holds in M.
 
-*True by definition. Confidence: medium.* MSC 03C10 (Quantifier elimination, model completeness, and related topics), 03C60, 14A10. arXiv math.LO, math.AC. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03C10 (Quantifier elimination, model completeness, and related topics), 03C60, 14A10. arXiv math.LO, math.AC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A model M of a theory T is existentially closed if every existential statement with parameters in M that holds in some extension of M modelling T also holds in M.
 
@@ -2879,7 +2879,7 @@
 
 **Remember:** An oligomorphic group on a countable set has finitely many orbits on n-tuples for every n, and its canonical structure adds one relation for each orbit.
 
-*True by definition. Confidence: medium.* MSC 03C10 (Quantifier elimination, model completeness, and related topics), 03C35, 20B07. arXiv math.LO. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03C10 (Quantifier elimination, model completeness, and related topics), 03C35, 20B07. arXiv math.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A permutation group on a countable set is oligomorphic if it has finitely many orbits on n-tuples for every n. Its canonical structure has one relation for each orbit, interpreted as exactly that orbit (our own).
 
@@ -2895,7 +2895,7 @@
 
 **Remember:** A theory T is substructure complete if, for every substructure A of a T-model, T plus all quantifier-free facts about A is complete.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03C10 (Quantifier elimination, model completeness, and related topics). arXiv math.LO. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03C10 (Quantifier elimination, model completeness, and related topics). arXiv math.LO. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A theory T is substructure complete if, for every substructure A of a model of T, T plus all quantifier-free facts about A is complete. In words, all models of T that contain A agree on every statement about A.
 
@@ -2913,7 +2913,7 @@
 
 **Remember:** For an ultrafilter U on I, the ultraproduct of structures Mᵢ is the filtered colimit of products over sets in U, identifying families that agree on a set in U.
 
-*True by definition.* MSC 03C20 (Ultraproducts and related constructions), 18A30. arXiv math.LO, math.CT. Level 3: graduate.
+*True by definition.* MSC 03C20 (Ultraproducts and related constructions), 18A30. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** Let U be an ultrafilter on an index set I. The ultraproduct of structures Mᵢ is the filtered colimit of the products of the Mᵢ over the sets in U, along restriction to smaller sets. Concretely, two families of elements are identified when they agree on a set in U (our own).
 
@@ -2929,7 +2929,7 @@
 
 **Remember:** A universal Horn sentence states ∀x finitely many atoms imply one atom or falsity; in a reduced product modulo a proper filter, an atom holds when its factor set lies in the filter.
 
-*Rules out counterexamples.* MSC 03C20 (Ultraproducts and related constructions), 08C15. arXiv math.LO. Level 3: graduate.
+*Rules out counterexamples.* MSC 03C20 (Ultraproducts and related constructions), 08C15. arXiv math.LO. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A universal Horn sentence says: for all x, if finitely many atomic formulas hold, then one atomic formula holds, or falsity. In a reduced product modulo a proper filter, an atomic formula holds when the set of factors where it holds lies in the filter (our own).
 
@@ -2947,7 +2947,7 @@
 
 **Remember:** An ultrafilter on X omits ∅, is closed under finite intersections and supersets, and contains A or its complement for A ⊆ X; the ultraproduct identifies families agreeing on a member.
 
-*Rules out counterexamples. Confidence: medium.* MSC 03C20 (Ultraproducts and related constructions). arXiv math.LO. Level 3: graduate.
+*Rules out counterexamples. Confidence: medium.* MSC 03C20 (Ultraproducts and related constructions). arXiv math.LO. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** An ultrafilter on a set X is a family of subsets that is closed under finite intersections and supersets and does not contain ∅. It also contains A or its complement for every A ⊆ X. The ultraproduct of structures indexed by X identifies families of elements that agree on a set in the ultrafilter.
 
@@ -2965,7 +2965,7 @@
 
 **Remember:** A Skolem function picks a witness for φ(y, x) when one exists, and the Skolem hull of A is the smallest superset in M closed under all of them.
 
-*True by definition.* MSC 03C30 (Other model constructions), 03C07. arXiv math.LO. Level 3: graduate.
+*True by definition.* MSC 03C30 (Other model constructions), 03C07. arXiv math.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A Skolem function for a formula φ(y, x) returns a witness y for parameters x whenever one exists in M, and any element otherwise. Choose one for each formula. The Skolem hull of A is the least subset of M that contains A and is closed under all these functions, nullary ones included (our own).
 
@@ -2983,7 +2983,7 @@
 
 **Remember:** A theory is κ-categorical when it has exactly one model of cardinality κ up to isomorphism.
 
-*Makes the theorem clean to state or prove.* MSC 03C35 (Categoricity and completeness of theories), 03C45. arXiv math.LO. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 03C35 (Categoricity and completeness of theories), 03C45. arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A theory is κ-categorical if it has exactly one model of cardinality κ, up to isomorphism.
 
@@ -3002,7 +3002,7 @@
 
 **Remember:** A theory is complete if it proves each sentence or its negation, and κ-categorical if it has exactly one model of cardinality κ up to isomorphism.
 
-*Rules out counterexamples.* MSC 03C35 (Categoricity and completeness of theories). arXiv math.LO. Level 3: graduate.
+*Rules out counterexamples.* MSC 03C35 (Categoricity and completeness of theories). arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A theory is complete if it proves each sentence or its negation. It is κ-categorical if it has exactly one model of cardinality κ, up to isomorphism.
 
@@ -3021,7 +3021,7 @@
 
 **Remember:** Craig interpolation says any φ ⊨ ψ has φ ⊨ θ and θ ⊨ ψ in shared nonlogical symbols, and φ implicitly fixes p when models agreeing elsewhere agree on p.
 
-*True by definition. Confidence: medium.* MSC 03C40 (Interpolation, preservation, definability), 03B45. arXiv cs.LO, math.LO. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03C40 (Interpolation, preservation, definability), 03B45. arXiv cs.LO, math.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Craig interpolation says that whenever φ ⊨ ψ, some formula θ in only their shared nonlogical symbols has φ ⊨ θ and θ ⊨ ψ. A formula φ implicitly fixes p if any two models of φ that agree on the other symbols agree on p (our own).
 
@@ -3040,7 +3040,7 @@
 
 **Remember:** A set is definably closed if it contains every unique solution of formulas with parameters in it, and the definable closure of A is the least such superset.
 
-*True by definition.* MSC 03C40 (Interpolation, preservation, definability), 03C07. arXiv math.LO. Level 3: graduate.
+*True by definition.* MSC 03C40 (Interpolation, preservation, definability), 03C07. arXiv math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A subset of a model is definably closed if it contains every unique solution of a formula with parameters from that subset. The definable closure of A is the smallest such set containing A, the intersection of all of them (our own).
 
@@ -3056,7 +3056,7 @@
 
 **Remember:** In the n-round Ehrenfeucht–Fraïssé game on A and B, Spoiler picks an element in either and Duplicator answers in the other, winning if atomic formulas match.
 
-*Makes the theorem clean to state or prove.* MSC 03C40 (Interpolation, preservation, definability), 03C13. arXiv math.LO, cs.LO. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 03C40 (Interpolation, preservation, definability), 03C13. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** In the n-round Ehrenfeucht–Fraïssé game on structures A and B, each round Spoiler picks an element in either structure and Duplicator answers in the other. Duplicator wins if the chosen elements satisfy the same atomic formulas in both, so each round mirrors one quantifier (our own).
 
@@ -3074,7 +3074,7 @@
 
 **Remember:** An imaginary is a definable equivalence class on tuples, Tᵉᵠ adds sorts for parameter-free ones, and eliminating imaginaries codes each by a tuple.
 
-*True by definition. Confidence: medium.* MSC 03C45 (Classification theory, stability, and related concepts in model theory), 03C40. arXiv math.LO. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03C45 (Classification theory, stability, and related concepts in model theory), 03C40. arXiv math.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** An imaginary of a theory T is an equivalence class of a definable equivalence relation E on tuples (our own). Tᵉᵠ adds to T a sort of E-classes for every such E without parameters, with a map sending each tuple to its class (our own). A theory eliminates imaginaries if a tuple of its own elements codes each imaginary (our own).
 
@@ -3092,7 +3092,7 @@
 
 **Remember:** A complete theory with infinite models is strongly minimal if in every model every parameter-definable subset is finite or cofinite.
 
-*Rules out counterexamples. Confidence: medium.* MSC 03C45 (Classification theory, stability, and related concepts in model theory), 03C35. arXiv math.LO. Level 3: graduate.
+*Rules out counterexamples. Confidence: medium.* MSC 03C45 (Classification theory, stability, and related concepts in model theory), 03C35. arXiv math.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A complete theory with infinite models is strongly minimal if, in every model, every subset of the model definable with parameters is finite or cofinite (our own).
 
@@ -3110,7 +3110,7 @@
 
 **Remember:** A monster model of size κ realizes every complete 1-type over sets of size &lt; κ and extends every elementary map between such sets to an automorphism.
 
-*True by definition. Confidence: medium.* MSC 03C50 (Models with special properties (saturated, rigid, etc.)). arXiv math.LO. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03C50 (Models with special properties (saturated, rigid, etc.)). arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A monster model of a complete theory is a model of large size κ, in which small means of size below κ. It realizes every complete one-variable type over every small set, and it extends every elementary map between small sets to an automorphism.
 
@@ -3128,7 +3128,7 @@
 
 **Remember:** A model M is κ-saturated if it realizes every complete type over every parameter set of size &lt; κ, and saturated if it is \|M\|-saturated.
 
-*Rules out counterexamples.* MSC 03C50 (Models with special properties (saturated, rigid, etc.)). arXiv math.LO. Level 3: graduate.
+*Rules out counterexamples.* MSC 03C50 (Models with special properties (saturated, rigid, etc.)). arXiv math.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A model M is κ-saturated if it realizes every complete type, a consistent description of a possible element, over every parameter set of size less than κ. M is saturated if it is \|M\|-saturated.
 
@@ -3146,7 +3146,7 @@
 
 **Remember:** A type p is isolated if one formula consistent with the theory implies all of p, and a model omits p if no tuple satisfies all formulas of p.
 
-*Rules out counterexamples. Confidence: medium.* MSC 03C50 (Models with special properties (saturated, rigid, etc.)), 03C07. arXiv math.LO. Level 3: graduate.
+*Rules out counterexamples. Confidence: medium.* MSC 03C50 (Models with special properties (saturated, rigid, etc.)), 03C07. arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A type p is isolated if one formula consistent with the theory implies every formula in p. A model omits p if no tuple in it satisfies all formulas of p.
 
@@ -3162,7 +3162,7 @@
 
 **Remember:** An expansion of a dense linear order without endpoints is o-minimal if every parameter-definable set is finitely many points and open intervals with endpoints in the order or ±∞.
 
-*Rules out counterexamples.* MSC 03C64 (Model theory of ordered structures; o-minimality). arXiv math.LO. Level 3: graduate.
+*Rules out counterexamples.* MSC 03C64 (Model theory of ordered structures; o-minimality). arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An expansion of a dense linear order without endpoints is o-minimal if every definable subset of the line, with parameters, is a finite union of points and open intervals. The endpoints of these intervals must lie in the order or be ±∞.
 
@@ -3180,7 +3180,7 @@
 
 **Remember:** A Henkin model of second-order logic equips a domain with chosen relation collections per arity satisfying comprehension, over which relation quantifiers range.
 
-*Makes the theorem clean to state or prove.* MSC 03C85 (Second- and higher-order model theory), 03B16. arXiv math.LO. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 03C85 (Second- and higher-order model theory), 03B16. arXiv math.LO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Henkin model of second-order logic gives a domain and, for each arity, a chosen collection of relations satisfying the comprehension axioms. Relation quantifiers range only over the chosen collections (our own).
 
@@ -3198,7 +3198,7 @@
 
 **Remember:** Abstract logics give vocabularies finite-symbol sentences with isomorphism-, renaming-, and expansion-respecting truth; regular ones close FOL under Booleans, ∃, and relativization.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03C95 (Abstract model theory). arXiv math.LO. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03C95 (Abstract model theory). arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An abstract logic assigns to each relational vocabulary a set of sentences and a satisfaction relation between structures and sentences (our own). Satisfaction must be invariant under isomorphism and must respect renaming and expansion of the vocabulary, and each sentence uses finitely many symbols (our own). An abstract logic is regular if it contains first-order logic and is closed under Boolean operations, existential quantification and relativization to unary predicates (our own).
 
@@ -3216,7 +3216,7 @@
 
 **Remember:** Kleene's predicate T(e, i, x) holds when x codes a halting run of program e on input i, and U extracts the output from x.
 
-*True by definition.* MSC 03D20 (Recursive functions and relations, subrecursive hierarchies), 03D10. arXiv math.LO, cs.LO. Level 3: graduate.
+*True by definition.* MSC 03D20 (Recursive functions and relations, subrecursive hierarchies), 03D10. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Kleene's T predicate T(e, i, x) says that x codes a whole halting computation of program e on input i. The function U reads the output off such a code x.
 
@@ -3234,7 +3234,7 @@
 
 **Remember:** A set P is productive if a computable function f maps every index e with Wₑ ⊆ P to an element f(e) in P outside Wₑ.
 
-*True by definition.* MSC 03D25 (Recursively (computably) enumerable sets and degrees), 03F40. arXiv math.LO, cs.LO. Level 3: graduate.
+*True by definition.* MSC 03D25 (Recursively (computably) enumerable sets and degrees), 03F40. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A set P is productive if a computable function f escapes every computably enumerable subset of P. That is, whenever the e-th computably enumerable set Wₑ lies inside P, f(e) lies in P but not in Wₑ.
 
@@ -3253,7 +3253,7 @@
 
 **Remember:** A simple set is computably enumerable with an infinite complement containing no infinite computably enumerable subset.
 
-*True by definition.* MSC 03D25 (Recursively (computably) enumerable sets and degrees). arXiv math.LO, cs.LO. Level 3: graduate.
+*True by definition.* MSC 03D25 (Recursively (computably) enumerable sets and degrees). arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A set S is simple if it is computably enumerable, its complement is infinite, and its complement contains no infinite computably enumerable set.
 
@@ -3271,7 +3271,7 @@
 
 **Remember:** A Martin-Löf test is a uniformly computably enumerable sequence of open sets Uₙ of fair-coin measure ≤ 2⁻ⁿ; a sequence is Martin-Löf random if it misses some Uₙ in every test.
 
-*Rules out counterexamples.* MSC 03D32 (Algorithmic randomness and dimension). arXiv math.LO. Level 3: graduate.
+*Rules out counterexamples.* MSC 03D32 (Algorithmic randomness and dimension). arXiv math.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A Martin-Löf test is a uniformly computably enumerable sequence of open sets Uₙ of binary sequences, each of fair-coin measure at most 2⁻ⁿ. A sequence is Martin-Löf random if no test catches it, that is, for every test it lies outside some Uₙ (our own).
 
@@ -3289,7 +3289,7 @@
 
 **Remember:** Chaitin's constant Ω sums 2<sup>-\|p\|</sup> over prefix-free halting programs p of a universal machine, where none begins another.
 
-*True by definition.* MSC 03D32 (Algorithmic randomness and dimension), 68Q30. arXiv math.LO, cs.IT. Level 3: graduate.
+*True by definition.* MSC 03D32 (Algorithmic randomness and dimension), 68Q30. arXiv math.LO, cs.IT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Chaitin's constant Ω is the sum of 2 to the power −\|p\| over all halting programs p of a universal machine. The halting programs must be prefix-free, meaning that no halting program is the start of another.
 
@@ -3307,7 +3307,7 @@
 
 **Remember:** A bounded formula bounds quantifiers by terms free of their variable, and a Σ⁰₁ set of naturals is defined by existential quantifiers ahead of a bounded formula.
 
-*True by definition. Confidence: medium.* MSC 03D55 (Hierarchies of computability and definability), 03D25. arXiv math.LO, cs.LO. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03D55 (Hierarchies of computability and definability), 03D25. arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A bounded formula has only quantifiers bounded by terms that do not contain the quantified variable. A set of natural numbers is Σ⁰₁ if a block of existential quantifiers in front of a bounded formula defines membership (our own).
 
@@ -3325,7 +3325,7 @@
 
 **Remember:** A real number a is computable if an algorithm takes any rational ε &gt; 0 and outputs a rational r with \|r − a\| ≤ ε.
 
-*Makes the theorem clean to state or prove.* MSC 03D78 (Computation over the reals, computable analysis). arXiv math.LO, cs.LO. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 03D78 (Computation over the reals, computable analysis). arXiv math.LO, cs.LO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A real number a is computable if some algorithm, given any positive rational error bound ε, returns a rational r with \|r − a\| ≤ ε.
 
@@ -3344,7 +3344,7 @@
 
 **Remember:** A name for x is a rational sequence (qₙ) with \|qₙ − x\| ≤ 2⁻ⁿ for all n, and f is computable if one algorithm turns any name for x into a name for f(x).
 
-*True by definition. Confidence: medium.* MSC 03D78 (Computation over the reals, computable analysis). arXiv cs.LO, math.LO. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03D78 (Computation over the reals, computable analysis). arXiv cs.LO, math.LO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A name for x is a rational sequence (qₙ) satisfying \|qₙ − x\| ≤ 2⁻ⁿ for every natural number n. A function f is computable if one algorithm, reading any name for any x, produces a name for f(x).
 
@@ -3362,7 +3362,7 @@
 
 **Remember:** Each well-orderable cardinal is represented by its initial ordinal, an ordinal with no bijection to any smaller ordinal.
 
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Represent each well-orderable cardinal by its initial ordinal, an ordinal with no bijection to any smaller ordinal.
 
@@ -3378,7 +3378,7 @@
 
 **Remember:** The cofinality cf(α) of a nonzero limit ordinal α is the shortest length of a nondecreasing sequence unbounded below α, and α is regular when cf(α) = α.
 
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The cofinality cf(α) of a nonzero limit ordinal α is the length of the shortest nondecreasing sequence in α with no upper bound below α. A nonzero limit ordinal is regular if it equals its cofinality.
 
@@ -3394,7 +3394,7 @@
 
 **Remember:** A constructive well-order on S is a transitive relation ≺ where identical predecessors force equality and any subset containing x whenever it has x's predecessors equals S.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers), 03F65. arXiv math.LO. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers), 03F65. arXiv math.LO. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A constructive well-order is a transitive relation ≺ on a set S in which elements with the same predecessors are equal and induction holds. Induction says that any subset of S containing each x whose predecessors all lie in it is all of S.
 
@@ -3412,7 +3412,7 @@
 
 **Remember:** An ordinal function f is normal if it is strictly increasing and at every nonzero limit ordinal γ, f(γ) is the supremum of f(ν) for ν &lt; γ.
 
-*Rules out counterexamples.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 3: graduate.
+*Rules out counterexamples.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A function f on the ordinals is normal if it is strictly increasing and continuous at limits. Continuity means that, at every nonzero limit ordinal γ, f(γ) is the supremum of the values f(ν) for ν &lt; γ.
 
@@ -3430,7 +3430,7 @@
 
 **Remember:** The Hartogs number of a set X is the least ordinal that does not inject into X.
 
-*Makes the theorem clean to state or prove.* MSC 03E10 (Ordinal and cardinal numbers), 03E25. arXiv math.LO. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 03E10 (Ordinal and cardinal numbers), 03E25. arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Hartogs number of a set X is the least ordinal that does not inject into X.
 
@@ -3448,7 +3448,7 @@
 
 **Remember:** An infinite cardinal κ is regular if every disjoint union of fewer than κ sets each of size &lt; κ also has size &lt; κ.
 
-*True by definition.* MSC 03E10 (Ordinal and cardinal numbers), 18A30. arXiv math.LO, math.CT. Level 3: graduate.
+*True by definition.* MSC 03E10 (Ordinal and cardinal numbers), 18A30. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** An infinite cardinal κ is regular if every disjoint union of fewer than κ sets of size less than κ has size less than κ.
 
@@ -3464,7 +3464,7 @@
 
 **Remember:** The Scott cardinal of X collects all lowest-rank sets bijective with X, where rank is the least α with every element in power-set stage V\_α.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers), 03E25. arXiv math.LO. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers), 03E25. arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The stages V\_α of the set hierarchy are built from ∅ by repeated power sets. The rank of a set is the least ordinal α such that V\_α contains every element of the set. The Scott cardinal of a set X is the collection of sets in bijection with X whose rank is least among all such sets.
 
@@ -3482,7 +3482,7 @@
 
 **Remember:** A surreal number in sign form is an ordinal-indexed sequence of − and +, ordered at the first difference by − &lt; empty &lt; +.
 
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers), 12J15. arXiv math.LO. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers), 12J15. arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** In sign form, a surreal number is a sequence of signs − and + indexed by the positions below some ordinal. Two such sequences compare at their first difference, where − is below an empty place and an empty place is below +.
 
@@ -3500,7 +3500,7 @@
 
 **Remember:** In Cantor normal form, the Hessenberg or natural sum adds like ω-power coefficients, and the natural product multiplies termwise adding exponents and terms by natural sum.
 
-*True by definition.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 3: graduate.
+*True by definition.* MSC 03E10 (Ordinal and cardinal numbers). arXiv math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The Cantor normal form writes an ordinal as a polynomial in ω, with ordinal exponents and natural number coefficients. The natural sum of two ordinals, also called the Hessenberg sum, adds the coefficients of matching powers of ω. The natural product multiplies the two polynomials term by term, adds exponents by natural sum, and collects the terms by natural sum.
 
@@ -3516,7 +3516,7 @@
 
 **Remember:** A Polish space is separable and completely metrizable, and an analytic subset of X is the projection onto X of a Borel subset of X × Y for some Polish space Y.
 
-*Makes the theorem clean to state or prove.* MSC 03E15 (Descriptive set theory), 28A05. arXiv math.LO, math.GN. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 03E15 (Descriptive set theory), 28A05. arXiv math.LO, math.GN. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A Polish space is a separable topological space whose topology comes from a complete metric, such as ℝ. A subset of a Polish space X is analytic if it is the projection onto X of a Borel subset of X × Y, for some Polish space Y.
 
@@ -3532,7 +3532,7 @@
 
 **Remember:** A subset of a Polish space is analytic if it is a continuous image of a Polish space, a separable completely metrizable space.
 
-*True by definition.* MSC 03E15 (Descriptive set theory), 54H05. arXiv math.LO, math.GN. Level 3: graduate.
+*True by definition.* MSC 03E15 (Descriptive set theory), 54H05. arXiv math.LO, math.GN. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A subset A of a Polish space is analytic if it is the image of a continuous map from some Polish space, a separable space with a complete metric.
 
@@ -3550,7 +3550,7 @@
 
 **Remember:** In a Polish space, a subset is Borel when both it and its complement are analytic, each a continuous image of a separable completely metrizable space.
 
-*True by definition.* MSC 03E15 (Descriptive set theory), 28A05. arXiv math.LO. Level 3: graduate.
+*True by definition.* MSC 03E15 (Descriptive set theory), 28A05. arXiv math.LO. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A Polish space is a separable topological space whose topology comes from a complete metric. A subset of a Polish space is analytic if it is the image of a Polish space under a continuous map. Call a subset of a Polish space Borel if both it and its complement are analytic.
 
@@ -3568,7 +3568,7 @@
 
 **Remember:** A standard Borel space is a measurable space isomorphic to a Borel subset of a separable completely metrizable Polish space with induced measurable sets.
 
-*True by definition. Confidence: medium.* MSC 03E15 (Descriptive set theory), 28A05. arXiv math.LO, math.GN. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03E15 (Descriptive set theory), 28A05. arXiv math.LO, math.GN. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A standard Borel space is a measurable space isomorphic to a Borel subset of a Polish space, with the induced measurable sets. A Polish space is a separable topological space whose topology comes from a complete metric.
 
@@ -3586,7 +3586,7 @@
 
 **Remember:** A Wadge-reduces to B when player two, allowed to pass, has a strategy building an infinite y with y ∈ B exactly when x ∈ A.
 
-*True by definition.* MSC 03E15 (Descriptive set theory), 03E60. arXiv math.LO. Level 3: graduate.
+*True by definition.* MSC 03E15 (Descriptive set theory), 03E60. arXiv math.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A set A of infinite sequences of natural numbers Wadge-reduces to a set B if the second player has a winning strategy in this game. The players alternately write natural numbers, building sequences x and y respectively, and only the second player may pass. The second player wins exactly when y is infinite and x ∈ A holds exactly when y ∈ B.
 
@@ -3604,7 +3604,7 @@
 
 **Remember:** A standard Borel space has refining finite measurable partitions separating points, generating its σ-algebra, with nonempty nested intersections.
 
-*True by definition.* MSC 03E15 (Descriptive set theory), 28A05. arXiv math.LO. Level 3: graduate.
+*True by definition.* MSC 03E15 (Descriptive set theory), 28A05. arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A measurable space is standard Borel if it has a sequence of ever finer finite measurable partitions that separate points and generate its σ-algebra. Also, every nested choice of one part from each partition must have nonempty intersection.
 
@@ -3620,7 +3620,7 @@
 
 **Remember:** An analytic subset of Baire space is the set of infinite sequences x paired at every prefix with some y in a prefix-closed tree of equal-length pairs.
 
-*True by definition. Confidence: medium.* MSC 03E15 (Descriptive set theory), 54H05. arXiv math.LO. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03E15 (Descriptive set theory), 54H05. arXiv math.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A tree T on pairs is a set of pairs of equally long finite sequences of natural numbers, closed under prefixes. Its projection is the set of infinite sequences x such that some y has every prefix pair (x↾n, y↾n) in T. A subset of Baire space, the space of infinite sequences of natural numbers, is analytic if it is the projection of a tree on pairs.
 
@@ -3638,7 +3638,7 @@
 
 **Remember:** In any forcing extension, a tree on equal-length sequence pairs projects to all infinite x in the extension whose prefixes pair with some y there.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03E15 (Descriptive set theory), 03E40. arXiv math.LO. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03E15 (Descriptive set theory), 03E40. arXiv math.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A tree on pairs is a set of pairs of equally long finite sequences of natural numbers, closed under prefixes. Its projection is the set of infinite sequences x such that some y has every prefix pair (x↾n, y↾n) in the tree. In a forcing extension, the same tree defines its projection from the sequences of that extension.
 
@@ -3656,7 +3656,7 @@
 
 **Remember:** Monotone maps g, h are left and right adjoints when g(a) ≤ b exactly when a ≤ h(b), while preimage f⁻¹(B) collects all x ∈ S with f(x) ∈ B.
 
-*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)), 06A15. arXiv math.LO, math.CT. Level 3: graduate.
+*True by definition.* MSC 03E20 (Other classical set theory (including functions, relations, and set algebra)), 06A15. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A monotone map g between ordered sets is a left adjoint of a monotone map h if g(a) ≤ b exactly when a ≤ h(b). Then h is a right adjoint of g. The preimage f⁻¹(B) of B ⊆ T under f: S → T is the set of x ∈ S with f(x) ∈ B.
 
@@ -3674,7 +3674,7 @@
 
 **Remember:** Ackermann coding encodes each finite set built hereditarily from ∅ as the sum of 2<sup>c</sup> over the codes c of its elements.
 
-*True by definition.* MSC 03E30 (Axiomatics of classical set theory and its fragments), 03C62. arXiv math.LO. Level 3: graduate.
+*True by definition.* MSC 03E30 (Axiomatics of classical set theory and its fragments), 03C62. arXiv math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Ackermann coding numbers each hereditarily finite set, a finite set built from ∅ whose elements are again such sets. The code of a set is the sum of 2<sup>c</sup> over the codes c of its elements, so the elements are read off from the 1-bits.
 
@@ -3692,7 +3692,7 @@
 
 **Remember:** A relation is well-founded if nonempty subsets have minimal elements, set-like if element predecessors form sets, and extensional if distinct elements differ in predecessors.
 
-*Rules out counterexamples.* MSC 03E30 (Axiomatics of classical set theory and its fragments), 03E20. arXiv math.LO. Level 3: graduate.
+*Rules out counterexamples.* MSC 03E30 (Axiomatics of classical set theory and its fragments), 03E20. arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A relation R on a class is well-founded if every nonempty subset has an R-minimal element, and set-like if the predecessors of each element form a set. It is extensional if different elements always have different sets of R-predecessors.
 
@@ -3710,7 +3710,7 @@
 
 **Remember:** A Boolean algebra is complete if every subset has both a supremum, its join, and an infimum, its meet.
 
-*Makes the theorem clean to state or prove.* MSC 03E40 (Other aspects of forcing and Boolean-valued models), 03C90, 06E10. arXiv math.LO. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 03E40 (Other aspects of forcing and Boolean-valued models), 03C90, 06E10. arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Boolean algebra B is complete if every subset of B has a supremum, called its join, and an infimum, called its meet.
 
@@ -3726,7 +3726,7 @@
 
 **Remember:** In a complete Boolean algebra, a nonzero condition p forces a sentence φ precisely when p ≤ ‖φ‖, the Boolean value of φ.
 
-*True by definition. Confidence: medium.* MSC 03E40 (Other aspects of forcing and Boolean-valued models). arXiv math.LO. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03E40 (Other aspects of forcing and Boolean-valued models). arXiv math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In a complete Boolean algebra B, a condition is a nonzero element, and p forces φ exactly when p ≤ ‖φ‖, the Boolean value of φ.
 
@@ -3744,7 +3744,7 @@
 
 **Remember:** A forcing order is proper if on every uncountable X it preserves stationary families of countable subsets that meet every unbounded family closed under increasing ω-unions.
 
-*True by definition.* MSC 03E40 (Other aspects of forcing and Boolean-valued models). arXiv math.LO. Level 3: graduate.
+*True by definition.* MSC 03E40 (Other aspects of forcing and Boolean-valued models). arXiv math.LO. Level 3: graduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A forcing order is proper if, for every uncountable set X, it keeps every stationary family of countable subsets of X stationary (our own formulation). A family is stationary if it meets every family of countable subsets that is unbounded under inclusion and closed under unions of increasing ω-sequences.
 
@@ -3762,7 +3762,7 @@
 
 **Remember:** A perfect tree is a nonempty prefix-closed set of finite binary strings where each node extends to a splitting node with both one-bit extensions, nth when n proper prefixes split.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03E40 (Other aspects of forcing and Boolean-valued models). arXiv math.LO. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03E40 (Other aspects of forcing and Boolean-valued models). arXiv math.LO. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A perfect tree is a nonempty set of finite binary strings, closed under prefixes, in which every node extends to a splitting node. A splitting node is a node whose two one-bit extensions are both in the tree. It is an nth splitting node if exactly n splitting nodes are proper prefixes of it.
 
@@ -3780,7 +3780,7 @@
 
 **Remember:** A forcing partial order has the countable chain condition when every antichain of conditions lacking pairwise common extensions is countable.
 
-*Rules out counterexamples.* MSC 03E40 (Other aspects of forcing and Boolean-valued models). arXiv math.LO. Level 3: graduate.
+*Rules out counterexamples.* MSC 03E40 (Other aspects of forcing and Boolean-valued models). arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A partial order of forcing conditions has the countable chain condition, or is ccc, if every antichain is countable. An antichain is a set of conditions in which no two have a common extension.
 
@@ -3798,7 +3798,7 @@
 
 **Remember:** A forcing order satisfies the splitting condition if every condition has two incompatible extensions, and a filter is generic over M if it meets every dense set in M.
 
-*Rules out counterexamples.* MSC 03E40 (Other aspects of forcing and Boolean-valued models). arXiv math.LO. Level 3: graduate.
+*Rules out counterexamples.* MSC 03E40 (Other aspects of forcing and Boolean-valued models). arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A forcing order satisfies the splitting condition if every condition p has two extensions that are incompatible with each other. A filter G is generic over a model M if G meets every dense subset of the order that lies in M.
 
@@ -3816,7 +3816,7 @@
 
 **Remember:** A constructible set belongs to some ordinal stage of L, built from ∅ by taking unions at limits and parameter-definable subsets of the previous stage at successors.
 
-*True by definition.* MSC 03E45 (Inner models, including constructibility, ordinal definability, and core models), 03E35, 03E50. arXiv math.LO. Level 3: graduate.
+*True by definition.* MSC 03E45 (Inner models, including constructibility, ordinal definability, and core models), 03E35, 03E50. arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The constructible universe L is built in stages indexed by the ordinals, starting from ∅ and taking unions at limit stages. Each successor stage consists of the subsets of the previous stage that are definable over it with parameters. A set is constructible if it belongs to some stage.
 
@@ -3834,7 +3834,7 @@
 
 **Remember:** A Grothendieck universe U contains ∅, elements, pairs, power sets, and member-indexed unions of its members, and a set is U-small when it lies in U.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03E55 (Large cardinals), 18A15. arXiv math.LO, math.CT. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03E55 (Large cardinals), 18A15. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A Grothendieck universe U is a set that contains ∅ and contains every element of each of its members. It also contains every pair and every power set of its members, and the union of every family of members indexed by a member. A set is U-small if it belongs to U.
 
@@ -3853,7 +3853,7 @@
 
 **Remember:** An elementary embedding j: V → M preserves first-order truth into a transitive class M, and its critical point is the least ordinal κ with j(κ) ≠ κ.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03E55 (Large cardinals). arXiv math.LO. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03E55 (Large cardinals). arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An elementary embedding j: V → M maps the universe V of all sets into a transitive class M and preserves truth. That is, a first-order formula holds of sets in V exactly when it holds of their images in M. The critical point of j is the least ordinal κ with j(κ) ≠ κ.
 
@@ -3869,7 +3869,7 @@
 
 **Remember:** An uncountable cardinal κ is measurable if an ultrafilter on κ avoids all singletons and contains every intersection of fewer than κ members.
 
-*Rules out counterexamples. Confidence: medium.* MSC 03E55 (Large cardinals). arXiv math.LO. Level 3: graduate.
+*Rules out counterexamples. Confidence: medium.* MSC 03E55 (Large cardinals). arXiv math.LO. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** An uncountable cardinal κ is measurable if some ultrafilter on κ contains no singleton and contains every intersection of fewer than κ members.
 
@@ -3887,7 +3887,7 @@
 
 **Remember:** A cardinal κ is strongly inaccessible if uncountable, regular so κ is no union of fewer than κ smaller sets, and strong limit with 2<sup>λ</sup> &lt; κ for λ &lt; κ.
 
-*Rules out counterexamples.* MSC 03E55 (Large cardinals), 03E30. arXiv math.LO. Level 3: graduate.
+*Rules out counterexamples.* MSC 03E55 (Large cardinals), 03E30. arXiv math.LO. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A cardinal κ is strongly inaccessible if it is uncountable, regular and a strong limit. Regular means that κ is not a union of fewer than κ sets, each smaller than κ. Strong limit means that 2<sup>λ</sup> &lt; κ for every cardinal λ &lt; κ.
 
@@ -3906,7 +3906,7 @@
 
 **Remember:** An inaccessible cardinal κ is weakly compact if every κ-sized theory in L<sub>κ,κ</sub>, allowing &lt; κ-long connectives and quantifiers, has a model when all &lt; κ subtheories do.
 
-*True by definition. Confidence: medium.* MSC 03E55 (Large cardinals). arXiv math.LO. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03E55 (Large cardinals). arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An inaccessible cardinal κ is weakly compact if the following holds for every theory T of κ sentences of L<sub>κ,κ</sub>. If each subtheory of T with fewer than κ sentences has a model, then T has a model. In L<sub>κ,κ</sub>, conjunctions, disjunctions and quantifier blocks may have any length less than κ.
 
@@ -3922,7 +3922,7 @@
 
 **Remember:** For κ ≤ λ, κ is λ-supercompact if an elementary embedding j: V → M into a transitive class has critical point κ, j(κ) &gt; λ, and M closed under λ-sequences.
 
-*True by definition. Confidence: medium.* MSC 03E55 (Large cardinals). arXiv math.LO. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03E55 (Large cardinals). arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For cardinals κ ≤ λ, κ is λ-supercompact if some elementary (truth-preserving) embedding j: V → M into a transitive class has these properties. The least ordinal that j moves, called its critical point, is κ, and j(κ) &gt; λ. Every sequence of length λ of elements of M is itself an element of M.
 
@@ -3940,7 +3940,7 @@
 
 **Remember:** An uncountable regular cardinal κ is strongly compact if every proper κ-complete filter on any set—closed under &lt; κ intersections—extends to a κ-complete ultrafilter.
 
-*True by definition.* MSC 03E55 (Large cardinals). arXiv math.LO. Level 3: graduate.
+*True by definition.* MSC 03E55 (Large cardinals). arXiv math.LO. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An uncountable regular cardinal κ is strongly compact if every proper κ-complete filter on any set extends to a κ-complete ultrafilter there. A filter is κ-complete if it contains every intersection of fewer than κ members.
 
@@ -3958,7 +3958,7 @@
 
 **Remember:** A cardinal κ is weakly compact if it is uncountable and every 2-colouring of pairs from κ has a monochromatic subset of size κ.
 
-*Rules out counterexamples. Confidence: medium.* MSC 03E55 (Large cardinals), 03E02. arXiv math.LO. Level 3: graduate.
+*Rules out counterexamples. Confidence: medium.* MSC 03E55 (Large cardinals), 03E02. arXiv math.LO. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A cardinal κ is weakly compact if it is uncountable and has the following partition property. Whenever each pair of elements of κ gets one of two colours, some subset of size κ has all its pairs the same colour.
 
@@ -3974,7 +3974,7 @@
 
 **Remember:** A set A has the Baire property if from every finite string the Banach–Mazur game—alternately appending nonempty finite strings, player one winning in A—has a winning strategy.
 
-*True by definition.* MSC 03E60 (Determinacy principles), 54E52, 91A44. arXiv math.LO, math.GN. Level 3: graduate.
+*True by definition.* MSC 03E60 (Determinacy principles), 54E52, 91A44. arXiv math.LO, math.GN. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A set A of infinite sequences of natural numbers has the Baire property if its Banach–Mazur game is determined from every finite starting string. In that game the players alternately append nonempty finite strings, and the first player wins exactly when the infinite result lies in A. A game is determined if one of the players has a winning strategy.
 
@@ -3992,7 +3992,7 @@
 
 **Remember:** A cut-free derivation is a Gentzen sequent proof without the cut rule, which infers Γ,Π ⊢ Δ,Λ from Γ ⊢ Δ,A and A,Π ⊢ Λ.
 
-*True by definition.* MSC 03F05 (Cut-elimination and normal-form theorems), 03F07. arXiv math.LO. Level 3: graduate.
+*True by definition.* MSC 03F05 (Cut-elimination and normal-form theorems), 03F07. arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A cut-free derivation is a proof tree in Gentzen's sequent calculus that never uses cut. Cut is the one rule whose premises contain a formula A that need not be a subformula of its conclusion (our own). From Γ ⊢ Δ,A and A,Π ⊢ Λ it infers Γ,Π ⊢ Δ,Λ.
 
@@ -4010,7 +4010,7 @@
 
 **Remember:** A sequent calculus has generalized axioms if initial sequents are Γ, A ⇒ A, Δ, and shared contexts if every rule copies Γ and Δ unchanged into all premises.
 
-*True by definition. Confidence: medium.* MSC 03F07 (Structure of proofs), 03F05. arXiv math.LO. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03F07 (Structure of proofs), 03F05. arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A sequent calculus has generalized axioms if its initial sequents are Γ, A ⇒ A, Δ for every formula A and all multisets Γ and Δ. It has shared contexts if each rule copies the contexts Γ and Δ of its conclusion unchanged into every premise.
 
@@ -4028,7 +4028,7 @@
 
 **Remember:** Hereditary base b notation expands a number and its exponents in base b, and a Goodstein sequence starts in base 2, replaces each base b with b + 1, subtracts 1, and stops at 0.
 
-*Makes the theorem clean to state or prove.* MSC 03F15 (Recursive ordinals and ordinal notations), 03F30, 03E10. arXiv math.LO. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 03F15 (Recursive ordinals and ordinal notations), 03F30, 03E10. arXiv math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The hereditary base b notation of a natural number expands it in base b, then expands each exponent in base b, and so on. A Goodstein sequence starts from a natural number written in hereditary base 2. Each step replaces every b by b + 1, where b is the current base, then subtracts one, and the sequence stops at zero.
 
@@ -4047,7 +4047,7 @@
 
 **Remember:** Presburger arithmetic is the theory of ℕ with 0, 1, and addition, extended here by order and congruence modulo n for every n ≥ 2.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03F30 (First-order arithmetic and fragments), 03C10, 03B25. arXiv math.LO. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03F30 (First-order arithmetic and fragments), 03C10, 03B25. arXiv math.LO. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** Presburger arithmetic is the theory of the natural numbers with 0, 1 and addition. Add to its language the order and, for each n ≥ 2, congruence modulo n, both already definable from addition.
 
@@ -4063,7 +4063,7 @@
 
 **Remember:** Robinson arithmetic Q is a first-order theory of seven axioms governing 0, successor, addition, and multiplication.
 
-*True by definition.* MSC 03F30 (First-order arithmetic and fragments), 03D35. arXiv math.LO. Level 3: graduate.
+*True by definition.* MSC 03F30 (First-order arithmetic and fragments), 03D35. arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Robinson arithmetic Q is a first-order theory with seven axioms about 0, successor, addition and multiplication.
 
@@ -4081,7 +4081,7 @@
 
 **Remember:** Gödel's β function defines β(a, b, i) as the remainder of a when divided by 1 + (i + 1)b.
 
-*Makes the theorem clean to state or prove.* MSC 03F40 (Gödel numberings and issues of incompleteness), 03D20. arXiv math.LO. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 03F40 (Gödel numberings and issues of incompleteness), 03D20. arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Gödel's β function is defined by letting β(a, b, i) be the remainder of a on division by 1 + (i + 1)b.
 
@@ -4099,7 +4099,7 @@
 
 **Remember:** The derivability conditions on provability □φ state that if T proves φ then T proves □φ, and T always proves □(φ → ψ) → (□φ → □ψ) and □φ → □□φ.
 
-*True by definition.* MSC 03F40 (Gödel numberings and issues of incompleteness), 03F45. arXiv math.LO. Level 3: graduate.
+*True by definition.* MSC 03F40 (Gödel numberings and issues of incompleteness), 03F45. arXiv math.LO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The derivability conditions are three conditions on □φ, the sentence of arithmetic that says that the theory T proves φ. First, if T proves φ, then T proves □φ. Also, T proves □(φ → ψ) → (□φ → □ψ) and □φ → □□φ for all sentences φ and ψ.
 
@@ -4117,7 +4117,7 @@
 
 **Remember:** Realizability with truth recursively assigns realizers to Heyting arithmetic formulas, making a realizer of ∃x A(x) a pair of a witness n and a realizer of true A(n).
 
-*True by definition.* MSC 03F50 (Metamathematics of constructive systems), 03F55, 03F30. arXiv math.LO. Level 3: graduate.
+*True by definition.* MSC 03F50 (Metamathematics of constructive systems), 03F55, 03F30. arXiv math.LO. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Realizability with truth assigns to each formula of Heyting arithmetic a set of numbers, called its realizers, by recursion on the formula. A realizer of ∃x A(x) is a pair of a witness n and a realizer of A(n), and A(n) must also be true (our own variant).
 
@@ -4135,7 +4135,7 @@
 
 **Remember:** A set is finitely indexed when a finite list x₁, …, xₙ allowing repeats contains every element, equivalently when {1, …, n} maps onto it.
 
-*True by definition.* MSC 03F65 (Other constructive mathematics), 03E20. arXiv math.LO. Level 3: graduate.
+*True by definition.* MSC 03F65 (Other constructive mathematics), 03E20. arXiv math.LO. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** A set is finitely indexed if some finite list x₁, …, xₙ, with repeats allowed, contains every element of the set. Equivalently, some map from {1, …, n} onto the set exists.
 
@@ -4151,7 +4151,7 @@
 
 **Remember:** A Heyting field is a commutative local ring with 0 ≠ 1—where x + y invertible implies x or y is invertible—in which every non-invertible element is 0.
 
-*Rules out counterexamples.* MSC 03F65 (Other constructive mathematics), 26E40. arXiv math.LO, math.AC. Level 3: graduate.
+*Rules out counterexamples.* MSC 03F65 (Other constructive mathematics), 26E40. arXiv math.LO, math.AC. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Heyting field is a commutative local ring with 0 ≠ 1 in which every element that lacks an inverse equals zero. Local means that whenever x + y is invertible, x is invertible or y is invertible.
 
@@ -4170,7 +4170,7 @@
 
 **Remember:** A Heyting algebra is a lattice with implication ⇒ and ¬x = x ⇒ 0, whose Boolean reflection consists of elements with ¬¬x = x under operations followed by ¬¬.
 
-*Makes the theorem clean to state or prove.* MSC 03G05 (Logical aspects of Boolean algebras), 03F55, 03F25. arXiv math.LO. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 03G05 (Logical aspects of Boolean algebras), 03F55, 03F25. arXiv math.LO. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A Heyting algebra is a lattice with an implication ⇒, the algebraic form of intuitionistic logic, and ¬x means x ⇒ 0. The Boolean reflection of a Heyting algebra H is the set of its elements with ¬¬x = x. Its operations are those of H followed by ¬¬, and the map x ↦ ¬¬x sends H onto it.
 
@@ -4186,7 +4186,7 @@
 
 **Remember:** For geometric theory T, a classifying topos S\[T\] is a Grothendieck topos with a T-model U so f ↦ f\*(U) gives an equivalence from geometric morphisms E → S\[T\] to T-models in E.
 
-*True by definition.* MSC 03G30 (Categorical logic, topoi), 18B25. arXiv math.LO, math.CT. Level 3: graduate.
+*True by definition.* MSC 03G30 (Categorical logic, topoi), 18B25. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A classifying topos for a geometric theory T is a Grothendieck topos S\[T\] with a universal T-model U. For every Grothendieck topos E, sending a geometric morphism f: E → S\[T\] to f\*(U) is an equivalence onto the T-models in E.
 
@@ -4204,7 +4204,7 @@
 
 **Remember:** A cartesian theory builds sequents from atomic formulas, truth, finite ∧, and ∃x φ only when it proves φ(x) ∧ φ(y) ⊢ x = y.
 
-*Rules out counterexamples.* MSC 03G30 (Categorical logic, topoi), 18C30, 18C10. arXiv math.LO, math.CT. Level 3: graduate.
+*Rules out counterexamples.* MSC 03G30 (Categorical logic, topoi), 18C30, 18C10. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A cartesian theory uses sequents built from atomic formulas, truth, finite conjunction and existential quantification. A formula ∃x φ is allowed only when the theory proves its witness unique, φ(x) ∧ φ(y) ⊢ x = y, with the other variables fixed.
 
@@ -4222,7 +4222,7 @@
 
 **Remember:** A classifying topos for T is a Grothendieck topos S\[T\] with a T-model U where f ↦ f\*(U) is an equivalence from geometric morphisms E → S\[T\] to T-models in E.
 
-*True by definition. Confidence: medium.* MSC 03G30 (Categorical logic, topoi), 18F10. arXiv math.CT, math.LO. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 03G30 (Categorical logic, topoi), 18F10. arXiv math.CT, math.LO. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A classifying topos for a geometric theory T is a Grothendieck topos S\[T\] with a T-model U. For every Grothendieck topos E, sending a geometric morphism f: E → S\[T\] to f\*(U) is an equivalence onto the T-models in E.
 
@@ -4238,7 +4238,7 @@
 
 **Remember:** Geometric formulas combine atomic formulas and equality with finite ∧, set-indexed ∨, and ∃, and geometric sequents state φ ⊢ ψ in shared context.
 
-*True by definition.* MSC 03G30 (Categorical logic, topoi), 18B25. arXiv math.LO, math.CT. Level 3: graduate.
+*True by definition.* MSC 03G30 (Categorical logic, topoi), 18B25. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Close Under Key Operations.
 
 **Definition.** Geometric formulas are built from atomic formulas, including equality, by finite conjunctions, set-indexed disjunctions and existential quantification. A geometric sequent says that one such formula implies another in their shared context.
 
@@ -4256,7 +4256,7 @@
 
 **Remember:** Morleyization adds predicates for each formula and its negation, with coherent axioms in atoms, finite ∧, finite ∨, and ∃ enforcing complementarity and the logical clauses.
 
-*Makes the theorem clean to state or prove.* MSC 03G30 (Categorical logic, topoi), 03B10, 18F10. arXiv math.LO, math.CT. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 03G30 (Categorical logic, topoi), 03B10, 18F10. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A coherent theory has axioms of the form φ ⊢ ψ, where φ and ψ use only atomic formulas, finite ∧, finite ∨ and ∃. The Morleyization of a classical first-order theory adds a predicate for each first-order formula and one for its negation. Coherent axioms make the two predicates complementary and match the clauses for atoms, ∧, ∨ and ∃.
 
@@ -4274,7 +4274,7 @@
 
 **Remember:** The natural numbers ℕ with 0 and s form an initial algebra: every set X with a point a and self-map f admits a unique map h: ℕ → X with h(0) = a and h∘s = f∘h.
 
-*True by definition.* MSC 03G30 (Categorical logic, topoi), 18A30. arXiv math.LO, math.CT. Level 3: graduate.
+*True by definition.* MSC 03G30 (Categorical logic, topoi), 18A30. arXiv math.LO, math.CT. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** The natural numbers are a set ℕ with a point 0 and a self-map s that is initial among such sets. That is, let X be any set with a point a and a self-map f. Then exactly one map h: ℕ → X satisfies h(0) = a and h∘s = f∘h.
 
@@ -4292,7 +4292,7 @@
 
 **Remember:** The terminal coalgebra V⁰∞ is a graph with small child sets receiving a unique map from any such graph that matches each image's children to the images of its children.
 
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 03E65, 18A30. arXiv math.LO, math.CT. Level 4: research.
+*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 03E65, 18A30. arXiv math.LO, math.CT. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** The terminal coalgebra V⁰∞ is a graph whose nodes each have a small set of children, and it is universal among such graphs. That is, every graph whose nodes each have a small set of children has exactly one structure-preserving map into V⁰∞. A map preserves structure if the children of each image node are exactly the images of the original node’s children.
 
@@ -4310,7 +4310,7 @@
 
 **Remember:** The surreal type NO is built with its order from cuts with every left option strictly below every right option, plus an identification constructor whenever x ≤ y and y ≤ x.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03B38 (Type theory), 12J15, 03E10. arXiv math.LO. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03B38 (Type theory), 12J15, 03E10. arXiv math.LO. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The surreal type NO is built together with its order: each cut whose left options all lie strictly below its right options gives a number. An extra identification constructor makes x and y equal whenever x ≤ y and y ≤ x.
 
@@ -4330,7 +4330,7 @@
 
 **Remember:** A group G is a pointed connected type with set path types and base loops G, and a subgroup is a set family over it with connected total space and a point over the base.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03B38 (Type theory), 55R35, 20E05. arXiv math.LO, math.AT. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03B38 (Type theory), 55R35, 20E05. arXiv math.LO, math.AT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A group G is represented by its delooping, a pointed connected type whose path types are sets and whose loops at the base point form G. A subgroup is then a cover of the delooping: a set-valued family over it with connected total space and a chosen point over the base point.
 
@@ -4348,7 +4348,7 @@
 
 **Remember:** A map f: A → B is an epimorphism if precomposition from maps B → X to A → X has proposition fibers for every X, and acyclic if each fiber has contractible suspension.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03B38 (Type theory), 55P10. arXiv cs.LO, math.AT. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03B38 (Type theory), 55P10. arXiv cs.LO, math.AT. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A map f : A → B is an epimorphism if, for every type X, precomposition with f is an embedding. Precomposition sends maps B → X to maps A → X, and an embedding is a map whose fibers are propositions. A map is acyclic if the suspension of each of its fibers is contractible.
 
@@ -4366,7 +4366,7 @@
 
 **Remember:** Atomic System F is the polymorphic lambda calculus fragment where ∀X.A terms can be instantiated only at type variables, never at compound types.
 
-*Rules out counterexamples. Confidence: medium.* MSC 03B38 (Type theory), 03B40. arXiv cs.LO, math.LO. Level 4: research.
+*Rules out counterexamples. Confidence: medium.* MSC 03B38 (Type theory), 03B40. arXiv cs.LO, math.LO. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Atomic System F is the fragment of the polymorphic lambda calculus in which a term of type ∀X.A may be instantiated only at type variables, never at compound types.
 
@@ -4384,7 +4384,7 @@
 
 **Remember:** An iterative set in V⁰ is a well-founded tree whose node children embed a small indexing type into V⁰, and each tree decodes to its indexing type.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03B38 (Type theory), 03F65. arXiv cs.LO, math.LO. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03B38 (Type theory), 03F65. arXiv cs.LO, math.LO. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An iterative set is a well-founded tree in which the children of each node are indexed without repetition. That is, the children are given by an embedding of a small type into the type V⁰ of all such trees. Each tree decodes to the indexing type of its children.
 
@@ -4402,7 +4402,7 @@
 
 **Remember:** A local universe type over Γ pairs a type A over Δ with a map f: Γ → Δ, and substituting along g into Γ replaces f with f∘g while keeping Δ and A fixed.
 
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 03G30. arXiv math.LO, math.CT. Level 4: research.
+*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 03G30. arXiv math.LO, math.CT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A local universe type over a context Γ is a type A over some context Δ together with a map f from Γ to Δ. It stands for the type A with the substitution f delayed. Substituting along a map g into Γ replaces f by f∘g and leaves Δ and A unchanged.
 
@@ -4420,7 +4420,7 @@
 
 **Remember:** Observational type theory defines equality type by type: functions match when equal inputs give equal outputs, and universe propositions when each implies the other.
 
-*True by definition.* MSC 03B38 (Type theory). arXiv math.LO, cs.LO. Level 4: research.
+*True by definition.* MSC 03B38 (Type theory). arXiv math.LO, cs.LO. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Observational type theory defines equality type by type, as what can be observed. Two functions are equal when they give equal outputs on equal inputs, and two propositions in its specified universe are equal when each implies the other.
 
@@ -4438,7 +4438,7 @@
 
 **Remember:** A category is univalent when object identifications are equivalent to isomorphisms, and a CwF is a presheaf map with chosen representing objects for pullbacks to representables.
 
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 18N45, 18F20. arXiv math.LO, math.CT. Level 4: research.
+*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 18N45, 18F20. arXiv math.LO, math.CT. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A category is univalent if the canonical map from identifications of two objects to isomorphisms between them is an equivalence. A map of presheaves is representable if each of its pullbacks to a representable presheaf is representable. A CwF structure is such a map with a chosen representing object, called a context extension, for each of these pullbacks.
 
@@ -4456,7 +4456,7 @@
 
 **Remember:** A pointed type B with base point b₀ is homogeneous if every b ∈ B has a chosen self-equivalence e<sub>b</sub> of B and a path from e<sub>b</sub>(b₀) to b.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03B38 (Type theory), 55Q05. arXiv math.AT, math.LO. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03B38 (Type theory), 55Q05. arXiv math.AT, math.LO. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A pointed type B with base point b₀ is homogeneous if every point looks like the base point. Precisely, each b ∈ B has a chosen self-equivalence e<sub>b</sub> of B and a path from e<sub>b</sub>(b₀) to b.
 
@@ -4475,7 +4475,7 @@
 
 **Remember:** A type-theoretic ordinal is a set with a proposition-valued, transitive, extensional, well-founded relation; a set-theoretic one is a transitive set of transitive sets in V under ∈.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03B38 (Type theory), 03E10. arXiv cs.LO, math.LO. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03B38 (Type theory), 03E10. arXiv cs.LO, math.LO. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A type-theoretic ordinal is a set with a proposition-valued, transitive, extensional and well-founded relation. A set-theoretic ordinal is a transitive set of transitive sets in the cumulative hierarchy V, ordered by membership.
 
@@ -4493,7 +4493,7 @@
 
 **Remember:** Two-level type theory adds a strict outer equality to fibrant HoTT, so a strict semisimplicial diagram up to n has face maps dᵢ with strict dᵢ∘dⱼ = dⱼ₋₁∘dᵢ for i &lt; j.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03B38 (Type theory), 18N40. arXiv math.LO, cs.LO. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03B38 (Type theory), 18N40. arXiv math.LO, cs.LO. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** Two-level type theory adds to homotopy type theory an outer level with a strict equality, and it calls the types of the inner level fibrant. A strict semisimplicial diagram up to dimension n assigns types to dimensions 0 to n and face maps dᵢ between consecutive dimensions. Its face identities dᵢ∘dⱼ = dⱼ₋₁∘dᵢ for i &lt; j hold as strict equalities, not as paths.
 
@@ -4511,7 +4511,7 @@
 
 **Remember:** Weakly constant means all values are equal, not that one value exists.
 
-*Makes the theorem clean to state or prove.* MSC 03B38 (Type theory), 03F65. arXiv math.LO, cs.LO. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 03B38 (Type theory), 03F65. arXiv math.LO, cs.LO. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A function f from A to B is weakly constant if any two of its values are equal: f(x) = f(y) for all x and y in A.
 
@@ -4530,7 +4530,7 @@
 
 **Remember:** In Aczel's W-type with its identity type, a multiset tree sup(A, f) pairs a small occurrence type A with subtrees f(a), and z ∈ sup(A, f) is the type of a with f(a) = z.
 
-*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 03F50. arXiv math.LO. Level 4: research.
+*True by definition. Confidence: medium.* MSC 03B38 (Type theory), 03F50. arXiv math.LO. Level 4: research. Mechanism: Keep Derived Higher Data.
 
 **Definition.** A multiset tree sup(A,f) has a small type A of occurrences and a subtree f(a) at each occurrence a. These trees form Aczel’s W-type, with equality given by its identity type. Membership z ∈ sup(A,f) is the type of occurrences a with an identification of f(a) with z, which counts how often z occurs.
 
@@ -4548,7 +4548,7 @@
 
 **Remember:** An explicit substitution M⟨x≔N⟩ records pending replacement of free x by N in M, and the Bloo–Rose calculus steps through constructors without composing nested substitutions.
 
-*Rules out counterexamples.* MSC 03B40 (Combinatory logic and lambda calculus), 68N18. arXiv math.LO, cs.LO. Level 4: research.
+*Rules out counterexamples.* MSC 03B40 (Combinatory logic and lambda calculus), 68N18. arXiv math.LO, cs.LO. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An explicit substitution M⟨x≔N⟩ is a term that records a pending replacement of free occurrences of x in M by N. The Bloo–Rose calculus pushes substitutions through terms one constructor at a time and has no rule that composes nested substitutions.
 
@@ -4568,7 +4568,7 @@
 
 **Remember:** A strongly scoped term carries an index V of allowed free variables, and a binder in context V must introduce disjoint names X so its body has context V ∪ X.
 
-*True by definition. Confidence: medium.* MSC 03B40 (Combinatory logic and lambda calculus), 03B38. arXiv math.LO, cs.LO. Level 4: research.
+*True by definition. Confidence: medium.* MSC 03B40 (Combinatory logic and lambda calculus), 03B38. arXiv math.LO, cs.LO. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A strongly scoped term carries an index V that lists every variable that may occur free in it. A binder in a term of context V must introduce names X disjoint from V, and its body has context V ∪ X.
 
@@ -4586,7 +4586,7 @@
 
 **Remember:** An opremum in a modal algebra, a Boolean algebra with finite-meet-preserving □, is an element c &lt; 1 where each a &lt; 1 has a ∧ □a ∧ ⋯ ∧ □ⁿa ≤ c for some natural n.
 
-*True by definition.* MSC 03B45 (Modal logic (including the logic of norms)), 08B26. arXiv math.LO. Level 4: research.
+*True by definition.* MSC 03B45 (Modal logic (including the logic of norms)), 08B26. arXiv math.LO. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A modal algebra is a Boolean algebra with an operation □ that preserves finite meets. An opremum of a modal algebra is an element c &lt; 1 that satisfies the following for every element a &lt; 1. Some natural number n has a ∧ □a ∧ ⋯ ∧ □ⁿa ≤ c.
 
@@ -4604,7 +4604,7 @@
 
 **Remember:** In hybrid logic, nominals name single worlds, @ᵢ evaluates at i, ↓x binds x to the current world, and a pure sentence has no propositional variables or free state variables.
 
-*Makes the theorem clean to state or prove.* MSC 03B45 (Modal logic (including the logic of norms)). arXiv cs.LO, math.LO. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 03B45 (Modal logic (including the logic of norms)). arXiv cs.LO, math.LO. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** In hybrid logic, nominals name single worlds, @ᵢ evaluates at the world named i, and ↓x binds x to the current world. A pure sentence has no ordinary propositional variables and no free state variables.
 
@@ -4623,7 +4623,7 @@
 
 **Remember:** The antithesis interpretation reads P as intuitionistic sides (P⁺, P⁻) that cannot both hold, with P entailing Q when P⁺ implies Q⁺ and Q⁻ implies P⁻ and negation swapping them.
 
-*Makes the theorem clean to state or prove.* MSC 03B47 (Substructural logics (including relevance, entailment, linear logic, Lambek calculus, BCK and BCI logics)), 03F25, 03F65. arXiv math.LO. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 03B47 (Substructural logics (including relevance, entailment, linear logic, Lambek calculus, BCK and BCI logics)), 03F25, 03F65. arXiv math.LO. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The antithesis interpretation reads an affine proposition P as a pair (P⁺,P⁻) of intuitionistic propositions that cannot both hold. P⁺ is the proof side and P⁻ is the refutation side. P entails Q when P⁺ implies Q⁺ and Q⁻ implies P⁻, and linear negation swaps the two sides.
 
@@ -4641,7 +4641,7 @@
 
 **Remember:** A partial truth predicate is disjoint sets (T, F) of true and false sentence codes leaving others undefined, and Kripke's jump updates it via strong Kleene evaluation.
 
-*Rules out counterexamples. Confidence: medium.* MSC 03B60 (Other nonclassical logic), 03B50, 03A05. arXiv math.LO. Level 4: research.
+*Rules out counterexamples. Confidence: medium.* MSC 03B60 (Other nonclassical logic), 03B50, 03A05. arXiv math.LO. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A partial truth predicate is a pair of disjoint sets T and F of sentence codes, the sentences called true and the sentences called false. All other sentences are undefined. Kripke’s jump re-evaluates every sentence by the strong Kleene rules, which may leave a sentence undefined, and gives the next pair.
 
@@ -4659,7 +4659,7 @@
 
 **Remember:** The pebbling comonad ℙₖA holds k-pebble plays on A, and a coalgebra is a homomorphism α: A → ℙₖA giving each a ∈ A a play ending at a whose prefixes are earlier elements' plays.
 
-*Makes the theorem clean to state or prove.* MSC 03C13 (Model theory of finite structures), 18C15, 68Q19. arXiv cs.LO, math.CT. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 03C13 (Model theory of finite structures), 18C15, 68Q19. arXiv cs.LO, math.CT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The pebbling comonad sends a relational structure A to the structure ℙₖA of k-pebble plays on A. A play is a nonempty finite sequence of moves, each placing one of k pebbles on an element of A. A coalgebra is a homomorphism α : A → ℙₖA that gives each element a play ending at it, whose prefixes are the plays given to the earlier elements.
 
@@ -4680,7 +4680,7 @@
 
 **Remember:** Term Beth definability says an operation whose outputs are uniquely forced by its inputs under a theory is given by a term in those inputs wherever the theory holds.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03C40 (Interpolation, preservation, definability), 08A65, 46E05. arXiv math.LO, math.RA. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03C40 (Interpolation, preservation, definability), 08A65, 46E05. arXiv math.LO, math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A theory implicitly defines an operation if any two outputs that satisfy the theory for the same inputs coincide. Term Beth definability says that every implicitly defined operation is given by a term in its inputs wherever the theory holds.
 
@@ -4698,7 +4698,7 @@
 
 **Remember:** A pseudofinite group is an infinite group satisfying every first-order sentence that holds in all finite groups.
 
-*True by definition. Confidence: medium.* MSC 03C60 (Model-theoretic algebra), 20A15, 03C13. arXiv math.LO. Level 4: research.
+*True by definition. Confidence: medium.* MSC 03C60 (Model-theoretic algebra), 20A15, 03C13. arXiv math.LO. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A group is pseudofinite if it is infinite and satisfies every first-order sentence that is true in all finite groups.
 
@@ -4714,7 +4714,7 @@
 
 **Remember:** For ℚ-rational f, ω on a closed real-ℚ-polynomial G ⊆ ℂⁿ, exp(−f)ω has bounded phase when on G, Im(f) is bounded, Re(f) is bounded below, and compact sets have compact f-preimages.
 
-*Makes the theorem clean to state or prove.* MSC 03C64 (Model theory of ordered structures; o-minimality), 14F40. arXiv math.NT, math.AG. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 03C64 (Model theory of ordered structures; o-minimality), 14F40. arXiv math.NT, math.AG. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The integral of exp(−f)ω over G has bounded phase when, on G, f has bounded imaginary part, real part bounded below, and compact preimages of compact sets. Here G ⊆ ℂⁿ is closed, cut out by real polynomial conditions over ℚ and oriented on its smooth part. The forms f and ω are rational over ℚ and regular on G, and the degree of ω is the real dimension of G.
 
@@ -4732,7 +4732,7 @@
 
 **Remember:** The standard successor theory takes a sort N, 0, and an injective s omitting 0, plus the infinite disjunction axiom that every element equals sⁿ(0) for some n.
 
-*Rules out counterexamples. Confidence: medium.* MSC 03C75 (Other infinitary logic), 03G30, 03C35. arXiv math.LO, math.CT. Level 4: research.
+*Rules out counterexamples. Confidence: medium.* MSC 03C75 (Other infinitary logic), 03G30, 03C35. arXiv math.LO, math.CT. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The standard successor theory has a sort N, a constant 0 and an injective successor s whose image omits 0. Its geometric covering axiom, an infinite disjunction over all natural numbers n, says that every element equals sⁿ(0) for some n.
 
@@ -4750,7 +4750,7 @@
 
 **Remember:** A Boolean-valued model is full if for every φ(x) with parameters, finitely many witnesses a₁, …, aₙ satisfy ‖φ(a₁)‖ ∨ ⋯ ∨ ‖φ(aₙ)‖ = ‖∃x φ(x)‖.
 
-*True by definition. Confidence: medium.* MSC 03C90 (Nonclassical models (Boolean-valued, sheaf, etc.)), 03E40. arXiv math.LO. Level 4: research.
+*True by definition. Confidence: medium.* MSC 03C90 (Nonclassical models (Boolean-valued, sheaf, etc.)), 03E40. arXiv math.LO. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Boolean-valued model is full if each existential value is attained by finitely many witnesses together. For every formula φ(x) with parameters, some a₁,…,aₙ satisfy ‖φ(a₁)‖ ∨ ⋯ ∨ ‖φ(aₙ)‖ = ‖∃x φ(x)‖.
 
@@ -4768,7 +4768,7 @@
 
 **Remember:** A Boolean-valued model has mixing if for any elements aᵢ and pairwise disjoint nonzero Boolean values bᵢ, some element a satisfies bᵢ ≤ ‖a = aᵢ‖ for all i.
 
-*Rules out counterexamples.* MSC 03C90 (Nonclassical models (Boolean-valued, sheaf, etc.)), 06E10. arXiv math.LO. Level 4: research.
+*Rules out counterexamples.* MSC 03C90 (Nonclassical models (Boolean-valued, sheaf, etc.)), 06E10. arXiv math.LO. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A Boolean-valued model has mixing if elements can be glued along disjoint Boolean values. For every family of elements aᵢ and pairwise disjoint nonzero values bᵢ, some element a has bᵢ ≤ ‖a = aᵢ‖ for every i.
 
@@ -4786,7 +4786,7 @@
 
 **Remember:** A problem is effectively discontinuous if a continuous map turns each Baire-space solver code p into a valid input where the universal evaluator diverges or gives no allowed output.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03D30 (Other degrees and reducibilities in computability and recursion theory), 03D78. arXiv math.LO. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03D30 (Other degrees and reducibilities in computability and recursion theory), 03D78. arXiv math.LO. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A problem is effectively discontinuous if a continuous function turns each code p of a candidate solver into a valid input name on which that solver fails. Codes are read by a fixed universal evaluator for partial continuous functions on Baire space, and failure means divergence or no allowed output. The discontinuity problem asks, for each code p, for a sequence that differs from the value of the universal evaluator at p (our own).
 
@@ -4804,7 +4804,7 @@
 
 **Remember:** Church's thesis states that every function ℕ → ℕ is represented by an arithmetic formula that PA proves holds at each input numeral exclusively for the numeral of its output.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03D75 (Abstract and axiomatic computability and recursion theory), 03B38, 03C62. arXiv math.LO. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03D75 (Abstract and axiomatic computability and recursion theory), 03B38, 03C62. arXiv math.LO. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Church’s thesis, in the form used here, says that every function from ℕ to ℕ has a representing arithmetic formula. For each input numeral, Peano arithmetic proves that the formula holds of exactly the numeral for its output.
 
@@ -4822,7 +4822,7 @@
 
 **Remember:** Compact metrizable X has strong computable type if for any Hilbert-cube copy K, an oracle A able to enumerate K's finite rational open covers can enumerate basic open balls meeting K.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03D78 (Computation over the reals, computable analysis), 54C56. arXiv math.LO, math.GN. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03D78 (Computation over the reals, computable analysis), 54C56. arXiv math.LO, math.GN. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A compact metrizable space X has strong computable type if the following holds for every copy K of X in the Hilbert cube and every oracle A. If A can enumerate the finite rational open covers of K, then A can enumerate the basic open balls that meet K.
 
@@ -4840,7 +4840,7 @@
 
 **Remember:** A family S of countable subsets of X is stationary if every countable-language structure on X has an elementary substructure with universe in S.
 
-*True by definition. Confidence: medium.* MSC 03E05 (Other combinatorial set theory). arXiv math.LO. Level 4: research.
+*True by definition. Confidence: medium.* MSC 03E05 (Other combinatorial set theory). arXiv math.LO. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A family S of countable subsets of X is stationary if every structure on X in a countable language has an elementary substructure whose universe lies in S.
 
@@ -4856,7 +4856,7 @@
 
 **Remember:** The Lindenbaum number ℵ\*(X) of a set X consists of 0 and every ordinal onto which X maps surjectively.
 
-*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers), 03E25. arXiv math.LO. Level 4: research.
+*True by definition. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers), 03E25. arXiv math.LO. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a set X, its Lindenbaum number ℵ\*(X) consists of 0 and every ordinal onto which X maps surjectively (our own convention).
 
@@ -4874,7 +4874,7 @@
 
 **Remember:** B is a subquotient of A, written \|B\| ≤\* \|A\|, when some set maps onto B and injects into A.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers), 03F65. arXiv math.LO. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03E10 (Ordinal and cardinal numbers), 03F65. arXiv math.LO. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** B is a subquotient of A, written \|B\| ≤\* \|A\|, when some set B′ maps onto B and injects into A. The classical definition asks instead for a surjection A → B, or for B to be empty.
 
@@ -4890,7 +4890,7 @@
 
 **Remember:** An ordinal is plump if all its members are plump and it contains every plump ordinal C ≤ B for any member B.
 
-*Rules out counterexamples.* MSC 03E10 (Ordinal and cardinal numbers), 03F65. arXiv math.LO. Level 4: research.
+*Rules out counterexamples.* MSC 03E10 (Ordinal and cardinal numbers), 03F65. arXiv math.LO. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** Plump ordinals are defined recursively. An ordinal A is plump if every member B &lt; A is plump and the following holds. Every plump ordinal C with C ≤ B for some B &lt; A is itself a member, C &lt; A.
 
@@ -4908,7 +4908,7 @@
 
 **Remember:** A subset of Baire space is universally Baire if its preimage under every continuous map from a compact Hausdorff space has the Baire property.
 
-*True by definition.* MSC 03E15 (Descriptive set theory). arXiv math.LO. Level 4: research.
+*True by definition.* MSC 03E15 (Descriptive set theory). arXiv math.LO. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** A subset A of Baire space is universally Baire if every continuous preimage of it in a compact Hausdorff space has the Baire property. That is, for each compact Hausdorff K and continuous f from K to Baire space, f⁻¹(A) differs from an open set by a meager set.
 
@@ -4926,7 +4926,7 @@
 
 **Remember:** A Borel equivalence relation is hyperfinite if it is an increasing union of Borel equivalence relations with finite classes.
 
-*True by definition.* MSC 03E15 (Descriptive set theory), 37A20. arXiv math.LO, math.DS. Level 4: research.
+*True by definition.* MSC 03E15 (Descriptive set theory), 37A20. arXiv math.LO, math.DS. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Borel equivalence relation is hyperfinite if it is the union of an increasing sequence of Borel equivalence relations with finite classes.
 
@@ -4944,7 +4944,7 @@
 
 **Remember:** A Borel equivalence relation is hyperfinite if it is the union of an increasing sequence of Borel equivalence relations with finite classes.
 
-*True by definition.* MSC 03E15 (Descriptive set theory), 37A20. arXiv math.LO, math.DS. Level 4: research.
+*True by definition.* MSC 03E15 (Descriptive set theory), 37A20. arXiv math.LO, math.DS. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A Borel equivalence relation is hyperfinite if it is the union of an increasing sequence of Borel equivalence relations with finite classes.
 
@@ -4962,7 +4962,7 @@
 
 **Remember:** A set of reals is universally Baire if for every forcing order, a tree pair projecting to it and its complement stays complementary in every extension.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03E15 (Descriptive set theory), 03E40. arXiv math.LO. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03E15 (Descriptive set theory), 03E40. arXiv math.LO. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A tree pair for a set A of reals is a pair of trees whose projections are A and the complement of A. A tree projects to the first coordinates of its infinite branches. The set A is universally Baire if, for every forcing order, some tree pair for A stays complementary in every extension by that order.
 
@@ -4981,7 +4981,7 @@
 
 **Remember:** The axiom WISC says every set X has a set of surjections onto X such that every surjection onto X factors over X through one in the set.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03E25 (Axiom of choice and related propositions), 03F65, 03G30. arXiv math.LO, math.CT. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03E25 (Axiom of choice and related propositions), 03F65, 03G30. arXiv math.LO, math.CT. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The axiom WISC (weakly initial set of covers) says that every set X has a set C of surjections onto X with the following property. Every surjection onto X is refined by a member of C. A surjection refines another if it factors through the other over X.
 
@@ -5000,7 +5000,7 @@
 
 **Remember:** An increasing ω-sequence cofinal in κ is Prikry generic over M if every set in M's normal measure U on κ contains all but finitely many terms.
 
-*True by definition. Confidence: medium.* MSC 03E40 (Other aspects of forcing and Boolean-valued models), 03E55. arXiv math.LO. Level 4: research.
+*True by definition. Confidence: medium.* MSC 03E40 (Other aspects of forcing and Boolean-valued models), 03E55. arXiv math.LO. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** Let M be a ground model with a normal measure U on a cardinal κ. An increasing ω-sequence cofinal in κ is Prikry generic over M if it lies eventually in every member of U. That is, each member of U contains all but finitely many terms of the sequence.
 
@@ -5018,7 +5018,7 @@
 
 **Remember:** A cardinal δ is Woodin if for every f : δ → δ, some κ &lt; δ closed under f is critical for an elementary j : V → M with transitive M containing every set of rank below j(f)(κ).
 
-*True by definition.* MSC 03E55 (Large cardinals). arXiv math.LO. Level 4: research.
+*True by definition.* MSC 03E55 (Large cardinals). arXiv math.LO. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A cardinal δ is Woodin if, for every function f : δ → δ, some κ &lt; δ has two properties. First, κ is closed under f, that is, f(α) &lt; κ for every α &lt; κ. Second, κ is the critical point of an elementary embedding j : V → M, where M is transitive and contains every set of rank below j(f)(κ).
 
@@ -5036,7 +5036,7 @@
 
 **Remember:** An uncountable cardinal κ is Ramsey if every structure on κ in a language with fewer than κ symbols has κ order indiscernibles.
 
-*True by definition. Confidence: medium.* MSC 03E55 (Large cardinals), 03E02. arXiv math.LO. Level 4: research.
+*True by definition. Confidence: medium.* MSC 03E55 (Large cardinals), 03E02. arXiv math.LO. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** An uncountable cardinal κ is Ramsey if every structure on κ in a language with fewer than κ symbols has a set of κ order indiscernibles. A set of elements is order indiscernible if all its increasing tuples of equal length satisfy the same parameter-free formulas.
 
@@ -5054,7 +5054,7 @@
 
 **Remember:** Martin's Maximum states that any ℵ₁ dense sets in a poset preserving stationary subsets of ω₁ are met by a filter.
 
-*Makes the theorem clean to state or prove.* MSC 03E57 (Generic absoluteness and forcing axioms), 03E50, 03E35. arXiv math.LO. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 03E57 (Generic absoluteness and forcing axioms), 03E50, 03E35. arXiv math.LO. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** Let P be a partially ordered set. A subset D is dense if every element of P has an element of D below it. A filter is a nonempty upward-closed subset in which any two elements have a common lower bound. Martin's axiom for ℵ₁ says: if P has no uncountable set of elements, no two with a common lower bound, then for any ℵ₁ dense sets some filter meets them all. Martin's Maximum says the same for every P that preserves stationary sets: subsets of ω₁ that meet every closed unbounded subset, and that must keep this property after forcing with P. For every other P the statement fails, hence the name.
 
@@ -5073,7 +5073,7 @@
 
 **Remember:** A relation ≺ is strongly extensional if every bisimulation matching ≺-predecessors relates only equal elements.
 
-*True by definition. Confidence: medium.* MSC 03E65 (Other set-theoretic hypotheses and axioms), 03E20. arXiv math.LO. Level 4: research.
+*True by definition. Confidence: medium.* MSC 03E65 (Other set-theoretic hypotheses and axioms), 03E20. arXiv math.LO. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A bisimulation for a relation ≺ on a set T is a relation R on T that matches ≺-predecessors. That is, if x R y, every predecessor of x is R-related to some predecessor of y, and conversely. The relation ≺ is strongly extensional if every bisimulation relates only equal elements.
 
@@ -5091,7 +5091,7 @@
 
 **Remember:** The Zadeh extension of a map f sends a fuzzy set u to the fuzzy set whose value at y is the supremum of u over f⁻¹(y), or 0 if empty.
 
-*True by definition.* MSC 03E72 (Theory of fuzzy sets, etc.), 37B02. arXiv math.DS. Level 4: research.
+*True by definition.* MSC 03E72 (Theory of fuzzy sets, etc.), 37B02. arXiv math.DS. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A fuzzy set on a space gives each point a membership value in \[0, 1\]. The Zadeh extension of a map f sends a fuzzy set u to a new fuzzy set. Its value at y is the supremum of u over the preimage of y under f, or zero if that preimage is empty.
 
@@ -5109,7 +5109,7 @@
 
 **Remember:** A sequent calculus has the display property if reversible structural rules can isolate any substructure as one entire side of a sequent.
 
-*Makes the theorem clean to state or prove.* MSC 03F05 (Cut-elimination and normal-form theorems), 03F52. arXiv math.LO, cs.LO. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 03F05 (Cut-elimination and normal-form theorems), 03F52. arXiv math.LO, cs.LO. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** A sequent calculus has the display property if reversible structural rules can isolate any substructure as an entire side of a sequent. A display calculus has structural connectives and rules with this property.
 
@@ -5127,7 +5127,7 @@
 
 **Remember:** A focused Tamari derivation splits a leftmost product whenever possible, splits a right product only if its left premise starts with an atom, and restricts identity to atoms.
 
-*Rules out counterexamples.* MSC 03F07 (Structure of proofs), 06A07. arXiv math.LO, cs.LO. Level 4: research.
+*Rules out counterexamples.* MSC 03F07 (Structure of proofs), 06A07. arXiv math.LO, cs.LO. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Tamari calculus is a sequent calculus for the Tamari order, whose left rule splits a product only when it is the leftmost formula (our own). A focused derivation in the Tamari calculus applies this left rule whenever possible. It applies the right product rule only when its left premise starts with an atom, and identity only to atoms.
 
@@ -5145,7 +5145,7 @@
 
 **Remember:** In unit-free multiplicative linear logic, a proof net is a sequent's formula trees with dual-atom links coming from a cut-free sequent proof.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03F52 (Proof-theoretic aspects of linear logic and other substructural logics), 18M45. arXiv math.LO, cs.LO. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03F52 (Proof-theoretic aspects of linear logic and other substructural logics), 18M45. arXiv math.LO, cs.LO. Level 4: research. Mechanism: Quotient Out Redundancy.
 
 **Definition.** In unit-free multiplicative linear logic, a proof structure is the formula trees of a sequent together with links that pair each atom with a dual atom. A proof net is a proof structure that comes from a cut-free sequent proof. A switching of a proof structure keeps one of the two premise edges at each par and deletes the other.
 
@@ -5164,7 +5164,7 @@
 
 **Remember:** Truncated continuity states that for every f : ℕ<sup>ℕ</sup> → ℕ and α, the type of moduli n fixing f(α) from the first n terms of α has inhabited propositional truncation.
 
-*Rules out counterexamples.* MSC 03F55 (Intuitionistic mathematics), 03B38. arXiv math.LO, cs.LO. Level 4: research.
+*Rules out counterexamples.* MSC 03F55 (Intuitionistic mathematics), 03B38. arXiv math.LO, cs.LO. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A modulus of f : ℕ<sup>ℕ</sup> → ℕ at α is an n such that f(β) = f(α) whenever β agrees with α on the first n terms. Truncated continuity says that every f has a modulus at every α, but no chosen one. Formally, the propositional truncation of the type of moduli is inhabited.
 
@@ -5182,7 +5182,7 @@
 
 **Remember:** An anticongruence R is an apartness on X where p ∈ R, q ∈ X² forces q ∈ R or apart coordinates, and f(a₁,…,aₙ) R f(b₁,…,bₙ) forces some aᵢ R bᵢ.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03F65 (Other constructive mathematics), 08A30, 08A05. arXiv math.LO, math.RA. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03F65 (Other constructive mathematics), 08A30, 08A05. arXiv math.LO, math.RA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** On an algebra X with tight apartness \# and strongly extensional operations, an anticongruence R is an apartness on X satisfying two conditions. For every p ∈ R and q ∈ X², either q ∈ R or some corresponding coordinates of p and q are apart. For every basic operation f, if f(a₁,…,aₙ) R f(b₁,…,bₙ), then aᵢ R bᵢ for some i.
 
@@ -5200,7 +5200,7 @@
 
 **Remember:** The quasidecidable truth values form the smallest set containing true and false that is closed under existential quantification over ℕ.
 
-*Makes the theorem clean to state or prove.* MSC 03F65 (Other constructive mathematics), 18F70. arXiv math.LO, math.GN. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 03F65 (Other constructive mathematics), 18F70. arXiv math.LO, math.GN. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** The quasidecidable truth values are the smallest set of truth values that contains true and false and is closed under existential quantification over ℕ. Equivalently, they form the initial σ-frame, a lattice whose finite meets distribute over countable joins. A dominance is a set Σ of truth values that contains true and contains p ∧ q whenever p ∈ Σ and p implies that q ∈ Σ.
 
@@ -5218,7 +5218,7 @@
 
 **Remember:** The axiom of fullness states that for all sets X and Y, some set S of entire relations from X to Y has a member inside every entire relation from X to Y.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03F65 (Other constructive mathematics), 03F60, 26E40. arXiv math.LO, math.CA. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03F65 (Other constructive mathematics), 03F60, 26E40. arXiv math.LO, math.CA. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An entire relation from X to Y, or multivalued function, relates every element of X to at least one element of Y. A set S of entire relations from X to Y is full if every entire relation from X to Y contains a member of S. The axiom of fullness says that a full set exists for all sets X and Y.
 
@@ -5236,7 +5236,7 @@
 
 **Remember:** A parametrised natural numbers object N with 0 and s has, for each a : P → X and b : P × X → X, a unique h : P × N → X with h(p, 0) = a(p) and h(p, s(n)) = b(p, h(p, n)).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03G30 (Categorical logic, topoi), 03F30, 03D20. arXiv math.LO, math.CT. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03G30 (Categorical logic, topoi), 03F30, 03D20. arXiv math.LO, math.CT. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** A parametrised natural numbers object is an object N with zero 0 and successor s that allows primitive recursion with parameters. That is, for all maps a ∶ P→X and b ∶ P×X→X, exactly one map h ∶ P×N→X satisfies two equations. They are h(p,0) = a(p) and h(p,s(n)) = b(p,h(p,n)).
 
@@ -5254,7 +5254,7 @@
 
 **Remember:** Equality on A in a hyperdoctrine is ∃δ(⊤), the least predicate on A × A true on the diagonal δ : A → A × A.
 
-*True by definition. Confidence: medium.* MSC 03G30 (Categorical logic, topoi), 18C10. arXiv math.LO, math.CT. Level 4: research.
+*True by definition. Confidence: medium.* MSC 03G30 (Categorical logic, topoi), 18C10. arXiv math.LO, math.CT. Level 4: research. Mechanism: Define by Universal Property.
 
 **Definition.** A hyperdoctrine gives each object A an ordered set of predicates, and gives each map a substitution operation on predicates. Equality on A is the predicate ∃δ(⊤): here ⊤ is truth and ∃δ is left adjoint to substitution along the diagonal δ ∶ A→A×A. Equivalently, it is the least predicate on A × A that is true on the diagonal.
 
@@ -5272,7 +5272,7 @@
 
 **Remember:** A topos is constructively well-pointed if 1 is non-initial with only trivial coproduct splits, global elements lift through epimorphisms, and no proper subobject holds them all.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03G30 (Categorical logic, topoi), 18B25, 03F65. arXiv math.LO, math.CT. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 03G30 (Categorical logic, topoi), 18B25, 03F65. arXiv math.LO, math.CT. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** A topos is constructively well-pointed if its global elements, the maps from the terminal object 1, behave like elements of sets. Exactly: 1 is not initial, and any decomposition of 1 as a coproduct has an initial summand. Also, global elements lift through epimorphisms, and a subobject that contains every global element is the whole object.
 
@@ -5291,7 +5291,7 @@
 
 **Remember:** The model functor of a first-order model sends each formula in context to its solution set and each definable function to its interpretation.
 
-*True by definition.* MSC 03G30 (Categorical logic, topoi), 03C07. arXiv math.LO, math.CT. Level 4: research.
+*True by definition.* MSC 03G30 (Categorical logic, topoi), 03C07. arXiv math.LO, math.CT. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** The model functor of a classical first-order model sends each formula in context to its solution set and each definable function to its interpretation. A natural transformation between two model functors gives a map on each solution set, and these maps commute with every definable function. The definable functions include the inclusions of a definable set and of its complement.
 
@@ -5307,7 +5307,7 @@
 
 **Remember:** A pretopos is a coherent category with disjoint, pullback-stable finite coproducts where every internal equivalence relation is the kernel pair of its quotient.
 
-*Makes the theorem clean to state or prove.* MSC 03G30 (Categorical logic, topoi), 18E08, 03C40. arXiv math.LO, math.CT. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 03G30 (Categorical logic, topoi), 18E08, 03C40. arXiv math.LO, math.CT. Level 4: research. Mechanism: Close Under Key Operations.
 
 **Definition.** A coherent category is a category that interprets the logic of ∧, ∨ and ∃, with its objects as the sorts. A pretopos is a coherent category that already contains the sorts a theory can build by cases or by quotients. Exactly: it has disjoint, pullback-stable finite coproducts, and every internal equivalence relation is the kernel pair of its quotient map.
 
@@ -5325,7 +5325,7 @@
 
 **Remember:** A map between realized sets in the effective topos is a function tracked by a program that halts on every input realizer and outputs a realizer of the value.
 
-*True by definition. Confidence: medium.* MSC 03G30 (Categorical logic, topoi), 03D80. arXiv math.LO, math.CT. Level 4: research.
+*True by definition. Confidence: medium.* MSC 03G30 (Categorical logic, topoi), 03D80. arXiv math.LO, math.CT. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A realized set is a set in which each element has at least one realizer, a natural number that serves as its code. A map between realized sets in the effective topos is a function that some program tracks. The program halts on every realizer of each input and returns a realizer of the output.
 

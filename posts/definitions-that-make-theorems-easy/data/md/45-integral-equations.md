@@ -2,7 +2,7 @@
 
 **Remember:** A linear Volterra equation of the second kind on \[0,T\] is u(t) = f(t) + λ∫₀ᵗ K(t,s)u(s) ds, integrating only over past times s ≤ t.
 
-*Rules out counterexamples.* MSC 45D05 (Volterra integral equations). arXiv math.CA, math.AP. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 45D05 (Volterra integral equations). arXiv math.CA, math.AP. Level 2: later undergraduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A linear Volterra equation of the second kind on \[0,T\] is u(t) = f(t) + λ∫₀ᵗ K(t,s)u(s) ds. The integral at time t uses only past times s ≤ t.
 
@@ -20,7 +20,7 @@
 
 **Remember:** A separable kernel K of rank ≤ r on J×J is ∑ⱼ₌₁ʳ aⱼ(x)bⱼ(y), and the Fredholm determinant of I − λK has λⁿ coefficient (−1)ⁿ/n! times ∫ det\[K(xᵢ,xⱼ)\] over Jⁿ.
 
-*True by definition.* MSC 45B05 (Fredholm integral equations). arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 45B05 (Fredholm integral equations). arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A kernel K on J×J is separable of rank at most r if K(x,y) = ∑ⱼ₌₁ʳ aⱼ(x)bⱼ(y) for functions aⱼ and bⱼ on J. The Fredholm determinant of I − λK is the power series in λ whose λⁿ coefficient is (−1)ⁿ/n! times the integral of det\[K(xᵢ,xⱼ)\] over Jⁿ.
 
@@ -38,7 +38,7 @@
 
 **Remember:** A continuous symmetric kernel K is positive definite if every finite sample matrix \[K(xᵢ,xⱼ)\] is positive semidefinite.
 
-*Rules out counterexamples.* MSC 45C05 (Eigenvalue problems for integral equations), 45P05. arXiv math.FA, math.CA. Level 3: graduate.
+*Rules out counterexamples.* MSC 45C05 (Eigenvalue problems for integral equations), 45P05. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A continuous symmetric kernel K is positive definite if every matrix \[K(xᵢ,xⱼ)\] at finitely many points is positive semidefinite.
 
@@ -56,7 +56,7 @@
 
 **Remember:** A resolvent kernel for u + j ∗ u = g, where (j ∗ u)(t) = ∫₀ᵗ j(t − s)u(s) ds, is a function r satisfying r + j ∗ r = j independently of g.
 
-*True by definition.* MSC 45D05 (Volterra integral equations). arXiv math.CA, math.AP. Level 3: graduate.
+*True by definition.* MSC 45D05 (Volterra integral equations). arXiv math.CA, math.AP. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Write (j ∗ u)(t) = ∫₀ᵗ j(t − s)u(s) ds. A resolvent kernel for the equation u + j ∗ u = g is a function r with r + j ∗ r = j. It depends on j alone and not on g.
 
@@ -72,7 +72,7 @@
 
 **Remember:** For smooth f on \[a,b\] and interior x, the x-derivative of the Cauchy principal value omitting (x−ε, x+ε) in ∫ f(t)/(t−x) dt as ε ↓ 0 is the Hadamard finite part of ∫ f(t)/(t−x)² dt.
 
-*True by definition.* MSC 45E05 (Integral equations with kernels of Cauchy type), 46F10. arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 45E05 (Integral equations with kernels of Cauchy type), 46F10. arXiv math.CA. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For a smooth density f on \[a,b\] and an interior point x, the Cauchy principal value of ∫ f(t)/(t − x) dt is a limit. It integrates outside (x − ε, x + ε) and lets ε decrease to zero. The Hadamard finite part of ∫ f(t)/(t − x)² dt is the x-derivative of that principal value.
 
@@ -88,7 +88,7 @@
 
 **Remember:** On L²(ℝ), the Hilbert transform H acts in Fourier space by multiplying positive frequencies by −i and negative frequencies by i.
 
-*True by definition.* MSC 45E05 (Integral equations with kernels of Cauchy type), 44A15. arXiv math.FA. Level 3: graduate.
+*True by definition.* MSC 45E05 (Integral equations with kernels of Cauchy type), 44A15. arXiv math.FA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Hilbert transform H on L²(ℝ) multiplies the Fourier transform by −i on positive frequencies and by i on negative frequencies.
 
@@ -104,7 +104,7 @@
 
 **Remember:** The finite Hilbert transform of w on (−1,1) is the principal value ∫ w(t)/(x − t) dt for x ∈ (−1,1), and the mass of w is ∫ w(t) dt over (−1,1).
 
-*Rules out counterexamples.* MSC 45E05 (Integral equations with kernels of Cauchy type), 42A50. arXiv math.CA. Level 3: graduate.
+*Rules out counterexamples.* MSC 45E05 (Integral equations with kernels of Cauchy type), 42A50. arXiv math.CA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The finite Hilbert transform of a density w on (−1,1) is the principal value of ∫ w(t)/(x − t) dt, for x in (−1,1). The mass of w is ∫ w(t) dt over (−1,1).
 
@@ -120,7 +120,7 @@
 
 **Remember:** Kernels k and h on (0,∞) form a Sonine pair when (k ∗ h)(t) = ∫₀ᵗ k(t − s)h(s) ds equals 1 almost everywhere.
 
-*True by definition.* MSC 45E10 (Integral equations of the convolution type (Abel, Picard, Toeplitz and Wiener-Hopf type)). arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 45E10 (Integral equations of the convolution type (Abel, Picard, Toeplitz and Wiener-Hopf type)). arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Kernels k and h on (0,∞) form a Sonine pair if k ∗ h = 1 almost everywhere, where (k ∗ h)(t) = ∫₀ᵗ k(t − s)h(s) ds.
 
@@ -136,7 +136,7 @@
 
 **Remember:** For a radial function h of squared radius u = r², the Abel transform is Ah(v) = ∫ᵥ<sup>∞</sup> h(u)/√(u − v) du.
 
-*True by definition.* MSC 45E10 (Integral equations of the convolution type (Abel, Picard, Toeplitz and Wiener-Hopf type)), 44A15. arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 45E10 (Integral equations of the convolution type (Abel, Picard, Toeplitz and Wiener-Hopf type)), 44A15. arXiv math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Write a radial profile h as a function of the squared radius u = r². Its Abel transform is Ah(v) = ∫ᵥ<sup>∞</sup> h(u)/√(u − v) du, a kernel that depends only on the difference u − v.
 
@@ -152,7 +152,7 @@
 
 **Remember:** The exponentially weighted norm of continuous u on \[0,T\] is sup exp(−at)\|u(t)\| with a &gt; 0, discounting later times for Φ(u)(t) = f(t) + ∫₀ᵗ G(t,s,u(s)) ds.
 
-*True by definition.* MSC 45G10 (Other nonlinear integral equations), 45D05, 47H09. arXiv math.FA, math.CA. Level 3: graduate.
+*True by definition.* MSC 45G10 (Other nonlinear integral equations), 45D05, 47H09. arXiv math.FA, math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The exponentially weighted norm of a continuous function u on \[0,T\] is sup exp(−at)\|u(t)\|, with a &gt; 0, which discounts later times. We use it for the map Φ(u)(t) = f(t) + ∫₀ᵗ G(t,s,u(s)) ds.
 
@@ -170,7 +170,7 @@
 
 **Remember:** For continuous positive K and integer k ≥ 2 on \[0,1\], the Hammerstein operator H(u)(x) = ∫₀¹ K(x,y)u(y)ᵏ dy normalizes to N(u) = H(u)/H(u)(0) for positive continuous u with u(0) = 1.
 
-*True by definition.* MSC 45G10 (Other nonlinear integral equations), 45M20. arXiv math.FA. Level 3: graduate.
+*True by definition.* MSC 45G10 (Other nonlinear integral equations), 45M20. arXiv math.FA. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** On positive continuous functions on \[0,1\], the Hammerstein operator is H(u)(x) = ∫₀¹ K(x,y)u(y)ᵏ dy. Here K is continuous and positive, and k ≥ 2 is an integer. Its normalization is N(u) = H(u)/H(u)(0), defined for positive continuous u with u(0) = 1.
 
@@ -186,7 +186,7 @@
 
 **Remember:** A separable kernel on \[0,1\]² is a finite sum ∑ⱼ aⱼ(x)bⱼ(y) of continuous functions with linearly independent aⱼ, and its cubic Hammerstein operator is H(u)(x) = ∫₀¹ K(x,y)u(y)³ dy.
 
-*True by definition.* MSC 45G10 (Other nonlinear integral equations), 45M20. arXiv math.FA. Level 3: graduate.
+*True by definition.* MSC 45G10 (Other nonlinear integral equations), 45M20. arXiv math.FA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A kernel K on \[0,1\]² is separable if K(x,y) = ∑ⱼ aⱼ(x)bⱼ(y), a finite sum of products of continuous functions with the aⱼ linearly independent. The cubic Hammerstein operator with kernel K is H(u)(x) = ∫₀¹ K(x,y)u(y)³ dy on continuous functions u.
 
@@ -204,7 +204,7 @@
 
 **Remember:** On a real Hilbert space, F is monotone if ⟨F(u)−F(w), u−w⟩ ≥ 0 and strongly monotone with η &gt; 0 if it is ≥ η‖u−w‖², while zeros of A(u,v) = (F(u)−v, K(v)+u) solve u + K(F(u)) = 0.
 
-*True by definition.* MSC 45G10 (Other nonlinear integral equations), 47H05. arXiv math.FA. Level 3: graduate.
+*True by definition.* MSC 45G10 (Other nonlinear integral equations), 47H05. arXiv math.FA. Level 3: graduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A map F on a real Hilbert space is monotone if ⟨F(u) − F(w), u − w⟩ ≥ 0 for all u and w. It is strongly monotone with constant η &gt; 0 if the same pairing is at least η‖u − w‖². For maps F and K, let A(u,v) = (F(u) − v, K(v) + u), whose zeros solve u + K(F(u)) = 0.
 
@@ -222,7 +222,7 @@
 
 **Remember:** For h &gt; 0 and Laplace transform K analytic near 1/h, convolution quadrature weights wⱼ expand K((1−z)/h) in zʲ, and discrete convolution maps (gₙ) to ∑ⱼ wⱼgₙ₋ⱼ over 0 ≤ j ≤ n.
 
-*True by definition.* MSC 45L05 (Theoretical approximation of solutions to integral equations), 45E10, 65R20. arXiv math.NA. Level 3: graduate.
+*True by definition.* MSC 45L05 (Theoretical approximation of solutions to integral equations), 45E10, 65R20. arXiv math.NA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Fix a time step h &gt; 0 and a kernel whose Laplace transform K is analytic near 1/h. The convolution quadrature weights of K are the coefficients of the expansion of K((1 − z)/h) in powers of z. The discrete convolution with weights wⱼ sends inputs (gₙ) to the sums ∑ⱼ wⱼgₙ₋ⱼ over 0 ≤ j ≤ n.
 
@@ -240,7 +240,7 @@
 
 **Remember:** A continuous kernel for T on L²(\[a,b\]) is a continuous K on \[a,b\]² with (Tf)(x) = ∫ₐᵇ K(x,y)f(y) dy almost everywhere for every f, pinning down the diagonal x = y.
 
-*Rules out counterexamples.* MSC 45P05 (Integral operators), 47B10. arXiv math.FA. Level 3: graduate.
+*Rules out counterexamples.* MSC 45P05 (Integral operators), 47B10. arXiv math.FA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A continuous kernel for an operator T on L²(\[a,b\]) is a continuous function K on \[a,b\]² with (Tf)(x) = ∫ₐᵇ K(x,y)f(y) dy almost everywhere, for every f. Continuity fixes K on the diagonal x = y, a set of measure zero that a merely measurable kernel could change freely.
 
@@ -256,7 +256,7 @@
 
 **Remember:** Schur weights for measurable K ≥ 0 are finite measurable p, q &gt; 0 satisfying ∫ K(x,y)q(y) dy ≤ Ap(x) and ∫ K(x,y)p(x) dx ≤ Bq(y) almost everywhere for finite A, B ≥ 0.
 
-*Makes the theorem clean to state or prove.* MSC 45P05 (Integral operators). arXiv math.FA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 45P05 (Integral operators). arXiv math.FA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a nonnegative measurable kernel K, Schur weights are strictly positive finite measurable functions p and q that K maps below multiples of each other. That is, ∫ K(x,y)q(y) dy ≤ Ap(x) for almost every x and ∫ K(x,y)p(x) dx ≤ Bq(y) for almost every y, with finite A, B ≥ 0.
 
@@ -274,7 +274,7 @@
 
 **Remember:** For a bounded Hilbert-space operator K with range R and orthogonal complement R⊥, the least-squares domain of K is R + R⊥.
 
-*Rules out counterexamples.* MSC 45Q05 (Inverse problems for integral equations), 45B05. arXiv math.FA. Level 3: graduate.
+*Rules out counterexamples.* MSC 45Q05 (Inverse problems for integral equations), 45B05. arXiv math.FA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a bounded operator K between Hilbert spaces, the range R is the set of outputs Ku, and it need not be closed. Let R⊥ be the set of vectors perpendicular to every output. The least-squares domain of K is R + R⊥.
 
@@ -290,7 +290,7 @@
 
 **Remember:** For a bounded Hilbert-space operator K, data f, and λ &gt; 0, a Tikhonov regularized solution minimizes ‖Ku − f‖² + λ‖u‖².
 
-*Rules out counterexamples.* MSC 45Q05 (Inverse problems for integral equations), 47A52. arXiv math.FA. Level 3: graduate.
+*Rules out counterexamples.* MSC 45Q05 (Inverse problems for integral equations), 47A52. arXiv math.FA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a bounded operator K between Hilbert spaces, data f and λ &gt; 0, a Tikhonov regularized solution is a vector u that minimizes ‖Ku − f‖² + λ‖u‖².
 
@@ -306,7 +306,7 @@
 
 **Remember:** For finite a &lt; b and 0 &lt; β &lt; 1, the generalized Abel operator sends f to p ↦ ∫ₐᵖ K(p,t)f(t)/(p − t)ᵝ dt, and its diagonal is nonzero when K(p,p) ≠ 0 on \[a,b\].
 
-*Rules out counterexamples.* MSC 45E10 (Integral equations of the convolution type (Abel, Picard, Toeplitz and Wiener-Hopf type)), 45D05. arXiv math.FA. Level 4: research.
+*Rules out counterexamples.* MSC 45E10 (Integral equations of the convolution type (Abel, Picard, Toeplitz and Wiener-Hopf type)), 45D05. arXiv math.FA. Level 4: research. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Fix finite a &lt; b and 0 &lt; β &lt; 1. The generalized Abel operator with kernel K sends f to the function p ↦ ∫ₐᵖ K(p,t)f(t)/(p − t)ᵝ dt. Its diagonal is nonzero if K(p,p) ≠ 0 for every p in \[a,b\].
 
@@ -324,7 +324,7 @@
 
 **Remember:** For distinct x₀,…,xₙ &gt; 0 where K ≠ 0, divided difference D(i,j) is the xⁱ⁻ʲ coefficient of K's interpolant on xⱼ,…,xᵢ, and matrix A(K) is lower triangular with entries (−1)ⁱ⁻ʲ⁺¹D(i,j).
 
-*True by definition.* MSC 45L05 (Theoretical approximation of solutions to integral equations), 45E10, 65R20. arXiv math.NA. Level 4: research.
+*True by definition.* MSC 45L05 (Theoretical approximation of solutions to integral equations), 45E10, 65R20. arXiv math.NA. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Take distinct positive nodes x₀,…,xₙ with K nonzero at each node. The divided difference D(i,j) of K over the nodes xⱼ,…,xᵢ is the coefficient of xⁱ⁻ʲ in the interpolating polynomial of K at these nodes. The divided difference matrix A(K) is lower triangular with entries (−1)ⁱ⁻ʲ⁺¹D(i,j) for j ≤ i.
 
@@ -342,7 +342,7 @@
 
 **Remember:** For u = f + Ku on a bounded interval, if P interpolates at spacing h, the collocation solution solves v = P(f + Kv) and iterated collocation gives w = f + Kv.
 
-*True by definition.* MSC 45L05 (Theoretical approximation of solutions to integral equations), 65R20. arXiv math.NA. Level 4: research.
+*True by definition.* MSC 45L05 (Theoretical approximation of solutions to integral equations), 65R20. arXiv math.NA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For the integral equation u = f + Ku on a bounded interval, let P interpolate at nodes with spacing h. The collocation solution v solves v = P(f + Kv). The iterated collocation approximation is w = f + Kv, which applies the integral operator K once more.
 

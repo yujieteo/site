@@ -2,7 +2,7 @@
 
 **Remember:** For real t, cosh t = (eᵗ + e⁻ᵗ)/2 and sinh t = (eᵗ − e⁻ᵗ)/2 are the even and odd parts of eᵗ.
 
-*True by definition. Confidence: medium.* MSC 33B10 (Exponential and trigonometric functions), 26A09. arXiv math.CA. Level 1: early undergraduate.
+*True by definition. Confidence: medium.* MSC 33B10 (Exponential and trigonometric functions), 26A09. arXiv math.CA. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For every real t, cosh t and sinh t are the even and odd parts of eᵗ: cosh t = (eᵗ + e⁻ᵗ)/2 and sinh t = (eᵗ − e⁻ᵗ)/2.
 
@@ -20,7 +20,7 @@
 
 **Remember:** Hyperbolic cosine and sine are the even and odd parts of exp(x), namely cosh x = (exp(x) + exp(−x))/2 and sinh x = (exp(x) − exp(−x))/2.
 
-*True by definition.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CA. Level 1: early undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The hyperbolic cosine and sine are the even and odd parts of exp(x): cosh x = (exp(x) + exp(−x))/2 and sinh x = (exp(x) − exp(−x))/2.
 
@@ -36,7 +36,7 @@
 
 **Remember:** For x ≥ 1, arcosh x is the unique t ≥ 0 solving cosh t = (eᵗ + e⁻ᵗ)/2 = x.
 
-*Rules out counterexamples.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CA. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For x ≥ 1, arcosh x is the unique t ≥ 0 with cosh t = x, where cosh t = (eᵗ + e⁻ᵗ)/2.
 
@@ -52,7 +52,7 @@
 
 **Remember:** For real x and y, exp(x + iy) = eˣ(cos y + i sin y), so x sets the radius eˣ and y sets the angle.
 
-*True by definition. Confidence: medium.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CV. Level 1: early undergraduate.
+*True by definition. Confidence: medium.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CV. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For real x and y, define exp(x + iy) = eˣ(cos y + i sin y). The real part x sets the distance eˣ from zero, and the imaginary part y sets the angle.
 
@@ -68,7 +68,7 @@
 
 **Remember:** The function arctan x is defined as the integral from 0 to x of 1/(1 + t²).
 
-*True by definition.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Define arctan x as the integral from 0 to x of 1/(1 + t²).
 
@@ -84,7 +84,7 @@
 
 **Remember:** Define arccos x as the unique angle in \[0, π\] with cosine x, where sine is positive except at the endpoints.
 
-*Rules out counterexamples.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CA. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Define arccos x as the unique angle in \[0, π\] whose cosine is x. On this interval sine is positive except at the two ends.
 
@@ -100,7 +100,7 @@
 
 **Remember:** Turning θ radians around x² + y² = 1 from (1, 0), counterclockwise for positive θ, lands at (cos θ, sin θ).
 
-*True by definition.* MSC 33B10 (Exponential and trigonometric functions), 97G60. arXiv math.CA, math.HO. Level 1: early undergraduate.
+*True by definition.* MSC 33B10 (Exponential and trigonometric functions), 97G60. arXiv math.CA, math.HO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Turn through θ radians from (1,0) around the unit circle x² + y² = 1, counterclockwise for positive θ. The endpoint is (cos θ, sin θ).
 
@@ -118,7 +118,7 @@
 
 **Remember:** Traveling signed distance θ from (1, 0) along the unit circle, positive counterclockwise, gives cos θ and sin θ as the horizontal and vertical coordinates.
 
-*True by definition.* MSC 33B10 (Exponential and trigonometric functions), 97G60. arXiv math.CA, math.HO. Level 1: early undergraduate.
+*True by definition.* MSC 33B10 (Exponential and trigonometric functions), 97G60. arXiv math.CA, math.HO. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Start at (1, 0) and travel a signed distance θ along the unit circle, with positive distance measured counterclockwise. Define cos θ as the horizontal coordinate of the endpoint and sin θ as the vertical coordinate.
 
@@ -134,7 +134,7 @@
 
 **Remember:** The principal Lambert branch W₀ is the inverse of w ↦ w exp(w) restricted to w ≥ −1, where it increases strictly from −1/e to ∞.
 
-*Rules out counterexamples.* MSC 33E20 (Other functions defined by series and integrals). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 33E20 (Other functions defined by series and integrals). arXiv math.CA. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The principal Lambert branch W₀ is the inverse of w ↦ w exp(w) on w ≥ −1, where this function strictly increases from −1/e to infinity (our own).
 
@@ -154,7 +154,7 @@
 
 **Remember:** Normalized sinc(z) is the average of exp(2πizt) over t in \[−½, ½\], an integral with no division.
 
-*True by definition.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CV. Level 2: later undergraduate.
+*True by definition.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CV. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Define normalized sinc(z) as the average of exp(2πizt) over t in \[−½, ½\], an integral with no division.
 
@@ -170,7 +170,7 @@
 
 **Remember:** The principal logarithm inverts the exponential on the open strip −π &lt; Im z &lt; π, which exp maps one-to-one onto the plane minus the ray (−∞, 0\].
 
-*Rules out counterexamples.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CV. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CV. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The principal logarithm is the inverse of the exponential restricted to the open strip −π &lt; Im z &lt; π. The exponential maps this strip one-to-one onto the slit plane, which is the plane minus the ray (−∞, 0\].
 
@@ -188,7 +188,7 @@
 
 **Remember:** π is the least positive real number t where exp(it) = −1.
 
-*True by definition.* MSC 33B10 (Exponential and trigonometric functions), 26A09. arXiv math.CA, math.CV. Level 2: later undergraduate.
+*True by definition.* MSC 33B10 (Exponential and trigonometric functions), 26A09. arXiv math.CA, math.CV. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Define π as the least positive real t with exp(it) = −1, where i² = −1.
 
@@ -204,7 +204,7 @@
 
 **Remember:** For real x, cos x is the average of the opposite exponentials exp(ix) and exp(−ix).
 
-*True by definition.* MSC 33B10 (Exponential and trigonometric functions), 30D20. arXiv math.CA, math.CV. Level 2: later undergraduate.
+*True by definition.* MSC 33B10 (Exponential and trigonometric functions), 30D20. arXiv math.CA, math.CV. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For real x, cos x is the average of the opposite exponentials exp(ix) and exp(−ix), where i² = −1.
 
@@ -222,7 +222,7 @@
 
 **Remember:** On the right branch of x² − y² = 1, (cosh t, sinh t) is the point whose hyperbolic sector from (1, 0) has signed area t/2.
 
-*True by definition.* MSC 33B10 (Exponential and trigonometric functions), 26A09. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33B10 (Exponential and trigonometric functions), 26A09. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let P be the point on the right branch of the hyperbola x² − y² = 1 whose hyperbolic sector has signed area t/2. The sector lies between the hyperbola and the segments from the origin to (1, 0) and to P, with area negative below the axis. Define cosh t and sinh t as the coordinates x and y of P.
 
@@ -238,7 +238,7 @@
 
 **Remember:** The logarithm of a nonzero complex w is the class of all z with exp z = w, which differ by integer multiples of 2πi.
 
-*True by definition.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CV. Level 2: later undergraduate.
+*True by definition.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CV. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The logarithm of a nonzero complex number w is the class of all z with exp z = w. Any two members of the class differ by an integer multiple of 2πi.
 
@@ -254,7 +254,7 @@
 
 **Remember:** Define cos t and sin t as the real and imaginary parts of exp(it), where i² = −1.
 
-*True by definition.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Define cos t and sin t as the real and imaginary parts of exp(it), where i² = −1, so that multiplying exponentials adds the angles.
 
@@ -270,7 +270,7 @@
 
 **Remember:** For real x, cos x and sin x are the real and imaginary parts of exp(ix), so cos x + i sin x = exp(ix).
 
-*True by definition.* MSC 33B10 (Exponential and trigonometric functions), 97F50. arXiv math.CV, math.HO. Level 2: later undergraduate.
+*True by definition.* MSC 33B10 (Exponential and trigonometric functions), 97F50. arXiv math.CV, math.HO. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For real x, define cos x and sin x as the real and imaginary parts of exp(ix), where i² = −1, so cos x + i sin x = exp(ix).
 
@@ -288,7 +288,7 @@
 
 **Remember:** π is twice the first positive zero of cos t, defined as the real part of exp(it) for real t.
 
-*True by definition.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Define π as twice the first positive zero of cos t, the real part of exp(it) for real t.
 
@@ -304,7 +304,7 @@
 
 **Remember:** For x, y &gt; 0, the beta function B(x, y) is ∫₀¹ tˣ⁻¹(1 − t)ʸ⁻¹ dt, which also equals Γ(x)Γ(y)/Γ(x + y).
 
-*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For x, y &gt; 0, the beta function B(x,y) = ∫₀¹ tˣ⁻¹(1 − t)ʸ⁻¹ dt also equals Γ(x)Γ(y)/Γ(x + y). At equal arguments its integrand is (t(1 − t))ˣ⁻¹, which is symmetric about t = ½.
 
@@ -320,7 +320,7 @@
 
 **Remember:** For x, y &gt; 0, the beta function B(x, y) is defined as the gamma quotient Γ(x)Γ(y)/Γ(x + y).
 
-*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For positive x and y, define Β(x, y) as the gamma quotient Γ(x)Γ(y)/Γ(x + y).
 
@@ -336,7 +336,7 @@
 
 **Remember:** For positive x and y, B(x, y) is defined as the gamma quotient Γ(x)Γ(y)/Γ(x + y).
 
-*True by definition. Confidence: medium.* MSC 33B15 (Gamma, beta and polygamma functions), 26A42. arXiv math.CA. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 33B15 (Gamma, beta and polygamma functions), 26A42. arXiv math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** For x, y &gt; 0, define B(x, y) as the gamma quotient Γ(x)Γ(y)/Γ(x + y).
 
@@ -352,7 +352,7 @@
 
 **Remember:** For complex x ∉ {0, −1, −2, …}, Euler's Γ(x) is the limit as k → ∞ of k! kˣ⁻¹/\[x(x + 1)⋯(x + k − 1)\].
 
-*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For complex x other than 0, −1, −2, …, Euler defines Γ(x) as the limit, as k → ∞, of k! kˣ⁻¹/\[x(x + 1)⋯(x + k − 1)\].
 
@@ -368,7 +368,7 @@
 
 **Remember:** Γ is the unique positive log-convex function on (0, ∞) satisfying Γ(1) = 1 and Γ(x + 1) = xΓ(x).
 
-*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Define Γ as the only positive function on (0, ∞) with convex logarithm, Γ(1) = 1 and Γ(x + 1) = xΓ(x). So any positive log-convex function with this recurrence is a constant multiple of Γ.
 
@@ -384,7 +384,7 @@
 
 **Remember:** For Re z &gt; 0, Γ(z) = ∫₀<sup>∞</sup> tᶻ⁻¹ exp(−t) dt; for z ∉ {0, −1, …}, Γ(z) = Γ(z + m)/\[z(z + 1)⋯(z + m − 1)\] with m ≥ 1 and Re(z + m) &gt; 0.
 
-*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For Re z &gt; 0, Γ(z) = ∫₀<sup>∞</sup> tᶻ⁻¹ exp(−t) dt. Elsewhere, Γ(z) is Γ(z + m) divided by z(z + 1)⋯(z + m − 1), for any positive integer m with Re(z + m) &gt; 0. This defines Γ(z) except where a factor vanishes.
 
@@ -400,7 +400,7 @@
 
 **Remember:** For x, y &gt; 0, the beta function is B(x, y) = ∫₀¹ tˣ⁻¹(1 − t)ʸ⁻¹ dt.
 
-*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For x, y &gt; 0, the beta function B(x,y) = ∫₀¹ tˣ⁻¹(1 − t)ʸ⁻¹ dt integrates a power of t times a power of 1 − t.
 
@@ -416,7 +416,7 @@
 
 **Remember:** For x, y &gt; 0, the beta function B(x, y) is defined as ∫₀¹ tˣ⁻¹(1 − t)ʸ⁻¹ dt.
 
-*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For x, y &gt; 0, the beta function is B(x,y) = ∫₀¹ tˣ⁻¹(1 − t)ʸ⁻¹ dt.
 
@@ -432,7 +432,7 @@
 
 **Remember:** For x &gt; 0, the gamma function is defined by the integral Γ(x) = ∫₀<sup>∞</sup> tˣ⁻¹ exp(−t) dt.
 
-*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For x &gt; 0, Γ(x) = ∫₀<sup>∞</sup> tˣ⁻¹ exp(−t) dt.
 
@@ -448,7 +448,7 @@
 
 **Remember:** For x &gt; 0, Γ(x) is the integral ∫₀<sup>∞</sup> tˣ⁻¹ exp(−t) dt, whose integrand is exponential in x.
 
-*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For x &gt; 0, Γ(x) = ∫₀<sup>∞</sup> tˣ⁻¹ exp(−t) dt, an integral of the functions tˣ⁻¹ = exp((x − 1) ln t), which are exponential in x.
 
@@ -466,7 +466,7 @@
 
 **Remember:** For all complex z, 1/Γ(z) is z exp(γz) times the product over n ≥ 1 of (1 + z/n)exp(−z/n), where γ is the Euler–Mascheroni constant.
 
-*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Define 1/Γ(z) by the Weierstrass product z exp(γz) times the product over n ≥ 1 of (1 + z/n)exp(−z/n), which is finite at every complex z. Here γ is the Euler–Mascheroni constant.
 
@@ -482,7 +482,7 @@
 
 **Remember:** For x, y &gt; 0, the beta function B(x, y) is the gamma quotient Γ(x)Γ(y)/Γ(x + y).
 
-*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For x, y &gt; 0, define B(x,y) as the gamma quotient Γ(x)Γ(y)/Γ(x + y).
 
@@ -498,7 +498,7 @@
 
 **Remember:** For x ≥ 0, H(x) is γ + Γ′(x + 1)/Γ(x + 1), the logarithmic derivative of Γ at x + 1 shifted by Euler–Mascheroni's γ.
 
-*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions), 39B22. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions), 39B22. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For x ≥ 0, define H(x) = γ + Γ′(x + 1)/Γ(x + 1), the logarithmic derivative of the gamma function at x + 1 shifted by the Euler–Mascheroni constant γ.
 
@@ -514,7 +514,7 @@
 
 **Remember:** For x &gt; 0 and integer n ≥ 1, the polygamma function is ψₙ(x) = −∫₀¹ uˣ⁻¹(log u)ⁿ/(1 − u) du.
 
-*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For x &gt; 0 and an integer n ≥ 1, the polygamma function is ψₙ(x) = −∫₀¹ uˣ⁻¹(log u)ⁿ/(1 − u) du.
 
@@ -530,7 +530,7 @@
 
 **Remember:** The reciprocal gamma function R is 1/Γ extended by 0 at the poles 0, −1, −2, … of Γ, making R entire.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CV. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CV. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The reciprocal gamma function R is 1/Γ, extended by the value zero at the poles 0, −1, −2, …, which makes it entire.
 
@@ -546,7 +546,7 @@
 
 **Remember:** For integer n ≥ 1 and x ≥ 0, regularized incomplete gamma Q(n, x) is the probability the nth rate-one Poisson arrival comes after time x.
 
-*True by definition.* MSC 33B20 (Incomplete beta and gamma functions (error functions, probability integral, Fresnel integrals)), 60G55. arXiv math.CA, math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 33B20 (Incomplete beta and gamma functions (error functions, probability integral, Fresnel integrals)), 60G55. arXiv math.CA, math.PR. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Let n be a positive integer and x ≥ 0. Define the regularized incomplete gamma function Q(n, x) as the probability that the nth arrival of a rate-one Poisson process comes after time x.
 
@@ -562,7 +562,7 @@
 
 **Remember:** For a, b &gt; 0 and 0 ≤ x ≤ 1, the regularized incomplete beta Iₓ(a, b) is the fraction of ∫₀¹ tᵃ⁻¹(1 − t)ᵇ⁻¹ dt lying over \[0, x\].
 
-*True by definition.* MSC 33B20 (Incomplete beta and gamma functions (error functions, probability integral, Fresnel integrals)). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33B20 (Incomplete beta and gamma functions (error functions, probability integral, Fresnel integrals)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Fix a, b &gt; 0 and 0 ≤ x ≤ 1. The regularized incomplete beta function Iₓ(a,b) is the fraction of the beta integral ∫₀¹ tᵃ⁻¹(1 − t)ᵇ⁻¹ dt that lies over \[0, x\].
 
@@ -578,7 +578,7 @@
 
 **Remember:** For \|z\| &lt; 1, the dilogarithm Li₂(z) is the sum over n ≥ 1 of zⁿ/n².
 
-*True by definition.* MSC 33B30 (Higher logarithm functions). arXiv math.CV. Level 2: later undergraduate.
+*True by definition.* MSC 33B30 (Higher logarithm functions). arXiv math.CV. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For \|z\| &lt; 1, the dilogarithm Li₂(z) is the sum over n ≥ 1 of zⁿ/n².
 
@@ -596,7 +596,7 @@
 
 **Remember:** For \|z\| &lt; 1 and c ∉ {0, −1, …}, Gauss's ₂F₁(a, b; c; z) sums (a)ₙ(b)ₙ zⁿ / ((c)ₙ n!) over n ≥ 0 using rising factorials.
 
-*True by definition.* MSC 33C05 (Classical hypergeometric functions, \_2F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33C05 (Classical hypergeometric functions, \_2F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For \|z\| &lt; 1 and c not a nonpositive integer, ₂F₁(a,b;c;z) is the power series with coefficient (a)ₙ(b)ₙ/((c)ₙ n!) at degree n. Here (a)ₙ = a(a + 1)⋯(a + n − 1), with (a)₀ = 1, so (a)ₙ = a·(a + 1)ₙ₋₁.
 
@@ -612,7 +612,7 @@
 
 **Remember:** For real a, c &gt; b &gt; 0, and convergent real z ≤ 1, Euler's ₂F₁(a, b; c; z) averages (1 − zt)⁻ᵃ using density proportional to tᵇ⁻¹(1 − t)ᶜ⁻ᵇ⁻¹ on (0, 1).
 
-*True by definition.* MSC 33C05 (Classical hypergeometric functions, \_2F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33C05 (Classical hypergeometric functions, \_2F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For real a and c &gt; b &gt; 0, Euler’s integral defines ₂F₁(a,b;c;z) as an average of (1 − zt)⁻ᵃ over t in (0,1). The average uses the density proportional to tᵇ⁻¹(1 − t)ᶜ⁻ᵇ⁻¹, for real z ≤ 1 where the integral converges.
 
@@ -628,7 +628,7 @@
 
 **Remember:** The second-kind Bessel function Y(ν, x) is \[cos(πν)J(ν, x) − J(−ν, x)\]/sin(πν) for noninteger ν, and its limit in ν at integers.
 
-*Rules out counterexamples.* MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For noninteger ν, the Bessel function of the second kind is Y(ν,x) = \[cos(πν)J(ν,x) − J(−ν,x)\]/sin(πν), where J is the first-kind Bessel function. At integer ν, take the limit in ν.
 
@@ -644,7 +644,7 @@
 
 **Remember:** For integer n, the Bessel function Jₙ(x) is the coefficient of tⁿ in the Laurent expansion of exp((x/2)(t − 1/t)).
 
-*True by definition.* MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For integer n, Jₙ(x) is the coefficient of tⁿ in the Laurent expansion of the generating function exp((x/2)(t − 1/t)).
 
@@ -662,7 +662,7 @@
 
 **Remember:** For integer n, Jₙ(x) is the tⁿ coefficient, allowing negative powers, in the Laurent expansion of exp((x/2)(t − 1/t)).
 
-*True by definition.* MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For integer n, Jₙ(x) is the coefficient of tⁿ, with negative powers allowed, in the Laurent expansion of exp((x/2)(t − 1/t)).
 
@@ -678,7 +678,7 @@
 
 **Remember:** For integer n, Jₙ(x) is the tⁿ coefficient in the Laurent series of exp((x/2)(t − 1/t)), which is invariant under t ↦ −1/t.
 
-*True by definition. Confidence: medium.* MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For integer n, Jₙ(x) is the coefficient of tⁿ, with negative powers allowed, in the Laurent series of exp((x/2)(t − 1/t)). This function does not change when t is replaced by −1/t.
 
@@ -694,7 +694,7 @@
 
 **Remember:** For integer n, the Bessel function Jₙ(x) is the average of cos(nθ − x sin θ) over θ ∈ \[0, π\].
 
-*True by definition.* MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For integer n, Jₙ(x) is the average of cos(nθ − x sin θ) over θ in \[0, π\], an average of values between −1 and 1.
 
@@ -712,7 +712,7 @@
 
 **Remember:** The first-kind Bessel function of order ½ is the sum over m ≥ 0 of (−1)ᵐ(x/2) to the power 2m + ½ divided by m! Γ(m + 3/2).
 
-*True by definition.* MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>), 33B15. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>), 33B15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The first-kind Bessel function of order ½ is the sum over m ≥ 0 of (−1)ᵐ(x/2) to the power 2m + ½, divided by m! Γ(m + 3/2). Its gamma values at half integers are rational multiples of √π (our own).
 
@@ -730,7 +730,7 @@
 
 **Remember:** For integer n ≥ 0, the Bessel function Jₙ(x) is the everywhere convergent sum over m ≥ 0 of (−1)ᵐ(x/2)²ᵐ⁺ⁿ/(m!(m + n)!).
 
-*True by definition.* MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For an integer n ≥ 0, the Bessel function Jₙ(x) is the everywhere convergent series of (−1)ᵐ(x/2)²ᵐ⁺ⁿ/(m!(m+n)!) over m ≥ 0. Multiplied by xⁿ, each term is a constant times the power x²ᵐ⁺²ⁿ divided by (m+n)!.
 
@@ -746,7 +746,7 @@
 
 **Remember:** For integer n ≥ 1 and 0 &lt; θ &lt; π, the Chebyshev polynomials satisfy Tₙ(cos θ) = cos(nθ) and Uₙ₋₁(cos θ) = sin(nθ)/sin θ.
 
-*True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For an integer n ≥ 1 and 0 &lt; θ &lt; π, the Chebyshev polynomial Tₙ is the polynomial with Tₙ(cos θ) = cos(nθ). The Chebyshev polynomial of the second kind Uₙ₋₁ is the polynomial with Uₙ₋₁(cos θ) = sin(nθ)/sin θ.
 
@@ -762,7 +762,7 @@
 
 **Remember:** The Hermite polynomial Hₙ(x) is n! times the coefficient of tⁿ in exp(2tx − t²).
 
-*True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Hermite polynomial Hₙ(x) is n! times the coefficient of tⁿ in the generating function exp(2tx − t²), a function whose x-derivative is 2t times itself.
 
@@ -778,7 +778,7 @@
 
 **Remember:** The Legendre polynomial Pₙ is the nth derivative of (x² − 1)ⁿ divided by 2ⁿn!, where (x² − 1)ⁿ has order-n zeros at ±1.
 
-*True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** By Rodrigues's formula, the Legendre polynomial Pₙ is the nth derivative of (x² − 1)ⁿ divided by 2ⁿn!. Since (x² − 1)ⁿ has zeros of order n at ±1, all its derivatives of order below n vanish at both endpoints.
 
@@ -794,7 +794,7 @@
 
 **Remember:** The Legendre polynomial Pₙ is the nth derivative of (x² − 1)ⁿ divided by 2ⁿn!, with leading coefficient (2n)!/(2ⁿ(n!)²).
 
-*True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** By Rodrigues's formula, the Legendre polynomial Pₙ is the nth derivative of (x² − 1)ⁿ divided by 2ⁿn!. So (x² − 1)ⁿ vanishes to order n at ±1, and Pₙ has leading coefficient (2n)!/(2ⁿ(n!)²).
 
@@ -810,7 +810,7 @@
 
 **Remember:** The nth Hermite polynomial Hₙ(x) is (−1)ⁿ exp(x²/2) times the nth derivative of the Gaussian exp(−x²/2).
 
-*True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** By Rodrigues’s formula, the nth Hermite polynomial is Hₙ(x) = (−1)ⁿ exp(x²/2) times the nth derivative of exp(−x²/2). So the weight exp(−x²/2) times Hₙ is exactly ± the nth derivative of the Gaussian.
 
@@ -826,7 +826,7 @@
 
 **Remember:** For integer n ≥ 0, the Chebyshev polynomial Tₙ satisfies Tₙ(cos θ) = cos(nθ) for all real θ, with cos θ strictly decreasing on \[0, π\].
 
-*True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)), 26C10. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)), 26C10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For each integer n ≥ 0, the Chebyshev polynomial Tₙ is the polynomial with Tₙ(cos θ) = cos(nθ) for every real θ. As θ runs over \[0,π\], x = cos θ runs once over \[−1,1\], strictly decreasing.
 
@@ -842,7 +842,7 @@
 
 **Remember:** For integer n ≥ 0, the Chebyshev polynomial Tₙ satisfies Tₙ(cos θ) = cos(nθ) for every real θ, multiplying the angle θ by n.
 
-*True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For each integer n ≥ 0, the Chebyshev polynomial Tₙ is the polynomial with Tₙ(cos θ) = cos(nθ) for every real θ. In the coordinate x = cos θ, it multiplies the angle by n.
 
@@ -858,7 +858,7 @@
 
 **Remember:** The Legendre polynomial Pₙ(x) is the tⁿ coefficient of G = (1 − 2xt + t²)⁻¹ᐟ², which satisfies (1 − 2xt + t²)∂G/∂t = (x − t)G.
 
-*True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Legendre polynomial Pₙ(x) is the coefficient of tⁿ in the generating function G = (1 − 2xt + t²)⁻¹ᐟ². This function satisfies the first-order equation (1 − 2xt + t²)∂G/∂t = (x − t)G (our own).
 
@@ -874,7 +874,7 @@
 
 **Remember:** The Legendre polynomial Pₙ(u) is the tⁿ coefficient of (1 − 2tu + t²)⁻¹ᐟ², the reciprocal distance for vectors of lengths 1 and t at angle cosine u.
 
-*True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Legendre polynomial Pₙ(u) is the coefficient of tⁿ in (1 − 2tu + t²)⁻¹ᐟ². Here 1 − 2tu + t² is the squared distance from a unit vector to a vector of length t whose angle with it has cosine u (our own).
 
@@ -890,7 +890,7 @@
 
 **Remember:** The Legendre polynomial Pₙ(x) is the tⁿ coefficient of (1 − 2tx + t²)⁻¹ᐟ², whose radicand becomes (1 ∓ t)² at x = ±1.
 
-*True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Legendre polynomial Pₙ(x) is the coefficient of tⁿ in (1 − 2tx + t²)⁻¹ᐟ². At x = ±1 the quantity under the root is the perfect square (1 ∓ t)² (our own).
 
@@ -906,7 +906,7 @@
 
 **Remember:** A spherical harmonic Y of degree ℓ is the unit-sphere restriction of a harmonic degree-ℓ homogeneous polynomial p in three variables, so p = r<sup>ℓ</sup> Y.
 
-*True by definition.* MSC 33C55 (Spherical harmonics), 35J05. arXiv math.AP. Level 2: later undergraduate.
+*True by definition.* MSC 33C55 (Spherical harmonics), 35J05. arXiv math.AP. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** A spherical harmonic of degree ℓ is the restriction Y to the unit sphere of a suitable polynomial p in three variables. The polynomial p must be harmonic, Δp = 0, and homogeneous of degree ℓ. So p is the ℓth power of the radius r times Y.
 
@@ -922,7 +922,7 @@
 
 **Remember:** For 0 &lt; q &lt; 1 and x &gt; 0, the q-gamma function is (1 − q)¹⁻ˣ times the product of (1 − qⁿ⁺¹)/(1 − qⁿ⁺ˣ) over n ≥ 0.
 
-*True by definition.* MSC 33D05 (q-gamma functions, q-beta functions and integrals), 39A10. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33D05 (q-gamma functions, q-beta functions and integrals), 39A10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Fix 0 &lt; q &lt; 1 and x &gt; 0. The q-gamma function is (1 − q)¹⁻ˣ times the infinite product of (1 − qⁿ⁺¹)/(1 − qⁿ⁺ˣ) over n ≥ 0.
 
@@ -938,7 +938,7 @@
 
 **Remember:** For 0 &lt; q &lt; 1 and x &gt; 0, the q-gamma function Γ<sub>q</sub>(x) is (1 − q)¹⁻ˣ times the product of (1 − qⁿ⁺¹)/(1 − qⁿ⁺ˣ) over integers n ≥ 0.
 
-*True by definition.* MSC 33D05 (q-gamma functions, q-beta functions and integrals). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33D05 (q-gamma functions, q-beta functions and integrals). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Fix 0 &lt; q &lt; 1 and x &gt; 0. The q-gamma function Γ₍q₎(x) is (1 − q)¹⁻ˣ times the product of (1 − qⁿ⁺¹)/(1 − qⁿ⁺ˣ) over integers n ≥ 0.
 
@@ -954,7 +954,7 @@
 
 **Remember:** For a lattice Λ generated over ℤ by two complex numbers of non-real ratio and z ∉ Λ, the Weierstrass function is ℘(z) = 1/z² + ∑(1/(z − λ)² − 1/λ²) over nonzero λ ∈ Λ.
 
-*True by definition.* MSC 33E05 (Elliptic functions and integrals), 30D30. arXiv math.CV. Level 2: later undergraduate.
+*True by definition.* MSC 33E05 (Elliptic functions and integrals), 30D30. arXiv math.CV. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A lattice Λ is the set of all integer combinations of two complex numbers with non-real ratio. The Weierstrass function of Λ is ℘(z) = 1/z² + ∑(1/(z − λ)² − 1/λ²), summed over nonzero λ in Λ, for z outside Λ. The sum converges absolutely, and λ ↦ −λ maps the set of nonzero λ to itself.
 
@@ -970,7 +970,7 @@
 
 **Remember:** For x, y, z &gt; 0, Carlson’s first symmetric elliptic integral is half the integral from 0 to ∞ of 1/√((t + x)(t + y)(t + z)).
 
-*True by definition.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For positive x, y and z, Carlson’s first symmetric elliptic integral is half the integral from 0 to ∞ of 1/√((t+x)(t+y)(t+z)). The three inputs enter only through this product.
 
@@ -988,7 +988,7 @@
 
 **Remember:** An elliptic function is a meromorphic function on ℂ with two periods of non-real ratio, whose integer lattice lets one period parallelogram capture all values.
 
-*Makes the theorem clean to state or prove.* MSC 33E05 (Elliptic functions and integrals), 30D30, 30E20. arXiv math.CV. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 33E05 (Elliptic functions and integrals), 30D30, 30E20. arXiv math.CV. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An elliptic function is a meromorphic function f on ℂ with two periods whose ratio is not real, and their integer combinations form its period lattice. To count values modulo the lattice, count them in one period parallelogram, whose opposite edges are lattice translates of each other (our own).
 
@@ -1004,7 +1004,7 @@
 
 **Remember:** An elliptic function is a meromorphic function on ℂ with two periods of non-real ratio, so every point shifts by a period into one compact closed parallelogram.
 
-*Rules out counterexamples.* MSC 33E05 (Elliptic functions and integrals), 30D30. arXiv math.CV. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 33E05 (Elliptic functions and integrals), 30D30. arXiv math.CV. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An elliptic function is a meromorphic function on ℂ with two periods whose ratio is not real. So every point of the plane is a lattice shift of a point in one closed period parallelogram, which is compact.
 
@@ -1020,7 +1020,7 @@
 
 **Remember:** Euler’s product defines Γ(z) for z ∈ ℂ ∖ {0, −1, −2, …} as 1/z times the product of (1 + 1/n)ᶻ/(1 + z/n) over n ≥ 1.
 
-*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA, math.CV. Level 3: graduate.
+*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA, math.CV. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Euler’s product defines Γ(z) as 1/z times the product of (1 + 1/n)ᶻ/(1 + z/n) over n ≥ 1. It is valid for every complex z other than 0, −1, −2, ….
 
@@ -1036,7 +1036,7 @@
 
 **Remember:** For integer p ≥ 1 and a &gt; (p − 1)/2, the multivariate gamma function Γₚ(a) is π<sup>(p(p−1)/4)</sup> times the product of Γ(a − j/2) for j = 0, …, p − 1.
 
-*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Fix an integer p ≥ 1 and a &gt; (p − 1)/2. The multivariate gamma function Γₚ(a) is π to the power p(p − 1)/4 times the product of Γ(a − j/2) for j = 0, …, p − 1. Its arguments a, a − ½, …, a − (p − 1)/2 are spaced by halves.
 
@@ -1052,7 +1052,7 @@
 
 **Remember:** The polylogarithm Liₙ(z) sums zᵏ/kⁿ for \|z\| &lt; 1 and continues to ℂ ∖ \[1, ∞), while z ∉ \[0, ∞) uniquely fixes x with z = exp(2πix) and 0 &lt; Re x &lt; 1.
 
-*Rules out counterexamples.* MSC 33B30 (Higher logarithm functions), 11M35. arXiv math.CA, math.NT. Level 3: graduate.
+*Rules out counterexamples.* MSC 33B30 (Higher logarithm functions), 11M35. arXiv math.CA, math.NT. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The polylogarithm Liₙ(z) is the sum of zᵏ/kⁿ over k ≥ 1 for \|z\| &lt; 1, continued analytically to the plane cut along \[1, ∞). For z off the nonnegative real axis, let x be the unique number with z = exp(2πix) and 0 &lt; Re x &lt; 1. This x is the logarithm of z, divided by 2πi, chosen in a strip.
 
@@ -1070,7 +1070,7 @@
 
 **Remember:** Lobachevsky’s Λ(θ) integrates −log\|2 sin t\| on \[0, θ\], and Bloch–Wigner’s D(z) is the ideal hyperbolic tetrahedron volume for ∞, 0, 1, z signed by Im z.
 
-*True by definition.* MSC 33B30 (Higher logarithm functions), 51M10. arXiv math.CA, math.GT. Level 3: graduate.
+*True by definition.* MSC 33B30 (Higher logarithm functions), 51M10. arXiv math.CA, math.GT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Lobachevsky function Λ(θ) is the integral of −log\|2 sin t\| from 0 to θ. The Bloch–Wigner dilogarithm D(z) is the signed volume of the ideal tetrahedron with vertices ∞, 0, 1, z in hyperbolic 3-space. The sign of D(z) is the sign of Im z.
 
@@ -1088,7 +1088,7 @@
 
 **Remember:** For 0 &lt; a &lt; 1, the dilogarithm Li₂(a) integrates −log(1 − u)/u on \[0, a\], or equivalently −log(1 − a exp(−t)) over t ≥ 0.
 
-*True by definition.* MSC 33B30 (Higher logarithm functions), 33D05. arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 33B30 (Higher logarithm functions), 33D05. arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For 0 &lt; a &lt; 1, the dilogarithm Li₂(a) is the integral of −log(1 − u)/u from 0 to a. The substitution u = a exp(−t) writes it as the integral of −log(1 − a exp(−t)) over t ≥ 0.
 
@@ -1106,7 +1106,7 @@
 
 **Remember:** For Λ(θ) integrating −log\|2 sin t\| on \[0, θ\] and Im z &gt; 0, Bloch–Wigner D(z) is Λ(α) + Λ(β) + Λ(γ) over the angles of triangle 0, 1, z.
 
-*True by definition.* MSC 33B30 (Higher logarithm functions), 51M10. arXiv math.CA, math.GT. Level 3: graduate.
+*True by definition.* MSC 33B30 (Higher logarithm functions), 51M10. arXiv math.CA, math.GT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Lobachevsky function Λ(θ) is the integral of −log\|2 sin t\| from 0 to θ. For Im z &gt; 0, let α, β and γ be the angles of the triangle with vertices 0, 1 and z. The Bloch–Wigner dilogarithm D(z) is Λ(α) + Λ(β) + Λ(γ), which is the volume of the ideal hyperbolic tetrahedron with vertices ∞, 0, 1, z.
 
@@ -1124,7 +1124,7 @@
 
 **Remember:** For z ∉ \[1, ∞) and Re s &gt; 0, the order-s polylogarithm Liₛ(z) is 1/Γ(s) times the integral of tˢ⁻¹ z/(exp(t) − z) over t &gt; 0.
 
-*True by definition. Confidence: medium.* MSC 33B30 (Higher logarithm functions). arXiv math.CA. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 33B30 (Higher logarithm functions). arXiv math.CA. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For z outside \[1,∞) and Re s &gt; 0, the polylogarithm Liₛ(z) of order s is 1/Γ(s) times the integral of tˢ⁻¹z/(exp(t) − z) over t &gt; 0.
 
@@ -1140,7 +1140,7 @@
 
 **Remember:** For Liₙ(z) = ∑ zᵏ/kⁿ over k ≥ 1, the Clausen function Pₙ(z) on \|z\| = 1 with n ≥ 2 takes Re Liₙ(z) for odd n and Im Liₙ(z) for even n.
 
-*Rules out counterexamples. Confidence: medium.* MSC 33B30 (Higher logarithm functions), 11M06. arXiv math.NT, math.CA. Level 3: graduate.
+*Rules out counterexamples. Confidence: medium.* MSC 33B30 (Higher logarithm functions), 11M06. arXiv math.NT, math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The polylogarithm Liₙ(z) is the sum of zᵏ/kⁿ over k ≥ 1. For n ≥ 2 and \|z\| = 1, the Clausen function Pₙ(z) is Re Liₙ(z) for odd n and Im Liₙ(z) for even n. So Pₙ(exp(iθ)) is the cosine series Σcos(kθ)/kⁿ for odd n and the sine series Σsin(kθ)/kⁿ for even n.
 
@@ -1159,7 +1159,7 @@
 
 **Remember:** Starting from Li₁(z) = −log(1 − z), the polylogarithm Liₙ(z) integrates Liₙ₋₁(t)/t from 0 to z and continues along paths avoiding 0 and 1.
 
-*True by definition.* MSC 33B30 (Higher logarithm functions). arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 33B30 (Higher logarithm functions). arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The polylogarithms Liₙ are defined near zero by nested integrals. Li₁(z) is −log(1 − z), and for n &gt; 1, Liₙ(z) is the integral of Liₙ₋₁(t)dt/t from 0 to z. Each Liₙ continues analytically along every path that avoids 0 and 1 (our own).
 
@@ -1177,7 +1177,7 @@
 
 **Remember:** Along a path γ avoiding a₁,…,aₙ, the iterated integral integrates ∏ γ′(tⱼ)/(γ(tⱼ) − aⱼ) over 0 &lt; t₁ &lt; ⋯ &lt; tₙ &lt; 1, and shuffles interleave words keeping each word’s order.
 
-*True by definition.* MSC 33B30 (Higher logarithm functions), 11M32. arXiv math.NT. Level 3: graduate.
+*True by definition.* MSC 33B30 (Higher logarithm functions), 11M32. arXiv math.NT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let γ be a piecewise smooth path on \[0,1\] that avoids the points a₁, …, aₙ. The iterated integral of the word a₁…aₙ along γ integrates the product of γ′(tⱼ)/(γ(tⱼ) − aⱼ) over times t₁ &lt; ⋯ &lt; tₙ in (0,1). A shuffle of two words interleaves their letters and keeps the order of each word (our own).
 
@@ -1195,7 +1195,7 @@
 
 **Remember:** Sending three of four distinct points at hyperbolic infinity to ∞, 0, 1 gives the fourth as their shape, whose Bloch–Wigner D is their signed ideal tetrahedron volume.
 
-*True by definition.* MSC 33B30 (Higher logarithm functions), 51M10. arXiv math.CA, math.GT. Level 3: graduate.
+*True by definition.* MSC 33B30 (Higher logarithm functions), 51M10. arXiv math.CA, math.GT. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Take four distinct points on the sphere at infinity of hyperbolic 3-space. Their shape is the fourth point after a fractional linear map sends the first three to ∞, 0, 1. The Bloch–Wigner dilogarithm D of the shape is the signed volume of their ideal tetrahedron, with sign given by the vertex order.
 
@@ -1213,7 +1213,7 @@
 
 **Remember:** For z ∉ {0} ∪ \[1, ∞), the Bloch–Wigner dilogarithm is D(z) = Im Li₂(z) + arg(1 − z) log\|z\| with Li₂ = ∑ zⁿ/n² continued off \[1, ∞) and arg between −π and π.
 
-*Makes the theorem clean to state or prove.* MSC 33B30 (Higher logarithm functions). arXiv math.CV. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 33B30 (Higher logarithm functions). arXiv math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Bloch–Wigner dilogarithm is D(z) = Im Li₂(z) + arg(1 − z) log\|z\|, for z outside 0 and \[1,∞). Here Li₂ is the dilogarithm Σzⁿ/n², continued analytically to the plane cut along \[1,∞), and arg lies between −π and π.
 
@@ -1233,7 +1233,7 @@
 
 **Remember:** The quantum dilogarithm is the product of 1 − qⁿx over n ≥ 0, so replacing x by qx removes the factor 1 − x.
 
-*True by definition.* MSC 33B30 (Higher logarithm functions), 05A30, 17B37. arXiv math.QA, math-ph. Level 3: graduate.
+*True by definition.* MSC 33B30 (Higher logarithm functions), 05A30, 17B37. arXiv math.QA, math-ph. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let q be a complex number with \|q\| &lt; 1, or a formal variable. The quantum dilogarithm is the infinite product ϕ(x) = (1 − x)(1 − qx)(1 − q²x)⋯. Removing the first factor gives ϕ(x) = (1 − x)ϕ(qx). The name comes from the limit q → 1: log ϕ(x) = −∑ xᵏ/(k(1 − qᵏ)), which is close to −Li₂(x)/(1 − q), where Li₂(x) = ∑ xᵏ/k² is the dilogarithm.
 
@@ -1251,7 +1251,7 @@
 
 **Remember:** For real z &lt; 1 and 0 &lt; b &lt; c, Gauss’s F(a,b;c;z) averages (1 − zt)⁻ᵃ over (0, 1) under the beta density proportional to tᵇ⁻¹(1 − t)ᶜ⁻ᵇ⁻¹.
 
-*True by definition.* MSC 33C05 (Classical hypergeometric functions, \_2F<sub>1</sub>). arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 33C05 (Classical hypergeometric functions, \_2F<sub>1</sub>). arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let a be complex, z &lt; 1 real and 0 &lt; b &lt; c real. Euler’s integral defines the Gauss hypergeometric function F(a,b;c;z) as the average of (1 − zt)⁻ᵃ over 0 &lt; t &lt; 1. The average uses the beta density, which is proportional to tᵇ⁻¹(1 − t)ᶜ⁻ᵇ⁻¹.
 
@@ -1267,7 +1267,7 @@
 
 **Remember:** For \|z\| &lt; 1 and complex a, b, c, the regularized Gauss series sums (a)ₙ(b)ₙ zⁿ / (n! Γ(c + n)), replacing (c)ₙ in ₂F₁ with Γ(c + n).
 
-*True by definition.* MSC 33C05 (Classical hypergeometric functions, \_2F<sub>1</sub>). arXiv math.CV. Level 3: graduate.
+*True by definition.* MSC 33C05 (Classical hypergeometric functions, \_2F<sub>1</sub>). arXiv math.CV. Level 3: graduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For \|z\| &lt; 1 and complex a, b, c, the regularized Gauss series is the power series with coefficient (a)ₙ(b)ₙ/(n!·Γ(c + n)) at zⁿ. Here (a)ₙ = a(a + 1)⋯(a + n − 1) and (a)₀ = 1. The ordinary Gauss series ₂F₁ has (c)ₙ in place of Γ(c + n).
 
@@ -1283,7 +1283,7 @@
 
 **Remember:** The Airy function Ai(z) is 1/(2πi) times the integral of exp(t³/3 − zt) from ∞ at angle −π/3 to ∞ at angle π/3, where t³ &lt; 0.
 
-*True by definition.* MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CV. Level 3: graduate.
+*True by definition.* MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Airy function Ai(z) is 1/(2πi) times the integral of exp(t³/3 − zt) along a path from infinity at angle −π/3 to infinity at angle π/3. On both rays t³ is negative real, so the integrand decays fast at both ends.
 
@@ -1301,7 +1301,7 @@
 
 **Remember:** For x &gt; 0 and real ν, the modified Bessel function K\_ν(x) is half the integral over ℝ of exp(−x cosh t + νt).
 
-*True by definition.* MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For x &gt; 0 and real ν, the modified Bessel function K of order ν at x is half the integral over all real t of exp(−x cosh t + νt). The order ν enters only through the factor exp(νt) of a positive integrand.
 
@@ -1317,7 +1317,7 @@
 
 **Remember:** For real 0 &lt; a &lt; b, Kummer’s function M(a, b, z) is the mean of exp(zt) on (0, 1) under the beta density proportional to tᵃ⁻¹(1 − t)ᵇ⁻ᵃ⁻¹.
 
-*True by definition.* MSC 33C15 (Confluent hypergeometric functions, Whittaker functions, \_1F<sub>1</sub>). arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 33C15 (Confluent hypergeometric functions, Whittaker functions, \_1F<sub>1</sub>). arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For real 0 &lt; a &lt; b, Kummer’s function M(a,b,z) is the mean of exp(zt) under the beta density on (0,1) proportional to tᵃ⁻¹(1 − t)ᵇ⁻ᵃ⁻¹.
 
@@ -1333,7 +1333,7 @@
 
 **Remember:** For a linear polynomial functional u, u′(f) = −u(f′) and (φu)(f) = u(φf), with Pearson equation (φu)′ = ψu for φ(x) = ax² + bx + c, ψ(x) = px + q.
 
-*True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** A polynomial functional u is a linear map from polynomials to numbers. Its derivative u′ and its product φu with a polynomial φ act on the test polynomial f: u′(f) = −u(f′) and (φu)(f) = u(φf). The Pearson equation is (φu)′ = ψu, with φ(x) = ax² + bx + c and ψ(x) = px + q.
 
@@ -1351,7 +1351,7 @@
 
 **Remember:** Rodrigues’s formula defines the Jacobi polynomial P(n; α, β)(x) on (−1, 1) as (−1)ⁿ/(2ⁿn!w) times the nth derivative of w(1 − x²)ⁿ for w = (1 − x)ᵅ(1 + x)ᵝ, α, β &gt; −1.
 
-*True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let w(x) = (1 − x)ᵅ(1 + x)ᵝ with α, β &gt; −1. Rodrigues’s formula defines the Jacobi polynomial P(n; α, β)(x) on (−1,1) as (−1)ⁿ/(2ⁿn!w(x)) times the nth derivative of w(x)(1 − x²)ⁿ.
 
@@ -1367,7 +1367,7 @@
 
 **Remember:** For λ &gt; 0, the Gegenbauer polynomial C(n; λ)(x) is the tⁿ coefficient in the generating function (1 − 2xt + t²)<sup>-λ</sup>.
 
-*True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For λ &gt; 0, the Gegenbauer polynomial C(n; λ)(x) is the coefficient of tⁿ in the expansion of (1 − 2xt + t²) raised to the power −λ. This power of 1 − 2xt + t² is the generating function for λ.
 
@@ -1383,7 +1383,7 @@
 
 **Remember:** A degree n spherical harmonic is a degree n homogeneous polynomial in x, y, z with zero Laplacian, restricted to the unit sphere.
 
-*True by definition.* MSC 33C55 (Spherical harmonics). arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 33C55 (Spherical harmonics). arXiv math.CA. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A degree n spherical harmonic is the restriction to the unit sphere of a harmonic polynomial in x, y, z that is homogeneous of degree n. Harmonic means that the Laplacian of the polynomial is zero.
 
@@ -1399,7 +1399,7 @@
 
 **Remember:** Meijer’s G-function integrates exp(s log z)/(2πi) times (∏<sub>j≤m</sub> Γ(b<sub>j</sub> − s) ∏<sub>j≤n</sub> Γ(1 − a<sub>j</sub> + s)) / (∏<sub>j&gt;m</sub> Γ(1 − b<sub>j</sub> + s) ∏<sub>j&gt;n</sub> Γ(a<sub>j</sub> − s)) over an admissible s-contour.
 
-*True by definition.* MSC 33C60 (Hypergeometric integrals and functions defined by them (E, G, H and I functions)). arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 33C60 (Hypergeometric integrals and functions defined by them (E, G, H and I functions)). arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Meijer’s G-function is 1/(2πi) times an integral over s, along an admissible contour, of exp(s log z) times a quotient of gamma functions. The numerator is the product of Γ(bⱼ − s) for j ≤ m and Γ(1 − aⱼ + s) for j ≤ n. The denominator is the product of Γ(1 − bⱼ + s) for j &gt; m and Γ(aⱼ − s) for j &gt; n.
 
@@ -1415,7 +1415,7 @@
 
 **Remember:** For c &gt; a &gt; 0, real b, b′, and \|x\|, \|y\| &lt; 1, Appell’s F₁(a; b, b′; c; x, y) averages principal (1 − xt)<sup>-b</sup>(1 − yt)<sup>-b′</sup> under the beta density ∝ t<sup>a−1</sup>(1 − t)<sup>c−a−1</sup> on (0, 1).
 
-*True by definition.* MSC 33C65 (Appell, Horn and Lauricella functions). arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 33C65 (Appell, Horn and Lauricella functions). arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let c &gt; a &gt; 0 and b, b′ be real, and let \|x\|, \|y\| &lt; 1. Appell’s function F₁(a;b,b′;c;x,y) is the mean of (1 − xt) to the power −b times (1 − yt) to the power −b′ under the beta density. This density on (0,1) is proportional to tᵃ⁻¹(1 − t)ᶜ⁻ᵃ⁻¹, and the powers are principal powers.
 
@@ -1433,7 +1433,7 @@
 
 **Remember:** For 0 &lt; q &lt; 1 and x &gt; 0, the q-gamma function Γ<sub>q</sub>(x) is (1 − q)<sup>1−x</sup> ∏<sub>k≥0</sub> (1 − q<sup>k+1</sup>)/(1 − q<sup>k+x</sup>).
 
-*True by definition.* MSC 33D05 (q-gamma functions, q-beta functions and integrals), 39A13. arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 33D05 (q-gamma functions, q-beta functions and integrals), 39A13. arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let 0 &lt; q &lt; 1 and x &gt; 0. The q-gamma function Γ<sub>q</sub>(x) is (1 − q)⁽¹⁻ˣ⁾ times the infinite product of (1 − qᵏ⁺¹)/(1 − qᵏ⁺ˣ) over k ≥ 0.
 
@@ -1449,7 +1449,7 @@
 
 **Remember:** For a, q ∈ ℂ with 0 &lt; \|q\| &lt; 1, the q-binomial series has z<sup>n</sup> coefficient ∏<sub>0≤j&lt;n</sub> (1 − aq<sup>j</sup>)/(1 − q<sup>j+1</sup>), and F(z) = ∏<sub>j≥0</sub> (1 − aq<sup>j</sup> z)/(1 − q<sup>j</sup> z) for \|z\| &lt; 1.
 
-*True by definition.* MSC 33D15 (Basic hypergeometric functions in one variable, \_rφ<sub>s</sub>). arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 33D15 (Basic hypergeometric functions in one variable, \_rφ<sub>s</sub>). arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let a and q be complex with 0 &lt; \|q\| &lt; 1. For \|z\| &lt; 1, let F(z) be the infinite product of (1 − aqʲz)/(1 − qʲz) over j ≥ 0. The q-binomial series is the power series whose coefficient of zⁿ is the product of (1 − aqʲ)/(1 − qʲ⁺¹) over 0 ≤ j &lt; n.
 
@@ -1465,7 +1465,7 @@
 
 **Remember:** For Im τ &gt; 0 and z ∈ ℂ, the Jacobi theta function θ(z, τ) is ∑<sub>n∈ℤ</sub> exp(πin²τ + 2πinz).
 
-*True by definition.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CV. Level 3: graduate.
+*True by definition.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CV. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For τ in the upper half-plane and complex z, the Jacobi theta function θ(z,τ) is the sum of exp(πin²τ + 2πinz) over all integers n.
 
@@ -1483,7 +1483,7 @@
 
 **Remember:** The arithmetic–geometric mean of positive a and b is the common limit of repeatedly replacing them with (a + b)/2 and √(ab).
 
-*Makes the theorem clean to state or prove.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The arithmetic–geometric mean of positive numbers a and b is the common limit of repeatedly replacing them by (a + b)/2 and √(ab).
 
@@ -1499,7 +1499,7 @@
 
 **Remember:** For 0 &lt; \|p\|, \|q\| &lt; 1, the elliptic gamma function Γ(z; p, q) is the meromorphic product ∏<sub>m,n≥0</sub> (1 − p<sup>m+1</sup>q<sup>n+1</sup>/z)/(1 − p<sup>m</sup> q<sup>n</sup> z) on z ≠ 0.
 
-*True by definition.* MSC 33E05 (Elliptic functions and integrals), 33D65. arXiv math.CV. Level 3: graduate.
+*True by definition.* MSC 33E05 (Elliptic functions and integrals), 33D65. arXiv math.CV. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For nonzero p, q with \|p\|, \|q\| &lt; 1, the elliptic gamma function Γ(z;p,q) is the product over m, n ≥ 0 of (1 − pᵐ⁺¹qⁿ⁺¹/z)/(1 − pᵐqⁿz). It is a meromorphic function of z ≠ 0.
 
@@ -1517,7 +1517,7 @@
 
 **Remember:** For a lattice Λ spanned over ℤ by two ℝ-independent complex numbers and z ∉ Λ, Weierstrass’s ℘(z; Λ) is z⁻² + ∑\_{λ∈Λ∖{0}} ((z − λ)⁻² − λ⁻²).
 
-*True by definition.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A lattice Λ is the set of integer combinations of two complex numbers that are independent over ℝ. For z outside Λ, the Weierstrass function ℘(z; Λ) is z⁻² plus the sum of (z − λ)⁻² − λ⁻² over nonzero λ in Λ.
 
@@ -1533,7 +1533,7 @@
 
 **Remember:** With M(a, b) the arithmetic–geometric mean of a, b &gt; 0—the common limit of iterating (a + b)/2 and √(ab)—K(k) = π/(2M(1, √(1 − k²))) for 0 &lt; k &lt; 1.
 
-*True by definition.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The arithmetic–geometric mean M(a,b) of positive numbers a and b is the common limit of repeatedly replacing them by (a + b)/2 and √(ab). For 0 &lt; k &lt; 1, define K(k) = π/(2M(1,√(1 − k²))). Gauss showed that K(k) is the integral of 1/√(1 − k² sin²θ) over \[0,π/2\].
 
@@ -1549,7 +1549,7 @@
 
 **Remember:** For a lattice Λ spanned over ℤ by two ℝ-independent complex numbers, Weierstrass’s sigma function σ(u) is u ∏\_{λ∈Λ∖{0}} (1 − u/λ)exp(u/λ + u²/(2λ²)).
 
-*Makes the theorem clean to state or prove.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let Λ be a lattice, the set of integer combinations of two complex numbers independent over ℝ. The Weierstrass sigma function σ(u) is u times the product over nonzero λ in Λ of (1 − u/λ)exp(u/λ + u²/(2λ²)).
 
@@ -1565,7 +1565,7 @@
 
 **Remember:** For a lattice Λ spanned over ℤ by two ℝ-independent complex numbers, the Weierstrass function is ℘(z) = 1/z² + ∑\_{λ∈Λ∖{0}} (1/(z − λ)² − 1/λ²).
 
-*Makes the theorem clean to state or prove.* MSC 33E05 (Elliptic functions and integrals), 30D30. arXiv math.CV. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 33E05 (Elliptic functions and integrals), 30D30. arXiv math.CV. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Let Λ be a lattice, the set of integer combinations of two complex numbers independent over ℝ. The Weierstrass function is ℘(z) = 1/z² + ∑(1/(z − λ)² − 1/λ²), summed over nonzero λ in Λ.
 
@@ -1581,7 +1581,7 @@
 
 **Remember:** Jacobi’s sn, cn, dn(u) scale θ₁/θ₄, θ₂/θ₄, θ₃/θ₄ at πu/(2K) with nome exp(−πK′/K) to sn′(0) = cn(0) = dn(0) = 1, where K(m) = ∫₀<sup>π/2</sup> dt/√(1 − m sin²t), K′ = K(1 − m), 0 &lt; m &lt; 1.
 
-*True by definition.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Jacobi’s elliptic functions sn, cn and dn of u are defined as constant multiples of θ₁/θ₄, θ₂/θ₄ and θ₃/θ₄, quotients of Jacobi theta series, which are entire functions. Each theta series is evaluated at πu/(2K) with nome exp(−πK′/K), and the constants make sn′(0) = 1 and cn(0) = dn(0) = 1. Here 0 &lt; m &lt; 1, K is the integral of 1/√(1 − m sin²t) from 0 to π/2, and K′ uses 1 − m.
 
@@ -1597,7 +1597,7 @@
 
 **Remember:** With Jacobi’s θ(z, τ) = ∑<sub>n∈ℤ</sub> exp(πin²τ + 2πinz) for Im τ &gt; 0, u(x, t) = θ(x, 4πit) weights exp(2πinx) by exp(−4π²n²t) on the circumference-1 circle for t &gt; 0.
 
-*True by definition.* MSC 33E05 (Elliptic functions and integrals), 35K05. arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 33E05 (Elliptic functions and integrals), 35K05. arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Jacobi theta function θ(z,τ) is the sum of exp(πin²τ + 2πinz) over all integers n, for Im τ &gt; 0. For x on the circle of circumference one and t &gt; 0, put u(x,t) = θ(x, 4πit), so the Fourier mode exp(2πinx) carries the weight exp(−4π²n²t).
 
@@ -1615,7 +1615,7 @@
 
 **Remember:** An elliptic function is meromorphic on ℂ with two ℝ-independent periods ω₁, ω₂, and a period parallelogram has vertices p, p + ω₁, p + ω₁ + ω₂, p + ω₂.
 
-*Rules out counterexamples.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CV. Level 3: graduate.
+*Rules out counterexamples.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CV. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An elliptic function is a meromorphic function on ℂ that repeats under two shifts ω₁ and ω₂ that are linearly independent over the real numbers. A period parallelogram has vertices p, p + ω₁, p + ω₁ + ω₂ and p + ω₂, for some point p.
 
@@ -1631,7 +1631,7 @@
 
 **Remember:** For a lattice Λ = ℤω₁ + ℤω₂ of ℝ-independent ω₁, ω₂ ∈ ℂ, Weierstrass’s ℘ is the even Λ-periodic meromorphic function with double poles exactly at Λ and ℘(z) − 1/z² → 0 as z → 0.
 
-*Makes the theorem clean to state or prove.* MSC 33E05 (Elliptic functions and integrals), 30F10. arXiv math.CA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 33E05 (Elliptic functions and integrals), 30F10. arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Fix a lattice Λ, the set of all integer combinations of two complex numbers independent over the reals. Its Weierstrass function ℘ is the even Λ-periodic meromorphic function with double poles exactly at Λ and with ℘(z) − 1/z² → 0 as z → 0.
 
@@ -1647,7 +1647,7 @@
 
 **Remember:** For σ &gt; 0 and w = σ + it, the reciprocal gamma function 1/Γ(z) is (1/π) ∫<sub>-∞</sub><sup>∞</sup> w<sup>1−2z</sup> exp(w²) dt using the principal logarithm of w.
 
-*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CV. Level 4: research.
+*True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CV. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Fix σ &gt; 0 and put w = σ + it for real t. Define the reciprocal gamma function 1/Γ(z) as 1/π times the integral over all real t of w¹⁻²ᶻexp(w²). The power w¹⁻²ᶻ uses the principal logarithm of w.
 
@@ -1665,7 +1665,7 @@
 
 **Remember:** For n ≥ 2 and 0 &lt; \|z\| &lt; 1, Zagier’s single-valued P<sub>n</sub>(z) is the real or imaginary part for odd or even n of ∑<sub>0≤k&lt;n</sub> B<sub>k</sub>(2 log\|z\|)<sup>k</sup> Li<sub>n−k</sub>(z)/k! with B₁ = −1/2, extended off 0, 1.
 
-*True by definition. Confidence: medium.* MSC 33B30 (Higher logarithm functions), 11G55. arXiv math.CA, math.NT. Level 4: research.
+*True by definition. Confidence: medium.* MSC 33B30 (Higher logarithm functions), 11G55. arXiv math.CA, math.NT. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For 0 &lt; \|z\| &lt; 1, form the sum of Bₖ(2 log\|z\|)ᵏLiₙ₋ₖ(z)/k! over 0 ≤ k &lt; n, with Bernoulli numbers Bₖ and B₁ = −1/2. For n ≥ 2, Zagier’s single-valued polylogarithm Pₙ(z) is the real part of this sum for odd n and the imaginary part for even n. It extends to a single-valued real-analytic function away from 0 and 1, with continuous limits there.
 
@@ -1686,7 +1686,7 @@
 
 **Remember:** For n &gt; 1, z ≠ 0, 1, and H = log\|z\|², the clean single-valued polylogarithm is 2(−1)<sup>n</sup>(P<sub>n</sub>(z) + ∑<sub>1≤k&lt;(n−1)/2</sub> (n − 2k − 1)H<sup>2k</sup> P<sub>n−2k</sub>(z)/(n(2k + 1)!)), using Zagier’s P<sub>j</sub>.
 
-*True by definition.* MSC 33B30 (Higher logarithm functions), 11G55. arXiv math.NT, math.CA. Level 4: research.
+*True by definition.* MSC 33B30 (Higher logarithm functions), 11G55. arXiv math.NT, math.CA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Zagier’s single-valued polylogarithm Pⱼ(z) is the real part of Liⱼ(z) for odd j, or the imaginary part for even j, plus terms with a factor log\|z\|. For integer n &gt; 1 and z ≠ 0, 1, the clean single-valued polylogarithm of z is 2(−1)ⁿ times the sum of Pₙ(z) and correction terms. The correction terms are (n − 2k − 1)H²ᵏPₙ₋₂ₖ(z)/(n(2k + 1)!) for integers 1 ≤ k &lt; (n − 1)/2, with H = log\|z\|².
 
@@ -1704,7 +1704,7 @@
 
 **Remember:** With Bloch–Wigner’s D(z) = Im Li₂(z) + arg(1 − z) log\|z\| extended continuously to the Riemann sphere, V(a, b, c, d) applies D to the cross ratio (a − c)(b − d)/((a − d)(b − c)).
 
-*Makes the theorem clean to state or prove.* MSC 33B30 (Higher logarithm functions), 39B32. arXiv math.CA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 33B30 (Higher logarithm functions), 39B32. arXiv math.CA. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Bloch–Wigner dilogarithm is D(z) = Im Li₂(z) + arg(1 − z) log\|z\|, extended continuously to the Riemann sphere. For four distinct points a, b, c, d of the Riemann sphere, V(a,b,c,d) is D of their cross ratio (a − c)(b − d)/((a − d)(b − c)). When one point is ∞, the cross ratio is a limit.
 
@@ -1723,7 +1723,7 @@
 
 **Remember:** On the unit circle, the Bloch–Wigner dilogarithm D(exp(iθ)) is ∫₀<sup>θ</sup> −log\|1 − exp(it)\| dt.
 
-*True by definition.* MSC 33B30 (Higher logarithm functions), 11R06. arXiv math.NT, math.CA. Level 4: research.
+*True by definition.* MSC 33B30 (Higher logarithm functions), 11R06. arXiv math.NT, math.CA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a point exp(iθ) of the unit circle, the Bloch–Wigner dilogarithm D(exp(iθ)) is the integral of −log\|1 − exp(it)\| from 0 to θ.
 
@@ -1742,7 +1742,7 @@
 
 **Remember:** For nonzero rational functions ℂ(X)× on a smooth complex curve X, Λ²ℂ(X)× is generated by slot-multiplicative u ∧ v with u ∧ u = 0, and f ≠ 0, 1 has symbol (1 − f) ∧ f.
 
-*True by definition. Confidence: medium.* MSC 33B30 (Higher logarithm functions), 39B32, 11G55. arXiv math.CA, math.NT. Level 4: research.
+*True by definition. Confidence: medium.* MSC 33B30 (Higher logarithm functions), 39B32, 11G55. arXiv math.CA, math.NT. Level 4: research. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let ℂ(X)× be the group of nonzero rational functions on a smooth complex curve X. Its exterior square Λ²ℂ(X)× is generated by symbols u ∧ v that are multiplicative in each slot and alternating, so u ∧ u = 0. The symbol of a rational function f other than 0 and 1 is (1 − f) ∧ f.
 
@@ -1760,7 +1760,7 @@
 
 **Remember:** On ℂ∖{0,1}’s cover (z, p, q) with p, q ∈ ℤ continuously gluing log z + pπi and qπi − log(1 − z), extended Rogers R = Li₂(z) + log(z)log(1 − z)/2 + πi(p log(1 − z) + q log z)/2 − π²/6.
 
-*True by definition.* MSC 33B30 (Higher logarithm functions), 11G55, 57K31. arXiv math.CA, math.GT. Level 4: research.
+*True by definition.* MSC 33B30 (Higher logarithm functions), 11G55, 57K31. arXiv math.CA, math.GT. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The logarithm cover of ℂ∖{0,1} consists of triples (z, p, q) with integers p and q. It is glued so that log z + pπi and −log(1 − z) + qπi are continuous, where log and Li₂ below are principal branches. The extended Rogers dilogarithm is R(z,p,q) = Li₂(z) + log(z)log(1 − z)/2 + πi(p log(1 − z) + q log z)/2 − π²/6.
 
@@ -1778,7 +1778,7 @@
 
 **Remember:** With Rogers’s L(u) = Li₂(u) + log(u)log(1 − u)/2 on (0, 1) and u = y/(1 + y), a cluster step is negative if its min-tropical monomial has nonpositive exponents, not all zero.
 
-*Makes the theorem clean to state or prove.* MSC 33B30 (Higher logarithm functions), 13F60. arXiv math.CA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 33B30 (Higher logarithm functions), 13F60. arXiv math.CA. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Rogers dilogarithm is L(u) = Li₂(u) + log(u)log(1 − u)/2 for 0 &lt; u &lt; 1. Along a sequence of cluster mutations, each step gives u = y/(1 + y), where y is the mutated coefficient at positive initial values. A step is negative when its tropical monomial, computed with minimum in place of addition, has nonpositive exponents, not all zero.
 
@@ -1798,7 +1798,7 @@
 
 **Remember:** For Rogers’s L(t) = Li₂(t) + log(t)log(1 − t)/2 on (0, 1) with L(0) = 0, the five-term step sends (x, y) to (x(1 − y)/(1 − xy), y(1 − x)/(1 − xy)).
 
-*True by definition.* MSC 33B30 (Higher logarithm functions), 39B32. arXiv math.CA, math.NT. Level 4: research.
+*True by definition.* MSC 33B30 (Higher logarithm functions), 39B32. arXiv math.CA, math.NT. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Rogers dilogarithm is L(t) = Li₂(t) + log(t)log(1 − t)/2 for 0 &lt; t &lt; 1, with L(0) = 0. The five-term step sends a pair (x,y) to (x′,y′), where x′ = x(1 − y)/(1 − xy) and y′ = y(1 − x)/(1 − xy).
 
@@ -1818,7 +1818,7 @@
 
 **Remember:** For A = log\|z\| and B = log\|1 − z\| with Li<sub>n</sub> = ∑ z<sup>k</sup>/k<sup>n</sup>, Zagier’s single-valued trilogarithm P₃(z) = Re Li₃(z) − A Re Li₂(z) − A²B/3 extends real-analytically across \[1, ∞).
 
-*True by definition. Confidence: medium.* MSC 33B30 (Higher logarithm functions), 11G55. arXiv math.CA, math.NT. Level 4: research.
+*True by definition. Confidence: medium.* MSC 33B30 (Higher logarithm functions), 11G55. arXiv math.CA, math.NT. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Let A = log\|z\| and B = log\|1 − z\|. Zagier’s single-valued trilogarithm is P₃(z) = Re Li₃(z) − A Re Li₂(z) − A²B/3, extended real-analytically across the cut \[1,∞). Here Liₙ is the polylogarithm Σzᵏ/kⁿ, continued analytically.
 
@@ -1836,7 +1836,7 @@
 
 **Remember:** Normalized finite free multiplicative convolution of degree ≤ n polynomials with constant term 1 divides the product of their x<sup>k</sup> coefficients by (−1)<sup>k</sup> binom(n, k).
 
-*True by definition.* MSC 33C20 (Generalized hypergeometric series, \_pF<sub>q</sub>). arXiv math.CA. Level 4: research.
+*True by definition.* MSC 33C20 (Generalized hypergeometric series, \_pF<sub>q</sub>). arXiv math.CA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Take two polynomials of degree at most n with constant term one. Their finite free multiplicative convolution, normalized to constant term one, has xᵏ coefficient equal to the product of their xᵏ coefficients divided by Bₖ = (−1)ᵏ binom(n,k). A hypergeometric polynomial with upper parameter −n has xᵏ coefficient (−n)ₖ/k! times a ratio of rising factorials (a)ₖ of its other upper and lower parameters (our own).
 
@@ -1854,7 +1854,7 @@
 
 **Remember:** A Uvarov change replaces a matrix measure μ on ℝ by ν with dν(x)R(x) = L(x)dμ(x) for polynomial matrices L, R; its Cauchy transform integrates entries against 1/(z − x).
 
-*True by definition.* MSC 33C47 (Other special orthogonal polynomials and functions), 42C05. arXiv math.CA. Level 4: research.
+*True by definition.* MSC 33C47 (Other special orthogonal polynomials and functions), 42C05. arXiv math.CA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Uvarov change replaces a matrix measure μ on the real line by a matrix measure ν with dν(x)R(x) = L(x)dμ(x), for polynomial matrices L and R. The Cauchy transform of a matrix measure at z integrates each entry against 1/(z − x).
 
@@ -1872,7 +1872,7 @@
 
 **Remember:** For finite-moment measures μ₁, …, μᵣ, n = (n₁, …, nᵣ) summing to N is normal when a unique monic degree-N polynomial is orthogonal to polynomials of degree &lt; nⱼ in each μⱼ.
 
-*Makes the theorem clean to state or prove.* MSC 33C47 (Other special orthogonal polynomials and functions), 42C05. arXiv math.CA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 33C47 (Other special orthogonal polynomials and functions), 42C05. arXiv math.CA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let μ₁,…,μᵣ be measures with finite moments, and let n = (n₁,…,nᵣ) be a list of counts with sum N. The list n is normal when exactly one monic polynomial of degree N is orthogonal to 1, x, …, x<sup>(nⱼ−1)</sup> in each μⱼ. Equivalently, no nonzero polynomial of degree below N meets these N conditions (our own).
 
@@ -1890,7 +1890,7 @@
 
 **Remember:** For positive finite-moment μ₁, …, μᵣ infinitely supported in disjoint closed ℝ-intervals, the Angelesco polynomial is monic of degree ∑ nⱼ and μⱼ-orthogonal to polynomials of degree &lt; nⱼ.
 
-*Rules out counterexamples.* MSC 33C47 (Other special orthogonal polynomials and functions). arXiv math.CA. Level 4: research.
+*Rules out counterexamples.* MSC 33C47 (Other special orthogonal polynomials and functions). arXiv math.CA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Take positive measures μ₁,…,μᵣ with all moments finite and infinite supports in disjoint closed real intervals. Their Angelesco polynomial P is monic of degree n₁ + ⋯ + nᵣ and, for each j, orthogonal in μⱼ to every polynomial of degree below nⱼ.
 
@@ -1908,7 +1908,7 @@
 
 **Remember:** For finite-moment measures μ₁, …, μᵣ, n = (n₁, …, nᵣ) summing to N is normal when exactly one monic degree-N polynomial is orthogonal to polynomials of degree &lt; nⱼ in each μⱼ.
 
-*Makes the theorem clean to state or prove.* MSC 33C47 (Other special orthogonal polynomials and functions), 42C05. arXiv math.CA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 33C47 (Other special orthogonal polynomials and functions), 42C05. arXiv math.CA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let μ₁,…,μᵣ be measures with finite moments, and let n = (n₁,…,nᵣ) be a list of counts with sum N. The list n is normal when exactly one monic polynomial P of degree N is orthogonal to 1, x, …, x<sup>(nⱼ−1)</sup> in each μⱼ. Equivalently, no nonzero polynomial of degree below N meets these conditions (our own).
 
@@ -1926,7 +1926,7 @@
 
 **Remember:** The first Macdonald operator sums xᵢ ↦ qxᵢ weighted by ∏<sub>j≠i</sub>(txᵢ − xⱼ)/(xᵢ − xⱼ); for generic q, t, P\_λ is its symmetric E\_λ-eigenpolynomial with m\_λ coefficient 1.
 
-*True by definition.* MSC 33D52 (Basic orthogonal polynomials and functions associated with root systems (Macdonald polynomials, etc.)). arXiv math.CA. Level 4: research.
+*True by definition.* MSC 33D52 (Basic orthogonal polynomials and functions associated with root systems (Macdonald polynomials, etc.)). arXiv math.CA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The first Macdonald operator in N variables sums the q-shifts xᵢ ↦ qxᵢ, each weighted by the product of (txᵢ − xⱼ)/(xᵢ − xⱼ) over j ≠ i. For a partition λ with at most N parts, put E\_λ = ∑ᵢ q<sup>(λᵢ)</sup>t<sup>(N−i)</sup>, with λ padded by zeros. For generic q and t, the Macdonald polynomial P\_λ is the symmetric eigenpolynomial with eigenvalue E\_λ in which the monomial symmetric polynomial m\_λ has coefficient one.
 
@@ -1942,7 +1942,7 @@
 
 **Remember:** With θ(x; p) = ∏<sub>j≥0</sub> (1 − xp<sup>j</sup>)(1 − p<sup>j+1</sup>/x) for 0 &lt; \|p\| &lt; 1, a theta ratio of equally many θ(ax; p) over θ(bx; p) with a, b ≠ 0 is balanced when ∏ a = ∏ b.
 
-*Rules out counterexamples.* MSC 33E05 (Elliptic functions and integrals), 33D15. arXiv math.CA. Level 4: research.
+*Rules out counterexamples.* MSC 33E05 (Elliptic functions and integrals), 33D15. arXiv math.CA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For 0 &lt; \|p\| &lt; 1, the theta function θ(x;p) is the product of (1 − xpʲ)(1 − pʲ⁺¹/x) over j ≥ 0. A theta ratio has equally many factors θ(ax;p) above and θ(bx;p) below, with all a and b nonzero. The ratio is balanced when the product of the a’s equals the product of the b’s.
 
@@ -1960,7 +1960,7 @@
 
 **Remember:** For q = exp(2πiτ) with Im τ &gt; 0, a quasi-periodic meromorphic f satisfies f(z + π) = f(z) and f(z + πτ) = exp(−2iy)f(z) with exp(2iy) ≠ qⁿ for all n ∈ ℤ.
 
-*Rules out counterexamples.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CV. Level 4: research.
+*Rules out counterexamples.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CV. Level 4: research. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** Fix τ with Im τ &gt; 0 and put q = exp(2πiτ). A meromorphic function f is quasi-periodic with multiplier exp(−2iy) if f(z + π) = f(z) and f(z + πτ) = exp(−2iy)f(z). We assume that exp(2iy) ≠ qⁿ for every integer n.
 
@@ -1978,7 +1978,7 @@
 
 **Remember:** For s with ks ≠ 0 for k ≥ 1, an orbital residue sums (z − a)⁻ᵏ coefficients over one orbit, and summable means g(z + s) − g(z) for elliptic g.
 
-*Makes the theorem clean to state or prove. Confidence: low.* MSC 33E05 (Elliptic functions and integrals), 39A10, 14K20. arXiv math.NT, math.CV. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: low.* MSC 33E05 (Elliptic functions and integrals), 39A10, 14K20. arXiv math.NT, math.CV. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Fix a shift s on a complex torus with ks ≠ 0 for every positive integer k, so each orbit of shifts is infinite. An orbital residue of an elliptic function is the sum of its coefficients of (z − a)⁻ᵏ over the poles a in one orbit, for one k ≥ 1. An elliptic function is summable if it equals g(z + s) − g(z) for an elliptic function g.
 

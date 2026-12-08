@@ -2,7 +2,7 @@
 
 **Remember:** A series Σaₙ converges absolutely when the series of absolute values Σ\|aₙ\| converges.
 
-*Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A series Σaₙ converges absolutely when the series of absolute values Σ\|aₙ\| converges, so the far-out terms have small total size, however they are arranged.
 
@@ -21,7 +21,7 @@
 
 **Remember:** A series Σaₙ converges absolutely if the absolute values \|aₙ\| have a finite sum, keeping tails small without cancellation.
 
-*Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A series converges absolutely if the absolute values of its terms have a finite sum, so its far-out terms are small in total even without cancellation.
 
@@ -37,7 +37,7 @@
 
 **Remember:** A sequence stays away from zero eventually when \|xₙ\| ≥ c holds from some index onward for one fixed constant c &gt; 0.
 
-*Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A sequence stays away from zero eventually if, from some index on, all its terms satisfy \|xₙ\| ≥ c for one fixed c &gt; 0, so every late product \|xₙxₘ\| is at least c².
 
@@ -53,7 +53,7 @@
 
 **Remember:** For nonincreasing nonnegative aₙ with n ≥ 1, the condensed series sums 2ᵏaₘ for m = 2ᵏ over k ≥ 0, replacing each doubling block by length times first term.
 
-*Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let aₙ, n ≥ 1, be nonincreasing and nonnegative. The condensed series is Σ 2ᵏa<sub>2ᵏ</sub>, summed over k ≥ 0. Its kth term replaces the block of indices from 2ᵏ to 2ᵏ⁺¹ − 1 by the block length times the first, largest term.
 
@@ -69,7 +69,7 @@
 
 **Remember:** Grouping a series sums consecutive finite nonempty blocks of terms in order, so its partial sums are the original partial sums at the block ends.
 
-*Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Grouping a series cuts its terms, in order, into consecutive finite nonempty blocks and adds each block's total as one term. The partial sums of the grouped series are the original partial sums at the block ends, a subsequence of them.
 
@@ -85,7 +85,7 @@
 
 **Remember:** A real sequence converges to L if, for every ε &gt; 0, only finitely many indices have terms at distance ≥ ε from L.
 
-*True by definition.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A real sequence converges to L if, for every ε &gt; 0, only finitely many indices have terms at distance at least ε from L.
 
@@ -101,7 +101,7 @@
 
 **Remember:** The sum of a series of nonnegative terms is the least upper bound of its sums over all finite index sets, or +∞ if unbounded.
 
-*True by definition.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The sum of a series of nonnegative terms is the least upper bound of its sums over all finite sets of indices, or +∞ if these sums are unbounded.
 
@@ -117,7 +117,7 @@
 
 **Remember:** A series over ℤ converges when its negative and nonnegative parts, each summed from zero outward, converge separately, and its sum is their sum.
 
-*Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A series over ℤ converges if its negative part and its nonnegative part, each summed from zero outward, converge separately. Its sum is the sum of the two limits.
 
@@ -133,7 +133,7 @@
 
 **Remember:** A sequence is Cauchy when, for every ε &gt; 0, any two terms sufficiently far out differ by less than ε.
 
-*Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A sequence is Cauchy if for each positive ε, any two terms sufficiently far out differ by less than ε. This tests all late pairs, not just adjacent terms.
 
@@ -149,7 +149,7 @@
 
 **Remember:** A series satisfies the Cauchy condition when, for every ε &gt; 0, every consecutive block far enough out has sum of size below ε.
 
-*Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A series satisfies the Cauchy condition if, for every ε &gt; 0, every block of consecutive terms far enough out has a sum of size below ε.
 
@@ -165,7 +165,7 @@
 
 **Remember:** The root test evaluates the upper limit of ⁿ√\|aₙ\|, the limit of its tail suprema, which remains defined even at zero terms.
 
-*Makes the theorem clean to state or prove.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The root test looks at the upper limit of ⁿ√\|aₙ\|, the limit of the suprema of its tails. These roots are defined even at zero terms, where the ratios of the ratio test are not.
 
@@ -181,7 +181,7 @@
 
 **Remember:** The upper limit of a bounded real sequence is the greatest lower bound of the suprema of its tails from each index onward.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 40A05 (Convergence and divergence of series and sequences), 26A03. arXiv math.CA. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 40A05 (Convergence and divergence of series and sequences), 26A03. arXiv math.CA. Level 1: early undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The upper limit of a bounded real sequence is the greatest lower bound of its tail suprema, the least upper bounds of the terms from each index onward.
 
@@ -197,7 +197,7 @@
 
 **Remember:** Two positive sequences have the same order of growth when c ≤ aₙ/bₙ ≤ C holds from some index onward for fixed constants 0 &lt; c ≤ C.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Two positive sequences have the same order of growth if, from some index on, c ≤ aₙ/bₙ ≤ C for fixed constants 0 &lt; c ≤ C. Then each sequence is at most a constant times the other.
 
@@ -213,7 +213,7 @@
 
 **Remember:** A series is determined by its partial sums starting from 0, with each term as a consecutive difference and the sum as their limit.
 
-*True by definition.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** View a series as its sequence of partial sums, starting from the empty sum 0. Its terms are the differences of consecutive partial sums, and its sum is their limit.
 
@@ -229,7 +229,7 @@
 
 **Remember:** Locally integrable f on ℝ has a convergent improper integral when integrals over \[−R, 0\] and \[0, R\] each have a finite limit as R → ∞, summed for its value.
 
-*Rules out counterexamples.* MSC 40A10 (Convergence and divergence of integrals). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 40A10 (Convergence and divergence of integrals). arXiv math.CA. Level 1: early undergraduate. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A locally integrable f on ℝ has a convergent improper integral if the integrals over \[−R, 0\] and over \[0, R\] each have a finite limit as R → ∞, separately. Its value is the sum of the two limits.
 
@@ -245,7 +245,7 @@
 
 **Remember:** The Cauchy principal value over \[−a, a\] around a singularity at 0 is the limit as ε → 0 of the integral over the symmetric set ε &lt; \|x\| ≤ a.
 
-*True by definition.* MSC 40A10 (Convergence and divergence of integrals). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 40A10 (Convergence and divergence of integrals). arXiv math.CA. Level 1: early undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Cauchy principal value of an integral over \[−a, a\] with a singularity at zero is the limit, as ε → 0, of the integral over the set where ε &lt; \|x\| ≤ a. This set is symmetric under x ↦ −x (our own).
 
@@ -261,7 +261,7 @@
 
 **Remember:** A product with finitely many zero factors converges when omitting them leaves partial products with a finite nonzero limit, and has value 0 if any factor is 0.
 
-*Rules out counterexamples.* MSC 40A20 (Convergence and divergence of infinite products). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 40A20 (Convergence and divergence of infinite products). arXiv math.CA. Level 1: early undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** A product with finitely many zero factors converges if, after leaving out the zero factors, the partial products have a finite nonzero limit. Its value is that limit, or zero if some factor is zero.
 
@@ -279,7 +279,7 @@
 
 **Remember:** A real function is bounded when a single finite number bounds its absolute value at every input.
 
-*Rules out counterexamples.* MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A real function is bounded if one finite number bounds its absolute value at every input.
 
@@ -297,7 +297,7 @@
 
 **Remember:** A series converges locally uniformly on an open interval when it converges uniformly on every closed bounded subinterval, each with its own cutoff.
 
-*Makes the theorem clean to state or prove.* MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove.* MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A series converges locally uniformly on an open interval if it converges uniformly on every closed bounded subinterval, each with its own cutoff index (our own).
 
@@ -315,7 +315,7 @@
 
 **Remember:** A map between metric spaces is uniformly continuous when each ε &gt; 0 has one δ &gt; 0 sending every pair closer than δ to outputs closer than ε.
 
-*Rules out counterexamples.* MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A map between metric spaces is uniformly continuous if for each ε &gt; 0 one δ &gt; 0 works everywhere: any two inputs less than δ apart have outputs less than ε apart.
 
@@ -331,7 +331,7 @@
 
 **Remember:** A sequence fₙ converges uniformly to f when each ε &gt; 0 has one cutoff N giving \|fₙ(y) − f(y)\| &lt; ε for all n ≥ N at every point y.
 
-*Rules out counterexamples.* MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A sequence fₙ converges uniformly to f if each tolerance ε &gt; 0 has one cutoff index N such that, for all n ≥ N, \|fₙ(y) − f(y)\| &lt; ε at every point y.
 
@@ -349,7 +349,7 @@
 
 **Remember:** A sequence fₙ on X converges uniformly to f when each ε &gt; 0 has one index N giving \|fₙ(x) − f(x)\| &lt; ε for all n ≥ N and x ∈ X.
 
-*Rules out counterexamples.* MSC 40A30 (Convergence and divergence of series and sequences of functions), 26A15. arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 40A30 (Convergence and divergence of series and sequences of functions), 26A15. arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A sequence of real functions on X converges uniformly to f if each ε &gt; 0 has one index N that works at every point: \|fₙ(x) − f(x)\| &lt; ε for all n ≥ N and all x ∈ X.
 
@@ -367,7 +367,7 @@
 
 **Remember:** A sequence fₙ converges uniformly to f on X when each ε &gt; 0 has one index N with \|fₙ(x) − f(x)\| &lt; ε for all n ≥ N and all x ∈ X.
 
-*Rules out counterexamples.* MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A sequence fₙ converges uniformly to f on X if each ε &gt; 0 has one index N with \|fₙ(x) − f(x)\| &lt; ε for all n ≥ N and all x ∈ X. So one fₙ approximates f equally well at every pair of points.
 
@@ -383,7 +383,7 @@
 
 **Remember:** The Cesàro sum of a series is the limit as n → ∞ of the average of its first n partial sums.
 
-*Makes the theorem clean to state or prove.* MSC 40G05 (Cesàro, Euler, Nörlund and Hausdorff methods). arXiv math.CA. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove.* MSC 40G05 (Cesàro, Euler, Nörlund and Hausdorff methods). arXiv math.CA. Level 1: early undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The Cesàro sum of a series is the limit of the averages of its first n partial sums.
 
@@ -399,7 +399,7 @@
 
 **Remember:** The Cauchy product of Σaₙ and Σbₙ from index 0 has nth term a₀bₙ + a₁bₙ₋₁ + ⋯ + aₙb₀, while Σaₙ converges absolutely when Σ\|aₙ\| is finite.
 
-*Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences), 40B05. arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences), 40B05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The Cauchy product of Σaₙ and Σbₙ, indexed from zero, is the series with nth term a₀bₙ + a₁bₙ₋₁ + ⋯ + aₙb₀. A series Σaₙ converges absolutely if ∑\|aₙ\| is finite, so its terms have a small total size far out.
 
@@ -415,7 +415,7 @@
 
 **Remember:** The upper limit of a bounded real sequence is the limit of its tail suprema taken over all terms from index n onward.
 
-*True by definition.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The upper limit of a bounded real sequence is the limit of its tail suprema, where the tail from n holds all terms with index at least n.
 
@@ -431,7 +431,7 @@
 
 **Remember:** Two bounded real sequences are equivalent when their difference tends to 0, and a sequence converges to L iff it is equivalent to constant L.
 
-*True by definition. Confidence: medium.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Two bounded real sequences are equivalent if their termwise difference tends to zero. A sequence converges to L exactly when it is equivalent to the constant sequence L (our own).
 
@@ -447,7 +447,7 @@
 
 **Remember:** For real sequences aₙ and bₙ with bₙ strictly increasing to ∞, the local slope at n is the increment ratio (aₙ₊₁ − aₙ)/(bₙ₊₁ − bₙ).
 
-*Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For real sequences aₙ and bₙ, with bₙ strictly increasing to infinity, the local slope at n is (aₙ₊₁ − aₙ)/(bₙ₊₁ − bₙ).
 
@@ -463,7 +463,7 @@
 
 **Remember:** Weights wₙ turn ∑aₙ into ∑wₙaₙ and have finite total variation when their step sizes \|wₙ₊₁ − wₙ\| have a finite sum.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Weights wₙ turn a series Σaₙ into the weighted series Σwₙaₙ. The weights have finite total variation if the sizes of their steps \|wₙ₊₁ − wₙ\| have a finite sum.
 
@@ -481,7 +481,7 @@
 
 **Remember:** For ratios rₙ = \|aₙ₊₁\|/\|aₙ\|, the upper limit is infₙ sup<sub>k≥n</sub> rₖ and the lower limit is supₙ inf<sub>k≥n</sub> rₖ, both possibly ∞.
 
-*Makes the theorem clean to state or prove.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For ratios rₙ = \|aₙ₊₁\|/\|aₙ\|, the upper limit is the infimum of the tail suprema sup<sub>k≥n</sub> r<sub>k</sub>, and the lower limit is the supremum of the tail infima. Both may be infinite.
 
@@ -497,7 +497,7 @@
 
 **Remember:** A cluster point of a sequence lies in the closure of every tail, so every open interval around it catches arbitrarily late terms.
 
-*True by definition.* MSC 40A05 (Convergence and divergence of series and sequences), 26A03. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 40A05 (Convergence and divergence of series and sequences), 26A03. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A cluster point of a sequence is a point in the closure of every tail, so every open interval around it contains terms with arbitrarily late indices.
 
@@ -515,7 +515,7 @@
 
 **Remember:** The improper integral of f on \[a, ∞) converges absolutely when ∫<sub>a</sub><sup>R</sup> \|f\| tends to a finite limit as R → ∞, shrinking \[R, ∞) tails.
 
-*Rules out counterexamples. Confidence: medium.* MSC 40A10 (Convergence and divergence of integrals), 26A42. arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples. Confidence: medium.* MSC 40A10 (Convergence and divergence of integrals), 26A42. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The improper integral of f on \[a, ∞) converges absolutely if the integrals of \|f\| from a to R have a finite limit. Then the integral of \|f\| over \[R, ∞) is small for every large R.
 
@@ -531,7 +531,7 @@
 
 **Remember:** The Cauchy form of improper convergence requires the integral over \[u, v\] to stay small for all v &gt; u at once as u grows.
 
-*True by definition.* MSC 40A10 (Convergence and divergence of integrals), 26A42. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 40A10 (Convergence and divergence of integrals), 26A42. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** In the Cauchy form of improper convergence, the integral over \[u, v\] must become small, for all v &gt; u at once, as u grows.
 
@@ -547,7 +547,7 @@
 
 **Remember:** For f ≥ 0 Riemann integrable on every closed bounded subinterval of open I, its improper integral is the supremum of those integrals, allowing +∞.
 
-*True by definition. Confidence: medium.* MSC 40A10 (Convergence and divergence of integrals), 26A42. arXiv math.CA. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 40A10 (Convergence and divergence of integrals), 26A42. arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Let f≥0 be Riemann integrable on every closed bounded subinterval of an open interval I. Its improper integral over I is the supremum of its integrals over all such subintervals, allowing +∞.
 
@@ -563,7 +563,7 @@
 
 **Remember:** A function sequence has uniformly small integral tails if each ε &gt; 0 has one cutoff U keeping every integral over \[u, v\] for U ≤ u &lt; v below ε in size.
 
-*Rules out counterexamples. Confidence: medium.* MSC 40A10 (Convergence and divergence of integrals), 26A42. arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples. Confidence: medium.* MSC 40A10 (Convergence and divergence of integrals), 26A42. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A sequence of functions has uniformly small integral tails if each ε &gt; 0 has one cutoff U that works for every function: each integral over \[u, v\] with U ≤ u &lt; v has size below ε.
 
@@ -579,7 +579,7 @@
 
 **Remember:** A simple continued fraction uses a₀ ∈ ℤ and positive integers a₁, a₂, …; its kth convergent pₖ/qₖ truncates at aₖ, with pₖ, qₖ the first column of ∏<sub>j=0</sub><sup>k</sup> \[aⱼ, 1; 1, 0\].
 
-*Makes the theorem clean to state or prove.* MSC 40A15 (Convergence and divergence of continued fractions). arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 40A15 (Convergence and divergence of continued fractions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** A simple continued fraction has an integer digit a₀ and positive integer digits a₁, a₂, …. Its kth convergent pₖ/qₖ is the value of the finite truncation a₀ + 1/(a₁ + 1/(⋯ + 1/aₖ)). The numbers pₖ and qₖ form the first column of the product of the matrices with rows (aⱼ, 1) and (1, 0), for j = 0 to k.
 
@@ -595,7 +595,7 @@
 
 **Remember:** A real product of factors 1 + tₙ converges absolutely when ∑\|tₙ\| &lt; ∞, so the logarithms of its late factors also have a finite sum.
 
-*Rules out counterexamples.* MSC 40A20 (Convergence and divergence of infinite products). arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 40A20 (Convergence and divergence of infinite products). arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A real product of factors 1 + tₙ converges absolutely when ∑\|tₙ\| is finite, so the logarithms of its late factors have a finite sum.
 
@@ -611,7 +611,7 @@
 
 **Remember:** For continuous complex functions fₙ on a compact metric space, ∏(1 + fₙ) has uniformly summable increments when ∑\|fₙ\| converges uniformly.
 
-*Rules out counterexamples.* MSC 40A20 (Convergence and divergence of infinite products), 40A30. arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 40A20 (Convergence and divergence of infinite products), 40A30. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A product of factors 1 + fₙ has uniformly summable increments if ∑\|fₙ\| converges uniformly. Here the fₙ are continuous complex functions on a compact metric space, and one cutoff makes the tail of magnitudes small at every point.
 
@@ -627,7 +627,7 @@
 
 **Remember:** Aitken's step fits three successive values y₀, y₁, y₂ to L + Arʲ with 0 &lt; \|r\| &lt; 1 and returns the constant L when unique.
 
-*True by definition.* MSC 40A25 (Approximation to limiting values (summation of series, etc.)). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 40A25 (Approximation to limiting values (summation of series, etc.)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Aitken's step treats three successive values y₀, y₁, y₂ as a limit plus a geometric error, yⱼ = L + Arʲ for j = 0, 1, 2 with 0 &lt; \|r\| &lt; 1. When this fit has a unique constant L, the step returns L.
 
@@ -643,7 +643,7 @@
 
 **Remember:** A linear summation method S is a linear functional on a sequence space, and it is stable when tails stay in its domain with S(a) = a₀ + S(tail).
 
-*True by definition.* MSC 40A25 (Approximation to limiting values (summation of series, etc.)), 40D05. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 40A25 (Approximation to limiting values (summation of series, etc.)), 40D05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A summation method S is linear if it is a linear functional on a vector space of term sequences. It is stable if its domain contains each tail and S(a) = a₀ + S(tail of a) for every sequence a in it.
 
@@ -659,7 +659,7 @@
 
 **Remember:** A linear summation method S is a linear functional on a sequence space, and stability puts (c, a₀, a₁, …) in its domain with value c + S(a).
 
-*True by definition.* MSC 40A25 (Approximation to limiting values (summation of series, etc.)), 40D05. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 40A25 (Approximation to limiting values (summation of series, etc.)), 40D05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A linear summation method is a linear functional S on a vector space of term sequences. Stability requires (c,a₀,a₁,…) to belong to the domain with value c+S(a) for every domain sequence a and scalar c.
 
@@ -677,7 +677,7 @@
 
 **Remember:** Real functions fₙ on D converge uniformly to f when each ε &gt; 0 has one N giving \|fₙ(t) − f(t)\| &lt; ε for all n ≥ N and every t ∈ D.
 
-*Rules out counterexamples.* MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Real functions fₙ on D converge uniformly to f if each ε &gt; 0 has one N with \|fₙ(t) − f(t)\| &lt; ε for all n ≥ N and all t ∈ D. Such a bound, true at every t, survives taking limits as t tends to a point.
 
@@ -695,7 +695,7 @@
 
 **Remember:** Weights wₙ(x) on X have uniformly bounded variation when one finite constant bounds ∑ₙ \|wₙ₊₁(x) − wₙ(x)\| across all x ∈ X.
 
-*Makes the theorem clean to state or prove.* MSC 40A30 (Convergence and divergence of series and sequences of functions), 30B10. arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 40A30 (Convergence and divergence of series and sequences of functions), 30B10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Weights wₙ(x) on X have uniformly bounded variation if one finite constant bounds the total variation ∑ₙ \|wₙ₊₁(x) − wₙ(x)\| for every x ∈ X.
 
@@ -711,7 +711,7 @@
 
 **Remember:** Convergence is locally uniform if it is uniform near every point, and compact if it is uniform on every compact subset.
 
-*Makes the theorem clean to state or prove.* MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Local uniform convergence means that every point has a neighborhood where convergence is uniform. Compact convergence means uniform convergence on each compact subset, which on the real line means a closed and bounded subset.
 
@@ -727,7 +727,7 @@
 
 **Remember:** A space is compact when every open cover has a finite subcover, so one set in any covering chain of nested open sets already covers it.
 
-*Rules out counterexamples.* MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A space is compact if every cover by open sets has a finite subcover. For a growing chain of open sets that covers the space, one set of the chain then covers everything.
 
@@ -745,7 +745,7 @@
 
 **Remember:** Real functions on metric space X are uniformly equicontinuous if each ε &gt; 0 has one δ &gt; 0 giving \|h(x) − h(y)\| &lt; ε for all h when d(x, y) &lt; δ.
 
-*Rules out counterexamples.* MSC 40A30 (Convergence and divergence of series and sequences of functions), 54C35. arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 40A30 (Convergence and divergence of series and sequences of functions), 54C35. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A family of real functions on a metric space X is uniformly equicontinuous if each ε &gt; 0 has one δ &gt; 0 that works for every member h: \|h(x) − h(y)\| &lt; ε whenever d(x, y) &lt; δ.
 
@@ -763,7 +763,7 @@
 
 **Remember:** Riemann–Stieltjes sums weight subintervals by increments of nondecreasing α, and a bounded function is integrable when sup lower sums = inf upper sums.
 
-*Makes the theorem clean to state or prove.* MSC 40A30 (Convergence and divergence of series and sequences of functions), 26A42. arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 40A30 (Convergence and divergence of series and sequences of functions), 26A42. arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A Riemann–Stieltjes sum weights the integrand on each subinterval by the increase of a nondecreasing α across it, so the weights are nonnegative and add to α(b) − α(a). A bounded function is integrable when the supremum of its lower sums, using infima, equals the infimum of its upper sums, using suprema.
 
@@ -781,7 +781,7 @@
 
 **Remember:** A bounded function's supremum norm is its magnitude's least upper bound on the domain, and a series converges normally when these norms have finite sum.
 
-*Rules out counterexamples.* MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The supremum norm of a bounded function is the least upper bound of its magnitude over the domain. A series converges normally on a set if the sum of these norms is finite.
 
@@ -799,7 +799,7 @@
 
 **Remember:** A sequence of functions is uniformly Cauchy when each ε &gt; 0 has a cutoff past which \|fₙ(x) − fₘ(x)\| ≤ ε holds at every x.
 
-*True by definition.* MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A sequence of functions is uniformly Cauchy if each ε &gt; 0 has a cutoff index. After the cutoff, any two functions satisfy \|fₙ(x) − fₘ(x)\| ≤ ε at every x.
 
@@ -815,7 +815,7 @@
 
 **Remember:** Functions are equicontinuous at x when each ε &gt; 0 has one neighborhood U of x keeping d(f(y), f(x)) &lt; ε for every y ∈ U and every f.
 
-*Rules out counterexamples.* MSC 40A30 (Convergence and divergence of series and sequences of functions), 54C35. arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 40A30 (Convergence and divergence of series and sequences of functions), 54C35. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A family of functions is equicontinuous at x if one neighborhood of x works for all of them. For each ε &gt; 0, some neighborhood U of x has d(f(y), f(x)) &lt; ε for every y in U and every f in the family.
 
@@ -833,7 +833,7 @@
 
 **Remember:** A nonnegative averaging matrix maps bounded x to yₙ = ∑ₖ aₙₖxₖ using weights aₙₖ ≥ 0 that sum to 1 in every row.
 
-*Rules out counterexamples.* MSC 40C05 (Matrix methods for summability). arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 40C05 (Matrix methods for summability). arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A nonnegative averaging matrix turns a bounded sequence x into the averages yₙ = ∑ₖ aₙₖxₖ. The weights aₙₖ are nonnegative and sum to 1 in each row, so each output is a true weighted average of the inputs.
 
@@ -849,7 +849,7 @@
 
 **Remember:** Cesàro means cₙ average s₀, …, sₙ, while their Abel weights (n + 1)rⁿ(1 − r)² for 0 &lt; r &lt; 1 are positive, sum to 1, and each tends to 0 as r → 1.
 
-*True by definition.* MSC 40D25 (Inclusion and equivalence theorems in summability theory), 40G05, 40G10. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 40D25 (Inclusion and equivalence theorems in summability theory), 40G05, 40G10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Let cₙ be the mean of the partial sums s₀, …, sₙ. For 0 &lt; r &lt; 1, give cₙ the Abel weight (n + 1)rⁿ(1 − r)². These weights are positive and sum to one, and each fixed weight tends to zero as r → 1.
 
@@ -865,7 +865,7 @@
 
 **Remember:** The Abel sum of a series ∑aₙ is the limit of ∑aₙrⁿ as r increases to 1.
 
-*Rules out counterexamples.* MSC 40E05 (Tauberian theorems). arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 40E05 (Tauberian theorems). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Abel sum of ∑aₙ is the limit of ∑aₙrⁿ as r increases to one.
 
@@ -883,7 +883,7 @@
 
 **Remember:** The nth Cesàro mean σₙ of a series is the arithmetic average (s₀ + ⋯ + sₙ)/(n + 1) of its first n + 1 partial sums.
 
-*Makes the theorem clean to state or prove.* MSC 40G05 (Cesàro, Euler, Nörlund and Hausdorff methods), 42A24. arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 40G05 (Cesàro, Euler, Nörlund and Hausdorff methods), 42A24. arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** The nth Cesàro mean σₙ of a series is the average (s₀ + ⋯ + sₙ)/(n + 1) of its first n + 1 partial sums.
 
@@ -901,7 +901,7 @@
 
 **Remember:** The Euler sum of ∑(−1)ⁿaₙ is ∑(−1)ⁿ(Δⁿa)₀/2ⁿ⁺¹, where forward difference (Δa)ₖ = aₖ₊₁ − aₖ is iterated n times.
 
-*True by definition.* MSC 40G05 (Cesàro, Euler, Nörlund and Hausdorff methods). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 40G05 (Cesàro, Euler, Nörlund and Hausdorff methods). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Euler sum of ∑(−1)ⁿaₙ is ∑(−1)ⁿ(Δⁿa)₀/2ⁿ⁺¹. Here Δ is the forward difference (Δa)ₖ = aₖ₊₁ − aₖ, and Δⁿ applies it n times.
 
@@ -917,7 +917,7 @@
 
 **Remember:** A series ∑aₙ has Abel sum L if ∑aₙrⁿ converges for 0 ≤ r &lt; 1 and tends to L as r → 1⁻, while the Cauchy product of ∑aₙ, ∑bₙ has nth term ∑ₖ₌₀ⁿ aₖbₙ₋ₖ.
 
-*True by definition. Confidence: medium.* MSC 40G10 (Abel, Borel and power series methods), 40B05. arXiv math.CA. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 40G10 (Abel, Borel and power series methods), 40B05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A series ∑aₙ has Abel sum L if its damped series ∑aₙrⁿ converges for 0 ≤ r &lt; 1 and tends to L as r increases to one. The Cauchy product of ∑aₙ and ∑bₙ is the series with nth term ∑ₖ₌₀ⁿ aₖbₙ₋ₖ.
 
@@ -933,7 +933,7 @@
 
 **Remember:** The Borel transform B(t) = ∑aₙtⁿ/n! converges near 0 and extends analytically along t &gt; 0, giving Borel sum ∫₀<sup>∞</sup> exp(−t)B(t) dt when convergent.
 
-*Makes the theorem clean to state or prove.* MSC 40G10 (Abel, Borel and power series methods). arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 40G10 (Abel, Borel and power series methods). arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Borel transform of ∑aₙ is B(t) = ∑aₙtⁿ/n!, which must converge near zero and continue analytically along the positive real axis. The Borel sum is ∫₀∞ exp(−t)B(t) dt when it converges; this integral restores each n!, since ∫₀∞ exp(−t)tⁿ dt = n!.
 
@@ -949,7 +949,7 @@
 
 **Remember:** A series ∑aₙ has Abel sum L when ∑aₙrⁿ converges for 0 &lt; r &lt; 1 and tends to L as r increases to 1.
 
-*Makes the theorem clean to state or prove.* MSC 40G10 (Abel, Borel and power series methods). arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 40G10 (Abel, Borel and power series methods). arXiv math.CA. Level 2: later undergraduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A series ∑aₙ has Abel sum L if ∑aₙrⁿ converges for 0 &lt; r &lt; 1 and tends to L as r increases to one.
 
@@ -965,7 +965,7 @@
 
 **Remember:** A real family (xᵢ) is absolutely summable when the finite sums of \|xᵢ\| over arbitrary finite index sets share one upper bound.
 
-*True by definition.* MSC 40J05 (Summability in abstract structures), 40A05. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 40J05 (Summability in abstract structures), 40A05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A family (xᵢ) of real numbers is absolutely summable if the sums of \|xᵢ\| over finite sets of indices have a common upper bound M.
 
@@ -981,7 +981,7 @@
 
 **Remember:** A normed-space series ∑xₙ converges unconditionally if every rearrangement does, and is unordered Cauchy when each ε &gt; 0 has finite F keeping finite sums outside F below ε.
 
-*True by definition.* MSC 40J05 (Summability in abstract structures), 40A05. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 40J05 (Summability in abstract structures), 40A05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A series ∑xₙ in a normed space is unconditionally convergent if it converges under every rearrangement. It satisfies the unordered Cauchy condition if, for each ε &gt; 0, some finite index set F has this property. Every finite sum of terms with indices outside F has norm below ε.
 
@@ -997,7 +997,7 @@
 
 **Remember:** For (gₖ) in a commutative topological semigroup G over K, its generalized sum is the limit of finite sums ∑<sub>k∈F</sub> gₖ as nonempty finite F ⊂ K grows by inclusion.
 
-*True by definition.* MSC 40A05 (Convergence and divergence of series and sequences), 54A20, 54H15. arXiv math.CA, math.GN. Level 3: graduate.
+*True by definition.* MSC 40A05 (Convergence and divergence of series and sequences), 54A20, 54H15. arXiv math.CA, math.GN. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Let (gₖ) be a family in a commutative topological semigroup G, indexed by a set K. Its generalized sum is the limit of the sums over nonempty finite subsets F of K, as F grows under inclusion. So each neighborhood of the limit contains the sum over every finite F that contains some fixed finite set.
 
@@ -1015,7 +1015,7 @@
 
 **Remember:** The nth Nørlund mean with positive weights p₀, …, pₙ summing to Pₙ averages s₀, …, sₙ in reverse as (pₙs₀ + ⋯ + p₀sₙ)/Pₙ.
 
-*Rules out counterexamples.* MSC 40G05 (Cesàro, Euler, Nörlund and Hausdorff methods). arXiv math.CA. Level 3: graduate.
+*Rules out counterexamples.* MSC 40G05 (Cesàro, Euler, Nörlund and Hausdorff methods). arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Take positive weights p₀, p₁, … with totals Pₙ = p₀ + ⋯ + pₙ. The nth Nørlund mean of a sequence s₀, s₁, … is (pₙs₀ + pₙ₋₁s₁ + ⋯ + p₀sₙ)/Pₙ. The oldest term s₀ gets the share pₙ/Pₙ.
 
@@ -1033,7 +1033,7 @@
 
 **Remember:** For entire B(t) = ∑aₙtⁿ/n! and partial sums sₙ of ∑aₙ, the integral Borel sum is ∫₀<sup>∞</sup> exp(−t)B(t) dt and the weak one is lim<sub>T→∞</sub> exp(−T)∑sₙTⁿ/n!.
 
-*Rules out counterexamples.* MSC 40G10 (Abel, Borel and power series methods). arXiv math.CA. Level 3: graduate.
+*Rules out counterexamples.* MSC 40G10 (Abel, Borel and power series methods). arXiv math.CA. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** Let B(t) = ∑aₙtⁿ/n! be entire, and let sₙ be the partial sums of ∑aₙ. The integral Borel sum of ∑aₙ is ∫₀∞ exp(−t)B(t) dt. The weak Borel sum is the limit as T → ∞ of the weak average exp(−T)∑sₙTⁿ/n!.
 
@@ -1049,7 +1049,7 @@
 
 **Remember:** Weak Borel summation averages the partial sums sₙ with Poisson weights exp(−t)tⁿ/n! and takes the limit as t → ∞.
 
-*True by definition.* MSC 40G10 (Abel, Borel and power series methods). arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 40G10 (Abel, Borel and power series methods). arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** Weak Borel summation averages the partial sums sₙ with Poisson weights exp(−t)tⁿ/n!, which are nonnegative and sum to one, then lets t tend to infinity. Each fixed weight tends to zero as t grows.
 
@@ -1065,7 +1065,7 @@
 
 **Remember:** The Borel sum of ∑aₙxⁿ⁺¹ for small x &gt; 0 is ∫₀<sup>∞</sup> exp(−t/x)B(t) dt, where B(t) = ∑aₙtⁿ/n! continues analytically on \[0, ∞) with at most exponential growth.
 
-*True by definition.* MSC 40G10 (Abel, Borel and power series methods), 34M30, 44A10. arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 40G10 (Abel, Borel and power series methods), 34M30, 44A10. arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let ∑ aₙxⁿ⁺¹ (n ≥ 0) be a formal power series. Its Borel transform is B(t) = ∑ aₙtⁿ/n!. Suppose that B converges near 0, continues analytically along the positive real axis, and grows at most exponentially there. The Borel sum is then the Laplace integral f(x) = ∫₀<sup>∞</sup> exp(−t/x)B(t) dt for small x &gt; 0. The integral puts each n! back, because ∫₀<sup>∞</sup> exp(−t/x)tⁿ dt = n!·xⁿ⁺¹.
 
@@ -1084,7 +1084,7 @@
 
 **Remember:** A Banach limit is a positive, shift-invariant linear functional on bounded real sequences that extends the ordinary limit.
 
-*True by definition.* MSC 40H05 (Functional analytic methods in summability). arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 40H05 (Functional analytic methods in summability). arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Banach limit is a linear functional on bounded real sequences that extends the ordinary limit and is unchanged when the sequence is shifted by one place. It is also positive: nonnegative sequences get nonnegative values.
 
@@ -1100,7 +1100,7 @@
 
 **Remember:** A bounded real sequence is almost convergent to L when every Banach limit assigns it the value L.
 
-*Makes the theorem clean to state or prove.* MSC 40H05 (Functional analytic methods in summability), 40G05. arXiv math.CA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 40H05 (Functional analytic methods in summability), 40G05. arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A bounded real sequence is almost convergent to L if every Banach limit gives it the value L. A Banach limit is a positive linear functional on bounded real sequences that extends the ordinary limit and ignores shifts.
 
@@ -1118,7 +1118,7 @@
 
 **Remember:** An ideal I on ℕ contains finite sets but not ℕ, closed under ⊂ and finite ∪; xₙ → L along I means {n : \|xₙ − L\| ≥ ε} ∈ I, and the summable ideal takes ∑<sub>n∈A</sub> 1/n &lt; ∞.
 
-*True by definition.* MSC 40A35 (Ideal and statistical convergence), 26D15. arXiv math.CA. Level 4: research.
+*True by definition.* MSC 40A35 (Ideal and statistical convergence), 26D15. arXiv math.CA. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** An ideal on ℕ is a family of index sets that contains every finite set but not ℕ, and is closed under subsets and finite unions. A sequence converges to L along an ideal I if each exceptional set {n : \|xₙ − L\| ≥ ε} lies in I. The summable ideal holds the sets A with finite harmonic sum ∑ over n ∈ A of 1/n.
 
@@ -1136,7 +1136,7 @@
 
 **Remember:** For an ideal I closed under subsets and finite unions, xₙ → x along I means {n : xₙ ∉ U} ∈ I for neighborhoods U of x, and on M ∉ I the restricted ideal is {A ⊂ M : A ∈ I}.
 
-*True by definition. Confidence: low.* MSC 40A35 (Ideal and statistical convergence), 54A20. arXiv math.GN. Level 4: research.
+*True by definition. Confidence: low.* MSC 40A35 (Ideal and statistical convergence), 54A20. arXiv math.GN. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An ideal I on ℕ is a family of index sets that is closed under subsets and finite unions. A sequence converges to x along I if, for each neighborhood U of x, the exceptional set {n : xₙ ∉ U} lies in I. For a set M ∉ I, the restricted ideal on M consists of the subsets of M that lie in I.
 

@@ -2,7 +2,7 @@
 
 **Remember:** In a resting fluid of density ρ(z), the squared buoyancy frequency is N² = −gρ′(z)/ρ₀, with reference inertia density ρ₀ &gt; 0.
 
-*True by definition.* MSC 86A10 (Meteorology and atmospheric physics), 86A05. arXiv physics.ao-ph. Level 2: later undergraduate.
+*True by definition.* MSC 86A10 (Meteorology and atmospheric physics), 86A05. arXiv physics.ao-ph. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** In a resting fluid with density ρ(z) at height z, the squared buoyancy frequency is N² = −gρ′(z)/ρ₀. Here g is gravitational acceleration and ρ₀ is a constant positive reference density for inertia. The quantity N² is the buoyant restoring acceleration per unit height on a parcel that is lifted while keeping its density (our own).
 
@@ -18,7 +18,7 @@
 
 **Remember:** Geopotential height is the lifting work per unit mass against gravity from a reference level, divided by standard gravity.
 
-*True by definition.* MSC 86A10 (Meteorology and atmospheric physics). arXiv physics.geo-ph. Level 2: later undergraduate.
+*True by definition.* MSC 86A10 (Meteorology and atmospheric physics). arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Geopotential height is the work per unit mass needed to lift air against gravity from a reference level, divided by a fixed standard gravity. Each step of it is the geometric step times local gravity over standard gravity (our own).
 
@@ -34,7 +34,7 @@
 
 **Remember:** Potential temperature is an air parcel’s temperature if brought reversibly without heat exchange to a fixed reference pressure.
 
-*True by definition.* MSC 86A10 (Meteorology and atmospheric physics). arXiv physics.geo-ph. Level 2: later undergraduate.
+*True by definition.* MSC 86A10 (Meteorology and atmospheric physics). arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Potential temperature is the temperature an air parcel would have if brought to a fixed reference pressure reversibly, with no heat exchange.
 
@@ -50,7 +50,7 @@
 
 **Remember:** Authalic latitude is the same-hemisphere latitude on an equal-area sphere whose band from the equator matches the ellipsoid band’s area.
 
-*True by definition.* MSC 86A30 (Geodesy, mapping problems). arXiv physics.geo-ph. Level 2: later undergraduate.
+*True by definition.* MSC 86A30 (Geodesy, mapping problems). arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Take an ellipsoid of revolution and a sphere of equal total area. On either surface, the band of a latitude is the part between the equator and that latitude. The authalic latitude of an ellipsoid point is the sphere latitude, in the same hemisphere, whose band has the same area as the point’s.
 
@@ -68,7 +68,7 @@
 
 **Remember:** The spherical Lambert azimuthal equal-area map keeps each point’s bearing from the center and sets map radius to the straight chord length.
 
-*True by definition.* MSC 86A30 (Geodesy, mapping problems). arXiv physics.geo-ph. Level 2: later undergraduate.
+*True by definition.* MSC 86A30 (Geodesy, mapping problems). arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The spherical Lambert azimuthal equal-area map keeps each point's bearing from the center. It puts the point at map radius equal to the straight chord length to the center, not the distance along the surface.
 
@@ -86,7 +86,7 @@
 
 **Remember:** The spherical Mercator map plots longitude horizontally and the integral of secant of latitude from the equator vertically.
 
-*True by definition.* MSC 86A30 (Geodesy, mapping problems). arXiv physics.geo-ph. Level 2: later undergraduate.
+*True by definition.* MSC 86A30 (Geodesy, mapping problems). arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The spherical Mercator map uses longitude as its horizontal coordinate and the integral of the secant of latitude from the equator as its vertical coordinate.
 
@@ -104,7 +104,7 @@
 
 **Remember:** The geoid is the constant-potential surface of Earth’s effective gravity including rotation, chosen to fit mean sea level.
 
-*True by definition.* MSC 86A30 (Geodesy, mapping problems). arXiv physics.geo-ph. Level 2: later undergraduate.
+*True by definition.* MSC 86A30 (Geodesy, mapping problems). arXiv physics.geo-ph. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The geoid is the surface on which Earth's effective gravitational potential, including the effect of rotation, is constant, chosen to fit mean sea level.
 
@@ -120,7 +120,7 @@
 
 **Remember:** Ekman transport is the depth integral of horizontal ocean current minus the interior current balancing pressure and Earth's rotation.
 
-*True by definition.* MSC 86A05 (Hydrology, hydrography, oceanography). arXiv physics.ao-ph. Level 3: graduate.
+*True by definition.* MSC 86A05 (Hydrology, hydrography, oceanography). arXiv physics.ao-ph. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Ekman transport is the depth integral of the horizontal ocean current in excess of the interior current. The interior current is the one that balances horizontal pressure forces against the effect of Earth’s rotation.
 
@@ -136,7 +136,7 @@
 
 **Remember:** Shallow-water potential vorticity is absolute vorticity, the vertical curl of horizontal velocity plus planetary rotation, divided by water depth.
 
-*True by definition.* MSC 86A05 (Hydrology, hydrography, oceanography). arXiv physics.geo-ph. Level 3: graduate.
+*True by definition.* MSC 86A05 (Hydrology, hydrography, oceanography). arXiv physics.geo-ph. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Shallow-water potential vorticity is absolute vorticity, the vertical curl of the horizontal velocity plus the planetary rotation term, divided by the water depth. Horizontal spreading lowers both by the same factor (our own).
 
@@ -154,7 +154,7 @@
 
 **Remember:** An f-plane is a flat local model with constant nonzero Coriolis parameter, and geostrophic wind balances rotation against pressure force.
 
-*Rules out counterexamples.* MSC 86A10 (Meteorology and atmospheric physics). arXiv physics.geo-ph. Level 3: graduate.
+*Rules out counterexamples.* MSC 86A10 (Meteorology and atmospheric physics). arXiv physics.geo-ph. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An f-plane is a flat local model whose Coriolis parameter, the local strength of planetary rotation, is the same nonzero constant everywhere. The geostrophic wind is the horizontal wind that balances rotation against the pressure force.
 
@@ -170,7 +170,7 @@
 
 **Remember:** Geopotential is work per unit mass to lift air against gravity, and geopotential thickness between fixed pressure surfaces is upper minus lower geopotential.
 
-*True by definition.* MSC 86A10 (Meteorology and atmospheric physics). arXiv physics.ao-ph. Level 3: graduate.
+*True by definition.* MSC 86A10 (Meteorology and atmospheric physics). arXiv physics.ao-ph. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Geopotential is the work per unit mass needed to lift air against gravity. Geopotential thickness between two fixed pressure surfaces is the upper geopotential minus the lower one.
 
@@ -186,7 +186,7 @@
 
 **Remember:** For slip on a flat fault in an isotropic elastic solid, the moment tensor is a(nsᵀ + snᵀ) with slip strength a, unit normal n, and unit slip s.
 
-*True by definition.* MSC 86A15 (Seismology (including tsunami modeling), earthquakes), 74J15. arXiv physics.geo-ph. Level 3: graduate.
+*True by definition.* MSC 86A15 (Seismology (including tsunami modeling), earthquakes), 74J15. arXiv physics.geo-ph. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The moment tensor of slip on a flat fault in an isotropic elastic solid is the symmetric matrix M = a(nsᵀ + snᵀ). Here n is the unit normal to the fault, s is the unit slip direction in the fault plane, and a is the slip strength.
 
@@ -202,7 +202,7 @@
 
 **Remember:** Horton–Strahler order gives headwaters 1 and takes the max incoming order plus 1 on ties; Tokunaga T(i, j) for i &lt; j is expected order-i side branches per order-j branch.
 
-*True by definition.* MSC 86A05 (Hydrology, hydrography, oceanography). arXiv physics.geo-ph. Level 4: research.
+*True by definition.* MSC 86A05 (Hydrology, hydrography, oceanography). arXiv physics.geo-ph. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Horton–Strahler order of a binary river tree gives headwaters order one. A junction takes the larger incoming order, adding one if the two orders match. For i &lt; j, the Tokunaga coefficient T(i,j) is the expected number of order-i side branches entering order-j branches, per order-j branch.
 
@@ -221,7 +221,7 @@
 
 **Remember:** In shallow water of depth h, velocity u, and bed height b, discharge is q = hu and energy per unit mass is E = u²/2 + g(h + b).
 
-*Makes the theorem clean to state or prove.* MSC 86A05 (Hydrology, hydrography, oceanography), 65M08. arXiv physics.ao-ph. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 86A05 (Hydrology, hydrography, oceanography), 65M08. arXiv physics.ao-ph. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For shallow water of depth h and velocity u over a bed of height b, the equilibrium variables are q and E. The discharge q = hu is the water carried past a point per unit width. The energy per unit mass is E = u²/2 + g(h + b), where g is gravity.
 
@@ -239,7 +239,7 @@
 
 **Remember:** A convex body D contains any segment between two of its points, here with piecewise smooth boundary in bounded Ω, connected exterior closure, and positive integrable contrast f.
 
-*Makes the theorem clean to state or prove.* MSC 86A22 (Inverse problems in geophysics). arXiv physics.geo-ph. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 86A22 (Inverse problems in geophysics). arXiv physics.geo-ph. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A body D is convex if it contains the whole segment between any two of its points, so it has no hollows. Here D is unknown, has piecewise smooth boundary, and lies in a known bounded region Ω whose closure has connected exterior. Its density contrast f, the body's density minus the background density, is known, integrable and positive on Ω.
 

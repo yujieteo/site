@@ -2,7 +2,7 @@
 
 **Remember:** A Bernoulli equation is y′ + p(t)y = q(t)yⁿ for real n ≠ 0, 1, and its substitution for positive y is u = y¹⁻ⁿ.
 
-*Makes the theorem clean to state or prove.* MSC 34A05 (Explicit solutions, first integrals of ordinary differential equations), 34A30. arXiv math.CA. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove.* MSC 34A05 (Explicit solutions, first integrals of ordinary differential equations), 34A30. arXiv math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Bernoulli equation has the form y′ + p(t)y = q(t)yⁿ, where n is a real number other than zero or one. The Bernoulli substitution for a positive solution y is u = y¹⁻ⁿ.
 
@@ -18,7 +18,7 @@
 
 **Remember:** A separable equation is y′ = g(t)h(y), and its reciprocal integral H(y) integrates 1/h from a fixed a to y on an interval where h ≠ 0.
 
-*Rules out counterexamples.* MSC 34A05 (Explicit solutions, first integrals of ordinary differential equations). arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 34A05 (Explicit solutions, first integrals of ordinary differential equations). arXiv math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A separable equation has the form y′ = g(t)h(y). On an interval of y where h never vanishes, its reciprocal integral H(y) is the integral of 1/h from a fixed point a to y.
 
@@ -36,7 +36,7 @@
 
 **Remember:** An exact equation M dx + N dy = 0 has M = ∂f/∂x and N = ∂f/∂y for one differentiable potential f, so the left side is df.
 
-*True by definition.* MSC 34A05 (Explicit solutions, first integrals of ordinary differential equations). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 34A05 (Explicit solutions, first integrals of ordinary differential equations). arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The equation M dx + N dy = 0 is exact if M and N are the partial derivatives ∂f/∂x and ∂f/∂y of one differentiable function f, its potential. Then the left side of the equation is the differential df.
 
@@ -52,7 +52,7 @@
 
 **Remember:** On a rectangle around (t₀, y₀), f is Lipschitz in y if one constant L ≥ 0 satisfies \|f(t, y₁) − f(t, y₂)\| ≤ L\|y₁ − y₂\| throughout.
 
-*Rules out counterexamples.* MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations), 26A16. arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations), 26A16. arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A function f on a rectangle around (t₀,y₀) is Lipschitz in y if one constant L ≥ 0 bounds every chord slope in the y direction. That is, \|f(t,y₁) − f(t,y₂)\| ≤ L\|y₁ − y₂\| for all t, y₁, y₂ in the rectangle.
 
@@ -68,7 +68,7 @@
 
 **Remember:** For an order-n equation, the state vector of derivative coordinates is (y, y′, …, y⁽ⁿ⁻¹⁾), so each coordinate differentiates to the next.
 
-*Makes the theorem clean to state or prove.* MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations), 34A30. arXiv math.CA. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove.* MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations), 34A30. arXiv math.CA. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For an equation of order n, the state vector is (y, y′, …, y⁽ⁿ⁻¹⁾), so the derivative of each coordinate is the next coordinate.
 
@@ -84,7 +84,7 @@
 
 **Remember:** For x &gt; 0, the Euler operator Dy = xy′ measures change per unit of log x, and a second-order Euler equation is x²y″ + axy′ + by = 0 with constant a, b.
 
-*True by definition.* MSC 34A25 (Analytical theory of ordinary differential equations: series, transformations, transforms, operational calculus, etc.), 34A30. arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 34A25 (Analytical theory of ordinary differential equations: series, transformations, transforms, operational calculus, etc.), 34A30. arXiv math.CA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For x &gt; 0, the Euler operator is Dy = xy′, the rate of change of y per unit of log x. A second-order Euler equation is x²y″ + axy′ + by = 0, with constants a and b.
 
@@ -100,7 +100,7 @@
 
 **Remember:** An autonomous system depends only on the current state, so adding a clock s with s′ = 1 turns x′ = f(t, x) into x′ = f(s, x).
 
-*Makes the theorem clean to state or prove.* MSC 34A26 (Geometric methods in ordinary differential equations), 34A12. arXiv math.DS, math.CA. Level 1: early undergraduate.
+*Makes the theorem clean to state or prove.* MSC 34A26 (Geometric methods in ordinary differential equations), 34A12. arXiv math.DS, math.CA. Level 1: early undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** An autonomous system gives each derivative as a function of the current state alone. For x′ = f(t,x), add a clock s to the state with s′ = 1 and x′ = f(s,x), so the rule reads time from the state.
 
@@ -116,7 +116,7 @@
 
 **Remember:** Normal form of a(t)y″ + b(t)y′ + c(t)y = g(t) sets a = 1, obtained where a ≠ 0 as y″ = (g − by′ − cy)/a with continuous coefficients.
 
-*Rules out counterexamples.* MSC 34A30 (Linear ordinary differential equations and systems), 34A12. arXiv math.CA. Level 1: early undergraduate.
+*Rules out counterexamples.* MSC 34A30 (Linear ordinary differential equations and systems), 34A12. arXiv math.CA. Level 1: early undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A linear equation a(t)y″ + b(t)y′ + c(t)y = g(t) is in normal form when a = 1. Where a never vanishes, dividing by a gives normal form, y″ = (g − by′ − cy)/a, with continuous coefficients.
 
@@ -132,7 +132,7 @@
 
 **Remember:** An integrating factor for y′ + py = q is a nowhere-zero function μ such that μ(y′ + py) = (μy)′ for all differentiable y.
 
-*True by definition.* MSC 34A30 (Linear ordinary differential equations and systems), 34A05. arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 34A30 (Linear ordinary differential equations and systems), 34A05. arXiv math.CA. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For y′ + py = q, an integrating factor is a nowhere-zero function μ that turns the left side into a product derivative: μ(y′ + py) = (μy)′ for every differentiable y.
 
@@ -148,7 +148,7 @@
 
 **Remember:** A Riccati equation is y′ = a(t)y² + b(t)y + c(t), and for a known solution u, the reciprocal distance of y from u is v = 1/(y − u).
 
-*Makes the theorem clean to state or prove.* MSC 34A05 (Explicit solutions, first integrals of ordinary differential equations), 34A30. arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 34A05 (Explicit solutions, first integrals of ordinary differential equations), 34A30. arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A Riccati equation has the form y′ = a(t)y² + b(t)y + c(t). Given one solution u, the reciprocal distance of another solution y from u is v = 1/(y − u).
 
@@ -164,7 +164,7 @@
 
 **Remember:** On the projective line of lines \[u:v\] with y = u/v and ∞ = \[1:0\], u′ = a₁u + a₀v, v′ = −a₂u induces the projective Riccati equation y′ = a₀ + a₁y + a₂y².
 
-*Rules out counterexamples.* MSC 34A05 (Explicit solutions, first integrals of ordinary differential equations), 34A12. arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 34A05 (Explicit solutions, first integrals of ordinary differential equations), 34A12. arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** The projective line consists of the lines \[u:v\] through the origin of the plane, with coordinate y = u/v and with \[1:0\] as ∞. The projective Riccati equation is the motion of lines \[u:v\] induced by the linear system u′ = a₁u + a₀v, v′ = −a₂u (our own calculation). In the chart y it reads y′ = a₀ + a₁y + a₂y², and near ∞ the chart w = v/u gives a similar equation.
 
@@ -180,7 +180,7 @@
 
 **Remember:** For M dx + N dy = 0 on an open rectangle with C¹ data and N ≠ 0, an integrating factor μ ≠ 0 makes μM, μN one function's partials, tested by ∂ᵧ(μM) = ∂ₓ(μN).
 
-*Makes the theorem clean to state or prove.* MSC 34A05 (Explicit solutions, first integrals of ordinary differential equations). arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 34A05 (Explicit solutions, first integrals of ordinary differential equations). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An integrating factor for M dx + N dy = 0 is a nowhere-zero differentiable μ such that μM and μN are the two partial derivatives of one function. The exactness test for μ is ∂ᵧ(μM) = ∂ₓ(μN). We work on an open rectangle where M and N have continuous first derivatives and N never vanishes.
 
@@ -198,7 +198,7 @@
 
 **Remember:** A right side f(t, x) has at most linear growth if ‖f(t, x)‖ ≤ A + B‖x‖ for all x, with constants A, B ≥ 0 per closed bounded time interval.
 
-*Rules out counterexamples. Confidence: medium.* MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations). arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples. Confidence: medium.* MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations). arXiv math.CA. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A right side f(t,x) has at most linear growth if ‖f(t,x)‖ ≤ A + B‖x‖ for every state x, with constants A, B ≥ 0. The constants may depend on the bounded closed time interval that contains t. So the speed of a solution grows at most in proportion to its distance from the origin.
 
@@ -214,7 +214,7 @@
 
 **Remember:** A Picard step maps x on \[0, T\] to y₀ + ∫₀ᵗ f(s, x(s)) ds, and for k &gt; 0 the weighted distance between curves maximizes exp(−kt) times their separation on \[0, T\].
 
-*True by definition. Confidence: medium.* MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations). arXiv math.CA. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Picard step sends a continuous curve x on \[0,T\] to the curve t ↦ y₀ + ∫₀ᵗ f(s,x(s)) ds. For a constant k &gt; 0, the weighted distance between two curves is the maximum over \[0,T\] of exp(−kt) times their separation. The weight discounts late times, where integral errors pile up.
 
@@ -232,7 +232,7 @@
 
 **Remember:** A solution is maximal if no solution extends it to a strictly longer interval.
 
-*Makes the theorem clean to state or prove.* MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations). arXiv math.DS. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations). arXiv math.DS. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A solution is maximal if no solution extends it to a strictly longer interval, so it can never be restarted near its end and continued further.
 
@@ -248,7 +248,7 @@
 
 **Remember:** A continuous curve x on \[0, T\] is an integral solution with initial state x₀ if x(t) = x₀ + ∫₀ᵗ f(s, x(s)) ds for all t ∈ \[0, T\].
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations). arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A continuous curve x on \[0,T\] is an integral solution with initial state x₀ if x(t)=x₀+∫₀ᵗ f(s,x(s)) ds for every t∈\[0,T\].
 
@@ -266,7 +266,7 @@
 
 **Remember:** A velocity field b on a Euclidean domain has forward one-sided Lipschitz bound L if (b(x) − b(y))·(x − y) ≤ L‖x − y‖² for all x, y.
 
-*True by definition.* MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations). arXiv math.DS, math.AP. Level 2: later undergraduate.
+*True by definition.* MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations). arXiv math.DS, math.AP. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A velocity field b on a Euclidean domain has forward one-sided Lipschitz bound L if (b(x) − b(y))·(x − y) ≤ L‖x − y‖² for all states x, y there. This bounds only the part of the velocity difference that pulls the two states apart.
 
@@ -284,7 +284,7 @@
 
 **Remember:** Near a double root r₀ of I(r) = r(r − 1) + p(0)r + q(0) for analytic t²y″ + tp(t)y′ + q(t)y = 0, the Frobenius family F(r, t) = tʳ(1 + …) leaves I(r)tʳ.
 
-*Makes the theorem clean to state or prove.* MSC 34A25 (Analytical theory of ordinary differential equations: series, transformations, transforms, operational calculus, etc.), 34A30. arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 34A25 (Analytical theory of ordinary differential equations: series, transformations, transforms, operational calculus, etc.), 34A30. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For t²y″ + tp(t)y′ + q(t)y = 0 with p and q analytic near zero, the indicial polynomial is I(r) = r(r − 1) + p(0)r + q(0). For r near a double root r₀ of I, the Frobenius family F(r,t) is tʳ times a power series in t with constant term one. Its coefficients are chosen so that substituting F into the left side of the equation leaves only I(r)tʳ.
 
@@ -302,7 +302,7 @@
 
 **Remember:** For t²y″ + tp(t)y′ + q(t)y = 0 with convergent p, q at zero, two real roots of r(r − 1) + p(0)r + q(0) = 0 are nonresonant if their difference is not an integer.
 
-*Rules out counterexamples.* MSC 34A25 (Analytical theory of ordinary differential equations: series, transformations, transforms, operational calculus, etc.), 34A30. arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 34A25 (Analytical theory of ordinary differential equations: series, transformations, transforms, operational calculus, etc.), 34A30. arXiv math.CA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For t²y″ + tp(t)y′ + q(t)y = 0 with p and q convergent power series at zero, the indicial roots solve r(r − 1) + p(0)r + q(0) = 0. Two real roots are nonresonant if their difference is not an integer, so neither root plus a positive integer is a root (our own explanation).
 
@@ -320,7 +320,7 @@
 
 **Remember:** A factorial-scaled power series is ∑ aₖtᵏ/k! over k ≥ 0, making each aₖ its kth formal derivative at zero.
 
-*True by definition.* MSC 34A25 (Analytical theory of ordinary differential equations: series, transformations, transforms, operational calculus, etc.), 34A30. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 34A25 (Analytical theory of ordinary differential equations: series, transformations, transforms, operational calculus, etc.), 34A30. arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A factorial-scaled power series is the sum of aₖtᵏ/k! over k ≥ 0, so that aₖ is its kth formal derivative at zero.
 
@@ -336,7 +336,7 @@
 
 **Remember:** For t²y″ + tp(t)y′ + q(t)y = 0 with p, q convergent at zero, a Frobenius series tʳ(c₀ + …) has c₀ ≠ 0, starting exponent r, and I(r) = r(r − 1) + p(0)r + q(0).
 
-*Makes the theorem clean to state or prove.* MSC 34A25 (Analytical theory of ordinary differential equations: series, transformations, transforms, operational calculus, etc.), 34A30. arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 34A25 (Analytical theory of ordinary differential equations: series, transformations, transforms, operational calculus, etc.), 34A30. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Consider t²y″ + tp(t)y′ + q(t)y = 0 with p and q convergent power series at zero. A Frobenius series is tʳ times a power series with nonzero constant term c₀, and r is its starting exponent. The indicial polynomial is I(r) = r(r − 1) + p(0)r + q(0).
 
@@ -354,7 +354,7 @@
 
 **Remember:** For a fundamental matrix U(t) whose columns form a solution basis of x′ = A(t)x, the transition matrix Φ(t, s) = U(t)U(s)⁻¹ maps states at s to states at t.
 
-*True by definition.* MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.DS, math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.DS, math.CA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A fundamental matrix U(t) has columns forming a basis of solutions of x′ = A(t)x. Define Φ(t,s) = U(t)U(s)⁻¹ as the transition matrix that sends a state at s to its state at t.
 
@@ -372,7 +372,7 @@
 
 **Remember:** Given a fundamental matrix U of x′ = A(t)x, variation of parameters solves x′ = A(t)x + b(t) via x = Uc with moving coordinates c(t) = U(t)⁻¹x(t).
 
-*True by definition.* MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For x′ = A(t)x + b(t), a fundamental matrix U has columns that form a basis of solutions of x′ = A(t)x. Variation of parameters writes a solution as x = Uc, with moving coordinates c(t) = U(t)⁻¹x(t).
 
@@ -390,7 +390,7 @@
 
 **Remember:** With D = d/dt, a constant-coefficient homogeneous linear equation reads p(D)y = 0, where its characteristic polynomial p encodes the equation's coefficients.
 
-*Makes the theorem clean to state or prove.* MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let D mean differentiation with respect to t. A homogeneous linear equation with constant coefficients is p(D)y = 0, where the characteristic polynomial p carries the coefficients of the equation.
 
@@ -408,7 +408,7 @@
 
 **Remember:** For a real order-n homogeneous linear equation at time s, the linear initial-data map sends each solution y to (y(s), y′(s), …, y⁽ⁿ⁻¹⁾(s)) ∈ ℝⁿ.
 
-*Makes the theorem clean to state or prove.* MSC 34A30 (Linear ordinary differential equations and systems), 34A12. arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 34A30 (Linear ordinary differential equations and systems), 34A12. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a real homogeneous linear equation of order n ≥ 1, fix a time s in its interval. The initial-data map sends each real solution y to (y(s), y′(s), …, y⁽ⁿ⁻¹⁾(s)) in ℝⁿ, and it is linear because differentiation and evaluation are.
 
@@ -424,7 +424,7 @@
 
 **Remember:** For two solutions of y″ + py′ + qy = 0 with continuous p, q, their Wronskian at a point is the determinant of their value-and-slope columns there.
 
-*Rules out counterexamples.* MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.DS. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.DS. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Take two solutions of y″ + py′ + qy = 0 on an interval with continuous coefficients p and q. Their Wronskian at a point is the determinant of their value-and-slope columns there, so it is nonzero exactly when their initial data at that point are independent.
 
@@ -444,7 +444,7 @@
 
 **Remember:** For nonzero p(D) with D = d/dt and forcing exp(λt)P(t) of degree ≤ d, if λ has multiplicity m in p, the trial space is all exp(λt)tᵐQ(t) with deg Q ≤ d.
 
-*Makes the theorem clean to state or prove.* MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Consider p(D)y = exp(λt)P(t), where p is a nonzero polynomial in D = d/dt and P is a polynomial of degree at most d. Let m be the multiplicity of λ as a root of p, which is zero if λ is not a root. The trial space is the set of all exp(λt)tᵐQ(t) with Q a polynomial of degree at most d.
 
@@ -460,7 +460,7 @@
 
 **Remember:** Given a nowhere-zero solution u of y″ + py′ + qy = 0, reduction of order introduces the ratio v = y/u as the new unknown.
 
-*Makes the theorem clean to state or prove.* MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Let u be a known solution of y″ + py′ + qy = 0 that has no zeros on the interval. Reduction of order takes the ratio v = y/u as the new unknown.
 
@@ -476,7 +476,7 @@
 
 **Remember:** The Wronskian of n solutions to an order-n homogeneous linear equation is the determinant whose rows are the solutions and their derivatives up to order n − 1.
 
-*Makes the theorem clean to state or prove.* MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Wronskian of n solutions of a homogeneous linear equation of order n is a determinant. Its rows list the solutions, then their first derivatives, and so on through order n − 1.
 
@@ -494,7 +494,7 @@
 
 **Remember:** For continuous b ≥ 0 on \[0, T\], the exponential weight w(t) = exp(−∫₀ᵗ b(s) ds) satisfies w′ = −bw, canceling the growth of u′ = bu.
 
-*True by definition.* MSC 34A40 (Differential inequalities involving functions of a single real variable), 26D10. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 34A40 (Differential inequalities involving functions of a single real variable), 26D10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For continuous b ≥ 0 on \[0,T\], the weight w(t) = exp(−∫₀ᵗ b(s) ds) divides out the growth that u′ = bu would produce, since w′ = −bw.
 
@@ -512,7 +512,7 @@
 
 **Remember:** A real equation y″ + py′ + qy = 0 is disconjugate on an interval if no nonzero solution has two distinct zeros there.
 
-*Rules out counterexamples.* MSC 34B05 (Linear boundary value problems for ordinary differential equations), 34C10. arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 34B05 (Linear boundary value problems for ordinary differential equations), 34C10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A real equation y″ + py′ + qy = 0 is disconjugate on an interval if no nonzero solution vanishes at two distinct points there.
 
@@ -530,7 +530,7 @@
 
 **Remember:** The Neumann problem −(py′)′ = f on \[a, b\] sets flux py′ = 0 at both ends, and a solution is normalized when its integral over \[a, b\] is zero.
 
-*Rules out counterexamples.* MSC 34B05 (Linear boundary value problems for ordinary differential equations), 34B24. arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 34B05 (Linear boundary value problems for ordinary differential equations), 34B24. arXiv math.CA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The Neumann problem for −(py′)′ = f on \[a,b\] sets the flux py′ to zero at both ends. A solution is normalized when its own integral over \[a,b\] is zero, which removes the free constant.
 
@@ -546,7 +546,7 @@
 
 **Remember:** For −(py′)′ + qy = f on \[a, b\] with C¹ p &gt; 0 and continuous real q, f, shooting from y(a) = 0, p(a)y′(a) = s gives the shooting residual y(b).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 34B24 (Sturm-Liouville theory), 34B05. arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 34B24 (Sturm-Liouville theory), 34B05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** Shoot Ly = f, where Ly = −(py′)′ + qy on \[a,b\], from y(a) = 0 with initial flux p(a)y′(a) = s. The shooting residual is the final value y(b), so the problem y(a) = y(b) = 0 is solvable exactly when some s gives residual zero. Here p is positive and continuously differentiable, and q and f are real and continuous.
 
@@ -562,7 +562,7 @@
 
 **Remember:** Mixed and Dirichlet eigenvalues are min-max values of the Rayleigh quotient ∫(p(y′)² + qy²)/∫wy² over subspaces vanishing at a, or at a and b.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 34B24 (Sturm-Liouville theory), 34L15. arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 34B24 (Sturm-Liouville theory), 34L15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For the Sturm–Liouville equation −(py′)′ + qy = λwy on \[a,b\], the Rayleigh quotient of a nonzero function y with square-integrable derivative is ∫(p(y′)² + qy²) divided by ∫wy². Its nth min-max value over a space of functions is the least possible maximum of the quotient over an n-dimensional subspace. Mixed eigenvalues are the min-max values over functions vanishing at a, and Dirichlet eigenvalues are those over functions vanishing at a and b.
 
@@ -578,7 +578,7 @@
 
 **Remember:** The Prüfer angle θ of a solution to −(py′)′ + qy = λwy is the continuous polar angle of (py′, y), with θ(a) = 0 when y(a) = 0 and p(a)y′(a) = 1.
 
-*Makes the theorem clean to state or prove.* MSC 34B24 (Sturm-Liouville theory), 34C10. arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 34B24 (Sturm-Liouville theory), 34C10. arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Prüfer angle θ of a solution of −(py′)′ + qy = λwy is the continuous polar angle of the point (py′, y). It starts at θ(a) = 0 for the left solution, which is the solution with y(a) = 0 and p(a)y′(a) = 1.
 
@@ -597,7 +597,7 @@
 
 **Remember:** A regular Sturm–Liouville problem is (py′)′ + qy = −λwy on a closed bounded interval with continuous real p, p′, q, w, positive p, w, and one linear relation in y, y′ per end.
 
-*Rules out counterexamples.* MSC 34B24 (Sturm-Liouville theory), 34B09. arXiv math.CA, math.SP. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 34B24 (Sturm-Liouville theory), 34B09. arXiv math.CA, math.SP. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A regular Sturm–Liouville problem is (py′)′ + qy = −λwy on a finite closed interval, with p, p′, q and w real and continuous and p, w positive. Its separated conditions impose one nontrivial real homogeneous linear relation on y and y′ at each endpoint independently.
 
@@ -613,7 +613,7 @@
 
 **Remember:** A regular Sturm–Liouville problem is −(py′)′ + qy = λwy on a finite closed interval with C¹ positive p, continuous real q, positive w, and separated linear y, y′ end conditions.
 
-*Rules out counterexamples.* MSC 34B24 (Sturm-Liouville theory). arXiv math.SP. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 34B24 (Sturm-Liouville theory). arXiv math.SP. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A regular Sturm–Liouville problem is −(py′)′ + qy = λwy on a finite closed interval, with p continuously differentiable, q and w real and continuous, and p, w positive. Separated conditions impose one nontrivial homogeneous linear relation between y and y′ at each endpoint separately.
 
@@ -631,7 +631,7 @@
 
 **Remember:** For −(py′)′ + qy = λwy, the transfer matrix sends each solution's left pair (y, py′) to its right pair, and its trace D is the Floquet discriminant.
 
-*True by definition.* MSC 34B24 (Sturm-Liouville theory), 34B09. arXiv math.CA, math.DS. Level 2: later undergraduate.
+*True by definition.* MSC 34B24 (Sturm-Liouville theory), 34B09. arXiv math.CA, math.DS. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For the regular equation −(py′)′ + qy = λwy, the transfer matrix sends the left endpoint pair (y, py′) of each solution to its right endpoint pair. Its trace D is the Floquet discriminant.
 
@@ -649,7 +649,7 @@
 
 **Remember:** The first Dirichlet eigenvalue of −(py′)′ + qy = λwy is the minimum of ∫(p(y′)² + qy²)/∫wy² over nonzero continuous, piecewise smooth y vanishing at both ends.
 
-*True by definition.* MSC 34B24 (Sturm-Liouville theory), 34L15. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 34B24 (Sturm-Liouville theory), 34L15. arXiv math.CA. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The first Dirichlet eigenvalue of −(py′)′ + qy = λwy is the minimum of the Rayleigh quotient ∫(p(y′)² + qy²) / ∫wy². The minimum runs over nonzero continuous, piecewise smooth y vanishing at both ends.
 
@@ -667,7 +667,7 @@
 
 **Remember:** For interior s ∈ \[−π, π\], the Dirichlet Green function G(x, s) for −d²/dx² is continuous, zero at ±π, linear on each side of s, with slope dropping by 1 at s.
 
-*True by definition.* MSC 34B27 (Green's functions for ordinary differential equations), 34B05. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 34B27 (Green's functions for ordinary differential equations), 34B05. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For each interior point s of \[−π,π\], the Dirichlet Green function G(x,s) for −d²/dx² is the response to a unit point load at s. It is continuous, zero at both ends, linear on each side of s, and its slope drops by exactly 1 at s.
 
@@ -683,7 +683,7 @@
 
 **Remember:** For nonzero solutions u, v of −(py′)′ + qy = 0 vanishing at the left and right ends, the Dirichlet Green function is G(x, s) = u(min(x, s))v(max(x, s)) / p(u′v − uv′).
 
-*True by definition.* MSC 34B27 (Green's functions for ordinary differential equations), 34B24. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 34B27 (Green's functions for ordinary differential equations), 34B24. arXiv math.CA. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For −(py′)′ + qy = 0, take nonzero solutions u vanishing at the left end and v vanishing at the right end. The Dirichlet Green function is given by the product formula G(x,s) = u(min(x,s))v(max(x,s)) / p(u′v − uv′).
 
@@ -699,7 +699,7 @@
 
 **Remember:** A set is positively invariant if forward solutions in it stay in it while defined, and a trajectory's ω-limit set is the points it keeps returning near as t → ∞.
 
-*Rules out counterexamples.* MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations). arXiv math.DS. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations). arXiv math.DS. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A set is positively invariant if every forward solution starting in it stays in it while defined. The ω-limit set of a trajectory is the set of points that it keeps returning near as time tends to infinity.
 
@@ -717,7 +717,7 @@
 
 **Remember:** A first integral is a C¹ function H constant on each trajectory, and a periodic orbit lies on a regular level of H when ∇H is nonzero at every point of the orbit.
 
-*True by definition.* MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations). arXiv math.DS. Level 2: later undergraduate.
+*True by definition.* MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations). arXiv math.DS. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A first integral is a continuously differentiable function H that is constant on each trajectory. A periodic orbit lies on a regular level of H if the gradient of H is nonzero at every point of the orbit.
 
@@ -733,7 +733,7 @@
 
 **Remember:** The index of a field nonzero on a simple closed curve is the number of full turns its direction makes during one counterclockwise circuit.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations). arXiv math.DS. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations). arXiv math.DS. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The index of a field that is nonzero on a simple closed curve is the number of full turns its direction makes during one counterclockwise circuit.
 
@@ -749,7 +749,7 @@
 
 **Remember:** A Dulac function for a planar field F on a region is a C¹ function B such that the divergence of BF is everywhere positive or everywhere negative.
 
-*Rules out counterexamples.* MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations), 34C07. arXiv math.DS. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations), 34C07. arXiv math.DS. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A Dulac function for a planar field F on a region is a continuously differentiable function B for which the divergence of BF is everywhere positive or everywhere negative.
 
@@ -765,7 +765,7 @@
 
 **Remember:** For the equation x″ = −U′(x) with velocity v = x′, the energy of state (x, v) is H(x, v) = v²/2 + U(x).
 
-*Makes the theorem clean to state or prove.* MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations). arXiv math.DS. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations). arXiv math.DS. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For x″ = −U′(x), the energy of a state (x,v), with v = x′, is H(x,v) = v²/2 + U(x).
 
@@ -783,7 +783,7 @@
 
 **Remember:** Every nonzero complex number z has polar form z = r(cos θ + i sin θ), with radial distance r = \|z\| and angle θ.
 
-*Makes the theorem clean to state or prove.* MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations), 34C23. arXiv math.DS. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations), 34C23. arXiv math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The polar form of a nonzero complex number z is z = r(cos θ + i sin θ), with radial distance r = \|z\| and angle θ.
 
@@ -799,7 +799,7 @@
 
 **Remember:** For x″ + f(x)x′ + g(x) = 0 and F(x) = ∫₀ˣ f, Liénard coordinates x and z = x′ + F(x) give x′ = z − F(x), z′ = −g(x) and Liénard energy z²/2 + ∫₀ˣ g.
 
-*True by definition.* MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations), 34C25. arXiv math.DS. Level 2: later undergraduate.
+*True by definition.* MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations), 34C25. arXiv math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For the Liénard equation x″ + f(x)x′ + g(x) = 0, let F(x) be the integral of f from zero to x. The Liénard coordinates are x and z = x′ + F(x), which turn the equation into x′ = z − F(x), z′ = −g(x). The Liénard energy is z²/2 + ∫₀ˣ g.
 
@@ -815,7 +815,7 @@
 
 **Remember:** A loop's index counts the net counterclockwise turns of a nonzero field's direction, and an isolated zero's index is that of a small circle enclosing only it.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations). arXiv math.DS. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations). arXiv math.DS. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The index of a loop counts the net turns of a nonzero field’s direction during one counterclockwise circuit. The index of an isolated zero is the index of a small circle around it that encloses no other zero.
 
@@ -831,7 +831,7 @@
 
 **Remember:** The equation −(py′)′ + qy = 0 is disconjugate on an interval when every nonzero real solution has at most one zero there, using the quotient z = y/u for a positive solution u.
 
-*True by definition.* MSC 34C10 (Oscillation theory, zeros, disconjugacy and comparison theory for ordinary differential equations), 34B24. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 34C10 (Oscillation theory, zeros, disconjugacy and comparison theory for ordinary differential equations), 34B24. arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The equation −(py′)′ + qy = 0 is disconjugate on an interval if each nonzero real solution has at most one zero there. For a positive solution u, the quotient of a solution y by u is z = y/u.
 
@@ -849,7 +849,7 @@
 
 **Remember:** For solutions u of u″ + au = 0 and v of v″ + bv = 0 with continuous a and b, the comparison Wronskian is W = uv′ − u′v.
 
-*Rules out counterexamples.* MSC 34C10 (Oscillation theory, zeros, disconjugacy and comparison theory for ordinary differential equations), 34B24. arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 34C10 (Oscillation theory, zeros, disconjugacy and comparison theory for ordinary differential equations), 34B24. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let u solve u″ + au = 0 and let v solve v″ + bv = 0, with a and b continuous. Their comparison Wronskian is W = uv′ − u′v.
 
@@ -867,7 +867,7 @@
 
 **Remember:** For two solutions u and v of (py′)′ + qy = 0 with p &gt; 0, the weighted Wronskian is p(uv′ − u′v).
 
-*True by definition.* MSC 34C10 (Oscillation theory, zeros, disconjugacy and comparison theory for ordinary differential equations), 34B24. arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 34C10 (Oscillation theory, zeros, disconjugacy and comparison theory for ordinary differential equations), 34B24. arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For two solutions u and v of (py′)′ + qy = 0 with p positive, the weighted Wronskian is p(uv′ − u′v).
 
@@ -885,7 +885,7 @@
 
 **Remember:** On a small codimension-one surface crossed transversely by the velocity, the first return map sends each returning point to its next crossing.
 
-*True by definition.* MSC 34C25 (Periodic solutions to ordinary differential equations), 37C27. arXiv math.DS. Level 2: later undergraduate.
+*True by definition.* MSC 34C25 (Periodic solutions to ordinary differential equations), 37C27. arXiv math.DS. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Choose a small surface of codimension one that the velocity crosses transversely, meaning the velocity lies outside its tangent space. The first return map sends each returning point to its next crossing.
 
@@ -901,7 +901,7 @@
 
 **Remember:** A gradient system has the form x′ = ∇f(x) for a smooth real-valued function f on an open subset of Euclidean space.
 
-*Rules out counterexamples.* MSC 34C25 (Periodic solutions to ordinary differential equations). arXiv math.DS. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 34C25 (Periodic solutions to ordinary differential equations). arXiv math.DS. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A gradient system is x′ = ∇f(x) for a smooth real function f on an open subset of Euclidean space.
 
@@ -917,7 +917,7 @@
 
 **Remember:** For T-periodic x′ = A(t)x + f(t), the time-T period map is Mx + b with homogeneous period map M, and the system is nonresonant when 1 is not an eigenvalue of M.
 
-*Rules out counterexamples.* MSC 34C25 (Periodic solutions to ordinary differential equations), 34A30. arXiv math.DS, math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 34C25 (Periodic solutions to ordinary differential equations), 34A30. arXiv math.DS, math.CA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For a linear system x′ = A(t)x + f(t) with T-periodic A and f, the period map sends an initial state x to its state after time T. It has the form Mx + b, where M is the period map of x′ = A(t)x. The system is nonresonant when 1 is not an eigenvalue of M.
 
@@ -935,7 +935,7 @@
 
 **Remember:** For x′ = Ax, the accumulated squared motion V(x) is the integral from 0 to ∞ of the squared norm of the solution starting at x.
 
-*True by definition.* MSC 34D20 (Stability of solutions to ordinary differential equations). arXiv math.DS. Level 2: later undergraduate.
+*True by definition.* MSC 34D20 (Stability of solutions to ordinary differential equations). arXiv math.DS. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For x′ = Ax, the accumulated squared motion V(x) is the integral, from time zero to infinity, of the squared length of the solution starting at x. Along a solution, V counts only the part of the path still ahead.
 
@@ -951,7 +951,7 @@
 
 **Remember:** An equilibrium is asymptotically stable when it is stable, keeping orbits from a smaller neighborhood in any given one, and locally attracting, drawing nearby orbits to it.
 
-*Rules out counterexamples. Confidence: medium.* MSC 34D20 (Stability of solutions to ordinary differential equations), 37C75. arXiv math.DS, math.CA. Level 2: later undergraduate.
+*Rules out counterexamples. Confidence: medium.* MSC 34D20 (Stability of solutions to ordinary differential equations), 37C75. arXiv math.DS, math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An equilibrium is stable if every neighborhood contains a smaller neighborhood whose trajectories stay in the first for all future time. It attracts locally if every trajectory starting in some neighborhood converges to it. Asymptotic stability requires both properties.
 
@@ -970,7 +970,7 @@
 
 **Remember:** A local Lyapunov function V is C¹ near an equilibrium, zero there, positive at nearby points, and nonincreasing along solutions.
 
-*True by definition.* MSC 34D20 (Stability of solutions to ordinary differential equations). arXiv math.DS. Level 2: later undergraduate.
+*True by definition.* MSC 34D20 (Stability of solutions to ordinary differential equations). arXiv math.DS. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A local Lyapunov function V is continuously differentiable near the equilibrium, zero there, positive at other nearby points, and nonincreasing along solutions. So a solution never reaches a point where V is larger than at its start.
 
@@ -986,7 +986,7 @@
 
 **Remember:** On a short segment meeting a planar periodic orbit at a nonzero angle, the Poincaré map sends nearby points to their next crossing, and its derivative there is the return multiplier.
 
-*Rules out counterexamples.* MSC 34D20 (Stability of solutions to ordinary differential equations), 34C05. arXiv math.DS. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 34D20 (Stability of solutions to ordinary differential equations), 34C05. arXiv math.DS. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Take a short segment through a point of a planar periodic orbit, crossing the velocity at a nonzero angle. The Poincaré map sends each nearby point of the segment to its next crossing, and its derivative at the orbit point is the return multiplier.
 
@@ -1002,7 +1002,7 @@
 
 **Remember:** At an equilibrium of a C¹ planar system, the matrix A of first derivatives has trace equal to the sum and determinant equal to the product of its two eigenvalues.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 34D20 (Stability of solutions to ordinary differential equations), 34C05. arXiv math.DS. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 34D20 (Stability of solutions to ordinary differential equations), 34C05. arXiv math.DS. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** At an equilibrium of a continuously differentiable planar system, let A be the matrix of first derivatives of the field. Its trace and determinant are the sum and the product of its two eigenvalues.
 
@@ -1018,7 +1018,7 @@
 
 **Remember:** A function V on ℝⁿ is radially unbounded if V(x) → ∞ as ‖x‖ → ∞.
 
-*Rules out counterexamples. Confidence: medium.* MSC 34D23 (Global stability of solutions to ordinary differential equations), 34D20, 93D30. arXiv math.DS, math.OC. Level 2: later undergraduate.
+*Rules out counterexamples. Confidence: medium.* MSC 34D23 (Global stability of solutions to ordinary differential equations), 34D20, 93D30. arXiv math.DS, math.OC. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A function V on ℝⁿ is radially unbounded if V(x) → ∞ as ‖x‖ → ∞.
 
@@ -1034,7 +1034,7 @@
 
 **Remember:** For a delay τ &gt; 0, the state at time t is the history segment s ↦ x(t + s) on \[−τ, 0\], giving the delayed value x(t − τ).
 
-*Makes the theorem clean to state or prove.* MSC 34K05 (General theory of functional-differential equations). arXiv math.DS, math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 34K05 (General theory of functional-differential equations). arXiv math.DS, math.CA. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** For a delay τ &gt; 0, the state at time t is the whole history segment s ↦ x(t + s) on \[−τ,0\], because x′(t) needs the delayed value x(t − τ).
 
@@ -1050,7 +1050,7 @@
 
 **Remember:** The monodromy of a closed loop is the invertible map, or matrix in a basis, given by deformation-invariant transport, such as analytic continuation of local ODE solutions.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 34M35 (Singularities, monodromy and local behavior of solutions to ordinary differential equations in the complex domain, normal forms), 32S40. arXiv math.CA, math.AG. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 34M35 (Singularities, monodromy and local behavior of solutions to ordinary differential equations in the complex domain, normal forms), 32S40. arXiv math.CA, math.AG. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Take a family of vector spaces with a rule for transporting vectors along paths, where transport depends only on the path up to deformation with fixed endpoints. Transport around a closed loop at x returns to the space at x, so the whole trip is one invertible linear map of that space, called the monodromy of the loop, and in a basis it is the monodromy matrix. For a linear differential equation the spaces are the local solutions, and transport is analytic continuation along the path.
 
@@ -1066,7 +1066,7 @@
 
 **Remember:** An Osgood modulus μ is continuous, nondecreasing, zero only at 0 with ∫ 1/μ = ∞ on every (0, ε), and f has Osgood bound μ if ‖f(t,x) − f(t,y)‖ ≤ μ(‖x − y‖).
 
-*Rules out counterexamples.* MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations). arXiv math.DS. Level 3: graduate.
+*Rules out counterexamples.* MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations). arXiv math.DS. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An Osgood modulus μ is a continuous nondecreasing function on \[0,∞) that is zero only at zero. Its reciprocal 1/μ must have infinite integral over (0,ε) for every ε &gt; 0. A field f has the Osgood bound μ if ‖f(t,x) − f(t,y)‖ ≤ μ(‖x − y‖) for all times t and states x, y.
 
@@ -1084,7 +1084,7 @@
 
 **Remember:** The coefficient matrices of x′ = A(t)x commute pairwise when A(s)A(t) = A(t)A(s) for all s and t.
 
-*Rules out counterexamples.* MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.CA. Level 3: graduate.
+*Rules out counterexamples.* MSC 34A30 (Linear ordinary differential equations and systems). arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The coefficient matrices of x′ = A(t)x commute pairwise if A(s)A(t) = A(t)A(s) for all s and t.
 
@@ -1102,7 +1102,7 @@
 
 **Remember:** The exterior product x₁ ∧ … ∧ x<sub>k</sub> records the oriented k-parallelepiped spanned and its norm is that volume, while A's kth additive compound applies A to each factor and sums.
 
-*True by definition.* MSC 34A30 (Linear ordinary differential equations and systems), 15A75. arXiv math.DS, math.CA. Level 3: graduate.
+*True by definition.* MSC 34A30 (Linear ordinary differential equations and systems), 15A75. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** The exterior product x₁ ∧ … ∧ x<sub>k</sub> of k vectors records the oriented parallelepiped they span, and its norm is that k-dimensional volume. The kth additive compound of A acts on it by the product rule: apply A to each factor in turn and add the results.
 
@@ -1120,7 +1120,7 @@
 
 **Remember:** For continuous T-periodic x′ = A(t)x, a Floquet normal form factors the evolution map Φ(t) as P(t)exp(tB) with invertible T-periodic P(t) and constant complex B.
 
-*True by definition.* MSC 34A30 (Linear ordinary differential equations and systems), 34C25. arXiv math.DS, math.CA. Level 3: graduate.
+*True by definition.* MSC 34A30 (Linear ordinary differential equations and systems), 34C25. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For x′ = A(t)x with continuous T-periodic A, let Φ(t) carry initial values at time zero to their values at time t. A Floquet normal form is a factorization Φ(t) = P(t)exp(tB), with B a constant complex matrix and P(t) invertible and T-periodic.
 
@@ -1138,7 +1138,7 @@
 
 **Remember:** The Peano–Baker series for x′ = A(t)x starts with I and builds each next term as ∫₀ᵗ A(s) times the prior term at s, giving the Picard iterates of X(t) = I + ∫₀ᵗ A(s)X(s) ds.
 
-*True by definition.* MSC 34A30 (Linear ordinary differential equations and systems), 34A25. arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 34A30 (Linear ordinary differential equations and systems), 34A25. arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The Peano–Baker series for x′ = A(t)x starts with the identity matrix. Each next term is the integral from zero to t of A(s) times the previous term at s. Its partial sums are the Picard iterates of X(t) = I + ∫₀ᵗ A(s)X(s) ds, with the factors kept in time order.
 
@@ -1158,7 +1158,7 @@
 
 **Remember:** A Carathéodory solution of y′ = f(t, y) is an absolutely continuous function solving the equation almost everywhere.
 
-*Makes the theorem clean to state or prove.* MSC 34A36 (Discontinuous ordinary differential equations), 34A12. arXiv math.CA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 34A36 (Discontinuous ordinary differential equations), 34A12. arXiv math.CA. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A Carathéodory solution, or solution in the extended sense, of y′ = f(t, y) is an absolutely continuous y that satisfies the equation almost everywhere. Absolutely continuous means that y is the Lebesgue integral of its own derivative. So y(t) is y(t₀) plus the integral of f(s, y(s)) from t₀ to t, which allows f to jump in t.
 
@@ -1174,7 +1174,7 @@
 
 **Remember:** A Filippov solution is an absolutely continuous path x with x′(t) almost everywhere in the intersection over r &gt; 0 and null N of closed convex hulls of f(B(x(t),r) ∖ N).
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 34A60 (Ordinary differential inclusions), 34A36. arXiv math.CA, math.DS. Level 3: graduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 34A60 (Ordinary differential inclusions), 34A36. arXiv math.CA, math.DS. Level 3: graduate. Mechanism: Relax Rigid Exactness.
 
 **Definition.** For a locally bounded measurable field f, the Filippov set F(x) is the intersection of the closed convex hulls of the sets f(B(x,r) ∖ N). The intersection runs over all balls B(x,r) with r &gt; 0 and all sets N of measure zero (our own). A Filippov solution is an absolutely continuous path with x′(t) ∈ F(x(t)) for almost every t.
 
@@ -1192,7 +1192,7 @@
 
 **Remember:** For nonreal λ, an endpoint is limit-circle if all solutions of τu = λu are square integrable near it with weight r, and limit-point if only one independent solution is.
 
-*Makes the theorem clean to state or prove.* MSC 34B24 (Sturm-Liouville theory), 47E05. arXiv math.CA, math.SP. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 34B24 (Sturm-Liouville theory), 47E05. arXiv math.CA, math.SP. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Consider τu = (−(pu′)′ + qu)/r with real coefficients, p and r positive almost everywhere, and 1/p, q, r locally integrable. An endpoint is limit circle if, for nonreal λ, every solution of τu = λu is square integrable near it with weight r. It is limit point if only one independent solution is, so square integrability already acts as the boundary condition there (our own).
 
@@ -1212,7 +1212,7 @@
 
 **Remember:** The Green function of L on a closed interval solves LG = δₛ with zero endpoint values for a unit point mass δₛ at an interior point s.
 
-*True by definition.* MSC 34B27 (Green's functions for ordinary differential equations). arXiv math.SP. Level 3: graduate.
+*True by definition.* MSC 34B27 (Green's functions for ordinary differential equations). arXiv math.SP. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let Ly = (py′)′ + qy on a finite closed interval, with p smooth and positive and q continuous. Assume that only y = 0 solves Ly = 0 with zero endpoint values. The Green function G solves LG = δₛ with zero endpoint values, where δₛ is the unit point mass at an interior point s.
 
@@ -1228,7 +1228,7 @@
 
 **Remember:** The tangent cone to a closed convex set S at x is the closure of all nonnegative multiples of vectors from x to points of S.
 
-*Makes the theorem clean to state or prove.* MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations). arXiv math.DS. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 34C05 (Topological structure of integral curves, singular points, limit cycles of ordinary differential equations). arXiv math.DS. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let x be a point of a closed convex set S in Euclidean space. The tangent cone at x is the closure of all nonnegative multiples of vectors from x to points of S. It lists the directions in which a path can leave x and stay in S, to first order.
 
@@ -1244,7 +1244,7 @@
 
 **Remember:** An isochron is the set of starting points with a fixed asymptotic phase θ mod T, where \|x(t) − γ(t + θ)\| → 0 as t → ∞ for a reference cycle γ.
 
-*True by definition.* MSC 34C25 (Periodic solutions to ordinary differential equations), 34D35. arXiv math.DS. Level 3: graduate.
+*True by definition.* MSC 34C25 (Periodic solutions to ordinary differential equations), 34D35. arXiv math.DS. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Fix a reference solution γ on an attracting cycle of least period T. A solution x has asymptotic phase θ modulo T if \|x(t) − γ(t + θ)\| → 0 as t → ∞, so it eventually moves in step with γ shifted by θ. An isochron is the set of starting points with one given phase.
 
@@ -1262,7 +1262,7 @@
 
 **Remember:** An invariant manifold is normally hyperbolic when the linearized flow splits continuously into tangent, stable, and unstable parts whose normal rates uniformly beat tangent rates.
 
-*Rules out counterexamples.* MSC 34C45 (Invariant manifolds for ordinary differential equations), 34D10. arXiv math.DS. Level 3: graduate.
+*Rules out counterexamples.* MSC 34C45 (Invariant manifolds for ordinary differential equations), 34D10. arXiv math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An invariant manifold is normally hyperbolic when the linearized flow splits continuously into tangent, stable and unstable parts, and the normal parts contract or expand faster than any tangent rate. Precisely, uniform C, c &gt; 0 make the stable part S and tangent part T of the time-t flow satisfy ‖S‖ ≤ Ce⁻ᶜᵗ and ‖S‖‖T⁻¹‖ ≤ Ce⁻ᶜᵗ for t ≥ 0. The unstable part satisfies the same bounds backward in time.
 
@@ -1282,7 +1282,7 @@
 
 **Remember:** An exponential dichotomy splits the state space via complementary projections P(s), Q(s) carried by the evolution U(t,s) so P decays exponentially forward and Q backward.
 
-*Rules out counterexamples. Confidence: medium.* MSC 34D09 (Dichotomy, trichotomy of solutions to ordinary differential equations), 34A30. arXiv math.DS, math.CA. Level 3: graduate.
+*Rules out counterexamples. Confidence: medium.* MSC 34D09 (Dichotomy, trichotomy of solutions to ordinary differential equations), 34A30. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** An exponential dichotomy splits the state space at each time s by complementary projections P(s) and Q(s), carried along by the evolution U(t,s). The P part decays forward: ‖U(t,s)P(s)‖ ≤ K exp(−α(t − s)) for t ≥ s. The Q part decays backward: ‖U(t,s)Q(s)‖ ≤ K exp(−α(s − t)) for t ≤ s, with fixed K, α &gt; 0.
 
@@ -1300,7 +1300,7 @@
 
 **Remember:** The spectral projection at time t projects onto one flow-transported generalized eigenspace sum of the period matrix M with \|λ\| &lt; 1, = 1, or &gt; 1 along the other two.
 
-*True by definition.* MSC 34D09 (Dichotomy, trichotomy of solutions to ordinary differential equations), 34C25. arXiv math.DS. Level 3: graduate.
+*True by definition.* MSC 34D09 (Dichotomy, trichotomy of solutions to ordinary differential equations), 34C25. arXiv math.DS. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For x′ = A(t)x with continuous T-periodic A, let M be the one-period matrix. Its stable, center and unstable subspaces are the sums of the complex generalized eigenspaces with eigenvalue modulus below, equal to, or above one. The spectral projection at time t projects onto one of these subspaces, carried to time t by the flow, along the other two.
 
@@ -1316,7 +1316,7 @@
 
 **Remember:** The Floquet multipliers of a T-periodic system x′ = A(t)x are the eigenvalues of its one-period evolution matrix.
 
-*Makes the theorem clean to state or prove.* MSC 34D20 (Stability of solutions to ordinary differential equations), 34A30. arXiv math.DS, math.CA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 34D20 (Stability of solutions to ordinary differential equations), 34A30. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For x′ = A(t)x with continuous T-periodic A, the Floquet multipliers are the eigenvalues of the period map, the matrix that moves each initial vector forward by time T. Running n periods applies this one matrix n times.
 
@@ -1332,7 +1332,7 @@
 
 **Remember:** The largest invariant subset of the zero-derivative set E of a nonincreasing V on compact forward-invariant K is the union of all complete trajectories in E.
 
-*Rules out counterexamples.* MSC 34D20 (Stability of solutions to ordinary differential equations), 34D05. arXiv math.DS. Level 3: graduate.
+*Rules out counterexamples.* MSC 34D20 (Stability of solutions to ordinary differential equations), 34D05. arXiv math.DS. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let a smooth autonomous flow keep a compact set K forward invariant, and let V be continuously differentiable and nonincreasing along it. Let E be the set where V has zero derivative along the flow. The largest invariant subset S of E is the union of the complete trajectories that lie entirely in E.
 
@@ -1348,7 +1348,7 @@
 
 **Remember:** A contraction metric assigns basepoint-dependent tangent vector lengths that the flow derivative scales by at most e⁻ᶜᵗ for a uniform c &gt; 0.
 
-*Makes the theorem clean to state or prove.* MSC 34D20 (Stability of solutions to ordinary differential equations), 34C40. arXiv math.DS. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 34D20 (Stability of solutions to ordinary differential equations), 34C40. arXiv math.DS. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A contraction metric gives each tangent vector a length, which can depend on its base point, that the derivative of the flow shrinks at a uniform rate. After time t ≥ 0, each transported vector has length at most exp(−ct) times its initial length, for one common c &gt; 0. The path distance between two points of a region is the infimum of the lengths of the piecewise smooth paths in the region that join them.
 
@@ -1364,7 +1364,7 @@
 
 **Remember:** A real square matrix is Metzler if all its off-diagonal entries are nonnegative, with no sign restriction on the diagonal.
 
-*Rules out counterexamples.* MSC 34D20 (Stability of solutions to ordinary differential equations). arXiv math.DS. Level 3: graduate.
+*Rules out counterexamples.* MSC 34D20 (Stability of solutions to ordinary differential equations). arXiv math.DS. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A real square matrix is Metzler if every entry off the main diagonal is nonnegative; the diagonal may have any sign. Then each row sum equals the diagonal entry plus the Gershgorin radius, the sum of the absolute values of the other entries in that row.
 
@@ -1380,7 +1380,7 @@
 
 **Remember:** Given a factorization BA + λ of a second-order differential operator into first-order operators A and B, its Darboux partner is the swapped operator AB + λ.
 
-*True by definition. Confidence: medium.* MSC 34L10 (Eigenfunctions, eigenfunction expansions, completeness of eigenfunctions of ordinary differential operators). arXiv math.CA. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 34L10 (Eigenfunctions, eigenfunction expansions, completeness of eigenfunctions of ordinary differential operators). arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let a second-order operator factor as BA + λ, where A and B are first-order linear differential operators with smooth coefficients on an interval. Its Darboux partner AB + λ has the factors swapped, so A(BA + λ) = (AB + λ)A.
 
@@ -1398,7 +1398,7 @@
 
 **Remember:** A connection ∇ obeys ∇(fv) = f′v + f∇v, horizontal sections satisfy ∇v = 0, and flatness means zero curvature.
 
-*Makes the theorem clean to state or prove.* MSC 34M03 (Linear ordinary differential equations and systems in the complex domain), 32L05. arXiv math.AG, math.CA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 34M03 (Linear ordinary differential equations and systems in the complex domain), 32L05. arXiv math.AG, math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A connection ∇ on a vector bundle differentiates sections and obeys the product rule ∇(fv) = f′v + f∇v. On a coordinate patch of a curve with a basis, it is ∇v = v′(x) + A(x)v(x) for a matrix of functions A(x), and a section is horizontal when v′(x) + A(x)v(x) = 0. The connection is flat when its curvature is zero, which means that transport of horizontal vectors around small loops is trivial. On a curve there is only one variable, so every holomorphic connection is flat.
 
@@ -1416,7 +1416,7 @@
 
 **Remember:** A singularity of y″ + p(z)y′ + q(z)y = 0 at zero is regular if p has at most a simple pole and q has at most a double pole there.
 
-*Rules out counterexamples.* MSC 34M35 (Singularities, monodromy and local behavior of solutions to ordinary differential equations in the complex domain, normal forms). arXiv math.CA. Level 3: graduate.
+*Rules out counterexamples.* MSC 34M35 (Singularities, monodromy and local behavior of solutions to ordinary differential equations in the complex domain, normal forms). arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A singularity of y″ + p(z)y′ + q(z)y = 0 at zero is regular if p has at most a simple pole and q at most a double pole. Equivalently, zp(z) and z²q(z) extend analytically to zero.
 
@@ -1432,7 +1432,7 @@
 
 **Remember:** For α ∈ (0,1), the Caputo derivative on \[a,b\] differentiates ∫<sub>a</sub><sup>t</sup> (f(s) − f(a))(t − s)<sup>-α</sup>/Γ(1 − α) ds, and f is continuously Caputo differentiable if this extends to a.
 
-*Rules out counterexamples.* MSC 34A08 (Fractional ordinary differential equations), 26A33. arXiv math.CA. Level 4: research.
+*Rules out counterexamples.* MSC 34A08 (Fractional ordinary differential equations), 26A33. arXiv math.CA. Level 4: research. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For order α in (0,1), the Caputo derivative of f on \[a,b\] is the Riemann–Liouville derivative of f − f(a). That is, integrate f − f(a) against (t − s)⁻ᵅ/Γ(1 − α) from a to t, then differentiate in t. The function is continuously Caputo differentiable if this derivative extends continuously to a.
 
@@ -1450,7 +1450,7 @@
 
 **Remember:** A regular Lagrangian flow X(t,x) of b solves ẋ = b(t,x) for almost every x and pushes Lebesgue measure forward to a measure with bounded density.
 
-*Rules out counterexamples. Confidence: medium.* MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations), 35F10. arXiv math.AP. Level 4: research.
+*Rules out counterexamples. Confidence: medium.* MSC 34A12 (Initial value problems, existence, uniqueness, continuous dependence and continuation of solutions to ordinary differential equations), 35F10. arXiv math.AP. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A regular Lagrangian flow of a vector field b is a map X(t,x) such that, for almost every x, the path t ↦ X(t,x) solves ẋ = b(t,x). Also, X(t,·) carries Lebesgue measure to a measure with bounded density. This density bound stops the flow from squeezing a set of positive volume into a null set, where b carries no information.
 
@@ -1470,7 +1470,7 @@
 
 **Remember:** An inverse integrating factor for dr/dθ = F(θ,r) is a nontrivial differentiable function V satisfying dV/dθ = V ∂F/∂r along solutions.
 
-*True by definition. Confidence: medium.* MSC 34C07 (Theory of limit cycles of polynomial and analytic vector fields (existence, uniqueness, bounds, Hilbert's 16th problem and ramifications) for ordinary differential equations), 34C25. arXiv math.DS. Level 4: research.
+*True by definition. Confidence: medium.* MSC 34C07 (Theory of limit cycles of polynomial and analytic vector fields (existence, uniqueness, bounds, Hilbert's 16th problem and ramifications) for ordinary differential equations), 34C25. arXiv math.DS. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For dr/dθ = F(θ,r) with F smooth and T-periodic in θ, an inverse integrating factor is a nontrivial differentiable V with dV/dθ = V ∂F/∂r along solutions. This is the same linear equation that the derivative of a solution with respect to its initial value satisfies.
 
@@ -1488,7 +1488,7 @@
 
 **Remember:** For x′ = F(x) homogeneous of degree d &gt; 1, reciprocal radius ρ = 1/\|x\| puts infinity at ρ = 0, and time rescaling ds/dt = \|x\|ᵈ⁻¹ recovers original time as ∫ ρᵈ⁻¹ ds.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 34C11 (Growth and boundedness of solutions to ordinary differential equations), 34C40. arXiv math.DS. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 34C11 (Growth and boundedness of solutions to ordinary differential equations), 34C40. arXiv math.DS. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Let x′ = F(x) with F homogeneous of degree d &gt; 1, meaning F(rx) = rᵈF(x) for r &gt; 0. Use the reciprocal radius ρ = 1/\|x\|, which puts infinity at ρ = 0. Rescale time by ds/dt = \|x\|ᵈ⁻¹, so the original time elapsed is the integral of ρᵈ⁻¹ ds.
 
@@ -1506,7 +1506,7 @@
 
 **Remember:** A linear system is totally positive if every minor of its forward evolution matrix is positive at every positive elapsed time.
 
-*Rules out counterexamples.* MSC 34C12 (Monotone systems involving ordinary differential equations), 15B48. arXiv math.DS, math.CA. Level 4: research.
+*Rules out counterexamples.* MSC 34C12 (Monotone systems involving ordinary differential equations), 15B48. arXiv math.DS, math.CA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A linear system is totally positive if, at every positive elapsed time, every minor of its forward evolution matrix is positive. A minor is the determinant of a square submatrix, and positive entries are only the one-by-one minors.
 
@@ -1524,7 +1524,7 @@
 
 **Remember:** The form-sum operator for −u″ + qu is the operator attached by the representation theorem for closed forms bounded below to h\[u\] = ∫\|u′\|² + ⟨q,\|u\|²⟩ on H¹(ℝ).
 
-*True by definition.* MSC 34L40 (Particular ordinary differential operators (Dirac, one-dimensional Schrödinger, etc.)), 47B25, 47A07. arXiv math.SP, math.FA. Level 4: research.
+*True by definition.* MSC 34L40 (Particular ordinary differential operators (Dirac, one-dimensional Schrödinger, etc.)), 47B25, 47A07. arXiv math.SP, math.FA. Level 4: research. Mechanism: Test Against Probes.
 
 **Definition.** Let q be a real 1-periodic distribution in H⁻¹, which locally is the derivative of a square-integrable function. Its energy form is h\[u\] = ∫\|u′\|² + ⟨q,\|u\|²⟩ on H¹(ℝ), the square-integrable functions with square-integrable derivative. The form-sum operator for −u″ + qu is the operator that the representation theorem for closed forms bounded below attaches to h.
 
@@ -1542,7 +1542,7 @@
 
 **Remember:** For each ray θ, the Stokes filtration consists of the subspaces L(θ, φ) of solutions on a sector around θ where e<sup>−φ</sup>y grows at most polynomially in \|z\|.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 34M40 (Stokes phenomena and connection problems (linear and nonlinear) for ordinary differential equations in the complex domain), 34M35, 33C10. arXiv math.CA, math.AG. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 34M40 (Stokes phenomena and connection problems (linear and nonlinear) for ordinary differential equations in the complex domain), 34M35, 33C10. arXiv math.CA, math.AG. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Take a linear differential equation with a pole, here at z = ∞. Its formal solutions carry factors e<sup>φ</sup>, where each exponent φ is a polynomial in a root of z. For the Airy equation y″ = zy the exponents are ±(2/3)z<sup>3/2</sup>. For a direction θ and an exponent φ, let L(θ, φ) be the space of solutions y on a small sector around θ such that e<sup>−φ</sup>·y grows at most like a power of \|z\|. For fixed θ these spaces form the Stokes filtration. A Stokes filtered local system is a local system on the circle of directions with such a filtration at each θ that comes, near θ, from a splitting into pieces labelled by the exponents.
 
@@ -1562,7 +1562,7 @@
 
 **Remember:** A series ∑ aₙxⁿ⁺¹ is resurgent when its Borel transform ∑ aₙtⁿ/n! converges near 0 and continues analytically along paths avoiding a closed discrete singular set.
 
-*True by definition. Confidence: medium.* MSC 34M40 (Stokes phenomena and connection problems (linear and nonlinear) for ordinary differential equations in the complex domain), 34M30, 40G10. arXiv math.CA, math-ph. Level 4: research.
+*True by definition. Confidence: medium.* MSC 34M40 (Stokes phenomena and connection problems (linear and nonlinear) for ordinary differential equations in the complex domain), 34M30, 40G10. arXiv math.CA, math-ph. Level 4: research. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The Borel transform of a formal series ∑ aₙxⁿ⁺¹ is B(t) = ∑ aₙtⁿ/n!. The series is resurgent if B converges near 0 and continues analytically along every path that avoids a closed discrete set of singular points. Its Borel sum in the direction θ integrates exp(−t/x)B(t) along the ray of angle θ; it jumps when the ray crosses a singular point ω. The alien derivative at ω measures the singularity of B there; at a simple pole that is first on its ray it is 2πi times the residue (Écalle's normalisation). A trans-series is a formal sum of power series in x times terms exp(−ω/x).
 
@@ -1581,7 +1581,7 @@
 
 **Remember:** On a time scale, the delta integral of a continuous function over \[a,b\] is the ordinary integral of its extension filling each gap with the left-endpoint value.
 
-*True by definition.* MSC 34N05 (Dynamic equations on time scales or measure chains). arXiv math.CA. Level 4: research.
+*True by definition.* MSC 34N05 (Dynamic equations on time scales or measure chains). arXiv math.CA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** On a time scale, a closed subset of the real line, the delta integral of a continuous function over \[a,b\] is the ordinary integral of its step extension. The extension fills each gap with the function’s value at the gap’s left endpoint.
 

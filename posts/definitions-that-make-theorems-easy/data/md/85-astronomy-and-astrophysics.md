@@ -2,7 +2,7 @@
 
 **Remember:** Magnitude goes as −2.5 log₁₀ F, luminosity distance obeys F = L/(4πD²), and distance modulus is 5 log₁₀(D/(10 parsecs)).
 
-*True by definition.* MSC 85A04 (General questions in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.GA. Level 1: early undergraduate.
+*True by definition.* MSC 85A04 (General questions in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.GA. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Magnitude is −2.5 log₁₀ of flux plus a constant: apparent magnitude uses the observed flux, absolute magnitude the flux at 10 parsecs. Luminosity distance D is the distance for which inverse-square dilution of the luminosity L gives the observed flux F = L/(4πD²). The distance modulus is 5 log₁₀(D/(10 parsecs)).
 
@@ -18,7 +18,7 @@
 
 **Remember:** The redshift factor 1 + z is the ratio of received wavelength to emitted wavelength.
 
-*True by definition.* MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 1: early undergraduate.
+*True by definition.* MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 1: early undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The redshift factor 1 + z is the received wavelength divided by the emitted wavelength, a ratio used instead of the fractional change z.
 
@@ -34,7 +34,7 @@
 
 **Remember:** AB magnitude is −2.5 log₁₀(F/F₀) for filter-weighted frequency flux density F &gt; 0 and constant F₀, and an AB color subtracts two AB magnitudes.
 
-*True by definition.* MSC 85A04 (General questions in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.GA. Level 2: later undergraduate.
+*True by definition.* MSC 85A04 (General questions in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.GA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The AB magnitude in a filter is −2.5 log₁₀(F/F₀). Here F &gt; 0 is the flux density per unit frequency, averaged with the normalized filter response as weight. The reference F₀, about 3631 janskys, is the same for every filter (our own), and an AB color is the difference of two AB magnitudes.
 
@@ -52,7 +52,7 @@
 
 **Remember:** An orbit constant is a function of position and velocity constant along each star’s orbit, where stellar distribution is their density.
 
-*True by definition.* MSC 85A05 (Galactic and stellar dynamics). arXiv astro-ph.GA. Level 2: later undergraduate.
+*True by definition.* MSC 85A05 (Galactic and stellar dynamics). arXiv astro-ph.GA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An orbit constant, such as energy, is a function of position and velocity that keeps the same value all along each star’s orbit. The distribution of stars is their density in position and velocity.
 
@@ -68,7 +68,7 @@
 
 **Remember:** The squared buoyancy frequency N² = −a′(0) is the restoring buoyancy acceleration per unit adiabatic vertical displacement at equilibrium.
 
-*True by definition.* MSC 85A15 (Galactic and stellar structure). arXiv astro-ph.SR. Level 2: later undergraduate.
+*True by definition.* MSC 85A15 (Galactic and stellar structure). arXiv astro-ph.SR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Move a small parcel of stellar gas vertically by x without heat exchange, and let a(x) be its buoyancy acceleration. The squared buoyancy frequency is N² = −a′(0), the restoring acceleration per unit displacement at equilibrium. Despite its name, N² can be negative, and then buoyancy pushes the parcel further away.
 
@@ -84,7 +84,7 @@
 
 **Remember:** Eddington luminosity 4πGMc/κ is the radiated power where light’s outward push on gas of opacity κ balances the gravity of mass M.
 
-*True by definition.* MSC 85A25 (Radiative transfer in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.HE. Level 2: later undergraduate.
+*True by definition.* MSC 85A25 (Radiative transfer in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.HE. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a spherical source of mass M, the Eddington luminosity 4πGMc/κ is the radiated power at which light's outward push on gas balances gravity. Here κ is the opacity, the effective area per unit mass that light pushes on, and both push and pull fall as 1/r².
 
@@ -100,7 +100,7 @@
 
 **Remember:** Optical depth is minus the natural log of positive transmission, the surviving fraction of beam intensity at one wavelength.
 
-*True by definition.* MSC 85A25 (Radiative transfer in astronomy and astrophysics). arXiv astro-ph.SR. Level 2: later undergraduate.
+*True by definition.* MSC 85A25 (Radiative transfer in astronomy and astrophysics). arXiv astro-ph.SR. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Optical depth is minus the natural logarithm of transmission, the fraction of a beam's intensity at one wavelength that survives a region, for positive transmission. The logarithm turns multiplied fractions into added depths (our own).
 
@@ -116,7 +116,7 @@
 
 **Remember:** Comoving distance is proper distance on a constant cosmic time slice divided by the cosmic scale factor.
 
-*True by definition.* MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 2: later undergraduate.
+*True by definition.* MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Comoving distance is proper distance on a constant cosmic time slice divided by the scale factor, the common factor by which expansion stretches every length.
 
@@ -132,7 +132,7 @@
 
 **Remember:** Signed magnification is the local image-to-source angular area ratio for the image-to-source lens map, negative if orientation flips.
 
-*True by definition.* MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 2: later undergraduate.
+*True by definition.* MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A thin lens treats deflection as happening in one plane. Its lens map sends each observed image direction to the direction the source would have without deflection. Signed magnification is the local ratio of image to source angular area, taken negative when the lens map reverses orientation.
 
@@ -148,7 +148,7 @@
 
 **Remember:** Toomre’s ratio Q = cₛκ/(πGΣ) for a thin rotating gas disk weighs sound speed cₛ and radial oscillation frequency κ against mass per unit area Σ.
 
-*Makes the theorem clean to state or prove.* MSC 85A05 (Galactic and stellar dynamics). arXiv astro-ph.GA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 85A05 (Galactic and stellar dynamics). arXiv astro-ph.GA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a thin rotating gas disk, Toomre's ratio Q = cₛκ/(πGΣ) weighs the stabilizing effects of pressure and rotation against self-gravity. Here cₛ is sound speed, κ is the frequency of small radial oscillations about a circular orbit, and Σ is mass per unit area.
 
@@ -164,7 +164,7 @@
 
 **Remember:** In a static spherical star with G = c = 1 and areal radius r, enclosed mass m(r) sets the radial metric term to (dr)²/(1 − 2m(r)/r).
 
-*True by definition.* MSC 85A15 (Galactic and stellar structure). arXiv astro-ph.SR, gr-qc. Level 3: graduate.
+*True by definition.* MSC 85A15 (Galactic and stellar structure). arXiv astro-ph.SR, gr-qc. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Take a static spherical star with G = c = 1 and areal radius r, so that spheres have area 4πr². Its enclosed mass m(r) is defined by writing the radial metric term as (dr)²/(1 − 2m(r)/r). This is the same form as the exterior Schwarzschild term (dr)²/(1 − 2M/r), where M is the mass felt outside.
 
@@ -182,7 +182,7 @@
 
 **Remember:** A Newtonian polytrope obeys P = Kρ⁽¹⁺¹⁄ⁿ⁾ with K, n &gt; 0, using scaled density θ = (ρ/d)¹⁄ⁿ and radius ξ = r/a for a² = (n + 1)Kd⁽¹⁄ⁿ⁻¹⁾/(4πG).
 
-*Makes the theorem clean to state or prove.* MSC 85A15 (Galactic and stellar structure). arXiv astro-ph.SR. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 85A15 (Galactic and stellar structure). arXiv astro-ph.SR. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** A Newtonian polytrope is a star whose pressure P and density ρ obey P = Kρ⁽¹⁺¹⁄ⁿ⁾ with K, n &gt; 0. With central density d &gt; 0, its scaled density is θ = (ρ/d)¹⁄ⁿ and its scaled radius is ξ = r/a. The length unit a &gt; 0 is given by a² = (n + 1)K d⁽¹⁄ⁿ⁻¹⁾/(4πG).
 
@@ -200,7 +200,7 @@
 
 **Remember:** The Rosseland mean opacity is the reciprocal of the 1/κν average over positive frequencies weighted by Planck slope ∂Bν(T)/∂T.
 
-*True by definition.* MSC 85A25 (Radiative transfer in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.HE. Level 3: graduate.
+*True by definition.* MSC 85A25 (Radiative transfer in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.HE. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** At temperature T &gt; 0, let κν &gt; 0 be the opacity at frequency ν and w = ∂Bν(T)/∂T, with Bν the Planck spectrum. The Rosseland mean opacity is the reciprocal of the average of 1/κν over frequencies with weight w. For finite integrals, it is ∫w dν divided by ∫(w/κν) dν over positive frequencies.
 
@@ -216,7 +216,7 @@
 
 **Remember:** The angular power spectrum Cℓ of a spherical-harmonic random sky averages 𝔼\[\|aℓₘ\|²\] over all 2ℓ + 1 orders m from −ℓ to ℓ.
 
-*Makes the theorem clean to state or prove.* MSC 85A35 (Statistical astronomy), 85A40. arXiv astro-ph.CO. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 85A35 (Statistical astronomy), 85A40. arXiv astro-ph.CO. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Expand a square-integrable random sky in orthonormal spherical harmonics, with coefficient aℓₘ for degree ℓ and order m. The angular power spectrum Cℓ is the average of 𝔼\[\|aℓₘ\|²\] over the 2ℓ + 1 orders m from −ℓ through ℓ (our own).
 
@@ -232,7 +232,7 @@
 
 **Remember:** Conformal time η scales cosmic time by dη = dt/a, while comoving coordinates x divide the scale factor out of space.
 
-*True by definition.* MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 3: graduate.
+*True by definition.* MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Conformal time η divides each tick of cosmic time t by the current scale factor a, so dη = dt/a. Comoving coordinates x divide the expansion out of the spatial grid.
 
@@ -248,7 +248,7 @@
 
 **Remember:** Critical density is 3H²/(8πG) at light speed one, and the density parameter Ω is total energy density divided by critical density.
 
-*True by definition.* MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 3: graduate.
+*True by definition.* MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** With light speed one, the critical density is 3H²/(8πG), where the Hubble rate H is the relative growth rate of the scale factor. The density parameter Ω is total energy density, vacuum energy included, divided by critical density.
 
@@ -266,7 +266,7 @@
 
 **Remember:** Luminosity distance Dₗ matches flux to inverse-square dilution, while angular diameter distance Dₐ is √(projected area / solid angle).
 
-*True by definition.* MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 3: graduate.
+*True by definition.* MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Luminosity distance Dₗ explains observed flux by inverse-square dilution of emitted power. Angular diameter distance Dₐ explains observed angular size: it is the square root of projected source area divided by observed solid angle.
 
@@ -284,7 +284,7 @@
 
 **Remember:** The thermal photon occupation number at frequency ν and temperature T is 1/(exp(hν/(kT)) − 1).
 
-*True by definition.* MSC 85A40 (Astrophysical cosmology), 85A25. arXiv astro-ph.CO. Level 3: graduate.
+*True by definition.* MSC 85A40 (Astrophysical cosmology), 85A25. arXiv astro-ph.CO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The occupation number of thermal radiation is the mean number of photons in a state of frequency ν. At temperature T it is 1/(exp(hν/(kT)) − 1), with h and k Planck’s and Boltzmann’s constants. It depends on ν and T only through ν/T.
 
@@ -300,7 +300,7 @@
 
 **Remember:** For a lens with convergence κ ≠ 1 and shear γ, the reduced shear γ/(1 − κ) is the distortion revealed by image shapes.
 
-*True by definition.* MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 3: graduate.
+*True by definition.* MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a gravitational lens, convergence κ measures local focusing and shear γ measures directional stretching of images. Reduced shear γ/(1 − κ), for κ ≠ 1, is the part of the distortion that image shapes reveal (our own).
 

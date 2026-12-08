@@ -2,7 +2,7 @@
 
 **Remember:** For y(n+1) = a(n)y(n) + b(n) with a(n) ≠ 0, the product integrating factor is P(n) = a(0)a(1)⋯a(n−1) with P(0) = 1.
 
-*True by definition.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 1: early undergraduate.
+*True by definition.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Take the recurrence y(n+1) = a(n)y(n) + b(n) with every a(n) nonzero. Its product integrating factor P(n) is the accumulated product a(0)a(1)⋯a(n−1) of the multipliers, with P(0) = 1.
 
@@ -20,7 +20,7 @@
 
 **Remember:** The reduced denominator of a rational generating function P/Q is Q after canceling all common factors and normalizing Q(0) = 1.
 
-*True by definition.* MSC 39A06 (Linear difference equations), 05A15. arXiv math.CO, math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 39A06 (Linear difference equations), 05A15. arXiv math.CO, math.CA. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The reduced denominator of a sequence with rational generating function is Q in P/Q after every common factor cancels, normalized by Q(0) = 1.
 
@@ -36,7 +36,7 @@
 
 **Remember:** For nonzero μ ∈ ℂ, the binomial basis consists of the sequences bⱼ(n) = μⁿ binom(n,j) for j ≥ 0 and n ≥ 0.
 
-*True by definition.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** For a nonzero complex number μ, the binomial basis consists of the sequences bⱼ(n) = μⁿ binom(n,j) for j ≥ 0, indexed by n ≥ 0. Here binom(n,j) is the binomial coefficient, which is 0 for j &gt; n.
 
@@ -54,7 +54,7 @@
 
 **Remember:** A constant-coefficient recurrence takes the form P(S)y = 0 with forward shift (Sy)(n) = y(n+1), where S-polynomials multiply normally.
 
-*True by definition.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Write a constant-coefficient recurrence for sequences over a field as P(S)y = 0, where S is the forward shift (Sy)(n) = y(n+1). Polynomials in S multiply like ordinary polynomials, so every polynomial identity becomes an operator identity.
 
@@ -70,7 +70,7 @@
 
 **Remember:** The divided difference of tⁿ at A and B is the sum Aⁿ⁻¹ + Aⁿ⁻²B + ⋯ + Bⁿ⁻¹ of degree n−1 monomials, or 0 when n = 0.
 
-*Makes the theorem clean to state or prove.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** The divided difference of tⁿ at A and B is the sum Aⁿ⁻¹ + Aⁿ⁻²B + ⋯ + Bⁿ⁻¹ of all monomials of degree n−1, and zero for n = 0. It equals (Aⁿ − Bⁿ)/(A − B) when A ≠ B and nAⁿ⁻¹ when A = B, with no case split in the formula.
 
@@ -86,7 +86,7 @@
 
 **Remember:** The ordinary generating function of a sequence is the formal series ∑ aₙzⁿ, where delaying by k places multiplies the series by zᵏ.
 
-*True by definition.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 2: later undergraduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The ordinary generating function of a sequence over a field is the formal power series ∑ aₙzⁿ, with no convergence needed. Delaying the sequence by k places multiplies the series by zᵏ (our own).
 
@@ -102,7 +102,7 @@
 
 **Remember:** A recurrence y(n+2) = a(n)y(n+1) + b(n)y(n) is nondegenerate when b(n) ≠ 0, so each step multiplies the solutions' Casoratian determinant by −b(n).
 
-*Rules out counterexamples.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Call y(n+2) = a(n)y(n+1) + b(n)y(n) nondegenerate if every b(n) is nonzero, so each step can be reversed. The Casoratian of two solutions is the determinant of their values at n and n+1, and each step multiplies it by −b(n).
 
@@ -120,7 +120,7 @@
 
 **Remember:** For the recurrence P(S)y = f with forward shift S, a nonzero real μ is nonresonant when P(μ) ≠ 0.
 
-*Rules out counterexamples.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Write a real constant-coefficient recurrence as P(S)y = f, where S is the forward shift (Sy)ₙ = yₙ₊₁. A nonzero real μ is nonresonant if P(μ) ≠ 0, so μⁿ does not solve the homogeneous equation.
 
@@ -138,7 +138,7 @@
 
 **Remember:** For real or complex r and j ≥ 0, the basis sequence uⱼ has nth term equal to the coefficient of tʲ in (r + t)ⁿ.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 2: later undergraduate. Mechanism: Calibrate Singular Edge Cases.
 
 **Definition.** For a real or complex number r and each integer j ≥ 0, the sequence uⱼ has nth term the coefficient of tʲ in (r + t)ⁿ. This coefficient is binom(n,j)rⁿ⁻ʲ for r ≠ 0. For r = 0 it is 1 when n = j and 0 otherwise.
 
@@ -154,7 +154,7 @@
 
 **Remember:** The transition matrix T(n,k) is A(n−1)⋯A(k) for n &gt; k and I for n = k, propagating a state from step k to step n.
 
-*True by definition.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For matrices A(n), define the transition matrix T(n,k) as A(n−1)⋯A(k) when n &gt; k, and the identity when n = k. It carries a state at step k to step n when there is no forcing.
 
@@ -172,7 +172,7 @@
 
 **Remember:** The step partial sum B(t) is the sum of b(k) over m &lt; k ≤ t, a step function jumping by b(k) at integers and constant in between.
 
-*True by definition.* MSC 39A12 (Discrete version of topics in analysis). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 39A12 (Discrete version of topics in analysis). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For values b(m+1), …, b(n), the step partial sum B(t) is the sum of b(k) over m &lt; k ≤ t. It is a step function of real t that jumps by b(k) at each integer k and is constant in between.
 
@@ -188,7 +188,7 @@
 
 **Remember:** For 0 &lt; q &lt; 1 and \|(1 − q)x\| &lt; 1, the q-exponential E(x) is the infinite product ∏ₖ≥₀ 1/(1 − (1 − q)xqᵏ).
 
-*True by definition.* MSC 39A13 (Difference equations, scaling (q-differences)). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 39A13 (Difference equations, scaling (q-differences)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Fix 0 &lt; q &lt; 1. For \|(1 − q)x\| &lt; 1, the q-exponential E(x) is the infinite product of 1/(1 − (1 − q)xqᵏ) over k ≥ 0.
 
@@ -204,7 +204,7 @@
 
 **Remember:** For 0 &lt; q &lt; 1, the Jackson integral of f from 0 to x &gt; 0 is ∑ₖ≥₀ (1 − q)xqᵏ f(xqᵏ), and 0 at x = 0.
 
-*True by definition.* MSC 39A13 (Difference equations, scaling (q-differences)). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 39A13 (Difference equations, scaling (q-differences)). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For 0 &lt; q &lt; 1 and x &gt; 0, the Jackson integral of f from 0 to x is ∑ₖ≥₀ (1 − q)xqᵏ f(xqᵏ), a sum over the grid x, qx, q²x, … with each point weighted by the gap below it. At x = 0 its value is zero.
 
@@ -220,7 +220,7 @@
 
 **Remember:** For yₙ = Fₙ(yₙ₋₁), the sequence update maps bounded y to (Fₙ(yₙ₋₁))ₙ, making bounded solutions its fixed points under supremum distance.
 
-*Makes the theorem clean to state or prove.* MSC 39A22 (Growth, boundedness, comparison of solutions to difference equations), 39A05. arXiv math.DS. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 39A22 (Growth, boundedness, comparison of solutions to difference equations), 39A05. arXiv math.DS. Level 2: later undergraduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a recurrence yₙ = Fₙ(yₙ₋₁) over all integers n, the sequence update sends a bounded sequence y to the sequence with nth entry Fₙ(yₙ₋₁). The bounded solutions on all integer times are exactly the fixed points of this update (our own). The supremum distance between two bounded sequences is the least upper bound of the distances between their entries.
 
@@ -238,7 +238,7 @@
 
 **Remember:** An entire solution satisfies a recurrence at all integer times, and the recurrence repeats after p steps when its rule at n + p equals that at n.
 
-*True by definition.* MSC 39A23 (Periodic solutions of difference equations). arXiv math.DS. Level 2: later undergraduate.
+*True by definition.* MSC 39A23 (Periodic solutions of difference equations). arXiv math.DS. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** An entire solution of a recurrence is a sequence indexed by all integers that satisfies the recurrence at every integer time. The recurrence repeats after p steps if its rule at time n + p is the same as its rule at time n, for every n.
 
@@ -256,7 +256,7 @@
 
 **Remember:** The Green matrix G = L⁻¹ of an invertible boundary-value difference operator L has unit-forcing solutions as columns and turns Ly = N(y) into y = GN(y).
 
-*Makes the theorem clean to state or prove.* MSC 39A27 (Boundary value problems for difference equations). arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 39A27 (Boundary value problems for difference equations). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For an invertible linear difference operator L with fixed homogeneous boundary conditions, the Green matrix G is L⁻¹. Column k is the solution for a unit forcing at k, and G turns Ly = N(y) into the fixed-point problem y = GN(y) (our own).
 
@@ -274,7 +274,7 @@
 
 **Remember:** For an order-d linear recurrence, the companion matrix C advances the state of d consecutive terms by one step, with characteristic roots as eigenvalues.
 
-*Makes the theorem clean to state or prove.* MSC 39A30 (Stability theory for difference equations), 39A06. arXiv math.DS. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 39A30 (Stability theory for difference equations), 39A06. arXiv math.DS. Level 2: later undergraduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Take d consecutive terms of an order-d homogeneous linear constant-coefficient recurrence as its state, and let the companion matrix C advance the state by one step. Every solution is then read off from the powers of C, and the eigenvalues of C are the characteristic roots.
 
@@ -290,7 +290,7 @@
 
 **Remember:** The angle coordinate of x ∈ \[0, 1\] is the angle θ ∈ \[0, π/2\] satisfying x = sin²θ.
 
-*True by definition.* MSC 39A33 (Chaotic behavior of solutions of difference equations). arXiv math.DS. Level 2: later undergraduate.
+*True by definition.* MSC 39A33 (Chaotic behavior of solutions of difference equations). arXiv math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The angle coordinate of a number x in \[0, 1\] is the angle θ in \[0, π/2\] with x = sin²θ.
 
@@ -306,7 +306,7 @@
 
 **Remember:** For (az + b)/(cz + d) with ad − bc ≠ 0 and distinct finite fixed points α, β, the fixed-point coordinate w = (z − α)/(z − β) sends α to 0 and β to ∞.
 
-*True by definition.* MSC 39A45 (Difference equations in the complex domain). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 39A45 (Difference equations in the complex domain). arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Let f(z) = (az + b)/(cz + d) with ad − bc ≠ 0 have two distinct finite fixed points α and β. The fixed-point coordinate of z is w = (z − α)/(z − β), which sends α to 0 and β to ∞.
 
@@ -322,7 +322,7 @@
 
 **Remember:** The falling power (x)ₘ is the product x(x − 1)⋯(x − m + 1) of m descending factors, with (x)₀ = 1.
 
-*True by definition.* MSC 39A70 (Difference operators), 05A10. arXiv math.CO. Level 2: later undergraduate.
+*True by definition.* MSC 39A70 (Difference operators), 05A10. arXiv math.CO. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The falling power (x)ₘ is the product x(x − 1)⋯(x − m + 1) of m factors that step down by one, with (x)₀ = 1.
 
@@ -338,7 +338,7 @@
 
 **Remember:** An Abel coordinate for a map T is a real function h satisfying h(T(x)) = h(x) + 1 at every step.
 
-*Rules out counterexamples.* MSC 39B12 (Iteration theory, iterative and composite equations). arXiv math.DS. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 39B12 (Iteration theory, iterative and composite equations). arXiv math.DS. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** An Abel coordinate for a map T is a real function h that rises by exactly one at each step, h(T(x)) = h(x) + 1. It need not be one-to-one.
 
@@ -356,7 +356,7 @@
 
 **Remember:** The angle of a real number x is θ with tan θ = x, identifying angles that differ by π.
 
-*Makes the theorem clean to state or prove.* MSC 39B22 (Functional equations for real functions). arXiv math.CA. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 39B22 (Functional equations for real functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The angle of a real number x is the θ with tan θ = x, where angles that differ by π count as the same. Every such angle except π/2 comes from exactly one real number.
 
@@ -374,7 +374,7 @@
 
 **Remember:** A function f: ℝ → ℝ is additive when f(x + y) = f(x) + f(y) for all x, y ∈ ℝ.
 
-*Rules out counterexamples.* MSC 39B22 (Functional equations for real functions). arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 39B22 (Functional equations for real functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A function f from ℝ to ℝ is additive if f(x + y) = f(x) + f(y) for all real x and y, which forces f(q) = qf(1) for every rational q.
 
@@ -390,7 +390,7 @@
 
 **Remember:** The averaging operator Aₐ sends f(x) to the mean of f((x + k)/a) for 0 ≤ k &lt; a, and the degree n Raabe equation is Aₐf = a⁻ⁿf.
 
-*True by definition.* MSC 39B22 (Functional equations for real functions). arXiv math.CA. Level 2: later undergraduate.
+*True by definition.* MSC 39B22 (Functional equations for real functions). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a positive integer a, the averaging operator Aₐ replaces f(x) by the mean of f((x + k)/a) over k = 0, …, a − 1. The degree n Raabe equation at scale a is Aₐf = a⁻ⁿf.
 
@@ -408,7 +408,7 @@
 
 **Remember:** A real sequence is subadditive when aₘ₊ₙ ≤ aₘ + aₙ for all positive integers m and n.
 
-*Rules out counterexamples.* MSC 39B62 (Functional inequalities, including subadditivity, convexity, etc.). arXiv math.CA. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 39B62 (Functional inequalities, including subadditivity, convexity, etc.). arXiv math.CA. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A real sequence is subadditive if aₘ₊ₙ ≤ aₘ + aₙ for all positive m and n, so joining two blocks costs at most the sum of their costs.
 
@@ -426,7 +426,7 @@
 
 **Remember:** For a finite positive measure μ and polynomial P &gt; 0 on compact K ⊂ ℝ, the divided measure is dμ(t)/P(t) with moments ∫ tⁿ/P(t) dμ(t).
 
-*True by definition.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let μ be a finite positive measure on a compact set K in ℝ, with moments aₙ = ∫ tⁿ dμ(t). For a polynomial P positive on K, the divided measure is dμ(t)/P(t), and its moments are bₙ = ∫ tⁿ/P(t) dμ(t).
 
@@ -444,7 +444,7 @@
 
 **Remember:** The exponential generating series ∑ aₙzⁿ/n! turns binomial convolution ∑ binom(n,k)aₖbₙ₋ₖ into ordinary series multiplication.
 
-*Makes the theorem clean to state or prove.* MSC 39A06 (Linear difference equations). arXiv math.CO. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 39A06 (Linear difference equations). arXiv math.CO. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The exponential generating series of a sequence a is ∑ aₙzⁿ/n!. Dividing by factorials makes binomial convolution, the sum of binom(n,k)aₖbₙ₋ₖ over 0 ≤ k ≤ n, into ordinary multiplication of these series.
 
@@ -462,7 +462,7 @@
 
 **Remember:** The discrete generating series ∑ aₙBₙ(z)tⁿ uses falling factorials Bₙ(z) = z(z − 1)⋯(z − n + 1), with θg(z) = z(g(z) − g(z − 1)) acting coefficientwise.
 
-*True by definition.* MSC 39A06 (Linear difference equations), 39A70. arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 39A06 (Linear difference equations), 39A70. arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The falling factorial is Bₙ(z) = z(z − 1)⋯(z − n + 1), with B₀(z) = 1. The discrete generating series of a sequence a is the formal series ∑ aₙBₙ(z)tⁿ. The operator θ sends g(z) to z(g(z) − g(z − 1)) and acts on each coefficient of the series.
 
@@ -480,7 +480,7 @@
 
 **Remember:** A linear recurrence over characteristic zero is nondegenerate when its minimal polynomial has nonzero roots and no two distinct roots have a root-of-unity ratio.
 
-*Rules out counterexamples.* MSC 39A06 (Linear difference equations). arXiv math.NT. Level 3: graduate.
+*Rules out counterexamples.* MSC 39A06 (Linear difference equations). arXiv math.NT. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A linear recurrence sequence over a field of characteristic zero is nondegenerate if its minimal polynomial has nonzero roots and no ratio of two distinct roots is a root of unity. Equivalently, distinct roots stay distinct after raising them to any common positive power.
 
@@ -498,7 +498,7 @@
 
 **Remember:** On a finite lattice with rates r(x,y) ≥ 0, positive weights w are reversible when w(x)r(x,y) = w(y)r(y,x) balances every edge.
 
-*True by definition.* MSC 39A14 (Partial difference equations), 33C50. arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 39A14 (Partial difference equations), 33C50. arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** On a finite lattice, let Lf(x) = ∑ᵧ r(x,y)(f(x) − f(y)) with nonnegative rates r. Positive weights w are reversible if w(x)r(x,y) = w(y)r(y,x), so each edge carries the same weighted rate in both directions.
 
@@ -516,7 +516,7 @@
 
 **Remember:** For xₙ₊₁ = Aₙxₙ, the residual is wₙ = xₙ₊₁ − Aₙxₙ, and admissibility means one L gives every bounded w a sequence z with residual w and supₙ\|zₙ\| ≤ L supₙ\|wₙ\|.
 
-*True by definition.* MSC 39A30 (Stability theory for difference equations), 39A06. arXiv math.DS. Level 3: graduate.
+*True by definition.* MSC 39A30 (Stability theory for difference equations), 39A06. arXiv math.DS. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For the linear recurrence xₙ₊₁ = Aₙxₙ on integer times, the residual of a sequence x is wₙ = xₙ₊₁ − Aₙxₙ. The recurrence is admissible for bounded errors if one constant L works for every bounded w: some z has residual w and supₙ\|zₙ\| ≤ L supₙ\|wₙ\|.
 
@@ -534,7 +534,7 @@
 
 **Remember:** A square complex matrix is hyperbolic when no eigenvalue has modulus 1, splitting the space into forward-shrinking and backward-shrinking directions.
 
-*Rules out counterexamples.* MSC 39A30 (Stability theory for difference equations). arXiv math.DS. Level 3: graduate.
+*Rules out counterexamples.* MSC 39A30 (Stability theory for difference equations). arXiv math.DS. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A square complex matrix A is hyperbolic if no eigenvalue has modulus one. Then the space splits into directions that shrink under forward iteration and directions that shrink under backward iteration.
 
@@ -552,7 +552,7 @@
 
 **Remember:** For continuous f on ℂ, scalar u, and Tₛ(z) = u(s)f(z), F(s) is the limit of Tₛ₋₁ ∘ ⋯ ∘ Tₛ₋ₙ(z) as n → ∞ for fixed z, when it exists.
 
-*True by definition.* MSC 39A45 (Difference equations in the complex domain), 39B12. arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 39A45 (Difference equations in the complex domain), 39B12. arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For continuous f on ℂ and a scalar function u, let Tₛ(z) = u(s)f(z). For fixed z, F(s) is the limit, when it exists, of Tₛ₋₁ ∘ ⋯ ∘ Tₛ₋ₙ(z) as n → ∞, so the outermost map is always the latest one.
 
@@ -570,7 +570,7 @@
 
 **Remember:** A Laplace representation writes f(z) as the integral of exp(−zt)g(t) over t ≥ 0 for some g, and the step-h forward difference is f(z + h) − f(z).
 
-*True by definition.* MSC 39A70 (Difference operators), 44A10. arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 39A70 (Difference operators), 44A10. arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** A function f has a Laplace representation if f(z) is the integral of exp(−zt)g(t) over t ≥ 0, for some function g. The forward difference of f with step h is f(z + h) − f(z).
 
@@ -588,7 +588,7 @@
 
 **Remember:** For analytic h near fixed point a with h(z) − a starting at order d ≥ 2, a Böttcher coordinate is locally invertible analytic φ with φ(a) = 0 and φ(h(z)) = φ(z)ᵈ.
 
-*True by definition.* MSC 39B12 (Iteration theory, iterative and composite equations). arXiv math.DS. Level 3: graduate.
+*True by definition.* MSC 39B12 (Iteration theory, iterative and composite equations). arXiv math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Let h be analytic near a fixed point a, with h(z) − a starting at order d ≥ 2. A Böttcher coordinate is a locally invertible analytic map φ with φ(a) = 0 that turns h into the power map, φ(h(z)) = φ(z)ᵈ.
 
@@ -606,7 +606,7 @@
 
 **Remember:** For holomorphic f near 0 with f(0) = 0, f′(0) = λ, and 0 &lt; \|λ\| &lt; 1, the Koenigs function h is the limit of fⁿ(z)/λⁿ.
 
-*True by definition.* MSC 39B12 (Iteration theory, iterative and composite equations), 39B32. arXiv math.DS, math.CA. Level 3: graduate.
+*True by definition.* MSC 39B12 (Iteration theory, iterative and composite equations), 39B32. arXiv math.DS, math.CA. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Let f be holomorphic near zero with f(0) = 0 and f′(0) = λ, where 0 &lt; \|λ\| &lt; 1. The Koenigs function h is the limit of fⁿ(z)/λⁿ, the nth iterate rescaled by its expected shrinking factor.
 
@@ -624,7 +624,7 @@
 
 **Remember:** An Abel coordinate for continuous strictly increasing F on \[a, b\] with F(x) &gt; x on \[a, b) satisfies h(F(x)) = h(x) + 1, extending a bijection \[a, F(a)\] → \[0, 1\].
 
-*True by definition.* MSC 39B12 (Iteration theory, iterative and composite equations). arXiv math.DS. Level 3: graduate.
+*True by definition.* MSC 39B12 (Iteration theory, iterative and composite equations). arXiv math.DS. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Let F be a continuous strictly increasing self-map of \[a, b\] with F(x) &gt; x for a ≤ x &lt; b. An Abel coordinate for F is a function h on \[a, b) with h(F(x)) = h(x) + 1. To build one, pick a continuous increasing bijection h from \[a, F(a)\] onto \[0, 1\], and set h(Fⁿ(x)) = h(x) + n.
 
@@ -642,7 +642,7 @@
 
 **Remember:** For p ≥ 1, the diagonal of a symmetric real function F on ℝᵖ additive in each variable is f(x) = F(x, …, x).
 
-*True by definition.* MSC 39B22 (Functional equations for real functions), 39A70. arXiv math.CA. Level 3: graduate.
+*True by definition.* MSC 39B22 (Functional equations for real functions), 39A70. arXiv math.CA. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For p ≥ 1, let F be a symmetric real function on ℝᵖ that is additive in each variable. Its diagonal is the function f(x) = F(x, …, x) of one real variable.
 
@@ -660,7 +660,7 @@
 
 **Remember:** For continuous 1-periodic f, the Raabe equation sets the average of f((x + j)/a) over 0 ≤ j &lt; a to a⁻ⁿf(x), with rescaled Fourier coefficients uₖ = \|k\|ⁿcₖ for k ≠ 0.
 
-*Makes the theorem clean to state or prove.* MSC 39B22 (Functional equations for real functions), 42A16. arXiv math.CA. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 39B22 (Functional equations for real functions), 42A16. arXiv math.CA. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** Let f be continuous and 1-periodic, with Fourier coefficients cₖ = ∫₀¹ f(x)exp(−2πikx) dx. The rescaled coefficients are uₖ = \|k\|ⁿcₖ for k ≠ 0. The Raabe equation at scale a asks the average of f((x + j)/a) over j = 0, …, a − 1 to equal a⁻ⁿf(x).
 
@@ -678,7 +678,7 @@
 
 **Remember:** An abelian group G is 2-divisible when every x ∈ G equals 2y for some y ∈ G, making the subgroup of doubles 2G all of G.
 
-*Rules out counterexamples.* MSC 39B52 (Functional equations for functions with more general domains and/or ranges). arXiv math.CA. Level 4: research.
+*Rules out counterexamples.* MSC 39B52 (Functional equations for functions with more general domains and/or ranges). arXiv math.CA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** An abelian group G is 2-divisible if every element is a double: each x in G equals 2y for some y in G. Then the subgroup of doubles 2G is all of G, so it has only one coset.
 
@@ -696,7 +696,7 @@
 
 **Remember:** For α &lt; 0 and f on (0, 1), the homogeneous extension F(u, v) = (u + v)ᵅ f(v/(u + v)) for u, v &gt; 0 scales as F(tu, tv) = tᵅF(u, v).
 
-*Makes the theorem clean to state or prove.* MSC 39B82 (Stability, separation, extension, and related topics for functional equations). arXiv math.CA. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 39B82 (Stability, separation, extension, and related topics for functional equations). arXiv math.CA. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Fix α &lt; 0 and a real function f on (0,1). Its homogeneous extension is F(u,v) = (u+v)ᵅ f(v/(u+v)) for u, v &gt; 0. It satisfies F(tu,tv) = tᵅF(u,v), so a quantity bounded on the line u+v = 1 decays like (u+v)ᵅ far out.
 

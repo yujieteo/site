@@ -2,7 +2,7 @@
 
 **Remember:** A function on a convex domain is convex when, on every domain segment, its graph lies on or below the chord between its end values.
 
-*True by definition.* MSC 90C25 (Convex programming), 52A41. arXiv math.OC. Level 1: early undergraduate.
+*True by definition.* MSC 90C25 (Convex programming), 52A41. arXiv math.OC. Level 1: early undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A function on a convex domain is convex if, on every segment in the domain, its graph lies on or below the chord joining its end values.
 
@@ -20,7 +20,7 @@
 
 **Remember:** For nonnegative demand D with F(x) = P(D ≤ x), the generalized quantile at p ∈ (0, 1) is the smallest x satisfying F(x) ≥ p.
 
-*Rules out counterexamples.* MSC 90B05 (Inventory, storage, reservoirs). arXiv math.OC. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 90B05 (Inventory, storage, reservoirs). arXiv math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For nonnegative demand D with distribution function F(x) = P(D ≤ x), the generalized quantile at level p in (0, 1) is the smallest x with F(x) ≥ p. It exists even where F jumps over p, so that no x has F(x) = p.
 
@@ -38,7 +38,7 @@
 
 **Remember:** Observed customer time is the total time customers spend inside an observation window, summing each stay clipped to the window.
 
-*True by definition.* MSC 90B22 (Queues and service in operations research). arXiv math.PR. Level 2: later undergraduate.
+*True by definition.* MSC 90B22 (Queues and service in operations research). arXiv math.PR. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Observed customer time is the total time customers spend inside the observation window: each customer's stay clipped to the window, summed. It is one block of customer–time pairs, which can be counted by customer or by clock time.
 
@@ -56,7 +56,7 @@
 
 **Remember:** In an initially empty arrival-order queue, the walk adds service times minus interarrival times, and the reflected walk subtracts its minimum from 0 onward.
 
-*True by definition. Confidence: medium.* MSC 90B22 (Queues and service in operations research). arXiv math.PR. Level 2: later undergraduate.
+*True by definition. Confidence: medium.* MSC 90B22 (Queues and service in operations research). arXiv math.PR. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Take a single-server queue that starts empty and serves in arrival order. Its walk adds each customer's service time and subtracts the time to the next arrival. The reflected walk is the walk minus its lowest value so far, including the starting zero.
 
@@ -74,7 +74,7 @@
 
 **Remember:** A project network is a finite acyclic digraph of duration-weighted task edges on start-to-finish paths, with events occurring once incoming tasks finish.
 
-*True by definition.* MSC 90B35 (Deterministic scheduling theory in operations research). arXiv cs.DS. Level 2: later undergraduate.
+*True by definition.* MSC 90B35 (Deterministic scheduling theory in operations research). arXiv cs.DS. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A project network draws tasks as edges of a finite acyclic directed graph, weighted by duration, and events as vertices. Every edge lies on a path from the single start event to the single finish event. Each event happens as soon as all its incoming tasks are done, and every ready task starts at once.
 
@@ -92,7 +92,7 @@
 
 **Remember:** On one processor with costless preemption for jobs with release times and deadlines, the earliest deadline rule always runs an available job due soonest.
 
-*Rules out counterexamples.* MSC 90B35 (Deterministic scheduling theory in operations research). arXiv cs.DS. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 90B35 (Deterministic scheduling theory in operations research). arXiv cs.DS. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Independent jobs, each with a release time and a deadline, run on one processor. Preemption lets a job pause and resume at no cost, and the earliest deadline rule always runs a ready job with the earliest deadline.
 
@@ -110,7 +110,7 @@
 
 **Remember:** A whole assignment pairs each worker with a distinct job, while a fractional assignment is a nonnegative square worker-job matrix with all rows and columns summing to 1.
 
-*True by definition.* MSC 90B80 (Discrete location and assignment). arXiv cs.DS. Level 2: later undergraduate.
+*True by definition.* MSC 90B80 (Discrete location and assignment). arXiv cs.DS. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** A whole assignment pairs each worker with a different job. A fractional assignment is a nonnegative square matrix whose rows and columns each sum to one, with one row per worker and one column per job.
 
@@ -126,7 +126,7 @@
 
 **Remember:** For Ax = b with x ≥ 0, a feasible point is basic when the columns of A at its positive entries are linearly independent.
 
-*Makes the theorem clean to state or prove.* MSC 90C05 (Linear programming), 90C49. arXiv math.OC. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 90C05 (Linear programming), 90C49. arXiv math.OC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A linear program in standard form minimizes cᵀx subject to Ax = b and x ≥ 0. A feasible point is basic if the columns of A at its positive entries are linearly independent.
 
@@ -142,7 +142,7 @@
 
 **Remember:** For Ax = b, x ≥ 0 with m independent rows, a feasible basis of m independent columns makes its zero-padded solution ≥ 0, with prices Aᵀy = c on it and reduced costs c − Aᵀy.
 
-*True by definition.* MSC 90C05 (Linear programming), 90C46. arXiv math.OC. Level 2: later undergraduate.
+*True by definition.* MSC 90C05 (Linear programming), 90C46. arXiv math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For maximizing c·x under Ax = b and x ≥ 0, with m independent rows, a basis is a set of m independent columns. Its basic solution sets the other variables to zero, and the basis is feasible if this solution is nonnegative. The basis prices y make Aᵀy equal to c on the basic columns, and the reduced costs are c − Aᵀy.
 
@@ -158,7 +158,7 @@
 
 **Remember:** For maximizing c·x over Ax ≤ b and x ≥ 0, the dual minimizes b·y over Aᵀy ≥ c and y ≥ 0, and a shadow price vector is an optimal dual solution y.
 
-*True by definition.* MSC 90C05 (Linear programming), 90C46. arXiv math.OC. Level 2: later undergraduate.
+*True by definition.* MSC 90C05 (Linear programming), 90C46. arXiv math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For maximizing c·x under Ax ≤ b and x ≥ 0, the dual program minimizes b·y over y ≥ 0 with Aᵀy ≥ c. A shadow price vector is an optimal solution y of the dual program.
 
@@ -174,7 +174,7 @@
 
 **Remember:** After scaling rows so b ≥ 0, the auxiliary linear program minimizes the sum of artificial variables a ≥ 0 subject to Ax + a = b and x ≥ 0.
 
-*True by definition.* MSC 90C05 (Linear programming). arXiv math.OC. Level 2: later undergraduate.
+*True by definition.* MSC 90C05 (Linear programming). arXiv math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** To test whether Ax = b has a solution x ≥ 0, first multiply rows by −1 where needed so that b ≥ 0. The auxiliary linear program adds one artificial variable per equation, giving Ax + a = b with x ≥ 0 and a ≥ 0. It minimizes the sum of the artificial variables.
 
@@ -190,7 +190,7 @@
 
 **Remember:** The dual of maximizing c·x under Ax ≤ b and x ≥ 0 minimizes b·y over nonnegative constraint weights y with Aᵀy ≥ c.
 
-*True by definition.* MSC 90C05 (Linear programming). arXiv math.OC. Level 2: later undergraduate.
+*True by definition.* MSC 90C05 (Linear programming). arXiv math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The dual of maximizing c·x under Ax ≤ b and x ≥ 0 puts a nonnegative weight on each constraint row, giving a vector y. The weights are feasible if Aᵀy ≥ c, so that the combined row dominates the objective. The dual minimizes b·y over feasible weights.
 
@@ -206,7 +206,7 @@
 
 **Remember:** The convex hull of finitely many vectors is the set of their weighted averages using nonnegative weights summing to 1.
 
-*Makes the theorem clean to state or prove.* MSC 90C05 (Linear programming), 52A20. arXiv math.OC. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 90C05 (Linear programming), 52A20. arXiv math.OC. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The convex hull of finitely many vectors is the set of their weighted averages with nonnegative weights summing to one.
 
@@ -222,7 +222,7 @@
 
 **Remember:** A free variable in a linear program is unconstrained in sign, written u − v with u, v ≥ 0 so its dual constraint a·y ≥ c appears with both signs.
 
-*True by definition.* MSC 90C05 (Linear programming). arXiv math.OC. Level 2: later undergraduate.
+*True by definition.* MSC 90C05 (Linear programming). arXiv math.OC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A free variable of a linear program may take any real value. Write it as u − v with u, v ≥ 0, so its column a and objective coefficient c appear twice, once with each sign. In the dual of a maximization with constraints Ax ≤ b, each nonnegative variable gives the constraint a·y ≥ c on the prices y.
 
@@ -238,7 +238,7 @@
 
 **Remember:** For Ax = b with m independent rows, a feasible basis of m independent columns is nondegenerate when setting nonbasic variables to 0 leaves every basic variable &gt; 0.
 
-*Rules out counterexamples.* MSC 90C05 (Linear programming). arXiv math.OC. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 90C05 (Linear programming). arXiv math.OC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** For Ax = b with m linearly independent rows, a basis is a set of m independent columns. Setting the other variables to zero fixes the basic variables, and the basis is feasible if they are nonnegative. A feasible basis is nondegenerate if every basic variable is strictly positive.
 
@@ -256,7 +256,7 @@
 
 **Remember:** A simplex dictionary expresses each basic variable as its current value minus fixed rates times the nonbasic variables, which start at 0 with all variables nonnegative.
 
-*True by definition.* MSC 90C05 (Linear programming). arXiv math.OC. Level 2: later undergraduate.
+*True by definition.* MSC 90C05 (Linear programming). arXiv math.OC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A simplex dictionary solves the equality constraints for the basic variables, writing each as its current value minus fixed rates times the nonbasic variables. At the current solution the nonbasic variables are zero, and every variable must stay nonnegative.
 
@@ -272,7 +272,7 @@
 
 **Remember:** For x, y ≥ 0, the symmetric dual swaps max c·x under Ax ≤ b with min b·y under Aᵀy ≥ c by transposing A, swapping b and c, and flipping optimization and ≤/≥.
 
-*True by definition.* MSC 90C05 (Linear programming). arXiv math.OC. Level 2: later undergraduate.
+*True by definition.* MSC 90C05 (Linear programming). arXiv math.OC. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** For nonnegative variables, the symmetric dual of maximizing c·x subject to Ax ≤ b is minimizing b·y subject to Aᵀy ≥ c. The dual of such a minimization is defined by the same rule in reverse. Each rule transposes the matrix, swaps the objective vector with the bound vector, and flips max with min and ≤ with ≥.
 
@@ -288,7 +288,7 @@
 
 **Remember:** For max c·x under Ax ≤ b, x ≥ 0 and dual min b·y under Aᵀy ≥ c, y ≥ 0, the slacks are margins b − Ax paired with y and Aᵀy − c paired with x.
 
-*True by definition.* MSC 90C05 (Linear programming), 90C46. arXiv math.OC. Level 2: later undergraduate.
+*True by definition.* MSC 90C05 (Linear programming), 90C46. arXiv math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** For maximizing c·x with Ax ≤ b, x ≥ 0, the dual minimizes b·y with Aᵀy ≥ c, y ≥ 0. The slacks are the unused margins b − Ax and Aᵀy − c. Each entry of b − Ax corresponds to an entry of y, and each entry of Aᵀy − c to an entry of x.
 
@@ -304,7 +304,7 @@
 
 **Remember:** A matrix is totally unimodular if every square submatrix has determinant 0, 1, or −1.
 
-*True by definition.* MSC 90C10 (Integer programming), 90C57, 05B20. arXiv math.OC, math.CO. Level 2: later undergraduate.
+*True by definition.* MSC 90C10 (Integer programming), 90C57, 05B20. arXiv math.OC, math.CO. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A matrix is totally unimodular if every square submatrix has determinant 0, 1 or −1.
 
@@ -322,7 +322,7 @@
 
 **Remember:** A convex program minimizes a convex objective on a convex domain subject to convex inequalities g(x) ≤ 0 and affine equalities a·x = b.
 
-*Rules out counterexamples.* MSC 90C25 (Convex programming), 52A41. arXiv math.OC. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 90C25 (Convex programming), 52A41. arXiv math.OC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A convex program minimizes a convex function on a convex domain under two kinds of constraint. The inequalities are g(x) ≤ 0 with each g convex, and the equalities a·x = b are affine.
 
@@ -338,7 +338,7 @@
 
 **Remember:** The epigraph of f is all pairs (x, t) with t ≥ f(x), and epigraph form minimizes t under the old constraints plus t ≥ f(x).
 
-*Makes the theorem clean to state or prove.* MSC 90C25 (Convex programming), 52A41. arXiv math.OC. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 90C25 (Convex programming), 52A41. arXiv math.OC. Level 2: later undergraduate. Mechanism: Lift to Enriched Space.
 
 **Definition.** The epigraph of a function f is the set of pairs (x, t) with t ≥ f(x). The epigraph form of minimizing f adds the variable t and minimizes t subject to the old constraints and t ≥ f(x).
 
@@ -354,7 +354,7 @@
 
 **Remember:** The projection of x onto nonempty closed convex C is p ∈ C satisfying the normal inequality (x − p)·(z − p) ≤ 0 for all z ∈ C.
 
-*True by definition.* MSC 90C25 (Convex programming), 52A20. arXiv math.OC. Level 2: later undergraduate.
+*True by definition.* MSC 90C25 (Convex programming), 52A20. arXiv math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The projection of a point x onto a nonempty closed convex set C is the point p of C that satisfies the normal inequality. The normal inequality is (x − p)·(z − p) ≤ 0 for every z in C. It says that x − p makes no acute angle with any direction from p into C.
 
@@ -370,7 +370,7 @@
 
 **Remember:** For min f under gᵢ(x) ≤ 0 and hⱼ(x) = 0, Karush–Kuhn–Tucker asks for feasible x, multipliers λᵢ ≥ 0 vanishing when gᵢ(x) &lt; 0, and μⱼ with zero x-gradient of f + ∑λᵢgᵢ + ∑μⱼhⱼ.
 
-*Makes the theorem clean to state or prove.* MSC 90C25 (Convex programming), 90C46. arXiv math.OC. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 90C25 (Convex programming), 90C46. arXiv math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** To minimize f subject to gᵢ(x) ≤ 0 and hⱼ(x) = 0, form the Lagrangian f + ∑λᵢgᵢ + ∑μⱼhⱼ with weights λᵢ and μⱼ. The Karush–Kuhn–Tucker conditions ask for a feasible x and weights at which the Lagrangian has zero gradient in x. Each λᵢ must be nonnegative, and zero when gᵢ(x) &lt; 0.
 
@@ -386,7 +386,7 @@
 
 **Remember:** On a convex set, h is strongly quasiconvex with modulus γ &gt; 0 if h((1−t)x + ty) ≤ max(h(x), h(y)) − γt(1−t)‖x − y‖²/2 for 0 ≤ t ≤ 1.
 
-*Rules out counterexamples.* MSC 90C26 (Nonconvex programming, global optimization). arXiv math.OC. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 90C26 (Nonconvex programming, global optimization). arXiv math.OC. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A function h on a convex set is strongly quasiconvex with modulus γ &gt; 0 if, at each point z = (1−t)x + ty of a segment, h(z) ≤ max(h(x), h(y)) − γt(1−t)‖x − y‖²/2. So between two distinct points the function dips strictly below the higher end value.
 
@@ -404,7 +404,7 @@
 
 **Remember:** A nondecreasing set function has diminishing returns when an item outside B adds at least as much to A as to B for A ⊆ B; greedy starts at ∅ and adds a largest-gain item each step.
 
-*Rules out counterexamples.* MSC 90C27 (Combinatorial optimization). arXiv cs.DS. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 90C27 (Combinatorial optimization). arXiv cs.DS. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A nondecreasing set function has diminishing returns if adding an item outside B gains at least as much on A as on B whenever A ⊆ B. The greedy rule starts from the empty set and adds an item with the largest gain at each step.
 
@@ -423,7 +423,7 @@
 
 **Remember:** The value function, or upper envelope, maps each parameter to the supremum of the objective over a fixed set of feasible choices.
 
-*True by definition.* MSC 90C31 (Sensitivity, stability, parametric optimization), 91B02. arXiv math.OC, econ.TH. Level 2: later undergraduate.
+*True by definition.* MSC 90C31 (Sensitivity, stability, parametric optimization), 91B02. arXiv math.OC, econ.TH. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The value function, or upper envelope, gives at each parameter the supremum of the objective over a fixed set of feasible choices. So it lies on or above every choice's objective curve and touches the curve of any choice that attains it.
 
@@ -441,7 +441,7 @@
 
 **Remember:** For a ratio A(x)/B(x) with B(x) &gt; 0, Dinkelbach's parametric function F(q) is the minimum over x of A(x) − qB(x).
 
-*True by definition.* MSC 90C32 (Fractional programming). arXiv math.OC. Level 2: later undergraduate.
+*True by definition.* MSC 90C32 (Fractional programming). arXiv math.OC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a ratio A(x)/B(x) with B(x) &gt; 0, the parametric function F(q) of Dinkelbach's method is the minimum over x of A(x) − qB(x).
 
@@ -459,7 +459,7 @@
 
 **Remember:** The Charnes–Cooper transformation sets t = 1/(d·x + β) and y = tx for d·x + β &gt; 0, giving ratio c·y + αt and constraint d·y + βt = 1.
 
-*True by definition.* MSC 90C32 (Fractional programming). arXiv math.OC. Level 2: later undergraduate.
+*True by definition.* MSC 90C32 (Fractional programming). arXiv math.OC. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The Charnes–Cooper transformation of an affine ratio (c·x + α)/(d·x + β) with positive denominator sets t = 1/(d·x + β) and y = tx. The ratio becomes c·y + αt, which is linear in y and t, and the denominator becomes the condition d·y + βt = 1.
 
@@ -477,7 +477,7 @@
 
 **Remember:** A circulation balances bounded edge flows at every vertex, and the return edge for s-to-t flow d runs from t to s with zero cost and bounds equal to d.
 
-*Makes the theorem clean to state or prove.* MSC 90C35 (Programming involving graphs or networks), 90C05. arXiv math.OC. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 90C35 (Programming involving graphs or networks), 90C05. arXiv math.OC. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A circulation keeps each edge flow within its bounds and balances inflow and outflow at every vertex. The return edge for a required flow of value d from s to t is a zero-cost edge from t to s with both bounds equal to d.
 
@@ -493,7 +493,7 @@
 
 **Remember:** A heuristic h to a goal is consistent if it is zero at the goal and h(u) ≤ c(u,v) + h(v) for every edge from u to v.
 
-*Rules out counterexamples.* MSC 90C35 (Programming involving graphs or networks). arXiv cs.DS. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 90C35 (Programming involving graphs or networks). arXiv cs.DS. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A heuristic h estimates each vertex's remaining cost to a goal. It is consistent if it is zero at the goal and h(u) ≤ c(u,v) + h(v) for every edge from u to v, so it never drops by more than an edge's cost.
 
@@ -511,7 +511,7 @@
 
 **Remember:** A path packing puts nonnegative weights on directed source-to-sink paths so the path weights through each edge sum to at most its capacity.
 
-*Makes the theorem clean to state or prove.* MSC 90C35 (Programming involving graphs or networks), 90C05. arXiv math.OC. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 90C35 (Programming involving graphs or networks), 90C05. arXiv math.OC. Level 2: later undergraduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** A path packing puts nonnegative weights on directed paths from source to sink. On each edge, the weights of the paths through it sum to at most its capacity.
 
@@ -527,7 +527,7 @@
 
 **Remember:** For capacity u, flow f, and cost c, the residual graph has forward capacity u − f at cost c if f &lt; u and reverse capacity f at cost −c if f &gt; 0.
 
-*Makes the theorem clean to state or prove.* MSC 90C35 (Programming involving graphs or networks). arXiv cs.DS. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 90C35 (Programming involving graphs or networks). arXiv cs.DS. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The residual graph of a flow has up to two edges for each edge with capacity u, flow f and unit cost c. If f &lt; u, it has a forward edge of capacity u − f and cost c. If f &gt; 0, it has a reverse edge of capacity f and cost −c, which refunds cost by cancelling flow.
 
@@ -548,7 +548,7 @@
 
 **Remember:** The residual network of a flow puts forward edges of spare capacity where capacity remains and backward edges of flow capacity where flow runs.
 
-*True by definition.* MSC 90C35 (Programming involving graphs or networks). arXiv math.OC. Level 2: later undergraduate.
+*True by definition.* MSC 90C35 (Programming involving graphs or networks). arXiv math.OC. Level 2: later undergraduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The residual network of a flow has a forward edge wherever an edge has spare capacity, with the spare amount as its capacity. It has a backward edge wherever an edge carries flow, with that flow as its capacity. Backward edges let a path reroute flow sent earlier, which spare capacity alone would miss.
 
@@ -566,7 +566,7 @@
 
 **Remember:** For constraints gᵢ(x) ≤ 0 and L(x, λ) = f(x) + ∑λᵢgᵢ(x) with λᵢ ≥ 0, a saddle point is (x, λ) where x minimizes L for λ and λ maximizes L for x.
 
-*True by definition.* MSC 90C46 (Optimality conditions and duality in mathematical programming), 90C25. arXiv math.OC. Level 2: later undergraduate.
+*True by definition.* MSC 90C46 (Optimality conditions and duality in mathematical programming), 90C25. arXiv math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For minimizing f(x) under constraints gᵢ(x) ≤ 0, the Lagrangian is L(x, λ) = f(x) + ∑λᵢgᵢ(x) with all weights λᵢ ≥ 0. A saddle point is a pair (x, λ) where x minimizes L for those weights and λ maximizes L for that x.
 
@@ -582,7 +582,7 @@
 
 **Remember:** For smooth equality constraints G(x) = 0, the Lagrangian is the objective minus a weighted sum of the constraints, whose weights are Lagrange multipliers.
 
-*Makes the theorem clean to state or prove.* MSC 90C46 (Optimality conditions and duality in mathematical programming). arXiv math.OC. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 90C46 (Optimality conditions and duality in mathematical programming). arXiv math.OC. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For smooth equality constraints G(x) = 0, the Lagrangian is the objective minus a weighted sum of the constraint functions. The weights are called Lagrange multipliers.
 
@@ -598,7 +598,7 @@
 
 **Remember:** For minimizing f(x) under gᵢ(x) ≤ 0, the Lagrange dual function at weights λᵢ ≥ 0 is the infimum over x of the Lagrangian f(x) + ∑λᵢgᵢ(x).
 
-*True by definition.* MSC 90C46 (Optimality conditions and duality in mathematical programming), 90C25. arXiv math.OC. Level 2: later undergraduate.
+*True by definition.* MSC 90C46 (Optimality conditions and duality in mathematical programming), 90C25. arXiv math.OC. Level 2: later undergraduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For minimizing f(x) under constraints gᵢ(x) ≤ 0, the Lagrangian is f(x) + ∑λᵢgᵢ(x) with nonnegative weights λᵢ. The dual function gives, at each λ, the infimum over x of the Lagrangian.
 
@@ -614,7 +614,7 @@
 
 **Remember:** An open Jackson network has finitely many exponential single-server stations, independent Poisson streams, fixed routing to almost sure exit, and total traffic below service rates.
 
-*Rules out counterexamples.* MSC 90B15 (Stochastic network models in operations research). arXiv math.PR. Level 3: graduate.
+*Rules out counterexamples.* MSC 90B15 (Stochastic network models in operations research). arXiv math.PR. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** In an open Jackson network, independent Poisson streams feed finitely many single-server stations with independent exponential service at fixed station rates. After service, each job independently moves or exits with fixed routing probabilities and eventually exits almost surely. Each station's traffic rate, counting return visits, is below its service rate.
 
@@ -632,7 +632,7 @@
 
 **Remember:** Poisson arrivals to a queue have a constant instantaneous rate independent of past history and observe the queue state just before arrival.
 
-*Rules out counterexamples.* MSC 90B22 (Queues and service in operations research). arXiv math.PR. Level 3: graduate.
+*Rules out counterexamples.* MSC 90B22 (Queues and service in operations research). arXiv math.PR. Level 3: graduate. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** Arrivals to a queue are Poisson, in the sense used here, if their instantaneous rate stays constant whatever the past history of the queue. Each arrival records the state of the queue just before it arrives.
 
@@ -650,7 +650,7 @@
 
 **Remember:** A stationary process is reversible if reversing time keeps the same law, here for a single-server queue with Poisson arrivals and faster independent exponential service.
 
-*True by definition.* MSC 90B22 (Queues and service in operations research). arXiv math.PR. Level 3: graduate.
+*True by definition.* MSC 90B22 (Queues and service in operations research). arXiv math.PR. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A stationary process is reversible if, run backward in time, it has the same law. The queue here has one server, Poisson arrivals, and independent exponential service times at a higher rate than arrivals.
 
@@ -668,7 +668,7 @@
 
 **Remember:** A rational system Ax ≤ b is totally dual integral if minimizing b·y over y ≥ 0 with Aᵀy = c has an integer optimum for every integer c where max c·x is finite.
 
-*Makes the theorem clean to state or prove.* MSC 90C10 (Integer programming), 90C46. arXiv math.OC. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 90C10 (Integer programming), 90C46. arXiv math.OC. Level 3: graduate. Mechanism: Certify by Explicit Witness.
 
 **Definition.** A rational system Ax ≤ b is totally dual integral if the following holds for every integer vector c with finite maximum of c·x. The dual problem, minimizing b·y over y ≥ 0 with Aᵀy = c, has an integer optimal solution.
 
@@ -686,7 +686,7 @@
 
 **Remember:** An on–off unit has t ≥ 0 with z = x = 0 or z = 1 and t ≥ x², while its closed perspective is x²/z for z &gt; 0, 0 at z = x = 0, and ∞ at z = 0, x ≠ 0.
 
-*True by definition. Confidence: medium.* MSC 90C11 (Mixed integer programming), 90C20. arXiv math.OC. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 90C11 (Mixed integer programming), 90C20. arXiv math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An on–off unit with switch z, output x and cost t is either off or on. Off means z = x = 0 and t ≥ 0, and on means z = 1 and t ≥ x². The closed perspective is x²/z for z &gt; 0, and at z = 0 it is 0 for x = 0 and infinity otherwise.
 
@@ -704,7 +704,7 @@
 
 **Remember:** For finite convex f, the recession cost along d is the limit as t → ∞ of (f(x + td) − f(x))/t, and a recession direction keeps every feasible ray along d feasible.
 
-*Makes the theorem clean to state or prove.* MSC 90C25 (Convex programming), 49J53. arXiv math.OC. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 90C25 (Convex programming), 49J53. arXiv math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a finite convex cost f, the recession cost in direction d is the limit of (f(x + td) − f(x))/t as t grows, the cost's eventual slope along d. A recession direction of the feasible set is one in which every ray from a feasible point stays feasible.
 
@@ -720,7 +720,7 @@
 
 **Remember:** From a positive probability vector p, step η &gt; 0, and gradient estimate g, the entropy mirror step minimizes η∑ₓq(x)g(x) + ∑ₓq(x)log(q(x)/p(x)) over probability vectors q.
 
-*True by definition.* MSC 90C25 (Convex programming), 65K05. arXiv cs.LG, math.OC. Level 3: graduate.
+*True by definition.* MSC 90C25 (Convex programming), 65K05. arXiv cs.LG, math.OC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a positive probability vector p on a finite set, the entropy mirror step has a step size η &gt; 0 and a gradient estimate g. It gives the probability vector q that minimizes η∑ₓq(x)g(x) + ∑ₓq(x)log(q(x)/p(x)), where a zero coordinate contributes zero (our own).
 
@@ -738,7 +738,7 @@
 
 **Remember:** For a &gt; 0, the proximal map P(z) minimizes g(y) + ‖y − z‖²/(2a) over y, and a forward-backward step applies P to x − a∇f(x).
 
-*True by definition.* MSC 90C25 (Convex programming), 49J52. arXiv math.OC. Level 3: graduate.
+*True by definition.* MSC 90C25 (Convex programming), 49J52. arXiv math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a &gt; 0, the proximal map P(z) is the point y minimizing g(y) + ‖y − z‖²/(2a), which lowers g while staying near z. A forward-backward step takes the gradient step x − a∇f(x) and then applies P.
 
@@ -754,7 +754,7 @@
 
 **Remember:** On an open convex domain, differentiable f is L-smooth relative to convex h when Lh − f is convex; a Bregman gradient step minimizes f's tangent plus Bregman distance over step &gt; 0.
 
-*True by definition.* MSC 90C25 (Convex programming). arXiv math.OC. Level 3: graduate.
+*True by definition.* MSC 90C25 (Convex programming). arXiv math.OC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** On an open convex domain, a differentiable f is L-smooth relative to a differentiable convex h if Lh − f is convex. The Bregman distance from x is the gap between h and its tangent at x. The Bregman gradient step from x minimizes the tangent estimate of f plus the Bregman distance from x divided by a positive step size.
 
@@ -772,7 +772,7 @@
 
 **Remember:** For proper lower semicontinuous convex f on a real Hilbert space, q is a subgradient at finite p if f(z) ≥ f(p)+⟨q,z−p⟩ for all z, and prox(v) is the unique p with subgradient v−p.
 
-*True by definition. Confidence: medium.* MSC 90C25 (Convex programming), 65K10, 47H09. arXiv math.OC. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 90C25 (Convex programming), 65K10, 47H09. arXiv math.OC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let f be a proper lower semicontinuous convex function on a real Hilbert space. At a point p of finite value, q is a subgradient if f(z) ≥ f(p) + ⟨q,z−p⟩ for every z. Define prox(v) as the unique p for which v − p is a subgradient at p.
 
@@ -790,7 +790,7 @@
 
 **Remember:** A differentiable function on a convex domain is pseudoconvex if every directional derivative toward a lower-value point is strictly negative.
 
-*Rules out counterexamples.* MSC 90C26 (Nonconvex programming, global optimization). arXiv math.OC. Level 3: graduate.
+*Rules out counterexamples.* MSC 90C26 (Nonconvex programming, global optimization). arXiv math.OC. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A differentiable function on a convex domain is pseudoconvex if, at each point, the directional derivative toward any point of lower value is strictly negative.
 
@@ -808,7 +808,7 @@
 
 **Remember:** For a real set score zero at ∅, the Lovász extension at x on the unit cube averages the score of coordinates above t for uniform t between 0 and 1.
 
-*True by definition. Confidence: medium.* MSC 90C27 (Combinatorial optimization). arXiv math.OC. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 90C27 (Combinatorial optimization). arXiv math.OC. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** The Lovász extension of a real score on subsets of a finite set, with score zero for the empty set, is a function on the unit cube. At a point x, each threshold t between zero and one picks the set of coordinates of x above t. The Lovász extension at x is the average score of these sets, with t chosen uniformly.
 
@@ -826,7 +826,7 @@
 
 **Remember:** For a nonempty compact attainable set A, the score of a target y is the minimum over a in A of the largest coordinate of y − a.
 
-*True by definition.* MSC 90C29 (Multi-objective and goal programming), 90C17. arXiv math.OC. Level 3: graduate.
+*True by definition.* MSC 90C29 (Multi-objective and goal programming), 90C17. arXiv math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** The score of a target y measures how far the best attainable vector falls short of y in its worst coordinate. For a nonempty compact set A of attainable vectors, it is the minimum over a in A of the largest coordinate of y − a.
 
@@ -844,7 +844,7 @@
 
 **Remember:** For a sum of ratios a/b with a, b &gt; 0, the enlarged cost replaces each ratio by a²y + 1/(4b²y) with its own new variable y &gt; 0.
 
-*True by definition.* MSC 90C32 (Fractional programming). arXiv math.OC. Level 3: graduate.
+*True by definition.* MSC 90C32 (Fractional programming). arXiv math.OC. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** For a sum of ratios a/b with a and b positive, the enlarged cost replaces each ratio by a²y + 1/(4b²y). Each ratio gets its own new variable y &gt; 0.
 
@@ -862,7 +862,7 @@
 
 **Remember:** Coding linear constraints a·x ≥ b as pairs (a, b), the characteristic cone is all finite nonnegative combinations of them and (0, −1), and the closed cone is its closure.
 
-*Rules out counterexamples.* MSC 90C34 (Semi-infinite programming), 90C46. arXiv math.OC. Level 3: graduate.
+*Rules out counterexamples.* MSC 90C34 (Semi-infinite programming), 90C46. arXiv math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** For a system of linear constraints a·x ≥ b, possibly infinitely many, code each constraint as the pair (a, b). The characteristic cone consists of all finite nonnegative combinations of these pairs and the pair (0, −1), which codes 0 ≥ −1. The closed cone is its closure, so it also holds limits of combined inequalities.
 
@@ -878,7 +878,7 @@
 
 **Remember:** On a finite digraph with nonnegative weights and real vertex labels, the Lovász extension integrates over real t the leaving edge weight of vertices labeled above t.
 
-*True by definition.* MSC 90C35 (Programming involving graphs or networks). arXiv math.OC. Level 3: graduate.
+*True by definition.* MSC 90C35 (Programming involving graphs or networks). arXiv math.OC. Level 3: graduate. Mechanism: Build from Canonical Atoms.
 
 **Definition.** Give each vertex of a finite directed graph a real label and each edge a nonnegative weight. The outgoing cut cost of a vertex set is the total weight of edges leaving it. The Lovász extension integrates, over all real thresholds t, the cut cost of the set of vertices with label above t.
 
@@ -896,7 +896,7 @@
 
 **Remember:** Slater's condition for a finite-dimensional convex program asks for a feasible point in the common domain's relative interior with slack in every nonaffine inequality.
 
-*Rules out counterexamples.* MSC 90C46 (Optimality conditions and duality in mathematical programming), 90C25. arXiv math.OC. Level 3: graduate.
+*Rules out counterexamples.* MSC 90C46 (Optimality conditions and duality in mathematical programming), 90C25. arXiv math.OC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** Slater's condition asks a convex program, with convex inequalities and affine equations in finite dimensions, for one feasible point with slack in every nonaffine inequality (our own). The point must lie in the relative interior of the common domain, and affine inequalities may hold with equality (our own).
 
@@ -915,7 +915,7 @@
 
 **Remember:** A conic linear system seeks x in a nonempty finite-dimensional convex cone K with Ax = b, solvable exactly when b lies in the image cone A(K).
 
-*Rules out counterexamples.* MSC 90C46 (Optimality conditions and duality in mathematical programming). arXiv math.OC. Level 3: graduate.
+*Rules out counterexamples.* MSC 90C46 (Optimality conditions and duality in mathematical programming). arXiv math.OC. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A conic linear system asks for x in a nonempty convex cone K, in finite dimensions, with Ax = b. It is solvable exactly when b lies in the image cone A(K), the set of all Ax with x in K.
 
@@ -931,7 +931,7 @@
 
 **Remember:** The linear independence constraint qualification requires linearly independent gradients at x for all active smooth constraints, namely hⱼ(x) = 0 and gᵢ(x) ≤ 0 with equality.
 
-*Rules out counterexamples.* MSC 90C46 (Optimality conditions and duality in mathematical programming), 90C30. arXiv math.OC. Level 3: graduate.
+*Rules out counterexamples.* MSC 90C46 (Optimality conditions and duality in mathematical programming), 90C30. arXiv math.OC. Level 3: graduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** At a point x, a smooth constraint is active if it is an equation hⱼ(x) = 0 or an inequality gᵢ(x) ≤ 0 that holds with equality. The linear independence constraint qualification requires the gradients of the active constraints at x to be linearly independent.
 
@@ -949,7 +949,7 @@
 
 **Remember:** Hidden hyperplane convexity requires the homogenized quadratic forms in (x, xₙ₊₁) to have a convex image on every linear hyperplane; aggregations sum inequalities with weights ≥ 0.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 90C20 (Quadratic programming), 52A41. arXiv math.OC. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 90C20 (Quadratic programming), 52A41. arXiv math.OC. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Hidden hyperplane convexity (HHC) asks for convexity in the space of constraint values rather than in the feasible set. Precisely, homogenize each quadratic fᵢ to a quadratic form in (x, xₙ₊₁), and require the vector of these forms to have a convex image on every linear hyperplane. An aggregation is a nonnegative weighted sum of the original inequalities.
 
@@ -968,7 +968,7 @@
 
 **Remember:** For lasso P(b) = ‖y−Xb‖²/2 + λ∑ⱼ\|bⱼ\| with λ &gt; 0, dual θ has \|Xⱼᵀθ\| ≤ 1 for all j and D(θ) = λ⟨y,θ⟩ − λ²‖θ‖²/2, with safe ball around θ of radius √(2(P(b)−D(θ)))/λ.
 
-*Makes the theorem clean to state or prove.* MSC 90C25 (Convex programming), 49N15. arXiv math.OC. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 90C25 (Convex programming), 49N15. arXiv math.OC. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** The lasso cost is P(b) = ‖y−Xb‖²/2 + λ∑ⱼ\|bⱼ\| with λ &gt; 0. A dual point is a vector θ with \|Xⱼᵀθ\| ≤ 1 for every column Xⱼ, and its dual value is D(θ) = λ⟨y,θ⟩ − λ²‖θ‖²/2. For a trial vector b and a dual point θ, the safe ball has center θ and radius r = √(2(P(b)−D(θ)))/λ.
 
@@ -984,7 +984,7 @@
 
 **Remember:** The frozen-gradient flow for objective L and strictly convex potential ψ with Hessian H fixes g = ∇L(wₖ) at wₖ and integrates dw/dt = −H(w)⁻¹g for time η.
 
-*True by definition.* MSC 90C25 (Convex programming), 65K05. arXiv cs.LG, math.OC. Level 4: research.
+*True by definition.* MSC 90C25 (Convex programming), 65K05. arXiv cs.LG, math.OC. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The frozen-gradient flow for an objective L and a strictly convex potential ψ uses the Hessian H of ψ as a metric. From the iterate wₖ it fixes g = ∇L(wₖ) and follows dw/dt = −H(w)⁻¹g for time η. The metric H(w) changes along the path, but the gradient g does not.
 
@@ -1002,7 +1002,7 @@
 
 **Remember:** With h(x) = ‖x‖²/2 and convex conjugate g⋆, the proximal average of f₁, f₂ at weight 0 ≤ α ≤ 1 is (α(f₁+h)⋆ + (1−α)(f₂+h)⋆)⋆ − h, while the proximal step minimizes f(y) + h(y−x).
 
-*True by definition.* MSC 90C25 (Convex programming). arXiv math.OC. Level 4: research.
+*True by definition.* MSC 90C25 (Convex programming). arXiv math.OC. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Let h(x) = ‖x‖²/2 on Euclidean space, and let g⋆(u) be the convex conjugate of g, the supremum over x of u·x − g(x). The proximal average of f₁ and f₂ with weight 0 ≤ α ≤ 1 is (α(f₁+h)⋆ + (1−α)(f₂+h)⋆)⋆ − h. The proximal step of f at x is the point y that minimizes f(y) + h(y−x).
 
@@ -1020,7 +1020,7 @@
 
 **Remember:** A concave tent for f on a set 𝒳 is a concave function g on the convex hull of 𝒳 that equals f on 𝒳.
 
-*True by definition.* MSC 90C26 (Nonconvex programming, global optimization), 52A41. arXiv math.OC. Level 4: research.
+*True by definition.* MSC 90C26 (Nonconvex programming, global optimization), 52A41. arXiv math.OC. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A concave tent for an objective f on a feasible set 𝒳 is a concave function g on the convex hull of 𝒳 that equals f on 𝒳.
 
@@ -1038,7 +1038,7 @@
 
 **Remember:** For real f on nonempty closed C in Euclidean space and M &gt; 0, the penalized cost equals f on C and f(p) + M‖x−p‖ outside C for a nearest point p in C to x.
 
-*True by definition.* MSC 90C30 (Nonlinear programming), 90C46. arXiv math.OC. Level 4: research.
+*True by definition.* MSC 90C30 (Nonlinear programming), 90C46. arXiv math.OC. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Fix M &gt; 0 and a real cost f on a nonempty closed set C in Euclidean space. The penalized cost equals f on C. At a point x outside C it equals f(p) + M‖x−p‖, where p is a chosen nearest point of C to x (our own).
 
@@ -1056,7 +1056,7 @@
 
 **Remember:** A set is definable if it lies in a fixed o-minimal expansion of the ordered real field, and a Blackwell optimal policy is optimal for every discount in some (d, 1) with 0 ≤ d &lt; 1.
 
-*Rules out counterexamples.* MSC 90C40 (Markov and semi-Markov decision processes). arXiv math.OC. Level 4: research.
+*Rules out counterexamples.* MSC 90C40 (Markov and semi-Markov decision processes). arXiv math.OC. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A set is definable if it belongs to one fixed o-minimal expansion of the ordered real field. In such a structure, every definable set of real numbers is a finite union of points and intervals (our own gloss). A Blackwell optimal policy stays optimal for every discount factor in some interval (d, 1) with 0 ≤ d &lt; 1.
 
@@ -1074,7 +1074,7 @@
 
 **Remember:** The lifted MDP has state distributions as states, measurable admissible action laws as actions, and deterministic averaged transitions and rewards.
 
-*Makes the theorem clean to state or prove.* MSC 90C40 (Markov and semi-Markov decision processes), 90C39. arXiv math.OC. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 90C40 (Markov and semi-Markov decision processes), 90C39. arXiv math.OC. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** The lifted process has probability distributions on the original states as its states, and its actions choose, measurably, an admissible action distribution at each state. Its next state is the averaged transition law, which is not random, and its reward is the averaged one-step reward (our own).
 
@@ -1092,7 +1092,7 @@
 
 **Remember:** For a real reward R and 0 &lt; α &lt; 1, its lower α-quantile is the least threshold λ with P(R ≤ λ) ≥ α.
 
-*Makes the theorem clean to state or prove.* MSC 90C40 (Markov and semi-Markov decision processes), 90C39. arXiv math.OC. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 90C40 (Markov and semi-Markov decision processes), 90C39. arXiv math.OC. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** For a real reward R and 0 &lt; α &lt; 1, the lower α-quantile is the least threshold λ with P(R ≤ λ) ≥ α.
 
@@ -1110,7 +1110,7 @@
 
 **Remember:** A set 𝒫 of transition models is simultaneously solvable if for any linear cost per row, one model in 𝒫 minimizes every row's cost at once.
 
-*Makes the theorem clean to state or prove.* MSC 90C40 (Markov and semi-Markov decision processes), 90C17. arXiv math.OC. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 90C40 (Markov and semi-Markov decision processes), 90C17. arXiv math.OC. Level 4: research. Mechanism: Localize or Stratify in Stages.
 
 **Definition.** A transition model gives each state a row of transition probabilities. A set 𝒫 of transition models is simultaneously solvable if the following holds for every choice of one linear cost per row (our own). A single model in 𝒫 minimizes every row's cost at once (our own).
 
@@ -1128,7 +1128,7 @@
 
 **Remember:** An absorbing model is uniformly absorbing when expected visits after step n vanish as n grows, uniformly over all policies.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 90C40 (Markov and semi-Markov decision processes). arXiv math.OC. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 90C40 (Markov and semi-Markov decision processes). arXiv math.OC. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** An occupation measure counts a policy's expected visits to each state-action pair before absorption. The model is absorbing if every policy reaches the absorbing set in finite expected time from the starting distribution. It is uniformly absorbing if the expected number of visits after step n tends to zero as n grows, uniformly over all policies.
 
@@ -1146,7 +1146,7 @@
 
 **Remember:** History-dependent policies choose actions by visited state sequence, and a return is Pareto efficient if no other matches or exceeds all components.
 
-*Rules out counterexamples.* MSC 90C40 (Markov and semi-Markov decision processes), 90C29. arXiv math.OC. Level 4: research.
+*Rules out counterexamples.* MSC 90C40 (Markov and semi-Markov decision processes), 90C29. arXiv math.OC. Level 4: research. Mechanism: Lift to Enriched Space.
 
 **Definition.** In a Markov decision process with vector rewards, a history-dependent policy may choose different actions after different sequences of visited states (our own). A return is Pareto efficient if no different return matches or exceeds it in every component. White's equations compute the sets of Pareto efficient returns by backward recursion.
 
@@ -1164,7 +1164,7 @@
 
 **Remember:** On the feasible set, (a, b) is a calm local minimax point of f if for some κ &gt; 0, b maximizes f(a, ·) locally and near a, sup f(x, y) ≥ f(a, b) over y within κ‖x − a‖ of b.
 
-*Makes the theorem clean to state or prove. Confidence: medium.* MSC 90C47 (Minimax problems in mathematical programming), 49K35. arXiv math.OC. Level 4: research.
+*Makes the theorem clean to state or prove. Confidence: medium.* MSC 90C47 (Minimax problems in mathematical programming), 49K35. arXiv math.OC. Level 4: research. Mechanism: Tune the Quantifier Scope.
 
 **Definition.** A feasible pair (a, b) is a calm local minimax point of f if positive constants κ and ε exist with two properties. Every feasible y within ε of b has f(a, y) ≤ f(a, b). For every feasible x within ε of a, the supremum of f(x, y) over feasible y within κ‖x − a‖ of b is at least f(a, b).
 
@@ -1182,7 +1182,7 @@
 
 **Remember:** A convex C³ function on an open convex set is self-concordant with constant M ≥ 0 if every line g(t) = f(x + th) has \|g‴(0)\| ≤ M g″(0)³ᐟ².
 
-*True by definition.* MSC 90C51 (Interior-point methods), 90C25, 65K10. arXiv math.OC. Level 4: research.
+*True by definition.* MSC 90C51 (Interior-point methods), 90C25, 65K10. arXiv math.OC. Level 4: research. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A convex, three times continuously differentiable f on an open convex set is self-concordant with constant M ≥ 0 if the following holds. For every point x and direction h, the function g(t) = f(x + th) satisfies \|g‴(0)\| ≤ M g″(0)³ᐟ². So the second derivative along each line bounds the third derivative along that line.
 

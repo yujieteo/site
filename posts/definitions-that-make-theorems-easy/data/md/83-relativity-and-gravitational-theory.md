@@ -2,7 +2,7 @@
 
 **Remember:** Einstein synchronisation sets a fixed-distance inertial clock to read (τ₁ + τ₂)/2 upon reflecting light sent at τ₁ and returned at τ₂.
 
-*True by definition.* MSC 83A05 (Special relativity). arXiv physics.class-ph. Level 2: later undergraduate.
+*True by definition.* MSC 83A05 (Special relativity). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For two clocks at rest a fixed distance apart in an inertial frame, Einstein synchronisation gives a reflection the time midway between sending and return. If light leaves the first clock at τ₁ and comes back at τ₂, the second clock reads (τ₁ + τ₂)/2 when it reflects the light.
 
@@ -20,7 +20,7 @@
 
 **Remember:** Invariant mass is the nonnegative m satisfying m²c⁴ = E² − \|p\|²c² for total energy E and momentum p.
 
-*True by definition.* MSC 83A05 (Special relativity). arXiv physics.class-ph, math-ph. Level 2: later undergraduate.
+*True by definition.* MSC 83A05 (Special relativity). arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The invariant mass is the nonnegative m with m²c⁴ = E² − \|p\|²c², where E and p are the total energy and momentum. Thus mc is the Minkowski length of the four-momentum (E/c, p) (our own).
 
@@ -38,7 +38,7 @@
 
 **Remember:** Proper time along a future-directed timelike path is its Minkowski length divided by c, which equals ∫√(1 − \|v\|²/c²) dt in an inertial frame.
 
-*True by definition.* MSC 83A05 (Special relativity), 53B30. arXiv gr-qc, physics.class-ph. Level 2: later undergraduate.
+*True by definition.* MSC 83A05 (Special relativity), 53B30. arXiv gr-qc, physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Proper time along a future-directed timelike path is the time a clock carried along it shows (our own): its Minkowski length divided by c. In an inertial frame it equals ∫√(1 − \|v\|²/c²) dt.
 
@@ -54,7 +54,7 @@
 
 **Remember:** Proper time τ along a future-directed timelike path X satisfies c²dτ² = c²dt² − \|dx\|², defining four-velocity U = dX/dτ and four-acceleration A = dU/dτ.
 
-*True by definition.* MSC 83A05 (Special relativity), 70H40. arXiv physics.class-ph, gr-qc. Level 2: later undergraduate.
+*True by definition.* MSC 83A05 (Special relativity), 70H40. arXiv physics.class-ph, gr-qc. Level 2: later undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Proper time τ along a future-directed timelike path X is defined by c²dτ² = c²dt² − \|dx\|². The four-velocity is U = dX/dτ, and the four-acceleration is A = dU/dτ.
 
@@ -70,7 +70,7 @@
 
 **Remember:** Rapidity of a signed velocity v with \|v\| &lt; c along an oriented line is the unique real number w satisfying tanh w = v/c.
 
-*True by definition.* MSC 83A05 (Special relativity). arXiv physics.class-ph, math-ph. Level 2: later undergraduate.
+*True by definition.* MSC 83A05 (Special relativity). arXiv physics.class-ph, math-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** For signed velocity v along an oriented line with \|v\| &lt; c, rapidity is the unique real w satisfying tanh w = v/c.
 
@@ -88,7 +88,7 @@
 
 **Remember:** Two events are spacelike separated when their squared spacetime interval c²Δt² − \|Δx\|² is negative.
 
-*True by definition.* MSC 83A05 (Special relativity), 01A60. arXiv physics.hist-ph. Level 2: later undergraduate.
+*True by definition.* MSC 83A05 (Special relativity), 01A60. arXiv physics.hist-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** Two events are spacelike separated when their squared interval c²Δt² − \|Δx\|² is negative. Then no signal at or below light speed can travel from one to the other (our own).
 
@@ -106,7 +106,7 @@
 
 **Remember:** A Reissner–Nordström black hole is a spherical, nonrotating charged Einstein–Maxwell mass with zero cosmological constant and horizon radii solving r² − 2Mr + Q² = 0.
 
-*Rules out counterexamples.* MSC 83C57 (Black holes). arXiv gr-qc, astro-ph.HE. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 83C57 (Black holes). arXiv gr-qc, astro-ph.HE. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Reissner–Nordström black hole is a spherical, nonrotating charged mass, in Einstein–Maxwell theory with zero cosmological constant, that has an event horizon. The horizon is the boundary beyond which light cannot escape. In geometric units, with mass M &gt; 0 and charge Q, its possible radii solve r² − 2Mr + Q² = 0.
 
@@ -122,7 +122,7 @@
 
 **Remember:** The Einstein–Hilbert action integrates the scalar curvature against the metric volume measure, given in coordinates by √\|det g\| times coordinate volume.
 
-*True by definition.* MSC 83C05 (Einstein's equations (general structure, canonical formalism, Cauchy problems)). arXiv gr-qc, math-ph. Level 3: graduate.
+*True by definition.* MSC 83C05 (Einstein's equations (general structure, canonical formalism, Cauchy problems)). arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The Einstein–Hilbert action integrates the scalar curvature, the double trace of the curvature tensor, against the metric volume measure. In coordinates this measure is √\|det g\| times coordinate volume, so both pieces come from the metric alone.
 
@@ -138,7 +138,7 @@
 
 **Remember:** A vacuum development solves Einstein's vacuum equations from Cauchy-surface data, and is largest if every other embeds into it preserving metric, data, and time direction.
 
-*True by definition.* MSC 83C05 (Einstein's equations (general structure, canonical formalism, Cauchy problems)). arXiv gr-qc, math.DG. Level 3: graduate.
+*True by definition.* MSC 83C05 (Einstein's equations (general structure, canonical formalism, Cauchy problems)). arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Define by Universal Property.
 
 **Definition.** A vacuum development is a spacetime that solves Einstein’s vacuum equations and realizes given initial data on a Cauchy surface. A Cauchy surface is one crossed exactly once by every inextendible timelike path. A development is largest if every other development embeds into it, preserving the metric, the initial data and the time direction.
 
@@ -156,7 +156,7 @@
 
 **Remember:** The Einstein tensor is G = Ric − ½Rg from Ricci curvature Ric, trace R, and metric g, which Einstein's equations set proportional to stress–energy T.
 
-*True by definition.* MSC 83C05 (Einstein's equations (general structure, canonical formalism, Cauchy problems)), 83C40. arXiv gr-qc, math.DG. Level 3: graduate.
+*True by definition.* MSC 83C05 (Einstein's equations (general structure, canonical formalism, Cauchy problems)), 83C40. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** The Einstein tensor is G = Ric − ½Rg, where Ric is the Ricci curvature, R is its trace and g is the metric. Einstein’s equations set G proportional to the stress–energy tensor T, the density and flow of energy and momentum.
 
@@ -172,7 +172,7 @@
 
 **Remember:** Wave coordinates are coordinate functions solving the metric's source-free scalar wave equation, equivalently making the metric trace of connection coefficients vanish.
 
-*Makes the theorem clean to state or prove.* MSC 83C05 (Einstein's equations (general structure, canonical formalism, Cauchy problems)), 35Q75. arXiv gr-qc, math-ph. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 83C05 (Einstein's equations (general structure, canonical formalism, Cauchy problems)), 35Q75. arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Wave coordinates are coordinate functions that each solve the source-free scalar wave equation of the metric. Equivalently, the metric trace of the connection coefficients vanishes, and that trace carries the extra second derivatives that hide the wave operator (our own).
 
@@ -190,7 +190,7 @@
 
 **Remember:** Fermi–Walker transport moves a vector X along an observer with velocity U, g(U,U) = −1, and acceleration A via ∇<sub>U</sub> X = g(A,X)U − g(U,X)A.
 
-*True by definition.* MSC 83C10 (Equations of motion in general relativity and gravitational theory), 83A05. arXiv gr-qc, math.DG. Level 3: graduate.
+*True by definition.* MSC 83C10 (Equations of motion in general relativity and gravitational theory), 83A05. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Fermi–Walker transport moves a vector X along an observer with proper-time velocity U, normalized by g(U,U) = −1, and acceleration A. It adds a correction to parallel transport: ∇<sub>U</sub> X = g(A,X)U − g(U,X)A.
 
@@ -206,7 +206,7 @@
 
 **Remember:** A timelike geodesic is a path whose proper-time velocity has zero covariant derivative along it, governing the free fall of test bodies independently of mass.
 
-*True by definition. Confidence: medium.* MSC 83C10 (Equations of motion in general relativity and gravitational theory), 53C22. arXiv gr-qc, math.DG. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 83C10 (Equations of motion in general relativity and gravitational theory), 53C22. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A timelike geodesic is a path whose proper-time velocity has zero covariant derivative along the path. In general relativity, a test body, one with negligible self-gravity and internal structure, falls freely along a timelike geodesic. The geodesic equation involves only the metric and the body’s position and velocity, not its mass (our own).
 
@@ -222,7 +222,7 @@
 
 **Remember:** A Kerr–Schild metric has the form η + H k ⊗ k, where η is flat, H is a scalar function, and k is a covector of zero squared length under the inverse of η.
 
-*True by definition.* MSC 83C20 (Classes of solutions; algebraically special solutions, metrics with symmetries for problems in general relativity and gravitational theory), 83C57. arXiv gr-qc, math-ph. Level 3: graduate.
+*True by definition.* MSC 83C20 (Classes of solutions; algebraically special solutions, metrics with symmetries for problems in general relativity and gravitational theory), 83C57. arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Kerr–Schild metric is the flat metric η plus H k ⊗ k, for a scalar function H and a null covector k. Null means that k has zero squared length under the inverse of η.
 
@@ -240,7 +240,7 @@
 
 **Remember:** A spacetime region is stationary if a timelike field's flow preserves the metric, and static if that field is also perpendicular to a family of filling hypersurfaces.
 
-*Rules out counterexamples.* MSC 83C20 (Classes of solutions; algebraically special solutions, metrics with symmetries for problems in general relativity and gravitational theory). arXiv gr-qc. Level 3: graduate.
+*Rules out counterexamples.* MSC 83C20 (Classes of solutions; algebraically special solutions, metrics with symmetries for problems in general relativity and gravitational theory). arXiv gr-qc. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A spacetime region is stationary if a timelike field, one inside the light cone, has a flow that preserves the metric. It is static if such a field is also perpendicular to a family of hypersurfaces filling the region.
 
@@ -258,7 +258,7 @@
 
 **Remember:** The twist of a timelike Killing field K with metric dual α in four oriented dimensions is the one-form ⋆(α ∧ dα), where ⋆ is the Hodge dual.
 
-*Makes the theorem clean to state or prove.* MSC 83C20 (Classes of solutions; algebraically special solutions, metrics with symmetries for problems in general relativity and gravitational theory). arXiv gr-qc, math-ph. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 83C20 (Classes of solutions; algebraically special solutions, metrics with symmetries for problems in general relativity and gravitational theory). arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** Let K be a timelike Killing field, a vector field whose flow preserves the metric. Its twist is the one-form ⋆(α ∧ dα), with α the metric dual of K and ⋆ the Hodge dual in four oriented dimensions. The twist measures how the flow lines of K wind around each other (our own).
 
@@ -274,7 +274,7 @@
 
 **Remember:** A conformal diagram uses finite-range coordinates and multiplies the metric by a positive function so it extends smoothly to the boundary representing infinity.
 
-*Makes the theorem clean to state or prove.* MSC 83C30 (Asymptotic procedures (radiation, news functions, H -spaces, etc.) in general relativity and gravitational theory), 53C50. arXiv gr-qc, math.DG. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 83C30 (Asymptotic procedures (radiation, news functions, H -spaces, etc.) in general relativity and gravitational theory), 53C50. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A conformal diagram redraws a spacetime in coordinates of finite range and multiplies the metric by a positive function. The function is chosen so that the new metric extends smoothly to the boundary of that range, which stands for infinity. Light rays keep their directions, because the rescaling does not change which vectors are null.
 
@@ -294,7 +294,7 @@
 
 **Remember:** For a closed spacelike surface of area A with future null normals g(ℓ,n) = −2, Hawking energy is √(A/(16π))\[1 + (1/(16π))∫θ\_ℓ θ<sub>n</sub> dA\] from their expansions.
 
-*True by definition.* MSC 83C40 (Gravitational energy and conservation laws; groups of motions). arXiv gr-qc, math-ph. Level 3: graduate.
+*True by definition.* MSC 83C40 (Gravitational energy and conservation laws; groups of motions). arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** For a closed spacelike surface of area A, take future null normals ℓ, n with g(ℓ,n) = −2. In geometric units the Hawking energy is √(A/(16π)) \[1 + (1/(16π))∫θℓθₙ dA\] (our own). The expansion θₖ of a normal k, the tangential trace of its covariant derivative, measures how fast area grows along k.
 
@@ -312,7 +312,7 @@
 
 **Remember:** A Killing field is a vector field whose flow preserves the metric, equivalently satisfying ∇ₐXᵦ + ∇ᵦXₐ = 0.
 
-*True by definition.* MSC 83C40 (Gravitational energy and conservation laws; groups of motions), 53C50. arXiv gr-qc, math-ph. Level 3: graduate.
+*True by definition.* MSC 83C40 (Gravitational energy and conservation laws; groups of motions), 53C50. arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** A Killing field X is a vector field whose flow preserves the metric. Equivalently, its dual covector has antisymmetric covariant derivative, ∇ₐXᵦ + ∇ᵦXₐ = 0.
 
@@ -328,7 +328,7 @@
 
 **Remember:** In an oriented four-dimensional stationary spacetime with timelike Killing dual α, the Komar flux through an oriented closed surface S integrates ⋆dα up to normalization.
 
-*Makes the theorem clean to state or prove.* MSC 83C40 (Gravitational energy and conservation laws; groups of motions). arXiv gr-qc, math-ph. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 83C40 (Gravitational energy and conservation laws; groups of motions). arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Encode in Richer Algebra.
 
 **Definition.** In an oriented four-dimensional stationary spacetime, let α be the one-form dual to the Killing field, the timelike vector field whose flow preserves the metric. The Komar flux through an oriented closed surface S is the integral over S of ⋆dα, up to normalization, with ⋆ the Hodge dual.
 
@@ -346,7 +346,7 @@
 
 **Remember:** Outside a Schwarzschild black hole of mass M &gt; 0, advanced time v = t + r + 2M ln(r/(2M) − 1) replaces t and stays constant along ingoing radial light rays.
 
-*True by definition.* MSC 83C57 (Black holes). arXiv gr-qc, astro-ph.HE. Level 3: graduate.
+*True by definition.* MSC 83C57 (Black holes). arXiv gr-qc, astro-ph.HE. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Outside a Schwarzschild black hole of mass M &gt; 0, use units with G = c = 1. Advanced time is v = t + r + 2M ln(r/(2M) − 1). It is constant along each ingoing radial light ray (our own), and it replaces t while the areal radius r and the angles stay.
 
@@ -364,7 +364,7 @@
 
 **Remember:** The event horizon of an asymptotically flat spacetime bounds the black hole region of events from which no future causal signal reaches future null infinity.
 
-*Makes the theorem clean to state or prove.* MSC 83C57 (Black holes), 83C75. arXiv gr-qc, math.DG. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 83C57 (Black holes), 83C75. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The event horizon of an asymptotically flat spacetime is the boundary of the black hole region. That region holds the events from which no future causal signal reaches future null infinity, where escaping light rays end. So the horizon depends on the whole future, not on the local geometry (our own).
 
@@ -380,7 +380,7 @@
 
 **Remember:** The irreducible mass of a Kerr black hole expresses its horizon area A as a mass, Mᵢᵣᵣ = √(A/(16π)) in units G = c = 1.
 
-*True by definition.* MSC 83C57 (Black holes). arXiv gr-qc, astro-ph.HE. Level 3: graduate.
+*True by definition.* MSC 83C57 (Black holes). arXiv gr-qc, astro-ph.HE. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The irreducible mass Mᵢᵣᵣ of a Kerr black hole is its horizon area A written as a mass. In units G = c = 1, it is √(A/(16π)).
 
@@ -399,7 +399,7 @@
 
 **Remember:** A rank-two Killing tensor is a symmetric tensor field K whose covariant derivative vanishes upon total symmetrization, or (∇ᵤK)(u,u) = 0 for all u.
 
-*True by definition.* MSC 83C57 (Black holes), 83C40. arXiv gr-qc, math.DG. Level 3: graduate.
+*True by definition.* MSC 83C57 (Black holes), 83C40. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A rank-two Killing tensor is a symmetric tensor field K whose covariant derivative vanishes after symmetrizing over all three inputs. Equivalently, (∇ᵤK)(u,u) = 0 for every vector u (our own).
 
@@ -420,7 +420,7 @@
 
 **Remember:** Kruskal coordinates outside a Schwarzschild mass M replace t ∓ r\* with U = −exp(−(t − r\*)/(4M)) and V = exp((t + r\*)/(4M)), where r\* = r + 2M ln(r/(2M) − 1).
 
-*True by definition.* MSC 83C57 (Black holes), 83C15. arXiv gr-qc, math-ph. Level 3: graduate.
+*True by definition.* MSC 83C57 (Black holes), 83C15. arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** With G = c = 1, set r\* = r + 2M ln(r/(2M) − 1) outside a Schwarzschild black hole of mass M. Kruskal coordinates replace the light coordinates t ∓ r\* by the exponentials U = −exp(−(t − r\*)/(4M)) and V = exp((t + r\*)/(4M)). The angles stay unchanged.
 
@@ -440,7 +440,7 @@
 
 **Remember:** A Schwarzschild light ray with angular momentum L has radial potential V(r) = L²(1 − 2M/r)/r², governing its areal radius via (dr/dλ)² = E² − V(r).
 
-*True by definition.* MSC 83C57 (Black holes). arXiv gr-qc, astro-ph.HE. Level 3: graduate.
+*True by definition.* MSC 83C57 (Black holes). arXiv gr-qc, astro-ph.HE. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A light ray outside a Schwarzschild black hole of mass M has radial potential V(r) = L²(1 − 2M/r)/r². Here L is the ray’s angular momentum, r is the areal radius, with sphere area 4πr², and G = c = 1. The ray’s radius obeys (dr/dλ)² = E² − V(r), where λ is an affine parameter and E is the conserved energy (our own).
 
@@ -456,7 +456,7 @@
 
 **Remember:** A Killing horizon is a null surface normal to a Killing field K, and its surface gravity κ satisfies ∇<sub>K</sub> K = κK wherever K ≠ 0.
 
-*True by definition.* MSC 83C57 (Black holes). arXiv gr-qc. Level 3: graduate.
+*True by definition.* MSC 83C57 (Black holes). arXiv gr-qc. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Killing horizon is a null surface to which a Killing field K, a vector field whose flow preserves the metric, is normal. Its surface gravity κ is the factor in ∇ₖK = κK, wherever K ≠ 0. It measures how far the flow parameter of K is from an affine one, which has zero covariant acceleration.
 
@@ -474,7 +474,7 @@
 
 **Remember:** For null fields g(ℓ,n) = −1 and orthogonal orthonormal spacelike e₁, e₂ with m = (e₁ + i e₂)/√2, spin coefficient κ = −g(m, ∇ₗℓ) measures sideways acceleration.
 
-*True by definition.* MSC 83C60 (Spinor and twistor methods in general relativity and gravitational theory; Newman-Penrose formalism). arXiv gr-qc, math-ph. Level 3: graduate.
+*True by definition.* MSC 83C60 (Spinor and twistor methods in general relativity and gravitational theory; Newman-Penrose formalism). arXiv gr-qc, math-ph. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Pick real null vector fields ℓ, n with g(ℓ,n) = −1 and orthonormal spacelike fields e₁, e₂ perpendicular to both. Set m = (e₁ + i e₂)/√2. The spin coefficient κ = −g(m, ∇ₗℓ) records the two sideways components of the acceleration ∇ₗℓ, in one sign convention (our own).
 
@@ -492,7 +492,7 @@
 
 **Remember:** A spacetime is geodesically incomplete when some geodesic, a path with parallel affine-parameter velocity, ends at finite parameter and cannot continue.
 
-*Makes the theorem clean to state or prove.* MSC 83C75 (Space-time singularities, cosmic censorship, etc.), 53C50. arXiv gr-qc, math.DG. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 83C75 (Space-time singularities, cosmic censorship, etc.), 53C50. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A geodesic is a path whose velocity stays parallel along it, in an affine parameter. A spacetime is geodesically incomplete if some geodesic stops at a finite parameter value and cannot be continued. The definition asks only that a path end, not that curvature blow up.
 
@@ -510,7 +510,7 @@
 
 **Remember:** Light-ray expansion θ is the affine-parameter rate of log cross-sectional area density, while null convergence requires Ric(k,k) ≥ 0 for every null vector k.
 
-*Makes the theorem clean to state or prove.* MSC 83C75 (Space-time singularities, cosmic censorship, etc.). arXiv gr-qc. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 83C75 (Space-time singularities, cosmic censorship, etc.). arXiv gr-qc. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The expansion θ of a family of light rays in four dimensions is the rate of change of the logarithm of their cross-sectional area density. The rate is taken along each ray in an affine parameter. Null convergence asks Ric(k,k) ≥ 0 for every null vector k.
 
@@ -528,7 +528,7 @@
 
 **Remember:** In a homogeneous, isotropic universe with scale factor a(t), conformal time η is defined by dη = dt/a(t) with unit light speed.
 
-*True by definition.* MSC 83F05 (Relativistic cosmology), 53C50. arXiv gr-qc, math.DG. Level 3: graduate.
+*True by definition.* MSC 83F05 (Relativistic cosmology), 53C50. arXiv gr-qc, math.DG. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** In a homogeneous, isotropic universe with scale factor a(t), conformal time η is defined by dη = dt/a(t), with light speed one. In a flat universe it makes the metric a²(−dη² + dx²), so time and fixed spatial coordinates carry the same factor (our own).
 
@@ -548,7 +548,7 @@
 
 **Remember:** Bondi news N = ∂ᵤC is the retarded-time rate of shear, and Bondi energy is the sphere average of the 1/r mass aspect.
 
-*Makes the theorem clean to state or prove.* MSC 83C30 (Asymptotic procedures (radiation, news functions, H -spaces, etc.) in general relativity and gravitational theory), 83C40. arXiv gr-qc, math-ph. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 83C30 (Asymptotic procedures (radiation, news functions, H -spaces, etc.) in general relativity and gravitational theory), 83C40. arXiv gr-qc, math-ph. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Bondi coordinates near outgoing light infinity give the angular metric r²q + rC + O(1), with q the unit sphere metric and C the shear. The Bondi news N = ∂ᵤC is the rate of change of the shear in retarded time u. Bondi energy is the sphere average of the mass aspect, a function read from the 1/r term of the metric (our own).
 
@@ -567,7 +567,7 @@
 
 **Remember:** A conformal compactification extends Ω²g to the boundary with Ω &gt; 0 inside, Ω = 0 and dΩ ≠ 0 on it, leaving a metric up to positive rescaling.
 
-*Makes the theorem clean to state or prove.* MSC 83C30 (Asymptotic procedures (radiation, news functions, H -spaces, etc.) in general relativity and gravitational theory). arXiv gr-qc. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 83C30 (Asymptotic procedures (radiation, news functions, H -spaces, etc.) in general relativity and gravitational theory). arXiv gr-qc. Level 4: research. Mechanism: Complete, Close, or Compactify.
 
 **Definition.** A smooth conformal compactification adds a boundary to a spacetime with metric g and picks a smooth function Ω with Ω &gt; 0 inside. On the boundary Ω = 0 and dΩ ≠ 0, and the rescaled metric h = Ω²g extends smoothly and nondegenerately to it. The boundary keeps only a conformal metric, the induced metric up to smooth positive rescaling.
 
@@ -585,7 +585,7 @@
 
 **Remember:** On an oriented 3D Lorentzian manifold with metric h, the Cotton–York tensor is the curl of Ric − (R/4)h via the volume form.
 
-*Makes the theorem clean to state or prove.* MSC 83C30 (Asymptotic procedures (radiation, news functions, H -spaces, etc.) in general relativity and gravitational theory). arXiv gr-qc. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 83C30 (Asymptotic procedures (radiation, news functions, H -spaces, etc.) in general relativity and gravitational theory). arXiv gr-qc. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** On an oriented three-dimensional Lorentzian manifold with metric h, the Cotton–York tensor is the curl of Ric − (R/4)h. To take the curl, differentiate covariantly and contract the derivative index and the first index with the volume form. It measures how curvature varies.
 
@@ -603,7 +603,7 @@
 
 **Remember:** The dominant energy condition requires energy density μ ≥ \|J\| everywhere on initial data, so energy covers momentum.
 
-*Rules out counterexamples.* MSC 83C40 (Gravitational energy and conservation laws; groups of motions). arXiv gr-qc. Level 4: research.
+*Rules out counterexamples.* MSC 83C40 (Gravitational energy and conservation laws; groups of motions). arXiv gr-qc. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Initial data, a spatial metric with its bending in spacetime, give an energy density μ and a momentum density J through the constraint equations. The dominant energy condition requires μ ≥ \|J\| everywhere, so local energy always covers local momentum.
 
@@ -621,7 +621,7 @@
 
 **Remember:** Nearly round spheres at least distance r have max distance and diameter ≤ Cr, area ≤ Cr², and r¹⁺ᵗ sup\|B\| + r²⁺ᵗ sup\|∇B\| ≤ C.
 
-*Rules out counterexamples.* MSC 83C40 (Gravitational energy and conservation laws; groups of motions), 53C21. arXiv gr-qc, math.DG. Level 4: research.
+*Rules out counterexamples.* MSC 83C40 (Gravitational energy and conservation laws; groups of motions), 53C21. arXiv gr-qc, math.DG. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Nearly round spheres are spheres around a fixed point whose size is comparable to r, their least distance to that point. Comparable means that the largest distance and the intrinsic diameter are at most Cr and the area is at most Cr², for one constant C. Their trace-free shape operator B, which measures unequal bending, obeys r¹⁺ᵗ sup\|B\| + r²⁺ᵗ sup\|∇B\| ≤ C, with t the end’s decay rate.
 
@@ -641,7 +641,7 @@
 
 **Remember:** For extremal Reissner–Nordström with r &gt; M, horizon inversion sends r − M to M²/(r − M) at fixed time and angles, rescaling g to g/r².
 
-*True by definition.* MSC 83C57 (Black holes). arXiv gr-qc. Level 4: research.
+*True by definition.* MSC 83C57 (Black holes). arXiv gr-qc. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Take the extremal Reissner–Nordström exterior with metric g, mass M &gt; 0 and areal radius r &gt; M, in geometric units. The inversion replaces r − M by M²/(r − M) and keeps time and angles. The rescaled metric is g/r².
 
@@ -659,7 +659,7 @@
 
 **Remember:** Petrov type D means the trace-free curvature map W on self-dual two-forms is diagonalizable with eigenvalues λ, λ, −2λ for λ ≠ 0.
 
-*True by definition.* MSC 83C60 (Spinor and twistor methods in general relativity and gravitational theory; Newman-Penrose formalism). arXiv gr-qc, math-ph. Level 4: research.
+*True by definition.* MSC 83C60 (Spinor and twistor methods in general relativity and gravitational theory; Newman-Penrose formalism). arXiv gr-qc, math-ph. Level 4: research. Mechanism: Certify by Explicit Witness.
 
 **Definition.** At a point of an oriented four-dimensional spacetime, the self-dual two-forms are those that the Hodge star sends to i times themselves. They form a three-dimensional complex space, and the trace-free part of curvature acts on it as a linear map W. Petrov type D means that W is diagonalizable with eigenvalues λ, λ and −2λ for some λ ≠ 0.
 
@@ -677,7 +677,7 @@
 
 **Remember:** A C² extension embeds a spacetime isometrically as a proper open subset of a larger one with continuous second derivatives; C¹ needs first.
 
-*Rules out counterexamples.* MSC 83C75 (Space-time singularities, cosmic censorship, etc.). arXiv gr-qc. Level 4: research.
+*Rules out counterexamples.* MSC 83C75 (Space-time singularities, cosmic censorship, etc.). arXiv gr-qc. Level 4: research. Mechanism: Relax Rigid Exactness.
 
 **Definition.** A C² extension identifies a spacetime with a proper open subset of a larger spacetime, keeping its metric. The larger metric must have continuous second derivatives in smooth coordinates. A C¹ extension asks only for continuous first derivatives.
 
@@ -695,7 +695,7 @@
 
 **Remember:** A smooth compact boundaryless surface separating a Cauchy slice is outer trapped when outgoing orthogonal light rays have θ⁺ &lt; 0 everywhere.
 
-*Rules out counterexamples.* MSC 83C75 (Space-time singularities, cosmic censorship, etc.), 83C57. arXiv gr-qc, math.DG. Level 4: research.
+*Rules out counterexamples.* MSC 83C75 (Space-time singularities, cosmic censorship, etc.), 83C57. arXiv gr-qc, math.DG. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A Cauchy slice is a spacelike hypersurface that every inextendible timelike path crosses exactly once. In it, take a smooth compact surface without boundary that separates the slice, with a chosen outer side. The surface is outer trapped if its outgoing orthogonal light rays start with strictly shrinking area, that is, expansion θ⁺ &lt; 0 everywhere.
 

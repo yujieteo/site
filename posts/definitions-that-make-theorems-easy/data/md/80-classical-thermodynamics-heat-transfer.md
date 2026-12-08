@@ -2,7 +2,7 @@
 
 **Remember:** Kelvin’s thermodynamic temperature sets T₁/T₂ = Q₁/Q₂ from heats exchanged by a reversible engine, with one reference point fixing the unit.
 
-*True by definition.* MSC 80A05 (Foundations of thermodynamics and heat transfer), 80A10. arXiv physics.class-ph. Level 1: early undergraduate.
+*True by definition.* MSC 80A05 (Foundations of thermodynamics and heat transfer), 80A10. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Kelvin’s thermodynamic temperature is defined by reversible engines: if one takes heat Q₁ from a reservoir and gives heat Q₂ to another, then T₁/T₂ = Q₁/Q₂. One reference point fixes the unit.
 
@@ -20,7 +20,7 @@
 
 **Remember:** Thermal equilibrium is an equivalence relation on states by the zeroth law, and a state’s temperature is its equivalence class.
 
-*True by definition.* MSC 80A05 (Foundations of thermodynamics and heat transfer), 80A10. arXiv physics.class-ph. Level 1: early undergraduate.
+*True by definition.* MSC 80A05 (Foundations of thermodynamics and heat transfer), 80A10. arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** Thermal equilibrium is an equivalence relation on equilibrium states: reflexive, symmetric, and transitive by the zeroth law. The temperature of a state is its equivalence class, the set of all states in equilibrium with it.
 
@@ -38,7 +38,7 @@
 
 **Remember:** Enthalpy H = U + PV is a system’s internal energy U plus pressure P times volume V.
 
-*True by definition.* MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 1: early undergraduate.
+*True by definition.* MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Enthalpy H = U + PV is internal energy U plus pressure P times volume V.
 
@@ -54,7 +54,7 @@
 
 **Remember:** Thermal resistance of a layer is its steady temperature drop divided by the heat flow rate through it, analogous to electrical resistance.
 
-*True by definition.* MSC 80A19 (Diffusive and convective heat and mass transfer, heat flow). arXiv physics.class-ph. Level 1: early undergraduate.
+*True by definition.* MSC 80A19 (Diffusive and convective heat and mass transfer, heat flow). arXiv physics.class-ph. Level 1: early undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A layer’s thermal resistance is its temperature drop divided by the heat flow rate through it, for nonzero steady flow. It is the analogue of voltage over current for an electrical resistor. For a uniform flat layer of thickness L, area A and constant conductivity k, it is L/(kA), a value also used at zero flow.
 
@@ -70,7 +70,7 @@
 
 **Remember:** A perfect bit reset maps both bit values to one fixed value, removing entropy k ln 2 when the two values are equally likely.
 
-*Rules out counterexamples.* MSC 80A05 (Foundations of thermodynamics and heat transfer). arXiv cond-mat.stat-mech. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 80A05 (Foundations of thermodynamics and heat transfer). arXiv cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** A perfect reset sends both values of a bit to one fixed value. When the two values are equally likely, it removes entropy k ln 2, where k is Boltzmann’s constant (our own). We assume the values have equal internal entropy, kept by the final state, and no correlations with other systems.
 
@@ -88,7 +88,7 @@
 
 **Remember:** A thermodynamic potential of a simple compressible system is an energy function whose first derivatives in its own variables are measurable.
 
-*True by definition.* MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 2: later undergraduate.
+*True by definition.* MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** A thermodynamic potential of a simple compressible system of fixed composition is an energy function whose first derivatives in its own variables are measurable. For example, internal energy U(S,V) has derivatives T and −P, and F = U − TS has dF = −S dT − P dV. Enthalpy H = U + PV and Gibbs energy G = H − TS do the same for the pairs (S,P) and (T,P).
 
@@ -104,7 +104,7 @@
 
 **Remember:** Specific enthalpy h = u + Pv adds internal energy u to the flow work Pv needed to push a unit mass at pressure P.
 
-*True by definition.* MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 2: later undergraduate.
+*True by definition.* MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Specific enthalpy is h = u + Pv, for internal energy u and volume v per unit mass and pressure P. The term Pv is the flow work, the work needed to push a unit mass into or out of a region at pressure P. So h is the energy a unit mass carries through a valve, counting the push from the fluid behind it (our own balance).
 
@@ -120,7 +120,7 @@
 
 **Remember:** Gibbs energy is G = U + PV − TS for a closed system at the temperature T and pressure P of its surroundings.
 
-*True by definition.* MSC 80A10 (Classical and relativistic thermodynamics). arXiv cond-mat.stat-mech. Level 2: later undergraduate.
+*True by definition.* MSC 80A10 (Classical and relativistic thermodynamics). arXiv cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Gibbs energy G = U + PV − TS is defined for a closed system at the same temperature T and pressure P as its surroundings. Here U is internal energy, V volume and S entropy.
 
@@ -136,7 +136,7 @@
 
 **Remember:** The grand potential for one species in equilibrium is Ω = U − TS − μN, subtracting TS and μN from internal energy U.
 
-*True by definition.* MSC 80A10 (Classical and relativistic thermodynamics). arXiv cond-mat.stat-mech. Level 2: later undergraduate.
+*True by definition.* MSC 80A10 (Classical and relativistic thermodynamics). arXiv cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** For one species in equilibrium, the grand potential is Ω = U − TS − μN. Here U is internal energy, T temperature, S entropy, μ chemical potential and N particle number.
 
@@ -154,7 +154,7 @@
 
 **Remember:** Helmholtz energy is F = U − TS for a closed system at equilibrium exchanging heat with one bath at temperature T.
 
-*True by definition.* MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 2: later undergraduate.
+*True by definition.* MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Helmholtz energy F = U − TS is internal energy U minus temperature T times entropy S. Here it is taken at equilibrium states of a closed system that exchanges heat with one bath at T. The term TS reflects the bound TΔS that the second law puts on heat drawn from the bath (our own).
 
@@ -170,7 +170,7 @@
 
 **Remember:** Internal energy U(S,V,N) is homogeneous of degree one when scaling entropy S, volume V, and particle numbers N by λ &gt; 0 scales U by λ.
 
-*True by definition.* MSC 80A10 (Classical and relativistic thermodynamics), 82B30. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate.
+*True by definition.* MSC 80A10 (Classical and relativistic thermodynamics), 82B30. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Internal energy U(S,V,N) is homogeneous of degree one if scaling the whole system scales its energy by the same factor. In symbols, U(λS,λV,λN) = λU(S,V,N) for every λ &gt; 0 and every admissible state. Here S is entropy, V volume and N the vector of particle numbers.
 
@@ -186,7 +186,7 @@
 
 **Remember:** Coldness β = (1/k)∂S/∂E is entropy gained per unit energy absorbed at fixed volume and particle numbers, equaling 1/(kT) for finite nonzero T.
 
-*Makes the theorem clean to state or prove.* MSC 80A10 (Classical and relativistic thermodynamics), 82B30. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 80A10 (Classical and relativistic thermodynamics), 82B30. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Coldness β = (1/k)∂S/∂E is the entropy a system gains per unit of energy it absorbs, with volume, particle numbers and other external parameters fixed. Here S is entropy, E energy and k Boltzmann’s constant, and β = 1/(kT) wherever temperature T is finite and nonzero.
 
@@ -205,7 +205,7 @@
 
 **Remember:** Reduced Gibbs energy is G/T = H/T − S, the Gibbs energy divided by positive absolute temperature T.
 
-*True by definition.* MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 2: later undergraduate.
+*True by definition.* MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Reduced Gibbs energy is G/T, the Gibbs energy divided by positive absolute temperature T. Since G = H − TS, with enthalpy H and entropy S, it equals H/T − S.
 
@@ -221,7 +221,7 @@
 
 **Remember:** A perfect crystal is an ordered, defect-free lattice with a nondegenerate ground state, having only one lowest-energy state.
 
-*Rules out counterexamples.* MSC 80A10 (Classical and relativistic thermodynamics), 82B30. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate.
+*Rules out counterexamples.* MSC 80A10 (Classical and relativistic thermodynamics), 82B30. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate. Mechanism: Require Nondegeneracy or Transversality.
 
 **Definition.** A perfect crystal, for the third law, is an ordered, defect-free lattice with a nondegenerate ground state, meaning exactly one quantum state has the lowest energy.
 
@@ -239,7 +239,7 @@
 
 **Remember:** The logarithmic mean of positive gaps a and b is (a − b)/ln(a/b), or a when a = b, averaging an exponentially changing gap.
 
-*Makes the theorem clean to state or prove.* MSC 80A19 (Diffusive and convective heat and mass transfer, heat flow). arXiv physics.class-ph. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 80A19 (Diffusive and convective heat and mass transfer, heat flow). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The logarithmic mean of the positive end temperature gaps a and b of a heat exchanger is (a − b)/ln(a/b), or a when a = b. It is the exact average of a gap that changes exponentially along the exchanger (our own).
 
@@ -255,7 +255,7 @@
 
 **Remember:** Thermal effusivity is e = √(kc) from conductivity k and volumetric heat capacity c, measuring how readily a surface exchanges heat.
 
-*Makes the theorem clean to state or prove.* MSC 80A19 (Diffusive and convective heat and mass transfer, heat flow). arXiv physics.class-ph. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 80A19 (Diffusive and convective heat and mass transfer, heat flow). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Thermal effusivity is e = √(kc), for conductivity k and heat capacity per unit volume c. It measures how readily a material takes in or gives out heat at its surface.
 
@@ -271,7 +271,7 @@
 
 **Remember:** The view factor from surface 1 to 2 is the fraction of uniform cosine-law diffuse power emitted by 1 that reaches 2 directly through transparent space.
 
-*True by definition.* MSC 80A21 (Radiative heat transfer). arXiv physics.class-ph. Level 2: later undergraduate.
+*True by definition.* MSC 80A21 (Radiative heat transfer). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Keep Symmetry and Invariance.
 
 **Definition.** The view factor from surface 1 to surface 2 is the fraction of the power emitted by surface 1 that reaches surface 2 directly. Surface 1 emits diffusely: equally per unit area, with cosine-law intensity, into transparent space.
 
@@ -287,7 +287,7 @@
 
 **Remember:** Radiosity is the total radiant power leaving a surface per unit area, counting both emitted and reflected radiation.
 
-*Makes the theorem clean to state or prove.* MSC 80A21 (Radiative heat transfer). arXiv physics.class-ph. Level 2: later undergraduate.
+*Makes the theorem clean to state or prove.* MSC 80A21 (Radiative heat transfer). arXiv physics.class-ph. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Radiosity is all radiant power leaving a surface per unit area, emitted plus reflected. A diffuse surface sends out radiation equally bright in every direction, whatever direction the incoming radiation came from.
 
@@ -303,7 +303,7 @@
 
 **Remember:** Molar Gibbs energy is g = u + Pv − Ts, satisfying dg = v dP − s dT, and two phases coexist when their molar Gibbs energies match.
 
-*True by definition.* MSC 80A22 (Stefan problems, phase changes, etc.). arXiv cond-mat.stat-mech. Level 2: later undergraduate.
+*True by definition.* MSC 80A22 (Stefan problems, phase changes, etc.). arXiv cond-mat.stat-mech. Level 2: later undergraduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The molar Gibbs energy of a pure substance is g = u + Pv − Ts, with energy u, volume v and entropy s per mole. As a function of temperature T and pressure P it satisfies dg = v dP − s dT. Two phases coexist when their molar Gibbs energies are equal (our own account).
 
@@ -319,7 +319,7 @@
 
 **Remember:** Heat into a closed body at rest is Q = ΔU − W, the internal energy change ΔU minus the work W done on the body.
 
-*True by definition. Confidence: medium.* MSC 80A05 (Foundations of thermodynamics and heat transfer), 80A10. arXiv physics.class-ph. Level 3: graduate.
+*True by definition. Confidence: medium.* MSC 80A05 (Foundations of thermodynamics and heat transfer), 80A10. arXiv physics.class-ph. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** Heat into a closed body at rest is the energy change that work does not explain: Q = ΔU − W. Here W is the work done on the body in the actual process. The internal energy change ΔU between two equilibrium states is the work of any adiabatic process between them.
 
@@ -337,7 +337,7 @@
 
 **Remember:** When entropy S(E,x) increases strictly with energy E, the inverse energy function E(S,x) gives the energy where entropy equals S.
 
-*Makes the theorem clean to state or prove.* MSC 80A05 (Foundations of thermodynamics and heat transfer). arXiv cond-mat.stat-mech. Level 3: graduate.
+*Makes the theorem clean to state or prove.* MSC 80A05 (Foundations of thermodynamics and heat transfer). arXiv cond-mat.stat-mech. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** Let equilibrium entropy S(E,x) increase strictly with energy E, with x the other variables. The inverse energy function E(S,x) is the energy at which the entropy equals S. Its graph is the entropy graph with the roles of energy and entropy swapped (our own).
 
@@ -355,7 +355,7 @@
 
 **Remember:** Exergy of a closed, fixed-composition system at rest is U + P₀V − T₀S minus its equilibrium value with surroundings at P₀ and T₀.
 
-*True by definition.* MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 3: graduate.
+*True by definition.* MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 3: graduate. Mechanism: Compensate with Signs or Baselines.
 
 **Definition.** Exergy of a closed system at rest, of fixed composition, is U + P₀V − T₀S minus its value at equilibrium with the surroundings. Here U, V and S are internal energy, volume and entropy, and T₀ and P₀ are the temperature and pressure of the surroundings. The term P₀V accounts for work against the surroundings, and T₀S for heat exchanged with them (our own).
 
@@ -373,7 +373,7 @@
 
 **Remember:** For a conserved flux crossing unit area per time, its thermodynamic force is the gradient of entropy density's derivative with respect to its density.
 
-*True by definition.* MSC 80A17 (Thermodynamics of continua). arXiv cond-mat.stat-mech. Level 3: graduate.
+*True by definition.* MSC 80A17 (Thermodynamics of continua). arXiv cond-mat.stat-mech. Level 3: graduate. Mechanism: Reparametrize to Linearize.
 
 **Definition.** A flux is the amount of a conserved quantity crossing unit area per unit time. Its thermodynamic force is the gradient of the derivative of entropy density with respect to that quantity’s density. For energy, the force is the gradient of 1/T, with T the temperature.
 
@@ -391,7 +391,7 @@
 
 **Remember:** The convex envelope of molar Helmholtz energy f(v) is the largest convex function below f(v), giving a straight tangent segment across coexistence.
 
-*True by definition.* MSC 80A22 (Stefan problems, phase changes, etc.). arXiv cond-mat.stat-mech. Level 3: graduate.
+*True by definition.* MSC 80A22 (Stefan problems, phase changes, etc.). arXiv cond-mat.stat-mech. Level 3: graduate. Mechanism: Cast as Extremal Principle.
 
 **Definition.** At fixed temperature, the convex envelope of the molar Helmholtz free energy f(v) is the largest convex function below its graph. It is the free energy when mixtures of phases are allowed. On a coexistence interval the envelope is a straight line that touches the graph at the two pure phases.
 
@@ -407,7 +407,7 @@
 
 **Remember:** For free energy E(c) = ∫\[f(c) + κ\|∇c\|²/2\] dV of a periodic concentration c, chemical potential μ = f′(c) − κΔc gives first-order change ∫μh dV.
 
-*True by definition.* MSC 80A22 (Stefan problems, phase changes, etc.). arXiv cond-mat.stat-mech. Level 3: graduate.
+*True by definition.* MSC 80A22 (Stefan problems, phase changes, etc.). arXiv cond-mat.stat-mech. Level 3: graduate. Mechanism: Test Against Probes.
 
 **Definition.** The free energy of a periodic concentration c is E(c) = ∫\[f(c) + κ\|∇c\|²/2\] dV, with differentiable f and constant κ &gt; 0. The chemical potential μ is the derivative of E: changing c by a small periodic h changes E by ∫μh dV to first order. Integration by parts gives μ = f′(c) − κΔc.
 
@@ -425,7 +425,7 @@
 
 **Remember:** The number of components C is the fewest independent constituents expressing every phase's composition, equaling S − R for S species and R independent reactions.
 
-*Rules out counterexamples.* MSC 80A22 (Stefan problems, phase changes, etc.). arXiv cond-mat.stat-mech. Level 3: graduate.
+*Rules out counterexamples.* MSC 80A22 (Stefan problems, phase changes, etc.). arXiv cond-mat.stat-mech. Level 3: graduate. Mechanism: Quotient Out Redundancy.
 
 **Definition.** The number of components C is the fewest independent chemical constituents that can express every phase’s composition. With S species, R independent reactions and no other composition constraints, C = S − R.
 
@@ -441,7 +441,7 @@
 
 **Remember:** Enthalpy per unit volume is the conserved energy density of a melting material, jumping by the latent heat L from solid to liquid at the melting temperature.
 
-*True by definition.* MSC 80A22 (Stefan problems, phase changes, etc.). arXiv physics.class-ph. Level 3: graduate.
+*True by definition.* MSC 80A22 (Stefan problems, phase changes, etc.). arXiv physics.class-ph. Level 3: graduate. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The enthalpy per unit volume is the conserved energy density of a melting material. At the melting temperature its liquid value exceeds its solid value by the latent heat L per unit volume. So melting a region costs L per unit volume even though its temperature does not change (our own).
 
@@ -457,7 +457,7 @@
 
 **Remember:** The nth heat polynomial is n! times the coefficient of zⁿ in the power series expansion of exp(zx + z²t).
 
-*True by definition.* MSC 80A23 (Inverse problems in thermodynamics and heat transfer). arXiv math.NA, math-ph. Level 3: graduate.
+*True by definition.* MSC 80A23 (Inverse problems in thermodynamics and heat transfer). arXiv math.NA, math-ph. Level 3: graduate. Mechanism: Diagonalize via Transforms.
 
 **Definition.** The nth heat polynomial is n factorial times the coefficient of zⁿ in the power series of exp(zx + z²t).
 
@@ -476,7 +476,7 @@
 
 **Remember:** Using adiabatic weight-only reachability X ≺ Y and reference states A ≺ B, entropy S(X) is the supremum of λ where (1 − λ)A + λB can reach X.
 
-*Makes the theorem clean to state or prove.* MSC 80A05 (Foundations of thermodynamics and heat transfer). arXiv cond-mat.stat-mech. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 80A05 (Foundations of thermodynamics and heat transfer). arXiv cond-mat.stat-mech. Level 4: research. Mechanism: Cast as Extremal Principle.
 
 **Definition.** Write X ≺ Y when state X can reach state Y adiabatically, by a process whose only external change is a weight displacement. Fix reference states A ≺ B such that B cannot reach A. For X between them, the entropy S(X) is the least upper bound of fractions λ such that (1 − λ) of A plus λ of B can reach X.
 
@@ -494,7 +494,7 @@
 
 **Remember:** The freezing time s(x) is the first time the freezing front reaches or passes position x, turning front jumps into flat stretches.
 
-*Makes the theorem clean to state or prove.* MSC 80A22 (Stefan problems, phase changes, etc.). arXiv math.AP, math.PR. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 80A22 (Stefan problems, phase changes, etc.). arXiv math.AP, math.PR. Level 4: research. Mechanism: Reparametrize to Linearize.
 
 **Definition.** The freezing time s(x) is the first time the freezing front reaches or passes position x. It describes the front in place of the front position as a function of time. A jump of the front becomes a flat stretch of positions with the same freezing time, so s stays an ordinary function.
 
@@ -512,7 +512,7 @@
 
 **Remember:** The integrated temperature w(t,x) integrates temperature above melting at x from time 0 to t, making the melted region the set w &gt; 0.
 
-*Makes the theorem clean to state or prove.* MSC 80A22 (Stefan problems, phase changes, etc.). arXiv math.AP, math.PR. Level 4: research.
+*Makes the theorem clean to state or prove.* MSC 80A22 (Stefan problems, phase changes, etc.). arXiv math.AP, math.PR. Level 4: research. Mechanism: Bespoke (domain-specific).
 
 **Definition.** The integrated temperature w(t,x) of the paper’s melting solution is the temperature above melting at position x, integrated from time zero to t. It is positive exactly where melting has happened by time t, so the melted region is the set where w &gt; 0.
 
