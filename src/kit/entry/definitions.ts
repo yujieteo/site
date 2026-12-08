@@ -18,7 +18,7 @@ interface Row {
   entry: Entry;
   item: HTMLLIElement;
   details: HTMLDetailsElement;
-  // The place of the entry among its subject's entries: its h3 on the subject page, and its chunk in the Markdown.
+  // The place of the entry among its subject's entries: its h2 on the subject page, and its chunk in the Markdown.
   place: number;
   words: string;
   loaded: boolean;
@@ -282,7 +282,7 @@ async function wire(figure: HTMLElement): Promise<void> {
     }),
   );
 
-  // An entry's full text: the h3 at its place on the subject page and everything up to the next h3.
+  // An entry's full text: the h2 at its place on the subject page and everything up to the next h2.
   const pages = new Map<number, Promise<Document>>();
   function subjectPage(subject: number): Promise<Document> {
     let page = pages.get(subject);
@@ -306,10 +306,10 @@ async function wire(figure: HTMLElement): Promise<void> {
     body.replaceChildren(make("p", "muted", "Loading…"));
     try {
       const page = await subjectPage(row.entry[0]);
-      const head = page.querySelectorAll("article h3")[row.place];
+      const head = page.querySelectorAll("article h2")[row.place];
       if (!head) throw new Error("no entry");
       const parts: Node[] = [];
-      for (let node = head.nextElementSibling; node && !/^(H2|H3|NAV)$/.test(node.tagName); node = node.nextElementSibling) parts.push(document.importNode(node, true));
+      for (let node = head.nextElementSibling; node && !/^(H2|NAV)$/.test(node.tagName); node = node.nextElementSibling) parts.push(document.importNode(node, true));
       const link = make("a", "", "Open on its subject page");
       link.href = `${href}#${head.id}`;
       const foot = make("p", "muted");

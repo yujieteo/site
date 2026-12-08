@@ -12,6 +12,10 @@ A good definition does part of the work of a theorem. Take the number 1. If 1 we
 
 This page collects 10501 cases of this kind, in 63 subjects of the Mathematics Subject Classification. Open an entry to read it. Each subject also has its own page, listed under "Sections" at the end. Each entry gives the definition in plain words, the problem it solves, how it solves it, a quote that supports it, and the original papers.
 
+## Entries
+
+::figure kind=definitions alt="A list of 10501 entries with a search box, filters for kind, MSC2020 subject, arXiv category, level and source, and a button that copies the matching entries as notes." caption="Open an entry to read it. The filters are kept in the address, so a filtered list can be shared."
+
 ## How to read an entry
 
 Each entry has the same parts, in the same order:
@@ -73,10 +77,6 @@ The work had seven steps:
 Where an entry gives a counterexample or an argument that is not on the page, the entry says "our own". A source marked "link not checked" was not opened. Some entries have no source, because no primary source with a working link was found.
 
 The list is long, but it is not complete. It contains only cases where the page says, or clearly shows, that the definition does the work. Entries from research papers rest on the paper's abstract and theorem statements, not on a full reading of the paper. Each quote is copied from the page, but formulas are changed to plain symbols, and links and emphasis are removed. Nobody checked the entries by hand. An entry with medium or low confidence has weaker support. Read the linked papers before you rely on a claim.
-
-## Entries
-
-::figure kind=definitions alt="A list of 10501 entries with a search box, filters for kind, MSC2020 subject, arXiv category, level and source, and a button that copies the matching entries as notes." caption="Open an entry to read it. The filters are kept in the address, so a filtered list can be shared."
 
 ## 00 General and overarching topics; collections
 

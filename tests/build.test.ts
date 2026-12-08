@@ -109,6 +109,29 @@ test("the built site passes the release checks", () => {
         if (fragment && file.endsWith(".html") && !ids.get(file.slice(1))?.has(decodeURIComponent(fragment))) problems.push(`${page}: no id for ${link}`);
       }
     }
+    // Verify definitions.ts's entry selector matches every built subject page of definitions-that-make-theorems-easy.
+    const defsScript = readFileSync(join(import.meta.dir, "..", "src/kit/entry/definitions.ts"), "utf8");
+    const entryTag = defsScript.match(/querySelectorAll\("article (h[1-6])"\)/)?.[1];
+    if (!entryTag) {
+      problems.push("definitions.ts: missing article heading selector for loading entries");
+    } else {
+      const index = JSON.parse(readFileSync(join(out, "essays/definitions-that-make-theorems-easy/data/entries.json"), "utf8")) as {
+        subjects: [string, string][];
+        entries: [number, ...unknown[]][];
+      };
+      const expectedCounts = new Map<number, number>();
+      for (const entry of index.entries) expectedCounts.set(entry[0], (expectedCounts.get(entry[0]) ?? 0) + 1);
+      const headingPattern = new RegExp(`<${entryTag}[\\s>]`, "g");
+      index.subjects.forEach(([subjectSlug], subjectIndex) => {
+        const subjectHtml = html.get(`essays/definitions-that-make-theorems-easy/${subjectSlug}/index.html`) ?? "";
+        const articleHtml = subjectHtml.match(/<article>([\s\S]*?)<\/article>/)?.[1] ?? "";
+        const actual = (articleHtml.match(headingPattern) ?? []).length;
+        const expected = expectedCounts.get(subjectIndex) ?? 0;
+        if (actual !== expected) {
+          problems.push(`definitions-that-make-theorems-easy/${subjectSlug}: found ${actual} <${entryTag}> headings, expected ${expected}`);
+        }
+      });
+    }
     expect(problems).toEqual([]);
   } finally {
     rmSync(out, { recursive: true, force: true });
