@@ -1,6 +1,6 @@
 ### Basis coordinate maps classify spaces by dimension
 
-**Remember:** Coordinates turn every n-dimensional space into lists of n numbers.
+**Remember:** The coordinate map of an ordered n-vector basis over F sends each vector to its list of coefficients in Fⁿ.
 
 *True by definition.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 1: early undergraduate.
 
@@ -18,7 +18,7 @@
 
 ### Direct sums rule out ambiguous projections onto summands
 
-**Remember:** Zero splits only as zeros, so every vector splits one way.
+**Remember:** A sum of finitely many subspaces is direct when zero decomposes only as the sum of zero from each subspace.
 
 *Rules out counterexamples.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 1: early undergraduate.
 
@@ -54,7 +54,7 @@
 
 ### Images bound product rank
 
-**Remember:** Outputs of AB are outputs of A made from outputs of B.
+**Remember:** The rank of a matrix is the dimension of the image it outputs.
 
 *True by definition.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 1: early undergraduate.
 
@@ -70,7 +70,7 @@
 
 ### Independent columns make the least-squares coefficients unique
 
-**Remember:** Independent columns give each fitted vector only one recipe.
+**Remember:** A matrix A has full column rank when its columns are linearly independent, so Ax = 0 forces x = 0.
 
 *Rules out counterexamples.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability), 15A63. arXiv math.RA. Level 1: early undergraduate.
 
@@ -86,7 +86,7 @@
 
 ### Linear independence of families, not sets, matches the determinant test
 
-**Remember:** Repeated columns count twice, so they make the family dependent.
+**Remember:** An indexed family is independent when no member is a linear combination of others, making repeats dependent, and sets are self-indexed.
 
 *Rules out counterexamples.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability), 15A15. arXiv math.RA. Level 1: early undergraduate.
 
@@ -102,7 +102,7 @@
 
 ### Maximal independent sets give bases inside finite spanning sets
 
-**Remember:** Add spanning vectors outside the span; stop when none remain.
+**Remember:** A basis is an independent set that spans the space, where independence means no vector is a linear combination of the others.
 
 *True by definition.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 1: early undergraduate.
 
@@ -120,7 +120,7 @@
 
 ### Minors show transposes preserve rank
 
-**Remember:** Rank is the largest nonvanishing minor, and transposing keeps every minor.
+**Remember:** The determinantal rank of a matrix over a field is the largest size of a square submatrix with nonzero determinant, or zero if none exists.
 
 *True by definition.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 1: early undergraduate.
 
@@ -140,7 +140,7 @@
 
 ### Separate coordinate blocks make dimensions add in direct sums
 
-**Remember:** Each space gets its own block, so the bases simply stack.
+**Remember:** The external direct sum of finitely many spaces consists of tuples with one entry from each space, added and scaled entrywise.
 
 *True by definition.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 1: early undergraduate.
 
@@ -158,7 +158,7 @@
 
 ### Subspace sums include the mixed vectors that unions miss
 
-**Remember:** Join subspaces by adding their vectors, not by collecting them.
+**Remember:** The sum U + W of two subspaces is the set of all vectors u + w with u ∈ U and w ∈ W.
 
 *Rules out counterexamples.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 1: early undergraduate.
 
@@ -176,7 +176,7 @@
 
 ### The addition map turns the dimension of a sum into rank–nullity
 
-**Remember:** Count all pairs and subtract the pairs that cancel.
+**Remember:** For subspaces U and W of one space, the addition map sends (u, w) ∈ U × W to u + w, with image U + W.
 
 *True by definition.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 1: early undergraduate.
 
@@ -194,7 +194,7 @@
 
 ### The empty set is independent, so the zero space has a basis
 
-**Remember:** The zero space has the empty basis and dimension 0.
+**Remember:** Linear independence forbids any nontrivial finite combination summing to zero, so the empty set vacuously forms a dimension-0 basis of the zero space.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 1: early undergraduate.
 
@@ -210,7 +210,7 @@
 
 ### Unique basis coordinates count vectors over finite fields
 
-**Remember:** Each vector is one list of n coordinates, each with q choices.
+**Remember:** The coordinates of a vector v in an ordered basis b₁, …, bₙ are the scalars c₁, …, cₙ satisfying c₁b₁ + … + cₙbₙ = v.
 
 *True by definition.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 1: early undergraduate.
 
@@ -226,7 +226,7 @@
 
 ### A two-sided inverse requires exactly one input per output
 
-**Remember:** An inverse must undo the map in both orders.
+**Remember:** A linear map T: V → W is invertible if some linear map S: W → V satisfies ST = id<sub>V</sub> and TS = id<sub>W</sub>.
 
 *Rules out counterexamples.* MSC 15A04 (Linear transformations, semilinear transformations). arXiv math.RA. Level 1: early undergraduate.
 
@@ -244,7 +244,7 @@
 
 ### Finite linear combinations let linear maps carry spans to spans
 
-**Remember:** A linear map sends each combination to the same combination of the images.
+**Remember:** The span of S collects all finite linear combinations of vectors from S, with the empty sum giving zero.
 
 *True by definition.* MSC 15A04 (Linear transformations, semilinear transformations). arXiv math.RA. Level 1: early undergraduate.
 
@@ -260,7 +260,7 @@
 
 ### Homogeneity is needed in defining linear maps
 
-**Remember:** Additivity gives the prime field's scalars for free, but no others.
+**Remember:** A map f between F-vector spaces is linear when it is additive, f(u + v) = f(u) + f(v), and homogeneous, f(cu) = cf(u) for every c ∈ F.
 
 *Rules out counterexamples.* MSC 15A04 (Linear transformations, semilinear transformations). arXiv math.RA. Level 1: early undergraduate.
 
@@ -278,7 +278,7 @@
 
 ### Idempotent projections split spaces
 
-**Remember:** Project once to keep one part and subtract to get the other.
+**Remember:** A projection is a linear self-map P on a vector space satisfying P² = P, so repeating it changes nothing.
 
 *True by definition.* MSC 15A04 (Linear transformations, semilinear transformations). arXiv math.RA. Level 1: early undergraduate.
 
@@ -296,7 +296,7 @@
 
 ### Identity maps between coordinate systems give the change-of-basis formula
 
-**Remember:** Convert to old coordinates, apply the map, then convert back.
+**Remember:** The change-of-basis matrix P is the identity's matrix from new to old coordinates, its columns being new basis vectors in old coordinates.
 
 *True by definition.* MSC 15A04 (Linear transformations, semilinear transformations). arXiv math.RA. Level 1: early undergraduate.
 
@@ -314,7 +314,7 @@
 
 ### Matrix entries count the dimension of the space of linear maps
 
-**Remember:** Each input basis vector contributes one column of independent choices.
+**Remember:** Relative to fixed domain and target bases, the matrix of a linear map puts the target coordinates of each input basis vector's image in its own column.
 
 *True by definition.* MSC 15A04 (Linear transformations, semilinear transformations). arXiv math.RA. Level 1: early undergraduate.
 
@@ -332,7 +332,7 @@
 
 ### Pointwise operations make linear maps a vector space
 
-**Remember:** Do the vector arithmetic separately at each input.
+**Remember:** Pointwise operations on linear maps add and scale outputs at each input: (T + S)(x) = T(x) + S(x) and (aT)(x) = aT(x).
 
 *True by definition.* MSC 15A04 (Linear transformations, semilinear transformations). arXiv math.RA. Level 1: early undergraduate.
 
@@ -350,7 +350,7 @@
 
 ### Affine spaces include translated solution sets
 
-**Remember:** An affine subspace is a subspace slid off the origin.
+**Remember:** An affine subspace is a translate p + U of a linear subspace U, so it need not contain the origin.
 
 *Makes the theorem clean to state or prove.* MSC 15A06 (Linear equations (linear algebraic aspects)). arXiv math.RA. Level 1: early undergraduate.
 
@@ -366,7 +366,7 @@
 
 ### Invertible row operations preserve solutions
 
-**Remember:** Undo the row operation to recover the old equations.
+**Remember:** Two augmented matrices are row equivalent when one equals E times the other for an invertible matrix E, as with elementary row operations.
 
 *True by definition.* MSC 15A06 (Linear equations (linear algebraic aspects)). arXiv math.RA. Level 1: early undergraduate.
 
@@ -382,7 +382,7 @@
 
 ### Alternating multilinearity gives the determinant rules for row operations
 
-**Remember:** Linear in each row, zero on repeated rows, one on the identity.
+**Remember:** The determinant of n × n matrices is the unique function linear in each row, zero on equal rows, and one on the identity matrix.
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions). arXiv math.RA. Level 1: early undergraduate.
 
@@ -398,7 +398,7 @@
 
 ### Defining the determinant by its properties makes the product rule easy
 
-**Remember:** Every column-linear form vanishing on repeats is a multiple of det.
+**Remember:** Over a commutative ring, the determinant of n × n matrices is the unique function linear in each column, zero on equal columns, and one on the identity.
 
 *True by definition. Confidence: medium.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions). arXiv math.RA. Level 1: early undergraduate.
 
@@ -416,7 +416,7 @@
 
 ### Defining the determinant of an operator needs one basis-change lemma
 
-**Remember:** Similar matrices have equal determinants, so the operator has one.
+**Remember:** The determinant of a linear operator on a finite-dimensional space is the determinant of its matrix in any basis, invariant under P⁻¹MP.
 
 *True by definition. Confidence: medium.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions). arXiv math.RA. Level 1: early undergraduate.
 
@@ -434,7 +434,7 @@
 
 ### Defining the Vandermonde polynomial as a determinant makes swaps flip its sign
 
-**Remember:** Swapping two variables swaps two rows, so the sign flips.
+**Remember:** The Vandermonde polynomial of x₁, …, xₙ is the determinant of the matrix with ith row 1, xᵢ, xᵢ², …, xᵢⁿ⁻¹.
 
 *True by definition. Confidence: medium.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions). arXiv math.RA. Level 1: early undergraduate.
 
@@ -466,7 +466,7 @@
 
 ### Linearity in each column gives Cramer’s rule
 
-**Remember:** The replaced column contributes only its coefficient on the missing column.
+**Remember:** The determinant is the unique function linear in each column, zero when two columns match, and 1 on the identity.
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions). arXiv math.RA. Level 1: early undergraduate.
 
@@ -484,7 +484,7 @@
 
 ### Rectangular products have equal traces
 
-**Remember:** Both traces add the same pairs of entries.
+**Remember:** The trace of a square matrix is the sum of its diagonal entries.
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions). arXiv math.RA. Level 1: early undergraduate.
 
@@ -500,7 +500,7 @@
 
 ### The adjugate works over any commutative ring, which proves Cayley–Hamilton
 
-**Remember:** No division in the adjugate, so its identity works over polynomial rings.
+**Remember:** For n ≥ 1 over a commutative ring, the adjugate adj(M) has (i, j) entry (−1)ⁱ⁺ʲ times the determinant with row j and column i deleted.
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A24. arXiv math.RA. Level 1: early undergraduate.
 
@@ -518,7 +518,7 @@
 
 ### The characteristic polynomial gives the trace as an eigenvalue sum
 
-**Remember:** The coefficient below the leading term records the sum of the roots.
+**Remember:** For a complex n × n matrix A with n ≥ 1, the trace is minus the tⁿ⁻¹ coefficient of det(tI − A).
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions). arXiv math.RA. Level 1: early undergraduate.
 
@@ -534,7 +534,7 @@
 
 ### The permutation sum expands determinants along any row or column
 
-**Remember:** Group the products by the entry they use in one row or column.
+**Remember:** The determinant sums products of one entry per row and column, signed +1 for even column permutations and −1 for odd.
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions). arXiv math.RA. Level 1: early undergraduate.
 
@@ -550,7 +550,7 @@
 
 ### The signed permutation sum makes transposition preserve determinants
 
-**Remember:** Transposing reverses each permutation but leaves its sign alone.
+**Remember:** The determinant sums products choosing one entry from each row and column, with sign +1 for even column permutations and −1 for odd.
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions). arXiv math.RA. Level 1: early undergraduate.
 
@@ -566,7 +566,7 @@
 
 ### Matrix exponentials solve linear systems
 
-**Remember:** Start at the identity and evolve by multiplying on the left by A.
+**Remember:** For a real square matrix A, the matrix exponential exp(tA) is the unique solution Y(t) to Y′ = AY with Y(0) = I.
 
 *True by definition.* MSC 15A16 (Matrix exponential and similar functions of matrices). arXiv math.CA. Level 1: early undergraduate.
 
@@ -584,7 +584,7 @@
 
 ### Changing coordinates preserves eigenspace dimensions
 
-**Remember:** The basis changes, but the vectors scaled by the map do not.
+**Remember:** Two matrices A and B are similar when they represent one linear map in two bases, meaning B = S⁻¹AS for some invertible S.
 
 *True by definition.* MSC 15A18 (Eigenvalues, singular values, and eigenvectors). arXiv math.RA. Level 1: early undergraduate.
 
@@ -600,7 +600,7 @@
 
 ### Characteristic roots give odd real matrices an eigenvalue
 
-**Remember:** A real polynomial of odd degree must cross zero.
+**Remember:** The real eigenvalues of a real n × n matrix A are the real roots of det(tI − A), a monic characteristic polynomial of degree n.
 
 *True by definition.* MSC 15A18 (Eigenvalues, singular values, and eigenvectors). arXiv math.RA. Level 1: early undergraduate.
 
@@ -618,7 +618,7 @@
 
 ### Diagonal forms simplify powers
 
-**Remember:** Change coordinates once, then raise each diagonal entry to a power.
+**Remember:** A square matrix A is diagonalizable if A = SDS⁻¹ for an invertible matrix S and a diagonal matrix D.
 
 *True by definition.* MSC 15A18 (Eigenvalues, singular values, and eigenvectors). arXiv math.RA. Level 1: early undergraduate.
 
@@ -634,7 +634,7 @@
 
 ### Eigenvectors must be nonzero, so eigenvalues are roots of the characteristic polynomial
 
-**Remember:** Zero is fixed by every scale factor, so zero is never an eigenvector.
+**Remember:** An eigenvector of a linear map T is a nonzero vector v with T(v) = λv for some scalar eigenvalue λ.
 
 *Rules out counterexamples.* MSC 15A18 (Eigenvalues, singular values, and eigenvectors). arXiv math.RA, math.SP. Level 1: early undergraduate.
 
@@ -650,7 +650,7 @@
 
 ### Generalized eigenvectors give a Jordan basis when eigenvectors are too few
 
-**Remember:** Some power of A − λI kills a generalized eigenvector.
+**Remember:** For an eigenvalue λ of a square matrix A, a rank-m generalized eigenvector is a nonzero x with (A − λI)ᵐx = 0 and (A − λI)ᵐ⁻¹x ≠ 0.
 
 *Makes the theorem clean to state or prove.* MSC 15A18 (Eigenvalues, singular values, and eigenvectors), 15A20. arXiv math.RA. Level 1: early undergraduate.
 
@@ -666,7 +666,7 @@
 
 ### Squaring restricts projection eigenvalues
 
-**Remember:** A projection has the same effect once or twice.
+**Remember:** A projection is a linear map P satisfying P² = P, so applying it twice equals applying it once.
 
 *True by definition.* MSC 15A18 (Eigenvalues, singular values, and eigenvectors). arXiv math.RA. Level 1: early undergraduate.
 
@@ -684,7 +684,7 @@
 
 ### Leading ones alone in their columns make reduced echelon form unique
 
-**Remember:** Leading ones with zeros above and below leave no choices.
+**Remember:** Reduced row echelon form puts zero rows at the bottom, starts other rows with a 1 stepping right, and leaves it alone in its column.
 
 *Rules out counterexamples.* MSC 15A21 (Canonical forms, reductions, classification), 15A06. arXiv math.RA. Level 1: early undergraduate.
 
@@ -700,7 +700,7 @@
 
 ### Positive QR diagonals ensure uniqueness
 
-**Remember:** Positive pivots stop the two factors from trading minus signs.
+**Remember:** Reduced QR writes A = QR with orthonormal columns in Q and square upper-triangular R, positive on R's diagonal when real A has independent columns.
 
 *Rules out counterexamples.* MSC 15A23 (Factorization of matrices). arXiv math.NA. Level 1: early undergraduate.
 
@@ -718,7 +718,7 @@
 
 ### The image gives the smallest space through which a matrix factors
 
-**Remember:** Factor through the image and there is no wasted dimension.
+**Remember:** The rank of a matrix is the dimension of its image, which is the span of its columns.
 
 *True by definition.* MSC 15A23 (Factorization of matrices), 15A03. arXiv math.RA. Level 1: early undergraduate.
 
@@ -736,7 +736,7 @@
 
 ### Dot products reverse transpose order
 
-**Remember:** Move A across first, then B, so Bᵀ comes first.
+**Remember:** The transpose Aᵀ is the matrix defined by moving A across dot products: (Ax) · y = x · (Aᵀy) for all compatible x and y.
 
 *True by definition.* MSC 15A24 (Matrix equations and identities), 15A63. arXiv math.RA. Level 1: early undergraduate.
 
@@ -754,7 +754,7 @@
 
 ### Complex numbers as matrices make their absolute values multiply
 
-**Remember:** The determinant of a complex-number matrix is its squared absolute value.
+**Remember:** Representing a + ib by the real matrix with rows (a, −b) and (b, a) defines \|a + ib\| as the square root of its determinant.
 
 *True by definition.* MSC 15A30 (Algebraic systems of matrices), 15A15. arXiv math.RA, math.CV. Level 1: early undergraduate.
 
@@ -770,7 +770,7 @@
 
 ### Defining the matrix product as composition makes associativity automatic
 
-**Remember:** Multiply matrices by composing maps, and brackets stop mattering.
+**Remember:** The matrix product BA is defined to represent the composition g after f when A represents linear map f and B represents g.
 
 *True by definition.* MSC 15A30 (Algebraic systems of matrices), 15A04. arXiv math.RA. Level 1: early undergraduate.
 
@@ -788,7 +788,7 @@
 
 ### Operator norms bound products
 
-**Remember:** Two stretches in a row stretch at most their product.
+**Remember:** The operator norm ‖A‖ of a matrix is the maximum length of Ax over all unit vectors x.
 
 *True by definition.* MSC 15A60 (Norms of matrices, numerical range, applications of functional analysis to matrix theory). arXiv math.FA. Level 1: early undergraduate.
 
@@ -804,7 +804,7 @@
 
 ### Trace proves Frobenius norm invariance
 
-**Remember:** Orthogonal factors cancel inside the trace.
+**Remember:** The squared Frobenius norm of a real matrix A is tr(AᵀA), which equals the sum of the squares of all its entries.
 
 *True by definition.* MSC 15A60 (Norms of matrices, numerical range, applications of functional analysis to matrix theory). arXiv math.RA. Level 1: early undergraduate.
 
@@ -820,7 +820,7 @@
 
 ### Gram matrices detect independent columns
 
-**Remember:** The Gram quadratic form measures the squared length of a column combination.
+**Remember:** The Gram matrix of the columns of a real matrix V is VᵀV, whose entries are all pairwise column dot products.
 
 *True by definition.* MSC 15A63 (Quadratic and bilinear forms, inner products), 15A03. arXiv math.RA. Level 1: early undergraduate.
 
@@ -836,7 +836,7 @@
 
 ### Orthogonal projection finds the closest point
 
-**Remember:** Moving away from the perpendicular foot adds a square to the distance.
+**Remember:** The orthogonal projection of x onto a subspace is the point p in that subspace making x − p perpendicular to the whole subspace.
 
 *True by definition.* MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 1: early undergraduate.
 
@@ -852,7 +852,7 @@
 
 ### Orthogonal residuals turn least squares into linear equations
 
-**Remember:** The best fit leaves an error perpendicular to each column.
+**Remember:** The orthogonal projection of b onto the column space of A is the vector Ax with residual b − Ax perpendicular to every column of A.
 
 *True by definition.* MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 1: early undergraduate.
 
@@ -868,7 +868,7 @@
 
 ### Orthonormal coordinates preserve dot products
 
-**Remember:** Perpendicular unit axes let you multiply matching coordinates and add.
+**Remember:** An orthonormal basis is a basis of pairwise perpendicular unit vectors, so ⟨eᵢ, eⱼ⟩ equals 1 for i = j and 0 otherwise.
 
 *Rules out counterexamples.* MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.FA. Level 1: early undergraduate.
 
@@ -886,7 +886,7 @@
 
 ### Projecting onto a line gives Cauchy–Schwarz
 
-**Remember:** A shadow cannot be longer than its vector.
+**Remember:** The projection of x onto the line of a unit vector e is p = ⟨x, e⟩e, the line point making x − p perpendicular to e.
 
 *True by definition.* MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 1: early undergraduate.
 
@@ -904,7 +904,7 @@
 
 ### Quadratic forms make sums of positive definite matrices positive definite
 
-**Remember:** At each nonzero vector, the form of the sum adds two positive numbers.
+**Remember:** A real symmetric matrix M is positive definite when xᵀMx &gt; 0 for every nonzero vector x.
 
 *True by definition.* MSC 15A63 (Quadratic and bilinear forms, inner products), 15A18. arXiv math.RA. Level 1: early undergraduate.
 
@@ -920,7 +920,7 @@
 
 ### Strict positivity makes inner product length a norm
 
-**Remember:** A nonzero vector must have positive length.
+**Remember:** A real inner product is a pairing ⟨x, y⟩ that is symmetric, linear in each input, and satisfies ⟨x, x⟩ &gt; 0 for nonzero x.
 
 *Rules out counterexamples.* MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 1: early undergraduate.
 
@@ -938,7 +938,7 @@
 
 ### Symmetry makes quadratic form matrices unique
 
-**Remember:** Symmetry divides each mixed coefficient equally between two matrix entries.
+**Remember:** A real quadratic form q is a degree-two homogeneous polynomial, represented by a symmetric matrix S when q(x) = xᵀSx for all x.
 
 *Rules out counterexamples.* MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 1: early undergraduate.
 
@@ -954,7 +954,7 @@
 
 ### The coordinate dot product is distributive by definition
 
-**Remember:** In coordinates, the dot product inherits distributivity from ordinary multiplication.
+**Remember:** In coordinates, the dot product of real vectors u and v is the sum of products u·v = u₁v₁ + u₂v₂ + ⋯ + uₙvₙ.
 
 *True by definition. Confidence: medium.* MSC 15A63 (Quadratic and bilinear forms, inner products), 97G70. arXiv math.MG, math.HO. Level 1: early undergraduate.
 
@@ -970,7 +970,7 @@
 
 ### The orthogonal residual gives the complementary projection
 
-**Remember:** The part you subtract is the other projection.
+**Remember:** The orthogonal projection P onto a subspace W maps x to Px in W so that the residual x − Px is perpendicular to W.
 
 *True by definition.* MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 1: early undergraduate.
 
@@ -988,7 +988,7 @@
 
 ### The determinant definition makes the cross product orthogonal to both inputs
 
-**Remember:** A repeated row makes the determinant zero.
+**Remember:** For a, b ∈ ℝ³, the cross product a × b is the unique vector v satisfying v · c = det(a, b, c) for all c, using rows a, b, c.
 
 *True by definition. Confidence: medium.* MSC 15A72 (Vector and tensor algebra, theory of invariants), 15A15. arXiv math.RA. Level 1: early undergraduate.
 
@@ -1004,7 +1004,7 @@
 
 ### The determinant definition makes the scalar triple product cyclic
 
-**Remember:** A cyclic shift of three rows is an even permutation.
+**Remember:** The scalar triple product of three vectors in ℝ³ is the determinant of the matrix having them as its rows.
 
 *True by definition.* MSC 15A72 (Vector and tensor algebra, theory of invariants), 15A15. arXiv math.RA. Level 1: early undergraduate.
 
@@ -1020,7 +1020,7 @@
 
 ### The volume definition gives cross products a reflection sign
 
-**Remember:** Reflections reverse signed volume, so cross products flip sign.
+**Remember:** In oriented Euclidean 3-space, u × v has dot product with any w equal to the signed volume det(u, v, w) in a positive orthonormal basis.
 
 *True by definition.* MSC 15A72 (Vector and tensor algebra, theory of invariants). arXiv math.RA. Level 1: early undergraduate.
 
@@ -1038,7 +1038,7 @@
 
 ### Distance-preserving maps compose and invert
 
-**Remember:** Composing or reversing distance-preserving maps still preserves distance.
+**Remember:** An orthogonal matrix is a real square matrix whose linear map preserves all distances.
 
 *True by definition.* MSC 15B10 (Orthogonal matrices). arXiv math.RA. Level 1: early undergraduate.
 
@@ -1056,7 +1056,7 @@
 
 ### Normal matrices are exactly the ones the spectral theorem diagonalizes
 
-**Remember:** Normal means commuting with your adjoint, as every diagonal matrix does.
+**Remember:** A complex square matrix is normal when it commutes with its conjugate transpose, A\*A = AA\*.
 
 *Makes the theorem clean to state or prove.* MSC 15B57 (Hermitian, skew-Hermitian, and related matrices), 15A20. arXiv math.RA. Level 1: early undergraduate.
 
@@ -1072,7 +1072,7 @@
 
 ### Self-adjointness makes distinct eigenspaces orthogonal
 
-**Remember:** Different eigenvalues cannot scale the same nonzero dot product equally.
+**Remember:** A real square matrix A is self-adjoint when it moves across the dot product, (Ax) · y = x · (Ay) for all x and y.
 
 *True by definition.* MSC 15B57 (Hermitian, skew-Hermitian, and related matrices), 15A18. arXiv math.RA. Level 1: early undergraduate.
 
@@ -1088,7 +1088,7 @@
 
 ### Coset coordinates show how many dimensions a quotient removes
 
-**Remember:** A quotient drops the coordinates along the subspace.
+**Remember:** The quotient space V/U consists of cosets of vectors whose differences lie in U, added and scaled via representatives.
 
 *True by definition.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 2: later undergraduate.
 
@@ -1106,7 +1106,7 @@
 
 ### Defining rank by fewest rank-one summands bounds ranks of entrywise products
 
-**Remember:** Each pair of rank-one summands contributes at most one rank-one term.
+**Remember:** The rank of a matrix is the fewest rank-one matrices, each a column times a row, that sum to it.
 
 *True by definition.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability), 15A69. arXiv math.RA. Level 2: later undergraduate.
 
@@ -1122,7 +1122,7 @@
 
 ### Defining the double dual map by evaluation makes it natural
 
-**Remember:** A vector reaches its double dual by evaluation, which needs no basis.
+**Remember:** The evaluation map sends v to φ ↦ φ(v) on V\* without a basis, while transpose f\* sends ψ to ψ ∘ f and double transpose is (f\*)\*.
 
 *True by definition.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability), 15A04. arXiv math.RA. Level 2: later undergraduate.
 
@@ -1138,7 +1138,7 @@
 
 ### Duals of quotients count the dimensions of annihilators
 
-**Remember:** Functionals blind to a subspace read only the quotient.
+**Remember:** The annihilator of a subspace U of V consists of all linear functionals on V that vanish on U.
 
 *True by definition.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 2: later undergraduate.
 
@@ -1156,7 +1156,7 @@
 
 ### Finite bases give a basis of coordinate functionals
 
-**Remember:** Finite bases need only finitely many coordinate readings.
+**Remember:** Relative to a basis, the coordinate functional of basis vector e sends each vector to its e-coefficient.
 
 *Rules out counterexamples.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 2: later undergraduate.
 
@@ -1174,7 +1174,7 @@
 
 ### Finite support lets summand bases combine into one basis
 
-**Remember:** Finite support lets finite linear combinations reach every tuple.
+**Remember:** The direct sum of a family of vector spaces consists of tuples with one entry from each space and finitely many nonzero.
 
 *Rules out counterexamples. Confidence: medium.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 2: later undergraduate.
 
@@ -1190,7 +1190,7 @@
 
 ### Quotient classes identify every complement with the same space
 
-**Remember:** Every class has exactly one representative in any given complement.
+**Remember:** Quotient V/U groups vectors differing in U, while a complement of U is a subspace W satisfying U + W = V and U ∩ W = 0.
 
 *True by definition. Confidence: medium.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 2: later undergraduate.
 
@@ -1208,7 +1208,7 @@
 
 ### Requiring a nonzero functional removes the whole space from hyperplanes
 
-**Remember:** One nonzero scalar equation removes exactly one dimension.
+**Remember:** A linear hyperplane is the kernel of a nonzero linear functional into the scalar field.
 
 *Rules out counterexamples.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 2: later undergraduate.
 
@@ -1226,7 +1226,7 @@
 
 ### Separate summand coordinates split every functional on a direct sum
 
-**Remember:** A functional on a finite direct sum adds its values on the components.
+**Remember:** A direct sum of subspaces expresses each vector uniquely as a sum of one component from each summand.
 
 *True by definition. Confidence: medium.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability). arXiv math.RA. Level 2: later undergraduate.
 
@@ -1244,7 +1244,7 @@
 
 ### Composing functionals with a map reveals the kernel of its dual
 
-**Remember:** A functional vanishes after composition exactly when it vanishes on the image.
+**Remember:** The dual map of T sends every scalar-valued linear functional f on the target to the composite f ∘ T.
 
 *True by definition.* MSC 15A04 (Linear transformations, semilinear transformations). arXiv math.RA. Level 2: later undergraduate.
 
@@ -1262,7 +1262,7 @@
 
 ### Counting dimensions after quotienting by the kernel gives rank–nullity
 
-**Remember:** Rank counts dimensions left after collapsing the kernel.
+**Remember:** The rank of a linear map is the dimension of the quotient of its domain by its kernel, grouping inputs differing in the kernel.
 
 *True by definition.* MSC 15A04 (Linear transformations, semilinear transformations). arXiv math.RA. Level 2: later undergraduate.
 
@@ -1280,7 +1280,7 @@
 
 ### Functionals on the quotient explain the image of a dual map
 
-**Remember:** A functional comes from the target exactly when it ignores the kernel.
+**Remember:** The dual map of a linear map T sends each functional f on the target of T to the functional f ∘ T on the domain.
 
 *True by definition.* MSC 15A04 (Linear transformations, semilinear transformations). arXiv math.RA. Level 2: later undergraduate.
 
@@ -1298,7 +1298,7 @@
 
 ### Quotient maps group vectors that any map killing the subspace identifies
 
-**Remember:** A map that kills the subspace cannot tell its coset representatives apart.
+**Remember:** A quotient of V by M is a linear map Q killing M such that every linear T killing M factors uniquely as L ∘ Q.
 
 *True by definition.* MSC 15A04 (Linear transformations, semilinear transformations). arXiv math.RA. Level 2: later undergraduate.
 
@@ -1316,7 +1316,7 @@
 
 ### Defining the pseudoinverse geometrically makes it give the shortest least-squares solution
 
-**Remember:** Project for the best fit, then invert away from the kernel.
+**Remember:** The pseudoinverse A⁺ of a real or complex matrix A orthogonally projects b onto A's range, then takes the unique preimage perpendicular to A's kernel.
 
 *True by definition.* MSC 15A09 (Theory of matrix inversion and generalized inverses), 15A10. arXiv math.NA, math.RA. Level 2: later undergraduate.
 
@@ -1334,7 +1334,7 @@
 
 ### The four Penrose conditions make the pseudoinverse exist and be unique
 
-**Remember:** Two conditions give a partial inverse; two symmetry conditions make it unique.
+**Remember:** A pseudoinverse of an m × n matrix A is an n × m matrix A⁺ with AA⁺A = A, A⁺AA⁺ = A⁺, and Hermitian products AA⁺ and A⁺A.
 
 *Makes the theorem clean to state or prove.* MSC 15A09 (Theory of matrix inversion and generalized inverses), 15A10. arXiv math.RA, math.NA. Level 2: later undergraduate.
 
@@ -1353,7 +1353,7 @@
 
 ### Defining κ(A) as ‖A‖‖A⁻¹‖ makes κ(AB) ≤ κ(A)κ(B) immediate
 
-**Remember:** Bound the matrices and their inverses separately, then multiply.
+**Remember:** For an invertible matrix A and a submultiplicative induced matrix norm, the condition number is κ(A) = ‖A‖ ‖A⁻¹‖.
 
 *True by definition. Confidence: medium.* MSC 15A12 (Conditioning of matrices), 65F35. arXiv math.NA. Level 2: later undergraduate.
 
@@ -1369,7 +1369,7 @@
 
 ### Alternating rows give the factors of the Vandermonde determinant
 
-**Remember:** Two equal inputs make equal rows, so their difference is a factor.
+**Remember:** The Vandermonde determinant of x₁, …, xₙ is the determinant of the n × n matrix with ith row 1, xᵢ, xᵢ², …, xᵢⁿ⁻¹.
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions). arXiv math.RA. Level 2: later undergraduate.
 
@@ -1385,7 +1385,7 @@
 
 ### Defining characteristic coefficients as exterior-power traces makes them principal minor sums
 
-**Remember:** Each characteristic coefficient is the trace on one wedge degree.
+**Remember:** The kth characteristic coefficient of an endomorphism A is the trace of ∧ᵏA, which applies A to every factor of a k-wedge.
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A75. arXiv math.RA. Level 2: later undergraduate.
 
@@ -1403,7 +1403,7 @@
 
 ### Defining compound matrices by exterior powers makes Cauchy–Binet a composition rule
 
-**Remember:** Composing maps composes their exterior powers, so compound matrices multiply.
+**Remember:** The rth compound matrix of A represents ∧ʳA, which applies A to r-wedge factors, in increasing-index wedge bases, giving all r × r minors.
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A75. arXiv math.RA. Level 2: later undergraduate.
 
@@ -1421,7 +1421,7 @@
 
 ### Defining determinants on the top exterior power makes block triangular determinants multiply
 
-**Remember:** The top wedge of the whole space splits into subspace and quotient parts.
+**Remember:** The determinant of a linear map on n-dimensional V is the scalar by which it scales the top exterior line spanned by a basis wedge.
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A75. arXiv math.RA. Level 2: later undergraduate.
 
@@ -1437,7 +1437,7 @@
 
 ### Defining the adjugate through the wedge pairing makes adj(AB) equal adj(B) adj(A)
 
-**Remember:** The adjugate acts through the pairing's right side, reversing composition order.
+**Remember:** On a rank-n free module over a commutative ring with 1, the adjugate of T sends v to the unique w with w ∧ u = v ∧ (∧ⁿ⁻¹T)(u) for all u in ∧ⁿ⁻¹V.
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A75. arXiv math.RA. Level 2: later undergraduate.
 
@@ -1453,7 +1453,7 @@
 
 ### Defining trace as the derivative of det at I gives Jacobi's formula
 
-**Remember:** Move the derivative to the identity, where it becomes the trace.
+**Remember:** The trace of a square matrix X is the derivative of det(I + tX) at t = 0.
 
 *True by definition. Confidence: medium.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions). arXiv math.RA. Level 2: later undergraduate.
 
@@ -1469,7 +1469,7 @@
 
 ### The exponential series gives the determinant from the trace
 
-**Remember:** Exponentiate the diagonal entries, then multiply them.
+**Remember:** The matrix exponential of a square matrix A is the power series exp(A) = ∑ Aᵏ/k! summed over all k ≥ 0.
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A16. arXiv math.RA. Level 2: later undergraduate.
 
@@ -1485,7 +1485,7 @@
 
 ### Unit determinants detect invertibility even over rings
 
-**Remember:** The adjugate yields an inverse only when the determinant can be divided out.
+**Remember:** A unit of a ring is an element with a multiplicative inverse, which means nonzero in a field but only ±1 in ℤ.
 
 *Rules out counterexamples.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions). arXiv math.RA. Level 2: later undergraduate.
 
@@ -1501,7 +1501,7 @@
 
 ### Companion maps defined as multiplication by x have minimal polynomial p
 
-**Remember:** A polynomial in the companion map multiplies by that polynomial.
+**Remember:** For monic p of degree n ≥ 1 over F, the companion map multiplies by x on F\[x\]/(p), and the companion matrix uses the basis 1, x, …, xⁿ⁻¹.
 
 *True by definition.* MSC 15A18 (Eigenvalues, singular values, and eigenvectors), 15A21. arXiv math.RA. Level 2: later undergraduate.
 
@@ -1517,7 +1517,7 @@
 
 ### Defined by power growth, spectral radius is submultiplicative for commuting matrices
 
-**Remember:** Spectral radius is how fast the norms of powers grow.
+**Remember:** The spectral radius of a square complex matrix A is the power growth rate ρ(A) = limₖ→∞ ‖Aᵏ‖¹/ᵏ in any induced matrix norm.
 
 *True by definition. Confidence: medium.* MSC 15A18 (Eigenvalues, singular values, and eigenvectors), 15A42. arXiv math.RA, math.NA. Level 2: later undergraduate.
 
@@ -1533,7 +1533,7 @@
 
 ### Defining singular values as distances to lower-rank matrices makes them Lipschitz
 
-**Remember:** Distance to a fixed set changes by at most the distance moved.
+**Remember:** The kth singular value σₖ(A) is the operator-norm distance from A to matrices of rank below k, where operator norm is max unit-vector stretch.
 
 *True by definition.* MSC 15A18 (Eigenvalues, singular values, and eigenvectors), 15A42, 15A60. arXiv math.NA, math.FA. Level 2: later undergraduate.
 
@@ -1551,7 +1551,7 @@
 
 ### Defining unitary maps by length puts their eigenvalues on the circle
 
-**Remember:** A unitary map can turn an eigenvector but cannot stretch it.
+**Remember:** A linear map on a finite-dimensional complex inner product space is unitary when it preserves the length of every vector.
 
 *True by definition.* MSC 15A18 (Eigenvalues, singular values, and eigenvectors). arXiv math.RA. Level 2: later undergraduate.
 
@@ -1587,7 +1587,7 @@
 
 ### Generalized eigenspace dimensions bound ordinary eigenspace dimensions
 
-**Remember:** The ordinary eigenspace sits inside the generalized one.
+**Remember:** For eigenvalue λ of a complex square matrix A, vectors killed by some positive power of A − λI form the generalized eigenspace, whose dimension is λ's algebraic multiplicity.
 
 *True by definition.* MSC 15A18 (Eigenvalues, singular values, and eigenvectors). arXiv math.RA. Level 2: later undergraduate.
 
@@ -1605,7 +1605,7 @@
 
 ### Letting matrices act on matrices makes the Cayley–Hamilton substitution legitimate
 
-**Remember:** Let coefficients act on the left and the variable on the right.
+**Remember:** Over a commutative ring with 1, a matrix polynomial ∑ CⱼXʲ acts on a matrix M via A by sending M to ∑ CⱼMAʲ, coefficients left and A right.
 
 *True by definition.* MSC 15A18 (Eigenvalues, singular values, and eigenvectors), 15A15. arXiv math.RA. Level 2: later undergraduate.
 
@@ -1623,7 +1623,7 @@
 
 ### Minimal polynomials as ideal generators give least common multiples for direct sums
 
-**Remember:** A polynomial kills a direct sum exactly when it kills both parts.
+**Remember:** The minimal polynomial of A is the monic generator of the ideal in F\[t\] consisting of all polynomials that kill A.
 
 *True by definition. Confidence: medium.* MSC 15A18 (Eigenvalues, singular values, and eigenvectors), 15A21. arXiv math.RA. Level 2: later undergraduate.
 
@@ -1639,7 +1639,7 @@
 
 ### Nonnegative eigenvalues select one matrix square root
 
-**Remember:** Choose the nonnegative root on every eigenspace.
+**Remember:** A real symmetric matrix is positive semidefinite when its eigenvalues are nonnegative, and its positive semidefinite square root is such a matrix B with B² = A.
 
 *Rules out counterexamples.* MSC 15A18 (Eigenvalues, singular values, and eigenvectors). arXiv math.RA. Level 2: later undergraduate.
 
@@ -1657,7 +1657,7 @@
 
 ### Nonzero singular values count the rank
 
-**Remember:** Count the directions that are not sent to zero.
+**Remember:** The singular values of a real or complex matrix are the nonnegative diagonal entries in orthonormal bases making it rectangular diagonal.
 
 *True by definition.* MSC 15A18 (Eigenvalues, singular values, and eigenvectors). arXiv math.RA. Level 2: later undergraduate.
 
@@ -1675,7 +1675,7 @@
 
 ### Normal eigenvalues give singular values by absolute value
 
-**Remember:** Normal eigenvalues encode stretching in their absolute values.
+**Remember:** A square complex matrix A is normal when AAᴴ = AᴴA, and its singular values are the nonnegative square roots of AᴴA's eigenvalues.
 
 *True by definition.* MSC 15A18 (Eigenvalues, singular values, and eigenvectors). arXiv math.RA. Level 2: later undergraduate.
 
@@ -1691,7 +1691,7 @@
 
 ### Singular values show the largest stretch
 
-**Remember:** The most stretched direction is a singular vector.
+**Remember:** Singular values are the nonnegative diagonal stretch factors on new coordinate axes when orthonormal bases put a matrix in diagonal form.
 
 *True by definition.* MSC 15A18 (Eigenvalues, singular values, and eigenvectors). arXiv math.RA. Level 2: later undergraduate.
 
@@ -1709,7 +1709,7 @@
 
 ### Spectral projectors separate eigenvectors with different eigenvalues
 
-**Remember:** A polynomial can keep one eigenspace and kill all the others.
+**Remember:** For a finite set S of eigenvalues of T and λ ∈ S, the λ-projector is the product of (T − μI)/(λ − μ) over all μ ∈ S except λ.
 
 *True by definition.* MSC 15A18 (Eigenvalues, singular values, and eigenvectors). arXiv math.RA. Level 2: later undergraduate.
 
@@ -1725,7 +1725,7 @@
 
 ### The adjoint swaps singular directions without changing singular values
 
-**Remember:** Swap the two orthonormal bases and keep the same stretches.
+**Remember:** A singular value decomposition writes A = UDV\* with U, V unitary, D rectangular diagonal of nonnegative singular values, and \* the conjugate-transpose adjoint.
 
 *True by definition.* MSC 15A18 (Eigenvalues, singular values, and eigenvectors). arXiv math.RA. Level 2: later undergraduate.
 
@@ -1743,7 +1743,7 @@
 
 ### Defining projectors by the Chinese remainder theorem splits generalized eigenspaces
 
-**Remember:** A residue projector keeps one factor and kills the others.
+**Remember:** Factor A's minimal polynomial into coprime powers at distinct λᵢ; the ith projector is Pᵢ = eᵢ(A) with eᵢ being 1 modulo the ith power and 0 modulo the rest.
 
 *True by definition.* MSC 15A20 (Diagonalization, Jordan forms), 15A18. arXiv math.RA, math.AC. Level 2: later undergraduate.
 
@@ -1759,7 +1759,7 @@
 
 ### Potentially diagonalizable parts give the Jordan–Chevalley decomposition over perfect fields
 
-**Remember:** Ask for diagonalizable after a field extension, not before.
+**Remember:** Jordan–Chevalley writes x = s + n with sn = ns, n nilpotent, and s potentially diagonalizable over some extension; separable polynomials lack repeated roots in any extension.
 
 *Makes the theorem clean to state or prove.* MSC 15A20 (Diagonalization, Jordan forms). arXiv math.RA. Level 2: later undergraduate.
 
@@ -1775,7 +1775,7 @@
 
 ### Semisimple classes of matrices are fixed by the characteristic polynomial
 
-**Remember:** A diagonal matrix with its entries in any order.
+**Remember:** A semisimple conjugacy class in GL<sub>n</sub>(ℂ) consists of all PAP⁻¹ for one diagonalizable invertible matrix A, containing a diagonal matrix unique up to entry order.
 
 *Rules out counterexamples. Confidence: medium.* MSC 15A20 (Diagonalization, Jordan forms), 15A18, 20E45. arXiv math.RA, math.RT. Level 2: later undergraduate.
 
@@ -1791,7 +1791,7 @@
 
 ### Semisimplifying one matrix keeps its semisimple part
 
-**Remember:** Keep the diagonal blocks and erase everything above them.
+**Remember:** The semisimplification of a finite-dimensional representation V sums the simple quotients of a longest invariant-subspace chain, erasing blocks above the diagonal.
 
 *True by definition. Confidence: medium.* MSC 15A20 (Diagonalization, Jordan forms), 16D60. arXiv math.RT, math.RA. Level 2: later undergraduate.
 
@@ -1807,7 +1807,7 @@
 
 ### A common invariant flag triangularizes commuting matrices together
 
-**Remember:** One nested chain of subspaces, each preserved by every matrix.
+**Remember:** A common full invariant flag has one nested subspace of each dimension preserved by every matrix, and a flag basis spans each kth subspace with its first k vectors.
 
 *Makes the theorem clean to state or prove.* MSC 15A21 (Canonical forms, reductions, classification), 15A18. arXiv math.RA. Level 2: later undergraduate.
 
@@ -1825,7 +1825,7 @@
 
 ### A full invariant flag makes triangularization an induction
 
-**Remember:** One preserved subspace of each dimension, all nested.
+**Remember:** A full invariant flag of a map is a nested chain of one subspace per dimension sent into itself, and a basis follows it when its first k vectors span the kth.
 
 *Makes the theorem clean to state or prove.* MSC 15A21 (Canonical forms, reductions, classification). arXiv math.RA. Level 2: later undergraduate.
 
@@ -1843,7 +1843,7 @@
 
 ### A split square-free minimal polynomial forces diagonalizability
 
-**Remember:** Diagonalizable means every cyclic piece is a single eigenline.
+**Remember:** T's elementary divisors are the irreducible powers p(x)ᵏ giving cyclic pieces F\[x\]/(p(x)ᵏ) that sum to the space, with F\[x\]/(x − λ) an eigenline.
 
 *Rules out counterexamples.* MSC 15A21 (Canonical forms, reductions, classification). arXiv math.RA. Level 2: later undergraduate.
 
@@ -1859,7 +1859,7 @@
 
 ### Distinct irreducible factors make semisimplicity pass to restrictions and quotients
 
-**Remember:** A divisor cannot pick up a repeated factor.
+**Remember:** An operator on a finite-dimensional space is semisimple if its minimal polynomial, the least-degree monic polynomial killing it, has no repeated irreducible factor.
 
 *True by definition.* MSC 15A21 (Canonical forms, reductions, classification). arXiv math.RA. Level 2: later undergraduate.
 
@@ -1877,7 +1877,7 @@
 
 ### Divisibility and no trivial factors make invariant factors unique
 
-**Remember:** Each factor divides the next, and no factor is 1.
+**Remember:** A's invariant factors are monic nonconstant polynomials f₁, …, fₖ, each dividing the next, decomposing Fⁿ as a direct sum of F\[X\]/(fᵢ) with X acting as A.
 
 *Rules out counterexamples.* MSC 15A21 (Canonical forms, reductions, classification), 13C05. arXiv math.RA. Level 2: later undergraduate.
 
@@ -1893,7 +1893,7 @@
 
 ### Invariant factors detect a cyclic vector
 
-**Remember:** The largest factor equals their product only for a single block.
+**Remember:** The invariant factors of T are nonconstant monic polynomials f₁, …, fₖ, each dividing the next, splitting the space into cyclic pieces F\[x\]/(fᵢ) with x acting as T.
 
 *True by definition.* MSC 15A21 (Canonical forms, reductions, classification). arXiv math.RA. Level 2: later undergraduate.
 
@@ -1909,7 +1909,7 @@
 
 ### Invariant factors give both matrix polynomials without determinant expansion
 
-**Remember:** Multiply the factors for the characteristic polynomial and keep the last for the minimal polynomial.
+**Remember:** A matrix's invariant factors are the minimal polynomials f₁, …, fₖ, each dividing the next, of nonzero pieces splitting the space, each spanned by one vector's iterates.
 
 *True by definition.* MSC 15A21 (Canonical forms, reductions, classification), 15A15. arXiv math.RA. Level 2: later undergraduate.
 
@@ -1927,7 +1927,7 @@
 
 ### Jordan chains make block sizes readable from kernel dimensions
 
-**Remember:** Each chain adds one new kernel vector at each step until it ends.
+**Remember:** A Jordan chain of length ℓ for eigenvalue λ of A is ℓ nonzero vectors with A − λI sending the first to zero and each later one to the vector before it.
 
 *True by definition.* MSC 15A21 (Canonical forms, reductions, classification), 15A18. arXiv math.RA. Level 2: later undergraduate.
 
@@ -1943,7 +1943,7 @@
 
 ### Nilpotent powers make each Jordan block exponential a finite sum
 
-**Remember:** The scalar part gives exp(λ); the shift gives a finite sum.
+**Remember:** A size-m Jordan block at λ is λI + N where shift N sends each basis vector to the previous and first to zero, while exp(A) = ∑ Aᵏ/k! over k ≥ 0.
 
 *True by definition.* MSC 15A21 (Canonical forms, reductions, classification), 15A16. arXiv math.RA. Level 2: later undergraduate.
 
@@ -1959,7 +1959,7 @@
 
 ### Polynomial scalar action gives rational canonical form
 
-**Remember:** Decompose the polynomial module, then read off its companion blocks.
+**Remember:** Letting x act as T makes the space an F\[x\]-module, and f's companion matrix represents multiplication by x on F\[x\]/(f) in the basis 1, x, …, xᵈ⁻¹.
 
 *True by definition.* MSC 15A21 (Canonical forms, reductions, classification). arXiv math.RA. Level 2: later undergraduate.
 
@@ -1975,7 +1975,7 @@
 
 ### Preserved eigenspaces give commuting diagonalizable matrices a common basis
 
-**Remember:** A commuting matrix acts inside each eigenspace, not across them.
+**Remember:** Matrices commute in pairs when AB = BA for every two, and a common eigenbasis is one basis of eigenvectors shared by every matrix in the family.
 
 *Rules out counterexamples.* MSC 15A21 (Canonical forms, reductions, classification), 15A18. arXiv math.RA. Level 2: later undergraduate.
 
@@ -1993,7 +1993,7 @@
 
 ### Real Jordan blocks combine conjugate chains into one real block
 
-**Remember:** One real block records both members of a conjugate pair.
+**Remember:** A real Jordan block keeps ordinary blocks for real eigenvalues and replaces each nonreal entry a + bi with the 2 × 2 matrix of rows (a, −b) and (b, a).
 
 *Makes the theorem clean to state or prove.* MSC 15A21 (Canonical forms, reductions, classification). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2009,7 +2009,7 @@
 
 ### Smith normal form separates the cyclic factors
 
-**Remember:** One diagonal relation per generator gives one cyclic factor.
+**Remember:** A relation matrix records generator coefficients per relation row, and Smith normal form is diagonal with entries d₁, d₂, … ≥ 0 each dividing the next.
 
 *True by definition.* MSC 15A21 (Canonical forms, reductions, classification), 20K25. arXiv math.GR. Level 2: later undergraduate.
 
@@ -2027,7 +2027,7 @@
 
 ### Stable kernels and images split a map at zero
 
-**Remember:** Once both chains stop changing, one part dies, one stays invertible.
+**Remember:** For an operator T on a finite-dimensional space, ker(Tⁿ) grows and im(Tⁿ) shrinks until stabilizing at some N, defining stable kernel ker(Tᴺ) and stable image im(Tᴺ).
 
 *True by definition.* MSC 15A21 (Canonical forms, reductions, classification). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2043,7 +2043,7 @@
 
 ### The minimal polynomial as ideal generator divides every annihilating polynomial
 
-**Remember:** A generator divides every element of its ideal.
+**Remember:** The minimal polynomial of a linear map T on a finite-dimensional space is the monic generator of the ideal of polynomials p with p(T) = 0.
 
 *True by definition. Confidence: medium.* MSC 15A21 (Canonical forms, reductions, classification), 15A18. arXiv math.RA. Level 2: later undergraduate.
 
@@ -2059,7 +2059,7 @@
 
 ### The rational canonical form makes similarity independent of the field
 
-**Remember:** No factoring needed, so no field extension can change it.
+**Remember:** The rational canonical form of A over F is the unique F-similar block-diagonal matrix of companion blocks for monic nonconstant polynomials, each dividing the next.
 
 *Makes the theorem clean to state or prove.* MSC 15A21 (Canonical forms, reductions, classification), 13C05. arXiv math.RA. Level 2: later undergraduate.
 
@@ -2075,7 +2075,7 @@
 
 ### Preserving initial spans gives Schur’s unitary triangularization
 
-**Remember:** Gram–Schmidt changes the basis without changing its initial spans.
+**Remember:** A matrix is upper triangular in a basis precisely when it maps the span of the first k basis vectors into itself for every k.
 
 *True by definition.* MSC 15A23 (Factorization of matrices). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2093,7 +2093,7 @@
 
 ### Strict leading minor signs make the triangular positivity test work
 
-**Remember:** Each pivot is the ratio of two consecutive leading determinants.
+**Remember:** An LDLᵀ factorization of a real symmetric matrix A is A = LDLᵀ with D diagonal and L lower triangular with diagonal ones, and A's pivots are D's diagonal entries.
 
 *Rules out counterexamples.* MSC 15A23 (Factorization of matrices). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2111,7 +2111,7 @@
 
 ### Commuting with A is a linear condition, so centralizers in GLₙ(ℂ) are connected
 
-**Remember:** Solve a linear equation, then remove the matrices with determinant zero.
+**Remember:** The centralizer of a square matrix A is the group of invertible matrices g satisfying gA = Ag, equivalently the basis changes gAg⁻¹ = A fixing A.
 
 *True by definition. Confidence: medium.* MSC 15A27 (Commutativity of matrices), 20G20. arXiv math.RA, math.GR. Level 2: later undergraduate.
 
@@ -2127,7 +2127,7 @@
 
 ### The trace of a commutator is zero, so no finite matrices satisfy DX − XD = I
 
-**Remember:** Take the trace of both sides: zero on the left, n on the right.
+**Remember:** The commutator is \[A, B\] = AB − BA, and on polynomials, multiplication X by x and differentiation D satisfy DX − XD = I.
 
 *True by definition.* MSC 15A27 (Commutativity of matrices), 16S32. arXiv math.RA, math-ph. Level 2: later undergraduate.
 
@@ -2143,7 +2143,7 @@
 
 ### Compression makes eigenvalue interlacing a restriction of subspaces
 
-**Remember:** A compression tests the same form on fewer subspaces.
+**Remember:** The compression of a real symmetric matrix A to a subspace W maps x ∈ W to the orthogonal projection of Ax onto W, keeping the same quadratic form xᵀAx.
 
 *True by definition.* MSC 15A42 (Inequalities involving eigenvalues and eigenvectors), 15A18. arXiv math.RA. Level 2: later undergraduate.
 
@@ -2161,7 +2161,7 @@
 
 ### Variational eigenvalues make Hermitian eigenvalues increase under positive semidefinite perturbations
 
-**Remember:** Pointwise order survives a minimum and then a maximum.
+**Remember:** For a Hermitian matrix A, the kth variational eigenvalue λₖ(A) maximizes over k-dimensional subspaces U the minimum of ⟨Ax, x⟩ on unit vectors x ∈ U.
 
 *True by definition.* MSC 15A42 (Inequalities involving eigenvalues and eigenvectors), 15B57. arXiv math.RA, math.SP. Level 2: later undergraduate.
 
@@ -2177,7 +2177,7 @@
 
 ### Perpendicular heights give Hadamard’s determinant bound
 
-**Remember:** Each perpendicular height is at most the full column length.
+**Remember:** A real square matrix's absolute determinant is the parallelepiped volume of its columns: the first's length times each later column's distance from earlier ones' span.
 
 *True by definition.* MSC 15A45 (Miscellaneous inequalities involving matrices), 26D15. arXiv math.CA. Level 2: later undergraduate.
 
@@ -2209,7 +2209,7 @@
 
 ### Complex polarization detects self-adjointness from diagonal values
 
-**Remember:** Over the complex numbers, the diagonal remembers every pair.
+**Remember:** The quadratic form of a complex square matrix A is q(x) = xᴴAx, where ᴴ denotes conjugate transpose.
 
 *True by definition.* MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2227,7 +2227,7 @@
 
 ### Defining inertia indices as maximal definite dimensions proves Sylvester's law of inertia
 
-**Remember:** Coordinate changes carry definite subspaces to definite subspaces of the same dimension.
+**Remember:** A real quadratic form q's positive index is the largest dimension of a subspace on which q is positive definite, and its negative index is that of −q.
 
 *True by definition.* MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2243,7 +2243,7 @@
 
 ### Nondegeneracy gives the dimension of an orthogonal complement
 
-**Remember:** A nondegenerate form represents every linear functional exactly once.
+**Remember:** A symmetric bilinear form is nondegenerate when only 0 pairs to 0 with every vector, and W⊥ is all vectors pairing to 0 with W.
 
 *Rules out counterexamples.* MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2259,7 +2259,7 @@
 
 ### Polarization turns length preservation into inner product preservation
 
-**Remember:** Knowing the lengths of the sum and difference recovers the inner product.
+**Remember:** A linear isometry between real inner product spaces is a linear map T satisfying ‖Tx‖ = ‖x‖ for every x.
 
 *True by definition.* MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2277,7 +2277,7 @@
 
 ### Positive definiteness makes every subspace split off orthogonally
 
-**Remember:** Positivity means no nonzero vector is perpendicular to itself.
+**Remember:** An inner product is positive definite when ⟨x,x⟩ &gt; 0 for every x ≠ 0, and W⊥ holds all vectors perpendicular to W.
 
 *Rules out counterexamples.* MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2295,7 +2295,7 @@
 
 ### Pulling back both inputs gives matrix congruence
 
-**Remember:** A basis change must enter on both sides of the form.
+**Remember:** A bilinear form is linear in each of two inputs, and its matrix A in a basis uniquely computes values as xᵀAy on coordinates x, y.
 
 *True by definition.* MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2312,7 +2312,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Self-adjoint projections are exactly orthogonal projections
 
-**Remember:** A projection is orthogonal when it can switch sides in the inner product.
+**Remember:** A linear projection P has P² = P, is orthogonal when image and kernel are perpendicular, and is self-adjoint when ⟨Px,y⟩ = ⟨x,Py⟩.
 
 *True by definition. Confidence: medium.* MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2328,7 +2328,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### The quadratic test detects positive eigenvalues
 
-**Remember:** Test the quadratic form along each eigenvector.
+**Remember:** A real symmetric matrix A is positive definite when xᵀAx &gt; 0 for every nonzero vector x.
 
 *True by definition.* MSC 15A63 (Quadratic and bilinear forms, inner products), 15A18. arXiv math.RA. Level 2: later undergraduate.
 
@@ -2344,7 +2344,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### The quadratic test keeps inverses positive definite
 
-**Remember:** Test the inverse by feeding its output back into the original form.
+**Remember:** A real symmetric matrix A is positive definite when xᵀAx &gt; 0 for every nonzero x.
 
 *True by definition.* MSC 15A63 (Quadratic and bilinear forms, inner products). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2360,7 +2360,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### A basis of pairs makes tensor dimensions multiply
 
-**Remember:** One basis vector per pair makes the dimensions multiply.
+**Remember:** The tensor product V ⊗ W consists of scalar functions on pairs of basis vectors of V and W, nonzero at only finitely many pairs.
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2380,7 +2380,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Acting on quadratic expressions makes the symmetric square a map from GL₂ to GL₃ with kernel ±I
 
-**Remember:** Substitute into x², xy and y².
+**Remember:** For a 2D complex space V with basis x, y, the symmetric square Sym²V has basis x², xy, y² and A acts by vw ↦ (Av)(Aw).
 
 *True by definition. Confidence: medium.* MSC 15A69 (Multilinear algebra, tensor calculus), 20G05. arXiv math.RT, math.RA. Level 2: later undergraduate.
 
@@ -2396,7 +2396,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Bilinearity lets tensor products distribute over direct sums
 
-**Remember:** A bilinear map out of a sum splits into two bilinear maps.
+**Remember:** A tensor product V ⊗ W has a bilinear map (v,w) ↦ v ⊗ w through which every bilinear map on V × W factors by a unique linear map.
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2414,7 +2414,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Concatenation lets linear maps extend to algebra maps
 
-**Remember:** Send each factor to its image, then multiply in order.
+**Remember:** The tensor algebra of V sums all tensor powers of V with scalars in degree zero, multiplying by joining tensors end to end.
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2434,7 +2434,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Contracting each factor makes tensor product traces multiply
 
-**Remember:** The two pairs of slots contract separately.
+**Remember:** Viewing w ⊗ λ in V ⊗ V∗ as the rank-one operator v ↦ λ(v)w on finite-dimensional V, the trace is the linear map w ⊗ λ ↦ λ(w).
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2452,7 +2452,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Contraction gives the same trace in every basis
 
-**Remember:** Evaluate the dual factor to get the trace without a basis.
+**Remember:** Identifying w ⊗ λ in V ⊗ V∗ with v ↦ λ(v)w on finite-dimensional V, the contraction trace is the basis-free linear map w ⊗ λ ↦ λ(w).
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2470,7 +2470,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Defining tensor products by a universal property makes basic facts automatic
 
-**Remember:** Bilinear maps on pairs factor uniquely through linear maps on tensors.
+**Remember:** A tensor product of V and W is a space T with a bilinear map b: V × W → T making every bilinear map f equal g ∘ b for a unique linear map g.
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2486,7 +2486,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Dividing by the factorial makes diagonal evaluation reversible
 
-**Remember:** The diagonal counts each ordering once, so divide by the factorial.
+**Remember:** For k ≥ 1 with k! invertible, the polarization of a degree-k homogeneous polynomial P sends (v₁,…,vₖ) to the t₁⋯tₖ coefficient of P(t₁v₁ + ⋯ + tₖvₖ) / k!.
 
 *Rules out counterexamples.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2502,7 +2502,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Dual factors give the mixed tensor change of coordinates
 
-**Remember:** Change each vector coordinate by the inverse and each dual coordinate by the transpose.
+**Remember:** A mixed tensor is an element of a tensor product of copies of V and its dual V∗ of linear functionals, so basis changes act factor by factor.
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2518,7 +2518,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Evaluating a paired slot makes contraction basis free
 
-**Remember:** Evaluate the paired slots and keep the others.
+**Remember:** Contraction pairs a V∗ slot with a V slot by evaluating the functional on the vector to scale the remaining tensor, extended linearly with empty remainder 1.
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2534,7 +2534,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Evaluating dual factors turns tensors into finite rank maps
 
-**Remember:** Evaluate the functional, then scale the vector.
+**Remember:** A simple tensor w ⊗ λ in W ⊗ V∗ acts as the rank-one linear map v ↦ λ(v)w from V to W, extended linearly to all of W ⊗ V∗.
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2550,7 +2550,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Finite dimension makes all bilinear forms sums of separated terms
 
-**Remember:** One finite basis splits a bilinear form into finitely many products.
+**Remember:** Evaluation is the linear map sending λ ⊗ μ in V∗ ⊗ W∗ to the separated bilinear form B(v,w) = λ(v)μ(w) on V × W.
 
 *Rules out counterexamples. Confidence: medium.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2566,7 +2566,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Tensor products turn bilinear maps into maps that return maps
 
-**Remember:** Fixing one input gives a linear map in the other input.
+**Remember:** A tensor product of U and V is a space T with a bilinear map b: U × V → T factoring every bilinear map B on U × V uniquely as L ∘ b for linear L.
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2582,7 +2582,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Tensoring images makes Kronecker ranks multiply
 
-**Remember:** The image of a tensor product is the tensor product of the images.
+**Remember:** The Kronecker product A ⊗ B is the matrix in the tensor product bases of the linear map sending v ⊗ w to Av ⊗ Bw.
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2600,7 +2600,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Tensoring maps gives the Kronecker mixed product rule
 
-**Remember:** Each factor composes with its own partner.
+**Remember:** The Kronecker product A ⊗ B is the matrix of v ⊗ w ↦ Av ⊗ Bw in tensor product bases, replacing each entry of A by that entry times B.
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2616,7 +2616,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Tensoring split sums preserves injections
 
-**Remember:** A tensor product keeps each summand in its own place.
+**Remember:** Linear maps 0 → U → V → W → 0 are exact when each image equals the next kernel, and split when V identifies with U ⊕ W with inclusion and projection.
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2634,7 +2634,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Tensoring triangular maps gives the Kronecker eigenvalues
 
-**Remember:** Triangular times triangular stays triangular, and the diagonals multiply pairwise.
+**Remember:** The Kronecker product A ⊗ B is the matrix of v ⊗ w ↦ Av ⊗ Bw in the lexicographically ordered basis eᵢ ⊗ fⱼ.
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2650,7 +2650,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Trilinear maps identify the two groupings of three tensor factors
 
-**Remember:** Both groupings are the one home of trilinear maps.
+**Remember:** The tensor product U ⊗ V is the space through whose bilinear map (u, v) ↦ u ⊗ v every bilinear map out of U × V factors via a unique linear map.
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2666,7 +2666,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### A wedge product is zero exactly when the vectors are dependent
 
-**Remember:** A wedge dies exactly when some vector repeats in disguise.
+**Remember:** The exterior algebra of V is the tensor algebra of V modulo the ideal generated by all v ⊗ v, imposing the single rule v ∧ v = 0.
 
 *True by definition.* MSC 15A75 (Exterior algebra, Grassmann algebras), 15A03. arXiv math.RA. Level 2: later undergraduate.
 
@@ -2682,7 +2682,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Alternating, not antisymmetric, wedges give the right exterior powers in characteristic 2
 
-**Remember:** Ask that v ∧ v vanish, not only that wedges anticommute.
+**Remember:** The exterior algebra of V is its tensor algebra modulo the ideal generated by all v ⊗ v, and its degree-k part is the k-th exterior power.
 
 *Rules out counterexamples.* MSC 15A75 (Exterior algebra, Grassmann algebras), 15A03. arXiv math.RA. Level 2: later undergraduate.
 
@@ -2698,7 +2698,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Complementary wedges give the dual basis functionals
 
-**Remember:** Swap in the input vector and read the volume coefficient.
+**Remember:** For an ordered basis e₁, …, eₙ with Ω = e₁ ∧ ⋯ ∧ eₙ, the i-th wedge coefficient functional sends v to the Ω-coefficient after replacing eᵢ by v.
 
 *True by definition.* MSC 15A75 (Exterior algebra, Grassmann algebras). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2716,7 +2716,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Complementary wedges reveal the sign of the squared Hodge star
 
-**Remember:** Taking the complement twice swaps two blocks of basis vectors.
+**Remember:** In an oriented Euclidean space, the Hodge star linearly maps a wedge of k positive orthonormal basis vectors to the complementary wedge signed so their wedge is the unit volume.
 
 *True by definition.* MSC 15A75 (Exterior algebra, Grassmann algebras). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2734,7 +2734,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Determinant pairing gives dual bases for exterior powers
 
-**Remember:** Pair wedges by the determinant of all evaluations.
+**Remember:** The determinant pairing maps a k-wedge of functionals φᵢ and a k-wedge of vectors vⱼ to det(φᵢ(vⱼ)).
 
 *True by definition.* MSC 15A75 (Exterior algebra, Grassmann algebras). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2750,7 +2750,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Exterior powers turn alternating forms into linear functionals
 
-**Remember:** Alternating forms already ignore what the exterior power throws away.
+**Remember:** The k-th exterior power quotients the k-th tensor power by tensors with two equal factors, matching alternating k-linear scalar functions zero on equal inputs.
 
 *True by definition.* MSC 15A75 (Exterior algebra, Grassmann algebras). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2768,7 +2768,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Inserting into alternating forms makes contractions anticommute
 
-**Remember:** Insertions fill adjacent slots, so swapping them flips the sign.
+**Remember:** The interior product with v inserts v into the first slot of an alternating k-form on finite-dimensional V, giving zero on degree-zero forms.
 
 *True by definition.* MSC 15A75 (Exterior algebra, Grassmann algebras). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2784,7 +2784,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Orthogonal wedge coordinates add squared projection volumes
 
-**Remember:** Wedge coordinates are projected volumes, so Pythagoras adds their squares.
+**Remember:** On a real inner product space with an orthonormal basis, the induced inner product on the k-th exterior power makes the increasing basis wedges orthonormal.
 
 *True by definition.* MSC 15A75 (Exterior algebra, Grassmann algebras). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2804,7 +2804,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### The exterior square of a 3 × 3 matrix is its cofactor matrix
 
-**Remember:** A pair of directions in space is the same as the one direction left over.
+**Remember:** The exterior square Λ²V is spanned by symbols v ∧ w linear in each entry with v ∧ w = −w ∧ v, where A acts by v ∧ w ↦ Av ∧ Aw.
 
 *True by definition.* MSC 15A75 (Exterior algebra, Grassmann algebras), 15A15, 20G05. arXiv math.RA, math.RT. Level 2: later undergraduate.
 
@@ -2820,7 +2820,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### The last nonzero exterior power detects rank
 
-**Remember:** The last surviving wedge counts independent output vectors.
+**Remember:** The k-th exterior power of a linear map A is the linear map sending each wedge v₁ ∧ ⋯ ∧ vₖ to Av₁ ∧ ⋯ ∧ Avₖ.
 
 *True by definition.* MSC 15A75 (Exterior algebra, Grassmann algebras). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2838,7 +2838,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Commuting free generators give a monomial basis for symmetric powers
 
-**Remember:** Free commutative means polynomials in the basis vectors.
+**Remember:** The symmetric algebra of V is the free commutative unital algebra on V, and its k-th symmetric power is the degree-k part.
 
 *True by definition.* MSC 15A78 (Other algebras built from modules). arXiv math.RA. Level 2: later undergraduate.
 
@@ -2858,7 +2858,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Min-plus matrix powers give the cheapest walks of each length
 
-**Remember:** Add along a walk and minimize over walks.
+**Remember:** The min-plus semiring takes min for sum and + for product with zero ∞, and a graph's cost matrix holds cheapest i-to-j edge costs or ∞.
 
 *True by definition. Confidence: medium.* MSC 15A80 (Max-plus and related algebras), 05C38. arXiv math.CO, cs.DS. Level 2: later undergraduate.
 
@@ -2874,7 +2874,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Boolean semiring matrices compose relations by ordinary matrix multiplication
 
-**Remember:** AND joins steps and OR chooses a witness.
+**Remember:** In the Boolean semiring, sum is OR and product is AND, and a relation's truth-value matrix puts 1 at (i, j) when i R j.
 
 *True by definition.* MSC 15B34 (Boolean and Hadamard matrices), 16Y60. arXiv math.RA, math.CO. Level 2: later undergraduate.
 
@@ -2890,7 +2890,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Defining positive semidefinite matrices as Gram matrices proves the Schur product theorem
 
-**Remember:** Positive semidefinite means Gram, and tensoring vectors multiplies Gram matrices.
+**Remember:** A matrix is positive semidefinite when it is a Gram matrix with entries ⟨vᵢ, vⱼ⟩ for vectors v₁, …, vₙ in an inner product space.
 
 *True by definition.* MSC 15B48 (Positive matrices and their generalizations; cones of matrices), 15A63. arXiv math.RA, math.FA. Level 2: later undergraduate.
 
@@ -2908,7 +2908,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Irreducible nonnegative matrices have a simple positive Perron eigenvalue
 
-**Remember:** Every index reaches every other through positive entries.
+**Remember:** A nonnegative square matrix A is irreducible if its directed graph of positive entries Aᵢⱼ &gt; 0 lets every vertex reach every other.
 
 *Rules out counterexamples.* MSC 15B48 (Positive matrices and their generalizations; cones of matrices), 15A18. arXiv math.SP, math.RA. Level 2: later undergraduate.
 
@@ -2926,7 +2926,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Primitive matrices make the Perron eigenvalue strictly dominant
 
-**Remember:** Some power positive means one eigenvalue beats all the others.
+**Remember:** A nonnegative square matrix A is primitive when some positive power Aᵐ with m ≥ 1 has every entry strictly positive.
 
 *Rules out counterexamples.* MSC 15B48 (Positive matrices and their generalizations; cones of matrices), 15A18. arXiv math.SP, math.RA. Level 2: later undergraduate.
 
@@ -2944,7 +2944,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Total positivity of an n × n matrix needs only n² of its minors
 
-**Remember:** A matrix is totally positive when the determinant of every square submatrix is positive.
+**Remember:** A real matrix is totally positive if all square-submatrix minors are positive; an initial minor uses consecutive rows and columns containing row 1 or column 1.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 15B48 (Positive matrices and their generalizations; cones of matrices), 15A15. arXiv math.RA, math.CO. Level 2: later undergraduate.
 
@@ -2965,7 +2965,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Preserving the symplectic form forces determinant one
 
-**Remember:** Preserve ω and you preserve its top wedge power, the volume.
+**Remember:** A matrix M is symplectic if ω(Mv, Mw) = ω(v, w) for a nondegenerate alternating form ω on a real or complex 2n-dimensional space.
 
 *True by definition.* MSC 15B99 (Special matrices), 53D05, 15A15. arXiv math.SG, math.RA. Level 2: later undergraduate.
 
@@ -2983,7 +2983,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### McCoy rank makes linear dependence a rank condition over any commutative ring
 
-**Remember:** Rank is the largest minor size no nonzero scalar kills.
+**Remember:** The McCoy rank of a matrix over a nonzero commutative ring is the largest t such that no nonzero scalar kills all its t × t minors.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 15A03 (Vector spaces, linear dependence, rank, lineability), 13C40. arXiv math.AC, math.RA. Level 3: graduate.
 
@@ -3001,7 +3001,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Drazin inversion respects commuting maps
 
-**Remember:** Invert on the stable image and set the nilpotent part to zero.
+**Remember:** The Drazin inverse of A inverts A on im(Aᵏ) and is zero on ker(Aᵏ) once k is large enough that both stabilize.
 
 *True by definition.* MSC 15A09 (Theory of matrix inversion and generalized inverses), 15A27. arXiv math.RA. Level 3: graduate.
 
@@ -3017,7 +3017,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Matching kernels make pseudoinverses reverse order
 
-**Remember:** Invert on the shared range and leave the shared kernel at zero.
+**Remember:** The pseudoinverse of a positive semidefinite matrix inverts it on its range and is zero on its kernel, and C ≤ D means D − C is positive semidefinite.
 
 *Rules out counterexamples.* MSC 15A09 (Theory of matrix inversion and generalized inverses), 15A39. arXiv math.FA. Level 3: graduate.
 
@@ -3035,7 +3035,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Berezin integrals make the Pfaffian square to the determinant
 
-**Remember:** Two Pfaffian integrals combine into one determinant integral.
+**Remember:** The Berezin integral extracts the top θₙ⋯θ₁ coefficient, yielding pf(M) from exp(−½θᵀMθ) for skew-symmetric M and det(A) from exp(−θᵀAη) in θ, η.
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A75, 58A50. arXiv math.RA, math-ph. Level 3: graduate.
 
@@ -3053,7 +3053,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Defining minors through the wedge pairing gives Jacobi's complementary minor theorem
 
-**Remember:** Complementary wedges pair into volumes, which A scales by det A.
+**Remember:** On an n-space V, the wedge pairing sends u ∈ ΛᵏV and v ∈ Λⁿ⁻ᵏV to u ∧ v ∈ ΛⁿV, and exterior powers of A have minors as entries in increasing wedge bases.
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A75. arXiv math.RA. Level 3: graduate.
 
@@ -3071,7 +3071,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Defining the Pfaffian by a wedge power makes pf(BABᵀ) equal det(B) pf(A)
 
-**Remember:** The Pfaffian is the coefficient of a wedge power in the top wedge.
+**Remember:** For skew-symmetric 2n × 2n A over characteristic zero and ω = ∑ᵢ&lt;ⱼ aᵢⱼ eᵢ ∧ eⱼ, the Pfaffian pf(A) is the coefficient in ωⁿ/n! of e₁ ∧ ⋯ ∧ e₂ₙ.
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A75. arXiv math.RA. Level 3: graduate.
 
@@ -3087,7 +3087,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Defining trace by evaluation makes it survive extension of scalars
 
-**Remember:** Evaluate each dual factor on its paired vector and add.
+**Remember:** For a finitely generated projective R-module P, the trace linearly sends each endomorphism term x ↦ φ(x)p, with p ∈ P and φ: P → R, to φ(p).
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 13C10. arXiv math.AC. Level 3: graduate.
 
@@ -3103,7 +3103,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Schur complements explain bordered minors
 
-**Remember:** Bordered minors are entries of a single scaled Schur complement.
+**Remember:** For blocks (P, C) and (D, E) with invertible square P, the Schur complement is E − DP⁻¹C, and bordered minor Bᵢⱼ is the determinant of P bordered by extra row i and column j.
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A24. arXiv math.CO, math.RA. Level 3: graduate.
 
@@ -3121,7 +3121,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Symmetrization turns permanents into inner products
 
-**Remember:** Symmetrize both lists, and every matching of factors counts once.
+**Remember:** The symmetrized tensor of m vectors sums all m! orderings of their tensor product divided by √(m!), and the permanent sums ∏ᵢ aᵢσ(i) over permutations σ.
 
 *True by definition.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15A69. arXiv math.RA, math.CO. Level 3: graduate.
 
@@ -3139,7 +3139,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### The Dieudonné determinant lets us define SL(n) over the quaternions
 
-**Remember:** Over a noncommutative field, determinants live modulo commutators.
+**Remember:** The Dieudonné determinant is a homomorphism GL(n, K) → K∗/\[K∗, K∗\] for division ring K, unchanged by left row addition and scaling by a's class when left-scaling a row by a.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 19B99. arXiv math.RA, math.KT. Level 3: graduate.
 
@@ -3157,7 +3157,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Ideal classes classify matrix similarity
 
-**Remember:** An ideal's basis turns multiplication by θ into a matrix.
+**Remember:** For θ a root of an irreducible monic polynomial over PID A with fraction field K, an ideal class is a nonzero finitely generated A\[θ\]-submodule of K(θ) up to K(θ)∗-scaling.
 
 *Makes the theorem clean to state or prove.* MSC 15A21 (Canonical forms, reductions, classification), 15B33. arXiv math.RA, math.NT. Level 3: graduate.
 
@@ -3175,7 +3175,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Minor ideals recover Smith factors
 
-**Remember:** The first k diagonal factors generate the kth minor ideal through their product.
+**Remember:** A matrix's k-th minor ideal is generated by its k × k minors, and a Smith normal form is a diagonal matrix d₁ \| d₂ \| … reached by invertible row and column moves.
 
 *True by definition.* MSC 15A21 (Canonical forms, reductions, classification), 15A15. arXiv math.RA. Level 3: graduate.
 
@@ -3193,7 +3193,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Kernel compatibility makes singular elimination valid
 
-**Remember:** Elimination cannot cancel a coupling to a direction with no quadratic term.
+**Remember:** For Hermitian blocks (A, B) and (B∗, D), the generalized Schur complement is A − BD⁺B∗, and kernel compatibility requires Bv = 0 whenever Dv = 0.
 
 *Rules out counterexamples.* MSC 15A39 (Linear inequalities of matrices), 15A09. arXiv math.FA. Level 3: graduate.
 
@@ -3211,7 +3211,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Minimization makes Schur complements concave
 
-**Remember:** Complements are minima, and the minimum of an average beats averaged minima.
+**Remember:** For a two-block positive semidefinite Hermitian matrix with quadratic form q(x, y), the Schur complement onto block 1 is the Hermitian S with x∗Sx = minᵧ q(x, y).
 
 *True by definition.* MSC 15A39 (Linear inequalities of matrices), 15A45. arXiv math.FA. Level 3: graduate.
 
@@ -3229,7 +3229,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Harmonic mixtures preserve matrix order
 
-**Remember:** Two inversions reverse order twice, and positive mixtures keep it.
+**Remember:** A harmonic mixture is f(t) = ∫ 1/((1 − λ) + λ/t) dμ(λ) for a finite positive measure μ on \[0, 1\], applied to a positive definite matrix via its eigenvalues.
 
 *True by definition.* MSC 15A45 (Miscellaneous inequalities involving matrices), 15A39. arXiv math.FA, math.OA. Level 3: graduate.
 
@@ -3247,7 +3247,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Clifford matrices make free Dirac solutions satisfy Klein–Gordon
 
-**Remember:** Gamma matrices square the Dirac derivative to the wave operator.
+**Remember:** Gamma matrices γ₀, γ₁, γ₂, γ₃ anticommute for distinct indices with γ₀² = I and γⱼ² = −I, and the free Dirac operator is i∑μ γμ∂μ − mI.
 
 *True by definition.* MSC 15A66 (Clifford algebras, spinors), 35Q41, 81Q05. arXiv math-ph, hep-th. Level 3: graduate.
 
@@ -3265,7 +3265,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### The Clifford algebra universal property gives the parity automorphism
 
-**Remember:** Negating a generator keeps its square, so negation extends.
+**Remember:** The Clifford algebra of a quadratic form Q on V is the universal unital algebra generated by V with v² = Q(v)1, uniquely extending linear maps satisfying f(v)² = Q(v)1.
 
 *True by definition.* MSC 15A66 (Clifford algebras, spinors), 16S10. arXiv math.RA. Level 3: graduate.
 
@@ -3281,7 +3281,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Border rank restores best approximations
 
-**Remember:** Close the rank set so minimizing sequences cannot escape.
+**Remember:** In a finite-dimensional real tensor product, tensor rank is the fewest vector products summing to it, and border rank is the least r for which rank ≤ r tensors limit to it.
 
 *Rules out counterexamples.* MSC 15A69 (Multilinear algebra, tensor calculus), 15A60. arXiv math.NA. Level 3: graduate.
 
@@ -3299,7 +3299,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Defining divided powers as symmetric tensors makes them duals of symmetric powers
 
-**Remember:** The dual of a quotient by permutations is the space of invariant tensors.
+**Remember:** The nth symmetric power of V quotients the n-fold tensor power by permutations of factors, while the nth divided power is the subspace fixed by every permutation.
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus), 15A78. arXiv math.RA, math.AC. Level 3: graduate.
 
@@ -3315,7 +3315,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Derivative matrices bound symmetric border rank
 
-**Remember:** A power of one linear form contributes at most one derivative direction.
+**Remember:** The order-k catalecticant lists order-k partial-derivative coefficient vectors as columns; symmetric border rank is the least r whose sums of r linear-form powers limit to it.
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus), 15A03. arXiv math.AG. Level 3: graduate.
 
@@ -3333,7 +3333,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Universal-property tensor products make tensoring preserve quotients
 
-**Remember:** Factoring through a quotient amounts to vanishing on its relations.
+**Remember:** The tensor product M ⊗ N over a commutative ring has a bilinear map from M × N through which every bilinear map out of M × N factors uniquely as a linear map.
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus), 13C05. arXiv math.AC. Level 3: graduate.
 
@@ -3351,7 +3351,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Defining exterior algebras by a universal property splits exterior powers of sums
 
-**Remember:** Wedges from the two summands keep separate degrees and anticommute.
+**Remember:** The exterior algebra of V is generated by V with v ∧ v = 0, so every linear map from V into an algebra whose images square to zero extends uniquely to an algebra map.
 
 *True by definition.* MSC 15A75 (Exterior algebra, Grassmann algebras). arXiv math.RA. Level 3: graduate.
 
@@ -3367,7 +3367,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Universal property of exterior algebras gives Λ(V/W) as ΛV modulo W
 
-**Remember:** Killing the subspace kills every wedge that contains one of its vectors.
+**Remember:** The exterior algebra ΛV is generated by V with v ∧ v = 0, universally extending every linear map from V whose images square to zero to a unique algebra map.
 
 *True by definition.* MSC 15A75 (Exterior algebra, Grassmann algebras). arXiv math.RA. Level 3: graduate.
 
@@ -3383,7 +3383,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Defining symmetric algebras as free commutative algebras makes the coproduct coassociative
 
-**Remember:** Check coassociativity on generators, where both sides add three copies.
+**Remember:** The symmetric algebra SV is the free commutative algebra on V, extending every linear map from V into a commutative algebra to a unique algebra map.
 
 *True by definition.* MSC 15A78 (Other algebras built from modules), 16T05. arXiv math.QA, math.RA. Level 3: graduate.
 
@@ -3399,7 +3399,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Trace matrices encode field multiplication
 
-**Remember:** Twist the trace form by a, and nonzero a stays invertible.
+**Remember:** For a degree-n extension L of a finite field k with basis e₁, …, eₙ, the trace matrix of a ∈ L has entries Tr(aeᵢeⱼ) for the form (x, y) ↦ Tr(axy).
 
 *True by definition.* MSC 15B33 (Matrices over special rings (quaternions, finite fields, etc.)), 15A63. arXiv math.RA, math.NT. Level 3: graduate.
 
@@ -3417,7 +3417,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Choi rank counts Kraus terms
 
-**Remember:** Each Kraus term contributes one outer product to the Choi matrix.
+**Remember:** For a linear map Φ between complex matrix algebras, the Choi matrix has (i, j) block Φ(Eᵢⱼ) for single-1 basis matrices Eᵢⱼ, and a Kraus term is X ↦ VXV∗.
 
 *True by definition.* MSC 15B48 (Positive matrices and their generalizations; cones of matrices), 15A03. arXiv math.OA, quant-ph. Level 3: graduate.
 
@@ -3435,7 +3435,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Path sums prove total positivity
 
-**Remember:** Minors count disjoint path families, all with plus signs.
+**Remember:** In a weighted acyclic planar network whose boundary sources and sinks connect in order when vertex-disjoint, the path matrix's (i, j) entry sums weight products of i-to-j paths.
 
 *True by definition. Confidence: medium.* MSC 15B48 (Positive matrices and their generalizations; cones of matrices). arXiv math.RA, math.CO. Level 3: graduate.
 
@@ -3453,7 +3453,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Positive exterior powers order eigenvalues
 
-**Remember:** The dominant eigenvalue of each exterior power reveals the next eigenvalue.
+**Remember:** A real n × n matrix is totally positive when every minor is strictly positive, giving each exterior power positive wedge-basis entries.
 
 *True by definition.* MSC 15B48 (Positive matrices and their generalizations; cones of matrices), 15A18. arXiv math.RA. Level 3: graduate.
 
@@ -3469,7 +3469,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Positive limits keep eigenvalues nonnegative
 
-**Remember:** Limits of positive eigenvalues can only stay positive or reach zero.
+**Remember:** A totally nonnegative matrix is a limit of matrices with all square minors positive, or equivalently has all minors nonnegative.
 
 *True by definition.* MSC 15B48 (Positive matrices and their generalizations; cones of matrices), 15A18. arXiv math.RA. Level 3: graduate.
 
@@ -3487,7 +3487,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Spectral bounds keep M-matrix inverses nonnegative
 
-**Remember:** The strict spectral bound makes the geometric series converge.
+**Remember:** A nonsingular M-matrix is sI − B where B is entrywise nonnegative and s exceeds the spectral radius of B.
 
 *Rules out counterexamples.* MSC 15B48 (Positive matrices and their generalizations; cones of matrices), 15A09. arXiv math.RA. Level 3: graduate.
 
@@ -3505,7 +3505,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### The pseudoinverse lets Wedderburn rank reduction work for singular blocks
 
-**Remember:** Subtract only the directions that Y\*AX actually sees.
+**Remember:** The pseudoinverse M⁺ undoes M from column space to row space and kills the column space's orthogonal complement, giving A − AX(Y\*AX)⁺Y\*A.
 
 *Makes the theorem clean to state or prove.* MSC 15A09 (Theory of matrix inversion and generalized inverses), 15A03, 65F55. arXiv math.NA, math.RA. Level 4: research.
 
@@ -3524,7 +3524,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Quasideterminants give matrix inversion over noncommutative rings
 
-**Remember:** Quasideterminants are Schur complements, and their inverses are entries of A⁻¹.
+**Remember:** Delete row i and column j of A over a unital ring to get invertible B and remaining row r, column c; the quasideterminant is \|A\|ᵢⱼ = aᵢⱼ − rB⁻¹c.
 
 *True by definition. Confidence: medium.* MSC 15A15 (Determinants, permanents, traces, other special matrix functions), 15B33, 15A09. arXiv math.RA. Level 4: research.
 
@@ -3543,7 +3543,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Congruence classifies pairs with invertible pivots
 
-**Remember:** Cancel the left changes and keep only congruence on the right.
+**Remember:** Complex square matrix pairs (E, Q) and (E₁, Q₁) are equivalent when E₁ = UEV and Q₁ = U⁻ᵀQV for invertible U and V.
 
 *True by definition.* MSC 15A21 (Canonical forms, reductions, classification), 15A30. arXiv math.RA. Level 4: research.
 
@@ -3561,7 +3561,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Strongly minimal linearizations exist for every rational matrix and keep its symmetry
 
-**Remember:** Full rank at every point, infinity included, so nothing hides.
+**Remember:** A degree-≤1 system (A, B; −C, D) with det A ≢ 0 linearizes R as D + CA⁻¹B, and is strongly minimal if \[A B\] and stacked A, C have full row and column rank at all λ including ∞.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 15A22 (Matrix pencils), 15A54, 65H17. arXiv math.NA, math.RA. Level 4: research.
 
@@ -3580,7 +3580,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Two matrix solvents with invertible difference solve second-order linear systems
 
-**Remember:** Two solvents cover all initial data when their difference is invertible.
+**Remember:** A solvent of X² + BX + C = 0 is a square complex matrix root X, and two solvents X and Z form a complete pair when X − Z is invertible.
 
 *Rules out counterexamples.* MSC 15A24 (Matrix equations and identities), 15A22, 34A30. arXiv math.NA. Level 4: research.
 
@@ -3598,7 +3598,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Optimizing over a joint numerical range removes false local minima
 
-**Remember:** Optimize over the image of the sphere, not the sphere.
+**Remember:** The joint numerical range of three equal-size Hermitian matrices A₁, A₂, A₃ is the image of the unit sphere under x ↦ (x\*A₁x, x\*A₂x, x\*A₃x).
 
 *Makes the theorem clean to state or prove.* MSC 15A60 (Norms of matrices, numerical range, applications of functional analysis to matrix theory), 90C26, 47A12. arXiv math.NA, math.OC. Level 4: research.
 
@@ -3616,7 +3616,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Gradient zeros make geometric rank additive
 
-**Remember:** Separate variables make the gradient zero set a product.
+**Remember:** The symmetric geometric rank of a complex homogeneous polynomial of degree ≥ 2 is the codimension of the zero set of all its first partial derivatives.
 
 *True by definition.* MSC 15A69 (Multilinear algebra, tensor calculus). arXiv math.AG. Level 4: research.
 
@@ -3634,7 +3634,7 @@ M₍f,𝓑₎ = M₍𝓐,𝓑₎ᵀ M₍f,𝓐₎ M₍𝓐,𝓑₎”
 
 ### Positive scaffoldings extend totally positive matrices
 
-**Remember:** Positive weights on a grid give positive minors through disjoint paths.
+**Remember:** In a left-and-down grid with positive edge weights, right entrances, and bottom exits, the path matrix sums weight products over directed paths from entrance i to exit j.
 
 *True by definition.* MSC 15B48 (Positive matrices and their generalizations; cones of matrices). arXiv math.RA. Level 4: research.
 

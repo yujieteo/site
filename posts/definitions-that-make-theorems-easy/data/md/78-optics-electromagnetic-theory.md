@@ -1,6 +1,6 @@
 ### Parallel chief rays stabilize magnification
 
-**Remember:** Parallel chief rays: moving the object in depth keeps image size.
+**Remember:** An object-space telecentric lens makes chief rays, the rays through the aperture stop’s center, parallel to the optical axis on the object side.
 
 *True by definition.* MSC 78A05 (Geometric optics). arXiv physics.optics. Level 2: later undergraduate.
 
@@ -16,7 +16,7 @@
 
 ### Reduced radiance stays constant
 
-**Remember:** Power over conserved ray volume stays constant.
+**Remember:** Reduced radiance is radiance, power per projected area per solid angle, divided by the squared refractive index, or power per unit étendue.
 
 *True by definition.* MSC 78A05 (Geometric optics). arXiv physics.optics. Level 2: later undergraduate.
 
@@ -32,7 +32,7 @@
 
 ### Reduced ray angles give unit determinants
 
-**Remember:** Multiply angle by index, and every ray matrix has determinant one.
+**Remember:** The reduced angle of a paraxial ray is nθ, its small angle θ to the axis times the refractive index n, pairing with height to describe the ray.
 
 *True by definition.* MSC 78A05 (Geometric optics). arXiv physics.optics. Level 2: later undergraduate.
 
@@ -48,7 +48,7 @@
 
 ### Stationary travel time includes nonminimal rays
 
-**Remember:** A ray’s travel time is stationary, not necessarily least.
+**Remember:** A geometric ray is a path whose travel time is stationary, having zero first-order change under small path variations with fixed endpoints.
 
 *Makes the theorem clean to state or prove.* MSC 78A05 (Geometric optics). arXiv physics.optics. Level 2: later undergraduate.
 
@@ -64,7 +64,7 @@
 
 ### Complex beam parameters add distance
 
-**Remember:** Distance from the waist is q’s real part, so propagation adds.
+**Remember:** The complex beam parameter q = z + iz<sub>R</sub> of a Gaussian beam satisfies 1/q = 1/R − iλ/(πw²) for waist distance z and Rayleigh range z<sub>R</sub>.
 
 *True by definition.* MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate.
 
@@ -82,7 +82,7 @@
 
 ### Jones matrices compose by multiplication
 
-**Remember:** Light meets the rightmost matrix first.
+**Remember:** A Jones matrix is a 2×2 linear map acting on the two complex transverse field amplitudes of a polarized beam.
 
 *True by definition.* MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate.
 
@@ -100,7 +100,7 @@
 
 ### Mueller matrices discard global phase
 
-**Remember:** A common phase cancels when a field multiplies its conjugate.
+**Remember:** The Mueller matrix of a Jones matrix J expresses the map C ↦ JCJ† in the four real coordinates of the coherency matrix C.
 
 *True by definition.* MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate.
 
@@ -118,7 +118,7 @@
 
 ### Normal power fractions sum to one
 
-**Remember:** Count power crossing the interface, and the fractions must add to one.
+**Remember:** Reflectance and transmittance are the reflected and transmitted fractions of normal power, the time-averaged normal energy flux.
 
 *True by definition.* MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate.
 
@@ -134,7 +134,7 @@
 
 ### Normalized coherence gives fringe visibility
 
-**Remember:** At equal power, fringe contrast measures the magnitude of the normalized correlation.
+**Remember:** The degree of coherence γ = ⟨E₁E₂\*⟩/√(I₁I₂) normalizes field correlation by intensities I₁, I₂, while fringe visibility is (Iₘₐₓ − Iₘᵢₙ)/(Iₘₐₓ + Iₘᵢₙ).
 
 *True by definition.* MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate.
 
@@ -150,7 +150,7 @@
 
 ### The polarization matrix bounds the Stokes parameters
 
-**Remember:** Averaged outer products are positive, so polarization never exceeds intensity.
+**Remember:** The polarization matrix C averages EE† over transverse fields E, and its Stokes parameters are tr C, C₁₁ − C₂₂, 2 Re C₁₂, 2 Im C₁₂.
 
 *Rules out counterexamples.* MSC 78A10 (Physical optics). arXiv physics.optics. Level 2: later undergraduate.
 
@@ -166,7 +166,7 @@
 
 ### Electromagnetic potentials satisfy the homogeneous Maxwell equations
 
-**Remember:** The exterior derivative of an exterior derivative is zero.
+**Remember:** The electromagnetic field strength of a smooth potential one-form A on spacetime is its exterior derivative F = dA.
 
 *True by definition.* MSC 78A25 (Electromagnetic theory (general)), 35Q61, 58A10. arXiv math-ph, physics.class-ph. Level 2: later undergraduate.
 
@@ -184,7 +184,7 @@
 
 ### The electromagnetic tensor makes Maxwell’s equations Lorentz covariant
 
-**Remember:** Tensor equations hold in every inertial frame if they hold in one.
+**Remember:** The antisymmetric electromagnetic tensor F holds F⁰ⁱ = Eᵢ/c and (F²³, F³¹, F¹²) = B in inertial coordinates, with four-current (cρ, j).
 
 *True by definition.* MSC 78A25 (Electromagnetic theory (general)), 83A05. arXiv math-ph, physics.class-ph. Level 2: later undergraduate.
 
@@ -200,7 +200,7 @@
 
 ### The Lorenz gauge turns Maxwell's equations into wave equations
 
-**Remember:** Zero four-divergence unhooks the potentials into separate wave equations.
+**Remember:** The Lorenz gauge requires the four-potential (φ, A) to have zero four-divergence: ∇·A + (1/c²)∂φ/∂t = 0.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 78A25 (Electromagnetic theory (general)), 78A40. arXiv physics.class-ph, math-ph. Level 2: later undergraduate.
 
@@ -218,7 +218,7 @@
 
 ### One conducting wall rules out TEM
 
-**Remember:** One wall fixes one potential, leaving no transverse field.
+**Remember:** A transverse electromagnetic mode, or TEM mode, of a waveguide has electric and magnetic fields perpendicular to the guide axis.
 
 *Rules out counterexamples.* MSC 78A50 (Antennas, waveguides in optics and electromagnetic theory). arXiv physics.class-ph. Level 2: later undergraduate.
 
@@ -234,7 +234,7 @@
 
 ### Power amplitudes make scattering unitary
 
-**Remember:** When squared amplitudes measure power, conserving power preserves the vector norm.
+**Remember:** The scattering matrix maps incoming to outgoing port power amplitudes, wave amplitudes scaled so squared magnitude equals power.
 
 *True by definition.* MSC 78A55 (Technical applications of optics and electromagnetic theory). arXiv physics.class-ph. Level 2: later undergraduate.
 
@@ -252,7 +252,7 @@
 
 ### Étendue measures conserved ray volume
 
-**Remember:** Optics can trade beam area for angle without changing ray volume.
+**Remember:** The étendue of a ray bundle crossing a surface is ∫n²\|cos θ\| dA dΩ, its phase-space volume in position and optical direction.
 
 *True by definition.* MSC 78A05 (Geometric optics). arXiv physics.optics. Level 3: graduate.
 
@@ -268,7 +268,7 @@
 
 ### Pupil overlaps give image contrast
 
-**Remember:** Image contrast at each frequency comes from overlapping two shifted pupils.
+**Remember:** In incoherent imaging, the optical transfer function is the Fourier transform of point intensity divided by its zero-frequency value.
 
 *True by definition.* MSC 78A10 (Physical optics). arXiv physics.optics. Level 3: graduate.
 
@@ -284,7 +284,7 @@
 
 ### Duality preserves vacuum Maxwell fields
 
-**Remember:** Taking the Hodge star switches the two vacuum equations.
+**Remember:** On oriented four-dimensional Lorentzian spacetime, α ∧ ⋆F = ⟨α, F⟩ vol defines the Hodge star ⋆F for Maxwell fields dF = 0, d⋆F = 0.
 
 *True by definition.* MSC 78A25 (Electromagnetic theory (general)). arXiv physics.class-ph. Level 3: graduate.
 
@@ -300,7 +300,7 @@
 
 ### Fixed fluxes remove harmonic ambiguity
 
-**Remember:** Fixing all flux periods leaves no harmonic field to add.
+**Remember:** A closed form F obeys dF = 0, and its fluxes on a compact oriented Riemannian manifold without boundary are its integrals over closed cycles.
 
 *Rules out counterexamples.* MSC 78A25 (Electromagnetic theory (general)). arXiv math-ph. Level 3: graduate.
 
@@ -316,7 +316,7 @@
 
 ### Maxwell’s current 3-form makes charge conservation automatic
 
-**Remember:** The derivative of the current vanishes because the current is itself a derivative.
+**Remember:** The current three-form J = ρ dx∧dy∧dz − dt∧(jₓ dy∧dz + jᵧ dz∧dx + j<sub>z</sub> dx∧dy) combines charge density ρ and current j.
 
 *True by definition.* MSC 78A25 (Electromagnetic theory (general)), 35Q61. arXiv math-ph, physics.class-ph. Level 3: graduate.
 
@@ -332,7 +332,7 @@
 
 ### Causal susceptibility links dispersion and absorption
 
-**Remember:** One analytic response function ties absorption to dispersion.
+**Remember:** Susceptibility χ(ω) Fourier-transforms a causal linear polarization kernel vanishing for t &lt; 0, separating dispersion and absorption.
 
 *Makes the theorem clean to state or prove.* MSC 78A40 (Waves and radiation in optics and electromagnetic theory). arXiv physics.optics. Level 3: graduate.
 
@@ -350,7 +350,7 @@
 
 ### Complex stretching absorbs without reflection
 
-**Remember:** Continue the same outgoing wave into complex space and it decays without reflecting.
+**Remember:** A perfectly matched layer transforms Maxwell’s equations by continuing the normal coordinate into the complex plane with growing imaginary part.
 
 *True by definition.* MSC 78A40 (Waves and radiation in optics and electromagnetic theory). arXiv physics.optics, math-ph. Level 3: graduate.
 
@@ -369,7 +369,7 @@
 
 ### The polarization quotient leaves two modes
 
-**Remember:** Discard gauge directions and two light modes remain.
+**Remember:** For nonzero k with k·k = 0 in four-dimensional spacetime, a physical polarization is a complex amplitude a with k·a = 0 modulo multiples of k.
 
 *True by definition.* MSC 78A40 (Waves and radiation in optics and electromagnetic theory). arXiv physics.optics. Level 3: graduate.
 
@@ -385,7 +385,7 @@
 
 ### Zero far field means exterior silence
 
-**Remember:** Nothing reaches infinity, so nothing exists outside the source.
+**Remember:** An outgoing field with k &gt; 0 obeys E(rŝ) = exp(ikr)E∞(ŝ)/r + O(r⁻²) uniformly outside the source, defining its far-field pattern E∞(ŝ).
 
 *Rules out counterexamples.* MSC 78A40 (Waves and radiation in optics and electromagnetic theory). arXiv physics.optics. Level 3: graduate.
 
@@ -403,7 +403,7 @@
 
 ### Angular spectra propagate by multiplication
 
-**Remember:** Each plane wave travels alone, gaining just its own phase factor.
+**Remember:** The angular spectrum of a scalar field on a plane is its 2D Fourier transform, decomposing it into plane waves by transverse frequency.
 
 *True by definition.* MSC 78A45 (Diffraction, scattering). arXiv physics.optics. Level 3: graduate.
 
@@ -419,7 +419,7 @@
 
 ### Fibonacci layer traces obey a recurrence
 
-**Remember:** Each new stack glues the last two; follow only its trace.
+**Remember:** A Fibonacci stack multiplies the two previous 2×2 determinant-one transfer matrices, most recent first, with xₙ the nth trace.
 
 *Makes the theorem clean to state or prove.* MSC 78A48 (Composite media; random media in optics and electromagnetic theory). arXiv physics.optics. Level 3: graduate.
 
@@ -437,7 +437,7 @@
 
 ### Mirror symmetry reverses transfer matrices
 
-**Remember:** Reflect the layer: ends swap, slope flips sign, transfer runs backwards.
+**Remember:** Transfer matrix T maps a wave’s value and derivative from left to right end, while reflection swaps ends and applies S = diag(1, −1).
 
 *True by definition.* MSC 78A48 (Composite media; random media in optics and electromagnetic theory). arXiv math-ph. Level 3: graduate.
 
@@ -455,7 +455,7 @@
 
 ### Transfer traces detect band gaps
 
-**Remember:** Growth factors per period multiply to one; the trace decides the rest.
+**Remember:** The real determinant-one transfer matrix T maps field and slope across one period, and its eigenvalues are the per-period growth factors.
 
 *Makes the theorem clean to state or prove.* MSC 78A48 (Composite media; random media in optics and electromagnetic theory). arXiv physics.optics. Level 3: graduate.
 
@@ -473,7 +473,7 @@
 
 ### Envelope extraction preserves waveguide stability
 
-**Remember:** A phase of size one changes no norm, so no bound.
+**Remember:** The field envelope Mu = exp(ikz)u shifts away axial oscillation for real k, turning an operator A into the envelope operator MAM⁻¹.
 
 *True by definition.* MSC 78A50 (Antennas, waveguides in optics and electromagnetic theory). arXiv math.NA. Level 3: graduate.
 
@@ -491,7 +491,7 @@
 
 ### Transparent boundaries preserve exterior solutions
 
-**Remember:** The boundary answers exactly as the whole outside world would.
+**Remember:** The transparent boundary map takes a sphere’s tangential electric trace to the tangential magnetic trace of the matching outgoing Maxwell field.
 
 *True by definition.* MSC 78A45 (Diffraction, scattering), 78M10. arXiv math.NA. Level 4: research.
 
@@ -509,7 +509,7 @@
 
 ### Born fields reveal Fourier arcs
 
-**Remember:** Pretend the inside field is the incoming wave; scattering turns linear.
+**Remember:** The Born approximation replaces the total interior field by the incoming plane wave, yielding a Born field linear in the contrast.
 
 *Makes the theorem clean to state or prove.* MSC 78A46 (Inverse problems (including inverse scattering) in optics and electromagnetic theory). arXiv physics.optics. Level 4: research.
 
@@ -527,7 +527,7 @@
 
 ### Untwisting reduces helical mode dimension
 
-**Remember:** Ride the helix: the mode keeps its shape and only turns phase.
+**Remember:** In helix-following coordinates, a helical mode is a fixed cross-sectional shape times a phase advancing at propagation constant β.
 
 *Makes the theorem clean to state or prove.* MSC 78A50 (Antennas, waveguides in optics and electromagnetic theory). arXiv physics.optics. Level 4: research.
 
@@ -545,7 +545,7 @@
 
 ### Compatible derivatives preserve Gauss’s law
 
-**Remember:** Mesh curl kills mesh gradients, so Gauss’s law cannot drift.
+**Remember:** Compatible mesh derivatives satisfy CG = 0 with divergence D = −G\*, and mesh charge is ρ(t) = DE(0) − ∫₀ᵗ DJ(s) ds.
 
 *True by definition.* MSC 78M10 (Finite element, Galerkin and related methods applied to problems in optics and electromagnetic theory). arXiv math.NA. Level 4: research.
 
@@ -555,7 +555,7 @@
 
 **How the definition helps.** Applying D to the update of E removes the curl term, since DC\* = −(CG)\* = 0 (our own explanation). It leaves the rate of change −DJ, with the same projected current in both updates (our own explanation). Integrating in time gives DE(t) = ρ(t). The paper’s Lemma 13 supplies CG = 0 for its mesh spaces.
 
-**Paper or page:** [A polytopal discrete de Rham complex on manifolds, with application to the Maxwell equations](https://arxiv.org/abs/2401.16130v3), [A polytopal discrete de Rham complex on manifolds, with application to the Maxwell equations](https://arxiv.org/abs/2401.16130v3). It says: “\\langle \\underline{E}<sub>h</sub>(t),\\underline{{\\mathrm{d}}}<sup>0<sub>r</sup>,h</sub>\\underline{{v}}<sub>h</sub><sup>0\\rangle</sup> = -\\langle \\rho \_h(t),\\underline{{v}}<sub>h</sub><sup>0\\rangle</sup>”
+**Paper or page:** [A polytopal discrete de Rham complex on manifolds, with application to the Maxwell equations](https://arxiv.org/abs/2401.16130v3), [A polytopal discrete de Rham complex on manifolds, with application to the Maxwell equations](https://arxiv.org/abs/2401.16130v3). It says: “\\langle \\underline{E}<sub>h</sub>(t),\\underline{{\\mathrm{d}}}<sup>0</sup><sub>r,h</sub>\\underline{{v}}<sub>h</sub><sup>0\\rangle</sup> = -\\langle \\rho \_h(t),\\underline{{v}}<sub>h</sub><sup>0\\rangle</sup>”
 
 **Sources:**
 
@@ -563,7 +563,7 @@
 
 ### Vertex quadrature gives local mass solves
 
-**Remember:** Sample only at vertices, so fields at different vertices never meet.
+**Remember:** Vertex quadrature approximates mass-matrix integrals by weighted sums at mesh vertices, where each basis field is nonzero at only one vertex.
 
 *True by definition.* MSC 78M10 (Finite element, Galerkin and related methods applied to problems in optics and electromagnetic theory). arXiv math.NA. Level 4: research.
 
@@ -581,7 +581,7 @@
 
 ### A discrete product preserves energy balance
 
-**Remember:** A product that obeys the product rule keeps the energy law.
+**Remember:** The discrete cup product ∪ multiplies cubical-grid cochains so the grid derivative obeys d(a ∪ b) = da ∪ b ± a ∪ db.
 
 *True by definition.* MSC 78M20 (Finite difference methods applied to problems in optics and electromagnetic theory). arXiv physics.class-ph. Level 4: research.
 
@@ -599,7 +599,7 @@
 
 ### Compatible differences enforce zero divergence
 
-**Remember:** Divergence of a discrete curl is exactly zero.
+**Remember:** Discrete curl C and divergence D on a grid are compatible when DC = 0 holds exactly.
 
 *True by definition.* MSC 78M20 (Finite difference methods applied to problems in optics and electromagnetic theory). arXiv math.NA. Level 4: research.
 

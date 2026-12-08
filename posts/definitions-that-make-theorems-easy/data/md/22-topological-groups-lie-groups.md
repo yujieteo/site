@@ -1,6 +1,6 @@
 ### Closed normal subgroups give Hausdorff quotients
 
-**Remember:** Closedness separates the identity coset, and translation does the rest.
+**Remember:** In the quotient topology on G/N for a normal subgroup N of a topological group G, a set is open exactly when its preimage in G is open.
 
 *Rules out counterexamples. Confidence: medium.* MSC 22A05 (Structure of general topological groups). arXiv math.GR. Level 2: later undergraduate.
 
@@ -16,7 +16,7 @@
 
 ### Conjugation preserves the identity component, so the components form a group
 
-**Remember:** Shrink each connected piece to a point, and the points still multiply.
+**Remember:** The component group of a topological group G is the quotient G/G⁰ by its identity component G⁰, the connected component containing the identity.
 
 *True by definition.* MSC 22A05 (Structure of general topological groups), 22E15. arXiv math.GR. Level 2: later undergraduate.
 
@@ -32,7 +32,7 @@
 
 ### The equation AᵀA = I makes the orthogonal group compact
 
-**Remember:** Orthonormal columns cannot run off to infinity.
+**Remember:** The orthogonal group consists of invertible matrices preserving a nondegenerate quadratic form; for Euclidean ℝ<sup>n</sup> it is O(n), matrices with AᵀA = I.
 
 *True by definition.* MSC 22C05 (Compact groups), 15B10, 20G20. arXiv math.GR, math.RA. Level 2: later undergraduate.
 
@@ -48,7 +48,7 @@
 
 ### An invariant inner product makes complete reducibility immediate
 
-**Remember:** An invariant subspace has an invariant orthogonal complement.
+**Remember:** A finite-dimensional unitary representation of compact G is a continuous linear action preserving a positive definite Hermitian inner product.
 
 *True by definition.* MSC 22D10 (Unitary representations of locally compact groups), 20C15. arXiv math.RT. Level 2: later undergraduate.
 
@@ -64,7 +64,7 @@
 
 ### Lorentz transformations as isometries are closed under composition and inversion
 
-**Remember:** Maps that preserve the same interval still preserve it when composed.
+**Remember:** A Lorentz transformation is a linear map of ℝ⁴ preserving the spacetime interval Q(x) = x₀² − x₁² − x₂² − x₃².
 
 *True by definition. Confidence: medium.* MSC 22E43 (Structure and representation of the Lorentz group), 83A05. arXiv math-ph, gr-qc. Level 2: later undergraduate.
 
@@ -80,7 +80,7 @@
 
 ### Left group uniformities make continuous homomorphisms uniformly continuous
 
-**Remember:** Closeness throughout the group comes from closeness to the identity.
+**Remember:** The left uniformity on a topological group G consists of all subsets of G² containing {(x, y) ∣ x⁻¹y ∈ U} for some identity neighbourhood U.
 
 *True by definition.* MSC 22A05 (Structure of general topological groups), 54E15, 54H11. arXiv math.GN, math.GR. Level 3: graduate.
 
@@ -96,7 +96,7 @@
 
 ### Source-simply-connected groupoids exclude the circle counterexample to Lie II
 
-**Remember:** Simply connected source fibres leave no loops to obstruct integration.
+**Remember:** A Lie groupoid is source-simply-connected when the set of arrows starting at each point is connected and simply connected.
 
 *Rules out counterexamples.* MSC 22A22 (Topological groupoids (including differentiable and Lie groupoids)), 58H05. arXiv math.DG. Level 3: graduate.
 
@@ -114,7 +114,7 @@
 
 ### Analytically integral weights match representations of a compact group
 
-**Remember:** Integral on the torus periods means a genuine torus character.
+**Remember:** A real functional λ on a maximal torus Lie algebra 𝔱 is analytically integral if λ(H) ∈ ℤ whenever exp(2πH) = 1, while Lie algebra integrality only requires 2⟨λ,α⟩/⟨α,α⟩ ∈ ℤ.
 
 *Makes the theorem clean to state or prove.* MSC 22C05 (Compact groups), 17B10. arXiv math.RT. Level 3: graduate.
 
@@ -132,7 +132,7 @@
 
 ### Averaged matrix coefficients give characters
 
-**Remember:** Average out the choice of basis, leaving only the trace.
+**Remember:** On a compact Hausdorff group G with Haar probability dh, conjugation averaging gives Af(g) = ∫ f(hgh⁻¹) dh, and matrix coefficients of unitary π are g ↦ ⟨π(g)v, w⟩.
 
 *True by definition. Confidence: medium.* MSC 22C05 (Compact groups). arXiv math.RT. Level 3: graduate.
 
@@ -148,7 +148,7 @@
 
 ### Coincident group uniformities give compact groups conjugation-invariant neighbourhoods
 
-**Remember:** When left and right closeness agree, conjugation preserves suitably small neighbourhoods.
+**Remember:** In a topological group G, the left uniformity comprises relations containing {(x, y) ∈ G² ∣ x⁻¹y ∈ U} for some identity neighbourhood U, while the right uses xy⁻¹ ∈ U.
 
 *True by definition.* MSC 22C05 (Compact groups), 54E15. arXiv math.GN, math.GR. Level 3: graduate.
 
@@ -164,7 +164,7 @@
 
 ### Distinct eigenvalues give covering sheets
 
-**Remember:** With distinct eigenvalues, only their order remains to choose.
+**Remember:** A regular matrix in U(n) has n distinct eigenvalues, and the quotient U(n)/T by the diagonal subgroup T parametrizes ordered lists of n mutually orthogonal lines in ℂⁿ.
 
 *Rules out counterexamples.* MSC 22C05 (Compact groups). arXiv math.GR. Level 3: graduate.
 
@@ -180,7 +180,7 @@
 
 ### Haar measure gives invariant orbit measures
 
-**Remember:** Sample a group element and move one point to sample the orbit.
+**Remember:** When a compact Hausdorff group G acts continuously and transitively on compact Hausdorff X, the orbit measure of a Borel set B is the Haar probability of {g ∈ G ∣ gx ∈ B}.
 
 *True by definition.* MSC 22C05 (Compact groups). arXiv math.GR. Level 3: graduate.
 
@@ -198,7 +198,7 @@
 
 ### Matrix coefficients form dense algebras
 
-**Remember:** The product of two coefficients is a coefficient of their tensor product.
+**Remember:** For a finite-dimensional continuous complex representation π on V, a matrix coefficient is a function g ↦ ℓ(π(g)v) for a vector v ∈ V and linear functional ℓ on V.
 
 *Makes the theorem clean to state or prove.* MSC 22C05 (Compact groups). arXiv math.RT. Level 3: graduate.
 
@@ -214,7 +214,7 @@
 
 ### Profinite matrix representations factor finitely
 
-**Remember:** Small open subgroups must die in a group with no small subgroups.
+**Remember:** Profinite groups are topological groups isomorphic to inverse limits of finite discrete groups.
 
 *True by definition.* MSC 22C05 (Compact groups). arXiv math.RT. Level 3: graduate.
 
@@ -232,7 +232,7 @@
 
 ### The normalizer shows why Weyl symmetry preserves weight multiplicities
 
-**Remember:** Conjugating the torus transports its common eigenspaces.
+**Remember:** For a maximal product-of-circles torus T in compact connected Lie group G, the normalizer N(T) = {n ∈ G ∣ nTn⁻¹ = T} gives the Weyl group N(T)/T.
 
 *True by definition. Confidence: medium.* MSC 22C05 (Compact groups), 17B10. arXiv math.RT. Level 3: graduate.
 
@@ -250,7 +250,7 @@
 
 ### Weyl orbits classify conjugacy
 
-**Remember:** Move to one torus, then test a finite orbit.
+**Remember:** The Weyl group of a maximal torus T in G is the elements conjugating T to itself modulo T, acting on T by conjugation.
 
 *Makes the theorem clean to state or prove.* MSC 22C05 (Compact groups). arXiv math.RT. Level 3: graduate.
 
@@ -268,7 +268,7 @@
 
 ### Bohr compactification preserves quotients
 
-**Remember:** Kill the subgroup, and continuity kills its closure too.
+**Remember:** The Bohr compactification of G is a dense continuous homomorphism G → bG to a compact Hausdorff group factoring every such homomorphism uniquely.
 
 *True by definition.* MSC 22D05 (General properties and structure of locally compact groups). arXiv math.GR. Level 3: graduate.
 
@@ -286,7 +286,7 @@
 
 ### Closed subgroups make Chabauty compact
 
-**Remember:** Closed subgroup limits may stop being discrete.
+**Remember:** The Chabauty space of a locally compact Hausdorff group G topologizes its closed subgroups H by asking H ∪ {∞} in the one-point compactification to meet open and miss closed sets.
 
 *Rules out counterexamples. Confidence: medium.* MSC 22D05 (General properties and structure of locally compact groups). arXiv math.GR. Level 3: graduate.
 
@@ -305,7 +305,7 @@
 
 ### Coset counts give rational modular values
 
-**Remember:** Measure the two subgroups in units of their intersection.
+**Remember:** The modular function Δ(g) = μ(U)/μ(g⁻¹Ug) of a locally compact group measures how conjugation scales a left Haar measure μ, for measurable U of positive finite measure.
 
 *True by definition.* MSC 22D05 (General properties and structure of locally compact groups). arXiv math.GR. Level 3: graduate.
 
@@ -321,7 +321,7 @@
 
 ### Finite stabilizer orbits give compactness
 
-**Remember:** A stabilizer with finite orbits sits in a product of finite groups.
+**Remember:** In a pointwise-closed transitive permutation group on a countable set, a suborbit is a point-stabilizer orbit, and finite suborbits means all are finite.
 
 *Rules out counterexamples.* MSC 22D05 (General properties and structure of locally compact groups). arXiv math.GR. Level 3: graduate.
 
@@ -337,7 +337,7 @@
 
 ### Lattices force ambient unimodularity
 
-**Remember:** A finite invariant quotient cannot sustain a nontrivial volume scaling.
+**Remember:** A lattice in a locally compact Hausdorff group G is a discrete subgroup Γ whose quotient G/Γ carries a nonzero finite G-invariant Radon measure.
 
 *Rules out counterexamples.* MSC 22D05 (General properties and structure of locally compact groups). arXiv math.GR. Level 3: graduate.
 
@@ -353,7 +353,7 @@
 
 ### No small subgroups makes a locally compact group a Lie group
 
-**Remember:** One identity neighbourhood excludes every nontrivial subgroup.
+**Remember:** A topological group has no small subgroups if some identity neighbourhood contains only the trivial subgroup.
 
 *True by definition.* MSC 22D05 (General properties and structure of locally compact groups), 22E15. arXiv math.GR, math.GN. Level 3: graduate.
 
@@ -373,7 +373,7 @@
 
 ### Direct integrals make the Plancherel theorem statable
 
-**Remember:** When you cannot sum the irreducible pieces, integrate them.
+**Remember:** A direct integral of measurable Hilbert spaces H(x) over (X, μ) has measurable s(x) ∈ H(x) up to a.e. equality with ∫ ‖s(x)‖² dμ(x) &lt; ∞ and inner product ∫ ⟨s(x), t(x)⟩ dμ(x).
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 22D10 (Unitary representations of locally compact groups), 43A30, 46C05. arXiv math.RT, math.FA. Level 3: graduate.
 
@@ -391,7 +391,7 @@
 
 ### The strong operator topology makes regular representations continuous
 
-**Remember:** Translation changes each fixed function a little, but not every function uniformly.
+**Remember:** A unitary representation of G is a strongly continuous homomorphism π to unitary operators, meaning g ↦ π(g)v is norm-continuous for every fixed Hilbert space vector v.
 
 *Makes the theorem clean to state or prove.* MSC 22D10 (Unitary representations of locally compact groups), 22D05. arXiv math.RT, math.FA. Level 3: graduate.
 
@@ -407,7 +407,7 @@
 
 ### Admissibility gives smooth biduality
 
-**Remember:** Double-dualize each finite fixed space, then take the union.
+**Remember:** On a totally disconnected locally compact group, smooth vectors and smooth-dual functionals have open stabilizers, and admissible means compact-open fixed spaces are finite-dimensional.
 
 *Rules out counterexamples. Confidence: medium.* MSC 22D12 (Other representations of locally compact groups). arXiv math.RT. Level 3: graduate.
 
@@ -423,7 +423,7 @@
 
 ### Admissibility makes character traces finite
 
-**Remember:** Average first, then trace on a finite space.
+**Remember:** On a totally disconnected locally compact Hausdorff group, smooth complex representations have open stabilizers and admissible ones have finite-dimensional compact-open fixed spaces.
 
 *Rules out counterexamples. Confidence: medium.* MSC 22D12 (Other representations of locally compact groups). arXiv math.RT. Level 3: graduate.
 
@@ -439,7 +439,7 @@
 
 ### Compact open subgroups give smoothness
 
-**Remember:** Matrix groups have no small subgroups, so a compact open one dies.
+**Remember:** A locally profinite group is a Hausdorff topological group with a compact open subgroup in every identity neighbourhood, and a smooth representation has open vector stabilizers.
 
 *True by definition. Confidence: medium.* MSC 22D12 (Other representations of locally compact groups). arXiv math.RT. Level 3: graduate.
 
@@ -455,7 +455,7 @@
 
 ### Double cosets turn reversal into commutativity
 
-**Remember:** A reversal that fixes the functions forces convolution to commute.
+**Remember:** For a closed subgroup K of a compact Hausdorff group G, (G, K) is a Gelfand pair if Haar-probability convolution commutes on continuous complex functions constant on double cosets KgK.
 
 *True by definition.* MSC 22D15 (Group algebras of locally compact groups). arXiv math.RT. Level 3: graduate.
 
@@ -471,7 +471,7 @@
 
 ### Defining the full group C\*-algebra by all representations makes every representation extend
 
-**Remember:** Take the largest norm any representation sees, so every one stays bounded.
+**Remember:** The full group C\*-algebra C\*(G) of a discrete group G completes ℂ\[G\] in the norm sup\_π ‖π(x)‖ over all linearly extended unitary representations π of G.
 
 *True by definition.* MSC 22D25 (C<sup>\*-algebras</sup> and W<sup>\*-algebras</sup> in relation to group representations), 46L05. arXiv math.OA. Level 3: graduate.
 
@@ -487,7 +487,7 @@
 
 ### Compact induction preserves exactness
 
-**Remember:** Each coset contributes one copy, and direct sums preserve exactness.
+**Remember:** For open H in locally profinite G and smooth H-representation V, compact induction is right translation on f : G → V with f(hg) = hf(g) vanishing outside finitely many cosets Hg.
 
 *True by definition. Confidence: medium.* MSC 22D30 (Induced representations for locally compact groups). arXiv math.RT. Level 3: graduate.
 
@@ -503,7 +503,7 @@
 
 ### Equivariant functions describe bundle sections
 
-**Remember:** Changing the coset representative changes the coordinate by the inverse character.
+**Remember:** For a smooth homomorphism χ : H → ℂ∖{0} on closed H ≤ Lie group G, the line bundle of χ over G/H identifies (gh, z) with (g, χ(h)z) in G × ℂ, and a section picks one \[g, z\] per gH.
 
 *True by definition.* MSC 22D30 (Induced representations for locally compact groups). arXiv math.RT. Level 3: graduate.
 
@@ -519,7 +519,7 @@
 
 ### Systems of imprimitivity turn Wigner's classification of particles into orbits and little groups
 
-**Remember:** Pick an orbit of momenta, then a representation of the group that fixes one momentum.
+**Remember:** In G = N ⋊ H, N abelian, little group H\_χ fixes continuous χ : N → S¹, and unitary U's system of imprimitivity is a projection-valued measure P on such χ with U(h)P(E)U(h)\* = P(h·E).
 
 *Makes the theorem clean to state or prove.* MSC 22D30 (Induced representations for locally compact groups), 22E43, 81R05. arXiv math.RT, math-ph. Level 3: graduate.
 
@@ -538,7 +538,7 @@
 
 ### A finite Kazhdan set makes every discrete Kazhdan group finitely generated
 
-**Remember:** A vector that Q fixes exactly forces the cosets of ⟨Q⟩ to be finitely many.
+**Remember:** Countable discrete G has property (T) via Kazhdan pair (Q, ε), finite Q ⊂ G and ε &gt; 0, if every unitary representation with a unit vector moved &lt; ε by Q has a nonzero invariant vector.
 
 *True by definition.* MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations), 20F05. arXiv math.GR, math.RT. Level 3: graduate.
 
@@ -557,7 +557,7 @@
 
 ### A Kazhdan constant makes the finite quotients of a Kazhdan group expanders
 
-**Remember:** One constant for every representation means one expansion bound for every quotient.
+**Remember:** Kazhdan constant ε &gt; 0 on finite generating S moves unit v ≥ ε in invariant-free unitary reps; bounded-degree finite graphs are expanders if \|A\| ≤ \|V\|/2 cuts ≥ c\|A\| edges for one c &gt; 0.
 
 *True by definition.* MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations), 05C48, 05C25. arXiv math.GR, math.CO. Level 3: graduate.
 
@@ -576,7 +576,7 @@
 
 ### Almost invariant vectors make amenable Kazhdan groups finite
 
-**Remember:** Amenability supplies almost invariant vectors and (T) turns them into a constant in ℓ².
+**Remember:** Almost invariant vectors give unit vectors moved &lt; ε by finite Q ⊂ G; countable discrete G has property (T) if unitary reps with them fix a nonzero vector, and is amenable if ℓ²(G) does.
 
 *True by definition.* MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations), 43A07. arXiv math.GR, math.RT. Level 3: graduate.
 
@@ -594,7 +594,7 @@
 
 ### Fixed points against proper actions show that Haagerup and Kazhdan groups are compact
 
-**Remember:** A fixed point makes all orbits bounded, and properness turns bounded orbits into compactness.
+**Remember:** Locally compact G has the Haagerup property via a continuous affine isometric Hilbert action with precompact {g : gB ∩ B ≠ ∅} for bounded B, and property FH if all real ones fix a point.
 
 *True by definition.* MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations). arXiv math.GR, math.RT. Level 3: graduate.
 
@@ -613,7 +613,7 @@
 
 ### Fixed points on Hilbert space make property (T) survive group extensions
 
-**Remember:** The normal subgroup's fixed points form a Hilbert space on which the quotient acts.
+**Remember:** A group has property FH if every affine isometric action on a real Hilbert space has a fixed point, matching property (T) for countable discrete groups.
 
 *True by definition. Confidence: medium.* MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations), 20E22. arXiv math.GR, math.RT. Level 3: graduate.
 
@@ -631,7 +631,7 @@
 
 ### Quotients keep property (T), so a Kazhdan group has finite abelianization
 
-**Remember:** Representations of the quotient are representations of the group.
+**Remember:** Countable discrete G has property (T) if unitary representations with almost invariant vectors, unit vectors moved &lt; ε by any finite Q ⊂ G and ε &gt; 0, have nonzero invariant vectors.
 
 *True by definition.* MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations), 20F65. arXiv math.GR, math.RT. Level 3: graduate.
 
@@ -649,7 +649,7 @@
 
 ### A positive complex structure J makes conjugation by J a Cartan involution of the symplectic group
 
-**Remember:** An involution is Cartan when twisting complex conjugation by it gives a compact group.
+**Remember:** A Cartan involution of a real polynomial matrix group G is a polynomial automorphism θ with θ∘θ = id whose fixed-point set {g ∈ G(ℂ) : θ(ḡ) = g} is compact.
 
 *True by definition. Confidence: medium.* MSC 22E15 (General properties and structure of real Lie groups), 20G20, 32M15. arXiv math.GR, math.AG. Level 3: graduate.
 
@@ -668,7 +668,7 @@
 
 ### Allowing immersed Lie subgroups makes every Lie subalgebra come from a subgroup
 
-**Remember:** Let subgroups wind densely, and every subalgebra gets its subgroup.
+**Remember:** An immersed Lie subgroup of G is a subgroup H with a Lie group structure whose inclusion into G is a smooth immersion, allowing a topology finer than the subspace topology.
 
 *Makes the theorem clean to state or prove.* MSC 22E15 (General properties and structure of real Lie groups), 22E60. arXiv math.GR, math.DG. Level 3: graduate.
 
@@ -684,7 +684,7 @@
 
 ### Bi-invariant metrics give subgroup geodesics
 
-**Remember:** Both symmetries make ∇ₓX vanish, so subgroups run straight.
+**Remember:** A bi-invariant Riemannian metric on a Lie group is one preserved by both left and right translations.
 
 *Rules out counterexamples.* MSC 22E15 (General properties and structure of real Lie groups). arXiv math.GR. Level 3: graduate.
 
@@ -700,7 +700,7 @@
 
 ### Defining exp by one-parameter subgroups makes homomorphisms commute with it
 
-**Remember:** A homomorphism sends a one-parameter subgroup to another.
+**Remember:** On a Lie group G, the exponential map sends identity tangent vector X to γ<sub>X</sub>(1) for the unique smooth one-parameter subgroup γ<sub>X</sub> : ℝ → G with initial velocity X.
 
 *True by definition. Confidence: medium.* MSC 22E15 (General properties and structure of real Lie groups). arXiv math.DG, math.GR. Level 3: graduate.
 
@@ -716,7 +716,7 @@
 
 ### Discrete central quotients preserve Lie algebras
 
-**Remember:** A covering kernel is discrete, and connected conjugation cannot move it.
+**Remember:** A subgroup D of a Lie group G is central if it commutes with all of G, and discrete if some identity neighbourhood meets D only at the identity.
 
 *Rules out counterexamples.* MSC 22E15 (General properties and structure of real Lie groups). arXiv math.GR. Level 3: graduate.
 
@@ -732,7 +732,7 @@
 
 ### Positive roots give complex flags
 
-**Remember:** Positive root directions stay on the same side under brackets.
+**Remember:** For maximal torus T of compact connected G, roots are nonzero T-weights on the complexified Lie algebra; a root α is positive if ℓ(α) &gt; 0 for real linear ℓ nonzero on every root.
 
 *Makes the theorem clean to state or prove.* MSC 22E15 (General properties and structure of real Lie groups), 22C05. arXiv math.RT. Level 3: graduate.
 
@@ -748,7 +748,7 @@
 
 ### Simply connected Lie groups are determined by their Lie algebras
 
-**Remember:** Every loop contracts, so Lie algebra maps integrate without obstruction.
+**Remember:** A Lie group is simply connected when it is connected and every loop contracts to a point.
 
 *Rules out counterexamples.* MSC 22E15 (General properties and structure of real Lie groups), 22E60. arXiv math.GR, math.DG. Level 3: graduate.
 
@@ -767,7 +767,7 @@
 
 ### The determinant formula makes connected nilpotent Lie groups unimodular
 
-**Remember:** Conjugation preserves volume because its derivative has determinant of modulus one.
+**Remember:** A Lie group is unimodular when conjugation by every g preserves Haar volume, meaning \|det Ad(g)\| = 1 where Ad(g) is the derivative of conjugation at the identity.
 
 *True by definition.* MSC 22E15 (General properties and structure of real Lie groups), 28C10. arXiv math.GR, math.RT. Level 3: graduate.
 
@@ -783,7 +783,7 @@
 
 ### Universal complexification extends complex representations uniquely
 
-**Remember:** Every map to a complex group passes holomorphically through one group.
+**Remember:** Universal complexification of real Lie group G is a continuous homomorphism G → C to a complex Lie group factoring any continuous homomorphism to such a group uniquely and holomorphically.
 
 *True by definition.* MSC 22E15 (General properties and structure of real Lie groups), 22E46. arXiv math.RT, math.GR. Level 3: graduate.
 
@@ -799,7 +799,7 @@
 
 ### Positive gradings give group dilations
 
-**Remember:** Weights add under brackets, so their scale factors multiply.
+**Remember:** A positive grading decomposes a Lie algebra as V₁ ⊕ V₂ ⊕ … with \[Vᵢ, Vⱼ\] ⊂ Vᵢ₊ⱼ, and its dilation by r &gt; 0 scales each vector of Vⱼ by rʲ.
 
 *True by definition.* MSC 22E25 (Nilpotent and solvable Lie groups). arXiv math.GR. Level 3: graduate.
 
@@ -815,7 +815,7 @@
 
 ### Heisenberg coefficients integrate modulo the center
 
-**Remember:** Remove the center before integrating a coefficient whose size ignores it.
+**Remember:** An irreducible unitary representation π of locally compact G with center Z is square integrable modulo the center if \|⟨π(g)v, w⟩\| ∈ L²(G/Z) for some nonzero coefficient ⟨π(g)v, w⟩.
 
 *Rules out counterexamples. Confidence: medium.* MSC 22E27 (Representations of nilpotent and solvable Lie groups (special orbital integrals, non-type I representations, etc.)). arXiv math.RT. Level 3: graduate.
 
@@ -831,7 +831,7 @@
 
 ### The squared Vandermonde density turns integrals over U(n) into integrals over diagonal matrices
 
-**Remember:** The Weyl discriminant is the Jacobian of (g, t) ↦ gtg⁻¹; for U(n) it is the squared Vandermonde product ∏\|tⱼ − tₖ\|².
+**Remember:** For maximal torus T of compact connected G, Weyl discriminant D(t) = det(1 − Ad(t)) on G's tangent space at 1 mod T is the Jacobian of (gT, t) ↦ gtg⁻¹, and ∏<sub>j&lt;k</sub> \|tⱼ − tₖ\|² on U(n).
 
 *True by definition. Confidence: medium.* MSC 22E30 (Analysis on real and complex Lie groups), 28C10, 60B20. arXiv math.RT, math.PR. Level 3: graduate.
 
@@ -850,7 +850,7 @@
 
 ### The orbital integral of the integer-matrix function counts lattices
 
-**Remember:** Count the bases in which the matrix and its inverse have integer entries.
+**Remember:** The orbital integral of f at A integrates f(g⁻¹Ag) over the centralizer cosets G<sub>A</sub>·g using an invariant measure.
 
 *True by definition. Confidence: medium.* MSC 22E35 (Analysis on p-adic Lie groups), 11F72, 22E50. arXiv math.RT, math.NT. Level 3: graduate.
 
@@ -866,7 +866,7 @@
 
 ### Nonpositive curvature of G/K makes all maximal compact subgroups of a semisimple Lie group conjugate
 
-**Remember:** A compact subgroup fixes a point of G/K, and the point stabilizers are the conjugates of K.
+**Remember:** A Hadamard manifold is complete, simply connected, and nonpositively curved, while G/K is the G-invariant symmetric space for K fixed by a Cartan involution.
 
 *True by definition.* MSC 22E46 (Semisimple Lie groups and their representations), 53C35. arXiv math.GR, math.DG. Level 3: graduate.
 
@@ -884,7 +884,7 @@
 
 ### The Weyl character formula gives the dimension of every irreducible representation as a product
 
-**Remember:** The character is the alternating sum of e<sup>w(λ+ρ)</sup> over the Weyl group, divided by the same sum for λ = 0.
+**Remember:** The Weyl character formula expresses the character of irreducible representation V(λ) as ∑ sgn(w)e<sup>w(λ+ρ)</sup> divided by ∑ sgn(w)e<sup>wρ</sup>, with ρ half the sum of positive roots.
 
 *Makes the theorem clean to state or prove.* MSC 22E46 (Semisimple Lie groups and their representations), 17B10. arXiv math.RT. Level 3: graduate.
 
@@ -903,7 +903,7 @@
 
 ### A commutative Hecke algebra gives an irreducible spherical representation one line of fixed vectors
 
-**Remember:** Commuting operators on a space with no invariant subspace act on a line.
+**Remember:** A spherical representation of GLₙ(F) has every vector fixed by some open subgroup and contains a nonzero vector fixed by GLₙ(O).
 
 *True by definition.* MSC 22E50 (Representations of Lie and linear algebraic groups over local fields), 11F70, 43A90. arXiv math.RT, math.NT. Level 3: graduate.
 
@@ -922,7 +922,7 @@
 
 ### The Iwasawa decomposition leaves one line of spherical vectors in an unramified principal series
 
-**Remember:** A function fixed by K is known everywhere once you know it at the identity.
+**Remember:** A spherical vector for a group G with compact subgroup K, such as GLₙ(O) inside GLₙ(F), is a vector v satisfying kv = v for every k in K.
 
 *True by definition. Confidence: medium.* MSC 22E50 (Representations of Lie and linear algebraic groups over local fields), 11F70. arXiv math.RT, math.NT. Level 3: graduate.
 
@@ -941,7 +941,7 @@
 
 ### The spherical Hecke algebra labels each unramified representation by a list of scalars
 
-**Remember:** Average over K on both sides, and the operators land on the fixed vectors.
+**Remember:** The spherical Hecke algebra H(G, K) for G = GLₙ(F) and K = GLₙ(O) is the convolution algebra of compactly supported, bi-K-invariant functions on G.
 
 *True by definition. Confidence: medium.* MSC 22E50 (Representations of Lie and linear algebraic groups over local fields), 11F70, 20G05. arXiv math.RT, math.NT. Level 3: graduate.
 
@@ -960,7 +960,7 @@
 
 ### Brackets give coadjoint symplectic forms
 
-**Remember:** Pair the point of the orbit with the bracket of two directions.
+**Remember:** On a coadjoint orbit in the dual Lie algebra, the Kirillov–Kostant–Souriau form pairs generated tangent vectors X♯ and Y♯ at ξ via ω\_ξ(X♯, Y♯) = ξ(\[X, Y\]).
 
 *Makes the theorem clean to state or prove.* MSC 22E60 (Lie algebras of Lie groups). arXiv math.RT. Level 3: graduate.
 
@@ -976,7 +976,7 @@
 
 ### Defining the bracket by differentiating conjugation makes ad the derivative of Ad
 
-**Remember:** Differentiate conjugation once in h and once in g.
+**Remember:** The adjoint map Ad(g) differentiates conjugation h ↦ ghg⁻¹ at the identity, and the Lie bracket \[X, Y\] differentiates Ad(exp(tX))Y at t = 0.
 
 *True by definition. Confidence: medium.* MSC 22E60 (Lie algebras of Lie groups), 22E15. arXiv math.DG, math.RT. Level 3: graduate.
 
@@ -992,7 +992,7 @@
 
 ### Left-invariant fields preserve brackets under differentiation
 
-**Remember:** Differentiate along the group, and commutators pass through the map.
+**Remember:** Extending tangent vectors at the identity by left translation yields left-invariant vector fields, and their operator commutator XY − YX is the Lie bracket \[X, Y\].
 
 *True by definition.* MSC 22E60 (Lie algebras of Lie groups). arXiv math.GR. Level 3: graduate.
 
@@ -1008,7 +1008,7 @@
 
 ### Left-invariant vector fields make the Jacobi identity free for Lie groups
 
-**Remember:** Commutators of operators satisfy the Jacobi identity.
+**Remember:** The Lie algebra of a Lie group G consists of its left-invariant vector fields as differential operators on smooth functions, with bracket \[X, Y\] = XY − YX.
 
 *True by definition.* MSC 22E60 (Lie algebras of Lie groups), 17B66. arXiv math.DG, math.RT. Level 3: graduate.
 
@@ -1024,7 +1024,7 @@
 
 ### Compact generation connects coset graphs
 
-**Remember:** A finite list of moves connects the graph only if it generates.
+**Remember:** A compactly generated group has a compact generating set, and its Cayley–Abels graph is connected of finite valency with transitive G-action and compact open vertex stabilizers.
 
 *Rules out counterexamples.* MSC 22D05 (General properties and structure of locally compact groups). arXiv math.GR. Level 4: research.
 
@@ -1040,7 +1040,7 @@
 
 ### Lie quotients detect dense powers
 
-**Remember:** Test density in each quotient, where open sets can see it.
+**Remember:** A Lie quotient of a connected locally compact Hausdorff group G is any Lie group G/K formed modulo a compact normal subgroup K.
 
 *True by definition.* MSC 22D05 (General properties and structure of locally compact groups). arXiv math.GR. Level 4: research.
 
@@ -1058,7 +1058,7 @@
 
 ### Tidy subgroups make the modular function a ratio of scales
 
-**Remember:** Measure one tidy subgroup and both indices are scales.
+**Remember:** In a totally disconnected locally compact group, the scale s(x) minimizes \[xUx⁻¹ : xUx⁻¹ ∩ U\] over compact open subgroups U, and a U attaining this minimum is tidy for x.
 
 *True by definition. Confidence: medium.* MSC 22D05 (General properties and structure of locally compact groups), 22D45. arXiv math.GR. Level 4: research.
 
@@ -1077,7 +1077,7 @@
 
 ### Translation-like actions make a Burnside-type theorem true for locally compact groups
 
-**Remember:** Ask for bounded integer steps, not an element of infinite order.
+**Remember:** A translation-like ℤ-action on G is free, right-translating finite-partition pieces; Borel and clopen versions take Borel or clopen pieces and a Borel set meeting each orbit once.
 
 *Makes the theorem clean to state or prove.* MSC 22D05 (General properties and structure of locally compact groups), 20F65. arXiv math.GR. Level 4: research.
 
@@ -1095,7 +1095,7 @@
 
 ### Compact normal quotients preserve scale
 
-**Remember:** The same coset action gives the same scale.
+**Remember:** The scale s(g) in a totally disconnected locally compact group is the U-independent limit of the nth roots of the number of right cosets Ugⁿu for u in a compact open subgroup U.
 
 *True by definition.* MSC 22D45 (Automorphism groups of locally compact groups). arXiv math.GR. Level 4: research.
 
@@ -1111,7 +1111,7 @@
 
 ### Growth makes scale exponentiate
 
-**Remember:** Passing to a power takes a subsequence of the same growth rate.
+**Remember:** For a compact open subgroup U of a totally disconnected locally compact Hausdorff group, the scale s(g) is the limit of the nth roots of the number of right cosets Ugⁿu for u ∈ U.
 
 *True by definition.* MSC 22D45 (Automorphism groups of locally compact groups). arXiv math.GR. Level 4: research.
 
@@ -1127,7 +1127,7 @@
 
 ### Counting separating edges makes groups acting properly on trees a-T-menable
 
-**Remember:** Tree distance is a squared Hilbert distance, so it is a negative definite length.
+**Remember:** A countable group has the Haagerup property if a conditionally negative definite ψ(h⁻¹g) = ‖ξ<sub>g</sub> − ξ<sub>h</sub>‖² ≥ 0 in a real Hilbert space has ψ(e) = 0 and finite {g : ψ(g) ≤ R}.
 
 *True by definition.* MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations), 20E08, 43A35. arXiv math.GR, math.OA. Level 4: research.
 
@@ -1146,7 +1146,7 @@
 
 ### Defining a-T-menability by a proper affine action makes the orbit map a coarse embedding
 
-**Remember:** The orbit of zero under a proper affine action is already the embedding.
+**Remember:** A countable group is a-T-menable via a proper affine isometric Hilbert action, and coarse embeddings satisfy ρ\_−(d(x,y)) ≤ ‖f(x)−f(y)‖ ≤ ρ\_+(d(x,y)) with nondecreasing ρ\_± and ρ\_−(t) → ∞.
 
 *True by definition.* MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations), 46B85, 20F65. arXiv math.GR, math.OA. Level 4: research.
 
@@ -1164,7 +1164,7 @@
 
 ### Fixed points on Hilbert space give Kazhdan groups fixed points on trees
 
-**Remember:** A tree sits inside a Hilbert space with distance as squared norm.
+**Remember:** Property FH means every affine isometric action on a real Hilbert space has a fixed point, while Serre's property FA means every edge-inversion-free action on a tree fixes a vertex.
 
 *True by definition.* MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations), 20E08. arXiv math.GR. Level 4: research.
 
@@ -1182,7 +1182,7 @@
 
 ### Property (τ) asks for a spectral gap only where expanders need one
 
-**Remember:** Isolate the trivial representation only among the finite quotients you care about.
+**Remember:** Property (τ) for finite-index normal subgroups N<sub>i</sub> gives ε &gt; 0 so every unit vector moves ≥ ε under some s ∈ S in any unitary G/N<sub>i</sub>-representation with no nonzero invariant vector.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations), 05C48, 11F72. arXiv math.GR, math.NT. Level 4: research.
 
@@ -1200,7 +1200,7 @@
 
 ### The C<sub>0</sub>-representation definition of the Haagerup property makes amenable groups a-T-menable
 
-**Remember:** The regular representation already has both properties when the group is amenable.
+**Remember:** A second countable locally compact group has the Haagerup property if a strongly continuous unitary representation weakly contains the trivial one and matrix coefficients vanish at ∞.
 
 *True by definition.* MSC 22D55 (Kazhdan's property (T), the Haagerup property, and generalizations), 43A07. arXiv math.GR, math.RT. Level 4: research.
 
@@ -1218,7 +1218,7 @@
 
 ### Synthetic Maurer–Cartan forms make flatness the identity x⁻¹y·y⁻¹z = x⁻¹z
 
-**Remember:** Group differences cancel at the middle point.
+**Remember:** In synthetic differential geometry, the left Maurer–Cartan form θ of a Lie group assigns θ(x, y) = x⁻¹y to every pair of first-order-close neighbours x, y.
 
 *True by definition. Confidence: medium.* MSC 22E15 (General properties and structure of real Lie groups), 58A03. arXiv math.DG. Level 4: research.
 
@@ -1234,7 +1234,7 @@
 
 ### Differences lower group polynomial degree
 
-**Remember:** A difference uses up one allowed step.
+**Remember:** A function f from a group to an abelian group has Leibman degree ≤ d if every composition of d + 1 differences Δₕf(x) = f(xh) − f(x) vanishes identically.
 
 *True by definition.* MSC 22E25 (Nilpotent and solvable Lie groups). arXiv math.GR. Level 4: research.
 
@@ -1252,7 +1252,7 @@
 
 ### Derivatives bound product degrees
 
-**Remember:** Too many derivatives must exhaust the degree of one factor.
+**Remember:** A smooth real function f on a connected Lie group has Leibman degree ≤ d when every composition of d + 1 differences Δₕf(x) = f(xh) − f(x) sends f to zero.
 
 *True by definition.* MSC 22E30 (Analysis on real and complex Lie groups). arXiv math.GR. Level 4: research.
 
@@ -1270,7 +1270,7 @@
 
 ### The commensurator lets Margulis state arithmeticity as a density condition
 
-**Remember:** Arithmetic lattices have many hidden symmetries up to finite index, and only they do.
+**Remember:** The commensurator Comm<sub>G</sub>(Γ) consists of all g ∈ G for which gΓg⁻¹ ∩ Γ has finite index in both Γ and gΓg⁻¹.
 
 *Makes the theorem clean to state or prove.* MSC 22E40 (Discrete subgroups of Lie groups), 20G30, 20F65. arXiv math.GR. Level 4: research.
 
@@ -1288,7 +1288,7 @@
 
 ### The compact dual has the same invariant forms, so its cohomology sits inside every compact quotient, as the trivial representation in Matsushima's formula
 
-**Remember:** Invariant forms on the symmetric space are the cohomology of its compact dual.
+**Remember:** For X = G/K with 𝔤 = 𝔨 ⊕ 𝔭, the compact dual X<sub>u</sub> = G<sub>u</sub>/K uses 𝔨 ⊕ i𝔭, while Matsushima's formula expands H<sup>i</sup>(Γ\\X; ℂ) as ⊕\_π m(π) H<sup>i</sup>(𝔤, K; π) with m(π) the L²(Γ\\G) multiplicity.
 
 *True by definition. Confidence: medium.* MSC 22E40 (Discrete subgroups of Lie groups), 11F75, 22E46. arXiv math.RT, math.DG. Level 4: research.
 
@@ -1308,7 +1308,7 @@
 
 ### Locally smooth cochains let Lie group cohomology see all central extensions
 
-**Remember:** Use cochains that are smooth only on the pieces of a cover.
+**Remember:** Smooth Lie group cohomology Hⁿ(G, A) for an abelian Lie group A with trivial G-action uses cochains that are locally smooth on open covers of the powers Gᵖ.
 
 *Makes the theorem clean to state or prove.* MSC 22E41 (Continuous cohomology of Lie groups), 20J06. arXiv math.GR, math.AT. Level 4: research.
 
@@ -1327,7 +1327,7 @@
 
 ### L-packets pair the two discrete series of SL₂(ℝ) of each weight
 
-**Remember:** Put together the representations that one parameter cannot tell apart.
+**Remember:** An L-packet is the set of irreducible representations of a reductive group over a local field that share the same Langlands parameter.
 
 *Makes the theorem clean to state or prove.* MSC 22E45 (Representations of Lie and linear algebraic groups over real fields: analytic methods), 22E50, 11F70. arXiv math.RT, math.NT. Level 4: research.
 
@@ -1346,7 +1346,7 @@
 
 ### Vogan packets of unitary groups use all 2<sup>n</sup> characters of the component group
 
-**Remember:** Collect the packets of all the related forms, and every label gets used once.
+**Remember:** A Vogan packet of a parameter unites its L-packets across pure inner forms, with members labelled by irreducible representations of the dual centralizer's component group.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 22E45 (Representations of Lie and linear algebraic groups over real fields: analytic methods), 22E50, 11F70. arXiv math.RT, math.NT. Level 4: research.
 
@@ -1365,7 +1365,7 @@
 
 ### A distribution defines characters when operators have no trace
 
-**Remember:** Average the operators before taking their trace.
+**Remember:** The distribution character of an irreducible unitary representation π of a connected real semisimple Lie group with finite centre sends smooth compactly supported f to tr(∫ f(g)π(g) dg).
 
 *Makes the theorem clean to state or prove.* MSC 22E46 (Semisimple Lie groups and their representations), 22E30. arXiv math.RT. Level 4: research.
 
@@ -1384,7 +1384,7 @@
 
 ### A prescribed character on unipotent matrices leaves at most one Whittaker functional
 
-**Remember:** It reads off the first Fourier coefficient, and there is only one way to do it.
+**Remember:** A Whittaker functional L on a GL<sub>n</sub>(F)-representation satisfies L(π(u)v) = χ(u)L(v) for upper unipotent u, with χ(u) = ψ(u<sub>12</sub> + ⋯ + u<sub>n−1,n</sub>) and ψ nontrivial additive.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 22E50 (Representations of Lie and linear algebraic groups over local fields), 11F70. arXiv math.RT, math.NT. Level 4: research.
 
@@ -1403,7 +1403,7 @@
 
 ### Centralizers in the dual group name the second group of the fundamental lemma
 
-**Remember:** Choose a diagonal matrix in the dual group, and keep what commutes with it.
+**Remember:** An endoscopic group H of G is a quasi-split group whose dual group is the identity component of the centralizer of a semisimple element s in the dual group Ĝ, matching field symmetries.
 
 *Makes the theorem clean to state or prove.* MSC 22E50 (Representations of Lie and linear algebraic groups over local fields), 11F72, 11F70. arXiv math.RT, math.NT. Level 4: research.
 
@@ -1421,7 +1421,7 @@
 
 ### Normalized induction preserves smooth duals
 
-**Remember:** Two half factors supply the one volume factor needed for pairing.
+**Remember:** Normalized induction of a diagonal character χ to SL₂(F) is the right-translation space of locally constant f: SL₂(F) → ℂ with f(bg) = \|a\|χ(diag(a, a⁻¹))f(g) for upper triangular b.
 
 *Makes the theorem clean to state or prove.* MSC 22E50 (Representations of Lie and linear algebraic groups over local fields). arXiv math.RT. Level 4: research.
 
@@ -1439,7 +1439,7 @@
 
 ### On the classifying stack of a locally profinite group, suave means admissible and prim means compact
 
-**Remember:** A smooth representation of G is a sheaf on the classifying stack ∗/G: it is suave when its invariants under every compact open subgroup of finite cohomological dimension are perfect, and prim when it is a compact object.
+**Remember:** For locally profinite G, smooth representations have open stabilizers, and V in D(∗/G, Λ) is admissible when V<sup>K</sup> is perfect for all compact open K of finite Λ-cohomological dimension.
 
 *Makes the theorem clean to state or prove.* MSC 22E50 (Representations of Lie and linear algebraic groups over local fields), 14F08, 20J06. arXiv math.RT, math.AG. Level 4: research.
 
@@ -1457,7 +1457,7 @@
 
 ### Order selects Langlands quotients
 
-**Remember:** Order the exponents before taking the quotient.
+**Remember:** A standard module for p-adic GLₙ parabolically induces irreducible tempered block representations σ₁, …, σᵣ twisted by \|det\| to decreasing real exponents s₁ &gt; ⋯ &gt; sᵣ.
 
 *Rules out counterexamples.* MSC 22E50 (Representations of Lie and linear algebraic groups over local fields), 11F70. arXiv math.RT, math.NT. Level 4: research.
 
@@ -1473,7 +1473,7 @@
 
 ### The Iwahori subgroup has two orbits on the p-adic projective line, so it sees the Steinberg representation
 
-**Remember:** Iwahori: the matrices in GLₙ(ℤₚ) that are upper triangular modulo p; parahoric: block upper triangular modulo p.
+**Remember:** In GLₙ(ℚₚ), the standard Iwahori subgroup is GLₙ(ℤₚ) matrices upper triangular mod p; parahorics are conjugates of block upper triangular preimages.
 
 *True by definition. Confidence: medium.* MSC 22E50 (Representations of Lie and linear algebraic groups over local fields), 20G25, 20C08. arXiv math.RT, math.NT. Level 4: research.
 
@@ -1492,7 +1492,7 @@
 
 ### A Tannakian dual group is functorial in automorphisms of G
 
-**Remember:** Define the dual group by its representations, and symmetries of G act on it.
+**Remember:** The dual group is the tensor automorphisms of cohomology on the Satake category of G(𝒪)-equivariant perverse sheaves on the affine Grassmannian.
 
 *True by definition. Confidence: medium.* MSC 22E57 (Geometric Langlands program: representation-theoretic aspects), 20G05, 18M05. arXiv math.RT, math.AG. Level 4: research.
 
@@ -1510,7 +1510,7 @@
 
 ### For a torus, geometric Satake holds because the affine Grassmannian is discrete
 
-**Remember:** A torus loop is a cocharacter times a disc loop.
+**Remember:** The affine Grassmannian of G is G(ℂ((t)))/G(ℂ\[\[t\]\]), Laurent by power-series loops, and a torus cocharacter β is a multiplicative-group map giving tᵝ.
 
 *True by definition.* MSC 22E57 (Geometric Langlands program: representation-theoretic aspects), 14D24. arXiv math.RT, math.AG. Level 4: research.
 
@@ -1528,7 +1528,7 @@
 
 ### Fusion over two moving points makes spherical convolution commutative
 
-**Remember:** Swap the two points, and the product swaps its factors.
+**Remember:** The fusion product of two perverse sheaves on Gr extends their external product on the Beilinson–Drinfeld Grassmannian from x ≠ y and restricts to x = y.
 
 *True by definition.* MSC 22E57 (Geometric Langlands program: representation-theoretic aspects), 14D24, 14M15. arXiv math.RT, math.AG. Level 4: research.
 
@@ -1546,7 +1546,7 @@
 
 ### Geometric Satake turns the cohomology of spaces of lattices into representations of the dual group
 
-**Remember:** Stack two modifications, and tensor two representations.
+**Remember:** Geometric Satake equates G(𝒪)-equivariant perverse sheaves on Gr under convolution with finite-dimensional representations of the Langlands dual group via cohomology.
 
 *Makes the theorem clean to state or prove.* MSC 22E57 (Geometric Langlands program: representation-theoretic aspects), 14M15, 14D24. arXiv math.RT, math.AG. Level 4: research.
 
@@ -1566,7 +1566,7 @@
 
 ### Lattices make the minuscule Schubert variety of GLₙ an ordinary Grassmannian
 
-**Remember:** Lattices between O and tO are subspaces of ℂⁿ.
+**Remember:** A GLₙ lattice is a free rank-n ℂ\[\[t\]\]-submodule Λ of ℂ((t))ⁿ, and the orbit of ωₖ with k ones is lattices tℂ\[\[t\]\]ⁿ ⊂ Λ ⊂ ℂ\[\[t\]\]ⁿ with dim ℂ\[\[t\]\]ⁿ/Λ = k.
 
 *True by definition.* MSC 22E57 (Geometric Langlands program: representation-theoretic aspects), 14M15. arXiv math.RT, math.AG. Level 4: research.
 

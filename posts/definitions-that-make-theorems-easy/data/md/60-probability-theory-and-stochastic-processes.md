@@ -1,6 +1,6 @@
 ### Bayesian odds update by multiplication
 
-**Remember:** Odds are a ratio, so the shared evidence probability cancels.
+**Remember:** The odds of H are P(H)/P(not H), and the posterior odds given E are the conditional ratio P(H \| E)/P(not H \| E).
 
 *True by definition.* MSC 60A05 (Axioms; other general questions in probability). arXiv math.PR. Level 1: early undergraduate.
 
@@ -16,7 +16,7 @@
 
 ### Countable additivity makes probability continuous on nested events
 
-**Remember:** Split into new pieces; the whole is the limit of partial sums.
+**Remember:** A probability measure assigns nonnegative numbers to events, gives the whole space 1, and sums probabilities over countably many disjoint events.
 
 *True by definition.* MSC 60A05 (Axioms; other general questions in probability). arXiv math.PR. Level 1: early undergraduate.
 
@@ -32,7 +32,7 @@
 
 ### Indicators count how many events occur on average
 
-**Remember:** Count with zeros and ones, then average each one separately.
+**Remember:** An event indicator equals 1 if the event occurs and 0 otherwise, so its average is the event’s probability and indicator sums count occurrences.
 
 *True by definition. Confidence: medium.* MSC 60A05 (Axioms; other general questions in probability). arXiv math.PR. Level 1: early undergraduate.
 
@@ -48,7 +48,7 @@
 
 ### Mean squared deviation makes variance nonnegative and unchanged by shifts
 
-**Remember:** Squares cannot be negative, and shifting X also shifts its mean.
+**Remember:** The variance of X with finite second moment and mean μ is the expected squared deviation E\[(X − μ)²\].
 
 *True by definition. Confidence: medium.* MSC 60A05 (Axioms; other general questions in probability), 62A01. arXiv math.PR, math.ST. Level 1: early undergraduate.
 
@@ -64,7 +64,7 @@
 
 ### Mutual independence asks every subfamily to multiply, excluding pairwise-only examples
 
-**Remember:** Pairs are not enough; every finite subfamily must multiply.
+**Remember:** Random variables are mutually independent when for every finite set of distinct indices and measurable sets, the joint probability equals the product of individual probabilities.
 
 *Rules out counterexamples.* MSC 60A05 (Axioms; other general questions in probability), 60A10. arXiv math.PR. Level 1: early undergraduate.
 
@@ -82,7 +82,7 @@
 
 ### Restricted probabilities become a probability measure after normalization
 
-**Remember:** Keep only the outcomes in B, then scale their total to one.
+**Remember:** Conditioning on an event B with P(B) &gt; 0 restricts each event A to B and divides by P(B), defining P(A \| B) = P(A ∩ B)/P(B).
 
 *True by definition.* MSC 60A05 (Axioms; other general questions in probability). arXiv math.PR. Level 1: early undergraduate.
 
@@ -98,7 +98,7 @@
 
 ### The probability product rule makes independence symmetric even for null events
 
-**Remember:** The intersection and the product do not depend on event order.
+**Remember:** Events A and B are independent when P(A ∩ B) = P(A)P(B), which needs no division and equals P(A \| B) = P(A) whenever P(B) &gt; 0.
 
 *True by definition.* MSC 60A05 (Axioms; other general questions in probability). arXiv math.PR. Level 1: early undergraduate.
 
@@ -114,7 +114,7 @@
 
 ### The product rule defines independence even for events of probability zero
 
-**Remember:** Multiply, do not condition, and events of probability zero cause no trouble.
+**Remember:** Events A and B are independent when Pr(A ∩ B) = Pr(A) Pr(B), avoiding division by Pr(B) unlike the conditional form Pr(A \| B) = Pr(A).
 
 *Makes the theorem clean to state or prove.* MSC 60A05 (Axioms; other general questions in probability). arXiv math.PR. Level 1: early undergraduate.
 
@@ -134,7 +134,7 @@
 
 ### A squared deviation detects constancy with probability one
 
-**Remember:** Zero variance ignores changes on events of probability zero.
+**Remember:** Variance is the mean squared distance of X from its mean, and X is constant almost surely when it equals a single constant with probability one.
 
 *Rules out counterexamples.* MSC 60A10 (Probabilistic measure theory). arXiv math.PR. Level 1: early undergraduate.
 
@@ -150,7 +150,7 @@
 
 ### Averages on partition cells let known factors come out
 
-**Remember:** A factor known on a cell is constant throughout that cell.
+**Remember:** Given a finite partition into positive-probability cells, the conditional expectation of X averages X on each cell with probabilities rescaled to one.
 
 *True by definition.* MSC 60A10 (Probabilistic measure theory). arXiv math.PR. Level 1: early undergraduate.
 
@@ -166,7 +166,7 @@
 
 ### Centered products make uncorrelated variances add
 
-**Remember:** Zero covariance leaves only the individual variances.
+**Remember:** The covariance of X and Y is E\[(X − E\[X\])(Y − E\[Y\])\], and X and Y are uncorrelated when their covariance is zero.
 
 *True by definition.* MSC 60A10 (Probabilistic measure theory). arXiv math.PR. Level 1: early undergraduate.
 
@@ -182,7 +182,7 @@
 
 ### Centering at the mean splits squared prediction error
 
-**Remember:** Center at the mean and the mixed term disappears.
+**Remember:** The centered variable X − E\[X\] measures the deviation of X from its mean and always has mean zero.
 
 *True by definition. Confidence: medium.* MSC 60A10 (Probabilistic measure theory). arXiv math.PR. Level 1: early undergraduate.
 
@@ -198,7 +198,7 @@
 
 ### Separate tail averages show that Cauchy variables have no mean
 
-**Remember:** Average both tails before subtracting them.
+**Remember:** A random variable X has an expectation only if max(X, 0) and max(−X, 0) both have finite averages, with the expectation equal to the first minus the second.
 
 *Rules out counterexamples.* MSC 60A10 (Probabilistic measure theory), 60E05. arXiv math.PR. Level 1: early undergraduate.
 
@@ -214,7 +214,7 @@
 
 ### Convergence in distribution ignores the jumps of the limit
 
-**Remember:** Check the distribution function only where the limit has no jump.
+**Remember:** Real random variables Xₙ converge in distribution to X when their distribution functions satisfy Fₙ(x) → F(x) at every point x where F has no jump.
 
 *Rules out counterexamples.* MSC 60B10 (Convergence of probability measures), 60E05. arXiv math.PR. Level 1: early undergraduate.
 
@@ -230,7 +230,7 @@
 
 ### Top-k truncation is as far in total variation as its discarded mass
 
-**Remember:** Keep the largest weights, rescale them, and test the discarded set.
+**Remember:** Top-k truncation keeps P’s k largest probabilities rescaled to sum to 1, and total variation distance is the largest probability difference on any single event.
 
 *True by definition.* MSC 60B10 (Convergence of probability measures), 68T07. arXiv cs.LG, math.PR. Level 1: early undergraduate.
 
@@ -248,7 +248,7 @@
 
 ### All medians minimize absolute error
 
-**Remember:** Keep both halves balanced, even when that leaves a whole interval.
+**Remember:** A median of X is any number m satisfying P(X ≤ m) ≥ ½ and P(X ≥ m) ≥ ½, placing at least half the probability on each side.
 
 *Makes the theorem clean to state or prove.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate.
 
@@ -264,7 +264,7 @@
 
 ### Counting Bernoulli successes gives the binomial law and moments
 
-**Remember:** A binomial count is a sum of independent zero-one trials.
+**Remember:** A binomial variable counts successes in n independent trials with equal success probability p, summing n independent indicators.
 
 *True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate.
 
@@ -280,7 +280,7 @@
 
 ### Counting endpoints gives right continuity
 
-**Remember:** Count the point itself to get the limit from the right.
+**Remember:** The cumulative distribution function at x is the probability of a value at or below x, counting the endpoint x itself.
 
 *Rules out counterexamples.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate.
 
@@ -296,7 +296,7 @@
 
 ### Counting trials to the last success adds geometric waits
 
-**Remember:** Break the wait at each success.
+**Remember:** For independent trials with success probability 0 &lt; p ≤ 1, a negative binomial wait counts trials through success r, splitting into r geometric waits.
 
 *True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate.
 
@@ -312,7 +312,7 @@
 
 ### Distribution function jumps give exact point probabilities
 
-**Remember:** Subtract the probability strictly below x from the probability at or below x.
+**Remember:** The distribution function F(x) = P(X ≤ x) has jump at x equal to F(x) minus the left-hand limit of F(y) as y approaches x from below.
 
 *True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate.
 
@@ -328,7 +328,7 @@
 
 ### Exponential minimum rates add
 
-**Remember:** The minimum exceeds a threshold exactly when every wait exceeds it.
+**Remember:** An exponential wait of rate λ &gt; 0 is a waiting time X satisfying P(X &gt; t) = exp(−λt) for every t ≥ 0.
 
 *True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate.
 
@@ -344,7 +344,7 @@
 
 ### Exponential tail probabilities cancel away elapsed time
 
-**Remember:** Divide two exponential tails and the elapsed time cancels.
+**Remember:** An exponential wait of rate λ &gt; 0 is a waiting time X whose chance of lasting past each t ≥ 0 is P(X &gt; t) = exp(−λt).
 
 *True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate.
 
@@ -360,7 +360,7 @@
 
 ### Factorial moments count distinct successes
 
-**Remember:** Factorial moments average the number of ordered lists of distinct successes.
+**Remember:** For a nonnegative integer X, the kth factorial moment is E\[X(X − 1)⋯(X − k + 1)\], averaging ordered k-lists of distinct items.
 
 *True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate.
 
@@ -378,7 +378,7 @@
 
 ### Geometric waits forget past failures
 
-**Remember:** Every trial starts afresh, so past failures change nothing.
+**Remember:** A geometric wait is the number of independent trials, each with success probability p &gt; 0, up to and including the first success.
 
 *True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate.
 
@@ -394,7 +394,7 @@
 
 ### Independent binomial counts add
 
-**Remember:** Join the two trial lists, and the success counts add.
+**Remember:** A binomial count is the number of successes in a fixed number of independent trials, each with the same success probability p.
 
 *True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate.
 
@@ -410,7 +410,7 @@
 
 ### Joint normality makes uncorrelated normal variables independent
 
-**Remember:** Every mixture aX + bY is normal, not just each variable.
+**Remember:** Real variables X and Y are jointly normal if every linear combination aX + bY is normal, counting constants as normal of variance zero.
 
 *Rules out counterexamples.* MSC 60E05 (Probability distributions: general theory), 62H05. arXiv math.PR. Level 1: early undergraduate.
 
@@ -426,7 +426,7 @@
 
 ### Standardization makes correlation unitless
 
-**Remember:** Remove the offset and the units before multiplying.
+**Remember:** For variables with finite positive variances, correlation averages the product of values standardized by subtracting the mean and dividing by the standard deviation.
 
 *True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate.
 
@@ -442,7 +442,7 @@
 
 ### Subset overlap reveals hypergeometric symmetry
 
-**Remember:** The overlap does not care which subset you draw first.
+**Remember:** A hypergeometric count is the number of elements shared by two independent uniform subsets of sizes K and n in a population of size N.
 
 *True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 1: early undergraduate.
 
@@ -458,7 +458,7 @@
 
 ### The generalized inverse makes inverse-transform sampling work for every distribution
 
-**Remember:** Q(p) is the first x where F reaches p.
+**Remember:** The quantile function of a distribution function F is Q(p) = inf{x : F(x) ≥ p} for p ∈ (0, 1), the smallest x where F reaches p.
 
 *True by definition.* MSC 60E05 (Probability distributions: general theory), 65C10. arXiv math.PR, stat.CO. Level 1: early undergraduate.
 
@@ -474,7 +474,7 @@
 
 ### Generating function coefficients give every count probability
 
-**Remember:** The coefficient at degree k is the chance of count k.
+**Remember:** The probability generating function of a nonnegative integer X is G(s) = ∑ₖ P(X = k)sᵏ for −1 &lt; s &lt; 1, with kth coefficient P(X = k).
 
 *True by definition.* MSC 60E10 (Characteristic functions; other transforms), 60E05. arXiv math.PR. Level 1: early undergraduate.
 
@@ -490,7 +490,7 @@
 
 ### Squared deviations turn Markov’s inequality into Chebyshev’s inequality
 
-**Remember:** Square the deviation before you apply Markov’s inequality.
+**Remember:** The variance of X is E\[(X − μ)²\], the mean squared deviation of X from its mean μ.
 
 *True by definition.* MSC 60E15 (Inequalities; stochastic orderings). arXiv math.PR. Level 1: early undergraduate.
 
@@ -506,7 +506,7 @@
 
 ### Aperiodicity rules out the flip-flop chain and gives convergence
 
-**Remember:** Return times with greatest common divisor one prevent a fixed rhythm.
+**Remember:** A chain is aperiodic when every state i has period one, the greatest common divisor of return times n ≥ 1 with Pⁿ(i, i) &gt; 0.
 
 *Rules out counterexamples.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)). arXiv math.PR. Level 1: early undergraduate.
 
@@ -522,7 +522,7 @@
 
 ### Detailed balance makes stationarity a one-line check
 
-**Remember:** Balance each pair of states, and the whole chain balances.
+**Remember:** A distribution π satisfies detailed balance for transitions Pᵢⱼ when πᵢPᵢⱼ = πⱼPⱼᵢ for every pair of states i and j.
 
 *True by definition.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)). arXiv math.PR. Level 1: early undergraduate.
 
@@ -540,7 +540,7 @@
 
 ### Transition matrix powers compose Markov chain steps
 
-**Remember:** Matrix multiplication sums over the states where you join two paths.
+**Remember:** For a time-homogeneous finite Markov chain, the n-step transition matrix P⁽ⁿ⁾ has entry (i, j) equal to the n-step chance from i to j.
 
 *True by definition.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)). arXiv math.PR. Level 1: early undergraduate.
 
@@ -558,7 +558,7 @@
 
 ### Countable additivity blocks fair integer lotteries
 
-**Remember:** Countably many equal chances cannot add to one.
+**Remember:** Probability is countably additive when the probability of any countable disjoint union of events equals the sum of their probabilities.
 
 *Rules out counterexamples.* MSC 60A05 (Axioms; other general questions in probability), 01A60. arXiv math.PR, math.HO. Level 2: later undergraduate.
 
@@ -576,7 +576,7 @@
 
 ### Independence of σ-algebras makes functions of independent variables independent
 
-**Remember:** A function of X knows no more than X.
+**Remember:** Sub-σ-algebras 𝒜 and ℬ are independent when P(A ∩ B) = P(A)P(B) for all A ∈ 𝒜, B ∈ ℬ; X and Y are independent when σ(X) and σ(Y) are.
 
 *True by definition.* MSC 60A05 (Axioms; other general questions in probability), 60A10. arXiv math.PR. Level 2: later undergraduate.
 
@@ -594,7 +594,7 @@
 
 ### Expectation as an integral is linear without independence
 
-**Remember:** Integrate everything over one sample space, so dependence never enters.
+**Remember:** The expectation E\[X\] is the Lebesgue integral of X over the sample space with respect to the probability measure.
 
 *True by definition. Confidence: medium.* MSC 60A10 (Probabilistic measure theory). arXiv math.PR. Level 2: later undergraduate.
 
@@ -610,7 +610,7 @@
 
 ### Normalizing density slices gives conditional laws
 
-**Remember:** Divide each slice by its area.
+**Remember:** For joint density f and marginal g(x) = ∫ f(x, y) dy with 0 &lt; g(x) &lt; ∞, the conditional density of Y given X = x is f(x, y)/g(x).
 
 *Makes the theorem clean to state or prove.* MSC 60A10 (Probabilistic measure theory). arXiv math.PR. Level 2: later undergraduate.
 
@@ -626,7 +626,7 @@
 
 ### Product laws make expectations multiply under independence
 
-**Remember:** Independent coordinates can be averaged one at a time.
+**Remember:** Real variables X and Y are independent when their joint law is the product law giving each rectangle A × B probability P(X ∈ A)P(Y ∈ B).
 
 *True by definition.* MSC 60A10 (Probabilistic measure theory). arXiv math.PR. Level 2: later undergraduate.
 
@@ -642,7 +642,7 @@
 
 ### The image measure definition of law gives the expectation formula
 
-**Remember:** The law assigns each set the probability that X lands there.
+**Remember:** The law of a random element X is the image measure giving each measurable set B in its target space probability P(X ∈ B).
 
 *True by definition. Confidence: medium.* MSC 60A10 (Probabilistic measure theory). arXiv math.PR. Level 2: later undergraduate.
 
@@ -658,7 +658,7 @@
 
 ### A covariance matrix is a matrix of inner products
 
-**Remember:** A weighted sum of centered variables has a nonnegative average square.
+**Remember:** The covariance matrix C of real variables X₁, …, Xₙ with means μ₁, …, μₙ has entry (i, j) equal to E\[(Xᵢ − μᵢ)(Xⱼ − μⱼ)\].
 
 *True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 2: later undergraduate.
 
@@ -674,7 +674,7 @@
 
 ### A quadratic exponent keeps affine sums of normals normal
 
-**Remember:** Normal transforms are exponentials of quadratics, and products keep that form.
+**Remember:** A normal law with mean μ and variance σ² &gt; 0 has moment generating function M(t) = E\[exp(tX)\] = exp(μt + σ²t²/2).
 
 *True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 2: later undergraduate.
 
@@ -690,7 +690,7 @@
 
 ### A shared rate makes independent gamma shapes add
 
-**Remember:** The same base lets you add the powers.
+**Remember:** A gamma law with shape α &gt; 0 and rate β &gt; 0 has moment generating function M(t) = E\[exp(tX)\] = (1 − t/β)⁻ᵅ for t &lt; β.
 
 *True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 2: later undergraduate.
 
@@ -706,7 +706,7 @@
 
 ### Counting ordered pairs makes Poisson variance equal its mean
 
-**Remember:** Average X(X − 1) to count ordered pairs of distinct items.
+**Remember:** A Poisson variable of parameter λ takes k = 0, 1, 2, … with probability exp(−λ)λᵏ/k!, and its second factorial moment is E\[X(X − 1)\].
 
 *True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 2: later undergraduate.
 
@@ -722,7 +722,7 @@
 
 ### Exponentiating a normal gives every real moment of a log-normal
 
-**Remember:** A power of exp(Y) is exp of a multiple of Y.
+**Remember:** A variable X is log-normal when X = exp(Y) for a normal variable Y with mean μ and variance σ² &gt; 0, giving every real power Xⁿ = exp(nY).
 
 *True by definition.* MSC 60E05 (Probability distributions: general theory), 62E15. arXiv math.PR. Level 2: later undergraduate.
 
@@ -738,7 +738,7 @@
 
 ### Exponentiating normals makes independent log-normal products log-normal
 
-**Remember:** Multiplying log-normal variables adds their normal logarithms.
+**Remember:** A variable X is log-normal when X = exp(Y) for a normal variable Y, so products exp(Y₁)exp(Y₂) equal exp(Y₁ + Y₂).
 
 *True by definition.* MSC 60E05 (Probability distributions: general theory), 62E15. arXiv math.PR. Level 2: later undergraduate.
 
@@ -754,7 +754,7 @@
 
 ### Generating functions show that Poisson means add
 
-**Remember:** Adding Poisson counts adds the coefficients in their exponents.
+**Remember:** The Poisson law of parameter λ &gt; 0 has probability generating function G(s) = E\[sᴺ\] = exp(λ(s − 1)) for 0 &lt; s &lt; 1.
 
 *True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 2: later undergraduate.
 
@@ -770,7 +770,7 @@
 
 ### Product-measure convolution gives the law of independent sums
 
-**Remember:** Independence gives the product law, and addition gives the convolution.
+**Remember:** The convolution of laws μ and ν is the image of μ ⊗ ν under addition, giving A the μ ⊗ ν measure of pairs (x, y) with x + y ∈ A.
 
 *True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 2: later undergraduate.
 
@@ -786,7 +786,7 @@
 
 ### Projecting a joint law gives its marginal laws
 
-**Remember:** Forget one coordinate to get the law of the other.
+**Remember:** The first marginal of the joint law of real variables (X, Y) gives each measurable set A the joint probability of the strip A × ℝ.
 
 *True by definition.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 2: later undergraduate.
 
@@ -802,7 +802,7 @@
 
 ### Standardization makes correlation a cosine
 
-**Remember:** Correlation is the cosine between two unit deviations.
+**Remember:** The Pearson correlation of variables with finite positive variances is E\[UV\], where U and V are each variable minus its mean divided by its standard deviation.
 
 *Rules out counterexamples.* MSC 60E05 (Probability distributions: general theory). arXiv math.PR. Level 2: later undergraduate.
 
@@ -818,7 +818,7 @@
 
 ### Characteristic functions exist for every distribution
 
-**Remember:** Because \|exp(itX)\| = 1, the characteristic function never diverges.
+**Remember:** The characteristic function of a real random variable X is φ(t) = E\[exp(itX)\] for real t, which always exists since \|exp(itX)\| = 1.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 60E10 (Characteristic functions; other transforms), 60F05. arXiv math.PR. Level 2: later undergraduate.
 
@@ -834,7 +834,7 @@
 
 ### Characteristic functions turn independent sums into products
 
-**Remember:** Exponentials turn sums into products, and independence lets the expectations multiply.
+**Remember:** The characteristic function of a real variable X is φ(t) = E\[exp(itX)\] for real t, where exp(it(x + y)) = exp(itx)exp(ity).
 
 *True by definition.* MSC 60E10 (Characteristic functions; other transforms). arXiv math.PR. Level 2: later undergraduate.
 
@@ -850,7 +850,7 @@
 
 ### Exponential transforms make independent sums into products
 
-**Remember:** Addition inside the exponential becomes multiplication outside it.
+**Remember:** The moment generating function of X is M(t) = E\[exp(tX)\], turning sums X + Y into products exp(tX)exp(tY).
 
 *True by definition.* MSC 60E10 (Characteristic functions; other transforms), 60E05. arXiv math.PR. Level 2: later undergraduate.
 
@@ -866,7 +866,7 @@
 
 ### Logarithms of generating functions show cumulants add for independent sums
 
-**Remember:** Independence multiplies moment generating functions, and logarithms turn products into sums.
+**Remember:** When M(t) = E\[exp(tX)\] is finite on an open interval around zero, the nth cumulant of X is n! times the tⁿ coefficient of log M(t) at zero.
 
 *True by definition.* MSC 60E10 (Characteristic functions; other transforms), 62E10. arXiv math.PR, math.ST. Level 2: later undergraduate.
 
@@ -882,7 +882,7 @@
 
 ### Probability generating functions compose for independent random sums
 
-**Remember:** Plug the summand’s generating function into the count’s.
+**Remember:** The probability generating function of a nonnegative integer X is G(z) = E\[z<sup>X</sup>\] for 0 ≤ z ≤ 1 with 0⁰ = 1.
 
 *True by definition.* MSC 60E10 (Characteristic functions; other transforms). arXiv math.PR. Level 2: later undergraduate.
 
@@ -900,7 +900,7 @@
 
 ### The exponential series packs moments into one function
 
-**Remember:** Read the expected powers by differentiating at zero.
+**Remember:** The moment generating function of X is M(t) = E\[exp(tX)\], defined for every real t where this expectation is finite.
 
 *True by definition.* MSC 60E10 (Characteristic functions; other transforms), 60E05. arXiv math.PR. Level 2: later undergraduate.
 
@@ -916,7 +916,7 @@
 
 ### A constant limit makes convergence in law convergence in probability
 
-**Remember:** Test against a continuous function that is zero at c.
+**Remember:** Random variables Xₙ converge in law to a constant c when E\[f(Xₙ)\] tends to f(c) for every bounded continuous function f.
 
 *Rules out counterexamples.* MSC 60F05 (Central limit and other weak theorems), 60B10. arXiv math.PR. Level 2: later undergraduate.
 
@@ -932,7 +932,7 @@
 
 ### A transform turns the central limit theorem into a power limit
 
-**Remember:** Convert sums to products before taking the limit.
+**Remember:** The characteristic function of X is φ(t) = E\[exp(itX)\] for every real t, turning sums of independent variables into products.
 
 *True by definition.* MSC 60F05 (Central limit and other weak theorems), 60E10. arXiv math.PR. Level 2: later undergraduate.
 
@@ -950,7 +950,7 @@
 
 ### Tail failures multiply in the second Borel–Cantelli lemma
 
-**Remember:** Finitely many successes means a whole tail of failures.
+**Remember:** The limit inferior of a sequence of events is the outcomes belonging to every event from some index onward.
 
 *Makes the theorem clean to state or prove.* MSC 60F15 (Strong limit theorems). arXiv math.PR. Level 2: later undergraduate.
 
@@ -966,7 +966,7 @@
 
 ### The set limit superior gives the first Borel–Cantelli lemma
 
-**Remember:** Infinitely often means at least once in every tail.
+**Remember:** The limit superior of a sequence of events is the outcomes in infinitely many of them, hitting every tail union.
 
 *Makes the theorem clean to state or prove.* MSC 60F15 (Strong limit theorems). arXiv math.PR. Level 2: later undergraduate.
 
@@ -982,7 +982,7 @@
 
 ### Weighted partial sums give the finite variance strong law
 
-**Remember:** Divide each centered step by its index before adding the steps.
+**Remember:** The weighted partial sum through n is ∑ₖ₌₁ⁿ (Xₖ − μ)/k, dividing each observation minus the mean μ by its index.
 
 *True by definition.* MSC 60F15 (Strong limit theorems), 60G42. arXiv math.PR. Level 2: later undergraduate.
 
@@ -1000,7 +1000,7 @@
 
 ### Tail events are independent of themselves
 
-**Remember:** A tail event ignores every beginning, so it is independent of itself.
+**Remember:** A tail event of X₁, X₂, … is an event in σ(Xₙ, Xₙ₊₁, …) for every n ≥ 1, decided after any finite beginning.
 
 *Makes the theorem clean to state or prove.* MSC 60F20 (Zero-one laws), 60A05. arXiv math.PR. Level 2: later undergraduate.
 
@@ -1032,7 +1032,7 @@
 
 ### A stopping time lets each included step keep its mean
 
-**Remember:** Decide whether to include a step before seeing its value.
+**Remember:** A stopping time is a random time T in {0, 1, 2, …} where the first n steps decide if T ≤ n, so T ≥ k is known before step k.
 
 *Rules out counterexamples.* MSC 60G40 (Stopping times; optimal stopping problems; gambling theory), 60G50. arXiv math.PR. Level 2: later undergraduate.
 
@@ -1048,7 +1048,7 @@
 
 ### Stopping times cannot see the future, so fair games stay fair
 
-**Remember:** A stopping rule a gambler can follow without knowing the future.
+**Remember:** A stopping time τ is a random time whose event {τ ≤ n} is decided by the information 𝓕ₙ at time n for every n.
 
 *Rules out counterexamples.* MSC 60G40 (Stopping times; optimal stopping problems; gambling theory), 60G42. arXiv math.PR. Level 2: later undergraduate.
 
@@ -1064,7 +1064,7 @@
 
 ### A predictable drift makes the Doob decomposition unique
 
-**Remember:** A predictable process is known one step before it happens.
+**Remember:** In discrete time, a process A is predictable when each Aₙ is measurable with respect to 𝓕ₙ₋₁ for every n ≥ 1.
 
 *Makes the theorem clean to state or prove.* MSC 60G42 (Martingales with discrete parameter), 60G07. arXiv math.PR. Level 2: later undergraduate.
 
@@ -1080,7 +1080,7 @@
 
 ### Predictable bets preserve a martingale
 
-**Remember:** A fair bet needs a stake fixed before the outcome.
+**Remember:** A stake for step k is predictable when fixed by the information at time k − 1 before the step’s outcome.
 
 *Rules out counterexamples.* MSC 60G42 (Martingales with discrete parameter). arXiv math.PR. Level 2: later undergraduate.
 
@@ -1096,7 +1096,7 @@
 
 ### Diagonal coordinates make planar return probabilities squares
 
-**Remember:** In diagonal coordinates, one grid step is two independent fair signs.
+**Remember:** In a simple square-grid random walk with four equiprobable independent steps, the diagonal coordinates of (x, y) are x + y and x − y.
 
 *True by definition.* MSC 60G50 (Sums of independent random variables; random walks), 60J10. arXiv math.PR. Level 2: later undergraduate.
 
@@ -1114,7 +1114,7 @@
 
 ### The first crossing splits a bound for the whole walk
 
-**Remember:** Stop at the first partial sum whose absolute value reaches the threshold.
+**Remember:** The first crossing time is the first step where the absolute partial sum reaches t, or infinity if it never does.
 
 *True by definition.* MSC 60G50 (Sums of independent random variables; random walks), 60E15. arXiv math.PR. Level 2: later undergraduate.
 
@@ -1130,7 +1130,7 @@
 
 ### Generating functions split Poisson counts into independent counts
 
-**Remember:** Independent counts have a generating function that splits into factors.
+**Remember:** The joint probability generating function of counts U and V is the average of s<sup>U</sup> t<sup>V</sup>, factoring in s and t exactly when they are independent.
 
 *True by definition.* MSC 60G55 (Point processes (e.g., Poisson, Cox, Hawkes processes)), 60E10. arXiv math.PR. Level 2: later undergraduate.
 
@@ -1146,7 +1146,7 @@
 
 ### Subtracting the mean makes a Poisson count a martingale
 
-**Remember:** Subtract the mean growth, and every future increment averages zero.
+**Remember:** A rate-λ Poisson process N starts at 0 with independent Poisson counts of mean λ times length on disjoint intervals, compensated by Nₜ − λt.
 
 *True by definition.* MSC 60G55 (Point processes (e.g., Poisson, Cox, Hawkes processes)), 60G42. arXiv math.PR. Level 2: later undergraduate.
 
@@ -1162,7 +1162,7 @@
 
 ### Uniform arrival times build Poisson counts on a fixed interval
 
-**Remember:** Draw how many points first, then scatter them uniformly.
+**Remember:** A rate-λ &gt; 0 Poisson process on an interval of length T draws a Poisson count of mean λT, then sorts that many independent uniform points.
 
 *True by definition.* MSC 60G55 (Point processes (e.g., Poisson, Cox, Hawkes processes)). arXiv math.PR. Level 2: later undergraduate.
 
@@ -1178,7 +1178,7 @@
 
 ### Defining Markov chains by conditional independence gives the data processing inequality
 
-**Remember:** Once Y is known, Z tells nothing new about X.
+**Remember:** Random variables form a Markov chain X → Y → Z when X and Z are conditionally independent given Y.
 
 *True by definition.* MSC 60J05 (Discrete-time Markov processes on general state spaces), 94A17. arXiv math.IT, math.PR. Level 2: later undergraduate.
 
@@ -1194,7 +1194,7 @@
 
 ### A return cycle gives the stationary mass as a reciprocal
 
-**Remember:** Each cycle visits home once, so home gets one over cycle length.
+**Remember:** A return cycle runs from a visit to state i to just before the next, and the cycle occupation law divides expected cycle visits by mean cycle length.
 
 *True by definition.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)). arXiv math.PR. Level 2: later undergraduate.
 
@@ -1212,7 +1212,7 @@
 
 ### Counting visits turns recurrence into a divergent sum
 
-**Remember:** Expected visits are the sum of return probabilities.
+**Remember:** The visit count of a state is how many times n ≥ 0 the chain started there occupies it, whose mean sums the time-n probabilities of being there.
 
 *Makes the theorem clean to state or prove.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)). arXiv math.PR. Level 2: later undergraduate.
 
@@ -1230,7 +1230,7 @@
 
 ### Finite step hitting probabilities select the least solution
 
-**Remember:** Hitting chances grow step by step from the target indicator.
+**Remember:** The n-step hitting probability is the chance of reaching a target set by step n counting time 0, updated outside the target by averaging one transition.
 
 *Rules out counterexamples.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)). arXiv math.PR. Level 2: later undergraduate.
 
@@ -1248,7 +1248,7 @@
 
 ### Independent return gaps give the long run visit fraction
 
-**Remember:** Average time between visits, inverted, is the share of visits.
+**Remember:** A return gap is the step count between successive visits to a state after the first visit, giving independent and identically distributed gaps.
 
 *True by definition.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)), 60F15. arXiv math.PR. Level 2: later undergraduate.
 
@@ -1266,7 +1266,7 @@
 
 ### Irreducibility and positive recurrence give exactly one stationary distribution
 
-**Remember:** Positive recurrent means every state returns home in finite mean time.
+**Remember:** An irreducible chain reaches every state from every other in finitely many steps, and a positive recurrent one has finite mean return time Eᵢ\[Tᵢ\] for every state i.
 
 *Rules out counterexamples.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)). arXiv math.PR. Level 2: later undergraduate.
 
@@ -1282,7 +1282,7 @@
 
 ### Shifted averages give every finite chain a stationary law
 
-**Remember:** One transition changes only the two ends of the average.
+**Remember:** A stationary law is a probability vector unchanged by one transition, and the Cesàro average is the arithmetic mean of the laws from time 0 to n − 1.
 
 *True by definition.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)). arXiv math.PR. Level 2: later undergraduate.
 
@@ -1298,7 +1298,7 @@
 
 ### The fundamental matrix counts visits before absorption
 
-**Remember:** Add the probability of being in the state at each step.
+**Remember:** For a finite chain with an inescapable set reachable from every state and Q the transitions outside it, the fundamental matrix is I + Q + Q² + ⋯.
 
 *True by definition.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)). arXiv math.PR. Level 2: later undergraduate.
 
@@ -1314,7 +1314,7 @@
 
 ### Equilibrium weighting makes generators symmetric
 
-**Remember:** Equal flows both ways make the generator symmetric in equilibrium weights.
+**Remember:** In a finite continuous-time chain weighted by a positive equilibrium π, detailed balance means π(x)q(x, y) = π(y)q(y, x) for all states x, y.
 
 *True by definition.* MSC 60J27 (Continuous-time Markov processes on discrete state spaces), 82C31. arXiv math-ph, cond-mat.stat-mech. Level 2: later undergraduate.
 
@@ -1332,7 +1332,7 @@
 
 ### Dividing out mean growth makes population size a martingale
 
-**Remember:** Divide by the mean growth, and the population becomes a fair game.
+**Remember:** With one ancestor and independent identically distributed offspring of finite mean m &gt; 0, the normalized population is generation n’s size divided by mⁿ.
 
 *True by definition.* MSC 60J80 (Branching processes (Galton-Watson, birth-and-death, etc.)), 60G42. arXiv math.PR. Level 2: later undergraduate.
 
@@ -1350,7 +1350,7 @@
 
 ### Removing the one-child case makes the extinction threshold exact
 
-**Remember:** A critical population dies out unless every parent has exactly one child.
+**Remember:** In a Galton–Watson process, individuals independently have children with a common law, excluding the law giving everyone exactly one child.
 
 *Rules out counterexamples.* MSC 60J80 (Branching processes (Galton-Watson, birth-and-death, etc.)). arXiv math.PR. Level 2: later undergraduate.
 
@@ -1366,7 +1366,7 @@
 
 ### The offspring generating function selects the extinction probability
 
-**Remember:** Average s to the child count to step extinction back a generation.
+**Remember:** The offspring generating function f(s) is the mean of s raised to the child count for 0 ≤ s ≤ 1, with s⁰ = 1.
 
 *True by definition.* MSC 60J80 (Branching processes (Galton-Watson, birth-and-death, etc.)), 60E10. arXiv math.PR. Level 2: later undergraduate.
 
@@ -1382,7 +1382,7 @@
 
 ### Condition on a σ-algebra, not on a single event of probability zero
 
-**Remember:** Condition on an observation, never on one null event alone.
+**Remember:** A conditional probability of A given Y is a measurable function q whose integral over every measurable set B against Y’s law is P(A ∩ {Y ∈ B}).
 
 *Rules out counterexamples.* MSC 60A10 (Probabilistic measure theory), 28A50. arXiv math.PR. Level 3: graduate.
 
@@ -1400,7 +1400,7 @@
 
 ### Conditional expectation as an L² projection is the best mean-square predictor
 
-**Remember:** Conditional expectation is the nearest guess among variables known from ℋ.
+**Remember:** For square-integrable X and sub-σ-algebra ℋ, E(X \| ℋ) is X’s orthogonal projection onto square-integrable ℋ-measurable variables, nearest in mean square.
 
 *True by definition.* MSC 60A10 (Probabilistic measure theory), 60G25. arXiv math.PR. Level 3: graduate.
 
@@ -1416,7 +1416,7 @@
 
 ### Conditional expectation as projection makes total variance Pythagoras
 
-**Remember:** Residual and prediction are perpendicular, so their variances add.
+**Remember:** For square-integrable X and sub-σ-algebra G, E\[X \| G\] projects X orthogonally onto square-integrable G-measurable variables, leaving X − E\[X \| G\] perpendicular to them.
 
 *True by definition.* MSC 60A10 (Probabilistic measure theory), 46N30. arXiv math.PR. Level 3: graduate.
 
@@ -1432,7 +1432,7 @@
 
 ### Conditional expectation defined as a Radon–Nikodym derivative
 
-**Remember:** A coarse version of X that keeps every coarse average.
+**Remember:** For integrable X and sub-σ-algebra 𝓗, E(X \| 𝓗) is an integrable 𝓗-measurable variable sharing X’s integral over every event in 𝓗, the density of A ↦ E\[X 1<sub>A</sub>\].
 
 *Makes the theorem clean to state or prove.* MSC 60A10 (Probabilistic measure theory), 28A50. arXiv math.PR. Level 3: graduate.
 
@@ -1450,7 +1450,7 @@
 
 ### Conditional expectations defined by event averages obey the tower property
 
-**Remember:** Same averages on every event means the same conditional expectation.
+**Remember:** For integrable X and sub-σ-algebra G, E\[X \| G\] is the almost surely unique G-measurable integrable variable with the same integral as X on every event in G.
 
 *True by definition.* MSC 60A10 (Probabilistic measure theory). arXiv math.PR. Level 3: graduate.
 
@@ -1468,7 +1468,7 @@
 
 ### Testing laws against bounded continuous functions proves the continuous mapping theorem
 
-**Remember:** A bounded continuous test after g is still a bounded continuous test.
+**Remember:** Random elements Xₙ of a metric space converge in distribution to X when E f(Xₙ) → E f(X) for every bounded continuous real function f.
 
 *True by definition.* MSC 60B10 (Convergence of probability measures), 60B05. arXiv math.PR. Level 3: graduate.
 
@@ -1486,7 +1486,7 @@
 
 ### The Lévy–Prokhorov metric turns weak convergence into convergence in a metric
 
-**Remember:** Close laws differ by moving a little mass or losing a little.
+**Remember:** The Lévy–Prokhorov distance between Borel probability measures μ, ν on a metric space is the infimum of ε &gt; 0 with μ(A) ≤ ν(Aᵋ) + ε and ν(A) ≤ μ(Aᵋ) + ε for all Borel A.
 
 *Makes the theorem clean to state or prove.* MSC 60B10 (Convergence of probability measures), 60B05. arXiv math.PR. Level 3: graduate.
 
@@ -1504,7 +1504,7 @@
 
 ### The supremum over events makes total variation contract under measurable maps
 
-**Remember:** Every event downstream was already an event upstream.
+**Remember:** The total variation distance between probability laws P and Q is the supremum of \|P(A) − Q(A)\| over all measurable events A.
 
 *True by definition.* MSC 60B10 (Convergence of probability measures), 62B10. arXiv math.PR, math.ST. Level 3: graduate.
 
@@ -1520,7 +1520,7 @@
 
 ### Tightness stops probability mass from escaping to infinity
 
-**Remember:** One compact set holds almost all the mass of every measure.
+**Remember:** A family of probability measures is tight when for every ε &gt; 0 one compact set has measure at least 1 − ε under every member.
 
 *Rules out counterexamples.* MSC 60B10 (Convergence of probability measures), 60B05, 28A33. arXiv math.PR. Level 3: graduate.
 
@@ -1538,7 +1538,7 @@
 
 ### Weak-star convergence makes probability measures on compact metric spaces compact
 
-**Remember:** Probability measures are positive functionals inside the compact dual unit ball.
+**Remember:** On a compact metric space, probability measures are positive linear functionals sending 1 to 1, converging weakly when they converge on each continuous f.
 
 *True by definition. Confidence: medium.* MSC 60B10 (Convergence of probability measures), 28A33. arXiv math.PR, math.FA. Level 3: graduate.
 
@@ -1554,7 +1554,7 @@
 
 ### Almost invariant vectors in ℓ² make Kesten's spectral radius criterion short
 
-**Remember:** Return probabilities decay slower than every exponential exactly when ℓ² has almost fixed vectors.
+**Remember:** A countable group G is amenable if any finite F ⊂ G moves some unit vector in ℓ²(G) by less than ε via left translation, and the spectral radius is limsup μ<sup>\*2n</sup>(e)<sup>1/2n</sup>.
 
 *True by definition. Confidence: medium.* MSC 60B15 (Probability measures on groups or semigroups, Fourier transforms, factorization), 43A07, 05C81. arXiv math.PR, math.GR. Level 3: graduate.
 
@@ -1572,7 +1572,7 @@
 
 ### Characteristic functions show that one-dimensional projections determine multivariate laws
 
-**Remember:** Each value of φ is one projection’s characteristic function at one.
+**Remember:** The characteristic function of a random vector X is φ(t) = E\[exp(i t·X)\], using the dot product t·X.
 
 *True by definition. Confidence: medium.* MSC 60E10 (Characteristic functions; other transforms), 60B10. arXiv math.PR. Level 3: graduate.
 
@@ -1588,7 +1588,7 @@
 
 ### Ordered couplings show stochastic dominance survives independent sums
 
-**Remember:** Dominance means sampling both together with X always on top.
+**Remember:** X stochastically dominates Y when a coupling pairs copies X′ and Y′ with their laws so that X′ ≥ Y′ almost surely.
 
 *True by definition.* MSC 60E15 (Inequalities; stochastic orderings). arXiv math.PR. Level 3: graduate.
 
@@ -1608,7 +1608,7 @@
 
 ### Sub-Gaussian variance proxies add for independent sums
 
-**Remember:** Exponential moments below a Gaussian’s multiply, so the proxies add.
+**Remember:** A mean-zero variable X has sub-Gaussian variance proxy s² when E\[exp(tX)\] ≤ exp(s²t²/2) for every real t.
 
 *True by definition.* MSC 60E15 (Inequalities; stochastic orderings). arXiv math.PR. Level 3: graduate.
 
@@ -1626,7 +1626,7 @@
 
 ### Utility tests make first-order dominance imply second-order dominance
 
-**Remember:** First order tests every nondecreasing utility; second order only concave ones.
+**Remember:** For bounded payoffs, X dominates Y in first order if E\[u(X)\] ≥ E\[u(Y)\] for all nondecreasing u, and in second order for nondecreasing concave u.
 
 *True by definition.* MSC 60E15 (Inequalities; stochastic orderings), 91B06. arXiv econ.TH, math.PR. Level 3: graduate.
 
@@ -1642,7 +1642,7 @@
 
 ### Utility tests show why a mean-preserving spread lowers expected utility
 
-**Remember:** Adding fair noise cannot raise expected utility for a risk-averse buyer.
+**Remember:** Second-order dominance asks E\[u(A)\] ≥ E\[u(B)\] for all nondecreasing concave u; B is a mean-preserving spread of A if distributed as A plus noise of conditional mean zero given A.
 
 *True by definition.* MSC 60E15 (Inequalities; stochastic orderings), 91B06. arXiv econ.TH, math.PR. Level 3: graduate.
 
@@ -1660,7 +1660,7 @@
 
 ### Two particles test chaos
 
-**Remember:** Chaos means every fixed group approaches independent draws from the same law.
+**Remember:** Laws of n particles are chaotic with limit μ when, as n grows, any fixed k labeled particles converge jointly in law to k independent draws from μ.
 
 *Makes the theorem clean to state or prove.* MSC 60F05 (Central limit and other weak theorems), 82B21. arXiv math.PR, math-ph. Level 3: graduate.
 
@@ -1678,7 +1678,7 @@
 
 ### Lower semicontinuity makes the large deviations rate function unique
 
-**Remember:** Small neighborhoods recover the value of a lower semicontinuous rate function.
+**Remember:** A rate function I into \[0, ∞\] has closed sublevel sets {I ≤ a}, and a large deviation principle makes exp(−inf I/ε) an open lower and closed upper probability bound as ε → 0.
 
 *Rules out counterexamples. Confidence: medium.* MSC 60F10 (Large deviations). arXiv math.PR. Level 3: graduate.
 
@@ -1694,7 +1694,7 @@
 
 ### The Laplace principle gives contraction by composing test functions
 
-**Remember:** Compose the test function with the map to test the input.
+**Remember:** X\_ε satisfies the Laplace principle with rate I if ε log E\[exp(−h(X\_ε)/ε)\] → −inf(h + I) for all bounded continuous h, and I ≥ 0 is good if {I ≤ c} is compact for finite c.
 
 *True by definition.* MSC 60F10 (Large deviations). arXiv math.PR. Level 3: graduate.
 
@@ -1714,7 +1714,7 @@
 
 ### Uniform integrability is exactly what L¹ convergence needs
 
-**Remember:** Uniformly integrable means no member hides mass far out in the tail.
+**Remember:** A family of random variables is uniformly integrable if the tail expectation sup E(\|X\|·1{\|X\| ≥ K}) tends to 0 as K → ∞.
 
 *Makes the theorem clean to state or prove.* MSC 60F25 (L<sup>p-limit</sup> theorems), 28A20. arXiv math.PR, math.CA. Level 3: graduate.
 
@@ -1732,7 +1732,7 @@
 
 ### Markov kernels give infinite products of dependent steps without topology
 
-**Remember:** Give each step's law given the past, and the whole sequence exists.
+**Remember:** A Markov kernel from E to F assigns a probability measure K(x, ·) on F to each x ∈ E such that x ↦ K(x, A) is measurable for every measurable A ⊆ F.
 
 *Makes the theorem clean to state or prove.* MSC 60G05 (Foundations of stochastic processes), 28A35, 60J05. arXiv math.PR. Level 3: graduate.
 
@@ -1748,7 +1748,7 @@
 
 ### Progressive measurability makes a process stopped at a random time measurable
 
-**Remember:** Jointly measurable in time and chance up to each time t.
+**Remember:** A process X is progressively measurable if (s, ω) ↦ X<sub>s</sub>(ω) is jointly measurable on \[0, t\] × Ω with Borel sets and F<sub>t</sub> for every t.
 
 *True by definition.* MSC 60G07 (General theory of stochastic processes), 60G40. arXiv math.PR. Level 3: graduate.
 
@@ -1766,7 +1766,7 @@
 
 ### Spectral atoms obstruct Gaussian ergodicity
 
-**Remember:** A frequency with positive mass leaves a shift-invariant random amplitude.
+**Remember:** A real centered stationary mean-square continuous Gaussian process has a finite spectral measure whose Fourier transform is the covariance; an atom is a frequency with positive mass.
 
 *Makes the theorem clean to state or prove.* MSC 60G10 (Stationary stochastic processes), 60G15. arXiv math.PR. Level 3: graduate.
 
@@ -1784,7 +1784,7 @@
 
 ### Stationarity on path space survives functions of whole paths
 
-**Remember:** A map that commutes with the shift preserves shift invariance of the law.
+**Remember:** A process (X<sub>n</sub>) for n ≥ 0 is stationary if the law of its whole path is unchanged by the left shift that drops the first entry.
 
 *True by definition.* MSC 60G10 (Stationary stochastic processes), 37A50. arXiv math.PR, math.DS. Level 3: graduate.
 
@@ -1800,7 +1800,7 @@
 
 ### Gaussian white noise gives Brownian motion independent increments by orthogonality
 
-**Remember:** Covariance is inner product, so disjoint intervals give independent increments.
+**Remember:** Gaussian white noise on the positive half-line is a centered jointly Gaussian family W(h) on square-integrable h with covariances equal to inner products, giving B(t) = W(1\_\[0,t\]).
 
 *True by definition. Confidence: medium.* MSC 60G15 (Gaussian processes), 60J65. arXiv math.PR. Level 3: graduate.
 
@@ -1816,7 +1816,7 @@
 
 ### Pairings recover ordinary Gaussian products
 
-**Remember:** The Wick product is the ordinary product with Gaussian variance divided out.
+**Remember:** For centered jointly Gaussian X₁,…,Xₙ and S = t₁X₁ + ⋯ + tₙXₙ, the Wick product is the t₁⋯tₙ coefficient of exp(S − Var(S)/2), and 1 when empty.
 
 *True by definition.* MSC 60G15 (Gaussian processes). arXiv math.PR. Level 3: graduate.
 
@@ -1836,7 +1836,7 @@
 
 ### Modifications let Kolmogorov's theorem give Brownian motion continuous paths
 
-**Remember:** A modification agrees almost surely at each fixed time.
+**Remember:** A modification of a process X is a process X̃ agreeing with X almost surely at each fixed time t.
 
 *Makes the theorem clean to state or prove.* MSC 60G17 (Sample path properties), 60J65. arXiv math.PR. Level 3: graduate.
 
@@ -1852,7 +1852,7 @@
 
 ### Requiring continuous paths gives Brownian motion one law on path space
 
-**Remember:** Fixed-time laws cannot see paths, so put continuity in the definition.
+**Remember:** Brownian motion starts at 0 with a.s. continuous paths and independent centered Gaussian increments of variance Δt; modifications match a.s. per t, indistinguishable ones off one null set.
 
 *Makes the theorem clean to state or prove.* MSC 60G17 (Sample path properties), 60J65. arXiv math.PR. Level 3: graduate.
 
@@ -1870,7 +1870,7 @@
 
 ### The Skorokhod topology makes the space of paths with jumps Polish
 
-**Remember:** Let the clock bend a little, and nearby jumps become close.
+**Remember:** Càdlàg paths are right-continuous on \[0,1) with left limits on (0,1\]; x<sub>n</sub> → x in Skorokhod J<sub>1</sub> if increasing homeomorphisms λ<sub>n</sub> on \[0,1\] have λ<sub>n</sub> → id and x<sub>n</sub> ∘ λ<sub>n</sub> → x uniformly.
 
 *Makes the theorem clean to state or prove.* MSC 60G17 (Sample path properties), 60F17, 60B10. arXiv math.PR. Level 3: graduate.
 
@@ -1888,7 +1888,7 @@
 
 ### Least superharmonic majorants make the contact set the optimal stopping region
 
-**Remember:** Keep walking while the expected reward beats the payoff in hand.
+**Remember:** Superharmonic functions are continuous and ≥ their small-ball averages; the least superharmonic majorant u of ψ is the smallest one ≥ ψ with boundary values ψ and contact set {u = ψ}.
 
 *Makes the theorem clean to state or prove.* MSC 60G40 (Stopping times; optimal stopping problems; gambling theory), 35R35. arXiv math.PR, math.AP. Level 3: graduate.
 
@@ -1904,7 +1904,7 @@
 
 ### The cumulative event test makes minima and maxima stopping times
 
-**Remember:** Whether the stop has happened by time t is known at t.
+**Remember:** For a filtration (F<sub>t</sub>) of increasing σ-algebras, a random time τ is a stopping time if {τ ≤ t} ∈ F<sub>t</sub> for every t.
 
 *True by definition.* MSC 60G40 (Stopping times; optimal stopping problems; gambling theory). arXiv math.PR. Level 3: graduate.
 
@@ -1920,7 +1920,7 @@
 
 ### The usual conditions make hitting times of measurable sets into stopping times
 
-**Remember:** Add null sets and the instant future, and hitting times stop.
+**Remember:** Usual conditions mean F<sub>t</sub> = ⋂<sub>s&gt;t</sub> F<sub>s</sub> and F<sub>0</sub> holds every subset of every null event; progressive measurability is joint measurability on \[0,t\] × Ω with F<sub>t</sub>.
 
 *Makes the theorem clean to state or prove.* MSC 60G40 (Stopping times; optimal stopping problems; gambling theory), 60G07. arXiv math.PR. Level 3: graduate.
 
@@ -1938,7 +1938,7 @@
 
 ### The σ-algebra at a stopping time makes the strong Markov property statable
 
-**Remember:** Information up to a random time is a σ-algebra too.
+**Remember:** For a stopping time τ, meaning {τ ≤ t} ∈ F<sub>t</sub> for all t, the σ-algebra at τ consists of all events A with A ∩ {τ ≤ t} ∈ F<sub>t</sub> for every t.
 
 *Makes the theorem clean to state or prove.* MSC 60G40 (Stopping times; optimal stopping problems; gambling theory), 60J25. arXiv math.PR. Level 3: graduate.
 
@@ -1957,7 +1957,7 @@
 
 ### Conditional expectation as projection makes martingale increments orthogonal
 
-**Remember:** Each increment is a projection error and is perpendicular to the past.
+**Remember:** Conditional expectation given F orthogonally projects onto square-integrable F-measurable variables; an adapted L² martingale projects each step onto the past as its prior value.
 
 *True by definition. Confidence: medium.* MSC 60G42 (Martingales with discrete parameter). arXiv math.PR. Level 3: graduate.
 
@@ -1975,7 +1975,7 @@
 
 ### Class D is exactly the condition for the Doob–Meyer decomposition
 
-**Remember:** Values at all finite stopping times are uniformly integrable.
+**Remember:** A càdlàg submartingale Z is of class D if its values Z\_τ over all finite stopping times τ form a uniformly integrable family.
 
 *Makes the theorem clean to state or prove.* MSC 60G44 (Martingales with continuous parameter), 60G40. arXiv math.PR. Level 3: graduate.
 
@@ -1993,7 +1993,7 @@
 
 ### Quadratic variation lets Lévy characterize Brownian motion among continuous martingales
 
-**Remember:** Quadratic variation sums squared increments; Brownian motion’s equals elapsed time.
+**Remember:** The quadratic variation \[M\]<sub>t</sub> of a continuous local martingale M is the limit in probability of sums of squared increments over \[0, t\] as partition mesh tends to zero.
 
 *Makes the theorem clean to state or prove.* MSC 60G44 (Martingales with continuous parameter), 60H05, 60J65. arXiv math.PR. Level 3: graduate.
 
@@ -2011,7 +2011,7 @@
 
 ### Using quadratic variation as a clock turns continuous martingales into Brownian motion
 
-**Remember:** Run a continuous martingale on its own clock, and it is Brownian.
+**Remember:** For a continuous local martingale M from 0, ⟨M⟩ is the continuous adapted increasing process from 0 making M² − ⟨M⟩ a local martingale, with clock time T<sub>t</sub> = inf{s ≥ 0 ∣ ⟨M⟩<sub>s</sub> &gt; t}.
 
 *Makes the theorem clean to state or prove.* MSC 60G44 (Martingales with continuous parameter), 60H05, 60J65. arXiv math.PR. Level 3: graduate.
 
@@ -2029,7 +2029,7 @@
 
 ### Semimartingales are exactly the good integrators
 
-**Remember:** Good integrators turn bounded simple integrands into integrals bounded in probability.
+**Remember:** Good integrators are adapted càdlàg with ∫ H dX bounded in probability on \[0,t\] for simple predictable \|H\| ≤ 1; semimartingales sum a local martingale and adapted locally finite variation.
 
 *True by definition.* MSC 60G48 (Generalizations of martingales), 60H05. arXiv math.PR. Level 3: graduate.
 
@@ -2047,7 +2047,7 @@
 
 ### Semimartingales survive every absolutely continuous change of measure
 
-**Remember:** Noise plus drift: a new measure only moves noise into drift.
+**Remember:** A semimartingale is adapted càdlàg, a local martingale plus an adapted locally finite-variation process; Q is absolutely continuous with respect to P if every P-null event is Q-null.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 60G48 (Generalizations of martingales), 60H05. arXiv math.PR. Level 3: graduate.
 
@@ -2065,7 +2065,7 @@
 
 ### The good integrator definition preserves semimartingales under smaller filtrations
 
-**Remember:** Fewer integrands to test means fewer chances to fail.
+**Remember:** An adapted càdlàg process X is a good integrator if integrals ∫ H dX of simple predictable integrands \|H\| ≤ 1 stay bounded in probability on \[0, t\] for every finite t.
 
 *True by definition. Confidence: medium.* MSC 60G48 (Generalizations of martingales), 60H05. arXiv math.PR. Level 3: graduate.
 
@@ -2083,7 +2083,7 @@
 
 ### Continuity in probability rules out wild Lévy processes
 
-**Remember:** Small time steps bring small moves, so paths can be tamed.
+**Remember:** A Lévy process starts at 0 with independent stationary increments and continuity in probability, meaning P(\|X<sub>t+h</sub> − X<sub>t</sub>\| &gt; ε) → 0 as h → 0 for all ε &gt; 0.
 
 *Rules out counterexamples. Confidence: medium.* MSC 60G51 (Processes with independent increments; Lévy processes), 60E07. arXiv math.PR. Level 3: graduate.
 
@@ -2099,7 +2099,7 @@
 
 ### Stationary independent increments make the law at time 1 infinitely divisible
 
-**Remember:** Cut \[0,1\] into n equal steps; X₁ splits into n copies.
+**Remember:** A Lévy process starts at 0, is continuous in probability, and has independent stationary increments; an infinitely divisible law is the law of a sum of n i.i.d. variables for each n.
 
 *Makes the theorem clean to state or prove.* MSC 60G51 (Processes with independent increments; Lévy processes), 60E07. arXiv math.PR. Level 3: graduate.
 
@@ -2117,7 +2117,7 @@
 
 ### Augmented filtrations give Feller processes càdlàg strong Markov versions
 
-**Remember:** A semigroup continuous at zero, and a filtration that sees right limits.
+**Remember:** A Feller process is time-homogeneous Markov with P<sub>t</sub>: C<sub>0</sub> → C<sub>0</sub> and ‖P<sub>t</sub> f − f‖<sub>∞</sub> → 0 as t ↓ 0; an augmented filtration is right-continuous with all subsets of null events from time 0.
 
 *Makes the theorem clean to state or prove.* MSC 60G53 (Feller processes), 60G40, 60J25. arXiv math.PR. Level 3: graduate.
 
@@ -2135,7 +2135,7 @@
 
 ### Conditioning preserves determinantal particle laws
 
-**Remember:** Empty sites follow I − K; conditioning is a Schur complement.
+**Remember:** A finite determinantal process with kernel K is a random set of sites containing any subset A with probability equal to K's principal minor on A.
 
 *True by definition.* MSC 60G55 (Point processes (e.g., Poisson, Cox, Hawkes processes)). arXiv math.PR, math-ph. Level 3: graduate.
 
@@ -2153,7 +2153,7 @@
 
 ### Paired kernels give equal particle counts
 
-**Remember:** The count law sees only eigenvalues, and W\*W, WW\* share them.
+**Remember:** A finite determinantal process with kernel K contains site set A with probability det(K<sub>A</sub>), and W\*W, WW\* are kernels whenever W has singular values ≤ 1.
 
 *True by definition.* MSC 60G55 (Point processes (e.g., Poisson, Cox, Hawkes processes)). arXiv math.PR, math-ph. Level 3: graduate.
 
@@ -2171,7 +2171,7 @@
 
 ### Poisson point processes defined by counts are closed under superposition
 
-**Remember:** Add counts rather than merge waiting times.
+**Remember:** A Poisson point process with mean measure Λ is a random counting measure with independent counts N(A) on disjoint measurable sets, Poisson(Λ(A)) if Λ(A) &lt; ∞ and ∞ almost surely if not.
 
 *True by definition.* MSC 60G55 (Point processes (e.g., Poisson, Cox, Hawkes processes)). arXiv math.PR. Level 3: graduate.
 
@@ -2191,7 +2191,7 @@
 
 ### Poisson point processes defined by counts stay Poisson under measurable maps
 
-**Remember:** Count image points by counting the original points in their preimages.
+**Remember:** A Poisson point process with mean measure Λ is a random counting measure with independent Poisson(Λ(A)) counts on disjoint measurable sets, or ∞ almost surely when Λ(A) = ∞.
 
 *True by definition.* MSC 60G55 (Point processes (e.g., Poisson, Cox, Hawkes processes)), 60G57. arXiv math.PR. Level 3: graduate.
 
@@ -2209,7 +2209,7 @@
 
 ### Variance subtraction gives mass martingales
 
-**Remember:** Divide each exponential by its mean, and the total stays fair.
+**Remember:** For real γ and S a sum of n independent jointly measurable centered Gaussian layers on a finite measure space, the Wick exponential is exp(γS − γ²Var(S)/2).
 
 *True by definition.* MSC 60G57 (Random measures), 60G60. arXiv math.PR. Level 3: graduate.
 
@@ -2227,7 +2227,7 @@
 
 ### Boundary energy governs Gaussian shifts
 
-**Remember:** Finite energy and zero on the boundary: only such shifts go unnoticed.
+**Remember:** On a bounded smooth planar domain, the zero-boundary Gaussian free field is centered Gaussian with (−Δ)⁻¹ covariance and energy space of L²-gradient functions zero on the boundary.
 
 *Rules out counterexamples.* MSC 60G60 (Random fields). arXiv math.PR. Level 3: graduate.
 
@@ -2245,7 +2245,7 @@
 
 ### Energy projections split free fields
 
-**Remember:** Split the energy space at U: zero outside, harmonic inside.
+**Remember:** On bounded smooth D ⊂ ℝ², the zero-boundary Gaussian free field is centered Gaussian with gradient-L² covariance on its energy space, embedding smooth U with closure in D by zero.
 
 *True by definition.* MSC 60G60 (Random fields). arXiv math.PR. Level 3: graduate.
 
@@ -2264,7 +2264,7 @@
 
 ### Defining stochastic exponentials by integrals preserves the local martingale property
 
-**Remember:** Z is built by integrating against M, so it inherits local fairness.
+**Remember:** The stochastic exponential of a continuous semimartingale X is the unique continuous adapted process Z solving Z(t) = 1 + ∫₀ᵗ Z(s) dX(s) for all t almost surely.
 
 *True by definition.* MSC 60H05 (Stochastic integrals), 60G44. arXiv math.PR. Level 3: graduate.
 
@@ -2282,7 +2282,7 @@
 
 ### Left-endpoint Itô integrals of local martingales are local martingales
 
-**Remember:** Bet before the coin lands, and the game stays fair.
+**Remember:** The Itô integral sums left-endpoint coefficients times increments, extending from simple to locally bounded predictable integrands against local martingales.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 60H05 (Stochastic integrals), 60G44. arXiv math.PR. Level 3: graduate.
 
@@ -2300,7 +2300,7 @@
 
 ### The extension definition of the Itô integral preserves its isometry
 
-**Remember:** An isometry on a dense set extends without changing norms.
+**Remember:** The Brownian Itô integral sums step values times Brownian increments on predictable step processes, extending to square-integrable predictable H as the L² limit of step integrals.
 
 *True by definition.* MSC 60H05 (Stochastic integrals). arXiv math.PR. Level 3: graduate.
 
@@ -2316,7 +2316,7 @@
 
 ### The Stratonovich integral keeps the ordinary chain rule
 
-**Remember:** Average both ends of each step, and ordinary calculus returns.
+**Remember:** The Stratonovich integral of continuous semimartingales H and X is the limit in probability of endpoint-averaged H times X-increments along deterministic partitions with mesh → 0.
 
 *True by definition.* MSC 60H05 (Stochastic integrals), 60J65. arXiv math.PR. Level 3: graduate.
 
@@ -2334,7 +2334,7 @@
 
 ### Projecting Gaussian kernels gives conditioning
 
-**Remember:** Project every argument, and only the observed directions survive.
+**Remember:** On L² of a centered inner-product Gaussian family W, second quantization Γ(P) applies orthogonal projection P to every argument of each symmetric chaos tensor and fixes constants.
 
 *True by definition.* MSC 60H07 (Stochastic calculus of variations and the Malliavin calculus). arXiv math.PR. Level 3: graduate.
 
@@ -2352,7 +2352,7 @@
 
 ### Wasserstein-Lipschitz coefficients make McKean–Vlasov equations well posed
 
-**Remember:** Measure laws by coupling, and the self-referential equation contracts.
+**Remember:** A McKean–Vlasov equation dXₜ = b(Xₜ, μₜ) dt + σ(Xₜ, μₜ) dWₜ has coefficients Lipschitz in state and in the solution's law μₜ under W₂, the minimal L² distance between couplings.
 
 *Makes the theorem clean to state or prove.* MSC 60H10 (Stochastic ordinary differential equations (aspects of stochastic analysis)), 35Q84. arXiv math.PR. Level 3: graduate.
 
@@ -2370,7 +2370,7 @@
 
 ### Weak solutions give Tanaka's equation a solution where strong solutions fail
 
-**Remember:** Let the solution pick its own noise, and Tanaka's equation works.
+**Remember:** A weak SDE solution supplies a filtered space, Brownian motion B, and adapted solution X, while a strong solution is adapted to a prescribed Brownian motion's augmented filtration.
 
 *Makes the theorem clean to state or prove.* MSC 60H10 (Stochastic ordinary differential equations (aspects of stochastic analysis)). arXiv math.PR. Level 3: graduate.
 
@@ -2388,7 +2388,7 @@
 
 ### Hilbert–Schmidt integrals show stochastic heat solutions are functions only in dimension one
 
-**Remember:** White noise is integrable only against Hilbert–Schmidt operators.
+**Remember:** For cylindrical Wiener process W on Hilbert U, ∫Φ dW of Φ(s): U → H is defined when the squared Hilbert–Schmidt norm ∫∑ᵢ ‖Φ(s)eᵢ‖² ds is finite for an orthonormal basis (eᵢ) of U.
 
 *Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 35R60, 35K05. arXiv math.PR, math.AP. Level 3: graduate.
 
@@ -2409,7 +2409,7 @@
 
 ### Mild solutions let one-dimensional stochastic Allen–Cahn be solved by a fixed point
 
-**Remember:** Integrate the heat flow, and derivatives of the solution never appear.
+**Remember:** A mild solution of ∂ₜφ = Δφ + F(φ) + ξ satisfies φ(t) = exp(tΔ)φ₀ + ∫₀ᵗ exp((t−s)Δ)F(φ(s)) ds + Z(t), where exp(tΔ) is the heat semigroup and Z solves the linear ξ-equation.
 
 *Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 35K57, 35R60. arXiv math.PR, math.AP. Level 3: graduate.
 
@@ -2428,7 +2428,7 @@
 
 ### Monotone coercive operators give unique variational solutions of stochastic PDE
 
-**Remember:** Monotone drifts cannot push two solutions apart.
+**Remember:** In a Gelfand triple V ⊂ H ⊂ V\* with V reflexive in Hilbert H, a variational solution of du = A(u) dt + B(u) dW lies in L²(0,T;V) with continuous H-paths and holds in V\*.
 
 *Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 47H05, 35K92. arXiv math.PR, math.AP. Level 3: graduate.
 
@@ -2446,7 +2446,7 @@
 
 ### Test functions realize white noise
 
-**Remember:** White noise acts on tests, not on individual points.
+**Remember:** Gaussian white noise on ℝⁿ is a random tempered distribution whose values on real rapidly decreasing smooth tests are jointly centered Gaussian with L² inner-product covariance.
 
 *Rules out counterexamples.* MSC 60H40 (White noise theory), 60G60. arXiv math.PR. Level 3: graduate.
 
@@ -2464,7 +2464,7 @@
 
 ### Harris chains carry Markov chain convergence to uncountable state spaces
 
-**Remember:** Revisit a region, not a point, and flip a coin there.
+**Remember:** A Harris chain visits a measurable set A infinitely often almost surely from every start, with P(x, C) ≥ ερ(C) for x ∈ A, measurable C, some ε &gt; 0, and probability measure ρ.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 60J05 (Discrete-time Markov processes on general state spaces). arXiv math.PR. Level 3: graduate.
 
@@ -2480,7 +2480,7 @@
 
 ### Detailed balance excludes one-way cycles
 
-**Remember:** Pairwise balance reverses an entire path, one step at a time.
+**Remember:** A Markov chain with transition P and stationary law π satisfies detailed balance when π(x)P(x, y) = π(y)P(y, x) for all states x and y.
 
 *Rules out counterexamples.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)), 82C31. arXiv math.PR, cond-mat.stat-mech. Level 3: graduate.
 
@@ -2496,7 +2496,7 @@
 
 ### Conditional independence makes the Markov property survive time reversal
 
-**Remember:** Reversing time swaps two sides of a symmetric independence condition.
+**Remember:** A process is Markov when its past and future are conditionally independent given its present value.
 
 *True by definition.* MSC 60J25 (Continuous-time Markov processes on general state spaces), 60J10. arXiv math.PR. Level 3: graduate.
 
@@ -2512,7 +2512,7 @@
 
 ### Coupling total variation bounds Markov chain error by failure to meet
 
-**Remember:** Once the coupled chains meet, neither can differ from the other.
+**Remember:** A coupling of laws P, Q is a pair (X, Y) on one space with those laws, and on a countable set their total variation distance is the least probability that X ≠ Y over all couplings.
 
 *True by definition.* MSC 60J27 (Continuous-time Markov processes on discrete state spaces), 60B10. arXiv math.PR. Level 3: graduate.
 
@@ -2530,7 +2530,7 @@
 
 ### Tanaka's definition of local time exposes the decomposition of reflected Brownian motion
 
-**Remember:** Local time is what \|B\| gains beyond its martingale part.
+**Remember:** For Brownian motion B from 0, Tanaka local time at 0 is L(t) = \|B(t)\| − ∫₀ᵗ sgn(B(s)) dB(s), what \|B\| has beyond its martingale part.
 
 *True by definition. Confidence: medium.* MSC 60J55 (Local time and additive functionals), 60J65. arXiv math.PR. Level 3: graduate.
 
@@ -2548,7 +2548,7 @@
 
 ### Gaussian covariance identifies Ornstein–Uhlenbeck motion as rescaled time-changed Brownian motion
 
-**Remember:** A centered Gaussian process is its covariance, nothing more.
+**Remember:** Started at 0 for θ, σ &gt; 0, the Ornstein–Uhlenbeck process is the continuous centered Gaussian process fixed in law by covariance (σ²/2θ)(exp(−θ\|t−s\|) − exp(−θ(t+s))) for s, t ≥ 0.
 
 *True by definition.* MSC 60J60 (Diffusion processes), 60G15. arXiv math.PR. Level 3: graduate.
 
@@ -2564,7 +2564,7 @@
 
 ### Brownian motion defined by covariance stays Brownian under time inversion
 
-**Remember:** Brownian motion is just covariance min(s,t) plus continuous paths.
+**Remember:** Brownian motion is the centered Gaussian process with continuous paths and covariance min(s, t).
 
 *True by definition.* MSC 60J65 (Brownian motion), 60G15. arXiv math.PR. Level 3: graduate.
 
@@ -2582,7 +2582,7 @@
 
 ### Subtracting the endpoint line makes the Brownian bridge independent of it
 
-**Remember:** Subtract the line to the endpoint to get an independent Gaussian residual.
+**Remember:** The standard Brownian bridge is Brownian motion W on \[0, 1\] minus the straight line to its endpoint: B(t) = W(t) − t·W(1).
 
 *True by definition.* MSC 60J65 (Brownian motion), 60G15. arXiv math.PR. Level 3: graduate.
 
@@ -2600,7 +2600,7 @@
 
 ### An initial atom inverts renewal
 
-**Remember:** Count the initial arrival so convolution has its identity term.
+**Remember:** For independent positive waiting times with law F, the renewal measure U sums the laws of all arrival times, including δ₀ at time zero.
 
 *True by definition. Confidence: medium.* MSC 60K05 (Renewal theory), 45E10. arXiv math.PR. Level 3: graduate.
 
@@ -2616,7 +2616,7 @@
 
 ### Iterated-integral signatures turn joining paths into multiplying in a tensor algebra
 
-**Remember:** Split the ordered times at the join to multiply signatures.
+**Remember:** For a continuous bounded-variation path x in ℝᵈ on \[s, t\], its signature is the tensor series with level zero 1 and level k = ∫ dx(t₁) ⊗ ⋯ ⊗ dx(tₖ) over s &lt; t₁ &lt; ⋯ &lt; tₖ &lt; t.
 
 *True by definition.* MSC 60L20 (Rough paths), 15A69. arXiv math.PR. Level 3: graduate.
 
@@ -2635,7 +2635,7 @@
 
 ### Kolmogorov products let zero-one laws be proved in any Markov category
 
-**Remember:** A Kolmogorov product is the Kolmogorov extension theorem turned into an axiom.
+**Remember:** In a Markov category, a Kolmogorov product is an infinite product with deterministic finite projections where compatible finite marginals fix a unique arrow, also after tensoring.
 
 *Makes the theorem clean to state or prove.* MSC 60A05 (Axioms; other general questions in probability), 18M05, 60F20. arXiv math.PR, math.CT. Level 4: research.
 
@@ -2653,7 +2653,7 @@
 
 ### Quasi-Borel spaces give probability a cartesian closed category
 
-**Remember:** Describe a space by its random elements, not its measurable sets.
+**Remember:** A quasi-Borel space is a set X with a family M of maps ℝ → X containing constants, closed under Borel precomposition ℝ → ℝ and gluing along countable Borel partitions of ℝ.
 
 *Makes the theorem clean to state or prove.* MSC 60A05 (Axioms; other general questions in probability), 28A05, 18D15. arXiv cs.PL, math.PR. Level 4: research.
 
@@ -2671,7 +2671,7 @@
 
 ### In the category of couplings, Bayesian inversion is built in
 
-**Remember:** A joint distribution does not care which variable you call the input.
+**Remember:** In the category of couplings, objects are standard Borel spaces with probability laws, and arrows (X, p) → (Y, q) are couplings on X × Y with marginals p and q.
 
 *True by definition.* MSC 60A10 (Probabilistic measure theory), 28A50, 18M35. arXiv math.PR, math.CT. Level 4: research.
 
@@ -2689,7 +2689,7 @@
 
 ### Nonsymmetric Kesten criterion compares a walk with its projection to the abelianization
 
-**Remember:** Compare a biased walk with its abelian quotient, not with one.
+**Remember:** For a μ-walk on G with n-step return probability pₙ, the return radius is λ(G, μ) = limsup pₙ¹⁄ⁿ, and abelianization Ḡ quotients G by its commutator subgroup with image law μ̄.
 
 *Makes the theorem clean to state or prove.* MSC 60B15 (Probability measures on groups or semigroups, Fourier transforms, factorization), 43A07. arXiv math.GR, math.PR. Level 4: research.
 
@@ -2707,7 +2707,7 @@
 
 ### Reiter's condition turns a Liouville random walk into a proof of amenability
 
-**Remember:** If the walk forgets its start, its distributions are almost invariant.
+**Remember:** Countable G is Reiter-amenable if probability measures μ<sub>n</sub> satisfy ‖gμ<sub>n</sub> − μ<sub>n</sub>‖<sub>1</sub> → 0 for all g ∈ G, and μ is Liouville if every bounded f with f(g) = ∑<sub>h</sub> f(gh)μ(h) is constant.
 
 *True by definition. Confidence: medium.* MSC 60B15 (Probability measures on groups or semigroups, Fourier transforms, factorization), 60J50, 43A07. arXiv math.PR, math.GR. Level 4: research.
 
@@ -2725,7 +2725,7 @@
 
 ### Variance normalization orders Gaussian masses
 
-**Remember:** Normalize each point to mean one before changing the covariances.
+**Remember:** For a finite centered Gaussian vector X and positive weights pⱼ, the normalized mass is M(X) = ∑ⱼ pⱼ exp(Xⱼ − Var(Xⱼ)/2), giving mean ∑ⱼ pⱼ regardless of covariance.
 
 *Makes the theorem clean to state or prove.* MSC 60E15 (Inequalities; stochastic orderings), 60G60. arXiv math.PR. Level 4: research.
 
@@ -2735,7 +2735,7 @@
 
 **How the definition helps.** Interpolate between the two covariance matrices; because each mean is fixed at one, the first-derivative terms cancel (our own). Gaussian integration by parts leaves only covariance increases times F″ and positive exponential factors, which convexity makes nonnegative (our own). Approximation by nonsingular covariance matrices covers the singular case (our own).
 
-**Paper or page:** [Moment bounds for Gaussian multiplicative chaos with higher-dimensional singularities](https://arxiv.org/abs/2302.06097). It says: “Let $\\bm {X}$, $\\bm {Y}$ be two Gaussian vectors indexed by $T$ such that $\\bm {Y}$ dominates $\\bm {X}$ in covariance on $T<sup>2$</sup>. Then for any \\emph{convex} functional $F$ with subgaussian growth at infinity as well as in its first and second derivatives, and for any \\emph{positive} weights $\\{ p<sub>i</sub>\\} <sub>i\\in T</sub>$, \\begin{equation\*}  \\mathbb {E}\[F(\\sum <sub>i\\in T</sub>p<sub>ie</sub><sup>{X<sub>i</sub>-\\frac{1}{2}\\mathbb</sup> {E}\[X<sub>i</sub><sup>2</sup>\]})\]\\leq \\mathbb {E}\[F(\\sum <sub>i\\in T</sub>p<sub>ie</sub><sup>{Y<sub>i</sub>-\\frac{1}{2}\\mathbb</sup> {E}\[Y<sub>i</sub><sup>2</sup>\]})\]. \\end{equation\*}”
+**Paper or page:** [Moment bounds for Gaussian multiplicative chaos with higher-dimensional singularities](https://arxiv.org/abs/2302.06097). It says: “Let $\\bm {X}$, $\\bm {Y}$ be two Gaussian vectors indexed by $T$ such that $\\bm {Y}$ dominates $\\bm {X}$ in covariance on $T<sup>2$</sup>. Then for any \\emph{convex} functional $F$ with subgaussian growth at infinity as well as in its first and second derivatives, and for any \\emph{positive} weights $\\{ p<sub>i</sub>\\} <sub>i\\in T</sub>$, \\begin{equation\*}  \\mathbb {E}\[F(\\sum <sub>i\\in T</sub>p<sub>ie</sub><sup>{X</sup><sub>i</sub>-\\frac{1}{2}\\mathbb {E}\[X<sub>i</sub><sup>2</sup>\]})\]\\leq \\mathbb {E}\[F(\\sum <sub>i\\in T</sub>p<sub>ie</sub><sup>{Y</sup><sub>i</sub>-\\frac{1}{2}\\mathbb {E}\[Y<sub>i</sub><sup>2</sup>\]})\]. \\end{equation\*}”
 
 **Sources:**
 
@@ -2743,7 +2743,7 @@
 
 ### Borel data structures give one de Finetti theorem for graphs and arrays
 
-**Remember:** Give every finite label set its own data space, then demand symmetry.
+**Remember:** A Borel data structure gives finite label sets standard Borel spaces and injections reverse compatible measurable restrictions; laws are exchangeable if preserved by restrictions.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 60G09 (Exchangeability for stochastic processes), 18A05, 28A05. arXiv math.PR. Level 4: research.
 
@@ -2761,7 +2761,7 @@
 
 ### De Finetti's theorem says that probability measures form a limit
 
-**Remember:** The space of probability measures represents exchangeable processes.
+**Remember:** A law on Xᴺ is exchangeable when finite permutations preserve it, and the iid sampling map sends p ∈ P X to an iid sequence with law p.
 
 *Makes the theorem clean to state or prove.* MSC 60G09 (Exchangeability for stochastic processes), 60A05, 18M05. arXiv math.PR, math.CT. Level 4: research.
 
@@ -2780,7 +2780,7 @@
 
 ### Allowing a delayed start reduces multi-marginal Skorokhod embeddings to one period
 
-**Remember:** Make the previous stopping time the earliest time for the next stop.
+**Remember:** A delayed Skorokhod embedding of ν with delay σ is a stopping time τ ≥ σ such that B\_τ has law ν.
 
 *Makes the theorem clean to state or prove.* MSC 60G40 (Stopping times; optimal stopping problems; gambling theory), 60J65, 60G44. arXiv math.PR. Level 4: research.
 
@@ -2798,7 +2798,7 @@
 
 ### Pointwise continuity at time zero makes generalized Feller semigroups strongly continuous
 
-**Remember:** Pointwise continuity plus a local norm bound gives continuity in norm.
+**Remember:** A generalized Feller semigroup on B\_ρ(E) is a family of positive bounded operators P(t) with P(0) = I, P(t + s) = P(t)P(s), norms bounded near 0, and P(t)f(x) → f(x) as t ↓ 0.
 
 *Rules out counterexamples. Confidence: medium.* MSC 60G53 (Feller processes), 47D07, 60J35. arXiv math.PR, math.FA. Level 4: research.
 
@@ -2816,7 +2816,7 @@
 
 ### Strong operator convergence gives one proof of the three random-matrix scaling limits
 
-**Remember:** Let the operators converge instead of comparing their kernels point by point.
+**Remember:** Operators A<sub>n</sub> on a Hilbert space converge strongly to A when ‖A<sub>n</sub> f − Af‖ → 0 for every vector f.
 
 *Makes the theorem clean to state or prove.* MSC 60G55 (Point processes (e.g., Poisson, Cox, Hawkes processes)), 60B20, 47A10. arXiv math-ph, math.PR. Level 4: research.
 
@@ -2834,7 +2834,7 @@
 
 ### Dirichlet covariance makes the planar Gaussian free field conformally invariant
 
-**Remember:** Conformal maps keep Dirichlet energy, so they keep the field.
+**Remember:** The zero-boundary Gaussian free field is the centered jointly Gaussian family on the gradient-L² energy space with covariance ∫∇f·∇g.
 
 *True by definition. Confidence: medium.* MSC 60G60 (Random fields), 60G15, 81T40. arXiv math.PR, math-ph. Level 4: research.
 
@@ -2852,7 +2852,7 @@
 
 ### Wick products remove internal cumulants
 
-**Remember:** Remove each block's own cumulants before combining the blocks.
+**Remember:** The Wick product of variables X<sub>j</sub> is the ∏<sub>j</sub> t<sub>j</sub> coefficient in the formal series exp(S)/𝔼\[exp(S)\] for S = ∑<sub>j</sub> t<sub>j</sub> X<sub>j</sub>.
 
 *Makes the theorem clean to state or prove.* MSC 60G60 (Random fields). arXiv math.PR. Level 4: research.
 
@@ -2875,7 +2875,7 @@
 
 ### Asymptotic strong Feller gives unique ergodicity for degenerately forced Navier–Stokes
 
-**Remember:** Smoothing need not happen now, only eventually.
+**Remember:** A semigroup is asymptotically strong Feller at x if for some t<sub>n</sub> → ∞, transitions from near x get close in Wasserstein distances for metrics d<sub>n</sub> increasing to 1 on distinct points.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 37L40, 76D05. arXiv math.PR. Level 4: research.
 
@@ -2893,7 +2893,7 @@
 
 ### Cole–Hopf solutions give the KPZ equation a global solution
 
-**Remember:** Exponentiate the height, and the nonlinearity becomes multiplicative noise.
+**Remember:** The Cole–Hopf solution of KPZ is h = log Z, where Z solves the Itô stochastic heat equation ∂ₜZ = ∂ₓ²Z + Zξ with Z(0) = exp(h(0)).
 
 *Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 35R60, 82C24. arXiv math.PR. Level 4: research.
 
@@ -2912,7 +2912,7 @@
 
 ### Continuity in the model makes renormalised three-dimensional Allen–Cahn solutions converge
 
-**Remember:** Renormalise the noise data, not the equation, and continuity does the rest.
+**Remember:** In regularity structures, a model is the noise-built data Π giving meaning to local products, and renormalisation alters Π by subtracting diverging constants.
 
 *Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 81T08, 60L30. arXiv math.PR, math-ph. Level 4: research.
 
@@ -2930,7 +2930,7 @@
 
 ### Kinetic solutions of stochastic conservation laws are unique
 
-**Remember:** Lift the shock to one dimension higher, where the equation is linear.
+**Remember:** A kinetic solution u is one whose kinetic function, the indicator of {ξ &lt; u(t,x)}, solves a linear transport equation with noise and ∂\_ξ m for a random measure m ≥ 0.
 
 *Rules out counterexamples.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 35L65, 35R60. arXiv math.AP, math.PR. Level 4: research.
 
@@ -2948,7 +2948,7 @@
 
 ### Martingale solutions give the three-dimensional stochastic Navier–Stokes equations global solutions
 
-**Remember:** Let the solution choose its own probability space.
+**Remember:** A martingale solution of a stochastic PDE consists of a probability space, a filtration, a Wiener process, and a process solving the equation with that noise.
 
 *Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 35Q30, 35R60. arXiv math.PR, math.AP. Level 4: research.
 
@@ -2966,7 +2966,7 @@
 
 ### One spectral integral decides existence for noise-driven heat and wave equations
 
-**Remember:** One integral of the noise spectrum decides whether solutions are functions.
+**Remember:** Dalang's condition requires ∫ 1/(1 + \|ξ\|²) dμ &lt; ∞, where the spectral measure μ has the noise's spatial covariance as its Fourier transform.
 
 *Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 35R60, 35L05. arXiv math.PR. Level 4: research.
 
@@ -2984,7 +2984,7 @@
 
 ### Stationary energy solutions of the stochastic Burgers equation are unique
 
-**Remember:** Ask only what particle systems can prove, and still get uniqueness.
+**Remember:** An energy solution of stochastic Burgers has white-noise law at each time, nonlinearity lim ∂ₓ((ρ\_ε ∗ u)²), an energy estimate, and forward and time-reversed martingale conditions.
 
 *Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 82C22, 35R60. arXiv math.PR. Level 4: research.
 
@@ -3002,7 +3002,7 @@
 
 ### Stratonovich transport noise keeps the maximum principle for stochastic transport
 
-**Remember:** Stratonovich noise only moves the values; it never creates new ones.
+**Remember:** In the stochastic transport equation du + b·∇u dt + σ·∇u ∘ dW = 0, the Stratonovich integral ∘ obeys the ordinary chain rule so every smooth β(u) also solves it.
 
 *True by definition. Confidence: medium.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 35R60, 35F10. arXiv math.PR, math.AP. Level 4: research.
 
@@ -3020,7 +3020,7 @@
 
 ### Strong Feller plus irreducibility gives stochastic PDE one invariant measure
 
-**Remember:** Noise that smooths every observable leaves room for one equilibrium.
+**Remember:** P<sub>t</sub> is strong Feller if P<sub>t</sub> maps bounded measurable functions to continuous ones for t &gt; 0, and irreducible if it enters every open set with positive probability from every start.
 
 *Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 37L40. arXiv math.PR. Level 4: research.
 
@@ -3039,7 +3039,7 @@
 
 ### Wick powers and the Da Prato–Debussche split solve two-dimensional stochastic Allen–Cahn
 
-**Remember:** Peel off the rough linear part, and Wick-order what multiplies it.
+**Remember:** Writing φ = Z + ψ with Z the linear noise solution, the Wick powers :Z²: and :Z³: are limits of Z\_δ² − C\_δ and Z\_δ³ − 3C\_δ Z\_δ for smoothed noise with variance C\_δ.
 
 *Makes the theorem clean to state or prove.* MSC 60H15 (Stochastic partial differential equations (aspects of stochastic analysis)), 81T08, 35K57. arXiv math.PR, math.AP. Level 4: research.
 
@@ -3059,7 +3059,7 @@
 
 ### Optimal strong stationary times give quasi-stationary laws without an absorbing state
 
-**Remember:** Not yet stationary takes the place of not yet absorbed.
+**Remember:** A strong stationary time τ is a randomized stopping time where X\_τ has stationary law π and is independent of τ; it is optimal when P(τ &gt; t) is minimal for all t.
 
 *Makes the theorem clean to state or prove.* MSC 60J10 (Markov chains (discrete-time Markov processes on discrete state spaces)), 60G40. arXiv math.PR. Level 4: research.
 
@@ -3077,7 +3077,7 @@
 
 ### Averaging a Markov generator with its time reversal gives reversibility
 
-**Remember:** Average each rate with its reverse, and the flows balance.
+**Remember:** The mean reversiblization of generator L at π sets off-diagonal rates to M(L(x,y), π(y)L(y,x)/π(x)) for a symmetric degree-one homogeneous mean M, with zero row sums.
 
 *True by definition.* MSC 60J27 (Continuous-time Markov processes on discrete state spaces), 60J35. arXiv math.PR. Level 4: research.
 
@@ -3095,7 +3095,7 @@
 
 ### A weak Poincaré inequality gives convergence rates for slowly mixing Markov chains
 
-**Remember:** Allow a small remainder to measure slower mixing.
+**Remember:** A weak Poincaré inequality bounds Var\_π(f) ≤ α(r)⟨f,(I − P\*P)f⟩ + r(sup f − inf f)² for all bounded f and r &gt; 0, with finite α(r).
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 60J46 (Dirichlet form methods in Markov processes), 60J05, 60J22. arXiv math.ST, stat.CO. Level 4: research.
 
@@ -3113,7 +3113,7 @@
 
 ### Enhanced Brownian rough paths give diffusion large deviations by contraction
 
-**Remember:** Enhance the driving noise so that its solution depends continuously on it.
+**Remember:** For 2 &lt; p &lt; 3, enhanced Brownian motion pairs Brownian increments with second iterated Stratonovich integrals, measured in p-variation and p/2-variation.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 60L20 (Rough paths), 60F10, 60H10. arXiv math.PR. Level 4: research.
 
@@ -3132,7 +3132,7 @@
 
 ### Geometric rough paths defined by limits preserve the product rule
 
-**Remember:** Limits of smooth paths keep the rules of smooth calculus.
+**Remember:** A geometric p-rough path is a limit of smooth-path signatures truncated at level ⌊p⌋, where each level k converges in p/k-variation.
 
 *True by definition. Confidence: medium.* MSC 60L20 (Rough paths), 60H05. arXiv math.PR. Level 4: research.
 
@@ -3150,7 +3150,7 @@
 
 ### Tree-like equivalence makes the path signature one-to-one
 
-**Remember:** Retraced pieces leave no trace, so the signature forgets exactly those.
+**Remember:** Two paths from 0 are tree-like equivalent if the first followed by the translated reverse of the second is a continuous image of a loop in a real tree.
 
 *Rules out counterexamples.* MSC 60L20 (Rough paths), 26A45. arXiv math.CA, math.PR. Level 4: research.
 
@@ -3169,7 +3169,7 @@
 
 ### Modelled distributions of positive order have exactly one reconstruction
 
-**Remember:** A distribution is rebuilt from its local jets, like Taylor polynomials.
+**Remember:** A modelled distribution f of order γ assigns a symbol f(x) to each x whose local expansions Π<sub>x</sub> f(x) differ near y by order \|x − y\|<sup>γ</sup>.
 
 *Makes the theorem clean to state or prove.* MSC 60L30 (Regularity structures), 60H15. arXiv math.PR, math.AP. Level 4: research.
 

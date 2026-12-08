@@ -1,6 +1,6 @@
 ### Metric bisection gives a parabola
 
-**Remember:** Add the radius to both distances to get a focus and directrix.
+**Remember:** The metric bisector of a circle-tangent horn angle is the points outside the open disk on the circle's side equally far from both.
 
 *True by definition.* MSC 01A20 (History of Greek and Roman mathematics), 51M04. arXiv math.HO, math.MG. Level 2: later undergraduate.
 
@@ -18,7 +18,7 @@
 
 ### Shape symmetries move by conjugation
 
-**Remember:** Carry a shape’s symmetries along with the shape.
+**Remember:** Given a group of allowed transformations, a shape's symmetries are the allowed transformations mapping the whole shape onto itself.
 
 *True by definition.* MSC 01A55 (History of mathematics in the 19th century), 51N25. arXiv math.HO, math.GR. Level 2: later undergraduate.
 

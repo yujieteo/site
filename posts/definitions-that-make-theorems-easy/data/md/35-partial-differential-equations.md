@@ -1,6 +1,6 @@
 ### The principal quadratic form keeps equation type fixed under coordinate changes
 
-**Remember:** Count the lines through the origin where the principal form vanishes.
+**Remember:** A linear second-order PDE is elliptic, parabolic, or hyperbolic where its principal form aξ² + bξη + cη² vanishes on 0, 1, or 2 lines through the origin.
 
 *Makes the theorem clean to state or prove.* MSC 35A30 (Geometric theory, characteristics, transformations in context of PDEs). arXiv math.AP. Level 2: later undergraduate.
 
@@ -16,7 +16,7 @@
 
 ### A nonpositive potential keeps the elliptic maximum principle valid
 
-**Remember:** A nonpositive potential cannot help sustain a positive interior peak.
+**Remember:** In Δu + qu, the potential q is the zeroth-order coefficient of u; when q ≤ 0 everywhere, qu ≤ 0 wherever u &gt; 0.
 
 *Rules out counterexamples.* MSC 35B50 (Maximum principles in context of PDEs), 35J15. arXiv math.AP. Level 2: later undergraduate.
 
@@ -32,7 +32,7 @@
 
 ### Weak solutions let kinked traveling waves satisfy the transport equation
 
-**Remember:** Move derivatives onto the test function, and kinks are allowed.
+**Remember:** A locally integrable function u weakly solves ∂ₜu + ∂ₓu = 0 if ∫u(∂ₜφ + ∂ₓφ) = 0 for every smooth compactly supported test function φ.
 
 *Makes the theorem clean to state or prove.* MSC 35D30 (Weak solutions to PDEs), 35F10. arXiv math.AP. Level 2: later undergraduate.
 
@@ -48,7 +48,7 @@
 
 ### Transverse data determine transport locally
 
-**Remember:** Each nearby path must cross the data curve once.
+**Remember:** An initial curve is noncharacteristic for a velocity field b if b is nowhere tangent to the curve.
 
 *Rules out counterexamples.* MSC 35F05 (Linear first-order PDEs). arXiv math.AP. Level 2: later undergraduate.
 
@@ -64,7 +64,7 @@
 
 ### A positive integrating factor preserves the sign of transported data
 
-**Remember:** An exponential factor changes size but never changes sign.
+**Remember:** Along a characteristic following b in ∂ₜu + b·∇u + au = f, the integrating factor is the exponential of the integral of a from time zero.
 
 *True by definition.* MSC 35F10 (Initial value problems for linear first-order PDEs). arXiv math.AP. Level 2: later undergraduate.
 
@@ -80,7 +80,7 @@
 
 ### Exponentiation turns nonlinear evolution into heat
 
-**Remember:** Evolve the exponential by heat, then take the logarithm.
+**Remember:** The Cole–Hopf transformation evolves exp(−f/(2ν)) to v by the heat equation ∂v/∂t = ν ∂²v/∂x² and sets u = −2ν log v.
 
 *True by definition.* MSC 35F21 (Hamilton-Jacobi equations). arXiv math.AP. Level 2: later undergraduate.
 
@@ -98,7 +98,7 @@
 
 ### Nondecreasing Burgers data keep characteristics from crossing
 
-**Remember:** If speeds increase from left to right, paths never overtake.
+**Remember:** For inviscid Burgers ∂ₜu + u∂ₓu = 0 with initial data f, the characteristic from a is the line x = a + tf(a), along which u stays equal to f(a).
 
 *Rules out counterexamples.* MSC 35F25 (Initial value problems for nonlinear first-order PDEs). arXiv math.AP. Level 2: later undergraduate.
 
@@ -114,7 +114,7 @@
 
 ### Decay at infinity makes exterior harmonic boundary values unique
 
-**Remember:** Treat infinity as another boundary with value zero.
+**Remember:** An exterior Dirichlet solution is harmonic outside a bounded obstacle, meets the prescribed boundary values continuously, and decays to zero at infinity.
 
 *Rules out counterexamples.* MSC 35J05 (Laplace operator, Helmholtz equation (reduced wave equation), Poisson equation), 35J25. arXiv math.AP. Level 2: later undergraduate.
 
@@ -130,7 +130,7 @@
 
 ### Mean values make harmonic functions smooth
 
-**Remember:** A smooth radial average leaves a harmonic function unchanged.
+**Remember:** A continuous function has the mean value property if its value at every point equals its average over every sphere whose closed ball lies in the domain.
 
 *True by definition.* MSC 35J05 (Laplace operator, Helmholtz equation (reduced wave equation), Poisson equation). arXiv math.AP. Level 2: later undergraduate.
 
@@ -148,7 +148,7 @@
 
 ### The Poisson kernel makes harmonic functions locally equal power series
 
-**Remember:** Expand the boundary weight to get a power series inside.
+**Remember:** In the unit ball of ℝⁿ, the Poisson kernel is P(x,ζ) = (1 − \|x\|²)/\|x − ζ\|ⁿ, and the Poisson integral integrates boundary data against it over the unit-area sphere.
 
 *True by definition.* MSC 35J05 (Laplace operator, Helmholtz equation (reduced wave equation), Poisson equation). arXiv math.AP. Level 2: later undergraduate.
 
@@ -166,7 +166,7 @@
 
 ### The squared gradient turns the Dirichlet problem into minimization
 
-**Remember:** A harmonic function is perpendicular in energy to zero-boundary changes.
+**Remember:** The Dirichlet energy of u is half the integral of \|∇u\|² over the domain.
 
 *True by definition.* MSC 35J05 (Laplace operator, Helmholtz equation (reduced wave equation), Poisson equation), 35J25. arXiv math.AP. Level 2: later undergraduate.
 
@@ -182,7 +182,7 @@
 
 ### Unit flux gives the planar Laplacian a point source
 
-**Remember:** Unit outward flux means one unit of point source.
+**Remember:** A radial planar potential harmonic off the origin is a unit point source when its outward derivative integrates to 1 around each centered circle.
 
 *True by definition.* MSC 35J05 (Laplace operator, Helmholtz equation (reduced wave equation), Poisson equation). arXiv math.AP. Level 2: later undergraduate.
 
@@ -198,7 +198,7 @@
 
 ### Zero flux makes a harmonic sphere average constant
 
-**Remember:** No outward flux means the sphere average cannot change with radius.
+**Remember:** A twice continuously differentiable function is harmonic if its outward derivative integrates to 0 over every closed ball boundary in the domain.
 
 *True by definition.* MSC 35J05 (Laplace operator, Helmholtz equation (reduced wave equation), Poisson equation). arXiv math.AP. Level 2: later undergraduate.
 
@@ -216,7 +216,7 @@
 
 ### A weighted image through the sphere gives the ball Green function
 
-**Remember:** Sphere inversion puts the image outside and fixes its weight.
+**Remember:** For −Δ on the unit ball of ℝ³, the method of images pairs a unit source at y ≠ 0 with a weight −1/\|y\| image at y\* = y/\|y\|².
 
 *True by definition.* MSC 35J08 (Green's functions for elliptic equations), 35J05. arXiv math.AP. Level 2: later undergraduate.
 
@@ -234,7 +234,7 @@
 
 ### An opposite mirror charge gives the half-space Green function
 
-**Remember:** Equal distances and opposite signs cancel on the plane.
+**Remember:** The half-space method of images pairs a unit source above the boundary plane with an opposite mirror source below and sums their free-space potentials.
 
 *True by definition.* MSC 35J08 (Green's functions for elliptic equations), 35J05. arXiv math.AP. Level 2: later undergraduate.
 
@@ -252,7 +252,7 @@
 
 ### Constant Green function flux leaves one unknown boundary average
 
-**Remember:** Spread the unit flux evenly, and only the average remains.
+**Remember:** On a smooth bounded connected domain, a Neumann Green function G has ΔG a unit source and outward derivative 1/A on the boundary of area A.
 
 *True by definition.* MSC 35J08 (Green's functions for elliptic equations), 35J05. arXiv math.AP. Level 2: later undergraduate.
 
@@ -268,7 +268,7 @@
 
 ### Zero boundary values leave only one Green boundary term
 
-**Remember:** Set Green’s function to zero where the boundary data are known.
+**Remember:** At interior x, the Dirichlet Green function is the point-source solution at x minus a harmonic correction matching its boundary values.
 
 *True by definition.* MSC 35J08 (Green's functions for elliptic equations), 35J05. arXiv math.AP. Level 2: later undergraduate.
 
@@ -284,7 +284,7 @@
 
 ### Mean-zero normalization makes Neumann solutions unique
 
-**Remember:** Normal derivatives miss constants, so fix the mean.
+**Remember:** A mean-zero Neumann solution u on a smooth bounded domain Ω is harmonic with boundary outward normal derivative g and ∫\_Ω u = 0.
 
 *Rules out counterexamples.* MSC 35J25 (Boundary value problems for second-order elliptic equations). arXiv math.AP. Level 2: later undergraduate.
 
@@ -300,7 +300,7 @@
 
 ### A positive Gaussian spreads nonzero heat everywhere at once
 
-**Remember:** The Gaussian gives positive weight even to distant heat.
+**Remember:** For t &gt; 0, Gaussian heat evolution averages initial temperature against the positive Gaussian of covariance 2tI centered at the observation point.
 
 *True by definition.* MSC 35K05 (Heat equation). arXiv math.AP. Level 2: later undergraduate.
 
@@ -318,7 +318,7 @@
 
 ### A unit mass heat kernel conserves total heat
 
-**Remember:** Each point source gives back all its heat when integrated.
+**Remember:** The Gaussian heat solution adds unit-integral Gaussians centered at source points, weighted by the initial temperature at each source.
 
 *True by definition.* MSC 35K05 (Heat equation). arXiv math.AP. Level 2: later undergraduate.
 
@@ -334,7 +334,7 @@
 
 ### Concentrating Gaussian weights give back the initial temperature
 
-**Remember:** A unit heat weight contracts onto its starting point.
+**Remember:** The full-space heat kernel is an approximate identity: nonnegative integral-1 weights whose mass outside each neighborhood of 0 tends to 0 as time tends to 0.
 
 *True by definition.* MSC 35K05 (Heat equation). arXiv math.AP. Level 2: later undergraduate.
 
@@ -352,7 +352,7 @@
 
 ### Matching corner data let the half-line heat solution stay continuous
 
-**Remember:** At a corner, the two prescribed temperatures must agree.
+**Remember:** Initial values f and boundary values are compatible at a space-time corner when they agree there.
 
 *Rules out counterexamples.* MSC 35K05 (Heat equation), 35K20. arXiv math.AP. Level 2: later undergraduate.
 
@@ -368,7 +368,7 @@
 
 ### Nonnegative Robin coefficients keep the heat norm from growing
 
-**Remember:** A nonnegative Robin coefficient can only drain squared heat.
+**Remember:** A dissipative Robin condition sets outward normal derivative ∂u/∂n + αu = 0 on the boundary with α ≥ 0.
 
 *Rules out counterexamples.* MSC 35K05 (Heat equation), 35K20. arXiv math.AP. Level 2: later undergraduate.
 
@@ -384,7 +384,7 @@
 
 ### Projecting onto heat eigenfunctions separates even the forcing
 
-**Remember:** Each sine receives only its own part of the forcing.
+**Remember:** A mode coefficient of a function is its integral against a normalized sine eigenfunction s of −∂²/∂x², where s vanishes at the endpoints and −s″ = λs.
 
 *True by definition.* MSC 35K05 (Heat equation). arXiv math.AP. Level 2: later undergraduate.
 
@@ -400,7 +400,7 @@
 
 ### Reflection builds both half-line heat boundary conditions
 
-**Remember:** Odd reflection zeroes the value; even reflection zeroes the slope.
+**Remember:** On ℝ, bounded continuous f on \[0, ∞) has even reflection f(\|x\|) and odd reflection f(x) for x &gt; 0, −f(−x) for x &lt; 0, and 0 at 0.
 
 *True by definition.* MSC 35K05 (Heat equation). arXiv math.AP. Level 2: later undergraduate.
 
@@ -416,7 +416,7 @@
 
 ### The Gaussian integral smooths even bounded discontinuous heat data
 
-**Remember:** Differentiate the Gaussian, not the starting temperature.
+**Remember:** For t &gt; 0, heat evolution averages initial temperature against the smooth covariance-2tI Gaussian centered at the observation point.
 
 *True by definition.* MSC 35K05 (Heat equation). arXiv math.AP. Level 2: later undergraduate.
 
@@ -434,7 +434,7 @@
 
 ### The parabolic boundary leaves the final temperature free
 
-**Remember:** For heat flow, check the initial slice and the sides.
+**Remember:** The parabolic boundary of a closed space-time cylinder is its initial slice and spatial sides up to the final time, excluding the final interior.
 
 *Makes the theorem clean to state or prove.* MSC 35K05 (Heat equation). arXiv math.AP. Level 2: later undergraduate.
 
@@ -452,7 +452,7 @@
 
 ### Odd periodic extension gives a common period for fixed strings
 
-**Remember:** Two fixed-end reflections give one full wave period.
+**Remember:** The odd periodic extension of a function on \[0, L\] extends it to ℝ by odd reflection at both ends, making it odd and 2L-periodic with zero average.
 
 *True by definition.* MSC 35L05 (Wave equation), 35L20. arXiv math.AP. Level 2: later undergraduate.
 
@@ -470,7 +470,7 @@
 
 ### Shrinking energy balls prove that waves travel at finite speed
 
-**Remember:** Shrink the ball at wave speed and its energy cannot grow.
+**Remember:** For wave speed c, local energy at time t integrates (uₜ² + c²\|∇u\|²)/2 over the ball of radius c(T − t) around the observation point.
 
 *Makes the theorem clean to state or prove.* MSC 35L05 (Wave equation). arXiv math.AP. Level 2: later undergraduate.
 
@@ -488,7 +488,7 @@
 
 ### Spherical averaging leaves no wave tail in three dimensions
 
-**Remember:** A sphere’s average sees the sphere, not the ball inside.
+**Remember:** The spherical mean of a function at x and radius r is its average over the sphere of radius r centered at x.
 
 *Makes the theorem clean to state or prove.* MSC 35L05 (Wave equation). arXiv math.AP. Level 2: later undergraduate.
 
@@ -506,7 +506,7 @@
 
 ### Starting each wave response with velocity handles a time-dependent force
 
-**Remember:** Start a fresh velocity impulse for each moment of forcing.
+**Remember:** Duhamel’s integral integrates from s = 0 to t free waves started at time s with zero displacement and velocity equal to the force at s.
 
 *True by definition.* MSC 35L05 (Wave equation). arXiv math.AP. Level 2: later undergraduate.
 
@@ -522,7 +522,7 @@
 
 ### Wave coordinates split right and left
 
-**Remember:** Zero mixed derivative leaves one function of each coordinate.
+**Remember:** For wave speed c &gt; 0, the characteristic wave coordinates are ξ = x + ct and η = x − ct, constant along each family of wave lines.
 
 *True by definition.* MSC 35L05 (Wave equation). arXiv math.AP. Level 2: later undergraduate.
 
@@ -538,7 +538,7 @@
 
 ### Wave energy gives uniqueness from fixed boundary and initial data
 
-**Remember:** Zero wave energy keeps the difference frozen at zero.
+**Remember:** Wave energy for wave speed c is half the integral of uₜ² + c²\|∇u\|².
 
 *True by definition.* MSC 35L05 (Wave equation). arXiv math.AP. Level 2: later undergraduate.
 
@@ -556,7 +556,7 @@
 
 ### Weak wave solutions accept even discontinuous initial displacement
 
-**Remember:** Test the equation without differentiating the displacement.
+**Remember:** A weak wave solution of speed c &gt; 0 is locally integrable u on ℝ × (0, ∞) satisfying ∫u(φₜₜ − c²φₓₓ) = 0 for all smooth compactly supported φ there.
 
 *Makes the theorem clean to state or prove.* MSC 35L05 (Wave equation). arXiv math.AP. Level 2: later undergraduate.
 
@@ -572,7 +572,7 @@
 
 ### An a priori estimate for the adjoint gives weak solutions
 
-**Remember:** Bound φ by P\*φ, and Riesz supplies the solution.
+**Remember:** For linear differential P on open Ω with formal adjoint ⟨Pψ, φ⟩ = ⟨ψ, P\*φ⟩, u ∈ L²(Ω) weakly solves Pu = f when ⟨u, P\*φ⟩ = ⟨f, φ⟩ for all smooth compact-support φ.
 
 *True by definition. Confidence: medium.* MSC 35A01 (Existence problems for PDEs: global existence, local existence, non-existence), 46A22. arXiv math.AP. Level 3: graduate.
 
@@ -590,7 +590,7 @@
 
 ### Holmgren's theorem gives distribution uniqueness across noncharacteristic surfaces
 
-**Remember:** Analytic coefficients and a noncharacteristic surface give uniqueness for all solutions.
+**Remember:** A C¹ hypersurface Σ is noncharacteristic for P when its principal symbol, the top-order part with ∂ⱼ replaced by ξⱼ, is nonzero on nonzero covectors vanishing on Σ’s tangent space.
 
 *Rules out counterexamples.* MSC 35A02 (Uniqueness problems for PDEs: global uniqueness, local uniqueness, non-uniqueness), 35A10. arXiv math.AP. Level 3: graduate.
 
@@ -606,7 +606,7 @@
 
 ### Fundamental solutions solve forced equations by convolution
 
-**Remember:** Solve once for a point source, then convolve with the data.
+**Remember:** For a nonzero constant-coefficient linear differential operator P, a fundamental solution is a distribution E satisfying PE = δ.
 
 *True by definition.* MSC 35A08 (Fundamental solutions to PDEs), 46F10. arXiv math.AP. Level 3: graduate.
 
@@ -622,7 +622,7 @@
 
 ### Subtracting wave responses removes sources
 
-**Remember:** Subtract two responses to the same source and the source disappears.
+**Remember:** For a linear wave operator P, the causal propagator is the retarded minus advanced Green operator, each inverting P on smooth compact-support f into future or past.
 
 *True by definition.* MSC 35A08 (Fundamental solutions to PDEs), 53C50. arXiv math-ph, gr-qc. Level 3: graduate.
 
@@ -638,7 +638,7 @@
 
 ### Normal form guarantees analytic existence
 
-**Remember:** Solve for the top time derivative before counting power series coefficients.
+**Remember:** An analytic order-k equation is in normal form when it isolates the pure k-th time derivative in terms of derivatives of total order ≤ k and time order &lt; k.
 
 *Rules out counterexamples.* MSC 35A10 (Cauchy-Kovalevskaya theorems). arXiv math.AP. Level 3: graduate.
 
@@ -654,7 +654,7 @@
 
 ### Nehari minimizers solve the equation
 
-**Remember:** Nehari points are stationary along their own ray.
+**Remember:** The Nehari set of a twice continuously differentiable energy J on a real Banach space is all nonzero u with J′(u)\[u\] = 0.
 
 *True by definition.* MSC 35A15 (Variational methods applied to PDEs), 35B38. arXiv math.AP. Level 3: graduate.
 
@@ -672,7 +672,7 @@
 
 ### Separating tests ensure weak solvability
 
-**Remember:** One condition closes the range, and the other makes it dense.
+**Remember:** Continuous bilinear B on real Hilbert spaces is weakly coercive if sup<sub>‖v‖=1</sub> \|B(u,v)\| ≥ c‖u‖ for some c &gt; 0 and every nonzero v has B(u,v) ≠ 0 for some u.
 
 *Rules out counterexamples.* MSC 35A15 (Variational methods applied to PDEs). arXiv math.AP. Level 3: graduate.
 
@@ -690,7 +690,7 @@
 
 ### A parametrix transfers smoothness to solutions
 
-**Remember:** Apply the approximate inverse and the error is already smooth.
+**Remember:** A local left parametrix for smooth-coefficient P is a smoothness-preserving operator Q with QP = I + R, where R maps any distribution to a smooth function.
 
 *True by definition.* MSC 35A17 (Parametrices in context of PDEs). arXiv math.AP. Level 3: graduate.
 
@@ -708,7 +708,7 @@
 
 ### Wave front sets say when two distributions can be multiplied
 
-**Remember:** Record each singular point together with its bad directions.
+**Remember:** A distribution’s wave front set is the pairs (x, k), k ≠ 0, where no smooth cutoff equal to 1 near x gives Fourier decay faster than all powers in an open cone around k.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35A27 (Microlocal methods and methods of sheaf theory and homological algebra applied to PDEs), 46F10. arXiv math.AP. Level 3: graduate.
 
@@ -726,7 +726,7 @@
 
 ### Wave fronts project to singular support
 
-**Remember:** No bad directions means no singular point.
+**Remember:** Singular support is points with no smooth neighborhood; (x, k) with k ≠ 0 is off the wave front set if a cutoff 1 near x gives Fourier decay faster than all powers in a cone near k.
 
 *Makes the theorem clean to state or prove.* MSC 35A27 (Microlocal methods and methods of sheaf theory and homological algebra applied to PDEs). arXiv math.AP. Level 3: graduate.
 
@@ -744,7 +744,7 @@
 
 ### Wave fronts pull back as covectors
 
-**Remember:** Fourier directions pull back by the transpose derivative.
+**Remember:** Because k in a wave front pair (x, k) is a covector, tested by localized faster-than-power Fourier decay in a cone around k, a smooth coordinate change ψ moves k by the transpose of ψ′.
 
 *Makes the theorem clean to state or prove.* MSC 35A27 (Microlocal methods and methods of sheaf theory and homological algebra applied to PDEs). arXiv math.AP, math.DG. Level 3: graduate.
 
@@ -762,7 +762,7 @@
 
 ### Legendrian solutions are unions of characteristics
 
-**Remember:** Solve the equation by finding Legendrians inside its hypersurface.
+**Remember:** A Legendrian solution of F(x, ∂z/∂x, z) = 0 is an n-dimensional 1-jet submanifold in {F = 0} where dz − Σ pᵢ dxᵢ = 0.
 
 *True by definition.* MSC 35A30 (Geometric theory, characteristics, transformations in context of PDEs), 53D10, 35F20. arXiv math.AP, math.SG. Level 3: graduate.
 
@@ -780,7 +780,7 @@
 
 ### Principal symbols turn composition into multiplication
 
-**Remember:** Every derivative that hits a coefficient lowers the order on the input.
+**Remember:** With coefficients on the left, the principal symbol of an order-m operator is the degree-m part after replacing each ∂ⱼ by ξⱼ.
 
 *True by definition. Confidence: medium.* MSC 35A30 (Geometric theory, characteristics, transformations in context of PDEs). arXiv math.AP. Level 3: graduate.
 
@@ -796,7 +796,7 @@
 
 ### Compact divergence and curl make the dot product weakly continuous
 
-**Remember:** Divergence-free and curl-free oscillations are orthogonal, so their product averages out.
+**Remember:** Compensated compactness applies to weakly converging uₙ and vₙ whose div uₙ and curl vₙ lie in a compact subset of W⁻¹,ˢ.
 
 *Rules out counterexamples.* MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure), 46E35. arXiv math.AP. Level 3: graduate.
 
@@ -814,7 +814,7 @@
 
 ### Converging norms let two-scale limits pass through products
 
-**Remember:** If no norm is lost, the two-scale limit tells the whole story.
+**Remember:** Strong two-scale convergence in L² means ∫uε(x)φ(x, x/ε) dx → ∫∫u₀(x, y)φ(x, y) dy dx for smooth y-periodic φ and ‖uε‖ → ‖u₀‖.
 
 *Rules out counterexamples.* MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure). arXiv math.AP. Level 3: graduate.
 
@@ -832,7 +832,7 @@
 
 ### Flux-based H-convergence gives layered media the harmonic mean across layers
 
-**Remember:** Read the effective coefficient off the fluxes, not the averaged entries.
+**Remember:** Aₙ H-converges to A when, for every f, zero-boundary solutions uₙ of −div(Aₙ∇uₙ) = f satisfy uₙ → u and Aₙ∇uₙ → A∇u weakly for −div(A∇u) = f.
 
 *Makes the theorem clean to state or prove.* MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure), 74Q05. arXiv math.AP. Level 3: graduate.
 
@@ -850,7 +850,7 @@
 
 ### The cell energy places the effective matrix between harmonic and arithmetic means
 
-**Remember:** The effective energy is the cheapest periodic way to carry a slope.
+**Remember:** For symmetric periodic positive-definite A(y) on a unit cell, the effective matrix A\* gives A\*ξ·ξ = min ∫A(y)(ξ + ∇φ)·(ξ + ∇φ) dy over periodic φ.
 
 *True by definition. Confidence: medium.* MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure), 74Q20. arXiv math.AP. Level 3: graduate.
 
@@ -868,7 +868,7 @@
 
 ### The two-scale homogenized problem gives the effective equation in one limit
 
-**Remember:** Solve for the large scale and the cell scale together.
+**Remember:** The two-scale homogenized problem seeks (u, u₁) with u ∈ H¹₀(Ω) and y-periodic u₁ solving ∫∫A(y)(∇u + ∇y u₁)·(∇φ + ∇y φ₁) dy dx = ∫fφ dx for all test pairs (φ, φ₁).
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure), 35J15. arXiv math.AP. Level 3: graduate.
 
@@ -886,7 +886,7 @@
 
 ### Two-scale averages recover weak limits
 
-**Remember:** Ignore the fast coordinate in the test to average it in the limit.
+**Remember:** uε ∈ Lᵖ(Ω) two-scale converges to u(x, y) when ∫Ω uε(x)φ(x, x/ε) dx → ∫Ω∫ u(x, y)φ(x, y) dy dx for every smooth φ compactly supported in x and unit-periodic in y.
 
 *True by definition.* MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure), 35D30. arXiv math.AP. Level 3: graduate.
 
@@ -904,7 +904,7 @@
 
 ### Two-scale limits of gradients split into a gradient and a corrector
 
-**Remember:** Test against oscillating functions, and the limit remembers the microstructure.
+**Remember:** A sequence uε two-scale converges to u₀(x, y) when ∫uε(x)φ(x, x/ε) dx → ∫∫u₀(x, y)φ(x, y) dy dx for every smooth φ periodic in y.
 
 *Makes the theorem clean to state or prove.* MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure). arXiv math.AP. Level 3: graduate.
 
@@ -923,7 +923,7 @@
 
 ### Precompact orbits make LaSalle's invariance principle work in infinite dimensions
 
-**Remember:** Bounded is not enough; the orbit must not leak away.
+**Remember:** An orbit u(t) for t ≥ 0 is precompact if its closure is compact, and its ω-limit set holds all limits of u(tₙ) as tₙ → ∞.
 
 *Rules out counterexamples.* MSC 35B40 (Asymptotic behavior of solutions to PDEs), 37L15, 37L05. arXiv math.AP, math.DS. Level 3: graduate.
 
@@ -941,7 +941,7 @@
 
 ### A strict Lyapunov function makes the attractor a union of unstable sets
 
-**Remember:** Downhill all the way, every orbit runs between equilibria.
+**Remember:** A semigroup is gradient when it has a continuous Lyapunov function V that never increases along orbits and is constant on a complete orbit only when it is an equilibrium.
 
 *Makes the theorem clean to state or prove.* MSC 35B41 (Attractors), 37L30. arXiv math.AP, math.DS. Level 3: graduate.
 
@@ -960,7 +960,7 @@
 
 ### Asymptotic compactness gives global attractors without compact solution maps
 
-**Remember:** Compactness is needed only at the end of time.
+**Remember:** A semigroup S(t) is asymptotically compact when S(tₖ)xₖ has a convergent subsequence for every bounded sequence xₖ and times tₖ → ∞.
 
 *Makes the theorem clean to state or prove.* MSC 35B41 (Attractors), 37L30, 35L05. arXiv math.AP, math.DS. Level 3: graduate.
 
@@ -979,7 +979,7 @@
 
 ### Attracting all bounded sets makes the global attractor unique, maximal and connected
 
-**Remember:** Whatever stays bounded forever already lives inside the attractor.
+**Remember:** A global attractor of S(t) is a compact set A with S(t)A = A for all t ≥ 0 such that the largest distance from S(t)B to A tends to 0 for every bounded set B.
 
 *Rules out counterexamples.* MSC 35B41 (Attractors), 37L30. arXiv math.AP, math.DS. Level 3: graduate.
 
@@ -998,7 +998,7 @@
 
 ### Positive eigenvalues prevent negative responses
 
-**Remember:** Positive energy forces the negative part to vanish.
+**Remember:** The lowest Dirichlet eigenvalue of −Δ + V is the infimum of the energy ∫Ω (\|∇v\|² + Vv²) over v ∈ H¹₀(Ω) with ∫Ω v² = 1.
 
 *Rules out counterexamples.* MSC 35B50 (Maximum principles in context of PDEs), 35J10. arXiv math.AP. Level 3: graduate.
 
@@ -1014,7 +1014,7 @@
 
 ### The upper contact set turns the maximum principle into a volume count
 
-**Remember:** Count the slopes of planes resting on the graph.
+**Remember:** The upper contact set Γ⁺ of u on Ω consists of the points where u touches an affine function lying above u on all of Ω.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35B50 (Maximum principles in context of PDEs), 35J15, 35D40. arXiv math.AP. Level 3: graduate.
 
@@ -1033,7 +1033,7 @@
 
 ### Bounded mean oscillation is the endpoint space for Calderón–Zygmund second-derivative estimates
 
-**Remember:** Allow logarithmic spikes, and singular integrals stop losing control.
+**Remember:** A locally integrable function lies in BMO when its average distance from its own mean is bounded over all cubes.
 
 *Makes the theorem clean to state or prove.* MSC 35B65 (Smoothness and regularity of solutions to PDEs), 42B20, 35J05. arXiv math.AP, math.CA. Level 3: graduate.
 
@@ -1052,7 +1052,7 @@
 
 ### Bounded mean oscillation of log u gives Moser's Harnack inequality
 
-**Remember:** Log u barely oscillates, so small powers of u and 1/u balance.
+**Remember:** A function has bounded mean oscillation when its average distance from its own mean over every ball is bounded by a single constant.
 
 *Makes the theorem clean to state or prove.* MSC 35B65 (Smoothness and regularity of solutions to PDEs), 35J15, 42B35. arXiv math.AP. Level 3: graduate.
 
@@ -1073,7 +1073,7 @@
 
 ### Campanato's integral test for Hölder continuity gives Schauder estimates by comparison
 
-**Remember:** Fast-shrinking mean oscillation is Hölder continuity in disguise.
+**Remember:** A function u lies in the Campanato space of exponent λ when ∫\|u − m\|² ≤ C r<sup>λ</sup> on every ball of radius r with mean m and one constant C.
 
 *Makes the theorem clean to state or prove.* MSC 35B65 (Smoothness and regularity of solutions to PDEs), 35J15, 46E35. arXiv math.AP. Level 3: graduate.
 
@@ -1094,7 +1094,7 @@
 
 ### De Giorgi classes make Hölder continuity follow from Caccioppoli inequalities
 
-**Remember:** Energy bounds on every level set are all De Giorgi needs.
+**Remember:** A function u ∈ H¹ lies in a De Giorgi class with constant γ when every truncation (u − k)₊ has ∫\|∇(u − k)₊\|² on B\_ρ bounded by γ(R − ρ)⁻² ∫(u − k)₊² on B<sub>R</sub> for ρ &lt; R.
 
 *Makes the theorem clean to state or prove.* MSC 35B65 (Smoothness and regularity of solutions to PDEs), 35J15. arXiv math.AP. Level 3: graduate.
 
@@ -1106,13 +1106,13 @@
 
 **Wikipedia:** [Ennio De Giorgi](https://en.wikipedia.org/wiki/Ennio_De_Giorgi). It says: “De Giorgi proved that solutions of uniformly elliptic second-order equations of divergence form, with only measurable coefficients, were Hölder continuous.”
 
-**Paper or page:** [Elliptic equations with a singular drift from a weak Morrey space](https://arxiv.org/abs/2208.10909). It says: “Assume ±u ∈ DG(Ω). Then there exists μ ∈ (0,1) depending only on n, q, γ such that u ∈ C<sup>μ<sub>loc</sub></sup>(Ω)”
+**Paper or page:** [Elliptic equations with a singular drift from a weak Morrey space](https://arxiv.org/abs/2208.10909). It says: “Assume ±u ∈ DG(Ω). Then there exists μ ∈ (0,1) depending only on n, q, γ such that u ∈ C<sup>μ</sup><sub>loc</sub>(Ω)”
 
 **Sources:** none listed.
 
 ### Distance-weighted Hölder norms give interior Schauder estimates on every domain
 
-**Remember:** Weights that scale like derivatives make every ball look alike.
+**Remember:** The weighted interior norm multiplies each k-th derivative at x by boundary distance dₓᵏ and the second-derivative Hölder quotient by the smaller distance to power 2 + α.
 
 *Makes the theorem clean to state or prove.* MSC 35B65 (Smoothness and regularity of solutions to PDEs), 35B45, 35J15. arXiv math.AP. Level 3: graduate.
 
@@ -1130,7 +1130,7 @@
 
 ### Hölder continuous forcing makes the Newtonian potential twice differentiable
 
-**Remember:** A power of the distance tames the singular second-derivative kernel.
+**Remember:** A function f is α-Hölder continuous for 0 &lt; α ≤ 1 if \|f(x) − f(y)\| ≤ C\|x − y\|ᵅ everywhere, and its Newtonian potential convolves f with the Laplacian's fundamental solution.
 
 *Rules out counterexamples.* MSC 35B65 (Smoothness and regularity of solutions to PDEs), 35J05, 31B10. arXiv math.AP. Level 3: graduate.
 
@@ -1148,7 +1148,7 @@
 
 ### Closing the test space lets a harmonic function test itself
 
-**Remember:** Close the test space to let the unknown test itself.
+**Remember:** On a bounded open set, the zero-boundary Sobolev space H¹₀ is the completion of smooth compactly supported functions in the norm (∫u² + \|∇u\|²)<sup>½</sup>.
 
 *True by definition.* MSC 35D30 (Weak solutions to PDEs). arXiv math.AP. Level 3: graduate.
 
@@ -1164,7 +1164,7 @@
 
 ### Coercivity without symmetry solves divergence-free convection–diffusion weakly
 
-**Remember:** Coercivity looks only at the diagonal, so drift terms cost nothing.
+**Remember:** A bilinear form a on a Hilbert space V is coercive when a(u, u) ≥ c‖u‖² for some fixed c &gt; 0 and all u ∈ V.
 
 *Makes the theorem clean to state or prove.* MSC 35D30 (Weak solutions to PDEs), 35J25. arXiv math.AP. Level 3: graduate.
 
@@ -1180,7 +1180,7 @@
 
 ### Leray's weak solutions give global existence for the Navier–Stokes equations
 
-**Remember:** Ask only what the energy controls, and solutions exist for all time.
+**Remember:** A Leray solution of unforced Navier–Stokes on ℝ³ is a divergence-free weak solution attaining u(0) in L² with ‖u(t)‖₂² + 2ν∫ₛᵗ‖∇u‖₂² ≤ ‖u(s)‖₂² for s = 0 and a.e. s &gt; 0.
 
 *Makes the theorem clean to state or prove.* MSC 35D30 (Weak solutions to PDEs), 35Q30, 35A01. arXiv math.AP. Level 3: graduate.
 
@@ -1198,7 +1198,7 @@
 
 ### Monotonicity gives every p-Laplace Dirichlet problem exactly one weak solution
 
-**Remember:** Monotone maps cannot hide their limits behind oscillation.
+**Remember:** A map T from a reflexive Banach space X to its dual X\* is monotone when ⟨T(u) − T(v), u − v⟩ ≥ 0 for all u, v ∈ X.
 
 *Makes the theorem clean to state or prove.* MSC 35D30 (Weak solutions to PDEs), 35J92, 47H05. arXiv math.AP, math.FA. Level 3: graduate.
 
@@ -1217,7 +1217,7 @@
 
 ### Testing on all of H¹ builds the Neumann condition into weak solutions
 
-**Remember:** Free boundary values in the tests force the flux to vanish.
+**Remember:** A weak Neumann solution of −Δu + u = f is u ∈ H¹(Ω) satisfying ∫∇u·∇v + ∫uv = ∫fv for every v ∈ H¹(Ω) with free boundary values.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35D30 (Weak solutions to PDEs), 35J25. arXiv math.AP. Level 3: graduate.
 
@@ -1233,7 +1233,7 @@
 
 ### The weak formulation lets Lax–Milgram solve Poisson's equation
 
-**Remember:** Test against every v in the same space where you look for u.
+**Remember:** A weak Dirichlet solution of −Δu = f on bounded Ω is u ∈ H¹₀(Ω) satisfying ∫Ω ∇u·∇v = ∫Ω fv for every v ∈ H¹₀(Ω).
 
 *Makes the theorem clean to state or prove.* MSC 35D30 (Weak solutions to PDEs), 35J25, 46E35. arXiv math.AP. Level 3: graduate.
 
@@ -1251,7 +1251,7 @@
 
 ### Weak solutions and Weyl's lemma split existence from regularity
 
-**Remember:** Move every derivative onto the test, and ask nothing of u.
+**Remember:** A weak solution of Lu = 0 is a locally integrable function u satisfying ∫u·L\*φ = 0 for every smooth compactly supported test function φ.
 
 *Makes the theorem clean to state or prove.* MSC 35D30 (Weak solutions to PDEs), 35J05. arXiv math.AP. Level 3: graduate.
 
@@ -1269,7 +1269,7 @@
 
 ### Degenerate ellipticity makes every classical solution a viscosity solution
 
-**Remember:** A larger Hessian may only push the equation downward.
+**Remember:** F(x, r, p, X) = 0 is degenerate elliptic if F(x, r, p, X) ≥ F(x, r, p, Y) whenever Y − X is positive semidefinite, giving F ≤ 0 on C² tests above subsolutions.
 
 *Rules out counterexamples.* MSC 35D40 (Viscosity solutions to PDEs), 35J70. arXiv math.AP. Level 3: graduate.
 
@@ -1287,7 +1287,7 @@
 
 ### Moving-point limits preserve viscosity inequalities
 
-**Remember:** Let the evaluation point move with the touching test.
+**Remember:** The upper and lower half-relaxed limits of uε at x are limsup uε(y) and liminf uε(y) as ε → 0 and y → x together.
 
 *True by definition.* MSC 35D40 (Viscosity solutions to PDEs), 35B30. arXiv math.AP. Level 3: graduate.
 
@@ -1305,7 +1305,7 @@
 
 ### Semiconcavity rules out the extra almost-everywhere solutions of Hamilton–Jacobi equations
 
-**Remember:** Corners may point up, never down.
+**Remember:** A function u(x, t) is semiconcave when u(x + z, t) − 2u(x, t) + u(x − z, t) ≤ C(1 + 1/t)\|z\|² for all x, z and t &gt; 0.
 
 *Rules out counterexamples. Confidence: medium.* MSC 35D40 (Viscosity solutions to PDEs), 35F21, 35A02. arXiv math.AP. Level 3: graduate.
 
@@ -1323,7 +1323,7 @@
 
 ### Semidifferentials make viscosity solutions satisfy the equation where differentiable
 
-**Remember:** Slopes of planes above and below stand in for the gradient.
+**Remember:** Super/subdifferentials D⁺u(x), D⁻u(x) are slopes p bounding u(y) − u(x) − p·(y − x) above or below by o(\|y − x\|), with H ≤ 0 on D⁺u and H ≥ 0 on D⁻u for viscosity solutions.
 
 *True by definition.* MSC 35D40 (Viscosity solutions to PDEs), 35F21. arXiv math.AP. Level 3: graduate.
 
@@ -1341,7 +1341,7 @@
 
 ### Touching tests preserve maxima of subsolutions
 
-**Remember:** A test above the maximum is above whichever branch it touches.
+**Remember:** An upper semicontinuous u is a viscosity subsolution when every C² function touching u from above at a point gives a nonpositive value in the equation there.
 
 *True by definition.* MSC 35D40 (Viscosity solutions to PDEs). arXiv math.AP. Level 3: graduate.
 
@@ -1357,7 +1357,7 @@
 
 ### Viscosity solutions make nonsmooth solutions unique
 
-**Remember:** Smooth functions touching u lend it their derivatives.
+**Remember:** A continuous u is a viscosity solution of F(x, u, Du, D²u) = 0 when C² tests φ touching u from above give F(x, u(x), Dφ(x), D²φ(x)) ≤ 0 and from below give ≥ 0.
 
 *Rules out counterexamples.* MSC 35D40 (Viscosity solutions to PDEs), 35F21, 35J60. arXiv math.AP. Level 3: graduate.
 
@@ -1377,7 +1377,7 @@
 
 ### With distributions, every constant-coefficient operator has a fundamental solution
 
-**Remember:** A fundamental solution produces a unit point source when the operator acts.
+**Remember:** A fundamental solution of a constant-coefficient operator P(∂) on ℝⁿ is a distribution E solving P(∂)E = δ₀, where δ₀ sends test φ to φ(0).
 
 *Makes the theorem clean to state or prove.* MSC 35E05 (Fundamental solutions to PDEs and systems of PDEs with constant coefficients), 46F10. arXiv math.AP. Level 3: graduate.
 
@@ -1397,7 +1397,7 @@
 
 ### Transport along paths preserves every average
 
-**Remember:** Keep the values and the volume, and every average stays fixed.
+**Remember:** Transport by an invertible volume-preserving flow Φₜ carries u₀ along paths via uₜ(Φₜ(x)) = u₀(x) almost everywhere.
 
 *True by definition.* MSC 35F05 (Linear first-order PDEs). arXiv math.AP. Level 3: graduate.
 
@@ -1415,7 +1415,7 @@
 
 ### Bracket generation makes sums of squares of vector fields hypoelliptic
 
-**Remember:** Brackets reach the directions that the fields themselves miss.
+**Remember:** Hörmander's condition means smooth fields and repeated Lie brackets span each tangent space; hypoelliptic operators force distributions u smooth whenever Du is.
 
 *Rules out counterexamples.* MSC 35H10 (Hypoelliptic equations), 35S05. arXiv math.AP. Level 3: graduate.
 
@@ -1436,7 +1436,7 @@
 
 ### Complex zeros moving away from the reals characterize constant-coefficient hypoellipticity
 
-**Remember:** Hypoellipticity is visible in where the symbol's complex zeros go.
+**Remember:** Hörmander's condition says \|Im ζ\| → ∞ as ζ → ∞ on the complex zeros of a, and hypoellipticity makes a distribution u smooth on every open set where a(D)u is.
 
 *Makes the theorem clean to state or prove.* MSC 35H10 (Hypoelliptic equations), 35E20. arXiv math.AP. Level 3: graduate.
 
@@ -1457,7 +1457,7 @@
 
 ### Diophantine slopes make constant vector fields globally hypoelliptic on the torus
 
-**Remember:** Small divisors stay polynomially small only for badly approximable slopes.
+**Remember:** Real α is Diophantine if \|α − p/q\| &gt; C/qᵏ for some C &gt; 0, k and all rational p/q; globally hypoelliptic L on a compact manifold forces distributions u smooth when Lu is.
 
 *Rules out counterexamples.* MSC 35H10 (Hypoelliptic equations), 11J82. arXiv math.AP. Level 3: graduate.
 
@@ -1476,7 +1476,7 @@
 
 ### Hypoellipticity of a constant-coefficient operator is read off one fundamental solution
 
-**Remember:** Wherever Pu is smooth, u is smooth too.
+**Remember:** Linear operator P is hypoelliptic when u is smooth on every open set where Pu is; singular support is the complement of the largest open set where a distribution is smooth.
 
 *Makes the theorem clean to state or prove.* MSC 35H10 (Hypoelliptic equations), 35A08. arXiv math.AP. Level 3: graduate.
 
@@ -1494,7 +1494,7 @@
 
 ### Outgoing waves make Helmholtz solutions unique
 
-**Remember:** Outgoing waves satisfy a derivative condition that standing waves fail.
+**Remember:** A 3D Helmholtz solution u with k &gt; 0 satisfies the Sommerfeld radiation condition when r(∂u/∂r − iku) → 0 uniformly in direction as r → ∞.
 
 *Rules out counterexamples.* MSC 35J05 (Laplace operator, Helmholtz equation (reduced wave equation), Poisson equation). arXiv math.AP. Level 3: graduate.
 
@@ -1510,7 +1510,7 @@
 
 ### Below the mass-critical exponent the constrained Schrödinger energy is bounded below
 
-**Remember:** The exponent 2 + 4/N decides whether kinetic energy wins.
+**Remember:** On H¹(ℝᴺ), the mass sphere fixes ∫u² = m &gt; 0, and the mass-critical exponent is p = 2 + 4/N.
 
 *Makes the theorem clean to state or prove.* MSC 35J20 (Variational methods for second-order elliptic equations), 35Q55. arXiv math.AP. Level 3: graduate.
 
@@ -1528,7 +1528,7 @@
 
 ### Radial symmetry restores the compact embedding lost to translations
 
-**Remember:** A radial bump cannot slide away to infinity.
+**Remember:** In H¹(ℝᴺ) for N ≥ 2, square-integrable functions with square-integrable gradient are radial when they depend only on \|x\|.
 
 *Rules out counterexamples.* MSC 35J20 (Variational methods for second-order elliptic equations), 46E35. arXiv math.AP, math.FA. Level 3: graduate.
 
@@ -1546,7 +1546,7 @@
 
 ### Star-shaped domains admit no positive critical-exponent Dirichlet solutions
 
-**Remember:** Seen from its centre, a star-shaped boundary never turns its back.
+**Remember:** A bounded smooth domain Ω is star-shaped about the origin when every segment from the origin to a point of Ω stays inside Ω.
 
 *Rules out counterexamples.* MSC 35J20 (Variational methods for second-order elliptic equations), 35B33, 35J61. arXiv math.AP. Level 3: graduate.
 
@@ -1567,7 +1567,7 @@
 
 ### Strict subadditivity rules out splitting in concentration–compactness
 
-**Remember:** Mass can spread out, split apart, or stay together.
+**Remember:** For the infimum I(m) of energy E over u ∈ H¹(ℝᴺ) with ∫u² = m, I is strictly subadditive when I(m) &lt; I(a) + I(m − a) for all 0 &lt; a &lt; m.
 
 *Makes the theorem clean to state or prove.* MSC 35J20 (Variational methods for second-order elliptic equations), 35A15, 35Q55. arXiv math.AP. Level 3: graduate.
 
@@ -1587,7 +1587,7 @@
 
 ### The Ambrosetti–Rabinowitz condition makes Palais–Smale sequences bounded
 
-**Remember:** Superlinear growth pays for itself in every Palais–Smale sequence.
+**Remember:** With F(x,s) = ∫₀ˢ f(x,t)dt, Ambrosetti–Rabinowitz requires 0 &lt; θF ≤ sf for some θ &gt; 2 and large \|s\|, and a Palais–Smale sequence has J(uₙ) bounded with J′(uₙ) → 0.
 
 *Makes the theorem clean to state or prove.* MSC 35J20 (Variational methods for second-order elliptic equations), 58E05, 35J61. arXiv math.AP. Level 3: graduate.
 
@@ -1607,7 +1607,7 @@
 
 ### Vanishing local mass forces bounded H¹ sequences to vanish in Lᵖ
 
-**Remember:** If no unit ball keeps any mass, the nonlinear terms disappear.
+**Remember:** A sequence uₙ in H¹(ℝᴺ) vanishes when the supremum over all centres y of ∫\|uₙ\|² on the unit ball around y tends to zero.
 
 *Makes the theorem clean to state or prove.* MSC 35J20 (Variational methods for second-order elliptic equations), 46E35, 35A15. arXiv math.AP, math.FA. Level 3: graduate.
 
@@ -1625,7 +1625,7 @@
 
 ### Γ-convergence turns the diffuse Allen–Cahn energy into perimeter
 
-**Remember:** A lower bound along every sequence, and one sequence that attains it.
+**Remember:** Energies Fε Γ-converge to F when F(u) ≤ liminf Fε(uε) for all uε → u and every u is the limit of some uε with Fε(uε) → F(u).
 
 *Makes the theorem clean to state or prove.* MSC 35J20 (Variational methods for second-order elliptic equations), 49J45, 49Q20. arXiv math.AP, math.OC. Level 3: graduate.
 
@@ -1643,7 +1643,7 @@
 
 ### Convex domains give H² Dirichlet solutions, which reentrant corners destroy
 
-**Remember:** Outward bulging boundaries can only shrink the Hessian.
+**Remember:** A convex domain contains the segment between any two of its points, so every principal curvature at any smooth boundary point is nonnegative.
 
 *Rules out counterexamples.* MSC 35J25 (Boundary value problems for second-order elliptic equations), 35B65, 35J05. arXiv math.AP. Level 3: graduate.
 
@@ -1661,7 +1661,7 @@
 
 ### Defining boundary data as traces makes the Dirichlet problem solvable exactly
 
-**Remember:** Allowed boundary data are exactly what finite-energy functions leave behind.
+**Remember:** On a bounded Lipschitz domain Ω, H½(∂Ω) consists of traces of H¹(Ω) functions, normed by the smallest H¹(Ω) norm among functions with that trace.
 
 *True by definition.* MSC 35J25 (Boundary value problems for second-order elliptic equations), 46E35, 35D30. arXiv math.AP, math.FA. Level 3: graduate.
 
@@ -1677,7 +1677,7 @@
 
 ### Gårding's inequality gives the Fredholm alternative for nonsymmetric Dirichlet problems
 
-**Remember:** A large enough shift makes any elliptic energy positive.
+**Remember:** On H¹₀, bilinear form B satisfies Gårding's inequality when B\[u, u\] ≥ β‖∇u‖² − γ‖u‖² with β &gt; 0, so shifting by γ(u, v) makes it coercive.
 
 *Makes the theorem clean to state or prove.* MSC 35J25 (Boundary value problems for second-order elliptic equations), 47A53, 35D30. arXiv math.AP, math.FA. Level 3: graduate.
 
@@ -1695,7 +1695,7 @@
 
 ### Oblique boundary directions let Hopf's lemma prove uniqueness for derivative conditions
 
-**Remember:** A direction that never runs along the boundary sees the normal slope.
+**Remember:** A boundary vector field β is oblique when β · ν &gt; 0 everywhere for the outward unit normal ν.
 
 *Makes the theorem clean to state or prove.* MSC 35J25 (Boundary value problems for second-order elliptic equations), 35B50. arXiv math.AP. Level 3: graduate.
 
@@ -1713,7 +1713,7 @@
 
 ### The interior ball condition makes Hopf's boundary lemma hold without exceptions
 
-**Remember:** A ball touching the boundary forces a nonconstant solution to slope there.
+**Remember:** A domain satisfies the interior ball condition at a boundary point x₀ when some open ball inside the domain has x₀ on its boundary sphere.
 
 *Rules out counterexamples.* MSC 35J25 (Boundary value problems for second-order elliptic equations), 35B50. arXiv math.AP. Level 3: graduate.
 
@@ -1731,7 +1731,7 @@
 
 ### Allowing merely measurable coefficients brings Hilbert's nineteenth problem within De Giorgi's theorem
 
-**Remember:** Differentiate once and the nonlinear problem becomes a rough linear one.
+**Remember:** The equation div(A∇u) = 0 has bounded measurable coefficients when measurable A(x) satisfies λ\|ξ\|² ≤ A(x)ξ·ξ ≤ Λ\|ξ\|² for all ξ with constants 0 &lt; λ ≤ Λ.
 
 *Makes the theorem clean to state or prove.* MSC 35J60 (Nonlinear elliptic equations), 49N60, 35B65. arXiv math.AP, math.OC. Level 3: graduate.
 
@@ -1751,7 +1751,7 @@
 
 ### Weak flux needs only traces
 
-**Remember:** Two extensions differ by a function with zero boundary values.
+**Remember:** When F and div F are square-integrable, the outward flux against trace g is ∫(F·∇v + v div F) for any extension v with trace g and square-integrable value and weak gradient.
 
 *True by definition. Confidence: medium.* MSC 35J67 (Boundary values of solutions to elliptic equations and elliptic systems), 46E35. arXiv math.AP. Level 3: graduate.
 
@@ -1767,7 +1767,7 @@
 
 ### An obstacle minimizer is harmonic off contact
 
-**Remember:** Where there is room to move both ways, the Laplacian vanishes.
+**Remember:** An obstacle problem solution minimizes ∫ \|∇v\|² over Ω among functions v ∈ g + H¹₀(Ω) with v ≥ ψ almost everywhere.
 
 *True by definition.* MSC 35J86 (Unilateral problems for linear elliptic equations and variational inequalities with linear elliptic operators). arXiv math.AP. Level 3: graduate.
 
@@ -1783,7 +1783,7 @@
 
 ### Fichera's variational inequality gives the Signorini contact problem a unique solution
 
-**Remember:** One inequality replaces a boundary condition that must choose between two cases.
+**Remember:** Fichera's variational inequality defines a Signorini weak solution as a displacement not entering the surface whose energy has nonnegative derivative toward every admissible one.
 
 *Makes the theorem clean to state or prove.* MSC 35J86 (Unilateral problems for linear elliptic equations and variational inequalities with linear elliptic operators), 74M15. arXiv math.AP. Level 3: graduate.
 
@@ -1799,7 +1799,7 @@
 
 ### Obstacle solutions are energy projections, so they depend Lipschitz-continuously on the force
 
-**Remember:** The membrane over an obstacle is the free membrane's nearest admissible shape.
+**Remember:** With inner product ∫∇v·∇z on H¹₀(Ω), the obstacle problem with force f minimizes ½∫\|∇v\|² − ⟨f, v⟩ over the closed convex set of v ≥ ψ.
 
 *True by definition.* MSC 35J86 (Unilateral problems for linear elliptic equations and variational inequalities with linear elliptic operators), 49J40. arXiv math.AP. Level 3: graduate.
 
@@ -1819,7 +1819,7 @@
 
 ### Sorting competitors orders obstacle solutions
 
-**Remember:** Sort the competitors to sort the obstacle solutions.
+**Remember:** The obstacle problem minimizes ∫\|∇v\|² among competitors having the given boundary values, staying above ψ, and having square-integrable value and weak first derivatives.
 
 *True by definition. Confidence: medium.* MSC 35J86 (Unilateral problems for linear elliptic equations and variational inequalities with linear elliptic operators), 35B51. arXiv math.AP. Level 3: graduate.
 
@@ -1835,7 +1835,7 @@
 
 ### The least superharmonic majorant makes obstacle solutions 1-Lipschitz in the obstacle
 
-**Remember:** Lift the competitor by a constant and it still clears the obstacle.
+**Remember:** The obstacle solution is the smallest weakly superharmonic function, meaning −Δv ≥ 0, lying above obstacle ψ and at least g on the boundary.
 
 *True by definition.* MSC 35J86 (Unilateral problems for linear elliptic equations and variational inequalities with linear elliptic operators), 35B51. arXiv math.AP. Level 3: graduate.
 
@@ -1855,7 +1855,7 @@
 
 ### Upward pushes stay admissible, so obstacle solutions are superharmonic everywhere
 
-**Remember:** A membrane held up from below can only bend downward.
+**Remember:** An obstacle solution minimizes ∫\|∇v\|² among functions with the given boundary data staying above ψ, so adding εφ with φ ≥ 0 and zero boundary values stays admissible.
 
 *True by definition.* MSC 35J86 (Unilateral problems for linear elliptic equations and variational inequalities with linear elliptic operators), 31B05. arXiv math.AP. Level 3: graduate.
 
@@ -1873,7 +1873,7 @@
 
 ### Writing a variational inequality as a projection fixed point proves Stampacchia's theorem
 
-**Remember:** Step along the force, then snap back onto the convex set.
+**Remember:** On nonempty closed convex K in a real Hilbert space, u ∈ K solves the variational inequality a(u, v − u) ≥ ⟨f, v − u⟩ for all v ∈ K, equivalently u = P(u − ρ(Au − f)) for ρ &gt; 0.
 
 *True by definition.* MSC 35J86 (Unilateral problems for linear elliptic equations and variational inequalities with linear elliptic operators), 49J40. arXiv math.AP, math.FA. Level 3: graduate.
 
@@ -1891,7 +1891,7 @@
 
 ### Weak solutions let the p-torsion problem have its explicit solution
 
-**Remember:** A smooth flux can come from a nonsmooth function.
+**Remember:** A weak solution of −div(\|∇u\|ᵖ⁻²∇u) = f with Sobolev zero boundary values has p-integrable gradient and satisfies ∫\|∇u\|ᵖ⁻²∇u·∇φ = ∫fφ for every test function φ.
 
 *Makes the theorem clean to state or prove.* MSC 35J92 (Quasilinear elliptic equations with p-Laplacian), 35D30, 35J70. arXiv math.AP. Level 3: graduate.
 
@@ -1907,7 +1907,7 @@
 
 ### Absolute minimization rejects hidden slopes
 
-**Remember:** A global slope can hide a bump that local tests see.
+**Remember:** A Lipschitz extension u is absolutely minimizing when on every relatively compact open set V, no Lipschitz v equal to u on ∂V has a smaller Lipschitz constant on V.
 
 *Rules out counterexamples.* MSC 35J94 (Elliptic equations with infinity-Laplacian), 35D40. arXiv math.AP. Level 3: graduate.
 
@@ -1925,7 +1925,7 @@
 
 ### Brenier solutions solve the second boundary value problem for any densities
 
-**Remember:** Solve the equation by moving mass, not by differentiating.
+**Remember:** For probability densities f on X and g on Y, a Brenier solution of det D²u = f/g(∇u) is a convex function u whose gradient sends X to Y and pushes f to g.
 
 *Makes the theorem clean to state or prove.* MSC 35J96 (Monge-Ampère equations), 49Q22. arXiv math.AP. Level 3: graduate.
 
@@ -1944,7 +1944,7 @@
 
 ### Cones above the graph give the Aleksandrov maximum principle
 
-**Remember:** A deep point forces a fat cone of slopes.
+**Remember:** The Aleksandrov Monge–Ampère measure of a convex function ψ assigns to each set S the volume \|∂ψ(S)\| of slopes of planes touching ψ from below on S.
 
 *True by definition.* MSC 35J96 (Monge-Ampère equations), 35B50. arXiv math.AP. Level 3: graduate.
 
@@ -1962,7 +1962,7 @@
 
 ### Convexity picks one Monge–Ampère branch
 
-**Remember:** A positive determinant alone does not make a function convex.
+**Remember:** A convex solution of det D²u = f has positive semidefinite matrix D²u at every point, making it positive definite and the equation elliptic when f &gt; 0.
 
 *Rules out counterexamples.* MSC 35J96 (Monge-Ampère equations). arXiv math.AP. Level 3: graduate.
 
@@ -1978,7 +1978,7 @@
 
 ### Gradient images turn the Monge–Ampère comparison principle into a volume count
 
-**Remember:** The lower convex function must tilt through every slope.
+**Remember:** The Aleksandrov Monge–Ampère measure of a convex function u gives each Borel set E the volume of ∂u(E), the slopes of planes touching the graph of u from below on E.
 
 *True by definition.* MSC 35J96 (Monge-Ampère equations), 35B51. arXiv math.AP. Level 3: graduate.
 
@@ -1996,7 +1996,7 @@
 
 ### Strictly convex domains let Aleksandrov solutions take any continuous boundary values
 
-**Remember:** No flat boundary sides, so no forced convex boundary data.
+**Remember:** A bounded convex domain is strictly convex if its boundary contains no line segment; the Aleksandrov measure of convex u gives E the volume of slopes touching u from below on E.
 
 *Rules out counterexamples. Confidence: medium.* MSC 35J96 (Monge-Ampère equations), 35J25. arXiv math.AP. Level 3: graduate.
 
@@ -2014,7 +2014,7 @@
 
 ### Fourier heat multipliers make successive heating times add
 
-**Remember:** Multiplying the heat multipliers adds the two times in their exponents.
+**Remember:** Heat flow for t ≥ 0 on square-integrable functions on ℝⁿ multiplies the Fourier transform, using kernel exp(−ix·ξ), by exp(−t\|ξ\|²).
 
 *True by definition. Confidence: medium.* MSC 35K05 (Heat equation), 35K08, 47D06. arXiv math.AP. Level 3: graduate.
 
@@ -2030,7 +2030,7 @@
 
 ### Growth bounds restore heat uniqueness
 
-**Remember:** Control the growth at infinity to rule out heat from nowhere.
+**Remember:** A heat solution has Gaussian-bounded growth when each finite T has A, B &gt; 0 with \|u(x,t)\| ≤ A exp(B\|x\|²) for all x and 0 ≤ t ≤ T.
 
 *Rules out counterexamples.* MSC 35K05 (Heat equation). arXiv math.AP. Level 3: graduate.
 
@@ -2046,7 +2046,7 @@
 
 ### Nonnegativity alone makes heat solutions unique without a growth bound
 
-**Remember:** A temperature that never goes negative cannot come from nowhere.
+**Remember:** A solution of ∂u/∂t = Δu on ℝⁿ × (0, T) is nonnegative if u ≥ 0 everywhere, with no growth bound assumed as \|x\| → ∞.
 
 *Rules out counterexamples.* MSC 35K05 (Heat equation), 35A02, 35K10. arXiv math.AP. Level 3: graduate.
 
@@ -2064,7 +2064,7 @@
 
 ### Path weights order heat solutions
 
-**Remember:** More absorption gives less weight to every path.
+**Remember:** The Feynman–Kac formula solves the heat equation with absorption V and data g via u(x,t) = 𝔼\[g(Bₜ) exp(−∫₀ᵗ V(Bₛ) ds)\] for Brownian B from x of variance 2s.
 
 *True by definition.* MSC 35K05 (Heat equation). arXiv math.AP. Level 3: graduate.
 
@@ -2082,7 +2082,7 @@
 
 ### Self-adjoint heat kernels are symmetric
 
-**Remember:** Taking the adjoint swaps the two positions in a real heat kernel.
+**Remember:** The heat kernel of P in L²(M, μ) is the function K(t,x,y) satisfying (exp(−tP)f)(x) = ∫ K(t,x,y)f(y) dμ(y) for all t &gt; 0.
 
 *True by definition. Confidence: medium.* MSC 35K08 (Heat kernel), 35P05. arXiv math.AP. Level 3: graduate.
 
@@ -2098,7 +2098,7 @@
 
 ### A time derivative in the dual space makes weak parabolic solutions continuous
 
-**Remember:** Put the derivative in the dual, and energy has meaning.
+**Remember:** A weak parabolic solution on Ω lies in L²(0,T; H¹₀(Ω)) with time derivative u′ in L²(0,T; H⁻¹(Ω)), valued in the dual H⁻¹ of H¹₀.
 
 *Makes the theorem clean to state or prove.* MSC 35K10 (Second-order parabolic equations), 35D30. arXiv math.AP. Level 3: graduate.
 
@@ -2116,7 +2116,7 @@
 
 ### A waiting time makes the parabolic Harnack inequality true
 
-**Remember:** Heat needs time to spread before the low points catch up.
+**Remember:** The parabolic Harnack inequality bounds a nonnegative solution's supremum on compact K at t − τ by C times its infimum on K at t for fixed τ &gt; 0.
 
 *Rules out counterexamples.* MSC 35K10 (Second-order parabolic equations), 35B09. arXiv math.AP. Level 3: graduate.
 
@@ -2134,7 +2134,7 @@
 
 ### Lions's theorem solves parabolic problems where Lax–Milgram cannot apply
 
-**Remember:** Test functions carry the coercivity, so solutions need not.
+**Remember:** For Hilbert H and stronger-normed V ⊂ H, B on H × V is coercive on V when B(v,v) ≥ α‖v‖<sub>V</sub><sup>2</sup> for some α &gt; 0 on V and each B(·,v) is continuous on H.
 
 *Makes the theorem clean to state or prove.* MSC 35K10 (Second-order parabolic equations), 35D30. arXiv math.AP. Level 3: graduate.
 
@@ -2152,7 +2152,7 @@
 
 ### The resolvent integral makes analytic semigroups smooth at every positive time
 
-**Remember:** Along the sector's edges exp(λt) decays, so everything converges.
+**Remember:** A is sectorial if ‖(λ − A)⁻¹‖ ≤ C/\|λ − ω\| on a sector at ω wider than a half-plane, giving exp(tA) = (1/2πi)∫ exp(λt)(λ − A)⁻¹ dλ in that sector.
 
 *True by definition.* MSC 35K10 (Second-order parabolic equations), 47D06, 35K90. arXiv math.AP, math.FA. Level 3: graduate.
 
@@ -2170,7 +2170,7 @@
 
 ### A backward heat kernel weight proves Fujita blow-up below 1 + 2/n
 
-**Remember:** Run a heat kernel backward, and diffusion drops out.
+**Remember:** For u solving ∂u/∂t = Δu + uᵖ on ℝⁿ and τ &gt; 0, the backward heat kernel weight G(x, τ − t) defines w(t) = ∫ u(x,t)G(x, τ − t) dx from the unit-mass Gaussian G.
 
 *Makes the theorem clean to state or prove.* MSC 35K55 (Nonlinear parabolic equations), 35B44, 35B33. arXiv math.AP. Level 3: graduate.
 
@@ -2188,7 +2188,7 @@
 
 ### Minimizing steps pay for movement
 
-**Remember:** Doing nothing is always a candidate and costs no movement.
+**Remember:** A minimizing-movement step of step τ for E sends ρ to a same-mass, finite-second-moment σ minimizing E(σ) + W₂(ρ,σ)²/(2τ) for transport distance W₂.
 
 *True by definition.* MSC 35K55 (Nonlinear parabolic equations). arXiv math.AP. Level 3: graduate.
 
@@ -2206,7 +2206,7 @@
 
 ### Weak solutions let the Barenblatt profile solve the porous medium equation
 
-**Remember:** Let the test function carry the derivatives across the edge.
+**Remember:** For m &gt; 1, a weak solution of ∂u/∂t = Δ(uᵐ) is a nonnegative u with ∫∫(u ∂φ/∂t + uᵐ Δφ) dx dt = 0 for all smooth compactly supported φ on ℝⁿ × (0, ∞).
 
 *Makes the theorem clean to state or prove.* MSC 35K65 (Degenerate parabolic equations), 35K55, 35D30. arXiv math.AP. Level 3: graduate.
 
@@ -2224,7 +2224,7 @@
 
 ### Accretive time steps preserve contraction
 
-**Remember:** Each step is nonexpansive, so their limit cannot expand.
+**Remember:** A is accretive if ‖u − v‖ ≤ ‖u − v + h(Au − Av)‖ for all h &gt; 0, maximal if u + hAu reaches every value, and a mild solution is the limit of n steps of length t/n.
 
 *True by definition.* MSC 35K90 (Abstract parabolic equations), 35B30. arXiv math.AP. Level 3: graduate.
 
@@ -2242,7 +2242,7 @@
 
 ### Relabeling curves preserves curvature motion
 
-**Remember:** An increasing relabeling leaves the unit normal unchanged.
+**Remember:** Level-set mean curvature flow evolves u by ∂u/∂t = \|∇u\| div n with unit normal n = ∇u/\|∇u\| where ∇u ≠ 0, moving each level set at its mean curvature.
 
 *True by definition.* MSC 35K93 (Quasilinear parabolic equations with mean curvature operator). arXiv math.AP. Level 3: graduate.
 
@@ -2260,7 +2260,7 @@
 
 ### A form-defined Dirichlet Laplacian solves waves on every open set
 
-**Remember:** The energy form defines the operator, so rough boundaries cost nothing.
+**Remember:** On any open Ω ⊆ ℝⁿ, the Dirichlet Laplacian A ≥ 0 is the self-adjoint operator defined by the quadratic form ∫\|∇u\|² on H¹₀(Ω), needing no smooth boundary.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35L05 (Wave equation), 35L20, 47D09. arXiv math.AP, math.FA. Level 3: graduate.
 
@@ -2276,7 +2276,7 @@
 
 ### Duhamel mild solutions are exactly the weak solutions of forced waves
 
-**Remember:** Write the solution as the formula, then the formula is the solution.
+**Remember:** For U′ = 𝒜U + F with 𝒜 generating a strongly continuous group S(t), a mild solution is given by Duhamel's formula U(t) = S(t)U₀ + ∫₀ᵗ S(t − s)F(s) ds.
 
 *True by definition. Confidence: medium.* MSC 35L05 (Wave equation), 47D06, 35D30. arXiv math.AP, math.FA. Level 3: graduate.
 
@@ -2294,7 +2294,7 @@
 
 ### Exponential type of the wave multipliers gives finite speed via Paley–Wiener
 
-**Remember:** Growth rate in imaginary directions measures how far waves travel.
+**Remember:** An entire F on ℂⁿ has exponential type R if \|F(ζ)\| ≤ C(1 + \|ζ\|)ᴺ exp(R\|Im ζ\|) for some C, N, while wave multipliers cos(t\|ξ\|), sin(t\|ξ\|)/\|ξ\| evolve Fourier data.
 
 *True by definition.* MSC 35L05 (Wave equation), 42B10, 46F12. arXiv math.AP. Level 3: graduate.
 
@@ -2310,7 +2310,7 @@
 
 ### Real wave speeds need independent modes
 
-**Remember:** Real speeds alone do not separate the waves.
+**Remember:** A constant-coefficient system ∂ₜu + A∂ₓu = 0 is strongly hyperbolic when the real matrix A has a real eigenbasis, splitting it into scalar waves.
 
 *Rules out counterexamples.* MSC 35L40 (First-order hyperbolic systems). arXiv math.AP. Level 3: graduate.
 
@@ -2326,7 +2326,7 @@
 
 ### Rewriting variable-coefficient waves as symmetric systems gives energy estimates
 
-**Remember:** Symmetric coefficients let one integration by parts control the energy.
+**Remember:** A system A⁰∂ₜU + Σ Aʲ∂ⱼU + BU = F is symmetric hyperbolic when every Aʲ is symmetric and A⁰ ≥ cI for some c &gt; 0, capturing waves via U = (u, ∂ₜu, ∇u).
 
 *True by definition. Confidence: medium.* MSC 35L45 (Initial value problems for first-order hyperbolic systems), 35L15, 35B45. arXiv math.AP. Level 3: graduate.
 
@@ -2344,7 +2344,7 @@
 
 ### Strict hyperbolicity makes the Cauchy problem stable under lower-order terms
 
-**Remember:** Distinct speeds keep lower-order terms harmless.
+**Remember:** A constant s × s system ∂ₜu + A∂ₓu + Bu = 0 is strictly hyperbolic when A has s distinct real eigenvalues, and weakly hyperbolic if real eigenvalues may repeat.
 
 *Rules out counterexamples.* MSC 35L45 (Initial value problems for first-order hyperbolic systems), 35R25. arXiv math.AP. Level 3: graduate.
 
@@ -2360,7 +2360,7 @@
 
 ### A strictly convex entropy symmetrizes the system and gives local smooth solutions
 
-**Remember:** Multiplying by the entropy Hessian makes every flux matrix symmetric.
+**Remember:** A strictly convex entropy for uₜ + Σ ∂ⱼfʲ(u) = 0 is a function η with positive definite Hessian D²η and entropy fluxes qʲ satisfying ∇qʲ = ∇η Dfʲ.
 
 *True by definition.* MSC 35L65 (Hyperbolic conservation laws), 35L45. arXiv math.AP. Level 3: graduate.
 
@@ -2379,7 +2379,7 @@
 
 ### Convex entropies make vanishing viscosity limits satisfy every entropy inequality
 
-**Remember:** Viscosity always burns entropy; convexity fixes the sign.
+**Remember:** A bounded u is an entropy solution of uₜ + f(u)ₓ = 0 if η(u)ₜ + q(u)ₓ ≤ 0 distributionally for every entropy pair with η″ ≥ 0 and q′ = η′f′.
 
 *True by definition.* MSC 35L65 (Hyperbolic conservation laws), 35D30. arXiv math.AP. Level 3: graduate.
 
@@ -2397,7 +2397,7 @@
 
 ### Independent wave directions make Lax's Riemann problem an inverse function problem
 
-**Remember:** n wave curves with independent tangents span a neighbourhood.
+**Remember:** In a strictly hyperbolic system, the k-wave curve through uₗ is the set of states joined to uₗ by one admissible k-wave: shock, rarefaction, or contact.
 
 *Makes the theorem clean to state or prove.* MSC 35L65 (Hyperbolic conservation laws), 35L67. arXiv math.AP. Level 3: graduate.
 
@@ -2415,7 +2415,7 @@
 
 ### Linear degeneracy makes jumps travel at the characteristic speed
 
-**Remember:** Constant speed along the eigencurve means the jump never steepens.
+**Remember:** The k-th field of a hyperbolic system is linearly degenerate if ∇λₖ · rₖ = 0 everywhere, so λₖ stays constant along curves tangent to rₖ.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35L65 (Hyperbolic conservation laws), 35L67. arXiv math.AP. Level 3: graduate.
 
@@ -2433,7 +2433,7 @@
 
 ### L¹ contraction and translation invariance stop total variation from growing
 
-**Remember:** Total variation compares a function with its own shifts.
+**Remember:** The total variation of locally integrable v on ℝ is the supremum over h ≠ 0 of ‖v(· + h) − v‖ in L¹ divided by \|h\|.
 
 *True by definition.* MSC 35L65 (Hyperbolic conservation laws), 26A45. arXiv math.AP. Level 3: graduate.
 
@@ -2451,7 +2451,7 @@
 
 ### Oleinik's one-sided bound puts every entropy solution in BV immediately
 
-**Remember:** Allowed to fall freely, but rising only at a bounded slope.
+**Remember:** A solution of uₜ + f(u)ₓ = 0 satisfies Oleinik's condition if u(x + z, t) − u(x, t) ≤ Cz/t for all z, t &gt; 0, allowing only downward jumps.
 
 *Rules out counterexamples.* MSC 35L65 (Hyperbolic conservation laws), 35L67. arXiv math.AP. Level 3: graduate.
 
@@ -2469,7 +2469,7 @@
 
 ### Relative entropy makes smooth solutions unique among entropy weak solutions
 
-**Remember:** Subtract the tangent plane and only a quadratic distance remains.
+**Remember:** For a strictly convex entropy η, the relative entropy η(u\|v) = η(u) − η(v) − ∇η(v)(u − v) measures its gap above the tangent plane at v.
 
 *Makes the theorem clean to state or prove.* MSC 35L65 (Hyperbolic conservation laws), 35B35. arXiv math.AP. Level 3: graduate.
 
@@ -2488,7 +2488,7 @@
 
 ### Riemann invariants turn every 2×2 hyperbolic system into two transport equations
 
-**Remember:** A left eigenvector that is a gradient gives a quantity carried unchanged.
+**Remember:** A k-Riemann invariant of uₜ + A(u)uₓ = 0 is a function wₖ whose gradient is a left eigenvector of A for the eigenvalue λₖ.
 
 *Makes the theorem clean to state or prove.* MSC 35L65 (Hyperbolic conservation laws), 35L40. arXiv math.AP. Level 3: graduate.
 
@@ -2506,7 +2506,7 @@
 
 ### Strict hyperbolicity makes the wave families smooth functions of the state
 
-**Remember:** Distinct speeds keep the wave families from colliding.
+**Remember:** A system uₜ + f(u)ₓ = 0 is strictly hyperbolic if the Jacobian Df(u) has n distinct real eigenvalues λ₁(u) &lt; … &lt; λₙ(u) at every state u.
 
 *Rules out counterexamples.* MSC 35L65 (Hyperbolic conservation laws), 35L40. arXiv math.AP. Level 3: graduate.
 
@@ -2522,7 +2522,7 @@
 
 ### Testing the entropy inequality against constants gives the maximum principle
 
-**Remember:** Every constant is a fence the solution cannot climb over.
+**Remember:** A Kružkov entropy solution of uₜ + div f(u) = 0 is a bounded weak solution with ∂ₜ\|u − k\| + div(sgn(u − k)(f(u) − f(k))) ≤ 0 for every k ∈ ℝ.
 
 *True by definition.* MSC 35L65 (Hyperbolic conservation laws), 35B50. arXiv math.AP. Level 3: graduate.
 
@@ -2540,7 +2540,7 @@
 
 ### The Lax–Oleinik formula makes entropy solutions explicit for convex flux
 
-**Remember:** Each point looks back along a straight line to its best foot.
+**Remember:** For uniformly convex f and initial primitive U₀, the Lax–Oleinik solution is u(x,t) = (f\*)′((x − y)/t) at the y minimizing U₀(y) + t f\*((x − y)/t).
 
 *Makes the theorem clean to state or prove.* MSC 35L65 (Hyperbolic conservation laws), 35F21. arXiv math.AP. Level 3: graduate.
 
@@ -2559,7 +2559,7 @@
 
 ### Genuine nonlinearity forces smooth solutions of 2×2 systems to break
 
-**Remember:** If speed depends on the wave's own height, crests overtake troughs.
+**Remember:** A characteristic field is genuinely nonlinear when ∇λₖ · rₖ ≠ 0 everywhere, so its eigenvalue speed λₖ varies strictly along the eigenvector rₖ.
 
 *Rules out counterexamples. Confidence: medium.* MSC 35L67 (Shocks and singularities for hyperbolic equations), 35B44, 35L65. arXiv math.AP. Level 3: graduate.
 
@@ -2578,7 +2578,7 @@
 
 ### Lax's shock inequalities match the characteristic count to the jump conditions
 
-**Remember:** Characteristics run into a Lax shock, never out of it.
+**Remember:** A k-shock of speed s from uₗ to uᵣ is a Lax shock when λₖ(uᵣ) &lt; s &lt; λₖ(uₗ) and λₖ₋₁(uₗ) &lt; s &lt; λₖ₊₁(uᵣ), making k-characteristics enter from both sides.
 
 *Rules out counterexamples. Confidence: medium.* MSC 35L67 (Shocks and singularities for hyperbolic equations), 35L65. arXiv math.AP. Level 3: graduate.
 
@@ -2596,7 +2596,7 @@
 
 ### The entropy condition picks the one physical shock solution
 
-**Remember:** Test the distance from every constant state to rule out expanding shocks.
+**Remember:** A Kružkov entropy solution is a bounded weak solution attaining initial data locally in L¹ with ∂ₜ\|u − k\| + div(sgn(u − k)(f(u) − f(k))) ≤ 0 distributionally for every k ∈ ℝ.
 
 *Rules out counterexamples.* MSC 35L67 (Shocks and singularities for hyperbolic equations), 35L65, 35D30. arXiv math.AP. Level 3: graduate.
 
@@ -2615,7 +2615,7 @@
 
 ### Weak conservation determines shock speed
 
-**Remember:** Across a shock, the flux jump pays for the moving state jump.
+**Remember:** A locally bounded u solves uₜ + f(u)ₓ = 0 weakly if ∫∫(uφₜ + f(u)φₓ) dx dt = 0 for every smooth compactly supported test function φ.
 
 *True by definition.* MSC 35L67 (Shocks and singularities for hyperbolic equations), 76L05. arXiv math.AP, physics.flu-dyn. Level 3: graduate.
 
@@ -2633,7 +2633,7 @@
 
 ### Krein–Rutman gives non-symmetric elliptic operators a positive principal eigenfunction
 
-**Remember:** A positive compact operator's spectral radius is itself an eigenvalue.
+**Remember:** For a non-symmetric Dirichlet elliptic operator L, the principal eigenvalue is λ₁ = 1/r(T) − M using the spectral radius of T = (L + M)⁻¹ for large M.
 
 *Makes the theorem clean to state or prove.* MSC 35P05 (General topics in linear spectral theory for PDEs), 35P15, 47B65. arXiv math.AP, math.SP. Level 3: graduate.
 
@@ -2649,7 +2649,7 @@
 
 ### Min–max eigenvalues give Courant's bound on nodal domains
 
-**Remember:** Each eigenvalue is the best ceiling over k-dimensional test spaces.
+**Remember:** The k-th Dirichlet eigenvalue λₖ is the infimum of the maximum Rayleigh quotient ∫\|∇u\|²/∫u² over k-dimensional spaces of zero-boundary finite-energy functions.
 
 *True by definition.* MSC 35P05 (General topics in linear spectral theory for PDEs), 35P15, 35B05. arXiv math.AP, math.SP. Level 3: graduate.
 
@@ -2665,7 +2665,7 @@
 
 ### Zero boundary values make every bounded open set's Dirichlet spectrum discrete
 
-**Remember:** Zero boundary values let every drum borrow a ball's compactness.
+**Remember:** The Dirichlet Laplacian on an open set Ω uses the energy ∫\|∇u\|² on H¹₀(Ω), the closure of smooth compactly supported functions extending by zero.
 
 *Rules out counterexamples.* MSC 35P05 (General topics in linear spectral theory for PDEs), 35P15, 46E35. arXiv math.SP, math.AP. Level 3: graduate.
 
@@ -2685,7 +2685,7 @@
 
 ### Cheeger's constant bounds the first Dirichlet eigenvalue from below
 
-**Remember:** A drum is only as stiff as its cheapest cut.
+**Remember:** The Cheeger constant h(Ω) of a bounded domain Ω is the infimum of boundary area \|∂A\| over volume \|A\| for smooth sets A with closure inside Ω.
 
 *Makes the theorem clean to state or prove.* MSC 35P15 (Estimates of eigenvalues in context of PDEs), 58J50, 49Q20. arXiv math.SP, math.AP. Level 3: graduate.
 
@@ -2703,7 +2703,7 @@
 
 ### Compactly supported test functions make eigenvalues continuous along increasing unions
 
-**Remember:** Every compactly supported test function already fits inside an earlier domain.
+**Remember:** The Dirichlet eigenvalues λₖ(Ω) of an open set are min–max values of the Rayleigh quotient over spaces of smooth compactly supported functions in Ω, matching H¹₀(Ω) by density.
 
 *True by definition.* MSC 35P15 (Estimates of eigenvalues in context of PDEs), 49R05. arXiv math.AP, math.SP. Level 3: graduate.
 
@@ -2719,7 +2719,7 @@
 
 ### Min–max values show slowly decaying wells have infinitely many bound states
 
-**Remember:** Trial functions with negative energy prove bound states without solving anything.
+**Remember:** The n-th min–max value of a bounded-below self-adjoint operator is the infimum, over n-dimensional trial spaces, of the largest Rayleigh quotient on the space.
 
 *True by definition.* MSC 35P15 (Estimates of eigenvalues in context of PDEs), 81Q10, 35J10. arXiv math.SP, math.AP. Level 3: graduate.
 
@@ -2735,7 +2735,7 @@
 
 ### Nodal domains of the second eigenfunction give the Krahn–Szegő inequality
 
-**Remember:** The second mode splits the drum into two smaller drums.
+**Remember:** A nodal domain is a connected component where an eigenfunction is nonzero, and λ₁(D) minimizes ∫\|∇u\|²/∫u² over nonzero finite-energy zero-boundary u in H¹₀(D).
 
 *True by definition.* MSC 35P15 (Estimates of eigenvalues in context of PDEs), 49R05. arXiv math.AP, math.SP. Level 3: graduate.
 
@@ -2751,7 +2751,7 @@
 
 ### Packing copies into a cube proves Pólya's bound for tiling domains
 
-**Remember:** Disjoint drums inside a box cannot share more notes than it.
+**Remember:** The counting function N(Ω, λ) is the largest dimension of a subspace of H¹₀(Ω) on which the Rayleigh quotient ∫\|∇u\|²/∫u² stays below λ.
 
 *True by definition. Confidence: medium.* MSC 35P15 (Estimates of eigenvalues in context of PDEs), 35P20. arXiv math.SP, math.AP. Level 3: graduate.
 
@@ -2769,7 +2769,7 @@
 
 ### Robin eigenvalues rise with the boundary parameter toward the Dirichlet value
 
-**Remember:** A stiffer boundary spring pushes the drum toward the clamped note.
+**Remember:** On a bounded smooth domain Ω, the first Robin eigenvalue λ₁(β) for ∂ₙu + βu = 0 with β &gt; 0 minimizes (∫\|∇u\|² + β∫<sub>∂Ω</sub> u²)/∫u² over nonzero u in H¹(Ω).
 
 *True by definition.* MSC 35P15 (Estimates of eigenvalues in context of PDEs), 35J25. arXiv math.AP, math.SP. Level 3: graduate.
 
@@ -2785,7 +2785,7 @@
 
 ### The Birman–Schwinger operator bounds the number of bound states
 
-**Remember:** Turn counting eigenvalues into bounding the size of an operator.
+**Remember:** For a potential V ≥ 0 and energy E &lt; 0, the Birman–Schwinger operator is K(E) = √V (−Δ − E)⁻¹ √V, where √V acts by multiplication.
 
 *True by definition.* MSC 35P15 (Estimates of eigenvalues in context of PDEs), 81Q10, 35J10. arXiv math.SP, math.AP. Level 3: graduate.
 
@@ -2803,7 +2803,7 @@
 
 ### Variational Dirichlet eigenvalues cannot rise when the domain grows
 
-**Remember:** A larger domain offers more trial functions, so eigenvalues only drop.
+**Remember:** The k-th Dirichlet eigenvalue of a bounded open set Ω is the least max of ∫\|∇u\|²/∫\|u\|² over k-dimensional subspaces of H¹₀(Ω).
 
 *True by definition. Confidence: medium.* MSC 35P15 (Estimates of eigenvalues in context of PDEs), 49R05. arXiv math.AP, math.SP. Level 3: graduate.
 
@@ -2819,7 +2819,7 @@
 
 ### Variational eigenvalues bound Neumann values by matching Dirichlet values
 
-**Remember:** Free boundaries allow more trial functions, so the eigenvalues cannot go up.
+**Remember:** On a bounded Lipschitz domain Ω, the k-th Neumann eigenvalue minimizes the max of ∫\|∇u\|²/∫\|u\|² over k-dimensional subspaces of H¹(Ω), whereas Dirichlet restricts to H¹₀(Ω).
 
 *True by definition. Confidence: medium.* MSC 35P15 (Estimates of eigenvalues in context of PDEs), 49R05. arXiv math.AP, math.SP. Level 3: graduate.
 
@@ -2835,7 +2835,7 @@
 
 ### Variational Schrödinger eigenvalues cannot fall when the potential rises
 
-**Remember:** Raising the potential raises each trial energy and cannot lower any eigenvalue.
+**Remember:** For a bounded real potential V on a nonempty bounded open set Ω, the k-th Dirichlet eigenvalue is the least max of ∫(\|∇u\|² + V\|u\|²)/∫\|u\|² over k-dimensional subspaces of H¹₀(Ω).
 
 *True by definition. Confidence: medium.* MSC 35P15 (Estimates of eigenvalues in context of PDEs), 35J10. arXiv math.AP, math.SP. Level 3: graduate.
 
@@ -2851,7 +2851,7 @@
 
 ### Dirichlet–Neumann bracketing on cubes proves Weyl's law
 
-**Remember:** Squeeze the drum between Dirichlet cubes inside and Neumann cubes outside.
+**Remember:** The counting function N(λ) of a test space, H¹₀ for Dirichlet or H¹ for Neumann, is the largest dimension of a subspace where ∫\|∇u\|²/∫u² stays below λ.
 
 *True by definition.* MSC 35P20 (Asymptotic distributions of eigenvalues in context of PDEs), 35P15. arXiv math.SP, math.AP. Level 3: graduate.
 
@@ -2869,7 +2869,7 @@
 
 ### Variational first eigenvalues of nodal domains give Pleijel's bound
 
-**Remember:** Every nodal domain is a drum tuned no higher than the eigenvalue.
+**Remember:** A nodal domain is a connected component where an eigenfunction is nonzero, and λ₁(D) minimizes ∫\|∇u\|²/∫u² over nonzero zero-boundary finite-energy functions in H¹₀(D).
 
 *True by definition.* MSC 35P20 (Asymptotic distributions of eigenvalues in context of PDEs), 35P15, 35B05. arXiv math.AP, math.SP. Level 3: graduate.
 
@@ -2887,7 +2887,7 @@
 
 ### Divergence-free test fields hand the pressure to de Rham's theorem
 
-**Remember:** Test only with solenoidal fields, and gradients become invisible.
+**Remember:** A weak solution of incompressible Navier–Stokes or Euler flow satisfies the momentum equation tested against smooth, compactly supported, divergence-free fields, dropping pressure.
 
 *True by definition.* MSC 35Q30 (Navier-Stokes equations), 35D30, 76D05. arXiv math.AP. Level 3: graduate.
 
@@ -2903,7 +2903,7 @@
 
 ### The Leray projection removes pressure
 
-**Remember:** Pressure is a gradient, so the incompressible projection erases it.
+**Remember:** On a torus, the Leray projection is the orthogonal projection of square-integrable vector fields onto the divergence-free ones, erasing every gradient.
 
 *True by definition.* MSC 35Q30 (Navier-Stokes equations), 35D30. arXiv math.AP. Level 3: graduate.
 
@@ -2919,7 +2919,7 @@
 
 ### Bounded vorticity gives unique global weak solutions of two-dimensional Euler
 
-**Remember:** Almost Lipschitz is Lipschitz enough for particle paths.
+**Remember:** A Yudovich solution of two-dimensional Euler flow is a weak solution whose vorticity, the curl of the velocity, stays bounded.
 
 *Makes the theorem clean to state or prove.* MSC 35Q31 (Euler equations), 76B03, 35A02. arXiv math.AP. Level 3: graduate.
 
@@ -2937,7 +2937,7 @@
 
 ### Weak transport conserves mass
 
-**Remember:** A constant spatial test reads the total mass.
+**Remember:** A bounded density ρ is a weak transport solution if ∫₀ᵀ∫ρ(∂ₜφ + b·∇φ) dx dt + ∫ρ₀φ(·,0) dx = 0 for all smooth periodic test functions φ vanishing near T.
 
 *True by definition.* MSC 35Q49 (Transport equations), 35D30. arXiv math.AP. Level 3: graduate.
 
@@ -2955,7 +2955,7 @@
 
 ### The Lax form of the Korteweg–de Vries equation keeps Schrödinger eigenvalues constant
 
-**Remember:** KdV moves the potential but only conjugates its operator.
+**Remember:** A Lax pair (L, B) turns an evolution equation into dL/dt = BL − LB; for KdV, L = −∂ₓ² + u is the Schrödinger operator and B is third-order skew-adjoint.
 
 *True by definition.* MSC 35Q53 (KdV equations (Korteweg-de Vries equations)), 37K10. arXiv math.AP, nlin.SI. Level 3: graduate.
 
@@ -2973,7 +2973,7 @@
 
 ### Admissible exponent pairs give one Strichartz estimate on every scale-invariant norm
 
-**Remember:** Scaling picks the exponents; the admissible line is all of them.
+**Remember:** A pair (q, r) with 2 ≤ q, r ≤ ∞ is Schrödinger-admissible in dimension d when 2/q + d/r = d/2 and (q, r, d) ≠ (2, ∞, 2), pairing L<sup>q</sup> in time with L<sup>r</sup> in space.
 
 *Makes the theorem clean to state or prove.* MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35Q41, 42B37. arXiv math.AP, math.CA. Level 3: graduate.
 
@@ -2992,7 +2992,7 @@
 
 ### Finite scattering size is exactly the condition for scattering at critical regularity
 
-**Remember:** One space-time number decides blow-up and scattering together.
+**Remember:** The scattering size of a solution to i∂ₜu + Δu = ±\|u\|ᵖ⁻¹u on ℝᵈ is its scale-invariant space-time Lʳ norm with r = (p − 1)(d + 2)/2.
 
 *Makes the theorem clean to state or prove.* MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35P25, 35B44. arXiv math.AP. Level 3: graduate.
 
@@ -3010,7 +3010,7 @@
 
 ### Ground-state mass is the sharp global-existence threshold for mass-critical Schrödinger
 
-**Remember:** The soliton's own mass is the limit for safe data.
+**Remember:** The ground state Q of mass-critical Schrödinger is the positive radial H¹(ℝᵈ) solution of ΔQ − Q + Q¹⁺⁴ᐟᵈ = 0, with mass ‖Q‖₂.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35B44, 35A23. arXiv math.AP. Level 3: graduate.
 
@@ -3028,7 +3028,7 @@
 
 ### Measuring distance to the orbit lets Schrödinger ground states be stable
 
-**Remember:** Stay near the family of copies, not near one copy.
+**Remember:** A standing wave exp(−iωt)φ is orbitally stable when solutions starting near φ stay for all time near the orbit of symmetry copies of φ.
 
 *Rules out counterexamples.* MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35B35, 35C08. arXiv math.AP. Level 3: graduate.
 
@@ -3047,7 +3047,7 @@
 
 ### Paraboloid-adapted Bourgain spaces make the periodic cubic Schrödinger equation well-posed in L²
 
-**Remember:** Bourgain norms count how far a wave strays from free motion.
+**Remember:** The Bourgain space X(s, b) holds functions whose space-time Fourier transform times ⟨ξ⟩ˢ⟨τ + \|ξ\|²⟩ᵇ is square integrable, weighting distance from τ = −\|ξ\|².
 
 *True by definition. Confidence: medium.* MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 42B37, 35A01. arXiv math.AP. Level 3: graduate.
 
@@ -3065,7 +3065,7 @@
 
 ### Solving the Duhamel equation from infinity constructs the nonlinear wave operators
 
-**Remember:** Start the clock at infinity and run the contraction backwards.
+**Remember:** The wave operator maps a scattering state u₊ to the solution u whose difference from the free wave of u₊ vanishes as t → ∞, solving the Duhamel equation from ∞.
 
 *True by definition. Confidence: medium.* MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35P25. arXiv math.AP. Level 3: graduate.
 
@@ -3075,7 +3075,7 @@
 
 **How the definition helps.** The limit condition alone gives nothing to iterate, but the Duhamel equation from infinity builds it in, so each fixed point scatters to u₊ (our own). The free wave of u₊ has finite global Strichartz norm, so its norm on (T, ∞) tends to zero as T → ∞ (our own). On a short enough tail the equation is then a contraction, as in the small-data theory, where the work lies (our own).
 
-**Paper or page:** [Inter-critical NLS: critical Ḣˢ-bounds imply scattering](https://arxiv.org/abs/1209.4582v1). It says: “Conversely, for any u₊ ∈ Ḣ<sup>(s<sub>c</sub>)</sup><sub>x</sub>(ℝᵈ), there is a unique solution u to (nls) so that (scattering) holds.”
+**Paper or page:** [Inter-critical NLS: critical Ḣˢ-bounds imply scattering](https://arxiv.org/abs/1209.4582v1). It says: “Conversely, for any u₊ ∈ Ḣ^(s<sub>c</sub>)<sub>x</sub>(ℝᵈ), there is a unique solution u to (nls) so that (scattering) holds.”
 
 **Sources:**
 
@@ -3083,7 +3083,7 @@
 
 ### The Galilean operator gives an exact conservation law at the mass-critical power
 
-**Remember:** Position plus time times momentum moves with the free flow.
+**Remember:** The Galilean operator at time t is J(t) = x + 2it∇, mapping a function u on ℝᵈ to xu + 2it∇u.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35B40, 35B06. arXiv math.AP. Level 3: graduate.
 
@@ -3101,7 +3101,7 @@
 
 ### The scale-invariant Sobolev exponent gives small-data global existence and scattering
 
-**Remember:** At the critical exponent, small means small at every scale.
+**Remember:** The critical regularity of i∂ₜu + Δu = ±\|u\|ᵖ⁻¹u in dimension d is σ = d/2 − 2/(p − 1), the unique Sobolev exponent with scale-invariant homogeneous norm.
 
 *Makes the theorem clean to state or prove.* MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35B33, 35A01. arXiv math.AP. Level 3: graduate.
 
@@ -3111,7 +3111,7 @@
 
 **How the definition helps.** Critical Strichartz norms carry no power of the length of the time interval (our own). So the contraction runs on the whole time line once the free wave is small in them, which small critical data ensures (our own). The finite global Strichartz norm then makes the Duhamel integral converge as t → ∞, which is scattering (our own).
 
-**Paper or page:** [Inter-critical NLS: critical Ḣˢ-bounds imply scattering](https://arxiv.org/abs/1209.4582v1). It says: “(Small-data global existence) There exists η₀=η₀(d,p) such that if ‖u₀‖²\_(Ḣ<sup>(s<sub>c</sub>)</sup><sub>x</sub>(ℝᵈ)) &lt; η₀, then u is global and scatters”
+**Paper or page:** [Inter-critical NLS: critical Ḣˢ-bounds imply scattering](https://arxiv.org/abs/1209.4582v1). It says: “(Small-data global existence) There exists η₀=η₀(d,p) such that if ‖u₀‖²\_(Ḣ^(s<sub>c</sub>)<sub>x</sub>(ℝᵈ)) &lt; η₀, then u is global and scatters”
 
 **Sources:**
 
@@ -3119,7 +3119,7 @@
 
 ### The slope of the charge curve decides the stability of solitary waves
 
-**Remember:** One derivative of one number settles the stability question.
+**Remember:** For solitary waves exp(−iωt)φ(ω) with charge Q(ω) = ½∫\|φ(ω)\|², the Vakhitov–Kolokolov condition is dQ/dω &lt; 0.
 
 *Makes the theorem clean to state or prove.* MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35B35, 35C08. arXiv math.AP, math-ph. Level 3: graduate.
 
@@ -3138,7 +3138,7 @@
 
 ### The Hodge star makes vacuum Maxwell equations conformally invariant
 
-**Remember:** In four dimensions the star on 2-forms ignores metric rescaling.
+**Remember:** On an oriented four-dimensional spacetime with metric g, the Hodge star sends a 2-form β to ⋆β satisfying α ∧ ⋆β = ⟨α, β⟩ vol for all 2-forms α.
 
 *True by definition. Confidence: medium.* MSC 35Q61 (Maxwell equations), 58A10, 78A25. arXiv math-ph, math.DG. Level 3: graduate.
 
@@ -3154,7 +3154,7 @@
 
 ### Symmetric kernels give second differences, removing the principal value
 
-**Remember:** Symmetry cancels the first-order term before it can diverge.
+**Remember:** With symmetric kernel k(y) = k(−y) ≥ 0, the principal-value operator ∫(u(x) − u(x + y))k(y) dy equals ½∫(2u(x) − u(x + y) − u(x − y))k(y) dy.
 
 *Makes the theorem clean to state or prove.* MSC 35R09 (Integro-partial differential equations), 47G20. arXiv math.AP. Level 3: graduate.
 
@@ -3172,7 +3172,7 @@
 
 ### The Lévy integrability condition is exactly finite energy for test functions
 
-**Remember:** Small jumps pay \|h\|², large jumps pay one.
+**Remember:** A Lévy kernel is a function ν ≥ 0 on ℝᵈ∖{0} satisfying ∫ min(1, \|h\|²)ν(h) dh &lt; ∞.
 
 *Makes the theorem clean to state or prove.* MSC 35R09 (Integro-partial differential equations), 47G20, 60G51. arXiv math.AP, math.PR. Level 3: graduate.
 
@@ -3192,7 +3192,7 @@
 
 ### Bochner subordination makes fractional heat kernels positive
 
-**Remember:** A fractional heat flow is ordinary heat flow on a random clock.
+**Remember:** Bochner subordination writes exp(−t(−Δ)ˢ) for 0 &lt; s &lt; 1 as an average of Gaussian heat semigroups exp(rΔ) weighted by an s-stable subordinator.
 
 *True by definition. Confidence: medium.* MSC 35R11 (Fractional partial differential equations), 60G52, 47D06. arXiv math.AP, math.PR. Level 3: graduate.
 
@@ -3210,7 +3210,7 @@
 
 ### Caputo derivatives are nonpositive at minima, giving time-fractional maximum principles
 
-**Remember:** A memory-weighted derivative still points down at a minimum.
+**Remember:** The Caputo derivative of order α ∈ (0, 1) of y on \[0, T\] is (1/Γ(1 − α)) ∫₀ᵗ (t − τ)⁻ᵅ y′(τ) dτ.
 
 *True by definition.* MSC 35R11 (Fractional partial differential equations), 26A33, 35B50. arXiv math.AP. Level 3: graduate.
 
@@ -3228,7 +3228,7 @@
 
 ### Defining the half Laplacian as a Dirichlet-to-Neumann map makes its square −Δ
 
-**Remember:** Differentiate the harmonic extension twice in the normal direction.
+**Remember:** The half Laplacian of f on ℝⁿ is −∂U/∂y at y = 0, where U is the bounded harmonic extension of f to the upper half-space ℝⁿ × (0, ∞).
 
 *True by definition.* MSC 35R11 (Fractional partial differential equations), 31B05. arXiv math.AP. Level 3: graduate.
 
@@ -3248,7 +3248,7 @@
 
 ### Extension energy gives fractional positivity
 
-**Remember:** A boundary pairing becomes a weighted squared gradient upstairs.
+**Remember:** For 0 &lt; s &lt; 1, the Caffarelli–Silvestre extension U of f minimizes ∫\|∇U\|² y¹⁻²ˢ on ℝⁿ × (0, ∞) with boundary f, yielding the fractional Laplacian via −y¹⁻²ˢ ∂U/∂y as y → 0.
 
 *True by definition.* MSC 35R11 (Fractional partial differential equations). arXiv math.AP. Level 3: graduate.
 
@@ -3266,7 +3266,7 @@
 
 ### Exterior data fix fractional extensions
 
-**Remember:** A nonlocal equation can see beyond the boundary.
+**Remember:** For 0 &lt; s &lt; 1, the fractional Dirichlet problem minimizes ∫∫\|u(x)−u(y)\|²/\|x−y\|¹⁺²ˢ dx dy for u fixed almost everywhere outside the interval.
 
 *Rules out counterexamples.* MSC 35R11 (Fractional partial differential equations), 35J25. arXiv math.AP. Level 3: graduate.
 
@@ -3284,7 +3284,7 @@
 
 ### Exterior sign conditions give the fractional maximum principle
 
-**Remember:** Nonlocal operators need the sign everywhere outside, not just at the edge.
+**Remember:** For 0 &lt; s &lt; 1, (−Δ)ˢu(x) is a positive multiple of lim<sub>ε→0</sub> ∫<sub>\|x−y\|&gt;ε</sub> (u(x)−u(y))\|x−y\|⁻ⁿ⁻²ˢ dy, requiring u ≥ 0 on all of ℝⁿ∖Ω.
 
 *Rules out counterexamples.* MSC 35R11 (Fractional partial differential equations), 35B50. arXiv math.AP. Level 3: graduate.
 
@@ -3302,7 +3302,7 @@
 
 ### Fourier multipliers factor the half Laplacian through Riesz transforms
 
-**Remember:** Summing the products of the Riesz and derivative multipliers gives \|ξ\|.
+**Remember:** A Fourier multiplier scales the exp(−ix·ξ) Fourier transform by a function of ξ: \|ξ\| gives the half Laplacian, and −iξⱼ/\|ξ\| on ξ ≠ 0 gives Rⱼ.
 
 *True by definition.* MSC 35R11 (Fractional partial differential equations), 42B20. arXiv math.AP, math.CA. Level 3: graduate.
 
@@ -3320,7 +3320,7 @@
 
 ### Fourier multipliers make fractional Laplacian orders add under composition
 
-**Remember:** The multipliers multiply, so their powers add.
+**Remember:** For s &gt; 0, the order-s fractional Laplacian multiplies the Fourier transform of f by \|ξ\|²ˢ on L² functions where that product stays in L².
 
 *True by definition. Confidence: medium.* MSC 35R11 (Fractional partial differential equations), 26A33. arXiv math.AP. Level 3: graduate.
 
@@ -3338,7 +3338,7 @@
 
 ### Normalizing constants make the fractional Laplacian interpolate between identity and −Δ
 
-**Remember:** The right constant makes the symbol exactly \|ξ\|²ˢ.
+**Remember:** For 0 &lt; s &lt; 1, (−Δ)ˢu(x) scales lim<sub>ε→0</sub> ∫<sub>\|x−y\|&gt;ε</sub> (u(x)−u(y))\|x−y\|⁻ⁿ⁻²ˢ dy by the constant c(n, s) giving Fourier symbol \|ξ\|²ˢ.
 
 *True by definition.* MSC 35R11 (Fractional partial differential equations), 26A33. arXiv math.AP. Level 3: graduate.
 
@@ -3356,7 +3356,7 @@
 
 ### Harmonic exponentials with complex null frequencies prove linearized Calderón injectivity
 
-**Remember:** Complex frequencies with zero square give harmonic plane waves.
+**Remember:** A complex null frequency is ζ ∈ ℂⁿ with ζ·ζ = 0, making exp(x·ζ) harmonic with Laplacian (ζ·ζ)exp(x·ζ).
 
 *True by definition. Confidence: medium.* MSC 35R30 (Inverse problems for PDEs), 35J25. arXiv math.AP. Level 3: graduate.
 
@@ -3374,7 +3374,7 @@
 
 ### Minimum energy orders boundary currents
 
-**Remember:** Raising every trial energy raises their minimum.
+**Remember:** The boundary quadratic form minimizes ∫γ\|∇u\|² over finite-energy extensions u of a boundary voltage, equaling its pairing with outward current.
 
 *True by definition.* MSC 35R30 (Inverse problems for PDEs). arXiv math.AP. Level 3: graduate.
 
@@ -3392,7 +3392,7 @@
 
 ### Enthalpy weak solutions solve the multidimensional Stefan problem without tracking the front
 
-**Remember:** Track the stored heat, and the melting front takes care of itself.
+**Remember:** A two-phase Stefan weak solution has ∂e/∂t = Δθ as distributions for temperature θ and enthalpy e = θ in solid, θ + L in liquid, and 0 ≤ e ≤ L at θ = 0.
 
 *Makes the theorem clean to state or prove.* MSC 35R35 (Free boundary problems for PDEs), 80A22, 35D30. arXiv math.AP. Level 3: graduate.
 
@@ -3408,7 +3408,7 @@
 
 ### A left and a right parametrix of an operator agree modulo smoothing
 
-**Remember:** Modulo smoothing errors, a left inverse meets a right inverse.
+**Remember:** For an operator T, S is a left parametrix when ST − I is smoothing and R is a right parametrix when TR − I is smoothing.
 
 *True by definition.* MSC 35S05 (Pseudodifferential operators as generalizations of partial differential operators). arXiv math.AP. Level 3: graduate.
 
@@ -3426,7 +3426,7 @@
 
 ### Almost analytic extensions make functions of pseudodifferential operators pseudodifferential
 
-**Remember:** Extend f off the real line, nearly holomorphically.
+**Remember:** An almost analytic extension of f ∈ C₀∞(ℝ) is a compactly supported smooth f̃ on ℂ matching f on ℝ with ∂̄f̃ = O(\|Im z\|ᴺ) for every N.
 
 *True by definition.* MSC 35S05 (Pseudodifferential operators as generalizations of partial differential operators), 47A60, 81Q20. arXiv math.AP, math.SP. Level 3: graduate.
 
@@ -3444,7 +3444,7 @@
 
 ### Bounded symbol derivatives, not a bounded symbol, give L² bounds
 
-**Remember:** Control every derivative of the symbol, and L² follows.
+**Remember:** The symbol class S⁰₀,₀ holds smooth a(x, ξ) with all x and ξ derivatives bounded, defining Tₐu(x) = (2π)⁻ⁿ ∫ exp(ix·ξ) a(x, ξ) û(ξ) dξ.
 
 *Rules out counterexamples.* MSC 35S05 (Pseudodifferential operators as generalizations of partial differential operators), 47G30. arXiv math.AP, math.FA. Level 3: graduate.
 
@@ -3462,7 +3462,7 @@
 
 ### Fourier-weight Sobolev spaces make order-m operators lose exactly m derivatives
 
-**Remember:** Conjugate by ⟨D⟩ˢ and every order shifts to zero.
+**Remember:** The Sobolev space Hˢ(ℝⁿ) consists of u with ⟨D⟩ˢu ∈ L², where ⟨D⟩ˢ multiplies the Fourier transform by (1 + \|ξ\|²)<sup>s/2</sup>.
 
 *True by definition.* MSC 35S05 (Pseudodifferential operators as generalizations of partial differential operators), 46E35. arXiv math.AP. Level 3: graduate.
 
@@ -3481,7 +3481,7 @@
 
 ### Positive quantizations make the sharp Gårding inequality a short comparison
 
-**Remember:** Average positive projections first, then pay a small correction.
+**Remember:** A positive quantization averages rank-one projections onto \|ξ\|-adapted Gaussian wave packets with weight a(x, ξ), staying nonnegative for a ≥ 0.
 
 *True by definition. Confidence: medium.* MSC 35S05 (Pseudodifferential operators as generalizations of partial differential operators), 47G30. arXiv math.AP. Level 3: graduate.
 
@@ -3500,7 +3500,7 @@
 
 ### Real principal symbols make first-order pseudodifferential evolutions well posed
 
-**Remember:** A real top symbol makes P symmetric up to bounded parts.
+**Remember:** An order-1 pseudodifferential operator P has real principal symbol when its symbol is real up to order 0, making P − P\* order 0 and Sobolev-bounded.
 
 *Rules out counterexamples.* MSC 35S05 (Pseudodifferential operators as generalizations of partial differential operators), 35S10. arXiv math.AP. Level 3: graduate.
 
@@ -3518,7 +3518,7 @@
 
 ### Symbol decay in frequency makes pseudodifferential operators pseudolocal
 
-**Remember:** Each frequency derivative of the symbol buys decay off the diagonal.
+**Remember:** A symbol of order m is a smooth a(x, ξ) with \|∂ₓᵝ ∂ξᵅ a\| ≤ C(1 + \|ξ\|)ᵐ⁻\|ᵅ\|, losing one power of 1 + \|ξ\| per ξ-derivative.
 
 *Rules out counterexamples.* MSC 35S05 (Pseudodifferential operators as generalizations of partial differential operators), 35A21. arXiv math.AP. Level 3: graduate.
 
@@ -3539,7 +3539,7 @@
 
 ### Symbol sums need no convergence
 
-**Remember:** Match each finite truncation and let the tail drop in order.
+**Remember:** For symbols aⱼ of orders mⱼ → −∞, a is their asymptotic sum when a − Σ<sub>j&lt;N</sub> aⱼ has order m<sub>N</sub> for every N, with no series convergence needed.
 
 *Makes the theorem clean to state or prove.* MSC 35S05 (Pseudodifferential operators as generalizations of partial differential operators). arXiv math.AP. Level 3: graduate.
 
@@ -3557,7 +3557,7 @@
 
 ### Weyl quantization makes adjoints conjugate symbols
 
-**Remember:** A midpoint stays put when input and output swap.
+**Remember:** Weyl quantization assigns a(x, ξ) the oscillatory kernel (2π)⁻ⁿ∫ exp(i(x−y)·ξ) a((x+y)/2, ξ) dξ, evaluating the symbol at the symmetric midpoint.
 
 *True by definition.* MSC 35S05 (Pseudodifferential operators as generalizations of partial differential operators). arXiv math.AP. Level 3: graduate.
 
@@ -3573,7 +3573,7 @@
 
 ### Weyl quantization makes Egorov's theorem exact for quadratic Hamiltonians
 
-**Remember:** Quadratic Hamiltonians move Weyl symbols along classical paths, exactly.
+**Remember:** Weyl quantization Opʷ(a) evaluates a at the midpoint (x + y)/2, so commutators equal the Poisson bracket plus terms with at least three derivatives per symbol.
 
 *True by definition.* MSC 35S05 (Pseudodifferential operators as generalizations of partial differential operators), 81Q20, 81S10. arXiv math.AP, math-ph. Level 3: graduate.
 
@@ -3591,7 +3591,7 @@
 
 ### Projection gives Calderón identities
 
-**Remember:** Take traces after reconstruction to get a projector.
+**Remember:** The interior Calderón operator maps boundary pairs (g, h) to the interior value and outward normal derivative of the layer-potential field Sh − Dg.
 
 *True by definition.* MSC 35S15 (Boundary value problems for PDEs with pseudodifferential operators). arXiv math.AP. Level 3: graduate.
 
@@ -3607,7 +3607,7 @@
 
 ### Invertible mixed derivatives exclude unbounded traces
 
-**Remember:** A full-rank phase cannot collapse a coordinate into a trace.
+**Remember:** A Fourier integral operator ∫ exp(iΦ(x,ξ)) a(x,ξ) û(ξ) dξ obeys the graph condition when its degree-one real phase Φ has invertible ∂²Φ/∂x∂ξ.
 
 *Rules out counterexamples.* MSC 35S30 (Fourier integral operators applied to PDEs). arXiv math.AP. Level 3: graduate.
 
@@ -3625,7 +3625,7 @@
 
 ### Hörmander's bracket condition makes nonsolvability a symbol computation
 
-**Remember:** A nonzero bracket where the symbol vanishes blocks solvability.
+**Remember:** P is locally solvable at x₀ when Pu = f has local distribution solutions for all smooth f; Hörmander's bracket condition is principal symbol p = 0 with {Re p, Im p} ≠ 0.
 
 *Makes the theorem clean to state or prove.* MSC 35A01 (Existence problems for PDEs: global existence, local existence, non-existence). arXiv math.AP. Level 4: research.
 
@@ -3643,7 +3643,7 @@
 
 ### Lⁿ potentials exclude the \|x\|ᵏ counterexample to gradient unique continuation
 
-**Remember:** Lⁿ is the borderline that \|x\|ᵏ just misses.
+**Remember:** On Ω ⊆ ℝⁿ, u satisfies the gradient inequality for V ≥ 0 when \|∇u\| ≤ V\|u\| almost everywhere, and V is locally in Lⁿ if Vⁿ is integrable on compact subsets.
 
 *Rules out counterexamples.* MSC 35A02 (Uniqueness problems for PDEs: global uniqueness, local uniqueness, non-uniqueness), 35R45. arXiv math.AP. Level 4: research.
 
@@ -3659,7 +3659,7 @@
 
 ### The frequency function turns strong unique continuation into monotonicity
 
-**Remember:** A bounded frequency means u cannot vanish to infinite order.
+**Remember:** For div(a∇u) = 0 on B₁, the frequency function N(r) is r times the integral of a∇u·∇u over the r-ball divided by a weighted r-sphere integral of u².
 
 *Makes the theorem clean to state or prove.* MSC 35A02 (Uniqueness problems for PDEs: global uniqueness, local uniqueness, non-uniqueness), 35B60, 35J15. arXiv math.AP. Level 4: research.
 
@@ -3678,7 +3678,7 @@
 
 ### Causal support and adjoints force uniqueness
 
-**Remember:** Pair a future-supported solution with a past-supported inverse.
+**Remember:** Retarded and advanced Green operators invert P on test sections with Gf in the causal future or past of supp f; P is Green hyperbolic if P and its formal adjoint have both.
 
 *True by definition.* MSC 35A08 (Fundamental solutions to PDEs). arXiv math.AP. Level 4: research.
 
@@ -3696,7 +3696,7 @@
 
 ### Division of tempered distributions gives tempered fundamental solutions
 
-**Remember:** On the Fourier side, solving P(D)E = δ means dividing by P.
+**Remember:** A fundamental solution of constant-coefficient P(D) is a distribution E with P(D)E = δ, which for tempered E Fourier-transforms to P(ξ)Ê(ξ) = 1.
 
 *Makes the theorem clean to state or prove.* MSC 35A08 (Fundamental solutions to PDEs), 35E05, 46F10. arXiv math.AP. Level 4: research.
 
@@ -3714,7 +3714,7 @@
 
 ### Gårding's root condition gives fundamental solutions supported in a half-space
 
-**Remember:** No zeros of P in a complex half-space means one-sided propagation.
+**Remember:** Constant-coefficient P(D) is hyperbolic in direction N when its principal part Pₘ(N) ≠ 0 and P(ξ + iτN) ≠ 0 for all ξ ∈ ℝⁿ and τ &lt; −τ₀.
 
 *True by definition. Confidence: medium.* MSC 35A08 (Fundamental solutions to PDEs), 35E05, 35L25. arXiv math.AP. Level 4: research.
 
@@ -3732,7 +3732,7 @@
 
 ### Noncharacteristic D-modules extend Cauchy–Kovalevskaya to systems of equations
 
-**Remember:** Solutions of M near Y are the solutions of its restriction.
+**Remember:** Y is noncharacteristic for a D-module M when M's characteristic variety, where its principal symbols vanish, meets the conormal bundle of Y only in the zero section.
 
 *Makes the theorem clean to state or prove.* MSC 35A10 (Cauchy-Kovalevskaya theorems), 32C38, 35A27. arXiv math.AP. Level 4: research.
 
@@ -3748,7 +3748,7 @@
 
 ### Analytic wave front sets make analytic elliptic regularity a microlocal inclusion
 
-**Remember:** Exponential decay of the FBI transform marks analytic directions.
+**Remember:** (y, ξ) lies outside the analytic wave front set WFᴬ(f) when the Gaussian-windowed FBI transform decays like exp(−ε\|ξ\|) near (y, ξ).
 
 *True by definition.* MSC 35A18 (Wave front sets in context of PDEs), 35A20, 35S05. arXiv math.AP. Level 4: research.
 
@@ -3768,7 +3768,7 @@
 
 ### Transverse wave fronts allow restriction
 
-**Remember:** Restriction sums frequencies normal to the submanifold, so those must be tame.
+**Remember:** (x, ξ) lies outside the order-s wave front set WFˢ(u) when the Fourier transform of χu is (1+\|η\|²)ˢ-weighted L² on a cone around ξ for cutoff χ = 1 near x.
 
 *Rules out counterexamples.* MSC 35A27 (Microlocal methods and methods of sheaf theory and homological algebra applied to PDEs). arXiv math.AP. Level 4: research.
 
@@ -3786,7 +3786,7 @@
 
 ### Runge approximation for P(D) is a support condition on test functions
 
-**Remember:** Density of restrictions is a statement about where test functions live.
+**Remember:** Open X ⊆ ℝᵈ is P-convex for supports when each compact K ⊆ X has compact K′ ⊆ X holding supp φ whenever supp P̌(D)φ ⊆ K, where P̌(ξ) = P(−ξ).
 
 *Makes the theorem clean to state or prove.* MSC 35A35 (Theoretical approximation in context of PDEs), 35E20. arXiv math.AP. Level 4: research.
 
@@ -3804,7 +3804,7 @@
 
 ### Well-prepared initial data remove fast sound waves from the low Mach limit
 
-**Remember:** Start without sound waves, and none appear in the limit.
+**Remember:** Initial Euler data are well prepared at Mach number ε when initial velocity is divergence-free and pressure constant up to errors small in ε.
 
 *Rules out counterexamples.* MSC 35B25 (Singular perturbations in context of PDEs), 35Q31, 76N10. arXiv math.AP. Level 4: research.
 
@@ -3822,7 +3822,7 @@
 
 ### Bounding the flux by the energy makes the H-convergence class compact
 
-**Remember:** Bound the flux by the energy, and limits stay in the class.
+**Remember:** Murat–Tartar M(α, β) requires Aξ·ξ ≥ max(α\|ξ\|², \|Aξ\|²/β), and Aₖ H-converges to A when solutions uₖ ∈ H¹₀ of −div(Aₖ∇uₖ) = f and fluxes Aₖ∇uₖ converge weakly to u and A∇u.
 
 *Rules out counterexamples.* MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure), 74Q05. arXiv math.AP. Level 4: research.
 
@@ -3841,7 +3841,7 @@
 
 ### Ergodicity makes the effective coefficients of random media deterministic
 
-**Remember:** One sample of an ergodic medium already shows every statistic.
+**Remember:** A random medium is stationary if its statistics are translation-invariant, and ergodic if every translation-invariant event has probability 0 or 1.
 
 *Rules out counterexamples.* MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure), 35R60. arXiv math.AP, math.PR. Level 4: research.
 
@@ -3859,7 +3859,7 @@
 
 ### G-convergence of symmetric matrices is Γ-convergence of their Dirichlet energies
 
-**Remember:** Converging minimizers for every load means converging energies.
+**Remember:** Symmetric uniformly elliptic Aₖ G-converge to A if H¹₀ solutions of −div(Aₖ∇uₖ) = f converge weakly; Fₖ Γ-converge to F if lim inf Fₖ(uₖ) ≥ F(u) as uₖ → u and some Fₖ(uₖ) → F(u).
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure), 49J45. arXiv math.AP. Level 4: research.
 
@@ -3878,7 +3878,7 @@
 
 ### Periodic unfolding turns two-scale convergence into ordinary weak convergence
 
-**Remember:** Cut the domain into cells and stack them as a second variable.
+**Remember:** Periodic unfolding sets Tε u(x, y) = u(ε\[x/ε\] + εy) on Ω × Y, while uε two-scale converges to u₀ when ∫uε(x)φ(x, x/ε) dx → ∫∫u₀(x, y)φ(x, y) dy dx for Y-periodic smooth φ.
 
 *True by definition.* MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure). arXiv math.AP. Level 4: research.
 
@@ -3896,7 +3896,7 @@
 
 ### The inf–sup formula squeezes the effective Hamiltonian between minimum and maximum
 
-**Remember:** Flatten the Hamiltonian by the best periodic correction.
+**Remember:** The effective Hamiltonian H̄(P) is the infimum over smooth periodic φ of maxₓ H(x, P + ∇φ(x)).
 
 *True by definition.* MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure), 35F21. arXiv math.AP. Level 4: research.
 
@@ -3914,7 +3914,7 @@
 
 ### Weighting surface integrals by ε makes periodic interfaces two-scale compact
 
-**Remember:** Scale many tiny surfaces back to finite total area.
+**Remember:** Two-scale convergence on ε-periodic hole boundaries Γε tests functions against φ(x, x/ε) with surface measure scaled by ε.
 
 *Makes the theorem clean to state or prove.* MSC 35B27 (Homogenization in context of PDEs; PDEs in media with periodic structure). arXiv math.AP. Level 4: research.
 
@@ -3932,7 +3932,7 @@
 
 ### Exponential weights make fast Fisher–KPP fronts linearly stable
 
-**Remember:** Weigh the region ahead heavily, and the pulled front steadies.
+**Remember:** The exponentially weighted norm of a perturbation v is the L² norm of exp(cz/2)v in moving coordinates z = x − ct.
 
 *Makes the theorem clean to state or prove.* MSC 35B35 (Stability in context of PDEs), 35C07, 35K57. arXiv math.AP. Level 4: research.
 
@@ -3950,7 +3950,7 @@
 
 ### Stability up to translation lets bistable fronts be asymptotically stable
 
-**Remember:** The front may settle anywhere along the line, but it settles.
+**Remember:** A travelling front U(x − ct) is stable with asymptotic phase if every nearby solution converges to some translate U(x − ct − x₀).
 
 *Rules out counterexamples. Confidence: medium.* MSC 35B35 (Stability in context of PDEs), 35C07, 35K57. arXiv math.AP. Level 4: research.
 
@@ -3968,7 +3968,7 @@
 
 ### The Evans function vanishes exactly at eigenvalues of a wave's linearization
 
-**Remember:** An eigenfunction must decay at both ends, so the two spaces meet.
+**Remember:** The Evans function E(λ) is the determinant at z = 0 of λ-analytic bases of Y′ = A(z, λ)Y decaying at −∞ and +∞.
 
 *True by definition. Confidence: medium.* MSC 35B35 (Stability in context of PDEs), 35C07. arXiv math.AP, math.DS. Level 4: research.
 
@@ -3986,7 +3986,7 @@
 
 ### A log-Sobolev inequality is exactly exponential entropy decay for Fokker–Planck
 
-**Remember:** Entropy bounded by its own dissipation must decay exponentially.
+**Remember:** A probability measure μ satisfies a log-Sobolev inequality with ρ &gt; 0 if ∫ f log f dμ ≤ 1/(2ρ) ∫ \|∇f\|²/f dμ for all f &gt; 0 with ∫ f dμ = 1.
 
 *True by definition.* MSC 35B40 (Asymptotic behavior of solutions to PDEs), 35Q84, 39B62. arXiv math.AP, math.PR. Level 4: research.
 
@@ -4004,7 +4004,7 @@
 
 ### A twisted H¹ norm proves exponential decay for kinetic Fokker–Planck
 
-**Remember:** Transport turns velocity smoothing into position smoothing.
+**Remember:** The twisted H¹ norm of h(x, v) has square ‖h‖² + a‖∇ᵥh‖² + 2b⟨∇ᵥh, ∇ₓh⟩ + c‖∇ₓh‖² in weighted L², with a, b, c &gt; 0 and b² &lt; ac.
 
 *Makes the theorem clean to state or prove.* MSC 35B40 (Asymptotic behavior of solutions to PDEs), 35Q84. arXiv math.AP. Level 4: research.
 
@@ -4023,7 +4023,7 @@
 
 ### Counting sign changes makes bounded one-dimensional parabolic solutions converge
 
-**Remember:** Sign changes can be lost but never created.
+**Remember:** The zero number z(w) counts the sign changes of w on an interval, while a multiple zero is a point where w = wₓ = 0.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35B40 (Asymptotic behavior of solutions to PDEs), 35K58. arXiv math.AP, math.DS. Level 4: research.
 
@@ -4041,7 +4041,7 @@
 
 ### The geometric control condition makes damped wave energy decay exponentially
 
-**Remember:** Every ray must eventually pass through the damping.
+**Remember:** On a compact boundaryless manifold, open ω satisfies the geometric control condition if every geodesic of some fixed length T meets ω.
 
 *Makes the theorem clean to state or prove.* MSC 35B40 (Asymptotic behavior of solutions to PDEs), 35L05, 93D15. arXiv math.AP. Level 4: research.
 
@@ -4060,7 +4060,7 @@
 
 ### The Łojasiewicz–Simon inequality sends each precompact gradient trajectory to one equilibrium
 
-**Remember:** A steep enough landscape gives every descent a finite length.
+**Remember:** E satisfies the Łojasiewicz–Simon inequality near critical u\* when \|E(u) − E(u\*)\|<sup>(1−θ)</sup> ≤ C‖E′(u)‖ for some θ ∈ (0, 1/2\] and C.
 
 *Rules out counterexamples.* MSC 35B40 (Asymptotic behavior of solutions to PDEs), 35B38, 35K58. arXiv math.AP, math.DS. Level 4: research.
 
@@ -4079,7 +4079,7 @@
 
 ### Exponential attractors give global attractors finite fractal dimension
 
-**Remember:** A thin net that catches everything fast also holds the attractor.
+**Remember:** An exponential attractor of S(t) is a compact set M with S(t)M ⊂ M and finite fractal dimension that attracts bounded sets exponentially fast.
 
 *True by definition.* MSC 35B41 (Attractors), 37L30, 37L25. arXiv math.DS, math.AP. Level 4: research.
 
@@ -4098,7 +4098,7 @@
 
 ### Pullback attraction gives random dynamical systems an invariant compact attractor
 
-**Remember:** Start ever earlier, and look at the same present moment.
+**Remember:** A pullback attractor is a random compact set A(ω) with φ(t, ω)A(ω) = A(θₜω) such that φ(t, θ₋ₜω)B approaches A(ω) as t → ∞ for each bounded B.
 
 *Makes the theorem clean to state or prove.* MSC 35B41 (Attractors), 37L55. arXiv math.DS, math.PR. Level 4: research.
 
@@ -4116,7 +4116,7 @@
 
 ### An inertial manifold reduces attractor dynamics to an ordinary differential equation
 
-**Remember:** Finitely many slow modes enslave all the fast ones.
+**Remember:** An inertial manifold is an invariant Lipschitz graph over the first m eigenmodes of A that attracts all bounded sets exponentially fast.
 
 *True by definition.* MSC 35B42 (Inertial manifolds), 37L25, 35B41. arXiv math.AP, math.DS. Level 4: research.
 
@@ -4134,7 +4134,7 @@
 
 ### Pucci classes give every uniformly elliptic operator the Krylov–Safonov weak Harnack inequality
 
-**Remember:** One worst-case operator sits below every uniformly elliptic one.
+**Remember:** The Pucci class S̄(λ, Λ, f) holds continuous u solving M⁻(D²u) ≤ f in the viscosity sense, with M⁻(X) = min trace(AX) over symmetric A having eigenvalues in \[λ, Λ\].
 
 *Makes the theorem clean to state or prove.* MSC 35B65 (Smoothness and regularity of solutions to PDEs), 35J60, 35D40. arXiv math.AP. Level 4: research.
 
@@ -4153,7 +4153,7 @@
 
 ### Quasi-minima lie in De Giorgi classes, so they are Hölder continuous
 
-**Remember:** Nearly minimal energy is enough; no equation is needed.
+**Remember:** For Q ≥ 1, u ∈ H¹ is a Q-minimum of the Dirichlet integral when ∫\|∇u\|² ≤ Q∫\|∇(u + φ)\|² over the support of each test function φ.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35B65 (Smoothness and regularity of solutions to PDEs), 49N60, 35J20. arXiv math.AP, math.OC. Level 4: research.
 
@@ -4172,7 +4172,7 @@
 
 ### Scalar unknowns exclude De Giorgi's unbounded solution of an elliptic system
 
-**Remember:** Truncation needs an order, and vectors have none.
+**Remember:** A scalar equation has a single real-valued unknown u, whose order lets truncations (u − k)₊ = max(u − k, 0) lie in H¹ as test functions.
 
 *Rules out counterexamples. Confidence: medium.* MSC 35B65 (Smoothness and regularity of solutions to PDEs), 35J47. arXiv math.AP. Level 4: research.
 
@@ -4188,7 +4188,7 @@
 
 ### Second order excludes Maz'ya's irregular solutions of higher-order elliptic equations
 
-**Remember:** Cutting a graph keeps one derivative and breaks the second.
+**Remember:** A second-order equation takes weak solutions in H¹, the space with one L² derivative, which stays closed under truncation (u − k)₊.
 
 *Rules out counterexamples. Confidence: medium.* MSC 35B65 (Smoothness and regularity of solutions to PDEs), 35J30, 35J62. arXiv math.AP. Level 4: research.
 
@@ -4206,7 +4206,7 @@
 
 ### Boundary conditions in the viscosity sense survive the loss of boundary data
 
-**Remember:** At the edge, either the equation or the data must hold.
+**Remember:** At a boundary point, u = g holds in the viscosity sense when smooth touching tests satisfy min(F, u − g) ≤ 0 for subsolutions and max(F, u − g) ≥ 0 for supersolutions.
 
 *Makes the theorem clean to state or prove.* MSC 35D40 (Viscosity solutions to PDEs), 35B25. arXiv math.AP. Level 4: research.
 
@@ -4224,7 +4224,7 @@
 
 ### Closed second-order jets let the theorem on sums be stated
 
-**Remember:** Keep the Hessians you can only reach in the limit.
+**Remember:** The closed superjet of u at x consists of limits (p, X) of gradients and Hessians of smooth functions touching u from above at xₖ → x with u(xₖ) → u(x).
 
 *Makes the theorem clean to state or prove.* MSC 35D40 (Viscosity solutions to PDEs), 35B51. arXiv math.AP. Level 4: research.
 
@@ -4242,7 +4242,7 @@
 
 ### Defining the critical value by subsolutions singles out the solvable Hamilton–Jacobi level
 
-**Remember:** The critical level is the lowest level that admits subsolutions.
+**Remember:** Mañé's critical value c(H) is the least constant c for which H(x, du) = c admits a global continuous viscosity subsolution on a closed manifold M.
 
 *True by definition.* MSC 35D40 (Viscosity solutions to PDEs), 35F21, 37J51. arXiv math.AP, math.DS. Level 4: research.
 
@@ -4260,7 +4260,7 @@
 
 ### Domination makes viscosity subsolutions of convex Hamiltonians uniformly Lipschitz
 
-**Remember:** A subsolution never rises faster than the action allows.
+**Remember:** A function u is dominated by L + c if u(γ(b)) − u(γ(a)) ≤ ∫<sub>a</sub><sup>b</sup> (L(γ, γ̇) + c) for every absolutely continuous curve γ on \[a, b\].
 
 *True by definition.* MSC 35D40 (Viscosity solutions to PDEs), 35F21, 37J51. arXiv math.AP, math.DS. Level 4: research.
 
@@ -4278,7 +4278,7 @@
 
 ### Mather measures select the limit of discounted Hamilton–Jacobi solutions
 
-**Remember:** The measures that minimize average action decide the limit.
+**Remember:** A Mather measure is a probability measure on the tangent bundle invariant under the Lagrangian flow that minimizes the average of L.
 
 *Makes the theorem clean to state or prove.* MSC 35D40 (Viscosity solutions to PDEs), 35B40, 37J51. arXiv math.AP, math.DS. Level 4: research.
 
@@ -4296,7 +4296,7 @@
 
 ### Pucci extremal operators give one Hölder estimate for all uniformly elliptic equations
 
-**Remember:** Two extreme operators fence in every elliptic operator.
+**Remember:** F(M, x) is uniformly elliptic when M⁻(N) ≤ F(M + N, x) − F(M, x) ≤ M⁺(N), where Pucci operators M⁺, M⁻ extremize tr(AM) for symmetric A with eigenvalues in \[λ, Λ\].
 
 *Makes the theorem clean to state or prove.* MSC 35D40 (Viscosity solutions to PDEs), 35J60, 35B65. arXiv math.AP. Level 4: research.
 
@@ -4315,7 +4315,7 @@
 
 ### Semicontinuous envelopes make Perron's method produce viscosity solutions
 
-**Remember:** Test the largest subsolution through its two semicontinuous envelopes.
+**Remember:** The upper and lower semicontinuous envelopes of locally bounded W are the least upper semicontinuous function ≥ W and greatest lower semicontinuous function ≤ W.
 
 *Makes the theorem clean to state or prove.* MSC 35D40 (Viscosity solutions to PDEs), 35A01. arXiv math.AP. Level 4: research.
 
@@ -4334,7 +4334,7 @@
 
 ### Semiconvexity makes the maxima of tilted functions fill positive measure
 
-**Remember:** Bounded downward bending lets maxima spread over solid sets.
+**Remember:** A function φ on ℝⁿ is semiconvex with constant C when φ + C\|x\|²/2 is convex.
 
 *Rules out counterexamples.* MSC 35D40 (Viscosity solutions to PDEs), 26B25. arXiv math.AP. Level 4: research.
 
@@ -4353,7 +4353,7 @@
 
 ### The user's guide structure condition turns comparison into the theorem on sums
 
-**Remember:** Ask of the equation exactly what the theorem on sums supplies.
+**Remember:** The structure condition makes F uniformly increasing in u with rate γ &gt; 0 and bounds F(y, r, α(x − y), Y) − F(x, r, α(x − y), X) by ω(α\|x − y\|² + \|x − y\|) for coupled X, Y.
 
 *True by definition.* MSC 35D40 (Viscosity solutions to PDEs), 35B51, 35J60. arXiv math.AP. Level 4: research.
 
@@ -4371,7 +4371,7 @@
 
 ### Uniform ellipticity puts differences of solutions in the Pucci class
 
-**Remember:** Differences of solutions inherit ellipticity, not the equation.
+**Remember:** F is uniformly elliptic when M⁻(N) ≤ F(M + N) − F(M) ≤ M⁺(N) for all symmetric matrices M and N, with Pucci extremal operators M⁻ and M⁺.
 
 *True by definition.* MSC 35D40 (Viscosity solutions to PDEs), 35J60, 35B65. arXiv math.AP. Level 4: research.
 
@@ -4390,7 +4390,7 @@
 
 ### Viscosity solutions survive uniform limits, so monotone numerical schemes converge
 
-**Remember:** Derivatives sit on test functions, so limits of solutions stay solutions.
+**Remember:** Continuous u is a viscosity solution if C² tests φ touching u from above give F(x, u, Dφ, D²φ) ≤ 0 and touching from below give ≥ 0.
 
 *Makes the theorem clean to state or prove.* MSC 35D40 (Viscosity solutions to PDEs), 65N12. arXiv math.AP, math.NA. Level 4: research.
 
@@ -4408,7 +4408,7 @@
 
 ### Ehrenpreis's fundamental principle writes every solution as an exponential integral
 
-**Remember:** Every solution is a superposition of exponentials on the zero set.
+**Remember:** The characteristic variety of P₁(D), …, Pₖ(D) is the common zero set ζ ∈ ℂⁿ of all Pⱼ(ζ), whose points yield exponential solutions exp(i x·ζ).
 
 *Makes the theorem clean to state or prove.* MSC 35E20 (General theory of PDEs and systems of PDEs with constant coefficients), 35A01. arXiv math.AP. Level 4: research.
 
@@ -4426,7 +4426,7 @@
 
 ### Renormalized transport solutions are unique because their squares also solve the equation
 
-**Remember:** A renormalized solution obeys the chain rule without being differentiable.
+**Remember:** A weak solution u of ∂ₜu + b·∇u = 0 is renormalized if β(u) is also a weak solution for every smooth β with bounded derivative.
 
 *True by definition. Confidence: medium.* MSC 35F10 (Initial value problems for linear first-order PDEs), 35D30. arXiv math.AP. Level 4: research.
 
@@ -4444,7 +4444,7 @@
 
 ### Least-action updates cannot increase uniform errors
 
-**Remember:** A minimum cannot amplify a uniform change in its inputs.
+**Remember:** On a network, the least-action formula sets the solution to the minimum over arriving paths of starting value plus path cost.
 
 *True by definition.* MSC 35F21 (Hamilton-Jacobi equations). arXiv math.AP. Level 4: research.
 
@@ -4462,7 +4462,7 @@
 
 ### Homogeneity and the Rockland condition make spectral multipliers have Schwartz kernels
 
-**Remember:** Every nontrivial representation must see the operator as injective.
+**Remember:** A Rockland operator ℛ on a graded nilpotent Lie group is left-invariant and dilation-homogeneous, with π(ℛ) injective on smooth vectors for every nontrivial irreducible unitary π.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35H10 (Hypoelliptic equations), 43A80, 22E25. arXiv math.AP, math.FA. Level 4: research.
 
@@ -4481,7 +4481,7 @@
 
 ### Cordès coefficients restore Dirichlet uniqueness
 
-**Remember:** Rescale toward the Laplacian until the error is a contraction.
+**Remember:** A measurable symmetric matrix field A with bounded positive eigenvalues satisfies the Cordès condition if some γ(x) &gt; 0 gives ‖γ(x)A(x) − I‖ ≤ k &lt; 1 a.e. in Frobenius norm.
 
 *Rules out counterexamples.* MSC 35J15 (Second-order elliptic equations), 35D35. arXiv math.AP. Level 4: research.
 
@@ -4499,7 +4499,7 @@
 
 ### A dilation variable makes Palais–Smale sequences nearly satisfy Pohozaev's identity
 
-**Remember:** Let the minimax path also choose its own scale.
+**Remember:** For mass-preserving dilation (s⋆u)(x) = exp(Ns/2)u(exp(s)x), the s = 0 derivative of I(s⋆u) is the Pohozaev functional P(u) = ∫\|∇u\|² − N∫(½f(u)u − F(u)).
 
 *Makes the theorem clean to state or prove.* MSC 35J20 (Variational methods for second-order elliptic equations), 35Q55, 58E05. arXiv math.AP. Level 4: research.
 
@@ -4517,7 +4517,7 @@
 
 ### Defect measures confine lost critical-exponent compactness to countably many atoms
 
-**Remember:** Critical mass can only be lost at isolated points.
+**Remember:** When uₙ → u weakly in H₀¹(Ω) with \|∇uₙ\|² → μ and \|uₙ\|ᵖ → ν weakly for p = 2N/(N − 2), the defect measures μ − \|∇u\|² and ν − \|u\|ᵖ measure lost compactness.
 
 *Makes the theorem clean to state or prove.* MSC 35J20 (Variational methods for second-order elliptic equations), 35B33, 46E35. arXiv math.AP, math.FA. Level 4: research.
 
@@ -4535,7 +4535,7 @@
 
 ### Dilation absorbs the Lagrange multiplier in Berestycki–Lions minimization
 
-**Remember:** Fix the potential energy, minimize the kinetic energy, then rescale.
+**Remember:** Berestycki–Lions minimization minimizes ∫\|∇w\|² in H¹(ℝᴺ) with ∫G(w) = 1 for N ≥ 3, while dilation by σ &gt; 0 sends w to w(x/σ).
 
 *Makes the theorem clean to state or prove.* MSC 35J20 (Variational methods for second-order elliptic equations), 35J61. arXiv math.AP. Level 4: research.
 
@@ -4553,7 +4553,7 @@
 
 ### Struwe's decomposition splits critical Palais–Smale sequences into a solution plus bubbles
 
-**Remember:** Lost compactness comes back as a finite list of bubbles.
+**Remember:** A nonzero finite-energy solution v of −Δv = \|v\|ᵖ⁻²v on ℝᴺ, N ≥ 3, p = 2N/(N−2), is a bubble with rescalings μ<sup>(N−2)/2</sup>v(μ(x−z)), and Palais–Smale means E(uₙ) bounded, E′(uₙ) → 0.
 
 *Makes the theorem clean to state or prove.* MSC 35J20 (Variational methods for second-order elliptic equations), 35B33, 58E05. arXiv math.AP. Level 4: research.
 
@@ -4571,7 +4571,7 @@
 
 ### Strong ellipticity excludes Bitsadze's Dirichlet problem with infinitely many solutions
 
-**Remember:** A symbol that only avoids zero can still wind around it.
+**Remember:** A second-order complex operator is strongly elliptic when the real part of its principal symbol is at least c\|ξ\|² for some c &gt; 0, not merely nonzero for ξ ≠ 0.
 
 *Rules out counterexamples. Confidence: medium.* MSC 35J25 (Boundary value problems for second-order elliptic equations), 35J57. arXiv math.AP. Level 4: research.
 
@@ -4589,7 +4589,7 @@
 
 ### Concavity makes second derivatives subsolutions, giving Evans–Krylov C²,ᵅ estimates
 
-**Remember:** Under a concave operator, each pure second derivative is a subsolution.
+**Remember:** A fully nonlinear operator F(D²u) is concave when F is concave in the Hessian matrix, making each ∂ₑₑu a subsolution aⁱʲ∂ᵢⱼ(∂ₑₑu) ≥ 0 when F(D²u) = 0.
 
 *Rules out counterexamples.* MSC 35J60 (Nonlinear elliptic equations), 35B65, 35D40. arXiv math.AP. Level 4: research.
 
@@ -4609,7 +4609,7 @@
 
 ### One distance tests boundary regularity
 
-**Remember:** One capped distance profile traps every continuous datum.
+**Remember:** A boundary point x₀ of a bounded open set is regular for fractional p-Laplace, order ∈ (0,1), p &gt; 1, if solutions tend to g(x₀) at x₀ for bounded continuous exterior g with a limit at ∞.
 
 *Makes the theorem clean to state or prove.* MSC 35J67 (Boundary values of solutions to elliptic equations and elliptic systems). arXiv math.AP. Level 4: research.
 
@@ -4627,7 +4627,7 @@
 
 ### Fichera’s function decides where degenerate elliptic equations take boundary data
 
-**Remember:** Where diffusion stops at the wall, the drift decides.
+**Remember:** At a characteristic boundary point where Σ aⁱʲνᵢνⱼ = 0 for inner unit normal ν, Fichera’s function is Σ (bⁱ − Σⱼ ∂ⱼaⁱʲ)νᵢ, telling whether boundary drift points in or out.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35J70 (Degenerate elliptic equations), 35J25. arXiv math.AP. Level 4: research.
 
@@ -4645,7 +4645,7 @@
 
 ### Muckenhoupt A₂ weights let De Giorgi–Nash–Moser theory handle degenerate coefficients
 
-**Remember:** Balanced weights keep Moser’s iteration working.
+**Remember:** A positive w is in Muckenhoupt A₂ if (mean w)(mean 1/w) ≤ C on every ball, and div(A∇u) = 0 is degenerate elliptic with w when λw\|ξ\|² ≤ A(x)ξ·ξ and \|A(x)ξ\| ≤ Λw\|ξ\| for 0 &lt; λ ≤ Λ.
 
 *Makes the theorem clean to state or prove.* MSC 35J70 (Degenerate elliptic equations), 35B65, 42B37. arXiv math.AP, math.CA. Level 4: research.
 
@@ -4663,7 +4663,7 @@
 
 ### Viscosity-sense mean value expansions characterize p-harmonic functions
 
-**Remember:** Mix the midrange and the mean in the right ratio.
+**Remember:** u obeys the viscosity mean value expansion if smooth functions touching u above or below at x equal (α/2)(max + min on Bε) + β(mean on Bε) + o(ε²) with α + β = 1, α/β = (p − 2)/(n + 2).
 
 *Makes the theorem clean to state or prove.* MSC 35J92 (Quasilinear elliptic equations with p-Laplacian), 35D40, 35J70. arXiv math.AP. Level 4: research.
 
@@ -4681,7 +4681,7 @@
 
 ### Cone comparison permits disjoint sums
 
-**Remember:** In the sum metric a distance cone splits into two cones.
+**Remember:** Two-sided cone comparison means any ≤ or ≥ bound on u by a distance cone a + b·d(x,z) on the boundary of a relatively compact open set avoiding vertex z holds inside.
 
 *Makes the theorem clean to state or prove.* MSC 35J94 (Elliptic equations with infinity-Laplacian), 35D40. arXiv math.AP. Level 4: research.
 
@@ -4699,7 +4699,7 @@
 
 ### A convex target makes Brenier maps continuous Aleksandrov solutions
 
-**Remember:** A convex target leaves no gap for the gradient to jump.
+**Remember:** A Brenier map ∇u pushes μ to ν for convex u, and u solves λ ≤ det D²u ≤ Λ in Aleksandrov's sense when lower-touching slope sets ∂u(E) satisfy λ\|E\| ≤ \|∂u(E)\| ≤ Λ\|E\| for Borel sets E.
 
 *Rules out counterexamples.* MSC 35J96 (Monge-Ampère equations), 49Q22. arXiv math.AP. Level 4: research.
 
@@ -4717,7 +4717,7 @@
 
 ### Affine invariance makes Monge–Ampère sections behave like balls of radius √h
 
-**Remember:** Squeeze every section affinely into a ball, then estimate once.
+**Remember:** For convex u with lower-touching slope p at x, the height-h section is {y : u(y) &lt; u(x) + p·(y−x) + h}, and affine T with linear part A obeys det D²(u∘T) = (det A)²(det D²u)∘T.
 
 *Makes the theorem clean to state or prove.* MSC 35J96 (Monge-Ampère equations). arXiv math.AP. Level 4: research.
 
@@ -4735,7 +4735,7 @@
 
 ### Requiring strict convexity excludes Pogorelov’s singular Monge–Ampère solutions
 
-**Remember:** A flat crease must cross the whole domain.
+**Remember:** A convex solution of det D²u = f is strictly convex when no plane below its graph touches the graph at more than one point.
 
 *Rules out counterexamples.* MSC 35J96 (Monge-Ampère equations), 35B65. arXiv math.AP. Level 4: research.
 
@@ -4754,7 +4754,7 @@
 
 ### Nash's inequality passes heat kernel bounds to measurable coefficients
 
-**Remember:** Energy plus total mass controls how tall heat can stay.
+**Remember:** A nonnegative quadratic form ℰ on L²(ℝⁿ) satisfies Nash's inequality when ‖f‖₂<sup>(2+4/n)</sup> ≤ c ℰ(f) ‖f‖₁<sup>(4/n)</sup>.
 
 *True by definition.* MSC 35K08 (Heat kernel), 35K10, 31C25. arXiv math.AP. Level 4: research.
 
@@ -4773,7 +4773,7 @@
 
 ### Doubling and Poincaré make parabolic Harnack stable under bi-Lipschitz changes
 
-**Remember:** Check only volumes and gradients, never solutions of the heat equation.
+**Remember:** Volume doubling bounds each ball's volume by C times its half-radius ball's, while Poincaré bounds the r-ball mean of \|f−f̄\|² by Cr² times the 2r-ball mean of \|∇f\|².
 
 *True by definition.* MSC 35K10 (Second-order parabolic equations), 58J35. arXiv math.AP, math.DG. Level 4: research.
 
@@ -4792,7 +4792,7 @@
 
 ### Maximal regularity turns quasilinear parabolic problems into contraction fixed points
 
-**Remember:** The solution gains exactly what the equation takes away.
+**Remember:** On Banach space X, A has maximal Lʳ regularity when u′ + Au = f, u(0) = 0, f ∈ Lʳ(0,T;X) yields u′, Au ∈ Lʳ(0,T;X), while the trace space holds u(0) for u′, Au ∈ Lʳ(0,T;X).
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35K55 (Nonlinear parabolic equations), 35K59, 35K90. arXiv math.AP. Level 4: research.
 
@@ -4811,7 +4811,7 @@
 
 ### Similarity variables turn the semilinear heat equation into a gradient flow
 
-**Remember:** Zoom in at the blow-up rate, and blow-up becomes long-time behaviour.
+**Remember:** At blow-up time T and point a of ∂ₜu = Δu + \|u\|ᵖ⁻¹u, similarity variables y = (x−a)/√(T−t), s = −log(T−t) make w = (T−t)<sup>(1/(p−1))</sup>u solve ∂ₛw = Δw − ½y·∇w − w/(p−1) + \|w\|ᵖ⁻¹w.
 
 *Makes the theorem clean to state or prove.* MSC 35K55 (Nonlinear parabolic equations), 35B44, 35K58. arXiv math.AP. Level 4: research.
 
@@ -4829,7 +4829,7 @@
 
 ### A conformal Killing field gives a conserved weighted energy for waves
 
-**Remember:** A field that only rescales spacetime still conserves a weighted energy.
+**Remember:** The Morawetz conformal Killing field K = (t² + r²)∂ₜ + 2tr∂ᵣ with r = \|x\| has a metric-rescaling flow, and its energy flux with a u-correction term gives a wave's conformal energy.
 
 *True by definition. Confidence: medium.* MSC 35L05 (Wave equation), 35B45. arXiv math.AP. Level 4: research.
 
@@ -4847,7 +4847,7 @@
 
 ### Duality turns exact control of waves into an observability inequality
 
-**Remember:** Hearing every free wave is the same as steering every wave.
+**Remember:** Free adjoint waves are observable on ω in time T if dual-norm ‖(φ₀,φ₁)‖ ≤ C‖φ‖ in L²(ω×(0,T)), while exact controllability steers between any states in time T via L² forces in ω.
 
 *Makes the theorem clean to state or prove.* MSC 35L05 (Wave equation), 93B05, 93B07. arXiv math.AP, math.OC. Level 4: research.
 
@@ -4865,7 +4865,7 @@
 
 ### Friedlander's radiation field makes the free wave group a translation
 
-**Remember:** Far away, every wave is a profile sliding outward at light speed.
+**Remember:** The radiation field of a free wave u on ℝᵈ is the profile G₊(s, θ) such that r<sup>((d−1)/2)</sup> ∂ₜu(rθ, t) tends to G₊(r − t, θ) in L² as t → ∞.
 
 *Makes the theorem clean to state or prove.* MSC 35L05 (Wave equation), 35P25. arXiv math.AP. Level 4: research.
 
@@ -4883,7 +4883,7 @@
 
 ### Lorentz-invariant vector fields give wave decay without the fundamental solution
 
-**Remember:** Symmetries of spacetime, applied as derivatives, force waves to spread out.
+**Remember:** The Klainerman vector fields Γ are ∂ₜ, ∂ᵢ, rotations xᵢ∂ⱼ − xⱼ∂ᵢ, boosts t∂ᵢ + xᵢ∂ₜ, and scaling S = t∂ₜ + x·∇, commuting with □ = ∂ₜ² − Δ except \[□, S\] = 2□.
 
 *True by definition.* MSC 35L05 (Wave equation), 35B40. arXiv math.AP. Level 4: research.
 
@@ -4901,7 +4901,7 @@
 
 ### Riesz's analytic family makes the forward wave kernel its value at two
 
-**Remember:** One holomorphic family climbs from the delta function to the wave kernel.
+**Remember:** In d-dimensional Minkowski space, the Riesz distribution R(α) is c\_α(t²−\|x\|²)<sup>((α−d)/2)</sup> in the forward light cone and 0 outside, holomorphic in α with □R(α+2) = R(α) and R(0) = δ.
 
 *True by definition.* MSC 35L05 (Wave equation), 35A08. arXiv math.AP, math.DG. Level 4: research.
 
@@ -4921,7 +4921,7 @@
 
 ### Solutions by transposition give waves square-integrable boundary data
 
-**Remember:** Move every derivative onto the smooth adjoint solution and keep the identity.
+**Remember:** u is a solution by transposition for data (u₀, u₁) and boundary g if ∫∫ uf = ⟨u₁, φ(0)⟩ − ⟨u₀, ∂ₜφ(0)⟩ − ∫∫ g ∂φ/∂ν for each backward wave φ with source f, zero at T and boundary.
 
 *True by definition. Confidence: medium.* MSC 35L05 (Wave equation), 35L20, 35D30. arXiv math.AP, math.OC. Level 4: research.
 
@@ -4939,7 +4939,7 @@
 
 ### Star-shaped obstacles make local wave energy decay exponentially
 
-**Remember:** Rays leave a star-shaped obstacle at once and never come back.
+**Remember:** An obstacle is star-shaped with respect to the origin when it contains the line segment from the origin to every one of its points.
 
 *Rules out counterexamples.* MSC 35L05 (Wave equation), 35B40, 35P25. arXiv math.AP. Level 4: research.
 
@@ -4959,7 +4959,7 @@
 
 ### The geometric control condition makes waves controllable from an open set
 
-**Remember:** Every light ray must pass the controller before time runs out.
+**Remember:** An open set ω satisfies the geometric control condition in time T when every unit-speed geodesic of length T meets ω.
 
 *Makes the theorem clean to state or prove.* MSC 35L05 (Wave equation), 93B05, 93B07. arXiv math.AP, math.OC. Level 4: research.
 
@@ -4977,7 +4977,7 @@
 
 ### Wave-admissible exponent pairs give the Strichartz estimates for free waves
 
-**Remember:** One inequality on two exponents marks where wave estimates hold.
+**Remember:** For n ≥ 2, q ≥ 2, 2 ≤ r &lt; ∞, (q, r) is wave-admissible when 1/q + (n−1)/(2r) ≤ (n−1)/4, with Sobolev exponent s = n/2 − 1/q − n/r and Ḣˢ norm ‖\|ξ\|ˢ f̂‖ in L².
 
 *Makes the theorem clean to state or prove.* MSC 35L05 (Wave equation), 35B45, 42B37. arXiv math.AP. Level 4: research.
 
@@ -4995,7 +4995,7 @@
 
 ### Gevrey classes restore well-posedness for weakly hyperbolic Cauchy problems
 
-**Remember:** Gevrey data decay fast enough in frequency to absorb the growth.
+**Remember:** For s &gt; 1, the Gevrey class γ<sup>(s)</sup> holds the smooth functions whose order-k derivatives are at most C·Aᵏ·(k!)ˢ on each compact set.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35L30 (Initial value problems for higher-order hyperbolic equations), 35A01. arXiv math.AP. Level 4: research.
 
@@ -5011,7 +5011,7 @@
 
 ### A Lipschitz semigroup measures any approximate solution's error by local defects
 
-**Remember:** A Lipschitz flow turns small local errors into a small global error.
+**Remember:** A Lipschitz semigroup is a family Sₜ on initial data with S₀ = id, Sₜ∘Sₛ = Sₜ₊ₛ, and ‖Sₜu − Sₛv‖ ≤ L‖u − v‖ + L′\|t − s\| in L¹.
 
 *True by definition.* MSC 35L65 (Hyperbolic conservation laws), 47H20. arXiv math.AP. Level 4: research.
 
@@ -5029,7 +5029,7 @@
 
 ### Divergence-measure fields give entropy solutions traces on every surface
 
-**Remember:** If the divergence is a measure, flux through a boundary makes sense.
+**Remember:** A bounded vector field F is a divergence-measure field when its distributional divergence is a Radon measure finite on bounded sets.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35L65 (Hyperbolic conservation laws), 26B20. arXiv math.AP. Level 4: research.
 
@@ -5047,7 +5047,7 @@
 
 ### Glimm's interaction potential makes small total variation last forever
 
-**Remember:** Count future collisions, and each collision pays for its own mess.
+**Remember:** Glimm's interaction potential Q sums \|σ\|\|σ′\| over approaching wave pairs, where the left wave is in a faster family or both share a family with one a shock.
 
 *Makes the theorem clean to state or prove.* MSC 35L65 (Hyperbolic conservation laws), 35L67. arXiv math.AP. Level 4: research.
 
@@ -5065,7 +5065,7 @@
 
 ### Measure-valued entropy solutions with sharp data stay sharp
 
-**Remember:** Allow a cloud of states at each point, then show it collapses.
+**Remember:** A measure-valued solution assigns a Young probability measure νₓ,ₜ at each (x, t) so ∂ₜu + div f(u) = 0 and entropy inequalities hold with ⟨ν, f⟩, ⟨ν, η⟩ replacing f(u), η(u).
 
 *Makes the theorem clean to state or prove.* MSC 35L65 (Hyperbolic conservation laws), 28A33, 35R06. arXiv math.AP. Level 4: research.
 
@@ -5083,7 +5083,7 @@
 
 ### Nondegenerate fluxes turn compact entropy production into strong convergence
 
-**Remember:** No band of states may all travel together in one direction.
+**Remember:** A flux f is nondegenerate when, for every space-time direction (τ, ξ) ≠ 0, the states v satisfying τ + ξ · f′(v) = 0 form a null set.
 
 *Rules out counterexamples. Confidence: medium.* MSC 35L65 (Hyperbolic conservation laws), 35B35. arXiv math.AP. Level 4: research.
 
@@ -5101,7 +5101,7 @@
 
 ### One strictly convex entropy suffices because the potential is a viscosity solution
 
-**Remember:** Integrate the solution once, and shocks become kinks in a viscosity solution.
+**Remember:** For a 1D weak solution u of uₜ + f(u)ₓ = 0, its Lipschitz potential w has wₓ = u and wₜ = −f(u), solving wₜ + f(wₓ) = 0 a.e., with viscosity solutions encoding admissible jumps.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35L65 (Hyperbolic conservation laws), 35D40. arXiv math.AP. Level 4: research.
 
@@ -5119,7 +5119,7 @@
 
 ### Temple class systems generate an L¹-Lipschitz semigroup without small total variation
 
-**Remember:** When shock and rarefaction curves agree, waves cross without making new waves.
+**Remember:** A system is of Temple class when, for each family, the shock curves coincide with the rarefaction curves.
 
 *Rules out counterexamples. Confidence: medium.* MSC 35L65 (Hyperbolic conservation laws). arXiv math.AP. Level 4: research.
 
@@ -5137,7 +5137,7 @@
 
 ### Weighted relative entropy makes extremal shocks contract up to a shift
 
-**Remember:** Weigh the two sides of the shock differently, then it contracts.
+**Remember:** A shock is a-contractive for a &gt; 0 if every entropy weak solution has a Lipschitz path h making a times left relative entropy ∫η(u\|uₗ) plus right ∫η(u\|uᵣ) nonincreasing.
 
 *Rules out counterexamples. Confidence: medium.* MSC 35L67 (Shocks and singularities for hyperbolic equations), 35L65, 35B35. arXiv math.AP. Level 4: research.
 
@@ -5155,7 +5155,7 @@
 
 ### The null condition gives small waves in three dimensions global life
 
-**Remember:** Nonlinear terms blind to light-speed waves cannot feed on them.
+**Remember:** A quadratic form Q in derivatives ∂u satisfies the null condition when Q(ξ, ξ) = 0 for every light-cone vector ξ.
 
 *Rules out counterexamples.* MSC 35L71 (Second-order semilinear hyperbolic equations), 35L05, 35B44. arXiv math.AP. Level 4: research.
 
@@ -5174,7 +5174,7 @@
 
 ### Finite-perimeter sets make minimizers of the Cheeger ratio exist
 
-**Remember:** Allow rough sets, and the cheapest cut always exists.
+**Remember:** The Cheeger constant h(Ω) is the infimum of P(E)/\|E\| over positive-volume E ⊂ Ω of finite total-variation perimeter P(E) in ℝⁿ.
 
 *Rules out counterexamples.* MSC 35P15 (Estimates of eigenvalues in context of PDEs), 49Q20, 49Q10. arXiv math.AP, math.SP. Level 4: research.
 
@@ -5190,7 +5190,7 @@
 
 ### Operator lower bounds show the x²y² potential has discrete spectrum
 
-**Remember:** A smaller operator with discrete spectrum forces discreteness on yours.
+**Remember:** For bounded-below self-adjoint H, the min–max value λₙ(H) is the infimum over n-dimensional V of max ⟨Hu, u⟩ for unit u ∈ V, and λₙ(H) → ∞ means discrete spectrum.
 
 *True by definition.* MSC 35P15 (Estimates of eigenvalues in context of PDEs), 81Q10, 35J10. arXiv math.SP, math.AP. Level 4: research.
 
@@ -5208,7 +5208,7 @@
 
 ### Quasi-open sets give optimal shapes for polyharmonic eigenvalues
 
-**Remember:** Enlarge the class of shapes until minimizing sequences converge.
+**Remember:** A set is quasi-open if adding arbitrarily small capacity makes it open, while the (−Δ)ᵐ Dirichlet eigenvalue Γ(Ω) minimizes ∫\|Dᵐu\|²/∫u² on nonzero Hᵐ₀(Ω).
 
 *Makes the theorem clean to state or prove.* MSC 35P15 (Estimates of eigenvalues in context of PDEs), 49Q10, 35J40. arXiv math.AP, math.SP. Level 4: research.
 
@@ -5224,7 +5224,7 @@
 
 ### The landscape function bounds every eigenfunction pointwise
 
-**Remember:** Solving Hu = 1 once maps where all eigenfunctions can live.
+**Remember:** For H = −½Δ + V with V ≥ 0 on a bounded domain, the landscape function u solves Hu = 1 with zero boundary values, or u(x) = ∫G(x, y)dy.
 
 *Makes the theorem clean to state or prove.* MSC 35P15 (Estimates of eigenvalues in context of PDEs), 35J10. arXiv math.AP, math.SP. Level 4: research.
 
@@ -5242,7 +5242,7 @@
 
 ### A topological index defines p-Laplacian eigenvalues and proves a Weyl law
 
-**Remember:** Count eigenvalues by topology when linear algebra is not available.
+**Remember:** The k-th p-Laplacian eigenvalue λₖ is the least L whose Rayleigh set {u ≠ 0 : ∫\|∇u\|ᵖ ≤ L∫\|u\|ᵖ} has ℤ/2-index at least k under u ↦ −u.
 
 *Makes the theorem clean to state or prove.* MSC 35P20 (Asymptotic distributions of eigenvalues in context of PDEs), 35P30, 58J50. arXiv math.SP, math.AP. Level 4: research.
 
@@ -5252,13 +5252,13 @@
 
 **How the definition helps.** Functions with disjoint supports combine into sets of larger index, so the count with zero boundary values adds up over disjoint open sets, as quoted. A matching inequality for the Neumann count holds when two open sets fill U up to a null set (our own). So the count can be bracketed between the two (our own). Scaling then reduces the law to the limit of the count on one cube (our own).
 
-**Paper or page:** [A Weyl law for the p-Laplacian](https://arxiv.org/abs/1910.11855), [A Weyl law for the p-Laplacian](https://arxiv.org/abs/1910.11855). It says: “Assume V,W are disjoint open sets with V,W ⊂ U. Then we have N<sub>U</sub><sup>0</sup>(λ) ≥ N<sup>0<sub>V</sub></sup>(λ) + N<sup>0<sub>W</sub></sup>(λ).”
+**Paper or page:** [A Weyl law for the p-Laplacian](https://arxiv.org/abs/1910.11855), [A Weyl law for the p-Laplacian](https://arxiv.org/abs/1910.11855). It says: “Assume V,W are disjoint open sets with V,W ⊂ U. Then we have N<sub>U</sub><sup>0</sup>(λ) ≥ N<sup>0</sup><sub>V</sub>(λ) + N<sup>0</sup><sub>W</sub>(λ).”
 
 **Sources:** none listed.
 
 ### Renormalized solutions give the Boltzmann equation global solutions for large data
 
-**Remember:** Divide the collisions by one plus f, and they become integrable.
+**Remember:** A renormalized Boltzmann solution is nonnegative f for which log(1 + f) weakly solves (∂ₜ + v·∇ₓ)log(1 + f) = Q(f,f)/(1 + f).
 
 *Makes the theorem clean to state or prove.* MSC 35Q20 (Boltzmann equations), 82C40, 35D30. arXiv math.AP. Level 4: research.
 
@@ -5276,7 +5276,7 @@
 
 ### Energy admissibility prevents spontaneous flow
 
-**Remember:** Zero initial energy leaves no energy for motion.
+**Remember:** An energy-admissible Navier–Stokes weak flow solves momentum against smooth tests and, unforced, keeps kinetic energy plus viscous loss at most initial energy.
 
 *Rules out counterexamples.* MSC 35Q30 (Navier-Stokes equations), 35D30. arXiv math.AP. Level 4: research.
 
@@ -5294,7 +5294,7 @@
 
 ### Mild solutions turn local existence for Navier–Stokes into a fixed point
 
-**Remember:** Write the solution as heat flow plus a correction, then iterate.
+**Remember:** A mild Navier–Stokes solution u on ℝ³ equals its Duhamel formula: initial heat flow minus time-integrated heat flow of divergence-free Leray-projected div(u⊗u).
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35Q30 (Navier-Stokes equations), 76D03, 35A01. arXiv math.AP. Level 4: research.
 
@@ -5313,7 +5313,7 @@
 
 ### Scale-invariant Serrin norms make Leray–Hopf solutions smooth
 
-**Remember:** A norm blind to zooming sees no singularity at small scales.
+**Remember:** A velocity lies in a Serrin class when its spatial Lʳ norm has finite temporal Lˢ norm with 2/s + 3/r = 1 and r &gt; 3, invariant under Navier–Stokes scaling.
 
 *Makes the theorem clean to state or prove.* MSC 35Q30 (Navier-Stokes equations), 35B65, 76D05. arXiv math.AP. Level 4: research.
 
@@ -5331,7 +5331,7 @@
 
 ### Suitable weak solutions have one-dimensionally negligible singular sets
 
-**Remember:** Energy bookkeeping on every small cylinder confines the singularities.
+**Remember:** A suitable weak Navier–Stokes solution is a finite-energy weak velocity–pressure pair whose local energy and dissipation on any smooth cutoff ≥ 0 are bounded by flux terms.
 
 *Makes the theorem clean to state or prove.* MSC 35Q30 (Navier-Stokes equations), 35B65, 76D05. arXiv math.AP. Level 4: research.
 
@@ -5349,7 +5349,7 @@
 
 ### The critical energy class makes two-dimensional Navier–Stokes weak solutions unique
 
-**Remember:** In the plane, finite energy is exactly enough for uniqueness.
+**Remember:** The critical 2D Navier–Stokes energy class C(L²) consists of weak velocities continuous in time with values in L², left invariant by u(x,t) ↦ λu(λx, λ²t).
 
 *Rules out counterexamples.* MSC 35Q30 (Navier-Stokes equations), 35A02, 76D03. arXiv math.AP. Level 4: research.
 
@@ -5369,7 +5369,7 @@
 
 ### The energy inequality makes Leray–Hopf solutions agree with strong solutions
 
-**Remember:** A weak solution that cannot gain energy cannot leave a strong one.
+**Remember:** A Leray–Hopf Navier–Stokes solution is a finite-energy weak solution whose energy at time t plus twice viscosity times dissipation so far is at most initial energy.
 
 *Rules out counterexamples. Confidence: medium.* MSC 35Q30 (Navier-Stokes equations), 35A02, 35D30. arXiv math.AP. Level 4: research.
 
@@ -5388,7 +5388,7 @@
 
 ### Increment regularity above one third makes weak Euler flows conserve energy
 
-**Remember:** Three increments of size ℓ to the α beat one inverse ℓ.
+**Remember:** A weak Euler velocity has Besov regularity α in L³ when ‖u(· + y) − u‖₃ ≤ C\|y\|ᵅ for every shift y, solving Euler against smooth tests.
 
 *Makes the theorem clean to state or prove.* MSC 35Q31 (Euler equations), 76F02, 35D30. arXiv math.AP. Level 4: research.
 
@@ -5408,7 +5408,7 @@
 
 ### Lions' dissipative solutions build weak–strong uniqueness into the Euler equations
 
-**Remember:** Every smooth flow is a yardstick the solution must stay near.
+**Remember:** A dissipative Euler solution u is divergence-free and weakly L²-continuous, bounding ‖u(t) − w(t)‖₂² by initial distance grown via ∇w plus error vanishing when w solves Euler.
 
 *True by definition. Confidence: medium.* MSC 35Q31 (Euler equations), 35D30, 35A02. arXiv math.AP. Level 4: research.
 
@@ -5427,7 +5427,7 @@
 
 ### Particle projection gives shared cluster velocity
 
-**Remember:** Projecting onto cluster-constant velocities averages each cluster's free speeds.
+**Remember:** Labeling 1D particles by cumulative mass, the sticky-particle velocity is the mass-weighted orthogonal projection of free velocity onto cluster-constant functions at each position.
 
 *True by definition.* MSC 35Q31 (Euler equations). arXiv math.AP. Level 4: research.
 
@@ -5445,7 +5445,7 @@
 
 ### Relative vorticity is transported in swirl-free axisymmetric Euler flow
 
-**Remember:** Dividing by the radius cancels exactly the vortex stretching.
+**Remember:** In axisymmetric flow without azimuthal swirl, vorticity points around the symmetry axis with scalar size ω, and relative vorticity is ω/r for axis distance r.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35Q31 (Euler equations), 76B03, 35B06. arXiv math.AP. Level 4: research.
 
@@ -5463,7 +5463,7 @@
 
 ### Cubic-curve Bourgain spaces make Korteweg–de Vries well-posed below L²
 
-**Remember:** The KdV norm measures distance from the cubic dispersion curve.
+**Remember:** The KdV Bourgain space X(s, b) weights the spacetime Fourier transform by ⟨ξ⟩ˢ⟨τ − ξ³⟩ᵇ, measuring frequency scale and distance from the free Airy curve τ = ξ³.
 
 *Makes the theorem clean to state or prove.* MSC 35Q53 (KdV equations (Korteweg-de Vries equations)), 35A01. arXiv math.AP. Level 4: research.
 
@@ -5482,7 +5482,7 @@
 
 ### A gauge transformation removes the derivative loss in derivative Schrödinger equations
 
-**Remember:** A phase change cancels the worst derivative term exactly.
+**Remember:** The derivative-NLS gauge transformation multiplies u by exp(−i∫ˣ \|u\|²), mean-corrected on the circle, turning i∂ₓ(\|u\|²u) into a derivative on ū alone.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35A01. arXiv math.AP. Level 4: research.
 
@@ -5492,7 +5492,7 @@
 
 **How the definition helps.** The term \|u\|²∂ₓu, with the derivative on u itself, has a high–low interaction that no Bourgain-space estimate controls (our own). The gauge cancels this term (our own). The other terms satisfy trilinear Bourgain-space estimates (our own). The inverse gauge, which is continuous on Hˢ, carries the result back to u (our own).
 
-**Paper or page:** [Growth Bound and Nonlinear Smoothing for the Periodic Derivative Nonlinear Schrödinger Equation](https://arxiv.org/abs/2012.09933v1). It says: “Suppose u₀∈H<sup>s</sup>(𝕋) with s≥1/2. If z ∈ Z<sup>s<sub>T</sub></sup> is the solution to the gauge-equivalent Cauchy problem”
+**Paper or page:** [Growth Bound and Nonlinear Smoothing for the Periodic Derivative Nonlinear Schrödinger Equation](https://arxiv.org/abs/2012.09933v1). It says: “Suppose u₀∈H<sup>s</sup>(𝕋) with s≥1/2. If z ∈ Z<sup>s</sup><sub>T</sub> is the solution to the gauge-equivalent Cauchy problem”
 
 **Sources:**
 
@@ -5500,7 +5500,7 @@
 
 ### A minimal non-scattering solution must be compact modulo symmetries
 
-**Remember:** The worst counterexample is compact once its symmetries are removed.
+**Remember:** An NLS solution is almost periodic modulo symmetries when time-dependent scalings, translations, and mass-critical boosts keep its orbit in a compact set of the critical space.
 
 *Makes the theorem clean to state or prove.* MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35P25, 35B40. arXiv math.AP. Level 4: research.
 
@@ -5510,7 +5510,7 @@
 
 **How the definition helps.** The profile decomposition splits bad data into profiles that separate in scale, position or frequency (our own). Minimality forces exactly one profile, which gives the compactness (our own). So the global theorem reduces to ruling out one compact solution, which a Morawetz or virial identity does (our own).
 
-**Paper or page:** [Inter-critical NLS: critical Ḣˢ-bounds imply scattering](https://arxiv.org/abs/1209.4582v1). It says: “Then there exists a maximal-lifespan solution u: I×ℝᵈ→ℂ to (nls) such that u ∈ L<sup>∞</sup><sub>t</sub>Ḣ<sup>(s<sub>c</sub>)</sup><sub>x</sub>(I×ℝᵈ), u is almost periodic modulo symmetries, and u blows up both forward and backward in time.”
+**Paper or page:** [Inter-critical NLS: critical Ḣˢ-bounds imply scattering](https://arxiv.org/abs/1209.4582v1). It says: “Then there exists a maximal-lifespan solution u: I×ℝᵈ→ℂ to (nls) such that u ∈ L<sup>∞</sup><sub>t</sub>Ḣ^(s<sub>c</sub>)<sub>x</sub>(I×ℝᵈ), u is almost periodic modulo symmetries, and u blows up both forward and backward in time.”
 
 **Sources:**
 
@@ -5518,7 +5518,7 @@
 
 ### An invariant Gibbs measure replaces conservation laws for rough periodic data
 
-**Remember:** If the measure never moves, large values never become likely.
+**Remember:** The circle cubic-NLS Gibbs measure is a Gaussian random field weighted by exp(−¼∫\|u\|⁴), formally exp(−H(u)) du, supported on functions rougher than H¹ᐟ².
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35R60, 37K06. arXiv math.AP, math.PR. Level 4: research.
 
@@ -5536,7 +5536,7 @@
 
 ### Averaging the Morawetz action over all centres gives a translation-free spacetime bound
 
-**Remember:** Every point of the wave serves as the centre.
+**Remember:** The interaction Morawetz action averages the radial momentum ∫ Im(ū∇u)(x)·(x − y)/\|x − y\| dx over all centers y weighted by \|u(t, y)\|², making it translation-invariant.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35B45, 35P25. arXiv math.AP. Level 4: research.
 
@@ -5554,7 +5554,7 @@
 
 ### Damping high frequencies gives an almost conserved energy below H¹
 
-**Remember:** Smooth away the high frequencies, and energy is nearly conserved.
+**Remember:** The I-operator is a Fourier multiplier equal to 1 below frequency N and (N/\|ξ\|)<sup>1−s</sup> above N, giving Iu finite energy E(Iu) even for u ∈ Hˢ with s &lt; 1.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35A01. arXiv math.AP. Level 4: research.
 
@@ -5572,7 +5572,7 @@
 
 ### Logarithmic phase corrections give small one-dimensional cubic Schrödinger solutions an asymptotic profile
 
-**Remember:** A logarithmic phase absorbs the nonlinearity that never switches off.
+**Remember:** A solution has modified scattering when as t → ∞ it approaches t<sup>-1/2</sup> W(x/t) exp(i(x²/(2t) − λ\|W(x/t)\|² log t)) for a fixed profile W.
 
 *Makes the theorem clean to state or prove.* MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35P25, 35B40. arXiv math.AP. Level 4: research.
 
@@ -5592,7 +5592,7 @@
 
 ### Scale-invariant mass–energy products split 3D cubic Schrödinger solutions into scattering and blow-up
 
-**Remember:** Multiply mass by energy and the scale drops out.
+**Remember:** For 3D focusing cubic NLS, u(x) ↦ λu(λx) preserves mass–energy M(u)E(u) and ‖u‖₂‖∇u‖₂, while ground state Q is the positive decaying solution of ΔQ − Q + Q³ = 0.
 
 *Makes the theorem clean to state or prove.* MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35B44, 35P25. arXiv math.AP. Level 4: research.
 
@@ -5611,7 +5611,7 @@
 
 ### The Sobolev extremal profile sets the energy threshold for energy-critical scattering
 
-**Remember:** The best Sobolev bubble marks the edge of scattering.
+**Remember:** The Sobolev extremal profile W(x) = (1 + \|x\|²/(d(d − 2)))<sup>-(d−2)/2</sup> for d ≥ 3 optimizes ‖u‖<sub>2d/(d−2)</sub> ≤ C‖∇u‖₂ and is a static energy-critical NLS solution.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35Q55 (NLS equations (nonlinear Schrödinger equations)), 35B44, 35P25. arXiv math.AP. Level 4: research.
 
@@ -5629,7 +5629,7 @@
 
 ### Lagrangian solutions give Vlasov–Poisson global solutions with merely integrable density
 
-**Remember:** Follow the particles, and never multiply the field by the density.
+**Remember:** A Lagrangian Vlasov–Poisson solution is a phase-space density f transported along the a.e.-defined regular Lagrangian flow of (v, E), where f itself generates the electric field E.
 
 *Makes the theorem clean to state or prove.* MSC 35Q83 (Vlasov equations), 35F25, 35D30. arXiv math.AP. Level 4: research.
 
@@ -5647,7 +5647,7 @@
 
 ### H-solutions give the Landau equation with Coulomb interactions global solutions
 
-**Remember:** Write the collisions through entropy dissipation, which is always finite.
+**Remember:** An H-solution of homogeneous Landau has finite mass, energy, and entropy, writing its weak collision term via √(f f∗) times the projected difference ∇log f − ∇∗log f∗ in L².
 
 *Makes the theorem clean to state or prove.* MSC 35Q84 (Fokker-Planck equations), 35Q20, 82C40. arXiv math.AP. Level 4: research.
 
@@ -5665,7 +5665,7 @@
 
 ### The Fokker–Planck equation is the Wasserstein gradient flow of free energy
 
-**Remember:** Diffusion is mass sliding downhill in free energy, measured by transport.
+**Remember:** The JKO scheme steps ρₖ to ρₖ₊₁ minimizing W₂(ρ, ρₖ)²/(2h) + F(ρ), where W₂ is root-mean-square transport distance and F(ρ) = ∫Ψρ + ∫ρ log ρ is free energy.
 
 *Makes the theorem clean to state or prove.* MSC 35Q84 (Fokker-Planck equations), 49Q22. arXiv math.AP. Level 4: research.
 
@@ -5683,7 +5683,7 @@
 
 ### The superposition principle makes Fokker–Planck uniqueness equal martingale problem uniqueness
 
-**Remember:** Every curve of measures solving Fokker–Planck lifts to random paths.
+**Remember:** A martingale-problem solution for L = b·∇ + ½a:∇² is a path law making φ(Xₜ) − ∫₀ᵗ Lφ(Xₛ) ds a martingale for every test φ, whose marginals weakly solve ∂ₜμ = L\*μ.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35Q84 (Fokker-Planck equations), 60H10, 60J60. arXiv math.PR, math.AP. Level 4: research.
 
@@ -5701,7 +5701,7 @@
 
 ### Contractive Airy boundary maps dissipate energy
 
-**Remember:** The boundary map may only shrink the energy flux.
+**Remember:** For the three-derivative Airy operator on a graph, a contractive boundary map ℒ sends incoming to outgoing endpoint data without increasing the energy-flow quadratic form.
 
 *True by definition.* MSC 35R02 (PDEs on graphs and networks (ramified or polygonal spaces)). arXiv math.AP. Level 4: research.
 
@@ -5719,7 +5719,7 @@
 
 ### Tail terms restore Harnack inequalities for solutions negative far away
 
-**Remember:** Charge the far-away negative mass to a single number.
+**Remember:** For 0 &lt; s &lt; 1, the nonlocal tail Tail(v; x₀, R) is R²ˢ ∫ \|v(y)\|\|y − x₀\|⁻ⁿ⁻²ˢ dy outside B(x₀, R), weighting exterior values by the fractional Laplacian kernel.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35R09 (Integro-partial differential equations), 35B45, 35R11. arXiv math.AP. Level 4: research.
 
@@ -5737,7 +5737,7 @@
 
 ### Dividing by the distance to the power s gives fractional boundary regularity
 
-**Remember:** Fractional solutions leave the boundary like the distance to the power s.
+**Remember:** For 0 &lt; s &lt; 1, (−Δ)ˢ multiplies Fourier modes by \|ξ\|²ˢ, and when (−Δ)ˢu = g on Ω with u = 0 off Ω, the boundary quotient is u/dˢ for distance d to Ωᶜ.
 
 *Makes the theorem clean to state or prove.* MSC 35R11 (Fractional partial differential equations), 35B65. arXiv math.AP. Level 4: research.
 
@@ -5755,7 +5755,7 @@
 
 ### Even reflection of the extension makes fractional regularity a local elliptic problem
 
-**Remember:** One extra dimension turns a nonlocal equation into a local one.
+**Remember:** For 0 &lt; s &lt; 1, the Caffarelli–Silvestre extension v solves div(y¹⁻²ˢ∇v) = 0 on ℝⁿ × (0, ∞) with v(x, 0) = u(x), making −y¹⁻²ˢ ∂v/∂y as y → 0 proportional to (−Δ)ˢu.
 
 *Makes the theorem clean to state or prove.* MSC 35R11 (Fractional partial differential equations), 35J70, 35B65. arXiv math.AP. Level 4: research.
 
@@ -5773,7 +5773,7 @@
 
 ### Half-space positivity blocks false interior zeros
 
-**Remember:** For a nonlocal equation, the sign outside the domain still counts.
+**Remember:** For the order-s fractional Laplacian with s ∈ (0, 1), half-space positivity means a plane-antisymmetric u is nonnegative on the whole half-space, not just a subdomain Ω.
 
 *Rules out counterexamples.* MSC 35R11 (Fractional partial differential equations). arXiv math.AP. Level 4: research.
 
@@ -5791,7 +5791,7 @@
 
 ### Perron envelopes preserve order
 
-**Remember:** Higher data leave fewer upper candidates.
+**Remember:** The upper Perron solution is the pointwise infimum of bounded-below fractional p-superharmonic functions in Ω whose values off Ω and boundary lower limits lie above the data.
 
 *True by definition.* MSC 35R11 (Fractional partial differential equations). arXiv math.AP. Level 4: research.
 
@@ -5809,7 +5809,7 @@
 
 ### The nonlocal Neumann operator gives a Gauss–Green formula over the exterior
 
-**Remember:** Exterior points report their total pull on the domain.
+**Remember:** At an exterior point y, the nonlocal Neumann operator integrates (u(y) − u(x))ν(x − y) over Ω with symmetric kernel ν.
 
 *True by definition.* MSC 35R11 (Fractional partial differential equations), 35R09. arXiv math.AP. Level 4: research.
 
@@ -5827,7 +5827,7 @@
 
 ### Complex geometrical optics solutions give Calderón uniqueness in dimension three and up
 
-**Remember:** Huge complex frequencies make the potential look like a perturbation.
+**Remember:** A complex geometrical optics solution of (−Δ + q)u = 0 has the form exp(x·ζ)(1 + R) with ζ ∈ ℂⁿ, ζ·ζ = 0, and \|R\| ≤ C/\|ζ\|.
 
 *Makes the theorem clean to state or prove.* MSC 35R30 (Inverse problems for PDEs), 35J10. arXiv math.AP. Level 4: research.
 
@@ -5845,7 +5845,7 @@
 
 ### Flat metrics up to boundary-fixing isometry make surface Calderón uniqueness hold
 
-**Remember:** Quotient out the invisible changes, then the boundary map decides.
+**Remember:** A surface metric is flat when its Gaussian curvature is zero, and two metrics are equivalent under a boundary-fixing isometry.
 
 *Rules out counterexamples. Confidence: medium.* MSC 35R30 (Inverse problems for PDEs), 58J32. arXiv math.AP, math.DG. Level 4: research.
 
@@ -5865,7 +5865,7 @@
 
 ### Recovering magnetic potentials only up to gauge removes gauge counterexamples
 
-**Remember:** Only the magnetic field, not its potential, leaves boundary fingerprints.
+**Remember:** Two magnetic potentials in (D + A)² + q are gauge equivalent when one shifts A by ∇φ for a real φ vanishing on the boundary.
 
 *Rules out counterexamples.* MSC 35R30 (Inverse problems for PDEs), 35J10. arXiv math.AP. Level 4: research.
 
@@ -5883,7 +5883,7 @@
 
 ### The Runge density property solves the fractional Calderón problem in every dimension
 
-**Remember:** Solutions inside Ω can approximate any square-integrable function.
+**Remember:** For 0 &lt; s &lt; 1, q has the Runge property from exterior open W when ((−Δ)ˢ + q)u = 0 solutions in Ω with exterior values in W are dense in L²(Ω).
 
 *True by definition.* MSC 35R30 (Inverse problems for PDEs), 35R11, 35A02. arXiv math.AP. Level 4: research.
 
@@ -5901,7 +5901,7 @@
 
 ### Treating the Dirichlet-to-Neumann map as a pseudodifferential operator gives boundary determination
 
-**Remember:** The boundary map's symbol is a Taylor series in disguise.
+**Remember:** A pseudodifferential operator uses a symbol in decreasing powers of frequency, and the Dirichlet-to-Neumann map sends boundary u to γ∂u/∂ν at order 1.
 
 *Makes the theorem clean to state or prove.* MSC 35R30 (Inverse problems for PDEs), 35S05. arXiv math.AP. Level 4: research.
 
@@ -5920,7 +5920,7 @@
 
 ### Weak Dirichlet-to-Neumann maps give the fractional Alessandrini identity directly
 
-**Remember:** Define the boundary map through energy, and differences become integrals.
+**Remember:** The weak Dirichlet-to-Neumann map pairs exterior data f, g via ⟨Λ(q)f, g⟩ = ⟨(−Δ)ˢᐟ²u, (−Δ)ˢᐟ²g⟩ + ∫\_Ω qug for u solving ((−Δ)ˢ + q)u = 0 in Ω with u = f outside.
 
 *True by definition. Confidence: medium.* MSC 35R30 (Inverse problems for PDEs), 35R11. arXiv math.AP. Level 4: research.
 
@@ -5938,7 +5938,7 @@
 
 ### Almgren's frequency normalizes thin obstacle blow-ups without knowing their growth rate
 
-**Remember:** Measure the growth exponent instead of guessing it.
+**Remember:** For the thin obstacle problem minimizing ∫\|∇u\|² with u ≥ 0 on xₙ = 0, Almgren's frequency at 0 is r ∫ over B(r) of \|∇u\|² divided by ∫ over ∂B(r) of u².
 
 *Makes the theorem clean to state or prove.* MSC 35R35 (Free boundary problems for PDEs), 35J86. arXiv math.AP. Level 4: research.
 
@@ -5956,7 +5956,7 @@
 
 ### Charging for positive volume gives the Bernoulli gradient condition
 
-**Remember:** Volume costs Q, slope pays back the gradient squared.
+**Remember:** The Alt–Caffarelli energy of u ≥ 0 is J(u) = ∫(\|∇u\|² + Q χ{u &gt; 0}), whose free boundary is ∂{u &gt; 0}.
 
 *True by definition.* MSC 35R35 (Free boundary problems for PDEs), 49Q10. arXiv math.AP. Level 4: research.
 
@@ -5974,7 +5974,7 @@
 
 ### Classifying blow-ups splits obstacle free boundaries into regular and singular points
 
-**Remember:** Zoom in until the free boundary looks like a plane or vanishes.
+**Remember:** A blow-up at x₀ is a limit of u(x₀ + rx)/r² as r → 0: regular if ½((x·e)⁺)², singular if ½x·Ax with symmetric nonnegative trace-1 A.
 
 *Makes the theorem clean to state or prove.* MSC 35R35 (Free boundary problems for PDEs), 35J86, 35B44. arXiv math.AP. Level 4: research.
 
@@ -5993,7 +5993,7 @@
 
 ### Frequency as a logarithmic derivative turns the bound 3/2 into optimal growth
 
-**Remember:** Frequency is the growth exponent read off from a logarithm.
+**Remember:** In the thin obstacle problem minimizing ∫\|∇u\|² with u ≥ 0 on xₙ = 0, Almgren's frequency is N(r) = r ∫ over B(r) of \|∇u\|² divided by ∫ over ∂B(r) of u².
 
 *True by definition. Confidence: medium.* MSC 35R35 (Free boundary problems for PDEs), 35B65. arXiv math.AP. Level 4: research.
 
@@ -6011,7 +6011,7 @@
 
 ### Integrating temperature in time puts Stefan fronts under obstacle problem regularity
 
-**Remember:** Accumulated heat is positive exactly where the ice has melted.
+**Remember:** Duvaut's transform integrates temperature in time, u(x, t) = ∫<sub>0</sub><sup>t</sup> θ(x, τ) dτ, with parabolic blow-ups u(x₀ + rx, t₀ + r²t)/r² classifying regular vs singular points.
 
 *Makes the theorem clean to state or prove.* MSC 35R35 (Free boundary problems for PDEs), 80A22, 35K85. arXiv math.AP. Level 4: research.
 
@@ -6030,7 +6030,7 @@
 
 ### Monneau's monotone distance to a polynomial makes singular blow-ups unique
 
-**Remember:** A distance to the limit that only shrinks as you zoom in.
+**Remember:** At singular 0, Monneau's quantity M(r) = r⁻ⁿ⁻³ ∫<sub>∂B(r)</sub> (u − p)² is the sphere distance from u(rx)/r² to symmetric nonnegative trace-1 p = ½x·Ax.
 
 *True by definition.* MSC 35R35 (Free boundary problems for PDEs), 35B44. arXiv math.AP. Level 4: research.
 
@@ -6048,7 +6048,7 @@
 
 ### The Alt–Caffarelli–Friedman functional is scaled to measure the product of two slopes
 
-**Remember:** Where two phases meet, the energy measures the product of their slopes.
+**Remember:** For continuous subharmonic u, v ≥ 0 with disjoint positivity sets vanishing at 0, the Alt–Caffarelli–Friedman functional is r⁻⁴ ∫<sub>B(r)</sub> \|∇u\|²/\|x\|ⁿ⁻² · ∫<sub>B(r)</sub> \|∇v\|²/\|x\|ⁿ⁻².
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35R35 (Free boundary problems for PDEs), 35B65. arXiv math.AP. Level 4: research.
 
@@ -6066,7 +6066,7 @@
 
 ### The Caffarelli–Silvestre extension turns fractional obstacle problems into thin obstacle problems
 
-**Remember:** Add one dimension and a nonlocal operator becomes a local one.
+**Remember:** The Caffarelli–Silvestre extension of u solves div(y¹⁻²ˢ∇U) = 0 on y &gt; 0 with U = u at y = 0, giving the fractional Laplacian as a constant times lim<sub>y→0</sub> −y¹⁻²ˢ∂U/∂y.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35R35 (Free boundary problems for PDEs), 35R11. arXiv math.AP. Level 4: research.
 
@@ -6084,7 +6084,7 @@
 
 ### Weiss's boundary-adjusted energy forces obstacle blow-ups to be homogeneous of degree two
 
-**Remember:** An energy that cannot tell a function from its quadratic zoom.
+**Remember:** For the obstacle problem Δu = χ{u &gt; 0} with u ≥ 0, Weiss's energy is W(r) = r⁻ⁿ⁻² ∫<sub>B(r)</sub> (\|∇u\|² + 2u) − 2r⁻ⁿ⁻³ ∫<sub>∂B(r)</sub> u².
 
 *True by definition. Confidence: medium.* MSC 35R35 (Free boundary problems for PDEs), 35B44. arXiv math.AP. Level 4: research.
 
@@ -6102,7 +6102,7 @@
 
 ### Weiss's energy makes one-phase blow-ups homogeneous of degree one
 
-**Remember:** An energy that cannot tell a minimizer from its linear zoom.
+**Remember:** For a one-phase minimizer u ≥ 0 at 0 ∈ ∂{u &gt; 0}, Weiss's energy is W(r) = r⁻ⁿ ∫<sub>B(r)</sub> (\|∇u\|² + Q χ{u &gt; 0}) − r⁻ⁿ⁻¹ ∫<sub>∂B(r)</sub> u².
 
 *True by definition.* MSC 35R35 (Free boundary problems for PDEs), 35B44. arXiv math.AP. Level 4: research.
 
@@ -6120,7 +6120,7 @@
 
 ### A positive Poisson bracket of the conjugated symbol gives a Carleman estimate
 
-**Remember:** Conjugate by the weight, then check one Poisson bracket.
+**Remember:** Conjugating P gives Pφ = exp(φ/h) h²P exp(−φ/h) with symbol pφ, and the bracket condition asks {Re pφ, Im pφ} ≥ Cm² for order weight m ≥ 1.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35S05 (Pseudodifferential operators as generalizations of partial differential operators), 35B60, 81Q20. arXiv math.AP. Level 4: research.
 
@@ -6138,7 +6138,7 @@
 
 ### The transmission property lets truncated pseudodifferential operators keep smoothness at the boundary
 
-**Remember:** A parity rule on the symbol stops singularities at the edge.
+**Remember:** An integer-order symbol has the transmission property if at boundary conormal ν, ∂\_ξ<sup>k</sup> a<sub>m−j</sub>(x, −ν) = (−1)<sup>m−j−k</sup> ∂\_ξ<sup>k</sup> a<sub>m−j</sub>(x, ν).
 
 *Rules out counterexamples. Confidence: medium.* MSC 35S15 (Boundary value problems for PDEs with pseudodifferential operators), 58J32, 35S05. arXiv math.AP. Level 4: research.
 
@@ -6156,7 +6156,7 @@
 
 ### Paraproducts keep multiplication by a bounded function bounded on all Sobolev spaces
 
-**Remember:** Only low frequencies of a multiply high frequencies of u.
+**Remember:** Bony's paraproduct is Tₐu = ∑ₖ Sₖ₋₃a · Δₖu, multiplying u's piece near frequency 2ᵏ by a's piece below frequency 2ᵏ⁻³.
 
 *Rules out counterexamples.* MSC 35S50 (Paradifferential operators as generalizations of partial differential operators in context of PDEs), 46E35, 35S05. arXiv math.AP, math.CA. Level 4: research.
 
@@ -6177,7 +6177,7 @@
 
 ### Paraproducts of Cʳ functions compose up to an error smoother by r
 
-**Remember:** Rough symbols still compose like smooth ones, to finite order.
+**Remember:** A paradifferential operator Tₐ uses a symbol a(x, ξ) that is Cʳ in x with x-frequencies cut off below a fraction of \|ξ\|.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 35S50 (Paradifferential operators as generalizations of partial differential operators in context of PDEs), 35S05. arXiv math.AP. Level 4: research.
 

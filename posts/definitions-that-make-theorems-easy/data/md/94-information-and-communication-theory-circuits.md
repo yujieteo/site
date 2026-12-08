@@ -1,6 +1,6 @@
 ### Prefix codes decode instantly
 
-**Remember:** When you reach a codeword, stop reading that symbol.
+**Remember:** A prefix code assigns distinct nonempty bit strings to symbols so that no codeword begins another.
 
 *Rules out counterexamples.* MSC 94A45 (Prefix, length-variable, comma-free codes), 68P30. arXiv cs.IT, math.IT. Level 1: early undergraduate.
 
@@ -16,7 +16,7 @@
 
 ### An extra parity bit separates single and double errors
 
-**Remember:** Extend to even weight, so a distance of three becomes four.
+**Remember:** The extended binary Hamming code appends one parity bit to each Hamming codeword to make the total number of ones even.
 
 *True by definition.* MSC 94B05 (Linear codes (general theory)). arXiv cs.IT. Level 1: early undergraduate.
 
@@ -34,7 +34,7 @@
 
 ### Even parity detects exactly the odd numbers of bit flips
 
-**Remember:** Each flip toggles parity, and two toggles cancel.
+**Remember:** An even parity code appends one bit to make the total number of ones even, and its check accepts words whose bits sum to zero modulo two.
 
 *True by definition.* MSC 94B05 (Linear codes (general theory)). arXiv cs.IT. Level 1: early undergraduate.
 
@@ -50,7 +50,7 @@
 
 ### The lightest nonzero word gives a linear code’s distance
 
-**Remember:** Subtract one codeword to turn a pair into a single nonzero word.
+**Remember:** A linear code is a vector space of words over a finite field, where word weight counts nonzero entries and distance is the weight of a difference.
 
 *True by definition.* MSC 94B05 (Linear codes (general theory)). arXiv cs.IT. Level 1: early undergraduate.
 
@@ -68,7 +68,7 @@
 
 ### Single edits make Hamming distance a metric
 
-**Remember:** Distance counts the fewest one-symbol changes between two strings.
+**Remember:** The Hamming distance between two equal-length strings is the fewest single-symbol replacements that turn one into the other.
 
 *True by definition.* MSC 94B25 (Combinatorial codes). arXiv math.CO, cs.IT. Level 1: early undergraduate.
 
@@ -86,7 +86,7 @@
 
 ### Odd repetition makes majority decoding unambiguous
 
-**Remember:** An odd number of binary votes always has a majority.
+**Remember:** An odd binary repetition code sends each bit as 2t + 1 copies for t ≥ 0, and majority decoding picks the more frequent bit.
 
 *Rules out counterexamples.* MSC 94B30 (Majority codes), 94B05. arXiv cs.IT. Level 1: early undergraduate.
 
@@ -104,7 +104,7 @@
 
 ### Averaged conditional entropy makes the chain rule an identity
 
-**Remember:** Learn X first, then pay only for what remains of Y.
+**Remember:** For discrete X and Y, conditional entropy H(Y\|X) is the probability-weighted mean of the conditional entropies H(Y\|X = x).
 
 *True by definition.* MSC 94A17 (Measures of information, entropy). arXiv math.IT, cs.IT. Level 2: later undergraduate.
 
@@ -120,7 +120,7 @@
 
 ### Block surprisal turns typicality into a sample average
 
-**Remember:** An independent block’s surprise is the sum of its symbols’ surprises.
+**Remember:** A block's surprisal is −log₂ of its probability, and its surprisal per symbol divides that surprisal by the block length.
 
 *True by definition.* MSC 94A17 (Measures of information, entropy). arXiv cs.IT. Level 2: later undergraduate.
 
@@ -140,7 +140,7 @@
 
 ### Conditional divergences make the relative entropy chain rule add
 
-**Remember:** The joint ratio splits into a marginal ratio times a conditional ratio.
+**Remember:** Relative entropy of positive finite laws p, q averages log₂(p/q) under p, and conditional relative entropy averages the Y-given-X relative entropy over X from the first law.
 
 *True by definition.* MSC 94A17 (Measures of information, entropy). arXiv cs.IT. Level 2: later undergraduate.
 
@@ -156,7 +156,7 @@
 
 ### Conditional entropy turns mixing into an entropy increase
 
-**Remember:** With the label hidden, the outcome cannot get easier to predict.
+**Remember:** For a mixture choosing a labeled finite law at random, conditional entropy given the label averages the component entropies by label probability.
 
 *True by definition.* MSC 94A17 (Measures of information, entropy). arXiv cs.IT. Level 2: later undergraduate.
 
@@ -172,7 +172,7 @@
 
 ### Conditional information makes the mutual information chain rule telescope
 
-**Remember:** Information is the drop in uncertainty, and successive drops add.
+**Remember:** Mutual information I(X;Y) = H(X) − H(X\|Y) is the uncertainty drop in X from learning Y, and conditional mutual information I(X;Z\|Y) = H(X\|Y) − H(X\|Y,Z).
 
 *True by definition.* MSC 94A17 (Measures of information, entropy). arXiv cs.IT. Level 2: later undergraduate.
 
@@ -188,7 +188,7 @@
 
 ### Cross entropy measures the cost of using the wrong probabilities
 
-**Remember:** Wrong probabilities add relative entropy to the average log cost.
+**Remember:** Cross entropy of finite laws p and q is the mean of −log₂ q(x) under p, equaling ∞ if any p-possible outcome has q(x) = 0.
 
 *True by definition.* MSC 94A17 (Measures of information, entropy). arXiv cs.IT. Level 2: later undergraduate.
 
@@ -204,7 +204,7 @@
 
 ### Defining information as minus log probability makes independent information add
 
-**Remember:** Probabilities multiply, logarithms add, so information adds.
+**Remember:** The surprisal of an event of probability 0 &lt; p ≤ 1 is I(p) = −log p, and discrete entropy is the expected surprisal of the outcome.
 
 *True by definition. Confidence: medium.* MSC 94A17 (Measures of information, entropy). arXiv math.IT, cs.IT. Level 2: later undergraduate.
 
@@ -222,7 +222,7 @@
 
 ### Error flags reveal Fano’s bound
 
-**Remember:** One bit marks the error, then only wrong choices remain.
+**Remember:** The error flag of a guess X̃ for a message X over M ≥ 2 shared values is the random bit E equal to 1 exactly when X̃ ≠ X.
 
 *Makes the theorem clean to state or prove.* MSC 94A17 (Measures of information, entropy), 94B70. arXiv math.IT. Level 2: later undergraduate.
 
@@ -238,7 +238,7 @@
 
 ### Independent collision entropies add
 
-**Remember:** Independent matches multiply, so their collision entropies add.
+**Remember:** Collision entropy of a finite law is −log of the probability two independent draws agree, which is the sum of squared probabilities.
 
 *True by definition.* MSC 94A17 (Measures of information, entropy). arXiv math.IT, cs.IT. Level 2: later undergraduate.
 
@@ -254,7 +254,7 @@
 
 ### Mutual information as divergence vanishes exactly at independence
 
-**Remember:** The joint law equals the product law exactly at independence.
+**Remember:** Mutual information I(X; Y) is the relative entropy of the joint law from the marginal product: the joint-mean log density ratio, or ∞ if no density exists.
 
 *True by definition.* MSC 94A17 (Measures of information, entropy), 94A15. arXiv cs.IT. Level 2: later undergraduate.
 
@@ -270,7 +270,7 @@
 
 ### Mutual information as relative entropy shows conditioning reduces entropy
 
-**Remember:** Mutual information measures distance from independence, so it is never negative.
+**Remember:** Mutual information is the relative entropy of the joint law from the marginal product, averaging log(p(x,y)/(p(x)p(y))) over positive discrete pairs.
 
 *True by definition.* MSC 94A17 (Measures of information, entropy), 62B10. arXiv math.IT, cs.IT. Level 2: later undergraduate.
 
@@ -288,7 +288,7 @@
 
 ### Mutual information survives a change of variables, but differential entropy does not
 
-**Remember:** Information measured by comparing two distributions does not care about the units.
+**Remember:** Mutual information needs no reference measure because it is the relative entropy of the joint law from the marginal product: the joint-mean log density ratio, or ∞ if none.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 94A17 (Measures of information, entropy), 62B10. arXiv cs.IT. Level 2: later undergraduate.
 
@@ -306,7 +306,7 @@
 
 ### Normalizing the convex function makes relative entropy nonnegative
 
-**Remember:** Subtract the tangent at one to make every term nonnegative.
+**Remember:** For finite laws p and q &gt; 0, relative entropy sums q·f(p/q) using the tangent-shifted convex function f(t) = t ln t − t + 1 with f(0) = 1.
 
 *True by definition.* MSC 94A17 (Measures of information, entropy). arXiv cs.IT. Level 2: later undergraduate.
 
@@ -326,7 +326,7 @@
 
 ### The convention 0 log 0 = 0 makes entropy continuous
 
-**Remember:** An outcome that never happens adds no uncertainty.
+**Remember:** Shannon entropy of a finite law p is H(p) = −∑ₓ p(x) log p(x), setting each p(x) = 0 term to zero since t log t → 0 as t → 0.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 94A17 (Measures of information, entropy). arXiv math.IT, cs.IT. Level 2: later undergraduate.
 
@@ -342,7 +342,7 @@
 
 ### The uniform law turns an entropy bound into nonnegative divergence
 
-**Remember:** Subtract entropy from log₂ n to measure departure from uniformity.
+**Remember:** The relative entropy from a law p on n outcomes to the uniform law averages log₂(n·p(x)) under p over outcomes with p(x) &gt; 0.
 
 *True by definition.* MSC 94A17 (Measures of information, entropy). arXiv cs.IT. Level 2: later undergraduate.
 
@@ -358,7 +358,7 @@
 
 ### Types separate counts from probabilities
 
-**Remember:** Count words once, then multiply by one word’s probability.
+**Remember:** The type of a length-n word is its vector of symbol frequencies, and the type class T of a type Q is all length-n words with type Q.
 
 *True by definition.* MSC 94A17 (Measures of information, entropy), 94A29. arXiv math.IT. Level 2: later undergraduate.
 
@@ -374,7 +374,7 @@
 
 ### Defined by mutual information, channel capacity adds over independent channels
 
-**Remember:** Maximize mutual information over input distributions.
+**Remember:** A channel is a conditional output distribution p(y\|x), and its capacity C = sup I(X;Y) is the supremum of mutual information over input laws.
 
 *True by definition.* MSC 94A24 (Coding theorems (Shannon theory)), 94A40. arXiv math.IT, cs.IT. Level 2: later undergraduate.
 
@@ -392,7 +392,7 @@
 
 ### The information maximum gives a short channel coding converse
 
-**Remember:** Each use conveys at most C bits about the message.
+**Remember:** The information capacity C of a finite channel is the maximum mutual information between one input and its output over all input laws.
 
 *Makes the theorem clean to state or prove.* MSC 94A24 (Coding theorems (Shannon theory)), 94A17. arXiv cs.IT. Level 2: later undergraduate.
 
@@ -410,7 +410,7 @@
 
 ### Arithmetic codes as grid intervals stay within two bits of entropy
 
-**Remember:** Fit a whole binary grid cell inside each block’s probability interval.
+**Remember:** An arithmetic code splits \[0,1) into half-open probability intervals for positive blocks, assigning each a shortest k-bit word whose width-2⁻ᵏ dyadic interval fits inside.
 
 *True by definition. Confidence: low.* MSC 94A29 (Source coding), 94A45. arXiv cs.IT. Level 2: later undergraduate.
 
@@ -428,7 +428,7 @@
 
 ### Support entropy gives fixed-length cost
 
-**Remember:** Fixed-length codes need room for rare outcomes too.
+**Remember:** The Hartley entropy of a finite source is log₂ of the number of outcomes with positive probability.
 
 *Rules out counterexamples.* MSC 94A29 (Source coding), 94A17. arXiv math.IT, cs.IT. Level 2: later undergraduate.
 
@@ -444,7 +444,7 @@
 
 ### The typical set makes the source coding theorem short
 
-**Remember:** Typical words each have probability about 2 to the −nH.
+**Remember:** A positive-probability length-n word is typical when its probability lies within 2<sup>(±nε)</sup> of 2<sup>(−nH)</sup> for entropy H in bits and ε &gt; 0.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 94A29 (Source coding), 94A24. arXiv cs.IT. Level 2: later undergraduate.
 
@@ -462,7 +462,7 @@
 
 ### Equal column sums let uniform input reach channel capacity
 
-**Remember:** Shuffled rows fix the noise; equal columns make output uniform.
+**Remember:** A finite channel is weakly symmetric when every input row permutes the same probabilities and all column sums are equal.
 
 *Rules out counterexamples. Confidence: medium.* MSC 94A40 (Channel models (including quantum) in information and communication theory), 94A17. arXiv cs.IT. Level 2: later undergraduate.
 
@@ -478,7 +478,7 @@
 
 ### Erasure markers give capacity directly
 
-**Remember:** A visible erasure either loses the whole bit or loses nothing.
+**Remember:** A memoryless binary erasure channel independently sends a visible erasure with probability p or the unchanged bit; capacity is max input uncertainty drop from one output in bits.
 
 *True by definition.* MSC 94A40 (Channel models (including quantum) in information and communication theory), 94A24. arXiv cs.IT, math.IT. Level 2: later undergraduate.
 
@@ -494,7 +494,7 @@
 
 ### McMillan's theorem lets prefix codes stand in for all decodable codes
 
-**Remember:** A prefix tree can realize every uniquely decodable list of lengths.
+**Remember:** A code is uniquely decodable if finite codeword concatenations fix one source sequence, and prefix if distinct symbols get distinct words with none a proper prefix.
 
 *Makes the theorem clean to state or prove.* MSC 94A45 (Prefix, length-variable, comma-free codes), 94A29. arXiv math.IT, cs.IT. Level 2: later undergraduate.
 
@@ -512,7 +512,7 @@
 
 ### Normalizing code lengths gives the entropy lower bound
 
-**Remember:** Read code lengths as probabilities, and the excess is divergence.
+**Remember:** In a binary prefix code where no codeword begins another, each length-ℓ codeword has weight 2<sup>(−ℓ)</sup> and implied probability 2<sup>(−ℓ)</sup>/S for total weight S.
 
 *True by definition.* MSC 94A45 (Prefix, length-variable, comma-free codes), 94A17. arXiv cs.IT. Level 2: later undergraduate.
 
@@ -528,7 +528,7 @@
 
 ### Rounding each surprise up keeps code length within one bit
 
-**Remember:** Round each surprise upward by less than one bit.
+**Remember:** For a finite source of at least two positive-probability symbols, a Shannon code assigns each symbol of probability p a codeword of length ⌈−log₂ p⌉.
 
 *True by definition.* MSC 94A45 (Prefix, length-variable, comma-free codes), 94A17. arXiv cs.IT. Level 2: later undergraduate.
 
@@ -546,7 +546,7 @@
 
 ### Trees make Huffman merging optimal
 
-**Remember:** Merge the two lightest leaves, then solve the smaller tree.
+**Remember:** A binary prefix code is a binary tree coding symbol leaves by root-to-leaf paths, where merging sibling leaves replaces them by their combined-probability parent.
 
 *Makes the theorem clean to state or prove.* MSC 94A45 (Prefix, length-variable, comma-free codes), 94A29. arXiv cs.IT, math.IT. Level 2: later undergraduate.
 
@@ -564,7 +564,7 @@
 
 ### A Diffie–Hellman mask makes ElGamal decrypt by cancellation
 
-**Remember:** Derive the same group element, then divide it out.
+**Remember:** In ElGamal encryption in a cyclic group generated by g, the recipient publishes gˣ with secret x, and a sender picks fresh r to send gʳ with m(gˣ)ʳ.
 
 *True by definition.* MSC 94A60 (Cryptography). arXiv cs.CR. Level 2: later undergraduate.
 
@@ -582,7 +582,7 @@
 
 ### A uniform fresh key makes an additive pad perfectly secret
 
-**Remember:** Adding a fixed message only rearranges the equally likely keys.
+**Remember:** An additive pad encrypts m in a finite abelian group as m + k with key k independent of m, and a one-time pad uses a uniform key once.
 
 *True by definition.* MSC 94A60 (Cryptography). arXiv cs.CR, cs.IT. Level 2: later undergraduate.
 
@@ -600,7 +600,7 @@
 
 ### Exponent classes make discrete logarithms single valued and additive
 
-**Remember:** Products of group elements add their exponent classes.
+**Remember:** For a generator g of a cyclic group of order n, the discrete logarithm of an element a is the set of all integers k with gᵏ = a.
 
 *True by definition.* MSC 94A60 (Cryptography). arXiv cs.CR. Level 2: later undergraduate.
 
@@ -616,7 +616,7 @@
 
 ### Perfect hiding rules out perfect binding
 
-**Remember:** Identical laws share every value, so some value opens both ways.
+**Remember:** A bit commitment opens a published random value to a bit; perfect hiding equates both bits' public distributions, while perfect binding lets no value open to both.
 
 *True by definition.* MSC 94A60 (Cryptography), 68P25. arXiv cs.CR. Level 2: later undergraduate.
 
@@ -632,7 +632,7 @@
 
 ### Prime field coordinates make RSA decryption work for every message
 
-**Remember:** Check each prime separately; zero and Fermat both return x.
+**Remember:** RSA views residues modulo pq as remainder pairs modulo distinct primes p and q, encrypting by power e and decrypting by power d for positive e, d with ed ≡ 1 modulo p − 1 and q − 1.
 
 *True by definition.* MSC 94A60 (Cryptography). arXiv cs.CR. Level 2: later undergraduate.
 
@@ -652,7 +652,7 @@
 
 ### Zero-information secrecy needs at least as much key entropy as message entropy
 
-**Remember:** The key must supply all the information the ciphertext hides.
+**Remember:** Perfect secrecy means ciphertext C reveals nothing about message M, so their mutual information is zero, or equivalently H(M ∣ C) = H(M).
 
 *True by definition. Confidence: medium.* MSC 94A60 (Cryptography), 94A17. arXiv cs.CR, cs.IT. Level 2: later undergraduate.
 
@@ -670,7 +670,7 @@
 
 ### Finite fields protect Shamir shares
 
-**Remember:** Every secret fits the same number of polynomials through the shares.
+**Remember:** Shamir secret sharing over a finite field evaluates at distinct nonzero points a degree ≤ k − 1 polynomial with secret constant term and uniform coefficients independent of it.
 
 *Rules out counterexamples.* MSC 94A62 (Authentication, digital signatures and secret sharing). arXiv cs.CR, math.IT. Level 2: later undergraduate.
 
@@ -688,7 +688,7 @@
 
 ### Pairwise independence protects one tag
 
-**Remember:** One observed tag leaves every tag for a different message uniform.
+**Remember:** A finite tag-function family is pairwise independent if choosing h uniformly gives every pair of distinct messages a uniform pair of tags.
 
 *Rules out counterexamples.* MSC 94A62 (Authentication, digital signatures and secret sharing). arXiv cs.CR. Level 2: later undergraduate.
 
@@ -706,7 +706,7 @@
 
 ### An identity block gives parity checks without solving equations
 
-**Remember:** The check matrix subtracts the extra symbols the message predicts.
+**Remember:** A systematic encoder over a finite field maps message row u to (u, uP) for a fixed matrix P, with check matrix H = \[−Pᵀ \| I\] for identity matrix I.
 
 *True by definition.* MSC 94B05 (Linear codes (general theory)). arXiv cs.IT. Level 2: later undergraduate.
 
@@ -722,7 +722,7 @@
 
 ### An identity block lets systematic codes reveal their messages
 
-**Remember:** An identity block copies the message into the codeword.
+**Remember:** A generator matrix G encodes message row u as uG, and is systematic when G begins with an identity block so uG starts with u.
 
 *True by definition. Confidence: medium.* MSC 94B05 (Linear codes (general theory)). arXiv cs.IT. Level 2: later undergraduate.
 
@@ -738,7 +738,7 @@
 
 ### Codes as check-matrix kernels have distance equal to the fewest dependent columns
 
-**Remember:** A light codeword is a short dependence among check columns.
+**Remember:** A check matrix of a linear code over a finite field is a matrix H whose kernel is the code, so codewords give zero linear combinations of H's columns.
 
 *True by definition.* MSC 94B05 (Linear codes (general theory)), 94B65. arXiv cs.IT. Level 2: later undergraduate.
 
@@ -754,7 +754,7 @@
 
 ### Doubly even codes are self-orthogonal
 
-**Remember:** Multiples of four force even overlaps.
+**Remember:** A binary linear code is doubly even if every codeword contains a multiple of four ones.
 
 *Rules out counterexamples.* MSC 94B05 (Linear codes (general theory)). arXiv math.IT. Level 2: later undergraduate.
 
@@ -772,7 +772,7 @@
 
 ### Dual distance gives uniform projections
 
-**Remember:** A biased projection would expose a short dual word.
+**Remember:** For a linear code C over a finite field with a nonzero dual codeword, the dual distance is the least number of nonzero entries in a nonzero vector orthogonal to C.
 
 *True by definition.* MSC 94B05 (Linear codes (general theory)), 94B25. arXiv math.IT, cs.IT. Level 2: later undergraduate.
 
@@ -788,7 +788,7 @@
 
 ### Gram matrices detect code hulls
 
-**Remember:** Pairwise dot products reveal which codewords are orthogonal to the code.
+**Remember:** The hull of a linear code is its codewords orthogonal to the whole code under the ordinary dot product, while a generator matrix G has a basis of the code as its rows.
 
 *True by definition.* MSC 94B05 (Linear codes (general theory)). arXiv math.IT. Level 2: later undergraduate.
 
@@ -804,7 +804,7 @@
 
 ### Hamming check matrices with every nonzero column make Hamming codes perfect
 
-**Remember:** Each nonzero check result names exactly one bit.
+**Remember:** For m ≥ 1, the binary Hamming code is all binary words x with Hx = 0, where check matrix H has each nonzero m-bit column once.
 
 *True by definition. Confidence: medium.* MSC 94B05 (Linear codes (general theory)), 94B35. arXiv cs.IT. Level 2: later undergraduate.
 
@@ -822,7 +822,7 @@
 
 ### Independent columns preserve dual optimality
 
-**Remember:** Independent columns rule out short dual words.
+**Remember:** A length-n dimension-k linear code is maximum distance separable if its minimum distance is n − k + 1, meaning every k generator columns are independent.
 
 *True by definition.* MSC 94B05 (Linear codes (general theory)), 94B65. arXiv math.IT. Level 2: later undergraduate.
 
@@ -838,7 +838,7 @@
 
 ### Ordering Hamming checks by field powers makes shifts preserve the code
 
-**Remember:** One position forward is multiplication by the same field element.
+**Remember:** For r ≥ 2 and α generating the nonzero elements of the 2ʳ-element field, the binary Hamming code holds words of length 2ʳ − 1 whose labels 1, α, α², … at ones sum to zero.
 
 *True by definition.* MSC 94B05 (Linear codes (general theory)). arXiv cs.IT. Level 2: later undergraduate.
 
@@ -856,7 +856,7 @@
 
 ### Reed–Solomon codes as polynomial evaluations have distance n − k + 1
 
-**Remember:** Two low-degree polynomials agree only at roots of their difference.
+**Remember:** A Reed–Solomon codeword evaluates a polynomial of degree below k at n distinct finite-field points.
 
 *True by definition. Confidence: medium.* MSC 94B05 (Linear codes (general theory)), 94B65. arXiv cs.IT. Level 2: later undergraduate.
 
@@ -874,7 +874,7 @@
 
 ### A complementary factor gives one polynomial test for cyclic codes
 
-**Remember:** The check factor completes the generator to a multiple of the modulus.
+**Remember:** A length-n cyclic code over a finite field is the multiples of a divisor g of xⁿ − 1 modulo xⁿ − 1, and its check factor is h with gh = xⁿ − 1.
 
 *True by definition.* MSC 94B15 (Cyclic codes), 94B05. arXiv cs.IT. Level 2: later undergraduate.
 
@@ -890,7 +890,7 @@
 
 ### Cyclic codes as polynomial ideals have unique monic generators
 
-**Remember:** Rotating a word multiplies its polynomial by x.
+**Remember:** Viewing length-n words as polynomials modulo xⁿ − 1, a cyclic code is an ideal: a subspace closed under multiplication by any polynomial.
 
 *True by definition. Confidence: medium.* MSC 94B15 (Cyclic codes), 94B05. arXiv cs.IT. Level 2: later undergraduate.
 
@@ -906,7 +906,7 @@
 
 ### Polynomial generators make cyclic code dimensions a degree count
 
-**Remember:** Count the coefficients in the multiplier, not the codewords.
+**Remember:** Over a finite field, a cyclic code with degree-d generator g dividing xⁿ − 1 consists of the polynomials of degree below n divisible by g.
 
 *True by definition.* MSC 94B15 (Cyclic codes), 94B05. arXiv cs.IT. Level 2: later undergraduate.
 
@@ -922,7 +922,7 @@
 
 ### Reversing the check factor generates the dual cyclic code
 
-**Remember:** Reversal turns coefficient matching into multiplication.
+**Remember:** A length-n cyclic code over a finite field with generator g has check factor h = (xⁿ − 1)/g, reciprocal reversing coefficients, and dual of words orthogonal to every codeword.
 
 *True by definition.* MSC 94B15 (Cyclic codes), 94B05. arXiv cs.IT. Level 2: later undergraduate.
 
@@ -938,7 +938,7 @@
 
 ### A constant term detects bursts
 
-**Remember:** Strip the shift; a short error cannot be a multiple of g.
+**Remember:** A binary cyclic redundancy check accepts multiples of a degree r ≥ 1 generator g with constant term 1, and a burst of length ≤ r is a nonzero shift xⁱe(x) with e of degree below r.
 
 *Rules out counterexamples.* MSC 94B20 (Burst-correcting codes), 94B15. arXiv cs.IT, math.IT. Level 2: later undergraduate.
 
@@ -956,7 +956,7 @@
 
 ### A factor of x plus one catches every odd bit error
 
-**Remember:** At x = 1, a binary polynomial reports its parity.
+**Remember:** A cyclic redundancy check encodes bits as binary polynomial coefficients and accepts exactly the multiples of a generator polynomial g.
 
 *Rules out counterexamples.* MSC 94B20 (Burst-correcting codes), 94B05. arXiv cs.IT. Level 2: later undergraduate.
 
@@ -972,7 +972,7 @@
 
 ### A lightest error in each coset gives nearest decoding
 
-**Remember:** Find the lightest possible error, then subtract it.
+**Remember:** For linear code C and received word y, coset y − C lists all possible errors, and a coset leader has least weight, fewest nonzero symbols, in its coset.
 
 *True by definition.* MSC 94B35 (Decoding), 94B05. arXiv cs.IT. Level 2: later undergraduate.
 
@@ -990,7 +990,7 @@
 
 ### Error locators linearize Reed–Solomon decoding
 
-**Remember:** Multiply by a polynomial that vanishes at every error.
+**Remember:** For degree &lt; k values sent at n distinct aᵢ and received as rᵢ, an error locator is nonzero E of degree ≤ t zero where rᵢ is wrong, giving linear equations N(aᵢ) = E(aᵢ)rᵢ.
 
 *Makes the theorem clean to state or prove.* MSC 94B35 (Decoding). arXiv cs.IT, math.IT. Level 2: later undergraduate.
 
@@ -1006,7 +1006,7 @@
 
 ### Rare independent bit flips make nearest decoding most likely
 
-**Remember:** When flips are rare, every extra difference makes a candidate less likely.
+**Remember:** A binary symmetric channel independently flips each sent bit of a length-n word with probability p satisfying 0 &lt; p &lt; ½.
 
 *Rules out counterexamples.* MSC 94B35 (Decoding), 94B05. arXiv cs.IT. Level 2: later undergraduate.
 
@@ -1022,7 +1022,7 @@
 
 ### Syndromes label cosets
 
-**Remember:** Equal syndromes mean the difference is a codeword.
+**Remember:** The syndrome of a column word x is Hx for a finite-field matrix H whose kernel is the code C.
 
 *True by definition.* MSC 94B35 (Decoding), 94B05. arXiv cs.IT, math.IT. Level 2: later undergraduate.
 
@@ -1038,7 +1038,7 @@
 
 ### The decoding radius excludes ties
 
-**Remember:** Stop strictly before half the distance to rule out a tie.
+**Remember:** For least Hamming distance d between distinct codewords, the guaranteed decoding radius is ⌊(d − 1)/2⌋.
 
 *Rules out counterexamples.* MSC 94B35 (Decoding). arXiv cs.IT, math.IT. Level 2: later undergraduate.
 
@@ -1054,7 +1054,7 @@
 
 ### Gray labels preserve Lee distance
 
-**Remember:** A four-point circle is a two-bit square.
+**Remember:** Lee distance over 0, 1, 2, 3 sums short steps around that four-point circle, while Gray labels 00, 01, 11, 10 trace a two-bit square.
 
 *True by definition.* MSC 94B60 (Other types of codes). arXiv math.IT. Level 2: later undergraduate.
 
@@ -1070,7 +1070,7 @@
 
 ### Erasure recovery by projection gives the Singleton bound on code size
 
-**Remember:** Delete d − 1 positions; distinct codewords stay distinct.
+**Remember:** A code corrects e erasures if deleting any e positions never makes two distinct codewords equal.
 
 *True by definition. Confidence: medium.* MSC 94B65 (Bounds on codes), 94B05. arXiv cs.IT. Level 2: later undergraduate.
 
@@ -1088,7 +1088,7 @@
 
 ### Lists extend the sphere-packing bound
 
-**Remember:** No word sits in more than L codeword balls.
+**Remember:** A code is list decodable with list size L at radius t when no word lies in more than L radius-t codeword balls.
 
 *True by definition.* MSC 94B65 (Bounds on codes), 94B35. arXiv math.IT. Level 2: later undergraduate.
 
@@ -1104,7 +1104,7 @@
 
 ### Maximal codes cover the space
 
-**Remember:** Where no codeword reaches, add a word.
+**Remember:** For 1 ≤ d ≤ n, a length-n q-ary code with pairwise distance at least d is maximal when no word can be added while keeping distance at least d.
 
 *True by definition.* MSC 94B65 (Bounds on codes). arXiv math.IT. Level 2: later undergraduate.
 
@@ -1120,7 +1120,7 @@
 
 ### Signed words yield Plotkin’s bound
 
-**Remember:** Far-apart words point away from each other.
+**Remember:** The signed word of a length-n binary word is the real vector replacing each 0 with +1 and each 1 with −1.
 
 *True by definition.* MSC 94B65 (Bounds on codes). arXiv math.IT. Level 2: later undergraduate.
 
@@ -1138,7 +1138,7 @@
 
 ### Causal conditioning splits feedback information
 
-**Remember:** Outputs see present inputs; inputs see only past outputs.
+**Remember:** Forward directed information sums I(Xⁱ; Yᵢ ∣ Yⁱ⁻¹), and delayed reverse information sums I(Yⁱ⁻¹; Xᵢ ∣ Xⁱ⁻¹), where Xⁱ and Yⁱ are histories through i.
 
 *True by definition.* MSC 94A17 (Measures of information, entropy), 94A24. arXiv math.IT. Level 3: graduate.
 
@@ -1154,7 +1154,7 @@
 
 ### Collision bias bounds distance from uniform
 
-**Remember:** Excess collisions measure squared distance from uniform.
+**Remember:** For uniform h from a finite family of m-output maps and independent X, X′ from one law, collision bias is m·Pr\[h(X) = h(X′)\] − 1.
 
 *True by definition.* MSC 94A17 (Measures of information, entropy), 94A60. arXiv cs.CR, cs.IT. Level 3: graduate.
 
@@ -1174,7 +1174,7 @@
 
 ### Conditional entropies converge monotonically to the stationary entropy rate
 
-**Remember:** More past information cannot raise the next symbol’s average entropy.
+**Remember:** The entropy rate of a finite-valued process X₁, X₂, … is the limit of H(Xₙ ∣ X₁, …, Xₙ₋₁) as n → ∞, when it exists.
 
 *True by definition.* MSC 94A17 (Measures of information, entropy), 60G10. arXiv cs.IT, math.PR. Level 3: graduate.
 
@@ -1190,7 +1190,7 @@
 
 ### Entropy power adds at fixed shape
 
-**Remember:** Entropy power scales linearly when the covariance scales.
+**Remember:** The entropy power of X in ℝⁿ is the coordinate variance of the independent equal-variance Gaussian with the same differential entropy.
 
 *Makes the theorem clean to state or prove.* MSC 94A17 (Measures of information, entropy). arXiv math.IT. Level 3: graduate.
 
@@ -1206,7 +1206,7 @@
 
 ### Jensen–Shannon divergence as mutual information cannot exceed one bit
 
-**Remember:** Learning the outcome of a fair coin can give at most one bit.
+**Remember:** The Jensen–Shannon divergence of P and Q is the mutual information between X and a fair coin Z that selects P or Q for X.
 
 *True by definition.* MSC 94A17 (Measures of information, entropy). arXiv cs.IT. Level 3: graduate.
 
@@ -1224,7 +1224,7 @@
 
 ### Likelihood ratios encode Rényi moments
 
-**Remember:** One ratio distribution stores the whole Rényi curve.
+**Remember:** For q &gt; 0 on a finite set, the likelihood-ratio distribution is the law of p(x)/q(x) under x \~ q, whose a-th moment fixes order-a Rényi divergence for a ≠ 1.
 
 *Makes the theorem clean to state or prove.* MSC 94A17 (Measures of information, entropy). arXiv math.IT. Level 3: graduate.
 
@@ -1242,7 +1242,7 @@
 
 ### Likelihood ratios survive sufficient compression
 
-**Remember:** Keep the likelihood ratio and you keep every f-information value.
+**Remember:** For convex f with f(1) = 0, the f-information of finite X, Y is the product-law mean of f(r), where r is joint divided by product probability.
 
 *True by definition.* MSC 94A17 (Measures of information, entropy), 68P30. arXiv cs.IT, math.IT. Level 3: graduate.
 
@@ -1260,7 +1260,7 @@
 
 ### Moment-matched exponential densities uniquely maximize entropy
 
-**Remember:** Matching means makes the entropy gap equal relative entropy.
+**Remember:** A moment-matched exponential density is proportional to exp(λ₁f₁ + ⋯ + λₙfₙ) against a reference measure, with λⱼ giving each fⱼ mean aⱼ.
 
 *True by definition. Confidence: medium.* MSC 94A17 (Measures of information, entropy), 62B10. arXiv cs.IT, math.ST. Level 3: graduate.
 
@@ -1276,7 +1276,7 @@
 
 ### Relative entropy by the Donsker–Varadhan formula cannot grow under maps
 
-**Remember:** Every test on the output pulls back to a test on the input.
+**Remember:** The Donsker–Varadhan formula defines the relative entropy of P from Q as sup<sub>f</sub> (𝔼<sub>P</sub>\[f\] − log 𝔼<sub>Q</sub>\[eᶠ\]) over real test functions f.
 
 *True by definition. Confidence: medium.* MSC 94A17 (Measures of information, entropy), 62B10. arXiv cs.IT, math.IT. Level 3: graduate.
 
@@ -1294,7 +1294,7 @@
 
 ### Rényi entropy as a slope of log moments decreases with order
 
-**Remember:** A convex function has increasing slopes from a fixed point.
+**Remember:** For F(t) = log 𝔼\[p(X)ᵗ\], the Rényi entropy of order 1 + t is −F(t)/t for t ≥ −1, t ≠ 0, and −F′(0) at order 1.
 
 *True by definition. Confidence: medium.* MSC 94A17 (Measures of information, entropy). arXiv cs.IT. Level 3: graduate.
 
@@ -1310,7 +1310,7 @@
 
 ### Sufficiency preserves the information bottleneck
 
-**Remember:** Keep the predictive law and discard detail the bottleneck never needs.
+**Remember:** S is sufficient for Y if the law of Y given X depends only on S; the information bottleneck at r is min I(U; X) over U from X with I(U; Y) ≥ r.
 
 *Makes the theorem clean to state or prove.* MSC 94A17 (Measures of information, entropy), 68P30. arXiv cs.IT, math.IT. Level 3: graduate.
 
@@ -1328,7 +1328,7 @@
 
 ### The Donsker–Varadhan supremum makes relative entropy convex and lower semicontinuous
 
-**Remember:** A supremum of convex continuous pieces is convex and lower semicontinuous.
+**Remember:** The Donsker–Varadhan formula writes relative entropy D(P‖Q) as sup<sub>g</sub> (∫g dP − log ∫eᵍ dQ) over bounded measurable g.
 
 *True by definition. Confidence: medium.* MSC 94A17 (Measures of information, entropy), 60F10. arXiv cs.IT, math.PR. Level 3: graduate.
 
@@ -1348,7 +1348,7 @@
 
 ### The perspective definition makes all f-divergences jointly convex
 
-**Remember:** Convex pointwise means convex after integration.
+**Remember:** For convex f on (0, ∞) with f(1) = 0, the f-divergence of densities p, q integrates q·f(p/q), using one-sided limits if one vanishes and 0 if both do.
 
 *True by definition.* MSC 94A17 (Measures of information, entropy), 62B10. arXiv cs.IT, math.ST. Level 3: graduate.
 
@@ -1364,7 +1364,7 @@
 
 ### The supremum over partitions gives coarser information no more entropy
 
-**Remember:** Fewer available partitions cannot give a larger supremum.
+**Remember:** The entropy of a σ-algebra under μ is the supremum of −∑ μ(A) log μ(A) over its finite event partitions, counting μ(A) = 0 as zero.
 
 *True by definition.* MSC 94A17 (Measures of information, entropy), 28D20. arXiv cs.IT, math.PR. Level 3: graduate.
 
@@ -1380,7 +1380,7 @@
 
 ### Tree factors simplify distribution matching
 
-**Remember:** Keep the tree with the most information on its edges.
+**Remember:** A tree model puts variables on a rooted tree and factors their joint law into the root probability times each child's probability given its parent.
 
 *Makes the theorem clean to state or prove.* MSC 94A17 (Measures of information, entropy). arXiv math.IT. Level 3: graduate.
 
@@ -1398,7 +1398,7 @@
 
 ### Giving polar channels the earlier bit preserves total symmetric capacity
 
-**Remember:** Revealing the earlier bit turns the two terms into a chain rule.
+**Remember:** Polar channels send U₁ + U₂ mod 2 and U₂ over two channel uses to decode U₁ from outputs and U₂ from outputs and U₁, with symmetric capacity as fair-bit mutual information.
 
 *True by definition. Confidence: low.* MSC 94A24 (Coding theorems (Shannon theory)), 94A40. arXiv cs.IT. Level 3: graduate.
 
@@ -1416,7 +1416,7 @@
 
 ### Orthonormal representations make the Lovász number bound Shannon capacity
 
-**Remember:** Distinguishable words give orthogonal tensor products.
+**Remember:** An orthonormal representation assigns unit vectors uᵢ to vertices with nonadjacent ones orthogonal, and Lovász θ is min maxᵢ 1/(c·uᵢ)² over them and unit vectors c.
 
 *True by definition.* MSC 94A24 (Coding theorems (Shannon theory)), 05C50. arXiv cs.IT, math.CO. Level 3: graduate.
 
@@ -1434,7 +1434,7 @@
 
 ### Zero-error codes as independent sets in strong powers have convergent rates
 
-**Remember:** Pairing two good codes multiplies their sizes.
+**Remember:** Confusability graph G joins inputs sharing an output; length-n zero-error codes are independent sets of Gⁿ, where distinct words join if equal or joined at each coordinate.
 
 *True by definition. Confidence: medium.* MSC 94A24 (Coding theorems (Shannon theory)), 05C69. arXiv cs.IT, math.CO. Level 3: graduate.
 
@@ -1452,7 +1452,7 @@
 
 ### Confusion graphs make maximal classes factor
 
-**Remember:** One conflicting coordinate prevents two sequences from sharing a class.
+**Remember:** A confusion graph joins symbols the decoder must distinguish, joins equal-length sequences if joined at some position, and defines independent sets as sets with no joined pair.
 
 *Makes the theorem clean to state or prove.* MSC 94A29 (Source coding), 68P30. arXiv cs.IT, math.IT. Level 3: graduate.
 
@@ -1470,7 +1470,7 @@
 
 ### Tunstall dictionaries as trees make greedy splitting maximize mean phrase length
 
-**Remember:** Splitting a leaf adds its probability to the mean phrase length.
+**Remember:** A complete dictionary is the root-to-leaf words of a finite tree branching over all source symbols at every internal node, with mean phrase length as expected word length.
 
 *True by definition. Confidence: low.* MSC 94A29 (Source coding), 94A45. arXiv cs.IT. Level 3: graduate.
 
@@ -1486,7 +1486,7 @@
 
 ### Test channels make rate distortion convex
 
-**Remember:** Mix two test channels to mix their allowed distortions.
+**Remember:** A test channel maps source symbols to distributions on reproductions, and the rate–distortion function at D minimizes mutual information over channels with mean distortion ≤ D.
 
 *Makes the theorem clean to state or prove.* MSC 94A34 (Rate-distortion theory in information and communication theory). arXiv math.IT, cs.IT. Level 3: graduate.
 
@@ -1502,7 +1502,7 @@
 
 ### Unital channels cannot lower entropy
 
-**Remember:** Fix the most mixed state and entropy cannot go down.
+**Remember:** A quantum channel is a linear map preserving positive semidefinite trace-1 density matrices even tensored with any identity, and is unital if it fixes the equal-eigenvalue state.
 
 *Rules out counterexamples.* MSC 94A40 (Channel models (including quantum) in information and communication theory), 94A17. arXiv cs.IT, quant-ph. Level 3: graduate.
 
@@ -1520,7 +1520,7 @@
 
 ### Generators that fool all tests and double length are one-way functions
 
-**Remember:** An inverter becomes a test, since few strings have seeds.
+**Remember:** A length-doubling pseudorandom generator efficiently sends n-bit seeds to 2n-bit strings whose uniform-seed acceptance matches uniform within &lt; 1/p(n) for every polynomial-time test.
 
 *True by definition. Confidence: medium.* MSC 94A60 (Cryptography), 68P25. arXiv cs.CR, cs.CC. Level 3: graduate.
 
@@ -1536,7 +1536,7 @@
 
 ### Hard-core bits defined by indistinguishability extend one-way permutations into generators
 
-**Remember:** A permutation gives uniform output, and a hard-core bit adds one more.
+**Remember:** An efficient b(x) is hard-core for f if (f(X), b(X)) looks like (f(X), B) to polynomial-time tests, while pseudorandom generators efficiently stretch uniform seeds to look uniform.
 
 *True by definition. Confidence: medium.* MSC 94A60 (Cryptography), 68P25. arXiv cs.CR, cs.CC. Level 3: graduate.
 
@@ -1552,7 +1552,7 @@
 
 ### Indistinguishability makes semantic security provable for real ciphers
 
-**Remember:** Choose two equal-length messages and guess which one the ciphertext encrypts.
+**Remember:** A public-key scheme is indistinguishable if no polynomial-time adversary guesses which of two chosen equal-length messages was encrypted with non-negligible advantage over 1/2.
 
 *True by definition.* MSC 94A60 (Cryptography), 68P25. arXiv cs.CR. Level 3: graduate.
 
@@ -1570,7 +1570,7 @@
 
 ### Negligible success probabilities stay negligible under polynomially many repeats
 
-**Remember:** Below one over every polynomial, so a polynomial factor cannot lift it.
+**Remember:** A function μ on ℕ is negligible if for every positive polynomial p, \|μ(n)\| &lt; 1/p(n) for all sufficiently large n.
 
 *True by definition.* MSC 94A60 (Cryptography), 68Q15. arXiv cs.CR, cs.CC. Level 3: graduate.
 
@@ -1588,7 +1588,7 @@
 
 ### Passing the next-bit test means passing every efficient statistical test
 
-**Remember:** If no one can guess the next bit, no one can tell it from random.
+**Remember:** A polynomial-length string family passes the next-bit test if no efficient predictor given a random-length prefix guesses the next bit with non-negligible advantage over 1/2.
 
 *True by definition.* MSC 94A60 (Cryptography), 68Q15. arXiv cs.CR, cs.CC. Level 3: graduate.
 
@@ -1606,7 +1606,7 @@
 
 ### Single-challenge indistinguishability extends to many challenges by swapping one at a time
 
-**Remember:** Swap one challenge at a time; the public key forges the rest.
+**Remember:** Single-challenge indistinguishability means no efficient adversary gains a non-negligible edge over 1/2 guessing which of two chosen equal-length messages was encrypted once.
 
 *True by definition. Confidence: medium.* MSC 94A60 (Cryptography), 68P25. arXiv cs.CR. Level 3: graduate.
 
@@ -1624,7 +1624,7 @@
 
 ### Witness indistinguishability survives parallel repetition, unlike zero knowledge
 
-**Remember:** Switch the witness and the verifier’s view stays indistinguishable.
+**Remember:** A proof is witness indistinguishable when every efficient verifier sees computationally indistinguishable views for any two valid witnesses and auxiliary input.
 
 *True by definition.* MSC 94A60 (Cryptography), 68Q10. arXiv cs.CR, cs.CC. Level 3: graduate.
 
@@ -1642,7 +1642,7 @@
 
 ### Zero knowledge with auxiliary input is closed under sequential composition
 
-**Remember:** If prior knowledge cannot help, earlier proofs cannot help either.
+**Remember:** A proof is zero knowledge with auxiliary input if an efficient simulator, given the true statement and auxiliary string, indistinguishably mimics each efficient verifier's real view.
 
 *True by definition. Confidence: medium.* MSC 94A60 (Cryptography), 68Q10. arXiv cs.CR, cs.CC. Level 3: graduate.
 
@@ -1660,7 +1660,7 @@
 
 ### Balanced key tables give perfect secrecy
 
-**Remember:** Every output has the same number of keys behind each message.
+**Remember:** An equitably ordered key table gives each key-message pair a nonempty equal-sized output set, disjoint per key, with equally many keys allowing each output per message.
 
 *True by definition.* MSC 94A62 (Authentication, digital signatures and secret sharing), 94A60. arXiv cs.CR. Level 3: graduate.
 
@@ -1678,7 +1678,7 @@
 
 ### Entropy-defined threshold schemes need each share as large as the secret
 
-**Remember:** The last share must supply all the missing entropy.
+**Remember:** A perfect threshold scheme splits secret S into n shares with 1 ≤ k ≤ n so any k-share set A has H(S ∣ A) = 0 while smaller sets A have H(S ∣ A) = H(S).
 
 *True by definition. Confidence: medium.* MSC 94A62 (Authentication, digital signatures and secret sharing), 94A17. arXiv cs.CR, cs.IT. Level 3: graduate.
 
@@ -1694,7 +1694,7 @@
 
 ### Pseudorandom functions defined by oracle tests give secure message authentication codes
 
-**Remember:** A random function gives a fresh message an independent tag.
+**Remember:** A pseudorandom function family consists of efficient keyed functions indistinguishable from a uniformly random function by any efficient oracle test beyond negligible advantage.
 
 *True by definition. Confidence: medium.* MSC 94A62 (Authentication, digital signatures and secret sharing), 94A60. arXiv cs.CR. Level 3: graduate.
 
@@ -1713,7 +1713,7 @@
 
 ### Fourier weights count dual words
 
-**Remember:** Each bit's factor transforms separately into a sum or a difference.
+**Remember:** The weight enumerator of a binary code sums, over all codewords, a monomial with factor x for each zero bit and factor y for each one bit.
 
 *Makes the theorem clean to state or prove.* MSC 94B05 (Linear codes (general theory)). arXiv math.IT. Level 3: graduate.
 
@@ -1733,7 +1733,7 @@
 
 ### Reed–Muller codes as polynomial evaluations make their duals Reed–Muller codes
 
-**Remember:** A monomial missing a variable sums to zero over the cube.
+**Remember:** The Reed–Muller code RM(r, m) evaluates all m-variable polynomials of degree at most r over the two-element field at the 2ᵐ points of the binary cube in fixed order.
 
 *True by definition.* MSC 94B05 (Linear codes (general theory)). arXiv cs.IT. Level 3: graduate.
 
@@ -1749,7 +1749,7 @@
 
 ### Consecutive roots bound BCH distance
 
-**Remember:** Consecutive roots rule out a word with too few nonzero symbols.
+**Remember:** The narrow-sense BCH code of designed distance d over F is the length-n words whose polynomials vanish at α, α², …, α<sup>(d−1)</sup> for α of multiplicative order n in F or a larger field.
 
 *True by definition.* MSC 94B15 (Cyclic codes), 94B65. arXiv cs.IT, math.IT. Level 3: graduate.
 
@@ -1765,7 +1765,7 @@
 
 ### Different twists give complementary duals
 
-**Remember:** Different twists force a code and its dual apart.
+**Remember:** For nonzero λ in a finite field, a linear code is λ-constacyclic if it is closed under shifting each entry right and moving the last entry to the front multiplied by λ.
 
 *True by definition.* MSC 94B15 (Cyclic codes), 94B05. arXiv math.IT. Level 3: graduate.
 
@@ -1783,7 +1783,7 @@
 
 ### Pole budgets bound code distance
 
-**Remember:** Each zero spends one unit of the pole budget.
+**Remember:** An algebraic-geometry code evaluates at n points of a smooth projective geometrically irreducible finite-field curve rational functions with bounded-order poles only at other points.
 
 *True by definition.* MSC 94B27 (Geometric methods (including applications of algebraic geometry) applied to coding theory), 94B65. arXiv math.IT. Level 3: graduate.
 
@@ -1799,7 +1799,7 @@
 
 ### Tilting bounds code spheres
 
-**Remember:** Choose the tilt that makes the target weight average.
+**Remember:** Given weights w ≥ 0 on a finite alphabet with minimum zero and some positive, the tilted distribution for y &gt; 0 picks each symbol with probability yʷ / ∑ yʷ.
 
 *Makes the theorem clean to state or prove.* MSC 94B65 (Bounds on codes). arXiv cs.IT, math.IT. Level 3: graduate.
 
@@ -1817,7 +1817,7 @@
 
 ### Sibson information as a minimum over product laws obeys data processing
 
-**Remember:** Push the trial product law through the same channel.
+**Remember:** For finite X, Y with joint law P and α &gt; 0, Sibson information of order α is the minimum order-α Rényi divergence from P to Pₓ ⊗ Q over laws Q for Y, where Pₓ is X's law.
 
 *True by definition. Confidence: medium.* MSC 94A17 (Measures of information, entropy). arXiv cs.IT, math.IT. Level 4: research.
 
@@ -1835,7 +1835,7 @@
 
 ### Spectrum distance controls Shannon capacity
 
-**Remember:** Uniformly close bounds have uniformly close minima.
+**Remember:** Spectrum distance is max \|f(G)−f(H)\| over spectrum functions f ≥ 0: 1 on a vertex, additive on disjoint union, multiplicative on strong product, nondecreasing on nonedge-preserving maps.
 
 *True by definition.* MSC 94A24 (Coding theorems (Shannon theory)). arXiv math.IT. Level 4: research.
 
@@ -1853,7 +1853,7 @@
 
 ### Asking only indistinguishability lets obfuscation escape the impossibility theorem
 
-**Remember:** Hide which program you wrote, not everything about the program.
+**Remember:** An indistinguishability obfuscator maps a circuit to a polynomial-size same-function circuit so equal-size same-function inputs yield computationally indistinguishable outputs.
 
 *Rules out counterexamples.* MSC 94A60 (Cryptography), 68Q06. arXiv cs.CR, cs.CC. Level 4: research.
 
@@ -1871,7 +1871,7 @@
 
 ### Universally composable security keeps protocols secure inside any larger system
 
-**Remember:** If no environment can tell, no surrounding system can tell either.
+**Remember:** Universally composable security means every efficient attacker has an efficient simulator attacking an ideal functionality so no interactive efficient environment can tell them apart.
 
 *Makes the theorem clean to state or prove.* MSC 94A60 (Cryptography), 68M25. arXiv cs.CR. Level 4: research.
 
@@ -1889,7 +1889,7 @@
 
 ### Gabidulin codes as linearized polynomial evaluations reach the rank Singleton bound
 
-**Remember:** A big kernel would force too many roots.
+**Remember:** For a degree-m extension K of a q-element field and 1 ≤ k ≤ n ≤ m, the Gabidulin code evaluates ∑ᵢ aᵢ x<sup>(qⁱ)</sup> for 0 ≤ i &lt; k at n points of K linearly independent over the small field.
 
 *True by definition. Confidence: medium.* MSC 94B05 (Linear codes (general theory)), 94B65. arXiv cs.IT, math.IT. Level 4: research.
 
@@ -1905,7 +1905,7 @@
 
 ### Noncatastrophic encoders admit parity checks
 
-**Remember:** A polynomial right inverse lets parity checks describe the code exactly.
+**Remember:** Over polynomials modulo a prime power, a code of words uG is noncatastrophic if an independent-row polynomial encoder G has a polynomial right inverse R giving u = (uG)R.
 
 *Rules out counterexamples.* MSC 94B10 (Convolutional codes). arXiv cs.IT, math.IT. Level 4: research.
 
@@ -1923,7 +1923,7 @@
 
 ### Lifting matrices to graph subspaces doubles their rank distance
 
-**Remember:** Two graphs meet exactly where their maps agree.
+**Remember:** The graph of an m-by-n matrix A over a field is the m-dimensional space of all pairs (x, xA) for length-m row vectors x, equal to the row space of \[I A\].
 
 *True by definition.* MSC 94B60 (Other types of codes), 94B05. arXiv cs.IT, math.IT. Level 4: research.
 
@@ -1939,7 +1939,7 @@
 
 ### Shortest paths measure phase rotations
 
-**Remember:** One edge means one allowed change.
+**Remember:** On length-n words over a finite field, an edge joins two words when one changes a single coordinate or adds the same nonzero field element to every coordinate.
 
 *True by definition.* MSC 94B60 (Other types of codes), 94B65. arXiv math.IT. Level 4: research.
 

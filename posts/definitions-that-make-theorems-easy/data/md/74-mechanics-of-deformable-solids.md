@@ -1,6 +1,6 @@
 ### Finite strain ignores rigid rotations
 
-**Remember:** Measure change in squared length and the rotation drops out.
+**Remember:** Green–Lagrange strain E = ½(FᵀF − I) uses the deformation derivative F to measure half the squared-length change.
 
 *True by definition.* MSC 74A05 (Kinematics of deformation). arXiv physics.class-ph. Level 2: later undergraduate.
 
@@ -18,7 +18,7 @@
 
 ### Reference density fixes parcel mass
 
-**Remember:** Count mass per starting volume, and it never changes.
+**Remember:** Reference density is mass per initial volume, equaling current density times the volume ratio det Dx(t, X).
 
 *True by definition.* MSC 74A05 (Kinematics of deformation). arXiv physics.class-ph, math.AP. Level 2: later undergraduate.
 
@@ -36,7 +36,7 @@
 
 ### Central bond forces cancel torque
 
-**Remember:** Opposite forces along one line cannot twist.
+**Remember:** Bond forces are central when the two end forces are equal, opposite, and along the line through the deformed ends.
 
 *Rules out counterexamples.* MSC 74A70 (Peridynamics). arXiv physics.class-ph. Level 2: later undergraduate.
 
@@ -54,7 +54,7 @@
 
 ### Airy’s function builds in equilibrium
 
-**Remember:** Put stresses in crossed second derivatives and the force balance cancels.
+**Remember:** Airy’s stress function φ defines planar stresses by σₓ = ∂²φ/∂y², σᵧ = ∂²φ/∂x², and shear σₓᵧ = −∂²φ/∂x∂y.
 
 *True by definition.* MSC 74B05 (Classical linear elasticity), 74G05. arXiv physics.class-ph. Level 2: later undergraduate.
 
@@ -70,7 +70,7 @@
 
 ### Symmetric stiffness makes work reciprocal
 
-**Remember:** Write work as a symmetric form, then swap the two displacements.
+**Remember:** Symmetric bilinear energy form a gives stored energy ½a(u, u), with equilibrium u satisfying a(u, v) = P(v) for every allowed v.
 
 *True by definition.* MSC 74B05 (Classical linear elasticity). arXiv physics.class-ph. Level 2: later undergraduate.
 
@@ -86,7 +86,7 @@
 
 ### Symmetry leaves twenty-one elastic constants
 
-**Remember:** Six strain coordinates give twenty-one entries in a symmetric stiffness matrix.
+**Remember:** Elastic stiffness is the Hessian matrix of stored energy on the six-dimensional space of symmetric strains.
 
 *True by definition.* MSC 74B05 (Classical linear elasticity). arXiv physics.class-ph. Level 2: later undergraduate.
 
@@ -104,7 +104,7 @@
 
 ### Hyperelastic cycles do zero work
 
-**Remember:** Stress is the slope of one energy, so loops return it.
+**Remember:** A nominal stress law P is hyperelastic when P(F) = ∂W/∂F for one single-valued stored energy density W at every admissible F.
 
 *True by definition.* MSC 74B20 (Nonlinear elasticity). arXiv physics.class-ph. Level 2: later undergraduate.
 
@@ -120,7 +120,7 @@
 
 ### Deviatoric stress removes pressure from yield
 
-**Remember:** Subtract the mean stress and uniform pressure disappears.
+**Remember:** Deviatoric stress subtracts one third of the trace times I, and von Mises predicts permanent deformation when the sum of its squared entries reaches a threshold.
 
 *True by definition.* MSC 74C05 (Small-strain, rate-independent theories of plasticity (including rigid-plastic and elasto-plastic materials)). arXiv physics.class-ph. Level 2: later undergraduate.
 
@@ -136,7 +136,7 @@
 
 ### Parallel damping prevents instant creep
 
-**Remember:** A bounded stress cannot jump the strain of a damper.
+**Remember:** The Kelvin–Voigt model pairs a spring and damper in parallel at shared strain, summing stresses proportional to strain and strain rate.
 
 *Rules out counterexamples.* MSC 74D05 (Linear constitutive equations for materials with memory). arXiv cond-mat.mtrl-sci. Level 2: later undergraduate.
 
@@ -152,7 +152,7 @@
 
 ### Effective length unifies buckling loads
 
-**Remember:** Effective length is half a wave of the buckling moment.
+**Remember:** Effective length of an axially compressed uniform column is half the wavelength between zeros of its extended first sinusoidal buckling moment.
 
 *Makes the theorem clean to state or prove.* MSC 74G60 (Bifurcation and buckling). arXiv physics.class-ph. Level 2: later undergraduate.
 
@@ -168,7 +168,7 @@
 
 ### Complementary energy gives displacement
 
-**Remember:** Maximize load times displacement minus stored energy.
+**Remember:** Complementary energy at load F is the maximum of Fq − U(q) over the chosen displacement interval, the Legendre transform of U.
 
 *True by definition.* MSC 74G65 (Energy minimization in equilibrium problems in solid mechanics). arXiv physics.class-ph. Level 2: later undergraduate.
 
@@ -184,7 +184,7 @@
 
 ### Independent rotation reveals beam shear
 
-**Remember:** Slope minus section rotation is the shear.
+**Remember:** Timoshenko beams allow independent section rotation with shear strain equal to centerline slope minus rotation; Euler–Bernoulli sets them equal.
 
 *Makes the theorem clean to state or prove.* MSC 74K10 (Rods (beams, columns, shafts, arches, rings, etc.)). arXiv physics.class-ph. Level 2: later undergraduate.
 
@@ -200,7 +200,7 @@
 
 ### Normal lines remove plate shear
 
-**Remember:** A normal that stays normal has no transverse shear.
+**Remember:** Kirchhoff–Love plates keep straight middle-surface normals straight and normal, zeroing the angle change of transverse shear.
 
 *True by definition.* MSC 74K20 (Plates). arXiv physics.class-ph. Level 2: later undergraduate.
 
@@ -218,7 +218,7 @@
 
 ### Simply connected solids admit compatible displacements
 
-**Remember:** If every loop contracts, locally compatible strains fit together throughout the body.
+**Remember:** Compatible planar strain is one global symmetric gradient, and Saint-Venant requires ∂²a/∂y² + ∂²b/∂x² = 2∂²c/∂x∂y for diagonal a, b and off-diagonal c.
 
 *Rules out counterexamples.* MSC 74A05 (Kinematics of deformation), 74B05. arXiv math.AP, physics.class-ph. Level 3: graduate.
 
@@ -236,7 +236,7 @@
 
 ### Pullback keeps stress symmetric
 
-**Remember:** Pull back both indices to keep stress symmetric.
+**Remember:** The second Piola–Kirchhoff stress S = (det F)F⁻¹σF⁻ᵀ pulls both indices of current stress σ back via orientation-preserving F.
 
 *True by definition.* MSC 74A10 (Stress). arXiv physics.class-ph. Level 3: graduate.
 
@@ -252,7 +252,7 @@
 
 ### Weak balance detects point loads
 
-**Remember:** A test displacement can feel a point force.
+**Remember:** Planar stress σ weakly balances point force b at x₀ when ∫ σ:∇v dA = b·v(x₀) for every smooth compactly supported test field v.
 
 *Rules out counterexamples.* MSC 74A10 (Stress). arXiv math.AP. Level 3: graduate.
 
@@ -270,7 +270,7 @@
 
 ### Stretch represents objective elastic energy
 
-**Remember:** Keep the stretch matrix and discard the superposed rotation.
+**Remember:** Elastic energy W is objective when W(RF) = W(F) for every proper rotation R, a symmetry captured by the squared stretch FᵀF.
 
 *True by definition. Confidence: medium.* MSC 74A20 (Theory of constitutive functions in solid mechanics), 74B20. arXiv physics.class-ph. Level 3: graduate.
 
@@ -286,7 +286,7 @@
 
 ### Clamping removes Korn’s free rotation
 
-**Remember:** Clamp the edge so rigid rotation cannot hide from the strain.
+**Remember:** Infinitesimal strain is the symmetric displacement gradient, and clamped displacements are mean-square limits with derivatives of boundary-vanishing smooth fields.
 
 *Rules out counterexamples.* MSC 74B05 (Classical linear elasticity), 74G45. arXiv math.AP, physics.class-ph. Level 3: graduate.
 
@@ -302,7 +302,7 @@
 
 ### Plane stress minimizes elastic energy
 
-**Remember:** Free transverse strain can only lower elastic energy.
+**Remember:** With in-plane strain fixed, plane stress makes out-of-plane force per area vanish, while plane strain sets out-of-plane strain to zero.
 
 *True by definition. Confidence: medium.* MSC 74B05 (Classical linear elasticity). arXiv physics.class-ph. Level 3: graduate.
 
@@ -318,7 +318,7 @@
 
 ### Proper rotations rule out folds
 
-**Remember:** Allow only proper rotations, and a fold always shows strain.
+**Remember:** Deformation strain is the distance from its deformation gradient, the first-derivative matrix, to the determinant-one rotations.
 
 *Rules out counterexamples.* MSC 74B20 (Nonlinear elasticity). arXiv math.AP. Level 3: graduate.
 
@@ -336,7 +336,7 @@
 
 ### Volume-only polyconvexity is scalar convexity
 
-**Remember:** If only volume matters, test convexity in volume.
+**Remember:** A volume-only energy has W(F) = h(det F), being polyconvex if convex in all minors of F and rank-one convex if convex along rank-one lines.
 
 *True by definition.* MSC 74B20 (Nonlinear elasticity). arXiv math.AP, physics.class-ph. Level 3: graduate.
 
@@ -354,7 +354,7 @@
 
 ### Convex dissipation gives monotone flow
 
-**Remember:** Supporting planes make the dissipation law monotone.
+**Remember:** Under convex dissipation D, the flow law requires the negative stored-energy gradient ξ at actual rate v to satisfy D(w) ≥ D(v) + ξ·(w − v) for all w a.e.
 
 *True by definition.* MSC 74C05 (Small-strain, rate-independent theories of plasticity (including rigid-plastic and elasto-plastic materials)). arXiv math.AP. Level 3: graduate.
 
@@ -372,7 +372,7 @@
 
 ### Tresca’s stress range stays convex
 
-**Remember:** A cap on eigenvalue spread is a stack of half-spaces.
+**Remember:** Symmetric stress S lies in the Tresca region with threshold T ≥ 0 when its eigenvalue spread is at most T, i.e., uᵀSu − vᵀSv ≤ T for unit u, v.
 
 *True by definition.* MSC 74C05 (Small-strain, rate-independent theories of plasticity (including rigid-plastic and elasto-plastic materials)). arXiv cond-mat.mtrl-sci. Level 3: graduate.
 
@@ -388,7 +388,7 @@
 
 ### Stiffer solids reduce boundary work
 
-**Remember:** Stiffer material lowers every trial, so the maximum cannot rise.
+**Remember:** On clamped-boundary trials, trial value is force work minus stored energy, while the force's work is evaluated at equilibrium.
 
 *True by definition.* MSC 74G65 (Energy minimization in equilibrium problems in solid mechanics). arXiv math.AP. Level 3: graduate.
 
@@ -404,7 +404,7 @@
 
 ### Potentials separate elastic wave modes
 
-**Remember:** One potential carries compression and the other carries shear.
+**Remember:** Helmholtz potentials of a planar displacement are two scalars whose gradient and right-angle-rotated gradient sum to the displacement.
 
 *Makes the theorem clean to state or prove.* MSC 74J10 (Bulk waves in solid mechanics). arXiv math.AP. Level 3: graduate.
 
@@ -420,7 +420,7 @@
 
 ### Incompressible flows preserve plate volume
 
-**Remember:** Move deformed points along a divergence-free flow to keep volume exactly.
+**Remember:** Incompressible deformations have det = 1 derivative a.e., and flow variations push deformed points along a smooth bounded divergence-free velocity with bounded derivatives.
 
 *True by definition.* MSC 74K20 (Plates). arXiv math.AP. Level 3: graduate.
 
@@ -438,7 +438,7 @@
 
 ### Zero membrane strain forbids double curvature
 
-**Remember:** The slope term ties stretching to curvature.
+**Remember:** For flat-plate in-plane displacement u and height w, membrane strain is the symmetric gradient of u plus the slope outer product ½∇w ⊗ ∇w.
 
 *Rules out counterexamples.* MSC 74K20 (Plates). arXiv math.AP. Level 3: graduate.
 
@@ -456,7 +456,7 @@
 
 ### Crack energy flux is path independent
 
-**Remember:** Subtract stress work from energy flux and the crack contour can move.
+**Remember:** Rice’s J-integral integrates W nₓ − (Pn)·∂u/∂x along a contour from the lower to upper face around a straight crack tip along x.
 
 *True by definition.* MSC 74R10 (Brittle fracture), 74B20. arXiv physics.class-ph. Level 3: graduate.
 
@@ -474,7 +474,7 @@
 
 ### Crack size omits waiting time
 
-**Remember:** The crack path does not record waiting time.
+**Remember:** The size-indexed path sends each attained crack size s to the crack state Σ(t) at any time t where crack size L(t) equals s.
 
 *Makes the theorem clean to state or prove.* MSC 74R10 (Brittle fracture). arXiv math.AP. Level 3: graduate.
 
@@ -492,7 +492,7 @@
 
 ### Stress intensities add under superposition
 
-**Remember:** Add the singular coefficients, not the infinite tip stresses.
+**Remember:** Stress intensity is the coefficient of each fixed opening or sliding angular mode growing like inverse square root of distance at a crack tip.
 
 *True by definition. Confidence: medium.* MSC 74R10 (Brittle fracture). arXiv physics.class-ph. Level 3: graduate.
 
@@ -508,7 +508,7 @@
 
 ### Pressure normalization permits stress bounds
 
-**Remember:** An invisible constant pressure must be fixed before it can be bounded.
+**Remember:** Pressure normalization restricts square-integrable stresses on a bounded connected Lipschitz body to a closed linear subspace excluding I.
 
 *Rules out counterexamples.* MSC 74A10 (Stress). arXiv math.AP. Level 4: research.
 
@@ -526,7 +526,7 @@
 
 ### A Dirichlet-to-Neumann boundary map reduces exterior elastic scattering to a bounded domain
 
-**Remember:** Let the boundary answer as the outgoing wave outside would.
+**Remember:** The Dirichlet-to-Neumann map sends sphere trace g to the outgoing exterior elastic wave's outward traction, which the transparent boundary condition enforces.
 
 *True by definition.* MSC 74J20 (Wave scattering in solid mechanics), 65N30. arXiv math.NA, math.AP. Level 4: research.
 
@@ -544,7 +544,7 @@
 
 ### Affine boundary data allow gluing
 
-**Remember:** The same boundary displacement lets cell trials join without a seam.
+**Remember:** For a fixed affine displacement, a cell’s energy is the infimum of its bulk energy over displacements matching that affine map near the boundary.
 
 *True by definition.* MSC 74Q05 (Homogenization in equilibrium problems of solid mechanics). arXiv math.AP. Level 4: research.
 
@@ -562,7 +562,7 @@
 
 ### Fracture compactness allows drifting pieces
 
-**Remember:** Mark where displacement escapes to infinity, then test convergence on the remainder.
+**Remember:** Divergence set U∞ is where \|uⱼ\| → ∞, and uⱼ → u in measure outside U∞ when the volume outside U∞ where \|uⱼ − u\| &gt; ε tends to 0 for every ε &gt; 0.
 
 *Makes the theorem clean to state or prove.* MSC 74R10 (Brittle fracture). arXiv math.AP. Level 4: research.
 

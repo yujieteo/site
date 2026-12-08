@@ -83,7 +83,7 @@ function scripted(text: string): (Node | string)[] {
     .replace(/\^\{([^{}]*)\}/g, "\x03$1\x04")
     .replace(/(?<=[^\s_(])_([A-Za-z0-9•∞]+)/g, "\x01$1\x02")
     .replaceAll("^∞", "\x03∞\x04")
-    .replace(/(?<=[^\s^(])\^(\((?:[^()]|\([^()]*\))*\)|[^\s,.;:/()[\]]+)/g, "\x03$1\x04");
+    .replace(/(?<=[^\s^(])\^(\((?:[^()\x01-\x04]|\([^()\x01-\x04]*\))*\)|[^\s,.;:/()[\]\x01-\x04]+)/g, "\x03$1\x04");
   return marked.split(/(\x01[^\x02]*\x02|\x03[^\x04]*\x04)/).filter((part) => part !== "").map((part) => {
     if (part.startsWith("\x01")) return make("sub", "", part.slice(1, -1));
     if (part.startsWith("\x03")) return make("sup", "", part.slice(1, -1));

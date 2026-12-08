@@ -1,6 +1,6 @@
 ### Clock trees give ultrametric distances
 
-**Remember:** Equal tip heights make the two largest triple distances tie.
+**Remember:** A clock tree is a rooted tree with edge lengths where every tip lies at the exact same distance from the root.
 
 *Rules out counterexamples.* MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology). arXiv q-bio.PE. Level 2: later undergraduate.
 
@@ -18,7 +18,7 @@
 
 ### Fitch sets count minimum changes
 
-**Remember:** Keep every cheapest state, then intersect for free or unite for one.
+**Remember:** On a rooted binary tree with fixed leaves, a vertex's Fitch set holds every state it takes in some subtree assignment with the fewest edge changes.
 
 *True by definition.* MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology). arXiv q-bio.PE, q-bio.QM. Level 2: later undergraduate.
 
@@ -36,7 +36,7 @@
 
 ### Split counts give a tree metric
 
-**Remember:** Count the edge splits that only one tree has.
+**Remember:** The Robinson–Foulds distance between two unrooted trees on the same labeled tips counts the edge-cut tip bipartitions appearing in exactly one tree.
 
 *True by definition.* MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology). arXiv q-bio.PE. Level 2: later undergraduate.
 
@@ -54,7 +54,7 @@
 
 ### Tree splits explain four-point ties
 
-**Remember:** A tip distance adds up every edge that separates the tips.
+**Remember:** The distance between two tips in an evolutionary tree sums the lengths of their path edges, the edges whose removal separates them.
 
 *True by definition.* MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology). arXiv q-bio.PE. Level 2: later undergraduate.
 
@@ -72,7 +72,7 @@
 
 ### Single-neuron updates prevent Hopfield cycles
 
-**Remember:** Move one neuron at a time, and every flip lowers energy.
+**Remember:** A finite ±1 Hopfield network has symmetric loopless weights, pair energy −∑<sub>i&lt;j</sub> w<sub>ij</sub>s<sub>is</sub><sub>j</sub>, and asynchronous one-neuron updates to input sign, fixed at zero input.
 
 *Rules out counterexamples.* MSC 92B20 (Neural networks for/in biological studies, artificial life and related topics). arXiv q-bio.NC. Level 2: later undergraduate.
 
@@ -91,7 +91,7 @@
 
 ### Crossover distances add across intervals
 
-**Remember:** Count every crossover, not just whether the markers switched.
+**Remember:** Genetic distance in morgans is the expected crossover count between two markers, while recombination fraction is the probability they come from different parental chromosomes.
 
 *True by definition.* MSC 92D10 (Genetics and epigenetics). arXiv q-bio.GN, q-bio.PE. Level 2: later undergraduate.
 
@@ -107,7 +107,7 @@
 
 ### Linkage excess decays geometrically
 
-**Remember:** Subtract independent pairing first, then recombination scales only the excess.
+**Remember:** Linkage disequilibrium D equals the joint chromosome frequency of two variants minus the product of their separate frequencies.
 
 *True by definition.* MSC 92D10 (Genetics and epigenetics). arXiv q-bio.PE. Level 2: later undergraduate.
 
@@ -123,7 +123,7 @@
 
 ### Relative fitness isolates selection
 
-**Remember:** Divide each ancestor’s descendant count by the mean descendant count.
+**Remember:** When each descendant has one ancestor and at least one exists, an ancestor's relative fitness is its descendant count divided by the mean count per ancestor.
 
 *True by definition.* MSC 92D15 (Problems related to evolution). arXiv q-bio.PE. Level 2: later undergraduate.
 
@@ -141,7 +141,7 @@
 
 ### Log populations preserve volume
 
-**Remember:** Use log sizes so each growth equation ignores its own coordinate.
+**Remember:** In a Lotka–Volterra system without self-terms, each species' per capita growth rate is a constant plus multiples of other species' sizes, and log coordinates are log sizes.
 
 *True by definition.* MSC 92D25 (Population dynamics (general)). arXiv math.DS, q-bio.PE. Level 2: later undergraduate.
 
@@ -159,7 +159,7 @@
 
 ### Reproductive value gives exact growth
 
-**Remember:** Weight each age by its future offspring, and growth becomes exact.
+**Remember:** For an age projection matrix A with dominant eigenvalue λ, reproductive values form a positive left eigenvector w with wA = λw, and the weighted total dots w with age counts.
 
 *True by definition.* MSC 92D25 (Population dynamics (general)). arXiv q-bio.PE, math.DS. Level 2: later undergraduate.
 
@@ -178,7 +178,7 @@
 
 ### Effective reproduction locates infection peaks
 
-**Remember:** Infections grow exactly while each case causes more than one.
+**Remember:** In the closed SIR model S′ = −βSI, I′ = βSI − γI with β, γ &gt; 0, the effective reproduction number is R = βS/γ, transmission rate per infected divided by recovery rate.
 
 *True by definition.* MSC 92D30 (Epidemiology). arXiv q-bio.PE. Level 2: later undergraduate.
 
@@ -196,7 +196,7 @@
 
 ### Effective diversity scales with replication
 
-**Remember:** Exponentiating entropy makes doubling equal, disjoint samples double their diversity.
+**Remember:** Order-one Hill diversity is exp(H) for Shannon entropy H = −∑ p ln p over positive species frequencies p, equaling the count of equally common species giving entropy H.
 
 *True by definition.* MSC 92D40 (Ecology). arXiv q-bio.QM. Level 2: later undergraduate.
 
@@ -214,7 +214,7 @@
 
 ### Weighted contrasts give independent comparisons
 
-**Remember:** Take the child difference and pass up the weighted mean.
+**Remember:** With branch-length variance tip-to-root, sisters x, y of variances a, b give independent contrast (x − y)/√(a + b) and parent (bx + ay)/(a + b) of variance ab/(a + b) plus its branch.
 
 *True by definition.* MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology), 92B15. arXiv q-bio.QM. Level 3: graduate.
 
@@ -232,7 +232,7 @@
 
 ### Spike edit costs vary continuously
 
-**Remember:** Minimize unpaired spikes plus movement price times total paired displacement.
+**Remember:** The Victor–Purpura distance at q ≥ 0 minimizes unpaired spikes plus q times total displacement over chronological spike pairings.
 
 *True by definition.* MSC 92C20 (Neural biology). arXiv q-bio.NC, q-bio.QM. Level 3: graduate.
 
@@ -250,7 +250,7 @@
 
 ### Harmonic normalization removes sample-size bias
 
-**Remember:** Divide the variable-site count by the harmonic sum for the sample.
+**Remember:** Watterson's estimator for n ≥ 2 gene copies divides the count of differing sites by 1 + 1/2 + ⋯ + 1/(n − 1).
 
 *True by definition.* MSC 92D10 (Genetics and epigenetics), 92B15. arXiv q-bio.PE, q-bio.GN. Level 3: graduate.
 
@@ -268,7 +268,7 @@
 
 ### Evolutionary stability rejects neutral ties
 
-**Remember:** When payoffs against residents tie, compare both strategies against the mutant.
+**Remember:** A strategy is evolutionarily stable if no alternative outscores it against itself, and it outscores any tying alternative against that alternative.
 
 *Rules out counterexamples.* MSC 92D15 (Problems related to evolution). arXiv q-bio.PE, math.DS. Level 3: graduate.
 
@@ -287,7 +287,7 @@
 
 ### Weak reversibility excludes one-way sinks
 
-**Remember:** Every reaction needs a return path, not necessarily a reverse edge.
+**Remember:** A reaction network is weakly reversible if every complex arrow lies on a directed cycle, with deficiency counting complexes minus components minus reaction-span dimension.
 
 *Rules out counterexamples.* MSC 92E20 (Classical flows, reactions, etc. in chemistry), 92C42. arXiv q-bio.MN. Level 3: graduate.
 
@@ -305,7 +305,7 @@
 
 ### Any orchard cherry reduction works
 
-**Remember:** Pick cherries until one leaf remains.
+**Remember:** A rooted binary network is orchard if cherry reductions shrink it to one leaf by deleting a sibling leaf or cutting one leaf's branching parent to another's two-parent vertex.
 
 *Makes the theorem clean to state or prove.* MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology). arXiv q-bio.PE. Level 4: research.
 
@@ -323,7 +323,7 @@
 
 ### Child labels identify tree-child networks
 
-**Remember:** A child with one parent appears in exactly one child set.
+**Remember:** A network is tree-child if every vertex with children has a single-parent child, and its cover lists each such vertex's set of child labels.
 
 *True by definition.* MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology). arXiv q-bio.PE. Level 4: research.
 
@@ -341,7 +341,7 @@
 
 ### Leaf correlations contract forest space
 
-**Remember:** Stretch every leaf edge, and all correlations shrink to zero.
+**Remember:** Wald space encodes each positive-edge forest, distinctly labeled on all vertices of degree ≤ 2, via correlation exp(−d) at path distance d and 0 when disconnected.
 
 *True by definition.* MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology). arXiv q-bio.PE, q-bio.QM. Level 4: research.
 
@@ -359,7 +359,7 @@
 
 ### Stack-free networks have unique profiles
 
-**Remember:** Without stacks, ancestral path counts pin down the network.
+**Remember:** A network is stack-free if no edge joins two multi-parent vertices, and its ancestral profile lists path counts from all ordered internal vertices to each leaf.
 
 *Rules out counterexamples.* MSC 92B10 (Taxonomy, cladistics, statistics in mathematical biology), 92D15. arXiv q-bio.PE. Level 4: research.
 
@@ -377,7 +377,7 @@
 
 ### Finite phase shifts test synchrony
 
-**Remember:** Compose the two pulse responses before testing whether the phase gap shrinks.
+**Remember:** Two identical pulse-coupled oscillators advance uniformly until one hits 1, resets to 0, and pushes the other via an increasing differentiable map F(x) fixing 0 and 1.
 
 *Makes the theorem clean to state or prove.* MSC 92B25 (Biological rhythms and synchronization), 92C20. arXiv q-bio.NC. Level 4: research.
 
@@ -395,7 +395,7 @@
 
 ### Subsamples inherit the same genealogy
 
-**Remember:** Trace one pedigree; dropping labels just deletes them.
+**Remember:** The ancestral process traces sampled labels back through one population pedigree, recording at each past generation which labels share an ancestor and its type.
 
 *True by definition.* MSC 92D10 (Genetics and epigenetics), 60J10. arXiv q-bio.PE. Level 4: research.
 

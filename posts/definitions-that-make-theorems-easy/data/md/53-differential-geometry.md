@@ -1,6 +1,6 @@
 ### Nonzero curvature fixes Frenet normals
 
-**Remember:** No turn means no principal normal.
+**Remember:** A smooth regular space curve with unit tangent T and arc length s has curvature κ = \|dT/ds\|, principal normal N = (dT/ds)/κ where κ &gt; 0, and Frenet frame T, N, and T × N.
 
 *Rules out counterexamples.* MSC 53A04 (Curves in Euclidean and related spaces). arXiv math.DG. Level 1: early undergraduate.
 
@@ -16,7 +16,7 @@
 
 ### Polygons with corners on the curve define arc length correctly
 
-**Remember:** Put the corners on the curve, then take the supremum.
+**Remember:** A continuous curve γ's length on \[a, b\] is the supremum length of inscribed polygons through γ(t₀), …, γ(tₙ) over partitions a = t₀ &lt; ⋯ &lt; tₙ = b.
 
 *Rules out counterexamples. Confidence: medium.* MSC 53A04 (Curves in Euclidean and related spaces), 51M25. arXiv math.DG, math.CA. Level 1: early undergraduate.
 
@@ -32,7 +32,7 @@
 
 ### Regular curves admit unit speed
 
-**Remember:** With positive speed, the distance clock never stops.
+**Remember:** A continuously differentiable curve is regular precisely when its velocity is never zero.
 
 *Rules out counterexamples.* MSC 53A04 (Curves in Euclidean and related spaces). arXiv math.DG. Level 1: early undergraduate.
 
@@ -48,7 +48,7 @@
 
 ### Zero curvature forces straightness
 
-**Remember:** A tangent that never changes draws a straight line.
+**Remember:** A regular curve's curvature is the length of its unit tangent's derivative with respect to arc length.
 
 *True by definition.* MSC 53A04 (Curves in Euclidean and related spaces). arXiv math.DG. Level 1: early undergraduate.
 
@@ -64,7 +64,7 @@
 
 ### Level surfaces have gradient normals
 
-**Remember:** A velocity along a level surface cannot change its level.
+**Remember:** A tangent vector to a level surface F = c at a point is the velocity there of a differentiable curve staying in F = c.
 
 *True by definition.* MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 1: early undergraduate.
 
@@ -80,7 +80,7 @@
 
 ### Regular surface patches have tangents
 
-**Remember:** Two independent surface directions span one tangent plane.
+**Remember:** A regular surface patch is a continuously differentiable map from an open plane set into space, homeomorphic onto its image, with linearly independent partial derivatives everywhere.
 
 *Rules out counterexamples.* MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 1: early undergraduate.
 
@@ -96,7 +96,7 @@
 
 ### Surface area ignores parameter changes
 
-**Remember:** A parameter change scales each tiny area by its absolute determinant.
+**Remember:** The area of a smooth surface patch r(u, v) with independent partials r<sub>u</sub>, r<sub>v</sub> is the parameter-domain integral of \|r<sub>u</sub> × r<sub>v</sub>\|.
 
 *True by definition.* MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 1: early undergraduate.
 
@@ -112,7 +112,7 @@
 
 ### Tangent planes follow affine maps
 
-**Remember:** Apply the same affine map to the surface and its tangent plane.
+**Remember:** Where a surface parametrization has independent partial derivatives, its tangent plane at a point is their span translated to that point.
 
 *True by definition.* MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 1: early undergraduate.
 
@@ -128,7 +128,7 @@
 
 ### Frenet coefficients determine a space curve up to rigid motion
 
-**Remember:** Curvature and torsion drive one moving frame.
+**Remember:** For a unit-speed space curve with nonzero acceleration, velocity T, normalized acceleration N, and B = T × N define curvature κ and torsion τ via T′ = κN and B′ = −τN.
 
 *True by definition.* MSC 53A04 (Curves in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate.
 
@@ -144,7 +144,7 @@
 
 ### Positive curvature makes zero torsion a test for planarity
 
-**Remember:** Zero torsion keeps the binormal fixed.
+**Remember:** For a unit-speed space curve of positive curvature with velocity T and normalized acceleration N, the binormal is B = T × N and the torsion is τ = −B′ · N.
 
 *Rules out counterexamples.* MSC 53A04 (Curves in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate.
 
@@ -160,7 +160,7 @@
 
 ### Signed area gives an isoperimetric inequality even for crossings
 
-**Remember:** Signed area needs no inside, so crossings do no harm.
+**Remember:** The signed area A of a closed plane curve is half the integral of x dy − y dx once around it, counting each region by the curve's winding number.
 
 *Makes the theorem clean to state or prove.* MSC 53A04 (Curves in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate.
 
@@ -176,7 +176,7 @@
 
 ### Signed curvature determines a plane curve through inflections
 
-**Remember:** Signed curvature tells the tangent which way to turn.
+**Remember:** For a unit-speed plane curve, signed curvature is θ′, the turning rate of a continuous tangent angle θ with left turns positive.
 
 *True by definition.* MSC 53A04 (Curves in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate.
 
@@ -192,7 +192,7 @@
 
 ### Stationary curvature lets circles satisfy the four vertex theorem
 
-**Remember:** A vertex is where curvature stops changing; circles are all vertices.
+**Remember:** A vertex of a smooth regular plane curve is a point where the arc-length derivative of signed curvature is zero.
 
 *Makes the theorem clean to state or prove.* MSC 53A04 (Curves in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate.
 
@@ -212,7 +212,7 @@
 
 ### The center formula makes osculating circles nest
 
-**Remember:** The centers move less than the radii change.
+**Remember:** The osculating circle of a smooth unit-speed plane curve with κ &gt; 0 and left unit normal N has radius r = 1/κ and center γ + rN.
 
 *True by definition.* MSC 53A04 (Curves in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate.
 
@@ -230,7 +230,7 @@
 
 ### Turning angles as curvature make Fenchel's theorem hold for polygons
 
-**Remember:** A polygon's curvature is how far it turns at each corner.
+**Remember:** A polygon's vertex curvature is the turning angle between incoming and outgoing edge directions, and total curvature is their sum.
 
 *Makes the theorem clean to state or prove.* MSC 53A04 (Curves in Euclidean and related spaces). arXiv math.DG, math.MG. Level 2: later undergraduate.
 
@@ -249,7 +249,7 @@
 
 ### A continuous normal makes the Gauss map global
 
-**Remember:** A consistent choice of side gives one map to the sphere.
+**Remember:** An orientation of a surface is a continuous unit normal at each point, and the Gauss map sends each point to it on the unit sphere.
 
 *Rules out counterexamples.* MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate.
 
@@ -265,7 +265,7 @@
 
 ### An infimum defines surface distance even without a shortest path
 
-**Remember:** Distances can approach a lower bound without reaching it.
+**Remember:** On a connected smooth surface, intrinsic distance is the infimum of lengths of piecewise smooth paths between two points.
 
 *Makes the theorem clean to state or prove.* MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate.
 
@@ -281,7 +281,7 @@
 
 ### Curvature as a Jacobian tells when the Gauss map inverts
 
-**Remember:** Nonzero curvature makes the normal a local coordinate.
+**Remember:** For an oriented surface, Gaussian curvature is the determinant of the unit-normal Gauss map's derivative between parallel tangent planes.
 
 *True by definition.* MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate.
 
@@ -297,7 +297,7 @@
 
 ### Defining the normal as a distance gradient makes its derivative symmetric
 
-**Remember:** A normal defined as a gradient has a symmetric derivative.
+**Remember:** Near a smooth surface, the extended unit normal is the gradient of signed distance, positive on one side and negative on the other.
 
 *True by definition.* MSC 53A05 (Surfaces in Euclidean and related spaces), 26B05. arXiv math.DG. Level 2: later undergraduate.
 
@@ -315,7 +315,7 @@
 
 ### Frame rotation measures parallel transport around a disk
 
-**Remember:** The turn around the rim adds up the curvature inside.
+**Remember:** For a smooth positively ordered orthonormal tangent frame e, f, the connection form ω(v) = f · Dᵥe measures how fast e turns toward f.
 
 *True by definition. Confidence: medium.* MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate.
 
@@ -331,7 +331,7 @@
 
 ### Gaussian curvature as the Gauss map Jacobian makes total curvature a degree
 
-**Remember:** Integrate the normal map's area scaling to count its degree.
+**Remember:** For an oriented surface in ℝ³, Gaussian curvature is the Jacobian of the unit normal map to the sphere, its signed area-scaling factor.
 
 *True by definition. Confidence: medium.* MSC 53A05 (Surfaces in Euclidean and related spaces), 55M25. arXiv math.DG. Level 2: later undergraduate.
 
@@ -347,7 +347,7 @@
 
 ### Geodesic energy makes Clairaut’s relation a conservation law
 
-**Remember:** When energy ignores the rotation angle, its momentum stays fixed.
+**Remember:** Path energy is half the integral of speed squared, and a geodesic is a critical point of energy among paths with fixed endpoints.
 
 *True by definition.* MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate.
 
@@ -363,7 +363,7 @@
 
 ### Inversion makes stereographic projection preserve angles
 
-**Remember:** Inversion stretches every direction equally, so angles survive.
+**Remember:** Stereographic projection from a unit sphere's pole N restricts the radius-√2 inversion P ↦ N + 2(P − N)/\|P − N\|² to the sphere minus N.
 
 *True by definition.* MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate.
 
@@ -379,7 +379,7 @@
 
 ### Normal acceleration picks out the great circles on a sphere
 
-**Remember:** On a sphere, geodesics accelerate straight toward the centre.
+**Remember:** A geodesic on a smooth surface is a parametrized curve whose acceleration is perpendicular to the tangent plane, radial on a sphere.
 
 *True by definition.* MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate.
 
@@ -395,7 +395,7 @@
 
 ### Normal projection gives Meusnier’s theorem for surface curves
 
-**Remember:** Normal curvature reads only how the normal turns along the tangent.
+**Remember:** For a unit-speed curve γ on a surface with unit normal n, the normal curvature is γ″·n, the acceleration component along n.
 
 *True by definition.* MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate.
 
@@ -411,7 +411,7 @@
 
 ### One scalar in the shape operator forces a plane or sphere
 
-**Remember:** At an umbilic point the normal turns equally in every direction.
+**Remember:** A point is umbilic when the shape operator, the negative derivative of the unit normal, acts as multiplication by a single scalar λ.
 
 *True by definition.* MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate.
 
@@ -427,7 +427,7 @@
 
 ### Projecting acceleration makes the two curvatures add in squares
 
-**Remember:** Acceleration splits into surface part and normal part at right angles.
+**Remember:** For a unit-speed surface curve, geodesic curvature is acceleration's tangential length and normal curvature, up to sign, its normal length.
 
 *True by definition.* MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate.
 
@@ -443,7 +443,7 @@
 
 ### Tangential projection makes parallel transport preserve dot products
 
-**Remember:** Parallel fields change only along the normal, invisible to tangent dot products.
+**Remember:** A tangent vector field along a surface curve is parallel when its space derivative has zero tangential part, pointing along the normal.
 
 *True by definition.* MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate.
 
@@ -459,7 +459,7 @@
 
 ### The first fundamental form measures all curve lengths and angles
 
-**Remember:** Keep the tangent dot product and keep lengths and angles.
+**Remember:** A smooth map between surfaces is a local isometry when its derivative preserves the first fundamental form, the tangent dot product.
 
 *True by definition.* MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate.
 
@@ -475,7 +475,7 @@
 
 ### The geodesic equation lets initial velocity determine the path
 
-**Remember:** Normal acceleration is a second-order equation; start point and velocity decide.
+**Remember:** A geodesic on a smooth surface in space is a parametrized curve whose acceleration is perpendicular to the tangent plane.
 
 *True by definition.* MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate.
 
@@ -491,7 +491,7 @@
 
 ### The induced metric gives the area of a surface patch
 
-**Remember:** EG minus F squared is the squared area of the tangent parallelogram.
+**Remember:** The induced metric measures surface tangents by ambient dot product, with chart coefficients E, G as squared lengths and F as dot product.
 
 *Makes the theorem clean to state or prove.* MSC 53A05 (Surfaces in Euclidean and related spaces), 58C35. arXiv math.DG. Level 2: later undergraduate.
 
@@ -507,7 +507,7 @@
 
 ### The normal derivative tests whether a ruled surface develops flat
 
-**Remember:** Rulings have zero normal curvature, so any twist makes curvature negative.
+**Remember:** A ruled surface, swept by lines, is developable when Gaussian curvature, the determinant of the negative unit-normal derivative, is zero.
 
 *True by definition.* MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate.
 
@@ -523,7 +523,7 @@
 
 ### The shape operator gives Euler’s formula for normal curvature
 
-**Remember:** In principal directions the shape operator is diagonal, so no cross term.
+**Remember:** The symmetric negative normal derivative S gives normal curvature v·Sv, with eigenvectors as principal directions and eigenvalues as principal curvatures.
 
 *True by definition.* MSC 53A05 (Surfaces in Euclidean and related spaces). arXiv math.DG. Level 2: later undergraduate.
 
@@ -539,7 +539,7 @@
 
 ### Harmonic coordinates rule out closed minimal surfaces in space
 
-**Remember:** A harmonic coordinate cannot peak inside unless it is constant.
+**Remember:** A surface in ℝ³ is minimal when its three position coordinates are harmonic, solving the surface Laplace equation.
 
 *True by definition.* MSC 53A10 (Minimal surfaces in differential geometry, surfaces with prescribed mean curvature), 53A05. arXiv math.DG. Level 2: later undergraduate.
 
@@ -555,7 +555,7 @@
 
 ### Zero mean curvature forces nonpositive Gaussian curvature
 
-**Remember:** Opposite principal curvatures cannot have a positive product.
+**Remember:** A minimal surface has zero mean curvature everywhere, where mean curvature averages the two principal, or extreme normal, curvatures.
 
 *True by definition.* MSC 53A10 (Minimal surfaces in differential geometry, surfaces with prescribed mean curvature), 53A05. arXiv math.DG. Level 2: later undergraduate.
 
@@ -571,7 +571,7 @@
 
 ### The angular defect at the vertices is the curvature of a polyhedron
 
-**Remember:** A vertex's defect is the wedge cut out to make a cone.
+**Remember:** At a closed polyhedral vertex, the angular defect is 2π minus the sum of face angles, carrying all the concentrated Gaussian curvature.
 
 *Makes the theorem clean to state or prove.* MSC 53A70 (Discrete differential geometry), 51M20. arXiv math.DG, math.MG. Level 2: later undergraduate.
 
@@ -587,7 +587,7 @@
 
 ### Asking for zero torsion and a preserved metric gives exactly one connection
 
-**Remember:** Keep lengths, twist nothing, and the connection is forced.
+**Remember:** A connection is metric-compatible when X(g(Y,Z)) = g(∇ₓY,Z) + g(Y,∇ₓZ) and torsion-free when ∇ₓY − ∇ᵧX equals the Lie bracket \[X,Y\].
 
 *Makes the theorem clean to state or prove.* MSC 53B05 (Linear and affine connections), 53B20. arXiv math.DG. Level 2: later undergraduate.
 
@@ -605,7 +605,7 @@
 
 ### Counting corner turns as curvature extends Gauss–Bonnet to polygons
 
-**Remember:** A corner is just a curve that turns all at once.
+**Remember:** With the surface on a piecewise smooth boundary's left, total geodesic curvature sums the smooth arc integral and signed exterior corner angles.
 
 *Makes the theorem clean to state or prove.* MSC 53B20 (Local Riemannian geometry), 53C21. arXiv math.DG. Level 2: later undergraduate.
 
@@ -621,7 +621,7 @@
 
 ### Defining Gaussian curvature intrinsically makes it invariant under local isometries
 
-**Remember:** Curvature built from the metric alone travels with every isometry.
+**Remember:** Gaussian curvature is the sectional curvature of the Levi-Civita connection, the tangent-field differentiation rule determined by the metric alone.
 
 *True by definition.* MSC 53B20 (Local Riemannian geometry), 53A05. arXiv math.DG. Level 2: later undergraduate.
 
@@ -637,7 +637,7 @@
 
 ### Hopf and Rinow showed the competing meanings of complete surface agree
 
-**Remember:** Complete in distance, in compactness, or in geodesics, it is one notion.
+**Remember:** A connected Riemannian manifold is metrically complete when distance Cauchy sequences converge and geodesically complete when geodesics extend to all parameters.
 
 *Makes the theorem clean to state or prove.* MSC 53C22 (Geodesics in global differential geometry), 53C21. arXiv math.DG. Level 2: later undergraduate.
 
@@ -656,7 +656,7 @@
 
 ### Minimizing energy instead of length picks out constant-speed geodesics
 
-**Remember:** Length forgives any pace; energy insists on a steady one.
+**Remember:** For a piecewise smooth path γ on \[a,b\], length is L = ∫\|γ′\| dt while energy is E = ½∫\|γ′\|² dt, penalizing uneven speed.
 
 *Makes the theorem clean to state or prove.* MSC 53C22 (Geodesics in global differential geometry), 58E10. arXiv math.DG. Level 2: later undergraduate.
 
@@ -672,7 +672,7 @@
 
 ### Cauchy slices exclude loops
 
-**Remember:** A clock that repeats a loop cannot visit a slice just once.
+**Remember:** A Cauchy surface in spacetime is an embedded hypersurface crossed at exactly one parameter value by every inextendible, slower-than-light timelike curve.
 
 *Rules out counterexamples.* MSC 53C50 (Global differential geometry of Lorentz manifolds, manifolds with indefinite metrics). arXiv gr-qc. Level 2: later undergraduate.
 
@@ -690,7 +690,7 @@
 
 ### Minimal surfaces as real parts of null curves give isometric associate families
 
-**Remember:** Rotate the complex phase; the derivative stays null and the same size.
+**Remember:** A conformal minimal surface in ℝ³ is the real part of a null curve, a holomorphic map to ℂ³ with F′ ≠ 0 whose components' squares sum to zero.
 
 *True by definition. Confidence: medium.* MSC 53A10 (Minimal surfaces in differential geometry, surfaces with prescribed mean curvature), 58E12. arXiv math.DG. Level 3: graduate.
 
@@ -706,7 +706,7 @@
 
 ### Defining divergence by the Lie derivative of volume gives div\[X,Y\] directly
 
-**Remember:** Divergence is how fast a flow scales volume.
+**Remember:** On a manifold with volume form μ, the divergence div X of a vector field X satisfies ℒ(X)μ = (div X)μ, the rate X's flow scales μ.
 
 *True by definition. Confidence: medium.* MSC 53A45 (Differential geometric aspects in vector and tensor analysis), 58A10. arXiv math.DG. Level 3: graduate.
 
@@ -722,7 +722,7 @@
 
 ### Defining torsion as Dθ makes the first Bianchi identity one differentiation
 
-**Remember:** Torsion is D of the identity; differentiate again to get curvature.
+**Remember:** The solder form θ is the tangent bundle identity as a tangent-valued one-form, and torsion Θ = Dθ is its exterior covariant derivative.
 
 *True by definition. Confidence: medium.* MSC 53B05 (Linear and affine connections), 53C05. arXiv math.DG. Level 3: graduate.
 
@@ -738,7 +738,7 @@
 
 ### Square roots turn Fisher–Rao distance into a spherical angle calculation
 
-**Remember:** Take square roots, then measure the angle on the sphere.
+**Remember:** On positive probability vectors, the Fisher metric assigns a small change dp the squared length Σ dpᵢ²/pᵢ.
 
 *True by definition.* MSC 53B12 (Differential geometric aspects of statistical manifolds and information geometry), 62B11. arXiv math.ST, math.DG. Level 3: graduate.
 
@@ -754,7 +754,7 @@
 
 ### Characterizing the Levi-Civita connection by two conditions makes isometries preserve it
 
-**Remember:** Move the metric and the unique compatible torsion-free connection follows.
+**Remember:** The Levi-Civita connection is the unique metric-preserving, torsion-free connection on a Riemannian tangent bundle.
 
 *True by definition. Confidence: medium.* MSC 53B20 (Local Riemannian geometry). arXiv math.DG. Level 3: graduate.
 
@@ -770,7 +770,7 @@
 
 ### Defining totally geodesic by geodesics makes isometry fixed sets totally geodesic
 
-**Remember:** Fix a point and direction, and the isometry fixes the geodesic.
+**Remember:** A submanifold is totally geodesic when each of its own geodesics is also a geodesic of the ambient manifold.
 
 *True by definition.* MSC 53B25 (Local submanifolds), 53C22. arXiv math.DG. Level 3: graduate.
 
@@ -786,7 +786,7 @@
 
 ### Chern–Simons transgressions add modulo exact forms
 
-**Remember:** Modulo exact forms only the endpoints matter, so paths concatenate.
+**Remember:** A Chern–Simons transgression integrates the Chern character form of a smooth path's zero-interval cylinder connection over the interval modulo exact forms.
 
 *True by definition.* MSC 53C05 (Connections (general theory)), 57R20. arXiv math.DG, math.AT. Level 3: graduate.
 
@@ -804,7 +804,7 @@
 
 ### Connections as horizontal subbundles make zero curvature mean integrability
 
-**Remember:** Flat means the horizontal planes fit together into sheets.
+**Remember:** An Ehresmann connection is a smooth subbundle complementary to the vertical tangent bundle, with curvature taking horizontal fields to the vertical part of their Lie bracket.
 
 *True by definition.* MSC 53C05 (Connections (general theory)), 58A30. arXiv math.DG. Level 3: graduate.
 
@@ -822,7 +822,7 @@
 
 ### Curvature as the squared covariant derivative satisfies Bianchi’s identity
 
-**Remember:** Curvature is D twice, and D commutes with D squared.
+**Remember:** For an exterior covariant derivative D on bundle-valued forms, curvature is F = D², acting as multiplication by a linear-map-valued two-form.
 
 *True by definition.* MSC 53C05 (Connections (general theory)), 81T13. arXiv math.DG, hep-th. Level 3: graduate.
 
@@ -840,7 +840,7 @@
 
 ### If the field is a connection, magnetic charge is an integer
 
-**Remember:** Flux through a sphere counts how a circle bundle twists.
+**Remember:** Away from magnetic charges, modeling the field as a principal U(1)-connection of electric charge 1 and real curvature F, the magnetic charge inside oriented S is ∫ₛ F/(2π).
 
 *True by definition.* MSC 53C05 (Connections (general theory)), 81T13, 55R40. arXiv math-ph, math.DG. Level 3: graduate.
 
@@ -859,7 +859,7 @@
 
 ### A curvature split bounds energy
 
-**Remember:** The unwanted part of curvature is exactly the excess energy.
+**Remember:** On a closed oriented Riemannian four-manifold, the ±1 Hodge-star eigenspaces split SU(n) curvature F into F₊ and F₋, and a connection is anti-self-dual when F₊ = 0.
 
 *True by definition.* MSC 53C07 (Special connections and metrics on vector bundles (Hermite-Einstein, Yang-Mills)). arXiv math.DG, math-ph. Level 3: graduate.
 
@@ -879,7 +879,7 @@
 
 ### A frame removes gauge stabilizers
 
-**Remember:** Fix one point and parallel transport fixes all the rest.
+**Remember:** For a chosen fibre point p of a principal bundle, the based gauge group consists of the equivariant bundle automorphisms covering the identity that fix p.
 
 *Rules out counterexamples.* MSC 53C07 (Special connections and metrics on vector bundles (Hermite-Einstein, Yang-Mills)). arXiv math.DG, math-ph. Level 3: graduate.
 
@@ -895,7 +895,7 @@
 
 ### Anti-self-dual connections satisfy Yang–Mills
 
-**Remember:** Flip the curvature and let the Bianchi identity do the rest.
+**Remember:** On an oriented Riemannian four-manifold with compact structure group, a connection is anti-self-dual when ⋆F = −F and Yang–Mills when dₐ⋆F = 0.
 
 *True by definition.* MSC 53C07 (Special connections and metrics on vector bundles (Hermite-Einstein, Yang-Mills)). arXiv math.DG, math-ph. Level 3: graduate.
 
@@ -913,7 +913,7 @@
 
 ### Coulomb gauge restores Hessian ellipticity
 
-**Remember:** Coulomb gauge fills the symbol direction that gauge symmetry leaves empty.
+**Remember:** At a smooth Yang–Mills connection A with linearized Hessian H, Coulomb gauge means dₐ\*a = 0, and the gauge-fixed Hessian on all variations is H + dₐdₐ\*.
 
 *Rules out counterexamples. Confidence: medium.* MSC 53C07 (Special connections and metrics on vector bundles (Hermite-Einstein, Yang-Mills)). arXiv math.DG, math-ph. Level 3: graduate.
 
@@ -931,7 +931,7 @@
 
 ### Cylinder instantons follow Chern–Simons flow
 
-**Remember:** Remove the time component and duality becomes flow.
+**Remember:** On an interval times a closed oriented Riemannian 3-manifold, a temporal-gauge connection has no interval component, and the Chern–Simons functional has normalized L² gradient ⋆Fₐ.
 
 *Makes the theorem clean to state or prove.* MSC 53C07 (Special connections and metrics on vector bundles (Hermite-Einstein, Yang-Mills)). arXiv math.DG, math-ph. Level 3: graduate.
 
@@ -949,7 +949,7 @@
 
 ### Cylinder integration gives Chern–Simons transgression
 
-**Remember:** Integrate a closed form along the path; its derivative sees only endpoints.
+**Remember:** For a homogeneous invariant polynomial P, the relative Chern–Simons form integrates P(F) of the straight path's zero-interval cylinder connection, interval direction first.
 
 *True by definition.* MSC 53C07 (Special connections and metrics on vector bundles (Hermite-Einstein, Yang-Mills)). arXiv math.DG, math-ph. Level 3: graduate.
 
@@ -967,7 +967,7 @@
 
 ### Local systems compute flat cohomology
 
-**Remember:** Parallel sections are the coefficients of flat de Rham theory.
+**Remember:** For a flat vector bundle E, the flat de Rham complex is E-valued forms with its square-zero covariant derivative, and the parallel local system is the sheaf of parallel sections.
 
 *Makes the theorem clean to state or prove.* MSC 53C07 (Special connections and metrics on vector bundles (Hermite-Einstein, Yang-Mills)). arXiv math.DG, math-ph. Level 3: graduate.
 
@@ -983,7 +983,7 @@
 
 ### Nonzero vortices require strict area bounds
 
-**Remember:** A nonzero section uses some of the available area.
+**Remember:** Over a compact connected Riemann surface with area form ω, a vortex on a holomorphic line bundle is a holomorphic section φ and Hermitian metric with iF = (τ − \|φ\|²)ω/2 for real τ.
 
 *Rules out counterexamples.* MSC 53C07 (Special connections and metrics on vector bundles (Hermite-Einstein, Yang-Mills)). arXiv math.DG, math-ph. Level 3: graduate.
 
@@ -1001,7 +1001,7 @@
 
 ### Polystability is exactly the condition for a Hermite–Einstein metric
 
-**Remember:** Sums of stable bundles of equal slope carry Hermite–Einstein metrics.
+**Remember:** With Kähler slope = degree/rank, a bundle is stable if positive-smaller-rank coherent subsheaves have strictly lower slope, and polystable as a direct sum of equal-slope stable ones.
 
 *Makes the theorem clean to state or prove.* MSC 53C07 (Special connections and metrics on vector bundles (Hermite-Einstein, Yang-Mills)), 32L05. arXiv math.DG, math.AG. Level 3: graduate.
 
@@ -1020,7 +1020,7 @@
 
 ### Putting instantons on S⁴ instead of ℝ⁴ makes the instanton number statable
 
-**Remember:** Add the point at infinity, and the bundle has room to twist.
+**Remember:** An SU(2)-instanton on the one-point compactification S⁴ of ℝ⁴ is a connection on a principal SU(2)-bundle over S⁴ whose curvature equals its Hodge dual.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53C07 (Special connections and metrics on vector bundles (Hermite-Einstein, Yang-Mills)), 55R40, 81T13. arXiv math.DG, math-ph. Level 3: graduate.
 
@@ -1038,7 +1038,7 @@
 
 ### Surface Hermite–Einstein connections are projectively flat
 
-**Remember:** Scalar curvature disappears once frames forget their common phase.
+**Remember:** On a Riemann surface with area form ω, a unitary connection is Hermite–Einstein when F = iλω Id for real λ, and projectively flat when frames modulo a common phase have zero curvature.
 
 *True by definition.* MSC 53C07 (Special connections and metrics on vector bundles (Hermite-Einstein, Yang-Mills)). arXiv math.DG, math-ph. Level 3: graduate.
 
@@ -1056,7 +1056,7 @@
 
 ### Translation symmetry gives Bogomolny monopoles
 
-**Remember:** The lost direction’s connection component becomes the Higgs field.
+**Remember:** On ℝ × Y for an oriented Riemannian 3-manifold Y, a translation-invariant connection is A + φ dt, where A is a connection on Y and the Higgs field φ is an adjoint-bundle section.
 
 *True by definition.* MSC 53C07 (Special connections and metrics on vector bundles (Hermite-Einstein, Yang-Mills)). arXiv math.DG, math-ph. Level 3: graduate.
 
@@ -1074,7 +1074,7 @@
 
 ### Universal covers classify flat bundles
 
-**Remember:** Trivialize upstairs and record what deck transformations do.
+**Remember:** For ρ: π₁(M) → G on connected M, the flat bundle of ρ quotients M̃ × G, for universal cover M̃, by deck action γ·(x, g) = (γx, ρ(γ)g) with the flat product connection.
 
 *Makes the theorem clean to state or prove.* MSC 53C07 (Special connections and metrics on vector bundles (Hermite-Einstein, Yang-Mills)). arXiv math.DG, math-ph. Level 3: graduate.
 
@@ -1090,7 +1090,7 @@
 
 ### Character curvatures have integral periods
 
-**Remember:** A cycle has no boundary, so its curvature integral is an integer.
+**Remember:** A degree-k differential character is an additive map h from smooth integral (k−1)-cycles to ℝ/ℤ whose curvature k-form ω satisfies ∫<sub>C</sub> ω ≡ h(∂C) mod ℤ on smooth integral k-chains C.
 
 *True by definition.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG, math.AT. Level 3: graduate.
 
@@ -1108,7 +1108,7 @@
 
 ### Characters give boundary holonomy
 
-**Remember:** On boundaries, holonomy is the curvature integral modulo integers.
+**Remember:** A degree-n differential character maps smooth (n−1)-cycles additively to ℝ/ℤ, equaling on any boundary the integral of a fixed curvature n-form over the bounding chain modulo integers.
 
 *True by definition.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 3: graduate.
 
@@ -1128,7 +1128,7 @@
 
 ### Deligne addition tensors bundles
 
-**Remember:** Multiply transition functions and add connection forms.
+**Remember:** A degree-two smooth Deligne cocycle has circle functions gᵢⱼ and imaginary one-forms Aᵢ with gᵢⱼgⱼₖ = gᵢₖ and Aⱼ − Aᵢ = gᵢⱼ⁻¹dgᵢⱼ, and Deligne addition multiplies gᵢⱼ and adds Aᵢ.
 
 *True by definition. Confidence: medium.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 3: graduate.
 
@@ -1146,7 +1146,7 @@
 
 ### Deligne classes classify line bundles with connection
 
-**Remember:** Transition functions and connection forms fit in one cocycle.
+**Remember:** A degree-two smooth Deligne cocycle pairs circle overlap changes composing on triple overlaps with real patch forms differing by their normalized logarithmic derivatives.
 
 *True by definition.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 3: graduate.
 
@@ -1164,7 +1164,7 @@
 
 ### Deligne cocycles encode gerbe connections
 
-**Remember:** One cocycle stores the functions, potentials, and curvings.
+**Remember:** A gerbe's degree-two Deligne cocycle on a good cover gives triple-overlap circle functions g, overlap one-forms A, and patch two-forms B with δg = 1, δA = g⁻¹dg/(2πi), δB = dA.
 
 *Makes the theorem clean to state or prove.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 3: graduate.
 
@@ -1183,7 +1183,7 @@
 
 ### Deligne products preserve integral products
 
-**Remember:** The integer part of a Deligne product is the integer cup product.
+**Remember:** Integral projection keeps a Deligne cocycle's integer Čech part, where the Deligne cup product of degree-p and -q parts u, v is the Čech cup product u(i₀,…,iₚ)v(iₚ,…,iₚ₊q).
 
 *True by definition.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 3: graduate.
 
@@ -1202,7 +1202,7 @@
 
 ### Deligne products wedge curvatures
 
-**Remember:** Differentiate the top form α∧dβ to wedge the two curvatures.
+**Remember:** In positive degrees, the Deligne cup product has top local form α∧dβ from the factors' top forms α and β, while a class's curvature is the derivative of its top form.
 
 *True by definition.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 3: graduate.
 
@@ -1222,7 +1222,7 @@
 
 ### Deligne projection recovers Chern classes
 
-**Remember:** Drop the forms and keep the integer cocycle.
+**Remember:** The degree-two smooth Deligne complex is ℤ → C∞(−,ℝ) → Ω¹, and its integral projection keeps only the integer Čech 2-cocycle on triple overlaps while zeroing the other terms.
 
 *True by definition. Confidence: medium.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 3: graduate.
 
@@ -1240,7 +1240,7 @@
 
 ### Flat complexes compute flat classes
 
-**Remember:** Close the top forms and only constant circle values survive.
+**Remember:** For n ≥ 2, the flat Deligne complex starts with smooth ℝ/ℤ-functions followed by Ω¹ → … → Ωⁿ⁻¹ with top forms closed, mapped by normalized logarithmic then exterior derivatives.
 
 *True by definition.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 3: graduate.
 
@@ -1258,7 +1258,7 @@
 
 ### Flat connections lift torsion
 
-**Remember:** Constant transition phases leave only a torsion Chern class.
+**Remember:** A unitary connection is flat when its curvature is zero, or equivalently when parallel local frames exist with locally constant circle-valued transitions on overlaps.
 
 *True by definition.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 3: graduate.
 
@@ -1276,7 +1276,7 @@
 
 ### Flat holonomy factors through homology
 
-**Remember:** Without curvature, adding a boundary changes no phase.
+**Remember:** A degree-three differential character maps smooth integral 2-cycles multiplicatively to unit complex numbers, equaling exp(2πi ∫<sub>V</sub> ω) on ∂V for curvature ω, and a flat gerbe has ω = 0.
 
 *Rules out counterexamples.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 3: graduate.
 
@@ -1294,7 +1294,7 @@
 
 ### Global forms cup with curvature
 
-**Remember:** A global form cups by wedging with curvature.
+**Remember:** Every global (p−1)-form A defines the degree-p Deligne class a(A) represented by A alone.
 
 *True by definition. Confidence: medium.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 3: graduate.
 
@@ -1314,7 +1314,7 @@
 
 ### Global forms describe trivial topology
 
-**Remember:** Zero topology leaves one global form modulo integral periods.
+**Remember:** For n ≥ 2, the smooth Deligne complex ℤ → C∞(−,ℝ) → Ω¹ → … → Ωⁿ⁻¹ uses inclusion and exterior derivatives, and its integral projection keeps only ℤ for the underlying integral class.
 
 *True by definition.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 3: graduate.
 
@@ -1332,7 +1332,7 @@
 
 ### Last Deligne forms give curvature
 
-**Remember:** Take the exterior derivative where the Deligne complex stops.
+**Remember:** For n ≥ 2, the curvature of a degree-n smooth Deligne cocycle on a good cover is the form equal to dBᵢ on each patch i, where Bᵢ is the cocycle's highest patch form.
 
 *True by definition.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 3: graduate.
 
@@ -1352,7 +1352,7 @@
 
 ### Lifting gerbes detect obstructions
 
-**Remember:** Multiply lifted transition functions to read the obstruction.
+**Remember:** For a circle central extension Ĝ → G and a principal G-bundle P, the lifting gerbe assigns to fiber points p₁ and p₁g the circle of lifts of g in Ĝ, multiplied in Ĝ.
 
 *True by definition.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 3: graduate.
 
@@ -1370,7 +1370,7 @@
 
 ### Matching real classes admit lifts
 
-**Remember:** A witness h exists exactly when both real classes agree.
+**Remember:** A degree-n differential cocycle consists of an integral n-cocycle c, a closed real n-form ω, and a real (n−1)-cochain h with h(∂S) = ∫ₛ ω − c(S) on every smooth singular n-chain S.
 
 *True by definition.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 3: graduate.
 
@@ -1388,7 +1388,7 @@
 
 ### Sphere tests miss torus periods
 
-**Remember:** Curvature needs integer periods on every closed surface, not just spheres.
+**Remember:** A degree-two differential character maps smooth integral 1-cycles additively to ℝ/ℤ, with a curvature 2-form matching boundary values mod ℤ on smooth 2-chains.
 
 *Rules out counterexamples.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG, math.AT. Level 3: graduate.
 
@@ -1406,7 +1406,7 @@
 
 ### Surface holonomy obeys Stokes
 
-**Remember:** Trivialize on the three-manifold and use ordinary Stokes.
+**Remember:** A circle gerbe with connection gives each closed oriented surface the phase exp(2πi ∫ b) via a local real 2-form b, with closed curvature 3-form db.
 
 *True by definition.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 3: graduate.
 
@@ -1425,7 +1425,7 @@
 
 ### The Bockstein recovers flat characteristic classes
 
-**Remember:** With no curvature term, the integral class comes from the coboundary alone.
+**Remember:** A differential character's characteristic class is the integral cohomology class of its integrated curvature minus δh, where a real cochain h lifts its ℝ/ℤ cycle values.
 
 *True by definition. Confidence: medium.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.AT, math.DG. Level 3: graduate.
 
@@ -1443,7 +1443,7 @@
 
 ### Truncation preserves exact curvature
 
-**Remember:** Cut away the lower forms so exact curvature still counts.
+**Remember:** The degree-n truncation of the de Rham complex zeroes out forms below degree n and keeps degrees n and higher with their usual differential.
 
 *Rules out counterexamples.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters), 55N20. arXiv math.DG, math.AT. Level 3: graduate.
 
@@ -1462,7 +1462,7 @@
 
 ### Two-forms describe topologically trivial gerbes
 
-**Remember:** Two curvings agree when a line bundle's curvature is their difference.
+**Remember:** A topologically trivial circle gerbe with curving is a global 2-form B, where equivalences B₁ to B₂ are line bundles with connection of curvature 2πi(B₂ − B₁).
 
 *Makes the theorem clean to state or prove.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 3: graduate.
 
@@ -1484,7 +1484,7 @@
 
 ### Harmonic coordinates make Ricci curvature elliptic, so Einstein metrics are analytic
 
-**Remember:** Choose coordinates that are harmonic, and Ricci becomes a Laplacian.
+**Remember:** Harmonic coordinates are local coordinates whose coordinate functions each solve the metric's Laplace equation.
 
 *Makes the theorem clean to state or prove.* MSC 53C21 (Methods of global Riemannian geometry, including PDE methods; curvature restrictions), 58J05, 53C25. arXiv math.DG. Level 3: graduate.
 
@@ -1502,7 +1502,7 @@
 
 ### Staying below the sphere's Yamabe constant prevents bubbling of minimizing sequences
 
-**Remember:** A bubble costs exactly the sphere's energy.
+**Remember:** A conformal class's Yamabe constant infimizes total scalar curvature over volume to the (n − 2)/n, and any point-concentrating bubble reaches at least Sⁿ's value.
 
 *Rules out counterexamples.* MSC 53C21 (Methods of global Riemannian geometry, including PDE methods; curvature restrictions), 35J61, 58E11. arXiv math.DG, math.AP. Level 3: graduate.
 
@@ -1521,7 +1521,7 @@
 
 ### Synge's theorem needs orientability, which excludes the real projective plane
 
-**Remember:** A nowhere-zero volume form chooses an orientation everywhere.
+**Remember:** A smooth manifold is orientable when it admits a smooth nowhere-vanishing top-degree form.
 
 *Rules out counterexamples.* MSC 53C21 (Methods of global Riemannian geometry, including PDE methods; curvature restrictions). arXiv math.DG. Level 3: graduate.
 
@@ -1540,7 +1540,7 @@
 
 ### The exponent 4/(n − 2) makes the Yamabe problem a semilinear equation
 
-**Remember:** The right power of the conformal factor cancels the gradient term.
+**Remember:** For n ≥ 3, positive functions u give conformal metrics u<sup>(4/(n−2))</sup>g, and the conformal Laplacian is L = −4(n − 1)/(n − 2) Δ + R for scalar curvature R.
 
 *Makes the theorem clean to state or prove.* MSC 53C21 (Methods of global Riemannian geometry, including PDE methods; curvature restrictions), 35J61. arXiv math.DG, math.AP. Level 3: graduate.
 
@@ -1558,7 +1558,7 @@
 
 ### The Weitzenböck formula makes harmonic 1-forms parallel under nonnegative Ricci curvature
 
-**Remember:** Two Laplacians differ by exactly the Ricci curvature.
+**Remember:** The Weitzenböck formula equates the Hodge Laplacian dδ + δd on 1-forms to the rough Laplacian ∇\*∇ + Ric, with harmonic 1-forms annihilated by dδ + δd.
 
 *True by definition.* MSC 53C21 (Methods of global Riemannian geometry, including PDE methods; curvature restrictions), 58A14. arXiv math.DG. Level 3: graduate.
 
@@ -1576,7 +1576,7 @@
 
 ### The Yamabe constant's sign decides positive scalar curvature in a conformal class
 
-**Remember:** One number per conformal class decides the sign of scalar curvature.
+**Remember:** A conformal class consists of metrics φg with φ &gt; 0, and its Yamabe constant infimizes total scalar curvature over volume to the (n − 2)/n.
 
 *Makes the theorem clean to state or prove.* MSC 53C21 (Methods of global Riemannian geometry, including PDE methods; curvature restrictions), 53C18. arXiv math.DG. Level 3: graduate.
 
@@ -1594,7 +1594,7 @@
 
 ### Defining Jacobi fields as geodesic variations makes Killing fields Jacobi
 
-**Remember:** Move the geodesic by isometries and differentiate to get a Jacobi field.
+**Remember:** A Jacobi field along a geodesic γ is the s-derivative variation field of a smooth family of geodesics γₛ with γ₀ = γ.
 
 *True by definition. Confidence: medium.* MSC 53C22 (Geodesics in global differential geometry), 53B20. arXiv math.DG. Level 3: graduate.
 
@@ -1610,7 +1610,7 @@
 
 ### Killing fields give conserved quantities along geodesics
 
-**Remember:** Pair the same velocity twice with an antisymmetric derivative and get zero.
+**Remember:** A Killing field K has a metric-preserving flow, or equivalently an antisymmetric covariant derivative satisfying g(∇<sub>U</sub> K, U) = 0 for all U.
 
 *True by definition. Confidence: medium.* MSC 53C22 (Geodesics in global differential geometry), 53C05, 83C40. arXiv math.DG, gr-qc. Level 3: graduate.
 
@@ -1626,7 +1626,7 @@
 
 ### Approximate midpoints let a three-point test detect length spaces
 
-**Remember:** A length space has near-halfway points between any two points.
+**Remember:** A length space defines distance as the infimum of path lengths between points, and an ε-midpoint z of x and y satisfies d(x, z), d(y, z) ≤ d(x, y)/2 + ε.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 53C22. arXiv math.MG. Level 3: graduate.
 
@@ -1644,7 +1644,7 @@
 
 ### Blending distances along an optimal correspondence gives Gromov–Hausdorff geodesics
 
-**Remember:** Blend the two distance functions along a best match.
+**Remember:** A correspondence R ⊆ X × Y surjecting onto both has distortion sup\|dₓ(x,x′) − dᵧ(y,y′)\|, and the t-blended space puts (1−t)dₓ + tdᵧ on R identifying zero-distance pairs.
 
 *True by definition.* MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 54E45. arXiv math.MG. Level 3: graduate.
 
@@ -1662,7 +1662,7 @@
 
 ### Bonnet–Myers for Alexandrov spaces must exclude lines and circles
 
-**Remember:** A line has no fat triangles to fail, so exclude it.
+**Remember:** A length space has Alexandrov curvature ≥ k &gt; 0 if locally all geodesic triangles have side-point distances ≥ those of equal-sided triangles in the curvature-k sphere.
 
 *Rules out counterexamples. Confidence: medium.* MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 53C21. arXiv math.DG, math.MG. Level 3: graduate.
 
@@ -1680,7 +1680,7 @@
 
 ### Comparison with flat triangles makes geodesics in CAT(0) spaces unique
 
-**Remember:** A triangle with zero width cannot hold two different shortest paths.
+**Remember:** A geodesic metric space is CAT(0) if matching side points on any geodesic triangle lie no farther apart than in its equal-sided Euclidean comparison triangle.
 
 *True by definition.* MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 20F67. arXiv math.MG. Level 3: graduate.
 
@@ -1698,7 +1698,7 @@
 
 ### Defining the boundary by horofunctions makes it compact, basepoint-free and isometry-invariant
 
-**Remember:** Distance functions normalized at a point lie in a compact space, and a new base point only subtracts a constant.
+**Remember:** For a proper geodesic metric space, the horofunction compactification X̄ closes x ↦ d(·,x) − d(x<sub>0</sub>,x) under uniform convergence on compact sets, with boundary ∂X = X̄ ∖ X.
 
 *True by definition. Confidence: medium.* MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 20F67, 51F30. arXiv math.MG, math.GR. Level 3: graduate.
 
@@ -1717,7 +1717,7 @@
 
 ### Fundamental-cycle norms make simplicial volume bound absolute degree times target volume
 
-**Remember:** Pushing a cycle forward never increases the sum of its absolute coefficients.
+**Remember:** The simplicial volume ‖M‖ of a connected closed oriented manifold M infimizes the sum of absolute coefficients over real singular cycles representing its fundamental class.
 
 *True by definition.* MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 57N65. arXiv math.GT, math.DG. Level 3: graduate.
 
@@ -1735,7 +1735,7 @@
 
 ### Gluing spaces along a shared copy gives the Gromov–Hausdorff triangle inequality
 
-**Remember:** Glue the two comparison spaces along their shared middle space.
+**Remember:** Gromov–Hausdorff distance infimizes Hausdorff distances of isometric copies in a common metric space, where Hausdorff distance infimizes r with each subset within r of the other.
 
 *True by definition.* MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 54E35. arXiv math.MG, math.GN. Level 3: graduate.
 
@@ -1753,7 +1753,7 @@
 
 ### Gromov–Hausdorff distance zero means isometric when both spaces are compact
 
-**Remember:** On compact spaces, arbitrarily good matches yield an exact match.
+**Remember:** Gromov–Hausdorff distance is half the infimal distortion sup\|d(x, x′) − d(y, y′)\| over correspondences projecting onto both metric spaces.
 
 *Rules out counterexamples.* MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 54E45. arXiv math.MG. Level 3: graduate.
 
@@ -1771,7 +1771,7 @@
 
 ### In length spaces each closed ball is the open ball's closure
 
-**Remember:** Walk almost the whole way to approach the edge from inside.
+**Remember:** A metric is intrinsic when the distance between any two points equals the infimum of lengths of paths joining them.
 
 *Rules out counterexamples.* MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 53C22. arXiv math.MG. Level 3: graduate.
 
@@ -1789,7 +1789,7 @@
 
 ### Metric speed makes isometries preserve speed without proving they are smooth
 
-**Remember:** An isometry preserves every distance quotient that defines metric speed.
+**Remember:** The metric speed of a curve γ at time t is lim<sub>h→0</sub> d(γ(t+h), γ(t))/\|h\| when that limit exists.
 
 *True by definition. Confidence: medium.* MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 51F99. arXiv math.MG, math.DG. Level 3: graduate.
 
@@ -1805,7 +1805,7 @@
 
 ### Nonpositive curvature makes fundamental groups torsion-free through the universal cover
 
-**Remember:** A torsion element would generate a finite group that acts freely on a CAT(0) space, and that cannot happen.
+**Remember:** A metric space is nonpositively curved, locally CAT(0), if every point has a geodesic-connected neighborhood satisfying d(z,m)² ≤ ½d(z,x)² + ½d(z,y)² − ¼d(x,y)² at midpoints m.
 
 *True by definition.* MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 20F67, 55P20. arXiv math.MG, math.GR. Level 3: graduate.
 
@@ -1823,7 +1823,7 @@
 
 ### The circumcentre of an orbit gives the Bruhat–Tits fixed point theorem
 
-**Remember:** An isometry that permutes a bounded set must fix its only centre.
+**Remember:** A bounded set's circumcentre c minimizes sup{d(c, s) : s ∈ S}, and a complete CAT(0) space is a complete geodesic space with triangles no fatter than equal-sided flat ones.
 
 *True by definition.* MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 20F67. arXiv math.MG, math.GR. Level 3: graduate.
 
@@ -1842,7 +1842,7 @@
 
 ### The Gromov product definition of hyperbolicity makes equivalence at infinity transitive
 
-**Remember:** Two growing products force the third product to grow.
+**Remember:** With Gromov product (x\|y) = (d(o,x) + d(o,y) − d(x,y))/2, a metric space is δ-hyperbolic if (x\|z) ≥ min((x\|y), (y\|z)) − δ for all x, y, z.
 
 *True by definition.* MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 20F67. arXiv math.MG. Level 3: graduate.
 
@@ -1858,7 +1858,7 @@
 
 ### The midpoint inequality gives each bounded set in CAT(0) a unique center
 
-**Remember:** A midpoint beats both candidate centers unless they are already close.
+**Remember:** A geodesic metric space is CAT(0) when every midpoint m of x and y satisfies d(z,m)² ≤ (d(z,x)² + d(z,y)²)/2 − d(x,y)²/4 for all z.
 
 *True by definition. Confidence: medium.* MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 53C70. arXiv math.MG. Level 3: graduate.
 
@@ -1874,7 +1874,7 @@
 
 ### The midpoint inequality makes products of CAT(0) spaces CAT(0)
 
-**Remember:** Squared distances add in the product, so the midpoint inequalities add too.
+**Remember:** A geodesic space is CAT(0) if any midpoint m of x, y satisfies d(z,m)² ≤ (d(z,x)² + d(z,y)²)/2 − d(x,y)²/4 for every point z.
 
 *True by definition. Confidence: medium.* MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 53C70. arXiv math.MG. Level 3: graduate.
 
@@ -1890,7 +1890,7 @@
 
 ### A nonzero moment-map level resolves ℂ²/±1 into the Eguchi–Hanson space
 
-**Remember:** Move the level off zero and the singular point disappears.
+**Remember:** Under U(1) acting on ℍ² = ℂ² × ℂ² via (z, w) ↦ (λz, λ⁻¹w), the three-Kähler moment map μ: ℍ² → ℝ³ defines the hyperkähler quotient μ⁻¹(ζ)/U(1) at ζ ∈ ℝ³.
 
 *Rules out counterexamples.* MSC 53C26 (Hyper-Kähler and quaternionic Kähler geometry, \`\`special'' geometry), 53D20, 14E15. arXiv math.DG, math.SG. Level 3: graduate.
 
@@ -1911,7 +1911,7 @@
 
 ### Excluding the non-Kähler Hopf surface makes odd Betti numbers multiples of four
 
-**Remember:** One metric Kähler for all three structures makes cohomology quaternionic.
+**Remember:** A hypercomplex manifold carries integrable I, J, K with IJ = K, and is hyperkähler when one Riemannian metric is Kähler for all three, making them parallel.
 
 *Rules out counterexamples.* MSC 53C26 (Hyper-Kähler and quaternionic Kähler geometry, \`\`special'' geometry), 32Q15. arXiv math.DG, math.AG. Level 3: graduate.
 
@@ -1929,7 +1929,7 @@
 
 ### Holonomy in Sp(n) makes every hyperkähler manifold Ricci-flat
 
-**Remember:** Holonomy that respects all three quaternion units already lies inside SU(2n).
+**Remember:** A 4n-dimensional Riemannian manifold is hyperkähler when its loop parallel-transport holonomy lies in Sp(n), the rotations of ℍⁿ commuting with i, j, and k.
 
 *True by definition.* MSC 53C26 (Hyper-Kähler and quaternionic Kähler geometry, \`\`special'' geometry), 53C29. arXiv math.DG, math.AG. Level 3: graduate.
 
@@ -1947,7 +1947,7 @@
 
 ### Since Sp(1) equals SU(2), four-dimensional Calabi–Yau manifolds are hyperkähler
 
-**Remember:** In four dimensions the two holonomy groups are the same group.
+**Remember:** A 4n-dimensional Riemannian manifold is hyperkähler if its loop holonomy lies in Sp(n), and a Kähler manifold of complex dimension m is Calabi–Yau if it lies in SU(m).
 
 *True by definition.* MSC 53C26 (Hyper-Kähler and quaternionic Kähler geometry, \`\`special'' geometry), 14J28, 53C29. arXiv math.DG, math.AG. Level 3: graduate.
 
@@ -1965,7 +1965,7 @@
 
 ### Three moment maps at once make the hyperkähler quotient hyperkähler
 
-**Remember:** Reduce by all three Kähler forms at once, and keep all three.
+**Remember:** For compact G on hyperkähler M, a hyperkähler moment map μ = (μ₁, μ₂, μ₃) gives equivariant action-generating maps to the dual Lie algebra, with quotient μ⁻¹(0)/G.
 
 *True by definition.* MSC 53C26 (Hyper-Kähler and quaternionic Kähler geometry, \`\`special'' geometry), 53D20. arXiv math.DG, math.SG. Level 3: graduate.
 
@@ -1985,7 +1985,7 @@
 
 ### Using only contractible loops makes flatness equal to trivial holonomy
 
-**Remember:** Shrinkable loops feel curvature; other loops also feel the topology.
+**Remember:** The restricted holonomy group at x of a vector bundle connection consists of parallel transports around piecewise smooth contractible loops based at x.
 
 *Rules out counterexamples.* MSC 53C29 (Issues of holonomy in differential geometry), 53C05. arXiv math.DG. Level 3: graduate.
 
@@ -2003,7 +2003,7 @@
 
 ### Defining local symmetry by geodesic reflections makes the curvature parallel
 
-**Remember:** Point reflections kill every invariant tensor with an odd number of slots.
+**Remember:** A Riemannian metric is locally symmetric when the geodesic reflection expₚ(v) ↦ expₚ(−v) is an isometry near every point p.
 
 *True by definition. Confidence: medium.* MSC 53C35 (Differential geometry of symmetric spaces), 53B20. arXiv math.DG. Level 3: graduate.
 
@@ -2019,7 +2019,7 @@
 
 ### Defining symmetric spaces by point reflections makes geodesic completeness immediate
 
-**Remember:** Each point's reflection reverses geodesics, so any geodesic can be extended.
+**Remember:** A connected Riemannian manifold is symmetric when every point has a global isometry fixing it with differential −I.
 
 *True by definition.* MSC 53C35 (Differential geometry of symmetric spaces), 53C30. arXiv math.DG. Level 3: graduate.
 
@@ -2037,7 +2037,7 @@
 
 ### Calibrations make volume minimization in a homology class a one-line proof
 
-**Remember:** The closed form equals your volume and undercounts every competitor's.
+**Remember:** A calibration is a closed k-form ≤ 1 on oriented unit k-planes, calibrating oriented submanifolds where it equals the volume form.
 
 *True by definition.* MSC 53C38 (Calibrations and calibrated geometries), 49Q15. arXiv math.DG. Level 3: graduate.
 
@@ -2055,7 +2055,7 @@
 
 ### Defining harmonic maps by energy makes surface harmonicity conformally invariant
 
-**Remember:** In two dimensions, rescaling cancels in the energy.
+**Remember:** A harmonic map between Riemannian manifolds is a stationary point of the energy ½∫\|dφ\|² under compactly supported variations.
 
 *True by definition. Confidence: medium.* MSC 53C43 (Differential geometric aspects of harmonic maps), 53C18. arXiv math.DG. Level 3: graduate.
 
@@ -2073,7 +2073,7 @@
 
 ### Harmonic morphisms defined by pulled-back harmonic functions compose at once
 
-**Remember:** Pull a harmonic function back through one map, then through the other.
+**Remember:** A smooth map between Riemannian manifolds is a harmonic morphism when it pulls back local harmonic functions to harmonic functions.
 
 *True by definition.* MSC 53C43 (Differential geometric aspects of harmonic maps), 31C12. arXiv math.DG. Level 3: graduate.
 
@@ -2091,7 +2091,7 @@
 
 ### Zero tension shows an isometric immersion is harmonic exactly when minimal
 
-**Remember:** An isometric immersion’s tension is its bending summed over tangent directions.
+**Remember:** A map between Riemannian manifolds is harmonic when its tension, the trace of the covariant derivative ∇dφ, vanishes.
 
 *True by definition.* MSC 53C43 (Differential geometric aspects of harmonic maps), 53C42. arXiv math.DG. Level 3: graduate.
 
@@ -2109,7 +2109,7 @@
 
 ### A Cauchy surface makes wave equations well posed on globally hyperbolic spacetimes
 
-**Remember:** One slice of time that every observer crosses exactly once.
+**Remember:** A spacetime is globally hyperbolic if it has a Cauchy surface, a hypersurface met once by every inextendible timelike curve.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53C50 (Global differential geometry of Lorentz manifolds, manifolds with indefinite metrics), 35L20, 83C05. arXiv math.DG, math-ph. Level 3: graduate.
 
@@ -2128,7 +2128,7 @@
 
 ### A flat torus defeats compact diamonds
 
-**Remember:** Compact travel regions do not rule out time loops.
+**Remember:** A spacetime is globally hyperbolic when it has no closed light-cone causal curves and every future causal diamond from p to q is compact.
 
 *Rules out counterexamples.* MSC 53C50 (Global differential geometry of Lorentz manifolds, manifolds with indefinite metrics), 83C99. arXiv gr-qc. Level 3: graduate.
 
@@ -2144,7 +2144,7 @@
 
 ### Cauchy horizons exclude timelike links
 
-**Remember:** Two points on the prediction boundary cannot share a timelike path.
+**Remember:** The future Cauchy horizon of S consists of closure points of D, where past-inextendible causal curves all meet S, whose timelike future misses D.
 
 *True by definition.* MSC 53C50 (Global differential geometry of Lorentz manifolds, manifolds with indefinite metrics), 83C75. arXiv gr-qc, math-ph. Level 3: graduate.
 
@@ -2162,7 +2162,7 @@
 
 ### Cauchy surfaces separate past and future
 
-**Remember:** Every observer crosses once, so every event lies before, on, or after.
+**Remember:** A Cauchy surface is a set met exactly once by every timelike curve without endpoints.
 
 *True by definition.* MSC 53C50 (Global differential geometry of Lorentz manifolds, manifolds with indefinite metrics). arXiv gr-qc, math.DG. Level 3: graduate.
 
@@ -2180,7 +2180,7 @@
 
 ### Compact diamonds yield longest paths
 
-**Remember:** Compact diamonds keep maximizing clock paths from escaping through a hole.
+**Remember:** A globally hyperbolic spacetime has no closed futureward causal paths at or below light speed and compact causal diamonds from p to q.
 
 *Rules out counterexamples.* MSC 53C50 (Global differential geometry of Lorentz manifolds, manifolds with indefinite metrics). arXiv gr-qc. Level 3: graduate.
 
@@ -2196,7 +2196,7 @@
 
 ### Rescaling preserves light rays
 
-**Remember:** Change the scale, not the light ray.
+**Remember:** A conformal map is a local diffeomorphism positively rescaling the metric; a light ray is an unparametrized regular zero-squared-length geodesic.
 
 *True by definition.* MSC 53C50 (Global differential geometry of Lorentz manifolds, manifolds with indefinite metrics), 83C80. arXiv gr-qc, math-ph. Level 3: graduate.
 
@@ -2212,7 +2212,7 @@
 
 ### Time prevents compact causal confinement
 
-**Remember:** Time must keep rising, so no causal curve stays trapped.
+**Remember:** A time function is a continuous real function strictly increasing along every future causal curve inside or on the future light cone.
 
 *Rules out counterexamples.* MSC 53C50 (Global differential geometry of Lorentz manifolds, manifolds with indefinite metrics), 83C99. arXiv gr-qc, math-ph. Level 3: graduate.
 
@@ -2230,7 +2230,7 @@
 
 ### Unit clock gradients follow free fall
 
-**Remember:** A unit clock gradient has no acceleration.
+**Remember:** A local clock function is a smooth spacetime function whose metric-dual gradient ∇f has squared length −1 everywhere.
 
 *True by definition.* MSC 53C50 (Global differential geometry of Lorentz manifolds, manifolds with indefinite metrics), 83C10. arXiv gr-qc, math.DG. Level 3: graduate.
 
@@ -2248,7 +2248,7 @@
 
 ### Hilbert’s cross-ratio distance adds along straight segments
 
-**Remember:** The same boundary endpoints make cross-ratios multiply and distances add.
+**Remember:** On a bounded open convex set, the Hilbert distance between A and B is log((\|XB\|·\|AY\|)/(\|XA\|·\|BY\|)) for boundary line intercepts in order X, A, B, Y.
 
 *True by definition. Confidence: medium.* MSC 53C60 (Global differential geometry of Finsler spaces and generalizations (areal metrics)), 52A20. arXiv math.MG. Level 3: graduate.
 
@@ -2266,7 +2266,7 @@
 
 ### Busemann convexity makes geodesic contractions continuous, so CAT(0) spaces are contractible
 
-**Remember:** Convex distance makes sliding points toward a common base point continuous.
+**Remember:** A geodesic space is Busemann convex when the distance t ↦ d(c(t), c′(t)) between any two constant-speed geodesics is convex.
 
 *True by definition. Confidence: medium.* MSC 53C70 (Direct methods (G-spaces of Busemann, etc.)), 53C23. arXiv math.MG. Level 3: graduate.
 
@@ -2282,7 +2282,7 @@
 
 ### A closed symplectic form is exactly one that every Hamiltonian flow preserves
 
-**Remember:** Closed is the price for every energy flow keeping the form.
+**Remember:** A symplectic form is a closed nondegenerate 2-form ω, defining each Hamiltonian vector field Vₕ by ω(Vₕ, ·) = dH.
 
 *True by definition.* MSC 53D05 (Symplectic manifolds (general theory)), 37J06. arXiv math.SG, math.DS. Level 3: graduate.
 
@@ -2298,7 +2298,7 @@
 
 ### Closedness of the symplectic form leaves no local invariants, by Darboux
 
-**Remember:** Closed and nondegenerate gives local coordinates with the same standard two-form.
+**Remember:** On a symplectic manifold with closed nondegenerate 2-form ω, Darboux coordinates satisfy ω = dx₁∧dy₁ + … + dxₙ∧dyₙ.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D05 (Symplectic manifolds (general theory)), 37J06. arXiv math.SG, math.DS. Level 3: graduate.
 
@@ -2316,7 +2316,7 @@
 
 ### Closedness of ω excludes the six-sphere's nondegenerate two-forms
 
-**Remember:** A closed symplectic form leaves a cohomology class that cannot vanish.
+**Remember:** A symplectic form on a 2n-manifold is a closed nondegenerate 2-form ω, whose closedness defines a de Rham cohomology class \[ω\].
 
 *Rules out counterexamples.* MSC 53D05 (Symplectic manifolds (general theory)), 53D15. arXiv math.SG. Level 3: graduate.
 
@@ -2332,7 +2332,7 @@
 
 ### Closedness of ω is exactly the Jacobi identity for the Poisson bracket
 
-**Remember:** The bracket obeys Jacobi because the form is closed.
+**Remember:** Given a nondegenerate 2-form ω, the Poisson bracket {f, g} evaluates ω on the Hamiltonian vector fields X satisfying ω(X, ·) = df.
 
 *True by definition. Confidence: medium.* MSC 53D05 (Symplectic manifolds (general theory)), 53D17. arXiv math.SG. Level 3: graduate.
 
@@ -2350,7 +2350,7 @@
 
 ### Compatible complex structures give symplectic manifolds well-defined Chern classes
 
-**Remember:** Any compatible choice of J gives the same Chern classes.
+**Remember:** Chern classes of a symplectic manifold (M, ω) are those of (TM, J) for any J with J² = −1 making ω(u, Jv) a Riemannian metric.
 
 *True by definition.* MSC 53D05 (Symplectic manifolds (general theory)), 57R20. arXiv math.SG, math.AT. Level 3: graduate.
 
@@ -2368,7 +2368,7 @@
 
 ### Constant rank gives a closed two-form a Darboux normal form
 
-**Remember:** Fix the rank, and every closed two-form looks standard near each point.
+**Remember:** A pre-symplectic form is a closed two-form ω of constant rank everywhere, with kernel {v : ω(v, w) = 0 for all w}.
 
 *Rules out counterexamples.* MSC 53D05 (Symplectic manifolds (general theory)), 58A10. arXiv math.DG, math.SG. Level 3: graduate.
 
@@ -2386,7 +2386,7 @@
 
 ### Defining compatibility through a metric makes compatible complex structures contractible
 
-**Remember:** Every metric points to a compatible complex structure.
+**Remember:** An almost complex structure J on tangent spaces satisfies J² = −1, and is compatible with a symplectic form ω when ω(u, Jv) is a Riemannian metric.
 
 *True by definition.* MSC 53D05 (Symplectic manifolds (general theory)), 53C15. arXiv math.SG. Level 3: graduate.
 
@@ -2406,7 +2406,7 @@
 
 ### Defining symplectic eigenvalues through ΩM makes Williamson's normal form unique
 
-**Remember:** Symplectic eigenvalues are eigenvalues of ΩM, not of M.
+**Remember:** For positive definite symmetric 2n×2n M and block Ω with rows (0, I), (−I, 0), the symplectic eigenvalues dⱼ &gt; 0 come from ΩM's eigenvalues ±idⱼ.
 
 *True by definition. Confidence: medium.* MSC 53D05 (Symplectic manifolds (general theory)), 15A21. arXiv math.SG. Level 3: graduate.
 
@@ -2424,7 +2424,7 @@
 
 ### Exactness excludes torus translations
 
-**Remember:** Preserving the form is local, but having a global Hamiltonian is not.
+**Remember:** A vector field X is symplectic when its flow preserves ω, making ω(X, ·) closed, and Hamiltonian when ω(X, ·) = dH globally.
 
 *Rules out counterexamples.* MSC 53D05 (Symplectic manifolds (general theory)), 37J06. arXiv math.SG. Level 3: graduate.
 
@@ -2440,7 +2440,7 @@
 
 ### Fixed cohomology lets Moser straighten forms
 
-**Remember:** An exact time derivative gives the vector field that cancels it.
+**Remember:** A smooth path of closed nondegenerate two-forms ωₜ is cohomologous when every difference ωₜ − ωₛ is exact, the derivative of a one-form.
 
 *Rules out counterexamples.* MSC 53D05 (Symplectic manifolds (general theory)). arXiv math.SG. Level 3: graduate.
 
@@ -2456,7 +2456,7 @@
 
 ### Lagrangian normal bundles are cotangent bundles, so Lagrangian neighbourhoods are standard
 
-**Remember:** The directions leaving a Lagrangian are exactly its covectors.
+**Remember:** In a 2n-manifold with closed nondegenerate 2-form ω, an n-dimensional submanifold L is Lagrangian when ω vanishes on TL.
 
 *Makes the theorem clean to state or prove.* MSC 53D05 (Symplectic manifolds (general theory)), 53D12. arXiv math.SG. Level 3: graduate.
 
@@ -2476,7 +2476,7 @@
 
 ### Positivity of ω(v, Jv) makes complex submanifolds of Kähler manifolds symplectic
 
-**Remember:** Each complex line inside a Kähler manifold has positive area.
+**Remember:** A Kähler manifold is a symplectic manifold (M, ω) with an integrable complex structure J making ω(u, Jv) a Riemannian metric.
 
 *Rules out counterexamples.* MSC 53D05 (Symplectic manifolds (general theory)), 32Q15. arXiv math.SG, math.DG. Level 3: graduate.
 
@@ -2492,7 +2492,7 @@
 
 ### Quotienting null directions removes degeneracy
 
-**Remember:** Remove precisely the directions that pair to zero.
+**Remember:** Null directions {v : ω(v, w) = 0 for all w} of a constant-rank closed two-form trace out connected leaves forming the leaf space.
 
 *Makes the theorem clean to state or prove.* MSC 53D05 (Symplectic manifolds (general theory)). arXiv math.SG. Level 3: graduate.
 
@@ -2508,7 +2508,7 @@
 
 ### Symplectic normal bundles make neighbourhoods of symplectic submanifolds standard
 
-**Remember:** A symplectic submanifold carries its own symplectic normal directions.
+**Remember:** A submanifold Q is symplectic when ω stays nondegenerate on TQ, making its ω-orthogonal {v : ω(v, TQ) = 0} its symplectic normal bundle.
 
 *Makes the theorem clean to state or prove.* MSC 53D05 (Symplectic manifolds (general theory)). arXiv math.SG. Level 3: graduate.
 
@@ -2526,7 +2526,7 @@
 
 ### The coordinate-free tautological form makes cotangent lifts preserve the symplectic form
 
-**Remember:** The lift keeps θ, so it keeps dθ.
+**Remember:** On T\*M, the tautological one-form θ acts at covector α by θ(v) = α(dπ(v)), and dθ is the canonical symplectic form.
 
 *True by definition. Confidence: medium.* MSC 53D05 (Symplectic manifolds (general theory)). arXiv math.SG. Level 3: graduate.
 
@@ -2542,7 +2542,7 @@
 
 ### Unitary frames make the Lagrangian Grassmannian U(n)/O(n), and det² detects its loops
 
-**Remember:** A Lagrangian plane is a unitary matrix modulo real orthogonal ones.
+**Remember:** In ℂⁿ with ω the imaginary part of the Hermitian product, a Lagrangian subspace is a real n-plane on which ω vanishes.
 
 *True by definition.* MSC 53D05 (Symplectic manifolds (general theory)), 53D12, 14M15. arXiv math.SG. Level 3: graduate.
 
@@ -2562,7 +2562,7 @@
 
 ### Contact maps lift by rescaling covectors
 
-**Remember:** Lift the covectors and their evaluation rule stays the same.
+**Remember:** The symplectization of a contact hyperplane field ξ is all nonzero covectors vanishing on ξ, with dθ evaluating each on projected tangents.
 
 *True by definition.* MSC 53D10 (Contact manifolds (general theory)). arXiv math.SG. Level 3: graduate.
 
@@ -2578,7 +2578,7 @@
 
 ### Contact-type hypersurfaces have symplectization collars
 
-**Remember:** Flowing out along Y is the symplectization's radial direction.
+**Remember:** A compact hypersurface M has contact type when a transverse Liouville field Y near M rescales ω by φₜ\*ω = eᵗω, inducing contact form ω(Y, ·).
 
 *True by definition. Confidence: medium.* MSC 53D10 (Contact manifolds (general theory)), 53D05. arXiv math.SG. Level 3: graduate.
 
@@ -2596,7 +2596,7 @@
 
 ### Defining coorientability by a trivial quotient line makes hyperplane fields kernels
 
-**Remember:** A trivial quotient line gives one global equation for the hyperplanes.
+**Remember:** A hyperplane field ξ smoothly picks codimension-one tangent subspaces, and is coorientable when TM/ξ is trivial with a nowhere-zero section.
 
 *True by definition.* MSC 53D10 (Contact manifolds (general theory)), 58A30. arXiv math.SG, math.DG. Level 3: graduate.
 
@@ -2614,7 +2614,7 @@
 
 ### Gray stability holds for contact structures, not forms
 
-**Remember:** A contact structure forgets the size of its defining form.
+**Remember:** A contact structure on a (2n + 1)-manifold is a tangent hyperplane field locally given by ker α with α∧(dα)ⁿ nowhere zero.
 
 *Rules out counterexamples.* MSC 53D10 (Contact manifolds (general theory)), 57R17. arXiv math.SG. Level 3: graduate.
 
@@ -2633,7 +2633,7 @@
 
 ### Legendrian isotopies extend to contact isotopies
 
-**Remember:** In contact geometry every function generates a symmetry.
+**Remember:** A contact vector field preserves the contact structure ξ = ker α and has contact Hamiltonian H = α(X).
 
 *True by definition. Confidence: medium.* MSC 53D10 (Contact manifolds (general theory)), 57R17. arXiv math.SG. Level 3: graduate.
 
@@ -2651,7 +2651,7 @@
 
 ### Legendrian lifts of wavefronts stay smooth
 
-**Remember:** The front may break, but its Legendrian lift never does.
+**Remember:** A wavefront in a complete Riemannian manifold projects a maximal contact-tangent Legendrian in the unit cotangent bundle, lifting hypersurfaces with unit normals to unit conormals.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D10 (Contact manifolds (general theory)), 53D25, 78A05. arXiv math.SG, math.DG. Level 3: graduate.
 
@@ -2669,7 +2669,7 @@
 
 ### Legendrian submanifolds have no local invariants
 
-**Remember:** A Legendrian's neighbourhood is decided by the Legendrian alone.
+**Remember:** A Legendrian submanifold of a (2n + 1)-dimensional contact manifold has maximal dimension n and lies tangent to the contact hyperplane field ξ.
 
 *True by definition. Confidence: medium.* MSC 53D10 (Contact manifolds (general theory)), 57R17. arXiv math.SG. Level 3: graduate.
 
@@ -2687,7 +2687,7 @@
 
 ### Line-element duality makes the double dual the curve
 
-**Remember:** Duality swaps points and lines but keeps line elements.
+**Remember:** A plane line element is a point with a line through it, and contact-tangent paths move the point along its line, lifting curves via tangent lines.
 
 *True by definition. Confidence: medium.* MSC 53D10 (Contact manifolds (general theory)), 53A20, 14N05. arXiv math.SG, math.AG. Level 3: graduate.
 
@@ -2705,7 +2705,7 @@
 
 ### Maximal nonintegrability caps integral submanifolds at half dimension
 
-**Remember:** Contact planes twist too much to contain anything bigger than half.
+**Remember:** A contact structure on a (2n + 1)-manifold is a hyperplane field ξ = ker α with dα nondegenerate on ξ, equivalently α ∧ (dα)ⁿ ≠ 0.
 
 *True by definition.* MSC 53D10 (Contact manifolds (general theory)), 58A30. arXiv math.SG, math.DG. Level 3: graduate.
 
@@ -2723,7 +2723,7 @@
 
 ### Maximal nonintegrability joins points by Legendrian curves
 
-**Remember:** One bracket of contact directions reaches every direction.
+**Remember:** A contact structure ξ = ker α has nondegenerate dα on ξ, while a hyperplane field is bracket-generating when its vector fields and their Lie brackets span every tangent space.
 
 *Rules out counterexamples. Confidence: medium.* MSC 53D10 (Contact manifolds (general theory)), 53C17, 58A30. arXiv math.SG, math.DG. Level 3: graduate.
 
@@ -2741,7 +2741,7 @@
 
 ### Normal ray pencils are Legendrian, giving Malus–Dupin
 
-**Remember:** Rays are normal to a surface exactly when a Legendrian emits them.
+**Remember:** Ray elements (x, u) in ℝ³ × S² have contact form u·dx, a pencil is a two-parameter ray family, and a Legendrian surface is one where u·dx vanishes.
 
 *True by definition. Confidence: medium.* MSC 53D10 (Contact manifolds (general theory)), 78A05. arXiv math.SG, physics.optics. Level 3: graduate.
 
@@ -2760,7 +2760,7 @@
 
 ### Regular contact forms come from prequantization bundles
 
-**Remember:** When every Reeb orbit is a circle, contact means circle bundle.
+**Remember:** The Reeb field R satisfies α(R) = 1 and dα(R, ·) = 0, and α is regular weakly if its Reeb orbit space is a manifold or strongly if R generates a free circle action.
 
 *True by definition.* MSC 53D10 (Contact manifolds (general theory)), 53D05. arXiv math.SG. Level 3: graduate.
 
@@ -2779,7 +2779,7 @@
 
 ### Transverse Liouville fields give contact forms
 
-**Remember:** A transverse expanding field makes λ a contact form.
+**Remember:** A Liouville field V on (M, ω) has λ = ω(V, ·) with dλ = ω, and a contact-type hypersurface is everywhere transverse to a nearby Liouville field.
 
 *True by definition.* MSC 53D10 (Contact manifolds (general theory)). arXiv math.SG. Level 3: graduate.
 
@@ -2797,7 +2797,7 @@
 
 ### Clean intersection makes reduced Lagrangians and composed correspondences Lagrangian
 
-**Remember:** Clean means the intersection is as smooth as its tangent spaces.
+**Remember:** Submanifolds L and N intersect cleanly when L ∩ N is a submanifold whose tangent spaces equal the intersections of those of L and N.
 
 *Makes the theorem clean to state or prove.* MSC 53D12 (Lagrangian submanifolds; Maslov index), 53D20. arXiv math.SG. Level 3: graduate.
 
@@ -2815,7 +2815,7 @@
 
 ### Conormal bundles are Lagrangian
 
-**Remember:** A conormal covector kills every allowed base direction.
+**Remember:** The conormal bundle of a submanifold S consists of all covectors at points of S that vanish on every vector tangent to S.
 
 *True by definition.* MSC 53D12 (Lagrangian submanifolds; Maslov index). arXiv math.SG. Level 3: graduate.
 
@@ -2831,7 +2831,7 @@
 
 ### Exact Lagrangians exclude holomorphic disks
 
-**Remember:** On an exact Lagrangian, disks have zero area, hence zero energy.
+**Remember:** For ω = dλ, a Lagrangian is a half-dimensional submanifold L where ω vanishes, and L is exact when λ restricts on L to df for some function f.
 
 *Rules out counterexamples.* MSC 53D12 (Lagrangian submanifolds; Maslov index). arXiv math.SG. Level 3: graduate.
 
@@ -2847,7 +2847,7 @@
 
 ### Exact Lagrangians lift to Legendrians
 
-**Remember:** Use the primitive as the height of the Legendrian lift.
+**Remember:** A Lagrangian L in T∗Q is exact when the tautological form θ restricts on L to df, and a Legendrian in T∗Q × ℝ has dimension dim Q and lies in ker(dz − θ).
 
 *Rules out counterexamples. Confidence: medium.* MSC 53D12 (Lagrangian submanifolds; Maslov index). arXiv math.SG. Level 3: graduate.
 
@@ -2865,7 +2865,7 @@
 
 ### Graphs as Lagrangians turn fixed points of near-identity maps into critical points
 
-**Remember:** A fixed point is where the graph meets the diagonal.
+**Remember:** A symplectomorphism φ of (M, ω) is an ω-preserving diffeomorphism whose graph (x, φ(x)) in M⁻ × M, with −ω on M⁻, is a half-dimensional form-vanishing Lagrangian.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D12 (Lagrangian submanifolds; Maslov index), 37J11. arXiv math.SG. Level 3: graduate.
 
@@ -2883,7 +2883,7 @@
 
 ### Half weights at endpoints make the Maslov index defined for every path
 
-**Remember:** Endpoints count half, so paths split without loss.
+**Remember:** Relative to a fixed Lagrangian plane V, the Robbin–Salamon index sums signatures of crossing quadratic forms on Λ(t) ∩ V, counting endpoint crossings with weight 1/2.
 
 *True by definition. Confidence: medium.* MSC 53D12 (Lagrangian submanifolds; Maslov index). arXiv math.SG. Level 3: graduate.
 
@@ -2901,7 +2901,7 @@
 
 ### Lagrangian normal bundles turn self-intersection into minus the Euler characteristic
 
-**Remember:** Pushing a Lagrangian off itself is choosing a one-form.
+**Remember:** A Lagrangian surface in a symplectic 4-manifold is a surface on which the closed nondegenerate 2-form ω vanishes.
 
 *True by definition. Confidence: medium.* MSC 53D12 (Lagrangian submanifolds; Maslov index), 57R20, 57K43. arXiv math.SG, math.GT. Level 3: graduate.
 
@@ -2917,7 +2917,7 @@
 
 ### Loop classes make the Maslov index invariant under deformation
 
-**Remember:** The index is the loop’s homotopy class, read as an integer.
+**Remember:** The Lagrangian Grassmannian of half-dimensional subspaces where a nonzero real symplectic form vanishes has π₁ ≅ ℤ, turning a loop's homotopy class into its Maslov index.
 
 *True by definition.* MSC 53D12 (Lagrangian submanifolds; Maslov index). arXiv math.SG. Level 3: graduate.
 
@@ -2935,7 +2935,7 @@
 
 ### The boundary Maslov index makes Riemann–Roch hold on surfaces with boundary
 
-**Remember:** The Maslov index is the first Chern number for boundary conditions.
+**Remember:** Given complex bundle E on a compact bordered Riemann surface and real subbundle F with F ⊕ iF = E on ∂Σ, the boundary Maslov index μ(E, F) measures F's winding in a trivialization.
 
 *Makes the theorem clean to state or prove.* MSC 53D12 (Lagrangian submanifolds; Maslov index), 32Q65. arXiv math.SG. Level 3: graduate.
 
@@ -2953,7 +2953,7 @@
 
 ### The Maslov correction makes torus quantization coordinate-free and exact for oscillators
 
-**Remember:** Every turning point costs a quarter of a quantum.
+**Remember:** EBK quantization sets Lagrangian torus actions Iᵢ = (1/2π)∫ p dq equal to ħ(nᵢ + μᵢ/4) for integers nᵢ, where Maslov index μᵢ counts folds over position space.
 
 *Rules out counterexamples. Confidence: medium.* MSC 53D12 (Lagrangian submanifolds; Maslov index), 81Q20. arXiv math.SG, math-ph. Level 3: graduate.
 
@@ -2971,7 +2971,7 @@
 
 ### The tautological 1-form makes graphs of closed 1-forms Lagrangian
 
-**Remember:** On the graph of β, the tautological form becomes β.
+**Remember:** The tautological 1-form θ on T∗Q pulls back along the graph of every 1-form β on Q to β itself, giving symplectic form dθ.
 
 *True by definition.* MSC 53D12 (Lagrangian submanifolds; Maslov index), 53D05. arXiv math.SG. Level 3: graduate.
 
@@ -2989,7 +2989,7 @@
 
 ### Treating conjugate points as Maslov crossings makes the Morse index theorem topological
 
-**Remember:** Conjugate points are where the moving plane hits the vertical plane.
+**Remember:** Along a geodesic, a conjugate point occurs when the linearized flow's plane λ(t) meets the start-vanishing vertical plane σ nontrivially, with multiplicity dim(λ(t) ∩ σ).
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D12 (Lagrangian submanifolds; Maslov index), 58E10, 53C22. arXiv math.SG, math.DG. Level 3: graduate.
 
@@ -3008,7 +3008,7 @@
 
 ### Vanishing first cohomology forces Lagrangian intersections
 
-**Remember:** A global primitive reaches extrema, where the nearby graph meets the original.
+**Remember:** A compact Lagrangian X has vanishing first real cohomology when every closed one-form on X is the derivative df of a function f on X.
 
 *Rules out counterexamples.* MSC 53D12 (Lagrangian submanifolds; Maslov index). arXiv math.SG. Level 3: graduate.
 
@@ -3024,7 +3024,7 @@
 
 ### A nondegenerate two-form exists exactly when an almost complex structure exists
 
-**Remember:** Sp(2n, ℝ) and GL(n, ℂ) both shrink onto the same U(n).
+**Remember:** An almost symplectic structure on a 2n-manifold is a nondegenerate 2-form without closedness, equivalently giving tangent-bundle transition maps in Sp(2n, ℝ).
 
 *True by definition.* MSC 53D15 (Almost contact and almost symplectic manifolds), 53D05, 32Q60. arXiv math.SG, math.DG. Level 3: graduate.
 
@@ -3042,7 +3042,7 @@
 
 ### Brackets of fibrewise linear functions turn Lie algebroids into linear Poisson structures
 
-**Remember:** Sections of A are the linear functions on its dual.
+**Remember:** Fibrewise linear Poisson brackets keep fibrewise linear functions linear, while a Lie algebroid equips a bundle with a section Lie bracket and an anchor to the tangent bundle.
 
 *True by definition.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids). arXiv math.DG, math.SG. Level 3: graduate.
 
@@ -3060,7 +3060,7 @@
 
 ### Defining first integrals by the Poisson bracket gives Poisson’s theorem
 
-**Remember:** A first integral has zero bracket with the Hamiltonian.
+**Remember:** A first integral of a Hamiltonian H is a smooth function F constant along all H-trajectories, equivalently having vanishing Poisson bracket {H, F} = 0.
 
 *True by definition.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids), 37J37, 70H33. arXiv math.SG, math-ph. Level 3: graduate.
 
@@ -3076,7 +3076,7 @@
 
 ### Defining leaves by Hamiltonian vector fields splits Poisson manifolds into symplectic leaves
 
-**Remember:** Wherever Hamiltonian flows can carry you, you stay inside one leaf.
+**Remember:** A symplectic leaf is a maximal connected immersed submanifold whose tangent spaces are spanned by Hamiltonian vector fields, where f acts as g ↦ {f, g}.
 
 *Makes the theorem clean to state or prove.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids), 53C12. arXiv math.SG, math.DG. Level 3: graduate.
 
@@ -3096,7 +3096,7 @@
 
 ### Defining Poisson bivectors by \[π,π\] = 0 makes \[π,−\] square to zero
 
-**Remember:** The double bracket is half the bracket with \[π,π\].
+**Remember:** A Poisson bivector is a bivector field π with vanishing Schouten–Nijenhuis self-bracket \[π, π\] = 0, extending the vector-field Lie bracket to multivectors.
 
 *True by definition. Confidence: medium.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids). arXiv math.SG. Level 3: graduate.
 
@@ -3114,7 +3114,7 @@
 
 ### Invariant functions give Poisson quotients
 
-**Remember:** Bracket invariant functions upstairs to get the bracket downstairs.
+**Remember:** A Poisson map preserves the Poisson bracket, and an invariant function under a group action is a smooth function constant on every orbit.
 
 *True by definition.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids). arXiv math.SG. Level 3: graduate.
 
@@ -3130,7 +3130,7 @@
 
 ### Left minus right invariant extensions of r are automatically multiplicative
 
-**Remember:** Left and right translations commute, so the cross terms cancel.
+**Remember:** The Sklyanin bivector rᴸ − rᴿ uses left- and right-invariant extensions of r ∈ 𝔤 ∧ 𝔤, and π is multiplicative when π(gh) adds g-left-translated π(h) to h-right-translated π(g).
 
 *True by definition.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids), 17B62. arXiv math.SG, math.QA. Level 3: graduate.
 
@@ -3149,7 +3149,7 @@
 
 ### Multiplicativity makes inversion antisymplectic
 
-**Remember:** Composing an arrow with its inverse adds their forms to zero.
+**Remember:** A symplectic groupoid is a Lie groupoid whose arrow space has a multiplicative symplectic form ω, meaning composition pulls ω back to the sum of the two factor pullbacks.
 
 *True by definition.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids). arXiv math.SG. Level 3: graduate.
 
@@ -3165,7 +3165,7 @@
 
 ### Multiplicativity makes the tangent space of a Poisson–Lie group a Lie bialgebra
 
-**Remember:** The cocycle condition is multiplicativity differentiated at the identity.
+**Remember:** A Lie bialgebra is a Lie algebra 𝔤 with a Lie bracket on 𝔤∗ whose transpose cobracket δ: 𝔤 → 𝔤 ∧ 𝔤 satisfies δ(\[x, y\]) = x·δ(y) − y·δ(x) under the adjoint action.
 
 *Makes the theorem clean to state or prove.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids), 17B62. arXiv math.SG, math.QA. Level 3: graduate.
 
@@ -3186,7 +3186,7 @@
 
 ### On a symplectic manifold Poisson cohomology is de Rham cohomology
 
-**Remember:** Poisson cohomology is the de Rham theory of the cotangent algebroid.
+**Remember:** Poisson cohomology is the cohomology of multivector fields under the Schouten bracket \[π, −\] for {f, g} = π(df, dg), equivalently cotangent Lie algebroid cohomology.
 
 *True by definition.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids), 53D05. arXiv math.SG, math.DG. Level 3: graduate.
 
@@ -3206,7 +3206,7 @@
 
 ### Poisson maps have coisotropic graphs
 
-**Remember:** Subtract the domain bracket and test on functions vanishing along the graph.
+**Remember:** A smooth map is Poisson when pullback preserves the product-rule Lie bracket, while a submanifold is coisotropic if brackets of local functions vanishing on it also vanish on it.
 
 *True by definition.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids). arXiv math.SG. Level 3: graduate.
 
@@ -3224,7 +3224,7 @@
 
 ### The Schouten form of Jacobi makes every bivector on a surface Poisson
 
-**Remember:** On a surface there are no trivectors, so nothing can break Jacobi.
+**Remember:** A bivector field π in the tangent bundle's second exterior power sets {f, g} = π(df, dg), forming a Poisson structure when its trivector \[π, π\] = 0, equivalent to Jacobi.
 
 *True by definition.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids), 17B63. arXiv math.SG, math.DG. Level 3: graduate.
 
@@ -3240,7 +3240,7 @@
 
 ### A momentum map is exactly an equivariantly closed extension of ω
 
-**Remember:** Add the momentum map, and ω becomes equivariantly closed.
+**Remember:** In the Cartan model, an equivariant form is a G-equivariant polynomial α from 𝔤 to forms, and it is equivariantly closed when (Dα)(ξ) = d(α(ξ)) − ξ⌟α(ξ) vanishes.
 
 *True by definition.* MSC 53D20 (Momentum maps; symplectic reduction), 55N91. arXiv math.SG, math.AT. Level 3: graduate.
 
@@ -3258,7 +3258,7 @@
 
 ### A perfect Lie algebra makes every symplectic action Hamiltonian
 
-**Remember:** A perfect Lie algebra is made of brackets, and brackets are Hamiltonian.
+**Remember:** A Lie algebra 𝔤 is perfect when every element is a sum of brackets, meaning 𝔤 = \[𝔤, 𝔤\].
 
 *Rules out counterexamples. Confidence: medium.* MSC 53D20 (Momentum maps; symplectic reduction), 17B56. arXiv math.SG, math.RT. Level 3: graduate.
 
@@ -3276,7 +3276,7 @@
 
 ### Building toric manifolds as reductions of ℂᵈ makes them Kähler
 
-**Remember:** Divide flat ℂᵈ by a unitary subtorus and Kähler survives.
+**Remember:** Delzant's construction reduces ℂᵈ symplectically by the kernel subtorus mapping the d-torus circles to the polytope's facet normals.
 
 *True by definition. Confidence: medium.* MSC 53D20 (Momentum maps; symplectic reduction), 14M25, 53C55. arXiv math.SG, math.AG. Level 3: graduate.
 
@@ -3294,7 +3294,7 @@
 
 ### Curvature is the moment map, so flat connections form a symplectic quotient
 
-**Remember:** Flat means zero moment map, so flat moduli are symplectic quotients.
+**Remember:** Hamiltonian reduction at zero divides the zero set μ⁻¹(0) of an equivariant moment map μ by the acting group.
 
 *Makes the theorem clean to state or prove.* MSC 53D20 (Momentum maps; symplectic reduction), 53D30. arXiv math.DG, math.SG. Level 3: graduate.
 
@@ -3314,7 +3314,7 @@
 
 ### Defining the symplectic cut as a reduction makes it symplectic automatically
 
-**Remember:** Cut by reducing X × ℂ, not by gluing by hand.
+**Remember:** Lerman's symplectic cut of (X, ω, μ) at level ε is the symplectic reduction of X × ℂ at level ε for the moment map μ(x) − \|z\|².
 
 *True by definition.* MSC 53D20 (Momentum maps; symplectic reduction). arXiv math.SG. Level 3: graduate.
 
@@ -3332,7 +3332,7 @@
 
 ### Dividing by the level's stabilizer makes reduction at nonzero values work
 
-**Remember:** Divide only by the symmetries that keep the level in place.
+**Remember:** For an equivariant momentum map μ, the reduced space at α ∈ 𝔤\* is μ⁻¹(α)/Gα, where Gα is the coadjoint stabilizer of α.
 
 *Rules out counterexamples.* MSC 53D20 (Momentum maps; symplectic reduction), 70H33. arXiv math.SG. Level 3: graduate.
 
@@ -3350,7 +3350,7 @@
 
 ### Equivariance makes the zero level invariant, unlike plane translations
 
-**Remember:** An equivariant momentum map moves exactly as the group moves.
+**Remember:** A momentum map μ: M → 𝔤\* satisfies d⟨μ, ξ⟩ = ω(ξ·p, ·), and is equivariant when μ(g·p) = Ad\*(g)μ(p) under the coadjoint action.
 
 *Rules out counterexamples.* MSC 53D20 (Momentum maps; symplectic reduction). arXiv math.SG. Level 3: graduate.
 
@@ -3368,7 +3368,7 @@
 
 ### Equivariant closedness makes the Duistermaat–Heckman formula a case of localization
 
-**Remember:** Exponentiate the equivariant symplectic form, then integrate over fixed points.
+**Remember:** For a Hamiltonian H of a circle action on (M, ω), the equivariant symplectic form is ω ± tH for the Lie algebra coordinate t.
 
 *True by definition.* MSC 53D20 (Momentum maps; symplectic reduction), 55N91. arXiv math.SG. Level 3: graduate.
 
@@ -3387,7 +3387,7 @@
 
 ### Equivariant momentum maps preserve brackets
 
-**Remember:** Move the point, and its momentum moves by the coadjoint action.
+**Remember:** An equivariant momentum map μ: M → 𝔤\* generates the action via d⟨μ, ξ⟩ = ω(ξ<sub>M</sub>, ·) and satisfies μ(gx) = Ad\*(g)μ(x).
 
 *Rules out counterexamples.* MSC 53D20 (Momentum maps; symplectic reduction), 70H33. arXiv math.SG, math.DS. Level 3: graduate.
 
@@ -3403,7 +3403,7 @@
 
 ### Free actions give smooth symplectic quotients
 
-**Remember:** Free symmetry removes the fixed points that can make a quotient singular.
+**Remember:** A group acts freely when only the identity fixes a point, while the zero reduced space of an equivariant momentum map μ is μ⁻¹(0)/G.
 
 *Rules out counterexamples.* MSC 53D20 (Momentum maps; symplectic reduction), 70H33. arXiv math.SG, math.DS. Level 3: graduate.
 
@@ -3421,7 +3421,7 @@
 
 ### Free reduction avoids quotient singularities
 
-**Remember:** Remove point stabilizers before taking the smooth symplectic quotient.
+**Remember:** The reduced space at a is μ⁻¹(a) modulo a's coadjoint stabilizer, which acts freely when only the identity fixes any point of μ⁻¹(a).
 
 *Rules out counterexamples.* MSC 53D20 (Momentum maps; symplectic reduction). arXiv math.SG. Level 3: graduate.
 
@@ -3439,7 +3439,7 @@
 
 ### Projection to a Cartan subalgebra is a moment map, giving Kostant convexity
 
-**Remember:** Projecting an orbit onto the torus is the torus moment map.
+**Remember:** For a maximal torus T of a compact connected group K, orthogonal projection from an adjoint orbit Ad(K)·X to 𝔱 is a torus moment map.
 
 *True by definition.* MSC 53D20 (Momentum maps; symplectic reduction), 22E46, 52B15. arXiv math.SG, math.RT. Level 3: graduate.
 
@@ -3458,7 +3458,7 @@
 
 ### Pushing Liouville measure forward makes toric volume the polytope's volume
 
-**Remember:** Measure a region of the polytope by the volume sitting above it.
+**Remember:** The Duistermaat–Heckman measure pushes forward the Liouville measure ωⁿ/n! by the moment map μ, assigning A the volume of μ⁻¹(A).
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D20 (Momentum maps; symplectic reduction), 52B11. arXiv math.SG. Level 3: graduate.
 
@@ -3477,7 +3477,7 @@
 
 ### Reduced forms carry Hamiltonian flows
 
-**Remember:** Pull back the form and energy to see that their flows agree.
+**Remember:** On a regular level set where the moment map's derivative is onto, the reduced form Ω is the unique two-form satisfying π\*Ω = i\*ω.
 
 *True by definition.* MSC 53D20 (Momentum maps; symplectic reduction). arXiv math.SG. Level 3: graduate.
 
@@ -3495,7 +3495,7 @@
 
 ### Requiring an effective half-dimensional torus lets the polytope classify
 
-**Remember:** Toric means a faithful torus of exactly half the dimension.
+**Remember:** A symplectic toric manifold is a compact connected symplectic 2n-manifold with an effective Hamiltonian action of an n-torus.
 
 *Rules out counterexamples. Confidence: medium.* MSC 53D20 (Momentum maps; symplectic reduction), 52B20. arXiv math.SG. Level 3: graduate.
 
@@ -3516,7 +3516,7 @@
 
 ### Requiring proper actions excludes irrational flows from symplectic reduction
 
-**Remember:** Proper actions keep orbits apart, so quotients stay Hausdorff.
+**Remember:** An action is proper when (g, p) ↦ (g·p, p) pulls compact sets back to compact sets, and a momentum map μ: M → 𝔤\* generates the action.
 
 *Rules out counterexamples.* MSC 53D20 (Momentum maps; symplectic reduction), 57S20. arXiv math.SG. Level 3: graduate.
 
@@ -3534,7 +3534,7 @@
 
 ### Seeing the diagonal as a moment map makes Schur–Horn a convexity theorem
 
-**Remember:** The diagonal of a Hermitian matrix is a torus moment map.
+**Remember:** Conjugation by diagonal unitaries on Hermitian matrices with fixed eigenvalues has moment map sending each matrix to its diagonal.
 
 *True by definition.* MSC 53D20 (Momentum maps; symplectic reduction), 15A42. arXiv math.SG. Level 3: graduate.
 
@@ -3553,7 +3553,7 @@
 
 ### Souriau's affine action makes every momentum map equivariant
 
-**Remember:** Shift the coadjoint action by the cocycle, and equivariance holds.
+**Remember:** Souriau's affine action on 𝔤\* is g·α = Ad\*(g)α + σ(g), using the point-independent cocycle σ(g) = μ(g·p) − Ad\*(g)μ(p).
 
 *True by definition.* MSC 53D20 (Momentum maps; symplectic reduction), 20J06. arXiv math.SG. Level 3: graduate.
 
@@ -3571,7 +3571,7 @@
 
 ### Testing convexity on lines turns connected moment fibres into convexity
 
-**Remember:** A set is convex when every line meets it in one piece.
+**Remember:** A set is convex when every line meets it in a connected set, and a torus moment map to ℝᵏ has components generating the action.
 
 *True by definition. Confidence: medium.* MSC 53D20 (Momentum maps; symplectic reduction), 52A20. arXiv math.SG. Level 3: graduate.
 
@@ -3590,7 +3590,7 @@
 
 ### The Delzant smoothness condition keeps toric spaces free of orbifold points
 
-**Remember:** At every corner, the edge vectors must generate the whole lattice.
+**Remember:** A Delzant polytope in ℝⁿ has n rational edges at every vertex whose primitive direction vectors form a basis of ℤⁿ.
 
 *Rules out counterexamples. Confidence: medium.* MSC 53D20 (Momentum maps; symplectic reduction), 52B20, 14M25. arXiv math.SG, math.CO. Level 3: graduate.
 
@@ -3609,7 +3609,7 @@
 
 ### The Kirillov–Kostant–Souriau form makes homogeneous Hamiltonian spaces cover coadjoint orbits
 
-**Remember:** On a coadjoint orbit, each point is its own momentum.
+**Remember:** The Kirillov–Kostant–Souriau form on a coadjoint orbit O ⊂ 𝔤\* is the unique symplectic form making the inclusion O → 𝔤\* a momentum map.
 
 *True by definition.* MSC 53D20 (Momentum maps; symplectic reduction), 22E60. arXiv math.SG, math.RT. Level 3: graduate.
 
@@ -3627,7 +3627,7 @@
 
 ### The momentum map equation makes Hamiltonian torus orbits isotropic
 
-**Remember:** Commuting symmetries move points along directions that ω cannot see.
+**Remember:** A Hamiltonian torus action has equivariant μ with d⟨μ, ξ⟩ = ω(ξ·p, ·); a submanifold is isotropic when ω vanishes on tangents.
 
 *Rules out counterexamples.* MSC 53D20 (Momentum maps; symplectic reduction), 57S15. arXiv math.SG. Level 3: graduate.
 
@@ -3645,7 +3645,7 @@
 
 ### Vanishing second Lie algebra cohomology makes momentum maps equivariant
 
-**Remember:** The failure of equivariance is a cohomology class, nothing more.
+**Remember:** A momentum map's non-equivariance cocycle c(ξ, η) = {⟨μ, ξ⟩, ⟨μ, η⟩} − ⟨μ, \[ξ, η\]⟩ is constant on connected M and lies in H²(𝔤; ℝ).
 
 *Makes the theorem clean to state or prove.* MSC 53D20 (Momentum maps; symplectic reduction), 17B56. arXiv math.SG. Level 3: graduate.
 
@@ -3666,7 +3666,7 @@
 
 ### With Hamiltonian actions, Noether's theorem takes one line
 
-**Remember:** A symmetry’s charge changes at the rate of its bracket with energy.
+**Remember:** A Hamiltonian Lie algebra action linearly assigns ξ to Φ(ξ) with {Φ(ξ), Φ(η)} = Φ(\[ξ, η\]), acting by the Hamiltonian field of Φ(ξ).
 
 *True by definition.* MSC 53D20 (Momentum maps; symplectic reduction), 70H33. arXiv math.SG, math.MP. Level 3: graduate.
 
@@ -3684,7 +3684,7 @@
 
 ### Exact symplectic maps lift to contact maps
 
-**Remember:** Add the primitive difference to height to cancel the error.
+**Remember:** A diffeomorphism φ of (M, dλ) is exact when φ\*λ = λ + dF globally, and the contactization M × ℝ carries the contact form dz − λ.
 
 *Rules out counterexamples.* MSC 53D22 (Canonical transformations in symplectic and contact geometry). arXiv math.SG. Level 3: graduate.
 
@@ -3700,7 +3700,7 @@
 
 ### Symplectic maps have Lagrangian graphs
 
-**Remember:** On a graph, the difference of the forms tests preservation.
+**Remember:** A Lagrangian submanifold is half-dimensional with ω = 0 on it, and on M × N the difference form is the pullback of ω<sub>N</sub> minus that of ω<sub>M</sub>.
 
 *True by definition.* MSC 53D22 (Canonical transformations in symplectic and contact geometry). arXiv math.SG. Level 3: graduate.
 
@@ -3716,7 +3716,7 @@
 
 ### Symplectomorphisms carry Hamiltonian motion to Hamiltonian motion
 
-**Remember:** Preserve the symplectic form and the transformed Hamiltonian determines the transported motion.
+**Remember:** A canonical transformation is a symplectomorphism, a diffeomorphism preserving the closed nondegenerate 2-form ω turning dH into X<sub>H</sub>.
 
 *True by definition.* MSC 53D22 (Canonical transformations in symplectic and contact geometry), 70H15. arXiv math.SG, math-ph. Level 3: graduate.
 
@@ -3734,7 +3734,7 @@
 
 ### The contact Legendre transform needs no convexity
 
-**Remember:** Swap position and slope, and the Legendrian survives.
+**Remember:** The contact Legendre transform maps (q, p, z) ↦ (p, q, p·q − z) on ℝ²ⁿ⁺¹ with form dz − p·dq, acting on f via {(q, df(q), f(q))}.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D22 (Canonical transformations in symplectic and contact geometry), 53D10. arXiv math.SG. Level 3: graduate.
 
@@ -3752,7 +3752,7 @@
 
 ### Capacities make uniform limits of symplectomorphisms symplectic
 
-**Remember:** A capacity only sees which sets fit inside which.
+**Remember:** A symplectic capacity on open U ⊂ ℝ²ⁿ is symplectically monotone, scales as c(λU) = λ²c(U), and equals π on unit ball and cylinder.
 
 *True by definition. Confidence: medium.* MSC 53D35 (Global theory of symplectic and contact manifolds), 57R17. arXiv math.SG. Level 3: graduate.
 
@@ -3771,7 +3771,7 @@
 
 ### Capacity normalization gives non-squeezing
 
-**Remember:** Volume misses the narrow cylinder, but a normalized capacity sees it.
+**Remember:** A normalized symplectic capacity is embedding-monotone, scales linearly with the form, and gives πr² on radius-r balls and cylinders.
 
 *True by definition.* MSC 53D35 (Global theory of symplectic and contact manifolds). arXiv math.SG. Level 3: graduate.
 
@@ -3787,7 +3787,7 @@
 
 ### Defining flux on isotopies makes Ham the kernel of a homomorphism
 
-**Remember:** Flux records how much area an isotopy sweeps across loops.
+**Remember:** Flux is the H¹(M; ℝ)-class of the time integral of ω(Xₜ, ·), and Hamiltonian maps join the identity via isotopies with exact ω(Xₜ, ·).
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D35 (Global theory of symplectic and contact manifolds), 53D22. arXiv math.SG. Level 3: graduate.
 
@@ -3805,7 +3805,7 @@
 
 ### Defining Gromov width by embedded balls makes it the smallest capacity
 
-**Remember:** Gromov width measures the biggest ball that fits inside.
+**Remember:** Gromov width is sup πr² for r-balls embedding symplectically in M; cylindrical capacity is inf πR² for M embedding into an R-cylinder.
 
 *True by definition. Confidence: medium.* MSC 53D35 (Global theory of symplectic and contact manifolds). arXiv math.SG. Level 3: graduate.
 
@@ -3824,7 +3824,7 @@
 
 ### Displacement energy makes Hofer's distance a true metric on ℝ²ⁿ
 
-**Remember:** Pushing a ball off itself always costs a definite energy.
+**Remember:** Hofer's norm is the infimal time integral of max H − min H, and displacement energy e(A) is the infimal Hofer norm of maps moving A off itself.
 
 *True by definition.* MSC 53D35 (Global theory of symplectic and contact manifolds), 53D22. arXiv math.SG. Level 3: graduate.
 
@@ -3843,7 +3843,7 @@
 
 ### Taking the cylinder over a symplectic plane keeps non-squeezing true
 
-**Remember:** The narrow waist must lie in a symplectic plane.
+**Remember:** The cylinder Z(R) is {x₁² + y₁² &lt; R²} in ℝ²ⁿ, where ω = Σ dxᵢ ∧ dyᵢ pairs x₁ and y₁ on a symplectic plane.
 
 *Rules out counterexamples.* MSC 53D35 (Global theory of symplectic and contact manifolds). arXiv math.SG. Level 3: graduate.
 
@@ -3861,7 +3861,7 @@
 
 ### The capacity axioms make every capacity continuous on convex bodies
 
-**Remember:** Two axioms pin a capacity between two scaled copies.
+**Remember:** A symplectic capacity is embedding-monotone, satisfies c(λU) = λ²c(U) when scaling domains by λ &gt; 0, and is finite on bounded domains.
 
 *True by definition. Confidence: medium.* MSC 53D35 (Global theory of symplectic and contact manifolds). arXiv math.SG. Level 3: graduate.
 
@@ -3879,7 +3879,7 @@
 
 ### A∞ relations make the Floer product associative
 
-**Remember:** Each A∞ relation is the boundary of a space of polygons.
+**Remember:** In the Fukaya category, maps μᵈ on Lagrangian submanifolds count holomorphic (d + 1)-gons, satisfying A∞ identities from breaking polygons in two.
 
 *True by definition. Confidence: medium.* MSC 53D37 (Symplectic aspects of mirror symmetry, homological mirror symmetry, and Fukaya category), 18G70. arXiv math.SG. Level 3: graduate.
 
@@ -3897,7 +3897,7 @@
 
 ### Exactness makes strip energy an action difference
 
-**Remember:** On an exact Lagrangian, area is read off from a function.
+**Remember:** A Lagrangian in (M, dθ) is exact when θ restricts to df for a function f, giving intersection points action f₁(p) − f₀(p).
 
 *Rules out counterexamples. Confidence: medium.* MSC 53D37 (Symplectic aspects of mirror symmetry, homological mirror symmetry, and Fukaya category), 53D12. arXiv math.SG. Level 3: graduate.
 
@@ -3915,7 +3915,7 @@
 
 ### Split-closure reduces mirror symmetry to generators
 
-**Remember:** Close under cones and summands, and generators determine everything.
+**Remember:** The split-closed derived category is the smallest enlargement of an A∞ category closed under cones, shifts, and direct summands.
 
 *Makes the theorem clean to state or prove.* MSC 53D37 (Symplectic aspects of mirror symmetry, homological mirror symmetry, and Fukaya category), 14J33, 18G80. arXiv math.SG, math.AG. Level 3: graduate.
 
@@ -3935,7 +3935,7 @@
 
 ### Broken cylinders compactify moduli spaces, so Floer's differential squares to zero
 
-**Remember:** The boundary of a family of cylinders is a broken cylinder.
+**Remember:** A broken Floer trajectory chains Floer cylinders end-to-end between orbits, and Floer's differential ∂ counts index-drop-1 cylinders up to ℝ-translation.
 
 *Makes the theorem clean to state or prove.* MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 57R58. arXiv math.SG. Level 3: graduate.
 
@@ -3953,7 +3953,7 @@
 
 ### Capping loops by disks makes the action single-valued and grades Floer homology
 
-**Remember:** A cap on each loop fixes its area and its index.
+**Remember:** A capped orbit pairs a contractible periodic orbit with a bounding disk, fixing its action via disk area and H and its Conley–Zehnder index via linearised winding.
 
 *True by definition. Confidence: medium.* MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 57R58. arXiv math.SG. Level 3: graduate.
 
@@ -3971,7 +3971,7 @@
 
 ### Counting connecting cylinders replaces the ill-posed gradient flow of the action
 
-**Remember:** Count cylinders between orbits instead of flowing the loop space.
+**Remember:** A Floer cylinder is a map ℝ × S¹ → M solving a Hamiltonian-perturbed Cauchy–Riemann equation for an ω-compatible J between two periodic orbits.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 57R58. arXiv math.SG. Level 3: graduate.
 
@@ -3989,7 +3989,7 @@
 
 ### Defining the action on loops makes periodic orbits its critical points
 
-**Remember:** Periodic orbits are the stationary points of one function on loops.
+**Remember:** The action functional of H sends a contractible loop with a bounding disk to minus the disk's symplectic area minus the time integral of H along the loop.
 
 *Makes the theorem clean to state or prove.* MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 37J46, 58E05. arXiv math.SG, math.DS. Level 3: graduate.
 
@@ -4008,7 +4008,7 @@
 
 ### Defining the spectral norm from spectral invariants bounds it by Hofer's norm
 
-**Remember:** Two spectral invariants, one of the map and one of its inverse.
+**Remember:** The spectral norm of φ is the infimum of c(\[M\], H) + c(\[M\], H̄) over H generating φ, using spectral invariants for H and its inverse H̄.
 
 *True by definition.* MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 53D35. arXiv math.SG. Level 3: graduate.
 
@@ -4027,7 +4027,7 @@
 
 ### Forbidding disks of nonzero area excludes the displaceable circle
 
-**Remember:** No area on disks means no disks to bubble off.
+**Remember:** A Lagrangian submanifold L of (M, ω) is symplectically aspherical when ω integrates to zero over every disk in M with boundary on L.
 
 *Rules out counterexamples.* MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 53D12. arXiv math.SG. Level 3: graduate.
 
@@ -4046,7 +4046,7 @@
 
 ### Graphs and the diagonal make Hamiltonian Floer theory a Lagrangian case
 
-**Remember:** A fixed point is where a graph crosses the diagonal.
+**Remember:** In (M × M, (−ω) ⊕ ω), both the diagonal Δ and the graph Γ = {(x, φ(x))} of a symplectomorphism φ are Lagrangian submanifolds.
 
 *True by definition.* MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 53D12. arXiv math.SG. Level 3: graduate.
 
@@ -4064,7 +4064,7 @@
 
 ### Intersection-point generators make Floer cohomology of displaceable Lagrangians vanish
 
-**Remember:** No intersection points, no generators, no Floer cohomology.
+**Remember:** Lagrangian Floer cohomology HF(L₀, L₁) is the homology of the complex generated by L₀ ∩ L₁ whose differential counts holomorphic strips with edges on L₀ and L₁.
 
 *True by definition.* MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 53D12. arXiv math.SG. Level 3: graduate.
 
@@ -4085,7 +4085,7 @@
 
 ### Nondegeneracy excludes torus maps with fewer fixed points than Betti numbers
 
-**Remember:** Transverse to the diagonal, every fixed point counts as one.
+**Remember:** A Hamiltonian diffeomorphism φ is nondegenerate when its graph meets the diagonal of M × M transversely, meaning 1 is no eigenvalue of dφ at any fixed point.
 
 *Rules out counterexamples.* MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 37J11, 37C25. arXiv math.SG, math.DS. Level 3: graduate.
 
@@ -4103,7 +4103,7 @@
 
 ### Normalizing Hamiltonians removes the constant shift from spectral invariants
 
-**Remember:** Fix the free constant, and the invariant belongs to the flow.
+**Remember:** A Hamiltonian H is normalized when ∫<sub>M</sub> H = 0 at all times, and the spectral invariant c(A, H) is the action level where class A first appears in filtered Floer homology.
 
 *Rules out counterexamples.* MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 37J11. arXiv math.SG. Level 3: graduate.
 
@@ -4122,7 +4122,7 @@
 
 ### Requiring Hamiltonian isotopy excludes the translated circle on the cylinder
 
-**Remember:** Hamiltonian motion sweeps no net area across any loop.
+**Remember:** A Hamiltonian isotopy is the flow of a time-dependent function via Hamilton's equations, so its flux in H¹(M; ℝ) measuring area swept by loops is zero.
 
 *Rules out counterexamples. Confidence: medium.* MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 53D12. arXiv math.SG. Level 3: graduate.
 
@@ -4140,7 +4140,7 @@
 
 ### Semipositivity keeps bad sphere bubbles out of Floer moduli spaces
 
-**Remember:** No positive-area spheres with slightly negative Chern number allowed.
+**Remember:** A closed 2n-dimensional symplectic manifold is semipositive when no sphere class A has ω(A) &gt; 0 and 3 − n ≤ c₁(A) &lt; 0.
 
 *Rules out counterexamples. Confidence: medium.* MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 53D45. arXiv math.SG. Level 3: graduate.
 
@@ -4160,7 +4160,7 @@
 
 ### Expanding Liouville flows bound Weinstein handle indices by half
 
-**Remember:** A flow that inflates ω must crush it on what it contracts.
+**Remember:** A Weinstein domain is a compact symplectic manifold with a Liouville vector field X that is gradient-like for a Morse function Ψ and whose time-t flow scales ω by eᵗ.
 
 *True by definition.* MSC 53D42 (Symplectic field theory; contact homology), 57R17. arXiv math.SG, math.GT. Level 3: graduate.
 
@@ -4178,7 +4178,7 @@
 
 ### Giving eᴬ degree 2c₁(A) makes the quantum product preserve degree
 
-**Remember:** Each curve class pays its Chern number in degree.
+**Remember:** The Novikov ring gives eᴬ degree 2c₁(A) for A ∈ H₂(X), and the small quantum product a ∗ b = Σ (a ∗ b)(A) eᴬ sums sphere counts in each class A.
 
 *True by definition.* MSC 53D45 (Gromov-Witten invariants, quantum cohomology, Frobenius manifolds), 14N35. arXiv math.SG, math.AG. Level 3: graduate.
 
@@ -4196,7 +4196,7 @@
 
 ### Monotonicity makes the quantum product a finite polynomial sum
 
-**Remember:** In a monotone manifold, degree controls area.
+**Remember:** A symplectic manifold is monotone when ω(A) = λ c₁(A) on every sphere class A for a single constant λ &gt; 0.
 
 *Rules out counterexamples. Confidence: medium.* MSC 53D45 (Gromov-Witten invariants, quantum cohomology, Frobenius manifolds). arXiv math.SG. Level 3: graduate.
 
@@ -4214,7 +4214,7 @@
 
 ### Semipositivity excludes negative multiple covers, so Gromov–Witten pseudocycles exist
 
-**Remember:** No sphere of small negative Chern number may carry positive area.
+**Remember:** A closed symplectic 2n-manifold is semipositive when no sphere class A has ω(A) &gt; 0 and 3 − n ≤ c₁(A) &lt; 0.
 
 *Rules out counterexamples.* MSC 53D45 (Gromov-Witten invariants, quantum cohomology, Frobenius manifolds), 32Q65. arXiv math.SG. Level 3: graduate.
 
@@ -4232,7 +4232,7 @@
 
 ### Tame almost complex structures make Gromov–Witten invariants deformation invariants
 
-**Remember:** Use any tame J; all of them lie in one contractible family.
+**Remember:** An almost complex structure J on (M, ω) is ω-tame when ω(v, Jv) &gt; 0 for all v ≠ 0, the structures used for Gromov–Witten curve counts.
 
 *Makes the theorem clean to state or prove.* MSC 53D45 (Gromov-Witten invariants, quantum cohomology, Frobenius manifolds), 32Q65. arXiv math.SG. Level 3: graduate.
 
@@ -4251,7 +4251,7 @@
 
 ### The big quantum product determines every genus-zero Gromov–Witten invariant
 
-**Remember:** Taylor coefficients of the big product are the invariants.
+**Remember:** On even cohomology H of X, the big quantum product at t ∈ H is defined by ⟨x ∘ₜ y, z⟩ = Σₙ Σ<sub>A</sub> (qᴬ/n!) GW<sub>0,n+3</sub><sup>X,A</sup>(x, y, z, t, …, t).
 
 *True by definition.* MSC 53D45 (Gromov-Witten invariants, quantum cohomology, Frobenius manifolds), 14N35. arXiv math.AG, math.SG. Level 3: graduate.
 
@@ -4269,7 +4269,7 @@
 
 ### The Novikov finiteness condition makes the quantum product well defined
 
-**Remember:** Allow infinitely many curve classes, but only finitely many below each energy.
+**Remember:** The Novikov ring of (X, ω) consists of formal sums Σ λ(A)eᴬ over A ∈ H₂(X) with only finitely many nonzero terms satisfying ω(A) ≤ C for each C ∈ ℝ.
 
 *Makes the theorem clean to state or prove.* MSC 53D45 (Gromov-Witten invariants, quantum cohomology, Frobenius manifolds), 14N35. arXiv math.SG, math.AG. Level 3: graduate.
 
@@ -4288,7 +4288,7 @@
 
 ### Third-derivative quantum products are commutative and keep the pairing invariant
 
-**Remember:** Mixed partial derivatives commute, so the quantum product does too.
+**Remember:** The big quantum product on the cohomology of X is defined from the genus-zero Gromov–Witten potential Φ and Poincaré pairing by (a ∘ b, c) = ∂<sub>a</sub> ∂<sub>b</sub> ∂<sub>c</sub> Φ.
 
 *True by definition.* MSC 53D45 (Gromov-Witten invariants, quantum cohomology, Frobenius manifolds), 14N35. arXiv math.AG, math.SG. Level 3: graduate.
 
@@ -4306,7 +4306,7 @@
 
 ### Zero area recovers cup multiplication
 
-**Remember:** Discard positive area to recover the cup product.
+**Remember:** The small quantum product ⋆ is defined via Poincaré pairing ⟨a ⋆ b, c⟩ = ∑ GW<sub>A</sub>(a, b, c) T<sup>ω(A)</sup>, summing genus-zero 3-point sphere counts over curve classes A.
 
 *True by definition.* MSC 53D45 (Gromov-Witten invariants, quantum cohomology, Frobenius manifolds), 14N35. arXiv math.SG. Level 3: graduate.
 
@@ -4322,7 +4322,7 @@
 
 ### A Kähler polarization makes the Heisenberg representation irreducible
 
-**Remember:** Holomorphy halves the variables, from phase space to configuration space.
+**Remember:** The Segal–Bargmann space, the quantum space of the Kähler polarization of ℂⁿ, consists of holomorphic functions on ℂⁿ square-integrable against a Gaussian weight.
 
 *Rules out counterexamples.* MSC 53D50 (Geometric quantization), 81S10, 81R30. arXiv math-ph, math.SG. Level 3: graduate.
 
@@ -4340,7 +4340,7 @@
 
 ### Berezin quantization is positive, Weyl quantization is not
 
-**Remember:** Averaging projections with positive weights can only give positive operators.
+**Remember:** Berezin quantization sends a function f on (M, μ) to Q(f) = ∫ f q dμ, where q assigns rank-one orthogonal projections integrating weakly to the identity I.
 
 *Rules out counterexamples.* MSC 53D50 (Geometric quantization), 53D55, 81S10. arXiv math.SG. Level 3: graduate.
 
@@ -4360,7 +4360,7 @@
 
 ### Bohr–Sommerfeld leaves turn the old quantum rule into trivial holonomy
 
-**Remember:** A Bohr–Sommerfeld leaf is where the prequantum phase closes up.
+**Remember:** A Bohr–Sommerfeld leaf is a Lagrangian submanifold on which the prequantum line bundle's connection has trivial holonomy.
 
 *True by definition. Confidence: medium.* MSC 53D50 (Geometric quantization), 53D12, 37J35. arXiv math.SG, math-ph. Level 3: graduate.
 
@@ -4380,7 +4380,7 @@
 
 ### Defining metaplectic operators by intertwining makes them a circle extension
 
-**Remember:** A metaplectic operator turns W into W twisted by g.
+**Remember:** A metaplectic operator for a linear symplectic map g is a unitary operator U intertwining the Heisenberg representation W via U W(v) U⁻¹ = W(gv) for all v.
 
 *True by definition.* MSC 53D50 (Geometric quantization), 81S10, 22E46. arXiv math.SG, math-ph. Level 3: graduate.
 
@@ -4399,7 +4399,7 @@
 
 ### Half-forms give real polarizations a nonzero Hilbert space
 
-**Remember:** Integrate states over the leaf space, not over phase space.
+**Remember:** In a real polarization by Lagrangian leaves, a half-form state is a leafwise covariantly constant section times a leaf-space half-form, giving a density to integrate.
 
 *Rules out counterexamples.* MSC 53D50 (Geometric quantization), 81S10. arXiv math.SG, math-ph. Level 3: graduate.
 
@@ -4419,7 +4419,7 @@
 
 ### Half-forms give the quantum harmonic oscillator its ground-state energy
 
-**Remember:** A square root of dz carries the missing half quantum.
+**Remember:** The half-form correction tensors the prequantum bundle with a square root of the polarization's canonical bundle of n-forms on 2n-dimensional phase space.
 
 *Rules out counterexamples.* MSC 53D50 (Geometric quantization), 81S10. arXiv math.SG, math-ph. Level 3: graduate.
 
@@ -4437,7 +4437,7 @@
 
 ### Holomorphic sections make the Borel–Weil representations visibly irreducible
 
-**Remember:** Holomorphic sections are pinned down by one open orbit.
+**Remember:** For complexified compact connected G with Borel subgroup B, Kähler quantization at integral weight λ is the space of holomorphic sections of L(λ) on G/B.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D50 (Geometric quantization), 22E46, 14M15. arXiv math.RT, math.SG. Level 3: graduate.
 
@@ -4453,7 +4453,7 @@
 
 ### Integrality on the sphere makes spin come in half-integers
 
-**Remember:** Each 2πħ of area on the sphere buys one more state.
+**Remember:** The Kähler quantization of a symplectic sphere is the holomorphic sections of its prequantum line bundle, which exists only when the area equals 2πħk for integer k.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D50 (Geometric quantization), 81S10, 22E46. arXiv math.SG, math-ph. Level 3: graduate.
 
@@ -4473,7 +4473,7 @@
 
 ### Prequantum curvature turns Poisson brackets into operator commutators
 
-**Remember:** Curvature supplies the term that makes the commutator agree with the bracket.
+**Remember:** A prequantum line bundle over (M, ω) has a unitary connection ∇ of curvature iω/ħ, quantizing smooth f to Q(f) = −iħ∇<sub>X(f)</sub> + f where ι(X(f))ω = df.
 
 *True by definition. Confidence: medium.* MSC 53D50 (Geometric quantization), 81S10. arXiv math.SG, math-ph. Level 3: graduate.
 
@@ -4489,7 +4489,7 @@
 
 ### Enveloping algebras give Gutt star products
 
-**Remember:** Borrow the product of the enveloping algebra; associativity comes free.
+**Remember:** The Gutt product on polynomials on 𝔤\* is f ⋆ g = σ⁻¹(σ(f)σ(g)), transporting multiplication from the formal enveloping algebra xy − yx = ħ\[x, y\] via symmetrization σ.
 
 *True by definition.* MSC 53D55 (Deformation quantization, star products), 17B35, 17B63. arXiv math.QA. Level 3: graduate.
 
@@ -4509,7 +4509,7 @@
 
 ### First-order Dirac rule evades Groenewold–van Hove
 
-**Remember:** Exact Dirac quantization fails, but Dirac's rule up to higher order works.
+**Remember:** A differential star product is a unital associative formal product fg + ∑ ħᵏBₖ(f, g) of bidifferential operators, quantizing { , } when B₁(f, g) − B₁(g, f) = i{f, g}.
 
 *Rules out counterexamples.* MSC 53D55 (Deformation quantization, star products), 81S10. arXiv math.SG, math.QA. Level 3: graduate.
 
@@ -4527,7 +4527,7 @@
 
 ### Hochschild–Kostant–Rosenberg makes first-order terms bivector fields
 
-**Remember:** A cocycle’s symmetric part is a coboundary, so gauge it away.
+**Remember:** A bidifferential B is a Hochschild 2-cocycle if fB(g,h) − B(fg,h) + B(f,gh) − B(f,g)h = 0, and a differential operator D has coboundary fD(g) − D(fg) + D(f)g.
 
 *Makes the theorem clean to state or prove.* MSC 53D55 (Deformation quantization, star products), 16E40. arXiv math.QA. Level 3: graduate.
 
@@ -4547,7 +4547,7 @@
 
 ### Star-product commutators give Poisson brackets
 
-**Remember:** The leading term of a commutator inherits every commutator identity.
+**Remember:** A star product associatively deforms fg on C∞(M)\[\[ħ\]\] with bilinear ħ-terms, whose ħ-commutator is the bracket B₁(f,g) − B₁(g,f).
 
 *True by definition.* MSC 53D55 (Deformation quantization, star products), 17B63. arXiv math.QA, math.SG. Level 3: graduate.
 
@@ -4565,7 +4565,7 @@
 
 ### Symmetric shifts make Wick and Moyal products equivalent
 
-**Remember:** Symmetric parts change only the gauge, never the algebra.
+**Remember:** The tensor star product m exp(ħπⁱʲ∂ᵢ ⊗ ∂ⱼ)(f ⊗ g) yields the Moyal product for antisymmetric π and a Wick product when π adds a complex symmetric part.
 
 *True by definition.* MSC 53D55 (Deformation quantization, star products), 81S30. arXiv math.QA, math.SG. Level 3: graduate.
 
@@ -4583,7 +4583,7 @@
 
 ### Embeddedness excludes every curve-shortening singularity except shrinking to a round point
 
-**Remember:** No crossings, so nothing pinches off before the end.
+**Remember:** Curve-shortening flow moves a plane curve along its curvature vector at curvature speed, and an embedded curve has no self-crossings.
 
 *Rules out counterexamples.* MSC 53E10 (Flows related to mean curvature), 35K55. arXiv math.DG, math.AP. Level 3: graduate.
 
@@ -4603,7 +4603,7 @@
 
 ### Mean curvature flow moves position by a heat equation, bounding its lifetime
 
-**Remember:** Each coordinate of a moving surface is a temperature.
+**Remember:** Mean curvature flow evolves a closed hypersurface F in ℝⁿ⁺¹ by ∂F/∂t = ΔF, where the induced Laplacian ΔF gives the mean curvature vector.
 
 *True by definition.* MSC 53E10 (Flows related to mean curvature), 35K55. arXiv math.DG, math.AP. Level 3: graduate.
 
@@ -4621,7 +4621,7 @@
 
 ### The DeTurck term makes Ricci flow strictly parabolic, giving short-time existence
 
-**Remember:** Fix a gauge for time, and Ricci flow becomes a heat equation.
+**Remember:** Ricci flow solves ∂g/∂t = −2 Ric(g), and Ricci–DeTurck flow adds the Lie derivative of g along the traced connection difference to a fixed metric.
 
 *Makes the theorem clean to state or prove.* MSC 53E20 (Ricci flows), 53C21, 35K59. arXiv math.DG, math.AP. Level 3: graduate.
 
@@ -4639,7 +4639,7 @@
 
 ### Weierstrass data make symmetry an integral test
 
-**Remember:** Match the derivative everywhere and the position at one point.
+**Remember:** Weierstrass data Φ are nowhere-zero holomorphic differentials whose squares sum to zero and real parts have zero loop integrals, symmetric when g\*Φ = gΦ.
 
 *Makes the theorem clean to state or prove.* MSC 53A10 (Minimal surfaces in differential geometry, surfaces with prescribed mean curvature), 58E12. arXiv math.DG. Level 4: research.
 
@@ -4657,7 +4657,7 @@
 
 ### Holonomy determines connection symmetries
 
-**Remember:** One fiber value extends exactly when it commutes with every loop.
+**Remember:** A gauge symmetry is a bundle automorphism commuting with all parallel transport, and the holonomy group at a point consists of based loop transports.
 
 *True by definition.* MSC 53C05 (Connections (general theory)), 58D05. arXiv math.DG. Level 4: research.
 
@@ -4675,7 +4675,7 @@
 
 ### Thin homotopy makes parallel transport a functor on paths
 
-**Remember:** Paths that differ by sweeping no area give the same transport.
+**Remember:** Two paths are thinly homotopic via a fixed-endpoint rank ≤ 1 homotopy, and the path groupoid composes paths constant near endpoints modulo thin homotopy.
 
 *Makes the theorem clean to state or prove.* MSC 53C05 (Connections (general theory)), 58H05. arXiv math.DG, math.CT. Level 4: research.
 
@@ -4694,7 +4694,7 @@
 
 ### Closed Spin(7) forms ensure Yang–Mills
 
-**Remember:** Close the four-form and the Bianchi identity takes over.
+**Remember:** A Spin(7) structure on an 8-manifold is a pointwise Cayley 4-form Φ fixing a metric and ⋆, and a Spin(7) instanton has curvature Φ ∧ F = −⋆F.
 
 *Rules out counterexamples.* MSC 53C07 (Special connections and metrics on vector bundles (Hermite-Einstein, Yang-Mills)). arXiv math.DG, math-ph. Level 4: research.
 
@@ -4710,7 +4710,7 @@
 
 ### Coulomb gauges turn curvature bounds into compactness of connections
 
-**Remember:** Fix the gauge, and curvature controls the whole connection.
+**Remember:** A connection d + a is in Coulomb gauge if d\*a = 0, reachable for small Lⁿᐟ² curvature with W¹,ᵖ norm of a bounded by Lᵖ curvature for n/2 ≤ p &lt; n.
 
 *Makes the theorem clean to state or prove.* MSC 53C07 (Special connections and metrics on vector bundles (Hermite-Einstein, Yang-Mills)), 58E15, 81T13. arXiv math.DG, math.AP. Level 4: research.
 
@@ -4728,7 +4728,7 @@
 
 ### Ideal instantons retain lost charge
 
-**Remember:** Keep the missing charge at the points where curvature concentrates.
+**Remember:** An ideal instanton of charge k is an SU(2) connection with ⋆F = −F plus finitely many positively weighted points whose integer weights and second Chern number sum to k.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53C07 (Special connections and metrics on vector bundles (Hermite-Einstein, Yang-Mills)). arXiv math.DG, math-ph. Level 4: research.
 
@@ -4746,7 +4746,7 @@
 
 ### Laurent coefficients test flatness
 
-**Remember:** Put each equation in its own power of the parameter.
+**Remember:** On a complex vector bundle, a connection D and endomorphism one-forms φ, ψ define the associated family D(ε) = D + ε⁻¹φ + εψ for nonzero ε ∈ ℂ.
 
 *Makes the theorem clean to state or prove.* MSC 53C07 (Special connections and metrics on vector bundles (Hermite-Einstein, Yang-Mills)). arXiv math.DG, math-ph. Level 4: research.
 
@@ -4764,7 +4764,7 @@
 
 ### Odd degree excludes reducible projectively flat connections
 
-**Remember:** Two parallel lines of equal degree cannot have odd total degree.
+**Remember:** On a connected closed 3-manifold, a rank-2 unitary bundle is admissible if its determinant has odd degree on a closed embedded surface, and projectively flat if curvature is scalar.
 
 *Rules out counterexamples. Confidence: medium.* MSC 53C07 (Special connections and metrics on vector bundles (Hermite-Einstein, Yang-Mills)). arXiv math.DG, math-ph. Level 4: research.
 
@@ -4782,7 +4782,7 @@
 
 ### One charge adds eight virtual dimensions
 
-**Remember:** The index formula grows by eight with each unit of charge.
+**Remember:** At an anti-self-dual connection A, the virtual dimension is the real Fredholm index of dₐ\* ⊕ dₐ⁺ acting on adjoint-valued one-forms.
 
 *Makes the theorem clean to state or prove.* MSC 53C07 (Special connections and metrics on vector bundles (Hermite-Einstein, Yang-Mills)). arXiv math.DG, math-ph. Level 4: research.
 
@@ -4800,7 +4800,7 @@
 
 ### A Chern–Simons 2-curving computes Pontryagin curvature
 
-**Remember:** The derivative of the 2-curving is the characteristic form.
+**Remember:** A 2-curving is the local 3-form differentiating to a circle 2-gerbe's curvature, taken as minus the spin Chern–Simons form for the Chern–Simons 2-gerbe.
 
 *True by definition.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG, math.CT. Level 4: research.
 
@@ -4818,7 +4818,7 @@
 
 ### Absolute products preserve compact support
 
-**Remember:** One relative factor keeps the product relative.
+**Remember:** A degree-n compactly supported differential character is a relative character on (X, X∖K) for compact K, with cochains and curvature vanishing on X∖K.
 
 *True by definition. Confidence: medium.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.AT, math.DG. Level 4: research.
 
@@ -4836,7 +4836,7 @@
 
 ### Bott connections give secondary Pontryagin classes
 
-**Remember:** Leafwise brackets kill high curvature, leaving a flat secondary class.
+**Remember:** A Bott connection on a foliation's normal bundle TM/L differentiates along leaf vectors X ∈ L by the bracket ∇ₓȲ = \[X,Y\] modulo L.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters), 57R30. arXiv math.DG, math.AT. Level 4: research.
 
@@ -4857,7 +4857,7 @@
 
 ### Characteristic refinements multiply
 
-**Remember:** Multiply the two prescribed projections and use uniqueness.
+**Remember:** The Cheeger–Simons refinement of (P, u) is the unique pullback-natural differential character assignment per connection having curvature P(Ω) and integral class u.
 
 *True by definition. Confidence: medium.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG, math.AT. Level 4: research.
 
@@ -4875,7 +4875,7 @@
 
 ### Circle integration computes transgression curvature
 
-**Remember:** Curvature passes through integration along the circle.
+**Remember:** Transgression pulls a gerbe's degree-3 differential cohomology class back along loop evaluation and integrates over S¹, giving a line bundle with connection on loop space.
 
 *True by definition.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 4: research.
 
@@ -4894,7 +4894,7 @@
 
 ### Circle integration gives line bundles
 
-**Remember:** Integrate a gerbe over the circle to get a line bundle.
+**Remember:** Transgression along a loop family X × S¹ → M pulls a differential cohomology class on M back and integrates over the oriented circle, lowering degree by one.
 
 *Makes the theorem clean to state or prove.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 4: research.
 
@@ -4913,7 +4913,7 @@
 
 ### Closed fibers permit integration
 
-**Remember:** A closed fiber adds no boundary to a product cycle.
+**Remember:** Fiber integration of a differential character h on X × F over closed oriented F sends cycles z to h(z × u) using a fundamental cycle u of F.
 
 *Rules out counterexamples.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 4: research.
 
@@ -4935,7 +4935,7 @@
 
 ### Cochains give differential characters
 
-**Remember:** Reduce the real cochain modulo integers, and the integral part vanishes.
+**Remember:** A degree-n differential cocycle (c, ω, h) obeys h(∂σ) = ∫\_σ ω − c(σ), giving a differential character sending boundaries to curvature integrals mod ℤ.
 
 *True by definition.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 4: research.
 
@@ -4955,7 +4955,7 @@
 
 ### Cocycle pairing gives surface holonomy
 
-**Remember:** Holonomy is the character read on the surface's fundamental cycle.
+**Remember:** A gerbe with connection gives a 2-cycle character h with h(∂c) = ∫<sub>c</sub> H mod ℤ, and a closed surface map f has holonomy f\*h on its fundamental cycle.
 
 *True by definition. Confidence: medium.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 4: research.
 
@@ -4974,7 +4974,7 @@
 
 ### Compact support requires relative periods
 
-**Remember:** Chains ending outside K are cycles, so their periods are integers.
+**Remember:** A compactly supported degree-n character maps (X, X∖K) relative (n−1)-cycles to ℝ/ℤ as K grows, with curvature ω vanishing off K and h(∂c) = ∫<sub>c</sub> ω mod ℤ.
 
 *Rules out counterexamples. Confidence: medium.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.AT, math.DG. Level 4: research.
 
@@ -4992,7 +4992,7 @@
 
 ### Compact support retains data at infinity
 
-**Remember:** A path from end to end counts only relative to infinity.
+**Remember:** A compactly supported degree-2 character maps relative 1-cycles of (X, X∖K), including paths ending outside K, to ℝ/ℤ matching curvature integrals on boundaries.
 
 *True by definition. Confidence: medium.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.AT, math.DG. Level 4: research.
 
@@ -5010,7 +5010,7 @@
 
 ### Curving adjusts the Chern character
 
-**Remember:** exp(−B) cancels what each line adds to the Chern character.
+**Remember:** For a gerbe module twisting on overlaps by line bundles, local 2-forms B differing by line curvatures over 2πi give the adjusted Chern character exp(−B) ∧ tr exp(F/2πi).
 
 *True by definition.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 4: research.
 
@@ -5029,7 +5029,7 @@
 
 ### Deligne squares define Chern–Simons
 
-**Remember:** Square the differential class, then evaluate on the fundamental cycle.
+**Remember:** The Deligne square of a unitary line bundle with connection is its self-product, a degree-4 differential character on 3-cycles with squared curvature form.
 
 *Makes the theorem clean to state or prove.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 4: research.
 
@@ -5049,7 +5049,7 @@
 
 ### Fake flatness permits surface transport
 
-**Remember:** The surface label must equal the curvature around its edges.
+**Remember:** For a Lie crossed module t: H → G, a Lie-algebra 1-form A and 2-form B form a fake flat pair (A, B) when t sends B to the curvature dA + ½\[A,A\].
 
 *Rules out counterexamples.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters), 18N10. arXiv math.DG, math.CT. Level 4: research.
 
@@ -5067,7 +5067,7 @@
 
 ### Finite holonomy determines the secondary class
 
-**Remember:** The secondary class is a Bockstein lift of minus u.
+**Remember:** A flat bundle has loop-transport holonomy group H, and its secondary class for an invariant-polynomial integral class u is u's differential refinement at zero curvature.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.AT, math.DG. Level 4: research.
 
@@ -5085,7 +5085,7 @@
 
 ### Flat gerbes measure differential string choices
 
-**Remember:** Two paths to zero differ by a loop at zero.
+**Remember:** An untwisted differential string structure on a spin bundle with connection is a path in the 2-gerbe classifying space from its differential half-Pontryagin cocycle to zero.
 
 *True by definition.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters), 57R15. arXiv math.CT, math.DG. Level 4: research.
 
@@ -5103,7 +5103,7 @@
 
 ### Form multiplication forces cup products
 
-**Remember:** Wedge the curvatures, and let forms act through curvature.
+**Remember:** A compatible product in ordinary differential cohomology satisfies R(xy) = R(x) ∧ R(y) for curvature R and a(α)x = a(α ∧ R(x)) for form classes a(α).
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG, math.AT. Level 4: research.
 
@@ -5121,7 +5121,7 @@
 
 ### Fusion recovers lost gerbes
 
-**Remember:** Fusion remembers how three paths fit together.
+**Remember:** A fusion circle bundle on loop space has associative isomorphisms L(a,b) ⊗ L(b,c) → L(a,c) on endpoint-sharing paths, preserved by a connection swapping factors on half-rotation.
 
 *Rules out counterexamples.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 4: research.
 
@@ -5139,7 +5139,7 @@
 
 ### Geometric string structures give Pontryagin primitives
 
-**Remember:** Trivialize the 2-gerbe with connection and keep its global three-form.
+**Remember:** A geometric string structure for a spin connection trivializes its Chern–Simons 2-gerbe with connection to a trivial 2-gerbe having global 3-curving C and curvature dC.
 
 *True by definition.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters), 57R15. arXiv math.DG, math.CT. Level 4: research.
 
@@ -5157,7 +5157,7 @@
 
 ### Gerbe automorphisms are flat line bundles
 
-**Remember:** A symmetry fixing the curving is a flat line bundle.
+**Remember:** A connection- and curving-preserving gerbe symmetry is local closed real 1-forms aᵢ and circle cocycles gᵢⱼ with gᵢⱼgⱼₖ = gᵢₖ and aⱼ − aᵢ = gᵢⱼ⁻¹dgᵢⱼ/(2πi).
 
 *True by definition. Confidence: medium.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 4: research.
 
@@ -5176,7 +5176,7 @@
 
 ### Gerbe multiplication builds a bundle 2-gerbe
 
-**Remember:** The fiber difference map turns gerbe multiplication into gluing.
+**Remember:** A multiplicative gerbe on a group G is a circle gerbe 𝒢 with isomorphisms 𝒢<sub>g</sub> ⊗ 𝒢<sub>h</sub> ≅ 𝒢<sub>gh</sub> whose triple associator satisfies the four-factor pentagon identity.
 
 *True by definition.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters), 18N10. arXiv math.DG, math.CT. Level 4: research.
 
@@ -5194,7 +5194,7 @@
 
 ### Higher refined classes stay constant along flat paths
 
-**Remember:** Boundaries are priced by P(F), and dt squared is zero.
+**Remember:** A Cheeger–Simons character maps cycles to ℝ/ℤ and sends the boundary of c to ∫<sub>c</sub> P(F) mod ℤ for curvature F and invariant polynomial P.
 
 *Rules out counterexamples. Confidence: medium.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG, math.AT. Level 4: research.
 
@@ -5212,7 +5212,7 @@
 
 ### Jandl structures allow unoriented holonomy
 
-**Remember:** Reverse the orientation and dualize the gerbe.
+**Remember:** A Jandl structure on a gerbe 𝒢 with involution k is a connection-preserving isomorphism from k\*𝒢 to the dual gerbe that squares to the identity via a 2-isomorphism.
 
 *Rules out counterexamples.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 4: research.
 
@@ -5230,7 +5230,7 @@
 
 ### Locally constant coefficients classify flat gerbes
 
-**Remember:** At zero curvature, only locally constant transition data survive.
+**Remember:** A circle gerbe with connection is flat when its 3-curvature vanishes, meaning its local 2-forms are closed.
 
 *Makes the theorem clean to state or prove.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters), 18F20. arXiv math.DG, math.CT. Level 4: research.
 
@@ -5248,7 +5248,7 @@
 
 ### Loop transport computes torus holonomy
 
-**Remember:** A loop of loops sweeps the torus seen by the gerbe.
+**Remember:** Transgression builds a circle bundle with connection on loop space by pulling the gerbe's differential class back along evaluation and integrating over the circle.
 
 *True by definition.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 4: research.
 
@@ -5266,7 +5266,7 @@
 
 ### Multiplicative gerbes give product holonomy
 
-**Remember:** The product gerbe splits into two factors plus a 2-form correction.
+**Remember:** A multiplicative structure on a Lie-group gerbe 𝒢 is a connection-preserving isomorphism m\*𝒢 → p₁\*𝒢 ⊗ p₂\*𝒢 ⊗ I(ρ) for a real 2-form ρ, associative up to isomorphism.
 
 *True by definition.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 4: research.
 
@@ -5285,7 +5285,7 @@
 
 ### Rational coefficients kill flat cross terms
 
-**Remember:** Rationally, flat classes multiply to zero, leaving only the linear term.
+**Remember:** The degree-2r differential Chern character is the r-th Newton polynomial in rationalized differential Chern classes divided by r!, giving an ℝ/ℚ class when flat.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG, math.AT. Level 4: research.
 
@@ -5303,7 +5303,7 @@
 
 ### Rigid connections give one curvature class
 
-**Remember:** The 4-curvature always represents the 2-gerbe's real characteristic class.
+**Remember:** The 4-curvature of a rigid connection on a bundle 2-gerbe over a cover π with 3-form 2-curving C is the unique base form Ω with π\*Ω = dC.
 
 *Makes the theorem clean to state or prove.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG, math.CT. Level 4: research.
 
@@ -5321,7 +5321,7 @@
 
 ### Secondary Chern characters satisfy fiber transfer
 
-**Remember:** Take the real secondary class in each degree and alternate signs.
+**Remember:** The real secondary character of a flat complex bundle takes the ℝ/ℚ real part of its Cheeger–Chern–Simons class, summed with signs (−1)ʲ across graded degrees j.
 
 *Makes the theorem clean to state or prove.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG, math.AT. Level 4: research.
 
@@ -5339,7 +5339,7 @@
 
 ### Smooth duals exclude point evaluations
 
-**Remember:** The dual must pair with forms by integration, not by sampling.
+**Remember:** A homomorphism from degree-k characters on a closed oriented n-manifold to ℝ/ℤ is smooth if it integrates each integration (k−1)-form wedged with a fixed smooth (n−k+1)-form.
 
 *Rules out counterexamples. Confidence: medium.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.AT, math.DG. Level 4: research.
 
@@ -5357,7 +5357,7 @@
 
 ### Thin loops constrain transgression connections
 
-**Remember:** Thin tori carry no phase, and thin homotopies keep it.
+**Remember:** A connection on a circle bundle over loop space is superficial if it has holonomy 1 on rank ≤ 1 loops of loops and invariant holonomy under rank ≤ 2 homotopies.
 
 *Rules out counterexamples.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 4: research.
 
@@ -5375,7 +5375,7 @@
 
 ### Transgression lines hold boundary holonomy
 
-**Remember:** Points of the line are trivializations of the gerbe on the loop.
+**Remember:** The transgression line of a circle gerbe assigns each smooth loop a complex line whose unit vectors are connection-preserving trivializations with zero curving.
 
 *Makes the theorem clean to state or prove.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG. Level 4: research.
 
@@ -5395,7 +5395,7 @@
 
 ### Translation symmetries of a gerbe model String
 
-**Remember:** String is the 2-group of translations that lift to the gerbe.
+**Remember:** The symmetry 2-group of a basic circle gerbe generating H³(G; ℤ) has objects pairing g ∈ G with an isomorphism from the g-translate to the gerbe.
 
 *Makes the theorem clean to state or prove.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters), 18N10. arXiv math.CT, math.DG. Level 4: research.
 
@@ -5413,7 +5413,7 @@
 
 ### Universal differential classes commute with pullback
 
-**Remember:** Pull back one differential class to every bundle with connection.
+**Remember:** A universal differential characteristic class for compact G maps the stack of G-bundles with connection to differential cohomology, refining an even positive integral class.
 
 *True by definition.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG, math.CT. Level 4: research.
 
@@ -5431,7 +5431,7 @@
 
 ### Whitney sums multiply differential Chern classes
 
-**Remember:** A natural character is fixed by its curvature and Chern class.
+**Remember:** Differential Chern classes naturally map Hermitian bundles with unitary connection to differential characters with Chern curvature forms and ordinary Chern classes.
 
 *True by definition. Confidence: medium.* MSC 53C08 (Differential geometric aspects of gerbes and differential characters). arXiv math.DG, math.AT. Level 4: research.
 
@@ -5449,7 +5449,7 @@
 
 ### Singular foliations as modules of vector fields always have holonomy groupoids
 
-**Remember:** Remember the vector fields, not only the leaves.
+**Remember:** A singular foliation on M is a locally finitely generated, Lie-bracket-closed C∞(M)-submodule of compactly supported smooth vector fields.
 
 *Makes the theorem clean to state or prove.* MSC 53C12 (Foliations (differential geometric aspects)), 58H05. arXiv math.DG. Level 4: research.
 
@@ -5468,7 +5468,7 @@
 
 ### Distributional Ricci curvature lets the splitting theorem hold for C¹ metrics
 
-**Remember:** Curvature tested against bump functions keeps its sign for C¹ metrics.
+**Remember:** A C¹ metric has nonnegative distributional Ricci curvature when Ric(X, X) ≥ 0 on all nonnegative smooth compactly supported test densities for smooth compactly supported X.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53C21 (Methods of global Riemannian geometry, including PDE methods; curvature restrictions), 53C23. arXiv math.DG, math.MG. Level 4: research.
 
@@ -5487,7 +5487,7 @@
 
 ### Enlargeability makes the torus obstruction to positive scalar curvature immediate
 
-**Remember:** Big covers that shrink onto a sphere forbid positive scalar curvature.
+**Remember:** A closed oriented Riemannian n-manifold is enlargeable if every ε &gt; 0 gives a spin cover with a smooth, nonzero-degree, ε-contracting map to Sⁿ constant outside a compact set.
 
 *Makes the theorem clean to state or prove.* MSC 53C21 (Methods of global Riemannian geometry, including PDE methods; curvature restrictions), 58J22. arXiv math.DG, math.KT. Level 4: research.
 
@@ -5507,7 +5507,7 @@
 
 ### A four-point definition of nonnegative curvature makes it survive Gromov–Hausdorff limits
 
-**Remember:** Three times the sum of squared radii bounds the sum of squared sides.
+**Remember:** A complete length space has nonnegative Alexandrov curvature if every four points p, x, y, z satisfy 3(\|px\|² + \|py\|² + \|pz\|²) ≥ \|xy\|² + \|yz\|² + \|zx\|².
 
 *True by definition. Confidence: medium.* MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 51F99. arXiv math.MG. Level 4: research.
 
@@ -5544,7 +5544,7 @@
 
 ### Encoding comparisons by graphs shows each nontrivial one implies an Alexandrov comparison
 
-**Remember:** Edges shorten and nonedges lengthen in the comparison space.
+**Remember:** A metric space X satisfies the Γ-comparison if every vertex map into X has a Hilbert-space model that never increases edge distances and never decreases nonedge distances.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 54E35. arXiv math.MG. Level 4: research.
 
@@ -5562,7 +5562,7 @@
 
 ### Optimal transport defines Ricci bounds that survive Gromov–Hausdorff limits
 
-**Remember:** Impose curvature-dimension convexity on entropy and the parallelogram law on energy.
+**Remember:** A complete separable geodesic metric measure space is RCD(K,N) if it satisfies the CD(K,N) entropy-convexity condition and its Cheeger energy obeys the parallelogram law.
 
 *Makes the theorem clean to state or prove.* MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 53C21, 49Q22. arXiv math.DG, math.MG. Level 4: research.
 
@@ -5583,7 +5583,7 @@
 
 ### Projections onto geodesics give Hadamard spaces a weak convergence with compactness
 
-**Remember:** Without functionals, project onto geodesics instead.
+**Remember:** A bounded sequence in a Hadamard space converges weakly to x if its nearest-point projections onto every geodesic segment from x converge to x.
 
 *Makes the theorem clean to state or prove.* MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 54A20. arXiv math.FA, math.MG. Level 4: research.
 
@@ -5602,7 +5602,7 @@
 
 ### The four-point curvature test passes nonnegative curvature down through submetries
 
-**Remember:** Lift points at their original radii, then use that projection shrinks the sides.
+**Remember:** A submetry f maps closed balls B(p, r) onto B(f(p), r); a complete length space has nonnegative Alexandrov curvature if \|px\|² + \|py\|² + \|pz\|² ≥ (\|xy\|² + \|yz\|² + \|zx\|²)/3.
 
 *True by definition. Confidence: medium.* MSC 53C23 (Global geometric and topological methods (à la Gromov); differential geometric analysis on metric spaces), 51F99. arXiv math.MG, math.DG. Level 4: research.
 
@@ -5620,7 +5620,7 @@
 
 ### Hyperkähler cones make 3-Sasakian manifolds Einstein
 
-**Remember:** Put the geometry on the cone, and the link inherits it.
+**Remember:** A Riemannian manifold (M, g) is Sasakian or 3-Sasakian when its metric cone ((0, ∞) × M, dr² + r²g) is Kähler or hyperkähler respectively.
 
 *True by definition.* MSC 53C25 (Special Riemannian manifolds (Einstein, Sasakian, etc.)), 53D10. arXiv math.DG, math.SG. Level 4: research.
 
@@ -5640,7 +5640,7 @@
 
 ### ADHM equations are a hyperkähler moment map, so instanton moduli are hyperkähler
 
-**Remember:** Instantons become matrices, and the matrix equations are moment maps.
+**Remember:** ADHM data are matrices B₁, B₂ (k × k), I (k × N), J (N × k) with U(k) hyperkähler moment maps \[B₁, B₁†\] + \[B₂, B₂†\] + II† − J†J and \[B₁, B₂\] + IJ.
 
 *True by definition.* MSC 53C26 (Hyper-Kähler and quaternionic Kähler geometry, \`\`special'' geometry), 14D21, 81T13. arXiv math.DG, math.AG. Level 4: research.
 
@@ -5658,7 +5658,7 @@
 
 ### Generic quotient levels avoid walls, so Kronheimer's ALE quotients are smooth
 
-**Remember:** Generic levels keep every stabilizer trivial, so no singular points survive.
+**Remember:** In Kronheimer's quotient for Γ ⊂ SU(2), a level ζ in the Lie-algebra centre tensored with ℝ³ is generic if it avoids one wall for each McKay root of Γ.
 
 *Rules out counterexamples. Confidence: medium.* MSC 53C26 (Hyper-Kähler and quaternionic Kähler geometry, \`\`special'' geometry), 14E15, 16G20. arXiv math.DG, math.AG. Level 4: research.
 
@@ -5679,7 +5679,7 @@
 
 ### Hitchin's equations are a hyperkähler moment map, giving hyperkähler moduli
 
-**Remember:** Hitchin's three real equations are three moment maps set to zero.
+**Remember:** On a compact Riemann surface, gauge transformations act on unitary connections A and adjoint (1,0)-forms Φ with hyperkähler moment map F + \[Φ, Φ\*\] and ∂̄Φ.
 
 *True by definition. Confidence: medium.* MSC 53C26 (Hyper-Kähler and quaternionic Kähler geometry, \`\`special'' geometry), 14H60, 53C07. arXiv math.DG, math.AG. Level 4: research.
 
@@ -5697,7 +5697,7 @@
 
 ### Holomorphic symplectic Kähler manifolds are hyperkähler, so Hilbert schemes of K3 qualify
 
-**Remember:** A holomorphic symplectic form plus a Kähler class yields the whole metric.
+**Remember:** A compact manifold is hyperkähler if it is Kähler with a holomorphic symplectic form, meaning a closed nondegenerate holomorphic 2-form.
 
 *Makes the theorem clean to state or prove.* MSC 53C26 (Hyper-Kähler and quaternionic Kähler geometry, \`\`special'' geometry), 14J42, 14C05. arXiv math.AG, math.DG. Level 4: research.
 
@@ -5715,7 +5715,7 @@
 
 ### Hyperkähler metrics become holomorphic data on the twistor space
 
-**Remember:** Package the whole sphere of complex structures into one complex manifold.
+**Remember:** The twistor space of a hyperkähler 4k-manifold M is M × S², with complex structure L on the fibre over L ∈ S² = ℂP¹ and the standard structure on ℂP¹.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53C26 (Hyper-Kähler and quaternionic Kähler geometry, \`\`special'' geometry), 53C28. arXiv math.DG, math.AG. Level 4: research.
 
@@ -5733,7 +5733,7 @@
 
 ### Nahm's equations are a hyperkähler moment map, giving hyperkähler adjoint orbits
 
-**Remember:** Nahm's ordinary differential equations are three moment maps for gauge symmetry.
+**Remember:** On compact-group Lie-algebra paths (T₀, T₁, T₂, T₃), gauge transformations have hyperkähler moment map parts dTᵢ/dt + \[T₀, Tᵢ\] + \[Tⱼ, Tₖ\] for cyclic (i, j, k).
 
 *True by definition. Confidence: medium.* MSC 53C26 (Hyper-Kähler and quaternionic Kähler geometry, \`\`special'' geometry), 53C07. arXiv math.DG, math.SG. Level 4: research.
 
@@ -5751,7 +5751,7 @@
 
 ### Splitting off a holomorphic moment map makes hyperkähler quotients algebraic
 
-**Remember:** The real equation needs analysis; the complex equation is algebra.
+**Remember:** For a hyperkähler moment map (μ₁, μ₂, μ₃) and complex structure I, the holomorphic moment map is μ₂ + iμ₃, holomorphic for I and a moment map for the complexified group.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53C26 (Hyper-Kähler and quaternionic Kähler geometry, \`\`special'' geometry), 53D20, 14L24. arXiv math.AG, math.SG. Level 4: research.
 
@@ -5769,7 +5769,7 @@
 
 ### Hitchin's mod 2 index forces harmonic spinors for every metric
 
-**Remember:** An odd count of harmonic spinors cannot drop to zero.
+**Remember:** Hitchin's invariant α(M) ∈ ℤ/2 of a closed spin manifold of dimension 8k + 1 or 8k + 2 is the mod 2 index of the real Clifford-linear Dirac operator.
 
 *True by definition. Confidence: medium.* MSC 53C27 (Spin and Spin<sup>c</sup> geometry), 58J20, 53C21. arXiv math.DG, math.GT. Level 4: research.
 
@@ -5787,7 +5787,7 @@
 
 ### Curvature as a measure lets any total 2πχ be realized
 
-**Remember:** Let curvature be a measure, and cone points join smooth surfaces.
+**Remember:** A metric of bounded integral curvature on a closed surface is an intrinsic uniform limit of smooth Riemannian distances with bounded total absolute Gaussian curvature.
 
 *Makes the theorem clean to state or prove.* MSC 53C45 (Global surface theory (convex surfaces à la A. D. Aleksandrov)), 53C23. arXiv math.DG, math.MG. Level 4: research.
 
@@ -5805,7 +5805,7 @@
 
 ### Averaged volume functions are time functions exactly in causally continuous spaces
 
-**Remember:** Average the size of causal pasts and futures to build clocks.
+**Remember:** Averaged volume functions average a finite full-support measure on open r-neighborhoods of p's chronological past or future over 0 &lt; r &lt; 1, with a minus sign for the future.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53C50 (Global differential geometry of Lorentz manifolds, manifolds with indefinite metrics), 53C23. arXiv gr-qc, math.MG. Level 4: research.
 
@@ -5823,7 +5823,7 @@
 
 ### Bubble-free metrics restore timelike approximation
 
-**Remember:** Without causal bubbles, timelike paths can approach lightlike reach.
+**Remember:** A continuous-metric spacetime is causally plain if each local causal future shares its boundary with the union of narrower-cone smooth timelike futures, and likewise for pasts.
 
 *Rules out counterexamples.* MSC 53C50 (Global differential geometry of Lorentz manifolds, manifolds with indefinite metrics), 83C99. arXiv gr-qc. Level 4: research.
 
@@ -5841,7 +5841,7 @@
 
 ### Globally hyperbolic spacetimes are exactly those properly conformally embeddable in Minkowski space
 
-**Remember:** A closed image prevents causal curves from escaping through a missing point.
+**Remember:** A proper conformal embedding into Minkowski space is a smooth embedding f with f\*η = Ω²g for smooth Ω &gt; 0 and compact preimages of compact sets.
 
 *Rules out counterexamples.* MSC 53C50 (Global differential geometry of Lorentz manifolds, manifolds with indefinite metrics), 53C42. arXiv gr-qc, math.DG. Level 4: research.
 
@@ -5859,7 +5859,7 @@
 
 ### Nearly timelike paths restore semicontinuity
 
-**Remember:** Keep causal paths whose segments can be approached by timelike signals.
+**Remember:** A future-directed causal path γ is nearly timelike when for s &lt; t, γ(t) lies in the closure of I⁺(γ(s)) and γ(s) in the closure of I⁻(γ(t)).
 
 *Rules out counterexamples.* MSC 53C50 (Global differential geometry of Lorentz manifolds, manifolds with indefinite metrics). arXiv gr-qc. Level 4: research.
 
@@ -5877,7 +5877,7 @@
 
 ### Null distance straightens causal curves
 
-**Remember:** One causal segment costs exactly its clock change.
+**Remember:** The null distance between two events is the infimum of summed absolute time-function changes over chains of forward or backward causal pieces.
 
 *True by definition.* MSC 53C50 (Global differential geometry of Lorentz manifolds, manifolds with indefinite metrics). arXiv gr-qc, math.DG. Level 4: research.
 
@@ -5895,7 +5895,7 @@
 
 ### Shortest spatial paths settle lightlike reachability
 
-**Remember:** A trip with exactly enough time needs an actual shortest path.
+**Remember:** A reference metric is geodesic if every two points are joined by an actual shortest path attaining their distance.
 
 *Rules out counterexamples.* MSC 53C50 (Global differential geometry of Lorentz manifolds, manifolds with indefinite metrics), 83F05. arXiv gr-qc, math.DG. Level 4: research.
 
@@ -5913,7 +5913,7 @@
 
 ### Timelike convergence rules out de Sitter
 
-**Remember:** Ricci must be nonnegative on every timelike direction, not only null.
+**Remember:** Timelike convergence requires Ric(v, v) ≥ 0 for every timelike tangent vector v at every point.
 
 *Rules out counterexamples.* MSC 53C50 (Global differential geometry of Lorentz manifolds, manifolds with indefinite metrics), 83C20. arXiv gr-qc, math.DG. Level 4: research.
 
@@ -5931,7 +5931,7 @@
 
 ### Weak metrics make the Funk metric the length metric of a domain
 
-**Remember:** Drop symmetry, and every convex domain measures itself.
+**Remember:** On open convex Ω ⊂ ℝⁿ, the tautological weak Finsler norm F(x, v) = inf{t &gt; 0 : x + v/t ∈ Ω} has length distance inf ∫F(γ, γ′) over piecewise smooth paths.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53C60 (Global differential geometry of Finsler spaces and generalizations (areal metrics)), 51F30. arXiv math.DG, math.MG. Level 4: research.
 
@@ -5949,7 +5949,7 @@
 
 ### Clean intersection gives two Lagrangians a common linear Darboux chart
 
-**Remember:** Clean means the intersection looks like its tangent spaces.
+**Remember:** L₀ and L₁ intersect cleanly if L₀ ∩ L₁ is a submanifold with tangent space TL₀ ∩ TL₁ everywhere, while Lagrangians have half dimension with ω = 0.
 
 *Rules out counterexamples.* MSC 53D05 (Symplectic manifolds (general theory)), 53D12. arXiv math.SG. Level 4: research.
 
@@ -5967,7 +5967,7 @@
 
 ### Defining Zoll by a loop index makes Zoll bodies closed under limits
 
-**Remember:** Shortest orbits with circle index at least n make Zoll.
+**Remember:** A convex body in ℝ²ⁿ is generalized Zoll if its action-minimizing generalized closed characteristics have Fadell–Rabinowitz index ≥ n under time shift.
 
 *Makes the theorem clean to state or prove.* MSC 53D05 (Symplectic manifolds (general theory)), 37J46, 52A20. arXiv math.SG. Level 4: research.
 
@@ -5985,7 +5985,7 @@
 
 ### Duality with null directions lets the restricted form fix coisotropic neighbourhoods
 
-**Remember:** The null directions of C determine the directions leaving C.
+**Remember:** A submanifold C of a symplectic manifold (M, ω) is coisotropic when each tangent space TC contains its ω-orthogonal, the null directions of C.
 
 *Makes the theorem clean to state or prove.* MSC 53D05 (Symplectic manifolds (general theory)), 53D12. arXiv math.SG. Level 4: research.
 
@@ -6005,7 +6005,7 @@
 
 ### Isotropic and coisotropic subspaces are exactly the compact orbits under Sp(V)
 
-**Remember:** Count the null directions and the symplectic pairs, nothing more.
+**Remember:** In a symplectic vector space, a subspace W has type (n₀, n₊, n₋) where n₀ = dim(W ∩ Wω) and 2n₊, 2n₋ are the ranks of ω on W and Wω.
 
 *Makes the theorem clean to state or prove.* MSC 53D05 (Symplectic manifolds (general theory)), 15A63, 14M15. arXiv math.SG. Level 4: research.
 
@@ -6023,7 +6023,7 @@
 
 ### Loose charts make formal isotopy sufficient
 
-**Remember:** A loose chart lets formal tangent data classify actual embeddings.
+**Remember:** A Legendrian knot is tangent to contact planes and loose if a contact chart holds Murphy's loose chart; a formal one connects its derivative to Lagrangian planes.
 
 *Makes the theorem clean to state or prove.* MSC 53D10 (Contact manifolds (general theory)). arXiv math.SG. Level 4: research.
 
@@ -6041,7 +6041,7 @@
 
 ### Chains of Lagrangian correspondences make the symplectic category a true category
 
-**Remember:** Compose correspondences by writing them side by side.
+**Remember:** A Lagrangian correspondence M₀ → M₁ is a Lagrangian in M₀⁻ × M₁ with the first form negated, and generalized ones are finite chains joined end to end.
 
 *True by definition.* MSC 53D12 (Lagrangian submanifolds; Maslov index), 53D40. arXiv math.SG. Level 4: research.
 
@@ -6059,7 +6059,7 @@
 
 ### Cylindrical ends let Lagrangian cobordisms give cone decompositions in Fukaya categories
 
-**Remember:** Far away, a cobordism is just half-lines times Lagrangians.
+**Remember:** A Lagrangian cobordism is a Lagrangian V ⊂ ℂ × W that outside a compact set splits as horizontal half-lines γⱼ times Lagrangians Lⱼ in W.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D12 (Lagrangian submanifolds; Maslov index), 53D37. arXiv math.SG. Level 4: research.
 
@@ -6079,7 +6079,7 @@
 
 ### Derived fibre products make composites of shifted Lagrangian correspondences Lagrangian
 
-**Remember:** Derived fibre products always exist, so composition needs no transversality.
+**Remember:** A shifted Lagrangian correspondence L → X₀ × X₁ has a nondegenerate homotopy killing the pullback of −ω₀ + ω₁, and composes by derived fibre product over X₁.
 
 *True by definition. Confidence: medium.* MSC 53D12 (Lagrangian submanifolds; Maslov index), 14A30. arXiv math.AG, math.SG. Level 4: research.
 
@@ -6097,7 +6097,7 @@
 
 ### Disk potentials distinguish monotone tori that no symplectomorphism relates
 
-**Remember:** Count the smallest disks, and the torus shows its fingerprint.
+**Remember:** The disk potential of a monotone Lagrangian torus L is a Laurent polynomial in H₁(L; ℤ) variables counting Maslov-index-2 holomorphic disks through a point.
 
 *Makes the theorem clean to state or prove.* MSC 53D12 (Lagrangian submanifolds; Maslov index), 53D40. arXiv math.SG. Level 4: research.
 
@@ -6116,7 +6116,7 @@
 
 ### Focal points as Maslov crossings extend Sturm theory to Hamiltonian systems
 
-**Remember:** A zero of a solution is a crossing of the vertical plane.
+**Remember:** For a Lagrangian matrix solution Y(t) = (X(t), U(t)) in ℝ²ⁿ, focal points are times when X(t) loses rank, and the oscillation number counts them with multiplicity.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D12 (Lagrangian submanifolds; Maslov index), 34C10. arXiv math.SG, math.CA. Level 4: research.
 
@@ -6134,7 +6134,7 @@
 
 ### Formal Lagrangian immersions reduce Lagrangian immersion problems to bundle theory
 
-**Remember:** First solve the problem for tangent planes, then integrate.
+**Remember:** A formal Lagrangian immersion of an n-manifold L into symplectic 2n-manifold M is a map covered by an injective bundle map TL → TM into Lagrangian subspaces.
 
 *Makes the theorem clean to state or prove.* MSC 53D12 (Lagrangian submanifolds; Maslov index), 57R42. arXiv math.SG, math.GT. Level 4: research.
 
@@ -6152,7 +6152,7 @@
 
 ### Generating functions quadratic at infinity turn Lagrangian intersections into critical points
 
-**Remember:** Far out, the function is just a fixed quadratic form.
+**Remember:** A generating function S(q, ξ) on N × ℝᵏ sends ∂S/∂ξ = 0 bijectively to L ⊂ T\*N via (q, ∂S/∂q), quadratic at infinity if a fixed nondegenerate quadratic form in ξ off a compact set.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D12 (Lagrangian submanifolds; Maslov index), 58E05. arXiv math.SG. Level 4: research.
 
@@ -6170,7 +6170,7 @@
 
 ### Gradings on Lagrangians give Floer complexes integer degrees
 
-**Remember:** A grading lifts each tangent plane's phase to a real number.
+**Remember:** With 2c₁(M) = 0 and a quadratic complex volume form giving Lagrangian tangent planes an S¹-phase, a grading of L is a real-valued lift of this phase map.
 
 *Rules out counterexamples.* MSC 53D12 (Lagrangian submanifolds; Maslov index), 53D40. arXiv math.SG. Level 4: research.
 
@@ -6188,7 +6188,7 @@
 
 ### Higher crossing forms compute the Maslov index at degenerate crossings
 
-**Remember:** At a flat crossing, use the first derivative that does not vanish.
+**Remember:** Near a crossing t₀, Schur-reduce the moving Lagrangian to S(t) on the intersection with S(t₀) = 0; if derivatives 1 to j − 1 vanish, S⁽ʲ⁾(t₀) is the order-j crossing form.
 
 *Makes the theorem clean to state or prove.* MSC 53D12 (Lagrangian submanifolds; Maslov index), 37K45. arXiv math.AP, math.SG. Level 4: research.
 
@@ -6206,7 +6206,7 @@
 
 ### Monotonicity excludes Maslov-zero disk bubbles
 
-**Remember:** Positive area forces positive Maslov index.
+**Remember:** A Lagrangian L in (X, ω) is monotone when disk area and Maslov index are proportional: ∫ᵦ ω = λμ(β) for a fixed λ &gt; 0 and all β ∈ π₂(X, L).
 
 *Rules out counterexamples.* MSC 53D12 (Lagrangian submanifolds; Maslov index), 53D40. arXiv math.SG. Level 4: research.
 
@@ -6225,7 +6225,7 @@
 
 ### Self-adjoint extensions as Lagrangian planes make spectral flow a Maslov index
 
-**Remember:** Self-adjoint boundary conditions are Lagrangian planes.
+**Remember:** For symmetric A with equal finite deficiency indices, self-adjoint extensions restrict A\* to self-orthogonal Lagrangian planes in dom(A\*)/dom(Ā) for ⟨A\*u, v⟩ − ⟨u, A\*v⟩.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D12 (Lagrangian submanifolds; Maslov index), 58J30, 47B25. arXiv math.SP, math.SG. Level 4: research.
 
@@ -6244,7 +6244,7 @@
 
 ### The Kashiwara form makes the triple Maslov index a symplectic cocycle
 
-**Remember:** The triple index is the signature of a cyclic sum of ω.
+**Remember:** The Kashiwara index τ(L₁, L₂, L₃) of three Lagrangian subspaces is the signature of ω(x₁, x₂) + ω(x₂, x₃) + ω(x₃, x₁) on L₁ ⊕ L₂ ⊕ L₃.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D12 (Lagrangian submanifolds; Maslov index), 11E81. arXiv math.SG. Level 4: research.
 
@@ -6264,7 +6264,7 @@
 
 ### The Maslov line bundle makes principal symbols of Fourier integral operators global
 
-**Remember:** The bundle absorbs the eighth-roots of unity from stationary phase.
+**Remember:** The Keller–Maslov bundle on a Lagrangian Λ ⊂ T\*X is the flat line bundle with transition functions exp(iπ(σ − σ′)/4) from local θ-Hessian signatures σ, σ′.
 
 *Makes the theorem clean to state or prove.* MSC 53D12 (Lagrangian submanifolds; Maslov index), 35S30. arXiv math.SG, math.AP. Level 4: research.
 
@@ -6282,7 +6282,7 @@
 
 ### Topologically unobstructed immersions bound no teardrops
 
-**Remember:** Lift to the universal cover; if it embeds, no teardrops.
+**Remember:** An immersed Lagrangian in M is topologically unobstructed if its lifts to M̃ are proper embeddings; a teardrop is a holomorphic disk on it with one corner at a self-intersection.
 
 *Rules out counterexamples. Confidence: low.* MSC 53D12 (Lagrangian submanifolds; Maslov index), 53D37. arXiv math.SG. Level 4: research.
 
@@ -6300,7 +6300,7 @@
 
 ### Uniqueness of generating functions makes their minimax values Lagrangian invariants
 
-**Remember:** Only the equivalence class of the generating function matters.
+**Remember:** Generating functions S(q, ξ) for L ⊂ T\*N are equivalent via adding a constant, fibrewise variable changes, and adding a nondegenerate quadratic form in new variables.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D12 (Lagrangian submanifolds; Maslov index), 53D35. arXiv math.SG. Level 4: research.
 
@@ -6318,7 +6318,7 @@
 
 ### With zero Maslov class, Lagrangian mean curvature flow is a Hamiltonian isotopy
 
-**Remember:** The Lagrangian angle is a Hamiltonian for mean curvature flow.
+**Remember:** In a Calabi–Yau manifold with holomorphic volume form Ω, Ω\|L = exp(iθ) vol defines the Lagrangian angle θ on L, and dθ/π represents its Maslov class.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D12 (Lagrangian submanifolds; Maslov index), 53E10. arXiv math.DG, math.SG. Level 4: research.
 
@@ -6337,7 +6337,7 @@
 
 ### A non-exact Lee class removes the volume obstruction to conformal symplectic forms
 
-**Remember:** Twisting by a non-exact 1-form frees ω from cohomology.
+**Remember:** For a closed 1-form η, a locally conformally symplectic or η-symplectic form is a nondegenerate 2-form ω with dω = η ∧ ω, and \[η\] is the Lee class.
 
 *Rules out counterexamples. Confidence: medium.* MSC 53D15 (Almost contact and almost symplectic manifolds), 53D05. arXiv math.SG. Level 4: research.
 
@@ -6355,7 +6355,7 @@
 
 ### A b-symplectic form gives its singular hypersurface a cosymplectic structure
 
-**Remember:** The pole of ω along Z leaves two closed forms behind.
+**Remember:** A b-symplectic form relative to a hypersurface Z is a symplectic form on the b-tangent bundle of vector fields tangent to Z, locally (dz/z) ∧ α + β.
 
 *True by definition. Confidence: medium.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids), 53D15. arXiv math.SG. Level 4: research.
 
@@ -6374,7 +6374,7 @@
 
 ### A symplectic form on a bᵏ-tangent bundle forces a Stiefel–Whitney relation
 
-**Remember:** A symplectic form orients its bundle, wherever that bundle lives.
+**Remember:** A symplectic Lie algebroid A carries a closed fibrewise-nondegenerate 2-form ω; on a bᵏ-tangent bundle the anchor is an isomorphism off Z and degenerates to order k on Z.
 
 *True by definition. Confidence: medium.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids), 57R17. arXiv math.SG. Level 4: research.
 
@@ -6392,7 +6392,7 @@
 
 ### Complete symplectic realizations characterize integrable Poisson manifolds
 
-**Remember:** Complete realizations never let lifted Hamiltonian flows run off.
+**Remember:** A symplectic realization of Poisson M is a surjective Poisson submersion from a symplectic manifold, complete if pullbacks of complete Hamiltonian vector fields stay complete.
 
 *Rules out counterexamples.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids). arXiv math.SG, math.DG. Level 4: research.
 
@@ -6412,7 +6412,7 @@
 
 ### Conormal bundles make coisotropic submanifolds Lagrangian dg submanifolds of T\*\[1\]M
 
-**Remember:** Conormals are always Lagrangian, and Q is tangent exactly for coisotropic C.
+**Remember:** For Poisson (M, π), T\*\[1\]M has degree-1 cotangent fibres, a degree-1 symplectic form, and Q = \[π, −\]; C ⊂ M is coisotropic if π vanishes on pairs of covectors killing TC.
 
 *True by definition.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids), 53D12, 81T45. arXiv math.SG, math-ph. Level 4: research.
 
@@ -6430,7 +6430,7 @@
 
 ### Defining the modular class in Poisson cohomology makes it volume independent
 
-**Remember:** The class records how Hamiltonian flows fail to preserve volume.
+**Remember:** On oriented Poisson M with volume form λ, the modular vector field sends f to the λ-divergence of its Hamiltonian field, giving the modular class in first Poisson cohomology.
 
 *True by definition.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids). arXiv math.SG, math.DG. Level 4: research.
 
@@ -6448,7 +6448,7 @@
 
 ### Dirac structures make closed forms and Poisson bivectors one notion
 
-**Remember:** Half of the doubled tangent bundle, isotropic and closed under brackets.
+**Remember:** A Dirac structure on M is a subbundle of TM ⊕ T\*M that is maximal isotropic for α(w) + β(v) and closed under the Courant bracket.
 
 *Makes the theorem clean to state or prove.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids), 53D05. arXiv math.SG, math.DG. Level 4: research.
 
@@ -6466,7 +6466,7 @@
 
 ### Dual maps detect Lie algebroid morphisms
 
-**Remember:** The Poisson bracket reads the original bracket and anchor from linear functions.
+**Remember:** A Lie algebroid's bracket and anchor ρ define a linear Poisson bracket on its dual bundle by {ℓₛ, ℓₜ} = ℓ\_\[s,t\], {ℓₛ, f} = ρ(s)f, and {f, g} = 0 for base functions f, g.
 
 *Makes the theorem clean to state or prove.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids). arXiv math.SG. Level 4: research.
 
@@ -6482,7 +6482,7 @@
 
 ### Gauge transformations by closed 2-forms keep the symplectic leaves
 
-**Remember:** Shift every covector by B and the tangent directions stay put.
+**Remember:** A gauge transformation by a closed 2-form B sends each pair (v, α) in a Dirac structure to (v, α + B(v, −)).
 
 *True by definition.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids), 53D18. arXiv math.SG, math.DG. Level 4: research.
 
@@ -6500,7 +6500,7 @@
 
 ### Isotropy and involutivity make every Dirac structure a Lie algebroid
 
-**Remember:** On an isotropic subbundle the Courant bracket's defects all vanish.
+**Remember:** A Dirac structure is a subbundle of TM ⊕ T\*M that is maximal isotropic for α(w) + β(v) and closed under the Courant bracket.
 
 *Rules out counterexamples.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids). arXiv math.DG, math.SG. Level 4: research.
 
@@ -6518,7 +6518,7 @@
 
 ### Leafwise nondegeneracy makes tangential Poisson cohomology foliated de Rham cohomology
 
-**Remember:** A regular Poisson structure is a foliation whose leaves are symplectic.
+**Remember:** A regular Poisson structure has constant rank, giving a symplectic foliation, and tangential Poisson cohomology uses only leaf-tangent multivectors.
 
 *True by definition. Confidence: medium.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids), 53C12. arXiv math.SG, math.DG. Level 4: research.
 
@@ -6538,7 +6538,7 @@
 
 ### Lie algebroid cohomology lets one van Est theorem cover groups and manifolds
 
-**Remember:** One complex, many cohomologies: de Rham, Lie algebra, Poisson.
+**Remember:** A Lie algebroid has a bracket on sections and an anchor to TM obeying a Leibniz rule, with cohomology from alternating forms on the bundle.
 
 *Makes the theorem clean to state or prove.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids), 58H05. arXiv math.DG, math.SG. Level 4: research.
 
@@ -6556,7 +6556,7 @@
 
 ### Lie algebroids as square-zero derivations make all axioms one equation
 
-**Remember:** One square-zero operator holds the anchor, the bracket and Jacobi.
+**Remember:** A Lie algebroid structure on a vector bundle E is a degree-one derivation d with d² = 0 on sections of the exterior powers of E\*.
 
 *Makes the theorem clean to state or prove.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids), 58A50. arXiv math.DG. Level 4: research.
 
@@ -6574,7 +6574,7 @@
 
 ### Multiplicative forms reverse under inversion
 
-**Remember:** The form adds over products, so an arrow and its inverse cancel.
+**Remember:** A symplectic groupoid has a symplectic form ω on its arrows that is multiplicative, meaning m\*ω = pr₁\*ω + pr₂\*ω on composable pairs.
 
 *True by definition.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids). arXiv math.SG. Level 4: research.
 
@@ -6590,7 +6590,7 @@
 
 ### Multiplicativity makes the base of a symplectic groupoid Poisson
 
-**Remember:** Additive forms force the source and target fibres to be orthogonal.
+**Remember:** A symplectic groupoid is a Lie groupoid whose arrow symplectic form satisfies m\*ω = pr₁\*ω + pr₂\*ω, while an anti-Poisson map reverses bracket signs.
 
 *Makes the theorem clean to state or prove.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids), 22A22. arXiv math.SG, math.DG. Level 4: research.
 
@@ -6608,7 +6608,7 @@
 
 ### Paths modulo homotopy reduce integrability of Lie algebroids to smoothness
 
-**Remember:** Build the groupoid from paths first; worry about smoothness later.
+**Remember:** The Weinstein groupoid of a Lie algebroid A is A-paths, whose anchor image equals base velocity, modulo A-homotopy under concatenation.
 
 *Makes the theorem clean to state or prove.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids), 58H05, 22A22. arXiv math.DG, math.SG. Level 4: research.
 
@@ -6626,7 +6626,7 @@
 
 ### Poisson transversals inherit Poisson structures and give Weinstein splitting
 
-**Remember:** Cut across the leaves so that each cut is still symplectic.
+**Remember:** A Poisson transversal is a submanifold meeting every symplectic leaf transversally in a symplectic submanifold of that leaf.
 
 *Makes the theorem clean to state or prove.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids). arXiv math.SG, math.DG. Level 4: research.
 
@@ -6645,7 +6645,7 @@
 
 ### Poisson transversals pull back under Poisson maps, unlike Poisson submanifolds
 
-**Remember:** Transversals ask for symplectic cuts, and cuts survive pullback.
+**Remember:** A Poisson transversal is a submanifold that intersects every symplectic leaf transversally as a symplectic submanifold of that leaf.
 
 *Rules out counterexamples. Confidence: medium.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids). arXiv math.SG, math.DG. Level 4: research.
 
@@ -6663,7 +6663,7 @@
 
 ### Spherical periods decide whether a twisted tangent algebroid integrates
 
-**Remember:** Spheres measure the twist, and dense measurements block integration.
+**Remember:** For a closed 2-form ω on connected M, the twisted tangent algebroid is TM ⊕ ℝ with projection anchor and ω-twisted bracket, and spherical periods integrate ω over S² → M.
 
 *Makes the theorem clean to state or prove.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids), 58H05. arXiv math.DG, math.SG. Level 4: research.
 
@@ -6681,7 +6681,7 @@
 
 ### The isotropy Lie algebra at a zero makes the linearization problem statable
 
-**Remember:** At a zero, the bracket's first-order part is a Lie algebra.
+**Remember:** At a zero x of a Poisson bivector π, the isotropy Lie algebra is the cotangent space at x with bracket \[df, dg\] = d{f, g} at x.
 
 *Makes the theorem clean to state or prove.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids). arXiv math.SG, math.DG. Level 4: research.
 
@@ -6700,7 +6700,7 @@
 
 ### Transversality excludes higher-order zeros, so log-symplectic bivectors invert to b-forms
 
-**Remember:** Simple zeros of πⁿ become simple poles of ω.
+**Remember:** A log-symplectic structure on a 2n-manifold is a Poisson bivector π whose top power πⁿ meets the zero section transversally.
 
 *Rules out counterexamples. Confidence: medium.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids), 53D05. arXiv math.SG. Level 4: research.
 
@@ -6718,7 +6718,7 @@
 
 ### Unimodularity gives Poincaré duality between Poisson cohomology and homology
 
-**Remember:** Unimodular means some volume survives every Hamiltonian flow unchanged.
+**Remember:** A Poisson manifold is unimodular when its modular class vanishes, meaning some volume form is preserved by every Hamiltonian flow.
 
 *Rules out counterexamples. Confidence: medium.* MSC 53D17 (Poisson manifolds; Poisson groupoids and algebroids), 17B63. arXiv math.SG, math.DG. Level 4: research.
 
@@ -6737,7 +6737,7 @@
 
 ### As graded symplectic manifolds, Courant algebroids have Dirac structures as Lagrangian submanifolds
 
-**Remember:** Courant algebroids are symplectic manifolds in disguise, Dirac structures their Lagrangians.
+**Remember:** A Courant algebroid is a degree-2 graded symplectic manifold with a degree-3 function Θ satisfying {Θ, Θ} = 0, pairing {a, b} and bracket {{a, Θ}, b}.
 
 *True by definition. Confidence: medium.* MSC 53D18 (Generalized geometries (à la Hitchin)), 58A50. arXiv math.DG, math.SG. Level 4: research.
 
@@ -6755,7 +6755,7 @@
 
 ### Closed B-fields act as symmetries of the Courant bracket
 
-**Remember:** A closed 2-form shears TM ⊕ T\*M without changing the bracket.
+**Remember:** A B-field transform by a 2-form B is the bundle map on TM ⊕ T\*M sending X + ξ to X + ξ + ι(X)B.
 
 *Makes the theorem clean to state or prove.* MSC 53D18 (Generalized geometries (à la Hitchin)). arXiv math.DG, math.SG. Level 4: research.
 
@@ -6773,7 +6773,7 @@
 
 ### Counting B-field shifts as equivalences gives a generalized Darboux theorem
 
-**Remember:** Allow closed B-fields, and every regular point looks standard.
+**Remember:** Two integrable pairing-preserving complex structures on TM ⊕ T\*M are equivalent via a diffeomorphism and closed B-field shear, with locally constant type near regular points.
 
 *Rules out counterexamples. Confidence: medium.* MSC 53D18 (Generalized geometries (à la Hitchin)). arXiv math.DG. Level 4: research.
 
@@ -6791,7 +6791,7 @@
 
 ### Dirac pullback gives every suitable submanifold of a Poisson manifold a structure
 
-**Remember:** Poisson structures cannot be restricted; Dirac structures can be pulled back.
+**Remember:** For a Courant-closed maximal isotropic subbundle of TM ⊕ T\*M, its Dirac pullback to N keeps pairs X + ξ with X tangent to N and restricts ξ to TN.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D18 (Generalized geometries (à la Hitchin)), 53D17. arXiv math.SG. Level 4: research.
 
@@ -6809,7 +6809,7 @@
 
 ### Exact Courant algebroids are classified by one degree-three cohomology class
 
-**Remember:** Every exact Courant algebroid is TM ⊕ T\*M twisted by one class.
+**Remember:** An exact Courant algebroid over M is a Courant algebroid E sitting in an exact sequence 0 → T\*M → E → TM → 0 whose map to TM is the anchor.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D18 (Generalized geometries (à la Hitchin)), 53D17. arXiv math.DG, math.SG. Level 4: research.
 
@@ -6827,7 +6827,7 @@
 
 ### Generalized almost complex structures exist exactly when almost complex structures exist
 
-**Remember:** The doubled tangent bundle hides two copies of TM.
+**Remember:** A generalized almost complex structure on a 2n-manifold is a pairing-preserving map 𝒥 on TM ⊕ T\*M with 𝒥² = −1, reducing O(2n, 2n) to U(n, n).
 
 *True by definition. Confidence: medium.* MSC 53D18 (Generalized geometries (à la Hitchin)), 53C15. arXiv math.DG. Level 4: research.
 
@@ -6845,7 +6845,7 @@
 
 ### Generalized complex structures contain complex and symplectic structures as special cases
 
-**Remember:** One bracket condition hides both dω = 0 and integrability of J.
+**Remember:** A generalized complex structure is a pairing-preserving map 𝒥 on TM ⊕ T\*M with 𝒥² = −1 whose +i eigenbundle is closed under the Courant bracket.
 
 *Makes the theorem clean to state or prove.* MSC 53D18 (Generalized geometries (à la Hitchin)), 53D05. arXiv math.DG, math.SG. Level 4: research.
 
@@ -6866,7 +6866,7 @@
 
 ### Generalized Kähler structures repackage bihermitian geometry as two commuting structures
 
-**Remember:** Two commuting generalized complex structures make one generalized metric.
+**Remember:** A generalized Kähler structure is a pair of commuting generalized complex structures 𝒥₁ and 𝒥₂ whose product −𝒥₁𝒥₂ is a positive definite metric on TM ⊕ T\*M.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D18 (Generalized geometries (à la Hitchin)), 53C55. arXiv math.DG. Level 4: research.
 
@@ -6885,7 +6885,7 @@
 
 ### Pure spinors make the type jump only by even numbers
 
-**Remember:** A pure spinor is either even or odd, never both.
+**Remember:** A pure spinor is a complex form ρ annihilated by the +i eigenbundle via ι(X)ρ + ξ ∧ ρ, locally exp(B + iω) ∧ θ₁ ∧ … ∧ θₖ of type k.
 
 *True by definition.* MSC 53D18 (Generalized geometries (à la Hitchin)). arXiv math.DG. Level 4: research.
 
@@ -6903,7 +6903,7 @@
 
 ### Stable generalized complex structures are symplectic forms on a Lie algebroid
 
-**Remember:** Transverse vanishing turns a degenerating structure into a symplectic one.
+**Remember:** A generalized complex structure is stable when the degree-zero part of its pure spinor vanishes transversally, making its zero set D real codimension two.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D18 (Generalized geometries (à la Hitchin)), 53D17. arXiv math.DG, math.SG. Level 4: research.
 
@@ -6921,7 +6921,7 @@
 
 ### Stable three-forms turn complex structures into critical points of a volume functional
 
-**Remember:** On six-manifolds, a generic 3-form already knows a complex structure.
+**Remember:** A 3-form on a 6-manifold is stable when it lies pointwise in an open GL(6, ℝ)-orbit, defining a total-volume functional V(Ω) when λ(Ω) &lt; 0.
 
 *Makes the theorem clean to state or prove.* MSC 53D18 (Generalized geometries (à la Hitchin)), 53C15. arXiv math.DG. Level 4: research.
 
@@ -6939,7 +6939,7 @@
 
 ### T-duality becomes an isomorphism of Courant algebroids that transports generalized structures
 
-**Remember:** Swap the circle and the flux; keep the Courant algebroid.
+**Remember:** Torus bundles M, M̂ with invariant closed 3-forms H, Ĥ over one base are T-dual when their pullbacks to the fibre product differ by dF for a fibre-nondegenerate 2-form F.
 
 *True by definition.* MSC 53D18 (Generalized geometries (à la Hitchin)), 81T30. arXiv math.DG. Level 4: research.
 
@@ -6958,7 +6958,7 @@
 
 ### The Cartan three-form twist makes conjugacy classes into Dirac leaves
 
-**Remember:** Twisted leaves carry 2-forms whose derivative is the background 3-form.
+**Remember:** An H-twisted Dirac structure is a maximal isotropic subbundle of TM ⊕ T\*M closed under the H-twisted Courant bracket, with Cartan 3-form ⟨X, \[Y, Z\]⟩ on G.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D18 (Generalized geometries (à la Hitchin)), 53D17. arXiv math.SG. Level 4: research.
 
@@ -6976,7 +6976,7 @@
 
 ### The Courant double makes Lie bialgebroids the same as Manin triples
 
-**Remember:** Two compatible Lie algebroids sit as transverse Dirac structures.
+**Remember:** A Lie bialgebroid is dual Lie algebroids A and A\* whose A\*-differential is a derivation of A's bracket, with double A ⊕ A\*.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D18 (Generalized geometries (à la Hitchin)), 53D17. arXiv math.DG, math.SG. Level 4: research.
 
@@ -6994,7 +6994,7 @@
 
 ### Type zero generalized complex structures are B-field transforms of symplectic forms
 
-**Remember:** Type zero means the eigenbundle is a graph over TM.
+**Remember:** The type of a generalized complex structure is the complex codimension of its +i eigenbundle's projection to the complexified tangent space, so type zero means onto.
 
 *True by definition. Confidence: medium.* MSC 53D18 (Generalized geometries (à la Hitchin)). arXiv math.DG, math.SG. Level 4: research.
 
@@ -7012,7 +7012,7 @@
 
 ### Writing nearby Dirac structures as graphs makes deformation a Maurer–Cartan equation
 
-**Remember:** Near a Dirac structure, every Lagrangian neighbour is a graph.
+**Remember:** Relative to a complementary maximal isotropic subbundle R ≅ L\*, every maximal isotropic subbundle near a Dirac structure L is the graph of a unique 2-form on L.
 
 *Makes the theorem clean to state or prove.* MSC 53D18 (Generalized geometries (à la Hitchin)), 53D17. arXiv math.SG, math.DG. Level 4: research.
 
@@ -7030,7 +7030,7 @@
 
 ### Blow-ups defined as cuts become corner chops of the moment polytope
 
-**Remember:** Blowing up a fixed point slices a corner off the polytope.
+**Remember:** A symplectic cut keeps μ ≥ c and collapses circle orbits on μ = c, yielding a toric blow-up at a weight-1 fixed point and a hyperplane corner chop of its polytope.
 
 *True by definition. Confidence: medium.* MSC 53D20 (Momentum maps; symplectic reduction), 52B20, 14M25. arXiv math.SG, math.CO. Level 4: research.
 
@@ -7051,7 +7051,7 @@
 
 ### Borel's equivariant cohomology makes Kirwan's map a single restriction
 
-**Remember:** Equivariant cohomology is the cohomology the quotient ought to have.
+**Remember:** The equivariant cohomology of a G-space X is the cohomology of (EG × X)/G, where EG is a contractible space with a free G-action.
 
 *Makes the theorem clean to state or prove.* MSC 53D20 (Momentum maps; symplectic reduction), 55N91. arXiv math.SG, math.AT. Level 4: research.
 
@@ -7069,7 +7069,7 @@
 
 ### BRST cohomology turns symplectic reduction into a cohomology computation
 
-**Remember:** Impose the constraints and divide by symmetry in one differential.
+**Remember:** The classical BRST complex pairs the Koszul resolution of μ⁻¹(0) with the Chevalley–Eilenberg complex of 𝔤 using odd ghosts and differential {Ω, ·} for {Ω, Ω} = 0.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D20 (Momentum maps; symplectic reduction), 81T70. arXiv math.SG, math-ph. Level 4: research.
 
@@ -7087,7 +7087,7 @@
 
 ### Coadjoint orbits as Hamiltonian spaces give Harish-Chandra's integral by localization
 
-**Remember:** A coadjoint orbit is a Hamiltonian torus space with Weyl-orbit fixed points.
+**Remember:** A coadjoint orbit of compact connected K carries the Kirillov–Kostant–Souriau form, with maximal torus moment map by restriction and T-fixed points wλ on regular orbits.
 
 *True by definition.* MSC 53D20 (Momentum maps; symplectic reduction), 22E30. arXiv math.SG, math.RT. Level 4: research.
 
@@ -7106,7 +7106,7 @@
 
 ### Defining symplectic blow-up as a cut makes the blown-up form exist
 
-**Remember:** Blow up by cutting off a thin neighbourhood of Z.
+**Remember:** When a circle acts with proper momentum map μ attaining maximum m on Z with normal weights 1, the symplectic blow-up along Z is μ ≤ m − ε with boundary orbits collapsed.
 
 *True by definition. Confidence: medium.* MSC 53D20 (Momentum maps; symplectic reduction), 53D05. arXiv math.SG. Level 4: research.
 
@@ -7124,7 +7124,7 @@
 
 ### Derived Lagrangian intersection makes every Hamiltonian reduction 0-shifted symplectic
 
-**Remember:** Reduction is a Lagrangian intersection, so it is symplectic without conditions.
+**Remember:** Derived Hamiltonian reduction is the derived fibre product of \[X/G\] and \[0/G\] over \[𝔤\*/G\]; n-shifted symplectic means a closed degree-n 2-form nondegenerate up to homotopy.
 
 *True by definition. Confidence: medium.* MSC 53D20 (Momentum maps; symplectic reduction), 14A30. arXiv math.SG, math.AG. Level 4: research.
 
@@ -7143,7 +7143,7 @@
 
 ### Labelling facets with integers lets polytopes classify toric orbifolds
 
-**Remember:** Each label records how far the torus is from acting freely.
+**Remember:** A labeled polytope is a simple rational polytope with a positive integer on each facet giving the finite isotropy group order over its interior.
 
 *Makes the theorem clean to state or prove.* MSC 53D20 (Momentum maps; symplectic reduction), 57R18, 52B20. arXiv math.SG. Level 4: research.
 
@@ -7161,7 +7161,7 @@
 
 ### Orbit-closure convexity makes Grassmannian torus orbits matroid polytopes
 
-**Remember:** A matroid polytope is the hull of its bases' indicator vectors.
+**Remember:** A matroid base polytope is the convex hull of its bases' indicator vectors, and for a k-plane in ℂⁿ the bases are the k-sets with nonzero Plücker coordinate.
 
 *True by definition. Confidence: medium.* MSC 53D20 (Momentum maps; symplectic reduction), 52B40, 14M15. arXiv math.SG, math.CO. Level 4: research.
 
@@ -7182,7 +7182,7 @@
 
 ### Reading the h-vector as Betti numbers makes Dehn–Sommerville Poincaré duality
 
-**Remember:** Count vertices by how many edges run downhill from them.
+**Remember:** For a simple n-polytope with a generic linear height, the h-vector entry hₖ counts the vertices having exactly k edges pointing down.
 
 *True by definition.* MSC 53D20 (Momentum maps; symplectic reduction), 52B05, 52B20. arXiv math.SG, math.CO. Level 4: research.
 
@@ -7202,7 +7202,7 @@
 
 ### Reflexive moment polytopes make monotone toric manifolds finite in number
 
-**Remember:** Every facet stands one lattice step from the centre.
+**Remember:** A lattice polytope with interior origin is reflexive if facets lie on ⟨x, u⟩ = −1 for primitive lattice u; a symplectic manifold is monotone if c₁ is a positive multiple of \[ω\].
 
 *True by definition. Confidence: medium.* MSC 53D20 (Momentum maps; symplectic reduction), 52B20, 14M25. arXiv math.SG, math.CO. Level 4: research.
 
@@ -7221,7 +7221,7 @@
 
 ### Slices complementary to coadjoint orbits have symplectic preimages
 
-**Remember:** A slice transverse to the orbit pulls back to a symplectic piece.
+**Remember:** A transverse slice at λ in 𝔤\* is a submanifold Z whose tangent space at λ complements that of the coadjoint orbit G·λ, meeting only in 0 and spanning 𝔤\*.
 
 *Rules out counterexamples.* MSC 53D20 (Momentum maps; symplectic reduction). arXiv math.SG. Level 4: research.
 
@@ -7237,7 +7237,7 @@
 
 ### Stratified symplectic spaces make singular reduced spaces symplectic piece by piece
 
-**Remember:** A singular quotient is symplectic stratum by stratum.
+**Remember:** A stratified symplectic space is divided into symplectic manifolds, called strata, with a Poisson algebra of continuous functions restricting to each stratum's Poisson bracket.
 
 *Makes the theorem clean to state or prove.* MSC 53D20 (Momentum maps; symplectic reduction), 58A35. arXiv math.SG, math.DG. Level 4: research.
 
@@ -7255,7 +7255,7 @@
 
 ### The momentum map on spheres sums vectors, so polygon spaces are symplectic
 
-**Remember:** A polygon closes exactly when its total momentum vanishes.
+**Remember:** On a product of ℝ³ spheres of radii rᵢ with area forms divided by rᵢ, the SO(3) momentum map sums the vectors, and its zero level modulo SO(3) is the polygon space.
 
 *True by definition. Confidence: medium.* MSC 53D20 (Momentum maps; symplectic reduction), 53D30. arXiv math.SG. Level 4: research.
 
@@ -7276,7 +7276,7 @@
 
 ### Vanishing ideals give Poisson reduction
 
-**Remember:** Functions vanishing on S bracket to functions vanishing on S.
+**Remember:** A closed embedded submanifold of a Poisson manifold is coisotropic when its vanishing ideal of smooth functions is closed under the Poisson bracket.
 
 *True by definition.* MSC 53D20 (Momentum maps; symplectic reduction). arXiv math.SG. Level 4: research.
 
@@ -7292,7 +7292,7 @@
 
 ### Built-in minimal degeneracy makes quasi-Hamiltonian reductions symplectic
 
-**Remember:** The two-form may degenerate, but only along directions reduction removes.
+**Remember:** A quasi-Hamiltonian G-space has an invariant 2-form ω and equivariant map Φ to G: dω is minus the Cartan 3-form pullback, Φ fixes orbit pairings, and ker ω<sub>x</sub> = {ξ·x : Ad(Φ(x))ξ = −ξ}.
 
 *True by definition.* MSC 53D30 (Symplectic structures of moduli spaces), 53D20. arXiv math.SG, math.AG. Level 4: research.
 
@@ -7310,7 +7310,7 @@
 
 ### Fixing boundary conjugacy classes gives the symplectic leaves of character varieties
 
-**Remember:** Conjugacy classes do what coadjoint orbits do for ordinary moment maps.
+**Remember:** A surface's character variety is π₁-representations into G modulo conjugation, and each boundary circle's conjugacy class includes into G as a quasi-Hamiltonian moment map.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D30 (Symplectic structures of moduli spaces), 53D17. arXiv math.SG, math.AG. Level 4: research.
 
@@ -7330,7 +7330,7 @@
 
 ### Fusing doubles of G turns surface character varieties into finite-dimensional reductions
 
-**Remember:** Each handle of the surface contributes one commutator to the moment map.
+**Remember:** Fusing quasi-Hamiltonian G-spaces gives the diagonal product with corrected 2-form and moment map Φ₁Φ₂; the fused double is G × G with conjugation and moment map (a, b) ↦ aba⁻¹b⁻¹.
 
 *True by definition. Confidence: medium.* MSC 53D30 (Symplectic structures of moduli spaces), 57K20. arXiv math.SG, math.GT. Level 4: research.
 
@@ -7349,7 +7349,7 @@
 
 ### Goldman's cup-product form makes the twist flow the Hamiltonian flow of geodesic length
 
-**Remember:** The length of a curve generates the twist along that curve.
+**Remember:** Goldman's symplectic form on Teichmüller space pairs twisted H¹ classes of PSL<sub>2</sub>(ℝ) representations by cup product, the Killing form, and evaluation on S's fundamental class.
 
 *True by definition. Confidence: medium.* MSC 53D30 (Symplectic structures of moduli spaces), 30F60, 57K20. arXiv math.SG, math.GT. Level 4: research.
 
@@ -7369,7 +7369,7 @@
 
 ### Goldman's loop bracket computes Poisson brackets of trace functions by intersections
 
-**Remember:** Bracket two loops by resolving their crossings with signs.
+**Remember:** The Goldman bracket of free loops α and β on an oriented surface sums ε(p)\[αₚβₚ\] over transverse crossings p with sign ε(p) = ±1, extending linearly to free homotopy classes.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D30 (Symplectic structures of moduli spaces), 57K20. arXiv math.SG, math.GT. Level 4: research.
 
@@ -7389,7 +7389,7 @@
 
 ### Higgs fields as cotangent vectors make Hitchin's phase space symplectic
 
-**Remember:** Twisting by the canonical bundle turns endomorphisms into cotangent vectors.
+**Remember:** Over a genus g ≥ 2 Riemann surface, a Higgs field on F is a holomorphic section of End(F) ⊗ K for the (1,0)-form bundle K; F is stable when proper subbundles have smaller degree per rank.
 
 *True by definition.* MSC 53D30 (Symplectic structures of moduli spaces), 14H60, 37J35. arXiv math.AG, math.SG. Level 4: research.
 
@@ -7407,7 +7407,7 @@
 
 ### Moduli of sheaves on Calabi–Yau n-folds are (2 − n)-shifted symplectic
 
-**Remember:** Serre duality on a Calabi–Yau is already a shifted symplectic pairing.
+**Remember:** On a derived stack with tangent complexes, an n-shifted symplectic structure is a degree-n 2-form with homotopy-closedness data identifying tangent and n-shifted cotangent complexes.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D30 (Symplectic structures of moduli spaces), 14A30, 14D20. arXiv math.AG, math.SG. Level 4: research.
 
@@ -7426,7 +7426,7 @@
 
 ### Projective flatness makes surface Yang–Mills minima projective unitary representations
 
-**Remember:** Central curvature leaves only a scalar loop around the whole surface.
+**Remember:** A unitary connection on a unitary bundle over a closed oriented surface is projectively flat when its curvature is the identity times a fixed 2-form.
 
 *True by definition. Confidence: medium.* MSC 53D30 (Symplectic structures of moduli spaces), 14D20, 81T13. arXiv math.SG, math.AG. Level 4: research.
 
@@ -7444,7 +7444,7 @@
 
 ### Shifted symplectic structures make Lagrangian intersections symplectic, one degree lower
 
-**Remember:** Up to homotopy, two Lagrangians always meet in a shifted symplectic space.
+**Remember:** In an n-shifted symplectic stack, a closed degree-n 2-form identifies tangent and shifted cotangent complexes; a Lagrangian map gives a nondegenerate homotopy trivialising the pullback.
 
 *Makes the theorem clean to state or prove.* MSC 53D30 (Symplectic structures of moduli spaces), 14A30. arXiv math.AG, math.SG. Level 4: research.
 
@@ -7462,7 +7462,7 @@
 
 ### Transgressing the 2-shifted form on BG makes the Goldman form closed
 
-**Remember:** Integrate BG's form over the surface and the degree drops by two.
+**Remember:** The derived stack of G-local systems on closed oriented Σ is the mapping stack from Σ's Betti stack to BG; n-shifted symplectic means a homotopy-nondegenerate closed degree-n 2-form.
 
 *True by definition. Confidence: medium.* MSC 53D30 (Symplectic structures of moduli spaces), 14D23, 14A30. arXiv math.AG, math.SG. Level 4: research.
 
@@ -7482,7 +7482,7 @@
 
 ### A circle-valued contact coordinate blocks the scaling that squeezes everything
 
-**Remember:** A periodic vertical coordinate cannot be rescaled.
+**Remember:** On ℝ²ⁿ × S¹ with z mod 1, the standard contact structure is ker(dz − Σ yᵢ dxᵢ), and a contact isotopy is a diffeomorphism family from the identity preserving this kernel.
 
 *Rules out counterexamples.* MSC 53D35 (Global theory of symplectic and contact manifolds), 53D10. arXiv math.SG. Level 4: research.
 
@@ -7501,7 +7501,7 @@
 
 ### Conjugation invariance makes a norm on Ham all or nothing
 
-**Remember:** Conjugation invariance makes the elements of norm zero a normal subgroup.
+**Remember:** A conjugation-invariant pseudo-norm on Ham(M) has ‖·‖ ≥ 0, ‖id‖ = 0, ‖φ⁻¹‖ = ‖φ‖, ‖φψ‖ ≤ ‖φ‖ + ‖ψ‖, and ‖ψφψ⁻¹‖ = ‖φ‖, and is a norm if positive away from id.
 
 *True by definition. Confidence: medium.* MSC 53D35 (Global theory of symplectic and contact manifolds), 53D22. arXiv math.SG. Level 4: research.
 
@@ -7520,7 +7520,7 @@
 
 ### Cone twists give Seidel's exact sequence
 
-**Remember:** A cone comes with its exact triangle for free.
+**Remember:** For a Lagrangian sphere S, the algebraic twist of L along S is the mapping cone of HF(S, L) ⊗ S → L inside twisted complexes, formal iterated cones of Lagrangians.
 
 *True by definition.* MSC 53D37 (Symplectic aspects of mirror symmetry, homological mirror symmetry, and Fukaya category), 53D40. arXiv math.SG. Level 4: research.
 
@@ -7539,7 +7539,7 @@
 
 ### Convex collars keep null-homologous curves inside
 
-**Remember:** A convex boundary pushes holomorphic curves back inside.
+**Remember:** A domain has a convex collar when near its boundary it matches a symplectization (0, ∞) × Y with d(rα) and contact-type J, forcing no interior maximum of r on J-holomorphic curves.
 
 *Rules out counterexamples. Confidence: medium.* MSC 53D37 (Symplectic aspects of mirror symmetry, homological mirror symmetry, and Fukaya category), 53D40. arXiv math.SG. Level 4: research.
 
@@ -7557,7 +7557,7 @@
 
 ### Disk-count summands sit at eigenvalues of c₁
 
-**Remember:** Sort Lagrangians by how many small disks pass through each point.
+**Remember:** A monotone Lagrangian has disk area a positive multiple of Maslov index, and the w-summand of the monotone Fukaya category contains L with w(L) = w Maslov-index-2 disks through a point.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D37 (Symplectic aspects of mirror symmetry, homological mirror symmetry, and Fukaya category), 53D45. arXiv math.SG. Level 4: research.
 
@@ -7575,7 +7575,7 @@
 
 ### Divisor weights recover the affine Fukaya category
 
-**Remember:** Set the divisor variables to zero, and only disks avoiding D survive.
+**Remember:** The relative Fukaya category of smooth projective X with divisor D weights each holomorphic disk u by rᵏ in a power series ring R in r with maximal ideal 𝔪, where k = u·D.
 
 *True by definition.* MSC 53D37 (Symplectic aspects of mirror symmetry, homological mirror symmetry, and Fukaya category), 14J33. arXiv math.SG, math.AG. Level 4: research.
 
@@ -7593,7 +7593,7 @@
 
 ### Immersed correspondences compose within the class
 
-**Remember:** Let compositions be immersed, and correspondences compose within the class.
+**Remember:** A Lagrangian correspondence from X₁ to X₂ is a self-clean immersed Lagrangian in X₁ × X₂ with X₁'s form negated, unobstructed when a Maurer–Cartan bounding cochain cancels disk bubbling.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D37 (Symplectic aspects of mirror symmetry, homological mirror symmetry, and Fukaya category), 53D12. arXiv math.SG. Level 4: research.
 
@@ -7614,7 +7614,7 @@
 
 ### Liouville sectors make wrapped categories covariant
 
-**Remember:** Near its boundary, a sector looks like a half-plane times something.
+**Remember:** A Liouville sector is an exact convex-end symplectic manifold splitting near its boundary as exact F times a half-plane, with wrapped morphisms computed via flow at infinity.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D37 (Symplectic aspects of mirror symmetry, homological mirror symmetry, and Fukaya category), 53D40. arXiv math.SG. Level 4: research.
 
@@ -7632,7 +7632,7 @@
 
 ### Open–closed maps hitting the unit split-generate
 
-**Remember:** If the unit comes from 𝒞, every identity factors through 𝒞.
+**Remember:** The open–closed map sends cyclic composable Hochschild chains of 𝒞 to sphere-counting quantum cohomology; 𝒞 split-generates when every object is a summand of an iterated cone in 𝒞.
 
 *Makes the theorem clean to state or prove.* MSC 53D37 (Symplectic aspects of mirror symmetry, homological mirror symmetry, and Fukaya category), 53D40. arXiv math.SG. Level 4: research.
 
@@ -7650,7 +7650,7 @@
 
 ### Sectorial covers glue wrapped Fukaya categories
 
-**Remember:** Cut a sector into sectors, and the categories glue back.
+**Remember:** A Weinstein sectorial cover of a Liouville sector X covers X by handle-built Weinstein Liouville subsectors U₁, …, Uₙ whose intersections remain Liouville sectors.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D37 (Symplectic aspects of mirror symmetry, homological mirror symmetry, and Fukaya category), 53D40. arXiv math.SG. Level 4: research.
 
@@ -7668,7 +7668,7 @@
 
 ### Seidel's directed category makes vanishing cycles an exceptional collection by construction
 
-**Remember:** Throw away backward morphisms, and the collection becomes exceptional automatically.
+**Remember:** Seidel's directed A∞ category on vanishing cycles V₁, …, V<sub>m</sub> of a Lefschetz fibration keeps CF(V<sub>i</sub>, V<sub>j</sub>) for i &lt; j, k for i = j, and 0 for i &gt; j, giving an exceptional collection.
 
 *True by definition. Confidence: medium.* MSC 53D37 (Symplectic aspects of mirror symmetry, homological mirror symmetry, and Fukaya category), 14J33, 18G80. arXiv math.SG, math.AG. Level 4: research.
 
@@ -7686,7 +7686,7 @@
 
 ### Spin structures orient index bundles
 
-**Remember:** Trivialize TL on the 2-skeleton, and disk moduli get signs.
+**Remember:** A spin structure on L stably trivializes TL over the 2-skeleton up to homotopy, and a Cauchy–Riemann disk family's index bundle is the formal difference of its kernels and cokernels.
 
 *True by definition. Confidence: medium.* MSC 53D37 (Symplectic aspects of mirror symmetry, homological mirror symmetry, and Fukaya category), 53D40. arXiv math.SG. Level 4: research.
 
@@ -7704,7 +7704,7 @@
 
 ### Twists composing to a shift split-generate
 
-**Remember:** Split-generation counts an object as built when it is a summand.
+**Remember:** In a shift-and-cone-closed triangulated A∞ category, Y₁, …, Yₘ split-generate if every object is a summand of an iterated cone, with twist T in exact triangle hom(Y, X) ⊗ Y → X → T(X).
 
 *Makes the theorem clean to state or prove.* MSC 53D37 (Symplectic aspects of mirror symmetry, homological mirror symmetry, and Fukaya category), 18G80. arXiv math.SG. Level 4: research.
 
@@ -7722,7 +7722,7 @@
 
 ### Action-filtered Floer cohomology bounds the Lagrangian Hofer distance from below
 
-**Remember:** A spectral invariant records the action where a Floer class appears.
+**Remember:** The spectral invariant of a class in the action-filtered (L, L′) Floer complex is its least cycle action, and spectral norm γ(L, L′) is the fundamental minus point class invariant.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 53D12. arXiv math.SG. Level 4: research.
 
@@ -7740,7 +7740,7 @@
 
 ### Boundary depth as the longest finite bar makes it Hofer-Lipschitz
 
-**Remember:** Boundary depth is how long the longest dying class lives.
+**Remember:** For a persistence module of real-indexed vector spaces with upward maps, the barcode lists birth-to-death intervals and boundary depth β is the longest finite bar's length.
 
 *True by definition.* MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 55N31. arXiv math.SG, math.AT. Level 4: research.
 
@@ -7759,7 +7759,7 @@
 
 ### Bulk deformations find rigid Lagrangians that ordinary Floer cohomology misses
 
-**Remember:** Bulk deformations reweight disks by how they meet a cycle.
+**Remember:** A bulk deformation inserts a cycle 𝔟 with Novikov coefficients at interior marked disk points, and the bulk-deformed potential counts Maslov-index-2 disks weighted by 𝔟-intersections.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 53D12. arXiv math.SG. Level 4: research.
 
@@ -7778,7 +7778,7 @@
 
 ### Counting fixed points homologically extends the Hofer–Zehnder dichotomy to degenerate maps
 
-**Remember:** A fixed point counts as much as its local Floer homology.
+**Remember:** The homological fixed-point count sums the local Floer homology dimensions over all isolated fixed points.
 
 *Makes the theorem clean to state or prove.* MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 37J11, 37C25. arXiv math.SG, math.DS. Level 4: research.
 
@@ -7797,7 +7797,7 @@
 
 ### Critical points of the disk potential give torus fibres nonzero Floer cohomology
 
-**Remember:** A critical point of the potential pins its torus fibre down.
+**Remember:** The disk potential W(b) on H¹(L; Λ₀) of a toric torus fibre sums over Maslov-index-2 classes β the disk count through a point times T to the area and exp⟨∂β, b⟩.
 
 *Makes the theorem clean to state or prove.* MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 53D12, 14M25. arXiv math.SG. Level 4: research.
 
@@ -7816,7 +7816,7 @@
 
 ### Defining the potential by disk counts makes toric mirror symmetry statable
 
-**Remember:** The symplectic disk count is the mirror's Landau–Ginzburg function.
+**Remember:** For a compact Fano toric manifold, the potential PO(u, b) on torus fibres L(u) with Novikov class b counts Maslov-index-2 holomorphic disks, one class per facet.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 53D37, 14J33. arXiv math.SG, math.AG. Level 4: research.
 
@@ -7835,7 +7835,7 @@
 
 ### Energy-weighted Novikov coefficients make Floer differentials converge
 
-**Remember:** Energy becomes the exponent, so high-energy strips count as small.
+**Remember:** The universal Novikov field Λ holds formal sums of terms aᵢ times T to real powers λᵢ → ∞, and Floer differentials weight each strip by T raised to its energy.
 
 *Makes the theorem clean to state or prove.* MSC 53D40 (Symplectic aspects of Floer homology and cohomology). arXiv math.SG. Level 4: research.
 
@@ -7853,7 +7853,7 @@
 
 ### Equal potential values make Floer cohomology of a pair well defined
 
-**Remember:** A weak bounding cochain leaves one number of curvature behind.
+**Remember:** A weak bounding cochain b on a Lagrangian L is an odd positive-energy cochain making Σₖ mₖ(b,…,b) a multiple PO(b) of the unit.
 
 *True by definition.* MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 53D12. arXiv math.SG. Level 4: research.
 
@@ -7872,7 +7872,7 @@
 
 ### Excluding nonpositive Maslov disks makes every degree-one class weakly unobstructed
 
-**Remember:** Degree counting leaves only Maslov-two disks, and they give multiples of one.
+**Remember:** Over Λ₊, a class b ∈ H¹(L; Λ₊) is a weak bounding cochain when Σₖ mₖ(b,…,b) is a unit multiple, with Maslov-index-μ disks contributing in degree 2 − μ.
 
 *True by definition.* MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 53D12. arXiv math.SG. Level 4: research.
 
@@ -7891,7 +7891,7 @@
 
 ### Free integral Floer complexes give a fixed-point bound that sees torsion
 
-**Remember:** Over the integers, each torsion generator costs two fixed points.
+**Remember:** An integral Floer complex of φ is a free ℤ-complex generated by φ's fixed points with cohomology H\*(M; ℤ), and M's minimal rank is the least rank of any such complex.
 
 *Makes the theorem clean to state or prove.* MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 37J11. arXiv math.SG. Level 4: research.
 
@@ -7912,7 +7912,7 @@
 
 ### Generating Floer complexes by intersection points makes their Euler characteristic topological
 
-**Remember:** The differential can change homology but never the signed count of generators.
+**Remember:** The Floer complex CF(L₀, L₁) is generated by transverse intersections of L₀ and L₁, graded mod 2 by intersection sign, with a holomorphic-strip differential.
 
 *True by definition.* MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 53D37, 53D12. arXiv math.SG. Level 4: research.
 
@@ -7930,7 +7930,7 @@
 
 ### Heavy and superheavy sets meet each other by definition
 
-**Remember:** A heavy set holds the averaged spectral invariant up from below.
+**Remember:** With ζ(H) = lim c(e, kH)/k for a quantum idempotent e, a closed set K is heavy if ζ(H) ≥ min H on K for all H, and superheavy if ζ(H) ≤ max H on K.
 
 *True by definition.* MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 53D35. arXiv math.SG. Level 4: research.
 
@@ -7948,7 +7948,7 @@
 
 ### Homogenizing spectral invariants of a field idempotent gives a quasimorphism
 
-**Remember:** Average the invariant over iterates, and only the growth rate survives.
+**Remember:** For a field summand unit e in quantum homology, the asymptotic spectral invariant ζ(φ̃) is lim c(φ̃ᵏ, e)/k, where c is the action where e first appears.
 
 *Makes the theorem clean to state or prove.* MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 20F65. arXiv math.SG, math.GR. Level 4: research.
 
@@ -7966,7 +7966,7 @@
 
 ### Min-max spectral invariants are attained, so they are action values
 
-**Remember:** The cheapest cycle for a class sets the class's level.
+**Remember:** The spectral invariant c(α, H) of a nonzero Floer class α is the infimum over cycles representing α of their maximum orbit action.
 
 *Makes the theorem clean to state or prove.* MSC 53D40 (Symplectic aspects of Floer homology and cohomology). arXiv math.SG. Level 4: research.
 
@@ -7987,7 +7987,7 @@
 
 ### Pearl complexes filter by Maslov index, giving Oh's spectral sequence
 
-**Remember:** Pearls are holomorphic disks strung on Morse gradient lines.
+**Remember:** For monotone L of minimal Maslov number N, the pearl complex is Morse ⊗ ℤ₂\[t, t⁻¹\] with deg t = −N and differential Σ dₖ t<sup>k</sup> counting gradient lines broken by Maslov-kN disks.
 
 *True by definition. Confidence: medium.* MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 53D12. arXiv math.SG. Level 4: research.
 
@@ -8005,7 +8005,7 @@
 
 ### Persistence modules make Hofer stability of Floer theory a barcode statement
 
-**Remember:** Floer homology becomes a list of bars with births and deaths.
+**Remember:** Filtered Floer homology over a field is a persistence module with a birth-death barcode, and bottleneck distance is the largest shift in a best bar matching.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 55N31. arXiv math.SG, math.AT. Level 4: research.
 
@@ -8023,7 +8023,7 @@
 
 ### Relative spin structures orient disk moduli spaces, giving rational Floer theory
 
-**Remember:** Relative spin data tell every disk count which sign it carries.
+**Remember:** A Lagrangian L in M is relatively spin when it is orientable and w₂(TL) is the restriction of a class in H²(M; ℤ₂).
 
 *Makes the theorem clean to state or prove.* MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 53D12. arXiv math.SG. Level 4: research.
 
@@ -8041,7 +8041,7 @@
 
 ### Scalar curvature permits Floer differentials
 
-**Remember:** Curvature that is a multiple of the unit cancels itself.
+**Remember:** In a filtered A∞ Fukaya algebra, a weak bounding cochain is a positive-filtration degree-1 element b with Σ mₖ(b,…,b) = W·1, used to twist operations by inserting b.
 
 *True by definition.* MSC 53D40 (Symplectic aspects of Floer homology and cohomology), 53D37. arXiv math.SG. Level 4: research.
 
@@ -8051,7 +8051,7 @@
 
 **How the definition helps.** Twisting by b makes the curvature W·1 (our own). The A∞ relation makes the square of the twisted m₁ a signed difference of m₂ with the curvature on the left and right (our own). The strict unit makes these two terms cancel, so the square is zero (our own).
 
-**Paper or page:** [Curved Fukaya algebras and the Dubrovin spectrum](https://arxiv.org/abs/2401.13603v1). It says: “if $D\\in \\operatorname{MC} ^B(L)$ then $(m<sup>1<sub>B</sup>,D</sub>)<sup>2=0$</sup>”
+**Paper or page:** [Curved Fukaya algebras and the Dubrovin spectrum](https://arxiv.org/abs/2401.13603v1). It says: “if $D\\in \\operatorname{MC} ^B(L)$ then $(m<sup>1</sup><sub>B,D</sub>)<sup>2=0$</sup>”
 
 **Sources:**
 
@@ -8059,7 +8059,7 @@
 
 ### A dilation forbids exact aspherical Lagrangians
 
-**Remember:** A class that rotation turns into 1.
+**Remember:** A dilation on a Liouville manifold is a degree-one symplectic cohomology class whose image under the loop-rotating BV operator is 1.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D42 (Symplectic field theory; contact homology), 53D12, 53D40. arXiv math.SG. Level 4: research.
 
@@ -8077,7 +8077,7 @@
 
 ### A Lagrange multiplier frees the period of closed orbits
 
-**Remember:** The multiplier becomes the period, so no period is fixed in advance.
+**Remember:** The Rabinowitz action functional on (γ, τ) subtracts τ times the average of H along γ from the symplectic action of γ, constraining γ to H = 0.
 
 *True by definition.* MSC 53D42 (Symplectic field theory; contact homology), 53D40, 37J46. arXiv math.SG. Level 4: research.
 
@@ -8095,7 +8095,7 @@
 
 ### Discarding bad Reeb orbits makes orientations canonical
 
-**Remember:** Bad orbits flip their own sign when you turn them.
+**Remember:** A Reeb orbit is bad when it is an even multiple cover of a simple orbit whose Conley–Zehnder index has opposite parity, and good otherwise.
 
 *Rules out counterexamples. Confidence: medium.* MSC 53D42 (Symplectic field theory; contact homology). arXiv math.SG. Level 4: research.
 
@@ -8113,7 +8113,7 @@
 
 ### Excluding trivial cylinders makes translation act freely
 
-**Remember:** The only curves that sliding cannot move are the vertical cylinders.
+**Remember:** In the symplectization ℝ × M of a contact manifold M, a trivial cylinder is a holomorphic curve ℝ × γ over a closed Reeb orbit γ.
 
 *Rules out counterexamples. Confidence: medium.* MSC 53D42 (Symplectic field theory; contact homology), 32Q65. arXiv math.SG. Level 4: research.
 
@@ -8131,7 +8131,7 @@
 
 ### Functoriality gives exactly fillable contact manifolds nonzero contact homology
 
-**Remember:** A filling is a map to ℚ, which needs 1 ≠ 0.
+**Remember:** Contact homology is a functor from contact manifolds and exact cobordisms to unital ℚ-algebras, built from Reeb orbits and curves, sending exact fillings to maps into ℚ.
 
 *True by definition.* MSC 53D42 (Symplectic field theory; contact homology), 57R17. arXiv math.SG, math.GT. Level 4: research.
 
@@ -8150,7 +8150,7 @@
 
 ### Hofer energy makes finite-energy punctures converge to Reeb orbits
 
-**Remember:** Measure energy with a bounded ruler so cylinders count as finite.
+**Remember:** The Hofer energy of u = (a, f) in ℝ × M is the supremum of ∫<sub>u</sub> d(φ(a)α) over increasing φ: ℝ → \[0, 1\], making cylinders over Reeb orbits finite.
 
 *Makes the theorem clean to state or prove.* MSC 53D42 (Symplectic field theory; contact homology), 37J46. arXiv math.SG. Level 4: research.
 
@@ -8170,7 +8170,7 @@
 
 ### Holomorphic buildings make neck-stretching limits compact
 
-**Remember:** Energy lost down the neck is caught in extra floors.
+**Remember:** A holomorphic building stacks curves in split halves and symplectization levels glued at matching Reeb orbits, stable when no symplectization level has only trivial cylinders.
 
 *Makes the theorem clean to state or prove.* MSC 53D42 (Symplectic field theory; contact homology), 32Q65. arXiv math.SG. Level 4: research.
 
@@ -8188,7 +8188,7 @@
 
 ### Hypertight forms exclude holomorphic planes
 
-**Remember:** A plane would cap its orbit, and hypertight orbits have no caps.
+**Remember:** A contact form α is hypertight if no closed orbit of its Reeb vector field R, defined by α(R) = 1 and dα(R, ·) = 0, bounds a continuous disk.
 
 *Rules out counterexamples. Confidence: medium.* MSC 53D42 (Symplectic field theory; contact homology). arXiv math.SG. Level 4: research.
 
@@ -8206,7 +8206,7 @@
 
 ### Loose attaching spheres kill symplectic cohomology of flexible domains
 
-**Remember:** A loose chart kills the algebra that critical handles would contribute.
+**Remember:** A Weinstein domain of dimension 2n has index ≤ n handles, and for 2n ≥ 6 is flexible when index-n handles attach along loose Legendrian spheres containing a stabilized chart.
 
 *Rules out counterexamples. Confidence: medium.* MSC 53D42 (Symplectic field theory; contact homology), 57R17, 53D40. arXiv math.SG. Level 4: research.
 
@@ -8225,7 +8225,7 @@
 
 ### Mayer–Vietoris forces a non-displaceable piece
 
-**Remember:** An invariant that vanishes on displaceable sets and glues exactly.
+**Remember:** Relative symplectic cohomology SH(K) uses Novikov Floer theory of Hamiltonians → ∞ outside K, and sets Poisson commute as sublevels of functions with zero Poisson bracket.
 
 *Makes the theorem clean to state or prove.* MSC 53D42 (Symplectic field theory; contact homology), 53D40. arXiv math.SG. Level 4: research.
 
@@ -8243,7 +8243,7 @@
 
 ### Rabinowitz Floer homology turns displaceability into Reeb orbits
 
-**Remember:** A Floer homology whose generators are Reeb orbits and constant loops.
+**Remember:** Rabinowitz Floer homology of a Liouville domain with outward field at Σ is Floer homology of the Rabinowitz functional, generated by Reeb orbits and constant loops.
 
 *Makes the theorem clean to state or prove.* MSC 53D42 (Symplectic field theory; contact homology), 53D40, 37J46. arXiv math.SG. Level 4: research.
 
@@ -8261,7 +8261,7 @@
 
 ### Selective symplectic homology turns contact non-squeezing into ranks
 
-**Remember:** Only the selected boundary may wind, so rank measures size.
+**Remember:** Selective symplectic homology of an open boundary subset Ω of a Liouville domain W uses Hamiltonians growing at infinity only over Ω, mapping naturally to SH(W).
 
 *Makes the theorem clean to state or prove.* MSC 53D42 (Symplectic field theory; contact homology), 53D40, 53D10. arXiv math.SG. Level 4: research.
 
@@ -8279,7 +8279,7 @@
 
 ### The ECH index forces index-one currents to be embedded
 
-**Remember:** A topological index that leaves no room for singular points.
+**Remember:** In ℝ × M of a contact 3-manifold, a holomorphic current C sums curves with multiplicities, and its ECH index I(C) combines relative Chern, self-intersection, and Conley–Zehnder indices.
 
 *Makes the theorem clean to state or prove.* MSC 53D42 (Symplectic field theory; contact homology), 57R58. arXiv math.SG, math.GT. Level 4: research.
 
@@ -8299,7 +8299,7 @@
 
 ### The empty orbit set gives ECH a contact invariant
 
-**Remember:** Nothing at the top means nothing can flow down.
+**Remember:** Embedded contact homology of a contact 3-manifold is generated by finite sets of simple Reeb orbits with multiplicities, including ∅, its differential counting symplectization currents.
 
 *True by definition.* MSC 53D42 (Symplectic field theory; contact homology), 57R58, 57K33. arXiv math.SG, math.GT. Level 4: research.
 
@@ -8319,7 +8319,7 @@
 
 ### A uniruled curve class bounds the Gromov width by its area
 
-**Remember:** A nonzero count forces a curve through every point.
+**Remember:** A class A ∈ H₂(X) is uniruled if some genus-zero Gromov–Witten invariant of class A with a point constraint is nonzero.
 
 *Makes the theorem clean to state or prove.* MSC 53D45 (Gromov-Witten invariants, quantum cohomology, Frobenius manifolds), 53D35. arXiv math.SG. Level 4: research.
 
@@ -8337,7 +8337,7 @@
 
 ### Global Kuranishi charts give integral splitting of Hamiltonian fibrations over spheres
 
-**Remember:** Present the whole moduli space as one zero set modulo one group.
+**Remember:** A global Kuranishi chart is a manifold with compact Lie group action, an equivariant bundle, and an equivariant section whose quotient zero set is the moduli space of stable maps.
 
 *Makes the theorem clean to state or prove.* MSC 53D45 (Gromov-Witten invariants, quantum cohomology, Frobenius manifolds), 55N22. arXiv math.SG, math.AT. Level 4: research.
 
@@ -8356,7 +8356,7 @@
 
 ### Global Kuranishi charts make the Gromov–Witten product formula straightforward
 
-**Remember:** Products of single charts are single charts for products.
+**Remember:** A global Kuranishi chart gives stable maps as an equivariant section's zero set on a manifold modulo a compact Lie group, with virtual class an equivariant Euler class.
 
 *Makes the theorem clean to state or prove.* MSC 53D45 (Gromov-Witten invariants, quantum cohomology, Frobenius manifolds). arXiv math.SG. Level 4: research.
 
@@ -8374,7 +8374,7 @@
 
 ### Marking intersections with a Donaldson hypersurface stabilizes every domain
 
-**Remember:** Extra marked points from a hypersurface pin down every domain.
+**Remember:** A degree-D Donaldson hypersurface Y is a symplectic hypersurface Poincaré dual to D times an integral symplectic class, marking ℓ = Dω(A) points on class-A spheres.
 
 *Makes the theorem clean to state or prove.* MSC 53D45 (Gromov-Witten invariants, quantum cohomology, Frobenius manifolds), 32Q65. arXiv math.SG. Level 4: research.
 
@@ -8393,7 +8393,7 @@
 
 ### Minimum spherical area rules out splitting
 
-**Remember:** The least positive area cannot split into two positive pieces.
+**Remember:** A homology class A has least positive spherical area when a positive-area sphere represents A and no sphere has smaller positive symplectic area.
 
 *Rules out counterexamples.* MSC 53D45 (Gromov-Witten invariants, quantum cohomology, Frobenius manifolds). arXiv math.SG. Level 4: research.
 
@@ -8411,7 +8411,7 @@
 
 ### Pseudocycles have well-defined intersection numbers
 
-**Remember:** A pseudocycle may be open, but only in codimension two.
+**Remember:** A pseudocycle is a smooth map f: V → M from an oriented manifold whose limit set along sequences leaving every compact set is covered by smooth images of dimension ≤ dim V − 2.
 
 *True by definition.* MSC 53D45 (Gromov-Witten invariants, quantum cohomology, Frobenius manifolds), 32Q65, 57R95. arXiv math.SG, math.AT. Level 4: research.
 
@@ -8430,7 +8430,7 @@
 
 ### Seidel elements of facet circle actions give the quantum Stanley–Reisner relations
 
-**Remember:** Relations among circle actions become relations in quantum cohomology.
+**Remember:** The Seidel element of a Hamiltonian loop is the quantum cohomology class counting holomorphic sections of the bundle it builds over S².
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D45 (Gromov-Witten invariants, quantum cohomology, Frobenius manifolds), 14M25. arXiv math.SG. Level 4: research.
 
@@ -8449,7 +8449,7 @@
 
 ### Stable maps keep colliding marks distinct
 
-**Remember:** Colliding marks sprout a constant sphere with three special points.
+**Remember:** A stable holomorphic map is a holomorphic map from a connected nodal curve with distinct smooth marks and finitely many automorphisms fixing map and marks.
 
 *Makes the theorem clean to state or prove.* MSC 53D45 (Gromov-Witten invariants, quantum cohomology, Frobenius manifolds). arXiv math.SG. Level 4: research.
 
@@ -8465,7 +8465,7 @@
 
 ### The Dubrovin connection turns associativity into flatness
 
-**Remember:** Deform a flat connection by quantum multiplication; it stays flat.
+**Remember:** The Dubrovin connection on cohomology sends Y along X to ∂Y/∂X + z X∗Y, adding z times quantum multiplication to the flat connection.
 
 *Makes the theorem clean to state or prove.* MSC 53D45 (Gromov-Witten invariants, quantum cohomology, Frobenius manifolds), 14N35. arXiv math.SG, math.AG. Level 4: research.
 
@@ -8483,7 +8483,7 @@
 
 ### The FOP transversality condition yields integer-valued Gromov–Witten type invariants
 
-**Remember:** Push all symmetric zeros into codimension two.
+**Remember:** FOP transversality requires orbifold bundle sections to be complex polynomial normal to each set of points with nontrivial orbifold symmetry.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D45 (Gromov-Witten invariants, quantum cohomology, Frobenius manifolds). arXiv math.SG. Level 4: research.
 
@@ -8501,7 +8501,7 @@
 
 ### Bohr–Sommerfeld fibres index a basis of holomorphic quantum states
 
-**Remember:** One quantum state sits on each Bohr–Sommerfeld fibre.
+**Remember:** A Lagrangian torus fibre is Bohr–Sommerfeld when the prequantum line bundle has trivial holonomy; one delta section per such fibre spans real quantization.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D50 (Geometric quantization), 14K25. arXiv math.SG, math-ph. Level 4: research.
 
@@ -8519,7 +8519,7 @@
 
 ### Euler-characteristic quantization makes the number of states topological
 
-**Remember:** Count states by an alternating sum, and topology does the counting.
+**Remember:** The Euler quantization of a compact Kähler manifold is the alternating sum of Dolbeault cohomology groups of L ⊗ √K for prequantum bundle L and canonical square root √K.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D50 (Geometric quantization), 32L10. arXiv math.SG, math.DG. Level 4: research.
 
@@ -8535,7 +8535,7 @@
 
 ### Mpᶜ structures exist on every symplectic manifold, unlike metaplectic structures
 
-**Remember:** A circle of phases absorbs the sign that a double cover cannot.
+**Remember:** An Mpᶜ structure lifts the symplectic frame bundle to Mpᶜ, a circle extension of the symplectic group replacing the double cover Mp.
 
 *Rules out counterexamples. Confidence: medium.* MSC 53D50 (Geometric quantization), 53C27. arXiv math.SG, math-ph. Level 4: research.
 
@@ -8553,7 +8553,7 @@
 
 ### Quantomorphisms realize the Poisson algebra
 
-**Remember:** Fibre-invariant contact Hamiltonians are just functions on the base.
+**Remember:** A quantomorphism of a prequantization circle bundle (P, α) with dα = π\*ω is a diffeomorphism preserving α itself, not just its kernel.
 
 *True by definition. Confidence: medium.* MSC 53D50 (Geometric quantization), 53D10. arXiv math.SG, math-ph. Level 4: research.
 
@@ -8571,7 +8571,7 @@
 
 ### Spinᶜ quantization builds in the metaplectic correction
 
-**Remember:** Quantum states are the index of the Dirac operator twisted by L.
+**Remember:** On a compact spinᶜ manifold with prequantum line bundle L, spinᶜ quantization is the index of the spinᶜ Dirac operator twisted by L.
 
 *True by definition. Confidence: medium.* MSC 53D50 (Geometric quantization), 58J20, 19L10. arXiv math.SG, math-ph. Level 4: research.
 
@@ -8589,7 +8589,7 @@
 
 ### Spinᶜ quantization lets 'quantization commutes with reduction' be stated in general
 
-**Remember:** Quantize by an equivariant Dirac index, so no Kähler polarization is needed.
+**Remember:** On a compact Hamiltonian G-manifold with equivariant prequantum L and invariant compatible almost complex structure, spinᶜ quantization is the equivariant spinᶜ Dirac index twisted by L.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D50 (Geometric quantization), 58J20, 19L10. arXiv math.SG, math-ph. Level 4: research.
 
@@ -8608,7 +8608,7 @@
 
 ### A flat moment map makes quantum reduction quantize classical reduction
 
-**Remember:** Flatness keeps the symbols of the constraints independent.
+**Remember:** For a reductive group G acting on a smooth affine variety X, the moment map μ from T\*X to the dual Lie algebra is flat when μ⁻¹(0) has expected dimension dim T\*X − dim G.
 
 *Rules out counterexamples. Confidence: medium.* MSC 53D55 (Deformation quantization, star products), 53D20, 16S32. arXiv math.RT, math.SG. Level 4: research.
 
@@ -8627,7 +8627,7 @@
 
 ### Enveloping algebras quantize polynomial Poisson algebras to order three
 
-**Remember:** Set commutators to ħ times brackets; associativity comes free.
+**Remember:** In characteristic zero, the formal enveloping algebra of Sym(V) with a Poisson bracket is the completed tensor algebra modulo xy − yx = ħσ({x,y}), where σ symmetrizes.
 
 *Makes the theorem clean to state or prove.* MSC 53D55 (Deformation quantization, star products), 17B63. arXiv math.QA. Level 4: research.
 
@@ -8645,7 +8645,7 @@
 
 ### Fedosov's class classifies symplectic star products
 
-**Remember:** Closed 2-form series build star products; their classes classify them.
+**Remember:** The Fedosov class of a star product built from a symplectic connection and closed 2-form series Ω = ω + ħΩ₁ + ⋯ is \[Ω\]/ħ in \[ω\]/ħ + H²(M)\[\[ħ\]\].
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D55 (Deformation quantization, star products). arXiv math.SG, math.QA. Level 4: research.
 
@@ -8665,7 +8665,7 @@
 
 ### Flat Weyl lifts give associativity
 
-**Remember:** Lift to flat sections, multiply there, and read off at zero.
+**Remember:** The Fedosov product lifts functions to flat sections of a flat Moyal-preserving connection on the formal Weyl algebra bundle and evaluates their Moyal product at fiber zero.
 
 *True by definition.* MSC 53D55 (Deformation quantization, star products), 81S10. arXiv math-ph. Level 4: research.
 
@@ -8683,7 +8683,7 @@
 
 ### Formality gives associative star products
 
-**Remember:** Jacobi and associativity are one equation; formality carries solutions across.
+**Remember:** A Maurer–Cartan element of a differential graded Lie algebra is a degree-one B with dB + ½\[B,B\] = 0, encoding Jacobi for bivectors and associativity for order-ħ deformations.
 
 *Makes the theorem clean to state or prove.* MSC 53D55 (Deformation quantization, star products), 17B55. arXiv math.QA, math-ph. Level 4: research.
 
@@ -8703,7 +8703,7 @@
 
 ### Loop rotation makes the Coulomb branch Poisson by definition
 
-**Remember:** A commutator that vanishes at ħ = 0, divided by ħ, is a Poisson bracket.
+**Remember:** The quantized Coulomb branch A\_ħ is the G(𝒪) × ℂ\*-equivariant Borel–Moore homology of the variety of triples ℛ over ℂ\[ħ\], whose quotient by ħ is the Coulomb branch ring A.
 
 *True by definition.* MSC 53D55 (Deformation quantization, star products), 55N91, 81T60. arXiv math.RT, math.QA. Level 4: research.
 
@@ -8721,7 +8721,7 @@
 
 ### L∞ quasi-isomorphisms make Kontsevich formality give deformation quantization
 
-**Remember:** Matching Maurer–Cartan solutions match Poisson structures with star products.
+**Remember:** An L∞ morphism of dg Lie algebras respects differentials and brackets up to coherent homotopies, and is a quasi-isomorphism when its first chain map is a cohomology isomorphism.
 
 *Makes the theorem clean to state or prove.* MSC 53D55 (Deformation quantization, star products), 16E40, 17B55. arXiv math.QA, math.KT. Level 4: research.
 
@@ -8739,7 +8739,7 @@
 
 ### Maurer–Cartan moduli classify star products
 
-**Remember:** Quasi-isomorphic algebras share Maurer–Cartan moduli, so quantizations match Poisson structures.
+**Remember:** The Maurer–Cartan moduli set of a dg Lie algebra consists of degree-one series in ħ with zero constant term solving dx + ½\[x,x\] = 0, modulo gauge exponentials of degree zero.
 
 *Makes the theorem clean to state or prove.* MSC 53D55 (Deformation quantization, star products), 17B55. arXiv math.QA. Level 4: research.
 
@@ -8757,7 +8757,7 @@
 
 ### Mixed resolutions quantize Poisson deformations of varieties
 
-**Remember:** Resolve first, and then the local formality maps glue.
+**Remember:** The mixed resolution of a quasi-coherent sheaf on a smooth variety combines the Čech resolution on an affine cover with the de Rham resolution of local jets.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53D55 (Deformation quantization, star products), 14D15, 14A22. arXiv math.AG, math.QA. Level 4: research.
 
@@ -8777,7 +8777,7 @@
 
 ### Tangential products descend to constraints
 
-**Remember:** Vanishing series form a two-sided ideal, so restriction respects the product.
+**Remember:** A star product is tangential to a submanifold when the formal series vanishing along that submanifold form a two-sided ideal.
 
 *Rules out counterexamples.* MSC 53D55 (Deformation quantization, star products). arXiv math.QA. Level 4: research.
 
@@ -8795,7 +8795,7 @@
 
 ### Toeplitz asymptotics make star products associative
 
-**Remember:** Operators compose associatively, so their asymptotic symbols multiply associatively.
+**Remember:** The Berezin–Toeplitz star product ∑ⱼ νʲCⱼ(f,g) expands Tₖ(f)Tₖ(g) in powers of k⁻¹, where Tₖ multiplies holomorphic sections of Lᵏ and projects orthogonally.
 
 *True by definition.* MSC 53D55 (Deformation quantization, star products), 53D50. arXiv math.SG. Level 4: research.
 
@@ -8813,7 +8813,7 @@
 
 ### Twist identities give associative products
 
-**Remember:** The twist makes both bracketings of a triple product apply one element.
+**Remember:** A twist of a bialgebra H is an invertible F ∈ H⊗H with (Δ⊗id)(F)(F⊗1) = (id⊗Δ)(F)(1⊗F), defining a twisted product a ⋆ b by applying F to a⊗b before multiplying.
 
 *True by definition.* MSC 53D55 (Deformation quantization, star products). arXiv math.QA, math-ph. Level 4: research.
 
@@ -8831,7 +8831,7 @@
 
 ### Wick products simplify holomorphic multiplication
 
-**Remember:** Holomorphic second factors and antiholomorphic first factors see no corrections.
+**Remember:** A Sasakian star product has Wick separation when each positive-order term differentiates the first factor only holomorphically and the second only antiholomorphically.
 
 *Makes the theorem clean to state or prove.* MSC 53D55 (Deformation quantization, star products). arXiv math-ph. Level 4: research.
 
@@ -8849,7 +8849,7 @@
 
 ### A backward heat kernel weight makes mean curvature flow monotone
 
-**Remember:** Gaussian area stays constant only for self-similar shrinkers.
+**Remember:** Huisken's Gaussian area of a hypersurface Mₜ ⊂ ℝⁿ⁺¹ is ∫ Φ dμₜ against the n-dimensional backward heat kernel Φ = (4π(t₀−t))<sup>(−n/2)</sup> exp(−\|x−x₀\|²/(4(t₀−t))).
 
 *Makes the theorem clean to state or prove.* MSC 53E10 (Flows related to mean curvature), 35K55. arXiv math.DG, math.AP. Level 4: research.
 
@@ -8867,7 +8867,7 @@
 
 ### A supremum over centers and scales makes entropy monotone
 
-**Remember:** The worst Gaussian area over all places and sizes.
+**Remember:** Colding–Minicozzi entropy λ(M) of a k-dimensional submanifold M ⊂ ℝᴺ is the supremum over centers x₀ and scales t₀ &gt; 0 of (4πt₀)<sup>(−k/2)</sup> ∫<sub>M</sub> exp(−\|x−x₀\|²/4t₀).
 
 *True by definition.* MSC 53E10 (Flows related to mean curvature), 49Q20. arXiv math.DG. Level 4: research.
 
@@ -8885,7 +8885,7 @@
 
 ### Level-set viscosity solutions define mean curvature flow uniquely through singularities
 
-**Remember:** Move all level sets at once, and keep the zero set.
+**Remember:** The level-set flow of Γ₀ = {u₀ = 0} is the family of zero sets of the viscosity solution u(·,t) to uₜ = \|∇u\| div(∇u/\|∇u\|) starting from continuous u₀.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 53E10 (Flows related to mean curvature), 35D40. arXiv math.AP, math.DG. Level 4: research.
 
@@ -8903,7 +8903,7 @@
 
 ### Outer-minimizing starts make the weak flow's area grow exactly like eᵗ
 
-**Remember:** Start at least area outside, and the area grows exactly like eᵗ.
+**Remember:** A closed bounding hypersurface is outer-minimizing if every enclosing surface has at least its area; inverse mean curvature flow moves outward with speed one over mean curvature.
 
 *Rules out counterexamples.* MSC 53E10 (Flows related to mean curvature), 49Q20. arXiv math.DG, math.AP. Level 4: research.
 
@@ -8922,7 +8922,7 @@
 
 ### Hamilton's convex-set maximum principle reduces curvature preservation to an ODE
 
-**Remember:** Diffusion averages, and averages stay inside convex sets.
+**Remember:** A curvature condition is a rotation-invariant closed convex set of curvature operators, preserved by the reaction ODE dRm/dt = Q(Rm) when solutions starting inside stay inside.
 
 *Makes the theorem clean to state or prove.* MSC 53E20 (Ricci flows), 35B50, 53C21. arXiv math.DG, math.AP. Level 4: research.
 
@@ -8940,7 +8940,7 @@
 
 ### Perelman's noncollapsing supplies the injectivity bound that Hamilton's compactness needs
 
-**Remember:** Balls of bounded curvature must keep a fixed fraction of volume.
+**Remember:** A Ricci flow is κ-noncollapsed at scale ρ when every ball of radius r &lt; ρ with \|Rm\| ≤ r⁻² throughout has volume at least κrⁿ.
 
 *Rules out counterexamples.* MSC 53E20 (Ricci flows), 53C21. arXiv math.DG. Level 4: research.
 
@@ -8958,7 +8958,7 @@
 
 ### Type I curvature bounds make Ricci flow blow-up limits shrinking solitons
 
-**Remember:** Curvature growing at the parabolic rate sees only self-similar shrinking.
+**Remember:** A Ricci flow singularity at time T is Type I if \|Rm\| ≤ C/(T − t), and a gradient shrinking Ricci soliton satisfies Ric + Hess f = λg with λ &gt; 0.
 
 *Makes the theorem clean to state or prove.* MSC 53E20 (Ricci flows), 53C25. arXiv math.DG. Level 4: research.
 

@@ -1,6 +1,6 @@
 ### Inversion preserves unsigned angles
 
-**Remember:** Up close, inversion is a mirror times a zoom.
+**Remember:** Inversion in the unit circle sends each nonzero plane point x to x/‖x‖², on the same ray at reciprocal distance.
 
 *True by definition.* MSC 51B10 (Möbius geometries). arXiv math.MG. Level 1: early undergraduate.
 
@@ -16,7 +16,7 @@
 
 ### Parallel glides square to a translation of twice the distance
 
-**Remember:** Reflect twice and the slides add.
+**Remember:** A glide reflection reflects the plane across a line and then translates by a nonzero glide vector parallel to that line.
 
 *Rules out counterexamples.* MSC 51F15 (Reflection groups, reflection geometries). arXiv math.MG, math.GR. Level 1: early undergraduate.
 
@@ -32,7 +32,7 @@
 
 ### Squared distances give the affine form of every Euclidean isometry
 
-**Remember:** Three squared distances already specify the dot product.
+**Remember:** The dot product of two vectors u and v is defined from lengths by u·v = ½(\|u\|² + \|v\|² − \|u − v\|²), where \|u\| is distance from the origin.
 
 *True by definition. Confidence: medium.* MSC 51F20 (Congruence and orthogonality in metric geometry), 20H15. arXiv math.GR, math.MG. Level 1: early undergraduate.
 
@@ -48,7 +48,7 @@
 
 ### Cyclic order fixes Ptolemy’s diagonals
 
-**Remember:** Walk around the circle before you name the diagonals.
+**Remember:** A cyclic quadrilateral ABCD consists of four distinct points ordered around a circle, so AC and BD join opposite vertices as diagonals.
 
 *Rules out counterexamples.* MSC 51M04 (Elementary problems in Euclidean geometries). arXiv math.MG. Level 1: early undergraduate.
 
@@ -64,7 +64,7 @@
 
 ### Defining angles by the dot product makes the law of cosines algebra
 
-**Remember:** Expand the square of a difference, and the cosine term appears.
+**Remember:** The angle between nonzero vectors u and v is the θ ∈ \[0, π\] with cos θ = u·v/(\|u\|\|v\|), where u·v sums coordinate products and \|u\| = √(u·u).
 
 *True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries), 15A63. arXiv math.MG, math.HO. Level 1: early undergraduate.
 
@@ -82,7 +82,7 @@
 
 ### Equiangularity makes regular polygons cyclic
 
-**Remember:** Equal edges and equal turns close on a circle.
+**Remember:** A regular convex polygon has both equal sides and equal angles, unlike a merely equilateral polygon.
 
 *Rules out counterexamples.* MSC 51M04 (Elementary problems in Euclidean geometries). arXiv math.MG. Level 1: early undergraduate.
 
@@ -100,7 +100,7 @@
 
 ### Equidistance defines perpendicular bisectors and makes them meet at the circumcentre
 
-**Remember:** A point equally far from each pair of vertices lies on all three bisectors.
+**Remember:** The perpendicular bisector of segment AB is the set of points P with PA = PB.
 
 *True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries). arXiv math.MG, math.HO. Level 1: early undergraduate.
 
@@ -116,7 +116,7 @@
 
 ### Equidistance makes angle bisectors meet
 
-**Remember:** Equal distances to two pairs of sides give the third pair.
+**Remember:** The internal angle bisector at a vertex consists of the vertex and all points inside the angle equidistant from its two side lines.
 
 *True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries). arXiv math.MG. Level 1: early undergraduate.
 
@@ -134,7 +134,7 @@
 
 ### Midpoint averages give Varignon’s parallelogram
 
-**Remember:** The two midpoint diagonals have the same midpoint.
+**Remember:** The midpoint of a segment PQ is the average (P + Q)/2 of its endpoints' position vectors.
 
 *True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries), 51N10. arXiv math.MG. Level 1: early undergraduate.
 
@@ -150,7 +150,7 @@
 
 ### Signed lengths make the converse of Menelaus's theorem true
 
-**Remember:** Measure forward positively and backward negatively before multiplying the three ratios.
+**Remember:** The signed length of AB on a directed line is the coordinate of B minus the coordinate of A.
 
 *Makes the theorem clean to state or prove.* MSC 51M04 (Elementary problems in Euclidean geometries), 51A20. arXiv math.MG. Level 1: early undergraduate.
 
@@ -168,7 +168,7 @@
 
 ### The signed power of a point unifies secants and chords
 
-**Remember:** Square the distance to the center and subtract the squared radius.
+**Remember:** The power of a point P for a circle with center O and radius r is \|PO\|² − r².
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 51M04 (Elementary problems in Euclidean geometries). arXiv math.MG. Level 1: early undergraduate.
 
@@ -187,7 +187,7 @@
 
 ### The vertex-average centroid makes the triangle medians meet
 
-**Remember:** The average of three vertices is two thirds of the way to each opposite midpoint.
+**Remember:** The centroid of triangle ABC is the average (A + B + C)/3 of its vertex position vectors.
 
 *True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries), 51N10. arXiv math.MG, math.HO. Level 1: early undergraduate.
 
@@ -205,7 +205,7 @@
 
 ### Triangle weights cancel in Ceva’s theorem
 
-**Remember:** Multiply around the triangle and every weight cancels.
+**Remember:** Positive vertex weights a, b, c give an interior point (aA + bB + cC)/(a + b + c) of a nondegenerate triangle, unique up to scale.
 
 *True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries), 51N10. arXiv math.MG. Level 1: early undergraduate.
 
@@ -221,7 +221,7 @@
 
 ### Vector sums fix Euler’s ratio
 
-**Remember:** The orthocenter is the vertex sum, and the centroid is its third.
+**Remember:** The circumcenter of a triangle is the point equally far from its three vertices, giving vertex vectors of equal length from it.
 
 *True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries). arXiv math.MG. Level 1: early undergraduate.
 
@@ -237,7 +237,7 @@
 
 ### Congruence by isometries preserves corresponding measurements
 
-**Remember:** A motion that keeps distances keeps everything built from distances.
+**Remember:** Two labelled triangles are congruent when an isometry, a distance-preserving plane map, sends each vertex to its matching vertex.
 
 *True by definition.* MSC 51M05 (Euclidean geometries (general) and generalizations), 97G40. arXiv math.MG, math.HO. Level 1: early undergraduate.
 
@@ -253,7 +253,7 @@
 
 ### Exactly five convex solids have equal regular faces and equal corners
 
-**Remember:** Same faces, same corners, no dents.
+**Remember:** A regular polyhedron is a convex solid with congruent regular polygon faces and the same number meeting at every vertex.
 
 *Rules out counterexamples.* MSC 51M20 (Polyhedra and polytopes; regular figures, division of spaces), 52B15. arXiv math.MG. Level 1: early undergraduate.
 
@@ -269,7 +269,7 @@
 
 ### Simple polygons have angle sum 2π and n − 2 triangles
 
-**Remember:** A simple polygon turns around exactly once.
+**Remember:** A simple polygon is a closed chain of finitely many line segments that never crosses or touches itself.
 
 *Rules out counterexamples. Confidence: medium.* MSC 51M20 (Polyhedra and polytopes; regular figures, division of spaces), 51M04. arXiv math.MG, cs.CG. Level 1: early undergraduate.
 
@@ -287,7 +287,7 @@
 
 ### Affine maps defined by weighted combinations preserve midpoints and centroids
 
-**Remember:** Midpoints and centroids are weighted combinations that affine maps preserve.
+**Remember:** An affine map of real affine spaces satisfies f(∑wᵢPᵢ) = ∑wᵢf(Pᵢ) for all weights summing to 1, negative weights included.
 
 *True by definition.* MSC 51N10 (Affine analytic geometry), 15A04. arXiv math.MG. Level 1: early undergraduate.
 
@@ -303,7 +303,7 @@
 
 ### Parallelogram diagonals share a midpoint
 
-**Remember:** Add half of each edge to reach the middle of either diagonal.
+**Remember:** A parallelogram has ordered vertices p, p + u, p + u + v, p + v for a point p and independent edge vectors u, v.
 
 *True by definition.* MSC 51N10 (Affine analytic geometry). arXiv math.MG. Level 1: early undergraduate.
 
@@ -319,7 +319,7 @@
 
 ### Positive weights locate triangle interiors
 
-**Remember:** Inside a triangle, all three vertex weights are positive.
+**Remember:** The barycentric coordinates of P for nondegenerate triangle ABC are the signed area ratios of PBC, APC, and ABP to ABC.
 
 *True by definition.* MSC 51N10 (Affine analytic geometry). arXiv math.MG. Level 1: early undergraduate.
 
@@ -337,7 +337,7 @@
 
 ### A curved bisector is parabolic
 
-**Remember:** A radius shifts the tangent into a directrix.
+**Remember:** The distance bisector of a circle with center O and a tangent line is the points equidistant from both, outside the open disk and on or on O's side of the line.
 
 *True by definition.* MSC 51N20 (Euclidean analytic geometry), 51M04. arXiv math.MG. Level 1: early undergraduate.
 
@@ -355,7 +355,7 @@
 
 ### Circle equations bound intersections
 
-**Remember:** Subtract two circle equations to get a line.
+**Remember:** The circle with center (a, b) and radius r &gt; 0 is the points (x, y) satisfying (x − a)² + (y − b)² = r².
 
 *True by definition.* MSC 51N20 (Euclidean analytic geometry), 97G70. arXiv math.MG, math.HO. Level 1: early undergraduate.
 
@@ -373,7 +373,7 @@
 
 ### Focal distances explain parabolic reflection
 
-**Remember:** Equal distances give a mirror line.
+**Remember:** A parabola is the set of points equidistant from a focus F and a directrix line not passing through F.
 
 *Makes the theorem clean to state or prove.* MSC 51N20 (Euclidean analytic geometry). arXiv math.MG. Level 1: early undergraduate.
 
@@ -389,7 +389,7 @@
 
 ### Focal sums make ellipses convex
 
-**Remember:** Each focal distance obeys the triangle inequality.
+**Remember:** A filled ellipse is the points whose distances to two foci sum to at most a bound larger than the distance between the foci.
 
 *True by definition.* MSC 51N20 (Euclidean analytic geometry). arXiv math.MG. Level 1: early undergraduate.
 
@@ -407,7 +407,7 @@
 
 ### Orthonormal frames determine rigid motions
 
-**Remember:** Move the origin and carry both coordinate directions with it.
+**Remember:** An orthonormal frame is a point with two perpendicular unit vectors, while a rigid motion is a distance-preserving map of the plane.
 
 *True by definition.* MSC 51N20 (Euclidean analytic geometry), 97G70. arXiv math.MG, math.HO. Level 1: early undergraduate.
 
@@ -425,7 +425,7 @@
 
 ### Projection pairs rational points
 
-**Remember:** Project from the pole to trade rational pairs for rational numbers.
+**Remember:** Stereographic projection maps each unit circle point (x, y) ≠ (0, 1) along the line through (0, 1) to x/(1 − y) on the horizontal axis.
 
 *True by definition.* MSC 51N20 (Euclidean analytic geometry). arXiv math.MG. Level 1: early undergraduate.
 
@@ -441,7 +441,7 @@
 
 ### Signed areas give the shoelace formula
 
-**Remember:** Keep the sign, and edges walked both ways cancel.
+**Remember:** The signed area of an ordered triangle is its area, positive if counterclockwise, negative if clockwise, and zero if collinear.
 
 *True by definition.* MSC 51N20 (Euclidean analytic geometry), 51M04. arXiv math.MG. Level 1: early undergraduate.
 
@@ -457,7 +457,7 @@
 
 ### Two point reflections give a translation
 
-**Remember:** Two minus signs cancel and leave the shift 2(q − p).
+**Remember:** Reflection in a point p maps each x to 2p − x, making p the midpoint of x and its image.
 
 *True by definition.* MSC 51N20 (Euclidean analytic geometry). arXiv math.MG. Level 1: early undergraduate.
 
@@ -473,7 +473,7 @@
 
 ### Unequal distance ratios give circles
 
-**Remember:** Unequal pull toward two points traces a circle; equal pull, a line.
+**Remember:** An Apollonius circle is the set of points P with PA = k·PB for distinct fixed points A, B and a fixed ratio k &gt; 0, k ≠ 1.
 
 *Rules out counterexamples.* MSC 51N20 (Euclidean analytic geometry). arXiv math.MG. Level 1: early undergraduate.
 
@@ -489,7 +489,7 @@
 
 ### Desargues's theorem needs no special cases in the projective plane
 
-**Remember:** Parallel lines meet at infinity, so every meeting point exists.
+**Remember:** The real projective plane adds one point per parallel direction, forming a line at infinity so any two distinct lines meet once.
 
 *Makes the theorem clean to state or prove.* MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51A20, 51N15. arXiv math.MG. Level 2: later undergraduate.
 
@@ -505,7 +505,7 @@
 
 ### In the projective plane, Pascal's theorem needs no special cases
 
-**Remember:** Parallel sides meet at infinity, so the Pascal line always exists.
+**Remember:** The real projective plane adds a point at infinity for each parallel direction, forming one new line so any two distinct lines meet in one point.
 
 *Makes the theorem clean to state or prove.* MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51A20, 14H50. arXiv math.MG, math.AG. Level 2: later undergraduate.
 
@@ -521,7 +521,7 @@
 
 ### Point and line duality turns Pascal into Brianchon
 
-**Remember:** Swap points and lines: Pascal's line becomes Brianchon's point.
+**Remember:** Projective duality swaps points and lines, sending concurrent lines to collinear points and a conic's tangents to a dual conic's points.
 
 *True by definition.* MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51N15. arXiv math.MG. Level 2: later undergraduate.
 
@@ -539,7 +539,7 @@
 
 ### Projective planes make the duality of points and lines a theorem
 
-**Remember:** Points and lines obey the same rules, so swap the words.
+**Remember:** A projective plane has every two distinct points on one line, every two distinct lines meeting once, and four points with no three collinear.
 
 *True by definition.* MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51A10. arXiv math.MG. Level 2: later undergraduate.
 
@@ -555,7 +555,7 @@
 
 ### Ruling out degenerate projective planes gives every line the same size
 
-**Remember:** Four points, no three on a line, rule out the lopsided planes.
+**Remember:** A projective plane is points and lines where two distinct points lie on one line, two distinct lines meet once, and four points have no three collinear.
 
 *Rules out counterexamples. Confidence: medium.* MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51E15. arXiv math.MG, math.CO. Level 2: later undergraduate.
 
@@ -571,7 +571,7 @@
 
 ### Swapping points and lines gives the converse of Desargues
 
-**Remember:** Swap points and lines, and Desargues runs backwards.
+**Remember:** Projective duality swaps points and lines while preserving incidence, turning collinear points into concurrent lines and vice versa.
 
 *True by definition.* MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51A20. arXiv math.MG. Level 2: later undergraduate.
 
@@ -589,7 +589,7 @@
 
 ### The quadrangle definition makes collineations preserve harmonic quadruples
 
-**Remember:** Harmonic means a quadrangle draws it, and collineations carry quadrangles.
+**Remember:** A harmonic quadruple A, B, C, D comes from a quadrangle, four points with no three collinear, whose opposite side pairs meet at A, at B, and on AB at C and D.
 
 *True by definition.* MSC 51A20 (Configuration theorems in linear incidence geometry), 51A30, 51N15. arXiv math.MG. Level 2: later undergraduate.
 
@@ -605,7 +605,7 @@
 
 ### Counting lines as circles removes the exceptions in inversion
 
-**Remember:** A line is a circle through the point at infinity.
+**Remember:** A generalised circle in the plane extended by a point at infinity is any ordinary circle or any line, viewed as passing through infinity.
 
 *Makes the theorem clean to state or prove.* MSC 51B10 (Möbius geometries), 30C20. arXiv math.MG, math.CV. Level 2: later undergraduate.
 
@@ -621,7 +621,7 @@
 
 ### Four points share a Möbius-image circle exactly when their cross-ratio is real
 
-**Remember:** Normalize three points, and their circle becomes the real line.
+**Remember:** A generalized circle on the Riemann sphere is a Möbius image of ℝ ∪ {∞}; the cross-ratio of four distinct points is the fourth's image when the first three map to 0, 1, ∞.
 
 *True by definition.* MSC 51B10 (Möbius geometries), 30C20. arXiv math.CV, math.MG. Level 2: later undergraduate.
 
@@ -639,7 +639,7 @@
 
 ### Normalizing three points makes the cross-ratio Möbius invariant
 
-**Remember:** Normalize three points, then read off where the fourth lands.
+**Remember:** The cross-ratio of four distinct points on the Riemann sphere is the fourth's image under the unique Möbius map sending the first three to 0, 1, ∞.
 
 *True by definition.* MSC 51B10 (Möbius geometries), 30C20. arXiv math.CV, math.MG. Level 2: later undergraduate.
 
@@ -657,7 +657,7 @@
 
 ### Absolute geometry proves once what holds in Euclidean and hyperbolic planes
 
-**Remember:** Drop the parallel postulate and prove theorems for both worlds.
+**Remember:** Absolute geometry is plane geometry built from Hilbert’s incidence, order, congruence, and continuity axioms with no parallel axiom.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 51F05 (Absolute planes in metric geometry), 51M05. arXiv math.MG. Level 2: later undergraduate.
 
@@ -673,7 +673,7 @@
 
 ### Conjugation gives the product of two plane reflections
 
-**Remember:** Two reflections cancel the bars and leave a turn or a shift.
+**Remember:** Reflection in the line through p at angle α to the real axis sends z to p + (cos 2α + i sin 2α) times the conjugate of z − p.
 
 *True by definition.* MSC 51F15 (Reflection groups, reflection geometries). arXiv math.MG, math.GR. Level 2: later undergraduate.
 
@@ -689,7 +689,7 @@
 
 ### The moved subspace gives the shortest orthogonal reflection factorization
 
-**Remember:** Each reflection can remove at most one moved direction.
+**Remember:** The moved subspace of an orthogonal linear map A on finite-dimensional Euclidean space is the set of all displacements x − Ax.
 
 *Makes the theorem clean to state or prove.* MSC 51F15 (Reflection groups, reflection geometries). arXiv math.MG, math.GR. Level 2: later undergraduate.
 
@@ -707,7 +707,7 @@
 
 ### Orthogonal determinant-one matrices make compositions of rotations into rotations
 
-**Remember:** Rotation means orthogonal with determinant one, and products keep both.
+**Remember:** A rotation of ℝ³ about the origin is a linear map whose matrix A satisfies AᵀA = I and det A = 1.
 
 *True by definition.* MSC 51F25 (Orthogonal and unitary groups in metric geometry), 20G20. arXiv math.MG, math.RA. Level 2: later undergraduate.
 
@@ -723,7 +723,7 @@
 
 ### Proper orthogonal maps in three dimensions must fix an axis
 
-**Remember:** In three dimensions a proper orthogonal map fixes a line.
+**Remember:** A proper orthogonal map is a linear map that preserves dot products and has determinant +1.
 
 *Rules out counterexamples.* MSC 51F25 (Orthogonal and unitary groups in metric geometry), 20H15. arXiv math.GR, math.MG. Level 2: later undergraduate.
 
@@ -741,7 +741,7 @@
 
 ### Quaternion conjugation represents each rotation by exactly two signs
 
-**Remember:** Opposite unit quaternions always give the same rotation.
+**Remember:** Quaternion conjugation by a unit quaternion q rotates a vector v ∈ ℝ³ with zero real part to qvq⁻¹.
 
 *True by definition.* MSC 51F25 (Orthogonal and unitary groups in metric geometry), 20H15. arXiv math.GR, math.MG. Level 2: later undergraduate.
 
@@ -757,7 +757,7 @@
 
 ### Unit quaternion multiplication gives the axis of a composed rotation
 
-**Remember:** Multiply the two quaternions and read the axis from the vector part.
+**Remember:** The unit quaternion q = cos(θ/2) + u sin(θ/2) rotates vectors v with zero real part about unit axis u by θ via v ↦ qvq⁻¹.
 
 *True by definition.* MSC 51F25 (Orthogonal and unitary groups in metric geometry), 20G20. arXiv math.MG, math.RA. Level 2: later undergraduate.
 
@@ -773,7 +773,7 @@
 
 ### Directed line angles give one test for four points on a circle
 
-**Remember:** Count line angles modulo a straight angle, and the two cases merge.
+**Remember:** The directed angle from line ℓ to line m is the counterclockwise turn carrying ℓ onto m modulo 180°.
 
 *Makes the theorem clean to state or prove.* MSC 51M04 (Elementary problems in Euclidean geometries), 97G40. arXiv math.MG, math.HO. Level 2: later undergraduate.
 
@@ -791,7 +791,7 @@
 
 ### Equal powers define radical axes and make them meet
 
-**Remember:** Equal power for two pairs forces equal power for the third.
+**Remember:** The radical axis of two circles with different centres is the set of points P sharing equal power \|PM\|² − r² for each centre M and radius r.
 
 *True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries), 51M15. arXiv math.MG, math.HO. Level 2: later undergraduate.
 
@@ -807,7 +807,7 @@
 
 ### Eudoxus’s ratio definition proves Euclid’s triangle area theorem
 
-**Remember:** Equal ratios mean every test with multiples gives the same answer.
+**Remember:** Eudoxus defines a:b = c:d for same-kind positive magnitudes when ma compares to nb just as mc compares to nd for all integers m, n ≥ 1.
 
 *True by definition. Confidence: medium.* MSC 51M04 (Elementary problems in Euclidean geometries), 01A20. arXiv math.HO, math.MG. Level 2: later undergraduate.
 
@@ -825,7 +825,7 @@
 
 ### Halving from the orthocenter puts nine points on one circle
 
-**Remember:** Halve the circumcircle toward the orthocenter to find all nine points.
+**Remember:** The nine-point circle shrinks a triangle's circumcircle by half toward its orthocenter H, taking all midpoints of HP.
 
 *True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries). arXiv math.MG. Level 2: later undergraduate.
 
@@ -841,7 +841,7 @@
 
 ### Inverting at a vertex makes Ptolemy a triangle inequality
 
-**Remember:** Invert at one vertex; the other three obey the triangle inequality.
+**Remember:** Inversion in the unit circle about A maps each point X ≠ A to the point X′ on ray AX satisfying AX·AX′ = 1.
 
 *True by definition.* MSC 51M04 (Elementary problems in Euclidean geometries), 51B10. arXiv math.MG. Level 2: later undergraduate.
 
@@ -859,7 +859,7 @@
 
 ### A continuity axiom is needed so Euclid's two circles meet
 
-**Remember:** No gaps in the line, so circles cannot slip past each other.
+**Remember:** A line is Dedekind complete when every nonempty bounded-above set of its coordinates has a least upper bound.
 
 *Rules out counterexamples.* MSC 51M05 (Euclidean geometries (general) and generalizations), 51F05. arXiv math.MG. Level 2: later undergraduate.
 
@@ -877,7 +877,7 @@
 
 ### Allowing ideal vertices lets hyperbolic triangles reach the maximal area π
 
-**Remember:** Push all three corners to infinity, and the area is exactly π.
+**Remember:** An ideal vertex of a hyperbolic triangle is a point at infinity where two sides approach without meeting, counting as angle zero.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries), 51M25. arXiv math.MG. Level 2: later undergraduate.
 
@@ -893,7 +893,7 @@
 
 ### Horizontal horocycles show why all horocycles are congruent
 
-**Remember:** Send the base point to infinity, then scale the height.
+**Remember:** In the upper half-plane, a horocycle is a horizontal line if based at ∞, or a Euclidean circle tangent to the real axis minus its contact point.
 
 *True by definition.* MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries). arXiv math.MG. Level 2: later undergraduate.
 
@@ -909,7 +909,7 @@
 
 ### Klein chord lines give infinitely many parallels through a point
 
-**Remember:** Many chords through a point miss a given chord.
+**Remember:** In the Beltrami–Klein model, points are interior disk points, lines are open chords between boundary points, and parallels never cross inside.
 
 *True by definition.* MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries), 51M10. arXiv math.MG. Level 2: later undergraduate.
 
@@ -927,7 +927,7 @@
 
 ### Moving a boundary endpoint to infinity straightens hyperbolic geodesics
 
-**Remember:** Send one end to infinity, and the arc becomes vertical.
+**Remember:** In the Poincaré half-plane y &gt; 0 with length ∫\|dz\|/y, an orthogonal arc is a vertical line or boundary-centered semicircle meeting the boundary at right angles.
 
 *Makes the theorem clean to state or prove.* MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries), 51B10. arXiv math.MG. Level 2: later undergraduate.
 
@@ -943,7 +943,7 @@
 
 ### Proper spherical triangles keep sides and angles below π for polar duality
 
-**Remember:** Choose short arcs, small angles, and poles facing the opposite vertices.
+**Remember:** A proper spherical triangle has vertices not on one great circle, shorter-arc sides, and angles &lt; π; its polar triangle takes each side's pole on the opposite vertex's side.
 
 *Rules out counterexamples. Confidence: medium.* MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries), 51M10. arXiv math.MG. Level 2: later undergraduate.
 
@@ -961,7 +961,7 @@
 
 ### Scaling every direction equally preserves angles in the Poincaré disk
 
-**Remember:** The same stretch in every direction leaves angles unchanged.
+**Remember:** The Poincaré disk scales every tangent vector at z equally by 2/(1 − \|z\|²) times its Euclidean length.
 
 *True by definition.* MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries). arXiv math.MG. Level 2: later undergraduate.
 
@@ -977,7 +977,7 @@
 
 ### The disk boundary gives exactly two limiting parallels
 
-**Remember:** A chord has two ends, so a point has two limiting parallels.
+**Remember:** In the Klein model, ideal points are the boundary ends of open-chord lines, and two distinct lines are limiting parallel when they share an ideal endpoint.
 
 *True by definition.* MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries). arXiv math.MG. Level 2: later undergraduate.
 
@@ -993,7 +993,7 @@
 
 ### The half-plane length rule makes vertical segments shortest
 
-**Remember:** Changing height costs at least the change in its logarithm.
+**Remember:** The hyperbolic length of a piecewise smooth path in the upper half-plane y &gt; 0 is ∫\|dz\|/y, its Euclidean arc length divided by height.
 
 *True by definition.* MSC 51M09 (Elementary problems in hyperbolic and elliptic geometries). arXiv math.MG. Level 2: later undergraduate.
 
@@ -1009,7 +1009,7 @@
 
 ### Identifying antipodal points makes two points determine one line
 
-**Remember:** Glue opposite points, and great circles behave like lines.
+**Remember:** The elliptic plane identifies antipodal points on a sphere as points and takes great circles as lines.
 
 *Makes the theorem clean to state or prove.* MSC 51M10 (Hyperbolic and elliptic geometries (general) and generalizations), 51M09. arXiv math.MG. Level 2: later undergraduate.
 
@@ -1025,7 +1025,7 @@
 
 ### Archimedean solids need vertex-transitive symmetry to number thirteen
 
-**Remember:** Corners must be swapped by symmetries, not merely look alike.
+**Remember:** An Archimedean solid is a vertex-transitive convex polyhedron with regular faces, excluding Platonic solids, prisms, and antiprisms.
 
 *Rules out counterexamples.* MSC 51M20 (Polyhedra and polytopes; regular figures, division of spaces), 52B15. arXiv math.MG. Level 2: later undergraduate.
 
@@ -1043,7 +1043,7 @@
 
 ### The Schläfli symbol {p, q, r} turns the regular polytopes of dimension 4 into an angle count with six solutions
 
-**Remember:** In {p, q, r}, each face has p sides, q faces meet at each vertex of a cell, and r cells meet at each edge.
+**Remember:** The Schläfli symbol {p, q, r} builds a regular 4-polytope recursively: regular p-gons {p}, q per vertex in cell {p, q}, and r cells per edge.
 
 *Makes the theorem clean to state or prove.* MSC 51M20 (Polyhedra and polytopes; regular figures, division of spaces), 52B15, 52B11. arXiv math.MG. Level 2: later undergraduate.
 
@@ -1061,7 +1061,7 @@
 
 ### Affine combination operations make barycentres independent of an origin
 
-**Remember:** Weighted combinations are basic operations, so no origin is ever chosen.
+**Remember:** An affine space over a field is a nonempty set with unit-sum weighted combination maps Cᵣ where unit weight picks one point and nested combinations multiply weights.
 
 *True by definition.* MSC 51N10 (Affine analytic geometry), 08B99. arXiv math.MG, math.CT. Level 2: later undergraduate.
 
@@ -1079,7 +1079,7 @@
 
 ### Affine spaces as level sets give unique linear extensions
 
-**Remember:** An affine map becomes linear when one extra coordinate carries the translation.
+**Remember:** An affine space is the value-1 level set of a linear map onto k, and an affine map restricts a linear map preserving that value.
 
 *True by definition.* MSC 51N10 (Affine analytic geometry), 15A04. arXiv math.MG, math.CT. Level 2: later undergraduate.
 
@@ -1095,7 +1095,7 @@
 
 ### Ellipses as affine circle images align parallel chord midpoints
 
-**Remember:** Stretch the circle, and its diameter of midpoints stretches with it.
+**Remember:** An ellipse is the image of the unit circle under an invertible affine map x ↦ Ax + b.
 
 *True by definition.* MSC 51N10 (Affine analytic geometry), 51M04. arXiv math.MG. Level 2: later undergraduate.
 
@@ -1113,7 +1113,7 @@
 
 ### Ellipses as affine circle images give tangent parallelograms equal areas
 
-**Remember:** Every tangent square of the circle stretches to area 4ab.
+**Remember:** An ellipse of semi-axes a, b is a rigid motion of (x, y) ↦ (ax, by) on the unit circle, with conjugate diameters each bisecting chords parallel to the other.
 
 *True by definition.* MSC 51N10 (Affine analytic geometry), 51M25. arXiv math.MG. Level 2: later undergraduate.
 
@@ -1129,7 +1129,7 @@
 
 ### Three noncollinear points determine an affine transformation
 
-**Remember:** The first point sets the origin, and the other two set the directions.
+**Remember:** An affine transformation of ℝ² is x ↦ Mx + b with M invertible linear, and an affine frame is three ordered noncollinear points.
 
 *Rules out counterexamples.* MSC 51N10 (Affine analytic geometry). arXiv math.MG. Level 2: later undergraduate.
 
@@ -1145,7 +1145,7 @@
 
 ### A basis and its sum determine a projective map
 
-**Remember:** The sum fixes the relative scales of the three basis vectors.
+**Remember:** In the real projective plane, an invertible linear map induces a projective map, and a projective frame is three basis-vector points followed by their sum.
 
 *True by definition.* MSC 51N15 (Projective analytic geometry), 51A05. arXiv math.MG. Level 2: later undergraduate.
 
@@ -1161,7 +1161,7 @@
 
 ### An invertible conic matrix gives each point one tangent
 
-**Remember:** Invertible Q makes Qp nonzero, so the tangent is one line.
+**Remember:** A nondegenerate real projective conic is pᵀQp = 0 for invertible symmetric Q, and its tangent at p meets the restricted equation with a double root.
 
 *Rules out counterexamples.* MSC 51N15 (Projective analytic geometry), 51N35. arXiv math.MG. Level 2: later undergraduate.
 
@@ -1177,7 +1177,7 @@
 
 ### In the projective plane, ellipse, parabola and hyperbola are one curve
 
-**Remember:** Ellipse misses infinity, parabola touches it, hyperbola crosses it.
+**Remember:** A real nondegenerate conic is a nonempty set of projective points \[x\] satisfying xᵀQx = 0 for an invertible symmetric real matrix Q.
 
 *Makes the theorem clean to state or prove.* MSC 51N15 (Projective analytic geometry), 14H50. arXiv math.MG, math.AG. Level 2: later undergraduate.
 
@@ -1193,7 +1193,7 @@
 
 ### Preserving the line at infinity characterizes affine transformations
 
-**Remember:** Preserve the line at infinity and the remaining coordinates transform affinely.
+**Remember:** A projective transformation is an invertible 3×3 matrix on scaled triples \[x:y:z\], separating affine points \[x:y:1\] from the line at infinity \[x:y:0\].
 
 *True by definition.* MSC 51N15 (Projective analytic geometry), 51N10. arXiv math.MG. Level 2: later undergraduate.
 
@@ -1209,7 +1209,7 @@
 
 ### Projective lines defined by subspaces always meet in a plane
 
-**Remember:** Two distinct planes through the origin of k³ share exactly one line.
+**Remember:** In the projective plane over a field k, points are 1-dimensional subspaces of k³, lines are 2-dimensional subspaces, and incidence is containment.
 
 *True by definition.* MSC 51N15 (Projective analytic geometry), 51A05. arXiv math.MG, math.AG. Level 2: later undergraduate.
 
@@ -1225,7 +1225,7 @@
 
 ### Symmetric matrix polars make La Hire’s theorem a symmetry
 
-**Remember:** Switching the two vectors does not change the symmetric form.
+**Remember:** For a real projective conic xᵀMx = 0 with invertible symmetric M, the polar of \[p\] is the line of points \[x\] satisfying pᵀMx = 0.
 
 *True by definition.* MSC 51N15 (Projective analytic geometry), 51A50. arXiv math.MG, math.AG. Level 2: later undergraduate.
 
@@ -1243,7 +1243,7 @@
 
 ### The cross-ratio classifies four points on a projective line
 
-**Remember:** Fix three points and read off the fourth.
+**Remember:** The cross-ratio of four distinct points on a real projective line is where the fourth lands after the unique projective map sends the first three to ∞, 0, 1.
 
 *True by definition.* MSC 51N15 (Projective analytic geometry). arXiv math.MG. Level 2: later undergraduate.
 
@@ -1259,7 +1259,7 @@
 
 ### The inverse conic matrix describes all its tangents
 
-**Remember:** Read a line’s coefficients as the coordinates of its dual point.
+**Remember:** In the dual projective plane, each point is a projective line ℓᵀx = 0 represented by its coefficient vector ℓ up to nonzero scaling.
 
 *Makes the theorem clean to state or prove.* MSC 51N15 (Projective analytic geometry), 51N35. arXiv math.MG. Level 2: later undergraduate.
 
@@ -1275,7 +1275,7 @@
 
 ### The tangent completes projection from a point on a conic
 
-**Remember:** Count the tangent as the secant whose two points coincide.
+**Remember:** Projection from a point P on a nondegenerate real projective conic maps each other point Q to line PQ and maps P to its twice-meeting tangent.
 
 *Makes the theorem clean to state or prove.* MSC 51N15 (Projective analytic geometry). arXiv math.MG. Level 2: later undergraduate.
 
@@ -1291,7 +1291,7 @@
 
 ### When do the three diagonal points lie on one line?
 
-**Remember:** Pair up four points; the two joining lines cross diagonally.
+**Remember:** For four projective points with no three collinear, each of the three splits into two pairs gives a diagonal point where the two pair-lines meet.
 
 *True by definition.* MSC 51N15 (Projective analytic geometry), 51A05. arXiv math.MG. Level 2: later undergraduate.
 
@@ -1307,7 +1307,7 @@
 
 ### Quadratic equations put any five points on a projective conic
 
-**Remember:** Six coefficients up to scale, five points, one conic.
+**Remember:** A projective conic is the zero set of a nonzero homogeneous quadratic ax² + by² + cz² + dxy + exz + fyz, allowing degenerate cases.
 
 *True by definition.* MSC 51N35 (Questions of classical algebraic geometry), 51N15, 14N05. arXiv math.MG, math.AG. Level 2: later undergraduate.
 
@@ -1323,7 +1323,7 @@
 
 ### Holomorphicity excludes projective field twists
 
-**Remember:** Holomorphic maps cannot conjugate coordinates, so only the linear part remains.
+**Remember:** A holomorphic collineation of complex projective space is a locally complex-differentiable bijection preserving lines; a homography comes from an invertible complex-linear map.
 
 *Rules out counterexamples.* MSC 51A10 (Homomorphism, automorphism and dualities in linear incidence geometry). arXiv math.CV. Level 3: graduate.
 
@@ -1339,7 +1339,7 @@
 
 ### Hermitian forms make Möbius maps preserve generalized circles
 
-**Remember:** A circle is a Hermitian form with negative determinant.
+**Remember:** On the Riemann sphere of nonzero vectors w ∈ ℂ² up to scaling, a generalized circle is where w\*Hw = 0 for a Hermitian matrix H with det H &lt; 0.
 
 *True by definition.* MSC 51B10 (Möbius geometries), 30C20. arXiv math.CV, math.MG. Level 3: graduate.
 
@@ -1355,7 +1355,7 @@
 
 ### Thickness excludes finite generalized pentagons
 
-**Remember:** Three lines on every point, three points on every line.
+**Remember:** A thick generalized n-gon has incidence graph diameter n and shortest cycle 2n, with at least three lines on every point and at least three points on every line.
 
 *Rules out counterexamples.* MSC 51E12 (Generalized quadrangles and generalized polygons in finite geometry). arXiv math.CO. Level 3: graduate.
 
@@ -1373,7 +1373,7 @@
 
 ### Weyl distances measure shortest galleries
 
-**Remember:** Each gallery step changes the Weyl distance by one generator at most.
+**Remember:** A Weyl distance δ(A,B) in a Coxeter group is 1 iff A = B; if δ(A,C) = s for generator s and w = δ(A,B), δ(C,B) is w or sw, with sw occurring for some C and for all C if longer.
 
 *True by definition.* MSC 51E24 (Buildings and the geometry of diagrams). arXiv math.GR. Level 3: graduate.
 
@@ -1391,7 +1391,7 @@
 
 ### Cone order makes maps nonexpansive
 
-**Remember:** Squeeze v between two multiples of w; their ratio's log is distance.
+**Remember:** For a closed convex cone K with K ∩ −K = {0} and order v ≤ w when w − v ∈ K, the Hilbert distance of interior points v, w is log(M/m) for least M and greatest m with mw ≤ v ≤ Mw.
 
 *True by definition.* MSC 51F30 (Lipschitz and coarse geometry of metric spaces). arXiv math.MG. Level 3: graduate.
 
@@ -1407,7 +1407,7 @@
 
 ### Defining tight spans by minimal functions makes self-maps fixing X the identity
 
-**Remember:** Every value is as small as the triangle inequality allows.
+**Remember:** The tight span of a metric space (X, d) is the pointwise-minimal functions f on X satisfying f(x) + f(y) ≥ d(x, y), equipped with the supremum distance.
 
 *True by definition. Confidence: medium.* MSC 51F30 (Lipschitz and coarse geometry of metric spaces), 54E35. arXiv math.MG. Level 3: graduate.
 
@@ -1423,7 +1423,7 @@
 
 ### Quasi-isometry lets a group be compared with the space it acts on
 
-**Remember:** From far away, a group looks like the space it tiles.
+**Remember:** A quasi-isometry is a map f with d(x,y)/A − B ≤ d(f(x),f(y)) ≤ A·d(x,y) + B for some A ≥ 1, B ≥ 0 such that every target point lies within B of the image.
 
 *Makes the theorem clean to state or prove.* MSC 51F30 (Lipschitz and coarse geometry of metric spaces), 20F65. arXiv math.MG, math.GR. Level 3: graduate.
 
@@ -1441,7 +1441,7 @@
 
 ### Flat comparisons force inner products
 
-**Remember:** Triangles no fatter than flat ones force the parallelogram law.
+**Remember:** A geodesic space is CAT(0) when any two points on a geodesic triangle are no farther apart than matching points on a Euclidean triangle with the same side lengths.
 
 *Makes the theorem clean to state or prove.* MSC 51F99 (Metric geometry). arXiv math.MG. Level 3: graduate.
 
@@ -1459,7 +1459,7 @@
 
 ### Hyperconvexity aligns Čech and Rips
 
-**Remember:** Balls close enough in pairs share one common point.
+**Remember:** A space is hyperconvex when closed balls B(xᵢ,rᵢ) with d(xᵢ,xⱼ) ≤ rᵢ + rⱼ always share a point, matching Rips faces of pairwise distance ≤ r with Čech faces where r/2-balls meet.
 
 *Rules out counterexamples.* MSC 51F99 (Metric geometry). arXiv math.MG. Level 3: graduate.
 
@@ -1478,7 +1478,7 @@
 
 ### Local compactness saves shortest paths
 
-**Remember:** Compactness keeps a minimizing sequence from escaping.
+**Remember:** A locally compact length space is a metric space where each point has a compact neighborhood and every distance is the infimum of connecting path lengths.
 
 *Rules out counterexamples.* MSC 51F99 (Metric geometry). arXiv math.MG. Level 3: graduate.
 
@@ -1494,7 +1494,7 @@
 
 ### Simple connectedness excludes flat cylinders
 
-**Remember:** With no loops to wrap around, local comparison becomes global.
+**Remember:** A locally CAT(0) space has geodesic triangles no fatter than Euclidean ones in a neighborhood of each point, and is simply connected when path connected with every loop contractible.
 
 *Rules out counterexamples.* MSC 51F99 (Metric geometry). arXiv math.MG. Level 3: graduate.
 
@@ -1510,7 +1510,7 @@
 
 ### Correspondences control diameters
 
-**Remember:** Paired distances differ little, so the largest ones do too.
+**Remember:** The Gromov–Hausdorff distance of compact spaces is half the infimal distortion sup \|d(x,x′) − d(y,y′)\| over correspondences matching every point of each space with the other.
 
 *True by definition.* MSC 51K05 (General theory of distance geometry). arXiv math.MG. Level 3: graduate.
 
@@ -1526,7 +1526,7 @@
 
 ### Uniform covers give convergent subsequences
 
-**Remember:** One diameter bound and one ball count serve every member.
+**Remember:** A family of metric spaces is uniformly totally bounded if one diameter bound D and, for each ε &gt; 0, one cover count N(ε) of ε-balls hold across all members.
 
 *Rules out counterexamples.* MSC 51K05 (General theory of distance geometry). arXiv math.MG. Level 3: graduate.
 
@@ -1542,7 +1542,7 @@
 
 ### Stating geometry in first-order logic makes it decidable
 
-**Remember:** Quantify over points and use only betweenness and equal distances.
+**Remember:** Tarski's elementary Euclidean geometry is the first-order theory of points with only betweenness and equal distance, restricting continuity to first-order definable sets.
 
 *Makes the theorem clean to state or prove.* MSC 51M05 (Euclidean geometries (general) and generalizations), 03C10, 03B25. arXiv math.LO, math.MG. Level 3: graduate.
 
@@ -1560,7 +1560,7 @@
 
 ### Defining distance by the Minkowski form makes Lorentz maps isometries
 
-**Remember:** Any map that preserves the Minkowski form preserves the distance it defines.
+**Remember:** Hyperbolic space is the sheet B(x,x) = −1 with x₀ &gt; 0 for the Minkowski form B(u,v) = −u₀v₀ + u₁v₁ + ⋯ + uₙvₙ on ℝⁿ⁺¹, with distance d(u,v) = arcosh(−B(u,v)).
 
 *True by definition.* MSC 51M10 (Hyperbolic and elliptic geometries (general) and generalizations), 22E43. arXiv math.MG, math.DG. Level 3: graduate.
 
@@ -1576,7 +1576,7 @@
 
 ### Buekenhout's projective lines take the central collineations as given data
 
-**Remember:** A bare line has no structure, so its symmetries are data.
+**Remember:** A Buekenhout projective line is a set ℓ equipped with a permutation group Λ(p,q) for each pair p, q, and is Desarguesian when each Λ(p,q) acts transitively off {p, q}.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 51A05 (General theory of linear incidence geometry and projective geometries), 51M35. arXiv math.MG. Level 4: research.
 
@@ -1594,7 +1594,7 @@
 
 ### Coarse amenability at infinity of box spaces characterizes coarsely amenable groups
 
-**Remember:** Far out, every bounded patch carries slowly varying local averages.
+**Remember:** Coarse amenability at infinity gives S &gt; 0 for R, ε &gt; 0 so L-bounded finite F outside K(L) carry probability measures μₓ supported within S of x with ‖μₓ − μᵧ‖₁ ≤ ε for d(x,y) ≤ R.
 
 *Makes the theorem clean to state or prove.* MSC 51F30 (Lipschitz and coarse geometry of metric spaces), 20F69, 20E26. arXiv math.GR, math.MG. Level 4: research.
 
@@ -1612,7 +1612,7 @@
 
 ### Equilateral comparisons detect diameter partitions
 
-**Remember:** Points sharing a label must fit in one small piece.
+**Remember:** Gromov–Hausdorff distance is half the least distortion, the largest \|d(x,x′) − d(y,y′)\| over paired points of a correspondence giving every point of both spaces a partner.
 
 *Makes the theorem clean to state or prove.* MSC 51K05 (General theory of distance geometry), 52A37. arXiv math.MG. Level 4: research.
 
@@ -1628,7 +1628,7 @@
 
 ### Densities make Euler's formula hold for star polyhedra
 
-**Remember:** Count each pentagram twice, because it winds around twice.
+**Remember:** Face or vertex-figure density is winding count around the center; polyhedron density is how often radially projected faces cover a generic point of the circumsphere.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 51M20 (Polyhedra and polytopes; regular figures, division of spaces), 55M25. arXiv math.MG. Level 4: research.
 

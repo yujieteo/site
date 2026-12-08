@@ -1,6 +1,6 @@
 ### Laplace transforms turn oscillations into algebra
 
-**Remember:** The exponential weight turns derivatives into powers and initial values.
+**Remember:** The one-sided Laplace transform of x is X(s) = ∫ exp(−st)x(t) dt over t ≥ 0 wherever the integral converges.
 
 *True by definition.* MSC 44A10 (Laplace transform), 34A25. arXiv math.CA. Level 2: later undergraduate.
 
@@ -16,7 +16,7 @@
 
 ### Point masses evaluate Laplace kernels
 
-**Remember:** A unit impulse just evaluates the kernel.
+**Remember:** The unit impulse at a ≥ 0 gives mass 1 to Borel sets containing a and 0 otherwise; the Laplace transform of a finite measure μ on \[0, ∞) is ∫ exp(−st) dμ(t) for Re s ≥ 0.
 
 *True by definition.* MSC 44A10 (Laplace transform). arXiv math.CA. Level 2: later undergraduate.
 
@@ -32,7 +32,7 @@
 
 ### Hyperplane integrals give Fourier slices
 
-**Remember:** Integrate across the plane, then transform along its normal.
+**Remember:** The Radon transform of integrable f on ℝⁿ in unit direction θ is the pushforward density of f(x) dx under x ↦ x·θ, equaling the integral over x·θ = s for almost every s.
 
 *True by definition.* MSC 44A12 (Radon transform). arXiv math.CA, math.AP. Level 2: later undergraduate.
 
@@ -50,7 +50,7 @@
 
 ### Formal Z transforms solve recurrences
 
-**Remember:** A delay is multiplication by the series variable.
+**Remember:** For a sequence x zero at negative indices, the formal Z-transform is X(w) = ∑ x\[n\]wⁿ over n ≥ 0, where w stands for 1/z and no convergence is needed.
 
 *True by definition.* MSC 44A55 (Discrete operational calculus). arXiv math.CA. Level 2: later undergraduate.
 
@@ -66,7 +66,7 @@
 
 ### Bounded support ensures moment uniqueness
 
-**Remember:** On a bounded interval, polynomials approximate every continuous test.
+**Remember:** Moments of a measure on ℝ are its integrals of 1, t, t², …; the Hausdorff moment problem asks for a finite positive measure on a fixed closed bounded interval with prescribed moments.
 
 *Rules out counterexamples.* MSC 44A60 (Moment problems). arXiv math.CA. Level 2: later undergraduate.
 
@@ -82,7 +82,7 @@
 
 ### Convergence regions distinguish Laplace signals
 
-**Remember:** The same fraction can describe opposite sides of time.
+**Remember:** The two-sided Laplace transform of measurable f on ℝ pairs F(s) = ∫ exp(−st)f(t) dt over ℝ with its region of absolute convergence, where ∫ \|exp(−st)f(t)\| dt &lt; ∞.
 
 *Rules out counterexamples.* MSC 44A10 (Laplace transform). arXiv math.CA. Level 3: graduate.
 
@@ -98,7 +98,7 @@
 
 ### Fourier inversion recovers Laplace inputs
 
-**Remember:** On a vertical line, Laplace inversion is Fourier inversion with damping removed.
+**Remember:** The Laplace transform of f on \[0, ∞) is F(s) = ∫ exp(−st)f(t) dt over t ≥ 0, and the damped function at real c is exp(−ct)f(t) extended by zero to t &lt; 0.
 
 *True by definition.* MSC 44A10 (Laplace transform). arXiv math.CA. Level 3: graduate.
 
@@ -114,7 +114,7 @@
 
 ### Gamma averages invert Laplace transforms
 
-**Remember:** High Laplace derivatives average with weights that concentrate near t.
+**Remember:** For t &gt; 0 and n ≥ 1, the gamma average Aₙ(t) of f integrates f against the probability density proportional to uⁿexp(−nu/t) on u ≥ 0.
 
 *True by definition.* MSC 44A10 (Laplace transform). arXiv math.CA. Level 3: graduate.
 
@@ -132,7 +132,7 @@
 
 ### Zero extension absorbs initial values
 
-**Remember:** The jump at zero carries the initial value.
+**Remember:** The zero extension of f on \[0, ∞) equals f for t ≥ 0 and 0 for t &lt; 0, and the distributional derivative of g pairs with a test function φ to give −∫ gφ′.
 
 *True by definition.* MSC 44A10 (Laplace transform), 44A45. arXiv math.CA. Level 3: graduate.
 
@@ -148,7 +148,7 @@
 
 ### Backprojection transposes Radon integration
 
-**Remember:** Integrate over the same point and plane pairs in reverse order.
+**Remember:** The Radon transform Rf(θ, t) integrates f over the hyperplane x·θ = t for unit θ, while backprojection Bg(x) uniformly averages g(θ, x·θ) over all unit directions θ.
 
 *True by definition. Confidence: medium.* MSC 44A12 (Radon transform). arXiv math.FA. Level 3: graduate.
 
@@ -164,7 +164,7 @@
 
 ### Compact support restores limited-angle Radon uniqueness
 
-**Remember:** Analytic Fourier transform: one open wedge fixes all frequencies.
+**Remember:** Limited-angle Radon data of a planar function keep only its line integrals whose unit normals lie in a fixed nonempty open arc shorter than a semicircle.
 
 *Rules out counterexamples. Confidence: medium.* MSC 44A12 (Radon transform). arXiv math.CA. Level 3: graduate.
 
@@ -182,7 +182,7 @@
 
 ### Evenness makes Funk data injective
 
-**Remember:** Great circles pair opposite points, so only the even part survives.
+**Remember:** The Funk transform integrates a function on the unit sphere in ℝ³ over each great circle; a sphere function is even if values agree at opposite points and odd if negatives.
 
 *Rules out counterexamples.* MSC 44A12 (Radon transform). arXiv math.FA. Level 3: graduate.
 
@@ -198,7 +198,7 @@
 
 ### Frequency correction inverts Radon backprojection
 
-**Remember:** Backprojection blurs by 1/\|x\|; sharpen each frequency by \|ξ\|ⁿ⁻¹.
+**Remember:** The Radon transform integrates a function over each hyperplane in ℝⁿ, while its dual backprojection evaluates at x by averaging hyperplane data over all hyperplanes through x.
 
 *Makes the theorem clean to state or prove.* MSC 44A12 (Radon transform), 45Q05. arXiv math.CA. Level 3: graduate.
 
@@ -216,7 +216,7 @@
 
 ### Radon offset moments are polynomials
 
-**Remember:** On each slice, the offset is the dot product.
+**Remember:** The Radon transform Rf(θ, t) integrates f over the hyperplane x·θ = t for unit normal θ and signed offset t, so t equals x·θ on that slice.
 
 *True by definition.* MSC 44A12 (Radon transform). arXiv math.CA. Level 3: graduate.
 
@@ -232,7 +232,7 @@
 
 ### Radon projections preserve convolution
 
-**Remember:** Projection is linear, so it carries sums, hence convolutions.
+**Remember:** For a finite Borel measure μ on ℝⁿ and unit vector θ, the projected measure Pθμ on ℝ pushes μ forward via x ↦ x·θ, so (Pθμ)(E) = μ({x : x·θ ∈ E}) for Borel E.
 
 *True by definition. Confidence: medium.* MSC 44A12 (Radon transform). arXiv math.CA. Level 3: graduate.
 
@@ -248,7 +248,7 @@
 
 ### Hermite phases add transform orders
 
-**Remember:** One basis, one phase per mode, so orders add.
+**Remember:** The fractional Fourier transform of real order α multiplies each nth normalized Hermite coefficient in L²(ℝ) by exp(−iπαn/2) for n ≥ 0.
 
 *True by definition.* MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)). arXiv math.FA. Level 3: graduate.
 
@@ -266,7 +266,7 @@
 
 ### Kernel subtraction repairs Hilbert tails
 
-**Remember:** Subtract the far tail of the kernel; keep the local pole.
+**Remember:** The modified Hilbert transform of f at x is the principal value ∫ f(t)(1/(x − t) + c(t)) dt/π, where c(t) = 1/t for \|t\| &gt; 1 and 0 otherwise, omitting \|t − x\| ≤ ε as ε → 0⁺.
 
 *Rules out counterexamples.* MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)). arXiv math.CA. Level 3: graduate.
 
@@ -284,7 +284,7 @@
 
 ### Logarithms turn Mellin norm preservation into Fourier norm preservation
 
-**Remember:** Mellin is Fourier in logarithmic coordinates.
+**Remember:** For f on (0, ∞) and real c, the normalized Mellin transform of f at c + iξ is the unitary Fourier transform at −ξ of g(x) = exp(cx)f(exp(x)).
 
 *True by definition.* MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)). arXiv math.CA, math.AP. Level 3: graduate.
 
@@ -302,7 +302,7 @@
 
 ### Matching bases makes Bargmann unitary
 
-**Remember:** Hermite functions go to normalized monomials, basis to basis.
+**Remember:** The Bargmann transform linearly and continuously sends nth normalized Hermite functions, n ≥ 0, to zⁿ/√(n!); Bargmann–Fock space holds entire functions L² for exp(−\|z\|²) dA(z)/π.
 
 *True by definition.* MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)). arXiv math.FA. Level 3: graduate.
 
@@ -320,7 +320,7 @@
 
 ### Radial Fourier transforms explain Hankel inversion
 
-**Remember:** Radial functions ignore the reflection that two Fourier transforms make.
+**Remember:** For integer d ≥ 2 and h ∈ L²((0, ∞), rᵈ⁻¹ dr), the radial Hankel transform of h is the radial profile of the unitary Fourier transform of x ↦ h(\|x\|) on ℝᵈ.
 
 *True by definition.* MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)). arXiv math.CA. Level 3: graduate.
 
@@ -338,7 +338,7 @@
 
 ### Stieltjes boundary values recover atoms
 
-**Remember:** Scaled by ε, the kernel shrinks to a point indicator.
+**Remember:** The Stieltjes transform of a finite positive measure μ on ℝ is ∫ 1/(t − z) dμ(t) for nonreal z, and atoms of μ are points carrying positive mass.
 
 *True by definition. Confidence: medium.* MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)), 44A60. arXiv math.CA. Level 3: graduate.
 
@@ -354,7 +354,7 @@
 
 ### Stieltjes imaginary parts smooth measures
 
-**Remember:** Minus the imaginary part over π is μ blurred by Poisson.
+**Remember:** The Stieltjes transform of a finite positive measure μ on ℝ is G(z) = ∫ 1/(z − t) dμ(t) for nonreal z, and p\_ε(x) = −Im G(x + iε)/π for ε &gt; 0.
 
 *True by definition.* MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)). arXiv math.CA. Level 3: graduate.
 
@@ -372,7 +372,7 @@
 
 ### Product grids preserve Laplace uniqueness
 
-**Remember:** Grid samples test one coordinate at a time.
+**Remember:** Points are determining if Laplace values distinguish integrable functions almost everywhere; a product grid takes tuples from countable sequences of positive real part per coordinate.
 
 *Makes the theorem clean to state or prove.* MSC 44A30 (Multiple integral transforms). arXiv math.FA. Level 3: graduate.
 
@@ -390,7 +390,7 @@
 
 ### Logarithms transfer Young’s inequality
 
-**Remember:** The logarithm turns division into subtraction and dx/x into ordinary length.
+**Remember:** The Mellin convolution of f and g on (0, ∞) is ∫ f(x/y)g(y) dy/y over y &gt; 0, with all norms taken using the measure dx/x on (0, ∞).
 
 *True by definition.* MSC 44A35 (Convolution as an integral transform). arXiv math.CA. Level 3: graduate.
 
@@ -408,7 +408,7 @@
 
 ### Quadratic-phase convolution becomes multiplication
 
-**Remember:** Put the phase on both inputs, convolve, then remove it.
+**Remember:** With q(x) = exp(iax²) for real a, Tf(ξ) = ∫ q(x)f(x)exp(−ixξ) dx is the Fourier transform of qf, and adapted convolution is (qf ∗ qg)/q.
 
 *True by definition.* MSC 44A35 (Convolution as an integral transform), 44A15. arXiv math.FA, math.CA. Level 3: graduate.
 
@@ -424,7 +424,7 @@
 
 ### Convolution quotients make integration invertible
 
-**Remember:** Taking fractions gives integration an inverse and gives convolution a unit.
+**Remember:** A convolution quotient is a formal fraction f/g of continuous functions on \[0,∞) with g not identically zero, multiplied by (f∗g)(t) = ∫₀ᵗ f(t − s)g(s) ds.
 
 *True by definition.* MSC 44A40 (Calculus of Mikusi?ski and other operational calculi). arXiv math.CA. Level 3: graduate.
 
@@ -440,7 +440,7 @@
 
 ### Exponential moments ensure moment uniqueness
 
-**Remember:** Exponential tails make the moment series analytic, so moments fix the law.
+**Remember:** A probability measure μ on ℝ has an exponential moment when ∫ exp(ε\|x\|) dμ(x) is finite for some ε &gt; 0.
 
 *Rules out counterexamples.* MSC 44A60 (Moment problems), 44A10. arXiv math.CA. Level 3: graduate.
 
@@ -458,7 +458,7 @@
 
 ### Shifted moments detect negative support
 
-**Remember:** Squares test positivity; x times squares tests the half-line.
+**Remember:** A real sequence (mₙ) with m₀ = 1 passes the two Stieltjes tests when the linear map L(xⁿ) = mₙ gives L(p²) &gt; 0 and L(xp²) &gt; 0 for every nonzero real polynomial p.
 
 *Rules out counterexamples.* MSC 44A60 (Moment problems). arXiv math.CA. Level 3: graduate.
 
@@ -474,7 +474,7 @@
 
 ### Unit-interval moments have nonnegative differences
 
-**Remember:** Each difference multiplies by 1 − x, nonnegative on \[0,1\].
+**Remember:** A Hausdorff moment sequence is mₙ = ∫₀¹ xⁿ dμ for n ≥ 0 with one finite positive measure μ on \[0,1\], and iterated differences repeat mₙ ↦ mₙ − mₙ₊₁ finitely many times.
 
 *Rules out counterexamples.* MSC 44A60 (Moment problems). arXiv math.CA. Level 3: graduate.
 
@@ -493,7 +493,7 @@
 
 ### Compact support removes light ray ambiguity
 
-**Remember:** Analytic Fourier transforms let visible frequencies fix the hidden ones.
+**Remember:** The light ray transform integrates a function on ℝ¹⁺ⁿ for n ≥ 2 along straight lines of unit spatial speed, and compact support means vanishing outside a bounded set.
 
 *Rules out counterexamples.* MSC 44A12 (Radon transform). arXiv math.AP, math.CA. Level 4: research.
 
@@ -511,7 +511,7 @@
 
 ### Filtered Radon data localize ridges
 
-**Remember:** Opposite directions share the profile, with reversed offsets.
+**Remember:** For hyperplane integrals Rf(θ,t), a ridge distribution u in direction θ with finite measure r has ⟨u,f⟩ = ∫ Rf(θ,t) dr(t) and filtered Radon data ⟨u,R⁻¹g⟩ = ∫ g(θ,t) dr(t).
 
 *True by definition.* MSC 44A12 (Radon transform). arXiv math.FA. Level 4: research.
 
@@ -529,7 +529,7 @@
 
 ### Positive backprojections transfer Radon bounds
 
-**Remember:** Write the weight as hyperplanes, and hyperplane inequalities pass to integrals.
+**Remember:** A weight w has a positive backprojection when a nonnegative hyperplane measure ν gives ∫ wh dx = ∫ Rh dν for every measurable h ≥ 0, with Rh the hyperplane integral of h.
 
 *True by definition.* MSC 44A12 (Radon transform). arXiv math.FA. Level 4: research.
 
@@ -547,7 +547,7 @@
 
 ### Reflections select Hilbert modes
 
-**Remember:** Odd and even reflections select exactly the required half-integer modes.
+**Remember:** The reflected Hilbert transform extends f on (0,T) to a 4T-periodic function odd at 0 and even at T, applies minus the periodic Hilbert transform, and restricts to (0,T).
 
 *True by definition.* MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)), 42A50. arXiv math.CA, math.FA. Level 4: research.
 
@@ -565,7 +565,7 @@
 
 ### Stieltjes products add orders
 
-**Remember:** Products of powers of z + t average into one power.
+**Remember:** For α &gt; 0 and a finite positive measure μ on \[0,∞), the generalized Stieltjes transform of order α is ∫ (z + t)⁻ᵅ dμ(t) for z &gt; 0.
 
 *Makes the theorem clean to state or prove.* MSC 44A15 (Special integral transforms (Legendre, Hilbert, etc.)). arXiv math.CA. Level 4: research.
 

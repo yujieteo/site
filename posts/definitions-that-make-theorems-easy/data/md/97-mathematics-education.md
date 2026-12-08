@@ -1,6 +1,6 @@
 ### Counting residues gives Hermite’s floor identity
 
-**Remember:** The floor counts positive integers up to the cutoff.
+**Remember:** For x ≥ 0, the floor ⌊x⌋ is the number of positive integers at most x.
 
 *True by definition.* MSC 97F40 (Integers, rational numbers (educational aspects)), 11A07. arXiv math.HO. Level 1: early undergraduate.
 
@@ -18,7 +18,7 @@
 
 ### Mediants minimize the denominator
 
-**Remember:** The mediant is the sum of the two fraction vectors.
+**Remember:** For fractions a/b and c/d with positive denominators, the mediant (a + c)/(b + d) corresponds to the sum of integer vectors (b, a) and (d, c).
 
 *True by definition.* MSC 97F40 (Integers, rational numbers (educational aspects)), 11B57. arXiv math.HO. Level 1: early undergraduate.
 
@@ -34,7 +34,7 @@
 
 ### Powers of ten detect terminating decimals
 
-**Remember:** A reduced denominator must divide a power of ten.
+**Remember:** A number has a terminating decimal when it equals an integer divided by 10ᵏ for some k ≥ 0, giving k decimal places of 10⁻ᵏ.
 
 *True by definition.* MSC 97F40 (Integers, rational numbers (educational aspects)), 11A63. arXiv math.HO. Level 1: early undergraduate.
 
@@ -52,7 +52,7 @@
 
 ### Angles make roots of unity cyclic
 
-**Remember:** The nth roots divide the circle into n equal arcs.
+**Remember:** The angle of a point on the complex unit circle is its counterclockwise turn from 1, measured in turns modulo one turn.
 
 *True by definition.* MSC 97F50 (Real numbers, complex numbers (educational aspects)), 12D05. arXiv math.HO. Level 1: early undergraduate.
 
@@ -68,7 +68,7 @@
 
 ### Signed triangles add to polygon area
 
-**Remember:** Signed pieces cancel where unsigned pieces overcount.
+**Remember:** The signed area of triangle PQR is half the determinant of Q − P and R − P, positive when counterclockwise and negating when vertex order reverses.
 
 *Makes the theorem clean to state or prove.* MSC 97G30 (Area and volume (educational aspects)), 51N20, 01A50. arXiv math.HO. Level 1: early undergraduate.
 
@@ -84,7 +84,7 @@
 
 ### Equilateral triangles have no unique Euler line
 
-**Remember:** A single center cannot pick out a line.
+**Remember:** A triangle's Euler line joins its circumcenter, the center of the circle through its vertices, to its centroid, the average of its vertices, when distinct.
 
 *Rules out counterexamples.* MSC 97G40 (Plane and solid geometry (educational aspects)), 01A50, 51M04. arXiv math.HO. Level 1: early undergraduate.
 
@@ -100,7 +100,7 @@
 
 ### Rhombi include squares for the diagonal test
 
-**Remember:** Four equal sides, square corners allowed.
+**Remember:** A rhombus is a simple quadrilateral of positive area having four equal sides, including squares.
 
 *Makes the theorem clean to state or prove.* MSC 97G40 (Plane and solid geometry (educational aspects)), 01A20, 51M04. arXiv math.HO. Level 1: early undergraduate.
 
@@ -120,7 +120,7 @@
 
 ### Congruent shapes make similarity reflexive
 
-**Remember:** Allow scale one so each shape resembles itself.
+**Remember:** Two plane figures are similar if a positive-factor dilation, possibly by one, followed by a rigid motion maps one onto the other.
 
 *True by definition.* MSC 97G50 (Transformation geometry (educational aspects)), 51M05. arXiv math.HO. Level 1: early undergraduate.
 
@@ -136,7 +136,7 @@
 
 ### Center planes determine great circles
 
-**Remember:** Two independent radius vectors span one plane.
+**Remember:** A great circle is where a plane through a sphere's center cuts the sphere, and antipodal points are the two ends of a diameter.
 
 *True by definition.* MSC 97G60 (Plane and spherical trigonometry (educational aspects)), 51M09. arXiv math.HO. Level 1: early undergraduate.
 
@@ -152,7 +152,7 @@
 
 ### Directed angles add without cases
 
-**Remember:** Subtract directions, then cancel the middle one.
+**Remember:** Each ray from a vertex has a counterclockwise direction from a fixed ray, and the directed angle from A to B is B's direction minus A's modulo 360°.
 
 *True by definition. Confidence: medium.* MSC 97G60 (Plane and spherical trigonometry (educational aspects)), 51M04. arXiv math.HO. Level 1: early undergraduate.
 
@@ -168,7 +168,7 @@
 
 ### Dot products handle vertical perpendiculars
 
-**Remember:** No division is needed to test a right angle.
+**Remember:** The dot product of (a, b) and (c, d) is ac + bd, and a direction vector of a line is any nonzero vector along it.
 
 *True by definition.* MSC 97G70 (Analytic geometry, vector algebra (educational aspects)), 51N20. arXiv math.HO. Level 1: early undergraduate.
 
@@ -184,7 +184,7 @@
 
 ### Factoring makes rank symmetric
 
-**Remember:** Transpose both factors and reverse their order.
+**Remember:** The rank of a matrix A is the smallest k with A = BC where B has k columns and C has k rows, taking k = 0 for the zero matrix.
 
 *True by definition.* MSC 97H60 (Linear algebra (educational aspects)), 15A03. arXiv math.HO. Level 1: early undergraduate.
 
@@ -202,7 +202,7 @@
 
 ### Odd parts become Fibonacci tilings
 
-**Remember:** End each odd part with one square.
+**Remember:** A composition writes n as an ordered positive-integer sum, and each odd part 2k + 1 encodes into a length-n tiling of 1-squares and 2-dominoes as k dominoes then one square.
 
 *True by definition.* MSC 97K20 (Combinatorics (educational aspects)), 11B39. arXiv math.HO. Level 1: early undergraduate.
 
@@ -220,7 +220,7 @@
 
 ### Parent edges count tree vertices
 
-**Remember:** Every vertex except the root owns one edge.
+**Remember:** In a rooted tree, each nonroot vertex has a parent edge, the first edge on its unique path to the root, pairing every nonroot vertex with one edge.
 
 *True by definition.* MSC 97K30 (Graph theory (educational aspects)), 05C05. arXiv math.HO. Level 1: early undergraduate.
 
@@ -240,7 +240,7 @@
 
 ### Inner products give the parallelogram law
 
-**Remember:** Square the sum and difference, then cancel the mixed terms.
+**Remember:** In an inner product space, a vector's squared length ‖x‖² is its inner product ⟨x, x⟩ with itself.
 
 *True by definition.* MSC 97H60 (Linear algebra (educational aspects)), 46C05. arXiv math.HO. Level 2: later undergraduate.
 
@@ -260,7 +260,7 @@
 
 ### Row swaps rescue triangular factorization
 
-**Remember:** Swap a nonzero pivot into place.
+**Remember:** An LU factorization with row swaps of a square matrix A writes PA = LU with a permutation matrix P, lower triangular L having ones on its diagonal, and upper triangular U.
 
 *Makes the theorem clean to state or prove.* MSC 97H60 (Linear algebra (educational aspects)), 15A23. arXiv math.HO. Level 2: later undergraduate.
 
@@ -280,7 +280,7 @@
 
 ### Darboux bounds absorb bad endpoints
 
-**Remember:** Make the endpoint intervals short and the middle intervals fine.
+**Remember:** A bounded function on a closed interval is Darboux integrable if every ε &gt; 0 admits a finite partition with ∑ width × (sup − inf) &lt; ε.
 
 *True by definition.* MSC 97I50 (Integral calculus (educational aspects)), 26A42. arXiv math.HO. Level 2: later undergraduate.
 

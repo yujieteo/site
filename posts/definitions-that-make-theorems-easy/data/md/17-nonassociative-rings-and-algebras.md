@@ -1,6 +1,6 @@
 ### Power associativity gives exponent laws
 
-**Remember:** Each single element lives in its own associative world.
+**Remember:** An algebra is power-associative if each single element generates an associative subalgebra, making all bracketings of xⁿ equal.
 
 *Rules out counterexamples.* MSC 17A05 (Power-associative rings). arXiv math.RA. Level 2: later undergraduate.
 
@@ -16,7 +16,7 @@
 
 ### Alternating brackets exclude a characteristic two counterexample
 
-**Remember:** Alternation implies anticommutativity even when 2 is zero.
+**Remember:** A Lie bracket is a bilinear operation \[x,y\] that is alternating, meaning \[x,x\] = 0, and satisfies the Jacobi identity \[x,\[y,z\]\] + \[y,\[z,x\]\] + \[z,\[x,y\]\] = 0.
 
 *Rules out counterexamples. Confidence: medium.* MSC 17B01 (Identities, free Lie (super)algebras), 17B50. arXiv math.RA. Level 2: later undergraduate.
 
@@ -34,7 +34,7 @@
 
 ### Jacobi as a product rule gives the adjoint representation
 
-**Remember:** Jacobi says ad turns brackets into commutators.
+**Remember:** A Lie bracket is bilinear, alternating, and satisfies the product rule \[x,\[a,b\]\] = \[\[x,a\],b\] + \[a,\[x,b\]\], making each adₓ = \[x,−\] a derivation.
 
 *True by definition.* MSC 17B01 (Identities, free Lie (super)algebras), 17B10. arXiv math.RA, math.RT. Level 2: later undergraduate.
 
@@ -52,7 +52,7 @@
 
 ### Ruling out abelian ideals makes the adjoint representation faithful
 
-**Remember:** The centre is an abelian ideal, so it vanishes.
+**Remember:** A finite-dimensional Lie algebra 𝔤 is semisimple if it has no nonzero abelian ideal, meaning no nonzero subspace I with \[𝔤,I\] ⊆ I and \[I,I\] = 0.
 
 *True by definition.* MSC 17B20 (Simple, semisimple, reductive (super)algebras), 17B05. arXiv math.RT, math.RA. Level 2: later undergraduate.
 
@@ -68,7 +68,7 @@
 
 ### Killing squares gives Lie quotients
 
-**Remember:** Kill the squares to get a Lie bracket in every characteristic.
+**Remember:** A left Leibniz algebra has a bilinear bracket with \[x,\[y,z\]\] = \[\[x,y\],z\] + \[y,\[x,z\]\], and its Lie quotient mods out the span of all squares \[x,x\].
 
 *True by definition.* MSC 17A32 (Leibniz algebras). arXiv math.RA. Level 3: graduate.
 
@@ -86,7 +86,7 @@
 
 ### Anisotropic composition norms give division
 
-**Remember:** A product of nonzero norms cannot be zero.
+**Remember:** An anisotropic unital composition algebra has a nondegenerate quadratic norm N(xy) = N(x)N(y) vanishing only at 0.
 
 *Rules out counterexamples.* MSC 17A75 (Composition algebras). arXiv math.RA. Level 3: graduate.
 
@@ -118,7 +118,7 @@
 
 ### Invariant pairings identify the center
 
-**Remember:** Move the bracket across the pairing to detect central elements.
+**Remember:** A metric Lie algebra carries a nondegenerate symmetric bilinear form B that is invariant, satisfying B(\[x,y\],z) = B(x,\[y,z\]).
 
 *Rules out counterexamples. Confidence: medium.* MSC 17B05 (Structure theory for Lie algebras and superalgebras). arXiv math.RA. Level 3: graduate.
 
@@ -134,7 +134,7 @@
 
 ### Fundamental weights make integral weights the integer combinations of a basis
 
-**Remember:** Coroots test integrality; fundamental weights are their dual basis.
+**Remember:** Integral weights pair as integers with every coroot α∨ = 2α/(α,α), and fundamental weights are the dual basis to the simple coroots.
 
 *True by definition.* MSC 17B10 (Representations of Lie algebras and Lie superalgebras, algebraic theory (weights)), 17B22. arXiv math.RT. Level 3: graduate.
 
@@ -150,7 +150,7 @@
 
 ### Induction gives Verma modules their universal property
 
-**Remember:** Induction turns a choice of highest weight vector into a module map.
+**Remember:** The Verma module M(λ) = U(𝔤) ⊗ ℂλ over U(𝔟) induces the line ℂλ where the Borel 𝔟 acts by λ on 𝔥 and 0 on positive root spaces.
 
 *True by definition.* MSC 17B10 (Representations of Lie algebras and Lie superalgebras, algebraic theory (weights)). arXiv math.RT. Level 3: graduate.
 
@@ -170,7 +170,7 @@
 
 ### Verma modules give an irreducible module of every highest weight
 
-**Remember:** Build the largest module of weight λ first, then cut it down.
+**Remember:** The Verma module M(λ) = U(𝔤) ⊗ ℂλ over U(𝔟) induces the line ℂλ on which 𝔟 acts by λ on the Cartan 𝔥 and 0 on positive root spaces.
 
 *Makes the theorem clean to state or prove.* MSC 17B10 (Representations of Lie algebras and Lie superalgebras, algebraic theory (weights)). arXiv math.RT. Level 3: graduate.
 
@@ -189,7 +189,7 @@
 
 ### Abelian Lie algebras are not simple, so semisimple means no abelian ideals
 
-**Remember:** Simple means no proper ideals and not abelian, so lines are excluded.
+**Remember:** A simple Lie algebra is non-abelian with only ideals 0 and itself, and a semisimple Lie algebra is a direct sum of simple ones.
 
 *Rules out counterexamples.* MSC 17B20 (Simple, semisimple, reductive (super)algebras), 17B05. arXiv math.RA, math.RT. Level 3: graduate.
 
@@ -205,7 +205,7 @@
 
 ### Chevalley's integral basis builds the finite groups of Lie type uniformly
 
-**Remember:** Integer structure constants let every simple Lie algebra make finite groups.
+**Remember:** A Chevalley basis of simple coroots hᵢ and root vectors eα has \[eα,e₋α\] = hα and \[eα,eβ\] = ±(p+1)eα₊β, where p is maximal with β − pα a root.
 
 *Makes the theorem clean to state or prove.* MSC 17B20 (Simple, semisimple, reductive (super)algebras), 20G40. arXiv math.RT, math.GR. Level 3: graduate.
 
@@ -223,7 +223,7 @@
 
 ### Defining Lie algebras by Serre relations lifts diagram symmetries
 
-**Remember:** A symmetry of the relations permutes the generators.
+**Remember:** A diagram automorphism is an index permutation π preserving the Cartan matrix entries A<sub>π(i)π(j)</sub> = Aᵢⱼ used in the Chevalley–Serre relations.
 
 *True by definition.* MSC 17B20 (Simple, semisimple, reductive (super)algebras). arXiv math.RT. Level 3: graduate.
 
@@ -239,7 +239,7 @@
 
 ### Starting each classical family at the right rank makes the list non-redundant
 
-**Remember:** Start B at two, C at three, D at four, and nothing repeats.
+**Remember:** The classical simple Lie algebras are Aₙ = slₙ₊₁ for n ≥ 1, Bₙ = so₂ₙ₊₁ for n ≥ 2, Cₙ = sp₂ₙ for n ≥ 3, and Dₙ = so₂ₙ for n ≥ 4.
 
 *Makes the theorem clean to state or prove.* MSC 17B20 (Simple, semisimple, reductive (super)algebras), 17B22. arXiv math.RT, math.RA. Level 3: graduate.
 
@@ -255,7 +255,7 @@
 
 ### Reduced crystallographic root systems are exactly those that Dynkin diagrams classify
 
-**Remember:** Integer Cartan numbers and no doubled roots leave only A to G.
+**Remember:** A reduced crystallographic root system is a reflection-closed finite spanning set of nonzero vectors with 2(α,β)/(α,α) ∈ ℤ and only ±α proportional to α.
 
 *Rules out counterexamples.* MSC 17B22 (Root systems), 17B20. arXiv math.RT, math.RA. Level 3: graduate.
 
@@ -273,7 +273,7 @@
 
 ### Root reflections make the Weyl group visibly finite
 
-**Remember:** Root reflections permute a finite spanning set.
+**Remember:** The Weyl group of a root system Φ is generated by the reflections perpendicular to roots, each permuting the finite spanning set Φ.
 
 *True by definition.* MSC 17B22 (Root systems), 20F55. arXiv math.RT, math.GR. Level 3: graduate.
 
@@ -289,7 +289,7 @@
 
 ### Defining enveloping algebras as left adjoints makes them preserve free products
 
-**Remember:** Left adjoints preserve coproducts, and free products are coproducts.
+**Remember:** The universal enveloping algebra U(𝔤) is left adjoint to viewing associative algebras as Lie algebras via ab − ba: Lie maps 𝔤 → A extend uniquely to U(𝔤) → A.
 
 *True by definition.* MSC 17B35 (Universal enveloping (super)algebras), 18A40. arXiv math.RA, math.CT. Level 3: graduate.
 
@@ -305,7 +305,7 @@
 
 ### Defining enveloping algebras universally makes direct sums give tensor products
 
-**Remember:** Commuting Lie summands become commuting tensor factors.
+**Remember:** The enveloping algebra U(𝔤) universally extends every Lie map 𝔤 → A into a unital associative algebra to U(𝔤) → A, and summands of 𝔤 ⊕ 𝔥 bracket to 0.
 
 *True by definition.* MSC 17B35 (Universal enveloping (super)algebras). arXiv math.RA. Level 3: graduate.
 
@@ -321,7 +321,7 @@
 
 ### Free Lie algebras yield tensor algebras
 
-**Remember:** Two extension rules in a row give the free associative algebra.
+**Remember:** The free Lie algebra L(X) uniquely extends set maps from X to Lie maps, and U(𝔤) uniquely extends Lie maps from 𝔤 to unital associative algebra maps.
 
 *True by definition.* MSC 17B35 (Universal enveloping (super)algebras), 17B01. arXiv math.RA. Level 3: graduate.
 
@@ -337,7 +337,7 @@
 
 ### Restricted enveloping algebras enforce powers
 
-**Remember:** Put power preservation in the quotient, and every module respects it.
+**Remember:** In characteristic p &gt; 0, the restricted enveloping algebra of a Lie algebra 𝔤 with power map P is U(𝔤) modulo xᵖ = P(x), forcing ρ(P(x)) = ρ(x)ᵖ.
 
 *Rules out counterexamples.* MSC 17B35 (Universal enveloping (super)algebras). arXiv math.RA. Level 3: graduate.
 
@@ -353,7 +353,7 @@
 
 ### The Casimir tensor gives a basis-free central element
 
-**Remember:** The identity map, multiplied out, chooses no basis and commutes.
+**Remember:** For an invariant nondegenerate symmetric form B on 𝔤, the Casimir element in U(𝔤) multiplies out the tensor of id\_𝔤, equaling ∑ xᵢxⁱ in B-dual bases.
 
 *True by definition. Confidence: medium.* MSC 17B35 (Universal enveloping (super)algebras), 17B10. arXiv math.RT. Level 3: graduate.
 
@@ -371,7 +371,7 @@
 
 ### The enveloping algebra turns the diagonal into a coproduct
 
-**Remember:** Extend the diagonal by the unique algebra map on the enveloping algebra.
+**Remember:** Because every Lie map 𝔤 → A extends uniquely to a unital algebra map U(𝔤) → A, the diagonal Lie map x ↦ x ⊗ 1 + 1 ⊗ x extends to U(𝔤) → U(𝔤) ⊗ U(𝔤).
 
 *True by definition.* MSC 17B35 (Universal enveloping (super)algebras), 16T05. arXiv math.RA, math.QA. Level 3: graduate.
 
@@ -389,7 +389,7 @@
 
 ### The universal enveloping algebra makes Lie algebra representations into modules
 
-**Remember:** A Lie action extends uniquely from brackets to associative products.
+**Remember:** The universal enveloping algebra U(𝔤) uniquely extends every Lie map 𝔤 → A into an associative algebra to U(𝔤) → A, turning representations 𝔤 → End(V) into U(𝔤)-modules.
 
 *True by definition.* MSC 17B35 (Universal enveloping (super)algebras), 17B10. arXiv math.RT, math.RA. Level 3: graduate.
 
@@ -405,7 +405,7 @@
 
 ### Defining Lie algebras by dual-number points makes Lie commute with kernels
 
-**Remember:** A tangent vector of a kernel is a tangent vector killed by the map.
+**Remember:** For a group scheme G over k, Lie(G) consists of the points of G over the dual numbers k\[t\]/(t²) that reduce to the identity modulo t.
 
 *True by definition.* MSC 17B45 (Lie algebras of linear algebraic groups), 14L15. arXiv math.AG. Level 3: graduate.
 
@@ -423,7 +423,7 @@
 
 ### Dual numbers expose derivations in the automorphism group
 
-**Remember:** The coefficient of ε is the product rule.
+**Remember:** Lie(G) is the k\[ε\]/(ε²)-points of G reducing to the identity at ε = 0; for the automorphism group of A, these are automorphisms 1 + εD with D linear.
 
 *True by definition.* MSC 17B45 (Lie algebras of linear algebraic groups), 17B40. arXiv math.AG, math.RA. Level 3: graduate.
 
@@ -439,7 +439,7 @@
 
 ### Invariant derivations give Lie algebras a pth power
 
-**Remember:** All the middle binomial coefficients vanish in characteristic p.
+**Remember:** For an affine group scheme G with coordinate algebra A and coproduct Δ, Lie(G) is the k-linear maps D on A with D(fg) = D(f)g + fD(g) and ΔD = (id ⊗ D)Δ.
 
 *True by definition. Confidence: medium.* MSC 17B50 (Modular Lie (super)algebras), 14L15, 17B45. arXiv math.RA, math.AG. Level 3: graduate.
 
@@ -455,7 +455,7 @@
 
 ### Zero center makes powers unique
 
-**Remember:** Equal adjoint powers differ by a central element, which must vanish.
+**Remember:** A Lie algebra 𝔤 has zero center if only 0 brackets to 0 with all elements, and a restricted power map P in characteristic p &gt; 0 satisfies ad(P(x)) = ad(x)ᵖ.
 
 *Rules out counterexamples.* MSC 17B50 (Modular Lie (super)algebras). arXiv math.RA. Level 3: graduate.
 
@@ -471,7 +471,7 @@
 
 ### As codifferentials, L∞-algebras turn all higher Jacobi identities into D² = 0
 
-**Remember:** All brackets form one coderivation D; Jacobi says D² = 0.
+**Remember:** An uncurved L∞ structure on a graded space 𝔤 is a degree −1 coderivation D with D² = 0 on the reduced symmetric coalgebra of the suspension of 𝔤.
 
 *Makes the theorem clean to state or prove.* MSC 17B55 (Homological methods in Lie (super)algebras), 18M70. arXiv math.QA, math.AT. Level 3: graduate.
 
@@ -490,7 +490,7 @@
 
 ### Abelian extensions classified by H² make the Levi decomposition a vanishing statement
 
-**Remember:** A Levi factor is a splitting, and H² = 0 provides it.
+**Remember:** H²(𝔰,M) classifies extensions of a Lie algebra 𝔰 by an abelian ideal M, with the zero class marking those split by a Lie algebra section.
 
 *True by definition.* MSC 17B56 (Cohomology of Lie (super)algebras), 17B05. arXiv math.RT, math.RA. Level 3: graduate.
 
@@ -506,7 +506,7 @@
 
 ### Cocycles detect split central extensions
 
-**Remember:** The extension splits when a change of section erases the bracket error.
+**Remember:** For a central extension with kernel Z and linear section s, the extension class is \[s(x),s(y)\] − s(\[x,y\]) modulo f(\[x,y\]) for linear f into Z.
 
 *True by definition.* MSC 17B56 (Cohomology of Lie (super)algebras). arXiv math.RA. Level 3: graduate.
 
@@ -522,7 +522,7 @@
 
 ### Cohomology turns Weyl’s splitting problem into vanishing
 
-**Remember:** A zero extension class means a splitting that respects the action.
+**Remember:** A module extension of V by W with linear section s has class in H¹(𝔤,Hom(V,W)) given by x·s(v) − s(x·v) modulo x ↦ x·f for linear f: V → W.
 
 *True by definition. Confidence: medium.* MSC 17B56 (Cohomology of Lie (super)algebras), 17B10, 17B20. arXiv math.RT. Level 3: graduate.
 
@@ -540,7 +540,7 @@
 
 ### Defining cohomology as Ext lets the Casimir kill all cohomology
 
-**Remember:** The Casimir is zero on k and invertible on V, so Ext vanishes.
+**Remember:** Lie algebra cohomology Hⁿ(𝔤,M) is Extⁿ over U(𝔤) from the trivial module k to M, so central elements of U(𝔤) act identically through either slot.
 
 *True by definition.* MSC 17B56 (Cohomology of Lie (super)algebras), 17B10. arXiv math.RT, math.RA. Level 3: graduate.
 
@@ -556,7 +556,7 @@
 
 ### Defining Lie cohomology by exterior forms gives a commutative product
 
-**Remember:** A differential with the product rule passes the wedge product to cohomology.
+**Remember:** Trivial-coefficient cochains of 𝔤 are alternating forms under ∧, with Chevalley–Eilenberg differential d obeying d(α∧β) = dα∧β + (−1)ᵖα∧dβ for deg α = p.
 
 *True by definition.* MSC 17B56 (Cohomology of Lie (super)algebras). arXiv math.RA, math.KT. Level 3: graduate.
 
@@ -572,7 +572,7 @@
 
 ### Derivations modulo inner derivations make Levi factors conjugate
 
-**Remember:** Each layer's difference is a derivation; Whitehead makes it inner.
+**Remember:** H¹(𝔰,M) is derivations f: 𝔰 → M obeying f(\[x,y\]) = x·f(y) − y·f(x) modulo inner derivations x ↦ x·m for m ∈ M.
 
 *True by definition.* MSC 17B56 (Cohomology of Lie (super)algebras), 17B05. arXiv math.RT, math.RA. Level 3: graduate.
 
@@ -588,7 +588,7 @@
 
 ### Derived invariants give the cohomology long exact sequence
 
-**Remember:** Cohomology is derived invariants, and derived functors give long sequences.
+**Remember:** Hⁿ(𝔤,M) is the n-th right derived functor of taking 𝔤-invariants, the elements m ∈ M killed by every x ∈ 𝔤.
 
 *True by definition.* MSC 17B56 (Cohomology of Lie (super)algebras), 18G15. arXiv math.RA, math.KT. Level 3: graduate.
 
@@ -606,7 +606,7 @@
 
 ### Invariant forms are cocycles, so the Killing 3-form gives nonzero H³
 
-**Remember:** Invariant forms are closed and never exact on reductive Lie algebras.
+**Remember:** An alternating form on a Lie algebra 𝔤 is invariant when killed by θ(x) for every x ∈ 𝔤, where θ(x) is the adjoint action induced on forms.
 
 *True by definition.* MSC 17B56 (Cohomology of Lie (super)algebras), 17B20. arXiv math.RT, math.RA. Level 3: graduate.
 
@@ -624,7 +624,7 @@
 
 ### Invariants in two stages give the Hochschild–Serre spectral sequence
 
-**Remember:** Take 𝔥-invariants, then 𝔤/𝔥-invariants, and derive the composite.
+**Remember:** Hⁿ(𝔤,M) is the n-th right derived functor of 𝔤-invariants, which for an ideal 𝔥 factors as 𝔥-invariants followed by 𝔤/𝔥-invariants.
 
 *True by definition.* MSC 17B56 (Cohomology of Lie (super)algebras), 18G40. arXiv math.RA, math.RT. Level 3: graduate.
 
@@ -644,7 +644,7 @@
 
 ### Left-invariant forms make Lie algebra cohomology the cohomology of compact groups
 
-**Remember:** Average forms over a compact group, and only Lie algebra data remain.
+**Remember:** A form ω on a Lie group G is left-invariant if Lₐ\*ω = ω for every left translation Lₐ, identifying them at the identity with alternating forms on 𝔤.
 
 *True by definition.* MSC 17B56 (Cohomology of Lie (super)algebras), 57T10. arXiv math.RT, math.DG. Level 3: graduate.
 
@@ -662,7 +662,7 @@
 
 ### Relative cochains are invariant forms, so relative cohomology computes compact homogeneous spaces
 
-**Remember:** Invariant forms on G/K are exactly the relative cochains.
+**Remember:** For a subalgebra 𝔨 ⊂ 𝔤, relative cochains are the 𝔨-invariant alternating forms on 𝔤/𝔨 with the Chevalley–Eilenberg differential, giving H\*(𝔤,𝔨;ℝ).
 
 *True by definition.* MSC 17B56 (Cohomology of Lie (super)algebras), 57T15. arXiv math.RT, math.DG. Level 3: graduate.
 
@@ -680,7 +680,7 @@
 
 ### The Chevalley–Eilenberg resolution makes cohomology vanish above the dimension
 
-**Remember:** No alternating forms above dim 𝔤, so no cohomology there.
+**Remember:** Chevalley–Eilenberg n-cochains are alternating n-linear maps Λⁿ𝔤 → M from the U(𝔤) ⊗ Λⁿ𝔤 resolution of k.
 
 *True by definition.* MSC 17B56 (Cohomology of Lie (super)algebras), 17B35. arXiv math.RA, math.RT. Level 3: graduate.
 
@@ -698,7 +698,7 @@
 
 ### The Ext definition gives free Lie algebras cohomological dimension one
 
-**Remember:** A two-term resolution of tensor algebras stops free Lie cohomology at H¹.
+**Remember:** Lie algebra cohomology Hⁿ(𝔤, M) is Extⁿ over U(𝔤) from the trivial module to M via any projective resolution.
 
 *True by definition.* MSC 17B56 (Cohomology of Lie (super)algebras), 17B01. arXiv math.RA. Level 3: graduate.
 
@@ -716,7 +716,7 @@
 
 ### The symmetric-space involution kills the differential on invariant forms
 
-**Remember:** The involution has sign (−1)ᵏ, so d must be zero.
+**Remember:** A compact symmetric space G/K has an involution σ of G whose fixed group contains K as an open subgroup, acting as −1 on 𝔭.
 
 *True by definition. Confidence: medium.* MSC 17B56 (Cohomology of Lie (super)algebras), 53C35, 57T15. arXiv math.RT, math.DG. Level 3: graduate.
 
@@ -732,7 +732,7 @@
 
 ### Universal central extensions exist exactly for perfect Lie algebras, with kernel H₂
 
-**Remember:** A universal central extension lifts uniquely into every central extension.
+**Remember:** A central extension 𝔢 → 𝔤 has central kernel, a universal one maps uniquely to every other, and 𝔤 is perfect when \[𝔤, 𝔤\] = 𝔤.
 
 *Rules out counterexamples.* MSC 17B56 (Cohomology of Lie (super)algebras), 17B55. arXiv math.RA, math.RT. Level 3: graduate.
 
@@ -750,7 +750,7 @@
 
 ### Counting the states of the fermionic Fock space in two ways gives the Jacobi triple product
 
-**Remember:** A state is the set of all negative half-integers changed in finitely many places; the charge counts the changes with sign and the energy adds their sizes.
+**Remember:** Fermionic Fock states alter negative half-integers finitely, with charge as signed count and energy as absolute sum of the changes.
 
 *True by definition. Confidence: medium.* MSC 17B65 (Infinite-dimensional Lie (super)algebras), 05A19, 11P84. arXiv math.QA, math.CO. Level 3: graduate.
 
@@ -769,7 +769,7 @@
 
 ### Witt brackets inherit Jacobi
 
-**Remember:** Use commutators of operators and Jacobi comes from composition.
+**Remember:** The complex Witt algebra is the derivations of ℂ\[z, z⁻¹\] under the operator commutator DE − ED.
 
 *True by definition.* MSC 17B66 (Lie algebras of vector fields and related (super) algebras). arXiv math.RA. Level 3: graduate.
 
@@ -785,7 +785,7 @@
 
 ### Realizations of singular Cartan matrices keep simple roots linearly independent
 
-**Remember:** Enlarge the space 𝔥 until the simple roots stop colliding.
+**Remember:** A realization of an n×n rank-r Cartan matrix C is a complex space 𝔥 of dimension 2n − r with independent hᵢ and αⱼ satisfying αⱼ(hᵢ) = cᵢⱼ.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 17B67 (Kac-Moody (super)algebras; extended affine Lie algebras; toroidal Lie algebras), 17B22. arXiv math.RA, math.RT. Level 3: graduate.
 
@@ -804,7 +804,7 @@
 
 ### The Sugawara construction makes conformal weights Casimir eigenvalues
 
-**Remember:** Positive modes die on the top, leaving only the Casimir.
+**Remember:** At level k ≠ −h∨, the Sugawara operators Lₙ sum normal-ordered orthonormal affine mode pairs :Jᵃₘ Jᵃₙ₋ₘ: divided by 2(k + h∨).
 
 *True by definition.* MSC 17B67 (Kac-Moody (super)algebras; extended affine Lie algebras; toroidal Lie algebras), 17B68, 81R10. arXiv math.RT, math-ph. Level 3: graduate.
 
@@ -822,7 +822,7 @@
 
 ### Coset Virasoro operators inherit unitarity, giving the unitary discrete series
 
-**Remember:** Differences of unitary Sugawara operators stay unitary on multiplicity spaces.
+**Remember:** On the tensor product of level-k and level-1 affine sl₂ modules, coset Virasoro operators are Lₙ = Lₙ⁽ᵏ⁾ + Lₙ⁽¹⁾ − Lₙ⁽ᵏ⁺¹⁾.
 
 *True by definition.* MSC 17B68 (Virasoro and related algebras), 81R10, 17B67. arXiv math-ph, math.RT. Level 3: graduate.
 
@@ -840,7 +840,7 @@
 
 ### Borcherds' three-index identity contains the commutator and associativity formulas
 
-**Remember:** Set q = 0 for commutators and m = 0 for associativity.
+**Remember:** Borcherds' identity equates Σᵢ C(m,i)(u(q+i)v)(m+n−i)w to Σᵢ (−1)ⁱC(q,i)\[u(m+q−i)v(n+i)w − (−1)<sup>q</sup> v(n+q−i)u(m+i)w\] for vertex modes u(k).
 
 *True by definition.* MSC 17B69 (Vertex operators; vertex operator algebras and related structures). arXiv math.QA, math.RA. Level 3: graduate.
 
@@ -859,7 +859,7 @@
 
 ### Defining commutants by regular products makes them vertex subalgebras
 
-**Remember:** Killed by all nonnegative modes, the commutant stays closed under products.
+**Remember:** The commutant C(V, S) consists of all v ∈ V with Y(s, z)v ∈ V\[\[z\]\], equivalently s(n)v = 0 for all s ∈ S and n ≥ 0.
 
 *True by definition.* MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 81R10. arXiv math.QA. Level 3: graduate.
 
@@ -877,7 +877,7 @@
 
 ### Locality and translation give skew symmetry
 
-**Remember:** Fields commute up to poles, and T slides the insertion point.
+**Remember:** A vertex algebra has vacuum 1, translation T, and fields Y(u, z) with (z − w)ᴺ\[Y(u,z), Y(v,w)\] = 0, \[T, Y\] = ∂Y/∂z, T1 = 0, and Y(u,z)1 regular with constant term u.
 
 *True by definition.* MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 81T40. arXiv math.QA, math-ph. Level 3: graduate.
 
@@ -895,7 +895,7 @@
 
 ### One character forces modular invariance
 
-**Remember:** One module, one character, so the modular group acts by a scalar.
+**Remember:** A holomorphic vertex operator algebra has V as its only simple module, with character q<sup>(−c/24)</sup> ∑ₙ dim(Vₙ)qⁿ.
 
 *Rules out counterexamples.* MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 81T40. arXiv math.QA, math-ph. Level 3: graduate.
 
@@ -915,7 +915,7 @@
 
 ### Regular fields make commutative vertex algebras commutative rings with derivation
 
-**Remember:** Without poles, a vertex algebra is a ring with a derivation.
+**Remember:** A vertex algebra is commutative when every field Y(u, z) has no negative z-powers, equivalently all fields commute.
 
 *True by definition.* MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 13N15. arXiv math.QA, math.AC. Level 3: graduate.
 
@@ -934,7 +934,7 @@
 
 ### The universal Virasoro vertex algebra turns conformal vectors into homomorphisms
 
-**Remember:** A map out of a universal object is just its generator's image.
+**Remember:** The universal Virasoro vertex algebra Vir<sub>c</sub> is the left-adjoint vertex algebra of one generator L with \[L\_λ L\] = (∂ + 2λ)L + (c/12)λ³.
 
 *True by definition.* MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 17B68. arXiv math.QA, math.RT. Level 3: graduate.
 
@@ -952,7 +952,7 @@
 
 ### Truncation excludes evaluation modules
 
-**Remember:** High modes kill each vector, so every current is a field.
+**Remember:** A 𝔤̂-module has level k if the central element acts as k, and is restricted when x ⊗ tⁿ kills each vector for all large n.
 
 *Rules out counterexamples.* MSC 17B69 (Vertex operators; vertex operator algebras and related structures). arXiv math.QA. Level 3: graduate.
 
@@ -971,7 +971,7 @@
 
 ### Unimodularity removes extra modules
 
-**Remember:** Lattice equals its dual, so one coset, so one module.
+**Remember:** An even positive definite lattice L is unimodular when it equals its dual lattice of real-span vectors pairing integrally with L.
 
 *Rules out counterexamples.* MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 81T40. arXiv math.QA, math-ph. Level 3: graduate.
 
@@ -990,7 +990,7 @@
 
 ### Zero modes make V/TV a Lie algebra in every vertex algebra
 
-**Remember:** Residues of fields bracket like a Lie algebra once translations are discarded.
+**Remember:** In a vertex algebra, the zero mode u(0) is the residue coefficient of z⁻¹ in Y(u, z), giving the bracket \[u, v\] = u(0)v.
 
 *True by definition.* MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 17B65. arXiv math.QA, math.RA. Level 3: graduate.
 
@@ -1008,7 +1008,7 @@
 
 ### Parity signs give the supercommutator its Jacobi identity
 
-**Remember:** Two odd inputs turn the commutator into an anticommutator.
+**Remember:** In a modulo-two graded associative algebra, the supercommutator is \[x, y\] = xy − (−1)ⁱʲyx for parities i, j, extended bilinearly.
 
 *Rules out counterexamples. Confidence: medium.* MSC 17B70 (Graded Lie (super)algebras). arXiv math.RA. Level 3: graduate.
 
@@ -1024,7 +1024,7 @@
 
 ### The Jacobi sum kills cubes
 
-**Remember:** The Jacobi sum is the mixed part of a cube.
+**Remember:** A commutative algebra is Jacobi–Jordan when its Jacobi sum (xy)z + (yz)x + (zx)y vanishes identically, where x³ = (xx)x.
 
 *True by definition.* MSC 17C05 (Identities and free Jordan structures). arXiv math.RA. Level 3: graduate.
 
@@ -1043,7 +1043,7 @@
 
 ### Quadratic operators produce inner ideals
 
-**Remember:** Sandwich by a sandwich, and Q(a) stays the outer bread.
+**Remember:** A quadratic Jordan algebra J has operators Q(a) obeying Q(Q(a)b) = Q(a)Q(b)Q(a), and an inner ideal B satisfies Q(b)c ∈ B for b ∈ B, c ∈ J.
 
 *True by definition.* MSC 17C10 (Structure theory for Jordan algebras). arXiv math.RA. Level 3: graduate.
 
@@ -1059,7 +1059,7 @@
 
 ### Alternating associators force flexibility
 
-**Remember:** Any repeated input kills the associator, including the outer two.
+**Remember:** An algebra is alternative when its associator (x, y, z) = (xy)z − x(yz) vanishes whenever any two inputs agree.
 
 *Rules out counterexamples.* MSC 17D05 (Alternative rings). arXiv math.RA. Level 3: graduate.
 
@@ -1075,7 +1075,7 @@
 
 ### Artin’s theorem reverses unit products
 
-**Remember:** Put two units in one associative algebra, then reverse their order.
+**Remember:** A unital algebra is alternative when any two elements generate an associative subalgebra, where a unit has a two-sided inverse.
 
 *True by definition.* MSC 17D05 (Alternative rings). arXiv math.RA. Level 3: graduate.
 
@@ -1091,7 +1091,7 @@
 
 ### Commutative alternative algebras associate without three-torsion
 
-**Remember:** Three times the associator vanishes, so rule out three-torsion.
+**Remember:** An algebra is alternative when (x, y, z) = (xy)z − x(yz) vanishes on repeated inputs, and has no three-torsion when 3a = 0 forces a = 0.
 
 *Rules out counterexamples.* MSC 17D05 (Alternative rings). arXiv math.RA. Level 3: graduate.
 
@@ -1109,7 +1109,7 @@
 
 ### Pre-Lie left multiplication preserves brackets
 
-**Remember:** Left multiplication takes each bracket to the bracket of operators.
+**Remember:** A bilinear product is left pre-Lie when left multiplications L(x)z = xz satisfy \[L(x), L(y)\] = L(xy − yx).
 
 *True by definition.* MSC 17D25 (Lie-admissible algebras). arXiv math.RA. Level 3: graduate.
 
@@ -1127,7 +1127,7 @@
 
 ### Dendriform sums are associative
 
-**Remember:** Split the product in two; the three laws add to associativity.
+**Remember:** A dendriform dialgebra has products ≺, ≻ with x∗y = x≺y + x≻y obeying (x≺y)≺z = x≺(y∗z), (x≻y)≺z = x≻(y≺z), and (x∗y)≻z = x≻(y≻z).
 
 *True by definition.* MSC 17A30 (Nonassociative algebras satisfying other identities). arXiv math.RA. Level 4: research.
 
@@ -1145,7 +1145,7 @@
 
 ### The free dendriform algebra on one generator has the planar binary trees as a basis
 
-**Remember:** Split an associative product into a left half ≺ and a right half ≻, with three relations whose sum is the associative law.
+**Remember:** A dendriform algebra obeys (x≺y)≺z = x≺(y∗z), (x≻y)≺z = x≻(y≺z), (x∗y)≻z = x≻(y≻z) for x∗y = x≺y+x≻y, and a planar binary tree gives two upper branches per inner vertex.
 
 *Makes the theorem clean to state or prove.* MSC 17A30 (Nonassociative algebras satisfying other identities), 18M70, 05C05. arXiv math.RA, math.QA. Level 4: research.
 
@@ -1163,7 +1163,7 @@
 
 ### Zinbiel symmetrization is associative
 
-**Remember:** Rewrite a left pair as the sum of both right orders.
+**Remember:** A Zinbiel algebra has a bilinear product satisfying (xy)z = x(yz + zy), with symmetrized product x ∗ y = xy + yx.
 
 *Rules out counterexamples.* MSC 17A30 (Nonassociative algebras satisfying other identities). arXiv math.RA. Level 4: research.
 
@@ -1181,7 +1181,7 @@
 
 ### Leibniz deformation maps give complements
 
-**Remember:** A complement is a graph, and the bracket must stay on it.
+**Remember:** In G ⊕ H with projections p, q, a map r: H → G with graph s(u) = r(u) + u is a Leibniz deformation map when p(\[s(u), s(v)\]) = r(q(\[s(u), s(v)\])).
 
 *True by definition.* MSC 17A32 (Leibniz algebras). arXiv math.RA. Level 4: research.
 
@@ -1199,7 +1199,7 @@
 
 ### Nijenhuis operators preserve deformed products
 
-**Remember:** N turns the deformed product back into the original one.
+**Remember:** A linear operator N is Nijenhuis when N(x ∗ y) = N(x)N(y) for the deformed product x ∗ y = N(x)y + xN(y) − N(xy).
 
 *True by definition.* MSC 17A36 (Automorphisms, derivations, other operators (nonassociative rings and algebras)). arXiv math.RA. Level 4: research.
 
@@ -1217,7 +1217,7 @@
 
 ### Faithful even brackets enable reconstruction
 
-**Remember:** Keep only the even operators that come from odd brackets.
+**Remember:** A graded Lie algebra's odd part forms a Lie triple system under T(x, y, z) = \[\[x, y\], z\], and its standard embedding uses span T(x, y, −) as the even part.
 
 *Rules out counterexamples. Confidence: medium.* MSC 17A40 (Ternary compositions). arXiv math.RA. Level 4: research.
 
@@ -1235,7 +1235,7 @@
 
 ### Octonions are associative inside a suitably twisted graded category
 
-**Remember:** Move the octonions’ failure of associativity into the category.
+**Remember:** Octonions multiply via e<sub>a</sub> e<sub>b</sub> = ω(a,b)e\_(a+b) over ℤ₂³, and the twisted category rescales rebracketing in degrees a, b, c by φ = ω(a,b)ω(a+b,c)/(ω(b,c)ω(a,b+c)).
 
 *True by definition. Confidence: medium.* MSC 17A75 (Composition algebras), 18M05, 18A50. arXiv math.RA, math.QA. Level 4: research.
 
@@ -1253,7 +1253,7 @@
 
 ### Ihara brackets inherit Jacobi
 
-**Remember:** Pair each element with its derivation, and the Ihara bracket becomes ordinary.
+**Remember:** On the free Lie algebra L on x, y, the Ihara bracket is {a, b} = \[a, b\] + D(a)b − D(b)a for the derivation D(a) sending x ↦ 0 and y ↦ \[y, a\].
 
 *True by definition.* MSC 17B01 (Identities, free Lie (super)algebras), 11M32. arXiv math.NT, math.AG. Level 4: research.
 
@@ -1271,7 +1271,7 @@
 
 ### Paired derivations prove Ihara Jacobi
 
-**Remember:** Pair each Lie element with the derivation it determines.
+**Remember:** On the free Lie algebra on x, y, the Ihara bracket is {f, g} = \[f, g\] + dᶠ(g) − dᵍ(f) where the derivation dᶠ satisfies dᶠ(x) = 0 and dᶠ(y) = \[y, f\].
 
 *True by definition.* MSC 17B01 (Identities, free Lie (super)algebras), 11M32. arXiv math.QA, math.NT. Level 4: research.
 
@@ -1289,7 +1289,7 @@
 
 ### Category O keeps Verma modules while staying abelian and Noetherian
 
-**Remember:** Generate finitely, decompose into weights, and let positive roots act locally finitely.
+**Remember:** Category O consists of finitely generated 𝔤-modules summing 𝔥-weight spaces on which positive nilpotent 𝔫 acts locally finitely.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 17B10 (Representations of Lie algebras and Lie superalgebras, algebraic theory (weights)), 17B55. arXiv math.RT. Level 4: research.
 
@@ -1308,7 +1308,7 @@
 
 ### The five-cycle gives associator reversal
 
-**Remember:** Delete one vertex, and the pentagon becomes the reversal identity.
+**Remember:** The five-cycle condition sets Φ(t₁₂,t₂₃)⋯Φ(t₄₅,t₅₁) = 1 for five-vertex edges tᵢⱼ with zero vertex sums and commuting disjoint edges.
 
 *True by definition.* MSC 17B37 (Quantum groups (quantized enveloping algebras) and related deformations). arXiv math.QA. Level 4: research.
 
@@ -1326,7 +1326,7 @@
 
 ### Torsors give rational associators
 
-**Remember:** Unipotent torsors over ℚ have points, so one complex solution suffices.
+**Remember:** A G-torsor over ℚ is a ℚ-space X, nonempty over an algebraic closure, whose G-action makes (g, x) ↦ (gx, x) an isomorphism onto X × X.
 
 *Makes the theorem clean to state or prove.* MSC 17B37 (Quantum groups (quantized enveloping algebras) and related deformations). arXiv math.QA. Level 4: research.
 
@@ -1344,7 +1344,7 @@
 
 ### Graphs differentiate Rota–Baxter operators
 
-**Remember:** Differentiate the graph to get the graph of the derivative.
+**Remember:** A relative Rota–Baxter operator is a smooth H → G or linear 𝔥 → 𝔤 whose graph is a Lie subgroup of G ⋉ H or subalgebra of 𝔤 ⋉ 𝔥.
 
 *True by definition.* MSC 17B38 (Yang-Baxter equations and Rota-Baxter operators). arXiv math.RA. Level 4: research.
 
@@ -1362,7 +1362,7 @@
 
 ### Odd squares need another rule
 
-**Remember:** In characteristic three, one odd triple must vanish on its own.
+**Remember:** A Lie superalgebra in characteristic 3 is a parity-graded algebra with graded skew symmetry, graded Jacobi, and \[\[x,x\],x\] = 0 for odd x.
 
 *Rules out counterexamples.* MSC 17B50 (Modular Lie (super)algebras). arXiv math.RA. Level 4: research.
 
@@ -1378,7 +1378,7 @@
 
 ### Coalgebra conjugation preserves Koszul brackets
 
-**Remember:** Conjugate the operator once to transport all its brackets.
+**Remember:** The Koszul brackets of D with D(1) = 0 are the one-output components of E⁻¹D̃E, where D̃ is D's coderivation and E multiplies on the reduced symmetric coalgebra.
 
 *True by definition.* MSC 17B55 (Homological methods in Lie (super)algebras), 81T70. arXiv math.QA, math-ph. Level 4: research.
 
@@ -1396,7 +1396,7 @@
 
 ### Curvature detects obstructed lifts
 
-**Remember:** Moving the lift within the kernel changes curvature by a differential.
+**Remember:** In a differential graded Lie algebra, curvature of degree-one a is da + ½\[a,a\], vanishing for Maurer–Cartan, and a central extension's kernel brackets to zero.
 
 *Makes the theorem clean to state or prove.* MSC 17B55 (Homological methods in Lie (super)algebras). arXiv math.RA. Level 4: research.
 
@@ -1414,7 +1414,7 @@
 
 ### Lie n-algebras let higher cohomology classify extensions
 
-**Remember:** Only one bracket is left, and its Jacobi identity is a cocycle.
+**Remember:** A skeletal Lie 2-algebra is an L∞ algebra in degrees 0 and 1 with zero differential, leaving a Lie bracket on 𝔤, an action on M, and a bracket Λ³𝔤 → M.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 17B55 (Homological methods in Lie (super)algebras), 17B56. arXiv math.RA, math.QA. Level 4: research.
 
@@ -1430,7 +1430,7 @@
 
 ### L∞ quasi-isomorphisms have quasi-inverses
 
-**Remember:** Check only the linear part; higher parts make inverses exist.
+**Remember:** An L∞ morphism is a sequence of bracket-compatible maps Fₙ in characteristic 0, and is a quasi-isomorphism when its linear part F₁ induces a cohomology isomorphism.
 
 *Makes the theorem clean to state or prove.* MSC 17B55 (Homological methods in Lie (super)algebras), 53D55. arXiv math.QA. Level 4: research.
 
@@ -1450,7 +1450,7 @@
 
 ### Translation preserves higher bracket identities
 
-**Remember:** Moving the origin does not change the square.
+**Remember:** A curved L∞ structure is a degree-1 formal vector field Q with Q² = 0 on a complete filtered space, and its twist by degree-0 positive-filtration v is Qᵛ(x) = Q(v + x).
 
 *True by definition.* MSC 17B55 (Homological methods in Lie (super)algebras). arXiv math.QA. Level 4: research.
 
@@ -1468,7 +1468,7 @@
 
 ### Twisting turns solutions into flatness
 
-**Remember:** Move the origin to a zero of the vector field.
+**Remember:** A curved L∞ structure is a degree-1 formal vector field Q with Q² = 0, flat when Q(0) = 0, twisted by degree-0 positive-filtration v to Qᵛ(x) = Q(v + x).
 
 *True by definition.* MSC 17B55 (Homological methods in Lie (super)algebras). arXiv math.QA. Level 4: research.
 
@@ -1486,7 +1486,7 @@
 
 ### Characteristic zero excludes simple modular modules with nonzero first cohomology
 
-**Remember:** A nonzero Casimir kills cohomology; in characteristic p it can vanish.
+**Remember:** The Casimir element of a finite-dimensional semisimple Lie algebra is the central enveloping element ∑ᵢ eᵢeⁱ for Killing-dual bases eᵢ and eⁱ.
 
 *Rules out counterexamples.* MSC 17B56 (Cohomology of Lie (super)algebras), 17B50. arXiv math.RT. Level 4: research.
 
@@ -1504,7 +1504,7 @@
 
 ### Cyclic homology makes the homology of matrix Lie algebras statable
 
-**Remember:** Primitive homology of matrices is cyclic homology shifted by one.
+**Remember:** Cyclic homology HC\*(A) of a unital characteristic-zero algebra is Hochschild homology of A⊗⁽ⁿ⁺¹⁾ modulo (−1)ⁿ cyclic rotations, while 𝔤𝔩(A) is the union of 𝔤𝔩ₙ(A).
 
 *Makes the theorem clean to state or prove.* MSC 17B56 (Cohomology of Lie (super)algebras), 19D55. arXiv math.KT, math.RA. Level 4: research.
 
@@ -1522,7 +1522,7 @@
 
 ### Cyclic homology names the center of universal current algebras
 
-**Remember:** The universal center of 𝔤 ⊗ A is one-forms modulo exact forms.
+**Remember:** HC₁(A) = Ω¹(A)/dA is Kähler 1-forms modulo exact forms, and current algebra 𝔤 ⊗ A with \[x⊗a, y⊗b\] = \[x,y\]⊗ab carries the Killing cocycle (x,y)\[a db\].
 
 *Makes the theorem clean to state or prove.* MSC 17B56 (Cohomology of Lie (super)algebras), 17B67, 19D55. arXiv math.RA, math.RT. Level 4: research.
 
@@ -1540,7 +1540,7 @@
 
 ### Finite dimension excludes affine algebras without Levi decomposition
 
-**Remember:** Commuting opposite loops acquire a central bracket that no section can remove.
+**Remember:** The affine Lie algebra of simple complex 𝔤 adds central c to 𝔤 ⊗ ℂ\[t,t⁻¹\] with bracket \[x⊗tᵐ, y⊗tⁿ\] = \[x,y\]⊗tᵐ⁺ⁿ + mδₘ₊ₙ,₀(x,y)c using the Killing form.
 
 *Rules out counterexamples.* MSC 17B56 (Cohomology of Lie (super)algebras), 17B67. arXiv math.RT, math.RA. Level 4: research.
 
@@ -1556,7 +1556,7 @@
 
 ### H² with adjoint coefficients counts deformations, so semisimple Lie algebras are rigid
 
-**Remember:** Linearize Jacobi and divide out infinitesimal basis changes.
+**Remember:** A first-order deformation of a Lie bracket μ is a Lie bracket μ + tφ over k\[t\]/(t²), which H²(𝔤,𝔤) classifies up to basis changes trivial modulo t.
 
 *True by definition.* MSC 17B56 (Cohomology of Lie (super)algebras), 17B20. arXiv math.RA, math.RT. Level 4: research.
 
@@ -1574,7 +1574,7 @@
 
 ### Relative cohomology as Ext of (𝔤,K)-modules forces matching infinitesimal characters
 
-**Remember:** Central elements act the same from both ends of Ext.
+**Remember:** A (𝔤,K)-module carries compatible actions of complexified 𝔤 and maximal compact K, and (𝔤,K)-cohomology Hⁿ(𝔤,K;V) is Extⁿ from the trivial module to V.
 
 *True by definition.* MSC 17B56 (Cohomology of Lie (super)algebras), 22E47, 22E46. arXiv math.RT. Level 4: research.
 
@@ -1592,7 +1592,7 @@
 
 ### Relative cohomology makes the Hochschild–Serre factorization one tensor product
 
-**Remember:** Cohomology of 𝔰 ⋉ 𝔯 is H(𝔰) times the relative part.
+**Remember:** Relative cohomology H\*(𝔤,𝔰;M) is the Chevalley–Eilenberg cohomology of 𝔰-equivariant alternating maps (𝔤/𝔰)ⁿ → M, or 𝔰-invariant cochains on 𝔯 for 𝔰 ⋉ 𝔯.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 17B56 (Cohomology of Lie (super)algebras), 18G40. arXiv math.RT, math.RA. Level 4: research.
 
@@ -1612,7 +1612,7 @@
 
 ### Relative Lie algebra cohomology makes Matsushima's formula for locally symmetric spaces statable
 
-**Remember:** Forms on Γ∖G/K are relative cochains with functions on Γ∖G.
+**Remember:** A (𝔤,K)-module V has compatible 𝔤 and K actions, and its relative cohomology H\*(𝔤,K;V) is the Chevalley–Eilenberg cohomology of K-equivariant maps Λⁿ(𝔤/𝔨) → V.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 17B56 (Cohomology of Lie (super)algebras), 22E40, 11F75. arXiv math.RT. Level 4: research.
 
@@ -1630,7 +1630,7 @@
 
 ### Relative Lie algebra cohomology makes van Est's comparison theorem statable
 
-**Remember:** Continuous group cohomology equals Lie algebra cohomology relative to compact directions.
+**Remember:** Relative cohomology of 𝔨 ⊂ 𝔤 in V is the Chevalley–Eilenberg cohomology of alternating 𝔨-equivariant maps (𝔤/𝔨)ⁿ → V, i.e. G-invariant V-valued forms on G/K.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 17B56 (Cohomology of Lie (super)algebras), 22E41. arXiv math.RT. Level 4: research.
 
@@ -1646,7 +1646,7 @@
 
 ### The dot action makes Kostant's theorem on nilradical cohomology one formula
 
-**Remember:** Each degree of nilradical cohomology lists the dot images of λ once.
+**Remember:** The Weyl dot action is w·λ = w(λ + ρ) − ρ with ρ half the positive root sum, and Wᴾ picks minimal-length representatives of cosets wWₗ for the Levi Weyl group Wₗ.
 
 *Makes the theorem clean to state or prove.* MSC 17B56 (Cohomology of Lie (super)algebras), 17B10. arXiv math.RT. Level 4: research.
 
@@ -1664,7 +1664,7 @@
 
 ### Unimodularity gives Lie algebra cohomology Poincaré duality
 
-**Remember:** Trace zero makes the top exterior power a trivial module.
+**Remember:** A d-dimensional Lie algebra 𝔤 is unimodular if tr(ad x) = 0 for every x, equivalently acting trivially on its top exterior power Λᵈ𝔤.
 
 *Rules out counterexamples.* MSC 17B56 (Cohomology of Lie (super)algebras), 17B30. arXiv math.RA, math.RT. Level 4: research.
 
@@ -1680,7 +1680,7 @@
 
 ### Vanishing H¹ and H² recognize the Virasoro algebra as universal
 
-**Remember:** A perfect extension with no further extensions is the universal one.
+**Remember:** A central extension of a Lie algebra 𝔤 is a surjection 𝔢 → 𝔤 with central kernel, and is universal if it maps uniquely to every central extension of 𝔤.
 
 *True by definition.* MSC 17B56 (Cohomology of Lie (super)algebras), 17B68. arXiv math.RT, math.RA. Level 4: research.
 
@@ -1700,7 +1700,7 @@
 
 ### Vanishing second Lie algebra cohomology lets projective representations lift
 
-**Remember:** No real H², no projective phases after passing to the universal cover.
+**Remember:** A projective unitary representation of G on Hilbert space H is a continuous homomorphism to U(H)/U(1), unitaries modulo phases in the quotient strong operator topology.
 
 *Rules out counterexamples.* MSC 17B56 (Cohomology of Lie (super)algebras), 22E70, 22D12. arXiv math.RT. Level 4: research.
 
@@ -1719,7 +1719,7 @@
 
 ### Manin triples expose duality
 
-**Remember:** Switch the two halves of the Manin triple to get the dual.
+**Remember:** A Manin triple is a Lie algebra with an invariant nondegenerate symmetric bilinear form B and two complementary Lie subalgebras on each of which B vanishes.
 
 *True by definition.* MSC 17B62 (Lie bialgebras; Lie coalgebras). arXiv math.RA. Level 4: research.
 
@@ -1735,7 +1735,7 @@
 
 ### A volume form turns d into a Batalin–Vilkovisky operator on multivector fields
 
-**Remember:** Divergence on multivectors squares to zero because d does.
+**Remember:** On an oriented manifold with volume form ω, the operator Δ\_ω on multivector fields is the de Rham differential d carried across contraction with ω.
 
 *True by definition.* MSC 17B63 (Poisson algebras), 53D17. arXiv math.DG, math.QA. Level 4: research.
 
@@ -1753,7 +1753,7 @@
 
 ### Leibniz extension makes Sym(𝔤\[n−1\]) the free Poisson n-algebra on 𝔤
 
-**Remember:** Free commutative algebra plus the Leibniz rule leaves no choices.
+**Remember:** A Poisson n-algebra is a differential graded commutative algebra with a degree 1 − n Lie bracket deriving each slot, built on Sym(𝔤\[n−1\]) by Leibniz extension.
 
 *True by definition. Confidence: medium.* MSC 17B63 (Poisson algebras), 18M70. arXiv math.QA, math-ph. Level 4: research.
 
@@ -1771,7 +1771,7 @@
 
 ### Δ's antibracket is a derivation exactly when Δ has order two
 
-**Remember:** Each nested commutator measures how far the previous one is from a derivation.
+**Remember:** For degree −1 operator Δ with Δ(1) = 0 and multiplication L<sub>a</sub>, the antibracket is (−1)<sup>\|a\|</sup>\[\[Δ,L<sub>a</sub>\],L<sub>b</sub>\](1), and order at most two means \[\[\[Δ,L<sub>a</sub>\],L<sub>b</sub>\],L<sub>c</sub>\] = 0.
 
 *True by definition.* MSC 17B63 (Poisson algebras), 81T70. arXiv math.QA, math-ph. Level 4: research.
 
@@ -1789,7 +1789,7 @@
 
 ### Opers on a disc are the operators ∂² − q, and they describe the centre of affine sl₂ at the critical level
 
-**Remember:** An SL₂-oper is a rank 2 bundle with a connection and a line that the connection moves as far as it can.
+**Remember:** An SL₂-oper is a rank-2 bundle E with trivialised determinant, compatible connection ∇, and line L where s ↦ ∇s mod L gives an isomorphism L → (E/L) ⊗ K.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 17B67 (Kac-Moody (super)algebras; extended affine Lie algebras; toroidal Lie algebras), 14D24, 34M03. arXiv math.QA, math.AG. Level 4: research.
 
@@ -1808,7 +1808,7 @@
 
 ### The roots of affine sl₂ turn the Weyl denominator formula into the Jacobi triple product
 
-**Remember:** Loops in 𝔤, plus a central c that enters \[a tᵐ, b tⁿ\] only when m + n = 0, plus the derivation t·d/dt.
+**Remember:** The affine Lie algebra adds central c and d = t·d/dt to 𝔤\[t,t⁻¹\] with central term m⟨a,b⟩c at m + n = 0, giving sl₂ roots ±α + nδ and nδ for n ≠ 0.
 
 *Makes the theorem clean to state or prove.* MSC 17B67 (Kac-Moody (super)algebras; extended affine Lie algebras; toroidal Lie algebras), 11P84, 17B10. arXiv math.RT, math.QA. Level 4: research.
 
@@ -1827,7 +1827,7 @@
 
 ### Associated varieties make integrable affine vertex algebras C₂-cofinite
 
-**Remember:** One vanishing power of e\_θ, spread by symmetry, kills every point.
+**Remember:** The C₂-algebra of V is V/C₂(V) modulo all a(−2)b; for simple affine Lₖ(𝔤) it is a quotient of S(𝔤), and its associated variety is the kernel's zero set in 𝔤\*.
 
 *True by definition. Confidence: medium.* MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 17B67. arXiv math.QA, math.RT. Level 4: research.
 
@@ -1846,7 +1846,7 @@
 
 ### Associated varieties turn C₂-cofiniteness into the variety being one point
 
-**Remember:** A finite cone is just its tip.
+**Remember:** For a vertex operator algebra V, R<sub>V</sub> = V/C₂(V) quotients by all a(−2)b under product a(−1)b, X<sub>V</sub> is its reduced spectrum, and C₂-cofinite means finite-dimensional R<sub>V</sub>.
 
 *True by definition.* MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 81T40. arXiv math.QA, math.RT. Level 4: research.
 
@@ -1864,7 +1864,7 @@
 
 ### Free orbits preserve irreducibility
 
-**Remember:** A free module orbit has no stabilizer labels to split it.
+**Remember:** Twisting a V-module M by g makes each state a act as g(a), and the G-orbit of M is free when no twist by g ≠ 1 is isomorphic to M.
 
 *Rules out counterexamples.* MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 81T40. arXiv math.QA. Level 4: research.
 
@@ -1882,7 +1882,7 @@
 
 ### Inversion reverses the dual twist
 
-**Remember:** Reverse the coordinate, and you reverse the twist.
+**Remember:** The graded dual M′ sums duals of M's finite-dimensional bounded-below weight spaces, where weight-h state a acts as transpose of Yᴹ(exp(zL₁)(−z⁻²)ʰa, 1/z).
 
 *True by definition.* MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 81T40. arXiv math.QA. Level 4: research.
 
@@ -1900,7 +1900,7 @@
 
 ### Jet coordinates generate Li’s graded algebra
 
-**Remember:** Negative modes become products of derivatives of degree-zero classes.
+**Remember:** Giving a₍₋₁₋ₖ₎ weight k ≥ 0, Li’s filtration F(p) spans strings of these modes of total weight ≥ p acting on states, with Li’s graded algebra F(p)/F(p+1) in degree p.
 
 *True by definition.* MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 81T40. arXiv math.QA, math-ph. Level 4: research.
 
@@ -1918,7 +1918,7 @@
 
 ### Li’s degree zero is Poisson
 
-**Remember:** Kill mode −2 products; modes −1 and 0 then give Poisson structure.
+**Remember:** With a₍₋₁₋ₖ₎ of weight k ≥ 0, Li’s filtration F(p) spans mode strings of weight ≥ p on V, making the degree-zero quotient V/F(1) equal V modulo all products a₍₋₂₎b.
 
 *True by definition.* MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 81T40. arXiv math.QA, math-ph. Level 4: research.
 
@@ -1938,7 +1938,7 @@
 
 ### Li’s graded fields lose poles
 
-**Remember:** Nonnegative modes fall one step deeper, so graded poles vanish.
+**Remember:** Li’s filtration F(p) spans strings of modes a₍₋₁₋ₖ₎ of weight k ≥ 0 totaling at least p, giving graded pieces F(p)/F(p+1).
 
 *True by definition.* MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 81T40. arXiv math.QA, math-ph. Level 4: research.
 
@@ -1956,7 +1956,7 @@
 
 ### Local constancy makes fields commute
 
-**Remember:** Constant disc maps leave no room for poles.
+**Remember:** A prefactorization algebra is locally constant when every inclusion of one open disc into another induces an isomorphism.
 
 *True by definition.* MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 81T40. arXiv math.QA, math-ph. Level 4: research.
 
@@ -1974,7 +1974,7 @@
 
 ### Rationality excludes triplet character anomalies
 
-**Remember:** Rationality makes every module a sum of simples, so characters close up.
+**Remember:** A VOA is rational when every admissible module is a direct sum of simples, C₂-cofinite when a₍₋₂₎b have finite-codimensional span, and a character traces q raised to L₀ − c/24.
 
 *Rules out counterexamples.* MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 81T40. arXiv math.QA, math-ph. Level 4: research.
 
@@ -1996,7 +1996,7 @@
 
 ### Sewing proves field associativity
 
-**Remember:** One four-point sphere, sewn two ways, gives one operation.
+**Remember:** A geometric VOA of central charge zero gives operations on spheres with marked punctures and coordinates, and sewing glues spheres at admissible punctures to compose them.
 
 *True by definition.* MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 81T40. arXiv math.QA, math-ph. Level 4: research.
 
@@ -2014,7 +2014,7 @@
 
 ### Twisting by the coordinate torsor makes vertex algebra bundles coordinate-free
 
-**Remember:** Let coordinates vary, and glue V along all their changes.
+**Remember:** A quasi-conformal vertex algebra V integrates Lₙ for n ≥ 0 to an Aut 𝒪 action, and 𝒱 is the bundle associated with the curve’s formal-coordinate Aut 𝒪-bundle.
 
 *True by definition. Confidence: medium.* MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 81T40. arXiv math.QA, math.AG. Level 4: research.
 
@@ -2033,7 +2033,7 @@
 
 ### Zhu’s algebra detects endomorphisms
 
-**Remember:** Zhu’s algebra is V seen from the bottom degree of a module.
+**Remember:** Zhu’s algebra of a VOA V quotients V by residues of (1+z)ʰY(a,z)b/z² for weight-h states a, multiplies via residues of (1+z)ʰY(a,z)b/z, and acts on degree zero via zero modes.
 
 *Makes the theorem clean to state or prove.* MSC 17B69 (Vertex operators; vertex operator algebras and related structures), 81T40. arXiv math.QA, math.RA. Level 4: research.
 
@@ -2052,7 +2052,7 @@
 
 ### Quadratic operators preserve Jordan invertibility
 
-**Remember:** Invertible means U(x) invertible, and U(U(x)y) = U(x)U(y)U(x).
+**Remember:** A unital quadratic Jordan algebra equips a module with linear operators U(x) quadratic in x, U(1) = id, and U(U(x)y) = U(x)U(y)U(x), calling x invertible when U(x) is.
 
 *True by definition.* MSC 17C05 (Identities and free Jordan structures). arXiv math.RA. Level 4: research.
 
@@ -2070,7 +2070,7 @@
 
 ### Jordan pairs accommodate rectangular matrices
 
-**Remember:** The middle input comes from the other space, of opposite shape.
+**Remember:** A Jordan pair pairs two vector spaces via trilinear {abc}, symmetric in a,c from one and b from the other, where D(a,b)c = {abc} satisfies \[D(a,b),D(x,y)\] = D({abx},y) − D(x,{bay}).
 
 *Makes the theorem clean to state or prove.* MSC 17C50 (Jordan structures associated with other structures). arXiv math.RA. Level 4: research.
 
@@ -2088,7 +2088,7 @@
 
 ### In a formally real algebra, sums of squares give a partial order
 
-**Remember:** Zero is a sum of squares only in the trivial way.
+**Remember:** An algebra is formally real when ∑ᵢ xᵢ² = 0 for finitely many elements forces every xᵢ = 0.
 
 *True by definition. Confidence: medium.* MSC 17C55 (Finite-dimensional structures of Jordan algebras), 17C90, 13J25. arXiv math.RA, math.OA. Level 4: research.
 

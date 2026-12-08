@@ -1,6 +1,6 @@
 ### Centering the roots removes the second term of a polynomial
 
-**Remember:** The centered roots add to zero.
+**Remember:** To center a polynomial f, substitute y + m for the mean m of its roots with multiplicity so the new roots sum to zero.
 
 *True by definition.* MSC 12D05 (Polynomials in real and complex fields: factorization). arXiv math.AC. Level 1: early undergraduate.
 
@@ -16,7 +16,7 @@
 
 ### The quadratic discriminant measures the height at the vertex
 
-**Remember:** The discriminant is the vertex height scaled by −4a.
+**Remember:** For a real quadratic f(x) = ax² + bx + c with vertex h = −b/(2a), the discriminant is Δ = −4a·f(h), the vertex height scaled by −4a.
 
 *True by definition.* MSC 12D05 (Polynomials in real and complex fields: factorization). arXiv math.AC. Level 1: early undergraduate.
 
@@ -32,7 +32,7 @@
 
 ### Counting roots with multiplicity makes every degree-n polynomial have n roots
 
-**Remember:** Count a root once for each copy of its linear factor.
+**Remember:** The multiplicity of a root a of a nonzero polynomial p is the largest k ≥ 1 such that (x − a)ᵏ divides p.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 12D10 (Polynomials in real and complex fields: location of zeros (algebraic theorems)), 30C15. arXiv math.AC, math.CV. Level 1: early undergraduate.
 
@@ -48,7 +48,7 @@
 
 ### One comparison polynomial bounds every complex root
 
-**Remember:** Make every lower coefficient negative; its positive root caps all roots.
+**Remember:** To form a polynomial's comparison polynomial, divide to make it monic and replace every lower coefficient with minus its absolute value.
 
 *True by definition.* MSC 12D10 (Polynomials in real and complex fields: location of zeros (algebraic theorems)), 30C15. arXiv math.CV. Level 1: early undergraduate.
 
@@ -66,7 +66,7 @@
 
 ### Zero coefficients cannot hide sign changes
 
-**Remember:** Skip zeros before counting signs.
+**Remember:** The sign count of a real polynomial is the number of sign changes in its descending-degree coefficient list after deleting all zeros.
 
 *Rules out counterexamples.* MSC 12D10 (Polynomials in real and complex fields: location of zeros (algebraic theorems)), 01A45. arXiv math.HO. Level 1: early undergraduate.
 
@@ -86,7 +86,7 @@
 
 ### Formal differentiation detects repeated roots
 
-**Remember:** A double root makes the derivative vanish there too.
+**Remember:** The formal derivative of ∑ aₖxᵏ is ∑ k·aₖxᵏ⁻¹ without limits, and a root a is repeated when (x − a)² divides the polynomial.
 
 *True by definition.* MSC 12E05 (Polynomials in general fields (irreducibility, etc.)). arXiv math.AC. Level 1: early undergraduate.
 
@@ -104,7 +104,7 @@
 
 ### Lagrange basis polynomials isolate data points
 
-**Remember:** Each basis polynomial is one at home, zero elsewhere.
+**Remember:** For distinct inputs x₀, …, xₙ, the Lagrange basis polynomial for xᵢ is the product of x − xⱼ over j ≠ i divided by its value at xᵢ.
 
 *True by definition.* MSC 12E05 (Polynomials in general fields (irreducibility, etc.)). arXiv math.AC. Level 1: early undergraduate.
 
@@ -122,7 +122,7 @@
 
 ### Over an algebraically closed field every linear map has an eigenvector
 
-**Remember:** Every polynomial has a root, so every characteristic polynomial does.
+**Remember:** A field F is algebraically closed if every non-constant polynomial over F has a root in F.
 
 *True by definition.* MSC 12E05 (Polynomials in general fields (irreducibility, etc.)), 15A18. arXiv math.AC. Level 1: early undergraduate.
 
@@ -138,7 +138,7 @@
 
 ### Polynomial remainders modulo a linear factor are evaluations
 
-**Remember:** Modulo x − a, every x is a.
+**Remember:** Polynomials over F are congruent modulo x − a when x − a divides their difference, and f's remainder is the constant congruent to f.
 
 *True by definition.* MSC 12E05 (Polynomials in general fields (irreducibility, etc.)). arXiv math.AC. Level 1: early undergraduate.
 
@@ -154,7 +154,7 @@
 
 ### Every field has a smallest subfield
 
-**Remember:** Keep exactly the elements that every subfield must contain.
+**Remember:** The prime subfield of a field is the intersection of all its subfields.
 
 *True by definition.* MSC 12E99 (General field theory). arXiv math.AC. Level 1: early undergraduate.
 
@@ -170,7 +170,7 @@
 
 ### As the terminal Archimedean ordered field, the reals are unique by definition
 
-**Remember:** Every Archimedean ordered field maps into the reals in exactly one way.
+**Remember:** An ordered field is Archimedean if no element exceeds all natural numbers, and ℝ receives a unique order-preserving field map from each.
 
 *True by definition. Confidence: medium.* MSC 12J15 (Ordered fields), 26A03. arXiv math.CA. Level 1: early undergraduate.
 
@@ -188,7 +188,7 @@
 
 ### Conjugate pairs determine the sign of the discriminant
 
-**Remember:** Conjugation flips the sign of the root-difference product once per nonreal pair.
+**Remember:** For degree n ≥ 1, leading coefficient a, and complex roots r₁, …, rₙ with multiplicity, the discriminant is (aⁿ⁻¹ times the product of rᵢ − rⱼ over i &lt; j)².
 
 *True by definition.* MSC 12D05 (Polynomials in real and complex fields: factorization), 13P15. arXiv math.AC. Level 2: later undergraduate.
 
@@ -204,7 +204,7 @@
 
 ### Cosine coordinates solve the cubic with three distinct real roots
 
-**Remember:** The third Chebyshev polynomial triples the angle inside a cosine.
+**Remember:** The third Chebyshev polynomial T₃(z) = 4z³ − 3z satisfies T₃(cos θ) = cos 3θ for every real θ.
 
 *True by definition.* MSC 12D05 (Polynomials in real and complex fields: factorization). arXiv math.AC. Level 2: later undergraduate.
 
@@ -220,7 +220,7 @@
 
 ### Ferrari’s resolvent reduces a quartic to quadratics
 
-**Remember:** Make the remainder a square, then take a difference of squares.
+**Remember:** Ferrari’s resolvent for x⁴ + px² + qx + r is the condition q² = 4(2m − p)(m² − r) making (x² + m)² minus the quartic a square in x.
 
 *True by definition. Confidence: medium.* MSC 12D05 (Polynomials in real and complex fields: factorization). arXiv math.AC. Level 2: later undergraduate.
 
@@ -236,7 +236,7 @@
 
 ### Pairing cube roots makes Cardano’s formula valid
 
-**Remember:** Choose the first cube root freely and force the second.
+**Remember:** For U, V solving z² + qz − p³/27 over ℂ with p ≠ 0, cube roots u of U and v of V form a pair when uv = −p/3.
 
 *Rules out counterexamples.* MSC 12D05 (Polynomials in real and complex fields: factorization). arXiv math.AC. Level 2: later undergraduate.
 
@@ -252,7 +252,7 @@
 
 ### Reciprocal symmetry reduces an even degree equation to half degree
 
-**Remember:** Pair opposite powers, then use x plus its reciprocal.
+**Remember:** A polynomial P of degree 2m is palindromic when its coefficients read the same in reverse, meaning P(x) = x²ᵐP(1/x).
 
 *Makes the theorem clean to state or prove.* MSC 12D05 (Polynomials in real and complex fields: factorization). arXiv math.AC. Level 2: later undergraduate.
 
@@ -268,7 +268,7 @@
 
 ### The Hermite form counts distinct real roots by its signature
 
-**Remember:** Real roots contribute positive squares, while conjugate pairs have zero net signature.
+**Remember:** The Hermite form of a degree n ≥ 1 real polynomial f sends real g of degree under n to the sum of g(r)² over complex roots r of f with multiplicity.
 
 *True by definition.* MSC 12D10 (Polynomials in real and complex fields: location of zeros (algebraic theorems)). arXiv math.AC. Level 2: later undergraduate.
 
@@ -284,7 +284,7 @@
 
 ### Asking that −1 is not a sum of squares characterizes orderable fields
 
-**Remember:** Sums of squares miss −1 exactly when an ordering exists.
+**Remember:** A field is formally real when no finite sum of squares of its elements equals −1.
 
 *Makes the theorem clean to state or prove.* MSC 12D15 (Fields related with sums of squares (formally real fields, Pythagorean fields, etc.)), 12J15. arXiv math.NT, math.AC. Level 2: later undergraduate.
 
@@ -302,7 +302,7 @@
 
 ### A monic greatest common divisor does not change when the field grows
 
-**Remember:** Normalize the gcd to be monic and it ignores the field.
+**Remember:** For polynomials P, Q over a field not both zero, their monic greatest common divisor has leading coefficient 1 and is divisible by every common divisor.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 12E05 (Polynomials in general fields (irreducibility, etc.)), 13F07. arXiv math.RA, math.AC. Level 2: later undergraduate.
 
@@ -320,7 +320,7 @@
 
 ### Defining the discriminant by root differences makes repeated roots visible
 
-**Remember:** A product of squared root gaps vanishes exactly when two roots meet.
+**Remember:** For degree n ≥ 2 over a field, leading coefficient a, and splitting-field roots r₁, …, rₙ with multiplicity, the discriminant is a²ⁿ⁻² ∏<sub>i&lt;j</sub> (rᵢ − rⱼ)².
 
 *True by definition.* MSC 12E05 (Polynomials in general fields (irreducibility, etc.)). arXiv math.AC, math.NT. Level 2: later undergraduate.
 
@@ -336,7 +336,7 @@
 
 ### Eisenstein's square condition rules out two nonconstant factors
 
-**Remember:** p divides all but the leader, and the constant only once.
+**Remember:** A positive-degree polynomial in ℤ\[x\] is Eisenstein at prime p when p divides all coefficients except the leading one and p² does not divide the constant term.
 
 *Rules out counterexamples.* MSC 12E05 (Polynomials in general fields (irreducibility, etc.)), 13B25. arXiv math.AC. Level 2: later undergraduate.
 
@@ -356,7 +356,7 @@
 
 ### Keeping the polynomial degree makes irreducibility lift from a prime modulus
 
-**Remember:** If the leading term survives, every factor keeps its degree.
+**Remember:** Reducing an integer polynomial modulo a prime p preserves its degree whenever p does not divide its leading coefficient.
 
 *Rules out counterexamples.* MSC 12E05 (Polynomials in general fields (irreducibility, etc.)), 13B25. arXiv math.AC. Level 2: later undergraduate.
 
@@ -372,7 +372,7 @@
 
 ### Primitive roots make the degree of a cyclotomic polynomial visible
 
-**Remember:** Count one linear factor for each primitive root.
+**Remember:** The nth cyclotomic polynomial is the product of x − ζ over the primitive nth roots of unity ζ, the complex numbers of order exactly n.
 
 *True by definition.* MSC 12E05 (Polynomials in general fields (irreducibility, etc.)). arXiv math.AC, math.NT. Level 2: later undergraduate.
 
@@ -388,7 +388,7 @@
 
 ### The minimal polynomial definition makes cyclotomic polynomials irreducible
 
-**Remember:** A minimal polynomial cannot factor.
+**Remember:** The nth cyclotomic polynomial is the monic minimal polynomial over ℚ of a complex root of unity of order exactly n.
 
 *True by definition.* MSC 12E05 (Polynomials in general fields (irreducibility, etc.)). arXiv math.AC, math.NT. Level 2: later undergraduate.
 
@@ -404,7 +404,7 @@
 
 ### The recursive definition gives integer coefficients for cyclotomic polynomials
 
-**Remember:** Divide xⁿ − 1 by the cyclotomic factors for all proper positive divisors.
+**Remember:** With Φ₁(x) = x − 1, for n &gt; 1 the nth cyclotomic polynomial Φₙ(x) is xⁿ − 1 divided by the product of Φ<sub>d</sub>(x) over proper positive divisors d of n.
 
 *True by definition.* MSC 12E05 (Polynomials in general fields (irreducibility, etc.)). arXiv math.AC, math.NT. Level 2: later undergraduate.
 
@@ -420,7 +420,7 @@
 
 ### Finite fields as Frobenius fixed fields make intersections use greatest common divisors
 
-**Remember:** A point fixed by two powers is fixed by their greatest common divisor.
+**Remember:** In an algebraic closure of 𝔽ₚ with Frobenius σ(x) = xᵖ, the subfield of size pⁿ consists of the elements fixed by σⁿ.
 
 *True by definition.* MSC 12E20 (Finite fields (field-theoretic aspects)), 12F10. arXiv math.NT, math.AC. Level 2: later undergraduate.
 
@@ -436,7 +436,7 @@
 
 ### Fixed points of Frobenius give fields of every prime power size
 
-**Remember:** Fixed points give a field before you count them.
+**Remember:** For prime p and q = pⁿ, 𝔽<sub>q</sub> is the set of roots of x<sup>q</sup> − x in an algebraic closure of 𝔽ₚ, the elements fixed by x ↦ x<sup>q</sup>.
 
 *True by definition.* MSC 12E20 (Finite fields (field-theoretic aspects)). arXiv math.AC. Level 2: later undergraduate.
 
@@ -446,13 +446,13 @@
 
 **How the definition helps.** Raising to the power q preserves sums and products, so its fixed elements form a field (our own). The polynomial xᑫ − x has derivative −1, so it has exactly q distinct roots. In any field of size q every element satisfies xᑫ = x, by Lagrange's theorem. So that field is a splitting field of xᑫ − x over 𝔽ₚ, which is unique up to isomorphism.
 
-**Paper or page:** [Theorem 4.2. (Complete classification of finite fields)](https://venhance.github.io/napkin/Napkin.pdf). It says: “A field $F$ is a finite field with $p<sup>n$</sup> elements if and only if it is a splitting field of $x<sup>p<sup>n</sup>-x$</sup> over $\\FF<sub>p</sub>$.”
+**Paper or page:** [Theorem 4.2. (Complete classification of finite fields)](https://venhance.github.io/napkin/Napkin.pdf). It says: “A field $F$ is a finite field with $p<sup>n$</sup> elements if and only if it is a splitting field of $x<sup>p<sup>n</sup></sup>-x$ over $\\FF<sub>p</sub>$.”
 
 **Sources:** none listed.
 
 ### Surjective Frobenius makes every finite field perfect
 
-**Remember:** On a finite field, injective Frobenius is already onto.
+**Remember:** A field of prime characteristic p is perfect when every element has a pth root in it, meaning the Frobenius map x ↦ xᵖ is onto.
 
 *True by definition.* MSC 12E20 (Finite fields (field-theoretic aspects)). arXiv math.AC. Level 2: later undergraduate.
 
@@ -468,7 +468,7 @@
 
 ### A commutative unital ring with exactly two ideals is a field
 
-**Remember:** A field has two ideals, and the zero ring has only one.
+**Remember:** A field is a commutative ring R with 1 ≠ 0 where every nonzero element a has an inverse, meaning the ideal Ra contains 1.
 
 *Rules out counterexamples.* MSC 12E99 (General field theory), 13A15. arXiv math.RA, math.AC. Level 2: later undergraduate.
 
@@ -488,7 +488,7 @@
 
 ### Sending 1 to 1 makes every field homomorphism injective
 
-**Remember:** A field map that keeps 1 cannot collapse anything.
+**Remember:** A unital field homomorphism between fields K and L is a map that preserves sums and products and sends 1 to 1.
 
 *Rules out counterexamples.* MSC 12E99 (General field theory), 13B10, 13A35. arXiv math.RA, math.AC. Level 2: later undergraduate.
 
@@ -508,7 +508,7 @@
 
 ### The group exponent makes finite multiplicative subgroups cyclic
 
-**Remember:** The exponent is the one power that kills every element.
+**Remember:** The exponent of a finite group is the least positive power sending every element to 1, the least common multiple of element orders.
 
 *True by definition.* MSC 12E99 (General field theory), 12E05. arXiv math.AC. Level 2: later undergraduate.
 
@@ -524,7 +524,7 @@
 
 ### A normal closure is the field generated by all conjugates
 
-**Remember:** Collect every image before asking for normality.
+**Remember:** Inside an algebraic closure, the normal closure of a finite extension E/F is the field generated by all images of E under embeddings fixing F.
 
 *True by definition.* MSC 12F05 (Algebraic field extensions). arXiv math.AC. Level 2: later undergraduate.
 
@@ -540,7 +540,7 @@
 
 ### Adjoining a root by a quotient makes its embeddings easy
 
-**Remember:** To map the field, choose where its new root goes.
+**Remember:** For algebraic a over F with minimal polynomial m, F\[x\]/(m) equates F-polynomials differing by a multiple of m, modeling F(a) with x as a.
 
 *True by definition.* MSC 12F05 (Algebraic field extensions). arXiv math.AC. Level 2: later undergraduate.
 
@@ -556,7 +556,7 @@
 
 ### Algebraicity makes algebraic closures unique up to isomorphism
 
-**Remember:** An algebraic closure leaves no room for independent variables.
+**Remember:** An algebraic closure of F is an algebraic, algebraically closed extension: every element solves a nonzero F-polynomial and every nonconstant polynomial has a root.
 
 *Rules out counterexamples.* MSC 12F05 (Algebraic field extensions). arXiv math.AC. Level 2: later undergraduate.
 
@@ -572,7 +572,7 @@
 
 ### Constructible numbers sit at the top of towers of degree-2 steps
 
-**Remember:** Constructible means reached from ℚ by finitely many square-root steps.
+**Remember:** A real number is constructible from a unit segment if it sits atop a quadratic tower: a finite chain of real fields from ℚ with degree-2 steps.
 
 *Makes the theorem clean to state or prove.* MSC 12F05 (Algebraic field extensions), 51M04. arXiv math.AC, math.MG. Level 2: later undergraduate.
 
@@ -590,7 +590,7 @@
 
 ### Defining field trace as a matrix trace makes it linear
 
-**Remember:** The trace of multiply-by-a is linear in a.
+**Remember:** For a finite extension L/K, the field trace of a ∈ L is the matrix trace of the K-linear multiplication-by-a map on L.
 
 *True by definition.* MSC 12F05 (Algebraic field extensions), 11R04. arXiv math.NT, math.AC. Level 2: later undergraduate.
 
@@ -606,7 +606,7 @@
 
 ### Defining normal extensions as splitting fields makes composita normal
 
-**Remember:** Combine the polynomial families to combine their splitting fields.
+**Remember:** A normal extension of K is the splitting field of a family of polynomials over K, generated over K by all their roots.
 
 *True by definition.* MSC 12F05 (Algebraic field extensions), 12F10. arXiv math.NT, math.AC. Level 2: later undergraduate.
 
@@ -622,7 +622,7 @@
 
 ### Finite coefficient fields make algebraic extensions transitive
 
-**Remember:** Collect the coefficients first, then adjoin the root.
+**Remember:** An element is algebraic over a field when it solves a nonzero polynomial over that field, equivalently generating a finite-degree extension.
 
 *True by definition.* MSC 12F05 (Algebraic field extensions). arXiv math.AC. Level 2: later undergraduate.
 
@@ -638,7 +638,7 @@
 
 ### Finite degree forces every element to satisfy a polynomial
 
-**Remember:** In finite dimension, powers must become dependent.
+**Remember:** An extension has finite degree when it has a finite basis over the base field, and an element is algebraic when a nonzero base-field polynomial vanishes at it.
 
 *True by definition.* MSC 12F05 (Algebraic field extensions). arXiv math.AC. Level 2: later undergraduate.
 
@@ -654,7 +654,7 @@
 
 ### Finite extensions keep algebraic elements closed under field operations
 
-**Remember:** Put two algebraic elements in one finite field extension.
+**Remember:** An element of E is algebraic over F when it lies in a finite extension of F inside E, matching vanishing of a nonzero F-polynomial.
 
 *True by definition.* MSC 12F05 (Algebraic field extensions). arXiv math.AC. Level 2: later undergraduate.
 
@@ -670,7 +670,7 @@
 
 ### Matrices of multiplication make trace transitive in towers
 
-**Remember:** Taking the trace of diagonal blocks is taking trace in two stages.
+**Remember:** For a finite extension E/F and a ∈ E, the field trace of a is the sum of the diagonal entries of the matrix of F-linear multiplication by a on E.
 
 *True by definition.* MSC 12F05 (Algebraic field extensions). arXiv math.AC. Level 2: later undergraduate.
 
@@ -686,7 +686,7 @@
 
 ### Norms as products over embeddings compose down towers of separable extensions
 
-**Remember:** Group the conjugates by their restriction to the middle field.
+**Remember:** For a finite separable extension L/K and algebraic closure Ω of K, the norm of a ∈ L is the product of σ(a) over all K-embeddings σ: L → Ω.
 
 *True by definition.* MSC 12F05 (Algebraic field extensions), 12F10. arXiv math.NT, math.AC. Level 2: later undergraduate.
 
@@ -702,7 +702,7 @@
 
 ### Polynomial remainders give the degree of a simple algebraic extension
 
-**Remember:** A root of degree d needs just d powers for a basis.
+**Remember:** For monic irreducible m of degree d over F, F\[x\]/(m) equates F-polynomials differing by a multiple of m, with the class of x as a root of m.
 
 *True by definition.* MSC 12F05 (Algebraic field extensions). arXiv math.AC. Level 2: later undergraduate.
 
@@ -718,7 +718,7 @@
 
 ### Quadratic towers rule out doubling the cube
 
-**Remember:** Constructible means reached from ℚ by finitely many square-root steps.
+**Remember:** A real length is constructible from a unit segment when it lies at the top of a quadratic tower, a finite chain of real fields from ℚ in degree-2 steps.
 
 *Makes the theorem clean to state or prove.* MSC 12F05 (Algebraic field extensions), 51M15. arXiv math.AC. Level 2: later undergraduate.
 
@@ -736,7 +736,7 @@
 
 ### Quadratic towers rule out squaring the circle
 
-**Remember:** Constructible means reached from ℚ by finitely many square-root steps.
+**Remember:** A quadratic tower is a finite chain of degree-2 real fields from ℚ, and a constructible real length lies at its top.
 
 *Makes the theorem clean to state or prove.* MSC 12F05 (Algebraic field extensions), 51M15. arXiv math.AC. Level 2: later undergraduate.
 
@@ -754,7 +754,7 @@
 
 ### Quadratic towers rule out trisecting a 60 degree angle
 
-**Remember:** Constructible means reached from ℚ by finitely many square-root steps.
+**Remember:** A quadratic tower is a finite chain of degree-2 real fields from ℚ, and a constructible real length lies at its top.
 
 *Makes the theorem clean to state or prove.* MSC 12F05 (Algebraic field extensions), 51M15. arXiv math.AC. Level 2: later undergraduate.
 
@@ -772,7 +772,7 @@
 
 ### Requiring the minimal polynomial to be monic makes it unique
 
-**Remember:** Fix the leading coefficient at 1 and only one polynomial is left.
+**Remember:** The minimal polynomial of α over K is the lowest-degree polynomial over K with leading coefficient 1 and root α.
 
 *Rules out counterexamples.* MSC 12F05 (Algebraic field extensions), 12E05. arXiv math.RA. Level 2: later undergraduate.
 
@@ -790,7 +790,7 @@
 
 ### Root generators make splitting fields unique
 
-**Remember:** A splitting field contains all the roots and no extra generators.
+**Remember:** A splitting field of a nonconstant polynomial factors it into linear factors and is generated by its roots.
 
 *Makes the theorem clean to state or prove.* MSC 12F05 (Algebraic field extensions). arXiv math.AC. Level 2: later undergraduate.
 
@@ -806,7 +806,7 @@
 
 ### Splitting over the base keeps the upper extension normal
 
-**Remember:** The same roots generate over any larger base inside L.
+**Remember:** A finite extension L/F is normal when L is the splitting field of a polynomial over F, generated over F by its roots.
 
 *True by definition.* MSC 12F05 (Algebraic field extensions). arXiv math.AC. Level 2: later undergraduate.
 
@@ -822,7 +822,7 @@
 
 ### The field norm as a determinant multiplies because multiplication maps compose
 
-**Remember:** Multiplication maps compose, so their determinants multiply.
+**Remember:** The norm of a in a finite extension L/K is the determinant of the K-linear map on L multiplying by a.
 
 *True by definition.* MSC 12F05 (Algebraic field extensions), 11R04. arXiv math.NT, math.AC. Level 2: later undergraduate.
 
@@ -838,7 +838,7 @@
 
 ### The minimal polynomial generates all polynomial relations
 
-**Remember:** Every equation for a is a multiple of its minimal polynomial.
+**Remember:** The minimal polynomial of an algebraic element a is the monic generator of the ideal of base-field polynomials vanishing at a.
 
 *True by definition.* MSC 12F05 (Algebraic field extensions). arXiv math.AC. Level 2: later undergraduate.
 
@@ -854,7 +854,7 @@
 
 ### The polynomial root definition keeps algebraically closed fields infinite
 
-**Remember:** Every nonconstant polynomial must have a root inside the field.
+**Remember:** A field is algebraically closed when every nonconstant polynomial over it has a root in it.
 
 *Rules out counterexamples.* MSC 12F05 (Algebraic field extensions). arXiv math.AC. Level 2: later undergraduate.
 
@@ -870,7 +870,7 @@
 
 ### The root test makes intersections of normal extensions normal
 
-**Remember:** Normal means one root inside pulls in all its conjugates.
+**Remember:** An algebraic extension L/K is normal when every irreducible polynomial over K with one root in L has all its roots in L.
 
 *True by definition.* MSC 12F05 (Algebraic field extensions), 12F10. arXiv math.AC, math.NT. Level 2: later undergraduate.
 
@@ -886,7 +886,7 @@
 
 ### Tower degrees multiply because bases multiply
 
-**Remember:** Multiply basis elements to multiply degrees.
+**Remember:** The degree \[E : F\] of a field extension is the dimension of E as an F-vector space, the size of a basis.
 
 *True by definition.* MSC 12F05 (Algebraic field extensions). arXiv math.AC. Level 2: later undergraduate.
 
@@ -902,7 +902,7 @@
 
 ### A primitive root turns cyclotomic automorphisms into multiplication modulo n
 
-**Remember:** Each symmetry raises the one generator ζ to a coprime power.
+**Remember:** The nth cyclotomic field is ℚ(ζ), generated over ℚ by a complex root of unity ζ of exact order n.
 
 *Makes the theorem clean to state or prove.* MSC 12F10 (Separable extensions, Galois theory), 11R18. arXiv math.NT, math.AC. Level 2: later undergraduate.
 
@@ -918,7 +918,7 @@
 
 ### Artin–Schreier polynomials replace roots in degree equal to the characteristic
 
-**Remember:** Shift one Artin–Schreier root by 1 to get the next.
+**Remember:** Over a field K of prime characteristic p, an Artin–Schreier polynomial has the form xᵖ − x − a with a ∈ K.
 
 *Makes the theorem clean to state or prove.* MSC 12F10 (Separable extensions, Galois theory), 12E10. arXiv math.NT. Level 2: later undergraduate.
 
@@ -937,7 +937,7 @@
 
 ### Asking for separability makes the Galois correspondence work
 
-**Remember:** Galois extensions split each minimal polynomial completely, with distinct roots.
+**Remember:** An algebraic extension E/F is Galois when each element's minimal polynomial over F splits in E into distinct linear factors, the separability condition.
 
 *Rules out counterexamples.* MSC 12F10 (Separable extensions, Galois theory). arXiv math.AC. Level 2: later undergraduate.
 
@@ -953,7 +953,7 @@
 
 ### Characteristic zero prevents inseparable irreducible polynomials
 
-**Remember:** In characteristic zero, a nonconstant polynomial cannot have zero derivative.
+**Remember:** An irreducible polynomial f is separable when f and f′ share no nonconstant factor, and characteristic zero means no positive multiple of 1 is 0.
 
 *Rules out counterexamples.* MSC 12F10 (Separable extensions, Galois theory). arXiv math.AC. Level 2: later undergraduate.
 
@@ -969,7 +969,7 @@
 
 ### Conjugating subgroups makes normal intermediate fields easy to recognize
 
-**Remember:** Moving a subgroup moves its fixed field in the same way.
+**Remember:** In a finite Galois extension L/K, Fix H is the elements fixed by every map in subgroup H, uniquely giving each intermediate field.
 
 *Makes the theorem clean to state or prove.* MSC 12F10 (Separable extensions, Galois theory). arXiv math.AC. Level 2: later undergraduate.
 
@@ -985,7 +985,7 @@
 
 ### Counting embeddings as separable degree makes separable degrees multiply in towers
 
-**Remember:** Count embeddings by the intermediate field, then count the extensions of each.
+**Remember:** The separable degree of a finite extension K/F counts the F-fixing embeddings of K into an algebraic closure Ω of F.
 
 *True by definition.* MSC 12F10 (Separable extensions, Galois theory), 12F15. arXiv math.NT, math.AC. Level 2: later undergraduate.
 
@@ -1001,7 +1001,7 @@
 
 ### Counting embeddings makes separability pass through finite towers
 
-**Remember:** Separable means the embedding count reaches its maximum, the degree.
+**Remember:** A finite extension E/F is separable when its F-fixing embeddings into an algebraic closure equal its degree, the maximum possible.
 
 *True by definition.* MSC 12F10 (Separable extensions, Galois theory). arXiv math.AC. Level 2: later undergraduate.
 
@@ -1017,7 +1017,7 @@
 
 ### Cyclotomic fields make regular polygons a power of two test
 
-**Remember:** A polygon is constructible when its vertex field has 2-power degree.
+**Remember:** For n ≥ 3, the nth cyclotomic field ℚ(ζ) is generated by ζ = e<sup>(2πi/n)</sup>, a regular n-gon vertex on the unit circle.
 
 *Makes the theorem clean to state or prove.* MSC 12F10 (Separable extensions, Galois theory), 51M15. arXiv math.AC, math.NT. Level 2: later undergraduate.
 
@@ -1033,7 +1033,7 @@
 
 ### Defining Galois extensions by fixed fields frees Galois theory from primitive elements
 
-**Remember:** Start with the symmetries; the field they fix is the base.
+**Remember:** For a finite group G of automorphisms of a field E, the fixed field F is the elements of E fixed by every map in G.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 12F10 (Separable extensions, Galois theory). arXiv math.NT. Level 2: later undergraduate.
 
@@ -1049,7 +1049,7 @@
 
 ### Frobenius powers give every automorphism of a finite field
 
-**Remember:** Frobenius over a field of size q raises each element to the qth power.
+**Remember:** For a finite field F of size q, the Frobenius map on an extension of F raises every element to its qth power.
 
 *True by definition.* MSC 12F10 (Separable extensions, Galois theory). arXiv math.AC. Level 2: later undergraduate.
 
@@ -1065,7 +1065,7 @@
 
 ### Kummer theory needs the n-th roots of unity in the base field
 
-**Remember:** Each symmetry multiplies an nth root by a root of unity.
+**Remember:** Over a field K containing n distinct nth roots of unity, a Kummer extension is generated over K by nth roots of elements of K.
 
 *Makes the theorem clean to state or prove.* MSC 12F10 (Separable extensions, Galois theory). arXiv math.NT. Level 2: later undergraduate.
 
@@ -1083,7 +1083,7 @@
 
 ### Normality and separability give the full automorphism count
 
-**Remember:** Separability supplies the embeddings, and normality makes them automorphisms.
+**Remember:** A finite extension E/F is Galois when it is normal, so F-fixing embeddings into an algebraic closure have image E, and separable, giving \[E : F\] of them.
 
 *True by definition.* MSC 12F10 (Separable extensions, Galois theory). arXiv math.AC. Level 2: later undergraduate.
 
@@ -1099,7 +1099,7 @@
 
 ### Normality makes field automorphisms restrict to intermediate fields
 
-**Remember:** A normal field stays put under every embedding.
+**Remember:** An algebraic extension M/K is normal when every K-fixing embedding of M into an algebraic closure of K has image exactly M.
 
 *Rules out counterexamples.* MSC 12F10 (Separable extensions, Galois theory). arXiv math.AC. Level 2: later undergraduate.
 
@@ -1115,7 +1115,7 @@
 
 ### Normality makes the automorphisms fix exactly the base field
 
-**Remember:** Every element outside K has a distinct conjugate inside L.
+**Remember:** An algebraic extension L/K is normal when every irreducible polynomial over K with one root in L has all its roots in L, and separable when they are distinct.
 
 *Rules out counterexamples.* MSC 12F10 (Separable extensions, Galois theory). arXiv math.NT. Level 2: later undergraduate.
 
@@ -1131,7 +1131,7 @@
 
 ### Orbit polynomials expose the irreducible factors
 
-**Remember:** One orbit gives one irreducible factor.
+**Remember:** In a finite Galois extension of F, an element's orbit is its distinct Galois images, and its orbit polynomial is the product of x − b over those images b.
 
 *True by definition.* MSC 12F10 (Separable extensions, Galois theory). arXiv math.AC. Level 2: later undergraduate.
 
@@ -1165,7 +1165,7 @@
 
 ### Root differences detect the Galois group of an irreducible cubic
 
-**Remember:** Odd permutations negate the product, but all permutations fix its square.
+**Remember:** A monic cubic's discriminant is the squared product of root differences, δ² for δ = (r₁ − r₂)(r₁ − r₃)(r₂ − r₃).
 
 *Makes the theorem clean to state or prove.* MSC 12F10 (Separable extensions, Galois theory). arXiv math.AC. Level 2: later undergraduate.
 
@@ -1181,7 +1181,7 @@
 
 ### Root generators make the Galois action faithful
 
-**Remember:** Fix every root and you fix the whole splitting field.
+**Remember:** A polynomial's splitting field is generated over its coefficient field by its roots, and its Galois group is all coefficient-fixing automorphisms of it.
 
 *True by definition.* MSC 12F10 (Separable extensions, Galois theory). arXiv math.AC. Level 2: later undergraduate.
 
@@ -1197,7 +1197,7 @@
 
 ### Separability is what the primitive element theorem needs
 
-**Remember:** Separable means finitely many middle fields, hence one generator.
+**Remember:** A finite extension E/F is separable when the minimal polynomial over F of each element of E has distinct roots.
 
 *Rules out counterexamples.* MSC 12F10 (Separable extensions, Galois theory). arXiv math.NT. Level 2: later undergraduate.
 
@@ -1215,7 +1215,7 @@
 
 ### Starting from independent roots makes the general Galois group symmetric
 
-**Remember:** With independent roots, every permutation is allowed.
+**Remember:** For r₁, …, rₙ with no nonzero polynomial relation over ℚ, the general monic polynomial (x − r₁)⋯(x − rₙ) has coefficient field generated over ℚ by its coefficients.
 
 *Makes the theorem clean to state or prove.* MSC 12F10 (Separable extensions, Galois theory). arXiv math.AC. Level 2: later undergraduate.
 
@@ -1231,7 +1231,7 @@
 
 ### The power test makes pure inseparability pass through towers
 
-**Remember:** Raising to powers in succession multiplies the exponents.
+**Remember:** Over a field F of prime characteristic p, an algebraic extension E/F is purely inseparable when every α ∈ E has p<sup>n-th</sup> power in F for some n ≥ 0.
 
 *True by definition.* MSC 12F15 (Inseparable field extensions), 12F05. arXiv math.AC, math.NT. Level 2: later undergraduate.
 
@@ -1241,13 +1241,13 @@
 
 **How the definition helps.** If α<sup>(pⁿ)</sup> lies in M and that element raised to pᵐ lies in F, then α<sup>(pⁿ⁺ᵐ)</sup> lies in F (our own). The minimal-polynomial definition gives no direct way to combine the two steps.
 
-**Wikipedia:** [Purely inseparable extension](https://en.wikipedia.org/wiki/Purely_inseparable_extension). It says: “For each element α ∈ E, there exists n ≥ 0 such that \\(\\alpha<sup>p<sup>n</sup>\\in</sup> F\\).”
+**Wikipedia:** [Purely inseparable extension](https://en.wikipedia.org/wiki/Purely_inseparable_extension). It says: “For each element α ∈ E, there exists n ≥ 0 such that \\(\\alpha<sup>p<sup>n</sup></sup>\\in F\\).”
 
 **Sources:** none listed.
 
 ### Transcendence makes a simple extension a rational function field
 
-**Remember:** A transcendental element can replace the variable without losing information.
+**Remember:** An element a in an extension of F is transcendental over F when no nonzero polynomial over F vanishes at a.
 
 *True by definition.* MSC 12F20 (Transcendental field extensions). arXiv math.AC. Level 2: later undergraduate.
 
@@ -1263,7 +1263,7 @@
 
 ### Equivalence of absolute values gives Ostrowski's short list
 
-**Remember:** Equivalent absolute values are positive powers of each other.
+**Remember:** Two absolute values are equivalent when they induce the same topology, equivalently when one is a positive power of the other.
 
 *Makes the theorem clean to state or prove.* MSC 12J10 (Valued fields), 11S85. arXiv math.NT. Level 2: later undergraduate.
 
@@ -1281,7 +1281,7 @@
 
 ### The topology of a nonarchimedean field alone fixes its unit ball, and its norm up to a power
 
-**Remember:** The topology knows the unit ball, and the unit ball knows the norm up to a power.
+**Remember:** A nonarchimedean field is a complete, nondiscrete topological field induced by an unspecified norm \|·\| ≥ 0 with \|ab\| = \|a\|\|b\|, \|a + b\| ≤ max(\|a\|, \|b\|), and \|a\| = 0 only for a = 0.
 
 *True by definition.* MSC 12J25 (Non-Archimedean valued fields), 12J10, 46S10. arXiv math.NT, math.AC. Level 2: later undergraduate.
 
@@ -1299,7 +1299,7 @@
 
 ### The ultrametric inequality makes p-adic series converge when terms tend to zero
 
-**Remember:** In ℚₚ, a sum is never bigger than its biggest part.
+**Remember:** ℚₚ completes ℚ under the p-adic absolute value \|x\|ₚ = p⁻ᵛ, where v is the p-exponent of nonzero x and \|0\|ₚ = 0, obeying the ultrametric inequality \|x + y\|ₚ ≤ max(\|x\|ₚ, \|y\|ₚ).
 
 *True by definition. Confidence: low.* MSC 12J25 (Non-Archimedean valued fields), 26E30. arXiv math.NT, math.CA. Level 2: later undergraduate.
 
@@ -1317,7 +1317,7 @@
 
 ### Using base p for p-adic sizes makes the product formula exact
 
-**Remember:** Base p makes each prime's p-adic size exactly cancel its ordinary size.
+**Remember:** The p-adic absolute value of a nonzero rational r is \|r\|ₚ = p<sup>(−k)</sup>, where k is the exponent of p in r.
 
 *True by definition.* MSC 12J25 (Non-Archimedean valued fields), 13A18. arXiv math.NT. Level 2: later undergraduate.
 
@@ -1333,7 +1333,7 @@
 
 ### Frobenius groups irreducible factors
 
-**Remember:** Multiply each Frobenius cycle of factors to get one factor over 𝔽<sub>q</sub>.
+**Remember:** A Frobenius orbit is the set of irreducible factors reached from one by raising coefficients to the qth power.
 
 *True by definition.* MSC 12E20 (Finite fields (field-theoretic aspects)). arXiv math.NT. Level 3: graduate.
 
@@ -1351,7 +1351,7 @@
 
 ### Norm forms preserve C₁ under extension
 
-**Remember:** More variables than the degree forces a nonzero zero.
+**Remember:** A field K is C₁ if every homogeneous polynomial over K with more variables than its positive degree has a nonzero zero in K.
 
 *True by definition.* MSC 12E30 (Field arithmetic). arXiv math.NT, math.AC. Level 3: graduate.
 
@@ -1369,7 +1369,7 @@
 
 ### Pseudo-finite fields inherit norm surjectivity
 
-**Remember:** Infinite, yet obeying every first-order law all finite fields obey.
+**Remember:** A pseudo-finite field is an infinite field satisfying every first-order field sentence that holds in all finite fields.
 
 *True by definition. Confidence: medium.* MSC 12E30 (Field arithmetic). arXiv math.LO, math.NT. Level 3: graduate.
 
@@ -1387,7 +1387,7 @@
 
 ### Rational points split Brauer classes
 
-**Remember:** Every geometrically integral variety has a point over the field.
+**Remember:** A field K is pseudo-algebraically closed if every variety irreducible and reduced over K̄ has a point with coordinates in K.
 
 *Makes the theorem clean to state or prove.* MSC 12E30 (Field arithmetic). arXiv math.NT, math.AC. Level 3: graduate.
 
@@ -1403,7 +1403,7 @@
 
 ### Defining separable as geometrically reduced makes separability survive base change
 
-**Remember:** Separable means no nilpotents after any change of base field.
+**Remember:** A finite extension K/k is separable when K ⊗ₖ k′ has no nonzero nilpotents for every field extension k′ of k.
 
 *True by definition.* MSC 12F10 (Separable extensions, Galois theory), 13B40. arXiv math.NT, math.AC. Level 3: graduate.
 
@@ -1419,7 +1419,7 @@
 
 ### Frobenius generates the Galois group of a finite field topologically
 
-**Remember:** Its powers reach every automorphism of each finite layer.
+**Remember:** A topological generator of the absolute Galois group has powers restricting to every automorphism of each finite Galois subextension.
 
 *Makes the theorem clean to state or prove.* MSC 12F10 (Separable extensions, Galois theory), 12E20. arXiv math.NT. Level 3: graduate.
 
@@ -1437,7 +1437,7 @@
 
 ### In infinite Galois theory, closed subgroups correspond to intermediate fields
 
-**Remember:** Topologize the Galois group, and only closed subgroups correspond to fields.
+**Remember:** A subgroup of Gal(L/K) is closed in the Krull topology, generated by open Gal(L/E) for finite E, when finite-layer agreement puts an automorphism in it.
 
 *Rules out counterexamples.* MSC 12F10 (Separable extensions, Galois theory), 20E18. arXiv math.AC, math.GR. Level 3: graduate.
 
@@ -1456,7 +1456,7 @@
 
 ### Separability prevents degenerate trace pairings
 
-**Remember:** A nonzero trace pairs every nonzero element with something.
+**Remember:** For a finite extension L/K, the trace pairing sends x and y to the trace of the K-linear map on L multiplying by xy.
 
 *Rules out counterexamples.* MSC 12F10 (Separable extensions, Galois theory). arXiv math.AC. Level 3: graduate.
 
@@ -1472,7 +1472,7 @@
 
 ### A p-basis gives differential coordinates
 
-**Remember:** Exponents below p, unique expansions, one partial derivative per element.
+**Remember:** In characteristic p, a p-basis of K/k is a subset B whose monomials with exponents below p uniquely span K over k and K<sup>p</sup>.
 
 *Rules out counterexamples.* MSC 12F15 (Inseparable field extensions). arXiv math.AC. Level 3: graduate.
 
@@ -1490,7 +1490,7 @@
 
 ### Building perfect closures from pth roots makes field maps extend uniquely
 
-**Remember:** Each new root has only one possible image.
+**Remember:** In characteristic p &gt; 0, the perfect closure of k is all elements in an algebraic closure whose pⁿ-th power lies in k for some n ≥ 0.
 
 *True by definition.* MSC 12F15 (Inseparable field extensions). arXiv math.NT, math.AC. Level 3: graduate.
 
@@ -1506,7 +1506,7 @@
 
 ### Regular extensions stay integral
 
-**Remember:** Test the tensor product once over an algebraic closure.
+**Remember:** A field extension L/k is regular when L ⊗ₖ k̄ is an integral domain for an algebraic closure k̄ of k.
 
 *True by definition.* MSC 12F20 (Transcendental field extensions). arXiv math.AC. Level 3: graduate.
 
@@ -1524,7 +1524,7 @@
 
 ### Separating bases leave one algebraic generator
 
-**Remember:** Choose the variables so the algebraic part stays separable.
+**Remember:** A separating transcendence basis of K/k is an algebraically independent subset S such that K is separable and algebraic over k(S).
 
 *Rules out counterexamples.* MSC 12F20 (Transcendental field extensions). arXiv math.AC. Level 3: graduate.
 
@@ -1540,7 +1540,7 @@
 
 ### Defining the Brauer group as Galois H² makes it torsion
 
-**Remember:** Each Galois class lives on a finite quotient, so Brauer classes have finite order.
+**Remember:** The cohomological Brauer group of a field K is the continuous cohomology group H²(G, Kₛ×) of its absolute Galois group G.
 
 *True by definition.* MSC 12G05 (Galois cohomology), 16K50, 20J06. arXiv math.NT, math.RA. Level 3: graduate.
 
@@ -1561,7 +1561,7 @@
 
 ### Galois cohomology turns Kummer theory into one long exact sequence
 
-**Remember:** The mth-power map is onto, with kernel μₘ.
+**Remember:** For m nonzero in K, the Kummer sequence is the exact sequence 1 → μₘ → Kₛ× → Kₛ× → 1 given by the mth-power map on Kₛ×.
 
 *Makes the theorem clean to state or prove.* MSC 12G05 (Galois cohomology), 11R34, 20J06. arXiv math.NT. Level 3: graduate.
 
@@ -1580,7 +1580,7 @@
 
 ### Group cohomology states Hilbert's Theorem 90 for every Galois group
 
-**Remember:** Cocycles modulo the trivial ones σ(b)/b.
+**Remember:** H¹(G, L×) is the cocycles f: G → L× with f(στ) = f(σ)σ(f(τ)) modulo maps σ ↦ σ(b)/b for b ∈ L×.
 
 *Makes the theorem clean to state or prove.* MSC 12G05 (Galois cohomology), 20J06. arXiv math.NT. Level 3: graduate.
 
@@ -1599,7 +1599,7 @@
 
 ### Hilbert's Theorem 90 turns the μₙ-classes unramified outside S into elements of K, and they form a finite group made from S-units and the class group
 
-**Remember:** Every cocycle with values in the multiplicative group of K̄ has the form σ ↦ σ(b)/b, so H¹(K, 𝔾ₘ) = 0.
+**Remember:** Hilbert's Theorem 90 states H¹(K, 𝔾ₘ) = 0, yielding H¹(K, μₙ) ≅ K<sup>×</sup>/(K<sup>×</sup>)ⁿ for char(K) ∤ n with a ↦ (σ ↦ σ(b)/b) for bⁿ = a.
 
 *True by definition. Confidence: medium.* MSC 12G05 (Galois cohomology), 11R34, 11R29. arXiv math.NT. Level 3: graduate.
 
@@ -1618,7 +1618,7 @@
 
 ### Over a finite field with q elements, Frobenius multiplies the n-th Tate twist by qⁿ, so different twists are different Galois modules
 
-**Remember:** ℤ<sub>ℓ</sub>(1) is the group of compatible sequences of roots of unity of ℓ-power order, with its Galois action.
+**Remember:** For ℓ ≠ char(K), ℤ\_ℓ(1) holds (ζₙ) in K<sup>sep</sup> with ζ₁<sup>ℓ</sup> = 1 and ζₙ₊₁<sup>ℓ</sup> = ζₙ, and the Tate twist ℤ\_ℓ(n) acts on ℤ\_ℓ by χ(σ)ⁿ.
 
 *True by definition. Confidence: medium.* MSC 12G05 (Galois cohomology), 11F80, 14F20. arXiv math.NT, math.AG. Level 3: graduate.
 
@@ -1636,7 +1636,7 @@
 
 ### Cohomological dimension one of finite fields makes finite division rings commutative
 
-**Remember:** Above the cohomological dimension, all discrete torsion modules have zero cohomology.
+**Remember:** A profinite group G has cohomological dimension ≤ n if Hᵏ(G, M) = 0 for all k &gt; n and discrete torsion G-modules M; a field uses its absolute Galois group.
 
 *True by definition.* MSC 12G10 (Cohomological dimension of fields), 16K20, 12G05. arXiv math.NT, math.RA. Level 3: graduate.
 
@@ -1655,7 +1655,7 @@
 
 ### Differential closedness gives separability without perfection
 
-**Remember:** Any system solvable in some differential extension is already solvable in K.
+**Remember:** A differential field K is differentially closed if every finite system of differential polynomial equations and inequations solvable in an extension has a solution in K.
 
 *True by definition.* MSC 12H05 (Differential algebra). arXiv math.AC. Level 3: graduate.
 
@@ -1671,7 +1671,7 @@
 
 ### Elementary extensions make it a theorem that exp(−x²) has no elementary antiderivative
 
-**Remember:** Start from the rational functions and adjoin algebraic elements, logarithms and exponentials, finitely many times.
+**Remember:** An elementary extension of a differential field F finitely adjoins algebraic elements, logarithms t′ = u′/u, or exponentials t′ = u′t; elementary functions lie in one over ℂ(x).
 
 *Makes the theorem clean to state or prove.* MSC 12H05 (Differential algebra), 26A36. arXiv math.AC, math.CA. Level 3: graduate.
 
@@ -1690,7 +1690,7 @@
 
 ### Fixed constants preserve solution dimension
 
-**Remember:** A full set of solutions needs no extra constants.
+**Remember:** A Picard–Vessiot field for y′ = Ay is generated over K by entries of an invertible matrix F with F′ = AF while adding no new elements with derivative zero.
 
 *Rules out counterexamples.* MSC 12H05 (Differential algebra). arXiv math.AC. Level 3: graduate.
 
@@ -1706,7 +1706,7 @@
 
 ### A multiplicative norm sorts Banach fields into discrete, nonarchimedean, and ℝ or ℂ
 
-**Remember:** The size of 2 tells you which kind of Banach field you have.
+**Remember:** A Banach field is a field complete under a multiplicative norm \|xy\| = \|x\|\|y\|, called discrete if norms are only 0 or 1 and nondiscrete if some 0 &lt; \|π\| &lt; 1.
 
 *Makes the theorem clean to state or prove.* MSC 12J10 (Valued fields), 46J05, 12J25. arXiv math.NT, math.FA. Level 3: graduate.
 
@@ -1726,7 +1726,7 @@
 
 ### Henselian as unique extension makes conjugate elements have equal values
 
-**Remember:** Conjugating an extended valuation gives the same extension.
+**Remember:** A valued field K is henselian when its valuation extends uniquely, up to equivalence, to an algebraic closure of K.
 
 *True by definition.* MSC 12J10 (Valued fields), 13J15. arXiv math.NT, math.AC. Level 3: graduate.
 
@@ -1742,7 +1742,7 @@
 
 ### Non-discreteness gives the classification of local fields
 
-**Remember:** Locally compact but not discrete gives ℝ, ℂ, p-adic fields and Laurent series.
+**Remember:** A local field is a nondiscrete, locally compact Hausdorff topological field with continuous addition, multiplication, and inversion.
 
 *Rules out counterexamples.* MSC 12J10 (Valued fields), 11S85. arXiv math.NT. Level 3: graduate.
 
@@ -1760,7 +1760,7 @@
 
 ### Residue fields classify unramified extensions
 
-**Remember:** Coprime factors modulo the maximal ideal lift to the ring.
+**Remember:** A discrete valuation ring is henselian if coprime monic factors mod its maximal ideal lift; a finite extension is unramified if its residue extension is separable of equal degree.
 
 *Rules out counterexamples.* MSC 12J10 (Valued fields). arXiv math.AC. Level 3: graduate.
 
@@ -1776,7 +1776,7 @@
 
 ### Divisible exponents yield real closedness
 
-**Remember:** An nth root needs room for the leading exponent divided by n.
+**Remember:** A Hahn series over k and ordered abelian G sums nonzero terms c·tᵍ with well-ordered exponents in G; G is divisible if every g ∈ G equals nh for some h ∈ G and all n ≥ 1.
 
 *Rules out counterexamples.* MSC 12J15 (Ordered fields). arXiv math.AC. Level 3: graduate.
 
@@ -1792,7 +1792,7 @@
 
 ### Field embeddings preserve real closed orders
 
-**Remember:** A field map sends squares to squares.
+**Remember:** A real closed field is an ordered field in which every positive element has a square root and every odd-degree polynomial has a root.
 
 *True by definition.* MSC 12J15 (Ordered fields). arXiv math.AC. Level 3: graduate.
 
@@ -1808,7 +1808,7 @@
 
 ### Fixed orders make real closures unique
 
-**Remember:** Fix the signs first, then adjoin square roots of the positives.
+**Remember:** A real closure of an ordered field K is an algebraic extension extending K's order in which every positive element is a square and every odd-degree polynomial has a root.
 
 *Rules out counterexamples.* MSC 12J15 (Ordered fields). arXiv math.AC. Level 3: graduate.
 
@@ -1824,7 +1824,7 @@
 
 ### Root axioms make value groups divisible
 
-**Remember:** Take an nth root, and its value is one nth.
+**Remember:** In an ordered field, elements share a natural value if their absolute ratio lies between positive rationals; real closed adds square roots of positives and odd-degree roots.
 
 *True by definition.* MSC 12J15 (Ordered fields). arXiv math.AC. Level 3: graduate.
 
@@ -1840,7 +1840,7 @@
 
 ### Discrete henselization changes no values or residues
 
-**Remember:** Squeezed between K and its completion, nothing new appears.
+**Remember:** The henselization of a discretely valued field K is the elements of its completion that are separably algebraic over K.
 
 *True by definition.* MSC 12J20 (General valuation theory for fields). arXiv math.AC. Level 3: graduate.
 
@@ -1856,7 +1856,7 @@
 
 ### Pure inseparability gives one valuation ring
 
-**Remember:** Test an element by raising it to a power in K.
+**Remember:** In characteristic p &gt; 0, L/K is purely inseparable if each x ∈ L has some pⁿ-th power in K, while a valuation ring A of K holds x or x⁻¹ for every nonzero x ∈ K.
 
 *True by definition.* MSC 12J20 (General valuation theory for fields), 12F15. arXiv math.AC. Level 3: graduate.
 
@@ -1872,7 +1872,7 @@
 
 ### Valuation rings restrict by intersection
 
-**Remember:** Restricting a valuation keeps the elements of size at most one.
+**Remember:** A valuation ring of a field is a subring containing x or x⁻¹ for every nonzero x, matching the elements of size at most 1 under a valuation.
 
 *True by definition.* MSC 12J20 (General valuation theory for fields). arXiv math.AC. Level 3: graduate.
 
@@ -1888,7 +1888,7 @@
 
 ### For a power-multiplicative seminorm, the ultrametric inequality holds exactly when \|2\| ≤ 1
 
-**Remember:** Check the size of 2 and you know which triangle inequality holds.
+**Remember:** A seminormed ring is nonarchimedean when it satisfies the ultrametric inequality \|x + y\| ≤ max(\|x\|, \|y\|) instead of just \|x + y\| ≤ \|x\| + \|y\|.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 12J25 (Non-Archimedean valued fields), 13A18, 46S10. arXiv math.AC, math.NT. Level 3: graduate.
 
@@ -1908,7 +1908,7 @@
 
 ### Haar scaling makes a local field’s module multiplicative
 
-**Remember:** The module says how much multiplying by a stretches volume.
+**Remember:** On a nondiscrete locally compact Hausdorff field with Haar measure μ, the module \|a\| satisfies μ(aS) = \|a\|μ(S) for Borel sets S, with \|0\| = 0.
 
 *True by definition.* MSC 12J25 (Non-Archimedean valued fields), 28C10. arXiv math.NT. Level 3: graduate.
 
@@ -1926,7 +1926,7 @@
 
 ### Hahn series admit a missing root
 
-**Remember:** Well-ordered exponents may have denominators that grow without bound.
+**Remember:** A Hahn series is a formal sum of nonzero terms c·t<sup>q</sup> whose exponents form a well-ordered subset of an ordered group.
 
 *Makes the theorem clean to state or prove.* MSC 12J25 (Non-Archimedean valued fields). arXiv math.AC. Level 3: graduate.
 
@@ -1942,7 +1942,7 @@
 
 ### p-adic numbers make Hasse–Minkowski a test one prime at a time
 
-**Remember:** Close in ℚₚ means the difference has many factors of p.
+**Remember:** The p-adic numbers ℚₚ are the completion of ℚ for the distance \|pᵏa/b\|ₚ = p⁻ᵏ with integers a, b prime to p.
 
 *Makes the theorem clean to state or prove.* MSC 12J25 (Non-Archimedean valued fields), 11E12, 11E08. arXiv math.NT. Level 3: graduate.
 
@@ -1960,7 +1960,7 @@
 
 ### Residue sequences make p-adic units exactly those nonzero modulo p
 
-**Remember:** A residue prime to p is invertible at every level.
+**Remember:** A p-adic integer is a sequence of residues xₙ modulo pⁿ where each xₙ₊₁ reduces to xₙ, multiplied coordinatewise.
 
 *True by definition. Confidence: medium.* MSC 12J25 (Non-Archimedean valued fields), 11S99. arXiv math.NT. Level 3: graduate.
 
@@ -1976,7 +1976,7 @@
 
 ### Spherical completeness excludes immediate extensions
 
-**Remember:** Nested balls always meet, so no new point can hide.
+**Remember:** A valued field is spherically complete if every nested chain of closed balls has a common point, and an immediate extension preserves value group and residue field.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 12J25 (Non-Archimedean valued fields). arXiv math.NT. Level 3: graduate.
 
@@ -1994,7 +1994,7 @@
 
 ### The fundamental theorem of algebra, stated for the multiset of roots
 
-**Remember:** Unordered roots converge without anyone choosing an order.
+**Remember:** A root multiset is a point of the completion of unordered complex n-tuples under the smallest max-distance over all matchings.
 
 *Makes the theorem clean to state or prove.* MSC 12D10 (Polynomials in real and complex fields: location of zeros (algebraic theorems)), 03F60. arXiv math.AC, math.LO. Level 4: research.
 
@@ -2031,7 +2031,7 @@
 
 ### Compressions restrict to subgroups, so the general polynomial of degree n needs at least ⌊n/2⌋ parameters
 
-**Remember:** The essential dimension of G is the smallest dimension of a variety with a faithful G-action onto which a faithful linear representation maps densely by a rational map that commutes with G.
+**Remember:** In characteristic 0, ed(G) of a finite group G is the least dimension of a faithful G-variety hit densely by a G-commuting rational map from a faithful linear representation.
 
 *True by definition. Confidence: medium.* MSC 12F10 (Separable extensions, Galois theory), 14L30, 20B30. arXiv math.AG, math.GR. Level 4: research.
 
@@ -2049,7 +2049,7 @@
 
 ### Derivations replace automorphisms in the Galois theory of purely inseparable extensions
 
-**Remember:** Take derivations killing the field, or the field killed by the derivations.
+**Remember:** A K-derivation is a K-linear map D: L → L satisfying D(xy) = xD(y) + yD(x), and a restricted Lie subalgebra is a K-subspace closed under commutators and Dᵖ.
 
 *Makes the theorem clean to state or prove.* MSC 12F15 (Inseparable field extensions), 12H05. arXiv math.NT, math.RA. Level 4: research.
 
@@ -2067,7 +2067,7 @@
 
 ### The value of a finitary sheaf on a Banach field is Galois cohomology of its value on the algebraic closure
 
-**Remember:** Descend from the closure; the descent complex is the complex of continuous cochains.
+**Remember:** A finitary arc-sheaf on Banach K-algebras is a sheaf for Berkovich-surjective covers commuting with filtered colimits of strictly totally disconnected Banach rings.
 
 *True by definition.* MSC 12G05 (Galois cohomology), 14G22, 14F20. arXiv math.AG, math.NT. Level 4: research.
 
@@ -2085,7 +2085,7 @@
 
 ### Iterated closures solve new equations
 
-**Remember:** Each equation appears at a finite stage and is solved at the next.
+**Remember:** A Picard–Vessiot closure adjoins n constant-independent solutions per order-n homogeneous linear differential equation without new constants, iterated countably into the complete closure.
 
 *True by definition.* MSC 12H05 (Differential algebra). arXiv math.AC. Level 4: research.
 
@@ -2101,7 +2101,7 @@
 
 ### Tame ramification kills logarithmic differentials
 
-**Remember:** An invertible ramification index kills the new logarithmic derivative.
+**Remember:** For henselian discretely valued fields, tame means finite of degree ef with separable residue and residue-invertible e; logarithmic differentials adjoin dlog x with x·dlog x = dx.
 
 *Rules out counterexamples.* MSC 12J20 (General valuation theory for fields). arXiv math.NT, math.AC. Level 4: research.
 

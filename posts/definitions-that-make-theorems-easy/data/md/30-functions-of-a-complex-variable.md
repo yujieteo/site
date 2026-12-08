@@ -1,6 +1,6 @@
 ### Conjugation makes the complex modulus multiplicative
 
-**Remember:** Conjugation respects products, so the squared modulus does too.
+**Remember:** For z = x + iy, the conjugate is z̄ = x − iy and the modulus is the nonnegative root \|z\| = √(z z̄) = √(x² + y²).
 
 *True by definition.* MSC 30A99 (General properties of functions of one complex variable). arXiv math.CV. Level 1: early undergraduate.
 
@@ -16,7 +16,7 @@
 
 ### A complex derivative as an i-linear map gives Cauchy–Riemann at once
 
-**Remember:** The derivative's value on i is i times its value on 1.
+**Remember:** Identifying ℂ with ℝ², f is complex differentiable at z when it is real differentiable there with real linear derivative L satisfying L(ih) = iL(h) for all h.
 
 *True by definition. Confidence: medium.* MSC 30A05 (Monogenic and polygenic functions of one complex variable), 26B05. arXiv math.CV. Level 2: later undergraduate.
 
@@ -34,7 +34,7 @@
 
 ### Real differentiability makes the Cauchy–Riemann test sufficient
 
-**Remember:** First a real linear approximation; then Cauchy–Riemann makes it complex.
+**Remember:** A function f is real differentiable at z when some real linear map L approximates f(z + h) − f(z) with error small compared with \|h\| as h → 0.
 
 *Rules out counterexamples.* MSC 30A05 (Monogenic and polygenic functions of one complex variable). arXiv math.CV. Level 2: later undergraduate.
 
@@ -50,7 +50,7 @@
 
 ### The Wirtinger derivative test makes holomorphic functions harmonic
 
-**Remember:** The Laplacian factors through ∂/∂z̄, which kills holomorphic functions.
+**Remember:** The Wirtinger derivatives are ∂/∂z̄ = ½(∂/∂x + i∂/∂y) and ∂/∂z = ½(∂/∂x − i∂/∂y), and a continuously differentiable f is holomorphic when ∂f/∂z̄ = 0.
 
 *True by definition.* MSC 30A05 (Monogenic and polygenic functions of one complex variable), 31A05. arXiv math.CV. Level 2: later undergraduate.
 
@@ -70,7 +70,7 @@
 
 ### Circle averages give Cauchy’s bounds on Taylor coefficients
 
-**Remember:** A coefficient is a circle average, and averages never exceed the maximum.
+**Remember:** For f holomorphic near the closed disk of center a and radius r &gt; 0, the nth Taylor coefficient at a is the θ-average of f(a + reⁱᶿ) exp(−inθ) divided by rⁿ.
 
 *True by definition.* MSC 30A10 (Inequalities in the complex plane), 30E20, 30B10. arXiv math.CV. Level 2: later undergraduate.
 
@@ -86,7 +86,7 @@
 
 ### Absolute convergence lets a power series change its center
 
-**Remember:** Inside the radius, absolute sums are finite, so regrouping is safe.
+**Remember:** The radius of convergence R of ∑ aₙzⁿ is the supremum of all r ≥ 0 with ∑ \|aₙ\|rⁿ &lt; ∞, or ∞ if unbounded.
 
 *Makes the theorem clean to state or prove.* MSC 30B10 (Power series (including lacunary series) in one complex variable). arXiv math.CA. Level 2: later undergraduate.
 
@@ -104,7 +104,7 @@
 
 ### An everywhere convergent Taylor series exposes Liouville’s theorem
 
-**Remember:** A bounded entire series can keep only its constant term.
+**Remember:** An entire function is given by one power series ∑ aₙzⁿ converging everywhere in the plane, or equivalently is complex differentiable at every point.
 
 *True by definition. Confidence: medium.* MSC 30B10 (Power series (including lacunary series) in one complex variable). arXiv math.CV. Level 2: later undergraduate.
 
@@ -138,7 +138,7 @@
 
 ### Differentiation preserves a power series radius
 
-**Remember:** The nth root of n tends to one, so growth is unchanged.
+**Remember:** The radius of convergence of ∑ aₙ(z − c)ⁿ is 1/limsup \|aₙ\|<sup>(1/n)</sup>, taking 1/0 = ∞ and 1/∞ = 0.
 
 *True by definition.* MSC 30B10 (Power series (including lacunary series) in one complex variable), 40A30. arXiv math.CA. Level 2: later undergraduate.
 
@@ -154,7 +154,7 @@
 
 ### Holomorphic as one power series on a disk gives antiderivatives there
 
-**Remember:** Integrate each power, and the radius of convergence stays the same.
+**Remember:** A function on an open disk is holomorphic when it equals a single power series about the center converging on the entire disk.
 
 *True by definition. Confidence: medium.* MSC 30B10 (Power series (including lacunary series) in one complex variable), 30A05. arXiv math.CV. Level 2: later undergraduate.
 
@@ -170,7 +170,7 @@
 
 ### Log-convexity controls reciprocal signs
 
-**Remember:** Ratios that never decrease make every later reciprocal coefficient nonpositive.
+**Remember:** A positive sequence aₙ is log-convex when successive ratios aₙ/aₙ₋₁ never decrease, meaning aₙ² ≤ aₙ₋₁aₙ₊₁ for all n ≥ 1.
 
 *Rules out counterexamples.* MSC 30B10 (Power series (including lacunary series) in one complex variable). arXiv math.CA. Level 2: later undergraduate.
 
@@ -186,7 +186,7 @@
 
 ### One absolutely convergent boundary point controls the closed disk
 
-**Remember:** The boundary magnitudes bound the terms everywhere inside.
+**Remember:** A power series ∑ aₙzⁿ converges absolutely at a point of modulus R when ∑ \|aₙ\|Rⁿ is finite.
 
 *Rules out counterexamples.* MSC 30B10 (Power series (including lacunary series) in one complex variable), 40A30. arXiv math.CA. Level 2: later undergraduate.
 
@@ -202,7 +202,7 @@
 
 ### Power series make holomorphic circle averages equal the center value
 
-**Remember:** Only the constant term survives a full turn.
+**Remember:** A function on an open domain is holomorphic if complex differentiable at each point, equivalently equaling a convergent power series ∑ cₙ(z − a)ⁿ near each point a.
 
 *True by definition.* MSC 30B10 (Power series (including lacunary series) in one complex variable). arXiv math.CV. Level 2: later undergraduate.
 
@@ -218,7 +218,7 @@
 
 ### Power series make holomorphic functions differentiable to every order
 
-**Remember:** Differentiate the power series term by term to get another power series.
+**Remember:** On an open set, a function is holomorphic if it has a complex derivative at every point, and analytic if it equals a convergent power series near each point.
 
 *True by definition.* MSC 30B10 (Power series (including lacunary series) in one complex variable), 30E20. arXiv math.CV. Level 2: later undergraduate.
 
@@ -238,7 +238,7 @@
 
 ### Two power series give Laurent series two convergence radii
 
-**Remember:** Positive powers converge inside a circle, negative powers outside one.
+**Remember:** A Laurent series about a adds a power series in z − a to a constant-free power series in 1/(z − a), converging at z when both series converge there separately.
 
 *True by definition.* MSC 30B10 (Power series (including lacunary series) in one complex variable). arXiv math.CV. Level 2: later undergraduate.
 
@@ -254,7 +254,7 @@
 
 ### A bounded approach angle keeps Abel’s boundary limit valid
 
-**Remember:** Stay in a wedge at 1, and the series follows its sum.
+**Remember:** For M &gt; 1, the Stolz sector at 1 consists of points z in the open unit disk satisfying \|1 − z\| ≤ M(1 − \|z\|).
 
 *Rules out counterexamples.* MSC 30B30 (Boundary behavior of power series in one complex variable; over-convergence), 30B10. arXiv math.CV. Level 2: later undergraduate.
 
@@ -270,7 +270,7 @@
 
 ### A connected continuation domain makes analytic extensions unique
 
-**Remember:** Agreement on a small open set determines the extension throughout a connected domain.
+**Remember:** For f holomorphic on a nonempty open subset U of a connected open domain D, a direct continuation of f to D is a holomorphic function on D agreeing with f on U.
 
 *Rules out counterexamples.* MSC 30B40 (Analytic continuation of functions of one complex variable), 30C15. arXiv math.CV. Level 2: later undergraduate.
 
@@ -288,7 +288,7 @@
 
 ### Germs turn multivalued functions such as log z into true functions
 
-**Remember:** Keep the local function with its base point to distinguish branches.
+**Remember:** A germ at a is a holomorphic function near a modulo agreement near a, with basic open sets formed by germs of one function across a disk and value given at a.
 
 *Makes the theorem clean to state or prove.* MSC 30B40 (Analytic continuation of functions of one complex variable), 30F99. arXiv math.CV. Level 2: later undergraduate.
 
@@ -306,7 +306,7 @@
 
 ### Real boundary values let analytic functions reflect across a line
 
-**Remember:** Conjugate the input and output, and join where the values are real.
+**Remember:** For f holomorphic on the upper half of a disk centered on the real line, its reflection on the lower half sends z to the conjugate of f(z̄).
 
 *Rules out counterexamples.* MSC 30B40 (Analytic continuation of functions of one complex variable), 30C35. arXiv math.CV. Level 2: later undergraduate.
 
@@ -322,7 +322,7 @@
 
 ### Zero triangle integrals make locally uniform limits holomorphic
 
-**Remember:** Zero triangle integrals pass to a locally uniform limit.
+**Remember:** A continuous function on an open set is holomorphic when its integral around the boundary of every solid triangle in the set is zero.
 
 *True by definition.* MSC 30B60 (Completeness problems, closure of a system of functions of one complex variable), 30E20. arXiv math.CV. Level 2: later undergraduate.
 
@@ -342,7 +342,7 @@
 
 ### Homogeneous polynomials count every preimage of a rational map
 
-**Remember:** Count the roots of one homogeneous equation, even for the value infinity.
+**Remember:** On the Riemann sphere of scaled nonzero complex pairs \[X:Y\] with ∞ = \[1:0\], a degree-d rational map is \[P(X,Y):Q(X,Y)\] for degree-d homogeneous P, Q sharing only the zero (0,0).
 
 *Makes the theorem clean to state or prove.* MSC 30C10 (Polynomials and rational functions of one complex variable), 30D30. arXiv math.CV. Level 2: later undergraduate.
 
@@ -360,7 +360,7 @@
 
 ### On the Riemann sphere, Möbius maps become bijections with two fixed points
 
-**Remember:** Points are lines in ℂ², and Möbius maps are invertible matrices.
+**Remember:** On the Riemann sphere of scaled nonzero complex pairs \[X:Y\] with ∞ = \[1:0\], a Möbius transformation applies an invertible matrix, sending \[X:Y\] to \[aX + bY : cX + dY\].
 
 *Makes the theorem clean to state or prove.* MSC 30C10 (Polynomials and rational functions of one complex variable), 30F10. arXiv math.CV. Level 2: later undergraduate.
 
@@ -376,7 +376,7 @@
 
 ### An interior accumulation point forces analytic functions to agree
 
-**Remember:** Zeros must gather where the function still has a Taylor series.
+**Remember:** An accumulation point of a set S is a point a whose every disk contains a point of S other than a.
 
 *Rules out counterexamples.* MSC 30C15 (Zeros of polynomials, rational functions, and other analytic functions of one complex variable (e.g., zeros of functions with bounded Dirichlet integral)), 30B10. arXiv math.CV. Level 2: later undergraduate.
 
@@ -392,7 +392,7 @@
 
 ### Counting zeros with multiplicity makes the argument principle exact
 
-**Remember:** Each zero or pole is a power, contributing its exponent.
+**Remember:** If f(z) = (z − a)ⁿg(z) near a with n ∈ ℤ and g holomorphic with g(a) ≠ 0, then a is a zero of multiplicity n for n &gt; 0 and a pole of order −n for n &lt; 0.
 
 *Makes the theorem clean to state or prove.* MSC 30C15 (Zeros of polynomials, rational functions, and other analytic functions of one complex variable (e.g., zeros of functions with bounded Dirichlet integral)), 30E20. arXiv math.CV. Level 2: later undergraduate.
 
@@ -408,7 +408,7 @@
 
 ### Defining analytic by local power series makes zeros isolated at once
 
-**Remember:** After the first nonzero term, the leftover factor stays nonzero nearby.
+**Remember:** A complex function is analytic on an open set if near every point of the set it equals a convergent power series.
 
 *True by definition. Confidence: medium.* MSC 30C15 (Zeros of polynomials, rational functions, and other analytic functions of one complex variable (e.g., zeros of functions with bounded Dirichlet integral)), 30B10. arXiv math.CV. Level 2: later undergraduate.
 
@@ -424,7 +424,7 @@
 
 ### Defining zero order by factoring out (z − z₀)ⁿ makes orders add
 
-**Remember:** Multiplying the factorizations multiplies the powers, so the orders add.
+**Remember:** For f analytic and not identically zero near z₀, its order at z₀ is the integer n ≥ 0 with f(z) = (z − z₀)ⁿu(z) for some analytic u with u(z₀) ≠ 0.
 
 *True by definition. Confidence: medium.* MSC 30C15 (Zeros of polynomials, rational functions, and other analytic functions of one complex variable (e.g., zeros of functions with bounded Dirichlet integral)), 30B10. arXiv math.CV. Level 2: later undergraduate.
 
@@ -440,7 +440,7 @@
 
 ### An ordered triple fixes a Möbius transformation
 
-**Remember:** Three distinct lines fix a projective basis and hence fix the map.
+**Remember:** Viewing Riemann sphere points as lines through 0 in ℂ², a Möbius transformation is the action of an invertible 2×2 complex matrix, unchanged by nonzero scaling.
 
 *True by definition.* MSC 30C20 (Conformal mappings of special domains), 30C10. arXiv math.CV. Level 2: later undergraduate.
 
@@ -458,7 +458,7 @@
 
 ### Möbius maps on complex lines compose by multiplying matrices
 
-**Remember:** Multiply the matrices to compose their Möbius maps.
+**Remember:** On the Riemann sphere of complex lines through zero in ℂ², a Möbius map is the line-to-line action of an invertible 2×2 complex matrix.
 
 *True by definition.* MSC 30C20 (Conformal mappings of special domains), 51B10. arXiv math.CV. Level 2: later undergraduate.
 
@@ -478,7 +478,7 @@
 
 ### The disk distance turns Schwarz–Pick into Schwarz at zero
 
-**Remember:** Move both marked points to zero, then apply Schwarz.
+**Remember:** On the unit disk, the automorphism φₐ(z) = (z − a)/(1 − āz) moves a to zero, and the Poincaré distance from a to z is 2 artanh\|φₐ(z)\|.
 
 *True by definition.* MSC 30C20 (Conformal mappings of special domains), 30C80, 30F45. arXiv math.CV. Level 2: later undergraduate.
 
@@ -494,7 +494,7 @@
 
 ### Factoring a zero gives a local power map
 
-**Remember:** A local root of the nonzero factor turns the function into a power.
+**Remember:** The order m of f at a is the exponent in f(z) − f(a) = (z − a)ᵐu(z) where u is holomorphic near a with u(a) ≠ 0.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 30C35 (General theory of conformal mappings), 30C15. arXiv math.CV. Level 2: later undergraduate.
 
@@ -510,7 +510,7 @@
 
 ### Fixing a base point and direction makes the Riemann map unique
 
-**Remember:** Center the map and fix its direction, and no disk symmetry remains.
+**Remember:** A conformal bijection f from a plane domain to the unit disk is normalized at a if f(a) = 0 and f′(a) is a positive real number.
 
 *Rules out counterexamples.* MSC 30C35 (General theory of conformal mappings), 30C20. arXiv math.CV. Level 2: later undergraduate.
 
@@ -526,7 +526,7 @@
 
 ### Requiring orientation makes conformal maps exactly the holomorphic ones
 
-**Remember:** Angles kept and orientation kept means holomorphic with nonzero derivative.
+**Remember:** A plane map is conformal at a point if its real derivative there is a positive multiple of a rotation, and conformal on an open set if this holds at every point.
 
 *Rules out counterexamples.* MSC 30C35 (General theory of conformal mappings). arXiv math.CV. Level 2: later undergraduate.
 
@@ -542,7 +542,7 @@
 
 ### Rotation and scaling derivatives make holomorphic maps preserve angles
 
-**Remember:** A nonzero complex derivative rotates and scales all tangent vectors together.
+**Remember:** A real differentiable map is holomorphic if its derivative matrix at each point has rows (a, −b) and (b, a).
 
 *True by definition.* MSC 30C35 (General theory of conformal mappings), 30A05. arXiv math.CV. Level 2: later undergraduate.
 
@@ -558,7 +558,7 @@
 
 ### The largest derivative forces a disk map to be onto
 
-**Remember:** The map stretching most at a leaves no room to miss values.
+**Remember:** Among injective holomorphic maps from a simply connected plane domain ≠ ℂ into the unit disk with f(a) = 0, an extremal map maximizes \|f′(a)\|.
 
 *Makes the theorem clean to state or prove.* MSC 30C35 (General theory of conformal mappings), 30C70, 30D45. arXiv math.CV. Level 2: later undergraduate.
 
@@ -574,7 +574,7 @@
 
 ### A mean square of Taylor terms rules out an interior maximum
 
-**Remember:** Every nonconstant Taylor term adds a positive amount to the mean square.
+**Remember:** The mean square of a holomorphic function f on a radius-r circle about a is the average of \|f\|² over that circle.
 
 *True by definition.* MSC 30C80 (Maximum principle, Schwarz's lemma, Lindelöf principle, analogues and generalizations; subordination), 30B10. arXiv math.CV. Level 2: later undergraduate.
 
@@ -590,7 +590,7 @@
 
 ### Circle integrals make bounded singularities removable
 
-**Remember:** Shrink the circle, and a bounded function loses its negative powers.
+**Remember:** For f holomorphic on a punctured disk about a, its degree-n Laurent coefficient is (1/(2πi)) ∮ f(z)(z − a)⁻ⁿ⁻¹ dz on any small counterclockwise circle around a.
 
 *True by definition.* MSC 30D30 (Meromorphic functions of one complex variable (general theory)), 30E20. arXiv math.CV. Level 2: later undergraduate.
 
@@ -606,7 +606,7 @@
 
 ### Principal parts turn meromorphic functions on the sphere into rational functions
 
-**Remember:** Subtract every pole term, including the polynomial terms from infinity.
+**Remember:** The principal part of a meromorphic function at a pole is its finite negative-power Laurent sum, and at infinity via w = 1/z is a polynomial in z with no constant term.
 
 *Makes the theorem clean to state or prove.* MSC 30D30 (Meromorphic functions of one complex variable (general theory)), 30F10, 30B10. arXiv math.CV. Level 2: later undergraduate.
 
@@ -624,7 +624,7 @@
 
 ### Signed orders give the residues of logarithmic derivatives
 
-**Remember:** A power contributes its exponent to the residue of the logarithmic derivative.
+**Remember:** The signed order of a meromorphic function f at a is the integer m with f(z) = (z − a)ᵐu(z) for u holomorphic and nonzero at a.
 
 *Makes the theorem clean to state or prove.* MSC 30D30 (Meromorphic functions of one complex variable (general theory)), 30E20. arXiv math.CV. Level 2: later undergraduate.
 
@@ -640,7 +640,7 @@
 
 ### The limit test makes essential singularities have dense images
 
-**Remember:** Essential means neither fillable nor infinite, so no disk is missed.
+**Remember:** An essential singularity is an isolated singularity where the function neither extends holomorphically nor tends to infinity.
 
 *Rules out counterexamples.* MSC 30D30 (Meromorphic functions of one complex variable (general theory)). arXiv math.CV. Level 2: later undergraduate.
 
@@ -656,7 +656,7 @@
 
 ### The principal part classifies isolated singularities
 
-**Remember:** Count the negative powers: none, finitely many, or infinitely many.
+**Remember:** For f holomorphic on a punctured disk centered at a, its principal part at a is the sum of the negative-power terms in its Laurent series about a.
 
 *Makes the theorem clean to state or prove.* MSC 30D30 (Meromorphic functions of one complex variable (general theory)), 30B10. arXiv math.CV. Level 2: later undergraduate.
 
@@ -674,7 +674,7 @@
 
 ### Arc length bounds contour integrals
 
-**Remember:** Keep total length and discard direction to bound the integral.
+**Remember:** A piecewise smooth path γ has length equal to the integral of its speed \|γ′(t)\| across its parameter interval.
 
 *True by definition. Confidence: medium.* MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane), 30A10. arXiv math.CV. Level 2: later undergraduate.
 
@@ -690,7 +690,7 @@
 
 ### Complex contour integrals keep direction but ignore speed
 
-**Remember:** The velocity carries both the speed and the direction.
+**Remember:** For continuous f along a piecewise smooth contour γ, the contour integral of f along γ is ∫ f(γ(t))γ′(t) dt.
 
 *True by definition.* MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane). arXiv math.CV. Level 2: later undergraduate.
 
@@ -708,7 +708,7 @@
 
 ### Continuous complex derivatives let Green’s theorem prove Cauchy’s theorem
 
-**Remember:** A continuous complex derivative lets Green’s theorem apply.
+**Remember:** In Cauchy’s original definition, a function is holomorphic on an open set when its complex derivative exists everywhere there and is continuous.
 
 *True by definition.* MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane). arXiv math.CV. Level 2: later undergraduate.
 
@@ -728,7 +728,7 @@
 
 ### Defining simple connectivity by primitives gives holomorphic logarithms
 
-**Remember:** Every holomorphic function has a primitive, so f′/f has one too.
+**Remember:** A connected open set in the plane is holomorphically simply connected when every holomorphic function f on it has a holomorphic primitive F with F′ = f.
 
 *True by definition.* MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane), 30C35. arXiv math.CV. Level 2: later undergraduate.
 
@@ -746,7 +746,7 @@
 
 ### Laurent coefficients make every derivative have zero residue
 
-**Remember:** Residue is the 1/(z − a) coefficient; derivatives never produce that term.
+**Remember:** For f holomorphic on a punctured disk about a, the residue of f at a is the (z − a)⁻¹ coefficient in its Laurent series.
 
 *True by definition.* MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane), 30D30. arXiv math.CV. Level 2: later undergraduate.
 
@@ -762,7 +762,7 @@
 
 ### Local circle integrals make the residue theorem a boundary sum
 
-**Remember:** Cut out each singularity and read off its circle integral.
+**Remember:** The residue of f at an isolated singularity a is 1/(2πi) times the integral of f around any small counterclockwise circle centered at a.
 
 *True by definition.* MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane), 30D30. arXiv math.CV. Level 2: later undergraduate.
 
@@ -778,7 +778,7 @@
 
 ### Local primitives make Morera’s test a segment calculation
 
-**Remember:** Zero triangle integrals turn a long integral into a short difference.
+**Remember:** A local primitive of f near a point is a function F on a small disk about that point whose complex derivative satisfies F′ = f.
 
 *True by definition. Confidence: medium.* MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane). arXiv math.CV. Level 2: later undergraduate.
 
@@ -794,7 +794,7 @@
 
 ### Locally uniform convergence controls all complex derivatives
 
-**Remember:** Control the function on circles to control its derivatives inside.
+**Remember:** Functions fₙ on an open set U converge locally uniformly to f if the largest value of \|fₙ − f\| tends to zero on every compact subset K ⊂ U.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane). arXiv math.CV. Level 2: later undergraduate.
 
@@ -810,7 +810,7 @@
 
 ### Residues of forms make all residues on the sphere sum to zero
 
-**Remember:** Take residues of the form f(z) dz, not of f.
+**Remember:** For f holomorphic outside some disk, its residue at ∞ is the residue of f(z) dz at ∞, namely the w⁻¹ coefficient of −f(1/w)/w² in the coordinate w = 1/z.
 
 *Makes the theorem clean to state or prove.* MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane), 30F30. arXiv math.CV. Level 2: later undergraduate.
 
@@ -826,7 +826,7 @@
 
 ### Symmetric principal values give real poles half a residue
 
-**Remember:** A gap centred at a pole costs half a turn.
+**Remember:** The principal value of a real-line integral excises (a − ε, a + ε) around each real pole a, then sends ε → 0 and the outer endpoints to ±∞.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane). arXiv math.CV. Level 2: later undergraduate.
 
@@ -844,7 +844,7 @@
 
 ### Taylor coefficients evaluate residues after clearing a pole
 
-**Remember:** Multiply by (z − a)ᵐ; the residue becomes coefficient m − 1.
+**Remember:** The residue of f at a is the 1/(z − a) coefficient in its Laurent series at a, where an order-m pole starts at (z − a)⁻ᵐ and is cleared by (z − a)ᵐ.
 
 *True by definition.* MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane), 30D30. arXiv math.CV. Level 2: later undergraduate.
 
@@ -860,7 +860,7 @@
 
 ### The integral definition of winding makes products add their turns
 
-**Remember:** Logarithmic derivatives turn products of loops into sums of turns.
+**Remember:** The winding number of a piecewise smooth loop γ avoiding zero is (1/(2πi)) ∫ γ′(t)/γ(t) dt, counting signed turns about zero.
 
 *True by definition. Confidence: medium.* MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane). arXiv math.CV. Level 2: later undergraduate.
 
@@ -876,7 +876,7 @@
 
 ### The integral winding number is constant between crossings
 
-**Remember:** An integer that changes continuously cannot change at all.
+**Remember:** The winding number of a closed contour γ about a point a off γ is 1/(2πi) times the integral of 1/(z − a) along γ.
 
 *True by definition.* MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane). arXiv math.CV. Level 2: later undergraduate.
 
@@ -892,7 +892,7 @@
 
 ### The triangle test makes parameter integrals holomorphic
 
-**Remember:** Zero triangle integrals stay zero after integrating over a parameter.
+**Remember:** A continuous function on an open set is holomorphic when its integral vanishes around the boundary of every solid triangle in the set.
 
 *True by definition.* MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane). arXiv math.CV. Level 2: later undergraduate.
 
@@ -908,7 +908,7 @@
 
 ### Winding divisible by n detects a holomorphic nth root
 
-**Remember:** A root makes one turn for every n turns of f.
+**Remember:** A holomorphic nth root of f is a holomorphic g with gⁿ = f, and the winding of nonvanishing holomorphic f on a closed contour is (1/(2πi)) ∮ f′/f dz, its signed turns around zero.
 
 *Makes the theorem clean to state or prove.* MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane). arXiv math.CV. Level 2: later undergraduate.
 
@@ -924,7 +924,7 @@
 
 ### Winding number gives one Cauchy formula for all turns
 
-**Remember:** If a contour turns twice, Cauchy’s formula counts the value twice.
+**Remember:** The winding number of a closed piecewise smooth path γ about a ∉ γ is (1/(2πi)) ∫\_γ dz/(z − a), counting signed turns.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane). arXiv math.CV. Level 2: later undergraduate.
 
@@ -940,7 +940,7 @@
 
 ### Zero triangle integrals show the Gamma integral is holomorphic
 
-**Remember:** Holomorphic means zero triangle integrals, and those survive integrating in x.
+**Remember:** A continuous function on an open set is holomorphic when its integral around the boundary of every solid triangle in the set is zero.
 
 *True by definition. Confidence: medium.* MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane), 33B15. arXiv math.CV. Level 2: later undergraduate.
 
@@ -956,7 +956,7 @@
 
 ### Zero winding around holes gives Cauchy’s theorem for arbitrary contours
 
-**Remember:** Check winding around missing points, not whether the domain has holes.
+**Remember:** A closed contour in an open set U is null homologous in U when its winding number around every point outside U is zero.
 
 *Rules out counterexamples.* MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane). arXiv math.CV. Level 2: later undergraduate.
 
@@ -976,7 +976,7 @@
 
 ### Zero winding detects a holomorphic logarithm on any domain
 
-**Remember:** A logarithm exists when no loop gains a full turn.
+**Remember:** A holomorphic logarithm of a nonvanishing holomorphic f is a holomorphic L with exp(L) = f, with winding (1/(2πi)) ∮ f′/f dz around closed contours.
 
 *Makes the theorem clean to state or prove.* MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane). arXiv math.CV. Level 2: later undergraduate.
 
@@ -992,7 +992,7 @@
 
 ### Adding a point at infinity makes poles ordinary points
 
-**Remember:** Add one point at infinity, and the poles have somewhere to go.
+**Remember:** The Riemann sphere adds ∞ with coordinate 1/z near ∞, so f is holomorphic at a point sent to ∞ when 1/f is holomorphic there.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 30F10 (Compact Riemann surfaces and uniformization), 30D30. arXiv math.CV. Level 2: later undergraduate.
 
@@ -1008,7 +1008,7 @@
 
 ### The positive Jacobian test makes every Riemann surface orientable
 
-**Remember:** Multiplying by α scales areas by \|α\|², never flipping them.
+**Remember:** A smooth surface is orientable if an atlas has positive-Jacobian transitions, while a Riemann surface has holomorphic bijection transitions.
 
 *True by definition.* MSC 30F99 (Riemann surfaces). arXiv math.CV, math.GT. Level 2: later undergraduate.
 
@@ -1024,7 +1024,7 @@
 
 ### Germs as a space make monodromy follow from path lifting
 
-**Remember:** Analytic continuation is path lifting in the space of germs.
+**Remember:** A germ at z is an analytic function modulo agreement near z, and continuation along a path lifts the path into the space of germs.
 
 *True by definition. Confidence: medium.* MSC 30B40 (Analytic continuation of functions of one complex variable), 30F99. arXiv math.CV. Level 3: graduate.
 
@@ -1042,7 +1042,7 @@
 
 ### Band limits diagonalize mean squares
 
-**Remember:** A narrow spectrum cannot reach any gap between distinct frequencies.
+**Remember:** A weight w on ℝ is band-limited to T/N if w is smooth, rapidly decreasing, and its Fourier transform ŵ(ξ) vanishes for \|ξ\| ≥ T/N.
 
 *Rules out counterexamples. Confidence: medium.* MSC 30B50 (Dirichlet series, exponential series and other series in one complex variable), 42A38. arXiv math.NT, math.CA. Level 3: graduate.
 
@@ -1060,7 +1060,7 @@
 
 ### Prime phases recover time moments
 
-**Remember:** Give each prime its own random phase on the circle.
+**Remember:** A random multiplicative function gives each prime p ≤ N an independent uniform unit-circle phase U(p) and multiplies over prime factors.
 
 *Makes the theorem clean to state or prove.* MSC 30B50 (Dirichlet series, exponential series and other series in one complex variable), 11K06. arXiv math.NT, math.CA. Level 3: graduate.
 
@@ -1076,7 +1076,7 @@
 
 ### Product coefficients simplify even moments
 
-**Remember:** Raise to the kth power first, then take the mean square.
+**Remember:** For P(t) = ∑<sub>1≤n≤N</sub> a(n) exp(−it log n), the product coefficient b(m) of Pᵏ sums a(n₁)⋯a(nₖ) over ordered k-tuples in \[1, N\] with product m.
 
 *Makes the theorem clean to state or prove.* MSC 30B50 (Dirichlet series, exponential series and other series in one complex variable). arXiv math.NT. Level 3: graduate.
 
@@ -1094,7 +1094,7 @@
 
 ### Summatory weights expose mean squares
 
-**Remember:** On the log scale, partial sums transform to A(s)/s.
+**Remember:** The summatory function S(x) of a finite Dirichlet polynomial A(s) = ∑ a(n) exp(−s log n) is the sum of its coefficients a(n) over n ≤ x.
 
 *Makes the theorem clean to state or prove.* MSC 30B50 (Dirichlet series, exponential series and other series in one complex variable), 44A15. arXiv math.NT, math.CA. Level 3: graduate.
 
@@ -1106,7 +1106,7 @@
 
 **nLab:** [Mellin transform](https://ncatlab.org/nlab/show/Mellin+transform). It says: “its Mellin transform is the function given by the integral expression”
 
-**Paper or page:** [Helson's conjecture for smooth numbers](https://arxiv.org/abs/2511.03430). It says: “\\int \_0<sup>\\infty</sup> \\frac{\|\\sum <sub>1\\leqslant n \\leqslant x</sub> a<sub>n</sub>\|<sup>2}{x<sup>1</sup> + 2 \\sigma </sup>} \\,  dx \\,  = \\frac{1}{2\\pi } \\int <sub>-\\infty </sub><sup>\\infty </sup> \\biggl\| \\frac{A(\\sigma + i t)}{\\sigma + it} \\biggr\|<sup>2</sup> \\,  dt \\,  .”
+**Paper or page:** [Helson's conjecture for smooth numbers](https://arxiv.org/abs/2511.03430). It says: “\\int \_0<sup>\\infty</sup> \\frac{\|\\sum <sub>1\\leqslant n \\leqslant x</sub> a<sub>n</sub>\|<sup>2}{x</sup><sup>1 + 2 \\sigma </sup>} \\,  dx \\,  = \\frac{1}{2\\pi } \\int <sub>-\\infty </sub><sup>\\infty </sup> \\biggl\| \\frac{A(\\sigma + i t)}{\\sigma + it} \\biggr\|<sup>2</sup> \\,  dt \\,  .”
 
 **Sources:**
 
@@ -1114,7 +1114,7 @@
 
 ### Disk automorphisms preserve Blaschke degree
 
-**Remember:** Composing with a bijection keeps a map proper and keeps fiber counts.
+**Remember:** A finite Blaschke product is eⁱᶿ times finitely many disk automorphisms; proper maps give compact preimages of compact sets and degree counting preimages with multiplicity.
 
 *True by definition.* MSC 30C10 (Polynomials and rational functions of one complex variable). arXiv math.CV. Level 3: graduate.
 
@@ -1130,7 +1130,7 @@
 
 ### Blaschke sums exclude impossible zeros
 
-**Remember:** Zeros of bounded functions crowd the circle with finite total distance.
+**Remember:** A sequence (zₙ) in the unit disk satisfies the Blaschke condition when its total distance ∑(1 − \|zₙ\|) to the boundary circle is finite.
 
 *Rules out counterexamples.* MSC 30C15 (Zeros of polynomials, rational functions, and other analytic functions of one complex variable (e.g., zeros of functions with bounded Dirichlet integral)). arXiv math.CV. Level 3: graduate.
 
@@ -1146,7 +1146,7 @@
 
 ### Cross-ratio distortion gives the Schwarzian derivative its chain rule
 
-**Remember:** Cross-ratio distortions multiply under composition, so their first corrections add.
+**Remember:** The Schwarzian Sf(z) of locally injective holomorphic f is 6 lim (Rf/R − 1)/((z₁ − z₂)(z₃ − z₄)) as four points approach z, comparing image and input cross-ratios Rf and R.
 
 *True by definition. Confidence: medium.* MSC 30C45 (Special classes of univalent and multivalent functions of one complex variable (starlike, convex, bounded rotation, etc.)), 51B10. arXiv math.CV. Level 3: graduate.
 
@@ -1162,7 +1162,7 @@
 
 ### Loewner transition maps compose
 
-**Remember:** Change coordinates twice, and the middle map cancels its inverse.
+**Remember:** A Loewner chain is a family of injective holomorphic disk maps fₜ with growing images, giving transition maps φ<sub>s,t</sub> = fₜ⁻¹ ∘ fₛ.
 
 *True by definition.* MSC 30C55 (General theory of univalent and multivalent functions of one complex variable). arXiv math.CV. Level 3: graduate.
 
@@ -1178,7 +1178,7 @@
 
 ### Normalizing univalent functions makes the Bieberbach coefficient bound statable
 
-**Remember:** Fix f(0) = 0 and f′(0) = 1, then \|aₙ\| ≤ n.
+**Remember:** A schlicht function is a one-to-one holomorphic map of the unit disc with f(0) = 0 and f′(0) = 1.
 
 *Makes the theorem clean to state or prove.* MSC 30C55 (General theory of univalent and multivalent functions of one complex variable), 30C50. arXiv math.CV. Level 3: graduate.
 
@@ -1196,7 +1196,7 @@
 
 ### A Beltrami coefficient factors every planar quasiregular map into a holomorphic map after a quasiconformal one
 
-**Remember:** Straighten the ellipse field with a homeomorphism, and what is left is holomorphic.
+**Remember:** A quasiregular map is non-constant continuous with locally square-integrable weak derivatives, \|f<sub>z</sub>̄\| ≤ k\|f<sub>z</sub>\| almost everywhere for k &lt; 1, and Beltrami coefficient μ = f<sub>z</sub>̄/f<sub>z</sub>.
 
 *True by definition. Confidence: medium.* MSC 30C62 (Quasiconformal mappings in the complex plane), 30C65. arXiv math.CV. Level 3: graduate.
 
@@ -1215,7 +1215,7 @@
 
 ### Curve modulus multiplies distortion bounds
 
-**Remember:** Two distortions multiply, and reversing a map swaps the bounds.
+**Remember:** A plane homeomorphism f is K-quasiconformal for K ≥ 1 if mod Γ/K ≤ mod f(Γ) ≤ K mod Γ, where mod Γ = inf ∫ρ² dA over Borel ρ ≥ 0 giving locally rectifiable curves ρ-length ≥ 1.
 
 *True by definition.* MSC 30C62 (Quasiconformal mappings in the complex plane). arXiv math.CV. Level 3: graduate.
 
@@ -1233,7 +1233,7 @@
 
 ### Matching Beltrami coefficients cancel distortion
 
-**Remember:** Equal Beltrami coefficients mean derivatives differ by a complex scalar.
+**Remember:** A quasiconformal map is an orientation-preserving homeomorphism with locally square-integrable weak derivatives, \|f<sub>z</sub>̄\| ≤ k\|f<sub>z</sub>\| a.e. for k &lt; 1, and Beltrami coefficient μ = f<sub>z</sub>̄/f<sub>z</sub>.
 
 *True by definition. Confidence: medium.* MSC 30C62 (Quasiconformal mappings in the complex plane). arXiv math.CV. Level 3: graduate.
 
@@ -1251,7 +1251,7 @@
 
 ### Measurable Beltrami coefficients and Sobolev maps give the measurable Riemann mapping theorem
 
-**Remember:** Weak derivatives let a merely measurable μ define the equation.
+**Remember:** A quasiconformal map is an orientation-preserving homeomorphism with locally square-integrable weak derivatives solving f<sub>z</sub>̄ = μf<sub>z</sub> a.e. for measurable \|μ\| ≤ k &lt; 1.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 30C62 (Quasiconformal mappings in the complex plane). arXiv math.CV. Level 3: graduate.
 
@@ -1270,7 +1270,7 @@
 
 ### Quadrilateral moduli make boundary maps of quasiconformal maps quasisymmetric
 
-**Remember:** Three equally spaced points and ∞ mark a square, and a quasiconformal map keeps it nearly square.
+**Remember:** An increasing ℝ-homeomorphism h is quasisymmetric if 1/M ≤ (h(x+t)−h(x))/(h(x)−h(x−t)) ≤ M for all t &gt; 0, and K-quasiconformal maps keep quadrilateral modulus ratios in \[1/K, K\].
 
 *True by definition.* MSC 30C62 (Quasiconformal mappings in the complex plane), 30F60. arXiv math.CV. Level 3: graduate.
 
@@ -1289,7 +1289,7 @@
 
 ### Quasiconformal reflections extend conformal maps onto quasidiscs to the whole sphere
 
-**Remember:** Reflect in the circle, map, and reflect back in the quasicircle.
+**Remember:** A quasicircle is a quasiconformal sphere-image of S¹ bounding a quasidisc; a quasiconformal reflection is a curve-fixing, side-swapping, orientation-reversing quasiconformal involution.
 
 *True by definition.* MSC 30C62 (Quasiconformal mappings in the complex plane), 30C35. arXiv math.CV. Level 3: graduate.
 
@@ -1308,7 +1308,7 @@
 
 ### The Beltrami coefficient of a metric turns the search for isothermal coordinates into a linear equation
 
-**Remember:** Write the metric as λ\|dz + μ dz̄\|², and conformal coordinates are the solutions of w<sub>z</sub>̄ = μw<sub>z</sub>.
+**Remember:** Writing a metric as λ\|dz + μ dz̄\|² with λ &gt; 0 and \|μ\| &lt; 1 gives its Beltrami coefficient μ, while isothermal coordinates write the metric as a positive multiple of du² + dv².
 
 *True by definition.* MSC 30C62 (Quasiconformal mappings in the complex plane), 53B20. arXiv math.CV, math.DG. Level 3: graduate.
 
@@ -1327,7 +1327,7 @@
 
 ### The composition formula turns the distortion of G ∘ F⁻¹ into a hyperbolic distance between Beltrami coefficients
 
-**Remember:** Beltrami coefficients live in the hyperbolic disc, and distortion is the distance between them.
+**Remember:** Orientation-preserving diffeomorphism F has Beltrami coefficient μ<sub>F</sub> = F<sub>z</sub>̄/F<sub>z</sub> and dilatation K<sub>F</sub> = (1+\|μ<sub>F</sub>\|)/(1−\|μ<sub>F</sub>\|); on the disc, d(a,b) = log((1+r)/(1−r)) for r = \|a−b\|/\|1−āb\|.
 
 *True by definition.* MSC 30C62 (Quasiconformal mappings in the complex plane), 30F60, 30F45. arXiv math.CV. Level 3: graduate.
 
@@ -1345,7 +1345,7 @@
 
 ### The extremal length definition of distortion gives Grötzsch's rectangle bound at once
 
-**Remember:** A K-quasiconformal map changes the shape a/b of a rectangle by at most the factor K.
+**Remember:** A curve family Γ has extremal length sup L(ρ)²/A(ρ) for A(ρ) = ∫ρ² dA ∈ (0, ∞), and homeomorphism f is K-quasiconformal when every Γ has extremal length ≤ K times that of f(Γ).
 
 *True by definition.* MSC 30C62 (Quasiconformal mappings in the complex plane), 30C75. arXiv math.CV. Level 3: graduate.
 
@@ -1364,7 +1364,7 @@
 
 ### The quadrilateral definition makes limits of K-quasiconformal maps K-quasiconformal
 
-**Remember:** An inequality between moduli survives uniform limits, but derivatives do not.
+**Remember:** A quadrilateral Q is a 4-marked-point Jordan domain of conformal rectangle ratio M(Q); orientation-preserving f is K-quasiconformal if M(f(Q)) ≤ K·M(Q) for Q̅ in the domain.
 
 *True by definition. Confidence: medium.* MSC 30C62 (Quasiconformal mappings in the complex plane). arXiv math.CV. Level 3: graduate.
 
@@ -1382,7 +1382,7 @@
 
 ### The three-point condition makes bi-Lipschitz images of circles quasicircles
 
-**Remember:** A curve that never doubles back too far is a quasicircle, and no map of the plane is needed to check it.
+**Remember:** A plane Jordan curve has bounded turning, making it a quasicircle, if some C lets any z₁, z₂ be joined by a curve arc where every z₃ satisfies \|z₁ − z₃\| + \|z₃ − z₂\| ≤ C\|z₁ − z₂\|.
 
 *True by definition.* MSC 30C62 (Quasiconformal mappings in the complex plane). arXiv math.CV. Level 3: graduate.
 
@@ -1401,7 +1401,7 @@
 
 ### Curve modulus is subadditive
 
-**Remember:** The pointwise maximum of admissible densities is admissible for the union.
+**Remember:** The modulus of a curve family is inf ∫ρ² dA over admissible Borel densities ρ ≥ 0 that give every locally rectifiable curve in the family ρ-length at least one.
 
 *True by definition.* MSC 30C70 (Extremal problems for conformal and quasiconformal mappings, variational methods), 31A15. arXiv math.CV. Level 3: graduate.
 
@@ -1419,7 +1419,7 @@
 
 ### Excluding rotations makes iterates converge
 
-**Remember:** Rotations circle forever; every other self-map settles on one point.
+**Remember:** An elliptic automorphism of the disk is a holomorphic bijection with an interior fixed point, conjugate to a rotation z ↦ eⁱᶿz including the identity.
 
 *Rules out counterexamples.* MSC 30D05 (Functional equations in the complex plane, iteration and composition of analytic functions of one complex variable). arXiv math.CV, math.DS. Level 3: graduate.
 
@@ -1435,7 +1435,7 @@
 
 ### Rotations stop disk iterates converging
 
-**Remember:** An interior rotation keeps orbit points circling instead of settling.
+**Remember:** An elliptic disk automorphism is a holomorphic disk bijection with an interior fixed point, including the identity, conjugate to a rotation about zero.
 
 *Rules out counterexamples.* MSC 30D05 (Functional equations in the complex plane, iteration and composition of analytic functions of one complex variable). arXiv math.CV. Level 3: graduate.
 
@@ -1451,7 +1451,7 @@
 
 ### Exponential type turns compact Fourier support into a growth bound
 
-**Remember:** Support inside \[−A, A\] means growth like exp(A\|ζ\|).
+**Remember:** An entire function f has exponential type at most A when every ε &gt; 0 admits a constant C with \|f(ζ)\| ≤ C exp((A + ε)\|ζ\|) on ℂ.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 30D15 (Special classes of entire functions of one complex variable and growth estimates), 42A38. arXiv math.CV, math.CA. Level 3: graduate.
 
@@ -1469,7 +1469,7 @@
 
 ### The order of an entire function makes Hadamard's factorization finite
 
-**Remember:** Finite order means a polynomial exponent and one fixed elementary factor.
+**Remember:** The order of entire f is inf{c &gt; 0 : \|f(z)\| ≤ exp(\|z\|ᶜ) for large \|z\|}, and the elementary factors are E₀(z) = 1 − z and Eₚ(z) = (1 − z) exp(z + z²/2 + … + zᵖ/p).
 
 *Makes the theorem clean to state or prove.* MSC 30D15 (Special classes of entire functions of one complex variable and growth estimates), 30D20. arXiv math.CV. Level 3: graduate.
 
@@ -1485,7 +1485,7 @@
 
 ### Elementary factors give an entire function for every sequence of zeros
 
-**Remember:** Each factor plants one zero and stays near one elsewhere.
+**Remember:** Weierstrass’s elementary factors are E₀(z) = 1 − z and Eₙ(z) = (1 − z) exp(z + z²/2 + … + zⁿ/n) for n ≥ 1, each vanishing only at z = 1.
 
 *Makes the theorem clean to state or prove.* MSC 30D20 (Entire functions of one complex variable (general theory)), 30C15. arXiv math.CV. Level 3: graduate.
 
@@ -1501,7 +1501,7 @@
 
 ### Counting infinity as a value unifies Picard's theorems
 
-**Remember:** On the sphere, an essential singularity misses at most two points.
+**Remember:** A meromorphic function is a holomorphic map to the Riemann sphere using 1/f near poles, and an isolated singularity is essential when no holomorphic sphere extension exists.
 
 *Makes the theorem clean to state or prove.* MSC 30D30 (Meromorphic functions of one complex variable (general theory)), 30D35. arXiv math.CV. Level 3: graduate.
 
@@ -1517,7 +1517,7 @@
 
 ### Adding the proximity function makes Nevanlinna's characteristic independent of the value
 
-**Remember:** Count how often f hits a, plus how close it comes.
+**Remember:** Nevanlinna’s characteristic T(r,f) = N(r,∞)+m(r,∞) uses N(r,a) summing log(r/\|z\|) on f=a in 0&lt;\|z\|&lt;r and log r at 0, plus \|z\|=r mean m(r,a) of max(0,log\|f−a\|⁻¹) or max(0,log\|f\|).
 
 *Makes the theorem clean to state or prove.* MSC 30D35 (Value distribution of meromorphic functions of one complex variable, Nevanlinna theory). arXiv math.CV. Level 3: graduate.
 
@@ -1535,7 +1535,7 @@
 
 ### Normalized deficiencies sum to at most two
 
-**Remember:** A value can fall short without going completely missing.
+**Remember:** The deficiency δ(a) = 1 − limsup N(r, a)/T(r) as r → ∞ compares the weighted count N(r, a) of f = a to the characteristic T(r).
 
 *Makes the theorem clean to state or prove.* MSC 30D35 (Value distribution of meromorphic functions of one complex variable, Nevanlinna theory). arXiv math.CV. Level 3: graduate.
 
@@ -1551,7 +1551,7 @@
 
 ### Spherical area makes growth rotation invariant
 
-**Remember:** Rotating the sphere moves the image but keeps its area.
+**Remember:** The Ahlfors–Shimizu characteristic integrates A(t)/t over \[0, r\] for the normalized spherical area A(t) of \|z\| ≤ t with multiplicity.
 
 *True by definition.* MSC 30D35 (Value distribution of meromorphic functions of one complex variable, Nevanlinna theory). arXiv math.CV. Level 3: graduate.
 
@@ -1567,7 +1567,7 @@
 
 ### Non-tangential approach gives boundary limits of bounded holomorphic functions
 
-**Remember:** Approach the boundary inside a wedge, and the limit exists almost everywhere.
+**Remember:** A path z(t) in the unit disk approaches ζ non-tangentially when z(t) → ζ with \|z(t) − ζ\|/(1 − \|z(t)\|) bounded.
 
 *Rules out counterexamples. Confidence: medium.* MSC 30D40 (Cluster sets, prime ends, boundary behavior), 30H10. arXiv math.CV, math.CA. Level 3: graduate.
 
@@ -1585,7 +1585,7 @@
 
 ### Prime ends give every conformal map of the disc a boundary correspondence
 
-**Remember:** Boundary points may fail, but prime ends always match the circle.
+**Remember:** A prime end is a class of disjoint-closure separating crosscut chains of spherical diameter → 0, each eventually past every crosscut of the other.
 
 *Makes the theorem clean to state or prove.* MSC 30D40 (Cluster sets, prime ends, boundary behavior), 30C35. arXiv math.CV. Level 3: graduate.
 
@@ -1603,7 +1603,7 @@
 
 ### Separate accesses distinguish slit sides
 
-**Remember:** One slit point can have two different ways in.
+**Remember:** An access to a boundary point p is a homotopy class of domain-interior curves from a fixed interior point to p with fixed endpoints.
 
 *Makes the theorem clean to state or prove.* MSC 30D40 (Cluster sets, prime ends, boundary behavior). arXiv math.CV. Level 3: graduate.
 
@@ -1619,7 +1619,7 @@
 
 ### Allowing the limit infinity makes Montel's two-omitted-values theorem true
 
-**Remember:** Normal families may run off to infinity, and that counts as converging.
+**Remember:** A meromorphic family is normal when every sequence has a subsequence converging uniformly on compact sets in the spherical distance.
 
 *Rules out counterexamples.* MSC 30D45 (Normal functions of one complex variable, normal families), 30D35. arXiv math.CV. Level 3: graduate.
 
@@ -1637,7 +1637,7 @@
 
 ### Spherical derivatives test normality
 
-**Remember:** Bounded spherical stretching makes the maps equicontinuous into the compact sphere.
+**Remember:** The spherical derivative 2\|f′\|/(1 + \|f\|²) of a meromorphic f, applied to 1/f at poles, measures length stretching into the unit sphere.
 
 *Makes the theorem clean to state or prove.* MSC 30D45 (Normal functions of one complex variable, normal families). arXiv math.CV. Level 3: graduate.
 
@@ -1653,7 +1653,7 @@
 
 ### No holes allow polynomial approximation
 
-**Remember:** One complementary component means one allowed pole, at infinity.
+**Remember:** A compact plane set is full, or has no holes, when its complement is connected.
 
 *Rules out counterexamples.* MSC 30E10 (Approximation in the complex plane). arXiv math.CV. Level 3: graduate.
 
@@ -1669,7 +1669,7 @@
 
 ### The Cauchy principal value makes the boundary jump formula statable
 
-**Remember:** Boundary value equals principal value plus or minus half the density.
+**Remember:** The Cauchy principal value of ∫<sub>C</sub> φ(ζ)/(ζ − z) dζ at z ∈ C deletes the arc \|ζ − z\| &lt; ε and lets ε decrease to 0.
 
 *Makes the theorem clean to state or prove.* MSC 30E20 (Integration, integrals of Cauchy type, integral representations of analytic functions in the complex plane), 46F20, 26A42. arXiv math.CV, math.CA. Level 3: graduate.
 
@@ -1687,7 +1687,7 @@
 
 ### Logarithms split scalar jumps
 
-**Remember:** Take a logarithm before splitting the jump, then exponentiate.
+**Remember:** The Cauchy transform of smooth ℓ on the counterclockwise unit circle is C(z) = (1/(2πi)) ∮ ℓ(ζ)/(ζ − z) dζ off the circle.
 
 *True by definition. Confidence: medium.* MSC 30E25 (Boundary value problems in the complex plane), 45E05. arXiv math.CV, math.CA. Level 3: graduate.
 
@@ -1703,7 +1703,7 @@
 
 ### Compact meromorphic maps fill the sphere
 
-**Remember:** Poles are just points sent to ∞ on the sphere.
+**Remember:** A meromorphic function on a Riemann surface is a holomorphic map to the Riemann sphere, not identically ∞, sending poles to ∞.
 
 *True by definition.* MSC 30F10 (Compact Riemann surfaces and uniformization). arXiv math.CV. Level 3: graduate.
 
@@ -1719,7 +1719,7 @@
 
 ### Hyperbolic area turns Hurwitz's bound 84(g − 1) into a division of two areas
 
-**Remember:** The order of the group is the area of the surface divided by the area of the quotient.
+**Remember:** A compact genus g ≥ 2 Riemann surface X has a unique curvature −1 metric, giving any finite automorphism quotient orbifold X/G area Area(X)/\|G\|.
 
 *True by definition.* MSC 30F10 (Compact Riemann surfaces and uniformization), 14H37. arXiv math.CV, math.GT. Level 3: graduate.
 
@@ -1737,7 +1737,7 @@
 
 ### Ramification indices make the Riemann–Hurwitz formula an exact count
 
-**Remember:** Each ramification point costs e − 1 from the Euler characteristic.
+**Remember:** For a nonconstant holomorphic map between compact Riemann surfaces, the ramification index e at P′ is the exponent in local coordinates z ↦ z<sup>e</sup>.
 
 *Makes the theorem clean to state or prove.* MSC 30F10 (Compact Riemann surfaces and uniformization), 14H30. arXiv math.CV, math.AG. Level 3: graduate.
 
@@ -1755,7 +1755,7 @@
 
 ### Weierstrass non-gaps add
 
-**Remember:** Multiply two functions to add their sole pole orders.
+**Remember:** A non-gap at p on a compact Riemann surface is 0 or an integer n ≥ 1 realized as the exact order of a meromorphic function's sole pole at p.
 
 *Makes the theorem clean to state or prove.* MSC 30F10 (Compact Riemann surfaces and uniformization), 14H55. arXiv math.CV. Level 3: graduate.
 
@@ -1771,7 +1771,7 @@
 
 ### Disk covers force entire maps constant
 
-**Remember:** Hyperbolic means the disk covers it, and bounded entire maps are constant.
+**Remember:** A Riemann surface is hyperbolic when its simply connected universal covering surface is the unit disk.
 
 *True by definition.* MSC 30F20 (Classification theory of Riemann surfaces). arXiv math.CV. Level 3: graduate.
 
@@ -1787,7 +1787,7 @@
 
 ### A holomorphic 1-form turns the cone angles of a translation surface into a count of zeros
 
-**Remember:** Zeros of the form are the extra turns at the cone points.
+**Remember:** A translation surface is a compact Riemann surface with a nonzero holomorphic 1-form ω, whose zeros match the &gt; 2π cone points of translation-glued polygons.
 
 *True by definition.* MSC 30F30 (Differentials on Riemann surfaces), 32G15. arXiv math.CV, math.GT. Level 3: graduate.
 
@@ -1803,7 +1803,7 @@
 
 ### Periods cancel Abel–Jacobi path choices
 
-**Remember:** Two paths differ by a period, which the Jacobian removes.
+**Remember:** For a compact Riemann surface, the Jacobian quotients dual holomorphic differentials by closed-path periods, where base-point path integrals give the Abel–Jacobi map.
 
 *True by definition.* MSC 30F30 (Differentials on Riemann surfaces). arXiv math.CV. Level 3: graduate.
 
@@ -1819,7 +1819,7 @@
 
 ### The Schwarzian derivative makes projective structures an affine space over quadratic differentials
 
-**Remember:** Two projective atlases differ by a Schwarzian, and a Schwarzian is a quadratic differential.
+**Remember:** A projective structure is a holomorphic atlas with Möbius transitions, and two structures differ by S(w∘z<sup>−1</sup>) dz<sup>2</sup> using S(f) = (f″/f′)′ − ½(f″/f′)<sup>2</sup>.
 
 *True by definition.* MSC 30F30 (Differentials on Riemann surfaces), 57M50, 30F10. arXiv math.CV, math.GT. Level 3: graduate.
 
@@ -1837,7 +1837,7 @@
 
 ### Defining the Dirichlet polygon by distances to an orbit makes it a convex fundamental domain
 
-**Remember:** Keep the points nearer to the centre than to any of its copies.
+**Remember:** For a Fuchsian group Γ on the hyperbolic plane H and z<sub>0</sub> fixed only by 1, the Dirichlet polygon is {z ∈ H : d(z, z<sub>0</sub>) &lt; d(z, g z<sub>0</sub>) for all g ≠ 1}.
 
 *True by definition.* MSC 30F35 (Fuchsian groups and automorphic functions (aspects of compact Riemann surfaces and uniformization)), 20H10, 51M10. arXiv math.GT, math.CV. Level 3: graduate.
 
@@ -1856,7 +1856,7 @@
 
 ### Defining quasi-Fuchsian groups as quasiconformal deformations makes their limit sets quasicircles
 
-**Remember:** Deform the group by a map of the sphere, and the limit circle goes along.
+**Remember:** A quasi-Fuchsian group is a Möbius group f∘Γ∘f<sup>−1</sup>, with f quasiconformal on the sphere and Γ a discrete disk Möbius group whose limit set is the unit circle.
 
 *True by definition. Confidence: medium.* MSC 30F40 (Kleinian groups (aspects of compact Riemann surfaces and uniformization)), 30C62. arXiv math.CV, math.GT. Level 3: graduate.
 
@@ -1875,7 +1875,7 @@
 
 ### Group-invariant Beltrami coefficients make simultaneous uniformization a single conjugation
 
-**Remember:** Put one surface's distortion above the real line and the other's below, then solve once.
+**Remember:** A Beltrami coefficient for Fuchsian Γ is measurable μ with sup\|μ\| &lt; 1 and μ(γ(z))·conj(γ′(z))/γ′(z) = μ(z), giving quasi-Fuchsian w∘Γ∘w<sup>−1</sup> via w<sub>z</sub>̄ = μ w<sub>z</sub>.
 
 *True by definition.* MSC 30F40 (Kleinian groups (aspects of compact Riemann surfaces and uniformization)), 30F60, 30C62. arXiv math.CV, math.GT. Level 3: graduate.
 
@@ -1894,7 +1894,7 @@
 
 ### Schottky quotients omit fixed points
 
-**Remember:** Remove the limit set before identifying points by the group action.
+**Remember:** A rank-g Schottky group pairs 2g disjoint-closure Jordan disks exterior-to-interior by g Möbius maps, discontinuous on the largest open set where compact K meets finitely many γK.
 
 *Rules out counterexamples.* MSC 30F40 (Kleinian groups (aspects of compact Riemann surfaces and uniformization)). arXiv math.CV. Level 3: graduate.
 
@@ -1910,7 +1910,7 @@
 
 ### Schottky's disk-pairing definition sets up ping-pong, so Schottky groups are free with an explicit fundamental domain
 
-**Remember:** Each letter throws the common outside into its own disk, so no reduced word comes back home.
+**Remember:** A genus-g Schottky group's Möbius maps T<sub>i</sub> send outsides of A<sub>i</sub> to insides of B<sub>i</sub> for 2g disjoint-disk Jordan curves, acting properly on its largest open discontinuity domain.
 
 *True by definition.* MSC 30F40 (Kleinian groups (aspects of compact Riemann surfaces and uniformization)), 20H10, 20E05. arXiv math.GT, math.CV. Level 3: graduate.
 
@@ -1929,7 +1929,7 @@
 
 ### Cross-ratio distance makes real Möbius maps hyperbolic isometries
 
-**Remember:** Distance is a log cross-ratio, and Möbius maps keep cross-ratios.
+**Remember:** Hyperbolic distance between p and q in the upper half-plane is log\|(q−a)(p−b)/((p−a)(q−b))\| along their orthogonal semicircle or vertical line with endpoints a, p, q, b.
 
 *True by definition. Confidence: medium.* MSC 30F45 (Conformal metrics (hyperbolic, Poincaré, distance functions)), 51M10. arXiv math.CV, math.MG. Level 3: graduate.
 
@@ -1945,7 +1945,7 @@
 
 ### The thin part of a hyperbolic surface keeps short closed geodesics apart
 
-**Remember:** Where the surface is thin, it is a tube or a cusp.
+**Remember:** The ε-thin part of a hyperbolic surface is where injectivity radius, half the shortest noncontractible geodesic loop length, is under ε, with complement the thick part.
 
 *True by definition.* MSC 30F45 (Conformal metrics (hyperbolic, Poincaré, distance functions)), 30F35, 53C22. arXiv math.DG, math.GT. Level 3: graduate.
 
@@ -1964,7 +1964,7 @@
 
 ### Holonomy matrices turn the length of a closed geodesic into a trace
 
-**Remember:** Half the trace is the hyperbolic cosine of half the length.
+**Remember:** Teichmüller space of closed genus g ≥ 2 surface S consists of conjugacy classes of injective discrete holonomy maps ρ: π<sub>1</sub>(S) → PSL<sub>2</sub>(ℝ) giving S as ℍ/im(ρ).
 
 *True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 30F35, 20H10. arXiv math.GT, math.CV. Level 3: graduate.
 
@@ -1983,7 +1983,7 @@
 
 ### Lengths and twists on a pants decomposition make Teichmüller space a cell of dimension 6g − 6
 
-**Remember:** Three lengths fix each pair of pants, one twist fixes each gluing.
+**Remember:** For closed genus g ≥ 2 surface S, Teichmüller space of curvature −1 metrics modulo identity-isotopic maps uses Fenchel–Nielsen geodesic lengths and twists on 3g − 3 pants curves.
 
 *True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 57K20, 32G15. arXiv math.GT, math.CV. Level 3: graduate.
 
@@ -2002,7 +2002,7 @@
 
 ### Logarithms give the Teichmüller triangle inequality
 
-**Remember:** Distance is half the log of the least stretching.
+**Remember:** Teichmüller distance between surfaces marked by m, n is ½ log inf K(f) over quasiconformal f with f∘m isotopic to n, where K(f) is maximal ellipse-axis stretching.
 
 *True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces). arXiv math.CV. Level 3: graduate.
 
@@ -2018,7 +2018,7 @@
 
 ### Marking a lattice by a basis makes the Teichmüller space of the torus the upper half-plane
 
-**Remember:** Scale the first basis vector to 1, and the second is the coordinate τ.
+**Remember:** A marked complex torus is ℂ/Λ with an oriented lattice basis (ω<sub>1</sub>, ω<sub>2</sub>), and torus Teichmüller space classifies these up to basis-preserving holomorphic isomorphisms.
 
 *True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 14H52, 32G15. arXiv math.CV, math.AG. Level 3: graduate.
 
@@ -2036,7 +2036,7 @@
 
 ### Markings give moduli by quotient
 
-**Remember:** Forget the marking, and only the Riemann surface remains.
+**Remember:** Teichmüller space classifies Riemann surfaces marked from closed Σ up to marking-isotopic holomorphic maps, acted on by the mapping class group of Σ up to isotopy.
 
 *True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces). arXiv math.CV. Level 3: graduate.
 
@@ -2052,7 +2052,7 @@
 
 ### Naming marked surfaces by quadratic differentials makes Teichmüller space a ball
 
-**Remember:** Each quadratic differential of norm below 1 says in which direction and how far to stretch.
+**Remember:** For holomorphic quadratic differential q on genus g ≥ 2 surface X with 0 &lt; ∫<sub>X</sub> \|q\| = ‖q‖ &lt; 1, Teichmüller deformation X<sub>q</sub> solves ∂w/∂z̄ = (‖q‖·conj(q)/\|q\|) ∂w/∂z.
 
 *True by definition. Confidence: medium.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 30C75, 30F30. arXiv math.CV, math.GT. Level 3: graduate.
 
@@ -2070,7 +2070,7 @@
 
 ### Real-valued twists make a Dehn twist a translation of Teichmüller space
 
-**Remember:** One full turn adds one cuff length to the twist.
+**Remember:** Fenchel–Nielsen coordinates on marked hyperbolic surfaces assign a length ℓ<sub>i</sub> and twist τ<sub>i</sub> to each pants-cutting curve γ<sub>i</sub>, where the marking lifts τ<sub>i</sub> from mod ℓ<sub>i</sub> to ℝ.
 
 *True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 57K20. arXiv math.GT. Level 3: graduate.
 
@@ -2089,7 +2089,7 @@
 
 ### Right-angled hexagons make three cuff lengths determine a hyperbolic pair of pants
 
-**Remember:** Cut along the seams: the pants are two copies of one hexagon.
+**Remember:** A hyperbolic pair of pants is a curvature −1 three-holed sphere with closed geodesic cuffs, whose three shortest cuff-to-cuff seams cut it into two right-angled hyperbolic hexagons.
 
 *True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 51M10, 57K20. arXiv math.GT, math.DG. Level 3: graduate.
 
@@ -2108,7 +2108,7 @@
 
 ### Schwarzian derivatives make Teichmüller space an open set of quadratic differentials
 
-**Remember:** Record a deformed surface by the Schwarzian derivative of its uniformizing map.
+**Remember:** The Bers embedding coordinates deformed genus g ≥ 2 surface ℍ/Γ by S(f) = (f″/f′)′ − ½(f″/f′)<sup>2</sup> on the lower half-plane, where sphere map f solves f<sub>z</sub>̄ = μ f<sub>z</sub> with μ = 0 there.
 
 *True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 32G15. arXiv math.CV, math.GT. Level 3: graduate.
 
@@ -2128,7 +2128,7 @@
 
 ### The Kraus–Nehari bound on Schwarzian derivatives makes Teichmüller space a bounded domain
 
-**Remember:** An injective holomorphic map has Schwarzian norm at most 6, so the Bers image fits in a ball.
+**Remember:** For genus g ≥ 2, the Bers embedding sends Teichmüller space to Schwarzians S(f) of half-plane univalent f, measured on the disk by ‖φ‖ = sup (1 − \|z\|<sup>2</sup>)<sup>2</sup> \|φ(z)\|.
 
 *True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 30C55, 32G15. arXiv math.CV. Level 3: graduate.
 
@@ -2147,7 +2147,7 @@
 
 ### A countable base makes Riemann surfaces metrizable
 
-**Remember:** Local discs plus a countable base let Urysohn supply the distance.
+**Remember:** A Riemann surface is a connected Hausdorff space with complex charts, holomorphic overlaps, and a countable open base.
 
 *True by definition.* MSC 30F99 (Riemann surfaces), 54E35. arXiv math.CV, math.GN. Level 3: graduate.
 
@@ -2165,7 +2165,7 @@
 
 ### Uniform separation prevents incompatible interpolation
 
-**Remember:** Each point keeps the product of its distances above δ.
+**Remember:** A sequence in the unit disk is uniformly separated when each point's product of pseudohyperbolic distances to the rest stays ≥ δ &gt; 0.
 
 *Makes the theorem clean to state or prove.* MSC 30H05 (Spaces of bounded analytic functions of one complex variable). arXiv math.CV. Level 3: graduate.
 
@@ -2183,7 +2183,7 @@
 
 ### Boundary modulus determines outer functions
 
-**Remember:** Outer: exponentiate the harmonic extension of the log modulus.
+**Remember:** An outer function is exp(H) where H is holomorphic on the disk and Re H is the Poisson integral of log φ for circle φ &gt; 0 a.e. with log φ integrable.
 
 *Rules out counterexamples.* MSC 30H10 (Hardy spaces). arXiv math.CV. Level 3: graduate.
 
@@ -2199,7 +2199,7 @@
 
 ### Disk covers test Hardy membership
 
-**Remember:** Hardy means \|f\|ᵖ lies below some harmonic function.
+**Remember:** A holomorphic disk function belongs to the Hardy space for p &gt; 0 when \|f\|ᵖ is bounded above by a harmonic function.
 
 *True by definition. Confidence: medium.* MSC 30H10 (Hardy spaces). arXiv math.CV. Level 3: graduate.
 
@@ -2217,7 +2217,7 @@
 
 ### Inner factors preserve Hardy norms
 
-**Remember:** An inner factor changes boundary phase but not boundary size.
+**Remember:** An inner function is bounded and holomorphic on the disk with radial modulus 1 a.e., and for 1 ≤ p &lt; ∞ the Hᵖ norm is the pth root of sup circular \|f\|ᵖ means.
 
 *True by definition.* MSC 30H10 (Hardy spaces). arXiv math.CV. Level 3: graduate.
 
@@ -2233,7 +2233,7 @@
 
 ### Modulus fixes normalized outer functions
 
-**Remember:** Exponentiate the harmonic extension of the log modulus, then fix the phase.
+**Remember:** An outer function is c·exp(H) with \|c\| = 1, H holomorphic on the disk, Im H(0) = 0, and Re H the Poisson integral of log φ for positive φ with log φ integrable.
 
 *Rules out counterexamples.* MSC 30H10 (Hardy spaces), 30J05. arXiv math.CV. Level 3: graduate.
 
@@ -2249,7 +2249,7 @@
 
 ### Nonnegative modes bound Hardy evaluation
 
-**Remember:** H² functions are power series with square-summable coefficients.
+**Remember:** H² consists of analytic functions ∑ₙ≥₀ aₙzⁿ on the unit disk with square-summable coefficients and norm √(∑ₙ≥₀ \|aₙ\|²).
 
 *True by definition.* MSC 30H10 (Hardy spaces), 42A16. arXiv math.CV, math.CA. Level 3: graduate.
 
@@ -2265,7 +2265,7 @@
 
 ### Inner multipliers preserve Hardy norms
 
-**Remember:** Unit boundary modulus leaves the Hardy norm alone.
+**Remember:** An inner function is bounded and holomorphic on the disk with radial modulus 1 a.e., and the H² norm is √(sup of circular \|f\|² means).
 
 *Rules out counterexamples.* MSC 30J05 (Inner functions of one complex variable), 30H10. arXiv math.CV. Level 3: graduate.
 
@@ -2281,7 +2281,7 @@
 
 ### Disk quotients lower Blaschke degree
 
-**Remember:** Send both base points to zero, then divide.
+**Remember:** The hyperbolic difference quotient of holomorphic f at w is M(f(w), f(z))/M(w, z), where M(a, z) = (z−a)/(1−āz) sends a to 0 and d factors times \|c\|=1 form a Blaschke product.
 
 *True by definition.* MSC 30J10 (Blaschke products), 30C80. arXiv math.CV. Level 3: graduate.
 
@@ -2297,7 +2297,7 @@
 
 ### Normalized Blaschke products converge
 
-**Remember:** Fix the phase at zero before multiplying infinitely many factors.
+**Remember:** For a ≠ 0 in the unit disk, the normalized Blaschke factor bₐ(z) = (\|a\|/a)(a − z)/(1 − āz) vanishes only at a and satisfies bₐ(0) = \|a\| &gt; 0.
 
 *Rules out counterexamples.* MSC 30J10 (Blaschke products). arXiv math.CV. Level 3: graduate.
 
@@ -2313,7 +2313,7 @@
 
 ### The three-point definition makes inverses of quasisymmetric maps quasisymmetric
 
-**Remember:** A bound on ratios of distances for all triples can be read backwards.
+**Remember:** A homeomorphism f is η-quasisymmetric for an increasing homeomorphism η on \[0, ∞) when d(f(x), f(y))/d(f(x), f(z)) ≤ η(d(x, y)/d(x, z)) for all distinct x, y, z.
 
 *True by definition.* MSC 30L10 (Quasiconformal mappings in metric spaces), 30C65. arXiv math.MG, math.CV. Level 3: graduate.
 
@@ -2331,7 +2331,7 @@
 
 ### Disjoint prime blocks factor moments
 
-**Remember:** Disjoint primes make every product index split in one way.
+**Remember:** A Dirichlet polynomial is a finite sum A(s) = ∑ a(n) n⁻ˢ, supported on primes P when n's prime factors stay in P, with mean square averaging \|A(½+it)\|² on \[T, 2T\].
 
 *Rules out counterexamples.* MSC 30B50 (Dirichlet series, exponential series and other series in one complex variable). arXiv math.NT. Level 4: research.
 
@@ -2349,7 +2349,7 @@
 
 ### Hardy spaces of Dirichlet series do not depend on the chosen group
 
-**Remember:** The real line winds densely through G, and characters read off frequencies.
+**Remember:** A λ-Dirichlet group maps ℝ densely via continuous β into compact abelian G with χₙ(β(t)) = exp(−iλₙt), and ℋₚ(λ) takes Lᵖ(G) functions Fourier-supported on (χₙ) with norm ‖f‖ₚ.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 30B50 (Dirichlet series, exponential series and other series in one complex variable), 42B30, 43A25. arXiv math.FA, math.CV. Level 4: research.
 
@@ -2367,7 +2367,7 @@
 
 ### A cross-ratio form of quasisymmetry reduces quasiconformality of the Douady–Earle extension to one point
 
-**Remember:** Möbius maps keep cross-ratios, so one estimate at the origin serves every point.
+**Remember:** A circle homeomorphism is quasi-Möbius if image cross-ratios have modulus at most c\|cross-ratio\|<sup>d</sup>, and its Douady–Earle extension is a Möbius-equivariant disc diffeomorphism.
 
 *True by definition. Confidence: medium.* MSC 30C62 (Quasiconformal mappings in the complex plane), 30F60. arXiv math.CV. Level 4: research.
 
@@ -2386,7 +2386,7 @@
 
 ### Beltrami disks interpolate quasiconformal maps
 
-**Remember:** Maps are coded by coefficients below one, and coefficients move linearly.
+**Remember:** A normalized quasiconformal sphere homeomorphism fixes 0, 1, ∞ with f<sub>z</sub>̄ = μf<sub>z</sub> and ess sup \|μ\| &lt; 1, while a holomorphic motion varies injections f\_λ holomorphically in λ from f₀ = id.
 
 *Makes the theorem clean to state or prove.* MSC 30C62 (Quasiconformal mappings in the complex plane). arXiv math.CV. Level 4: research.
 
@@ -2404,7 +2404,7 @@
 
 ### Extending a Beltrami coefficient by zero welds two discs along a quasisymmetric map
 
-**Remember:** Solve one Beltrami equation whose coefficient is switched off outside the disc.
+**Remember:** A Beltrami solution is a plane homeomorphism solving f<sub>z</sub>̄ = μf<sub>z</sub> with sup \|μ\| &lt; 1; a conformal welding writes φ = f<sub>1</sub>⁻¹ ∘ f<sub>2</sub> via conformal maps to the two sides of a Jordan curve.
 
 *True by definition.* MSC 30C62 (Quasiconformal mappings in the complex plane), 30F60. arXiv math.CV. Level 4: research.
 
@@ -2423,7 +2423,7 @@
 
 ### Infima preserve Harnack bounds
 
-**Remember:** A common Harnack bound survives taking the infimum.
+**Remember:** An inf-harmonic function is the infimum of a nonempty positive harmonic family; a holomorphic motion moves points holomorphically and injectively in disk parameter λ from id.
 
 *Makes the theorem clean to state or prove.* MSC 30C62 (Quasiconformal mappings in the complex plane). arXiv math.CV. Level 4: research.
 
@@ -2441,7 +2441,7 @@
 
 ### Solving the Beltrami equation by a power series in μ makes the solution holomorphic in μ
 
-**Remember:** The solution is a power series in the coefficient, and power series are holomorphic.
+**Remember:** With Beurling transform T(f<sub>z</sub>̄) = f<sub>z</sub> and Cauchy transform C convolving with 1/(πz), compactly supported sup \|μ\| &lt; 1 yields Beltrami solution f(z) = z + C(μ + μTμ + μTμTμ + ⋯).
 
 *True by definition. Confidence: medium.* MSC 30C62 (Quasiconformal mappings in the complex plane), 30F60, 42B20. arXiv math.CV, math.AP. Level 4: research.
 
@@ -2460,7 +2460,7 @@
 
 ### Disk differences let Schwarz–Pick iterate
 
-**Remember:** Move both base points to zero before taking the quotient.
+**Remember:** The hyperbolic difference quotient of disk map f at v is M(f(v), f(z))/M(v, z) extended by its limit at v, where M(a, z) = (z − a)/(1 − āz) sends a to 0.
 
 *True by definition.* MSC 30C80 (Maximum principle, Schwarz's lemma, Lindelöf principle, analogues and generalizations; subordination). arXiv math.CV. Level 4: research.
 
@@ -2478,7 +2478,7 @@
 
 ### Analytic capacity zero means removable for bounded holomorphic functions
 
-**Remember:** Maximize the first coefficient at infinity among bounded normalized functions.
+**Remember:** For compact K, analytic capacity γ(K) is sup \|lim zf(z)\| as z → ∞ over holomorphic \|f\| ≤ 1 off K with f(∞) = 0; K is removable if bounded holomorphic maps on Ω ∖ K extend to Ω.
 
 *True by definition.* MSC 30C85 (Capacity and harmonic measure in the complex plane), 30H05. arXiv math.CV. Level 4: research.
 
@@ -2497,7 +2497,7 @@
 
 ### Translation coordinates make centralizers commutative
 
-**Remember:** The Koenigs coordinate turns φ into adding one.
+**Remember:** A Koenigs coordinate is an injective holomorphic disk map h satisfying h(φ(z)) = h(z) + 1 for a disk injection φ with no interior fixed point, and φ's centralizer commutes with it.
 
 *Makes the theorem clean to state or prove.* MSC 30D05 (Functional equations in the complex plane, iteration and composition of analytic functions of one complex variable), 37F50. arXiv math.CV, math.DS. Level 4: research.
 
@@ -2515,7 +2515,7 @@
 
 ### Invariant Beltrami coefficients make quasiconformal conjugates of Fuchsian groups Möbius
 
-**Remember:** If the group does not change the equation, it can change a solution only by a Möbius map.
+**Remember:** For a Fuchsian group Γ of discrete Möbius maps on D, a Γ-invariant Beltrami coefficient μ on D has sup \|μ\| &lt; 1 and μ(g(z))·ḡ′(z)/g′(z) = μ(z) for every g ∈ Γ.
 
 *True by definition.* MSC 30F40 (Kleinian groups (aspects of compact Riemann surfaces and uniformization)), 30F60, 30C62. arXiv math.CV, math.GT. Level 4: research.
 
@@ -2534,7 +2534,7 @@
 
 ### Quasiconformal deformations turn the Ahlfors finiteness theorem into a parameter count
 
-**Remember:** N generators allow 3N parameters, so the surface at infinity cannot have infinitely many moduli.
+**Remember:** A quasiconformal deformation of Kleinian group Γ, a discrete sphere Möbius group, conjugates Γ by quasiconformal φ whose Beltrami coefficient μ pulls back to itself under Γ.
 
 *True by definition. Confidence: medium.* MSC 30F40 (Kleinian groups (aspects of compact Riemann surfaces and uniformization)), 30F60, 30C62. arXiv math.CV, math.GT. Level 4: research.
 
@@ -2554,7 +2554,7 @@
 
 ### The Bers slice is a bounded domain, so degenerate Kleinian groups exist on its boundary
 
-**Remember:** Hold one side fixed, push the other side to the edge of a bounded domain, and see what is left.
+**Remember:** The Bers slice of compact genus g ≥ 2 surface X holds quasi-Fuchsian groups with Jordan limit set giving mirror X and Y, embedded via Schwarzians in quadratic differentials on X.
 
 *True by definition. Confidence: medium.* MSC 30F40 (Kleinian groups (aspects of compact Riemann surfaces and uniformization)), 30F60, 32G15. arXiv math.GT, math.CV. Level 4: research.
 
@@ -2572,7 +2572,7 @@
 
 ### Defining Teichmüller spaces by boundary maps puts every one inside the universal Teichmüller space
 
-**Remember:** Keep only the boundary maps that respect the group, and the subspace is the Teichmüller space of that group.
+**Remember:** Universal Teichmüller space T(1) holds ℝ-boundary maps of quasiconformal H-maps fixing 0, 1, ∞, and T(G) keeps those w whose conjugates w ∘ g ∘ w⁻¹ remain Möbius for g ∈ G.
 
 *True by definition. Confidence: medium.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 32G15, 30F35. arXiv math.CV, math.GT. Level 4: research.
 
@@ -2591,7 +2591,7 @@
 
 ### Defining the Douady–Earle extension by conformal barycentres makes it commute with Möbius maps
 
-**Remember:** A Möbius-invariant recipe gives a Möbius-equivariant extension.
+**Remember:** The Douady–Earle extension E(f)(z) is the conformal barycentre w of the f-pushforward ν of harmonic measure from z, solving ∫ (ζ − w)/(1 − w̄ζ) dν(ζ) = 0.
 
 *True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 30C62. arXiv math.CV, math.GT. Level 4: research.
 
@@ -2609,7 +2609,7 @@
 
 ### Earthquakes along measured laminations join any two hyperbolic structures
 
-**Remember:** Finitely many fault lines are too few, and laminations are exactly enough.
+**Remember:** A measured lamination is a closed union of disjoint simple geodesics with a cross-measure; a left earthquake limits cuts along finitely many geodesics slid left and reglued.
 
 *Makes the theorem clean to state or prove.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 57K20, 51M10. arXiv math.GT. Level 4: research.
 
@@ -2627,7 +2627,7 @@
 
 ### Half-translation coordinates make Teichmüller maps affine stretches, so stretching traces a geodesic
 
-**Remember:** In the coordinates of a quadratic differential, the best map is a stretch, and stretches compose by adding exponents.
+**Remember:** A half-translation structure glues polygons by z ↦ ±z + c; a Teichmüller map stretches (e<sup>t</sup> x, e<sup>−t</sup> y), and Teichmüller distance is ½ log of the least homotopic dilatation.
 
 *True by definition. Confidence: medium.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 30F30, 32G15. arXiv math.GT, math.CV. Level 4: research.
 
@@ -2645,7 +2645,7 @@
 
 ### Ideal triangles have no shape parameters, so shears alone are coordinates on Teichmüller space
 
-**Remember:** All the pieces are the same triangle; only the gluings vary.
+**Remember:** An ideal triangle has its three hyperbolic vertices at infinity, and the shear on an ideal-triangulation edge is the signed distance its two adjacent triangles slide along it.
 
 *True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 57K20, 51M10. arXiv math.GT. Level 4: research.
 
@@ -2663,7 +2663,7 @@
 
 ### Lipschitz constants give Thurston's asymmetric distance its triangle inequality and its positivity
 
-**Remember:** Stretch factors multiply, so their logarithms add.
+**Remember:** Thurston's asymmetric distance L(x, y) between hyperbolic metrics on S is the log infimum of Lipschitz constants over homeomorphisms from (S, x) to (S, y) isotopic to the identity.
 
 *True by definition. Confidence: medium.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 57K20, 53C23. arXiv math.GT, math.MG. Level 4: research.
 
@@ -2681,7 +2681,7 @@
 
 ### Recording only curve lengths lets the mapping class group act on Thurston's compactification
 
-**Remember:** The set of curves has no base point, so the boundary has none either.
+**Remember:** The Thurston compactification of T(S) is the closure of hyperbolic metrics sent, up to scale, to the shortest lengths across isotopy classes of simple closed curves on S.
 
 *True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 57K20. arXiv math.GT. Level 4: research.
 
@@ -2700,7 +2700,7 @@
 
 ### Trace coordinates turn the once-punctured torus into the Markov surface x<sup>2</sup> + y<sup>2</sup> + z<sup>2</sup> = xyz
 
-**Remember:** A cusp means commutator trace −2, and that is Markov's equation.
+**Remember:** For a finite-area hyperbolic once-punctured torus, generators a, b give matrices A, B ∈ SL<sub>2</sub>(ℝ) with tr(ABA⁻¹B⁻¹) = −2 and trace coordinates x = tr A &gt; 0, y = tr B &gt; 0, z = tr AB.
 
 *True by definition.* MSC 30F60 (Teichmüller theory for Riemann surfaces), 20H10, 11J06. arXiv math.GT, math.NT. Level 4: research.
 
@@ -2719,7 +2719,7 @@
 
 ### Linear local connectivity is exactly what quasisymmetric spheres need
 
-**Remember:** Connect inside a bigger ball, and outside a smaller one.
+**Remember:** A metric space is linearly locally connected if, for some λ ≥ 1 and all B(a, r), points in B(a, r) connect inside B(a, λr) and points outside B(a, r) connect outside B(a, r/λ).
 
 *Makes the theorem clean to state or prove.* MSC 30L10 (Quasiconformal mappings in metric spaces), 54F65. arXiv math.CV, math.MG. Level 4: research.
 
@@ -2738,7 +2738,7 @@
 
 ### Local reciprocality is exactly the condition for quasiconformal uniformization
 
-**Remember:** The plane has modulus product one; ask only that it stays bounded.
+**Remember:** A boundaryless metric surface is locally reciprocal if each point has a neighborhood U where every topological quadrilateral's opposite-side conformal moduli obey M₁M₂ ≤ κ &lt; ∞.
 
 *Makes the theorem clean to state or prove.* MSC 30L10 (Quasiconformal mappings in metric spaces), 30F10. arXiv math.CV, math.MG. Level 4: research.
 

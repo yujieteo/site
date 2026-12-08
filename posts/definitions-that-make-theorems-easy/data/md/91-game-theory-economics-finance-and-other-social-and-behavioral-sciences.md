@@ -1,6 +1,6 @@
 ### Conventional cash flows yield one return
 
-**Remember:** One cost first, then only gains, gives one break-even rate.
+**Remember:** A conventional cash stream has one initial outflow followed by inflows or zeros, and an internal rate of return &gt; −1 discounts them to repay that cost.
 
 *Rules out counterexamples.* MSC 91G50 (Corporate finance (dividends, real options, etc.)). arXiv q-fin.MF. Level 1: early undergraduate.
 
@@ -16,7 +16,7 @@
 
 ### Mixed strategies give every finite zero-sum game a value
 
-**Remember:** Randomizing makes the best guaranteed gain equal the least guaranteed loss.
+**Remember:** Mixed strategies are action probability vectors, and in a two-player finite zero-sum game with matrix A, x and y give expected payoffs xᵀAy and −xᵀAy.
 
 *Rules out counterexamples.* MSC 91A05 (2-person games), 90C47. arXiv econ.TH, math.OC. Level 2: later undergraduate.
 
@@ -34,7 +34,7 @@
 
 ### Letting players randomize makes Nash equilibria exist
 
-**Remember:** Allow players to randomize, and every finite game has an equilibrium.
+**Remember:** A mixed strategy assigns probabilities to pure strategies, and a Nash equilibrium picks one independently per player so no unilateral change raises expected payoff.
 
 *Rules out counterexamples.* MSC 91A10 (Noncooperative games). arXiv econ.TH, cs.GT. Level 2: later undergraduate.
 
@@ -52,7 +52,7 @@
 
 ### Subgame perfection removes non-credible threats, so backward induction finds equilibria
 
-**Remember:** An equilibrium must stay an equilibrium wherever the game happens to go.
+**Remember:** A strategy profile is subgame perfect if it forms a Nash equilibrium in every subgame, which in perfect-information games is every node and the tree below it.
 
 *Rules out counterexamples.* MSC 91A11 (Equilibrium refinements), 91A18. arXiv econ.TH, cs.GT. Level 2: later undergraduate.
 
@@ -71,7 +71,7 @@
 
 ### Dominating sets survive voting cycles
 
-**Remember:** Every member beats every outsider, so two dominating sets must nest.
+**Remember:** In a finite election, a candidate set is dominating if every member beats every outsider by majority vote, and the Smith set is the least nonempty one.
 
 *Makes the theorem clean to state or prove.* MSC 91B12 (Voting theory), 91B14. arXiv econ.TH, cs.GT. Level 2: later undergraduate.
 
@@ -89,7 +89,7 @@
 
 ### Gibbard–Satterthwaite counts possible outcomes, so two-outcome rules escape
 
-**Remember:** Three possible winners force a dictator or a chance to lie.
+**Remember:** A voting rule maps strict rankings to a winner, possible outcomes win for some profile, and manipulability means a false ranking gets a voter a preferred winner.
 
 *Rules out counterexamples.* MSC 91B12 (Voting theory), 91B14. arXiv econ.TH, cs.GT. Level 2: later undergraduate.
 
@@ -108,7 +108,7 @@
 
 ### Single-peaked preferences escape Arrow's theorem
 
-**Remember:** One peak per voter on one line means no majority cycles.
+**Remember:** Strict rankings are single-peaked if alternatives lie on one common line so each voter has a favorite peak and prefers options closer to it on each side.
 
 *Rules out counterexamples.* MSC 91B12 (Voting theory), 91B14. arXiv econ.TH. Level 2: later undergraduate.
 
@@ -127,7 +127,7 @@
 
 ### With two alternatives Arrow's conditions hold, and May picks majority rule
 
-**Remember:** Two options give majority rule; three options give Arrow's impossibility.
+**Remember:** A social welfare function turns voter rankings into one ranking, with independence of irrelevant alternatives when each pair's order depends only on voters' orders of those two.
 
 *Rules out counterexamples. Confidence: medium.* MSC 91B14 (Social choice), 91B12. arXiv econ.TH, cs.GT. Level 2: later undergraduate.
 
@@ -146,7 +146,7 @@
 
 ### The continuity axiom excludes lexicographic preferences
 
-**Remember:** Continuity forbids one good that matters infinitely more than another.
+**Remember:** Over finite lotteries, a preference satisfies continuity if whenever L ≼ M ≼ N, some mixture pL + (1 − p)N with p ∈ \[0, 1\] is indifferent to M.
 
 *Rules out counterexamples.* MSC 91B16 (Utility theory), 91B06. arXiv econ.TH. Level 2: later undergraduate.
 
@@ -164,7 +164,7 @@
 
 ### Compensated demand cannot slope upward
 
-**Remember:** Hold utility fixed and a price rise cannot increase demand.
+**Remember:** Compensated demand at a price vector is a cheapest bundle among those reaching a fixed utility level.
 
 *True by definition.* MSC 91B42 (Consumer behavior, demand theory). arXiv econ.TH. Level 2: later undergraduate.
 
@@ -180,7 +180,7 @@
 
 ### Minimum expenditure is price-concave
 
-**Remember:** The cheapest of linear cost plans is concave in prices.
+**Remember:** The expenditure function maps each price vector to the infimum cost, price times quantity, over bundles reaching a fixed utility level.
 
 *True by definition.* MSC 91B42 (Consumer behavior, demand theory). arXiv econ.TH. Level 2: later undergraduate.
 
@@ -196,7 +196,7 @@
 
 ### Separate sides guarantee stable matching
 
-**Remember:** Separate the people who propose from the people who hold offers.
+**Remember:** In a two-sided matching where only opposite sides can pair, the matching is stable if no two people both prefer each other over their assigned partners.
 
 *Rules out counterexamples.* MSC 91B68 (Matching models). arXiv econ.TH. Level 2: later undergraduate.
 
@@ -214,7 +214,7 @@
 
 ### Log wealth turns growth into addition
 
-**Remember:** Logs turn compounding into sums, so the strong law applies.
+**Remember:** A round's log return is the log of wealth after divided by wealth before, and total log gain is the log of final wealth divided by starting wealth.
 
 *True by definition.* MSC 91G10 (Portfolio theory), 91A60. arXiv q-fin.PM. Level 2: later undergraduate.
 
@@ -232,7 +232,7 @@
 
 ### Two funds span minimum-variance portfolios
 
-**Remember:** Variance is squared length, so minimizers lie on one line.
+**Remember:** A portfolio is a weight vector summing to one with negative short-sale weights allowed, and a minimum-variance portfolio minimizes variance for a target expected return.
 
 *Makes the theorem clean to state or prove.* MSC 91G10 (Portfolio theory). arXiv q-fin.PM. Level 2: later undergraduate.
 
@@ -250,7 +250,7 @@
 
 ### Risk-neutral prices exclude arbitrage
 
-**Remember:** A fair average cannot hide a gain that never loses.
+**Remember:** In a finite dividend-free market, risk-neutral probabilities keep the positive states and make each price in positive bank-account units equal its conditional expected next price.
 
 *True by definition.* MSC 91G15 (Financial markets). arXiv q-fin.MF. Level 2: later undergraduate.
 
@@ -270,7 +270,7 @@
 
 ### Risk-neutral averages price exact hedges
 
-**Remember:** Fair prices keep a hedge's expected value equal to its cost.
+**Remember:** Risk-neutral probabilities keep null events and make bank-unit prices fair conditional expectations, while self-financing exact hedges self-fund to match the claim in every state.
 
 *True by definition.* MSC 91G20 (Derivative securities (option pricing, hedging, etc.)). arXiv q-fin.PR. Level 2: later undergraduate.
 
@@ -288,7 +288,7 @@
 
 ### State securities linearize pricing
 
-**Remember:** Price each state separately and add the pieces.
+**Remember:** A state security pays one unit in one state and zero elsewhere, costs the state price, and combines across states to form any payoff.
 
 *True by definition.* MSC 91G30 (Interest rates, asset pricing, etc. (stochastic models)). arXiv q-fin.PR. Level 2: later undergraduate.
 
@@ -306,7 +306,7 @@
 
 ### Quantile averages handle tied losses
 
-**Remember:** Fill the whole tail, even when losses tie.
+**Remember:** The level-p loss quantile is the least threshold with P(loss ≤ threshold) ≥ p, and expected shortfall averages those quantiles over a tail fraction of top levels.
 
 *Rules out counterexamples.* MSC 91G70 (Statistical methods; risk measures). arXiv q-fin.RM. Level 2: later undergraduate.
 
@@ -324,7 +324,7 @@
 
 ### Best-response sets contain the supports of Nash equilibria
 
-**Remember:** Each chosen strategy needs a best-reply reason inside the chosen sets.
+**Remember:** A best-response set gives each player nonempty pure strategies, each best-replying to independent opponent mixtures on their sets, and strategies in one are rationalizable.
 
 *True by definition. Confidence: medium.* MSC 91A10 (Noncooperative games), 91A26. arXiv econ.TH, cs.GT. Level 3: graduate.
 
@@ -342,7 +342,7 @@
 
 ### Correlated equilibria form a polytope, so a linear program finds one
 
-**Remember:** Given your recommendation, obeying pays at least as much as any deviation.
+**Remember:** A correlated equilibrium of a finite game distributes over action profiles so each positive-probability recommended action pays at least any alternative's conditional expected payoff.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 91A11 (Equilibrium refinements), 91A68. arXiv cs.GT, econ.TH. Level 3: graduate.
 
@@ -361,7 +361,7 @@
 
 ### Trembling-hand perfection removes equilibria in weakly dominated strategies
 
-**Remember:** If opponents might slip, weakly dominated strategies are never best.
+**Remember:** Trembling-hand perfect equilibria limit equilibria with vanishing positive action minima summing under 1; a weakly dominated strategy is never better and sometimes worse than another.
 
 *Rules out counterexamples.* MSC 91A11 (Equilibrium refinements), 91A10. arXiv econ.TH, cs.GT. Level 3: graduate.
 
@@ -380,7 +380,7 @@
 
 ### Arrival orders make the Shapley efficiency proof a telescoping sum
 
-**Remember:** In every arrival order, the worth increases add up to the total.
+**Remember:** In a finite cooperative game with v(∅) = 0, a player's Shapley value is the expected worth increase when they join under a uniform random arrival order.
 
 *True by definition.* MSC 91A12 (Cooperative games). arXiv cs.GT, econ.TH. Level 3: graduate.
 
@@ -398,7 +398,7 @@
 
 ### Balanced games are exactly the cooperative games with a nonempty core
 
-**Remember:** Part-time coalitions never earn more than everyone together.
+**Remember:** In a cooperative game with v(∅) = 0, the core divides v(N) giving each S at least v(S), and it is balanced if ∑ₛ α(S)v(S) ≤ v(N) for weights α ≥ 0 summing to 1 at each player.
 
 *True by definition.* MSC 91A12 (Cooperative games), 90C46. arXiv econ.TH, cs.GT. Level 3: graduate.
 
@@ -416,7 +416,7 @@
 
 ### Harsanyi dividends give a direct check of the Shapley axioms
 
-**Remember:** Split each group’s extra worth equally among its members.
+**Remember:** With v(∅) = 0, S's Harsanyi dividend is v(S) minus its proper subsets' dividends, and a player's Shapley value sums the dividend over \|S\| across coalitions S containing them.
 
 *True by definition. Confidence: medium.* MSC 91A12 (Cooperative games). arXiv cs.GT. Level 3: graduate.
 
@@ -432,7 +432,7 @@
 
 ### Potential games always have pure equilibria
 
-**Remember:** Every selfish improvement climbs the same hill.
+**Remember:** A finite game has a generalized ordinal potential if a real function on pure profiles strictly rises whenever a unilateral move raises the mover's payoff.
 
 *True by definition.* MSC 91A14 (Potential and congestion games), 91A10. arXiv cs.GT, econ.TH. Level 3: graduate.
 
@@ -452,7 +452,7 @@
 
 ### Perfect recall makes mixed and behavior strategies equivalent
 
-**Remember:** A player who never forgets can randomize one move at a time.
+**Remember:** Perfect recall means indistinguishable nodes in an information set share the player's prior information sets and actions; mixed strategies randomize plans, behavior ones each set.
 
 *Rules out counterexamples.* MSC 91A18 (Games in extensive form), 91A10. arXiv econ.TH, cs.GT. Level 3: graduate.
 
@@ -471,7 +471,7 @@
 
 ### Invasion resistance breaks Nash ties
 
-**Remember:** If mutants tie against residents, compare how both do against mutants.
+**Remember:** A resident strategy is evolutionarily stable if every distinct mutant earns strictly less than residents against the mixed population at all small enough positive shares.
 
 *Rules out counterexamples.* MSC 91A22 (Evolutionary games). arXiv econ.TH. Level 3: graduate.
 
@@ -489,7 +489,7 @@
 
 ### Defining common knowledge by a common partition makes agreement immediate
 
-**Remember:** Common knowledge fills a whole cell of the shared coarsening.
+**Remember:** When each agent learns their partition cell on a finite state space, an event is common knowledge at a state if it contains the state's cell in the meet, the finest common coarsening.
 
 *Makes the theorem clean to state or prove.* MSC 91A27 (Games with incomplete information, Bayesian games), 03B42. arXiv econ.TH, cs.GT. Level 3: graduate.
 
@@ -507,7 +507,7 @@
 
 ### Harsanyi's types turn incomplete information into a game with a chance move
 
-**Remember:** Let Nature deal the private information, and ordinary game theory applies.
+**Remember:** In a Bayesian game, Nature draws types from a common prior, and each positive-probability type maximizes conditional expected payoff at equilibrium.
 
 *Makes the theorem clean to state or prove.* MSC 91A27 (Games with incomplete information, Bayesian games), 91A18. arXiv econ.TH, cs.GT. Level 3: graduate.
 
@@ -525,7 +525,7 @@
 
 ### Quasilinear utility lets VCG payments make truth-telling a dominant strategy
 
-**Remember:** Pay each agent everyone else's value, and her interest becomes society's.
+**Remember:** Under quasilinear payoff vᵢ(x) + t, a VCG mechanism maximizes total reported value and pays each agent the others' reported value minus an others-only term.
 
 *True by definition.* MSC 91B03 (Mechanism design theory), 91B16, 91B26. arXiv cs.GT, econ.TH. Level 3: graduate.
 
@@ -545,7 +545,7 @@
 
 ### The revelation principle lets designers study only truthful mechanisms
 
-**Remember:** The mechanism plays your equilibrium strategy, so you only tell the truth.
+**Remember:** A direct mechanism maps reported preferences to outcomes; it is incentive-compatible if truth-telling is an equilibrium and implements a rule when equilibrium always matches it.
 
 *Makes the theorem clean to state or prove.* MSC 91B03 (Mechanism design theory), 91B14. arXiv econ.TH, cs.GT. Level 3: graduate.
 
@@ -564,7 +564,7 @@
 
 ### Certainty equivalents compose
 
-**Remember:** The sure amount whose utility equals the expected utility.
+**Remember:** For continuous, strictly increasing u, the conditional certainty equivalent of bounded X is the amount known from the information whose utility equals E\[u(X) \| information\].
 
 *True by definition.* MSC 91B06 (Decision theory). arXiv econ.TH. Level 3: graduate.
 
@@ -582,7 +582,7 @@
 
 ### Consumers who always want a bit more make equilibria efficient
 
-**Remember:** Near every bundle of goods there is a slightly better one.
+**Remember:** A preference is locally nonsatiated when every bundle x has a strictly preferred bundle within distance ε for every ε &gt; 0.
 
 *Makes the theorem clean to state or prove.* MSC 91B08 (Individual preferences), 91B15, 91B50. arXiv econ.TH. Level 3: graduate.
 
@@ -600,7 +600,7 @@
 
 ### The Arrow–Pratt ratio keeps risk aversion independent of utility units
 
-**Remember:** Divide curvature by slope, and the units of utility cancel.
+**Remember:** For a twice-differentiable utility of wealth u with u′ &gt; 0, the Arrow–Pratt coefficient of absolute risk aversion at c is −u″(c)/u′(c).
 
 *True by definition.* MSC 91B16 (Utility theory), 91B06. arXiv econ.TH, q-fin.RM. Level 3: graduate.
 
@@ -618,7 +618,7 @@
 
 ### Allocation probabilities determine auction payments
 
-**Remember:** Win chances fix the slope of surplus, so payments follow.
+**Remember:** A bidder's win probability is her chance of winning as a function of her private value, averaged over others' values and auction randomness.
 
 *Makes the theorem clean to state or prove.* MSC 91B26 (Auctions, bargaining, bidding and selling, and other market models). arXiv econ.TH. Level 3: graduate.
 
@@ -636,7 +636,7 @@
 
 ### Virtual valuations turn auction revenue into a pointwise objective
 
-**Remember:** Value minus information rent: revenue is the winner's virtual value.
+**Remember:** With distribution F and density f &gt; 0 on \[0, b\], virtual value at v is v − (1 − F(v))/f(v), and virtual surplus is the winner's virtual value or 0 if no sale.
 
 *Makes the theorem clean to state or prove.* MSC 91B26 (Auctions, bargaining, bidding and selling, and other market models), 91B03. arXiv cs.GT, econ.TH. Level 3: graduate.
 
@@ -654,7 +654,7 @@
 
 ### Equal budgets rule out envy at competitive equilibrium
 
-**Remember:** With the same budget, you could afford anything another buyer chose.
+**Remember:** Envy-free means no buyer strictly prefers another's bundle; equal-income competitive equilibrium gives everyone common prices, equal budgets, and best affordable bundles.
 
 *Rules out counterexamples.* MSC 91B32 (Resource and cost allocation (including fair division, apportionment, etc.)), 91B50, 91B15. arXiv econ.TH, cs.GT. Level 3: graduate.
 
@@ -672,7 +672,7 @@
 
 ### Strict housing preferences force uniqueness
 
-**Remember:** No group can reshuffle its own houses to help someone, hurting nobody.
+**Remember:** The strict core holds assignments no group can block by reassigning its members' original houses so one member gains and none is worse off.
 
 *Rules out counterexamples.* MSC 91B32 (Resource and cost allocation (including fair division, apportionment, etc.)). arXiv econ.TH. Level 3: graduate.
 
@@ -691,7 +691,7 @@
 
 ### Utility weights certify fractional efficiency
 
-**Remember:** Test efficiency against every fractional split, not only whole-item trades.
+**Remember:** With additive item values scaled linearly by fraction, an allocation is fractionally Pareto efficient if no fractional split helps someone without hurting anyone.
 
 *Rules out counterexamples.* MSC 91B32 (Resource and cost allocation (including fair division, apportionment, etc.)). arXiv econ.TH. Level 3: graduate.
 
@@ -709,7 +709,7 @@
 
 ### Support functions make profit convex in prices
 
-**Remember:** Linear revenue at each production plan gives convex profit across prices.
+**Remember:** The profit function of a production set Y sends prices p to sup p·y over y ∈ Y, the support function of Y, without needing a maximizer.
 
 *True by definition. Confidence: medium.* MSC 91B38 (Production theory, theory of the firm), 52A41. arXiv econ.TH, math.OC. Level 3: graduate.
 
@@ -725,7 +725,7 @@
 
 ### Budget sets show why indirect utility is homogeneous and quasiconvex
 
-**Remember:** Same budget set, same best utility.
+**Remember:** The indirect utility v(p, w) at prices p and income w is the supremum of utility over the budget set of bundles x with p·x ≤ w.
 
 *True by definition. Confidence: medium.* MSC 91B42 (Consumer behavior, demand theory), 91B16. arXiv econ.TH. Level 3: graduate.
 
@@ -741,7 +741,7 @@
 
 ### Expenditure slopes give compensated demand
 
-**Remember:** Expenditure lies under each bundle's cost line and touches at the best.
+**Remember:** The expenditure function e(p, a) at prices p is the infimum of p·x over bundles x achieving utility u(x) ≥ a.
 
 *True by definition.* MSC 91B42 (Consumer behavior, demand theory). arXiv econ.TH. Level 3: graduate.
 
@@ -759,7 +759,7 @@
 
 ### Simulating signals cannot improve decisions
 
-**Remember:** Better data can imitate worse data and then use its strategy.
+**Remember:** An experiment is a state-dependent signal, and one finite experiment is a garbling of another if a single state-independent randomized map turns the second into the first.
 
 *True by definition.* MSC 91B44 (Economics of information). arXiv econ.TH. Level 3: graduate.
 
@@ -775,7 +775,7 @@
 
 ### Gross substitutes ensure price equilibria
 
-**Remember:** Raising some prices never drives you from the items that stayed cheap.
+**Remember:** When best bundles maximize value minus price, gross substitutes means raising prices leaves each old best bundle with a new best bundle keeping all its unchanged-price items.
 
 *Makes the theorem clean to state or prove.* MSC 91B50 (General equilibrium theory). arXiv econ.TH. Level 3: graduate.
 
@@ -793,7 +793,7 @@
 
 ### Quasi-equilibrium makes the second welfare theorem hold without extra conditions
 
-**Remember:** Separating prices: anything strictly better costs at least your wealth.
+**Remember:** A price quasi-equilibrium with transfers has a feasible allocation, nonzero prices, and wealths: firms maximize profit, bundles cost wealth, and strictly better ones cost ≥ wealth.
 
 *Makes the theorem clean to state or prove.* MSC 91B52 (Special types of economic equilibria), 91B15, 91B50. arXiv econ.TH. Level 3: graduate.
 
@@ -811,7 +811,7 @@
 
 ### Benchmarks maximize expected log wealth
 
-**Remember:** If relative wealth cannot grow on average, neither can its expected logarithm.
+**Remember:** A numeraire portfolio is an attainable, strictly positive wealth process such that each allowed wealth divided by it has conditional expected future ratio ≤ current ratio.
 
 *True by definition.* MSC 91G10 (Portfolio theory), 91G15. arXiv q-fin.PM. Level 3: graduate.
 
@@ -827,7 +827,7 @@
 
 ### Convex order tests whether two price laws admit a martingale
 
-**Remember:** Martingales only spread prices out, so convex averages cannot fall.
+**Remember:** One integrable law on ℝ precedes another in convex order if every convex function integrable under both has no greater expectation under the first.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 91G15 (Financial markets), 91G20. arXiv q-fin.MF. Level 3: graduate.
 
@@ -845,7 +845,7 @@
 
 ### Exchange options become calls
 
-**Remember:** Use the asset you give up as your unit.
+**Remember:** An exchange option trades one unit of a second asset for one of a first at expiry, with price in second-asset units equal to money price divided by the second asset's price.
 
 *Makes the theorem clean to state or prove.* MSC 91G20 (Derivative securities (option pricing, hedging, etc.)). arXiv q-fin.PR. Level 3: graduate.
 
@@ -863,7 +863,7 @@
 
 ### Geometric averaging makes averages lognormal
 
-**Remember:** Logarithms turn the nth root of a product into an average of logs.
+**Remember:** The geometric average of positive prices S₁,…,Sₙ at n fixed dates is the positive nth root of their product S₁⋯Sₙ.
 
 *True by definition.* MSC 91G20 (Derivative securities (option pricing, hedging, etc.)). arXiv q-fin.PR. Level 3: graduate.
 
@@ -881,7 +881,7 @@
 
 ### Changing units preserves martingale pricing
 
-**Remember:** Change the unit and reweight by the same asset.
+**Remember:** A numeraire is a strictly positive traded price-unit asset, and changing numeraire reweights probabilities by its final-to-initial ratio of price divided by the bank account.
 
 *True by definition.* MSC 91G30 (Interest rates, asset pricing, etc. (stochastic models)). arXiv q-fin.PR. Level 3: graduate.
 
@@ -899,7 +899,7 @@
 
 ### Convex acceptance makes capital convex
 
-**Remember:** Mix acceptable positions and mix their cash cushions in the same proportions.
+**Remember:** An acceptance set of safe positions stays safe under larger payoffs, and the capital required for a position is the infimum of cash added to make it safe.
 
 *True by definition.* MSC 91G70 (Statistical methods; risk measures). arXiv q-fin.RM. Level 3: graduate.
 
@@ -915,7 +915,7 @@
 
 ### Firm tails bound systemic exposure
 
-**Remember:** Your own worst tail beats any other event of that size.
+**Remember:** For t ∈ (0, 1) and continuous integrable losses, expected shortfall averages a firm's loss over its own worst t-fraction of outcomes; marginal expected shortfall uses the market's.
 
 *True by definition.* MSC 91G70 (Statistical methods; risk measures). arXiv q-fin.RM. Level 3: graduate.
 
@@ -933,7 +933,7 @@
 
 ### Independent entropic risks add
 
-**Remember:** Independence multiplies exponential averages, and the log adds them.
+**Remember:** For risk aversion a &gt; 0, the entropic risk of a loss X is ln(E\[exp(aX)\])/a, the sure loss matching X in expected exponential disutility.
 
 *True by definition.* MSC 91G70 (Statistical methods; risk measures). arXiv q-fin.RM. Level 3: graduate.
 
@@ -949,7 +949,7 @@
 
 ### Quantile averages handle tail ties
 
-**Remember:** Take exactly the chosen probability mass, splitting ties at the cutoff.
+**Remember:** For t ∈ (0, 1), expected shortfall averages the loss quantiles from level 1 − t to 1, where each p-quantile is the smallest value with cumulative probability ≥ p.
 
 *Rules out counterexamples.* MSC 91G70 (Statistical methods; risk measures), 90C15. arXiv q-fin.RM, math.OC. Level 3: graduate.
 
@@ -967,7 +967,7 @@
 
 ### Scaled tail risk is concave
 
-**Remember:** Scaled shortfall is the lowest of a family of lines.
+**Remember:** For integrable loss Y and 0 &lt; β &lt; 1, expected shortfall averages Y's quantiles from β to 1, or equally minimizes t + E\[max(Y − t, 0)\]/(1 − β) over t ∈ ℝ.
 
 *True by definition.* MSC 91G70 (Statistical methods; risk measures). arXiv q-fin.RM. Level 3: graduate.
 
@@ -985,7 +985,7 @@
 
 ### Worst-case averages make expected shortfall subadditive
 
-**Remember:** A sum's worst average is at most the sum of worst averages.
+**Remember:** For α ∈ (0, 1), expected shortfall of loss X is the maximum of E\[ZX\] over weights 0 ≤ Z ≤ 1/α with E\[Z\] = 1, averaging the worst α-fraction of losses.
 
 *True by definition.* MSC 91G70 (Statistical methods; risk measures). arXiv q-fin.RM. Level 3: graduate.
 
@@ -1005,7 +1005,7 @@
 
 ### Minimax holds in all subgames exactly when no infinite triangular subgame exists
 
-**Remember:** Whoever names the larger number wins, and no value exists.
+**Remember:** In a 0–1 zero-sum game, a subgame keeps nonempty action sets, and an infinite triangular subgame has distinct rows aᵢ, columns bⱼ with payoff 1 iff i &lt; j, or the reverse.
 
 *Makes the theorem clean to state or prove.* MSC 91A05 (2-person games), 68Q32. arXiv cs.LG, cs.GT. Level 4: research.
 
@@ -1023,7 +1023,7 @@
 
 ### Equilibria are exactly the feasible profiles where the Nikaido–Isoda merit function vanishes
 
-**Remember:** At equilibrium, no player saves anything by switching alone.
+**Remember:** In a generalized Nash game where others set allowed strategies, the Nikaido–Isoda merit function V̂(x) is the largest total cost saved by separate unilateral allowed switches.
 
 *True by definition.* MSC 91A10 (Noncooperative games), 90C33, 90C11. arXiv econ.TH, math.OC. Level 4: research.
 
@@ -1041,7 +1041,7 @@
 
 ### Random partitions with the right block odds give the Shapley potential
 
-**Remember:** Average the total worth of the groups in a random split.
+**Remember:** For finite cooperative games with v(∅) = 0, the potential is zero for no players and drops by a player's Shapley value when that player is removed.
 
 *Makes the theorem clean to state or prove.* MSC 91A14 (Potential and congestion games), 91A12, 05A18. arXiv econ.TH. Level 4: research.
 
@@ -1059,7 +1059,7 @@
 
 ### Discounting past and future rewards multiplies game values by 1/(1 − γλ)
 
-**Remember:** Two geometric discounts in a row only rescale the payoff.
+**Remember:** Past discounting with factor γ replaces step-n reward rₙ by the sum of γⁿ⁻ᵏ rₖ for k ≤ n, and future discounting with λ sums λⁿ times these new rewards.
 
 *True by definition.* MSC 91A15 (Stochastic games, stochastic differential games), 91A50. arXiv econ.TH, cs.GT. Level 4: research.
 
@@ -1077,7 +1077,7 @@
 
 ### Low swap regret makes play an approximate correlated equilibrium
 
-**Remember:** No regret for any swap is the equilibrium condition, averaged over time.
+**Remember:** Swap regret is the max past total gain from one action-swap rule against fixed opponent play; an ε-correlated equilibrium caps every player's expected swap gain at ε.
 
 *True by definition.* MSC 91A26 (Rationality and learning in game theory), 91A10, 68Q32. arXiv cs.GT, cs.LG. Level 4: research.
 
@@ -1095,7 +1095,7 @@
 
 ### Monotone rationality makes elimination order-preserving, so Tarski's fixed-point theorem applies
 
-**Remember:** Acceptable in a small game stays acceptable in a bigger one.
+**Remember:** Rationality is monotone if strategies acceptable in a restriction stay acceptable in larger ones; iterated elimination deletes unacceptable strategies, intersecting at limit stages.
 
 *Makes the theorem clean to state or prove.* MSC 91A26 (Rationality and learning in game theory), 91A44, 03B42. arXiv econ.TH. Level 4: research.
 
@@ -1113,7 +1113,7 @@
 
 ### Onto belief maps let a type structure represent all conditional belief hierarchies
 
-**Remember:** Give every possible belief a type, and every belief hierarchy appears.
+**Remember:** A type structure gives each type a Bayes-consistent conditional probability system over basic uncertainty and others' types, and is complete if every such system belongs to some type.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 91A27 (Games with incomplete information, Bayesian games), 91A44, 91B44. arXiv econ.TH. Level 4: research.
 
@@ -1131,7 +1131,7 @@
 
 ### Credibility with fixed message frequencies is tested by cyclical monotonicity
 
-**Remember:** Keep each message's frequency fixed; no reshuffle of states may pay.
+**Remember:** A persuasion rule is credible if no fixed-frequency state reshuffle gains, and a distribution is cyclically monotone if no cyclic action swap gains.
 
 *Makes the theorem clean to state or prove.* MSC 91A28 (Signaling and communication in game theory), 91B44. arXiv econ.TH. Level 4: research.
 
@@ -1149,7 +1149,7 @@
 
 ### Smoothness gives a short price of anarchy bound
 
-**Remember:** Lone switches toward b cost at most λC(b) plus μC(a).
+**Remember:** A game is (λ, μ)-smooth, with λ ≥ 0 and μ &lt; 1, if summing each player's lone switch cost from a to b is at most λC(b) + μC(a) for all a, b.
 
 *True by definition.* MSC 91A68 (Algorithmic game theory and complexity), 91A10. arXiv cs.GT. Level 4: research.
 
@@ -1167,7 +1167,7 @@
 
 ### Coarser voting groups preserve obvious truthfulness
 
-**Remember:** Bigger groups fix more voters, so worst cases only improve.
+**Remember:** A rule is obviously strategy-proof for a partition if at the first difference, fixing one's group, the worst truthful outcome across other groups never trails the best deviation.
 
 *True by definition.* MSC 91B03 (Mechanism design theory), 91B12. arXiv econ.TH, cs.GT. Level 4: research.
 
@@ -1185,7 +1185,7 @@
 
 ### A prior must average the player's beliefs to avoid money pumps
 
-**Remember:** A prior must reproduce the beliefs when it averages them.
+**Remember:** A distribution p is disintegrable if it averages the posteriors B, and a money pump if a bet has nonnegative expectation on every belief in B but negative expectation under p.
 
 *Rules out counterexamples. Confidence: medium.* MSC 91B06 (Decision theory), 91B44, 91A27. arXiv econ.TH. Level 4: research.
 
@@ -1203,7 +1203,7 @@
 
 ### Positional voting rules with shrinking score gaps cannot be obviously manipulated
 
-**Remember:** Obvious lies improve the best case or the worst case.
+**Remember:** A voter obviously manipulates if a false ballot improves her best or worst outcome over others' ballots, while a positional scoring rule totals rank points so the highest wins.
 
 *Makes the theorem clean to state or prove.* MSC 91B12 (Voting theory), 91B14, 91B03. arXiv econ.TH. Level 4: research.
 
@@ -1221,7 +1221,7 @@
 
 ### An allocation that is envy-free up to one item always exists
 
-**Remember:** Envy is forgiven if removing one good from the other ends it.
+**Remember:** An allocation of indivisible goods is envy-free up to one item if every strict preference for another's bundle vanishes after removing some single good from it.
 
 *Rules out counterexamples.* MSC 91B32 (Resource and cost allocation (including fair division, apportionment, etc.)), 91A68. arXiv cs.GT, econ.TH. Level 4: research.
 
@@ -1240,7 +1240,7 @@
 
 ### Judging envy in expectation makes envy-free efficient lotteries always exist
 
-**Remember:** Fairness before the draw can hold when fairness after the draw cannot.
+**Remember:** A random allocation of indivisible items is ex-ante envy-free if each agent values her own random bundle in expectation at least as much as anyone else's.
 
 *Makes the theorem clean to state or prove.* MSC 91B32 (Resource and cost allocation (including fair division, apportionment, etc.)), 91B15. arXiv econ.TH, cs.GT. Level 4: research.
 
@@ -1258,7 +1258,7 @@
 
 ### One allocation gives every agent half of any feasible fair share
 
-**Remember:** A feasible share can be given to everyone at once.
+**Remember:** A share rule assigns each agent a minimum value from her valuation and entitlement, and is feasible if every instance has an allocation giving everyone her share.
 
 *Makes the theorem clean to state or prove.* MSC 91B32 (Resource and cost allocation (including fair division, apportionment, etc.)), 91A68. arXiv econ.TH, cs.GT. Level 4: research.
 
@@ -1276,7 +1276,7 @@
 
 ### Posterior messages preserve feasible beliefs
 
-**Remember:** Tell each player the probability their old signal implied.
+**Remember:** Under a common prior, a player's posterior is their conditional winning probability given their signal, and a direct signal reports that posterior itself.
 
 *True by definition.* MSC 91B44 (Economics of information), 91A27. arXiv econ.TH, cs.GT. Level 4: research.
 
@@ -1294,7 +1294,7 @@
 
 ### Unbiased statistics elicit posterior means
 
-**Remember:** Score the report against a signal with the right mean.
+**Remember:** For a signal Y governed by a hidden state θ, a statistic h(Y) is unbiased for g(θ) if its conditional mean in every state θ equals g(θ).
 
 *True by definition.* MSC 91B44 (Economics of information). arXiv econ.TH. Level 4: research.
 
@@ -1312,7 +1312,7 @@
 
 ### Saturated agent spaces make fractional and ordinary coalitions block the same allocations
 
-**Remember:** Saturation lets some agents fully join in place of all partly joining.
+**Remember:** An agent space is saturated if L¹ has no countable norm-dense subset on any positive-measure set; fuzzy coalitions weight a positive-measure set in (0, 1\], ordinary ones at 1.
 
 *Makes the theorem clean to state or prove.* MSC 91B50 (General equilibrium theory), 91A12, 28B05. arXiv econ.TH. Level 4: research.
 
@@ -1330,7 +1330,7 @@
 
 ### One blocking rule for pairs and coalitions equates strong core and stability
 
-**Remember:** Allow ties in both tests, but always require someone to gain.
+**Remember:** Strong core forbids any internal coalition rematching leaving all weakly better and one strictly better; strong stability requires individual rationality and forbids such pair blocks.
 
 *Makes the theorem clean to state or prove.* MSC 91B68 (Matching models), 91A12. arXiv econ.TH. Level 4: research.
 
@@ -1348,7 +1348,7 @@
 
 ### Quasi-stability permits repair by iteration
 
-**Remember:** Allow blocks from unemployed workers while the matching is being repaired.
+**Remember:** A pair blocks if she prefers a firm that picks her from staff plus her; acceptable matchings are worker-quasi-stable if each block uses an unemployed worker, and stable with none.
 
 *Makes the theorem clean to state or prove.* MSC 91B68 (Matching models). arXiv econ.TH. Level 4: research.
 
@@ -1366,7 +1366,7 @@
 
 ### Vote-margin edge weights turn popularity into one maximum-weight matching test
 
-**Remember:** A rival matching's total weight is its vote margin against M.
+**Remember:** A matching M is popular if no rival outvotes it, with edges summing ±1/0 partner-comparison votes against M and self-loops scoring being unmatched as worst.
 
 *True by definition.* MSC 91B68 (Matching models), 05C70, 90C27. arXiv econ.TH, cs.GT. Level 4: research.
 
@@ -1385,7 +1385,7 @@
 
 ### Linear portfolio rules make mean–variance optimization quadratic
 
-**Remember:** Affine returns give linear means and quadratic variances.
+**Remember:** An affine portfolio rule picks weights w₀(h) + ∑ⱼ θⱼwⱼ(h) at history h via variables θⱼ, with baseline w₀(h) summing to 1 and each adjustment wⱼ(h) summing to 0.
 
 *True by definition.* MSC 91G10 (Portfolio theory), 90C20. arXiv q-fin.PM, math.OC. Level 4: research.
 
@@ -1403,7 +1403,7 @@
 
 ### Wealth-weighted portfolios add their wealth
 
-**Remember:** Combine the accounts by current size, not by their starting shares.
+**Remember:** A wealth-weighted combination splits 1 into nonnegative self-financing account shares, weighting their mixes by current wealth share while total wealth &gt; 0.
 
 *True by definition.* MSC 91G10 (Portfolio theory). arXiv q-fin.PM. Level 4: research.
 
@@ -1421,7 +1421,7 @@
 
 ### Closures catch vanishing-risk free lunches
 
-**Remember:** Not even a limit of trades may give a riskless profit.
+**Remember:** No free lunch with vanishing risk means zero is the only almost surely nonnegative payoff in the essential-supremum closure of bounded payoffs ≤ bounded-below zero-cost gains.
 
 *Makes the theorem clean to state or prove.* MSC 91G15 (Financial markets). arXiv q-fin.MF. Level 4: research.
 
@@ -1439,7 +1439,7 @@
 
 ### Comonotonic prices satisfy put–call parity
 
-**Remember:** Payoffs that rise together are priced by adding.
+**Remember:** X, Y are comonotonic if (X(s)−X(t))(Y(s)−Y(t)) ≥ 0 for all s, t; f is comonotonic additive if f(X+Y) = f(X)+f(Y) on them, and monotone if X ≤ Y implies f(X) ≤ f(Y).
 
 *Makes the theorem clean to state or prove.* MSC 91G20 (Derivative securities (option pricing, hedging, etc.)). arXiv q-fin.PR. Level 4: research.
 
@@ -1457,7 +1457,7 @@
 
 ### One currency prices both markets
 
-**Remember:** Measure euros and dollars in one shared unit.
+**Remember:** When 1 euro is f dollars, the intermediate currency sets 1 euro to √f and 1 dollar to 1/√f units, and a payoff has degree one if scaling both inputs by c &gt; 0 scales it by c.
 
 *Makes the theorem clean to state or prove.* MSC 91G20 (Derivative securities (option pricing, hedging, etc.)). arXiv q-fin.PR. Level 4: research.
 
@@ -1475,7 +1475,7 @@
 
 ### Directional closure makes capital limits attainable
 
-**Remember:** If every extra sliver suffices, nothing extra is needed.
+**Remember:** Directional closure says x ∈ B whenever x + εU ∈ B for all ε &gt; 0, where B = A + ker π adds zero-price trades to upward-closed acceptable A and eligible U ≥ 0 has price 1.
 
 *Rules out counterexamples.* MSC 91G70 (Statistical methods; risk measures). arXiv q-fin.RM. Level 4: research.
 
@@ -1493,7 +1493,7 @@
 
 ### Logarithms turn risk products into sums
 
-**Remember:** Logs turn dividing by a payoff into subtracting capital.
+**Remember:** For X &gt; 0, risk η(X) is the infimum positive price of an eligible H &gt; 0 making X/H acceptable, and log risk of log X is the infimum of log prices over such H.
 
 *True by definition.* MSC 91G70 (Statistical methods; risk measures). arXiv q-fin.RM. Level 4: research.
 
@@ -1511,7 +1511,7 @@
 
 ### Moment bounds control worst-case risk
 
-**Remember:** Compare only means and covariances, and the ball can only grow.
+**Remember:** Quadratic transport distance is the least RMS gap over finite-second-moment couplings; the ρ-ball keeps distance ≤ ρ, while the Gelbrich set keeps same-moment Gaussians ≤ ρ.
 
 *Makes the theorem clean to state or prove.* MSC 91G70 (Statistical methods; risk measures). arXiv q-fin.RM. Level 4: research.
 

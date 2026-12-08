@@ -1,6 +1,6 @@
 ### Kelvin's temperature scale makes the Carnot efficiency universal
 
-**Remember:** Temperature ratio is defined as the reversible heat ratio.
+**Remember:** Kelvin’s thermodynamic temperature sets T₁/T₂ = Q₁/Q₂ from heats exchanged by a reversible engine, with one reference point fixing the unit.
 
 *True by definition.* MSC 80A05 (Foundations of thermodynamics and heat transfer), 80A10. arXiv physics.class-ph. Level 1: early undergraduate.
 
@@ -18,7 +18,7 @@
 
 ### The zeroth law of thermodynamics makes temperature well defined
 
-**Remember:** Temperature is the label of an equivalence class.
+**Remember:** Thermal equilibrium is an equivalence relation on states by the zeroth law, and a state’s temperature is its equivalence class.
 
 *True by definition.* MSC 80A05 (Foundations of thermodynamics and heat transfer), 80A10. arXiv physics.class-ph. Level 1: early undergraduate.
 
@@ -36,7 +36,7 @@
 
 ### Enthalpy gives heat at constant pressure
 
-**Remember:** Enthalpy is energy plus the room the system pushed open.
+**Remember:** Enthalpy H = U + PV is a system’s internal energy U plus pressure P times volume V.
 
 *True by definition.* MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 1: early undergraduate.
 
@@ -52,7 +52,7 @@
 
 ### Thermal resistances add in series
 
-**Remember:** Resistance is temperature drop per unit heat flow, like ohms.
+**Remember:** Thermal resistance of a layer is its steady temperature drop divided by the heat flow rate through it, analogous to electrical resistance.
 
 *True by definition.* MSC 80A19 (Diffusive and convective heat and mass transfer, heat flow). arXiv physics.class-ph. Level 1: early undergraduate.
 
@@ -68,7 +68,7 @@
 
 ### Bit reset costs heat
 
-**Remember:** Forgetting a fair bit dumps k ln 2 of entropy as heat.
+**Remember:** A perfect bit reset maps both bit values to one fixed value, removing entropy k ln 2 when the two values are equally likely.
 
 *Rules out counterexamples.* MSC 80A05 (Foundations of thermodynamics and heat transfer). arXiv cond-mat.stat-mech. Level 2: later undergraduate.
 
@@ -86,7 +86,7 @@
 
 ### Energy potentials yield Maxwell relations
 
-**Remember:** Choose the right potential, then swap the order of differentiation.
+**Remember:** A thermodynamic potential of a simple compressible system is an energy function whose first derivatives in its own variables are measurable.
 
 *True by definition.* MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 2: later undergraduate.
 
@@ -102,7 +102,7 @@
 
 ### Enthalpy survives insulated throttling
 
-**Remember:** Enthalpy is the energy a fluid carries, including its push.
+**Remember:** Specific enthalpy h = u + Pv adds internal energy u to the flow work Pv needed to push a unit mass at pressure P.
 
 *True by definition.* MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 2: later undergraduate.
 
@@ -118,7 +118,7 @@
 
 ### Gibbs energy tracks total entropy
 
-**Remember:** At fixed temperature and pressure, rising total entropy means falling Gibbs energy.
+**Remember:** Gibbs energy is G = U + PV − TS for a closed system at the temperature T and pressure P of its surroundings.
 
 *True by definition.* MSC 80A10 (Classical and relativistic thermodynamics). arXiv cond-mat.stat-mech. Level 2: later undergraduate.
 
@@ -134,7 +134,7 @@
 
 ### Grand potential gives bulk pressure
 
-**Remember:** Strip temperature and particle terms from energy; only pressure-volume remains.
+**Remember:** The grand potential for one species in equilibrium is Ω = U − TS − μN, subtracting TS and μN from internal energy U.
 
 *True by definition.* MSC 80A10 (Classical and relativistic thermodynamics). arXiv cond-mat.stat-mech. Level 2: later undergraduate.
 
@@ -152,7 +152,7 @@
 
 ### Helmholtz energy bounds work
 
-**Remember:** The decrease in Helmholtz energy bounds the work the system can deliver.
+**Remember:** Helmholtz energy is F = U − TS for a closed system at equilibrium exchanging heat with one bath at temperature T.
 
 *True by definition.* MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 2: later undergraduate.
 
@@ -168,7 +168,7 @@
 
 ### Homogeneity of the energy turns Euler's theorem into the Gibbs–Duhem equation
 
-**Remember:** Scale the whole system, and its intensive variables lose one freedom.
+**Remember:** Internal energy U(S,V,N) is homogeneous of degree one when scaling entropy S, volume V, and particle numbers N by λ &gt; 0 scales U by λ.
 
 *True by definition.* MSC 80A10 (Classical and relativistic thermodynamics), 82B30. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate.
 
@@ -184,7 +184,7 @@
 
 ### Measuring hotness by β = 1/kT puts negative temperatures above infinite ones
 
-**Remember:** Coldness is entropy gained per energy; heat flows toward the colder.
+**Remember:** Coldness β = (1/k)∂S/∂E is entropy gained per unit energy absorbed at fixed volume and particle numbers, equaling 1/(kT) for finite nonzero T.
 
 *Makes the theorem clean to state or prove.* MSC 80A10 (Classical and relativistic thermodynamics), 82B30. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate.
 
@@ -203,7 +203,7 @@
 
 ### Reduced Gibbs energy reveals enthalpy
 
-**Remember:** Divide Gibbs energy by temperature, and its slope reads off enthalpy.
+**Remember:** Reduced Gibbs energy is G/T = H/T − S, the Gibbs energy divided by positive absolute temperature T.
 
 *True by definition.* MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 2: later undergraduate.
 
@@ -219,7 +219,7 @@
 
 ### Restricting the third law to perfect crystals excludes residual entropy
 
-**Remember:** One ground state means zero entropy at zero temperature.
+**Remember:** A perfect crystal is an ordered, defect-free lattice with a nondegenerate ground state, having only one lowest-energy state.
 
 *Rules out counterexamples.* MSC 80A10 (Classical and relativistic thermodynamics), 82B30. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate.
 
@@ -237,7 +237,7 @@
 
 ### A logarithmic mean gives heat flow
 
-**Remember:** The log mean is the true average of an exponentially changing gap.
+**Remember:** The logarithmic mean of positive gaps a and b is (a − b)/ln(a/b), or a when a = b, averaging an exponentially changing gap.
 
 *Makes the theorem clean to state or prove.* MSC 80A19 (Diffusive and convective heat and mass transfer, heat flow). arXiv physics.class-ph. Level 2: later undergraduate.
 
@@ -253,7 +253,7 @@
 
 ### Effusivity weights contact temperature
 
-**Remember:** The material with higher effusivity pulls the contact temperature closer to its own.
+**Remember:** Thermal effusivity is e = √(kc) from conductivity k and volumetric heat capacity c, measuring how readily a surface exchanges heat.
 
 *Makes the theorem clean to state or prove.* MSC 80A19 (Diffusive and convective heat and mass transfer, heat flow). arXiv physics.class-ph. Level 2: later undergraduate.
 
@@ -269,7 +269,7 @@
 
 ### Area weighting makes view factors reciprocal
 
-**Remember:** Times area, the view factor is a symmetric integral over point pairs.
+**Remember:** The view factor from surface 1 to 2 is the fraction of uniform cosine-law diffuse power emitted by 1 that reaches 2 directly through transparent space.
 
 *True by definition.* MSC 80A21 (Radiative heat transfer). arXiv physics.class-ph. Level 2: later undergraduate.
 
@@ -285,7 +285,7 @@
 
 ### Radiosity linearizes enclosure radiation
 
-**Remember:** Track all outgoing radiation, and each reflection reuses the same unknown.
+**Remember:** Radiosity is the total radiant power leaving a surface per unit area, counting both emitted and reflected radiation.
 
 *Makes the theorem clean to state or prove.* MSC 80A21 (Radiative heat transfer). arXiv physics.class-ph. Level 2: later undergraduate.
 
@@ -301,7 +301,7 @@
 
 ### Gibbs energy gives coexistence slopes
 
-**Remember:** Along coexistence, equal Gibbs energies change at the same rate.
+**Remember:** Molar Gibbs energy is g = u + Pv − Ts, satisfying dg = v dP − s dT, and two phases coexist when their molar Gibbs energies match.
 
 *True by definition.* MSC 80A22 (Stefan problems, phase changes, etc.). arXiv cond-mat.stat-mech. Level 2: later undergraduate.
 
@@ -317,7 +317,7 @@
 
 ### Energy change minus work defines heat
 
-**Remember:** Heat is whatever energy change work does not explain.
+**Remember:** Heat into a closed body at rest is Q = ΔU − W, the internal energy change ΔU minus the work W done on the body.
 
 *True by definition. Confidence: medium.* MSC 80A05 (Foundations of thermodynamics and heat transfer), 80A10. arXiv physics.class-ph. Level 3: graduate.
 
@@ -335,7 +335,7 @@
 
 ### Entropy inversion preserves stability
 
-**Remember:** The same stability test survives when energy and entropy trade places.
+**Remember:** When entropy S(E,x) increases strictly with energy E, the inverse energy function E(S,x) gives the energy where entropy equals S.
 
 *Makes the theorem clean to state or prove.* MSC 80A05 (Foundations of thermodynamics and heat transfer). arXiv cond-mat.stat-mech. Level 3: graduate.
 
@@ -353,7 +353,7 @@
 
 ### Exergy measures lost useful work
 
-**Remember:** Each unit of entropy generated costs T₀ units of useful work.
+**Remember:** Exergy of a closed, fixed-composition system at rest is U + P₀V − T₀S minus its equilibrium value with surroundings at P₀ and T₀.
 
 *True by definition.* MSC 80A10 (Classical and relativistic thermodynamics). arXiv physics.class-ph. Level 3: graduate.
 
@@ -371,7 +371,7 @@
 
 ### Entropy forces give transport positivity
 
-**Remember:** Use the entropy gradient so production becomes a quadratic form.
+**Remember:** For a conserved flux crossing unit area per time, its thermodynamic force is the gradient of entropy density's derivative with respect to its density.
 
 *True by definition.* MSC 80A17 (Thermodynamics of continua). arXiv cond-mat.stat-mech. Level 3: graduate.
 
@@ -389,7 +389,7 @@
 
 ### A common tangent gives equal areas
 
-**Remember:** A straight coexistence segment cancels the two pressure areas.
+**Remember:** The convex envelope of molar Helmholtz energy f(v) is the largest convex function below f(v), giving a straight tangent segment across coexistence.
 
 *True by definition.* MSC 80A22 (Stefan problems, phase changes, etc.). arXiv cond-mat.stat-mech. Level 3: graduate.
 
@@ -405,7 +405,7 @@
 
 ### Chemical potential drives phase separation
 
-**Remember:** Let concentration flow down the derivative of its free energy.
+**Remember:** For free energy E(c) = ∫\[f(c) + κ\|∇c\|²/2\] dV of a periodic concentration c, chemical potential μ = f′(c) − κΔc gives first-order change ∫μh dV.
 
 *True by definition.* MSC 80A22 (Stefan problems, phase changes, etc.). arXiv cond-mat.stat-mech. Level 3: graduate.
 
@@ -423,7 +423,7 @@
 
 ### Independent components fix phase counts
 
-**Remember:** Count independent chemical amounts, not names on the reaction list.
+**Remember:** The number of components C is the fewest independent constituents expressing every phase's composition, equaling S − R for S species and R independent reactions.
 
 *Rules out counterexamples.* MSC 80A22 (Stefan problems, phase changes, etc.). arXiv cond-mat.stat-mech. Level 3: graduate.
 
@@ -439,7 +439,7 @@
 
 ### Stored latent heat gives the interface law
 
-**Remember:** Count the heat of melting even when the temperature stays fixed.
+**Remember:** Enthalpy per unit volume is the conserved energy density of a melting material, jumping by the latent heat L from solid to liquid at the melting temperature.
 
 *True by definition.* MSC 80A22 (Stefan problems, phase changes, etc.). arXiv physics.class-ph. Level 3: graduate.
 
@@ -455,7 +455,7 @@
 
 ### Heat polynomials satisfy diffusion automatically
 
-**Remember:** Expand a solution of the heat equation; each coefficient is one too.
+**Remember:** The nth heat polynomial is n! times the coefficient of zⁿ in the power series expansion of exp(zx + z²t).
 
 *True by definition.* MSC 80A23 (Inverse problems in thermodynamics and heat transfer). arXiv math.NA, math-ph. Level 3: graduate.
 
@@ -474,7 +474,7 @@
 
 ### Adiabatic comparisons calibrate entropy
 
-**Remember:** Calibrate entropy with fractions of two ordered reference states.
+**Remember:** Using adiabatic weight-only reachability X ≺ Y and reference states A ≺ B, entropy S(X) is the supremum of λ where (1 − λ)A + λB can reach X.
 
 *Makes the theorem clean to state or prove.* MSC 80A05 (Foundations of thermodynamics and heat transfer). arXiv cond-mat.stat-mech. Level 4: research.
 
@@ -492,7 +492,7 @@
 
 ### Freezing time smooths front jumps
 
-**Remember:** A jump in position becomes a flat interval in freezing time.
+**Remember:** The freezing time s(x) is the first time the freezing front reaches or passes position x, turning front jumps into flat stretches.
 
 *Makes the theorem clean to state or prove.* MSC 80A22 (Stefan problems, phase changes, etc.). arXiv math.AP, math.PR. Level 4: research.
 
@@ -510,7 +510,7 @@
 
 ### Integrated heat reveals melting regions
 
-**Remember:** Time integration turns a moving melted region into a positivity set.
+**Remember:** The integrated temperature w(t,x) integrates temperature above melting at x from time 0 to t, making the melted region the set w &gt; 0.
 
 *Makes the theorem clean to state or prove.* MSC 80A22 (Stefan problems, phase changes, etc.). arXiv math.AP, math.PR. Level 4: research.
 

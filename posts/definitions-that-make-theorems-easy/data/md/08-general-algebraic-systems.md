@@ -1,6 +1,6 @@
 ### Constants make maps preserve units
 
-**Remember:** A unit is an operation with no inputs.
+**Remember:** A nullary operation takes no inputs and names a constant, and a homomorphism preserves every operation, including nullary constants.
 
 *Rules out counterexamples.* MSC 08A05 (Structure theory of algebraic structures). arXiv math.RA. Level 2: later undergraduate.
 
@@ -18,7 +18,7 @@
 
 ### Compatible equivalences give algebra quotients
 
-**Remember:** Do the operation on representatives, then take the class.
+**Remember:** A congruence on an algebra is an equivalence relation preserved by every operation, sending equivalent inputs to equivalent outputs.
 
 *Rules out counterexamples.* MSC 08A30 (Subalgebras, congruence relations). arXiv math.LO. Level 2: later undergraduate.
 
@@ -36,7 +36,7 @@
 
 ### Quasi-identities capture cancellation
 
-**Remember:** An equation may require other equations as hypotheses.
+**Remember:** A quasi-identity is an implication saying that whenever a finite list of equations holds for an assignment, another equation holds.
 
 *Makes the theorem clean to state or prove.* MSC 08C15 (Quasivarieties). arXiv math.RA. Level 2: later undergraduate.
 
@@ -52,7 +52,7 @@
 
 ### Torsion-free groups need quasi-identities
 
-**Remember:** Torsion-free means xⁿ = 1 implies x = 1.
+**Remember:** A quasi-identity says a finite list of equations implies another; a quasivariety is defined by quasi-identities, and a variety by hypothesis-free identities.
 
 *Makes the theorem clean to state or prove.* MSC 08C15 (Quasivarieties), 03C05. arXiv math.LO. Level 2: later undergraduate.
 
@@ -68,7 +68,7 @@
 
 ### Finitary closure makes subalgebra lattices algebraic
 
-**Remember:** Finite generators give the compact elements of the subalgebra lattice.
+**Remember:** A closure c is finitary when c(A) is the union of c(F) over finite F ⊆ A; a complete lattice is algebraic when every element joins compact elements lying below finite subjoins.
 
 *True by definition.* MSC 08A30 (Subalgebras, congruence relations), 06B23. arXiv math.RA. Level 3: graduate.
 
@@ -88,7 +88,7 @@
 
 ### Finite paths compute congruence joins
 
-**Remember:** Related in the join means linked by a finite chain.
+**Remember:** The join of congruences is the least congruence containing them all, while the path description links two elements by a finite chain of steps from those congruences.
 
 *True by definition.* MSC 08A30 (Subalgebras, congruence relations). arXiv math.RA. Level 3: graduate.
 
@@ -104,7 +104,7 @@
 
 ### Discriminators build all finite operations
 
-**Remember:** One equality test builds the whole lookup table.
+**Remember:** A finite algebra is polynomially complete when every finitary operation is built from variables, constants, and operations; the discriminator d(x, y, z) returns z if x = y, else x.
 
 *True by definition.* MSC 08A40 (Operations and polynomials in algebraic structures, primal algebras). arXiv math.LO. Level 3: graduate.
 
@@ -120,7 +120,7 @@
 
 ### Free generators recover natural operations
 
-**Remember:** Apply the operation to the free generators to read its term.
+**Remember:** On an equationally defined variety, a natural n-input operation assigns an n-ary function f<sub>A</sub> to each algebra A satisfying h(f<sub>A</sub>(a)) = f<sub>B</sub>(h(a)) for every homomorphism h.
 
 *True by definition.* MSC 08A40 (Operations and polynomials in algebraic structures, primal algebras). arXiv math.LO. Level 3: graduate.
 
@@ -136,7 +136,7 @@
 
 ### Majority operations reconstruct from pairs
 
-**Remember:** Three witnesses that miss different coordinates recover the full tuple.
+**Remember:** A majority operation returns the shared value when two of three inputs agree, and preserves a relation by keeping coordinatewise applications on three tuples in the relation.
 
 *Rules out counterexamples.* MSC 08A40 (Operations and polynomials in algebraic structures, primal algebras). arXiv cs.CC, math.LO. Level 3: graduate.
 
@@ -154,7 +154,7 @@
 
 ### Term equivalence preserves subalgebras, congruences and endomorphisms
 
-**Remember:** Same term operations give the same subalgebras, congruences and endomorphisms.
+**Remember:** Two algebras on one set are term equivalent when each basic operation of either is a term operation of the other, built from basic operations and projections.
 
 *True by definition.* MSC 08A40 (Operations and polynomials in algebraic structures, primal algebras), 08A30. arXiv math.RA, math.LO. Level 3: graduate.
 
@@ -170,7 +170,7 @@
 
 ### Matching endpoints lets graph limits carry composition
 
-**Remember:** Composable means endpoints match, so compose each coordinate separately.
+**Remember:** An essentially algebraic theory has operations defined only where inputs satisfy given equations, like category composition requiring matching target and source.
 
 *Makes the theorem clean to state or prove.* MSC 08A55 (Partial algebras). arXiv math.CT, math.LO. Level 3: graduate.
 
@@ -186,7 +186,7 @@
 
 ### Pp-definitions are reductions between constraint problems
 
-**Remember:** A pp-formula is a gadget, so pp-definable means reducible.
+**Remember:** A pp formula uses ∧, ∃, =, and relations; a promise template A → B pp-defines (A′, B′) on the same domains when one pp formula per new relation defines it in A′ from A and B′ from B.
 
 *True by definition. Confidence: medium.* MSC 08A70 (Applications of universal algebra in computer science), 03C13, 68Q25. arXiv cs.CC, cs.LO. Level 3: graduate.
 
@@ -205,7 +205,7 @@
 
 ### A Mal'cev operation makes congruences permute and the congruence lattice modular
 
-**Remember:** Cancel either repeated adjacent pair to return the remaining argument.
+**Remember:** A Mal'cev term is a ternary term t satisfying t(x, y, y) = x and t(x, x, y) = y for all x and y.
 
 *True by definition.* MSC 08B05 (Equational logic, Mal'tsev conditions), 08B10. arXiv math.RA. Level 3: graduate.
 
@@ -223,7 +223,7 @@
 
 ### Equations force varieties to contain products, so fields fail
 
-**Remember:** Equations hold in a product whenever they hold in every factor.
+**Remember:** An identity is a universally satisfied equation between terms, and a variety is the class of all algebras of a fixed signature satisfying given identities.
 
 *True by definition.* MSC 08B05 (Equational logic, Mal'tsev conditions). arXiv math.RA, math.LO. Level 3: graduate.
 
@@ -241,7 +241,7 @@
 
 ### Free quotients encode equational consequences
 
-**Remember:** Identify the assumptions, then check equality in the resulting algebra.
+**Remember:** In a quasivariety, the algebra presented by generators X and equations Σ is the free algebra on X modulo the least congruence forcing Σ with quotient in the quasivariety.
 
 *True by definition.* MSC 08B05 (Equational logic, Mal'tsev conditions). arXiv math.LO. Level 3: graduate.
 
@@ -259,7 +259,7 @@
 
 ### Malcev terms make reflexive relations equivalences
 
-**Remember:** The middle input cancels to reverse or join related pairs.
+**Remember:** A Malcev term p satisfies p(x, x, z) = z and p(x, z, z) = x, and a compatible relation is closed coordinatewise under all operations.
 
 *Rules out counterexamples.* MSC 08B05 (Equational logic, Mal'tsev conditions). arXiv math.RA. Level 3: graduate.
 
@@ -275,7 +275,7 @@
 
 ### Profinite powers detect finite groups
 
-**Remember:** x to the n factorial tests whether x has an inverse.
+**Remember:** In a finite monoid, the ω-power of x is the eventual value of x raised to n! for large n, and profinite identities allow ω-powers alongside ordinary words.
 
 *Makes the theorem clean to state or prove.* MSC 08B05 (Equational logic, Mal'tsev conditions). arXiv math.RA. Level 3: graduate.
 
@@ -295,7 +295,7 @@
 
 ### Distributivity rules out skew congruences
 
-**Remember:** Distributivity splits every congruence into one test per coordinate.
+**Remember:** The congruences of an algebra are distributive when C ∩ (D ∨ E) = (C ∩ D) ∨ (C ∩ E) for all congruences C, D, E, where D ∨ E is the least congruence containing both.
 
 *Rules out counterexamples. Confidence: medium.* MSC 08B10 (Congruence modularity, congruence distributivity). arXiv math.RA. Level 3: graduate.
 
@@ -313,7 +313,7 @@
 
 ### Majority terms make congruences distributive
 
-**Remember:** Majority pulls every vertex of a path into the endpoints' class.
+**Remember:** A majority term returns x whenever two of three inputs equal x, while the join S ∨ T links elements by a finite path of steps in S or T.
 
 *Rules out counterexamples.* MSC 08B10 (Congruence modularity, congruence distributivity). arXiv math.RA. Level 3: graduate.
 
@@ -331,7 +331,7 @@
 
 ### Closure under subalgebras and products gives free algebras
 
-**Remember:** The free algebra is the generated part of a product of models.
+**Remember:** A free algebra on S in a class K is an F ∈ K with a map i : S → F such that every assignment S → A into A ∈ K extends uniquely along i to a homomorphism F → A.
 
 *True by definition. Confidence: medium.* MSC 08B20 (Free algebras), 08C15. arXiv math.RA, math.LO. Level 3: graduate.
 
@@ -349,7 +349,7 @@
 
 ### Finite algebras generate locally finite varieties
 
-**Remember:** Finitely many inputs and outputs give finitely many term functions.
+**Remember:** The variety generated by an algebra A is the class of all algebras satisfying every equation that holds in A.
 
 *True by definition.* MSC 08B20 (Free algebras). arXiv math.RA. Level 3: graduate.
 
@@ -367,7 +367,7 @@
 
 ### Free Steiner generators extend bijections
 
-**Remember:** Extend a bijection and its inverse from the free generators.
+**Remember:** A Steiner quasigroup has a commutative product with xx = x and x(xy) = y, and a generating set is free when every assignment into one extends uniquely to a homomorphism.
 
 *True by definition.* MSC 08B20 (Free algebras). arXiv math.LO. Level 3: graduate.
 
@@ -385,7 +385,7 @@
 
 ### Pairing makes finite free bases interchangeable
 
-**Remember:** One free generator supplies two free coordinates.
+**Remember:** A Jónsson–Tarski algebra has a bijective pairing operation with two coordinate operations, and free generator maps extend uniquely.
 
 *True by definition.* MSC 08B20 (Free algebras). arXiv math.RA. Level 3: graduate.
 
@@ -401,7 +401,7 @@
 
 ### Terminating decomposition makes magmas free
 
-**Remember:** Split uniquely and stop, and you recover the whole tree.
+**Remember:** A magma is uniquely decomposable if products determine both factors, and well founded if every element builds finitely from non-products.
 
 *Rules out counterexamples.* MSC 08B20 (Free algebras). arXiv math.RA. Level 3: graduate.
 
@@ -419,7 +419,7 @@
 
 ### Common sections make set coequalizers work
 
-**Remember:** A common section lets each step change one input, others fixed.
+**Remember:** A reflexive pair f, g shares a section s with fs = gs = id<sub>B</sub>, and its coequalizer is the most general quotient merging every f(a) with g(a).
 
 *Rules out counterexamples.* MSC 08B25 (Products, amalgamated products, and other kinds of limits and colimits). arXiv math.CT, math.RA. Level 3: graduate.
 
@@ -435,7 +435,7 @@
 
 ### Malcev terms match quotient classes
 
-**Remember:** Three corners force the fourth, so each quotient class has a matching class.
+**Remember:** A subdirect product of A and B is a subalgebra of A × B with onto projections, and a Malcev variety has a term p with p(x,x,z) = z and p(x,z,z) = x.
 
 *Makes the theorem clean to state or prove.* MSC 08B26 (Subdirect products and subdirect irreducibility). arXiv math.RA. Level 3: graduate.
 
@@ -451,7 +451,7 @@
 
 ### One pair detects subdirect irreducibility
 
-**Remember:** One distinct pair that every proper quotient merges.
+**Remember:** A nontrivial algebra is subdirectly irreducible when it has a least congruence strictly above equality, so every product embedding onto each factor has an injective projection.
 
 *True by definition.* MSC 08B26 (Subdirect products and subdirect irreducibility). arXiv math.LO. Level 3: graduate.
 
@@ -469,7 +469,7 @@
 
 ### Subdirect factors detect equations
 
-**Remember:** To test an equation, test the algebras that cannot split further.
+**Remember:** A subdirect product is a subalgebra of a product onto each factor, and a nontrivial algebra is subdirectly irreducible if every such representation has an injective coordinate map.
 
 *Makes the theorem clean to state or prove.* MSC 08B26 (Subdirect products and subdirect irreducibility). arXiv math.LO. Level 3: graduate.
 
@@ -487,7 +487,7 @@
 
 ### Free retracts lift through surjections
 
-**Remember:** Lift the free generators, then restrict along the embedding.
+**Remember:** P is a retract of F if ri = id<sub>P</sub> for homomorphisms i: P → F and r: F → P, and P lifts maps through surjections if every g: P → C factors as qh through any surjection q: B → C.
 
 *True by definition.* MSC 08B30 (Injectives, projectives). arXiv math.LO. Level 3: graduate.
 
@@ -503,7 +503,7 @@
 
 ### Regular epimorphisms recover algebra surjections
 
-**Remember:** A universal quotient cannot have a proper image.
+**Remember:** A regular epimorphism is a coequalizer e of some parallel pair u, v, meaning eu = ev and every h with hu = hv factors uniquely as h = h′e.
 
 *Rules out counterexamples.* MSC 08C05 (Categories of algebras). arXiv math.RA. Level 3: graduate.
 
@@ -519,7 +519,7 @@
 
 ### Relative congruences keep quotients torsion-free
 
-**Remember:** Only congruences whose quotient stays in the class count.
+**Remember:** A quasivariety is a class defined by finite-premise equational implications, and a congruence is relative to it when its quotient stays in the class.
 
 *Rules out counterexamples.* MSC 08C15 (Quasivarieties). arXiv math.LO. Level 3: graduate.
 
@@ -535,7 +535,7 @@
 
 ### Clone inclusions detect formula definability
 
-**Remember:** Polymorphisms preserve whatever the formulas build, witnesses included.
+**Remember:** A polymorphism preserves every basic relation coordinatewise, and a primitive positive formula is built from basic relations, equality, and falsity using ∧ and ∃.
 
 *Makes the theorem clean to state or prove.* MSC 08A40 (Operations and polynomials in algebraic structures, primal algebras). arXiv math.LO. Level 4: research.
 
@@ -553,7 +553,7 @@
 
 ### Alternating polymorphisms characterize affine integer programming
 
-**Remember:** Behave like an alternating sum: shuffle same signs, cancel pairs.
+**Remember:** For odd L ≥ 3, an alternating polymorphism Hᴸ → H̃ is a homomorphism invariant under permuting odd or even positions and replacing equal last inputs by another equal pair.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 08A70 (Applications of universal algebra in computer science), 08A40, 68Q25. arXiv cs.CC, math.RA. Level 4: research.
 
@@ -572,7 +572,7 @@
 
 ### Cyclic polymorphisms decide the CSP dichotomy
 
-**Remember:** Rotate every argument one place without changing the answer.
+**Remember:** A cyclic polymorphism of A is a coordinatewise relation-preserving map f: Aⁿ → A satisfying f(x₁, …, xₙ) = f(x₂, …, xₙ, x₁).
 
 *Makes the theorem clean to state or prove.* MSC 08A70 (Applications of universal algebra in computer science), 08A40, 68Q25. arXiv cs.CC, math.RA. Level 4: research.
 
@@ -592,7 +592,7 @@
 
 ### Minion homomorphisms are exactly gadget reductions
 
-**Remember:** Renaming variables, then mapping, equals mapping, then renaming.
+**Remember:** A minion is a set of operations closed under variable-reassignment minors, and a minion homomorphism preserves input count and commutes with minors.
 
 *Makes the theorem clean to state or prove.* MSC 08A70 (Applications of universal algebra in computer science), 08A40, 68Q25. arXiv cs.CC, math.RA. Level 4: research.
 
@@ -611,7 +611,7 @@
 
 ### Named constants force idempotent polymorphisms
 
-**Remember:** Each named singleton forces the all-a input to return a.
+**Remember:** A finite structure C is a core if every self-homomorphism is bijective, naming constants adds each {a}, and a polymorphism preserves every basic relation coordinatewise.
 
 *Rules out counterexamples.* MSC 08A70 (Applications of universal algebra in computer science). arXiv math.LO. Level 4: research.
 
@@ -627,7 +627,7 @@
 
 ### Constant terms select unique idempotents
 
-**Remember:** A constant expression that fixes each idempotent leaves room for just one.
+**Remember:** An equational variety is polarized if one unary term t(x) is constant on every member with an idempotent value, fixed by every operation on all-equal inputs.
 
 *Makes the theorem clean to state or prove.* MSC 08B05 (Equational logic, Mal'tsev conditions). arXiv math.RA. Level 4: research.
 
@@ -645,7 +645,7 @@
 
 ### Filters in residuated lattices are ideals of subtractive varieties
 
-**Remember:** A 1-ideal absorbs every term that returns 1 on inputs 1.
+**Remember:** A 1-ideal contains 1 and is closed under t(x,y) for y in the set whenever t(x,1) = 1; a residuated-lattice filter is nonempty, upward closed, and product-closed.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 08B05 (Equational logic, Mal'tsev conditions), 08A30, 06F05. arXiv math.LO, math.RA. Level 4: research.
 
@@ -663,7 +663,7 @@
 
 ### Loop identities force relation loops
 
-**Remember:** Apply the same expression to both ends of the edges.
+**Remember:** A loop condition seeks a term with t(x₁,…,xₙ) = t(y₁,…,yₙ) along pattern-graph edges xᵢ → yᵢ, and a digraph on an algebra is compatible if operations preserve edges coordinatewise.
 
 *Makes the theorem clean to state or prove.* MSC 08B05 (Equational logic, Mal'tsev conditions). arXiv math.LO. Level 4: research.
 
@@ -681,7 +681,7 @@
 
 ### Malcev theories are exactly those whose simplicial algebras are Kan
 
-**Remember:** A Malcev term cancels a repeated pair at either end.
+**Remember:** A theory is Malcev if some term satisfies p(x,x,y) = y and p(x,y,y) = x, and a simplicial set is Kan if every horn in positive dimension extends to a full simplex.
 
 *Makes the theorem clean to state or prove.* MSC 08B05 (Equational logic, Mal'tsev conditions), 18N50. arXiv math.AT, math.RA. Level 4: research.
 
@@ -699,7 +699,7 @@
 
 ### Size bounds give rewriting tables
 
-**Remember:** Finitely many generated algebras, so finitely many terms to tabulate.
+**Remember:** A pseudovariety of finite algebras is closed under quotients, subalgebras, and finite products, and uniformly locally finite when k-generated subalgebra size is bounded purely by k.
 
 *Makes the theorem clean to state or prove.* MSC 08B05 (Equational logic, Mal'tsev conditions). arXiv math.LO. Level 4: research.
 
@@ -717,7 +717,7 @@
 
 ### Absorbing polynomials make commutators symmetric
 
-**Remember:** The absorbing pairs ignore the order of the congruences.
+**Remember:** A polynomial f absorbs a if f(x) = f(a) whenever x shares a coordinate with a, and the higher commutator of α₁,…,α<sub>k</sub> is generated by (f(a),f(b)) with f absorbing a and (aᵢ,bᵢ) ∈ αᵢ.
 
 *True by definition.* MSC 08B10 (Congruence modularity, congruence distributivity). arXiv math.RA. Level 4: research.
 
@@ -735,7 +735,7 @@
 
 ### Distributivity bounds irreducible factor sizes
 
-**Remember:** Distributivity keeps irreducible members inside images of the finite generators.
+**Remember:** A congruence-distributive variety has distributive congruence lattices; a nontrivial algebra is subdirectly irreducible if any onto-factor product embedding has an injective projection.
 
 *Makes the theorem clean to state or prove.* MSC 08B26 (Subdirect products and subdirect irreducibility). arXiv math.RA. Level 4: research.
 
@@ -755,7 +755,7 @@
 
 ### Equational Noetherianity yields separating maps
 
-**Remember:** Finitely many equations suffice, so each distinct pair has a separating map.
+**Remember:** A class K of algebras is equationally Noetherian if every system of equations in finitely many variables has a finite subsystem with the same solutions in every member of K.
 
 *True by definition.* MSC 08C15 (Quasivarieties), 08A45. arXiv math.RA. Level 4: research.
 
@@ -773,7 +773,7 @@
 
 ### Free algebras give structural cores
 
-**Remember:** Generate from the free algebra and keep the same free algebra.
+**Remember:** A quasivariety is defined by finite-premise equational implications, and is structurally complete if no smaller quasivariety contains its countably infinitely generated free algebra.
 
 *True by definition.* MSC 08C15 (Quasivarieties). arXiv math.LO. Level 4: research.
 

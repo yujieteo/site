@@ -1,6 +1,6 @@
 ### Lange's inertial frames make Newton's first law partly a definition
 
-**Remember:** Three straight throws define the frame; the rest is physics.
+**Remember:** In Lange's sense, an inertial frame is one in which three free particles thrown from one point in non-coplanar directions all move in straight lines.
 
 *True by definition. Confidence: medium.* MSC 70A05 (Axiomatics, foundations), 01A55. arXiv physics.class-ph, physics.hist-ph. Level 1: early undergraduate.
 
@@ -16,7 +16,7 @@
 
 ### Mass centers follow net force
 
-**Remember:** Weight each position by mass, and mass times acceleration becomes force.
+**Remember:** The center of mass of a system of particles is the mass-weighted average of their positions.
 
 *True by definition.* MSC 70F10 (n-body problems). arXiv physics.class-ph. Level 1: early undergraduate.
 
@@ -32,7 +32,7 @@
 
 ### Defining conservative forces by path independence makes potential energy exist
 
-**Remember:** Path-independent work is exactly what a potential energy needs.
+**Remember:** A force field is conservative when the work it does moving a particle between any two points is independent of the path.
 
 *True by definition.* MSC 70H33 (Symmetries and conservation laws, reverse symmetries, invariant manifolds and their bifurcations, reduction for problems in Hamiltonian and Lagrangian mechanics), 70G45. arXiv physics.class-ph. Level 1: early undergraduate.
 
@@ -48,7 +48,7 @@
 
 ### The damping ratio gives one threshold for oscillations
 
-**Remember:** Drag as a fraction of critical drag; one is the threshold.
+**Remember:** For mass m &gt; 0, stiffness k &gt; 0, and drag −cq̇ with c ≥ 0, the damping ratio ζ = c/(2√(km)) divides the drag coefficient by the critical value 2√(km).
 
 *Makes the theorem clean to state or prove.* MSC 70J30 (Free motions in linear vibration theory). arXiv math-ph. Level 1: early undergraduate.
 
@@ -64,7 +64,7 @@
 
 ### Inertia operators reveal principal axes
 
-**Remember:** Diagonalize the inertia operator to find the spin axes.
+**Remember:** About a fixed point, the symmetric inertia operator I maps angular velocity to angular momentum, and a principal axis is a line through that point along an eigenvector of I.
 
 *True by definition.* MSC 70E15 (Free motion of a rigid body), 70B10. arXiv physics.class-ph. Level 2: later undergraduate.
 
@@ -80,7 +80,7 @@
 
 ### Poinsot’s ellipsoid rolls without slipping
 
-**Remember:** Spin vector on the energy ellipsoid; momentum fixes the tangent plane.
+**Remember:** The inertia ellipsoid of a rigid body at its center of mass is the set of vectors u satisfying u·Iu = 2T, where I is the inertia operator and T is rotational kinetic energy.
 
 *Makes the theorem clean to state or prove.* MSC 70E15 (Free motion of a rigid body), 70G45. arXiv physics.class-ph. Level 2: later undergraduate.
 
@@ -96,7 +96,7 @@
 
 ### Mass centers give parallel axis shifts
 
-**Remember:** Shift from the mass center and the cross term vanishes.
+**Remember:** The center of mass makes mass-weighted displacements sum to zero, and the moment of inertia about an axis sums each mass times its squared distance to that axis.
 
 *True by definition.* MSC 70E99 (Dynamics of a rigid body and of multibody systems). arXiv physics.class-ph. Level 2: later undergraduate.
 
@@ -112,7 +112,7 @@
 
 ### Effective potential makes a circular orbit a radial equilibrium
 
-**Remember:** Add turning energy to the potential; circles sit at its flat points.
+**Remember:** For mass m in a central potential V(r) with angular momentum magnitude ℓ, the effective potential is U(r) = V(r) + ℓ²/(2mr²).
 
 *Makes the theorem clean to state or prove.* MSC 70F05 (Two-body problems), 70H03. arXiv math-ph. Level 2: later undergraduate.
 
@@ -128,7 +128,7 @@
 
 ### Kepler velocity traces a circle
 
-**Remember:** Pin the velocity arrows at one point; their tips draw a circle.
+**Remember:** The hodograph of a motion is the curve traced by the tip of its velocity vector when the vector's tail is fixed at the origin.
 
 *Makes the theorem clean to state or prove.* MSC 70F05 (Two-body problems), 70F15. arXiv physics.class-ph. Level 2: later undergraduate.
 
@@ -146,7 +146,7 @@
 
 ### Reciprocal radius linearizes Kepler orbits
 
-**Remember:** Flip the radius and use the angle as clock: a linear equation.
+**Remember:** Describing a central-force orbit via reciprocal radius u = 1/r as a function of polar angle θ replaces time via angular momentum h per unit mass, dθ/dt = hu².
 
 *Makes the theorem clean to state or prove.* MSC 70F05 (Two-body problems), 70F15. arXiv physics.class-ph, math-ph. Level 2: later undergraduate.
 
@@ -162,7 +162,7 @@
 
 ### Reduced mass makes two bodies one
 
-**Remember:** Inverse masses add, so two bodies act as one.
+**Remember:** For two particles of constant positive masses m₁ and m₂, separation r is first minus second position and reduced mass μ satisfies 1/μ = 1/m₁ + 1/m₂.
 
 *True by definition.* MSC 70F05 (Two-body problems). arXiv physics.class-ph. Level 2: later undergraduate.
 
@@ -178,7 +178,7 @@
 
 ### Rotating coordinates give Jacobi’s constant
 
-**Remember:** Rotate with the pair, and the Hamiltonian stops depending on time.
+**Remember:** In coordinates rotating with the two circling bodies of the restricted three-body problem, Jacobi's constant is minus twice the Hamiltonian per unit test mass.
 
 *True by definition.* MSC 70F07 (Three-body problems), 70H33. arXiv physics.class-ph, math.DS. Level 2: later undergraduate.
 
@@ -194,7 +194,7 @@
 
 ### Bounded virials give energy averages
 
-**Remember:** Sum position dot momentum; a bounded quantity has zero average rate.
+**Remember:** The virial G of a system of particles is the sum over all particles of position dotted with momentum.
 
 *Makes the theorem clean to state or prove.* MSC 70F10 (n-body problems), 70H33. arXiv physics.class-ph, math-ph. Level 2: later undergraduate.
 
@@ -212,7 +212,7 @@
 
 ### Central configurations scale without changing shape
 
-**Remember:** One shared inward factor lets one scale govern every body.
+**Remember:** In a central configuration, every body's gravitational acceleration equals one common negative multiple of its displacement from the center of mass.
 
 *Makes the theorem clean to state or prove.* MSC 70F10 (n-body problems). arXiv physics.class-ph, math.DS. Level 2: later undergraduate.
 
@@ -228,7 +228,7 @@
 
 ### Mass centers split kinetic energy
 
-**Remember:** Relative velocities have zero total momentum, so the kinetic energies add.
+**Remember:** For particles of constant positive mass, the center of mass moves at the mass-weighted mean velocity V, and each particle's relative velocity is its velocity minus V.
 
 *True by definition.* MSC 70F10 (n-body problems). arXiv physics.class-ph. Level 2: later undergraduate.
 
@@ -244,7 +244,7 @@
 
 ### Angular momentum as a cross product gives Kepler’s area law
 
-**Remember:** The radius sweeps out area at a rate proportional to angular momentum.
+**Remember:** The angular momentum of a particle of fixed mass m about a center is L = r × p, where r is position from the center and p is mass times velocity.
 
 *True by definition. Confidence: medium.* MSC 70F15 (Celestial mechanics), 70F05. arXiv physics.class-ph, math-ph. Level 2: later undergraduate.
 
@@ -262,7 +262,7 @@
 
 ### Eccentric anomaly gives orbital time
 
-**Remember:** Use the circle’s angle to measure the ellipse’s swept area.
+**Remember:** On the major-axis auxiliary circle of a noncircular Kepler ellipse, eccentric anomaly E is the center angle along motion from closest approach to the point squeezing onto the body.
 
 *True by definition.* MSC 70F15 (Celestial mechanics). arXiv astro-ph.EP. Level 2: later undergraduate.
 
@@ -278,7 +278,7 @@
 
 ### Eccentricity vectors include circles
 
-**Remember:** A circular orbit has a zero eccentricity vector, with no preferred direction.
+**Remember:** In the Newtonian two-body problem with μ equal to the gravitational constant times combined mass, the eccentricity vector is e = (v × (r × v))/μ − r/\|r\| for r ≠ 0.
 
 *Makes the theorem clean to state or prove.* MSC 70F15 (Celestial mechanics). arXiv astro-ph.EP. Level 2: later undergraduate.
 
@@ -294,7 +294,7 @@
 
 ### Homogeneous constraints conserve mechanical energy
 
-**Remember:** Actual velocity is allowed, so the reaction does no work.
+**Remember:** A homogeneous linear velocity constraint confines velocities at each position to a vector subspace, and an ideal reaction force does zero work on every vector in that subspace.
 
 *Rules out counterexamples.* MSC 70F25 (Nonholonomic systems related to the dynamics of a system of particles), 70H33. arXiv physics.class-ph. Level 2: later undergraduate.
 
@@ -310,7 +310,7 @@
 
 ### Generalized momentum makes cyclic coordinates yield constants
 
-**Remember:** No dependence on position means no change in its momentum.
+**Remember:** A coordinate q is cyclic when the Lagrangian L is independent of q though possibly dependent on q̇, and its generalized momentum is ∂L/∂q̇.
 
 *True by definition.* MSC 70H03 (Lagrange's equations), 70H33. arXiv math-ph. Level 2: later undergraduate.
 
@@ -326,7 +326,7 @@
 
 ### Stationary action ignores total time derivatives at fixed endpoints
 
-**Remember:** A total derivative changes the action only by a fixed endpoint term.
+**Remember:** The action integrates a Lagrangian of position, velocity, and time over time, and a motion has zero first variation of action at fixed endpoint times and positions.
 
 *True by definition.* MSC 70H03 (Lagrange's equations), 70H25. arXiv physics.class-ph, math-ph. Level 2: later undergraduate.
 
@@ -342,7 +342,7 @@
 
 ### Independent momentum variations give Hamilton's equations
 
-**Remember:** Vary momentum and position separately to get one equation from each.
+**Remember:** For a smooth Hamiltonian H, the phase space action ∫(p·q̇ − H(t,q,p)) dt is a function of two independent paths, position q and momentum p.
 
 *True by definition.* MSC 70H05 (Hamilton's equations). arXiv math-ph. Level 2: later undergraduate.
 
@@ -358,7 +358,7 @@
 
 ### Poisson brackets test conservation without solving for trajectories
 
-**Remember:** The bracket is the change from motion; add the explicit time change.
+**Remember:** The Poisson bracket {F, H} of functions of positions qᵢ, momenta pᵢ, and possibly time is the sum over i of ∂F/∂qᵢ·∂H/∂pᵢ − ∂F/∂pᵢ·∂H/∂qᵢ.
 
 *Makes the theorem clean to state or prove.* MSC 70H05 (Hamilton's equations), 70H33. arXiv math-ph. Level 2: later undergraduate.
 
@@ -374,7 +374,7 @@
 
 ### The velocity Legendre transform gives both Hamilton equations
 
-**Remember:** Trade velocity for momentum and the unwanted velocity derivatives cancel.
+**Remember:** When p = ∂L/∂v smoothly inverts for v, the Legendre transform of L(t,q,v) is the Hamiltonian H(t,q,p) = p·v − L(t,q,v) evaluated at that inverse v.
 
 *True by definition.* MSC 70H05 (Hamilton's equations), 70H03. arXiv math-ph. Level 2: later undergraduate.
 
@@ -390,7 +390,7 @@
 
 ### A generating function preserves Hamilton's equations through endpoint terms
 
-**Remember:** The old and new actions differ by a total derivative.
+**Remember:** A generating function F(t,q,Q) defines a smooth invertible change from (q, p) to (Q, P) via p = ∂F/∂q and P = −∂F/∂Q, with new Hamiltonian K = H + ∂F/∂t.
 
 *True by definition.* MSC 70H15 (Canonical and symplectic transformations for problems in Hamiltonian and Lagrangian mechanics), 70H05. arXiv math-ph. Level 2: later undergraduate.
 
@@ -406,7 +406,7 @@
 
 ### Stationary action includes motions that do not minimize it
 
-**Remember:** Motion needs zero first change, not least action.
+**Remember:** For mass m &gt; 0 in smooth potential V, the action integrates m\|q̇\|²/2 − V(q) over time, and stationary action means zero first derivative under every smooth fixed-end perturbation.
 
 *Makes the theorem clean to state or prove.* MSC 70H25 (Hamilton's principle), 70H03. arXiv math-ph. Level 2: later undergraduate.
 
@@ -422,7 +422,7 @@
 
 ### Stationary action makes Lagrange’s equations independent of position coordinates
 
-**Remember:** Renaming positions cannot change which paths make the action stationary.
+**Remember:** The action integrates a path's Lagrangian over time, and a stationary path has zero first variation of this integral under all small fixed-endpoint path changes.
 
 *True by definition. Confidence: medium.* MSC 70H25 (Hamilton's principle), 70H03. arXiv physics.class-ph, math-ph. Level 2: later undergraduate.
 
@@ -438,7 +438,7 @@
 
 ### Mass inner products separate vibration modes
 
-**Remember:** Use mass weights to make the vibration operator symmetric.
+**Remember:** The mass inner product of displacements u and v is uᵀMv for a symmetric positive definite mass matrix M.
 
 *True by definition.* MSC 70J10 (Modal analysis in linear vibration theory). arXiv physics.class-ph, math.DS. Level 2: later undergraduate.
 
@@ -454,7 +454,7 @@
 
 ### The Rayleigh quotient gives the lowest vibration frequency
 
-**Remember:** The lowest frequency squared is the least restoring energy per unit inertia.
+**Remember:** The vibration Rayleigh quotient of nonzero displacement u is (u·Ku)/(u·Mu) for symmetric positive definite stiffness K and mass M.
 
 *Makes the theorem clean to state or prove.* MSC 70J10 (Modal analysis in linear vibration theory). arXiv math-ph. Level 2: later undergraduate.
 
@@ -470,7 +470,7 @@
 
 ### Positive stiffness removes the drifting zero mode
 
-**Remember:** Zero stiffness can leave free drift instead of an oscillation.
+**Remember:** A symmetric stiffness matrix K is positive definite when u·Ku &gt; 0 for every nonzero displacement u.
 
 *Rules out counterexamples.* MSC 70J25 (Stability for problems in linear vibration theory), 70J10. arXiv math-ph. Level 2: later undergraduate.
 
@@ -486,7 +486,7 @@
 
 ### Inertia metrics make rotation geodesic
 
-**Remember:** Use rotational kinetic energy as the ruler for orientations.
+**Remember:** The inertia metric on SO(3) gives squared length ω·Iω to each velocity using body angular velocity ω and positive definite inertia I.
 
 *Makes the theorem clean to state or prove.* MSC 70E15 (Free motion of a rigid body), 70G45. arXiv physics.class-ph, math-ph. Level 3: graduate.
 
@@ -504,7 +504,7 @@
 
 ### Radial powers straighten zero-energy paths
 
-**Remember:** Rescale radius and angle, and the metric becomes a flat cone.
+**Remember:** For r⁻ᵅ times the punctured-plane Euclidean metric with 0 &lt; α &lt; 2, cone coordinates are ρ = rᶜ/c and φ = cθ mod 2πc where c = 1 − α/2.
 
 *Makes the theorem clean to state or prove.* MSC 70F05 (Two-body problems). arXiv math.DS, math.DG. Level 3: graduate.
 
@@ -522,7 +522,7 @@
 
 ### Jacobi energy bounds accessible regions
 
-**Remember:** Kinetic energy is never negative, so the potential stays below the constant.
+**Remember:** Jacobi energy per unit mass adds half the squared rotating-frame speed to the primaries' gravitational and centrifugal potentials.
 
 *True by definition.* MSC 70F07 (Three-body problems), 37N05. arXiv math.DS, astro-ph.EP. Level 3: graduate.
 
@@ -538,7 +538,7 @@
 
 ### Central configurations collapse without distortion
 
-**Remember:** One inward acceleration factor gives every body the same shrink rate.
+**Remember:** Distinct positive masses form a central configuration when every gravitational acceleration is one negative multiple of displacement from the center of mass.
 
 *Makes the theorem clean to state or prove.* MSC 70F15 (Celestial mechanics), 37N05. arXiv math.DS, astro-ph.EP. Level 3: graduate.
 
@@ -554,7 +554,7 @@
 
 ### Kepler collisions become oscillator paths
 
-**Remember:** Square the new coordinate and slow the physical clock near collision.
+**Remember:** The Levi-Civita transformation sets complex planar q = u², v = 2·conj(u)p, and dt/dτ = \|u\|², giving K = \|u\|²(H − E) at energy E.
 
 *Makes the theorem clean to state or prove.* MSC 70F16 (Collisions in celestial mechanics, regularization), 70F05. arXiv math.DS, physics.class-ph. Level 3: graduate.
 
@@ -572,7 +572,7 @@
 
 ### Moser coordinates reveal great circles
 
-**Remember:** Swap position and momentum to see the sphere.
+**Remember:** Moser coordinates for H = \|p\|²/2 − 1/\|q\| take x = p on the stereographic sphere and y = −q as a covector with Hamiltonian K = \|y\|(1 + \|x\|²)/2.
 
 *Makes the theorem clean to state or prove.* MSC 70F16 (Collisions in celestial mechanics, regularization). arXiv physics.class-ph. Level 3: graduate.
 
@@ -590,7 +590,7 @@
 
 ### Allowed symmetries conserve constrained momentum
 
-**Remember:** A symmetry keeps its momentum when its direction cannot feel the reaction.
+**Remember:** A Lagrangian-preserving one-parameter symmetry is horizontal when its orbit velocity at parameter zero is an allowed velocity at every position.
 
 *Rules out counterexamples.* MSC 70F25 (Nonholonomic systems related to the dynamics of a system of particles), 70H33. arXiv physics.class-ph, math-ph. Level 3: graduate.
 
@@ -608,7 +608,7 @@
 
 ### Contact geometry preserves zero energy
 
-**Remember:** Feed the field to itself: h changes in proportion to h.
+**Remember:** For contact form η with η ∧ (dη)ⁿ nowhere zero and Reeb field η(R) = 1, dη(R, ·) = 0, the contact Hamiltonian field X of h satisfies η(X) = −h and dη(X, ·) = dh − R(h)η.
 
 *True by definition.* MSC 70G45 (Differential geometric methods (tensors, connections, symplectic, Poisson, contact, Riemannian, nonholonomic, etc.) for problems in mechanics). arXiv math-ph, math.DG. Level 3: graduate.
 
@@ -624,7 +624,7 @@
 
 ### Rescaled contact forms give Reeb flows
 
-**Remember:** Divide the form by minus h, and X becomes its Reeb field.
+**Remember:** For a contact form η with Reeb field R and smooth h with contact Hamiltonian field X, the rescaled contact form where h ≠ 0 is β = −η/h.
 
 *True by definition.* MSC 70G45 (Differential geometric methods (tensors, connections, symplectic, Poisson, contact, Riemannian, nonholonomic, etc.) for problems in mechanics). arXiv math-ph, math.DG. Level 3: graduate.
 
@@ -640,7 +640,7 @@
 
 ### Regular Lagrangians give local momentum inverses
 
-**Remember:** Regular means the velocity Hessian is invertible everywhere.
+**Remember:** A smooth Lagrangian L is regular when its second velocity-derivative matrix is invertible everywhere, and its Legendre map sends velocity v to ∂L/∂v.
 
 *Rules out counterexamples.* MSC 70H03 (Lagrange's equations), 37J55. arXiv math.DS. Level 3: graduate.
 
@@ -656,7 +656,7 @@
 
 ### Characteristic lines determine Hamiltonian orbits
 
-**Remember:** The characteristic line pairs to zero with every surface tangent.
+**Remember:** On a hypersurface in a symplectic manifold, the characteristic line at a point is all v with ω(v, w) = 0 for every tangent w.
 
 *True by definition.* MSC 70H05 (Hamilton's equations). arXiv math.DS, math.DG. Level 3: graduate.
 
@@ -674,7 +674,7 @@
 
 ### Exterior powers preserve Hamiltonian volume
 
-**Remember:** Preserve the form and every exterior power survives.
+**Remember:** On a 2n-dimensional symplectic manifold with symplectic form Ω, the Liouville volume form is the n-fold exterior power Ωⁿ.
 
 *True by definition.* MSC 70H05 (Hamilton's equations), 37J06. arXiv math-ph, physics.class-ph. Level 3: graduate.
 
@@ -690,7 +690,7 @@
 
 ### Hyperregularity makes Hamiltonians single valued
 
-**Remember:** Local momentum inverses can disagree, but a global inverse cannot.
+**Remember:** A smooth Lagrangian L is hyperregular when its Legendre map to position and momentum ∂L/∂v has a smooth inverse on the whole cotangent bundle.
 
 *Rules out counterexamples.* MSC 70H05 (Hamilton's equations), 70H03. arXiv physics.class-ph, math.DS. Level 3: graduate.
 
@@ -706,7 +706,7 @@
 
 ### Regular levels exclude the upright pendulum equilibrium
 
-**Remember:** Check independence everywhere before calling a compact level a torus.
+**Remember:** For n smooth commuting integrals constant under each other's Hamiltonian flows, a common level is regular when their differentials are linearly independent everywhere on it.
 
 *Rules out counterexamples.* MSC 70H06 (Completely integrable systems and methods of integration for problems in Hamiltonian and Lagrangian mechanics), 37J35. arXiv math.DS, math-ph. Level 3: graduate.
 
@@ -722,7 +722,7 @@
 
 ### Fixing energy makes the return section symplectic
 
-**Remember:** Fixed energy erases the effect of different return times.
+**Remember:** A Poincaré section crosses the flow transversally in a regular energy surface, and its return map sends points to their next crossing where return time is smooth.
 
 *Rules out counterexamples. Confidence: medium.* MSC 70H12 (Periodic and almost periodic solutions for problems in Hamiltonian and Lagrangian mechanics), 37J11. arXiv math.DS, math-ph. Level 3: graduate.
 
@@ -738,7 +738,7 @@
 
 ### Discrete actions preserve the symplectic form
 
-**Remember:** One step’s action is a generating function, so the step is symplectic.
+**Remember:** A discrete Lagrangian L(q, Q) with invertible mixed-derivative matrix defines a local time step (q, p) ↦ (Q, P) by p = −∂L/∂q and P = ∂L/∂Q.
 
 *True by definition.* MSC 70H15 (Canonical and symplectic transformations for problems in Hamiltonian and Lagrangian mechanics). arXiv physics.class-ph. Level 3: graduate.
 
@@ -756,7 +756,7 @@
 
 ### Identity needs different generating coordinates
 
-**Remember:** Choose independent coordinates on the graph before integrating.
+**Remember:** When old and new positions q, Q coordinatize a canonical transformation's graph, a type-one generating function S(q, Q) satisfies p = ∂S/∂q and P = −∂S/∂Q.
 
 *Rules out counterexamples.* MSC 70H15 (Canonical and symplectic transformations for problems in Hamiltonian and Lagrangian mechanics), 37J11. arXiv math-ph, physics.class-ph. Level 3: graduate.
 
@@ -772,7 +772,7 @@
 
 ### Hamilton–Jacobi solutions give invariant graphs
 
-**Remember:** H constant on the graph keeps the flow on the graph.
+**Remember:** A smooth function S solves the stationary Hamilton–Jacobi equation when H is locally constant on the differential graph of points (q, dS(q)).
 
 *True by definition.* MSC 70H20 (Hamilton-Jacobi equations in mechanics), 37J35. arXiv math.DS, math.SG. Level 3: graduate.
 
@@ -788,7 +788,7 @@
 
 ### Hill regions exclude brake points
 
-**Remember:** Where all kinetic energy vanishes, the Jacobi metric vanishes too.
+**Remember:** At energy E with potential V, the Jacobi metric is 2(E − V) times the kinetic-energy metric, positive definite on the open Hill region V &lt; E.
 
 *Rules out counterexamples.* MSC 70H30 (Other variational principles in mechanics), 70F10. arXiv physics.class-ph, math.DS. Level 3: graduate.
 
@@ -804,7 +804,7 @@
 
 ### The Jacobi metric makes paths geodesic
 
-**Remember:** Fold the potential into the ruler, so action becomes length.
+**Remember:** On the region V &lt; E, the Jacobi metric at energy E is 2(E − V) times the mass metric whose squared speed equals twice kinetic energy.
 
 *Makes the theorem clean to state or prove.* MSC 70H30 (Other variational principles in mechanics), 70G45. arXiv physics.class-ph, math-ph. Level 3: graduate.
 
@@ -820,7 +820,7 @@
 
 ### Augmented energy detects steady rotation
 
-**Remember:** Subtract the symmetry motion, and steady rotation becomes a rest point.
+**Remember:** A relative equilibrium follows a one-parameter symmetry motion, and the augmented energy is H − J for a momentum J generating that symmetry's velocity field.
 
 *True by definition.* MSC 70H33 (Symmetries and conservation laws, reverse symmetries, invariant manifolds and their bifurcations, reduction for problems in Hamiltonian and Lagrangian mechanics), 70E17. arXiv math.DS, math-ph. Level 3: graduate.
 
@@ -836,7 +836,7 @@
 
 ### Discrete action symmetries conserve momentum
 
-**Remember:** One step’s outgoing momentum equals the next step’s incoming momentum.
+**Remember:** A discrete motion has first-order stationary total action, and a step's symmetry momentum differentiates its action as the final position moves along the symmetry.
 
 *True by definition.* MSC 70H33 (Symmetries and conservation laws, reverse symmetries, invariant manifolds and their bifurcations, reduction for problems in Hamiltonian and Lagrangian mechanics), 65P10. arXiv math-ph, physics.class-ph. Level 3: graduate.
 
@@ -854,7 +854,7 @@
 
 ### Invariant primitives give symmetry momentum
 
-**Remember:** Feed the symmetry direction to the invariant one-form.
+**Remember:** For an exact symplectic form Ω = dΘ and a Θ-preserving symmetry with velocity field Y, the candidate momentum is J = −Θ(Y).
 
 *True by definition.* MSC 70H33 (Symmetries and conservation laws, reverse symmetries, invariant manifolds and their bifurcations, reduction for problems in Hamiltonian and Lagrangian mechanics), 53D20. arXiv math-ph. Level 3: graduate.
 
@@ -870,7 +870,7 @@
 
 ### Partial Legendre transforms eliminate cyclic velocities
 
-**Remember:** Subtract the momentum term so the hidden velocity leaves no trace.
+**Remember:** For a cyclic coordinate absent from L with velocity v and momentum p = ∂L/∂v, the reduced Lagrangian is L − pv with v solved in terms of p and the other variables.
 
 *True by definition.* MSC 70H33 (Symmetries and conservation laws, reverse symmetries, invariant manifolds and their bifurcations, reduction for problems in Hamiltonian and Lagrangian mechanics). arXiv physics.class-ph, math.SG. Level 3: graduate.
 
@@ -886,7 +886,7 @@
 
 ### Reduced brackets carry the flow
 
-**Remember:** Pull back functions, bracket upstairs, read the answer downstairs.
+**Remember:** For an invariant Jacobi bracket of order ≤ 1 and quotient submersion π, the reduced bracket satisfies {f, g} ∘ π = {f ∘ π, g ∘ π}.
 
 *True by definition.* MSC 70H33 (Symmetries and conservation laws, reverse symmetries, invariant manifolds and their bifurcations, reduction for problems in Hamiltonian and Lagrangian mechanics). arXiv math-ph, math.DG. Level 3: graduate.
 
@@ -904,7 +904,7 @@
 
 ### Dirac brackets freeze constraints
 
-**Remember:** Invert the constraint matrix to subtract exactly the forbidden motion.
+**Remember:** Where second-class constraints have invertible bracket matrix Cᵢⱼ = {φᵢ, φⱼ}, the Dirac bracket is {f, g} − ∑ᵢⱼ {f, φᵢ}(C⁻¹)ᵢⱼ{φⱼ, g}.
 
 *True by definition.* MSC 70H45 (Constrained dynamics, Dirac's theory of constraints), 53D17. arXiv physics.class-ph, math.SG. Level 3: graduate.
 
@@ -922,7 +922,7 @@
 
 ### Bounded vibrations exclude Jordan growth
 
-**Remember:** A unit multiplier needs full eigenvectors, or a Jordan block grows.
+**Remember:** Multipliers are eigenvalues of the one-period map, and one is semisimple when its eigenspace dimension equals its algebraic multiplicity.
 
 *Rules out counterexamples.* MSC 70J25 (Stability for problems in linear vibration theory), 34D20. arXiv physics.class-ph, math.DS. Level 3: graduate.
 
@@ -938,7 +938,7 @@
 
 ### Metric variation makes the Hilbert stress tensor symmetric and gauge invariant
 
-**Remember:** Differentiate the action in a symmetric metric, holding matter fields fixed.
+**Remember:** The Hilbert stress tensor T is the symmetric tensor with δS = −½∫Tₐᵦ δgᵃᵇ dvol<sub>g</sub> for compactly supported inverse-metric variations δgᵃᵇ at fixed matter.
 
 *True by definition. Confidence: medium.* MSC 70S05 (Lagrangian formalism and Hamiltonian formalism in mechanics of particles and systems), 83C40, 81T13. arXiv gr-qc, hep-th. Level 3: graduate.
 
@@ -954,7 +954,7 @@
 
 ### Symmetry fixes the asteroid midpoint
 
-**Remember:** Equal asteroids on opposite sides keep their midpoint at the center.
+**Remember:** In rotating coordinates about the primaries' center of mass, the symmetric subsystem has asteroid midpoint at that center and zero total asteroid momentum.
 
 *Makes the theorem clean to state or prove.* MSC 70F15 (Celestial mechanics). arXiv astro-ph.EP. Level 4: research.
 
@@ -972,7 +972,7 @@
 
 ### A closed rescaled form gives an invariant volume
 
-**Remember:** Multiply the form by exp(φ) until it closes.
+**Remember:** On a Chaplygin reduced phase space with nondegenerate two-form Ω satisfying Ω(X, ·) = dH, Ω is conformally symplectic when exp(φ)Ω is closed for a position function φ.
 
 *Makes the theorem clean to state or prove.* MSC 70F25 (Nonholonomic systems related to the dynamics of a system of particles), 37J60. arXiv math-ph, math.DS. Level 4: research.
 
@@ -990,7 +990,7 @@
 
 ### Constraint leaves give canonical relations
 
-**Remember:** Two points on one leaf are one point downstairs.
+**Remember:** A coisotropic surface contains every direction symplectically perpendicular to its tangent space, and its relation pairs points on the same leaf.
 
 *Makes the theorem clean to state or prove.* MSC 70H45 (Constrained dynamics, Dirac's theory of constraints), 53D12. arXiv math-ph. Level 4: research.
 
@@ -1008,7 +1008,7 @@
 
 ### Taking gauge fields as maps into a moduli stack restores locality
 
-**Remember:** Glue local connections using gauge isomorphisms that compose consistently on triple overlaps.
+**Remember:** The stack of G-connections sends each open set U to the groupoid of principal G-bundles with connection and connection-preserving isomorphisms.
 
 *True by definition. Confidence: medium.* MSC 70S15 (Yang-Mills and other gauge theories in mechanics of particles and systems), 81T13, 18F20. arXiv math-ph, math.DG. Level 4: research.
 

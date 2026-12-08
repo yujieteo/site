@@ -1,6 +1,6 @@
 ### Cancellation makes prime elements irreducible
 
-**Remember:** A prime divides one factor, and cancelling leaves a unit.
+**Remember:** In an integral domain, a nonzero nonunit p is prime if p \| ab forces p \| a or p \| b, and irreducible if p = ab forces a or b to be a unit.
 
 *Rules out counterexamples.* MSC 13A05 (Divisibility and factorizations in commutative rings). arXiv math.AC. Level 1: early undergraduate.
 
@@ -18,7 +18,7 @@
 
 ### The sum of coprime ideals makes their intersection a product
 
-**Remember:** Split one as u + v, and every common element splits too.
+**Remember:** Ideals I, J of a commutative ring are coprime when I + J is the whole ring, and IJ is all finite sums of xy with x ∈ I and y ∈ J.
 
 *True by definition.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 1: early undergraduate.
 
@@ -34,7 +34,7 @@
 
 ### Prime characteristic makes Frobenius additive
 
-**Remember:** In prime characteristic, the middle binomial terms vanish.
+**Remember:** A ring has characteristic p when p is the fewest copies of 1 summing to zero, and the Frobenius map sends every x to xᵖ.
 
 *Rules out counterexamples.* MSC 13A35 (Characteristic p methods (Frobenius endomorphism) and reduction to characteristic p; tight closure). arXiv math.AC. Level 1: early undergraduate.
 
@@ -50,7 +50,7 @@
 
 ### Domains keep root counts bounded
 
-**Remember:** No zero divisors, so each root uses up one linear factor.
+**Remember:** An integral domain is a nonzero commutative ring with 1 where every product of nonzero elements is nonzero.
 
 *Rules out counterexamples.* MSC 13B25 (Polynomials over commutative rings). arXiv math.AC. Level 1: early undergraduate.
 
@@ -68,7 +68,7 @@
 
 ### Monic divisors make long division work
 
-**Remember:** A leading coefficient of one needs no division.
+**Remember:** A monic polynomial is one whose leading coefficient is 1.
 
 *Rules out counterexamples.* MSC 13B25 (Polynomials over commutative rings). arXiv math.AC. Level 1: early undergraduate.
 
@@ -84,7 +84,7 @@
 
 ### Domains embed in fraction fields
 
-**Remember:** Denominators multiply without ever reaching zero.
+**Remember:** An integral domain is a nonzero commutative ring with 1 where nonzero elements never multiply to zero, giving fractions a/b = c/d when ad = bc for b, d ≠ 0.
 
 *Rules out counterexamples.* MSC 13B30 (Rings of fractions and localization for commutative rings). arXiv math.AC. Level 1: early undergraduate.
 
@@ -100,7 +100,7 @@
 
 ### Polynomial degree makes long division Euclidean over a field
 
-**Remember:** Long division stops at zero or a smaller degree.
+**Remember:** A Euclidean domain is an integral domain with a nonnegative integer size on nonzero elements so dividing by any b ≠ 0 leaves remainder 0 or smaller in size.
 
 *Makes the theorem clean to state or prove.* MSC 13F07 (Euclidean rings and generalizations), 13F20. arXiv math.AC. Level 1: early undergraduate.
 
@@ -116,7 +116,7 @@
 
 ### Formal power series need no convergence
 
-**Remember:** A formal power series is just its list of coefficients.
+**Remember:** A formal power series over a commutative ring R is an infinite sequence ∑ aₙXⁿ added termwise and multiplied with Xⁿ-coefficient ∑<sub>i+j=n</sub> aᵢbⱼ.
 
 *Makes the theorem clean to state or prove.* MSC 13F25 (Formal power series rings), 05A15. arXiv math.CO, math.AC. Level 1: early undergraduate.
 
@@ -134,7 +134,7 @@
 
 ### Cancellation makes every finite integral domain a field
 
-**Remember:** On a finite set, an injective multiplication map must reach one.
+**Remember:** An integral domain is a nonzero commutative ring with 1 in which multiplication by every nonzero element is injective.
 
 *True by definition.* MSC 13G05 (Integral domains). arXiv math.AC. Level 1: early undergraduate.
 
@@ -150,7 +150,7 @@
 
 ### A nontrivial idempotent splits a ring into two factors
 
-**Remember:** An idempotent and its complement pick out two independent factors.
+**Remember:** An idempotent of a ring is an element e satisfying e² = e, and it is nontrivial when e is neither 0 nor 1.
 
 *Makes the theorem clean to state or prove.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 2: later undergraduate.
 
@@ -166,7 +166,7 @@
 
 ### Adjoining an inverse reduces the strong Nullstellensatz to the weak one
 
-**Remember:** An inverse exists exactly where the value is nonzero.
+**Remember:** Adjoining an inverse to a polynomial f means introducing a new variable t together with the relation ft = 1.
 
 *Makes the theorem clean to state or prove.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AG. Level 2: later undergraduate.
 
@@ -184,7 +184,7 @@
 
 ### Asking for a 1 gives every nonzero ring a maximal ideal
 
-**Remember:** An ideal is proper exactly when it misses 1.
+**Remember:** A proper ideal is one not equal to the whole ring, which in a ring with 1 means an ideal that does not contain 1.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 2: later undergraduate.
 
@@ -203,7 +203,7 @@
 
 ### Coprime ideals give the Chinese remainder theorem in any ring
 
-**Remember:** Comaximal ideals contain two elements that add up to 1.
+**Remember:** Two-sided ideals I and J of a ring R with 1 are comaximal when I + J = R, equivalently a + b = 1 for some a ∈ I and b ∈ J.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings), 11A07. arXiv math.AC, math.NT. Level 2: later undergraduate.
 
@@ -221,7 +221,7 @@
 
 ### Ideal absorption makes multiplication work on quotient classes
 
-**Remember:** An ideal absorbs every error caused by changing a representative.
+**Remember:** An ideal of a commutative ring R is an additive subgroup I containing rx for every x ∈ I and r ∈ R.
 
 *Rules out counterexamples.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 2: later undergraduate.
 
@@ -237,7 +237,7 @@
 
 ### Ideal cosets make the first ring isomorphism theorem immediate
 
-**Remember:** Equal outputs mean the inputs differ by a kernel element.
+**Remember:** The quotient ring R/I identifies elements whose difference lies in I, adding and multiplying classes via representatives.
 
 *True by definition.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC, math.RA. Level 2: later undergraduate.
 
@@ -253,7 +253,7 @@
 
 ### Ideal quotients give equations for the closure of a difference
 
-**Remember:** Multiply by equations for the part you want to remove.
+**Remember:** The ideal quotient I : J is the polynomials f with fg ∈ I for all g ∈ J, while V(J) is the common zero set of J.
 
 *Makes the theorem clean to state or prove.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AG. Level 2: later undergraduate.
 
@@ -269,7 +269,7 @@
 
 ### Maximal ideals are exactly the ideals whose quotient is a field
 
-**Remember:** Maximality makes each nonzero class generate one.
+**Remember:** An ideal M of a commutative ring R with 1 is maximal when M ≠ R and no ideal lies strictly between M and R.
 
 *Rules out counterexamples. Confidence: medium.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 2: later undergraduate.
 
@@ -285,7 +285,7 @@
 
 ### Radical ideals leave no nonzero nilpotents in their quotients
 
-**Remember:** If a power lies in the ideal, so does the element.
+**Remember:** In a commutative ring with 1, an ideal I is radical if xⁿ ∈ I for some n ≥ 1 forces x ∈ I, and an element is nilpotent if xⁿ = 0 for some n ≥ 1.
 
 *Rules out counterexamples.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 2: later undergraduate.
 
@@ -301,7 +301,7 @@
 
 ### The nilradical as an intersection of primes detects nilpotent coefficients
 
-**Remember:** Reduce modulo each prime, where every nonzero polynomial has nonzero powers.
+**Remember:** The nilradical of a commutative ring is the intersection of all its prime ideals, and an element is nilpotent when some positive power is zero.
 
 *True by definition. Confidence: medium.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 2: later undergraduate.
 
@@ -317,7 +317,7 @@
 
 ### The quotient mapping property makes successive ring quotients collapse
 
-**Remember:** Killing J and then K kills exactly what killing K does.
+**Remember:** The quotient R/I has a map from R sending I to zero through which every ring map from R vanishing on I factors uniquely.
 
 *True by definition.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC, math.RA. Level 2: later undergraduate.
 
@@ -333,7 +333,7 @@
 
 ### Units generate the whole ring and avoid every maximal ideal
 
-**Remember:** A nonunit generates a proper ideal, which lies in a maximal ideal.
+**Remember:** A unit is an element with a multiple equal to 1, and a maximal ideal is a proper ideal contained in no larger proper ideal.
 
 *True by definition.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 2: later undergraduate.
 
@@ -349,7 +349,7 @@
 
 ### With a unity, every maximal ideal of a commutative ring is prime
 
-**Remember:** A 1 lets you write 1 = m + ra.
+**Remember:** A unity of a commutative ring R is an element 1 satisfying 1x = x for every x ∈ R.
 
 *Rules out counterexamples.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 2: later undergraduate.
 
@@ -367,7 +367,7 @@
 
 ### Comparing sizes only makes equivalent valuations differ by an isomorphism of value groups
 
-**Remember:** A valuation is its ordering of the ring, not its list of values.
+**Remember:** A valuation \|·\|: A → Γ ∪ {0} with totally ordered abelian Γ and 0 &lt; Γ obeys \|ab\| = \|a\|\|b\|, \|a + b\| ≤ max(\|a\|, \|b\|), \|1\| = 1, \|0\| = 0; two are equivalent when \|a\| ≥ \|b\| iff \|a\|′ ≥ \|b\|′.
 
 *True by definition.* MSC 13A18 (Valuations and their generalizations for commutative rings), 12J20. arXiv math.AC, math.AG. Level 2: later undergraduate.
 
@@ -387,7 +387,7 @@
 
 ### Rank at most 1 means the value group is Archimedean, so the valuation is real-valued
 
-**Remember:** Rank counts the scales of size; one scale fits inside the real numbers.
+**Remember:** A valuation's rank counts the proper convex subgroups of its value group Γ, generated by nonzero values, where convex means containing every element between any two of its own.
 
 *Makes the theorem clean to state or prove.* MSC 13A18 (Valuations and their generalizations for commutative rings), 06F20, 12J20. arXiv math.AC, math.AG. Level 2: later undergraduate.
 
@@ -407,7 +407,7 @@
 
 ### Preserving one makes field maps into nonzero rings injective
 
-**Remember:** A map that keeps one cannot send an invertible element to zero.
+**Remember:** A unital ring map preserves addition and multiplication and sends 1 to 1.
 
 *Rules out counterexamples.* MSC 13B10 (Morphisms of commutative rings). arXiv math.AC, math.RA. Level 2: later undergraduate.
 
@@ -423,7 +423,7 @@
 
 ### Sending 1 to 1 makes preimages of prime ideals prime
 
-**Remember:** Keep the 1, and the pull-back of a prime is prime.
+**Remember:** A ring homomorphism preserves addition and multiplication and sends 1 to 1.
 
 *Rules out counterexamples.* MSC 13B10 (Morphisms of commutative rings), 13A15. arXiv math.AC. Level 2: later undergraduate.
 
@@ -439,7 +439,7 @@
 
 ### The finite-module definition of integrality makes integral extensions compose
 
-**Remember:** Integral means trapped in a finitely generated subring.
+**Remember:** An element of B is integral over a subring A when it lies in a subring that is a finitely generated A-module.
 
 *True by definition. Confidence: medium.* MSC 13B21 (Integral dependence in commutative rings; going up, going down). arXiv math.AC. Level 2: later undergraduate.
 
@@ -455,7 +455,7 @@
 
 ### The finite-module definition of integrality makes integral elements a subring
 
-**Remember:** Put two elements in one finite algebra to add or multiply them.
+**Remember:** An element x of B is integral over a subring A when x lies in a subring finitely generated as an A-module.
 
 *True by definition.* MSC 13B22 (Integral closure of commutative rings and ideals), 13B21. arXiv math.AC. Level 2: later undergraduate.
 
@@ -471,7 +471,7 @@
 
 ### Giving the zero polynomial degree −∞ makes the degree rules always hold
 
-**Remember:** Zero has degree minus infinity, which swallows anything added to it.
+**Remember:** The zero polynomial has degree −∞, below every integer, with −∞ + a = −∞ for every a.
 
 *Makes the theorem clean to state or prove.* MSC 13B25 (Polynomials over commutative rings). arXiv math.AC. Level 2: later undergraduate.
 
@@ -489,7 +489,7 @@
 
 ### Primitive polynomials make Gauss's lemma true
 
-**Remember:** Primitive means no prime divides every coefficient.
+**Remember:** An integer polynomial is primitive when the greatest common divisor of its coefficients is 1.
 
 *Rules out counterexamples.* MSC 13B25 (Polynomials over commutative rings), 13A05. arXiv math.AC. Level 2: later undergraduate.
 
@@ -505,7 +505,7 @@
 
 ### A correction factor makes localization work with zero divisors
 
-**Remember:** Fractions are equal when some t kills their cross difference.
+**Remember:** For S ⊆ R with 1 ∈ S closed under products, localization S⁻¹R has fractions r/s with r₁/s₁ = r₂/s₂ when some t ∈ S kills s₁r₂ − s₂r₁.
 
 *Rules out counterexamples.* MSC 13B30 (Rings of fractions and localization for commutative rings). arXiv math.AC. Level 2: later undergraduate.
 
@@ -521,7 +521,7 @@
 
 ### Defining ℚ as a localization of ℤ embeds it in characteristic-zero fields
 
-**Remember:** Every nonzero integer is already invertible in a characteristic zero field.
+**Remember:** The rationals ℚ are the localization of ℤ at all nonzero integers: fractions a/b with a, b ∈ ℤ and b ≠ 0.
 
 *True by definition. Confidence: medium.* MSC 13B30 (Rings of fractions and localization for commutative rings). arXiv math.AC. Level 2: later undergraduate.
 
@@ -537,7 +537,7 @@
 
 ### Inverting every nonzero element makes fraction fields the smallest extensions
 
-**Remember:** Each fraction must go to its numerator's image over its denominator's.
+**Remember:** A fraction field of a domain D is a field containing D whose elements are all quotients a/b with a, b ∈ D and b ≠ 0.
 
 *True by definition.* MSC 13B30 (Rings of fractions and localization for commutative rings). arXiv math.AC. Level 2: later undergraduate.
 
@@ -553,7 +553,7 @@
 
 ### Inverting outside a prime ideal leaves just one maximal ideal
 
-**Remember:** At a prime ideal, every fraction with numerator outside it is a unit.
+**Remember:** The localization of a unital commutative ring R at a prime ideal P is the ring of fractions a/s with a ∈ R and s ∉ P.
 
 *Makes the theorem clean to state or prove.* MSC 13B30 (Rings of fractions and localization for commutative rings), 13A15. arXiv math.AC. Level 2: later undergraduate.
 
@@ -569,7 +569,7 @@
 
 ### The field of fractions puts ℚ in every characteristic-zero field
 
-**Remember:** Fractions go wherever their numerators and denominators already go.
+**Remember:** A fraction field of a domain D is a field K containing D such that any embedding D → F into a field extends uniquely to a unital map K → F.
 
 *True by definition.* MSC 13B30 (Rings of fractions and localization for commutative rings). arXiv math.AC. Level 2: later undergraduate.
 
@@ -587,7 +587,7 @@
 
 ### The fraction definition of localized modules makes localization exact
 
-**Remember:** Clear a denominator to move a localized kernel element into the original kernel.
+**Remember:** For 1 ∈ S ⊆ R closed under products, the localized module S⁻¹M has fractions m/s with m/s = m′/s′ when some t ∈ S kills s′m − sm′.
 
 *True by definition. Confidence: medium.* MSC 13B30 (Rings of fractions and localization for commutative rings), 13C11. arXiv math.AC. Level 2: later undergraduate.
 
@@ -603,7 +603,7 @@
 
 ### The universal property of localization makes successive localizations combine
 
-**Remember:** Inverting one set, then another, is inverting both at once.
+**Remember:** A localization A → S⁻¹A sends S to units, and every ring map sending S to units factors uniquely through it.
 
 *True by definition. Confidence: medium.* MSC 13B30 (Rings of fractions and localization for commutative rings). arXiv math.AC. Level 2: later undergraduate.
 
@@ -619,7 +619,7 @@
 
 ### Annihilator ideals classify cyclic modules
 
-**Remember:** A cyclic module is R with its annihilator divided out.
+**Remember:** A cyclic R-module consists of multiples rx of one generator x, and its annihilator is the ideal of scalars r with rx = 0.
 
 *Makes the theorem clean to state or prove.* MSC 13C05 (Structure, classification theorems for modules and ideals in commutative rings). arXiv math.AC. Level 2: later undergraduate.
 
@@ -635,7 +635,7 @@
 
 ### Invariant factors count the least number of module generators
 
-**Remember:** One prime divides every invariant factor, so each summand counts once.
+**Remember:** Invariant factor decomposition writes a finitely generated PID module as a direct sum of nonzero cyclic modules R/(d) where each d divides the next.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 13C05 (Structure, classification theorems for modules and ideals in commutative rings). arXiv math.AC. Level 2: later undergraduate.
 
@@ -651,7 +651,7 @@
 
 ### Polynomial scalar action makes a surjective endomorphism invertible
 
-**Remember:** Let f act as x; then 1 − xq kills everything.
+**Remember:** The polynomial action of an R-module endomorphism f makes M an R\[x\]-module by letting each polynomial p act as p(f).
 
 *True by definition.* MSC 13C05 (Structure, classification theorems for modules and ideals in commutative rings). arXiv math.AC. Level 2: later undergraduate.
 
@@ -667,7 +667,7 @@
 
 ### Rank over the fraction field adds in exact sequences
 
-**Remember:** Pass to fractions, then dimensions add.
+**Remember:** The rank of a finitely generated module over a domain is the dimension of the vector space formed by allowing nonzero scalar denominators.
 
 *True by definition.* MSC 13C05 (Structure, classification theorems for modules and ideals in commutative rings). arXiv math.AC. Level 2: later undergraduate.
 
@@ -683,7 +683,7 @@
 
 ### The unit test for the Jacobson radical gives Nakayama’s lemma
 
-**Remember:** Radical elements a keep 1 − ra invertible for every r.
+**Remember:** An element a lies in the Jacobson radical of a unital commutative ring R when 1 − ra is invertible for every r ∈ R.
 
 *Rules out counterexamples.* MSC 13C05 (Structure, classification theorems for modules and ideals in commutative rings). arXiv math.AC. Level 2: later undergraduate.
 
@@ -701,7 +701,7 @@
 
 ### Over a nonzero commutative ring, finite free modules have one rank
 
-**Remember:** Isomorphic finite free modules must have equally many basis elements.
+**Remember:** A ring R has invariant basis number when an R-module isomorphism Rⁿ ≅ Rᵐ forces n = m.
 
 *Rules out counterexamples.* MSC 13C10 (Projective and free modules and ideals in commutative rings). arXiv math.AC. Level 2: later undergraduate.
 
@@ -722,7 +722,7 @@
 
 ### Saturation makes submodules split over a principal ideal domain
 
-**Remember:** Saturated means a torsion-free quotient, and free quotients split off.
+**Remember:** A submodule N ⊆ M over a domain is saturated when rm ∈ N for nonzero r forces m ∈ N, equivalently M/N is torsion-free.
 
 *Rules out counterexamples.* MSC 13C10 (Projective and free modules and ideals in commutative rings). arXiv math.AC. Level 2: later undergraduate.
 
@@ -738,7 +738,7 @@
 
 ### Finite presentations count generators and relations separately
 
-**Remember:** Finitely many generators, and finitely many relations among them.
+**Remember:** A finite presentation writes a module as a finite-rank free module modulo a finitely generated submodule of relations.
 
 *True by definition.* MSC 13E05 (Commutative Noetherian rings and modules). arXiv math.AC. Level 2: later undergraduate.
 
@@ -754,7 +754,7 @@
 
 ### Maximal counterexamples give Noetherian induction
 
-**Remember:** A maximal counterexample has no larger counterexample.
+**Remember:** A module is Noetherian when every nonempty family of submodules has a maximal member.
 
 *True by definition. Confidence: medium.* MSC 13E05 (Commutative Noetherian rings and modules). arXiv math.AC. Level 2: later undergraduate.
 
@@ -770,7 +770,7 @@
 
 ### Stabilizing chains makes Noetherian modules closed under extensions
 
-**Remember:** A chain stops once its trace in A and its image stop.
+**Remember:** A module is Noetherian when every increasing chain of its submodules eventually stops growing.
 
 *True by definition.* MSC 13E05 (Commutative Noetherian rings and modules). arXiv math.AC. Level 2: later undergraduate.
 
@@ -786,7 +786,7 @@
 
 ### Factoring ideals instead of numbers makes factorization unique
 
-**Remember:** Finitely generated ideals, no missing integral fractions, and primes are maximal.
+**Remember:** A Dedekind domain is an integral domain where ideals are finitely generated, nonzero primes are maximal, and monic-root fractions lie in it.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 13F05 (Dedekind, Prüfer, Krull and Mori rings and their generalizations), 11R27. arXiv math.AC, math.NT. Level 2: later undergraduate.
 
@@ -804,7 +804,7 @@
 
 ### Division with a smaller remainder makes every ideal principal
 
-**Remember:** You can always divide and get a smaller remainder.
+**Remember:** A Euclidean domain is an integral domain with a size function f on nonzero elements allowing division a = bq + r with r = 0 or f(r) &lt; f(b).
 
 *Makes the theorem clean to state or prove.* MSC 13F07 (Euclidean rings and generalizations), 13F10. arXiv math.AC. Level 2: later undergraduate.
 
@@ -822,7 +822,7 @@
 
 ### Squared complex distance makes Gaussian division Euclidean
 
-**Remember:** Round both coordinates of the quotient to make the remainder smaller.
+**Remember:** The norm of a Gaussian integer a + bi is a² + b², its squared distance from 0 in the complex plane.
 
 *Makes the theorem clean to state or prove.* MSC 13F07 (Euclidean rings and generalizations), 11R04. arXiv math.AC. Level 2: later undergraduate.
 
@@ -838,7 +838,7 @@
 
 ### Principal ideal domains are exactly the domains with a Dedekind–Hasse norm
 
-**Remember:** When divisibility fails, some linear combination has smaller positive norm.
+**Remember:** A Dedekind–Hasse norm v maps a domain R to nonnegative integers, zero only at 0, with 0 &lt; v(pa − bq) &lt; v(b) when nonzero b does not divide a.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 13F10 (Principal ideal rings), 13A05. arXiv math.AC. Level 2: later undergraduate.
 
@@ -856,7 +856,7 @@
 
 ### Principal ideals turn irreducible elements into primes
 
-**Remember:** Irreducible means no principal ideal fits between (p) and the ring.
+**Remember:** A nonzero nonunit p in a domain is irreducible when p = ab forces a or b to be a unit, equivalently (p) is maximal among proper principal ideals.
 
 *True by definition.* MSC 13F10 (Principal ideal rings), 13F15. arXiv math.AC. Level 2: later undergraduate.
 
@@ -872,7 +872,7 @@
 
 ### A reduced fraction in a unique factorization domain cannot hide integrality
 
-**Remember:** Clearing a monic equation forces the denominator to divide a numerator power.
+**Remember:** An element is integral over R when it is a root of a monic polynomial over R, and a/b is in lowest terms when no prime divides both a and b.
 
 *True by definition.* MSC 13F15 (Commutative rings defined by factorization properties (e.g., atomic, factorial, half-factorial)), 13B22. arXiv math.AC. Level 2: later undergraduate.
 
@@ -888,7 +888,7 @@
 
 ### Ascending chain conditions guarantee that factorizations into irreducibles exist
 
-**Remember:** Chains of divisors must stop, so factoring must stop.
+**Remember:** A domain has the ascending chain condition on principal ideals when every chain (a₁) ⊆ (a₂) ⊆ … becomes constant.
 
 *Rules out counterexamples.* MSC 13F15 (Commutative rings defined by factorization properties (e.g., atomic, factorial, half-factorial)), 13E05. arXiv math.AC. Level 2: later undergraduate.
 
@@ -907,7 +907,7 @@
 
 ### Content separates the two kinds of prime factors in polynomials
 
-**Remember:** Factor the content in the ring and the primitive part over the fraction field.
+**Remember:** The content of a nonzero polynomial over a UFD is a gcd of its coefficients, factoring out a primitive polynomial with no common nonunit factor.
 
 *Makes the theorem clean to state or prove.* MSC 13F15 (Commutative rings defined by factorization properties (e.g., atomic, factorial, half-factorial)), 13F20. arXiv math.AC. Level 2: later undergraduate.
 
@@ -925,7 +925,7 @@
 
 ### Counting factorizations up to units makes them unique
 
-**Remember:** Same factors up to order and unit multiples count as one.
+**Remember:** A unique factorization domain is a domain where every nonzero nonunit factors into irreducibles uniquely up to order and unit multiples.
 
 *Makes the theorem clean to state or prove.* MSC 13F15 (Commutative rings defined by factorization properties (e.g., atomic, factorial, half-factorial)), 13A05. arXiv math.AC. Level 2: later undergraduate.
 
@@ -941,7 +941,7 @@
 
 ### Prime exponents give greatest common divisors and least common multiples
 
-**Remember:** Take smaller exponents for common divisors and larger ones for common multiples.
+**Remember:** In a UFD, after picking one prime per unit-multiple class, the exponent of p in a ≠ 0 is how many times p appears in a's factorization.
 
 *True by definition.* MSC 13F15 (Commutative rings defined by factorization properties (e.g., atomic, factorial, half-factorial)). arXiv math.AC. Level 2: later undergraduate.
 
@@ -959,7 +959,7 @@
 
 ### Prime factorizations are unique because primes divide individual factors
 
-**Remember:** A prime dividing a product divides a factor, so factors match.
+**Remember:** A prime element of a domain is a nonzero nonunit p that divides a factor whenever it divides a product.
 
 *True by definition.* MSC 13F15 (Commutative rings defined by factorization properties (e.g., atomic, factorial, half-factorial)). arXiv math.AC. Level 2: later undergraduate.
 
@@ -975,7 +975,7 @@
 
 ### Formal polynomial rings have evaluation maps by their universal property
 
-**Remember:** Choose where the variables go, and evaluation is a ring map.
+**Remember:** A formal polynomial over R in Xⱼ is a finite sum of coefficients times monomials, compared by coefficients and multiplied by adding exponents.
 
 *True by definition. Confidence: medium.* MSC 13F20 (Polynomial rings and ideals; rings of integer-valued polynomials). arXiv math.AC. Level 2: later undergraduate.
 
@@ -993,7 +993,7 @@
 
 ### Over an integral domain, the only invertible polynomials are invertible constants
 
-**Remember:** Degrees add in a domain, so an invertible polynomial has degree zero.
+**Remember:** An integral domain is a commutative ring with 1 ≠ 0 where no two nonzero elements multiply to zero.
 
 *Rules out counterexamples. Confidence: medium.* MSC 13F20 (Polynomial rings and ideals; rings of integer-valued polynomials), 13G05. arXiv math.AC. Level 2: later undergraduate.
 
@@ -1012,7 +1012,7 @@
 
 ### Polynomials as coefficient lists, not functions, keep distinct polynomials distinct
 
-**Remember:** A polynomial is its coefficients, not the values it takes.
+**Remember:** A polynomial over D is a list of coefficients with finitely many nonzero, not the function it defines.
 
 *Rules out counterexamples.* MSC 13F20 (Polynomial rings and ideals; rings of integer-valued polynomials). arXiv math.AC. Level 2: later undergraduate.
 
@@ -1030,7 +1030,7 @@
 
 ### Setting x equal to a makes the polynomial factor theorem immediate
 
-**Remember:** Setting x equal to a turns each polynomial into its value.
+**Remember:** The quotient ring R\[x\]/(x − a) identifies polynomials differing by a multiple of x − a, setting x = a.
 
 *True by definition.* MSC 13F20 (Polynomial rings and ideals; rings of integer-valued polynomials), 13A15. arXiv math.AC. Level 2: later undergraduate.
 
@@ -1046,7 +1046,7 @@
 
 ### Dual numbers define the formal derivative of power series
 
-**Remember:** Substitute X + ε with ε² = 0, and read off the coefficient of ε.
+**Remember:** The formal derivative p′(X) of a power series p is the coefficient of ε in p(X + ε) when ε² = 0.
 
 *True by definition. Confidence: medium.* MSC 13F25 (Formal power series rings), 13N15. arXiv math.AC. Level 2: later undergraduate.
 
@@ -1062,7 +1062,7 @@
 
 ### The valuation definition makes nonzero ideals of discrete valuation rings uniformizer powers
 
-**Remember:** Divisibility is comparing values, so the least value generates.
+**Remember:** A discrete valuation v maps nonzero field elements onto ℤ with v(xy) = v(x) + v(y) and v(x + y) ≥ min(v(x), v(y)), and its ring is {0} ∪ {x : v(x) ≥ 0}.
 
 *True by definition. Confidence: medium.* MSC 13F30 (Valuation rings), 12J10. arXiv math.AC. Level 2: later undergraduate.
 
@@ -1078,7 +1078,7 @@
 
 ### Integral domains leave out the zero ring, as primes leave out 1
 
-**Remember:** Proper ideal gives a nonzero quotient; prime ideal gives no zero divisors.
+**Remember:** An integral domain is a nonzero commutative ring with 1 where nonzero products are nonzero, and a prime ideal P is proper with ab ∈ P forcing a ∈ P or b ∈ P.
 
 *Rules out counterexamples.* MSC 13G05 (Integral domains), 13A15. arXiv math.AC. Level 2: later undergraduate.
 
@@ -1094,7 +1094,7 @@
 
 ### Into an integral domain, every nonzero ring map sends 1 to 1
 
-**Remember:** With no zero divisors, the image of 1 is 0 or 1.
+**Remember:** An integral domain is a commutative ring with 1 ≠ 0 in which ab = 0 forces a = 0 or b = 0.
 
 *Rules out counterexamples.* MSC 13G05 (Integral domains), 13B10. arXiv math.AC. Level 2: later undergraduate.
 
@@ -1112,7 +1112,7 @@
 
 ### No zero divisors force the characteristic of a domain to be prime
 
-**Remember:** If n = ab and n·1 = 0, then a·1 or b·1 is already 0.
+**Remember:** An integral domain has 1 ≠ 0 and ab = 0 forcing a = 0 or b = 0, and its characteristic is the least n &gt; 0 with n·1 = 0 or 0 if none exists.
 
 *Rules out counterexamples.* MSC 13G05 (Integral domains). arXiv math.AC. Level 2: later undergraduate.
 
@@ -1132,7 +1132,7 @@
 
 ### Counting surviving monomials gives the Hilbert function
 
-**Remember:** Count monomials that division leaves untouched, one degree at a time.
+**Remember:** The standard monomials of an ideal I are the monomials divisible by no leading monomial of a nonzero polynomial in I.
 
 *Makes the theorem clean to state or prove.* MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)), 14A10. arXiv math.AG. Level 2: later undergraduate.
 
@@ -1148,7 +1148,7 @@
 
 ### Elimination orders let a Gröbner basis keep only the desired variables
 
-**Remember:** If the largest monomial stays, the whole polynomial stays.
+**Remember:** An elimination order ranks every monomial containing a removed variable above every monomial built solely from kept variables.
 
 *Makes the theorem clean to state or prove.* MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)), 13A15. arXiv math.AG. Level 2: later undergraduate.
 
@@ -1164,7 +1164,7 @@
 
 ### Leading monomial ideals explain why finite Gröbner bases exist
 
-**Remember:** Finitely many leading monomials suffice, so pick one polynomial for each.
+**Remember:** A Gröbner basis of I is a list of polynomials in I whose leading monomials generate the leading monomial ideal of all nonzero members of I.
 
 *Makes the theorem clean to state or prove.* MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)), 13A15. arXiv math.AG. Level 2: later undergraduate.
 
@@ -1180,7 +1180,7 @@
 
 ### Leading monomial ideals show why Buchberger’s algorithm stops
 
-**Remember:** Each new remainder strictly enlarges the monomial ideal.
+**Remember:** The leading monomial ideal of a list of polynomials is the ideal generated by their leading monomials under a fixed monomial order.
 
 *Makes the theorem clean to state or prove.* MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)). arXiv math.AG. Level 2: later undergraduate.
 
@@ -1198,7 +1198,7 @@
 
 ### Leading monomials make division remainders unique
 
-**Remember:** Keep exactly the monomials the leading terms cannot divide.
+**Remember:** A Gröbner basis of an ideal I over a field is a finite subset G ⊆ I whose leading monomials divide the leading monomial of every nonzero polynomial in I.
 
 *True by definition.* MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)), 13A15. arXiv math.AG. Level 2: later undergraduate.
 
@@ -1216,7 +1216,7 @@
 
 ### Making reduced Gröbner bases monic gives every ideal one canonical basis
 
-**Remember:** Scale to leading coefficient 1, and the Gröbner basis is unique.
+**Remember:** A Gröbner basis over a field is reduced when every member has leading coefficient 1 and no member contains a monomial divisible by another's leading monomial.
 
 *Rules out counterexamples.* MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)). arXiv math.AC. Level 2: later undergraduate.
 
@@ -1234,7 +1234,7 @@
 
 ### Pairwise leading term cancellation gives Buchberger’s test
 
-**Remember:** Test the smallest clash between each pair of leading terms.
+**Remember:** The S-polynomial of nonzero f and g is uf − vg, where the terms u and v scale both leading terms to the least common multiple of their leading monomials.
 
 *Makes the theorem clean to state or prove.* MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)). arXiv math.AG. Level 2: later undergraduate.
 
@@ -1252,7 +1252,7 @@
 
 ### Well ordering keeps polynomial division from running forever
 
-**Remember:** Each division step must lower the largest remaining monomial.
+**Remember:** A monomial order is a total order on monomials that respects multiplication and has no infinite strictly descending sequence.
 
 *Rules out counterexamples.* MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)). arXiv math.AG. Level 2: later undergraduate.
 
@@ -1268,7 +1268,7 @@
 
 ### Evaluating the derivative at the roots gives the discriminant
 
-**Remember:** f′ at a root multiplies its gaps to all other roots.
+**Remember:** For monic complex f with roots r₁, …, rₙ, the discriminant multiplies (rᵢ − rⱼ)² over i &lt; j and the resultant with g multiplies g(rᵢ).
 
 *True by definition.* MSC 13P15 (Solving polynomial systems; resultants), 12D05. arXiv math.AC. Level 2: later undergraduate.
 
@@ -1284,7 +1284,7 @@
 
 ### Homogeneous resultants commute with substitutions that lower ordinary degrees
 
-**Remember:** Keep the matrix size fixed when the top coefficient disappears.
+**Remember:** The homogeneous resultant of degree-d and degree-e binary forms is the Sylvester determinant of their fixed-length d + 1 and e + 1 shifted-row coefficient lists.
 
 *Rules out counterexamples.* MSC 13P15 (Solving polynomial systems; resultants). arXiv math.AC. Level 2: later undergraduate.
 
@@ -1300,7 +1300,7 @@
 
 ### Root differences make resultants detect common roots and multiply
 
-**Remember:** A product of root gaps is zero exactly when some gap is zero.
+**Remember:** The resultant of polynomials A and B of degrees d, e and leading coefficients a, b is aᵉbᵈ times the product of all root differences λ − μ with multiplicity.
 
 *True by definition.* MSC 13P15 (Solving polynomial systems; resultants), 12E05. arXiv math.AC. Level 2: later undergraduate.
 
@@ -1316,7 +1316,7 @@
 
 ### The discriminant of a product separates within-factor and cross-factor differences
 
-**Remember:** Separate root pairs inside each factor from pairs across the factors.
+**Remember:** For monic polynomials with roots listed by multiplicity, the discriminant multiplies squared within-list root differences and the resultant multiplies cross-list differences.
 
 *True by definition.* MSC 13P15 (Solving polynomial systems; resultants), 12D05. arXiv math.AC. Level 2: later undergraduate.
 
@@ -1332,7 +1332,7 @@
 
 ### The Sylvester determinant gives the degree in each coefficient list
 
-**Remember:** Count columns from each polynomial to read off its degree.
+**Remember:** For polynomials A and B of degrees d and e, the Sylvester matrix places e shifted coefficient columns of A beside d of B, and the resultant is its determinant.
 
 *True by definition.* MSC 13P15 (Solving polynomial systems; resultants). arXiv math.AC. Level 2: later undergraduate.
 
@@ -1348,7 +1348,7 @@
 
 ### The Sylvester determinant puts the resultant in the polynomial ideal
 
-**Remember:** A determinant times any vector lies in the matrix’s image.
+**Remember:** For polynomials A and B of degrees d and e, the Sylvester matrix represents (U, V) ↦ AU + BV on degrees below e and d, and the resultant is its determinant.
 
 *True by definition.* MSC 13P15 (Solving polynomial systems; resultants). arXiv math.AC. Level 2: later undergraduate.
 
@@ -1364,7 +1364,7 @@
 
 ### Defining symmetric algebras as free commutative algebras makes sums become tensor products
 
-**Remember:** Mapping out of a direct sum means giving one map from each summand.
+**Remember:** The symmetric algebra Sym(M) of an R-module M is the free commutative R-algebra on M, where every R-linear map M → A extends uniquely to Sym(M) → A.
 
 *True by definition. Confidence: medium.* MSC 13A02 (Graded rings), 15A69. arXiv math.AC. Level 3: graduate.
 
@@ -1380,7 +1380,7 @@
 
 ### Closed sets taken as images of spectra make the constructible topology compact by a tensor product
 
-**Remember:** Make the quasi-compact open sets closed as well, and a Stone space appears.
+**Remember:** The constructible topology on Spec(A) takes all images of Spec(B) → Spec(A) as closed sets, and on a spectral space is generated by quasi-compact opens and their complements.
 
 *True by definition. Confidence: medium.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings), 54A10, 06E15. arXiv math.AC, math.GN. Level 3: graduate.
 
@@ -1398,7 +1398,7 @@
 
 ### Fractional ideals make the ideals of a Dedekind domain a group
 
-**Remember:** Allow denominators, and ideals get inverses as fractions get them.
+**Remember:** A fractional ideal of a domain R is an R-submodule I of its fraction field with rI ⊆ R for some nonzero r ∈ R, and it is invertible when IJ = R for another.
 
 *Makes the theorem clean to state or prove.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings), 13F05. arXiv math.AC, math.NT. Level 3: graduate.
 
@@ -1414,7 +1414,7 @@
 
 ### Irredundant primary decompositions have uniquely determined primes
 
-**Remember:** Remove the spare pieces, and the primes of an ideal are fixed.
+**Remember:** A primary ideal Q is proper with xy ∈ Q and x ∉ Q forcing yⁿ ∈ Q, and a finite intersection of primary ideals is irredundant when minimal with distinct radicals.
 
 *Rules out counterexamples.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings), 13E05. arXiv math.AC. Level 3: graduate.
 
@@ -1433,7 +1433,7 @@
 
 ### Jacobson rings state the Nullstellensatz for all finitely generated algebras
 
-**Remember:** In a Jacobson ring, maximal ideals see every prime.
+**Remember:** A Jacobson ring is a commutative ring in which every prime ideal is an intersection of maximal ideals.
 
 *Makes the theorem clean to state or prove.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings), 13B10. arXiv math.AC, math.AG. Level 3: graduate.
 
@@ -1452,7 +1452,7 @@
 
 ### Ordering radicals of finitely generated ideals makes the formal Nullstellensatz true by definition
 
-**Remember:** D(f) is below D(g₁) ∨ … ∨ D(gₙ) when a power of f is a combination of the gᵢ.
+**Remember:** The Zariski frame Rad(R) orders radical ideals by inclusion with joins as radicals of sums, and its compact elements D(g₁) ∨ … ∨ D(gₙ) = √(g₁, …, gₙ) form Joyal's Zariski lattice.
 
 *True by definition. Confidence: medium.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings), 06D50, 14A05. arXiv math.AC, math.AG. Level 3: graduate.
 
@@ -1468,7 +1468,7 @@
 
 ### The Jacobson radical lifts generators
 
-**Remember:** Reduce inside the Jacobson radical, and generators lift.
+**Remember:** The Jacobson radical of a commutative ring is the intersection of all its maximal ideals.
 
 *Rules out counterexamples.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings). arXiv math.AC. Level 3: graduate.
 
@@ -1484,7 +1484,7 @@
 
 ### The square-zero ring R ⊕ M gives Lasker–Noether for modules from ideals
 
-**Remember:** Turn submodules into ideals by declaring their internal products zero.
+**Remember:** The square-zero extension R ⊕ M multiplies via (r, m)(s, n) = (rs, rn + sm), and a proper submodule N of M is primary when every r ∈ R acts injectively or nilpotently on M/N.
 
 *True by definition. Confidence: medium.* MSC 13A15 (Ideals and multiplicative ideal theory in commutative rings), 13E05. arXiv math.AC. Level 3: graduate.
 
@@ -1500,7 +1500,7 @@
 
 ### A valuation on a ring is a prime ideal plus a valuation ring of its residue field
 
-**Remember:** Where it vanishes is a prime; how it orders the rest is a valuation ring.
+**Remember:** A valuation on a ring A maps A into Γ ∪ {0} for a totally ordered abelian group Γ with \|ab\| = \|a\|\|b\|, \|a + b\| ≤ max(\|a\|, \|b\|), \|1\| = 1, and \|0\| = 0.
 
 *True by definition.* MSC 13A18 (Valuations and their generalizations for commutative rings), 13F30, 12J20. arXiv math.AC, math.AG. Level 3: graduate.
 
@@ -1520,7 +1520,7 @@
 
 ### Continuity removes the trivial valuation, so Spa ℤ<sub>p</sub> has two points and not three
 
-**Remember:** A valuation must see the topology: the elements below any given size form an open set.
+**Remember:** A valuation \|·\| on a topological ring A is continuous when {a ∈ A : \|a\| &lt; γ} is open for every value γ ≠ 0 attained by \|·\|.
 
 *Rules out counterexamples.* MSC 13A18 (Valuations and their generalizations for commutative rings), 14G22, 13J10. arXiv math.AG, math.AC. Level 3: graduate.
 
@@ -1538,7 +1538,7 @@
 
 ### Convex subgroups form a chain, so the generizations of an analytic point are totally ordered
 
-**Remember:** Forget the smallest scale of size and you move up to a more generic point.
+**Remember:** A subgroup H of a totally ordered abelian group Γ is convex when elements between members of H stay in H, and quotienting by H gives the coarsening a ↦ \|a\|H of a valuation.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 13A18 (Valuations and their generalizations for commutative rings), 06F20, 14G22. arXiv math.AG, math.AC. Level 3: graduate.
 
@@ -1558,7 +1558,7 @@
 
 ### On a discrete ring every valuation counts, so Spa(ℤ, ℤ) is Spec ℤ plus one p-adic point per prime
 
-**Remember:** Between the generic point and each prime sits one p-adic point.
+**Remember:** The adic spectrum Spa(A, A⁺) holds equivalence classes of continuous valuations on A with \|a\| ≤ 1 on A⁺, with open sets generated by {x : \|f(x)\| ≤ \|g(x)\| ≠ 0}.
 
 *True by definition.* MSC 13A18 (Valuations and their generalizations for commutative rings), 14G22, 13F30. arXiv math.AG, math.AC. Level 3: graduate.
 
@@ -1576,7 +1576,7 @@
 
 ### The support map to the prime spectrum is continuous because nonvanishing sets are open by design
 
-**Remember:** Forget the sizes and keep only where the valuation vanishes.
+**Remember:** The support of a valuation \|·\| on A is {a ∈ A : \|a\| = 0}, giving each point of Spa(A, A⁺) a support where open sets are generated by {\|f(x)\| ≤ \|g(x)\| ≠ 0}.
 
 *True by definition.* MSC 13A18 (Valuations and their generalizations for commutative rings), 14G22. arXiv math.AG, math.AC. Level 3: graduate.
 
@@ -1594,7 +1594,7 @@
 
 ### The Zariski–Riemann space is the adic spectrum of a discrete field, so it is quasi-compact
 
-**Remember:** A point decides, for each nonzero function, whether it or its inverse is finite there.
+**Remember:** The Zariski–Riemann space Zar(K, A) is the subrings of K containing A and f or f⁻¹ for nonzero f, with basic opens containing finite subsets.
 
 *True by definition.* MSC 13A18 (Valuations and their generalizations for commutative rings), 13F30, 14G22. arXiv math.AG, math.AC. Level 3: graduate.
 
@@ -1615,7 +1615,7 @@
 
 ### The Weyl group of GL<sub>n</sub> says that invariant polynomials are symmetric in the eigenvalues
 
-**Remember:** A conjugation that keeps the diagonal can only shuffle it.
+**Remember:** The Weyl group is N/T where N = {g : gTg⁻¹ = T} for a maximal torus T, which for GL<sub>n</sub> is S<sub>n</sub> permuting diagonal matrix entries.
 
 *Makes the theorem clean to state or prove.* MSC 13A50 (Actions of groups on commutative rings; invariant theory), 20G05, 20G20. arXiv math.RT, math.GR. Level 3: graduate.
 
@@ -1631,7 +1631,7 @@
 
 ### Finite algebra generation forces finite field extensions
 
-**Remember:** Polynomials in finitely many elements, with no division, reach everything.
+**Remember:** A field extension L/k is finitely generated as a k-algebra if finitely many elements of L generate all of L by polynomials over k.
 
 *Makes the theorem clean to state or prove.* MSC 13B02 (Extension theory of commutative rings). arXiv math.AC. Level 3: graduate.
 
@@ -1647,7 +1647,7 @@
 
 ### Defining normal rings by their local rings makes normality local
 
-**Remember:** Normal means every local ring is an integrally closed domain.
+**Remember:** A commutative ring is normal if its localization at every prime ideal is an integrally closed domain.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 13B22 (Integral closure of commutative rings and ideals), 13B30, 14A15. arXiv math.AC, math.AG. Level 3: graduate.
 
@@ -1665,7 +1665,7 @@
 
 ### Integral closure keeps monic factors
 
-**Remember:** Integrally closed means every integral fraction already lives in the ring.
+**Remember:** An integrally closed domain already contains every fraction in its fraction field solving a monic polynomial over the domain.
 
 *Rules out counterexamples.* MSC 13B22 (Integral closure of commutative rings and ideals), 13B25. arXiv math.AC. Level 3: graduate.
 
@@ -1681,7 +1681,7 @@
 
 ### The Rees algebra definition shows an ideal's integral closure is an ideal
 
-**Remember:** An ideal's closure is the degree-one part of a ring's closure.
+**Remember:** An element r ∈ R lies in the integral closure of I when r·t satisfies a monic polynomial over the Rees algebra R\[It\].
 
 *True by definition.* MSC 13B22 (Integral closure of commutative rings and ideals), 13A30. arXiv math.AC. Level 3: graduate.
 
@@ -1697,7 +1697,7 @@
 
 ### The inverse-limit completion of R\[x\] at x is the power series ring
 
-**Remember:** A power series is exactly one compatible choice of every finite truncation.
+**Remember:** The I-adic completion of R is all compatible residue sequences aₙ ∈ R/Iⁿ with aₙ₊₁ reducing to aₙ and componentwise operations.
 
 *True by definition. Confidence: medium.* MSC 13B35 (Completion of commutative rings), 13F25. arXiv math.AC. Level 3: graduate.
 
@@ -1713,7 +1713,7 @@
 
 ### The inverse-limit definition of completion lets units lift from R/I
 
-**Remember:** Invert at every finite level; uniqueness makes the inverses fit.
+**Remember:** The I-adic completion of R consists of compatible residue sequences aₙ ∈ R/Iⁿ with aₙ₊₁ reducing to aₙ under levelwise operations.
 
 *True by definition. Confidence: medium.* MSC 13B35 (Completion of commutative rings), 13J10. arXiv math.AC. Level 3: graduate.
 
@@ -1729,7 +1729,7 @@
 
 ### Defining henselization by a universal property makes it extend local maps
 
-**Remember:** Henselization is the first henselian ring that R maps to.
+**Remember:** The henselization of a local ring R is a local map R → Rʰ to a henselian local ring factoring every such local map uniquely.
 
 *True by definition.* MSC 13B40 (Étale and flat extensions; Henselization; Artin approximation), 13J15. arXiv math.AC. Level 3: graduate.
 
@@ -1747,7 +1747,7 @@
 
 ### The universal property of henselization makes it commute with quotients
 
-**Remember:** Henselization is the first henselian ring that R maps to.
+**Remember:** The henselization of a local ring R is a local map R → Rʰ to a henselian local ring factoring every such local map uniquely.
 
 *True by definition.* MSC 13B40 (Étale and flat extensions; Henselization; Artin approximation), 13J15. arXiv math.AC. Level 3: graduate.
 
@@ -1763,7 +1763,7 @@
 
 ### Unique infinitesimal lifts make every localization formally étale
 
-**Remember:** Every map lifts in exactly one way across a nilpotent thickening.
+**Remember:** An R-algebra A is formally étale if every R-algebra map A → B/I lifts uniquely to A → B whenever I is a nilpotent ideal of B.
 
 *True by definition.* MSC 13B40 (Étale and flat extensions; Henselization; Artin approximation), 13B30. arXiv math.AC, math.AG. Level 3: graduate.
 
@@ -1782,7 +1782,7 @@
 
 ### Unique lifts make formally étale algebras survive directed colimits
 
-**Remember:** Every map lifts in exactly one way across a nilpotent thickening.
+**Remember:** An R-algebra A is formally étale if every R-algebra map A → B/I lifts uniquely to A → B whenever I is a nilpotent ideal of B.
 
 *True by definition.* MSC 13B40 (Étale and flat extensions; Henselization; Artin approximation), 14B25. arXiv math.AC, math.AG. Level 3: graduate.
 
@@ -1801,7 +1801,7 @@
 
 ### Weakly associated primes detect nonzero modules over every ring
 
-**Remember:** Weakly associated means minimal over the annihilator of one element.
+**Remember:** A prime ideal is weakly associated to a module M if it is minimal among primes containing the annihilator of some element of M.
 
 *True by definition.* MSC 13C05 (Structure, classification theorems for modules and ideals in commutative rings), 13A15. arXiv math.AC. Level 3: graduate.
 
@@ -1821,7 +1821,7 @@
 
 ### Duals defined by evaluation and coevaluation survive any change of scalars
 
-**Remember:** A dual is two maps whose zigzags are identities.
+**Remember:** A dual of an R-module P is a module Q with e: Q ⊗ P → R and c: R → P ⊗ Q whose zigzags (1 ⊗ e)(c ⊗ 1) and (e ⊗ 1)(1 ⊗ c) are identities.
 
 *True by definition.* MSC 13C10 (Projective and free modules and ideals in commutative rings), 18M05. arXiv math.AC, math.CT. Level 3: graduate.
 
@@ -1837,7 +1837,7 @@
 
 ### Baer's test for injectivity makes divisible modules injective over principal ideal domains
 
-**Remember:** Injectivity is tested on ideals; principal ideals need one division.
+**Remember:** An R-module is injective if maps from submodules extend, which Baer's test reduces to ideals of R, and divisible if nonzero scalars act surjectively.
 
 *True by definition.* MSC 13C11 (Injective and flat modules and ideals in commutative rings), 13F10. arXiv math.AC. Level 3: graduate.
 
@@ -1853,7 +1853,7 @@
 
 ### Baer's test makes direct sums of injective modules injective over Noetherian rings
 
-**Remember:** Finitely many generators send an ideal map into finitely many summands.
+**Remember:** An R-module is injective if maps into it from submodules extend to the whole module, which by Baer's test suffices to check on ideals of R.
 
 *True by definition.* MSC 13C11 (Injective and flat modules and ideals in commutative rings), 13E05. arXiv math.AC. Level 3: graduate.
 
@@ -1869,7 +1869,7 @@
 
 ### Duality into the injective hull of the residue field preserves length
 
-**Remember:** Dualize into an injective module whose only simple submodule is κ.
+**Remember:** The Matlis dual Hom<sub>R</sub>(M, E) dualizes into an injective hull E of κ, an injective module containing κ whose nonzero submodules all meet κ nontrivially.
 
 *True by definition.* MSC 13C11 (Injective and flat modules and ideals in commutative rings), 13D45. arXiv math.AC. Level 3: graduate.
 
@@ -1887,7 +1887,7 @@
 
 ### Faithful flatness lets exactness be checked after a change of ring
 
-**Remember:** Faithfully flat base change neither creates nor hides exactness.
+**Remember:** An R-module S is faithfully flat when tensoring with S preserves exact sequences and leaves N ⊗ S ≠ 0 for every nonzero module N.
 
 *True by definition. Confidence: medium.* MSC 13C11 (Injective and flat modules and ideals in commutative rings), 13B40. arXiv math.AC. Level 3: graduate.
 
@@ -1905,7 +1905,7 @@
 
 ### Lazard's criterion makes torsion-free modules over principal ideal domains flat
 
-**Remember:** Flat means a filtered colimit of finite free modules.
+**Remember:** A module is flat if tensoring with it preserves exactness, which by Lazard's criterion means it is a filtered colimit of finitely generated free modules.
 
 *True by definition. Confidence: medium.* MSC 13C11 (Injective and flat modules and ideals in commutative rings), 13D07. arXiv math.AC. Level 3: graduate.
 
@@ -1921,7 +1921,7 @@
 
 ### Requiring a complete local ring makes Matlis duality an anti-equivalence
 
-**Remember:** The double dual of R is its completion, so R must be complete.
+**Remember:** A Noetherian local ring R is complete if it equals the inverse limit of R/𝔪ⁿ, and Matlis duality uses D(M) = Hom<sub>R</sub>(M, E) into an injective hull E of R/𝔪.
 
 *Rules out counterexamples.* MSC 13C11 (Injective and flat modules and ideals in commutative rings), 13J10, 13D45. arXiv math.AC. Level 3: graduate.
 
@@ -1941,7 +1941,7 @@
 
 ### The maximal-ideal test for faithful flatness makes flat local maps faithfully flat
 
-**Remember:** A local map cannot make the quotient by the source maximal ideal vanish.
+**Remember:** A module M is flat if tensoring preserves exactness, and a flat R-module M is faithfully flat when M/𝔪M ≠ 0 for every maximal ideal 𝔪 of R.
 
 *True by definition.* MSC 13C11 (Injective and flat modules and ideals in commutative rings), 13B40, 13H99. arXiv math.AC. Level 3: graduate.
 
@@ -1957,7 +1957,7 @@
 
 ### Defining torsion with non-zero-divisors gives torsion-free modules over every ring
 
-**Remember:** Torsion means killed by a non-zero-divisor, not by any nonzero element.
+**Remember:** A module element is torsion when killed by a non-zero-divisor, and a module is torsion-free when 0 is its only torsion element.
 
 *Rules out counterexamples.* MSC 13C12 (Torsion modules and ideals in commutative rings), 13C11. arXiv math.AC. Level 3: graduate.
 
@@ -1973,7 +1973,7 @@
 
 ### Auslander–Buchsbaum turns Cohen–Macaulayness into freeness over a regular subring
 
-**Remember:** Cohen–Macaulay means that depth reaches dimension.
+**Remember:** A Noetherian local ring is Cohen–Macaulay when its Krull dimension equals its depth, a longest sequence in the maximal ideal of non-zero-divisors modulo prior terms.
 
 *True by definition.* MSC 13C14 (Cohen-Macaulay modules), 13D05, 13H05. arXiv math.AC. Level 3: graduate.
 
@@ -1991,7 +1991,7 @@
 
 ### Cohen–Macaulay modules exclude embedded primes
 
-**Remember:** In a Cohen–Macaulay module, positive local dimension forces positive local depth.
+**Remember:** A finitely generated module over a Noetherian ring is Cohen–Macaulay if at every prime with nonzero localization, local regular-sequence depth equals dimension.
 
 *Rules out counterexamples.* MSC 13C14 (Cohen-Macaulay modules). arXiv math.AC. Level 3: graduate.
 
@@ -2007,7 +2007,7 @@
 
 ### Regular quotients preserve Cohen–Macaulayness
 
-**Remember:** One regular element lowers both numbers by one.
+**Remember:** A nonzero finitely generated module over a Noetherian local ring is Cohen–Macaulay if maximal regular-sequence depth equals its support's Krull dimension.
 
 *True by definition.* MSC 13C14 (Cohen-Macaulay modules). arXiv math.AC. Level 3: graduate.
 
@@ -2027,7 +2027,7 @@
 
 ### Defining depth by Ext makes all maximal regular sequences equally long
 
-**Remember:** Depth is the first degree where Ext stops vanishing.
+**Remember:** For a finitely generated module M over a Noetherian ring R and ideal I with IM ≠ M, the depth of M in I is the least i with Extⁱ(R/I, M) ≠ 0.
 
 *True by definition.* MSC 13C15 (Dimension theory, depth, related commutative rings (catenary, etc.)), 13D07. arXiv math.AC. Level 3: graduate.
 
@@ -2047,7 +2047,7 @@
 
 ### The Ext definition of depth makes depth bounds follow from exact sequences
 
-**Remember:** If both ends have zero Ext in low degrees, the middle does too.
+**Remember:** The depth of a nonzero finitely generated module M over a Noetherian local ring with residue field k is the least degree i where Extⁱ(k, M) ≠ 0.
 
 *True by definition.* MSC 13C15 (Dimension theory, depth, related commutative rings (catenary, etc.)), 13D07. arXiv math.AC. Level 3: graduate.
 
@@ -2063,7 +2063,7 @@
 
 ### Fitting ideals commute with base change
 
-**Remember:** Fitting ideals are generated by minors of the relation matrix.
+**Remember:** For a module with n generators and a relation matrix, the k-th Fitting ideal Fitₖ is generated by its (n − k)-minors, zero if none exist and R for k ≥ n.
 
 *True by definition.* MSC 13C40 (Linkage, complete intersections and determinantal ideals). arXiv math.AC. Level 3: graduate.
 
@@ -2079,7 +2079,7 @@
 
 ### Fitting ideals make 'locally free of rank r' a representable condition
 
-**Remember:** Rank r means Fitᵣ is everything and Fitᵣ₋₁ is zero.
+**Remember:** Given n generators and a relation-column matrix for a module, its k-th Fitting ideal Fitₖ is generated by the (n − k)-minors, zero for k &lt; 0 and R for k ≥ n.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 13C40 (Linkage, complete intersections and determinantal ideals), 14F06. arXiv math.AC, math.AG. Level 3: graduate.
 
@@ -2097,7 +2097,7 @@
 
 ### Comparing modules up to projective summands makes syzygies well defined
 
-**Remember:** Syzygies are unique once projective summands are ignored.
+**Remember:** Two modules are stably isomorphic if adding projective summands makes them isomorphic, and each syzygy of M is the kernel of a projective surjection onto the prior one.
 
 *True by definition.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13D05, 16D40. arXiv math.AC, math.RA. Level 3: graduate.
 
@@ -2115,7 +2115,7 @@
 
 ### Defining Koszul complexes as tensor products makes them iterated cones
 
-**Remember:** Adding one element takes the cone of multiplication by that element.
+**Remember:** The Koszul complex of f₁, …, fᵣ in R is the tensor product over R of the r two-term complexes R → R given by multiplication by fᵢ from degree 1 to degree 0.
 
 *True by definition.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 18G35. arXiv math.KT. Level 3: graduate.
 
@@ -2131,7 +2131,7 @@
 
 ### Fine multigrading turns Betti numbers of face rings into simplicial homology
 
-**Remember:** Each set of vertices carries its own piece of homology.
+**Remember:** The face ring k\[Δ\] mods out nonface squarefree monomials from k\[x₁,…,xₙ\] with xⱼ in degree eⱼ, and β(i, b) is the degree-b dimension of Torᵢ(k\[Δ\], k).
 
 *Makes the theorem clean to state or prove.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13F55, 05E45. arXiv math.AC, math.CO. Level 3: graduate.
 
@@ -2149,7 +2149,7 @@
 
 ### Graded free resolutions make Hilbert series a polynomial over (1 − t)ⁿ
 
-**Remember:** Resolve, then add up free pieces with signs.
+**Remember:** Over S = k\[x₁,…,xₙ\] with variables of degree 1, the Hilbert series of a finitely generated graded S-module M is ∑ dimₖ(M<sub>d</sub>) tᵈ for its degree-d parts M<sub>d</sub>.
 
 *Makes the theorem clean to state or prove.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13D40. arXiv math.AC. Level 3: graduate.
 
@@ -2167,7 +2167,7 @@
 
 ### Koszul differentials defined as derivations give exact complexes for nonzero functionals
 
-**Remember:** Wedging with a vector of value one undoes the differential.
+**Remember:** The Koszul differential of a linear functional φ on V is the degree −1 derivation on the exterior algebra extending φ via d(a ∧ b) = d(a) ∧ b + (−1)ᵏ a ∧ d(b) for deg(a) = k.
 
 *True by definition.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 15A75. arXiv math.AC. Level 3: graduate.
 
@@ -2183,7 +2183,7 @@
 
 ### Koszul resolutions make Ext of a regular quotient an exterior algebra
 
-**Remember:** For a regular ideal, Ext is the exterior algebra on the normal module.
+**Remember:** An ideal I of R is Koszul-regular if locally a finite sequence generates I whose Koszul complex resolves R/I, with normal module N = Hom(I/I², R/I).
 
 *True by definition. Confidence: medium.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13D07. arXiv math.AC, math.AG. Level 3: graduate.
 
@@ -2199,7 +2199,7 @@
 
 ### Koszul-regular sequences do not depend on order, unlike regular sequences
 
-**Remember:** The Koszul complex forgets the order, so Koszul-regularity does too.
+**Remember:** A sequence generating a proper ideal is regular if each element acts injectively modulo earlier ones, and Koszul-regular if its Koszul complex has zero positive homology.
 
 *Rules out counterexamples. Confidence: medium.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13C40. arXiv math.AC, math.AG. Level 3: graduate.
 
@@ -2219,7 +2219,7 @@
 
 ### Measuring depth by Koszul homology makes it ignore finite ring extensions
 
-**Remember:** Depth is how many top Koszul homologies vanish.
+**Remember:** Over a Noetherian local ring, the Koszul depth of maximal-ideal elements x₁,…,xₙ on a nonzero finite module M is n minus the largest i with Hᵢ(K ⊗ M) ≠ 0 for their Koszul complex K.
 
 *True by definition. Confidence: medium.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13C15. arXiv math.AC. Level 3: graduate.
 
@@ -2237,7 +2237,7 @@
 
 ### Measuring projective dimension by Tor with the field proves Hilbert's syzygy theorem
 
-**Remember:** Resolve k instead of M, and n steps suffice.
+**Remember:** Over S = k\[x₁,…,xₙ\] for a field k, the projective dimension of a nonzero finite graded module M is the largest i with Torᵢ(M, k) ≠ 0, or ∞, with k = S/(x₁,…,xₙ).
 
 *True by definition.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13D05. arXiv math.AC. Level 3: graduate.
 
@@ -2255,7 +2255,7 @@
 
 ### Mumford's shifted vanishing condition makes regularity pass to all higher twists
 
-**Remember:** Each higher cohomology vanishes one twist earlier than the last.
+**Remember:** A coherent sheaf F on ℙⁿ over a field is m-regular when Hⁱ(ℙⁿ, F(m − i)) = 0 for all i &gt; 0.
 
 *Makes the theorem clean to state or prove.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 14F06. arXiv math.AC, math.AG. Level 3: graduate.
 
@@ -2275,7 +2275,7 @@
 
 ### Ranks and ideals of minors make exactness of free complexes checkable
 
-**Remember:** A free complex is exact when its minors are deep enough.
+**Remember:** For a map φ of finite free modules over a nonzero commutative ring, rank φ is its top nonzero minor size, with empty minor 1, and I(φ) is the ideal generated by minors of that size.
 
 *Makes the theorem clean to state or prove.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13C15. arXiv math.AC. Level 3: graduate.
 
@@ -2293,7 +2293,7 @@
 
 ### Defining the cotangent complex by resolutions makes it Ω for polynomial algebras
 
-**Remember:** The cotangent complex is Kähler differentials of a polynomial resolution.
+**Remember:** For an A-algebra B, the cotangent complex L(B/A) is the chain complex of Ω(Pₙ/A) ⊗ B for a cofibrant simplicial polynomial A-algebra resolution P → B.
 
 *True by definition.* MSC 13D03 ((Co)homology of commutative rings and algebras (e.g., Hochschild, André-Quillen, cyclic, dihedral, etc.)), 18G31. arXiv math.AC, math.CT. Level 3: graduate.
 
@@ -2314,7 +2314,7 @@
 
 ### Deriving Kähler differentials extends the Jacobi–Zariski sequence to a triangle
 
-**Remember:** Resolve by polynomial algebras, then take Kähler differentials degreewise.
+**Remember:** For an A-algebra B, the cotangent complex L(B/A) is the chain complex of Ω(P/A) ⊗<sub>P</sub> B for a cofibrant simplicial polynomial A-algebra resolution P → B.
 
 *Makes the theorem clean to state or prove.* MSC 13D03 ((Co)homology of commutative rings and algebras (e.g., Hochschild, André-Quillen, cyclic, dihedral, etc.)), 18G31. arXiv math.AC, math.CT. Level 3: graduate.
 
@@ -2335,7 +2335,7 @@
 
 ### Minimal resolutions reveal projective dimension
 
-**Remember:** Over the residue field, all differentials vanish.
+**Remember:** A free resolution over a Noetherian local ring is minimal when all differential entries lie in the maximal ideal, or differentials vanish after tensoring with the residue field.
 
 *True by definition.* MSC 13D05 (Homological dimension and commutative rings). arXiv math.AC. Level 3: graduate.
 
@@ -2351,7 +2351,7 @@
 
 ### Serre's definition of regular rings by global dimension shuts out Nagata's example
 
-**Remember:** A uniform bound on resolutions forbids infinite dimension.
+**Remember:** A commutative Noetherian ring is regular in Serre's sense when one integer bounds every module's projective dimension, the least such bound being its global dimension.
 
 *Rules out counterexamples.* MSC 13D05 (Homological dimension and commutative rings), 13H05. arXiv math.AC. Level 3: graduate.
 
@@ -2369,7 +2369,7 @@
 
 ### Serre's homological criterion makes regularity descend along flat local maps
 
-**Remember:** Regular means the residue field has a finite resolution.
+**Remember:** A Noetherian local ring R is regular when its maximal ideal 𝔪 is generated by dim R elements, or equivalently R/𝔪 has a finite free resolution.
 
 *True by definition.* MSC 13D05 (Homological dimension and commutative rings), 13H05. arXiv math.AC. Level 3: graduate.
 
@@ -2385,7 +2385,7 @@
 
 ### Testing projective dimension by Tor with the residue field bounds every module
 
-**Remember:** The last nonzero Tor against the residue field detects projective dimension.
+**Remember:** For a nonzero finitely generated module M over a Noetherian local ring with residue field k, pd M is the largest i with Torᵢ(M, k) ≠ 0, or ∞.
 
 *True by definition.* MSC 13D05 (Homological dimension and commutative rings), 13D07. arXiv math.AC. Level 3: graduate.
 
@@ -2401,7 +2401,7 @@
 
 ### Defining Gorenstein by finite injective dimension makes regular rings Gorenstein
 
-**Remember:** Finite global dimension bounds every injective dimension, including that of R.
+**Remember:** A commutative Noetherian local ring R is Gorenstein when R has a finite injective resolution over itself, and globally when all its prime localizations do.
 
 *True by definition.* MSC 13D07 (Homological functors on modules of commutative rings (Tor, Ext, etc.)), 13H10, 13D05. arXiv math.AC. Level 3: graduate.
 
@@ -2421,7 +2421,7 @@
 
 ### Flat base change lets Ext be computed over the larger ring
 
-**Remember:** Flatness keeps resolutions exact, and the adjunction does the rest.
+**Remember:** A ring map R → R′ is flat when tensoring with R′ keeps exact sequences of R-modules exact.
 
 *True by definition.* MSC 13D07 (Homological functors on modules of commutative rings (Tor, Ext, etc.)), 18G15. arXiv math.AC, math.CT. Level 3: graduate.
 
@@ -2437,7 +2437,7 @@
 
 ### Flatness of the ring map makes Tor commute with base change
 
-**Remember:** A flat ring map carries free resolutions to free resolutions.
+**Remember:** A ring map R → R′ is flat when tensoring with R′ keeps all exact sequences of R-modules exact.
 
 *Rules out counterexamples.* MSC 13D07 (Homological functors on modules of commutative rings (Tor, Ext, etc.)), 18G15. arXiv math.AC, math.CT. Level 3: graduate.
 
@@ -2453,7 +2453,7 @@
 
 ### Perfect complexes are exactly the compact objects of the derived category
 
-**Remember:** Perfect complexes are built from R in finitely many steps.
+**Remember:** An R-complex is perfect if quasi-isomorphic to a bounded complex of finite projectives, and compact in D(R) if maps out of it commute with arbitrary direct sums.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 13D09 (Derived categories and commutative rings), 18G80. arXiv math.AC, math.AG. Level 3: graduate.
 
@@ -2472,7 +2472,7 @@
 
 ### Pseudo-coherence equals finite cohomology over Noetherian rings and works beyond them
 
-**Remember:** Resolve downward from a top degree using finite free modules at every step.
+**Remember:** A pseudo-coherent R-complex is one quasi-isomorphic to a bounded-above complex of finite free R-modules.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 13D09 (Derived categories and commutative rings), 13D02, 13E15. arXiv math.AC, math.AG. Level 3: graduate.
 
@@ -2490,7 +2490,7 @@
 
 ### Depth two keeps punctures connected
 
-**Remember:** Depth two means functions on the punctured spectrum are just R.
+**Remember:** For a Noetherian local ring R with maximal ideal 𝔪, depth is the least i with Hⁱ\_𝔪(R) ≠ 0 from deriving 𝔪-power torsion, and the punctured spectrum omits 𝔪.
 
 *Rules out counterexamples.* MSC 13D45 (Local cohomology and commutative rings). arXiv math.AC. Level 3: graduate.
 
@@ -2506,7 +2506,7 @@
 
 ### Gorenstein rings dualize themselves, so local duality uses Ext into R
 
-**Remember:** Gorenstein means R already has finite injective dimension, so R dualizes itself.
+**Remember:** Noetherian local R is Gorenstein if R has finite injective dimension over itself; dualizing D has finite injective dimension, R ≅ RHom(D, D), and bounded finitely generated cohomology.
 
 *True by definition.* MSC 13D45 (Local cohomology and commutative rings), 13H10, 13D07. arXiv math.AC. Level 3: graduate.
 
@@ -2527,7 +2527,7 @@
 
 ### Local cohomology ignores ideal thickening
 
-**Remember:** Local cohomology sees only the closed set, not the ideal.
+**Remember:** Local cohomology at an ideal I derives the functor of sections supported on V(I), meaning they vanish outside the primes containing I.
 
 *True by definition.* MSC 13D45 (Local cohomology and commutative rings). arXiv math.AC. Level 3: graduate.
 
@@ -2545,7 +2545,7 @@
 
 ### Local cohomology makes Cohen–Macaulay mean cohomology in one degree
 
-**Remember:** Depth is where local cohomology starts, dimension is where it stops.
+**Remember:** A nonzero finite M over a Noetherian local ring is Cohen–Macaulay when dim M = depth M, the longest 𝔪-sequence of nonzerodivisors mod earlier terms, and Hⁱ\_𝔪 derives 𝔪-power torsion.
 
 *Makes the theorem clean to state or prove.* MSC 13D45 (Local cohomology and commutative rings), 13C14. arXiv math.AC. Level 3: graduate.
 
@@ -2557,7 +2557,7 @@
 
 **Wikipedia:** [Local cohomology](https://en.wikipedia.org/wiki/Local_cohomology). It says: “These two bounds together yield a characterisation of Cohen–Macaulay modules over local rings: they are precisely those modules where Hⁿ<sub>m</sub>(M) vanishes for all but one n.”
 
-**Paper or page:** [Dualizing, Lemma 47.11.1.](https://stacks.math.columbia.edu/tag/0AVZ), [Local Cohomology, Lemma 51.4.7.](https://stacks.math.columbia.edu/tag/0DXC), [Local Cohomology, Lemma 51.4.9.](https://stacks.math.columbia.edu/tag/0DXE). It says: “the smallest integer i such that H<sup>i<sub>I</sub></sup>(M) is nonzero.”
+**Paper or page:** [Dualizing, Lemma 47.11.1.](https://stacks.math.columbia.edu/tag/0AVZ), [Local Cohomology, Lemma 51.4.7.](https://stacks.math.columbia.edu/tag/0DXC), [Local Cohomology, Lemma 51.4.9.](https://stacks.math.columbia.edu/tag/0DXE). It says: “the smallest integer i such that H<sup>i</sup><sub>I</sub>(M) is nonzero.”
 
 **Sources:**
 
@@ -2565,7 +2565,7 @@
 
 ### Local cohomology measures extension failure
 
-**Remember:** Local cohomology is what restriction to the complement loses or misses.
+**Remember:** For an A-module M on X = Spec A and U = X ∖ Z, local cohomology Hⁱ<sub>Z</sub>(M) is the cohomology of the fibre, the mapping cone shifted by −1, of RΓ(X, M̃) → RΓ(U, M̃).
 
 *True by definition.* MSC 13D45 (Local cohomology and commutative rings). arXiv math.AC. Level 3: graduate.
 
@@ -2575,13 +2575,13 @@
 
 **How the definition helps.** The fibre gives an exact sequence 0 → H⁰<sub>Z</sub>(M) → M → H⁰(U,M̃) → H¹<sub>Z</sub>(M) → H¹(X,M̃) (our own). The last term is zero because X is affine, so the sequence stops there (our own).
 
-**Paper or page:** [Local Cohomology, Lemma 51.2.2.](https://stacks.math.columbia.edu/tag/0DWR). It says: “given $M$ there is an exact sequence $$ 0 \\to H<sup>0<sub>Z</sub></sup>(M) \\to M \\to H<sup>0</sup>(U, \\mathcal{F}) \\to H<sup>1<sub>Z</sub></sup>(M) \\to 0 $$”
+**Paper or page:** [Local Cohomology, Lemma 51.2.2.](https://stacks.math.columbia.edu/tag/0DWR). It says: “given $M$ there is an exact sequence $$ 0 \\to H<sup>0</sup><sub>Z</sub>(M) \\to M \\to H<sup>0</sup>(U, \\mathcal{F}) \\to H<sup>1</sup><sub>Z</sub>(M) \\to 0 $$”
 
 **Sources:** none listed.
 
 ### Regularity defined by local cohomology never rises when finite-length torsion is removed
 
-**Remember:** Regularity is read off local cohomology, and torsion only touches degree zero.
+**Remember:** For a finite graded module M over a polynomial ring with degree-1 variables over a field, reg(M) is the max of end(Hⁱ\_𝔪(M)) + i, with end the top nonzero degree and end(0) = −∞.
 
 *True by definition.* MSC 13D45 (Local cohomology and commutative rings), 13D02. arXiv math.AC, math.AG. Level 3: graduate.
 
@@ -2591,7 +2591,7 @@
 
 **How the definition helps.** Removing the finite-length part H⁰\_𝔪(M) kills degree-zero local cohomology and leaves the higher ones unchanged, so the largest value can only drop (our own step). The other definition, by free resolutions, does not show this, since the resolution changes completely. The work went into the Eisenbud–Goto theorem that the two definitions agree.
 
-**Wikipedia:** [Local cohomology](https://en.wikipedia.org/wiki/Local_cohomology), [Castelnuovo–Mumford regularity](https://en.wikipedia.org/wiki/Castelnuovo%E2%80%93Mumford_regularity). It says: “For example, the Castelnuovo–Mumford regularity can be formulated using local cohomology as reg(M) = sup{end(H<sup>i<sub>m</sub></sup>(M))+i \| 0 ≤ i ≤ dim(M)}”
+**Wikipedia:** [Local cohomology](https://en.wikipedia.org/wiki/Local_cohomology), [Castelnuovo–Mumford regularity](https://en.wikipedia.org/wiki/Castelnuovo%E2%80%93Mumford_regularity). It says: “For example, the Castelnuovo–Mumford regularity can be formulated using local cohomology as reg(M) = sup{end(H<sup>i</sup><sub>m</sub>(M))+i \| 0 ≤ i ≤ dim(M)}”
 
 **Sources:**
 
@@ -2599,7 +2599,7 @@
 
 ### Torsion as a union of annihilators makes local cohomology an Ext colimit
 
-**Remember:** Torsion is a colimit of Homs, so local cohomology is a colimit of Exts.
+**Remember:** For an ideal a of a ring A, the torsion functor Γₐ takes elements killed by a power of a, or the union of Hom(A/aⁿ, M), and local cohomology Hⁱₐ is its i-th right derived functor.
 
 *True by definition.* MSC 13D45 (Local cohomology and commutative rings), 13D07. arXiv math.AC. Level 3: graduate.
 
@@ -2611,7 +2611,7 @@
 
 **Wikipedia:** [Local cohomology](https://en.wikipedia.org/wiki/Local_cohomology). It says: “and for this reason, the local cohomology of an R-module M agrees with a direct limit of Ext modules”
 
-**Paper or page:** [Dualizing, Lemma 47.8.2.](https://stacks.math.columbia.edu/tag/0954). It says: “For any object K of D(A) we have RΓ<sub>I</sub>(K) = hocolim RHom<sub>A</sub>(A/Iⁿ, K) in D(A) and R<sup>qΓ<sub>I</sub></sup>(K) = colim<sub>n</sub> Ext<sub>A</sub><sup>q</sup>(A/Iⁿ, K) as modules for all q ∈ Z.”
+**Paper or page:** [Dualizing, Lemma 47.8.2.](https://stacks.math.columbia.edu/tag/0954). It says: “For any object K of D(A) we have RΓ<sub>I</sub>(K) = hocolim RHom<sub>A</sub>(A/Iⁿ, K) in D(A) and R<sup>qΓ</sup><sub>I</sub>(K) = colim<sub>n</sub> Ext<sub>A</sub><sup>q</sup>(A/Iⁿ, K) as modules for all q ∈ Z.”
 
 **Sources:**
 
@@ -2620,7 +2620,7 @@
 
 ### Čech length bounds local cohomology
 
-**Remember:** No term past the last generator means no cohomology there.
+**Remember:** For generators f₁,…,fᵣ of an ideal, the augmented Čech complex of M puts in degree 0 ≤ j ≤ r sums of M localized at products of j distinct fᵢ, with alternating localization maps.
 
 *True by definition.* MSC 13D45 (Local cohomology and commutative rings). arXiv math.AC. Level 3: graduate.
 
@@ -2636,7 +2636,7 @@
 
 ### Coherent rings give finitely presented modules degreewise finite free resolutions
 
-**Remember:** A finitely presented kernel lets you repeat the same finite free step.
+**Remember:** A commutative ring is coherent when every map between finitely presented modules, each a finite free cokernel, has a finitely presented kernel.
 
 *True by definition. Confidence: medium.* MSC 13E15 (Commutative rings and modules of finite generation or presentation; number of generators), 13D02. arXiv math.AC. Level 3: graduate.
 
@@ -2652,7 +2652,7 @@
 
 ### Finite presentation makes flat modules projective and locally free
 
-**Remember:** Flat plus finitely presented equals finite locally free.
+**Remember:** An R-module is finitely presented when it is a cokernel of a map of finite free R-modules, and flat when tensoring with it preserves injections.
 
 *Rules out counterexamples.* MSC 13E15 (Commutative rings and modules of finite generation or presentation; number of generators), 13C11, 13C10. arXiv math.AC. Level 3: graduate.
 
@@ -2671,7 +2671,7 @@
 
 ### Finitely presented modules are exactly those whose maps commute with filtered colimits
 
-**Remember:** Finitely presented objects meet a filtered colimit at some finite stage.
+**Remember:** An R-module is finitely presented when it is the cokernel of a map between two finite free R-modules.
 
 *True by definition.* MSC 13E15 (Commutative rings and modules of finite generation or presentation; number of generators), 18A30. arXiv math.AC, math.CT. Level 3: graduate.
 
@@ -2691,7 +2691,7 @@
 
 ### Being Dedekind is a local property and survives integral closure
 
-**Remember:** Noetherian, integrally closed, dimension at most one: all three survive.
+**Remember:** A Dedekind domain is a Noetherian integrally closed integral domain, containing all fraction roots of monic polynomials over it, where every nonzero prime is maximal.
 
 *Makes the theorem clean to state or prove.* MSC 13F05 (Dedekind, Prüfer, Krull and Mori rings and their generalizations), 13B22. arXiv math.AC, math.NT. Level 3: graduate.
 
@@ -2707,7 +2707,7 @@
 
 ### Defining Prüfer domains by flatness makes tensor products of torsion-free modules torsion-free
 
-**Remember:** Torsion-free is flat, and flat keeps injections injective.
+**Remember:** A Prüfer domain is an integral domain whose torsion-free modules, where nonzero scalars act injectively, are all flat, preserving injections under tensoring.
 
 *True by definition.* MSC 13F05 (Dedekind, Prüfer, Krull and Mori rings and their generalizations), 13C11. arXiv math.AC. Level 3: graduate.
 
@@ -2723,7 +2723,7 @@
 
 ### Fractional exponents give every branch of an algebraic curve a series
 
-**Remember:** Allow fractional exponents with one common denominator, bounded below.
+**Remember:** A Puiseux series over a field k is a formal Laurent series in x¹⁄ⁿ for one positive integer n, so bounded-below exponents share denominator n.
 
 *Makes the theorem clean to state or prove.* MSC 13F25 (Formal power series rings), 32S05, 30B10. arXiv math.CV, math.AG. Level 3: graduate.
 
@@ -2739,7 +2739,7 @@
 
 ### Left-finite support makes Novikov series closed under multiplication
 
-**Remember:** Finitely many terms below any bound keep products finite.
+**Remember:** Over a totally ordered abelian group G and commutative ring k, a Novikov series G → k has finite support below every g ∈ G, adding pointwise and multiplying by convolution.
 
 *Rules out counterexamples. Confidence: medium.* MSC 13F25 (Formal power series rings), 12J25, 16W60. arXiv math.AC, math.SG. Level 3: graduate.
 
@@ -2755,7 +2755,7 @@
 
 ### Allowing any ordered value group gives every valuation ring a valuation
 
-**Remember:** Any ordered group may hold the values, so K×/D× works.
+**Remember:** A valuation on K maps K× homomorphically to a totally ordered abelian group with v(x+y) ≥ min(v(x), v(y)), v(0) = ∞; a valuation ring is a subring with x or x⁻¹ for all x ∈ K×.
 
 *True by definition.* MSC 13F30 (Valuation rings), 12J20. arXiv math.AC, math.NT. Level 3: graduate.
 
@@ -2773,7 +2773,7 @@
 
 ### Discrete valuation rings need Noetherianity
 
-**Remember:** A principal maximal ideal measures order when its powers intersect in zero.
+**Remember:** A discrete valuation ring is a Noetherian local domain whose unique maximal ideal is generated by a single nonzero element.
 
 *Rules out counterexamples.* MSC 13F30 (Valuation rings). arXiv math.AC. Level 3: graduate.
 
@@ -2791,7 +2791,7 @@
 
 ### The divisibility test makes quotients of valuation rings by primes valuation rings
 
-**Remember:** Of any two elements one divides the other, and quotients keep this.
+**Remember:** A valuation ring is a domain where of any two elements one divides the other, equivalently holding x or 1/x for every nonzero fraction x.
 
 *True by definition.* MSC 13F30 (Valuation rings), 12J20. arXiv math.AC. Level 3: graduate.
 
@@ -2807,7 +2807,7 @@
 
 ### The inverse test makes valuation ring ideals linearly ordered
 
-**Remember:** One of two nonzero elements divides the other.
+**Remember:** A valuation ring A of a field K is a subring containing x or x⁻¹ for every nonzero x ∈ K, so of any two nonzero elements of A one divides the other.
 
 *True by definition.* MSC 13F30 (Valuation rings), 13A18. arXiv math.AC. Level 3: graduate.
 
@@ -2829,7 +2829,7 @@
 
 ### The x-or-1/x test makes composite valuation rings valuation rings
 
-**Remember:** Test an element in A′, then test its residue in A.
+**Remember:** A valuation ring is a subring holding x or x⁻¹ for nonzero x; its composite with a residue-field valuation ring keeps elements reducing into it.
 
 *True by definition.* MSC 13F30 (Valuation rings), 12J20. arXiv math.AC. Level 3: graduate.
 
@@ -2845,7 +2845,7 @@
 
 ### The x-or-1/x test survives directed limits of valuation rings
 
-**Remember:** Test each pair at a stage that already contains both.
+**Remember:** A valuation ring is a domain in which, of any two elements, one divides the other.
 
 *True by definition.* MSC 13F30 (Valuation rings), 12J20. arXiv math.AC. Level 3: graduate.
 
@@ -2861,7 +2861,7 @@
 
 ### Valuation rings restrict to subfields
 
-**Remember:** An element and its inverse stay in the same subfield.
+**Remember:** A valuation ring of a field is a subring containing x or x⁻¹ for every nonzero element x.
 
 *True by definition.* MSC 13F30 (Valuation rings). arXiv math.AC. Level 3: graduate.
 
@@ -2879,7 +2879,7 @@
 
 ### Valuation rings, holding x or 1/x, capture integral closure
 
-**Remember:** Of x and 1/x, a valuation ring always holds one.
+**Remember:** A valuation ring of a field is a subring holding x or 1/x for every nonzero element x.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 13F30 (Valuation rings), 13B22. arXiv math.AC, math.NT. Level 3: graduate.
 
@@ -2897,7 +2897,7 @@
 
 ### Value bounds classify valuation ideals
 
-**Remember:** An ideal keeps every value above any value it already contains.
+**Remember:** A valuation on a field K is a homomorphism from K× to a totally ordered abelian group with v(x+y) ≥ min(v(x),v(y)); its ring holds 0 and v(x) ≥ 0.
 
 *True by definition.* MSC 13F30 (Valuation rings). arXiv math.AC. Level 3: graduate.
 
@@ -2913,7 +2913,7 @@
 
 ### A strict p-ring is determined by its residue ring, and its elements are series of Teichmüller representatives
 
-**Remember:** A strict p-ring is p-adically complete, has no p-torsion and is perfect modulo p, so it is the ring of Witt vectors of its residue ring.
+**Remember:** A strict p-ring is a commutative ring A equal to the inverse limit of A/pⁿA with p a nonzerodivisor and x ↦ xᵖ bijective on A/pA; \[x\] limits pⁿ-th powers of pⁿ-th-root lifts of x.
 
 *True by definition. Confidence: medium.* MSC 13F35 (Witt vectors and related rings), 11S15, 13J10. arXiv math.AC, math.NT. Level 3: graduate.
 
@@ -2932,7 +2932,7 @@
 
 ### Defining δ-rings by a p-derivation makes Frobenius lifts ring maps
 
-**Remember:** δ is the Frobenius lift minus the pth power, over p.
+**Remember:** For a prime p, a δ-ring is a commutative ring with a map δ satisfying δ(0)=δ(1)=0, δ(x+y)=δ(x)+δ(y)+(xᵖ+yᵖ−(x+y)ᵖ)/p, and δ(xy)=xᵖδ(y)+yᵖδ(x)+pδ(x)δ(y).
 
 *True by definition.* MSC 13F35 (Witt vectors and related rings), 14F30. arXiv math.AC, math.NT. Level 3: graduate.
 
@@ -2952,7 +2952,7 @@
 
 ### Ghost coordinates make big Witt vectors over rational algebras a ring
 
-**Remember:** In ghost coordinates, all operations are coordinate by coordinate.
+**Remember:** Big Witt vectors of a commutative ℚ-algebra A are sequences (a₁,a₂,…) whose ghost components wₙ = ∑<sub>d∣n</sub> d·a<sub>d</sub><sup>(n/d)</sup> add and multiply entrywise.
 
 *True by definition.* MSC 13F35 (Witt vectors and related rings). arXiv math.AC. Level 3: graduate.
 
@@ -2968,7 +2968,7 @@
 
 ### Limits and colimits of δ-rings are computed on the underlying rings
 
-**Remember:** A δ-structure is a section to W₂, which passes through diagrams.
+**Remember:** For a prime p, a δ-ring is a ring A with a ring map A → W₂(A) into length-two Witt vectors whose first component is the identity.
 
 *True by definition.* MSC 13F35 (Witt vectors and related rings), 18A30. arXiv math.AC, math.AG. Level 3: graduate.
 
@@ -2989,7 +2989,7 @@
 
 ### Perfect p-complete δ-rings are exactly Witt vectors of perfect rings
 
-**Remember:** Perfect plus p-complete means W of a perfect 𝔽ₚ-algebra.
+**Remember:** For a prime p, a δ-ring is a commutative ring with Frobenius lift φ(x) = xᵖ + pδ(x) an endomorphism, perfect if φ is bijective, and p-adically complete if A → limₙ A/pⁿA is bijective.
 
 *Rules out counterexamples.* MSC 13F35 (Witt vectors and related rings), 13A35. arXiv math.AC, math.NT. Level 3: graduate.
 
@@ -3007,7 +3007,7 @@
 
 ### Perfect residue fields give Witt reduction modulo p
 
-**Remember:** Times p is Frobenius then shift; perfection makes it fill the kernel.
+**Remember:** A characteristic-p field k is perfect when every element is a pth power, its Witt vectors W(k) are sequences (a₀,a₁,…) in k, and reduction sends each sequence to a₀.
 
 *Rules out counterexamples. Confidence: medium.* MSC 13F35 (Witt vectors and related rings), 11S85. arXiv math.NT. Level 3: graduate.
 
@@ -3023,7 +3023,7 @@
 
 ### Witt vectors are the cofree δ-ring on a ring
 
-**Remember:** Map a δ-ring into R, and it lifts uniquely to W(R).
+**Remember:** For a prime p, a δ-ring is a commutative ring A with a ring map into length-two Witt pairs W₂(A) whose first coordinate is the identity, and δ-ring maps commute with these.
 
 *Makes the theorem clean to state or prove.* MSC 13F35 (Witt vectors and related rings). arXiv math.AC, math.NT. Level 3: graduate.
 
@@ -3044,7 +3044,7 @@
 
 ### Excellent rings shut out Nagata's badly behaved Noetherian rings
 
-**Remember:** Excellent means regular formal fibers, open regular loci, and universal catenarity.
+**Remember:** A Noetherian ring is excellent if it has geometrically regular formal fibers, open regular loci in finite-type algebras, and equal-length saturated chains between fixed primes.
 
 *Rules out counterexamples.* MSC 13F40 (Excellent rings). arXiv math.AC. Level 3: graduate.
 
@@ -3062,7 +3062,7 @@
 
 ### Finite global dimension makes localizations of regular local rings regular
 
-**Remember:** Regular local rings have uniformly bounded resolutions, and localization preserves that bound.
+**Remember:** A Noetherian local ring is regular when it has finite global dimension, meaning every module has a projective resolution of length at most one fixed bound.
 
 *True by definition.* MSC 13H05 (Regular local rings), 13D05. arXiv math.AC. Level 3: graduate.
 
@@ -3080,7 +3080,7 @@
 
 ### Regular local rings make smoothness independent of the embedding
 
-**Remember:** Smoothness belongs to the local ring, not to the equations.
+**Remember:** A Noetherian local ring is regular when its Krull dimension equals the minimum number of generators of its maximal ideal.
 
 *True by definition.* MSC 13H05 (Regular local rings), 14B05. arXiv math.AC, math.AG. Level 3: graduate.
 
@@ -3099,7 +3099,7 @@
 
 ### Dimension drops detect regular sequences
 
-**Remember:** Complete the parameters, then take the prefix.
+**Remember:** A d-dimensional Noetherian local ring is Cohen–Macaulay if every system of parameters, d maximal-ideal elements giving dimension 0, is regular, each nonzerodivisor mod prior ones.
 
 *True by definition.* MSC 13H10 (Special types (Cohen-Macaulay, Gorenstein, Buchsbaum, etc.)). arXiv math.AC. Level 3: graduate.
 
@@ -3115,7 +3115,7 @@
 
 ### Finite injective dimension of a local ring forces it to be Cohen–Macaulay
 
-**Remember:** Gorenstein: the ring itself is its own dualizing module.
+**Remember:** A commutative Noetherian ring is Gorenstein if every prime localization has finite injective dimension over itself, admitting a finite injective resolution.
 
 *True by definition.* MSC 13H10 (Special types (Cohen-Macaulay, Gorenstein, Buchsbaum, etc.)), 13D07. arXiv math.AC. Level 3: graduate.
 
@@ -3135,7 +3135,7 @@
 
 ### Regular quotients preserve Gorensteinness
 
-**Remember:** Both rings share one final quotient with a one-line socle.
+**Remember:** A Noetherian local ring is Gorenstein if a maximal-ideal regular sequence leaves a dimension-zero quotient whose maximal-ideal annihilator, the socle, is one-dimensional.
 
 *True by definition.* MSC 13H10 (Special types (Cohen-Macaulay, Gorenstein, Buchsbaum, etc.)). arXiv math.AC. Level 3: graduate.
 
@@ -3155,7 +3155,7 @@
 
 ### Testing every prime makes Cohen–Macaulay rings stay Cohen–Macaulay after localization
 
-**Remember:** Every local ring of S⁻¹R is a local ring of R.
+**Remember:** A Noetherian ring is Cohen–Macaulay if every R\_𝔭 has dimension equal to its depth, the greatest length of a maximal-ideal sequence of nonzerodivisors mod earlier ones.
 
 *True by definition.* MSC 13H10 (Special types (Cohen-Macaulay, Gorenstein, Buchsbaum, etc.)), 13B30. arXiv math.AC. Level 3: graduate.
 
@@ -3173,7 +3173,7 @@
 
 ### The socle detects graded quotients
 
-**Remember:** A nonzero graded kernel must hit the socle line.
+**Remember:** For a finite-dimensional commutative graded algebra in degrees ≥ 0 over its degree-0 field, Gorenstein means a 1-dimensional socle of elements killed by positive degrees.
 
 *Rules out counterexamples.* MSC 13H10 (Special types (Cohen-Macaulay, Gorenstein, Buchsbaum, etc.)). arXiv math.AC. Level 3: graduate.
 
@@ -3193,7 +3193,7 @@
 
 ### Regular parameters reduce multiplicity to length
 
-**Remember:** Regular parameters leave only degree zero in the Koszul sum.
+**Remember:** In a dimension-d Noetherian local ring, Cohen–Macaulay means every system of parameters, d elements with ideal radical the maximal ideal, is a regular sequence mod earlier terms.
 
 *Rules out counterexamples.* MSC 13H15 (Multiplicity theory and related topics). arXiv math.AC. Level 3: graduate.
 
@@ -3203,13 +3203,13 @@
 
 **How the definition helps.** Serre's formula writes the multiplicity as an alternating sum of lengths of Koszul homology, and for a regular sequence only H₀ = R/I survives (our own). Without Cohen–Macaulay, take k\[\[t,u,v\]\]/(u²,uv,v²,tu,tv) with I = (t), where R/I has length 3 (our own). The lengths of R/(tⁿ) are n + 2, so the multiplicity is 1 (our own).
 
-**Paper or page:** [Intersection, Theorem 43.15.5.](https://stacks.math.columbia.edu/tag/0AZZ). It says: “Then $$ e<sub>I</sub>(M, r) = \\sum (-1)<sup>i\\text{length}<sub>A</sub></sup> H<sub>i</sub>(K\_\\bullet(f<sub>1</sub>, \\ldots, f<sub>r</sub>) \\otimes<sub>A</sub> M) $$”
+**Paper or page:** [Intersection, Theorem 43.15.5.](https://stacks.math.columbia.edu/tag/0AZZ). It says: “Then $$ e<sub>I</sub>(M, r) = \\sum (-1)<sup>i\\text{length}</sup><sub>A</sub> H<sub>i</sub>(K\_\\bullet(f<sub>1</sub>, \\ldots, f<sub>r</sub>) \\otimes<sub>A</sub> M) $$”
 
 **Sources:** none listed.
 
 ### Serre's Tor formula fixes intersection multiplicity where length overcounts
 
-**Remember:** Higher Tor terms correct the overcount of the naive length.
+**Remember:** For subvarieties meeting properly in codimension-sum components of a smooth variety, Serre's intersection multiplicity is ∑ᵢ (−1)ⁱ length<sub>A</sub> Torᵢᴬ(A/I, A/J) in local ring A.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 13H15 (Multiplicity theory and related topics), 13D07, 14C17. arXiv math.AC, math.AG. Level 3: graduate.
 
@@ -3227,7 +3227,7 @@
 
 ### Serre's Tor sum corrects intersection multiplicity where length overcounts
 
-**Remember:** Higher Tors correct the length when one variety is not Cohen–Macaulay.
+**Remember:** For finite modules M, N over a regular local ring A with M ⊗ N of finite length, Serre's multiplicity is χ(M, N) = ∑ᵢ (−1)ⁱ length<sub>A</sub> Torᵢᴬ(M, N).
 
 *Rules out counterexamples.* MSC 13H15 (Multiplicity theory and related topics), 13D07, 14C17. arXiv math.AC, math.AG. Level 3: graduate.
 
@@ -3245,7 +3245,7 @@
 
 ### Early local rings had to be Noetherian, which keeps Krull's intersection theorem
 
-**Remember:** The historical local ring had one maximal ideal and finitely generated ideals.
+**Remember:** A Noetherian local ring, once called just a local ring, is a commutative ring with one maximal ideal in which every ideal is finitely generated.
 
 *Rules out counterexamples. Confidence: medium.* MSC 13H99 (Local rings and semilocal rings), 13J10. arXiv math.AC. Level 3: graduate.
 
@@ -3263,7 +3263,7 @@
 
 ### Excluding the zero ring makes local rings those with one closed point
 
-**Remember:** Local means exactly one closed point, and the empty spectrum has none.
+**Remember:** A local ring is a ring with exactly one maximal ideal, which excludes the zero ring where 0 = 1.
 
 *Rules out counterexamples.* MSC 13H99 (Local rings and semilocal rings), 14A15. arXiv math.AC, math.AG. Level 3: graduate.
 
@@ -3281,7 +3281,7 @@
 
 ### Residue sequences show p-adic integers modulo pⁿ are integers modulo pⁿ
 
-**Remember:** Reduction modulo a power is just reading that term.
+**Remember:** For a prime p, a p-adic integer is a sequence xₖ ∈ ℤ/pᵏℤ for k ≥ 1 with coordinatewise operations and xₖ₊₁ reducing to xₖ mod pᵏ.
 
 *True by definition. Confidence: medium.* MSC 13J10 (Complete rings, completion), 11S99. arXiv math.NT, math.AC. Level 3: graduate.
 
@@ -3297,7 +3297,7 @@
 
 ### Every Nisnevich cover of a henselian local scheme splits, so its Nisnevich cohomology vanishes
 
-**Remember:** A henselian ring is a point that every Nisnevich cover must hit squarely.
+**Remember:** A local ring R with maximal ideal m and residue field k is henselian if every étale R-algebra S with a prime q over m of residue field k has a section S → R pulling m back to q.
 
 *True by definition. Confidence: medium.* MSC 13J15 (Henselian rings), 14F20. arXiv math.AG, math.AC. Level 3: graduate.
 
@@ -3317,7 +3317,7 @@
 
 ### Henselian as finite algebras split makes finite local extensions henselian
 
-**Remember:** Henselian means every finite algebra splits as a product of local rings.
+**Remember:** A local ring is henselian when every commutative algebra finite as a module over it is a finite product of local rings.
 
 *True by definition.* MSC 13J15 (Henselian rings), 13B40. arXiv math.AC. Level 3: graduate.
 
@@ -3333,7 +3333,7 @@
 
 ### Lifting simple roots makes finite étale algebras over a henselian ring the same as over its residue field
 
-**Remember:** Every simple root of a monic polynomial modulo the maximal ideal lifts to a root in the ring.
+**Remember:** A local ring R is henselian if simple residue roots of monic polynomials lift, and R<sup>h</sup> is initial among henselian local rings under maximal-ideal-preserving maps from R.
 
 *True by definition.* MSC 13J15 (Henselian rings), 13B40, 14F20. arXiv math.AC, math.AG. Level 3: graduate.
 
@@ -3370,7 +3370,7 @@
 
 ### The integers of the maximal unramified extension are the strict henselization, and its Galois group is the Galois group of the residue field
 
-**Remember:** The strict henselization adds all unramified extensions: π stays a uniformizer and the residue field becomes separably closed.
+**Remember:** The strict henselization R<sup>sh</sup> of a henselian discrete valuation ring with uniformizer π is the colimit of S\_𝔮 over étale algebras S and primes 𝔮 over πR embedding into k<sup>sep</sup>.
 
 *True by definition.* MSC 13J15 (Henselian rings), 11S15, 13B40. arXiv math.AC, math.NT. Level 3: graduate.
 
@@ -3390,7 +3390,7 @@
 
 ### A subring of a Huber ring is a ring of definition exactly when it is open and bounded
 
-**Remember:** Open and bounded: no ideal has to be named.
+**Remember:** A Huber ring has a ring of definition, an open subring with finitely generated ideal powers I<sup>n</sup> basing 0-neighborhoods; S is bounded if every open U ∋ 0 contains V·S for some open V ∋ 0.
 
 *Makes the theorem clean to state or prove.* MSC 13J99 (Topological rings and modules), 14G22. arXiv math.AC, math.AG. Level 3: graduate.
 
@@ -3408,7 +3408,7 @@
 
 ### Bounded sets of a Tate ring are those that a power of a small unit moves into a ring of definition
 
-**Remember:** Bounded means that one small factor shrinks the whole set.
+**Remember:** A subset S of a topological ring is bounded when every open neighbourhood U of 0 admits an open neighbourhood V of 0 with V·S ⊂ U.
 
 *True by definition.* MSC 13J99 (Topological rings and modules), 14G22, 46J05. arXiv math.AC, math.AG. Level 3: graduate.
 
@@ -3427,7 +3427,7 @@
 
 ### Power-bounded elements form a ring because they are the union of the rings of definition
 
-**Remember:** An element is power-bounded when it can join a ring of definition.
+**Remember:** In a Huber ring, having open subring A<sub>0</sub> topologized by finitely generated ideal powers, x ∈ A° is power-bounded if every open U ∋ 0 has open V ∋ 0 with V·x<sup>n</sup> ⊂ U for all n ≥ 0.
 
 *True by definition.* MSC 13J99 (Topological rings and modules), 14G22. arXiv math.AC, math.AG. Level 3: graduate.
 
@@ -3448,7 +3448,7 @@
 
 ### Topologically nilpotent elements lie in every ring of integral elements
 
-**Remember:** Open catches a power; integrally closed catches the root.
+**Remember:** An element f of a topological ring is topologically nilpotent, forming the set A°°, when f<sup>n</sup> → 0, meaning every open neighbourhood of 0 contains f<sup>n</sup> for all large n.
 
 *True by definition.* MSC 13J99 (Topological rings and modules), 13B22, 14G22. arXiv math.AC, math.AG. Level 3: graduate.
 
@@ -3467,7 +3467,7 @@
 
 ### Defining differentials through derivations gives their transitivity sequence at once
 
-**Remember:** To vanish on the middle ring, kill all differentials coming from it.
+**Remember:** The module of differentials Ω(C/B) carries the universal B-derivation: an additive product-rule map killing the image of B.
 
 *True by definition. Confidence: medium.* MSC 13N05 (Modules of differentials). arXiv math.AC, math.AG. Level 3: graduate.
 
@@ -3483,7 +3483,7 @@
 
 ### Defining differentials through derivations makes them commute with base change
 
-**Remember:** A derivation on the changed algebra is fixed by its values on the original.
+**Remember:** The module of differentials Ω(S/R) carries the universal R-derivation: an additive product-rule map killing the image of R.
 
 *True by definition.* MSC 13N05 (Modules of differentials). arXiv math.AC, math.AG. Level 3: graduate.
 
@@ -3499,7 +3499,7 @@
 
 ### Kähler C∞-differentials of smooth functions are exactly the smooth 1-forms
 
-**Remember:** Demand the chain rule for every smooth function, not only polynomials.
+**Remember:** Kähler C∞-differentials are the target of the universal smooth derivation obeying the chain rule for all smooth f: ℝⁿ → ℝ.
 
 *Rules out counterexamples.* MSC 13N05 (Modules of differentials), 58A10, 58A40. arXiv math.DG, math.AC. Level 3: graduate.
 
@@ -3517,7 +3517,7 @@
 
 ### Small separating invariant sets force large components in the separating variety
 
-**Remember:** m separating invariants give m equations for the separating variety.
+**Remember:** The separating variety is the pairs (u, v) no invariant separates; a separating set separates every pair that some invariant does.
 
 *Makes the theorem clean to state or prove.* MSC 13A50 (Actions of groups on commutative rings; invariant theory), 14L24. arXiv math.RT, math.AC. Level 4: research.
 
@@ -3535,7 +3535,7 @@
 
 ### Torsion-free λ-rings are rings with commuting Frobenius lifts
 
-**Remember:** Torsion-free λ-ring: one Frobenius lift for each prime, all commuting.
+**Remember:** A λ-ring mimics exterior powers, and commuting Frobenius lifts are commuting endomorphisms ψₚ with ψₚ(x) ≡ xᵖ mod p at each prime p.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 13A99 (General commutative ring theory), 13A35, 19A99. arXiv math.AC, math.KT. Level 4: research.
 
@@ -3555,7 +3555,7 @@
 
 ### Elements of the Habiro ring have a value at every root of unity, and the values determine the element
 
-**Remember:** Allow infinite sums of polynomial multiples of (1 − q)(1 − q²)⋯(1 − qⁿ); at a root of unity all but finitely many terms are zero.
+**Remember:** The Habiro ring is the inverse limit of ℤ\[q\]/((q)ₙ), infinite sums ∑ aₙ(q)ₙ with aₙ ∈ ℤ\[q\] and (q)ₙ = (1 − q)⋯(1 − qⁿ).
 
 *Makes the theorem clean to state or prove.* MSC 13B35 (Completion of commutative rings), 57K16, 11B65. arXiv math.AC, math.QA. Level 4: research.
 
@@ -3573,7 +3573,7 @@
 
 ### Flatness makes weakly étale maps compose and survive base change
 
-**Remember:** Weakly étale: the map and its multiplication map are both flat.
+**Remember:** A ring map A → B is weakly étale when both A → B and the multiplication map B ⊗ₐ B → B are flat.
 
 *True by definition.* MSC 13B40 (Étale and flat extensions; Henselization; Artin approximation), 13C11. arXiv math.AC, math.AG. Level 4: research.
 
@@ -3594,7 +3594,7 @@
 
 ### Height-one intersections preserve reflexivity
 
-**Remember:** Recover a reflexive module from its height-one pieces.
+**Remember:** A finite torsion-free module M over a normal Noetherian domain is reflexive when it equals ⋂ Mₚ over height-one primes inside M ⊗ K.
 
 *True by definition. Confidence: medium.* MSC 13C13 (Other special types of modules and ideals in commutative rings). arXiv math.AC. Level 4: research.
 
@@ -3610,7 +3610,7 @@
 
 ### Cohen–Macaulay complexes give new proofs of homological conjectures
 
-**Remember:** Full depth, finite homology, and degree zero survives reduction to k.
+**Remember:** A maximal Cohen–Macaulay complex over (R, 𝔪, k) has bounded finitely generated homology, depth<sub>R</sub> M = dim R, and nonzero H₀(M) → H₀(k ⊗ᴸ<sub>R</sub> M).
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 13C14 (Cohen-Macaulay modules), 13D02, 13D22. arXiv math.AC. Level 4: research.
 
@@ -3628,7 +3628,7 @@
 
 ### One-degree duality preserves Cohen–Macaulay modules
 
-**Remember:** Cohen–Macaulay means the dual lives in exactly one degree.
+**Remember:** A finite module M of dimension d is Cohen–Macaulay when Extⁱ(M, ω) for a normalized dualizing complex ω is nonzero only at i = −d.
 
 *True by definition.* MSC 13C14 (Cohen-Macaulay modules). arXiv math.AC. Level 4: research.
 
@@ -3644,7 +3644,7 @@
 
 ### Sequentially Cohen–Macaulay modules are closed under direct sums
 
-**Remember:** Cohen–Macaulay layers, sorted by strictly increasing dimension.
+**Remember:** A finite module is sequentially Cohen–Macaulay when a finite chain 0 ⊂ ⋯ ⊂ M has nonzero Cohen–Macaulay quotients of strictly increasing dimension.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 13C14 (Cohen-Macaulay modules). arXiv math.AC. Level 4: research.
 
@@ -3662,7 +3662,7 @@
 
 ### Dual cosupport joins exact sequences
 
-**Remember:** Cosupport is the support of the Matlis dual.
+**Remember:** The cosupport of an R-module M is the support of its Matlis dual Hom<sub>R</sub>(M, E), where E is the injective hull of the residue field.
 
 *True by definition.* MSC 13C60 (Module categories and commutative rings). arXiv math.AC. Level 4: research.
 
@@ -3680,7 +3680,7 @@
 
 ### Matrix factorizations make resolutions over hypersurfaces periodic of period two
 
-**Remember:** Two matrices whose products are f, alternating forever modulo f.
+**Remember:** A matrix factorization of f ∈ 𝔪 is square matrices with φψ = ψφ = fI; an A/(f)-module is maximal Cohen–Macaulay when depth equals dim A/(f).
 
 *Makes the theorem clean to state or prove.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13C14. arXiv math.AC. Level 4: research.
 
@@ -3698,7 +3698,7 @@
 
 ### Tensoring factorizations of V and W gives one of V + W
 
-**Remember:** Curvatures add under tensor product because the cross terms cancel.
+**Remember:** A matrix factorization of W is a ℤ/2-graded free module with part-swapping map d, d² = W·1, tensored via d ⊗ 1 + 1 ⊗ d′ with sign (−1)<sup>\|e\|</sup>.
 
 *True by definition.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 18G35. arXiv math.AC, math.AG. Level 4: research.
 
@@ -3716,7 +3716,7 @@
 
 ### Weak proregularity makes derived completion agree with completion
 
-**Remember:** Positive Koszul homology dies along the tower of powers.
+**Remember:** An ideal is weakly proregular when for some generators and every i, n ≥ 1, the map Hᵢ(K(a₁ᵐ,…,aᵣᵐ)) → Hᵢ(K(a₁ⁿ,…,aᵣⁿ)) is zero for some m ≥ n.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13B35, 13D45. arXiv math.AC, math.RA. Level 4: research.
 
@@ -3735,7 +3735,7 @@
 
 ### Weak proregularity makes Čech cohomology compute local cohomology
 
-**Remember:** Positive Koszul homology dies along the tower of powers.
+**Remember:** A sequence a₁,…,aᵣ is weakly proregular when for all i, n ≥ 1, some m ≥ n kills Hᵢ(K(a₁ᵐ,…,aᵣᵐ)) → Hᵢ(K(a₁ⁿ,…,aᵣⁿ)).
 
 *True by definition.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13B35, 13D45. arXiv math.AC, math.RA. Level 4: research.
 
@@ -3754,7 +3754,7 @@
 
 ### Working in the cone of Betti diagrams proves the multiplicity bounds
 
-**Remember:** Betti tables are positive mixtures of pure ones.
+**Remember:** A Betti diagram counts degree-j generators βᵢⱼ at step i of a minimal free resolution, and is pure if each nonzero step uses one degree.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 13D40. arXiv math.AC. Level 4: research.
 
@@ -3772,7 +3772,7 @@
 
 ### Writing W as a sum of products gives Koszul matrix factorizations
 
-**Remember:** Each product aᵢbᵢ is a factorization, and tensoring adds them up.
+**Remember:** A matrix factorization of W has square matrices AB = BA = W·1; the Koszul matrix factorization of ∑ aᵢbᵢ tensors the 1 × 1 pairs (aᵢ, bᵢ).
 
 *True by definition.* MSC 13D02 (Syzygies, resolutions, complexes and commutative rings), 14B05. arXiv math.AC, math.AG. Level 4: research.
 
@@ -3792,7 +3792,7 @@
 
 ### The derived tensor product is an animated ring, so Tor is a graded-commutative ring
 
-**Remember:** An animated ring is a commutative ring in each simplicial degree, taken up to the maps that are isomorphisms on all homotopy groups.
+**Remember:** Animated rings invert πᵢ-isomorphisms of simplicial commutative rings, and derived tensor Pₙ ⊗<sub>R</sub> B uses a simplicial polynomial R-algebra P with only π₀(P) = A.
 
 *True by definition. Confidence: medium.* MSC 13D03 ((Co)homology of commutative rings and algebras (e.g., Hochschild, André-Quillen, cyclic, dihedral, etc.)), 13D07, 18G31. arXiv math.AC, math.AG. Level 4: research.
 
@@ -3811,7 +3811,7 @@
 
 ### Complete intersection dimension gives Serre's criterion for complete intersections
 
-**Remember:** Allow regular-sequence quotients, and complete intersections behave like regular rings.
+**Remember:** Complete intersection dimension of M is inf(pd<sub>Q</sub>(M ⊗<sub>R</sub> R′) − pd<sub>Q</sub>(R′)) over flat local R → R′ and surjections Q → R′ with regular-sequence kernel.
 
 *Makes the theorem clean to state or prove.* MSC 13D05 (Homological dimension and commutative rings), 13H10. arXiv math.AC. Level 4: research.
 
@@ -3829,7 +3829,7 @@
 
 ### Gorenstein dimension extends Auslander–Buchsbaum and characterizes Gorenstein rings
 
-**Remember:** Totally reflexive modules look free when tested against R.
+**Remember:** Totally reflexive G has G → G\*\* an isomorphism and Extⁱ(G, R) = Extⁱ(G\*, R) = 0 for i &gt; 0; Gorenstein dimension is the shortest such resolution length.
 
 *Makes the theorem clean to state or prove.* MSC 13D05 (Homological dimension and commutative rings), 13H10. arXiv math.AC. Level 4: research.
 
@@ -3847,7 +3847,7 @@
 
 ### A one-module dualizing complex forces the ring to be Cohen–Macaulay
 
-**Remember:** A dualizing complex that lives in a single degree.
+**Remember:** A dualizing module D is a finite A-module of finite injective dimension with A → Hom<sub>A</sub>(D, D) an isomorphism and Extⁱ<sub>A</sub>(D, D) = 0 for i &gt; 0.
 
 *Makes the theorem clean to state or prove.* MSC 13D07 (Homological functors on modules of commutative rings (Tor, Ext, etc.)), 13C14, 13D45. arXiv math.AC. Level 4: research.
 
@@ -3865,7 +3865,7 @@
 
 ### L-complete modules form the abelian category that I-adically complete modules cannot
 
-**Remember:** Complete in the derived sense: L₀ changes nothing.
+**Remember:** A module M is L-complete when M → L₀(M) is an isomorphism, where L₀ is H₀ of a termwise I-adically completed projective resolution.
 
 *Makes the theorem clean to state or prove.* MSC 13D07 (Homological functors on modules of commutative rings (Tor, Ext, etc.)), 13B35, 13J10. arXiv math.AC. Level 4: research.
 
@@ -3884,7 +3884,7 @@
 
 ### Regular local rings remove the non-rigid Tor of the node
 
-**Remember:** One vanishing positive Tor forces every later Tor to vanish.
+**Remember:** A finitely generated module M over a local ring is Tor-rigid if Torᵢ(M, N) = 0 for some i ≥ 1 forces Torⱼ(M, N) = 0 for all j ≥ i and finitely generated N.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 13D07 (Homological functors on modules of commutative rings (Tor, Ext, etc.)), 13H05. arXiv math.AC. Level 4: research.
 
@@ -3903,7 +3903,7 @@
 
 ### Asking for a dualizing complex excludes Nagata's non-catenary Noetherian rings
 
-**Remember:** Finite, bounded, injective, and its self-maps are just the ring.
+**Remember:** A dualizing complex D over a Noetherian ring A is bounded with finitely generated cohomology, finite injective dimension, and A → RHom<sub>A</sub>(D, D) a derived isomorphism.
 
 *Rules out counterexamples.* MSC 13D09 (Derived categories and commutative rings), 13D07, 13E05. arXiv math.AC, math.AG. Level 4: research.
 
@@ -3921,7 +3921,7 @@
 
 ### Defining derived tensors by K-flat replacements makes them associative
 
-**Remember:** Replace all three inputs once, then regroup the ordinary tensor product.
+**Remember:** A complex is K-flat if tensoring with it preserves acyclicity, and the derived tensor product tensors quasi-isomorphic K-flat replacements.
 
 *True by definition.* MSC 13D09 (Derived categories and commutative rings), 18G80. arXiv math.KT. Level 4: research.
 
@@ -3939,7 +3939,7 @@
 
 ### Defining K-flat complexes by a tensor test makes them survive base change
 
-**Remember:** After changing rings, test on the same complexes viewed over the old ring.
+**Remember:** A complex K of R-modules is K-flat when K ⊗<sub>R</sub> M is acyclic for every acyclic complex M of R-modules.
 
 *True by definition.* MSC 13D09 (Derived categories and commutative rings), 18G35. arXiv math.KT, math.AC. Level 4: research.
 
@@ -3957,7 +3957,7 @@
 
 ### Décalage reduced modulo f is the Bockstein complex of cohomology
 
-**Remember:** Divide by fⁱ in degree i, then reduce the resulting cycle modulo f.
+**Remember:** For a nonzerodivisor f, the décalage η<sub>f</sub> M is the subcomplex of M\[1/f\] with degree-i terms x ∈ fⁱMⁱ and dx ∈ fⁱ⁺¹Mⁱ⁺¹ on f-torsion-free M.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 13D09 (Derived categories and commutative rings), 14F30. arXiv math.AG, math.AC. Level 4: research.
 
@@ -3975,7 +3975,7 @@
 
 ### Décalage replaces each cohomology group by its quotient by f-torsion
 
-**Remember:** Require one more factor of f after applying the differential.
+**Remember:** For a nonzerodivisor f acting injectively on M, the décalage η<sub>f</sub> M keeps degree-i elements x ∈ fⁱMⁱ in M\[1/f\] with dx ∈ fⁱ⁺¹Mⁱ⁺¹.
 
 *True by definition.* MSC 13D09 (Derived categories and commutative rings), 14F30. arXiv math.AG, math.AC. Level 4: research.
 
@@ -3994,7 +3994,7 @@
 
 ### Generation by the unit makes every thick subcategory a tensor ideal
 
-**Remember:** If the unit builds everything, every thick subcategory absorbs tensor products.
+**Remember:** A thick subcategory is full triangulated and closed under direct summands; the unit generates thickly when shifts, cones, and direct summands of it yield everything.
 
 *Rules out counterexamples. Confidence: medium.* MSC 13D09 (Derived categories and commutative rings), 18G80, 14A30. arXiv math.AC, math.CT. Level 4: research.
 
@@ -4013,7 +4013,7 @@
 
 ### Requiring torsion-free terms makes décalage respect quasi-isomorphisms
 
-**Remember:** One extra factor of f, on terms where f is injective.
+**Remember:** For a nonzerodivisor f acting injectively on M, the décalage η<sub>f</sub> M is the subcomplex of M\[1/f\] keeping x ∈ fⁱMⁱ with dx ∈ fⁱ⁺¹Mⁱ⁺¹.
 
 *True by definition.* MSC 13D09 (Derived categories and commutative rings), 14F30. arXiv math.AG, math.AC. Level 4: research.
 
@@ -4031,7 +4031,7 @@
 
 ### Tor amplitude survives base change
 
-**Remember:** Test against modules over the new ring as modules over the old one.
+**Remember:** A complex K over A has Tor amplitude in \[a, b\] when K ⊗ᴸ<sub>A</sub> N has cohomology only in degrees a to b for every A-module N.
 
 *True by definition.* MSC 13D09 (Derived categories and commutative rings). arXiv math.AC. Level 4: research.
 
@@ -4047,7 +4047,7 @@
 
 ### A Frobenius isomorphism forces torsion modules over regular rings to be injective
 
-**Remember:** Frobenius changes nothing, and powers of 𝔪 kill every element.
+**Remember:** Frobenius base change of M is M ⊗<sub>A,F</sub> A along F(a) = aᵖ, and M is 𝔪-power torsion when some power of 𝔪 kills each element.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 13D45 (Local cohomology and commutative rings), 13A35. arXiv math.AC. Level 4: research.
 
@@ -4066,7 +4066,7 @@
 
 ### Derived local cohomology changes rings
 
-**Remember:** Changing rings changes each localization in the same way.
+**Remember:** Derived local cohomology RΓ<sub>Z</sub>(K) for Z = V(f₁,…,fᵣ) tensors K with the augmented Čech complex, the tensor product of all A → A<sub>f</sub>ᵢ.
 
 *True by definition.* MSC 13D45 (Local cohomology and commutative rings). arXiv math.AC. Level 4: research.
 
@@ -4082,7 +4082,7 @@
 
 ### Derived supports compose by intersection
 
-**Remember:** Joining the generator lists intersects the closed supports.
+**Remember:** Derived local cohomology RΓ for I = (f₁,…,fᵣ) tensors with the augmented Čech complex, the tensor product of A → A<sub>f</sub>ᵢ, for derived sections supported on V(I).
 
 *True by definition.* MSC 13D45 (Local cohomology and commutative rings). arXiv math.AC. Level 4: research.
 
@@ -4098,7 +4098,7 @@
 
 ### Derived torsion fixes torsion complexes
 
-**Remember:** A right adjoint to a full inclusion fixes objects already inside.
+**Remember:** Derived torsion RΓ<sub>I</sub>(K) → K is the universal map to K from an I-torsion complex, one with cohomology elements killed by powers of I.
 
 *True by definition.* MSC 13D45 (Local cohomology and commutative rings). arXiv math.AC. Level 4: research.
 
@@ -4114,7 +4114,7 @@
 
 ### Leibniz operators force torsion modules over power series rings to be injective
 
-**Remember:** Each coordinate derivative acts on module elements by the product rule.
+**Remember:** Leibniz operators on a k\[\[x₁,…,xₙ\]\]-module M in characteristic zero are additive maps Dᵢ satisfying Dᵢ(fz) = ∂ᵢ(f)z + fDᵢ(z).
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 13D45 (Local cohomology and commutative rings), 13N10. arXiv math.AC. Level 4: research.
 
@@ -4132,7 +4132,7 @@
 
 ### Normalizing the dualizing complex makes local duality hold without a shift
 
-**Remember:** Normalize so that RHom(κ, ω) is κ; then duality needs no shift.
+**Remember:** A dualizing complex ω• for a Noetherian ring A is bounded with finitely generated cohomology, finite injective dimension, and A ≅ RHom(ω•, ω•), normalized locally when RHom(κ, ω•) ≅ κ.
 
 *Makes the theorem clean to state or prove.* MSC 13D45 (Local cohomology and commutative rings), 14B15. arXiv math.AC, math.AG. Level 4: research.
 
@@ -4151,7 +4151,7 @@
 
 ### Small-dimensional ideals rule out Hartshorne's non-cofinite local cohomology
 
-**Remember:** Support lies over the ideal, and every Ext from its quotient is finite.
+**Remember:** Over a Noetherian ring R, a module N is a-cofinite when Supp(N) ⊆ V(a) and Extⁱ<sub>R</sub>(R/a, N) is finitely generated for every i ≥ 0.
 
 *Rules out counterexamples. Confidence: medium.* MSC 13D45 (Local cohomology and commutative rings), 13E05. arXiv math.AC. Level 4: research.
 
@@ -4161,7 +4161,7 @@
 
 **How the definition helps.** The dimension bound excludes Hartshorne’s example, where dim R/a = 2 and second local cohomology fails cofiniteness (our own). The Bahmanpour–Naghipour cofiniteness theorem supplies the conclusion in every degree when dim R/a ≤ 1 (our own).
 
-**Paper or page:** [A characterization result of cofinite local cohomology modules](https://arxiv.org/abs/2305.10202). It says: “(b) dim R/a ≤ 1. See \[BN\]. Then H<sup>i<sub>a</sub></sup>(M) is a–cofinite for all i ≥ 0.”
+**Paper or page:** [A characterization result of cofinite local cohomology modules](https://arxiv.org/abs/2305.10202). It says: “(b) dim R/a ≤ 1. See \[BN\]. Then H<sup>i</sup><sub>a</sub>(M) is a–cofinite for all i ≥ 0.”
 
 **Sources:**
 
@@ -4171,7 +4171,7 @@
 
 ### Torsion and completion as adjoints make torsion and complete complexes equivalent
 
-**Remember:** Torsion sees only the completion, and completion sees only the torsion.
+**Remember:** For finitely generated a, derived torsion RΓₐ is right adjoint to a-power torsion complexes, and derived completion Λ left-adjoins complexes K with RHom<sub>A</sub>(A\[1/f\], K) = 0 for f ∈ a.
 
 *True by definition.* MSC 13D45 (Local cohomology and commutative rings), 13D09, 13B35. arXiv math.AC. Level 4: research.
 
@@ -4190,7 +4190,7 @@
 
 ### Counting generators up to symmetry makes infinite polynomial rings Noetherian
 
-**Remember:** Count generators together with all their translates under variable permutations.
+**Remember:** A polynomial ring is Noetherian up to a variable-permutation group when every invariant ideal is generated by the group translates of finitely many polynomials.
 
 *Makes the theorem clean to state or prove.* MSC 13E05 (Commutative Noetherian rings and modules), 13A50. arXiv math.RT, math.AC. Level 4: research.
 
@@ -4208,7 +4208,7 @@
 
 ### With the Noetherian Bézout definition, ℤ is constructively a principal ideal domain
 
-**Remember:** Finite lists get one generator; ascending chains of finite ideals pause.
+**Remember:** A constructive PID is a Bézout Noetherian domain: every finite list generates a principal ideal, and ascending chains of finitely generated ideals have two equal consecutive terms.
 
 *Makes the theorem clean to state or prove.* MSC 13F10 (Principal ideal rings), 13E05, 03F65. arXiv math.AC, math.LO. Level 4: research.
 
@@ -4226,7 +4226,7 @@
 
 ### Modified power series over zero-dimensional rings stay flat
 
-**Remember:** Keep each power series inside one Artinian piece, and flatness returns.
+**Remember:** Over R integral over an Artinian subring R₀, the modified series ring 𝓕⟦X₁,…,Xₙ⟧ holds power series whose coefficients all lie in one finite R₀-subalgebra of R.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 13F25 (Formal power series rings), 13C11, 13C15. arXiv math.AC, math.RA. Level 4: research.
 
@@ -4244,7 +4244,7 @@
 
 ### A δ-structure makes Frobenius kill all p-torsion
 
-**Remember:** δ makes φ(x) = xᵖ + pδ(x) a ring map.
+**Remember:** A δ-ring is a commutative ring with δ(0) = δ(1) = 0, δ(x+y) = δ(x)+δ(y)+(xᵖ+yᵖ−(x+y)ᵖ)/p, and δ(xy) = xᵖδ(y)+yᵖδ(x)+pδ(x)δ(y), lifting Frobenius via xᵖ + pδ(x).
 
 *True by definition.* MSC 13F35 (Witt vectors and related rings). arXiv math.NT, math.AC. Level 4: research.
 
@@ -4263,7 +4263,7 @@
 
 ### Distinguished elements make the prism condition depend only on the ideal
 
-**Remember:** Distinguished means δ(d) is a unit, like δ(p).
+**Remember:** An element d of a δ-ring is distinguished when δ(d) is a unit.
 
 *Makes the theorem clean to state or prove.* MSC 13F35 (Witt vectors and related rings), 14F30. arXiv math.NT, math.AG. Level 4: research.
 
@@ -4282,7 +4282,7 @@
 
 ### Verschiebung substitution is injective
 
-**Remember:** Substitution moves each coefficient to a distinct degree and loses none of them.
+**Remember:** Big Witt vectors of length m are series with constant term 1 modulo tᵐ⁺¹ added by multiplication, and Verschiebung Vₙ maps length m to length nm by substituting tⁿ for t.
 
 *True by definition.* MSC 13F35 (Witt vectors and related rings), 19D50. arXiv math.KT. Level 4: research.
 
@@ -4300,7 +4300,7 @@
 
 ### Koszul Euler characteristics turn multiplicity into a test for Cohen–Macaulayness
 
-**Remember:** Multiplicity is colength minus the higher Koszul homology.
+**Remember:** For a system of parameters x of a Noetherian local ring R, the Koszul Euler characteristic is χ(x; R) = ∑ᵢ (−1)ⁱ length Hᵢ(x; R) of the Koszul complex of x.
 
 *True by definition. Confidence: medium.* MSC 13H15 (Multiplicity theory and related topics), 13D02, 13H10. arXiv math.AC. Level 4: research.
 
@@ -4318,7 +4318,7 @@
 
 ### For absolute-valued Huber rings, topological simplicity means the completion is a field
 
-**Remember:** A dense ideal contains elements close to one.
+**Remember:** A topological ring is topologically simple if its only closed ideals are 0 and the ring, and a Huber ring has an open subring with an I-adic topology for finitely generated I.
 
 *True by definition. Confidence: medium.* MSC 13J10 (Complete rings, completion), 13A18, 14G22. arXiv math.NT, math.AC. Level 4: research.
 
@@ -4336,7 +4336,7 @@
 
 ### Degree-compatible orders make two kinds of confluence agree
 
-**Remember:** Order by degree, and the weaker confluence is already enough.
+**Remember:** For a series reducing two ways, topological confluence reduces both further to agree below any degree n, and infinitary confluence gives convergent reductions with one limit.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 13P10 (Gröbner bases; other bases for ideals and modules (e.g., Janet and border bases)), 13F25, 68Q42. arXiv math.AC, math.RA. Level 4: research.
 

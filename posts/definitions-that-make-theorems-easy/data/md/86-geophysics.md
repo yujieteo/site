@@ -1,6 +1,6 @@
 ### Buoyancy sign predicts oscillation
 
-**Remember:** N² is buoyancy's restoring pull per unit of lift.
+**Remember:** In a resting fluid of density ρ(z), the squared buoyancy frequency is N² = −gρ′(z)/ρ₀, with reference inertia density ρ₀ &gt; 0.
 
 *True by definition.* MSC 86A10 (Meteorology and atmospheric physics), 86A05. arXiv physics.ao-ph. Level 2: later undergraduate.
 
@@ -16,7 +16,7 @@
 
 ### Geopotential height absorbs varying gravity
 
-**Remember:** Measure altitude by lifting work so gravity drops out of the conversion.
+**Remember:** Geopotential height is the lifting work per unit mass against gravity from a reference level, divided by standard gravity.
 
 *True by definition.* MSC 86A10 (Meteorology and atmospheric physics). arXiv physics.geo-ph. Level 2: later undergraduate.
 
@@ -32,7 +32,7 @@
 
 ### Potential temperature survives adiabatic motion
 
-**Remember:** Compare air parcels after bringing them to the same pressure without heating.
+**Remember:** Potential temperature is an air parcel’s temperature if brought reversibly without heat exchange to a fixed reference pressure.
 
 *True by definition.* MSC 86A10 (Meteorology and atmospheric physics). arXiv physics.geo-ph. Level 2: later undergraduate.
 
@@ -48,7 +48,7 @@
 
 ### Authalic latitude preserves ellipsoid area
 
-**Remember:** Match the area of each latitude band before drawing the map.
+**Remember:** Authalic latitude is the same-hemisphere latitude on an equal-area sphere whose band from the equator matches the ellipsoid band’s area.
 
 *True by definition.* MSC 86A30 (Geodesy, mapping problems). arXiv physics.geo-ph. Level 2: later undergraduate.
 
@@ -66,7 +66,7 @@
 
 ### Chord radius preserves mapped area
 
-**Remember:** Use chord length as the map radius to keep areas unchanged.
+**Remember:** The spherical Lambert azimuthal equal-area map keeps each point’s bearing from the center and sets map radius to the straight chord length.
 
 *True by definition.* MSC 86A30 (Geodesy, mapping problems). arXiv physics.geo-ph. Level 2: later undergraduate.
 
@@ -84,7 +84,7 @@
 
 ### Mercator straightens compass courses
 
-**Remember:** Mercator stretches latitude until a steady compass bearing has a steady slope.
+**Remember:** The spherical Mercator map plots longitude horizontally and the integral of secant of latitude from the equator vertically.
 
 *True by definition.* MSC 86A30 (Geodesy, mapping problems). arXiv physics.geo-ph. Level 2: later undergraduate.
 
@@ -102,7 +102,7 @@
 
 ### The geoid follows local level
 
-**Remember:** A level surface is one on which gravity can do no work.
+**Remember:** The geoid is the constant-potential surface of Earth’s effective gravity including rotation, chosen to fit mean sea level.
 
 *True by definition.* MSC 86A30 (Geodesy, mapping problems). arXiv physics.geo-ph. Level 2: later undergraduate.
 
@@ -118,7 +118,7 @@
 
 ### Depth integration removes Ekman viscosity
 
-**Remember:** Integrate the spiral and only the surface stress remains.
+**Remember:** Ekman transport is the depth integral of horizontal ocean current minus the interior current balancing pressure and Earth's rotation.
 
 *True by definition.* MSC 86A05 (Hydrology, hydrography, oceanography). arXiv physics.ao-ph. Level 3: graduate.
 
@@ -134,7 +134,7 @@
 
 ### Shallow-water potential vorticity follows parcels
 
-**Remember:** Divide the total spin by layer depth to cancel stretching.
+**Remember:** Shallow-water potential vorticity is absolute vorticity, the vertical curl of horizontal velocity plus planetary rotation, divided by water depth.
 
 *True by definition.* MSC 86A05 (Hydrology, hydrography, oceanography). arXiv physics.geo-ph. Level 3: graduate.
 
@@ -152,7 +152,7 @@
 
 ### Fixed rotation prevents geostrophic divergence
 
-**Remember:** With fixed rotation, the divergence of a rotated gradient cancels.
+**Remember:** An f-plane is a flat local model with constant nonzero Coriolis parameter, and geostrophic wind balances rotation against pressure force.
 
 *Rules out counterexamples.* MSC 86A10 (Meteorology and atmospheric physics). arXiv physics.geo-ph. Level 3: graduate.
 
@@ -168,7 +168,7 @@
 
 ### Layer thickness directs thermal wind
 
-**Remember:** Wind shear runs along thickness contours, as wind runs along height contours.
+**Remember:** Geopotential is work per unit mass to lift air against gravity, and geopotential thickness between fixed pressure surfaces is upper minus lower geopotential.
 
 *True by definition.* MSC 86A10 (Meteorology and atmospheric physics). arXiv physics.ao-ph. Level 3: graduate.
 
@@ -184,7 +184,7 @@
 
 ### Fault-plane swaps preserve moment tensors
 
-**Remember:** Switch the normal and slip direction and the tensor stays the same.
+**Remember:** For slip on a flat fault in an isotropic elastic solid, the moment tensor is a(nsᵀ + snᵀ) with slip strength a, unit normal n, and unit slip s.
 
 *True by definition.* MSC 86A15 (Seismology (including tsunami modeling), earthquakes), 74J15. arXiv physics.geo-ph. Level 3: graduate.
 
@@ -200,7 +200,7 @@
 
 ### River order gaps survive pruning
 
-**Remember:** Pruning lowers both surviving orders by one and leaves their gap alone.
+**Remember:** Horton–Strahler order gives headwaters 1 and takes the max incoming order plus 1 on ties; Tokunaga T(i, j) for i &lt; j is expected order-i side branches per order-j branch.
 
 *True by definition.* MSC 86A05 (Hydrology, hydrography, oceanography). arXiv physics.geo-ph. Level 4: research.
 
@@ -219,7 +219,7 @@
 
 ### Steady water keeps discharge and head
 
-**Remember:** A steady current changes depth but keeps discharge and energy fixed.
+**Remember:** In shallow water of depth h, velocity u, and bed height b, discharge is q = hu and energy per unit mass is E = u²/2 + g(h + b).
 
 *Makes the theorem clean to state or prove.* MSC 86A05 (Hydrology, hydrography, oceanography), 65M08. arXiv physics.ao-ph. Level 4: research.
 
@@ -237,7 +237,7 @@
 
 ### Convexity removes hidden mass alternatives
 
-**Remember:** Known density and no hollows let outside gravity fix the shape.
+**Remember:** A convex body D contains any segment between two of its points, here with piecewise smooth boundary in bounded Ω, connected exterior closure, and positive integrable contrast f.
 
 *Makes the theorem clean to state or prove.* MSC 86A22 (Inverse problems in geophysics). arXiv physics.geo-ph. Level 4: research.
 

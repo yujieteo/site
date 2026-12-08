@@ -1,6 +1,6 @@
 ### Counting swapped identical particles once resolves the Gibbs paradox
 
-**Remember:** Swapping two identical atoms does not make a new state.
+**Remember:** Correct Boltzmann counting identifies states of N identical particles differing by a permutation, dividing phase-space volume by N!.
 
 *Rules out counterexamples.* MSC 82B03 (Foundations of equilibrium statistical mechanics), 82B05. arXiv cond-mat.stat-mech. Level 2: later undergraduate.
 
@@ -18,7 +18,7 @@
 
 ### Relative entropy selects Boltzmann equilibrium
 
-**Remember:** Free energy above equilibrium is a scaled relative entropy.
+**Remember:** For Boltzmann probabilities pᵢ ∝ exp(−Eᵢ/(kT)), free energy is F(q) = ∑ᵢ qᵢEᵢ + kT∑ᵢ qᵢ ln qᵢ and relative entropy is ∑ᵢ qᵢ ln(qᵢ/pᵢ).
 
 *True by definition.* MSC 82B05 (Classical equilibrium statistical mechanics (general)), 80A05. arXiv cond-mat.stat-mech. Level 2: later undergraduate.
 
@@ -34,7 +34,7 @@
 
 ### Boson mode sums require lower chemical potential
 
-**Remember:** Unlimited occupancy needs a weight ratio below one.
+**Remember:** For ideal boson occupations n ≥ 0, the grand canonical law is proportional to the mode product of weights exp(−β(ε − μ)n) whenever their sum is finite.
 
 *Rules out counterexamples.* MSC 82B10 (Quantum equilibrium statistical mechanics (general)). arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate.
 
@@ -52,7 +52,7 @@
 
 ### Domain walls determine spins up to reversal
 
-**Remember:** One starting spin fixes every spin across the walls.
+**Remember:** The domain walls of a ±1 Ising spin configuration on a graph are the edges whose two endpoint spins differ.
 
 *True by definition. Confidence: medium.* MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics). arXiv cond-mat.stat-mech, math.PR. Level 2: later undergraduate.
 
@@ -70,7 +70,7 @@
 
 ### Spin reversal pairs polynomial zeros
 
-**Remember:** Spin reversal exchanges the coefficients at opposite ends.
+**Remember:** For n spins ±1 in field h and z = exp(−2h), the field polynomial ∑ₖ aₖzᵏ sums k-down-spin interaction weights aₖ so exp(nh)∑ₖ aₖzᵏ is the partition function.
 
 *True by definition.* MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics), 82B26. arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate.
 
@@ -88,7 +88,7 @@
 
 ### Transfer matrices close rings by trace
 
-**Remember:** Multiply along the chain and take the trace to close it.
+**Remember:** The transfer matrix of a uniform ±1 Ising ring has entry T(s,t) = exp(−βE(s,t)), where E(s,t) pairs neighbor interaction with half of each site’s field energy.
 
 *True by definition.* MSC 82B23 (Exactly solvable models; Bethe ansatz). arXiv cond-mat.stat-mech, math-ph. Level 2: later undergraduate.
 
@@ -104,7 +104,7 @@
 
 ### Independent free energies add
 
-**Remember:** Independent weights multiply, so their free energies add.
+**Remember:** At temperature T &gt; 0, the partition function Z sums exp(−E/(kT)) over energy states, and the Helmholtz free energy is −kT log Z.
 
 *True by definition.* MSC 82B30 (Statistical thermodynamics). arXiv cond-mat.stat-mech. Level 2: later undergraduate.
 
@@ -122,7 +122,7 @@
 
 ### Shared thresholds order percolation configurations
 
-**Remember:** A larger threshold never closes an open edge.
+**Remember:** The standard coupling of bond percolation gives each edge an independent uniform number between 0 and 1 and opens edges with label at most p at level p.
 
 *True by definition.* MSC 82B43 (Percolation). arXiv math.PR, cond-mat.stat-mech. Level 2: later undergraduate.
 
@@ -138,7 +138,7 @@
 
 ### Random swaps give exclusion duality
 
-**Remember:** Run the same swaps backward to find the starting sites.
+**Remember:** The stirring construction of symmetric exclusion puts an independent fixed-rate Poisson clock on each graph edge and swaps its endpoints’ occupancies whenever it rings.
 
 *True by definition. Confidence: medium.* MSC 82C22 (Interacting particle systems in time-dependent statistical mechanics). arXiv math.PR, cond-mat.stat-mech. Level 2: later undergraduate.
 
@@ -156,7 +156,7 @@
 
 ### The Metropolis–Hastings rule maximizes reversible acceptance
 
-**Remember:** Take the smaller flow and use it in both directions.
+**Remember:** Metropolis–Hastings moves from x to distinct y with probability min(f(x,y), f(y,x))/π(x) for proposed flow f(x,y) = π(x)q(x,y), and stays at x otherwise.
 
 *True by definition.* MSC 82M31 (Monte Carlo methods applied to problems in statistical mechanics). arXiv math.PR, cond-mat.stat-mech. Level 2: later undergraduate.
 
@@ -174,7 +174,7 @@
 
 ### Canonical weights bar negative heat capacity
 
-**Remember:** In a heat bath, heat capacity is a scaled energy variance.
+**Remember:** The canonical distribution at heat-bath temperature T gives each state of energy E a probability proportional to exp(−E/(kT)).
 
 *Rules out counterexamples.* MSC 82B05 (Classical equilibrium statistical mechanics (general)), 80A10. arXiv cond-mat.stat-mech. Level 3: graduate.
 
@@ -192,7 +192,7 @@
 
 ### Relative entropy measures free-energy gaps
 
-**Remember:** The thermal matrix logarithm turns relative entropy into free energy.
+**Remember:** For thermal state φ = exp(−H/T)/tr exp(−H/T), a density matrix ρ has free energy F(ρ) = tr(ρH) + T tr(ρ log ρ) and relative entropy tr ρ(log ρ − log φ) to φ.
 
 *True by definition.* MSC 82B10 (Quantum equilibrium statistical mechanics (general)), 82B30. arXiv math-ph, cond-mat.stat-mech. Level 3: graduate.
 
@@ -208,7 +208,7 @@
 
 ### The thermal strip forces stationarity
 
-**Remember:** Real-time correlations continue through imaginary time β, with the order swapped.
+**Remember:** A Kubo–Martin–Schwinger state at β &gt; 0 analytically continues ω(AB(t)) across 0 ≤ Im z ≤ β to ω(B(t)A) at t + iβ.
 
 *True by definition. Confidence: medium.* MSC 82B10 (Quantum equilibrium statistical mechanics (general)). arXiv math-ph, cond-mat.stat-mech. Level 3: graduate.
 
@@ -226,7 +226,7 @@
 
 ### Thermal balance selects Gibbs weights
 
-**Remember:** Stationarity freezes the weights, but thermal balance fixes their ratios.
+**Remember:** A finite matrix state ω satisfies the Kubo–Martin–Schwinger condition when ω(A exp(−βH) B exp(βH)) = ω(BA) for all A, B.
 
 *Rules out counterexamples.* MSC 82B10 (Quantum equilibrium statistical mechanics (general)), 81T28. arXiv math-ph. Level 3: graduate.
 
@@ -246,7 +246,7 @@
 
 ### Clique weights separate regions
 
-**Remember:** Fix the separating spins and the two sides have separate weights.
+**Remember:** A spin law factorizes over cliques when it is proportional to a product of positive functions of one clique's spins.
 
 *True by definition.* MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics). arXiv math-ph, math.PR. Level 3: graduate.
 
@@ -264,7 +264,7 @@
 
 ### Cluster colors turn agreement into connectivity
 
-**Remember:** Same cluster means same color, and different clusters choose colors independently.
+**Remember:** Given a q-color Potts coloring, the cluster coupling opens each agreeing edge independently with probability 1 − exp(−K) and closes the rest.
 
 *True by definition.* MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics). arXiv cond-mat.stat-mech, math.PR. Level 3: graduate.
 
@@ -282,7 +282,7 @@
 
 ### Dimer signs prevent cancellation
 
-**Remember:** Choose edge signs so that matching weights add instead of cancel.
+**Remember:** A Kasteleyn matrix of a bipartite plane graph indexes black-to-white edge weights with signs whose product around each bounded 2k-face is (−1)ᵏ⁺¹.
 
 *Rules out counterexamples.* MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics), 05C70. arXiv math-ph, cond-mat.stat-mech. Level 3: graduate.
 
@@ -303,7 +303,7 @@
 
 ### Gibbs laws allow mixtures
 
-**Remember:** Resample either component and the mixture stays the same.
+**Remember:** A Gibbs law μ satisfies μK\_Λ = μ for every finite region Λ, staying unchanged when consistent local rules K\_Λ resample Λ given the exterior.
 
 *True by definition.* MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics). arXiv cond-mat.stat-mech, math.PR. Level 3: graduate.
 
@@ -319,7 +319,7 @@
 
 ### Gibbs measures turn a phase transition into non-uniqueness
 
-**Remember:** A Gibbs measure looks like the Boltzmann distribution in every finite window.
+**Remember:** A Gibbs measure has conditional density proportional to exp(−βE) against reference measures in each finite region for almost every exterior.
 
 *Makes the theorem clean to state or prove.* MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics), 82B26, 60K35. arXiv cond-mat.stat-mech, math.PR. Level 3: graduate.
 
@@ -338,7 +338,7 @@
 
 ### Independence kills connected correlations
 
-**Remember:** A log splits independent groups before the mixed derivative acts.
+**Remember:** The joint connected correlation of bounded X₁,…,Xₙ is the mixed derivative at zero, once per tᵢ, of log 𝔼\[exp(∑ᵢ tᵢXᵢ)\].
 
 *True by definition.* MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics), 60E10. arXiv cond-mat.stat-mech, math-ph. Level 3: graduate.
 
@@ -356,7 +356,7 @@
 
 ### One-site ratios factor partition sums
 
-**Remember:** Every new site multiplies the old sum by one plus its ratio.
+**Remember:** Building a partition sum site by site, a step's effective activity is the sum with the new binary site occupied over the sum with it empty.
 
 *True by definition. Confidence: medium.* MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics). arXiv math-ph, cond-mat.stat-mech. Level 3: graduate.
 
@@ -374,7 +374,7 @@
 
 ### Ordered spins bound boundary effects
 
-**Remember:** Ordered spins turn each disagreement into one difference of probabilities.
+**Remember:** An ordered coupling draws configurations from the +1 and −1 boundary ferromagnetic Ising laws together with plus spin ≥ minus spin everywhere.
 
 *True by definition.* MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics), 60K35. arXiv cond-mat.stat-mech, math.PR. Level 3: graduate.
 
@@ -392,7 +392,7 @@
 
 ### Positivity excludes hidden forbidden states
 
-**Remember:** Without zero probabilities, local independence becomes clique factors.
+**Remember:** A positive Markov random field gives every spin configuration positive probability and makes each spin conditionally independent of non-neighbors given neighbors.
 
 *Rules out counterexamples.* MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics), 60G60. arXiv math-ph, math.PR. Level 3: graduate.
 
@@ -410,7 +410,7 @@
 
 ### Local stability keeps partition sums finite
 
-**Remember:** Each added particle lowers the energy by at most one constant.
+**Remember:** A particle interaction is locally stable if adding one particle lowers energy by at most a fixed constant C for every allowed configuration and exterior.
 
 *Rules out counterexamples.* MSC 82B21 (Continuum models (systems of particles, etc.) arising in equilibrium statistical mechanics). arXiv math.PR, cond-mat.stat-mech. Level 3: graduate.
 
@@ -428,7 +428,7 @@
 
 ### Taking logs keeps only connected clusters
 
-**Remember:** Write each Boltzmann pair factor as one plus a bond.
+**Remember:** For pair energies u, a Mayer graph joins particles by edges of Mayer weight f = exp(−βu) − 1, with total weight the product of f over its edges.
 
 *True by definition.* MSC 82B21 (Continuum models (systems of particles, etc.) arising in equilibrium statistical mechanics). arXiv cond-mat.stat-mech, math-ph. Level 3: graduate.
 
@@ -448,7 +448,7 @@
 
 ### Duality fixes the Ising critical point
 
-**Remember:** Duality swaps hot and cold, so a lone critical point stays put.
+**Remember:** In the zero-field square-lattice Ising model with coupling K &gt; 0, the dual coupling K\* &gt; 0 satisfies exp(−2K\*) = tanh K.
 
 *True by definition.* MSC 82B23 (Exactly solvable models; Bethe ansatz). arXiv cond-mat.stat-mech, math-ph. Level 3: graduate.
 
@@ -466,7 +466,7 @@
 
 ### Phase transitions defined as non-analytic points need infinitely many particles
 
-**Remember:** A phase transition is where free energy stops being a power series.
+**Remember:** A phase transition is a point where the free energy fails to be locally a convergent power series in a thermodynamic variable.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 82B26 (Phase transitions (general) in equilibrium statistical mechanics), 82B30. arXiv cond-mat.stat-mech, math-ph. Level 3: graduate.
 
@@ -484,7 +484,7 @@
 
 ### Counting flows gives random-cluster weights
 
-**Remember:** Count flows, and each independent cycle gives one factor q.
+**Remember:** With edges opened independently, a mod-q flow balances inflow and outflow modulo q ≥ 2 on open edges at each vertex, weighted by that edge set's probability.
 
 *True by definition.* MSC 82B43 (Percolation). arXiv cond-mat.stat-mech, math.PR. Level 3: graduate.
 
@@ -502,7 +502,7 @@
 
 ### Disjoint witnesses bound joint probabilities
 
-**Remember:** Separate witnesses stop one open edge from doing double duty.
+**Remember:** Two increasing events, each preserved by opening more edges, occur disjointly when two disjoint sets of open edges each force one of the events.
 
 *Rules out counterexamples.* MSC 82B43 (Percolation), 60K35. arXiv math.PR, cond-mat.stat-mech. Level 3: graduate.
 
@@ -520,7 +520,7 @@
 
 ### Exponential work recovers free energy
 
-**Remember:** The work factor replaces the initial Boltzmann weight with the final one.
+**Remember:** Driving a thermally isolated classical system, trajectory work W is final minus initial energy, and exponential work is exp(−βW).
 
 *True by definition.* MSC 82C05 (Classical dynamic and nonequilibrium statistical mechanics (general)). arXiv cond-mat.stat-mech, math-ph. Level 3: graduate.
 
@@ -538,7 +538,7 @@
 
 ### Pairwise balance excludes steady currents
 
-**Remember:** Detailed balance means every edge carries zero net current.
+**Remember:** A stationary Markov chain state is in detailed balance when every pair of states exchanges probability at equal rates in both directions.
 
 *Rules out counterexamples.* MSC 82C05 (Classical dynamic and nonequilibrium statistical mechanics (general)). arXiv cond-mat.stat-mech. Level 3: graduate.
 
@@ -557,7 +557,7 @@
 
 ### Heat-bath updates are projections
 
-**Remember:** Once averaged over a spin, a second average changes nothing.
+**Remember:** At one site, the heat-bath step redraws its spin conditionally given the rest, and its operator takes conditional expectation given the other spins.
 
 *True by definition. Confidence: medium.* MSC 82C20 (Dynamic lattice systems (kinetic Ising, etc.) and systems on graphs in time-dependent statistical mechanics), 82M31. arXiv cond-mat.stat-mech, math.PR. Level 3: graduate.
 
@@ -573,7 +573,7 @@
 
 ### Insertion energies make particle births reversible
 
-**Remember:** Birth rates are Gibbs weight ratios, so births undo removals.
+**Remember:** With Gibbs density proportional to zⁿexp(−E)/n!, birth-and-death dynamics removes each particle at rate 1 and adds one at x at rate density z exp(−ΔE).
 
 *True by definition.* MSC 82C22 (Interacting particle systems in time-dependent statistical mechanics). arXiv math.PR, cond-mat.stat-mech. Level 3: graduate.
 
@@ -591,7 +591,7 @@
 
 ### Sorting solves hard-rod motion
 
-**Remember:** Let the points pass through, then sort to recover the rods.
+**Remember:** Shrink length-ℓ hard rods numbered 0,1,… from left by subtracting iℓ from center i, move points freely, then sort and add iℓ back at rank i.
 
 *True by definition.* MSC 82C23 (Exactly solvable dynamic models in time-dependent statistical mechanics), 82C21. arXiv math-ph. Level 3: graduate.
 
@@ -609,7 +609,7 @@
 
 ### Symmetric jump weights ensure reversibility
 
-**Remember:** Split the energy difference evenly between the forward and reverse rates.
+**Remember:** Jump rates with symmetric weights s(x,y) = s(y,x) ≥ 0 move from x to y at rate s(x,y)exp(−β(E(y) − E(x))/2).
 
 *True by definition.* MSC 82C31 (Stochastic methods (Fokker-Planck, Langevin, etc.) applied to problems in time-dependent statistical mechanics), 82C35. arXiv math-ph, cond-mat.stat-mech. Level 3: graduate.
 
@@ -627,7 +627,7 @@
 
 ### Path ratios give fluctuation identities
 
-**Remember:** Entropy production is the log odds of forward against reversed paths.
+**Remember:** Path entropy production is S = ln(dP/dQ), the log density of forward path law P relative to reverse-experiment law Q with the same null events.
 
 *True by definition.* MSC 82C35 (Irreversible thermodynamics, including Onsager-Machlup theory). arXiv cond-mat.stat-mech, math-ph. Level 3: graduate.
 
@@ -645,7 +645,7 @@
 
 ### Independent collisions exclude Loschmidt’s reversal
 
-**Remember:** Partners about to collide are independent; partners just collided need not be.
+**Remember:** Molecular chaos assumes two pre-collision particles are independent: their joint velocity density is the product of their one-particle densities.
 
 *Rules out counterexamples.* MSC 82C40 (Kinetic theory of gases in time-dependent statistical mechanics). arXiv cond-mat.stat-mech, math-ph. Level 3: graduate.
 
@@ -663,7 +663,7 @@
 
 ### Normalized polymer weights form a martingale
 
-**Remember:** Normalize each new layer so its mean weight is one.
+**Remember:** With i.i.d. site-time energies ξ, the normalized polymer partition function averages ∏ exp(βξ)/𝔼\[exp(βξ)\] over an independent walk at times 1 to n.
 
 *True by definition.* MSC 82D60 (Statistical mechanics of polymers). arXiv math.PR, cond-mat.stat-mech. Level 3: graduate.
 
@@ -681,7 +681,7 @@
 
 ### Gaussian thermal correlations use pairs
 
-**Remember:** A fermionic Gaussian state is fixed by pairs, with crossing signs.
+**Remember:** In an even quasi-free fermion state, odd linear-field moments vanish and even moments sum products of two-field moments over pairings with −1 per arc crossing.
 
 *True by definition.* MSC 82B10 (Quantum equilibrium statistical mechanics (general)). arXiv math-ph, cond-mat.stat-mech. Level 4: research.
 
@@ -699,7 +699,7 @@
 
 ### A shared field separates spins
 
-**Remember:** One shared field carries all the mean-field dependence.
+**Remember:** For mean-field spins sᵢ ∈ {−1,1} with coupling a &gt; 0 and fields hᵢ, a shared real variable y gives joint density proportional to exp(−ny²/(2a) + ∑ᵢ(hᵢ + y)sᵢ).
 
 *True by definition.* MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics), 82B26. arXiv cond-mat.stat-mech, math.PR. Level 4: research.
 
@@ -717,7 +717,7 @@
 
 ### Continuity excludes a decimated Ising law
 
-**Remember:** Distant spins must lose their influence when nearby spins are fixed.
+**Remember:** A finite-spin lattice law is quasilocal if every finite-region event's conditional probability is continuous in the exterior configuration.
 
 *Rules out counterexamples.* MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics). arXiv math.PR, cond-mat.stat-mech. Level 4: research.
 
@@ -735,7 +735,7 @@
 
 ### Normalization excludes uniform heights
 
-**Remember:** Messages count only if each site’s weights have a finite sum.
+**Remember:** A tree boundary law has positive edge messages u<sub>xy</sub>(i) = c<sub>xy</sub> ∏<sub>z∼x,z≠y</sub> b<sub>zx</sub>(i) with b<sub>zx</sub>(i) = ∑ⱼ Q<sub>xz</sub>(i,j)u<sub>zx</sub>(j), normalizable if ∑ᵢ ∏<sub>z∼x</sub> b<sub>zx</sub>(i) &lt; ∞ at each x.
 
 *Rules out counterexamples.* MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics). arXiv math-ph, math.PR. Level 4: research.
 
@@ -753,7 +753,7 @@
 
 ### Path recoloring switches current sources
 
-**Remember:** Switch the colors along a path to move its odd endpoints.
+**Remember:** A current assigns nonnegative integer edge copies colored red or blue on a finite graph; a color's sources are vertices meeting oddly many of its copy ends.
 
 *True by definition.* MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics). arXiv cond-mat.stat-mech, math.PR. Level 4: research.
 
@@ -771,7 +771,7 @@
 
 ### The one-line projection of the Ising model has continuous one-sided predictions
 
-**Remember:** A continuous prediction from the past need not extend to both sides.
+**Remember:** A regular g-measure is a stationary finite-symbol process with positive next-symbol probabilities continuous in the past; Schonmann's projection restricts 2D plus Ising to one line.
 
 *Makes the theorem clean to state or prove.* MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics), 60K35, 37D35. arXiv math.PR, cond-mat.stat-mech. Level 4: research.
 
@@ -789,7 +789,7 @@
 
 ### Tree messages give Gibbs transitions
 
-**Remember:** Sum out a branch once, then use its weight at each edge.
+**Remember:** On a tree with d children per nonroot vertex and positive symmetric Q, a homogeneous boundary law is a positive vector u(i) = c·b(i)ᵈ with b(i) = ∑ⱼ Q(i,j)u(j).
 
 *Makes the theorem clean to state or prove.* MSC 82B20 (Lattice systems (Ising, dimer, Potts, etc.) and systems on graphs arising in equilibrium statistical mechanics), 60K35. arXiv math-ph, math.PR. Level 4: research.
 
@@ -807,7 +807,7 @@
 
 ### Local swaps commute rows
 
-**Remember:** The crossing slides past each column, swapping the two rows.
+**Remember:** A periodic six-vertex transfer matrix traces one row's ordered weights, and invertible R obeys the local swapping rule when R L<sub>aj</sub> M<sub>bj</sub> = M<sub>bj</sub> L<sub>aj</sub> R at each column.
 
 *True by definition. Confidence: medium.* MSC 82B23 (Exactly solvable models; Bethe ansatz). arXiv math-ph, cond-mat.stat-mech. Level 4: research.
 
@@ -825,7 +825,7 @@
 
 ### Path reversal gives fluctuation symmetry
 
-**Remember:** Reversing a path negates its log probability ratio.
+**Remember:** For path density p and time reversal xᴿ with both positive, the path entropy production of a finite chain trajectory x is ln(p(x)/p(xᴿ)).
 
 *True by definition.* MSC 82C05 (Classical dynamic and nonequilibrium statistical mechanics (general)). arXiv cond-mat.stat-mech. Level 4: research.
 
@@ -843,7 +843,7 @@
 
 ### Path support restores fluctuation equality
 
-**Remember:** Forward-impossible paths must stay impossible when reversed.
+**Remember:** Absolute continuity demands forward-impossible events stay reversed-impossible, with forward-path ratio σ = ln(p/r) set to +∞ when r = 0 &lt; p.
 
 *Rules out counterexamples.* MSC 82C05 (Classical dynamic and nonequilibrium statistical mechanics (general)). arXiv cond-mat.stat-mech. Level 4: research.
 
@@ -861,7 +861,7 @@
 
 ### Subtracting steady heat makes excess finite
 
-**Remember:** Subtract the running cost before adding up the transient cost.
+**Remember:** For a finite continuous-time ring chain, excess heat V(x) = ∫₀∞ 𝔼ₓ\[f(Xₜ)\] dt integrates centered heat flow f = h − ∑ᵧπ(y)h(y) when convergent.
 
 *Rules out counterexamples.* MSC 82C05 (Classical dynamic and nonequilibrium statistical mechanics (general)). arXiv cond-mat.stat-mech. Level 4: research.
 
@@ -879,7 +879,7 @@
 
 ### Transport distance bounds lost work
 
-**Remember:** Transport distance is the least kinetic cost of moving the density.
+**Remember:** Squared transport distance between finite-second-moment densities minimizes ∫₀¹∫ρ\|v\|² dx dt over unit-time weak solutions of ∂ₜρ + div(ρv) = 0.
 
 *True by definition.* MSC 82C35 (Irreversible thermodynamics, including Onsager-Machlup theory). arXiv cond-mat.stat-mech. Level 4: research.
 
@@ -897,7 +897,7 @@
 
 ### Matched moments conserve energy
 
-**Remember:** Match the moments that collisions must leave unchanged.
+**Remember:** Relaxation collision terms νᵢ(Gᵢ − fᵢ) match target moments Gᵢ so each species' particle moment and the measure-weighted total energy and momentum moments vanish.
 
 *True by definition.* MSC 82C40 (Kinetic theory of gases in time-dependent statistical mechanics), 35Q20. arXiv math-ph. Level 4: research.
 

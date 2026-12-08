@@ -1,6 +1,6 @@
 ### Surjectivity makes an isometry’s adjoint its inverse
 
-**Remember:** Isometry gives a left inverse; onto makes it two-sided.
+**Remember:** A unitary map is a surjective linear isometry between Hilbert spaces, where an isometry preserves norms: ‖Ux‖ = ‖x‖ for all x.
 
 *Rules out counterexamples.* MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)). arXiv math.FA. Level 2: later undergraduate.
 
@@ -16,7 +16,7 @@
 
 ### Taking adjoints preserves the operator norm
 
-**Remember:** Swap the two unit vectors to see the same norm.
+**Remember:** On Hilbert spaces, T has operator norm equal to the supremum of \|⟨Tx,y⟩\| over unit vectors x, y, and adjoint T∗ satisfying ⟨Tx,y⟩ = ⟨x,T∗y⟩.
 
 *True by definition.* MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)). arXiv math.FA. Level 2: later undergraduate.
 
@@ -32,7 +32,7 @@
 
 ### The adjoint turns a kernel into an orthogonal complement
 
-**Remember:** Moving across the inner product turns zero into perpendicular to the range.
+**Remember:** The adjoint of a bounded linear map T between Hilbert spaces is the map T∗ satisfying ⟨Tx,y⟩ = ⟨x,T∗y⟩ for all x and y.
 
 *True by definition.* MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)). arXiv math.FA. Level 2: later undergraduate.
 
@@ -48,7 +48,7 @@
 
 ### The inner product definition turns adjoint existence into Riesz representation
 
-**Remember:** Move the map across the inner product, one test vector at a time.
+**Remember:** An adjoint of a bounded linear map T between Hilbert spaces is a basis-free map T∗ satisfying ⟨Tx,y⟩ = ⟨x,T∗y⟩ for all x and y.
 
 *True by definition.* MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)). arXiv math.FA. Level 2: later undergraduate.
 
@@ -64,7 +64,7 @@
 
 ### Invertibility makes polynomial spectral mapping a factorization
 
-**Remember:** Factor the polynomial and check the shifted operators one at a time.
+**Remember:** The spectrum σ(T) of a bounded operator T consists of all scalars λ where T − λI fails to have a bounded inverse.
 
 *Makes the theorem clean to state or prove.* MSC 47A10 (Spectrum, resolvent). arXiv math.FA. Level 2: later undergraduate.
 
@@ -80,7 +80,7 @@
 
 ### The continuous spectrum sees failures of surjectivity missed by eigenvalues
 
-**Remember:** Nothing dies, outputs come near everything, yet something is missed.
+**Remember:** A scalar λ is in the continuous spectrum of a bounded operator T when T − λI is one-to-one with dense range short of the whole space.
 
 *Makes the theorem clean to state or prove.* MSC 47A10 (Spectrum, resolvent). arXiv math.FA. Level 2: later undergraduate.
 
@@ -96,7 +96,7 @@
 
 ### Rank one projectors show numerical range convexity
 
-**Remember:** Two vectors reduce numerical range convexity to a filled ellipse.
+**Remember:** The numerical range of a complex square matrix A is all values x\*Ax for unit vectors x, or trace(AP) over rank-one orthogonal projections P = xx\*.
 
 *True by definition.* MSC 47A12 (Numerical range, numerical radius). arXiv math.FA. Level 2: later undergraduate.
 
@@ -112,7 +112,7 @@
 
 ### Normal pseudospectra are spectral neighborhoods
 
-**Remember:** For normal matrices, resolvent size measures distance to the closest eigenvalue.
+**Remember:** The ε-pseudospectrum of a complex square matrix A is the eigenvalues of all A + E with Euclidean operator norm ‖E‖ ≤ ε, or A's eigenvalues plus z with ‖(A − zI)⁻¹‖ ≥ 1/ε.
 
 *True by definition.* MSC 47A55 (Perturbation theory of linear operators). arXiv math.SP, math.FA. Level 2: later undergraduate.
 
@@ -130,7 +130,7 @@
 
 ### Compact operators cannot have bounded inverses in infinite dimension
 
-**Remember:** If a compact map were invertible, the identity would be compact too.
+**Remember:** A compact linear operator maps bounded sets to sets with compact closure, and the spectrum of T is all λ where T − λI has no bounded inverse.
 
 *Rules out counterexamples.* MSC 47B07 (Linear operators defined by compactness properties). arXiv math.FA. Level 2: later undergraduate.
 
@@ -146,7 +146,7 @@
 
 ### Compact self-adjoint operators have orthonormal eigenbases
 
-**Remember:** Compactness yields an eigenvector, and self-adjointness preserves its perpendicular space.
+**Remember:** A bounded Hilbert-space operator T is compact if bounded sequences have norm-convergent subsequences, and self-adjoint when ⟨Tx, y⟩ = ⟨x, Ty⟩ for all x, y.
 
 *Rules out counterexamples.* MSC 47B07 (Linear operators defined by compactness properties). arXiv math.FA. Level 2: later undergraduate.
 
@@ -162,7 +162,7 @@
 
 ### Compactness limits the dimension of nonzero eigenspaces
 
-**Remember:** Scaling by a nonzero eigenvalue cannot make an infinite unit ball compact.
+**Remember:** A compact operator is a bounded linear map that sends every bounded set to one with compact closure.
 
 *Rules out counterexamples.* MSC 47B07 (Linear operators defined by compactness properties). arXiv math.FA. Level 2: later undergraduate.
 
@@ -178,7 +178,7 @@
 
 ### Finite covers make operator norm limits of compact maps compact
 
-**Remember:** A uniform perturbation only enlarges the covering balls.
+**Remember:** An operator into a Banach space is compact when, for every r &gt; 0, finitely many balls of radius r cover the image of its unit ball.
 
 *True by definition.* MSC 47B07 (Linear operators defined by compactness properties). arXiv math.FA. Level 2: later undergraduate.
 
@@ -194,7 +194,7 @@
 
 ### Relatively compact images survive composition on either side
 
-**Remember:** A bounded map preserves bounded input sets and compact output closures.
+**Remember:** A linear map between normed spaces is compact when it sends every bounded set to a set with compact closure.
 
 *True by definition.* MSC 47B07 (Linear operators defined by compactness properties). arXiv math.FA. Level 2: later undergraduate.
 
@@ -210,7 +210,7 @@
 
 ### Commuting with the adjoint makes the two kernels agree
 
-**Remember:** A normal operator commutes with its adjoint, so their output lengths agree.
+**Remember:** A bounded operator T on a Hilbert space is normal if it commutes with its adjoint, T∗T = TT∗.
 
 *Rules out counterexamples.* MSC 47B15 (Hermitian and normal operators (spectral measures, functional calculus, etc.)), 47A05. arXiv math.FA. Level 2: later undergraduate.
 
@@ -226,7 +226,7 @@
 
 ### Self-adjointness gives real spectrum beyond eigenvalues
 
-**Remember:** Self-adjoint means ⟨Tx,x⟩ is real, so nonreal shifts are invertible.
+**Remember:** A bounded complex Hilbert-space operator T is self-adjoint if ⟨Tx, y⟩ = ⟨x, Ty⟩ for all x, y, with spectrum the λ ∈ ℂ where T − λI has no bounded inverse.
 
 *Rules out counterexamples.* MSC 47B15 (Hermitian and normal operators (spectral measures, functional calculus, etc.)), 47A10. arXiv math.FA. Level 2: later undergraduate.
 
@@ -242,7 +242,7 @@
 
 ### A dense domain makes the adjoint of an operator well defined
 
-**Remember:** Only a dense domain pins down the vector that represents the functional.
+**Remember:** T is densely defined if its domain is dense, and its adjoint T∗ maps y to z satisfying ⟨Tx, y⟩ = ⟨x, z⟩ on that domain whenever such z exists.
 
 *Makes the theorem clean to state or prove.* MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)), 47B25. arXiv math.FA, math.SP. Level 3: graduate.
 
@@ -260,7 +260,7 @@
 
 ### Closability gives densely defined adjoints
 
-**Remember:** Without a vertical limit in the graph, the adjoint has dense domain.
+**Remember:** A densely defined operator T is closable when its graph closure is still a graph, and T∗ is defined at y when x ↦ ⟨Tx, y⟩ is bounded on its domain.
 
 *Rules out counterexamples.* MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)), 46C05. arXiv math.FA. Level 3: graduate.
 
@@ -276,7 +276,7 @@
 
 ### Closed densely defined operators are exactly those equal to their double adjoint
 
-**Remember:** Complement the graph twice and you get its closure back.
+**Remember:** Linear T on a Hilbert space H is closed if its graph is closed in H × H; when densely defined, the graph of T∗ is the orthogonal complement of T's turned by (x, y) ↦ (−y, x).
 
 *Makes the theorem clean to state or prove.* MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)), 47B25. arXiv math.FA, math.SP. Level 3: graduate.
 
@@ -294,7 +294,7 @@
 
 ### Closed graphs give complete domains
 
-**Remember:** The graph norm makes the domain a copy of the graph.
+**Remember:** The graph norm on the domain of a linear operator T is ‖x‖ + ‖Tx‖, matching the sum norm on its graph of pairs (x, Tx) in X × Y.
 
 *True by definition.* MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)). arXiv math.FA. Level 3: graduate.
 
@@ -312,7 +312,7 @@
 
 ### Partial isometries give every bounded operator a polar decomposition
 
-**Remember:** Preserve lengths perpendicular to the kernel.
+**Remember:** A partial isometry is a bounded operator preserving lengths orthogonal to its kernel, while the absolute value of A is the positive operator \|A\| = √(A∗A).
 
 *Rules out counterexamples.* MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)), 47A68. arXiv math.FA. Level 3: graduate.
 
@@ -328,7 +328,7 @@
 
 ### The weak operator topology makes taking adjoints continuous, unlike the strong one
 
-**Remember:** The adjoint only swaps the two vectors in each test.
+**Remember:** The weak operator topology is the weakest making every T ↦ ⟨Tx, y⟩ continuous, and the strong operator topology is the weakest making every T ↦ Tx norm-continuous.
 
 *True by definition.* MSC 47A05 (General (adjoints, conjugates, products, inverses, domains, ranges, etc.)). arXiv math.FA. Level 3: graduate.
 
@@ -344,7 +344,7 @@
 
 ### Closability rules out energy at zero
 
-**Remember:** A zero limit must carry zero energy.
+**Remember:** A nonnegative quadratic form q on D is closed if D is complete under √(‖x‖² + q(x)), and closable when xₙ → 0 with q(xₙ − xₘ) → 0 implies q(xₙ) → 0.
 
 *Rules out counterexamples.* MSC 47A07 (Forms (bilinear, sesquilinear, multilinear)). arXiv math.FA. Level 3: graduate.
 
@@ -360,7 +360,7 @@
 
 ### Closed graph forms make adjoint products self-adjoint
 
-**Remember:** Closed graph means closed energy form, hence a self-adjoint T∗T.
+**Remember:** For closed densely defined T, the energy form is a(u, v) = ⟨Tu, Tv⟩ on T's domain, and a nonnegative form is closed if its domain is complete in √(‖u‖² + a(u, u)).
 
 *True by definition.* MSC 47A07 (Forms (bilinear, sesquilinear, multilinear)). arXiv math.FA. Level 3: graduate.
 
@@ -376,7 +376,7 @@
 
 ### An operator that is not closed has the whole plane as spectrum
 
-**Remember:** A closed graph stays closed when you shift and interchange its coordinates.
+**Remember:** A linear operator T on a complex Banach space X is closed if its graph is closed in X × X, and its spectrum is all λ ∈ ℂ where T − λI has no bounded inverse on all of X.
 
 *Rules out counterexamples.* MSC 47A10 (Spectrum, resolvent), 47A05. arXiv math.SP, math.FA. Level 3: graduate.
 
@@ -392,7 +392,7 @@
 
 ### Compact resolvents give discrete spectra
 
-**Remember:** One compact inverse gives A a compact operator's spectrum, turned inside out.
+**Remember:** A closed operator A has compact resolvent if for some z, A − zI has a bounded inverse on the whole space that sends bounded sets to sets with compact closure.
 
 *Makes the theorem clean to state or prove.* MSC 47A10 (Spectrum, resolvent). arXiv math.SP, math.FA. Level 3: graduate.
 
@@ -410,7 +410,7 @@
 
 ### Defined by invertibility, the spectrum of an operator is never empty
 
-**Remember:** The spectrum is where T − λI fails to be invertible, not only injective.
+**Remember:** The spectrum of a bounded operator T on a complex Banach space is all λ ∈ ℂ for which T − λI has no bounded inverse.
 
 *Rules out counterexamples.* MSC 47A10 (Spectrum, resolvent), 47B01. arXiv math.SP, math.FA. Level 3: graduate.
 
@@ -426,7 +426,7 @@
 
 ### Graph norms test resolvent compactness
 
-**Remember:** Compactness of the domain inclusion is compactness of the inverse in disguise.
+**Remember:** For closed A, its domain carries the graph norm ‖u‖ + ‖Au‖; z is a resolvent point if (A − zI)⁻¹ is bounded everywhere, and A has compact resolvent if it is compact.
 
 *True by definition. Confidence: medium.* MSC 47A10 (Spectrum, resolvent). arXiv math.SP, math.FA. Level 3: graduate.
 
@@ -442,7 +442,7 @@
 
 ### Self-adjoint spectra admit approximate eigenvectors
 
-**Remember:** For self-adjoint operators, approximate eigenvectors see the whole spectrum.
+**Remember:** λ is an approximate eigenvalue of T if unit vectors in T's domain make (T − λI)x arbitrarily small; otherwise T − λI is bounded below: ‖(T − λI)x‖ ≥ c‖x‖ for some c &gt; 0.
 
 *Rules out counterexamples.* MSC 47A10 (Spectrum, resolvent). arXiv math.SP. Level 3: graduate.
 
@@ -458,7 +458,7 @@
 
 ### Singular sequences miss isolated finite eigenspaces
 
-**Remember:** A singular sequence must escape every fixed finite-dimensional space.
+**Remember:** A singular sequence for λ is unit vectors xₙ in T's domain converging weakly to 0 while (T − λI)xₙ → 0 in norm.
 
 *Rules out counterexamples.* MSC 47A10 (Spectrum, resolvent). arXiv math.SP. Level 3: graduate.
 
@@ -474,7 +474,7 @@
 
 ### The essential spectrum is defined to survive compact perturbations
 
-**Remember:** What no compact perturbation can remove is, by definition, essential.
+**Remember:** The essential spectrum of an operator T is the intersection of the spectra of T + B over all compact operators B.
 
 *True by definition.* MSC 47A10 (Spectrum, resolvent), 47A55. arXiv math.SP, math.FA. Level 3: graduate.
 
@@ -492,7 +492,7 @@
 
 ### Two-sided power bounds force scalars
 
-**Remember:** One bound controls every power, forward and backward.
+**Remember:** An invertible bounded operator T on a complex Banach space is doubly power bounded if a single constant bounds ‖Tⁿ‖ for all n ∈ ℤ.
 
 *Rules out counterexamples.* MSC 47A10 (Spectrum, resolvent). arXiv math.SP. Level 3: graduate.
 
@@ -508,7 +508,7 @@
 
 ### Averaging over a finite group is orthogonal projection onto invariant functions
 
-**Remember:** Average over the whole group to keep exactly the invariant part.
+**Remember:** For a π-preserving finite group action, the averaging operator is Qf(x) = ∑<sub>g∈G</sub> f(gx)/\|G\|, and f is invariant if f(gx) = f(x) almost everywhere for each g.
 
 *True by definition.* MSC 47A15 (Invariant subspaces of linear operators), 60J05, 20C05. arXiv math.PR, math.FA. Level 3: graduate.
 
@@ -526,7 +526,7 @@
 
 ### Unitary dilations bound operator polynomials
 
-**Remember:** Lift to a unitary, bound there, then compress.
+**Remember:** A unitary power dilation of T is a unitary U on a larger Hilbert space with Tⁿ = PUⁿ for all n ≥ 0, where P orthogonally projects onto the original space.
 
 *True by definition.* MSC 47A20 (Dilations, extensions, compressions of linear operators). arXiv math.FA. Level 3: graduate.
 
@@ -544,7 +544,7 @@
 
 ### Adjoints preserve the Fredholm property
 
-**Remember:** Take adjoints of both inverse identities and keep the compact errors.
+**Remember:** A bounded Hilbert-space operator T is Fredholm if it is invertible up to compact errors, meaning ST − I and TS − I are compact for some bounded S.
 
 *True by definition.* MSC 47A53 ((Semi-) Fredholm operators; index theories). arXiv math.FA. Level 3: graduate.
 
@@ -560,7 +560,7 @@
 
 ### Closed range matters for Fredholmness
 
-**Remember:** Closed range is exactly the orthogonal complement of the adjoint kernel.
+**Remember:** A bounded operator T on a Hilbert space is Fredholm when its range is closed and the kernels of T and T∗ are finite-dimensional.
 
 *Rules out counterexamples.* MSC 47A53 ((Semi-) Fredholm operators; index theories). arXiv math.FA. Level 3: graduate.
 
@@ -576,7 +576,7 @@
 
 ### Fredholm as invertible modulo compacts makes compact perturbations harmless
 
-**Remember:** Fredholm means invertible once compact operators count as zero.
+**Remember:** The Calkin algebra is bounded operators modulo compacts; a Hilbert-space operator is Fredholm if invertible there, with index kernel minus cokernel dimension.
 
 *True by definition.* MSC 47A53 ((Semi-) Fredholm operators; index theories), 47L20. arXiv math.FA. Level 3: graduate.
 
@@ -595,7 +595,7 @@
 
 ### Parametrices make Fredholm operators compose
 
-**Remember:** Fredholm means invertible up to a compact error.
+**Remember:** A parametrix for a bounded Banach-space map F is a bounded P with PF − I and FP − I compact; F is Fredholm if its kernel and cokernel are finite-dimensional.
 
 *True by definition.* MSC 47A53 ((Semi-) Fredholm operators; index theories). arXiv math.FA. Level 3: graduate.
 
@@ -611,7 +611,7 @@
 
 ### The Fredholm index gives the Fredholm alternative
 
-**Remember:** Fredholm means invertible up to finite-dimensional errors; the index counts those errors.
+**Remember:** A bounded Banach-space operator is Fredholm if it has closed range and finite-dimensional kernel and cokernel, with index kernel minus cokernel dimension.
 
 *Makes the theorem clean to state or prove.* MSC 47A53 ((Semi-) Fredholm operators; index theories), 47B07. arXiv math.FA. Level 3: graduate.
 
@@ -629,7 +629,7 @@
 
 ### Norm resolvents block spectral pollution
 
-**Remember:** Uniform control of shifted inverses prevents false spectral limits.
+**Remember:** Self-adjoint Aₙ converge to A in norm resolvent sense if (Aₙ − iI)⁻¹ → (A − iI)⁻¹ in operator norm, or strongly if pointwise on each fixed vector.
 
 *Rules out counterexamples.* MSC 47A55 (Perturbation theory of linear operators). arXiv math.SP, math.FA. Level 3: graduate.
 
@@ -645,7 +645,7 @@
 
 ### Defining the continuous functional calculus by uniqueness makes composition automatic
 
-**Remember:** A calculus is fixed once you know where the coordinate goes.
+**Remember:** For normal a in a unital C∗-algebra A, the continuous functional calculus is the unique unital ∗-homomorphism C(σ(a)) → A sending the coordinate function to a.
 
 *True by definition.* MSC 47A60 (Functional calculus for linear operators), 46L05. arXiv math.OA, math.FA. Level 3: graduate.
 
@@ -661,7 +661,7 @@
 
 ### Spectral projections pull back
 
-**Remember:** In multiplier form, a function of A composes with the multiplier.
+**Remember:** When self-adjoint A multiplies by real a on L², Borel f gives f(A) multiplying by f ∘ a, and the spectral projection on Borel B multiplies by 𝟙<sub>B</sub> ∘ a.
 
 *True by definition.* MSC 47A60 (Functional calculus for linear operators). arXiv math.SP. Level 3: graduate.
 
@@ -677,7 +677,7 @@
 
 ### Square roots become ordinary functions
 
-**Remember:** Apply the scalar square root on the spectrum.
+**Remember:** A bounded self-adjoint T is positive if ⟨Tx, x⟩ ≥ 0 for all x, and √T applies √t on T's spectrum via the continuous functional calculus.
 
 *Rules out counterexamples.* MSC 47A60 (Functional calculus for linear operators). arXiv math.FA. Level 3: graduate.
 
@@ -693,7 +693,7 @@
 
 ### The half-plane test orders fractional powers
 
-**Remember:** Operator monotone means its extension keeps the upper half-plane up.
+**Remember:** A function f on an interval is operator monotone if B − A positive semidefinite implies the same for f(B) − f(A) on all Hermitian matrices with eigenvalues there.
 
 *True by definition.* MSC 47A63 (Linear operator inequalities). arXiv math.FA. Level 3: graduate.
 
@@ -711,7 +711,7 @@
 
 ### Rigged Hilbert spaces hold Dirac's eigenvectors as generalized vectors
 
-**Remember:** Fewer test vectors, more functionals: the missing eigenvectors live in the dual.
+**Remember:** A rigged Hilbert space Φ ⊂ H ⊂ Φ′ embeds locally convex Φ densely and continuously in H, with antilinear dual Φ′ holding generalized eigenvectors F(Aφ) = λF(φ).
 
 *Makes the theorem clean to state or prove.* MSC 47A70 ((Generalized) eigenfunction expansions of linear operators; rigged Hilbert spaces), 46A11. arXiv math.FA, math-ph. Level 3: graduate.
 
@@ -730,7 +730,7 @@
 
 ### Defining singular values by low-rank approximation makes them shrink under multiplication
 
-**Remember:** The nth singular value: distance to operators of rank below n.
+**Remember:** For a compact operator T between Hilbert spaces, the nth singular value sₙ(T) is its operator-norm distance to operators of rank less than n.
 
 *True by definition.* MSC 47B06 (Riesz operators; eigenvalue distributions; approximation numbers, s-numbers, Kolmogorov numbers, entropy numbers, etc. of operators), 47B10. arXiv math.FA, math.SP. Level 3: graduate.
 
@@ -746,7 +746,7 @@
 
 ### Weak limits reveal compact operators
 
-**Remember:** Compact operators turn weak convergence into norm convergence.
+**Remember:** A bounded operator is compact if bounded sets have images with compact closure, and completely continuous if weakly convergent sequences become norm-convergent.
 
 *Rules out counterexamples.* MSC 47B07 (Linear operators defined by compactness properties). arXiv math.FA. Level 3: graduate.
 
@@ -762,7 +762,7 @@
 
 ### Adjoints preserve Hilbert–Schmidt norms
 
-**Remember:** Taking the adjoint swaps rows and columns and preserves absolute values.
+**Remember:** A bounded operator between separable Hilbert spaces is Hilbert–Schmidt when its orthonormal-basis matrix entries are square-summable, with norm the square root of that sum.
 
 *True by definition.* MSC 47B10 (Linear operators belonging to operator ideals (nuclear, p-summing, in the Schatten-von Neumann classes, etc.)). arXiv math.FA. Level 3: graduate.
 
@@ -778,7 +778,7 @@
 
 ### Defining the Fredholm determinant by eigenvalues makes its zeros detect non-invertibility
 
-**Remember:** Multiply 1 + λ over eigenvalues; zero exactly when some factor is.
+**Remember:** For trace-class T with summable singular values, the Fredholm determinant det(I + T) multiplies 1 + λ over nonzero eigenvalues λ repeated by algebraic multiplicity.
 
 *True by definition. Confidence: medium.* MSC 47B10 (Linear operators belonging to operator ideals (nuclear, p-summing, in the Schatten-von Neumann classes, etc.)), 45B05. arXiv math.FA, math.SP. Level 3: graduate.
 
@@ -797,7 +797,7 @@
 
 ### Defining trace class by completing finite-rank operators makes the trace cyclic
 
-**Remember:** Trace class: limits of finite-rank operators in the trace norm.
+**Remember:** Trace-class operators complete finite-rank operators in the trace norm, the sum of singular values, and the trace extends the finite-rank trace continuously.
 
 *True by definition. Confidence: medium.* MSC 47B10 (Linear operators belonging to operator ideals (nuclear, p-summing, in the Schatten-von Neumann classes, etc.)). arXiv math.FA. Level 3: graduate.
 
@@ -813,7 +813,7 @@
 
 ### Exterior powers give entire determinants
 
-**Remember:** Coefficient n is the trace of K on the nth exterior power.
+**Remember:** The Fredholm determinant of trace-class K is det(I + zK) = ∑ zⁿ tr(ΛⁿK), where ΛⁿK acts factorwise on the nth exterior power and the n = 0 term is 1.
 
 *True by definition.* MSC 47B10 (Linear operators belonging to operator ideals (nuclear, p-summing, in the Schatten-von Neumann classes, etc.)), 45B05. arXiv math.FA. Level 3: graduate.
 
@@ -831,7 +831,7 @@
 
 ### Fredholm determinants isolate noninvertible points
 
-**Remember:** A nonzero analytic determinant can vanish only at isolated points.
+**Remember:** For a trace-class operator A with summable singular values, the Fredholm determinant det(I − A) multiplies 1 − λ over nonzero eigenvalues λ with algebraic multiplicity.
 
 *True by definition.* MSC 47B10 (Linear operators belonging to operator ideals (nuclear, p-summing, in the Schatten-von Neumann classes, etc.)), 47A53. arXiv math.FA. Level 3: graduate.
 
@@ -847,7 +847,7 @@
 
 ### Trace norm preserves determinant multiplication
 
-**Remember:** The determinant is the trace-norm limit of finite-dimensional determinants.
+**Remember:** For A of finite trace norm, the sum of singular values, the Fredholm determinant det(I + A) continuously extends the finite-rank determinant on a range-containing subspace.
 
 *True by definition.* MSC 47B10 (Linear operators belonging to operator ideals (nuclear, p-summing, in the Schatten-von Neumann classes, etc.)), 45B05. arXiv math.FA. Level 3: graduate.
 
@@ -865,7 +865,7 @@
 
 ### Trace-class operators have a trace that does not depend on the basis
 
-**Remember:** If \|T\| has finite trace, the trace of T converges absolutely.
+**Remember:** A bounded operator T on a separable Hilbert space is trace class if \|T\| = √(T\*T) has a finite diagonal sum ∑ ⟨\|T\|eₖ, eₖ⟩ in some orthonormal basis (eₖ).
 
 *True by definition. Confidence: medium.* MSC 47B10 (Linear operators belonging to operator ideals (nuclear, p-summing, in the Schatten-von Neumann classes, etc.)), 47B06. arXiv math.FA, math.SP. Level 3: graduate.
 
@@ -881,7 +881,7 @@
 
 ### Two Hilbert–Schmidt factors give trace class
 
-**Remember:** Two square sums give one absolute sum.
+**Remember:** Singular values of a compact operator A, the eigenvalues of √(A\*A), tend to 0 for compact, are square-summable for Hilbert–Schmidt, and are summable for trace class.
 
 *Rules out counterexamples.* MSC 47B10 (Linear operators belonging to operator ideals (nuclear, p-summing, in the Schatten-von Neumann classes, etc.)). arXiv math.FA. Level 3: graduate.
 
@@ -897,7 +897,7 @@
 
 ### Projection measures multiply spectral integrals
 
-**Remember:** Multiplying indicators becomes multiplying projections.
+**Remember:** A projection-valued measure assigns orthogonal projections with total I, vectorwise countable additivity, and P(A ∩ B) = P(A)P(B), integrating simple functions then uniform limits.
 
 *True by definition.* MSC 47B15 (Hermitian and normal operators (spectral measures, functional calculus, etc.)), 28B05. arXiv math.FA. Level 3: graduate.
 
@@ -913,7 +913,7 @@
 
 ### Spectral measures express resolvent entries
 
-**Remember:** A spectral measure turns the operator reciprocal into an ordinary reciprocal.
+**Remember:** For a bounded self-adjoint operator A with spectral projections E(B) on a complex Hilbert space, the spectral measure of a unit vector v is μ(B) = ‖E(B)v‖².
 
 *True by definition. Confidence: medium.* MSC 47B15 (Hermitian and normal operators (spectral measures, functional calculus, etc.)), 44A15. arXiv math.FA. Level 3: graduate.
 
@@ -931,7 +931,7 @@
 
 ### The functional calculus definition makes Riesz projections of normal operators orthogonal
 
-**Remember:** The indicator χ squares to itself and equals its own conjugate.
+**Remember:** For bounded normal A commuting with its adjoint and σ₀ open and closed in its spectrum, the spectral projection χ(A) applies continuous functional calculus to the indicator χ of σ₀.
 
 *True by definition.* MSC 47B15 (Hermitian and normal operators (spectral measures, functional calculus, etc.)), 47A60. arXiv math.SP, math.FA. Level 3: graduate.
 
@@ -947,7 +947,7 @@
 
 ### Essential self-adjointness gives a quantum Hamiltonian a unique time evolution
 
-**Remember:** One self-adjoint extension: no boundary conditions left to choose.
+**Remember:** A densely defined operator H is symmetric if ⟨Hx, y⟩ = ⟨x, Hy⟩, and essentially self-adjoint if it has a unique self-adjoint extension, meaning its closure is self-adjoint.
 
 *True by definition.* MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)), 81Q10, 47D03. arXiv math.FA, math-ph. Level 3: graduate.
 
@@ -966,7 +966,7 @@
 
 ### Quadratic forms give every nonnegative symmetric operator a self-adjoint extension
 
-**Remember:** Complete the energy form, and the self-adjoint operator falls out by Riesz.
+**Remember:** For a nonnegative densely defined symmetric operator T, the energy form is Q(ξ, η) = ⟨ξ, Tη⟩ + ⟨ξ, η⟩ on its domain, and the energy space H₁ is that domain's completion.
 
 *Makes the theorem clean to state or prove.* MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)), 47A20, 47A07. arXiv math.SP, math.FA. Level 3: graduate.
 
@@ -984,7 +984,7 @@
 
 ### Spectral measures replace eigenbases in the spectral theorem
 
-**Remember:** Diagonalize with a measure of projections, not with a basis of eigenvectors.
+**Remember:** A spectral measure on ℝ assigns an orthogonal projection E(B) to each Borel set B with E(ℝ) = I and ∑ E(Bₙ)x = E(⋃ Bₙ)x in norm for disjoint Bₙ.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)), 47A60. arXiv math.FA, math.SP. Level 3: graduate.
 
@@ -1002,7 +1002,7 @@
 
 ### The Cayley transform turns self-adjoint extensions into unitary extensions
 
-**Remember:** Cayley turns self-adjoint into unitary; missing dimensions must match.
+**Remember:** For closed symmetric S, the Cayley transform (S − iI)(S + iI)⁻¹ maps ran(S + iI) isometrically onto ran(S − iI), whose orthogonal complement dimensions are the deficiency indices.
 
 *Makes the theorem clean to state or prove.* MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)), 47A20. arXiv math.SP, math.FA. Level 3: graduate.
 
@@ -1020,7 +1020,7 @@
 
 ### The spectral theorem needs self-adjoint operators, not only symmetric ones
 
-**Remember:** Self-adjoint: symmetric, and the adjoint’s domain is no bigger.
+**Remember:** A densely defined operator A is symmetric if ⟨Ax, y⟩ = ⟨x, Ay⟩ on its domain, so A ⊆ A\*, and self-adjoint if A = A\*.
 
 *Rules out counterexamples.* MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)), 47A60. arXiv math.SP, math.FA. Level 3: graduate.
 
@@ -1038,7 +1038,7 @@
 
 ### Unbounded operators commute when their spectral projections commute (Nelson's example)
 
-**Remember:** Unbounded operators commute when their exponentials do.
+**Remember:** Two self-adjoint operators, possibly unbounded, commute if every spectral projection of one commutes with every spectral projection of the other.
 
 *Rules out counterexamples. Confidence: medium.* MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)), 47A60. arXiv math.SP, math.FA. Level 3: graduate.
 
@@ -1056,7 +1056,7 @@
 
 ### Unitary changes preserve extremal extensions
 
-**Remember:** Least and greatest by energy, and unitaries preserve energy.
+**Remember:** The energy order A ≤ B requires dom(√B) ⊆ dom(√A) and ‖√A x‖ ≤ ‖√B x‖, giving S least Krein–von Neumann and greatest Friedrichs nonnegative self-adjoint extensions.
 
 *True by definition.* MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)). arXiv math.SP. Level 3: graduate.
 
@@ -1072,7 +1072,7 @@
 
 ### Square integrable kernels give Hilbert–Schmidt operators
 
-**Remember:** Sum the squared matrix entries to recover the squared kernel norm.
+**Remember:** An operator K on L²\[0,1\] is Hilbert–Schmidt with norm √(∑ ‖Ke‖²) when that basis sum is finite, and a kernel k defines (Kf)(x) = ∫₀¹ k(x,y)f(y) dy.
 
 *True by definition.* MSC 47B34 (Kernel operators). arXiv math.FA. Level 3: graduate.
 
@@ -1088,7 +1088,7 @@
 
 ### Essential range discards invisible values
 
-**Remember:** A value counts only if every neighborhood has positive mass.
+**Remember:** The essential range of a measurable function f consists of all values λ whose every neighborhood has an inverse image of positive measure.
 
 *Rules out counterexamples.* MSC 47B38 (Linear operators on function spaces (general)), 47A10. arXiv math.SP. Level 3: graduate.
 
@@ -1104,7 +1104,7 @@
 
 ### Dissipative operators make semigroup generation easy to check
 
-**Remember:** Check one energy inequality and one range condition, and the semigroup exists.
+**Remember:** A Banach-space operator A is dissipative if ‖(λ − A)x‖ ≥ λ‖x‖ for λ &gt; 0, meaning Re⟨Ax, x⟩ ≤ 0 in Hilbert space, and maximally dissipative if λ₀ − A is also onto for some λ₀ &gt; 0.
 
 *Makes the theorem clean to state or prove.* MSC 47B44 (Linear accretive operators, dissipative operators, etc.), 47D06. arXiv math.FA. Level 3: graduate.
 
@@ -1122,7 +1122,7 @@
 
 ### Resolvent powers are time moments
 
-**Remember:** Times add when semigroup operators compose.
+**Remember:** A uniformly continuous semigroup T(t) on a complex Banach space has T(0) = I, T(s + t) = T(s)T(t), T(t) → I in norm as t ↓ 0, and generator the norm limit of (T(t) − I)/t.
 
 *True by definition.* MSC 47D03 (Groups and semigroups of linear operators), 44A10. arXiv math.FA. Level 3: graduate.
 
@@ -1138,7 +1138,7 @@
 
 ### Convolving time laws composes averages
 
-**Remember:** Adding independent times composes their averaged operators.
+**Remember:** A convolution semigroup of subprobability measures μₜ on \[0, ∞) has μₛ ∗ μₜ = μₛ₊ₜ with μₜ tending to unit mass μ₀ at 0, defining subordinate operators Sμ(t)x = ∫ S(r)x dμₜ(r).
 
 *True by definition.* MSC 47D06 (One-parameter semigroups and linear evolution equations). arXiv math.FA. Level 3: graduate.
 
@@ -1154,7 +1154,7 @@
 
 ### Eventually norm-continuous semigroups let the spectrum decide exponential stability
 
-**Remember:** Norm continuity stops growth hiding outside the spectrum.
+**Remember:** A strongly continuous semigroup T(t) is eventually norm-continuous if it is operator-norm continuous past some time, and its growth bound is inf{ω : ‖T(t)‖ ≤ M exp(ωt)}.
 
 *Rules out counterexamples.* MSC 47D06 (One-parameter semigroups and linear evolution equations), 35B35. arXiv math.AP, math.FA. Level 3: graduate.
 
@@ -1172,7 +1172,7 @@
 
 ### Mild solutions make well-posedness the same as generating a semigroup
 
-**Remember:** Integrate once, and the solution makes sense for every starting point.
+**Remember:** For a closed Banach-space operator A, a mild solution from x is a continuous map u: \[0, ∞) → X whose integral v(t) = ∫₀ᵗ u(s) ds lies in dom(A) with Av(t) = u(t) − x.
 
 *Makes the theorem clean to state or prove.* MSC 47D06 (One-parameter semigroups and linear evolution equations). arXiv math.FA. Level 3: graduate.
 
@@ -1190,7 +1190,7 @@
 
 ### Strong continuity lets semigroups have unbounded generators, as Hille–Yosida needs
 
-**Remember:** Ask continuity vector by vector, and the heat equation becomes a semigroup.
+**Remember:** A strongly continuous semigroup T(t) has T(0) = I, T(s + t) = T(s)T(t), and continuous orbits t ↦ T(t)x for each x, with generator the derivative of T(t)x at t = 0 where it exists.
 
 *Makes the theorem clean to state or prove.* MSC 47D06 (One-parameter semigroups and linear evolution equations). arXiv math.FA. Level 3: graduate.
 
@@ -1208,7 +1208,7 @@
 
 ### Commutators make differential operator order subadditive under composition
 
-**Remember:** A commutator with multiplication lowers the order by one.
+**Remember:** With commutator \[P, f\]u = P(fu) − fP(u) against smooth functions f, a linear operator P has order at most k when any k + 1 nested commutators vanish.
 
 *True by definition.* MSC 47F05 (General theory of partial differential operators), 13N10. arXiv math.AP, math.AC. Level 3: graduate.
 
@@ -1224,7 +1224,7 @@
 
 ### Maximal monotone graphs retain limits
 
-**Remember:** If a limit fits every graph pair, maximality puts it inside.
+**Remember:** A graph of pairs in a real Hilbert space is monotone if ⟨x − y, u − v⟩ ≥ 0 for all its pairs, and maximal monotone if every pair keeping that inequality against it belongs to it.
 
 *Rules out counterexamples.* MSC 47H05 (Monotone operators and generalizations). arXiv math.FA. Level 3: graduate.
 
@@ -1242,7 +1242,7 @@
 
 ### Composed averaged maps fix exactly the points that every factor fixes
 
-**Remember:** Each averaged step loses distance unless it stays put.
+**Remember:** A Hilbert-space map N is nonexpansive if ‖Nx − Ny‖ ≤ ‖x − y‖, and T is λ-averaged for 0 &lt; λ &lt; 1 when T = (1 − λ)I + λN for such a nonexpansive N.
 
 *True by definition.* MSC 47H09 (Contraction-type mappings, nonexpansive mappings, A-proper mappings, etc.), 47H10. arXiv math.OC, math.FA. Level 3: graduate.
 
@@ -1260,7 +1260,7 @@
 
 ### Firmly nonexpansive maps are exactly averages of identity and nonexpansive maps
 
-**Remember:** Double the map and subtract the identity to test firmness.
+**Remember:** A map T on a Hilbert space is firmly nonexpansive if ‖Tx − Ty‖² ≤ Re⟨Tx − Ty, x − y⟩ for all x and y.
 
 *True by definition.* MSC 47H09 (Contraction-type mappings, nonexpansive mappings, A-proper mappings, etc.), 47H10. arXiv math.OC, math.FA. Level 3: graduate.
 
@@ -1278,7 +1278,7 @@
 
 ### Linear relations realize pseudo-resolvents
 
-**Remember:** A relation is a graph, so any inverse exists as one.
+**Remember:** A linear relation on a Banach space X is a linear subspace of X × X, and a pseudo-resolvent on Ω is bounded maps R(λ) satisfying R(λ) − R(μ) = (λ − μ)R(λ)R(μ).
 
 *Makes the theorem clean to state or prove.* MSC 47A06 (Linear relations (multivalued linear operators)). arXiv math.FA. Level 4: research.
 
@@ -1296,7 +1296,7 @@
 
 ### Relations admit infinite operator limits
 
-**Remember:** An infinite multiple of the identity becomes a vertical graph.
+**Remember:** A linear relation on H is a linear subspace of H × H, and relations L converge in norm resolvent when their swapped shifted inverses (L − iI)⁻¹ converge in operator norm.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 47A06 (Linear relations (multivalued linear operators)). arXiv math.SP, math.FA. Level 4: research.
 
@@ -1312,7 +1312,7 @@
 
 ### Koszul Laplacians test joint spectra
 
-**Remember:** Replace exactness at each stage with one positive inverse test.
+**Remember:** For commuting T₁, …, Tₙ, the Koszul complex on H ⊗ Λᵏℂⁿ has differential ∑ⱼ (Tⱼ − λⱼI) ⊗ ιⱼ, and exactness puts λ outside the Taylor spectrum.
 
 *Makes the theorem clean to state or prove.* MSC 47A13 (Several-variable operator theory (spectral, Fredholm, etc.)). arXiv math.SP. Level 4: research.
 
@@ -1330,7 +1330,7 @@
 
 ### Equal power ranges preserve Wold parts
 
-**Remember:** Preserve every power range and you preserve their intersection.
+**Remember:** The Wold parts of an isometry V are its unitary part ⋂ₙ ran Vⁿ and orthogonal shift complement, and a subspace reduces W if W and W\* preserve it.
 
 *True by definition.* MSC 47A15 (Invariant subspaces of linear operators). arXiv math.FA. Level 4: research.
 
@@ -1348,7 +1348,7 @@
 
 ### Minimal dilations are unique
 
-**Remember:** Keep only the translates of the original space.
+**Remember:** A unitary dilation U(t) of an isometric semigroup V(t) agrees with V(t) on H for t ≥ 0, and is minimal when {U(t)x : t ∈ ℝ, x ∈ H} spans a dense subspace.
 
 *Rules out counterexamples.* MSC 47A20 (Dilations, extensions, compressions of linear operators). arXiv math.FA. Level 4: research.
 
@@ -1364,7 +1364,7 @@
 
 ### Unitary moments give positive Toeplitz matrices
 
-**Remember:** Unitary moments turn Toeplitz matrices into matrices of inner products.
+**Remember:** Operators Aₙ with A₀ = I and A₋ₙ = Aₙ\* have a unitary moment dilation when orthogonal projection of Uⁿ onto H equals Aₙ for a unitary U, and Toeplitz entry (i,j) is Aⱼ₋ᵢ.
 
 *True by definition.* MSC 47A20 (Dilations, extensions, compressions of linear operators). arXiv math.FA. Level 4: research.
 
@@ -1382,7 +1382,7 @@
 
 ### Outgoing subspaces make a unitary group unitarily equivalent to a translation
 
-**Remember:** A subspace that only moves outward forces the group to be translation.
+**Remember:** A closed subspace D₊ is outgoing for a unitary group U(t) when U(t)D₊ ⊆ D₊ for t ≥ 0, ⋂ₜ U(t)D₊ = {0}, and ⋃ₜ U(t)D₊ is dense.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 47A40 (Scattering theory of linear operators), 35P25, 35L05. arXiv math.AP, math.FA. Level 4: research.
 
@@ -1398,7 +1398,7 @@
 
 ### Inessential perturbations preserve Fredholmness
 
-**Remember:** Inessential means I − SK stays Fredholm for every S.
+**Remember:** A bounded Banach-space operator is Fredholm if its kernel is finite-dimensional and its range is closed of finite codimension, and K is inessential if I − SK is Fredholm for all bounded S.
 
 *True by definition.* MSC 47A53 ((Semi-) Fredholm operators; index theories). arXiv math.FA. Level 4: research.
 
@@ -1414,7 +1414,7 @@
 
 ### Odd symmetry preserves kernel parity
 
-**Remember:** Odd symmetry makes the ordinary index zero but leaves kernel parity.
+**Remember:** For a conjugate-linear isometry τ with τ² = −1, a Fredholm operator D is odd symmetric when τDτ⁻¹ = D\*, and its parity index is dim ker D mod 2.
 
 *Makes the theorem clean to state or prove.* MSC 47A53 ((Semi-) Fredholm operators; index theories), 58J20. arXiv math.DG. Level 4: research.
 
@@ -1432,7 +1432,7 @@
 
 ### Paired eigenvalues make the mod 2 index of skew-adjoint operators invariant
 
-**Remember:** Nonzero eigenvalues of a real skew operator come in pairs.
+**Remember:** A skew-adjoint Fredholm operator T on a real Hilbert space has T\* = −T, closed range, and finite-dimensional kernel, with mod 2 index dim ker T mod 2.
 
 *True by definition.* MSC 47A53 ((Semi-) Fredholm operators; index theories), 19K56, 58J20. arXiv math.FA, math.KT. Level 4: research.
 
@@ -1450,7 +1450,7 @@
 
 ### A shifted inverse detects eigenvectors
 
-**Remember:** Move the free inverse between the two square roots.
+**Remember:** For self-adjoint A, bounded nonnegative V, and λ outside the spectrum of A, the Birman–Schwinger operator is K(λ) = √V (A − λI)⁻¹ √V.
 
 *True by definition. Confidence: medium.* MSC 47A75 (Eigenvalue problems for linear operators). arXiv math.SP. Level 4: research.
 
@@ -1466,7 +1466,7 @@
 
 ### Resolvent square roots preserve eigenspace dimension
 
-**Remember:** Split the free resolvent into two square roots around V.
+**Remember:** For H₀ = −d²/dx², λ &lt; 0, R = (H₀ − λI)⁻¹/², and a continuous real distribution V on H¹(ℝ), the Birman–Schwinger operator is B = −RVR, meaning ⟨f, Bg⟩ = −V((Rf)̅·Rg).
 
 *True by definition.* MSC 47A75 (Eigenvalue problems for linear operators). arXiv math.SP. Level 4: research.
 
@@ -1485,7 +1485,7 @@
 
 ### Regularized determinants handle square-integrable kernels
 
-**Remember:** Cancel the linear term so square-summable singular values suffice.
+**Remember:** For square-integrable-kernel K, the regularized determinant D(λ) is the Fredholm determinant ∏(1 + μ) of (I + λK)exp(−λK), defined when singular values are summable.
 
 *Rules out counterexamples.* MSC 47B10 (Linear operators belonging to operator ideals (nuclear, p-summing, in the Schatten-von Neumann classes, etc.)), 45P05. arXiv math.FA. Level 4: research.
 
@@ -1503,7 +1503,7 @@
 
 ### Abstract Friedrichs operators split into skew-symmetric and bounded positive parts
 
-**Remember:** Half the sum is the positive part; half the difference is skew.
+**Remember:** An abstract Friedrichs pair T₀, T̃₀ shares a dense domain where ⟨T₀φ, ψ⟩ = ⟨φ, T̃₀ψ⟩ and T₀ + T̃₀ is bounded with ⟨(T₀ + T̃₀)φ, φ⟩ ≥ 2μ‖φ‖² for some μ &gt; 0.
 
 *True by definition.* MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)), 47A05, 35F45. arXiv math.AP, math.FA. Level 4: research.
 
@@ -1521,7 +1521,7 @@
 
 ### Boundary data classify self-adjoint extensions
 
-**Remember:** Two boundary maps turn the adjoint's defect into a boundary pairing.
+**Remember:** A boundary triple for closed, densely defined symmetric S is a Hilbert space G and linear surjection (Γ₀, Γ₁): dom S\* → G × G with ⟨S\*f,g⟩ − ⟨f,S\*g⟩ = ⟨Γ₁f,Γ₀g⟩ − ⟨Γ₀f,Γ₁g⟩.
 
 *Makes the theorem clean to state or prove.* MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)), 81Q10. arXiv math-ph. Level 4: research.
 
@@ -1539,7 +1539,7 @@
 
 ### Boundary parameters carry extension kernels
 
-**Remember:** The output splits into three orthogonal pieces.
+**Remember:** For boundedly invertible self-adjoint extension A of S and Birman parameter T self-adjoint on closed M ⊆ N = ker S\*, S<sub>T</sub> restricts S\* to dom S + (I + A⁻¹T) dom T + A⁻¹(N ⊖ M).
 
 *True by definition.* MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)). arXiv math.SP. Level 4: research.
 
@@ -1557,7 +1557,7 @@
 
 ### Boundary triplets reduce eigenvalues of extensions to a boundary equation
 
-**Remember:** A solution with first trace h has second trace M(λ)h.
+**Remember:** In a boundary triplet (G, Υ₀, Υ₁) for S, off the spectrum of A₀ = S\* on ker Υ₀, γ(λ)h uniquely solves S\*f = λf with Υ₀f = h and the Weyl function is M(λ) = Υ₁γ(λ).
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)), 47A20, 47A75. arXiv math.SP, math.FA. Level 4: research.
 
@@ -1576,7 +1576,7 @@
 
 ### Removing the Krein kernel recovers the inverse
 
-**Remember:** Drop the zero modes, then take any extension's inverse and project.
+**Remember:** For closed densely defined symmetric S bounded below by c &gt; 0, the Krein–von Neumann extension S<sub>K</sub> extends S by 0 on ker S\*, and the reduced operator restricts S<sub>K</sub> to ran S.
 
 *True by definition.* MSC 47B25 (Linear symmetric and selfadjoint operators (unbounded)). arXiv math.SP. Level 4: research.
 
@@ -1592,7 +1592,7 @@
 
 ### Canonical factors invert Wiener–Hopf equations
 
-**Remember:** Outside times inside, each with a bounded analytic inverse.
+**Remember:** A canonical factorization writes bounded G on the unit circle as G = V₋V₊ with V₊, 1/V₊ bounded analytic inside the disk and V₋, 1/V₋ bounded analytic outside including ∞.
 
 *Rules out counterexamples.* MSC 47B35 (Toeplitz operators, Hankel operators, Wiener-Hopf operators), 45E10. arXiv math.FA. Level 4: research.
 
@@ -1610,7 +1610,7 @@
 
 ### Simplicity of the irrational rotation algebra gives the almost Mathieu operator one spectrum for all phases
 
-**Remember:** A simple algebra has no room to lose spectrum, so every phase shows all of it.
+**Remember:** A C\*-algebra is simple if its only closed two-sided ideals are 0 and itself, like the irrational rotation algebra A\_θ generated by unitaries U, V with VU = exp(2πiθ)UV.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 47B36 (Jacobi (tridiagonal) operators (matrices) and generalizations), 46L55, 81Q10. arXiv math.SP, math.OA. Level 4: research.
 
@@ -1629,7 +1629,7 @@
 
 ### Evolution semigroups put dichotomies in spectra
 
-**Remember:** Put the time shift into the operator before looking at its spectrum.
+**Remember:** Evolution semigroup (S(h)f)(t) = V(t,t−h)f(t−h) acts on C₀(ℝ,X); exponential dichotomy splits X via bounded P(t) intertwining V with ran P and backward ker P norms ≤ C exp(−α(t−s)).
 
 *Makes the theorem clean to state or prove.* MSC 47D06 (One-parameter semigroups and linear evolution equations). arXiv math.FA. Level 4: research.
 
@@ -1645,7 +1645,7 @@
 
 ### Viewing PDHG and ADMM as proximal point steps gives one rate proof
 
-**Remember:** The weighted step equals a saddle subgradient at the new point.
+**Remember:** A proximal point step in semidefinite P-metric sends zᵢ₋₁ to zᵢ with P(zᵢ₋₁ − zᵢ) in the saddle subgradient ∂ₓL(x,λ) × ∂λ(−L)(x,λ) of convex–concave L.
 
 *Makes the theorem clean to state or prove.* MSC 47J25 (Iterative procedures involving nonlinear operators), 90C33, 90C47. arXiv math.OC. Level 4: research.
 
@@ -1663,7 +1663,7 @@
 
 ### The evolution variational inequality gives gradient flows finite energy at once
 
-**Remember:** The flow moves toward every point with lower energy.
+**Remember:** For convex lower semicontinuous energy E, a curve u(t) solves the evolution variational inequality when ½(d/dt)‖u(t) − v‖² + E(u(t)) ≤ E(v) for all v.
 
 *True by definition.* MSC 47J35 (Nonlinear evolution equations), 35K55, 49J40. arXiv math.AP, math.FA. Level 4: research.
 
@@ -1681,7 +1681,7 @@
 
 ### An operator-space spectral radius detects joint similarity to strict contractions
 
-**Remember:** Conjugate all entries by one matrix, then minimize the norm.
+**Remember:** For an operator space norm ℰ on d-tuples, the similarity infimum ρℰ(X) is inf ‖(S⁻¹X₁S, …, S⁻¹X<sub>dS</sub>)‖ℰ over all invertible matrices S.
 
 *True by definition. Confidence: medium.* MSC 47L25 (Operator spaces (= matricially normed spaces)), 47A13, 46L07. arXiv math.OA, math.FA. Level 4: research.
 

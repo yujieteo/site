@@ -1,6 +1,6 @@
 ### Volterra integration limits give uniqueness at every coupling
 
-**Remember:** Past-only integration puts a factorial under each iterate.
+**Remember:** A linear Volterra equation of the second kind on \[0,T\] is u(t) = f(t) + λ∫₀ᵗ K(t,s)u(s) ds, integrating only over past times s ≤ t.
 
 *Rules out counterexamples.* MSC 45D05 (Volterra integral equations). arXiv math.CA, math.AP. Level 2: later undergraduate.
 
@@ -18,7 +18,7 @@
 
 ### Finite-rank Fredholm series terminate
 
-**Remember:** Rank r matrices have zero determinant beyond size r.
+**Remember:** A separable kernel K of rank ≤ r on J×J is ∑ⱼ₌₁ʳ aⱼ(x)bⱼ(y), and the Fredholm determinant of I − λK has λⁿ coefficient (−1)ⁿ/n! times ∫ det\[K(xᵢ,xⱼ)\] over Jⁿ.
 
 *True by definition.* MSC 45B05 (Fredholm integral equations). arXiv math.CA. Level 3: graduate.
 
@@ -36,7 +36,7 @@
 
 ### Positive kernels give convergent Mercer expansions
 
-**Remember:** Positive kernels turn the diagonal expansion into a sum of squares.
+**Remember:** A continuous symmetric kernel K is positive definite if every finite sample matrix \[K(xᵢ,xⱼ)\] is positive semidefinite.
 
 *Rules out counterexamples.* MSC 45C05 (Eigenvalue problems for integral equations), 45P05. arXiv math.FA, math.CA. Level 3: graduate.
 
@@ -54,7 +54,7 @@
 
 ### Resolvent kernels handle every forcing
 
-**Remember:** Find one kernel and reuse it for every forcing.
+**Remember:** A resolvent kernel for u + j ∗ u = g, where (j ∗ u)(t) = ∫₀ᵗ j(t − s)u(s) ds, is a function r satisfying r + j ∗ r = j independently of g.
 
 *True by definition.* MSC 45D05 (Volterra integral equations). arXiv math.CA, math.AP. Level 3: graduate.
 
@@ -70,7 +70,7 @@
 
 ### Finite parts differentiate Cauchy integrals
 
-**Remember:** Differentiate the simple pole to define the squared pole.
+**Remember:** For smooth f on \[a,b\] and interior x, the x-derivative of the Cauchy principal value omitting (x−ε, x+ε) in ∫ f(t)/(t−x) dt as ε ↓ 0 is the Hadamard finite part of ∫ f(t)/(t−x)² dt.
 
 *True by definition.* MSC 45E05 (Integral equations with kernels of Cauchy type), 46F10. arXiv math.CA. Level 3: graduate.
 
@@ -86,7 +86,7 @@
 
 ### Frequency halves invert Hilbert equations
 
-**Remember:** Divide separately on the two frequency halves.
+**Remember:** On L²(ℝ), the Hilbert transform H acts in Fourier space by multiplying positive frequencies by −i and negative frequencies by i.
 
 *True by definition.* MSC 45E05 (Integral equations with kernels of Cauchy type), 44A15. arXiv math.FA. Level 3: graduate.
 
@@ -102,7 +102,7 @@
 
 ### Total mass fixes Hilbert ambiguity
 
-**Remember:** Prescribe the mass to fix the otherwise invisible arcsine term.
+**Remember:** The finite Hilbert transform of w on (−1,1) is the principal value ∫ w(t)/(x − t) dt for x ∈ (−1,1), and the mass of w is ∫ w(t) dt over (−1,1).
 
 *Rules out counterexamples.* MSC 45E05 (Integral equations with kernels of Cauchy type), 42A50. arXiv math.CA. Level 3: graduate.
 
@@ -118,7 +118,7 @@
 
 ### Sonine pairs invert convolution
 
-**Remember:** Partners convolve to 1, so together they just integrate.
+**Remember:** Kernels k and h on (0,∞) form a Sonine pair when (k ∗ h)(t) = ∫₀ᵗ k(t − s)h(s) ds equals 1 almost everywhere.
 
 *True by definition.* MSC 45E10 (Integral equations of the convolution type (Abel, Picard, Toeplitz and Wiener-Hopf type)). arXiv math.CA. Level 3: graduate.
 
@@ -134,7 +134,7 @@
 
 ### Squared radii simplify Abel inversion
 
-**Remember:** Two half integrals give one ordinary integral.
+**Remember:** For a radial function h of squared radius u = r², the Abel transform is Ah(v) = ∫ᵥ<sup>∞</sup> h(u)/√(u − v) du.
 
 *True by definition.* MSC 45E10 (Integral equations of the convolution type (Abel, Picard, Toeplitz and Wiener-Hopf type)), 44A15. arXiv math.CA. Level 3: graduate.
 
@@ -150,7 +150,7 @@
 
 ### Exponential norms contract Volterra iteration
 
-**Remember:** Discount later errors and long histories no longer obstruct contraction.
+**Remember:** The exponentially weighted norm of continuous u on \[0,T\] is sup exp(−at)\|u(t)\| with a &gt; 0, discounting later times for Φ(u)(t) = f(t) + ∫₀ᵗ G(t,s,u(s)) ds.
 
 *True by definition.* MSC 45G10 (Other nonlinear integral equations), 45D05, 47H09. arXiv math.FA, math.CA. Level 3: graduate.
 
@@ -168,7 +168,7 @@
 
 ### Normalization separates shape from scale
 
-**Remember:** Fix a value to find the shape, then recover the scale.
+**Remember:** For continuous positive K and integer k ≥ 2 on \[0,1\], the Hammerstein operator H(u)(x) = ∫₀¹ K(x,y)u(y)ᵏ dy normalizes to N(u) = H(u)/H(u)(0) for positive continuous u with u(0) = 1.
 
 *True by definition.* MSC 45G10 (Other nonlinear integral equations), 45M20. arXiv math.FA. Level 3: graduate.
 
@@ -184,7 +184,7 @@
 
 ### Separable kernels give cubic systems
 
-**Remember:** Outputs lie in the span of the aⱼ, so solve for coefficients.
+**Remember:** A separable kernel on \[0,1\]² is a finite sum ∑ⱼ aⱼ(x)bⱼ(y) of continuous functions with linearly independent aⱼ, and its cubic Hammerstein operator is H(u)(x) = ∫₀¹ K(x,y)u(y)³ dy.
 
 *True by definition.* MSC 45G10 (Other nonlinear integral equations), 45M20. arXiv math.FA. Level 3: graduate.
 
@@ -202,7 +202,7 @@
 
 ### Skew coupling preserves monotonicity
 
-**Remember:** The two cross terms cancel when you test the product operator.
+**Remember:** On a real Hilbert space, F is monotone if ⟨F(u)−F(w), u−w⟩ ≥ 0 and strongly monotone with η &gt; 0 if it is ≥ η‖u−w‖², while zeros of A(u,v) = (F(u)−v, K(v)+u) solve u + K(F(u)) = 0.
 
 *True by definition.* MSC 45G10 (Other nonlinear integral equations), 47H05. arXiv math.FA. Level 3: graduate.
 
@@ -220,7 +220,7 @@
 
 ### Quadrature weights preserve convolution composition
 
-**Remember:** Multiply the generating functions and the discrete convolutions compose.
+**Remember:** For h &gt; 0 and Laplace transform K analytic near 1/h, convolution quadrature weights wⱼ expand K((1−z)/h) in zʲ, and discrete convolution maps (gₙ) to ∑ⱼ wⱼgₙ₋ⱼ over 0 ≤ j ≤ n.
 
 *True by definition.* MSC 45L05 (Theoretical approximation of solutions to integral equations), 45E10, 65R20. arXiv math.NA. Level 3: graduate.
 
@@ -238,7 +238,7 @@
 
 ### Continuous diagonals recover traces
 
-**Remember:** Continuity pins down the diagonal that integration can otherwise ignore.
+**Remember:** A continuous kernel for T on L²(\[a,b\]) is a continuous K on \[a,b\]² with (Tf)(x) = ∫ₐᵇ K(x,y)f(y) dy almost everywhere for every f, pinning down the diagonal x = y.
 
 *Rules out counterexamples.* MSC 45P05 (Integral operators), 47B10. arXiv math.FA. Level 3: graduate.
 
@@ -254,7 +254,7 @@
 
 ### Schur weights handle divergent rows
 
-**Remember:** Measure each row and column against a weight it can integrate.
+**Remember:** Schur weights for measurable K ≥ 0 are finite measurable p, q &gt; 0 satisfying ∫ K(x,y)q(y) dy ≤ Ap(x) and ∫ K(x,y)p(x) dx ≤ Bq(y) almost everywhere for finite A, B ≥ 0.
 
 *Makes the theorem clean to state or prove.* MSC 45P05 (Integral operators). arXiv math.FA. Level 3: graduate.
 
@@ -272,7 +272,7 @@
 
 ### Actual ranges characterize attained fits
 
-**Remember:** Projecting onto the closure finds the target, not necessarily an input.
+**Remember:** For a bounded Hilbert-space operator K with range R and orthogonal complement R⊥, the least-squares domain of K is R + R⊥.
 
 *Rules out counterexamples.* MSC 45Q05 (Inverse problems for integral equations), 45B05. arXiv math.FA. Level 3: graduate.
 
@@ -288,7 +288,7 @@
 
 ### Quadratic penalties stabilize Fredholm inversion
 
-**Remember:** The penalty puts a positive floor under the normal operator.
+**Remember:** For a bounded Hilbert-space operator K, data f, and λ &gt; 0, a Tikhonov regularized solution minimizes ‖Ku − f‖² + λ‖u‖².
 
 *Rules out counterexamples.* MSC 45Q05 (Inverse problems for integral equations), 47A52. arXiv math.FA. Level 3: graduate.
 
@@ -304,7 +304,7 @@
 
 ### Nonzero diagonals ensure Abel uniqueness
 
-**Remember:** Keep the diagonal so differentiation can expose the input.
+**Remember:** For finite a &lt; b and 0 &lt; β &lt; 1, the generalized Abel operator sends f to p ↦ ∫ₐᵖ K(p,t)f(t)/(p − t)ᵝ dt, and its diagonal is nonzero when K(p,p) ≠ 0 on \[a,b\].
 
 *Rules out counterexamples.* MSC 45E10 (Integral equations of the convolution type (Abel, Picard, Toeplitz and Wiener-Hopf type)), 45D05. arXiv math.FA. Level 4: research.
 
@@ -322,7 +322,7 @@
 
 ### Divided differences preserve discrete inversion
 
-**Remember:** Divided differences multiply like triangular matrices, so inverses match.
+**Remember:** For distinct x₀,…,xₙ &gt; 0 where K ≠ 0, divided difference D(i,j) is the xⁱ⁻ʲ coefficient of K's interpolant on xⱼ,…,xᵢ, and matrix A(K) is lower triangular with entries (−1)ⁱ⁻ʲ⁺¹D(i,j).
 
 *True by definition.* MSC 45L05 (Theoretical approximation of solutions to integral equations), 45E10, 65R20. arXiv math.NA. Level 4: research.
 
@@ -340,7 +340,7 @@
 
 ### Iterated collocation transfers a smoothed error bound
 
-**Remember:** The extra integral smooths the collocation error.
+**Remember:** For u = f + Ku on a bounded interval, if P interpolates at spacing h, the collocation solution solves v = P(f + Kv) and iterated collocation gives w = f + Kv.
 
 *True by definition.* MSC 45L05 (Theoretical approximation of solutions to integral equations), 65R20. arXiv math.NA. Level 4: research.
 

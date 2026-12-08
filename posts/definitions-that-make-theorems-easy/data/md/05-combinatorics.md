@@ -1,6 +1,6 @@
 ### Counting fixed points as cycles gives Cayley's distance formula
 
-**Remember:** Count fixed points as cycles, and distance is n minus the cycles.
+**Remember:** The Cayley distance between two permutations of n elements is the minimum number of two-element swaps turning one into the other.
 
 *Rules out counterexamples. Confidence: medium.* MSC 05A05 (Permutations, words, matrices), 20B30. arXiv math.CO. Level 1: early undergraduate.
 
@@ -18,7 +18,7 @@
 
 ### Cycle lengths give permutation sign
 
-**Remember:** A cycle contributes a minus sign exactly when its length is even.
+**Remember:** The sign of a finite-set permutation is +1 if its disjoint cycle decomposition has an even number of even-length cycles, and −1 otherwise.
 
 *True by definition.* MSC 05A05 (Permutations, words, matrices). arXiv math.CO. Level 1: early undergraduate.
 
@@ -34,7 +34,7 @@
 
 ### Permutation matrices compose on basis vectors
 
-**Remember:** The matrix moves basis vectors exactly as σ moves positions.
+**Remember:** The permutation matrix of σ sends each standard basis vector e<sub>j</sub> to e\_σ(j), putting 1 in row σ(j) of column j and 0 elsewhere.
 
 *True by definition.* MSC 05A05 (Permutations, words, matrices). arXiv math.CO. Level 1: early undergraduate.
 
@@ -50,7 +50,7 @@
 
 ### Reading a permutation backward gives Eulerian symmetry
 
-**Remember:** Reading backward trades every fall for a rise.
+**Remember:** The Eulerian number A(n, k) counts permutations of 1 through n with k descents, positions whose next entry is smaller.
 
 *True by definition.* MSC 05A05 (Permutations, words, matrices), 05A10. arXiv math.CO. Level 1: early undergraduate.
 
@@ -66,7 +66,7 @@
 
 ### Binomial coefficients outside Pascal's triangle are zero
 
-**Remember:** There are no ways to choose −1 or n + 1 things from n things.
+**Remember:** For every integer k, the binomial coefficient C(n, k) counts k-element subsets of an n-element set, so C(n, k) = 0 when k &lt; 0 or k &gt; n.
 
 *Makes the theorem clean to state or prove.* MSC 05A10 (Factorials, binomial coefficients, combinatorial functions). arXiv math.CO. Level 1: early undergraduate.
 
@@ -82,7 +82,7 @@
 
 ### Binomial coefficients with any top number give Newton's series
 
-**Remember:** Keep the falling product on top; the top may be anything.
+**Remember:** For any complex α and integer k ≥ 0, the binomial coefficient C(α, k) is the k-factor falling product α(α − 1)⋯(α − k + 1) divided by k!.
 
 *Makes the theorem clean to state or prove.* MSC 05A10 (Factorials, binomial coefficients, combinatorial functions), 30B10. arXiv math.CO, math.CA. Level 1: early undergraduate.
 
@@ -98,7 +98,7 @@
 
 ### Choosing letters makes the multinomial theorem a count of words
 
-**Remember:** Each factor chooses one letter, and the word records all choices.
+**Remember:** The multinomial coefficient of k₁, …, kₘ summing to n counts n-letter words with k₁ copies of the first letter, k₂ of the second, and so on.
 
 *True by definition.* MSC 05A10 (Factorials, binomial coefficients, combinatorial functions). arXiv math.CO. Level 1: early undergraduate.
 
@@ -116,7 +116,7 @@
 
 ### Counting ordered blocks factors multinomial coefficients into binomial coefficients
 
-**Remember:** Choose each box from the elements that are still free.
+**Remember:** A multinomial coefficient counts ways to divide an n-element set into labeled, possibly empty boxes of sizes k₁, …, kₘ summing to n.
 
 *True by definition.* MSC 05A10 (Factorials, binomial coefficients, combinatorial functions). arXiv math.CO. Level 1: early undergraduate.
 
@@ -132,7 +132,7 @@
 
 ### Counting subsets makes binomial coefficients integers
 
-**Remember:** A count of subsets cannot be a fraction.
+**Remember:** For nonnegative integers n and k, the binomial coefficient n choose k counts the k-element subsets of an n-element set.
 
 *True by definition.* MSC 05A10 (Factorials, binomial coefficients, combinatorial functions). arXiv math.CO. Level 1: early undergraduate.
 
@@ -150,7 +150,7 @@
 
 ### Counting subsets makes Pascal's rule a one-line split
 
-**Remember:** Each subset either contains the chosen element or it does not.
+**Remember:** C(n,k) counts the k-element subsets of an n-element set.
 
 *True by definition.* MSC 05A10 (Factorials, binomial coefficients, combinatorial functions), 05A19. arXiv math.CO. Level 1: early undergraduate.
 
@@ -166,7 +166,7 @@
 
 ### Counting subsets makes the binomial theorem a matter of choosing factors
 
-**Remember:** Pick y from k of the n factors: C(n,k) ways.
+**Remember:** C(n,k) counts the k-element subsets of an n-element set, such as choosing which k factors of (x + y)ⁿ supply y.
 
 *True by definition.* MSC 05A10 (Factorials, binomial coefficients, combinatorial functions), 05A19. arXiv math.CO. Level 1: early undergraduate.
 
@@ -182,7 +182,7 @@
 
 ### Cycles give the Stirling recurrence
 
-**Remember:** The new element starts a cycle or follows an old element.
+**Remember:** The unsigned Stirling number c(n,k) counts permutations of n elements with k cycles, counting fixed elements as length-1 cycles.
 
 *True by definition.* MSC 05A10 (Factorials, binomial coefficients, combinatorial functions). arXiv math.CO. Level 1: early undergraduate.
 
@@ -198,7 +198,7 @@
 
 ### Defining binomial coefficients as repeated sums of ones simplifies nested sums
 
-**Remember:** One more row of running totals raises the lower index by one.
+**Remember:** Starting from a zero-indexed row of ones and taking running totals k times yields the binomial coefficient C(n + k, k) at index n.
 
 *True by definition.* MSC 05A10 (Factorials, binomial coefficients, combinatorial functions), 05A15. arXiv math.CO, math.GM. Level 1: early undergraduate.
 
@@ -216,7 +216,7 @@
 
 ### Falling factorials simplify finite differences
 
-**Remember:** Shifting the factors leaves only two end factors to subtract.
+**Remember:** The falling factorial Fₘ(x) is the m-factor product x(x − 1)⋯(x − m + 1), with F₀(x) = 1.
 
 *True by definition.* MSC 05A10 (Factorials, binomial coefficients, combinatorial functions). arXiv math.CO. Level 1: early undergraduate.
 
@@ -232,7 +232,7 @@
 
 ### Marked paths explain Pascal’s weights
 
-**Remember:** Mark one right step and choose the rest freely.
+**Remember:** Entry k in row n of Pascal’s triangle counts n-step down-left or down-right paths with exactly k down-right steps.
 
 *True by definition.* MSC 05A10 (Factorials, binomial coefficients, combinatorial functions), 97K20. arXiv math.CO, math.HO. Level 1: early undergraduate.
 
@@ -250,7 +250,7 @@
 
 ### Marking a member gives the binomial absorption identity
 
-**Remember:** Choose the member first or choose the subset first.
+**Remember:** Since n choose k counts k-element subsets of an n-element set, k times it counts k-element subsets with one marked member.
 
 *True by definition.* MSC 05A10 (Factorials, binomial coefficients, combinatorial functions), 05A19. arXiv math.CO. Level 1: early undergraduate.
 
@@ -266,7 +266,7 @@
 
 ### Setting 0! = 1 keeps the binomial formulas exact
 
-**Remember:** There is exactly one way to arrange nothing.
+**Remember:** The factorial n! multiplies 1·2·…·n to count arrangements of n objects, with 0! defined as the empty product 1.
 
 *Makes the theorem clean to state or prove.* MSC 05A10 (Factorials, binomial coefficients, combinatorial functions). arXiv math.CO. Level 1: early undergraduate.
 
@@ -300,7 +300,7 @@
 
 ### A fixed boundary edge turns triangulations into binary trees
 
-**Remember:** Follow the root triangle, then follow its two sides.
+**Remember:** In a full ordered binary tree each vertex has zero or two ordered children, matching how a root edge’s triangle splits a triangulated convex polygon left and right.
 
 *Makes the theorem clean to state or prove.* MSC 05A15 (Exact enumeration problems, generating functions). arXiv math.CO. Level 1: early undergraduate.
 
@@ -316,7 +316,7 @@
 
 ### Balanced parentheses give the Catalan recurrence
 
-**Remember:** Split at the closing parenthesis that matches the very first opening.
+**Remember:** C(n) counts balanced strings of n opening and n closing parentheses where every prefix has at least as many openings as closings, with C(0) = 1.
 
 *True by definition.* MSC 05A15 (Exact enumeration problems, generating functions). arXiv math.CO. Level 1: early undergraduate.
 
@@ -332,7 +332,7 @@
 
 ### Bars make allocation counts binomial
 
-**Remember:** Choose the bars and the stars fill the remaining positions.
+**Remember:** Allocating n identical objects into k labeled, possibly empty bins codes as a row of n stars and k − 1 bars separating the bins.
 
 *True by definition.* MSC 05A15 (Exact enumeration problems, generating functions), 05A19. arXiv math.CO. Level 1: early undergraduate.
 
@@ -348,7 +348,7 @@
 
 ### Cycles give a short recurrence for derangements
 
-**Remember:** The marked element sits in a two-cycle or a longer cycle.
+**Remember:** A derangement is a permutation with no fixed points, meaning every cycle has length at least two.
 
 *Makes the theorem clean to state or prove.* MSC 05A15 (Exact enumeration problems, generating functions), 05A05. arXiv math.CO. Level 1: early undergraduate.
 
@@ -364,7 +364,7 @@
 
 ### Derangements count permutations with exactly a given number of fixed points
 
-**Remember:** Choose exactly what stays, then move everything else.
+**Remember:** D(m) counts derangements, permutations of m elements with no fixed points, with D(0) = 1 for the empty permutation.
 
 *Rules out counterexamples.* MSC 05A15 (Exact enumeration problems, generating functions), 05A05. arXiv math.CO. Level 1: early undergraduate.
 
@@ -380,7 +380,7 @@
 
 ### Dyck paths give the Catalan formula by reflection
 
-**Remember:** Reflect the tail of each path that first steps above the diagonal.
+**Remember:** A Dyck path steps right or up from (0,0) to (n,n) without rising above y = x, and the Catalan number C(n) counts all such paths.
 
 *Makes the theorem clean to state or prove.* MSC 05A15 (Exact enumeration problems, generating functions), 05A10. arXiv math.CO. Level 1: early undergraduate.
 
@@ -398,7 +398,7 @@
 
 ### Generating functions turn partial sums into a geometric factor
 
-**Remember:** Multiply by the series of ones to take running totals.
+**Remember:** A formal generating function encodes a sequence aₙ as coefficients of zⁿ from n = 0, so multiplying two series gives zⁿ coefficient ∑ aₖbₙ₋ₖ.
 
 *True by definition.* MSC 05A15 (Exact enumeration problems, generating functions). arXiv math.CO. Level 1: early undergraduate.
 
@@ -416,7 +416,7 @@
 
 ### The last multiplication makes parenthesizations into binary trees
 
-**Remember:** The last multiplication is the root; its factors are the branches.
+**Remember:** A full ordered binary tree is a leaf or a root with left and right subtrees, matching a single letter or product of two parenthesized products.
 
 *Makes the theorem clean to state or prove.* MSC 05A15 (Exact enumeration problems, generating functions). arXiv math.CO. Level 1: early undergraduate.
 
@@ -434,7 +434,7 @@
 
 ### With (−1)!! = 1, double factorial formulas start at n = 0
 
-**Remember:** There is exactly one way to pair up the empty set.
+**Remember:** The double factorial (2n−1)!! multiplies the odd integers 1·3⋯(2n−1), with the empty product at n = 0 giving (−1)!! = 1.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 05A15 (Exact enumeration problems, generating functions), 05C70, 60E05. arXiv math.CO. Level 1: early undergraduate.
 
@@ -450,7 +450,7 @@
 
 ### Binary counts match odd and distinct partitions
 
-**Remember:** Binary digits fuse copies of an odd part into distinct parts.
+**Remember:** Glaisher’s map writes each odd part d’s multiplicity in binary and replaces those copies with one part d·2ⁱ for each 1-bit at position i.
 
 *True by definition.* MSC 05A17 (Combinatorial aspects of partitions of integers), 11P81. arXiv math.CO, math.NT. Level 1: early undergraduate.
 
@@ -466,7 +466,7 @@
 
 ### Positive parts give every n exactly 2ⁿ⁻¹ compositions
 
-**Remember:** Zero parts add nothing, so allowing them makes the count infinite.
+**Remember:** A composition writes n as an ordered sum of positive integers, empty for 0, whereas a weak composition also allows zero parts.
 
 *Rules out counterexamples.* MSC 05A17 (Combinatorial aspects of partitions of integers), 05A15. arXiv math.CO. Level 1: early undergraduate.
 
@@ -484,7 +484,7 @@
 
 ### Reflecting partition diagrams swaps parts and largest part
 
-**Remember:** Reflect the diagram to turn rows into columns.
+**Remember:** Drawing a partition as left-aligned longest-first rows of dots, its conjugate reflects the diagram across the main diagonal to swap rows and columns.
 
 *True by definition. Confidence: medium.* MSC 05A17 (Combinatorial aspects of partitions of integers), 05A19. arXiv math.CO. Level 1: early undergraduate.
 
@@ -500,7 +500,7 @@
 
 ### Blocks of a partition are nonempty, so partitions match equivalence relations
 
-**Remember:** No empty blocks, so each equivalence relation gives exactly one partition.
+**Remember:** A partition of a set X splits X into nonempty, pairwise disjoint subsets called blocks whose union is X.
 
 *Rules out counterexamples.* MSC 05A18 (Partitions of sets), 03E20. arXiv math.CO, math.LO. Level 1: early undergraduate.
 
@@ -518,7 +518,7 @@
 
 ### Nonempty blocks give the Stirling count for onto functions
 
-**Remember:** One nonempty block goes to each target element.
+**Remember:** A set partition splits a set into disjoint, nonempty blocks, matching the nonempty input blocks sent to each target by an onto function.
 
 *Rules out counterexamples.* MSC 05A18 (Partitions of sets), 11B73, 05A10. arXiv math.CO. Level 1: early undergraduate.
 
@@ -534,7 +534,7 @@
 
 ### One partition of the empty set makes B₀ = 1
 
-**Remember:** The empty set has one partition, the empty one, so B₀ = 1.
+**Remember:** The Bell number Bₙ counts all partitions of an n-element set, and B₀ = 1 since the empty set has one partition with no blocks.
 
 *Makes the theorem clean to state or prove.* MSC 05A18 (Partitions of sets), 05A15. arXiv math.CO. Level 1: early undergraduate.
 
@@ -552,7 +552,7 @@
 
 ### A fixed rank splits a subset count
 
-**Remember:** Choose the element of rank m + 1, then fill both sides.
+**Remember:** C(n,k) counts k-element subsets of an n-element set, and an element’s rank is its position in increasing order.
 
 *True by definition.* MSC 05A19 (Combinatorial identities, bijective combinatorics), 97K20. arXiv math.CO, math.HO. Level 1: early undergraduate.
 
@@ -570,7 +570,7 @@
 
 ### Indicators give inclusion and exclusion
 
-**Remember:** Multiply the indicators of absence and subtract the result from one.
+**Remember:** The indicator 1<sub>A</sub> is 1 on A and 0 outside it, so 1 − 1<sub>A</sub> marks absence and multiplying indicators tracks intersections.
 
 *True by definition.* MSC 05A19 (Combinatorial identities, bijective combinatorics). arXiv math.CO. Level 1: early undergraduate.
 
@@ -588,7 +588,7 @@
 
 ### Largest elements give hockey stick sums
 
-**Remember:** Choose the largest element, then choose the rest below it.
+**Remember:** C(j,m) counts the m-element subsets of a j-element set, which equals 0 whenever m &gt; j.
 
 *True by definition.* MSC 05A19 (Combinatorial identities, bijective combinatorics), 05A10. arXiv math.CO. Level 1: early undergraduate.
 
@@ -604,7 +604,7 @@
 
 ### Subset counts give Vandermonde’s identity
 
-**Remember:** Count the whole choice by how many come from the first set.
+**Remember:** C(n,k) counts the k-element subsets of an n-element set, and C(n,k) = 0 when k &gt; n.
 
 *True by definition.* MSC 05A19 (Combinatorial identities, bijective combinatorics), 05A10. arXiv math.CO. Level 1: early undergraduate.
 
@@ -620,7 +620,7 @@
 
 ### Toggling cancels alternating binomial sums
 
-**Remember:** Toggle one fixed element to pair every even subset with an odd one.
+**Remember:** C(n,k) counts k-element subsets of an n-element set, giving each subset weight +1 if even-sized and −1 if odd-sized in the alternating sum.
 
 *True by definition.* MSC 05A19 (Combinatorial identities, bijective combinatorics), 05A10. arXiv math.CO. Level 1: early undergraduate.
 
@@ -636,7 +636,7 @@
 
 ### Missing symbol sets turn Latin rectangle completion into Hall’s theorem
 
-**Remember:** A new row is one distinct available symbol per column.
+**Remember:** An n-column, n-symbol full-width Latin rectangle uses each symbol once per row and at most once per column, so a new row picks distinct available symbols per column.
 
 *Rules out counterexamples.* MSC 05B15 (Orthogonal arrays, Latin squares, Room squares), 05D15. arXiv math.CO. Level 1: early undergraduate.
 
@@ -652,7 +652,7 @@
 
 ### Counting labelled trees gives Cayley's formula nⁿ⁻²
 
-**Remember:** Name the vertices and the count becomes nⁿ⁻².
+**Remember:** A labelled tree on n vertices has vertex set {1, …, n}, and two labelled trees are the same only when they have the same edges.
 
 *Makes the theorem clean to state or prove.* MSC 05C05 (Trees), 05C30. arXiv math.CO. Level 1: early undergraduate.
 
@@ -670,7 +670,7 @@
 
 ### Distinct edge weights force one cheapest spanning tree
 
-**Remember:** The lightest disagreement can replace a heavier edge.
+**Remember:** A minimum spanning tree of a connected weighted graph connects every vertex acyclically with least total weight, and distinct weights give any edge set one lightest edge.
 
 *Rules out counterexamples.* MSC 05C05 (Trees), 05C22. arXiv math.CO. Level 1: early undergraduate.
 
@@ -686,7 +686,7 @@
 
 ### Finite branching makes an infinite tree have an infinite path
 
-**Remember:** At least one of finitely many branches must keep going forever.
+**Remember:** A rooted tree is finitely branching when every vertex has only finitely many children one step farther from the root.
 
 *Rules out counterexamples.* MSC 05C05 (Trees), 05C63. arXiv math.CO. Level 1: early undergraduate.
 
@@ -702,7 +702,7 @@
 
 ### Minimal connectivity gives a spanning tree
 
-**Remember:** Delete edges while keeping the graph connected until none can go.
+**Remember:** A tree is a minimally connected graph: connected, yet removing any single edge disconnects it.
 
 *True by definition. Confidence: medium.* MSC 05C05 (Trees). arXiv math.CO. Level 1: early undergraduate.
 
@@ -718,7 +718,7 @@
 
 ### Parent edges count the edges of a forest
 
-**Remember:** Each vertex pays for one edge, except each root.
+**Remember:** A forest is a cycle-free graph; rooting each part makes a vertex's parent the next vertex on its unique path to the root.
 
 *True by definition.* MSC 05C05 (Trees). arXiv math.CO. Level 1: early undergraduate.
 
@@ -734,7 +734,7 @@
 
 ### The graph with no vertices is not a tree
 
-**Remember:** A tree needs at least one vertex, so it has a root.
+**Remember:** A tree is a connected, cycle-free graph with at least one vertex, which excludes the graph with no vertices.
 
 *Rules out counterexamples.* MSC 05C05 (Trees). arXiv math.CO. Level 1: early undergraduate.
 
@@ -752,7 +752,7 @@
 
 ### Unique paths make tree edges bridges
 
-**Remember:** The edge is the only road between its ends.
+**Remember:** A tree is a nonempty simple undirected graph with exactly one simple path, repeating no vertex, between distinct vertices.
 
 *True by definition.* MSC 05C05 (Trees). arXiv math.CO. Level 1: early undergraduate.
 
@@ -768,7 +768,7 @@
 
 ### Counting a loop twice makes the degree sum formula hold
 
-**Remember:** A loop is one edge with two ends, and both ends count.
+**Remember:** The degree of a vertex in an undirected multigraph counts edge ends there, so a loop with both ends at the vertex adds 2.
 
 *True by definition.* MSC 05C07 (Vertex degrees). arXiv math.CO. Level 1: early undergraduate.
 
@@ -784,7 +784,7 @@
 
 ### Counting face sides makes the bipartite planar bound immediate
 
-**Remember:** Count both sides of each edge, even when a face touches both.
+**Remember:** A face's length in a crossing-free drawing counts boundary edge sides, so a bridge with both sides on one face counts twice.
 
 *Rules out counterexamples.* MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory). arXiv math.CO. Level 1: early undergraduate.
 
@@ -800,7 +800,7 @@
 
 ### Euler's formula for plane graphs needs connectedness, or a count of components
 
-**Remember:** Count the outer face, and one extra for each component.
+**Remember:** A plane graph is drawn without crossings in the plane, with faces as the remaining connected regions including the outer one.
 
 *Rules out counterexamples.* MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory). arXiv math.CO. Level 1: early undergraduate.
 
@@ -816,7 +816,7 @@
 
 ### Letting dual graphs have loops and parallel edges makes duality exact
 
-**Remember:** One dual edge per edge, even if it makes a loop or a parallel pair.
+**Remember:** The geometric dual of a finite plane graph puts a vertex in each face and one crossing-free dual edge across each edge, keeping loops and parallel edges.
 
 *Makes the theorem clean to state or prove.* MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory). arXiv math.CO. Level 1: early undergraduate.
 
@@ -834,7 +834,7 @@
 
 ### Simple planar graphs have at most 3v − 6 edges
 
-**Remember:** No loops or double edges, so every face needs three sides.
+**Remember:** A simple graph has no loops or parallel edges; a face of a plane drawing is a remaining region whose sides are its boundary edge sides.
 
 *Rules out counterexamples.* MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory), 05C35. arXiv math.CO. Level 1: early undergraduate.
 
@@ -850,7 +850,7 @@
 
 ### Triangular faces force the maximal planar edge count
 
-**Remember:** Add no more edges: every face is already a triangle.
+**Remember:** A maximal planar graph is a simple planar graph to which no new edge can be added while keeping it simple and planar.
 
 *True by definition.* MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory). arXiv math.CO. Level 1: early undergraduate.
 
@@ -866,7 +866,7 @@
 
 ### Shortest walks give graph distance
 
-**Remember:** Join two walks to bound the shortest one.
+**Remember:** Graph distance between two vertices is the fewest edges in any walk joining them, allowing repeated vertices, or ∞ if none exists.
 
 *True by definition.* MSC 05C12 (Distance in graphs). arXiv math.CO. Level 1: early undergraduate.
 
@@ -882,7 +882,7 @@
 
 ### Graph colouring assumes no loops, so every graph has a chromatic number
 
-**Remember:** A loop would clash with itself, so colouring theory leaves loops out.
+**Remember:** A proper vertex colouring assigns distinct colours to every edge's two ends, requiring loopless graphs since a loop's ends coincide.
 
 *Rules out counterexamples. Confidence: medium.* MSC 05C15 (Coloring of graphs and hypergraphs), 05C60. arXiv math.CO. Level 1: early undergraduate.
 
@@ -900,7 +900,7 @@
 
 ### Independent color classes give a lower bound on colors
 
-**Remember:** Divide the vertex count by the most one color can hold.
+**Remember:** In a proper vertex coloring, edge ends differ, so each color class is an independent set, a vertex set with no edge inside it.
 
 *True by definition.* MSC 05C15 (Coloring of graphs and hypergraphs), 05C69. arXiv math.CO. Level 1: early undergraduate.
 
@@ -916,7 +916,7 @@
 
 ### Reachability orders acyclic graphs
 
-**Remember:** Order all prerequisites, not just neighboring ones.
+**Remember:** In a finite directed graph, one vertex precedes another whenever a nonempty directed walk leads from the first to the second.
 
 *Rules out counterexamples.* MSC 05C20 (Directed graphs (digraphs), tournaments). arXiv math.CO. Level 1: early undergraduate.
 
@@ -934,7 +934,7 @@
 
 ### Color counts give deletion and contraction
 
-**Remember:** After deleting an edge, split colorings by whether its endpoints match.
+**Remember:** The chromatic polynomial P(G) of a finite simple graph G evaluates at positive integers k to the count of k-colorings with distinct colors on adjacent vertices.
 
 *True by definition.* MSC 05C31 (Graph polynomials), 05C15. arXiv math.CO. Level 1: early undergraduate.
 
@@ -950,7 +950,7 @@
 
 ### Distance parity detects bipartite graphs
 
-**Remember:** An edge within one parity gives an odd cycle.
+**Remember:** A bipartite graph splits vertices into two groups with every edge between them, such as even and odd distances from a start per component.
 
 *Rules out counterexamples.* MSC 05C38 (Paths and cycles). arXiv math.CO. Level 1: early undergraduate.
 
@@ -968,7 +968,7 @@
 
 ### Counting one remaining vertex gives Kₙ connectivity n − 1
 
-**Remember:** Kₙ never disconnects, so stop when one vertex remains.
+**Remember:** A graph's connectivity is the fewest vertex removals leaving it disconnected or a single vertex, which gives the complete graph Kₙ connectivity n − 1.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 05C40 (Connectivity). arXiv math.CO. Level 1: early undergraduate.
 
@@ -986,7 +986,7 @@
 
 ### Maximal forests force every bridge
 
-**Remember:** A bridge cannot close a cycle, so a maximal forest cannot omit it.
+**Remember:** A spanning tree of a connected graph is a maximal cycle-free edge set, meaning adding any unused edge creates a cycle.
 
 *True by definition.* MSC 05C40 (Connectivity), 05C05. arXiv math.CO. Level 1: early undergraduate.
 
@@ -1002,7 +1002,7 @@
 
 ### Nonadjacent endpoints make Menger’s vertex separator exist
 
-**Remember:** An edge between the ends survives every internal vertex deletion.
+**Remember:** A vertex separator for two distinct nonadjacent vertices is a set of other vertices whose removal leaves no path between them.
 
 *Rules out counterexamples.* MSC 05C40 (Connectivity). arXiv math.CO. Level 1: early undergraduate.
 
@@ -1018,7 +1018,7 @@
 
 ### Reachability classes make graph components partition the vertices
 
-**Remember:** Group together all vertices that can reach one another.
+**Remember:** In an undirected graph, a connected component is the subgraph induced by an equivalence class of vertices joined by walks, including zero-length walks.
 
 *True by definition.* MSC 05C40 (Connectivity). arXiv math.CO. Level 1: early undergraduate.
 
@@ -1036,7 +1036,7 @@
 
 ### Euler tours need connected edges
 
-**Remember:** Keep the edges together, but ignore isolated vertices.
+**Remember:** An Euler tour is a closed walk using every edge once; a graph's edges lie in one component when all vertices with edges can reach each other.
 
 *Rules out counterexamples.* MSC 05C45 (Eulerian and Hamiltonian graphs), 05C40. arXiv math.CO. Level 1: early undergraduate.
 
@@ -1054,7 +1054,7 @@
 
 ### Adjacency matrix powers count walks
 
-**Remember:** Multiplication counts all ways to join two walks.
+**Remember:** The adjacency matrix A of a finite simple graph has 1 at (i,j) if i and j share an edge and 0 otherwise, counting length-1 walks from i to j.
 
 *True by definition.* MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)). arXiv math.CO. Level 1: early undergraduate.
 
@@ -1070,7 +1070,7 @@
 
 ### Free endpoints identify larger matchings
 
-**Remember:** Only an alternating path with two free ends adds a matching edge.
+**Remember:** A matching is an edge set sharing no vertices, and an augmenting path joins distinct unmatched vertices alternating outside and inside the matching.
 
 *Rules out counterexamples.* MSC 05C70 (Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)). arXiv math.CO. Level 1: early undergraduate.
 
@@ -1088,7 +1088,7 @@
 
 ### Line graphs turn matchings into independent sets
 
-**Remember:** Edges that do not meet become vertices that are not adjacent.
+**Remember:** The line graph of a simple undirected graph G turns each edge into a vertex, making two vertices adjacent precisely when their edges share an endpoint.
 
 *True by definition.* MSC 05C76 (Graph operations (line graphs, products, etc.)). arXiv math.CO. Level 1: early undergraduate.
 
@@ -1104,7 +1104,7 @@
 
 ### Complement pairs classify the largest intersecting families on 2k points
 
-**Remember:** When both halves have size k, each pair allows one choice.
+**Remember:** On 2k elements with k ≥ 1, a complement pair is a k-subset and its complement, and an intersecting family has no two disjoint sets.
 
 *True by definition.* MSC 05D05 (Extremal set theory). arXiv math.CO. Level 1: early undergraduate.
 
@@ -1120,7 +1120,7 @@
 
 ### Coloring by differences turns Schur’s theorem into Ramsey’s theorem
 
-**Remember:** Three edges on a number line give two gaps and their sum.
+**Remember:** Coloring by differences maps a coloring of 1, …, N to an edge coloring of the complete graph on 0, …, N by coloring each edge by its endpoint difference.
 
 *True by definition.* MSC 05D10 (Ramsey theory). arXiv math.CO. Level 1: early undergraduate.
 
@@ -1138,7 +1138,7 @@ $$x + y = z$”
 
 ### Counting bad sets gives an exponential Ramsey lower bound
 
-**Remember:** If bad sets average below one, some coloring has none.
+**Remember:** When pairs of n vertices are colored red or blue independently with equal chance, a bad set is k vertices whose k(k − 1)/2 edges share one color.
 
 *True by definition.* MSC 05D10 (Ramsey theory), 05D40. arXiv math.CO. Level 1: early undergraduate.
 
@@ -1154,7 +1154,7 @@ $$x + y = z$”
 
 ### Mixed corners give Goodman’s lower bound on single-color triangles
 
-**Remember:** Every mixed triangle has exactly two mixed corners.
+**Remember:** In a red-blue edge coloring on n vertices, a mixed corner is two differently colored edges sharing a vertex.
 
 *True by definition.* MSC 05D10 (Ramsey theory). arXiv math.CO. Level 1: early undergraduate.
 
@@ -1172,7 +1172,7 @@ $$x + y = z$”
 
 ### Elementary symmetric products give Viète’s formulas at once
 
-**Remember:** Choose k roots and attach one minus sign for each.
+**Remember:** The elementary symmetric polynomial eₖ of r₁, …, rₙ sums the products of all choices of k of them, the degree-k part of (1 + r₁) ⋯ (1 + rₙ).
 
 *True by definition.* MSC 05E05 (Symmetric functions and generalizations), 12D05. arXiv math.CO, math.AC. Level 1: early undergraduate.
 
@@ -1190,7 +1190,7 @@ $$x + y = z$”
 
 ### Factorial weights give binomial inversion by canceling exponentials
 
-**Remember:** Multiply by exp(x) to transform, and by exp(−x) to reverse.
+**Remember:** The exponential generating function of a real sequence a is the formal power series ∑ₙ≥₀ a(n)xⁿ/n!, weighting each a(n) by 1/n!.
 
 *True by definition.* MSC 05A10 (Factorials, binomial coefficients, combinatorial functions), 05A15. arXiv math.CO. Level 2: later undergraduate.
 
@@ -1208,7 +1208,7 @@ $$x + y = z$”
 
 ### Function fibers explain the Stirling expansion of powers
 
-**Remember:** Group equal outputs first, then give the groups distinct outputs.
+**Remember:** A function's fiber is the set of inputs sharing one output, so a function on n inputs is a partition into nonempty fibers with distinct outputs.
 
 *Makes the theorem clean to state or prove.* MSC 05A10 (Factorials, binomial coefficients, combinatorial functions), 05A18. arXiv math.CO. Level 2: later undergraduate.
 
@@ -1226,7 +1226,7 @@ $$x + y = z$”
 
 ### Sorting tied letters by position gives Worpitzky’s identity
 
-**Remember:** Ties can occur only where the sorted positions rise.
+**Remember:** The Eulerian number A(n,d) counts permutations of 1 through n with d descents; a word's sorted order lists positions by increasing letter, tie-broken by position.
 
 *Makes the theorem clean to state or prove.* MSC 05A10 (Factorials, binomial coefficients, combinatorial functions), 05A19. arXiv math.CO. Level 2: later undergraduate.
 
@@ -1242,7 +1242,7 @@ $$x + y = z$”
 
 ### Additive size makes ordinary generating functions multiply
 
-**Remember:** Add sizes by multiplying powers.
+**Remember:** An ordinary generating function puts the count of size-n objects at xⁿ for n ≥ 0, so adding sizes in ordered pairs multiplies powers of x.
 
 *Makes the theorem clean to state or prove.* MSC 05A15 (Exact enumeration problems, generating functions). arXiv math.CO. Level 2: later undergraduate.
 
@@ -1258,7 +1258,7 @@ $$x + y = z$”
 
 ### Aperiodic necklaces let every class use the same divisor
 
-**Remember:** Exclude repeated words, then divide by the number of rotations.
+**Remember:** A necklace is a word's set of cyclic rotations, and an aperiodic necklace comes from a word that is not repeated copies of a shorter word.
 
 *Rules out counterexamples.* MSC 05A15 (Exact enumeration problems, generating functions), 05A05. arXiv math.CO. Level 2: later undergraduate.
 
@@ -1274,7 +1274,7 @@ $$x + y = z$”
 
 ### Cycles without singletons give the derangement exponential series
 
-**Remember:** Remove singleton cycles before taking the exponential.
+**Remember:** A derangement of n labels is a permutation with no fixed point, equivalently disjoint cycles of length at least two covering every label.
 
 *Makes the theorem clean to state or prove.* MSC 05A15 (Exact enumeration problems, generating functions), 05A05. arXiv math.CO. Level 2: later undergraduate.
 
@@ -1292,7 +1292,7 @@ $$x + y = z$”
 
 ### Forbidding objects of size zero makes sequence and set constructions countable
 
-**Remember:** Nothing of size zero, or sequences pile up for free.
+**Remember:** A positive combinatorial class gives finitely many objects of each nonnegative integer size and has none of size zero.
 
 *Rules out counterexamples.* MSC 05A15 (Exact enumeration problems, generating functions). arXiv math.CO. Level 2: later undergraduate.
 
@@ -1310,7 +1310,7 @@ $$x + y = z$”
 
 ### Keeping cycle lengths makes Pólya’s color inventory a substitution
 
-**Remember:** Each cycle takes one color for all its positions.
+**Remember:** The cycle index of a finite group permuting a finite set averages over the group the product of uⱼ per cycle of length j.
 
 *Makes the theorem clean to state or prove.* MSC 05A15 (Exact enumeration problems, generating functions), 05E18. arXiv math.CO. Level 2: later undergraduate.
 
@@ -1326,7 +1326,7 @@ $$x + y = z$”
 
 ### Label choices become multiplication in exponential generating functions
 
-**Remember:** Divide by factorials so multiplication chooses the labels.
+**Remember:** The exponential generating function for finite counts a(n) of n-label structures sums a(n)xⁿ/n! over n ≥ 0.
 
 *True by definition.* MSC 05A15 (Exact enumeration problems, generating functions), 05A10. arXiv math.CO. Level 2: later undergraduate.
 
@@ -1344,7 +1344,7 @@ $$x + y = z$”
 
 ### Lagrange inversion gives the power series of the Lambert W function, and its coefficients count rooted trees
 
-**Remember:** W undoes the map w ↦ w·exp(w).
+**Remember:** The Lambert W function inverts w ↦ w·exp(w) with principal branch W(0) = 0 analytic near 0, and T(x) = −W(−x) is the tree function.
 
 *True by definition.* MSC 05A15 (Exact enumeration problems, generating functions), 05C05, 30B10. arXiv math.CO, math.CA. Level 2: later undergraduate.
 
@@ -1362,7 +1362,7 @@ $$x + y = z$”
 
 ### Marked starts give the ballot probability even for repeated words
 
-**Remember:** Count starting positions even when two starts read the same votes.
+**Remember:** A rooted circular vote order picks a root on a vote circle, and a good root has more A than B votes in every nonempty prefix.
 
 *Rules out counterexamples.* MSC 05A15 (Exact enumeration problems, generating functions), 05A05. arXiv math.CO. Level 2: later undergraduate.
 
@@ -1380,7 +1380,7 @@ $$x + y = z$”
 
 ### Multiplicity bounds give one factor for each part size
 
-**Remember:** One factor chooses how many copies of one part size to use.
+**Remember:** A partition is an unordered sum of positive integers, where each part size k has an independent multiplicity from 0 to a bound b(k).
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 05A15 (Exact enumeration problems, generating functions), 05A17. arXiv math.CO. Level 2: later undergraduate.
 
@@ -1396,7 +1396,7 @@ $$x + y = z$”
 
 ### Nonattacking rook placements make forbidden positions count correctly
 
-**Remember:** Only forbidden squares in different rows and columns can occur together.
+**Remember:** On an n × n board, the rook number r(k) counts the sets of k forbidden squares lying in distinct rows and columns.
 
 *Rules out counterexamples.* MSC 05A15 (Exact enumeration problems, generating functions). arXiv math.CO. Level 2: later undergraduate.
 
@@ -1414,7 +1414,7 @@ $$x + y = z$”
 
 ### Nonempty labeled blocks give the Stirling generating functions
 
-**Remember:** Build ordered nonempty blocks, then forget their order.
+**Remember:** A set partition into k blocks is k unordered nonempty blocks using each label once; its exponential generating function sums a(n)xⁿ/n! over n ≥ 0.
 
 *Makes the theorem clean to state or prove.* MSC 05A15 (Exact enumeration problems, generating functions), 05A18. arXiv math.CO. Level 2: later undergraduate.
 
@@ -1430,7 +1430,7 @@ $$x + y = z$”
 
 ### A unique nearest pole gives one leading coefficient term
 
-**Remember:** One closest pole sets the growth, and farther poles fade.
+**Remember:** The poles of a rational function A(z) are its reduced denominator's zeros, and a dominant pole nearest zero is unique when all others are strictly farther.
 
 *Rules out counterexamples.* MSC 05A16 (Asymptotic enumeration). arXiv math.CO. Level 2: later undergraduate.
 
@@ -1448,7 +1448,7 @@ $$x + y = z$”
 
 ### Normalized pole terms give exact rational coefficient formulas
 
-**Remember:** Write each pole as (1 − z/ρ)⁻ʲ and read off binomials.
+**Remember:** A normalized pole term of a rational function regular at zero is a constant times (1 − z/ρ)⁻ʲ for a pole ρ and j from 1 to its order.
 
 *True by definition.* MSC 05A16 (Asymptotic enumeration), 39A06. arXiv math.CO, math.CA. Level 2: later undergraduate.
 
@@ -1466,7 +1466,7 @@ $$x + y = z$”
 
 ### The Catalan binomial quotient gives the coefficient growth
 
-**Remember:** The Catalan quotient is a central binomial coefficient divided by n+1.
+**Remember:** The nth Catalan number Cₙ is the central binomial coefficient (2n)!/(n!)² divided by n + 1.
 
 *True by definition.* MSC 05A16 (Asymptotic enumeration), 05A15. arXiv math.CO. Level 2: later undergraduate.
 
@@ -1482,7 +1482,7 @@ $$x + y = z$”
 
 ### Zero padding makes subtraction of a staircase reversible for partitions
 
-**Remember:** Pad with zeros so every part has a staircase step.
+**Remember:** The padded form of a partition with at most k parts appends zeros to give k nonincreasing integers ≥ 0, matching the staircase (k, k − 1, …, 1).
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 05A17 (Combinatorial aspects of partitions of integers), 05A15. arXiv math.CO. Level 2: later undergraduate.
 
@@ -1498,7 +1498,7 @@ $$x + y = z$”
 
 ### Set partitions make Stirling numbers nonnegative integers
 
-**Remember:** Count maps by grouping inputs that have the same output.
+**Remember:** For 0 ≤ k ≤ n, the Stirling number of the second kind S(n, k) counts partitions of an n-set into k nonempty blocks; the falling factorial is x(x − 1)⋯(x − k + 1), or 1 at k = 0.
 
 *True by definition. Confidence: medium.* MSC 05A18 (Partitions of sets), 05A10. arXiv math.CO. Level 2: later undergraduate.
 
@@ -1514,7 +1514,7 @@ $$x + y = z$”
 
 ### Partitions in a box make Gaussian binomials nonnegative
 
-**Remember:** Each coefficient counts partitions that fit inside a box.
+**Remember:** For integers m, n ≥ 0, the Gaussian binomial sums qˢ over all partitions of size s with at most m parts each at most n.
 
 *True by definition.* MSC 05A30 (q-calculus and related topics), 05A17. arXiv math.CO. Level 2: later undergraduate.
 
@@ -1530,7 +1530,7 @@ $$x + y = z$”
 
 ### Putting q = 1 in the number of complete flags over a field with q elements gives the number of permutations
 
-**Remember:** Count over the field with q elements, get a polynomial in q, and put q = 1: vector spaces become finite sets and GLₙ becomes the symmetric group.
+**Remember:** The field-with-one-element rule maps n-space to an n-set, subspaces to subsets, and GLₙ to Sₙ, tested on \[k\] = 1 + q + ⋯ + q<sup>k−1</sup> and \[n\]! at q = 1.
 
 *Makes the theorem clean to state or prove.* MSC 05A30 (q-calculus and related topics), 14A23, 20G40. arXiv math.CO, math.AG. Level 2: later undergraduate.
 
@@ -1548,7 +1548,7 @@ $$x + y = z$”
 
 ### The q-Pochhammer symbol counts partitions with bounded parts, so the Durfee square gives a series for all partitions
 
-**Remember:** The symbol (a;q) with index n is the product of the n factors 1 − a, 1 − aq, …, 1 − aqⁿ⁻¹.
+**Remember:** The q-Pochhammer symbol (a;q)<sub>n</sub> is ∏(1 − aqᵏ) over 0 ≤ k &lt; n, with (a;q)<sub>0</sub> = 1 and (a;q)<sub>∞</sub> over k ≥ 0, so 1/(q;q)<sub>n</sub> counts partitions with parts ≤ n.
 
 *True by definition.* MSC 05A30 (q-calculus and related topics), 11P84, 05A17. arXiv math.CO, math.NT. Level 2: later undergraduate.
 
@@ -1566,7 +1566,7 @@ $$x + y = z$”
 
 ### A fixed point turns one design level into the next lower one
 
-**Remember:** Put the fixed point back to recover the old count.
+**Remember:** A t-design on v points has size-k blocks containing each t-subset λ times for t ≤ k ≤ v, and deriving at p keeps blocks through p with p removed.
 
 *True by definition. Confidence: medium.* MSC 05B05 (Combinatorial aspects of block designs). arXiv math.CO. Level 2: later undergraduate.
 
@@ -1582,7 +1582,7 @@ $$x + y = z$”
 
 ### Complementing blocks preserves design balance and order
 
-**Remember:** A pair occurs in a new block when its old block misses both points.
+**Remember:** A 2-design has v points in b blocks of size k, r per point, λ per distinct pair, order r − λ, and complement design taking each block's outside points.
 
 *True by definition.* MSC 05B05 (Combinatorial aspects of block designs). arXiv math.CO. Level 2: later undergraduate.
 
@@ -1598,7 +1598,7 @@ $$x + y = z$”
 
 ### Lines in a finite plane form a symmetric design
 
-**Remember:** One block through each pair gives one line through each pair.
+**Remember:** A 2-design (v, k, λ) has v points and k-element blocks with λ blocks containing each pair of points, so λ = 1 puts two points on one line.
 
 *True by definition.* MSC 05B05 (Combinatorial aspects of block designs), 05B25. arXiv math.CO. Level 2: later undergraduate.
 
@@ -1614,7 +1614,7 @@ $$x + y = z$”
 
 ### Requiring incomplete blocks makes Fisher's inequality true
 
-**Remember:** No block is full, so points lie in more blocks than pairs.
+**Remember:** A balanced incomplete block design puts v points into b blocks of size 1 ≤ k &lt; v, with r &gt; 0 blocks per point and λ per distinct pair.
 
 *Rules out counterexamples.* MSC 05B05 (Combinatorial aspects of block designs). arXiv math.CO. Level 2: later undergraduate.
 
@@ -1632,7 +1632,7 @@ $$x + y = z$”
 
 ### Square incidence makes even symmetric designs have square order
 
-**Remember:** A square determinant equals k² times an odd power of the order.
+**Remember:** A symmetric 2-design has v points and v blocks of size 2 ≤ k &lt; v with λ blocks per distinct pair, order k − λ, and square 0–1 incidence matrix M.
 
 *True by definition.* MSC 05B05 (Combinatorial aspects of block designs), 05B20. arXiv math.CO. Level 2: later undergraduate.
 
@@ -1650,7 +1650,7 @@ $$x + y = z$”
 
 ### Transposing square incidence makes symmetric designs closed under duality
 
-**Remember:** Square incidence lets balance on point pairs pass to block pairs.
+**Remember:** A symmetric 2-design has v points, v blocks of size k, and λ blocks per distinct pair; its dual swaps points and blocks by transposing the 0–1 matrix M.
 
 *True by definition.* MSC 05B05 (Combinatorial aspects of block designs), 05B20. arXiv math.CO. Level 2: later undergraduate.
 
@@ -1666,7 +1666,7 @@ $$x + y = z$”
 
 ### Third points turn products of Steiner systems into coordinate calculations
 
-**Remember:** A product triple gets its third point one coordinate at a time.
+**Remember:** In a Steiner triple system, each distinct pair {x, y} lies in one triple {x, y, x ⋆ y} with x ⋆ x = x, and products apply ⋆ coordinatewise.
 
 *True by definition. Confidence: medium.* MSC 05B07 (Triple systems), 05B05. arXiv math.CO. Level 2: later undergraduate.
 
@@ -1682,7 +1682,7 @@ $$x + y = z$”
 
 ### Choosing one point per group encodes orthogonal Latin squares
 
-**Remember:** One point per group, and each cross-group pair in one block.
+**Remember:** A transversal design has k disjoint n-point groups whose blocks take one point per group and put every cross-group pair in one block.
 
 *Makes the theorem clean to state or prove.* MSC 05B15 (Orthogonal arrays, Latin squares, Room squares), 05B05. arXiv math.CO. Level 2: later undergraduate.
 
@@ -1698,7 +1698,7 @@ $$x + y = z$”
 
 ### Disagreement classes complete an almost full set of orthogonal squares
 
-**Remember:** The missing square labels classes of completely different rows.
+**Remember:** For n − 2 mutually orthogonal order-n Latin squares, the orthogonal array lists each cell's row, column, and symbols, relating equal or everywhere-disagreeing rows.
 
 *True by definition. Confidence: medium.* MSC 05B15 (Orthogonal arrays, Latin squares, Room squares). arXiv math.CO. Level 2: later undergraduate.
 
@@ -1714,7 +1714,7 @@ $$x + y = z$”
 
 ### Finite field slopes give a full set of orthogonal Latin squares
 
-**Remember:** Two distinct slopes let two symbols recover one cell.
+**Remember:** Over the q-element field F, the slope square of nonzero a ∈ F labels rows and columns by F and puts ax + y in cell (x, y).
 
 *True by definition.* MSC 05B15 (Orthogonal arrays, Latin squares, Room squares). arXiv math.CO. Level 2: later undergraduate.
 
@@ -1730,7 +1730,7 @@ $$x + y = z$”
 
 ### Missing symbol degrees give Ryser’s Latin rectangle completion test
 
-**Remember:** Missing symbols become edges, and each colour class is a new column.
+**Remember:** An r × s Latin rectangle on n symbols has no repeats in any row or column, and its missing-symbol bipartite graph joins each row to its absent symbols.
 
 *True by definition.* MSC 05B15 (Orthogonal arrays, Latin squares, Room squares), 05D15. arXiv math.CO. Level 2: later undergraduate.
 
@@ -1746,7 +1746,7 @@ $$x + y = z$”
 
 ### Product symbols preserve orthogonality in Latin squares
 
-**Remember:** Pair the entries, and each check splits into two smaller checks.
+**Remember:** The product of Latin squares A of order m and B of order n has order mn with (A(i, j), B(k, l)) in row (i, k) and column (j, l).
 
 *True by definition. Confidence: medium.* MSC 05B15 (Orthogonal arrays, Latin squares, Room squares). arXiv math.CO. Level 2: later undergraduate.
 
@@ -1762,7 +1762,7 @@ $$x + y = z$”
 
 ### Recording cell coordinates makes the bound on orthogonal squares a count
 
-**Remember:** Two different cells can agree in at most one recorded column.
+**Remember:** The orthogonal array of mutually orthogonal order-n Latin squares has one row per cell listing its row, column, and symbol in each square.
 
 *True by definition.* MSC 05B15 (Orthogonal arrays, Latin squares, Room squares). arXiv math.CO. Level 2: later undergraduate.
 
@@ -1778,7 +1778,7 @@ $$x + y = z$”
 
 ### Triples make every conjugate of a Latin square Latin
 
-**Remember:** Permute rows, columns and symbols without changing the rule for pairs.
+**Remember:** A Latin square of order n is n² triples from 1 to n with no two agreeing in two positions, and a conjugate permutes the three positions in every triple.
 
 *True by definition.* MSC 05B15 (Orthogonal arrays, Latin squares, Room squares). arXiv math.CO. Level 2: later undergraduate.
 
@@ -1794,7 +1794,7 @@ $$x + y = z$”
 
 ### Affine directions give cells and symbols for orthogonal Latin squares
 
-**Remember:** Two directions name a cell, and each remaining direction supplies a symbol.
+**Remember:** In an order-n affine plane, a direction is a parallel class of lines; two directions give row and column coordinates, and each other labels points by its line.
 
 *True by definition.* MSC 05B25 (Combinatorial aspects of finite geometries), 05B15. arXiv math.CO. Level 2: later undergraduate.
 
@@ -1810,7 +1810,7 @@ $$x + y = z$”
 
 ### Parallel classes become points in projective completion
 
-**Remember:** Parallel lines meet at the point named by their direction.
+**Remember:** The projective completion of an order-n affine plane adds one point to every line of each of the n + 1 parallel directions and one line of all new points.
 
 *True by definition.* MSC 05B25 (Combinatorial aspects of finite geometries), 05B05. arXiv math.CO. Level 2: later undergraduate.
 
@@ -1826,7 +1826,7 @@ $$x + y = z$”
 
 ### Subspace incidence constructs a projective plane over every finite field
 
-**Remember:** Span joins two points, and intersection is where two lines meet.
+**Remember:** The projective plane over the q-element field F has the 1-dimensional subspaces of F³ as points and 2-dimensional subspaces as lines under containment.
 
 *True by definition. Confidence: medium.* MSC 05B25 (Combinatorial aspects of finite geometries), 05B05. arXiv math.CO. Level 2: later undergraduate.
 
@@ -1842,7 +1842,7 @@ $$x + y = z$”
 
 ### Every matroid has a dual, even when the graph is not planar
 
-**Remember:** Take complements of bases and you always get the dual matroid.
+**Remember:** A matroid on finite E is a nonempty basis family where e ∈ B ∖ C swaps with some f ∈ C ∖ B to give basis (B ∖ {e}) ∪ {f}, and the dual has bases E ∖ B.
 
 *Makes the theorem clean to state or prove.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 05C10. arXiv math.CO. Level 2: later undergraduate.
 
@@ -1861,7 +1861,7 @@ $$x + y = z$”
 
 ### Matroids are exactly where the greedy algorithm always works
 
-**Remember:** Small sets grow from bigger ones, and greedy needs nothing more.
+**Remember:** A matroid on a finite set is a nonempty subset-closed family of independent sets where \|A\| &lt; \|B\| augments A by some x ∈ B ∖ A, and greedy adds the heaviest valid element.
 
 *Makes the theorem clean to state or prove.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices). arXiv math.CO, cs.DS. Level 2: later undergraduate.
 
@@ -1880,7 +1880,7 @@ $$x + y = z$”
 
 ### Matroids make the dual of a planar graph unique
 
-**Remember:** Different drawings give different duals, but one dual matroid.
+**Remember:** A graphic matroid has the edges as elements and spanning forests as bases, and its dual matroid uses their edge complements.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 05C10. arXiv math.CO. Level 2: later undergraduate.
 
@@ -1899,7 +1899,7 @@ $$x + y = z$”
 
 ### Simple matroids correspond one-to-one with geometric lattices
 
-**Remember:** No loops, no parallel pairs, so each element is its own atom.
+**Remember:** A simple finite matroid makes every 1- or 2-element set independent, and its lattice of flats orders by inclusion all sets whose rank grows on adding any outside element.
 
 *Rules out counterexamples. Confidence: medium.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices). arXiv math.CO. Level 2: later undergraduate.
 
@@ -1917,7 +1917,7 @@ $$x + y = z$”
 
 ### The augmentation axiom makes all bases of a matroid the same size
 
-**Remember:** A smaller independent set can always grow, so bases match in size.
+**Remember:** A finite matroid is a nonempty, subset-closed family of independent sets where any larger set lends an element to keep a smaller set independent, and bases are maximal.
 
 *True by definition.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices). arXiv math.CO. Level 2: later undergraduate.
 
@@ -1936,7 +1936,7 @@ $$x + y = z$”
 
 ### Prüfer sequences count trees with prescribed degrees
 
-**Remember:** Each label appears once for every lost edge except its last.
+**Remember:** For a tree on vertices 1 to n with n ≥ 2, its Prüfer sequence repeatedly records the smallest-labelled leaf's neighbour and deletes that leaf until two vertices remain.
 
 *True by definition.* MSC 05C05 (Trees), 05C30. arXiv math.CO. Level 2: later undergraduate.
 
@@ -1952,7 +1952,7 @@ $$x + y = z$”
 
 ### A dual bond corresponds to one simple cycle
 
-**Remember:** A simple closed curve cuts the dual in two.
+**Remember:** A bond is a minimal nonempty disconnecting edge set of a connected graph, and the plane dual puts a vertex in each face with an edge crossing each original edge.
 
 *Makes the theorem clean to state or prove.* MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory), 05C40. arXiv math.CO. Level 2: later undergraduate.
 
@@ -1968,7 +1968,7 @@ $$x + y = z$”
 
 ### Euler's formula holds on every surface when each face is a disk
 
-**Remember:** Every face a disk, so the cells count the surface.
+**Remember:** A cellular embedding draws a finite graph on a closed surface without crossings so that every complementary face is an open disk.
 
 *Rules out counterexamples.* MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory), 57K20. arXiv math.CO, math.GT. Level 2: later undergraduate.
 
@@ -1986,7 +1986,7 @@ $$x + y = z$”
 
 ### Faces that are disks make embeddings the same as rotation systems
 
-**Remember:** When every face is a disk, vertex orders determine everything.
+**Remember:** A cellular embedding makes every face an open disk, while a rotation system cyclically orders the edge ends at each vertex, counting a loop's two ends separately.
 
 *Makes the theorem clean to state or prove.* MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory), 05C62. arXiv math.CO, math.GT. Level 2: later undergraduate.
 
@@ -2005,7 +2005,7 @@ $$x + y = z$”
 
 ### Forbidden minors reduce planarity to two graphs
 
-**Remember:** Contract the stretched parts and look for just two graphs.
+**Remember:** A graph minor comes from deleting vertices or edges and contracting edges, where contraction merges an edge's ends and drops any loops or duplicate edges.
 
 *Makes the theorem clean to state or prove.* MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory), 05C83. arXiv math.CO. Level 2: later undergraduate.
 
@@ -2021,7 +2021,7 @@ $$x + y = z$”
 
 ### Fáry's theorem holds for simple graphs, since parallel edges cannot be straight
 
-**Remember:** Two points fix one straight segment, so straight drawings need simple graphs.
+**Remember:** A simple graph has no loops and at most one edge between any two vertices, while a planar graph draws in the plane without crossings.
 
 *Rules out counterexamples.* MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory), 05C62. arXiv math.CO, cs.CG. Level 2: later undergraduate.
 
@@ -2040,7 +2040,7 @@ $$x + y = z$”
 
 ### One universal vertex turns outerplanarity into planarity
 
-**Remember:** The added vertex marks the face that must touch every old vertex.
+**Remember:** A graph is outerplanar if it has a crossing-free drawing with all vertices on the outer face, and its cone joins one new vertex to every old one.
 
 *Makes the theorem clean to state or prove.* MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory), 05C83. arXiv math.CO. Level 2: later undergraduate.
 
@@ -2056,7 +2056,7 @@ $$x + y = z$”
 
 ### Subdivisions let two forbidden graphs characterize planarity
 
-**Remember:** Bending an edge through extra vertices cannot remove a crossing obstruction.
+**Remember:** A subdivision replaces each edge by a path through fresh private vertices, keeping stretched copies of K₅ and K₃,₃ nonplanar.
 
 *Makes the theorem clean to state or prove.* MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory). arXiv math.CO. Level 2: later undergraduate.
 
@@ -2074,7 +2074,7 @@ $$x + y = z$”
 
 ### The complement of a spanning tree gives a dual spanning tree
 
-**Remember:** Edges left out of a tree form a tree of the dual.
+**Remember:** The plane dual puts a vertex in every face including the outer face and crosses each edge, while a spanning tree's dual complement keeps all dual vertices and duals of unused edges.
 
 *True by definition.* MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory), 05C05. arXiv math.CO. Level 2: later undergraduate.
 
@@ -2090,7 +2090,7 @@ $$x + y = z$”
 
 ### Landmark distances bound graph size
 
-**Remember:** Every nonlandmark needs its own list of positive distances.
+**Remember:** Landmarks resolve a finite connected graph when vertex distance lists to them are all distinct, with smallest size as metric dimension β and max distance as diameter D.
 
 *True by definition.* MSC 05C12 (Distance in graphs). arXiv cs.DM. Level 2: later undergraduate.
 
@@ -2108,7 +2108,7 @@ $$x + y = z$”
 
 ### Brooks' theorem needs connected graphs to name its exceptions
 
-**Remember:** Connected and simple: only odd cycles and cliques need Δ + 1.
+**Remember:** A graph is connected if a path joins every pair of vertices, simple if it lacks loops and repeated edges, and has maximum degree Δ equal to the most neighbours at any vertex.
 
 *Rules out counterexamples.* MSC 05C15 (Coloring of graphs and hypergraphs). arXiv math.CO. Level 2: later undergraduate.
 
@@ -2126,7 +2126,7 @@ $$x + y = z$”
 
 ### Four face colors give three edge colors by subtraction
 
-**Remember:** Three different face colors produce three different nonzero edge labels.
+**Remember:** Represent the four face colours as bit pairs added coordinatewise mod 2, and label each edge by summing the colours of its two faces.
 
 *True by definition.* MSC 05C15 (Coloring of graphs and hypergraphs), 05C10. arXiv math.CO. Level 2: later undergraduate.
 
@@ -2142,7 +2142,7 @@ $$x + y = z$”
 
 ### In the four colour theorem, touching at a corner is not adjacency
 
-**Remember:** Countries touching only at a corner may share a colour.
+**Remember:** Regions of a finite plane drawing are connected parts of its complement, and two distinct regions are adjacent only if an edge borders both, not a single point.
 
 *Rules out counterexamples.* MSC 05C15 (Coloring of graphs and hypergraphs), 05C10. arXiv math.CO. Level 2: later undergraduate.
 
@@ -2161,7 +2161,7 @@ $$x + y = z$”
 
 ### Regular completion turns bipartite edge coloring into perfect matchings
 
-**Remember:** Complete the degrees, peel off matchings, and discard the added edges.
+**Remember:** A regular completion of a bipartite graph of max degree Δ adds vertices and possibly parallel edges until all degrees reach Δ, while a perfect matching takes one edge per vertex.
 
 *True by definition.* MSC 05C15 (Coloring of graphs and hypergraphs), 05C70. arXiv math.CO. Level 2: later undergraduate.
 
@@ -2179,7 +2179,7 @@ $$x + y = z$”
 
 ### Vertex orders make the greedy colouring bound immediate
 
-**Remember:** Fewer than κ earlier neighbours leave a colour free among κ colours.
+**Remember:** A graph's colouring number κ is the smallest integer admitting a vertex order where every vertex has fewer than κ earlier neighbours.
 
 *True by definition.* MSC 05C15 (Coloring of graphs and hypergraphs). arXiv math.CO. Level 2: later undergraduate.
 
@@ -2198,7 +2198,7 @@ $$x + y = z$”
 
 ### Vizing's Δ + 1 bound needs simple graphs
 
-**Remember:** One edge per pair, so multiplicity costs at most one colour.
+**Remember:** A simple graph has no loops and multiplicity μ ≤ 1, while a proper edge colouring colours edges sharing a vertex differently and Δ is the largest degree.
 
 *Rules out counterexamples.* MSC 05C15 (Coloring of graphs and hypergraphs). arXiv math.CO. Level 2: later undergraduate.
 
@@ -2217,7 +2217,7 @@ $$x + y = z$”
 
 ### An elimination order gives an optimal colouring of chordal graphs
 
-**Remember:** Colour backwards so each vertex sees only a clique of coloured neighbours.
+**Remember:** A graph is chordal when its vertices admit a perfect elimination order where each vertex's later neighbours are pairwise adjacent.
 
 *True by definition.* MSC 05C17 (Perfect graphs), 05C15. arXiv math.CO. Level 2: later undergraduate.
 
@@ -2236,7 +2236,7 @@ $$x + y = z$”
 
 ### Perfect graphs restate Kőnig's theorem as perfection of bipartite complements
 
-**Remember:** Perfect means clique size equals colour count in every induced subgraph.
+**Remember:** A graph is perfect when, in every induced subgraph, the fewest colours needed equals the largest pairwise-adjacent clique's size.
 
 *Makes the theorem clean to state or prove.* MSC 05C17 (Perfect graphs), 05C70. arXiv math.CO. Level 2: later undergraduate.
 
@@ -2254,7 +2254,7 @@ $$x + y = z$”
 
 ### Conservative weights bound closed walks
 
-**Remember:** Check cycles once, but do not traverse a negative edge twice.
+**Remember:** A conservative edge weighting of a simple undirected graph gives every simple cycle nonnegative total weight, even if single edges are negative.
 
 *Rules out counterexamples.* MSC 05C22 (Signed and weighted graphs), 05C38. arXiv cs.DM, cs.DS. Level 2: later undergraduate.
 
@@ -2272,7 +2272,7 @@ $$x + y = z$”
 
 ### Switching turns Harary's balance theorem into one change of signs
 
-**Remember:** Switch vertex signs in pairs along edges to preserve every cycle product.
+**Remember:** A signed graph labels edges ±1 and is balanced if every cycle has product +1, while switching chooses vertex signs s(v) and multiplies each edge uv by s(u)s(v).
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 05C22 (Signed and weighted graphs). arXiv math.CO. Level 2: later undergraduate.
 
@@ -2290,7 +2290,7 @@ $$x + y = z$”
 
 ### An elimination order factors the chordal chromatic polynomial
 
-**Remember:** A clique of N later neighbours rules out exactly N colours.
+**Remember:** A finite simple graph is chordal if ordered vertices give each vᵢ a clique of Nᵢ later neighbours, and its chromatic polynomial P(x) counts proper colourings with x colours.
 
 *True by definition.* MSC 05C31 (Graph polynomials), 05C17. arXiv math.CO. Level 2: later undergraduate.
 
@@ -2308,7 +2308,7 @@ $$x + y = z$”
 
 ### Partitions into independent sets make the coloring count polynomial
 
-**Remember:** Partition first, then supply different names for the classes.
+**Remember:** For a finite graph, aₖ counts vertex partitions into k nonempty sets with no adjacent pair, which are proper colourings with colour names forgotten.
 
 *True by definition.* MSC 05C31 (Graph polynomials), 05C15. arXiv math.CO. Level 2: later undergraduate.
 
@@ -2324,7 +2324,7 @@ $$x + y = z$”
 
 ### Tutte subset sums count forests and spanning edge sets
 
-**Remember:** Set a variable to one to keep only terms with exponent zero.
+**Remember:** The Tutte polynomial T(x, y) sums (x − 1)ᵃ(y − 1)ᵇ over all A ⊆ E, with a = k(A) − k(E), b = \|A\| − \|V\| + k(A), and k(A) counting components of (V, A).
 
 *True by definition.* MSC 05C31 (Graph polynomials), 05C05. arXiv math.CO. Level 2: later undergraduate.
 
@@ -2342,7 +2342,7 @@ $$x + y = z$”
 
 ### Tutte subset sums multiply over disjoint unions
 
-**Remember:** Edge sets split and ranks add, so the sum factors.
+**Remember:** The Tutte polynomial sums (x − 1)ᵃ(y − 1)ᵇ over A ⊆ E with a = r(E) − r(A) and b = \|A\| − r(A), where rank r(A) is vertices minus components on all vertices with edges A.
 
 *True by definition. Confidence: medium.* MSC 05C31 (Graph polynomials). arXiv math.CO. Level 2: later undergraduate.
 
@@ -2360,7 +2360,7 @@ $$x + y = z$”
 
 ### Vertex weights reduce Turán’s edge bound to a weighted maximum
 
-**Remember:** Uniform weights count edges, and some optimal weights occupy a clique.
+**Remember:** A graph weighting gives vertices nonnegative weights summing to one, and its edge sum totals the product of endpoint weights across all edges.
 
 *True by definition.* MSC 05C35 (Extremal problems in graph theory). arXiv math.CO. Level 2: later undergraduate.
 
@@ -2378,7 +2378,7 @@ $$x + y = z$”
 
 ### An edge boundary map gives the cycle space dimension
 
-**Remember:** Subtract the rank of the boundary map from the number of edges.
+**Remember:** Over the two-element field with symmetric difference, the boundary map takes an edge set to its odd-degree vertices, and its kernel of all-even-degree sets is the cycle space.
 
 *True by definition.* MSC 05C38 (Paths and cycles), 05C50. arXiv math.CO. Level 2: later undergraduate.
 
@@ -2396,7 +2396,7 @@ $$x + y = z$”
 
 ### Cycle addition samples uniform even subgraphs
 
-**Remember:** Equal-sized fibers turn fair cycle choices into a uniform subgraph.
+**Remember:** An even subgraph is an edge set with even degree at every vertex, and under symmetric difference these sets form the cycle space over the two-element field.
 
 *True by definition.* MSC 05C38 (Paths and cycles), 60K35. arXiv math.PR. Level 2: later undergraduate.
 
@@ -2414,7 +2414,7 @@ $$x + y = z$”
 
 ### An edge equivalence relation makes blocks partition the edges
 
-**Remember:** Classify edges by common cycles to give each edge exactly one block.
+**Remember:** In a finite simple undirected graph, edges are related when equal or sharing a simple cycle, and a block is all edges related to one edge.
 
 *True by definition.* MSC 05C40 (Connectivity), 05C38. arXiv math.CO. Level 2: later undergraduate.
 
@@ -2430,7 +2430,7 @@ $$x + y = z$”
 
 ### Blocks and cut vertices give a tree of attachments
 
-**Remember:** Blocks meet through cut vertices without forming a ring.
+**Remember:** Removing a cut vertex disconnects the graph, a block is a maximal connected subgraph with no cut vertex of its own, and the block-cut graph joins blocks to their cut vertices.
 
 *Makes the theorem clean to state or prove.* MSC 05C40 (Connectivity). arXiv math.CO. Level 2: later undergraduate.
 
@@ -2446,7 +2446,7 @@ $$x + y = z$”
 
 ### Leaving K₀ out of connected graphs makes the exponential formula work
 
-**Remember:** Components are never empty, so the logarithm counts connected graphs.
+**Remember:** A graph is connected if it has at least one vertex and a path between any two vertices, which excludes the empty graph K₀.
 
 *Rules out counterexamples.* MSC 05C40 (Connectivity), 05C30, 05A15. arXiv math.CO. Level 2: later undergraduate.
 
@@ -2464,7 +2464,7 @@ $$x + y = z$”
 
 ### Open ears build exactly the two-connected graphs
 
-**Remember:** Each new path attaches at two different places.
+**Remember:** An open ear decomposition builds from a cycle by adding paths called ears between two distinct existing vertices, with only new vertices inside, until every edge is used.
 
 *Makes the theorem clean to state or prove.* MSC 05C40 (Connectivity). arXiv math.CO. Level 2: later undergraduate.
 
@@ -2480,7 +2480,7 @@ $$x + y = z$”
 
 ### Requiring more than three vertices keeps the triangle out of Steinitz's theorem
 
-**Remember:** A triangle is not a solid, so 3-connected starts at four vertices.
+**Remember:** A graph is 3-connected when it has more than three vertices and remains connected after removing any two vertices.
 
 *Rules out counterexamples.* MSC 05C40 (Connectivity), 05C10, 52B10. arXiv math.CO, math.MG. Level 2: later undergraduate.
 
@@ -2499,7 +2499,7 @@ $$x + y = z$”
 
 ### Splitting vertices turns Menger’s vertex theorem into a flow theorem
 
-**Remember:** A one-unit gate lets only one path use a vertex.
+**Remember:** An n-vertex digraph's split network splits each vertex except s and t into a capacity-1 entrance-to-exit gate and turns edges into capacity-n exit-to-entrance arcs.
 
 *True by definition.* MSC 05C40 (Connectivity), 05C21. arXiv math.CO. Level 2: later undergraduate.
 
@@ -2515,7 +2515,7 @@ $$x + y = z$”
 
 ### The two Menger theorems put vertex connectivity below edge connectivity
 
-**Remember:** Paths that share no internal vertices share no edges either.
+**Remember:** Vertex connectivity is the minimum over distinct vertex pairs of the most paths sharing only their ends, while edge connectivity uses paths sharing no edge.
 
 *True by definition.* MSC 05C40 (Connectivity). arXiv math.CO. Level 2: later undergraduate.
 
@@ -2531,7 +2531,7 @@ $$x + y = z$”
 
 ### Two internally disjoint paths put a pair on a cycle
 
-**Remember:** Two routes with no common middle make one cycle.
+**Remember:** A graph is 2-connected when it has at least three vertices and every pair of vertices is joined by two paths sharing only their endpoints.
 
 *True by definition.* MSC 05C40 (Connectivity). arXiv math.CO. Level 2: later undergraduate.
 
@@ -2547,7 +2547,7 @@ $$x + y = z$”
 
 ### Unit capacities turn edge Menger into max-flow min-cut
 
-**Remember:** One unit per edge buys one route per edge.
+**Remember:** The unit-capacity network of an undirected graph replaces each edge with two opposite arcs of capacity one.
 
 *True by definition.* MSC 05C40 (Connectivity), 05C21. arXiv math.CO. Level 2: later undergraduate.
 
@@ -2563,7 +2563,7 @@ $$x + y = z$”
 
 ### Hamiltonian closure makes the degree criteria immediate
 
-**Remember:** Join any pair whose degrees sum to n; Hamiltonicity never changes.
+**Remember:** The Hamiltonian closure of an n-vertex simple graph repeatedly joins nonadjacent vertices with current degree sum at least n until none remain.
 
 *True by definition.* MSC 05C45 (Eulerian and Hamiltonian graphs). arXiv math.CO. Level 2: later undergraduate.
 
@@ -2583,7 +2583,7 @@ $$x + y = z$”
 
 ### An incidence factor makes the graph Laplacian positive semidefinite
 
-**Remember:** The Laplacian’s quadratic form is a sum of squares.
+**Remember:** The Laplacian of a finite simple undirected graph is L = BBᵀ for a vertex-by-edge incidence matrix B with +1 and −1 at each oriented edge's ends.
 
 *True by definition.* MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)). arXiv math.CO. Level 2: later undergraduate.
 
@@ -2599,7 +2599,7 @@ $$x + y = z$”
 
 ### An incidence factor makes the Laplacian kernel count components
 
-**Remember:** Zero Laplacian energy forces equal values along each edge.
+**Remember:** The Laplacian of a finite simple undirected graph is L = BBᵀ for a vertex-by-edge incidence matrix B with +1 and −1 at each oriented edge's ends.
 
 *True by definition.* MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)), 05C40. arXiv math.CO. Level 2: later undergraduate.
 
@@ -2615,7 +2615,7 @@ $$x + y = z$”
 
 ### An incidence matrix turns Kirchhoff’s determinant into a tree count
 
-**Remember:** One squared determinant counts one tree or nothing.
+**Remember:** The reduced incidence matrix B of an oriented graph drops one vertex row and gives each edge a column with −1 at its tail and +1 at its head.
 
 *True by definition.* MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)), 05C05. arXiv math.CO. Level 2: later undergraduate.
 
@@ -2631,7 +2631,7 @@ $$x + y = z$”
 
 ### Excluding trivial cases makes strongly regular graphs those with three eigenvalues
 
-**Remember:** Count common neighbours separately for adjacent pairs and nonadjacent pairs.
+**Remember:** A finite simple graph is strongly regular if it is regular and distinct vertices have λ common neighbours when adjacent and μ when not.
 
 *Rules out counterexamples. Confidence: medium.* MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)), 05C75. arXiv math.CO. Level 2: later undergraduate.
 
@@ -2649,7 +2649,7 @@ $$x + y = z$”
 
 ### Transpose maps make the cut space orthogonal to the cycle space
 
-**Remember:** Cycles are the kernel; cuts are the image of the transpose.
+**Remember:** Over the two-element field, boundary matrix B sends each edge to its endpoint sum, making the cycle space ker(B) and the cut space im(Bᵀ).
 
 *True by definition.* MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)), 05C38. arXiv math.CO. Level 2: later undergraduate.
 
@@ -2665,7 +2665,7 @@ $$x + y = z$”
 
 ### Colourings as maps to complete graphs make the Gallai–Roy theorem a composition
 
-**Remember:** A colouring is a map to a complete graph.
+**Remember:** A k-colouring is a graph homomorphism to Kₖ, a vertex map sending every edge to an edge so adjacent vertices receive distinct colours.
 
 *Makes the theorem clean to state or prove.* MSC 05C60 (Isomorphism problems in graph theory (reconstruction conjecture, etc.) and homomorphisms (subgraph embedding, etc.)), 05C15, 05C20. arXiv math.CO. Level 2: later undergraduate.
 
@@ -2683,7 +2683,7 @@ $$x + y = z$”
 
 ### The extension property makes the countable random graph unique
 
-**Remember:** Every finite wish for neighbours is granted, so the graph is unique.
+**Remember:** A Rado graph is a countably infinite graph with the extension property: for disjoint finite sets U, V, some other vertex joins all of U and none of V.
 
 *Makes the theorem clean to state or prove.* MSC 05C63 (Infinite graphs), 03C15, 05C80. arXiv math.CO, math.LO. Level 2: later undergraduate.
 
@@ -2702,7 +2702,7 @@ $$x + y = z$”
 
 ### Bridgeless cubic graphs have perfect matchings by counting odd cuts
 
-**Remember:** An odd component needs at least three edges out, not just one.
+**Remember:** A cubic graph has every vertex of degree three, and it is bridgeless when deleting any single edge never disconnects its component.
 
 *Rules out counterexamples.* MSC 05C70 (Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)), 05C40. arXiv math.CO. Level 2: later undergraduate.
 
@@ -2720,7 +2720,7 @@ $$x + y = z$”
 
 ### Cut capacities give Hall’s theorem and the exact matching size
 
-**Remember:** Deficiency counts the largest shortfall of neighbours across all left subsets.
+**Remember:** The left deficiency d of a bipartite graph is the largest \|S\| − \|N(S)\| over all left vertex subsets S, where N(S) is the neighbours of S.
 
 *Makes the theorem clean to state or prove.* MSC 05C70 (Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)), 05C21. arXiv math.CO. Level 2: later undergraduate.
 
@@ -2740,7 +2740,7 @@ $$x + y = z$”
 
 ### Domino tilings as perfect matchings make Hall's theorem decide tileability
 
-**Remember:** Each domino is one edge between a black and a white square.
+**Remember:** A region's grid graph has squares as vertices joined across shared sides, and a perfect matching is an edge set covering every vertex exactly once.
 
 *True by definition. Confidence: medium.* MSC 05C70 (Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)), 05B45. arXiv math.CO. Level 2: later undergraduate.
 
@@ -2756,7 +2756,7 @@ $$x + y = z$”
 
 ### Splitting heads and tails gives the even regular factorization
 
-**Remember:** Matching head copies and tail copies gives one arrival and one departure.
+**Remember:** After orienting a 2k-regular graph along Euler circuits, its split graph gives each vertex tail and head copies with edges from u's tail to v's head for arrows u → v.
 
 *True by definition.* MSC 05C70 (Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)), 05C45. arXiv math.CO. Level 2: later undergraduate.
 
@@ -2774,7 +2774,7 @@ $$x + y = z$”
 
 ### Allowing parallel edges makes deletion and contraction count spanning trees exactly
 
-**Remember:** Contract but keep every parallel edge, and tree counts add up.
+**Remember:** Contracting an edge merges its two ends and keeps all other edges, including new parallel edges and loops, in multigraphs allowing both.
 
 *Makes the theorem clean to state or prove.* MSC 05C76 (Graph operations (line graphs, products, etc.)), 05C05, 05C31. arXiv math.CO. Level 2: later undergraduate.
 
@@ -2793,7 +2793,7 @@ $$x + y = z$”
 
 ### Subtracting one from the largest bag gives trees treewidth one
 
-**Remember:** Minus one, so trees score one and forests stay at one.
+**Remember:** A tree decomposition puts vertex bags on tree nodes so each vertex spans a nonempty connected subtree and each edge shares a bag; treewidth minimizes largest bag size minus 1.
 
 *True by definition.* MSC 05C83 (Graph minors), 05C75. arXiv math.CO, cs.DM. Level 2: later undergraduate.
 
@@ -2812,7 +2812,7 @@ $$x + y = z$”
 
 ### Minimal time windows answer reachability
 
-**Remember:** Store only the tightest windows; any wider window inherits their routes.
+**Remember:** A temporal route uses timed contacts in increasing time order over a departure-to-arrival window; a minimal window for an ordered pair contains no strictly smaller one.
 
 *True by definition.* MSC 05C85 (Graph algorithms (graph-theoretic aspects)), 68R10. arXiv cs.DS, cs.DM. Level 2: later undergraduate.
 
@@ -2830,7 +2830,7 @@ $$x + y = z$”
 
 ### Negative cycles prevent cheapest walks
 
-**Remember:** Each extra lap of a negative cycle makes the walk cheaper.
+**Remember:** The distance from s to t is the infimum cost of all s-to-t walks allowing repeated vertices, or ∞ if none, and a cheapest walk attains it.
 
 *Rules out counterexamples.* MSC 05C85 (Graph algorithms (graph-theoretic aspects)), 05C12. arXiv cs.DS, cs.DM. Level 2: later undergraduate.
 
@@ -2846,7 +2846,7 @@ $$x + y = z$”
 
 ### Restricted paths give Floyd’s recurrence
 
-**Remember:** Allow one more interior vertex and compare routes with and without it.
+**Remember:** In a real-weighted finite digraph with no negative cycles, the k-restricted distance dₖ(u, v) is the min cost of a u-to-v walk with interior vertices ≤ k, empty allowed, or ∞.
 
 *True by definition.* MSC 05C85 (Graph algorithms (graph-theoretic aspects)), 68W05. arXiv cs.DS. Level 2: later undergraduate.
 
@@ -2864,7 +2864,7 @@ $$x + y = z$”
 
 ### Tour minima find common ancestors
 
-**Remember:** Between two visits, the shallowest vertex is their lowest common ancestor.
+**Remember:** The Euler tour of a rooted tree walks from the root, returns up each edge after visiting its descendants, and records vertex and depth at every visit.
 
 *True by definition.* MSC 05C85 (Graph algorithms (graph-theoretic aspects)), 68W05. arXiv cs.DS. Level 2: later undergraduate.
 
@@ -2882,7 +2882,7 @@ $$x + y = z$”
 
 ### A bounded set size rules out nested sunflower counterexamples
 
-**Remember:** Bounded set size stops endless nested chains, which grow no sunflowers.
+**Remember:** A sunflower is distinct sets sharing one common pairwise intersection, the core, and a family of rank at most k has no set of size above k.
 
 *Rules out counterexamples.* MSC 05D05 (Extremal set theory). arXiv math.CO. Level 2: later undergraduate.
 
@@ -2898,7 +2898,7 @@ $$x + y = z$”
 
 ### A uniform random chain turns the LYM inequality into an expectation
 
-**Remember:** A random chain can hit an antichain at most once.
+**Remember:** Shuffling n points uniformly forms a random chain of initial segments from ∅, and a family's Lubell mass is its expected number of members on this chain.
 
 *True by definition.* MSC 05D05 (Extremal set theory). arXiv math.CO. Level 2: later undergraduate.
 
@@ -2918,7 +2918,7 @@ $$x + y = z$”
 
 ### Circular intervals reduce the Erdős–Ko–Rado bound to local pairs
 
-**Remember:** On a circle, pairwise-meeting intervals of length k number at most k.
+**Remember:** In a cyclic order of n points, a k-interval is k consecutive points wrapping around, and an intersecting family has no two disjoint sets.
 
 *True by definition.* MSC 05D05 (Extremal set theory). arXiv math.CO. Level 2: later undergraduate.
 
@@ -2936,7 +2936,7 @@ $$x + y = z$”
 
 ### Precedence events give Bollobás’s set pair inequality
 
-**Remember:** Cross intersections make two precedence events impossible together.
+**Remember:** A Bollobás system has finitely many finite-set pairs (Aᵢ, Bᵢ) with Aᵢ ∩ Bⱼ = ∅ iff i = j, and pair i's precedence event puts Aᵢ before Bᵢ in a uniform random order.
 
 *True by definition.* MSC 05D05 (Extremal set theory). arXiv math.CO. Level 2: later undergraduate.
 
@@ -2952,7 +2952,7 @@ $$x + y = z$”
 
 ### Symmetric chains give the largest family avoiding a long chain
 
-**Remember:** Symmetric chains are centred, so middle layers catch the most of each.
+**Remember:** A symmetric chain of n-point subsets nests one set of each size from a to n − a, and a symmetric chain decomposition partitions all subsets into such chains.
 
 *True by definition.* MSC 05D05 (Extremal set theory). arXiv math.CO. Level 2: later undergraduate.
 
@@ -2968,7 +2968,7 @@ $$x + y = z$”
 
 ### Weights from random maximal chains give Sperner’s bound
 
-**Remember:** A chain can hit an antichain only once.
+**Remember:** Ordering n elements uniformly at random gives a chain of first-k-element sets for k from 0 to n, and a subset's weight is its probability of lying on this chain.
 
 *True by definition.* MSC 05D05 (Extremal set theory), 06A06. arXiv math.CO. Level 2: later undergraduate.
 
@@ -2984,7 +2984,7 @@ $$x + y = z$”
 
 ### Color complements expose a parity improvement for Ramsey numbers
 
-**Remember:** An odd number of vertices cannot all have odd red degree.
+**Remember:** The Ramsey number R(r, s) is the least n where every red-blue edge colouring of Kₙ has an all-red r-clique or an all-blue s-clique.
 
 *True by definition.* MSC 05D10 (Ramsey theory), 05C55. arXiv math.CO. Level 2: later undergraduate.
 
@@ -3000,7 +3000,7 @@ $$x + y = z$”
 
 ### One color per earlier vertex gives a monochromatic clique
 
-**Remember:** Choose vertices with one forward color, then keep a single color.
+**Remember:** An ordered vertex list is end-homogeneous when each vertex's edges to later vertices share one colour, assigned to that vertex, with the last getting any colour.
 
 *True by definition.* MSC 05D10 (Ramsey theory), 05C55. arXiv math.CO. Level 2: later undergraduate.
 
@@ -3018,7 +3018,7 @@ $$x + y = z$”
 
 ### The infinite Hall theorem needs every set to be finite
 
-**Remember:** Infinitely many boys is fine if each knows finitely many girls.
+**Remember:** A system of distinct representatives picks distinct f(i) ∈ Aᵢ for each i; the marriage condition requires \|⋃<sub>i ∈ J</sub> Aᵢ\| ≥ \|J\| for every finite index set J.
 
 *Rules out counterexamples.* MSC 05D15 (Transversal (matching) theory), 05C70. arXiv math.CO. Level 2: later undergraduate.
 
@@ -3037,7 +3037,7 @@ $$x + y = z$”
 
 ### Random circle multiplication finds a large sum free subset
 
-**Remember:** Two points in the middle third add outside it.
+**Remember:** An integer set is sum-free if a + b = c has no solution in it even for a = b, and for real t the kept integers have ta's fractional part strictly between 1/3 and 2/3.
 
 *True by definition.* MSC 05D40 (Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)). arXiv math.CO. Level 2: later undergraduate.
 
@@ -3055,7 +3055,7 @@ $$x + y = z$”
 
 ### A root product turns Newton’s identities into coefficient comparisons
 
-**Remember:** Differentiate the product once to recover every power sum.
+**Remember:** For finite roots r, the root product E(t) = ∏(1 + rt) has tᵏ-coefficient e(k), the k-th elementary symmetric polynomial, while p(i) sums the i-th powers of the roots.
 
 *True by definition.* MSC 05E05 (Symmetric functions and generalizations). arXiv math.CO, math.AC. Level 2: later undergraduate.
 
@@ -3071,7 +3071,7 @@ $$x + y = z$”
 
 ### Counting each rearranged monomial once gives a basis in every characteristic
 
-**Remember:** Count each rearranged term once, even if several permutations give it.
+**Remember:** A monomial symmetric polynomial sums the distinct monomials formed by permuting one monomial's variables, counting each distinct result once.
 
 *Rules out counterexamples.* MSC 05E05 (Symmetric functions and generalizations). arXiv math.CO, math.AC. Level 2: later undergraduate.
 
@@ -3087,7 +3087,7 @@ $$x + y = z$”
 
 ### Elementary symmetric polynomials work over every ring, power sums need characteristic zero
 
-**Remember:** Elementary polynomials generate over any ring; power sums need division.
+**Remember:** Elementary symmetric polynomial eₖ sums all products of k distinct variables, with leading term x₁x₂⋯xₖ of coefficient 1, and power sum pₖ is x₁ᵏ + ⋯ + xₙᵏ.
 
 *Rules out counterexamples.* MSC 05E05 (Symmetric functions and generalizations), 13F20. arXiv math.CO, math.AC. Level 2: later undergraduate.
 
@@ -3105,7 +3105,7 @@ $$x + y = z$”
 
 ### Permutation characters count fixed points, so Burnside's lemma counts invariants
 
-**Remember:** A basis vector contributes to the trace exactly when g fixes it.
+**Remember:** The permutation representation ℂ\[S\] of a G-set S is the complex vector space with basis S on which each g ∈ G acts by permuting S.
 
 *True by definition.* MSC 05E18 (Group actions on combinatorial structures), 20B05. arXiv math.CO, math.RT. Level 2: later undergraduate.
 
@@ -3121,7 +3121,7 @@ $$x + y = z$”
 
 ### Core and quotient split partitions
 
-**Remember:** Each quotient cell records one bead move of size t.
+**Remember:** Place beads at λᵢ − i and slide them down by t onto empty integers until stuck: the final beads form the t-core, and each mod-t class's step counts form a quotient.
 
 *Makes the theorem clean to state or prove.* MSC 05A17 (Combinatorial aspects of partitions of integers), 11P84. arXiv math.CO, math.NT. Level 3: graduate.
 
@@ -3137,7 +3137,7 @@ $$x + y = z$”
 
 ### Gapless log-concavity survives convolution
 
-**Remember:** No internal zeros lets adjacent inequalities control every pair of rows.
+**Remember:** A nonnegative sequence is log-concave without internal zeros when aⱼ² ≥ aⱼ₋₁aⱼ₊₁ for all j and no zero lies between two positive terms.
 
 *Rules out counterexamples.* MSC 05A20 (Combinatorial inequalities). arXiv math.CO. Level 3: graduate.
 
@@ -3155,7 +3155,7 @@ $$x + y = z$”
 
 ### A rank formula makes matroid contractions and deletions commute
 
-**Remember:** Subtracting ranks cancels the intermediate terms in successive contractions.
+**Remember:** In a matroid with rank r, deleting T keeps rank r(A) on E ∖ T, while contracting T gives each A rank r(A ∪ T) − r(T).
 
 *True by definition.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices). arXiv math.CO. Level 3: graduate.
 
@@ -3173,7 +3173,7 @@ $$x + y = z$”
 
 ### Complements of bases make matroid duality an involution
 
-**Remember:** Complement every basis twice to recover the original bases.
+**Remember:** The dual of a finite matroid on E has as its bases the complements in E of the original bases, its maximal independent sets.
 
 *True by definition.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices). arXiv math.CO. Level 3: graduate.
 
@@ -3191,7 +3191,7 @@ $$x + y = z$”
 
 ### Convolution factors matroid characteristic polynomials
 
-**Remember:** Inversion and rank both separate across a direct sum.
+**Remember:** A matroid's characteristic polynomial sums μ(0̂, F) t<sup>(r(E) − r(F))</sup> over flats F, sets whose rank increases upon adding any outside element, via the flat lattice Möbius function μ.
 
 *True by definition.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 06A07. arXiv math.CO. Level 3: graduate.
 
@@ -3209,7 +3209,7 @@ $$x + y = z$”
 
 ### Generic minors detect transversal independence
 
-**Remember:** Every matching contributes its own determinant monomial.
+**Remember:** A transversal matroid's independent sets match into distinct allowed slots, and its generic matrix puts a distinct variable in each allowed slot-element entry and zero elsewhere.
 
 *True by definition.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 05D15. arXiv math.CO. Level 3: graduate.
 
@@ -3225,7 +3225,7 @@ $$x + y = z$”
 
 ### In a pregeometry, the exchange condition makes dimension well defined
 
-**Remember:** Exchange swaps generators one for one, so all bases match in size.
+**Remember:** A pregeometry has finite-subset closure cl with exchange: a ∈ cl(A ∪ {b}) ∖ cl(A) forces b ∈ cl(A ∪ {a}), and bases of Y span Y with no member in the others' closure.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 03C45. arXiv math.LO, math.CO. Level 3: graduate.
 
@@ -3243,7 +3243,7 @@ $$x + y = z$”
 
 ### Maximizing faces select matroid bases
 
-**Remember:** Keep the top face and read off its bases.
+**Remember:** A matroid's base polytope is the convex hull of its bases' indicator vectors.
 
 *True by definition.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices). arXiv math.CO. Level 3: graduate.
 
@@ -3261,7 +3261,7 @@ $$x + y = z$”
 
 ### Minkowski sums of generalized polymatroids are given by summing their bounds
 
-**Remember:** Add the subset bounds to add the feasible sets.
+**Remember:** A generalized polymatroid keeps each subset Z's sum in \[p(Z), b(Z)\] for a paramodular pair: supermodular p and submodular b vanishing at ∅ with b(X) − p(Y) ≥ b(X∖Y) − p(Y∖X).
 
 *Makes the theorem clean to state or prove.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 90C27. arXiv math.OC, math.CO. Level 3: graduate.
 
@@ -3280,7 +3280,7 @@ $$x + y = z$”
 
 ### Rank axioms make the contraction formula define a matroid
 
-**Remember:** Adding T to both sets preserves the union and intersection rules for rank.
+**Remember:** A matroid rank on finite E assigns integers 0 ≤ r(A) ≤ \|A\| that are monotone, A ⊆ B implies r(A) ≤ r(B), and submodular, r(A ∪ B) + r(A ∩ B) ≤ r(A) + r(B).
 
 *True by definition.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices). arXiv math.CO. Level 3: graduate.
 
@@ -3298,7 +3298,7 @@ $$x + y = z$”
 
 ### Rank separators show that matroid duality preserves connectedness
 
-**Remember:** The rank condition for a separator is unchanged by duality.
+**Remember:** A separator of a finite matroid on E is a subset S with r(S) + r(E ∖ S) = r(E), and the matroid is connected when only ∅ and E are separators.
 
 *True by definition.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices). arXiv math.CO. Level 3: graduate.
 
@@ -3314,7 +3314,7 @@ $$x + y = z$”
 
 ### Rank sums make Tutte duality a swap of variables
 
-**Remember:** Complement each subset to swap the two exponents.
+**Remember:** The Tutte polynomial of a finite matroid on E with rank r sums (x − 1)<sup>(r(E) − r(S))</sup>(y − 1)<sup>(\|S\| − r(S))</sup> over all subsets S ⊆ E.
 
 *True by definition.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 05C31. arXiv math.CO. Level 3: graduate.
 
@@ -3332,7 +3332,7 @@ $$x + y = z$”
 
 ### Spanning complements identify the dual of a cycle matroid
 
-**Remember:** Edges that can be removed leave a spanning set behind.
+**Remember:** In a connected graph, acyclic edge sets are cycle-matroid independent, minimal disconnecting sets are bond circuits, and dual independent sets have basis-containing complements.
 
 *True by definition. Confidence: medium.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 05C40. arXiv math.CO. Level 3: graduate.
 
@@ -3348,7 +3348,7 @@ $$x + y = z$”
 
 ### Subset sums make the characteristic polynomial a Tutte evaluation
 
-**Remember:** Same subsets, same ranks: only signs and variables differ.
+**Remember:** On a finite loopless matroid with rank r, summing (−1)<sup>\|S\|</sup> λ<sup>(r(E) − r(S))</sup> over S ⊆ E gives the characteristic polynomial, while (x − 1)<sup>(r(E) − r(S))</sup>(y − 1)<sup>(\|S\| − r(S))</sup> gives T(x, y).
 
 *True by definition.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 05C31. arXiv math.CO. Level 3: graduate.
 
@@ -3385,7 +3385,7 @@ $$x + y = z$”
 
 ### Rooted maps have no automorphisms, so they are easy to count
 
-**Remember:** Pin down one dart, and nothing can move.
+**Remember:** A connected map has darts linked transitively by a vertex permutation and fixed-point-free edge involution; rooted automorphisms commute with both and fix the marked root dart.
 
 *True by definition.* MSC 05C10 (Planar graphs; geometric and topological aspects of graph theory), 05C30, 05A15. arXiv math.CO. Level 3: graduate.
 
@@ -3404,7 +3404,7 @@ $$x + y = z$”
 
 ### The unique median definition makes retracts of median graphs median
 
-**Remember:** A retraction cannot lengthen paths, so it carries the median to a median.
+**Remember:** A median graph is connected so every triple of vertices has a unique common shortest-path vertex, and a retract is the image of a self-homomorphism fixing its own image.
 
 *True by definition.* MSC 05C12 (Distance in graphs), 05C60. arXiv math.CO. Level 3: graduate.
 
@@ -3422,7 +3422,7 @@ $$x + y = z$”
 
 ### Requiring perfection in every induced subgraph keeps complements perfect
 
-**Remember:** Perfect in every induced part, so complements stay perfect too.
+**Remember:** A finite simple graph is perfect if every induced subgraph has its chromatic number equal to its clique number.
 
 *Makes the theorem clean to state or prove.* MSC 05C17 (Perfect graphs). arXiv math.CO. Level 3: graduate.
 
@@ -3440,7 +3440,7 @@ $$x + y = z$”
 
 ### Quasi-transitive orientations are enough to find transitive ones
 
-**Remember:** Ask only that the shortcut edge exists, not which way it points.
+**Remember:** An orientation of a simple graph is quasi-transitive if every path a→b→c has an edge between a and c in either direction, and transitive if it always points a→c.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 05C20 (Directed graphs (digraphs), tournaments), 06A07. arXiv math.CO. Level 3: graduate.
 
@@ -3458,7 +3458,7 @@ $$x + y = z$”
 
 ### Flows with values in a group shorten the six-flow theorem
 
-**Remember:** Let flows take group values, and six splits as two times three.
+**Remember:** A flow on an oriented finite graph gives edges abelian-group values balancing vertex inflow and outflow, nowhere-zero if never 0, and an integer k-flow when integers lie in (−k, k).
 
 *Makes the theorem clean to state or prove.* MSC 05C21 (Flows in graphs). arXiv math.CO. Level 3: graduate.
 
@@ -3478,7 +3478,7 @@ $$x + y = z$”
 
 ### A subset sum makes the Tutte polynomial well defined
 
-**Remember:** Sum over all edge sets without choosing an order.
+**Remember:** The Tutte polynomial of a finite graph (V, E) sums (x − 1)<sup>(k(A) − k(E))</sup> (y − 1)<sup>(k(A) + \|A\| − \|V\|)</sup> over all edge subsets A, where k(A) counts components of (V, A).
 
 *True by definition.* MSC 05C31 (Graph polynomials). arXiv math.CO. Level 3: graduate.
 
@@ -3497,7 +3497,7 @@ $$x + y = z$”
 
 ### Acyclic orientations reveal chromatic reciprocity
 
-**Remember:** Orient edges uphill by colour; negating k turns strict into weak.
+**Remember:** An acyclic orientation of a finite simple graph directs every edge with no directed cycle; a proper colouring by 1 to k induces one by pointing each edge toward its higher colour.
 
 *Makes the theorem clean to state or prove.* MSC 05C31 (Graph polynomials), 06A07. arXiv math.CO. Level 3: graduate.
 
@@ -3515,7 +3515,7 @@ $$x + y = z$”
 
 ### Allowing a few irregular pairs makes Szemerédi's regularity lemma true
 
-**Remember:** Most pairs regular, not all: half graphs make exceptions unavoidable.
+**Remember:** A pair A, B is ε-regular if ≥ ε-fraction subsets stay within ε of its edge density, and an ε-regular partition keeps part sizes within 1 with at most an ε-fraction of pairs irregular.
 
 *Makes the theorem clean to state or prove.* MSC 05C35 (Extremal problems in graph theory), 05C75. arXiv math.CO. Level 3: graduate.
 
@@ -3533,7 +3533,7 @@ $$x + y = z$”
 
 ### Cut norms control graph densities
 
-**Remember:** Cut norm: the worst density gap over any two vertex sets.
+**Remember:** A graphon is symmetric measurable \[0,1\]² → \[0,1\], cut norm maximizes \|∫<sub>S×T</sub>(U − W)\| over measurable rectangles, and t(F, W) averages W's edge products at uniform \[0,1\] vertex labels.
 
 *Rules out counterexamples.* MSC 05C35 (Extremal problems in graph theory), 05C80. arXiv math.CO. Level 3: graduate.
 
@@ -3549,7 +3549,7 @@ $$x + y = z$”
 
 ### A matrix quotient makes the sandpile group order a determinant
 
-**Remember:** Integer vectors modulo the reduced Laplacian: determinant many classes.
+**Remember:** With a sink in a finite connected loopless graph, the sandpile group is non-sink integer vectors modulo the integer column span of Δ′, degree minus adjacency minus sink row and column.
 
 *True by definition.* MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)), 05C57. arXiv math.CO. Level 3: graduate.
 
@@ -3569,7 +3569,7 @@ $$x + y = z$”
 
 ### Directed edges turn cycle products into determinants
 
-**Remember:** A directed edge remembers enough to forbid the next reversal.
+**Remember:** A finite simple graph's edge matrix sets M(e, f) = 1 when f follows e without reversing e, and a prime cycle is a closed walk never reversing even on closing, not a repeat, up to start.
 
 *True by definition.* MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)), 05C30. arXiv math.CO. Level 3: graduate.
 
@@ -3585,7 +3585,7 @@ $$x + y = z$”
 
 ### Extension axioms give the zero-one law for random finite graphs
 
-**Remember:** Every finite adjacency pattern has a fresh witness.
+**Remember:** The k-extension axiom requires that for any disjoint vertex sets U, V with \|U\| + \|V\| ≤ k, some vertex outside both joins every vertex in U and none in V.
 
 *Makes the theorem clean to state or prove.* MSC 05C63 (Infinite graphs), 03C13, 05C80. arXiv math.CO, math.LO. Level 3: graduate.
 
@@ -3603,7 +3603,7 @@ $$x + y = z$”
 
 ### The extension property makes every countable graph embed in the random graph
 
-**Remember:** To embed the next vertex, ask for exactly its earlier neighbors.
+**Remember:** The Rado graph is the unique countably infinite simple graph where for any disjoint finite vertex sets U, V, some vertex outside both joins all of U and none of V.
 
 *True by definition.* MSC 05C63 (Infinite graphs), 03C15, 05C80. arXiv math.CO, math.LO. Level 3: graduate.
 
@@ -3619,7 +3619,7 @@ $$x + y = z$”
 
 ### Decision diagrams turn coloring into flow
 
-**Remember:** Replace weights on whole paths by flows along their edges.
+**Remember:** An exact decision diagram is a finite acyclic digraph whose start-to-end paths test vertices once to give independent sets; fractional colouring weights them ≥ 0 covering vertices ≥ 1.
 
 *True by definition.* MSC 05C72 (Fractional graph theory, fuzzy graph theory), 05C85. arXiv cs.DS, cs.DM. Level 3: graduate.
 
@@ -3637,7 +3637,7 @@ $$x + y = z$”
 
 ### The exponential graph turns Hedetniemi's conjecture into a question about one graph
 
-**Remember:** Colouring G × H with K means mapping H into Kᴳ.
+**Remember:** The exponential graph Kᴳ has vertex maps V(G) → V(K) joined when uv ∈ E(G) forces f(u)g(v), f(v)g(u) ∈ E(K), while G × H joins pairs adjacent in both coordinates.
 
 *Makes the theorem clean to state or prove.* MSC 05C76 (Graph operations (line graphs, products, etc.)), 05C15, 05C60. arXiv math.CO. Level 3: graduate.
 
@@ -3657,7 +3657,7 @@ $$x + y = z$”
 
 ### Graphons complete the space of graphs, so graph sequences have limits
 
-**Remember:** Replace each adjacency entry by a square and compare integrals over rectangles.
+**Remember:** Graphons are symmetric measurable maps \[0,1\]² → \[0,1\], lifting graphs via equal squares, and cut distance is the infimum over measure-preserving relabelings of max rectangle \|∫(U − W)\|.
 
 *Makes the theorem clean to state or prove.* MSC 05C80 (Random graphs (graph-theoretic aspects)), 05C35. arXiv math.CO, math.PR. Level 3: graduate.
 
@@ -3676,7 +3676,7 @@ $$x + y = z$”
 
 ### Brambles give an exact certificate for large treewidth
 
-**Remember:** Pairwise touching connected pieces that no small vertex set can hit.
+**Remember:** A bramble is a nonempty family of connected subgraphs whose pairs share a vertex or an edge between them, and its order is the fewest vertices meeting every member.
 
 *Makes the theorem clean to state or prove.* MSC 05C83 (Graph minors). arXiv math.CO, cs.DM. Level 3: graduate.
 
@@ -3696,7 +3696,7 @@ $$x + y = z$”
 
 ### Using minors, not topological minors, makes the Robertson–Seymour theorem true
 
-**Remember:** Allowing contraction lets finitely many forbidden minors describe every minor-closed family.
+**Remember:** A finite graph H is a minor of G via vertex/edge deletions and edge contractions merging endpoints, whereas a topological minor only contracts edges with a degree-two endpoint.
 
 *Makes the theorem clean to state or prove.* MSC 05C83 (Graph minors). arXiv math.CO. Level 3: graduate.
 
@@ -3715,7 +3715,7 @@ $$x + y = z$”
 
 ### Optimal eliminations can leave cliques last
 
-**Remember:** Root at the bag containing the clique and eliminate toward it.
+**Remember:** An elimination order of a finite graph deletes vertices one by one after joining all pairs of remaining neighbours, with cost one plus the most remaining neighbours at deletion.
 
 *True by definition.* MSC 05C85 (Graph algorithms (graph-theoretic aspects)), 05C83. arXiv cs.DS, cs.DM. Level 3: graduate.
 
@@ -3731,7 +3731,7 @@ $$x + y = z$”
 
 ### Colex order computes minimum shadows
 
-**Remember:** Colex fills up small elements first; compare sets by their largest difference.
+**Remember:** Colex orders k-sets by putting the one with the largest differing element later, and the lower shadow removes one element from each set.
 
 *Makes the theorem clean to state or prove.* MSC 05D05 (Extremal set theory). arXiv math.CO. Level 3: graduate.
 
@@ -3747,7 +3747,7 @@ $$x + y = z$”
 
 ### Grid weights isolate top-degree coefficients
 
-**Remember:** A highest-degree monomial survives the weighted grid sum.
+**Remember:** On a grid S₁ × ⋯ × Sₙ, the grid weight of s is ∏ᵢ 1/∏(sᵢ − s′) over s′ ≠ sᵢ in Sᵢ, and the weighted grid sum adds P(s) times this weight.
 
 *True by definition.* MSC 05D40 (Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)). arXiv math.CO. Level 3: graduate.
 
@@ -3765,7 +3765,7 @@ $$x + y = z$”
 
 ### Stable subset laws survive conditioning
 
-**Remember:** Set a variable to zero for absence, and differentiate for presence.
+**Remember:** A subset law is strongly Rayleigh when its generating polynomial ∑<sub>S</sub> P(S)∏<sub>i∈S</sub> xᵢ has no zero with all variables in the open upper half-plane.
 
 *True by definition.* MSC 05D40 (Probabilistic methods in extremal combinatorics, including polynomial methods (combinatorial Nullstellensatz, etc.)). arXiv math.CO. Level 3: graduate.
 
@@ -3781,7 +3781,7 @@ $$x + y = z$”
 
 ### A ratio of alternating determinants makes Schur polynomials symmetric
 
-**Remember:** Swapping variables flips both determinant signs, so the ratio stays fixed.
+**Remember:** The Schur polynomial of a partition λ with at most n parts divides det of entries xᵢ raised to λⱼ + n − j by the Vandermonde det of xᵢ raised to n − j.
 
 *True by definition.* MSC 05E05 (Symmetric functions and generalizations). arXiv math.CO. Level 3: graduate.
 
@@ -3799,7 +3799,7 @@ $$x + y = z$”
 
 ### Increasing indices merge quasisymmetric products
 
-**Remember:** Merge index lists and add exponents at shared indices.
+**Remember:** Monomial quasisymmetric M\_α sums monomials putting α on increasing variables; a quasi-shuffle merges two lists by taking either next entry or their sum.
 
 *True by definition.* MSC 05E05 (Symmetric functions and generalizations). arXiv math.CO. Level 3: graduate.
 
@@ -3817,7 +3817,7 @@ $$x + y = z$”
 
 ### Ordered variables split quasisymmetric functions
 
-**Remember:** Two ordered lists cut each exponent list once.
+**Remember:** Monomial quasisymmetric M\_α sums α as exponents on strictly increasing variables; its coproduct puts one alphabet before another to read products as tensors.
 
 *True by definition.* MSC 05E05 (Symmetric functions and generalizations). arXiv math.CO. Level 3: graduate.
 
@@ -3833,7 +3833,7 @@ $$x + y = z$”
 
 ### Power sums make the symmetric function involution immediate
 
-**Remember:** A sign applied twice disappears, and power sums generate everything.
+**Remember:** Power sums pₖ sum the kth powers of all variables and freely generate symmetric functions over ℚ, fixing the ring map ω via pₖ ↦ (−1)ᵏ⁻¹pₖ.
 
 *True by definition. Confidence: medium.* MSC 05E05 (Symmetric functions and generalizations). arXiv math.CO. Level 3: graduate.
 
@@ -3849,7 +3849,7 @@ $$x + y = z$”
 
 ### Schur characters make Littlewood–Richardson coefficients nonnegative
 
-**Remember:** Multiply characters and count how often each irreducible piece occurs.
+**Remember:** Schur polynomial s\_λ is the character on diag(x₁, …, xₙ) of the irreducible GLₙ(ℂ)-representation with polynomial matrix entries for partition λ with ≤ n parts.
 
 *True by definition.* MSC 05E05 (Symmetric functions and generalizations), 05E10, 20G05. arXiv math.CO, math.RT. Level 3: graduate.
 
@@ -3865,7 +3865,7 @@ $$x + y = z$”
 
 ### Tableau weights explain the Cauchy identity
 
-**Remember:** Sum the variable products of all fillings, weak across and strict down.
+**Remember:** The Schur function s\_λ sums ∏ x<sub>i</sub> over entries i of all semistandard fillings of λ by positive integers, weakly increasing across rows and strictly down columns.
 
 *True by definition.* MSC 05E05 (Symmetric functions and generalizations). arXiv math.CO. Level 3: graduate.
 
@@ -3883,7 +3883,7 @@ $$x + y = z$”
 
 ### Tableaux make Kostka numbers nonnegative
 
-**Remember:** Each coefficient counts fillings of a fixed shape and weight.
+**Remember:** A semistandard tableau fills shape λ with 1 to n weakly across rows and strictly down columns, and the Schur polynomial sums the product of xᵢ over its labels.
 
 *True by definition.* MSC 05E05 (Symmetric functions and generalizations), 05E10. arXiv math.CO, math.RT. Level 3: graduate.
 
@@ -3899,7 +3899,7 @@ $$x + y = z$”
 
 ### Thresholds triangulate the order polytope
 
-**Remember:** As the threshold rises, the upper sets form a nested chain.
+**Remember:** The order polytope holds weakly increasing maps from a finite poset to \[0,1\], and a threshold set where a map is ≥ t for t ∈ (0,1\] is an upward-closed upper set.
 
 *True by definition.* MSC 05E45 (Combinatorial aspects of simplicial complexes), 06A07. arXiv math.CO. Level 3: graduate.
 
@@ -3915,7 +3915,7 @@ $$x + y = z$”
 
 ### Cobordisms of signed sets make the involution principle a composition
 
-**Remember:** Compose sign-cancelling matchings, and you get a bijection between the ends.
+**Remember:** A cobordism from signed finite set A to B is a perfect matching of A ⊔ B that pairs opposite signs once A's signs are reversed.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 05A19 (Combinatorial identities, bijective combinatorics), 18M80. arXiv math.CO, math.CT. Level 4: research.
 
@@ -3933,7 +3933,7 @@ $$x + y = z$”
 
 ### Lorentzian quadratics control coefficient exchanges
 
-**Remember:** One positive eigenvalue controls each pair of exchanged exponents.
+**Remember:** A nonnegative homogeneous degree-d≥2 polynomial is Lorentzian if (d−2)th partials have ≤ 1 positive eigenvalue and moving 1 from αᵢ &gt; βᵢ to some αⱼ &lt; βⱼ preserves occurrence.
 
 *Rules out counterexamples.* MSC 05A20 (Combinatorial inequalities). arXiv math.CO. Level 4: research.
 
@@ -3949,7 +3949,7 @@ $$x + y = z$”
 
 ### Fixing the distance from the middle coefficient makes Gaussian polynomial unimodality easy
 
-**Remember:** Track the same distance from the middle as the box grows.
+**Remember:** The Gaussian polynomial counts partitions of n in an m × N box at qⁿ; for fixed m and A, the perpendicular series puts the count at degree mN/2 − A, or 0 if disallowed, on zᴺ.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 05A30 (q-calculus and related topics), 05A17. arXiv math.NT, math.CO. Level 4: research.
 
@@ -3967,7 +3967,7 @@ $$x + y = z$”
 
 ### Bergman augmentation makes bases count spheres
 
-**Remember:** Bases sit alone as top faces, and each closes up a sphere.
+**Remember:** A flat's rank rises on adding any new element, and a face of the augmented Bergman complex is a possibly empty independent set I inside a possibly empty nested chain of proper flats.
 
 *Makes the theorem clean to state or prove.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 05E45. arXiv math.CO. Level 4: research.
 
@@ -3985,7 +3985,7 @@ $$x + y = z$”
 
 ### Linear weak maps make the direct sum a coproduct of q-matroids
 
-**Remember:** Allow rank to drop, but keep the maps linear.
+**Remember:** A q-matroid puts a dimension-based matroid rank r on subspaces of a finite-dimensional space over a finite field, and a linear weak map is a linear map f with r(f(U)) ≤ r(U).
 
 *Makes the theorem clean to state or prove.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 18A30. arXiv math.CO, math.CT. Level 4: research.
 
@@ -4004,7 +4004,7 @@ $$x + y = z$”
 
 ### Scaled ranks make q-polymatroid independence the independence of a q-matroid
 
-**Remember:** Independent means scaled rank is at least dimension on every subspace.
+**Remember:** A q-polymatroid rank ρ on a finite-dimensional finite-field space is increasing, submodular, in \[0, dim V\]∩ℚ; for μ ∈ ℤ₊ with μρ ∈ ℤ, V is μ-independent if μρ(W) ≥ dim W on W ⊆ V.
 
 *Makes the theorem clean to state or prove.* MSC 05B35 (Combinatorial aspects of matroids and geometric lattices), 11T71. arXiv math.CO, cs.IT. Level 4: research.
 
@@ -4023,7 +4023,7 @@ $$x + y = z$”
 
 ### Rooted forests as presheaves on the natural numbers form a topos
 
-**Remember:** A forest is levels of vertices, each pointing to its parent.
+**Remember:** A rooted forest is a presheaf on ℕ with parent maps from level n + 1 to level n, maps are natural transformations, and a rooted tree has one vertex at level 0.
 
 *True by definition. Confidence: medium.* MSC 05C05 (Trees), 18F20, 18B25. arXiv math.CO, math.CT. Level 4: research.
 
@@ -4039,7 +4039,7 @@ $$x + y = z$”
 
 ### Generalised colouring numbers give a short proof for exact distance graphs
 
-**Remember:** Order vertices so each weakly reaches few, then colour exact distances.
+**Remember:** In a vertex order, v weakly r-reaches u via a ≤r-path with u earliest; the weak r-colouring number minimizes over orders the max vertices one vertex weakly r-reaches, counting itself.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 05C15 (Coloring of graphs and hypergraphs), 05C12. arXiv math.CO. Level 4: research.
 
@@ -4057,7 +4057,7 @@ $$x + y = z$”
 
 ### Raising the independence series to the q-th power counts hypergraph multicolorings
 
-**Remember:** Each of the q factors chooses the vertices of one color.
+**Remember:** A hypergraph's independence series sums ∏<sub>v∈S</sub> xᵥ over independent sets S containing no full edge, and a multicoloring gives vertices color sets with each color class independent.
 
 *True by definition. Confidence: medium.* MSC 05C15 (Coloring of graphs and hypergraphs), 05C65, 05A15. arXiv math.CO. Level 4: research.
 
@@ -4075,7 +4075,7 @@ $$x + y = z$”
 
 ### Compatible Eulerian tours give the sandpile group a canonical action without roots
 
-**Remember:** A tour is a cycle with no start, so no root is needed.
+**Remember:** A connected Eulerian digraph has equal in/out-degrees; a ribbon structure cyclically orders outgoing arcs per vertex, and a compatible Eulerian tour uses every arc once in those orders.
 
 *Makes the theorem clean to state or prove.* MSC 05C25 (Graphs and abstract algebra (groups, rings, fields, etc.)), 05C45, 05C10. arXiv math.CO. Level 4: research.
 
@@ -4094,7 +4094,7 @@ $$x + y = z$”
 
 ### Defining hypergraph parking functions by cuts makes them the superstable configurations
 
-**Remember:** Every set of vertices has a member too poor to fire.
+**Remember:** On a finite hypergraph with sink q, chips cᵢ ≥ 0 form an H-parking function if every nonempty non-sink T has i ∈ T with cᵢ &lt; dᵀ(i), the edges at i meeting T's outside.
 
 *True by definition.* MSC 05C25 (Graphs and abstract algebra (groups, rings, fields, etc.)), 05C65. arXiv math.CO. Level 4: research.
 
@@ -4112,7 +4112,7 @@ $$x + y = z$”
 
 ### A Tutte polynomial for embedded graphs keeps duality on every surface
 
-**Remember:** Duality swaps kept and removed edges, so it swaps x and y.
+**Remember:** Thickening A ⊆ E of a v-vertex embedded graph gives b(A) boundaries and ρ(A) = (v+\|A\|−b(A))/2, and the surface Tutte polynomial sums (x−1)<sup>(ρ(E)−ρ(A))</sup>(y−1)<sup>(\|A\|−ρ(A))</sup> over A.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 05C31 (Graph polynomials), 05C10. arXiv math.CO. Level 4: research.
 
@@ -4130,7 +4130,7 @@ $$x + y = z$”
 
 ### Rooted flags multiply density limits
 
-**Remember:** Fix the labels, then sample the two remaining parts separately.
+**Remember:** A flag has fixed-type labels; F's density in G is the chance random unlabeled vertices with G's labels induce F, and flag product sums H times the chance a random unlabeled split induces both.
 
 *Makes the theorem clean to state or prove.* MSC 05C35 (Extremal problems in graph theory). arXiv math.CO. Level 4: research.
 
@@ -4148,7 +4148,7 @@ $$x + y = z$”
 
 ### Perron eigenvector weights give an expander mixing lemma for irregular graphs
 
-**Remember:** Weight vertices by the squared leading eigenvector, and the graph looks regular.
+**Remember:** For nonnegative unit eigenvector ν of a graph's top adjacency eigenvalue, the Perron weight of S is ν(S) = ∑<sub>u∈S</sub> νᵤ², and weighted edge count e(S,T) sums Aᵤᵥνᵤνᵥ over S × T.
 
 *Makes the theorem clean to state or prove.* MSC 05C48 (Expander graphs), 05C50. arXiv math.CO. Level 4: research.
 
@@ -4166,7 +4166,7 @@ $$x + y = z$”
 
 ### Reweighted eigenvalues give vertex expansion Cheeger
 
-**Remember:** Choose the best edge weights, and eigenvalues see vertex expansion.
+**Remember:** Vertex expansion ψ minimizes \|∂S\|/\|S\| for outer neighbors ∂S and 0 &lt; \|S\| ≤ n/2; reweighted λ₂\* maximizes the second Laplacian eigenvalue over nonnegative edge weights with degrees ≤ 1.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 05C48 (Expander graphs), 05C50. arXiv cs.DS, math.CO. Level 4: research.
 
@@ -4184,7 +4184,7 @@ $$x + y = z$”
 
 ### Graphons with the same spectrum are those with equal cycle densities
 
-**Remember:** Cycle densities are power sums of the nonzero spectrum.
+**Remember:** Symmetric measurable graphons W:\[0,1\]²→\[0,1\] act on L² via ∫W(x,y)f(y)dy, are cospectral when nonzero eigenvalues match with multiplicity, and have k-cycle density ∫W(x₁,x₂)⋯W(xₖ,x₁).
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)), 05C80. arXiv math.CO, math.SP. Level 4: research.
 
@@ -4202,7 +4202,7 @@ $$x + y = z$”
 
 ### The 1-Laplacian makes Cheeger's constant an exact eigenvalue
 
-**Remember:** Absolute values, not squares, turn Cheeger's bounds into an equality.
+**Remember:** A 1-Laplacian eigenvalue λ has 0 ∈ ∂I(x)−λ∂J(x) for x≠0, subdifferential ∂, I=∑\|xᵤ−xᵥ\|, J=∑deg(v)\|xᵥ\|; Cheeger constant minimizes cut/degree on nonempty sets of ≤ half total degree.
 
 *Makes the theorem clean to state or prove.* MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)), 35P30. arXiv math.SP, math.CO. Level 4: research.
 
@@ -4221,7 +4221,7 @@ $$x + y = z$”
 
 ### Triangular rank-one perturbations of Laplacians give short spanning-tree counts
 
-**Remember:** Turn the tree-count determinant into a diagonal product.
+**Remember:** A finite graph's weighted Laplacian L is diagonal weighted degrees minus weighted adjacency, and admits a triangular rank-one perturbation if L + uvᵀ is triangular in some vertex order.
 
 *Makes the theorem clean to state or prove.* MSC 05C50 (Graphs and linear algebra (matrices, eigenvalues, etc.)), 05C30, 05C05. arXiv math.CO. Level 4: research.
 
@@ -4240,7 +4240,7 @@ $$x + y = z$”
 
 ### Level-one Lasserre equivalence means equal homomorphism counts from outerplanar graphs
 
-**Remember:** Equal counts of maps from every outerplanar graph.
+**Remember:** Graphs G and H are homomorphism indistinguishable over outerplanar graphs, plane-drawable with all vertices on the outer face, if each has equally many edge-preserving maps to G and H.
 
 *Makes the theorem clean to state or prove.* MSC 05C60 (Isomorphism problems in graph theory (reconstruction conjecture, etc.) and homomorphisms (subgraph embedding, etc.)), 90C22. arXiv math.CO, cs.CC. Level 4: research.
 
@@ -4258,7 +4258,7 @@ $$x + y = z$”
 
 ### Signing edges by direction turns pushable maps into signed graph homomorphisms
 
-**Remember:** Reversing arcs across a cut is flipping signs across that cut.
+**Remember:** An oriented U, W-bipartite graph signs U→W arcs + and others −; pushing X reverses arcs between X and the rest, just as switching X negates signs on edges between X and the rest.
 
 *True by definition. Confidence: medium.* MSC 05C60 (Isomorphism problems in graph theory (reconstruction conjecture, etc.) and homomorphisms (subgraph embedding, etc.)), 05C20, 05C22. arXiv math.CO. Level 4: research.
 
@@ -4276,7 +4276,7 @@ $$x + y = z$”
 
 ### Tree homomorphism counts capture colour refinement
 
-**Remember:** Colour refinement counts maps from trees and nothing more.
+**Remember:** Hom(F,G) counts edge-preserving vertex maps from F to G, and G and H are homomorphism-indistinguishable over a graph class when Hom(F,G) = Hom(F,H) for every F in the class.
 
 *Makes the theorem clean to state or prove.* MSC 05C60 (Isomorphism problems in graph theory (reconstruction conjecture, etc.) and homomorphisms (subgraph embedding, etc.)), 68R10. arXiv cs.DS, cs.DM. Level 4: research.
 
@@ -4294,7 +4294,7 @@ $$x + y = z$”
 
 ### Even or infinite cuts characterise cycle partitions of infinite graphs
 
-**Remember:** In infinite graphs, test cuts, not degrees, and allow infinite cuts.
+**Remember:** A cut is the edges with exactly one endpoint in a chosen vertex set, and a cycle partition partitions a graph's edge set into finite cycles.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 05C63 (Infinite graphs), 05C20, 05C45. arXiv math.CO. Level 4: research.
 
@@ -4312,7 +4312,7 @@ $$x + y = z$”
 
 ### Pair coverage equates hypergraph densities
 
-**Remember:** Every pair shares an edge, so blow-ups never create a copy.
+**Remember:** An r-uniform hypergraph F covers pairs if every vertex pair shares an edge; its Lagrangian density is sup r! times edge-weight-product sums over F-free ones with weights ≥ 0 totaling 1.
 
 *Rules out counterexamples.* MSC 05C65 (Hypergraphs), 05C35. arXiv math.CO. Level 4: research.
 
@@ -4328,7 +4328,7 @@ $$x + y = z$”
 
 ### Vertex-extendability reduces hypergraph stability to checking one vertex
 
-**Remember:** If H minus one vertex fits the pattern, H fits too.
+**Remember:** A Turán-density-π r-uniform family is vertex-extendable to C if some ε&gt;0, N make any family-free n≥N-vertex H with min degree ≥ (π/(r−1)!−ε)n<sup>(r−1)</sup> lie in a C-member if some H−v does.
 
 *Makes the theorem clean to state or prove.* MSC 05C65 (Hypergraphs), 05C35. arXiv math.CO. Level 4: research.
 
@@ -4346,7 +4346,7 @@ $$x + y = z$”
 
 ### Subtracting labels from their caps turns packing problems into domination problems
 
-**Remember:** Subtract every label from its cap.
+**Remember:** For integer labels 0 ≤ f(v) ≤ u(v), a packing has label sums on v and its neighbors ≤ k(v), a domination function has ≥ k(v), and its complement is u − f.
 
 *True by definition.* MSC 05C69 (Vertex subsets with special properties (dominating sets, independent sets, cliques, etc.)), 05C70. arXiv math.CO. Level 4: research.
 
@@ -4364,7 +4364,7 @@ $$x + y = z$”
 
 ### Unimodular matchings make optimal matching on infinite random trees well posed
 
-**Remember:** On an infinite tree, maximize the expected weight at the root edge.
+**Remember:** A unimodular matching on an edge-rooted tree is a random matching whose root balances mass under nonnegative invariant transports, and optimal maximizes matched root weight.
 
 *Makes the theorem clean to state or prove.* MSC 05C70 (Edge subsets with special properties (factorization, matching, partitioning, covering and packing, etc.)), 05C80, 60J80. arXiv math.PR, math.CO. Level 4: research.
 
@@ -4382,7 +4382,7 @@ $$x + y = z$”
 
 ### Bidimensionality removes apices and vortices from the Graph Minors Structure Theorem
 
-**Remember:** Measure the bad part by bidimensionality, and apices and vortices disappear.
+**Remember:** The bidimensionality of a vertex set X is the largest k with a k × k grid minor whose disjoint connected branch sets all meet X, or 0 if none.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 05C83 (Graph minors), 05C10. arXiv math.CO. Level 4: research.
 
@@ -4400,7 +4400,7 @@ $$x + y = z$”
 
 ### Half-integral packing makes the Erdős–Pósa property hold for every graph
 
-**Remember:** Allow each vertex to serve two models.
+**Remember:** A half-integral packing of models of H in G lets each vertex lie in at most two models, each representing H by disjoint connected sets with edges matching H.
 
 *Makes the theorem clean to state or prove.* MSC 05C83 (Graph minors), 05C35. arXiv math.CO. Level 4: research.
 
@@ -4419,7 +4419,7 @@ $$x + y = z$”
 
 ### Requiring pairwise shared vertices makes strict brambles detect cycles exactly
 
-**Remember:** Members must share vertices, and in forests they share one.
+**Remember:** A strict bramble is a nonempty family of connected subgraphs that pairwise share a vertex, with order the fewest vertices meeting every member.
 
 *Rules out counterexamples.* MSC 05C83 (Graph minors), 05C38. arXiv math.CO. Level 4: research.
 
@@ -4438,7 +4438,7 @@ $$x + y = z$”
 
 ### Requiring nonempty families makes the cross-intersecting size bound nontrivial
 
-**Remember:** An empty family meets everything, so both families need members.
+**Remember:** Two set families cross-intersect when every set in one meets every set in the other, with both required nonempty to rule out the empty family.
 
 *Rules out counterexamples.* MSC 05D05 (Extremal set theory). arXiv math.CO. Level 4: research.
 
@@ -4456,7 +4456,7 @@ $$x + y = z$”
 
 ### Double posets make the antipode of quasisymmetric functions reverse one order
 
-**Remember:** The antipode reverses the first order, up to the sign (−1)<sup>\|E\|</sup>.
+**Remember:** A double poset equips finite E with two strict partial orders; its E-partitions map E to ℤ<sub>&gt;0</sub> weakly increasing on the first and strictly where the second reverses it.
 
 *Makes the theorem clean to state or prove.* MSC 05E05 (Symmetric functions and generalizations), 06A11, 16T05. arXiv math.CO. Level 4: research.
 
@@ -4474,7 +4474,7 @@ $$x + y = z$”
 
 ### Orbit counts constrain cyclic sieving
 
-**Remember:** Evaluations count fixed points, and fixed points come in whole orbits.
+**Remember:** For ⟨g⟩ of order m acting on finite X and primitive m-th root ω, a polynomial f exhibits cyclic sieving when every f(ωʲ) counts points fixed by gʲ.
 
 *Rules out counterexamples.* MSC 05E18 (Group actions on combinatorial structures), 05A15. arXiv math.CO. Level 4: research.
 
@@ -4490,7 +4490,7 @@ $$x + y = z$”
 
 ### A useless edge makes both path complexes cones, hence contractible
 
-**Remember:** An edge on no path can join every face.
+**Remember:** For s ≠ t in a finite digraph, a useless edge lies on no directed s-t path; the path-free complex has edge sets with none, and path-missing has those whose complement has one.
 
 *True by definition.* MSC 05E45 (Combinatorial aspects of simplicial complexes), 05C38. arXiv math.CO, math.AT. Level 4: research.
 
@@ -4508,7 +4508,7 @@ $$x + y = z$”
 
 ### Effective resistance as an orthogonal projection makes Foster's theorem a trace identity
 
-**Remember:** The trace of a projection counts the directions it keeps.
+**Remember:** With positive weights w(σ) on p-simplices, if P orthogonally projects real p-chains onto the boundary kernel's orthogonal complement, effective resistance is r(σ) = P(σ,σ)/w(σ).
 
 *True by definition.* MSC 05E45 (Combinatorial aspects of simplicial complexes), 05C50, 55U10. arXiv math.CO, math.AT. Level 4: research.
 

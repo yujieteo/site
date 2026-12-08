@@ -1,6 +1,6 @@
 ### Lagrange basis functions separate interpolation data
 
-**Remember:** Each basis polynomial reads one data value and ignores the others.
+**Remember:** For n + 1 distinct nodes, the Lagrange basis polynomial at xᵢ is ∏<sub>j≠i</sub> (x − xⱼ)/(xᵢ − xⱼ), taking 1 at xᵢ and 0 at every other node.
 
 *True by definition.* MSC 41A05 (Interpolation in approximation theory), 15A03. arXiv math.CA. Level 1: early undergraduate.
 
@@ -16,7 +16,7 @@
 
 ### Rational polynomials give a countable dense set of approximants
 
-**Remember:** First approximate by a polynomial, then round its finitely many coefficients.
+**Remember:** A function space is separable in the uniform norm when a countable subset approximates every member within any ε &gt; 0 at all points at once.
 
 *Makes the theorem clean to state or prove.* MSC 41A10 (Approximation by polynomials), 54C35. arXiv math.CA. Level 1: early undergraduate.
 
@@ -32,7 +32,7 @@
 
 ### Bernstein averages do not amplify uniform error
 
-**Remember:** A weighted average cannot amplify the largest sample error.
+**Remember:** The nth Bernstein polynomial of f at x ∈ \[0, 1\] averages f(k/n) for 0 ≤ k ≤ n weighted by the probability of k successes in n independent trials with success probability x.
 
 *True by definition.* MSC 41A36 (Approximation by positive operators), 41A10. arXiv math.CA. Level 1: early undergraduate.
 
@@ -48,7 +48,7 @@
 
 ### Relative error lets asymptotic equivalents multiply and divide
 
-**Remember:** Ratios near one are safe to multiply and divide.
+**Remember:** Functions f and g are asymptotically equivalent, f ∼ g, when g is eventually nonzero and f/g → 1 along the same limit.
 
 *True by definition.* MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)). arXiv math.CA. Level 1: early undergraduate.
 
@@ -64,7 +64,7 @@
 
 ### Uniform little o lets a growing sum preserve a small error
 
-**Remember:** One bound for a whole row also bounds its average.
+**Remember:** Triangular array entries r(n, k) for 1 ≤ k ≤ n are uniformly o(1) when max<sub>1≤k≤n</sub> \|r(n, k)\| → 0 as n → ∞.
 
 *Rules out counterexamples.* MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)). arXiv math.CA. Level 1: early undergraduate.
 
@@ -80,7 +80,7 @@
 
 ### Unit-interval errors give a bound for the harmonic remainder
 
-**Remember:** Each step overshoots the area under 1/x by a sliver.
+**Remember:** Euler's constant γ is ∑<sub>k≥1</sub> e(k), where e(k) = 1/k − log((k + 1)/k) is the area by which the 1/k rectangle on \[k, k + 1\] exceeds the area under 1/x.
 
 *True by definition.* MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)), 40A25. arXiv math.CA. Level 1: early undergraduate.
 
@@ -96,7 +96,7 @@
 
 ### Chebyshev grids nest under refinement
 
-**Remember:** The old angles become the even indices.
+**Remember:** The (n + 1)-point Chebyshev grid places nodes at xₖ = cos(kπ/n) for k = 0, …, n, the cosines of equally spaced angles on \[0, π\].
 
 *True by definition.* MSC 41A05 (Interpolation in approximation theory), 65D05. arXiv math.NA. Level 2: later undergraduate.
 
@@ -112,7 +112,7 @@
 
 ### The Hermite–Genocchi integral makes divided differences continuous at repeated nodes
 
-**Remember:** Integrate the nth derivative over all weighted means of the nodes.
+**Remember:** When f has n continuous derivatives, the order-n divided difference at x₀, …, xₙ integrates f⁽ⁿ⁾(∑tᵢxᵢ) over tᵢ ≥ 0, ∑tᵢ = 1 in coordinates t₁, …, tₙ.
 
 *True by definition. Confidence: medium.* MSC 41A05 (Interpolation in approximation theory), 26A24. arXiv math.CA. Level 2: later undergraduate.
 
@@ -128,7 +128,7 @@
 
 ### Binomial averages give uniform polynomial approximation
 
-**Remember:** A random sample point clusters at x, so averages approach f(x).
+**Remember:** The nth Bernstein polynomial of f at x ∈ \[0, 1\] is the expected value of f(K/n), where K counts successes in n independent trials of probability x.
 
 *Makes the theorem clean to state or prove.* MSC 41A10 (Approximation by polynomials), 41A36. arXiv math.CA. Level 2: later undergraduate.
 
@@ -148,7 +148,7 @@
 
 ### Positive Chebyshev tails peak together
 
-**Remember:** Every discarded cosine reaches one at the same endpoint.
+**Remember:** With Tⱼ(cos θ) = cos(jθ), the Chebyshev truncation of xⁿ at k ≤ n expands xⁿ in the basis Tⱼ and keeps only terms with j ≤ k.
 
 *True by definition.* MSC 41A10 (Approximation by polynomials), 41A25. arXiv math.NA. Level 2: later undergraduate.
 
@@ -164,7 +164,7 @@
 
 ### Distinct hinges make distinct corners
 
-**Remember:** One nonzero hinge at each location gives one visible corner.
+**Remember:** A hinge at b ∈ ℝ is the function max(0, x − b), whose slope jumps from 0 to 1 at b.
 
 *Rules out counterexamples.* MSC 41A15 (Spline approximation). arXiv math.NA. Level 2: later undergraduate.
 
@@ -182,7 +182,7 @@
 
 ### Matching endpoint second derivatives reproduces quadratics
 
-**Remember:** Match endpoint second derivatives to recover the quadratic everywhere.
+**Remember:** On knots a = x₀ &lt; ⋯ &lt; xₙ = b for n ≥ 1, a cubic spline is C² and degree ≤ 3 between knots; its interpolant matches f(xᵢ) and either s″ = f″ at a, b or s″ = 0 if natural.
 
 *True by definition. Confidence: medium.* MSC 41A15 (Spline approximation), 65D07. arXiv math.NA. Level 2: later undergraduate.
 
@@ -200,7 +200,7 @@
 
 ### Step functions preserve jumps
 
-**Remember:** Give each jump to a step and leave the spline continuous.
+**Remember:** With jump function J(x) = ∑(f(b+) − f(b))1<sub>x&gt;b</sub> over the finitely many interior jumps of left-continuous f, f is approximated by J plus a continuous spline for f − J.
 
 *Rules out counterexamples.* MSC 41A15 (Spline approximation), 65D07. arXiv math.NA. Level 2: later undergraduate.
 
@@ -218,7 +218,7 @@
 
 ### Padé degree bounds force uniqueness
 
-**Remember:** The required zero is one order beyond the available degree.
+**Remember:** A type-(m, n) Padé approximant is a rational function p/q with deg p ≤ m, deg q ≤ n, q ≠ 0 at the expansion point, matching the target's first m + n + 1 Taylor coefficients.
 
 *True by definition.* MSC 41A21 (Padé approximation). arXiv math.NA. Level 2: later undergraduate.
 
@@ -234,7 +234,7 @@
 
 ### Concave moduli bound Bernstein error
 
-**Remember:** Use a concave modulus to replace many sample distances by one.
+**Remember:** A concave modulus for f on \[0, 1\] is a nondecreasing concave ω on \[0, 1\] with ω(0) = lim<sub>δ↓0</sub> ω(δ) = 0 and \|f(s) − f(t)\| ≤ ω(\|s − t\|).
 
 *True by definition. Confidence: medium.* MSC 41A25 (Rate of convergence, degree of approximation), 41A36. arXiv math.NA. Level 2: later undergraduate.
 
@@ -250,7 +250,7 @@
 
 ### Common trials preserve Bernstein monotonicity
 
-**Remember:** Use the same draws so a higher input can only add successes.
+**Remember:** With n independent uniform draws on \[0, 1\], the common-trials count K(x) of draws ≤ x expresses the nth Bernstein polynomial of f as the expected value of f(K(x)/n).
 
 *True by definition.* MSC 41A36 (Approximation by positive operators). arXiv math.NA. Level 2: later undergraduate.
 
@@ -266,7 +266,7 @@
 
 ### Defining Bernstein polynomials as binomial expectations makes them fix affine functions
 
-**Remember:** The expected success fraction is the success probability x.
+**Remember:** The nth Bernstein polynomial of f at x is the expected value of f(K/n) for K successes in n independent probability-x trials, expanding to ∑<sub>k=0</sub><sup>n</sup> f(k/n)C(n, k)xᵏ(1 − x)ⁿ⁻ᵏ.
 
 *True by definition. Confidence: medium.* MSC 41A36 (Approximation by positive operators), 41A10. arXiv math.CA. Level 2: later undergraduate.
 
@@ -282,7 +282,7 @@
 
 ### The cosine definition makes monic Chebyshev polynomials minimize the maximum
 
-**Remember:** Equal alternating peaks stop any monic rival from lowering them all.
+**Remember:** The degree-n Chebyshev polynomial Tₙ satisfies Tₙ(cos θ) = cos(nθ) with leading coefficient 2ⁿ⁻¹ for n ≥ 1, making 2¹⁻ⁿTₙ monic.
 
 *True by definition.* MSC 41A50 (Best approximation, Chebyshev systems), 33C45. arXiv math.CA, math.NA. Level 2: later undergraduate.
 
@@ -298,7 +298,7 @@
 
 ### Taylor polynomials as best local approximations compose by substitution and truncation
 
-**Remember:** Substitute the inner polynomial into the outer one, then drop high powers.
+**Remember:** An order-n approximation to f at c is a polynomial P of degree ≤ n satisfying f(x) − P(x) = o(\|x − c\|ⁿ) as x → c.
 
 *True by definition. Confidence: medium.* MSC 41A58 (Series expansions (e.g., Taylor, Lidstone series, but not Fourier series)), 26A24. arXiv math.CA. Level 2: later undergraduate.
 
@@ -316,7 +316,7 @@
 
 ### Treating Taylor polynomials as classes modulo (x − c)ⁿ⁺¹ makes products truncate
 
-**Remember:** Work modulo (x − c)ⁿ⁺¹, where products truncate cleanly.
+**Remember:** Two smooth functions agree to order n at c when their difference equals (x − c)ⁿ⁺¹ times a smooth function near c.
 
 *True by definition. Confidence: medium.* MSC 41A58 (Series expansions (e.g., Taylor, Lidstone series, but not Fourier series)), 26A24. arXiv math.CA. Level 2: later undergraduate.
 
@@ -332,7 +332,7 @@
 
 ### A Laplace kernel gives Stirling’s first correction
 
-**Remember:** Large n sees only the kernel's value at zero, one twelfth.
+**Remember:** For n ≥ 1, Stirling's logarithmic remainder log(n!/(√(2πn)(n/e)ⁿ)) equals ∫₀<sup>∞</sup> exp(−nt)K(t) dt by Binet's formula, where K(t) = (½ − 1/t + 1/(exp(t) − 1))/t.
 
 *True by definition.* MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)), 33B15. arXiv math.CA. Level 2: later undergraduate.
 
@@ -348,7 +348,7 @@
 
 ### A phase-gap coordinate gives Laplace’s endpoint term
 
-**Remember:** Use the increase in the exponent as the distance from the endpoint.
+**Remember:** When h is C¹ near a with h′(a) &gt; 0, the exponent gap s = h(x) − h(a) turns exp(−λh(x)) dx into exp(−λh(a))exp(−λs) ds/h′(x).
 
 *True by definition.* MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)). arXiv math.CA. Level 2: later undergraduate.
 
@@ -364,7 +364,7 @@
 
 ### A square-root coordinate gives the Gaussian factor in Laplace’s method
 
-**Remember:** Measure the height above the minimum in square roots.
+**Remember:** Near a strict minimum x₀ with h″(x₀) &gt; 0, setting u = ±√(2(h(x) − h(x₀))) signed like x − x₀ makes h(x) = h(x₀) + u²/2 exactly.
 
 *True by definition.* MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)). arXiv math.CA. Level 2: later undergraduate.
 
@@ -380,7 +380,7 @@
 
 ### Ordered scales make asymptotic coefficients unique
 
-**Remember:** Each scale function dwarfs the next, and each remainder is negligible.
+**Remember:** An asymptotic scale of eventually nonzero φₖ has φₖ₊₁/φₖ → 0, and ∑aₖφₖ expands f when each remainder f − ∑<sub>k=0</sub><sup>N</sup> aₖφₖ is negligible against φ<sub>N</sub>.
 
 *True by definition.* MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)). arXiv math.CA. Level 2: later undergraduate.
 
@@ -398,7 +398,7 @@
 
 ### Shifting the exponential integral gives factorial terms and a remainder bound
 
-**Remember:** Move the endpoint to zero and expand the reciprocal.
+**Remember:** For x &gt; 0, the exponential integral E₁(x) = ∫ₓ<sup>∞</sup> exp(−t)/t dt normalizes via u = t − x to F(x) = exp(x)E₁(x) = ∫₀<sup>∞</sup> exp(−u)/(x + u) du.
 
 *True by definition.* MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)), 33B15. arXiv math.CA. Level 2: later undergraduate.
 
@@ -414,7 +414,7 @@
 
 ### The gamma integral turns Stirling’s formula into Laplace’s method
 
-**Remember:** Write the factorial as an integral and find its peak.
+**Remember:** For integers n ≥ 0, the gamma integral n! = Γ(n + 1) = ∫₀<sup>∞</sup> tⁿexp(−t) dt substitutes t = nx into nⁿ⁺¹∫₀<sup>∞</sup> exp(−n(x − log x)) dx.
 
 *True by definition.* MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)), 33B15. arXiv math.CA. Level 2: later undergraduate.
 
@@ -432,7 +432,7 @@
 
 ### Truncated asymptotic expansions multiply like formal power series
 
-**Remember:** Truncate, multiply polynomials, and the errors stay below the last power.
+**Remember:** A power series ∑aₖxᵏ is an asymptotic expansion of f at 0 when f minus its degree-N truncation is o(xᴺ) as x → 0 for every N ≥ 0.
 
 *True by definition.* MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)). arXiv math.CA. Level 2: later undergraduate.
 
@@ -448,7 +448,7 @@
 
 ### Writing the endpoint weight as a power gives Watson’s expansion
 
-**Remember:** Peel off the endpoint power before expanding the smooth factor.
+**Remember:** A Laplace integral with endpoint power α &gt; −1 is ∫₀ᵀ exp(−xt)tᵅg(t) dt for T &gt; 0, where g is continuous on \[0, T\] and has N + 1 continuous derivatives near 0.
 
 *Makes the theorem clean to state or prove.* MSC 41A60 (Asymptotic approximations, asymptotic expansions (steepest descent, etc.)), 33B15. arXiv math.CA. Level 2: later undergraduate.
 
@@ -464,7 +464,7 @@
 
 ### Chebyshev grids prevent Runge divergence
 
-**Remember:** Space the angles evenly, not the points.
+**Remember:** The n + 1 Chebyshev nodes are the cosines of the midpoints of n + 1 equal subintervals of \[0, π\].
 
 *Rules out counterexamples.* MSC 41A05 (Interpolation in approximation theory). arXiv math.NA. Level 3: graduate.
 
@@ -484,7 +484,7 @@
 
 ### Discrete projections match all samples
 
-**Remember:** M orthogonal directions fill M dimensions, so nothing is lost.
+**Remember:** At M points with inner product ∑ⱼwⱼuⱼvⱼ for wⱼ &gt; 0, the discrete fit orthogonally projects data onto M nonzero orthogonal basis sample vectors.
 
 *True by definition.* MSC 41A05 (Interpolation in approximation theory), 65D05. arXiv math.NA. Level 3: graduate.
 
@@ -502,7 +502,7 @@
 
 ### Fekete points bound basis polynomials
 
-**Remember:** No single point can move to raise the determinant.
+**Remember:** Fekete points are r points in a positive-length compact interval maximizing \|det A\|, whose rows evaluate a polynomial basis of degree below r.
 
 *True by definition.* MSC 41A05 (Interpolation in approximation theory), 65D05. arXiv math.NA. Level 3: graduate.
 
@@ -520,7 +520,7 @@
 
 ### Sample signs attain interpolation norms
 
-**Remember:** The worst input takes each sample with its basis polynomial's sign.
+**Remember:** For n distinct nodes in a compact real interval, the Lebesgue constant maximizes ∑\|Lⱼ\| for the Lagrange polynomials Lⱼ of degree below n equal to 1 at node j and 0 at others.
 
 *True by definition.* MSC 41A05 (Interpolation in approximation theory). arXiv math.NA. Level 3: graduate.
 
@@ -538,7 +538,7 @@
 
 ### Polynomial kernels give polynomial averages
 
-**Remember:** A polynomial bump that narrows gives averages that are polynomials.
+**Remember:** The nth Landau kernel scales (1 − t²)ⁿ on \[−1, 1\] to integral 1 and zero outside; the nth Landau average restricts its convolution with a zero-extended function to \[0, 1\].
 
 *True by definition. Confidence: medium.* MSC 41A10 (Approximation by polynomials). arXiv math.NA. Level 3: graduate.
 
@@ -554,7 +554,7 @@
 
 ### Box averages preserve spline unity
 
-**Remember:** Average the unit box once per degree; averages keep the sum one.
+**Remember:** The cardinal B-spline of degree p ≥ 0 is the convolution of p + 1 copies of the indicator of \[0, 1).
 
 *True by definition.* MSC 41A15 (Spline approximation). arXiv math.NA. Level 3: graduate.
 
@@ -570,7 +570,7 @@
 
 ### Box convolutions simplify spline derivatives
 
-**Remember:** A moving unit-window average differentiates to front value minus back value.
+**Remember:** The cardinal B-spline of degree p convolves p + 1 copies of the \[0, 1\] box indicator, matching the degree-(p − 1) spline averaged over \[x − 1, x\].
 
 *True by definition.* MSC 41A15 (Spline approximation), 65D07. arXiv math.NA. Level 3: graduate.
 
@@ -588,7 +588,7 @@
 
 ### Defining cardinal B-splines by convolution makes their two-scale relation binomial
 
-**Remember:** Split one box into two half boxes, then expand the convolution power.
+**Remember:** The cardinal B-spline B of degree p is the convolution of p + 1 copies of the indicator χ of \[0, 1).
 
 *True by definition. Confidence: medium.* MSC 41A15 (Spline approximation). arXiv math.CA. Level 3: graduate.
 
@@ -604,7 +604,7 @@
 
 ### Defining the spline by least bending gives zero end curvature for free
 
-**Remember:** Free end slopes force zero end curvature at a minimizer.
+**Remember:** With free end slopes, the least-bending interpolant at x₀ &lt; ⋯ &lt; xₙ for n ≥ 1 minimizes ∫\|s″\|² over \[x₀, xₙ\] among interpolants with absolutely continuous s′ and square-integrable s″.
 
 *True by definition. Confidence: medium.* MSC 41A15 (Spline approximation), 49K05. arXiv math.NA. Level 3: graduate.
 
@@ -622,7 +622,7 @@
 
 ### Natural splines solve smoothing
 
-**Remember:** Fix the fitted values; only the bending is left.
+**Remember:** The smoothing spline minimizes squared data errors plus a positive multiple of ∫(f″)² between outer sites, for absolutely continuous f′ and square-integrable f″.
 
 *True by definition.* MSC 41A15 (Spline approximation). arXiv math.NA. Level 3: graduate.
 
@@ -638,7 +638,7 @@
 
 ### Imaginary-axis interpolation forces unit modulus
 
-**Remember:** Modulus one at 2n+1 imaginary points spreads along the whole axis.
+**Remember:** A rational function is unitary if it has modulus 1 wherever defined on the imaginary axis, and an (n, n)-rational function has numerator and denominator degrees at most n.
 
 *True by definition.* MSC 41A20 (Approximation by rational functions), 41A05. arXiv math.NA. Level 3: graduate.
 
@@ -654,7 +654,7 @@
 
 ### Alternating extremes certify optimality
 
-**Remember:** Errors peaking n+2 times with alternating signs cannot be beaten.
+**Remember:** A polynomial p of degree ≤ n has alternating extremes for continuous f on a compact interval if f − p reaches its largest magnitude with alternating signs at n + 2 increasing points.
 
 *True by definition.* MSC 41A50 (Best approximation, Chebyshev systems). arXiv math.NA. Level 3: graduate.
 
@@ -670,7 +670,7 @@
 
 ### Normalized kernels minimize squared norm
 
-**Remember:** The shortest polynomial with value one points along its kernel.
+**Remember:** For an infinite-support finite positive measure on a compact interval, the reproducing kernel K(a, x) = ∑pⱼ(a)pⱼ(x) of orthonormal polynomials p₀, …, pₙ normalizes to K(a, x)/K(a, a).
 
 *True by definition. Confidence: medium.* MSC 41A50 (Best approximation, Chebyshev systems). arXiv math.NA. Level 3: graduate.
 
@@ -686,7 +686,7 @@
 
 ### Flat norm faces permit ties
 
-**Remember:** Two tied closest points would have a strictly closer midpoint.
+**Remember:** A norm is strictly convex when the midpoint of any two distinct unit vectors has norm strictly less than 1.
 
 *Rules out counterexamples. Confidence: medium.* MSC 41A52 (Uniqueness of best approximation). arXiv math.NA. Level 3: graduate.
 
@@ -702,7 +702,7 @@
 
 ### Haar systems give unique fits
 
-**Remember:** Every set of r rows determines the coefficients.
+**Remember:** For n &gt; r ≥ 1, the columns of an n × r real matrix A form a Haar system if every r rows are invertible, and a fit c to b leaves residual b − Ac.
 
 *Rules out counterexamples.* MSC 41A52 (Uniqueness of best approximation), 41A50. arXiv math.NA. Level 3: graduate.
 
@@ -738,7 +738,7 @@
 
 ### Peano kernels isolate quadrature error
 
-**Remember:** Apply the error to truncated powers once, then reuse the kernel.
+**Remember:** When a quadrature error L vanishes on polynomials of degree at most ν ≥ 1, its Peano kernel K(θ) applies L to max(x − θ, 0)<sup>ν</sup>.
 
 *Makes the theorem clean to state or prove.* MSC 41A80 (Remainders in approximation formulas), 65D32. arXiv math.NA. Level 3: graduate.
 
@@ -754,7 +754,7 @@
 
 ### Disjoint triangles give a sharp interpolation bound
 
-**Remember:** Disjoint triangles let each average choose its own sign.
+**Remember:** On disjoint-interior triangles, the histopolant is the unique space polynomial matching a function's triangle averages; basis polynomial i averages 1 on triangle i and 0 on others.
 
 *Rules out counterexamples.* MSC 41A05 (Interpolation in approximation theory), 41A63, 65D05. arXiv math.NA. Level 4: research.
 
@@ -772,7 +772,7 @@
 
 ### Parity preserves disk coordinates
 
-**Remember:** Both flips preserve the even part and negate the odd part.
+**Remember:** Signed polar coordinates take −1 ≤ r ≤ 1 and angles mod 2π, splitting the interpolant into E + O where r ↦ −r and θ ↦ θ + π each fix E and negate O.
 
 *True by definition.* MSC 41A05 (Interpolation in approximation theory). arXiv math.NA. Level 4: research.
 
@@ -790,7 +790,7 @@
 
 ### Reflected poles bound modulus
 
-**Remember:** Left of the axis, every point is nearer the mirrored zeros.
+**Remember:** A reflected-pole product is c∏ⱼ(z + s̄ⱼ)/(z − sⱼ) with \|c\| = 1 and each pole sⱼ off the imaginary axis, pairing poles with their imaginary-axis reflections −s̄ⱼ.
 
 *True by definition.* MSC 41A20 (Approximation by rational functions). arXiv math.NA. Level 4: research.
 
@@ -808,7 +808,7 @@
 
 ### Angular differences commute with smoothing
 
-**Remember:** Rotations stay on the cone and commute with its polynomial smoothing.
+**Remember:** For 0 &lt; t ≤ 1 and integer r ≥ 1, the angular difference is (I − R)ʳ, where R composes with a cone rotation by θ/√t in a two-axis plane.
 
 *True by definition.* MSC 41A25 (Rate of convergence, degree of approximation), 41A63. arXiv math.CA. Level 4: research.
 
@@ -826,7 +826,7 @@
 
 ### Reproduction cancels Taylor terms
 
-**Remember:** Weights reproduce polynomials, so only small Taylor remainders survive.
+**Remember:** A sum ∑ᵧwᵧ(x)f(y) on finite X ⊂ Ω reproduces degree m if it returns p(x) for polynomials of degree ≤ m and ∑ᵧ\|wᵧ(x)\|\|x − y\|ᵐ⁺¹ ≤ Chᵐ⁺¹ with one C and h = supₓ∈Ω minᵧ∈X \|x − y\|.
 
 *True by definition.* MSC 41A25 (Rate of convergence, degree of approximation). arXiv math.NA. Level 4: research.
 
@@ -844,7 +844,7 @@
 
 ### Degree bounds bracket filter error
 
-**Remember:** Unchanged low terms and absent high terms bound the error.
+**Remember:** For 1 ≤ m &lt; n under ‖g‖ = supₓ w(x)\|g(x)\| on the positive half-line, a Laguerre filter is a bounded linear operator fixing degree ≤ n − m polynomials and mapping into degree &lt; n + m.
 
 *True by definition.* MSC 41A81 (Weighted approximation). arXiv math.NA. Level 4: research.
 

@@ -1,6 +1,6 @@
 ### Distance modulus adds to magnitude
 
-**Remember:** Logarithms turn inverse-square dimming into an added distance term.
+**Remember:** Magnitude goes as −2.5 log₁₀ F, luminosity distance obeys F = L/(4πD²), and distance modulus is 5 log₁₀(D/(10 parsecs)).
 
 *True by definition.* MSC 85A04 (General questions in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.GA. Level 1: early undergraduate.
 
@@ -16,7 +16,7 @@
 
 ### Redshift factors multiply
 
-**Remember:** Consecutive wavelength ratios multiply along a light path.
+**Remember:** The redshift factor 1 + z is the ratio of received wavelength to emitted wavelength.
 
 *True by definition.* MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 1: early undergraduate.
 
@@ -32,7 +32,7 @@
 
 ### Flat spectra have zero AB color
 
-**Remember:** A flat flux density has the same AB magnitude in every filter.
+**Remember:** AB magnitude is −2.5 log₁₀(F/F₀) for filter-weighted frequency flux density F &gt; 0 and constant F₀, and an AB color subtracts two AB magnitudes.
 
 *True by definition.* MSC 85A04 (General questions in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.GA. Level 2: later undergraduate.
 
@@ -50,7 +50,7 @@
 
 ### Orbit constants give stellar equilibria
 
-**Remember:** A function of orbit constants stays constant as stars move.
+**Remember:** An orbit constant is a function of position and velocity constant along each star’s orbit, where stellar distribution is their density.
 
 *True by definition.* MSC 85A05 (Galactic and stellar dynamics). arXiv astro-ph.GA. Level 2: later undergraduate.
 
@@ -66,7 +66,7 @@
 
 ### Squared buoyancy frequency flags instability
 
-**Remember:** Positive squared buoyancy frequency restores a displaced parcel.
+**Remember:** The squared buoyancy frequency N² = −a′(0) is the restoring buoyancy acceleration per unit adiabatic vertical displacement at equilibrium.
 
 *True by definition.* MSC 85A15 (Galactic and stellar structure). arXiv astro-ph.SR. Level 2: later undergraduate.
 
@@ -82,7 +82,7 @@
 
 ### Eddington ratios compare accelerations
 
-**Remember:** The same luminosity ratio compares outward radiation and inward gravity.
+**Remember:** Eddington luminosity 4πGMc/κ is the radiated power where light’s outward push on gas of opacity κ balances the gravity of mass M.
 
 *True by definition.* MSC 85A25 (Radiative transfer in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.HE. Level 2: later undergraduate.
 
@@ -98,7 +98,7 @@
 
 ### Optical depths add along rays
 
-**Remember:** Transmission multiplies, so optical depth adds.
+**Remember:** Optical depth is minus the natural log of positive transmission, the surviving fraction of beam intensity at one wavelength.
 
 *True by definition.* MSC 85A25 (Radiative transfer in astronomy and astrophysics). arXiv astro-ph.SR. Level 2: later undergraduate.
 
@@ -114,7 +114,7 @@
 
 ### Comoving distances stay fixed
 
-**Remember:** Divide out the stretch of space, and comoving galaxies stand still.
+**Remember:** Comoving distance is proper distance on a constant cosmic time slice divided by the cosmic scale factor.
 
 *True by definition.* MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 2: later undergraduate.
 
@@ -130,7 +130,7 @@
 
 ### Lens Jacobians give signed magnification
 
-**Remember:** The determinant gives the area change and tells whether orientation flips.
+**Remember:** Signed magnification is the local image-to-source angular area ratio for the image-to-source lens map, negative if orientation flips.
 
 *True by definition.* MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 2: later undergraduate.
 
@@ -146,7 +146,7 @@
 
 ### Toomre’s ratio detects disk instability
 
-**Remember:** Pressure and rotation must beat self-gravity: Q at least one.
+**Remember:** Toomre’s ratio Q = cₛκ/(πGΣ) for a thin rotating gas disk weighs sound speed cₛ and radial oscillation frequency κ against mass per unit area Σ.
 
 *Makes the theorem clean to state or prove.* MSC 85A05 (Galactic and stellar dynamics). arXiv astro-ph.GA. Level 3: graduate.
 
@@ -162,7 +162,7 @@
 
 ### Interior mass matches exterior mass
 
-**Remember:** Define the interior mass through the same metric coefficient as outside.
+**Remember:** In a static spherical star with G = c = 1 and areal radius r, enclosed mass m(r) sets the radial metric term to (dr)²/(1 − 2m(r)/r).
 
 *True by definition.* MSC 85A15 (Galactic and stellar structure). arXiv astro-ph.SR, gr-qc. Level 3: graduate.
 
@@ -180,7 +180,7 @@
 
 ### Polytropic stars share a scaled profile
 
-**Remember:** Scale the center to one and let the pressure-law index set the shape.
+**Remember:** A Newtonian polytrope obeys P = Kρ⁽¹⁺¹⁄ⁿ⁾ with K, n &gt; 0, using scaled density θ = (ρ/d)¹⁄ⁿ and radius ξ = r/a for a² = (n + 1)Kd⁽¹⁄ⁿ⁻¹⁾/(4πG).
 
 *Makes the theorem clean to state or prove.* MSC 85A15 (Galactic and stellar structure). arXiv astro-ph.SR. Level 3: graduate.
 
@@ -198,7 +198,7 @@
 
 ### Rosseland averaging preserves diffusive flux
 
-**Remember:** Average transparency, not opacity, weighted by the Planck spectrum's temperature slope.
+**Remember:** The Rosseland mean opacity is the reciprocal of the 1/κν average over positive frequencies weighted by Planck slope ∂Bν(T)/∂T.
 
 *True by definition.* MSC 85A25 (Radiative transfer in astronomy and astrophysics). arXiv astro-ph.SR, astro-ph.HE. Level 3: graduate.
 
@@ -214,7 +214,7 @@
 
 ### Sky power depends on degree
 
-**Remember:** Rotations shuffle each degree's modes, so they share one power.
+**Remember:** The angular power spectrum Cℓ of a spherical-harmonic random sky averages 𝔼\[\|aℓₘ\|²\] over all 2ℓ + 1 orders m from −ℓ to ℓ.
 
 *Makes the theorem clean to state or prove.* MSC 85A35 (Statistical astronomy), 85A40. arXiv astro-ph.CO. Level 3: graduate.
 
@@ -230,7 +230,7 @@
 
 ### Conformal time gives constant grid speed
 
-**Remember:** Light crosses equal grid distances in equal conformal ticks.
+**Remember:** Conformal time η scales cosmic time by dη = dt/a, while comoving coordinates x divide the scale factor out of space.
 
 *True by definition.* MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 3: graduate.
 
@@ -246,7 +246,7 @@
 
 ### Critical density normalizes flatness
 
-**Remember:** Measure density in critical units and flat space has density one.
+**Remember:** Critical density is 3H²/(8πG) at light speed one, and the density parameter Ω is total energy density divided by critical density.
 
 *True by definition.* MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 3: graduate.
 
@@ -264,7 +264,7 @@
 
 ### Distance duality gives brightness dimming
 
-**Remember:** Use one distance for flux and another for apparent area.
+**Remember:** Luminosity distance Dₗ matches flux to inverse-square dilution, while angular diameter distance Dₐ is √(projected area / solid angle).
 
 *True by definition.* MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 3: graduate.
 
@@ -282,7 +282,7 @@
 
 ### Redshift preserves blackbody spectra
 
-**Remember:** A Planck spectrum keeps its shape when frequency and temperature fall together.
+**Remember:** The thermal photon occupation number at frequency ν and temperature T is 1/(exp(hν/(kT)) − 1).
 
 *True by definition.* MSC 85A40 (Astrophysical cosmology), 85A25. arXiv astro-ph.CO. Level 3: graduate.
 
@@ -298,7 +298,7 @@
 
 ### Reduced shear hides a mass sheet
 
-**Remember:** Rescale both parts of the shear ratio and its value stays put.
+**Remember:** For a lens with convergence κ ≠ 1 and shear γ, the reduced shear γ/(1 − κ) is the distortion revealed by image shapes.
 
 *True by definition.* MSC 85A40 (Astrophysical cosmology). arXiv astro-ph.CO. Level 3: graduate.
 

@@ -1,6 +1,6 @@
 ### Einstein synchronisation makes equal one-way light speeds a convention
 
-**Remember:** The far clock reads midway, so out and back take equally long.
+**Remember:** Einstein synchronisation sets a fixed-distance inertial clock to read (τ₁ + τ₂)/2 upon reflecting light sent at τ₁ and returned at τ₂.
 
 *True by definition.* MSC 83A05 (Special relativity). arXiv physics.class-ph. Level 2: later undergraduate.
 
@@ -18,7 +18,7 @@
 
 ### Invariant mass, built from energy and momentum, is the same for everyone
 
-**Remember:** Energy squared minus momentum squared is the same in every frame.
+**Remember:** Invariant mass is the nonnegative m satisfying m²c⁴ = E² − \|p\|²c² for total energy E and momentum p.
 
 *True by definition.* MSC 83A05 (Special relativity). arXiv physics.class-ph, math-ph. Level 2: later undergraduate.
 
@@ -36,7 +36,7 @@
 
 ### Proper time as spacetime length makes the inertial twin older
 
-**Remember:** In flat spacetime, the straight timelike path takes the most proper time.
+**Remember:** Proper time along a future-directed timelike path is its Minkowski length divided by c, which equals ∫√(1 − \|v\|²/c²) dt in an inertial frame.
 
 *True by definition.* MSC 83A05 (Special relativity), 53B30. arXiv gr-qc, physics.class-ph. Level 2: later undergraduate.
 
@@ -52,7 +52,7 @@
 
 ### Proper time makes four-acceleration perpendicular to four-velocity
 
-**Remember:** Proper time gives four-velocity a fixed length, c.
+**Remember:** Proper time τ along a future-directed timelike path X satisfies c²dτ² = c²dt² − \|dx\|², defining four-velocity U = dX/dτ and four-acceleration A = dU/dτ.
 
 *True by definition.* MSC 83A05 (Special relativity), 70H40. arXiv physics.class-ph, gr-qc. Level 2: later undergraduate.
 
@@ -68,7 +68,7 @@
 
 ### Rapidity makes relativistic velocities along one line simply add
 
-**Remember:** Rapidity is a boost’s hyperbolic angle, and angles add.
+**Remember:** Rapidity of a signed velocity v with \|v\| &lt; c along an oriented line is the unique real number w satisfying tanh w = v/c.
 
 *True by definition.* MSC 83A05 (Special relativity). arXiv physics.class-ph, math-ph. Level 2: later undergraduate.
 
@@ -86,7 +86,7 @@
 
 ### Spacelike separation permits order reversal
 
-**Remember:** Only spacelike pairs can swap their order.
+**Remember:** Two events are spacelike separated when their squared spacetime interval c²Δt² − \|Δx\|² is negative.
 
 *True by definition.* MSC 83A05 (Special relativity), 01A60. arXiv physics.hist-ph. Level 2: later undergraduate.
 
@@ -104,7 +104,7 @@
 
 ### Horizons exclude overcharged solutions
 
-**Remember:** Too much charge leaves no real horizon radius.
+**Remember:** A Reissner–Nordström black hole is a spherical, nonrotating charged Einstein–Maxwell mass with zero cosmological constant and horizon radii solving r² − 2Mr + Q² = 0.
 
 *Rules out counterexamples.* MSC 83C57 (Black holes). arXiv gr-qc, astro-ph.HE. Level 2: later undergraduate.
 
@@ -120,7 +120,7 @@
 
 ### Curvature density makes gravity coordinate invariant
 
-**Remember:** Pull back the metric and the whole curvature density follows.
+**Remember:** The Einstein–Hilbert action integrates the scalar curvature against the metric volume measure, given in coordinates by √\|det g\| times coordinate volume.
 
 *True by definition.* MSC 83C05 (Einstein's equations (general structure, canonical formalism, Cauchy problems)). arXiv gr-qc, math-ph. Level 3: graduate.
 
@@ -136,7 +136,7 @@
 
 ### Largest Cauchy developments are unique
 
-**Remember:** The largest solution contains every other solution from the same data.
+**Remember:** A vacuum development solves Einstein's vacuum equations from Cauchy-surface data, and is largest if every other embeds into it preserving metric, data, and time direction.
 
 *True by definition.* MSC 83C05 (Einstein's equations (general structure, canonical formalism, Cauchy problems)). arXiv gr-qc, math.DG. Level 3: graduate.
 
@@ -154,7 +154,7 @@
 
 ### The Einstein tensor makes Einstein’s equations conserve stress–energy
 
-**Remember:** A divergence-free left side forces a divergence-free right side.
+**Remember:** The Einstein tensor is G = Ric − ½Rg from Ricci curvature Ric, trace R, and metric g, which Einstein's equations set proportional to stress–energy T.
 
 *True by definition.* MSC 83C05 (Einstein's equations (general structure, canonical formalism, Cauchy problems)), 83C40. arXiv gr-qc, math.DG. Level 3: graduate.
 
@@ -170,7 +170,7 @@
 
 ### Wave coordinates reveal Einstein’s wave operator
 
-**Remember:** Let the coordinates solve waves to expose waves in the metric.
+**Remember:** Wave coordinates are coordinate functions solving the metric's source-free scalar wave equation, equivalently making the metric trace of connection coefficients vanish.
 
 *Makes the theorem clean to state or prove.* MSC 83C05 (Einstein's equations (general structure, canonical formalism, Cauchy problems)), 35Q75. arXiv gr-qc, math-ph. Level 3: graduate.
 
@@ -188,7 +188,7 @@
 
 ### Fermi–Walker transport keeps frames orthonormal
 
-**Remember:** Correct for acceleration without changing inner products.
+**Remember:** Fermi–Walker transport moves a vector X along an observer with velocity U, g(U,U) = −1, and acceleration A via ∇<sub>U</sub> X = g(A,X)U − g(U,X)A.
 
 *True by definition.* MSC 83C10 (Equations of motion in general relativity and gravitational theory), 83A05. arXiv gr-qc, math.DG. Level 3: graduate.
 
@@ -204,7 +204,7 @@
 
 ### Timelike geodesics give all test bodies the same free fall
 
-**Remember:** The geodesic equation uses the initial position and velocity, not the mass.
+**Remember:** A timelike geodesic is a path whose proper-time velocity has zero covariant derivative along it, governing the free fall of test bodies independently of mass.
 
 *True by definition. Confidence: medium.* MSC 83C10 (Equations of motion in general relativity and gravitational theory), 53C22. arXiv gr-qc, math.DG. Level 3: graduate.
 
@@ -220,7 +220,7 @@
 
 ### Null updates give linear metric inverses
 
-**Remember:** Add a null square to flat space; it squares to zero.
+**Remember:** A Kerr–Schild metric has the form η + H k ⊗ k, where η is flat, H is a scalar function, and k is a covector of zero squared length under the inverse of η.
 
 *True by definition.* MSC 83C20 (Classes of solutions; algebraically special solutions, metrics with symmetries for problems in general relativity and gravitational theory), 83C57. arXiv gr-qc, math-ph. Level 3: graduate.
 
@@ -238,7 +238,7 @@
 
 ### Static symmetry excludes rotating Kerr
 
-**Remember:** Static means steady and without twist.
+**Remember:** A spacetime region is stationary if a timelike field's flow preserves the metric, and static if that field is also perpendicular to a family of filling hypersurfaces.
 
 *Rules out counterexamples.* MSC 83C20 (Classes of solutions; algebraically special solutions, metrics with symmetries for problems in general relativity and gravitational theory). arXiv gr-qc. Level 3: graduate.
 
@@ -256,7 +256,7 @@
 
 ### Vacuum twist has a potential
 
-**Remember:** In vacuum, twist is locally a gradient.
+**Remember:** The twist of a timelike Killing field K with metric dual α in four oriented dimensions is the one-form ⋆(α ∧ dα), where ⋆ is the Hodge dual.
 
 *Makes the theorem clean to state or prove.* MSC 83C20 (Classes of solutions; algebraically special solutions, metrics with symmetries for problems in general relativity and gravitational theory). arXiv gr-qc, math-ph. Level 3: graduate.
 
@@ -272,7 +272,7 @@
 
 ### Conformal rescaling extends flat spacetime to a finite diamond
 
-**Remember:** Shrink infinity to a boundary without tipping the light cones.
+**Remember:** A conformal diagram uses finite-range coordinates and multiplies the metric by a positive function so it extends smoothly to the boundary representing infinity.
 
 *Makes the theorem clean to state or prove.* MSC 83C30 (Asymptotic procedures (radiation, news functions, H -spaces, etc.) in general relativity and gravitational theory), 53C50. arXiv gr-qc, math.DG. Level 3: graduate.
 
@@ -292,7 +292,7 @@
 
 ### Hawking energy ignores normal rescaling
 
-**Remember:** One light expansion gains what the other loses.
+**Remember:** For a closed spacelike surface of area A with future null normals g(ℓ,n) = −2, Hawking energy is √(A/(16π))\[1 + (1/(16π))∫θ\_ℓ θ<sub>n</sub> dA\] from their expansions.
 
 *True by definition.* MSC 83C40 (Gravitational energy and conservation laws; groups of motions). arXiv gr-qc, math-ph. Level 3: graduate.
 
@@ -310,7 +310,7 @@
 
 ### Killing fields give conserved matter currents
 
-**Remember:** A Killing field’s derivative is antisymmetric, so symmetric stress kills it.
+**Remember:** A Killing field is a vector field whose flow preserves the metric, equivalently satisfying ∇ₐXᵦ + ∇ᵦXₐ = 0.
 
 *True by definition.* MSC 83C40 (Gravitational energy and conservation laws; groups of motions), 53C50. arXiv gr-qc, math-ph. Level 3: graduate.
 
@@ -326,7 +326,7 @@
 
 ### Komar flux ignores intervening vacuum
 
-**Remember:** With no Ricci curvature between surfaces, the same Komar flux crosses both.
+**Remember:** In an oriented four-dimensional stationary spacetime with timelike Killing dual α, the Komar flux through an oriented closed surface S integrates ⋆dα up to normalization.
 
 *Makes the theorem clean to state or prove.* MSC 83C40 (Gravitational energy and conservation laws; groups of motions). arXiv gr-qc, math-ph. Level 3: graduate.
 
@@ -344,7 +344,7 @@
 
 ### Advanced time crosses the Schwarzschild horizon
 
-**Remember:** Label inward light rays to keep time finite at the future horizon.
+**Remember:** Outside a Schwarzschild black hole of mass M &gt; 0, advanced time v = t + r + 2M ln(r/(2M) − 1) replaces t and stays constant along ingoing radial light rays.
 
 *True by definition.* MSC 83C57 (Black holes). arXiv gr-qc, astro-ph.HE. Level 3: graduate.
 
@@ -362,7 +362,7 @@
 
 ### Event horizons can cross flat regions
 
-**Remember:** To find the horizon, follow light all the way out.
+**Remember:** The event horizon of an asymptotically flat spacetime bounds the black hole region of events from which no future causal signal reaches future null infinity.
 
 *Makes the theorem clean to state or prove.* MSC 83C57 (Black holes), 83C75. arXiv gr-qc, math.DG. Level 3: graduate.
 
@@ -378,7 +378,7 @@
 
 ### Irreducible mass bounds extraction
 
-**Remember:** Horizon area written as a mass: a floor that never drops.
+**Remember:** The irreducible mass of a Kerr black hole expresses its horizon area A as a mass, Mᵢᵣᵣ = √(A/(16π)) in units G = c = 1.
 
 *True by definition.* MSC 83C57 (Black holes). arXiv gr-qc, astro-ph.HE. Level 3: graduate.
 
@@ -397,7 +397,7 @@
 
 ### Killing tensors conserve the Carter quantity
 
-**Remember:** Feed it three equal velocities and its derivative vanishes.
+**Remember:** A rank-two Killing tensor is a symmetric tensor field K whose covariant derivative vanishes upon total symmetrization, or (∇ᵤK)(u,u) = 0 for all u.
 
 *True by definition.* MSC 83C57 (Black holes), 83C40. arXiv gr-qc, math.DG. Level 3: graduate.
 
@@ -418,7 +418,7 @@
 
 ### Kruskal coordinates remove the horizon singularity
 
-**Remember:** Exponentiate the light coordinates and the horizon becomes an ordinary place.
+**Remember:** Kruskal coordinates outside a Schwarzschild mass M replace t ∓ r\* with U = −exp(−(t − r\*)/(4M)) and V = exp((t + r\*)/(4M)), where r\* = r + 2M ln(r/(2M) − 1).
 
 *True by definition.* MSC 83C57 (Black holes), 83C15. arXiv gr-qc, math-ph. Level 3: graduate.
 
@@ -438,7 +438,7 @@
 
 ### Radial potential locates photon spheres
 
-**Remember:** Light circles at the potential's peak, so it falls off.
+**Remember:** A Schwarzschild light ray with angular momentum L has radial potential V(r) = L²(1 − 2M/r)/r², governing its areal radius via (dr/dλ)² = E² − V(r).
 
 *True by definition.* MSC 83C57 (Black holes). arXiv gr-qc, astro-ph.HE. Level 3: graduate.
 
@@ -454,7 +454,7 @@
 
 ### Surface gravity detects affine flow
 
-**Remember:** Surface gravity is how much the horizon's Killing flow accelerates along itself.
+**Remember:** A Killing horizon is a null surface normal to a Killing field K, and its surface gravity κ satisfies ∇<sub>K</sub> K = κK wherever K ≠ 0.
 
 *True by definition.* MSC 83C57 (Black holes). arXiv gr-qc. Level 3: graduate.
 
@@ -472,7 +472,7 @@
 
 ### Null frame coefficients detect geodesics
 
-**Remember:** No sideways acceleration means a light ray follows a geodesic.
+**Remember:** For null fields g(ℓ,n) = −1 and orthogonal orthonormal spacelike e₁, e₂ with m = (e₁ + i e₂)/√2, spin coefficient κ = −g(m, ∇ₗℓ) measures sideways acceleration.
 
 *True by definition.* MSC 83C60 (Spinor and twistor methods in general relativity and gravitational theory; Newman-Penrose formalism). arXiv gr-qc, math-ph. Level 3: graduate.
 
@@ -490,7 +490,7 @@
 
 ### Incomplete geodesics need not encounter curvature
 
-**Remember:** A geodesic can just stop, with no curvature blowing up.
+**Remember:** A spacetime is geodesically incomplete when some geodesic, a path with parallel affine-parameter velocity, ends at finite parameter and cannot continue.
 
 *Makes the theorem clean to state or prove.* MSC 83C75 (Space-time singularities, cosmic censorship, etc.), 53C50. arXiv gr-qc, math.DG. Level 3: graduate.
 
@@ -508,7 +508,7 @@
 
 ### Null convergence bounds the distance to focusing
 
-**Remember:** Converging light only converges faster, so it soon focuses.
+**Remember:** Light-ray expansion θ is the affine-parameter rate of log cross-sectional area density, while null convergence requires Ric(k,k) ≥ 0 for every null vector k.
 
 *Makes the theorem clean to state or prove.* MSC 83C75 (Space-time singularities, cosmic censorship, etc.). arXiv gr-qc. Level 3: graduate.
 
@@ -526,7 +526,7 @@
 
 ### Conformal time measures light travel
 
-**Remember:** Conformal time: light crosses one comoving unit per tick.
+**Remember:** In a homogeneous, isotropic universe with scale factor a(t), conformal time η is defined by dη = dt/a(t) with unit light speed.
 
 *True by definition.* MSC 83F05 (Relativistic cosmology), 53C50. arXiv gr-qc, math.DG. Level 3: graduate.
 
@@ -546,7 +546,7 @@
 
 ### Bondi news controls energy loss
 
-**Remember:** Energy leaves at the rate of the news squared.
+**Remember:** Bondi news N = ∂ᵤC is the retarded-time rate of shear, and Bondi energy is the sphere average of the 1/r mass aspect.
 
 *Makes the theorem clean to state or prove.* MSC 83C30 (Asymptotic procedures (radiation, news functions, H -spaces, etc.) in general relativity and gravitational theory), 83C40. arXiv gr-qc, math-ph. Level 4: research.
 
@@ -565,7 +565,7 @@
 
 ### Bulk symmetries act conformally at infinity
 
-**Remember:** A bulk symmetry preserves the boundary metric up to scale.
+**Remember:** A conformal compactification extends Ω²g to the boundary with Ω &gt; 0 inside, Ω = 0 and dΩ ≠ 0 on it, leaving a metric up to positive rescaling.
 
 *Makes the theorem clean to state or prove.* MSC 83C30 (Asymptotic procedures (radiation, news functions, H -spaces, etc.) in general relativity and gravitational theory). arXiv gr-qc. Level 4: research.
 
@@ -583,7 +583,7 @@
 
 ### Cotton curvature supplies boundary stress
 
-**Remember:** Cotton–York curvature is built to obey the boundary constraints.
+**Remember:** On an oriented 3D Lorentzian manifold with metric h, the Cotton–York tensor is the curl of Ric − (R/4)h via the volume form.
 
 *Makes the theorem clean to state or prove.* MSC 83C30 (Asymptotic procedures (radiation, news functions, H -spaces, etc.) in general relativity and gravitational theory). arXiv gr-qc. Level 4: research.
 
@@ -601,7 +601,7 @@
 
 ### Dominant energy bounds total momentum
 
-**Remember:** Keep local energy large enough to pay for local momentum.
+**Remember:** The dominant energy condition requires energy density μ ≥ \|J\| everywhere on initial data, so energy covers momentum.
 
 *Rules out counterexamples.* MSC 83C40 (Gravitational energy and conservation laws; groups of motions). arXiv gr-qc. Level 4: research.
 
@@ -619,7 +619,7 @@
 
 ### Nearly round spheres recover total mass
 
-**Remember:** Escaping spheres must even out their bending faster than 1/r.
+**Remember:** Nearly round spheres at least distance r have max distance and diameter ≤ Cr, area ≤ Cr², and r¹⁺ᵗ sup\|B\| + r²⁺ᵗ sup\|∇B\| ≤ C.
 
 *Rules out counterexamples.* MSC 83C40 (Gravitational energy and conservation laws; groups of motions), 53C21. arXiv gr-qc, math.DG. Level 4: research.
 
@@ -639,7 +639,7 @@
 
 ### Rescaling makes horizon inversion isometric
 
-**Remember:** Divide by radius squared to turn horizon inversion into an isometry.
+**Remember:** For extremal Reissner–Nordström with r &gt; M, horizon inversion sends r − M to M²/(r − M) at fixed time and angles, rescaling g to g/r².
 
 *True by definition.* MSC 83C57 (Black holes). arXiv gr-qc. Level 4: research.
 
@@ -657,7 +657,7 @@
 
 ### A quadratic test detects type D
 
-**Remember:** Type D means W solves (W − λ)(W + 2λ) = 0.
+**Remember:** Petrov type D means the trace-free curvature map W on self-dual two-forms is diagonalizable with eigenvalues λ, λ, −2λ for λ ≠ 0.
 
 *True by definition.* MSC 83C60 (Spinor and twistor methods in general relativity and gravitational theory; Newman-Penrose formalism). arXiv gr-qc, math-ph. Level 4: research.
 
@@ -675,7 +675,7 @@
 
 ### Curvature blocks twice differentiable extensions
 
-**Remember:** Curvature can diverge where first derivatives still extend continuously.
+**Remember:** A C² extension embeds a spacetime isometrically as a proper open subset of a larger one with continuous second derivatives; C¹ needs first.
 
 *Rules out counterexamples.* MSC 83C75 (Space-time singularities, cosmic censorship, etc.). arXiv gr-qc. Level 4: research.
 
@@ -693,7 +693,7 @@
 
 ### Strict trapping rules out flat cylinders
 
-**Remember:** Strictly shrinking light fronts must focus; merely parallel ones need not.
+**Remember:** A smooth compact boundaryless surface separating a Cauchy slice is outer trapped when outgoing orthogonal light rays have θ⁺ &lt; 0 everywhere.
 
 *Rules out counterexamples.* MSC 83C75 (Space-time singularities, cosmic censorship, etc.), 83C57. arXiv gr-qc, math.DG. Level 4: research.
 

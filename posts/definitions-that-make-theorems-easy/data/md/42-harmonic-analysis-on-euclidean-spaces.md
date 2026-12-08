@@ -1,6 +1,6 @@
 ### One representative per frequency class makes discrete interpolation unique
 
-**Remember:** Keep one wave from each class of indistinguishable sample patterns.
+**Remember:** Integer frequencies are aliases on the N-point grid 2πj/N when they differ by a multiple of N, making exp(ikt) agree on the grid and leaving 0 through N − 1 as representatives.
 
 *Rules out counterexamples.* MSC 42A15 (Trigonometric interpolation), 65T50. arXiv math.CA. Level 2: later undergraduate.
 
@@ -16,7 +16,7 @@
 
 ### Even reflection cancels sines
 
-**Remember:** Even reflection keeps cosines and cancels sines.
+**Remember:** The even extension of an integrable function f on \[0, L\] to \[−L, L\] defines f(−x) = f(x).
 
 *True by definition.* MSC 42A16 (Fourier coefficients, Fourier series of functions with special properties, special Fourier series). arXiv math.CA. Level 2: later undergraduate.
 
@@ -32,7 +32,7 @@
 
 ### Fourier modes turn periodic heat flow into scalar decay
 
-**Remember:** Heat damps each nonconstant frequency at a rate set by its square.
+**Remember:** Fourier heat evolution of a smooth 2π-periodic f multiplies each Fourier coefficient, the period average of f(x)exp(−inx), by exp(−n²t) at time t.
 
 *Makes the theorem clean to state or prove.* MSC 42A16 (Fourier coefficients, Fourier series of functions with special properties, special Fourier series), 35K05. arXiv math.CA. Level 2: later undergraduate.
 
@@ -48,7 +48,7 @@
 
 ### Odd reflection turns half-range sine coefficients into full-range coefficients
 
-**Remember:** Reflect with a sign change to keep only sine terms.
+**Remember:** The odd extension g of integrable f on (0, L) sets g(x) = f(x), g(−x) = −f(x) on (0, L), g(0) = g(L) = 0, and repeats 2L-periodically.
 
 *True by definition.* MSC 42A16 (Fourier coefficients, Fourier series of functions with special properties, special Fourier series). arXiv math.CA. Level 2: later undergraduate.
 
@@ -64,7 +64,7 @@
 
 ### Periodic complex waves turn differentiation into frequency multiplication
 
-**Remember:** Average against the opposite wave, whose derivative brings down the frequency.
+**Remember:** The nth Fourier coefficient of an integrable 2π-periodic function f is the average of f(x)exp(−inx) over one period.
 
 *True by definition.* MSC 42A16 (Fourier coefficients, Fourier series of functions with special properties, special Fourier series). arXiv math.CA. Level 2: later undergraduate.
 
@@ -80,7 +80,7 @@
 
 ### Projecting onto complex waves recovers Fourier coefficients
 
-**Remember:** Average against the opposite wave to pick out one frequency.
+**Remember:** For an integrable 2π-periodic function f, the Fourier coefficient at integer n is the one-period average of f(x)exp(−inx).
 
 *True by definition.* MSC 42A16 (Fourier coefficients, Fourier series of functions with special properties, special Fourier series). arXiv math.CA. Level 2: later undergraduate.
 
@@ -96,7 +96,7 @@
 
 ### Reducing frequencies modulo the sample count gives the alias sum
 
-**Remember:** Frequencies that match on the grid add their coefficients.
+**Remember:** On x = 2πj/N for 0 ≤ j &lt; N, the discrete Fourier coefficient at k averages samples times exp(−ikx), and frequencies differing by a multiple of N are aliases agreeing on the grid.
 
 *True by definition.* MSC 42A16 (Fourier coefficients, Fourier series of functions with special properties, special Fourier series), 65T50. arXiv math.CA. Level 2: later undergraduate.
 
@@ -112,7 +112,7 @@
 
 ### Zero mean removes the constant that breaks Wirtinger’s inequality
 
-**Remember:** Remove the constant so every remaining frequency costs derivative energy.
+**Remember:** A 2π-periodic function has zero mean when its integral over one period is zero, meaning its zero-frequency Fourier coefficient vanishes.
 
 *Rules out counterexamples.* MSC 42A16 (Fourier coefficients, Fourier series of functions with special properties, special Fourier series). arXiv math.CA. Level 2: later undergraduate.
 
@@ -128,7 +128,7 @@
 
 ### Rescaling the distance to a jump gives the Gibbs profile
 
-**Remember:** Zoom by the number of terms to see the same overshoot profile.
+**Remember:** For the 2π-periodic square wave equal to 1 on (0, π) and −1 on (−π, 0) and its first N odd sine terms, the rescaled distance from 0 is t = 2Nx.
 
 *Makes the theorem clean to state or prove.* MSC 42A20 (Convergence and absolute convergence of Fourier and trigonometric series). arXiv math.CA. Level 2: later undergraduate.
 
@@ -144,7 +144,7 @@
 
 ### Summable coefficients ensure uniform convergence
 
-**Remember:** Every exponential has modulus one, so the same tail bound works everywhere.
+**Remember:** The Wiener algebra on the circle is the set of continuous functions whose Fourier coefficients have a finite sum of absolute values.
 
 *Rules out counterexamples.* MSC 42A20 (Convergence and absolute convergence of Fourier and trigonometric series). arXiv math.CA. Level 2: later undergraduate.
 
@@ -160,7 +160,7 @@
 
 ### Defining the Fejér kernel as a square makes it nonnegative
 
-**Remember:** Square the magnitude of n consecutive waves and divide by n.
+**Remember:** For integer n ≥ 1 and real x, the nth Fejér kernel is Fₙ(x) = \|∑ₖ₌₀ⁿ⁻¹ exp(ikx)\|²/n, the squared magnitude of n consecutive waves divided by n.
 
 *True by definition.* MSC 42A24 (Summability and absolute summability of Fourier and trigonometric series). arXiv math.CA. Level 2: later undergraduate.
 
@@ -176,7 +176,7 @@
 
 ### Defining the Poisson kernel by Fourier coefficients makes radii multiply
 
-**Remember:** Convolution multiplies Fourier coefficients, so the radii multiply.
+**Remember:** For 0 &lt; r &lt; 1, the circle Poisson kernel Pᵣ has Fourier coefficient r to the power \|k\| at every frequency k.
 
 *True by definition.* MSC 42A24 (Summability and absolute summability of Fourier and trigonometric series). arXiv math.CA. Level 2: later undergraduate.
 
@@ -192,7 +192,7 @@
 
 ### Even Fejér kernels give both sides of a jump equal weight
 
-**Remember:** An even kernel splits its weight equally across the jump.
+**Remember:** The Nth Fejér mean of f averages Fourier partial sums 0 to N − 1, weighting translates by the Fejér kernel \|∑ⱼ₌₀ᴺ⁻¹ exp(ijt)\|²/N.
 
 *True by definition.* MSC 42A24 (Summability and absolute summability of Fourier and trigonometric series), 42A20. arXiv math.CA. Level 2: later undergraduate.
 
@@ -208,7 +208,7 @@
 
 ### Poisson smoothing recovers continuous functions
 
-**Remember:** Poisson averaging keeps its mass while narrowing to the starting point.
+**Remember:** For 0 &lt; r &lt; 1, the Abel mean scales frequency k by r<sup>\|k\|</sup>, convolving with the positive unit-mean Poisson kernel (1 − r²)/(1 − 2r cos θ + r²).
 
 *Rules out counterexamples.* MSC 42A24 (Summability and absolute summability of Fourier and trigonometric series). arXiv math.CA. Level 2: later undergraduate.
 
@@ -224,7 +224,7 @@
 
 ### Band limits make sampling injective
 
-**Remember:** Samples are Fourier coefficients of the spectrum on one frequency interval.
+**Remember:** An L² signal is bandlimited to \[−½, ½\] if its exp(−2πitξ) Fourier transform vanishes almost everywhere outside \[−½, ½\], taking its inverse integral there.
 
 *Rules out counterexamples.* MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type), 94A20. arXiv math.CA. Level 2: later undergraduate.
 
@@ -242,7 +242,7 @@
 
 ### Complex exponentials swap differentiation and multiplication under the Fourier transform
 
-**Remember:** Differentiate the exponential in one variable to multiply by the other.
+**Remember:** The Fourier transform f̂(ξ) = ∫f(x)exp(−2πixξ) dx for integrable f on ℝ uses exp(−2πixξ), whose x- and ξ-derivatives multiply it by −2πiξ and −2πix.
 
 *True by definition.* MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type). arXiv math.CA. Level 2: later undergraduate.
 
@@ -258,7 +258,7 @@
 
 ### Complex waves turn translation into multiplication by a phase
 
-**Remember:** A shift in one domain multiplies by a wave in the other.
+**Remember:** For integrable f on ℝ, f̂(ξ) = ∫f(x)exp(−2πixξ) dx uses exp(−2πixξ), so shifting x by a multiplies the wave by the constant phase exp(−2πiaξ).
 
 *True by definition.* MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type). arXiv math.CA. Level 2: later undergraduate.
 
@@ -274,7 +274,7 @@
 
 ### Ignoring sets of measure zero makes the Fourier transform injective
 
-**Remember:** An integral cannot see a change on a set of measure zero.
+**Remember:** Elements of L¹(ℝ) identify integrable functions that agree outside a set of measure zero, which integrals and Fourier transforms cannot see.
 
 *Rules out counterexamples.* MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type). arXiv math.CA. Level 2: later undergraduate.
 
@@ -290,7 +290,7 @@
 
 ### Integrable transforms invert absolutely
 
-**Remember:** Both integrals are ordinary absolute integrals when both functions are integrable.
+**Remember:** If ∫\|f\| &lt; ∞ on ℝ, f is integrable with Fourier transform f̂(ξ) = ∫f(x)exp(−2πixξ) dx, and integrable f̂ has inverse transform ∫f̂(ξ)exp(2πixξ) dξ.
 
 *Rules out counterexamples.* MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type). arXiv math.CA. Level 2: later undergraduate.
 
@@ -306,7 +306,7 @@
 
 ### Opposite signs make the two Fourier integrals adjoints
 
-**Remember:** Conjugation swaps the signs and puts the transform in the other slot.
+**Remember:** For integrable f on ℝ, Ff and Gf integrate f against conjugate waves exp(−2πixξ) and exp(2πixξ), and ⟨f, g⟩ integrates f times the conjugate of g.
 
 *True by definition.* MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type). arXiv math.CA. Level 2: later undergraduate.
 
@@ -322,7 +322,7 @@
 
 ### Periodization gives Poisson summation
 
-**Remember:** Fold the line into one period, then read its Fourier coefficients.
+**Remember:** The periodization of f on ℝ is the 1-periodic sum ∑ₙ f(x + n) over all n ∈ ℤ, when this sum converges absolutely.
 
 *True by definition.* MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type), 42A16. arXiv math.CA. Level 2: later undergraduate.
 
@@ -340,7 +340,7 @@
 
 ### Squared distances give the Fourier uncertainty inequality
 
-**Remember:** Spreads are L² norms, so Cauchy–Schwarz bounds their product.
+**Remember:** For a unit-integral density w on ℝ with mean μ = ∫xw(x) dx, spread is the square root of ∫(x − μ)²w(x) dx, with w = \|f\|² for position and w = \|f̂\|² for exp(−2πixξ).
 
 *Makes the theorem clean to state or prove.* MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type). arXiv math.CA. Level 2: later undergraduate.
 
@@ -356,7 +356,7 @@
 
 ### The Gaussian scale makes theta reciprocity a Poisson summation identity
 
-**Remember:** Poisson summation trades the Gaussian scale for its reciprocal.
+**Remember:** For t &gt; 0, the theta function Θ(t) sums the Gaussian values exp(−πtn²) over all n ∈ ℤ.
 
 *True by definition.* MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type). arXiv math.CA. Level 2: later undergraduate.
 
@@ -372,7 +372,7 @@
 
 ### Unit complex waves make Fourier transforms uniformly continuous
 
-**Remember:** The phase change depends on the frequency step, not the frequency.
+**Remember:** For integrable f on ℝ and real ξ, the Fourier transform is f̂(ξ) = ∫f(x)exp(−2πixξ) dx over ℝ.
 
 *True by definition.* MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type). arXiv math.CA. Level 2: later undergraduate.
 
@@ -388,7 +388,7 @@
 
 ### Unit-mass Gaussian scaling gives a Fourier fixed point
 
-**Remember:** Use π in the Gaussian and 2π in the Fourier wave.
+**Remember:** The unit-mass Gaussian is g(x) = exp(−πx²) with ∫g = 1 on ℝ, paired with the Fourier transform ĝ(ξ) = ∫g(x)exp(−2πixξ) dx.
 
 *True by definition.* MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type). arXiv math.CA. Level 2: later undergraduate.
 
@@ -404,7 +404,7 @@
 
 ### Dirichlet convolution makes convergence local
 
-**Remember:** Away from the point, only a fast oscillation remains in the kernel.
+**Remember:** The Dirichlet kernel Dₙ(t) sums exp(ikt) for −n ≤ k ≤ n, equaling sin((n + ½)t)/sin(t/2), giving the nth partial sum by normalized circle convolution.
 
 *True by definition.* MSC 42A63 (Uniqueness of trigonometric expansions, uniqueness of Fourier expansions, Riemann theory, localization). arXiv math.CA. Level 2: later undergraduate.
 
@@ -420,7 +420,7 @@
 
 ### Positive kernels that concentrate recover functions in norm
 
-**Remember:** Average small translations and let the weight of large ones vanish.
+**Remember:** A positive approximate identity on the circle is a family of nonnegative unit-integral kernels whose mass outside any fixed neighborhood of 0 tends to 0.
 
 *Makes the theorem clean to state or prove.* MSC 42A85 (Convolution, factorization for one variable harmonic analysis), 42A20. arXiv math.CA. Level 2: later undergraduate.
 
@@ -436,7 +436,7 @@
 
 ### Projections give Fourier slices
 
-**Remember:** The projected coordinate is the only coordinate the Fourier kernel reads.
+**Remember:** The projection density of an integrable function on ℝ² integrates along lines perpendicular to an axis, where axis-aligned Fourier waves are constant.
 
 *True by definition.* MSC 42B10 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type), 44A12. arXiv math.CA. Level 2: later undergraduate.
 
@@ -452,7 +452,7 @@
 
 ### Parseval frames reconstruct directly
 
-**Remember:** If taking coefficients preserves lengths, its adjoint puts the vector back.
+**Remember:** A countable family (uⱼ) in a Hilbert space is a Parseval frame when ∑ⱼ\|⟨v, uⱼ⟩\|² = ‖v‖² for every vector v, with ⟨·,·⟩ linear in the first slot.
 
 *True by definition.* MSC 42C15 (General harmonic expansions, frames). arXiv math.FA. Level 2: later undergraduate.
 
@@ -468,7 +468,7 @@
 
 ### Zero moments cancel polynomials
 
-**Remember:** Cancel each power and every polynomial built from those powers disappears.
+**Remember:** A compactly supported wavelet ψ has M vanishing moments when ∫xᵏψ(x) dx = 0 for k = 0, …, M − 1, annihilating every polynomial of degree below M.
 
 *True by definition.* MSC 42C40 (Nontrigonometric harmonic analysis involving wavelets and other special systems). arXiv math.CA. Level 2: later undergraduate.
 
@@ -484,7 +484,7 @@
 
 ### Frequency plateaus give near-best approximation
 
-**Remember:** Average partial sums n to 2n−1; every degree-n polynomial stays fixed.
+**Remember:** The de la Vallée Poussin mean Vₙ averages partial sums n through 2n − 1, equaling 2F₂ₙ₋₁ − Fₙ₋₁ where Fₖ averages partial sums 0 through k.
 
 *True by definition. Confidence: medium.* MSC 42A10 (Trigonometric approximation), 42A24. arXiv math.CA. Level 3: graduate.
 
@@ -500,7 +500,7 @@
 
 ### Wiener reciprocals retain summable coefficients
 
-**Remember:** The algebra only sees point values, so nowhere zero means invertible.
+**Remember:** The Wiener algebra is the complete pointwise algebra of circle functions with absolutely summable Fourier coefficients, normed by the sum of absolute coefficients.
 
 *Makes the theorem clean to state or prove.* MSC 42A20 (Convergence and absolute convergence of Fourier and trigonometric series), 46J10. arXiv math.CA, math.FA. Level 3: graduate.
 
@@ -519,7 +519,7 @@
 
 ### Adjoint synthesis inverts the short-time Fourier transform
 
-**Remember:** Synthesis is the adjoint, and an isometry's adjoint undoes it.
+**Remember:** For unit-norm window g ∈ L²(ℝ), the short-time Fourier transform Vf(x, ω) pairs f with g shifted by x and modulated by ω, with adjoint synthesis V\*.
 
 *True by definition.* MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type), 42C20. arXiv math.CA. Level 3: graduate.
 
@@ -537,7 +537,7 @@
 
 ### Extending by continuity defines the Fourier transform on all of L²
 
-**Remember:** Norm-preserving on a dense subspace, so it extends by continuity.
+**Remember:** The Fourier transform on L²(ℝ) is the unique continuous extension of the L²-norm-preserving integral ∫f(x)exp(−2πixξ) dx from dense L¹ ∩ L² to L²(ℝ).
 
 *Makes the theorem clean to state or prove.* MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type), 46E30. arXiv math.CA, math.FA. Level 3: graduate.
 
@@ -555,7 +555,7 @@
 
 ### Interior support prevents Fourier aliasing
 
-**Remember:** Keep support away from the seam to test nonperiodic waves.
+**Remember:** Interior support means finite positive measures ν live in a fixed closed interval strictly inside (−½, ½), with Fourier transform ν̂(ξ) = ∫exp(−2πixξ) dν(x).
 
 *Rules out counterexamples. Confidence: medium.* MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type), 42A16. arXiv math.CA. Level 3: graduate.
 
@@ -571,7 +571,7 @@
 
 ### Multiplier symbols give Laurent norms
 
-**Remember:** Convolution becomes multiplication, whose norm is the largest value.
+**Remember:** The Laurent operator of continuous m on the circle convolves square-summable sequences on ℤ with m's Fourier coefficients, becoming multiplication by m.
 
 *True by definition.* MSC 42A45 (Multipliers in one variable harmonic analysis), 42A16. arXiv math.CA. Level 3: graduate.
 
@@ -589,7 +589,7 @@
 
 ### Tapered cutoffs give integrable kernels
 
-**Remember:** Taper the band edge to replace the nonintegrable sinc tail.
+**Remember:** The Bochner–Riesz mean of order δ &gt; 0 and radius R multiplies the Fourier transform by the tapered cutoff (1 − (ξ/R)²)₊ᵟ, vanishing at \|ξ\| = R.
 
 *Rules out counterexamples.* MSC 42A45 (Multipliers in one variable harmonic analysis), 42A38. arXiv math.CA. Level 3: graduate.
 
@@ -605,7 +605,7 @@
 
 ### The Hilbert transform multiplier squares to minus one
 
-**Remember:** Two quarter turns make a half turn and negate the function.
+**Remember:** On L²(ℝ), the Hilbert transform H multiplies the Fourier transform by −i on positive frequencies and by i on negative frequencies.
 
 *True by definition.* MSC 42A50 (Conjugate functions, conjugate series, singular integrals), 42B10. arXiv math.CA. Level 3: graduate.
 
@@ -623,7 +623,7 @@
 
 ### The Bohr compactification turns almost periodic means into Haar integrals
 
-**Remember:** Almost periodic functions live on a compact group; average with Haar.
+**Remember:** The Bohr compactification bℝ is a compact group receiving ℝ densely and extending every exp(iλx); uniformly almost periodic functions are continuous restrictions from bℝ.
 
 *True by definition. Confidence: medium.* MSC 42A75 (Classical almost periodic functions, mean periodic functions), 43A60, 28C10. arXiv math.CA, math.FA. Level 3: graduate.
 
@@ -641,7 +641,7 @@
 
 ### Uniform trigonometric approximation makes almost periodic functions an algebra
 
-**Remember:** Waves multiply to waves, and uniform limits keep sums and products.
+**Remember:** A complex function on ℝ is uniformly almost periodic if it is a uniform limit of trigonometric polynomials, finite sums of waves a·exp(iλx) with real λ.
 
 *True by definition.* MSC 42A75 (Classical almost periodic functions, mean periodic functions), 43A60. arXiv math.CA. Level 3: graduate.
 
@@ -659,7 +659,7 @@
 
 ### Continuity excludes Bochner counterexamples
 
-**Remember:** Every difference matrix positive semidefinite, plus continuity at zero.
+**Remember:** A function f: ℝ → ℂ is positive definite if every matrix \[f(xᵢ − xⱼ)\] for real x₁,…,xₙ is positive semidefinite, here also requiring continuity at 0.
 
 *Rules out counterexamples.* MSC 42A82 (Positive definite functions in one variable harmonic analysis), 43A35. arXiv math.FA. Level 3: graduate.
 
@@ -677,7 +677,7 @@
 
 ### Alternation makes symplectic transforms involutive
 
-**Remember:** Swapping inputs negates σ, so the transform is its own inverse.
+**Remember:** With σ((x,ξ),(y,η)) = ξ·y − x·η on ℝ²ᵈ, the symplectic Fourier transform sends f to z ↦ ∫f(w)exp(−2πiσ(z,w)) dw, extended from L¹ ∩ L² to L².
 
 *True by definition.* MSC 42B10 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type). arXiv math.CA. Level 3: graduate.
 
@@ -693,7 +693,7 @@
 
 ### Small tails force large supports
 
-**Remember:** Small tails mean cutting twice keeps most of the signal.
+**Remember:** A signal in L²(ℝᵈ) is ε-concentrated on a measurable set T if its L² norm outside T is at most ε times its total norm.
 
 *Makes the theorem clean to state or prove.* MSC 42B10 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type). arXiv math.CA. Level 3: graduate.
 
@@ -711,7 +711,7 @@
 
 ### The Leray multiplier projects vector fields onto divergence-free fields
 
-**Remember:** Remove the part of the vector that points along its frequency.
+**Remember:** The Leray map P multiplies the Fourier transform of an L² vector field on ℝⁿ at ξ ≠ 0 by I − ξξᵀ/\|ξ\|², projecting out the component along ξ.
 
 *True by definition.* MSC 42B15 (Multipliers for harmonic analysis in several variables), 35Q30, 76D05. arXiv math.AP. Level 3: graduate.
 
@@ -727,7 +727,7 @@
 
 ### Cube averages give singular-integral cancellation
 
-**Remember:** Remove the cube average to leave a remainder with integral zero.
+**Remember:** At height λ &gt; 0, the Calderón–Zygmund decomposition takes maximal dyadic cubes Q where \|f\| has average &gt; λ, with bad part f minus its Q-average on Q and 0 outside.
 
 *True by definition.* MSC 42B20 (Singular and oscillatory integrals (Calderón-Zygmund, etc.)), 42B25. arXiv math.CA. Level 3: graduate.
 
@@ -747,7 +747,7 @@
 
 ### Riesz transform multipliers recover second derivatives from the Laplacian
 
-**Remember:** Each Riesz transform multiplies by −i times one unit-frequency coordinate.
+**Remember:** The j-th Riesz transform Rⱼ on L²(ℝⁿ) multiplies the Fourier transform by −iξⱼ/\|ξ\| for ξ ≠ 0.
 
 *True by definition. Confidence: medium.* MSC 42B20 (Singular and oscillatory integrals (Calderón-Zygmund, etc.)), 35J05. arXiv math.CA, math.AP. Level 3: graduate.
 
@@ -765,7 +765,7 @@
 
 ### Disjoint bands preserve energy
 
-**Remember:** Every frequency contributes to exactly one squared term.
+**Remember:** The dyadic square function of f ∈ L²(ℝᵈ) is (∑ⱼ\|fⱼ\|²)¹ᐟ², where each fⱼ keeps only frequencies in 2ʲ ≤ \|ξ\| &lt; 2ʲ⁺¹.
 
 *True by definition.* MSC 42B25 (Maximal functions, Littlewood-Paley theory). arXiv math.CA. Level 3: graduate.
 
@@ -781,7 +781,7 @@
 
 ### Dual weights preserve Muckenhoupt bounds
 
-**Remember:** Swap the two weights and raise the old test to q/p.
+**Remember:** For 1 &lt; p &lt; ∞ and q = p/(p−1), the dual weight of positive locally integrable w is v = w⁻ᑫ⁄ᵖ, and \[w\]ₚ = sup<sub>B</sub> avg<sub>B</sub>(w)·avg<sub>B</sub>(v)ᵖ⁄ᑫ over balls B.
 
 *True by definition.* MSC 42B25 (Maximal functions, Littlewood-Paley theory). arXiv math.CA. Level 3: graduate.
 
@@ -799,7 +799,7 @@
 
 ### Maximal control extends pointwise convergence
 
-**Remember:** Control every error at once, then approximate by a dense class.
+**Remember:** The maximal operator of linear Tₙ is supₙ\|Tₙf\| pointwise, with weak L¹ bound if {supₙ\|Tₙf\| &gt; λ} has measure ≤ C‖f‖₁/λ for one C, all f ∈ L¹, and λ &gt; 0.
 
 *Makes the theorem clean to state or prove.* MSC 42B25 (Maximal functions, Littlewood-Paley theory). arXiv math.CA. Level 3: graduate.
 
@@ -817,7 +817,7 @@
 
 ### Nested cubes give sharp bounds
 
-**Remember:** Meeting dyadic cubes are nested, so the largest bad cubes are disjoint.
+**Remember:** Dyadic cubes are half-open 2ᵏ-cubes with corners in 2ᵏℤⁿ, and the dyadic maximal function at x is the sup of \|f\|-averages on dyadic cubes containing x.
 
 *True by definition. Confidence: medium.* MSC 42B25 (Maximal functions, Littlewood-Paley theory). arXiv math.CA. Level 3: graduate.
 
@@ -833,7 +833,7 @@
 
 ### The Muckenhoupt condition is exactly what weighted maximal function bounds need
 
-**Remember:** Test the maximal inequality on one cube and you get Aₚ.
+**Remember:** Positive locally integrable w is in Aₚ for 1 &lt; p &lt; ∞ if avg<sub>Q</sub>(w)·avg<sub>Q</sub>(w⁻¹ᐟ⁽ᵖ⁻¹⁾)ᵖ⁻¹ ≤ C across all cubes Q, and in A₁ if avg<sub>Q</sub>(w) ≤ C·w a.e. on each Q.
 
 *Makes the theorem clean to state or prove.* MSC 42B25 (Maximal functions, Littlewood-Paley theory). arXiv math.FA, math.CA. Level 3: graduate.
 
@@ -852,7 +852,7 @@
 
 ### Atom cancellation makes Hilbert transforms integrable
 
-**Remember:** Small atoms cancel their means, and their coefficients sum absolutely.
+**Remember:** Atoms on ℝ have integral zero, support in a bounded interval I, and bound 1/\|I\|, while atomic H¹ sums ∑cⱼaⱼ with ∑\|cⱼ\| &lt; ∞ and norm inf ∑\|cⱼ\|.
 
 *Rules out counterexamples.* MSC 42B30 (H<sup>p-spaces</sup>), 42A50. arXiv math.CA, math.FA. Level 3: graduate.
 
@@ -868,7 +868,7 @@
 
 ### Hardy atoms force zero mean
 
-**Remember:** Mean zero survives any sum that converges in the integral norm.
+**Remember:** A real H¹ atom on ℝⁿ has integral zero, support in a ball, and bound 1/vol(ball), and real H¹ consists of atomic sums ∑cⱼaⱼ with ∑\|cⱼ\| &lt; ∞.
 
 *True by definition.* MSC 42B30 (H<sup>p-spaces</sup>). arXiv math.CA. Level 3: graduate.
 
@@ -886,7 +886,7 @@
 
 ### Adjacent averages detect hidden oscillation
 
-**Remember:** Two neighboring grid intervals catch what one grid interval misses.
+**Remember:** Locally integrable f is in BMO if mean \|f − avg<sub>I</sub> f\| is bounded on all intervals, dyadic BMO checks \[k2ʲ,(k+1)2ʲ), and the adjacent bound controls equal-length dyadic mean jumps.
 
 *Rules out counterexamples.* MSC 42B35 (Function spaces arising in harmonic analysis). arXiv math.CA. Level 3: graduate.
 
@@ -904,7 +904,7 @@
 
 ### Defining polynomials by orthogonality makes the three-term recurrence a short argument
 
-**Remember:** Move the factor x across the inner product to the lower degree side.
+**Remember:** For positive μ on ℝ with infinite support and finite moments, monic orthogonal pₙ has degree n, leading coefficient 1, and ∫pₙq dμ = 0 whenever deg q &lt; n.
 
 *True by definition. Confidence: medium.* MSC 42C05 (Orthogonal functions and polynomials, general theory of nontrigonometric harmonic analysis). arXiv math.CA. Level 3: graduate.
 
@@ -920,7 +920,7 @@
 
 ### Jacobi matrices supply orthogonality measures
 
-**Remember:** The recurrence carries the first coordinate to every other coordinate.
+**Remember:** For a self-adjoint tridiagonal J on ℓ²(ℤ₊) with positive off-diagonals and all eₙ in Dom(J), its spectral measure ρ at e₁ gives Borel sets B mass ‖1<sub>B</sub>(J)e₁‖².
 
 *True by definition.* MSC 42C05 (Orthogonal functions and polynomials, general theory of nontrigonometric harmonic analysis), 47B36. arXiv math.CA. Level 3: graduate.
 
@@ -938,7 +938,7 @@
 
 ### Matched weights simplify Hilbert recurrences
 
-**Remember:** Match the weights so orthogonality erases every positive-degree mean.
+**Remember:** With Jacobi weight w(x) = (1−x)ᵅ(1+x)ᵝ for α, β &gt; −1 on \[−1,1\] and orthonormal pₙ, its weighted Hilbert transform at t ∈ (−1,1) is p.v. ∫₋₁¹ pₙ(x)w(x)/(x−t) dx.
 
 *True by definition.* MSC 42C05 (Orthogonal functions and polynomials, general theory of nontrigonometric harmonic analysis), 45E05. arXiv math.CA, math.NA. Level 3: graduate.
 
@@ -956,7 +956,7 @@
 
 ### Positive weights force simple roots
 
-**Remember:** Positive weight: a one-signed product cannot integrate to zero.
+**Remember:** Given a positive measure on ℝ with infinite support and finite moments, a monic real degree-n polynomial P is orthogonal when ∫PQ = 0 for all polynomials Q of degree &lt; n.
 
 *Rules out counterexamples.* MSC 42C05 (Orthogonal functions and polynomials, general theory of nontrigonometric harmonic analysis). arXiv math.CA. Level 3: graduate.
 
@@ -972,7 +972,7 @@
 
 ### Raising operators give Fourier eigenfunctions
 
-**Remember:** Each raising step multiplies the Fourier eigenvalue by −i.
+**Remember:** The raising operator sends h to xh − h′/(2π), and applying it n times to exp(−πx²) gives the degree-n Hermite function up to a constant factor.
 
 *True by definition.* MSC 42C05 (Orthogonal functions and polynomials, general theory of nontrigonometric harmonic analysis), 42A38. arXiv math.CA. Level 3: graduate.
 
@@ -988,7 +988,7 @@
 
 ### Defining Walsh functions as group characters makes their orthogonality automatic
 
-**Remember:** Characters of a compact group: a sign-flipping translation forces zero integral.
+**Remember:** Walsh functions are the continuous characters to the unit circle of binary sequences 𝔻 under mod-2 addition with fair-digit measure, read on \[0,1) via binary expansion.
 
 *True by definition. Confidence: medium.* MSC 42C10 (Fourier series in special orthogonal functions (Legendre polynomials, Walsh functions, etc.)), 43A40. arXiv math.CA. Level 3: graduate.
 
@@ -1004,7 +1004,7 @@
 
 ### Canonical duals keep Gabor shifts
 
-**Remember:** The inverse frame operator commutes with every lattice shift.
+**Remember:** A Gabor frame is lattice shifts gⱼ of a window g obeying A‖f‖² ≤ ∑ⱼ\|⟨f,gⱼ⟩\|² ≤ B‖f‖² for fixed 0 &lt; A ≤ B &lt; ∞, with canonical dual S⁻¹gⱼ where Sf = ∑ⱼ⟨f,gⱼ⟩gⱼ.
 
 *True by definition.* MSC 42C15 (General harmonic expansions, frames). arXiv math.FA. Level 3: graduate.
 
@@ -1020,7 +1020,7 @@
 
 ### Real phase retrieval works exactly when every split leaves a spanning part
 
-**Remember:** However you split the measurements, one side still spans.
+**Remember:** A family of vectors in ℝⁿ has the complement property when every partition of it into two parts leaves at least one part spanning ℝⁿ.
 
 *Rules out counterexamples.* MSC 42C15 (General harmonic expansions, frames), 94A12. arXiv cs.LG, math.FA. Level 3: graduate.
 
@@ -1039,7 +1039,7 @@
 
 ### Short windows flatten spectral energy
 
-**Remember:** Nonoverlapping window translates kill the nonconstant Fourier coefficients.
+**Remember:** A short window g ∈ L²(ℝ) vanishes outside an interval of length ≤ 1/P, and its periodized spectral energy is ∑ₙ\|ĝ(y+nP)\|² under kernel exp(−2πixξ).
 
 *Rules out counterexamples.* MSC 42C15 (General harmonic expansions, frames), 42A38. arXiv math.CA. Level 3: graduate.
 
@@ -1057,7 +1057,7 @@
 
 ### Zak zeros prevent Gabor frames
 
-**Remember:** At critical spacing, a Zak zero kills the lower bound.
+**Remember:** The Zak transform is Zg(x,ω) = ∑ₖ g(x−k)exp(2πikω) on \[0,1\]², and g(t−m)exp(2πint) is a Gabor frame when ∑\|⟨f, g(t−m)exp(2πint)⟩\|² lies between fixed positive multiples of ‖f‖².
 
 *Rules out counterexamples.* MSC 42C15 (General harmonic expansions, frames), 42C40. arXiv math.FA, math.CA. Level 3: graduate.
 
@@ -1073,7 +1073,7 @@
 
 ### Admissibility gives wavelet reconstruction
 
-**Remember:** An admissible wavelet gives every nonzero frequency the same total weight.
+**Remember:** A nonzero real ψ ∈ L²(ℝ) is admissible when ∫\|ψ̂(ω)\|²/\|ω\| dω &lt; ∞, and the wavelet coefficient of f at position b and scale a &gt; 0 is ⟨f, a⁻¹ᐟ²ψ((t−b)/a)⟩.
 
 *Rules out counterexamples.* MSC 42C40 (Nontrigonometric harmonic analysis involving wavelets and other special systems). arXiv math.CA, math.FA. Level 3: graduate.
 
@@ -1091,7 +1091,7 @@
 
 ### Orthogonal details build wavelet bases
 
-**Remember:** Each detail space contains exactly what the coarser space missed.
+**Remember:** For increasing closed subspaces Vⱼ with dense union and intersection {0}, the detail space Wⱼ is the orthogonal complement of Vⱼ inside Vⱼ₊₁.
 
 *True by definition.* MSC 42C40 (Nontrigonometric harmonic analysis involving wavelets and other special systems). arXiv math.FA, math.CA. Level 3: graduate.
 
@@ -1109,7 +1109,7 @@
 
 ### Smoothing counts approximate additive relations
 
-**Remember:** A short interval cannot distinguish nearly equal sums.
+**Remember:** The additive energy of a finite real set W at scale η &gt; 0 counts ordered quadruples (a,b,c,d) ∈ W⁴ with \|a+b−c−d\| ≤ η.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 42A05 (Trigonometric polynomials, inequalities, extremal problems), 11B30. arXiv math.CA, math.NT. Level 4: research.
 
@@ -1127,7 +1127,7 @@
 
 ### Fourier decay gives positive-volume sumsets
 
-**Remember:** Decay beyond half makes the self-convolution square-integrable.
+**Remember:** The Fourier dimension of compact E ⊂ ℝ is the sup of s ∈ \[0,1\] for which some probability measure μ on E has \|μ̂(ξ)\| ≤ C(1+\|ξ\|)⁻ˢᐟ² for all ξ ∈ ℝ.
 
 *Rules out counterexamples. Confidence: medium.* MSC 42A38 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type), 28A80. arXiv math.CA. Level 4: research.
 
@@ -1143,7 +1143,7 @@
 
 ### Tile counts give lattice spectra
 
-**Remember:** Dual-lattice waves are periodic, so they read the covering count.
+**Remember:** Dual L\* = {ξ : ξ·L ⊂ ℤ} is a spectrum of E if waves exp(2πiξ·x) form an orthogonal basis of L²(E), and E tiles by L if a.e. point lies in one translate E + v.
 
 *Makes the theorem clean to state or prove.* MSC 42B10 (Fourier and Fourier-Stieltjes transforms and other transforms of Fourier type), 42B05. arXiv math.CA. Level 4: research.
 
@@ -1161,7 +1161,7 @@
 
 ### Weak porosity is exactly what makes a distance weight an A₁ weight
 
-**Remember:** In every cube, near-largest holes cover a fixed fraction.
+**Remember:** E ⊂ ℝⁿ is weakly porous if for fixed c, δ ∈ (0,1), every cube Q has a max E-free dyadic subcube of volume M and disjoint E-free dyadic subcubes of volume ≥ δM covering ≥ c\|Q\|.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 42B25 (Maximal functions, Littlewood-Paley theory), 28A75. arXiv math.CA. Level 4: research.
 
@@ -1179,7 +1179,7 @@
 
 ### Gaussian modulation norms survive Fourier transformation
 
-**Remember:** The Gaussian window is its own transform; one exponent survives swapping.
+**Remember:** With kernel exp(−2πiy·ξ) and Gaussian g(t) = exp(−π\|t\|²), the modulation norm of f is the joint Lᵖ norm over (x, ξ) of the transform of f(·)g(·−x) at ξ.
 
 *True by definition.* MSC 42B35 (Function spaces arising in harmonic analysis), 42A38. arXiv math.CA. Level 4: research.
 
@@ -1197,7 +1197,7 @@
 
 ### Irrational angles determine signals up to phase
 
-**Remember:** Two reflections make a rotation, and an irrational rotation is dense.
+**Remember:** The Gaussian short-time transform is V(f)(x,ξ) = ∫f(t)exp(−π(t−x)²−2πitξ)dt, and two-line measurements record \|V(f)\| on the horizontal axis and the angle-θ line through 0.
 
 *Rules out counterexamples.* MSC 42C15 (General harmonic expansions, frames), 42A38. arXiv math.CA. Level 4: research.
 
@@ -1215,7 +1215,7 @@
 
 ### Metaplectic operators preserve Gabor frame bounds
 
-**Remember:** Transform the window and the grid together to keep the bounds.
+**Remember:** A metaplectic operator for symplectic S on ℝ²ᵈ is a unitary U on L² with Uπ(z)U⁻¹ = c(z)π(Sz) and \|c(z)\| = 1, while frame bounds A, B mean A‖f‖² ≤ ∑ⱼ\|⟨f,hⱼ⟩\|² ≤ B‖f‖².
 
 *True by definition.* MSC 42C15 (General harmonic expansions, frames). arXiv math.CA. Level 4: research.
 
@@ -1233,7 +1233,7 @@
 
 ### Frequency tiles give wavelet bases
 
-**Remember:** Dilates tile frequency space; each tile folds onto one standard cell.
+**Remember:** On a Vilenkin dual, the dilation condition partitions the dual a.e. by DᵏEⱼ, and the translation condition partitions the standard cell a.e. by digit translates of pieces of each Eⱼ.
 
 *Makes the theorem clean to state or prove.* MSC 42C40 (Nontrigonometric harmonic analysis involving wavelets and other special systems), 43A70. arXiv math.CA, math.FA. Level 4: research.
 
@@ -1251,7 +1251,7 @@
 
 ### Matching grids cancel wavelet moments
 
-**Remember:** Matching moments cancel when the fine grid subtracts the coarse grid.
+**Remember:** For width-m de la Vallée Poussin bases Bⱼ on 3n and Cₗ on n Chebyshev zeros xₗ, the wavelet at off-coarse node yⱼ is ψⱼ = Bⱼ − ∑ₗ Cₗ(yⱼ)Bᵢ₍ₗ₎, where xₗ is node i(l).
 
 *True by definition.* MSC 42C40 (Nontrigonometric harmonic analysis involving wavelets and other special systems), 41A10. arXiv math.NA. Level 4: research.
 

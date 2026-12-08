@@ -1,6 +1,6 @@
 ### The intersection definition makes the convex hull the smallest convex set
 
-**Remember:** Intersect every convex set containing X; the result sits inside each.
+**Remember:** Intersecting every convex set containing X gives the convex hull of X.
 
 *True by definition.* MSC 52A05 (Convex sets without dimension restrictions (aspects of convex geometry)), 52A20. arXiv math.MG. Level 1: early undergraduate.
 
@@ -18,7 +18,7 @@
 
 ### A nondecreasing outer function keeps convex compositions convex
 
-**Remember:** An order-keeping outer function passes the inner chord bound outward.
+**Remember:** A nondecreasing convex function never decreases as inputs grow and keeps its graph on or below every chord.
 
 *Rules out counterexamples.* MSC 52A41 (Convex functions and convex programs in convex geometry). arXiv math.OC. Level 1: early undergraduate.
 
@@ -36,7 +36,7 @@
 
 ### Epigraphs turn Jensen’s inequality into closure under averages
 
-**Remember:** Average points on the graph and stay above it.
+**Remember:** The epigraph of f on D is all (x, t) with x ∈ D and t ≥ f(x), and f is convex when this epigraph contains the segment between any two of its points.
 
 *True by definition.* MSC 52A41 (Convex functions and convex programs in convex geometry). arXiv math.OC. Level 1: early undergraduate.
 
@@ -54,7 +54,7 @@
 
 ### Triangular faces make Euler’s edge bound an equality
 
-**Remember:** Three sides per face turn Euler’s bound into an exact count.
+**Remember:** A simplicial 3D convex polytope is the convex hull of finitely many points whose faces are all triangles.
 
 *True by definition.* MSC 52B05 (Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)), 52B10. arXiv math.MG. Level 1: early undergraduate.
 
@@ -70,7 +70,7 @@
 
 ### Inclusive trapezoids simplify prismatoid faces
 
-**Remember:** A parallelogram still has a pair of parallel sides.
+**Remember:** An inclusive trapezoid is a convex quadrilateral with at least one pair of parallel sides, which includes parallelograms.
 
 *Makes the theorem clean to state or prove.* MSC 52B10 (Three-dimensional polytopes), 97G40. arXiv math.MG, math.HO. Level 1: early undergraduate.
 
@@ -91,7 +91,7 @@ a parallelogram.”
 
 ### A regular tetrahedron realizes every permutation of four vertices
 
-**Remember:** Permute coordinates to permute the tetrahedron’s vertices.
+**Remember:** The coordinate model of the regular tetrahedron uses the four unit coordinate vectors in ℝ⁴, whose coordinates sum to 1 and pairwise distances equal √2.
 
 *True by definition.* MSC 52B15 (Symmetry properties of polytopes), 20H15. arXiv math.GR, math.MG. Level 1: early undergraduate.
 
@@ -107,7 +107,7 @@ a parallelogram.”
 
 ### Signed coordinate permutations give all cube symmetries
 
-**Remember:** Permute the three axes, then choose their signs.
+**Remember:** The coordinate cube \[−1, 1\]³ has face centers ±e₁, ±e₂, ±e₃, and a signed coordinate permutation reorders its coordinates while flipping any subset of signs.
 
 *True by definition.* MSC 52B15 (Symmetry properties of polytopes), 20H15. arXiv math.GR, math.MG. Level 1: early undergraduate.
 
@@ -123,7 +123,7 @@ a parallelogram.”
 
 ### Pick's formula needs simple polygons, since each hole adds one
 
-**Remember:** One boundary, no holes: area is i + b/2 − 1.
+**Remember:** A simple lattice polygon is bounded by a single non-self-intersecting closed polygonal path with integer vertices, leaving no holes.
 
 *Rules out counterexamples.* MSC 52B20 (Lattice polytopes in convex geometry (including relations with commutative algebra and algebraic geometry)), 51M25. arXiv math.MG, math.CO. Level 1: early undergraduate.
 
@@ -141,7 +141,7 @@ a parallelogram.”
 
 ### Centering slices preserves area without increasing perimeter
 
-**Remember:** Slide slices to preserve area, then average edges to save length.
+**Remember:** Steiner symmetrization of a convex polygon about a line centers each perpendicular slice on that line without changing its length.
 
 *Makes the theorem clean to state or prove.* MSC 52A10 (Convex sets in 2 dimensions (including convex curves)), 52A40. arXiv math.MG. Level 2: later undergraduate.
 
@@ -159,7 +159,7 @@ a parallelogram.”
 
 ### Support-function width gives perimeter π times the constant width
 
-**Remember:** Opposite support values add to the same width in every direction.
+**Remember:** A planar convex body K has constant width w if its width h(u) + h(−u) between perpendicular support lines equals w for every direction u, where h(u) = max{x·u ∣ x ∈ K}.
 
 *True by definition.* MSC 52A10 (Convex sets in 2 dimensions (including convex curves)), 52A38. arXiv math.MG. Level 2: later undergraduate.
 
@@ -175,7 +175,7 @@ a parallelogram.”
 
 ### A nearest point supplies a strict separating hyperplane
 
-**Remember:** The line to the nearest point gives the separating normal.
+**Remember:** The normal cone of a convex set C at p consists of vectors v with v·(z − p) ≤ 0 for all z ∈ C, so z ↦ v·z maximizes at p.
 
 *True by definition.* MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)), 90C25. arXiv math.OC. Level 2: later undergraduate.
 
@@ -191,7 +191,7 @@ a parallelogram.”
 
 ### Allowing zero weights makes compact convex hulls compact
 
-**Remember:** Zero weights let every average use the same compact space.
+**Remember:** The convex hull of X ⊆ ℝᵈ comprises all finite sums ∑ᵢλᵢxᵢ with xᵢ ∈ X, λᵢ ≥ 0, and ∑ᵢλᵢ = 1, where zero weights are permitted.
 
 *Makes the theorem clean to state or prove.* MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)). arXiv math.MG. Level 2: later undergraduate.
 
@@ -209,7 +209,7 @@ a parallelogram.”
 
 ### Compactness keeps disjoint convex sets strictly apart
 
-**Remember:** A compact set cannot approach a disjoint closed set at infinity.
+**Remember:** A linear function separates two sets with a gap when its values on one exceed those on the other by at least a fixed positive constant.
 
 *Rules out counterexamples.* MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)), 90C25. arXiv math.OC. Level 2: later undergraduate.
 
@@ -225,7 +225,7 @@ a parallelogram.”
 
 ### Directions at infinity detect exactly when convex sets are unbounded
 
-**Remember:** A direction you can travel forever from every point.
+**Remember:** The recession cone of a convex set C is the directions v you can travel forever from any point, satisfying x + sv ∈ C for all x ∈ C and s ≥ 0.
 
 *Makes the theorem clean to state or prove.* MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)). arXiv math.MG. Level 2: later undergraduate.
 
@@ -241,7 +241,7 @@ a parallelogram.”
 
 ### Keeping the origin makes taking polars twice recover a set
 
-**Remember:** A second polar recovers the closed hull with zero included.
+**Remember:** The one-sided polar of a Euclidean set A is the set of y with x·y ≤ 1 for all x ∈ A, an intersection of closed half-spaces containing the origin.
 
 *Rules out counterexamples.* MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)). arXiv math.MG. Level 2: later undergraduate.
 
@@ -257,7 +257,7 @@ a parallelogram.”
 
 ### Polarity ignores convex combinations
 
-**Remember:** An upper bound on generators is the same bound on their averages.
+**Remember:** A vector y lies in the one-sided polar of a Euclidean set A precisely when x·y ≤ 1 holds for every x ∈ A.
 
 *True by definition.* MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)). arXiv math.MG. Level 2: later undergraduate.
 
@@ -273,7 +273,7 @@ a parallelogram.”
 
 ### Polarity swaps closed convex hulls of unions with intersections
 
-**Remember:** A union pools the inequalities, so the polar intersects their solution sets.
+**Remember:** The polar of a set A in Euclidean space consists of all vectors y satisfying x·y ≤ 1 for every x in A.
 
 *Makes the theorem clean to state or prove.* MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)). arXiv math.MG. Level 2: later undergraduate.
 
@@ -289,7 +289,7 @@ a parallelogram.”
 
 ### Radial projection identifies convex boundaries with spheres
 
-**Remember:** Every ray from inside meets the boundary once.
+**Remember:** Radial projection from an interior point p of a convex set maps each boundary point x to its unit direction (x − p)/‖x − p‖.
 
 *Makes the theorem clean to state or prove.* MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)). arXiv math.MG. Level 2: later undergraduate.
 
@@ -305,7 +305,7 @@ a parallelogram.”
 
 ### Relative interior gives every nonempty convex set an inside
 
-**Remember:** Look for an inside in the space the set actually spans.
+**Remember:** The relative interior of a set consists of its points with a neighborhood in its affine hull contained in the set.
 
 *Rules out counterexamples.* MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)). arXiv math.MG. Level 2: later undergraduate.
 
@@ -321,7 +321,7 @@ a parallelogram.”
 
 ### Support values determine a closed convex set
 
-**Remember:** One support bound per direction recovers the whole closed set.
+**Remember:** The support function of a set C maps each direction u to the least upper bound of u·x over x in C, possibly +∞.
 
 *Makes the theorem clean to state or prove.* MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)). arXiv math.MG. Level 2: later undergraduate.
 
@@ -337,7 +337,7 @@ a parallelogram.”
 
 ### The intersection definition makes the convex hull smallest
 
-**Remember:** The intersection of all candidates lies inside each candidate.
+**Remember:** The convex hull of a nonempty set X is the intersection of all convex sets containing X.
 
 *True by definition.* MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)), 52A05. arXiv math.MG. Level 2: later undergraduate.
 
@@ -357,7 +357,7 @@ a parallelogram.”
 
 ### The segment definition makes faces of faces faces
 
-**Remember:** A face swallows any segment it touches inside; apply that twice.
+**Remember:** A face of a convex set C is a convex subset containing both endpoints of any segment of C it meets strictly inside; an exposed face maximizes a linear function on C.
 
 *True by definition.* MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)). arXiv math.MG, math.OC. Level 2: later undergraduate.
 
@@ -375,7 +375,7 @@ a parallelogram.”
 
 ### Scaling an origin-symmetric convex body gives a norm
 
-**Remember:** The gauge measures how far you must enlarge the unit body.
+**Remember:** For a compact convex set K with 0 in its interior, the gauge of x is the smallest t ≥ 0 such that x ∈ tK.
 
 *Rules out counterexamples.* MSC 52A21 (Convexity and finite-dimensional Banach spaces (including special norms, zonoids, etc.) (aspects of convex geometry)), 52A20. arXiv math.MG. Level 2: later undergraduate.
 
@@ -391,7 +391,7 @@ a parallelogram.”
 
 ### Ball bodies survive double polarity
 
-**Remember:** Apply ball polarity twice to recover the ball hull.
+**Remember:** The radius-r polar of a set is the centers of all closed radius-r balls containing it, and a radius-r ball body is an intersection of such balls.
 
 *Rules out counterexamples.* MSC 52A30 (Variants of convex sets (star-shaped, (m, n)-convex, etc.)). arXiv math.MG. Level 2: later undergraduate.
 
@@ -409,7 +409,7 @@ a parallelogram.”
 
 ### Half-planes make guard kernels convex
 
-**Remember:** A guard must stay on the inward side of every edge.
+**Remember:** The kernel of a simple polygon intersects the closed half-planes left of its counterclockwise edges; two points see each other if their segment lies in the closed polygon.
 
 *True by definition.* MSC 52A30 (Variants of convex sets (star-shaped, (m, n)-convex, etc.)). arXiv cs.CG. Level 2: later undergraduate.
 
@@ -427,7 +427,7 @@ a parallelogram.”
 
 ### A compact member keeps infinite Helly intersections from escaping
 
-**Remember:** One compact member gives all the intersections a place to stay.
+**Remember:** A compact member of a family of sets in ℝᵈ is a member set K that is closed and bounded.
 
 *Rules out counterexamples.* MSC 52A35 (Helly-type theorems and geometric transversal theory), 52A20. arXiv math.MG. Level 2: later undergraduate.
 
@@ -443,7 +443,7 @@ a parallelogram.”
 
 ### Minimal empty families turn Helly’s theorem into one Radon step
 
-**Remember:** Delete each set once, then let Radon join the witnesses.
+**Remember:** A minimal empty-intersection family has no common point overall, yet removing any single set leaves a point common to the rest.
 
 *Makes the theorem clean to state or prove.* MSC 52A35 (Helly-type theorems and geometric transversal theory), 52A20. arXiv math.MG. Level 2: later undergraduate.
 
@@ -461,7 +461,7 @@ a parallelogram.”
 
 ### Zero weights show why Helly needs d plus one sets
 
-**Remember:** Any missing zero leaves a coordinate free to be one.
+**Remember:** The standard d-simplex is the points with d + 1 nonnegative coordinates summing to 1, and each facet sets one coordinate to 0.
 
 *Makes the theorem clean to state or prove.* MSC 52A35 (Helly-type theorems and geometric transversal theory), 52B05. arXiv math.MG. Level 2: later undergraduate.
 
@@ -477,7 +477,7 @@ a parallelogram.”
 
 ### Fewest nonzero weights give Carathéodory’s bound
 
-**Remember:** Choose the fewest weights, then use a dependence to drop one.
+**Remember:** The convex hull of a set consists of all finite weighted averages of its points using nonnegative weights summing to 1.
 
 *Makes the theorem clean to state or prove.* MSC 52A37 (Other problems of combinatorial convexity), 52A20. arXiv math.MG. Level 2: later undergraduate.
 
@@ -493,7 +493,7 @@ a parallelogram.”
 
 ### General position makes Radon partitions unique
 
-**Remember:** One line of dependences gives one sign pattern, so one split.
+**Remember:** Points in ℝᵈ are in general position when no d + 1 have an affine dependence, a nonzero weight list with zero sum and zero weighted point sum.
 
 *Rules out counterexamples.* MSC 52A37 (Other problems of combinatorial convexity), 52C35. arXiv cs.CG. Level 2: later undergraduate.
 
@@ -519,7 +519,7 @@ a parallelogram.”
 
 ### In a two-distance set, smaller-diameter pieces are exactly cliques
 
-**Remember:** Short distances are edges, and smaller pieces are cliques.
+**Remember:** A two-distance set is a finite set with two pairwise distances whose graph joins shorter-distance pairs, and its Borsuk number is its fewest smaller-diameter parts.
 
 *True by definition.* MSC 52A37 (Other problems of combinatorial convexity), 05C69. arXiv math.CO, math.MG. Level 2: later undergraduate.
 
@@ -537,7 +537,7 @@ a parallelogram.”
 
 ### Signed affine weights give Radon’s partition
 
-**Remember:** Move the negative weights across to get two equal averages.
+**Remember:** An affine dependence of points is a non-all-zero list of weights having zero sum and zero weighted sum of the points.
 
 *Makes the theorem clean to state or prove.* MSC 52A37 (Other problems of combinatorial convexity), 52A20. arXiv math.MG. Level 2: later undergraduate.
 
@@ -555,7 +555,7 @@ a parallelogram.”
 
 ### Signed face projections cancel
 
-**Remember:** Front shadows and back shadows have equal area and opposite signs.
+**Remember:** The vector area of a face is its area times its outward unit normal, projecting along a direction to the signed shadow area.
 
 *True by definition.* MSC 52A38 (Length, area, volume and convex sets (aspects of convex geometry)). arXiv math.MG. Level 2: later undergraduate.
 
@@ -571,7 +571,7 @@ a parallelogram.”
 
 ### Strong convexity is ordinary convexity after subtracting a quadratic
 
-**Remember:** Subtract the required curvature and test what remains.
+**Remember:** For m &gt; 0, a function f on a convex Euclidean domain is m-strongly convex if f(θx+(1−θ)y) ≤ θf(x)+(1−θ)f(y)−(m/2)θ(1−θ)‖x−y‖² for all domain x, y and θ ∈ \[0,1\].
 
 *True by definition.* MSC 52A41 (Convex functions and convex programs in convex geometry), 90C25. arXiv math.OC. Level 2: later undergraduate.
 
@@ -589,7 +589,7 @@ a parallelogram.”
 
 ### Counting the empty face and the whole polytope makes faces a lattice
 
-**Remember:** Count the empty set and the whole; every pair meets and joins.
+**Remember:** A face of a convex polytope P is either the empty set or the set where some linear function attains its maximum on P.
 
 *Rules out counterexamples.* MSC 52B05 (Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)), 06A07. arXiv math.MG, math.CO. Level 2: later undergraduate.
 
@@ -608,7 +608,7 @@ a parallelogram.”
 
 ### Diamond rules exclude branching edges
 
-**Remember:** Skip one rank and exactly two faces fill the gap.
+**Remember:** An abstract polyhedron ranks vertices 0, edges 1, polygons 2, and whole 3, with the diamond rule placing two faces between comparable faces two ranks apart.
 
 *Rules out counterexamples.* MSC 52B05 (Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)). arXiv math.MG. Level 2: later undergraduate.
 
@@ -624,7 +624,7 @@ a parallelogram.”
 
 ### Extreme points give a polytope its unique minimal generating set
 
-**Remember:** A true corner cannot be averaged away.
+**Remember:** A polytope is the convex hull of finitely many points, whose vertices are extreme points lying strictly between no two distinct polytope points.
 
 *Makes the theorem clean to state or prove.* MSC 52B05 (Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)), 52A20. arXiv math.MG. Level 2: later undergraduate.
 
@@ -642,7 +642,7 @@ a parallelogram.”
 
 ### Reversing face inclusion swaps simple and simplicial polytopes
 
-**Remember:** A vertex with d facets becomes a facet with d vertices.
+**Remember:** A d-dimensional polytope is simple when d facets of dimension d − 1 meet at each vertex, and simplicial when each facet contains d vertices.
 
 *True by definition.* MSC 52B05 (Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)), 52B11. arXiv math.MG. Level 2: later undergraduate.
 
@@ -658,7 +658,7 @@ a parallelogram.”
 
 ### The moment curve exposes small vertex sets as faces
 
-**Remember:** On the moment curve, polynomials of degree d are affine functions.
+**Remember:** For d ≥ 2, a cyclic d-polytope is the convex hull of at least d + 1 distinct points (t, t², …, tᵈ) on the moment curve.
 
 *Makes the theorem clean to state or prove.* MSC 52B05 (Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)), 52B11. arXiv math.MG. Level 2: later undergraduate.
 
@@ -674,7 +674,7 @@ a parallelogram.”
 
 ### Cauchy's rigidity theorem needs the polyhedra to be convex
 
-**Remember:** A convex polyhedron cannot have a dent that pops in and out.
+**Remember:** A convex polyhedron contains every segment between its points; two polyhedra are combinatorially equivalent if a face bijection preserves inclusion both ways.
 
 *Rules out counterexamples.* MSC 52B10 (Three-dimensional polytopes), 52C25. arXiv math.MG. Level 2: later undergraduate.
 
@@ -692,7 +692,7 @@ a parallelogram.”
 
 ### Projection through one facet draws polytope graphs without crossings
 
-**Remember:** Look through one face and draw what lies behind it.
+**Remember:** A Schlegel diagram projects a convex polytope's boundary onto one facet from a point outside that facet's half-space and strictly inside all others.
 
 *Makes the theorem clean to state or prove.* MSC 52B10 (Three-dimensional polytopes), 52B35, 52B05. arXiv math.MG. Level 2: later undergraduate.
 
@@ -708,7 +708,7 @@ a parallelogram.”
 
 ### Boundedness makes finite half-space intersections finite convex hulls
 
-**Remember:** A finite convex hull cannot contain an infinite ray.
+**Remember:** A polytope is a bounded intersection of finitely many closed half-spaces, so it contains no infinite ray.
 
 *Rules out counterexamples.* MSC 52B11 (n-dimensional polytopes), 52B05. arXiv math.MG. Level 2: later undergraduate.
 
@@ -724,7 +724,7 @@ a parallelogram.”
 
 ### Finite convex hulls make affine images of polytopes polytopes
 
-**Remember:** Affine maps send hulls of points to hulls of their images.
+**Remember:** A polytope is the convex hull of finitely many points, the set of their weighted averages with nonnegative weights summing to 1.
 
 *True by definition.* MSC 52B11 (n-dimensional polytopes), 52B55. arXiv math.CO, math.MG. Level 2: later undergraduate.
 
@@ -740,7 +740,7 @@ a parallelogram.”
 
 ### Half-space intersections make polytope intersections and slices polytopes
 
-**Remember:** Intersecting polytopes just pools their lists of inequalities.
+**Remember:** A polytope is a nonempty bounded intersection of finitely many closed half-spaces defined by weak linear inequalities.
 
 *True by definition.* MSC 52B11 (n-dimensional polytopes), 52B55. arXiv math.CO, math.MG. Level 2: later undergraduate.
 
@@ -756,7 +756,7 @@ a parallelogram.”
 
 ### Vertex and inequality descriptions give short checks for polytope membership
 
-**Remember:** A weighted combination proves membership, and one failed inequality proves nonmembership.
+**Remember:** A convex polytope's vertex description is the weighted averages of its vertices; its inequality description is the bounded solution set of finitely many weak linear inequalities.
 
 *True by definition.* MSC 52B11 (n-dimensional polytopes), 90C05. arXiv math.OC, math.CO. Level 2: later undergraduate.
 
@@ -772,7 +772,7 @@ a parallelogram.”
 
 ### Zonohedra defined as segment sums are closed under addition
 
-**Remember:** To add zonohedra, put all their generating segments in one sum.
+**Remember:** A zonohedron is a three-dimensional Minkowski sum of finitely many line segments, formed by adding one point from each segment.
 
 *True by definition.* MSC 52B12 (Special polytopes (linear programming, centrally symmetric, etc.)), 52B11. arXiv math.MG, math.CO. Level 2: later undergraduate.
 
@@ -788,7 +788,7 @@ a parallelogram.”
 
 ### Flags count the symmetries of every Platonic solid
 
-**Remember:** Each edge belongs to four flags, and each flag names one symmetry.
+**Remember:** A flag is a nested vertex, edge, and face triple, and a solid is flag-transitive if its symmetries carry any flag to any other.
 
 *True by definition.* MSC 52B15 (Symmetry properties of polytopes), 20H15. arXiv math.GR, math.MG. Level 2: later undergraduate.
 
@@ -806,7 +806,7 @@ a parallelogram.”
 
 ### Regularity by flag symmetry makes dual polytopes regular
 
-**Remember:** Regularity moves any flag to any other, and polarity reverses each flag.
+**Remember:** A flag has one nested face per dimension; a full-dimensional convex polytope is regular if symmetries map any flag to any, with polar dual {y : x·y ≤ 1 for all x in it}.
 
 *True by definition.* MSC 52B15 (Symmetry properties of polytopes), 51M20. arXiv math.MG, math.CO. Level 2: later undergraduate.
 
@@ -822,7 +822,7 @@ a parallelogram.”
 
 ### Taking the polar leaves a centered polyhedron’s symmetry group unchanged
 
-**Remember:** A polar is built from dot products, which rotations and reflections keep.
+**Remember:** The polar of a convex polyhedron containing the origin is all vectors y with x·y ≤ 1 for every point x of the polyhedron.
 
 *True by definition.* MSC 52B15 (Symmetry properties of polytopes), 20H15. arXiv math.GR, math.MG. Level 2: later undergraduate.
 
@@ -838,7 +838,7 @@ a parallelogram.”
 
 ### Empty lattice triangles give the smallest possible area
 
-**Remember:** An empty triangle is half a parallelogram with no extra points.
+**Remember:** An empty lattice triangle has three noncollinear ℤ² vertices with no other ℤ² points inside or on edges, and is unimodular if two vertex edge vectors form a ℤ² basis.
 
 *True by definition.* MSC 52B20 (Lattice polytopes in convex geometry (including relations with commutative algebra and algebraic geometry)), 52A10. arXiv math.MG. Level 2: later undergraduate.
 
@@ -854,7 +854,7 @@ a parallelogram.”
 
 ### Lattice edge lengths make the planar lattice count quadratic
 
-**Remember:** The gcd of an edge’s coordinate changes counts its lattice steps.
+**Remember:** A lattice polygon has integer vertices, and an edge's lattice length is the gcd of its coordinate changes \|a\| and \|b\|.
 
 *Makes the theorem clean to state or prove.* MSC 52B20 (Lattice polytopes in convex geometry (including relations with commutative algebra and algebraic geometry)), 52A10. arXiv math.MG. Level 2: later undergraduate.
 
@@ -870,7 +870,7 @@ a parallelogram.”
 
 ### Order volumes count linear extensions
 
-**Remember:** Sort the coordinates and each valid order gets one equal piece.
+**Remember:** The order polytope of a finite poset P holds order-preserving maps P → \[0,1\], and linear extensions are total orders preserving P.
 
 *True by definition.* MSC 52B20 (Lattice polytopes in convex geometry (including relations with commutative algebra and algebraic geometry)). arXiv math.CO. Level 2: later undergraduate.
 
@@ -888,7 +888,7 @@ a parallelogram.”
 
 ### Unimodular pieces count lattice volume
 
-**Remember:** Edges forming a lattice basis give one unit of normalized volume.
+**Remember:** A lattice simplex is unimodular if edges from one vertex form a basis of their span's lattice, normalized to volume 1 in full dimension.
 
 *True by definition.* MSC 52B20 (Lattice polytopes in convex geometry (including relations with commutative algebra and algebraic geometry)). arXiv math.CO. Level 2: later undergraduate.
 
@@ -906,7 +906,7 @@ a parallelogram.”
 
 ### Valuing the Dehn invariant in a tensor product makes dissection invariance automatic
 
-**Remember:** Length times angle, forgetting rational multiples of π.
+**Remember:** The Dehn invariant of a polyhedron sums edge length ⊗ dihedral angle over its edges in ℝ ⊗ (ℝ/2πℚ) over ℤ, zeroing rational multiples of π.
 
 *Makes the theorem clean to state or prove.* MSC 52B45 (Dissections and valuations (Hilbert's third problem, etc.)), 51M20. arXiv math.MG, math.CO. Level 2: later undergraduate.
 
@@ -925,7 +925,7 @@ a parallelogram.”
 
 ### Defining polyhedra as spheres with disk faces saves Euler's formula
 
-**Remember:** Euler's formula counts spheres built from polygons, not every flat-faced solid.
+**Remember:** Here a polyhedron is a solid with a spherical surface finitely partitioned into vertices, edges, and polygon faces homeomorphic to disks.
 
 *Rules out counterexamples.* MSC 52B70 (Polyhedral manifolds), 52B05. arXiv math.MG, math.GT. Level 2: later undergraduate.
 
@@ -943,7 +943,7 @@ a parallelogram.”
 
 ### Closed bodies keep Minkowski’s lattice point at equality
 
-**Remember:** At the volume threshold, the lattice point may sit on the boundary.
+**Remember:** A convex body is a compact convex set with nonempty interior, hence closed and containing its boundary.
 
 *Rules out counterexamples.* MSC 52C07 (Lattices and convex bodies in n dimensions (aspects of discrete geometry)), 52A20. arXiv math.MG. Level 2: later undergraduate.
 
@@ -959,7 +959,7 @@ a parallelogram.”
 
 ### Half-open parallelepipeds make lattice translates tile space without overlaps
 
-**Remember:** Each coordinate splits into an integer and a remainder in \[0,1).
+**Remember:** The half-open parallelepiped of a lattice basis b₁, …, bₙ consists of all ∑ cᵢbᵢ with every coefficient cᵢ in \[0, 1).
 
 *True by definition. Confidence: medium.* MSC 52C07 (Lattices and convex bodies in n dimensions (aspects of discrete geometry)), 11H06. arXiv math.MG, math.NT. Level 2: later undergraduate.
 
@@ -975,7 +975,7 @@ a parallelogram.”
 
 ### Origin symmetry turns lattice differences into points of the body
 
-**Remember:** A symmetric convex body contains the differences of its half-size copy.
+**Remember:** An origin-symmetric convex body is a compact convex set with nonempty interior containing −x whenever it contains x.
 
 *Rules out counterexamples.* MSC 52C07 (Lattices and convex bodies in n dimensions (aspects of discrete geometry)), 52A20. arXiv math.MG. Level 2: later undergraduate.
 
@@ -991,7 +991,7 @@ a parallelogram.”
 
 ### Hole-free triangulations have tree duals
 
-**Remember:** Every diagonal cuts the polygon in two, so no cycles.
+**Remember:** A simple polygon's triangulation splits a non-crossing closed chain into triangles on its vertices, whose dual graph joins edge-sharing triangles.
 
 *Rules out counterexamples.* MSC 52C20 (Tilings in 2 dimensions (aspects of discrete geometry)). arXiv cs.CG. Level 2: later undergraduate.
 
@@ -1007,7 +1007,7 @@ a parallelogram.”
 
 ### Power diagrams are Voronoi slices
 
-**Remember:** One added height turns each weight into a squared distance.
+**Remember:** The power diagram of finitely many sites p with real weights wₚ assigns each point x to the sites minimizing ‖x − p‖² − wₚ.
 
 *True by definition.* MSC 52C22 (Tilings in n dimensions (aspects of discrete geometry)). arXiv cs.CG. Level 2: later undergraduate.
 
@@ -1025,7 +1025,7 @@ a parallelogram.”
 
 ### Power weights preserve flat boundaries
 
-**Remember:** Power is a squared distance minus a weight, so ‖x‖² cancels.
+**Remember:** For finitely many distinct Euclidean sites with real weights w, a site p's power cell holds all x minimizing ‖x − p‖² − w.
 
 *True by definition.* MSC 52C22 (Tilings in n dimensions (aspects of discrete geometry)). arXiv cs.CG. Level 2: later undergraduate.
 
@@ -1043,7 +1043,7 @@ a parallelogram.”
 
 ### Voronoi cells as half-space intersections are convex polyhedra by definition
 
-**Remember:** Each other site contributes one linear inequality.
+**Remember:** Among finitely many distinct sites, p's Voronoi cell intersects the closed half-spaces on p's side of each perpendicular bisector with another site.
 
 *True by definition.* MSC 52C22 (Tilings in n dimensions (aspects of discrete geometry)), 52B11. arXiv math.MG, cs.CG. Level 2: later undergraduate.
 
@@ -1059,7 +1059,7 @@ a parallelogram.”
 
 ### Closed disks prevent Gabriel crossings
 
-**Remember:** Count points on the rim to stop crossings.
+**Remember:** The closed-disk Gabriel graph joins two sites when the closed disk with their segment as diameter holds no other site.
 
 *Rules out counterexamples.* MSC 52C45 (Combinatorial complexity of geometric structures). arXiv cs.CG. Level 2: later undergraduate.
 
@@ -1077,7 +1077,7 @@ a parallelogram.”
 
 ### Neighborhood graphs contain minimum trees
 
-**Remember:** A third site closer to both ends gives a cheaper link.
+**Remember:** The relative neighborhood graph joins two sites unless a third site is strictly closer to both than they are to each other.
 
 *Rules out counterexamples.* MSC 52C45 (Combinatorial complexity of geometric structures). arXiv cs.CG. Level 2: later undergraduate.
 
@@ -1095,7 +1095,7 @@ a parallelogram.”
 
 ### Anti-exchange gives unique generators
 
-**Remember:** If two outside points cannot trade places, the smallest generator is unique.
+**Remember:** A convex geometry is an enlarging, monotone, idempotent closure cl on a finite set with cl(∅) = ∅ where distinct x, y ∉ closed C with y ∈ cl(C∪{x}) bar x ∈ cl(C∪{y}).
 
 *Rules out counterexamples.* MSC 52A01 (Axiomatic and generalized convexity). arXiv math.CO. Level 3: graduate.
 
@@ -1113,7 +1113,7 @@ a parallelogram.”
 
 ### Nondegenerate equilibria satisfy Euler’s formula
 
-**Remember:** Nondegenerate means no flat direction at any equilibrium.
+**Remember:** For a smooth convex body and interior c, equilibria are boundary critical points of squared distance from c, nondegenerate when the local Hessian has no zero eigenvalue.
 
 *Rules out counterexamples.* MSC 52A15 (Convex sets in 3 dimensions (including convex surfaces)). arXiv math.MG. Level 3: graduate.
 
@@ -1131,7 +1131,7 @@ a parallelogram.”
 
 ### Recession directions guard closed sums
 
-**Remember:** Summands escape to infinity only along opposite recession directions.
+**Remember:** A recession direction d of a set S keeps x + td in S for every x ∈ S and t ≥ 0, and on nonempty closed convex sets one point's ray suffices.
 
 *Rules out counterexamples.* MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)), 49J53. arXiv math.OC. Level 3: graduate.
 
@@ -1147,7 +1147,7 @@ a parallelogram.”
 
 ### Support functions turn set addition into ordinary addition
 
-**Remember:** Add sets by adding their support values in each direction.
+**Remember:** For nonempty A ⊆ ℝⁿ, the support function h(A, x) is sup⟨x, a⟩ over a ∈ A, while the Minkowski sum A + B is all sums a + b for a ∈ A, b ∈ B.
 
 *True by definition.* MSC 52A20 (Convex sets in n dimensions (including convex hypersurfaces)), 52A41. arXiv math.MG. Level 3: graduate.
 
@@ -1163,7 +1163,7 @@ a parallelogram.”
 
 ### Support functions give Blaschke selection
 
-**Remember:** Hausdorff distance is the largest gap between support functions.
+**Remember:** A nonempty compact convex set's support function gives its max dot product per unit direction, and Hausdorff distance is the least r putting each within r of the other.
 
 *Makes the theorem clean to state or prove.* MSC 52A27 (Approximation by convex sets). arXiv math.MG. Level 3: graduate.
 
@@ -1179,7 +1179,7 @@ a parallelogram.”
 
 ### Separation rules out flat transversals
 
-**Remember:** A flat meeting every hull makes the hulls of two groups meet.
+**Remember:** A family of k nonempty compact sets in ℝᵈ is well-separated when every split into two nonempty subfamilies lies on opposite open sides of some hyperplane.
 
 *Makes the theorem clean to state or prove.* MSC 52A35 (Helly-type theorems and geometric transversal theory). arXiv cs.CG, math.MG. Level 3: graduate.
 
@@ -1197,7 +1197,7 @@ a parallelogram.”
 
 ### Polynomial coefficients make mixed volume linear under Minkowski addition
 
-**Remember:** Mixed volume is the coefficient that uses each body's weight once.
+**Remember:** For convex bodies K₁, …, Kₙ in ℝⁿ, their mixed volume is the coefficient of t₁⋯tₙ divided by n! in the volume polynomial of t₁K₁ + ⋯ + tₙKₙ for tᵢ ≥ 0.
 
 *True by definition.* MSC 52A39 (Mixed volumes and related topics in convex geometry). arXiv math.MG. Level 3: graduate.
 
@@ -1213,7 +1213,7 @@ a parallelogram.”
 
 ### Polytope projection bodies are zonotopes
 
-**Remember:** Each facet contributes the support function of one segment.
+**Remember:** A convex body's projection body in ℝᵈ is the convex body whose support value in unit direction u is the (d−1)-volume of its shadow on the hyperplane perpendicular to u.
 
 *True by definition.* MSC 52A39 (Mixed volumes and related topics in convex geometry). arXiv math.MG. Level 3: graduate.
 
@@ -1231,7 +1231,7 @@ a parallelogram.”
 
 ### Steiner coefficients give quermassintegrals their scaling law and rigid-motion invariance
 
-**Remember:** The volume of a thickened body determines every coefficient.
+**Remember:** In ℝⁿ, a convex body K's quermassintegral Wⱼ(K) is the tʲ coefficient divided by n-choose-j in the polynomial volume within distance t ≥ 0 of K.
 
 *True by definition.* MSC 52A39 (Mixed volumes and related topics in convex geometry), 52A22. arXiv math.MG. Level 3: graduate.
 
@@ -1247,7 +1247,7 @@ a parallelogram.”
 
 ### Surface area measures give the Minkowski problem an exact answer
 
-**Remember:** Prescribe how much boundary faces each direction.
+**Remember:** The surface area measure of any convex body K assigns each set of unit vectors the area of K's boundary whose outer normals lie in it.
 
 *Makes the theorem clean to state or prove.* MSC 52A39 (Mixed volumes and related topics in convex geometry), 35J96. arXiv math.MG, math.AP. Level 3: graduate.
 
@@ -1265,7 +1265,7 @@ a parallelogram.”
 
 ### John’s contacts bound symmetric bodies
 
-**Remember:** Weighted contact directions measure every squared length.
+**Remember:** A zero-symmetric convex body is in John's position when the unit ball is its largest-volume inscribed ellipsoid, with boundary unit vectors as contact vectors.
 
 *True by definition.* MSC 52A40 (Inequalities and extremum problems involving convexity in convex geometry). arXiv math.MG. Level 3: graduate.
 
@@ -1283,7 +1283,7 @@ a parallelogram.”
 
 ### Surface area as an outer volume derivative gives the isoperimetric inequality
 
-**Remember:** The change in volume under thickening measures surface area.
+**Remember:** A convex body K's surface area is the right derivative V′(0) of the volume V(t) of points within distance t of K.
 
 *True by definition.* MSC 52A40 (Inequalities and extremum problems involving convexity in convex geometry), 52A38. arXiv math.MG. Level 3: graduate.
 
@@ -1301,7 +1301,7 @@ a parallelogram.”
 
 ### A function is μ-strongly convex exactly when its conjugate has 1/μ-Lipschitz gradient
 
-**Remember:** A stronger bend gives a slower change in the conjugate gradient.
+**Remember:** For μ &gt; 0, f is μ-strongly convex when f(x) − μ‖x‖²/2 is convex, and its Fenchel conjugate is f⋆(s) = supₓ(⟨s, x⟩ − f(x)).
 
 *True by definition. Confidence: medium.* MSC 52A41 (Convex functions and convex programs in convex geometry), 90C25, 90C46. arXiv math.OC. Level 3: graduate.
 
@@ -1319,7 +1319,7 @@ a parallelogram.”
 
 ### Strict epigraph sums turn infimal convolution into conjugate addition
 
-**Remember:** Add the strict epigraphs, and their support values add too.
+**Remember:** For functions on ℝⁿ never −∞ and finite somewhere, infimal convolution is infᵧ(f(x−y) + g(y)), conjugate F⋆(p) is supₓ(⟨p,x⟩ − F(x)), and strict epigraph has t &gt; F(x).
 
 *True by definition. Confidence: medium.* MSC 52A41 (Convex functions and convex programs in convex geometry), 49N15. arXiv math.OC. Level 3: graduate.
 
@@ -1337,7 +1337,7 @@ a parallelogram.”
 
 ### The supremum formula makes the convex conjugate convex and closed
 
-**Remember:** A supremum of continuous affine functions is convex and closed.
+**Remember:** For f on ℝⁿ finite somewhere and never −∞, the convex conjugate f⁎(p) is supₓ(⟨p, x⟩ − f(x)) over finite points x, a supremum of affine functions.
 
 *True by definition.* MSC 52A41 (Convex functions and convex programs in convex geometry), 26B25, 49N15. arXiv math.OC, math.FA. Level 3: graduate.
 
@@ -1353,7 +1353,7 @@ a parallelogram.”
 
 ### Connected sections exclude pinches
 
-**Remember:** Every interval stays connected, so flags change one face at a time.
+**Remember:** An abstract polytope is a poset with least and greatest faces, equal finite maximal chains, two middle faces per rank-2 interval, and chain-connected longer intervals.
 
 *Rules out counterexamples.* MSC 52B05 (Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)). arXiv math.CO. Level 3: graduate.
 
@@ -1369,7 +1369,7 @@ a parallelogram.”
 
 ### Setting f₋₁ = 1 for the empty face makes Dehn–Sommerville a symmetry
 
-**Remember:** Count the empty face, and Euler's relations fold into a mirror.
+**Remember:** A d-polytope is simplicial when all proper faces are simplices; counting j-faces as fⱼ with f₋₁ = 1, its h-vector satisfies ∑ᵢ₌₀ᵈ hᵢ t<sup>(d−i)</sup> = ∑ᵢ₌₀ᵈ f\_(i−1)(t−1)<sup>(d−i)</sup>.
 
 *Makes the theorem clean to state or prove.* MSC 52B05 (Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)), 52B11. arXiv math.CO, math.MG. Level 3: graduate.
 
@@ -1387,7 +1387,7 @@ a parallelogram.”
 
 ### Polars as hulls of facet normals turn facets into vertices
 
-**Remember:** Each facet plane becomes one corner of the polar.
+**Remember:** For a full-dimensional polytope P containing 0 in its interior with facets on a · x = 1 and P in a · x ≤ 1, its polar is the convex hull of those vectors a.
 
 *True by definition. Confidence: medium.* MSC 52B11 (n-dimensional polytopes), 52A20. arXiv math.MG. Level 3: graduate.
 
@@ -1403,7 +1403,7 @@ a parallelogram.”
 
 ### Polytope sums refine normal fans
 
-**Remember:** Maximize on the sum by maximizing on each summand.
+**Remember:** A polytope face F's normal cone holds directions maximizing dot product on all of F, forming its normal fan, while Minkowski sum P + Q adds pairs p + q.
 
 *Makes the theorem clean to state or prove.* MSC 52B11 (n-dimensional polytopes). arXiv cs.CG, math.MG. Level 3: graduate.
 
@@ -1419,7 +1419,7 @@ a parallelogram.”
 
 ### Zonotopes as cube images make every face a zonotope
 
-**Remember:** A face of a cube's image is a cube face's image.
+**Remember:** A zonotope is an affine image of the cube \[0, 1\]ⁿ, and a polytope face is where some linear function attains its maximum on the polytope.
 
 *True by definition.* MSC 52B12 (Special polytopes (linear programming, centrally symmetric, etc.)). arXiv math.MG, math.CO. Level 3: graduate.
 
@@ -1435,7 +1435,7 @@ a parallelogram.”
 
 ### Counting lattice points at dilation zero makes the Ehrhart constant 1
 
-**Remember:** Shrinking a polytope to the origin leaves one lattice point.
+**Remember:** For an integer-vertex lattice polytope P, the Ehrhart polynomial agrees with the integer-point count L(P, t) in tP at every integer t ≥ 0.
 
 *True by definition. Confidence: medium.* MSC 52B20 (Lattice polytopes in convex geometry (including relations with commutative algebra and algebraic geometry)), 05A15. arXiv math.CO, math.MG. Level 3: graduate.
 
@@ -1451,7 +1451,7 @@ a parallelogram.”
 
 ### Half-open pieces count Ehrhart coefficients
 
-**Remember:** Each missing facet delays a piece's lattice count by one.
+**Remember:** Half-open decomposition triangulates a lattice d-polytope into unimodular simplices without facets separating them from off-plane interior q; ∑ h\*ᵢ zⁱ = (1−z)<sup>(d+1)</sup> ∑ L(t)zᵗ.
 
 *True by definition.* MSC 52B20 (Lattice polytopes in convex geometry (including relations with commutative algebra and algebraic geometry)). arXiv math.CO. Level 3: graduate.
 
@@ -1469,7 +1469,7 @@ a parallelogram.”
 
 ### Reflexive polytopes have palindromic numerators
 
-**Remember:** Integer facet normals make the interior one dilation smaller.
+**Remember:** A full-dimensional rational d-polytope P with 0 in its interior is rational reflexive if facets a·x ≤ 1 have a∈ℤᵈ, with Ehrhart numerator (1−z<sup>q</sup>)<sup>(d+1)</sup>∑\|mP∩ℤᵈ\|zᵐ for least integral qP.
 
 *Rules out counterexamples.* MSC 52B20 (Lattice polytopes in convex geometry (including relations with commutative algebra and algebraic geometry)). arXiv math.CO. Level 3: graduate.
 
@@ -1487,7 +1487,7 @@ a parallelogram.”
 
 ### Support functions make Newton polytopes of products add as Minkowski sums
 
-**Remember:** In each direction, the top terms multiply without cancelling.
+**Remember:** A nonzero polynomial's Newton polytope is the convex hull of its exponents, determined by its support function maximizing u · e in each direction u.
 
 *True by definition. Confidence: medium.* MSC 52B20 (Lattice polytopes in convex geometry (including relations with commutative algebra and algebraic geometry)), 14M25. arXiv math.AG, math.CO. Level 3: graduate.
 
@@ -1503,7 +1503,7 @@ a parallelogram.”
 
 ### Unimodular triangulations reveal Ehrhart coefficients
 
-**Remember:** A lattice basis turns lattice points into integer vertex weights.
+**Remember:** A unimodular triangulation of lattice d-polytope P uses simplices spanned by a lattice basis, with h- and h\*-polynomials ∑tʲ(1−t)<sup>(d+1−j)</sup> over j-vertex faces and (1−t)<sup>(d+1)</sup>∑\|mP∩ℤᵈ\|tᵐ.
 
 *Rules out counterexamples.* MSC 52B20 (Lattice polytopes in convex geometry (including relations with commutative algebra and algebraic geometry)). arXiv math.CO. Level 3: graduate.
 
@@ -1519,7 +1519,7 @@ a parallelogram.”
 
 ### Unimodularity prevents Reeve’s missing sums
 
-**Remember:** A lattice basis gives integer weights; emptiness alone does not.
+**Remember:** A unimodular triangulation decomposes a lattice polytope into simplices whose edge vectors at one vertex form a lattice basis.
 
 *Rules out counterexamples.* MSC 52B20 (Lattice polytopes in convex geometry (including relations with commutative algebra and algebraic geometry)). arXiv math.CO, math.MG. Level 3: graduate.
 
@@ -1537,7 +1537,7 @@ a parallelogram.”
 
 ### Gale complements detect faces
 
-**Remember:** A face leaves a positive dependence on its complement.
+**Remember:** The Gale vectors of vertices v₁, …, vₙ are the rows of a matrix whose columns form a basis of the affine dependencies, weights with ∑ wᵢ = 0 and ∑ wᵢvᵢ = 0.
 
 *True by definition.* MSC 52B35 (Gale and other diagrams). arXiv math.CO, math.MG. Level 3: graduate.
 
@@ -1555,7 +1555,7 @@ a parallelogram.”
 
 ### Truncation regularizes ideal edge lengths
 
-**Remember:** Moving one horosphere shifts three lengths by the same amount.
+**Remember:** Truncate each vertex of a hyperbolic ideal tetrahedron by a small horosphere normal to its geodesics; the Dehn invariant sums remaining edge length ⊗ dihedral angle in ℝ ⊗ (ℝ/πℚ).
 
 *True by definition.* MSC 52B45 (Dissections and valuations (Hilbert's third problem, etc.)), 51M10. arXiv math.GT. Level 3: graduate.
 
@@ -1574,7 +1574,7 @@ a parallelogram.”
 
 ### Lifted energy selects Delaunay triangulations
 
-**Remember:** The lowest lifted surface gives the least energy.
+**Remember:** A triangulation's lifted surface linearly extends ‖p‖² from finite sites, its energy integrates its height above ‖x‖², and Delaunay puts no site inside any simplex's circumsphere.
 
 *True by definition.* MSC 52B55 (Computational aspects related to convexity). arXiv cs.CG. Level 3: graduate.
 
@@ -1592,7 +1592,7 @@ a parallelogram.”
 
 ### Clipped cells preserve ball-union topology
 
-**Remember:** Clip each ball to its own cell; the union stays the same.
+**Remember:** For finite Euclidean sites, a Voronoi cell holds points closest to it, a clipped ball cuts a closed r-ball to that cell, and the alpha complex has a simplex per group sharing a point.
 
 *Makes the theorem clean to state or prove.* MSC 52C22 (Tilings in n dimensions (aspects of discrete geometry)). arXiv cs.CG. Level 3: graduate.
 
@@ -1613,7 +1613,7 @@ a parallelogram.”
 
 ### Generic rigidity makes Laman's edge count an exact test
 
-**Remember:** Away from special positions, rigidity is just edge counting.
+**Remember:** A planar placement is rigid if continuous motions fixing edge lengths stay congruent; generically minimally rigid means almost every placement is rigid yet deleting any edge breaks it.
 
 *Rules out counterexamples.* MSC 52C25 (Rigidity and flexibility of structures (aspects of discrete geometry)), 05C10. arXiv math.CO, math.MG. Level 3: graduate.
 
@@ -1633,7 +1633,7 @@ a parallelogram.”
 
 ### The reflection group of a circle packing makes its uniqueness a case of Mostow rigidity
 
-**Remember:** Turn the circles into mirrors in hyperbolic space and let rigidity do the rest.
+**Remember:** A sphere-triangulation circle packing gives vertices interior-disjoint discs touching iff linked; ℍ³-reflections over disc and triangle-tangency circles generate its reflection group.
 
 *True by definition. Confidence: medium.* MSC 52C26 (Circle packings and discrete conformal geometry), 57K32, 30F40. arXiv math.GT, math.MG. Level 3: graduate.
 
@@ -1652,7 +1652,7 @@ a parallelogram.”
 
 ### Chambers index zonotope vertices
 
-**Remember:** Choose the winning endpoint of each segment to find a vertex.
+**Remember:** A zonotope sums segments \[0, vᵢ\] for finitely many nonzero vectors vᵢ; a chamber is a connected region off the hyperplanes u · vᵢ = 0, so each u · vᵢ has constant nonzero sign.
 
 *True by definition.* MSC 52C35 (Arrangements of points, flats, hyperplanes (aspects of discrete geometry)). arXiv cs.CG, math.MG. Level 3: graduate.
 
@@ -1668,7 +1668,7 @@ a parallelogram.”
 
 ### Affine images preserve algebraic interiors
 
-**Remember:** Affine maps carry extensions of segments to extensions of segments.
+**Remember:** A convex set K's relative algebraic interior is the points x ∈ K where every segment from another point of K to x extends a little past x inside K.
 
 *True by definition.* MSC 52A05 (Convex sets without dimension restrictions (aspects of convex geometry)). arXiv math.MG. Level 4: research.
 
@@ -1686,7 +1686,7 @@ a parallelogram.”
 
 ### Segments make minimal faces intersect
 
-**Remember:** Extend past x in both sets, and keep the shorter extension.
+**Remember:** For x in a convex set K, the smallest face of K through x is x together with every y ∈ K whose segment to x extends past x inside K.
 
 *True by definition.* MSC 52A05 (Convex sets without dimension restrictions (aspects of convex geometry)). arXiv math.MG. Level 4: research.
 
@@ -1702,7 +1702,7 @@ a parallelogram.”
 
 ### Vertex multiplicities give an optimal colored Tverberg theorem for prime powers
 
-**Remember:** At prime powers, let vertices be reused up to a fixed budget.
+**Remember:** Rainbow faces use ≤1 vertex per color, multiplicity m allows m uses; for prime p, k≥1, d+1 colors get p−1 multiplicity-pʲ vertices for 0≤j&lt;k and a color with one multiplicity-1 vertex.
 
 *Makes the theorem clean to state or prove.* MSC 52A37 (Other problems of combinatorial convexity), 55M35. arXiv math.CO, math.AT. Level 4: research.
 
@@ -1720,7 +1720,7 @@ a parallelogram.”
 
 ### Complete sets of diameter D are intersections of D-balls around their points
 
-**Remember:** A point fits exactly when it lies within range of every point.
+**Remember:** A set of diameter D, its supremum pairwise distance, is complete when adding any outside point raises its diameter, leaving no outside point within D of every point.
 
 *True by definition.* MSC 52A55 (Spherical and hyperbolic convexity), 52A30. arXiv math.MG. Level 4: research.
 
@@ -1738,7 +1738,7 @@ a parallelogram.”
 
 ### Wide disk domains give an elementary proof of the spherical Blaschke–Leichtweiss theorem
 
-**Remember:** Intersect equal disks but keep every center inside.
+**Remember:** On the unit sphere, a wide r-disk domain is an intersection of closed radius-r disks containing all their centers, like the spherical Reuleaux triangle of a side-r equilateral triangle.
 
 *Makes the theorem clean to state or prove.* MSC 52A55 (Spherical and hyperbolic convexity), 52A40. arXiv math.MG. Level 4: research.
 
@@ -1756,7 +1756,7 @@ a parallelogram.”
 
 ### For abstract polyhedra, the dual is the same order turned upside down
 
-**Remember:** Turn the partial order upside down and you have the dual.
+**Remember:** An abstract polyhedron is a bounded ranked poset with 2 elements per two-rank gap whose 5-element maximal chains, or flags, connect in every interval by single-element changes.
 
 *True by definition. Confidence: medium.* MSC 52B05 (Combinatorial properties of polytopes and polyhedra (number of faces, shortest paths, etc.)), 06A11. arXiv math.MG, math.CO. Level 4: research.
 
@@ -1774,7 +1774,7 @@ a parallelogram.”
 
 ### The canonical form of a convex polytope is the volume of its dual, so it has no zeros inside
 
-**Remember:** The canonical form has a simple pole along each boundary piece, and its residue there is the canonical form of that piece; a point has form ±1.
+**Remember:** A positive geometry is a closed real region of a complex projective variety of dimension m with a unique rational m-form Ω of simple boundary poles whose residues recurse to ±1 at points.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 52B11 (n-dimensional polytopes), 14M15, 14P10. arXiv hep-th, math.CO. Level 4: research.
 
@@ -1793,7 +1793,7 @@ a parallelogram.”
 
 ### Cobar signs cancel repeated Dehn maps
 
-**Remember:** Splitting twice gives the same face flag with opposite signs.
+**Remember:** The reduced Dehn map Δ splits a simplex into sums of proper face ⊗ spherical link; the cobar differential applies Δ at factor i of a hyperbolic-then-spherical tensor with sign (−1)<sup>(i−1)</sup>.
 
 *True by definition.* MSC 52B45 (Dissections and valuations (Hilbert's third problem, etc.)), 19E99. arXiv math.KT, math.GT. Level 4: research.
 
@@ -1811,7 +1811,7 @@ a parallelogram.”
 
 ### Polytope logarithms linearize dilation
 
-**Remember:** The logarithm turns dilation by n into multiplication by n.
+**Remember:** In ℝᵈ's rational polytope algebra, classes ignore shifts, \[∅\]=0, product is Minkowski sum, convex P∪Q gives \[P∪Q\]+\[P∩Q\]=\[P\]+\[Q\], and nonempty P has log ∑ⱼ₌₁ᵈ (−1)<sup>(j+1)</sup>(\[P\]−1)ʲ/j.
 
 *True by definition.* MSC 52B45 (Dissections and valuations (Hilbert's third problem, etc.)). arXiv math.CO. Level 4: research.
 
@@ -1830,7 +1830,7 @@ a parallelogram.”
 
 ### Spherical links cancel Dehn invariants
 
-**Remember:** The links around an interior face assemble to a sphere.
+**Remember:** Goncharov’s generalized Dehn invariant of a hyperbolic n-simplex sums dimension 1 to n−2 faces ⊗ spherical links of inward normal unit directions, modulo cut-reassembly and whole spheres.
 
 *True by definition.* MSC 52B45 (Dissections and valuations (Hilbert's third problem, etc.)), 51M10. arXiv math.GT. Level 4: research.
 
@@ -1848,7 +1848,7 @@ a parallelogram.”
 
 ### Polarity swaps lattice extremal directions
 
-**Remember:** A narrow span becomes a long central chord in the polar.
+**Remember:** A convex body's lattice width is its least span, the range of y · x, over nonzero dual-lattice vectors y; its lattice diameter is its greatest chord length in primitive lattice steps.
 
 *Makes the theorem clean to state or prove.* MSC 52C07 (Lattices and convex bodies in n dimensions (aspects of discrete geometry)). arXiv math.MG. Level 4: research.
 
@@ -1866,7 +1866,7 @@ a parallelogram.”
 
 ### Stationarity turns coverage into intensity
 
-**Remember:** A point is covered exactly when its radius ball contains a center.
+**Remember:** A stationary open r-ball packing in homogeneous space is random with isometry-invariant law, density as point-coverage chance, and center intensity as mean centers per invariant volume.
 
 *True by definition.* MSC 52C17 (Packing and covering in n dimensions (aspects of discrete geometry)). arXiv math.MG. Level 4: research.
 
@@ -1884,7 +1884,7 @@ a parallelogram.”
 
 ### Strict convexity separates Voronoi interiors
 
-**Remember:** A round unit ball lets every move break a tie.
+**Remember:** A planar norm is strictly convex if its unit circle has no line segment; site p's weighted cell minimizes ‖x − p‖ − wₚ, and p is nondegenerate if it wins strictly at p.
 
 *Rules out counterexamples.* MSC 52C22 (Tilings in n dimensions (aspects of discrete geometry)). arXiv math.MG. Level 4: research.
 

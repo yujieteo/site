@@ -1,6 +1,6 @@
 ### Absolute convergence makes rearranging a series safe
 
-**Remember:** If the sizes alone have a finite sum, order cannot matter.
+**Remember:** A series Σaₙ converges absolutely when the series of absolute values Σ\|aₙ\| converges.
 
 *Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate.
 
@@ -19,7 +19,7 @@
 
 ### Absolute convergence makes series products safe
 
-**Remember:** Absolute tails stay small even without cancellation.
+**Remember:** A series Σaₙ converges absolutely if the absolute values \|aₙ\| have a finite sum, keeping tails small without cancellation.
 
 *Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate.
 
@@ -35,7 +35,7 @@
 
 ### Cauchy reciprocals work away from zero
 
-**Remember:** Keep a gap from zero before taking reciprocals.
+**Remember:** A sequence stays away from zero eventually when \|xₙ\| ≥ c holds from some index onward for one fixed constant c &gt; 0.
 
 *Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate.
 
@@ -51,7 +51,7 @@
 
 ### Condensed terms bound whole blocks
 
-**Remember:** Replace each doubling block by its length times its largest term.
+**Remember:** For nonincreasing nonnegative aₙ with n ≥ 1, the condensed series sums 2ᵏaₘ for m = 2ᵏ over k ≥ 0, replacing each doubling block by length times first term.
 
 *Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate.
 
@@ -67,7 +67,7 @@
 
 ### Consecutive blocks turn regrouping into taking a subsequence
 
-**Remember:** Grouped sums are a subsequence of the partial sums.
+**Remember:** Grouping a series sums consecutive finite nonempty blocks of terms in order, so its partial sums are the original partial sums at the block ends.
 
 *Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate.
 
@@ -83,7 +83,7 @@
 
 ### Finite exceptions make sequence limits independent of order
 
-**Remember:** Reordering a finite set of exceptions keeps it finite.
+**Remember:** A real sequence converges to L if, for every ε &gt; 0, only finitely many indices have terms at distance ≥ ε from L.
 
 *True by definition.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate.
 
@@ -99,7 +99,7 @@
 
 ### Finite sums taken from any indices make comparison immediate
 
-**Remember:** Every finite sum of the smaller terms has a larger counterpart.
+**Remember:** The sum of a series of nonnegative terms is the least upper bound of its sums over all finite index sets, or +∞ if unbounded.
 
 *True by definition.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate.
 
@@ -115,7 +115,7 @@
 
 ### Independent tails prevent false convergence
 
-**Remember:** Both tails must settle before their sums can be added.
+**Remember:** A series over ℤ converges when its negative and nonnegative parts, each summed from zero outward, converge separately, and its sum is their sum.
 
 *Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate.
 
@@ -131,7 +131,7 @@
 
 ### Pairwise tail closeness makes one convergent subsequence enough
 
-**Remember:** One late term near the limit brings the whole tail close.
+**Remember:** A sequence is Cauchy when, for every ε &gt; 0, any two terms sufficiently far out differ by less than ε.
 
 *Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate.
 
@@ -147,7 +147,7 @@
 
 ### Partial sums turn series convergence into a test of late blocks
 
-**Remember:** Small late blocks mean the partial sums stay close.
+**Remember:** A series satisfies the Cauchy condition when, for every ε &gt; 0, every consecutive block far enough out has sum of size below ε.
 
 *Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate.
 
@@ -163,7 +163,7 @@
 
 ### Root tests accept zero terms
 
-**Remember:** Take roots when zero terms break the ratios.
+**Remember:** The root test evaluates the upper limit of ⁿ√\|aₙ\|, the limit of its tail suprema, which remains defined even at zero terms.
 
 *Makes the theorem clean to state or prove.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate.
 
@@ -179,7 +179,7 @@
 
 ### Tail bounds reveal the largest subsequential limit
 
-**Remember:** Each tail gets close to the upper limit somewhere.
+**Remember:** The upper limit of a bounded real sequence is the greatest lower bound of the suprema of its tails from each index onward.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 40A05 (Convergence and divergence of series and sequences), 26A03. arXiv math.CA. Level 1: early undergraduate.
 
@@ -195,7 +195,7 @@
 
 ### Two-sided bounds give the same convergence without a ratio limit
 
-**Remember:** Bound the ratio in both directions to compare both sums.
+**Remember:** Two positive sequences have the same order of growth when c ≤ aₙ/bₙ ≤ C holds from some index onward for fixed constants 0 &lt; c ≤ C.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate.
 
@@ -211,7 +211,7 @@
 
 ### Viewing a series as its partial sums makes telescoping immediate
 
-**Remember:** Successive differences recover the terms from their partial sums.
+**Remember:** A series is determined by its partial sums starting from 0, with each term as a consecutive difference and the sum as their limit.
 
 *True by definition.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 1: early undergraduate.
 
@@ -227,7 +227,7 @@
 
 ### Separate limits remove cutoff dependence
 
-**Remember:** Separate convergence lets each endpoint go to infinity at its own pace.
+**Remember:** Locally integrable f on ℝ has a convergent improper integral when integrals over \[−R, 0\] and \[0, R\] each have a finite limit as R → ∞, summed for its value.
 
 *Rules out counterexamples.* MSC 40A10 (Convergence and divergence of integrals). arXiv math.CA. Level 1: early undergraduate.
 
@@ -243,7 +243,7 @@
 
 ### Symmetric cuts cancel odd integrals
 
-**Remember:** Cut equally on both sides and odd parts cancel.
+**Remember:** The Cauchy principal value over \[−a, a\] around a singularity at 0 is the limit as ε → 0 of the integral over the symmetric set ε &lt; \|x\| ≤ a.
 
 *True by definition.* MSC 40A10 (Convergence and divergence of integrals). arXiv math.CA. Level 1: early undergraduate.
 
@@ -259,7 +259,7 @@
 
 ### Convergence of an infinite product excludes the limit zero
 
-**Remember:** A convergent product may not quietly drift to zero.
+**Remember:** A product with finitely many zero factors converges when omitting them leaves partial products with a finite nonzero limit, and has value 0 if any factor is 0.
 
 *Rules out counterexamples.* MSC 40A20 (Convergence and divergence of infinite products). arXiv math.CA. Level 1: early undergraduate.
 
@@ -277,7 +277,7 @@
 
 ### Bounded multipliers preserve uniform convergence
 
-**Remember:** One bound on the multiplier controls the product error everywhere.
+**Remember:** A real function is bounded when a single finite number bounds its absolute value at every input.
 
 *Rules out counterexamples.* MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 1: early undergraduate.
 
@@ -295,7 +295,7 @@
 
 ### Power series converge locally uniformly
 
-**Remember:** Stay within the radius, with room to spare.
+**Remember:** A series converges locally uniformly on an open interval when it converges uniformly on every closed bounded subinterval, each with its own cutoff.
 
 *Makes the theorem clean to state or prove.* MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 1: early undergraduate.
 
@@ -313,7 +313,7 @@
 
 ### Uniform continuity preserves uniform convergence under composition
 
-**Remember:** One threshold handles every input to the outer function.
+**Remember:** A map between metric spaces is uniformly continuous when each ε &gt; 0 has one δ &gt; 0 sending every pair closer than δ to outputs closer than ε.
 
 *Rules out counterexamples.* MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 1: early undergraduate.
 
@@ -329,7 +329,7 @@
 
 ### Uniform convergence lets the evaluation point move
 
-**Remember:** One error bound works even when the point moves.
+**Remember:** A sequence fₙ converges uniformly to f when each ε &gt; 0 has one cutoff N giving \|fₙ(y) − f(y)\| &lt; ε for all n ≥ N at every point y.
 
 *Rules out counterexamples.* MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 1: early undergraduate.
 
@@ -347,7 +347,7 @@
 
 ### Uniform convergence repairs Cauchy's sum theorem
 
-**Remember:** Uniform convergence means that one N works for every point at once.
+**Remember:** A sequence fₙ on X converges uniformly to f when each ε &gt; 0 has one index N giving \|fₙ(x) − f(x)\| &lt; ε for all n ≥ N and x ∈ X.
 
 *Rules out counterexamples.* MSC 40A30 (Convergence and divergence of series and sequences of functions), 26A15. arXiv math.CA. Level 1: early undergraduate.
 
@@ -365,7 +365,7 @@
 
 ### Uniform limits keep uniform continuity
 
-**Remember:** One good approximant supplies a threshold for every pair.
+**Remember:** A sequence fₙ converges uniformly to f on X when each ε &gt; 0 has one index N with \|fₙ(x) − f(x)\| &lt; ε for all n ≥ N and all x ∈ X.
 
 *Rules out counterexamples.* MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 1: early undergraduate.
 
@@ -381,7 +381,7 @@
 
 ### Cesàro averaging gives cycle means
 
-**Remember:** Average a complete cycle to remove the oscillation.
+**Remember:** The Cesàro sum of a series is the limit as n → ∞ of the average of its first n partial sums.
 
 *Makes the theorem clean to state or prove.* MSC 40G05 (Cesàro, Euler, Nörlund and Hausdorff methods). arXiv math.CA. Level 1: early undergraduate.
 
@@ -397,7 +397,7 @@
 
 ### Absolute convergence saves Cauchy products
 
-**Remember:** Absolute weights make the shifted partial sums safe to average.
+**Remember:** The Cauchy product of Σaₙ and Σbₙ from index 0 has nth term a₀bₙ + a₁bₙ₋₁ + ⋯ + aₙb₀, while Σaₙ converges absolutely when Σ\|aₙ\| is finite.
 
 *Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences), 40B05. arXiv math.CA. Level 2: later undergraduate.
 
@@ -413,7 +413,7 @@
 
 ### Finite partitions split upper limits
 
-**Remember:** The largest tail bound still wins after a finite split.
+**Remember:** The upper limit of a bounded real sequence is the limit of its tail suprema taken over all terms from index n onward.
 
 *True by definition.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 2: later undergraduate.
 
@@ -429,7 +429,7 @@
 
 ### Ignoring errors that vanish makes sequence limits preserve arithmetic
 
-**Remember:** Replace each convergent sequence with its constant representative.
+**Remember:** Two bounded real sequences are equivalent when their difference tends to 0, and a sequence converges to L iff it is equivalent to constant L.
 
 *True by definition. Confidence: medium.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 2: later undergraduate.
 
@@ -445,7 +445,7 @@
 
 ### Positive increments justify Stolz averages
 
-**Remember:** Positive steps make long slopes average the short slopes.
+**Remember:** For real sequences aₙ and bₙ with bₙ strictly increasing to ∞, the local slope at n is the increment ratio (aₙ₊₁ − aₙ)/(bₙ₊₁ − bₙ).
 
 *Rules out counterexamples.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 2: later undergraduate.
 
@@ -461,7 +461,7 @@
 
 ### Summable changes in the weights give Dirichlet’s convergence test
 
-**Remember:** Move the differences onto the weights, where their magnitudes add.
+**Remember:** Weights wₙ turn ∑aₙ into ∑wₙaₙ and have finite total variation when their step sizes \|wₙ₊₁ − wₙ\| have a finite sum.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 2: later undergraduate.
 
@@ -479,7 +479,7 @@
 
 ### Tail bounds let the ratio test work without a ratio limit
 
-**Remember:** Bound every late ratio on one side of one.
+**Remember:** For ratios rₙ = \|aₙ₊₁\|/\|aₙ\|, the upper limit is infₙ sup<sub>k≥n</sub> rₖ and the lower limit is supₙ inf<sub>k≥n</sub> rₖ, both possibly ∞.
 
 *Makes the theorem clean to state or prove.* MSC 40A05 (Convergence and divergence of series and sequences). arXiv math.CA. Level 2: later undergraduate.
 
@@ -495,7 +495,7 @@
 
 ### Taking closed tails makes the set of subsequential limits closed
 
-**Remember:** Close each tail, then keep only the points in every tail.
+**Remember:** A cluster point of a sequence lies in the closure of every tail, so every open interval around it catches arbitrarily late terms.
 
 *True by definition.* MSC 40A05 (Convergence and divergence of series and sequences), 26A03. arXiv math.CA. Level 2: later undergraduate.
 
@@ -513,7 +513,7 @@
 
 ### Absolute convergence makes improper integrals independent of gapped cutoffs
 
-**Remember:** A small absolute tail makes every piece of the tail small.
+**Remember:** The improper integral of f on \[a, ∞) converges absolutely when ∫<sub>a</sub><sup>R</sup> \|f\| tends to a finite limit as R → ∞, shrinking \[R, ∞) tails.
 
 *Rules out counterexamples. Confidence: medium.* MSC 40A10 (Convergence and divergence of integrals), 26A42. arXiv math.CA. Level 2: later undergraduate.
 
@@ -529,7 +529,7 @@
 
 ### Cauchy tails make Dirichlet’s test a bound on one interval
 
-**Remember:** Every far interval has a small integral, whatever its right end.
+**Remember:** The Cauchy form of improper convergence requires the integral over \[u, v\] to stay small for all v &gt; u at once as u grows.
 
 *True by definition.* MSC 40A10 (Convergence and divergence of integrals), 26A42. arXiv math.CA. Level 2: later undergraduate.
 
@@ -545,7 +545,7 @@
 
 ### Improper integrals as suprema of partial areas make comparison immediate
 
-**Remember:** If every partial area of f is smaller, so is the supremum.
+**Remember:** For f ≥ 0 Riemann integrable on every closed bounded subinterval of open I, its improper integral is the supremum of those integrals, allowing +∞.
 
 *True by definition. Confidence: medium.* MSC 40A10 (Convergence and divergence of integrals), 26A42. arXiv math.CA. Level 2: later undergraduate.
 
@@ -561,7 +561,7 @@
 
 ### Uniformly small tails let limits pass through improper integrals
 
-**Remember:** Control every far tail by the same bound.
+**Remember:** A function sequence has uniformly small integral tails if each ε &gt; 0 has one cutoff U keeping every integral over \[u, v\] for U ≤ u &lt; v below ε in size.
 
 *Rules out counterexamples. Confidence: medium.* MSC 40A10 (Convergence and divergence of integrals), 26A42. arXiv math.CA. Level 2: later undergraduate.
 
@@ -577,7 +577,7 @@
 
 ### Alternating gaps make continued fractions converge
 
-**Remember:** Successive gaps alternate and shrink as the denominators grow.
+**Remember:** A simple continued fraction uses a₀ ∈ ℤ and positive integers a₁, a₂, …; its kth convergent pₖ/qₖ truncates at aₖ, with pₖ, qₖ the first column of ∏<sub>j=0</sub><sup>k</sup> \[aⱼ, 1; 1, 0\].
 
 *Makes the theorem clean to state or prove.* MSC 40A15 (Convergence and divergence of continued fractions). arXiv math.CA. Level 2: later undergraduate.
 
@@ -593,7 +593,7 @@
 
 ### Summable increments keep products nonzero
 
-**Remember:** Summable increments give a finite logarithmic tail and hence a nonzero product.
+**Remember:** A real product of factors 1 + tₙ converges absolutely when ∑\|tₙ\| &lt; ∞, so the logarithms of its late factors also have a finite sum.
 
 *Rules out counterexamples.* MSC 40A20 (Convergence and divergence of infinite products). arXiv math.CA. Level 2: later undergraduate.
 
@@ -609,7 +609,7 @@
 
 ### Summable increments prevent spurious zeros
 
-**Remember:** Summable absolute increments give a nonzero tail product.
+**Remember:** For continuous complex functions fₙ on a compact metric space, ∏(1 + fₙ) has uniformly summable increments when ∑\|fₙ\| converges uniformly.
 
 *Rules out counterexamples.* MSC 40A20 (Convergence and divergence of infinite products), 40A30. arXiv math.CA. Level 2: later undergraduate.
 
@@ -625,7 +625,7 @@
 
 ### Geometric errors make Aitken exact
 
-**Remember:** Fit a geometric error and keep only the constant.
+**Remember:** Aitken's step fits three successive values y₀, y₁, y₂ to L + Arʲ with 0 &lt; \|r\| &lt; 1 and returns the constant L when unique.
 
 *True by definition.* MSC 40A25 (Approximation to limiting values (summation of series, etc.)). arXiv math.CA. Level 2: later undergraduate.
 
@@ -641,7 +641,7 @@
 
 ### Regular, linear, stable summation methods must give geometric series the value c/(1−r)
 
-**Remember:** Shift the series, scale it, and its value is forced.
+**Remember:** A linear summation method S is a linear functional on a sequence space, and it is stable when tails stay in its domain with S(a) = a₀ + S(tail).
 
 *True by definition.* MSC 40A25 (Approximation to limiting values (summation of series, etc.)), 40D05. arXiv math.CA. Level 2: later undergraduate.
 
@@ -657,7 +657,7 @@
 
 ### Stable linear summation methods cannot give 1+2+3+⋯ a value
 
-**Remember:** Prepending zero preserves value, and subtracting sequences subtracts their values.
+**Remember:** A linear summation method S is a linear functional on a sequence space, and stability puts (c, a₀, a₁, …) in its domain with value c + S(a).
 
 *True by definition.* MSC 40A25 (Approximation to limiting values (summation of series, etc.)), 40D05. arXiv math.CA. Level 2: later undergraduate.
 
@@ -675,7 +675,7 @@
 
 ### A uniform error bound lets two limits change order
 
-**Remember:** A bound valid near x stays valid when the input tends to x.
+**Remember:** Real functions fₙ on D converge uniformly to f when each ε &gt; 0 has one N giving \|fₙ(t) − f(t)\| &lt; ε for all n ≥ N and every t ∈ D.
 
 *Rules out counterexamples.* MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 2: later undergraduate.
 
@@ -693,7 +693,7 @@
 
 ### Bounded variation keeps Abel multipliers from enlarging small tails
 
-**Remember:** Small partial sums stay small under weights with bounded total change.
+**Remember:** Weights wₙ(x) on X have uniformly bounded variation when one finite constant bounds ∑ₙ \|wₙ₊₁(x) − wₙ(x)\| across all x ∈ X.
 
 *Makes the theorem clean to state or prove.* MSC 40A30 (Convergence and divergence of series and sequences of functions), 30B10. arXiv math.CA. Level 2: later undergraduate.
 
@@ -709,7 +709,7 @@
 
 ### Compact tests capture local uniform convergence on open intervals
 
-**Remember:** A finite cover turns local bounds into one compact bound.
+**Remember:** Convergence is locally uniform if it is uniform near every point, and compact if it is uniform on every compact subset.
 
 *Makes the theorem clean to state or prove.* MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 2: later undergraduate.
 
@@ -725,7 +725,7 @@
 
 ### Compactness gives Dini’s theorem one common index
 
-**Remember:** For nested open sets, a finite cover needs only the largest set.
+**Remember:** A space is compact when every open cover has a finite subcover, so one set in any covering chain of nested open sets already covers it.
 
 *Rules out counterexamples.* MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 2: later undergraduate.
 
@@ -743,7 +743,7 @@
 
 ### Equicontinuity upgrades convergence on a dense set to uniform convergence
 
-**Remember:** One distance threshold reduces uniform convergence to finitely many test points.
+**Remember:** Real functions on metric space X are uniformly equicontinuous if each ε &gt; 0 has one δ &gt; 0 giving \|h(x) − h(y)\| &lt; ε for all h when d(x, y) &lt; δ.
 
 *Rules out counterexamples.* MSC 40A30 (Convergence and divergence of series and sequences of functions), 54C35. arXiv math.CA. Level 2: later undergraduate.
 
@@ -761,7 +761,7 @@
 
 ### Stieltjes weights give uniform limits an integral bound
 
-**Remember:** The total increase of α controls the whole integral error.
+**Remember:** Riemann–Stieltjes sums weight subintervals by increments of nondecreasing α, and a bounded function is integrable when sup lower sums = inf upper sums.
 
 *Makes the theorem clean to state or prove.* MSC 40A30 (Convergence and divergence of series and sequences of functions), 26A42. arXiv math.CA. Level 2: later undergraduate.
 
@@ -779,7 +779,7 @@
 
 ### Summable norms give uniform convergence
 
-**Remember:** Sum the worst bounds first and every tail is small everywhere.
+**Remember:** A bounded function's supremum norm is its magnitude's least upper bound on the domain, and a series converges normally when these norms have finite sum.
 
 *Rules out counterexamples.* MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 2: later undergraduate.
 
@@ -797,7 +797,7 @@
 
 ### Uniform convergence on a dense set extends across the domain
 
-**Remember:** Compare two functions, not a limit; closed bounds survive taking limits.
+**Remember:** A sequence of functions is uniformly Cauchy when each ε &gt; 0 has a cutoff past which \|fₙ(x) − fₘ(x)\| ≤ ε holds at every x.
 
 *True by definition.* MSC 40A30 (Convergence and divergence of series and sequences of functions). arXiv math.CA. Level 2: later undergraduate.
 
@@ -813,7 +813,7 @@
 
 ### Uniformly convergent sequences of continuous functions are equicontinuous
 
-**Remember:** One neighborhood serves the whole family at once.
+**Remember:** Functions are equicontinuous at x when each ε &gt; 0 has one neighborhood U of x keeping d(f(y), f(x)) &lt; ε for every y ∈ U and every f.
 
 *Rules out counterexamples.* MSC 40A30 (Convergence and divergence of series and sequences of functions), 54C35. arXiv math.CA. Level 2: later undergraduate.
 
@@ -831,7 +831,7 @@
 
 ### Positive rows preserve sequence limits
 
-**Remember:** An average of numbers near L stays near L.
+**Remember:** A nonnegative averaging matrix maps bounded x to yₙ = ∑ₖ aₙₖxₖ using weights aₙₖ ≥ 0 that sum to 1 in every row.
 
 *Rules out counterexamples.* MSC 40C05 (Matrix methods for summability). arXiv math.CA. Level 2: later undergraduate.
 
@@ -847,7 +847,7 @@
 
 ### Cesàro sums give Abel sums
 
-**Remember:** Abel averages the Cesàro means and forgets every fixed start.
+**Remember:** Cesàro means cₙ average s₀, …, sₙ, while their Abel weights (n + 1)rⁿ(1 − r)² for 0 &lt; r &lt; 1 are positive, sum to 1, and each tends to 0 as r → 1.
 
 *True by definition.* MSC 40D25 (Inclusion and equivalence theorems in summability theory), 40G05, 40G10. arXiv math.CA. Level 2: later undergraduate.
 
@@ -863,7 +863,7 @@
 
 ### Small terms let Abel recover convergence
 
-**Remember:** Terms smaller than 1/n barely feel the damping.
+**Remember:** The Abel sum of a series ∑aₙ is the limit of ∑aₙrⁿ as r increases to 1.
 
 *Rules out counterexamples.* MSC 40E05 (Tauberian theorems). arXiv math.CA. Level 2: later undergraduate.
 
@@ -881,7 +881,7 @@
 
 ### Averaging the partial sums recovers every continuous function (Fejér)
 
-**Remember:** Average the partial sums and the kernel turns positive.
+**Remember:** The nth Cesàro mean σₙ of a series is the arithmetic average (s₀ + ⋯ + sₙ)/(n + 1) of its first n + 1 partial sums.
 
 *Makes the theorem clean to state or prove.* MSC 40G05 (Cesàro, Euler, Nörlund and Hausdorff methods), 42A24. arXiv math.CA. Level 2: later undergraduate.
 
@@ -899,7 +899,7 @@
 
 ### Euler differences truncate polynomial sums
 
-**Remember:** Differences flatten a polynomial to zero, so the sum stops.
+**Remember:** The Euler sum of ∑(−1)ⁿaₙ is ∑(−1)ⁿ(Δⁿa)₀/2ⁿ⁺¹, where forward difference (Δa)ₖ = aₖ₊₁ − aₖ is iterated n times.
 
 *True by definition.* MSC 40G05 (Cesàro, Euler, Nörlund and Hausdorff methods). arXiv math.CA. Level 2: later undergraduate.
 
@@ -915,7 +915,7 @@
 
 ### Abel sums multiply under Cauchy products
 
-**Remember:** Damp both series, multiply freely, then let r reach one.
+**Remember:** A series ∑aₙ has Abel sum L if ∑aₙrⁿ converges for 0 ≤ r &lt; 1 and tends to L as r → 1⁻, while the Cauchy product of ∑aₙ, ∑bₙ has nth term ∑ₖ₌₀ⁿ aₖbₙ₋ₖ.
 
 *True by definition. Confidence: medium.* MSC 40G10 (Abel, Borel and power series methods), 40B05. arXiv math.CA. Level 2: later undergraduate.
 
@@ -931,7 +931,7 @@
 
 ### Borel summation handles alternating factorials
 
-**Remember:** Divide out the factorials, sum, then multiply them back by integrating.
+**Remember:** The Borel transform B(t) = ∑aₙtⁿ/n! converges near 0 and extends analytically along t &gt; 0, giving Borel sum ∫₀<sup>∞</sup> exp(−t)B(t) dt when convergent.
 
 *Makes the theorem clean to state or prove.* MSC 40G10 (Abel, Borel and power series methods). arXiv math.CA. Level 2: later undergraduate.
 
@@ -947,7 +947,7 @@
 
 ### Geometric weights make Abel summation regular
 
-**Remember:** Abel weights leave every fixed initial block behind.
+**Remember:** A series ∑aₙ has Abel sum L when ∑aₙrⁿ converges for 0 &lt; r &lt; 1 and tends to L as r increases to 1.
 
 *Makes the theorem clean to state or prove.* MSC 40G10 (Abel, Borel and power series methods). arXiv math.CA. Level 2: later undergraduate.
 
@@ -963,7 +963,7 @@
 
 ### Absolute summability forces countable support
 
-**Remember:** A bounded total allows only finitely many terms above each size.
+**Remember:** A real family (xᵢ) is absolutely summable when the finite sums of \|xᵢ\| over arbitrary finite index sets share one upper bound.
 
 *True by definition.* MSC 40J05 (Summability in abstract structures), 40A05. arXiv math.CA. Level 2: later undergraduate.
 
@@ -979,7 +979,7 @@
 
 ### Unconditional convergence survives taking subseries
 
-**Remember:** Small finite blocks far out stay small in any subseries.
+**Remember:** A normed-space series ∑xₙ converges unconditionally if every rearrangement does, and is unordered Cauchy when each ε &gt; 0 has finite F keeping finite sums outside F below ε.
 
 *True by definition.* MSC 40J05 (Summability in abstract structures), 40A05. arXiv math.CA. Level 2: later undergraduate.
 
@@ -995,7 +995,7 @@
 
 ### Unordered sums over index sets split over disjoint pieces
 
-**Remember:** Sums along finite subsets split as cleanly as the index set.
+**Remember:** For (gₖ) in a commutative topological semigroup G over K, its generalized sum is the limit of finite sums ∑<sub>k∈F</sub> gₖ as nonempty finite F ⊂ K grows by inclusion.
 
 *True by definition.* MSC 40A05 (Convergence and divergence of series and sequences), 54A20, 54H15. arXiv math.CA, math.GN. Level 3: graduate.
 
@@ -1013,7 +1013,7 @@
 
 ### Regular Nørlund means forget prefixes
 
-**Remember:** A regular Nørlund average eventually forgets each fixed partial sum.
+**Remember:** The nth Nørlund mean with positive weights p₀, …, pₙ summing to Pₙ averages s₀, …, sₙ in reverse as (pₙs₀ + ⋯ + p₀sₙ)/Pₙ.
 
 *Rules out counterexamples.* MSC 40G05 (Cesàro, Euler, Nörlund and Hausdorff methods). arXiv math.CA. Level 3: graduate.
 
@@ -1031,7 +1031,7 @@
 
 ### Borel agreement needs endpoint decay
 
-**Remember:** The two Borel sums differ only by the endpoint term.
+**Remember:** For entire B(t) = ∑aₙtⁿ/n! and partial sums sₙ of ∑aₙ, the integral Borel sum is ∫₀<sup>∞</sup> exp(−t)B(t) dt and the weak one is lim<sub>T→∞</sub> exp(−T)∑sₙTⁿ/n!.
 
 *Rules out counterexamples.* MSC 40G10 (Abel, Borel and power series methods). arXiv math.CA. Level 3: graduate.
 
@@ -1047,7 +1047,7 @@
 
 ### Poisson averages preserve ordinary sums
 
-**Remember:** Poisson weights eventually leave every fixed finite set of indices.
+**Remember:** Weak Borel summation averages the partial sums sₙ with Poisson weights exp(−t)tⁿ/n! and takes the limit as t → ∞.
 
 *True by definition.* MSC 40G10 (Abel, Borel and power series methods). arXiv math.CA. Level 3: graduate.
 
@@ -1063,7 +1063,7 @@
 
 ### The Borel sum of Euler's divergent series solves x²y′ + y = x, with error at most N!·xᴺ⁺¹
 
-**Remember:** Divide the nth coefficient by n!, sum the new series, then put each n! back with a Laplace integral.
+**Remember:** The Borel sum of ∑aₙxⁿ⁺¹ for small x &gt; 0 is ∫₀<sup>∞</sup> exp(−t/x)B(t) dt, where B(t) = ∑aₙtⁿ/n! continues analytically on \[0, ∞) with at most exponential growth.
 
 *True by definition.* MSC 40G10 (Abel, Borel and power series methods), 34M30, 44A10. arXiv math.CA. Level 3: graduate.
 
@@ -1082,7 +1082,7 @@
 
 ### Banach limits average periodic sequences
 
-**Remember:** Shifts are invisible, so every phase of the period counts equally.
+**Remember:** A Banach limit is a positive, shift-invariant linear functional on bounded real sequences that extends the ordinary limit.
 
 *True by definition.* MSC 40H05 (Functional analytic methods in summability). arXiv math.CA. Level 3: graduate.
 
@@ -1098,7 +1098,7 @@
 
 ### Moving averages detect almost convergence
 
-**Remember:** A long block must see the same mean wherever it starts.
+**Remember:** A bounded real sequence is almost convergent to L when every Banach limit assigns it the value L.
 
 *Makes the theorem clean to state or prove.* MSC 40H05 (Functional analytic methods in summability), 40G05. arXiv math.CA. Level 3: graduate.
 
@@ -1116,7 +1116,7 @@
 
 ### Ideal convergence frees Olivier's theorem from monotonicity
 
-**Remember:** Where n aₙ is large, the harmonic sum is small.
+**Remember:** An ideal I on ℕ contains finite sets but not ℕ, closed under ⊂ and finite ∪; xₙ → L along I means {n : \|xₙ − L\| ≥ ε} ∈ I, and the summable ideal takes ∑<sub>n∈A</sub> 1/n &lt; ∞.
 
 *True by definition.* MSC 40A35 (Ideal and statistical convergence), 26D15. arXiv math.CA. Level 4: research.
 
@@ -1134,7 +1134,7 @@
 
 ### Keeping original indices makes subsequences of ideal-convergent sequences converge
 
-**Remember:** Keep the original indices when restricting an ideal.
+**Remember:** For an ideal I closed under subsets and finite unions, xₙ → x along I means {n : xₙ ∉ U} ∈ I for neighborhoods U of x, and on M ∉ I the restricted ideal is {A ⊂ M : A ∈ I}.
 
 *True by definition. Confidence: low.* MSC 40A35 (Ideal and statistical convergence), 54A20. arXiv math.GN. Level 4: research.
 

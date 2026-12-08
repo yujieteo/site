@@ -1,6 +1,6 @@
 ### Defining cosh and sinh by exponentials makes their addition laws algebra
 
-**Remember:** Cosh is the even half of eᵗ, sinh the odd half.
+**Remember:** For real t, cosh t = (eᵗ + e⁻ᵗ)/2 and sinh t = (eᵗ − e⁻ᵗ)/2 are the even and odd parts of eᵗ.
 
 *True by definition. Confidence: medium.* MSC 33B10 (Exponential and trigonometric functions), 26A09. arXiv math.CA. Level 1: early undergraduate.
 
@@ -18,7 +18,7 @@
 
 ### Exponential sums make hyperbolic sine and cosine swap derivatives
 
-**Remember:** Differentiate and the sign on exp(−x) flips.
+**Remember:** Hyperbolic cosine and sine are the even and odd parts of exp(x), namely cosh x = (exp(x) + exp(−x))/2 and sinh x = (exp(x) − exp(−x))/2.
 
 *True by definition.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CA. Level 1: early undergraduate.
 
@@ -34,7 +34,7 @@
 
 ### Nonnegative inputs pick the plus root for inverse hyperbolic cosine
 
-**Remember:** Take t ≥ 0, so eᵗ is the larger root.
+**Remember:** For x ≥ 1, arcosh x is the unique t ≥ 0 solving cosh t = (eᵗ + e⁻ᵗ)/2 = x.
 
 *Rules out counterexamples.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CA. Level 1: early undergraduate.
 
@@ -50,7 +50,7 @@
 
 ### Polar form gives the exact periods of the complex exponential
 
-**Remember:** The real part sets the size and the imaginary part sets the angle.
+**Remember:** For real x and y, exp(x + iy) = eˣ(cos y + i sin y), so x sets the radius eˣ and y sets the angle.
 
 *True by definition. Confidence: medium.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CV. Level 1: early undergraduate.
 
@@ -66,7 +66,7 @@
 
 ### The arctangent integral gives the Gregory series for π
 
-**Remember:** Integrate the geometric sum to get the alternating odd reciprocals.
+**Remember:** The function arctan x is defined as the integral from 0 to x of 1/(1 + t²).
 
 *True by definition.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CA. Level 1: early undergraduate.
 
@@ -82,7 +82,7 @@
 
 ### The chosen cosine branch fixes the sign of its inverse derivative
 
-**Remember:** Choose angles with positive sine to get a negative derivative.
+**Remember:** Define arccos x as the unique angle in \[0, π\] with cosine x, where sine is positive except at the endpoints.
 
 *Rules out counterexamples.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CA. Level 1: early undergraduate.
 
@@ -98,7 +98,7 @@
 
 ### Unit-circle coordinates give the Pythagorean identity
 
-**Remember:** Points on the unit circle have squared coordinates summing to one.
+**Remember:** Turning θ radians around x² + y² = 1 from (1, 0), counterclockwise for positive θ, lands at (cos θ, sin θ).
 
 *True by definition.* MSC 33B10 (Exponential and trigonometric functions), 97G60. arXiv math.CA, math.HO. Level 1: early undergraduate.
 
@@ -116,7 +116,7 @@
 
 ### Unit-circle coordinates make sine and cosine periodic
 
-**Remember:** One more full turn lands on the same point.
+**Remember:** Traveling signed distance θ from (1, 0) along the unit circle, positive counterclockwise, gives cos θ and sin θ as the horizontal and vertical coordinates.
 
 *True by definition.* MSC 33B10 (Exponential and trigonometric functions), 97G60. arXiv math.CA, math.HO. Level 1: early undergraduate.
 
@@ -132,7 +132,7 @@
 
 ### One Lambert branch gives uniqueness
 
-**Remember:** Keep w at least minus one to get a single inverse.
+**Remember:** The principal Lambert branch W₀ is the inverse of w ↦ w exp(w) restricted to w ≥ −1, where it increases strictly from −1/e to ∞.
 
 *Rules out counterexamples.* MSC 33E20 (Other functions defined by series and integrals). arXiv math.CA. Level 1: early undergraduate.
 
@@ -152,7 +152,7 @@
 
 ### An exponential average makes sinc entire
 
-**Remember:** The exponential average has no division by zero.
+**Remember:** Normalized sinc(z) is the average of exp(2πizt) over t in \[−½, ½\], an integral with no division.
 
 *True by definition.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CV. Level 2: later undergraduate.
 
@@ -168,7 +168,7 @@
 
 ### An open strip makes the principal logarithm holomorphic
 
-**Remember:** A branch cut keeps the logarithm away from its jump.
+**Remember:** The principal logarithm inverts the exponential on the open strip −π &lt; Im z &lt; π, which exp maps one-to-one onto the plane minus the ray (−∞, 0\].
 
 *Rules out counterexamples.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CV. Level 2: later undergraduate.
 
@@ -186,7 +186,7 @@
 
 ### Defining π through the exponential gives Euler’s identity
 
-**Remember:** π is where exp(it) first reaches −1.
+**Remember:** π is the least positive real number t where exp(it) = −1.
 
 *True by definition.* MSC 33B10 (Exponential and trigonometric functions), 26A09. arXiv math.CA, math.CV. Level 2: later undergraduate.
 
@@ -202,7 +202,7 @@
 
 ### Exponential definitions make the cosine product-to-sum rule algebra
 
-**Remember:** Cosine averages opposite exponentials, so products pair into two cosines.
+**Remember:** For real x, cos x is the average of the opposite exponentials exp(ix) and exp(−ix).
 
 *True by definition.* MSC 33B10 (Exponential and trigonometric functions), 30D20. arXiv math.CA, math.CV. Level 2: later undergraduate.
 
@@ -220,7 +220,7 @@
 
 ### Hyperbola coordinates give the identity cosh²t − sinh²t = 1
 
-**Remember:** The point (cosh t, sinh t) sits on x² − y² = 1 by construction.
+**Remember:** On the right branch of x² − y² = 1, (cosh t, sinh t) is the point whose hyperbolic sector from (1, 0) has signed area t/2.
 
 *True by definition.* MSC 33B10 (Exponential and trigonometric functions), 26A09. arXiv math.CA. Level 2: later undergraduate.
 
@@ -236,7 +236,7 @@
 
 ### Logarithms modulo full turns turn every product into a sum
 
-**Remember:** Add logarithms as classes and keep no record of full turns.
+**Remember:** The logarithm of a nonzero complex w is the class of all z with exp z = w, which differ by integer multiples of 2πi.
 
 *True by definition.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CV. Level 2: later undergraduate.
 
@@ -252,7 +252,7 @@
 
 ### One complex product gives both trigonometric addition laws
 
-**Remember:** Multiply once to add both angles.
+**Remember:** Define cos t and sin t as the real and imaginary parts of exp(it), where i² = −1.
 
 *True by definition.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CA. Level 2: later undergraduate.
 
@@ -268,7 +268,7 @@
 
 ### The exponential definition makes de Moivre’s formula an exponent law
 
-**Remember:** The n-th power of exp(ix) multiplies the angle by n.
+**Remember:** For real x, cos x and sin x are the real and imaginary parts of exp(ix), so cos x + i sin x = exp(ix).
 
 *True by definition.* MSC 33B10 (Exponential and trigonometric functions), 97F50. arXiv math.CV, math.HO. Level 2: later undergraduate.
 
@@ -286,7 +286,7 @@
 
 ### The first cosine zero locates all the other zeros
 
-**Remember:** Fix the first zero and shift by half a turn.
+**Remember:** π is twice the first positive zero of cos t, defined as the real part of exp(it) for real t.
 
 *True by definition.* MSC 33B10 (Exponential and trigonometric functions). arXiv math.CA. Level 2: later undergraduate.
 
@@ -302,7 +302,7 @@
 
 ### A centered beta integral gives gamma duplication
 
-**Remember:** Center the equal arguments to turn two factors into one square.
+**Remember:** For x, y &gt; 0, the beta function B(x, y) is ∫₀¹ tˣ⁻¹(1 − t)ʸ⁻¹ dt, which also equals Γ(x)Γ(y)/Γ(x + y).
 
 *True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate.
 
@@ -318,7 +318,7 @@
 
 ### Defining beta as a gamma quotient makes beta products telescope
 
-**Remember:** Write each beta as gammas, and the middle gamma factors cancel.
+**Remember:** For x, y &gt; 0, the beta function B(x, y) is defined as the gamma quotient Γ(x)Γ(y)/Γ(x + y).
 
 *True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate.
 
@@ -334,7 +334,7 @@
 
 ### Defining beta by gamma quotients gives its recurrence at once
 
-**Remember:** Raising x by one raises two gamma arguments and leaves x/(x + y).
+**Remember:** For positive x and y, B(x, y) is defined as the gamma quotient Γ(x)Γ(y)/Γ(x + y).
 
 *True by definition. Confidence: medium.* MSC 33B15 (Gamma, beta and polygamma functions), 26A42. arXiv math.CA. Level 2: later undergraduate.
 
@@ -350,7 +350,7 @@
 
 ### Euler’s limit definition gives Γ(x + 1) = xΓ(x) at every non-pole
 
-**Remember:** Neighbouring Euler products differ by a factor tending to x.
+**Remember:** For complex x ∉ {0, −1, −2, …}, Euler's Γ(x) is the limit as k → ∞ of k! kˣ⁻¹/\[x(x + 1)⋯(x + k − 1)\].
 
 *True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate.
 
@@ -366,7 +366,7 @@
 
 ### Log convexity gives Gauss's gamma multiplication law
 
-**Remember:** Log-convexity and the factorial recurrence pin gamma down.
+**Remember:** Γ is the unique positive log-convex function on (0, ∞) satisfying Γ(1) = 1 and Γ(x + 1) = xΓ(x).
 
 *True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate.
 
@@ -382,7 +382,7 @@
 
 ### Shifting the gamma integral exposes its poles and residues
 
-**Remember:** At a pole, exactly one step contributes a zero denominator.
+**Remember:** For Re z &gt; 0, Γ(z) = ∫₀<sup>∞</sup> tᶻ⁻¹ exp(−t) dt; for z ∉ {0, −1, …}, Γ(z) = Γ(z + m)/\[z(z + 1)⋯(z + m − 1)\] with m ≥ 1 and Re(z + m) &gt; 0.
 
 *True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate.
 
@@ -398,7 +398,7 @@
 
 ### The beta integral evaluates powers of sine and cosine
 
-**Remember:** Substitute t = sin²θ, so 1 − t becomes cos²θ.
+**Remember:** For x, y &gt; 0, the beta function is B(x, y) = ∫₀¹ tˣ⁻¹(1 − t)ʸ⁻¹ dt.
 
 *True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate.
 
@@ -414,7 +414,7 @@
 
 ### The beta integral makes two shifted values add back
 
-**Remember:** The new factors t and 1 − t add to one.
+**Remember:** For x, y &gt; 0, the beta function B(x, y) is defined as ∫₀¹ tˣ⁻¹(1 − t)ʸ⁻¹ dt.
 
 *True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate.
 
@@ -430,7 +430,7 @@
 
 ### The gamma integral gives its half value from the Gaussian
 
-**Remember:** At one half, substitute a square to cancel the root.
+**Remember:** For x &gt; 0, the gamma function is defined by the integral Γ(x) = ∫₀<sup>∞</sup> tˣ⁻¹ exp(−t) dt.
 
 *True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate.
 
@@ -446,7 +446,7 @@
 
 ### The gamma integral makes its logarithm convex
 
-**Remember:** A weighted average of inputs gives a weighted product inside the integral.
+**Remember:** For x &gt; 0, Γ(x) is the integral ∫₀<sup>∞</sup> tˣ⁻¹ exp(−t) dt, whose integrand is exponential in x.
 
 *True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate.
 
@@ -464,7 +464,7 @@
 
 ### The gamma product rules out zeros of gamma
 
-**Remember:** A finite reciprocal leaves gamma no place to vanish.
+**Remember:** For all complex z, 1/Γ(z) is z exp(γz) times the product over n ≥ 1 of (1 + z/n)exp(−z/n), where γ is the Euler–Mascheroni constant.
 
 *True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate.
 
@@ -480,7 +480,7 @@
 
 ### The gamma quotient makes beta symmetric
 
-**Remember:** Swapping beta's arguments swaps the two factors.
+**Remember:** For x, y &gt; 0, the beta function B(x, y) is the gamma quotient Γ(x)Γ(y)/Γ(x + y).
 
 *True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate.
 
@@ -496,7 +496,7 @@
 
 ### The logarithmic gamma derivative extends the harmonic recurrence
 
-**Remember:** Differentiate the gamma shift to get the harmonic shift.
+**Remember:** For x ≥ 0, H(x) is γ + Γ′(x + 1)/Γ(x + 1), the logarithmic derivative of Γ at x + 1 shifted by Euler–Mascheroni's γ.
 
 *True by definition.* MSC 33B15 (Gamma, beta and polygamma functions), 39B22. arXiv math.CA. Level 2: later undergraduate.
 
@@ -512,7 +512,7 @@
 
 ### The polygamma integral fixes signs
 
-**Remember:** Each x-derivative brings down a negative factor log u.
+**Remember:** For x &gt; 0 and integer n ≥ 1, the polygamma function is ψₙ(x) = −∫₀¹ uˣ⁻¹(log u)ⁿ/(1 − u) du.
 
 *True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 2: later undergraduate.
 
@@ -528,7 +528,7 @@
 
 ### Working with 1/Γ gives a gamma product formula with no exceptions
 
-**Remember:** Gamma has poles; its reciprocal has zeros and no exceptions.
+**Remember:** The reciprocal gamma function R is 1/Γ extended by 0 at the poles 0, −1, −2, … of Γ, making R entire.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CV. Level 2: later undergraduate.
 
@@ -544,7 +544,7 @@
 
 ### Poisson arrival times make the regularized incomplete gamma a Poisson probability
 
-**Remember:** The nth arrival is late exactly when fewer than n have arrived.
+**Remember:** For integer n ≥ 1 and x ≥ 0, regularized incomplete gamma Q(n, x) is the probability the nth rate-one Poisson arrival comes after time x.
 
 *True by definition.* MSC 33B20 (Incomplete beta and gamma functions (error functions, probability integral, Fresnel integrals)), 60G55. arXiv math.CA, math.PR. Level 2: later undergraduate.
 
@@ -560,7 +560,7 @@
 
 ### Reversing the interval complements incomplete beta
 
-**Remember:** Flip the interval, and the leftover fraction has swapped parameters.
+**Remember:** For a, b &gt; 0 and 0 ≤ x ≤ 1, the regularized incomplete beta Iₓ(a, b) is the fraction of ∫₀¹ tᵃ⁻¹(1 − t)ᵇ⁻¹ dt lying over \[0, x\].
 
 *True by definition.* MSC 33B20 (Incomplete beta and gamma functions (error functions, probability integral, Fresnel integrals)). arXiv math.CA. Level 2: later undergraduate.
 
@@ -576,7 +576,7 @@
 
 ### Even powers give dilogarithm duplication
 
-**Remember:** Odd powers cancel; even powers give half the dilogarithm at z².
+**Remember:** For \|z\| &lt; 1, the dilogarithm Li₂(z) is the sum over n ≥ 1 of zⁿ/n².
 
 *True by definition.* MSC 33B30 (Higher logarithm functions). arXiv math.CV. Level 2: later undergraduate.
 
@@ -594,7 +594,7 @@
 
 ### Differentiating Gauss’s series shifts parameters
 
-**Remember:** A derivative raises every Gauss hypergeometric parameter by one.
+**Remember:** For \|z\| &lt; 1 and c ∉ {0, −1, …}, Gauss's ₂F₁(a, b; c; z) sums (a)ₙ(b)ₙ zⁿ / ((c)ₙ n!) over n ≥ 0 using rising factorials.
 
 *True by definition.* MSC 33C05 (Classical hypergeometric functions, \_2F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate.
 
@@ -610,7 +610,7 @@
 
 ### Euler’s integral gives Gauss summation
 
-**Remember:** At one, Euler’s hypergeometric integral is just another beta integral.
+**Remember:** For real a, c &gt; b &gt; 0, and convergent real z ≤ 1, Euler's ₂F₁(a, b; c; z) averages (1 − zt)⁻ᵃ using density proportional to tᵇ⁻¹(1 − t)ᶜ⁻ᵇ⁻¹ on (0, 1).
 
 *True by definition.* MSC 33C05 (Classical hypergeometric functions, \_2F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate.
 
@@ -626,7 +626,7 @@
 
 ### Bessel functions of the second kind restore independence at integers
 
-**Remember:** Divide by sin πν so the Wronskian never vanishes.
+**Remember:** The second-kind Bessel function Y(ν, x) is \[cos(πν)J(ν, x) − J(−ν, x)\]/sin(πν) for noninteger ν, and its limit in ν at integers.
 
 *Rules out counterexamples.* MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate.
 
@@ -642,7 +642,7 @@
 
 ### One generating function gives the Bessel order recurrence
 
-**Remember:** Differentiate in t to bring down the order n.
+**Remember:** For integer n, the Bessel function Jₙ(x) is the coefficient of tⁿ in the Laurent expansion of exp((x/2)(t − 1/t)).
 
 *True by definition.* MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate.
 
@@ -660,7 +660,7 @@
 
 ### The Bessel generating function expands a plane wave
 
-**Remember:** Put the coefficient variable on the unit circle and rotate it.
+**Remember:** For integer n, Jₙ(x) is the tⁿ coefficient, allowing negative powers, in the Laurent expansion of exp((x/2)(t − 1/t)).
 
 *True by definition.* MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate.
 
@@ -676,7 +676,7 @@
 
 ### The Bessel generating function gives J₋ₙ = (−1)ⁿJₙ by one substitution
 
-**Remember:** Replacing t by −1/t swaps the orders.
+**Remember:** For integer n, Jₙ(x) is the tⁿ coefficient in the Laurent series of exp((x/2)(t − 1/t)), which is invariant under t ↦ −1/t.
 
 *True by definition. Confidence: medium.* MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate.
 
@@ -692,7 +692,7 @@
 
 ### The Bessel integral gives a uniform bound of one
 
-**Remember:** An average of cosines has absolute value at most one.
+**Remember:** For integer n, the Bessel function Jₙ(x) is the average of cos(nθ − x sin θ) over θ ∈ \[0, π\].
 
 *True by definition.* MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate.
 
@@ -710,7 +710,7 @@
 
 ### The Bessel series turns order one half into sine
 
-**Remember:** Half-integer gammas turn the Bessel series into the sine series.
+**Remember:** The first-kind Bessel function of order ½ is the sum over m ≥ 0 of (−1)ᵐ(x/2) to the power 2m + ½ divided by m! Γ(m + 3/2).
 
 *True by definition.* MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>), 33B15. arXiv math.CA. Level 2: later undergraduate.
 
@@ -728,7 +728,7 @@
 
 ### Weighted differentiation lowers Bessel order
 
-**Remember:** Weight by xⁿ, and the derivative eats one factor of (m+n)!.
+**Remember:** For integer n ≥ 0, the Bessel function Jₙ(x) is the everywhere convergent sum over m ≥ 0 of (−1)ᵐ(x/2)²ᵐ⁺ⁿ/(m!(m + n)!).
 
 *True by definition.* MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CA. Level 2: later undergraduate.
 
@@ -744,7 +744,7 @@
 
 ### Chebyshev angles give the derivative
 
-**Remember:** Tₙ multiplies the angle by n, and Uₙ₋₁ is its sine ratio.
+**Remember:** For integer n ≥ 1 and 0 &lt; θ &lt; π, the Chebyshev polynomials satisfy Tₙ(cos θ) = cos(nθ) and Uₙ₋₁(cos θ) = sin(nθ)/sin θ.
 
 *True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate.
 
@@ -760,7 +760,7 @@
 
 ### Derivatives give preceding Hermite polynomials
 
-**Remember:** Differentiating exp(2tx − t²) in x multiplies it by 2t.
+**Remember:** The Hermite polynomial Hₙ(x) is n! times the coefficient of tⁿ in exp(2tx − t²).
 
 *True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate.
 
@@ -776,7 +776,7 @@
 
 ### Rodrigues's derivatives make Legendre polynomials orthogonal
 
-**Remember:** Pₙ is n derivatives of (x²−1)ⁿ, flat to order n at ±1.
+**Remember:** The Legendre polynomial Pₙ is the nth derivative of (x² − 1)ⁿ divided by 2ⁿn!, where (x² − 1)ⁿ has order-n zeros at ±1.
 
 *True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate.
 
@@ -792,7 +792,7 @@
 
 ### Rodrigues's formula reduces the Legendre norm to one beta integral
 
-**Remember:** Pₙ is n derivatives of (x²−1)ⁿ, so squaring leaves a beta integral.
+**Remember:** The Legendre polynomial Pₙ is the nth derivative of (x² − 1)ⁿ divided by 2ⁿn!, with leading coefficient (2n)!/(2ⁿ(n!)²).
 
 *True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate.
 
@@ -808,7 +808,7 @@
 
 ### Rodrigues’s formula makes Hermite polynomials orthogonal by integration by parts
 
-**Remember:** The weight times Hₙ is an nth derivative of the Gaussian.
+**Remember:** The nth Hermite polynomial Hₙ(x) is (−1)ⁿ exp(x²/2) times the nth derivative of the Gaussian exp(−x²/2).
 
 *True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate.
 
@@ -824,7 +824,7 @@
 
 ### The cosine definition gives Chebyshev roots and bounds
 
-**Remember:** On the interval from −1 to 1, Tₙ is a cosine in disguise.
+**Remember:** For integer n ≥ 0, the Chebyshev polynomial Tₙ satisfies Tₙ(cos θ) = cos(nθ) for all real θ, with cos θ strictly decreasing on \[0, π\].
 
 *True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)), 26C10. arXiv math.CA. Level 2: later undergraduate.
 
@@ -840,7 +840,7 @@
 
 ### The cosine definition makes Chebyshev polynomials compose by multiplying indices
 
-**Remember:** Tₙ multiplies the angle by n, so composing multiplies the factors.
+**Remember:** For integer n ≥ 0, the Chebyshev polynomial Tₙ satisfies Tₙ(cos θ) = cos(nθ) for every real θ, multiplying the angle θ by n.
 
 *True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate.
 
@@ -856,7 +856,7 @@
 
 ### The generating function makes the Legendre recurrence a coefficient comparison
 
-**Remember:** Legendre polynomials are the coefficients of 1/√(1−2xt+t²).
+**Remember:** The Legendre polynomial Pₙ(x) is the tⁿ coefficient of G = (1 − 2xt + t²)⁻¹ᐟ², which satisfies (1 − 2xt + t²)∂G/∂t = (x − t)G.
 
 *True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate.
 
@@ -872,7 +872,7 @@
 
 ### The Legendre generating function expands the point mass potential
 
-**Remember:** Legendre's generating function is one over a distance.
+**Remember:** The Legendre polynomial Pₙ(u) is the tⁿ coefficient of (1 − 2tu + t²)⁻¹ᐟ², the reciprocal distance for vectors of lengths 1 and t at angle cosine u.
 
 *True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate.
 
@@ -888,7 +888,7 @@
 
 ### The Legendre generating function gives both endpoint values
 
-**Remember:** At either endpoint, the square root leaves a geometric series.
+**Remember:** The Legendre polynomial Pₙ(x) is the tⁿ coefficient of (1 − 2tx + t²)⁻¹ᐟ², whose radicand becomes (1 ∓ t)² at x = ±1.
 
 *True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 2: later undergraduate.
 
@@ -904,7 +904,7 @@
 
 ### Homogeneous harmonic polynomials give the spherical Laplacian eigenvalues
 
-**Remember:** Homogeneous of degree ℓ and harmonic: the radial part fixes the eigenvalue.
+**Remember:** A spherical harmonic Y of degree ℓ is the unit-sphere restriction of a harmonic degree-ℓ homogeneous polynomial p in three variables, so p = r<sup>ℓ</sup> Y.
 
 *True by definition.* MSC 33C55 (Spherical harmonics), 35J05. arXiv math.AP. Level 2: later undergraduate.
 
@@ -920,7 +920,7 @@
 
 ### The q-gamma product telescopes under shifts
 
-**Remember:** Shifting x by one removes the first denominator factor.
+**Remember:** For 0 &lt; q &lt; 1 and x &gt; 0, the q-gamma function is (1 − q)¹⁻ˣ times the product of (1 − qⁿ⁺¹)/(1 − qⁿ⁺ˣ) over n ≥ 0.
 
 *True by definition.* MSC 33D05 (q-gamma functions, q-beta functions and integrals), 39A10. arXiv math.CA. Level 2: later undergraduate.
 
@@ -936,7 +936,7 @@
 
 ### The q-gamma shift telescopes
 
-**Remember:** A unit shift drops the first denominator factor of the q-gamma product.
+**Remember:** For 0 &lt; q &lt; 1 and x &gt; 0, the q-gamma function Γ<sub>q</sub>(x) is (1 − q)¹⁻ˣ times the product of (1 − qⁿ⁺¹)/(1 − qⁿ⁺ˣ) over integers n ≥ 0.
 
 *True by definition.* MSC 33D05 (q-gamma functions, q-beta functions and integrals). arXiv math.CA. Level 2: later undergraduate.
 
@@ -952,7 +952,7 @@
 
 ### A symmetric lattice sum makes the Weierstrass function even
 
-**Remember:** A sum over a lattice that equals its own negative.
+**Remember:** For a lattice Λ generated over ℤ by two complex numbers of non-real ratio and z ∉ Λ, the Weierstrass function is ℘(z) = 1/z² + ∑(1/(z − λ)² − 1/λ²) over nonzero λ ∈ Λ.
 
 *True by definition.* MSC 33E05 (Elliptic functions and integrals), 30D30. arXiv math.CV. Level 2: later undergraduate.
 
@@ -968,7 +968,7 @@
 
 ### Carlson’s first integral is symmetric
 
-**Remember:** Carlson’s first elliptic integral gives all three inputs the same role.
+**Remember:** For x, y, z &gt; 0, Carlson’s first symmetric elliptic integral is half the integral from 0 to ∞ of 1/√((t + x)(t + y)(t + z)).
 
 *True by definition.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CA. Level 2: later undergraduate.
 
@@ -986,7 +986,7 @@
 
 ### Elliptic functions take every value equally often modulo periods
 
-**Remember:** Count once per period cell, and opposite sides cancel.
+**Remember:** An elliptic function is a meromorphic function on ℂ with two periods of non-real ratio, whose integer lattice lets one period parallelogram capture all values.
 
 *Makes the theorem clean to state or prove.* MSC 33E05 (Elliptic functions and integrals), 30D30, 30E20. arXiv math.CV. Level 2: later undergraduate.
 
@@ -1002,7 +1002,7 @@
 
 ### Two independent periods force pole-free elliptic functions to be constant
 
-**Remember:** Two independent periods let one compact parallelogram bound the whole function.
+**Remember:** An elliptic function is a meromorphic function on ℂ with two periods of non-real ratio, so every point shifts by a period into one compact closed parallelogram.
 
 *Rules out counterexamples.* MSC 33E05 (Elliptic functions and integrals), 30D30. arXiv math.CV. Level 2: later undergraduate.
 
@@ -1018,7 +1018,7 @@
 
 ### Euler’s product gives the Gamma reflection formula by cancellation
 
-**Remember:** Pair the factors for z and −z to obtain Euler’s product for sine.
+**Remember:** Euler’s product defines Γ(z) for z ∈ ℂ ∖ {0, −1, −2, …} as 1/z times the product of (1 + 1/n)ᶻ/(1 + z/n) over n ≥ 1.
 
 *True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA, math.CV. Level 3: graduate.
 
@@ -1034,7 +1034,7 @@
 
 ### Multivariate gamma half-steps telescope
 
-**Remember:** A half-step keeps every gamma factor except the two ends.
+**Remember:** For integer p ≥ 1 and a &gt; (p − 1)/2, the multivariate gamma function Γₚ(a) is π<sup>(p(p−1)/4)</sup> times the product of Γ(a − j/2) for j = 0, …, p − 1.
 
 *True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CA. Level 3: graduate.
 
@@ -1050,7 +1050,7 @@
 
 ### A strip fixes polylogarithm inversion
 
-**Remember:** Choose one logarithm before evaluating its Bernoulli polynomial.
+**Remember:** The polylogarithm Liₙ(z) sums zᵏ/kⁿ for \|z\| &lt; 1 and continues to ℂ ∖ \[1, ∞), while z ∉ \[0, ∞) uniquely fixes x with z = exp(2πix) and 0 &lt; Re x &lt; 1.
 
 *Rules out counterexamples.* MSC 33B30 (Higher logarithm functions), 11M35. arXiv math.CA, math.NT. Level 3: graduate.
 
@@ -1068,7 +1068,7 @@
 
 ### Clausen values give tetrahedron volumes
 
-**Remember:** Tetrahedron volume is one Lobachevsky value per dihedral angle.
+**Remember:** Lobachevsky’s Λ(θ) integrates −log\|2 sin t\| on \[0, θ\], and Bloch–Wigner’s D(z) is the ideal hyperbolic tetrahedron volume for ∞, 0, 1, z signed by Im z.
 
 *True by definition.* MSC 33B30 (Higher logarithm functions), 51M10. arXiv math.CA, math.GT. Level 3: graduate.
 
@@ -1086,7 +1086,7 @@
 
 ### Dilogarithms control Euler product asymptotics
 
-**Remember:** The log of the product is a Riemann sum for the dilogarithm.
+**Remember:** For 0 &lt; a &lt; 1, the dilogarithm Li₂(a) integrates −log(1 − u)/u on \[0, a\], or equivalently −log(1 − a exp(−t)) over t ≥ 0.
 
 *True by definition.* MSC 33B30 (Higher logarithm functions), 33D05. arXiv math.CA. Level 3: graduate.
 
@@ -1104,7 +1104,7 @@
 
 ### Equal angles maximize dilogarithm volume
 
-**Remember:** One Lobachevsky value per angle, with the angles summing to π.
+**Remember:** For Λ(θ) integrating −log\|2 sin t\| on \[0, θ\] and Im z &gt; 0, Bloch–Wigner D(z) is Λ(α) + Λ(β) + Λ(γ) over the angles of triangle 0, 1, z.
 
 *True by definition.* MSC 33B30 (Higher logarithm functions), 51M10. arXiv math.CA, math.GT. Level 3: graduate.
 
@@ -1122,7 +1122,7 @@
 
 ### Gamma normalization removes order poles
 
-**Remember:** The zeros of reciprocal gamma cancel the Mellin poles.
+**Remember:** For z ∉ \[1, ∞) and Re s &gt; 0, the order-s polylogarithm Liₛ(z) is 1/Γ(s) times the integral of tˢ⁻¹ z/(exp(t) − z) over t &gt; 0.
 
 *True by definition. Confidence: medium.* MSC 33B30 (Higher logarithm functions). arXiv math.CA. Level 3: graduate.
 
@@ -1138,7 +1138,7 @@
 
 ### Matching parity recovers Dirichlet values
 
-**Remember:** Match the character parity to the retained part of the polylogarithm.
+**Remember:** For Liₙ(z) = ∑ zᵏ/kⁿ over k ≥ 1, the Clausen function Pₙ(z) on \|z\| = 1 with n ≥ 2 takes Re Liₙ(z) for odd n and Im Liₙ(z) for even n.
 
 *Rules out counterexamples. Confidence: medium.* MSC 33B30 (Higher logarithm functions), 11M06. arXiv math.NT, math.CA. Level 3: graduate.
 
@@ -1157,7 +1157,7 @@
 
 ### Nested integrals expose branch changes
 
-**Remember:** Each extra integration adds one power of log z.
+**Remember:** Starting from Li₁(z) = −log(1 − z), the polylogarithm Liₙ(z) integrates Liₙ₋₁(t)/t from 0 to z and continues along paths avoiding 0 and 1.
 
 *True by definition.* MSC 33B30 (Higher logarithm functions). arXiv math.CA. Level 3: graduate.
 
@@ -1175,7 +1175,7 @@
 
 ### Ordered simplices give shuffle products
 
-**Remember:** Sort the combined times and keep each word in order.
+**Remember:** Along a path γ avoiding a₁,…,aₙ, the iterated integral integrates ∏ γ′(tⱼ)/(γ(tⱼ) − aⱼ) over 0 &lt; t₁ &lt; ⋯ &lt; tₙ &lt; 1, and shuffles interleave words keeping each word’s order.
 
 *True by definition.* MSC 33B30 (Higher logarithm functions), 11M32. arXiv math.NT. Level 3: graduate.
 
@@ -1193,7 +1193,7 @@
 
 ### Tetrahedron volume proves five-term cancellation
 
-**Remember:** Five tetrahedra cancel in the oriented boundary of a simplex.
+**Remember:** Sending three of four distinct points at hyperbolic infinity to ∞, 0, 1 gives the fourth as their shape, whose Bloch–Wigner D is their signed ideal tetrahedron volume.
 
 *True by definition.* MSC 33B30 (Higher logarithm functions), 51M10. arXiv math.CA, math.GT. Level 3: graduate.
 
@@ -1211,7 +1211,7 @@
 
 ### The dilogarithm correction cancels its jump
 
-**Remember:** Add the argument term to cancel the imaginary jump on the cut.
+**Remember:** For z ∉ {0} ∪ \[1, ∞), the Bloch–Wigner dilogarithm is D(z) = Im Li₂(z) + arg(1 − z) log\|z\| with Li₂ = ∑ zⁿ/n² continued off \[1, ∞) and arg between −π and π.
 
 *Makes the theorem clean to state or prove.* MSC 33B30 (Higher logarithm functions). arXiv math.CV. Level 3: graduate.
 
@@ -1249,7 +1249,7 @@
 
 ### Reflection gives Pfaff’s transformation
 
-**Remember:** Reflect the averaging density, then factor out one minus z.
+**Remember:** For real z &lt; 1 and 0 &lt; b &lt; c, Gauss’s F(a,b;c;z) averages (1 − zt)⁻ᵃ over (0, 1) under the beta density proportional to tᵇ⁻¹(1 − t)ᶜ⁻ᵇ⁻¹.
 
 *True by definition.* MSC 33C05 (Classical hypergeometric functions, \_2F<sub>1</sub>). arXiv math.CA. Level 3: graduate.
 
@@ -1265,7 +1265,7 @@
 
 ### Regularizing Gauss removes parameter poles
 
-**Remember:** Divide by Γ(c + n), whose zeros swallow the poles.
+**Remember:** For \|z\| &lt; 1 and complex a, b, c, the regularized Gauss series sums (a)ₙ(b)ₙ zⁿ / (n! Γ(c + n)), replacing (c)ₙ in ₂F₁ with Γ(c + n).
 
 *True by definition.* MSC 33C05 (Classical hypergeometric functions, \_2F<sub>1</sub>). arXiv math.CV. Level 3: graduate.
 
@@ -1281,7 +1281,7 @@
 
 ### Airy’s contour gives its equation
 
-**Remember:** Ai integrates exp(t³/3 − zt) between two rapidly decaying ends.
+**Remember:** The Airy function Ai(z) is 1/(2πi) times the integral of exp(t³/3 − zt) from ∞ at angle −π/3 to ∞ at angle π/3, where t³ &lt; 0.
 
 *True by definition.* MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CV. Level 3: graduate.
 
@@ -1299,7 +1299,7 @@
 
 ### The Bessel integral gives order log-convexity
 
-**Remember:** A positive integral of exponentials is log-convex in their order parameter.
+**Remember:** For x &gt; 0 and real ν, the modified Bessel function K\_ν(x) is half the integral over ℝ of exp(−x cosh t + νt).
 
 *True by definition.* MSC 33C10 (Bessel and Airy functions, cylinder functions, \_0F<sub>1</sub>). arXiv math.CA. Level 3: graduate.
 
@@ -1315,7 +1315,7 @@
 
 ### Beta reflection gives Kummer’s transformation
 
-**Remember:** Reflecting the beta variable swaps its two parameters.
+**Remember:** For real 0 &lt; a &lt; b, Kummer’s function M(a, b, z) is the mean of exp(zt) on (0, 1) under the beta density proportional to tᵃ⁻¹(1 − t)ᵇ⁻ᵃ⁻¹.
 
 *True by definition.* MSC 33C15 (Confluent hypergeometric functions, Whittaker functions, \_1F<sub>1</sub>). arXiv math.CA. Level 3: graduate.
 
@@ -1331,7 +1331,7 @@
 
 ### Distributional differentiation gives moment recurrences
 
-**Remember:** Derivatives of functionals land on the test polynomial, with a minus sign.
+**Remember:** For a linear polynomial functional u, u′(f) = −u(f′) and (φu)(f) = u(φf), with Pearson equation (φu)′ = ψu for φ(x) = ax² + bx + c, ψ(x) = px + q.
 
 *True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 3: graduate.
 
@@ -1349,7 +1349,7 @@
 
 ### Rodrigues’s formula makes the Jacobi reflection symmetry a change of variable
 
-**Remember:** Reflection swaps the two weight factors and negates each derivative.
+**Remember:** Rodrigues’s formula defines the Jacobi polynomial P(n; α, β)(x) on (−1, 1) as (−1)ⁿ/(2ⁿn!w) times the nth derivative of w(1 − x²)ⁿ for w = (1 − x)ᵅ(1 + x)ᵝ, α, β &gt; −1.
 
 *True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 3: graduate.
 
@@ -1365,7 +1365,7 @@
 
 ### The generating function makes the Gegenbauer derivative rule one differentiation
 
-**Remember:** One derivative raises the parameter and lowers the degree.
+**Remember:** For λ &gt; 0, the Gegenbauer polynomial C(n; λ)(x) is the tⁿ coefficient in the generating function (1 − 2xt + t²)<sup>-λ</sup>.
 
 *True by definition.* MSC 33C45 (Orthogonal polynomials and functions of hypergeometric type (Jacobi, Laguerre, Hermite, Askey scheme, etc.)). arXiv math.CA. Level 3: graduate.
 
@@ -1381,7 +1381,7 @@
 
 ### Defining spherical harmonics by harmonic polynomials makes each degree rotation invariant
 
-**Remember:** Rotations preserve degree and commute with the Laplacian.
+**Remember:** A degree n spherical harmonic is a degree n homogeneous polynomial in x, y, z with zero Laplacian, restricted to the unit sphere.
 
 *True by definition.* MSC 33C55 (Spherical harmonics). arXiv math.CA. Level 3: graduate.
 
@@ -1397,7 +1397,7 @@
 
 ### Mellin powers shift Meijer parameters
 
-**Remember:** Every parameter sits beside s, so shifting s shifts them all.
+**Remember:** Meijer’s G-function integrates exp(s log z)/(2πi) times (∏<sub>j≤m</sub> Γ(b<sub>j</sub> − s) ∏<sub>j≤n</sub> Γ(1 − a<sub>j</sub> + s)) / (∏<sub>j&gt;m</sub> Γ(1 − b<sub>j</sub> + s) ∏<sub>j&gt;n</sub> Γ(a<sub>j</sub> − s)) over an admissible s-contour.
 
 *True by definition.* MSC 33C60 (Hypergeometric integrals and functions defined by them (E, G, H and I functions)). arXiv math.CA. Level 3: graduate.
 
@@ -1413,7 +1413,7 @@
 
 ### Coincident Appell arguments give Gauss
 
-**Remember:** Two equal Appell inputs combine their exponents into one Gauss parameter.
+**Remember:** For c &gt; a &gt; 0, real b, b′, and \|x\|, \|y\| &lt; 1, Appell’s F₁(a; b, b′; c; x, y) averages principal (1 − xt)<sup>-b</sup>(1 − yt)<sup>-b′</sup> under the beta density ∝ t<sup>a−1</sup>(1 − t)<sup>c−a−1</sup> on (0, 1).
 
 *True by definition.* MSC 33C65 (Appell, Horn and Lauricella functions). arXiv math.CA. Level 3: graduate.
 
@@ -1431,7 +1431,7 @@
 
 ### Geometric products give q-gamma multiplication
 
-**Remember:** Split the product into residue classes to change the base to qⁿ.
+**Remember:** For 0 &lt; q &lt; 1 and x &gt; 0, the q-gamma function Γ<sub>q</sub>(x) is (1 − q)<sup>1−x</sup> ∏<sub>k≥0</sub> (1 − q<sup>k+1</sup>)/(1 − q<sup>k+x</sup>).
 
 *True by definition.* MSC 33D05 (q-gamma functions, q-beta functions and integrals), 39A13. arXiv math.CA. Level 3: graduate.
 
@@ -1447,7 +1447,7 @@
 
 ### One product shift proves the q-binomial theorem
 
-**Remember:** Shifting z to qz drops just the first factor.
+**Remember:** For a, q ∈ ℂ with 0 &lt; \|q\| &lt; 1, the q-binomial series has z<sup>n</sup> coefficient ∏<sub>0≤j&lt;n</sub> (1 − aq<sup>j</sup>)/(1 − q<sup>j+1</sup>), and F(z) = ∏<sub>j≥0</sub> (1 − aq<sup>j</sup> z)/(1 − q<sup>j</sup> z) for \|z\| &lt; 1.
 
 *True by definition.* MSC 33D15 (Basic hypergeometric functions in one variable, \_rφ<sub>s</sub>). arXiv math.CA. Level 3: graduate.
 
@@ -1463,7 +1463,7 @@
 
 ### A theta shift reindexes terms
 
-**Remember:** One theta shift adds a full turn, and the other shifts the summation index.
+**Remember:** For Im τ &gt; 0 and z ∈ ℂ, the Jacobi theta function θ(z, τ) is ∑<sub>n∈ℤ</sub> exp(πin²τ + 2πinz).
 
 *True by definition.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CV. Level 3: graduate.
 
@@ -1481,7 +1481,7 @@
 
 ### Arithmetic–geometric means evaluate elliptic integrals
 
-**Remember:** Average arithmetically and geometrically until the two numbers agree.
+**Remember:** The arithmetic–geometric mean of positive a and b is the common limit of repeatedly replacing them with (a + b)/2 and √(ab).
 
 *Makes the theorem clean to state or prove.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CA. Level 3: graduate.
 
@@ -1497,7 +1497,7 @@
 
 ### Elliptic gamma factors cancel under inversion
 
-**Remember:** The inversion swaps the top and bottom of every factor.
+**Remember:** For 0 &lt; \|p\|, \|q\| &lt; 1, the elliptic gamma function Γ(z; p, q) is the meromorphic product ∏<sub>m,n≥0</sub> (1 − p<sup>m+1</sup>q<sup>n+1</sup>/z)/(1 − p<sup>m</sup> q<sup>n</sup> z) on z ≠ 0.
 
 *True by definition.* MSC 33E05 (Elliptic functions and integrals), 33D65. arXiv math.CV. Level 3: graduate.
 
@@ -1515,7 +1515,7 @@
 
 ### Lattice sums give Weierstrass scaling
 
-**Remember:** Scale the argument and the whole lattice together.
+**Remember:** For a lattice Λ spanned over ℤ by two ℝ-independent complex numbers and z ∉ Λ, Weierstrass’s ℘(z; Λ) is z⁻² + ∑\_{λ∈Λ∖{0}} ((z − λ)⁻² − λ⁻²).
 
 *True by definition.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CA. Level 3: graduate.
 
@@ -1531,7 +1531,7 @@
 
 ### One mean step gives Landen’s identity
 
-**Remember:** The limit stays the same after one averaging step.
+**Remember:** With M(a, b) the arithmetic–geometric mean of a, b &gt; 0—the common limit of iterating (a + b)/2 and √(ab)—K(k) = π/(2M(1, √(1 − k²))) for 0 &lt; k &lt; 1.
 
 *True by definition.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CA. Level 3: graduate.
 
@@ -1547,7 +1547,7 @@
 
 ### Sigma factors give Weierstrass differences
 
-**Remember:** Sigma factors put the zeros and poles in place.
+**Remember:** For a lattice Λ spanned over ℤ by two ℝ-independent complex numbers, Weierstrass’s sigma function σ(u) is u ∏\_{λ∈Λ∖{0}} (1 − u/λ)exp(u/λ + u²/(2λ²)).
 
 *Makes the theorem clean to state or prove.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CA. Level 3: graduate.
 
@@ -1563,7 +1563,7 @@
 
 ### Subtracting 1/λ² makes the Weierstrass ℘ series converge without a constant
 
-**Remember:** Subtract 1/λ² from each term, and the lattice sum converges.
+**Remember:** For a lattice Λ spanned over ℤ by two ℝ-independent complex numbers, the Weierstrass function is ℘(z) = 1/z² + ∑\_{λ∈Λ∖{0}} (1/(z − λ)² − 1/λ²).
 
 *Makes the theorem clean to state or prove.* MSC 33E05 (Elliptic functions and integrals), 30D30. arXiv math.CV. Level 3: graduate.
 
@@ -1579,7 +1579,7 @@
 
 ### Theta quotients avoid amplitude branches
 
-**Remember:** Divide entire theta series, and no inverse branch is ever chosen.
+**Remember:** Jacobi’s sn, cn, dn(u) scale θ₁/θ₄, θ₂/θ₄, θ₃/θ₄ at πu/(2K) with nome exp(−πK′/K) to sn′(0) = cn(0) = dn(0) = 1, where K(m) = ∫₀<sup>π/2</sup> dt/√(1 − m sin²t), K′ = K(1 − m), 0 &lt; m &lt; 1.
 
 *True by definition.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CA. Level 3: graduate.
 
@@ -1595,7 +1595,7 @@
 
 ### Theta series solve heat equations
 
-**Remember:** Mode n decays like exp(−4π²n²t), exactly as heat flow demands.
+**Remember:** With Jacobi’s θ(z, τ) = ∑<sub>n∈ℤ</sub> exp(πin²τ + 2πinz) for Im τ &gt; 0, u(x, t) = θ(x, 4πit) weights exp(2πinx) by exp(−4π²n²t) on the circumference-1 circle for t &gt; 0.
 
 *True by definition.* MSC 33E05 (Elliptic functions and integrals), 35K05. arXiv math.CA. Level 3: graduate.
 
@@ -1613,7 +1613,7 @@
 
 ### Two periods forbid lone simple poles
 
-**Remember:** Opposite edges cancel, so one nonzero residue cannot stand alone.
+**Remember:** An elliptic function is meromorphic on ℂ with two ℝ-independent periods ω₁, ω₂, and a period parallelogram has vertices p, p + ω₁, p + ω₁ + ω₂, p + ω₂.
 
 *Rules out counterexamples.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CV. Level 3: graduate.
 
@@ -1629,7 +1629,7 @@
 
 ### Weierstrass coordinates generate elliptic functions
 
-**Remember:** ℘ sees z only up to sign, and ℘′ supplies the sign.
+**Remember:** For a lattice Λ = ℤω₁ + ℤω₂ of ℝ-independent ω₁, ω₂ ∈ ℂ, Weierstrass’s ℘ is the even Λ-periodic meromorphic function with double poles exactly at Λ and ℘(z) − 1/z² → 0 as z → 0.
 
 *Makes the theorem clean to state or prove.* MSC 33E05 (Elliptic functions and integrals), 30F10. arXiv math.CA. Level 3: graduate.
 
@@ -1645,7 +1645,7 @@
 
 ### A Gaussian contour makes reciprocal gamma entire
 
-**Remember:** A Gaussian weight beats every power, so the integral never breaks.
+**Remember:** For σ &gt; 0 and w = σ + it, the reciprocal gamma function 1/Γ(z) is (1/π) ∫<sub>-∞</sub><sup>∞</sup> w<sup>1−2z</sup> exp(w²) dt using the principal logarithm of w.
 
 *True by definition.* MSC 33B15 (Gamma, beta and polygamma functions). arXiv math.CV. Level 4: research.
 
@@ -1663,7 +1663,7 @@
 
 ### Bernoulli corrections preserve distribution
 
-**Remember:** Each log\|z\| factor replaces one polylogarithm order, keeping weight n.
+**Remember:** For n ≥ 2 and 0 &lt; \|z\| &lt; 1, Zagier’s single-valued P<sub>n</sub>(z) is the real or imaginary part for odd or even n of ∑<sub>0≤k&lt;n</sub> B<sub>k</sub>(2 log\|z\|)<sup>k</sup> Li<sub>n−k</sub>(z)/k! with B₁ = −1/2, extended off 0, 1.
 
 *True by definition. Confidence: medium.* MSC 33B30 (Higher logarithm functions), 11G55. arXiv math.CA, math.NT. Level 4: research.
 
@@ -1675,7 +1675,7 @@
 
 **nLab:** [polylogarithm](https://ncatlab.org/nlab/show/polylogarithm). It says: “Polylogarithms Liₙ(x) generalize dilogarithms.”
 
-**Paper or page:** [Clean Single-Valued Polylogarithms](https://arxiv.org/abs/2104.04344v2). It says: “For any $x\\in \\mathbb {C}\\setminus \\{ 0,1\\} $ and any $n\\in \\mathbb {Z}<sub>&gt;1</sub>$, we have\\begin{gather\*}  I<sup>{\\mathrm{csv}}<sub>n</sub></sup>(x) = 2 (-1)<sup>n</sup> \\Bigg\[P<sub>n</sub>(x) +\\frac{1}{n}\\sum <sub>k=1</sub><sup>\\lceil n/2\\rceil -1</sup>(n-2k-1) \\frac{\\log <sup>2k</sup>\|x\|<sup>2}{</sup>(2k+1)!} P<sub>n-2k</sub>(x)\\Bigg\]. \\end{gather\*}”
+**Paper or page:** [Clean Single-Valued Polylogarithms](https://arxiv.org/abs/2104.04344v2). It says: “For any $x\\in \\mathbb {C}\\setminus \\{ 0,1\\} $ and any $n\\in \\mathbb {Z}<sub>&gt;1</sub>$, we have\\begin{gather\*}  I<sup>{\\mathrm{csv}}</sup><sub>n</sub>(x) = 2 (-1)<sup>n</sup> \\Bigg\[P<sub>n</sub>(x) +\\frac{1}{n}\\sum <sub>k=1</sub><sup>\\lceil n/2\\rceil -1</sup>(n-2k-1) \\frac{\\log <sup>2k</sup>\|x\|<sup>2}{</sup>(2k+1)!} P<sub>n-2k</sub>(x)\\Bigg\]. \\end{gather\*}”
 
 **Sources:**
 
@@ -1684,7 +1684,7 @@
 
 ### Clean polylogarithms give Clausen values
 
-**Remember:** On the unit circle the logarithmic corrections all vanish.
+**Remember:** For n &gt; 1, z ≠ 0, 1, and H = log\|z\|², the clean single-valued polylogarithm is 2(−1)<sup>n</sup>(P<sub>n</sub>(z) + ∑<sub>1≤k&lt;(n−1)/2</sub> (n − 2k − 1)H<sup>2k</sup> P<sub>n−2k</sub>(z)/(n(2k + 1)!)), using Zagier’s P<sub>j</sub>.
 
 *True by definition.* MSC 33B30 (Higher logarithm functions), 11G55. arXiv math.NT, math.CA. Level 4: research.
 
@@ -1702,7 +1702,7 @@
 
 ### Cross ratios organize fiber identities
 
-**Remember:** Feed cross ratios to the dilogarithm, then sum over preimages.
+**Remember:** With Bloch–Wigner’s D(z) = Im Li₂(z) + arg(1 − z) log\|z\| extended continuously to the Riemann sphere, V(a, b, c, d) applies D to the cross ratio (a − c)(b − d)/((a − d)(b − c)).
 
 *Makes the theorem clean to state or prove.* MSC 33B30 (Higher logarithm functions), 39B32. arXiv math.CA. Level 4: research.
 
@@ -1721,7 +1721,7 @@
 
 ### Dilogarithm endpoints give Mahler measure
 
-**Remember:** D is the antiderivative, so the measure is two endpoint values.
+**Remember:** On the unit circle, the Bloch–Wigner dilogarithm D(exp(iθ)) is ∫₀<sup>θ</sup> −log\|1 − exp(it)\| dt.
 
 *True by definition.* MSC 33B30 (Higher logarithm functions), 11R06. arXiv math.NT, math.CA. Level 4: research.
 
@@ -1740,7 +1740,7 @@
 
 ### Exterior products test dilogarithm identities
 
-**Remember:** The symbol (1−f) ∧ f records the derivative of D(f).
+**Remember:** For nonzero rational functions ℂ(X)× on a smooth complex curve X, Λ²ℂ(X)× is generated by slot-multiplicative u ∧ v with u ∧ u = 0, and f ≠ 0, 1 has symbol (1 − f) ∧ f.
 
 *True by definition. Confidence: medium.* MSC 33B30 (Higher logarithm functions), 39B32, 11G55. arXiv math.CA, math.NT. Level 4: research.
 
@@ -1758,7 +1758,7 @@
 
 ### Logarithm sheets resolve Rogers monodromy
 
-**Remember:** Keep the logarithm sheets and take the value modulo π².
+**Remember:** On ℂ∖{0,1}’s cover (z, p, q) with p, q ∈ ℤ continuously gluing log z + pπi and qπi − log(1 − z), extended Rogers R = Li₂(z) + log(z)log(1 − z)/2 + πi(p log(1 − z) + q log z)/2 − π²/6.
 
 *True by definition.* MSC 33B30 (Higher logarithm functions), 11G55, 57K31. arXiv math.CA, math.GT. Level 4: research.
 
@@ -1776,7 +1776,7 @@
 
 ### Rogers complements simplify cluster sums
 
-**Remember:** A negative tropical sign chooses the complementary argument.
+**Remember:** With Rogers’s L(u) = Li₂(u) + log(u)log(1 − u)/2 on (0, 1) and u = y/(1 + y), a cluster step is negative if its min-tropical monomial has nonpositive exponents, not all zero.
 
 *Makes the theorem clean to state or prove.* MSC 33B30 (Higher logarithm functions), 13F60. arXiv math.CA. Level 4: research.
 
@@ -1796,7 +1796,7 @@
 
 ### Rogers coordinates telescope a series
 
-**Remember:** Each five-term step passes two arguments on to the next.
+**Remember:** For Rogers’s L(t) = Li₂(t) + log(t)log(1 − t)/2 on (0, 1) with L(0) = 0, the five-term step sends (x, y) to (x(1 − y)/(1 − xy), y(1 − x)/(1 − xy)).
 
 *True by definition.* MSC 33B30 (Higher logarithm functions), 39B32. arXiv math.CA, math.NT. Level 4: research.
 
@@ -1816,7 +1816,7 @@
 
 ### Trilogarithm corrections make sums constant
 
-**Remember:** Two log corrections leave a derivative that the symmetries cancel.
+**Remember:** For A = log\|z\| and B = log\|1 − z\| with Li<sub>n</sub> = ∑ z<sup>k</sup>/k<sup>n</sup>, Zagier’s single-valued trilogarithm P₃(z) = Re Li₃(z) − A Re Li₂(z) − A²B/3 extends real-analytically across \[1, ∞).
 
 *True by definition. Confidence: medium.* MSC 33B30 (Higher logarithm functions), 11G55. arXiv math.CA, math.NT. Level 4: research.
 
@@ -1834,7 +1834,7 @@
 
 ### Normalized convolution joins parameters
 
-**Remember:** Multiply coefficients, then divide out the shared binomial once.
+**Remember:** Normalized finite free multiplicative convolution of degree ≤ n polynomials with constant term 1 divides the product of their x<sup>k</sup> coefficients by (−1)<sup>k</sup> binom(n, k).
 
 *True by definition.* MSC 33C20 (Generalized hypergeometric series, \_pF<sub>q</sub>). arXiv math.CA. Level 4: research.
 
@@ -1852,7 +1852,7 @@
 
 ### Divided differences clear Uvarov denominators
 
-**Remember:** R(z) minus R(x) divides by z minus x, leaving a polynomial.
+**Remember:** A Uvarov change replaces a matrix measure μ on ℝ by ν with dν(x)R(x) = L(x)dμ(x) for polynomial matrices L, R; its Cauchy transform integrates entries against 1/(z − x).
 
 *True by definition.* MSC 33C47 (Other special orthogonal polynomials and functions), 42C05. arXiv math.CA. Level 4: research.
 
@@ -1870,7 +1870,7 @@
 
 ### Double shifts detect Wronskian zeros
 
-**Remember:** A double zero at z becomes a squared factor in the measures.
+**Remember:** For finite-moment measures μ₁, …, μᵣ, n = (n₁, …, nᵣ) summing to N is normal when a unique monic degree-N polynomial is orthogonal to polynomials of degree &lt; nⱼ in each μⱼ.
 
 *Makes the theorem clean to state or prove.* MSC 33C47 (Other special orthogonal polynomials and functions), 42C05. arXiv math.CA. Level 4: research.
 
@@ -1888,7 +1888,7 @@
 
 ### Separate intervals locate orthogonal zeros
 
-**Remember:** Each separate interval needs its own quota of sign changes.
+**Remember:** For positive finite-moment μ₁, …, μᵣ infinitely supported in disjoint closed ℝ-intervals, the Angelesco polynomial is monic of degree ∑ nⱼ and μⱼ-orthogonal to polynomials of degree &lt; nⱼ.
 
 *Rules out counterexamples.* MSC 33C47 (Other special orthogonal polynomials and functions). arXiv math.CA. Level 4: research.
 
@@ -1906,7 +1906,7 @@
 
 ### Shifted measures detect zeros
 
-**Remember:** Multiplying each measure by x−z hides the root factor x−z.
+**Remember:** For finite-moment measures μ₁, …, μᵣ, n = (n₁, …, nᵣ) summing to N is normal when exactly one monic degree-N polynomial is orthogonal to polynomials of degree &lt; nⱼ in each μⱼ.
 
 *Makes the theorem clean to state or prove.* MSC 33C47 (Other special orthogonal polynomials and functions), 42C05. arXiv math.CA. Level 4: research.
 
@@ -1924,7 +1924,7 @@
 
 ### Macdonald operators give orthogonality
 
-**Remember:** A self-adjoint operator with distinct eigenvalues has orthogonal eigenvectors.
+**Remember:** The first Macdonald operator sums xᵢ ↦ qxᵢ weighted by ∏<sub>j≠i</sub>(txᵢ − xⱼ)/(xᵢ − xⱼ); for generic q, t, P\_λ is its symmetric E\_λ-eigenpolynomial with m\_λ coefficient 1.
 
 *True by definition.* MSC 33D52 (Basic orthogonal polynomials and functions associated with root systems (Macdonald polynomials, etc.)). arXiv math.CA. Level 4: research.
 
@@ -1940,7 +1940,7 @@
 
 ### Balanced parameters give elliptic ratios
 
-**Remember:** Equal parameter products cancel the multiplier from x ↦ px.
+**Remember:** With θ(x; p) = ∏<sub>j≥0</sub> (1 − xp<sup>j</sup>)(1 − p<sup>j+1</sup>/x) for 0 &lt; \|p\| &lt; 1, a theta ratio of equally many θ(ax; p) over θ(bx; p) with a, b ≠ 0 is balanced when ∏ a = ∏ b.
 
 *Rules out counterexamples.* MSC 33E05 (Elliptic functions and integrals), 33D15. arXiv math.CA. Level 4: research.
 
@@ -1958,7 +1958,7 @@
 
 ### Nonmatching multipliers make residues decisive
 
-**Remember:** Exclude the matching multipliers, and no pole-free term survives.
+**Remember:** For q = exp(2πiτ) with Im τ &gt; 0, a quasi-periodic meromorphic f satisfies f(z + π) = f(z) and f(z + πτ) = exp(−2iy)f(z) with exp(2iy) ≠ qⁿ for all n ∈ ℤ.
 
 *Rules out counterexamples.* MSC 33E05 (Elliptic functions and integrals). arXiv math.CV. Level 4: research.
 
@@ -1976,7 +1976,7 @@
 
 ### Orbital residues decide elliptic summability up to two terms
 
-**Remember:** Shifts slide poles along orbits, so orbit sums cannot change.
+**Remember:** For s with ks ≠ 0 for k ≥ 1, an orbital residue sums (z − a)⁻ᵏ coefficients over one orbit, and summable means g(z + s) − g(z) for elliptic g.
 
 *Makes the theorem clean to state or prove. Confidence: low.* MSC 33E05 (Elliptic functions and integrals), 39A10, 14K20. arXiv math.NT, math.CV. Level 4: research.
 

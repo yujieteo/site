@@ -1,6 +1,6 @@
 ### Density operators give each part of an entangled system its own state
 
-**Remember:** Trace out the other part to get the state for local measurements.
+**Remember:** A density operator has trace one and is positive semidefinite; its partial trace over part B matches the whole state's expectations on A alone.
 
 *Makes the theorem clean to state or prove.* MSC 81P16 (Quantum state spaces, operational and probabilistic concepts), 81S22, 81P40. arXiv quant-ph. Level 2: later undergraduate.
 
@@ -19,7 +19,7 @@
 
 ### Schmidt form matches reduced spectra
 
-**Remember:** Pair the sides vector to vector; both halves see the same weights.
+**Remember:** A Schmidt form writes a unit vector in a two-factor tensor product as ∑ᵢ sᵢ uᵢ ⊗ vᵢ with sᵢ &gt; 0, orthonormal uᵢ in the first factor, and orthonormal vᵢ in the second.
 
 *True by definition.* MSC 81P40 (Quantum coherence, entanglement, quantum correlations). arXiv quant-ph. Level 2: later undergraduate.
 
@@ -35,7 +35,7 @@
 
 ### Partial transpose tests separability
 
-**Remember:** Transpose one side: product states survive, so separable states stay positive.
+**Remember:** Partial transpose sends A ⊗ B to A ⊗ Bᵀ linearly, while a separable state is a probability mixture of product density matrices A ⊗ B.
 
 *True by definition.* MSC 81P42 (Entanglement measures, concurrencies, separability criteria). arXiv quant-ph. Level 2: later undergraduate.
 
@@ -53,7 +53,7 @@
 
 ### Ladder operators give equal steps
 
-**Remember:** The adjoint of the lowering operator adds one unit of energy.
+**Remember:** In units m = ω = ℏ = 1, the lowering operator a = (x + ip)/√2 and raising operator a† satisfy aa† − a†a = I with H = a†a + ½I.
 
 *True by definition.* MSC 81Q05 (Closed and approximate solutions to the Schrödinger, Dirac, Klein-Gordon and other equations of quantum mechanics). arXiv quant-ph, math-ph. Level 2: later undergraduate.
 
@@ -69,7 +69,7 @@
 
 ### Normal ordering kills vacuum averages
 
-**Remember:** An annihilation operator next to the vacuum kills the term.
+**Remember:** Normal ordering moves creation operators left of annihilation operators without commutators and adds a minus sign for each fermion swap.
 
 *True by definition.* MSC 81Q12 (Nonselfadjoint operator theory in quantum theory including creation and destruction operators), 81T10. arXiv hep-th, math-ph. Level 2: later undergraduate.
 
@@ -87,7 +87,7 @@
 
 ### Shared tables give Bell's bound
 
-**Remember:** One joint table makes the four signed products add to ±2.
+**Remember:** In a local hidden-variable model, each observer outputs ±1 using only their own 0/1 setting, private randomness, and setting-independent shared randomness.
 
 *Rules out counterexamples.* MSC 81Q65 (Alternative quantum mechanics (including hidden variables, etc.)). arXiv quant-ph. Level 2: later undergraduate.
 
@@ -106,7 +106,7 @@
 
 ### Holonomy sees hidden solenoid flux
 
-**Remember:** The loop integral of the potential counts the flux it encircles.
+**Remember:** The holonomy of charge q around an oriented closed loop C is the phase exp(iq∮<sub>C</sub> A·dℓ/ℏ) of the vector potential A along the loop.
 
 *Makes the theorem clean to state or prove.* MSC 81Q70 (Differential geometric methods, including holonomy, Berry and Hannay phases, Aharonov-Bohm effect, etc. in quantum theory). arXiv quant-ph, math-ph. Level 2: later undergraduate.
 
@@ -124,7 +124,7 @@
 
 ### Parity strings give fermion signs
 
-**Remember:** A string of earlier signs turns commuting spins into anticommuting fermions.
+**Remember:** The Jordan–Wigner operator aⱼ multiplies the lowering operator at site j by a diagonal ±1 sign operator at every earlier site.
 
 *Rules out counterexamples.* MSC 81T25 (Quantum field theory on lattices), 81R15. arXiv quant-ph, math-ph. Level 2: later undergraduate.
 
@@ -142,7 +142,7 @@
 
 ### Defined this way, indistinguishable particles can only be bosons or fermions
 
-**Remember:** Swapping twice does nothing, so one swap multiplies by +1 or −1.
+**Remember:** N particles are indistinguishable when every permutation σ of arguments multiplies their nonzero wavefunction ψ by a phase s(σ) with \|s(σ)\| = 1.
 
 *True by definition. Confidence: medium.* MSC 81V72 (Particle exchange symmetries in quantum theory (general)), 81V73, 81V74. arXiv quant-ph, math-ph. Level 2: later undergraduate.
 
@@ -160,7 +160,7 @@
 
 ### Antisymmetric fermion states enforce Pauli exclusion
 
-**Remember:** Swapping two equal labels changes nothing, yet must flip the sign.
+**Remember:** A state of N identical particles is antisymmetric when swapping two basis labels reverses the sign of its coefficient.
 
 *True by definition.* MSC 81V74 (Fermionic systems in quantum theory), 81S05, 15A75. arXiv quant-ph, math-ph. Level 2: later undergraduate.
 
@@ -176,7 +176,7 @@
 
 ### Unnormalized measurement maps compose
 
-**Remember:** Keep the probability in the trace until all measurements are done.
+**Remember:** A finite-outcome quantum instrument gives one completely positive map per outcome summing to trace-preserving, outputting probability times conditional state.
 
 *True by definition.* MSC 81P15 (Quantum measurement theory, state operations, state preparations). arXiv quant-ph. Level 3: graduate.
 
@@ -194,7 +194,7 @@
 
 ### Using generalized measurements makes Gleason's theorem hold for qubits too
 
-**Remember:** Allow all generalized measurements, and the Born rule follows in every dimension.
+**Remember:** A discrete POVM is a finite or countable family of effects 0 ≤ E ≤ I summing weakly to I, on which a noncontextual rule assigns fixed probabilities summing to 1.
 
 *Rules out counterexamples.* MSC 81P15 (Quantum measurement theory, state operations, state preparations), 81P16. arXiv quant-ph. Level 3: graduate.
 
@@ -213,7 +213,7 @@
 
 ### Treating quantum states as rays allows rotations to act with a sign
 
-**Remember:** A full turn may flip a vector's sign without changing the state.
+**Remember:** Pure states are unit vectors up to phase, so symmetries form a projective unitary representation U(g)U(h) = ω(g,h)U(gh) with \|ω(g,h)\| = 1.
 
 *Makes the theorem clean to state or prove.* MSC 81P16 (Quantum state spaces, operational and probabilistic concepts), 81R05, 81R25. arXiv quant-ph, math-ph. Level 3: graduate.
 
@@ -231,7 +231,7 @@
 
 ### Entanglement of formation is convex
 
-**Remember:** Join the two cheapest recipes to get a recipe for the mixture.
+**Remember:** The entanglement of formation of a finite-dimensional bipartite state is the infimum over pure-state mixtures of the average reduced-state entropy −∑ p log₂ p.
 
 *True by definition.* MSC 81P42 (Entanglement measures, concurrencies, separability criteria). arXiv quant-ph. Level 3: graduate.
 
@@ -249,7 +249,7 @@
 
 ### Separable states are defined as exactly what local operations can prepare
 
-**Remember:** Shared dice plus local preparation give exactly the separable states.
+**Remember:** A finite-dimensional bipartite state is separable when it is a finite probability mixture ∑ᵢ pᵢ αᵢ ⊗ βᵢ of product density operators.
 
 *True by definition.* MSC 81P42 (Entanglement measures, concurrencies, separability criteria), 81P48. arXiv quant-ph. Level 3: graduate.
 
@@ -267,7 +267,7 @@
 
 ### Partial traces show that local quantum operations cannot signal
 
-**Remember:** Bob's state sees only operators that leave Alice's side alone.
+**Remember:** The partial trace over Alice of a joint state ρ is Bob's reduced state σ satisfying trace(σY) = trace(ρ(I ⊗ Y)) for every observable Y of Bob.
 
 *True by definition. Confidence: medium.* MSC 81P45 (Quantum information, communication, networks (quantum-theoretic aspects)), 81P40, 81P16. arXiv quant-ph. Level 3: graduate.
 
@@ -285,7 +285,7 @@
 
 ### Diamond norms ignore idle systems
 
-**Remember:** Once every idle system is allowed, one more changes nothing.
+**Remember:** The diamond norm of a linear map Φ on matrices is the supremum of the trace norm of (Φ ⊗ Iₙ)(X) over all idle sizes n and X of trace norm at most 1.
 
 *True by definition.* MSC 81P47 (Quantum channels, fidelity). arXiv quant-ph. Level 3: graduate.
 
@@ -301,7 +301,7 @@
 
 ### Fidelity as the best purification overlap cannot decrease under quantum channels
 
-**Remember:** Keep the channel's environment and the overlap stays the same.
+**Remember:** The fidelity of two states is the maximum overlap \|⟨u, v⟩\| between unit-vector purifications u and v on a larger system reducing to those states.
 
 *True by definition. Confidence: medium.* MSC 81P47 (Quantum channels, fidelity). arXiv quant-ph. Level 3: graduate.
 
@@ -319,7 +319,7 @@
 
 ### Measure-and-prepare channels break entanglement
 
-**Remember:** A classical outcome can select a state but cannot carry entanglement.
+**Remember:** A measure-and-prepare channel prepares a state chosen from a measurement outcome; a channel breaks entanglement when its joint output with any reference is a product mixture.
 
 *True by definition.* MSC 81P47 (Quantum channels, fidelity). arXiv quant-ph. Level 3: graduate.
 
@@ -337,7 +337,7 @@
 
 ### One Choi matrix unifies Kraus lists
 
-**Remember:** Different Kraus lists factor the same positive matrix.
+**Remember:** The Choi matrix of a map Φ has (i, j) block Φ(\|i⟩⟨j\|), while a Kraus list represents Φ(X) as a finite sum ∑ₖ EₖXEₖ†.
 
 *True by definition.* MSC 81P47 (Quantum channels, fidelity). arXiv quant-ph. Level 3: graduate.
 
@@ -355,7 +355,7 @@
 
 ### Requiring complete positivity gives quantum channels their Kraus form
 
-**Remember:** Positive on every enlarged system means a sum of V ρ V\*.
+**Remember:** A matrix-algebra map φ is completely positive when id ⊗ φ preserves positive semidefinite k×k block matrices for every k, and its Choi matrix has (i, j) block φ(Eᵢⱼ).
 
 *Rules out counterexamples.* MSC 81P47 (Quantum channels, fidelity), 46L07. arXiv quant-ph, math.OA. Level 3: graduate.
 
@@ -374,7 +374,7 @@
 
 ### Trace distance as best measurement distinction cannot grow under quantum channels
 
-**Remember:** A channel followed by a measurement is still a measurement.
+**Remember:** The trace distance of two states is the largest total variation distance between outcome distributions of one measurement, meaning the largest probability gap on one event.
 
 *True by definition. Confidence: medium.* MSC 81P47 (Quantum channels, fidelity), 81P18. arXiv quant-ph. Level 3: graduate.
 
@@ -390,7 +390,7 @@
 
 ### Commuting states can be broadcast
 
-**Remember:** Read one shared basis label and write it onto both outputs.
+**Remember:** A channel broadcasts a family of states if every ρ in the family yields a two-part output whose two possibly correlated reduced states both equal ρ.
 
 *Rules out counterexamples.* MSC 81P50 (Quantum state estimation, approximate cloning). arXiv quant-ph. Level 3: graduate.
 
@@ -408,7 +408,7 @@
 
 ### Codes defined by stabilizers detect every error that anticommutes with one
 
-**Remember:** An anticommuting error flips the sign of a check.
+**Remember:** A stabilizer code is the n-qubit subspace fixed by every check in a commuting group of ±1, ±i Pauli tensor products excluding −I.
 
 *True by definition.* MSC 81P73 (Computational stability and error-correcting codes for quantum computation and communication processing), 81P70. arXiv quant-ph, cs.IT. Level 3: graduate.
 
@@ -424,7 +424,7 @@
 
 ### Correctable error spans stay correctable
 
-**Remember:** Check the cross-products once, then correct all linear combinations.
+**Remember:** Errors satisfy the Knill–Laflamme condition for an orthogonal code projection P when PA†BP is a scalar multiple of P for all pairs A, B.
 
 *True by definition.* MSC 81P73 (Computational stability and error-correcting codes for quantum computation and communication processing). arXiv quant-ph. Level 3: graduate.
 
@@ -442,7 +442,7 @@
 
 ### Defining the toric code by commuting checks makes its dimension a count of independent checks
 
-**Remember:** Each independent check halves the space, and a torus leaves two qubits unchecked.
+**Remember:** The toric code on a d × d torus grid puts qubits on the edges and consists of states fixed by every four-edge vertex X check A<sub>v</sub> and plaquette Z check B<sub>p</sub>.
 
 *True by definition.* MSC 81P73 (Computational stability and error-correcting codes for quantum computation and communication processing). arXiv quant-ph, cond-mat.str-el. Level 3: graduate.
 
@@ -460,7 +460,7 @@
 
 ### Valid stabilizers leave nonzero codes
 
-**Remember:** Without minus identity, averaging the group projects onto a nonzero space.
+**Remember:** A stabilizer group is a commuting group of n-qubit ±1 or ±i Pauli tensor products excluding −I, and its stabilizer code is the subspace fixed by every element.
 
 *Rules out counterexamples. Confidence: medium.* MSC 81P73 (Computational stability and error-correcting codes for quantum computation and communication processing). arXiv quant-ph. Level 3: graduate.
 
@@ -478,7 +478,7 @@
 
 ### Antiunitary time reversal squaring to minus identity pairs energy eigenstates
 
-**Remember:** Reversing time twice negates, so each state has an orthogonal twin.
+**Remember:** Time reversal is an antiunitary map T, meaning a conjugate-linear bijection of a Hilbert space with ⟨Tu, Tw⟩ = ⟨w, u⟩ for all u and w.
 
 *True by definition.* MSC 81Q10 (Selfadjoint operator theory in quantum theory, including spectral analysis), 81S05. arXiv quant-ph, math-ph. Level 3: graduate.
 
@@ -494,7 +494,7 @@
 
 ### Spectral flattening keeps every symmetry, so gapped Hamiltonians retract onto involutions
 
-**Remember:** An odd real function of H keeps every symmetry of H.
+**Remember:** Flattening an invertible Hermitian H gives sign(H) = H\|H\|⁻¹, ±1 by eigenvalue sign, and a symmetry class is unitaries or antiunitaries commuting or anticommuting with H.
 
 *True by definition.* MSC 81Q10 (Selfadjoint operator theory in quantum theory, including spectral analysis), 55R50. arXiv math-ph, cond-mat.mes-hall. Level 3: graduate.
 
@@ -510,7 +510,7 @@
 
 ### Connected graphs have unique ground modes
 
-**Remember:** Zero energy means one constant per connected component.
+**Remember:** A finite metric graph gives edges positive finite lengths, and its free Laplacian comes from summed ∫\|f′\|² on vertex-consistent functions with square-integrable edge derivatives.
 
 *Rules out counterexamples.* MSC 81Q35 (Quantum mechanics on special spaces: manifolds, fractals, graphs, lattices), 81Q10. arXiv math-ph. Level 3: graduate.
 
@@ -528,7 +528,7 @@
 
 ### Energy forms give Kirchhoff conditions
 
-**Remember:** One test value per vertex makes the edge currents add.
+**Remember:** On a finite metric graph, the energy ∑∫\|f′\|² on functions with common vertex values and square-integrable edge derivatives defines A by ⟨Af, g⟩ = ∑∫f′ conj(g′).
 
 *True by definition.* MSC 81Q35 (Quantum mechanics on special spaces: manifolds, fractals, graphs, lattices), 81Q10. arXiv math-ph. Level 3: graduate.
 
@@ -546,7 +546,7 @@
 
 ### Vertex cuts lower graph eigenvalues
 
-**Remember:** A cut allows more trial functions at the same energy.
+**Remember:** The k-th free graph Laplacian eigenvalue is the min–max of summed ∫\|f′\|² over k-dimensional trial spaces with common vertex values and square-integrable edge derivatives.
 
 *True by definition.* MSC 81Q35 (Quantum mechanics on special spaces: manifolds, fractals, graphs, lattices), 81Q10. arXiv math-ph. Level 3: graduate.
 
@@ -564,7 +564,7 @@
 
 ### Signed traces cancel excited states
 
-**Remember:** The signed trace cancels every positive-energy pair.
+**Remember:** For a self-adjoint operator Q swapping orthogonal even and odd spaces with H = Q², the Witten index at inverse temperature β is the even trace minus odd trace of exp(−βH).
 
 *True by definition.* MSC 81Q60 (Supersymmetry and quantum mechanics). arXiv hep-th, math-ph. Level 3: graduate.
 
@@ -582,7 +582,7 @@
 
 ### Berry holonomy makes the closed-loop phase factor gauge invariant
 
-**Remember:** A line's return map is one number, whatever basis labels it.
+**Remember:** Berry transport moves a unit vector ψ(t) along a closed loop of eigenlines P(t) with P(t)ψ′(t) = 0, and the Berry phase factor is the end-to-start scalar ratio.
 
 *True by definition.* MSC 81Q70 (Differential geometric methods, including holonomy, Berry and Hannay phases, Aharonov-Bohm effect, etc. in quantum theory), 53C05. arXiv quant-ph, math-ph. Level 3: graduate.
 
@@ -601,7 +601,7 @@
 
 ### Rotation generators fix the commutators of angular momentum
 
-**Remember:** Small rotations determine how angular momentum operators fail to commute.
+**Remember:** Angular momentum about an axis, for spin or orbital motion, is iħ times the zero-angle derivative of that axis's unitary rotation operator.
 
 *True by definition.* MSC 81R05 (Finite-dimensional groups and algebras motivated by physics and their representations), 81S05, 22E70. arXiv quant-ph, math-ph. Level 3: graduate.
 
@@ -617,7 +617,7 @@
 
 ### Weyl relations restore uniqueness
 
-**Remember:** Exponentiate the commutator, and the bounded-interval counterexample disappears.
+**Remember:** The Weyl relations require two vector-continuous one-parameter unitary groups U(s) and V(t) to obey U(s)V(t) = exp(icst)V(t)U(s) for all real s, t and fixed real c ≠ 0.
 
 *Rules out counterexamples.* MSC 81S05 (Commutation relations and statistics as related to quantum mechanics (general)), 81R15. arXiv math-ph, quant-ph. Level 3: graduate.
 
@@ -636,7 +636,7 @@
 
 ### Primitive channels forget their inputs
 
-**Remember:** One fixed number of steps gives every input full rank.
+**Remember:** A completely positive trace-preserving map Φ is a primitive quantum channel when one fixed power Φᴺ makes Φᴺ(ρ) positive definite for every state ρ.
 
 *Rules out counterexamples.* MSC 81S22 (Open systems, reduced dynamics, master equations, decoherence). arXiv quant-ph, math-ph. Level 3: graduate.
 
@@ -655,7 +655,7 @@
 
 ### Composition makes Moyal products associative
 
-**Remember:** Three functions multiply like the three operators they represent.
+**Remember:** The Moyal product f ⋆ g pulls back operator composition as W⁻¹(W(f)W(g)) under one-to-one Weyl quantization W of smooth rapidly decaying phase-space functions.
 
 *True by definition.* MSC 81S30 (Phase-space methods including Wigner distributions, etc. applied to problems in quantum mechanics). arXiv math-ph, hep-th. Level 3: graduate.
 
@@ -673,7 +673,7 @@
 
 ### Rank-one Wigner symbols multiply by overlaps
 
-**Remember:** Two rank-one operators meet in one inner product.
+**Remember:** The Wigner function W(ψ, φ) of square-integrable states on ℝⁿ is (2πℏ)⁻ⁿ times the Weyl symbol of v ↦ ψ⟨φ, v⟩, whose star product mirrors composition.
 
 *True by definition.* MSC 81S30 (Phase-space methods including Wigner distributions, etc. applied to problems in quantum mechanics). arXiv math-ph. Level 3: graduate.
 
@@ -691,7 +691,7 @@
 
 ### Wigner functions preserve both marginals
 
-**Remember:** Integrate out either coordinate to recover the probability density of the other.
+**Remember:** The Wigner function of a normalized smooth rapidly decaying ψ on ℝ is W(x,p) = (2π)⁻¹∫ exp(−ipy) ψ(x+y/2) conj(ψ(x−y/2)) dy.
 
 *True by definition.* MSC 81S30 (Phase-space methods including Wigner distributions, etc. applied to problems in quantum mechanics). arXiv math-ph, quant-ph. Level 3: graduate.
 
@@ -709,7 +709,7 @@
 
 ### Causal propagation gives spacelike commutation
 
-**Remember:** No retarded or advanced response means no commutator.
+**Remember:** A free scalar field satisfies \[φ(f), φ(g)\] = i⟨f, (Gᵣ − Gₐ)g⟩I on real compactly supported smooth tests, where Gᵣ and Gₐ propagate sources into causal future and past.
 
 *True by definition.* MSC 81T05 (Axiomatic quantum field theory; operator algebras), 81T20. arXiv math-ph, hep-th. Level 3: graduate.
 
@@ -727,7 +727,7 @@
 
 ### Complement cyclicity forces local faithfulness
 
-**Remember:** Cyclicity on the outside makes local action faithful.
+**Remember:** A local net assigns bounded-operator algebras to open regions that commute when spacelike, and is locally cyclic if each nonempty algebra applied to the vacuum is dense.
 
 *Rules out counterexamples.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 3: graduate.
 
@@ -743,7 +743,7 @@
 
 ### Forward spectrum gives imaginary translations
 
-**Remember:** Future imaginary shifts damp every allowed momentum.
+**Remember:** The spectrum condition puts every joint spectral value (E, k) of the translation generators in the forward cone E ≥ ‖k‖.
 
 *Rules out counterexamples.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 3: graduate.
 
@@ -759,7 +759,7 @@
 
 ### Spectral ground states survive symmetries
 
-**Remember:** Change the observables, keep the positive generator.
+**Remember:** A ground state comes from a cyclic unit vector fixed by a unitary group implementing time evolution with nonnegative generator.
 
 *True by definition.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 3: graduate.
 
@@ -777,7 +777,7 @@
 
 ### Split inclusions allow independent states
 
-**Remember:** A type I factor separates the two sets of observables.
+**Remember:** An inclusion M ⊂ N of von Neumann algebras is split when a type I factor F satisfies M ⊂ F ⊂ N.
 
 *Makes the theorem clean to state or prove.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 3: graduate.
 
@@ -795,7 +795,7 @@
 
 ### Reflected covariance tests Gaussian laws
 
-**Remember:** For Gaussian laws, positivity of the reflected covariance is enough.
+**Remember:** Reflected covariance is 𝔼\[X(f ∘ θ)X(g)\] on positive-time tests, and reflection positivity requires 𝔼\[conj(F ∘ θ)F\] ≥ 0.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T08 (Constructive quantum field theory). arXiv math-ph. Level 3: graduate.
 
@@ -813,7 +813,7 @@
 
 ### Reflection positivity survives weak limits
 
-**Remember:** Weak convergence preserves each bounded continuous reflection test.
+**Remember:** A field law invariant under time reversal θ is reflection positive if 𝔼\[conj(F ∘ θ)F\] ≥ 0 for bounded continuous positive-time F.
 
 *True by definition. Confidence: medium.* MSC 81T08 (Constructive quantum field theory). arXiv math-ph. Level 3: graduate.
 
@@ -831,7 +831,7 @@
 
 ### Split weights preserve reflection positivity
 
-**Remember:** Put one copy of the weight inside each half of the reflection test.
+**Remember:** For a bounded nonnegative positive-time weight w, the split-weighted law under time reversal θ has density w(w ∘ θ)/𝔼\[w(w ∘ θ)\].
 
 *True by definition. Confidence: medium.* MSC 81T08 (Constructive quantum field theory). arXiv math-ph. Level 3: graduate.
 
@@ -847,7 +847,7 @@
 
 ### Wick subtraction saves the square
 
-**Remember:** Subtract the expected square before summing the modes.
+**Remember:** The Wick square of a cutoff Gaussian field φₙ at a point x is φₙ(x)² − 𝔼\[φₙ(x)²\], the pointwise square minus its expectation.
 
 *Rules out counterexamples.* MSC 81T08 (Constructive quantum field theory). arXiv math-ph. Level 3: graduate.
 
@@ -865,7 +865,7 @@
 
 ### Charge characters exclude fractional monopoles
 
-**Remember:** A closed surface bounds nothing, so its flux must be whole.
+**Remember:** A degree-two differential character assigns an additive ℝ/ℤ phase to each 1-cycle that equals normalized magnetic flux mod ℤ on boundaries.
 
 *Rules out counterexamples.* MSC 81T13 (Yang-Mills and other gauge theories in quantum field theory). arXiv hep-th, math-ph. Level 3: graduate.
 
@@ -886,7 +886,7 @@
 
 ### The covariant derivative commutator gives gauge-covariant field strength
 
-**Remember:** Conjugating two derivatives also conjugates their commutator.
+**Remember:** Field strength F is the commutator DᵢDⱼ − DⱼDᵢ of covariant derivatives, which conjugate as UDU⁻¹ under a gauge change U.
 
 *True by definition.* MSC 81T13 (Yang-Mills and other gauge theories in quantum field theory), 53C05. arXiv hep-th, math-ph. Level 3: graduate.
 
@@ -902,7 +902,7 @@
 
 ### The trace of parallel transport makes Wilson loops gauge invariant
 
-**Remember:** Loop transport changes by conjugation, and conjugation does not change its trace.
+**Remember:** A Wilson loop is the trace, in a chosen representation, of a connection's parallel transport around a closed path.
 
 *True by definition.* MSC 81T13 (Yang-Mills and other gauge theories in quantum field theory), 53C05. arXiv hep-th, math-ph. Level 3: graduate.
 
@@ -922,7 +922,7 @@
 
 ### Differential extensions localize scale changes
 
-**Remember:** Changing the logarithm leaves only the Laplacian of a fundamental solution.
+**Remember:** The differential extension of \|x\|⁻⁴ at scale μ &gt; 0 in ℝ⁴ is the distributional Laplacian −¼ Δ\[log(μ²\|x\|²)/\|x\|²\].
 
 *True by definition. Confidence: medium.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 3: graduate.
 
@@ -940,7 +940,7 @@
 
 ### Automorphisms count Wick pairings
 
-**Remember:** Divide by the permutations that leave the pairing unchanged.
+**Remember:** A diagram G is an orbit of pairings under relabellings fixing external labels, and Aut(G) is one pairing's stabilizer.
 
 *True by definition.* MSC 81T18 (Feynman diagrams). arXiv math-ph, hep-th. Level 3: graduate.
 
@@ -956,7 +956,7 @@
 
 ### Projective gauges allow partial sums
 
-**Remember:** Each allowed normalization selects one point on every positive ray.
+**Remember:** For f homogeneous of degree −n on positive ℝⁿ, the projective form fω contracts radial x into the first slot of the volume form.
 
 *True by definition.* MSC 81T18 (Feynman diagrams), 81Q30. arXiv hep-th, math-ph. Level 3: graduate.
 
@@ -974,7 +974,7 @@
 
 ### Wick ordering removes self-contractions
 
-**Remember:** Subtract each vertex variance before expanding the joint exponential.
+**Remember:** The nth Wick power of a centered Gaussian X is n! times the tⁿ coefficient of exp(tX − t² Var(X)/2).
 
 *Rules out counterexamples.* MSC 81T18 (Feynman diagrams). arXiv math-ph, hep-th. Level 3: graduate.
 
@@ -992,7 +992,7 @@
 
 ### Contractions turn time ordering into multiplication
 
-**Remember:** Time ordering is ordinary multiplication seen through exp(ℏC/2).
+**Remember:** The time-ordered product sums all disjoint pairwise contractions of F and G with ℏ times the Feynman kernel, matching T = exp(ℏC/2).
 
 *True by definition.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph. Level 3: graduate.
 
@@ -1008,7 +1008,7 @@
 
 ### Field equations remove commutator degeneracy
 
-**Remember:** Quotient by the field equation, and only zero pairs to nothing.
+**Remember:** A test class labeling a smeared Klein–Gordon field is a smooth compactly supported function f modulo Ph for compactly supported smooth h.
 
 *Rules out counterexamples.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph. Level 3: graduate.
 
@@ -1026,7 +1026,7 @@
 
 ### Hadamard kernels admit powers
 
-**Remember:** Future-pointing singular directions never add up to zero.
+**Remember:** A scalar Hadamard two-point function has wave front set (k, −k′) where k is future lightlike and k′ is parallel-transported along the ray.
 
 *Rules out counterexamples.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds), 35A27. arXiv math-ph. Level 3: graduate.
 
@@ -1044,7 +1044,7 @@
 
 ### Hadamard kernels restrict to Cauchy data
 
-**Remember:** Lightlike singular directions are never normal to a spacelike surface.
+**Remember:** A scalar Hadamard two-point function has wave front set (k, −k′) for nonzero future lightlike k parallel-transported along a light ray to k′.
 
 *Makes the theorem clean to state or prove.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds), 35A27. arXiv math-ph. Level 3: graduate.
 
@@ -1062,7 +1062,7 @@
 
 ### The commutator completes Hadamard directions
 
-**Remember:** W may be singular only along future-pointing light rays.
+**Remember:** A distribution W passes the Hadamard test if its wave front set lies in pairs (k, −k′) of future lightlike k and its ray transport k′.
 
 *True by definition.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds), 35A27. arXiv math-ph. Level 3: graduate.
 
@@ -1080,7 +1080,7 @@
 
 ### Adding twisted sectors makes the partition function of an orbifold modular invariant
 
-**Remember:** The modular group turns an insertion into a twist, so the sum must hold both.
+**Remember:** An orbifold CFT keeps G-fixed states across g-twisted sectors, with torus partition function (1/\|G\|) Σ Z(g, h) over commuting pairs (g, h).
 
 *True by definition. Confidence: medium.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 81T30. arXiv hep-th, math-ph. Level 3: graduate.
 
@@ -1099,7 +1099,7 @@
 
 ### Sewing gives an annulus semigroup
 
-**Remember:** Lengths add under sewing, so the operators multiply.
+**Remember:** A Segal theory assigns state spaces to circles and linear operators to conformal annuli so sewing annuli along a circle composes their operators.
 
 *True by definition.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics). arXiv math-ph. Level 3: graduate.
 
@@ -1117,7 +1117,7 @@
 
 ### The Sugawara construction turns translation invariance into the KZ equations
 
-**Remember:** Translation is a Casimir, so derivatives become sums over other points.
+**Remember:** The Sugawara translation operator is L₋₁ = (1/(k+h∨)) Σₐ Σₘ≥₀ Jᵃ₋₁₋ₘ Jᵃₘ, and a primary vector is killed by all positive-index modes.
 
 *True by definition.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 17B67, 32G34. arXiv math.QA, math-ph. Level 3: graduate.
 
@@ -1135,7 +1135,7 @@
 
 ### Integer levels preserve Chern–Simons phases
 
-**Remember:** Integer levels make a winding change invisible to the phase.
+**Remember:** The Chern–Simons action at integer level k is Sₖ(A) = (k/4π)∫tr(A∧dA + ⅔A∧A∧A), with quantum phase exp(iSₖ(A)).
 
 *Rules out counterexamples.* MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv hep-th, math-ph. Level 3: graduate.
 
@@ -1155,7 +1155,7 @@
 
 ### Surface integration gives Chern–Simons curvature
 
-**Remember:** Integrate the universal curvature to get the curvature of the line.
+**Remember:** The Chern–Simons line is a line bundle with connection over connections on a closed surface, integrating the universal degree-four class.
 
 *True by definition.* MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv hep-th, math-ph. Level 3: graduate.
 
@@ -1173,7 +1173,7 @@
 
 ### BV cohomology turns an expectation value into a cohomology class
 
-**Remember:** Functions are top forms, and top cohomology is one number.
+**Remember:** The BV operator Δ on polyvector fields transports the de Rham differential across contraction with the weighted volume form μ<sub>S</sub> = e<sup>S/ħ</sup>μ.
 
 *True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods), 58A12. arXiv math-ph, math.DG. Level 3: graduate.
 
@@ -1189,7 +1189,7 @@
 
 ### Disjoint intervals make a locally constant prefactorization algebra on ℝ associative
 
-**Remember:** Three intervals in a row give associativity, because both groupings give the same map.
+**Remember:** A prefactorization algebra assigns spaces F(U) with composable maps ⊗F(Uᵢ) → F(V) for disjoint opens Uᵢ ⊂ V, locally constant if interval inclusions give isomorphisms.
 
 *True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods), 18M60. arXiv math.QA, math-ph. Level 3: graduate.
 
@@ -1207,7 +1207,7 @@
 
 ### Unitary conjugation preserves spectral actions
 
-**Remember:** The action is a trace, and traces ignore change of basis.
+**Remember:** The bosonic spectral action of a self-adjoint Dirac operator D at scale Λ &gt; 0 is Tr f(D/Λ) for a bounded Borel f making f(D/Λ) trace class.
 
 *True by definition.* MSC 81T75 (Noncommutative geometry methods in quantum field theory), 58B34. arXiv math-ph, math.OA. Level 3: graduate.
 
@@ -1225,7 +1225,7 @@
 
 ### Braids allow arbitrary exchange phases
 
-**Remember:** A double exchange need not undo a phase.
+**Remember:** A braid is a collision-free planar particle motion modulo endpoint-fixing deformation, mapped multiplicatively to unit complex numbers by a scalar exchange rule.
 
 *Makes the theorem clean to state or prove.* MSC 81V27 (Anyons). arXiv quant-ph, hep-th. Level 3: graduate.
 
@@ -1243,7 +1243,7 @@
 
 ### Statistics as a representation of the fundamental group of configuration space allows anyons only in the plane
 
-**Remember:** In space a double swap can be undone; in the plane it winds one particle around the other.
+**Remember:** Exchange statistics is a homomorphism from the fundamental group of N-element subsets of ℝ<sup>d</sup> to the unit circle, giving each configuration loop's phase.
 
 *Makes the theorem clean to state or prove.* MSC 81V27 (Anyons), 20F36, 55R80. arXiv math-ph, cond-mat.mes-hall. Level 3: graduate.
 
@@ -1262,7 +1262,7 @@
 
 ### Boson Fock spaces factor
 
-**Remember:** One-particle direct sums become many-particle tensor products.
+**Remember:** Bosonic Fock space is the Hilbert direct sum of symmetric tensor powers including degree zero, with an orthonormal basis of occupation vectors.
 
 *True by definition. Confidence: medium.* MSC 81V73 (Bosonic systems in quantum theory). arXiv math-ph, quant-ph. Level 3: graduate.
 
@@ -1278,7 +1278,7 @@
 
 ### Inside the Bohr topos, Gleason's theorem says quantum states are classical states
 
-**Remember:** Linear on each commuting piece is linear inside the topos.
+**Remember:** The Bohr topos of a C\*-algebra A is the topos of covariant functors on unital commutative subalgebras, where states are restriction-compatible families.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 81P10 (Logical foundations of quantum mechanics; quantum logic (quantum-theoretic aspects)), 18B25, 46L30. arXiv quant-ph, math.OA. Level 4: research.
 
@@ -1297,7 +1297,7 @@
 
 ### Kochen–Specker says the spectral presheaf has no global elements
 
-**Remember:** A global element picks one compatible character in every context.
+**Remember:** The spectral presheaf assigns each unital commutative von Neumann subalgebra its characters V → ℂ, and a global element picks restriction-compatible choices.
 
 *Makes the theorem clean to state or prove.* MSC 81P10 (Logical foundations of quantum mechanics; quantum logic (quantum-theoretic aspects)), 18B25, 46L05. arXiv quant-ph, math.OA. Level 4: research.
 
@@ -1316,7 +1316,7 @@
 
 ### Conditional min-entropy as guessing probability cannot drop when the evidence is processed
 
-**Remember:** Spoiling the evidence cannot improve the best guess.
+**Remember:** Conditional min-entropy Hₘᵢₙ(X\|B) is −log₂ of the best guessing chance max ∑ₓ pₓ tr(Mₓρₓ) over positive operators Mₓ summing to the identity.
 
 *True by definition. Confidence: medium.* MSC 81P17 (Quantum entropies), 81P47. arXiv quant-ph, cs.IT. Level 4: research.
 
@@ -1334,7 +1334,7 @@
 
 ### A graph test for independence that works in cyclic quantum causal models
 
-**Remember:** Break cycles, then test separation while conditioning on every postselection node.
+**Remember:** X and Y are p-separated given Z if replacing cycle-breaking edges u → v by a source s → v and postselection from u, s d-separates them given Z and all postselection nodes.
 
 *Makes the theorem clean to state or prove.* MSC 81P45 (Quantum information, communication, networks (quantum-theoretic aspects)), 62H22. arXiv quant-ph, cs.AI. Level 4: research.
 
@@ -1352,7 +1352,7 @@
 
 ### Keeping the prior state makes the Petz recovery map compose correctly
 
-**Remember:** Keep the prior with the channel to compose inferences backwards.
+**Remember:** A retrodiction functor maps each channel Φ(ρ) = σ between faithful prior states on finite-dimensional systems to one from σ to ρ, keeping identities and reversing composition.
 
 *Makes the theorem clean to state or prove.* MSC 81P45 (Quantum information, communication, networks (quantum-theoretic aspects)), 18A22. arXiv quant-ph, math.CT. Level 4: research.
 
@@ -1370,7 +1370,7 @@
 
 ### Metaplectic generators preserve oscillator levels
 
-**Remember:** Commuting symmetries preserve each energy level.
+**Remember:** The quantum generator of a symplectic generator commuting with oscillator rotation is the self-adjoint generator of its flow lifted to the metaplectic double cover.
 
 *True by definition.* MSC 81R05 (Finite-dimensional groups and algebras motivated by physics and their representations), 81Q05. arXiv math-ph. Level 4: research.
 
@@ -1388,7 +1388,7 @@
 
 ### Monomials give metaplectic eigenvalues
 
-**Remember:** A monomial multiplies the eigenvalues of its factors.
+**Remember:** In the Bargmann Gaussian-norm space of orthogonal monomials, a unitary g has two metaplectic lifts multiplying f(g⁻¹z) by an inverse square root of det g.
 
 *True by definition.* MSC 81R05 (Finite-dimensional groups and algebras motivated by physics and their representations), 81Q10. arXiv math-ph. Level 4: research.
 
@@ -1406,7 +1406,7 @@
 
 ### Biunitary averaging preserves trace
 
-**Remember:** The second unitary identity is the one the trace needs.
+**Remember:** A unitary operator matrix U = (Uᵢⱼ) on finite-dimensional K is biunitary when (Uᵢⱼ\*) is unitary, and a state φ averages x to (φ ⊗ id)(U(I ⊗ x)U\*).
 
 *Rules out counterexamples.* MSC 81R50 (Quantum groups and related algebraic methods applied to problems in quantum theory), 81R15. arXiv math-ph, quant-ph. Level 4: research.
 
@@ -1424,7 +1424,7 @@
 
 ### Canonical split entropy respects symmetry
 
-**Remember:** The vacuum picks a factor that moves with the inclusion.
+**Remember:** In a split inclusion N ⊂ M with Ω cyclic and separating for N, M, and A = N ∨ M′, the canonical intermediate type I factor is N ∨ JNJ via the modular conjugation J of A.
 
 *True by definition. Confidence: medium.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research.
 
@@ -1442,7 +1442,7 @@
 
 ### Composition makes sector fusion associative
 
-**Remember:** Charges compose once they act on one algebra.
+**Remember:** A localized charge is a unital \*-endomorphism fixing observables spacelike to one double cone, transportable by equivalence to any cone, and fused by composition.
 
 *True by definition.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research.
 
@@ -1460,7 +1460,7 @@
 
 ### Cyclic vacua remove invisible states
 
-**Remember:** A dense set of vacuum descendants leaves no room for an unseen sector.
+**Remember:** A vacuum is cyclic when products of test-function-smeared fields applied to it span a dense subspace, with vacuum expectations giving the correlation functions.
 
 *Rules out counterexamples.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, hep-th. Level 4: research.
 
@@ -1478,7 +1478,7 @@
 
 ### Defining temperature by the KMS condition makes the vacuum thermal for an accelerated observer
 
-**Remember:** Every state is thermal for its own modular flow; for the vacuum on a wedge, that flow is the boost.
+**Remember:** A state φ is β-KMS for automorphisms α<sub>t</sub> when φ(a α<sub>t</sub>(b)) and φ(α<sub>t</sub>(b) a) are the two boundary values of one analytic function on a width-β strip.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T05 (Axiomatic quantum field theory; operator algebras), 81T20, 46L60. arXiv math-ph, gr-qc. Level 4: research.
 
@@ -1498,7 +1498,7 @@
 
 ### Disjoint unions make observables commute
 
-**Remember:** Separate spacetime components land in separate tensor factors.
+**Remember:** A symmetric monoidal theory maps spacetimes to unital algebras and embeddings to unital algebra maps functorially, identifying A(M ⊔ N) with A(M) ⊗ A(N) compatibly.
 
 *True by definition.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research.
 
@@ -1514,7 +1514,7 @@
 
 ### Fixed vectors describe standard real subspaces
 
-**Remember:** Every vector in the domain splits into two fixed parts.
+**Remember:** Closed real K is standard if K ∩ iK = {0} and K + iK is dense; a closed conjugate-linear involution S is closed, densely defined, maps its domain to itself, and has S² = id.
 
 *True by definition.* MSC 81T05 (Axiomatic quantum field theory; operator algebras), 81R15. arXiv math-ph. Level 4: research.
 
@@ -1532,7 +1532,7 @@
 
 ### Gaussian states factor across symplectic sums
 
-**Remember:** A sum of Gaussian exponents gives a product state.
+**Remember:** On the Weyl algebra W(h)W(k) = exp(−iβ(h,k))W(h+k), the centered Gaussian state of positive symmetric α with \|β(h,k)\|² ≤ α(h,h)α(k,k) gives W(h) expectation exp(−α(h,h)/2).
 
 *True by definition.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research.
 
@@ -1550,7 +1550,7 @@
 
 ### Haag duality localizes charge intertwiners
 
-**Remember:** An operator commuting with the outside belongs inside.
+**Remember:** In a local net of spacelike-commuting operator algebras, Haag duality makes each double cone's algebra equal to all bounded operators commuting with its spacelike exterior.
 
 *Rules out counterexamples. Confidence: medium.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research.
 
@@ -1568,7 +1568,7 @@
 
 ### Haag duality localizes purification changes
 
-**Remember:** Equal expectations on one side allow a change of vector on the other.
+**Remember:** Two von Neumann algebras, weakly closed unital \*-algebras on one Hilbert space, satisfy Haag duality when each is all bounded operators commuting with the other.
 
 *Rules out counterexamples.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, quant-ph. Level 4: research.
 
@@ -1586,7 +1586,7 @@
 
 ### Microcausal observables make the Wick algebra well defined
 
-**Remember:** Forbid the directions in which Hadamard singularities would collide.
+**Remember:** A microcausal polynomial observable has compactly supported distributional coefficients on Xⁿ whose wave front sets contain no tuple wholly in the closed future or closed past cone.
 
 *Makes the theorem clean to state or prove.* MSC 81T05 (Axiomatic quantum field theory; operator algebras), 81T20, 46F10. arXiv math-ph, math.AP. Level 4: research.
 
@@ -1605,7 +1605,7 @@
 
 ### One algebra collects net representations
 
-**Remember:** Glue the interval algebras before representing them.
+**Remember:** The universal C\*-algebra of a circle net completes the interval algebras, with their relations and inclusions, under the supremum seminorm over compatible representations.
 
 *True by definition.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research.
 
@@ -1623,7 +1623,7 @@
 
 ### Perturbative AQFT uses power series and local nets, not a global C\*-algebra
 
-**Remember:** Allow formal power series, and keep only the local algebras.
+**Remember:** A perturbative local net assigns causal regions unital \*-algebras of formal power series in ℏ and the coupling, with compatible embeddings and spacelike commutation.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T05 (Axiomatic quantum field theory; operator algebras), 81T15, 81T20. arXiv math-ph, hep-th. Level 4: research.
 
@@ -1641,7 +1641,7 @@
 
 ### Strong additivity repairs punctured intervals
 
-**Remember:** With strong additivity, a deleted point hides no observables.
+**Remember:** An inclusion-respecting circle net of interval von Neumann algebras is strongly additive when any interior cut yields two intervals whose algebras generate the whole with weak limits.
 
 *True by definition. Confidence: medium.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research.
 
@@ -1657,7 +1657,7 @@
 
 ### Symplectic complements preserve standardness
 
-**Remember:** The symplectic complement swaps density and zero intersection.
+**Remember:** A closed real subspace K is standard if K + iK is dense and K ∩ iK = {0}, and its symplectic complement K′ is all vectors whose inner products with K have zero imaginary part.
 
 *True by definition.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research.
 
@@ -1673,7 +1673,7 @@
 
 ### Symplectic kernels detect central observables
 
-**Remember:** A symplectic overlap gives central Weyl operators.
+**Remember:** For closed real H, R(H) is the symmetric-Fock von Neumann algebra of Weyl unitaries W(h)W(k) = exp(−i Im ⟨h,k⟩)W(h+k), and H′ is all k with Im ⟨k,h⟩ = 0 for h ∈ H.
 
 *Makes the theorem clean to state or prove.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research.
 
@@ -1691,7 +1691,7 @@
 
 ### Taking the algebra of observables as the system keeps inequivalent representations in one theory
 
-**Remember:** Fix the algebra, and each Hilbert space is only one family of its states.
+**Remember:** An algebraic quantum system is a C\*-algebra 𝔄 of observables, where each state, a norm-1 positive linear functional, induces a Hilbert space representation via GNS.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T05 (Axiomatic quantum field theory; operator algebras), 46L60, 81R15. arXiv math-ph, math.OA. Level 4: research.
 
@@ -1710,7 +1710,7 @@
 
 ### Wedge intersections preserve local commutation
 
-**Remember:** Use opposite wedges to separate bounded algebras.
+**Remember:** A Minkowski wedge is a Poincaré image of x₁ &gt; \|t\|, opposite wedges get commutant von Neumann algebras, and a bounded region takes the intersection of containing wedge algebras.
 
 *True by definition.* MSC 81T05 (Axiomatic quantum field theory; operator algebras). arXiv math-ph, math.OA. Level 4: research.
 
@@ -1728,7 +1728,7 @@
 
 ### Double poles fail reflection positivity
 
-**Remember:** A positive Fourier multiplier can still give a negative reflected test.
+**Remember:** A centered stationary real Gaussian field with covariance K is reflection positive if K(s + t) for s, t &gt; 0 forms a nonnegative quadratic form on smooth real tests supported at t &gt; 0.
 
 *Rules out counterexamples.* MSC 81T08 (Constructive quantum field theory). arXiv math-ph. Level 4: research.
 
@@ -1746,7 +1746,7 @@
 
 ### Mirror parity identifies reflected covariance
 
-**Remember:** Odd mirror images vanish on the mirror; even ones have zero slope.
+**Remember:** For an isometric reflection θ across a fixed boundary and C(x,y) the kernel of (−Δ + m²)⁻¹ with m &gt; 0, the even mirror sum and odd mirror difference are C(x,y) ± C(θx,y).
 
 *Makes the theorem clean to state or prove.* MSC 81T08 (Constructive quantum field theory). arXiv math-ph. Level 4: research.
 
@@ -1764,7 +1764,7 @@
 
 ### Reflection positivity gives nonnegative norms
 
-**Remember:** Reflect one argument before asking whether the pairing can be a norm.
+**Remember:** For positive-time observables F, G under time reversal θ, reflection positivity requires the reflected pairing B(F,G) = 𝔼\[conj(F ∘ θ)G\] to satisfy B(F,F) ≥ 0 for all F.
 
 *Rules out counterexamples.* MSC 81T08 (Constructive quantum field theory). arXiv math-ph, hep-th. Level 4: research.
 
@@ -1782,7 +1782,7 @@
 
 ### Wick squares change field masses
 
-**Remember:** Change the mass in the precision and center the quadratic weight.
+**Remember:** On the flat 2-torus under Gaussian μ(b) of covariance (−Δ+b)⁻¹ for b &gt; 0, the integrated Wick square Q is the mean-square limit of μ(b)-centered truncated square integrals.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T08 (Constructive quantum field theory). arXiv math-ph. Level 4: research.
 
@@ -1807,7 +1807,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Chern–Simons theory with ghosts and antifields is the AKSZ model on 𝔤\[1\]
 
-**Remember:** Plug the whole superfield into the Chern–Simons formula.
+**Remember:** On target 𝔤\[1\] with Chevalley–Eilenberg Q and degree-2 invariant inner product, an AKSZ field on closed oriented 3-manifold M is a total-degree-1 superfield 𝒜 in Ω•(M) ⊗ 𝔤.
 
 *True by definition.* MSC 81T13 (Yang-Mills and other gauge theories in quantum field theory), 81T70, 57R56. arXiv math-ph, hep-th. Level 4: research.
 
@@ -1825,7 +1825,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Heat-kernel weights survive face subdivision
 
-**Remember:** Erase a new edge by adding the two heat times.
+**Remember:** With Haar edge weights on an oriented surface graph in a bi-invariant compact Lie group, the density multiplies each disk face's area-time heat kernel at its boundary product.
 
 *True by definition.* MSC 81T13 (Yang-Mills and other gauge theories in quantum field theory). arXiv math-ph, math.DG. Level 4: research.
 
@@ -1843,7 +1843,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Torsion flux operators need not commute
 
-**Remember:** Flat flux can still have a nontrivial commutator.
+**Remember:** On closed oriented 5-manifold M, degree-3 differential cohomology flux shifts Uₐ of flat odd order obey UₐUᵦUₐ⁻¹Uᵦ⁻¹ = exp(2πi∫<sub>M</sub> a∪b) with the integral in ℝ/ℤ.
 
 *Makes the theorem clean to state or prove.* MSC 81T13 (Yang-Mills and other gauge theories in quantum field theory). arXiv hep-th, math-ph. Level 4: research.
 
@@ -1861,7 +1861,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Action exponentials transport master equations
 
-**Remember:** Transport the exponential with a map that respects the differential.
+**Remember:** For action exponential E = exp(I/ℏ) and linear differential D with D² = 0, the exponential quantum master equation is DE = 0, with pairing changes acting linearly on E via R.
 
 *True by definition.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory), 81T70. arXiv hep-th, math-ph. Level 4: research.
 
@@ -1879,7 +1879,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Causal perturbation theory makes causal factorization an axiom of the S-matrix
 
-**Remember:** Interactions in separate regions give S-matrix factors that multiply in causal order.
+**Remember:** A perturbative S-matrix maps local interactions to formal observable series, obeying causal factorization S(F+G) = S(F)S(G) when no point of supp F lies in supp G's causal past.
 
 *True by definition.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
 
@@ -1897,7 +1897,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Closed pole spaces preserve multiplication
 
-**Remember:** The pole space must multiply before counterterms can multiply.
+**Remember:** A pole space is a multiplicatively closed complement to power series with projection P along them, and a graph character assigns Laurent series sending disjoint unions to products.
 
 *Rules out counterexamples.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
 
@@ -1915,7 +1915,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Factorization separates subtraction from evaluation
 
-**Remember:** Factor the whole character before setting the regulator to zero.
+**Remember:** A minimal-subtraction factorization of a Connes–Kreimer character φ is φ = C⁻¹ ⋆ R, with characters C and R mapping positive-degree graphs to strict pole parts and power series.
 
 *Makes the theorem clean to state or prove.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
 
@@ -1933,7 +1933,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Graph insertion gives a Lie bracket
 
-**Remember:** Separate insertion sites make the defect symmetric in y and z.
+**Remember:** On graphs staying connected after any one internal edge cut, insertion x ⊳ y sums type-matched insertions of y into x, and is right pre-Lie if (x⊳y)⊳z − x⊳(y⊳z) is symmetric in y, z.
 
 *Makes the theorem clean to state or prove.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
 
@@ -1951,7 +1951,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Heat-kernel interval maps compose
 
-**Remember:** Add the intervals and multiply their commuting contraction operators.
+**Remember:** For 0 &lt; a &lt; b, Costello's ½-weighted two-field contraction D(a,b) using heat-kernel propagator P(a,b) defines effective interaction W(a,b,I) = ℏ log(exp(ℏD(a,b)) exp(I/ℏ)).
 
 *True by definition.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
 
@@ -1969,7 +1969,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Hopf ideals preserve gauge identities
 
-**Remember:** Subtract on the quotient and the identities stay zero.
+**Remember:** In graph Hopf algebra H, a graded ideal I is a Hopf ideal if coproduct, counit, and antipode descend to H/I; a character is a unital multiplicative linear map H → Laurent series.
 
 *True by definition.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
 
@@ -1987,7 +1987,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Largest forest members recover recursion
 
-**Remember:** Group a forest by its largest members to read the recursion.
+**Remember:** A proper forest holds nested-or-disjoint proper superficially divergent subgraphs surviving edge cuts; T(γ) is the zero-momentum Taylor polynomial up to γ's superficial divergence.
 
 *True by definition. Confidence: medium.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
 
@@ -2005,7 +2005,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Nested contractions make convolution associative
 
-**Remember:** Two successive contractions record one nested pair of admissible subgraphs.
+**Remember:** The Connes–Kreimer coproduct sums γ ⊗ G/γ over ∅, G, and admissible divergent one-particle-irreducible unions contracted to residues, and convolution multiplies factor maps.
 
 *Makes the theorem clean to state or prove.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
 
@@ -2023,7 +2023,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Orthogonal variables preserve finite-part multiplication
 
-**Remember:** Orthogonal variable spaces let finite parts multiply.
+**Remember:** The finite part projects onto holomorphic germs along polar terms with orthogonal numerators over positive powers of independent linear forms, evaluated at zero.
 
 *Rules out counterexamples.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
 
@@ -2041,7 +2041,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Outer normalization fixes Birkhoff factors
 
-**Remember:** Set the outer factor to one at infinity to fix constants.
+**Remember:** A normalized Birkhoff factorization writes a graph-character loop Φ = C⁻¹ ⋆ R with R holomorphic inside the circle and C holomorphic outside, equaling the identity at ∞.
 
 *Rules out counterexamples.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
 
@@ -2059,7 +2059,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Scaled prescriptions give a cocycle
 
-**Remember:** Compare prescriptions twice and the second change is conjugated by scaling.
+**Remember:** The running coupling Z(λ) is the unique local interaction redefinition satisfying λ·S = S ∘ Z(λ) when spacetime scaling transforms a scattering prescription S to λ·S.
 
 *True by definition.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
 
@@ -2077,7 +2077,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Singular complements fix counterterms
 
-**Remember:** Counterterms must be purely singular, so no finite shift remains.
+**Remember:** In Costello’s heat-kernel scheme, counterterms subtracted in the cutoff ε must lie in a chosen linear complement to functions with a finite limit as ε → 0.
 
 *Rules out counterexamples.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
 
@@ -2095,7 +2095,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Switching the interaction off far away avoids infrared divergences
 
-**Remember:** Switch the coupling off far away; only near the region matters.
+**Remember:** An adiabatic switching function is a smooth compactly supported factor multiplying the interaction density, taken equal to 1 near a bounded region’s causal closure.
 
 *Rules out counterexamples. Confidence: medium.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory), 81T05. arXiv math-ph. Level 4: research.
 
@@ -2114,7 +2114,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### The main theorem of perturbative renormalization says S-matrix schemes form a torsor
 
-**Remember:** A group with no chosen origin: one element between any two points.
+**Remember:** A right torsor for a group G is a nonempty set X with a right G-action where each pair x, y in X has a unique g in G with x·g = y.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
 
@@ -2134,7 +2134,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### The simple pole determines running
 
-**Remember:** The flow’s speed is the counterterm’s simple pole times loop number.
+**Remember:** For A the convolution inverse of a minimal-subtraction counterterm character in z and θ(t) multiplying loop-n values by exp(tzn), running F(t) is A⁻¹ ⋆ θ(t)A at z = 0 if regular.
 
 *True by definition. Confidence: medium.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
 
@@ -2152,7 +2152,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Vanishing jets erase local counterterms
 
-**Remember:** Tests flat at the origin cannot see point-supported ambiguities.
+**Remember:** A smooth compactly supported test on ℝᵈ is flat to order r if derivatives up to order r vanish at zero, and u has scaling degree inf{s : λˢu(λ·) → 0 as λ ↓ 0}.
 
 *True by definition.* MSC 81T15 (Perturbative methods of renormalization applied to problems in quantum field theory). arXiv math-ph, hep-th. Level 4: research.
 
@@ -2170,7 +2170,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Adjoints transport graph subtraction
 
-**Remember:** P is the adjoint of Φ, so insertion rules become extraction rules.
+**Remember:** In the Bruned–Hou algebra, Φ maps diagrams to vertex-degree monomials, and its symmetry-weighted adjoint P sums all labelled edge-end pairings with multiplicities.
 
 *True by definition.* MSC 81T18 (Feynman diagrams). arXiv math-ph, hep-th. Level 4: research.
 
@@ -2188,7 +2188,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Affine frames close under coaction
 
-**Remember:** Fix the simplex, and let every de Rham class vary.
+**Remember:** The affine motivic period space of G is spanned by motivic periods pairing the fixed simplex Betti class σ with every de Rham class of G’s affine relative cohomology.
 
 *True by definition.* MSC 81T18 (Feynman diagrams), 14C30. arXiv hep-th, math.NT. Level 4: research.
 
@@ -2207,7 +2207,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Blow-ups frame Feynman periods
 
-**Remember:** Blow up until the simplex boundary misses the poles.
+**Remember:** A relative period of (X, D) integrates a de Rham class on a chain bounded in D, with X the blow-up off the hypersurface’s strict transform and D coordinate plus exceptional boundary.
 
 *Makes the theorem clean to state or prove.* MSC 81T18 (Feynman diagrams), 14C30. arXiv hep-th, math.NT. Level 4: research.
 
@@ -2228,7 +2228,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Completed graphs fix point-count residues
 
-**Remember:** Count zeros over p, divide by p²; every deleted vertex agrees.
+**Remember:** For prime p and ≥ 3 vertices, the c₂ invariant divides the Kirchhoff polynomial’s affine 𝔽<sub>p</sub>-zero count by p² modulo p, where Kirchhoff sums products of edges outside spanning trees.
 
 *Makes the theorem clean to state or prove.* MSC 81T18 (Feynman diagrams), 05C31. arXiv hep-th, math.CO. Level 4: research.
 
@@ -2246,7 +2246,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Completion removes the chosen vertex
 
-**Remember:** Close the four legs at one vertex; then no vertex is special.
+**Remember:** A primitive φ⁴ graph is connected, degree-4 with 4 external ends, with edges &gt; 2·cycles on every nonempty proper internal subset; completion joins its 4 ends at one new vertex.
 
 *Makes the theorem clean to state or prove.* MSC 81T18 (Feynman diagrams), 81Q30. arXiv hep-th, math-ph. Level 4: research.
 
@@ -2265,7 +2265,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Cuts force Dodgson minors to vanish
 
-**Remember:** A cut makes one component’s vertex columns sum to zero.
+**Remember:** A Dodgson polynomial is a signed minor of \[diag(xₑ), B; −Bᵀ, 0\], where B drops one vertex column of signed incidence, removing equal edge rows and columns and zeroing some xₑ.
 
 *True by definition.* MSC 81T18 (Feynman diagrams), 05C31. arXiv hep-th, math-ph. Level 4: research.
 
@@ -2283,7 +2283,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Face tests bound sector denominators
 
-**Remember:** Every dominant part must stay nonzero, so nothing cancels at infinity.
+**Remember:** A polynomial is completely nonvanishing on positive inputs when it and every face polynomial, keeping terms on a nonempty Newton-polytope face, never vanish on positive inputs.
 
 *Rules out counterexamples.* MSC 81T18 (Feynman diagrams). arXiv math-ph, hep-th. Level 4: research.
 
@@ -2301,7 +2301,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Graph minors inherit Dodgson identities
 
-**Remember:** Dodgsons are minors of one matrix, so matrix identities apply.
+**Remember:** A Dodgson polynomial is a signed minor of the graph matrix—diagonal weights, zero vertex block, and reduced B, −Bᵀ—deleting equal edge rows and columns and zeroing chosen weights.
 
 *True by definition.* MSC 81T18 (Feynman diagrams), 05C31. arXiv hep-th, math-ph. Level 4: research.
 
@@ -2319,7 +2319,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Nonexceptional momenta preserve forest monomials
 
-**Remember:** Nonzero momentum across each split keeps every forest’s monomial.
+**Remember:** On a connected graph with ≥ 2 vertices, zero-sum momenta are nonexceptional if every spanning two-forest has nonzero squared tree momentum in the second Symanzik polynomial.
 
 *Rules out counterexamples. Confidence: medium.* MSC 81T18 (Feynman diagrams). arXiv math-ph, hep-th. Level 4: research.
 
@@ -2337,7 +2337,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Planar duals keep their periods
 
-**Remember:** Tree complements are dual trees, so invert every weight.
+**Remember:** The first Symanzik polynomial Ψ sums edge-weight products outside spanning trees; when edges are twice cycles, the period integrates 1/Ψ² over positive weights with one set to 1.
 
 *True by definition.* MSC 81T18 (Feynman diagrams), 81Q30. arXiv hep-th, math-ph. Level 4: research.
 
@@ -2356,7 +2356,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Primitive graphs have convergent periods
 
-**Remember:** Primitive means no proper subgraph diverges by itself.
+**Remember:** A connected graph with ≥ 1 edge and edge count twice its cycle count is primitive if every nonempty proper edge subset has more edges than twice its cycle count.
 
 *Rules out counterexamples.* MSC 81T18 (Feynman diagrams). arXiv math-ph, hep-th. Level 4: research.
 
@@ -2374,7 +2374,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Subgraph powers test convergence
 
-**Remember:** Subtract ω(G) when a subgraph carries every mass and momentum.
+**Remember:** With ω(S) the propagator-exponent sum minus D/2·cycles, S has corrected power ω(S) − ω(G) when S contains all massive edges and one component carries all nonzero momenta, else ω(S).
 
 *Makes the theorem clean to state or prove.* MSC 81T18 (Feynman diagrams), 81Q30. arXiv hep-th, math-ph. Level 4: research.
 
@@ -2392,7 +2392,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Tree complements expose leading scaling
 
-**Remember:** A spanning tree leaves at least one omitted edge per independent cycle.
+**Remember:** A finite connected graph’s first Symanzik polynomial Ψ sums edge-variable products outside spanning trees, while quotient G/γ contracts connected γ to one vertex and drops its edges.
 
 *True by definition.* MSC 81T18 (Feynman diagrams). arXiv math-ph, hep-th. Level 4: research.
 
@@ -2411,7 +2411,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Triangle cuts factor periods
 
-**Remember:** Three cut vertices become a shared triangle; the periods multiply.
+**Remember:** A completed primitive graph is 4-regular with all vertex deletions primitive φ⁴—edges twice cycles, nonempty proper subsets &gt; 2·cycles—and period any deletion’s scale-free integral.
 
 *Makes the theorem clean to state or prove.* MSC 81T18 (Feynman diagrams), 81Q30. arXiv hep-th, math-ph. Level 4: research.
 
@@ -2430,7 +2430,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Two-point momenta identify two vertices
 
-**Remember:** Only forests that separate the two external vertices carry momentum.
+**Remember:** The first Symanzik polynomial sums weight products outside spanning trees; the second sums them over spanning two-forests times one tree’s squared Euclidean external momentum.
 
 *True by definition. Confidence: medium.* MSC 81T18 (Feynman diagrams), 05C31. arXiv hep-th, math-ph. Level 4: research.
 
@@ -2448,7 +2448,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Weight bounds forbid a final letter
 
-**Remember:** The last letter is what the coaction peels off the end.
+**Remember:** The f-alphabet writes level-6 cyclotomic motivic periods as sums of words in fixed letters with 2πi powers, and the coaction splits each word at every position into prefix and suffix.
 
 *Makes the theorem clean to state or prove.* MSC 81T18 (Feynman diagrams), 11M32. arXiv hep-th, math.NT. Level 4: research.
 
@@ -2467,7 +2467,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Causal embeddings preserve Hadamard kernels
 
-**Remember:** Light rays between image points never leave the image.
+**Remember:** A causal embedding is a time-orientation-preserving isometric embedding of boundaryless globally hyperbolic spacetimes with open image keeping all causal curves between its points.
 
 *Makes the theorem clean to state or prove.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph. Level 4: research.
 
@@ -2486,7 +2486,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Geometric subtraction makes Wick squares covariant
 
-**Remember:** Use the same local geometric subtraction on every spacetime.
+**Remember:** A free real scalar’s Wick square subtracts the local Hadamard parametrix from the point-split product and takes the diagonal, fixing length and curvature terms for all spacetimes.
 
 *Rules out counterexamples.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph. Level 4: research.
 
@@ -2504,7 +2504,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Hadamard differences are smooth
 
-**Remember:** Future first, past second; swapping the arguments leaves nothing singular.
+**Remember:** A two-point distribution is Hadamard when its wave front set is all pairs (x, k; y, −l) along a null geodesic from x to y, with k future-directed tangent and l its parallel transport.
 
 *True by definition.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph, hep-th. Level 4: research.
 
@@ -2522,7 +2522,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Hadamard pairings satisfy the spectrum condition
 
-**Remember:** All correlations are paired two-point functions, so light rays suffice.
+**Remember:** A centered quasifree state has zero odd and ordered-pair two-point even correlations, and is Hadamard when two-point singularities are future-first, reversed-second light-ray pairs.
 
 *Makes the theorem clean to state or prove.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph. Level 4: research.
 
@@ -2540,7 +2540,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Removing Maxwell flux restores injectivity
 
-**Remember:** Quotient by classes the pairing cannot see; then nothing can vanish.
+**Remember:** Source-free Maxwell test classes on a globally hyperbolic 4-spacetime are compactly supported 2-forms modulo dα + δβ, and the reduced space quotients out the skew pairing’s radical.
 
 *Rules out counterexamples.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph. Level 4: research.
 
@@ -2558,7 +2558,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Tensorial lapse rotation respects coordinates
 
-**Remember:** Rotate the normal tensor while keeping the chosen slicing fixed.
+**Remember:** For a spacelike slicing with unit normal covector n, the lapse turns coordinate time to normal proper time, and lapse rotation by θ gives the complex metric g + (1 − exp(−2iθ)) n ⊗ n.
 
 *True by definition.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds). arXiv math-ph. Level 4: research.
 
@@ -2576,7 +2576,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Time slices compare spacetime dynamics
 
-**Remember:** Use unchanged past and future slices to compare two metrics.
+**Remember:** The time slice axiom makes an inclusion’s observable-algebra map invertible whenever a subregion holds a Cauchy surface of the larger, meeting every inextendible causal path once.
 
 *Makes the theorem clean to state or prove.* MSC 81T20 (Quantum field theory on curved space or space-time backgrounds), 81T05. arXiv math-ph. Level 4: research.
 
@@ -2594,7 +2594,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Boundary trivializations give open surface phases
 
-**Remember:** Trivialize the gerbe on the brane, and open surfaces get phases.
+**Remember:** A relative Wess–Zumino field is a target gerbe with connection of 3-form curvature H trivialized on the boundary brane, yielding a brane 2-form B with dB equal to H restricted there.
 
 *True by definition. Confidence: medium.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 81T40. arXiv hep-th, math-ph. Level 4: research.
 
@@ -2613,7 +2613,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Characters replace global brane potentials
 
-**Remember:** Evaluate the character on the brane cycle and exponentiate.
+**Remember:** A twisted differential K-character χ maps each compatible geometric K-cycle z—a compact manifold with vector bundle and spacetime map—to ℝ/ℤ, giving Wess–Zumino phase exp(2πiχ(z)).
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 19L50. arXiv hep-th, math.KT. Level 4: research.
 
@@ -2631,7 +2631,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Cup products detect circle duals
 
-**Remember:** The obstruction is the integral cup product, not its differential refinement.
+**Remember:** For circle bundles P, Q with connection, a cup-product differential T-duality pair includes a geometric trivialization equating their differential first Chern product to a global 3-form.
 
 *True by definition.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 19L50. arXiv hep-th. Level 4: research.
 
@@ -2650,7 +2650,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Even self-dual lattices ensure modularity
 
-**Remember:** Even norms remove shift phases, and self-duality closes the Fourier transform.
+**Remember:** For B((x,y),(u,v)) = x·u − y·v on ℝᵈ × ℝᵈ, a full lattice Λ is even if B(a,a) ∈ 2ℤ and self-dual if Λ = {b : B(a,b) ∈ ℤ for all a ∈ Λ}.
 
 *Rules out counterexamples.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 81T40. arXiv hep-th. Level 4: research.
 
@@ -2668,7 +2668,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Gerbe isomorphisms relate dual fluxes
 
-**Remember:** Shift the curving by ρ, and the fluxes differ by dρ.
+**Remember:** A geometric T-duality correspondence relates two torus bundles and gerbes with connections via a fiber-product gerbe isomorphism shifting curving by the connection two-form ρ.
 
 *True by definition. Confidence: medium.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 53C08. arXiv hep-th. Level 4: research.
 
@@ -2686,7 +2686,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Gerbe shifts parametrize circle duals
 
-**Remember:** Gerbes shift the choice, and circle automorphisms identify some shifts.
+**Remember:** A differential T-duality pair on two circle bundles with connection trivializes their differential first Chern product by a global three-form, up to connection-preserving automorphisms.
 
 *Makes the theorem clean to state or prove.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 53C08. arXiv hep-th, math.DG. Level 4: research.
 
@@ -2704,7 +2704,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Jump factors glue partition functions
 
-**Remember:** Use each jump as a change of coordinates.
+**Remember:** The jump line bundle glues admissible sectors Uᵢ via transition functions gᵢⱼ defined on overlaps by Zᵢ = gᵢⱼ Zⱼ for the normalized conifold sector sums.
 
 *True by definition.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 14N35. arXiv math-ph, math.AG. Level 4: research.
 
@@ -2722,7 +2722,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### One trivialization matches twists
 
-**Remember:** Trivialize the cup product once to obtain two twists that agree together.
+**Remember:** A differential T-duality pair has two dual-group torus bundles with connection plus one geometric trivialization of their characteristic differential cup product by a global three-form.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 19L50. arXiv hep-th, math.KT. Level 4: research.
 
@@ -2740,7 +2740,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Orbifold points retain flat gerbes
 
-**Remember:** Group cochains survive on a point with symmetry.
+**Remember:** On the orbifold point for finite group G, composable arrows form Gⁿ with no positive forms, so a gerbe cocycle is a circle-valued ω on G² with ω(a,b)ω(ab,c) = ω(b,c)ω(a,bc).
 
 *True by definition.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 53C08, 57R18. arXiv hep-th. Level 4: research.
 
@@ -2758,7 +2758,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Split metrics lift T-duality
 
-**Remember:** Keep the connections and choose reciprocal fiber metrics.
+**Remember:** A split invariant metric on a principal torus bundle with connection orthogonally pairs a pulled-back base metric horizontally with a smooth Lie-algebra inner product vertically.
 
 *True by definition.* MSC 81T30 (String and superstring theories; other extended objects (e.g., branes) in quantum field theory), 53C08. arXiv hep-th, math.DG. Level 4: research.
 
@@ -2776,7 +2776,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Cutting curves proves fusion associativity
 
-**Remember:** Both sums count the rank of the same bundle.
+**Remember:** The fusion coefficient N(A,B,C) is the dimension of conformal blocks for simple A, B, and graded dual C at 0, 1, ∞, functionals killing global meromorphic fields regular off the marks.
 
 *True by definition.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 17B69. arXiv math.QA, math-ph. Level 4: research.
 
@@ -2794,7 +2794,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Equivariant gerbes permit global gauging
 
-**Remember:** Define the gerbe on the quotient stack, then pull it back.
+**Remember:** An equivariant Wess–Zumino field for H acting on M is a degree-three differential cohomology class on the differential quotient stack, pulling back to a gerbe with connection.
 
 *Makes the theorem clean to state or prove.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 81T50. arXiv hep-th, math-ph. Level 4: research.
 
@@ -2812,7 +2812,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Kan extension of an open theory makes closed states Hochschild homology
 
-**Remember:** A closed string is the universal way to glue open strings cyclically.
+**Remember:** An open TCFT maps D-brane intervals to complexes and open surfaces to chain maps, with universal open–closed extension as homotopy left Kan extension into open–closed bordisms.
 
 *True by definition. Confidence: medium.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 16E40, 18G70. arXiv math.QA, math.AT. Level 4: research.
 
@@ -2830,7 +2830,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Projectively flat blocks give actions
 
-**Remember:** Transport lines around loops to get the mapping class action.
+**Remember:** A modular functor gives a holomorphic bundle of conformal blocks on the surface moduli stack, with a projectively flat connection transporting fiber lines by path homotopy.
 
 *True by definition.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 18M20. arXiv math-ph, math.QA. Level 4: research.
 
@@ -2848,7 +2848,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Specialness erases correlator bubbles
 
-**Remember:** A normalized special algebra erases a split followed by a merge.
+**Remember:** A Frobenius algebra with multiplication m and comultiplication Δ is normalized special if a split followed by a merge is the identity, m ∘ Δ = id.
 
 *Rules out counterexamples.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 18M20. arXiv math.QA, math-ph. Level 4: research.
 
@@ -2866,7 +2866,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Surface holonomy needs no filling
 
-**Remember:** Surface holonomy does not ask the surface to bound in the target.
+**Remember:** A Wess–Zumino character assigns an additive ℝ/ℤ phase to each smooth two-cycle, matching on boundaries the integral of a curvature three-form over a spanning chain mod ℤ.
 
 *True by definition.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 81T13. arXiv hep-th, math-ph. Level 4: research.
 
@@ -2885,7 +2885,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Swapping points makes fusion commutative
 
-**Remember:** Swap the two inputs and count the same blocks.
+**Remember:** The fusion coefficient N(A,B,C) is the dimension of conformal blocks for simple A, B, and graded dual C at 0, 1, ∞, functionals killing global meromorphic fields regular off the marks.
 
 *True by definition.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 17B69. arXiv math.QA, math-ph. Level 4: research.
 
@@ -2903,7 +2903,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Trivial turns let conformal nets descend
 
-**Remember:** A scalar full turn makes the lift invisible.
+**Remember:** A conformal net on the line maps intervals to operator algebras with a unitary Möbius-cover action U, obeying scalar full-turn if U(2π-lift) is a scalar multiple of the identity.
 
 *Makes the theorem clean to state or prove.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics). arXiv math-ph, hep-th. Level 4: research.
 
@@ -2921,7 +2921,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Vacuum insertion gives the fusion unit
 
-**Remember:** Erase a vacuum point to read off the fusion unit.
+**Remember:** The fusion coefficient N(A,B,C) is the dimension of conformal blocks for simple A, B, and graded dual C at 0, 1, ∞, functionals killing global meromorphic fields regular off the marks.
 
 *True by definition.* MSC 81T40 (Two-dimensional field theories, conformal field theories, etc. in quantum mechanics), 17B69. arXiv math.QA, math-ph. Level 4: research.
 
@@ -2939,7 +2939,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Boundary lines make flat restrictions isotropic
 
-**Remember:** A parallel action vector makes the pulled-back curvature vanish.
+**Remember:** A horizontal trivialization of a complex line bundle with connection is a nowhere-zero parallel section s with ∇s = 0, used for level-one SU(2) Chern–Simons boundary-line vectors.
 
 *True by definition.* MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv math-ph, math.DG. Level 4: research.
 
@@ -2957,7 +2957,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Cardy makes annulus cuts agree
 
-**Remember:** An annulus gives the same map whether you cut across it or around it.
+**Remember:** For unital trace algebras A and commutative C with unital i : C → Z(A) and adjoint j, the Cardy condition requires i(j(a)) = ∑ᵣ eʳaeᵣ for all a ∈ A and trace-dual bases (eᵣ), (eʳ).
 
 *True by definition.* MSC 81T45 (Topological field theories in quantum mechanics). arXiv math.QA. Level 4: research.
 
@@ -2975,7 +2975,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Chern–Simons characters replace global potentials
 
-**Remember:** The class evaluates even when no filling has been chosen.
+**Remember:** A degree-four differential character assigns a bundle with connection an additive ℝ/ℤ phase on three-cycles, equaling the curvature polynomial integral over bounding four-chains mod ℤ.
 
 *True by definition.* MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv hep-th, math-ph. Level 4: research.
 
@@ -2994,7 +2994,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Crosscap squares obstruct unoriented extensions
 
-**Remember:** Two crosscaps must equal the handle with one reversed circle.
+**Remember:** An unoriented Frobenius algebra is a commutative finite-dimensional complex Frobenius algebra with trace-preserving involution p and element Q obeying p(Qa) = Qa and Q² = ∑ᵢ p(aⁱ)aᵢ.
 
 *Rules out counterexamples.* MSC 81T45 (Topological field theories in quantum mechanics). arXiv math.QA. Level 4: research.
 
@@ -3012,7 +3012,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Cup products polarize abelian Chern–Simons
 
-**Remember:** The action is a square, so cross terms come in pairs.
+**Remember:** On a closed oriented three-manifold, the level-two abelian Chern–Simons action S(x) of a degree-two differential class x integrates the cup square x ∪ x modulo integers.
 
 *True by definition.* MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv hep-th, math-ph. Level 4: research.
 
@@ -3031,7 +3031,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Dual lines glue Chern–Simons actions
 
-**Remember:** Flip the boundary to get the dual line, then pair.
+**Remember:** In level-one SU(2) Chern–Simons, a boundary connection gives a complex line holding the compact 3-manifold action vector, and reversing boundary orientation dualizes the line.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv math-ph, math.DG. Level 4: research.
 
@@ -3049,7 +3049,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Flat Chern–Simons detects torsion linking
 
-**Remember:** Zero curvature, yet loop phases still link.
+**Remember:** On a closed oriented 3-manifold, mixed abelian Chern–Simons of two flat circle connections integrates their differential cup product mod ℤ, with H¹(M; ℝ/ℤ) phases giving torsion c₁.
 
 *True by definition. Confidence: medium.* MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv hep-th, math-ph. Level 4: research.
 
@@ -3068,7 +3068,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Levels in H⁴(BG; ℤ) make finite-group levels exactly Dijkgraaf–Witten twists
 
-**Remember:** For finite groups, the Bockstein turns integral four-classes into circle-valued three-classes.
+**Remember:** The level of Chern–Simons theory for a compact or finite gauge group G is a degree-four integral cohomology class in H⁴(BG; ℤ) of the classifying space BG.
 
 *True by definition.* MSC 81T45 (Topological field theories in quantum mechanics), 20J06, 55R35. arXiv math-ph, math.AT. Level 4: research.
 
@@ -3086,7 +3086,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Spin fillings allow odd Chern–Simons levels
 
-**Remember:** On spin four-manifolds every square is even, so halves are safe.
+**Remember:** A spin filling is a compact spin 4-manifold bounding a spin 3-manifold with extended spin structure, line bundle, and connection, with level-k action ∫ kF ∧ F/2 mod ℤ for c₁-normalized F.
 
 *Rules out counterexamples.* MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv hep-th, math-ph. Level 4: research.
 
@@ -3104,7 +3104,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### The inertia groupoid gives the simple labels of twisted Dijkgraaf–Witten theory
 
-**Remember:** A bundle on the circle is a conjugacy class, with its centralizer as symmetries.
+**Remember:** For ω ∈ H³(G; U(1)), twisted Dijkgraaf–Witten assigns the circle vector bundles on G's inertia groupoid of G-elements and conjugation arrows, twisted by transgressed 2-cocycle τ(ω).
 
 *True by definition. Confidence: medium.* MSC 81T45 (Topological field theories in quantum mechanics), 20C25, 20J06. arXiv math.QA, math.AT. Level 4: research.
 
@@ -3123,7 +3123,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### The pentagon governs tetrahedron moves
 
-**Remember:** Each tetrahedron is one rebracketing, and the pentagon relates the moves.
+**Remember:** In a spherical fusion category over ℂ, the Turaev–Viro tetrahedron weight is a matrix coefficient of the triple-tensor associator, normalized by trace pairings on triangle spaces.
 
 *Makes the theorem clean to state or prove.* MSC 81T45 (Topological field theories in quantum mechanics). arXiv math.QA. Level 4: research.
 
@@ -3141,7 +3141,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Unitary surface theories exclude nilpotents
 
-**Remember:** Adjoints of multiplications are multiplications, so nilpotents are normal and vanish.
+**Remember:** A unitary oriented surface theory gives closed curves finite-dimensional ℂ-Hilbert spaces and surfaces maps whose reversal is adjoint, with pants giving a commutative circle algebra.
 
 *Rules out counterexamples.* MSC 81T45 (Topological field theories in quantum mechanics). arXiv math.QA. Level 4: research.
 
@@ -3159,7 +3159,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Wu lifts repair half-squares
 
-**Remember:** Subtract the characteristic product so the square turns even, then halve.
+**Remember:** On a closed oriented 8-manifold, a characteristic lift λ is an integral degree-four class reducing mod 2 to the fourth Wu class, detecting square parity via ∫ x² ≡ ∫ x ∪ λ mod 2.
 
 *Rules out counterexamples.* MSC 81T45 (Topological field theories in quantum mechanics), 81T13. arXiv hep-th, math-ph. Level 4: research.
 
@@ -3178,7 +3178,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Differential lifts give the Green–Schwarz identity
 
-**Remember:** H trivializes the anomaly field, so dH equals its curvature.
+**Remember:** A twisted differential string structure equates the difference of spin and gauge degree-four classes with connection to the trivial field of a global three-form H of curvature dH.
 
 *True by definition.* MSC 81T50 (Anomalies in quantum field theory). arXiv hep-th, math-ph. Level 4: research.
 
@@ -3197,7 +3197,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Flat anomaly lines can change sign
 
-**Remember:** A flat line can still flip sign around a loop.
+**Remember:** Sign holonomy of a flat real line bundle is its homotopy-invariant loop sign; the Pfaffian real line over gauge fields mod gauge transformations holds the fermion path integral.
 
 *Makes the theorem clean to state or prove.* MSC 81T50 (Anomalies in quantum field theory). arXiv hep-th, math-ph. Level 4: research.
 
@@ -3216,7 +3216,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Integral trivializations catch hidden Green–Schwarz obstructions
 
-**Remember:** Exact curvature does not kill torsion.
+**Remember:** A geometric Green–Schwarz trivialization writes spin-minus-gauge differential cohomology ½p₁ − c₂ as one global three-form's field, keeping integral class and curvature.
 
 *Rules out counterexamples.* MSC 81T50 (Anomalies in quantum field theory). arXiv hep-th, math-ph. Level 4: research.
 
@@ -3234,7 +3234,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### One generator tests global anomalies
 
-**Remember:** On a cyclic group, one value decides the character.
+**Remember:** For G = (Spin × SU(8))/⟨(−1, −I)⟩, a bordism character is a U(1)-homomorphism from 5D G-bordism, equating closed G-manifolds whose oriented difference bounds a compact G-manifold.
 
 *Makes the theorem clean to state or prove.* MSC 81T50 (Anomalies in quantum field theory), 57R56. arXiv math-ph. Level 4: research.
 
@@ -3252,7 +3252,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Shifted flux allows half periods
 
-**Remember:** Flux plus half of λ is always an integer.
+**Remember:** In M-theory, the C-field flux is a four-form G on spin spacetime satisfying shifted quantization: \[G\] + λ/2 is integral for the integral spin class λ = p₁/2.
 
 *Rules out counterexamples.* MSC 81T50 (Anomalies in quantum field theory), 81T30. arXiv hep-th, math-ph. Level 4: research.
 
@@ -3271,7 +3271,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### The sewing law reduces filling independence to closed manifolds
 
-**Remember:** Two fillings glue into one closed manifold.
+**Remember:** For an n-dimensional theory F relative to an invertible (n+1)-theory α, F(M) lies in the line α(M), and a compact filling X with boundary M gives Z<sub>X</sub>(M) = α(X̄)(F(M)).
 
 *True by definition. Confidence: medium.* MSC 81T50 (Anomalies in quantum field theory), 57R56, 58J28. arXiv math-ph, hep-th. Level 4: research.
 
@@ -3290,7 +3290,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### The Wess–Zumino consistency condition is the Lie algebra cocycle condition
 
-**Remember:** The gauge variation of an action is automatically a closed one-cochain.
+**Remember:** The anomaly A(X) = X̂W of an effective action W on connections is its change along the bracket-preserving gauge vector field X̂.
 
 *True by definition.* MSC 81T50 (Anomalies in quantum field theory), 17B56, 81T70. arXiv hep-th, math-ph. Level 4: research.
 
@@ -3308,7 +3308,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Twisted spin lifts test brane anomalies
 
-**Remember:** The brane’s spinᶜ obstruction must match the B-field.
+**Remember:** A topological B-twisted spinᶜ structure on an oriented brane M identifies the spinᶜ-obstruction gerbe of TM with the restricted B-field gerbe.
 
 *Rules out counterexamples.* MSC 81T50 (Anomalies in quantum field theory). arXiv hep-th, math-ph. Level 4: research.
 
@@ -3326,7 +3326,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Two cancellations of the same anomaly differ by an invertible theory
 
-**Remember:** Paths between two points form a torsor for the loops.
+**Remember:** A topological anomaly theory for n-dimensional theories is a spectrum map α: MTH → Σⁿ⁺¹ I\_ℂˣ, and a cancellation is a homotopy from α to the constant map.
 
 *True by definition.* MSC 81T50 (Anomalies in quantum field theory), 55P42, 57R56. arXiv math-ph, math.AT. Level 4: research.
 
@@ -3345,7 +3345,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Equivariant parameters give the Coulomb branch a map with commuting coordinates
 
-**Remember:** A commutative subalgebra of the quantization Poisson-commutes classically.
+**Remember:** The Coulomb branch is the spectrum of a G(𝒪)-equivariant Borel–Moore homology ring A, where H\*<sub>G</sub>(pt) = ℂ\[𝔱\]<sup>W</sup> sits inside A and gives a map to 𝔱/W.
 
 *True by definition. Confidence: medium.* MSC 81T60 (Supersymmetric field theories in quantum mechanics), 55N91, 53D17. arXiv math.RT, hep-th. Level 4: research.
 
@@ -3363,7 +3363,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### The homology definition makes the pure torus Coulomb branch T\*T∨
 
-**Remember:** Torus Grassmannian is a lattice of points, so homology is a group ring.
+**Remember:** For complex reductive G and matter N, the Coulomb branch is the spectrum of G(𝒪)-equivariant Borel–Moore homology of triples ℛ under convolution.
 
 *True by definition.* MSC 81T60 (Supersymmetric field theories in quantum mechanics), 55N91, 22E67. arXiv math.RT, hep-th. Level 4: research.
 
@@ -3381,7 +3381,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### The super semigroup structure forces (1\|1) partition functions to be constant integers
 
-**Remember:** The Hamiltonian is a square, so the supertrace counts only zero modes.
+**Remember:** A (1\|1) Euclidean field theory assigns operators on a ℤ/2-graded space to super intervals (t,θ) multiplying by (t + t′ + θθ′, θ + θ′), and Z(t) is its circle supertrace.
 
 *True by definition. Confidence: medium.* MSC 81T60 (Supersymmetric field theories in quantum mechanics), 58J20, 58A50. arXiv math-ph, math.AT. Level 4: research.
 
@@ -3399,7 +3399,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Torus partition functions ignore the choice of lattice basis by definition
 
-**Remember:** A function of tori cannot see which lattice basis you chose.
+**Remember:** A (2\|1)-dimensional Euclidean field theory is a smooth symmetric monoidal functor on (2\|1) Euclidean bordisms whose partition function Z(τ) evaluates it on ℂ/(ℤ + ℤτ).
 
 *True by definition. Confidence: medium.* MSC 81T60 (Supersymmetric field theories in quantum mechanics), 11F11, 55N34. arXiv math.AT, math-ph. Level 4: research.
 
@@ -3417,7 +3417,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### AKSZ actions solve the master equation because their differential squares to zero
 
-**Remember:** The action generates d plus Q, and d plus Q squares to zero.
+**Remember:** For closed oriented (n+1)-manifold Σ and degree-n symplectic X with Q² = 0, the AKSZ action on Maps(T\[1\]Σ, X) is a Hamiltonian for d\_Σ + Q under transgressed ω.
 
 *True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods), 58A50, 81T45. arXiv math-ph, hep-th. Level 4: research.
 
@@ -3435,7 +3435,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### As a derived critical locus, the classical BV complex carries its antibracket
 
-**Remember:** The differential is a bracket with S, so it respects the bracket.
+**Remember:** The classical BV complex for S on X is the algebra of polyvector fields in degrees −k with differential contracting dS, matching T\*\[−1\]X with {S, −}.
 
 *True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods), 53D17, 14A30. arXiv math-ph, math.AG. Level 4: research.
 
@@ -3451,7 +3451,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Boundary obstructions live in degree two
 
-**Remember:** Square a degree-one charge and the error has degree two.
+**Remember:** For degree-one charge S with {S,S} = 0 and Q = {S, ·}, degree-two local cohomology is Q-closed degree-two local boundary functionals modulo Q of degree-one ones.
 
 *Makes the theorem clean to state or prove.* MSC 81T70 (Quantization in field theory; cohomological methods), 81T50. arXiv math-ph. Level 4: research.
 
@@ -3469,7 +3469,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### BRST cohomology detects quantum obstructions
 
-**Remember:** Counterterms change the anomaly by exact terms, so test its class.
+**Remember:** For degree-zero Batalin–Vilkovisky action S with {S,S} = 0 and Q = {S, ·}, degree-one BRST cohomology is Q-closed degree-one local functionals modulo Q of degree-zero ones.
 
 *Makes the theorem clean to state or prove.* MSC 81T70 (Quantization in field theory; cohomological methods), 81T50. arXiv math-ph. Level 4: research.
 
@@ -3487,7 +3487,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Closed half-densities permit gauge changes
 
-**Remember:** Moving the integration surface changes a closed integrand by an exact one.
+**Remember:** A half-density σ scales by the square root of volume change to integrate over oriented Lagrangians, and is closed when Δσ = 0.
 
 *Makes the theorem clean to state or prove.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math-ph. Level 4: research.
 
@@ -3505,7 +3505,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Cumulants make derived morphisms compose
 
-**Remember:** The n-input cumulant carries at least n − 1 factors of t.
+**Remember:** A degree-zero unital chain map of derived BV algebras over formal power series in t is a morphism when each partition-defined n-input cumulant has factor tⁿ⁻¹.
 
 *True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math.QA, math-ph. Level 4: research.
 
@@ -3523,7 +3523,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Disk insertions give commutative multiplication
 
-**Remember:** Disks can swap places in the plane, so the product commutes.
+**Remember:** A locally constant unital prefactorization algebra maps disjoint open inclusions to coherent multilinear maps that are isomorphisms from disks into disks or the plane.
 
 *Makes the theorem clean to state or prove.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math.QA, math-ph. Level 4: research.
 
@@ -3541,7 +3541,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Exact half-densities integrate to zero
 
-**Remember:** An exact half-density restricts to a total derivative.
+**Remember:** An exact half-density on an odd symplectic manifold is σ = Δτ, where Δ sums mixed even–odd Darboux derivatives and half-densities integrate on Lagrangians.
 
 *Makes the theorem clean to state or prove.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math-ph. Level 4: research.
 
@@ -3559,7 +3559,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Exact shifts preserve master actions
 
-**Remember:** An exact change of a closed weight stays closed.
+**Remember:** An exact shift changes an even action S satisfying ΔW = 0 for W = exp(iS/ħ) and odd Δ² = 0 by δS = W⁻¹Δ(FW) for odd F.
 
 *True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math-ph. Level 4: research.
 
@@ -3577,7 +3577,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Factorization algebras localize quantum defects
 
-**Remember:** Change the gluing at the defect, not the bulk away from it.
+**Remember:** A defect along D in M is a factorization algebra on M, combining disjoint opens and gluing on finite-subset covers, isomorphic to the original algebra on M ∖ D.
 
 *Makes the theorem clean to state or prove.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math-ph. Level 4: research.
 
@@ -3595,7 +3595,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Fiber integrals preserve master solutions
 
-**Remember:** Integrate a closed weight and get a closed weight.
+**Remember:** On odd symplectic X × Y, the fiber integral integrates a half-density’s Y factor over an oriented Lagrangian L in Y, while a linear master solution satisfies Δσ = 0.
 
 *True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math-ph. Level 4: research.
 
@@ -3613,7 +3613,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Finite subsets determine factorization gluing
 
-**Remember:** Glue where whole finite configurations fit.
+**Remember:** A Weiss cover of U contains every finite subset in one member, and a vector-space factorization algebra combines disjoint opens and glues across Weiss covers.
 
 *Rules out counterexamples.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math-ph. Level 4: research.
 
@@ -3631,7 +3631,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Half-densities give a square-zero Laplacian
 
-**Remember:** Odd derivatives anticommute, so their mixed sum squares to zero.
+**Remember:** The canonical Batalin–Vilkovisky operator Δ acts on half-densities by summing mixed derivatives ∂²/∂xᵢ∂θᵢ in paired even–odd coordinates xᵢ and θᵢ.
 
 *Rules out counterexamples.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math-ph. Level 4: research.
 
@@ -3649,7 +3649,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### Logarithms leave only connected graphs
 
-**Remember:** Take the logarithm to discard disconnected unions.
+**Remember:** For a stable quantum master interaction m with 2g − 2 + n &gt; 0 at each vertex, the transferred interaction via Gaussian integration ⟨·⟩ is ħ log ⟨exp(m/ħ)⟩.
 
 *True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods). arXiv math.QA, math-ph. Level 4: research.
 
@@ -3667,7 +3667,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### The Beilinson–Drinfeld relation makes the bracket null-homotopic once ħ is inverted
 
-**Remember:** The bracket is the differential's commutator with multiplication, so it is homotopically zero.
+**Remember:** A Beilinson–Drinfeld algebra over ℝ\[\[ħ\]\] has a differential Δ and degree-one Poisson bracket satisfying Δ(ab) = (Δa)b + (−1)<sup>\|a\|</sup>aΔb + ħ{a,b}.
 
 *True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods), 17B63. arXiv math-ph, math.QA. Level 4: research.
 
@@ -3685,7 +3685,7 @@ $F(\\phi<sub>N</sub>)$ and any $b&gt;0$, one has
 
 ### The master action gives a differential
 
-**Remember:** Bracket with a self-commuting action, and twice gives zero.
+**Remember:** Given a degree-one odd Poisson bracket and degree-zero action S satisfying the master equation {S,S} = 0, the Batalin–Vilkovisky differential is df = {S,f}.
 
 *True by definition.* MSC 81T70 (Quantization in field theory; cohomological methods), 81T13. arXiv hep-th, math-ph. Level 4: research.
 

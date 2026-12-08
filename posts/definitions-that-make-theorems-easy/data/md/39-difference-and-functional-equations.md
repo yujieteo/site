@@ -1,6 +1,6 @@
 ### A product integrating factor turns a first-order recurrence into a sum
 
-**Remember:** Divide by the accumulated product to make the differences telescope.
+**Remember:** For y(n+1) = a(n)y(n) + b(n) with a(n) ≠ 0, the product integrating factor is P(n) = a(0)a(1)⋯a(n−1) with P(0) = 1.
 
 *True by definition.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 1: early undergraduate.
 
@@ -18,7 +18,7 @@
 
 ### A reduced denominator gives the shortest eventual recurrence
 
-**Remember:** The lowest-terms denominator is the shortest recurrence.
+**Remember:** The reduced denominator of a rational generating function P/Q is Q after canceling all common factors and normalizing Q(0) = 1.
 
 *True by definition.* MSC 39A06 (Linear difference equations), 05A15. arXiv math.CO, math.CA. Level 2: later undergraduate.
 
@@ -34,7 +34,7 @@
 
 ### Binomial basis shifts solve resonant exponential forcing
 
-**Remember:** Raise the binomial index by the multiplicity of the root.
+**Remember:** For nonzero μ ∈ ℂ, the binomial basis consists of the sequences bⱼ(n) = μⁿ binom(n,j) for j ≥ 0 and n ≥ 0.
 
 *True by definition.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 2: later undergraduate.
 
@@ -52,7 +52,7 @@
 
 ### Coprime characteristic factors split recurrence solutions into separate parts
 
-**Remember:** Split the polynomial into coprime factors to split its solutions.
+**Remember:** A constant-coefficient recurrence takes the form P(S)y = 0 with forward shift (Sy)(n) = y(n+1), where S-polynomials multiply normally.
 
 *True by definition.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 2: later undergraduate.
 
@@ -68,7 +68,7 @@
 
 ### Divided differences include equal parameters
 
-**Remember:** Sum all degree n−1 monomials, so equal parameters need no case.
+**Remember:** The divided difference of tⁿ at A and B is the sum Aⁿ⁻¹ + Aⁿ⁻²B + ⋯ + Bⁿ⁻¹ of degree n−1 monomials, or 0 when n = 0.
 
 *Makes the theorem clean to state or prove.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 2: later undergraduate.
 
@@ -84,7 +84,7 @@
 
 ### Generating series make recurrences rational
 
-**Remember:** A lag is multiplication by z, apart from initial terms.
+**Remember:** The ordinary generating function of a sequence is the formal series ∑ aₙzⁿ, where delaying by k places multiplies the series by zᵏ.
 
 *True by definition.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 2: later undergraduate.
 
@@ -100,7 +100,7 @@
 
 ### Invertible steps make one Casoratian test enough
 
-**Remember:** An invertible step cannot erase independence.
+**Remember:** A recurrence y(n+2) = a(n)y(n+1) + b(n)y(n) is nondegenerate when b(n) ≠ 0, so each step multiplies the solutions' Casoratian determinant by −b(n).
 
 *Rules out counterexamples.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 2: later undergraduate.
 
@@ -118,7 +118,7 @@
 
 ### Nonresonance makes polynomial forcing solvable
 
-**Remember:** Nonresonance keeps the solution in the same polynomial space as the forcing.
+**Remember:** For the recurrence P(S)y = f with forward shift S, a nonzero real μ is nonresonant when P(μ) ≠ 0.
 
 *Rules out counterexamples.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 2: later undergraduate.
 
@@ -136,7 +136,7 @@
 
 ### One basis handles repeated roots including zero
 
-**Remember:** Each shifted difference drops the coefficient index by one.
+**Remember:** For real or complex r and j ≥ 0, the basis sequence uⱼ has nth term equal to the coefficient of tʲ in (r + t)ⁿ.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 2: later undergraduate.
 
@@ -152,7 +152,7 @@
 
 ### Transition matrices turn variable forcing into a sum of propagated inputs
 
-**Remember:** Move each input forward from the step when it arrives.
+**Remember:** The transition matrix T(n,k) is A(n−1)⋯A(k) for n &gt; k and I for n = k, propagating a state from step k to step n.
 
 *True by definition.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 2: later undergraduate.
 
@@ -170,7 +170,7 @@
 
 ### Step partial sums turn weighted sums into one integral
 
-**Remember:** The weight changes on each step while the partial sum stays fixed.
+**Remember:** The step partial sum B(t) is the sum of b(k) over m &lt; k ≤ t, a step function jumping by b(k) at integers and constant in between.
 
 *True by definition.* MSC 39A12 (Discrete version of topics in analysis). arXiv math.CA. Level 2: later undergraduate.
 
@@ -186,7 +186,7 @@
 
 ### Geometric products give q-exponential shifts
 
-**Remember:** Scaling x by q removes exactly one factor.
+**Remember:** For 0 &lt; q &lt; 1 and \|(1 − q)x\| &lt; 1, the q-exponential E(x) is the infinite product ∏ₖ≥₀ 1/(1 − (1 − q)xqᵏ).
 
 *True by definition.* MSC 39A13 (Difference equations, scaling (q-differences)). arXiv math.CA. Level 2: later undergraduate.
 
@@ -202,7 +202,7 @@
 
 ### Geometric-grid sums invert Jackson differentiation
 
-**Remember:** Match the integral weights to the gaps in the grid.
+**Remember:** For 0 &lt; q &lt; 1, the Jackson integral of f from 0 to x &gt; 0 is ∑ₖ≥₀ (1 − q)xqᵏ f(xqᵏ), and 0 at x = 0.
 
 *True by definition.* MSC 39A13 (Difference equations, scaling (q-differences)). arXiv math.CA. Level 2: later undergraduate.
 
@@ -218,7 +218,7 @@
 
 ### Sequence updates give unique solutions
 
-**Remember:** One update on whole sequences replaces infinitely many separate equations.
+**Remember:** For yₙ = Fₙ(yₙ₋₁), the sequence update maps bounded y to (Fₙ(yₙ₋₁))ₙ, making bounded solutions its fixed points under supremum distance.
 
 *Makes the theorem clean to state or prove.* MSC 39A22 (Growth, boundedness, comparison of solutions to difference equations), 39A05. arXiv math.DS. Level 2: later undergraduate.
 
@@ -236,7 +236,7 @@
 
 ### Unique solutions inherit forcing periods
 
-**Remember:** Shift the unique entire solution by one period and nothing changes.
+**Remember:** An entire solution satisfies a recurrence at all integer times, and the recurrence repeats after p steps when its rule at n + p equals that at n.
 
 *True by definition.* MSC 39A23 (Periodic solutions of difference equations). arXiv math.DS. Level 2: later undergraduate.
 
@@ -254,7 +254,7 @@
 
 ### Green matrices turn boundary problems into fixed points
 
-**Remember:** Solve each unit forcing once, then combine the answers.
+**Remember:** The Green matrix G = L⁻¹ of an invertible boundary-value difference operator L has unit-forcing solutions as columns and turns Ly = N(y) into y = GN(y).
 
 *Makes the theorem clean to state or prove.* MSC 39A27 (Boundary value problems for difference equations). arXiv math.CA. Level 2: later undergraduate.
 
@@ -272,7 +272,7 @@
 
 ### Companion states give one stability test
 
-**Remember:** One shift of the state is one matrix multiplication.
+**Remember:** For an order-d linear recurrence, the companion matrix C advances the state of d consecutive terms by one step, with characteristic roots as eigenvalues.
 
 *Makes the theorem clean to state or prove.* MSC 39A30 (Stability theory for difference equations), 39A06. arXiv math.DS. Level 2: later undergraduate.
 
@@ -288,7 +288,7 @@
 
 ### Angle doubling solves logistic iteration
 
-**Remember:** Double the angle and take the square of its sine.
+**Remember:** The angle coordinate of x ∈ \[0, 1\] is the angle θ ∈ \[0, π/2\] satisfying x = sin²θ.
 
 *True by definition.* MSC 39A33 (Chaotic behavior of solutions of difference equations). arXiv math.DS. Level 2: later undergraduate.
 
@@ -304,7 +304,7 @@
 
 ### Fixed-point coordinates make iterates geometric
 
-**Remember:** Send the two fixed points to zero and infinity.
+**Remember:** For (az + b)/(cz + d) with ad − bc ≠ 0 and distinct finite fixed points α, β, the fixed-point coordinate w = (z − α)/(z − β) sends α to 0 and β to ∞.
 
 *True by definition.* MSC 39A45 (Difference equations in the complex domain). arXiv math.CA. Level 2: later undergraduate.
 
@@ -320,7 +320,7 @@
 
 ### Falling powers make polynomial differences and sums simple
 
-**Remember:** Differences of falling powers copy the power rule, so sums telescope.
+**Remember:** The falling power (x)ₘ is the product x(x − 1)⋯(x − m + 1) of m descending factors, with (x)₀ = 1.
 
 *True by definition.* MSC 39A70 (Difference operators), 05A10. arXiv math.CO. Level 2: later undergraduate.
 
@@ -336,7 +336,7 @@
 
 ### Abel coordinates exist exactly without cycles
 
-**Remember:** A clock that adds one each step cannot return to its start.
+**Remember:** An Abel coordinate for a map T is a real function h satisfying h(T(x)) = h(x) + 1 at every step.
 
 *Rules out counterexamples.* MSC 39B12 (Iteration theory, iterative and composite equations). arXiv math.DS. Level 2: later undergraduate.
 
@@ -354,7 +354,7 @@
 
 ### Angles turn tangent addition into rotation
 
-**Remember:** Tangent addition becomes a rotation of a uniform angle.
+**Remember:** The angle of a real number x is θ with tan θ = x, identifying angles that differ by π.
 
 *Makes the theorem clean to state or prove.* MSC 39B22 (Functional equations for real functions). arXiv math.CA. Level 2: later undergraduate.
 
@@ -372,7 +372,7 @@
 
 ### Continuity makes additive functions linear
 
-**Remember:** Additivity fixes the rational values and continuity fills the gaps.
+**Remember:** A function f: ℝ → ℝ is additive when f(x + y) = f(x) + f(y) for all x, y ∈ ℝ.
 
 *Rules out counterexamples.* MSC 39B22 (Functional equations for real functions). arXiv math.CA. Level 2: later undergraduate.
 
@@ -388,7 +388,7 @@
 
 ### Raabe averages multiply scales
 
-**Remember:** Two successive averages are one average over a larger grid.
+**Remember:** The averaging operator Aₐ sends f(x) to the mean of f((x + k)/a) for 0 ≤ k &lt; a, and the degree n Raabe equation is Aₐf = a⁻ⁿf.
 
 *True by definition.* MSC 39B22 (Functional equations for real functions). arXiv math.CA. Level 2: later undergraduate.
 
@@ -406,7 +406,7 @@
 
 ### Subadditivity forces a limiting growth rate
 
-**Remember:** Repeat any fixed block to bound the eventual cost per step.
+**Remember:** A real sequence is subadditive when aₘ₊ₙ ≤ aₘ + aₙ for all positive integers m and n.
 
 *Rules out counterexamples.* MSC 39B62 (Functional inequalities, including subadditivity, convexity, etc.). arXiv math.CA. Level 2: later undergraduate.
 
@@ -424,7 +424,7 @@
 
 ### Divided measures solve recurrences
 
-**Remember:** An index shift multiplies the moment integrand by its variable.
+**Remember:** For a finite positive measure μ and polynomial P &gt; 0 on compact K ⊂ ℝ, the divided measure is dμ(t)/P(t) with moments ∫ tⁿ/P(t) dμ(t).
 
 *True by definition.* MSC 39A06 (Linear difference equations). arXiv math.CA. Level 3: graduate.
 
@@ -442,7 +442,7 @@
 
 ### Factorial weights simplify binomial convolution
 
-**Remember:** Divide coefficients by factorials to multiply binomial convolutions.
+**Remember:** The exponential generating series ∑ aₙzⁿ/n! turns binomial convolution ∑ binom(n,k)aₖbₙ₋ₖ into ordinary series multiplication.
 
 *Makes the theorem clean to state or prove.* MSC 39A06 (Linear difference equations). arXiv math.CO. Level 3: graduate.
 
@@ -460,7 +460,7 @@
 
 ### Falling factorial series simplify index multiplication
 
-**Remember:** Each falling factorial is an eigenvector whose eigenvalue equals its degree.
+**Remember:** The discrete generating series ∑ aₙBₙ(z)tⁿ uses falling factorials Bₙ(z) = z(z − 1)⋯(z − n + 1), with θg(z) = z(g(z) − g(z − 1)) acting coefficientwise.
 
 *True by definition.* MSC 39A06 (Linear difference equations), 39A70. arXiv math.CA. Level 3: graduate.
 
@@ -478,7 +478,7 @@
 
 ### Nonresonance prevents infinitely many zeros
 
-**Remember:** No two roots become equal after taking the same power.
+**Remember:** A linear recurrence over characteristic zero is nondegenerate when its minimal polynomial has nonzero roots and no two distinct roots have a root-of-unity ratio.
 
 *Rules out counterexamples.* MSC 39A06 (Linear difference equations). arXiv math.NT. Level 3: graduate.
 
@@ -496,7 +496,7 @@
 
 ### Reversible weights make spectra nonnegative
 
-**Remember:** Balanced weights turn differences into squares.
+**Remember:** On a finite lattice with rates r(x,y) ≥ 0, positive weights w are reversible when w(x)r(x,y) = w(y)r(y,x) balances every edge.
 
 *True by definition.* MSC 39A14 (Partial difference equations), 33C50. arXiv math.CA. Level 3: graduate.
 
@@ -514,7 +514,7 @@
 
 ### Residuals correct approximate trajectories
 
-**Remember:** Solve for the residual, then subtract the correction.
+**Remember:** For xₙ₊₁ = Aₙxₙ, the residual is wₙ = xₙ₊₁ − Aₙxₙ, and admissibility means one L gives every bounded w a sequence z with residual w and supₙ\|zₙ\| ≤ L supₙ\|wₙ\|.
 
 *True by definition.* MSC 39A30 (Stability theory for difference equations), 39A06. arXiv math.DS. Level 3: graduate.
 
@@ -532,7 +532,7 @@
 
 ### Unit circle roots prevent shadowing
 
-**Remember:** Off the unit circle, every error dies forward or backward.
+**Remember:** A square complex matrix is hyperbolic when no eigenvalue has modulus 1, splitting the space into forward-shrinking and backward-shrinking directions.
 
 *Rules out counterexamples.* MSC 39A30 (Stability theory for difference equations). arXiv math.DS. Level 3: graduate.
 
@@ -550,7 +550,7 @@
 
 ### Nested compositions absorb one more step
 
-**Remember:** Moving time forward puts one more map on the outside.
+**Remember:** For continuous f on ℂ, scalar u, and Tₛ(z) = u(s)f(z), F(s) is the limit of Tₛ₋₁ ∘ ⋯ ∘ Tₛ₋ₙ(z) as n → ∞ for fixed z, when it exists.
 
 *True by definition.* MSC 39A45 (Difference equations in the complex domain), 39B12. arXiv math.CA. Level 3: graduate.
 
@@ -568,7 +568,7 @@
 
 ### Laplace transforms turn differences into factors
 
-**Remember:** Each forward difference adds one factor of exp(−ht) minus one.
+**Remember:** A Laplace representation writes f(z) as the integral of exp(−zt)g(t) over t ≥ 0 for some g, and the step-h forward difference is f(z + h) − f(z).
 
 *True by definition.* MSC 39A70 (Difference operators), 44A10. arXiv math.CA. Level 3: graduate.
 
@@ -586,7 +586,7 @@
 
 ### Böttcher coordinates turn iteration into powers
 
-**Remember:** In Böttcher coordinates, each step of h is the dth power.
+**Remember:** For analytic h near fixed point a with h(z) − a starting at order d ≥ 2, a Böttcher coordinate is locally invertible analytic φ with φ(a) = 0 and φ(h(z)) = φ(z)ᵈ.
 
 *True by definition.* MSC 39B12 (Iteration theory, iterative and composite equations). arXiv math.DS. Level 3: graduate.
 
@@ -604,7 +604,7 @@
 
 ### Normalized iterates solve Schröder’s equation
 
-**Remember:** Rescale each iterate by λⁿ, and the limit linearizes f.
+**Remember:** For holomorphic f near 0 with f(0) = 0, f′(0) = λ, and 0 &lt; \|λ\| &lt; 1, the Koenigs function h is the limit of fⁿ(z)/λⁿ.
 
 *True by definition.* MSC 39B12 (Iteration theory, iterative and composite equations), 39B32. arXiv math.DS, math.CA. Level 3: graduate.
 
@@ -622,7 +622,7 @@
 
 ### One orbit interval builds square roots
 
-**Remember:** One step adds one, so a square root adds one half.
+**Remember:** An Abel coordinate for continuous strictly increasing F on \[a, b\] with F(x) &gt; x on \[a, b) satisfies h(F(x)) = h(x) + 1, extending a bijection \[a, F(a)\] → \[0, 1\].
 
 *True by definition.* MSC 39B12 (Iteration theory, iterative and composite equations). arXiv math.DS. Level 3: graduate.
 
@@ -640,7 +640,7 @@
 
 ### Diagonal values simplify mixed differences
 
-**Remember:** After p differences, each increment must occupy one slot.
+**Remember:** For p ≥ 1, the diagonal of a symmetric real function F on ℝᵖ additive in each variable is f(x) = F(x, …, x).
 
 *True by definition.* MSC 39B22 (Functional equations for real functions), 39A70. arXiv math.CA. Level 3: graduate.
 
@@ -658,7 +658,7 @@
 
 ### Fourier coefficients untangle Raabe equations
 
-**Remember:** Weight each Fourier coefficient by its absolute frequency to the nth power.
+**Remember:** For continuous 1-periodic f, the Raabe equation sets the average of f((x + j)/a) over 0 ≤ j &lt; a to a⁻ⁿf(x), with rescaled Fourier coefficients uₖ = \|k\|ⁿcₖ for k ≠ 0.
 
 *Makes the theorem clean to state or prove.* MSC 39B22 (Functional equations for real functions), 42A16. arXiv math.CA. Level 3: graduate.
 
@@ -676,7 +676,7 @@
 
 ### Halving removes Kac–Bernstein parity terms
 
-**Remember:** Every element has a half, so the doubles fill the group.
+**Remember:** An abelian group G is 2-divisible when every x ∈ G equals 2y for some y ∈ G, making the subgroup of doubles 2G all of G.
 
 *Rules out counterexamples.* MSC 39B52 (Functional equations for functions with more general domains and/or ranges). arXiv math.CA. Level 4: research.
 
@@ -694,7 +694,7 @@
 
 ### Negative scaling erases entropy errors
 
-**Remember:** Negative degree shrinks every bounded error as the inputs grow.
+**Remember:** For α &lt; 0 and f on (0, 1), the homogeneous extension F(u, v) = (u + v)ᵅ f(v/(u + v)) for u, v &gt; 0 scales as F(tu, tv) = tᵅF(u, v).
 
 *Makes the theorem clean to state or prove.* MSC 39B82 (Stability, separation, extension, and related topics for functional equations). arXiv math.CA. Level 4: research.
 

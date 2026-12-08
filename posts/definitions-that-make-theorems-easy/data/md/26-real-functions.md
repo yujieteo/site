@@ -1,6 +1,6 @@
 ### Adding all pairs of rationals makes cut addition associative
 
-**Remember:** Both groupings collect the same sums of three rationals.
+**Remember:** A lower Dedekind cut is a nonempty proper subset of ℚ closed below with no greatest element, and the sum of two cuts is all sums a + b from them.
 
 *True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 12J15. arXiv math.CA. Level 1: early undergraduate.
 
@@ -16,7 +16,7 @@
 
 ### Constant sequences embed the rationals in the Cauchy reals
 
-**Remember:** A rational enters the reals by repeating itself forever.
+**Remember:** A Cauchy real is a class of rational Cauchy sequences, whose late terms stay arbitrarily close, identified when their difference tends to zero.
 
 *True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 12J15. arXiv math.CA. Level 1: early undergraduate.
 
@@ -32,7 +32,7 @@
 
 ### Counting single points as intervals gives the intermediate value theorem without exceptions
 
-**Remember:** An interval has no gaps, even if it is one point.
+**Remember:** An interval is a set of reals containing every number between any two of its elements, including single points and the empty set.
 
 *Makes the theorem clean to state or prove.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 26A15. arXiv math.CA. Level 1: early undergraduate.
 
@@ -48,7 +48,7 @@
 
 ### Keeping endpoints makes nested closed intervals share a point
 
-**Remember:** The least upper bound of the left endpoints lies in every closed interval.
+**Remember:** A closed interval \[a, b\] consists of all reals x with a ≤ x ≤ b, and intervals are nested when each one lies inside the previous.
 
 *Rules out counterexamples.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line). arXiv math.CA. Level 1: early undergraduate.
 
@@ -64,7 +64,7 @@
 
 ### Lim sup and lim inf always exist, so convergence means they agree
 
-**Remember:** Take bounds on shrinking tails; convergence means the bounds meet.
+**Remember:** The lim sup of a sequence is the limit of its tail suprema and the lim inf is the limit of its tail infima, both existing in the extended reals.
 
 *Makes the theorem clean to state or prove.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 40A05. arXiv math.CA. Level 1: early undergraduate.
 
@@ -80,7 +80,7 @@
 
 ### Nearby set members make closed sets attain their bounds
 
-**Remember:** A closed set keeps the limit of points approaching its ceiling.
+**Remember:** A supremum or infimum is an upper or lower bound approached arbitrarily closely, and a closed set contains the limit of every convergent sequence in it.
 
 *True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line). arXiv math.CA. Level 1: early undergraduate.
 
@@ -96,7 +96,7 @@
 
 ### Negation turns least upper bounds into greatest lower bounds
 
-**Remember:** Flip the signs to turn a ceiling into a floor.
+**Remember:** The infimum of a set is defined by negating every member, taking the supremum of the negated set, and negating the result.
 
 *True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line). arXiv math.CA. Level 1: early undergraduate.
 
@@ -114,7 +114,7 @@
 
 ### Open lower cuts give a rational boundary only one copy
 
-**Remember:** Put the rational boundary outside its lower cut.
+**Remember:** A lower Dedekind cut is a set of some but not all rationals that contains every rational below each member and has no greatest member.
 
 *Rules out counterexamples.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 12J15. arXiv math.CA. Level 1: early undergraduate.
 
@@ -132,7 +132,7 @@
 
 ### Tail bounds make limit superiors subadditive
 
-**Remember:** The upper bound for a sum comes from adding the two tail bounds.
+**Remember:** The limit superior of a bounded real sequence is the limit of the least upper bounds of its tails from each index onward.
 
 *True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 40A05. arXiv math.CA. Level 1: early undergraduate.
 
@@ -148,7 +148,7 @@
 
 ### The approximation definition makes suprema add
 
-**Remember:** Get within half the error in each set.
+**Remember:** The supremum of a set is an upper bound s such that for every ε &gt; 0, some set member exceeds s − ε.
 
 *True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line). arXiv math.CA. Level 1: early undergraduate.
 
@@ -164,7 +164,7 @@
 
 ### The betweenness definition makes intersections of real intervals intervals
 
-**Remember:** A point between two shared points is shared.
+**Remember:** A subset of ℝ is an interval if it contains every real number between any two of its members.
 
 *True by definition. Confidence: medium.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 54F05. arXiv math.CA, math.GN. Level 1: early undergraduate.
 
@@ -180,7 +180,7 @@
 
 ### Using lim sup gives a radius of convergence for every power series
 
-**Remember:** The lim sup always exists, so the formula always applies.
+**Remember:** The limit superior of a sequence is the limit of its tail suprema in the extended reals, with reciprocals 1/0 = +∞ and 1/(+∞) = 0.
 
 *Makes the theorem clean to state or prove.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 30B10. arXiv math.CA, math.CV. Level 1: early undergraduate.
 
@@ -198,7 +198,7 @@
 
 ### With Dedekind cuts, the least upper bound is a union
 
-**Remember:** With cuts, the supremum is just the union.
+**Remember:** A real as a lower Dedekind cut is a nonempty proper subset of ℚ closed downward with no greatest member, ordered by inclusion.
 
 *True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line). arXiv math.CA. Level 1: early undergraduate.
 
@@ -214,7 +214,7 @@
 
 ### Mean value tags turn the integral of a derivative into endpoint subtraction
 
-**Remember:** Pick the tag where the slope equals the slope across the piece.
+**Remember:** A tagged Riemann sum adds piece length times value at any tag per piece, and the integral is their common limit for all tags as the longest piece shrinks.
 
 *True by definition. Confidence: medium.* MSC 26A06 (One-variable calculus), 26A42. arXiv math.CA. Level 1: early undergraduate.
 
@@ -230,7 +230,7 @@
 
 ### Sequences turn the quotient limit into a sequence limit law
 
-**Remember:** Test a function limit on one approaching sequence at a time.
+**Remember:** A function f has sequential limit L at a if f(xₙ) tends to L for every sequence of domain points xₙ ≠ a tending to a.
 
 *True by definition.* MSC 26A06 (One-variable calculus). arXiv math.CA. Level 1: early undergraduate.
 
@@ -246,7 +246,7 @@
 
 ### Signed limits give one derivative rule for two moving endpoints
 
-**Remember:** Only the endpoints move, and the lower endpoint has the minus sign.
+**Remember:** A signed integral allows limits in either order, defining the integral from u to v as minus the integral from v to u for v &lt; u, and zero at u = v.
 
 *Makes the theorem clean to state or prove.* MSC 26A06 (One-variable calculus), 26A42. arXiv math.CA. Level 1: early undergraduate.
 
@@ -262,7 +262,7 @@
 
 ### A single series term makes the exponential outgrow powers
 
-**Remember:** For positive x, keep one term of degree higher than the power.
+**Remember:** The exponential function exp(x) is the sum of the series xⁿ/n! over n ≥ 0.
 
 *True by definition.* MSC 26A09 (Elementary functions). arXiv math.CA. Level 1: early undergraduate.
 
@@ -280,7 +280,7 @@
 
 ### A symmetric restriction makes arcsine odd
 
-**Remember:** The principal interval contains the negative of every angle it contains.
+**Remember:** Arcsine is the inverse of sine restricted to the symmetric interval \[−π/2, π/2\], where sine takes each value in \[−1, 1\] exactly once.
 
 *Rules out counterexamples.* MSC 26A09 (Elementary functions). arXiv math.CA. Level 1: early undergraduate.
 
@@ -298,7 +298,7 @@
 
 ### Allowing real powers only for positive bases keeps the exponent laws
 
-**Remember:** Keep the base positive, and (bʳ)ˢ = bʳˢ always.
+**Remember:** For every positive real base b and real exponent x, the real power bˣ is defined as exp(x ln b).
 
 *Rules out counterexamples.* MSC 26A09 (Elementary functions). arXiv math.CA. Level 1: early undergraduate.
 
@@ -314,7 +314,7 @@
 
 ### As a power series, exp carries its derivative and addition laws
 
-**Remember:** Differentiate the series term by term, and exp comes back.
+**Remember:** The exponential exp(x) is the power series sum of xⁿ/n! over n ≥ 0, converging absolutely for every real or complex x.
 
 *True by definition.* MSC 26A09 (Elementary functions), 33B10. arXiv math.CA. Level 1: early undergraduate.
 
@@ -330,7 +330,7 @@
 
 ### As the area under 1/t, the logarithm turns products into sums
 
-**Remember:** Stretching an interval under 1/t never changes its area.
+**Remember:** For a &gt; 0, the natural logarithm ln a is the area under 1/t from 1 to a, counted negative when a &lt; 1.
 
 *True by definition.* MSC 26A09 (Elementary functions), 26A42. arXiv math.CA. Level 1: early undergraduate.
 
@@ -348,7 +348,7 @@
 
 ### Defining exp by f(x+y) = f(x)f(y) needs a regularity condition
 
-**Remember:** Tame the solution at one spot, and only eˣ remains.
+**Remember:** The exponential equation is f(x+y) = f(x)f(y) on ℝ, and regularity means continuity at a point, monotonicity on a positive-length interval, or Lebesgue measurability.
 
 *Rules out counterexamples.* MSC 26A09 (Elementary functions), 39B22. arXiv math.CA. Level 1: early undergraduate.
 
@@ -366,7 +366,7 @@
 
 ### Defining ln x as an integral makes its derivative 1/x immediate
 
-**Remember:** Differentiate an area under 1/t, and you get 1/x back.
+**Remember:** For x &gt; 0, the natural logarithm ln x is the integral ∫₁ˣ (1/t) dt, the area under 1/t from 1 to x.
 
 *True by definition.* MSC 26A09 (Elementary functions), 26A06. arXiv math.CA, math.HO. Level 1: early undergraduate.
 
@@ -384,7 +384,7 @@
 
 ### Defining ln x as area under 1/t gives rectangle bounds on it
 
-**Remember:** The area under 1/t lies between its two endpoint rectangles.
+**Remember:** For x &gt; 0, the natural logarithm ln x is the signed area under 1/t between 1 and x, counted negative when x &lt; 1.
 
 *True by definition. Confidence: medium.* MSC 26A09 (Elementary functions), 26D07. arXiv math.CA. Level 1: early undergraduate.
 
@@ -402,7 +402,7 @@
 
 ### Radian measure makes the derivative of sine exactly cosine
 
-**Remember:** In radians, a tiny angle equals its sine.
+**Remember:** The radian measure of an oriented angle is its signed circular arc length divided by the radius, making a full turn 2π radians.
 
 *Makes the theorem clean to state or prove.* MSC 26A09 (Elementary functions), 97I40. arXiv math.CA, math.HO. Level 1: early undergraduate.
 
@@ -418,7 +418,7 @@
 
 ### Real powers defined by exp and ln obey the power rule
 
-**Remember:** Every power is exp of a product.
+**Remember:** For b &gt; 0 and real x, the power bˣ is defined as exp(x ln b), where ln is the inverse of exp.
 
 *True by definition. Confidence: medium.* MSC 26A09 (Elementary functions), 26A24. arXiv math.CA. Level 1: early undergraduate.
 
@@ -434,7 +434,7 @@
 
 ### The logarithm integral bounds its growth by every positive power
 
-**Remember:** The area under 1/t sits below a small power’s area.
+**Remember:** For x &gt; 0, the natural logarithm ln x is defined as the area under the curve 1/t from 1 to x.
 
 *True by definition.* MSC 26A09 (Elementary functions). arXiv math.CA. Level 1: early undergraduate.
 
@@ -452,7 +452,7 @@
 
 ### The logarithm integral gives the exponential limit
 
-**Remember:** Logs turn the nth power into n times a small area.
+**Remember:** The logarithm L(y) is the integral ∫₁ʸ dt/t for y &gt; 0, and exp is defined as the inverse of L.
 
 *True by definition.* MSC 26A09 (Elementary functions). arXiv math.CA. Level 1: early undergraduate.
 
@@ -468,7 +468,7 @@
 
 ### The logarithm integral gives the Mercator series
 
-**Remember:** Expand the integrand as a geometric sum before integrating.
+**Remember:** Since ln x is the area under 1/t from 1 to x for x &gt; 0, ln(1 + x) for x &gt; −1 is the signed area under 1/(1 + t) from 0 to x.
 
 *True by definition.* MSC 26A09 (Elementary functions). arXiv math.CA. Level 1: early undergraduate.
 
@@ -484,7 +484,7 @@
 
 ### The sine series gives the limit of sin x / x
 
-**Remember:** Divide the sine series by x, and the constant term is 1.
+**Remember:** For every real x, sin x is defined by the convergent power series x − x³/3! + x⁵/5! − ⋯.
 
 *True by definition.* MSC 26A09 (Elementary functions), 33B10. arXiv math.CA. Level 1: early undergraduate.
 
@@ -502,7 +502,7 @@
 
 ### Punctured limits let us fill isolated holes
 
-**Remember:** The limit ignores the hole, then tells you how to fill it.
+**Remember:** The punctured limit of f at a is L when every ε &gt; 0 has δ &gt; 0 making \|f(x) − L\| &lt; ε for domain points with 0 &lt; \|x − a\| &lt; δ.
 
 *True by definition.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable). arXiv math.CA. Level 1: early undergraduate.
 
@@ -520,7 +520,7 @@
 
 ### Testing continuity only inside the domain makes endpoints and restrictions work
 
-**Remember:** Test only the points where the function is defined.
+**Remember:** A function f on D is continuous at x₀ ∈ D if every ε &gt; 0 has δ &gt; 0 giving \|f(x) − f(x₀)\| &lt; ε for all x ∈ D with \|x − x₀\| &lt; δ.
 
 *Rules out counterexamples. Confidence: medium.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable). arXiv math.CA. Level 1: early undergraduate.
 
@@ -554,7 +554,7 @@
 
 ### An affine approximation makes differentiability imply continuity
 
-**Remember:** A line plus a tiny error, and both shrink with h.
+**Remember:** A real function f has derivative m at a when f(a + h) = f(a) + mh + r(h) with r(h)/h → 0 as h → 0.
 
 *True by definition.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 1: early undergraduate.
 
@@ -570,7 +570,7 @@
 
 ### Carathéodory's definition of the derivative gives a two-line chain rule
 
-**Remember:** Factor out x − a, and the slope becomes a continuous function.
+**Remember:** Carathéodory says f has derivative q(a) at a if f(x) − f(a) = q(x)(x − a) on an open interval around a for some q continuous at a.
 
 *True by definition.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 1: early undergraduate.
 
@@ -588,7 +588,7 @@
 
 ### Derivatives give exact Lipschitz bounds
 
-**Remember:** Chords and derivatives give the same bound on slopes.
+**Remember:** The Lipschitz bound of f on an open interval is the supremum of \|f(x) − f(y)\|/\|x − y\| over all distinct x and y.
 
 *True by definition.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems), 26A15. arXiv math.CA. Level 1: early undergraduate.
 
@@ -604,7 +604,7 @@
 
 ### Logarithmic derivatives turn products into sums
 
-**Remember:** Take logs to add the factors before you differentiate.
+**Remember:** The logarithmic derivative of a differentiable function f where f ≠ 0 is the derivative of ln \|f\|, namely f′/f.
 
 *True by definition.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 1: early undergraduate.
 
@@ -620,7 +620,7 @@
 
 ### Normalized Taylor coefficients equal derivatives
 
-**Remember:** Divide by the factorial that differentiation puts back.
+**Remember:** The order-n Taylor polynomial of f at c is ∑ₖ₌₀ⁿ f⁽ᵏ⁾(c)(x − c)ᵏ/k!, built from the normalized basis (x − c)ᵏ/k!.
 
 *True by definition.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 1: early undergraduate.
 
@@ -636,7 +636,7 @@
 
 ### Summing over set partitions turns the higher chain rule into simple induction
 
-**Remember:** A new derivative starts a block or joins one.
+**Remember:** A partition of {1,…,n} splits it into disjoint nonempty blocks, tracking which differentiations land on each inner factor.
 
 *Makes the theorem clean to state or prove.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems), 05A18. arXiv math.CA, math.CO. Level 1: early undergraduate.
 
@@ -654,7 +654,7 @@
 
 ### Two-sided slopes force a zero derivative at interior extrema
 
-**Remember:** At an interior peak, the two slopes must meet at zero.
+**Remember:** The two-sided derivative of f at a is the finite limit of (f(x) − f(a))/(x − a) as x → a from both left and right.
 
 *Rules out counterexamples.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 1: early undergraduate.
 
@@ -670,7 +670,7 @@
 
 ### Uniform derivative limits allow differentiation
 
-**Remember:** Control all slopes and anchor one function value.
+**Remember:** Derivatives fₙ′ converge uniformly to g on I if every ε &gt; 0 has N with \|fₙ′(x) − g(x)\| &lt; ε for all n ≥ N and x ∈ I.
 
 *Rules out counterexamples. Confidence: medium.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems), 40A30. arXiv math.CA. Level 1: early undergraduate.
 
@@ -686,7 +686,7 @@
 
 ### Defining the integral by antiderivatives makes integration by parts the product rule
 
-**Remember:** The integral of a product's derivative is the product's change.
+**Remember:** For continuous f on \[a, b\], the integral of f is F(b) − F(a), the net change of any antiderivative F of f.
 
 *True by definition. Confidence: medium.* MSC 26A36 (Antidifferentiation), 26A42. arXiv math.CA. Level 1: early undergraduate.
 
@@ -704,7 +704,7 @@
 
 ### Defining the integral by antiderivatives makes substitution the chain rule
 
-**Remember:** Compose the antiderivative and read off the new endpoints.
+**Remember:** For continuous f and any antiderivative F, the signed integral of f from u to v is F(v) − F(u).
 
 *True by definition. Confidence: medium.* MSC 26A36 (Antidifferentiation), 26A42. arXiv math.CA. Level 1: early undergraduate.
 
@@ -720,7 +720,7 @@
 
 ### Darboux bounds ignore changes at finitely many points
 
-**Remember:** A few points sit on pieces you can make arbitrarily thin.
+**Remember:** A bounded f on \[a, b\] is Darboux integrable when partitions make the length-weighted sup sum minus inf sum smaller than any ε &gt; 0.
 
 *True by definition. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate.
 
@@ -736,7 +736,7 @@
 
 ### Darboux bounds make accumulated area change at a bounded rate
 
-**Remember:** A short interval cannot accumulate more area than height times length.
+**Remember:** For integrable f on \[a, b\], the accumulated area at x is the integral of f from a to x, trapped by bounding Darboux rectangles.
 
 *True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate.
 
@@ -752,7 +752,7 @@
 
 ### Darboux gaps show that products stay integrable
 
-**Remember:** Product spreads are controlled by the factors’ spreads, piece by piece.
+**Remember:** The Darboux gap sums each piece length times the spread sup \|f(x) − f(y)\|, and bounded f is integrable when partitions make it under any ε &gt; 0.
 
 *True by definition. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate.
 
@@ -768,7 +768,7 @@
 
 ### Darboux gaps split at any cut
 
-**Remember:** The gap adds length times oscillation, piece by piece.
+**Remember:** The Darboux gap sums piece length times the oscillation sup f − inf f, and bounded f is integrable when partitions make it under any ε &gt; 0.
 
 *True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate.
 
@@ -784,7 +784,7 @@
 
 ### Darboux rectangles give the area under an integrable graph
 
-**Remember:** The inner and outer rectangles meet at the integral.
+**Remember:** A region has Jordan area A if finite unions of rectangles inside it and containing it both approach area A arbitrarily closely.
 
 *True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate.
 
@@ -800,7 +800,7 @@
 
 ### Darboux sums make every monotone function integrable by a telescoping sum
 
-**Remember:** For monotone functions, the gap between upper and lower sums telescopes.
+**Remember:** A bounded f on \[a, b\] is Darboux integrable when the infimum of upper sup-sums equals the supremum of lower inf-sums.
 
 *True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type), 26A48. arXiv math.CA. Level 1: early undergraduate.
 
@@ -816,7 +816,7 @@
 
 ### Darboux sums reject the rational indicator
 
-**Remember:** Every piece sees heights 0 and 1, so the gap stays 1.
+**Remember:** A bounded f on \[a, b\] is Darboux integrable if for every ε &gt; 0 some partition makes its upper sup-sum minus lower inf-sum under ε.
 
 *True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate.
 
@@ -834,7 +834,7 @@
 
 ### Darboux sums turn integrability into one test on a single partition
 
-**Remember:** Squeeze the integral between rectangles above and rectangles below.
+**Remember:** A bounded f on \[a, b\] is Darboux integrable when inf U(P) = sup L(P) over finite partitions for upper sup-sums U(P) and lower inf-sums L(P).
 
 *True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate.
 
@@ -852,7 +852,7 @@
 
 ### Reduced denominators make Thomae’s function integrable with integral zero
 
-**Remember:** Only finitely many points on a bounded interval have small denominators.
+**Remember:** Thomae’s function is 0 at every irrational and 1/q at each rational p/q in lowest terms with q &gt; 0.
 
 *Rules out counterexamples.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate.
 
@@ -868,7 +868,7 @@
 
 ### Reversing the limits flips the sign, so interval additivity always holds
 
-**Remember:** Integrate backwards, and the sign flips.
+**Remember:** For a &lt; b, the signed integral from b to a is minus the integral from a to b, and the integral from a to a is zero.
 
 *Makes the theorem clean to state or prove.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type), 26A06. arXiv math.CA. Level 1: early undergraduate.
 
@@ -884,7 +884,7 @@
 
 ### Signed heights make integration linear
 
-**Remember:** Signed heights can cancel before or after you add.
+**Remember:** The integral is I if Riemann sums S(P) of piece lengths times signed tag values come within any ε &gt; 0 of I when all pieces are shorter than some δ &gt; 0.
 
 *Rules out counterexamples.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 1: early undergraduate.
 
@@ -900,7 +900,7 @@
 
 ### Uniform limits preserve Riemann integrals
 
-**Remember:** A small error everywhere gives a small total error.
+**Remember:** A sequence fₙ converges uniformly to f on E if every ε &gt; 0 has N with \|fₙ(x) − f(x)\| &lt; ε for all n ≥ N and all x ∈ E.
 
 *Rules out counterexamples.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type), 40A30. arXiv math.CA. Level 1: early undergraduate.
 
@@ -918,7 +918,7 @@
 
 ### Convex chords order slopes
 
-**Remember:** The middle point below the chord orders the three slopes.
+**Remember:** A real function f on an interval is convex if every chord lies on or above its graph, so f((1−t)u + tw) ≤ (1−t)f(u) + tf(w) for all u, w and t ∈ \[0, 1\].
 
 *True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations). arXiv math.CA. Level 1: early undergraduate.
 
@@ -934,7 +934,7 @@
 
 ### Epigraph intersections preserve convexity
 
-**Remember:** Above the highest graph means above every graph.
+**Remember:** A function is convex if its epigraph, the points on or above its graph, contains the segment between any two of its points.
 
 *True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations). arXiv math.CA. Level 1: early undergraduate.
 
@@ -952,7 +952,7 @@
 
 ### Ordered slopes give one-sided derivatives
 
-**Remember:** Chord slopes only rise, so they settle from each side.
+**Remember:** A function f on an interval is convex when chord slopes rise left to right: for x &lt; y &lt; z, the slope on \[x, y\] is at most that on \[y, z\].
 
 *True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations), 26A24. arXiv math.CA. Level 1: early undergraduate.
 
@@ -968,7 +968,7 @@
 
 ### Reflection makes increasing convex inverses concave
 
-**Remember:** Swap the axes, and above an increasing graph becomes below its inverse.
+**Remember:** A function on an interval is convex when the region on or above its graph is convex, and concave when the region on or below it is convex.
 
 *True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations). arXiv math.CA. Level 1: early undergraduate.
 
@@ -984,7 +984,7 @@
 
 ### Strict convexity makes minima unique
 
-**Remember:** Two lowest points would force an even lower midpoint.
+**Remember:** A real function on an interval is strictly convex if every chord between two distinct graph points lies strictly above the graph between them.
 
 *Rules out counterexamples.* MSC 26A51 (Convexity of real functions in one variable, generalizations). arXiv math.CA. Level 1: early undergraduate.
 
@@ -1000,7 +1000,7 @@
 
 ### One linear derivative gives every directional derivative
 
-**Remember:** Feed a direction into the derivative to get its slope.
+**Remember:** The total derivative of f at a is the linear map L with f(a + h) = f(a) + Lh + r(h) where r(h)/\|h\| → 0 as h → 0.
 
 *True by definition.* MSC 26B05 (Continuity and differentiation questions). arXiv math.CA. Level 1: early undergraduate.
 
@@ -1018,7 +1018,7 @@
 
 ### Twice differentiable maps have symmetric second derivatives
 
-**Remember:** The derivative itself must be differentiable, not just its partials.
+**Remember:** A map f from an open set in ℝⁿ to ℝᵐ is twice differentiable if its derivative df, sending x to the linear map dfₓ, is itself differentiable.
 
 *Rules out counterexamples.* MSC 26B05 (Continuity and differentiation questions). arXiv math.CA. Level 1: early undergraduate.
 
@@ -1034,7 +1034,7 @@
 
 ### Unit directions reveal steepest slopes
 
-**Remember:** Compare equal-length steps to find the steepest slope.
+**Remember:** For f on an open set in ℝⁿ, its directional slope at a along unit vector u is the limit of (f(a + tu) − f(a))/t as t → 0.
 
 *Makes the theorem clean to state or prove.* MSC 26B05 (Continuity and differentiation questions). arXiv math.CA. Level 1: early undergraduate.
 
@@ -1052,7 +1052,7 @@
 
 ### Bilinearity gives one product rule for vector products
 
-**Remember:** A bilinear product is linear in either input when the other stays fixed.
+**Remember:** A bilinear map takes two vectors to a vector and is linear in each input when the other is fixed.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 26B12 (Calculus of vector functions). arXiv math.CA. Level 1: early undergraduate.
 
@@ -1070,7 +1070,7 @@
 
 ### Unit speed makes acceleration perpendicular
 
-**Remember:** A constant speed leaves acceleration only to turn the velocity.
+**Remember:** A curve γ is parametrized by arc length when it has unit speed, ‖γ′(s)‖ = 1 at every s.
 
 *True by definition.* MSC 26B12 (Calculus of vector functions). arXiv math.CA. Level 1: early undergraduate.
 
@@ -1086,7 +1086,7 @@
 
 ### Scalar line integrals ignore direction
 
-**Remember:** Reversing the walk reverses the pieces, not their lengths.
+**Remember:** The scalar line integral of continuous f along smooth γ on \[a, b\] is ∫ₐᵇ f(γ(t))‖γ′(t)‖ dt, weighting f by speed.
 
 *True by definition.* MSC 26B15 (Integration of real functions of several variables: length, area, volume). arXiv math.CA. Level 1: early undergraduate.
 
@@ -1106,7 +1106,7 @@
 
 ### Clockwise inner boundaries preserve Green’s theorem
 
-**Remember:** Keep the region on your left, even at a hole.
+**Remember:** A boundary curve is positively oriented when walking along it keeps the region on your left, going clockwise around holes.
 
 *Rules out counterexamples.* MSC 26B20 (Integral formulas of real functions of several variables (Stokes, Gauss, Green, etc.)). arXiv math.CA. Level 1: early undergraduate.
 
@@ -1124,7 +1124,7 @@
 
 ### Differentials turn gradient line integrals into endpoint differences
 
-**Remember:** A pulled-back differential is the derivative of the function along the path.
+**Remember:** The differential df maps velocity v to ∇f · v, and its integral along a path γ integrates df(γ′(t)) over t.
 
 *True by definition.* MSC 26B20 (Integral formulas of real functions of several variables (Stokes, Gauss, Green, etc.)). arXiv math.CA. Level 1: early undergraduate.
 
@@ -1140,7 +1140,7 @@
 
 ### All directions detect joint convexity
 
-**Remember:** Test every direction, including directions between the axes.
+**Remember:** A function on a convex set is convex when it is convex along every line segment in the set, in every direction.
 
 *Rules out counterexamples.* MSC 26B25 (Convexity of real functions of several variables, generalizations). arXiv math.CA. Level 1: early undergraduate.
 
@@ -1156,7 +1156,7 @@
 
 ### Derivatives lower root multiplicity by one
 
-**Remember:** Differentiating moves the first nonzero derivative one place earlier.
+**Remember:** The multiplicity of a root a of a nonzero real polynomial p is the order of the first derivative of p nonzero at a.
 
 *True by definition.* MSC 26C05 (Real polynomials: analytic properties, etc.). arXiv math.CA. Level 1: early undergraduate.
 
@@ -1172,7 +1172,7 @@
 
 ### Odd multiplicity makes roots cross
 
-**Remember:** Split off (x − a)ᵐ; only its parity decides the sign change.
+**Remember:** The multiplicity of a real root a of a nonzero real polynomial P is the largest m with P(x) = (x − a)ᵐQ(x) for some polynomial Q.
 
 *True by definition.* MSC 26C05 (Real polynomials: analytic properties, etc.). arXiv math.CA. Level 1: early undergraduate.
 
@@ -1188,7 +1188,7 @@
 
 ### Tangent lines give Bernoulli’s inequality for real exponents
 
-**Remember:** Convex graphs lie above their tangents, and 1 + rx is one.
+**Remember:** A differentiable function on an open interval is convex when its graph lies above every tangent line, f(y) ≥ f(x) + f′(x)(y − x).
 
 *True by definition.* MSC 26D07 (Inequalities involving other types of functions), 26A51. arXiv math.CA. Level 1: early undergraduate.
 
@@ -1204,7 +1204,7 @@
 
 ### Pairwise covariance proves Chebyshev’s sum inequality
 
-**Remember:** Lists sorted alike make every pairwise product of differences nonnegative.
+**Remember:** The covariance of two lists a and b of length n is half the average of (aᵢ − aⱼ)(bᵢ − bⱼ) over all n² ordered pairs (i, j).
 
 *True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 1: early undergraduate.
 
@@ -1220,7 +1220,7 @@
 
 ### Strict convexity rules out equality for different inputs
 
-**Remember:** No straight part means no equality for different inputs.
+**Remember:** A function on an interval is strictly convex when its graph lies strictly below every chord except at the two ends.
 
 *Rules out counterexamples. Confidence: medium.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 1: early undergraduate.
 
@@ -1236,7 +1236,7 @@
 
 ### Strict ordering makes the best rearrangement unique
 
-**Remember:** With no ties, correcting a reversed pair always helps.
+**Remember:** A list is strictly increasing when each entry is larger than the one before it, so no two entries tie.
 
 *Rules out counterexamples.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 1: early undergraduate.
 
@@ -1252,7 +1252,7 @@
 
 ### The convex unit ball keeps the triangle inequality
 
-**Remember:** Scale the convex unit ball until it just holds the vector.
+**Remember:** For p ≥ 1, the p-norm ‖x‖ is the infimum of s &gt; 0 scaling the unit ball ∑\|yᵢ\|ᵖ ≤ 1 to contain x.
 
 *Rules out counterexamples.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 1: early undergraduate.
 
@@ -1268,7 +1268,7 @@
 
 ### The maximum norm includes Hölder’s endpoint
 
-**Remember:** Bound every entry of b by its largest absolute entry.
+**Remember:** The ∞-norm ‖b‖∞ of a finite list b is its largest absolute entry, with 1/∞ read as 0.
 
 *Makes the theorem clean to state or prove.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 1: early undergraduate.
 
@@ -1284,7 +1284,7 @@
 
 ### Analytic functions equal their Taylor series
 
-**Remember:** A function that is a power series is its own Taylor series.
+**Remember:** A real function is analytic at a point when near that point it equals the sum of a convergent power series centered there.
 
 *Rules out counterexamples.* MSC 26E05 (Real-analytic functions). arXiv math.CA. Level 1: early undergraduate.
 
@@ -1302,7 +1302,7 @@
 
 ### Logarithmic averaging gives the arithmetic–geometric mean inequality
 
-**Remember:** Geometric mean: average the logarithms, then exponentiate.
+**Remember:** For positive inputs and positive weights summing to 1, the weighted geometric mean exponentiates the weighted log average.
 
 *True by definition.* MSC 26E60 (Means), 26D15. arXiv math.CA. Level 1: early undergraduate.
 
@@ -1320,7 +1320,7 @@
 
 ### With M₀ the geometric mean, power means form one monotone family
 
-**Remember:** Zero gives the geometric mean, the limit of the power means.
+**Remember:** For positive x₁, …, xₙ, the power mean Mₚ is the p-th root of the mean p-th power for p ≠ 0, with M₀ the geometric mean.
 
 *Makes the theorem clean to state or prove.* MSC 26E60 (Means), 26D15. arXiv math.CA. Level 1: early undergraduate.
 
@@ -1336,7 +1336,7 @@
 
 ### A fixed positive gap makes the order of Cauchy reals well-defined
 
-**Remember:** A positive gap survives a change of sequence.
+**Remember:** One Cauchy real exceeds another when, from some term on, its rational terms lead by at least a fixed positive rational.
 
 *Rules out counterexamples.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 12J15. arXiv math.CA. Level 2: later undergraduate.
 
@@ -1352,7 +1352,7 @@
 
 ### Allowing infinite values makes the monotone convergence theorem statable
 
-**Remember:** Add +∞ so every increasing sequence has a limit.
+**Remember:** The extended nonnegative reals \[0, +∞\] adjoin +∞ to the nonnegative reals so every increasing sequence has a limit, with 0 · ∞ = 0.
 
 *Makes the theorem clean to state or prove.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 28A25. arXiv math.CA. Level 2: later undergraduate.
 
@@ -1368,7 +1368,7 @@
 
 ### Dedekind cuts are subsets of ℚ, so ℝ injects into P(ℕ)
 
-**Remember:** Different cuts are already different subsets of one countable set.
+**Remember:** A lower Dedekind cut is a nonempty proper subset of ℚ that is closed downward and has no largest element.
 
 *True by definition. Confidence: medium.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 03E10. arXiv math.CA. Level 2: later undergraduate.
 
@@ -1384,7 +1384,7 @@
 
 ### Quotienting by null sequences makes the Cauchy reals a field
 
-**Remember:** Ignore errors that tend to zero, and every nonzero class inverts.
+**Remember:** The Cauchy reals are the ring of rational Cauchy sequences quotiented by the null sequences tending to zero.
 
 *True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 12J15. arXiv math.CA. Level 2: later undergraduate.
 
@@ -1400,7 +1400,7 @@
 
 ### Rational Cauchy sequences supply limits of real Cauchy sequences
 
-**Remember:** Replace each real by a nearby rational; their class is the limit.
+**Remember:** A Cauchy real is an equivalence class of rational Cauchy sequences, two being equal when their difference tends to zero.
 
 *True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 12J15. arXiv math.CA. Level 2: later undergraduate.
 
@@ -1416,7 +1416,7 @@
 
 ### Taking ln a as the slope of aˣ at zero differentiates aˣ
 
-**Remember:** The slope at zero fixes the slope at every point.
+**Remember:** For a &gt; 0, extend aˣ from ℚ to ℝ by continuity and define ln a as its slope at x = 0, the limit of (aʰ − 1)/h as h → 0.
 
 *True by definition. Confidence: medium.* MSC 26A09 (Elementary functions), 26A24. arXiv math.CA. Level 2: later undergraduate.
 
@@ -1432,7 +1432,7 @@
 
 ### Cauchy continuity lets a function extend to missing endpoints
 
-**Remember:** Cauchy inputs give Cauchy outputs, even near a missing endpoint.
+**Remember:** A function is Cauchy continuous when it sends every Cauchy sequence to a Cauchy sequence.
 
 *True by definition. Confidence: medium.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable). arXiv math.CA. Level 2: later undergraduate.
 
@@ -1448,7 +1448,7 @@
 
 ### Closed sublevel sets give minima
 
-**Remember:** Closed sets of near-minimizers must meet on a compact domain.
+**Remember:** A real function is lower semicontinuous when every sublevel set {x : f(x) ≤ t} is closed.
 
 *True by definition. Confidence: medium.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable). arXiv math.CA. Level 2: later undergraduate.
 
@@ -1464,7 +1464,7 @@
 
 ### Moduli of continuity compose with their functions
 
-**Remember:** Feed the first error bound into the second.
+**Remember:** A modulus of continuity for f is a nondecreasing ω on \[0, ∞) vanishing continuously at 0 with \|f(x) − f(y)\| ≤ ω(\|x − y\|).
 
 *True by definition.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable). arXiv math.CA. Level 2: later undergraduate.
 
@@ -1480,7 +1480,7 @@
 
 ### Open rays make a strictly monotone inverse continuous
 
-**Remember:** An order cut in the interval pulls back to an order cut.
+**Remember:** A map g into a real interval is continuous precisely when {g &gt; c} and {g &lt; c} are open in its domain for every cutoff c.
 
 *True by definition. Confidence: medium.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable). arXiv math.CA. Level 2: later undergraduate.
 
@@ -1496,7 +1496,7 @@
 
 ### Oscillation shows that the points of continuity form a G-delta set
 
-**Remember:** Continuity means zero oscillation, and small oscillation is an open condition.
+**Remember:** The oscillation of f at x is the limit as r → 0 of the supremum of \|f(u) − f(v)\| over u, v in (x − r, x + r).
 
 *Makes the theorem clean to state or prove.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable), 26A21. arXiv math.CA, math.GN. Level 2: later undergraduate.
 
@@ -1512,7 +1512,7 @@
 
 ### Shrinking oscillation tests for a limit without guessing its value
 
-**Remember:** A shrinking spread forces the values to settle at one number.
+**Remember:** The oscillation of f on a set is the supremum of \|f(x) − f(y)\| over x, y in the set, applied on punctured balls 0 &lt; \|x − a\| &lt; r.
 
 *Makes the theorem clean to state or prove.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable). arXiv math.CA. Level 2: later undergraduate.
 
@@ -1528,7 +1528,7 @@
 
 ### Distance cones extend Lipschitz functions
 
-**Remember:** Take the lowest distance bound from all the known values.
+**Remember:** For L-Lipschitz f on A, the McShane extension F(x) is the infimum of f(a) + L\|x − a\| over all a in A.
 
 *True by definition.* MSC 26A16 (Lipschitz (Hölder) classes). arXiv math.CA. Level 2: later undergraduate.
 
@@ -1546,7 +1546,7 @@
 
 ### Defining Baire class one by limits makes derivatives Baire class one
 
-**Remember:** Continuous difference quotients converge to the derivative.
+**Remember:** A real function has Baire class one when it is the pointwise limit of a sequence of continuous functions.
 
 *True by definition.* MSC 26A21 (Classification of real functions; Baire classification of sets and functions), 03E15, 26A24. arXiv math.CA, math.LO. Level 2: later undergraduate.
 
@@ -1562,7 +1562,7 @@
 
 ### A determinant states Cauchy's mean value theorem without division
 
-**Remember:** Equal slopes become a zero determinant without dividing.
+**Remember:** The determinant of plane vectors (u, v) and (s, t) is ut − vs, which is zero exactly when they are parallel or one is zero.
 
 *Makes the theorem clean to state or prove.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 2: later undergraduate.
 
@@ -1578,7 +1578,7 @@
 
 ### Factoring differences gives the derivative of an inverse
 
-**Remember:** Swap the input and output gaps to invert the slope.
+**Remember:** A function f has derivative m at a when f(x) − f(a) = (x − a)q(x) near a for a slope function q continuous at a with q(a) = m.
 
 *True by definition. Confidence: medium.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 2: later undergraduate.
 
@@ -1594,7 +1594,7 @@
 
 ### Strict differentiability makes a nonzero derivative force local injectivity
 
-**Remember:** Control every nearby chord, not only chords through x.
+**Remember:** A function f has strict derivative a at x when (f(y) − f(z))/(y − z) tends to a as y and z both tend to x with y ≠ z.
 
 *True by definition. Confidence: medium.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 2: later undergraduate.
 
@@ -1610,7 +1610,7 @@
 
 ### Taylor's small remainder gives the second derivative test
 
-**Remember:** Divide the remainder by h² and it tends to zero.
+**Remember:** A second-order Peano remainder is an error term r(h) satisfying r(h)/h² → 0 as h → 0.
 
 *True by definition.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems). arXiv math.CA. Level 2: later undergraduate.
 
@@ -1628,7 +1628,7 @@
 
 ### Caputo derivatives vanish on constants
 
-**Remember:** Differentiate first and the constant is already gone.
+**Remember:** For 0 &lt; α &lt; 1 and I(g)(t) = ∫₀ᵗ (t − s)⁻ᵅ g(s) ds / Γ(1 − α) on t &gt; 0, the Caputo derivative of continuously differentiable f is I(f′).
 
 *True by definition.* MSC 26A33 (Fractional derivatives and integrals). arXiv math.CA, math.AP. Level 2: later undergraduate.
 
@@ -1646,7 +1646,7 @@
 
 ### The Henstock integral makes every derivative integrable
 
-**Remember:** Henstock is Riemann with a mesh that varies point by point.
+**Remember:** The Henstock integral is I when every ε &gt; 0 has a gauge δ(t) &gt; 0 keeping tagged Riemann sums within ε of I for pieces in (t − δ(t), t + δ(t)).
 
 *Makes the theorem clean to state or prove.* MSC 26A39 (Denjoy and Perron integrals, other special integrals). arXiv math.CA. Level 2: later undergraduate.
 
@@ -1664,7 +1664,7 @@
 
 ### With the Henstock integral, improper integrals are ordinary integrals
 
-**Remember:** The gauge shrinks near the bad endpoint, so no special limit.
+**Remember:** The Henstock integral is I when every ε &gt; 0 has a gauge δ(t) &gt; 0 keeping tagged Riemann sums within ε of I for pieces in (t − δ(t), t + δ(t)).
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 26A39 (Denjoy and Perron integrals, other special integrals). arXiv math.CA. Level 2: later undergraduate.
 
@@ -1682,7 +1682,7 @@
 
 ### A step integrator makes the integral a weighted point value
 
-**Remember:** Only a piece that carries the jump contributes.
+**Remember:** The Riemann–Stieltjes integral ∫ f dg is the limit of partition sums f(t)(g(v) − g(u)) over pieces \[u, v\] as the longest piece shrinks.
 
 *True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
 
@@ -1698,7 +1698,7 @@
 
 ### Continuous changes of values preserve Riemann integrability
 
-**Remember:** Pieces with large changes already have little total length.
+**Remember:** A bounded f on \[a, b\] is Riemann integrable if every ε &gt; 0 has a partition whose Darboux gap, summing (sup f − inf f) times piece length, is below ε.
 
 *True by definition. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
 
@@ -1714,7 +1714,7 @@
 
 ### Continuous Stieltjes weights integrate every monotone function
 
-**Remember:** The spreads of a monotone function add up to its total change.
+**Remember:** For bounded f and nondecreasing g, the Stieltjes gap sums (sup f − inf f)(g(v) − g(u)) over \[u, v\], and the mesh criterion sends it to zero as the longest piece shrinks.
 
 *True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
 
@@ -1732,7 +1732,7 @@
 
 ### Darboux bounds and tagged Riemann sums give the same integral
 
-**Remember:** The extreme sums trap every choice of sample points.
+**Remember:** A bounded f on \[a, b\] is Darboux integrable when every ε &gt; 0 has a partition whose Darboux sums, using sup f and inf f on each piece, differ by less than ε.
 
 *Makes the theorem clean to state or prove.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
 
@@ -1748,7 +1748,7 @@
 
 ### Darboux brackets recover Lebesgue integrals
 
-**Remember:** Squeeze the Lebesgue integral between the two step integrals.
+**Remember:** A bounded function on \[a, b\] is Darboux integrable when lower and upper step functions on partitions squeeze it with arbitrarily close integrals.
 
 *True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type), 28A25. arXiv math.CA. Level 2: later undergraduate.
 
@@ -1764,7 +1764,7 @@
 
 ### Darboux rectangles show an integrable graph has zero area
 
-**Remember:** The gap is the total area of rectangles covering the graph.
+**Remember:** A bounded f on \[a, b\] is Darboux integrable when every ε &gt; 0 has a partition whose Darboux gap, summing piece length times (sup f − inf f), is below ε.
 
 *True by definition. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
 
@@ -1780,7 +1780,7 @@
 
 ### Indicators turn boundary length into a test for integrability
 
-**Remember:** The indicator jumps exactly on the boundary.
+**Remember:** E's indicator is 1 on E, 0 off E; boundary points have every neighborhood meet E and its complement; length zero means countable interval covers of arbitrarily small total length.
 
 *Makes the theorem clean to state or prove.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
 
@@ -1798,7 +1798,7 @@
 
 ### Nonnegative Stieltjes weights give an integral mean value theorem
 
-**Remember:** Nonnegative weights keep the average between the two extreme values.
+**Remember:** The Riemann–Stieltjes integral ∫ f dg is the limit of partition sums f(t)(g(v) − g(u)) over pieces \[u, v\] as the longest piece shrinks.
 
 *Rules out counterexamples. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
 
@@ -1814,7 +1814,7 @@
 
 ### Refinement lets adjacent Stieltjes integrals join at a jump
 
-**Remember:** Keep the joining point in every partition.
+**Remember:** The refinement Stieltjes integral is L if every ε &gt; 0 has a partition P whose refinements, keeping all cuts of P, always yield tagged sums Σ f(t)(g(v) − g(u)) within ε of L.
 
 *True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
 
@@ -1830,7 +1830,7 @@
 
 ### Refining partitions let some Stieltjes integrals with shared jumps exist
 
-**Remember:** Once a jump point is in the partition, it stays.
+**Remember:** The refinement Stieltjes integral is I when every ε &gt; 0 has a partition P whose refinements, keeping P's cuts, put all sums Σ f(t)(g(v) − g(u)) with t ∈ \[u, v\] within ε of I.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
 
@@ -1846,7 +1846,7 @@
 
 ### Small Stieltjes increments isolate finitely many discontinuities
 
-**Remember:** A discontinuity costs little where the integrator hardly grows.
+**Remember:** For bounded f and nondecreasing g, the Stieltjes gap sums (sup f − inf f)(g(v) − g(u)) over \[u, v\], and the mesh criterion sends it to zero as the longest piece shrinks.
 
 *Rules out counterexamples. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
 
@@ -1862,7 +1862,7 @@
 
 ### Smooth Stieltjes increments become ordinary derivative weights
 
-**Remember:** On short pieces the increment is width times a nearby derivative.
+**Remember:** The Riemann–Stieltjes integral ∫ f dg is the limit of partition sums Σ f(t)(g(v) − g(u)) over pieces \[u, v\] as the longest piece shrinks.
 
 *True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
 
@@ -1878,7 +1878,7 @@
 
 ### Splitting at each tag makes Stieltjes integration by parts telescope
 
-**Remember:** Swap cuts and tags; the two sums add to the product’s change.
+**Remember:** The Riemann–Stieltjes integral ∫ f dg is the limit of partition sums Σ f(t)(g(v) − g(u)) using f at tags t and g at cuts u, v as the longest piece shrinks.
 
 *True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
 
@@ -1894,7 +1894,7 @@
 
 ### Stieltjes increments follow an increasing change of variable
 
-**Remember:** Move every cut and every sample along the same increasing map.
+**Remember:** The Riemann–Stieltjes integral ∫ f dg is the limit of partition sums Σ f(t)(g(v) − g(u)) using f at tags t and g at cuts u, v as the longest piece shrinks.
 
 *True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
 
@@ -1910,7 +1910,7 @@
 
 ### Strictly increasing integrators make zero area detect the zero function
 
-**Remember:** Every interval of positive length gets positive weight.
+**Remember:** The Riemann–Stieltjes integral ∫ f dg is the limit of sums Σ f(t)(g(v) − g(u)) over pieces \[u, v\] as the longest piece shrinks, with g(v) − g(u) &gt; 0 for strictly increasing g.
 
 *Rules out counterexamples. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
 
@@ -1926,7 +1926,7 @@
 
 ### Tagged Stieltjes sums are linear in the integrator
 
-**Remember:** Add the increment weights before or after summing.
+**Remember:** The Riemann–Stieltjes integral ∫ f dg exists when all partition sums Σ f(t)(g(v) − g(u)) over pieces \[u, v\] approach one value as the longest piece shrinks.
 
 *True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
 
@@ -1942,7 +1942,7 @@
 
 ### The Darboux criterion makes the positive part of integrable f integrable
 
-**Remember:** Clipping at zero never widens the spread on a piece.
+**Remember:** A bounded f on \[a, b\] is integrable when every ε &gt; 0 has a finite partition whose Darboux gap, summing (sup f − inf f) times piece length, is below ε.
 
 *True by definition. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
 
@@ -1958,7 +1958,7 @@
 
 ### The identity integrator recovers the ordinary Riemann integral
 
-**Remember:** The identity function grows by exactly the length of each piece.
+**Remember:** The Riemann–Stieltjes integral ∫ f dg is the limit of partition sums f(t)(g(v) − g(u)) over pieces \[u, v\] as the longest piece shrinks.
 
 *True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
 
@@ -1976,7 +1976,7 @@
 
 ### The regulated integral, extended from step functions, passes to uniform limits
 
-**Remember:** Integrate steps, then extend by continuity.
+**Remember:** A regulated function on \[a, b\] is a uniform limit of step functions, and its regulated integral is the limit of their step integrals.
 
 *True by definition.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type), 40A30. arXiv math.CA. Level 2: later undergraduate.
 
@@ -1994,7 +1994,7 @@
 
 ### The Stieltjes integral gives one expectation formula for every distribution
 
-**Remember:** Weight each value of f by how much g grows.
+**Remember:** The Stieltjes integral ∫ f dg is the limit of Σ f(t)(g(v) − g(u)) over pieces \[u, v\] with tags t ∈ \[u, v\] as the largest piece shrinks, taking ±∞ limits separately on ℝ.
 
 *Makes the theorem clean to state or prove.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type), 60E05, 46E15. arXiv math.CA, math.PR. Level 2: later undergraduate.
 
@@ -2012,7 +2012,7 @@
 
 ### The supremum norm gives a sharp bound on the integral
 
-**Remember:** No rectangle is taller than the supremum norm.
+**Remember:** The supremum norm ‖f‖ on \[a, b\] is the least upper bound of \|f\|, bounding f between −‖f‖ and ‖f‖.
 
 *True by definition. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2028,7 +2028,7 @@
 
 ### Total variation bounds the cost of resampling a Stieltjes sum
 
-**Remember:** Total variation caps the total size of the weights.
+**Remember:** Total variation of g on \[a, b\] is sup Σ \|g(v) − g(u)\| over partition pieces \[u, v\], finite for bounded variation, where g(v) − g(u) weights f in a Stieltjes sum.
 
 *True by definition. Confidence: medium.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type), 26A45. arXiv math.CA. Level 2: later undergraduate.
 
@@ -2044,7 +2044,7 @@
 
 ### Arc length as a polygon supremum ignores every reparametrization
 
-**Remember:** Length is the longest inscribed polygon; speed never enters.
+**Remember:** The arc length of a continuous path γ on \[a, b\] is the supremum of polygon lengths through ordered points γ(t₀), …, γ(tₖ) over partitions a = t₀ &lt; … &lt; tₖ = b.
 
 *True by definition. Confidence: medium.* MSC 26A45 (Functions of bounded variation, generalizations), 53A04. arXiv math.CA. Level 2: later undergraduate.
 
@@ -2060,7 +2060,7 @@
 
 ### Bounded variation extends Dirichlet's Fourier test to more functions
 
-**Remember:** Bounded variation means a difference of two monotone functions.
+**Remember:** A function f on \[a, b\] has bounded variation when the supremum of Σ \|f(xᵢ) − f(xᵢ₋₁)\| over all partitions of \[a, b\] is finite.
 
 *Makes the theorem clean to state or prove.* MSC 26A45 (Functions of bounded variation, generalizations), 42A20. arXiv math.CA. Level 2: later undergraduate.
 
@@ -2078,7 +2078,7 @@
 
 ### Lower bounds control reciprocal variation
 
-**Remember:** Keep f a fixed distance from zero, and 1/f stays tame.
+**Remember:** A function f is bounded away from zero when some fixed constant M &gt; 0 satisfies \|f(x)\| ≥ M for every x.
 
 *Rules out counterexamples.* MSC 26A45 (Functions of bounded variation, generalizations). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2094,7 +2094,7 @@
 
 ### The monotone-difference description of bounded variation gives countably many discontinuities
 
-**Remember:** Every discontinuity comes from one of the two monotone parts.
+**Remember:** On a compact interval, a function of bounded variation is a difference of two bounded monotone functions, meaning Σ \|f(xᵢ) − f(xᵢ₋₁)\| has one finite bound over all partitions.
 
 *True by definition.* MSC 26A45 (Functions of bounded variation, generalizations), 26A48. arXiv math.CA. Level 2: later undergraduate.
 
@@ -2110,7 +2110,7 @@
 
 ### Absolute continuity leaves out the Cantor function
 
-**Remember:** Small total length in, small total change out.
+**Remember:** A function f on \[a, b\] is absolutely continuous when every ε &gt; 0 has δ &gt; 0 keeping Σ \|f(yᵢ) − f(xᵢ)\| &lt; ε for any finite disjoint subintervals (xᵢ, yᵢ) with Σ (yᵢ − xᵢ) &lt; δ.
 
 *Makes the theorem clean to state or prove.* MSC 26A46 (Absolutely continuous real functions in one variable), 26A42. arXiv math.CA. Level 2: later undergraduate.
 
@@ -2126,7 +2126,7 @@
 
 ### Lipschitz implies absolute continuity
 
-**Remember:** Change at most K times length, piece by piece and summed.
+**Remember:** Lipschitz means \|f(x) − f(y)\| ≤ K\|x − y\| for some K; absolute continuity gives each ε &gt; 0 a δ &gt; 0 forcing total change under ε on finite disjoint intervals of total length under δ.
 
 *True by definition.* MSC 26A46 (Absolutely continuous real functions in one variable), 26A16. arXiv math.CA. Level 2: later undergraduate.
 
@@ -2142,7 +2142,7 @@
 
 ### Coefficient ratios control quotient monotonicity
 
-**Remember:** Larger x pushes the weights toward higher indices.
+**Remember:** For power series f = Σ aₙxⁿ and g = Σ bₙxⁿ with common radius r &gt; 0 and every bₙ &gt; 0, the coefficient ratios of f over g are the numbers aₙ/bₙ.
 
 *Rules out counterexamples.* MSC 26A48 (Monotonic functions, generalizations), 30B10. arXiv math.CA. Level 2: later undergraduate.
 
@@ -2158,7 +2158,7 @@
 
 ### Disjoint jump intervals make monotone discontinuities countable
 
-**Remember:** Each jump gets its own rational number.
+**Remember:** At an interior domain point of a monotone real function, the jump interval is the open interval between the left and right limits there.
 
 *True by definition.* MSC 26A48 (Monotonic functions, generalizations), 26A15. arXiv math.CA. Level 2: later undergraduate.
 
@@ -2174,7 +2174,7 @@
 
 ### Continuity upgrades midpoint convexity
 
-**Remember:** Halving reaches dyadic weights; continuity fills in the rest.
+**Remember:** A real function f on an interval is midpoint-convex when f((x + y)/2) ≤ (f(x) + f(y))/2 for all x, y in the interval.
 
 *Rules out counterexamples.* MSC 26A51 (Convexity of real functions in one variable, generalizations). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2192,7 +2192,7 @@
 
 ### Increasing ratios allow one turn
 
-**Remember:** Rising ratios cross one at most once.
+**Remember:** A positive sequence aₙ is log-convex when the ratios aₙ₊₁/aₙ never decrease, equivalently aₙ² ≤ aₙ₋₁aₙ₊₁ for every interior n.
 
 *True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2208,7 +2208,7 @@
 
 ### Log-convexity singles out the gamma function among extensions of the factorial
 
-**Remember:** On a logarithmic scale, every chord lies above the graph.
+**Remember:** A positive function f on an interval is log-convex when log f is convex, meaning the chord slopes of log f increase from left to right.
 
 *Rules out counterexamples. Confidence: medium.* MSC 26A51 (Convexity of real functions in one variable, generalizations), 33B15. arXiv math.CA. Level 2: later undergraduate.
 
@@ -2224,7 +2224,7 @@
 
 ### Ordered secants give convex functions a local Lipschitz bound
 
-**Remember:** Two outer chords bound every slope between them.
+**Remember:** A function on an interval is convex when for u &lt; v &lt; w, the chord slope from u to v is at most that from v to w.
 
 *True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations), 26A15. arXiv math.CA. Level 2: later undergraduate.
 
@@ -2242,7 +2242,7 @@
 
 ### Ordered slopes make differentiable convex functions continuously differentiable
 
-**Remember:** Nearby derivatives are trapped between chords on either side.
+**Remember:** A function on an interval is convex if its chord slope from u to v is at most that from v to w for all u &lt; v &lt; w.
 
 *True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations), 26A24. arXiv math.CA. Level 2: later undergraduate.
 
@@ -2258,7 +2258,7 @@
 
 ### Sums preserve log-convexity
 
-**Remember:** Value at a mean stays below the ends' geometric mean.
+**Remember:** A positive function is log-convex if its value at any weighted mean is at most the weighted geometric mean of its endpoint values.
 
 *True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations), 26D15. arXiv math.CA. Level 2: later undergraduate.
 
@@ -2274,7 +2274,7 @@
 
 ### Supporting tangents show when a derivative is nondecreasing
 
-**Remember:** Two supporting tangents trap the secant slope between their slopes.
+**Remember:** A differentiable function on an open interval is convex when every tangent line lies on or below its graph.
 
 *True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations), 26A24. arXiv math.CA. Level 2: later undergraduate.
 
@@ -2290,7 +2290,7 @@
 
 ### Continuous partial derivatives give a total derivative
 
-**Remember:** Each coordinate slope must approach its value at the point.
+**Remember:** The partial derivatives of f are continuous at a when each coordinate slope ∂ᵢf(x) approaches ∂ᵢf(a) as x approaches a.
 
 *Rules out counterexamples.* MSC 26B05 (Continuity and differentiation questions). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2308,7 +2308,7 @@
 
 ### Continuous total derivatives stay continuous under composition
 
-**Remember:** Continuous derivative matrices can be multiplied without losing continuity.
+**Remember:** A map is continuously differentiable, or C¹, when its derivative matrix depends continuously on the point.
 
 *True by definition.* MSC 26B05 (Continuity and differentiation questions). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2326,7 +2326,7 @@
 
 ### Linear approximations compose by the chain rule
 
-**Remember:** Compose the two linear approximations in the same order as the functions.
+**Remember:** The total derivative of f at a is the linear map L approximating f with (f(a+h) − f(a) − Lh)/‖h‖ → 0 as nonzero h → 0.
 
 *True by definition.* MSC 26B05 (Continuity and differentiation questions). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2344,7 +2344,7 @@
 
 ### Only degenerate critical points can leave the Hessian test undecided
 
-**Remember:** With no zero eigenvalues, the quadratic term settles the test.
+**Remember:** A critical point with vanishing first derivative is nondegenerate when its Hessian of second partials has no zero eigenvalue.
 
 *Rules out counterexamples.* MSC 26B05 (Continuity and differentiation questions). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2360,7 +2360,7 @@
 
 ### Repeated directions turn Taylor expansion into one variable
 
-**Remember:** Use the same step twice to read the quadratic term.
+**Remember:** The second total derivative D²f(a) differentiates Df into a map linear in two vectors, giving the t = 0 second derivative of f(a + th) on (h, h).
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 26B05 (Continuity and differentiation questions). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2376,7 +2376,7 @@
 
 ### Uniform difference quotients let a parameter derivative pass through an integral
 
-**Remember:** One error bound for every slice lets the limit pass through.
+**Remember:** The quotients (f(x+h,y) − f(x,y))/h converge uniformly to ∂ₓf(x,y) when one error bound tending to 0 with h works for all y in the interval.
 
 *Makes the theorem clean to state or prove.* MSC 26B05 (Continuity and differentiation questions), 26B15. arXiv math.CA. Level 2: later undergraduate.
 
@@ -2394,7 +2394,7 @@
 
 ### A differentiable inverse has the inverse derivative
 
-**Remember:** Differentiate both ways round, and the derivatives must undo each other.
+**Remember:** A C¹ diffeomorphism is a bijection between open sets where both the map and its inverse have continuous first derivatives.
 
 *Rules out counterexamples.* MSC 26B10 (Implicit function theorems, Jacobians, transformations with several variables). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2412,7 +2412,7 @@
 
 ### An absolute Jacobian makes substitution independent of orientation
 
-**Remember:** Reversing an axis changes orientation, not volume.
+**Remember:** For a C¹ coordinate change g, the local volume factor is the absolute Jacobian Jg = \|det Dg\|, discarding any orientation-reversing sign.
 
 *Rules out counterexamples.* MSC 26B10 (Implicit function theorems, Jacobians, transformations with several variables), 26B15. arXiv math.CA. Level 2: later undergraduate.
 
@@ -2430,7 +2430,7 @@
 
 ### Constant rank rules out extra output directions nearby
 
-**Remember:** Keep the rank fixed and no extra output direction can appear.
+**Remember:** A map has constant rank r near a point when its derivative has image dimension r at every point in some neighborhood.
 
 *Rules out counterexamples.* MSC 26B10 (Implicit function theorems, Jacobians, transformations with several variables). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2448,7 +2448,7 @@
 
 ### Continuous derivatives rule out oscillation that defeats local inversion
 
-**Remember:** Continuity keeps nearby linear approximations close to the one you can invert.
+**Remember:** A map is C¹ near a point when its total derivative exists throughout a neighborhood and varies continuously there.
 
 *Rules out counterexamples.* MSC 26B10 (Implicit function theorems, Jacobians, transformations with several variables). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2466,7 +2466,7 @@
 
 ### Defining smoothness recursively gives the inverse the same regularity
 
-**Remember:** Cᵏ means the derivative is Cᵏ⁻¹, one order at a time.
+**Remember:** A map is C¹ when its total derivative is continuous, and Cᵏ for integer k &gt; 1 when its total derivative is Cᵏ⁻¹.
 
 *True by definition.* MSC 26B10 (Implicit function theorems, Jacobians, transformations with several variables). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2482,7 +2482,7 @@
 
 ### Independent constraint gradients make Lagrange multipliers unique
 
-**Remember:** Independent gradients give only one set of weights.
+**Remember:** Regular constraints have linearly independent gradients, and Lagrange multipliers are the coefficients writing the objective gradient as their combination.
 
 *Rules out counterexamples.* MSC 26B10 (Implicit function theorems, Jacobians, transformations with several variables). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2498,7 +2498,7 @@
 
 ### The derivative kernel gives tangents to regular level sets
 
-**Remember:** Feasible velocities are exactly the steps the constraint derivative sends to zero.
+**Remember:** A tangent vector to a level set F = c is the velocity of a differentiable curve inside it, and F = c is regular when DF is onto everywhere on it.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 26B10 (Implicit function theorems, Jacobians, transformations with several variables). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2514,7 +2514,7 @@
 
 ### The Lagrangian Hessian gives the second derivative along constraints
 
-**Remember:** On the constraint, L equals f but has no first-order term.
+**Remember:** For constraints G = 0, the Lagrangian L = f − λ·G equals f on G = 0, and at a critical point a with DG(a) onto, λ is chosen so DL(a) = 0.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 26B10 (Implicit function theorems, Jacobians, transformations with several variables), 26B05. arXiv math.CA. Level 2: later undergraduate.
 
@@ -2532,7 +2532,7 @@
 
 ### The operator norm gives a vector mean value bound
 
-**Remember:** Bound the largest stretch and you bound the whole change.
+**Remember:** The operator norm ‖A‖ of a linear map A is its largest stretch, the maximum of ‖Av‖ over vectors v with ‖v‖ ≤ 1.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 26B12 (Calculus of vector functions), 26B05. arXiv math.CA. Level 2: later undergraduate.
 
@@ -2548,7 +2548,7 @@
 
 ### Divergence of the gradient puts Green’s identities in product form
 
-**Remember:** The Laplacian is divergence of gradient; apply the divergence theorem to u∇v.
+**Remember:** The Laplacian Δv is the divergence of the gradient ∇v, and the boundary normal derivative ∂ₙv is ∇v·n for the outward unit normal n.
 
 *True by definition.* MSC 26B20 (Integral formulas of real functions of several variables (Stokes, Gauss, Green, etc.)). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2564,7 +2564,7 @@
 
 ### Flux forms make divergence the limit of average outward flux
 
-**Remember:** Outward flux divided by volume averages divergence over the region.
+**Remember:** In ℝ³, the flux form β(u, v) = det(F, u, v) measures parallelogram flux, and divergence div F satisfies dβ = (div F) times the volume form.
 
 *True by definition.* MSC 26B20 (Integral formulas of real functions of several variables (Stokes, Gauss, Green, etc.)). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2580,7 +2580,7 @@
 
 ### Simply connected domains give curl-free fields potentials
 
-**Remember:** A loop that can shrink has no circulation in a curl-free field.
+**Remember:** A domain is simply connected if it is path connected and every loop shrinks to a point inside it, and a field's potential has gradient equal to the field.
 
 *Rules out counterexamples.* MSC 26B20 (Integral formulas of real functions of several variables (Stokes, Gauss, Green, etc.)). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2596,7 +2596,7 @@
 
 ### Small disk circulation recovers the normal component of curl
 
-**Remember:** Circulation per unit area averages the normal component of curl.
+**Remember:** In oriented ℝ³, the circulation 1-form α(u) = F·u defines curl F by dα(u, v) = det(curl F, u, v).
 
 *True by definition.* MSC 26B20 (Integral formulas of real functions of several variables (Stokes, Gauss, Green, etc.)). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2612,7 +2612,7 @@
 
 ### Equalizing transfers give the derivative test for Schur convexity
 
-**Remember:** Majorization is a chain of transfers from larger to smaller entries.
+**Remember:** An equalizing transfer shifts weight from a larger to a smaller entry without reversing order, and x majorizes y via permutations and finitely many transfers.
 
 *True by definition.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 26D15. arXiv math.CA. Level 2: later undergraduate.
 
@@ -2628,7 +2628,7 @@
 
 ### Fenchel's inequality is one line from the definition of the convex conjugate
 
-**Remember:** The conjugate is a supremum, so it beats every single term.
+**Remember:** The convex conjugate of f on nonempty D ⊆ ℝⁿ is f\*(p) = sup over x ∈ D of (⟨p, x⟩ − f(x)), the largest gap between ⟨p, ·⟩ and f.
 
 *True by definition.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 49N15. arXiv math.OC, math.CA. Level 2: later undergraduate.
 
@@ -2646,7 +2646,7 @@
 
 ### Gradients of strongly convex functions are invertible maps of space
 
-**Remember:** To undo a convex gradient, minimize the potential minus a linear function.
+**Remember:** A convex potential flow is x ↦ ∇f(x) for a differentiable strongly convex f that clears every tangent plane by c‖z − x‖² with fixed c &gt; 0.
 
 *True by definition.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 90C25. arXiv cs.LG, math.OC. Level 2: later undergraduate.
 
@@ -2664,7 +2664,7 @@
 
 ### The value +∞ turns constrained convex problems into unconstrained ones
 
-**Remember:** A wall of height infinity replaces a constraint.
+**Remember:** The convex-analysis indicator ι of a set A equals 0 on A and +∞ outside A, ruling out points off A when added to f.
 
 *Makes the theorem clean to state or prove.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 90C25. arXiv math.OC, math.CA. Level 2: later undergraduate.
 
@@ -2682,7 +2682,7 @@
 
 ### Averaging dilations gives the integral Hardy inequality
 
-**Remember:** Each dilation has a known cost, so average those costs.
+**Remember:** The Hardy average of f at x &gt; 0 is (1/x)∫₀ˣ f(s) ds, which equals the dilation average ∫₀¹ f(tx) dt.
 
 *True by definition.* MSC 26D10 (Inequalities involving derivatives and differential and integral operators). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2700,7 +2700,7 @@
 
 ### Log coordinates give the exact Hardy bound
 
-**Remember:** In log coordinates, Hardy's operator averages translates with total weight p/(p−1).
+**Remember:** For p &gt; 1, the Hardy operator averages nonnegative f on \[0, x\], and log coordinates g(s) = exp(s/p) f(exp(s)) preserve the p-norm.
 
 *True by definition. Confidence: medium.* MSC 26D10 (Inequalities involving derivatives and differential and integral operators). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2718,7 +2718,7 @@
 
 ### Testing against unit functions gives Minkowski’s integral inequality
 
-**Remember:** The largest pairing with a nonnegative unit test gives the norm.
+**Remember:** For p, q &gt; 1 with 1/p + 1/q = 1, the p-norm of continuous h ≥ 0 on \[0, 1\] is the largest ∫₀¹ hz over continuous z ≥ 0 with q-norm ≤ 1.
 
 *True by definition.* MSC 26D10 (Inequalities involving derivatives and differential and integral operators). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2736,7 +2736,7 @@
 
 ### A convex perspective gives the log-sum bound
 
-**Remember:** Apply the function to the ratio, then multiply by its denominator.
+**Remember:** For f(t) = t log t and a, b &gt; 0, the perspective of f is P(a, b) = b f(a/b) = a log(a/b).
 
 *True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2752,7 +2752,7 @@
 
 ### A convex set above unit length reverses Minkowski’s inequality
 
-**Remember:** Power mean measures how far x shrinks before leaving a convex set.
+**Remember:** For 0 &lt; p &lt; 1, let U be nonnegative vectors with average pth power ≥ 1; the power mean of nonzero x is the largest t &gt; 0 with x/t ∈ U, and 0 for x = 0.
 
 *True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2768,7 +2768,7 @@
 
 ### A decreasing step function transfers Hardy’s bound to sums
 
-**Remember:** Sort first so every prefix average can only go up.
+**Remember:** The decreasing step function of a finite nonnegative list equals its kth largest entry on \[k − 1, k) and 0 beyond the list.
 
 *True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2786,7 +2786,7 @@
 
 ### A generalized inverse keeps Young’s area bound across jumps
 
-**Remember:** Use the first crossing, even when the graph skips a height.
+**Remember:** For nondecreasing f on \[0, A\] with f(0) = 0, its generalized inverse g(y) = inf{x : f(x) ≥ y} on \[0, f(A)\] gives the first x reaching height y.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2802,7 +2802,7 @@
 
 ### A supremum over test vectors gives Minkowski’s inequality
 
-**Remember:** A supremum of absolute linear functions is automatically subadditive.
+**Remember:** For p &gt; 1 with 1/p + 1/q = 1, the p-norm of a real vector x is the largest \|x·z\| over vectors z with q-norm ≤ 1.
 
 *True by definition. Confidence: medium.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2818,7 +2818,7 @@
 
 ### Averaging permuted exponents gives Muirhead’s inequality
 
-**Remember:** Mixing the exponents can only lower a convex symmetric average.
+**Remember:** Vector a majorizes b when b is a convex mixture of permutations of a; the symmetric monomial average averages exponent-permuted monomials at positive x.
 
 *True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2836,7 +2836,7 @@
 
 ### Maximal subset sums give the rearrangement inequality
 
-**Remember:** No k entries can outsum the k largest.
+**Remember:** The kth top sum of a list is the largest sum of any k entries, which equals the sum of its k largest entries.
 
 *True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2854,7 +2854,7 @@
 
 ### Mixing permutations makes Karamata’s inequality Jensen’s inequality
 
-**Remember:** Averaging rearrangements of x can only lower a convex sum.
+**Remember:** Vector x majorizes y when y is a weighted average of coordinate permutations of x with nonnegative weights summing to one.
 
 *True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2873,7 +2873,7 @@
 
 ### Normalized coefficients make Newton’s inequalities survive differentiation
 
-**Remember:** Averaged k-fold products survive differentiation unchanged.
+**Remember:** For ∏(t + aᵢ) of degree n, the kth normalized coefficient Sₖ divides the tⁿ⁻ᵏ coefficient by (n choose k), averaging all products of k distinct aᵢ.
 
 *True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2891,7 +2891,7 @@
 
 ### Strict convexity identifies equality in Minkowski’s inequality
 
-**Remember:** No flat piece on the unit sphere, so equality needs one direction.
+**Remember:** A norm is strictly convex when its unit sphere contains no line segment, so the midpoint of two distinct unit vectors has norm less than 1.
 
 *Rules out counterexamples.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2909,7 +2909,7 @@
 
 ### Taking an infimum of linear functions proves Hölder’s inequality
 
-**Remember:** The best common scale cannot beat separate best scales.
+**Remember:** For p, q &gt; 1 with 1/p + 1/q = 1, the weighted geometric mean of u, v ≥ 0 is the infimum of su/p + tv/q over s, t &gt; 0 with s<sup>(1/p)</sup>·t<sup>(1/q)</sup> = 1.
 
 *True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2925,7 +2925,7 @@
 
 ### Tests with all convex functions force equal totals
 
-**Remember:** Without equal totals, a falling straight line can reverse the comparison.
+**Remember:** Sorted decreasingly, equal-length real lists satisfy x majorizes y when every k-prefix sum of x is at least y’s and both totals are equal.
 
 *Rules out counterexamples.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2943,7 +2943,7 @@
 
 ### The adjoint of Hardy averaging gives Copson’s bound
 
-**Remember:** Copson’s operator is Hardy’s average turned on its side.
+**Remember:** The Copson operator C is the transpose of Hardy’s averaging matrix H, whose row n averages the first n entries, giving (Cb)ₙ = ∑ₖ≥ₙ bₖ/k.
 
 *True by definition. Confidence: medium.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2961,7 +2961,7 @@
 
 ### Threshold sums give the inequality for weak majorization
 
-**Remember:** Compare the sums of excesses above every threshold.
+**Remember:** Equal-length real list x weakly majorizes y when x’s total excess ∑ max(xᵢ − c, 0) is at least y’s at every real threshold c.
 
 *True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 2: later undergraduate.
 
@@ -2977,7 +2977,7 @@
 
 ### A change of coordinates orders quasi-arithmetic means
 
-**Remember:** Transform each input, take the weighted average, then undo the transformation.
+**Remember:** For continuous strictly increasing f, the f-mean applies f to each input, takes a weighted average with weights ≥ 0 summing to 1, then applies f⁻¹.
 
 *True by definition.* MSC 26E60 (Means), 26D15. arXiv math.CA. Level 2: later undergraduate.
 
@@ -2995,7 +2995,7 @@
 
 ### Averages of successive ratios give Maclaurin’s chain
 
-**Remember:** Adding a smaller ratio cannot raise its geometric average.
+**Remember:** For positive entries with S₀ = 1 and Sₖ averaging k-fold products, the kth Maclaurin mean is the geometric mean of Sⱼ/Sⱼ₋₁ for j ≤ k, or the kth root of Sₖ.
 
 *True by definition.* MSC 26E60 (Means), 26D15. arXiv math.CA. Level 2: later undergraduate.
 
@@ -3013,7 +3013,7 @@
 
 ### Eudoxus reals multiply by composition, so multiplication is associative for free
 
-**Remember:** Composition is associative before passing to classes.
+**Remember:** A Eudoxus real is a bounded-difference class of almost homomorphisms f : ℤ → ℤ with f(m + n) − f(m) − f(n) bounded, multiplied by composition.
 
 *True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 12J15. arXiv math.CA. Level 3: graduate.
 
@@ -3029,7 +3029,7 @@
 
 ### Two-sided Dedekind cuts put a rational between any two ordered reals
 
-**Remember:** A rational shared by Uₓ and Lᵧ sits between x and y.
+**Remember:** A two-sided Dedekind cut pairs nonempty open rational rays L &lt; U where a &lt; b gives a ∈ L or b ∈ U, with x &lt; y when Uₓ ∩ Lᵧ ≠ ∅.
 
 *True by definition.* MSC 26A03 (Foundations: limits and generalizations, elementary topology of the line), 03F60. arXiv math.CA. Level 3: graduate.
 
@@ -3045,7 +3045,7 @@
 
 ### Scaling ratios invert growth indices
 
-**Remember:** Stretch the input by a, and the output stretches by about a<sup>ρ</sup>.
+**Remember:** A positive measurable function f on a half-line varies regularly with index ρ when f(ax)/f(x) → a<sup>ρ</sup> as x → ∞ for every a &gt; 0.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 26A12 (Rate of growth of functions, orders of infinity, slowly varying functions). arXiv math.CA. Level 3: graduate.
 
@@ -3061,7 +3061,7 @@
 
 ### Dini continuity gives pointwise Fourier convergence
 
-**Remember:** Small changes near x must shrink fast enough to integrate against 1/r.
+**Remember:** A function f is Dini continuous at x when ω(r)/r has finite integral near 0 for ω(r) = sup \|f(y) − f(x)\| over \|y − x\| ≤ r.
 
 *Rules out counterexamples.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable), 42A20. arXiv math.CA. Level 3: graduate.
 
@@ -3077,7 +3077,7 @@
 
 ### Everywhere approximate continuity gives intermediate values
 
-**Remember:** Outside a set of density zero, nearby values stay close.
+**Remember:** A measurable real f is approximately continuous at x when for each ε &gt; 0, the fraction of \[x − h, x + h\] with \|f − f(x)\| &gt; ε tends to 0 as h → 0.
 
 *Rules out counterexamples.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable), 26A24. arXiv math.CA. Level 3: graduate.
 
@@ -3093,7 +3093,7 @@
 
 ### Uniform continuity with infinitesimals gives a short Heine–Cantor proof
 
-**Remember:** Uniform continuity checks closeness at all hyperreal points, not only real ones.
+**Remember:** A function f on I is uniformly continuous when its hyperreal extension f\* sends any two infinitely close points of I\* to infinitely close values.
 
 *True by definition. Confidence: medium.* MSC 26A15 (Continuity and related questions (modulus of continuity, semicontinuity, discontinuities, etc.) for real functions in one variable), 26E35. arXiv math.CA, math.LO. Level 3: graduate.
 
@@ -3111,7 +3111,7 @@
 
 ### Baire-one functions have dense continuity points
 
-**Remember:** One sequence of continuous functions converges at every point.
+**Remember:** A real function is of Baire class one when it is the pointwise limit of a sequence of continuous functions.
 
 *Makes the theorem clean to state or prove.* MSC 26A21 (Classification of real functions; Baire classification of sets and functions), 26A15. arXiv math.CA. Level 3: graduate.
 
@@ -3127,7 +3127,7 @@
 
 ### Dini derivatives exist for every function, so Denjoy–Young–Saks needs no hypothesis
 
-**Remember:** Four one-sided upper and lower slopes always exist.
+**Remember:** The four Dini derivatives of f at t are the one-sided limsup and liminf of (f(t + h) − f(t))/h as h → 0⁺ or 0⁻, allowing ±∞.
 
 *Makes the theorem clean to state or prove.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems), 26A27. arXiv math.CA. Level 3: graduate.
 
@@ -3145,7 +3145,7 @@
 
 ### The Lebesgue point condition makes the indefinite integral differentiable there
 
-**Remember:** A vanishing average error forces the right slope.
+**Remember:** A point x is a Lebesgue point of locally integrable f when the average of \|f − f(x)\| over \[x − h, x + h\] tends to 0 as h → 0.
 
 *True by definition. Confidence: medium.* MSC 26A24 (Differentiation (real functions of one variable): general theory, generalized derivatives, mean value theorems), 28A15. arXiv math.CA. Level 3: graduate.
 
@@ -3161,7 +3161,7 @@
 
 ### Clock changes preserve fractional composition
 
-**Remember:** A fractional integral on a changed clock is the usual one.
+**Remember:** For a C¹ clock ψ with ψ′ &gt; 0 on \[a, b\] and α &gt; 0, the ψ-fractional integral of order α integrates f(s)ψ′(s)(ψ(t) − ψ(s))ᵅ⁻¹/Γ(α) on \[a, t\].
 
 *True by definition.* MSC 26A33 (Fractional derivatives and integrals), 45D05. arXiv math.CA. Level 3: graduate.
 
@@ -3179,7 +3179,7 @@
 
 ### Gamma normalization adds fractional orders
 
-**Remember:** Normalized integration kernels add their orders when convolved.
+**Remember:** For α &gt; 0, fractional integration of order α convolves f on \[0, t\] with the gamma-normalized kernel tᵅ⁻¹/Γ(α).
 
 *True by definition.* MSC 26A33 (Fractional derivatives and integrals), 44A35. arXiv math.CA. Level 3: graduate.
 
@@ -3189,13 +3189,13 @@
 
 **How the definition helps.** Convolving the powers tᵅ⁻¹ and tᵝ⁻¹ gives tᵅ⁺ᵝ⁻¹ times the beta integral Γ(α)Γ(β)/Γ(α + β), so dividing by Γ(α)Γ(β) leaves exactly the kernel of order α + β (our own). Substituting s = tu reduces the convolution to this integral on \[0, 1\] (our own).
 
-**Paper or page:** [An extension of the Cartwright-McMullen theorem in fractional calculus for the smooth Stieltjes case](https://arxiv.org/abs/2309.07148v1). It says: “The Index Law holds. That is, $J<sub>a<sup>+</sub><sup>\\alpha</sup> </sup> \\circ J<sub>a<sup>+</sub><sup>\\beta</sup> </sup>=J<sub>a<sup>+</sub><sup>\\alpha</sup> +\\beta </sup>$ for all $\\alpha ,\\beta &gt; 0$.”
+**Paper or page:** [An extension of the Cartwright-McMullen theorem in fractional calculus for the smooth Stieltjes case](https://arxiv.org/abs/2309.07148v1). It says: “The Index Law holds. That is, $J<sub>a<sup>+</sup></sub><sup>\\alpha </sup> \\circ J<sub>a<sup>+</sup></sub><sup>\\beta </sup>=J<sub>a<sup>+</sup></sub><sup>\\alpha +\\beta </sup>$ for all $\\alpha ,\\beta &gt; 0$.”
 
 **Sources:** none listed.
 
 ### Half integration squares to integration
 
-**Remember:** Two copies of the half-order kernel convolve to the constant one.
+**Remember:** On L²(\[0, 1\]), half integration maps f to x ↦ ∫₀ˣ f(s)/√(π(x − s)) ds.
 
 *True by definition.* MSC 26A33 (Fractional derivatives and integrals), 45P05. arXiv math.CA, math.FA. Level 3: graduate.
 
@@ -3213,7 +3213,7 @@
 
 ### Free tags turn gauge Riemann sums into the Lebesgue integral
 
-**Remember:** Free the tags, and the gauge integral becomes Lebesgue's.
+**Remember:** The McShane integral is the gauge integral on \[a, b\] with free tags tⱼ ∈ \[a, b\], requiring each interval Iⱼ to lie within δ(tⱼ) of tⱼ.
 
 *Makes the theorem clean to state or prove.* MSC 26A39 (Denjoy and Perron integrals, other special integrals), 28A25. arXiv math.CA. Level 3: graduate.
 
@@ -3231,7 +3231,7 @@
 
 ### Stieltjes integrals describe every continuous linear functional on C\[0, 1\]
 
-**Remember:** Weigh each piece by the jump of g, not its length.
+**Remember:** The Riemann–Stieltjes integral of f against g is the mesh-to-zero limit of ∑ f(cᵢ)(g(xᵢ) − g(xᵢ₋₁)) for tags cᵢ ∈ \[xᵢ₋₁, xᵢ\].
 
 *Makes the theorem clean to state or prove.* MSC 26A42 (Integrals of Riemann, Stieltjes and Lebesgue type), 28C05. arXiv math.CA, math.FA. Level 3: graduate.
 
@@ -3249,7 +3249,7 @@
 
 ### A variation clock gives compactness
 
-**Remember:** Count length as time, and every curve moves at bounded speed.
+**Remember:** For a continuous curve on \[a, b\] of finite length L and prefix length ℓ(t), its variation clock is s(t) = (t − a + ℓ(t))/(b − a + L).
 
 *Makes the theorem clean to state or prove.* MSC 26A45 (Functions of bounded variation, generalizations), 26B12. arXiv math.CA. Level 3: graduate.
 
@@ -3265,7 +3265,7 @@
 
 ### Continuity removes exponential jump terms
 
-**Remember:** A continuous f has no jumps, so df has no point masses.
+**Remember:** Locally bounded variation bounds total increments on compact intervals, giving a Stieltjes measure df with df((a, b\]) = f(b) − f(a) when f is right-continuous.
 
 *Rules out counterexamples.* MSC 26A45 (Functions of bounded variation, generalizations), 26A24. arXiv math.CA. Level 3: graduate.
 
@@ -3281,7 +3281,7 @@
 
 ### Absolute continuity as an indefinite integral makes zero derivative force constancy
 
-**Remember:** If the integrand is zero almost everywhere, the integral never moves.
+**Remember:** A function f on \[a, b\] is absolutely continuous when it is an indefinite integral f(x) = f(a) + ∫ₐˣ g(t) dt for some Lebesgue integrable g.
 
 *True by definition. Confidence: medium.* MSC 26A46 (Absolutely continuous real functions in one variable), 26A42. arXiv math.CA. Level 3: graduate.
 
@@ -3297,7 +3297,7 @@
 
 ### Defining absolute continuity by indefinite integrals reduces the fundamental theorem to differentiation
 
-**Remember:** An integrable density generates every increment.
+**Remember:** A function f on \[a, b\] is absolutely continuous when f(x) = f(a) + ∫ₐˣ g(t) dt for a Lebesgue integrable density g.
 
 *True by definition. Confidence: medium.* MSC 26A46 (Absolutely continuous real functions in one variable), 26A36. arXiv math.CA. Level 3: graduate.
 
@@ -3313,7 +3313,7 @@
 
 ### Weak derivatives determine continuous representatives
 
-**Remember:** Integrate the weak derivative and recover only a missing constant.
+**Remember:** An integrable g on (a, b) is the weak derivative of an integrable f when ∫fφ′ = −∫gφ for every compactly supported smooth φ on (a, b).
 
 *Makes the theorem clean to state or prove.* MSC 26A46 (Absolutely continuous real functions in one variable). arXiv math.CA. Level 3: graduate.
 
@@ -3329,7 +3329,7 @@
 
 ### Absolute monotonicity forces analyticity
 
-**Remember:** Signs at every derivative order keep Taylor remainders under control.
+**Remember:** A smooth real function is absolutely monotone on an interval when it and all its derivatives are nonnegative there.
 
 *Rules out counterexamples.* MSC 26A48 (Monotonic functions, generalizations), 26E05. arXiv math.CA. Level 3: graduate.
 
@@ -3345,7 +3345,7 @@
 
 ### Completely monotone as a Laplace transform makes derivative signs alternate
 
-**Remember:** Each derivative brings a factor −t, so the signs alternate.
+**Remember:** A function f is completely monotone when f(x) = ∫ exp(−xt) dμ(t) is finite for all x &gt; 0 for some positive Borel measure μ on \[0, ∞).
 
 *True by definition. Confidence: medium.* MSC 26A48 (Monotonic functions, generalizations), 44A10. arXiv math.CA. Level 3: graduate.
 
@@ -3363,7 +3363,7 @@
 
 ### Affine minorants prove conditional Jensen
 
-**Remember:** Average each line first, then take the supremum.
+**Remember:** An affine minorant of a function is a line lying below it, and a finite function on ℝ is convex when it is the supremum of countably many such lines.
 
 *True by definition.* MSC 26A51 (Convexity of real functions in one variable, generalizations), 28A25. arXiv math.CA. Level 3: graduate.
 
@@ -3379,7 +3379,7 @@
 
 ### Whitney compatibility excludes impossible slopes
 
-**Remember:** Values and slopes must tell the same Taylor story.
+**Remember:** A first-order Whitney jet on a closed Euclidean set pairs f(x) with continuous slope p(x) so \|f(y) − f(x) − p(x)·(y − x)\|/‖y − x‖ → 0 uniformly on compacta.
 
 *Rules out counterexamples.* MSC 26B05 (Continuity and differentiation questions). arXiv math.CA. Level 3: graduate.
 
@@ -3397,7 +3397,7 @@
 
 ### Null-set preservation prevents uncounted area
 
-**Remember:** A map must not create positive area from a null set.
+**Remember:** Map f has Lusin’s property N when it preserves Lebesgue null sets, and approximate derivative A at x satisfies f(x + h) − f(x) − Ah = o(‖h‖) as h → 0 in a set of density 1 at 0.
 
 *Rules out counterexamples.* MSC 26B15 (Integration of real functions of several variables: length, area, volume), 26B05. arXiv math.CA. Level 3: graduate.
 
@@ -3413,7 +3413,7 @@
 
 ### Averaging gradients gives a center that splits expected Bregman divergence exactly
 
-**Remember:** Average gradients to find the center for a random second argument.
+**Remember:** For strictly convex differentiable F, Bregman divergence D(s‖x) is F's gap from its x-tangent at s, and X's center x\* has ∇F(x\*) = E\[∇F(X)\].
 
 *True by definition.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 62C05. arXiv cs.LG, stat.ML. Level 3: graduate.
 
@@ -3431,7 +3431,7 @@
 
 ### Besides ±∞, only proper closed convex functions equal their biconjugate
 
-**Remember:** Proper, closed and convex means the double conjugate gives f back.
+**Remember:** Proper means never −∞ and finite somewhere, lower semicontinuous means closed {f ≤ c}, and biconjugate f\*\* is the supremum of continuous affine functions below f.
 
 *Rules out counterexamples.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 49N15. arXiv math.OC, math.CA. Level 3: graduate.
 
@@ -3450,7 +3450,7 @@
 
 ### Curvature bounds survive limits
 
-**Remember:** Subtract the same quadratic before passing to the limit.
+**Remember:** For K ≥ 0, a function on a convex domain is K-semiconcave if subtracting K‖x‖²/2 leaves a concave function.
 
 *True by definition.* MSC 26B25 (Convexity of real functions of several variables, generalizations). arXiv math.CA. Level 3: graduate.
 
@@ -3466,7 +3466,7 @@
 
 ### Log-concavity survives integration
 
-**Remember:** The middle beats the geometric mean of the ends.
+**Remember:** A nonnegative function F is log-concave when F((1 − λ)x + λy) ≥ F(x)<sup>(1−λ)</sup>·F(y)<sup>λ</sup> for every λ ∈ (0, 1).
 
 *Makes the theorem clean to state or prove.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 26D15. arXiv math.CA. Level 3: graduate.
 
@@ -3482,7 +3482,7 @@
 
 ### Strict epigraphs make partial minimization a projection
 
-**Remember:** A height strictly above the infimum already lies above some feasible value.
+**Remember:** The strict epigraph of f is the set of points (x, t) with t &gt; f(x), which is convex exactly when f is convex.
 
 *True by definition. Confidence: medium.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 90C25. arXiv math.OC. Level 3: graduate.
 
@@ -3498,7 +3498,7 @@
 
 ### Subtracting quadratics gives strong monotonicity
 
-**Remember:** Subtract the quadratic, use monotonicity, then put the quadratic back.
+**Remember:** For ρ &gt; 0, a function is strongly convex with constant ρ if subtracting ρ‖x‖²/2 leaves it convex, and a subgradient at x is the slope of a touching affine lower bound.
 
 *True by definition.* MSC 26B25 (Convexity of real functions of several variables, generalizations). arXiv math.CA. Level 3: graduate.
 
@@ -3514,7 +3514,7 @@
 
 ### The epigraph cone shows why a perspective stays convex
 
-**Remember:** A perspective scales a convex epigraph into a convex cone.
+**Remember:** The perspective of f is g(x, t) = t·f(x/t) for t &gt; 0 with x/t in the domain of f.
 
 *True by definition. Confidence: medium.* MSC 26B25 (Convexity of real functions of several variables, generalizations), 52A41. arXiv math.OC. Level 3: graduate.
 
@@ -3530,7 +3530,7 @@
 
 ### Clipping removes perimeter levels
 
-**Remember:** Clipping throws away levels without changing the levels it keeps.
+**Remember:** The variation of f on Ω integrates over t the perimeter of {f &gt; t} in Ω, where E's perimeter is sup ∫<sub>E</sub> div φ over smooth compactly supported vector fields φ on Ω with ‖φ‖ ≤ 1.
 
 *True by definition.* MSC 26B30 (Absolutely continuous real functions of several variables, functions of bounded variation). arXiv math.CA. Level 3: graduate.
 
@@ -3546,7 +3546,7 @@
 
 ### Smoothing cannot increase variation
 
-**Remember:** Average translated derivatives before taking their mass.
+**Remember:** Total variation of f is the mass of its integration-by-parts derivative measure Df; smoothing averages f's translates against a nonnegative smooth compact-support bump of integral 1.
 
 *True by definition.* MSC 26B30 (Absolutely continuous real functions of several variables, functions of bounded variation). arXiv math.CA. Level 3: graduate.
 
@@ -3562,7 +3562,7 @@
 
 ### The duality definition of total variation makes it lower semicontinuous in L¹
 
-**Remember:** A supremum of continuous functionals is lower semicontinuous.
+**Remember:** For f ∈ L¹(Ω), total variation is the supremum of ∫ f div φ over continuously differentiable compactly supported vector fields φ on Ω with \|φ\| ≤ 1.
 
 *True by definition.* MSC 26B30 (Absolutely continuous real functions of several variables, functions of bounded variation), 49J45. arXiv math.CA, math.AP. Level 3: graduate.
 
@@ -3578,7 +3578,7 @@
 
 ### Centered balls maximize rearranged overlap
 
-**Remember:** Centered balls nest, so their overlap is as large as possible.
+**Remember:** The symmetric decreasing rearrangement of nonnegative f replaces each level set {f &gt; t} with the centered ball of the same volume.
 
 *Makes the theorem clean to state or prove.* MSC 26D15 (Inequalities for sums, series and integrals), 28A25. arXiv math.CA. Level 3: graduate.
 
@@ -3594,7 +3594,7 @@
 
 ### Concentration is convex by supremum
 
-**Remember:** Concentration at a fixed length is a maximum over linear tests.
+**Remember:** On a finite interval, an integrable function's concentration at length t is the supremum of its integrals over measurable subsets of length t.
 
 *True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 3: graduate.
 
@@ -3612,7 +3612,7 @@
 
 ### Concentric levels maximize product integrals
 
-**Remember:** Concentric balls overlap as much as their volumes allow.
+**Remember:** Symmetric decreasing rearrangement replaces each upper level set {f &gt; t} of nonnegative f by the zero-centered ball of the same volume.
 
 *True by definition.* MSC 26D15 (Inequalities for sums, series and integrals). arXiv math.CA. Level 3: graduate.
 
@@ -3628,7 +3628,7 @@
 
 ### Frequency gaps bound mean squares
 
-**Remember:** Close frequencies behave like one frequency until the interval resolves them.
+**Remember:** For a finite sum P(t) = ∑ aⱼ exp(itλⱼ) with at least two distinct real frequencies, the frequency gap δ &gt; 0 is the minimum distance between any two λⱼ.
 
 *Rules out counterexamples.* MSC 26D15 (Inequalities for sums, series and integrals), 30B50. arXiv math.CA, math.NT. Level 3: graduate.
 
@@ -3648,7 +3648,7 @@
 
 ### Local gaps sharpen mean squares
 
-**Remember:** One close pair need not penalize all the coefficients.
+**Remember:** In a finite sum P(t) = ∑ aⱼ exp(itλⱼ) with at least two distinct real frequencies, each term's local gap δⱼ is the distance from λⱼ to its nearest other frequency.
 
 *Makes the theorem clean to state or prove.* MSC 26D15 (Inequalities for sums, series and integrals), 30B50. arXiv math.CA, math.NT. Level 3: graduate.
 
@@ -3668,7 +3668,7 @@
 
 ### Testing smoothness on curves gives the exponential law for smooth maps
 
-**Remember:** Test curves by linear functionals, then test maps by curves.
+**Remember:** A Hausdorff locally convex space is convenient if curves c: ℝ → X are smooth when ℓ∘c is smooth for all continuous linear ℓ, and maps are smooth when preserving smooth curves.
 
 *Makes the theorem clean to state or prove.* MSC 26E15 (Calculus of functions on infinite-dimensional spaces), 58B10. arXiv math.FA, math.DG. Level 3: graduate.
 
@@ -3687,7 +3687,7 @@
 
 ### Infinitesimals make open, closed and compact one-quantifier conditions
 
-**Remember:** Monads hold the infinitely close points; standard part rounds back to ℝ.
+**Remember:** The monad of r ∈ ℝ is all hyperreals closer to r than every positive real, and a finite hyperreal's standard part is the unique real in whose monad it lies.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 26E35 (Nonstandard analysis), 54J05, 03H05. arXiv math.LO, math.CA. Level 3: graduate.
 
@@ -3705,7 +3705,7 @@
 
 ### A dense set of non-zeros gives a constructive intermediate value theorem
 
-**Remember:** Every gap holds a point whose sign you can read.
+**Remember:** A function f has dense non-zeros on \[0, 1\] if every subinterval (a, b) ⊂ \[0, 1\] has a point c with \|f(c)\| &gt; 0, making f(c) known positive or negative.
 
 *Rules out counterexamples. Confidence: medium.* MSC 26E40 (Constructive real analysis), 03F60, 26A15. arXiv math.CA, math.LO. Level 3: graduate.
 
@@ -3724,7 +3724,7 @@
 
 ### Dedekind real numbers are always Cauchy complete
 
-**Remember:** A cut holds all rational bounds at once, so nothing is chosen.
+**Remember:** A Dedekind real is inhabited rational sets L &lt; U, L downward closed with no max and U upward closed with no min, such that a &lt; b implies a ∈ L or b ∈ U.
 
 *Rules out counterexamples.* MSC 26E40 (Constructive real analysis), 03F60. arXiv math.LO, math.CA. Level 3: graduate.
 
@@ -3742,7 +3742,7 @@
 
 ### With lower reals, every inhabited set has a supremum constructively
 
-**Remember:** Know a number only from below, and a supremum is just a union.
+**Remember:** A lower real is an inhabited downward-closed set of rationals with no largest member, ordered by inclusion with ℚ as +∞.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 26E40 (Constructive real analysis), 03F60. arXiv math.LO, math.CA. Level 3: graduate.
 
@@ -3760,7 +3760,7 @@
 
 ### The genuine integral of cogerm forms ignores second-order terms
 
-**Remember:** Each small tagged piece is tiny compared with its own length.
+**Remember:** A cogerm form's genuine integral is the gauge-fine limit of tagged sums, and it is o(dx) if for every ε &gt; 0 short intervals around t contribute at most ε(v − u) in magnitude.
 
 *True by definition. Confidence: medium.* MSC 26A39 (Denjoy and Perron integrals, other special integrals), 58A10. arXiv math.CA, math.DG. Level 4: research.
 
@@ -3776,7 +3776,7 @@
 
 ### Flat directions block convex smoothing
 
-**Remember:** A flat direction can repeat a corner across infinite space.
+**Remember:** The graph of a finite convex function f on Euclidean space contains a full line precisely when f is affine along some entire straight line.
 
 *Rules out counterexamples.* MSC 26B25 (Convexity of real functions of several variables, generalizations). arXiv math.CA. Level 4: research.
 
@@ -3792,7 +3792,7 @@
 
 ### Retained slopes preserve contact
 
-**Remember:** Keep only bounded slopes; you keep f where one still touches.
+**Remember:** For proper closed convex f and compact slope set C containing some affine lower bound's slope, g is the supremum of all affine functions below f with slopes in C.
 
 *True by definition.* MSC 26B25 (Convexity of real functions of several variables, generalizations). arXiv math.CA. Level 4: research.
 
@@ -3808,7 +3808,7 @@
 
 ### Height absorbs variation weights
 
-**Remember:** Make a weight the height of an extra coordinate.
+**Remember:** For positive lower semicontinuous w, the lift of f takes value f(x) on 0 &lt; t &lt; w(x), and f's weighted variation integrates w against Df's total variation measure.
 
 *Makes the theorem clean to state or prove.* MSC 26B30 (Absolutely continuous real functions of several variables, functions of bounded variation). arXiv math.CA. Level 4: research.
 
@@ -3826,7 +3826,7 @@
 
 ### Derivative growth bounds make Taylor data unique
 
-**Remember:** Derivatives that grow slowly enough pin a function to one point.
+**Remember:** A function is in the Denjoy–Carleman class of weights Mₖ when one C ≥ 1 bounds every kth derivative by Cᵏ⁺¹Mₖ, with M₀ = 1, Mₖ/Mₖ₋₁ increasing to ∞, and ∑ Mₖ₋₁/Mₖ = ∞.
 
 *Rules out counterexamples.* MSC 26E10 (C<sup>∞</sup>-functions, quasi-analytic functions). arXiv math.CA. Level 4: research.
 
@@ -3844,7 +3844,7 @@
 
 ### Convergence at every nonstandard point makes Cauchy's proof correct
 
-**Remember:** Convergence everywhere, nonstandard points included, is uniform convergence.
+**Remember:** On the hyperreal extension \*D, fₙ converges to f at every hyperreal point when fₙ(x) is infinitely close to f(x) for all infinite n and all x ∈ \*D.
 
 *True by definition. Confidence: medium.* MSC 26E35 (Nonstandard analysis), 40A30, 26A15. arXiv math.CA, math.HO. Level 4: research.
 
@@ -3863,7 +3863,7 @@
 
 ### The HoTT book real numbers are complete because limits are constructors
 
-**Remember:** Every Cauchy approximation has a limit because "limit" is a constructor.
+**Remember:** The HoTT reals freely add limits to ℚ for Cauchy approximations x(ε) with x(ε), x(δ) within ε + δ, equating points within every rational ε &gt; 0.
 
 *True by definition.* MSC 26E40 (Constructive real analysis), 03B38. arXiv math.LO, math.CA. Level 4: research.
 
@@ -3882,7 +3882,7 @@
 
 ### Changed coordinates reveal mean convexity
 
-**Remember:** In the f-scale, means are averages and the midpoint is H.
+**Remember:** For continuous strictly increasing f, the f-mean applies f⁻¹ to a weighted average of f-values, making the f-scale midpoint H(u, v) = f((f⁻¹(u) + f⁻¹(v))/2).
 
 *Makes the theorem clean to state or prove.* MSC 26E60 (Means), 26B25. arXiv math.CA. Level 4: research.
 

@@ -1,6 +1,6 @@
 ### Transposition swaps controllability and observability
 
-**Remember:** Transpose the dynamics and swap the input and output.
+**Remember:** The dual of a linear system x′ = Ax + Bu, y = Cx uses Aᵀ for dynamics, Cᵀ for input, and Bᵀ for output.
 
 *True by definition.* MSC 93B05 (Controllability), 93B07. arXiv eess.SY, math.OC. Level 2: later undergraduate.
 
@@ -16,7 +16,7 @@
 
 ### Gramians detect unobservable states
 
-**Remember:** Zero output energy means the state left no trace.
+**Remember:** On a positive time interval, the observability Gramian W is the symmetric matrix making xᵀWx equal the integrated squared zero-input output norm from state x.
 
 *True by definition.* MSC 93B07 (Observability), 93C05. arXiv math.OC, eess.SY. Level 2: later undergraduate.
 
@@ -34,7 +34,7 @@
 
 ### Error coordinates separate stability tests
 
-**Remember:** Track the error and the two designs separate.
+**Remember:** Error coordinates replace the state-and-estimate pair (x, x̂) with the state and estimation error (x, e), where e = x − x̂.
 
 *True by definition.* MSC 93B52 (Feedback control), 93B53. arXiv eess.SY, cs.SY. Level 2: later undergraduate.
 
@@ -52,7 +52,7 @@
 
 ### Strict properness prevents algebraic loops
 
-**Remember:** One missing direct term breaks the instantaneous loop.
+**Remember:** A scalar rational transfer function is proper when numerator degree ≤ denominator degree, and strictly proper when zero or numerator degree &lt; denominator degree.
 
 *Rules out counterexamples.* MSC 93B52 (Feedback control), 93C05. arXiv eess.SY, cs.SY. Level 2: later undergraduate.
 
@@ -68,7 +68,7 @@
 
 ### The bilinear transform preserves stability
 
-**Remember:** The left half-plane goes inside the unit circle.
+**Remember:** For step size h &gt; 0, the bilinear transform maps each continuous rate s ≠ 2/h to the discrete multiplier z = (1 + hs/2)/(1 − hs/2).
 
 *Rules out counterexamples.* MSC 93C57 (Sampled-data control/observation systems), 93C80. arXiv eess.SY, cs.SY. Level 2: later undergraduate.
 
@@ -84,7 +84,7 @@
 
 ### Minimum-phase systems compose reversibly
 
-**Remember:** Both the system and its inverse must be causal and stable.
+**Remember:** A discrete-time LTI system is minimum-phase if both it and its inverse are causal and bounded-input bounded-output stable.
 
 *Rules out counterexamples.* MSC 93C80 (Frequency-response methods in control theory), 93D25. arXiv eess.SY, cs.SY. Level 2: later undergraduate.
 
@@ -100,7 +100,7 @@
 
 ### Independent readings add information
 
-**Remember:** Multiply Gaussian likelihoods by adding their information.
+**Remember:** The information form of a nonsingular Gaussian replaces covariance and mean with the inverse-covariance precision matrix and precision-times-mean information vector.
 
 *True by definition.* MSC 93E11 (Filtering in stochastic control theory), 93E10. arXiv eess.SY, cs.SY. Level 2: later undergraduate.
 
@@ -116,7 +116,7 @@
 
 ### Chain-reachable sets are closed
 
-**Remember:** Leave room for a last small jump, and limits stay reachable.
+**Remember:** Point y is chain reachable from x if for all ε, T &gt; 0 a finite chain reaches y from x by following trajectories for at least T before each jump under ε.
 
 *True by definition.* MSC 93B03 (Attainable sets, reachability), 93B24. arXiv math.OC. Level 3: graduate.
 
@@ -134,7 +134,7 @@
 
 ### Detectability permits a convergent observer
 
-**Remember:** An invisible error is harmless only if it dies out.
+**Remember:** A constant-coefficient linear system is detectable if every zero-input trajectory with identically zero output tends to zero.
 
 *Rules out counterexamples.* MSC 93B07 (Observability), 93B53. arXiv eess.SY, cs.SY. Level 3: graduate.
 
@@ -150,7 +150,7 @@
 
 ### Flat outputs generate trajectories
 
-**Remember:** Choose a flat output path and differentiate to recover the motion.
+**Remember:** A flat output is computed locally from state, input, and finite input derivatives, can vary freely, and determines state and input explicitly from finite derivatives.
 
 *True by definition.* MSC 93B18 (Linearizations), 93C10. arXiv eess.SY, math.OC. Level 3: graduate.
 
@@ -168,7 +168,7 @@
 
 ### Hankel rank gives minimal dimension
 
-**Remember:** Count the independent futures that past inputs can produce.
+**Remember:** The Hankel map sends a finite input history from zero initial state to all subsequent zero-input outputs, and its rank counts independent future responses.
 
 *Makes the theorem clean to state or prove.* MSC 93B20 (Minimal systems representations), 93B15. arXiv eess.SY, cs.SY. Level 3: graduate.
 
@@ -186,7 +186,7 @@
 
 ### Minimality rules out hidden poles
 
-**Remember:** In a minimal model, no internal mode can hide from the transfer function.
+**Remember:** A realization of a transfer function is a state-space model matching its input-output map, and is minimal when inputs reach every state and outputs distinguish all initial states.
 
 *Rules out counterexamples.* MSC 93B20 (Minimal systems representations), 93D25. arXiv eess.SY, cs.SY. Level 3: graduate.
 
@@ -202,7 +202,7 @@
 
 ### Tangent cones reject false tangency
 
-**Remember:** Test the set’s directions, not just its equation.
+**Remember:** The tangent cone of a closed set at x contains all limits of (y − x)/t over points y in the set and times t &gt; 0 tending to zero.
 
 *Rules out counterexamples.* MSC 93B27 (Geometric methods), 93C10. arXiv math.OC, eess.SY. Level 3: graduate.
 
@@ -218,7 +218,7 @@
 
 ### Rich input windows span trajectories
 
-**Remember:** Enough independent windows turn one experiment into many trajectories.
+**Remember:** An input record is persistently exciting of order q when its overlapping length-q consecutive windows span all input sequences of length q.
 
 *Makes the theorem clean to state or prove.* MSC 93B30 (System identification), 93C55. arXiv eess.SY, math.OC. Level 3: graduate.
 
@@ -236,7 +236,7 @@
 
 ### Invariant endpoints preserve plan feasibility
 
-**Remember:** Shift the old plan and append one legal move.
+**Remember:** A terminal set is invariant if from every point in it, some constraint-satisfying feedback move keeps the next state inside the set.
 
 *True by definition.* MSC 93B45 (Model predictive control), 93C55. arXiv eess.SY, math.OC. Level 3: graduate.
 
@@ -256,7 +256,7 @@
 
 ### Invariant error tubes protect constraints
 
-**Remember:** Keep the error in its band, whatever the disturbance.
+**Remember:** A tube adds a fixed error set to a planned path; the error set is invariant if errors starting inside it stay inside it next step under every allowed disturbance.
 
 *True by definition.* MSC 93B45 (Model predictive control), 93D09. arXiv math.OC, eess.SY. Level 3: graduate.
 
@@ -274,7 +274,7 @@
 
 ### Stabilizing Riccati solutions are unique
 
-**Remember:** The right Riccati solution must stabilize the system.
+**Remember:** For symmetric Q and positive-definite R with G = BR⁻¹Bᵀ, a symmetric P solving AᵀP + PA − PGP + Q = 0 is stabilizing if every eigenvalue of A − GP has negative real part.
 
 *Rules out counterexamples.* MSC 93B52 (Feedback control), 93C05. arXiv math.OC, eess.SY. Level 3: graduate.
 
@@ -290,7 +290,7 @@
 
 ### Weak equations give closed trajectory sets
 
-**Remember:** Put the derivatives on the test functions before taking the limit.
+**Remember:** A weak solution of a homogeneous linear system is square-integrable and integrates to zero against any smooth interior test function once derivatives shift onto the test function.
 
 *True by definition.* MSC 93C05 (Linear systems in control theory). arXiv math.OC, eess.SY. Level 3: graduate.
 
@@ -308,7 +308,7 @@
 
 ### Finite-step decrease permits temporary increases
 
-**Remember:** Judge progress at the end of each block.
+**Remember:** A finite-step Lyapunov function V satisfies a‖x‖² ≤ V(x) ≤ b‖x‖², with every allowed x admitting an m-step block ending at V ≤ qV(x) for 0 &lt; q &lt; 1 and intermediate norms ≤ c‖x‖.
 
 *True by definition.* MSC 93D15 (Stabilization of systems by feedback), 93B45. arXiv math.OC, eess.SY. Level 3: graduate.
 
@@ -326,7 +326,7 @@
 
 ### Common Lyapunov functions handle switching
 
-**Remember:** Switch the dynamics without switching what measures the state.
+**Remember:** A common quadratic Lyapunov function for a switched linear system is one positive definite quadratic form whose derivative along every mode is negative away from zero.
 
 *True by definition.* MSC 93D23 (Exponential stability), 93C30. arXiv eess.SY, math.OC. Level 3: graduate.
 
@@ -342,7 +342,7 @@
 
 ### Joint spectral radius detects switching instability
 
-**Remember:** Take the limiting per-step growth of the largest product norm.
+**Remember:** The joint spectral radius of a finite set of equal-sized square matrices is the limit of the kth roots of the largest operator norm over k-factor products.
 
 *Rules out counterexamples.* MSC 93D23 (Exponential stability), 93C30. arXiv eess.SY, math.OC. Level 3: graduate.
 
@@ -358,7 +358,7 @@
 
 ### Input-to-state stability makes cascades of stable systems stable
 
-**Remember:** State forgets its start and stays within a gain of the input.
+**Remember:** A system is input-to-state stable if \|x(t)\| ≤ β(\|x₀\|,t) + γ(‖u‖∞) for continuous β, γ increasing strictly from 0 in norm and β decreasing to 0 in t.
 
 *Rules out counterexamples.* MSC 93D25 (Input-output approaches in control theory), 93D20, 93A13. arXiv math.OC, eess.SY. Level 3: graduate.
 
@@ -376,7 +376,7 @@
 
 ### Scattering passivity survives feedback
 
-**Remember:** Energy gained never exceeds energy in minus energy out.
+**Remember:** A discrete-time system is scattering passive if a nonnegative stored energy increases each step by at most squared input norm minus squared output norm.
 
 *True by definition.* MSC 93D25 (Input-output approaches in control theory), 93B52. arXiv eess.SY, math.OC. Level 3: graduate.
 
@@ -394,7 +394,7 @@
 
 ### Strictly small loop gain ensures stability
 
-**Remember:** Gain is the worst stretch, and loops that shrink stay bounded.
+**Remember:** The gain of a system is the least constant c such that ‖output‖ ≤ c‖input‖ on every finite time interval starting from rest.
 
 *Rules out counterexamples.* MSC 93D25 (Input-output approaches in control theory), 93B52. arXiv eess.SY, math.OC. Level 3: graduate.
 
@@ -412,7 +412,7 @@
 
 ### Maximum extraction gives minimum storage
 
-**Remember:** Available storage is the most energy you can ever withdraw.
+**Remember:** A storage function is nonnegative and grows by at most net supplied energy; available storage is the supremum of net energy extractable over all continuations.
 
 *True by definition.* MSC 93D30 (Lyapunov and storage functions), 93D25. arXiv eess.SY, math.OC. Level 3: graduate.
 
@@ -430,7 +430,7 @@
 
 ### Innovations isolate measurement corrections
 
-**Remember:** Correct the prediction with only the unexpected part of each reading.
+**Remember:** The innovation is the observation minus the integrated drift predicted from observations up to each time.
 
 *Makes the theorem clean to state or prove.* MSC 93E11 (Filtering in stochastic control theory). arXiv eess.SY, math.OC. Level 3: graduate.
 
@@ -448,7 +448,7 @@
 
 ### Occupation measures satisfy flow balance
 
-**Remember:** Every visit either starts the run or comes from a previous visit.
+**Remember:** The occupation measure of a rule counts its expected visits to each set of state-action pairs before reaching a target.
 
 *True by definition.* MSC 93E20 (Optimal stochastic control). arXiv math.OC, cs.SY. Level 3: graduate.
 
@@ -466,7 +466,7 @@
 
 ### Transient Gramians stay finite
 
-**Remember:** Remove the steady part before measuring the transient.
+**Remember:** The modified controllability Gramian integrates F(t)F(t)ᵀ from 0 to ∞ for F(t) = (exp(tA) − J)B when exp(tA) → J exponentially.
 
 *Rules out counterexamples.* MSC 93B11 (System structure simplification), 93C05. arXiv eess.SY, math.OC. Level 4: research.
 
@@ -484,7 +484,7 @@
 
 ### Strong chain control sets are preserved by topological conjugacy
 
-**Remember:** Let the allowed jump size depend on where the jump occurs.
+**Remember:** A strong chain control set is a maximal set of full controlled trajectories in it whose points join by ≥ T pieces jumping &lt; ε(z) for all T &gt; 0 and continuous ε &gt; 0.
 
 *Makes the theorem clean to state or prove.* MSC 93B24 (Topological methods), 93C10. arXiv math.OC, math.DS. Level 4: research.
 
@@ -502,7 +502,7 @@
 
 ### Gluing reset surfaces to their images makes hybrid jumps into ordinary crossings
 
-**Remember:** Glue each reset to its surface, and jumps become crossings.
+**Remember:** A hybrid Filippov solution is an absolutely continuous curve in the reset-glued space whose velocity almost everywhere lies in the glued field's Filippov set.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 93C30 (Control/observation systems governed by functional relations other than differential equations (such as hybrid and switching systems)), 34A36. arXiv math.DS, math.OC. Level 4: research.
 
@@ -520,7 +520,7 @@
 
 ### Inner safe sets respect braking limits
 
-**Remember:** Keep only states where every allowed input still leaves time to brake.
+**Remember:** The inner safe set is where b₀, …, b<sub>N</sub> ≥ 0, defining each bᵢ₊₁ as αᵢ(bᵢ) plus bᵢ's least input rate of change for increasing αᵢ vanishing at 0.
 
 *Rules out counterexamples.* MSC 93D15 (Stabilization of systems by feedback), 93C10. arXiv eess.SY, math.OC. Level 4: research.
 
@@ -538,7 +538,7 @@
 
 ### Measuring with a seminorm lets unstable modes be ignored in stability
 
-**Remember:** A seminorm ignores some directions, so only the rest must decay.
+**Remember:** A map A is stable in a seminorm p, which may vanish on nonzero vectors, when p(Aᵏx) ≤ cρᵏp(x) for all x and k ≥ 0 with fixed c &gt; 0 and ρ ∈ (0,1).
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 93D23 (Exponential stability), 93D30. arXiv cs.LG, math.OC. Level 4: research.
 
@@ -556,7 +556,7 @@
 
 ### Shifted energy gives shifted passivity
 
-**Remember:** Subtract the steady equations before computing the power balance.
+**Remember:** Shifted energy is half the squared distance to a steady state, and a maximally monotone damping operator keeps difference inner products ≥ 0 with no proper monotone extension.
 
 *True by definition.* MSC 93D30 (Lyapunov and storage functions), 93D25. arXiv math.OC, eess.SY. Level 4: research.
 
@@ -574,7 +574,7 @@
 
 ### Eigenvalue cycles determine the critical erasure probability of intermittent Kalman filters
 
-**Remember:** Eigenvalues whose ratio is a root of unity echo each other periodically.
+**Remember:** An eigenvalue cycle is a group of nonzero eigenvalues whose ratios are roots of unity, and its period is the least n ≥ 1 making all their nth powers equal.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 93E11 (Filtering in stochastic control theory), 93E15, 93B60. arXiv math.OC, cs.SY. Level 4: research.
 
@@ -592,7 +592,7 @@
 
 ### Reachable support excludes phantom measures
 
-**Remember:** Only count flow at states some rule can actually reach.
+**Remember:** A state-action measure has reachable support if it vanishes at every nonterminal state that no rule can visit with positive probability before stopping.
 
 *Rules out counterexamples. Confidence: medium.* MSC 93E20 (Optimal stochastic control). arXiv math.OC, cs.SY. Level 4: research.
 

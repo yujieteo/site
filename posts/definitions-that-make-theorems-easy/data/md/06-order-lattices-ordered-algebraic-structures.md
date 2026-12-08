@@ -1,6 +1,6 @@
 ### Lexicographic comparison gives total orders
 
-**Remember:** The first difference settles the comparison.
+**Remember:** Lexicographic order on a finite product of total orders compares distinct tuples by their first differing coordinate: x precedes y when xᵢ &lt; yᵢ there.
 
 *True by definition.* MSC 06A05 (Total orders). arXiv math.CO. Level 1: early undergraduate.
 
@@ -18,7 +18,7 @@
 
 ### Well-ordering gives strong induction
 
-**Remember:** Any failure would have a first failure.
+**Remember:** A well-order is a total order whose nonempty subsets all have a least element.
 
 *Rules out counterexamples.* MSC 06A05 (Total orders). arXiv math.LO. Level 1: early undergraduate.
 
@@ -36,7 +36,7 @@
 
 ### An order isomorphism carries least upper bounds to least upper bounds
 
-**Remember:** If both directions preserve comparisons, both directions preserve bounds.
+**Remember:** An order isomorphism between posets is a bijection f that preserves and reflects order: x ≤ y if and only if f(x) ≤ f(y).
 
 *Rules out counterexamples.* MSC 06A06 (Partial orders, general). arXiv math.LO. Level 1: early undergraduate.
 
@@ -52,7 +52,7 @@
 
 ### Antisymmetry makes least elements unique
 
-**Remember:** Two least elements each lie below the other.
+**Remember:** A partial order is reflexive, transitive, and antisymmetric, meaning x ≤ y and y ≤ x force x = y.
 
 *Rules out counterexamples.* MSC 06A06 (Partial orders, general). arXiv math.LO. Level 1: early undergraduate.
 
@@ -70,7 +70,7 @@
 
 ### Longest chains ending at each point give Mirsky’s partition
 
-**Remember:** Points of equal height are never comparable.
+**Remember:** In a finite poset, the height of a point is the size of a longest chain of pairwise comparable points ending at it.
 
 *True by definition.* MSC 06A06 (Partial orders, general). arXiv math.CO. Level 1: early undergraduate.
 
@@ -88,7 +88,7 @@
 
 ### Sets of predecessors turn every partial order into inclusion
 
-**Remember:** Include the point so its down set remembers it.
+**Remember:** The down set of x is the set of all y ≤ x, including x itself.
 
 *Rules out counterexamples.* MSC 06A06 (Partial orders, general). arXiv math.LO. Level 1: early undergraduate.
 
@@ -104,7 +104,7 @@
 
 ### The order dual gives every order theorem a second theorem free
 
-**Remember:** Reverse every comparison to turn an order theorem into its dual.
+**Remember:** The dual of a poset P reverses all comparisons on the same set, and the dual of a statement reverses order relations and swaps dual notions like join and meet.
 
 *True by definition.* MSC 06A06 (Partial orders, general). arXiv math.CO. Level 1: early undergraduate.
 
@@ -120,7 +120,7 @@
 
 ### Ties turn preorders into partial orders
 
-**Remember:** Treat mutual comparisons as ties, then order the tie classes.
+**Remember:** A preorder is a reflexive, transitive relation; identifying x and y when x ≤ y and y ≤ x lets classes inherit comparisons from their members.
 
 *True by definition.* MSC 06A06 (Partial orders, general). arXiv math.LO. Level 1: early undergraduate.
 
@@ -136,7 +136,7 @@
 
 ### Cover relations recover finite orders
 
-**Remember:** In a finite order, every climb breaks into single steps.
+**Remember:** In a poset, y covers x when x &lt; y with nothing strictly between them, and the Hasse diagram keeps only these cover relations.
 
 *Rules out counterexamples.* MSC 06A07 (Combinatorics of partially ordered sets). arXiv math.CO. Level 1: early undergraduate.
 
@@ -154,7 +154,7 @@
 
 ### Defining transitive closure as the smallest transitive relation gives existence for free
 
-**Remember:** Smallest by definition, chains by theorem.
+**Remember:** The transitive closure R⁺ of a relation R on S is the smallest transitive relation on S containing R.
 
 *True by definition.* MSC 06A15 (Galois correspondences, closure operators (in relation to ordered sets)), 03E20. arXiv math.CO, math.LO. Level 1: early undergraduate.
 
@@ -173,7 +173,7 @@
 
 ### Absorption makes lattice orders agree
 
-**Remember:** Absorption makes meet and join agree about which element is larger.
+**Remember:** An algebraic lattice has commutative, associative, idempotent operations ∧ and ∨ linked by absorption: x ∧ (x ∨ y) = x and x ∨ (x ∧ y) = x.
 
 *Rules out counterexamples.* MSC 06B05 (Structure theory of lattices). arXiv math.RA. Level 1: early undergraduate.
 
@@ -191,7 +191,7 @@
 
 ### Closure under the original operations makes sublattices inherit distributivity
 
-**Remember:** Keep the same operations to keep their laws.
+**Remember:** A sublattice of a lattice is a nonempty subset closed under the original meet and join of the ambient lattice.
 
 *Rules out counterexamples.* MSC 06B05 (Structure theory of lattices). arXiv math.LO. Level 1: early undergraduate.
 
@@ -207,7 +207,7 @@
 
 ### Product order gives joins and meets coordinate by coordinate
 
-**Remember:** Use the least bound in each coordinate.
+**Remember:** The product of two lattices orders pairs coordinatewise: (a, b) ≤ (c, d) precisely when a ≤ c and b ≤ d.
 
 *True by definition.* MSC 06B05 (Structure theory of lattices). arXiv math.LO. Level 1: early undergraduate.
 
@@ -225,7 +225,7 @@
 
 ### The join test makes lattice homomorphisms preserve order
 
-**Remember:** Preserve the join equation and you preserve the order.
+**Remember:** A lattice homomorphism is a map between lattices that preserves both joins, f(x ∨ y) = f(x) ∨ f(y), and meets, f(x ∧ y) = f(x) ∧ f(y).
 
 *True by definition.* MSC 06B05 (Structure theory of lattices). arXiv math.LO. Level 1: early undergraduate.
 
@@ -241,7 +241,7 @@
 
 ### Dedekind completeness is exactly what makes closed bounded sets compact
 
-**Remember:** Bounded nonempty sets have suprema, so the order has no gaps.
+**Remember:** A linearly ordered space has the order topology from open rays, and is Dedekind complete when every nonempty subset bounded above has a least upper bound.
 
 *Rules out counterexamples.* MSC 06A05 (Total orders), 06B23, 54D30. arXiv math.GN. Level 2: later undergraduate.
 
@@ -259,7 +259,7 @@
 
 ### Dedekind completeness skips the empty set, whose supremum is a least element
 
-**Remember:** The supremum of nothing is the bottom, and ℝ has no bottom.
+**Remember:** An ordered set is Dedekind complete when every nonempty subset bounded above has a supremum, deliberately excluding the empty set.
 
 *Rules out counterexamples.* MSC 06A05 (Total orders), 06B23. arXiv math.CO, math.LO. Level 2: later undergraduate.
 
@@ -280,7 +280,7 @@
 
 ### Excluding endpoints makes every countable dense order isomorphic to the rationals
 
-**Remember:** Room between any two points, and room past both ends.
+**Remember:** A linear order is dense when every x &lt; y admits some z with x &lt; z &lt; y, and has no endpoints when it lacks both a least and a greatest element.
 
 *Rules out counterexamples.* MSC 06A05 (Total orders), 03C15, 03C35. arXiv math.LO. Level 2: later undergraduate.
 
@@ -298,7 +298,7 @@
 
 ### Two copies of the order turn Dilworth into matching
 
-**Remember:** Matched links build chains and uncovered points build an antichain.
+**Remember:** Split a finite poset into left and right copies, joining left x to right y when x &lt; y; a matching, edges with no shared endpoints, then links elements into chains.
 
 *True by definition.* MSC 06A06 (Partial orders, general). arXiv math.CO. Level 2: later undergraduate.
 
@@ -319,7 +319,7 @@
 
 ### Möbius functions of posets unify inclusion–exclusion
 
-**Remember:** The Möbius function undoes summing over everything below.
+**Remember:** In a locally finite poset with (f ∗ g)(x, y) = ∑<sub>x ≤ z ≤ y</sub> f(x, z)g(z, y), the Möbius function μ is the inverse of the zeta function ζ = 1 on intervals.
 
 *Makes the theorem clean to state or prove.* MSC 06A07 (Combinatorics of partially ordered sets), 06A11. arXiv math.CO. Level 2: later undergraduate.
 
@@ -337,7 +337,7 @@
 
 ### Defining floor by a Galois connection gives its rules by reasoning
 
-**Remember:** An integer lies below ⌊x⌋ exactly when it lies below x.
+**Remember:** The floor ⌊x⌋ of a real number x is the integer satisfying m ≤ ⌊x⌋ if and only if m ≤ x for every integer m.
 
 *True by definition.* MSC 06A15 (Galois correspondences, closure operators (in relation to ordered sets)). arXiv math.CO, math.CT. Level 2: later undergraduate.
 
@@ -355,7 +355,7 @@
 
 ### Galois connections give the shape of every correspondence theorem
 
-**Remember:** On closed elements, a Galois connection is a perfect correspondence.
+**Remember:** Order-reversing poset maps f: P → Q and g: Q → P form a Galois connection when p ≤ g(q) exactly when q ≤ f(p), with closed elements fixed by g∘f or f∘g.
 
 *True by definition.* MSC 06A15 (Galois correspondences, closure operators (in relation to ordered sets)), 18A40. arXiv math.CT, math.RA. Level 2: later undergraduate.
 
@@ -373,7 +373,7 @@
 
 ### Joining candidate inputs constructs a right adjoint
 
-**Remember:** If a join preserves the test, take the join of all candidates.
+**Remember:** A right adjoint of a poset map f is g with f(x) ≤ y exactly when x ≤ g(y); on a complete lattice, g(y) is the join of all x with f(x) ≤ y.
 
 *True by definition.* MSC 06A15 (Galois correspondences, closure operators (in relation to ordered sets)), 06A06. arXiv math.LO. Level 2: later undergraduate.
 
@@ -389,7 +389,7 @@
 
 ### Lower adjoints of Galois connections preserve all existing joins
 
-**Remember:** Move the lower adjoint across the comparison to get the upper adjoint.
+**Remember:** Poset maps F: A → B and G: B → A are lower and upper adjoints when F(a) ≤ b exactly when a ≤ G(b) for all a and b.
 
 *True by definition.* MSC 06A15 (Galois correspondences, closure operators (in relation to ordered sets)). arXiv math.CO, math.CT. Level 2: later undergraduate.
 
@@ -407,7 +407,7 @@
 
 ### The greatest admissible input makes the right adjoint unique
 
-**Remember:** A greatest admissible input leaves no room for a second adjoint.
+**Remember:** A right adjoint of an order-preserving poset map f is a map g satisfying f(x) ≤ y exactly when x ≤ g(y).
 
 *True by definition.* MSC 06A15 (Galois correspondences, closure operators (in relation to ordered sets)), 06A06. arXiv math.LO. Level 2: later undergraduate.
 
@@ -423,7 +423,7 @@
 
 ### Taking the diamond isomorphism as the definition of a modular lattice
 
-**Remember:** Opposite sides of every lattice diamond match exactly.
+**Remember:** A lattice is modular when for all a, b, the intervals \[a, a ∨ b\] and \[a ∧ b, b\] are matched by inverse maps z ↦ z ∧ b and w ↦ a ∨ w.
 
 *True by definition. Confidence: medium.* MSC 06B05 (Structure theory of lattices), 06A15. arXiv math.RA. Level 2: later undergraduate.
 
@@ -441,7 +441,7 @@
 
 ### Asking for all joins gives all meets of a complete lattice
 
-**Remember:** The meet of a set is the join of its lower bounds.
+**Remember:** A complete lattice is a poset where every subset, including ∅, has both a join and a meet.
 
 *True by definition.* MSC 06B23 (Complete lattices, completions). arXiv math.CO. Level 2: later undergraduate.
 
@@ -457,7 +457,7 @@
 
 ### In a complete lattice every order-preserving map has a fixed point
 
-**Remember:** Take the supremum of all points that f pushes upward.
+**Remember:** A complete lattice is a poset in which every subset, including ∅, has a supremum and an infimum.
 
 *Makes the theorem clean to state or prove.* MSC 06B23 (Complete lattices, completions), 47H10. arXiv math.CO, math.LO. Level 2: later undergraduate.
 
@@ -476,7 +476,7 @@
 
 ### Restricting to an interval gives joins of fixed points
 
-**Remember:** Find the least fixed point above all the given ones.
+**Remember:** In a complete lattice, every subset has a join and a meet, so the upper bounds of S form the interval from its join to the top.
 
 *Makes the theorem clean to state or prove.* MSC 06B23 (Complete lattices, completions), 06B05. arXiv math.LO. Level 2: later undergraduate.
 
@@ -494,7 +494,7 @@
 
 ### The meet definition makes least-fixed-point induction immediate
 
-**Remember:** The meet of all candidates lies below each one.
+**Remember:** In a complete lattice, a prefixed point satisfies f(x) ≤ x, and the least fixed point μf is the meet of all prefixed points.
 
 *True by definition.* MSC 06B23 (Complete lattices, completions), 03B70. arXiv cs.LO, math.LO. Level 2: later undergraduate.
 
@@ -512,7 +512,7 @@
 
 ### Subspace sum turns the modular law into one subtraction
 
-**Remember:** Subtract the part already inside to see that the rest lies inside.
+**Remember:** In the subspace lattice of a vector space, the join of A and B is their sum A + B = {a + b : a ∈ A, b ∈ B}, and their meet is A ∩ B.
 
 *True by definition.* MSC 06C05 (Modular lattices, Desarguesian lattices), 06B05. arXiv math.LO. Level 2: later undergraduate.
 
@@ -530,7 +530,7 @@
 
 ### Distributivity implies modularity by substitution
 
-**Remember:** Distribute first, then absorb the smaller element.
+**Remember:** A lattice is distributive when ∧ distributes over ∨, x ∧ (y ∨ z) = (x ∧ y) ∨ (x ∧ z), and dually ∨ distributes over ∧.
 
 *True by definition. Confidence: medium.* MSC 06D05 (Structure and representation theory of distributive lattices), 01A60. arXiv math.CO, math.HO. Level 2: later undergraduate.
 
@@ -548,7 +548,7 @@
 
 ### Distributivity turns a join inequality into the equation irreducibility needs
 
-**Remember:** Meet with the element to turn the inequality into a join equation.
+**Remember:** Above bottom, p is join-prime when p ≤ a ∨ b forces p ≤ a or p ≤ b, and join-irreducible when p = a ∨ b forces p = a or p = b.
 
 *Rules out counterexamples.* MSC 06D05 (Structure and representation theory of distributive lattices), 06B05. arXiv math.LO. Level 2: later undergraduate.
 
@@ -564,7 +564,7 @@
 
 ### The bottom element is not join-irreducible, so Birkhoff's representation is exact
 
-**Remember:** The bottom is the empty join, as 1 is the empty product.
+**Remember:** An element is join-irreducible when it is not the join of finitely many other elements, which excludes the bottom as the empty join.
 
 *Rules out counterexamples.* MSC 06D05 (Structure and representation theory of distributive lattices), 06B15. arXiv math.CO. Level 2: later undergraduate.
 
@@ -582,7 +582,7 @@
 
 ### The median identity makes distributivity visibly self-dual
 
-**Remember:** Swapping meet and join only exchanges the two sides.
+**Remember:** A lattice is distributive when the median identity (a ∧ b) ∨ (a ∧ c) ∨ (b ∧ c) = (a ∨ b) ∧ (a ∨ c) ∧ (b ∨ c) holds for all a, b, c.
 
 *True by definition.* MSC 06D05 (Structure and representation theory of distributive lattices). arXiv math.RA. Level 2: later undergraduate.
 
@@ -600,7 +600,7 @@
 
 ### Atoms exclude zero, so finite Boolean algebras are power sets
 
-**Remember:** Atoms play the part of singletons, and the empty set is no singleton.
+**Remember:** In a poset with least element 0, an atom is an element a &gt; 0 with no element strictly between 0 and a.
 
 *Rules out counterexamples. Confidence: medium.* MSC 06E05 (Structure theory of Boolean algebras), 06B05. arXiv math.CO, math.LO. Level 2: later undergraduate.
 
@@ -618,7 +618,7 @@
 
 ### Boolean complements make every proper prime filter maximal
 
-**Remember:** A prime filter picks x or ¬x, leaving no room to grow.
+**Remember:** A proper filter is upward-closed, meet-closed, contains 1 and excludes 0, and is prime when x ∨ y in it forces x or y in it.
 
 *Rules out counterexamples.* MSC 06E05 (Structure theory of Boolean algebras). arXiv math.LO. Level 2: later undergraduate.
 
@@ -634,7 +634,7 @@
 
 ### Clipping the complement to an interval keeps the interval Boolean
 
-**Remember:** Push the complement up to a, then cut it down to b.
+**Remember:** In a Boolean algebra, the relative complement of x in \[a, b\] is a ∨ (b ∧ ¬x), clipping ¬x between a and b.
 
 *True by definition.* MSC 06E05 (Structure theory of Boolean algebras). arXiv math.LO. Level 2: later undergraduate.
 
@@ -650,7 +650,7 @@
 
 ### Distributivity makes complements unique, so negation is an operation
 
-**Remember:** A complement meets its partner at zero and joins it at one.
+**Remember:** In a bounded lattice with 0 and 1, b complements a when a ∧ b = 0 and a ∨ b = 1, and distributivity distributes ∧ over ∨.
 
 *Rules out counterexamples.* MSC 06E05 (Structure theory of Boolean algebras), 06B05. arXiv math.CO, math.LO. Level 2: later undergraduate.
 
@@ -666,7 +666,7 @@
 
 ### Maximal proper filters give the ultrafilter extension theorem
 
-**Remember:** An ultrafilter is a proper filter with no room left to grow.
+**Remember:** An ultrafilter is a maximal proper filter: upward-closed, meet-closed, containing 1 but not 0, and contained in no larger proper filter.
 
 *True by definition.* MSC 06E05 (Structure theory of Boolean algebras), 03E25. arXiv math.LO. Level 2: later undergraduate.
 
@@ -682,7 +682,7 @@
 
 ### Order reversal makes De Morgan’s laws hold for every existing bound
 
-**Remember:** Turn the order upside down, and joins become meets.
+**Remember:** An order-reversing involution is a map ¬ with ¬¬x = x and x ≤ y exactly when ¬y ≤ ¬x, like Boolean complementation.
 
 *True by definition. Confidence: medium.* MSC 06E05 (Structure theory of Boolean algebras). arXiv math.LO. Level 2: later undergraduate.
 
@@ -698,7 +698,7 @@
 
 ### Truth tables count the elements of finitely generated free Boolean algebras
 
-**Remember:** Count the truth tables, one output bit for each input tuple.
+**Remember:** The free Boolean algebra on n generators is the pointwise algebra of all truth tables {0,1}ⁿ → {0,1}, generated by coordinate projections.
 
 *True by definition. Confidence: medium.* MSC 06E05 (Structure theory of Boolean algebras), 03G05. arXiv math.LO, math.RA. Level 2: later undergraduate.
 
@@ -714,7 +714,7 @@
 
 ### Complementary basic open sets separate ultrafilters
 
-**Remember:** Different ultrafilters choose different sides of some complement pair.
+**Remember:** In a Boolean algebra's Stone space, points are ultrafilters picking a or ¬a, and basic open sets U(a) collect those containing a.
 
 *True by definition.* MSC 06E15 (Stone spaces (Boolean spaces) and related structures), 06E05. arXiv math.LO. Level 2: later undergraduate.
 
@@ -732,7 +732,7 @@
 
 ### Boolean joins combine finitely many ring generators into one
 
-**Remember:** Join the generators to get one generator.
+**Remember:** A Boolean ring is a ring where x² = x for every x, and its join is given by x ∨ y = x + y + xy.
 
 *True by definition.* MSC 06E20 (Ring-theoretic properties of Boolean algebras), 06E05. arXiv math.LO. Level 2: later undergraduate.
 
@@ -750,7 +750,7 @@
 
 ### Boolean rings make lattice ideals into ring ideals
 
-**Remember:** Meet multiplies and symmetric difference adds.
+**Remember:** The Boolean ring of a Boolean algebra multiplies by meet and adds by symmetric difference, where x ∨ y = x + y + xy and y ≤ x means y = xy.
 
 *Makes the theorem clean to state or prove.* MSC 06E20 (Ring-theoretic properties of Boolean algebras), 06E15. arXiv math.CO, math.RA. Level 2: later undergraduate.
 
@@ -768,7 +768,7 @@
 
 ### Chain-complete posets give inflationary maps fixed points without choice
 
-**Remember:** Always step up, and take the least upper bound at limits.
+**Remember:** A poset is chain complete when every totally ordered subset has a least upper bound, and a map f is inflationary when f(x) ≥ x for all x.
 
 *Makes the theorem clean to state or prove.* MSC 06A06 (Partial orders, general), 03E25. arXiv math.LO, math.CO. Level 3: graduate.
 
@@ -787,7 +787,7 @@
 
 ### An up and down relation gives the path count n!
 
-**Remember:** Down after up equals up after down, plus the identity.
+**Remember:** A graded poset with a least element and finite ranks is 1-differential when DU − UD is the identity, where U sums elements covering x and D sums those x covers.
 
 *True by definition.* MSC 06A07 (Combinatorics of partially ordered sets), 05A19. arXiv math.CO. Level 3: graduate.
 
@@ -805,7 +805,7 @@
 
 ### Möbius inversion on divisor intervals gives the prime formula
 
-**Remember:** Factor a divisor interval into prime-power chains and multiply their Möbius values.
+**Remember:** The Möbius function of a finite poset is the matrix inverse of its zeta matrix ζ, where ζ(x, y) = 1 if x ≤ y and 0 otherwise.
 
 *True by definition.* MSC 06A07 (Combinatorics of partially ordered sets), 11A25. arXiv math.CO, math.NT. Level 3: graduate.
 
@@ -825,7 +825,7 @@
 
 ### Taking Euler's relation as a definition extends Dehn–Sommerville to Eulerian posets
 
-**Remember:** Euler's relation on every interval is the whole definition of Eulerian.
+**Remember:** A finite graded poset with bottom and top is Eulerian if every nontrivial closed interval has equally many even- and odd-rank elements.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 06A07 (Combinatorics of partially ordered sets), 52B05. arXiv math.CO. Level 3: graduate.
 
@@ -859,7 +859,7 @@
 
 ### A geometric series for the Möbius function counts chains
 
-**Remember:** Expand the inverse as a geometric series to count chains with alternating signs.
+**Remember:** The Möbius function μ of a finite poset inverts ζ = δ + η, where δ is the identity and η(x, y) = 1 when x &lt; y and 0 otherwise.
 
 *True by definition.* MSC 06A11 (Algebraic aspects of posets), 06A07. arXiv math.CO. Level 3: graduate.
 
@@ -880,7 +880,7 @@
 
 ### Möbius inverses give both recursions and reverse the order
 
-**Remember:** μ inverts the constant function 1 from both sides.
+**Remember:** Multiplying interval functions by summing f(x, z)g(z, y) over x ≤ z ≤ y, the Möbius function μ is the two-sided inverse of 1.
 
 *True by definition.* MSC 06A11 (Algebraic aspects of posets), 06A07. arXiv math.CO. Level 3: graduate.
 
@@ -898,7 +898,7 @@
 
 ### An adjoint description makes closed elements determine closure
 
-**Remember:** An element closes to the least closed element above it.
+**Remember:** A closure operator on a poset is an order-preserving map c with x ≤ c(x) and c(c(x)) = c(x), and y is closed when c(y) = y.
 
 *True by definition.* MSC 06A15 (Galois correspondences, closure operators (in relation to ordered sets)). arXiv math.RA. Level 3: graduate.
 
@@ -916,7 +916,7 @@
 
 ### Closed pairs make concept lattices complete
 
-**Remember:** Intersect the object sets, then recover their shared attributes.
+**Remember:** In a relation between objects and attributes, a concept is a pair (A, B) where B is all attributes shared by A and A is all objects having B.
 
 *True by definition.* MSC 06A15 (Galois correspondences, closure operators (in relation to ordered sets)), 06B23. arXiv math.CO, math.RA. Level 3: graduate.
 
@@ -934,7 +934,7 @@
 
 ### Galois connections give closure operators
 
-**Remember:** There and back moves up, and doing it twice adds nothing.
+**Remember:** A monotone Galois connection between posets P and Q is a pair f: P → Q and g: Q → P with f(x) ≤ y exactly when x ≤ g(y).
 
 *True by definition.* MSC 06A15 (Galois correspondences, closure operators (in relation to ordered sets)). arXiv math.RA. Level 3: graduate.
 
@@ -952,7 +952,7 @@
 
 ### Intersection-closed families give complete lattices
 
-**Remember:** Intersections give meets, and closing unions gives joins.
+**Remember:** A Moore family on a set X is a collection of subsets closed under all intersections, including the empty intersection X.
 
 *True by definition.* MSC 06A15 (Galois correspondences, closure operators (in relation to ordered sets)), 06B23, 08A30. arXiv math.RA. Level 3: graduate.
 
@@ -970,7 +970,7 @@
 
 ### One adjunction rule makes Galois connections compose
 
-**Remember:** Chain the two order tests to compose the connections.
+**Remember:** A monotone Galois connection between posets A and B is maps f: A → B and g: B → A satisfying f(x) ≤ y exactly when x ≤ g(y).
 
 *True by definition.* MSC 06A15 (Galois correspondences, closure operators (in relation to ordered sets)), 18A40. arXiv math.RA, math.CT. Level 3: graduate.
 
@@ -990,7 +990,7 @@
 
 ### Order-reversing Galois connections on power sets are relations
 
-**Remember:** Each singleton determines one row of the relation.
+**Remember:** An order-reversing Galois connection between power sets of X and Y is maps F and G back and forth with B ⊆ F(A) exactly when A ⊆ G(B).
 
 *True by definition.* MSC 06A15 (Galois correspondences, closure operators (in relation to ordered sets)), 03E20. arXiv math.RA, math.CO. Level 3: graduate.
 
@@ -1010,7 +1010,7 @@
 
 ### MacNeille cuts preserve existing bounds
 
-**Remember:** An existing join has exactly the same upper bounds as its summands.
+**Remember:** A cut of a poset equals the lower bounds of its upper bounds, and the MacNeille completion orders all cuts by inclusion.
 
 *True by definition.* MSC 06B23 (Complete lattices, completions). arXiv math.CT. Level 3: graduate.
 
@@ -1028,7 +1028,7 @@
 
 ### The Dedekind–MacNeille completion extends Dedekind cuts to every poset
 
-**Remember:** Keep the sets equal to the common lower bounds of their upper bounds.
+**Remember:** The Dedekind–MacNeille completion of a poset consists of all subsets equal to the lower bounds of their upper bounds, ordered by inclusion.
 
 *Makes the theorem clean to state or prove.* MSC 06B23 (Complete lattices, completions), 06A15. arXiv math.CO. Level 3: graduate.
 
@@ -1046,7 +1046,7 @@
 
 ### Equations make lattices a variety and give free lattices
 
-**Remember:** Lattices are defined by equations, so free lattices come for free.
+**Remember:** A lattice is a set with associative, commutative, idempotent operations ∧ and ∨ satisfying absorption: a ∧ (a ∨ b) = a = a ∨ (a ∧ b).
 
 *True by definition.* MSC 06B25 (Free lattices, projective lattices, word problems), 08B20. arXiv math.RA. Level 3: graduate.
 
@@ -1064,7 +1064,7 @@
 
 ### An adjoint makes continuous lattices meet-continuous
 
-**Remember:** Taking joins of ideals is a right adjoint, so it keeps meets.
+**Remember:** An ideal is a nonempty directed lower set, and a complete lattice is continuous when ideal joins have a left adjoint t with t(a) ⊆ I exactly when a ≤ ⋁I.
 
 *True by definition.* MSC 06B35 (Continuous lattices and posets, applications). arXiv math.RA, cs.LO. Level 3: graduate.
 
@@ -1084,7 +1084,7 @@
 
 ### Defining continuity by a left adjoint makes way-below respect directed joins
 
-**Remember:** Left adjoints preserve joins, so way-below sets of joins are unions.
+**Remember:** Element b is way below a if any directed set joining above a has a member above b, forming the left adjoint to ideal joins in a continuous poset.
 
 *True by definition. Confidence: medium.* MSC 06B35 (Continuous lattices and posets, applications), 68Q55. arXiv math.CT, cs.LO. Level 3: graduate.
 
@@ -1100,7 +1100,7 @@
 
 ### Directed joins turn separate Scott continuity into joint continuity
 
-**Remember:** Every pair of indices is bounded by an index on the diagonal.
+**Remember:** A Scott-continuous map between directed-complete partial orders preserves order and joins of directed sets, nonempty sets with pairwise upper bounds.
 
 *True by definition.* MSC 06B35 (Continuous lattices and posets, applications), 68Q55. arXiv cs.LO, math.LO. Level 3: graduate.
 
@@ -1118,7 +1118,7 @@
 
 ### Directed lower sets give the free directed-complete order
 
-**Remember:** Extend a map by taking the join of its values on each ideal.
+**Remember:** An ideal is a nonempty lower set containing pairwise upper bounds, elements at or below x form a principal ideal, and Scott-continuous maps preserve order and directed joins.
 
 *True by definition.* MSC 06B35 (Continuous lattices and posets, applications), 06A06. arXiv cs.LO, math.LO. Level 3: graduate.
 
@@ -1136,7 +1136,7 @@
 
 ### In the Scott topology, continuous maps are exactly those preserving directed joins
 
-**Remember:** You cannot reach an open set only in the limit of a directed set.
+**Remember:** A subset of a preorder is Scott-open if it is upward closed and meets any directed set, nonempty with internal pairwise upper bounds, whose join lies in it.
 
 *True by definition. Confidence: medium.* MSC 06B35 (Continuous lattices and posets, applications), 54H12, 18B35. arXiv math.GN, cs.LO. Level 3: graduate.
 
@@ -1154,7 +1154,7 @@
 
 ### Scott continuity makes the least fixed point a limit of iterates
 
-**Remember:** Continuous maps reach their least fixed point in ω steps from bottom.
+**Remember:** A Scott-continuous map preserves order and joins of directed sets in a directed-complete partial order, where all directed sets have suprema.
 
 *True by definition.* MSC 06B35 (Continuous lattices and posets, applications), 47H10. arXiv cs.LO, math.LO. Level 3: graduate.
 
@@ -1170,7 +1170,7 @@
 
 ### Scott domains give a space isomorphic to its own function space
 
-**Remember:** Count only the continuous functions, and D can be as big as D → D.
+**Remember:** The function space \[D → D\] of a complete lattice is the pointwise-ordered set of Scott-continuous self-maps, those preserving order and directed suprema.
 
 *Makes the theorem clean to state or prove.* MSC 06B35 (Continuous lattices and posets, applications), 03B40, 18C50. arXiv cs.LO, math.LO. Level 3: graduate.
 
@@ -1188,7 +1188,7 @@
 
 ### The adjoint definition makes continuous lattices retracts of ideal lattices
 
-**Remember:** The ideal of approximations joins back to the original element.
+**Remember:** A complete lattice is continuous when the join map s on ideals, nonempty directed lower sets, has a left adjoint t: t(a) ⊆ I exactly when a ≤ s(I).
 
 *True by definition.* MSC 06B35 (Continuous lattices and posets, applications), 06B23. arXiv math.RA, cs.LO. Level 3: graduate.
 
@@ -1209,7 +1209,7 @@
 
 ### The compact ideals are principal
 
-**Remember:** A single generator witnesses compactness in a directed union.
+**Remember:** An ideal is a nonempty downward-closed set closed under binary joins, and it is compact if lying in any directed union of ideals puts it in one of them.
 
 *True by definition.* MSC 06B35 (Continuous lattices and posets, applications). arXiv math.CT. Level 3: graduate.
 
@@ -1227,7 +1227,7 @@
 
 ### Modularity excludes Dilworth’s counterexamples
 
-**Remember:** Modularity transports a diamond’s competing complements into the whole lattice.
+**Remember:** A lattice is modular when a ≤ b implies (a ∨ z) ∧ b = a ∨ (z ∧ b), while a complement of x meets x at the bottom and joins x at the top.
 
 *True by definition.* MSC 06C05 (Modular lattices, Desarguesian lattices), 01A60. arXiv math.CO, math.HO. Level 3: graduate.
 
@@ -1245,7 +1245,7 @@
 
 ### Orthomodularity excludes zero gaps
 
-**Remember:** Rebuild the larger element from the smaller one and its orthogonal remainder.
+**Remember:** A bounded lattice with an order-reversing map x ↦ x′ satisfying x″ = x and x ∧ x′ = 0 is orthomodular when a ≤ b gives b = a ∨ (b ∧ a′).
 
 *True by definition.* MSC 06C15 (Complemented lattices, orthocomplemented lattices and posets). arXiv math.LO. Level 3: graduate.
 
@@ -1263,7 +1263,7 @@
 
 ### Orthomodularity keeps the part of the modular law Hilbert subspaces satisfy
 
-**Remember:** Split the larger subspace into the smaller one and its orthogonal remainder.
+**Remember:** An orthocomplemented lattice has an order-reversing complement map a ↦ a⊥ with a⊥⊥ = a, and is orthomodular when a ≤ c gives c = a ∨ (a⊥ ∧ c).
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 06C15 (Complemented lattices, orthocomplemented lattices and posets), 03G12. arXiv math.LO, quant-ph. Level 3: graduate.
 
@@ -1281,7 +1281,7 @@
 
 ### Upward sets give complete distributivity
 
-**Remember:** Unions and intersections keep every membership test pointwise.
+**Remember:** A prime filter is a proper filter containing a or b when it contains a ∨ b, and the canonical extension is all upward-closed sets of prime filters under union and intersection.
 
 *True by definition.* MSC 06D10 (Complete distributivity), 06D50. arXiv math.LO. Level 3: graduate.
 
@@ -1297,7 +1297,7 @@
 
 ### An order-reversing adjunction gives one De Morgan law
 
-**Remember:** Negation as a left adjoint converts joins into meets.
+**Remember:** In a Heyting algebra, negation ¬x is the largest element meeting x at 0, satisfying b ≤ ¬x exactly when b ∧ x = 0.
 
 *True by definition.* MSC 06D20 (Heyting algebras (lattice-theoretic aspects)), 03G10. arXiv math.LO. Level 3: graduate.
 
@@ -1313,7 +1313,7 @@
 
 ### Back conditions preserve Heyting implication
 
-**Remember:** Lift each point that implication has to check.
+**Remember:** For upward-closed sets U, V, x lies in U → V when every u ≥ x in U is in V, and monotone f has the back condition if every point ≥ f(x) is f(z) for some z ≥ x.
 
 *True by definition. Confidence: medium.* MSC 06D20 (Heyting algebras (lattice-theoretic aspects)). arXiv math.LO. Level 3: graduate.
 
@@ -1331,7 +1331,7 @@
 
 ### Defining implication by adjunction forces distributivity
 
-**Remember:** Meeting with x has a right adjoint, so it preserves joins.
+**Remember:** A Heyting algebra is a bounded lattice with an implication ⇒ satisfying x ∧ y ≤ z exactly when y ≤ x ⇒ z.
 
 *True by definition.* MSC 06D20 (Heyting algebras (lattice-theoretic aspects)), 03G10. arXiv math.LO, math.RA. Level 3: graduate.
 
@@ -1347,7 +1347,7 @@
 
 ### Coherence excludes pointless frames: every coherent frame has enough points
 
-**Remember:** Separate two elements by a compact element, then by a prime filter of compact elements.
+**Remember:** A frame distributes finite meets over all joins; it is coherent when compact elements, bounded by finite subjoins, close under finite meets and join to every element.
 
 *Rules out counterexamples.* MSC 06D22 (Frames, locales), 18F70. arXiv math.CT, math.GN. Level 3: graduate.
 
@@ -1366,7 +1366,7 @@
 
 ### Completely prime filters make every frame spectrum sober
 
-**Remember:** An irreducible closed set tells you which opens its point lies in.
+**Remember:** A frame spectrum has opens Uₐ of completely prime filters containing a, where such filters are upper sets with 1, binary meets, and a term of any join they contain.
 
 *True by definition.* MSC 06D22 (Frames, locales), 54D10. arXiv math.GN. Level 3: graduate.
 
@@ -1384,7 +1384,7 @@
 
 ### Distributivity is exactly what makes the ideals of a lattice form a frame
 
-**Remember:** A join of two ideals is reached in one finite step, so distributivity of the lattice is all that is needed.
+**Remember:** An ideal of a distributive lattice, where ∧ distributes over ∨, is a subset containing ⊥, downward closures, and binary joins, forming Idl(L) under inclusion.
 
 *Rules out counterexamples.* MSC 06D22 (Frames, locales), 06B10, 06D05. arXiv math.CT, math.GN. Level 3: graduate.
 
@@ -1402,7 +1402,7 @@
 
 ### Double negation gives the smallest dense sublocale
 
-**Remember:** A dense nucleus keeps 0, so it never exceeds double negation.
+**Remember:** A nucleus on a locale's opens is an order-preserving, binary-meet-preserving map with a ≤ j(a) = j(j(a)), fixing a sublocale that is dense when j(0) = 0.
 
 *True by definition.* MSC 06D22 (Frames, locales). arXiv math.CT. Level 3: graduate.
 
@@ -1418,7 +1418,7 @@
 
 ### Nuclei give quotient frames through fixed points
 
-**Remember:** Send each element to the least fixed point above it.
+**Remember:** A nucleus on a frame, a complete lattice where finite meets distribute over arbitrary joins, preserves binary meets and satisfies a ≤ j(a) = j(j(a)).
 
 *True by definition.* MSC 06D22 (Frames, locales), 18F70. arXiv math.GN, math.CT. Level 3: graduate.
 
@@ -1434,7 +1434,7 @@
 
 ### The frame law produces Heyting implication
 
-**Remember:** Distributing meets over joins lets all candidates join to give the largest one.
+**Remember:** A frame is a complete lattice where meets distribute over arbitrary joins: x ∧ ⋁S = ⋁{x ∧ s : s ∈ S} for every element x and subset S.
 
 *True by definition.* MSC 06D22 (Frames, locales), 18F70. arXiv math.GN, math.CT. Level 3: graduate.
 
@@ -1450,7 +1450,7 @@
 
 ### Two-valued frame maps make completely prime filters pull back
 
-**Remember:** Pulling back a filter amounts to composing its two-valued map.
+**Remember:** A frame map preserves finite meets and arbitrary joins, and a completely prime filter is the set sent to 1 by a frame map to {0, 1}.
 
 *True by definition.* MSC 06D22 (Frames, locales), 18F70. arXiv math.GN. Level 3: graduate.
 
@@ -1466,7 +1466,7 @@
 
 ### Clopen inverse images detect surjectivity
 
-**Remember:** A missing point leaves two distinct clopen sets with the same inverse image.
+**Remember:** A Priestley space is a compact poset where whenever x is not below y, a clopen up-set—closed, open, and upward closed—contains x and misses y.
 
 *Rules out counterexamples.* MSC 06D50 (Lattices and duality). arXiv math.LO. Level 3: graduate.
 
@@ -1484,7 +1484,7 @@
 
 ### Defining the Hochster dual by the opposite lattice makes it an involution that reverses specialization
 
-**Remember:** Turn the lattice of compact open sets upside down, and the closure order turns upside down too.
+**Remember:** For a sober quasi-compact spectral space X, the Hochster dual X<sup>∨</sup> keeps the points and uses complements of quasi-compact opens as a basis, matching the opposite lattice Lᵒᵖ.
 
 *True by definition.* MSC 06D50 (Lattices and duality), 54H10, 18F70. arXiv math.GN, math.AC. Level 3: graduate.
 
@@ -1503,7 +1503,7 @@
 
 ### Points as two-valued lattice maps make Stone's map a lattice map onto the compact open sets
 
-**Remember:** A lattice is the lattice of compact open sets of its space of prime filters.
+**Remember:** The spectrum Spec(L) of a distributive lattice is its prime filters—1-preimages of lattice maps L → {0, 1}—with basic open sets U(a) = {F : a ∈ F}.
 
 *True by definition.* MSC 06D50 (Lattices and duality), 06D05, 54H10. arXiv math.GN, math.CT. Level 3: graduate.
 
@@ -1521,7 +1521,7 @@
 
 ### The Priestley separation axiom gives a duality for distributive lattices
 
-**Remember:** Clopen up-sets must separate points, so the lattice of up-sets remembers everything.
+**Remember:** A Priestley space is a compact poset where whenever x is not below y, a clopen up-set, both closed and open and upward closed, contains x but not y.
 
 *Makes the theorem clean to state or prove.* MSC 06D50 (Lattices and duality), 06D05, 06F30. arXiv math.CO, math.GN. Level 3: graduate.
 
@@ -1539,7 +1539,7 @@
 
 ### Boolean implication turns complete Boolean algebras into frames
 
-**Remember:** Complement and join give the right adjoint to meet.
+**Remember:** In a Boolean algebra, a distributive lattice with complements ¬x, Boolean implication is defined by x ⇒ z = ¬x ∨ z.
 
 *True by definition.* MSC 06E10 (Chain conditions, complete algebras), 06D22. arXiv math.LO, math.RA. Level 3: graduate.
 
@@ -1555,7 +1555,7 @@
 
 ### Regular opens complete clopen algebras
 
-**Remember:** Every regular open is a join of clopens inside it.
+**Remember:** A regular open equals its closure's interior, a Stone space is compact Hausdorff with a clopen basis, and a Boolean completion is a complete extension joined from original elements.
 
 *True by definition.* MSC 06E10 (Chain conditions, complete algebras). arXiv math.LO. Level 3: graduate.
 
@@ -1571,7 +1571,7 @@
 
 ### Describing profinite limits by clopen algebras makes maps to finite sets factor
 
-**Remember:** Every clopen set is already visible at some finite stage.
+**Remember:** A profinite space is the inverse limit of finite discrete spaces, and a clopen set is a subset that is both open and closed.
 
 *True by definition. Confidence: medium.* MSC 06E15 (Stone spaces (Boolean spaces) and related structures), 54B35. arXiv math.GN. Level 3: graduate.
 
@@ -1587,7 +1587,7 @@
 
 ### Ultrafilters as two-valued maps make Stone's map a homomorphism
 
-**Remember:** An ultrafilter is a yes-or-no verdict that respects and, or, not.
+**Remember:** An ultrafilter on a Boolean algebra is the set sent to 1 by a homomorphism to {0, 1}, or a maximal filter omitting 0.
 
 *True by definition.* MSC 06E15 (Stone spaces (Boolean spaces) and related structures), 03G05. arXiv math.LO, math.GN. Level 3: graduate.
 
@@ -1605,7 +1605,7 @@
 
 ### Residuals combine implications
 
-**Remember:** x → z is the largest thing that x multiplies below z.
+**Remember:** A commutative residuated lattice has an associative, commutative unital product and implication → with t ≤ x → z exactly when x · t ≤ z.
 
 *True by definition.* MSC 06F05 (Ordered semigroups and monoids). arXiv math.LO. Level 3: graduate.
 
@@ -1623,7 +1623,7 @@
 
 ### Residuals make multiplication preserve joins
 
-**Remember:** Multiplication has a right adjoint, so it preserves joins.
+**Remember:** A residuated lattice has an associative unital product • and residuals x∖z, z/y with x • y ≤ z holding exactly when y ≤ x∖z and when x ≤ z/y.
 
 *True by definition.* MSC 06F05 (Ordered semigroups and monoids), 06A15. arXiv math.RA. Level 3: graduate.
 
@@ -1641,7 +1641,7 @@
 
 ### A greatest unit makes idempotent products meets
 
-**Remember:** Top unit and x² = x turn the product into the meet.
+**Remember:** An integral idempotent quantale is a complete lattice with an associative product distributing over all joins in each variable, top as unit, and xx = x.
 
 *Rules out counterexamples.* MSC 06F07 (Quantales). arXiv math.RA. Level 3: graduate.
 
@@ -1657,7 +1657,7 @@
 
 ### Subset products freely add joins
 
-**Remember:** A subset is a formal join of its elements.
+**Remember:** A unital quantale is a complete lattice with an associative unital product distributing over each variable's joins; monoid subsets use unions, member products, and unit singleton.
 
 *True by definition. Confidence: medium.* MSC 06F07 (Quantales). arXiv math.RA. Level 3: graduate.
 
@@ -1673,7 +1673,7 @@
 
 ### Interpolation splits ordered sums
 
-**Remember:** Fit one element between two floors and two ceilings.
+**Remember:** Riesz interpolation in an ordered abelian group gives z with xᵢ ≤ z ≤ yⱼ whenever xᵢ ≤ yⱼ for i, j ∈ {1, 2}.
 
 *True by definition.* MSC 06F20 (Ordered abelian groups, Riesz groups, ordered linear spaces). arXiv math.GR. Level 3: graduate.
 
@@ -1689,7 +1689,7 @@
 
 ### Pseudo-orders let the real numbers be linearly ordered constructively
 
-**Remember:** Given x &lt; z, each y is above x or below z.
+**Remember:** A pseudo-order &lt; is asymmetric, tight so neither x &lt; y nor y &lt; x gives x = y, and cotransitive so x &lt; z gives x &lt; y or y &lt; z.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 06A05 (Total orders), 03F60, 12J15. arXiv math.LO, math.CA. Level 4: research.
 
@@ -1705,7 +1705,7 @@
 
 ### Asking maps to preserve semidirected joins makes strictness automatic
 
-**Remember:** The least element is the join of the empty set.
+**Remember:** An inductive map between pointed directed-complete orders preserves suprema of all semidirected subsets, in which every pair has an upper bound.
 
 *True by definition. Confidence: medium.* MSC 06B35 (Continuous lattices and posets, applications), 68Q55. arXiv cs.LO, math.CT. Level 4: research.
 
@@ -1723,7 +1723,7 @@
 
 ### Compact elements test strong maximality
 
-**Remember:** Each approximation from below either approximates x or is separated from it.
+**Remember:** An element x is strongly maximal if whenever a is way below b, either a is way below x or b and x lie in disjoint Scott open sets.
 
 *True by definition.* MSC 06B35 (Continuous lattices and posets, applications). arXiv math.LO. Level 4: research.
 
@@ -1741,7 +1741,7 @@
 
 ### The extension property makes retracts of continuous lattices continuous
 
-**Remember:** Continuous lattices are the spaces into which every map extends.
+**Remember:** An injective T₀ space extends continuous maps from T₀ subspaces, and a continuous lattice is a complete lattice where each element joins the elements way below it.
 
 *True by definition.* MSC 06B35 (Continuous lattices and posets, applications), 54C55. arXiv math.GN, cs.LO. Level 4: research.
 
@@ -1761,7 +1761,7 @@
 
 ### Interpreting locales, not spaces, in outer models keeps products
 
-**Remember:** Allow new filters, but test complete primeness on the old families.
+**Remember:** The interpretation of a ground-model frame L in an outer model is the space of filters meeting every ground-model family whose join they contain, with basic opens from L.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 06D22 (Frames, locales), 18F70, 03E40. arXiv math.LO, math.GN. Level 4: research.
 
@@ -1779,7 +1779,7 @@
 
 ### Overlap algebras give a constructive meaning to almost discrete locales
 
-**Remember:** Overlap means sharing inhabitants, and overlap alone decides the order.
+**Remember:** An overlap algebra is a frame with Pos(⋁S) holding exactly when Pos(s) holds for some s ∈ S, and x ≤ y whenever every z with Pos(x ∧ z) satisfies Pos(y ∧ z).
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 06D22 (Frames, locales), 03F65, 18F70. arXiv math.LO, math.GN. Level 4: research.
 
@@ -1797,7 +1797,7 @@
 
 ### Perfect maps have Scott-continuous right adjoints
 
-**Remember:** Perfect maps send way-below to way-below.
+**Remember:** A frame map preserving finite meets and arbitrary joins is perfect if it preserves the way-below relation a ≪ b.
 
 *True by definition.* MSC 06D22 (Frames, locales). arXiv math.CT. Level 4: research.
 
@@ -1815,7 +1815,7 @@
 
 ### Boolean rough sets have equal bounds
 
-**Remember:** Negation swaps the two bounds, and Boolean truth makes them coincide.
+**Remember:** For a reflexive transitive relation, the rough set of A is the pair (L, U) of points with all successors in A and points with some successor in A.
 
 *True by definition.* MSC 06D30 (De Morgan algebras, ?ukasiewicz algebras (lattice-theoretic aspects)). arXiv math.LO. Level 4: research.
 
@@ -1833,7 +1833,7 @@
 
 ### Quotients force Boolean elements to one
 
-**Remember:** Forcing x to one means killing its negation.
+**Remember:** In an MV-algebra with truncated sum ⊕ and negation ¬, an element x is Boolean when x ⊕ x = x, and the localization at x is the universal map sending x to 1.
 
 *True by definition.* MSC 06D35 (MV-algebras). arXiv math.RA. Level 4: research.
 
@@ -1851,7 +1851,7 @@
 
 ### Radicals give semisimple quotients
 
-**Remember:** Intersect all maximal ideals, then kill what every semisimple target kills.
+**Remember:** The radical of an MV-algebra intersects all its maximal proper ideals, and the algebra is semisimple when its radical is {0}.
 
 *True by definition.* MSC 06D35 (MV-algebras). arXiv math.CT, math.RA. Level 4: research.
 
@@ -1869,7 +1869,7 @@
 
 ### Powersets form overlap algebras constructively
 
-**Remember:** Overlap means sharing a point, and shared points decide inclusion.
+**Remember:** An overlap algebra is a complete lattice with symmetric \# where x \# y gives x \# (x ∧ y), x \# ⋁S iff x \# s for some s ∈ S, and x ≤ y when every z \# x has z \# y.
 
 *Makes the theorem clean to state or prove.* MSC 06E75 (Generalizations of Boolean algebras), 03F65, 06B23. arXiv cs.LO, math.LO. Level 4: research.
 
@@ -1887,7 +1887,7 @@
 
 ### Multiplicative filters form frames
 
-**Remember:** A filter contains the unit, all finite products, and everything above them.
+**Remember:** In a commutative quantale with join-distributive product and top unit on a complete lattice, a multiplicative filter is upward closed, contains the unit, and closes under products.
 
 *True by definition.* MSC 06F07 (Quantales). arXiv math.RA. Level 4: research.
 

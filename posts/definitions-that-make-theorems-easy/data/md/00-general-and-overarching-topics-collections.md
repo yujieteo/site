@@ -1,6 +1,6 @@
 ### March numbering removes leap day cases
 
-**Remember:** Start the year in March, so the leap day comes last.
+**Remember:** March-based numbering keeps months 3–12 in their year and counts January and February as months 13 and 14 of the prior year.
 
 *Makes the theorem clean to state or prove.* MSC 00A08 (Recreational mathematics), 01A55, 11A07. arXiv math.HO. Level 1: early undergraduate.
 
@@ -18,7 +18,7 @@
 
 ### Two parities block the puzzle
 
-**Remember:** Each slide flips both signs, so their product stays put.
+**Remember:** The parity invariant of a 15 puzzle is the permutation sign of the 15 tiles and blank times +1 for a white blank square or −1 for black.
 
 *True by definition.* MSC 00A08 (Recreational mathematics), 05A05. arXiv math.HO. Level 1: early undergraduate.
 
@@ -39,7 +39,7 @@
 
 ### Dimension labels preserve unit arithmetic
 
-**Remember:** A unit change rescales each quantity by its dimension's powers.
+**Remember:** A derived dimension is integer powers of 1D base-dimension spaces, and a quantity scales the corresponding product of basis units.
 
 *True by definition.* MSC 00A79 (Physics). arXiv math-ph. Level 3: graduate.
 

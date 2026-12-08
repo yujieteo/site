@@ -1,6 +1,6 @@
 ### Zero divergence preserves parcel volume
 
-**Remember:** The flow derivative’s determinant measures local volume change.
+**Remember:** A flow map takes initial positions to time-t positions, and the local volume ratio is the determinant of its derivative in initial position.
 
 *Makes the theorem clean to state or prove.* MSC 76A02 (Foundations of fluid mechanics). arXiv physics.flu-dyn. Level 2: later undergraduate.
 
@@ -16,7 +16,7 @@
 
 ### Single-valued potentials exclude circulating vortices
 
-**Remember:** A single-valued potential returns to the same value on every closed loop.
+**Remember:** A single-valued velocity potential is one scalar on the whole region whose gradient is velocity; loop circulation is velocity’s closed-loop integral.
 
 *Rules out counterexamples.* MSC 76B47 (Vortex flows for incompressible inviscid fluids). arXiv physics.flu-dyn. Level 2: later undergraduate.
 
@@ -32,7 +32,7 @@
 
 ### Irrotational flow shares Bernoulli’s constant
 
-**Remember:** Without rotation, Bernoulli’s constant is shared across streamlines.
+**Remember:** Irrotational flow has zero curl, and for constant density the Bernoulli quantity sums half the squared speed, pressure over density, and potential energy per unit mass.
 
 *Rules out counterexamples.* MSC 76B99 (Incompressible inviscid fluids). arXiv physics.flu-dyn. Level 2: later undergraduate.
 
@@ -48,7 +48,7 @@
 
 ### Stream functions measure flux
 
-**Remember:** ψ changes along a curve by exactly the flow crossing it.
+**Remember:** In 2D flow, the stream function ψ is a scalar whose rotated gradient gives the velocity u = (∂ψ/∂y, −∂ψ/∂x).
 
 *True by definition.* MSC 76B99 (Incompressible inviscid fluids). arXiv physics.flu-dyn. Level 2: later undergraduate.
 
@@ -64,7 +64,7 @@
 
 ### Creeping flow retraces reversed motion
 
-**Remember:** No inertia: reverse the boundary motion and the whole flow reverses.
+**Remember:** Creeping Stokes flow is incompressible Newtonian flow without inertia: ∇·u = 0 and −∇p + μΔu + f = 0 for velocity u, pressure p, constant viscosity μ, and body force f.
 
 *Rules out counterexamples.* MSC 76D07 (Stokes and related (Oseen, etc.) flows). arXiv physics.flu-dyn. Level 2: later undergraduate.
 
@@ -80,7 +80,7 @@
 
 ### Density weighting cancels cross terms
 
-**Remember:** Weight by density so the fluctuation carries no mean mass flux.
+**Remember:** For density ρ with positive mean, the Favre mean velocity is U = E\[ρu\]/E\[ρ\], and the Favre fluctuation is u′ = u − U.
 
 *True by definition.* MSC 76F50 (Compressibility effects in turbulence). arXiv physics.flu-dyn. Level 2: later undergraduate.
 
@@ -98,7 +98,7 @@
 
 ### Matching Reynolds numbers matches equations
 
-**Remember:** After rescaling, only inertia over viscosity remains in the equations.
+**Remember:** The Reynolds number Re = ρUL/μ is the ratio of inertial to viscous forces for constant density ρ, speed scale U, length scale L, and viscosity μ.
 
 *Makes the theorem clean to state or prove.* MSC 76M55 (Dimensional analysis and similarity applied to problems in fluid mechanics), 76D05. arXiv physics.flu-dyn. Level 2: later undergraduate.
 
@@ -116,7 +116,7 @@
 
 ### Barotropic pressure preserves circulation
 
-**Remember:** If pressure follows density alone, pressure force is a pure gradient.
+**Remember:** A fluid is barotropic when its pressure p is a differentiable function of its density ρ alone.
 
 *Rules out counterexamples.* MSC 76N15 (Gas dynamics (general theory)), 76B47. arXiv physics.flu-dyn. Level 2: later undergraduate.
 
@@ -132,7 +132,7 @@
 
 ### Hydraulic head accounts for gravity
 
-**Remember:** Water flows down the head: elevation plus pressure height.
+**Remember:** For constant density ρ and uniform gravity g, hydraulic head h = z + p/(ρg) adds elevation z and pressure height p/(ρg).
 
 *True by definition.* MSC 76S05 (Flows in porous media; filtration; seepage). arXiv physics.flu-dyn. Level 2: later undergraduate.
 
@@ -148,7 +148,7 @@
 
 ### Finite speed fixes airfoil circulation
 
-**Remember:** Choose the one circulation that keeps trailing-edge speed finite.
+**Remember:** Circulation integrates tangential velocity around a wing section, and the Kutta condition picks the circulation that keeps flow speed finite at its sharp rear tip.
 
 *Rules out counterexamples.* MSC 76B10 (Jets and cavities, cavitation, free-streamline theory, water-entry problems, airfoil and hydrofoil theory, sloshing). arXiv physics.flu-dyn. Level 3: graduate.
 
@@ -164,7 +164,7 @@
 
 ### Flux coordinates preserve incompressibility
 
-**Remember:** Carry flux, not velocity, so each region’s outflow survives.
+**Remember:** For a smooth coordinate map F with det DF &gt; 0, the Piola transform of velocity u is det DF(X) · DF(X)⁻¹ u(F(X)), preserving surface flux.
 
 *True by definition.* MSC 76B15 (Water waves, gravity waves; dispersion and scattering, nonlinear interaction). arXiv math.AP, physics.flu-dyn. Level 3: graduate.
 
@@ -182,7 +182,7 @@
 
 ### Wave action survives energy exchange
 
-**Remember:** Divide wave energy by the frequency felt in the moving current.
+**Remember:** Wave action density is wave energy density divided by intrinsic angular frequency, the frequency seen by an observer moving with the local mean current.
 
 *Makes the theorem clean to state or prove.* MSC 76B15 (Water waves, gravity waves; dispersion and scattering, nonlinear interaction). arXiv physics.flu-dyn. Level 3: graduate.
 
@@ -200,7 +200,7 @@
 
 ### Distributional curl locates sheet vorticity
 
-**Remember:** A tangential velocity jump puts vorticity on the sheet itself.
+**Remember:** Distributional vorticity ω of locally integrable velocity u satisfies ⟨ω, φ⟩ = ∫ u · curl φ dV for all smooth compactly supported test fields φ.
 
 *True by definition.* MSC 76B47 (Vortex flows for incompressible inviscid fluids). arXiv physics.flu-dyn. Level 3: graduate.
 
@@ -216,7 +216,7 @@
 
 ### Hodge splitting isolates harmonic flow
 
-**Remember:** Harmonic fields are invisible to both divergence and vorticity.
+**Remember:** On a compact oriented boundaryless Riemannian surface, a smooth tangent field is harmonic when its divergence and curl both vanish.
 
 *Makes the theorem clean to state or prove.* MSC 76B47 (Vortex flows for incompressible inviscid fluids), 58A14. arXiv math.AP, physics.flu-dyn. Level 3: graduate.
 
@@ -234,7 +234,7 @@
 
 ### Velocity one-forms transport vorticity
 
-**Remember:** Differentiate the circulation form and the pressure term vanishes.
+**Remember:** The vorticity two-form is the exterior derivative dν of the velocity one-form ν, whose integral along any curve gives circulation.
 
 *True by definition.* MSC 76B47 (Vortex flows for incompressible inviscid fluids). arXiv math.AP, physics.flu-dyn. Level 3: graduate.
 
@@ -252,7 +252,7 @@
 
 ### Defining the Stokes operator by its energy form gives an eigenfunction basis
 
-**Remember:** A symmetric coercive form on a compactly embedded space gives eigenfunctions.
+**Remember:** On a bounded domain, the Stokes operator A on the L²-closure H of divergence-free H¹₀ fields V satisfies ⟨Au, v⟩ = ∫ ∇u : ∇v for all v ∈ V.
 
 *True by definition.* MSC 76D07 (Stokes and related (Oseen, etc.) flows), 35P05, 35Q30. arXiv math.AP. Level 3: graduate.
 
@@ -268,7 +268,7 @@
 
 ### Minimum dissipation gives unique Stokes velocity
 
-**Remember:** Average two different minimizers and dissipation drops below both.
+**Remember:** Viscous dissipation integrates squared symmetric gradient times positive viscosity, and a Stokes velocity minimizes it among divergence-free fields with equal boundary values.
 
 *True by definition.* MSC 76D07 (Stokes and related (Oseen, etc.) flows), 76M30. arXiv math.AP, physics.flu-dyn. Level 3: graduate.
 
@@ -284,7 +284,7 @@
 
 ### Squire’s rescaling exposes two-dimensional instability
 
-**Remember:** Turn the wave to face the flow and the Reynolds number drops.
+**Remember:** Squire’s transformation maps wave numbers (α &gt; 0, β) to (k, 0) with k = √(α² + β²), keeping complex phase speed and scaling Reynolds number by α/k ≤ 1.
 
 *True by definition.* MSC 76E05 (Parallel shear flows in hydrodynamic stability). arXiv physics.flu-dyn. Level 3: graduate.
 
@@ -302,7 +302,7 @@
 
 ### Geostrophic velocity is constant along rotation axes
 
-**Remember:** Rotation balanced by pressure freezes velocity along the spin axis.
+**Remember:** Velocity u is in geostrophic balance when Coriolis force balances pressure force everywhere: 2Ω × u = −∇p/ρ for angular velocity Ω, pressure p, and density ρ.
 
 *Makes the theorem clean to state or prove.* MSC 76U05 (General theory of rotating fluids). arXiv physics.flu-dyn. Level 3: graduate.
 
@@ -318,7 +318,7 @@
 
 ### Ertel’s vorticity follows compressible air parcels
 
-**Remember:** Dot vorticity with a conserved temperature gradient, then divide by density.
+**Remember:** Ertel’s potential vorticity is ωₐ·∇θ/ρ for density ρ, absolute vorticity ωₐ summing velocity curl and twice frame angular velocity, and conserved potential temperature θ.
 
 *Makes the theorem clean to state or prove.* MSC 76U60 (Geophysical flows). arXiv physics.flu-dyn. Level 3: graduate.
 
@@ -336,7 +336,7 @@
 
 ### Tangential fields make helicity gauge independent
 
-**Remember:** If no field line crosses the boundary, gauge changes cannot alter helicity.
+**Remember:** Magnetic helicity of B is ∫ A·B over a region for any vector potential A with curl A = B, and B is tangent to the boundary when B·n = 0.
 
 *Rules out counterexamples.* MSC 76W05 (Magnetohydrodynamics and electrohydrodynamics). arXiv physics.flu-dyn. Level 3: graduate.
 
@@ -354,7 +354,7 @@
 
 ### Geodesics make pressure a constraint force
 
-**Remember:** Pressure is the constraint force keeping a geodesic volume-preserving.
+**Remember:** A parcel map is a volume-preserving diffeomorphism, and a geodesic path of parcel maps makes the time integral of ½∫\|parcel speed\|² stationary with fixed endpoints.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 76A02 (Foundations of fluid mechanics), 58D05. arXiv physics.flu-dyn. Level 4: research.
 
@@ -372,7 +372,7 @@
 
 ### Wave variables separate propagation directions
 
-**Remember:** Add height and velocity for one wave direction, subtract for the other.
+**Remember:** Wave variables of shallow water are r = (ζ + v)/2 and s = (ζ − v)/2, with scaled height ζ and v = Fμ\[∂ₓψ\] for surface velocity potential ψ and Fourier multiplier Fμ.
 
 *True by definition.* MSC 76B15 (Water waves, gravity waves; dispersion and scattering, nonlinear interaction), 76M45. arXiv math.AP, physics.flu-dyn. Level 4: research.
 
@@ -388,7 +388,7 @@
 
 ### Striated regularity keeps vortex patch boundaries smooth for all time
 
-**Remember:** Smoothness along the boundary travels with the fluid.
+**Remember:** A vortex patch has indicator vorticity on bounded D(t), and striated regularity means differentiating along tangent Hölder field X yields a negative-order Hölder distribution.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 76B47 (Vortex flows for incompressible inviscid fluids), 35Q31, 76B03. arXiv math.AP. Level 4: research.
 
@@ -406,7 +406,7 @@
 
 ### A weighted sum reveals turbulent decay
 
-**Remember:** Weight energy so its viscous loss outpaces vorticity growth.
+**Remember:** For kinematic viscosity ν, the weighted sum adds mean vorticity magnitude to mean squared speed divided by √2 ν so viscous decay outpaces vorticity growth.
 
 *Makes the theorem clean to state or prove.* MSC 76F05 (Isotropic turbulence; homogeneous turbulence). arXiv math.AP, physics.flu-dyn. Level 4: research.
 
@@ -424,7 +424,7 @@
 
 ### Equilibrium variables preserve steady currents
 
-**Remember:** Reconstruct discharge and head, which stay flat over a bumpy bed.
+**Remember:** In 1D shallow water, equilibrium variables are discharge hu and total head b + h + u²/(2g) from depth h, velocity u, bed height b, and gravity g.
 
 *Makes the theorem clean to state or prove.* MSC 76M12 (Finite volume methods applied to problems in fluid mechanics). arXiv math.NA, physics.flu-dyn. Level 4: research.
 
@@ -442,7 +442,7 @@
 
 ### Skew symmetry cancels interior transport
 
-**Remember:** Pair each transport term with its transpose, and only boundary flux remains.
+**Remember:** A transport term is in skew-symmetric form when written as ∂ₓ(AU) + Aᵀ∂ₓU for state U and matrix A, paired with quadratic energy ½∫UᵀU.
 
 *True by definition.* MSC 76N06 (Compressible Navier-Stokes equations). arXiv math.AP, physics.flu-dyn. Level 4: research.
 
@@ -460,7 +460,7 @@
 
 ### Relative energy blocks branching gas flows
 
-**Remember:** Measure the gap from the tangent at the state you track.
+**Remember:** Relative energy between (ρ, u) and (r, v) integrates ρ\|u − v\|²/2 + H(ρ) − H(r) − H′(r)(ρ − r), the gap from internal energy H to its tangent at r.
 
 *Makes the theorem clean to state or prove.* MSC 76N10 (Existence, uniqueness, and regularity theory for compressible fluids and gas dynamics). arXiv math.AP, physics.flu-dyn. Level 4: research.
 
@@ -478,7 +478,7 @@
 
 ### Subtracting surface motion saves derivatives
 
-**Remember:** Subtract the derivative that comes only from moving coordinates.
+**Remember:** The good unknown G = Df − (∂<sub>z</sub> f)Dη corrects the fourth-order tangential derivative Df in flattened coordinates by removing the vertical coordinate map η’s derivative.
 
 *True by definition.* MSC 76N30 (Waves in compressible fluids). arXiv math.AP, physics.flu-dyn. Level 4: research.
 
@@ -496,7 +496,7 @@
 
 ### Pair coordinates isolate collision angles
 
-**Remember:** At fixed center and speed, a collision only changes the angle.
+**Remember:** Pair coordinates of distinct planar velocities v, w are their average (v + w)/2, relative speed \|v − w\|, and the angle θ of v − w.
 
 *Makes the theorem clean to state or prove.* MSC 76P05 (Rarefied gas flows, Boltzmann equation in fluid mechanics). arXiv math.AP, physics.flu-dyn. Level 4: research.
 
@@ -514,7 +514,7 @@
 
 ### Density sorting measures excess energy
 
-**Remember:** Measure energy above the sorted, heaviest-at-bottom state.
+**Remember:** Sorted density rearranges fluid vertically with heaviest at the bottom keeping each density range’s volume, and excess energy is gravitational energy above it.
 
 *Makes the theorem clean to state or prove.* MSC 76S05 (Flows in porous media; filtration; seepage). arXiv math.AP, physics.flu-dyn. Level 4: research.
 
@@ -532,7 +532,7 @@
 
 ### Relative energy controls the incompressible limit
 
-**Remember:** Compare two flows by charging for their difference, not their separate energies.
+**Remember:** Relative energy between (ρ, u, φ) and (v, ψ) integrates ρ\|u − v\|²/2 + \|Λˢ(φ − ψ)\|²/2 + Φ(φ) − Φ(ψ) − Φ′(ψ)(φ − ψ) for convex composition energy Φ and frequency-power multiplier Λˢ.
 
 *Makes the theorem clean to state or prove.* MSC 76T06 (Liquid-liquid two component flows), 76D05. arXiv math.AP, physics.flu-dyn. Level 4: research.
 

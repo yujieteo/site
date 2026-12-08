@@ -1,6 +1,6 @@
 ### Union by size bounds depth
 
-**Remember:** Each time depth increases, the set at least doubles.
+**Remember:** Union by size represents sets as rooted trees and merges two by hanging the smaller tree's root below the larger's, breaking ties either way.
 
 *Rules out counterexamples.* MSC 68P05 (Data structures). arXiv cs.DS. Level 1: early undergraduate.
 
@@ -16,7 +16,7 @@
 
 ### Empty transitions make regular languages closed under concatenation
 
-**Remember:** Jump to the second machine without using an input letter.
+**Remember:** A nondeterministic finite automaton with empty transitions can step without reading a letter, accepting if some run from start reads the whole word to an accepting state.
 
 *True by definition.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 1: early undergraduate.
 
@@ -32,7 +32,7 @@
 
 ### Finite state runs expose the loops in regular languages
 
-**Remember:** A repeated state lets you repeat or skip the letters between its visits.
+**Remember:** A deterministic finite automaton starts at its start state, follows one arrow per letter of a word, and accepts if the final state is accepting.
 
 *True by definition.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 1: early undergraduate.
 
@@ -50,7 +50,7 @@
 
 ### Paired states give regular languages union and intersection
 
-**Remember:** Run both automata together and combine their answers at the end.
+**Remember:** The product of two deterministic finite automata on one alphabet steps state pairs from the start pair by both parts, accepting on either for union or both for intersection.
 
 *True by definition.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 1: early undergraduate.
 
@@ -68,7 +68,7 @@
 
 ### Useful cycles characterize infinite regular languages
 
-**Remember:** An accepting path can repeat any cycle it visits.
+**Remember:** In a finite automaton, a useful state lies on some start-to-accepting path, and the useful subgraph keeps those states and the arrows between them.
 
 *Rules out counterexamples. Confidence: medium.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 1: early undergraduate.
 
@@ -86,7 +86,7 @@
 
 ### Mutual reachability removes cycles
 
-**Remember:** A cycle of groups would be one group.
+**Remember:** A strongly connected component of a directed graph is a maximal mutually reachable vertex set, and condensation merges each into one vertex keeping edges between distinct components.
 
 *True by definition.* MSC 68R10 (Graph theory (including graph drawing) in computer science). arXiv cs.DM, cs.DS. Level 1: early undergraduate.
 
@@ -102,7 +102,7 @@
 
 ### Nonnegative edges settle distances
 
-**Remember:** An extra edge cannot make a path cheaper.
+**Remember:** With nonnegative edge lengths, Dijkstra’s algorithm tracks each vertex’s tentative shortest distance from the source and repeatedly finishes the smallest unfinished one.
 
 *Rules out counterexamples.* MSC 68R10 (Graph theory (including graph drawing) in computer science), 05C85. arXiv cs.DS. Level 1: early undergraduate.
 
@@ -120,7 +120,7 @@
 
 ### Quorum thresholds force read-write overlap
 
-**Remember:** Disjoint groups cannot hold more votes than exist.
+**Remember:** A read or write quorum is a replica group whose positive vote weights reach that operation’s threshold, with read and write thresholds summing above total weight.
 
 *Rules out counterexamples.* MSC 68M14 (Distributed systems), 68M12. arXiv cs.DC. Level 2: later undergraduate.
 
@@ -138,7 +138,7 @@
 
 ### Cartesian trees encode minima
 
-**Remember:** The endpoints’ lowest common ancestor is the smallest entry between them.
+**Remember:** The Cartesian tree of an array of distinct entries is a binary tree whose in-order traversal gives the array and where each parent is smaller than its children.
 
 *True by definition.* MSC 68P05 (Data structures). arXiv cs.DS. Level 2: later undergraduate.
 
@@ -156,7 +156,7 @@
 
 ### Light edges halve subtrees
 
-**Remember:** An unchosen child has a sibling at least as large.
+**Remember:** In a rooted tree, each non-leaf marks one edge to a child with the largest subtree as heavy, and all its other child edges are light.
 
 *True by definition.* MSC 68P05 (Data structures). arXiv cs.DS. Level 2: later undergraduate.
 
@@ -174,7 +174,7 @@
 
 ### Path copying preserves versions
 
-**Remember:** Copy the path, share the branches.
+**Remember:** Path copying keeps nodes immutable with one root per version, updating by copying only the path to the changed node and sharing all off-path branches.
 
 *True by definition.* MSC 68P05 (Data structures). arXiv cs.DS. Level 2: later undergraduate.
 
@@ -192,7 +192,7 @@
 
 ### Random priorities speed treap searches
 
-**Remember:** Priorities choose the root before either side.
+**Remember:** A treap is a binary search tree on keys assigned independent random priorities from one continuous distribution, where each parent has higher priority than its children.
 
 *True by definition.* MSC 68P05 (Data structures). arXiv cs.DS. Level 2: later undergraduate.
 
@@ -210,7 +210,7 @@
 
 ### Reduction makes decision diagrams unique
 
-**Remember:** Skip tests that change nothing and share all identical branches.
+**Remember:** A reduced ordered binary decision diagram tests Boolean variables in a fixed order, keeping only reachable nodes, one terminal per output, distinct children, and unique test-child pairs.
 
 *Rules out counterexamples.* MSC 68P05 (Data structures). arXiv cs.DS, cs.LO. Level 2: later undergraduate.
 
@@ -228,7 +228,7 @@
 
 ### Binary tests certify sorting networks
 
-**Remember:** Threshold an output inversion to get a binary inversion.
+**Remember:** A comparator network is a fixed sequence of comparators on wires, each routing the smaller of two wire values to one wire and the larger to the other.
 
 *Rules out counterexamples.* MSC 68P10 (Searching and sorting), 68W10. arXiv cs.DS. Level 2: later undergraduate.
 
@@ -246,7 +246,7 @@
 
 ### Canonical databases test query containment
 
-**Remember:** Try the second query on the first query’s own facts.
+**Remember:** A Boolean conjunctive query checks if some assignment satisfies all its facts, and its canonical database stores those facts with each variable given a distinct fresh value.
 
 *True by definition.* MSC 68P15 (Database theory). arXiv cs.DB. Level 2: later undergraduate.
 
@@ -264,7 +264,7 @@
 
 ### Join trees make local matching sufficient
 
-**Remember:** A shared column cannot leave the path and reappear later.
+**Remember:** A join tree places one table at each vertex so the tables containing any column form a connected subtree, and rows match across an edge when agreeing on shared columns.
 
 *Rules out counterexamples.* MSC 68P15 (Database theory). arXiv cs.DB. Level 2: later undergraduate.
 
@@ -282,7 +282,7 @@
 
 ### Positive rule closure preserves answers
 
-**Remember:** Adding facts can only make more positive premises true.
+**Remember:** A positive Datalog program requires only present, never absent, facts in rule premises, and its answers form the smallest rule-closed input superset built by firing satisfied rules.
 
 *Rules out counterexamples.* MSC 68P15 (Database theory). arXiv cs.DB, cs.AI. Level 2: later undergraduate.
 
@@ -298,7 +298,7 @@
 
 ### Row swaps make joins lossless
 
-**Remember:** If rows can swap their values, joining the projections adds nothing.
+**Remember:** On columns X, Y, Z, the multivalued dependency X ↠ Y holds when rows (x, y, z) and (x, y′, z′) imply row (x, y, z′), meaning rows agreeing on X can swap their Z values.
 
 *Rules out counterexamples.* MSC 68P15 (Database theory). arXiv cs.DB. Level 2: later undergraduate.
 
@@ -316,7 +316,7 @@
 
 ### Determinism defeats chosen-message secrecy
 
-**Remember:** If anyone can recompute the ciphertext, anyone can check a guess.
+**Remember:** Deterministic public-key encryption fixes one ciphertext per key and message; chosen-message secrecy caps efficient guesses on two chosen equal-length inputs at negligibly over 1/2.
 
 *True by definition.* MSC 68P25 (Data encryption (aspects in computer science)), 94A60. arXiv cs.CR. Level 2: later undergraduate.
 
@@ -334,7 +334,7 @@
 
 ### A read-only input tape makes logarithmic space a meaningful class
 
-**Remember:** Do not charge a machine for merely reading its input.
+**Remember:** A language is in L when a deterministic Turing machine decides length-n inputs using an uncounted read-only input tape and O(log(n+2)) work-tape cells.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 68Q15 (Complexity classes (hierarchies, relations among complexity classes, etc.)), 68Q04. arXiv cs.CC. Level 2: later undergraduate.
 
@@ -350,7 +350,7 @@
 
 ### Short certificates prove closure of NP under Kleene star
 
-**Remember:** Split the word and certify each piece.
+**Remember:** A language is in NP when a polynomial-time verifier accepts a word w exactly when accompanied by a certificate of length at most p(\|w\|) for some polynomial p.
 
 *True by definition.* MSC 68Q15 (Complexity classes (hierarchies, relations among complexity classes, etc.)). arXiv cs.CC. Level 2: later undergraduate.
 
@@ -366,7 +366,7 @@
 
 ### One NP-complete problem decides whether P equals NP
 
-**Remember:** An NP-complete problem is as hard as all of NP at once.
+**Remember:** A problem C is NP-complete if C is in NP and every problem in NP reduces to C by a polynomial-time map preserving instance answers.
 
 *True by definition.* MSC 68Q17 (Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)), 68Q15. arXiv cs.CC. Level 2: later undergraduate.
 
@@ -384,7 +384,7 @@
 
 ### Binary grammar rules fix the length of every nonempty derivation
 
-**Remember:** One rule per letter and one fewer split.
+**Remember:** In Chomsky normal form, every rule sends a variable to two variables or one letter, except the start variable may yield the empty word if it never appears on a right side.
 
 *True by definition.* MSC 68Q42 (Grammars and rewriting systems), 68Q45. arXiv cs.FL. Level 2: later undergraduate.
 
@@ -402,7 +402,7 @@
 
 ### Chomsky normal form forces repeated symbols along long derivation paths
 
-**Remember:** Many leaves in a binary tree force a long path.
+**Remember:** A grammar is in Chomsky normal form if each rule turns one placeholder into two placeholders or one letter, except the start placeholder may yield the empty word if on no right side.
 
 *True by definition. Confidence: medium.* MSC 68Q42 (Grammars and rewriting systems), 68Q45. arXiv cs.FL. Level 2: later undergraduate.
 
@@ -420,7 +420,7 @@
 
 ### Context-free grammars show context-free languages admit union, concatenation and star
 
-**Remember:** A fresh start symbol joins grammars without mixing their rules.
+**Remember:** A context-free grammar has finitely many rules replacing one variable by letters and variables, and its language is all letter strings reachable step by step from its start variable.
 
 *True by definition.* MSC 68Q42 (Grammars and rewriting systems), 68Q45. arXiv cs.FL. Level 2: later undergraduate.
 
@@ -436,7 +436,7 @@
 
 ### Leftmost expansion keeps grammar ambiguity from counting rule orders
 
-**Remember:** Fix the expansion order so one parse tree counts once.
+**Remember:** A leftmost derivation always expands the leftmost remaining variable, choosing only which rule to apply, while a parse tree records each variable’s rule and ordered children.
 
 *Rules out counterexamples.* MSC 68Q42 (Grammars and rewriting systems), 68Q45. arXiv cs.FL. Level 2: later undergraduate.
 
@@ -452,7 +452,7 @@
 
 ### Productive variables make grammar emptiness decidable
 
-**Remember:** Mark a variable once it has a rule that can finish.
+**Remember:** A productive variable derives some possibly empty string of letters, found by repeatedly marking variables with a rule of only letters and marked variables on its right.
 
 *True by definition.* MSC 68Q42 (Grammars and rewriting systems), 68Q45. arXiv cs.FL. Level 2: later undergraduate.
 
@@ -468,7 +468,7 @@
 
 ### Reversing grammar rules reverses context-free languages
 
-**Remember:** Read each rule backwards to read the generated words backwards.
+**Remember:** The reversed grammar of a context-free grammar keeps the same variables and start variable while reversing the right side of every rule.
 
 *True by definition. Confidence: medium.* MSC 68Q42 (Grammars and rewriting systems), 68Q45. arXiv cs.FL. Level 2: later undergraduate.
 
@@ -484,7 +484,7 @@
 
 ### A finite length bound makes regular language equivalence decidable
 
-**Remember:** A shortest disagreement never visits the same pair twice.
+**Remember:** The product of m- and n-state deterministic finite automata over one alphabet tracks mn state pairs, and a disagreement word ends at a pair with exactly one accepting state.
 
 *True by definition. Confidence: medium.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 2: later undergraduate.
 
@@ -502,7 +502,7 @@
 
 ### A zero threshold turns probabilities into reachability
 
-**Remember:** At zero, one positive path is enough.
+**Remember:** A finite probabilistic automaton uses a start distribution and stochastic matrices, multiplying path probabilities so threshold zero accepts words with positive accepting-path total.
 
 *True by definition.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 2: later undergraduate.
 
@@ -520,7 +520,7 @@
 
 ### Binary grammar rules make context-free membership a finite search
 
-**Remember:** To match two variables, split the input into two shorter words.
+**Remember:** A grammar is in Chomsky normal form if each rule turns one variable into two variables or one letter, except the start variable may yield the empty word if never on a right side.
 
 *True by definition.* MSC 68Q45 (Formal languages and automata), 68Q42. arXiv cs.FL. Level 2: later undergraduate.
 
@@ -538,7 +538,7 @@
 
 ### Complete deterministic automata recognize complements by swapping accepting states
 
-**Remember:** Each word has one run, so swap accepting and rejecting states.
+**Remember:** A complete deterministic finite automaton has exactly one next state per state and letter, giving each word one run from the start state, accepting when ending in an accepting state.
 
 *True by definition.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 2: later undergraduate.
 
@@ -556,7 +556,7 @@
 
 ### Deterministic automata keep right quotients regular even by arbitrary languages
 
-**Remember:** Keep the transitions and choose new accepting states.
+**Remember:** The right quotient L / K consists of all prefixes u that some word v ∈ K completes to a word uv ∈ L.
 
 *True by definition. Confidence: medium.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 2: later undergraduate.
 
@@ -572,7 +572,7 @@
 
 ### Deterministic paths make regular word counts rational
 
-**Remember:** One path per word makes matrix powers count words.
+**Remember:** The transition count matrix M of a deterministic finite automaton has entry Mᵢⱼ counting the letters that send state i to state j.
 
 *True by definition.* MSC 68Q45 (Formal languages and automata), 05A15. arXiv cs.FL. Level 2: later undergraduate.
 
@@ -588,7 +588,7 @@
 
 ### Deterministic stack machines make complementation possible
 
-**Remember:** One finished run gives one answer to flip.
+**Remember:** A deterministic pushdown automaton reads letters using a top-accessible stack with at most one move per situation, and the languages it accepts are deterministic context-free.
 
 *Rules out counterexamples.* MSC 68Q45 (Formal languages and automata), 68Q42. arXiv cs.FL. Level 2: later undergraduate.
 
@@ -604,7 +604,7 @@
 
 ### Epsilon closure removes empty moves without adding states
 
-**Remember:** Fold empty moves into the next letter or the final acceptance check.
+**Remember:** The epsilon closure of a state is the set of states reachable from it by empty moves alone, including the state itself.
 
 *True by definition.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 2: later undergraduate.
 
@@ -620,7 +620,7 @@
 
 ### Keeping grammar variables on one side preserves regularity
 
-**Remember:** One variable at the right end is the automaton’s current state.
+**Remember:** A strictly right-linear grammar allows only rules A → aB, A → a, and A → ε for variables A, B, letter a, and empty word ε, while strictly left-linear uses A → Ba in place of A → aB.
 
 *Rules out counterexamples.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 2: later undergraduate.
 
@@ -636,7 +636,7 @@
 
 ### Leftmost derivations turn grammars into stack machines
 
-**Remember:** The stack holds the unmatched rest of the leftmost derivation.
+**Remember:** A leftmost derivation always expands the first remaining variable of a context-free grammar, while a pushdown automaton is a finite-state machine with a top-accessible stack.
 
 *True by definition.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 2: later undergraduate.
 
@@ -654,7 +654,7 @@
 
 ### Matched stack operations become context-free grammar rules
 
-**Remember:** One variable accounts for everything above one fixed stack level.
+**Remember:** For a pushdown automaton, a stack-equipped finite-state machine, variable \[p,A,q\] generates the inputs read by runs from p to q that remove A without touching the stack below it.
 
 *Makes the theorem clean to state or prove.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 2: later undergraduate.
 
@@ -672,7 +672,7 @@
 
 ### Nondeterministic automata recognize reversed regular languages by reversing transitions
 
-**Remember:** Reverse every arrow and swap the start and accepting states.
+**Remember:** A nondeterministic finite automaton allows multiple start states and same-letter arrows, accepting words read along a start-to-accept path.
 
 *True by definition.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 2: later undergraduate.
 
@@ -688,7 +688,7 @@
 
 ### Path languages turn finite automata into regular expressions
 
-**Remember:** Allow one more middle state; its return trips become a star.
+**Remember:** With states 1 to n and 0 ≤ k ≤ n, the path language R(p,q,k) collects words read from p to q with all intermediate states in 1 to k.
 
 *Makes the theorem clean to state or prove.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 2: later undergraduate.
 
@@ -706,7 +706,7 @@
 
 ### Pushdown automata keep intersections with regular languages context-free
 
-**Remember:** Put the finite automaton in the control and keep the stack.
+**Remember:** A nondeterministic pushdown automaton pairs finite control with one stack, reading 0 or 1 letter by state and top, and accepts if a full run ends in an accepting state.
 
 *True by definition.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 2: later undergraduate.
 
@@ -722,7 +722,7 @@
 
 ### Regular expressions make letter substitution preserve regularity
 
-**Remember:** Swap each letter for a word; keep every operation.
+**Remember:** A string homomorphism maps each letter to a fixed, possibly empty word with h(uv) = h(u)h(v), swapping letter expressions while keeping union, concatenation, and star.
 
 *True by definition.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 2: later undergraduate.
 
@@ -738,7 +738,7 @@
 
 ### Regular expressions make regular languages closed under Kleene star
 
-**Remember:** Star is one of the rules for building expressions.
+**Remember:** Regular languages come from regular expressions built from the empty language and single letters using union, concatenation, and 0-or-more-word Kleene star.
 
 *True by definition.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 2: later undergraduate.
 
@@ -754,7 +754,7 @@
 
 ### Sets of reachable states make nondeterministic automata deterministic
 
-**Remember:** Track all possible states as one definite set.
+**Remember:** The subset machine of an NFA uses sets of states, starts at the initial set, steps to the union of letter destinations, and accepts sets containing an accepting state.
 
 *True by definition.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 2: later undergraduate.
 
@@ -770,7 +770,7 @@
 
 ### The Nerode relation makes regularity a finite-index condition
 
-**Remember:** Two prefixes are equal when no ending tells them apart.
+**Remember:** Two strings x and y are Nerode equivalent for a language L when for every ending z, xz ∈ L exactly when yz ∈ L.
 
 *True by definition.* MSC 68Q45 (Formal languages and automata), 68Q70. arXiv cs.FL. Level 2: later undergraduate.
 
@@ -788,7 +788,7 @@
 
 ### The semantic Brzozowski derivative makes derivatives along words compose
 
-**Remember:** Removing u and then v removes uv.
+**Remember:** The derivative of a language L after a word u is the set of all words w such that uw ∈ L.
 
 *True by definition.* MSC 68Q45 (Formal languages and automata), 68Q70. arXiv cs.FL. Level 2: later undergraduate.
 
@@ -806,7 +806,7 @@
 
 ### Useful binary grammar rules make language finiteness decidable
 
-**Remember:** A useful cycle in a binary grammar keeps adding letters.
+**Remember:** Binary form uses two-variable, letter, or unreferenced-start empty rules; useful variables appear in start-to-word derivations, and useful A → BC or A → CB rules add A → B.
 
 *Rules out counterexamples.* MSC 68Q45 (Formal languages and automata), 68Q42. arXiv cs.FL. Level 2: later undergraduate.
 
@@ -822,7 +822,7 @@
 
 ### The least submonoid definition gives induction for word repetition
 
-**Remember:** A set closed under joining already contains every repetition.
+**Remember:** The star of a language L is the smallest set containing L and the empty word, closed under joining words.
 
 *True by definition.* MSC 68Q70 (Algebraic theory of languages and automata), 68Q45. arXiv cs.FL. Level 2: later undergraduate.
 
@@ -838,7 +838,7 @@
 
 ### Disjoint blocks reverse independently
 
-**Remember:** Blocks never overlap, so undo each block on its own.
+**Remember:** A block cellular automaton partitions any finite-alphabet grid into disjoint same-shape finite blocks each step, updating each independently by one block rule.
 
 *True by definition.* MSC 68Q80 (Cellular automata (computational aspects)). arXiv nlin.CG. Level 2: later undergraduate.
 
@@ -856,7 +856,7 @@
 
 ### Shift polynomials generate Rule 90 patterns
 
-**Remember:** One step multiplies by x plus x inverse.
+**Remember:** Rule 90 sets each bit on ℤ to its neighbors' mod-2 sum, and the shift polynomial ∑<sub>i∈ℤ</sub> bᵢxⁱ over the two-element field encodes finitely many live bits.
 
 *True by definition.* MSC 68Q80 (Cellular automata (computational aspects)). arXiv nlin.CG. Level 2: later undergraduate.
 
@@ -874,7 +874,7 @@
 
 ### Real time excludes stale reads
 
-**Remember:** A finished write comes before a later read.
+**Remember:** A completed register history is linearizable if one total order respects finished-before-started order and makes each read match the latest prior write or initial value.
 
 *Rules out counterexamples.* MSC 68Q85 (Models and methods for concurrent and distributed computing (process algebras, bisimulation, transition nets, etc.)). arXiv cs.DC. Level 2: later undergraduate.
 
@@ -892,7 +892,7 @@
 
 ### Boundary relations stack strips
 
-**Remember:** Match the shared boundary to stack two strips.
+**Remember:** For unrotated colored-edge tiles matching neighbors, the row relation links bottom a to top b of a doubly infinite row, and composition relates a to c via a R b and b S c.
 
 *True by definition.* MSC 68R05 (Combinatorics in computer science), 05B45. arXiv cs.DM. Level 2: later undergraduate.
 
@@ -910,7 +910,7 @@
 
 ### Augmenting paths test maximum matchings
 
-**Remember:** An alternating path between two free vertices adds one edge.
+**Remember:** For a matching of disjoint edges, an augmenting path is a distinct-vertex path between two unmatched vertices alternating outside and inside the matching.
 
 *Makes the theorem clean to state or prove.* MSC 68R10 (Graph theory (including graph drawing) in computer science). arXiv cs.DM, cs.DS. Level 2: later undergraduate.
 
@@ -926,7 +926,7 @@
 
 ### Layered walks test divisibility
 
-**Remember:** Each step moves up one layer, so layers count length modulo k.
+**Remember:** In a finite strongly connected digraph with a cycle, the period is the cycle-length gcd, and the k-layer graph copies vertices to (v,i) mod k with edges (u,i)→(v,i+1).
 
 *Makes the theorem clean to state or prove.* MSC 68R10 (Graph theory (including graph drawing) in computer science), 05C20. arXiv cs.DM, cs.DS. Level 2: later undergraduate.
 
@@ -944,7 +944,7 @@
 
 ### Reweighting preserves shortest paths
 
-**Remember:** The middle potentials cancel.
+**Remember:** A vertex potential h on a weighted finite digraph reweights each edge weight w(u,v) to w(u,v) + h(u) − h(v).
 
 *True by definition.* MSC 68R10 (Graph theory (including graph drawing) in computer science), 05C85. arXiv cs.DS. Level 2: later undergraduate.
 
@@ -962,7 +962,7 @@
 
 ### Twin classes replace sets with counts
 
-**Remember:** Twins can swap freely, so only counts per class matter.
+**Remember:** In a finite simple graph, twins share neighbors outside their pair, a pattern marks the indexed sets holding a vertex, and counts tally each pattern per maximal twin class.
 
 *True by definition. Confidence: medium.* MSC 68R10 (Graph theory (including graph drawing) in computer science), 05C85. arXiv cs.DM, cs.DS. Level 2: later undergraduate.
 
@@ -980,7 +980,7 @@
 
 ### Mechanical Sturmian words are balanced because their block sums telescope
 
-**Remember:** Count the ones in a block by subtracting two floors.
+**Remember:** A Sturmian word is the binary sequence with nth letter ⌊(n+1)θ + x⌋ − ⌊nθ + x⌋, or the same with ceilings, for irrational θ ∈ (0, 1) and real x.
 
 *True by definition. Confidence: medium.* MSC 68R15 (Combinatorics on words), 37B10. arXiv math.CO, math.DS. Level 2: later undergraduate.
 
@@ -998,7 +998,7 @@
 
 ### Consistent heuristics prevent reopening
 
-**Remember:** Consistency means every reweighted edge still has nonnegative cost.
+**Remember:** A remaining-cost heuristic h is consistent when h(goal) = 0 and h(u) ≤ c(u,v) + h(v) on every edge u→v, while A\* expands a vertex minimizing known cost plus h.
 
 *Rules out counterexamples.* MSC 68T20 (Problem solving in the context of artificial intelligence (heuristics, search strategies, etc.)). arXiv cs.AI. Level 2: later undergraduate.
 
@@ -1016,7 +1016,7 @@
 
 ### Stable models reject circular support
 
-**Remember:** A loop cannot start a derivation without a seed.
+**Remember:** In a finite variable-free single-head logic program, I is a stable model when it is the least set closed under the reduct dropping “not a” rules for a ∈ I and erasing other negations.
 
 *Rules out counterexamples.* MSC 68T27 (Logic in artificial intelligence), 68T30. arXiv cs.AI. Level 2: later undergraduate.
 
@@ -1032,7 +1032,7 @@
 
 ### Moral graphs make blankets symmetric
 
-**Remember:** If I am your neighbor, you are mine.
+**Remember:** In a Bayesian network, a graphical Markov blanket is a vertex's parents, children, and co-parents, while the moral graph links common-child parents and drops directions.
 
 *True by definition.* MSC 68T37 (Reasoning under uncertainty in the context of artificial intelligence). arXiv cs.AI. Level 2: later undergraduate.
 
@@ -1050,7 +1050,7 @@
 
 ### Coefficients test higher-order monotonicity
 
-**Remember:** Read the sign from the highest coefficient.
+**Remember:** With k ≥ 1, k+1 distinct-x planar points are positive if a k-times differentiable fit has kth derivative ≥ 0 on their span, with a unique degree ≤ k interpolating polynomial.
 
 *True by definition. Confidence: medium.* MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)), 52C35. arXiv cs.CG. Level 2: later undergraduate.
 
@@ -1068,7 +1068,7 @@
 
 ### Difference sets turn clearance into distance
 
-**Remember:** The shortest difference vector is the clearance between the shapes.
+**Remember:** The difference set of shapes A and B consists of all vectors a − b with a ∈ A and b ∈ B, each having length equal to the distance from a to b.
 
 *True by definition.* MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)), 52B55. arXiv cs.CG, cs.GR. Level 2: later undergraduate.
 
@@ -1086,7 +1086,7 @@
 
 ### Half edges encode rotation around vertices
 
-**Remember:** Cross the edge, then step along the next face.
+**Remember:** For an oriented mesh with two faces per edge and one ring per vertex, a half-edge structure splits edges into opposite face half edges storing reverse twin and next face-loop edge.
 
 *True by definition. Confidence: medium.* MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)), 68P05. arXiv cs.GR, cs.CG. Level 2: later undergraduate.
 
@@ -1102,7 +1102,7 @@
 
 ### Lower envelopes give power diagrams
 
-**Remember:** Subtract the common square, then compare only planes.
+**Remember:** Given finitely many centers c with real weights w, a center's power at x is \|x − c\|² − w, and its power cell holds all points where its power is smallest, ties included.
 
 *True by definition.* MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)). arXiv cs.CG. Level 2: later undergraduate.
 
@@ -1120,7 +1120,7 @@
 
 ### Minimum trees need empty disks
 
-**Remember:** A point inside the disk offers a shorter replacement.
+**Remember:** In the Gabriel graph of a finite planar point set, p and q are adjacent exactly when the closed disk of diameter pq holds no third point.
 
 *Rules out counterexamples.* MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)). arXiv cs.CG. Level 2: later undergraduate.
 
@@ -1138,7 +1138,7 @@
 
 ### Minkowski optimization queries add
 
-**Remember:** Maximize separately, then add the points.
+**Remember:** The Minkowski sum of nonempty polytopes P₁,…,Pᵣ in one space is all sums p₁+⋯+pᵣ with pᵢ ∈ Pᵢ, over which any linear f splits additively.
 
 *True by definition.* MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)), 52B55. arXiv cs.CG. Level 2: later undergraduate.
 
@@ -1156,7 +1156,7 @@
 
 ### Plane equations transform normals
 
-**Remember:** Apply the inverse map to the input of the plane equation.
+**Remember:** A normal covector is a nonzero linear functional vanishing on a plane's tangents via nᵀv = 0, and an invertible map A gives a transported plane holding at Av just when nᵀv = 0.
 
 *True by definition.* MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)). arXiv cs.GR. Level 2: later undergraduate.
 
@@ -1172,7 +1172,7 @@
 
 ### Turn signs order rays
 
-**Remember:** From a hull corner, every turn compares two rays.
+**Remember:** For labelled planar points with no three collinear, order type records each triple's turn direction, and hull vertices are corners of their smallest convex superset.
 
 *Rules out counterexamples.* MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)), 52C35. arXiv cs.CG. Level 2: later undergraduate.
 
@@ -1190,7 +1190,7 @@
 
 ### Recursive spline bases localize control edits
 
-**Remember:** Each degree adds one knot span to a basis function’s reach.
+**Remember:** For nondecreasing knots tᵢ, B-splines start with Nᵢ,₀ = 1 on \[tᵢ,tᵢ₊₁), blend adjacent lower-degree splines by knot fractions dropping zero denominators, and build ∑ᵢ Nᵢ,ₚ(x)Pᵢ.
 
 *True by definition.* MSC 68U07 (Computer science aspects of computer-aided design), 68U05. arXiv cs.GR. Level 2: later undergraduate.
 
@@ -1209,7 +1209,7 @@
 
 ### Containment makes erosions compose
 
-**Remember:** Fit the probe twice, or fit the sum once.
+**Remember:** Eroding a shape A by a probe B keeps all translations x where x + B lies completely inside A.
 
 *True by definition.* MSC 68U10 (Computing methodologies for image processing). arXiv cs.CV. Level 2: later undergraduate.
 
@@ -1225,7 +1225,7 @@
 
 ### Arithmetic maps commute with dynamic programming
 
-**Remember:** Preserve the arithmetic and you preserve the calculation.
+**Remember:** A dynamic-programming calculation builds an expression from edge weights using two operations, and an arithmetic-preserving map preserves both operations and their identities.
 
 *True by definition.* MSC 68W05 (Nonnumerical algorithms), 05C85. arXiv cs.DS. Level 2: later undergraduate.
 
@@ -1243,7 +1243,7 @@
 
 ### Live frontiers bound memory
 
-**Remember:** Keep only the earlier values that some later calculation still needs.
+**Remember:** In an input-before-use calculation order, live values at a point are earlier results needed later, and frontier width is the largest live-value count.
 
 *True by definition. Confidence: medium.* MSC 68W05 (Nonnumerical algorithms), 68W40. arXiv cs.DS. Level 2: later undergraduate.
 
@@ -1261,7 +1261,7 @@
 
 ### Matchings test cuckoo placements
 
-**Remember:** Every group of keys needs at least as many slots.
+**Remember:** A cuckoo placement matches each key to its own slot in the allowed-slot bipartite graph, splitting multi-key locations into slots and linking any overflow slots to every key.
 
 *Makes the theorem clean to state or prove.* MSC 68W05 (Nonnumerical algorithms), 05C85. arXiv cs.DS. Level 2: later undergraduate.
 
@@ -1279,7 +1279,7 @@
 
 ### Residual reachability certifies maximum flow
 
-**Remember:** No residual path means the reachable side is a full cut.
+**Remember:** A feasible flow obeys 0 ≤ f ≤ c and conserves flow outside source and sink, with positive residual edges c − f forward and f backward.
 
 *True by definition.* MSC 68W05 (Nonnumerical algorithms). arXiv cs.DS. Level 2: later undergraduate.
 
@@ -1297,7 +1297,7 @@
 
 ### Lamport timestamps extend causal order
 
-**Remember:** Advance past both clocks when a message arrives.
+**Remember:** Lamport timestamps rise strictly along each process and, at a receipt, exceed both the previous local timestamp and the message’s.
 
 *True by definition.* MSC 68W15 (Distributed algorithms), 68M14. arXiv cs.DC. Level 2: later undergraduate.
 
@@ -1315,7 +1315,7 @@
 
 ### Vector clocks detect causality
 
-**Remember:** Each coordinate counts how much of that process you have heard.
+**Remember:** The vector clock of an event counts each process’s events in the causal history generated by local order and send-to-receipt links.
 
 *True by definition.* MSC 68W15 (Distributed algorithms). arXiv cs.DC. Level 2: later undergraduate.
 
@@ -1333,7 +1333,7 @@
 
 ### Random minima measure set overlap
 
-**Remember:** The two sets agree when the union’s first element is shared.
+**Remember:** Each nonempty set’s first element in a uniformly random universe order represents it, and Jaccard similarity is \|A ∩ B\| / \|A ∪ B\|.
 
 *True by definition.* MSC 68W20 (Randomized algorithms), 68W25. arXiv cs.DS. Level 2: later undergraduate.
 
@@ -1351,7 +1351,7 @@
 
 ### Universal hashing bounds collisions
 
-**Remember:** Any two keys collide with chance at most one over m.
+**Remember:** A universal family of maps to m bins sends any two distinct keys to the same bin with probability at most 1/m under a uniform choice.
 
 *True by definition.* MSC 68W20 (Randomized algorithms). arXiv cs.DS. Level 2: later undergraduate.
 
@@ -1369,7 +1369,7 @@
 
 ### Metric tours admit shortcuts
 
-**Remember:** Skip a repeat without paying more.
+**Remember:** In the metric traveling salesman problem, edge costs are distances in a finite metric space, so u → w never costs more than u → v → w.
 
 *Rules out counterexamples.* MSC 68W25 (Approximation algorithms). arXiv cs.DS. Level 2: later undergraduate.
 
@@ -1387,7 +1387,7 @@
 
 ### End markers make rotation sorting reversible
 
-**Remember:** Use one unique marker to recover the start of a circular string.
+**Remember:** The Burrows–Wheeler transform appends a unique end marker, sorts all cyclic rotations of the string, and keeps the last column.
 
 *Rules out counterexamples.* MSC 68W32 (Algorithms on strings), 68R15. arXiv cs.DS. Level 2: later undergraduate.
 
@@ -1403,7 +1403,7 @@
 
 ### Neighboring suffixes reveal shared prefixes
 
-**Remember:** The shared prefix of two suffixes is the smallest neighbor value between.
+**Remember:** Sorting all suffixes in dictionary order, the longest-common-prefix array stores the common prefix length of each adjacent pair.
 
 *True by definition.* MSC 68W32 (Algorithms on strings), 68R15. arXiv cs.DS. Level 2: later undergraduate.
 
@@ -1421,7 +1421,7 @@
 
 ### Sorted suffixes group pattern matches
 
-**Remember:** A pattern occurs exactly where it begins a suffix.
+**Remember:** A suffix array orders a string’s suffix starting positions according to the dictionary order of the suffixes.
 
 *True by definition.* MSC 68W32 (Algorithms on strings), 68R15. arXiv cs.DS. Level 2: later undergraduate.
 
@@ -1439,7 +1439,7 @@
 
 ### Suffix links list ending matches
 
-**Remember:** Follow shorter endings to report every word that ends here.
+**Remember:** In a word-marked prefix tree of nonempty dictionary words, each nonroot node’s suffix link points to its longest proper suffix in the tree.
 
 *True by definition.* MSC 68W32 (Algorithms on strings), 68R15. arXiv cs.DS. Level 2: later undergraduate.
 
@@ -1457,7 +1457,7 @@
 
 ### Potential changes cancel
 
-**Remember:** The intermediate potentials cancel.
+**Remember:** Assigning a potential number to each state makes an operation’s amortized cost its actual cost plus the change in potential.
 
 *True by definition.* MSC 68W40 (Analysis of algorithms). arXiv cs.DS. Level 2: later undergraduate.
 
@@ -1473,7 +1473,7 @@
 
 ### Linearizability can be checked separately
 
-**Remember:** Order each object inside real time, then merge the orders.
+**Remember:** A completed history is linearizable when one serial order gives specified object results and preserves finish-before-start order.
 
 *Makes the theorem clean to state or prove.* MSC 68M14 (Distributed systems), 68W15. arXiv cs.DC. Level 3: graduate.
 
@@ -1491,7 +1491,7 @@
 
 ### Precise definitions turned Brewer's CAP conjecture into a theorem
 
-**Remember:** Cut the network, and each node must choose: answer, or stay consistent.
+**Remember:** Consistency puts register operations in real-time latest-write order, availability answers working nodes, and partition tolerance keeps both when two groups lose all messages.
 
 *Makes the theorem clean to state or prove.* MSC 68M14 (Distributed systems), 68P15. arXiv cs.DC, cs.DB. Level 3: graduate.
 
@@ -1509,7 +1509,7 @@
 
 ### Replica joins ignore order
 
-**Remember:** Merge by taking the least state above both.
+**Remember:** Replica states form a partial order from a least initial state where local updates move up and merges take the least upper bound, their join.
 
 *True by definition.* MSC 68M14 (Distributed systems). arXiv cs.DC. Level 3: graduate.
 
@@ -1527,7 +1527,7 @@
 
 ### Intrinsically typed terms make type preservation hold by construction
 
-**Remember:** Each step lives inside one type’s terms, so types cannot change.
+**Remember:** Intrinsically typed terms live in families Term(Γ, A) built by typed constructors, with reduction relating terms inside the same family.
 
 *True by definition.* MSC 68N15 (Theory of programming languages), 03B38. arXiv cs.PL, cs.LO. Level 3: graduate.
 
@@ -1545,7 +1545,7 @@
 
 ### Polymorphism only at let keeps type inference decidable
 
-**Remember:** Let-bound names may be polymorphic; lambda parameters never are.
+**Remember:** In Hindley–Milner, only let generalizes variables not free in the environment, while uses instantiate to monotypes and lambda parameters keep one.
 
 *Rules out counterexamples.* MSC 68N15 (Theory of programming languages), 03B38. arXiv cs.PL, cs.LO. Level 3: graduate.
 
@@ -1564,7 +1564,7 @@
 
 ### Progress and preservation turn type safety into two inductive lemmas
 
-**Remember:** Never stuck now, and still well typed after each step.
+**Remember:** Progress means every closed well-typed program is a value or can step, and preservation means every step keeps a well-typed program’s type.
 
 *Makes the theorem clean to state or prove.* MSC 68N15 (Theory of programming languages), 03B38. arXiv cs.PL, cs.LO. Level 3: graduate.
 
@@ -1582,7 +1582,7 @@
 
 ### The value restriction keeps polymorphic references from breaking type safety
 
-**Remember:** Only values, which run no effects, may get polymorphic types.
+**Remember:** The ML value restriction makes a let-bound name polymorphic only if bound to a syntactic value: a variable, constant, function, or immutable constructor of values.
 
 *Rules out counterexamples.* MSC 68N15 (Theory of programming languages), 03B38. arXiv cs.PL, cs.LO. Level 3: graduate.
 
@@ -1600,7 +1600,7 @@
 
 ### Defining the least Herbrand model as an intersection makes it test consequences
 
-**Remember:** Keep only the ground facts true in every term model.
+**Remember:** For definite Horn clauses, where conjunctions imply one atom, the least Herbrand model holds the ground atoms true in every ground-term Herbrand model.
 
 *True by definition.* MSC 68N17 (Logic programming), 03B70, 03C05. arXiv cs.LO, math.LO. Level 3: graduate.
 
@@ -1618,7 +1618,7 @@
 
 ### Continuation-passing form makes call-by-name and call-by-value agree on closed terms
 
-**Remember:** Arguments are already values, so when to evaluate them never matters.
+**Remember:** In restricted continuation-passing form, every application’s argument is a variable or lambda abstraction, and functions pass results to a continuation.
 
 *True by definition.* MSC 68N18 (Functional programming and lambda calculus), 68Q55. arXiv cs.PL, cs.LO. Level 3: graduate.
 
@@ -1638,7 +1638,7 @@
 
 ### The monoidal definition of applicative functors makes their composites applicative
 
-**Remember:** Pair the outer effects first, then the inner effects.
+**Remember:** An applicative functor F on sets pairs a unit in F(1) with a natural map F(A) × F(B) → F(A × B) obeying left/right unit and associativity laws.
 
 *True by definition.* MSC 68N18 (Functional programming and lambda calculus), 18M05. arXiv cs.PL, math.CT. Level 3: graduate.
 
@@ -1656,7 +1656,7 @@
 
 ### Sampled catalogs save searches
 
-**Remember:** Sample every second entry, so each link lands within one step.
+**Remember:** Fractional cascading copies every second entry from each augmented sorted list backward, linking every item to the first ≥ value in its original and next lists.
 
 *True by definition.* MSC 68P10 (Searching and sorting). arXiv cs.DS. Level 3: graduate.
 
@@ -1674,7 +1674,7 @@
 
 ### Universal models test conjunctive queries
 
-**Remember:** Map the witnesses from one model into every model.
+**Remember:** A universal model contains the database, satisfies the rules, and maps into every model while preserving facts and fixing named values.
 
 *True by definition.* MSC 68P15 (Database theory), 68T30. arXiv cs.DB, cs.AI. Level 3: graduate.
 
@@ -1692,7 +1692,7 @@
 
 ### Ciphertext integrity strengthens privacy
 
-**Remember:** Forgeries fail, so decryption only tells you what you already know.
+**Remember:** Ciphertext integrity means an efficient attacker querying encryptions has negligible chance of forging a fresh ciphertext accepted by decryption.
 
 *Rules out counterexamples.* MSC 68P25 (Data encryption (aspects in computer science)), 94A60. arXiv cs.CR. Level 3: graduate.
 
@@ -1710,7 +1710,7 @@
 
 ### Defining differential privacy by a probability ratio makes it compose
 
-**Remember:** One person changes any output probability by at most a factor exp(ε).
+**Remember:** A randomized mechanism M is ε-differentially private when Pr\[M(D) ∈ S\] ≤ exp(ε) Pr\[M(D′) ∈ S\] for every measurable S and one-record-apart D, D′.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 68P27 (Privacy of data). arXiv cs.CR, stat.ME. Level 3: graduate.
 
@@ -1728,7 +1728,7 @@
 
 ### Privacy curves compare testing risks
 
-**Remember:** Each prior’s best test risk is one point on the curve.
+**Remember:** The privacy curve of P and Q assigns each real ε the maximum P(A) − exp(ε)Q(A) over events A, and prior-π testing risk is the wrong-guess chance when P has prior π.
 
 *Makes the theorem clean to state or prove.* MSC 68P27 (Privacy of data). arXiv cs.CR, cs.IT. Level 3: graduate.
 
@@ -1746,7 +1746,7 @@
 
 ### Privacy defined on output distributions cannot be broken by post-processing
 
-**Remember:** Whatever you compute from a private answer stays private.
+**Remember:** ε-differential privacy constrains only output distributions, requiring Pr\[M(D) ∈ S\] ≤ exp(ε) Pr\[M(D′) ∈ S\] for all measurable S when D, D′ differ in one person.
 
 *True by definition.* MSC 68P27 (Privacy of data). arXiv cs.CR, stat.TH. Level 3: graduate.
 
@@ -1764,7 +1764,7 @@
 
 ### Postselection makes PP a quantum class
 
-**Remember:** Condition on a possible outcome, then demand bounded error.
+**Remember:** A language lies in PostBQP if a uniform polynomial-time quantum algorithm picks a positive-probability event on every input and succeeds given it with probability ≥ 2/3.
 
 *True by definition.* MSC 68Q12 (Quantum algorithms and complexity in the theory of computing), 68Q15. arXiv cs.CC, quant-ph. Level 3: graduate.
 
@@ -1783,7 +1783,7 @@
 
 ### Alternating machines put the polynomial hierarchy inside PSPACE
 
-**Remember:** Bounded switches sit inside unbounded switches, which give PSPACE.
+**Remember:** Alternating machines branch existentially or universally, and polynomial-time machines making ≤ k − 1 state-type switches per path define level k ≥ 1 of the polynomial hierarchy.
 
 *True by definition.* MSC 68Q15 (Complexity classes (hierarchies, relations among complexity classes, etc.)), 68Q10. arXiv cs.CC. Level 3: graduate.
 
@@ -1801,7 +1801,7 @@
 
 ### Bounded quantifiers prove polynomial hierarchy collapse when complementary classes agree
 
-**Remember:** Two adjacent existential blocks can share one witness.
+**Remember:** A language lies in Σₖ or Πₖ when defined by k alternating blocks of polynomially bounded quantifiers over a polynomial-time predicate, starting existentially or universally.
 
 *True by definition.* MSC 68Q15 (Complexity classes (hierarchies, relations among complexity classes, etc.)). arXiv cs.CC. Level 3: graduate.
 
@@ -1817,7 +1817,7 @@
 
 ### The class BPP does not depend on its error bound
 
-**Remember:** A fixed positive advantage over guessing grows under independent majority votes.
+**Remember:** BPP is the class of decision problems solved by a polynomial-time fair-coin machine with error probability at most 1/3 on every input.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 68Q15 (Complexity classes (hierarchies, relations among complexity classes, etc.)), 68Q10. arXiv cs.CC. Level 3: graduate.
 
@@ -1835,7 +1835,7 @@
 
 ### Time-constructible bounds make the time hierarchy theorem true
 
-**Remember:** A machine must be able to set its own alarm clock.
+**Remember:** A function f is time-constructible if some deterministic Turing machine computes f(n) in binary from unary n in O(f(n)) steps.
 
 *Rules out counterexamples.* MSC 68Q15 (Complexity classes (hierarchies, relations among complexity classes, etc.)), 68Q04. arXiv cs.CC. Level 3: graduate.
 
@@ -1854,7 +1854,7 @@
 
 ### Log-space reductions keep P-completeness from being trivial
 
-**Remember:** A reduction must be weaker than the class it measures.
+**Remember:** A log-space reduction computes f in logarithmic space with x ∈ A exactly when f(x) ∈ B, and B ∈ P is P-complete if every problem in P reduces to it this way.
 
 *Rules out counterexamples.* MSC 68Q17 (Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)), 68Q15. arXiv cs.CC. Level 3: graduate.
 
@@ -1872,7 +1872,7 @@
 
 ### Problems hard even with small numbers have no fast approximation scheme
 
-**Remember:** Strongly hard means hard even with small numbers.
+**Remember:** A numerical optimization problem is strongly NP-hard if it remains NP-hard when every input number is bounded by a fixed polynomial in the input length.
 
 *Makes the theorem clean to state or prove.* MSC 68Q17 (Computational difficulty of problems (lower bounds, completeness, difficulty of approximation, etc.)), 68W25. arXiv cs.CC, cs.DS. Level 3: graduate.
 
@@ -1890,7 +1890,7 @@
 
 ### Fixed-point logic captures polynomial time once structures carry an order
 
-**Remember:** Give the logic an order, and recursion computes exactly polynomial time.
+**Remember:** FO\[LFP\] adds positive least-fixed-point relation recursion to first-order logic, and an ordered finite structure carries a built-in linear order.
 
 *Rules out counterexamples.* MSC 68Q19 (Descriptive complexity and finite models), 03C13. arXiv cs.CC, cs.LO. Level 3: graduate.
 
@@ -1909,7 +1909,7 @@
 
 ### MSO gives linear time on bounded treewidth
 
-**Remember:** Say it in MSO, and bounded treewidth makes it linear.
+**Remember:** An MSO₂ graph sentence extends first-order logic with vertex-set and edge-set quantifiers over incidence, equality, and membership.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 68Q19 (Descriptive complexity and finite models), 05C83. arXiv cs.DS, cs.LO. Level 3: graduate.
 
@@ -1928,7 +1928,7 @@
 
 ### Levin's average polynomial time survives a quadratic slowdown
 
-**Remember:** Polynomial slowdowns shrink the tail exponent but keep it positive.
+**Remember:** Average polynomial time means Pr\[T &gt; t\] ≤ Cnᶜ/t<sup>ε</sup> for constants C, c, ε &gt; 0 on uniform length-n inputs and all n, t ≥ 1.
 
 *Rules out counterexamples.* MSC 68Q25 (Analysis of algorithms and problem complexity), 68Q15. arXiv cs.CC. Level 3: graduate.
 
@@ -1946,7 +1946,7 @@
 
 ### Smoothed complexity explains why the simplex method is fast in practice
 
-**Remember:** Perturb each input, average its running time, then take the worst average.
+**Remember:** Smoothed complexity is the worst-case expected running time over normalized inputs perturbed by noise from a fixed distribution.
 
 *Makes the theorem clean to state or prove.* MSC 68Q25 (Analysis of algorithms and problem complexity), 90C60, 90C05. arXiv cs.CC, math.OC. Level 3: graduate.
 
@@ -1964,7 +1964,7 @@
 
 ### Prefix-free programs make Kolmogorov complexity subadditive
 
-**Remember:** A self-delimiting program cannot hide information in its own length.
+**Remember:** Prefix-free complexity K(x) is the shortest program length for x on an optimal machine where no program is a proper prefix of another.
 
 *Rules out counterexamples.* MSC 68Q30 (Algorithmic information theory (Kolmogorov complexity, etc.)). arXiv cs.IT, cs.CC. Level 3: graduate.
 
@@ -1982,7 +1982,7 @@
 
 ### The invariance theorem makes Kolmogorov complexity well defined
 
-**Remember:** Change the language, and complexity changes by at most a constant.
+**Remember:** Complexity Cₗ(x) is the least input length making L output x, while a universal interpreter reads L's self-delimiting code plus input to simulate L.
 
 *Makes the theorem clean to state or prove.* MSC 68Q30 (Algorithmic information theory (Kolmogorov complexity, etc.)). arXiv cs.IT, cs.CC. Level 3: graduate.
 
@@ -2000,7 +2000,7 @@
 
 ### Distribution-free learning is characterized by finite VC dimension
 
-**Remember:** Learnable for every distribution exactly when no large set is shattered.
+**Remember:** PAC learnability achieves error ≤ ε except with probability δ via poly(1/ε, 1/δ) examples for any distribution and target; VC dimension is the supremum shattered finite size.
 
 *Makes the theorem clean to state or prove.* MSC 68Q32 (Computational learning theory), 68T05. arXiv cs.LG, cs.CC. Level 3: graduate.
 
@@ -2018,7 +2018,7 @@
 
 ### Finite VC dimension is exactly uniform convergence of empirical frequencies
 
-**Remember:** If a class cannot shatter large sets, sample frequencies converge uniformly.
+**Remember:** A class 𝒞 shatters S if A ∩ S yields all subsets of S, and is uniform Glivenko–Cantelli when its largest frequency-probability gap vanishes in probability uniformly over all laws.
 
 *Makes the theorem clean to state or prove.* MSC 68Q32 (Computational learning theory), 62G20. arXiv cs.LG, stat.TH. Level 3: graduate.
 
@@ -2036,7 +2036,7 @@
 
 ### The Church–Rosser property separates distinct normal forms in lambda calculus
 
-**Remember:** Convertible terms can meet, but normal forms cannot move.
+**Remember:** The Church–Rosser property says any two terms linked by forward or backward steps can reach a common term by forward steps, while normal forms admit no forward step.
 
 *True by definition.* MSC 68Q42 (Grammars and rewriting systems), 03B40. arXiv cs.LO. Level 3: graduate.
 
@@ -2054,7 +2054,7 @@
 
 ### A basis of output tests decides stochastic state equivalence
 
-**Remember:** Probabilities are linear in the columns, so basis columns decide all.
+**Remember:** A test is an equal-length input-output word pair whose column lists output probabilities per start state, and basis tests have columns forming a basis.
 
 *True by definition.* MSC 68Q45 (Formal languages and automata), 68Q70. arXiv cs.FL. Level 3: graduate.
 
@@ -2072,7 +2072,7 @@
 
 ### An isolated threshold makes probabilistic acceptance regular
 
-**Remember:** A gap turns approximate probabilities into exact yes-or-no answers.
+**Remember:** A probabilistic automaton accepts words whose accepting probability exceeds λ, and λ is isolated if every word stays at least a fixed ε &gt; 0 from λ.
 
 *True by definition.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 3: graduate.
 
@@ -2091,7 +2091,7 @@
 
 ### Brzozowski derivatives give a finite automaton for each regular expression
 
-**Remember:** After reading a word, check whether the empty suffix is allowed.
+**Remember:** The u-derivative of L is {v : uv ∈ L}, and the derivative automaton starts at L, steps by single-letter derivatives, and accepts states containing the empty word.
 
 *True by definition.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 3: graduate.
 
@@ -2109,7 +2109,7 @@
 
 ### Final-automaton semantics makes automaton maps preserve accepted languages
 
-**Remember:** Each state’s language is its unique place in the final automaton.
+**Remember:** An automaton map commutes with transitions and preserves acceptance, and a final automaton receives a unique such map from every deterministic automaton.
 
 *True by definition. Confidence: medium.* MSC 68Q45 (Formal languages and automata), 68Q70. arXiv cs.FL, cs.LO. Level 3: graduate.
 
@@ -2127,7 +2127,7 @@
 
 ### Monadic second-order logic makes regular languages closed under bit-track projection
 
-**Remember:** Erase a bit track by asking whether some set supplies it.
+**Remember:** Monadic second-order logic on finite words quantifies over positions and position sets using position order, letter predicates, and set membership.
 
 *True by definition. Confidence: medium.* MSC 68Q45 (Formal languages and automata), 03B70. arXiv cs.FL, cs.LO. Level 3: graduate.
 
@@ -2145,7 +2145,7 @@
 
 ### Muller acceptance lets deterministic automata recognize every ω-regular language
 
-**Remember:** Ask exactly which states recur, and determinism loses no power.
+**Remember:** A Muller automaton accepts when the states visited infinitely often form a set in a given family, whereas a Büchi automaton asks only that they meet an accepting set.
 
 *Makes the theorem clean to state or prove.* MSC 68Q45 (Formal languages and automata), 68Q70. arXiv cs.FL, cs.LO. Level 3: graduate.
 
@@ -2163,7 +2163,7 @@
 
 ### Observable transitions let output words determine the final state
 
-**Remember:** One allowed next state per step gives one final state.
+**Remember:** A stochastic automaton is observable if each state and input-output letter pair has at most one next state with positive transition probability.
 
 *Rules out counterexamples.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 3: graduate.
 
@@ -2181,7 +2181,7 @@
 
 ### Parity acceptance complements deterministic automata by shifting every priority
 
-**Remember:** Add one to every priority to flip its parity.
+**Remember:** A deterministic parity automaton gives each state a priority number and accepts an infinite word when the least priority seen infinitely often is even.
 
 *True by definition. Confidence: medium.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL, cs.LO. Level 3: graduate.
 
@@ -2197,7 +2197,7 @@
 
 ### Visibly pushdown automata preserve intersection by synchronizing stack moves
 
-**Remember:** Stack moves match, so one stack can hold pairs of symbols.
+**Remember:** A visibly pushdown automaton splits letters into calls, returns, and internals: it pushes on calls, pops non-empty stacks on returns, and keeps the stack fixed on internals.
 
 *Rules out counterexamples.* MSC 68Q45 (Formal languages and automata). arXiv cs.FL. Level 3: graduate.
 
@@ -2215,7 +2215,7 @@
 
 ### Adding parallel or makes the Scott model of PCF fully abstract
 
-**Remember:** The model had a function PCF could not write, so add it.
+**Remember:** A model is fully abstract when equal meanings match equal closing observations; parallel or gives true if either argument is true, false if both are false, else diverges.
 
 *Rules out counterexamples.* MSC 68Q55 (Semantics in the theory of computing), 06B35, 68N18. arXiv cs.PL, cs.LO. Level 3: graduate.
 
@@ -2234,7 +2234,7 @@
 
 ### Compositional and adequate semantics turns equal meanings into identical observations
 
-**Remember:** A context cannot distinguish equal meanings if meanings predict results.
+**Remember:** Adequacy ties closed numeric results to meaning, compositionality bases context meaning on phrase meaning alone, and observational equivalence matches closing numeric contexts.
 
 *True by definition.* MSC 68Q55 (Semantics in the theory of computing), 68N18. arXiv cs.PL, cs.LO. Level 3: graduate.
 
@@ -2252,7 +2252,7 @@
 
 ### Compositional semantics makes replacing equal-meaning subprograms safe by definition
 
-**Remember:** Equal parts give equal wholes.
+**Remember:** Compositional semantics assigns each program constructor a fixed operation that computes the whole program's meaning from the meanings of its parts.
 
 *True by definition.* MSC 68Q55 (Semantics in the theory of computing), 68N15. arXiv cs.PL, cs.LO. Level 3: graduate.
 
@@ -2270,7 +2270,7 @@
 
 ### Interpreting function types as exponentials validates applying lambda abstractions
 
-**Remember:** Evaluating a curried map gives back the original map.
+**Remember:** An exponential Yˣ has an evaluation map ev: Yˣ × X → Y through which every f: Z × X → Y factors as ev ∘ (g × idₓ) for a unique curried map g: Z → Yˣ.
 
 *True by definition.* MSC 68Q55 (Semantics in the theory of computing), 18C50. arXiv cs.LO, cs.PL. Level 3: graduate.
 
@@ -2286,7 +2286,7 @@
 
 ### Testing in all contexts makes contextual equivalence a congruence by definition
 
-**Remember:** A context inside a context is again a context.
+**Remember:** Two same-type terms are contextually equivalent when every well-typed one-hole program context closing both at an observable type yields identical observations.
 
 *True by definition.* MSC 68Q55 (Semantics in the theory of computing), 68N15. arXiv cs.PL, cs.LO. Level 3: graduate.
 
@@ -2302,7 +2302,7 @@
 
 ### Every property is a safety property intersected with a liveness property
 
-**Remember:** Safety shows a violation in a finite prefix, and liveness leaves no prefix hopeless.
+**Remember:** For infinite executions, safety means every violation has an unrepairable finite prefix, and liveness means every finite prefix extends into the property.
 
 *Makes the theorem clean to state or prove.* MSC 68Q60 (Specification and verification (program logics, model checking, etc.)), 68Q85. arXiv cs.LO, cs.DC. Level 3: graduate.
 
@@ -2320,7 +2320,7 @@
 
 ### The separating conjunction makes the frame rule sound for pointer programs
 
-**Remember:** Prove a program on its own memory, and the rest stays untouched.
+**Remember:** Separating conjunction P ∗ R holds when a heap splits into disjoint heaps satisfying P and R, and {P} C {Q} requires safe execution from P ending in Q if it terminates.
 
 *Makes the theorem clean to state or prove.* MSC 68Q60 (Specification and verification (program logics, model checking, etc.)), 03B47. arXiv cs.LO, cs.PL. Level 3: graduate.
 
@@ -2338,7 +2338,7 @@
 
 ### Weakest liberal preconditions give Hoare logic a relative completeness proof
 
-**Remember:** Use the weakest liberal precondition to choose the missing assertions.
+**Remember:** A Hoare triple {P} S {R} sends P-states that stop into R, and the weakest liberal precondition holds where S diverges or stops in R.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 68Q60 (Specification and verification (program logics, model checking, etc.)), 03B70. arXiv cs.LO, cs.PL. Level 3: graduate.
 
@@ -2356,7 +2356,7 @@
 
 ### Widening operators make abstract interpretation terminate on infinite lattices
 
-**Remember:** Jump upward on purpose so the analysis must stop.
+**Remember:** A widening ∇ upper-bounds x and y so that for every increasing sequence yₙ, the iterates x₀ = ⊥, xₙ₊₁ = xₙ ∇ yₙ stabilize.
 
 *True by definition.* MSC 68Q60 (Specification and verification (program logics, model checking, etc.)), 06B35. arXiv cs.PL, cs.LO. Level 3: graduate.
 
@@ -2374,7 +2374,7 @@
 
 ### A prefix and suffix matrix gives the smallest weighted automaton
 
-**Remember:** A state only needs to store independent future scores.
+**Remember:** A weighted automaton scores words by multiplying letter matrices between a start row and end column, while the Hankel matrix stores each prefix-plus-suffix score.
 
 *Makes the theorem clean to state or prove.* MSC 68Q70 (Algebraic theory of languages and automata), 68Q45. arXiv cs.FL. Level 3: graduate.
 
@@ -2390,7 +2390,7 @@
 
 ### Aperiodic syntactic monoids let us decide whether automata recognize star-free languages
 
-**Remember:** Aperiodic: every element's powers eventually stop moving.
+**Remember:** A finite monoid is aperiodic if some n gives xⁿ = xⁿ⁺¹ for all x, and a language's syntactic monoid comprises the state maps words induce on its minimal automaton.
 
 *True by definition. Confidence: medium.* MSC 68Q70 (Algebraic theory of languages and automata), 20M35. arXiv cs.FL. Level 3: graduate.
 
@@ -2408,7 +2408,7 @@
 
 ### Finite monoid tests let rational sets survive intersection
 
-**Remember:** Carry the finite monoid value along every path.
+**Remember:** A monoid subset is recognizable as a preimage under a homomorphism to a finite monoid, and rational as start-to-end path label products in a finite labelled graph.
 
 *True by definition.* MSC 68Q70 (Algebraic theory of languages and automata), 68Q45. arXiv cs.FL. Level 3: graduate.
 
@@ -2424,7 +2424,7 @@
 
 ### Finite-monoid recognition preserves recognizability under inverse homomorphisms
 
-**Remember:** A finite monoid decides membership; precompose, and it still does.
+**Remember:** A monoid subset S is recognizable when S = ψ⁻¹(T) for a homomorphism ψ into a finite monoid and some subset T there.
 
 *True by definition.* MSC 68Q70 (Algebraic theory of languages and automata), 20M35. arXiv cs.FL, math.GR. Level 3: graduate.
 
@@ -2440,7 +2440,7 @@
 
 ### Implications for the star give regular expressions a finite complete axiom system
 
-**Remember:** Star is a least fixed point, enforced by two implications.
+**Remember:** A Kleene algebra is an idempotent semiring ordered by a + b = b where 1 + aa\* ≤ a\*, 1 + a\*a ≤ a\*, ax ≤ x implies a\*x ≤ x, and xa ≤ x implies xa\* ≤ x.
 
 *Makes the theorem clean to state or prove.* MSC 68Q70 (Algebraic theory of languages and automata), 68Q45. arXiv cs.FL, cs.LO. Level 3: graduate.
 
@@ -2458,7 +2458,7 @@
 
 ### Balanced counts preserve the uniform distribution
 
-**Remember:** Equal preimage counts mean equal output probabilities.
+**Remember:** An update is balanced if on every finite window of cells, every output pattern has equally many preimage assignments on the window's input neighborhood.
 
 *True by definition. Confidence: medium.* MSC 68Q80 (Cellular automata (computational aspects)). arXiv nlin.CG. Level 3: graduate.
 
@@ -2476,7 +2476,7 @@
 
 ### Finite windows detect surjectivity
 
-**Remember:** Every finite pattern reachable means every configuration reachable.
+**Remember:** An update passes the box test on a finite box B when every pattern on B arises as the output of some assignment on B's input neighborhood.
 
 *Makes the theorem clean to state or prove.* MSC 68Q80 (Cellular automata (computational aspects)). arXiv nlin.CG. Level 3: graduate.
 
@@ -2494,7 +2494,7 @@
 
 ### Pre-injectivity detects finite collisions
 
-**Remember:** Finite changes to the input must always show in the output.
+**Remember:** A cellular automaton updates cells by one finite-neighborhood rule and is pre-injective if distinct inputs differing at finitely many cells have different outputs.
 
 *Rules out counterexamples.* MSC 68Q80 (Cellular automata (computational aspects)). arXiv nlin.CG. Level 3: graduate.
 
@@ -2512,7 +2512,7 @@
 
 ### Bisimilarity as the union of all bisimulations gives proof by coinduction
 
-**Remember:** To prove two processes equal, show one relation that keeps matching.
+**Remember:** A bisimulation R relates states whose every step is matched by a same-label step to R-related targets; two states are bisimilar if some bisimulation relates them.
 
 *True by definition.* MSC 68Q85 (Models and methods for concurrent and distributed computing (process algebras, bisimulation, transition nets, etc.)), 03B45. arXiv cs.LO. Level 3: graduate.
 
@@ -2530,7 +2530,7 @@
 
 ### Compatible configurations can merge
 
-**Remember:** Close under causes, and check conflicts only in pairs.
+**Remember:** A configuration is a cause-closed set of events with no conflicting pair, where consistency means no two events conflict.
 
 *Rules out counterexamples.* MSC 68Q85 (Models and methods for concurrent and distributed computing (process algebras, bisimulation, transition nets, etc.)), 68M14. arXiv cs.DC. Level 3: graduate.
 
@@ -2546,7 +2546,7 @@
 
 ### Defining behavior by a terminal coalgebra makes bisimilar states behave equally
 
-**Remember:** Exactly one map into the terminal coalgebra, so behavior is forced.
+**Remember:** The terminal F-coalgebra receives a unique map h with d ∘ h = F(h) ∘ c from each coalgebra c: X → F(X), giving each state its behavior.
 
 *True by definition. Confidence: medium.* MSC 68Q85 (Models and methods for concurrent and distributed computing (process algebras, bisimulation, transition nets, etc.)), 68Q55. arXiv cs.LO, math.CT. Level 3: graduate.
 
@@ -2564,7 +2564,7 @@
 
 ### Defining bisimilarity as equal final behavior makes it an equivalence relation
 
-**Remember:** Equality of behaviors already has the laws of an equivalence.
+**Remember:** States in finitely branching labelled transition systems are behaviorally equivalent when their images under the unique map to the final system match.
 
 *True by definition. Confidence: medium.* MSC 68Q85 (Models and methods for concurrent and distributed computing (process algebras, bisimulation, transition nets, etc.)), 68Q55. arXiv cs.LO, cs.FL. Level 3: graduate.
 
@@ -2582,7 +2582,7 @@
 
 ### Defining bisimulations by relation inclusions makes their composites bisimulations
 
-**Remember:** A step slides past a bisimulation, so it slides past two.
+**Remember:** With RS meaning first R then S and Tₐ the a-step relation, R is a bisimulation when RTₐ ⊆ TₐR and R⁻¹Tₐ ⊆ TₐR⁻¹ for all labels a.
 
 *True by definition. Confidence: medium.* MSC 68Q85 (Models and methods for concurrent and distributed computing (process algebras, bisimulation, transition nets, etc.)), 68Q55. arXiv cs.LO, cs.FL. Level 3: graduate.
 
@@ -2598,7 +2598,7 @@
 
 ### Finite branching makes modal logic separate every pair of non-bisimilar states
 
-**Remember:** Finitely many successors let finitely many formulas tell them apart.
+**Remember:** A finitely branching labelled transition system gives each state finitely many successors per label, and a bisimulation matches labelled steps while keeping states related.
 
 *Rules out counterexamples.* MSC 68Q85 (Models and methods for concurrent and distributed computing (process algebras, bisimulation, transition nets, etc.)), 03B45. arXiv cs.LO, math.LO. Level 3: graduate.
 
@@ -2617,7 +2617,7 @@
 
 ### Trace orders forget independent swaps
 
-**Remember:** Keep dependent order and forget independent order.
+**Remember:** With a symmetric independence relation on distinct action types, the trace order of a finite execution reflexively and transitively closes execution order on dependent pairs.
 
 *True by definition. Confidence: medium.* MSC 68Q85 (Models and methods for concurrent and distributed computing (process algebras, bisimulation, transition nets, etc.)), 68R15. arXiv cs.DC, cs.DM. Level 3: graduate.
 
@@ -2633,7 +2633,7 @@
 
 ### Bag subtrees bound covers
 
-**Remember:** Disjoint bag subtrees certify nonadjacent vertices.
+**Remember:** A tree decomposition of a finite graph assigns vertex bags to a finite tree's nodes so every edge shares a bag and each vertex's bags form a nonempty connected subtree.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 68R10 (Graph theory (including graph drawing) in computer science), 05C85. arXiv cs.DS, cs.DM. Level 3: graduate.
 
@@ -2651,7 +2651,7 @@
 
 ### Vertex merging counts restricted maps
 
-**Remember:** Count forbidden equalities by merging the vertices they identify.
+**Remember:** A restricted graph map preserves adjacency and separates pairs joined in a restriction graph, whose edges merge connected vertices in the quotient graph.
 
 *Makes the theorem clean to state or prove.* MSC 68R10 (Graph theory (including graph drawing) in computer science), 05C60. arXiv cs.DM, cs.DS. Level 3: graduate.
 
@@ -2669,7 +2669,7 @@
 
 ### A kernel replaces feature vectors in inner product algorithms
 
-**Remember:** Compute feature inner products without building feature vectors.
+**Remember:** A real kernel k on X is symmetric with positive semidefinite matrices on finite lists, and a feature map Φ into an inner product space gives ⟨Φ(x), Φ(y)⟩ = k(x, y).
 
 *True by definition.* MSC 68T05 (Learning and adaptive systems in artificial intelligence), 46E22. arXiv cs.LG, stat.ML. Level 3: graduate.
 
@@ -2685,7 +2685,7 @@
 
 ### Littlestone trees let an adversary force mistakes
 
-**Remember:** Whichever way you branch, some function fits the path.
+**Remember:** A Littlestone tree is an infinite full binary tree of inputs with distinct edge labels at each node such that some function in the class matches every finite root path.
 
 *True by definition.* MSC 68T05 (Learning and adaptive systems in artificial intelligence), 68Q32. arXiv cs.LG. Level 3: graduate.
 
@@ -2701,7 +2701,7 @@
 
 ### Potential differences preserve the best policies
 
-**Remember:** Potential differences telescope, so every run shifts by the same amount.
+**Remember:** Potential-based reward shaping assigns each state a potential, zero at terminal states, and adds the next state's potential minus the current state's to each reward.
 
 *Rules out counterexamples.* MSC 68T05 (Learning and adaptive systems in artificial intelligence), 90C40. arXiv cs.LG. Level 3: graduate.
 
@@ -2719,7 +2719,7 @@
 
 ### Replace-one stability bounds the expected generalization gap
 
-**Remember:** Swap one point to compare training and test loss.
+**Remember:** Uniform stability ε means replacing any one training example changes the algorithm's expected loss over its randomness on any fixed example by at most ε.
 
 *True by definition.* MSC 68T05 (Learning and adaptive systems in artificial intelligence), 68Q32. arXiv cs.LG, stat.ML. Level 3: graduate.
 
@@ -2737,7 +2737,7 @@
 
 ### Blank symbols make alignment probabilities quick to compute
 
-**Remember:** Use blanks to separate repeated labels and sum valid paths.
+**Remember:** An alignment assigns a label or blank per step and merges repeats before deleting blanks; a target’s probability sums step-probability products over its alignments.
 
 *Makes the theorem clean to state or prove.* MSC 68T07 (Artificial neural networks and deep learning), 68T50. arXiv cs.LG. Level 3: graduate.
 
@@ -2755,7 +2755,7 @@
 
 ### Covered arrows preserve Bayesian models
 
-**Remember:** Shared parents let the two variables swap their conditioning order.
+**Remember:** A Bayesian network on a directed acyclic graph factors a joint law into vertex conditionals given parents, and X → Y is covered if Y’s parents are X plus X’s parents.
 
 *True by definition.* MSC 68T37 (Reasoning under uncertainty in the context of artificial intelligence). arXiv cs.AI. Level 3: graduate.
 
@@ -2773,7 +2773,7 @@
 
 ### Subtree messages give exact marginals
 
-**Remember:** Fix one variable and multiply the sums from its branches.
+**Remember:** A factor tree links variables to factors for a normalized product law, and an edge message sums one side’s factor product over its variables with the boundary variable fixed.
 
 *True by definition.* MSC 68T37 (Reasoning under uncertainty in the context of artificial intelligence). arXiv cs.AI. Level 3: graduate.
 
@@ -2789,7 +2789,7 @@
 
 ### Bounded overlap shrinks separators
 
-**Remember:** Few balls over any point means a sphere cuts few balls.
+**Remember:** For finitely many positive-radius closed Euclidean balls, the ply is the maximum number of ball interiors containing a single point, and the intersection graph joins meeting balls.
 
 *Rules out counterexamples.* MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)), 05C40. arXiv cs.CG, cs.DS. Level 3: graduate.
 
@@ -2807,7 +2807,7 @@
 
 ### Defining Delaunay cells by a lifted convex hull makes them unique
 
-**Remember:** Keep the whole lower face when four points share a circle.
+**Remember:** The Delaunay subdivision of a finite planar set projects the lower faces of the convex hull of its paraboloid lifts (x, ‖x‖²) back onto the plane.
 
 *True by definition. Confidence: medium.* MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)), 52B55. arXiv cs.CG, math.MG. Level 3: graduate.
 
@@ -2823,7 +2823,7 @@
 
 ### Slack ratios make Hilbert balls polyhedral
 
-**Remember:** Bound each slack ratio and the ball becomes an intersection of half spaces.
+**Remember:** With affine facet slacks sᵢ positive inside a polytope and zero on facet i, slack ratios uᵢ(x) = sᵢ(x)/sᵢ(c) give Hilbert distance d(c, x) as log max uᵢ(x)/uⱼ(x) over all i, j.
 
 *True by definition.* MSC 68U05 (Computer graphics; computational geometry (digital and algorithmic aspects)), 52B55. arXiv cs.CG. Level 3: graduate.
 
@@ -2841,7 +2841,7 @@
 
 ### Ordered channels make snapshot markers reliable
 
-**Remember:** The marker is a fence between messages before and after recording.
+**Remember:** Ordered channels deliver messages once in send order, and a Chandy–Lamport process records state at start or first marker, then sends markers out before further messages.
 
 *Rules out counterexamples.* MSC 68W15 (Distributed algorithms), 68M14. arXiv cs.DC. Level 3: graduate.
 
@@ -2859,7 +2859,7 @@
 
 ### Paxos counts votes within ballots
 
-**Remember:** Count votes for one numbered proposal, never for a value.
+**Remember:** A Paxos ballot is a numbered proposal for one value, and a value is chosen only when a majority of acceptors accept the same ballot.
 
 *Rules out counterexamples.* MSC 68W15 (Distributed algorithms), 68M14. arXiv cs.DC. Level 3: graduate.
 
@@ -2877,7 +2877,7 @@
 
 ### Termination with probability one lets consensus escape the FLP impossibility
 
-**Remember:** Agreement always, decision only with probability one.
+**Remember:** Randomized termination keeps agreement on a proposed input absolute while each correct process decides with probability 1 under every admissible scheduler blind to future coin flips.
 
 *Makes the theorem clean to state or prove.* MSC 68W15 (Distributed algorithms), 68W20, 68M14. arXiv cs.DC, cs.DS. Level 3: graduate.
 
@@ -2896,7 +2896,7 @@
 
 ### Higher-order abstract syntax gets capture-free substitution from the host language
 
-**Remember:** Use the host language’s binding rules instead of writing them again.
+**Remember:** Higher-order abstract syntax represents each object-language binder λx. M as a host-language function of x.
 
 *True by definition.* MSC 68N18 (Functional programming and lambda calculus), 03B40. arXiv cs.LO, cs.PL. Level 4: research.
 
@@ -2914,7 +2914,7 @@
 
 ### Dominating laws handle subsampling
 
-**Remember:** An added record enters the output law only when the sample includes it.
+**Remember:** (P, Q) dominates if max<sub>A</sub>(R(A) − αS(A)) ≤ max<sub>A</sub>(P(A) − αQ(A)) for α ≥ 0 and add-one pairs, smaller first, and Poisson subsampling keeps each record independently with probability γ.
 
 *Makes the theorem clean to state or prove.* MSC 68P27 (Privacy of data). arXiv cs.CR. Level 4: research.
 
@@ -2930,7 +2930,7 @@
 
 ### Dominating pairs turn privacy composition into products, so characteristic functions multiply
 
-**Remember:** Bound each step by a fixed pair, then multiply characteristic functions.
+**Remember:** (P, Q) dominates a mechanism if max<sub>A</sub>(R(A) − αS(A)) ≤ max<sub>A</sub>(P(A) − αQ(A)) for α ≥ 0 and ordered neighboring laws (R, S), with privacy loss L = log(dP/dQ) under P when P ≪ Q.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 68P27 (Privacy of data), 60E10. arXiv cs.LG, cs.CR. Level 4: research.
 
@@ -2948,7 +2948,7 @@
 
 ### Gaussian differential privacy composes by adding the squares of the parameters
 
-**Remember:** As hard to tell apart as two unit normals μ apart.
+**Remember:** A mechanism is μ-GDP when distinguishing any two neighboring output laws at any type-I error α has at least the optimal type-II error for testing N(0, 1) against N(μ, 1).
 
 *Makes the theorem clean to state or prove.* MSC 68P27 (Privacy of data), 94A13. arXiv stat.TH, cs.CR. Level 4: research.
 
@@ -2967,7 +2967,7 @@
 
 ### Local differential privacy is the same as contraction of one divergence
 
-**Remember:** The channel multiplies Eγ by at most δ.
+**Remember:** For γ = e<sup>ε</sup> and Eγ(P, Q) = max<sub>S</sub>(P(S) − γQ(S)), K is (ε, δ)-locally private if Eγ(K(x), K(y)) ≤ δ for all x, y, and ηγ(K) is the least c ≥ 0 with Eγ(PK, QK) ≤ cEγ(P, Q).
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 68P27 (Privacy of data), 94A17, 94A40. arXiv math.IT, cs.CR. Level 4: research.
 
@@ -2985,7 +2985,7 @@
 
 ### Rényi differential privacy makes the cost of composition simply add
 
-**Remember:** Fix the order α, and Rényi privacy costs simply add up.
+**Remember:** A mechanism is (α, ε)-RDP for α &gt; 1 when every ordered neighboring pair (P, Q) has P ≪ Q and Rényi divergence log E<sub>Q</sub>\[(dP/dQ)<sup>α</sup>\]/(α − 1) ≤ ε.
 
 *Makes the theorem clean to state or prove.* MSC 68P27 (Privacy of data), 94A17. arXiv cs.CR, cs.LG. Level 4: research.
 
@@ -3004,7 +3004,7 @@
 
 ### Approximate degree with a matrix-norm bound equals quantum query complexity
 
-**Remember:** Evaluate the polynomial on contraction matrices, not just numbers.
+**Remember:** The completely bounded norm of a degree-d form infimizes, over splittings of its symmetric tensor into permuted order-d tensors, total supremum operator norms on square contractions.
 
 *Makes the theorem clean to state or prove.* MSC 68Q12 (Quantum algorithms and complexity in the theory of computing), 81P68, 46L07. arXiv quant-ph, cs.CC. Level 4: research.
 
@@ -3022,7 +3022,7 @@
 
 ### False-clause search links proofs to TFNP
 
-**Remember:** Every refutation is a search for the broken clause.
+**Remember:** Given an unsatisfiable CNF formula F, the false-clause search problem takes any assignment and asks for a clause of F it falsifies, making it total.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 68Q15 (Complexity classes (hierarchies, relations among complexity classes, etc.)), 03F20. arXiv cs.CC, cs.LO. Level 4: research.
 
@@ -3040,7 +3040,7 @@
 
 ### ∃ℝ gives art galleries an exact complexity
 
-**Remember:** ∃ℝ-complete means exactly as hard as solving polynomials over the reals.
+**Remember:** ∃ℝ consists of problems polynomial-time many-one reducible to real solvability of integer polynomial equations, and ∃ℝ-complete problems are equivalent to that problem.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 68Q15 (Complexity classes (hierarchies, relations among complexity classes, etc.)), 03D78, 68U05. arXiv cs.CG, cs.CC. Level 4: research.
 
@@ -3059,7 +3059,7 @@
 
 ### Pliability unifies planar and dense approximation
 
-**Remember:** Close to bounded treewidth is enough for good approximation.
+**Remember:** A class is treewidth-pliable if every ε &gt; 0 gives k such that each A has a same-signature structure B of treewidth at most k whose optima match A's within factor exp(ε).
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 68Q25 (Analysis of algorithms and problem complexity), 05C83. arXiv cs.CC, cs.DS. Level 4: research.
 
@@ -3077,7 +3077,7 @@
 
 ### Multicalibration gives one forecast that serves many losses at once
 
-**Remember:** Learn the forecast first and choose the action once you know the loss.
+**Remember:** A binary forecast p is an ε-omnipredictor for C and ℒ if each ℓ ∈ ℒ has a postprocessing k\_ℓ whose expected loss on k\_ℓ(p(X)) is at most ε above C's infimum expected loss.
 
 *Makes the theorem clean to state or prove.* MSC 68Q32 (Computational learning theory), 62C05. arXiv cs.LG. Level 4: research.
 
@@ -3095,7 +3095,7 @@
 
 ### Strong proper computable learning equals having a computable empirical risk minimizer
 
-**Remember:** A computable sample bound turns learning into a finite search for the minimizer.
+**Remember:** A strong proper computable agnostic learner halts with a computable in-class hypothesis, within ε of infimum error except with probability δ after computable m(ε, δ) samples.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 68Q32 (Computational learning theory), 03D20. arXiv cs.LG, cs.LO. Level 4: research.
 
@@ -3113,7 +3113,7 @@
 
 ### Under label shift, unlabelled test data give unbiased risk estimates
 
-**Remember:** If only label frequencies change, old class errors still give the new risk.
+**Remember:** Label shift changes label frequencies while fixing input-given-label laws; Cᵢⱼ is training probability of predicting j given positive-prob label i, and e indicates a test prediction.
 
 *True by definition.* MSC 68Q32 (Computational learning theory), 62M20. arXiv cs.LG, stat.ML. Level 4: research.
 
@@ -3131,7 +3131,7 @@
 
 ### Suffix agreement characterizes finite recognition of probability classes
 
-**Remember:** Compare every suffix before merging two prefixes.
+**Remember:** Given a language model’s next-symbol distributions and an equivalence on them, two prefixes share a prefix class when their distributions stay equivalent after any common suffix.
 
 *Makes the theorem clean to state or prove.* MSC 68Q45 (Formal languages and automata), 68T50. arXiv cs.FL, cs.LG. Level 4: research.
 
@@ -3149,7 +3149,7 @@
 
 ### Tensor cells let automata run in parallel
 
-**Remember:** Paired cells let both machines keep events active.
+**Remember:** The tensor product of higher-dimensional automata pairs cells from each, joins their event lists, and acts componentwise on faces, initial, and accepting cells.
 
 *Makes the theorem clean to state or prove.* MSC 68Q45 (Formal languages and automata), 68Q85. arXiv cs.FL. Level 4: research.
 
@@ -3167,7 +3167,7 @@
 
 ### Defining handlers as algebra maps makes them respect the effect equations
 
-**Remember:** A map out of a quotient cannot separate identified computations.
+**Remember:** A handler is an operation-preserving map from the free model of an effect theory on return values into another model of the theory.
 
 *True by definition. Confidence: medium.* MSC 68Q55 (Semantics in the theory of computing), 18C10. arXiv cs.PL, cs.LO. Level 4: research.
 
@@ -3185,7 +3185,7 @@
 
 ### Defining sequencing as an algebra map makes effect operations commute with it
 
-**Remember:** Substitution at the leaves leaves the operation nodes alone.
+**Remember:** Sequencing along f: X → T(Y) is the unique operation-preserving map T(X) → T(Y) on free effect models that substitutes f(x) at each leaf x.
 
 *True by definition. Confidence: medium.* MSC 68Q55 (Semantics in the theory of computing), 18C15. arXiv cs.PL, math.CT. Level 4: research.
 
@@ -3203,7 +3203,7 @@
 
 ### The later modality gives guarded fixed points without inconsistency
 
-**Remember:** You may call yourself recursively, but only one step later.
+**Remember:** The later modality ▷A shifts a stagewise type A up one stage with a singleton at zero, while next: A → ▷A restricts each stage to the previous one.
 
 *Rules out counterexamples.* MSC 68Q55 (Semantics in the theory of computing), 03B38, 03D65. arXiv cs.LO, math.LO. Level 4: research.
 
@@ -3221,7 +3221,7 @@
 
 ### Least stream solutions give Kahn networks one result across fair schedules
 
-**Remember:** Fair runs compute the same least solution.
+**Remember:** A Kahn network links deterministic processes by one-writer, one-reader unbounded FIFO channels with blocking reads and denotes its least stream solution.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 68Q85 (Models and methods for concurrent and distributed computing (process algebras, bisimulation, transition nets, etc.)), 68Q55. arXiv cs.DC, cs.LO. Level 4: research.
 
@@ -3237,7 +3237,7 @@
 
 ### Doubling metrics allow fast closest pair
 
-**Remember:** Cover each ball with at most 2ᵈ balls of half its radius.
+**Remember:** The doubling dimension of a metric space is the least d such that every ball is covered by at most 2ᵈ balls of half its radius.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 68R12 (Metric embeddings as related to computational problems and algorithms), 68U05. arXiv cs.DS, cs.CG. Level 4: research.
 
@@ -3255,7 +3255,7 @@
 
 ### Comparing infinite words with their suffixes gives unique Lyndon factorizations
 
-**Remember:** Compare infinite words with their tails, not with rotations.
+**Remember:** At first difference under position-wise orders, generalized Lyndon means smaller than every nonempty proper suffix if infinite, or www… smaller than nontrivial shifts' repeats.
 
 *Makes the theorem clean to state or prove.* MSC 68R15 (Combinatorics on words), 05A05. arXiv math.CO, cs.DM. Level 4: research.
 
@@ -3274,7 +3274,7 @@
 
 ### Kernel evaluations reduce each learned layer to a finite span
 
-**Remember:** Keep only what the training points can see.
+**Remember:** A layer's training evaluation span is the linear span of the Hilbert-space vectors whose inner products give each output coordinate at each reaching training input.
 
 *True by definition.* MSC 68T05 (Learning and adaptive systems in artificial intelligence), 68T07, 46E22. arXiv cs.LG, stat.ML. Level 4: research.
 

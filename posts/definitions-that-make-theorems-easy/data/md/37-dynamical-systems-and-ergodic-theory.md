@@ -1,6 +1,6 @@
 ### Repeating a prescribed block makes periodic sequences dense
 
-**Remember:** Repeat the block and the shift returns to its start.
+**Remember:** The one-sided full shift deletes the first letter of infinite sequences over a finite alphabet, where two sequences are close if they share a long prefix.
 
 *True by definition.* MSC 37B10 (Symbolic dynamics), 37C25. arXiv math.DS. Level 1: early undergraduate.
 
@@ -16,7 +16,7 @@
 
 ### Subtracting the identity finds a fixed point on a closed interval
 
-**Remember:** Subtract the diagonal to turn a fixed point into a zero.
+**Remember:** A fixed point of f satisfies f(x) = x, which is a zero of the displacement function f(x) − x.
 
 *Rules out counterexamples.* MSC 37C25 (Fixed points and periodic points of dynamical systems; fixed-point index theory; local dynamics), 37E05. arXiv math.DS. Level 1: early undergraduate.
 
@@ -32,7 +32,7 @@
 
 ### Unfolding makes corner hits rational
 
-**Remember:** Reflect the table, and the ball travels straight.
+**Remember:** Unfolding a unit-square billiard reflects the square across each hit wall so the ray goes straight across a plane tiling with integer-lattice corners.
 
 *True by definition.* MSC 37C83 (Dynamical systems with singularities (billiards, etc.)). arXiv math.DS. Level 1: early undergraduate.
 
@@ -50,7 +50,7 @@
 
 ### A first differing symbol proves the full shift is sensitive
 
-**Remember:** The first difference eventually reaches the front.
+**Remember:** The one-sided full shift on ≥ 2 symbols deletes the first letter, with distance 2⁻ᵏ between sequences first differing at index k ≥ 0.
 
 *True by definition.* MSC 37B10 (Symbolic dynamics), 37B05. arXiv math.DS. Level 2: later undergraduate.
 
@@ -66,7 +66,7 @@
 
 ### All long graph walks give exactly the mixing shifts
 
-**Remember:** Mixing needs a connecting walk at every late time.
+**Remember:** A graph shift consists of two-sided vertex walks on a directed graph, which is primitive when walks of every large enough length join every ordered vertex pair.
 
 *Rules out counterexamples.* MSC 37B10 (Symbolic dynamics), 37B05. arXiv math.DS. Level 2: later undergraduate.
 
@@ -82,7 +82,7 @@
 
 ### Closed shift spaces stay closed under sliding block codes
 
-**Remember:** Shift spaces are closed and shift-invariant, and codes keep both.
+**Remember:** A shift space is a closed subset of the full shift mapped onto itself by the left shift, and a sliding block code is a continuous shift-commuting map to a full shift.
 
 *True by definition.* MSC 37B10 (Symbolic dynamics). arXiv math.DS. Level 2: later undergraduate.
 
@@ -98,7 +98,7 @@
 
 ### Finite forbidden words make violations detectable in open sets
 
-**Remember:** One forbidden block rules out a whole open cylinder.
+**Remember:** A two-sided shift space consists of sequences avoiding a list of forbidden finite words, while basic open cylinders fix a given block at a given position.
 
 *Rules out counterexamples.* MSC 37B10 (Symbolic dynamics). arXiv math.DS. Level 2: later undergraduate.
 
@@ -114,7 +114,7 @@
 
 ### Fixed blocks make the full shift mix
 
-**Remember:** Far enough apart, two prescribed blocks never conflict.
+**Remember:** The one-sided full shift deletes the first symbol of infinite sequences over a finite alphabet, with basic open cylinders prescribing a finite prefix.
 
 *True by definition.* MSC 37B10 (Symbolic dynamics), 37B05. arXiv math.DS. Level 2: later undergraduate.
 
@@ -130,7 +130,7 @@
 
 ### Overlapping blocks turn finite rules into a directed graph
 
-**Remember:** A longer symbol remembers the letters a local rule needs.
+**Remember:** A shift of finite type avoids a finite list of words of length ≤ m + 1, and its higher block code replaces each letter with the m-block starting there.
 
 *True by definition.* MSC 37B10 (Symbolic dynamics). arXiv math.DS. Level 2: later undergraduate.
 
@@ -146,7 +146,7 @@
 
 ### Ternary addresses turn a Cantor map into the full shift
 
-**Remember:** On the Cantor set, one step forgets the first ternary digit.
+**Remember:** A Cantor point's ternary address uses only digits 0 and 2 in base 3, and T sends x to 3x on the left third and 3x − 2 on the right third.
 
 *True by definition.* MSC 37B10 (Symbolic dynamics), 37E05. arXiv math.DS. Level 2: later undergraduate.
 
@@ -162,7 +162,7 @@
 
 ### Continuous maps give bijective cellular automata local inverses
 
-**Remember:** Continuous plus shift-commuting means local, and inverses keep both.
+**Remember:** A cellular automaton is a continuous self-map of the two-sided full shift, with the product topology, that commutes with the left shift.
 
 *True by definition.* MSC 37B15 (Dynamical aspects of cellular automata), 68Q80. arXiv math.DS, nlin.CG. Level 2: later undergraduate.
 
@@ -180,7 +180,7 @@
 
 ### Minimal invariant sets give recurrent points
 
-**Remember:** A minimal set cannot contain a smaller set of late orbit limits.
+**Remember:** Point x is recurrent if x lies in its forward-orbit limit set ω(x), and a minimal set is a smallest nonempty closed set mapped into itself by f.
 
 *True by definition. Confidence: medium.* MSC 37B20 (Notions of recurrence and recurrent behavior in topological dynamical systems). arXiv math.DS. Level 2: later undergraduate.
 
@@ -196,7 +196,7 @@
 
 ### Nested tails give compact and nonempty ω-limit sets
 
-**Remember:** Nested closed tails in a compact space share a common point.
+**Remember:** The ω-limit set of x is the intersection over all times t of the closures of its forward orbit tails after time t.
 
 *True by definition.* MSC 37B20 (Notions of recurrence and recurrent behavior in topological dynamical systems), 37B02. arXiv math.DS. Level 2: later undergraduate.
 
@@ -212,7 +212,7 @@
 
 ### Shifting the sequence makes limit sets invariant
 
-**Remember:** Shift every time by s, and they still tend to infinity.
+**Remember:** For a flow Φ on a metric space, the ω-limit set of x is the set of limits of Φₜₙ(x) along times tₙ → ∞.
 
 *True by definition.* MSC 37B20 (Notions of recurrence and recurrent behavior in topological dynamical systems), 34C05. arXiv math.DS. Level 2: later undergraduate.
 
@@ -228,7 +228,7 @@
 
 ### Flow maps compose because time shifts preserve autonomous solutions
 
-**Remember:** Restart from where you are, not from when you started.
+**Remember:** For a time-independent autonomous equation x′ = f(x), the flow map Φₜ sends each state to the state reached after time t.
 
 *True by definition.* MSC 37C10 (Dynamics induced by flows and semiflows), 34A12. arXiv math.DS, math.CA. Level 2: later undergraduate.
 
@@ -244,7 +244,7 @@
 
 ### A full return makes cycle stability a fixed point test
 
-**Remember:** Check the slope after one full lap.
+**Remember:** For a cycle of least period n, the return map is fⁿ and its multiplier is (fⁿ)′, the product of slopes of f along the cycle.
 
 *True by definition.* MSC 37C25 (Fixed points and periodic points of dynamical systems; fixed-point index theory; local dynamics), 37E05. arXiv math.DS. Level 2: later undergraduate.
 
@@ -260,7 +260,7 @@
 
 ### A Lyapunov function that never rises keeps nearby points nearby
 
-**Remember:** Low values of V cannot climb out of a low sublevel.
+**Remember:** On a compact interval, a Lyapunov function for a fixed point p is continuous, zero at p and positive elsewhere, with V(f(x)) ≤ V(x) near p.
 
 *True by definition. Confidence: medium.* MSC 37C25 (Fixed points and periodic points of dynamical systems; fixed-point index theory; local dynamics). arXiv math.DS. Level 2: later undergraduate.
 
@@ -276,7 +276,7 @@
 
 ### A slope away from unit magnitude decides fixed point stability
 
-**Remember:** Away from magnitude one, the slope alone decides attraction or repulsion.
+**Remember:** A fixed point of a differentiable real map is hyperbolic when the slope there has absolute value not equal to 1.
 
 *Rules out counterexamples.* MSC 37C25 (Fixed points and periodic points of dynamical systems; fixed-point index theory; local dynamics), 37E05. arXiv math.DS. Level 2: later undergraduate.
 
@@ -292,7 +292,7 @@
 
 ### A transverse fixed point survives small parameter changes
 
-**Remember:** A crossing survives a small push, but a tangency can vanish.
+**Remember:** A fixed point of a differentiable map f is transverse when the graph crosses the diagonal with f(x) − x having nonzero derivative.
 
 *Rules out counterexamples. Confidence: medium.* MSC 37C25 (Fixed points and periodic points of dynamical systems; fixed-point index theory; local dynamics), 37E05. arXiv math.DS. Level 2: later undergraduate.
 
@@ -308,7 +308,7 @@
 
 ### Conjugacy preserves least periods by matching each step
 
-**Remember:** Match one step and every return time matches.
+**Remember:** A topological conjugacy between maps f and g is a homeomorphism h satisfying h ∘ f = g ∘ h.
 
 *Rules out counterexamples.* MSC 37C25 (Fixed points and periodic points of dynamical systems; fixed-point index theory; local dynamics), 37C15. arXiv math.DS. Level 2: later undergraduate.
 
@@ -324,7 +324,7 @@
 
 ### Counting all returns separates points of each least period
 
-**Remember:** A return at time n allows only periods that divide n.
+**Remember:** The time-n return count of f counts points with fⁿ(x) = x, whose least period is their first positive return time.
 
 *True by definition.* MSC 37C25 (Fixed points and periodic points of dynamical systems; fixed-point index theory; local dynamics). arXiv math.DS. Level 2: later undergraduate.
 
@@ -340,7 +340,7 @@
 
 ### Hyperbolic equilibria make the linearization a faithful picture of the flow
 
-**Remember:** No eigenvalue on the imaginary axis, so the linear part decides.
+**Remember:** An equilibrium u\* of du/dt = f(u) is hyperbolic when the Jacobian of f at u\* has no eigenvalue with zero real part.
 
 *Rules out counterexamples. Confidence: medium.* MSC 37C25 (Fixed points and periodic points of dynamical systems; fixed-point index theory; local dynamics), 37D05, 34C41. arXiv math.DS, math.CA. Level 2: later undergraduate.
 
@@ -358,7 +358,7 @@
 
 ### Branch codes let the tent map inherit dense periodic points
 
-**Remember:** A repeating branch code gives a point that returns.
+**Remember:** For x ∈ \[0, 1\] under the tent map T(x) = 2 min(x, 1 − x), the branch code records whether each Tⁿ(x) hits \[0, ½\] or \[½, 1\].
 
 *True by definition.* MSC 37E05 (Dynamical systems involving maps of the interval), 37B10. arXiv math.DS. Level 2: later undergraduate.
 
@@ -374,7 +374,7 @@
 
 ### Interval coverings turn a three-cycle into all least periods
 
-**Remember:** Close a loop of coverings to find a periodic orbit.
+**Remember:** Closed interval I covers J under continuous f when f(I) contains J, and a covering loop is a cycle I₁ → … → Iₖ → I₁ of coverings.
 
 *Makes the theorem clean to state or prove.* MSC 37E05 (Dynamical systems involving maps of the interval), 37C25. arXiv math.DS. Level 2: later undergraduate.
 
@@ -392,7 +392,7 @@
 
 ### Logarithms turn repeated stretching into average slopes
 
-**Remember:** Logarithms turn a product of step stretches into a sum.
+**Remember:** The Lyapunov exponent of the orbit of x₀ under differentiable f is the limit, when it exists, of (1/n) ln \|(fⁿ)′(x₀)\|.
 
 *True by definition.* MSC 37E05 (Dynamical systems involving maps of the interval), 37C25. arXiv math.DS. Level 2: later undergraduate.
 
@@ -408,7 +408,7 @@
 
 ### Separated branch itineraries identify the logistic Cantor set
 
-**Remember:** Where the branches separate, each infinite address names one point.
+**Remember:** For f(x) = rx(1 − x) with r &gt; 4, survivors stay in \[0, 1\] forever and their addresses record which of two disjoint intervals mapping onto \[0, 1\] they visit.
 
 *True by definition. Confidence: medium.* MSC 37E05 (Dynamical systems involving maps of the interval), 37B10. arXiv math.DS. Level 2: later undergraduate.
 
@@ -424,7 +424,7 @@
 
 ### Sharkovskii’s order classifies the possible sets of least periods
 
-**Remember:** List odd multiples by powers of two, then count powers backward.
+**Remember:** Sharkovskii’s order lists 3, 5, 7, …, then 2·3, 2·5, …, then higher 2ᵏ times odds at least 3, and ends with powers of 2 descending: …, 8, 4, 2, 1.
 
 *Makes the theorem clean to state or prove.* MSC 37E05 (Dynamical systems involving maps of the interval), 37C25. arXiv math.DS. Level 2: later undergraduate.
 
@@ -442,7 +442,7 @@
 
 ### Subtracting known returns exposes the logistic map’s two-cycle
 
-**Remember:** Cancel the fixed-point factor before solving for a two-cycle.
+**Remember:** A two-cycle of f is two distinct points swapped by f, so for f(x) = rx(1 − x) its points satisfy f(f(x)) = x but not f(x) = x.
 
 *True by definition.* MSC 37E05 (Dynamical systems involving maps of the interval), 37C25. arXiv math.DS. Level 2: later undergraduate.
 
@@ -460,7 +460,7 @@
 
 ### Orbit averages give invariant probabilities
 
-**Remember:** Shifting a long orbit average changes only its two ends.
+**Remember:** For continuous F on a nonempty compact metric space, the n-th orbit average puts mass 1/n on x, …, Fⁿ⁻¹x with repeats, and weak convergence means continuous integrals converge.
 
 *True by definition.* MSC 37A05 (Dynamical aspects of measure-preserving transformations). arXiv math.DS. Level 3: graduate.
 
@@ -476,7 +476,7 @@
 
 ### Cohomologous cocycles give conjugate extensions
 
-**Remember:** Changing the zero of each group fiber changes no orbit structure.
+**Remember:** Cocycles over measure-preserving T add measurable compact-abelian increments, and a, b are cohomologous when b − a = u∘T − u almost everywhere for measurable u.
 
 *True by definition.* MSC 37A20 (Algebraic ergodic theory, cocycles, orbit equivalence, ergodic equivalence relations). arXiv math.DS. Level 3: graduate.
 
@@ -492,7 +492,7 @@
 
 ### An ergodic square rules out nonconstant eigenfunctions
 
-**Remember:** An eigenfunction times its conjugate gives an invariant function on the square.
+**Remember:** Invertible probability-preserving T is weakly mixing when T × T has only measure 0 or 1 invariant sets, and an eigenfunction is nonzero square-integrable f with f∘T = λf.
 
 *True by definition.* MSC 37A25 (Ergodicity, mixing, rates of mixing), 37A30. arXiv math.DS. Level 3: graduate.
 
@@ -508,7 +508,7 @@
 
 ### Ergodic measures are extreme points, so every compact system has one
 
-**Remember:** Ergodic measures are the corners of the convex set of invariant measures.
+**Remember:** An invariant probability measure is ergodic when every invariant set has measure 0 or 1, making it an extreme point of the convex set of invariant probabilities.
 
 *Makes the theorem clean to state or prove.* MSC 37A25 (Ergodicity, mixing, rates of mixing), 37A05, 28D05. arXiv math.DS. Level 3: graduate.
 
@@ -526,7 +526,7 @@
 
 ### Ergodicity makes time averages equal space averages
 
-**Remember:** An ergodic system cannot split into two invariant positive-measure pieces.
+**Remember:** A probability-preserving map is ergodic when invariant measurable sets have measure 0 or 1, or invariant integrable functions are constant almost everywhere.
 
 *Makes the theorem clean to state or prove.* MSC 37A25 (Ergodicity, mixing, rates of mixing), 37A30. arXiv math.DS. Level 3: graduate.
 
@@ -544,7 +544,7 @@
 
 ### Independent coordinates make Bernoulli shifts mix
 
-**Remember:** Far apart finite coordinate blocks use independent samples.
+**Remember:** A Bernoulli shift shifts a sequence one coordinate under the product measure where all coordinates are independent and identically distributed.
 
 *True by definition.* MSC 37A25 (Ergodicity, mixing, rates of mixing), 37A50. arXiv math.DS. Level 3: graduate.
 
@@ -560,7 +560,7 @@
 
 ### The ergodic-product definition makes weak mixing closed under products
 
-**Remember:** Test the two factors against an ergodic system one at a time.
+**Remember:** A probability-preserving map T is weakly mixing when T × R with product measure is ergodic for every ergodic probability-preserving R.
 
 *True by definition.* MSC 37A25 (Ergodicity, mixing, rates of mixing). arXiv math.DS. Level 3: graduate.
 
@@ -576,7 +576,7 @@
 
 ### The function definition makes strong mixing an operator invariant
 
-**Remember:** Mixing is a statement about inner products, which unitaries preserve.
+**Remember:** Probability-preserving T is strongly mixing when μ(A ∩ T⁻ⁿB) → μ(A)μ(B), or ⟨Uⁿf, g⟩ → 0 for mean-zero square-integrable f, g with Uf = f∘T.
 
 *True by definition.* MSC 37A25 (Ergodicity, mixing, rates of mixing), 37A30. arXiv math.DS. Level 3: graduate.
 
@@ -592,7 +592,7 @@
 
 ### The invariant-function definition makes ergodic eigenspaces one-dimensional
 
-**Remember:** Ratios of matching eigenfunctions are invariant, so ergodicity makes them constant.
+**Remember:** Probability-preserving T is ergodic when invariant square-integrable functions are constant almost everywhere, and nonzero eigenfunctions satisfy f∘T = λf almost everywhere.
 
 *True by definition.* MSC 37A25 (Ergodicity, mixing, rates of mixing), 37A30. arXiv math.DS. Level 3: graduate.
 
@@ -608,7 +608,7 @@
 
 ### Koopman averages converge to projections
 
-**Remember:** Average the iterates of one operator and project onto its fixed functions.
+**Remember:** The Koopman operator U of T sends f to f ∘ T, and the n-th orbit average of f is the average of f, Uf, …, Uⁿ⁻¹f.
 
 *Makes the theorem clean to state or prove.* MSC 37A30 (Ergodic theorems, spectral theory, Markov operators). arXiv math.DS. Level 3: graduate.
 
@@ -628,7 +628,7 @@
 
 ### Unique ergodicity forces uniform averages
 
-**Remember:** Every limiting orbit measure must be the same one.
+**Remember:** A continuous map on a compact metric space is uniquely ergodic when exactly one Borel probability measure is invariant under it.
 
 *Rules out counterexamples.* MSC 37A30 (Ergodic theorems, spectral theory, Markov operators), 37A25. arXiv math.DS. Level 3: graduate.
 
@@ -646,7 +646,7 @@
 
 ### Defining generators by symbolic names makes the system a shift
 
-**Remember:** Each point's itinerary is its unique name, so names become coordinates.
+**Remember:** A finite measurable partition Q is a forward generator for T when distinct points on a full-measure set have distinct sequences of Q-pieces containing x, Tx, T²x, ….
 
 *True by definition. Confidence: medium.* MSC 37A35 (Entropy and other invariants, isomorphism, classification in ergodic theory), 37B10. arXiv math.DS. Level 3: graduate.
 
@@ -662,7 +662,7 @@
 
 ### Kolmogorov–Sinai entropy is an isomorphism invariant by its definition
 
-**Remember:** Take the supremum over all partitions, and isomorphisms cannot change it.
+**Remember:** The Kolmogorov–Sinai entropy of measure-preserving T is the supremum over finite measurable partitions Q of limₙ Hₙ/n, the Shannon entropy rate of n orbit labels.
 
 *True by definition.* MSC 37A35 (Entropy and other invariants, isomorphism, classification in ergodic theory), 28D20. arXiv math.DS. Level 3: graduate.
 
@@ -681,7 +681,7 @@
 
 ### The partition supremum makes entropy decrease under factor maps
 
-**Remember:** Every factor partition pulls back upstairs with the same entropy.
+**Remember:** The entropy h(T) of probability-preserving T is the supremum over finite measurable partitions Q of h(T, Q) = limₙ Hₙ/n for the n-step Shannon entropy Hₙ.
 
 *True by definition.* MSC 37A35 (Entropy and other invariants, isomorphism, classification in ergodic theory), 28D20. arXiv math.DS. Level 3: graduate.
 
@@ -697,7 +697,7 @@
 
 ### Natural extensions make the maps h∘g and g∘h conjugate
 
-**Remember:** Keep every past, and swapping the factors costs nothing.
+**Remember:** The natural extension of continuous f on compact X maps each backward orbit (x₀, x₁, …) with f(xᵢ₊₁) = xᵢ to (f(x₀), x₀, x₁, …) in the product topology.
 
 *True by definition. Confidence: medium.* MSC 37B02 (Dynamics in general topological spaces), 37C15, 54B35. arXiv math.DS. Level 3: graduate.
 
@@ -715,7 +715,7 @@
 
 ### Devaney chaos needs no metric, because sensitivity follows from the rest
 
-**Remember:** Transitivity plus dense periodic orbits already force sensitivity.
+**Remember:** A continuous map of an infinite metric space is Devaney chaotic when periodic points are dense and every nonempty open U has a forward iterate meeting every nonempty open V.
 
 *True by definition. Confidence: medium.* MSC 37B05 (Dynamical systems involving transformations and group actions with special properties (minimality, distality, proximality, expansivity, etc.)), 37B20. arXiv math.DS. Level 3: graduate.
 
@@ -733,7 +733,7 @@
 
 ### On compact spaces, expansivity does not depend on the metric
 
-**Remember:** One fixed gap eventually separates every pair of distinct points.
+**Remember:** A homeomorphism f of a metric space is expansive when some fixed ε₀ &gt; 0 puts every distinct pair at least ε₀ apart under some forward or backward iterate fⁿ.
 
 *Rules out counterexamples. Confidence: medium.* MSC 37B05 (Dynamical systems involving transformations and group actions with special properties (minimality, distality, proximality, expansivity, etc.)). arXiv math.DS. Level 3: graduate.
 
@@ -749,7 +749,7 @@
 
 ### A graph presentation makes shift entropy a matrix growth rate
 
-**Remember:** Count graph walks with matrix powers, then take the logarithmic growth rate.
+**Remember:** The vertex shift of a finite directed graph with at most one edge per ordered vertex pair is its left-shifted bi-infinite walks, with entropy limₙ (log Bₙ)/n for length-n walks Bₙ.
 
 *True by definition.* MSC 37B10 (Symbolic dynamics), 37B40. arXiv math.DS. Level 3: graduate.
 
@@ -765,7 +765,7 @@
 
 ### Images of finite-type shifts make sofic shifts closed under coding
 
-**Remember:** An image of an image of a finite-type shift is still sofic.
+**Remember:** A sofic shift is the image under a continuous shift-commuting sliding block code of a finite-type shift defined by finitely many forbidden blocks.
 
 *True by definition.* MSC 37B10 (Symbolic dynamics), 68Q45. arXiv math.DS. Level 3: graduate.
 
@@ -783,7 +783,7 @@
 
 ### Swapping graph halves conjugates shifts
 
-**Remember:** Move each pair boundary one edge along a bipartite path.
+**Remember:** Strong shift equivalence chains elementary steps where nonnegative integer matrices factor as RS and SR for rectangular nonnegative integer R and S.
 
 *True by definition.* MSC 37B10 (Symbolic dynamics), 37C15. arXiv math.DS. Level 3: graduate.
 
@@ -801,7 +801,7 @@
 
 ### Synchronizing words distinguish finite type
 
-**Remember:** A synchronizing word lets any allowed past meet any allowed future.
+**Remember:** An allowed word w in a shift space is synchronizing when whenever uw and wv are allowed, uwv is allowed too.
 
 *Rules out counterexamples.* MSC 37B10 (Symbolic dynamics). arXiv math.DS. Level 3: graduate.
 
@@ -817,7 +817,7 @@
 
 ### Chain recurrence splits every compact flow into recurrent and gradient-like parts
 
-**Remember:** Allow tiny jumps, and every flow becomes recurrent part plus downhill part.
+**Remember:** A point is chain recurrent if for every ε &gt; 0 it returns to itself by orbit steps of duration ≥ 1 with jumps under ε.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 37B20 (Notions of recurrence and recurrent behavior in topological dynamical systems), 37B35. arXiv math.DS. Level 3: graduate.
 
@@ -835,7 +835,7 @@
 
 ### Unique shadowing yields topological stability
 
-**Remember:** A perturbed orbit picks out exactly one nearby true orbit.
+**Remember:** Shadowing gives each ε &gt; 0 a δ &gt; 0 so a true orbit ε-tracks any two-sided δ-pseudo-orbit, and expansivity separates distinct points by c at some iterate.
 
 *Rules out counterexamples.* MSC 37B25 (Stability of topological dynamical systems), 37B65. arXiv math.DS. Level 3: graduate.
 
@@ -855,7 +855,7 @@
 
 ### The Conley index detects nonempty isolated invariant sets
 
-**Remember:** The empty invariant set has the index of a point.
+**Remember:** An isolated invariant set S is all complete orbits inside a compact neighborhood N, and its Conley index is the pointed homotopy type of N/L for exit set L.
 
 *True by definition.* MSC 37B30 (Index theory for dynamical systems, Morse-Conley indices). arXiv math.DS. Level 3: graduate.
 
@@ -873,7 +873,7 @@
 
 ### Bundled orbit names scale entropy
 
-**Remember:** Bundle k consecutive readings into each reading of the faster clock.
+**Remember:** Topological entropy is the supremum over finite open covers C of limₙ log N(n)/n, where N(n) is the fewest n-step names from C covering all orbits.
 
 *True by definition.* MSC 37B40 (Topological entropy). arXiv math.DS. Level 3: graduate.
 
@@ -889,7 +889,7 @@
 
 ### Counting separated orbits gives isometries zero topological entropy
 
-**Remember:** If distances never change, counting longer orbit segments adds nothing.
+**Remember:** Bowen–Dinaburg entropy is the limit as ε → 0 of limsupₙ log N(n, ε)/n, where N(n, ε) is the max points with orbits &gt; ε apart at some k &lt; n.
 
 *True by definition.* MSC 37B40 (Topological entropy). arXiv math.DS. Level 3: graduate.
 
@@ -908,7 +908,7 @@
 
 ### Defining topological entropy by open covers makes it a conjugacy invariant
 
-**Remember:** Built from open sets only, entropy survives every homeomorphism.
+**Remember:** Topological entropy is the supremum over finite open covers C of limₙ H(Cₙ)/n, where H is log fewest sets covering X and Cₙ joins C through f⁻⁽ⁿ⁻¹⁾C.
 
 *True by definition.* MSC 37B40 (Topological entropy). arXiv math.DS. Level 3: graduate.
 
@@ -926,7 +926,7 @@
 
 ### Koopman products add exponents
 
-**Remember:** Multiply the functions and add their growth exponents.
+**Remember:** A Koopman eigenfunction with exponent λ is a nonzero function u in the chosen space satisfying u(Φₜ(x)) = exp(λt)u(x) for every x and t.
 
 *True by definition.* MSC 37C10 (Dynamics induced by flows and semiflows), 34C14. arXiv math.DS. Level 3: graduate.
 
@@ -942,7 +942,7 @@
 
 ### Topological equivalence lets systems with periodic orbits be structurally stable
 
-**Remember:** Match the orbits, not the clocks, and stable systems exist.
+**Remember:** Topological equivalence maps oriented orbits onto oriented orbits by a homeomorphism, and structural stability keeps a vector field equivalent under C¹-small perturbations.
 
 *Makes the theorem clean to state or prove.* MSC 37C15 (Topological and differentiable equivalence, conjugacy, moduli, classification of dynamical systems), 37C20, 37E35. arXiv math.DS. Level 3: graduate.
 
@@ -960,7 +960,7 @@
 
 ### Lefschetz numbers make the zeta function rational
 
-**Remember:** Trace series exponentiate into determinants of the homology maps.
+**Remember:** The Lefschetz number L(f) of a finite polyhedron map is the alternating trace sum on rational homology, and the Lefschetz zeta function is exp(∑ₙ≥₁ L(fⁿ)tⁿ/n).
 
 *True by definition.* MSC 37C25 (Fixed points and periodic points of dynamical systems; fixed-point index theory; local dynamics), 37C30, 55M20. arXiv math.DS, math.AT. Level 3: graduate.
 
@@ -976,7 +976,7 @@
 
 ### Defining transfer by integration makes invariant densities fixed points
 
-**Remember:** Transfer gives the density after one step; invariant means unchanged.
+**Remember:** When T⁻¹ keeps null sets null on a σ-finite space, the transfer Lh transports the density h via ∫ (Lh)g dm = ∫ h(g∘T) dm for all bounded measurable g.
 
 *True by definition.* MSC 37C30 (Functional analytic techniques in dynamical systems; zeta functions, (Ruelle-Frobenius) transfer operators, etc.), 37C40. arXiv math.DS. Level 3: graduate.
 
@@ -992,7 +992,7 @@
 
 ### Edge shifts turn periodic-point counts into a rational zeta function
 
-**Remember:** Closed walks give traces, and the trace series gives a determinant.
+**Remember:** An edge shift is the left shift on two-sided walks in a finite directed graph, and the Artin–Mazur zeta function is exp(∑ₙ≥₁ \|Fix(Tⁿ)\| zⁿ/n) for finite Fix(Tⁿ).
 
 *True by definition.* MSC 37C30 (Functional analytic techniques in dynamical systems; zeta functions, (Ruelle-Frobenius) transfer operators, etc.), 37B10. arXiv math.DS. Level 3: graduate.
 
@@ -1010,7 +1010,7 @@
 
 ### Normalized weights undo pullback
 
-**Remember:** Averaging a value constant on each fiber returns that value.
+**Remember:** A transfer operator sums f over each point's T-preimages with weights, and it is normalized when those weights are nonnegative and sum to 1 at every point.
 
 *True by definition.* MSC 37C30 (Functional analytic techniques in dynamical systems; zeta functions, (Ruelle-Frobenius) transfer operators, etc.), 37D35. arXiv math.DS. Level 3: graduate.
 
@@ -1028,7 +1028,7 @@
 
 ### Writing the Artin–Mazur zeta as a product over orbits gives integer coefficients
 
-**Remember:** Each periodic orbit contributes a geometric series with coefficients zero and one.
+**Remember:** For finitely many fixed points per iterate fⁿ, the Artin–Mazur zeta function exp(∑ₙ≥₁ \|Fix(fⁿ)\|zⁿ/n) has orbit product form ∏ 1/(1 − zᵈ) over periodic orbits of length d.
 
 *True by definition.* MSC 37C30 (Functional analytic techniques in dynamical systems; zeta functions, (Ruelle-Frobenius) transfer operators, etc.). arXiv math.DS. Level 3: graduate.
 
@@ -1046,7 +1046,7 @@
 
 ### Pseudo-orbits make computed orbits of chaotic maps meaningful
 
-**Remember:** A computed orbit is a pseudo-orbit, and a true orbit shadows it.
+**Remember:** A two-sided ε-pseudo-orbit of a self-map f on a metric space is a bi-infinite sequence (xᵢ) satisfying d(f(xᵢ), xᵢ₊₁) &lt; ε for every integer i.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 37C50 (Approximate trajectories (pseudotrajectories, shadowing, etc.) in smooth dynamics), 37B65. arXiv math.DS. Level 3: graduate.
 
@@ -1064,7 +1064,7 @@
 
 ### Positive invariant volume excludes sinks
 
-**Remember:** A sink shrinks a neighborhood, but invariant volume cannot shrink.
+**Remember:** An invariant volume of a flow is a measure with a smooth positive density giving every set and its image under the flow the same volume.
 
 *Rules out counterexamples.* MSC 37C70 (Attractors and repellers of smooth dynamical systems and their topological structure), 37J60. arXiv math.DS. Level 3: graduate.
 
@@ -1082,7 +1082,7 @@
 
 ### Rational angles let a billiard table unfold into a compact translation surface
 
-**Remember:** Reflect the table, not the ball.
+**Remember:** A rational polygon has angles in ℚπ, giving a finite linear reflection group G; its unfolding glues one copy per element of G along matching reflected sides by translation.
 
 *True by definition.* MSC 37C83 (Dynamical systems with singularities (billiards, etc.)), 37E35, 32G15. arXiv math.DS. Level 3: graduate.
 
@@ -1102,7 +1102,7 @@
 
 ### Transversality excludes fragile saddle connections in Morse–Smale flows
 
-**Remember:** Stable and unstable manifolds must cross cleanly, never merely touch.
+**Remember:** A closed-manifold smooth flow is Morse–Smale if its nonwandering set is finitely many hyperbolic equilibria and periodic orbits with stable/unstable tangent spaces spanning TₓM.
 
 *Rules out counterexamples.* MSC 37D15 (Morse-Smale systems), 37C20, 37E35. arXiv math.DS. Level 3: graduate.
 
@@ -1120,7 +1120,7 @@
 
 ### Markov rectangles give finite-type coding
 
-**Remember:** Compatible rectangles make consecutive steps enough to test a whole itinerary.
+**Remember:** A Markov partition finitely covers a hyperbolic set by disjoint-relative-interior closed rectangles; f maps R's stable slice into S's and unstable over S's if x ∈ int R, f(x) ∈ int S.
 
 *Makes the theorem clean to state or prove.* MSC 37D20 (Uniformly hyperbolic systems (expanding, Anosov, Axiom A, etc.)), 37B10. arXiv math.DS. Level 3: graduate.
 
@@ -1140,7 +1140,7 @@
 
 ### Rotation averages survive coordinate changes
 
-**Remember:** A bounded coordinate change disappears when divided by the number of steps.
+**Remember:** The rotation number of an orientation-preserving circle homeomorphism is limₙ (Fⁿ(x) − x)/n mod 1 for an increasing lift F on ℝ with F(x + 1) = F(x) + 1.
 
 *True by definition.* MSC 37E10 (Dynamical systems involving maps of the circle). arXiv math.DS. Level 3: graduate.
 
@@ -1156,7 +1156,7 @@
 
 ### Translation charts give every direction its own flow on the surface
 
-**Remember:** Translations do not turn a compass needle.
+**Remember:** A translation surface is a closed surface with finitely many cone points whose planar charts away from them change by translations z ↦ z + c.
 
 *True by definition.* MSC 37E35 (Flows on surfaces), 30F30, 57M50. arXiv math.DS, math.GT. Level 3: graduate.
 
@@ -1174,7 +1174,7 @@
 
 ### Bounded variation excludes wandering intervals
 
-**Remember:** Control the total changes of the derivative to control orbit distortion.
+**Remember:** A circle diffeomorphism has derivative of bounded variation when ∑ \|f′(xᵢ₊₁) − f′(xᵢ)\| stays uniformly bounded over all finite ordered partitions.
 
 *Rules out counterexamples.* MSC 37E45 (Rotation numbers and vectors), 37E10. arXiv math.DS. Level 3: graduate.
 
@@ -1192,7 +1192,7 @@
 
 ### Defining Lattès maps as quotients of torus maps makes their Julia set the whole sphere
 
-**Remember:** Chaos on the torus is plain multiplication, and the quotient map carries it to the sphere.
+**Remember:** A Lattès map is a degree ≥ 2 rational sphere map f satisfying f∘Θ = Θ∘L for an affine map L(z) = az + b on a complex torus T = ℂ/Λ and a non-constant holomorphic surjection Θ.
 
 *True by definition.* MSC 37F10 (Dynamics of complex polynomials, rational maps, entire and meromorphic functions; Fatou and Julia sets), 30D05. arXiv math.DS, math.CV. Level 3: graduate.
 
@@ -1210,7 +1210,7 @@
 
 ### Normalized escape rates scale
 
-**Remember:** One more iterate multiplies the escape rate by the degree.
+**Remember:** The escape rate of z under a polynomial P of degree d ≥ 2 is G(z) = limₙ log⁺\|Pⁿ(z)\|/dⁿ, where log⁺r = log max(1, r).
 
 *True by definition.* MSC 37F10 (Dynamics of complex polynomials, rational maps, entire and meromorphic functions; Fatou and Julia sets), 30D05. arXiv math.DS, math.CV. Level 3: graduate.
 
@@ -1228,7 +1228,7 @@
 
 ### Evaluating the Böttcher coordinate at the critical value shows that the Mandelbrot set is connected
 
-**Remember:** Ask where the critical value sits in its own dynamical plane.
+**Remember:** For f<sub>c</sub>(z) = z² + c, the Böttcher coordinate Φ<sub>c</sub> satisfies Φ<sub>c</sub>(f<sub>c</sub>(z)) = Φ<sub>c</sub>(z)² and Φ<sub>c</sub>(z)/z → 1 near ∞, giving Φ<sub>M</sub>(c) = Φ<sub>c</sub>(c) outside the Mandelbrot set M of bounded 0-orbits.
 
 *True by definition.* MSC 37F46 (Bifurcations; parameter spaces in holomorphic dynamics; the Mandelbrot and Multibrot sets), 37F10. arXiv math.DS, math.CV. Level 3: graduate.
 
@@ -1246,7 +1246,7 @@
 
 ### Shared randomness gives unique stationarity
 
-**Remember:** Move two points by the same random map; their laws draw together.
+**Remember:** Random maps contract on average when the same map shrinks expected distance by uniform λ &lt; 1, and Wasserstein distance is the infimum expected distance over joint samples of two laws.
 
 *True by definition.* MSC 37H12 (Random iteration), 37A30. arXiv math.DS. Level 3: graduate.
 
@@ -1262,7 +1262,7 @@
 
 ### The symplectic definition makes Hamiltonian energy conservation immediate
 
-**Remember:** Energy change is ω(X, X), and alternating forms kill it.
+**Remember:** For a closed, nondegenerate, alternating symplectic form ω, the Hamiltonian vector field X of H satisfies dH(Y) = ω(X, Y) for every tangent vector Y.
 
 *True by definition.* MSC 37J06 (General theory of finite-dimensional Hamiltonian and Lagrangian systems, Hamiltonian and Lagrangian structures, symmetries, invariants), 70H05. arXiv math.SG, math-ph. Level 3: graduate.
 
@@ -1278,7 +1278,7 @@
 
 ### Signed products make canonical graphs Lagrangian
 
-**Remember:** On the graph, the two forms cancel exactly when the map preserves them.
+**Remember:** The signed form on M₁ × M₂ is the pullback of ω₂ minus ω₁, and a submanifold is Lagrangian when it has half the ambient dimension and the form vanishes on its tangent spaces.
 
 *True by definition.* MSC 37J11 (Symplectic and canonical mappings). arXiv math.SG. Level 3: graduate.
 
@@ -1294,7 +1294,7 @@
 
 ### Commuting flows make compact regular level sets tori
 
-**Remember:** n commuting flows turn each level set into one group orbit.
+**Remember:** A symplectic 2n-manifold system is Liouville integrable with n Poisson-commuting conserved functions of independent differentials, and common levels where independence holds are regular.
 
 *True by definition.* MSC 37J35 (Completely integrable finite-dimensional Hamiltonian systems, integration methods, integrability tests), 70H06. arXiv math.DS, math.SG. Level 3: graduate.
 
@@ -1314,7 +1314,7 @@
 
 ### Commuting integrals give Lagrangian fibers
 
-**Remember:** Zero brackets mean zero pairings, so common levels are Lagrangian.
+**Remember:** A completely integrable system on a symplectic 2n-manifold has n smooth Poisson-commuting functions with differentials independent on a dense open set and everywhere on regular levels.
 
 *Rules out counterexamples.* MSC 37J35 (Completely integrable finite-dimensional Hamiltonian systems, integration methods, integrability tests), 53D12. arXiv math.DS, math.SG. Level 3: graduate.
 
@@ -1330,7 +1330,7 @@
 
 ### Extra noncommuting integrals shrink invariant tori, closing Kepler orbits
 
-**Remember:** More conserved quantities leave less room, so the tori shrink.
+**Remember:** A system with n degrees of freedom is superintegrable if k &gt; n independent conserved quantities have Poisson brackets depending on them and constant matrix kernel dimension m = 2n − k.
 
 *Makes the theorem clean to state or prove.* MSC 37J35 (Completely integrable finite-dimensional Hamiltonian systems, integration methods, integrability tests), 70H06. arXiv math.DS, math.SG. Level 3: graduate.
 
@@ -1348,7 +1348,7 @@
 
 ### Lax pairs preserve eigenvalues
 
-**Remember:** A commutator changes the matrix basis, not its eigenvalues.
+**Remember:** A matrix Lax representation writes a system as dL/dt = BL − LB for state-dependent matrices L and B, changing L only by an infinitesimal basis change.
 
 *True by definition.* MSC 37J35 (Completely integrable finite-dimensional Hamiltonian systems, integration methods, integrability tests), 70H06. arXiv math.DS, physics.class-ph. Level 3: graduate.
 
@@ -1367,7 +1367,7 @@
 
 ### Isoenergetic nondegeneracy traps orbits between KAM tori
 
-**Remember:** Fix the energy, and the frequency ratios must still move.
+**Remember:** An integrable Hamiltonian h(I) is isoenergetically nondegenerate when, on each energy level, its frequency ratios change with the actions at a nonzero rate.
 
 *Rules out counterexamples. Confidence: medium.* MSC 37J40 (Perturbations of finite-dimensional Hamiltonian systems, normal forms, small divisors, KAM theory, Arnol'd diffusion), 70H08, 37J25. arXiv math.DS. Level 3: graduate.
 
@@ -1385,7 +1385,7 @@
 
 ### Area preservation excludes fixed-point-free twist maps
 
-**Remember:** A map that keeps area cannot push a loop off itself.
+**Remember:** A twist map of the closed annulus is a homeomorphism, isotopic to the identity, that turns its two boundary circles in opposite directions.
 
 *Rules out counterexamples.* MSC 37J46 (Periodic, homoclinic and heteroclinic orbits of finite-dimensional Hamiltonian systems), 37E40. arXiv math.DS, math.SG. Level 3: graduate.
 
@@ -1406,7 +1406,7 @@
 
 ### Rescaled contact forms expose Reeb motion
 
-**Remember:** Scale the contact form to give its Hamiltonian field value one.
+**Remember:** A contact form η on a (2n + 1)-manifold has η ∧ (dη)ⁿ ≠ 0 everywhere, and the contact Hamiltonian field X of H satisfies η(X) = −H with Lie derivative aη for smooth a.
 
 *True by definition.* MSC 37J55 (Contact systems), 53D10. arXiv math.SG, math.DS. Level 3: graduate.
 
@@ -1422,7 +1422,7 @@
 
 ### Allocations extend Kac's return-time lemma to actions of any countable group
 
-**Remember:** Count the points sent to each target instead of return times.
+**Remember:** An allocation into A measurably chooses for almost every x a group element moving x into A, where each target point's fiber is the set of points moved to it.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 37A15 (General groups of measure-preserving transformations and dynamical systems), 37A30. arXiv math.DS. Level 4: research.
 
@@ -1440,7 +1440,7 @@
 
 ### A generating set makes the Furstenberg correspondence system unique up to isomorphism
 
-**Remember:** Exact frequencies plus a generating set pin the system down.
+**Remember:** A correspondence system is a probability-preserving action with a set A matching E's translate-intersection densities whose translates generate mod null sets.
 
 *Rules out counterexamples. Confidence: medium.* MSC 37A44 (Relations between ergodic theory and number theory), 37A15, 37A35. arXiv math.DS. Level 4: research.
 
@@ -1458,7 +1458,7 @@
 
 ### Banach proximality tests measure isomorphism of factor maps on point pairs
 
-**Remember:** Two lifts of one point must stay together on average.
+**Remember:** A factor map is Banach proximal when points with equal images have orbit distances averaging to zero along every left Følner sequence.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 37B05 (Dynamical systems involving transformations and group actions with special properties (minimality, distality, proximality, expansivity, etc.)), 37A35. arXiv math.DS. Level 4: research.
 
@@ -1476,7 +1476,7 @@
 
 ### Mean fiber diameter tests regularity of factor maps along orbits
 
-**Remember:** Average fiber width along each orbit to detect singleton fibers.
+**Remember:** The mean fiber diameter at y is the supremum over left Følner sequences of the limsup average of diam π⁻¹(gy) along y's orbit.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 37B05 (Dynamical systems involving transformations and group actions with special properties (minimality, distality, proximality, expansivity, etc.)), 37A35. arXiv math.DS. Level 4: research.
 
@@ -1494,7 +1494,7 @@
 
 ### Orbit histories expose expansivity
 
-**Remember:** Shift any differing coordinate into view.
+**Remember:** A set-valued map is orbit expansive when some c &gt; 0 separates any two distinct right-infinite orbits by more than c in some coordinate.
 
 *True by definition.* MSC 37B05 (Dynamical systems involving transformations and group actions with special properties (minimality, distality, proximality, expansivity, etc.)), 37B02. arXiv math.DS. Level 4: research.
 
@@ -1510,7 +1510,7 @@
 
 ### Stabilizers vary continuously on the universal irreducible extension of a flow
 
-**Remember:** Lift to the universal irreducible extension, and stabilizers stop jumping.
+**Remember:** An extension of a G-flow X is irreducible if no proper closed subset covers X, and the universal one maps equivariantly over X onto all of them.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 37B05 (Dynamical systems involving transformations and group actions with special properties (minimality, distality, proximality, expansivity, etc.)), 22D05. arXiv math.GR, math.DS. Level 4: research.
 
@@ -1528,7 +1528,7 @@
 
 ### The Furstenberg boundary turns C\*-simplicity into a freeness condition
 
-**Remember:** A group is C\*-simple when it acts freely on its Furstenberg boundary.
+**Remember:** The Furstenberg boundary maps continuously and equivariantly onto every compact Hausdorff Γ-space with dense orbits and point masses in weak-\* measure orbit closures.
 
 *Makes the theorem clean to state or prove.* MSC 37B05 (Dynamical systems involving transformations and group actions with special properties (minimality, distality, proximality, expansivity, etc.)), 46L55, 46L05. arXiv math.OA, math.DS. Level 4: research.
 
@@ -1548,7 +1548,7 @@
 
 ### A spacing shift is mixing exactly when it allows all large gaps
 
-**Remember:** Two 1s n steps apart need n in P.
+**Remember:** The spacing shift Σₚ consists of all 0–1 sequences in which the distance between any two 1s lies in P.
 
 *True by definition.* MSC 37B10 (Symbolic dynamics), 37B05. arXiv math.DS. Level 4: research.
 
@@ -1566,7 +1566,7 @@
 
 ### Independent coset patterns multiply
 
-**Remember:** Each coset supplies its part of the pattern independently.
+**Remember:** The free extension of an H-subshift Y to G consists of all configurations x on G with h ↦ x(gh) in Y for every g ∈ G.
 
 *True by definition.* MSC 37B10 (Symbolic dynamics). arXiv math.DS. Level 4: research.
 
@@ -1584,7 +1584,7 @@
 
 ### Receptive lifts preserve least periods
 
-**Remember:** If fixed ends accept every long repeat, one period can lift.
+**Remember:** A periodic point is receptive when two fixed synchronizing words can bracket every long enough repetition of its least period block.
 
 *Rules out counterexamples.* MSC 37B10 (Symbolic dynamics). arXiv math.DS. Level 4: research.
 
@@ -1602,7 +1602,7 @@
 
 ### Trees force linear word complexity
 
-**Remember:** One fewer edge than vertices means no change in the growth rate.
+**Remember:** A shift is dendric when every allowed word, empty included, has a tree as its extension graph joining left a to right b for allowed awb.
 
 *True by definition.* MSC 37B10 (Symbolic dynamics). arXiv math.DS. Level 4: research.
 
@@ -1618,7 +1618,7 @@
 
 ### Sofic approximations let one surjunctivity proof cover amenable and residually finite groups
 
-**Remember:** Finite almost-actions are enough to count patterns.
+**Remember:** A group is sofic if maps into finite permutations are almost free actions on every finite subset, and surjunctive if every injective cellular automaton over it is surjective.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 37B15 (Dynamical aspects of cellular automata), 20E26, 20F65. arXiv math.GR, math.DS. Level 4: research.
 
@@ -1636,7 +1636,7 @@
 
 ### Maximum distance ensures set convergence
 
-**Remember:** Every m updates replace the whole tuple, shrinking all distances by q.
+**Remember:** Tuples of m compact sets use the maximum Hausdorff distance, the greatest point-to-other-set distance, while updates unite m-input images.
 
 *Makes the theorem clean to state or prove.* MSC 37B35 (Gradient-like behavior; isolated (locally maximal) invariant sets; attractors, repellers for topological dynamical systems), 39A30. arXiv math.DS. Level 4: research.
 
@@ -1652,7 +1652,7 @@
 
 ### Axioms for abstract entropy make every entropy limit exist at once
 
-**Remember:** Two time blocks together cost at most the sum of their costs.
+**Remember:** An abstract entropy scheme equips descriptions with an associative product, update λ, and size h so block sizes h(α·λα·…·λⁿ⁻¹α) are subadditive.
 
 *True by definition. Confidence: medium.* MSC 37B40 (Topological entropy), 06F05. arXiv math.DS. Level 4: research.
 
@@ -1670,7 +1670,7 @@
 
 ### Bowen entropy respects countable unions
 
-**Remember:** Pay for each orbit ball separately and combine the covering budgets.
+**Remember:** Bowen entropy is the r → 0 limit of the infimal s letting covers by long Bowen balls, where d(fⁱx, fⁱy) &lt; r for i &lt; n, cost arbitrarily little at exp(−sn) each.
 
 *Rules out counterexamples.* MSC 37B40 (Topological entropy). arXiv math.DS. Level 4: research.
 
@@ -1688,7 +1688,7 @@
 
 ### Pattern counts make entropy additive
 
-**Remember:** Entropy is the growth rate of allowed patterns per site.
+**Remember:** The entropy of a subshift is the limit of log(allowed patterns on F) / \|F\| over Følner windows F barely moved by translations.
 
 *True by definition.* MSC 37B40 (Topological entropy), 37B10. arXiv math.DS. Level 4: research.
 
@@ -1706,7 +1706,7 @@
 
 ### Presentation determinants give algebraic entropy
 
-**Remember:** Count each prime factor by its local length, then take Mahler measure.
+**Remember:** The characteristic element of a finitely generated torsion integer-Laurent module is ∏ p<sup>k</sup> up to a signed monomial, with k its length localized at (p).
 
 *Makes the theorem clean to state or prove.* MSC 37B40 (Topological entropy), 11R06. arXiv math.DS, math.NT. Level 4: research.
 
@@ -1724,7 +1724,7 @@
 
 ### A safe symbol makes a shift of finite type an absolute retract
 
-**Remember:** Overwrite every bad window with the safe symbol.
+**Remember:** A safe symbol of a shift of finite type, defined by finitely many forbidden patterns, may overwrite any sites of a configuration while staying in the shift.
 
 *True by definition. Confidence: medium.* MSC 37B51 (Multidimensional shifts of finite type), 37B10. arXiv math.DS. Level 4: research.
 
@@ -1742,7 +1742,7 @@
 
 ### The map extension property extends Krieger’s embedding theorem to abelian groups
 
-**Remember:** Every partial map into the target extends to the whole system.
+**Remember:** Subshift Y has the map extension property if continuous shift-commuting maps from closed invariant subsets of X to Y extend whenever every x's stabilizer fixes some y ∈ Y.
 
 *Makes the theorem clean to state or prove.* MSC 37B51 (Multidimensional shifts of finite type), 37B10. arXiv math.DS. Level 4: research.
 
@@ -1760,7 +1760,7 @@
 
 ### Finite shadowing makes chain recurrent linear operators mixing
 
-**Remember:** Every finite small-error chain is followed closely by a true orbit.
+**Remember:** A continuous linear operator T has finite shadowing when each zero neighborhood U admits V so every finite chain with xᵢ₊₁ − Txᵢ ∈ V satisfies xᵢ − Tⁱy ∈ U for some y.
 
 *Makes the theorem clean to state or prove.* MSC 37B65 (Approximate trajectories, pseudotrajectories, shadowing and related notions for topological dynamical systems), 37B20, 47A16. arXiv math.DS, math.FA. Level 4: research.
 
@@ -1778,7 +1778,7 @@
 
 ### Periodic shadowing makes periodic points dense in the chain recurrent set
 
-**Remember:** Close a small-error loop, then shadow it with a periodic orbit.
+**Remember:** A continuous linear operator T has periodic shadowing when each zero neighborhood U admits V so any periodic chain with xᵢ₊₁ − Txᵢ ∈ V stays within U of a periodic orbit.
 
 *True by definition.* MSC 37B65 (Approximate trajectories, pseudotrajectories, shadowing and related notions for topological dynamical systems), 37B20, 47A16. arXiv math.DS, math.FA. Level 4: research.
 
@@ -1796,7 +1796,7 @@
 
 ### Isomorphic equivariant vector fields have the same stable relative equilibria
 
-**Remember:** Fields that differ only along group orbits have the same orbit-space flow.
+**Remember:** Equivariant vector fields X and Y are isomorphic when Y(x) − X(x) is the t = 0 velocity of exp(tψ(x))x for a smooth Lie-algebra map ψ with ψ(gx) = Ad(g)ψ(x).
 
 *Makes the theorem clean to state or prove.* MSC 37C81 (Equivariant dynamical systems), 37C75. arXiv math.DS. Level 4: research.
 
@@ -1814,7 +1814,7 @@
 
 ### The topological Markov property makes Gibbs and étale Gibbs measures the same
 
-**Remember:** Agreement on a finite border makes a finite patch replacement local.
+**Remember:** A subshift has the topological Markov property when each finite set A lies in a finite B such that matching on B ∖ A keeps x on A and y elsewhere in the subshift.
 
 *Makes the theorem clean to state or prove.* MSC 37D35 (Thermodynamic formalism, variational principles, equilibrium states for dynamical systems), 37B10, 37B51. arXiv math.DS. Level 4: research.
 
@@ -1832,7 +1832,7 @@
 
 ### Irreducible permutations exclude the interval exchanges that split in two
 
-**Remember:** No block of pieces may stay on the left.
+**Remember:** An interval exchange translates n pieces of \[0, 1) into an order π, which is irreducible when π maps no {1, …, k} with 0 &lt; k &lt; n to itself.
 
 *Rules out counterexamples.* MSC 37E05 (Dynamical systems involving maps of the interval), 37A25, 32G15. arXiv math.DS. Level 4: research.
 
@@ -1852,7 +1852,7 @@
 
 ### Forbidding cycles of whole disks makes filled-set components of box maps compact
 
-**Remember:** Forbid whole-disk cycles, so orbits keep entering compactly contained disks.
+**Remember:** A complex box map sends domain disks properly holomorphically onto disjoint range disks containing them equally or compactly, with no permutation forbidding whole-disk cycles.
 
 *Rules out counterexamples. Confidence: medium.* MSC 37F10 (Dynamics of complex polynomials, rational maps, entire and meromorphic functions; Fatou and Julia sets), 37F25. arXiv math.DS, math.CV. Level 4: research.
 
@@ -1870,7 +1870,7 @@
 
 ### Invariant Beltrami coefficients turn Sullivan's no-wandering-domain theorem into a dimension count
 
-**Remember:** A wandering domain has room for infinitely many deformations, but rational maps of one degree have finitely many parameters.
+**Remember:** An f-invariant Beltrami coefficient μ on the sphere has sup\|μ\| &lt; 1 and μ(f)·conj(f′)/f′ = μ a.e., giving quasiconformal deformation φ∘f∘φ⁻¹ via ∂φ/∂z̄ = μ·∂φ/∂z.
 
 *True by definition. Confidence: medium.* MSC 37F31 (Quasiconformal methods in holomorphic dynamics; quasiconformal dynamics), 37F10, 30C62. arXiv math.DS, math.CV. Level 4: research.
 
@@ -1888,7 +1888,7 @@
 
 ### A conformal density on the limit set gives an eigenfunction with eigenvalue δ(2 − δ)
 
-**Remember:** Integrate a power of the Poisson kernel against the measure on the limit set.
+**Remember:** A conformal density of dimension δ satisfies μ(γA) = ∫<sub>A</sub> \|γ′\|<sup>δ</sup> dμ on the boundary sphere, and the Patterson–Sullivan measure lives on Γ's limit set at critical exponent δ.
 
 *True by definition. Confidence: medium.* MSC 37F32 (Fuchsian and Kleinian groups as dynamical systems), 58J50, 30F40. arXiv math.DS, math.GT. Level 4: research.
 
@@ -1908,7 +1908,7 @@
 
 ### Wedge powers give stochastic volume conservation
 
-**Remember:** Preserve the two-form and you preserve every wedge power.
+**Remember:** On a 2n-dimensional symplectic manifold, the symplectic volume form is the normalized n-fold wedge power ωⁿ/n! of the symplectic form ω.
 
 *True by definition.* MSC 37J06 (General theory of finite-dimensional Hamiltonian and Lagrangian systems, Hamiltonian and Lagrangian structures, symmetries, invariants). arXiv math.DS. Level 4: research.
 
@@ -1926,7 +1926,7 @@
 
 ### Algebraic complete integrability makes solutions meromorphic in time
 
-**Remember:** Flows run in straight lines on algebraic complex tori.
+**Remember:** A complex integrable system is algebraically completely integrable when generic level sets are algebraic complex tori minus a hypersurface, with translation-invariant Hamiltonian flows.
 
 *True by definition. Confidence: medium.* MSC 37J35 (Completely integrable finite-dimensional Hamiltonian systems, integration methods, integrability tests), 37J38, 14H70. arXiv math.DS, math.AG. Level 4: research.
 
@@ -1944,7 +1944,7 @@
 
 ### Casimirs of two pencil brackets Poisson-commute
 
-**Remember:** Two compatible brackets give a whole line of brackets.
+**Remember:** A Poisson pencil is a line 𝒜 + λℬ of Poisson brackets including ℬ, and a Casimir of a member is a function whose bracket with every function vanishes for it.
 
 *True by definition.* MSC 37J35 (Completely integrable finite-dimensional Hamiltonian systems, integration methods, integrability tests), 53D17, 37J37. arXiv math.SG, math.DS. Level 4: research.
 
@@ -1962,7 +1962,7 @@
 
 ### Excluding hyperbolic blocks makes semitoric fibres connected
 
-**Remember:** A circle action and no saddles keep every fibre in one piece.
+**Remember:** A semitoric system on a 4-manifold is an integrable pair (J, H) with proper circle-action J and nondegenerate singularities having only elliptic or focus-focus blocks.
 
 *Rules out counterexamples. Confidence: medium.* MSC 37J35 (Completely integrable finite-dimensional Hamiltonian systems, integration methods, integrability tests), 53D20, 37J39. arXiv math.SG, math.DS. Level 4: research.
 
@@ -1981,7 +1981,7 @@
 
 ### Nondegenerate singularities split into elliptic, hyperbolic and focus-focus blocks
 
-**Remember:** Ask the Hessians to fill a maximal commuting family.
+**Remember:** A critical point is nondegenerate when, modulo regular directions, its integrals' Hessians span a Cartan subalgebra of maximal commuting ℂ-diagonalizable quadratic forms.
 
 *True by definition. Confidence: medium.* MSC 37J35 (Completely integrable finite-dimensional Hamiltonian systems, integration methods, integrability tests), 37J39, 70H06. arXiv math.SG, math.DS. Level 4: research.
 
@@ -2000,7 +2000,7 @@
 
 ### Period lattices make monodromy obstruct global action–angle coordinates
 
-**Remember:** Carry the period lattice around a loop and see what returns.
+**Remember:** The period lattice of a compact connected regular fibre is the return times in ℝⁿ of its commuting flows, and Hamiltonian monodromy is its basis change around a regular-value loop.
 
 *True by definition.* MSC 37J35 (Completely integrable finite-dimensional Hamiltonian systems, integration methods, integrability tests), 37J39. arXiv math.DS, math.SG. Level 4: research.
 
@@ -2018,7 +2018,7 @@
 
 ### Diophantine frequencies bound the small divisors, so KAM tori survive
 
-**Remember:** Keep every ω · k at least polynomially far from zero.
+**Remember:** A frequency vector ω ∈ ℝᵈ is Diophantine when some γ, τ &gt; 0 give \|ω · k\| ≥ γ / ‖k‖<sup>τ</sup> for every nonzero integer vector k.
 
 *Rules out counterexamples. Confidence: medium.* MSC 37J40 (Perturbations of finite-dimensional Hamiltonian systems, normal forms, small divisors, KAM theory, Arnol'd diffusion), 37C55. arXiv math.DS, math.SG. Level 4: research.
 
@@ -2034,7 +2034,7 @@
 
 ### Quasi-convexity gives exponentially long stability of actions
 
-**Remember:** Energy curves upward in every direction the actions could drift.
+**Remember:** An integrable Hamiltonian h(I) is quasi-convex when its Hessian is definite on all directions orthogonal to its frequency gradient ∇h.
 
 *Rules out counterexamples. Confidence: medium.* MSC 37J40 (Perturbations of finite-dimensional Hamiltonian systems, normal forms, small divisors, KAM theory, Arnol'd diffusion), 70H08. arXiv math.DS. Level 4: research.
 
@@ -2052,7 +2052,7 @@
 
 ### Contact type gives Viterbo's periodic-orbit theorem
 
-**Remember:** A transverse expanding field makes an energy surface contact.
+**Remember:** A hypersurface S has contact type when a nearby vector field Y crosses S transversally and expands the symplectic form ω at unit rate along Y's flow.
 
 *Rules out counterexamples. Confidence: medium.* MSC 37J46 (Periodic, homoclinic and heteroclinic orbits of finite-dimensional Hamiltonian systems), 53D10. arXiv math.SG, math.DS. Level 4: research.
 
@@ -2073,7 +2073,7 @@
 
 ### Dynamical convexity gives an invariant global surface of section
 
-**Remember:** Ask for the winding that convexity gives, not for convex shape.
+**Remember:** A star-shaped hypersurface in ℝ⁴ is dynamically convex when every periodic Hamiltonian orbit has Conley–Zehnder index at least 3.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 37J46 (Periodic, homoclinic and heteroclinic orbits of finite-dimensional Hamiltonian systems), 53D10, 37J55. arXiv math.SG, math.DS. Level 4: research.
 
@@ -2092,7 +2092,7 @@
 
 ### Non-resonant Hopf links force infinitely many periodic orbits
 
-**Remember:** Ellipsoid links are resonant, and breaking resonance creates many orbits.
+**Remember:** Two periodic orbits in ℝ⁴ form a Hopf link by deforming without crossing to coordinate circles, non-resonant when rotation numbers satisfy (ρ₁ − 1)(ρ₂ − 1) ≠ 1.
 
 *Rules out counterexamples. Confidence: medium.* MSC 37J46 (Periodic, homoclinic and heteroclinic orbits of finite-dimensional Hamiltonian systems), 53D10, 37J55. arXiv math.SG, math.DS. Level 4: research.
 
@@ -2111,7 +2111,7 @@
 
 ### Symplectic asphericity excludes sphere rotations from the Conley conjecture
 
-**Remember:** Spheres carry no area, so the action of a loop is unambiguous.
+**Remember:** A closed symplectic manifold is symplectically aspherical when the symplectic form and first Chern class integrate to zero on every sphere.
 
 *Rules out counterexamples. Confidence: medium.* MSC 37J46 (Periodic, homoclinic and heteroclinic orbits of finite-dimensional Hamiltonian systems), 37J12, 53D40. arXiv math.SG, math.DS. Level 4: research.
 

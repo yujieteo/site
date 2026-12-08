@@ -1,6 +1,6 @@
 ### Counting observations below a threshold gives order statistic laws
 
-**Remember:** The kth smallest is ≤ x when at least k values are.
+**Remember:** The kth order statistic of n observations is the kth smallest value counting repeats, so it is ≤ x exactly when at least k values are ≤ x.
 
 *Makes the theorem clean to state or prove.* MSC 62G30 (Order statistics; empirical distribution functions), 60E05. arXiv math.PR. Level 1: early undergraduate.
 
@@ -16,7 +16,7 @@
 
 ### An envelope makes rejection sampling exact
 
-**Remember:** An envelope lets acceptance multiply the proposal back into the target.
+**Remember:** Rejection sampling from target f draws from proposal g using an envelope Mg ≥ f a.e. and accepts with probability f/(Mg) until one draw succeeds.
 
 *Rules out counterexamples.* MSC 62-08 (Computational methods for problems pertaining to statistics). arXiv stat.CO. Level 2: later undergraduate.
 
@@ -34,7 +34,7 @@
 
 ### Antithetic pairs integrate lines exactly
 
-**Remember:** Pair a draw with its reflection so their sum is fixed.
+**Remember:** An antithetic pair on \[0,1\] pairs a uniform U with 1 − U, and the antithetic estimator averages the function at both points.
 
 *True by definition.* MSC 62-08 (Computational methods for problems pertaining to statistics). arXiv stat.CO. Level 2: later undergraduate.
 
@@ -52,7 +52,7 @@
 
 ### Completeness makes the best unbiased estimator unique
 
-**Remember:** From T, only zero can estimate zero without bias.
+**Remember:** A statistic T is complete if E\_θ\[g(T)\] = 0 for every θ implies g(T) = 0 almost surely for every θ.
 
 *Makes the theorem clean to state or prove.* MSC 62B05 (Sufficient statistics and fields), 62F10. arXiv math.ST. Level 2: later undergraduate.
 
@@ -68,7 +68,7 @@
 
 ### Factored likelihood lets likelihood ratio tests use only sufficient statistics
 
-**Remember:** The data-only factor appears top and bottom, so it cancels.
+**Remember:** For countable data, T is sufficient when P\_θ(X = x) factors as h(x)g(θ, T(x)) with nonnegative h independent of θ.
 
 *True by definition.* MSC 62B05 (Sufficient statistics and fields), 62F03. arXiv math.ST. Level 2: later undergraduate.
 
@@ -84,7 +84,7 @@
 
 ### Factoring the probability mass shows which statistic is sufficient
 
-**Remember:** Fix T, and what is left of the data ignores θ.
+**Remember:** A statistic T is sufficient for countable X if P\_θ(X = x \| T = t) is free of θ whenever P\_θ(T = t) &gt; 0.
 
 *Makes the theorem clean to state or prove.* MSC 62B05 (Sufficient statistics and fields). arXiv math.ST. Level 2: later undergraduate.
 
@@ -102,7 +102,7 @@
 
 ### Natural statistics add when exponential family observations are pooled
 
-**Remember:** Add the statistics because multiplying densities adds their exponents.
+**Remember:** An exponential family in natural form has density h(x) exp(η·T(x) − A(η)), where A(η) normalizes the integral to 1.
 
 *True by definition.* MSC 62B05 (Sufficient statistics and fields), 62E10. arXiv math.ST. Level 2: later undergraduate.
 
@@ -118,7 +118,7 @@
 
 ### Sufficiency makes the Rao–Blackwell estimator computable from the data
 
-**Remember:** Given a sufficient statistic, the leftover data carry no trace of θ.
+**Remember:** A statistic T(X) is sufficient for θ if the conditional law of the data X given T(X) does not depend on θ.
 
 *True by definition.* MSC 62B05 (Sufficient statistics and fields), 62F10. arXiv math.ST. Level 2: later undergraduate.
 
@@ -138,7 +138,7 @@
 
 ### A support that does not move gives the Cramér–Rao bound
 
-**Remember:** If the edge of the data moves with θ, Cramér–Rao can fail.
+**Remember:** A regular model has differentiable p\_θ on a fixed positive support, ∫p\_θ = 1 differentiable under the integral, and Fisher information I\_θ = E\[(∂\_θ log p\_θ(X))²\] ∈ (0, ∞).
 
 *Rules out counterexamples.* MSC 62B10 (Statistical aspects of information-theoretic topics), 62F10. arXiv stat.TH, math.ST. Level 2: later undergraduate.
 
@@ -156,7 +156,7 @@
 
 ### Expected log likelihood curvature makes Fisher information add
 
-**Remember:** Log likelihoods add, so their expected curvatures add.
+**Remember:** For a scalar parameter, Fisher information is the expected downward curvature I(θ) = −E\_θ\[∂\_θ² log f(X; θ)\].
 
 *True by definition.* MSC 62B10 (Statistical aspects of information-theoretic topics), 62F10. arXiv math.ST. Level 2: later undergraduate.
 
@@ -174,7 +174,7 @@
 
 ### Averaging posterior loss makes Bayes decisions pointwise
 
-**Remember:** Bayes risk is a weighted sum of posterior losses, one per observation.
+**Remember:** Bayes risk averages L(θ, δ(X)) over the prior on θ and data X, while posterior expected loss at x is E\[L(θ, a) \| X = x\].
 
 *True by definition.* MSC 62C10 (Bayesian problems; characterization of Bayes procedures), 62F10. arXiv math.ST. Level 2: later undergraduate.
 
@@ -190,7 +190,7 @@
 
 ### Inverse inclusion weights recover totals
 
-**Remember:** Weight each observation by the inverse of its chance to appear.
+**Remember:** The Horvitz–Thompson estimator of a population total sums each sampled member's value divided by its inclusion probability.
 
 *True by definition.* MSC 62D05 (Sampling theory, sample surveys). arXiv stat.ME, stat.AP. Level 2: later undergraduate.
 
@@ -208,7 +208,7 @@
 
 ### Independent missingness preserves respondent distributions
 
-**Remember:** Missingness that ignores the data leaves a random subsample.
+**Remember:** Data are missing completely at random when missingness is independent of all data, including unrecorded values.
 
 *Rules out counterexamples.* MSC 62D10 (Missing data). arXiv stat.ME, stat.AP. Level 2: later undergraduate.
 
@@ -226,7 +226,7 @@
 
 ### Chi-squared ratios give reciprocal F laws and squared t laws
 
-**Remember:** Flip the F ratio or square the t ratio.
+**Remember:** F(d₁, d₂) is (X/d₁)/(Y/d₂) for independent χ²(d₁) and χ²(d₂), while Student’s t(n) is Z/√(V/n) for independent standard normal Z and χ²(n) variable V.
 
 *True by definition.* MSC 62E15 (Exact distribution theory in statistics), 60E05. arXiv math.ST. Level 2: later undergraduate.
 
@@ -242,7 +242,7 @@
 
 ### Pooling residual directions gives the exact two-sample t law
 
-**Remember:** Pool the squared residuals and count all their directions.
+**Remember:** Pooled variance V divides the sum of both samples’ squared deviations from their own means by n + m − 2, with pooled standard error √\[V(1/n + 1/m)\].
 
 *True by definition.* MSC 62E15 (Exact distribution theory in statistics), 62F03. arXiv math.ST. Level 2: later undergraduate.
 
@@ -258,7 +258,7 @@
 
 ### The chi-squared ratio definition gives Student’s t its normal limit
 
-**Remember:** The chi-squared denominator tends to one, leaving the normal numerator.
+**Remember:** Student’s t(ν) is Z/√(V/ν) for independent standard normal Z and χ²(ν) variable V, so the denominator is the root average of ν squared standard normals.
 
 *True by definition.* MSC 62E15 (Exact distribution theory in statistics), 60F05. arXiv math.ST, math.PR. Level 2: later undergraduate.
 
@@ -274,7 +274,7 @@
 
 ### The ratio definition gives the one-sample t law
 
-**Remember:** A normal numerator over an independent chi-squared scale gives Student’s t.
+**Remember:** Student’s t with k degrees of freedom is Z/√(V/k) for standard normal Z and independent χ²(k) variable V, a sum of k squared standard normals.
 
 *True by definition.* MSC 62E15 (Exact distribution theory in statistics), 62F03. arXiv math.ST. Level 2: later undergraduate.
 
@@ -290,7 +290,7 @@
 
 ### The sum-of-squares definition makes independent chi-squared variables add
 
-**Remember:** Squares plus squares are still squares, so degrees of freedom add.
+**Remember:** The chi-squared law with k degrees of freedom is the distribution of ∑ⱼ Zⱼ² for k independent standard normal variables.
 
 *True by definition.* MSC 62E15 (Exact distribution theory in statistics), 60E05. arXiv math.ST, math.PR. Level 2: later undergraduate.
 
@@ -306,7 +306,7 @@
 
 ### A boundary null can break the chi-squared likelihood ratio law
 
-**Remember:** A one-sided boundary can erase half of a squared normal statistic.
+**Remember:** The likelihood ratio statistic is twice the max-minus-null log likelihood; an interior null has an open interval of allowed means, while a boundary null moves one way.
 
 *Rules out counterexamples.* MSC 62F03 (Parametric hypothesis testing). arXiv math.ST. Level 2: later undergraduate.
 
@@ -325,7 +325,7 @@
 
 ### A likelihood ratio cutoff makes the most powerful test
 
-**Remember:** Reject where the gain in power beats the cost in false rejections.
+**Remember:** A likelihood ratio test rejects if f₁ &gt; cf₀, accepts if f₁ &lt; cf₀, and may randomize on ties for c ≥ 0, with size and power its null f₀ and alternative f₁ rejection probabilities.
 
 *True by definition.* MSC 62F03 (Parametric hypothesis testing). arXiv math.ST. Level 2: later undergraduate.
 
@@ -343,7 +343,7 @@
 
 ### An exponential family orders likelihood ratios by its natural statistic
 
-**Remember:** The parameter multiplies T, so likelihood ratios grow along T.
+**Remember:** A one-parameter exponential family in natural form has density h(x) exp\[ηT(x) − A(η)\], where parameter η multiplies only the summary T(x).
 
 *True by definition.* MSC 62F03 (Parametric hypothesis testing), 62E10. arXiv math.ST. Level 2: later undergraduate.
 
@@ -359,7 +359,7 @@
 
 ### Fixing the margins makes Fisher’s exact test independent of nuisance probabilities
 
-**Remember:** Fix the margins, and the common success probability drops out.
+**Remember:** Fisher’s upper-tail test fixes two group sizes and total successes, rejecting when the conditional probability of at least the first group’s count is at most the test level.
 
 *True by definition.* MSC 62F03 (Parametric hypothesis testing), 62B05. arXiv math.ST. Level 2: later undergraduate.
 
@@ -375,7 +375,7 @@
 
 ### Profiling the variance makes the regression likelihood ratio an F test
 
-**Remember:** The two tests rank the same improvement in residual squared error.
+**Remember:** For nested linear models, partial F divides the residual sum-of-squares drop per added direction by the larger model’s residual sum of squares per residual direction.
 
 *True by definition.* MSC 62F03 (Parametric hypothesis testing), 62J10. arXiv math.ST. Level 2: later undergraduate.
 
@@ -391,7 +391,7 @@
 
 ### Randomizing at the cutoff makes every test size attainable
 
-**Remember:** Randomize on the tie to hit the target size.
+**Remember:** A randomized cutoff test rejects above c, accepts below c, and rejects at c with a chosen probability in \[0, 1\], with size its null rejection probability.
 
 *Rules out counterexamples. Confidence: medium.* MSC 62F03 (Parametric hypothesis testing). arXiv math.ST. Level 2: later undergraduate.
 
@@ -407,7 +407,7 @@
 
 ### Total variation gives the smallest sum of testing errors
 
-**Remember:** The two errors sum to one minus the rejection gain.
+**Remember:** The total variation distance between laws P₀ and P₁ is the largest value of \|P₁(A) − P₀(A)\| over all events A.
 
 *True by definition.* MSC 62F03 (Parametric hypothesis testing), 62B10. arXiv math.ST. Level 2: later undergraduate.
 
@@ -423,7 +423,7 @@
 
 ### Gaussian log likelihood turns regression into least squares
 
-**Remember:** Taking logs exposes the squared residuals in the Gaussian density.
+**Remember:** Gaussian linear regression assumes independent normal errors of common variance σ², so its log likelihood is a constant minus the sum of squared residuals over 2σ².
 
 *True by definition.* MSC 62F10 (Point estimation), 62J05. arXiv math.ST. Level 2: later undergraduate.
 
@@ -439,7 +439,7 @@
 
 ### Including certain outcomes makes every Bernoulli estimate attainable
 
-**Remember:** All successes need a model that allows certain success.
+**Remember:** A Bernoulli model assigns probability p to success and 1 − p to failure for any p in the closed interval \[0, 1\], including certainty.
 
 *Rules out counterexamples. Confidence: medium.* MSC 62F10 (Point estimation). arXiv math.ST. Level 2: later undergraduate.
 
@@ -455,7 +455,7 @@
 
 ### Median unbiasedness survives reparameterization
 
-**Remember:** A monotone map may swap the tails but keeps their probabilities.
+**Remember:** An estimator T is median-unbiased when Pθ(T ≤ θ) ≥ 1/2 and Pθ(T ≥ θ) ≥ 1/2 for every true value θ.
 
 *True by definition.* MSC 62F10 (Point estimation). arXiv stat.TH. Level 2: later undergraduate.
 
@@ -471,7 +471,7 @@
 
 ### The natural parameter makes maximum likelihood match the observed mean
 
-**Remember:** The best fit makes the model’s average agree with the observed average.
+**Remember:** A one-parameter exponential family in natural form has density h(x) exp\[ηT(x) − A(η)\], where normalizer A(η) makes the density integrate to 1.
 
 *True by definition.* MSC 62F10 (Point estimation), 62E10. arXiv math.ST. Level 2: later undergraduate.
 
@@ -489,7 +489,7 @@
 
 ### The score identifies when an estimator reaches the information bound
 
-**Remember:** The bound is tight when the error points exactly along the score.
+**Remember:** Score is the log-density derivative with mean square Fisher information I; a regular model has fixed support allowing differentiation under total-probability and mean integrals.
 
 *True by definition.* MSC 62F10 (Point estimation), 62B10. arXiv math.ST. Level 2: later undergraduate.
 
@@ -505,7 +505,7 @@
 
 ### Keeping the parameter values a test does not reject gives coverage
 
-**Remember:** An excluded value is a rejected null hypothesis.
+**Remember:** The confidence set from a family of tests keeps every parameter value whose null test does not reject, missing the true value exactly when its own test rejects.
 
 *True by definition.* MSC 62F25 (Parametric tolerance and confidence regions), 62F03. arXiv math.ST. Level 2: later undergraduate.
 
@@ -524,7 +524,7 @@
 
 ### Pivot inversion gives exact coverage
 
-**Remember:** One fixed law for the pivot gives one coverage everywhere.
+**Remember:** A pivot is a data-and-parameter function with the same law for every parameter, and its confidence set keeps parameter values placing it in a fixed acceptance region.
 
 *True by definition.* MSC 62F25 (Parametric tolerance and confidence regions). arXiv math.ST. Level 2: later undergraduate.
 
@@ -540,7 +540,7 @@
 
 ### Uniform order statistics turn binomial tail cutoffs into beta quantiles
 
-**Remember:** Binomial tails count how many uniform draws pass a cutoff.
+**Remember:** For positive integers a and b, Beta(a, b) is the law of the a-th smallest among a + b − 1 independent uniform draws on \[0, 1\].
 
 *True by definition.* MSC 62F25 (Parametric tolerance and confidence regions), 62F03. arXiv math.ST. Level 2: later undergraduate.
 
@@ -560,7 +560,7 @@
 
 ### Distinct tuples give unbiased averages
 
-**Remember:** Use each observation only once per tuple.
+**Remember:** A U-statistic estimates the mean of a symmetric function of k independent draws by averaging it over all sets of k distinct sample indices.
 
 *Rules out counterexamples.* MSC 62G05 (Nonparametric estimation). arXiv stat.TH. Level 2: later undergraduate.
 
@@ -576,7 +576,7 @@
 
 ### Empirical measures give bootstrap variance
 
-**Remember:** Replace the population law with the observed frequencies.
+**Remember:** The empirical distribution gives mass 1/n to each of n observations counting repeats; a bootstrap sample draws n values from it independently, with average the bootstrap mean.
 
 *True by definition. Confidence: medium.* MSC 62G09 (Nonparametric statistical resampling methods). arXiv stat.ME. Level 2: later undergraduate.
 
@@ -592,7 +592,7 @@
 
 ### Counting originals validates permutation tests
 
-**Remember:** Rank the observation together with the simulations.
+**Remember:** A Monte Carlo p-value is the fraction of simulated scores plus the observed score that are at least as large as the observed score.
 
 *Rules out counterexamples.* MSC 62G10 (Nonparametric hypothesis testing). arXiv stat.ME. Level 2: later undergraduate.
 
@@ -611,7 +611,7 @@
 
 ### The largest minimizer of check loss is a sample quantile
 
-**Remember:** Weight the two slopes so they balance at the quantile.
+**Remember:** For 0 &lt; q &lt; 1, check loss charges q(x − t) for x ≥ t and (1 − q)(t − x) for x &lt; t, and a sample q-quantile t has at most fraction q below t and at least q at or below t.
 
 *True by definition.* MSC 62G30 (Order statistics; empirical distribution functions), 62G08. arXiv cs.LG, stat.TH. Level 2: later undergraduate.
 
@@ -630,7 +630,7 @@
 
 ### Normalized gamma variables make Dirichlet laws closed under merging coordinates
 
-**Remember:** Add the gamma variables first, then divide by the same total.
+**Remember:** For independent gamma variables Y₁, …, Yₖ with shapes α₁, …, αₖ &gt; 0 and scale 1 summing to S, the Dirichlet(α₁, …, αₖ) law is the law of (Y₁/S, …, Yₖ/S).
 
 *True by definition.* MSC 62H05 (Characterization and structure theory for multivariate probability distributions; copulas), 62E15. arXiv math.ST, math.PR. Level 2: later undergraduate.
 
@@ -646,7 +646,7 @@
 
 ### An orthogonal fit gives the least variable linear unbiased estimate
 
-**Remember:** Extra unbiased weights are perpendicular, so they only add variance.
+**Remember:** The least squares fit projects the response vector onto the span of the predictor columns, leaving an error vector perpendicular to that span.
 
 *True by definition.* MSC 62J05 (Linear regression; mixed models), 62F10. arXiv math.ST. Level 2: later undergraduate.
 
@@ -662,7 +662,7 @@
 
 ### Counting residual directions gives an unbiased estimate of error variance
 
-**Remember:** Count one copy of the variance for each residual direction.
+**Remember:** For n observations and a p-dimensional predictor span, the residual degrees of freedom are n − p, the dimension perpendicular to that span.
 
 *True by definition. Confidence: medium.* MSC 62J05 (Linear regression; mixed models), 62F10. arXiv math.ST. Level 2: later undergraduate.
 
@@ -678,7 +678,7 @@
 
 ### Least squares predictions stay unique
 
-**Remember:** Several coefficient vectors can describe the same closest point.
+**Remember:** The least squares fit is the prediction vector in the predictor-column span closest to the response in Euclidean distance, not a choice of coefficients.
 
 *Makes the theorem clean to state or prove.* MSC 62J05 (Linear regression; mixed models). arXiv math.ST. Level 2: later undergraduate.
 
@@ -694,7 +694,7 @@
 
 ### Projecting out other predictors preserves the selected regression coefficient
 
-**Remember:** Remove the other predictors from both sides before fitting the slope.
+**Remember:** Partialling out other predictors replaces a variable by its least squares residual on them—the part perpendicular to their span—giving response and predictor residuals.
 
 *True by definition.* MSC 62J05 (Linear regression; mixed models), 62F10. arXiv math.ST. Level 2: later undergraduate.
 
@@ -713,7 +713,7 @@
 
 ### Rescaling the errors turns generalized least squares into ordinary least squares
 
-**Remember:** Change coordinates so the errors have equal variance and no correlation.
+**Remember:** For errors with known positive definite covariance Ω, generalized least squares minimizes rᵀΩ⁻¹r for the residual vector r instead of rᵀr.
 
 *True by definition.* MSC 62J05 (Linear regression; mixed models), 62F10. arXiv math.ST. Level 2: later undergraduate.
 
@@ -729,7 +729,7 @@
 
 ### Distinct test rates identify prevalence
 
-**Remember:** Invert the line from prevalence to positive rate.
+**Remember:** When a test set has known rates p ≠ h for diseased and healthy people, the prevalence estimate is (observed fraction in the set − h)/(p − h).
 
 *Rules out counterexamples.* MSC 62P10 (Applications of statistics to biology and medical sciences; meta analysis). arXiv stat.AP, stat.ME. Level 2: later undergraduate.
 
@@ -747,7 +747,7 @@
 
 ### Bayesian sufficiency lets Bayes estimates use only the statistic
 
-**Remember:** Same posterior from T as from the data, so same best choices.
+**Remember:** A statistic T is Bayesian sufficient when, for every prior on θ, the posterior given the data equals the posterior given T almost surely.
 
 *True by definition. Confidence: medium.* MSC 62B05 (Sufficient statistics and fields), 62F15. arXiv math.ST. Level 3: graduate.
 
@@ -763,7 +763,7 @@
 
 ### Completeness lets Basu prove independence from ancillary statistics
 
-**Remember:** Complete sufficient statistics are independent of anything whose law never changes.
+**Remember:** T is sufficient if the data law given T ignores θ, boundedly complete if Eθ\[g(T)\] = 0 for all θ forces bounded g(T) = 0 almost surely in θ, and ancillary if T’s law ignores θ.
 
 *Rules out counterexamples.* MSC 62B05 (Sufficient statistics and fields). arXiv stat.TH, math.ST. Level 3: graduate.
 
@@ -781,7 +781,7 @@
 
 ### Exchangeability makes the sorted sample sufficient, even when values repeat
 
-**Remember:** Exchangeability leaves no information in the order the values arrived.
+**Remember:** Random variables X₁, …, Xₙ are exchangeable when every reordering of them has the same joint law.
 
 *True by definition.* MSC 62B05 (Sufficient statistics and fields), 62G30, 60G09. arXiv math.ST, math.PR. Level 3: graduate.
 
@@ -799,7 +799,7 @@
 
 ### Factorized likelihood makes maximizers depend only on the sufficient statistic
 
-**Remember:** A positive factor independent of the parameter cannot move the maximum.
+**Remember:** Relative to one measure, T is sufficient when each density factors as h(x)g(θ, T(x)) with h, g ≥ 0 and h free of θ.
 
 *True by definition.* MSC 62B05 (Sufficient statistics and fields), 62F10. arXiv math.ST. Level 3: graduate.
 
@@ -817,7 +817,7 @@
 
 ### Likelihood ratios give minimal sufficiency
 
-**Remember:** Keep relative likelihoods and drop the scale shared by all parameter values.
+**Remember:** For strictly positive densities f₀, …, fₖ on one measure, the likelihood ratio vector at x has entries fᵢ(x)/f₀(x) for i = 1, …, k.
 
 *True by definition.* MSC 62B05 (Sufficient statistics and fields). arXiv stat.TH. Level 3: graduate.
 
@@ -833,7 +833,7 @@
 
 ### Square-root densities give Hellinger distance its triangle inequality
 
-**Remember:** Apply the norm triangle inequality to the square roots of the densities.
+**Remember:** The Hellinger distance H(P, Q) is ‖√p − √q‖₂/√2 for densities p and q relative to a common measure.
 
 *True by definition. Confidence: medium.* MSC 62B10 (Statistical aspects of information-theoretic topics), 60B10. arXiv math.ST, math.PR. Level 3: graduate.
 
@@ -849,7 +849,7 @@
 
 ### A channel is more informative exactly when the other is its garbling
 
-**Remember:** A better signal can always imitate a noisier one.
+**Remember:** Channel Q₂ is a garbling of Q₁ when Q₂ passes Q₁'s signal through a second random map that cannot see the hidden state.
 
 *Makes the theorem clean to state or prove.* MSC 62B15 (Theory of statistical experiments), 62C05. arXiv math.OC, math.ST. Level 3: graduate.
 
@@ -868,7 +868,7 @@
 
 ### Identifiability is the condition that lets maximum likelihood be consistent
 
-**Remember:** If two parameters look the same, no data can tell them apart.
+**Remember:** A statistical model is identifiable when different parameter values always produce different laws of the data.
 
 *Rules out counterexamples.* MSC 62B15 (Theory of statistical experiments), 62F12. arXiv stat.TH, math.ST. Level 3: graduate.
 
@@ -886,7 +886,7 @@
 
 ### Supporting planes of convex functions give proper scores
 
-**Remember:** The plane at your forecast stays below the function at the truth.
+**Remember:** A supporting plane Lₚ of convex H touches H at p and lies below H, paying score Lₚ(eᵢ) for report p when outcome i occurs.
 
 *True by definition.* MSC 62C05 (General considerations in statistical decision theory), 91B06. arXiv stat.TH, econ.TH. Level 3: graduate.
 
@@ -905,7 +905,7 @@
 
 ### Equalizer Bayes rules are minimax
 
-**Remember:** Constant risk makes the average risk equal the worst risk.
+**Remember:** An equalizer is a rule with constant risk across all parameters, and a Bayes rule minimizes average risk under a prior.
 
 *True by definition.* MSC 62C20 (Minimax procedures in statistical decision theory), 62C10. arXiv stat.TH. Level 3: graduate.
 
@@ -921,7 +921,7 @@
 
 ### Propensity scores balance measured covariates
 
-**Remember:** One probability carries everything the measurements say about treatment.
+**Remember:** The propensity score is a person's probability of receiving the first of two treatments given pretreatment measurements.
 
 *True by definition.* MSC 62D20 (Causal inference from observational studies). arXiv stat.ME, stat.AP. Level 3: graduate.
 
@@ -939,7 +939,7 @@
 
 ### Weighted residuals give two safeguards
 
-**Remember:** Either a correct prediction or a correct weight removes the bias.
+**Remember:** The doubly robust formula averages m(X) + A(Y − m(X))/g(X) across subjects using treated outcome predictor m and propensity g &gt; 0.
 
 *True by definition.* MSC 62D20 (Causal inference from observational studies). arXiv stat.ME, stat.AP. Level 3: graduate.
 
@@ -957,7 +957,7 @@
 
 ### A natural parameter space with interior makes the sufficient statistic complete
 
-**Remember:** A ball of parameters forces zero-mean functions of S to vanish.
+**Remember:** A statistic S is complete when every function g with E\_θ\[g(S)\] = 0 for all θ has g(S) = 0 almost surely.
 
 *Rules out counterexamples.* MSC 62E10 (Characterization and structure theory of statistical distributions), 62B05. arXiv stat.TH, math.ST. Level 3: graduate.
 
@@ -973,7 +973,7 @@
 
 ### The log-partition function gives exponential-family moments by differentiation
 
-**Remember:** Differentiate the log-normalizer once for the mean, twice for the variance.
+**Remember:** The log-partition function A(η) of an exponential family h(x) exp(η·T(x) − A(η)) is log ∫ h(x) exp(η·T(x)) dx.
 
 *True by definition.* MSC 62E10 (Characterization and structure theory of statistical distributions), 62B05. arXiv stat.TH, math.ST. Level 3: graduate.
 
@@ -1005,7 +1005,7 @@
 
 ### Expectation-bounded e-variables multiply when the conditional bound holds
 
-**Remember:** Under the null, each bet's expected payout is at most the stake.
+**Remember:** An e-variable is a nonnegative statistic whose expected value is at most 1 under every null law.
 
 *True by definition.* MSC 62F03 (Parametric hypothesis testing), 62L10. arXiv math.ST, stat.ME. Level 3: graduate.
 
@@ -1023,7 +1023,7 @@
 
 ### Monotone likelihood ratios make one-sided most powerful tests exist
 
-**Remember:** If larger T always favours larger θ, reject for large T.
+**Remember:** A family has a monotone likelihood ratio in T when f(x; θ₂)/f(x; θ₁) is nondecreasing in T(x) for θ₁ &lt; θ₂, taking ∞ if only f(x; θ₁) = 0.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 62F03 (Parametric hypothesis testing). arXiv stat.TH, math.ST. Level 3: graduate.
 
@@ -1041,7 +1041,7 @@
 
 ### Randomization makes test tradeoffs convex
 
-**Remember:** A coin toss interpolates between the error rates of two tests.
+**Remember:** A randomized test assigns each observation a rejection probability in \[0, 1\], unlike an ordinary {0, 1} test.
 
 *True by definition.* MSC 62F03 (Parametric hypothesis testing), 62C05. arXiv stat.TH. Level 3: graduate.
 
@@ -1059,7 +1059,7 @@
 
 ### Split likelihoods give valid tests
 
-**Remember:** Fit on one half and test on the other.
+**Remember:** Using two independent parts, the split likelihood ratio divides part two's likelihood at a part-one fit by its null supremum, or 0 if it vanishes.
 
 *True by definition.* MSC 62F03 (Parametric hypothesis testing). arXiv stat.TH, stat.ME. Level 3: graduate.
 
@@ -1078,7 +1078,7 @@
 
 ### Posterior averaging gives likelihood ascent
 
-**Remember:** Raising the expected complete log likelihood never lowers the observed likelihood.
+**Remember:** An EM-type update averages the complete-data log likelihood over missing values given the data, then picks a parameter not lowering it.
 
 *True by definition.* MSC 62F10 (Point estimation), 62-08. arXiv stat.CO, stat.ME. Level 3: graduate.
 
@@ -1097,7 +1097,7 @@
 
 ### Profile likelihood preserves maximum likelihood estimates under parameter maps
 
-**Remember:** Give each value of α the best likelihood among its parameters.
+**Remember:** For α = g(θ), the profile likelihood at α is the supremum of the likelihood L(θ) over all θ with g(θ) = α.
 
 *True by definition.* MSC 62F10 (Point estimation). arXiv math.ST. Level 3: graduate.
 
@@ -1115,7 +1115,7 @@
 
 ### Regular estimators exclude Hodges' superefficient estimator
 
-**Remember:** Small shifts of the truth leave a regular estimator's error law unchanged.
+**Remember:** An estimator Tₙ is regular at interior θ when √n(Tₙ − θₙ) converges under every θₙ = θ + h/√n to one law free of h.
 
 *Rules out counterexamples.* MSC 62F12 (Asymptotic properties of parametric estimators). arXiv math.ST. Level 3: graduate.
 
@@ -1133,7 +1133,7 @@
 
 ### Exponential-family conjugate priors update by adding counts and totals
 
-**Remember:** Data add their count and total to the prior's count and total.
+**Remember:** An exponential-family conjugate prior has density proportional to exp(η·χ − νA(η)) whenever that integral is finite and positive.
 
 *True by definition.* MSC 62F15 (Bayesian inference), 62E10. arXiv math.ST. Level 3: graduate.
 
@@ -1151,7 +1151,7 @@
 
 ### The Jeffreys prior does not depend on the choice of parameter
 
-**Remember:** Root-determinant information carries the Jacobian factor a density needs.
+**Remember:** In a regular model, the Jeffreys prior is proportional to √det I(θ), where I(θ) is the expected log-density gradient outer product.
 
 *True by definition.* MSC 62F15 (Bayesian inference), 62B11. arXiv math.ST. Level 3: graduate.
 
@@ -1169,7 +1169,7 @@
 
 ### Variational bounds tighten at the posterior
 
-**Remember:** The trial density closes the gap exactly when it matches the posterior.
+**Remember:** For data x and trial density q(z), the variational lower bound is the q-average of log(p(x, z)/q(z)) for joint density p(x, z).
 
 *True by definition.* MSC 62F15 (Bayesian inference). arXiv stat.ML. Level 3: graduate.
 
@@ -1185,7 +1185,7 @@
 
 ### Conditional copies give uniform ranks
 
-**Remember:** Under the null, the real feature is just another conditional copy.
+**Remember:** Conditional copies redraw the feature given controls independently of response and feature, ranking its fixed-rule score with uniform tie-breaking.
 
 *True by definition. Confidence: medium.* MSC 62G10 (Nonparametric hypothesis testing). arXiv stat.ME. Level 3: graduate.
 
@@ -1203,7 +1203,7 @@
 
 ### Including the test score in the average gives a valid e-value
 
-**Remember:** Normalize with the test score still in the pool.
+**Remember:** The normalized test score divides the test score by the mean of finitely many nonnegative scores including it, or 0 if all vanish.
 
 *Rules out counterexamples.* MSC 62G15 (Nonparametric tolerance and confidence regions), 68T05. arXiv stat.ML, cs.LG. Level 3: graduate.
 
@@ -1219,7 +1219,7 @@
 
 ### Within-group ranks give coverage in each prediction group
 
-**Remember:** Rank each candidate only against calibration cases from its own group.
+**Remember:** Group-conditional conformal prediction keeps a candidate when 1 plus the count of strictly smaller scores in its m-score group is ≤ ⌈m(1 − α)⌉.
 
 *Makes the theorem clean to state or prove.* MSC 62G15 (Nonparametric tolerance and confidence regions), 68T05. arXiv stat.ML, cs.LG. Level 3: graduate.
 
@@ -1235,7 +1235,7 @@
 
 ### Block medians tolerate heavy tails
 
-**Remember:** One bad block spoils its mean but cannot outvote the majority.
+**Remember:** The median-of-means estimator splits independent observations into equal blocks and takes the median of the block means.
 
 *True by definition.* MSC 62G35 (Nonparametric robustness). arXiv stat.TH, stat.ME. Level 3: graduate.
 
@@ -1253,7 +1253,7 @@
 
 ### Continuous margins make copulas unique
 
-**Remember:** Continuous margins fill the cube on which the copula lives.
+**Remember:** A copula of H with margins F₁, …, F<sub>d</sub> is a distribution C on \[0, 1\]<sup>d</sup> with uniform margins such that H(x) = C(F₁(x₁), …, F<sub>d</sub>(x<sub>d</sub>)).
 
 *Rules out counterexamples.* MSC 62H05 (Characterization and structure theory for multivariate probability distributions; copulas). arXiv math.ST. Level 3: graduate.
 
@@ -1269,7 +1269,7 @@
 
 ### The outer-product definition makes linear transforms of Wishart matrices Wishart
 
-**Remember:** Transform each normal vector before forming its outer product.
+**Remember:** The Wishart law with possibly singular scale V and n degrees of freedom is the law of ∑ GᵢGᵢᵀ for n independent centered normal vectors Gᵢ with covariance V.
 
 *True by definition.* MSC 62H10 (Multivariate distribution of statistics), 62H05. arXiv math.ST. Level 3: graduate.
 
@@ -1287,7 +1287,7 @@
 
 ### Weighted characteristic-function gaps make distance covariance zero only at independence
 
-**Remember:** Compare the joint characteristic function with the product of the marginals.
+**Remember:** Squared distance covariance integrates \|φ<sub>(X,Y)</sub>(t,s) − φ<sub>X</sub>(t)φ<sub>Y</sub>(s)\|² / \[c(p)c(q)‖t‖<sup>p+1</sup>‖s‖<sup>q+1</sup>\] over t ≠ 0, s ≠ 0 with c(k) = π<sup>(k+1)/2</sup>/Γ((k+1)/2).
 
 *True by definition.* MSC 62H20 (Measures of association (correlation, canonical correlation, etc.)), 60E10. arXiv math.ST, math.PR. Level 3: graduate.
 
@@ -1306,7 +1306,7 @@
 
 ### Calibration bounds forecast spread
 
-**Remember:** A calibrated forecast is a smoothed version of the true conditional mean.
+**Remember:** A forecast F of outcome Y based on inputs X is calibrated when E\[Y ∣ F\] = F almost surely.
 
 *Rules out counterexamples.* MSC 62J02 (General nonlinear regression). arXiv stat.ML. Level 3: graduate.
 
@@ -1324,7 +1324,7 @@
 
 ### Orthogonal sums of squares are independent
 
-**Remember:** Different orthogonal directions use different Gaussian coordinates.
+**Remember:** Orthogonal sums of squares are the squared lengths of projecting one observation vector onto mutually orthogonal positive-dimensional subspaces.
 
 *Rules out counterexamples.* MSC 62J10 (Analysis of variance and covariance (ANOVA)). arXiv math.ST. Level 3: graduate.
 
@@ -1340,7 +1340,7 @@
 
 ### Overlap guarantees finite logistic fits
 
-**Remember:** No separating direction means no fit improves forever.
+**Remember:** A binary sample overlaps when no β makes every signed score ±xᵢ·β ≥ 0, plus for outcome 1, with at least one strictly positive.
 
 *Rules out counterexamples.* MSC 62J12 (Generalized linear models (logistic models)). arXiv stat.ME, stat.TH. Level 3: graduate.
 
@@ -1358,7 +1358,7 @@
 
 ### Closed testing protects true hypotheses
 
-**Remember:** Reject a claim only after rejecting every conjunction that contains it.
+**Remember:** Closed testing tests every nonempty conjunction of a finite family at level α, rejecting a hypothesis only if every containing conjunction is rejected.
 
 *Rules out counterexamples.* MSC 62J15 (Paired and multiple comparisons; multiple testing). arXiv stat.TH. Level 3: graduate.
 
@@ -1377,7 +1377,7 @@
 
 ### Confidence sequences bound false alarms
 
-**Remember:** Sets that all hold the truth always share a point.
+**Remember:** A confidence sequence at level 1 − α is a sequence of random sets Cₜ such that P\_θ(θ ∈ Cₜ for all t) ≥ 1 − α for every θ.
 
 *True by definition.* MSC 62L10 (Sequential statistical analysis). arXiv stat.ME, stat.TH. Level 3: graduate.
 
@@ -1395,7 +1395,7 @@
 
 ### Risk sets cancel baseline hazards
 
-**Remember:** Compare event rates at the same time and the common factor cancels.
+**Remember:** In a proportional hazards model with rate λ₀(t)rᵢ, the risk set at time t is all subjects who have not yet experienced the event.
 
 *True by definition.* MSC 62N02 (Estimation in survival analysis and censored data), 62P10. arXiv stat.AP, stat.ME. Level 3: graduate.
 
@@ -1413,7 +1413,7 @@
 
 ### Coupled proposals attain total variation
 
-**Remember:** Shared draws make the lighter chain accept whenever the heavier one does.
+**Remember:** Coupled independent-proposal Metropolis–Hastings chains share each proposal z and uniform draw U, moving from x to z if U &lt; min(1, w(z)/w(x)) for target-to-proposal ratio w.
 
 *True by definition.* MSC 62-08 (Computational methods for problems pertaining to statistics). arXiv stat.CO, stat.TH. Level 4: research.
 
@@ -1431,7 +1431,7 @@
 
 ### Reweighted samples restore unbiasedness
 
-**Remember:** Pick pools in proportion to their average weight.
+**Remember:** For pools of N ≥ 1 independent Q-draws with target-to-Q weights w, the reweighted pool law picks pools by average weight and weights functions proportionally to w.
 
 *True by definition.* MSC 62-08 (Computational methods for problems pertaining to statistics). arXiv stat.CO. Level 4: research.
 
@@ -1449,7 +1449,7 @@
 
 ### A log score that uses survival for censored cases stays strictly proper
 
-**Remember:** Score survival when the event itself is not seen.
+**Remember:** The censored log score charges minus log forecast density of time and type for observed events, and minus log forecast survival probability when censored.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 62C05 (General considerations in statistical decision theory), 62N01. arXiv stat.ME, stat.AP. Level 4: research.
 
@@ -1467,7 +1467,7 @@
 
 ### A positively weighted strictly proper score makes the whole sum strictly proper
 
-**Remember:** One strict term with positive weight breaks every tie.
+**Remember:** A scoring rule is proper if the true law minimizes expected loss and strictly proper if uniquely so; an aggregated score sums proper scores with nonnegative weights.
 
 *True by definition.* MSC 62C05 (General considerations in statistical decision theory). arXiv stat.ME, math.ST. Level 4: research.
 
@@ -1485,7 +1485,7 @@
 
 ### Candidate labels retain calibrated forecasts
 
-**Remember:** Try both labels; the true one makes the new case ordinary.
+**Remember:** Refitting with candidate labels appends each label in turn, fits order-independently so residuals times chosen input functions average zero, and returns both new predictions.
 
 *Makes the theorem clean to state or prove.* MSC 62C05 (General considerations in statistical decision theory). arXiv stat.ML. Level 4: research.
 
@@ -1503,7 +1503,7 @@
 
 ### Count deletion estimates Poisson risk
 
-**Remember:** Removing one count turns a count-weighted fit into mean times fit.
+**Remember:** For independent Poisson counts Y and mean fit g(Y), the count-deletion estimate adds 2Yᵢ\[gᵢ(Y) − gᵢ(Y − eᵢ)\] for each Yᵢ &gt; 0 to ‖Y − g(Y)‖², where Y − eᵢ drops one count at i.
 
 *True by definition.* MSC 62C05 (General considerations in statistical decision theory), 62F40. arXiv stat.ME. Level 4: research.
 
@@ -1521,7 +1521,7 @@
 
 ### Tilted risk moves continuously from minimum loss through mean to maximum
 
-**Remember:** Positive tilts favor the largest loss, while negative tilts favor the smallest.
+**Remember:** For N losses fᵢ, tilted risk equals (1/t) log((1/N) ∑ exp(t fᵢ)) for nonzero real t and the ordinary mean at t = 0.
 
 *Makes the theorem clean to state or prove.* MSC 62C05 (General considerations in statistical decision theory), 68Q32. arXiv cs.LG, stat.ML. Level 4: research.
 
@@ -1539,7 +1539,7 @@
 
 ### Transforming forecast and observation together keeps a scoring rule proper
 
-**Remember:** Transform the forecast and the observation together to keep honesty optimal.
+**Remember:** The transformed score uses a measurable map T to score the forecast law of T(Y) against T(y); a score is proper if the true law minimizes expected loss and strictly if uniquely.
 
 *True by definition.* MSC 62C05 (General considerations in statistical decision theory). arXiv stat.ME, math.ST. Level 4: research.
 
@@ -1557,7 +1557,7 @@
 
 ### Under log loss, minimum excess risk equals conditional mutual information
 
-**Remember:** With log loss, not knowing the model costs exactly the mutual information.
+**Remember:** Log loss charges minus log forecast probability of outcome Y, and minimum excess risk is the best expected loss using (X,Zⁿ) minus the best using (X,Zⁿ,W) for parameter W.
 
 *True by definition.* MSC 62C10 (Bayesian problems; characterization of Bayes procedures), 94A17. arXiv cs.LG, cs.IT. Level 4: research.
 
@@ -1575,7 +1575,7 @@
 
 ### Flip interventions give treatment effects identifiable without positivity
 
-**Remember:** Flip only where the target treatment is supported.
+**Remember:** A flip intervention keeps the target treatment and switches the other to it with a history-dependent probability that is zero wherever the target has zero conditional probability.
 
 *Rules out counterexamples. Confidence: medium.* MSC 62D20 (Causal inference from observational studies). arXiv stat.ME. Level 4: research.
 
@@ -1593,7 +1593,7 @@
 
 ### Posterior equals prior exactly when the likelihood ignores the hidden variable
 
-**Remember:** A flat likelihood leaves the prior unchanged.
+**Remember:** With finite positive marginal likelihood, the likelihood p(x\|z,θ) is flat when constant for prior-almost every z, and posterior collapse means posterior z equals prior z in law.
 
 *True by definition.* MSC 62F15 (Bayesian inference), 68T07. arXiv stat.ML, cs.LG. Level 4: research.
 
@@ -1611,7 +1611,7 @@
 
 ### Posterior ranks detect marginal errors
 
-**Remember:** Spread each jump evenly and the true law's rank is uniform.
+**Remember:** For conditional distribution function F of T and independent uniform U on \[0,1\], the randomized rank is R = F(T−) + U(F(T) − F(T−)).
 
 *Makes the theorem clean to state or prove.* MSC 62F15 (Bayesian inference). arXiv stat.TH. Level 4: research.
 
@@ -1629,7 +1629,7 @@
 
 ### Gaussian noise splits training and testing
 
-**Remember:** Opposite noise weights cancel the shared covariance.
+**Remember:** For Gaussian Y and independent centered Gaussian W with covariance σ²I and α &gt; 0, the Gaussian noise split sets training T = Y + √α W and test S = Y − W/√α.
 
 *True by definition.* MSC 62F40 (Bootstrap, jackknife and other resampling methods). arXiv stat.ME. Level 4: research.
 
@@ -1647,7 +1647,7 @@
 
 ### A density ratio turns gradient-free Stein discrepancy into the usual one
 
-**Remember:** Differentiate the easier density, then reweight to check the target.
+**Remember:** For positive p and differentiable q, gradient-free discrepancy D(π; p, q) is sup<sub>f ∈ B</sub> Eπ\[(q/p) A<sub>q</sub> f\] where Stein operator A<sub>q</sub> f = div f + f · ∇log q on unit ball B.
 
 *True by definition.* MSC 62G10 (Nonparametric hypothesis testing), 60B10, 46E22. arXiv stat.CO, stat.ML. Level 4: research.
 
@@ -1665,7 +1665,7 @@
 
 ### Characteristic kernels distinguish conditional laws
 
-**Remember:** A characteristic kernel tells laws apart; squaring stops groups from canceling.
+**Remember:** A kernel is characteristic if distinct laws have distinct expected feature vectors; compare conditional laws given Z by averaging over Z their squared Hilbert mean distance.
 
 *Rules out counterexamples.* MSC 62G10 (Nonparametric hypothesis testing), 68T05. arXiv stat.ML. Level 4: research.
 
@@ -1683,7 +1683,7 @@
 
 ### Weighted permutations restore exchangeability
 
-**Remember:** Weight the shuffled labels by the odds that produced them.
+**Remember:** On pooled unlabeled samples with fixed group sizes, weighted relabeling draws a labeling proportional to the product of second-to-first density ratios over points labeled second.
 
 *True by definition.* MSC 62G10 (Nonparametric hypothesis testing). arXiv stat.ME. Level 4: research.
 
@@ -1701,7 +1701,7 @@
 
 ### With polynomial test functions, zero Stein discrepancy means the first moments agree
 
-**Remember:** Polynomial test functions make the discrepancy check finitely many moments.
+**Remember:** For Gaussian q and Af = Δf + ∇log q · ∇f, the polynomial Stein discrepancy tests the expected transform Af of every monomial up to degree r, vanishing when all are zero.
 
 *Makes the theorem clean to state or prove.* MSC 62G10 (Nonparametric hypothesis testing), 60B10. arXiv stat.CO, stat.ML. Level 4: research.
 
@@ -1719,7 +1719,7 @@
 
 ### Calibrating only against units that could have been selected gives conditional coverage
 
-**Remember:** Calibrate against the cases that could have been selected instead.
+**Remember:** Selection-conditional conformal prediction keeps calibration units preserving selection type when swapped in, accepting y if under ⌈(1−α)m⌉ of the m scores lie strictly below y's.
 
 *Makes the theorem clean to state or prove.* MSC 62G15 (Nonparametric tolerance and confidence regions), 62G30. arXiv stat.ME, stat.TH. Level 4: research.
 
@@ -1737,7 +1737,7 @@
 
 ### Consonant plausibility makes conformal p-values valid for every assertion at once
 
-**Remember:** A set is at least as plausible as any outcome it contains.
+**Remember:** The plausibility of an assertion A of possible next values is sup{p(y) : y ∈ A} of conformal p-values when nonempty, and zero when empty.
 
 *True by definition. Confidence: medium.* MSC 62G15 (Nonparametric tolerance and confidence regions), 62A01. arXiv stat.ME, math.ST. Level 4: research.
 
@@ -1755,7 +1755,7 @@
 
 ### Rank cutoffs make the coverage of split conformal prediction distribution free
 
-**Remember:** Only the rank positions matter when scores are exchangeable and distinct.
+**Remember:** Split conformal prediction puts k = ⌈(1−α)(n+1)⌉ for n calibration scores, accepting up to the kth smallest or all if k = n+1; coverage is the accepted share of m future true scores.
 
 *True by definition.* MSC 62G15 (Nonparametric tolerance and confidence regions), 62G30. arXiv stat.ME, stat.TH. Level 4: research.
 
@@ -1773,7 +1773,7 @@
 
 ### Residual correction gives doubly robust coverage
 
-**Remember:** Correct a target prediction with a weighted source residual.
+**Remember:** Corrected coverage adds the target mean of predicted coverage m(X) to the source mean of w(X)(C − m(X)), using coverage indicator C and target-to-source input ratio estimate w(X).
 
 *True by definition.* MSC 62G15 (Nonparametric tolerance and confidence regions). arXiv stat.ME. Level 4: research.
 
@@ -1791,7 +1791,7 @@
 
 ### Classifier odds recover copula density
 
-**Remember:** The odds of joint against uniform are the copula density.
+**Remember:** The copula density is the unit-cube density after continuous marginal distribution transforms, and points are labeled joint or cube-uniform with equal probability ½.
 
 *True by definition.* MSC 62H05 (Characterization and structure theory for multivariate probability distributions; copulas). arXiv stat.ML. Level 4: research.
 
@@ -1809,7 +1809,7 @@
 
 ### Counting only interior mass guarantees a halfspace that attains halfspace depth
 
-**Remember:** Count only the open side, so boundary mass may slip away.
+**Remember:** For a finite Borel measure on ℝᵈ, halfspace depth is the infimum closed-halfspace mass containing x; a generalized minimizing halfspace puts x on its boundary with interior ≤ depth.
 
 *True by definition. Confidence: medium.* MSC 62H05 (Characterization and structure theory for multivariate probability distributions; copulas), 62R20. arXiv math.ST. Level 4: research.
 
@@ -1827,7 +1827,7 @@
 
 ### Martingale difference divergence is zero exactly when the conditional mean is constant
 
-**Remember:** The centered Y is uncorrelated with every wave of X.
+**Remember:** Squared martingale difference divergence of real Y and X ∈ ℝᵖ integrates \|E\[(Y − E\[Y\]) exp(i⟨s,X⟩)\]\|²/(cₚ‖s‖ᵖ⁺¹) over nonzero s ∈ ℝᵖ, where cₚ = π⁽ᵖ⁺¹⁾ᐟ²/Γ((p+1)/2).
 
 *Makes the theorem clean to state or prove.* MSC 62H20 (Measures of association (correlation, canonical correlation, etc.)), 62H15, 60E10. arXiv math.ST. Level 4: research.
 
@@ -1846,7 +1846,7 @@
 
 ### Separating joint laws from products makes a kernel criterion detect independence
 
-**Remember:** The kernel tells every joint law from its independent version.
+**Remember:** A product kernel is ℐ-characteristic if a joint law differing from its marginal product gets a distinct mean, whose squared distance is the Hilbert–Schmidt independence criterion.
 
 *True by definition.* MSC 62H20 (Measures of association (correlation, canonical correlation, etc.)), 46E22, 62H15. arXiv stat.ML, math.ST. Level 4: research.
 
@@ -1865,7 +1865,7 @@
 
 ### Summing rank dependence over all subsets detects dependence that pairs miss
 
-**Remember:** Add every subset’s dependence term so no term can cancel another.
+**Remember:** Squared rank joint distance covariance maps absolutely continuous Xⱼ to uniform-cube optimal transport ranks Rⱼ and positively sums subset distance-covariance integrals for \|S\| ≥ 2.
 
 *Rules out counterexamples.* MSC 62H20 (Measures of association (correlation, canonical correlation, etc.)), 62H15, 49Q22. arXiv stat.ME, math.ST. Level 4: research.
 
@@ -1883,7 +1883,7 @@
 
 ### Adjusted maxima allow asynchronous tests
 
-**Remember:** Shrink the running maximum until its expectation is back below one.
+**Remember:** An e-process ≥ 0 starts at 1 with null mean ≤ 1 at bounded stopping times; adjusted maxima apply nondecreasing A ≥ 0 with ∫₁∞ A(x)/x² dx ≤ 1; e-BH rejects top k of K reaching K/(kα).
 
 *True by definition.* MSC 62J15 (Paired and multiple comparisons; multiple testing), 62L10. arXiv stat.ME, stat.TH. Level 4: research.
 
@@ -1901,7 +1901,7 @@
 
 ### Swappable knockoffs give fair signs
 
-**Remember:** A null feature cannot tell its original from its copy.
+**Remember:** Knockoffs are input copies conditionally independent of outcome given inputs, invariant under swapping any subset with copies, with pair scores flipping only their own sign on a swap.
 
 *True by definition.* MSC 62J15 (Paired and multiple comparisons; multiple testing). arXiv stat.ME. Level 4: research.
 
@@ -1919,7 +1919,7 @@
 
 ### Bounding every loss by one e-value lets the data choose the loss
 
-**Remember:** One pointwise limit protects against every later choice of loss.
+**Remember:** An e-variable is a statistic S ≥ 0 with expectation ≤ 1 under every null law, and a decision rule is compatible with S if its null loss is at most S for every decision task.
 
 *True by definition.* MSC 62L10 (Sequential statistical analysis), 62C05. arXiv stat.TH. Level 4: research.
 
@@ -1937,7 +1937,7 @@
 
 ### Replacing each forecast by its running bin average removes the calibration penalty
 
-**Remember:** Keep the forecaster's bins, but forecast each bin's running average outcome.
+**Remember:** Grouping rounds into forecast bins, the Brier score averages squared forecast-outcome gaps, while the refinement score averages squared outcome gaps from each bin's mean outcome.
 
 *Makes the theorem clean to state or prove.* MSC 62M20 (Inference from stochastic processes and prediction), 91A26. arXiv econ.TH, stat.ML. Level 4: research.
 
@@ -1955,7 +1955,7 @@
 
 ### Metric restriction makes learning finite
 
-**Remember:** Training differences only see the part of the metric on their span.
+**Remember:** A learned real-Hilbert metric gives squared distance ⟨v, Av⟩ for bounded self-adjoint strictly positive A, whose training-span compression projects Av orthogonally onto that span.
 
 *True by definition.* MSC 62R07 (Statistical aspects of big data and data science). arXiv stat.ML. Level 4: research.
 

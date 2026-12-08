@@ -1,6 +1,6 @@
 ### Sharing endpoint slopes joins Hermite pieces without corners
 
-**Remember:** Match heights and slopes to join the pieces smoothly.
+**Remember:** A cubic Hermite spline fits a polynomial of degree at most three between adjacent nodes so adjoining pieces share each node's prescribed value and slope.
 
 *True by definition.* MSC 65D07 (Numerical computation using splines). arXiv math.NA. Level 1: early undergraduate.
 
@@ -16,7 +16,7 @@
 
 ### Centering Simpson’s interpolant makes the cubic term cancel
 
-**Remember:** The missing cubic is odd, so its integral is zero.
+**Remember:** Simpson's one-panel rule integrates the quadratic interpolating f at the endpoints and midpoint, placed symmetrically at −h, 0, and h relative to the midpoint.
 
 *True by definition.* MSC 65D32 (Numerical quadrature and cubature formulas), 65D30. arXiv math.NA. Level 1: early undergraduate.
 
@@ -32,7 +32,7 @@
 
 ### Integrating the interpolant gives exactness on low degree polynomials
 
-**Remember:** A low-degree polynomial is its own interpolant.
+**Remember:** An interpolatory quadrature rule on a bounded interval samples f at n distinct points and integrates the unique polynomial of degree at most n − 1 matching them.
 
 *True by definition.* MSC 65D32 (Numerical quadrature and cubature formulas), 65D30. arXiv math.NA. Level 1: early undergraduate.
 
@@ -48,7 +48,7 @@
 
 ### Treating a residual as a data change gives exact backward error
 
-**Remember:** Change only the right side and the residual is the whole error.
+**Remember:** For proposed solution v of Ax = b and a vector norm, the absolute right-side backward error of v is the smallest norm of a change to b alone that makes v an exact solution.
 
 *True by definition. Confidence: medium.* MSC 65F35 (Numerical computation of matrix norms, conditioning, scaling). arXiv math.NA. Level 1: early undergraduate.
 
@@ -64,7 +64,7 @@
 
 ### Sign brackets certify bisection error
 
-**Remember:** Keep opposite signs and halve the error bound.
+**Remember:** A sign bracket is a closed interval with opposite-sign endpoints for a continuous real function, halved by bisection unless a midpoint is a root.
 
 *Rules out counterexamples.* MSC 65H05 (Numerical computation of solutions to single equations). arXiv math.NA. Level 1: early undergraduate.
 
@@ -80,7 +80,7 @@
 
 ### Romberg estimates as extrapolation to zero cancel the leading error terms
 
-**Remember:** Interpolation at zero removes every fitted power of the spacing.
+**Remember:** The Romberg estimate is p(0), where p has degree ≤ k and satisfies p(hᵢ²) = T(hᵢ) for k + 1 trapezoidal integral rules at distinct hᵢ &gt; 0.
 
 *True by definition. Confidence: medium.* MSC 65B05 (Extrapolation to the limit, deferred corrections), 65D32. arXiv math.NA. Level 2: later undergraduate.
 
@@ -98,7 +98,7 @@
 
 ### Periodized Bernoulli polynomials turn Euler–Maclaurin into integration by parts
 
-**Remember:** Antidifferentiate the sawtooth periodically, then integrate by parts each time.
+**Remember:** Periodized Bernoulli polynomials set P₁(x) to the fractional part of x minus ½, and make Pⱼ for j ≥ 2 continuous, period 1, mean 0 with Pⱼ′ = jPⱼ₋₁ between integers.
 
 *Makes the theorem clean to state or prove.* MSC 65B15 (Euler-Maclaurin formula in numerical analysis), 41A60. arXiv math.CA. Level 2: later undergraduate.
 
@@ -116,7 +116,7 @@
 
 ### Adding the evaluation point makes interpolation error one Newton term
 
-**Remember:** Append the point of interest and read off the one extra term.
+**Remember:** The divided difference of f at k distinct nodes is the xᵏ⁻¹ coefficient of the degree &lt; k polynomial interpolating f at those nodes.
 
 *True by definition.* MSC 65D05 (Numerical interpolation). arXiv math.NA. Level 2: later undergraduate.
 
@@ -132,7 +132,7 @@
 
 ### Counting derivative data as repeated zeros makes Hermite interpolation unique
 
-**Remember:** A zero of multiplicity m uses up m degrees.
+**Remember:** Hermite interpolation prescribes a polynomial's value and first m − 1 derivatives at each multiplicity-m node, with degree below N for N total conditions.
 
 *True by definition.* MSC 65D05 (Numerical interpolation). arXiv math.NA. Level 2: later undergraduate.
 
@@ -148,7 +148,7 @@
 
 ### Divided differences as leading coefficients are symmetric in the nodes
 
-**Remember:** Reordering the data cannot change the unique interpolating polynomial.
+**Remember:** The divided difference f\[x₀, …, xₙ\] at n + 1 distinct nodes is the xⁿ coefficient, even if zero, of the unique degree ≤ n polynomial interpolating the data.
 
 *True by definition. Confidence: medium.* MSC 65D05 (Numerical interpolation), 41A05. arXiv math.NA. Level 2: later undergraduate.
 
@@ -164,7 +164,7 @@
 
 ### Falling factorials make Newton’s forward interpolation triangular
 
-**Remember:** One forward difference drops the basis index by one.
+**Remember:** Normalized falling factorials are F₀(x) = 1 and Fₖ(x) = x(x−1)⋯(x−k+1)/k! for k ≥ 1, while the forward difference is Δf(x) = f(x+1) − f(x).
 
 *True by definition.* MSC 65D05 (Numerical interpolation), 39A70. arXiv math.CA. Level 2: later undergraduate.
 
@@ -180,7 +180,7 @@
 
 ### Normalizing barycentric weights removes apparent poles from interpolation
 
-**Remember:** Multiplying both sums by the node polynomial removes their poles.
+**Remember:** With node polynomial ω(x) = ∏(x − t) over distinct nodes t and weights w(t) = 1/ω′(t), the barycentric interpolant is ∑ f(t)w(t)/(x − t) over ∑ w(t)/(x − t).
 
 *True by definition.* MSC 65D05 (Numerical interpolation). arXiv math.NA. Level 2: later undergraduate.
 
@@ -198,7 +198,7 @@
 
 ### Writing interpolants in Newton’s basis keeps old coefficients when nodes are added
 
-**Remember:** A new Newton term vanishes at every old node.
+**Remember:** The Newton form expands an interpolant on distinct nodes x₀, …, xₙ in the basis N₀(x) = 1 and Nⱼ(x) = (x − x₀)⋯(x − xⱼ₋₁) for 1 ≤ j ≤ n.
 
 *True by definition. Confidence: medium.* MSC 65D05 (Numerical interpolation). arXiv math.NA. Level 2: later undergraduate.
 
@@ -214,7 +214,7 @@
 
 ### De Casteljau's definition keeps Bézier curves inside the control points' convex hull
 
-**Remember:** Averages of points in a convex set stay in that set.
+**Remember:** De Casteljau's algorithm finds a Bézier point B(t) by repeatedly replacing adjacent control pairs P, Q with (1 − t)P + tQ until one point remains.
 
 *True by definition. Confidence: medium.* MSC 65D17 (Computer-aided design (modeling of curves and surfaces)), 41A10. arXiv cs.GR, math.NA. Level 2: later undergraduate.
 
@@ -230,7 +230,7 @@
 
 ### De Casteljau’s triangle gives exact subdivisions
 
-**Remember:** The two edges of the evaluation triangle trace the two pieces.
+**Remember:** The de Casteljau triangle stacks rows of adjacent (1 − s)P + sQ averages under the control points, subdividing via its left edge downward and right edge upward.
 
 *True by definition.* MSC 65D17 (Computer-aided design (modeling of curves and surfaces)). arXiv math.NA, cs.NA. Level 2: later undergraduate.
 
@@ -246,7 +246,7 @@
 
 ### Weighted coordinates preserve Bézier projections
 
-**Remember:** Transform the weighted vectors first and divide only at the end.
+**Remember:** A rational Bézier curve lifts control points Pᵢ with weights wᵢ &gt; 0 to (wᵢPᵢ, wᵢ), takes their ordinary Bézier curve, and divides by the nonzero last coordinate.
 
 *True by definition.* MSC 65D17 (Computer-aided design (modeling of curves and surfaces)), 41A20. arXiv math.NA, cs.NA. Level 2: later undergraduate.
 
@@ -262,7 +262,7 @@
 
 ### Symmetric sampling makes the centered derivative second order
 
-**Remember:** Subtract opposite samples and the quadratic terms cancel.
+**Remember:** The centered difference quotient of f at x is \[f(x + h) − f(x − h)\]/(2h), sampling f symmetrically on both sides of x.
 
 *True by definition.* MSC 65D25 (Numerical differentiation). arXiv math.NA. Level 2: later undergraduate.
 
@@ -278,7 +278,7 @@
 
 ### Matching endpoint derivatives cancels trapezoid corrections at every order
 
-**Remember:** Periodic endpoints cancel all the boundary corrections.
+**Remember:** A smooth period-one function has continuous derivatives of all orders and satisfies f(x + 1) = f(x) for every x.
 
 *Rules out counterexamples.* MSC 65D32 (Numerical quadrature and cubature formulas), 65B15, 41A60. arXiv math.CA. Level 2: later undergraduate.
 
@@ -294,7 +294,7 @@
 
 ### Orthogonal-polynomial nodes make Gaussian quadrature exact through degree 2n − 1
 
-**Remember:** The part divisible by the node polynomial vanishes both ways.
+**Remember:** For a positive weight with finite moments, the n-node Gaussian rule samples at the roots of the degree-n orthogonal polynomial pₙ and integrates the degree &lt; n interpolant.
 
 *True by definition.* MSC 65D32 (Numerical quadrature and cubature formulas), 41A55. arXiv math.NA. Level 2: later undergraduate.
 
@@ -312,7 +312,7 @@
 
 ### Squared polynomials give positive Gaussian weights
 
-**Remember:** A Gaussian weight is the integral of a square.
+**Remember:** In an n-node Gaussian rule with positive weight w, node i's weight is the integral of wℓᵢ² for the degree &lt; n polynomial ℓᵢ equal to 1 at node i and 0 at the others.
 
 *True by definition.* MSC 65D32 (Numerical quadrature and cubature formulas), 41A55. arXiv math.NA. Level 2: later undergraduate.
 
@@ -328,7 +328,7 @@
 
 ### The node polynomial forces Gaussian quadrature nodes to be unique
 
-**Remember:** Multiply by the node polynomial and the whole sample sum vanishes.
+**Remember:** A rule's node polynomial ∏(x − t) vanishes at its n distinct nodes, and a polynomial is orthogonal to lower degrees on \[−1, 1\] if products with them integrate to 0.
 
 *Makes the theorem clean to state or prove.* MSC 65D32 (Numerical quadrature and cubature formulas), 65D30. arXiv math.NA. Level 2: later undergraduate.
 
@@ -344,7 +344,7 @@
 
 ### The squared node polynomial sets the Gaussian exactness limit
 
-**Remember:** A square can vanish at every node and still have positive area.
+**Remember:** An n-node quadrature rule replaces an integral by a weighted sum at n nodes, whose node polynomial ∏(x − tᵢ) and its degree-2n square both vanish at every node.
 
 *True by definition.* MSC 65D32 (Numerical quadrature and cubature formulas), 65D30. arXiv math.NA. Level 2: later undergraduate.
 
@@ -360,7 +360,7 @@
 
 ### Leading corner determinants detect zero pivots before LU factorization
 
-**Remember:** Each pivot reveals the determinant of one larger leading corner.
+**Remember:** A leading principal minor of a square matrix is the determinant of a top-left square block, one for each block size up to the whole matrix.
 
 *Rules out counterexamples.* MSC 65F05 (Direct numerical methods for linear systems and matrix inversion). arXiv math.NA. Level 2: later undergraduate.
 
@@ -376,7 +376,7 @@
 
 ### Measuring lengths with A gives the Cholesky factor by Gram–Schmidt
 
-**Remember:** Measure with A, make the basis perpendicular, read off R.
+**Remember:** For symmetric positive definite A, using the inner product ⟨u, v⟩ = uᵀAv makes A the table of inner products of the standard basis vectors.
 
 *True by definition. Confidence: medium.* MSC 65F05 (Direct numerical methods for linear systems and matrix inversion). arXiv math.NA. Level 2: later undergraduate.
 
@@ -392,7 +392,7 @@
 
 ### Positive Cholesky diagonals remove the square root sign ambiguity
 
-**Remember:** Choose the positive square root at every diagonal entry.
+**Remember:** The Cholesky factor of real symmetric positive definite A is the lower triangular matrix L with A = LLᵀ and strictly positive diagonal entries.
 
 *Rules out counterexamples.* MSC 65F05 (Direct numerical methods for linear systems and matrix inversion). arXiv math.NA. Level 2: later undergraduate.
 
@@ -410,7 +410,7 @@
 
 ### Schur complements split definiteness tests
 
-**Remember:** Eliminate the first block to see the remaining energy.
+**Remember:** For real symmetric blocks A invertible, B, C, the Schur complement S = C − BᵀA⁻¹B is the quadratic form left after completing the square in the first block.
 
 *True by definition.* MSC 65F05 (Direct numerical methods for linear systems and matrix inversion). arXiv math.NA. Level 2: later undergraduate.
 
@@ -428,7 +428,7 @@
 
 ### Unit diagonals remove the freedom to rescale LU factors
 
-**Remember:** A diagonal of ones fixes the scale of each column.
+**Remember:** A unit LU factorization writes A = LU with U upper triangular and L lower triangular having every diagonal entry equal to 1.
 
 *Rules out counterexamples.* MSC 65F05 (Direct numerical methods for linear systems and matrix inversion). arXiv math.NA. Level 2: later undergraduate.
 
@@ -444,7 +444,7 @@
 
 ### Coordinate minima make Gauss–Seidel decrease the energy
 
-**Remember:** Each coordinate update takes the bottom of a parabola.
+**Remember:** For symmetric positive definite A, Gauss–Seidel solves Ax = b by minimizing the energy F(x) = ½xᵀAx − bᵀx along each coordinate in turn using latest values.
 
 *True by definition. Confidence: medium.* MSC 65F10 (Iterative numerical methods for linear systems). arXiv math.NA. Level 2: later undergraduate.
 
@@ -460,7 +460,7 @@
 
 ### Defining stationary steps by a splitting isolates the error multiplier
 
-**Remember:** The constant term disappears when you subtract the true solution.
+**Remember:** A stationary iteration for Ax = b splits A = M − N with A and M invertible, and steps from x to y by solving My = Nx + b.
 
 *Makes the theorem clean to state or prove.* MSC 65F10 (Iterative numerical methods for linear systems). arXiv math.NA. Level 2: later undergraduate.
 
@@ -476,7 +476,7 @@
 
 ### Energy minimization makes conjugate gradient residuals mutually perpendicular
 
-**Remember:** Each residual is perpendicular to every earlier search space.
+**Remember:** For real symmetric positive definite A and r₀ = b − Ax₀, step k of conjugate gradient minimizes F(x) = ½xᵀAx − bᵀx over x₀ plus span(r₀, Ar₀, …, Aᵏ⁻¹r₀).
 
 *True by definition.* MSC 65F10 (Iterative numerical methods for linear systems). arXiv math.NA. Level 2: later undergraduate.
 
@@ -494,7 +494,7 @@
 
 ### Moving the diagonal to the left exposes Jacobi contraction
 
-**Remember:** After diagonal scaling, the absolute off-diagonal row sums are below one.
+**Remember:** Jacobi iteration solves row i of Ax = b for its diagonal variable using previous values elsewhere, while strict row diagonal dominance means \|aᵢᵢ\| &gt; ∑ⱼ≠ᵢ \|aᵢⱼ\| for all i.
 
 *Rules out counterexamples.* MSC 65F10 (Iterative numerical methods for linear systems). arXiv math.NA. Level 2: later undergraduate.
 
@@ -510,7 +510,7 @@
 
 ### Relaxing toward coordinate minima explains the safe interval for SOR
 
-**Remember:** Land closer to each coordinate minimum, even after overshooting it.
+**Remember:** For symmetric positive definite A, successive over-relaxation moves each coordinate in turn by ω times the step to the minimum of F(x) = ½xᵀAx − bᵀx along it.
 
 *Rules out counterexamples.* MSC 65F10 (Iterative numerical methods for linear systems). arXiv math.NA. Level 2: later undergraduate.
 
@@ -526,7 +526,7 @@
 
 ### Power iteration converges in direction
 
-**Remember:** Follow the line, not its sign.
+**Remember:** Power iteration repeatedly multiplies a starting vector by a matrix and normalizes, tracking the sign-ignoring angle between the iterate's and eigenvector's lines.
 
 *Makes the theorem clean to state or prove.* MSC 65F15 (Numerical computation of eigenvalues and eigenvectors of matrices). arXiv math.NA. Level 2: later undergraduate.
 
@@ -542,7 +542,7 @@
 
 ### Strict diagonal dominance prevents singularity
 
-**Remember:** Every row gives a disc that misses zero.
+**Remember:** A square matrix is strictly row diagonally dominant when each diagonal entry's magnitude exceeds the sum of the magnitudes of the other entries in its row.
 
 *Rules out counterexamples.* MSC 65F15 (Numerical computation of eigenvalues and eigenvectors of matrices), 65F05. arXiv math.NA. Level 2: later undergraduate.
 
@@ -558,7 +558,7 @@
 
 ### QR separates the fitted part from the least squares residual
 
-**Remember:** Only the part of b along Q’s columns can be fitted.
+**Remember:** For real A with independent columns, reduced QR writes A = QR where Q's orthonormal columns span A's column space and R is square, upper triangular, and invertible.
 
 *True by definition.* MSC 65F20 (Numerical solutions to overdetermined systems, pseudoinverses). arXiv math.NA. Level 2: later undergraduate.
 
@@ -574,7 +574,7 @@
 
 ### Scaled adjoints solve least squares
 
-**Remember:** Reverse the length-preserving part and undo the scale.
+**Remember:** A partial isometry is a matrix U that preserves lengths on the orthogonal complement of its kernel, or equivalently has every nonzero singular value equal to 1.
 
 *True by definition.* MSC 65F20 (Numerical solutions to overdetermined systems, pseudoinverses). arXiv math.NA, cs.NA. Level 2: later undergraduate.
 
@@ -590,7 +590,7 @@
 
 ### Keeping each column span gives an upper triangular QR factor
 
-**Remember:** Each input column uses only the new columns built so far.
+**Remember:** Gram–Schmidt takes linearly independent columns in order, subtracts each column's orthogonal projection onto earlier columns' span, and divides the remainder by its length.
 
 *True by definition.* MSC 65F25 (Orthogonalization in numerical linear algebra), 65F05. arXiv math.NA. Level 2: later undergraduate.
 
@@ -606,7 +606,7 @@
 
 ### Opposite signs prevent Householder cancellation
 
-**Remember:** Choose the opposite sign so the leading terms add.
+**Remember:** For nonzero real x, the Householder normal is x minus a target ±‖x‖e₁ on the first axis, choosing the target of sign opposite x₁ or either when x₁ = 0.
 
 *Rules out counterexamples.* MSC 65F25 (Orthogonalization in numerical linear algebra), 65G50. arXiv math.NA, cs.NA. Level 2: later undergraduate.
 
@@ -622,7 +622,7 @@
 
 ### Derivative-based relative condition numbers are submultiplicative under composition
 
-**Remember:** The intermediate size ‖f(x)‖ cancels between the two relative factors.
+**Remember:** For f differentiable at x ≠ 0 with f(x) ≠ 0, the relative condition number κ(f, x) = ‖Df(x)‖‖x‖/‖f(x)‖ uses the induced operator norm to measure relative change magnification.
 
 *True by definition. Confidence: medium.* MSC 65F35 (Numerical computation of matrix norms, conditioning, scaling), 15A12. arXiv math.NA. Level 2: later undergraduate.
 
@@ -638,7 +638,7 @@
 
 ### The singular-value ratio shows that normal equations square conditioning
 
-**Remember:** Square both extreme stretches and the condition number squares too.
+**Remember:** The Euclidean condition number κ(A) of a matrix with independent columns is its largest singular value divided by its smallest.
 
 *True by definition.* MSC 65F35 (Numerical computation of matrix norms, conditioning, scaling), 65F20. arXiv math.NA. Level 2: later undergraduate.
 
@@ -654,7 +654,7 @@
 
 ### Max-min singular values make the best rank-k error equal σₖ₊₁
 
-**Remember:** σₖ is the stretch M guarantees on its best k-dimensional subspace.
+**Remember:** For an n × n matrix M, the kth singular value σₖ is the largest s with Euclidean norm ‖Mx‖ ≥ s on unit vectors of some k-dimensional subspace.
 
 *True by definition. Confidence: medium.* MSC 65F55 (Numerical methods for low-rank matrix approximation; matrix compression), 15A18. arXiv math.NA. Level 2: later undergraduate.
 
@@ -672,7 +672,7 @@
 
 ### Subnormal numbers make the Sterbenz lemma hold without exceptions
 
-**Remember:** Subnormals keep the bottom spacing all the way down to zero.
+**Remember:** Subnormal numbers fill the gap around zero using the lowest normal exponent and significands below normalized range, keeping normal spacing.
 
 *Rules out counterexamples.* MSC 65G30 (Interval and finite arithmetic), 65G50. arXiv math.NA, cs.NA. Level 2: later undergraduate.
 
@@ -691,7 +691,7 @@
 
 ### Backward error and condition number split numerical error into two parts
 
-**Remember:** Treat the computed answer as the exact answer to nearby data.
+**Remember:** Backward error η is inf ‖d‖/‖x‖ with f(x + d) = y\*, condition κ is lim sup relative output/input change as d → 0, and backward stability keeps η within a few unit roundoffs.
 
 *True by definition.* MSC 65G50 (Roundoff error), 65F35. arXiv math.NA. Level 2: later undergraduate.
 
@@ -707,7 +707,7 @@
 
 ### Rounding to nearest halves the spacing bound
 
-**Remember:** The nearest endpoint is at most half a gap away.
+**Remember:** Rounding to nearest sends each real number to a nearest representable one, while unit roundoff u is half the gap between 1 and the next larger representable number.
 
 *Makes the theorem clean to state or prove.* MSC 65G50 (Roundoff error). arXiv math.NA. Level 2: later undergraduate.
 
@@ -723,7 +723,7 @@
 
 ### Negative remainders make Sturm counts work
 
-**Remember:** Negate the remainder so interior zeros cannot change the count.
+**Remember:** For nonconstant real p, the Sturm sequence starts with p and p′, takes minus the remainder of the prior two terms until zero, and counts sign changes ignoring zeros.
 
 *Rules out counterexamples.* MSC 65H04 (Numerical computation of roots of polynomial equations). arXiv math.NA, cs.NA. Level 2: later undergraduate.
 
@@ -739,7 +739,7 @@
 
 ### Dividing by slope restores quadratic convergence
 
-**Remember:** Divide out one derivative to make the root simple.
+**Remember:** A root r has multiplicity m when f(x) = (x − r)ᵐg(x) with g smooth and g(r) ≠ 0, and the extended quotient equals f/f′ near r and 0 at r.
 
 *Rules out counterexamples.* MSC 65H05 (Numerical computation of solutions to single equations). arXiv math.NA. Level 2: later undergraduate.
 
@@ -755,7 +755,7 @@
 
 ### Measuring root conditioning against vertical shifts exposes the inverse slope
 
-**Remember:** A small slope makes a small vertical shift move the root far.
+**Remember:** For the local inverse root r(t) of f(x) = t, the absolute condition number for vertical shifts is lim \|r(t) − r(0)\|/\|t\| as t → 0.
 
 *True by definition. Confidence: medium.* MSC 65H05 (Numerical computation of solutions to single equations). arXiv math.NA. Level 2: later undergraduate.
 
@@ -771,7 +771,7 @@
 
 ### Successive differences bound the remaining fixed point error
 
-**Remember:** Each future step shrinks, so the last step bounds the distance left.
+**Remember:** A map g is a contraction with factor 0 ≤ q &lt; 1 if \|g(x) − g(y)\| ≤ q\|x − y\| for all x and y.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 65H05 (Numerical computation of solutions to single equations). arXiv math.NA. Level 2: later undergraduate.
 
@@ -787,7 +787,7 @@
 
 ### Taking the implicit midpoint preserves quadratic invariants exactly
 
-**Remember:** Take the step’s slope at its midpoint, where quadratics change exactly.
+**Remember:** An implicit midpoint step of size h on y′ = f(t, y) advances u to v satisfying v − u = h f(t + h/2, (u + v)/2).
 
 *True by definition.* MSC 65L06 (Multistep, Runge-Kutta and extrapolation methods for ordinary differential equations). arXiv math.NA. Level 2: later undergraduate.
 
@@ -805,7 +805,7 @@
 
 ### A reciprocal multiplier makes backward Euler damp every decaying mode
 
-**Remember:** Slope at the new end puts the growth in the denominator.
+**Remember:** Backward Euler takes the slope at the new end of each step, giving v = u + hλv and multiplier 1/(1 − hλ) on y′ = λy.
 
 *True by definition.* MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations). arXiv math.NA. Level 2: later undergraduate.
 
@@ -821,7 +821,7 @@
 
 ### A scalar stability function advances each eigenmode independently
 
-**Remember:** One scalar multiplier is enough for each eigenvector.
+**Remember:** The stability function R(z) of a Runge–Kutta method is the one-step multiplier on y′ = λy as a function of z = hλ.
 
 *Makes the theorem clean to state or prove.* MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations). arXiv math.NA. Level 2: later undergraduate.
 
@@ -839,7 +839,7 @@
 
 ### Defining stability by scalar decay rules out explicit Runge–Kutta methods
 
-**Remember:** The one-step multiplier must stay below one on the whole left half-plane.
+**Remember:** A Runge–Kutta method is A-stable when its step multiplier R(z) for y′ = λy and z = hλ satisfies \|R(z)\| &lt; 1 whenever z has negative real part.
 
 *Makes the theorem clean to state or prove.* MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations). arXiv math.NA. Level 2: later undergraduate.
 
@@ -855,7 +855,7 @@
 
 ### Zero-stability makes consistent multistep methods converge
 
-**Remember:** Keep every root in the closed unit disk and every boundary root simple.
+**Remember:** A constant-step linear multistep method is zero-stable when ρ(z) = ∑ⱼ αⱼzʲ from the yₙ₊ⱼ coefficients has all roots in \|z\| ≤ 1, with \|z\| = 1 roots simple.
 
 *Makes the theorem clean to state or prove.* MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations), 65L06. arXiv math.NA. Level 2: later undergraduate.
 
@@ -873,7 +873,7 @@
 
 ### Stencil reach excludes oversized steps
 
-**Remember:** The grid must carry news at least as fast as the wave.
+**Remember:** A computed value's numerical domain of dependence is the initial grid points that can affect it, growing by at most one grid interval per step for a nearest-neighbour stencil.
 
 *Rules out counterexamples.* MSC 65M12 (Stability and convergence of numerical methods for initial value and initial-boundary value problems involving PDEs), 65M06. arXiv math.NA. Level 2: later undergraduate.
 
@@ -891,7 +891,7 @@
 
 ### Variation bounds preserve monotone profiles
 
-**Remember:** A monotone profile spends all its variation on the net change.
+**Remember:** Total variation of grid values is the sum of absolute jumps between neighbours, and a variation-diminishing update never increases it.
 
 *True by definition.* MSC 65M12 (Stability and convergence of numerical methods for initial value and initial-boundary value problems involving PDEs), 65M08. arXiv math.NA. Level 2: later undergraduate.
 
@@ -909,7 +909,7 @@
 
 ### Equal square-root factors make discrete Fourier inversion an adjoint
 
-**Remember:** Put the same square-root factor on the way in and out.
+**Remember:** The unitary N-point discrete Fourier transform has entries exp(−2πijk/N)/√N for 0 ≤ j, k ≤ N − 1, normalizing every column to length one.
 
 *True by definition.* MSC 65T50 (Numerical methods for discrete and fast Fourier transforms). arXiv math.CA. Level 2: later undergraduate.
 
@@ -925,7 +925,7 @@
 
 ### Lebesgue constants as operator norms bound interpolation error by best approximation
 
-**Remember:** Subtract the best polynomial first, then let interpolation amplify only that.
+**Remember:** For interpolation L by degree at most n at n + 1 distinct nodes on a compact interval, the Lebesgue constant Λ is the supremum-norm operator norm of L.
 
 *True by definition. Confidence: medium.* MSC 65D05 (Numerical interpolation), 41A05. arXiv math.NA. Level 3: graduate.
 
@@ -943,7 +943,7 @@
 
 ### Strictly positive definite kernels interpolate arbitrary data
 
-**Remember:** Every nonzero combination has positive quadratic form, so the matrix inverts.
+**Remember:** A radial kernel φ is strictly positive definite if its pairwise-distance matrix at any finite set of distinct sites gives a positive definite quadratic form.
 
 *Rules out counterexamples.* MSC 65D12 (Numerical radial basis function approximation), 41A05. arXiv math.NA. Level 3: graduate.
 
@@ -959,7 +959,7 @@
 
 ### Lobatto endpoints limit exactness
 
-**Remember:** Pin both ends; orthogonality fixes the interior nodes.
+**Remember:** The n-node Gauss–Lobatto rule on \[a, b\] integrates degree-below-n interpolants using both endpoints and the n − 2 roots of the (x − a)(b − x)-orthogonal polynomial.
 
 *True by definition.* MSC 65D32 (Numerical quadrature and cubature formulas). arXiv math.NA. Level 3: graduate.
 
@@ -975,7 +975,7 @@
 
 ### Paired nodes cancel odd powers
 
-**Remember:** Pair the branches to cancel odd powers before applying Gaussian quadrature.
+**Remember:** For nonnegative cubic φ on an interval, the paired rule gives both branch points (x, ±√φ(x)) above each N-point Gaussian node of the x-measure that node's weight.
 
 *True by definition.* MSC 65D32 (Numerical quadrature and cubature formulas), 41A55. arXiv math.NA. Level 3: graduate.
 
@@ -993,7 +993,7 @@
 
 ### Positive quadrature weights limit amplification
 
-**Remember:** A weighted average cannot amplify an error bound.
+**Remember:** On \[0, 1\]ᵈ, the product quadrature rule from nonnegative unit-sum coordinate rules evaluates all node tuples with the products of their coordinate weights.
 
 *Rules out counterexamples.* MSC 65D32 (Numerical quadrature and cubature formulas), 41A55. arXiv math.NA. Level 3: graduate.
 
@@ -1009,7 +1009,7 @@
 
 ### Projected weights make quadrature exact
 
-**Remember:** Project the weight first so the product stays within the exact degree.
+**Remember:** For finite positive μ and square-integrable h, the projected rule scales each μ-quadrature weight by Ph at its node, μ-orthogonally projecting h onto total degree ≤ n.
 
 *True by definition.* MSC 65D32 (Numerical quadrature and cubature formulas), 41A55. arXiv math.NA, cs.NA. Level 3: graduate.
 
@@ -1027,7 +1027,7 @@
 
 ### Signed box counts bound integrals
 
-**Remember:** If every reflected box is overcounted, so is every positive mixture of them.
+**Remember:** A unit-cube sample has nonnegative local discrepancy if every origin-to-corner box, closed below and open above, holds at least its volume's share of points.
 
 *Rules out counterexamples.* MSC 65D32 (Numerical quadrature and cubature formulas). arXiv math.NA. Level 3: graduate.
 
@@ -1045,7 +1045,7 @@
 
 ### Tridiagonal matrices reveal Gaussian nodes
 
-**Remember:** The recurrence turns polynomial zeros into matrix eigenvalues.
+**Remember:** The Jacobi matrix of a positive integrable weight on a bounded positive-length interval is projected multiplication by x on degree-below-n polynomials in their orthonormal basis.
 
 *Makes the theorem clean to state or prove.* MSC 65D32 (Numerical quadrature and cubature formulas), 65F15. arXiv math.NA, cs.NA. Level 3: graduate.
 
@@ -1063,7 +1063,7 @@
 
 ### Augmentation exposes an inverse block
 
-**Remember:** When constraints span the missing directions, their weight supplies the inverse block.
+**Remember:** For real symmetric A, m-row B mapping A's null space bijectively onto ℝᵐ, and invertible W, the augmented matrix M = A + BᵀWB acts on A's null space only through BᵀWB.
 
 *True by definition.* MSC 65F08 (Preconditioners for iterative methods), 65F05. arXiv math.NA. Level 3: graduate.
 
@@ -1081,7 +1081,7 @@
 
 ### Bregman projections decrease solution error
 
-**Remember:** Measure distance by how far f rises above its tangent.
+**Remember:** For differentiable strongly convex f, Bregman divergence is D(x, y) = f(y) − f(x) − ∇f(x)·(y − x), and Bregman projection onto nonempty closed convex C minimizes D(x, z).
 
 *True by definition.* MSC 65F10 (Iterative numerical methods for linear systems). arXiv math.NA. Level 3: graduate.
 
@@ -1099,7 +1099,7 @@
 
 ### Defining conjugate gradients by energy minimization bounds steps by distinct eigenvalues
 
-**Remember:** One polynomial can invert A on every eigenvalue at once.
+**Remember:** For real symmetric positive definite A, the kth conjugate gradient iterate minimizes √(eᵀAe), e = x − A⁻¹b, over x₀ + {p(A)(b − Ax₀) : deg p &lt; k}.
 
 *True by definition. Confidence: medium.* MSC 65F10 (Iterative numerical methods for linear systems), 15A18. arXiv math.NA. Level 3: graduate.
 
@@ -1117,7 +1117,7 @@
 
 ### Defining GMRES iterates as residual minimizers makes residuals never increase
 
-**Remember:** A larger search space cannot make the best residual worse.
+**Remember:** The nth GMRES iterate xₙ minimizes ‖b − Ax‖₂ over x₀ + Kₙ, where Kₙ = span{r₀, Ar₀, …, Aⁿ⁻¹r₀} with r₀ = b − Ax₀ and K₀ = {0}.
 
 *True by definition.* MSC 65F10 (Iterative numerical methods for linear systems). arXiv math.NA. Level 3: graduate.
 
@@ -1135,7 +1135,7 @@
 
 ### Defining Lanczos vectors by Gram–Schmidt on Krylov vectors makes Q\*AQ tridiagonal
 
-**Remember:** A moves each vector at most one step along, and symmetry gives the rest.
+**Remember:** For Hermitian A with v, Av, …, Aᵐ⁻¹v linearly independent, the Lanczos vectors q₁, …, qₘ come from applying Gram–Schmidt to them in order.
 
 *True by definition. Confidence: medium.* MSC 65F15 (Numerical computation of eigenvalues and eigenvectors of matrices). arXiv math.NA. Level 3: graduate.
 
@@ -1153,7 +1153,7 @@
 
 ### Defining Ritz values by min-max makes them fall as trial spaces grow
 
-**Remember:** More subspaces to choose from can only lower the minimum.
+**Remember:** For Hermitian A and 1 ≤ k ≤ dim V, the kth Ritz value θₖ(V) minimizes the maximum Rayleigh quotient (x\*Ax)/(x\*x) over all k-dimensional subspaces S of V.
 
 *True by definition. Confidence: medium.* MSC 65F15 (Numerical computation of eigenvalues and eigenvectors of matrices), 15A42. arXiv math.NA. Level 3: graduate.
 
@@ -1169,7 +1169,7 @@
 
 ### Min-max generalized eigenvalues fall when the mass matrix grows
 
-**Remember:** Larger denominators lower the quotient in every trial direction.
+**Remember:** For real symmetric positive definite n × n matrices A, B and 1 ≤ k ≤ n, the kth generalized eigenvalue λₖ(A, B) minimizes max (xᵀAx)/(xᵀBx) over k-dimensional subspaces.
 
 *True by definition.* MSC 65F15 (Numerical computation of eigenvalues and eigenvectors of matrices), 15A22. arXiv math.NA. Level 3: graduate.
 
@@ -1187,7 +1187,7 @@
 
 ### Pseudospectra as perturbed spectra make nearby matrices' pseudospectra nest
 
-**Remember:** Two perturbations fit within the sum of their budgets.
+**Remember:** For complex square A and ε ≥ 0, the ε-pseudospectrum Λ(A, ε) is the set of eigenvalues of all A + E with Euclidean operator norm ‖E‖ ≤ ε.
 
 *True by definition. Confidence: medium.* MSC 65F15 (Numerical computation of eigenvalues and eigenvectors of matrices), 15A18. arXiv math.NA. Level 3: graduate.
 
@@ -1205,7 +1205,7 @@
 
 ### Null directions preserve weighted fits
 
-**Remember:** The combined matrix records exactly the directions neither weight can see.
+**Remember:** For real A, b and symmetric positive semidefinite P, Q, a weighted fit minimizes (Ax − b)ᵀP(Ax − b) and then xᵀQx among minimizers, with combined matrix G = AᵀPA + Q.
 
 *True by definition.* MSC 65F20 (Numerical solutions to overdetermined systems, pseudoinverses). arXiv math.NA. Level 3: graduate.
 
@@ -1223,7 +1223,7 @@
 
 ### Rotations expose the numerical radius
 
-**Remember:** Rotate before maximizing to turn an absolute value into an eigenvalue.
+**Remember:** The numerical radius of a complex square matrix C is the maximum of \|x\*Cx\| over all unit vectors x.
 
 *True by definition.* MSC 65F35 (Numerical computation of matrix norms, conditioning, scaling), 65F15. arXiv math.NA. Level 3: graduate.
 
@@ -1241,7 +1241,7 @@
 
 ### Acyclic matching makes solves triangular
 
-**Remember:** No cycle means an order for solving the paired equations.
+**Remember:** An acyclic matching pairs distinct oriented cells with distinct faces one dimension lower of nonzero incidence and no face-in-cell cycles.
 
 *Makes the theorem clean to state or prove.* MSC 65F50 (Computational methods for sparse matrices), 65N22. arXiv math.NA, cs.NA. Level 3: graduate.
 
@@ -1259,7 +1259,7 @@
 
 ### Interval operations defined as sets of results are inclusion monotone
 
-**Remember:** Wider input intervals only add possible operand pairs.
+**Remember:** The four interval operations X ∗ Y collect all x ∗ y with x ∈ X and y ∈ Y, staying an interval if division avoids intervals containing zero.
 
 *True by definition. Confidence: medium.* MSC 65G30 (Interval and finite arithmetic), 65G40. arXiv math.NA. Level 3: graduate.
 
@@ -1275,7 +1275,7 @@
 
 ### Generalized colleague matrices have a polynomial’s roots as eigenvalues
 
-**Remember:** Multiplication by x modulo the polynomial has the roots as eigenvalues.
+**Remember:** The generalized colleague matrix of degree-n p represents multiplication by x mod p, up to transpose, in the first n degree-ordered three-term recurrence basis elements.
 
 *True by definition.* MSC 65H04 (Numerical computation of roots of polynomial equations), 65F15, 15A18. arXiv math.NA. Level 3: graduate.
 
@@ -1294,7 +1294,7 @@
 
 ### Measuring trial functions by the operator’s output makes operator equations well-posed
 
-**Remember:** Measure a trial function by what the operator does to it.
+**Remember:** To measure trial functions by an injective linear operator B into V′, give u the norm ‖Bu‖ in V′, complete the space, and extend B continuously.
 
 *True by definition.* MSC 65J10 (Numerical solutions to equations with linear operators), 47A50, 46B04. arXiv math.NA, math.FA. Level 3: graduate.
 
@@ -1312,7 +1312,7 @@
 
 ### Affine ratio levels survive Runge–Kutta
 
-**Remember:** Each ratio level is a flat constraint.
+**Remember:** An affine ratio Q(x)/R(x) divides two affine functions with R nonzero on the domain, and is conserved when constant along every solution.
 
 *True by definition.* MSC 65L06 (Multistep, Runge-Kutta and extrapolation methods for ordinary differential equations). arXiv math.NA. Level 3: graduate.
 
@@ -1328,7 +1328,7 @@
 
 ### A-stability turns stiff solvers into a sharp order barrier
 
-**Remember:** Every decaying test solution must also decay numerically, at every step size.
+**Remember:** A method is A-stable if on y′ = λy with fixed step h &gt; 0, every numerical solution tends to zero for all starting values and complex λ with Re(λ) &lt; 0.
 
 *Makes the theorem clean to state or prove.* MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations), 65L06, 65L04. arXiv math.NA. Level 3: graduate.
 
@@ -1346,7 +1346,7 @@
 
 ### Convex Euler stages inherit stability
 
-**Remember:** An average of non-growing Euler steps cannot grow.
+**Remember:** A convex Euler representation writes each Runge–Kutta stage and output as an average, with weights ≥ 0 summing to 1, of forward Euler steps from earlier stages.
 
 *True by definition.* MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations), 65L06. arXiv math.NA. Level 3: graduate.
 
@@ -1362,7 +1362,7 @@
 
 ### Last-stage updates damp stiff modes
 
-**Remember:** Use the last stage to inherit its damping.
+**Remember:** A Runge–Kutta method is stiffly accurate when its output weights equal the last row of stage matrix A, with y′ = λy step amplification depending on z = hλ.
 
 *True by definition. Confidence: medium.* MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations), 65L04. arXiv math.NA. Level 3: graduate.
 
@@ -1378,7 +1378,7 @@
 
 ### The inner-product logarithmic norm bounds solution growth by exp(μt)
 
-**Remember:** Only the Hermitian part controls how fast the length can grow.
+**Remember:** The Euclidean logarithmic norm μ(A) of a complex square matrix A is the maximum of Re⟨x, Ax⟩ over all unit vectors x.
 
 *True by definition.* MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations), 15A60. arXiv math.NA. Level 3: graduate.
 
@@ -1394,7 +1394,7 @@
 
 ### Conservative schemes converge only to weak solutions with the right shock speeds
 
-**Remember:** What leaves one cell must enter its neighbour, exactly.
+**Remember:** A conservative finite volume scheme updates cell averages by Uᵢⁿ⁺¹ = Uᵢⁿ − (Δt/Δx)(Fᵢ₊½ − Fᵢ₋½) using a consistent numerical flux F.
 
 *Rules out counterexamples.* MSC 65M08 (Finite volume methods for initial value and initial-boundary value problems involving PDEs), 35L65, 65M12. arXiv math.NA, math.AP. Level 3: graduate.
 
@@ -1412,7 +1412,7 @@
 
 ### Flux-form finite volume schemes conserve totals by construction
 
-**Remember:** One cell's outflow is its neighbour's inflow.
+**Remember:** A flux-form finite volume scheme stores each cell's volume-times-average content and updates it by net face fluxes, opposite-signed across shared interior faces.
 
 *True by definition.* MSC 65M08 (Finite volume methods for initial value and initial-boundary value problems involving PDEs). arXiv math.NA. Level 3: graduate.
 
@@ -1428,7 +1428,7 @@
 
 ### Lax's equivalence theorem trades convergence for stability
 
-**Remember:** Bound every update power uniformly across grids up to each fixed time.
+**Remember:** A linear scheme with update Sₕ and step τₕ is Lax–Richtmyer stable if, for each T &gt; 0, powers Sₕⁿ are uniformly bounded in norm over all admissible grids and 0 ≤ nτₕ ≤ T.
 
 *Makes the theorem clean to state or prove.* MSC 65M12 (Stability and convergence of numerical methods for initial value and initial-boundary value problems involving PDEs), 65M06. arXiv math.NA. Level 3: graduate.
 
@@ -1446,7 +1446,7 @@
 
 ### Nonnegative inverses preserve positivity
 
-**Remember:** A nonnegative matrix cannot turn nonnegative data negative.
+**Remember:** An implicit step Bu = Kv uses entrywise nonnegative K and a nonsingular M-matrix B, meaning nonpositive off-diagonals and an entrywise nonnegative inverse.
 
 *True by definition.* MSC 65M12 (Stability and convergence of numerical methods for initial value and initial-boundary value problems involving PDEs). arXiv math.NA. Level 3: graduate.
 
@@ -1464,7 +1464,7 @@
 
 ### Coercivity makes the Galerkin solution nearly the best approximation
 
-**Remember:** Test in the trial space so its directions disappear from the error equation.
+**Remember:** With coercive a(v,v) ≥ α‖v‖² and bounded \|a(v,w)\| ≤ γ‖v‖‖w‖ on a real Hilbert space, α, γ &gt; 0, Galerkin uₕ in finite-dimensional Vₕ satisfies a(u − uₕ, v) = 0 on Vₕ.
 
 *True by definition.* MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 35A15. arXiv math.NA, math.AP. Level 3: graduate.
 
@@ -1482,7 +1482,7 @@
 
 ### Defining linear elements by vertex values makes them continuous across faces
 
-**Remember:** On a shared face, only that face's vertex values matter.
+**Remember:** On a conforming simplicial mesh, where simplices meet only in whole shared faces, a piecewise linear function is the unique affine fit to given vertex values on each simplex.
 
 *True by definition. Confidence: medium.* MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 65D05. arXiv math.NA. Level 3: graduate.
 
@@ -1498,7 +1498,7 @@
 
 ### Galerkin solutions as energy projections make nested errors obey Pythagoras
 
-**Remember:** The new correction and the remaining error are perpendicular in energy.
+**Remember:** For symmetric coercive a on a real space with energy norm ‖v‖ₐ = √a(v,v), the Galerkin projection uᵥ in finite-dimensional V satisfies a(u − uᵥ, v) = 0 for all v ∈ V.
 
 *True by definition. Confidence: medium.* MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 65N15. arXiv math.NA. Level 3: graduate.
 
@@ -1514,7 +1514,7 @@
 
 ### Optimal test functions make Petrov–Galerkin methods inherit continuous inf-sup stability
 
-**Remember:** Keep the best test function for every trial function.
+**Remember:** For bounded b on real trial U and real Hilbert test V, the optimal test function Tu satisfies ⟨Tu, v⟩ = b(u, v) for all v ∈ V, testing Uₕ against T(Uₕ).
 
 *True by definition. Confidence: medium.* MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 65J10, 65N12. arXiv math.NA. Level 3: graduate.
 
@@ -1533,7 +1533,7 @@
 
 ### Trial gradients recover Galerkin
 
-**Remember:** Put every trial gradient in the flux space, and projection changes nothing.
+**Remember:** On zero-boundary Vₕ with square-integrable gradients and Wₕ ⊇ ∇Vₕ, the mixed method finds uₕ ∈ Vₕ and the L² projection σₕ of ∇uₕ onto Wₕ with ⟨σₕ, ∇v⟩ = ⟨f, v⟩ for v ∈ Vₕ.
 
 *True by definition.* MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs). arXiv math.NA. Level 3: graduate.
 
@@ -1551,7 +1551,7 @@
 
 ### A reversibility check keeps implicit Hamiltonian Monte Carlo unbiased
 
-**Remember:** Keep only proposals that return to their start when applied twice.
+**Remember:** With F = R∘Φ for deterministic Hamiltonian step Φ and momentum flip R, the reversibility check rejects on solver failure or F(F(x)) ≠ x, else applies Metropolis to F(x).
 
 *Rules out counterexamples.* MSC 65C05 (Monte Carlo methods), 65C40, 65P10. arXiv math.NA, stat.CO. Level 4: research.
 
@@ -1569,7 +1569,7 @@
 
 ### Describing summation by its tree bounds rounding error through tree height
 
-**Remember:** Each input picks up one rounding factor per addition above it.
+**Remember:** A summation tree orders a floating-point sum with inputs at leaves and rounded additions at internal nodes; its height h is the max additions along any leaf-to-root path.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 65G50 (Roundoff error). arXiv math.NA. Level 4: research.
 
@@ -1587,7 +1587,7 @@
 
 ### Olver's logarithmic relative error makes the errors of products add
 
-**Remember:** Logarithms turn relative changes in a product into a sum.
+**Remember:** Olver’s relative precision between nonzero same-sign reals x̃ and x is rp(x̃, x) = \|ln(x̃/x)\|.
 
 *True by definition. Confidence: medium.* MSC 65G50 (Roundoff error). arXiv math.NA. Level 4: research.
 
@@ -1605,7 +1605,7 @@
 
 ### Counting derivative factors, not trees, gives unique one-dimensional B-series
 
-**Remember:** Count the derivative factors rather than the trees that produce them.
+**Remember:** A rooted-tree multi-index β is a finitely supported sequence of integers β(k) ≥ 0 with ∑ₖ(1−k)β(k) = 1, giving one B-series term per β from ∏ₖ f⁽ᵏ⁾(y)<sup>β</sup>(k).
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 65L06 (Multistep, Runge-Kutta and extrapolation methods for ordinary differential equations), 65L05, 16T30. arXiv math.NA. Level 4: research.
 
@@ -1623,7 +1623,7 @@
 
 ### Tree cuts compose numerical steps
 
-**Remember:** Cut a tree to see which step supplies each derivative.
+**Remember:** A B-series step adds ∑ a(t)hⁿF(t)(y)/σ(t) over nonempty unlabelled rooted trees t of n vertices, symmetry σ(t), F(•) = f, F(\[t₁,…,tₖ\]) = f⁽ᵏ⁾(F(t₁),…,F(tₖ)).
 
 *Makes the theorem clean to state or prove.* MSC 65L06 (Multistep, Runge-Kutta and extrapolation methods for ordinary differential equations). arXiv math.NA. Level 4: research.
 
@@ -1644,7 +1644,7 @@
 
 ### Boundary penalties constrain eigenvalues
 
-**Remember:** The penalty flips the left boundary term from minus to plus.
+**Remember:** A summation-by-parts matrix D obeys HD + DᵀH = qqᵀ − ppᵀ + S for symmetric positive definite H, semidefinite S, and end maps pᵀ, qᵀ; left penalty adds H⁻¹ppᵀ to D.
 
 *True by definition.* MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations), 65L12. arXiv math.NA. Level 4: research.
 
@@ -1662,7 +1662,7 @@
 
 ### Discrete gradients make energy decrease exactly in dissipative schemes
 
-**Remember:** Use the exact energy difference instead of a derivative approximation.
+**Remember:** A discrete gradient g of E on ℝⁿ satisfies g(x,y)·(y−x) = E(y)−E(x) and g(x,x) = ∇E(x), stepping from x to y via y − x = τS g(x,y).
 
 *True by definition. Confidence: medium.* MSC 65L20 (Stability and convergence of numerical methods for ordinary differential equations), 65M12. arXiv math.NA. Level 4: research.
 
@@ -1680,7 +1680,7 @@
 
 ### Dual-pairing summation-by-parts operators make upwind schemes energy stable
 
-**Remember:** Paired derivatives cancel, and their difference only removes energy.
+**Remember:** Periodic derivatives D₊, D₋ are dual-pairing when HD₊ = −D₋ᵀH for positive diagonal H, and upwind when also uᵀH(D₊ − D₋)u ≤ 0 for all real u.
 
 *True by definition. Confidence: medium.* MSC 65M06 (Finite difference methods for initial value and initial-boundary value problems involving PDEs), 65M12. arXiv math.NA. Level 4: research.
 
@@ -1698,7 +1698,7 @@
 
 ### Summation-by-parts derivatives make split-form schemes conserve totals
 
-**Remember:** Move the derivative onto the constant vector and get zero.
+**Remember:** A periodic summation-by-parts derivative D satisfies HD = −DᵀH for some positive diagonal H and kills the constant vector, D1 = 0.
 
 *True by definition.* MSC 65M06 (Finite difference methods for initial value and initial-boundary value problems involving PDEs), 65M12. arXiv math.NA. Level 4: research.
 
@@ -1716,7 +1716,7 @@
 
 ### On a two-sided fracture mesh, every discrete boundary form is a trace
 
-**Remember:** Give each side of a crack its own copy of the boundary.
+**Remember:** An inflated mesh cuts adjacencies across fracture faces and splits each fracture point by face-linked cell groups, and a trace restricts a discrete form to that boundary.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 58A10, 65N50. arXiv math.NA. Level 4: research.
 
@@ -1734,7 +1734,7 @@
 
 ### Polynomials solving a PDE to Taylor order are fixed by hyperplane data
 
-**Remember:** Solve the equation only to Taylor order at one point.
+**Remember:** For smooth order-m linear Lu = f, a quasi-Trefftz polynomial has degree ≤ p, where p ≥ m, and ∂ᵅ(Lv − f)(c) = 0 for all \|α\| ≤ p − m.
 
 *Makes the theorem clean to state or prove. Confidence: medium.* MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 35J15. arXiv math.NA. Level 4: research.
 
@@ -1752,7 +1752,7 @@
 
 ### Pressure spaces containing all velocity divergences make discrete flows exactly divergence-free
 
-**Remember:** Test the divergence against itself to show it vanishes.
+**Remember:** A compatible pair consists of a velocity space Vₕ of functions with square-integrable divergence and a pressure space Qₕ containing div Vₕ.
 
 *True by definition. Confidence: medium.* MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 76D07. arXiv math.NA. Level 4: research.
 
@@ -1770,7 +1770,7 @@
 
 ### Seeking solutions in the range of nodal clipping makes bounds automatic
 
-**Remember:** Clip the node values before calling them the solution.
+**Remember:** The nodal clipping map clamps each nodal value t to its allowed \[a, b\] via min(b, max(a, t)), seeking the finite element solution in its range.
 
 *True by definition.* MSC 65N30 (Finite element, Rayleigh-Ritz and Galerkin methods for boundary value problems involving PDEs), 65N15. arXiv math.NA. Level 4: research.
 
