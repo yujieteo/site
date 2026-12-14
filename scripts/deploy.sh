@@ -23,7 +23,7 @@ head=$(git -C "${src}" rev-parse HEAD)
 # before anything is sent.
 (cd "${src}" && bun test && bun src/build.ts)
 COPYFILE_DISABLE=1 tar --no-xattrs -czf "${archive}" -C "${src}/dist" .
-ssh deploy@10.8.0.1 site < "${archive}"
+ssh -o BatchMode=yes deploy@10.8.0.1 site < "${archive}"
 
 # The key pages deployed by this repo: the home page, every post, and the agent entry points.
 pages=(/ /atom.xml /sitemap.xml /llms.txt /api/ /api/manifest.json /deals/ /calls/ /speed-read/ /wordle-solver/ /hanabi/ /singapore-errands/ /tampines-errands/)
