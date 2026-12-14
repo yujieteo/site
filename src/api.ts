@@ -118,6 +118,9 @@ export const POST_DATA_LINKS: Record<string, readonly DataLink[]> = {
   "definitions-that-make-theorems-easy": [
     { path: "essays/definitions-that-make-theorems-easy/data/entries.json", title: "Definitions index (JSON)", type: "application/json", note: "Structured index of all 10,501 entries across 63 MSC2020 subjects (each subject also has a Markdown file under data/md/)." },
   ],
+  "yes-minister-bureaucracy": [
+    { path: "essays/yes-minister-bureaucracy/data/index.json", title: "Yes Minister bureaucracy dataset (JSON)", type: "application/json", note: "Structured dataset of 7 bureaucratic mechanisms, 12 diagnostic symptoms, 4 provenance tiers, and all 38 episodes with outcomes and real-world incidents." },
+  ],
 };
 
 function postIndex(api: PostApi, tablesOf: Table[]): string {
@@ -167,6 +170,7 @@ function llmsText(apis: PostApi[], all: Table[], files: Map<string, string>): st
   lines.push("", "## Interactive datasets (JSON)", "", "Some interactive pages load JSON datasets whose scope is broader than the TSV tables above (documented for parity):", "");
   lines.push(`- [Singapore food directory](${SITE}/essays/singapore-food/data/ranked.json): full 11,760-place directory (3,817 ranked in ranked.json and ratings.json + 8,299 unranked in rest.json + price-examples.json); /api/singapore-food/places.txt holds the 3,817 ranked places from the fit.`);
   lines.push(`- [Definitions index](${SITE}/essays/definitions-that-make-theorems-easy/data/entries.json): structured index of all 10,501 entries across 63 MSC2020 subjects (each subject also has a Markdown file under /essays/definitions-that-make-theorems-easy/data/md/).`);
+  lines.push(`- [Yes Minister bureaucracy dataset](${SITE}/essays/yes-minister-bureaucracy/data/index.json): structured dataset of 7 bureaucratic mechanisms, 12 diagnostic symptoms, 4 provenance tiers, and all 38 episodes with outcomes and graded real-world incidents.`);
   lines.push(`- [Singapore errands index](${SITE}/singapore-errands/data/index.json): service shops across 40 towns in Singapore (one JSON per town under /singapore-errands/data/). Not duplicated as a TSV table.`);
   lines.push(`- Tampines food parity note: /api/tampines-food/places.txt holds the 139 menu-verified places; the interactive search figure on /essays/tampines-food/ also includes 195 OpenStreetMap-only places without menus.`);
   lines.push("", "## Write", "", `- [How to write notes](${SITE}/api/notes.txt): writing needs git access. An agent adds lines to notes/PART.tsv in ${REPO} and opens a pull request; the owner merges and deploys. There is no write endpoint. Read this first.`);
