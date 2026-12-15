@@ -26,7 +26,7 @@ COPYFILE_DISABLE=1 tar --no-xattrs -czf "${archive}" -C "${src}/dist" .
 ssh -o BatchMode=yes deploy@10.8.0.1 site < "${archive}"
 
 # The key pages deployed by this repo: the home page, every post, and the agent entry points.
-pages=(/ /atom.xml /sitemap.xml /llms.txt /api/ /api/manifest.json /deals/ /calls/ /speed-read/ /wordle-solver/ /singapore-city-agent/ /hanabi/ /singapore-errands/ /tampines-errands/)
+pages=(/ /atom.xml /sitemap.xml /llms.txt /api/ /api/manifest.json /deals/ /calls/ /speed-read/ /wordle-solver/ /singapore-city-agent/ /ordinary-life-lab/ /hanabi/ /singapore-errands/ /tampines-errands/)
 for dir in "${src}"/dist/essays/*/; do pages+=("/essays/$(basename "${dir}")/"); done
 failed=0
 raw_headers=$(curl -sS -o /dev/null -D - --max-time 20 "${site}/" | tr -d '\r')

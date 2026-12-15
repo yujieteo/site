@@ -1,6 +1,6 @@
 import { relative, resolve, sep } from "node:path";
 import { cpSync, existsSync, mkdirSync, renameSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
-import { apiPage, callsPage, dealsPage, errorPage, homePage, notFoundPage, paperPage, postPage, readerPage, sectionPage, sgCityAgentPage, wordlePage } from "./pages.ts";
+import { apiPage, callsPage, dealsPage, errorPage, homePage, notFoundPage, ordinaryLifeLabPage, paperPage, postPage, readerPage, sectionPage, sgCityAgentPage, wordlePage } from "./pages.ts";
 import { SITE, deals, loadNotes, notesGuide, today, type Note } from "./notes.ts";
 import { POST_TABLES, postApi, sitemapXml, writeApi, writeManifest } from "./api.ts";
 import { headCommit } from "./blame.ts";
@@ -34,7 +34,7 @@ async function buildAssets(out: string): Promise<void> {
   // The comments hold the sources of the rules. They stay in static/ for people who edit the CSS; readers do not download them.
   const css = readFileSync("static/kowalski.css", "utf8") + readFileSync("static/style.css", "utf8");
   writeFileSync(`${out}/style.css`, css.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\n\s*\n/g, "\n"));
-  const entrypoints = ["src/kit/entry/kit.ts", "src/kit/entry/reader.ts", "src/kit/entry/wordle.ts", "src/kit/entry/sgcity.ts"];
+  const entrypoints = ["src/kit/entry/kit.ts", "src/kit/entry/reader.ts", "src/kit/entry/wordle.ts", "src/kit/entry/sgcity.ts", "src/kit/entry/ordinarylife.ts"];
   for (const kind of FIGURE_KINDS) entrypoints.push(`src/kit/entry/${kind}.ts`);
   const built = await Bun.build({ entrypoints, outdir: `${out}/kit`, root: "src/kit/entry", minify: true, splitting: true, target: "browser" });
   if (!built.success) throw new Error("the kit did not build");
@@ -109,6 +109,8 @@ async function renderSite(out: string, postsDir: string, posts: Post[]): Promise
   writeFileSync(`${out}/wordle-solver/index.html`, wordlePage());
   mkdirSync(`${out}/singapore-city-agent`, { recursive: true });
   writeFileSync(`${out}/singapore-city-agent/index.html`, sgCityAgentPage());
+  mkdirSync(`${out}/ordinary-life-lab`, { recursive: true });
+  writeFileSync(`${out}/ordinary-life-lab/index.html`, ordinaryLifeLabPage());
   const sitemapEntries: { path: string; lastmod: string }[] = [
     { path: "/", lastmod: builtDay },
     { path: "/api/", lastmod: builtDay },
@@ -117,6 +119,7 @@ async function renderSite(out: string, postsDir: string, posts: Post[]): Promise
     { path: "/speed-read/", lastmod: builtDay },
     { path: "/wordle-solver/", lastmod: builtDay },
     { path: "/singapore-city-agent/", lastmod: builtDay },
+    { path: "/ordinary-life-lab/", lastmod: builtDay },
     { path: "/hanabi/", lastmod: builtDay },
     { path: "/singapore-errands/", lastmod: builtDay },
     { path: "/tampines-errands/", lastmod: builtDay },
