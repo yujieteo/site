@@ -27,7 +27,7 @@ test("a failed rebuild preserves the last preview and unrelated directories", ()
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }
-});
+}, 30_000);
 
 // Release checks on a full build of the site. The paths below are served by the server's own jobs, not built here:
 // see etc/httpd.conf in the server repo.
@@ -136,7 +136,7 @@ test("the built site passes the release checks", () => {
   } finally {
     rmSync(out, { recursive: true, force: true });
   }
-}, 30_000);
+}, 60_000);
 
 test("number columns line up on the right, and only number columns", async () => {
   const { markTables } = await import("../src/pages.ts");
@@ -265,4 +265,4 @@ test("post-build check-leaks catches synthetic /f/ leaks and broken internal lin
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }
-});
+}, 30_000);

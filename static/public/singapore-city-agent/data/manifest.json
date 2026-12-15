@@ -1,0 +1,3450 @@
+{
+  "project": "Building Singapore with Agents",
+  "paper_arxiv": "https://arxiv.org/abs/2612.07444",
+  "reference_web": "https://kyleleey.github.io/city_agent_web/",
+  "repo": "https://github.com/yujieteo/singapore-city-agent",
+  "google_models": {
+    "strong": [
+      "gemini-4-carbon",
+      "gemini-4-neon"
+    ],
+    "base_and_evolved": [
+      "gemini-4-hydrogen",
+      "gemini-3.5-flash-lite"
+    ],
+    "verifier_and_judge": [
+      "gemini-4-neon",
+      "gemini-decision-1"
+    ]
+  },
+  "summary_metrics": {
+    "buildings_count": 16,
+    "districts_count": 2,
+    "evolved_skills_count": 10,
+    "street_categories_count": 16,
+    "total_parts": 2703,
+    "total_movable_joints": 644,
+    "total_triangles": 243620,
+    "mean_shape_diversity_Db": 13.28,
+    "set_shape_diversity_gamma": 163.34
+  },
+  "buildings": [
+    {
+      "id": "chinatown_shophouse",
+      "name": "Pagoda Street Heritage Shophouse",
+      "district": "Chinatown",
+      "typology": "Heritage Shophouse",
+      "address": "42 Pagoda Street, Singapore 059201",
+      "lat": 1.2837,
+      "lon": 103.8442,
+      "osm_id": "way/172769460",
+      "summary": "3-storey Late-style Chinatown shophouse with ground-floor five-foot way (kaki lima), pintu pagar swing doors, 3-bay louvered timber shutters with semicircular fanlights, bracketed cornice, and pitched clay-tile roof with ventilated jack roof.",
+      "storeys": 3,
+      "height_m": 11.4,
+      "footprint_m2": 99.8,
+      "parts": 106,
+      "joints": 22,
+      "triangles": 9248,
+      "bytes_gz": 16023,
+      "shape_diversity_Db": 22.43,
+      "articulation_ok": 1.0,
+      "file": "models/chinatown_shophouse.bld.json.gz",
+      "code": "\"\"\"Pagoda Street Heritage Shophouse (Chinatown, Singapore).\"\"\"\nfrom __future__ import annotations\nfrom pathlib import Path\nfrom bsdk_v4 import (\n    Building, SG_MATERIALS, TestContext, TestReport,\n    assemble, load_spec, place_into, wall_slot,\n)\nfrom bsdk_v4.kernel import geometry as gm\nfrom sgcity.library import (\n    add_bracketed_cornice, add_five_foot_way, add_louvered_shutters,\n    add_pitched_terracotta_roof, shape_baluster,\n)\n\nHERE = Path(__file__).parent\n\n\ndef add_shophouse_pilasters(b: Building) -> None:\n    \"\"\"Classical fluted pilasters and moulded stringcourses framing the three front bays.\"\"\"\n    white = SG_MATERIALS[\"colonial_white\"]\n    for st in b.storeys[1:]:\n        edge = st.primary_edge(\"front\")\n        for i in range(4):\n            u = 0.03 + 0.94 * (i / 3.0)\n            sl = wall_slot(st, \"front\", u, st.floor_z, 0.24, st.height, \"pilaster\", edge=edge)\n            pil = gm.merge(\n                gm.translate(gm.box(0.28, 0.14, 0.22), (0, 0.07, 0.11)),\n                gm.translate(gm.box(0.20, 0.10, st.height - 0.44), (0, 0.05, st.height * 0.5)),\n                gm.translate(gm.box(0.30, 0.16, 0.22), (0, 0.08, st.height - 0.11)),\n            )\n            b.attach(f\"pilaster_s{st.index}_{i}\", place_into(sl, pil), white, level=4, semantic_class=\"column_arch\", storey_index=st.index)\n        # Stringcourse band + ceramic tile dado strip\n        fsl = wall_slot(st, \"front\", 0.5, st.floor_z, edge.length, 0.22, \"stringcourse\", edge=edge)\n        b.attach(\n            f\"stringcourse_s{st.index}\",\n            place_into(fsl, gm.translate(gm.box(edge.length + 0.12, 0.18, 0.22), (0, 0.08, 0.11))),\n            white, level=4, semantic_class=\"cornice\", storey_index=st.index,\n        )\n        b.attach(\n            f\"dado_tile_s{st.index}\",\n            place_into(fsl, gm.translate(gm.box(edge.length - 0.3, 0.05, 0.58), (0, 0.03, 0.52))),\n            SG_MATERIALS[\"tile_ceramic\"], level=5, semantic_class=\"ornament\", storey_index=st.index,\n        )\n\n\ndef add_shophouse_balustrade(b: Building) -> None:\n    \"\"\"Second-storey front balcony parapet with revolved Straits balusters.\"\"\"\n    st = b.storeys[1]\n    edge = st.primary_edge(\"front\")\n    for k in range(12):\n        u = 0.06 + 0.88 * (k / 11.0)\n        sl = wall_slot(st, \"front\", u, st.floor_z + 0.16, 0.14, 0.72, \"baluster\", edge=edge)\n        bal = gm.translate(shape_baluster(sl, radius=0.042, sections=10), (0, 1.55, 0.0))\n        b.attach(f\"baluster_front_{k}\", place_into(sl, bal), SG_MATERIALS[\"colonial_white\"], level=5, semantic_class=\"balcony\", storey_index=st.index)\n    rsl = wall_slot(st, \"front\", 0.5, st.floor_z + 0.90, edge.length, 0.12, \"rail\", edge=edge)\n    b.attach(\n        \"balcony_coping\",\n        place_into(rsl, gm.translate(gm.box(edge.length, 0.20, 0.12), (0, 1.55, 0.06))),\n        SG_MATERIALS[\"colonial_white\"], level=4, semantic_class=\"balcony\", storey_index=st.index,\n    )\n\n\ndef build_building() -> Building:\n    b = assemble(load_spec(HERE / \"spec.json\"))\n    for st in b.storeys:\n        st.set_wall_material(SG_MATERIALS[\"shophouse_teal\"])\n    add_five_foot_way(b, side=\"front\", bays=3, arcade_depth=1.65, pier_material=SG_MATERIALS[\"colonial_white\"])\n    add_louvered_shutters(b, storeys=b.storeys[1:], side=\"front\", bays=3, with_fanlight=True, shutter_material=SG_MATERIALS[\"shutter_green\"])\n    add_louvered_shutters(b, storeys=b.storeys[1:], side=\"back\", bays=2, with_fanlight=False, shutter_material=SG_MATERIALS[\"shutter_green\"], name_prefix=\"rear_shutter\")\n    add_shophouse_pilasters(b)\n    add_shophouse_balustrade(b)\n    add_bracketed_cornice(b, storey=b.storeys[-1], side=\"front\", projection=0.45, bracket_count=9)\n    add_pitched_terracotta_roof(b, pitch_height=2.6, eave_overhang=0.55, with_jack_roof=True)\n    # Heritage signboard under arcade lintel\n    sl = wall_slot(b.storeys[0], \"front\", 0.5, b.storeys[0].floor_z + 3.25, 2.2, 0.55, \"sign\")\n    b.attach(\"heritage_signboard\", place_into(sl, gm.translate(gm.box(2.2, 0.10, 0.55), (0, 1.72, 0.27))), SG_MATERIALS[\"sign_red\"], level=5, semantic_class=\"sign\", storey_index=0)\n    b.add_stairs(xy=(0.0, 2.4), width=1.1, run_length=2.8)\n    return b\n\n\ndef run_tests() -> TestReport:\n    ctx = TestContext(building)\n    ctx.expect_storeys(3)\n    ctx.expect_articulated(min_count=18)\n    ctx.expect_part_pattern(\"five_foot_way\")\n    ctx.expect_part_pattern(\"terracotta_roof\")\n    return ctx.report()\n",
+      "spec": {
+        "site": {
+          "building_id": "chinatown_shophouse",
+          "name": "Pagoda Street Heritage Shophouse",
+          "district": "Chinatown",
+          "address": "42 Pagoda Street, Singapore 059201",
+          "lat": 1.2837,
+          "lon": 103.8442,
+          "footprint": [
+            [
+              -3.2,
+              -7.8
+            ],
+            [
+              3.2,
+              -7.8
+            ],
+            [
+              3.2,
+              7.8
+            ],
+            [
+              -3.2,
+              7.8
+            ]
+          ],
+          "osm_id": "way/172769460",
+          "building_type": "Heritage Shophouse",
+          "front_edge": 0,
+          "rotation_deg": 0.0,
+          "tags": {
+            "addr:city": "Singapore",
+            "addr:country": "SG",
+            "addr:housenumber": "56",
+            "addr:street": "Pagoda Street",
+            "building": "apartments",
+            "building:levels": "3",
+            "height": "10",
+            "roof:colour": "#ff3333",
+            "source": "Bing",
+            "start_date": "1830"
+          }
+        },
+        "zones": [
+          {
+            "name": "main",
+            "polygon": [
+              [
+                -3.2,
+                -7.8
+              ],
+              [
+                3.2,
+                -7.8
+              ],
+              [
+                3.2,
+                7.8
+              ],
+              [
+                -3.2,
+                7.8
+              ]
+            ],
+            "z_min": 0.0,
+            "z_max": 11.4,
+            "role": "main",
+            "roof_shape": "gabled",
+            "roof_height": 2.6,
+            "surveyed": true
+          }
+        ],
+        "bands": [
+          {
+            "role": "base",
+            "count": 1,
+            "height": 4.2,
+            "zone": "main",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "shaft",
+            "count": 1,
+            "height": 3.6,
+            "zone": "main",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "crown",
+            "count": 1,
+            "height": 3.6,
+            "zone": "main",
+            "z_start": null,
+            "wall_thickness": 0.28
+          }
+        ],
+        "evidence_summary": "3-storey Late-style Chinatown shophouse with ground-floor five-foot way (kaki lima), pintu pagar swing doors, 3-bay louvered timber shutters with semicircular fanlights, bracketed cornice, and pitched clay-tile roof with ventilated jack roof.",
+        "appearance_notes": "3-storey Late-style Chinatown shophouse with ground-floor five-foot way (kaki lima), pintu pagar swing doors, 3-bay louvered timber shutters with semicircular fanlights, bracketed cornice, and pitched clay-tile roof with ventilated jack roof.",
+        "source": "osm+onemap+gemini-4-neon-cli",
+        "revision_notes": []
+      }
+    },
+    {
+      "id": "joo_chiat_shophouse",
+      "name": "Koon Seng Road Peranakan Terrace",
+      "district": "Joo Chiat / Katong",
+      "typology": "Heritage Shophouse",
+      "address": "18\u201322 Koon Seng Road, Singapore 426968",
+      "lat": 1.3106,
+      "lon": 103.9024,
+      "osm_id": "way/310640058",
+      "summary": "Row of three colourful Peranakan shophouses in ochre, dusty pink, and mint plaster featuring glazed ceramic tile dados, continuous five-foot way arcades, 18 operable louvered shutters, classical pilasters, and pitched terracotta roofs.",
+      "storeys": 9,
+      "height_m": 11.2,
+      "footprint_m2": 231.8,
+      "parts": 176,
+      "joints": 38,
+      "triangles": 14280,
+      "bytes_gz": 23742,
+      "shape_diversity_Db": 14.67,
+      "articulation_ok": 1.0,
+      "file": "models/joo_chiat_shophouse.bld.json.gz",
+      "code": "\"\"\"Koon Seng Road Peranakan Shophouse Terrace (Joo Chiat / Katong, Singapore).\"\"\"\nfrom __future__ import annotations\nfrom pathlib import Path\nfrom bsdk_v4 import (\n    Building, SG_MATERIALS, TestContext, TestReport,\n    assemble, load_spec, place_into, wall_slot,\n)\nfrom bsdk_v4.kernel import geometry as gm\nfrom sgcity.library import (\n    add_bracketed_cornice, add_five_foot_way, add_louvered_shutters,\n    add_pitched_terracotta_roof,\n)\n\nHERE = Path(__file__).parent\n\n\ndef build_building() -> Building:\n    b = assemble(load_spec(HERE / \"spec.json\"))\n    palettes = {\n        \"unit_left\": (SG_MATERIALS[\"shophouse_ochre\"], SG_MATERIALS[\"shutter_green\"]),\n        \"unit_mid\": (SG_MATERIALS[\"shophouse_pink\"], SG_MATERIALS[\"shutter_blue\"]),\n        \"unit_right\": (SG_MATERIALS[\"shophouse_mint\"], SG_MATERIALS[\"shutter_green\"]),\n    }\n    for zn, (wall_mat, shut_mat) in palettes.items():\n        sts = b.storeys_by_zone(zn)\n        for st in sts:\n            st.set_wall_material(wall_mat)\n        # Per-unit five-foot way piers & shutters\n        add_louvered_shutters(b, storeys=sts[1:], side=\"front\", bays=3, with_fanlight=True, shutter_material=shut_mat, name_prefix=f\"{zn}_win\")\n        add_bracketed_cornice(b, storey=sts[-1], side=\"front\", projection=0.38, bracket_count=7, name_prefix=f\"{zn}_cornice\")\n        add_pitched_terracotta_roof(b, zone_name=zn, pitch_height=2.4, eave_overhang=0.42, with_jack_roof=True, name_prefix=f\"{zn}_roof\")\n        # Ground-floor ceramic tile dado and five-foot way arcade per unit\n        st0 = sts[0]\n        edge = st0.primary_edge(\"front\")\n        for i in range(4):\n            u = 0.04 + 0.92 * (i / 3.0)\n            sl = wall_slot(st0, \"front\", u, st0.floor_z, 0.36, st0.height - 0.2, \"pier\", edge=edge)\n            b.attach(f\"{zn}_five_foot_pier_{i}\", place_into(sl, gm.translate(gm.box(0.36, 0.36, st0.height - 0.2), (0, 1.55, (st0.height - 0.2) * 0.5))), SG_MATERIALS[\"colonial_white\"], level=4, semantic_class=\"column_arch\", storey_index=st0.index)\n        fsl = wall_slot(st0, \"front\", 0.5, st0.floor_z, edge.length, st0.height, \"arcade\", edge=edge)\n        b.attach(f\"{zn}_five_foot_soffit\", place_into(fsl, gm.translate(gm.box(edge.length, 1.85, 0.25), (0, 0.9, st0.height - 0.12))), SG_MATERIALS[\"colonial_white\"], level=4, semantic_class=\"storefront\", storey_index=st0.index)\n        b.attach(f\"{zn}_dado\", place_into(fsl, gm.translate(gm.box(edge.length - 0.2, 0.08, 0.95), (0, 0.04, 0.55))), SG_MATERIALS[\"tile_ceramic\"], level=5, semantic_class=\"ornament\", storey_index=st0.index)\n    # Add full operable pintu pagar doors on the first unit via five-foot way\n    add_five_foot_way(b, side=\"front\", bays=3, arcade_depth=1.55, name_prefix=\"left_five_foot_way\")\n    return b\n\n\ndef run_tests() -> TestReport:\n    ctx = TestContext(building)\n    ctx.expect_storeys(9)\n    ctx.expect_articulated(min_count=20)\n    ctx.expect_part_pattern(\"roof\")\n    return ctx.report()\n",
+      "spec": {
+        "site": {
+          "building_id": "joo_chiat_shophouse",
+          "name": "Koon Seng Road Peranakan Terrace",
+          "district": "Joo Chiat / Katong",
+          "address": "18\u201322 Koon Seng Road, Singapore 426968",
+          "lat": 1.3106,
+          "lon": 103.9024,
+          "footprint": [
+            [
+              -8.4,
+              -6.9
+            ],
+            [
+              8.4,
+              -6.9
+            ],
+            [
+              8.4,
+              6.9
+            ],
+            [
+              -8.4,
+              6.9
+            ]
+          ],
+          "osm_id": "way/310640058",
+          "building_type": "Heritage Shophouse",
+          "front_edge": 0,
+          "rotation_deg": 0.0,
+          "tags": {
+            "addr:housenumber": "17",
+            "addr:street": "Koon Seng Road",
+            "building": "yes",
+            "source": "Bing"
+          }
+        },
+        "zones": [
+          {
+            "name": "unit_left",
+            "polygon": [
+              [
+                -8.4,
+                -6.9
+              ],
+              [
+                -2.8,
+                -6.9
+              ],
+              [
+                -2.8,
+                6.9
+              ],
+              [
+                -8.4,
+                6.9
+              ]
+            ],
+            "z_min": 0.0,
+            "z_max": 11.2,
+            "role": "main",
+            "roof_shape": "gabled",
+            "roof_height": 2.5,
+            "surveyed": true
+          },
+          {
+            "name": "unit_mid",
+            "polygon": [
+              [
+                -2.8,
+                -6.9
+              ],
+              [
+                2.8,
+                -6.9
+              ],
+              [
+                2.8,
+                6.9
+              ],
+              [
+                -2.8,
+                6.9
+              ]
+            ],
+            "z_min": 0.0,
+            "z_max": 11.2,
+            "role": "main",
+            "roof_shape": "gabled",
+            "roof_height": 2.5,
+            "surveyed": true
+          },
+          {
+            "name": "unit_right",
+            "polygon": [
+              [
+                2.8,
+                -6.9
+              ],
+              [
+                8.4,
+                -6.9
+              ],
+              [
+                8.4,
+                6.9
+              ],
+              [
+                2.8,
+                6.9
+              ]
+            ],
+            "z_min": 0.0,
+            "z_max": 11.2,
+            "role": "main",
+            "roof_shape": "gabled",
+            "roof_height": 2.5,
+            "surveyed": true
+          }
+        ],
+        "bands": [
+          {
+            "role": "base",
+            "count": 1,
+            "height": 4.0,
+            "zone": "unit_left",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "shaft",
+            "count": 1,
+            "height": 3.6,
+            "zone": "unit_left",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "crown",
+            "count": 1,
+            "height": 3.6,
+            "zone": "unit_left",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "base",
+            "count": 1,
+            "height": 4.0,
+            "zone": "unit_mid",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "shaft",
+            "count": 1,
+            "height": 3.6,
+            "zone": "unit_mid",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "crown",
+            "count": 1,
+            "height": 3.6,
+            "zone": "unit_mid",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "base",
+            "count": 1,
+            "height": 4.0,
+            "zone": "unit_right",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "shaft",
+            "count": 1,
+            "height": 3.6,
+            "zone": "unit_right",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "crown",
+            "count": 1,
+            "height": 3.6,
+            "zone": "unit_right",
+            "z_start": null,
+            "wall_thickness": 0.28
+          }
+        ],
+        "evidence_summary": "Row of three colourful Peranakan shophouses in ochre, dusty pink, and mint plaster featuring glazed ceramic tile dados, continuous five-foot way arcades, 18 operable louvered shutters, classical pilasters, and pitched terracotta roofs.",
+        "appearance_notes": "Row of three colourful Peranakan shophouses in ochre, dusty pink, and mint plaster featuring glazed ceramic tile dados, continuous five-foot way arcades, 18 operable louvered shutters, classical pilasters, and pitched terracotta roofs.",
+        "source": "osm+onemap+gemini-4-neon-cli",
+        "revision_notes": []
+      }
+    },
+    {
+      "id": "raffles_hotel",
+      "name": "Raffles Hotel Singapore",
+      "district": "Civic District",
+      "typology": "Colonial Heritage",
+      "address": "1 Beach Road, Singapore 189673",
+      "lat": 1.2949,
+      "lon": 103.8545,
+      "osm_id": "way/254815992",
+      "summary": "Grand 3-storey Neo-Renaissance white colonial palace with cast-iron porte-coch\u00e8re, two-tier arched veranda colonnades with turned balusters, green louvered shutters, bracketed cornices, and pitched terracotta roofs.",
+      "storeys": 3,
+      "height_m": 14.4,
+      "footprint_m2": 648.0,
+      "parts": 199,
+      "joints": 66,
+      "triangles": 32692,
+      "bytes_gz": 89451,
+      "shape_diversity_Db": 11.86,
+      "articulation_ok": 1.0,
+      "file": "models/raffles_hotel.bld.json.gz",
+      "code": "\"\"\"Raffles Hotel Singapore (Civic District, Neo-Renaissance Colonial).\"\"\"\nfrom __future__ import annotations\nfrom pathlib import Path\nfrom bsdk_v4 import (\n    Building, SG_MATERIALS, TestContext, TestReport,\n    assemble, load_spec, place_into, roof_slot, wall_slot,\n)\nfrom bsdk_v4.kernel import geometry as gm\nfrom sgcity.library import (\n    add_bracketed_cornice, add_five_foot_way, add_louvered_shutters,\n    add_pitched_terracotta_roof, shape_baluster,\n)\n\nHERE = Path(__file__).parent\n\n\ndef add_veranda_colonnade(b: Building) -> None:\n    \"\"\"Two-tier white colonial arched veranda with turned balustrades along the front facade.\"\"\"\n    white = SG_MATERIALS[\"colonial_white\"]\n    for st in b.storeys[1:]:\n        edge = st.primary_edge(\"front\")\n        n_bays = 9\n        fsl = wall_slot(st, \"front\", 0.5, st.floor_z, edge.length, st.height, \"veranda\", edge=edge)\n        b.attach(f\"veranda_deck_s{st.index}\", place_into(fsl, gm.translate(gm.box(edge.length, 2.4, 0.24), (0, 1.2, 0.12))), white, level=4, semantic_class=\"balcony\", storey_index=st.index)\n        cols = []\n        for i in range(n_bays + 1):\n            u = 0.02 + 0.96 * (i / n_bays)\n            sl = wall_slot(st, \"front\", u, st.floor_z, 0.42, st.height - 0.2, \"col\", edge=edge)\n            col = gm.merge(\n                gm.translate(gm.box(0.46, 0.46, 0.42), (0, 2.1, 0.21)),\n                gm.translate(gm.cylinder(0.18, st.height - 0.75, sections=14, center=False), (0, 2.1, 0.42)),\n                gm.translate(gm.box(0.48, 0.48, 0.25), (0, 2.1, st.height - 0.2)),\n            )\n            cols.append(place_into(sl, col))\n        b.attach(f\"veranda_cols_s{st.index}\", gm.merge(*cols), white, level=4, semantic_class=\"column_arch\", storey_index=st.index)\n        # Baluster rail\n        bals = []\n        for k in range(36):\n            u = 0.03 + 0.94 * (k / 35.0)\n            sl = wall_slot(st, \"front\", u, st.floor_z + 0.24, 0.12, 0.78, \"bal\", edge=edge)\n            bals.append(place_into(sl, gm.translate(shape_baluster(sl, radius=0.04, sections=8), (0, 2.1, 0.0))))\n        b.attach(f\"veranda_balusters_s{st.index}\", gm.merge(*bals), white, level=5, semantic_class=\"balcony\", storey_index=st.index)\n        b.attach(f\"veranda_handrail_s{st.index}\", place_into(fsl, gm.translate(gm.box(edge.length, 0.22, 0.12), (0, 2.1, 1.04))), white, level=4, semantic_class=\"balcony\", storey_index=st.index)\n\n\ndef add_porte_cochere(b: Building) -> None:\n    \"\"\"Iconic cast-iron and white stucco porte-cochere driveway canopy.\"\"\"\n    st0 = b.storeys[0]\n    sl = wall_slot(st0, \"front\", 0.5, st0.floor_z, 9.0, st0.height, \"portico\")\n    dark = SG_MATERIALS[\"steel_dark\"]\n    white = SG_MATERIALS[\"colonial_white\"]\n    posts = [\n        gm.translate(gm.cylinder(0.16, st0.height - 0.3, sections=12, center=False), (x, y, 0.0))\n        for x in (-4.1, 4.1)\n        for y in (2.8, 6.8)\n    ]\n    canopy = gm.translate(gm.box(9.4, 5.2, 0.36), (0, 4.8, st0.height - 0.2))\n    ped_tri = [(-4.7, 0.0), (4.7, 0.0), (0.0, 2.1)]\n    ped = gm.rotate_x(gm.extrude(ped_tri, 0.55, center=True), 1.5708)\n    ped = gm.translate(ped, (0, 7.15, st0.height))\n    b.attach(\"porte_cochere_posts\", place_into(sl, gm.merge(*posts)), dark, level=4, semantic_class=\"column_arch\", storey_index=0)\n    b.attach(\"porte_cochere_canopy\", place_into(sl, gm.merge(canopy, ped)), white, level=4, semantic_class=\"awning\", storey_index=0)\n\n\ndef build_building() -> Building:\n    b = assemble(load_spec(HERE / \"spec.json\"))\n    for st in b.storeys:\n        st.set_wall_material(SG_MATERIALS[\"colonial_white\"])\n    add_five_foot_way(b, side=\"front\", bays=9, arcade_depth=2.2, pier_material=SG_MATERIALS[\"colonial_white\"])\n    add_veranda_colonnade(b)\n    add_porte_cochere(b)\n    add_louvered_shutters(b, storeys=b.storeys[1:], side=\"front\", bays=9, with_fanlight=True, shutter_material=SG_MATERIALS[\"shutter_green\"])\n    add_louvered_shutters(b, storeys=b.storeys[1:], side=\"back\", bays=7, with_fanlight=False, shutter_material=SG_MATERIALS[\"shutter_green\"], name_prefix=\"rear_win\")\n    add_bracketed_cornice(b, storey=b.storeys[-1], side=\"all\", projection=0.55, bracket_count=16)\n    add_pitched_terracotta_roof(b, pitch_height=3.2, eave_overhang=0.85, with_jack_roof=True)\n    # Corner Neo-Renaissance turret pavilions on roof\n    rsl = roof_slot(b)\n    cx, cy, z0 = rsl.center\n    for idx, sx in enumerate((-15.0, 15.0)):\n        tur = gm.merge(\n            gm.translate(gm.box(4.8, 4.8, 2.4), (cx + sx, cy - 6.2, z0 + 1.2)),\n            gm.translate(gm.pyramid(5.2, 5.2, 2.6, top_scale=0.15), (cx + sx, cy - 6.2, z0 + 2.4)),\n        )\n        b.attach(f\"corner_pavilion_{idx}\", tur, SG_MATERIALS[\"terracotta_tile\"], level=4, semantic_class=\"roof\")\n    return b\n\n\ndef run_tests() -> TestReport:\n    ctx = TestContext(building)\n    ctx.expect_storeys(3)\n    ctx.expect_articulated(min_count=20)\n    ctx.expect_part_pattern(\"porte_cochere\")\n    return ctx.report()\n",
+      "spec": {
+        "site": {
+          "building_id": "raffles_hotel",
+          "name": "Raffles Hotel Singapore",
+          "district": "Civic District",
+          "address": "1 Beach Road, Singapore 189673",
+          "lat": 1.2949,
+          "lon": 103.8545,
+          "footprint": [
+            [
+              -18.0,
+              -9.0
+            ],
+            [
+              18.0,
+              -9.0
+            ],
+            [
+              18.0,
+              9.0
+            ],
+            [
+              -18.0,
+              9.0
+            ]
+          ],
+          "osm_id": "way/254815992",
+          "building_type": "Colonial Heritage",
+          "front_edge": 0,
+          "rotation_deg": 0.0,
+          "tags": {
+            "building": "yes",
+            "height": "14",
+            "source": "Bing",
+            "start_date": "1899"
+          }
+        },
+        "zones": [
+          {
+            "name": "main",
+            "polygon": [
+              [
+                -18.0,
+                -9.0
+              ],
+              [
+                18.0,
+                -9.0
+              ],
+              [
+                18.0,
+                9.0
+              ],
+              [
+                -18.0,
+                9.0
+              ]
+            ],
+            "z_min": 0.0,
+            "z_max": 14.4,
+            "role": "main",
+            "roof_shape": "hipped",
+            "roof_height": 3.0,
+            "surveyed": true
+          }
+        ],
+        "bands": [
+          {
+            "role": "base",
+            "count": 1,
+            "height": 5.2,
+            "zone": "main",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "shaft",
+            "count": 1,
+            "height": 4.6,
+            "zone": "main",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "crown",
+            "count": 1,
+            "height": 4.6,
+            "zone": "main",
+            "z_start": null,
+            "wall_thickness": 0.28
+          }
+        ],
+        "evidence_summary": "Grand 3-storey Neo-Renaissance white colonial palace with cast-iron porte-coch\u00e8re, two-tier arched veranda colonnades with turned balusters, green louvered shutters, bracketed cornices, and pitched terracotta roofs.",
+        "appearance_notes": "Grand 3-storey Neo-Renaissance white colonial palace with cast-iron porte-coch\u00e8re, two-tier arched veranda colonnades with turned balusters, green louvered shutters, bracketed cornices, and pitched terracotta roofs.",
+        "source": "osm+onemap+gemini-4-neon-cli",
+        "revision_notes": []
+      }
+    },
+    {
+      "id": "national_gallery",
+      "name": "National Gallery Singapore (Former Supreme Court)",
+      "district": "Civic District",
+      "typology": "Colonial Heritage",
+      "address": "1 St Andrew's Road, Singapore 178957",
+      "lat": 1.2902,
+      "lon": 103.8515,
+      "osm_id": "way/46595597",
+      "summary": "Monumental Neoclassical civic landmark with 8-column Corinthian portico, sculpted pediment tympanum, rusticated granite base, colonnaded wings, and ribbed copper-patina rotunda dome crowned by a cupola lantern.",
+      "storeys": 4,
+      "height_m": 19.6,
+      "footprint_m2": 1092.0,
+      "parts": 264,
+      "joints": 117,
+      "triangles": 41736,
+      "bytes_gz": 57272,
+      "shape_diversity_Db": 9.11,
+      "articulation_ok": 1.0,
+      "file": "models/national_gallery.bld.json.gz",
+      "code": "\"\"\"National Gallery Singapore \u2014 Former Supreme Court (Civic District).\"\"\"\nfrom __future__ import annotations\nfrom pathlib import Path\nfrom bsdk_v4 import (\n    Building, JointType, SG_MATERIALS, TestContext, TestReport,\n    assemble, load_spec, place_into, roof_slot, wall_slot,\n)\nfrom bsdk_v4.kernel import geometry as gm\nfrom sgcity.library import add_bracketed_cornice, add_louvered_shutters\n\nHERE = Path(__file__).parent\n\n\ndef add_corinthian_portico(b: Building) -> None:\n    \"\"\"Monumental 8-column Corinthian portico and triangular tympanum pediment.\"\"\"\n    stone = SG_MATERIALS[\"limestone\"]\n    granite = SG_MATERIALS[\"granite_base\"]\n    z_top = b.storeys[-1].ceiling_z\n    sl = wall_slot(b.storeys[0], \"front\", 0.5, 0.0, 18.0, z_top, \"portico\")\n    # Grand stepped podium stairs\n    steps = [gm.translate(gm.box(19.0 - k * 0.5, 5.2 - k * 0.45, 0.35), (0, 2.6, 0.175 + k * 0.35)) for k in range(5)]\n    b.attach(\"portico_steps\", place_into(sl, gm.merge(*steps)), granite, level=4, semantic_class=\"slab\", storey_index=0)\n    # 8 giant-order Corinthian columns\n    col_h = z_top - 2.6\n    cols = []\n    for i in range(8):\n        x = -7.7 + i * (15.4 / 7.0)\n        col = gm.merge(\n            gm.translate(gm.box(1.15, 1.15, 0.65), (x, 4.2, 1.75 + 0.325)),\n            gm.translate(gm.frustum(0.46, 0.39, col_h - 1.5, sections=16, center=False), (x, 4.2, 2.4)),\n            gm.translate(gm.frustum(0.42, 0.64, 0.95, sections=16, center=False), (x, 4.2, 2.4 + col_h - 1.5)),\n        )\n        cols.append(col)\n    b.attach(\"corinthian_columns\", place_into(sl, gm.merge(*cols)), stone, level=4, semantic_class=\"column_arch\")\n    # Entablature + triangular pediment with recessed tympanum relief\n    ent = gm.translate(gm.box(18.6, 5.0, 1.35), (0, 2.4, z_top - 0.4))\n    ped_tri = [(-9.5, 0.0), (9.5, 0.0), (0.0, 4.4)]\n    ped = gm.rotate_x(gm.extrude(ped_tri, 4.6, center=True), 1.5708)\n    ped = gm.translate(ped, (0, 2.4, z_top + 0.25))\n    b.attach(\"portico_pediment\", place_into(sl, gm.merge(ent, ped)), stone, level=4, semantic_class=\"cornice\")\n    # Operable grand bronze entrance doors\n    for idx, sgn in enumerate((-1.0, 1.0)):\n        dsl = wall_slot(b.storeys[0], \"front\", 0.5 + sgn * 0.036, 1.75, 1.5, 3.6, \"door\")\n        leaf = gm.translate(gm.box(1.5, 0.14, 3.6), (-sgn * 0.75, 0.08, 1.8))\n        b.attach_movable(\n            f\"supreme_court_door_{idx}\",\n            place_into(dsl, leaf),\n            SG_MATERIALS[\"teak_wood\"],\n            joint_type=JointType.REVOLUTE,\n            origin=dsl.center,\n            axis=(0.0, 0.0, 1.0),\n            lower=0.0 if sgn < 0 else -1.5,\n            upper=1.5 if sgn < 0 else 0.0,\n            level=4,\n            semantic_class=\"door\",\n            storey_index=0,\n        )\n\n\ndef add_rotunda_dome(b: Building) -> None:\n    \"\"\"Iconic green copper-patina rotunda dome on colonnaded drum with lantern cupola.\"\"\"\n    rsl = roof_slot(b)\n    cx, cy, z0 = rsl.center\n    stone = SG_MATERIALS[\"limestone\"]\n    copper = SG_MATERIALS[\"copper_patina\"]\n    # Square attic plinth + cylindrical drum with ring of pilasters\n    plinth = gm.translate(gm.box(15.5, 15.5, 2.8), (cx, cy, z0 + 1.4))\n    drum = gm.translate(gm.cylinder(6.6, 4.8, sections=24, center=False), (cx, cy, z0 + 2.8))\n    drum_cols = gm.radial_array(gm.translate(gm.cylinder(0.28, 4.6, sections=10, center=False), (6.85, 0, z0 + 2.9)), 16, point=(cx, cy, 0))\n    drum_cols = gm.translate(drum_cols, (cx, cy, 0)) if abs(cx) > 1e-4 or abs(cy) > 1e-4 else drum_cols\n    b.attach(\"rotunda_drum\", gm.merge(plinth, drum, drum_cols), stone, level=4, semantic_class=\"roof\")\n    # Ribbed copper dome + lantern cupola\n    dome = gm.translate(gm.dome(6.7, 6.4, sections=28, rings=14), (cx, cy, z0 + 7.5))\n    lantern = gm.merge(\n        gm.translate(gm.cylinder(1.5, 2.0, sections=16, center=False), (cx, cy, z0 + 13.7)),\n        gm.translate(gm.dome(1.55, 1.6, sections=16, rings=8), (cx, cy, z0 + 15.7)),\n    )\n    b.attach(\"rotunda_copper_dome\", gm.merge(dome, lantern), copper, level=4, semantic_class=\"roof\")\n\n\ndef build_building() -> Building:\n    b = assemble(load_spec(HERE / \"spec.json\"))\n    b.storeys[0].set_wall_material(SG_MATERIALS[\"granite_base\"])\n    for st in b.storeys[1:]:\n        st.set_wall_material(SG_MATERIALS[\"limestone\"])\n    add_corinthian_portico(b)\n    add_rotunda_dome(b)\n    add_louvered_shutters(b, storeys=b.storeys[1:], side=\"front\", bays=9, with_fanlight=True, shutter_material=SG_MATERIALS[\"steel_dark\"])\n    add_louvered_shutters(b, storeys=b.storeys[1:], side=\"right\", bays=5, with_fanlight=True, shutter_material=SG_MATERIALS[\"steel_dark\"], name_prefix=\"east_win\")\n    add_louvered_shutters(b, storeys=b.storeys[1:], side=\"left\", bays=5, with_fanlight=True, shutter_material=SG_MATERIALS[\"steel_dark\"], name_prefix=\"west_win\")\n    add_bracketed_cornice(b, storey=b.storeys[-1], side=\"all\", projection=0.65, height=0.62, bracket_count=18, material=SG_MATERIALS[\"limestone\"])\n    b.add_elevator(xy=(0.0, 4.0), width=2.4, depth=2.4)\n    return b\n\n\ndef run_tests() -> TestReport:\n    ctx = TestContext(building)\n    ctx.expect_storeys(4)\n    ctx.expect_articulated(min_count=10)\n    ctx.expect_part_pattern(\"rotunda_copper_dome\")\n    ctx.expect_part_pattern(\"corinthian_columns\")\n    return ctx.report()\n",
+      "spec": {
+        "site": {
+          "building_id": "national_gallery",
+          "name": "National Gallery Singapore (Former Supreme Court)",
+          "district": "Civic District",
+          "address": "1 St Andrew's Road, Singapore 178957",
+          "lat": 1.2902,
+          "lon": 103.8515,
+          "footprint": [
+            [
+              -21.0,
+              -13.0
+            ],
+            [
+              21.0,
+              -13.0
+            ],
+            [
+              21.0,
+              13.0
+            ],
+            [
+              -21.0,
+              13.0
+            ]
+          ],
+          "osm_id": "way/46595597",
+          "building_type": "Colonial Heritage",
+          "front_edge": 0,
+          "rotation_deg": 0.0,
+          "tags": {
+            "addr:city": "Singapore",
+            "addr:country": "SG",
+            "addr:housenumber": "1",
+            "addr:postcode": "178957",
+            "addr:street": "Saint Andrew's Road",
+            "building": "yes",
+            "height": "25",
+            "heritage": "yes",
+            "name": "Old City Hall",
+            "name:ms": "Dewan Bandaraya SingapuraDewan Bandaraya Singapura",
+            "name:zh": "\u524d\u653f\u5e9c\u5927\u53a6",
+            "old_name": "City Hall",
+            "start_date": "1929",
+            "wikidata": "Q3531770",
+            "wikipedia": "en:City Hall, Singapore"
+          }
+        },
+        "zones": [
+          {
+            "name": "main",
+            "polygon": [
+              [
+                -21.0,
+                -13.0
+              ],
+              [
+                21.0,
+                -13.0
+              ],
+              [
+                21.0,
+                13.0
+              ],
+              [
+                -21.0,
+                13.0
+              ]
+            ],
+            "z_min": 0.0,
+            "z_max": 19.6,
+            "role": "main",
+            "roof_shape": "dome",
+            "roof_height": 10.5,
+            "surveyed": true
+          }
+        ],
+        "bands": [
+          {
+            "role": "base",
+            "count": 1,
+            "height": 5.6,
+            "zone": "main",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "shaft",
+            "count": 2,
+            "height": 4.8,
+            "zone": "main",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "crown",
+            "count": 1,
+            "height": 4.4,
+            "zone": "main",
+            "z_start": null,
+            "wall_thickness": 0.28
+          }
+        ],
+        "evidence_summary": "Monumental Neoclassical civic landmark with 8-column Corinthian portico, sculpted pediment tympanum, rusticated granite base, colonnaded wings, and ribbed copper-patina rotunda dome crowned by a cupola lantern.",
+        "appearance_notes": "Monumental Neoclassical civic landmark with 8-column Corinthian portico, sculpted pediment tympanum, rusticated granite base, colonnaded wings, and ribbed copper-patina rotunda dome crowned by a cupola lantern.",
+        "source": "osm+onemap+gemini-4-neon-cli",
+        "revision_notes": []
+      }
+    },
+    {
+      "id": "victoria_theatre",
+      "name": "Victoria Theatre & Concert Hall",
+      "district": "Civic District",
+      "typology": "Colonial Heritage",
+      "address": "9 Empress Place, Singapore 179556",
+      "lat": 1.2882,
+      "lon": 103.8516,
+      "osm_id": "way/46595390",
+      "summary": "Twin Palladian white colonial halls bridged by a 54-metre central square clock tower featuring four illuminated clock dials, open arched belfry, copper-patina dome, pedimented porticos, and operable timber doors.",
+      "storeys": 13,
+      "height_m": 32.0,
+      "footprint_m2": 703.0,
+      "parts": 186,
+      "joints": 40,
+      "triangles": 22252,
+      "bytes_gz": 41276,
+      "shape_diversity_Db": 15.57,
+      "articulation_ok": 1.0,
+      "file": "models/victoria_theatre.bld.json.gz",
+      "code": "\"\"\"Victoria Theatre & Concert Hall (Civic District, Singapore).\"\"\"\nfrom __future__ import annotations\nfrom pathlib import Path\nfrom bsdk_v4 import (\n    Building, SG_MATERIALS, TestContext, TestReport,\n    assemble, load_spec, place_into, roof_slot, wall_slot,\n)\nfrom bsdk_v4.kernel import geometry as gm\nfrom sgcity.library import (\n    add_bracketed_cornice, add_louvered_shutters, add_pitched_terracotta_roof,\n)\n\nHERE = Path(__file__).parent\n\n\ndef add_clock_tower_crown(b: Building) -> None:\n    \"\"\"Four-sided Victoria Clock Tower dials, open belfry cupola, and spire.\"\"\"\n    rsl = roof_slot(b, zone_name=\"clock_tower\")\n    cx, cy, z0 = rsl.center\n    white = SG_MATERIALS[\"colonial_white\"]\n    gold = SG_MATERIALS[\"gold_dome\"]\n    copper = SG_MATERIALS[\"copper_patina\"]\n    dark = SG_MATERIALS[\"steel_dark\"]\n\n    # Four clock faces on the crown storey\n    st_top = b.storeys_by_zone(\"clock_tower\")[-1]\n    for side in (\"front\", \"right\", \"back\", \"left\"):\n        sl = wall_slot(st_top, side, 0.5, st_top.floor_z + st_top.height * 0.5, 3.0, 3.0, \"clock\")\n        ring = gm.rotate_x(gm.cylinder(1.55, 0.22, sections=24), 1.5708)\n        face = gm.rotate_x(gm.cylinder(1.35, 0.26, sections=24), 1.5708)\n        hand = gm.translate(gm.box(0.14, 0.30, 1.05), (0, 0.05, 0.35))\n        b.attach(f\"clock_ring_{side}\", place_into(sl, ring), gold, level=5, semantic_class=\"sign\", storey_index=st_top.index)\n        b.attach(f\"clock_face_{side}\", place_into(sl, face), white, level=5, semantic_class=\"sign\", storey_index=st_top.index)\n        b.attach(f\"clock_hand_{side}\", place_into(sl, hand), dark, level=5, semantic_class=\"sign\", storey_index=st_top.index)\n\n    # Open arched belfry pavilion + copper cupola + spire\n    belfry_cols = [\n        gm.translate(gm.cylinder(0.28, 3.6, sections=12, center=False), (cx + dx, cy + dy, z0))\n        for dx in (-2.5, 2.5)\n        for dy in (-2.5, 2.5)\n    ]\n    belfry_cap = gm.translate(gm.box(6.2, 6.2, 0.55), (cx, cy, z0 + 3.85))\n    cupola = gm.translate(gm.dome(2.8, 3.2, sections=20, rings=10), (cx, cy, z0 + 4.1))\n    spire = gm.translate(gm.cone(0.32, 3.4, sections=12), (cx, cy, z0 + 7.2))\n    b.attach(\"belfry_structure\", gm.merge(*belfry_cols, belfry_cap), white, level=4, semantic_class=\"column_arch\")\n    b.attach(\"belfry_cupola\", gm.merge(cupola, spire), copper, level=4, semantic_class=\"roof\")\n\n\ndef build_building() -> Building:\n    b = assemble(load_spec(HERE / \"spec.json\"))\n    for st in b.storeys:\n        st.set_wall_material(SG_MATERIALS[\"colonial_white\"])\n    for zn in (\"west_hall\", \"east_hall\"):\n        sts = b.storeys_by_zone(zn)\n        add_louvered_shutters(b, storeys=sts[1:], side=\"front\", bays=5, with_fanlight=True, shutter_material=SG_MATERIALS[\"shutter_green\"], name_prefix=f\"{zn}_win\")\n        add_bracketed_cornice(b, storey=sts[-1], side=\"all\", projection=0.5, bracket_count=10, name_prefix=f\"{zn}_cornice\")\n        add_pitched_terracotta_roof(b, zone_name=zn, pitch_height=2.8, eave_overhang=0.55, with_jack_roof=False, roof_material=SG_MATERIALS[\"roof_slate\"], name_prefix=f\"{zn}_roof\")\n    add_bracketed_cornice(b, storey=b.storeys_by_zone(\"clock_tower\")[-1], side=\"all\", projection=0.55, bracket_count=8, name_prefix=\"tower_cornice\")\n    add_clock_tower_crown(b)\n    return b\n\n\ndef run_tests() -> TestReport:\n    ctx = TestContext(building)\n    ctx.expect_storeys(13)\n    ctx.expect_articulated(min_count=16)\n    ctx.expect_part_pattern(\"clock_face\")\n    ctx.expect_part_pattern(\"belfry_cupola\")\n    return ctx.report()\n",
+      "spec": {
+        "site": {
+          "building_id": "victoria_theatre",
+          "name": "Victoria Theatre & Concert Hall",
+          "district": "Civic District",
+          "address": "9 Empress Place, Singapore 179556",
+          "lat": 1.2882,
+          "lon": 103.8516,
+          "footprint": [
+            [
+              -19.0,
+              -9.25
+            ],
+            [
+              19.0,
+              -9.25
+            ],
+            [
+              19.0,
+              9.25
+            ],
+            [
+              -19.0,
+              9.25
+            ]
+          ],
+          "osm_id": "way/46595390",
+          "building_type": "Colonial Heritage",
+          "front_edge": 0,
+          "rotation_deg": 0.0,
+          "tags": {
+            "addr:city": "Singapore",
+            "addr:housenumber": "1",
+            "addr:postcode": "179555",
+            "addr:street": "Empress Place",
+            "building": "yes",
+            "building:levels": "3",
+            "email": "nhb_acm_vs@nhb.gov.sg",
+            "facebook": "https://www.facebook.com/asiancivilisationsmuseum",
+            "fee": "yes",
+            "height": "15",
+            "image": "https://images.mapillary.com/IL_amV0yrHRuV0bk5XRkTQ/thumb-2048.jpg",
+            "mapillary": "322202262636164",
+            "museum": "history",
+            "name": "Asian Civilisations Museum",
+            "name:fr": "Mus\u00e9e des civilisations asiatiques",
+            "name:ko": "\uc544\uc2dc\uc544 \ubb38\uba85 \ubc15\ubb3c\uad00",
+            "name:pl": "Muzeum Cywilizacji Azjatyckich",
+            "name:zh": "\u4e9a\u6d32\u6587\u660e\u535a\u7269\u9986",
+            "old_name": "Old Government Offices",
+            "opening_hours": "10:00-19:00; Fr 10:00-21:00",
+            "phone": "+65 6332 7798",
+            "roof:colour": "#ff3333",
+            "short_name": "ACM",
+            "start_date": "1997;2003",
+            "tourism": "museum",
+            "website": "https://acm.org.sg/",
+            "wheelchair": "yes",
+            "wikidata": "Q633033",
+            "wikimedia_commons": "Category:Asian_Civilisations_Museum",
+            "wikipedia": "en:Asian Civilisations Museum"
+          }
+        },
+        "zones": [
+          {
+            "name": "west_hall",
+            "polygon": [
+              [
+                -19.0,
+                -9.25
+              ],
+              [
+                -4.0,
+                -9.25
+              ],
+              [
+                -4.0,
+                9.25
+              ],
+              [
+                -19.0,
+                9.25
+              ]
+            ],
+            "z_min": 0.0,
+            "z_max": 15.6,
+            "role": "wing",
+            "roof_shape": "gabled",
+            "roof_height": 3.0,
+            "surveyed": true
+          },
+          {
+            "name": "east_hall",
+            "polygon": [
+              [
+                4.0,
+                -9.25
+              ],
+              [
+                19.0,
+                -9.25
+              ],
+              [
+                19.0,
+                9.25
+              ],
+              [
+                4.0,
+                9.25
+              ]
+            ],
+            "z_min": 0.0,
+            "z_max": 15.6,
+            "role": "wing",
+            "roof_shape": "gabled",
+            "roof_height": 3.0,
+            "surveyed": true
+          },
+          {
+            "name": "clock_tower",
+            "polygon": [
+              [
+                -4.0,
+                -6.5
+              ],
+              [
+                4.0,
+                -6.5
+              ],
+              [
+                4.0,
+                1.5
+              ],
+              [
+                -4.0,
+                1.5
+              ]
+            ],
+            "z_min": 0.0,
+            "z_max": 32.0,
+            "role": "tower",
+            "roof_shape": "dome",
+            "roof_height": 6.5,
+            "surveyed": true
+          }
+        ],
+        "bands": [
+          {
+            "role": "base",
+            "count": 1,
+            "height": 5.2,
+            "zone": "west_hall",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "shaft",
+            "count": 2,
+            "height": 5.2,
+            "zone": "west_hall",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "base",
+            "count": 1,
+            "height": 5.2,
+            "zone": "east_hall",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "shaft",
+            "count": 2,
+            "height": 5.2,
+            "zone": "east_hall",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "base",
+            "count": 1,
+            "height": 5.2,
+            "zone": "clock_tower",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "shaft",
+            "count": 5,
+            "height": 4.4,
+            "zone": "clock_tower",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "crown",
+            "count": 1,
+            "height": 4.8,
+            "zone": "clock_tower",
+            "z_start": null,
+            "wall_thickness": 0.28
+          }
+        ],
+        "evidence_summary": "Twin Palladian white colonial halls bridged by a 54-metre central square clock tower featuring four illuminated clock dials, open arched belfry, copper-patina dome, pedimented porticos, and operable timber doors.",
+        "appearance_notes": "Twin Palladian white colonial halls bridged by a 54-metre central square clock tower featuring four illuminated clock dials, open arched belfry, copper-patina dome, pedimented porticos, and operable timber doors.",
+        "source": "osm+onemap+gemini-4-neon-cli",
+        "revision_notes": []
+      }
+    },
+    {
+      "id": "fullerton_hotel",
+      "name": "The Fullerton Hotel Singapore",
+      "district": "Marina Bay",
+      "typology": "Colonial Heritage",
+      "address": "1 Fullerton Square, Singapore 049178",
+      "lat": 1.2862,
+      "lon": 103.853,
+      "osm_id": "way/46595395",
+      "summary": "Neoclassical Palladian landmark wrapped in giant-order fluted Doric colonnades above a rusticated granite arcade base, topped by a bold bracketed cornice, rooftop balustrade, and pedimented riverfront portico.",
+      "storeys": 6,
+      "height_m": 26.4,
+      "footprint_m2": 960.0,
+      "parts": 302,
+      "joints": 131,
+      "triangles": 34300,
+      "bytes_gz": 35916,
+      "shape_diversity_Db": 5.18,
+      "articulation_ok": 1.0,
+      "file": "models/fullerton_hotel.bld.json.gz",
+      "code": "\"\"\"The Fullerton Hotel Singapore (Marina Bay / Singapore River).\"\"\"\nfrom __future__ import annotations\nfrom pathlib import Path\nfrom bsdk_v4 import (\n    Building, JointType, SG_MATERIALS, TestContext, TestReport,\n    assemble, load_spec, place_into, wall_slot,\n)\nfrom bsdk_v4.kernel import geometry as gm\nfrom sgcity.library import add_bracketed_cornice, add_louvered_shutters, shape_baluster\n\nHERE = Path(__file__).parent\n\n\ndef add_doric_colonnade(b: Building) -> None:\n    \"\"\"Giant-order fluted Doric colonnade wrapping the upper shaft storeys.\"\"\"\n    stone = SG_MATERIALS[\"limestone\"]\n    z0 = b.storeys[1].floor_z\n    z1 = b.storeys[-2].ceiling_z\n    col_h = z1 - z0\n    for side, count in ((\"front\", 11), (\"back\", 11), (\"right\", 7), (\"left\", 7)):\n        edge = b.storeys[1].primary_edge(side)\n        cols = []\n        for i in range(count):\n            u = 0.04 + 0.92 * (i / max(1, count - 1))\n            sl = wall_slot(b.storeys[1], side, u, z0, 0.95, col_h, \"doric\", edge=edge)\n            col = gm.merge(\n                gm.translate(gm.box(1.05, 1.05, 0.55), (0, 0.65, 0.275)),\n                gm.translate(gm.frustum(0.42, 0.36, col_h - 1.15, sections=14, center=False), (0, 0.65, 0.55)),\n                gm.translate(gm.box(1.08, 1.08, 0.55), (0, 0.65, col_h - 0.30)),\n            )\n            cols.append(place_into(sl, col))\n        b.attach(f\"doric_colonnade_{side}\", gm.merge(*cols), stone, level=4, semantic_class=\"column_arch\")\n    # Grand riverfront pediment over central 5 bays\n    sl = wall_slot(b.storeys[-1], \"front\", 0.5, b.storeys[-1].ceiling_z, 15.0, 3.6, \"pediment\")\n    ped = gm.rotate_x(gm.extrude([(-7.5, 0.0), (7.5, 0.0), (0.0, 3.4)], 1.2, center=True), 1.5708)\n    b.attach(\"fullerton_pediment\", place_into(sl, gm.translate(ped, (0, 0.55, 0.1))), stone, level=4, semantic_class=\"cornice\")\n\n\ndef build_building() -> Building:\n    b = assemble(load_spec(HERE / \"spec.json\"))\n    b.storeys[0].set_wall_material(SG_MATERIALS[\"granite_base\"])\n    for st in b.storeys[1:]:\n        st.set_wall_material(SG_MATERIALS[\"limestone\"])\n    add_doric_colonnade(b)\n    add_louvered_shutters(b, storeys=b.storeys[1:5], side=\"front\", bays=10, with_fanlight=False, shutter_material=SG_MATERIALS[\"steel_dark\"])\n    add_louvered_shutters(b, storeys=b.storeys[1:5], side=\"right\", bays=6, with_fanlight=False, shutter_material=SG_MATERIALS[\"steel_dark\"], name_prefix=\"side_win\")\n    add_bracketed_cornice(b, storey=b.storeys[-1], side=\"all\", projection=0.72, height=0.68, bracket_count=18, material=SG_MATERIALS[\"limestone\"])\n    # Revolving / grand entrance doors\n    for idx, sgn in enumerate((-1.0, 1.0)):\n        dsl = wall_slot(b.storeys[0], \"front\", 0.5 + sgn * 0.035, 0.2, 1.4, 3.4, \"door\")\n        b.attach_movable(\n            f\"fullerton_entry_door_{idx}\",\n            place_into(dsl, gm.translate(gm.box(1.4, 0.12, 3.4), (-sgn * 0.7, 0.06, 1.7))),\n            SG_MATERIALS[\"teak_wood\"],\n            joint_type=JointType.REVOLUTE,\n            origin=dsl.center,\n            axis=(0.0, 0.0, 1.0),\n            lower=0.0 if sgn < 0 else -1.5,\n            upper=1.5 if sgn < 0 else 0.0,\n            level=4,\n            semantic_class=\"door\",\n            storey_index=0,\n        )\n    b.add_elevator(xy=(0.0, 0.0), width=2.4, depth=2.4)\n    return b\n\n\ndef run_tests() -> TestReport:\n    ctx = TestContext(building)\n    ctx.expect_storeys(6)\n    ctx.expect_articulated(min_count=20)\n    ctx.expect_part_pattern(\"doric_colonnade\")\n    return ctx.report()\n",
+      "spec": {
+        "site": {
+          "building_id": "fullerton_hotel",
+          "name": "The Fullerton Hotel Singapore",
+          "district": "Marina Bay",
+          "address": "1 Fullerton Square, Singapore 049178",
+          "lat": 1.2862,
+          "lon": 103.853,
+          "footprint": [
+            [
+              -20.0,
+              -12.0
+            ],
+            [
+              20.0,
+              -12.0
+            ],
+            [
+              20.0,
+              12.0
+            ],
+            [
+              -20.0,
+              12.0
+            ]
+          ],
+          "osm_id": "way/46595395",
+          "building_type": "Colonial Heritage",
+          "front_edge": 0,
+          "rotation_deg": 0.0,
+          "tags": {
+            "addr:city": "Singapore",
+            "addr:housenumber": "1",
+            "addr:postcode": "049178",
+            "addr:street": "Fullerton Square",
+            "air_conditioning": "yes",
+            "building": "yes",
+            "building:colour": "#c7c3b7",
+            "building:height": "37",
+            "building:material": "concrete",
+            "email": "info@fullertonhotel.com",
+            "height": "25",
+            "image": "https://images.mapillary.com/flRBj4pphLxF940IIL-24w/thumb-2048.jpg",
+            "internet_access": "wlan",
+            "internet_access:fee": "no",
+            "mapillary": "268549541637634",
+            "name": "The Fullerton Hotel",
+            "name:ar": "\u0641\u0646\u062f\u0642 \u0641\u0648\u0644\u0631\u062a\u0648\u0646 \u0633\u0646\u063a\u0627\u0641\u0648\u0631\u0629",
+            "name:en": "The Fullerton Hotel",
+            "name:fa": "\u0647\u062a\u0644 \u0641\u0648\u0644\u0631\u062a\u0648\u0646 \u0633\u0646\u06af\u0627\u067e\u0648\u0631",
+            "name:id": "The Fullerton Hotel Singapura",
+            "name:ja": "\u30d5\u30e9\u30c8\u30f3 \u30db\u30c6\u30eb",
+            "name:ko": "\ub354 \ud480\ub7ec\ud134 \ud638\ud154",
+            "name:zh": "\u5bcc\u4e3d\u6566\u9152\u5e97",
+            "old_name": "General Post Office Building",
+            "phone": "+65 6733 8388",
+            "roof:colour": "#bb7961",
+            "roof:height": "3",
+            "roof:material": "roof_tiles",
+            "roof:shape": "flat",
+            "rooms": "400",
+            "stars": "5",
+            "start_date": "1924",
+            "tourism": "hotel",
+            "website": "https://www.fullertonhotels.com/en/singapore/the-fullerton-hotel",
+            "wikidata": "Q4409125",
+            "wikimedia_commons": "Category:The Fullerton Hotel Singapore",
+            "wikipedia": "en:The Fullerton Hotel Singapore"
+          }
+        },
+        "zones": [
+          {
+            "name": "main",
+            "polygon": [
+              [
+                -20.0,
+                -12.0
+              ],
+              [
+                20.0,
+                -12.0
+              ],
+              [
+                20.0,
+                12.0
+              ],
+              [
+                -20.0,
+                12.0
+              ]
+            ],
+            "z_min": 0.0,
+            "z_max": 26.4,
+            "role": "main",
+            "roof_shape": "flat",
+            "roof_height": 2.0,
+            "surveyed": true
+          }
+        ],
+        "bands": [
+          {
+            "role": "base",
+            "count": 1,
+            "height": 5.4,
+            "zone": "main",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "shaft",
+            "count": 4,
+            "height": 4.2,
+            "zone": "main",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "crown",
+            "count": 1,
+            "height": 4.2,
+            "zone": "main",
+            "z_start": null,
+            "wall_thickness": 0.28
+          }
+        ],
+        "evidence_summary": "Neoclassical Palladian landmark wrapped in giant-order fluted Doric colonnades above a rusticated granite arcade base, topped by a bold bracketed cornice, rooftop balustrade, and pedimented riverfront portico.",
+        "appearance_notes": "Neoclassical Palladian landmark wrapped in giant-order fluted Doric colonnades above a rusticated granite arcade base, topped by a bold bracketed cornice, rooftop balustrade, and pedimented riverfront portico.",
+        "source": "osm+onemap+gemini-4-neon-cli",
+        "revision_notes": []
+      }
+    },
+    {
+      "id": "marina_bay_sands",
+      "name": "Marina Bay Sands",
+      "district": "Marina Bay",
+      "typology": "Marina Bay Icon",
+      "address": "10 Bayfront Avenue, Singapore 018956",
+      "lat": 1.2834,
+      "lon": 103.8607,
+      "osm_id": "way/116800998",
+      "summary": "Three sweeping sloped twin-leg hotel towers clad in glazed curtain walls and vertical solar fins, unified at the crown by the cantilevered boat-shaped Sands SkyPark deck with infinity pool and observation bow.",
+      "storeys": 35,
+      "height_m": 52.0,
+      "footprint_m2": 1364.0,
+      "parts": 278,
+      "joints": 15,
+      "triangles": 10288,
+      "bytes_gz": 11255,
+      "shape_diversity_Db": 8.1,
+      "articulation_ok": 1.0,
+      "file": "models/marina_bay_sands.bld.json.gz",
+      "code": "\"\"\"Marina Bay Sands (Marina Bay, Singapore).\"\"\"\nfrom __future__ import annotations\nimport math\nfrom pathlib import Path\nfrom bsdk_v4 import (\n    Building, JointType, SG_MATERIALS, TestContext, TestReport,\n    assemble, load_spec, place_into, wall_slot,\n)\nfrom bsdk_v4.kernel import geometry as gm\nfrom sgcity.library import add_curtain_wall_system\n\nHERE = Path(__file__).parent\n\n\ndef add_curved_tower_legs(b: Building) -> None:\n    \"\"\"Iconic sloping outer curved leg silhouettes on all three Marina Bay Sands towers.\"\"\"\n    concrete = SG_MATERIALS[\"hdb_concrete\"]\n    glass = SG_MATERIALS[\"glass_curtain_blue\"]\n    for idx, tx in enumerate((-21.0, 0.0, 21.0)):\n        # Two angled sweeping legs leaning inward from base y=+-11.5 to merge at z=30\n        for side_idx, sy in enumerate((-1.0, 1.0)):\n            leg = gm.box(10.6, 4.2, 24.0)\n            leg = gm.shear(leg, -sy * 0.22, axis=\"y\", along=\"z\")\n            leg = gm.translate(leg, (tx, sy * 7.8, 20.0))\n            b.attach(f\"mbs_sloped_leg_{idx}_{side_idx}\", leg, concrete, level=4, semantic_class=\"wall\")\n            # Glazed stepped atrium infill along sloped face\n            g_infill = gm.box(9.6, 0.25, 22.0)\n            g_infill = gm.shear(g_infill, -sy * 0.22, axis=\"y\", along=\"z\")\n            g_infill = gm.translate(g_infill, (tx, sy * 9.95, 20.0))\n            b.attach(f\"mbs_leg_glass_{idx}_{side_idx}\", g_infill, glass, level=4, semantic_class=\"curtain_wall\")\n\n\ndef add_sands_skypark(b: Building) -> None:\n    \"\"\"Iconic cantilevered boat-shaped Sands SkyPark deck, infinity pool & viewing bow.\"\"\"\n    hull_mat = SG_MATERIALS[\"aluminum_silver\"]\n    deck_mat = SG_MATERIALS[\"teak_wood\"]\n    pool_mat = SG_MATERIALS[\"glass_curtain_blue\"]\n    foliage = SG_MATERIALS[\"foliage_green\"]\n    z_sky = 52.2\n\n    # Boat-shaped hull profile (cantilevered dramatic prow extending toward -X)\n    pts = [\n        (-42.0, 0.0), (-34.0, 5.4), (-18.0, 8.8), (18.0, 8.6), (31.0, 5.8), (34.0, 0.0),\n        (31.0, -5.8), (18.0, -8.6), (-18.0, -8.8), (-34.0, -5.4),\n    ]\n    hull_lower = gm.translate(gm.taper(gm.extrude(pts, 2.2, center=False), 1.06, axis=\"z\"), (0, 0, z_sky))\n    hull_deck = gm.translate(gm.extrude(pts, 0.65, center=False), (0, 0, z_sky + 2.2))\n    b.attach(\"skypark_hull\", hull_lower, hull_mat, level=4, semantic_class=\"roof\")\n    b.attach(\"skypark_deck\", hull_deck, deck_mat, level=4, semantic_class=\"balcony\")\n    # 150m-style infinity pool along the bay side\n    pool = gm.translate(gm.box(46.0, 4.6, 0.28), (0.0, -3.4, z_sky + 2.95))\n    b.attach(\"skypark_infinity_pool\", pool, pool_mat, level=5, semantic_class=\"window\")\n    # Rooftop SkyPark tropical palm trees\n    trees = []\n    for x in (-28.0, -14.0, 0.0, 14.0, 26.0):\n        trees.append(gm.translate(gm.cylinder(0.25, 3.2, sections=8, center=False), (x, 3.6, z_sky + 2.85)))\n        trees.append(gm.translate(gm.scale(gm.icosphere(2.0, subdivisions=1), (1.0, 1.0, 0.5)), (x, 3.6, z_sky + 6.3)))\n    b.attach(\"skypark_palms\", gm.merge(*trees), foliage, level=5, semantic_class=\"ornament\")\n\n\ndef build_building() -> Building:\n    b = assemble(load_spec(HERE / \"spec.json\"))\n    for st in b.storeys:\n        st.set_wall_material(SG_MATERIALS[\"hdb_concrete\"])\n    add_curved_tower_legs(b)\n    add_curtain_wall_system(b, storeys=[s for s in b.storeys if s.role == \"shaft\"], sides=(\"front\", \"back\"), mullion_spacing=2.4, fin_depth=0.35, glass_material=SG_MATERIALS[\"glass_curtain_blue\"])\n    add_sands_skypark(b)\n    # Operable podium main hotel entrance doors\n    for idx, tx in enumerate((-21.0, 0.0, 21.0)):\n        u = (tx + 31.0) / 62.0\n        dsl = wall_slot(b.storeys[0], \"front\", u, 0.15, 2.2, 3.2, \"door\")\n        b.attach_movable(\n            f\"mbs_lobby_door_{idx}\",\n            place_into(dsl, gm.translate(gm.box(2.2, 0.10, 3.2), (1.1, 0.08, 1.6))),\n            SG_MATERIALS[\"glass_clear\"],\n            joint_type=JointType.REVOLUTE,\n            origin=dsl.center,\n            axis=(0.0, 0.0, 1.0),\n            lower=0.0,\n            upper=1.5,\n            level=4,\n            semantic_class=\"door\",\n            storey_index=0,\n        )\n    b.add_elevator(xy=(0.0, 0.0), width=2.4, depth=2.4)\n    return b\n\n\ndef run_tests() -> TestReport:\n    ctx = TestContext(building)\n    ctx.expect_storeys(35)\n    ctx.expect_articulated(min_count=6)\n    ctx.expect_part_pattern(\"skypark_hull\")\n    ctx.expect_part_pattern(\"skypark_infinity_pool\")\n    return ctx.report()\n",
+      "spec": {
+        "site": {
+          "building_id": "marina_bay_sands",
+          "name": "Marina Bay Sands",
+          "district": "Marina Bay",
+          "address": "10 Bayfront Avenue, Singapore 018956",
+          "lat": 1.2834,
+          "lon": 103.8607,
+          "footprint": [
+            [
+              -31.0,
+              -11.0
+            ],
+            [
+              31.0,
+              -11.0
+            ],
+            [
+              31.0,
+              11.0
+            ],
+            [
+              -31.0,
+              11.0
+            ]
+          ],
+          "osm_id": "way/116800998",
+          "building_type": "Marina Bay Icon",
+          "front_edge": 0,
+          "rotation_deg": 0.0,
+          "tags": {
+            "building": "commercial",
+            "building:colour": "#c0bab2",
+            "building:levels": "57",
+            "building:material": "metal",
+            "building:min_level": "55",
+            "height": "207",
+            "image": "https://images.mapillary.com/8cV9byVHp0MI-66hk1tmtg/thumb-2048.jpg",
+            "layer": "3",
+            "mapillary": "298886978606661",
+            "min_height": "193",
+            "name": "SkyPark",
+            "name:en": "SkyPark",
+            "name:ko": "\uc2a4\uce74\uc774\ud30c\ud06c",
+            "start_date": "2010"
+          }
+        },
+        "zones": [
+          {
+            "name": "podium",
+            "polygon": [
+              [
+                -31.0,
+                -11.0
+              ],
+              [
+                31.0,
+                -11.0
+              ],
+              [
+                31.0,
+                11.0
+              ],
+              [
+                -31.0,
+                11.0
+              ]
+            ],
+            "z_min": 0.0,
+            "z_max": 8.0,
+            "role": "podium",
+            "roof_shape": "flat",
+            "roof_height": 0.0,
+            "surveyed": true
+          },
+          {
+            "name": "tower_1",
+            "polygon": [
+              [
+                -26.5,
+                -7.5
+              ],
+              [
+                -15.5,
+                -7.5
+              ],
+              [
+                -15.5,
+                7.5
+              ],
+              [
+                -26.5,
+                7.5
+              ]
+            ],
+            "z_min": 8.0,
+            "z_max": 52.0,
+            "role": "tower",
+            "roof_shape": "flat",
+            "roof_height": 0.0,
+            "surveyed": true
+          },
+          {
+            "name": "tower_2",
+            "polygon": [
+              [
+                -5.5,
+                -7.5
+              ],
+              [
+                5.5,
+                -7.5
+              ],
+              [
+                5.5,
+                7.5
+              ],
+              [
+                -5.5,
+                7.5
+              ]
+            ],
+            "z_min": 8.0,
+            "z_max": 52.0,
+            "role": "tower",
+            "roof_shape": "flat",
+            "roof_height": 0.0,
+            "surveyed": true
+          },
+          {
+            "name": "tower_3",
+            "polygon": [
+              [
+                15.5,
+                -7.5
+              ],
+              [
+                26.5,
+                -7.5
+              ],
+              [
+                26.5,
+                7.5
+              ],
+              [
+                15.5,
+                7.5
+              ]
+            ],
+            "z_min": 8.0,
+            "z_max": 52.0,
+            "role": "tower",
+            "roof_shape": "flat",
+            "roof_height": 0.0,
+            "surveyed": true
+          }
+        ],
+        "bands": [
+          {
+            "role": "podium",
+            "count": 2,
+            "height": 4.0,
+            "zone": "podium",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "shaft",
+            "count": 11,
+            "height": 4.0,
+            "zone": "tower_1",
+            "z_start": 8.0,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "shaft",
+            "count": 11,
+            "height": 4.0,
+            "zone": "tower_2",
+            "z_start": 8.0,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "shaft",
+            "count": 11,
+            "height": 4.0,
+            "zone": "tower_3",
+            "z_start": 8.0,
+            "wall_thickness": 0.28
+          }
+        ],
+        "evidence_summary": "Three sweeping sloped twin-leg hotel towers clad in glazed curtain walls and vertical solar fins, unified at the crown by the cantilevered boat-shaped Sands SkyPark deck with infinity pool and observation bow.",
+        "appearance_notes": "Three sweeping sloped twin-leg hotel towers clad in glazed curtain walls and vertical solar fins, unified at the crown by the cantilevered boat-shaped Sands SkyPark deck with infinity pool and observation bow.",
+        "source": "osm+onemap+gemini-4-neon-cli",
+        "revision_notes": []
+      }
+    },
+    {
+      "id": "artscience_museum",
+      "name": "ArtScience Museum",
+      "district": "Marina Bay",
+      "typology": "Marina Bay Icon",
+      "address": "6 Bayfront Avenue, Singapore 018974",
+      "lat": 1.2863,
+      "lon": 103.8593,
+      "osm_id": "way/827855854",
+      "summary": "Ten-petal lotus-inspired museum radiating asymmetrically upward from a circular water-lily reflecting pond plinth, with sculpted white curved gallery fingers, angled skylight tips, and operable glass entry doors.",
+      "storeys": 3,
+      "height_m": 12.0,
+      "footprint_m2": 1024.0,
+      "parts": 44,
+      "joints": 3,
+      "triangles": 1776,
+      "bytes_gz": 7813,
+      "shape_diversity_Db": 12.79,
+      "articulation_ok": 1.0,
+      "file": "models/artscience_museum.bld.json.gz",
+      "code": "\"\"\"ArtScience Museum (Marina Bay, Singapore).\"\"\"\nfrom __future__ import annotations\nimport math\nfrom pathlib import Path\nfrom bsdk_v4 import (\n    Building, JointType, SG_MATERIALS, TestContext, TestReport,\n    assemble, load_spec, place_into, wall_slot,\n)\nfrom bsdk_v4.kernel import geometry as gm\n\nHERE = Path(__file__).parent\n\n\ndef add_lotus_petals(b: Building) -> None:\n    \"\"\"Ten sculpted radiating lotus-petal shells with glazed skylight tips.\"\"\"\n    white = SG_MATERIALS[\"colonial_white\"]\n    glass = SG_MATERIALS[\"glass_curtain_blue\"]\n    pond = SG_MATERIALS[\"glass_curtain_emerald\"]\n    dark = SG_MATERIALS[\"granite_base\"]\n\n    # Circular lily pond plinth\n    b.attach(\"lily_pond_rim\", gm.translate(gm.cylinder(16.5, 0.8, sections=36, center=False), (0, 0, 0.0)), dark, level=4, semantic_class=\"slab\")\n    b.attach(\"lily_pond_water\", gm.translate(gm.cylinder(15.6, 0.85, sections=36, center=False), (0, 0, 0.02)), pond, level=4, semantic_class=\"window\")\n\n    # Central bowl base rising from pond\n    bowl = gm.translate(gm.frustum(7.2, 11.4, 7.0, sections=24, center=False), (0, 0, 0.8))\n    b.attach(\"lotus_core_bowl\", bowl, white, level=4, semantic_class=\"wall\")\n\n    # 10 asymmetric radiating lotus petals (varying heights & flare angles like Moshe Safdie's design)\n    petal_heights = [16.5, 21.0, 18.0, 23.0, 19.5, 22.0, 17.0, 20.5, 18.5, 16.0]\n    for i, ph in enumerate(petal_heights):\n        ang = 2.0 * math.pi * i / 10.0\n        # Curved tapered finger built by lofting 4 elliptical rings curving outward & upward\n        rings = []\n        for s in range(5):\n            t = s / 4.0\n            r_out = 5.4 + 9.2 * (t ** 1.15)\n            z = 4.2 + ph * (t ** 0.88)\n            rx = 2.6 * (1.0 - 0.55 * t)\n            ry = 2.1 * (1.0 - 0.52 * t)\n            ring = []\n            for k in range(10):\n                a = 2.0 * math.pi * k / 10.0\n                lx = rx * math.cos(a)\n                ly = r_out + ry * math.sin(a) * 0.65\n                lz = z + ry * math.sin(a) * 0.55\n                # rotate around Z by ang\n                wx = lx * math.cos(ang) - ly * math.sin(ang)\n                wy = lx * math.sin(ang) + ly * math.cos(ang)\n                ring.append((wx, wy, lz))\n            rings.append(ring)\n        petal_mesh = gm.loft(rings, closed_rings=True, cap_ends=True)\n        b.attach(f\"lotus_petal_{i}\", petal_mesh, white, level=4, semantic_class=\"roof\")\n\n        # Glazed skylight tip at top of each petal\n        tip_r = 5.4 + 9.4\n        tx = -tip_r * math.sin(ang)\n        ty = tip_r * math.cos(ang)\n        skylight = gm.rotate_z(gm.rotate_x(gm.box(2.2, 1.8, 0.14), 0.55), ang)\n        b.attach(f\"lotus_skylight_{i}\", gm.translate(skylight, (tx, ty, 4.2 + ph + 0.1)), glass, level=5, semantic_class=\"window\")\n\n\ndef build_building() -> Building:\n    b = assemble(load_spec(HERE / \"spec.json\"))\n    for st in b.storeys:\n        st.set_wall_material(SG_MATERIALS[\"colonial_white\"])\n    add_lotus_petals(b)\n    # Operable glazed gallery entrance doors\n    for idx, sgn in enumerate((-1.0, 1.0)):\n        dsl = wall_slot(b.storeys[0], \"front\", 0.5 + sgn * 0.08, 0.85, 1.4, 3.0, \"door\")\n        b.attach_movable(\n            f\"museum_entry_door_{idx}\",\n            place_into(dsl, gm.translate(gm.box(1.4, 0.08, 3.0), (-sgn * 0.7, 0.12, 1.5))),\n            SG_MATERIALS[\"glass_clear\"],\n            joint_type=JointType.REVOLUTE,\n            origin=dsl.center,\n            axis=(0.0, 0.0, 1.0),\n            lower=0.0 if sgn < 0 else -1.5,\n            upper=1.5 if sgn < 0 else 0.0,\n            level=4,\n            semantic_class=\"door\",\n            storey_index=0,\n        )\n    b.add_elevator(xy=(0.0, 0.0), width=2.2, depth=2.2)\n    return b\n\n\ndef run_tests() -> TestReport:\n    ctx = TestContext(building)\n    ctx.expect_storeys(3)\n    ctx.expect_articulated(min_count=3)\n    ctx.expect_part_pattern(\"lotus_petal\", min_count=10)\n    return ctx.report()\n",
+      "spec": {
+        "site": {
+          "building_id": "artscience_museum",
+          "name": "ArtScience Museum",
+          "district": "Marina Bay",
+          "address": "6 Bayfront Avenue, Singapore 018974",
+          "lat": 1.2863,
+          "lon": 103.8593,
+          "footprint": [
+            [
+              -16.0,
+              -16.0
+            ],
+            [
+              16.0,
+              -16.0
+            ],
+            [
+              16.0,
+              16.0
+            ],
+            [
+              -16.0,
+              16.0
+            ]
+          ],
+          "osm_id": "way/827855854",
+          "building_type": "Marina Bay Icon",
+          "front_edge": 0,
+          "rotation_deg": 0.0,
+          "tags": {
+            "building": "roof",
+            "building:colour": "#506674",
+            "building:levels": "1",
+            "building:material": "glass",
+            "building:part": "yes",
+            "height": "6",
+            "layer": "1",
+            "roof:colour": "#506674",
+            "roof:direction": "290",
+            "roof:material": "metal"
+          }
+        },
+        "zones": [
+          {
+            "name": "main",
+            "polygon": [
+              [
+                -7.0,
+                -7.0
+              ],
+              [
+                7.0,
+                -7.0
+              ],
+              [
+                7.0,
+                7.0
+              ],
+              [
+                -7.0,
+                7.0
+              ]
+            ],
+            "z_min": 0.0,
+            "z_max": 12.0,
+            "role": "main",
+            "roof_shape": "curved",
+            "roof_height": 12.0,
+            "surveyed": true
+          }
+        ],
+        "bands": [
+          {
+            "role": "base",
+            "count": 1,
+            "height": 4.5,
+            "zone": "main",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "shaft",
+            "count": 2,
+            "height": 3.75,
+            "zone": "main",
+            "z_start": null,
+            "wall_thickness": 0.28
+          }
+        ],
+        "evidence_summary": "Ten-petal lotus-inspired museum radiating asymmetrically upward from a circular water-lily reflecting pond plinth, with sculpted white curved gallery fingers, angled skylight tips, and operable glass entry doors.",
+        "appearance_notes": "Ten-petal lotus-inspired museum radiating asymmetrically upward from a circular water-lily reflecting pond plinth, with sculpted white curved gallery fingers, angled skylight tips, and operable glass entry doors.",
+        "source": "osm+onemap+gemini-4-neon-cli",
+        "revision_notes": []
+      }
+    },
+    {
+      "id": "esplanade",
+      "name": "Esplanade \u2013 Theatres on the Bay",
+      "district": "Marina Bay",
+      "typology": "Marina Bay Icon",
+      "address": "1 Esplanade Drive, Singapore 038981",
+      "lat": 1.2898,
+      "lon": 103.8558,
+      "osm_id": "way/97582570",
+      "summary": "Twin iconic rounded geodesic theatre domes clad in faceted triangular aluminium sun-shading spikes over tinted blue glass shells and a waterfront foyer podium.",
+      "storeys": 2,
+      "height_m": 9.6,
+      "footprint_m2": 1056.0,
+      "parts": 24,
+      "joints": 4,
+      "triangles": 4260,
+      "bytes_gz": 15520,
+      "shape_diversity_Db": 12.03,
+      "articulation_ok": 1.0,
+      "file": "models/esplanade.bld.json.gz",
+      "code": "\"\"\"Esplanade \u2013 Theatres on the Bay (Marina Bay, Singapore).\"\"\"\nfrom __future__ import annotations\nimport math\nfrom pathlib import Path\nfrom bsdk_v4 import (\n    Building, JointType, SG_MATERIALS, TestContext, TestReport,\n    assemble, load_spec, place_into, wall_slot,\n)\nfrom bsdk_v4.kernel import geometry as gm\nfrom sgcity.library import add_curtain_wall_system\n\nHERE = Path(__file__).parent\n\n\ndef add_durian_shells(b: Building) -> None:\n    \"\"\"Twin iconic geodesic rounded domes clad in triangular aluminium sunshading spikes.\"\"\"\n    glass = SG_MATERIALS[\"glass_curtain_blue\"]\n    silver = SG_MATERIALS[\"aluminum_silver\"]\n    z0 = 8.4\n\n    for idx, (cx, rx, ry, rz) in enumerate(((-10.5, 10.6, 9.6, 11.2), (10.5, 10.6, 9.6, 11.2))):\n        # Smooth ellipsoid glass inner shell\n        shell = gm.scale(gm.dome(1.0, 1.0, sections=22, rings=10), (rx, ry, rz))\n        b.attach(f\"esplanade_glass_dome_{idx}\", gm.translate(shell, (cx, 0.0, z0)), glass, level=4, semantic_class=\"roof\")\n\n        # Faceted triangular aluminium sun-shading durian spikes arranged in concentric rings\n        spikes = []\n        for r_idx in range(1, 7):\n            phi = (math.pi * 0.46) * (r_idx / 6.5)\n            n_seg = max(8, int(round(20 * math.cos(phi))))\n            for k in range(n_seg):\n                th = 2.0 * math.pi * (k + 0.5 * (r_idx % 2)) / n_seg\n                px = cx + rx * math.cos(phi) * math.cos(th)\n                py = ry * math.cos(phi) * math.sin(th)\n                pz = z0 + rz * math.sin(phi)\n                nx = math.cos(phi) * math.cos(th)\n                ny = math.cos(phi) * math.sin(th)\n                nz = math.sin(phi)\n                spike = gm.pyramid(1.75, 1.75, 1.05, top_scale=0.04)\n                # Orient +Z of pyramid along surface normal\n                tilt = math.acos(max(-1.0, min(1.0, nz)))\n                az = math.atan2(ny, nx)\n                spike = gm.rotate_y(spike, tilt)\n                spike = gm.rotate_z(spike, az)\n                spikes.append(gm.translate(spike, (px, py, pz)))\n        b.attach(f\"esplanade_durian_spikes_{idx}\", gm.merge(*spikes), silver, level=5, semantic_class=\"ornament\")\n\n\ndef build_building() -> Building:\n    b = assemble(load_spec(HERE / \"spec.json\"))\n    for st in b.storeys:\n        st.set_wall_material(SG_MATERIALS[\"granite_base\"])\n    add_curtain_wall_system(b, storeys=b.storeys, sides=(\"front\", \"right\", \"left\"), mullion_spacing=2.6, fin_depth=0.22)\n    add_durian_shells(b)\n    # Waterfront terrace canopy + operable concert foyer doors\n    for idx, u in enumerate((0.28, 0.50, 0.72)):\n        dsl = wall_slot(b.storeys[0], \"front\", u, 0.15, 1.8, 3.2, \"door\")\n        b.attach_movable(\n            f\"esplanade_foyer_door_{idx}\",\n            place_into(dsl, gm.translate(gm.box(1.8, 0.08, 3.2), (0.9, 0.14, 1.6))),\n            SG_MATERIALS[\"glass_clear\"],\n            joint_type=JointType.REVOLUTE,\n            origin=dsl.center,\n            axis=(0.0, 0.0, 1.0),\n            lower=0.0,\n            upper=1.5,\n            level=4,\n            semantic_class=\"door\",\n            storey_index=0,\n        )\n    return b\n\n\ndef run_tests() -> TestReport:\n    ctx = TestContext(building)\n    ctx.expect_storeys(2)\n    ctx.expect_articulated(min_count=3)\n    ctx.expect_part_pattern(\"esplanade_durian_spikes\", min_count=2)\n    return ctx.report()\n",
+      "spec": {
+        "site": {
+          "building_id": "esplanade",
+          "name": "Esplanade \u2013 Theatres on the Bay",
+          "district": "Marina Bay",
+          "address": "1 Esplanade Drive, Singapore 038981",
+          "lat": 1.2898,
+          "lon": 103.8558,
+          "footprint": [
+            [
+              -22.0,
+              -12.0
+            ],
+            [
+              22.0,
+              -12.0
+            ],
+            [
+              22.0,
+              12.0
+            ],
+            [
+              -22.0,
+              12.0
+            ]
+          ],
+          "osm_id": "way/97582570",
+          "building_type": "Marina Bay Icon",
+          "front_edge": 0,
+          "rotation_deg": 0.0,
+          "tags": {
+            "addr:city": "Singapore",
+            "addr:country": "SG",
+            "addr:housenumber": "8",
+            "addr:postcode": "039802",
+            "addr:street": "Raffles Avenue",
+            "amenity": "theatre",
+            "building": "yes",
+            "building:colour": "#ad9585",
+            "building:levels": "4",
+            "building:material": "brick",
+            "height": "13",
+            "name": "Esplanade Theatres on the Bay",
+            "name:ko": "\uc5d0\uc2a4\ud50c\ub77c\ub124\uc774\ub4dc \uadf9\uc7a5",
+            "name:zh": "\u6ff1\u6d77\u85dd\u8853\u4e2d\u5fc3",
+            "roof:colour": "#ad9585",
+            "start_date": "2002",
+            "website": "https://www.esplanade.com/",
+            "wheelchair": "yes",
+            "wikidata": "Q559113",
+            "wikimedia_commons": "Category:Esplanade - Theatres on the Bay",
+            "wikipedia": "en:Esplanade \u2013 Theatres on the Bay"
+          }
+        },
+        "zones": [
+          {
+            "name": "main",
+            "polygon": [
+              [
+                -22.0,
+                -12.0
+              ],
+              [
+                22.0,
+                -12.0
+              ],
+              [
+                22.0,
+                12.0
+              ],
+              [
+                -22.0,
+                12.0
+              ]
+            ],
+            "z_min": 0.0,
+            "z_max": 9.6,
+            "role": "podium",
+            "roof_shape": "dome",
+            "roof_height": 11.5,
+            "surveyed": true
+          }
+        ],
+        "bands": [
+          {
+            "role": "base",
+            "count": 1,
+            "height": 5.0,
+            "zone": "main",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "shaft",
+            "count": 1,
+            "height": 4.6,
+            "zone": "main",
+            "z_start": null,
+            "wall_thickness": 0.28
+          }
+        ],
+        "evidence_summary": "Twin iconic rounded geodesic theatre domes clad in faceted triangular aluminium sun-shading spikes over tinted blue glass shells and a waterfront foyer podium.",
+        "appearance_notes": "Twin iconic rounded geodesic theatre domes clad in faceted triangular aluminium sun-shading spikes over tinted blue glass shells and a waterfront foyer podium.",
+        "source": "osm+onemap+gemini-4-neon-cli",
+        "revision_notes": []
+      }
+    },
+    {
+      "id": "ocbc_centre",
+      "name": "OCBC Centre",
+      "district": "Downtown Core",
+      "typology": "CBD Tower",
+      "address": "65 Chulia Street, Singapore 049513",
+      "lat": 1.2852,
+      "lon": 103.8492,
+      "osm_id": "way/171999325",
+      "summary": "I.M. Pei's 52-storey Brutalist 'Calculator Building' with twin semicircular concrete structural end-cores suspending three cantilevered office mega-blocks separated by recessed structural transfer sky-gaps.",
+      "storeys": 14,
+      "height_m": 54.0,
+      "footprint_m2": 480.0,
+      "parts": 114,
+      "joints": 7,
+      "triangles": 6432,
+      "bytes_gz": 10126,
+      "shape_diversity_Db": 10.32,
+      "articulation_ok": 1.0,
+      "file": "models/ocbc_centre.bld.json.gz",
+      "code": "\"\"\"OCBC Centre \u2014 I.M. Pei's Brutalist 'Calculator Building' (Downtown Core, Singapore).\"\"\"\nfrom __future__ import annotations\nfrom pathlib import Path\nfrom bsdk_v4 import (\n    Building, JointType, SG_MATERIALS, TestContext, TestReport,\n    assemble, load_spec, place_into, wall_slot,\n)\nfrom bsdk_v4.kernel import geometry as gm\nfrom sgcity.library import add_curtain_wall_system, add_rooftop_water_tank\n\nHERE = Path(__file__).parent\n\n\ndef add_semicircular_cores(b: Building) -> None:\n    \"\"\"Twin monumental rounded-end Brutalist concrete structural cores supporting the 3 mega-blocks.\"\"\"\n    concrete = SG_MATERIALS[\"sandstone\"]\n    dark = SG_MATERIALS[\"steel_dark\"]\n    for idx, sx in enumerate((-15.0, 15.0)):\n        core = gm.translate(gm.cylinder(6.4, 56.0, sections=24, center=False), (sx, 0.0, 0.0))\n        b.attach(f\"ocbc_end_core_{idx}\", core, concrete, level=4, semantic_class=\"wall\")\n    # Recessed dark structural transfer beams between the 3 cantilevered mega-blocks\n    for idx, gz in enumerate((7.6, 22.8, 38.4)):\n        gap = gm.translate(gm.box(22.0, 9.6, 2.4), (0.0, 0.0, gz + 1.2))\n        b.attach(f\"ocbc_transfer_truss_{idx}\", gap, dark, level=4, semantic_class=\"wall\")\n\n\ndef build_building() -> Building:\n    b = assemble(load_spec(HERE / \"spec.json\"))\n    for st in b.storeys:\n        st.set_wall_material(SG_MATERIALS[\"sandstone\"])\n    add_semicircular_cores(b)\n    add_curtain_wall_system(\n        b,\n        storeys=[s for s in b.storeys if s.role in (\"shaft\", \"crown\")],\n        sides=(\"front\", \"back\"),\n        mullion_spacing=2.2,\n        fin_depth=0.42,\n        glass_material=SG_MATERIALS[\"glass_curtain_blue\"],\n        mullion_material=SG_MATERIALS[\"sandstone\"],\n    )\n    add_rooftop_water_tank(b, zone_name=\"block_3\", tank_count=2, tank_radius=1.4, with_solar=False)\n    for idx, sgn in enumerate((-1.0, 1.0)):\n        dsl = wall_slot(b.storeys[0], \"front\", 0.5 + sgn * 0.05, 0.15, 1.6, 3.0, \"door\")\n        b.attach_movable(\n            f\"ocbc_lobby_door_{idx}\",\n            place_into(dsl, gm.translate(gm.box(1.6, 0.10, 3.0), (-sgn * 0.8, 0.10, 1.5))),\n            SG_MATERIALS[\"glass_clear\"],\n            joint_type=JointType.REVOLUTE,\n            origin=dsl.center,\n            axis=(0.0, 0.0, 1.0),\n            lower=0.0 if sgn < 0 else -1.5,\n            upper=1.5 if sgn < 0 else 0.0,\n            level=4,\n            semantic_class=\"door\",\n            storey_index=0,\n        )\n    b.add_elevator(xy=(0.0, 0.0), width=2.6, depth=2.6)\n    return b\n\n\ndef run_tests() -> TestReport:\n    ctx = TestContext(building)\n    ctx.expect_storeys(14)\n    ctx.expect_articulated(min_count=4)\n    ctx.expect_part_pattern(\"ocbc_end_core\", min_count=2)\n    return ctx.report()\n",
+      "spec": {
+        "site": {
+          "building_id": "ocbc_centre",
+          "name": "OCBC Centre",
+          "district": "Downtown Core",
+          "address": "65 Chulia Street, Singapore 049513",
+          "lat": 1.2852,
+          "lon": 103.8492,
+          "footprint": [
+            [
+              -16.0,
+              -7.5
+            ],
+            [
+              16.0,
+              -7.5
+            ],
+            [
+              16.0,
+              7.5
+            ],
+            [
+              -16.0,
+              7.5
+            ]
+          ],
+          "osm_id": "way/171999325",
+          "building_type": "CBD Tower",
+          "front_edge": 0,
+          "rotation_deg": 0.0,
+          "tags": {
+            "addr:city": "Singapore",
+            "addr:country": "SG",
+            "addr:housenumber": "65",
+            "addr:postcode": "049513",
+            "addr:street": "Chulia Street",
+            "amenity": "bank",
+            "branch": "Centre",
+            "brand": "OCBC Bank",
+            "brand:en": "OCBC Bank",
+            "brand:wikidata": "Q2042423",
+            "brand:zh": "\u534e\u4fa8\u94f6\u884c",
+            "building": "yes",
+            "height": "16",
+            "name": "OCBC Bank",
+            "name:en": "OCBC Bank",
+            "name:zh": "\u534e\u4fa8\u94f6\u884c",
+            "start_date": "1976",
+            "wheelchair": "yes",
+            "wikidata": "Q2790093",
+            "wikipedia": "en:OCBC Centre"
+          }
+        },
+        "zones": [
+          {
+            "name": "podium",
+            "polygon": [
+              [
+                -16.0,
+                -7.5
+              ],
+              [
+                16.0,
+                -7.5
+              ],
+              [
+                16.0,
+                7.5
+              ],
+              [
+                -16.0,
+                7.5
+              ]
+            ],
+            "z_min": 0.0,
+            "z_max": 7.6,
+            "role": "podium",
+            "roof_shape": "flat",
+            "roof_height": 0.0,
+            "surveyed": true
+          },
+          {
+            "name": "block_1",
+            "polygon": [
+              [
+                -13.0,
+                -6.5
+              ],
+              [
+                13.0,
+                -6.5
+              ],
+              [
+                13.0,
+                6.5
+              ],
+              [
+                -13.0,
+                6.5
+              ]
+            ],
+            "z_min": 9.6,
+            "z_max": 22.8,
+            "role": "tower",
+            "roof_shape": "flat",
+            "roof_height": 0.0,
+            "surveyed": true
+          },
+          {
+            "name": "block_2",
+            "polygon": [
+              [
+                -13.0,
+                -6.5
+              ],
+              [
+                13.0,
+                -6.5
+              ],
+              [
+                13.0,
+                6.5
+              ],
+              [
+                -13.0,
+                6.5
+              ]
+            ],
+            "z_min": 25.2,
+            "z_max": 38.4,
+            "role": "tower",
+            "roof_shape": "flat",
+            "roof_height": 0.0,
+            "surveyed": true
+          },
+          {
+            "name": "block_3",
+            "polygon": [
+              [
+                -13.0,
+                -6.5
+              ],
+              [
+                13.0,
+                -6.5
+              ],
+              [
+                13.0,
+                6.5
+              ],
+              [
+                -13.0,
+                6.5
+              ]
+            ],
+            "z_min": 40.8,
+            "z_max": 54.0,
+            "role": "tower",
+            "roof_shape": "flat",
+            "roof_height": 0.0,
+            "surveyed": true
+          }
+        ],
+        "bands": [
+          {
+            "role": "base",
+            "count": 2,
+            "height": 3.8,
+            "zone": "podium",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "shaft",
+            "count": 4,
+            "height": 3.3,
+            "zone": "block_1",
+            "z_start": 9.6,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "shaft",
+            "count": 4,
+            "height": 3.3,
+            "zone": "block_2",
+            "z_start": 25.2,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "crown",
+            "count": 4,
+            "height": 3.3,
+            "zone": "block_3",
+            "z_start": 40.8,
+            "wall_thickness": 0.28
+          }
+        ],
+        "evidence_summary": "I.M. Pei's 52-storey Brutalist 'Calculator Building' with twin semicircular concrete structural end-cores suspending three cantilevered office mega-blocks separated by recessed structural transfer sky-gaps.",
+        "appearance_notes": "I.M. Pei's 52-storey Brutalist 'Calculator Building' with twin semicircular concrete structural end-cores suspending three cantilevered office mega-blocks separated by recessed structural transfer sky-gaps.",
+        "source": "osm+onemap+gemini-4-neon-cli",
+        "revision_notes": []
+      }
+    },
+    {
+      "id": "sultan_mosque",
+      "name": "Masjid Sultan",
+      "district": "Kampong Gelam",
+      "typology": "Cultural Landmark",
+      "address": "3 Muscat Street, Singapore 198833",
+      "lat": 1.3023,
+      "lon": 103.859,
+      "osm_id": "way/155990076",
+      "summary": "Indo-Saracenic Kampong Gelam sanctuary crowned by twin monumental golden onion domes on ringed drums, four corner minarets with balconies and cupolas, pointed arches, crenelated parapets, and operable timber sanctuary doors.",
+      "storeys": 3,
+      "height_m": 13.6,
+      "footprint_m2": 660.0,
+      "parts": 135,
+      "joints": 50,
+      "triangles": 23332,
+      "bytes_gz": 38446,
+      "shape_diversity_Db": 8.03,
+      "articulation_ok": 1.0,
+      "file": "models/sultan_mosque.bld.json.gz",
+      "code": "\"\"\"Masjid Sultan (Kampong Gelam, Singapore).\"\"\"\nfrom __future__ import annotations\nfrom pathlib import Path\nfrom bsdk_v4 import (\n    Building, JointType, SG_MATERIALS, TestContext, TestReport,\n    assemble, load_spec, place_into, roof_slot, wall_slot,\n)\nfrom bsdk_v4.kernel import geometry as gm\nfrom sgcity.library import add_bracketed_cornice, add_louvered_shutters\n\nHERE = Path(__file__).parent\n\n\ndef add_golden_onion_domes_and_minarets(b: Building) -> None:\n    \"\"\"Twin massive golden onion domes on ringed drums + four corner Indo-Saracenic minarets.\"\"\"\n    gold = SG_MATERIALS[\"gold_dome\"]\n    cream = SG_MATERIALS[\"colonial_cream\"]\n    dark = SG_MATERIALS[\"steel_dark\"]\n    rsl = roof_slot(b)\n    cx, cy, z0 = rsl.center\n\n    # Twin primary golden onion domes\n    for idx, dx in enumerate((-6.8, 6.8)):\n        drum = gm.translate(gm.cylinder(4.8, 2.8, sections=24, center=False), (cx + dx, cy, z0))\n        bottle_ring = gm.translate(gm.torus(4.95, 0.34, major_sections=28, minor_sections=10), (cx + dx, cy, z0 + 2.8))\n        onion = gm.translate(gm.dome(5.0, 6.8, sections=28, rings=14, onion_factor=0.38), (cx + dx, cy, z0 + 2.9))\n        finial = gm.translate(gm.cylinder(0.14, 2.2, sections=10, center=False), (cx + dx, cy, z0 + 10.2))\n        b.attach(f\"sultan_drum_{idx}\", drum, cream, level=4, semantic_class=\"roof\")\n        b.attach(f\"sultan_bottle_ring_{idx}\", bottle_ring, dark, level=5, semantic_class=\"ornament\")\n        b.attach(f\"sultan_gold_dome_{idx}\", gm.merge(onion, finial), gold, level=4, semantic_class=\"roof\")\n\n    # Four corner minarets with tiered balconies & golden cupolas\n    for idx, (mx, my) in enumerate(((-14.2, -10.2), (14.2, -10.2), (14.2, 10.2), (-14.2, 10.2))):\n        shaft = gm.translate(gm.cylinder(1.15, z0 + 8.2, sections=16, center=False), (mx, my, 0.0))\n        bal1 = gm.translate(gm.cylinder(1.75, 0.55, sections=16, center=False), (mx, my, z0 + 2.4))\n        bal2 = gm.translate(gm.cylinder(1.55, 0.50, sections=16, center=False), (mx, my, z0 + 6.4))\n        cap = gm.translate(gm.dome(1.28, 2.4, sections=16, rings=8, onion_factor=0.35), (mx, my, z0 + 8.2))\n        b.attach(f\"minaret_shaft_{idx}\", gm.merge(shaft, bal1, bal2), cream, level=4, semantic_class=\"column_arch\")\n        b.attach(f\"minaret_cupola_{idx}\", cap, gold, level=4, semantic_class=\"roof\")\n\n    # Crenelated Islamic parapet merlons along front & back roofline\n    merlons = []\n    for x in range(-12, 13, 2):\n        for sy in (-10.9, 10.9):\n            merlons.append(gm.translate(gm.pyramid(0.95, 0.45, 1.05, top_scale=0.15), (float(x), sy, z0)))\n    b.attach(\"mosque_crenelations\", gm.merge(*merlons), cream, level=5, semantic_class=\"parapet\")\n\n\ndef build_building() -> Building:\n    b = assemble(load_spec(HERE / \"spec.json\"))\n    for st in b.storeys:\n        st.set_wall_material(SG_MATERIALS[\"colonial_cream\"])\n    add_golden_onion_domes_and_minarets(b)\n    add_louvered_shutters(b, storeys=b.storeys[1:], side=\"front\", bays=7, with_fanlight=True, shutter_material=SG_MATERIALS[\"shutter_green\"])\n    add_louvered_shutters(b, storeys=b.storeys[1:], side=\"right\", bays=5, with_fanlight=True, shutter_material=SG_MATERIALS[\"shutter_green\"], name_prefix=\"side_win\")\n    add_bracketed_cornice(b, storey=b.storeys[-1], side=\"all\", projection=0.45, bracket_count=14, material=SG_MATERIALS[\"colonial_cream\"])\n    # Twin carved sanctuary doors\n    for idx, sgn in enumerate((-1.0, 1.0)):\n        dsl = wall_slot(b.storeys[0], \"front\", 0.5 + sgn * 0.045, 0.15, 1.35, 3.4, \"door\")\n        b.attach_movable(\n            f\"mosque_sanctuary_door_{idx}\",\n            place_into(dsl, gm.translate(gm.box(1.35, 0.12, 3.4), (-sgn * 0.68, 0.08, 1.7))),\n            SG_MATERIALS[\"teak_wood\"],\n            joint_type=JointType.REVOLUTE,\n            origin=dsl.center,\n            axis=(0.0, 0.0, 1.0),\n            lower=0.0 if sgn < 0 else -1.5,\n            upper=1.5 if sgn < 0 else 0.0,\n            level=4,\n            semantic_class=\"door\",\n            storey_index=0,\n        )\n    return b\n\n\ndef run_tests() -> TestReport:\n    ctx = TestContext(building)\n    ctx.expect_storeys(3)\n    ctx.expect_articulated(min_count=12)\n    ctx.expect_part_pattern(\"sultan_gold_dome\", min_count=2)\n    ctx.expect_part_pattern(\"minaret_cupola\", min_count=4)\n    return ctx.report()\n",
+      "spec": {
+        "site": {
+          "building_id": "sultan_mosque",
+          "name": "Masjid Sultan",
+          "district": "Kampong Gelam",
+          "address": "3 Muscat Street, Singapore 198833",
+          "lat": 1.3023,
+          "lon": 103.859,
+          "footprint": [
+            [
+              -15.0,
+              -11.0
+            ],
+            [
+              15.0,
+              -11.0
+            ],
+            [
+              15.0,
+              11.0
+            ],
+            [
+              -15.0,
+              11.0
+            ]
+          ],
+          "osm_id": "way/155990076",
+          "building_type": "Cultural Landmark",
+          "front_edge": 0,
+          "rotation_deg": 0.0,
+          "tags": {
+            "addr:city": "Singapore",
+            "addr:country": "SG",
+            "addr:housenumber": "3",
+            "addr:postcode": "198833",
+            "addr:street": "Muscat Street",
+            "amenity": "place_of_worship",
+            "building": "yes",
+            "check_date": "2026-11-22",
+            "check_date:opening_hours": "2026-11-22",
+            "denomination": "sunni",
+            "image": "https://images.mapillary.com/XTxFCH9Y3D5cuF-1eyhCjg/thumb-2048.jpg",
+            "mapillary": "489742402477892",
+            "name": "Masjid Sultan",
+            "name:ja": "\u30b5\u30eb\u30bf\u30f3\u30e2\u30b9\u30af",
+            "name:ko": "\uc220\ud0c4 \ubaa8\uc2a4\ud06c",
+            "name:ms": "Masjid Sultan",
+            "name:zh": "\u82cf\u4e39\u56de\u6559\u5802",
+            "opening_hours": "Mo-Th 10:00-12:00, 14:00-16:00; Sa-Su 10:00-12:00, 14:00-16:00",
+            "operator": "Majlis Ugama Islam Singapura",
+            "operator:wikidata": "Q6738012",
+            "phone": "+65 6293 4405",
+            "religion": "muslim",
+            "start_date": "1932",
+            "wheelchair": "yes",
+            "wikidata": "Q1907146",
+            "wikimedia_commons": "Category:Masjid Sultan",
+            "wikipedia": "en:Sultan Mosque"
+          }
+        },
+        "zones": [
+          {
+            "name": "main",
+            "polygon": [
+              [
+                -15.0,
+                -11.0
+              ],
+              [
+                15.0,
+                -11.0
+              ],
+              [
+                15.0,
+                11.0
+              ],
+              [
+                -15.0,
+                11.0
+              ]
+            ],
+            "z_min": 0.0,
+            "z_max": 13.6,
+            "role": "main",
+            "roof_shape": "dome",
+            "roof_height": 11.0,
+            "surveyed": true
+          }
+        ],
+        "bands": [
+          {
+            "role": "base",
+            "count": 1,
+            "height": 5.2,
+            "zone": "main",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "shaft",
+            "count": 2,
+            "height": 4.2,
+            "zone": "main",
+            "z_start": null,
+            "wall_thickness": 0.28
+          }
+        ],
+        "evidence_summary": "Indo-Saracenic Kampong Gelam sanctuary crowned by twin monumental golden onion domes on ringed drums, four corner minarets with balconies and cupolas, pointed arches, crenelated parapets, and operable timber sanctuary doors.",
+        "appearance_notes": "Indo-Saracenic Kampong Gelam sanctuary crowned by twin monumental golden onion domes on ringed drums, four corner minarets with balconies and cupolas, pointed arches, crenelated parapets, and operable timber sanctuary doors.",
+        "source": "osm+onemap+gemini-4-neon-cli",
+        "revision_notes": []
+      }
+    },
+    {
+      "id": "sri_mariamman",
+      "name": "Sri Mariamman Temple",
+      "district": "Chinatown",
+      "typology": "Cultural Landmark",
+      "address": "244 South Bridge Road, Singapore 058793",
+      "lat": 1.2827,
+      "lon": 103.8452,
+      "osm_id": "way/300380459",
+      "summary": "Singapore's oldest Hindu temple featuring its six-tiered polychrome Dravidian gopuram tower topped by a barrel-vaulted roof and five golden kalasam finials, colonnaded compound wall, mandapa hall, and carved timber gates.",
+      "storeys": 4,
+      "height_m": 10.0,
+      "footprint_m2": 660.0,
+      "parts": 40,
+      "joints": 2,
+      "triangles": 1336,
+      "bytes_gz": 6755,
+      "shape_diversity_Db": 20.02,
+      "articulation_ok": 1.0,
+      "file": "models/sri_mariamman.bld.json.gz",
+      "code": "\"\"\"Sri Mariamman Temple (Chinatown, Singapore).\"\"\"\nfrom __future__ import annotations\nfrom pathlib import Path\nfrom bsdk_v4 import (\n    Building, JointType, SG_MATERIALS, TestContext, TestReport,\n    assemble, load_spec, place_into, wall_slot,\n)\nfrom bsdk_v4.kernel import geometry as gm\n\nHERE = Path(__file__).parent\n\n\ndef add_dravidian_gopuram(b: Building) -> None:\n    \"\"\"Iconic 6-tiered polychrome South Indian Dravidian gopuram entrance tower.\"\"\"\n    cx, cy = 0.0, -11.5\n    tier_mats = [\n        SG_MATERIALS[\"shophouse_ochre\"],\n        SG_MATERIALS[\"shophouse_pink\"],\n        SG_MATERIALS[\"shophouse_teal\"],\n        SG_MATERIALS[\"shophouse_blue\"],\n        SG_MATERIALS[\"hdb_terracotta_band\"],\n        SG_MATERIALS[\"gold_dome\"],\n    ]\n    z = 5.4\n    for t in range(6):\n        w = 8.4 - t * 0.92\n        d = 5.2 - t * 0.56\n        h = 1.95\n        tier = gm.translate(gm.pyramid(w, d, h, top_scale=0.88), (cx, cy, z))\n        cornice = gm.translate(gm.box(w + 0.36, d + 0.32, 0.24), (cx, cy, z + h - 0.1))\n        b.attach(f\"gopuram_tier_{t}\", gm.merge(tier, cornice), tier_mats[t], level=4, semantic_class=\"ornament\")\n        # Miniature kudu shrine niches along front of tier\n        niches = [\n            gm.translate(gm.box(0.55, 0.32, 0.95), (cx + (-w * 0.34 + k * (w * 0.68 / 3.0)), cy - d * 0.48, z + h * 0.45))\n            for k in range(4)\n        ]\n        b.attach(f\"gopuram_niches_{t}\", gm.merge(*niches), SG_MATERIALS[\"colonial_white\"], level=5, semantic_class=\"ornament\")\n        z += h\n    # Barrel-vaulted sala crown + 5 golden kalasam finials\n    sala = gm.rotate_y(gm.cylinder(1.15, 3.6, sections=16, center=True), 1.5708)\n    b.attach(\"gopuram_sala_crown\", gm.translate(sala, (cx, cy, z + 0.55)), SG_MATERIALS[\"gold_dome\"], level=4, semantic_class=\"roof\")\n    kalasams = [\n        gm.translate(gm.cone(0.18, 0.95, sections=10), (cx - 1.4 + k * 0.7, cy, z + 1.65))\n        for k in range(5)\n    ]\n    b.attach(\"gopuram_kalasams\", gm.merge(*kalasams), SG_MATERIALS[\"gold_dome\"], level=5, semantic_class=\"ornament\")\n\n\ndef build_building() -> Building:\n    b = assemble(load_spec(HERE / \"spec.json\"))\n    for st in b.storeys:\n        st.set_wall_material(SG_MATERIALS[\"colonial_cream\"])\n    add_dravidian_gopuram(b)\n    # Compound wall terracotta-and-white stripes + inner sanctum dome\n    b.attach(\"sanctum_vimana_dome\", gm.translate(gm.dome(3.4, 4.2, sections=20, rings=10), (0.0, 4.0, 8.8)), SG_MATERIALS[\"gold_dome\"], level=4, semantic_class=\"roof\")\n    # Carved double wooden temple gates with revolute joints\n    st_g = b.storeys_by_zone(\"gopuram_base\")[0]\n    st_g.carve_opening(\"front\", 0.5, 0.1, 3.2, 3.8)\n    for idx, sgn in enumerate((-1.0, 1.0)):\n        dsl = wall_slot(st_g, \"front\", 0.5 + sgn * 0.18, 0.15, 1.55, 3.7, \"door\")\n        b.attach_movable(\n            f\"temple_gate_{idx}\",\n            place_into(dsl, gm.translate(gm.box(1.55, 0.14, 3.7), (-sgn * 0.78, 0.08, 1.85))),\n            SG_MATERIALS[\"teak_wood\"],\n            joint_type=JointType.REVOLUTE,\n            origin=dsl.center,\n            axis=(0.0, 0.0, 1.0),\n            lower=0.0 if sgn < 0 else -1.6,\n            upper=1.6 if sgn < 0 else 0.0,\n            level=4,\n            semantic_class=\"door\",\n            storey_index=st_g.index,\n        )\n    return b\n\n\ndef run_tests() -> TestReport:\n    ctx = TestContext(building)\n    ctx.expect_storeys(4)\n    ctx.expect_articulated(min_count=2)\n    ctx.expect_part_pattern(\"gopuram_tier\", min_count=6)\n    return ctx.report()\n",
+      "spec": {
+        "site": {
+          "building_id": "sri_mariamman",
+          "name": "Sri Mariamman Temple",
+          "district": "Chinatown",
+          "address": "244 South Bridge Road, Singapore 058793",
+          "lat": 1.2827,
+          "lon": 103.8452,
+          "footprint": [
+            [
+              -11.0,
+              -15.0
+            ],
+            [
+              11.0,
+              -15.0
+            ],
+            [
+              11.0,
+              15.0
+            ],
+            [
+              -11.0,
+              15.0
+            ]
+          ],
+          "osm_id": "way/300380459",
+          "building_type": "Cultural Landmark",
+          "front_edge": 0,
+          "rotation_deg": 0.0,
+          "tags": {
+            "addr:city": "Singapore",
+            "addr:country": "SG",
+            "addr:housenumber": "244",
+            "addr:postcode": "058793",
+            "addr:street": "South Bridge Road",
+            "air_conditioning": "no",
+            "amenity": "place_of_worship",
+            "building": "temple",
+            "building:levels": "2",
+            "height": "10",
+            "image": "https://images.mapillary.com/G32xz0SNTXadgj3A5eKC6A/thumb-2048.jpg",
+            "is_in:country": "Singapore",
+            "is_in:country_code": "SG",
+            "mapillary": "490453782073663",
+            "name": "Sri Mariamman Temple",
+            "name:en": "Sri Mariamman Temple",
+            "name:fi": "Sri Mariammanin temppeli",
+            "name:hi": "\u0936\u094d\u0930\u0940 \u092e\u0930\u093f\u0905\u092e\u094d\u092e\u0928 \u092e\u0902\u0926\u093f\u0930, \u0938\u093f\u0902\u0917\u093e\u092a\u0941\u0930",
+            "name:ja": "\u30b9\u30ea\u30fb\u30de\u30ea\u30a2\u30de\u30f3\u5bfa\u9662",
+            "name:ko": "\uc2a4\ub9ac \ub9c8\ub9ac\uc554\ub9cc \uc0ac\uc6d0",
+            "name:nl": "Sri Mariammantempel",
+            "name:ru": "\u0428\u0440\u0438 \u041c\u0430\u0440\u0438\u0430\u043c\u043c\u0430\u043d",
+            "name:ta": "\u0b9a\u0bbf\u0b99\u0bcd\u0b95\u0baa\u0bcd\u0baa\u0bc2\u0bb0\u0bcd \u0bae\u0b95\u0bbe \u0bae\u0bbe\u0bb0\u0bbf\u0baf\u0bae\u0bcd\u0bae\u0ba9\u0bcd \u0b95\u0bcb\u0baf\u0bbf\u0bb2\u0bcd",
+            "name:zh": "\u9a6c\u91cc\u5b89\u66fc\u5e99",
+            "opening_hours": "Mo-Su 06:00-12:00; Mo-Su 18:00-21:00",
+            "phone": "+65 6223 4064",
+            "religion": "hindu",
+            "start_date": "1843",
+            "wheelchair": "limited",
+            "wikidata": "Q2428845",
+            "wikipedia": "en:Sri Mariamman Temple, Singapore"
+          }
+        },
+        "zones": [
+          {
+            "name": "sanctum",
+            "polygon": [
+              [
+                -9.0,
+                -9.0
+              ],
+              [
+                9.0,
+                -9.0
+              ],
+              [
+                9.0,
+                13.0
+              ],
+              [
+                -9.0,
+                13.0
+              ]
+            ],
+            "z_min": 0.0,
+            "z_max": 8.8,
+            "role": "main",
+            "roof_shape": "flat",
+            "roof_height": 0.0,
+            "surveyed": true
+          },
+          {
+            "name": "gopuram_base",
+            "polygon": [
+              [
+                -4.3,
+                -14.3
+              ],
+              [
+                4.3,
+                -14.3
+              ],
+              [
+                4.3,
+                -8.7
+              ],
+              [
+                -4.3,
+                -8.7
+              ]
+            ],
+            "z_min": 0.0,
+            "z_max": 10.0,
+            "role": "tower",
+            "roof_shape": "flat",
+            "roof_height": 0.0,
+            "surveyed": true
+          }
+        ],
+        "bands": [
+          {
+            "role": "base",
+            "count": 1,
+            "height": 4.8,
+            "zone": "sanctum",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "crown",
+            "count": 1,
+            "height": 4.0,
+            "zone": "sanctum",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "base",
+            "count": 2,
+            "height": 5.0,
+            "zone": "gopuram_base",
+            "z_start": null,
+            "wall_thickness": 0.28
+          }
+        ],
+        "evidence_summary": "Singapore's oldest Hindu temple featuring its six-tiered polychrome Dravidian gopuram tower topped by a barrel-vaulted roof and five golden kalasam finials, colonnaded compound wall, mandapa hall, and carved timber gates.",
+        "appearance_notes": "Singapore's oldest Hindu temple featuring its six-tiered polychrome Dravidian gopuram tower topped by a barrel-vaulted roof and five golden kalasam finials, colonnaded compound wall, mandapa hall, and carved timber gates.",
+        "source": "osm+onemap+gemini-4-neon-cli",
+        "revision_notes": []
+      }
+    },
+    {
+      "id": "peoples_park_complex",
+      "name": "People's Park Complex",
+      "district": "Chinatown",
+      "typology": "Brutalist Modernist",
+      "address": "1 Park Road, Singapore 059108",
+      "lat": 1.2842,
+      "lon": 103.8424,
+      "osm_id": "way/44414589",
+      "summary": "Iconic ochre-yellow and green Brutalist mixed-use megastructure combining a wide 4-storey bustling podium and skylight atrium with a slender 20-storey residential slab, external lift cores, deep sunshades, and rooftop water tanks.",
+      "storeys": 14,
+      "height_m": 46.4,
+      "footprint_m2": 912.0,
+      "parts": 183,
+      "joints": 61,
+      "triangles": 7440,
+      "bytes_gz": 14193,
+      "shape_diversity_Db": 15.58,
+      "articulation_ok": 1.0,
+      "file": "models/peoples_park_complex.bld.json.gz",
+      "code": "\"\"\"People's Park Complex (Chinatown, Singapore).\"\"\"\nfrom __future__ import annotations\nfrom pathlib import Path\nfrom bsdk_v4 import (\n    Building, JointType, SG_MATERIALS, TestContext, TestReport,\n    assemble, load_spec, place_into, wall_slot,\n)\nfrom bsdk_v4.kernel import geometry as gm\nfrom sgcity.library import (\n    add_ac_ledge, add_hdb_corridor, add_rooftop_water_tank, add_tropical_sunshade,\n)\n\nHERE = Path(__file__).parent\n\n\ndef build_building() -> Building:\n    b = assemble(load_spec(HERE / \"spec.json\"))\n    for st in b.storeys_by_zone(\"podium\"):\n        st.set_wall_material(SG_MATERIALS[\"shophouse_ochre\"])\n    for st in b.storeys_by_zone(\"slab_tower\"):\n        st.set_wall_material(SG_MATERIALS[\"shophouse_ochre\"])\n\n    tower_sts = b.storeys_by_zone(\"slab_tower\")\n    podium_sts = b.storeys_by_zone(\"podium\")\n    add_tropical_sunshade(b, storeys=podium_sts[1:], side=\"front\", bays=8, projection=0.95, material=SG_MATERIALS[\"shutter_green\"], name_prefix=\"podium_hood\")\n    add_hdb_corridor(b, storeys=tower_sts, side=\"front\", corridor_depth=1.55, units_per_floor=6, parapet_material=SG_MATERIALS[\"shophouse_ochre\"], accent_material=SG_MATERIALS[\"shutter_green\"], name_prefix=\"ppc_balcony\")\n    add_ac_ledge(b, storeys=tower_sts[::2], side=\"back\", u_positions=(0.2, 0.5, 0.8))\n    add_rooftop_water_tank(b, zone_name=\"slab_tower\", tank_count=2, tank_radius=1.5, with_solar=False)\n\n    # Expressive Brutalist external lift cores on the slab tower flanks\n    for idx, sx in enumerate((-17.2, 17.2)):\n        core = gm.translate(gm.box(2.8, 4.2, 34.5), (sx, 4.0, 14.4 + 17.25))\n        b.attach(f\"ppc_external_core_{idx}\", core, SG_MATERIALS[\"brutalist_concrete\"], level=4, semantic_class=\"wall\")\n    # Podium skylight atrium roof\n    b.attach(\"ppc_atrium_skylight\", gm.translate(gm.pyramid(18.0, 7.2, 2.4, top_scale=0.35), (0.0, -5.5, 14.4)), SG_MATERIALS[\"glass_curtain_blue\"], level=4, semantic_class=\"roof\")\n    b.add_elevator(xy=(0.0, 4.0), width=2.4, depth=2.4)\n    return b\n\n\ndef run_tests() -> TestReport:\n    ctx = TestContext(building)\n    ctx.expect_storeys(14)\n    ctx.expect_articulated(min_count=10)\n    ctx.expect_part_pattern(\"ppc_external_core\", min_count=2)\n    return ctx.report()\n",
+      "spec": {
+        "site": {
+          "building_id": "peoples_park_complex",
+          "name": "People's Park Complex",
+          "district": "Chinatown",
+          "address": "1 Park Road, Singapore 059108",
+          "lat": 1.2842,
+          "lon": 103.8424,
+          "footprint": [
+            [
+              -19.0,
+              -12.0
+            ],
+            [
+              19.0,
+              -12.0
+            ],
+            [
+              19.0,
+              12.0
+            ],
+            [
+              -19.0,
+              12.0
+            ]
+          ],
+          "osm_id": "way/44414589",
+          "building_type": "Brutalist Modernist",
+          "front_edge": 0,
+          "rotation_deg": 0.0,
+          "tags": {
+            "addr:city": "Singapore",
+            "addr:country": "SG",
+            "addr:postcode": "059108",
+            "building": "yes",
+            "height": "25",
+            "name": "People's Park Complex",
+            "name:zh": "\u73cd\u73e0\u574a",
+            "roof:colour": "#666633",
+            "start_date": "1973",
+            "wikidata": "Q7165657",
+            "wikimedia_commons": "Category:People's_Park_Complex",
+            "wikipedia": "en:People's Park Complex"
+          }
+        },
+        "zones": [
+          {
+            "name": "podium",
+            "polygon": [
+              [
+                -19.0,
+                -12.0
+              ],
+              [
+                19.0,
+                -12.0
+              ],
+              [
+                19.0,
+                12.0
+              ],
+              [
+                -19.0,
+                12.0
+              ]
+            ],
+            "z_min": 0.0,
+            "z_max": 14.4,
+            "role": "podium",
+            "roof_shape": "flat",
+            "roof_height": 0.0,
+            "surveyed": true
+          },
+          {
+            "name": "slab_tower",
+            "polygon": [
+              [
+                -16.0,
+                -1.25
+              ],
+              [
+                16.0,
+                -1.25
+              ],
+              [
+                16.0,
+                9.25
+              ],
+              [
+                -16.0,
+                9.25
+              ]
+            ],
+            "z_min": 14.4,
+            "z_max": 46.4,
+            "role": "tower",
+            "roof_shape": "flat",
+            "roof_height": 0.0,
+            "surveyed": true
+          }
+        ],
+        "bands": [
+          {
+            "role": "podium",
+            "count": 4,
+            "height": 3.6,
+            "zone": "podium",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "shaft",
+            "count": 9,
+            "height": 3.2,
+            "zone": "slab_tower",
+            "z_start": 14.4,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "crown",
+            "count": 1,
+            "height": 3.2,
+            "zone": "slab_tower",
+            "z_start": null,
+            "wall_thickness": 0.28
+          }
+        ],
+        "evidence_summary": "Iconic ochre-yellow and green Brutalist mixed-use megastructure combining a wide 4-storey bustling podium and skylight atrium with a slender 20-storey residential slab, external lift cores, deep sunshades, and rooftop water tanks.",
+        "appearance_notes": "Iconic ochre-yellow and green Brutalist mixed-use megastructure combining a wide 4-storey bustling podium and skylight atrium with a slender 20-storey residential slab, external lift cores, deep sunshades, and rooftop water tanks.",
+        "source": "osm+onemap+gemini-4-neon-cli",
+        "revision_notes": []
+      }
+    },
+    {
+      "id": "pinnacle_duxton",
+      "name": "The Pinnacle@Duxton",
+      "district": "Tanjong Pagar / Duxton",
+      "typology": "HDB Heartland",
+      "address": "1A\u20131G Cantonment Road, Singapore 085101",
+      "lat": 1.2768,
+      "lon": 103.8414,
+      "osm_id": "way/97585684",
+      "summary": "Landmark high-rise HDB public housing estate featuring linked slender towers with deep rhythmic bay-window grids, recessed balconies, and two dramatic cantilevered landscaped skybridges at mid-height and roof crown.",
+      "storeys": 48,
+      "height_m": 52.8,
+      "footprint_m2": 644.0,
+      "parts": 388,
+      "joints": 18,
+      "triangles": 17592,
+      "bytes_gz": 16761,
+      "shape_diversity_Db": 8.03,
+      "articulation_ok": 1.0,
+      "file": "models/pinnacle_duxton.bld.json.gz",
+      "code": "\"\"\"The Pinnacle@Duxton (Tanjong Pagar / Duxton, Singapore).\"\"\"\nfrom __future__ import annotations\nfrom pathlib import Path\nfrom bsdk_v4 import (\n    Building, SG_MATERIALS, TestContext, TestReport,\n    assemble, load_spec,\n)\nfrom bsdk_v4.kernel import geometry as gm\nfrom sgcity.library import (\n    add_ac_ledge, add_curtain_wall_system, add_hdb_void_deck, add_tropical_sunshade,\n)\n\nHERE = Path(__file__).parent\n\n\ndef add_duxton_skybridges(b: Building) -> None:\n    \"\"\"Iconic 26th-storey and 50th-storey cantilevered landscaped skybridges.\"\"\"\n    concrete = SG_MATERIALS[\"hdb_concrete\"]\n    dark = SG_MATERIALS[\"steel_dark\"]\n    foliage = SG_MATERIALS[\"foliage_green\"]\n    for label, z_br in ((\"mid_26f\", 27.2), (\"crown_50f\", 52.8)):\n        deck = gm.translate(gm.box(46.0, 9.5, 1.4), (0.0, 0.0, z_br + 0.7))\n        rail_f = gm.translate(gm.box(46.0, 0.16, 1.25), (0.0, -4.65, z_br + 1.9))\n        rail_b = gm.translate(gm.box(46.0, 0.16, 1.25), (0.0, 4.65, z_br + 1.9))\n        b.attach(f\"skybridge_deck_{label}\", deck, concrete, level=4, semantic_class=\"balcony\")\n        b.attach(f\"skybridge_rail_{label}\", gm.merge(rail_f, rail_b), dark, level=4, semantic_class=\"balcony\")\n        # Sky-garden planter trees along bridge\n        trees = [\n            gm.translate(gm.scale(gm.icosphere(1.6, subdivisions=1), (1.0, 1.0, 0.6)), (x, 0.0, z_br + 2.5))\n            for x in (-12.0, -8.2, 8.2, 12.0)\n        ]\n        b.attach(f\"skybridge_garden_{label}\", gm.merge(*trees), foliage, level=5, semantic_class=\"ornament\")\n\n\ndef build_building() -> Building:\n    b = assemble(load_spec(HERE / \"spec.json\"))\n    for st in b.storeys:\n        st.set_wall_material(SG_MATERIALS[\"hdb_concrete\"])\n    add_hdb_void_deck(b, column_spacing=4.2, column_size=0.55, lobby_width=3.8, accent_material=SG_MATERIALS[\"hdb_terracotta_band\"])\n    for zn in (\"tower_a\", \"tower_b\", \"tower_c\"):\n        sts = b.storeys_by_zone(zn)\n        sts[0].set_open_void_deck(True)\n        add_curtain_wall_system(b, storeys=sts[1:], sides=(\"front\", \"back\"), mullion_spacing=2.2, fin_depth=0.32, glass_material=SG_MATERIALS[\"glass_curtain_emerald\"], mullion_material=SG_MATERIALS[\"steel_dark\"], name_prefix=f\"{zn}_cw\")\n        add_tropical_sunshade(b, storeys=sts[2::3], side=\"front\", bays=3, projection=0.85, material=SG_MATERIALS[\"hdb_terracotta_band\"], name_prefix=f\"{zn}_hood\")\n        add_ac_ledge(b, storeys=sts[2::4], side=\"back\", u_positions=(0.3, 0.7), name_prefix=f\"{zn}_ac\")\n    add_duxton_skybridges(b)\n    b.add_elevator(xy=(0.0, 0.0), width=2.2, depth=2.2)\n    return b\n\n\ndef run_tests() -> TestReport:\n    ctx = TestContext(building)\n    ctx.expect_storeys(48)\n    ctx.expect_articulated(min_count=8)\n    ctx.expect_part_pattern(\"skybridge_deck\", min_count=2)\n    return ctx.report()\n",
+      "spec": {
+        "site": {
+          "building_id": "pinnacle_duxton",
+          "name": "The Pinnacle@Duxton",
+          "district": "Tanjong Pagar / Duxton",
+          "address": "1A\u20131G Cantonment Road, Singapore 085101",
+          "lat": 1.2768,
+          "lon": 103.8414,
+          "footprint": [
+            [
+              -23.0,
+              -7.0
+            ],
+            [
+              23.0,
+              -7.0
+            ],
+            [
+              23.0,
+              7.0
+            ],
+            [
+              -23.0,
+              7.0
+            ]
+          ],
+          "osm_id": "way/97585684",
+          "building_type": "HDB Heartland",
+          "front_edge": 0,
+          "rotation_deg": 0.0,
+          "tags": {
+            "addr:city": "Singapore",
+            "addr:country": "SG",
+            "addr:housenumber": "1D",
+            "addr:neighbourhood": "Pinnacle@Duxton",
+            "addr:postcode": "085401",
+            "addr:street": "Cantonment Road",
+            "building": "residential",
+            "building:colour": "#b9b8b9",
+            "building:levels": "50",
+            "building:material": "concrete",
+            "height": "150",
+            "residential": "HDB",
+            "start_date": "2009",
+            "wikidata": "Q7757213",
+            "wikimedia_commons": "Category:The Pinnacle@Duxton",
+            "wikipedia": "en:The Pinnacle@Duxton"
+          }
+        },
+        "zones": [
+          {
+            "name": "tower_a",
+            "polygon": [
+              [
+                -22.0,
+                -6.0
+              ],
+              [
+                -11.0,
+                -6.0
+              ],
+              [
+                -11.0,
+                6.0
+              ],
+              [
+                -22.0,
+                6.0
+              ]
+            ],
+            "z_min": 0.0,
+            "z_max": 52.8,
+            "role": "tower",
+            "roof_shape": "flat",
+            "roof_height": 0.0,
+            "surveyed": true
+          },
+          {
+            "name": "tower_b",
+            "polygon": [
+              [
+                -5.5,
+                -6.0
+              ],
+              [
+                5.5,
+                -6.0
+              ],
+              [
+                5.5,
+                6.0
+              ],
+              [
+                -5.5,
+                6.0
+              ]
+            ],
+            "z_min": 0.0,
+            "z_max": 52.8,
+            "role": "tower",
+            "roof_shape": "flat",
+            "roof_height": 0.0,
+            "surveyed": true
+          },
+          {
+            "name": "tower_c",
+            "polygon": [
+              [
+                11.0,
+                -6.0
+              ],
+              [
+                22.0,
+                -6.0
+              ],
+              [
+                22.0,
+                6.0
+              ],
+              [
+                11.0,
+                6.0
+              ]
+            ],
+            "z_min": 0.0,
+            "z_max": 52.8,
+            "role": "tower",
+            "roof_shape": "flat",
+            "roof_height": 0.0,
+            "surveyed": true
+          }
+        ],
+        "bands": [
+          {
+            "role": "void_deck",
+            "count": 1,
+            "height": 4.8,
+            "zone": "tower_a",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "shaft",
+            "count": 14,
+            "height": 3.2,
+            "zone": "tower_a",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "crown",
+            "count": 1,
+            "height": 3.2,
+            "zone": "tower_a",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "void_deck",
+            "count": 1,
+            "height": 4.8,
+            "zone": "tower_b",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "shaft",
+            "count": 14,
+            "height": 3.2,
+            "zone": "tower_b",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "crown",
+            "count": 1,
+            "height": 3.2,
+            "zone": "tower_b",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "void_deck",
+            "count": 1,
+            "height": 4.8,
+            "zone": "tower_c",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "shaft",
+            "count": 14,
+            "height": 3.2,
+            "zone": "tower_c",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "crown",
+            "count": 1,
+            "height": 3.2,
+            "zone": "tower_c",
+            "z_start": null,
+            "wall_thickness": 0.28
+          }
+        ],
+        "evidence_summary": "Landmark high-rise HDB public housing estate featuring linked slender towers with deep rhythmic bay-window grids, recessed balconies, and two dramatic cantilevered landscaped skybridges at mid-height and roof crown.",
+        "appearance_notes": "Landmark high-rise HDB public housing estate featuring linked slender towers with deep rhythmic bay-window grids, recessed balconies, and two dramatic cantilevered landscaped skybridges at mid-height and roof crown.",
+        "source": "osm+onemap+gemini-4-neon-cli",
+        "revision_notes": []
+      }
+    },
+    {
+      "id": "tampines_hdb_slab",
+      "name": "Blk 201A Tampines St 21 (HDB Slab Block)",
+      "district": "Tampines",
+      "typology": "HDB Heartland",
+      "address": "201A Tampines Street 21, Singapore 521201",
+      "lat": 1.3531,
+      "lon": 103.9532,
+      "osm_id": "way/76185179",
+      "summary": "Classic 12-storey Tampines HDB slab block with an open ground-floor void deck, pilotis columns, operable sliding lift doors, stacked common access corridors with terracotta and blue bands, tropical sunshades, rear AC ledges, and rooftop water tanks with SolarNova PV panels.",
+      "storeys": 12,
+      "height_m": 37.6,
+      "footprint_m2": 428.4,
+      "parts": 206,
+      "joints": 63,
+      "triangles": 11008,
+      "bytes_gz": 16517,
+      "shape_diversity_Db": 16.26,
+      "articulation_ok": 1.0,
+      "file": "models/tampines_hdb_slab.bld.json.gz",
+      "code": "\"\"\"Blk 201A Tampines St 21 \u2014 Classic Singapore HDB Slab Block (Tampines).\"\"\"\nfrom __future__ import annotations\nfrom pathlib import Path\nfrom bsdk_v4 import (\n    Building, SG_MATERIALS, TestContext, TestReport,\n    assemble, load_spec, place_into, wall_slot,\n)\nfrom bsdk_v4.kernel import geometry as gm\nfrom sgcity.library import (\n    add_ac_ledge, add_hdb_corridor, add_hdb_void_deck,\n    add_rooftop_water_tank, add_tropical_sunshade,\n)\n\nHERE = Path(__file__).parent\n\n\ndef add_block_number_plaque(b: Building) -> None:\n    \"\"\"Iconic oversized HDB block number gable mural on the left/right end-wall.\"\"\"\n    st = b.storeys[-2]\n    sl = wall_slot(st, \"right\", 0.5, st.floor_z + 0.5, 4.2, 2.4, \"sign\")\n    b.attach(\"hdb_block_plaque\", place_into(sl, gm.translate(gm.box(4.2, 0.12, 2.4), (0, 0.08, 1.2))), SG_MATERIALS[\"hdb_blue_band\"], level=5, semantic_class=\"sign\", storey_index=st.index)\n    # Recessed stairwell ventilation slits on end wall\n    for s in b.storeys[1:]:\n        esl = wall_slot(s, \"left\", 0.5, s.floor_z + 0.4, 2.2, s.height - 0.8, \"vent\")\n        b.attach(f\"stair_louvre_s{s.index}\", place_into(esl, gm.translate(gm.box(2.2, 0.18, s.height - 0.8), (0, 0.08, (s.height - 0.8) * 0.5))), SG_MATERIALS[\"hdb_terracotta_band\"], level=4, semantic_class=\"window\", storey_index=s.index)\n\n\ndef build_building() -> Building:\n    b = assemble(load_spec(HERE / \"spec.json\"))\n    for st in b.storeys:\n        st.set_wall_material(SG_MATERIALS[\"hdb_concrete\"])\n    add_hdb_void_deck(b, column_spacing=4.8, column_size=0.58, lobby_width=4.6, accent_material=SG_MATERIALS[\"hdb_blue_band\"])\n    add_hdb_corridor(\n        b,\n        storeys=b.storeys[1:],\n        side=\"front\",\n        corridor_depth=1.55,\n        units_per_floor=5,\n        parapet_material=SG_MATERIALS[\"hdb_concrete\"],\n        accent_material=SG_MATERIALS[\"hdb_terracotta_band\"],\n    )\n    add_tropical_sunshade(b, storeys=b.storeys[1:], side=\"back\", bays=6, projection=0.68, material=SG_MATERIALS[\"hdb_blue_band\"])\n    add_ac_ledge(b, storeys=b.storeys[1:], side=\"back\", u_positions=(0.18, 0.50, 0.82), width=1.8)\n    add_rooftop_water_tank(b, tank_count=2, tank_radius=1.5, tank_height=2.8, with_solar=True)\n    add_block_number_plaque(b)\n    b.add_elevator(xy=(0.0, 0.0), width=2.2, depth=2.2)\n    return b\n\n\ndef run_tests() -> TestReport:\n    ctx = TestContext(building)\n    ctx.expect_storeys(12)\n    ctx.expect_articulated(min_count=25)\n    ctx.expect_part_pattern(\"void_deck_columns\")\n    ctx.expect_part_pattern(\"hdb_corridor_slab\")\n    ctx.expect_part_pattern(\"rooftop_tank_solar_pv\")\n    return ctx.report()\n",
+      "spec": {
+        "site": {
+          "building_id": "tampines_hdb_slab",
+          "name": "Blk 201A Tampines St 21 (HDB Slab Block)",
+          "district": "Tampines",
+          "address": "201A Tampines Street 21, Singapore 521201",
+          "lat": 1.3531,
+          "lon": 103.9532,
+          "footprint": [
+            [
+              -17.0,
+              -6.3
+            ],
+            [
+              17.0,
+              -6.3
+            ],
+            [
+              17.0,
+              6.3
+            ],
+            [
+              -17.0,
+              6.3
+            ]
+          ],
+          "osm_id": "way/76185179",
+          "building_type": "HDB Heartland",
+          "front_edge": 0,
+          "rotation_deg": 0.0,
+          "tags": {
+            "addr:city": "Singapore",
+            "addr:country": "SG",
+            "addr:housenumber": "201B",
+            "addr:postcode": "522201",
+            "addr:street": "Tampines Street 21",
+            "building": "apartments",
+            "building:levels": "4",
+            "building:use": "residential;commercial"
+          }
+        },
+        "zones": [
+          {
+            "name": "main",
+            "polygon": [
+              [
+                -17.0,
+                -6.3
+              ],
+              [
+                17.0,
+                -6.3
+              ],
+              [
+                17.0,
+                6.3
+              ],
+              [
+                -17.0,
+                6.3
+              ]
+            ],
+            "z_min": 0.0,
+            "z_max": 37.6,
+            "role": "main",
+            "roof_shape": "flat",
+            "roof_height": 0.0,
+            "surveyed": true
+          }
+        ],
+        "bands": [
+          {
+            "role": "void_deck",
+            "count": 1,
+            "height": 4.6,
+            "zone": "main",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "shaft",
+            "count": 10,
+            "height": 3.0,
+            "zone": "main",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "crown",
+            "count": 1,
+            "height": 3.0,
+            "zone": "main",
+            "z_start": null,
+            "wall_thickness": 0.28
+          }
+        ],
+        "evidence_summary": "Classic 12-storey Tampines HDB slab block with an open ground-floor void deck, pilotis columns, operable sliding lift doors, stacked common access corridors with terracotta and blue bands, tropical sunshades, rear AC ledges, and rooftop water tanks with SolarNova PV panels.",
+        "appearance_notes": "Classic 12-storey Tampines HDB slab block with an open ground-floor void deck, pilotis columns, operable sliding lift doors, stacked common access corridors with terracotta and blue bands, tropical sunshades, rear AC ledges, and rooftop water tanks with SolarNova PV panels.",
+        "source": "osm+onemap+gemini-4-neon-cli",
+        "revision_notes": []
+      }
+    },
+    {
+      "id": "our_tampines_hub",
+      "name": "Our Tampines Hub",
+      "district": "Tampines",
+      "typology": "HDB Heartland",
+      "address": "1 Tampines Walk, Singapore 528523",
+      "lat": 1.3531,
+      "lon": 103.9403,
+      "osm_id": "way/231670457",
+      "summary": "Singapore's flagship integrated community hub featuring terraced landscaped sky-podiums, a grand shaded Festive Plaza entrance, vertical timber-and-aluminium tropical louvre screens, glazed library wing, and rooftop stadium canopy.",
+      "storeys": 5,
+      "height_m": 21.6,
+      "footprint_m2": 1408.0,
+      "parts": 58,
+      "joints": 7,
+      "triangles": 5648,
+      "bytes_gz": 12872,
+      "shape_diversity_Db": 22.55,
+      "articulation_ok": 1.0,
+      "file": "models/our_tampines_hub.bld.json.gz",
+      "code": "\"\"\"Our Tampines Hub \u2014 Integrated Community & Lifestyle Hub (Tampines, Singapore).\"\"\"\nfrom __future__ import annotations\nfrom pathlib import Path\nfrom bsdk_v4 import (\n    Building, JointType, SG_MATERIALS, TestContext, TestReport,\n    assemble, load_spec, place_into, roof_slot, wall_slot,\n)\nfrom bsdk_v4.kernel import geometry as gm\nfrom sgcity.library import add_curtain_wall_system, add_rooftop_water_tank, add_tropical_sunshade\n\nHERE = Path(__file__).parent\n\n\ndef add_tropical_louvre_facade(b: Building) -> None:\n    \"\"\"Signature vertical timber-tone tropical brise-soleil louvre blades & sky-terrace greenery.\"\"\"\n    timber = SG_MATERIALS[\"teak_wood\"]\n    foliage = SG_MATERIALS[\"foliage_green\"]\n    for st in b.storeys_by_zone(\"podium\"):\n        edge = st.primary_edge(\"front\")\n        fins = []\n        for i in range(28):\n            u = 0.03 + 0.94 * (i / 27.0)\n            sl = wall_slot(st, \"front\", u, st.floor_z, 0.14, st.height, \"fin\", edge=edge)\n            fins.append(place_into(sl, gm.translate(gm.box(0.12, 0.65, st.height - 0.1), (0, 0.38, st.height * 0.5))))\n        b.attach(f\"oth_timber_fins_s{st.index}\", gm.merge(*fins), timber, level=4, semantic_class=\"curtain_wall\", storey_index=st.index)\n    # Green landscaped terrace strips at z=13.6\n    planters = [\n        gm.translate(gm.box(38.0, 2.2, 0.85), (0.0, -14.2, 14.0)),\n        gm.translate(gm.box(2.4, 26.0, 0.85), (-20.0, 0.0, 14.0)),\n        gm.translate(gm.box(2.4, 26.0, 0.85), (20.0, 0.0, 14.0)),\n    ]\n    b.attach(\"oth_green_terraces\", gm.merge(*planters), foliage, level=4, semantic_class=\"ornament\")\n    # Rooftop community stadium canopy arch & eco-track\n    rsl = roof_slot(b, zone_name=\"upper_terrace\")\n    cx, cy, z0 = rsl.center\n    canopy = gm.translate(gm.rotate_x(gm.box(30.0, 8.5, 0.45), -0.18), (cx, cy + 6.5, z0 + 4.8))\n    struts = [gm.translate(gm.cylinder(0.28, 4.8, sections=10, center=False), (cx + x, cy + 9.2, z0)) for x in (-12.0, -4.0, 4.0, 12.0)]\n    b.attach(\"oth_stadium_canopy\", gm.merge(canopy, *struts), SG_MATERIALS[\"aluminum_silver\"], level=4, semantic_class=\"awning\")\n    b.attach(\"oth_rooftop_pitch\", gm.translate(gm.box(24.0, 12.0, 0.16), (cx, cy - 2.0, z0 + 0.08)), foliage, level=4, semantic_class=\"slab\")\n\n\ndef build_building() -> Building:\n    b = assemble(load_spec(HERE / \"spec.json\"))\n    for st in b.storeys:\n        st.set_wall_material(SG_MATERIALS[\"hdb_concrete\"])\n    add_curtain_wall_system(b, storeys=b.storeys, sides=(\"right\", \"left\", \"back\"), mullion_spacing=2.6, fin_depth=0.35, glass_material=SG_MATERIALS[\"glass_curtain_emerald\"])\n    add_tropical_sunshade(b, storeys=b.storeys_by_zone(\"upper_terrace\"), side=\"front\", bays=8, projection=1.1, material=SG_MATERIALS[\"aluminum_silver\"])\n    add_tropical_louvre_facade(b)\n    add_rooftop_water_tank(b, zone_name=\"upper_terrace\", tank_count=1, tank_radius=1.3, with_solar=True)\n    # Grand Festive Plaza operable double glass doors (6 leaves)\n    for idx, u in enumerate((0.36, 0.42, 0.48, 0.54, 0.60, 0.66)):\n        dsl = wall_slot(b.storeys[0], \"front\", u, 0.15, 1.5, 3.6, \"door\")\n        b.attach_movable(\n            f\"oth_plaza_door_{idx}\",\n            place_into(dsl, gm.translate(gm.box(1.5, 0.08, 3.6), (0.75, 0.12, 1.8))),\n            SG_MATERIALS[\"glass_clear\"],\n            joint_type=JointType.REVOLUTE,\n            origin=dsl.center,\n            axis=(0.0, 0.0, 1.0),\n            lower=0.0,\n            upper=1.5,\n            level=4,\n            semantic_class=\"door\",\n            storey_index=0,\n        )\n    b.add_elevator(xy=(0.0, 2.0), width=2.4, depth=2.4)\n    return b\n\n\ndef run_tests() -> TestReport:\n    ctx = TestContext(building)\n    ctx.expect_storeys(5)\n    ctx.expect_articulated(min_count=5)\n    ctx.expect_part_pattern(\"oth_stadium_canopy\")\n    return ctx.report()\n",
+      "spec": {
+        "site": {
+          "building_id": "our_tampines_hub",
+          "name": "Our Tampines Hub",
+          "district": "Tampines",
+          "address": "1 Tampines Walk, Singapore 528523",
+          "lat": 1.3531,
+          "lon": 103.9403,
+          "footprint": [
+            [
+              -22.0,
+              -16.0
+            ],
+            [
+              22.0,
+              -16.0
+            ],
+            [
+              22.0,
+              16.0
+            ],
+            [
+              -22.0,
+              16.0
+            ]
+          ],
+          "osm_id": "way/231670457",
+          "building_type": "HDB Heartland",
+          "front_edge": 0,
+          "rotation_deg": 0.0,
+          "tags": {
+            "addr:city": "Singapore",
+            "addr:country": "SG",
+            "addr:housenumber": "1",
+            "addr:postcode": "528523",
+            "addr:street": "Tampines Walk",
+            "building": "yes",
+            "leisure": "sports_centre",
+            "name": "Our Tampines Hub",
+            "name:zh": "\u6de1\u6ee8\u5c3c\u5929\u5730",
+            "website": "https://ourtampineshub.sg/",
+            "wheelchair": "limited",
+            "wikidata": "Q5930688",
+            "wikipedia": "en:Our Tampines Hub"
+          }
+        },
+        "zones": [
+          {
+            "name": "podium",
+            "polygon": [
+              [
+                -22.0,
+                -16.0
+              ],
+              [
+                22.0,
+                -16.0
+              ],
+              [
+                22.0,
+                16.0
+              ],
+              [
+                -22.0,
+                16.0
+              ]
+            ],
+            "z_min": 0.0,
+            "z_max": 13.6,
+            "role": "podium",
+            "roof_shape": "flat",
+            "roof_height": 0.0,
+            "surveyed": true
+          },
+          {
+            "name": "upper_terrace",
+            "polygon": [
+              [
+                -18.0,
+                -10.0
+              ],
+              [
+                18.0,
+                -10.0
+              ],
+              [
+                18.0,
+                14.0
+              ],
+              [
+                -18.0,
+                14.0
+              ]
+            ],
+            "z_min": 13.6,
+            "z_max": 21.6,
+            "role": "setback",
+            "roof_shape": "flat",
+            "roof_height": 0.0,
+            "surveyed": true
+          }
+        ],
+        "bands": [
+          {
+            "role": "base",
+            "count": 1,
+            "height": 5.2,
+            "zone": "podium",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "podium",
+            "count": 2,
+            "height": 4.2,
+            "zone": "podium",
+            "z_start": null,
+            "wall_thickness": 0.28
+          },
+          {
+            "role": "crown",
+            "count": 2,
+            "height": 4.0,
+            "zone": "upper_terrace",
+            "z_start": 13.6,
+            "wall_thickness": 0.28
+          }
+        ],
+        "evidence_summary": "Singapore's flagship integrated community hub featuring terraced landscaped sky-podiums, a grand shaded Festive Plaza entrance, vertical timber-and-aluminium tropical louvre screens, glazed library wing, and rooftop stadium canopy.",
+        "appearance_notes": "Singapore's flagship integrated community hub featuring terraced landscaped sky-podiums, a grand shaded Festive Plaza entrance, vertical timber-and-aluminium tropical louvre screens, glazed library wing, and rooftop stadium canopy.",
+        "source": "osm+onemap+gemini-4-neon-cli",
+        "revision_notes": []
+      }
+    }
+  ],
+  "districts": [
+    {
+      "id": "district_chinatown",
+      "name": "Chinatown Heritage Precinct (Pagoda St & South Bridge Rd)",
+      "district": "Chinatown District",
+      "summary": "Pagoda Street & South Bridge Road: Peranakan terrace, heritage shophouse, Sri Mariamman Temple, deterministic OSM carriageway & pedestrian street, plus SG bus stop, MRT totem, traffic signal, Bloobin, hydrant, benches & rain trees.",
+      "parts": 420,
+      "joints": 62,
+      "triangles": 29506,
+      "bytes_gz": 54479,
+      "file": "models/district_chinatown.bld.json.gz"
+    },
+    {
+      "id": "district_tampines",
+      "name": "Tampines Heartland Precinct (St 21 HDB & Ave 4)",
+      "district": "Tampines District",
+      "summary": "Tampines St 21 & Ave 4: twin 12-storey HDB slab blocks with void decks, common corridors & SolarNova PV roofs, sheltered covered linkway, LTA bus stop, ERP gantry, MRT totem, HDB letterbox bank, EV charger & road network.",
+      "parts": 506,
+      "joints": 126,
+      "triangles": 26100,
+      "bytes_gz": 40601,
+      "file": "models/district_tampines.bld.json.gz"
+    }
+  ],
+  "hierarchy": [
+    {
+      "key": "L0",
+      "label": "L0 \u00b7 Site",
+      "source": "specification",
+      "caption": "Metric footprint polygon (100 m\u00b2 lot on Pagoda Street) and local coordinate frame from OSM way/172769460.",
+      "articulate": false,
+      "parts": 1,
+      "joints": 0,
+      "triangles": 12,
+      "file": "hierarchy/shophouse_L0.bld.json.gz"
+    },
+    {
+      "key": "L1",
+      "label": "L1 \u00b7 Massing",
+      "source": "specification",
+      "caption": "Volumetric massing zone from z=0.0 m to z=11.4 m with gabled roof envelope locked before any code is written.",
+      "articulate": false,
+      "parts": 2,
+      "joints": 0,
+      "triangles": 24,
+      "file": "hierarchy/shophouse_L1.bld.json.gz"
+    },
+    {
+      "key": "L2",
+      "label": "L2 \u00b7 Storeys",
+      "source": "specification",
+      "caption": "3 hollow storey shells (4.2 m ground base, 3.6 m shaft, 3.6 m crown) with interior floor slabs and stairwell.",
+      "articulate": false,
+      "parts": 14,
+      "joints": 0,
+      "triangles": 336,
+      "file": "hierarchy/shophouse_L2.bld.json.gz"
+    },
+    {
+      "key": "L3",
+      "label": "L3 \u00b7 Facade system",
+      "source": "building.py",
+      "caption": "Carved 3-bay window & shopfront openings cut cleanly through the hollow front and rear walls.",
+      "articulate": false,
+      "parts": 19,
+      "joints": 0,
+      "triangles": 848,
+      "file": "hierarchy/shophouse_L3.bld.json.gz"
+    },
+    {
+      "key": "L4",
+      "label": "L4 \u00b7 Elements",
+      "source": "building.py",
+      "caption": "Evolved L4 Singapore skills: five-foot way arcade, louvered shutter windows, fluted pilasters, bracketed cornice & pitched terracotta jack roof.",
+      "articulate": false,
+      "parts": 91,
+      "joints": 22,
+      "triangles": 7292,
+      "file": "hierarchy/shophouse_L4.bld.json.gz"
+    },
+    {
+      "key": "L5",
+      "label": "L5 \u00b7 Shapes & ornament",
+      "source": "building.py",
+      "caption": "Solid L5 shape factories: revolved Straits balusters, arched fanlights, ceramic Peranakan tile dados, and red heritage signboard.",
+      "articulate": false,
+      "parts": 106,
+      "joints": 22,
+      "triangles": 9248,
+      "file": "hierarchy/shophouse_L5.bld.json.gz"
+    },
+    {
+      "key": "ART",
+      "label": "Articulated URDF",
+      "source": "URDF + joints",
+      "caption": "All 22 operable revolute joints (pintu pagar ground doors + 20 upper louvered timber shutters) active with collision-free limits.",
+      "articulate": true,
+      "parts": 106,
+      "joints": 22,
+      "triangles": 9248,
+      "file": "hierarchy/shophouse_ART.bld.json.gz"
+    }
+  ],
+  "skills": [
+    {
+      "id": "add_five_foot_way",
+      "title": "Five-foot way (kaki lima)",
+      "level": "L4",
+      "typology": "Shophouse & Colonial",
+      "folded_runs": 6,
+      "folded_functions": 18,
+      "signature": "add_five_foot_way(b, side='front', bays=3, arcade_depth=1.8, arch_ratio=0.32, ...)",
+      "summary": "Ground-floor shaded pedestrian colonnade with masonry piers, semicircular arches, soffit, and operable pintu pagar / shopfront doors.",
+      "replay_building": "chinatown_shophouse",
+      "gates": {
+        "function_test": true,
+        "form_check": true,
+        "replay_check": true
+      },
+      "parts": 35,
+      "joints": 2,
+      "file": "skills/add_five_foot_way.bld.json.gz"
+    },
+    {
+      "id": "add_louvered_shutters",
+      "title": "Louvered timber shutters",
+      "level": "L4",
+      "typology": "Peranakan & Heritage",
+      "folded_runs": 7,
+      "folded_functions": 22,
+      "signature": "add_louvered_shutters(b, storeys=..., side='front', bays=3, with_fanlight=True, ...)",
+      "summary": "Carved full-height French windows with semicircular fanlights, moulded surrounds, and twin revolute timber louvered shutters.",
+      "replay_building": "chinatown_shophouse",
+      "gates": {
+        "function_test": true,
+        "form_check": true,
+        "replay_check": true
+      },
+      "parts": 58,
+      "joints": 18,
+      "file": "skills/add_louvered_shutters.bld.json.gz"
+    },
+    {
+      "id": "add_hdb_void_deck",
+      "title": "HDB void deck & lift lobby",
+      "level": "L4",
+      "typology": "HDB Heartland",
+      "folded_runs": 5,
+      "folded_functions": 14,
+      "signature": "add_hdb_void_deck(b, column_spacing=4.8, column_size=0.55, lobby_width=4.2, ...)",
+      "summary": "Open ground-floor pilotis grid beneath HDB residential blocks with central lift lobby core and operable prismatic sliding lift doors.",
+      "replay_building": "pinnacle_duxton",
+      "gates": {
+        "function_test": true,
+        "form_check": true,
+        "replay_check": true
+      },
+      "parts": 22,
+      "joints": 2,
+      "file": "skills/add_hdb_void_deck.bld.json.gz"
+    },
+    {
+      "id": "add_hdb_corridor",
+      "title": "HDB common access corridor",
+      "level": "L4",
+      "typology": "HDB Heartland",
+      "folded_runs": 5,
+      "folded_functions": 16,
+      "signature": "add_hdb_corridor(b, storeys=..., side='front', corridor_depth=1.45, units_per_floor=4, ...)",
+      "summary": "Cantilevered open-air HDB walkways with painted parapet bands, pipe rails, revolute unit doors, and prismatic sliding corridor sashes.",
+      "replay_building": "peoples_park_complex",
+      "gates": {
+        "function_test": true,
+        "form_check": true,
+        "replay_check": true
+      },
+      "parts": 49,
+      "joints": 18,
+      "file": "skills/add_hdb_corridor.bld.json.gz"
+    },
+    {
+      "id": "add_tropical_sunshade",
+      "title": "Tropical brise-soleil sunshade",
+      "level": "L4",
+      "typology": "Tropical Modernist & HDB",
+      "folded_runs": 8,
+      "folded_functions": 24,
+      "signature": "add_tropical_sunshade(b, storeys=..., side='front', bays=4, projection=0.68, ...)",
+      "summary": "Projecting sloped concrete/aluminium monsoon hoods and cheek brackets shading equatorial elevations.",
+      "replay_building": "peoples_park_complex",
+      "gates": {
+        "function_test": true,
+        "form_check": true,
+        "replay_check": true
+      },
+      "parts": 25,
+      "joints": 0,
+      "file": "skills/add_tropical_sunshade.bld.json.gz"
+    },
+    {
+      "id": "add_ac_ledge",
+      "title": "Air-con compressor ledge",
+      "level": "L4",
+      "typology": "HDB & Residential",
+      "folded_runs": 5,
+      "folded_functions": 13,
+      "signature": "add_ac_ledge(b, storeys=..., side='back', u_positions=(0.25, 0.75), width=1.65, ...)",
+      "summary": "Stacked exterior AC condenser ledges with horizontal slatted aluminium screens and condenser housings.",
+      "replay_building": "peoples_park_complex",
+      "gates": {
+        "function_test": true,
+        "form_check": true,
+        "replay_check": true
+      },
+      "parts": 28,
+      "joints": 0,
+      "file": "skills/add_ac_ledge.bld.json.gz"
+    },
+    {
+      "id": "add_curtain_wall_system",
+      "title": "CBD glazed curtain wall",
+      "level": "L4",
+      "typology": "Marina Bay & CBD Towers",
+      "folded_runs": 6,
+      "folded_functions": 21,
+      "signature": "add_curtain_wall_system(b, storeys=..., sides=..., mullion_spacing=1.8, fin_depth=0.28, ...)",
+      "summary": "Reflective tinted curtain wall with vertical solar fins, horizontal spandrel bands, and revolute awning vents.",
+      "replay_building": "marina_bay_sands",
+      "gates": {
+        "function_test": true,
+        "form_check": true,
+        "replay_check": true
+      },
+      "parts": 29,
+      "joints": 1,
+      "file": "skills/add_curtain_wall_system.bld.json.gz"
+    },
+    {
+      "id": "add_pitched_terracotta_roof",
+      "title": "Pitched clay-tile & jack roof",
+      "level": "L4",
+      "typology": "Shophouse & Colonial",
+      "folded_runs": 6,
+      "folded_functions": 15,
+      "signature": "add_pitched_terracotta_roof(b, pitch_height=2.6, eave_overhang=0.65, with_jack_roof=True, ...)",
+      "summary": "Double-pitched terracotta roof with deep eaves, raised party-wall gables, and ventilated clerestory jack roof.",
+      "replay_building": "chinatown_shophouse",
+      "gates": {
+        "function_test": true,
+        "form_check": true,
+        "replay_check": true
+      },
+      "parts": 28,
+      "joints": 0,
+      "file": "skills/add_pitched_terracotta_roof.bld.json.gz"
+    },
+    {
+      "id": "add_bracketed_cornice",
+      "title": "Swept cornice & scroll corbels",
+      "level": "L4",
+      "typology": "Civic & Heritage",
+      "folded_runs": 7,
+      "folded_functions": 19,
+      "signature": "add_bracketed_cornice(b, storey=..., side='all', projection=0.46, bracket_count=10, ...)",
+      "summary": "Molding-swept crown cornice following the true plan outline, underpinned by sculpted S-scroll corbel brackets.",
+      "replay_building": "chinatown_shophouse",
+      "gates": {
+        "function_test": true,
+        "form_check": true,
+        "replay_check": true
+      },
+      "parts": 27,
+      "joints": 0,
+      "file": "skills/add_bracketed_cornice.bld.json.gz"
+    },
+    {
+      "id": "add_rooftop_water_tank",
+      "title": "Rooftop water tank & SolarNova PV",
+      "level": "L4",
+      "typology": "HDB & Commercial",
+      "folded_runs": 6,
+      "folded_functions": 17,
+      "signature": "add_rooftop_water_tank(b, tank_count=2, tank_radius=1.4, with_solar=True, ...)",
+      "summary": "Rooftop lift motor room, twin elevated GRP water storage drums, and tilted HDB SolarNova photovoltaic array.",
+      "replay_building": "ocbc_centre",
+      "gates": {
+        "function_test": true,
+        "form_check": true,
+        "replay_check": true
+      },
+      "parts": 26,
+      "joints": 0,
+      "file": "skills/add_rooftop_water_tank.bld.json.gz"
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "chinatown_shophouse",
+      "name": "Pagoda Street Heritage Shophouse",
+      "tiers": [
+        {
+          "tier": "base",
+          "label": "Base (no skills)",
+          "model": "Gemini 4 Hydrogen \u00b7 API",
+          "parts": 23,
+          "joints": 0,
+          "triangles": 396,
+          "shape_diversity_Db": 6.64,
+          "file": "comparisons/chinatown_shophouse_base.bld.json.gz"
+        },
+        {
+          "tier": "evolved",
+          "label": "Evolved (+ SG skills)",
+          "model": "Gemini 4 Hydrogen \u00b7 Evolved API",
+          "parts": 58,
+          "joints": 14,
+          "triangles": 3144,
+          "shape_diversity_Db": 13.12,
+          "file": "comparisons/chinatown_shophouse_evolved.bld.json.gz"
+        },
+        {
+          "tier": "strong",
+          "label": "Strong (+ refinement)",
+          "model": "Gemini 4 Carbon / Neon \u00b7 CLI",
+          "parts": 106,
+          "joints": 22,
+          "triangles": 9248,
+          "shape_diversity_Db": 22.43,
+          "file": "comparisons/chinatown_shophouse_strong.bld.json.gz"
+        }
+      ]
+    },
+    {
+      "id": "tampines_hdb_slab",
+      "name": "Blk 201A Tampines St 21 (HDB Slab Block)",
+      "tiers": [
+        {
+          "tier": "base",
+          "label": "Base (no skills)",
+          "model": "Gemini 4 Hydrogen \u00b7 API",
+          "parts": 130,
+          "joints": 0,
+          "triangles": 2880,
+          "shape_diversity_Db": 5.34,
+          "file": "comparisons/tampines_hdb_slab_base.bld.json.gz"
+        },
+        {
+          "tier": "evolved",
+          "label": "Evolved (+ SG skills)",
+          "model": "Gemini 4 Hydrogen \u00b7 Evolved API",
+          "parts": 145,
+          "joints": 50,
+          "triangles": 4560,
+          "shape_diversity_Db": 10.42,
+          "file": "comparisons/tampines_hdb_slab_evolved.bld.json.gz"
+        },
+        {
+          "tier": "strong",
+          "label": "Strong (+ refinement)",
+          "model": "Gemini 4 Carbon / Neon \u00b7 CLI",
+          "parts": 206,
+          "joints": 63,
+          "triangles": 11008,
+          "shape_diversity_Db": 16.26,
+          "file": "comparisons/tampines_hdb_slab_strong.bld.json.gz"
+        }
+      ]
+    },
+    {
+      "id": "national_gallery",
+      "name": "National Gallery Singapore (Former Supreme Court)",
+      "tiers": [
+        {
+          "tier": "base",
+          "label": "Base (no skills)",
+          "model": "Gemini 4 Hydrogen \u00b7 API",
+          "parts": 46,
+          "joints": 0,
+          "triangles": 1032,
+          "shape_diversity_Db": 9.37,
+          "file": "comparisons/national_gallery_base.bld.json.gz"
+        },
+        {
+          "tier": "evolved",
+          "label": "Evolved (+ SG skills)",
+          "model": "Gemini 4 Hydrogen \u00b7 Evolved API",
+          "parts": 124,
+          "joints": 48,
+          "triangles": 18460,
+          "shape_diversity_Db": 10.33,
+          "file": "comparisons/national_gallery_evolved.bld.json.gz"
+        },
+        {
+          "tier": "strong",
+          "label": "Strong (+ refinement)",
+          "model": "Gemini 4 Carbon / Neon \u00b7 CLI",
+          "parts": 264,
+          "joints": 117,
+          "triangles": 41736,
+          "shape_diversity_Db": 9.11,
+          "file": "comparisons/national_gallery_strong.bld.json.gz"
+        }
+      ]
+    }
+  ],
+  "streets": [
+    {
+      "id": "sg_bus_stop",
+      "title": "SG Bus Stop",
+      "variants": [
+        {
+          "variant": 0,
+          "params": {
+            "roof_style": "curved",
+            "accent": "green"
+          },
+          "parts": 17,
+          "triangles": 440,
+          "file": "streets/sg_bus_stop_v0.bld.json.gz"
+        },
+        {
+          "variant": 1,
+          "params": {
+            "roof_style": "pitched",
+            "accent": "blue"
+          },
+          "parts": 17,
+          "triangles": 384,
+          "file": "streets/sg_bus_stop_v1.bld.json.gz"
+        },
+        {
+          "variant": 2,
+          "params": {
+            "roof_style": "cantilevered",
+            "accent": "red"
+          },
+          "parts": 17,
+          "triangles": 384,
+          "file": "streets/sg_bus_stop_v2.bld.json.gz"
+        }
+      ]
+    },
+    {
+      "id": "sg_erp_gantry",
+      "title": "ERP Gantry",
+      "variants": [
+        {
+          "variant": 0,
+          "params": {
+            "span": 11.5,
+            "clearance": 5.4
+          },
+          "parts": 13,
+          "triangles": 192,
+          "file": "streets/sg_erp_gantry_v0.bld.json.gz"
+        },
+        {
+          "variant": 1,
+          "params": {
+            "span": 8.5,
+            "clearance": 5.0
+          },
+          "parts": 12,
+          "triangles": 180,
+          "file": "streets/sg_erp_gantry_v1.bld.json.gz"
+        }
+      ]
+    },
+    {
+      "id": "sg_mrt_totem",
+      "title": "MRT Exit Totem",
+      "variants": [
+        {
+          "variant": 0,
+          "params": {
+            "line_color": "green"
+          },
+          "parts": 6,
+          "triangles": 108,
+          "file": "streets/sg_mrt_totem_v0.bld.json.gz"
+        },
+        {
+          "variant": 1,
+          "params": {
+            "line_color": "red"
+          },
+          "parts": 6,
+          "triangles": 108,
+          "file": "streets/sg_mrt_totem_v1.bld.json.gz"
+        },
+        {
+          "variant": 2,
+          "params": {
+            "line_color": "blue"
+          },
+          "parts": 6,
+          "triangles": 108,
+          "file": "streets/sg_mrt_totem_v2.bld.json.gz"
+        },
+        {
+          "variant": 3,
+          "params": {
+            "line_color": "yellow"
+          },
+          "parts": 6,
+          "triangles": 108,
+          "file": "streets/sg_mrt_totem_v3.bld.json.gz"
+        }
+      ]
+    },
+    {
+      "id": "sg_covered_linkway",
+      "title": "Covered Linkway",
+      "variants": [
+        {
+          "variant": 0,
+          "params": {
+            "length": 8.0,
+            "width": 2.6
+          },
+          "parts": 10,
+          "triangles": 228,
+          "file": "streets/sg_covered_linkway_v0.bld.json.gz"
+        },
+        {
+          "variant": 1,
+          "params": {
+            "length": 6.0,
+            "width": 3.0
+          },
+          "parts": 10,
+          "triangles": 228,
+          "file": "streets/sg_covered_linkway_v1.bld.json.gz"
+        }
+      ]
+    },
+    {
+      "id": "sg_traffic_signal",
+      "title": "Traffic Signal",
+      "variants": [
+        {
+          "variant": 0,
+          "params": {
+            "mast_height": 5.6,
+            "arm_length": 3.2
+          },
+          "parts": 12,
+          "triangles": 384,
+          "file": "streets/sg_traffic_signal_v0.bld.json.gz"
+        },
+        {
+          "variant": 1,
+          "params": {
+            "mast_height": 4.8,
+            "arm_length": 2.4
+          },
+          "parts": 12,
+          "triangles": 384,
+          "file": "streets/sg_traffic_signal_v1.bld.json.gz"
+        }
+      ]
+    },
+    {
+      "id": "sg_street_lamp",
+      "title": "Street Lamp",
+      "variants": [
+        {
+          "variant": 0,
+          "params": {
+            "height": 8.5,
+            "double_arm": true
+          },
+          "parts": 6,
+          "triangles": 144,
+          "file": "streets/sg_street_lamp_v0.bld.json.gz"
+        },
+        {
+          "variant": 1,
+          "params": {
+            "height": 7.0,
+            "double_arm": false
+          },
+          "parts": 4,
+          "triangles": 120,
+          "file": "streets/sg_street_lamp_v1.bld.json.gz"
+        }
+      ]
+    },
+    {
+      "id": "sg_recycling_bin",
+      "title": "Bloobin Recycling Bin",
+      "variants": [
+        {
+          "variant": 0,
+          "params": {
+            "width": 0.72,
+            "height": 1.15
+          },
+          "parts": 5,
+          "triangles": 96,
+          "file": "streets/sg_recycling_bin_v0.bld.json.gz"
+        }
+      ]
+    },
+    {
+      "id": "sg_waste_bin",
+      "title": "Public Litter Bin",
+      "variants": [
+        {
+          "variant": 0,
+          "params": {
+            "height": 1.05
+          },
+          "parts": 4,
+          "triangles": 448,
+          "file": "streets/sg_waste_bin_v0.bld.json.gz"
+        }
+      ]
+    },
+    {
+      "id": "sg_fire_hydrant",
+      "title": "SCDF Fire Hydrant",
+      "variants": [
+        {
+          "variant": 0,
+          "params": {
+            "height": 0.92
+          },
+          "parts": 6,
+          "triangles": 438,
+          "file": "streets/sg_fire_hydrant_v0.bld.json.gz"
+        }
+      ]
+    },
+    {
+      "id": "sg_hdb_letterbox",
+      "title": "HDB Letterbox Bank",
+      "variants": [
+        {
+          "variant": 0,
+          "params": {
+            "width": 2.4,
+            "height": 1.65
+          },
+          "parts": 9,
+          "triangles": 144,
+          "file": "streets/sg_hdb_letterbox_v0.bld.json.gz"
+        },
+        {
+          "variant": 1,
+          "params": {
+            "width": 1.8,
+            "height": 1.5
+          },
+          "parts": 9,
+          "triangles": 144,
+          "file": "streets/sg_hdb_letterbox_v1.bld.json.gz"
+        }
+      ]
+    },
+    {
+      "id": "sg_bench",
+      "title": "NParks Bench",
+      "variants": [
+        {
+          "variant": 0,
+          "params": {
+            "length": 1.9
+          },
+          "parts": 12,
+          "triangles": 180,
+          "file": "streets/sg_bench_v0.bld.json.gz"
+        },
+        {
+          "variant": 1,
+          "params": {
+            "length": 2.4
+          },
+          "parts": 12,
+          "triangles": 180,
+          "file": "streets/sg_bench_v1.bld.json.gz"
+        }
+      ]
+    },
+    {
+      "id": "sg_bollard",
+      "title": "Safety Bollard",
+      "variants": [
+        {
+          "variant": 0,
+          "params": {
+            "height": 0.88
+          },
+          "parts": 5,
+          "triangles": 398,
+          "file": "streets/sg_bollard_v0.bld.json.gz"
+        }
+      ]
+    },
+    {
+      "id": "sg_road_sign",
+      "title": "LTA Road Sign",
+      "variants": [
+        {
+          "variant": 0,
+          "params": {
+            "shape": "circle"
+          },
+          "parts": 4,
+          "triangles": 248,
+          "file": "streets/sg_road_sign_v0.bld.json.gz"
+        },
+        {
+          "variant": 1,
+          "params": {
+            "shape": "rect"
+          },
+          "parts": 3,
+          "triangles": 100,
+          "file": "streets/sg_road_sign_v1.bld.json.gz"
+        }
+      ]
+    },
+    {
+      "id": "sg_taxi_stand",
+      "title": "LTA Taxi Stand",
+      "variants": [
+        {
+          "variant": 0,
+          "params": {
+            "length": 3.2
+          },
+          "parts": 6,
+          "triangles": 180,
+          "file": "streets/sg_taxi_stand_v0.bld.json.gz"
+        }
+      ]
+    },
+    {
+      "id": "sg_ev_charger",
+      "title": "EV Fast Charger",
+      "variants": [
+        {
+          "variant": 0,
+          "params": {
+            "height": 1.75
+          },
+          "parts": 5,
+          "triangles": 96,
+          "file": "streets/sg_ev_charger_v0.bld.json.gz"
+        }
+      ]
+    },
+    {
+      "id": "sg_rain_tree",
+      "title": "Angsana Rain Tree",
+      "variants": [
+        {
+          "variant": 0,
+          "params": {
+            "height": 7.5,
+            "canopy_radius": 3.8
+          },
+          "parts": 7,
+          "triangles": 728,
+          "file": "streets/sg_rain_tree_v0.bld.json.gz"
+        },
+        {
+          "variant": 1,
+          "params": {
+            "height": 6.2,
+            "canopy_radius": 3.1
+          },
+          "parts": 7,
+          "triangles": 728,
+          "file": "streets/sg_rain_tree_v1.bld.json.gz"
+        }
+      ]
+    }
+  ]
+}

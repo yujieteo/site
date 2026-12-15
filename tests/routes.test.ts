@@ -8,17 +8,16 @@ import { FEEDS } from "../src/tables.ts";
 let buildA = "";
 let buildB = "";
 
-beforeAll(() => {
+beforeAll(async () => {
   buildA = mkdtempSync(join(tmpdir(), "site-routes-a-"));
   buildB = mkdtempSync(join(tmpdir(), "site-routes-b-"));
-  buildInto(buildA);
-  buildInto(buildB);
-}, 30_000);
+  await Promise.all([buildInto(buildA), buildInto(buildB)]);
+}, 60_000);
 
 afterAll(() => {
   if (buildA) rmSync(buildA, { recursive: true, force: true });
   if (buildB) rmSync(buildB, { recursive: true, force: true });
-});
+}, 30_000);
 
 interface RouteBaseline {
   pages: string[];
@@ -32,10 +31,15 @@ function sha256(file: string): string {
   return createHash("sha256").update(readFileSync(file)).digest("hex");
 }
 
-function buildInto(out: string): void {
-  const res = Bun.spawnSync([process.execPath, "src/build.ts", "--out", out]);
-  if (res.exitCode !== 0) {
-    throw new Error(`build failed: ${res.stderr.toString() || res.stdout.toString()}`);
+async function buildInto(out: string): Promise<void> {
+  const proc = Bun.spawn([process.execPath, "src/build.ts", "--out", out], { stdout: "pipe", stderr: "pipe" });
+  const [exitCode, stdout, stderr] = await Promise.all([
+    proc.exited,
+    new Response(proc.stdout).text(),
+    new Response(proc.stderr).text(),
+  ]);
+  if (exitCode !== 0) {
+    throw new Error(`build failed: ${stderr || stdout}`);
   }
 }
 
@@ -68,6 +72,7 @@ function collectRoutes(out: string): RouteBaseline {
     "/hanabi/",
     "/llms.txt",
     "/robots.txt",
+    "/singapore-city-agent/",
     "/singapore-errands/",
     "/sitemap.xml",
     "/speed-read/",

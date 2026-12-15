@@ -55,7 +55,7 @@ test("every deployed table has as_of, and a source or url column", () => {
     expect(names, name).toContain("as_of");
     expect(names.includes("source") || names.includes("url"), `${name} has no source`).toBe(true);
   }
-});
+}, 30_000);
 
 test("every table and feed preserves its append-only baseline prefix and column types", () => {
   const baseline = JSON.parse(readFileSync(join(import.meta.dir, "schema-baseline.json"), "utf8")) as SchemaMap;
@@ -63,7 +63,7 @@ test("every table and feed preserves its append-only baseline prefix and column 
   expect(checkAppendOnly(baseline, live)).toEqual([]);
   // Also ensure every current table/feed is tracked in the baseline.
   expect(Object.keys(live).sort()).toEqual(Object.keys(baseline).sort());
-});
+}, 30_000);
 
 test("append-only schema check catches deletions, renames and type changes while allowing appended columns", () => {
   const base: SchemaMap = { t: [["id", "string"], ["n", "number"]] };

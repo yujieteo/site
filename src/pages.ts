@@ -95,6 +95,7 @@ interface Entry {
 }
 
 const PAGES: readonly Entry[] = [
+  { href: "/singapore-city-agent/", title: "Building Singapore with Agents", date: "2026-12-15", summary: "Interactive 3D map of all 132,998 OpenStreetMap buildings across Singapore (streamed in 223 spatial tiles with evolved Singapore architectural typologies, roads, MRT, and 13,863 street objects), plus 16 full articulated URDF hero landmarks powered by a six-level building SDK and Google Gemini 4 / 3.5 harness." },
   { href: "/wordle-solver/", title: "Wordle solver", date: "2026-12-15", summary: "A remake of Jonathan Olson’s Wordle solver on the 2026 NYT dictionary: 9 exhaustively proven all-14,855-starter global optima (Normal & Hard, max 5 & 6), guaranteed max-6 trees on all 14,855 words, and randomised-adversary models." },
   { href: "/speed-read/", title: "arXiv speed reader", date: "2026-11-29", summary: "Read an arXiv paper one word at a time, at a speed you set. It stops at each displayed equation and waits for you." },
   { href: "/singapore-errands/", title: "Singapore errands", date: "2026-11-29", summary: "Service shops in every town in Singapore, ranked, with phone numbers, a map and what to check before you go." },
@@ -321,6 +322,38 @@ export function wordlePage(): string {
 <li>All tree lookups and live solving run locally in your browser; this site sees nothing you enter.</li>
 </ul></article>`;
   return shell("Wordle solver", "Optimal average and adversarial minimax Wordle decision trees on the 2026 NYT dictionary (3,209 expanded answers and all 14,855 valid words), in normal and hard mode.", HEADER, `<main class="wrap page">${article}</main>`, ["kit/wordle.js"], "", "/wordle-solver/");
+}
+
+// Interactive 3D web viewer for "Building Singapore with Agents" — implementation of
+// Li et al. (arXiv:2612.07444, kyleleey.github.io/city_agent_web) for Singapore using
+// Google Gemini 4 / 3.5 models and a zero-dependency WebGL2 2-draw-call URDF viewer.
+export function sgCityAgentPage(): string {
+  const article = `<article><h1>Building Singapore with Agents</h1>
+<p class="meta muted">15 Dec 2026 · Articulated 3D digital twins of Singapore from map coordinates · <a href="https://github.com/yujieteo/singapore-city-agent" rel="noopener noreferrer">Source on GitHub ↗</a> · <a href="https://arxiv.org/abs/2612.07444" rel="noopener noreferrer">Reference paper (arXiv:2612.07444) ↗</a> · <a href="https://kyleleey.github.io/city_agent_web/" rel="noopener noreferrer">Original NYC project page ↗</a></p>
+<p>An open-source implementation of <em>Building New York City with Agents</em> adapted to the <strong>entire island of Singapore</strong> and powered by <strong>Google Gemini 4 / 3.5</strong> models via the <code>google-genai</code> Interactions API. All <strong>130,487</strong> deduplicated OpenStreetMap buildings inside Singapore’s national boundary (with 2,511 coplanar parent shells suppressed, 2,961 stratified rainforest reserves, parks and lawns, 101,476 instanced 3D tropical rain trees &amp; palms, coastlines, reservoirs, expressways, MRT corridors, local roads, and 13,863 mapped street objects) are placed on a shadow-mapped, zero-flicker WebGL2 3D map streamed in 240 spatial 2 km × 2 km tiles, paired with 16 full articulated URDF hero landmarks, a six-level building SDK (<code>bsdk_v4</code>), a six-step deterministic compiler, and 10 gate-verified Singapore architectural skills.</p>
+<div id="sg-city-agent"><noscript><p>The interactive 3D WebGL2 viewer needs JavaScript. The compiled manifest, URDF-quantised building bundles, and skill metadata are served directly at <a href="/singapore-city-agent/data/manifest.json"><code>/singapore-city-agent/data/manifest.json</code></a> and in <a href="https://github.com/yujieteo/singapore-city-agent" rel="noopener noreferrer"><code>yujieteo/singapore-city-agent</code> ↗</a>.</p></noscript></div>
+<h2 id="google-models">Google Gemini model stack &amp; architecture</h2>
+<p>The harness replaces the paper’s mixed model stack with current Google Gemini models over the <code>google-genai</code> Interactions API (<code>client.interactions.create</code>) and supports both the tool-sandboxed API loop and the headless CLI instantiation:</p>
+<table><thead><tr><th>Stage / role</th><th>Google model</th><th>Thinking level</th><th>Purpose</th></tr></thead><tbody>
+<tr><td>Strong builder &amp; coder</td><td><code>gemini-4-carbon</code> / <code>gemini-4-neon</code></td><td><code>high</code> / <code>xhigh</code></td><td>Authors rich L3–L5 building programs and repairs refinement defects</td></tr>
+<tr><td>Visual critic &amp; VLM ranker</td><td><code>gemini-4-neon</code></td><td><code>high</code></td><td>Detects local geometry defects against references; ranks realism, fidelity &amp; detail</td></tr>
+<tr><td>Base &amp; evolved city-scale builder</td><td><code>gemini-4-hydrogen</code></td><td><code>high</code></td><td>Scales across districts using distilled Singapore L4/L5 skills</td></tr>
+<tr><td>High-throughput city scale</td><td><code>gemini-3.5-flash-lite</code></td><td><code>medium</code></td><td>Lowest-cost execution for repetitive precinct fill blocks</td></tr>
+<tr><td>Stateless judge &amp; grounding</td><td><code>gemini-4-hydrogen</code> + <code>gemini-decision-1</code></td><td><code>medium</code></td><td>Stateless defect verdict (<code>store=False</code>) and Google Search / Maps grounding</td></tr>
+</tbody></table>
+<h2 id="how-it-works">How the harness and WebGL2 viewer work</h2>
+<ul>
+<li><strong>Headless geometry kernel (<code>bsdk_v4</code>):</strong> Built purely on <code>trimesh</code>, <code>manifold3d</code>, <code>shapely</code>, and <code>numpy</code> so districts compile headless in parallel with zero Blender dependency — providing solid primitives, manifold booleans, classical/tropical swept moldings, spline tubes, modifiers, and deformations.</li>
+<li><strong>Six-step compiler &amp; three acceptance gates:</strong> Every <code>building.py</code> passes import sandboxing, execution, structural validation, root connectivity, <code>run_tests()</code> + declared facts, and URDF + OBJ export. Every distilled skill in <code>sgcity.library</code> passes a synthetic 4-storey host function test, static AST form check, and replay swap check.</li>
+<li><strong>Zero-dependency WebGL2 2-draw-call rendering:</strong> Each exported asset is packed into an <code>int16</code>-quantised gzipped payload decoded natively via <code>DecompressionStream("gzip")</code>. All static and articulated parts render in two draw calls (opaque + translucent glass) using a WebGL2 <code>RGBA32F</code> bone-matrix texture so doors, louvered shutters, sliding sashes, and lift cabs animate smoothly at 60 fps under this site’s strict <code>default-src 'self'</code> Content-Security-Policy.</li>
+</ul>
+<h2 id="limits">Epistemic notes &amp; scope</h2>
+<ul>
+<li>The 16 Singapore buildings and 2 assembled precincts served on this page were authored through the CLI harness instantiation grounded to real OpenStreetMap way IDs and coordinates, then compiled and verified by the same six-step compiler and three skill acceptance gates used by the API harness.</li>
+<li>Running the live Gemini API builder, visual refinement, and VLM ranking commands locally requires setting <code>GEMINI_API_KEY</code> in <a href="https://github.com/yujieteo/singapore-city-agent" rel="noopener noreferrer"><code>yujieteo/singapore-city-agent</code> ↗</a>.</li>
+<li>All 3D decoding and rendering runs locally in your browser; nothing is sent to any external server.</li>
+</ul></article>`;
+  return shell("Building Singapore with Agents", "Interactive 3D articulated digital twins of Singapore landmarks, heritage shophouses, HDB heartlands, evolved skills, and street objects powered by a six-level building SDK and Google Gemini harness.", HEADER, `<main class="wrap page">${article}</main>`, ["kit/sgcity.js"], "", "/singapore-city-agent/");
 }
 
 export function apiPage(apis: PostApi[], all: Table[]): string {
