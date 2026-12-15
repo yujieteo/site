@@ -71,6 +71,7 @@ function collectRoutes(out: string): RouteBaseline {
     "/deals/",
     "/hanabi/",
     "/llms.txt",
+    "/minute-cryptic/",
     "/ordinary-life-lab/",
     "/robots.txt",
     "/singapore-city-agent/",
