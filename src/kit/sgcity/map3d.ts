@@ -282,26 +282,55 @@ vec4 shadeCityFragment(
     base = isGroundOrWater ? rgb : typ;
   }
 
-  // Continuous wallU analytic fwidth() facade detailing (zero 45-deg flip, zero moire!)
+  // Continuous wallU analytic fwidth() Strong+Refinement facade detailing across ALL 12 SG typologies (zero moire!)
   float isWall = step(abs(N.y), 0.5);
   if (uLook == 0 && isWall > 0.5) {
     if (st == 1) {
-      // HDB facade: crisp open-corridor & window rhythm above 3D void deck
-      float winV = filteredPulse((worldPos.y - 3.7) / 3.05 + 0.62, 0.44);
+      // HDB & MOE School facade: recessed glazing + sunlit window sill + precast joint lines
+      float winV = filteredPulse((worldPos.y - 3.7) / 3.05 + 0.62, 0.46);
       float winH = filteredPulse(wallU / 3.2, 0.68);
-      base = mix(base, vec3(0.20, 0.30, 0.39), winV * winH * 0.54);
+      float sillV = filteredPulse((worldPos.y - 3.7) / 3.05 + 0.54, 0.08);
+      float seamH = filteredPulse(wallU / 6.4, 0.04);
+      base = mix(base, base * 0.92, seamH * 0.35);
+      base = mix(base, vec3(0.95, 0.94, 0.90), sillV * winH * 0.35);
+      base = mix(base, vec3(0.18, 0.28, 0.38), winV * winH * 0.58);
     } else if (st == 2) {
-      // CBD curtain wall: Fresnel tinted architectural glazing + aluminum mullions & spandrels
+      // CBD, Commercial Mall & MRT Station curtain wall: Fresnel tinted glazing + mullions + spandrels
       float spandrel = filteredPulse(worldPos.y / 3.8, 0.24);
       float mullion = filteredPulse(wallU / 1.9, 0.14);
       float fres = pow(1.0 - max(dot(N, V), 0.0), 2.4);
-      vec3 glassCol = mix(base, vec3(0.58, 0.76, 0.90), fres * 0.48);
-      base = mix(glassCol, vec3(0.76, 0.81, 0.85), max(spandrel * 0.50, mullion * 0.60));
+      vec3 glassCol = mix(base, vec3(0.56, 0.76, 0.92), fres * 0.50);
+      base = mix(glassCol, vec3(0.77, 0.82, 0.86), max(spandrel * 0.52, mullion * 0.60));
     } else if (st == 3) {
-      // Shophouse / Colonial: Peranakan timber louvered shutters & stucco pilasters
+      // Shophouse / Colonial: Peranakan timber louvered shutters + crisp white stucco architraves
       float shutV = filteredPulse((worldPos.y - 3.6) / 3.4 + 0.76, 0.56);
       float shutH = filteredPulse(wallU / 2.2, 0.52);
-      base = mix(base, vec3(0.16, 0.40, 0.28), shutV * shutH * 0.68);
+      float frameV = filteredPulse((worldPos.y - 3.6) / 3.4 + 0.72, 0.64);
+      float frameH = filteredPulse(wallU / 2.2, 0.62);
+      base = mix(base, vec3(0.96, 0.95, 0.91), frameV * frameH * 0.42);
+      base = mix(base, vec3(0.15, 0.40, 0.27), shutV * shutH * 0.72);
+    } else if (st == 9) {
+      // Industrial / JTC Flatted Factory: corrugated metal cladding + horizontal clerestory ribbon glazing
+      float rib = filteredPulse(wallU / 0.85, 0.45);
+      float clerV = filteredPulse((worldPos.y - 1.2) / 4.4 + 0.68, 0.30);
+      float bayH = filteredPulse(wallU / 7.5, 0.08);
+      base *= mix(0.95, 1.03, rib);
+      base = mix(base, vec3(0.24, 0.34, 0.42), clerV * 0.56);
+      base = mix(base, vec3(0.84, 0.85, 0.86), bayH * 0.45);
+    } else if (st == 10) {
+      // Heritage Temple & Mosque masonry: ashlar stone coursing + tall arched/latticed sanctuary windows
+      float courseV = filteredPulse(worldPos.y / 1.4, 0.07);
+      float archV = filteredPulse((worldPos.y - 1.4) / 4.8 + 0.68, 0.52);
+      float archH = filteredPulse(wallU / 3.4, 0.38);
+      base *= mix(1.0, 0.90, courseV * 0.45);
+      base = mix(base, vec3(0.26, 0.16, 0.14), archV * archH * 0.55);
+    } else if (st == 11) {
+      // Contemporary Mixed-Use / Landed Residential: recessed glazed balcony bays + slab shadow lines
+      float slabV = filteredPulse(worldPos.y / 3.3, 0.14);
+      float winV = filteredPulse((worldPos.y - 0.4) / 3.3 + 0.64, 0.50);
+      float winH = filteredPulse(wallU / 3.4, 0.64);
+      base = mix(base, vec3(0.94, 0.93, 0.90), slabV * 0.42);
+      base = mix(base, vec3(0.22, 0.33, 0.43), winV * winH * 0.56);
     }
   } else if (uLook == 0 && st == 7) {
     // Rich multi-scale equatorial botanical ground dappling (rainforest & Botanic Gardens turf)

@@ -8,6 +8,7 @@ import {
   buildFourSpeciesTreeMeshes,
   buildTileBuffers,
   decodeSgt4Tile,
+  styleForTyp,
   type SpatialTile,
 } from "../src/kit/sgcity/reticulate.ts";
 
@@ -192,7 +193,11 @@ test("4-species tree meshes & L3-L5 reticulated Singapore tiles satisfy outward 
   expect(tpSchoolNames.has("Tampines Secondary School")).toBe(true);
   expect(tpESchoolNames.has("Chongzheng Primary School")).toBe(true);
   // Verify 20-byte quantized GPU instance layout (-37.5% mobile VRAM & bandwidth)
+  // AND verify ALL 12 building typologies have dedicated analytic fwidth() Strong+Refinement facade shaders (zero blank style=4!)
   expect(RETIC_INST_BYTES).toBe(20);
+  for (let typ = 0; typ < 12; typ++) {
+    expect(styleForTyp(typ)).not.toBe(4);
+  }
   // Prove exact polygon containment (zero diagonal AABB leaks) + recovered orphan civic landmarks & 3D building relations!
   const searchRows = JSON.parse(gunzipSync(readFileSync(join(DATA_ROOT, "island/search.json.gz"))).toString("utf8")) as [string, ...unknown[]][];
   expect(searchRows.some((r) => r[0].includes("Blk 24A") && r[0].includes("Dunman High"))).toBe(false);
