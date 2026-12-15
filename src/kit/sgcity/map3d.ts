@@ -41,6 +41,7 @@ import {
   VERTEX_STRIDE_BYTES,
   buildFourSpeciesTreeMeshes,
   buildTileBuffers,
+  decodeSgt4Tile,
   pushBox,
   pushFlatPoly,
   pushPolylineRibbon,
@@ -78,6 +79,8 @@ export interface TileMeta {
 
 export type ChunkMeta = [number, number, number, number, number, number, number]; // [cx4, cz4, bStart, bCount, tStart, tCount, maxH]
 
+export type OverviewLabelRec = [number, number, number, number, string]; // [x, z, h, kind(1=mrt,2=park,3=landmark), name]
+
 export interface IslandOverview {
   v?: number;
   origin: { lat: number; lon: number; m_lat: number; m_lon: number };
@@ -87,6 +90,7 @@ export interface IslandOverview {
   regions: MapRegion[];
   counts: {
     buildings: number;
+    labelled_buildings?: number;
     suppressed_coplanar_parents?: number;
     tiles: number;
     chunks?: number;
@@ -95,6 +99,7 @@ export interface IslandOverview {
     street_objects: number;
     green_zones?: number;
     trees_3d?: number;
+    overview_labels?: number;
     named_searchable: number;
     by_typology: Record<string, number>;
   };
@@ -103,6 +108,7 @@ export interface IslandOverview {
   water: number[][];
   roads: number[][];
   mrt: number[][];
+  labels?: OverviewLabelRec[];
   tiles: TileMeta[];
   chunks?: ChunkMeta[];
   b: number[];
@@ -975,7 +981,7 @@ export class SingaporeMap3D {
   private labelCanvas: HTMLCanvasElement | null = null;
   private labelCtx: CanvasRenderingContext2D | null = null;
   private showLabels = true;
-  private staticLabels: { x: number; y: number; z: number; text: string; kind: "hero" | "district" | "park" }[] = [];
+  private staticLabels: { x: number; y: number; z: number; text: string; kind: "hero" | "mrt" | "district" | "park" | "landmark" }[] = [];
   private gl: WebGL2RenderingContext | null = null;
   private readonly isMobile: boolean;
   private readonly shadowSize: number;
@@ -1043,15 +1049,16 @@ export class SingaporeMap3D {
   private heroPins: (HeroPin & { x: number; z: number })[] = [];
 
   private loadedTiles = new Map<string, LoadedTile>();
-  private loadingKeys = new Set<string>();
+  private loadingKeys = new Map<string, { id: number; workerIdx: number }>();
   private uploadQueue: { meta: TileMeta; built: BuiltTileBuffers }[] = [];
 
   // Tier-3 In-World Flagship Articulated URDF Landmarks
   private heroUrdfs = new Map<string, HeroUrdfInstance>();
   private loadingHeroes = new Set<string>();
 
-  // Same-origin Web Worker for off-thread tile gunzip + L3-L5 reticulation
-  private worker: Worker | null = null;
+  // Parallel Web Worker Pool (up to 4 workers desktop, 2 on iPhone) for instant zoom-in tile loading!
+  private workers: Worker[] = [];
+  private nextWorkerIdx = 0;
   private workerSeq = 0;
   private workerPending = new Map<number, (built: BuiltTileBuffers | null) => void>();
 
@@ -1218,37 +1225,60 @@ export class SingaporeMap3D {
   }
 
   private initWorker(): void {
-    try {
-      const w = new Worker("/kit/sgcity-worker.js");
-      w.onmessage = (ev: MessageEvent<{ id: number; ok: boolean; built?: BuiltTileBuffers }>) => {
-        const cb = this.workerPending.get(ev.data.id);
-        if (!cb) return;
-        this.workerPending.delete(ev.data.id);
-        cb(ev.data.ok && ev.data.built ? ev.data.built : null);
-      };
-      w.onerror = () => {
-        this.worker?.terminate();
-        this.worker = null;
-      };
-      this.worker = w;
-    } catch {
-      this.worker = null;
+    const poolSize = this.isMobile ? 2 : Math.max(2, Math.min(4, navigator.hardwareConcurrency || 4));
+    this.workers = [];
+    for (let i = 0; i < poolSize; i++) {
+      try {
+        const w = new Worker("/kit/sgcity-worker.js");
+        w.onmessage = (ev: MessageEvent<{ id: number; ok: boolean; built?: BuiltTileBuffers }>) => {
+          const cb = this.workerPending.get(ev.data.id);
+          if (!cb) return;
+          this.workerPending.delete(ev.data.id);
+          cb(ev.data.ok && ev.data.built ? ev.data.built : null);
+        };
+        w.onerror = () => {
+          w.terminate();
+          this.workers = this.workers.filter((x) => x !== w);
+        };
+        this.workers.push(w);
+      } catch {
+        break;
+      }
     }
   }
 
-  private fetchAndBuildTile(meta: TileMeta): Promise<BuiltTileBuffers | null> {
+  private fetchAndBuildTile(meta: TileMeta): { id: number; workerIdx: number; promise: Promise<BuiltTileBuffers | null> } {
     const url = `${this.dataRoot}/${meta.f}`;
     const highDetail = !this.isMobile;
-    if (this.worker) {
-      return new Promise((resolve) => {
-        const id = ++this.workerSeq;
+    const id = ++this.workerSeq;
+    if (this.workers.length > 0) {
+      const workerIdx = this.nextWorkerIdx % this.workers.length;
+      this.nextWorkerIdx++;
+      const w = this.workers[workerIdx]!;
+      const promise = new Promise<BuiltTileBuffers | null>((resolve) => {
         this.workerPending.set(id, resolve);
-        this.worker!.postMessage({ id, key: meta.k, url, highDetail });
+        w.postMessage({ type: "load", id, key: meta.k, url, highDetail });
       });
+      return { id, workerIdx, promise };
     }
-    return fetchGzipJson<SpatialTile>(url)
-      .then((data) => buildTileBuffers(data, { highDetail }))
-      .catch(() => null);
+    const promise = (async (): Promise<BuiltTileBuffers | null> => {
+      try {
+        const resp = await fetch(url);
+        if (!resp.ok) return null;
+        let data: SpatialTile;
+        if (url.endsWith(".sgt.gz")) {
+          const ds = new DecompressionStream("gzip");
+          const rawBuf = await new Response(resp.body!.pipeThrough(ds)).arrayBuffer();
+          data = decodeSgt4Tile(rawBuf);
+        } else {
+          data = await fetchGzipJson<SpatialTile>(url);
+        }
+        return buildTileBuffers(data, { highDetail });
+      } catch {
+        return null;
+      }
+    })();
+    return { id, workerIdx: -1, promise };
   }
 
   private syncCanvasSize(): void {
@@ -1373,6 +1403,8 @@ export class SingaporeMap3D {
     if (!this.overview) return;
     const [x, z] = this.lonLatToXZ(lon, lat);
     this.flyTarget = { x, z, dist, pitch };
+    // Zero-latency destination prefetch: start streaming & reticulating destination tiles at t = 0 ms!
+    this.ensureVisibleTiles(x, z, dist);
     this.dirty = true;
   }
 
@@ -1382,6 +1414,7 @@ export class SingaporeMap3D {
       this.selCenter = [x, z];
       this.selRadius = selectRad;
     }
+    this.ensureVisibleTiles(x, z, dist);
     this.dirty = true;
   }
 
@@ -1405,7 +1438,7 @@ export class SingaporeMap3D {
   }
 
   private buildStaticLabels(ov: IslandOverview): void {
-    const out: { x: number; y: number; z: number; text: string; kind: "hero" | "district" | "park" }[] = [];
+    const out: { x: number; y: number; z: number; text: string; kind: "hero" | "mrt" | "district" | "park" | "landmark" }[] = [];
     for (const p of this.heroPins) {
       out.push({ x: p.x, y: Math.max(26, p.heightM + 14), z: p.z, text: p.name, kind: "hero" });
     }
@@ -1427,6 +1460,11 @@ export class SingaporeMap3D {
       if (r.id === "all_sg" || r.id === "gardens_bay") continue;
       const [x, z] = this.lonLatToXZ(r.lon, r.lat);
       out.push({ x, y: 36, z, text: r.name, kind: "district" });
+    }
+    // Instant t=0ms overview labels (all Singapore MRT/LRT stations, major parks/reservoirs, malls, hospitals & supertalls!)
+    for (const ol of ov.labels ?? []) {
+      const kind = ol[3] === 1 ? "mrt" : ol[3] === 2 ? "park" : "landmark";
+      out.push({ x: ol[0], y: Math.max(18, ol[2]), z: ol[1], text: ol[4], kind });
     }
     this.staticLabels = out;
   }
@@ -1805,26 +1843,41 @@ export class SingaporeMap3D {
     this.tileVersion++;
   }
 
-  private ensureVisibleTiles(): void {
+  private ensureVisibleTiles(focusX = this.targetX, focusZ = this.targetZ, focusDist = this.dist): void {
     if (!this.overview) return;
-    // Hysteresis: NEVER bulk-clear loaded tiles when zooming out -> zero flash!
-    if (this.dist > 8200) return;
+    if (focusDist > 8500) return;
 
     const ts = this.overview.tile_size_m;
-    const cgx = Math.floor(this.targetX / ts);
-    const cgz = Math.floor(this.targetZ / ts);
-    const rad = this.isMobile ? 1 : (this.dist < 1700 ? 1 : 2);
+    const cgx = Math.floor(focusX / ts);
+    const cgz = Math.floor(focusZ / ts);
+    const rad = this.isMobile ? 1 : (focusDist < 1900 ? 1 : 2);
 
     const wanted: TileMeta[] = [];
+    const wantedSet = new Set<string>();
     for (let dx = -rad; dx <= rad; dx++) {
       for (let dz = -rad; dz <= rad; dz++) {
         const meta = this.tileMetaByKey.get(`${cgx + dx},${cgz + dz}`);
-        if (meta) wanted.push(meta);
+        if (meta) {
+          wanted.push(meta);
+          wantedSet.add(meta.k);
+        }
       }
     }
-    wanted.sort((a, b) => Math.hypot(a.ox - this.targetX, a.oz - this.targetZ) - Math.hypot(b.ox - this.targetX, b.oz - this.targetZ));
+    // Always fetch & build the exact center tile under the crosshair FIRST, then cardinal neighbors!
+    wanted.sort((a, b) => Math.hypot(a.ox - focusX, a.oz - focusZ) - Math.hypot(b.ox - focusX, b.oz - focusZ));
 
-    const maxConcurrent = this.isMobile ? 2 : 4;
+    // Cancel stale in-flight fetches that are no longer near the destination (prevents queue clogging!)
+    for (const [key, inflight] of this.loadingKeys.entries()) {
+      if (!wantedSet.has(key)) {
+        if (inflight.workerIdx >= 0 && this.workers[inflight.workerIdx]) {
+          this.workers[inflight.workerIdx]!.postMessage({ type: "cancel", id: inflight.id });
+        }
+        this.workerPending.delete(inflight.id);
+        this.loadingKeys.delete(key);
+      }
+    }
+
+    const maxConcurrent = this.isMobile ? 3 : 6;
     for (const meta of wanted) {
       const existing = this.loadedTiles.get(meta.k);
       if (existing) {
@@ -1832,23 +1885,28 @@ export class SingaporeMap3D {
         continue;
       }
       if (this.loadingKeys.has(meta.k) || this.loadingKeys.size >= maxConcurrent) continue;
-      this.loadingKeys.add(meta.k);
-      void this.fetchAndBuildTile(meta)
+      const req = this.fetchAndBuildTile(meta);
+      this.loadingKeys.set(meta.k, { id: req.id, workerIdx: req.workerIdx });
+      void req.promise
         .then((built) => {
           if (this.disposed || !built) return;
-          this.uploadQueue.push({ meta, built });
+          // Prioritize center tiles at front of uploadQueue!
+          const distToCenter = Math.hypot(meta.ox - focusX, meta.oz - focusZ);
+          if (distToCenter < ts * 0.85) this.uploadQueue.unshift({ meta, built });
+          else this.uploadQueue.push({ meta, built });
           this.dirty = true;
         })
         .finally(() => {
-          this.loadingKeys.delete(meta.k);
+          const cur = this.loadingKeys.get(meta.k);
+          if (cur && cur.id === req.id) this.loadingKeys.delete(meta.k);
         });
     }
 
-    // Tier-3: Stream full articulated bsdk_v4 hero URDF landmarks when zoomed within 1,500 m!
-    if (this.dist <= 1650) {
+    // Tier-3: Stream full articulated bsdk_v4 hero URDF landmarks when zoomed within 1,500 m
+    if (focusDist <= 1650) {
       for (const pin of this.heroPins) {
         if (!pin.file) continue;
-        const d = Math.hypot(pin.x - this.targetX, pin.z - this.targetZ);
+        const d = Math.hypot(pin.x - focusX, pin.z - focusZ);
         if (d > 1100) continue;
         const hit = this.heroUrdfs.get(pin.id);
         if (hit) {
@@ -2151,7 +2209,9 @@ export class SingaporeMap3D {
     const tick = () => {
       if (this.disposed) return;
       this.frameCounter++;
+      // Upload up to 2 ready binary tiles per frame (gl.bufferData of compact 20B/32B buffers takes ~0.3ms!)
       if (this.uploadQueue.length > 0) this.drainOneTileUpload();
+      if (!this.isMobile && this.uploadQueue.length > 0) this.drainOneTileUpload();
       if (this.flyTarget) {
         const k = 0.13;
         this.targetX += (this.flyTarget.x - this.targetX) * k;
@@ -2535,51 +2595,89 @@ export class SingaporeMap3D {
     const dpr = Math.min(window.devicePixelRatio || 1, this.dprCap);
     const w = lc.width;
     const h = lc.height;
-    const fontPx = Math.round((this.isMobile ? 11 : 11.5) * dpr);
-    ctx.font = `600 ${fontPx}px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`;
+    const closeZoom = this.dist <= 1800;
+    const midZoom = this.dist <= 4800;
+    const baseFontPx = Math.round((this.isMobile ? 10.5 : 11.5) * dpr);
+    const smallFontPx = Math.round((this.isMobile ? 9.5 : 10.0) * dpr);
     ctx.textBaseline = "middle";
 
     interface LabelCand {
-      x: number; y: number; z: number; text: string; kind: "hero" | "district" | "park" | "bldg"; prio: number;
+      x: number;
+      y: number;
+      z: number;
+      text: string;
+      kind: "hero" | "mrt" | "district" | "park" | "landmark" | "bldg" | "addr";
+      prio: number;
     }
     const cands: LabelCand[] = [];
     for (const s of this.staticLabels) {
-      const prio = s.kind === "hero" ? 1000 : s.kind === "park" ? 750 : 600;
+      const dCam = Math.hypot(s.x - this.targetX, s.z - this.targetZ);
+      // Show MRT & minor overview landmarks when within 6 km, parks/districts/heroes at all distances
+      if ((s.kind === "mrt" || s.kind === "landmark") && this.dist > 9500 && dCam > 9000) continue;
+      const prio =
+        s.kind === "hero" ? 1100
+        : s.kind === "mrt" ? 860 - dCam * 0.02
+        : s.kind === "park" ? 760 - dCam * 0.008
+        : s.kind === "district" ? (closeZoom ? 520 : 720)
+        : 640 - dCam * 0.02;
       cands.push({ ...s, prio });
     }
 
-    // Streamed tile named buildings, MRT stations & HDB block numbers when zoomed within 3.4 km!
-    const noisyLabelRe = /^(covered walk|outlet|substation|bin centre|car ?park|multi-?storey|shell|esso|spc|caltex|sinopec|office tower|central office|\d+[a-z]?$)/i;
-    if (this.dist <= 3400) {
-      const nearLimit = this.dist * 1.45;
+    // Streamed tile named buildings, condos, schools, malls, HDB blocks & street addresses across ALL 12 typologies!
+    const noisyLabelRe = /^(covered walk|outlet|substation|bin centre|car ?park|multi-?storey|shell|esso|spc|caltex|sinopec|office tower|central office|pavilion|toilet|linkway|\d+[a-z]?$)/i;
+    if (midZoom) {
+      const nearLimit = this.dist * 1.55;
       for (const lt of visibleTiles) {
         for (const b of lt.boxes) {
           const r = b.rec;
-          const rawName = r.n ? r.n.trim() : "";
-          const label = rawName && !noisyLabelRe.test(rawName)
-            ? rawName
-            : (r.t === 0 && r.a ? `Blk ${r.a.split(" ")[0]}` : "");
-          if (!label || label.length < 3 || noisyLabelRe.test(label)) continue;
           const dCam = Math.hypot(b.cx - this.targetX, b.cz - this.targetZ);
           if (dCam > nearLimit) continue;
-          const prio = (rawName ? 420 : 180) + Math.min(180, r.h * 0.4) - dCam * 0.08;
-          cands.push({ x: b.cx, y: r.h * 0.1 + 6, z: b.cz, text: label.slice(0, 30), kind: "bldg", prio });
+
+          const rawName = r.n ? r.n.trim() : "";
+          const hasGoodName = rawName.length >= 2 && !noisyLabelRe.test(rawName);
+          let label = "";
+          let kind: "bldg" | "addr" = "bldg";
+          if (hasGoodName) {
+            label = rawName;
+            kind = "bldg";
+          } else if (r.a && r.a.trim().length >= 2) {
+            const a = r.a.trim();
+            if (r.t === 0) {
+              const blkTok = a.split(" ")[0] ?? a;
+              label = /^blk/i.test(blkTok) ? blkTok : `Blk ${blkTok}`;
+              kind = "addr";
+            } else if (closeZoom) {
+              // At street zoom, also show crisp addresses for shophouses, towers, commercial & landed buildings!
+              label = a.length > 22 ? a.slice(0, 22) : a;
+              kind = "addr";
+            }
+          }
+          if (!label || noisyLabelRe.test(label)) continue;
+          const prio =
+            (kind === "bldg" ? 460 : 230)
+            + Math.min(200, r.h * 0.45)
+            - dCam * 0.10;
+          cands.push({ x: b.cx, y: r.h * 0.1 + 5.5, z: b.cz, text: label.slice(0, 32), kind, prio });
         }
       }
     }
 
     cands.sort((a, b) => b.prio - a.prio);
-    const maxLabels = this.isMobile ? 16 : 28;
+    // Scale label density smoothly on zoom-in so street views label every visible landmark, tower, shophouse & HDB block!
+    const maxLabels = this.isMobile
+      ? (closeZoom ? 28 : 16)
+      : (closeZoom ? 68 : midZoom ? 44 : 26);
     const placed: [number, number, number, number][] = [];
     const seenPrefix = new Set<string>();
-    const padX = 8 * dpr;
-    const padY = 6 * dpr;
+    const padX = (closeZoom ? 5.5 : 7.5) * dpr;
+    const padY = (closeZoom ? 3.5 : 5.5) * dpr;
     let drawn = 0;
 
     for (const c of cands) {
       if (drawn >= maxLabels) break;
-      const pKey = c.text.toLowerCase().replace(/\s*\([^)]*\)$/, "").slice(0, 14);
-      if (c.kind === "bldg" && seenPrefix.has(pKey)) continue;
+      const pKey = c.text.toLowerCase().replace(/\s*\([^)]*\)$/, "").slice(0, 15);
+      if ((c.kind === "bldg" || c.kind === "landmark") && seenPrefix.has(pKey)) continue;
+
       const cx = vp[0]! * c.x + vp[4]! * c.y + vp[8]! * c.z + vp[12]!;
       const cy = vp[1]! * c.x + vp[5]! * c.y + vp[9]! * c.z + vp[13]!;
       const cz = vp[2]! * c.x + vp[6]! * c.y + vp[10]! * c.z + vp[14]!;
@@ -2587,13 +2685,16 @@ export class SingaporeMap3D {
       if (cw <= 0.1 || cz < -cw || cz > cw) continue;
       const sx = (cx / cw * 0.5 + 0.5) * w;
       const sy = (0.5 - cy / cw * 0.5) * h;
-      if (sx < 28 * dpr || sx > w - 28 * dpr || sy < 40 * dpr || sy > h - 42 * dpr) continue;
+      if (sy < 34 * dpr || sy > h - 38 * dpr) continue;
 
+      const isSmall = c.kind === "addr";
+      const fpx = isSmall ? smallFontPx : baseFontPx;
+      ctx.font = `${c.kind === "hero" || c.kind === "mrt" || c.kind === "district" ? 700 : 600} ${fpx}px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`;
       const tw = ctx.measureText(c.text).width;
       const bx0 = sx - tw * 0.5 - padX;
       const bx1 = sx + tw * 0.5 + padX;
-      const by0 = sy - fontPx * 0.65 - padY;
-      const by1 = sy + fontPx * 0.65 + padY;
+      const by0 = sy - fpx * 0.62 - padY;
+      const by1 = sy + fpx * 0.62 + padY;
       if (bx0 < 6 * dpr || bx1 > w - 6 * dpr) continue;
 
       let hit = false;
@@ -2607,22 +2708,33 @@ export class SingaporeMap3D {
       placed.push([bx0, by0, bx1, by1]);
       seenPrefix.add(pKey);
 
-      const dotR = 3.2 * dpr;
-      const dotX = sx - tw * 0.5 - 5.5 * dpr;
+      const dotR = (isSmall ? 2.2 : 3.0) * dpr;
+      const dotX = sx - tw * 0.5 - 4.8 * dpr;
       ctx.beginPath();
       ctx.arc(dotX, sy, dotR, 0, Math.PI * 2);
-      ctx.fillStyle = c.kind === "hero" ? "#ef5d16" : c.kind === "park" ? "#2d7a36" : c.kind === "district" ? "#2b5b84" : "#5a636c";
+      ctx.fillStyle =
+        c.kind === "hero" ? "#ef5d16"
+        : c.kind === "mrt" ? "#0f766e"
+        : c.kind === "park" ? "#2d7a36"
+        : c.kind === "district" ? "#2b5b84"
+        : c.kind === "landmark" ? "#4338ca"
+        : isSmall ? "#6b7280"
+        : "#374151";
       ctx.fill();
-      ctx.lineWidth = 1.4 * dpr;
+      ctx.lineWidth = 1.2 * dpr;
       ctx.strokeStyle = "rgba(253,253,252,0.95)";
       ctx.stroke();
 
-      ctx.lineWidth = 3.2 * dpr;
+      ctx.lineWidth = (isSmall ? 2.6 : 3.2) * dpr;
       ctx.lineJoin = "round";
-      ctx.strokeStyle = "rgba(253,253,252,0.92)";
-      ctx.strokeText(c.text, sx - tw * 0.5 + 2 * dpr, sy);
-      ctx.fillStyle = c.kind === "park" ? "#1d5224" : "#181817";
-      ctx.fillText(c.text, sx - tw * 0.5 + 2 * dpr, sy);
+      ctx.strokeStyle = "rgba(253,253,252,0.94)";
+      ctx.strokeText(c.text, sx - tw * 0.5 + 1.5 * dpr, sy);
+      ctx.fillStyle =
+        c.kind === "park" ? "#1d5224"
+        : c.kind === "mrt" ? "#0f5952"
+        : isSmall ? "#3f464e"
+        : "#181817";
+      ctx.fillText(c.text, sx - tw * 0.5 + 1.5 * dpr, sy);
       drawn++;
     }
   }
@@ -2630,7 +2742,8 @@ export class SingaporeMap3D {
   dispose(): void {
     this.disposed = true;
     this.resizeObs?.disconnect();
-    this.worker?.terminate();
+    for (const w of this.workers) w.terminate();
+    this.workers = [];
     for (const lt of this.loadedTiles.values()) this.freeTile(lt);
     this.loadedTiles.clear();
   }

@@ -1,31 +1,47 @@
-// Same-origin Web Worker (/kit/sgcity-worker.js) for zero-jank Singapore tile streaming &
-// L3-L5 architectural reticulation. Fetches gzipped spatial tiles, decompresses natively via
-// DecompressionStream("gzip"), builds 36-byte/vertex GPU-ready buffers + 4-species tree
-// instance arrays off-thread, and transfers raw ArrayBuffers zero-copy back to the main thread.
+// Same-origin Web Worker (/kit/sgcity-worker.js) for ultra-fast parallel Singapore tile
+// streaming, SGT4 binary decoding, and L3-L5 architectural reticulation.
+// Supports AbortController cancellation so rapid zoom/pan across the island never stalls on stale tiles.
 
-import { buildTileBuffers, type SpatialTile } from "../sgcity/reticulate.ts";
+import { buildTileBuffers, decodeSgt4Tile, type SpatialTile } from "../sgcity/reticulate.ts";
 
-interface TileReq {
-  id: number;
-  key: string;
-  url: string;
-  highDetail: boolean;
-}
+type WorkerMsg =
+  | { type?: "load"; id: number; key: string; url: string; highDetail: boolean }
+  | { type: "cancel"; id: number };
 
-self.onmessage = async (ev: MessageEvent<TileReq>) => {
-  const { id, key, url, highDetail } = ev.data;
+const active = new Map<number, AbortController>();
+
+self.onmessage = async (ev: MessageEvent<WorkerMsg>) => {
+  const msg = ev.data;
+  if (msg.type === "cancel") {
+    active.get(msg.id)?.abort();
+    active.delete(msg.id);
+    return;
+  }
+
+  const { id, key, url, highDetail } = msg;
+  const ctrl = new AbortController();
+  active.set(id, ctrl);
   try {
-    const resp = await fetch(url);
+    const resp = await fetch(url, { signal: ctrl.signal });
     if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+
     let data: SpatialTile;
-    if (url.endsWith(".gz")) {
+    if (url.endsWith(".sgt.gz")) {
+      const ds = new DecompressionStream("gzip");
+      const rawBuf = await new Response(resp.body!.pipeThrough(ds)).arrayBuffer();
+      data = decodeSgt4Tile(rawBuf);
+    } else if (url.endsWith(".json.gz")) {
       const ds = new DecompressionStream("gzip");
       const text = await new Response(resp.body!.pipeThrough(ds)).text();
       data = JSON.parse(text) as SpatialTile;
     } else {
       data = (await resp.json()) as SpatialTile;
     }
+
+    if (ctrl.signal.aborted) return;
     const built = buildTileBuffers(data, { highDetail });
+    if (ctrl.signal.aborted) return;
+
     const transfers: Transferable[] = [
       built.greenBuf,
       built.roadBuf,
@@ -36,16 +52,20 @@ self.onmessage = async (ev: MessageEvent<TileReq>) => {
       built.treeSpecies[2],
       built.treeSpecies[3],
     ];
-    (self as unknown as { postMessage: (msg: unknown, transfer: Transferable[]) => void }).postMessage(
+    (self as unknown as { postMessage: (m: unknown, t: Transferable[]) => void }).postMessage(
       { id, key, ok: true, built },
       transfers,
     );
   } catch (err) {
-    (self as unknown as { postMessage: (msg: unknown) => void }).postMessage({
-      id,
-      key,
-      ok: false,
-      error: String(err),
-    });
+    if (!ctrl.signal.aborted) {
+      (self as unknown as { postMessage: (m: unknown) => void }).postMessage({
+        id,
+        key,
+        ok: false,
+        error: String(err),
+      });
+    }
+  } finally {
+    active.delete(id);
   }
 };

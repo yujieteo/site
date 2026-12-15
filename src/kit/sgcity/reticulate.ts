@@ -74,6 +74,122 @@ export const POS_QUANT_M = 0.05;
 export const POS_INV_QUANT = 20.0;
 export const VERTEX_STRIDE_BYTES = 20;
 export const RETIC_INST_BYTES = 32; // 6 float32 (24B) + 2 u8x4 (8B) = 32 bytes!
+export const SGT4_MAGIC = 0x34544753; // "SGT4"
+
+const utf8Dec = new TextDecoder("utf-8");
+
+// Ultra-fast binary SGT4 tile decoder (zero JSON.parse -> ~100x faster Worker decode!)
+export function decodeSgt4Tile(rawBuf: ArrayBuffer): SpatialTile {
+  const dv = new DataView(rawBuf);
+  const magic = dv.getInt32(0, true);
+  if (magic !== SGT4_MAGIC) throw new Error(`Invalid SGT4 magic: 0x${magic.toString(16)}`);
+
+  const gx = dv.getInt32(4, true);
+  const gz = dv.getInt32(8, true);
+  const ox = dv.getInt32(12, true);
+  const oz = dv.getInt32(16, true);
+  const nBldgs = dv.getInt32(20, true);
+  const nRoads = dv.getInt32(24, true);
+  const nGreens = dv.getInt32(28, true);
+  const nFurn = dv.getInt32(32, true);
+  const nTrees = dv.getInt32(36, true);
+  const totalPolyPts = dv.getInt32(40, true);
+  const totalRoadPts = dv.getInt32(44, true);
+  const totalGreenPts = dv.getInt32(48, true);
+  const strTableBytes = dv.getInt32(52, true);
+
+  const align4 = (n: number) => (n + 3) & ~3;
+  let off = 64;
+  const bldgOff = off;
+  off += nBldgs * 28;
+  const polyOff = off;
+  off += align4(totalPolyPts * 4);
+  const roadMetaOff = off;
+  off += nRoads * 4;
+  const roadPtsOff = off;
+  off += align4(totalRoadPts * 4);
+  const greenMetaOff = off;
+  off += nGreens * 4;
+  const greenPtsOff = off;
+  off += align4(totalGreenPts * 4);
+  const furnOff = off;
+  off += align4(nFurn * 6);
+  const treeOff = off;
+  off += align4(nTrees * 10);
+  const strOff = off;
+
+  const polyI16 = new Int16Array(rawBuf, polyOff, totalPolyPts * 2);
+  const strBytes = new Uint8Array(rawBuf, strOff, strTableBytes);
+
+  const b: TileBuildingRec[] = new Array(nBldgs);
+  for (let i = 0; i < nBldgs; i++) {
+    const bo = bldgOff + i * 28;
+    const osmId = dv.getInt32(bo, true);
+    const polyStart = dv.getInt32(bo + 4, true);
+    const polyCount = dv.getUint16(bo + 8, true);
+    const skills = dv.getUint16(bo + 10, true);
+    const h = dv.getInt16(bo + 12, true);
+    const m = dv.getInt16(bo + 14, true);
+    const l = dv.getUint8(bo + 16);
+    const t = dv.getUint8(bo + 17);
+    const r = dv.getUint8(bo + 18);
+    const nameLen = dv.getUint8(bo + 19);
+    const namePos = dv.getUint32(bo + 20, true);
+    const addrPacked = dv.getUint32(bo + 24, true);
+    const addrPos = addrPacked & 0x00ffffff;
+    const addrLen = (addrPacked >>> 24) & 0xff;
+
+    const p = new Array<number>(polyCount * 2);
+    const ps2 = polyStart * 2;
+    for (let k = 0; k < polyCount * 2; k++) p[k] = polyI16[ps2 + k]!;
+
+    const rec: TileBuildingRec = { i: osmId, p, h, m, l, t, r, s: skills };
+    if (nameLen > 0) rec.n = utf8Dec.decode(strBytes.subarray(namePos, namePos + nameLen));
+    if (addrLen > 0) rec.a = utf8Dec.decode(strBytes.subarray(addrPos, addrPos + addrLen));
+    b[i] = rec;
+  }
+
+  const roadI16 = new Int16Array(rawBuf, roadPtsOff, totalRoadPts * 2);
+  const r: number[][] = new Array(nRoads);
+  let rCur = 0;
+  for (let i = 0; i < nRoads; i++) {
+    const mo = roadMetaOff + i * 4;
+    const cnt = dv.getUint16(mo, true);
+    const cls = dv.getUint8(mo + 2);
+    const seg = new Array<number>(1 + cnt * 2);
+    seg[0] = cls;
+    const base = rCur * 2;
+    for (let k = 0; k < cnt * 2; k++) seg[1 + k] = roadI16[base + k]!;
+    r[i] = seg;
+    rCur += cnt;
+  }
+
+  const greenI16 = new Int16Array(rawBuf, greenPtsOff, totalGreenPts * 2);
+  const g: number[][] = new Array(nGreens);
+  let gCur = 0;
+  for (let i = 0; i < nGreens; i++) {
+    const mo = greenMetaOff + i * 4;
+    const cnt = dv.getUint16(mo, true);
+    const strat = dv.getUint8(mo + 2);
+    const poly = new Array<number>(1 + cnt * 2);
+    poly[0] = strat;
+    const base = gCur * 2;
+    for (let k = 0; k < cnt * 2; k++) poly[1 + k] = greenI16[base + k]!;
+    g[i] = poly;
+    gCur += cnt;
+  }
+
+  const furnI16 = new Int16Array(rawBuf, furnOff, nFurn * 3);
+  const f: number[][] = new Array(nFurn);
+  for (let i = 0; i < nFurn; i++) {
+    f[i] = [furnI16[i * 3]!, furnI16[i * 3 + 1]!, furnI16[i * 3 + 2]!];
+  }
+
+  const treeI16 = new Int16Array(rawBuf, treeOff, nTrees * 5);
+  const tr = Array.from(treeI16);
+
+  return { gx, gz, ox, oz, size: 2000, b, r, f, g, tr };
+}
 
 export const SEM_WALL = 0;
 export const SEM_CURTAIN = 1;

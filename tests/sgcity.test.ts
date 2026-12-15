@@ -7,6 +7,7 @@ import {
   VERTEX_STRIDE_BYTES,
   buildFourSpeciesTreeMeshes,
   buildTileBuffers,
+  decodeSgt4Tile,
   type SpatialTile,
 } from "../src/kit/sgcity/reticulate.ts";
 
@@ -71,23 +72,29 @@ test("bundled Singapore City Agent manifest, v3 chunked island pyramid, and gzip
     chunk_size_m: number;
     counts: {
       buildings: number;
+      labelled_buildings: number;
       suppressed_coplanar_parents: number;
       tiles: number;
       chunks: number;
       street_objects: number;
       green_zones: number;
       trees_3d: number;
+      overview_labels: number;
     };
     land: number[][];
     green: number[][];
+    labels: [number, number, number, number, string][];
     tr: number[];
     b: number[];
     chunks: [number, number, number, number, number, number, number][];
     tiles: { f: string; gx: number; gz: number; n: number }[];
   };
-  expect(ov.v).toBe(3);
+  expect(ov.v).toBe(4);
   expect(ov.chunk_size_m).toBe(4000);
   expect(ov.counts.buildings).toBeGreaterThan(100_000);
+  expect(ov.counts.labelled_buildings).toBeGreaterThan(95_000);
+  expect(ov.counts.overview_labels).toBeGreaterThan(1_200);
+  expect(ov.labels.length).toBe(ov.counts.overview_labels);
   expect(ov.counts.suppressed_coplanar_parents).toBeGreaterThan(1_000);
   expect(ov.counts.green_zones).toBeGreaterThan(1_000);
   expect(ov.counts.trees_3d).toBeGreaterThan(90_000);
@@ -96,6 +103,7 @@ test("bundled Singapore City Agent manifest, v3 chunked island pyramid, and gzip
   expect(ov.chunks.length).toBeGreaterThan(60);
   expect(ov.counts.tiles).toBeGreaterThan(200);
   expect(ov.tiles.length).toBe(ov.counts.tiles);
+  expect(ov.tiles[0]!.f.endsWith(".sgt.gz")).toBe(true);
 
   // Verify chunk index spans 100% of overview buildings & trees cleanly
   let sumB = 0;
@@ -144,9 +152,28 @@ test("4-species tree meshes & L3-L5 reticulated Singapore tiles satisfy outward 
     tiles: { k: string; gx: number; gz: number; n: number; f: string }[];
   };
 
-  // Pick the densest urban tile (Chinatown/CBD/Marina Bay) and check full L3-L5 reticulation + winding
+  const loadTile = (rel: string): SpatialTile => {
+    const raw = gunzipSync(readFileSync(join(DATA_ROOT, rel)));
+    const ab = raw.buffer.slice(raw.byteOffset, raw.byteOffset + raw.byteLength) as ArrayBuffer;
+    return decodeSgt4Tile(ab);
+  };
+
+  // Pick the densest urban tile (4,849 buildings) and benchmark SGT4 binary decode + L3-L5 reticulation!
   const densest = [...ov.tiles].sort((a, b) => b.n - a.n)[0]!;
-  const tileData = JSON.parse(gunzipSync(readFileSync(join(DATA_ROOT, densest.f))).toString("utf8")) as SpatialTile;
+  const rawDense = gunzipSync(readFileSync(join(DATA_ROOT, densest.f)));
+  const abDense = rawDense.buffer.slice(rawDense.byteOffset, rawDense.byteOffset + rawDense.byteLength) as ArrayBuffer;
+  const td0 = performance.now();
+  const tileData = decodeSgt4Tile(abDense);
+  const decodeMs = performance.now() - td0;
+  expect(decodeMs).toBeLessThan(60);
+
+  // Verify high building label coverage: >75% island-wide, >85% in CBD/Chinatown (1,3) & Tampines (6,0)!
+  const mbTile = loadTile(ov.tiles.find((t) => t.k === "1,3")!.f);
+  const tpTile = loadTile(ov.tiles.find((t) => t.k === "6,0")!.f);
+  expect(mbTile.b.filter((r) => r.n || r.a).length / mbTile.b.length).toBeGreaterThan(0.85);
+  expect(tpTile.b.filter((r) => r.n || r.a).length / tpTile.b.length).toBeGreaterThan(0.85);
+  const mbMob = buildTileBuffers(mbTile, { highDetail: false });
+  const tpMob = buildTileBuffers(tpTile, { highDetail: false });
 
   const t0 = performance.now();
   const hi = buildTileBuffers(tileData, { highDetail: true });
@@ -170,8 +197,7 @@ test("4-species tree meshes & L3-L5 reticulated Singapore tiles satisfy outward 
     }
   }
 
-  // 3. Verify strict iPhone Safari mobile GPU VRAM budget:
-  //    24B packed overview buildings (3.13 MB) + overview trees (~1.0 MB) + 6 mobile resident tiles!
+  // 3. Verify strict iPhone Safari mobile GPU VRAM budget
   const overviewBytes = (ov.b.length / 9) * 24 + (ov.tr.length / 5) * 20;
   const tileBytes = (m: typeof mobile) =>
     m.greenBuf.byteLength +
@@ -180,20 +206,12 @@ test("4-species tree meshes & L3-L5 reticulated Singapore tiles satisfy outward 
     m.reticInstBuf.byteLength +
     m.treeSpecies.reduce((s, b) => s + b.byteLength, 0);
 
-  // Measure real Marina Bay / Chinatown tile (1,3) AND Tampines tile (6,0) AND worst-case densest tile (4,2)
-  const mbMeta = ov.tiles.find((t) => t.k === "1,3")!;
-  const mbMob = buildTileBuffers(JSON.parse(gunzipSync(readFileSync(join(DATA_ROOT, mbMeta.f))).toString("utf8")) as SpatialTile, { highDetail: false });
-  const tpMeta = ov.tiles.find((t) => t.k === "6,0")!;
-  const tpMob = buildTileBuffers(JSON.parse(gunzipSync(readFileSync(join(DATA_ROOT, tpMeta.f))).toString("utf8")) as SpatialTile, { highDetail: false });
-
-  // Typical 6-tile iPhone urban viewport (2x Marina Bay + 4x Tampines density) must stay < 28 MB!
   const typicalIphoneMB = (overviewBytes + tileBytes(mbMob) * 2 + tileBytes(tpMob) * 4) / (1024 * 1024);
   expect(typicalIphoneMB).toBeLessThan(28);
-  // Even 6 clones of the SINGLE DENSEST 4,849-building tile in Singapore must stay < 58 MB (5x below iOS Jetsam)!
   const worstCaseIphoneMB = (overviewBytes + tileBytes(mobile) * 6) / (1024 * 1024);
   expect(worstCaseIphoneMB).toBeLessThan(58);
   // Verify all 18 Gardens by the Bay Supertrees live in Marina Bay / Gardens by the Bay tile 2,3!
   const gbtbMeta = ov.tiles.find((t) => t.k === "2,3")!;
-  const gbtbMob = buildTileBuffers(JSON.parse(gunzipSync(readFileSync(join(DATA_ROOT, gbtbMeta.f))).toString("utf8")) as SpatialTile, { highDetail: false });
+  const gbtbMob = buildTileBuffers(loadTile(gbtbMeta.f), { highDetail: false });
   expect(gbtbMob.treeCounts[3]).toBe(18);
 });

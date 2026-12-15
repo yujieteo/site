@@ -370,10 +370,10 @@ async function init(): Promise<void> {
 <div class="sgc sgc-wide">
   <div class="sgc-metrics">
     <div class="sgc-kpi"><strong>${fmtInt(ovc.buildings)}</strong><span>Deduplicated SG buildings on 3D map</span></div>
-    <div class="sgc-kpi"><strong>${fmtInt(ovc.trees_3d ?? 0)}</strong><span>Instanced 3D tropical trees &amp; palms</span></div>
+    <div class="sgc-kpi"><strong>${fmtInt(ovc.labelled_buildings ?? ovc.named_searchable)}</strong><span>Labelled SG buildings &amp; blocks</span></div>
+    <div class="sgc-kpi"><strong>${fmtInt(ovc.trees_3d ?? 0)}</strong><span>4-species 3D tropical trees &amp; Supertrees</span></div>
     <div class="sgc-kpi"><strong>${fmtInt(ovc.green_zones ?? 0)}</strong><span>Nature reserves, parks &amp; lawns</span></div>
-    <div class="sgc-kpi"><strong>${fmtInt(ovc.tiles)}</strong><span>Streamed 2 km × 2 km spatial tiles</span></div>
-    <div class="sgc-kpi"><strong>${fmtInt(ovc.named_searchable)}</strong><span>Searchable buildings &amp; HDB blocks</span></div>
+    <div class="sgc-kpi"><strong>${fmtInt(ovc.tiles)}</strong><span>SGT4 binary 2 km spatial tiles</span></div>
     <div class="sgc-kpi"><strong>${m.buildings_count}</strong><span>Full articulated URDF hero landmarks</span></div>
   </div>
 
@@ -509,6 +509,13 @@ async function init(): Promise<void> {
   setupHierarchySection(manifest);
   setupSkillSection(manifest);
   setupStreetSection(manifest);
+
+  // Pre-warm flagship articulated URDF models during idle time so switching landmarks is instantaneous!
+  setTimeout(() => {
+    for (const b of manifest.buildings.slice(0, 6)) {
+      void loadBldPayload(`${DATA_ROOT}/${b.file}`).catch(() => {});
+    }
+  }, 1500);
 }
 
 // ---------------------------------------------------------------------------
