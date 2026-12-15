@@ -47,6 +47,7 @@ self.onmessage = async (ev: MessageEvent<WorkerMsg>) => {
       built.roadBuf,
       built.bldgBuf,
       built.reticInstBuf,
+      built.streetInstBuf,
       built.treeSpecies[0],
       built.treeSpecies[1],
       built.treeSpecies[2],

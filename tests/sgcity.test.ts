@@ -72,11 +72,15 @@ test("bundled Singapore City Agent manifest, v3 chunked island pyramid, and gzip
     chunk_size_m: number;
     counts: {
       buildings: number;
+      courtyard_relation_wings: number;
+      synthesized_campus_sites: number;
       labelled_buildings: number;
       suppressed_coplanar_parents: number;
       tiles: number;
       chunks: number;
       street_objects: number;
+      street_categories: number;
+      street_objects_named: number;
       green_zones: number;
       trees_3d: number;
       overview_labels: number;
@@ -89,10 +93,14 @@ test("bundled Singapore City Agent manifest, v3 chunked island pyramid, and gzip
     chunks: [number, number, number, number, number, number, number][];
     tiles: { f: string; gx: number; gz: number; n: number }[];
   };
-  expect(ov.v).toBe(4);
+  expect(ov.v).toBe(5);
   expect(ov.chunk_size_m).toBe(4000);
-  expect(ov.counts.buildings).toBeGreaterThan(100_000);
+  expect(ov.counts.buildings).toBeGreaterThan(133_000);
+  expect(ov.counts.courtyard_relation_wings).toBeGreaterThan(3_500);
   expect(ov.counts.labelled_buildings).toBeGreaterThan(95_000);
+  expect(ov.counts.street_objects).toBeGreaterThan(50_000);
+  expect(ov.counts.street_categories).toBe(16);
+  expect(ov.counts.street_objects_named).toBeGreaterThan(5_000);
   expect(ov.counts.overview_labels).toBeGreaterThan(1_200);
   expect(ov.labels.length).toBe(ov.counts.overview_labels);
   expect(ov.counts.suppressed_coplanar_parents).toBeGreaterThan(1_000);
@@ -167,13 +175,33 @@ test("4-species tree meshes & L3-L5 reticulated Singapore tiles satisfy outward 
   const decodeMs = performance.now() - td0;
   expect(decodeMs).toBeLessThan(60);
 
-  // Verify high building label coverage: >75% island-wide, >85% in CBD/Chinatown (1,3) & Tampines (6,0)!
+  // Verify high building label coverage + road-aligned multi-part 3D street objects in CBD/Chinatown (1,3) & Tampines (6,0)!
   const mbTile = loadTile(ov.tiles.find((t) => t.k === "1,3")!.f);
   const tpTile = loadTile(ov.tiles.find((t) => t.k === "6,0")!.f);
   expect(mbTile.b.filter((r) => r.n || r.a).length / mbTile.b.length).toBeGreaterThan(0.85);
   expect(tpTile.b.filter((r) => r.n || r.a).length / tpTile.b.length).toBeGreaterThan(0.85);
+  // Prove true road-tangent alignment (many distinct non-zero headings) & multi-category coverage
+  expect(new Set(mbTile.f.map((o) => o.ang)).size).toBeGreaterThan(40);
+  expect(new Set(mbTile.f.map((o) => o.cat)).size).toBeGreaterThanOrEqual(12);
+  // Verify recovered courtyard school buildings in Tampines (6,0) & Tampines East (7,0):
+  // Tampines Primary School, Tampines Secondary School & Chongzheng Primary School (all typ=8 civic_school)!
+  const tpE = loadTile(ov.tiles.find((t) => t.k === "7,0")!.f);
+  const tpSchoolNames = new Set(tpTile.b.filter((r) => r.t === 8 && r.n).map((r) => r.n!));
+  const tpESchoolNames = new Set(tpE.b.filter((r) => r.t === 8 && r.n).map((r) => r.n!));
+  expect(tpSchoolNames.has("Tampines Primary School")).toBe(true);
+  expect(tpSchoolNames.has("Tampines Secondary School")).toBe(true);
+  expect(tpESchoolNames.has("Chongzheng Primary School")).toBe(true);
+  // Prove exact polygon containment (zero diagonal AABB leaks onto neighboring HDB blocks!)
+  const searchRows = JSON.parse(gunzipSync(readFileSync(join(DATA_ROOT, "island/search.json.gz"))).toString("utf8")) as [string, ...unknown[]][];
+  expect(searchRows.some((r) => r[0].includes("Blk 24A") && r[0].includes("Dunman High"))).toBe(false);
+  expect(searchRows.some((r) => r[0].includes("Blk 741") && r[0].includes("Tampines Meridian"))).toBe(false);
   const mbMob = buildTileBuffers(mbTile, { highDetail: false });
   const tpMob = buildTileBuffers(tpTile, { highDetail: false });
+  expect(mbMob.streetInstCount).toBeGreaterThan(2_500);
+  expect(tpMob.streetInstCount).toBeGreaterThan(1_500);
+  expect(mbMob.streetLabels.length).toBeGreaterThan(40);
+  expect(tpMob.streetLabels.length).toBeGreaterThan(25);
+  expect(mbMob.streetInstBuf.byteLength).toBe(mbMob.streetInstCount * RETIC_INST_BYTES);
 
   const t0 = performance.now();
   const hi = buildTileBuffers(tileData, { highDetail: true });
@@ -183,6 +211,7 @@ test("4-species tree meshes & L3-L5 reticulated Singapore tiles satisfy outward 
   expect(hi.bldgVerts).toBeGreaterThan(30_000);
   expect(hi.reticInstCount).toBeGreaterThan(2_000);
   expect(hi.reticInstBuf.byteLength).toBe(hi.reticInstCount * RETIC_INST_BYTES);
+  expect(hi.streetInstBuf.byteLength).toBe(hi.streetInstCount * RETIC_INST_BYTES);
   expect(hi.reticulatedFeatures).toBeGreaterThan(400);
   expect(mobile.reticulatedFeatures).toBeGreaterThan(400);
   expect(buildMs).toBeLessThan(600);
@@ -197,19 +226,20 @@ test("4-species tree meshes & L3-L5 reticulated Singapore tiles satisfy outward 
     }
   }
 
-  // 3. Verify strict iPhone Safari mobile GPU VRAM budget
+  // 3. Verify strict iPhone Safari mobile GPU VRAM budget (including ALL 16 3D street-object categories!)
   const overviewBytes = (ov.b.length / 9) * 24 + (ov.tr.length / 5) * 20;
   const tileBytes = (m: typeof mobile) =>
     m.greenBuf.byteLength +
     m.roadBuf.byteLength +
     m.bldgBuf.byteLength +
     m.reticInstBuf.byteLength +
+    m.streetInstBuf.byteLength +
     m.treeSpecies.reduce((s, b) => s + b.byteLength, 0);
 
   const typicalIphoneMB = (overviewBytes + tileBytes(mbMob) * 2 + tileBytes(tpMob) * 4) / (1024 * 1024);
-  expect(typicalIphoneMB).toBeLessThan(28);
+  expect(typicalIphoneMB).toBeLessThan(32);
   const worstCaseIphoneMB = (overviewBytes + tileBytes(mobile) * 6) / (1024 * 1024);
-  expect(worstCaseIphoneMB).toBeLessThan(58);
+  expect(worstCaseIphoneMB).toBeLessThan(64);
   // Verify all 18 Gardens by the Bay Supertrees live in Marina Bay / Gardens by the Bay tile 2,3!
   const gbtbMeta = ov.tiles.find((t) => t.k === "2,3")!;
   const gbtbMob = buildTileBuffers(loadTile(gbtbMeta.f), { highDetail: false });

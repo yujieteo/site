@@ -51,6 +51,7 @@ import {
   type BuiltTileBuffers,
   type PickBox,
   type SpatialTile,
+  type StreetLabel,
   type TileBuildingRec,
 } from "./reticulate.ts";
 import { loadBldPayload, type BldPayload } from "./webgl.ts";
@@ -97,6 +98,8 @@ export interface IslandOverview {
     roads_major: number;
     mrt_segments: number;
     street_objects: number;
+    street_categories?: number;
+    street_objects_named?: number;
     green_zones?: number;
     trees_3d?: number;
     overview_labels?: number;
@@ -908,6 +911,9 @@ interface LoadedTile {
   roadBatch: GpuBatch | null;
   bldgBatch: GpuBatch | null;
   reticBatch: TileTreeBatch | null;
+  streetBatch: TileTreeBatch | null;
+  streetLabels: StreetLabel[];
+  streetObjectCount: number;
   trees: [TileTreeBatch | null, TileTreeBatch | null, TileTreeBatch | null, TileTreeBatch | null];
   boxes: PickBox[];
   reticulatedFeatures: number;
@@ -1942,13 +1948,19 @@ export class SingaporeMap3D {
     const roadBatch = this.createQuantizedBatch(built.roadBuf, built.roadVerts);
     const bldgBatch = this.createQuantizedBatch(built.bldgBuf, built.bldgVerts);
     const reticBatch = this.createReticInstBatch(built.reticInstBuf, built.reticInstCount);
+    const streetBatch = this.createReticInstBatch(built.streetInstBuf, built.streetInstCount);
     const trees: [TileTreeBatch | null, TileTreeBatch | null, TileTreeBatch | null, TileTreeBatch | null] = [
       this.createTileTreeBatch(0, built.treeSpecies[0], built.treeCounts[0]),
       this.createTileTreeBatch(1, built.treeSpecies[1], built.treeCounts[1]),
       this.createTileTreeBatch(2, built.treeSpecies[2], built.treeCounts[2]),
       this.createTileTreeBatch(3, built.treeSpecies[3], built.treeCounts[3]),
     ];
-    let gpuBytes = (greenBatch?.bytes ?? 0) + (roadBatch?.bytes ?? 0) + (bldgBatch?.bytes ?? 0) + (reticBatch?.bytes ?? 0);
+    let gpuBytes =
+      (greenBatch?.bytes ?? 0) +
+      (roadBatch?.bytes ?? 0) +
+      (bldgBatch?.bytes ?? 0) +
+      (reticBatch?.bytes ?? 0) +
+      (streetBatch?.bytes ?? 0);
     for (const tb of trees) if (tb) gpuBytes += tb.bytes;
 
     this.loadedTiles.set(meta.k, {
@@ -1958,6 +1970,9 @@ export class SingaporeMap3D {
       roadBatch,
       bldgBatch,
       reticBatch,
+      streetBatch,
+      streetLabels: built.streetLabels,
+      streetObjectCount: built.streetObjectCount,
       trees,
       boxes: built.boxes,
       reticulatedFeatures: built.reticulatedFeatures,
@@ -1977,6 +1992,7 @@ export class SingaporeMap3D {
       if (b) { gl.deleteVertexArray(b.vao); gl.deleteBuffer(b.vbo); }
     }
     if (lt.reticBatch) { gl.deleteVertexArray(lt.reticBatch.vao); gl.deleteBuffer(lt.reticBatch.instVbo); }
+    if (lt.streetBatch) { gl.deleteVertexArray(lt.streetBatch.vao); gl.deleteBuffer(lt.streetBatch.instVbo); }
     for (const tb of lt.trees) {
       if (tb) { gl.deleteVertexArray(tb.vao); gl.deleteBuffer(tb.instVbo); }
     }
@@ -2008,11 +2024,14 @@ export class SingaporeMap3D {
     if (!this.overview || !this.onStatus) return;
     const [lon, lat] = this.xzToLonLat(this.targetX, this.targetZ);
     const treesStr = this.overview.counts.trees_3d ? ` · ${this.overview.counts.trees_3d.toLocaleString("en-US")} 4-species trees` : "";
+    const streetStr = this.overview.counts.street_objects
+      ? ` · ${this.overview.counts.street_objects.toLocaleString("en-US")} street objects`
+      : "";
     const lod = this.loadedTiles.size > 0
       ? `Reticulated L3–L5 (${this.lastVisibleTiles} tiles · ${this.lastVisibleChunks}/${this.overviewChunks.length} chunks)`
       : `Island overview (${this.lastVisibleChunks}/${this.overviewChunks.length} chunks)`;
     this.onStatus(
-      `${lat.toFixed(4)}°N, ${lon.toFixed(4)}°E · Alt ${Math.round(this.dist)} m · ${this.overview.counts.buildings.toLocaleString("en-US")} SG buildings${treesStr} · ${lod}`,
+      `${lat.toFixed(4)}°N, ${lon.toFixed(4)}°E · Alt ${Math.round(this.dist)} m · ${this.overview.counts.buildings.toLocaleString("en-US")} SG buildings${treesStr}${streetStr} · ${lod}`,
     );
   }
 
@@ -2115,6 +2134,44 @@ export class SingaporeMap3D {
         cx: bestHero.x,
         cz: bestHero.z,
         heroId: bestHero.id,
+      });
+      return;
+    }
+
+    // Fallback: pick nearby named Singapore street object (LTA Bus Stop, MRT Exit, ERP Gantry, Taxi Stand, EV Charger)
+    let bestSt: StreetLabel | null = null;
+    let bestStD = 18.0;
+    for (const lt of this.loadedTiles.values()) {
+      for (const sl of lt.streetLabels) {
+        const d = Math.hypot(sl.x - gx, sl.z - gz);
+        if (d < bestStD) { bestStD = d; bestSt = sl; }
+      }
+    }
+    if (bestSt) {
+      const [lon, lat] = this.xzToLonLat(bestSt.x, bestSt.z);
+      const catNames: Record<number, string> = {
+        0: "Singapore LTA Bus Stop",
+        1: "LTA ERP Gantry",
+        2: "MRT Exit Portal & Totem",
+        13: "LTA Blue Taxi Stand",
+        14: "SP Mobility EV Fast Charger",
+      };
+      this.selCenter = [bestSt.x, bestSt.z];
+      this.selRadius = 8;
+      this.dirty = true;
+      this.onPick?.({
+        osmId: 0,
+        name: bestSt.name,
+        address: catNames[bestSt.cat] ?? "Singapore Street Object",
+        lat, lon,
+        heightM: bestSt.y,
+        minHeightM: 0,
+        storeys: 1,
+        typology: "transport",
+        typologyId: 10,
+        skills: ["Road-aligned multi-part 3D street assembly"],
+        cx: bestSt.x,
+        cz: bestSt.z,
       });
     }
   }
@@ -2360,17 +2417,27 @@ export class SingaporeMap3D {
         tris += hu.batch.count / 3;
       }
 
-      // GPU-instanced 3D architectural kitbashing (pilotis, shutters, ledges, tanks, minarets) casts crisp shadows!
+      // GPU-instanced 3D architectural kitbashing + close-range road-aligned street objects cast crisp PCF shadows!
       if (this.shReticInstProg) {
         gl.useProgram(this.shReticInstProg);
         gl.uniformMatrix4fv(this.uShReticLightVP, false, lightVP);
+        const stMaxDist = this.isMobile ? 1600 : 2400;
+        const drawStreetShadow = this.dist <= 2200;
         for (const lt of visibleTiles) {
           const rb = lt.reticBatch;
-          if (!rb) continue;
-          gl.bindVertexArray(rb.vao);
-          gl.drawArraysInstanced(gl.TRIANGLES, 0, rb.vertCount, rb.instCount);
-          drawCalls++;
-          tris += (rb.vertCount * rb.instCount) / 3;
+          if (rb) {
+            gl.bindVertexArray(rb.vao);
+            gl.drawArraysInstanced(gl.TRIANGLES, 0, rb.vertCount, rb.instCount);
+            drawCalls++;
+            tris += (rb.vertCount * rb.instCount) / 3;
+          }
+          if (drawStreetShadow && lt.streetBatch && Math.hypot(lt.meta.ox - this.targetX, lt.meta.oz - this.targetZ) <= stMaxDist) {
+            const sb = lt.streetBatch;
+            gl.bindVertexArray(sb.vao);
+            gl.drawArraysInstanced(gl.TRIANGLES, 0, sb.vertCount, sb.instCount);
+            drawCalls++;
+            tris += (sb.vertCount * sb.instCount) / 3;
+          }
         }
       }
 
@@ -2511,17 +2578,28 @@ export class SingaporeMap3D {
     for (const hu of this.heroUrdfs.values()) drawBatch(hu.batch);
     drawBatch(this.pinBatch);
 
-    // GPU-Instanced 32B Architectural Reticulation Kit (distance-tiered within 3.2 km for optimal mobile FPS!)
+    // GPU-Instanced 32B Architectural Reticulation Kit + Distance-Tiered 16-Category Street Objects!
     if (this.reticInstProg && this.dist <= 3600) {
       bindMainUniforms(this.reticInstProg, this.uReticInst);
+      const reticMaxDist = this.isMobile ? 2400 : 3600;
+      const streetMaxDist = this.isMobile ? 1600 : 2400;
+      const drawStreets = this.dist <= 2200;
       for (const lt of visibleTiles) {
+        const dTile = Math.hypot(lt.meta.ox - this.targetX, lt.meta.oz - this.targetZ);
         const rb = lt.reticBatch;
-        if (!rb) continue;
-        if (Math.hypot(lt.meta.ox - this.targetX, lt.meta.oz - this.targetZ) > (this.isMobile ? 2400 : 3600)) continue;
-        gl.bindVertexArray(rb.vao);
-        gl.drawArraysInstanced(gl.TRIANGLES, 0, rb.vertCount, rb.instCount);
-        drawCalls++;
-        tris += (rb.vertCount * rb.instCount) / 3;
+        if (rb && dTile <= reticMaxDist) {
+          gl.bindVertexArray(rb.vao);
+          gl.drawArraysInstanced(gl.TRIANGLES, 0, rb.vertCount, rb.instCount);
+          drawCalls++;
+          tris += (rb.vertCount * rb.instCount) / 3;
+        }
+        const sb = lt.streetBatch;
+        if (drawStreets && sb && dTile <= streetMaxDist) {
+          gl.bindVertexArray(sb.vao);
+          gl.drawArraysInstanced(gl.TRIANGLES, 0, sb.vertCount, sb.instCount);
+          drawCalls++;
+          tris += (sb.vertCount * sb.instCount) / 3;
+        }
       }
     }
 
@@ -2606,7 +2684,7 @@ export class SingaporeMap3D {
       y: number;
       z: number;
       text: string;
-      kind: "hero" | "mrt" | "district" | "park" | "landmark" | "bldg" | "addr";
+      kind: "hero" | "mrt" | "district" | "park" | "landmark" | "bldg" | "transit" | "addr";
       prio: number;
     }
     const cands: LabelCand[] = [];
@@ -2659,6 +2737,16 @@ export class SingaporeMap3D {
             - dCam * 0.10;
           cands.push({ x: b.cx, y: r.h * 0.1 + 5.5, z: b.cz, text: label.slice(0, 32), kind, prio });
         }
+        // Street-level transit & infrastructure labels (MRT Exits, ERP Gantries, LTA Bus Stops, Taxi Stands) at street zoom!
+        if (this.dist <= 1150) {
+          const stLim = this.dist * 1.15;
+          for (const sl of lt.streetLabels) {
+            const dCam = Math.hypot(sl.x - this.targetX, sl.z - this.targetZ);
+            if (dCam > stLim) continue;
+            const basePrio = sl.cat === 2 ? 420 : sl.cat === 1 ? 400 : sl.cat === 0 ? 310 : 270;
+            cands.push({ x: sl.x, y: sl.y + 2.5, z: sl.z, text: sl.name.slice(0, 28), kind: "transit", prio: basePrio - dCam * 0.14 });
+          }
+        }
       }
     }
 
@@ -2687,7 +2775,7 @@ export class SingaporeMap3D {
       const sy = (0.5 - cy / cw * 0.5) * h;
       if (sy < 34 * dpr || sy > h - 38 * dpr) continue;
 
-      const isSmall = c.kind === "addr";
+      const isSmall = c.kind === "addr" || c.kind === "transit";
       const fpx = isSmall ? smallFontPx : baseFontPx;
       ctx.font = `${c.kind === "hero" || c.kind === "mrt" || c.kind === "district" ? 700 : 600} ${fpx}px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`;
       const tw = ctx.measureText(c.text).width;
@@ -2718,6 +2806,7 @@ export class SingaporeMap3D {
         : c.kind === "park" ? "#2d7a36"
         : c.kind === "district" ? "#2b5b84"
         : c.kind === "landmark" ? "#4338ca"
+        : c.kind === "transit" ? "#0d8a50"
         : isSmall ? "#6b7280"
         : "#374151";
       ctx.fill();
@@ -2732,6 +2821,7 @@ export class SingaporeMap3D {
       ctx.fillStyle =
         c.kind === "park" ? "#1d5224"
         : c.kind === "mrt" ? "#0f5952"
+        : c.kind === "transit" ? "#0e6640"
         : isSmall ? "#3f464e"
         : "#181817";
       ctx.fillText(c.text, sx - tw * 0.5 + 1.5 * dpr, sy);

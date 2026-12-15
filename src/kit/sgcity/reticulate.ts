@@ -29,6 +29,23 @@ export interface TileBuildingRec {
   a?: string;
 }
 
+export interface StreetObjRec {
+  x: number;
+  z: number;
+  cat: number;
+  v: number;
+  ang: number;
+  n?: string;
+}
+
+export interface StreetLabel {
+  x: number;
+  y: number;
+  z: number;
+  cat: number;
+  name: string;
+}
+
 export interface SpatialTile {
   gx: number;
   gz: number;
@@ -37,7 +54,7 @@ export interface SpatialTile {
   size: number;
   b: TileBuildingRec[];
   r: number[][];
-  f: number[][];
+  f: StreetObjRec[];
   g?: number[][];
   tr?: number[];
 }
@@ -64,6 +81,10 @@ export interface BuiltTileBuffers {
   bldgVerts: number;
   reticInstBuf: ArrayBuffer;
   reticInstCount: number;
+  streetInstBuf: ArrayBuffer;
+  streetInstCount: number;
+  streetLabels: StreetLabel[];
+  streetObjectCount: number;
   treeSpecies: [ArrayBuffer, ArrayBuffer, ArrayBuffer, ArrayBuffer];
   treeCounts: [number, number, number, number];
   boxes: PickBox[];
@@ -75,14 +96,16 @@ export const POS_INV_QUANT = 20.0;
 export const VERTEX_STRIDE_BYTES = 20;
 export const RETIC_INST_BYTES = 32; // 6 float32 (24B) + 2 u8x4 (8B) = 32 bytes!
 export const SGT4_MAGIC = 0x34544753; // "SGT4"
+export const SGT5_MAGIC = 0x35544753; // "SGT5" (12B road-aligned, named 16-category street objects!)
 
 const utf8Dec = new TextDecoder("utf-8");
 
-// Ultra-fast binary SGT4 tile decoder (zero JSON.parse -> ~100x faster Worker decode!)
+// Ultra-fast binary SGT4/SGT5 tile decoder (zero JSON.parse -> ~100x faster Worker decode!)
 export function decodeSgt4Tile(rawBuf: ArrayBuffer): SpatialTile {
   const dv = new DataView(rawBuf);
   const magic = dv.getInt32(0, true);
-  if (magic !== SGT4_MAGIC) throw new Error(`Invalid SGT4 magic: 0x${magic.toString(16)}`);
+  const isV5 = magic === SGT5_MAGIC;
+  if (magic !== SGT4_MAGIC && !isV5) throw new Error(`Invalid SGT4/SGT5 magic: 0x${magic.toString(16)}`);
 
   const gx = dv.getInt32(4, true);
   const gz = dv.getInt32(8, true);
@@ -113,7 +136,7 @@ export function decodeSgt4Tile(rawBuf: ArrayBuffer): SpatialTile {
   const greenPtsOff = off;
   off += align4(totalGreenPts * 4);
   const furnOff = off;
-  off += align4(nFurn * 6);
+  off += isV5 ? nFurn * 12 : align4(nFurn * 6);
   const treeOff = off;
   off += align4(nTrees * 10);
   const strOff = off;
@@ -179,10 +202,27 @@ export function decodeSgt4Tile(rawBuf: ArrayBuffer): SpatialTile {
     gCur += cnt;
   }
 
-  const furnI16 = new Int16Array(rawBuf, furnOff, nFurn * 3);
-  const f: number[][] = new Array(nFurn);
-  for (let i = 0; i < nFurn; i++) {
-    f[i] = [furnI16[i * 3]!, furnI16[i * 3 + 1]!, furnI16[i * 3 + 2]!];
+  const f: StreetObjRec[] = new Array(nFurn);
+  if (isV5) {
+    for (let i = 0; i < nFurn; i++) {
+      const fo = furnOff + i * 12;
+      const fx = dv.getInt16(fo, true);
+      const fz = dv.getInt16(fo + 2, true);
+      const cat = dv.getUint8(fo + 4);
+      const v = dv.getUint8(fo + 5);
+      const ang = dv.getInt16(fo + 6, true);
+      const packed = dv.getUint32(fo + 8, true);
+      const nOff = packed & 0x00ffffff;
+      const nLen = (packed >>> 24) & 0xff;
+      const rec: StreetObjRec = { x: fx, z: fz, cat, v, ang };
+      if (nLen > 0) rec.n = utf8Dec.decode(strBytes.subarray(nOff, nOff + nLen));
+      f[i] = rec;
+    }
+  } else {
+    const furnI16 = new Int16Array(rawBuf, furnOff, nFurn * 3);
+    for (let i = 0; i < nFurn; i++) {
+      f[i] = { x: furnI16[i * 3]!, z: furnI16[i * 3 + 1]!, cat: furnI16[i * 3 + 2]!, v: 0, ang: 0 };
+    }
   }
 
   const treeI16 = new Int16Array(rawBuf, treeOff, nTrees * 5);
@@ -769,7 +809,7 @@ export function roofRgbForBuilding(typ: number, roofId: number): [number, number
 }
 
 export function styleForTyp(typ: number): number {
-  if (typ === 0) return 1;
+  if (typ === 0 || typ === 8) return 1;
   if (typ === 2 || typ === 9) return 2;
   if (typ === 1 || typ === 3) return 3;
   return 4;
@@ -784,6 +824,8 @@ export function buildTileBuffers(data: SpatialTile, opts: { highDetail: boolean 
   const roadBuf = new CompactVertBuf(2048, data.ox, data.oz);
   const bldgBuf = new CompactVertBuf(opts.highDetail ? 16384 : 8192, data.ox, data.oz);
   const reticInst = new ReticInstBuf(opts.highDetail ? 4096 : 2048);
+  const streetInst = new ReticInstBuf(opts.highDetail ? 2048 : 1024);
+  const streetLabels: StreetLabel[] = [];
   const boxes: PickBox[] = [];
   let reticulatedFeatures = 0;
 
@@ -816,28 +858,216 @@ export function buildTileBuffers(data: SpatialTile, opts: { highDetail: boolean 
     pushPolylineRibbon(roadBuf, pts, 0.0, halfW, col, 0);
   }
 
-  // 3. Mapped OSM street furniture -> 32-byte GPU instances (34x smaller VRAM!)
-  const furnCols: Record<number, [number, number, number]> = {
-    0: [0.14, 0.54, 0.30],
-    4: [0.86, 0.66, 0.14],
-    5: [0.68, 0.70, 0.72],
-    6: [0.16, 0.42, 0.74],
-    8: [0.92, 0.74, 0.16],
-    10: [0.45, 0.28, 0.18],
-  };
+  // 3. ALL 16 Singapore Street-Object Categories -> Road-Aligned Multi-Part 3D GPU Instances (32B/part!)
+  //    Isolated in `streetInst` so distant views (> 2.2 km) pay 0 draw calls & 0 GPU cost on iPhone!
+  const stDark: [number, number, number] = [0.22, 0.24, 0.27];
+  const stSilver: [number, number, number] = [0.76, 0.79, 0.82];
+  const stApron: [number, number, number] = [0.74, 0.73, 0.70];
+  const stGlass: [number, number, number] = [0.64, 0.79, 0.86];
+  const stGreen: [number, number, number] = [0.10, 0.56, 0.30];
+  const stBlue: [number, number, number] = [0.12, 0.38, 0.76];
+  const stRed: [number, number, number] = [0.84, 0.18, 0.16];
+  const stYellow: [number, number, number] = [0.95, 0.77, 0.14];
+  const stPurple: [number, number, number] = [0.54, 0.22, 0.66];
+  const stBrown: [number, number, number] = [0.56, 0.34, 0.16];
+  const stWhite: [number, number, number] = [0.95, 0.94, 0.91];
+  const stWood: [number, number, number] = [0.54, 0.34, 0.20];
+  const stRoofMetal: [number, number, number] = [0.54, 0.58, 0.62];
+  const stWater: [number, number, number] = [0.20, 0.56, 0.78];
+  const mrtLineCols: readonly [number, number, number][] = [stGreen, stRed, stBlue, stYellow, stPurple, stBrown];
+  const busAccents: readonly [number, number, number][] = [stGreen, stBlue, [0.14, 0.62, 0.44]];
+  const hiSt = opts.highDetail;
+
   for (const f of data.f) {
-    const fx = data.ox + f[0]! * 0.1;
-    const fz = data.oz + f[1]! * 0.1;
-    const cat = f[2]!;
-    const col = furnCols[cat] ?? [0.5, 0.5, 0.5];
+    const fx = data.ox + f.x * 0.1;
+    const fz = data.oz + f.z * 0.1;
+    const cat = f.cat;
+    const v = f.v;
+    const angRad = (f.ang * Math.PI) / 180;
+    const cA = Math.cos(angRad);
+    const sA = Math.sin(angRad);
+
+    const pushLocal = (
+      lx: number, y0: number, lz: number,
+      sx: number, sy: number, sz: number,
+      col: readonly [number, number, number],
+      ao = 0.92,
+      typId = 10,
+      style = 4,
+    ) => {
+      streetInst.push(
+        fx + lx * cA - lz * sA,
+        y0,
+        fz + lx * sA + lz * cA,
+        sx, sy, sz,
+        angRad,
+        col,
+        SEM_STREET,
+        typId,
+        ao,
+        style,
+      );
+    };
+
     if (cat === 0) {
-      reticInst.push(fx - 1.8, 0, fz, 0.24, 2.7, 0.24, 0, [0.32, 0.34, 0.36], SEM_STREET, 10, 0.85, 4);
-      reticInst.push(fx + 1.8, 0, fz, 0.24, 2.7, 0.24, 0, [0.32, 0.34, 0.36], SEM_STREET, 10, 0.85, 4);
-      reticInst.push(fx, 2.65, fz, 5.2, 0.28, 2.4, 0, col, SEM_STREET, 10, 0.98, 4);
+      // 0: Singapore LTA Bus Stop Shelter (apron, twin/triple columns, cantilevered roof, LTA fascia, signboard, bench, totem)
+      const acc = busAccents[v % 3]!;
+      pushLocal(0, 0, 0, 6.4, 0.14, 2.5, stApron, 0.88, 10);
+      pushLocal(-2.1, 0.14, 0.78, 0.18, 2.75, 0.18, stDark, 0.82, 10);
+      pushLocal(2.1, 0.14, 0.78, 0.18, 2.75, 0.18, stDark, 0.82, 10);
+      if (hiSt) pushLocal(0, 0.14, 0.78, 0.18, 2.75, 0.18, stDark, 0.82, 10);
+      pushLocal(0, 2.86, 0, 6.5, 0.18, 2.55, stSilver, 0.98, 10);
+      pushLocal(0, 2.82, -1.24, 6.55, 0.24, 0.14, acc, 0.98, 10);
+      if (hiSt) {
+        pushLocal(0.3, 0.65, 0.78, 3.6, 1.75, 0.08, stGlass, 0.90, 10);
+        pushLocal(-1.95, 0.55, 0.62, 1.05, 1.85, 0.18, stDark, 0.88, 10);
+      }
+      pushLocal(0.5, 0.48, 0.34, 2.6, 0.14, 0.50, stSilver, 0.90, 10);
+      pushLocal(2.95, 0.14, -0.75, 0.14, 3.15, 0.14, stSilver, 0.92, 10);
+      pushLocal(2.95, 2.68, -0.75, 0.56, 0.64, 0.12, acc, 0.98, 10, 5);
+      if (f.n) streetLabels.push({ x: fx, y: 4.4, z: fz, cat, name: f.n });
+    } else if (cat === 1) {
+      // 1: LTA Electronic Road Pricing (ERP) Twin-Portal Blue Gantry spanning full carriageway
+      const span = Math.max(8.5, Math.min(15.0, (v || 46) * 0.25));
+      const hs = span * 0.5;
+      pushLocal(-hs, 0, -0.95, 0.48, 6.6, 0.48, stBlue, 0.88, 10);
+      pushLocal(-hs, 0, 0.95, 0.48, 6.6, 0.48, stBlue, 0.88, 10);
+      pushLocal(hs, 0, -0.95, 0.48, 6.6, 0.48, stBlue, 0.88, 10);
+      pushLocal(hs, 0, 0.95, 0.48, 6.6, 0.48, stBlue, 0.88, 10);
+      pushLocal(0, 5.55, -0.95, span + 0.9, 1.05, 0.52, stBlue, 0.96, 10);
+      pushLocal(0, 5.55, 0.95, span + 0.9, 1.05, 0.52, stBlue, 0.96, 10);
+      pushLocal(0, 5.65, -1.28, 2.7, 0.78, 0.18, stYellow, 1.0, 10, 5);
+      for (const lx of [-span * 0.28, 0, span * 0.28]) {
+        pushLocal(lx, 5.05, -1.05, 0.34, 0.48, 0.52, stDark, 0.85, 10);
+      }
+      if (f.n) streetLabels.push({ x: fx, y: 7.8, z: fz, cat, name: f.n });
+    } else if (cat === 2) {
+      // 2: Singapore MRT Exit Entrance Portal & Line-Coloured Totem Monolith
+      const lineCol = mrtLineCols[v % mrtLineCols.length]!;
+      pushLocal(0, 0, 0, 4.8, 0.18, 3.4, stApron, 0.88, 10);
+      pushLocal(-1.85, 0.18, 1.15, 0.26, 3.45, 0.26, stDark, 0.84, 10);
+      pushLocal(1.85, 0.18, 1.15, 0.26, 3.45, 0.26, stDark, 0.84, 10);
+      pushLocal(0, 3.60, 0, 5.0, 0.24, 3.5, stSilver, 0.98, 10);
+      pushLocal(0, 3.56, -1.72, 5.05, 0.30, 0.16, lineCol, 0.98, 10, 5);
+      // Iconic vertical MRT totem standing at entrance edge
+      pushLocal(2.55, 0, -1.15, 0.86, 4.10, 0.32, stDark, 0.90, 10);
+      pushLocal(2.55, 3.22, -1.15, 0.90, 0.62, 0.36, lineCol, 1.0, 10, 5);
+      pushLocal(2.55, 2.25, -1.15, 0.70, 0.76, 0.35, stWhite, 0.98, 10);
+      if (f.n) streetLabels.push({ x: fx, y: 5.4, z: fz, cat, name: f.n });
+    } else if (cat === 3) {
+      // 3: HDB / LTA Tropical Sheltered Covered Linkway Bay (V-strut columns + twin pitched roof)
+      const bayL = Math.max(4.5, Math.min(11.0, (v || 28) * 0.25));
+      const px = bayL * 0.34;
+      pushLocal(0, 0, 0, bayL, 0.10, 2.55, stApron, 0.88, 10);
+      pushLocal(-px, 0.10, 0, 0.18, 2.82, 0.18, stDark, 0.82, 10);
+      pushLocal(px, 0.10, 0, 0.18, 2.82, 0.18, stDark, 0.82, 10);
+      if (hiSt) {
+        pushLocal(-px, 2.66, 0, 0.18, 0.22, 2.15, stDark, 0.85, 10);
+        pushLocal(px, 2.66, 0, 0.18, 0.22, 2.15, stDark, 0.85, 10);
+      }
+      pushLocal(0, 2.90, 0, bayL + 0.35, 0.16, 2.75, stRoofMetal, 0.96, 10);
+      pushLocal(0, 3.06, 0, bayL + 0.35, 0.12, 0.42, stSilver, 0.98, 10);
+    } else if (cat === 4) {
+      // 4: LTA Traffic Signal Mast with Cantilever Arm & Red/Amber/Green 3-Aspect Head
+      pushLocal(0, 0, 0, 0.22, 5.65, 0.22, stSilver, 0.90, 10);
+      pushLocal(1.45, 5.38, 0, 3.0, 0.16, 0.16, stSilver, 0.92, 10);
+      pushLocal(2.55, 4.45, 0, 0.36, 1.04, 0.34, stDark, 0.86, 10);
+      pushLocal(2.55, 5.14, -0.18, 0.22, 0.22, 0.10, stRed, 1.0, 10, 5);
+      pushLocal(2.55, 4.86, -0.18, 0.22, 0.22, 0.10, stYellow, 1.0, 10, 5);
+      pushLocal(2.55, 4.58, -0.18, 0.22, 0.22, 0.10, stGreen, 1.0, 10, 5);
+      if (hiSt) pushLocal(0, 1.12, -0.18, 0.20, 0.32, 0.16, stYellow, 0.96, 10);
+    } else if (cat === 5) {
+      // 5: Sleek Tapered Singapore LED Street Lamp (single or expressway double-arm outreach)
+      pushLocal(0, 0, 0, 0.30, 0.72, 0.30, stDark, 0.84, 11);
+      pushLocal(0, 0.72, 0, 0.16, 7.6, 0.16, stSilver, 0.92, 11);
+      pushLocal(0, 8.22, 0.82, 0.14, 0.14, 1.75, stSilver, 0.94, 11);
+      pushLocal(0, 8.24, 1.62, 0.42, 0.14, 0.68, stWhite, 1.0, 11, 5);
+      if (v === 1) {
+        pushLocal(0, 8.22, -0.82, 0.14, 0.14, 1.75, stSilver, 0.94, 11);
+        pushLocal(0, 8.24, -1.62, 0.42, 0.14, 0.68, stWhite, 1.0, 11, 5);
+      }
+    } else if (cat === 6) {
+      // 6: NEA Iconic Blue Bloobin Recycling Bin
+      pushLocal(0, 0, 0, 0.84, 0.92, 0.66, stBlue, 0.92, 11);
+      pushLocal(0, 0.92, 0, 0.76, 0.32, 0.58, stBlue, 0.96, 11);
+      pushLocal(0, 0.38, -0.34, 0.60, 0.38, 0.06, stWhite, 0.98, 11);
+      pushLocal(0, 0.96, -0.28, 0.48, 0.14, 0.10, stDark, 0.85, 11);
+    } else if (cat === 7) {
+      // 7: NParks / NEA Hooded Public Litter Bin
+      pushLocal(0, 0, 0, 0.52, 0.78, 0.52, stGreen, 0.90, 11);
+      pushLocal(0, 0.78, 0, 0.56, 0.16, 0.56, stSilver, 0.95, 11);
+      pushLocal(0, 0.94, 0, 0.48, 0.22, 0.48, stGreen, 0.96, 11);
+    } else if (cat === 8) {
+      // 8: SCDF Singapore Yellow Pillar Fire Hydrant
+      pushLocal(0, 0, 0, 0.44, 0.12, 0.44, stDark, 0.84, 11);
+      pushLocal(0, 0.12, 0, 0.28, 0.82, 0.28, stYellow, 0.96, 11);
+      pushLocal(0, 0.62, 0, 0.54, 0.14, 0.14, stYellow, 0.94, 11);
+      pushLocal(0, 0.94, 0, 0.32, 0.16, 0.32, stYellow, 0.98, 11);
+    } else if (cat === 9) {
+      // 9: HDB / SingPost Brushed Stainless Letterbox Bank
+      pushLocal(0, 0, 0, 2.4, 0.18, 0.54, stApron, 0.88, 0);
+      pushLocal(0, 0.18, 0, 2.25, 1.48, 0.44, stSilver, 0.92, 0);
+      pushLocal(0, 1.66, 0, 2.32, 0.24, 0.48, stBlue, 0.96, 0);
+      pushLocal(0, 0.42, -0.22, 2.02, 1.08, 0.06, stDark, 0.85, 0);
+    } else if (cat === 10) {
+      // 10: NParks Hardwood Timber-Slat & Steel Bench
+      pushLocal(-0.82, 0, 0, 0.12, 0.48, 0.52, stDark, 0.84, 11);
+      pushLocal(0.82, 0, 0, 0.12, 0.48, 0.52, stDark, 0.84, 11);
+      pushLocal(0, 0.46, 0, 2.05, 0.10, 0.50, stWood, 0.94, 11);
+      pushLocal(0, 0.56, 0.24, 2.05, 0.38, 0.10, stWood, 0.95, 11);
+    } else if (cat === 11) {
+      // 11: LTA High-Visibility Yellow-and-Black Safety Bollard
+      pushLocal(0, 0, 0, 0.22, 0.96, 0.22, stDark, 0.88, 11);
+      pushLocal(0, 0.56, 0, 0.25, 0.12, 0.25, stYellow, 0.98, 11);
+      pushLocal(0, 0.76, 0, 0.25, 0.12, 0.25, stYellow, 0.98, 11);
+    } else if (cat === 12) {
+      // 12: LTA Directional / Regulatory Road Sign Post
+      pushLocal(0, 0, 0, 0.12, 2.85, 0.12, stSilver, 0.90, 10);
+      if (v === 1) {
+        pushLocal(0, 2.25, -0.06, 0.76, 0.76, 0.10, stRed, 0.98, 10);
+        pushLocal(0, 2.38, -0.09, 0.54, 0.50, 0.06, stWhite, 0.98, 10);
+      } else {
+        pushLocal(0, 2.32, -0.06, 1.32, 0.56, 0.10, stGreen, 0.98, 10);
+        pushLocal(0, 2.42, -0.09, 1.12, 0.34, 0.06, stWhite, 0.98, 10);
+      }
+    } else if (cat === 13) {
+      // 13: Singapore LTA Blue Taxi Stand Shelter with Yellow TAXI Fascia
+      pushLocal(0, 0, 0, 3.8, 0.12, 2.0, stApron, 0.88, 10);
+      pushLocal(-1.25, 0.12, 0.45, 0.18, 2.62, 0.18, stBlue, 0.88, 10);
+      pushLocal(1.25, 0.12, 0.45, 0.18, 2.62, 0.18, stBlue, 0.88, 10);
+      pushLocal(0, 2.72, 0, 3.85, 0.16, 2.08, stSilver, 0.98, 10);
+      pushLocal(0, 2.78, -0.98, 1.65, 0.42, 0.20, stYellow, 1.0, 10, 5);
+      if (hiSt) pushLocal(0, 0.88, 0.82, 2.5, 0.10, 0.10, stSilver, 0.90, 10);
+      if (f.n) streetLabels.push({ x: fx, y: 4.2, z: fz, cat, name: f.n });
+    } else if (cat === 14) {
+      // 14: SP Mobility / Charge+ Public EV Fast-Charging Pedestal
+      pushLocal(0, 0, 0, 0.86, 0.16, 0.66, stApron, 0.88, 10);
+      pushLocal(0, 0.16, 0, 0.68, 1.64, 0.46, stWhite, 0.95, 10);
+      pushLocal(0, 1.62, 0, 0.72, 0.28, 0.50, stGreen, 0.98, 10, 5);
+      pushLocal(0, 0.98, -0.24, 0.42, 0.46, 0.08, stDark, 0.86, 10);
+      if (f.n) streetLabels.push({ x: fx, y: 3.1, z: fz, cat, name: f.n });
     } else {
-      const h = cat === 5 ? 6.8 : cat === 4 ? 4.8 : 1.4;
-      reticInst.push(fx, 0, fz, 0.65, h, 0.65, 0, col, SEM_STREET, 11, 0.90, 5);
+      // 15: LTA Bicycle Parking Rack / Plaza Fountain / NParks Planter
+      if (v === 1) {
+        // Plaza Fountain
+        pushLocal(0, 0, 0, 2.5, 0.48, 2.5, stApron, 0.90, 11);
+        pushLocal(0, 0.42, 0, 2.1, 0.12, 2.1, stWater, 0.98, 11, 6);
+        pushLocal(0, 0.48, 0, 0.46, 1.15, 0.46, stSilver, 0.95, 11);
+      } else if (v === 2) {
+        // Drinking Fountain & Tropical Planter
+        pushLocal(0, 0, 0, 1.35, 0.56, 1.35, stApron, 0.90, 11);
+        pushLocal(0, 0.56, 0, 1.15, 0.62, 1.15, stGreen, 0.94, 11);
+      } else {
+        // LTA Inverted-U Bicycle Parking Rack
+        pushLocal(0, 0, 0, 3.4, 0.10, 1.75, stApron, 0.88, 10);
+        for (const bx of [-1.05, 0, 1.05]) {
+          pushLocal(bx, 0.10, -0.40, 0.10, 0.82, 0.10, stSilver, 0.92, 10);
+          pushLocal(bx, 0.10, 0.40, 0.10, 0.82, 0.10, stSilver, 0.92, 10);
+          pushLocal(bx, 0.86, 0, 0.10, 0.10, 0.90, stSilver, 0.95, 10);
+        }
+      }
     }
+    reticulatedFeatures += 1;
   }
 
   // 4. ALL Singapore Buildings with Full 3D L3-L5 Reticulation (20B meshes + 32B instanced kit!)
@@ -1109,18 +1339,46 @@ export function buildTileBuffers(data: SpatialTile, opts: { highDetail: boolean 
 
     // ALL OTHER TYPOLOGIES (Civic/Schools 8, Industrial 6, Transport 10, General 11 — 100% reticulated!)
     pushExtrudedRing(bldgBuf, ring, y0, y1, rgb, rrgb, wStyle, wSem, SEM_ROOF, rec.t, 0.78, 1.0, true);
-    if (rec.t === 8 && h >= 8.0) {
+    if (rec.t === 8 && h >= 6.5) {
+      // FULL Strong + Refinement Singapore MOE School / Civic Reticulation:
+      // ground-floor colonnade piers, sheltered entrance porch, multi-storey brise-soleil fins,
+      // overhanging pitched tropical roofs (gabled/hipped), rooftop solar PV & stair bulkheads!
+      let addedSchoolPorch = false;
+      const minSunEdge = hi ? 4.5 : 7.5;
+      const sunStep = hi ? 4.0 : 5.2;
       for (let i = 0; i < n; i++) {
         const j = (i + 1) % n;
         const ax = ring[i * 2]!, az = ring[i * 2 + 1]!, bx = ring[j * 2]!, bz = ring[j * 2 + 1]!;
         const dx = bx - ax, dz = bz - az, elen = Math.hypot(dx, dz);
-        if (elen < 4.0) continue;
+        if (elen < minSunEdge) continue;
         const ang = Math.atan2(dz, dx), outX = dz / elen, outZ = -dx / elen;
-        for (let ly = y0 + 3.8; ly < y1 - 1.0; ly += 4.2) {
-          reticInst.push(ax + dx * 0.5 + outX * 0.24, ly, az + dz * 0.5 + outZ * 0.24, elen + 0.2, 0.28, 0.48, ang, trimLight, SEM_ARCADE, 8, 0.94);
+        // Multi-storey tropical concrete brise-soleil sunshade ledges
+        for (let ly = y0 + 3.8; ly < y1 - 0.8; ly += sunStep) {
+          reticInst.push(ax + dx * 0.5 + outX * 0.28, ly, az + dz * 0.5 + outZ * 0.28, elen + 0.25, 0.30, 0.56, ang, trimLight, SEM_ARCADE, 8, 0.94);
+        }
+        // Structural vertical academic pilasters / covered walkway piers along primary wing facades
+        if (elen >= 12.0) {
+          const pSteps = Math.max(2, Math.min(hi ? 6 : 3, Math.floor(elen / (hi ? 7.5 : 13.0))));
+          for (let k = 0; k < pSteps; k++) {
+            const t = (k + 0.5) / pSteps;
+            reticInst.push(ax + dx * t + outX * 0.22, y0, az + dz * t + outZ * 0.22, 0.44, h - 0.3, 0.44, ang, trimLight, SEM_ARCADE, 8, 0.86);
+          }
+          if (!addedSchoolPorch) {
+            addedSchoolPorch = true;
+            reticInst.push(ax + dx * 0.5 + outX * 2.1, y0 + 3.4, az + dz * 0.5 + outZ * 2.1, Math.min(8.5, elen * 0.36), 0.32, 3.8, ang, concreteShade, SEM_ARCADE, 8, 0.92);
+          }
         }
       }
-      reticulatedFeatures += 2;
+      if ((rec.r === 1 || rec.r === 2) && n <= 12 && spanX < 95 && spanZ < 95) {
+        const peakY = y1 + Math.min(3.6, Math.max(1.6, Math.min(spanX, spanZ) * 0.18));
+        pushPitchedRoof(bldgBuf, ring, cx, cz, y1, peakY, 0.65, [0.68, 0.34, 0.24], 8);
+      } else {
+        pushPerimeterBand(bldgBuf, ring, y1 - 0.35, y1 + 0.65, 0.55, trimLight, SEM_ROOF, 8);
+        if (spanX > 10 && spanZ > 10) {
+          reticInst.push(cx, y1, cz, Math.min(7.5, spanX * 0.34), 0.24, Math.min(4.8, spanZ * 0.26), 0, solarBlue, SEM_MECH, 8, 0.98);
+        }
+      }
+      reticulatedFeatures += 4;
     } else if (rec.t === 6 && spanX > 14 && spanZ > 14) {
       reticInst.push(cx, y1, cz, spanX * 0.55, 1.6, Math.min(5.0, spanZ * 0.25), 0, mullionMetal, SEM_MECH, 6, 0.94);
       reticulatedFeatures += 1;
@@ -1174,6 +1432,10 @@ export function buildTileBuffers(data: SpatialTile, opts: { highDetail: boolean 
     bldgVerts: bldgBuf.vertCount,
     reticInstBuf: reticInst.toTrimmedBuffer(),
     reticInstCount: reticInst.count,
+    streetInstBuf: streetInst.toTrimmedBuffer(),
+    streetInstCount: streetInst.count,
+    streetLabels,
+    streetObjectCount: data.f.length,
     treeSpecies: [
       new Float32Array(spArr[0]).buffer,
       new Float32Array(spArr[1]).buffer,

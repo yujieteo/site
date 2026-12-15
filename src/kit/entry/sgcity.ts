@@ -369,17 +369,17 @@ async function init(): Promise<void> {
   mount.innerHTML = `
 <div class="sgc sgc-wide">
   <div class="sgc-metrics">
-    <div class="sgc-kpi"><strong>${fmtInt(ovc.buildings)}</strong><span>Deduplicated SG buildings on 3D map</span></div>
-    <div class="sgc-kpi"><strong>${fmtInt(ovc.labelled_buildings ?? ovc.named_searchable)}</strong><span>Labelled SG buildings &amp; blocks</span></div>
+    <div class="sgc-kpi"><strong>${fmtInt(ovc.buildings)}</strong><span>Reticulated SG buildings on 3D map</span></div>
+    <div class="sgc-kpi"><strong>${fmtInt(ovc.labelled_buildings ?? ovc.named_searchable)}</strong><span>Labelled buildings, blocks &amp; schools</span></div>
+    <div class="sgc-kpi"><strong>${fmtInt(ovc.street_objects)}</strong><span>Road-aligned 3D street objects (16 cats)</span></div>
     <div class="sgc-kpi"><strong>${fmtInt(ovc.trees_3d ?? 0)}</strong><span>4-species 3D tropical trees &amp; Supertrees</span></div>
-    <div class="sgc-kpi"><strong>${fmtInt(ovc.green_zones ?? 0)}</strong><span>Nature reserves, parks &amp; lawns</span></div>
-    <div class="sgc-kpi"><strong>${fmtInt(ovc.tiles)}</strong><span>SGT4 binary 2 km spatial tiles</span></div>
+    <div class="sgc-kpi"><strong>${fmtInt(ovc.tiles)}</strong><span>SGT5 binary 2 km spatial tiles</span></div>
     <div class="sgc-kpi"><strong>${m.buildings_count}</strong><span>Full articulated URDF hero landmarks</span></div>
   </div>
 
   <section class="sgc-sec" id="island-map-sec">
-    <h2>Interactive 3D Map of All Singapore Buildings &amp; Greenery</h2>
-    <p class="sgc-sub">Every mapped building in Singapore (${fmtInt(ovc.buildings)} deduplicated footprints from OpenStreetMap, clipped to Singapore’s national boundary with ${fmtInt(ovc.suppressed_coplanar_parents ?? 0)} coplanar parent shells suppressed and −4 cm party-wall expansion joints) placed in 3D with full L3–L5 architectural reticulation (HDB void-deck pilotis, corridors &amp; solar arrays; shophouse five-foot ways, shutters &amp; pitched terracotta roofs; CBD spandrels &amp; biophilic sky-terraces; mosque domes &amp; pagoda roofs), ${fmtInt(ovc.green_zones ?? 0)} nature reserves/parks, ${fmtInt(ovc.trees_3d ?? 0)} 4-species tropical trees (Rain Trees, Palms, Dipterocarp emergents &amp; 18 Gardens by the Bay Supertrees), and ${fmtInt(ovc.street_objects)} street objects. Runs off-thread in a Web Worker with painter’s-order zero-z-fight basemap, hardware PCF shadows, and 4 km frustum-culled GPU chunks optimised for desktop &amp; iPhone Safari.</p>
+    <h2>Interactive 3D Map of All Singapore Buildings, Schools, Greenery &amp; Street Objects</h2>
+    <p class="sgc-sub">Every building across Singapore (${fmtInt(ovc.buildings)} footprints from OpenStreetMap ways, courtyard multipolygon relations &amp; recovered school/civic campuses, clipped to Singapore’s national boundary with ${fmtInt(ovc.suppressed_coplanar_parents ?? 0)} coplanar parent shells suppressed and −4 cm party-wall joints) placed in 3D with full Strong+Refinement L3–L5 architectural reticulation, ${fmtInt(ovc.green_zones ?? 0)} nature reserves/parks, ${fmtInt(ovc.trees_3d ?? 0)} 4-species tropical trees (Rain Trees, Palms, Dipterocarp emergents &amp; 18 Gardens by the Bay Supertrees), and ${fmtInt(ovc.street_objects)} road-aligned multi-part 3D street objects across all 16 Singapore categories (LTA bus stops, ERP gantries, MRT portals, covered linkways, traffic signals, LED streetlamps, Bloobins, hydrants, taxi stands, EV chargers, benches &amp; bollards). Runs off-thread in a parallel Web Worker pool with painter’s-order zero-z-fight basemap, hardware PCF shadows, and 4 km frustum-culled GPU chunks optimised for desktop &amp; iPhone Safari.</p>
     <div class="sgc-controls">
       <div class="sgc-search-wrap">
         <input type="search" class="sgc-input" id="sgc-map-search" placeholder="Search any SG building, HDB block, or MRT (e.g. Tampines, Raffles, MBS, Blk 201A)…" autocomplete="off" aria-label="Search Singapore buildings">
