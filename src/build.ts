@@ -38,6 +38,16 @@ async function buildAssets(out: string): Promise<void> {
   for (const kind of FIGURE_KINDS) entrypoints.push(`src/kit/entry/${kind}.ts`);
   const built = await Bun.build({ entrypoints, outdir: `${out}/kit`, root: "src/kit/entry", minify: true, splitting: true, target: "browser" });
   if (!built.success) throw new Error("the kit did not build");
+  // Self-contained same-origin Web Worker (classic + iOS Safari compatible under strict CSP default-src 'self')
+  const builtWorker = await Bun.build({
+    entrypoints: ["src/kit/entry/sgcity-worker.ts"],
+    outdir: `${out}/kit`,
+    root: "src/kit/entry",
+    minify: true,
+    splitting: false,
+    target: "browser",
+  });
+  if (!builtWorker.success) throw new Error("the sgcity worker did not build");
 }
 
 async function main(): Promise<void> {

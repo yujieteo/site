@@ -142,9 +142,10 @@ interface Manifest {
 type SearchRow = [string, string, number, number, number, number, number]; // [name, addr, typ, x, z, h, osmId]
 
 const RULES = `
-.sgc { display: grid; gap: 38px; margin: 22px 0 36px; }
+.sgc { display: grid; gap: 38px; margin: 22px 0 36px; min-width: 0; }
+.sgc > *, .sgc-sec > * { min-width: 0; }
 .sgc-wide { width: min(1140px, calc(100vw - 2 * var(--gutter))); margin-left: 50%; transform: translateX(-50%); }
-.sgc-sec { display: grid; gap: 12px; }
+.sgc-sec { display: grid; gap: 12px; min-width: 0; }
 .sgc-sec h2 { margin: 0; font-size: 1.25rem; letter-spacing: -0.015em; }
 .sgc-sub { margin: 0; color: var(--muted); font-size: var(--small); }
 .sgc-metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
@@ -162,11 +163,21 @@ const RULES = `
 .sgc-canvas { display: block; width: 100%; height: 480px; cursor: grab; touch-action: none; }
 .sgc-canvas:active { cursor: grabbing; }
 .sgc-canvas-map { height: 600px; background: #e8eff5; }
+.sgc-label-canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .sgc-canvas-md { height: 340px; }
 .sgc-canvas-sm { height: 265px; }
 .sgc-hud { position: absolute; left: 12px; bottom: 10px; padding: 4px 10px; border-radius: 4px; background: rgba(253,253,252,0.92); border: 1px solid var(--line); font-size: 0.75rem; color: var(--ink); font-variant-numeric: tabular-nums; pointer-events: none; max-width: calc(100% - 24px); }
 .sgc-map-hint { position: absolute; right: 12px; top: 10px; padding: 4px 9px; border-radius: 4px; background: rgba(253,253,252,0.88); border: 1px solid var(--line); font-size: 0.72rem; color: var(--muted); pointer-events: none; }
-@media (max-width: 780px) { .sgc-map-hint { display: none; } .sgc-canvas-map { height: 440px; } }
+@media (max-width: 780px) {
+  .sgc-wide { width: 100%; margin-left: 0; transform: none; }
+  .sgc-map-hint { display: none; }
+  .sgc-canvas-map { height: 420px; }
+  .sgc-hud { left: 8px; right: 8px; bottom: 8px; max-width: none; font-size: 0.68rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .sgc-input { min-width: 0; width: 100%; }
+  .sgc-search-wrap { flex: 1 1 100%; max-width: 100%; }
+  .sgc-slider { width: 120px; }
+  .sgc-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 .sgc-controls { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; padding: 11px 14px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
 .sgc-group { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .sgc-label { font-size: 0.78rem; color: var(--muted); font-weight: 500; }
@@ -184,7 +195,7 @@ const RULES = `
 .sgc-swatch { width: 11px; height: 11px; border-radius: 2px; border: 1px solid rgba(0,0,0,0.16); display: inline-block; }
 .sgc-meta-box { display: grid; gap: 8px; padding: 14px 16px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); font-size: var(--small); }
 .sgc-meta-row { display: flex; flex-wrap: wrap; gap: 8px 18px; color: var(--muted); font-size: 0.8rem; font-variant-numeric: tabular-nums; }
-.sgc-code { margin: 8px 0 0; padding: 12px; background: var(--chip); border: 1px solid var(--line); border-radius: var(--radius); font: var(--code)/1.45 var(--mono); overflow-x: auto; max-height: 360px; white-space: pre; }
+.sgc-code { margin: 8px 0 0; padding: 12px; background: var(--chip); border: 1px solid var(--line); border-radius: var(--radius); font: var(--code)/1.45 var(--mono); overflow-x: auto; max-width: 100%; max-height: 360px; white-space: pre; }
 .sgc-split { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 14px; align-items: start; }
 @media (max-width: 780px) { .sgc-split { grid-template-columns: 1fr; } .sgc-canvas { height: 340px; } }
 .sgc-compare { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
@@ -368,7 +379,7 @@ async function init(): Promise<void> {
 
   <section class="sgc-sec" id="island-map-sec">
     <h2>Interactive 3D Map of All Singapore Buildings &amp; Greenery</h2>
-    <p class="sgc-sub">Every mapped building in Singapore (${fmtInt(ovc.buildings)} deduplicated footprints from OpenStreetMap, clipped to Singapore’s national boundary with ${fmtInt(ovc.suppressed_coplanar_parents ?? 0)} coplanar parent shells suppressed) placed in 3D alongside ${fmtInt(ovc.green_zones ?? 0)} rainforest reserves, parks and lawns, ${fmtInt(ovc.trees_3d ?? 0)} instanced 3D tropical rain trees &amp; palms, coastlines, reservoirs, expressways, MRT lines, and ${fmtInt(ovc.street_objects)} street objects. Rendered with 2048 px texel-snapped PCF shadows, analytic <code>fwidth()</code> anti-aliased facades, and a per-cell GPU tile mask.</p>
+    <p class="sgc-sub">Every mapped building in Singapore (${fmtInt(ovc.buildings)} deduplicated footprints from OpenStreetMap, clipped to Singapore’s national boundary with ${fmtInt(ovc.suppressed_coplanar_parents ?? 0)} coplanar parent shells suppressed and −4 cm party-wall expansion joints) placed in 3D with full L3–L5 architectural reticulation (HDB void-deck pilotis, corridors &amp; solar arrays; shophouse five-foot ways, shutters &amp; pitched terracotta roofs; CBD spandrels &amp; biophilic sky-terraces; mosque domes &amp; pagoda roofs), ${fmtInt(ovc.green_zones ?? 0)} nature reserves/parks, ${fmtInt(ovc.trees_3d ?? 0)} 4-species tropical trees (Rain Trees, Palms, Dipterocarp emergents &amp; 18 Gardens by the Bay Supertrees), and ${fmtInt(ovc.street_objects)} street objects. Runs off-thread in a Web Worker with painter’s-order zero-z-fight basemap, hardware PCF shadows, and 4 km frustum-culled GPU chunks optimised for desktop &amp; iPhone Safari.</p>
     <div class="sgc-controls">
       <div class="sgc-search-wrap">
         <input type="search" class="sgc-input" id="sgc-map-search" placeholder="Search any SG building, HDB block, or MRT (e.g. Tampines, Raffles, MBS, Blk 201A)…" autocomplete="off" aria-label="Search Singapore buildings">
@@ -385,6 +396,7 @@ async function init(): Promise<void> {
         <span class="sgc-label">Drag</span>
         <button type="button" class="button" id="sgc-nav-pan" data-active="true">Pan</button>
         <button type="button" class="button" id="sgc-nav-orbit">Orbit / Tilt</button>
+        <button type="button" class="button" id="sgc-labels-toggle" data-active="true">Labels</button>
         <button type="button" class="button" id="sgc-zoom-in" aria-label="Zoom in">+</button>
         <button type="button" class="button" id="sgc-zoom-out" aria-label="Zoom out">−</button>
       </div>
@@ -392,8 +404,9 @@ async function init(): Promise<void> {
     <div class="sgc-bar" id="sgc-region-bar"></div>
     <div class="sgc-stage">
       <canvas class="sgc-canvas sgc-canvas-map" id="sgc-map-canvas" aria-label="Full-island 3D map of all Singapore buildings"></canvas>
+      <canvas class="sgc-label-canvas" id="sgc-label-canvas" aria-hidden="true"></canvas>
       <div class="sgc-hud" id="sgc-map-hud">Initialising Singapore 3D map…</div>
-      <div class="sgc-map-hint">Drag: pan · Shift/Right-drag: tilt &amp; orbit · Scroll: zoom · Click: inspect building</div>
+      <div class="sgc-map-hint">Drag: pan · Shift/Right-drag or 2-finger pinch/twist: zoom, tilt &amp; orbit · Click: inspect building</div>
     </div>
     <div class="sgc-legend sgc-hidden" id="sgc-map-legend"></div>
     <div class="sgc-meta-box" id="sgc-pick-box">
@@ -508,6 +521,7 @@ function setupIslandMap(
   openHeroInUrdf: (heroId: string) => void,
 ): void {
   const canvas = document.getElementById("sgc-map-canvas") as HTMLCanvasElement;
+  const labelCanvas = document.getElementById("sgc-label-canvas") as HTMLCanvasElement | null;
   const hud = document.getElementById("sgc-map-hud")!;
   const regionBar = document.getElementById("sgc-region-bar")!;
   const legendEl = document.getElementById("sgc-map-legend")!;
@@ -516,6 +530,7 @@ function setupIslandMap(
   const searchList = document.getElementById("sgc-search-results")!;
   const panBtn = document.getElementById("sgc-nav-pan") as HTMLButtonElement;
   const orbitBtn = document.getElementById("sgc-nav-orbit") as HTMLButtonElement;
+  const labelsBtn = document.getElementById("sgc-labels-toggle") as HTMLButtonElement | null;
   const zoomInBtn = document.getElementById("sgc-zoom-in") as HTMLButtonElement;
   const zoomOutBtn = document.getElementById("sgc-zoom-out") as HTMLButtonElement;
 
@@ -553,10 +568,17 @@ function setupIslandMap(
   };
 
   const map = new SingaporeMap3D(canvas, DATA_ROOT, {
+    labelCanvas,
     onPick: renderPicked,
     onStatus: (msg) => {
       hud.textContent = msg;
     },
+  });
+  let labelsOn = true;
+  labelsBtn?.addEventListener("click", () => {
+    labelsOn = !labelsOn;
+    labelsBtn.dataset.active = String(labelsOn);
+    map.setLabelsVisible(labelsOn);
   });
   if (!map.isSupported()) {
     hud.textContent = "WebGL2 is unavailable in this browser.";
