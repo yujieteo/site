@@ -246,21 +246,21 @@ export function wordlePage(): string {
 </ul>
 <p>Every pre-computed tree is a complete decision tree covering 100% of the dictionary, so even if the game deviates from the assumed randomness model on any turn, you never hit a dead end. Underlined colouring thumbnails mark worst-case branches at each step, and the same eight models power the live in-browser solver for any custom starting word.</p>
 <h2 id="luck-table">Cross-evaluation against randomised adversaries (3,209 words)</h2>
-<p>Each tree below is evaluated across four randomised-adversary models simultaneously (expected guesses under <strong>Top-3 random</strong>, chance of winning in ≤4 under Top-3, expected guesses under <strong>Size-weighted |B|²</strong>, expected guesses under <strong>Uniform pattern</strong>, and uniform <strong>≤3-guess win rate</strong>):</p>
-<table><thead><tr><th>Mode &amp; tree</th><th>Max</th><th>Top-3 exp</th><th>Top-3 ≤4</th><th>|B|² exp</th><th>Uniform pat</th><th>≤3 wins</th></tr></thead><tbody>
-<tr><td>Normal · Size-weighted (<code>TALER</code>)</td><td>5</td><td>4.259</td><td>74.1%</td><td>4.200</td><td>2.989</td><td>39.9%</td></tr>
-<tr><td>Normal · Top-3 random (<code>TALER</code>)</td><td>6</td><td>4.222</td><td>77.8%</td><td>4.252</td><td>2.984</td><td>41.2%</td></tr>
-<tr><td>Normal · Uniform pattern (<code>JAMBU</code>)</td><td>8</td><td>5.428</td><td>7.4%</td><td>5.713</td><td>2.675</td><td>14.4%</td></tr>
-<tr><td>Normal · Uniform pattern (<code>SALET</code>)</td><td>8</td><td>5.123</td><td>11.1%</td><td>5.722</td><td>2.850</td><td>30.1%</td></tr>
-<tr><td>Normal · Max ≤3 wins (<code>TRACE</code>)</td><td>5</td><td>4.926</td><td>7.4%</td><td>4.494</td><td>2.941</td><td>47.5%</td></tr>
-<tr><td>Normal · Worst-case (<code>RATED</code>)</td><td>5</td><td>4.296</td><td>70.4%</td><td>4.223</td><td>2.971</td><td>40.5%</td></tr>
-<tr><td>Hard · Size-weighted (<code>TALER</code>)</td><td>7</td><td>4.481</td><td>51.9%</td><td>4.490</td><td>3.160</td><td>35.1%</td></tr>
-<tr><td>Hard · Top-3 random (<code>TALER</code>)</td><td>11</td><td>4.358</td><td>66.7%</td><td>4.788</td><td>3.140</td><td>36.3%</td></tr>
-<tr><td>Hard · Uniform pattern (<code>JAMBU</code>)</td><td>10</td><td>5.448</td><td>0.0%</td><td>6.018</td><td>2.730</td><td>13.9%</td></tr>
-<tr><td>Hard · Uniform pattern (<code>CLAMP</code>)</td><td>9</td><td>5.288</td><td>14.8%</td><td>6.344</td><td>2.887</td><td>24.5%</td></tr>
-<tr><td>Hard · Max ≤3 wins (<code>TARSE</code>)</td><td>6</td><td>5.259</td><td>3.7%</td><td>4.949</td><td>3.205</td><td>43.0%</td></tr>
-<tr><td>Hard · Worst-case (<code>CLAMP</code>)</td><td>6</td><td>4.975</td><td>7.4%</td><td>4.749</td><td>2.954</td><td>34.2%</td></tr>
-<tr><td>Hard · Worst-case (<code>RANTS</code>)</td><td>6</td><td>4.802</td><td>22.2%</td><td>4.627</td><td>3.085</td><td>38.4%</td></tr>
+<p>Each tree below is evaluated across four randomised-adversary models simultaneously: expected guesses under <strong>Top-3 random</strong>, chance of winning in ≤4 under Top-3, expected guesses under <strong>Size-weighted |B|²</strong>, expected guesses under <strong>Uniform pattern</strong>, and uniform <strong>≤3-guess win rate</strong>.</p>
+<table><thead><tr><th>Mode</th><th>Objective</th><th>Starter</th><th>Max</th><th>Top-3 avg</th><th>Top-3 ≤4</th><th>|B|² avg</th><th>Uniform avg</th><th>≤3 wins</th></tr></thead><tbody>
+<tr><td>Normal</td><td>Size-weighted (|B|²)</td><td><code>TALER</code></td><td>5</td><td>4.259</td><td>74.1%</td><td>4.200</td><td>2.989</td><td>39.9%</td></tr>
+<tr><td>Normal</td><td>Top-3 random</td><td><code>TALER</code></td><td>6</td><td>4.222</td><td>77.8%</td><td>4.252</td><td>2.984</td><td>41.2%</td></tr>
+<tr><td>Normal</td><td>Uniform pattern</td><td><code>JAMBU</code></td><td>8</td><td>5.428</td><td>7.4%</td><td>5.713</td><td>2.675</td><td>14.4%</td></tr>
+<tr><td>Normal</td><td>Uniform pattern</td><td><code>SALET</code></td><td>8</td><td>5.123</td><td>11.1%</td><td>5.722</td><td>2.850</td><td>30.1%</td></tr>
+<tr><td>Normal</td><td>Max ≤3 wins</td><td><code>TRACE</code></td><td>5</td><td>4.926</td><td>7.4%</td><td>4.494</td><td>2.941</td><td>47.5%</td></tr>
+<tr><td>Normal</td><td>Min max (leaves)</td><td><code>RATED</code></td><td>5</td><td>4.296</td><td>70.4%</td><td>4.223</td><td>2.971</td><td>40.5%</td></tr>
+<tr><td>Hard</td><td>Size-weighted (|B|²)</td><td><code>TALER</code></td><td>7</td><td>4.481</td><td>51.9%</td><td>4.490</td><td>3.160</td><td>35.1%</td></tr>
+<tr><td>Hard</td><td>Top-3 random</td><td><code>TALER</code></td><td>11</td><td>4.358</td><td>66.7%</td><td>4.788</td><td>3.140</td><td>36.3%</td></tr>
+<tr><td>Hard</td><td>Uniform pattern</td><td><code>JAMBU</code></td><td>10</td><td>5.448</td><td>0.0%</td><td>6.018</td><td>2.730</td><td>13.9%</td></tr>
+<tr><td>Hard</td><td>Uniform pattern</td><td><code>CLAMP</code></td><td>9</td><td>5.288</td><td>14.8%</td><td>6.344</td><td>2.887</td><td>24.5%</td></tr>
+<tr><td>Hard</td><td>Max ≤3 wins</td><td><code>TARSE</code></td><td>6</td><td>5.259</td><td>3.7%</td><td>4.949</td><td>3.205</td><td>43.0%</td></tr>
+<tr><td>Hard</td><td>Min max (leaves)</td><td><code>CLAMP</code></td><td>6</td><td>4.975</td><td>7.4%</td><td>4.749</td><td>2.954</td><td>34.2%</td></tr>
+<tr><td>Hard</td><td>Min max (leaves)</td><td><code>RANTS</code></td><td>6</td><td>4.802</td><td>22.2%</td><td>4.627</td><td>3.085</td><td>38.4%</td></tr>
 </tbody></table>
 <h2 id="dictionary">Why the 2022 dictionary breaks</h2>
 <p>Jonathan Olson’s solver was built in early 2022 against Josh Wardle’s original 2,315-word answer list and 12,972 valid guesses. Since then, the New York Times expanded the valid guess list to <strong>14,855</strong> words (a strict superset of the 12,915 five-letter Collins Scrabble Words CSW21), expanded WordleBot’s curated answer pool to <strong>3,209</strong> words (adding words such as <code>BALSA</code>, <code>GUANO</code>, <code>SNAFU</code>, <code>KAZOO</code>, <code>BENTO</code>, <code>BLOOP</code> and <code>YAHOO</code>), and in February 2026 began reusing past answers. Any puzzle outside the original 2,315 words hits “no match found” on the 2022 trees.</p>
@@ -268,49 +268,54 @@ export function wordlePage(): string {
 <h2 id="benchmarks">How to read the tables &amp; verified benchmarks</h2>
 <p>All <strong>115</strong> pre-computed trees (updated <code>2026-12-15</code>) are independently verified word-by-word against 100% of their target dictionary, including exact NYT Hard Mode legality (green letters stay fixed; every green and yellow letter appears at least as many times in all later guesses).</p>
 <ul>
-<li><strong>Minimum guesses:</strong> In a single lucky game, the minimum is always <strong>1</strong> (if the secret word happens to be your starter). Across the whole dictionary, <strong>Best average</strong> is the lowest mean number of guesses assuming every answer is equally likely.</li>
-<li><strong>Maximum guesses (guaranteed win):</strong> The fewest guesses that still <strong>guarantees winning against every single word in the dictionary</strong> under optimal play, even against an adversary picking the hardest remaining word.</li>
-<li><strong>Lower bound (≥) vs. upper bound (≤):</strong> A <strong>lower bound</strong> means it is mathematically proven impossible to do better across <em>all 14,855 valid starting words</em> (not just a shortlist, with zero beam pruning). An <strong>upper bound</strong> means we built and verified a complete decision tree achieving that number. When <strong>lower bound = upper bound</strong>, the result is <strong>proven globally exact across all 14,855 starters</strong>.</li>
-<li><strong>Why all 14,855 words always win in 6 in Normal Mode — and need ≥ 7 in Hard Mode:</strong> Older tables that only checked average-case openers like <code>SALET</code> and <code>TARES</code> showed max 7 because <strong>5,272 / 14,855</strong> starters hit ≤ 2 of the 19-word <code>_ills</code> family (<code>bills..zills</code>) and are mathematically forced to max ≥ 7. Across all 14,855 starters, our zero-pruning proofs show <strong>0/14,855</strong> starters win in 5 in Normal Mode (exact minimax = <strong>6</strong>, achieved by <code>TARNS</code> 4.11882, <code>LANTS</code> 4.12992, and <code>LARNT</code> 4.14702 with zero sevens), and <strong>0/14,855</strong> starters win in 6 in Hard Mode across all 814 1-position families ≥ 6 (proven Hard minimax <strong>≥ 7</strong>; 14,619/14,855 proven ≥ 8; 7,219/14,855 proven ≥ 11). Scanning all 14,855 starters then uncovered <code>TROMP</code> (4.44719 Hard avg, max 12) and <code>THUMB</code> (max 11, 16 elevens).</li>
+<li><strong>Avg &amp; Total:</strong> Mean guesses and total guesses across every word in the dictionary (assuming uniform answers). In a single lucky game, the minimum is always <strong>1</strong>.</li>
+<li><strong>Max &amp; Words at max:</strong> The worst-case guess count guaranteed to win every word in the dictionary, and how many words take that many guesses.</li>
+<li><strong>Max lower bound vs. Max upper bound:</strong> <strong>Lower bound</strong> is proven impossible to beat across <em>all 14,855 valid starters</em> (zero beam pruning). <strong>Upper bound</strong> is the lowest guaranteed max achieved by a verified tree. Whenever <strong>lower bound = upper bound</strong>, the worst-case max is proven exact.</li>
+<li><strong>Status labels:</strong> <strong>Proven optimal</strong> = proven globally best across all 14,855 starters; <strong>Exact (starter)</strong> = proven best for that fixed starter only; <strong>Max proven; beam</strong> = worst-case max proven globally exact, avg/leaves from verified beam search; <strong>Scanned (14,855)</strong> = all 14,855 starters scanned and top trees refined with verified beam search; <strong>Verified beam</strong> = complete verified beam tree.</li>
 </ul>
-<h3 id="summary-table">Optimal bounds across all four dictionaries (14,855 valid guesses)</h3>
-<table><thead><tr><th>Dictionary</th><th>Rules</th><th>Guaranteed win (max)</th><th>Best avg (within 6)</th><th>Best avg (at min max)</th><th>All 14,855 starters checked?</th></tr></thead><tbody>
-<tr><td>Classic Wordle (2,315)</td><td>Normal</td><td>5 (0/14,855 in 4)</td><td><code>TARSE</code> 3.41555 (max 6)</td><td><code>TARSE</code> 3.41641 (max 5)</td><td>Yes — all 14,855 proven</td></tr>
-<tr><td>Classic Wordle (2,315)</td><td>Hard</td><td>5 (0/14,855 in 4)</td><td><code>SALET</code> 3.50756 (max 6)</td><td><code>PALET</code> 3.54168 (max 5)</td><td>Yes — all 14,855 proven</td></tr>
-<tr><td>NYT 2026 core (2,983)</td><td>Normal</td><td>5 (0/14,855 in 4)</td><td><code>TARSE</code> 3.51123 (max 6)</td><td><code>TARSE</code> 3.51224 (max 5)</td><td>Yes — all 14,855 proven</td></tr>
-<tr><td>NYT 2026 core (2,983)</td><td>Hard</td><td>5 (0/14,855 in 4)</td><td><code>LEAST</code> 3.61683 (max 6)</td><td><code>SLIPT</code> 3.67583 (max 5)</td><td>Yes — all 14,855 proven (max-4 infeas, max-5 <code>SLIPT</code> &amp; max-6 <code>LEAST</code>)</td></tr>
-<tr><td>NYT 2026 expanded (3,209)</td><td>Normal</td><td>5 (0/14,855 in 4)</td><td><code>TARSE</code> 3.55625 (max 6)</td><td><code>TARSE</code> 3.56030 (max 5)</td><td>Yes — all 14,855 proven</td></tr>
-<tr><td>NYT 2026 expanded (3,209)</td><td>Hard</td><td>5 or 6 (14,345/14,855 refuted at 5 + 0/4,498 beam)</td><td><code>TARSE</code> 3.68713 (max 6)</td><td><code>CLAMP</code> 3.78062 (12 in 6)</td><td>Yes for max-6 opt (<code>TARSE</code> 11,832) &amp; max-4 infeas; max-5 96.6% exact + 100% beam</td></tr>
-<tr><td>All NYT valid words (14,855)</td><td>Normal</td><td>6 (0/14,855 in 5)</td><td><code>TARNS</code> 4.11882 (max 6) · <code>TARES</code> 4.10104 (max 7)</td><td><code>TARNS</code> 4.11882 · <code>LANTS</code> 4.12992 · <code>LARNT</code> 4.14702 (max 6)</td><td>Yes for max = 6 (exact proof); all 14,855 scanned for avg (beam upper bounds)</td></tr>
-<tr><td>All NYT valid words (14,855)</td><td>Hard</td><td>7–11 (≥7 proven; 0/14,855 in 6; ≤11 verified)</td><td>— (proven impossible in 6)</td><td><code>THUMB</code> 4.59993 (16 in 11) · <code>TRUMP</code> 4.51693 (19 in 11) · <code>TROMP</code> 4.44719 (max 12)</td><td>Yes for lower bound ≥ 7 (exact proof); all 14,855 scanned for upper bounds</td></tr>
+<h3 id="summary-table">Summary across all four dictionaries (14,855 valid guesses)</h3>
+<table><thead><tr><th>Dictionary</th><th>Mode</th><th>Max lower bound</th><th>Max upper bound</th><th>Best starter (≤6)</th><th>Avg (≤6)</th><th>Status</th></tr></thead><tbody>
+<tr><td>Classic (2,315)</td><td>Normal</td><td>5</td><td>5</td><td><code>TARSE</code></td><td>3.41555</td><td>Proven optimal</td></tr>
+<tr><td>Classic (2,315)</td><td>Hard</td><td>5</td><td>5</td><td><code>SALET</code></td><td>3.50756</td><td>Proven optimal</td></tr>
+<tr><td>NYT core (2,983)</td><td>Normal</td><td>5</td><td>5</td><td><code>TARSE</code></td><td>3.51123</td><td>Proven optimal</td></tr>
+<tr><td>NYT core (2,983)</td><td>Hard</td><td>5</td><td>5</td><td><code>LEAST</code></td><td>3.61683</td><td>Proven optimal</td></tr>
+<tr><td>NYT expanded (3,209)</td><td>Normal</td><td>5</td><td>5</td><td><code>TARSE</code></td><td>3.55625</td><td>Proven optimal</td></tr>
+<tr><td>NYT expanded (3,209)</td><td>Hard</td><td>5</td><td>6</td><td><code>TARSE</code></td><td>3.68713</td><td>Avg proven; max 5–6</td></tr>
+<tr><td>All NYT (14,855)</td><td>Normal</td><td>6</td><td>6</td><td><code>TARNS</code></td><td>4.11882</td><td>Max proven; avg beam</td></tr>
+<tr><td>All NYT (14,855)</td><td>Hard</td><td>7</td><td>11</td><td>—</td><td>—</td><td>Max ≥7 proven (≤6 impossible)</td></tr>
 </tbody></table>
-<h3 id="tree-table">Key packaged trees &amp; proof status</h3>
-<table><thead><tr><th>Dictionary</th><th>Mode</th><th>Starter</th><th>Avg guesses</th><th>Max</th><th>Worst-case words</th><th>Proof status</th></tr></thead><tbody>
-<tr><td>NYT 2026 expanded (3,209)</td><td>Normal avg (max 6)</td><td><code>TARSE</code></td><td>3.55625</td><td>6</td><td>11 in 6</td><td>Proven global opt (all 14,855)</td></tr>
-<tr><td>NYT 2026 expanded (3,209)</td><td>Normal avg (max 6)</td><td><code>SALET</code></td><td>3.56279</td><td>6</td><td>8 in 6</td><td>Exact for fixed starter</td></tr>
-<tr><td>NYT 2026 expanded (3,209)</td><td>Normal max-5 (min avg)</td><td><code>TARSE</code></td><td>3.56030</td><td>5</td><td>238 in 5 (0 sixes)</td><td>Proven global max-5 opt (all 14,855)</td></tr>
-<tr><td>NYT 2026 expanded (3,209)</td><td>Normal max-5 (min leaves)</td><td><code>RATED</code></td><td>3.60642</td><td>5</td><td>106 in 5 (0 sixes)</td><td>Verified beam (max 5 exact)</td></tr>
-<tr><td>NYT 2026 expanded (3,209)</td><td>Hard avg (max 6)</td><td><code>TARSE</code></td><td>3.68713</td><td>6</td><td>75 in 6 (0 sevens)</td><td>Proven global opt (all 14,855)</td></tr>
-<tr><td>NYT 2026 expanded (3,209)</td><td>Hard minimax</td><td><code>CLAMP</code></td><td>3.78062</td><td>6</td><td>12 in 6 (0 sevens)</td><td>Verified beam (96.6% exact max-5 refuted)</td></tr>
-<tr><td>NYT 2026 core (2,983)</td><td>Normal avg (max 6)</td><td><code>TARSE</code></td><td>3.51123</td><td>6</td><td>4 in 6</td><td>Proven global opt (all 14,855)</td></tr>
-<tr><td>NYT 2026 core (2,983)</td><td>Normal max-5 (min avg)</td><td><code>TARSE</code></td><td>3.51224</td><td>5</td><td>167 in 5 (0 sixes)</td><td>Proven global max-5 opt (all 14,855)</td></tr>
-<tr><td>NYT 2026 core (2,983)</td><td>Normal max-5 (min leaves)</td><td><code>RATED</code></td><td>3.58398</td><td>5</td><td>64 in 5 (0 sixes)</td><td>Verified beam (max 5 exact)</td></tr>
-<tr><td>NYT 2026 core (2,983)</td><td>Hard avg (max 6)</td><td><code>LEAST</code></td><td>3.61683</td><td>6</td><td>35 in 6 (0 sevens)</td><td>Proven global opt (all 14,855)</td></tr>
-<tr><td>NYT 2026 core (2,983)</td><td>Hard avg (max 6)</td><td><code>SALET</code></td><td>3.62286</td><td>6</td><td>35 in 6 (0 sevens)</td><td>Exact for fixed starter</td></tr>
-<tr><td>NYT 2026 core (2,983)</td><td>Hard max-5 (min avg)</td><td><code>SLIPT</code></td><td>3.67583</td><td>5</td><td>354 in 5 (0 sixes)</td><td>Proven global max-5 opt (all 14,855)</td></tr>
-<tr><td>NYT 2026 core (2,983)</td><td>Hard max-5 (guaranteed 5)</td><td><code>PLOAT</code></td><td>3.69695</td><td>5</td><td>390 in 5 (0 sixes)</td><td>Exact for fixed starter</td></tr>
-<tr><td>Classic Wordle (2,315)</td><td>Normal avg (max 6)</td><td><code>TARSE</code></td><td>3.41555</td><td>6</td><td>1 in 6</td><td>Proven global opt (all 14,855)</td></tr>
-<tr><td>Classic Wordle (2,315)</td><td>Normal max-5 (min avg)</td><td><code>TARSE</code></td><td>3.41641</td><td>5</td><td>69 in 5 (0 sixes)</td><td>Proven global max-5 opt (all 14,855)</td></tr>
-<tr><td>Classic Wordle (2,315)</td><td>Hard avg (max 6)</td><td><code>SALET</code></td><td>3.50756</td><td>6</td><td>15 in 6 (0 sevens)</td><td>Proven global opt (all 14,855)</td></tr>
-<tr><td>Classic Wordle (2,315)</td><td>Hard max-5 (min avg)</td><td><code>PALET</code></td><td>3.54168</td><td>5</td><td>173 in 5 (0 sixes)</td><td>Proven global max-5 opt (all 14,855)</td></tr>
-<tr><td>All NYT valid words (14,855)</td><td>Normal minimax (guaranteed 6)</td><td><code>TARNS</code></td><td>4.11882</td><td>6</td><td>445 in 6 (0 sevens)</td><td>Max 6 proven exact; avg upper bound</td></tr>
-<tr><td>All NYT valid words (14,855)</td><td>Normal minimax (guaranteed 6)</td><td><code>LANTS</code></td><td>4.12992</td><td>6</td><td>411 in 6 (0 sevens)</td><td>Max 6 proven exact; avg upper bound</td></tr>
-<tr><td>All NYT valid words (14,855)</td><td>Normal minimax (guaranteed 6)</td><td><code>LARNT</code></td><td>4.14702</td><td>6</td><td>370 in 6 (0 sevens)</td><td>Max 6 proven exact; avg upper bound</td></tr>
-<tr><td>All NYT valid words (14,855)</td><td>Normal avg (unconstrained)</td><td><code>TARES</code></td><td>4.10104</td><td>7</td><td>19 in 7</td><td>All-14,855-scanned upper bound (<code>TARES</code> forced to ≥7)</td></tr>
-<tr><td>All NYT valid words (14,855)</td><td>Normal avg (unconstrained)</td><td><code>TARNS</code></td><td>4.10118</td><td>7</td><td>15 in 7</td><td>All-14,855-scanned upper bound</td></tr>
-<tr><td>All NYT valid words (14,855)</td><td>Hard avg</td><td><code>TROMP</code></td><td>4.44719</td><td>12</td><td>2 in 12</td><td>All-14,855-scanned upper bound (beats <code>CRAMP</code> by 850 guesses)</td></tr>
-<tr><td>All NYT valid words (14,855)</td><td>Hard minimax</td><td><code>THUMB</code></td><td>4.59993</td><td>11</td><td>16 in 11</td><td>All-14,855-scanned upper bound (Hard minimax proven ≥7)</td></tr>
-<tr><td>All NYT valid words (14,855)</td><td>Hard minimax</td><td><code>TRUMP</code></td><td>4.51693</td><td>11</td><td>19 in 11</td><td>All-14,855-scanned upper bound (fastest max-11 Hard avg)</td></tr>
+<ul>
+<li><strong>NYT expanded (3,209) Hard:</strong> <code>TARSE</code> (3.68713, total 11,832) is proven globally optimal within 6 guesses; at max 5, 14,345 / 14,855 starters (96.6%) are exact-refuted and 0 / 4,498 remaining candidates pass wide-beam search.</li>
+<li><strong>All NYT (14,855) Normal:</strong> Worst-case max = <strong>6</strong> is proven exact across all 14,855 starters (0/14,855 win in 5 via the 19-word <code>_ills</code> family; 5,272/14,855 starters including <code>SALET</code>, <code>TARES</code>, and <code>TARSE</code> are forced to ≥7). Openers that probe 3–4 <code>_ills</code> words — <code>TARNS</code> (4.11882), <code>LANTS</code> (4.12992), and <code>LARNT</code> (4.14702, fewest sixes: 370) — all win every word in ≤6 guesses.</li>
+<li><strong>All NYT (14,855) Hard:</strong> Winning in 6 is proven impossible across all 14,855 starters across all 814 families ≥6 (lower bound ≥7; 14,619/14,855 proven ≥8; 7,219/14,855 proven ≥11). Scanning all 14,855 starters found <code>THUMB</code> (max 11, 16 elevens), <code>TRUMP</code> (max 11, 4.51693 avg), and <code>TROMP</code> (4.44719 avg, max 12).</li>
+</ul>
+<h3 id="tree-table">Key packaged trees</h3>
+<table><thead><tr><th>Dictionary</th><th>Mode</th><th>Objective</th><th>Starter</th><th>Avg</th><th>Total</th><th>Max</th><th>Words at max</th><th>Status</th></tr></thead><tbody>
+<tr><td>Classic (2,315)</td><td>Normal</td><td>Best avg (≤6)</td><td><code>TARSE</code></td><td>3.41555</td><td>7,907</td><td>6</td><td>1</td><td>Proven optimal</td></tr>
+<tr><td>Classic (2,315)</td><td>Normal</td><td>Min max (avg)</td><td><code>TARSE</code></td><td>3.41641</td><td>7,909</td><td>5</td><td>69</td><td>Proven optimal</td></tr>
+<tr><td>Classic (2,315)</td><td>Hard</td><td>Best avg (≤6)</td><td><code>SALET</code></td><td>3.50756</td><td>8,120</td><td>6</td><td>15</td><td>Proven optimal</td></tr>
+<tr><td>Classic (2,315)</td><td>Hard</td><td>Min max (avg)</td><td><code>PALET</code></td><td>3.54168</td><td>8,199</td><td>5</td><td>173</td><td>Proven optimal</td></tr>
+<tr><td>NYT core (2,983)</td><td>Normal</td><td>Best avg (≤6)</td><td><code>TARSE</code></td><td>3.51123</td><td>10,474</td><td>6</td><td>4</td><td>Proven optimal</td></tr>
+<tr><td>NYT core (2,983)</td><td>Normal</td><td>Min max (avg)</td><td><code>TARSE</code></td><td>3.51224</td><td>10,477</td><td>5</td><td>167</td><td>Proven optimal</td></tr>
+<tr><td>NYT core (2,983)</td><td>Normal</td><td>Min max (leaves)</td><td><code>RATED</code></td><td>3.58398</td><td>10,691</td><td>5</td><td>64</td><td>Max proven; beam</td></tr>
+<tr><td>NYT core (2,983)</td><td>Hard</td><td>Best avg (≤6)</td><td><code>LEAST</code></td><td>3.61683</td><td>10,789</td><td>6</td><td>35</td><td>Proven optimal</td></tr>
+<tr><td>NYT core (2,983)</td><td>Hard</td><td>Best avg (≤6)</td><td><code>SALET</code></td><td>3.62286</td><td>10,807</td><td>6</td><td>35</td><td>Exact (starter)</td></tr>
+<tr><td>NYT core (2,983)</td><td>Hard</td><td>Min max (avg)</td><td><code>SLIPT</code></td><td>3.67583</td><td>10,965</td><td>5</td><td>354</td><td>Proven optimal</td></tr>
+<tr><td>NYT core (2,983)</td><td>Hard</td><td>Min max (avg)</td><td><code>PLOAT</code></td><td>3.69695</td><td>11,028</td><td>5</td><td>390</td><td>Exact (starter)</td></tr>
+<tr><td>NYT expanded (3,209)</td><td>Normal</td><td>Best avg (≤6)</td><td><code>TARSE</code></td><td>3.55625</td><td>11,412</td><td>6</td><td>11</td><td>Proven optimal</td></tr>
+<tr><td>NYT expanded (3,209)</td><td>Normal</td><td>Best avg (≤6)</td><td><code>SALET</code></td><td>3.56279</td><td>11,433</td><td>6</td><td>8</td><td>Exact (starter)</td></tr>
+<tr><td>NYT expanded (3,209)</td><td>Normal</td><td>Min max (avg)</td><td><code>TARSE</code></td><td>3.56030</td><td>11,425</td><td>5</td><td>238</td><td>Proven optimal</td></tr>
+<tr><td>NYT expanded (3,209)</td><td>Normal</td><td>Min max (leaves)</td><td><code>RATED</code></td><td>3.60642</td><td>11,573</td><td>5</td><td>106</td><td>Max proven; beam</td></tr>
+<tr><td>NYT expanded (3,209)</td><td>Hard</td><td>Best avg (≤6)</td><td><code>TARSE</code></td><td>3.68713</td><td>11,832</td><td>6</td><td>75</td><td>Proven optimal</td></tr>
+<tr><td>NYT expanded (3,209)</td><td>Hard</td><td>Min max (leaves)</td><td><code>CLAMP</code></td><td>3.78062</td><td>12,132</td><td>6</td><td>12</td><td>Verified beam</td></tr>
+<tr><td>All NYT (14,855)</td><td>Normal</td><td>Min max (avg)</td><td><code>TARNS</code></td><td>4.11882</td><td>61,185</td><td>6</td><td>445</td><td>Max proven; beam</td></tr>
+<tr><td>All NYT (14,855)</td><td>Normal</td><td>Min max (avg)</td><td><code>LANTS</code></td><td>4.12992</td><td>61,350</td><td>6</td><td>411</td><td>Max proven; beam</td></tr>
+<tr><td>All NYT (14,855)</td><td>Normal</td><td>Min max (leaves)</td><td><code>LARNT</code></td><td>4.14702</td><td>61,604</td><td>6</td><td>370</td><td>Max proven; beam</td></tr>
+<tr><td>All NYT (14,855)</td><td>Normal</td><td>Best avg (any)</td><td><code>TARES</code></td><td>4.10104</td><td>60,921</td><td>7</td><td>19</td><td>Scanned (14,855)</td></tr>
+<tr><td>All NYT (14,855)</td><td>Normal</td><td>Best avg (any)</td><td><code>TARNS</code></td><td>4.10118</td><td>60,923</td><td>7</td><td>15</td><td>Scanned (14,855)</td></tr>
+<tr><td>All NYT (14,855)</td><td>Hard</td><td>Best avg (any)</td><td><code>TROMP</code></td><td>4.44719</td><td>66,063</td><td>12</td><td>2</td><td>Scanned (14,855)</td></tr>
+<tr><td>All NYT (14,855)</td><td>Hard</td><td>Min max (leaves)</td><td><code>THUMB</code></td><td>4.59993</td><td>68,332</td><td>11</td><td>16</td><td>Scanned (14,855)</td></tr>
+<tr><td>All NYT (14,855)</td><td>Hard</td><td>Min max (avg)</td><td><code>TRUMP</code></td><td>4.51693</td><td>67,099</td><td>11</td><td>19</td><td>Scanned (14,855)</td></tr>
 </tbody></table>
 <h2 id="how">How it works</h2>
 <ul>
@@ -321,7 +326,7 @@ export function wordlePage(): string {
 </ul>
 <h2 id="limits">What it leaves out</h2>
 <ul>
-<li>Every tree marked “All-14,855-scanned upper bound” or “Verified beam” (all 14,855-word average and Hard Mode trees, 3,209 Hard Mode max-5 on the final 510 un-refuted starters, and beam-searched minimax leaf counts) has been scanned across all 14,855 starters but uses beam-bounded subtree search rather than a zero-pruning global proof; a wider or exhaustive search could still lower the average or worst-case depth. Only rows explicitly marked “Proven global opt (all 14,855)”, “Max 5/6 proven exact”, or “Hard minimax proven ≥7” are mathematically proven with zero pruning across all 14,855 starting words.</li>
+<li>Every row marked “Scanned (14,855)” or “Verified beam” (all 14,855-word average and Hard Mode trees, 3,209 Hard Mode max-5 on the final 510 un-refuted starters, and beam-searched minimax leaf counts) uses beam-bounded subtree search rather than a zero-pruning global proof; a wider or exhaustive search could still lower the average or worst-case depth. Only rows marked “Proven optimal”, “Max proven; beam” (for worst-case max), or “Max ≥7 proven” are mathematically proven with zero pruning across all 14,855 starting words.</li>
 <li>The New York Times edits its curated answer pool without public notice. When a daily answer falls outside the <code>2026-06-03</code> snapshot of 3,209 words, widening to all 14,855 valid guesses still covers it.</li>
 <li>All tree lookups and live solving run locally in your browser; this site sees nothing you enter.</li>
 </ul></article>`;
