@@ -88,13 +88,17 @@ test("bundled 2026 Wordle manifest and exact + adversarial + luck trees verify a
   expect(manifest.guesses).toBe(14855);
   expect(manifest.updatedAt).toBeDefined();
   expect(manifest.dictionaries.length).toBe(4);
-  expect(manifest.trees.length).toBe(108);
-  expect(manifest.trees.filter((t) => t.exact).length).toBe(28);
-  expect(manifest.trees.filter((t) => t.globalOpt).length).toBe(9);
+  expect(manifest.trees.length).toBe(115);
+  expect(manifest.trees.filter((t) => t.exact).length).toBe(29);
+  expect(manifest.trees.filter((t) => t.globalOpt).length).toBe(11);
   for (const adv14k of ["all-14855.adv.tarns.json", "all-14855.adv.lants.json", "all-14855.adv.larnt.json"]) {
     const rec = manifest.trees.find((t) => t.file === adv14k);
     expect(rec?.maxDepth).toBe(6);
   }
+  expect(manifest.trees.find((t) => t.file === "nyt-2983.adv-hard.slipt.json")?.globalOpt).toBe(true);
+  expect(manifest.trees.find((t) => t.file === "nyt-3209.hard.tarse.json")?.globalOpt).toBe(true);
+  expect(manifest.trees.find((t) => t.file === "all-14855.hard.tromp.json")?.maxDepth).toBe(12);
+  expect(manifest.trees.find((t) => t.file === "all-14855.adv-hard.thumb.json")?.maxDepth).toBe(11);
 
   const allWords = readFileSync(join(DATA_DIR, "words-all-14855.txt"), "utf8").trim().split(/\r?\n/);
   const nyt3209 = readFileSync(join(DATA_DIR, "words-nyt-3209.txt"), "utf8").trim().split(/\r?\n/);
