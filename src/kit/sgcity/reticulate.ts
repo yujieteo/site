@@ -93,8 +93,10 @@ export interface BuiltTileBuffers {
 
 export const POS_QUANT_M = 0.05;
 export const POS_INV_QUANT = 20.0;
+export const SIZE_QUANT_M = 0.01;
+export const SIZE_INV_QUANT = 100.0;
 export const VERTEX_STRIDE_BYTES = 20;
-export const RETIC_INST_BYTES = 32; // 6 float32 (24B) + 2 u8x4 (8B) = 32 bytes!
+export const RETIC_INST_BYTES = 20; // int16[3] pos (6B) + uint16[3] size (6B) + u8x4 colorAng (4B) + u8x4 meta (4B) = 20B (-37.5% VRAM!)
 export const SGT4_MAGIC = 0x34544753; // "SGT4"
 export const SGT5_MAGIC = 0x35544753; // "SGT5" (12B road-aligned, named 16-category street objects!)
 
@@ -360,15 +362,21 @@ export class CompactVertBuf {
 
 export class ReticInstBuf {
   private buf: ArrayBuffer;
-  private f32: Float32Array;
+  private i16: Int16Array;
+  private u16: Uint16Array;
   private u8: Uint8Array;
+  readonly ox: number;
+  readonly oz: number;
   count = 0;
   private cap: number;
 
-  constructor(initialCap = 2048) {
+  constructor(initialCap = 2048, ox = 0, oz = 0) {
+    this.ox = ox;
+    this.oz = oz;
     this.cap = initialCap;
     this.buf = new ArrayBuffer(initialCap * RETIC_INST_BYTES);
-    this.f32 = new Float32Array(this.buf);
+    this.i16 = new Int16Array(this.buf);
+    this.u16 = new Uint16Array(this.buf);
     this.u8 = new Uint8Array(this.buf);
   }
 
@@ -380,7 +388,8 @@ export class ReticInstBuf {
     const next = new ArrayBuffer(cap * RETIC_INST_BYTES);
     new Uint8Array(next).set(this.u8.subarray(0, this.count * RETIC_INST_BYTES));
     this.buf = next;
-    this.f32 = new Float32Array(next);
+    this.i16 = new Int16Array(next);
+    this.u16 = new Uint16Array(next);
     this.u8 = new Uint8Array(next);
     this.cap = cap;
   }
@@ -396,24 +405,27 @@ export class ReticInstBuf {
     style = 4,
   ): void {
     this.ensure(1);
-    const fi = this.count * 8;
-    const bi = this.count * 32;
-    this.f32[fi] = cx;
-    this.f32[fi + 1] = y0;
-    this.f32[fi + 2] = cz;
-    this.f32[fi + 3] = w;
-    this.f32[fi + 4] = h;
-    this.f32[fi + 5] = d;
-    this.u8[bi + 24] = Math.max(0, Math.min(255, Math.round(rgb[0] * 255)));
-    this.u8[bi + 25] = Math.max(0, Math.min(255, Math.round(rgb[1] * 255)));
-    this.u8[bi + 26] = Math.max(0, Math.min(255, Math.round(rgb[2] * 255)));
+    const s2 = this.count * 10; // 20 bytes / 2 bytes = 10 int16/uint16 slots
+    const bi = this.count * RETIC_INST_BYTES;
+    const qx = Math.round((cx - this.ox) * POS_INV_QUANT);
+    const qy = Math.round(y0 * POS_INV_QUANT);
+    const qz = Math.round((cz - this.oz) * POS_INV_QUANT);
+    this.i16[s2] = qx < -32767 ? -32767 : qx > 32767 ? 32767 : qx;
+    this.i16[s2 + 1] = qy < -32767 ? -32767 : qy > 32767 ? 32767 : qy;
+    this.i16[s2 + 2] = qz < -32767 ? -32767 : qz > 32767 ? 32767 : qz;
+    this.u16[s2 + 3] = Math.max(1, Math.min(65535, Math.round(w * SIZE_INV_QUANT)));
+    this.u16[s2 + 4] = Math.max(1, Math.min(65535, Math.round(h * SIZE_INV_QUANT)));
+    this.u16[s2 + 5] = Math.max(1, Math.min(65535, Math.round(d * SIZE_INV_QUANT)));
+    this.u8[bi + 12] = Math.max(0, Math.min(255, Math.round(rgb[0] * 255)));
+    this.u8[bi + 13] = Math.max(0, Math.min(255, Math.round(rgb[1] * 255)));
+    this.u8[bi + 14] = Math.max(0, Math.min(255, Math.round(rgb[2] * 255)));
     let normAng = angRad % (2 * Math.PI);
     if (normAng < 0) normAng += 2 * Math.PI;
-    this.u8[bi + 27] = Math.round((normAng / (2 * Math.PI)) * 255) & 255;
-    this.u8[bi + 28] = semId & 255;
-    this.u8[bi + 29] = typId & 255;
-    this.u8[bi + 30] = Math.max(0, Math.min(255, Math.round(ao * 255)));
-    this.u8[bi + 31] = style & 255;
+    this.u8[bi + 15] = Math.round((normAng / (2 * Math.PI)) * 255) & 255;
+    this.u8[bi + 16] = semId & 255;
+    this.u8[bi + 17] = typId & 255;
+    this.u8[bi + 18] = Math.max(0, Math.min(255, Math.round(ao * 255)));
+    this.u8[bi + 19] = style & 255;
     this.count++;
   }
 
@@ -823,8 +835,8 @@ export function buildTileBuffers(data: SpatialTile, opts: { highDetail: boolean 
   const greenBuf = new CompactVertBuf(2048, data.ox, data.oz);
   const roadBuf = new CompactVertBuf(2048, data.ox, data.oz);
   const bldgBuf = new CompactVertBuf(opts.highDetail ? 16384 : 8192, data.ox, data.oz);
-  const reticInst = new ReticInstBuf(opts.highDetail ? 4096 : 2048);
-  const streetInst = new ReticInstBuf(opts.highDetail ? 2048 : 1024);
+  const reticInst = new ReticInstBuf(opts.highDetail ? 4096 : 2048, data.ox, data.oz);
+  const streetInst = new ReticInstBuf(opts.highDetail ? 2048 : 1024, data.ox, data.oz);
   const streetLabels: StreetLabel[] = [];
   const boxes: PickBox[] = [];
   let reticulatedFeatures = 0;
@@ -1303,17 +1315,38 @@ export function buildTileBuffers(data: SpatialTile, opts: { highDetail: boolean 
       continue;
     }
 
-    // TYPOLOGY 5: Temples (Two-Tier Sweeping Terracotta Pagoda Roof)
+    // TYPOLOGY 5: Temples (Full Strong+Refinement Crimson Colonnade + Projecting Tiered Eaves + Sweeping Pagoda Crown!)
     if (rec.t === 5) {
+      const crimson: [number, number, number] = [0.68, 0.16, 0.14];
       pushExtrudedRing(bldgBuf, ring, y0, y1, rgb, rrgb, 4, SEM_WALL, SEM_ROOF, 5, 0.78, 1.0, false);
-      const midY = y1 + Math.min(3.5, Math.max(1.8, Math.min(spanX, spanZ) * 0.22));
-      pushPitchedRoof(bldgBuf, ring, cx, cz, y1, midY, 0.85, rrgb, 5);
-      if (canInset) {
-        const tier2 = offsetRing(ring, -Math.min(2.2, Math.min(spanX, spanZ) * 0.22));
-        pushExtrudedRing(bldgBuf, tier2, y1 + 1.0, midY + 1.2, rgb, rrgb, 4, SEM_WALL, SEM_ROOF, 5, 0.88, 1.0, false);
-        pushPitchedRoof(bldgBuf, tier2, cx, cz, midY + 1.2, midY + 3.4, 0.65, rrgb, 5);
+      // Projecting tiered terracotta temple eaves & crimson structural colonnade around EVERY temple (incl. Buddha Tooth Relic Temple!)
+      pushPerimeterBand(bldgBuf, ring, y1 - 0.45, y1 + 0.35, 1.15, rrgb, SEM_ROOF, 5);
+      if (h >= 9.0) {
+        pushPerimeterBand(bldgBuf, ring, y0 + h * 0.48, y0 + h * 0.48 + 0.55, 0.85, rrgb, SEM_ARCADE, 5);
       }
-      reticulatedFeatures += 3;
+      for (let i = 0; i < n; i++) {
+        const j = (i + 1) % n;
+        const ax = ring[i * 2]!, az = ring[i * 2 + 1]!, bx = ring[j * 2]!, bz = ring[j * 2 + 1]!;
+        const dx = bx - ax, dz = bz - az, elen = Math.hypot(dx, dz);
+        if (elen < 4.0) continue;
+        const ang = Math.atan2(dz, dx), outX = dz / elen, outZ = -dx / elen;
+        const cols = Math.max(2, Math.min(hi ? 7 : 4, Math.floor(elen / 5.5)));
+        for (let k = 0; k < cols; k++) {
+          const t = (k + 0.5) / cols;
+          reticInst.push(ax + dx * t + outX * 0.25, y0, az + dz * t + outZ * 0.25, 0.48, h - 0.4, 0.48, ang, crimson, SEM_ARCADE, 5, 0.88);
+        }
+      }
+      const midY = y1 + Math.min(4.2, Math.max(2.0, Math.min(spanX, spanZ) * 0.16));
+      pushPitchedRoof(bldgBuf, ring, cx, cz, y1 + 0.3, midY, 1.05, rrgb, 5);
+      // Elevated central golden-eaved pagoda crown pavilion (works even on large multi-vertex heritage temples!)
+      if (spanX > 10 && spanZ > 10) {
+        const pw = Math.min(18.0, spanX * 0.42);
+        const pd = Math.min(16.0, spanZ * 0.42);
+        reticInst.push(cx, midY - 0.6, cz, pw, 3.2, pd, 0, crimson, SEM_ARCADE, 5, 0.96);
+        reticInst.push(cx, midY + 2.4, cz, pw + 2.4, 0.55, pd + 2.4, 0, goldDome, SEM_ROOF, 5, 1.0);
+        reticInst.push(cx, midY + 2.95, cz, pw * 0.55, 2.2, pd * 0.55, 0, rrgb, SEM_ROOF, 5, 1.0);
+      }
+      reticulatedFeatures += 5;
       continue;
     }
 
@@ -1369,16 +1402,21 @@ export function buildTileBuffers(data: SpatialTile, opts: { highDetail: boolean 
           }
         }
       }
-      if ((rec.r === 1 || rec.r === 2) && n <= 12 && spanX < 95 && spanZ < 95) {
+      const schoolTerracotta: [number, number, number] = [0.68, 0.34, 0.24];
+      if ((rec.r === 1 || rec.r === 2) && n <= 14 && spanX < 95 && spanZ < 95) {
         const peakY = y1 + Math.min(3.6, Math.max(1.6, Math.min(spanX, spanZ) * 0.18));
-        pushPitchedRoof(bldgBuf, ring, cx, cz, y1, peakY, 0.65, [0.68, 0.34, 0.24], 8);
+        pushPitchedRoof(bldgBuf, ring, cx, cz, y1, peakY, 0.75, schoolTerracotta, 8);
       } else {
-        pushPerimeterBand(bldgBuf, ring, y1 - 0.35, y1 + 0.65, 0.55, trimLight, SEM_ROOF, 8);
+        // Multi-vertex courtyard MOE school wings (e.g. Tampines Pri & Sec Schools!):
+        // bold overhanging terracotta tropical roof eaves + rooftop stair lantern + twin solar PV arrays!
+        pushPerimeterBand(bldgBuf, ring, y1 - 0.35, y1 + 0.55, 0.88, schoolTerracotta, SEM_ROOF, 8);
+        pushPerimeterBand(bldgBuf, ring, y1 + 0.55, y1 + 1.05, 0.32, trimLight, SEM_ROOF, 8);
         if (spanX > 10 && spanZ > 10) {
-          reticInst.push(cx, y1, cz, Math.min(7.5, spanX * 0.34), 0.24, Math.min(4.8, spanZ * 0.26), 0, solarBlue, SEM_MECH, 8, 0.98);
+          reticInst.push(cx, y1, cz, Math.min(8.5, spanX * 0.30), 0.26, Math.min(5.2, spanZ * 0.24), 0, solarBlue, SEM_MECH, 8, 0.98);
+          reticInst.push(cx + Math.min(8, spanX * 0.16), y1, cz, Math.min(4.8, spanX * 0.14), 2.4, Math.min(4.2, spanZ * 0.14), 0, trimLight, SEM_MECH, 8, 0.95);
         }
       }
-      reticulatedFeatures += 4;
+      reticulatedFeatures += 5;
     } else if (rec.t === 6 && spanX > 14 && spanZ > 14) {
       reticInst.push(cx, y1, cz, spanX * 0.55, 1.6, Math.min(5.0, spanZ * 0.25), 0, mullionMetal, SEM_MECH, 6, 0.94);
       reticulatedFeatures += 1;

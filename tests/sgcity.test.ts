@@ -191,10 +191,15 @@ test("4-species tree meshes & L3-L5 reticulated Singapore tiles satisfy outward 
   expect(tpSchoolNames.has("Tampines Primary School")).toBe(true);
   expect(tpSchoolNames.has("Tampines Secondary School")).toBe(true);
   expect(tpESchoolNames.has("Chongzheng Primary School")).toBe(true);
-  // Prove exact polygon containment (zero diagonal AABB leaks onto neighboring HDB blocks!)
+  // Verify 20-byte quantized GPU instance layout (-37.5% mobile VRAM & bandwidth)
+  expect(RETIC_INST_BYTES).toBe(20);
+  // Prove exact polygon containment (zero diagonal AABB leaks) + recovered orphan civic landmarks & 3D building relations!
   const searchRows = JSON.parse(gunzipSync(readFileSync(join(DATA_ROOT, "island/search.json.gz"))).toString("utf8")) as [string, ...unknown[]][];
   expect(searchRows.some((r) => r[0].includes("Blk 24A") && r[0].includes("Dunman High"))).toBe(false);
   expect(searchRows.some((r) => r[0].includes("Blk 741") && r[0].includes("Tampines Meridian"))).toBe(false);
+  expect(searchRows.some((r) => r[0] === "Woodlands Regional Library")).toBe(true);
+  expect(searchRows.some((r) => r[0] === "Marine Parade Community Club")).toBe(true);
+  expect(searchRows.some((r) => r[0] === "Suntec Tower 1")).toBe(true);
   const mbMob = buildTileBuffers(mbTile, { highDetail: false });
   const tpMob = buildTileBuffers(tpTile, { highDetail: false });
   expect(mbMob.streetInstCount).toBeGreaterThan(2_500);

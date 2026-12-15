@@ -403,19 +403,20 @@ void main() {
 }
 `;
 
-// 1b. 32-Byte GPU-Instanced L3-L5 Architectural Reticulation Kit Shader (34x smaller VRAM!)
+// 1b. 20-Byte Quantized GPU-Instanced L3-L5 Architectural & Street-Object Kit Shader (-37.5% VRAM!)
 const RETIC_INST_VERT = `#version 300 es
 precision highp float;
 precision highp int;
 
 layout(location = 0) in vec3 aUnitPos;
 layout(location = 1) in vec3 aUnitNorm;
-layout(location = 2) in vec3 iPos;       // cx, y0, cz
-layout(location = 3) in vec3 iSize;      // w, h, d
+layout(location = 2) in vec3 iPosQ;      // int16[3] tile-local at 0.05 m quantum
+layout(location = 3) in vec3 iSizeQ;     // uint16[3] dimensions at 0.01 m quantum
 layout(location = 4) in vec4 iColorAng;  // normalized u8: r, g, b, ang/2pi
 layout(location = 5) in vec4 iMeta;      // raw u8: semId, typId, aoByte, style
 
 uniform mat4 uViewProj;
+uniform vec2 uTileOrigin;
 
 out vec3 vWorld;
 out vec3 vNorm;
@@ -429,6 +430,8 @@ out float vAO;
 ${LUT_GLSL}
 
 void main() {
+  vec3 iPos = vec3(uTileOrigin.x + iPosQ.x * 0.05, iPosQ.y * 0.05, uTileOrigin.y + iPosQ.z * 0.05);
+  vec3 iSize = iSizeQ * 0.01;
   float ang = iColorAng.a * 6.2831853;
   float c = cos(ang), s = sin(ang);
   vec2 lx = vec2(aUnitPos.x * iSize.x, aUnitPos.z * iSize.z);
@@ -633,11 +636,14 @@ void main() {
 const SHADOW_RETIC_INST_VERT = `#version 300 es
 precision highp float;
 layout(location = 0) in vec3 aUnitPos;
-layout(location = 2) in vec3 iPos;
-layout(location = 3) in vec3 iSize;
+layout(location = 2) in vec3 iPosQ;
+layout(location = 3) in vec3 iSizeQ;
 layout(location = 4) in vec4 iColorAng;
 uniform mat4 uLightVP;
+uniform vec2 uTileOrigin;
 void main() {
+  vec3 iPos = vec3(uTileOrigin.x + iPosQ.x * 0.05, iPosQ.y * 0.05, uTileOrigin.y + iPosQ.z * 0.05);
+  vec3 iSize = iSizeQ * 0.01;
   float ang = iColorAng.a * 6.2831853;
   float c = cos(ang), s = sin(ang);
   vec2 lx = vec2(aUnitPos.x * iSize.x, aUnitPos.z * iSize.z);
@@ -704,8 +710,11 @@ export async function fetchGzipJson<T>(url: string): Promise<T> {
   return (await resp.json()) as T;
 }
 
-function buildUnitBoxVerts(): Float32Array {
-  const out: number[] = [];
+// Indexed 20-vertex / 30-index unit box (-33.3% vertex shader invocations on mobile TBDR GPUs!)
+function buildUnitBoxIndexed(): { verts: Float32Array; indices: Uint8Array } {
+  const verts: number[] = [];
+  const indices: number[] = [];
+  let base = 0;
   const pushFace = (
     p0: [number, number, number],
     p1: [number, number, number],
@@ -713,14 +722,16 @@ function buildUnitBoxVerts(): Float32Array {
     p3: [number, number, number],
     n: [number, number, number],
   ) => {
-    out.push(...p0, ...n, ...p1, ...n, ...p2, ...n, ...p0, ...n, ...p2, ...n, ...p3, ...n);
+    verts.push(...p0, ...n, ...p1, ...n, ...p2, ...n, ...p3, ...n);
+    indices.push(base, base + 1, base + 2, base, base + 2, base + 3);
+    base += 4;
   };
   pushFace([-0.5, 1, 0.5], [0.5, 1, 0.5], [0.5, 1, -0.5], [-0.5, 1, -0.5], [0, 1, 0]);
   pushFace([-0.5, 0, 0.5], [0.5, 0, 0.5], [0.5, 1, 0.5], [-0.5, 1, 0.5], [0, 0, 1]);
   pushFace([0.5, 0, -0.5], [-0.5, 0, -0.5], [-0.5, 1, -0.5], [0.5, 1, -0.5], [0, 0, -1]);
   pushFace([0.5, 0, 0.5], [0.5, 0, -0.5], [0.5, 1, -0.5], [0.5, 1, 0.5], [1, 0, 0]);
   pushFace([-0.5, 0, -0.5], [-0.5, 0, 0.5], [-0.5, 1, 0.5], [-0.5, 1, -0.5], [-1, 0, 0]);
-  return new Float32Array(out);
+  return { verts: new Float32Array(verts), indices: new Uint8Array(indices) };
 }
 
 function mat4Perspective(fovRad: number, aspect: number, near: number, far: number): Float32Array {
@@ -1011,6 +1022,7 @@ export class SingaporeMap3D {
   private uShMeshOrigin: WebGLUniformLocation | null = null;
   private uShMeshScale: WebGLUniformLocation | null = null;
   private uShReticLightVP: WebGLUniformLocation | null = null;
+  private uShReticOrigin: WebGLUniformLocation | null = null;
   private uShInstBldgLightVP: WebGLUniformLocation | null = null;
   private uShInstBldgMask: WebGLUniformLocation | null = null;
   private uShInstBldgUseMask: WebGLUniformLocation | null = null;
@@ -1027,6 +1039,7 @@ export class SingaporeMap3D {
   private tileMaskBuf = new Uint8Array(64 * 64);
 
   private unitBoxVbo: WebGLBuffer | null = null;
+  private unitBoxEbo: WebGLBuffer | null = null;
   private unitBoxCount = 0;
   private unitTreeVbos: (WebGLBuffer | null)[] = [null, null, null, null];
   private unitTreeCounts: [number, number, number, number] = [0, 0, 0, 0];
@@ -1171,17 +1184,22 @@ export class SingaporeMap3D {
     this.uShMeshOrigin = gl.getUniformLocation(this.shMeshProg, "uTileOrigin");
     this.uShMeshScale = gl.getUniformLocation(this.shMeshProg, "uPosScale");
     this.uShReticLightVP = gl.getUniformLocation(this.shReticInstProg, "uLightVP");
+    this.uShReticOrigin = gl.getUniformLocation(this.shReticInstProg, "uTileOrigin");
     this.uShInstBldgLightVP = gl.getUniformLocation(this.shInstBldgProg, "uLightVP");
     this.uShInstBldgMask = gl.getUniformLocation(this.shInstBldgProg, "uTileMask");
     this.uShInstBldgUseMask = gl.getUniformLocation(this.shInstBldgProg, "uUseTileMask");
     this.uShInstTreeLightVP = gl.getUniformLocation(this.shInstTreeProg, "uLightVP");
     this.uShInstTreeSpecies = gl.getUniformLocation(this.shInstTreeProg, "uSpecies");
 
-    const boxVerts = buildUnitBoxVerts();
-    this.unitBoxCount = boxVerts.length / 6;
+    const box = buildUnitBoxIndexed();
+    this.unitBoxCount = box.indices.length;
     this.unitBoxVbo = gl.createBuffer()!;
     gl.bindBuffer(gl.ARRAY_BUFFER, this.unitBoxVbo);
-    gl.bufferData(gl.ARRAY_BUFFER, boxVerts, gl.STATIC_DRAW);
+    gl.bufferData(gl.ARRAY_BUFFER, box.verts, gl.STATIC_DRAW);
+    this.unitBoxEbo = gl.createBuffer()!;
+    gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, this.unitBoxEbo);
+    gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, box.indices, gl.STATIC_DRAW);
+    gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, null);
 
     const treeMeshes = buildFourSpeciesTreeMeshes();
     for (let sp = 0; sp < 4; sp++) {
@@ -1522,9 +1540,10 @@ export class SingaporeMap3D {
 
   private createReticInstBatch(rawBuf: ArrayBuffer, instCount: number): TileTreeBatch | null {
     const gl = this.gl;
-    if (!gl || !this.unitBoxVbo || instCount === 0 || rawBuf.byteLength === 0) return null;
+    if (!gl || !this.unitBoxVbo || !this.unitBoxEbo || instCount === 0 || rawBuf.byteLength === 0) return null;
     const vao = gl.createVertexArray()!;
     gl.bindVertexArray(vao);
+    gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, this.unitBoxEbo);
     gl.bindBuffer(gl.ARRAY_BUFFER, this.unitBoxVbo);
     gl.enableVertexAttribArray(0);
     gl.vertexAttribPointer(0, 3, gl.FLOAT, false, 6 * 4, 0);
@@ -1534,18 +1553,18 @@ export class SingaporeMap3D {
     const instVbo = gl.createBuffer()!;
     gl.bindBuffer(gl.ARRAY_BUFFER, instVbo);
     gl.bufferData(gl.ARRAY_BUFFER, rawBuf, gl.STATIC_DRAW);
-    // 32-byte architectural kit instance: f32x3 pos(0), f32x3 size(12), u8x4n colorAng(24), u8x4 meta(28)
+    // 20-byte quantized instance: int16x3 pos(0), uint16x3 size(6), u8x4n colorAng(12), u8x4 meta(16)
     gl.enableVertexAttribArray(2);
-    gl.vertexAttribPointer(2, 3, gl.FLOAT, false, RETIC_INST_BYTES, 0);
+    gl.vertexAttribPointer(2, 3, gl.SHORT, false, RETIC_INST_BYTES, 0);
     gl.vertexAttribDivisor(2, 1);
     gl.enableVertexAttribArray(3);
-    gl.vertexAttribPointer(3, 3, gl.FLOAT, false, RETIC_INST_BYTES, 12);
+    gl.vertexAttribPointer(3, 3, gl.UNSIGNED_SHORT, false, RETIC_INST_BYTES, 6);
     gl.vertexAttribDivisor(3, 1);
     gl.enableVertexAttribArray(4);
-    gl.vertexAttribPointer(4, 4, gl.UNSIGNED_BYTE, true, RETIC_INST_BYTES, 24);
+    gl.vertexAttribPointer(4, 4, gl.UNSIGNED_BYTE, true, RETIC_INST_BYTES, 12);
     gl.vertexAttribDivisor(4, 1);
     gl.enableVertexAttribArray(5);
-    gl.vertexAttribPointer(5, 4, gl.UNSIGNED_BYTE, false, RETIC_INST_BYTES, 28);
+    gl.vertexAttribPointer(5, 4, gl.UNSIGNED_BYTE, false, RETIC_INST_BYTES, 16);
     gl.vertexAttribDivisor(5, 1);
     gl.bindVertexArray(null);
     return { vao, instVbo, vertCount: this.unitBoxCount, instCount, bytes: rawBuf.byteLength };
@@ -1667,9 +1686,10 @@ export class SingaporeMap3D {
     this.baseGpuBytes += bRaw.byteLength;
 
     const makeBldgSliceVao = (start: number, count: number): InstSlice | null => {
-      if (count <= 0) return null;
+      if (count <= 0 || !this.unitBoxEbo) return null;
       const vao = gl.createVertexArray()!;
       gl.bindVertexArray(vao);
+      gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, this.unitBoxEbo);
       gl.bindBuffer(gl.ARRAY_BUFFER, this.unitBoxVbo);
       gl.enableVertexAttribArray(0);
       gl.vertexAttribPointer(0, 3, gl.FLOAT, false, 6 * 4, 0);
@@ -2298,9 +2318,9 @@ export class SingaporeMap3D {
     if (this.dist > 8500) {
       return { lightVP: new Float32Array(16), enabled: false, texelWorld: 1.0, cacheKey: "off" };
     }
-    // Smooth quantized cascade steps (1.4x) to prevent discrete shadow flicker while flying
-    const rawHalf = Math.max(460, Math.min(2800, this.dist * 1.35));
-    const halfExt = Math.pow(1.4, Math.ceil(Math.log(rawHalf) / Math.log(1.4)));
+    // Adaptive quantized shadow cascade (1.35x steps down to 175 m -> ~0.30 m/texel razor-sharp street shadows!)
+    const rawHalf = Math.max(175, Math.min(2800, this.dist * 1.25));
+    const halfExt = Math.pow(1.35, Math.ceil(Math.log(rawHalf) / Math.log(1.35)));
     const texelWorld = (2 * halfExt) / this.shadowSize;
 
     const sunDir: [number, number, number] = [0.54, 0.76, 0.36];
@@ -2348,7 +2368,7 @@ export class SingaporeMap3D {
     const useDetailedTiles = this.dist <= 9500 && this.loadedTiles.size > 0;
     const useMask = useDetailedTiles ? 1 : 0;
 
-    // 1. CPU Frustum Cull 2 km Detailed Tiles
+    // 1. CPU Frustum Cull 2 km Detailed Tiles & sort front-to-back for Apple TBDR GPU Early-Z / HSR!
     const visibleTiles: LoadedTile[] = [];
     if (useDetailedTiles) {
       const halfT = (this.overview?.tile_size_m ?? 2000) * 0.54;
@@ -2357,6 +2377,12 @@ export class SingaporeMap3D {
           visibleTiles.push(lt);
         }
       }
+      visibleTiles.sort(
+        (a, b) =>
+          (a.meta.ox - eye[0]) * (a.meta.ox - eye[0]) +
+          (a.meta.oz - eye[2]) * (a.meta.oz - eye[2]) -
+          ((b.meta.ox - eye[0]) * (b.meta.ox - eye[0]) + (b.meta.oz - eye[2]) * (b.meta.oz - eye[2])),
+      );
     }
     this.lastVisibleTiles = visibleTiles.length;
 
@@ -2417,31 +2443,32 @@ export class SingaporeMap3D {
         tris += hu.batch.count / 3;
       }
 
-      // GPU-instanced 3D architectural kitbashing + close-range road-aligned street objects cast crisp PCF shadows!
+      // GPU-instanced 20B 3D architectural kitbashing + street-zoom road-aligned street objects cast crisp PCF shadows!
       if (this.shReticInstProg) {
         gl.useProgram(this.shReticInstProg);
         gl.uniformMatrix4fv(this.uShReticLightVP, false, lightVP);
-        const stMaxDist = this.isMobile ? 1600 : 2400;
-        const drawStreetShadow = this.dist <= 2200;
+        const stMaxDist = this.isMobile ? 1200 : 1800;
+        const drawStreetShadow = this.dist <= 950;
         for (const lt of visibleTiles) {
+          gl.uniform2f(this.uShReticOrigin, lt.meta.ox, lt.meta.oz);
           const rb = lt.reticBatch;
           if (rb) {
             gl.bindVertexArray(rb.vao);
-            gl.drawArraysInstanced(gl.TRIANGLES, 0, rb.vertCount, rb.instCount);
+            gl.drawElementsInstanced(gl.TRIANGLES, rb.vertCount, gl.UNSIGNED_BYTE, 0, rb.instCount);
             drawCalls++;
             tris += (rb.vertCount * rb.instCount) / 3;
           }
           if (drawStreetShadow && lt.streetBatch && Math.hypot(lt.meta.ox - this.targetX, lt.meta.oz - this.targetZ) <= stMaxDist) {
             const sb = lt.streetBatch;
             gl.bindVertexArray(sb.vao);
-            gl.drawArraysInstanced(gl.TRIANGLES, 0, sb.vertCount, sb.instCount);
+            gl.drawElementsInstanced(gl.TRIANGLES, sb.vertCount, gl.UNSIGNED_BYTE, 0, sb.instCount);
             drawCalls++;
             tris += (sb.vertCount * sb.instCount) / 3;
           }
         }
       }
 
-      // Shadow-frustum-culled overview building chunks ONLY (not all 130k!)
+      // Shadow-frustum-culled overview building chunks ONLY (indexed 20-vertex cube!)
       gl.useProgram(this.shInstBldgProg);
       gl.uniformMatrix4fv(this.uShInstBldgLightVP, false, lightVP);
       gl.activeTexture(gl.TEXTURE1);
@@ -2452,7 +2479,7 @@ export class SingaporeMap3D {
         if (!ch.bldg) continue;
         if (!aabbInFrustum(ch.minx, ch.maxx, 0, ch.maxH, ch.minz, ch.maxz, lightVP)) continue;
         gl.bindVertexArray(ch.bldg.vao);
-        gl.drawArraysInstanced(gl.TRIANGLES, 0, ch.bldg.vertCount, ch.bldg.instCount);
+        gl.drawElementsInstanced(gl.TRIANGLES, ch.bldg.vertCount, gl.UNSIGNED_BYTE, 0, ch.bldg.instCount);
         drawCalls++;
         tris += (ch.bldg.vertCount * ch.bldg.instCount) / 3;
       }
@@ -2578,7 +2605,7 @@ export class SingaporeMap3D {
     for (const hu of this.heroUrdfs.values()) drawBatch(hu.batch);
     drawBatch(this.pinBatch);
 
-    // GPU-Instanced 32B Architectural Reticulation Kit + Distance-Tiered 16-Category Street Objects!
+    // GPU-Instanced 20B Architectural Reticulation Kit + Distance-Tiered 16-Category Street Objects (indexed EBO!)
     if (this.reticInstProg && this.dist <= 3600) {
       bindMainUniforms(this.reticInstProg, this.uReticInst);
       const reticMaxDist = this.isMobile ? 2400 : 3600;
@@ -2586,31 +2613,32 @@ export class SingaporeMap3D {
       const drawStreets = this.dist <= 2200;
       for (const lt of visibleTiles) {
         const dTile = Math.hypot(lt.meta.ox - this.targetX, lt.meta.oz - this.targetZ);
+        gl.uniform2f(this.uReticInst.uTileOrigin, lt.meta.ox, lt.meta.oz);
         const rb = lt.reticBatch;
         if (rb && dTile <= reticMaxDist) {
           gl.bindVertexArray(rb.vao);
-          gl.drawArraysInstanced(gl.TRIANGLES, 0, rb.vertCount, rb.instCount);
+          gl.drawElementsInstanced(gl.TRIANGLES, rb.vertCount, gl.UNSIGNED_BYTE, 0, rb.instCount);
           drawCalls++;
           tris += (rb.vertCount * rb.instCount) / 3;
         }
         const sb = lt.streetBatch;
         if (drawStreets && sb && dTile <= streetMaxDist) {
           gl.bindVertexArray(sb.vao);
-          gl.drawArraysInstanced(gl.TRIANGLES, 0, sb.vertCount, sb.instCount);
+          gl.drawElementsInstanced(gl.TRIANGLES, sb.vertCount, gl.UNSIGNED_BYTE, 0, sb.instCount);
           drawCalls++;
           tris += (sb.vertCount * sb.instCount) / 3;
         }
       }
     }
 
-    // Chunk-Culled Instanced Overview Buildings (with per-cell R8UI tile mask -> seamless horizon!)
+    // Chunk-Culled Instanced Overview Buildings (indexed 20-vertex cube + per-cell R8UI tile mask -> seamless horizon!)
     bindMainUniforms(this.instBldgProg, this.uInstBldg);
     gl.uniform1i(this.uInstBldg.uTileMask, 1);
     gl.uniform1i(this.uInstBldg.uUseTileMask, useMask);
     for (const ch of visibleChunks) {
       if (!ch.bldg) continue;
       gl.bindVertexArray(ch.bldg.vao);
-      gl.drawArraysInstanced(gl.TRIANGLES, 0, ch.bldg.vertCount, ch.bldg.instCount);
+      gl.drawElementsInstanced(gl.TRIANGLES, ch.bldg.vertCount, gl.UNSIGNED_BYTE, 0, ch.bldg.instCount);
       drawCalls++;
       tris += (ch.bldg.vertCount * ch.bldg.instCount) / 3;
     }
