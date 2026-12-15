@@ -35,6 +35,12 @@ A post can hold summaries in `posts/NAME/papers/SLUG.md`. A file starts with `so
 
 The page gets a paper from `https://arxiv.org/html/NUMBER`, which arXiv serves with `Access-Control-Allow-Origin: *`. The server's Content-Security-Policy must allow that request. The server repo's `etc/httpd.conf` gives `/speed-read/` its own policy with `connect-src 'self' https://arxiv.org`; no other page may connect to another host. Without that policy, the page says so and reads only a saved copy of the paper's HTML page. `/speed-read/?arxiv=NUMBER` opens a paper at once, so another page can link to it.
 
+## Wordle solver
+
+`/wordle-solver/` serves pre-computed Wordle decision trees from `static/public/wordle-solver/data/` and runs an in-browser fallback (`src/kit/entry/wordle.ts` and the vendored engine `src/kit/wordle/engine.ts`, mirrored from `yujieteo/wordle-solver`). `tests/wordle.test.ts` checks scoring, hard-mode rules, Bayesian belief updates, and bundled tree integrity.
+
+Last synced from `yujieteo/wordle-solver` on `2026-12-15` (NYT dictionary snapshot `2026-06-03`): 4 dictionaries (`nyt-3209`, `nyt-2983`, `orig-2315`, `all-14855`) and 108 verified trees, including 28 proven-exact minisum trees (9 exhaustively proven global optima across all 14,855 starting words: Normal max-6 & max-5 `TARSE` on 3,209 / 2,983 / 2,315, Hard max-6 `LEAST` on 2,983, Hard max-6 `SALET` & max-5 `PALET` on 2,315), guaranteed max-6 Normal trees on all 14,855 words (`TARNS`, `LANTS`, `LARNT`, matching the proven exact minimax = 6), and 10 audited Bellman `P(<=4)` trees. Exhaustive proof certificates and checksums live in `yujieteo/wordle-solver` at `proofs/PROOF_SUMMARY.md`.
+
 ## Notes from agents
 
 Agents adjust nine parts of the site by adding lines to `notes/PART.tsv`: `policy`, `reading`, `forecasts`, `prices`, `products`, `checks`, `advice`, `calls` and `outcomes`. Git is the only way to write. The build checks every line and stops on a bad one. `src/notes.ts` holds the rules, and the build writes them to `/api/notes.txt`. The prompt is in `prompts/notes.md`.

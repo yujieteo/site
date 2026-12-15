@@ -1,9 +1,7 @@
 /**
  * Core Wordle scoring, decision-tree tracing, Bayesian opponent tracking, and live solver.
  *
- * Vendored from `yujieteo/wordle-solver` (`src/engine.ts`, the authoritative upstream) so the
- * static site bundle (`src/kit/entry/wordle.ts` -> `/kit/wordle.js`) stays self-contained with no
- * cross-repo build dependency. Keep pure engine logic aligned with upstream.
+ * Authoritative upstream for `site/src/kit/wordle/engine.ts` (vendored into the site repo).
  */
 
 export type CompactTree = string | [string, Record<string, CompactTree>];
@@ -37,6 +35,8 @@ export interface TreeMeta {
   p4?: number;
   maxDepth: number;
   counts: number[];
+  exact?: boolean;
+  globalOpt?: boolean;
 }
 
 export interface TreeFile extends Omit<TreeMeta, "file" | "group"> {
@@ -54,6 +54,7 @@ export interface DictionaryMeta {
 
 export interface Manifest {
   asOf: string;
+  updatedAt?: string;
   guesses: number;
   dictionaries: DictionaryMeta[];
   trees: TreeMeta[];

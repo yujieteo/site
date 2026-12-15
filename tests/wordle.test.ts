@@ -83,15 +83,27 @@ test("Bayesian opponent belief separates uniform-pattern from greedy adversaries
   expect(pUnif.uniform).toBeGreaterThan(0.95);
 });
 
-test("bundled 2026 Wordle manifest and average + adversarial + luck trees verify against their dictionaries", () => {
+test("bundled 2026 Wordle manifest and exact + adversarial + luck trees verify against their dictionaries", () => {
   const manifest = JSON.parse(readFileSync(join(DATA_DIR, "manifest.json"), "utf8")) as Manifest;
   expect(manifest.guesses).toBe(14855);
-  expect(manifest.trees.length).toBe(97);
+  expect(manifest.updatedAt).toBeDefined();
+  expect(manifest.dictionaries.length).toBe(4);
+  expect(manifest.trees.length).toBe(108);
+  expect(manifest.trees.filter((t) => t.exact).length).toBe(28);
+  expect(manifest.trees.filter((t) => t.globalOpt).length).toBe(9);
+  for (const adv14k of ["all-14855.adv.tarns.json", "all-14855.adv.lants.json", "all-14855.adv.larnt.json"]) {
+    const rec = manifest.trees.find((t) => t.file === adv14k);
+    expect(rec?.maxDepth).toBe(6);
+  }
 
   const allWords = readFileSync(join(DATA_DIR, "words-all-14855.txt"), "utf8").trim().split(/\r?\n/);
   const nyt3209 = readFileSync(join(DATA_DIR, "words-nyt-3209.txt"), "utf8").trim().split(/\r?\n/);
+  const nyt2983 = readFileSync(join(DATA_DIR, "words-nyt-2983.txt"), "utf8").trim().split(/\r?\n/);
+  const orig2315 = readFileSync(join(DATA_DIR, "words-orig-2315.txt"), "utf8").trim().split(/\r?\n/);
   expect(allWords.length).toBe(14855);
   expect(nyt3209.length).toBe(3209);
+  expect(nyt2983.length).toBe(2983);
+  expect(orig2315.length).toBe(2315);
   for (const w of ["yahoo", "guano", "balsa", "snafu", "kazoo", "bento", "bloop"]) {
     expect(nyt3209).toContain(w);
   }
@@ -150,6 +162,28 @@ test("bundled 2026 Wordle manifest and average + adversarial + luck trees verify
       }
       expect(depth).toBeLessThanOrEqual(tf.maxDepth);
     }
+  }
+
+  const exactAvg3209 = JSON.parse(readFileSync(join(DATA_DIR, "nyt-3209.avg.tarse.json"), "utf8")) as TreeFile;
+  expect(exactAvg3209.total).toBe(11412);
+  const exactHard3209 = JSON.parse(readFileSync(join(DATA_DIR, "nyt-3209.hard.tarse.json"), "utf8")) as TreeFile;
+  expect(exactHard3209.total).toBe(11832);
+  expect(exactHard3209.maxDepth).toBe(6);
+
+  const exactHard2983 = JSON.parse(readFileSync(join(DATA_DIR, "nyt-2983.hard.salet.json"), "utf8")) as TreeFile;
+  expect(exactHard2983.total).toBe(10807);
+  expect(exactHard2983.maxDepth).toBe(6);
+  expect(computeSubtreeStats(exactHard2983.tree, nyt2983).total).toBe(10807);
+
+  for (const [file, expectedTotal] of [
+    ["orig-2315.avg.tarse.json", 7907],
+    ["orig-2315.avg.salet.json", 7917],
+    ["orig-2315.hard.salet.json", 8120],
+  ] as const) {
+    const tf = JSON.parse(readFileSync(join(DATA_DIR, file), "utf8")) as TreeFile;
+    const stats = computeSubtreeStats(tf.tree, orig2315);
+    expect(stats.words).toBe(2315);
+    expect(stats.total).toBe(expectedTotal);
   }
 
   const advNormal = JSON.parse(readFileSync(join(DATA_DIR, "nyt-3209.adv.rated.json"), "utf8")) as TreeFile;

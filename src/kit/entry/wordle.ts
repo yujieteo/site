@@ -1,8 +1,8 @@
 // Interactive Wordle decision-tree solver at /wordle-solver/.
 // Remakes Jonathan Olson's solver on the 2026 NYT Wordle dictionary (3,209 expanded answers,
-// 2,983 core answers, and all 14,855 NYT-accepted words) with pre-computed average, strict
-// minimax, and randomised-adversary luck trees in both Normal and Hard Mode, plus a live
-// in-browser solver matching every randomness toggle.
+// 2,983 core answers, classic 2,315 answers, and all 14,855 NYT-accepted words) with proven
+// exact minisum average trees, strict minimax, and randomised-adversary luck trees in both
+// Normal and Hard Mode, plus a live in-browser solver matching every randomness toggle.
 import {
   ALL_GREEN,
   bayesPosterior,
@@ -299,7 +299,7 @@ function recommendedBayesStarter(dictId: string, useHard: boolean, belief: Bayes
 
 function starterStat(t: TreeMeta): string {
   const m = treeModel(t);
-  if (m === "avg") return `${t.avg.toFixed(2)} avg`;
+  if (m === "avg") return t.exact ? `${t.avg.toFixed(3)} exact` : `${t.avg.toFixed(2)} avg`;
   if (m === "minimax") return `max ${t.maxDepth} (${t.counts[t.maxDepth - 1] ?? 0})`;
   if (m === "greedy") return t.dict === "all-14855" ? `5 greedy` : `4 greedy`;
   if (typeof t.p4 === "number") return `${(t.p4 * 100).toFixed(t.p4 >= 0.99 ? 2 : 1)}% ≤4`;
@@ -922,14 +922,17 @@ async function mountWordle(root: HTMLElement): Promise<void> {
     const diffText =
       dm.id === "nyt-3209"
         ? " · +894 answers over Jonathan Olson’s 2022 list"
-        : dm.id === "all-14855"
-          ? " · every NYT-accepted 5-letter word can be the answer"
-          : "";
+        : dm.id === "orig-2315"
+          ? " · original 2022 answer pool (14,855 NYT guesses)"
+          : dm.id === "all-14855"
+            ? " · every NYT-accepted 5-letter word can be the answer"
+            : "";
+    const updatedText = manifest.updatedAt ? ` · solver trees updated ${manifest.updatedAt.slice(0, 10)}` : "";
     dictSec.append(
       el(
         "p",
         "ws-note",
-        `${dm.note} (${dm.words.toLocaleString("en-US")} answers, ${manifest.guesses.toLocaleString("en-US")} valid guesses${diffText}.)`,
+        `${dm.note} (${dm.words.toLocaleString("en-US")} answers, ${manifest.guesses.toLocaleString("en-US")} valid guesses${diffText}${updatedText}.)`,
       ),
     );
     return dictSec;
@@ -1068,7 +1071,8 @@ async function mountWordle(root: HTMLElement): Promise<void> {
         const sb = el("button", "ws-starter");
         sb.type = "button";
         sb.dataset.active = String(activeTreeMeta !== null && activeTreeMeta.file === t.file);
-        sb.title = `${t.word.toUpperCase()}: max ${t.maxDepth} (${t.counts[t.maxDepth - 1] ?? 0} worst-case words), ${t.avg.toFixed(4)} avg, dist ${t.counts.join("/")}`;
+        const exactSuffix = t.exact ? " · proven exact minisum" : "";
+        sb.title = `${t.word.toUpperCase()}: max ${t.maxDepth} (${t.counts[t.maxDepth - 1] ?? 0} worst-case words), ${t.avg.toFixed(5)} avg, dist ${t.counts.join("/")}${exactSuffix}`;
         sb.append(el("span", "ws-starter-word", t.word), el("span", "ws-starter-stat", starterStat(t)));
         sb.addEventListener("click", () => {
           void selectTree(t);
