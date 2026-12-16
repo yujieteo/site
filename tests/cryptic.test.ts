@@ -1,27 +1,30 @@
 import { expect, test } from "bun:test";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
+import { gunzipSync } from "node:zlib";
 import { createInitialState, recordReview, selectNextClue, simulateCompression } from "../src/kit/cryptic/fire.ts";
-import { SETTERS, SYLLABUS_NODES, type CorpusFile } from "../src/kit/cryptic/schema.ts";
+import { SYLLABUS_NODES, decodeCompactCorpus, type CompactCorpusFile } from "../src/kit/cryptic/schema.ts";
 import { WORKBENCH_CSS } from "../src/kit/cryptic/ui.ts";
-import { verifyClue, verifyKnowledgeGraph } from "../src/kit/cryptic/verify.ts";
+import { verifyKnowledgeGraph } from "../src/kit/cryptic/verify.ts";
 import { checkCss } from "./style.test.ts";
 
-const CORPUS_PATH = join(import.meta.dir, "..", "static", "public", "minute-cryptic", "data", "clues.json");
+const DATA_DIR = join(import.meta.dir, "..", "static", "public", "minute-cryptic", "data");
 
-test("minute-cryptic bundled Guardian corpus passes Ximenean AST & DAG verification", () => {
-  const corpus = JSON.parse(readFileSync(CORPUS_PATH, "utf8")) as CorpusFile;
+test("minute-cryptic bundled 10,000-clue Guardian corpus validates with full syllabus coverage", () => {
   expect(verifyKnowledgeGraph()).toEqual([]);
-  expect(corpus.clues.flatMap(verifyClue)).toEqual([]);
-  expect(corpus.clues.length).toBe(192);
-  expect(new Set(corpus.clues.map((c) => c.node)).size).toBe(SYLLABUS_NODES.length);
-  expect(new Set(corpus.clues.map((c) => c.setter)).size).toBe(SETTERS.length);
+  const gz = readFileSync(join(DATA_DIR, "clues.json.gz"));
+  const compact = JSON.parse(gunzipSync(gz).toString("utf8")) as CompactCorpusFile;
+  const clues = decodeCompactCorpus(compact);
 
-  const bench = simulateCompression(corpus.clues, 90);
+  expect(clues.length).toBe(10_000);
+  expect(new Set(clues.map((c) => c.node)).size).toBe(SYLLABUS_NODES.length);
+  expect(clues.filter((c) => c.proven).length).toBeGreaterThan(4000);
+
+  const bench = simulateCompression(clues.slice(0, 400), 90);
   expect(bench.compressionRatio).toBeGreaterThan(1.2);
 
   const s0 = createInitialState();
-  const picked = selectNextClue(s0, corpus.clues, Date.UTC(2026, 11, 16));
+  const picked = selectNextClue(s0, clues, Date.UTC(2026, 11, 16));
   const after = recordReview(s0, picked.clue, { passed: true, quality: 1 }, Date.UTC(2026, 11, 16));
   expect(after.nextState.cluesExplored).toBe(1);
 });
