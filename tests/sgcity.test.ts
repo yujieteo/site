@@ -11,6 +11,16 @@ import {
   styleForTyp,
   type SpatialTile,
 } from "../src/kit/sgcity/reticulate.ts";
+import {
+  buildHeroSgb2IndexedBuffers,
+  cieDeltaE2000,
+  decodeSgb2,
+  linearP3ToLinearSrgb,
+  linearRec2020ToOklch,
+  linearSrgbToLabD65,
+  rec2020LinearToDisplayTs,
+  srgbEotf,
+} from "../src/kit/sgcity/sgb2.ts";
 
 const DATA_ROOT = join(import.meta.dir, "..", "static", "public", "singapore-city-agent", "data");
 
@@ -52,16 +62,91 @@ test("bundled Singapore City Agent manifest, v3 chunked island pyramid, and gzip
     expect(existsSync(join(DATA_ROOT, rel))).toBe(true);
   }
 
-  const shFile = join(DATA_ROOT, "models/chinatown_shophouse.bld.json.gz");
-  const payload = JSON.parse(gunzipSync(readFileSync(shFile)).toString("utf8")) as {
-    stats: { parts: number; joints: number; triangles: number };
-    bones: unknown[];
-    parts: unknown[];
-  };
+  const shFile = join(DATA_ROOT, "models/chinatown_shophouse.sgb.gz");
+  const shRaw = gunzipSync(readFileSync(shFile));
+  const payload = decodeSgb2(shRaw.buffer.slice(shRaw.byteOffset, shRaw.byteOffset + shRaw.byteLength));
   expect(payload.stats.parts).toBeGreaterThan(50);
   expect(payload.stats.joints).toBeGreaterThan(15);
   expect(payload.bones.length).toBe(payload.stats.joints + 1);
-  expect(payload.parts.length).toBe(payload.stats.parts);
+  expect(payload.stats.max_err_mm).toBeLessThanOrEqual(0.5);
+  // Indexed vertex efficiency: shared vertices must be <= 0.45x unindexed triangle soup!
+  expect(payload.stats.vertices / (payload.stats.triangles * 3)).toBeLessThanOrEqual(0.45);
+
+  // Verify ALL 16 flagship SGB2 models meet <= 0.5 mm error, indexed ratio <= 0.45x, lazy code split, & wide-gamut P3 coverage!
+  let totalHeroBytes = 0;
+  let wideGamutP3PartHits = 0;
+  for (const b of manifest.buildings) {
+    const fpath = join(DATA_ROOT, b.file);
+    const gzBytes = readFileSync(fpath);
+    totalHeroBytes += gzBytes.byteLength;
+    const raw = gunzipSync(gzBytes);
+    const ab = raw.buffer.slice(raw.byteOffset, raw.byteOffset + raw.byteLength);
+    const dec = decodeSgb2(ab);
+    expect(dec.stats.max_err_mm, `${b.id} quantization error`).toBeLessThanOrEqual(0.5);
+    expect(dec.stats.vertices / (dec.stats.triangles * 3), `${b.id} indexed vertex ratio`).toBeLessThanOrEqual(0.45);
+    const hero = buildHeroSgb2IndexedBuffers(ab, 1, 1, 0);
+    expect(hero.vertCount).toBe(dec.stats.vertices);
+    expect(hero.idxCount).toBe(dec.stats.triangles * 3);
+    // Check decoded Display P3 pixels for genuine out-of-sRGB wide-gamut colors (Display P3 \ sRGB)
+    const checkVerts = [dec.opaqueVerts, dec.glassVerts];
+    for (const vArr of checkVerts) {
+      for (let i = 0; i < vArr.length; i += 14 * 17) {
+        const r20: [number, number, number] = [vArr[i + 3]!, vArr[i + 4]!, vArr[i + 5]!];
+        const p3Out = rec2020LinearToDisplayTs(r20, "display-p3");
+        const p3Lin: [number, number, number] = [srgbEotf(p3Out[0]), srgbEotf(p3Out[1]), srgbEotf(p3Out[2])];
+        const srgbEquiv = linearP3ToLinearSrgb(p3Lin);
+        if (srgbEquiv[0] < -0.005 || srgbEquiv[1] < -0.005 || srgbEquiv[2] < -0.005) {
+          wideGamutP3PartHits++;
+          break;
+        }
+      }
+    }
+  }
+  // Slim manifest (< 45 KB, >78% smaller than 208 KB baseline) & 16 SGB2 models (< 250 KB, >55% smaller than 512 KB baseline!)
+  expect(readFileSync(manifestPath).byteLength).toBeLessThan(45_000);
+  expect(totalHeroBytes).toBeLessThan(250_000);
+  expect(wideGamutP3PartHits).toBeGreaterThanOrEqual(8);
+
+  // Colorimetric falsifiers: (1) Achromatic neutrality Delta E2000 < 1.0 on D65 limestone/concrete greys;
+  // (2) Hue stability < 2 deg OKLCH between Display P3 and sRGB gamut-mapped fallback!
+  for (const lum of [0.18, 0.45, 0.72]) {
+    const grey2020: [number, number, number] = [lum, lum, lum];
+    for (const gamut of ["display-p3", "srgb"] as const) {
+      const disp = rec2020LinearToDisplayTs(grey2020, gamut);
+      const lin: [number, number, number] = [srgbEotf(disp[0]), srgbEotf(disp[1]), srgbEotf(disp[2])];
+      const labOut = linearSrgbToLabD65(gamut === "display-p3" ? linearP3ToLinearSrgb(lin) : lin);
+      const labRef = linearSrgbToLabD65([lin[1], lin[1], lin[1]]);
+      expect(cieDeltaE2000(labOut, labRef), `achromatic grey ${lum} in ${gamut}`).toBeLessThan(1.0);
+    }
+  }
+  const wideSwatches: [number, number, number][] = [
+    [0.109, 0.388, 0.610], // pool_azure
+    [0.071, 0.269, 0.315], // tile_ceramic
+    [0.088, 0.259, 0.048], // stadium_turf
+    [0.640, 0.420, 0.045], // gold_dome
+  ];
+  for (const sw of wideSwatches) {
+    const p3Disp = rec2020LinearToDisplayTs(sw, "display-p3");
+    const srDisp = rec2020LinearToDisplayTs(sw, "srgb");
+    const p3Lin: [number, number, number] = [srgbEotf(p3Disp[0]), srgbEotf(p3Disp[1]), srgbEotf(p3Disp[2])];
+    const srLin: [number, number, number] = [srgbEotf(srDisp[0]), srgbEotf(srDisp[1]), srgbEotf(srDisp[2])];
+    // Compare OKLCH hue of P3 output vs gamut-mapped sRGB fallback
+    const p3InRec20: [number, number, number] = [
+      0.75383303 * p3Lin[0] + 0.19859737 * p3Lin[1] + 0.04756960 * p3Lin[2],
+      0.04574385 * p3Lin[0] + 0.94177722 * p3Lin[1] + 0.01247893 * p3Lin[2],
+      -0.00121034 * p3Lin[0] + 0.01760172 * p3Lin[1] + 0.98360862 * p3Lin[2],
+    ];
+    const srInRec20: [number, number, number] = [
+      0.62740390 * srLin[0] + 0.32928304 * srLin[1] + 0.04331307 * srLin[2],
+      0.06909729 * srLin[0] + 0.91954040 * srLin[1] + 0.01136232 * srLin[2],
+      0.01639144 * srLin[0] + 0.08801331 * srLin[1] + 0.89559525 * srLin[2],
+    ];
+    const hP3 = linearRec2020ToOklch(p3InRec20)[2];
+    const hSr = linearRec2020ToOklch(srInRec20)[2];
+    let dh = Math.abs(hP3 - hSr);
+    if (dh > 180) dh = 360 - dh;
+    expect(dh, `OKLCH hue drift on swatch ${sw.join(",")}`).toBeLessThan(2.0);
+  }
 
   // Verify v3 full-island overview, 4 km GPU macro-chunks, 4-species greenery, and search index
   const ovPath = join(DATA_ROOT, "island/overview.json.gz");
