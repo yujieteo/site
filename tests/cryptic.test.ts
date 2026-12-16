@@ -13,7 +13,7 @@ test("minute-cryptic bundled Guardian corpus passes Ximenean AST & DAG verificat
   const corpus = JSON.parse(readFileSync(CORPUS_PATH, "utf8")) as CorpusFile;
   expect(verifyKnowledgeGraph()).toEqual([]);
   expect(corpus.clues.flatMap(verifyClue)).toEqual([]);
-  expect(corpus.clues.length).toBe(80);
+  expect(corpus.clues.length).toBe(192);
   expect(new Set(corpus.clues.map((c) => c.node)).size).toBe(SYLLABUS_NODES.length);
   expect(new Set(corpus.clues.map((c) => c.setter)).size).toBe(SETTERS.length);
 
