@@ -98,7 +98,10 @@ test("bundled 2026 Wordle manifest and exact + adversarial + luck trees verify a
   expect(manifest.trees.find((t) => t.file === "nyt-2983.adv-hard.slipt.json")?.globalOpt).toBe(true);
   expect(manifest.trees.find((t) => t.file === "nyt-3209.hard.tarse.json")?.globalOpt).toBe(true);
   expect(manifest.trees.find((t) => t.file === "all-14855.hard.tromp.json")?.maxDepth).toBe(12);
-  expect(manifest.trees.find((t) => t.file === "all-14855.adv-hard.thumb.json")?.maxDepth).toBe(11);
+  expect(manifest.trees.find((t) => t.file === "all-14855.adv-hard.clamp.json")?.maxDepth).toBe(9);
+  expect(manifest.trees.find((t) => t.file === "all-14855.adv-hard.trump.json")?.maxDepth).toBe(9);
+  expect(manifest.trees.find((t) => t.file === "all-14855.adv-hard.chomp.json")?.maxDepth).toBe(9);
+  expect(manifest.trees.find((t) => t.file === "all-14855.adv-hard.thumb.json")?.maxDepth).toBe(10);
 
   const allWords = readFileSync(join(DATA_DIR, "words-all-14855.txt"), "utf8").trim().split(/\r?\n/);
   const nyt3209 = readFileSync(join(DATA_DIR, "words-nyt-3209.txt"), "utf8").trim().split(/\r?\n/);
