@@ -3,7 +3,7 @@ title: The Joe Hudson toolkit for the feelings you avoid
 date: 2026-11-09
 summary: The best practices from Joe Hudson and Art of Accomplishment, sorted by the feeling or problem you want to get away from.
 summary: His core claim is that the feeling you avoid is the one your avoidance creates. So the work is to feel it on purpose.
-summary: Each section gives steps and a dose where he states one. Stories from his own life are marked as stories.
+summary: Each section gives concrete steps—and how often or how long to try them when he specifies a "dose". Personal anecdotes are marked as stories.
 summary: This is a coach's method, not a tested treatment. The evidence section says where research points the other way, above all on venting anger.
 summary: It is a selection from a large body of work. Paid courses and guided audio were not read.
 ---
@@ -116,7 +116,7 @@ Sources: [How to Run a Company Effectively ↗](https://x.com/FU_joehudson/statu
 
 ## What each feeling is telling you
 
-This table condenses his three-part guide. Read it as his view of each signal, and do the feeling first.
+This table condenses his three-part guide. Treat it as his interpretation of each signal, and feel the emotion before trying to analyse it.
 
 | Feeling | What he says it signals | Ask or do |
 |---|---|---|
@@ -171,7 +171,7 @@ Sources: [part 1 ↗](https://x.com/FU_joehudson/status/2048829041562841378), [p
 - **Say the scary truth.** Ask what scary thing is true for you right now. Then say it out loud.
 - **Shake and make sound.** Let the body shake and let sounds out. He recommends doing this with others.
 - **Check the story.** If fear is moving, the story changes and relief follows. If the story stays the same, you may be feeling it only to get rid of it.
-- **Name your role.** He calls this the Fear Triangle. Feeling stuck means you are the victim. Feeling angry and alone means you are the bully. Feeling obligated means you are the savior.
+- **Name your role.** He calls this the Fear Triangle. Feeling stuck means you are the victim. Feeling angry and alone means you are the bully. Feeling obligated means you are the saviour.
 - **Ask what you defend.** What are you defending? What is the you that you are defending? What makes you think it can be destroyed?
 
 Watch, short: [I Am Scared Of The Unknown ↗](https://www.youtube.com/watch?v=RgLW1piok0k) (9 min); full: [Fear: A Path To Authenticity ↗](https://www.youtube.com/watch?v=XGRxX5jGaj0) (36 min).
@@ -519,7 +519,7 @@ Watch, short: [1 Word That Changes Your Inner Critic (Full Guide) ↗](https://w
 
 **Procrastination.**
 
-- **The Double Blind.** For 7 days, each time you put off a task, name what you feel now and what you fear you would feel if you did it. Do Emotional Inquiry on both. The published steps jump from 2 to 4, so one may be missing.
+- **The Double Blind.** For 7 days, each time you put off a task, name what you feel now and what you fear you would feel if you did it. Do Emotional Inquiry on both. In his published guide, the numbered steps jump from 2 to 4, so one step may be missing.
 - **Enjoy first.** For a week, sit down with two aims: enjoy it first, finish it second. If you are not enjoying it, stop and find a way that you do.
 - **Ask one question.** How much would you procrastinate if you could not shame yourself?
 - **Double the enjoyment.** Ask how you could enjoy the task twice as much. List 10 experiments and run them.
@@ -620,7 +620,7 @@ Watch, short: [Joe And His Daughter Discuss Fatherhood ↗](https://www.youtube.
 - **Practise being triggered.** He has executive teams set each other off on purpose and work through it, so hard talks get easier.
 - **Require experiments.** Each person at his company runs three to five experiments a quarter on how they do their job.
 - **Tell a hard truth early.** He says avoiding conflict with staff ends in revolt or in people leaving.
-- **Blame the cause, not the person.** Ask what made it not get done, what changes, and how the team can help.
+- **Blame the cause, not the person.** Ask what got in the way, what needs to change, and how the team can help.
 
 Watch, short: [How To Lead Without Managing ↗](https://www.youtube.com/watch?v=5F0fzMHp4qM) (8 min); full: [You Can Diagnose Any Team or Family in 3 Questions ↗](https://www.youtube.com/watch?v=47i_T1UywcM) (35 min).
 
@@ -645,13 +645,13 @@ Most of this rests on Hudson's coaching and on reports from students. A web sear
 
 Those studies test anger reduction, and not Hudson's protocol with its stated rules. Still, if your anger grows after you move it, or you act on it more, stop and try the calming route. His own test is the right one: you should end with relief and clarity.
 
-**Check the science he cites.** His X posts lean on research, and those claims were not checked for this post. They include his line that people who go into their depression rarely relapse. One [post on the heart ↗](https://x.com/FU_joehudson/status/1946221733037682822) shows a paper on transplant patients taking on donors' traits. That paper is a set of interviews with 10 recipients, and it cannot show cause. He also says CBT works mainly on the head. CBT has been tested in many trials, and his method has not.
+**Check the science he cites.** His X posts lean on research, and those claims were not checked for this post. They include his line that people who go into their depression rarely relapse. One [post on the heart ↗](https://x.com/FU_joehudson/status/1946221733037682822) shows a paper on transplant patients taking on donors' traits. That paper is a set of interviews with 10 recipients, and it cannot show cause. He also says cognitive behavioural therapy (CBT) works mainly on the head. Unlike his method, CBT has been tested in many clinical trials.
 
 **Writing has modest support.** A [meta-analysis of 146 randomised studies ↗](https://www.gwern.net/doc/psychology/2006-frattaroli.pdf) found a small positive effect from writing about hard experiences.
 
 ## What this post leaves out
 
-This is a selection, and a large one is still partial. More than 100 of his pages were read closely. About 190 more episodes were only scanned by keyword. The paid courses were not read, and the guided audio was not heard. About 210 of his image posts on X, back to December 2024, were looked at. Text posts were sampled through searches, so many were missed. The transcripts of [Modern Wisdom #1171 ↗](https://www.youtube.com/watch?v=xNwYaTf7Zn8), [Ali Abdaal on purpose ↗](https://www.youtube.com/watch?v=euNliPIJ7Kc) and his people-pleasing episode were read in full. Other interviews were only searched by keyword, including those on [My First Million ↗](https://www.youtube.com/watch?v=bi23y0x-MhA) and [Dhru Purohit ↗](https://www.youtube.com/watch?v=RLtGLVec2DY). The Good Will Hunting breakdown and the Businessweek interview could not be reached in full. Episode text came from machine transcripts, so steps here are paraphrased and may lose some detail.
+Even a large selection is still partial. More than 100 of his pages were read closely. About 190 more episodes were only scanned by keyword. The paid courses were not read, and the guided audio was not heard. About 210 of his image posts on X, going back to December 2024, were reviewed. Text posts were sampled through searches, so many were missed. The transcripts of [Modern Wisdom #1171 ↗](https://www.youtube.com/watch?v=xNwYaTf7Zn8), [Ali Abdaal on purpose ↗](https://www.youtube.com/watch?v=euNliPIJ7Kc) and his people-pleasing episode were read in full. Other interviews were only searched by keyword, including those on [My First Million ↗](https://www.youtube.com/watch?v=bi23y0x-MhA) and [Dhru Purohit ↗](https://www.youtube.com/watch?v=RLtGLVec2DY). The Good Will Hunting breakdown and the Businessweek interview could not be reached in full. Episode text came from machine transcripts, so steps here are paraphrased and may lose some detail.
 
 To go further, start with his [free experiments ↗](https://www.artofaccomplishment.com/get-your-experiment) and [podcast ↗](https://www.artofaccomplishment.com/podcast). This post is not connected with Art of Accomplishment.
 

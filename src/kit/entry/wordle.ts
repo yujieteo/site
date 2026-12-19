@@ -39,51 +39,51 @@ const MODELS: readonly ModelInfo[] = [
   {
     id: "bayes",
     label: "Adaptive (Bayes)",
-    desc: "Learns your adversary locally in your browser via Bayes’ rule across turns and games (Uniform α=0, Linear |B|, Squared |B|², Top-3, Greedy), choosing every next guess to maximise posterior-predictive P(win ≤ 4).",
+    desc: "Learns what kind of opponent you face across turns and games in your browser, then picks the guess most likely to win in 4 turns or fewer.",
   },
   {
     id: "avg",
     label: "Average",
-    desc: "Standard Wordle (uniform random target word): minimises average guesses across the whole dictionary.",
+    desc: "Standard Wordle with a random secret word: minimises the average number of guesses across the word list.",
   },
   {
     id: "minimax",
     label: "Worst-case",
-    desc: "Strict minimax adversary: minimises guaranteed maximum guesses, then fewest worst-case leaves.",
+    desc: "Strict adversary: minimises the guaranteed worst-case number of guesses, then the number of words reaching that limit.",
   },
   {
     id: "greedy",
     label: "Greedy (4-guess)",
-    desc: "Absurdle-style largest-bucket adversary (with random tie-break): forces exact 4-guess wins on the 3,209 and 2,983 lists in both Normal and Hard Mode.",
+    desc: "Absurdle-style opponent that always picks the largest remaining word group: guarantees 4-guess wins on the 3,209- and 2,983-word lists in both Normal and Hard Mode.",
   },
   {
     id: "weighted",
     label: "Size-weighted",
-    desc: "Exact Bellman P(win ≤ 4) trees for |B|² randomness (LAYER 79.6% ≤4 and TALER 77.0% ≤4 in Normal; ALTER 58.9% ≤4 and TALER 58.7% ≤4 in Hard). Note: linear |B|-weighted randomness is mathematically identical to Average mode.",
+    desc: "Opponent favours larger word groups in proportion to group size squared (LAYER wins 79.6% in ≤4 in Normal; ALTER 58.9% in Hard). Linear size weighting is the same as Average mode.",
   },
   {
     id: "top3",
     label: "Top-3 random",
-    desc: "Assumes the adversary picks uniformly at random among the 3 largest non-winning buckets each turn.",
+    desc: "Assumes the opponent picks at random among the 3 largest non-winning word groups each turn.",
   },
   {
     id: "uniform",
     label: "Uniform pattern",
-    desc: "Assumes the adversary picks uniformly at random among all non-winning colouring patterns each turn. Exact Bellman P(≤ 4) champion CLAMP hits 99.96% ≤4 (99.70% Hard); mean-optimal JAMBU averages 2.67 guesses (40.3% in 2).",
+    desc: "Assumes the opponent picks at random among all non-winning colour patterns each turn. CLAMP wins 99.96% in ≤4 (99.70% Hard); JAMBU averages 2.67 guesses.",
   },
   {
     id: "p3",
     label: "Max ≤3 wins",
-    desc: "Maximises the probability of winning in 3 guesses or fewer while keeping a strict worst-case depth cap.",
+    desc: "Maximises the chance of solving in 3 guesses or fewer while keeping a strict worst-case limit.",
   },
 ];
 
 const HYP_LABELS: readonly { id: AdversaryHypothesis; label: string }[] = [
-  { id: "uniform", label: "Uniform α=0" },
-  { id: "linear", label: "Linear |B|" },
-  { id: "weighted", label: "Squared |B|²" },
-  { id: "top3", label: "Top-3" },
-  { id: "greedy", label: "Greedy α=∞" },
+  { id: "uniform", label: "Uniform pattern" },
+  { id: "linear", label: "Linear group size" },
+  { id: "weighted", label: "Squared group size" },
+  { id: "top3", label: "Top-3 groups" },
+  { id: "greedy", label: "Largest group" },
 ];
 
 const RULES = `
@@ -946,11 +946,11 @@ async function mountWordle(root: HTMLElement): Promise<void> {
     const top = el("div", "ws-bayes-top");
     const titleText =
       liveBelief.turns === 0
-        ? "Live adversary belief (uniform prior — enter tile colours to calibrate)"
-        : `Live adversary belief (${liveBelief.turns} turn${liveBelief.turns === 1 ? "" : "s"} observed locally)`;
+        ? "Estimated opponent type (starts equal — enter tile colours to update)"
+        : `Estimated opponent type (${liveBelief.turns} turn${liveBelief.turns === 1 ? "" : "s"} observed locally)`;
     top.append(el("div", "ws-bayes-title", titleText));
     const actions = el("div", "ws-bar");
-    const nextGameBtn = btn("New game (keep belief)");
+    const nextGameBtn = btn("New game (keep estimate)");
     nextGameBtn.addEventListener("click", () => {
       const committed = computeLiveBelief();
       sessionBelief = {
@@ -960,7 +960,7 @@ async function mountWordle(root: HTMLElement): Promise<void> {
       };
       void startCustomWord(recommendedBayesStarter(activeDictId, hardMode, sessionBelief), hardMode, "bayes");
     });
-    const resetBeliefBtn = btn("Reset belief");
+    const resetBeliefBtn = btn("Reset estimate");
     resetBeliefBtn.addEventListener("click", () => {
       sessionBelief = createBayesBelief();
       void startCustomWord(recommendedBayesStarter(activeDictId, hardMode, sessionBelief), hardMode, "bayes");
@@ -1032,19 +1032,19 @@ async function mountWordle(root: HTMLElement): Promise<void> {
         activeDictId === "all-14855"
           ? [
               { word: "tares", note: "balanced" },
-              { word: "serai", note: "KL probe" },
-              { word: "wizzo", note: "α=0 sniper" },
-              { word: "lares", note: "|B|² opt" },
+              { word: "serai", note: "identifies opponent" },
+              { word: "wizzo", note: "best vs uniform" },
+              { word: "lares", note: "best vs squared size" },
               { word: "chomp", note: "hard safe" },
-              { word: "salet", note: "linear |B|" },
+              { word: "salet", note: "best vs linear size" },
             ]
           : [
               { word: "layer", note: "best all-round" },
-              { word: "shunt", note: "KL α-probe" },
-              { word: "clamp", note: "99.96% α=0" },
-              { word: "jambu", note: "40% in 2 (α=0)" },
-              { word: "taler", note: "max 5 / |B|²" },
-              { word: "solus", note: "dict probe" },
+              { word: "shunt", note: "tests opponent type" },
+              { word: "clamp", note: "99.96% ≤4 (uniform)" },
+              { word: "jambu", note: "40% in 2 (uniform)" },
+              { word: "taler", note: "max 5 (squared size)" },
+              { word: "solus", note: "tests word list" },
             ];
       const list = el("div", "ws-starter-list");
       for (const p of probeList) {
@@ -1071,8 +1071,8 @@ async function mountWordle(root: HTMLElement): Promise<void> {
         const sb = el("button", "ws-starter");
         sb.type = "button";
         sb.dataset.active = String(activeTreeMeta !== null && activeTreeMeta.file === t.file);
-        const exactSuffix = t.exact ? " · proven exact minisum" : "";
-        sb.title = `${t.word.toUpperCase()}: max ${t.maxDepth} (${t.counts[t.maxDepth - 1] ?? 0} worst-case words), ${t.avg.toFixed(5)} avg, dist ${t.counts.join("/")}${exactSuffix}`;
+        const exactSuffix = t.exact ? " · proven lowest average" : "";
+        sb.title = `${t.word.toUpperCase()}: max ${t.maxDepth} (${t.counts[t.maxDepth - 1] ?? 0} worst-case words), ${t.avg.toFixed(5)} avg, counts ${t.counts.join("/")}${exactSuffix}`;
         sb.append(el("span", "ws-starter-word", t.word), el("span", "ws-starter-stat", starterStat(t)));
         sb.addEventListener("click", () => {
           void selectTree(t);

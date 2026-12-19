@@ -1,8 +1,8 @@
 ---
 title: Who called the future on twelve more forums
 date: 2026-11-29
-summary: A search for people with a forecasting record on twelve forums, from Astral Codex Ten and the EA Forum to MathOverflow and Manifold. It follows the Hacker News and LessWrong rankings.
-summary: An AI model judged 7,182 texts with forecast wording and found 609 real forecasts. 150 came true, 48 failed and 301 are not settled yet.
+summary: A search for people with a forecasting record on twelve forums, from Astral Codex Ten and the Effective Altruism Forum to MathOverflow and Manifold. It follows the Hacker News and LessWrong rankings.
+summary: An AI model judged 7,182 posts and comments containing prediction language and found 609 real forecasts. 150 came true, 48 failed and 301 are not settled yet.
 summary: 9 people have two or more settled right calls on different questions. Six of them write in the comments of Astral Codex Ten.
 summary: Each person has a link to a profile, to feeds of their comments and posts where the forum has them, and to their blog feed where one exists.
 summary: The mathematics forums hold almost no forecasts about the world. Manifold scores its own traders, so its leaderboard takes the place of a ranking.
@@ -10,7 +10,7 @@ summary: An AI model scored the forecasts. Most outcomes were not checked by han
 ---
 This is the same exercise as [the Hacker News ranking](/essays/hn-forecasters/) and [the LessWrong ranking](/essays/lw-forecasters/), run on twelve more forums. It looks for people who have been right more than once, and it counts what they got wrong as well.
 
-The result is thinner than on LessWrong. On these forums people seldom make a forecast that public records can settle. An AI model read 7,182 texts with forecast wording and found 609 real forecasts in them. 150 came true, 48 failed and 301 are not settled yet. The rest of the forecasts could not be judged, or gave a chance between 30% and 70%, which counts for neither side.
+The result is thinner than on LessWrong. On these forums people seldom make a forecast that public records can settle. An AI model read 7,182 posts and comments containing prediction language and found 609 real forecasts. 150 came true, 48 failed and 301 are not settled yet. The rest of the forecasts could not be judged, or gave a chance between 30% and 70%, which counts for neither side.
 
 So the bar here is two settled right calls on two different questions. The LessWrong ranking asked for three. 9 people pass the bar. For the EA Forum and the Alignment Forum, a second list names the people with the most forecasts that are still open, because those are the records to watch.
 
@@ -32,7 +32,7 @@ Names appear as each person shows them on the forum. Nobody was traced beyond wh
 | Lean Zulip | public channels, by search | 66 | 30 | 2 | 0 | 0 | 0 | 0 |
 | Category Theory Zulip | public channels, by search | 36 | 18 | 1 | 0 | 0 | 1 | 0 |
 
-A text has forecast wording when it holds a phrase such as "I predict" or "I would bet", or a stated chance with a number. A text was judged only if its writer had three or more such texts, or wrote one under a thread that names predictions. Texts from 2024 onward were left out, because most of their forecasts are too new to settle.
+A post or comment matched the filter if it used phrases such as "I predict" or "I would bet", or gave a numerical probability. It was sent to the AI model only if its author wrote at least three such items, or posted in a dedicated prediction thread. Anything from 2024 onward was left out because most recent forecasts have not had time to settle.
 
 ## How a call is counted
 
@@ -40,7 +40,7 @@ A text has forecast wording when it holds a phrase such as "I predict" or "I wou
 - With no stated chance, the side the person took is right or wrong as the outcome says.
 - One question counts once. Three thresholds for the same inflation figure are one call, and the call is wrong if any of the three is wrong.
 - A near-certain call, with a stated chance of 95% or more or of 5% or less, is shown but does not count toward the bar of two.
-- The order within a forum puts more right calls first and takes one place away for each wrong call.
+- Within each forum, people are ranked by right calls minus wrong calls (more hits first, with each miss offsetting one hit).
 
 ## Astral Codex Ten
 
@@ -240,23 +240,23 @@ The comments on Terence Tao's blog are about mathematics. The search found forec
 
 ## MathOverflow
 
-MathOverflow has bets about mathematics, not about the world. The reader found two forecasts in the texts it judged, and one of them is settled.
+MathOverflow has bets about mathematics, not about the world. The AI model found two forecasts in the posts it judged, and one of them is settled.
 
 ## Cross Validated, Physics and Theoretical Computer Science
 
-On these three sites the words “I'd bet” are nearly always a figure of speech inside an explanation. The reader found four forecasts, all in physics. One said that antimatter would not be found to fall upward, which the ALPHA-g experiment confirmed in 2023.
+On these three sites the words “I'd bet” are nearly always a figure of speech inside an explanation. The AI model found four forecasts, all in physics. One said that antimatter would not be found to fall upward, which the ALPHA-g experiment confirmed in 2023.
 
 ## Lean Zulip
 
-The reader found two forecasts in the Lean Zulip texts it judged. Both are about Lean itself, and the reader could not settle either.
+The AI model found two forecasts in the Lean Zulip messages it judged. Both are about Lean itself, and the model could not settle either.
 
 ## Category Theory Zulip
 
-The reader found one forecast in the Category Theory Zulip texts it judged, and it is still open.
+The AI model found one forecast in the Category Theory Zulip messages it judged, and it is still open.
 
 ## Manifold
 
-Manifold is a prediction market that uses play money, called mana. It scores its own traders, so no text was judged here: the site's own leaderboard is a better record than any reading of comments. These are the ten people with the most profit over all time, as the site's public interface gave it on 29 November 2026. Four automated accounts in the top 50 are left out.
+Manifold is a prediction market that uses play money, called mana. It scores its own traders, so no comments were judged here: the site's own leaderboard is a better record than any reading of comments. These are the ten traders with the highest all-time profit, pulled from Manifold's public API on 29 November 2026. Four automated accounts in the top 50 are left out.
 
 | Rank | Who | Profit, in mana | Joined | Last bet | Follow |
 |---|---|---|---|---|---|
@@ -275,19 +275,19 @@ Profit rewards time and the size of bets as well as skill, and the site gives no
 
 ## Forums that are not covered
 
-- **Slate Star Codex.** The comments of the blog that came before Astral Codex Ten were not judged. A full copy of them takes many hours to fetch, and the fetch was stopped part way.
+- **Slate Star Codex.** The comments of the blog that came before Astral Codex Ten were not judged. Downloading the full archive takes many hours, and the fetch was stopped partway through.
 - **Lobsters and Data Secrets Lox.** The `robots.txt` file of each forbids all automated reading, so neither was read.
-- **Metaculus.** Its interface needs an account token. It publishes its own leaderboards, which are a better record than its comments.
-- **OpenReview.** Its site and its interface ask each visitor to pass a check against automated reading.
+- **Metaculus.** Its API requires an account token. It publishes its own leaderboards, which are a better record than its comments.
+- **OpenReview.** Both its website and its API put visitors behind an anti-bot check.
 - **X, Bluesky, Mathstodon and Substack Notes.** None gives a full copy of its public posts, or a full-text search, without an account.
 - **The n-Category Café.** Its server did not answer.
 
 ## How this was made
 
-1. A program fetched the public text of each forum, with at least two seconds between requests and no login. On Astral Codex Ten, 285 of the 1,516 posts are for paying subscribers only, and their comments were not read. For the EA Forum it used the read-only copy that the forum runs for programs. For MathOverflow, the three Stack Exchange sites and the two Zulip servers, a full copy was too large, so the program used each site's own search for 15 forecast phrases. A search misses forecasts worded in other ways, and the Stack Exchange search does not read comments.
-2. A pattern search kept the texts with forecast wording: the candidate rule of the [pre-registered test ↗](https://github.com/yujieteo/site/blob/main/audits/forecasters/METHOD.md), with quoted lines removed.
-3. An AI model read each kept text without the writer's name. It listed each checkable forecast about the world, restated it in one line, and judged the outcome from what it knew in November 2026. It was told to say "unclear" when not sure.
-4. A program counted each person's calls by the rules above. Accounts tell people apart where a forum has accounts. On Shtetl-Optimized a name is only a name.
+1. A program fetched the public text of each forum, with at least two seconds between requests and no login. On Astral Codex Ten, 285 of the 1,516 posts are for paying subscribers only, and their comments were not read. For the EA Forum, it used the forum's public read-only API. For MathOverflow, the three Stack Exchange sites and the two Zulip servers, a full copy was too large, so the program used each site's own search for 15 forecast phrases. A search misses forecasts worded in other ways, and the Stack Exchange search does not read comments.
+2. A pattern search kept the posts and comments with forecast wording: the candidate rule of the [pre-registered test ↗](https://github.com/yujieteo/site/blob/main/audits/forecasters/METHOD.md), with quoted lines removed.
+3. An AI model read each kept item without the writer's name. It listed each checkable forecast about the world, restated it in one line, and judged the outcome from what it knew in November 2026. It was told to say "unclear" when not sure.
+4. A program counted each person's calls by the rules above. Where a forum uses accounts, accounts identify individuals; on Shtetl-Optimized, commenters only enter a display name, so identical names cannot be verified as the same person.
 5. The calls of every person near the bar were read again. Calls that repeated a question were removed, and three verdicts were changed: one to "unclear" and two to "open".
 6. Each listed person's public profile was read for a blog. A blog is listed only where the profile names it, or where the person's own posts on the forum come from it, and only if its feed works.
 

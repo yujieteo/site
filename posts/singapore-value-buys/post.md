@@ -1,15 +1,15 @@
 ---
 title: What Singapore buys, what it costs and when it is a deal
 date: 2026-11-08
-summary: This post goes deep on 11 goods instead of wide on 84. For each, it gives what the price is made of, what moves it, what to do and a dated call that a script will score against SingStat.
-summary: An upstream cost beat "today plus half the usual drift" at both 3 and 12 months for eggs, coffee and hawker food. For the other eight, the honest forecast is close to today's price, and for rice and cooking oil, world prices barely reach the shelf within a year.
+summary: A close look at 11 everyday goods in Singapore, covering what drives each price, whether input costs predict future shelf prices, what to buy now, and a dated forecast that a script will score against SingStat.
+summary: Tracking an upstream input cost beat the baseline forecast ("today's price plus half its usual yearly drift") at both 3 and 12 months for only three goods: eggs, coffee and hawker food. For the other eight, today's price is about as good a forecast as you can get—and for rice and cooking oil, world commodity swings barely reach Singapore shelves within a year.
 summary: Electricity for October to December 2026 is already set. SP Group cut the household tariff by 10.4%, and the call on record puts the December index at 93.4 to 98.7, from 103.2 in September.
 summary: A snapshot of every FairPrice product in eight of the goods, taken on 15 November 2026, shows that 181 of the 266 products with a price cut had an "offer" that runs for 300 days or more, so the "was" price is not a real price.
 summary: Nobody tested these goods for this post. Quality checks come from health and food agencies, and forecasts are ranges, not promises.
 ---
 This page answers one question: what is the best quality for the price, for the things a Singapore household spends money on?
 
-It goes deep on 11 goods that are both a large part of the budget and traceable to a cost upstream: eggs, rice, chicken, fresh fish, coffee, cooking oil, milk, bread, electricity, petrol and hawker food. For each, it asks what a supermarket buyer would ask. What is the price made of? What moves it, and how far ahead? Is the shelf price today below what its costs say it should be? The other spending groups are still at the end, as they were.
+This post focuses on 11 goods that take a noticeable share of household spending and can be traced back to an underlying input cost: eggs, rice, chicken, fresh fish, coffee, cooking oil, milk, bread, electricity, petrol and hawker food. For each one, it asks what a supermarket buyer would ask: what goes into the retail price, what input costs move it and how far in advance, and whether today's shelf price looks cheap or dear relative to those costs. A broader guide to all 12 household spending groups sits further down the page.
 
 ## The rule
 
@@ -26,7 +26,7 @@ A product is named as the pick by rule only. It is the cheapest unit price found
 
 For each good, three questions. What is the price made of? Does a cost upstream tell you where it is going, and how far ahead? What should you do today?
 
-The test of a cost signal is a backtest. Stand at each month from January 2020, use only the data known then, and forecast the CPI item 3 and 12 months ahead. The plain forecast to beat is the winner from [How the forecasts work](#how-the-forecasts-work): today's level plus half the usual drift. The cost forecast adds how much of the cost's past change later showed up in the price. A signal is kept only if it beats the plain forecast at both 3 and 12 months.
+To test whether an input cost actually predicts retail prices, I ran a backtest: starting from each month since January 2020 and using only information available at that time, I forecast each item's Consumer Price Index (CPI) 3 and 12 months ahead. The baseline to beat is the winner from [How the forecasts work](#how-the-forecasts-work)—today's price plus half its usual drift. The cost model adds past changes in the input cost. A cost signal is kept only if it beats the baseline at both 3 and 12 months.
 
 | Good | Upstream cost tested | Best lag | Miss at 3 months, plain → cost | At 12 months | Kept |
 |---|---|---|---|---|---|
@@ -42,13 +42,13 @@ The test of a cost signal is a backtest. Stand at each month from January 2020, 
 | Petrol | Brent crude | 0 months | 4.52% → 4.94% | 8.88% → 9.12% | No |
 | Hawker food | The CPI for food at home | 1 month | 0.58% → 0.47% | 1.15% → 0.76% | Yes, on 34 months |
 
-The miss is the average gap between forecast and outcome. Both columns use the same months. The best lag is where the yearly change of the cost and of the price line up most closely over the whole period. It describes the data and was not used to pick a model.
+"Miss" is the average error between forecast and actual outcome over the same set of months. "Best lag" is the delay at which yearly changes in the input cost and retail price line up most closely across the full dataset; it is descriptive and was not used to select a model. For eggs, chicken, coffee, cooking oil and milk, the exact share of the shelf price accounted for by the imported good itself is still pending: Singapore's customs import records by HS product code are being collected and currently run only to July 2021.
 
 Three goods out of 11 have a cost signal that earns its place, and even those gain little. Everywhere else, the honest forecast is close to today's price. The first run used cost changes over the last 12 months only. Coffee, chicken and bread line up with costs 15 to 18 months back, so a second run added the 12 to 18 months before. Only coffee passed with it. Both runs are in [the results file](https://github.com/yujieteo/site/blob/main/scripts/prices/results/passthrough.tsv).
 
 ### Eggs
 
-- **Made of.** Most eggs are imported, mainly from Malaysia, and the rest come from local farms. How much of the shelf price is the imported good itself is still to come: Singapore's import records by HS code are being collected, and run only to July 2021 so far.
+- **Made of.** Most eggs are imported, mainly from Malaysia, and the rest come from local farms. The exact import-cost share is pending customs records past July 2021.
 - **What moves it.** Feed. Maize and soybean meal lead the egg CPI by about 9 months, and adding them beat the plain forecast at both horizons. In S$, maize is up 19% and soybean meal 23% in the year to September 2026.
 - **What to do.** No egg at FairPrice had a price cut on 15 November. Buy on unit price. A 30-egg tray was 23 cents an egg against a median of 40 cents for caged eggs. A tray is a deal only if you use 30 eggs before the date on the pack.
 - **Call.** September 2027: 105.2 to 131.4, from 99.7. The range is wide and leans up because egg prices jumped in 2022 and 2024.
@@ -56,13 +56,13 @@ Three goods out of 11 have a cost signal that earns its place, and even those ga
 ### Rice
 
 - **Made of.** All rice is imported. Importers must hold a stockpile under the Rice Stockpile Scheme. That buffer may be part of why the shelf price ignores world swings.
-- **What moves it.** Not the world price. Thai 5% rice in S$ rose 27% in the year to September 2026, and the rice CPI rose 2.5%. The fitted pass-through is close to zero.
+- **What moves it.** Not the world price. Thai 5% rice in S$ rose 27% in the year to September 2026, and the rice CPI rose 2.5%. Statistically, almost none of the world price change passes through to the shelf.
 - **What to do.** Nothing to time. Rice keeps, so buy the cheapest unit price that you like eating. Fragrant rice on 15 November ran from S$1.53 a kg to a median of S$2.98 a kg.
 - **Call.** September 2027: 98.4 to 106.5, from 101.8.
 
 ### Chicken
 
-- **Made of.** Chilled chicken comes mainly from Malaysia, and frozen chicken from Brazil and the US. Feed is the largest farm cost. How much of the shelf price is the imported good itself is still to come: Singapore's import records by HS code are being collected, and run only to July 2021 so far.
+- **Made of.** Chilled chicken comes mainly from Malaysia, and frozen chicken from Brazil and the US. Feed is the largest farm cost. The exact import-cost share is pending customs records past July 2021.
 - **What moves it.** Feed lines up with the chicken CPI 16 months later, but a forecast built on it did worse than the plain one.
 - **What to do.** Ignore the "was" price. On 15 November, 95 of 210 chicken products at FairPrice showed a cut, and most of those cuts run for a year. The SingStat average for a whole chilled chicken was S$8.68 a kg in September. The cheapest whole bird online was S$9.00 a kg and the median S$13.80, so a wet market or a shop's own counter is likely cheaper than a packed bird online.
 - **Call.** September 2027: 96.8 to 132.0, from 99.1.
@@ -76,21 +76,21 @@ Three goods out of 11 have a cost signal that earns its place, and even those ga
 
 ### Coffee
 
-- **Made of.** Imported beans or instant coffee, then roasting, packing, sugar and milk powder for the mixes. How much of the shelf price is the imported good itself is still to come: Singapore's import records by HS code are being collected, and run only to July 2021 so far.
+- **Made of.** Imported beans or instant coffee, then roasting, packing, sugar and milk powder for the mixes. The exact import-cost share is pending customs records past July 2021.
 - **What moves it.** World coffee, about 15 months later. In S$, robusta is down 37% and arabica 21% over the 18 months to September 2026. Over the past year the coffee CPI still rose 5.8%, and in September 2026 it was at its highest since the series began in 2015.
 - **What to do.** Do not stock up on coffee now. The cost model says the next move is flat to down.
 - **Call.** September 2027: 117.2 to 124.9, from 118.8. The model's middle guess is 117.2, below today. The range sits above it because the model under-forecast the 2024 and 2025 rise.
 
 ### Cooking oil
 
-- **Made of.** Palm oil from Malaysia and Indonesia, and soybean, sunflower and canola oil from further away. How much of the shelf price is the imported good itself is still to come: Singapore's import records by HS code are being collected, and run only to July 2021 so far.
+- **Made of.** Palm oil from Malaysia and Indonesia, and soybean, sunflower and canola oil from further away. The exact import-cost share is pending customs records past July 2021.
 - **What moves it.** Not the world price, within a year. Soybean oil in S$ rose 37% in the year to September 2026, and the cooking oil CPI fell 1.6%.
 - **What to do.** Oil keeps. Buy the big pack at the lowest unit price. On 15 November, everyday oils ran from S$2.79 a litre in a 5 L bottle to a median of S$4.90.
 - **Call.** September 2027: 99.1 to 110.6, from 101.9.
 
 ### Milk
 
-- **Made of.** Fresh milk is imported, from Malaysia and Australia among others. The World Bank publishes no dairy price. How much of the shelf price is the imported good itself is still to come: Singapore's import records by HS code are being collected, and run only to July 2021 so far.
+- **Made of.** Fresh milk is imported, from Malaysia and Australia among others. The World Bank publishes no dairy price, and the exact import-cost share is pending customs records past July 2021.
 - **What moves it.** No cost signal yet. The test on Singapore's own import value waits for the import records. The milk CPI moves the least of the 11 goods.
 - **What to do.** No milk had a price cut on 15 November. Four of 46 had a multi-buy offer. Buy the size you finish before it turns.
 - **Call.** September 2027: 98.9 to 105.5, from 100.0.
@@ -170,7 +170,7 @@ This is the wide view from the first version of this post, kept as it was. Each 
 - **The picks.** A pick is the cheapest unit price found that passes the check. It is not a test result, and nobody looked at a pack in a shop.
 - **The month patterns.** A pattern counts only if the cheapest month beat the dearest month in at least 80% of years, and the gap is bigger than chance. 33 of 63 goods pass. The 14 with the widest gap appear as timing advice under food at home.
 - **The prices.** The first prices were read on 8 and 9 November 2026. Entries marked “listing” came from search listings. A price added later shows the day it was read.
-- **The eleven goods.** Each was picked because it is a large part of the budget and has a cost upstream that can be traced. The CPI item for each is from SingStat table M213751. World prices are from the World Bank Pink Sheet, in US$, turned into S$ at the month's exchange rate. A cost is used only from the month after it is published.
+- **The eleven goods.** Each was picked because it takes a large share of the household budget and can be traced to an input cost. The CPI series for each is from SingStat table M213751. World prices come from the World Bank Pink Sheet (its monthly commodity price table), converted from US$ to S$ at that month's exchange rate. A cost is used only from the month after it is published.
 - **The cost backtest.** [scripts/prices/passthrough.py](https://github.com/yujieteo/site/blob/main/scripts/prices/passthrough.py) runs it. Two sets of cost windows were tried: the last 0 to 6 and 6 to 12 months, and the same plus 12 to 18 months. A good keeps the first set that passes. Trying two sets gives each good two chances, so a pass is weaker evidence than it looks, and a small gain such as eggs' could be luck.
 - **The snapshot.** [scripts/prices/collect.ts](https://github.com/yujieteo/site/blob/main/scripts/prices/collect.ts) saved the shop's replies, and [history.ts](https://github.com/yujieteo/site/blob/main/scripts/prices/history.ts) reads them into unit prices. 1,023 of 1,066 products on the first day had a pack size it could read. The rest were eggs sold by weight with no count and coffee sachets with no weight.
 - **The calls.** Each call is one line in [notes/calls.tsv](/notes/calls.txt). The build stops if a call's date is not before its month. Git keeps every past version, so a changed call would show.
@@ -299,7 +299,6 @@ The forecasts in this post use that winner. The range is where 80% of past misse
 - **Quality.** Many quality points come from agency pages. Some come only from search summaries of them. UK and US tests do not cover Singapore products. No named Singapore product has a test result here.
 - **Data end.** SingStat data ends at September 2026. Use the date on a later shop entry to judge how recent its price is.
 - **Toothpaste and shampoo** have no official item price in Singapore's list.
-
 - **One shop.** The snapshot is FairPrice online only. Prices in its stores, at Sheng Siong and at wet markets can differ.
 - **One day.** The shelf prices are one day, 15 November 2026. The page gives no regular price, sale pattern or wait-or-buy rule for a product, because one day cannot support them.
 - **Import costs.** The UN Comtrade records of Singapore's imports are fetched one month at a time from a free service that limits each day's requests. On 15 November 2026 they ran from January 2015 to July 2021, so the import cost of each good and the test of import values against the CPI are not on this page yet.

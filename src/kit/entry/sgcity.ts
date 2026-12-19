@@ -234,10 +234,10 @@ const WORKFLOW_STEPS: readonly WorkflowStep[] = [
   {
     num: 1,
     short: "Evidence",
-    title: "1. Multi-modal Singapore data retrieval",
-    stage: "Grounding G",
-    body: "Starting from OpenStreetMap Singapore (130,487 deduplicated building footprints, 2,961 nature reserves & parks, 101,476 3D tropical trees, 277,080 roads, and 13,863 street objects inside OSM relation 536780), OneMap Singapore metadata, and Google Gemini Search + Maps Grounding, the grounding module assembles multi-modal evidence E(x) for each building.",
-    artifactTitle: "Retrieved OSM + OneMap Evidence E(x)",
+    title: "1. Gather Singapore map and reference data",
+    stage: "Grounding",
+    body: "The pipeline starts from OpenStreetMap Singapore (134,489 mapped building footprints, 2,961 parks and reserves, 101,494 3D tropical trees, 19,656 major road segments, and 60,464 street objects), OneMap Singapore metadata, and Google Search and Maps grounding to assemble evidence for each building.",
+    artifactTitle: "Map evidence from OpenStreetMap and OneMap",
     artifactCode: `{
   "osm_id": "way/172769460",
   "name": "Pagoda Street Heritage Shophouse",
@@ -250,9 +250,9 @@ const WORKFLOW_STEPS: readonly WorkflowStep[] = [
   {
     num: 2,
     short: "Spec (L0–L2)",
-    title: "2. Coarse building specification",
+    title: "2. Write a coarse building plan (L0–L2)",
     stage: "spec.json",
-    body: "Before any Python code is written, raw evidence is compiled into spec.json fixing L0 (metric site footprint), L1 (vertical massing zones with base/roof heights), and L2 (storey bands). Two survey-protection rules prevent the revision agent from moving surveyed footprints or increasing spec inconsistencies.",
+    body: "Before writing any geometry code, the agent turns raw map evidence into spec.json: the footprint (L0), massing heights (L1), and floor bands (L2). Two guardrails stop later revisions from shifting surveyed footprints or breaking the spec.",
     artifactTitle: "spec.json (L0 Site · L1 Massing · L2 Storeys)",
     artifactCode: `{
   "zones": [{ "name": "main", "z_min": 0.0, "z_max": 11.4, "roof_shape": "gabled", "roof_height": 2.6 }],
@@ -266,10 +266,10 @@ const WORKFLOW_STEPS: readonly WorkflowStep[] = [
   {
     num: 3,
     short: "Plan & verify",
-    title: "3. Plan gate, program synthesis, and 6-step compiler",
+    title: "3. Plan check, code generation, and six-step compiler",
     stage: "Gemini API / CLI",
-    body: "The coding agent (Gemini 4 Carbon / Neon for strong runs; Gemini 4 Hydrogen for city scale) must declare deterministic facts and pass submit_plan before write_file is unlocked. Every edit passes through the 6-step BuildingCompiler plus headless 2×2 renders.",
-    artifactTitle: "Compiler closed-loop signal (s_geo + s_vis)",
+    body: "The coding agent (Gemini 4 Carbon or Neon for flagship landmarks; Gemini 4 Hydrogen for city scale) submits a plan before editing files. Every build must pass all six compiler checks and headless multi-angle renders.",
+    artifactTitle: "Compiler check output",
     artifactCode: `STATUS: COMPILE OK
 SUMMARY: Pagoda Street Heritage Shophouse: 3 storeys, 106 parts, 22 movable joints, 9248 tris (0 warnings)
 CHECKS: [1/6] imports ✓ · [2/6] execution ✓ · [3/6] validation ✓ · [4/6] connectivity ✓ · [5/6] tests ✓ · [6/6] urdf_export ✓`,
@@ -277,9 +277,9 @@ CHECKS: [1/6] imports ✓ · [2/6] execution ✓ · [3/6] validation ✓ · [4/6
   {
     num: 4,
     short: "L3–L5 code",
-    title: "4. Authoring L3 facade, L4 element families, and L5 shapes",
+    title: "4. Add facades, windows, and roof details (L3–L5)",
     stage: "building.py",
-    body: "assemble(load_spec('spec.json')) constructs L0–L2 hollow shells with floor slabs. The agent authors L3 carved openings, L4 element families (five-foot way, louvered shutters, pilasters, bracketed cornice, pitched terracotta jack roof), and L5 revolved/swept solid shapes.",
+    body: "Starting from the hollow shell and floor slabs, the agent codes carved openings (L3), local architectural families like five-foot ways, louvered shutters, and jack roofs (L4), and curved or revolved solid details (L5).",
     artifactTitle: "Excerpt from buildings/chinatown_shophouse/building.py",
     artifactCode: `b = assemble(load_spec(HERE / "spec.json"))
 add_five_foot_way(b, side="front", bays=3, arcade_depth=1.65)
@@ -291,9 +291,9 @@ add_pitched_terracotta_roof(b, pitch_height=2.6, eave_overhang=0.55, with_jack_r
   {
     num: 5,
     short: "Refine",
-    title: "5. Optional two-stage local visual refinement",
+    title: "5. Visual critique and local fixes",
     stage: "Critic → Coder → Judge",
-    body: "A VLM Critic (Gemini 4 Neon) inspects wide and close-up renders to freeze localized geometry defects; a Coder (Gemini 4 Carbon) repairs each defect as a modular reusable function; and a fresh, stateless VLM Judge (Gemini 4 Hydrogen, store=False) rates every defect as solved, improved, or unsolved.",
+    body: "A visual critic (Gemini 4 Neon) checks wide and close-up renders to list concrete geometry flaws. The coder (Gemini 4 Carbon) fixes each flaw as a reusable function, and a fresh stateless judge (Gemini 4 Hydrogen, store=False) marks each fix solved, improved, or unsolved.",
     artifactTitle: "Refinement Critic → Stateless Judge trace",
     artifactCode: `CRITIC DEFECTS (frozen):
   [L4] upper_facade: "Lacks turned balustrade along 2F veranda & glazed ceramic tile dado."
@@ -303,9 +303,9 @@ STATELESS JUDGE (Round 2): upper_facade -> "solved" | window_heads -> "solved"`,
   {
     num: 6,
     short: "URDF twin",
-    title: "6. Articulated simulation-ready URDF & 2-draw-call WebGL bundle",
+    title: "6. Export moving parts for simulation and WebGL",
     stage: "Export",
-    body: "Every named link exports to standard URDF + OBJ meshes with exact revolute/prismatic joint origins, axes, and limits, plus an int16-quantised gzipped WebGL payload rendered in 2 draw calls via a WebGL2 RGBA32F bone-matrix texture.",
+    body: "Every named part exports to standard URDF and OBJ meshes with hinge and slide joint limits, plus a compact gzipped 16-bit WebGL bundle drawn in two calls.",
     artifactTitle: "Exported URDF joint snippet",
     artifactCode: `<joint name="j_shutter_win_shutter_s1_b1_0" type="revolute">
   <parent link="site_base"/><child link="shutter_win_shutter_s1_b1_0"/>
@@ -316,9 +316,9 @@ STATELESS JUDGE (Round 2): upper_facade -> "solved" | window_heads -> "solved"`,
   {
     num: 7,
     short: "Evolving",
-    title: "7. Harness evolving & 3 independent acceptance gates",
-    stage: "Library L*",
-    body: "An AST pre-pass extracts all top-level functions from paired strong vs. base Singapore runs and merges recurring vernacular structures into parameterised skills. No skill enters L* unless it passes all 3 automated gates (function test, static AST form check, replay swap check).",
+    title: "7. Distil reusable Singapore skills with three checks",
+    stage: "Skill library",
+    body: "Recurring local building elements—such as void decks, corridors, and louvered shutters—are extracted into parameterised helper functions. A skill joins the library only after passing a synthetic host test, a static code check, and a replay swap check.",
     artifactTitle: "sgcity verify-skills — All 3 Independent Gates",
     artifactCode: `[ACCEPT] add_five_foot_way           | fn_test=True | form=True | replay=chinatown_shophouse
 [ACCEPT] add_louvered_shutters       | fn_test=True | form=True | replay=chinatown_shophouse
@@ -329,14 +329,14 @@ STATELESS JUDGE (Round 2): upper_facade -> "solved" | window_heads -> "solved"`,
   {
     num: 8,
     short: "Island deploy",
-    title: "8. Island-wide deployment: all 130,487 Singapore buildings & 101,476 3D trees",
+    title: "8. Render all 134,489 Singapore buildings and 101,494 trees",
     stage: "Singapore Island",
-    body: "The evolved skill library scales across all 130,487 deduplicated mapped buildings inside Singapore’s national boundary (2,511 coplanar parent shells suppressed to eliminate z-fighting; 240 spatial 2 km × 2 km tiles), rendered in a zero-flicker WebGL2 engine with 2048 px PCF directional shadows, analytic fwidth() anti-aliased facades, GPU-instanced overview buildings, 2,961 green reserves/parks, and 101,476 3D equatorial rain trees and palms.",
-    artifactTitle: "Compiled Singapore Island Pyramid (v2)",
-    artifactCode: `Buildings:      130,487 deduplicated (2,511 coplanar parent shells suppressed)
-Greenery:       2,961 nature reserves/parks/lawns · 101,476 instanced 3D tropical trees
-Spatial tiles:  240 x (2 km x 2 km) gzipped tiles (8.75 MB total)
-Overview + Map: 2.01 MB overview + 1.13 MB search index (74,410 searchable entries)`,
+    body: "The skill library scales across all 134,489 mapped buildings inside Singapore’s boundary (2,933 overlapping parent shells suppressed; 240 tiles of 2 km × 2 km), rendered in WebGL2 alongside 2,961 parks and 101,494 3D tropical trees.",
+    artifactTitle: "Compiled Singapore Island Pyramid",
+    artifactCode: `Buildings:      134,489 mapped (2,933 overlapping parent shells suppressed)
+Greenery:       2,961 parks & reserves · 101,494 instanced 3D tropical trees
+Street objects: 60,464 mapped across 16 categories
+Spatial tiles:  240 x (2 km x 2 km) gzipped tiles (99,578 searchable entries)`,
   },
 ];
 
@@ -376,17 +376,17 @@ async function init(): Promise<void> {
   mount.innerHTML = `
 <div class="sgc sgc-wide">
   <div class="sgc-metrics">
-    <div class="sgc-kpi"><strong>${fmtInt(ovc.buildings)}</strong><span>Reticulated SG buildings on 3D map</span></div>
+    <div class="sgc-kpi"><strong>${fmtInt(ovc.buildings)}</strong><span>3D Singapore buildings on map</span></div>
     <div class="sgc-kpi"><strong>${fmtInt(ovc.labelled_buildings ?? ovc.named_searchable)}</strong><span>Labelled buildings, blocks &amp; schools</span></div>
-    <div class="sgc-kpi"><strong>${fmtInt(ovc.street_objects)}</strong><span>Road-aligned 3D street objects (16 cats)</span></div>
-    <div class="sgc-kpi"><strong>${fmtInt(ovc.trees_3d ?? 0)}</strong><span>4-species 3D tropical trees &amp; Supertrees</span></div>
-    <div class="sgc-kpi"><strong>${fmtInt(ovc.tiles)}</strong><span>SGT5 binary 2 km spatial tiles</span></div>
-    <div class="sgc-kpi"><strong>${m.buildings_count}</strong><span>Full articulated URDF hero landmarks</span></div>
+    <div class="sgc-kpi"><strong>${fmtInt(ovc.street_objects)}</strong><span>3D street objects across 16 types</span></div>
+    <div class="sgc-kpi"><strong>${fmtInt(ovc.trees_3d ?? 0)}</strong><span>3D tropical trees &amp; Supertrees</span></div>
+    <div class="sgc-kpi"><strong>${fmtInt(ovc.tiles)}</strong><span>2 km map tiles (loaded on demand)</span></div>
+    <div class="sgc-kpi"><strong>${m.buildings_count}</strong><span>Detailed landmarks with moving parts</span></div>
   </div>
 
   <section class="sgc-sec" id="island-map-sec">
-    <h2>Interactive 3D Map of All Singapore Buildings, Schools, Greenery &amp; Street Objects</h2>
-    <p class="sgc-sub">Every building across Singapore (${fmtInt(ovc.buildings)} footprints from OpenStreetMap ways, courtyard multipolygon relations &amp; recovered school/civic campuses, clipped to Singapore’s national boundary with ${fmtInt(ovc.suppressed_coplanar_parents ?? 0)} coplanar parent shells suppressed and −4 cm party-wall joints) placed in 3D with full Strong+Refinement L3–L5 architectural reticulation, ${fmtInt(ovc.green_zones ?? 0)} nature reserves/parks, ${fmtInt(ovc.trees_3d ?? 0)} 4-species tropical trees (Rain Trees, Palms, Dipterocarp emergents &amp; 18 Gardens by the Bay Supertrees), and ${fmtInt(ovc.street_objects)} road-aligned multi-part 3D street objects across all 16 Singapore categories (LTA bus stops, ERP gantries, MRT portals, covered linkways, traffic signals, LED streetlamps, Bloobins, hydrants, taxi stands, EV chargers, benches &amp; bollards). Runs off-thread in a parallel Web Worker pool with painter’s-order zero-z-fight basemap, hardware PCF shadows, and 4 km frustum-culled GPU chunks optimised for desktop &amp; iPhone Safari.</p>
+    <h2>Interactive 3D Map of Singapore</h2>
+    <p class="sgc-sub">Every building in Singapore in 3D: ${fmtInt(ovc.buildings)} OpenStreetMap footprints (including courtyards and school or civic campuses, with ${fmtInt(ovc.suppressed_coplanar_parents ?? 0)} overlapping outer outlines removed and 4 cm wall gaps so adjoining faces do not flicker). The map also draws ${fmtInt(ovc.green_zones ?? 0)} parks and reserves, ${fmtInt(ovc.trees_3d ?? 0)} 3D tropical trees (rain trees, palms, dipterocarps, and the 18 Gardens by the Bay Supertrees), and ${fmtInt(ovc.street_objects)} street objects across 16 local types—from bus stops, road-toll (ERP) gantries, and MRT entrances to covered linkways, traffic lights, streetlamps, recycling bins (Bloobins), hydrants, taxi stands, EV chargers, benches, and bollards. Tiles load in background browser threads and render in 4 km chunks with shadows for desktop and iPhone Safari.</p>
     <div class="sgc-controls">
       <div class="sgc-search-wrap">
         <input type="search" class="sgc-input" id="sgc-map-search" placeholder="Search any SG building, HDB block, or MRT (e.g. Tampines, Raffles, MBS, Blk 201A)…" autocomplete="off" aria-label="Search Singapore buildings">
@@ -394,10 +394,10 @@ async function init(): Promise<void> {
       </div>
       <div class="sgc-group">
         <span class="sgc-label">Look</span>
-        <button type="button" class="button" data-map-look="rgb" data-active="true">RGB</button>
-        <button type="button" class="button" data-map-look="geometry">Geometry</button>
-        <button type="button" class="button" data-map-look="semantic">Semantic</button>
-        <button type="button" class="button" data-map-look="typology">Typology</button>
+        <button type="button" class="button" data-map-look="rgb" data-active="true">Colour</button>
+        <button type="button" class="button" data-map-look="geometry">Plain shape</button>
+        <button type="button" class="button" data-map-look="semantic">Part types</button>
+        <button type="button" class="button" data-map-look="typology">Building type</button>
       </div>
       <div class="sgc-group">
         <span class="sgc-label">Drag</span>
@@ -417,23 +417,23 @@ async function init(): Promise<void> {
     </div>
     <div class="sgc-legend sgc-hidden" id="sgc-map-legend"></div>
     <div class="sgc-meta-box" id="sgc-pick-box">
-      <strong>Click any building on the Singapore map to inspect its OSM footprint, height, typology &amp; evolved skills.</strong>
-      <p class="sgc-sub">Orange beacons mark the ${m.buildings_count} flagship articulated URDF landmarks (clickable to open their full movable-joint digital twin below).</p>
+      <strong>Click any building on the map to see its OpenStreetMap ID, height, building type, and architectural features.</strong>
+      <p class="sgc-sub">Orange markers show the ${m.buildings_count} detailed landmarks—click one to open its interactive model with moving parts below.</p>
     </div>
   </section>
 
   <section class="sgc-sec" id="viewer-sec">
-    <h2>1. Articulated 3D URDF Landmarks &amp; Assembled Precincts</h2>
-    <p class="sgc-sub">Inspect the ${m.buildings_count} flagship OSM-grounded Singapore buildings and ${m.districts_count} assembled streetscape precincts in full articulated URDF detail (${fmtInt(m.total_movable_joints)} operable revolute doors, louvered shutters, sliding sashes, and lift cabs; mean D<sub>b</sub> = ${m.mean_shape_diversity_Db}, set γ = ${m.set_shape_diversity_gamma}).</p>
+    <h2>1. Detailed 3D Landmarks with Moving Parts</h2>
+    <p class="sgc-sub">Inspect ${m.buildings_count} detailed Singapore landmarks and ${m.districts_count} street blocks with working moving parts (${fmtInt(m.total_movable_joints)} hinged doors, louvered shutters, sliding windows, and lifts; shape-variety scores mean D<sub>b</sub> = ${m.mean_shape_diversity_Db}, set γ = ${m.set_shape_diversity_gamma}).</p>
     <div class="sgc-bar" id="sgc-filters"></div>
     <div class="sgc-grid" id="sgc-cards"></div>
     <div class="sgc-controls" id="sgc-controls">
       <div class="sgc-group">
         <span class="sgc-label">Look</span>
-        <button type="button" class="button" data-look="rgb" data-active="true">RGB</button>
-        <button type="button" class="button" data-look="geometry">Geometry</button>
-        <button type="button" class="button" data-look="semantic">Semantic</button>
-        <button type="button" class="button" data-look="instance">Instance</button>
+        <button type="button" class="button" data-look="rgb" data-active="true">Colour</button>
+        <button type="button" class="button" data-look="geometry">Plain shape</button>
+        <button type="button" class="button" data-look="semantic">Part types</button>
+        <button type="button" class="button" data-look="instance">Individual parts</button>
       </div>
       <div class="sgc-group">
         <span class="sgc-label">Camera</span>
@@ -441,8 +441,8 @@ async function init(): Promise<void> {
         <button type="button" class="button" id="sgc-reset">Reset view</button>
       </div>
       <div class="sgc-group">
-        <span class="sgc-label">Articulation</span>
-        <input type="range" min="0" max="1" step="0.01" value="0" class="sgc-slider" id="sgc-art-slider" aria-label="Articulation progress">
+        <span class="sgc-label">Move parts</span>
+        <input type="range" min="0" max="1" step="0.01" value="0" class="sgc-slider" id="sgc-art-slider" aria-label="Move parts progress">
         <button type="button" class="button" id="sgc-art-play">▶ Play</button>
         <label class="sgc-check"><input type="checkbox" id="sgc-highlight"> Highlight moving parts</label>
       </div>
@@ -456,22 +456,22 @@ async function init(): Promise<void> {
   </section>
 
   <section class="sgc-sec" id="compare-sec">
-    <h2>2. Google Gemini Model &amp; Harness Comparison (Synchronised Viewports)</h2>
-    <p class="sgc-sub">Drag any viewport to orbit all three configurations in lockstep: Base (<code>gemini-4-hydrogen</code> without skills) vs. Evolved (<code>gemini-4-hydrogen</code> + distilled Singapore skills) vs. Strong (<code>gemini-4-carbon</code> / <code>gemini-4-neon</code> + two-stage visual refinement).</p>
+    <h2>2. Compare AI Models Side by Side</h2>
+    <p class="sgc-sub">Drag any viewport to rotate all three models together: Base (<code>gemini-4-hydrogen</code> without reusable skills), Evolved (<code>gemini-4-hydrogen</code> with Singapore building skills), and Strong (<code>gemini-4-carbon</code> / <code>gemini-4-neon</code> with visual critique and fixes).</p>
     <div class="sgc-bar" id="sgc-cmp-tabs"></div>
     <div class="sgc-compare" id="sgc-cmp-grid"></div>
   </section>
 
   <section class="sgc-sec" id="workflow-sec">
     <h2>3. How a Singapore Building Is Made</h2>
-    <p class="sgc-sub">Step through the end-to-end closed-loop agent pipeline from OpenStreetMap grounding to island-wide deployment.</p>
+    <p class="sgc-sub">Step through all 8 stages, from OpenStreetMap data to the full island map.</p>
     <div class="sgc-bar" id="sgc-wf-bar"></div>
     <div class="sgc-wf-card" id="sgc-wf-body"></div>
   </section>
 
   <section class="sgc-sec" id="hierarchy-sec">
-    <h2>4. A Six-Level Building Hierarchy (L0–L5 + Articulated)</h2>
-    <p class="sgc-sub">Inspect Pagoda Street Heritage Shophouse progressively constructed from coarse L0–L2 specification through L3 carved openings, L4 element families, L5 shapes, and active URDF joints.</p>
+    <h2>4. Six Layers of Building Detail (L0–L5 + Moving Parts)</h2>
+    <p class="sgc-sub">Watch Pagoda Street Heritage Shophouse build up layer by layer, from its coarse footprint and floors (L0–L2) to carved openings (L3), architectural families (L4), detailed shapes (L5), and moving joints.</p>
     <div class="sgc-bar" id="sgc-hier-tabs"></div>
     <div class="sgc-split">
       <div class="sgc-stage">
@@ -483,8 +483,8 @@ async function init(): Promise<void> {
   </section>
 
   <section class="sgc-sec" id="evolving-sec">
-    <h2>5. Harness Evolving: Singapore Architectural Skill Library</h2>
-    <p class="sgc-sub">Recurring Singapore structures distilled from strong runs into parameterised L4 skills. Each skill below is rendered live on the canonical 4-storey synthetic host building and verified by all three independent acceptance gates.</p>
+    <h2>5. Reusable Singapore Building Parts</h2>
+    <p class="sgc-sub">Recurring Singapore features extracted from landmark runs into reusable helpers. Each skill below renders live on a 4-storey test building and passed all three automated checks.</p>
     <div class="sgc-bar" id="sgc-skill-tabs"></div>
     <div class="sgc-split">
       <div class="sgc-stage">
@@ -496,8 +496,8 @@ async function init(): Promise<void> {
   </section>
 
   <section class="sgc-sec" id="streets-sec">
-    <h2>6. Singapore Street Objects (Parametric Generators)</h2>
-    <p class="sgc-sub">Sixteen Singapore-specific street-furniture categories authored with <code>bsdk_v4.kernel.geometry</code> and placed alongside deterministic OSM road networks.</p>
+    <h2>6. Singapore Street Objects</h2>
+    <p class="sgc-sub">Sixteen local street-furniture types generated with <code>bsdk_v4.kernel.geometry</code> and placed along OpenStreetMap roads.</p>
     <div class="sgc-bar" id="sgc-street-tabs"></div>
     <div class="sgc-split">
       <div class="sgc-stage">
@@ -552,7 +552,7 @@ function setupIslandMap(
     if (!p) return;
     const cliCmd = `uv run sgcity ground --lat ${p.lat.toFixed(5)} --lon ${p.lon.toFixed(5)} --revise --out runs/sg_${p.osmId || "bldg"}/spec.json && uv run sgcity build runs/sg_${p.osmId || "bldg"} --config strong-neon`;
     const heroBtn = p.heroId
-      ? `<button type="button" class="button" id="sgc-open-hero" data-active="true">Inspect full articulated URDF model ↓</button>`
+      ? `<button type="button" class="button" id="sgc-open-hero" data-active="true">Inspect detailed 3D landmark ↓</button>`
       : "";
     pickBox.innerHTML = `
       <div class="sgc-wf-head">

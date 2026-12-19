@@ -8,11 +8,11 @@ summary: A draft. The ranking by how common and how misleading each story is com
 ---
 Some stories get told so often that nobody checks them. This page checks them. For each story it finds the earliest telling it can, and the event, study or record the story claims to report. Both are quoted, and each has an archived copy.
 
-A story counts as false if the event did not happen as told: it was invented, it was changed in a way that carries its lesson, or it is told about the wrong people, place or field. Whether the lesson still holds is a separate question, and each entry answers it separately.
+A story counts as false if the event did not happen as told: either it was invented outright, altered in the very detail its moral depends on, or pinned on the wrong person, place or field. Whether the lesson still holds is a separate question, and each entry answers it separately.
 
 The rules were fixed and committed before any research began. The [method, the data and every change to the plan ↗](https://github.com/yujieteo/site/tree/main/audits/anecdotes) are public. Retellings and debunking articles were used only to find sources, never as evidence.
 
-**This is a draft.** 156 of the 200 candidate stories are checked. Nothing is ranked or scored yet: the counts of how often each story is told, and the two raters' scores, come after every story is checked, so that the scores cannot be shaped by the counts.
+**This is a draft.** 156 of the 200 candidate stories have been checked so far. Nothing is ranked yet: counting how often each story circulates—and having two raters score how misleading it is—will wait until every story is checked, so popularity counts cannot bias the ratings.
 
 ## At a glance
 
@@ -6828,11 +6828,11 @@ These were set aside before research, because they are quotations, parables, per
 | The starfish thrower on the beach | Told as a parable |
 | The drunk looking for his keys under the streetlight | Told as a joke or parable |
 | The big rocks in the jar demonstration | Told as a parable, with no named class or date |
-| Cold restart after total outage needing old shell script knowledge | Stage 2, removed before research (deviation 7): one commenter's own unnamed experience, no published version to trace |
-| Company complying with spreadsheet request by photographing scattered printed pages | Stage 2, removed before research (deviation 7): one commenter's own unnamed experience, no published version to trace |
-| Engineer from shady company triggering Google blacklist on new employer | Stage 2, removed before research (deviation 7): one commenter's own unnamed experience, no published version to trace |
-| Engineer quits prestigious company and moves state after one incident | Stage 2, removed before research (deviation 7): one commenter's own unnamed experience, no published version to trace |
-| Fired after coworker forged harassing emails in their name | Stage 2, removed before research (deviation 7): one commenter's own unnamed experience, no published version to trace |
-| Selling government cloud service requiring drug tests for all staff with access | Stage 3, removed before research (deviation 8): one commenter's own unnamed experience |
-| Stolen bus at a student newspaper never solved | Stage 3, removed before research (deviation 8): one commenter's own unnamed experience |
-| Chinese manufacturer shipping faulty chips in separate bag | Stage 3, removed before research (deviation 8): the same story as ibm-defects-japan, told about another country |
+| Cold restart after total outage needing old shell script knowledge | Removed before research: a single commenter's unnamed personal story with no published version to trace (deviation 7 in the public plan) |
+| Company complying with spreadsheet request by photographing scattered printed pages | Removed before research: a single commenter's unnamed personal story with no published version to trace (deviation 7) |
+| Engineer from shady company triggering Google blacklist on new employer | Removed before research: a single commenter's unnamed personal story with no published version to trace (deviation 7) |
+| Engineer quits prestigious company and moves state after one incident | Removed before research: a single commenter's unnamed personal story with no published version to trace (deviation 7) |
+| Fired after coworker forged harassing emails in their name | Removed before research: a single commenter's unnamed personal story with no published version to trace (deviation 7) |
+| Selling government cloud service requiring drug tests for all staff with access | Removed before research: a single commenter's unnamed personal story (deviation 8) |
+| Stolen bus at a student newspaper never solved | Removed before research: a single commenter's unnamed personal story (deviation 8) |
+| Chinese manufacturer shipping faulty chips in separate bag | Removed before research: duplicate of the IBM/Japanese supplier defects story, told about another country (deviation 8) |

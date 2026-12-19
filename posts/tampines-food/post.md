@@ -1,10 +1,10 @@
 ---
 title: Two S$2.50 breakfasts at Tampines Round Market, and what breaks the value tie
 date: 2026-11-09
-summary: Song Han sold a small plate of carrot cake for S$2.50. Rajarani sold one plain thosai for the same price. Both orders appear in an October 2026 guide.
-summary: At S$2.50 each, backing favours Rajarani in 81% of draws. Compare a regular carrot cake with two plain thosai and Song Han leads in 79%.
-summary: Among 52 places, Rajarani’s value rank ranges from 1st to 3rd and Song Han’s from 1st to 5th in the middle 80% of common-basket draws.
-summary: Backing measures how often food writers and Michelin name a place. Nobody tasted or weighed these meals for this page.
+summary: Song Han sold a small plate of carrot cake for S$2.50, and Rajarani sold one plain thosai for the same price in an October 2026 guide.
+summary: Comparing how widely food guides and Michelin recommend each stall ("backing"), Rajarani wins on value in 81% of statistical model simulations at S$2.50 each. Compare a regular carrot cake with two plain thosai and Song Han wins in 79%.
+summary: Across 52 Tampines food places scored on a common 15-dish price basket, Rajarani’s value rank falls between 1st and 3rd and Song Han’s between 1st and 5th in the middle 80% of model simulations.
+summary: Nobody tasted or weighed these meals for this page; backing tracks only how often food writers and Michelin name a place.
 ---
 At Tampines Round Market, S$2.50 bought a small black or white carrot cake at Song Han (#01-07) or one plain thosai at Rajarani (#01-33). Song Han’s June menu also listed a regular plate at S$3.50. Rajarani’s April menu offered two plain thosai or one potato masala thosai for S$4. These are dated prices. [Song Han menu](https://danielfooddiary.com/2026/06/15/songhancarrotcake/), [Rajarani menu](https://danielfooddiary.com/2026/04/14/rajaranithosai/) and [October guide](https://eatbook.sg/tampines-hawker-food/).
 
@@ -12,17 +12,17 @@ The same method now covers all of Singapore, with a script in place of the list 
 
 ## Ranked by backing and value
 
-Each row shows the middle 80% of ranks across model draws. Tap for the sources and prices. The bar shows the range of backing percentiles. The model groups a stall with the leader if it beats the leader in at least one draw in five.
+Because both prices and guide scores are uncertain, the model runs many plausible simulations ("draws") of the rankings. Each row shows the middle 80% of ranks a place gets across those simulations; tap a row for its sources and prices. The bar shows its range of backing percentiles (where it sits among all 52 places), and any stall that beats the leader in at least one simulation in five is grouped as tied for the lead.
 
 ::figure kind=food view=backed alt="52 Tampines food places ranked by value for money or by backing, each with a rank range, a backing percentile bar and the typical price of its dishes." caption="Rank by value (backing per dollar) or by backing alone. Tap a row for who names the place and its ranges. Prices are in September 2026 dollars."
 
 **Backing** comes from 43 guides by 13 publications plus Michelin’s 2026 Bibs and stars. Each publication gets one vote per stall it could cover, however many guides it wrote. A Round Market breakfast guide could name either stall. A Tampines Mall guide could name neither. Six publications named both. Miss Tam Chiak also named Rajarani, which earned a Bib Gourmand. Michelin listed Song Han as Selected. Rajarani, Yummy Sarawak Kolo Mee and Chai Chee Pork Porridge share the lead on backing. [Market breakfast guide](https://www.misstamchiak.com/tampines-round-market/) and [Michelin’s list](https://guide.michelin.com/sg/en/article/michelin-guide-ceremony/full-list-michelin-guide-sg-2026).
 
-**Value** is the backing percentile per S$10. On the common basket, Song Han beats Rajarani in 37% of draws. Chai Chee, the closest challenger, beats Rajarani in 10% and ranks 2nd–9th. The basket estimates what each stall would charge for 15 dish types. Song Han supplies three carrot cake prices and Rajarani supplies eighteen thosai prices. They have no dish type in common.
+**Value** is a place’s backing percentile per S$10. To compare stalls that sell completely different foods, the model builds a common basket—estimating what each stall would charge across 15 standard dish types. On that common basket, Song Han beats Rajarani in 37% of model draws (a statistical tie under the one-in-five rule), while the closest challenger, Chai Chee, beats Rajarani in 10% and ranks 2nd–9th. Note how much this depends on the basket: Song Han has only three carrot cake prices and Rajarani has eighteen thosai prices, with no dish type in common.
 
-Use the stalls’ own menu medians instead (S$3.53 and S$4.07 in September dollars), and Song Han beats Rajarani in 79% of draws. At the October guide’s two S$2.50 prices, Rajarani wins 81% of draws. Song Han falls just outside the one-in-five tie rule. A regular carrot cake against two plain thosai reverses the order, with Song Han ahead in 79%. The portions were never weighed.
+Switch to each stall’s own median menu price instead (S$3.53 for Song Han and S$4.07 for Rajarani, in September 2026 dollars), and Song Han beats Rajarani in 79% of draws. Compare the October guide’s two S$2.50 orders directly, and Rajarani wins in 81% of draws, pushing Song Han just outside the one-in-five tie rule. Compare a regular carrot cake with two plain thosai and the lead flips back to Song Han at 79%. Neither stall’s portions were weighed.
 
-The basket tie survives dropping each of the 14 backing sources in turn. Song Han beats Rajarani in 35% to 42% of draws, depending on the source omitted. Remove a publication’s menus as well and the field changes. Without Eatbook, Chai Chee joins the leaders among 26 eligible stalls. Without Daniel Food Diary, Song Han loses all three fitted prices and drops out. Both breakfasts are credible budget choices. Which leads depends on the serving. [Rank ranges, pairwise draws, source records and reproduction commands](https://github.com/yujieteo/site/tree/main/research/tampines#value-audit-19-november-2026).
+The common-basket tie holds even if you drop any one of the 14 backing sources: Song Han beats Rajarani in 35% to 42% of draws depending on which source is left out. Dropping a publication’s menu prices changes more. Without Eatbook, Chai Chee joins the leaders among 26 eligible stalls; without Daniel Food Diary, Song Han loses all three of its model-eligible prices and drops out entirely. Both breakfasts are strong budget picks—which one wins depends on what size serving you order. [Rank ranges, head-to-head draw counts, source records and reproduction commands](https://github.com/yujieteo/site/tree/main/research/tampines#value-audit-19-november-2026).
 
 ## What Google reviewers say, quoted
 
@@ -62,9 +62,9 @@ Search all 334 places by name, dish, cuisine or address. Researched places come 
 
 ## How sure this is
 
-The model was checked before it saw the real data. I fitted it to 50 fake datasets of the same shape, drawn so that the right answer was known. Its 80% ranges held the truth about as often as they should: the test passed with p = 0.17, against a pass mark of 0.01.
+Before running on real data, I tested the model on 50 simulated datasets of the same shape where the true values were known. Its 80% uncertainty ranges captured the truth at the expected rate (calibration test p = 0.17, well above the 0.01 failure threshold).
 
-The first fit to the real data failed one of its own checks, by a small margin. I ran the same model with chains twice as long, and that fit passed. Both steps, and every other change from the plan, are listed in the [pre-registration](https://github.com/yujieteo/site/blob/main/research/tampines/prereg.md).
+The first run on the real data narrowly missed one internal convergence check. Running the model’s sampling chains for twice as many steps fixed it. Both runs, along with every other deviation from the original plan, are documented in the [pre-registration](https://github.com/yujieteo/site/blob/main/research/tampines/prereg.md).
 
 How long a place has lasted was meant to be a second kind of backing. It turned out to say almost nothing: only 8 places have a registration date I trust. The model found no clear link between age and backing, so the ranking rests on the guides and Michelin.
 
@@ -101,7 +101,7 @@ On 15 November 2026 I froze 2,224 forecasts made by this model, each set beside 
 - I dropped 34 sponsored articles, which disclose payment or an invited tasting. I also left 96 one-place reviews out of the score, because a review of one place cannot say it beats another.
 - That left 43 guides by 13 outlets. For each guide I recorded which places it could have named and which it did. An outlet with several guides counts once, so an outlet that repeats itself is not counted twice.
 - Michelin is one more source, using its 2026 list. Its earlier lists from 2016 have no other Tampines entries.
-- The model gives each source a choosiness and a weight, and each place a backing score. In-scope omissions enter the model as zeros. Outside-scope omissions carry no weight.
+- The model estimates how selective and informative each publication is, alongside a backing score for each place. If a guide could have included a stall (for example, a Tampines Round Market guide) and left it out, that counts as a zero. If a guide did not cover that stall’s area or food type, leaving it out carries no penalty.
 
 **How long places last.**
 - Company records (ACRA, on data.gov.sg) give a registration date for 8 places, under the same name at the same postal code.
@@ -110,7 +110,7 @@ On 15 November 2026 I froze 2,224 forecasts made by this model, each set beside 
 
 **Prices in the ranking.**
 - Each dish price is brought to September 2026 dollars with SingStat's consumer price index for hawker food, restaurants or fast food.
-- A model then separates what a dish type normally costs from how dear a place is.
+- A statistical model then separates what a dish type normally costs from whether a particular stall charges more or less than average.
 - The price on each row is the median of the place's own dishes. It is the typical main in the Google list, brought to September 2026 dollars, with buffets left out.
 - Value uses the mix of all 607 fitted items, including 94 noodle dishes, 73 rice dishes and 113 desserts or snacks. Other stalls supply the evidence for dish types missing from a stall’s own menu.
 - Buffets and sharing platters are left out of the prices, because none is one person's main. Seoul Garden and Captain Kim Korean BBQ list only buffets, so they are not ranked.
@@ -133,7 +133,11 @@ On 15 November 2026 I froze 2,224 forecasts made by this model, each set beside 
 
 **Places left without a comparison.** Social Bite has a quoted 4.9 and two September 2026 budget-meal prices, too few dishes for a typical price. Ah Gong Ban Mian has a quoted 3.2 but no verified price from 2023 or later. Tanyu has a quoted 4.8, but its fish is sold to share and no source states a portion. They stay on the list without a typical price. PUTIEN’s [current menu](https://www.putien.com/wp-content/uploads/2026/03/%E8%8E%86%E7%94%B0%E7%B2%BE%E9%80%89%E8%8F%9C%E5%8D%95-SG20260320_compressed.pdf) describes its medium dishes as serving approximately four to six people, so I compare those as shared dishes, not meals for one.
 
-**Quoted ratings.** These are shown for reference and are not used in the backing score. A rating counts as Google only if a page quotes Google. I also take scores from [FooTinder](https://en.footinder.app/), which shows Google review counts and links each place to Google Maps; those rows are dated November 2026. Scores date from 2022 to 2026, and most guides gave no review count. Twelve additional scores and counts come from StationMap’s 19 October 2026 snapshots. Ashes Burnnit, Saap Saap Thai, Professor Brawn Cafe and Jin Kimchi Express have Google scores and counts quoted by STAMPEDE; Guzman y Gomez, Wok Hey, Nando’s, So Pho, Craze Kitchen, Heartland by Enjoy and Ramen Taisho have theirs quoted by Restaurant Guru, and Bari Bari Steak by MakanEast. On 14 November 2026 I added Google scores quoted by STAMPEDE for Mango Ice, Wingstop, Jinjja Kitchen, Sushiro, Cafe Bom Bom, Luckin Coffee and Genki Sushi, by MakanEast for eight hawker stalls, by Wanderlog for Soi Thai Kitchen and by Eatbook for New Deli Bakery. Their observation dates are not stated, except Eatbook's. I did not collect scores from Google Maps directly. I left out editorial scores, and directory scores whose source is unclear.
+**Quoted ratings.** These are shown for reference and are not used in the backing score. A rating counts as Google only if a source explicitly quotes Google; I did not scrape Google Maps directly, and I left out editorial ratings or directory scores with unclear sources.
+
+- **FooTinder and StationMap:** [FooTinder](https://en.footinder.app/) supplies Google review counts and links to Google Maps (dated November 2026). Twelve additional scores and counts come from StationMap’s 19 October 2026 snapshots. Other guide scores date from 2022 to 2026, mostly without review counts.
+- **Directory quotes (pre-14 November):** STAMPEDE quotes Google scores and counts for Ashes Burnnit, Saap Saap Thai, Professor Brawn Cafe and Jin Kimchi Express. Restaurant Guru quotes them for Guzman y Gomez, Wok Hey, Nando’s, So Pho, Craze Kitchen, Heartland by Enjoy and Ramen Taisho, and MakanEast for Bari Bari Steak.
+- **Added 14 November 2026:** Google scores quoted by STAMPEDE for Mango Ice, Wingstop, Jinjja Kitchen, Sushiro, Cafe Bom Bom, Luckin Coffee and Genki Sushi; by MakanEast for eight hawker stalls; by Wanderlog for Soi Thai Kitchen; and by Eatbook for New Deli Bakery. Observation dates are not stated except Eatbook’s.
 
 **Closed or moved.** I removed Mr. Doner Kebab, Nuodle and The Co-op, since their units now show other tenants or a closed label. Xing Yun Kway Chap stays on the list, marked closed, because the frozen forecasts refer to it by its place in the list. The Pizza Hut at Our Tampines Hub is off the map: [Mothership reported in 2022](https://mothership.sg/2022/10/mcdonalds-our-tampines-hub/) that it had gone. Bae.gal at Century Square is also excluded: [a local closure report](https://forkinworthit.com/restaurants/bae-gal-century-square) says it ceased operations there by August 2026. Seven places have no recent proof they are open, and their rows say so. One has moved. Puffs and Peaks has two outlets, rather than having moved: the [Changkat cafe](https://www.puffsandpeaks.com/pages/find-us) remains open alongside Tampines Central.
 

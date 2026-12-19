@@ -6,11 +6,11 @@ summary: Number theory, the Langlands program, algebraic geometry, K-theory, hom
 summary: Annotations paraphrase remarks from a mathematics discussion. They are not the words of the author of this site.
 ---
 
-This list holds 535 papers and notes in mathematics, sorted by subject. Each title opens the work at its source. An arrow marks a link to another site.
+This list gathers 535 mathematics papers and lecture notes, sorted into 24 subjects. Click any title to open the original source (↗ marks an external link).
 
-An annotation says why a work is useful. The annotations paraphrase remarks from a mathematics discussion. They are not the words of the author of this site.
+Where an entry has an annotation explaining why it is useful, that note paraphrases remarks from a mathematics discussion rather than my own opinion.
 
-A Summary link opens a five-minute summary of the work: its story, main definitions, main results and the details to skip. An AI model wrote the summaries from the sources. Nobody checked them by hand.
+Where a “Summary” link appears, it opens a five-minute overview covering the work’s motivation, main definitions, main results, and details you can skip. Those summaries were written by an AI model from the source papers and have not been checked by hand.
 
 ## Quantum field theory and mathematical physics
 

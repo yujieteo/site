@@ -196,6 +196,41 @@ function initWorkspace(pack: ScenarioPack): PackWorkspace {
   };
 }
 
+const HUMAN_LABELS: Record<string, string> = {
+  "verified-grounded": "Verified",
+  "temporal-violation": "Date conflict",
+  "incomplete-evidence": "Needs more evidence",
+  "unverified": "Not checked yet",
+  "narrowed-valid-within-domain": "Narrowed scope",
+  "falsified-attempt": "Refuted",
+  "active": "Active",
+  "intact-survey": "Surveyed",
+  "reconstructed-inferred": "Inferred",
+  "acute-risk": "Acute risk",
+  "protected-control": "Protected",
+  "baseline": "Baseline",
+  "stressed": "Stressed",
+  "reformed": "Reformed",
+  "novice": "Novice",
+  "practitioner": "Practitioner",
+  "specialist": "Specialist",
+  "spatial-counterfactual": "Map simulation",
+  "mabillon-zoom": "Zoom check",
+  "hegel-sublation": "Revised explanation",
+  "run-abm": "Ran simulation",
+  "claim-audit": "Checked claim",
+  "transfer-probe": "Unseen-source test",
+  "archive-verification": "Source check",
+  "ledger-grounding": "Timeline check",
+  "assumption-lineage": "Explanation revision",
+  "counterfactual-sim": "Map simulation",
+  "transfer-synthesis": "Transfer test",
+};
+
+function humanLabel(raw: string): string {
+  return HUMAN_LABELS[raw] ?? raw.replace(/[-_]+/g, " ").replace(/^\w/, (c) => c.toUpperCase());
+}
+
 function renderAnnotatedText(docText: string, passages: ScenarioPack["documents"][number]["passages"], selectedId: string | null): string {
   const sorted = [...passages].sort((a, b) => a.start - b.start);
   let out = "";
@@ -240,7 +275,7 @@ function renderMapSvg(ws: PackWorkspace): string {
       return `<g>
         <rect x="${p.x}" y="${p.y}" width="${p.w}" height="${p.h}" rx="6" fill="${fillAttr}" stroke="${colors.stroke}" stroke-width="${hl ? 3 : 1.6}"${dash} />
         <text x="${p.x + 12}" y="${p.y + 24}" font-size="14" font-weight="600" fill="#21201c">${esc(p.label)}</text>
-        <text x="${p.x + 12}" y="${p.y + 44}" font-size="12" fill="#63635e">${isInferred ? "INFERRED RECONSTRUCTION" : "INTACT SURVEY GEOMETRY"} · ${esc(p.kind)}</text>
+        <text x="${p.x + 12}" y="${p.y + 44}" font-size="12" fill="#63635e">${isInferred ? "INFERRED" : "SURVEYED"} · ${esc(humanLabel(p.kind))}</text>
         <text x="${p.x + 12}" y="${p.y + 68}" font-size="13" font-weight="600" fill="#21201c">${st.occupants} occupants · ${st.metricValue} ${esc(st.metricLabel)}</text>
         <text x="${p.x + 12}" y="${p.y + 88}" font-size="11.5" fill="#44423b">${esc(st.summary.slice(0, 62))}${st.summary.length > 62 ? "…" : ""}</text>
       </g>`;
@@ -256,7 +291,7 @@ function renderMapSvg(ws: PackWorkspace): string {
       <pattern id="oll-hatch-protected-control" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#eef6ef"/><line x1="0" y1="0" x2="0" y2="10" stroke="#a6cfa9" stroke-width="2"/></pattern>
     </defs>
     <text x="20" y="28" font-size="14" font-weight="600" fill="#21201c">${esc(spatialModel.blockTitle)}</text>
-    <text x="980" y="28" text-anchor="end" font-size="11.5" fill="#63635e">Solid = ArchaeoRestore Intact Evidence · Hatched = Inferred Reconstruction</text>
+    <text x="980" y="28" text-anchor="end" font-size="11.5" fill="#63635e">Solid = Surveyed record · Hatched = Inferred from other sources</text>
     ${rects}
   </svg>`;
 }
@@ -374,11 +409,11 @@ export async function mountOrdinaryLifeWorkbench(options: WorkbenchMountOptions)
     const baselineSim = session.simulationRuns[0]!;
 
     const stageLabels: { id: StageId; num: number; label: string; score: number }[] = [
-      { id: "archive", num: 1, label: "ArchiveLens", score: fidelity.verificationScore },
-      { id: "ledger", num: 2, label: "TemporalLedger", score: fidelity.groundingScore },
-      { id: "hegel", num: 3, label: "HegelLineage", score: fidelity.hegelScore },
-      { id: "spatial", num: 4, label: "SpatialABM", score: fidelity.counterfactualScore },
-      { id: "transfer", num: 5, label: "Transfer & Deck", score: fidelity.transferScore },
+      { id: "archive", num: 1, label: "Check sources", score: fidelity.verificationScore },
+      { id: "ledger", num: 2, label: "Build timeline", score: fidelity.groundingScore },
+      { id: "hegel", num: 3, label: "Revise explanation", score: fidelity.hegelScore },
+      { id: "spatial", num: 4, label: "Test on map", score: fidelity.counterfactualScore },
+      { id: "transfer", num: 5, label: "Transfer & summary", score: fidelity.transferScore },
     ];
 
     const stageHtml =
@@ -399,12 +434,12 @@ export async function mountOrdinaryLifeWorkbench(options: WorkbenchMountOptions)
       <section class="oll-card">
         <div class="oll-bar">
           <div>
-            <p class="oll-meta">Schema-Driven Epistemic Workbench · ${esc(pack.domain)} · ${esc(pack.eraLabel)} · ${esc(pack.locationLabel)}</p>
+            <p class="oll-meta">Primary-source case · ${esc(pack.domain)} · ${esc(pack.eraLabel)} · ${esc(pack.locationLabel)}</p>
             <h2 class="oll-h2">${esc(pack.title)}</h2>
             <p class="oll-meta">${esc(pack.subtitle)}</p>
           </div>
           <div class="oll-row">
-            <label class="oll-meta" for="oll-pack-select">Scenario Pack</label>
+            <label class="oll-meta" for="oll-pack-select">Case</label>
             <select id="oll-pack-select" class="oll-select">
               ${manifestList
                 .map(
@@ -413,18 +448,18 @@ export async function mountOrdinaryLifeWorkbench(options: WorkbenchMountOptions)
                 )
                 .join("")}
             </select>
-            <button type="button" class="button" data-action="toggle-loader" data-active="${loaderOpen ? "true" : "false"}">Load Custom Pack JSON</button>
-            <button type="button" class="button" data-action="toggle-docent" data-active="${ws.docentOpen ? "true" : "false"}">ECHOES Docent</button>
+            <button type="button" class="button" data-action="toggle-loader" data-active="${loaderOpen ? "true" : "false"}">Load custom JSON</button>
+            <button type="button" class="button" data-action="toggle-docent" data-active="${ws.docentOpen ? "true" : "false"}">Ask guide</button>
           </div>
         </div>
-        <p class="oll-question"><strong>Focal Question:</strong> ${esc(pack.focalQuestion)}</p>
+        <p class="oll-question"><strong>Central question:</strong> ${esc(pack.focalQuestion)}</p>
         <div class="oll-grid-3" data-css="margin-top: 12px">
           <div>
-            <div class="oll-bar"><span class="oll-meta">ELG Root-Intent Fidelity</span><strong class="oll-mono">${Math.round(fidelity.overallFidelity * 100)}%</strong></div>
+            <div class="oll-bar"><span class="oll-meta">Case progress</span><strong class="oll-mono">${Math.round(fidelity.overallFidelity * 100)}%</strong></div>
             <div class="oll-meter-track"><div class="oll-meter-fill" data-css="width: ${Math.round(fidelity.overallFidelity * 100)}%"></div></div>
           </div>
-          <div class="oll-meta">ELG Divergence: <strong class="oll-mono">${fidelity.divergenceScore.toFixed(2)}</strong> · Trace steps: <strong class="oll-mono">${session.trace.length}</strong></div>
-          <div class="oll-meta">Ensemble auto-accept acc: <strong class="oll-mono">${Math.round(calReport.autoAcceptAccuracy * 100)}%</strong> (${calReport.routedToHistorianCount} routed to you)</div>
+          <div class="oll-meta">Off-track score: <strong class="oll-mono">${fidelity.divergenceScore.toFixed(2)}</strong> (0 = on track) · Actions logged: <strong class="oll-mono">${session.trace.length}</strong></div>
+          <div class="oll-meta">Auto-read accuracy: <strong class="oll-mono">${Math.round(calReport.autoAcceptAccuracy * 100)}%</strong> (${calReport.routedToHistorianCount} need your zoom check)</div>
         </div>
       </section>
 
@@ -452,15 +487,15 @@ export async function mountOrdinaryLifeWorkbench(options: WorkbenchMountOptions)
   function renderCustomLoader(errorMsg: string): string {
     return `<section class="oll-card">
       <div class="oll-bar">
-        <h3 class="oll-h3">Drop-In Domain Transfer: Load Any ScenarioPack JSON (v1.0.0)</h3>
+        <h3 class="oll-h3">Load any custom case (ScenarioPack JSON v1.0.0)</h3>
         <button type="button" class="button" data-action="toggle-loader">Close</button>
       </div>
-      <p class="oll-meta">Prove zero-code transferability: paste any JSON file conforming to <code>schema/scenario-pack.schema.json</code> (any historical era, epidemiology, policy audit, or engineering postmortem) and run all 5 epistemic primitives on it immediately.</p>
+      <p class="oll-meta">Paste any JSON file matching <code>schema/scenario-pack.schema.json</code>—from another era, a public-health outbreak, a policy audit, or an engineering investigation—to run all five steps immediately.</p>
       <textarea id="oll-custom-json" class="oll-textarea" placeholder='{"schemaVersion": "1.0.0", "id": "my-custom-pack", ...}'></textarea>
       ${errorMsg ? `<p class="oll-meta" data-css="color: #7a1c17; margin-top: 6px">${esc(errorMsg)}</p>` : ""}
       <div class="oll-row" data-css="margin-top: 8px">
-        <button type="button" class="button" data-action="load-custom-json">Validate &amp; Mount Custom Pack</button>
-        <button type="button" class="button" data-action="copy-current-json">Pre-fill Current Pack as Template</button>
+        <button type="button" class="button" data-action="load-custom-json">Validate &amp; load case</button>
+        <button type="button" class="button" data-action="copy-current-json">Fill with current case as template</button>
       </div>
     </section>`;
   }
@@ -482,12 +517,12 @@ export async function mountOrdinaryLifeWorkbench(options: WorkbenchMountOptions)
 
     return `<section class="oll-card">
       <div class="oll-bar">
-        <h3 class="oll-h3">ECHOES Adaptive Evidence-Grounded Docent</h3>
+        <h3 class="oll-h3">Source-grounded guide (pick your depth)</h3>
         <div class="oll-row">
           ${(["novice", "practitioner", "specialist"] as const)
             .map(
               (d) =>
-                `<button type="button" class="button" data-docent-depth="${d}" data-active="${ws.docentDepth === d ? "true" : "false"}">${d}</button>`,
+                `<button type="button" class="button" data-docent-depth="${d}" data-active="${ws.docentDepth === d ? "true" : "false"}">${humanLabel(d)}</button>`,
             )
             .join("")}
         </div>
@@ -496,7 +531,7 @@ export async function mountOrdinaryLifeWorkbench(options: WorkbenchMountOptions)
         ${ws.pack.docentEntries
           .map(
             (e) =>
-              `<button type="button" class="button" data-docent-id="${esc(e.id)}" data-active="${e.id === entry.id ? "true" : "false"}">[${esc(e.queryType)}] ${esc(e.label)}</button>`,
+              `<button type="button" class="button" data-docent-id="${esc(e.id)}" data-active="${e.id === entry.id ? "true" : "false"}">${esc(e.label)}</button>`,
           )
           .join("")}
       </div>
@@ -516,10 +551,10 @@ export async function mountOrdinaryLifeWorkbench(options: WorkbenchMountOptions)
         const zoomed = ws.zoomedExIds.has(ex.id);
         const badge =
           ev.route === "auto-accept"
-            ? `<span class="oll-pill oll-pill-ok">Auto-Accepted (trust ${ev.calibratedTrust.toFixed(2)} ≥ ${DEFAULT_ABSTENTION_THRESHOLD})</span>`
+            ? `<span class="oll-pill oll-pill-ok">Auto-read (confidence ${ev.calibratedTrust.toFixed(2)} ≥ ${DEFAULT_ABSTENTION_THRESHOLD})</span>`
             : rec?.correct
-              ? `<span class="oll-pill oll-pill-ok">Historian Verified: ${esc(rec.chosenValue)}</span>`
-              : `<span class="oll-pill oll-pill-warn">Routed to Historian (trust ${ev.calibratedTrust.toFixed(2)} &lt; ${DEFAULT_ABSTENTION_THRESHOLD})</span>`;
+              ? `<span class="oll-pill oll-pill-ok">Verified: ${esc(rec.chosenValue)}</span>`
+              : `<span class="oll-pill oll-pill-warn">Needs your check (confidence ${ev.calibratedTrust.toFixed(2)} &lt; ${DEFAULT_ABSTENTION_THRESHOLD})</span>`;
 
         const votesHtml = ex.votes
           .map((v) => `<span class="oll-pill oll-mono">${esc(v.model)}: ${esc(v.value)} (${Math.round(v.confidence * 100)}%)</span>`)
@@ -528,14 +563,14 @@ export async function mountOrdinaryLifeWorkbench(options: WorkbenchMountOptions)
         const mabillonAction =
           ev.route === "route-to-historian"
             ? `<div data-css="margin-top: 8px">
-                <button type="button" class="button" data-action="zoom-ex" data-ex-id="${esc(ex.id)}" data-active="${zoomed ? "true" : "false"}">${zoomed ? "Magnified Crop Open" : "1. Mabillon Zoom-In Crop"} [bbox ${ex.bbox.join(",")}]</button>
+                <button type="button" class="button" data-action="zoom-ex" data-ex-id="${esc(ex.id)}" data-active="${zoomed ? "true" : "false"}">${zoomed ? "Zoomed crop open" : "1. Zoom in on scan"}</button>
                 ${
                   zoomed
                     ? `<div class="oll-zoom-box">
-                        <div><strong>High-Res Crop [${esc(ex.id)}]:</strong> ${esc(ex.magnifiedSnippet)}</div>
+                        <div><strong>Zoomed crop [${esc(ex.id)}]:</strong> ${esc(ex.magnifiedSnippet)}</div>
                         <p class="oll-meta" data-css="margin: 6px 0">${esc(ex.ambiguityReason)}</p>
                         <div class="oll-row" data-css="margin-top: 6px">
-                          <span class="oll-meta">2. Commit verified reading:</span>
+                          <span class="oll-meta">2. Choose the verified reading:</span>
                           ${ex.candidateOptions
                             .map(
                               (opt) =>
@@ -543,12 +578,12 @@ export async function mountOrdinaryLifeWorkbench(options: WorkbenchMountOptions)
                             )
                             .join("")}
                         </div>
-                        ${rec ? `<p class="oll-meta" data-css="margin-top: 6px; color: ${rec.correct ? "#1d4d27" : "#7a1c17"}">${rec.correct ? "Verified reading committed to the immutable Workspace Context." : "Reading disagrees with magnified folio crop—re-inspect the zoomed characters."}</p>` : ""}
+                        ${rec ? `<p class="oll-meta" data-css="margin-top: 6px; color: ${rec.correct ? "#1d4d27" : "#7a1c17"}">${rec.correct ? "Verified reading saved to the locked source record." : "That reading disagrees with the zoomed scan—check the characters again."}</p>` : ""}
                       </div>`
-                    : `<p class="oll-meta" data-css="margin-top: 6px">Uncertain field locked until you run Mabillon zoom inspection.</p>`
+                    : `<p class="oll-meta" data-css="margin-top: 6px">Uncertain field locked until you zoom in and verify it.</p>`
                 }
               </div>`
-            : `<p class="oll-meta" data-css="margin-top: 6px">Consensus: <strong>${esc(ev.consensusValue)}</strong> (agreement ${Math.round(ev.agreementRatio * 100)}%, entropy ${ev.normalizedEntropy.toFixed(2)}).</p>`;
+            : `<p class="oll-meta" data-css="margin-top: 6px">Consensus: <strong>${esc(ev.consensusValue)}</strong> (${Math.round(ev.agreementRatio * 100)}% model agreement, disagreement score ${ev.normalizedEntropy.toFixed(2)}).</p>`;
 
         return `<div class="oll-card">
           <div class="oll-bar">
@@ -564,10 +599,10 @@ export async function mountOrdinaryLifeWorkbench(options: WorkbenchMountOptions)
     return `<section class="oll-card">
       <div class="oll-bar">
         <div>
-          <h3 class="oll-h2">Stage 1: ArchiveLens (Mabillon + 5-VLM Calibration + RealHDR)</h3>
-          <p class="oll-meta">Inspect raw archival fragments before reading any synthesis. Zoom-verify every field whose 5-VLM ensemble trust drops below τ=${DEFAULT_ABSTENTION_THRESHOLD} (pack ECE ${calReport.expectedCalibrationError.toFixed(3)}, auto-accept accuracy ${Math.round(calReport.autoAcceptAccuracy * 100)}%).</p>
+          <h3 class="oll-h2">Step 1: Check the raw archival sources</h3>
+          <p class="oll-meta">Read the original documents first. Whenever the five AI readers disagree (confidence below ${DEFAULT_ABSTENTION_THRESHOLD}), the field locks until you zoom in and check it yourself (calibration error ${calReport.expectedCalibrationError.toFixed(3)}, where 0 is perfect; auto-accept accuracy ${Math.round(calReport.autoAcceptAccuracy * 100)}%).</p>
         </div>
-        <button type="button" class="button" data-action="toggle-realhdr" data-active="${ws.restoredView ? "true" : "false"}">${ws.restoredView ? "RealHDR Restored View" : "Aged Physical Folio View"}</button>
+        <button type="button" class="button" data-action="toggle-realhdr" data-active="${ws.restoredView ? "true" : "false"}">${ws.restoredView ? "Cleaned scan view" : "Aged page view"}</button>
       </div>
       <div class="oll-row" data-css="margin: 12px 0">
         ${ws.pack.documents
@@ -582,14 +617,14 @@ export async function mountOrdinaryLifeWorkbench(options: WorkbenchMountOptions)
           <div class="oll-folio" data-restored="${ws.restoredView ? "true" : "false"}">
             <div class="oll-meta" data-css="margin-bottom: 6px"><strong>${esc(doc.shelfmark)}</strong> · ${esc(doc.archiveName)} · Valid ${esc(doc.validFrom)}..${esc(doc.validTo)} · Recorded ${esc(doc.recordedAt)}</div>
             <div>${renderAnnotatedText(doc.text, doc.passages, selSpan?.id ?? null)}</div>
-            <p class="oll-folio-aged-note"><strong>Physical Condition (RealHDR):</strong> ${esc(ws.restoredView ? doc.physicalCondition.restorationNote : doc.physicalCondition.degradationSummary)} (ink fading ${Math.round(doc.physicalCondition.inkFading * 100)}%, staining ${Math.round(doc.physicalCondition.stainLevel * 100)}%).</p>
+            <p class="oll-folio-aged-note"><strong>Page condition:</strong> ${esc(ws.restoredView ? doc.physicalCondition.restorationNote : doc.physicalCondition.degradationSummary)} (ink fading ${Math.round(doc.physicalCondition.inkFading * 100)}%, staining ${Math.round(doc.physicalCondition.stainLevel * 100)}%).</p>
           </div>
           <div class="oll-card" data-css="margin-top: 10px">
-            <p class="oll-meta"><strong>Author Perspective:</strong> ${esc(doc.authorPerspective)}</p>
-            <p class="oll-meta" data-css="margin-top: 4px"><strong>Structural Bias Note:</strong> ${esc(doc.structuralBiasNote)}</p>
+            <p class="oll-meta"><strong>Author perspective:</strong> ${esc(doc.authorPerspective)}</p>
+            <p class="oll-meta" data-css="margin-top: 4px"><strong>What this source may skew or omit:</strong> ${esc(doc.structuralBiasNote)}</p>
             ${
               selSpan
-                ? `<p class="oll-meta" data-css="margin-top: 6px"><strong>Selected Passage:</strong> <span class="oll-mono">[${esc(selSpan.id)}]</span> (${esc(selSpan.epistemicRole)}, chars ${selSpan.start}..${selSpan.end}) — ${esc(selSpan.label)}</p>`
+                ? `<p class="oll-meta" data-css="margin-top: 6px"><strong>Selected passage:</strong> <span class="oll-mono">[${esc(selSpan.id)}]</span> (${esc(humanLabel(selSpan.epistemicRole))}, chars ${selSpan.start}..${selSpan.end}) — ${esc(selSpan.label)}</p>`
                 : ""
             }
           </div>
@@ -622,7 +657,7 @@ export async function mountOrdinaryLifeWorkbench(options: WorkbenchMountOptions)
         return `<div class="oll-card">
           <div class="oll-bar">
             <span class="oll-pill oll-mono">Claim ${esc(claim.id)} · Target Year ${claim.targetYear}</span>
-            <span class="oll-pill ${pillClass}">${esc(audit.verdict)}</span>
+            <span class="oll-pill ${pillClass}">${esc(humanLabel(audit.verdict))}</span>
           </div>
           <p data-css="margin: 8px 0; font-size: 0.92rem"><strong>"${esc(claim.statement)}"</strong></p>
           <p class="oll-meta">Link the exact archival passages that support OR refute/catch an anachronism in this claim:</p>
@@ -640,7 +675,7 @@ export async function mountOrdinaryLifeWorkbench(options: WorkbenchMountOptions)
           ${
             audit.temporalViolations.length > 0
               ? `<div class="oll-zoom-box" data-css="border-color: #b84a43; background: #fbeeed">
-                  ${audit.temporalViolations.map((v) => `<div><strong>CoSTA Interval Flag (${esc(v.kind)}):</strong> ${esc(v.detail)}</div>`).join("")}
+                  ${audit.temporalViolations.map((v) => `<div><strong>Timeline conflict (${esc(v.kind)}):</strong> ${esc(v.detail)}</div>`).join("")}
                 </div>`
               : ""
           }
@@ -656,20 +691,20 @@ export async function mountOrdinaryLifeWorkbench(options: WorkbenchMountOptions)
     return `<section class="oll-card">
       <div class="oll-bar">
         <div>
-          <h3 class="oll-h2">Stage 2: TemporalLedger (WriTrace + post-graph-rag + CoSTA)</h3>
-          <p class="oll-meta">Strictly additive bi-temporal ledger: zero destructive overwrites. Query facts by historical <code>valid_time</code> × archival <code>recorded_at</code>, then bind every claim to verbatim passages so CoSTA catches anachronisms.</p>
+          <h3 class="oll-h2">Step 2: Build the dated timeline</h3>
+          <p class="oll-meta">Facts are added to this log without overwriting earlier entries. Filter by when something was true (<code>valid_time</code>) and when it was recorded (<code>recorded_at</code>), then tie each claim to exact passages to catch anachronisms.</p>
         </div>
-        <button type="button" class="button" data-action="toggle-sql" data-active="${ws.showSql ? "true" : "false"}">${ws.showSql ? "Hide PostgreSQL DDL" : "Export PostgreSQL DDL"}</button>
+        <button type="button" class="button" data-action="toggle-sql" data-active="${ws.showSql ? "true" : "false"}">${ws.showSql ? "Hide PostgreSQL table code" : "Show PostgreSQL table code (DDL)"}</button>
       </div>
       <div class="oll-row" data-css="margin: 10px 0">
-        <label class="oll-meta">Valid On <input type="date" class="oll-input" id="oll-valid-date" value="${esc(ws.ledgerValidDate)}" /></label>
-        <label class="oll-meta">Recorded As-Of <input type="date" class="oll-input" id="oll-asof-date" value="${esc(ws.ledgerAsOfDate)}" /></label>
-        <span class="oll-pill oll-pill-info">${activeFacts.length} / ${ws.ledger.entries.length} assertions active in bi-temporal slice</span>
+        <label class="oll-meta">Date of event <input type="date" class="oll-input" id="oll-valid-date" value="${esc(ws.ledgerValidDate)}" /></label>
+        <label class="oll-meta">Known as of <input type="date" class="oll-input" id="oll-asof-date" value="${esc(ws.ledgerAsOfDate)}" /></label>
+        <span class="oll-pill oll-pill-info">${activeFacts.length} of ${ws.ledger.entries.length} facts active for these dates</span>
       </div>
       ${ws.showSql ? `<pre class="oll-code">${esc(exportPostgresDDL(ws.pack, ws.ledger))}</pre>` : ""}
       <div data-css="overflow-x: auto; margin-bottom: 14px">
         <table class="oll-table">
-          <thead><tr><th>#</th><th>Assertion (Subject · Predicate · Object)</th><th>Valid Period</th><th>Recorded</th><th>Passage</th><th>Status</th></tr></thead>
+          <thead><tr><th>#</th><th>Fact</th><th>Valid Period</th><th>Recorded</th><th>Passage</th><th>Status</th></tr></thead>
           <tbody>
             ${ws.ledger.entries
               .map((e) => {
@@ -681,7 +716,7 @@ export async function mountOrdinaryLifeWorkbench(options: WorkbenchMountOptions)
                   <td class="oll-mono">${esc(e.validFrom)}..${esc(e.validTo)}</td>
                   <td class="oll-mono">${esc(e.recordedAt)}</td>
                   <td class="oll-mono">[${esc(e.passageId)}]</td>
-                  <td><span class="oll-pill ${isRetracted ? "oll-pill-bad" : isActive ? "oll-pill-ok" : ""}">${isRetracted ? "retracted" : isActive ? "active" : "outside slice"}</span></td>
+                  <td><span class="oll-pill ${isRetracted ? "oll-pill-bad" : isActive ? "oll-pill-ok" : ""}">${isRetracted ? "retracted" : isActive ? "active" : "outside dates"}</span></td>
                 </tr>`;
               })
               .join("")}
@@ -697,41 +732,41 @@ export async function mountOrdinaryLifeWorkbench(options: WorkbenchMountOptions)
     const nodes = ws.session.hegelState.nodes;
 
     return `<section class="oll-card">
-      <h3 class="oll-h2">Stage 3: HegelLineage &amp; WorkMem (Causal Lineage of Assumptions)</h3>
-      <p class="oll-meta">WorkMem strictly separates immutable raw evidence (Workspace Context) from your revisable historical model (Workspace Memory). Never overwrite a refuted law—narrow its domain of validity and lift the invariant mechanism.</p>
+      <h3 class="oll-h2">Step 3: Revise your explanation without erasing evidence</h3>
+      <p class="oll-meta">Locked archival quotes stay separate from your working theory. When a record breaks your first explanation, narrow where the old rule applies and state the deeper cause that covers both cases.</p>
       <div class="oll-grid-2" data-css="margin-top: 12px">
         <div class="oll-card" data-css="background: var(--chip, #f9f9f8)">
-          <span class="oll-pill oll-pill-info">Immutable Workspace Context (Read-Only)</span>
-          <h4 class="oll-h3" data-css="margin-top: 8px">Refuting Archival Anomaly [${esc(ws.pack.hegelArc.anomalyPassageId)}]</h4>
+          <span class="oll-pill oll-pill-info">Locked source evidence (read-only)</span>
+          <h4 class="oll-h3" data-css="margin-top: 8px">Record that breaks the first explanation [${esc(ws.pack.hegelArc.anomalyPassageId)}]</h4>
           ${anomaly ? `<p data-css="font-size: 0.88rem; line-height: 1.55">“${esc(anomaly.text)}”</p><p class="oll-meta">Source: ${esc(anomaly.doc.title)} (${esc(anomaly.doc.shelfmark)})</p>` : ""}
           <p class="oll-meta" data-css="margin-top: 8px"><strong>Why it breaks the baseline:</strong> ${esc(ws.pack.hegelArc.anomalySummary)}</p>
         </div>
         <div data-css="display: grid; gap: 10px">
-          <span class="oll-pill">Revisable Workspace Memory (Append-Only Assumption DAG)</span>
+          <span class="oll-pill">Working explanations (history kept intact)</span>
           ${nodes
             .map(
               (n) => `<div class="oll-node ${n.id === ws.session.hegelState.activeNodeId ? "oll-node-active" : ""} ${n.status === "narrowed-valid-within-domain" ? "oll-node-narrowed" : ""}">
                 <div class="oll-bar">
                   <strong>${esc(n.title)}</strong>
-                  <span class="oll-pill ${n.status === "active" && n.parentId ? "oll-pill-ok" : n.status === "falsified-attempt" ? "oll-pill-bad" : "oll-pill-warn"}">${esc(n.status)}</span>
+                  <span class="oll-pill ${n.status === "active" && n.parentId ? "oll-pill-ok" : n.status === "falsified-attempt" ? "oll-pill-bad" : "oll-pill-warn"}">${esc(humanLabel(n.status))}</span>
                 </div>
                 <p data-css="margin: 6px 0; font-size: 0.88rem">${esc(n.statement)}</p>
-                <p class="oll-meta"><strong>Domain of validity:</strong> ${esc(n.domainOfValidity)} · Explains <strong class="oll-mono">${n.explainedFactIds.length}</strong> ledger facts</p>
-                ${n.liftedInvariant ? `<p class="oll-meta"><strong>Lifted invariant:</strong> ${esc(n.liftedInvariant)}</p>` : ""}
+                <p class="oll-meta"><strong>Where it applies:</strong> ${esc(n.domainOfValidity)} · Explains <strong class="oll-mono">${n.explainedFactIds.length}</strong> timeline facts</p>
+                ${n.liftedInvariant ? `<p class="oll-meta"><strong>Deeper mechanism:</strong> ${esc(n.liftedInvariant)}</p>` : ""}
               </div>`,
             )
             .join("")}
         </div>
       </div>
       <div class="oll-card" data-css="margin-top: 14px">
-        <h4 class="oll-h3">Select a Hegelian Sublation (Narrow Old Domain + Lift Shared Mechanism)</h4>
+        <h4 class="oll-h3">Choose a revised explanation (narrow the old rule and explain the exception)</h4>
         <div data-css="display: grid; gap: 8px; margin-top: 8px">
           ${ws.pack.hegelArc.sublationOptions
             .map(
               (opt) => `<div class="oll-card" data-css="padding: 12px">
                 <div class="oll-bar">
                   <strong>${esc(opt.label)}</strong>
-                  <button type="button" class="button" data-action="apply-sublation" data-sub-id="${esc(opt.id)}">Apply Sublation</button>
+                  <button type="button" class="button" data-action="apply-sublation" data-sub-id="${esc(opt.id)}">Adopt revision</button>
                 </div>
                 <p data-css="margin: 6px 0; font-size: 0.86rem">${esc(opt.newStatement)}</p>
                 <p class="oll-meta">Narrowed old domain: ${esc(opt.narrowedOldDomain)}</p>
@@ -750,7 +785,7 @@ export async function mountOrdinaryLifeWorkbench(options: WorkbenchMountOptions)
     return `<section class="oll-card">
       <div class="oll-bar">
         <div>
-          <h3 class="oll-h2">Stage 4: SpatialABM (Parcel Reconstruction + FCEarth Diff + SHA-256 Micro-Sim)</h3>
+          <h3 class="oll-h2">Step 4: Test what changes on the neighbourhood map</h3>
           <p class="oll-meta">${esc(sm.mapAttribution)}</p>
         </div>
         <div class="oll-row">
@@ -767,8 +802,8 @@ export async function mountOrdinaryLifeWorkbench(options: WorkbenchMountOptions)
 
       <div class="oll-card" data-css="margin-top: 12px">
         <div class="oll-bar">
-          <h4 class="oll-h3">Finding Changes on Earth / DIRA: Spatio-Temporal Change Localization</h4>
-          ${ws.activeChangeQueryId ? `<button type="button" class="button" data-action="clear-change-query">Clear Highlight</button>` : ""}
+          <h4 class="oll-h3">Where did conditions change across years?</h4>
+          ${ws.activeChangeQueryId ? `<button type="button" class="button" data-action="clear-change-query">Clear highlight</button>` : ""}
         </div>
         <div class="oll-row" data-css="margin-top: 6px">
           ${sm.changeQueries
@@ -787,10 +822,10 @@ export async function mountOrdinaryLifeWorkbench(options: WorkbenchMountOptions)
                    .map(
                      (d) => `<tr>
                        <td><strong>${esc(d.label)}</strong></td>
-                       <td class="oll-mono">${esc(d.geometryStatus)}</td>
+                       <td>${esc(humanLabel(d.geometryStatus))}</td>
                        <td class="oll-mono">${d.occupantsFrom} → ${d.occupantsTo}</td>
                        <td class="oll-mono">${d.metricFrom} → ${d.metricTo} ${esc(d.metricLabel)}</td>
-                       <td class="oll-mono">${esc(d.conditionFrom)} → ${esc(d.conditionTo)}</td>
+                       <td>${esc(humanLabel(d.conditionFrom))} → ${esc(humanLabel(d.conditionTo))}</td>
                      </tr>`,
                    )
                    .join("")}</tbody>
@@ -802,8 +837,8 @@ export async function mountOrdinaryLifeWorkbench(options: WorkbenchMountOptions)
       <div class="oll-grid-2" data-css="margin-top: 12px">
         <div class="oll-card">
           <div class="oll-bar">
-            <h4 class="oll-h3">Deterministic Counterfactual Policy Levers</h4>
-            <button type="button" class="button" data-action="reset-levers">Reset to Historical Baseline</button>
+            <h4 class="oll-h3">Test what-if policy levers</h4>
+            <button type="button" class="button" data-action="reset-levers">Reset to historical baseline</button>
           </div>
           <div data-css="display: grid; gap: 8px; margin-top: 8px">
             ${sm.levers
@@ -821,13 +856,13 @@ export async function mountOrdinaryLifeWorkbench(options: WorkbenchMountOptions)
               .join("")}
           </div>
           <div class="oll-row" data-css="margin-top: 10px">
-            <button type="button" class="button" data-action="run-sim">Run Deterministic Counterfactual (SHA-256)</button>
+            <button type="button" class="button" data-action="run-sim">Run reproducible simulation</button>
             <span class="oll-meta oll-mono">Seed: ${ws.seed}</span>
           </div>
         </div>
 
         <div class="oll-card">
-          <h4 class="oll-h3">Conservation-Law Audit &amp; SHA-256 Reproducibility</h4>
+          <h4 class="oll-h3">Budget &amp; physical checks (SHA-256 verified)</h4>
           ${renderTrajectoryChart(baselineSim, currentSim)}
           <div class="oll-row" data-css="margin-top: 8px">
             ${currentSim.conservationChecks
@@ -837,8 +872,8 @@ export async function mountOrdinaryLifeWorkbench(options: WorkbenchMountOptions)
               )
               .join("")}
           </div>
-          <p class="oll-meta" data-css="margin-top: 8px"><strong>Current Run SHA-256:</strong> <span class="oll-mono">${esc(currentSim.sha256Digest)}</span></p>
-          <p class="oll-meta"><strong>Baseline SHA-256:</strong> <span class="oll-mono">${esc(baselineSim.sha256Digest)}</span> (${currentSim.sha256Digest === baselineSim.sha256Digest ? "matches baseline" : "counterfactual diverged cleanly"})</p>
+          <p class="oll-meta" data-css="margin-top: 8px"><strong>Current run SHA-256 fingerprint:</strong> <span class="oll-mono">${esc(currentSim.sha256Digest)}</span> (identical settings always produce the same fingerprint)</p>
+          <p class="oll-meta"><strong>Baseline SHA-256:</strong> <span class="oll-mono">${esc(baselineSim.sha256Digest)}</span> (${currentSim.sha256Digest === baselineSim.sha256Digest ? "matches baseline" : "differs from historical baseline"})</p>
           <p class="oll-meta" data-css="margin-top: 4px">Mean net balance: <strong class="oll-mono">${currentSim.summary.meanNetBalance} ${esc(ws.pack.currency.unitLabel)}/day</strong> · Shelter share: <strong class="oll-mono">${Math.round(currentSim.summary.meanShelterShare * 100)}%</strong> · Incidents: <strong class="oll-mono">${currentSim.summary.cumulativeIncidents}</strong></p>
         </div>
       </div>
@@ -851,8 +886,8 @@ export async function mountOrdinaryLifeWorkbench(options: WorkbenchMountOptions)
 
     return `<div data-css="display: grid; gap: 14px">
       <section class="oll-card">
-        <h3 class="oll-h2">Stage 5A: Blind Unseen-Source Transfer Probes (Wineburg Historical Thinking)</h3>
-        <p class="oll-meta">Maximal learning effectiveness is proven by transfer to unseen primary records from different eras and domains—not memorizing facts from Stage 1.</p>
+        <h3 class="oll-h2">Step 5A: Test your reading on an unseen source</h3>
+        <p class="oll-meta">Real understanding shows up when you can evaluate a primary source from a different time and place—not just recall facts from Step 1.</p>
         <div data-css="display: grid; gap: 12px; margin-top: 10px">
           ${ws.pack.transferProbes
             .map((probe) => {
@@ -876,7 +911,7 @@ export async function mountOrdinaryLifeWorkbench(options: WorkbenchMountOptions)
                 </div>
                 ${
                   chosenOpt
-                    ? `<p class="oll-meta" data-css="margin-top: 8px; color: ${chosenOpt.isCorrect ? "#1d4d27" : "#7a1c17"}"><strong>${chosenOpt.isCorrect ? "Transfer Verified:" : "Re-examine:"}</strong> ${esc(chosenOpt.feedback)}</p>`
+                    ? `<p class="oll-meta" data-css="margin-top: 8px; color: ${chosenOpt.isCorrect ? "#1d4d27" : "#7a1c17"}"><strong>${chosenOpt.isCorrect ? "Correct:" : "Re-examine:"}</strong> ${esc(chosenOpt.feedback)}</p>`
                     : ""
                 }
               </div>`;
@@ -888,8 +923,8 @@ export async function mountOrdinaryLifeWorkbench(options: WorkbenchMountOptions)
       <section class="oll-card">
         <div class="oll-bar">
           <div>
-            <h3 class="oll-h2">Stage 5B: Code2LiveDeck &amp; Revise/Replan/Remember Synthesis</h3>
-            <p class="oll-meta">Compiles your own verified archival findings into a causal-dependency-checked presentation deck.</p>
+            <h3 class="oll-h2">Step 5B: Live summary slides from your verified findings</h3>
+            <p class="oll-meta">Builds a short deck from your own checked sources and flags any slide whose supporting step is still incomplete.</p>
           </div>
           <div class="oll-row">
             <button type="button" class="button" data-action="slide-prev"${ws.slideIndex === 0 ? " disabled" : ""}>← Prev</button>
@@ -900,7 +935,7 @@ export async function mountOrdinaryLifeWorkbench(options: WorkbenchMountOptions)
         <div class="oll-slide" data-css="margin-top: 10px">
           <div class="oll-bar">
             <h4 class="oll-h2">${esc(slide.title)}</h4>
-            <span class="oll-pill ${slide.causalDependencySatisfied ? "oll-pill-ok" : "oll-pill-warn"}">${slide.causalDependencySatisfied ? "Causal Prerequisites Verified" : "Needs Upstream Revision"}</span>
+            <span class="oll-pill ${slide.causalDependencySatisfied ? "oll-pill-ok" : "oll-pill-warn"}">${slide.causalDependencySatisfied ? "Supporting steps complete" : "Finish earlier steps first"}</span>
           </div>
           <p data-css="margin: 0; font-size: 0.96rem">${esc(slide.claim)}</p>
           <p class="oll-meta"><strong>Key Metric:</strong> ${esc(slide.metricHighlight)}</p>
@@ -912,8 +947,8 @@ export async function mountOrdinaryLifeWorkbench(options: WorkbenchMountOptions)
       </section>
 
       <section class="oll-card">
-        <h3 class="oll-h2">TraceMetis Milestone Audit &amp; Primary Bibliography</h3>
-        ${fidelity.caveats.length > 0 ? `<p class="oll-meta"><strong>Open Caveats:</strong> ${esc(fidelity.caveats.join(" "))}</p>` : `<p class="oll-meta" data-css="color: #1d4d27"><strong>All 5 epistemic gates satisfied with zero remaining caveats.</strong></p>`}
+        <h3 class="oll-h2">Step-by-step audit log &amp; primary sources</h3>
+        ${fidelity.caveats.length > 0 ? `<p class="oll-meta"><strong>Open items:</strong> ${esc(fidelity.caveats.join(" "))}</p>` : `<p class="oll-meta" data-css="color: #1d4d27"><strong>All 5 checks complete with no open caveats.</strong></p>`}
         <table class="oll-table" data-css="margin-top: 8px">
           <thead><tr><th>Step</th><th>Milestone</th><th>Action</th><th>Detail</th><th>Gate</th></tr></thead>
           <tbody>
@@ -922,8 +957,8 @@ export async function mountOrdinaryLifeWorkbench(options: WorkbenchMountOptions)
               .map(
                 (t) => `<tr>
                   <td class="oll-mono">${t.step}</td>
-                  <td class="oll-mono">${esc(t.milestone)}</td>
-                  <td class="oll-mono">${esc(t.action)}</td>
+                  <td>${esc(humanLabel(t.milestone))}</td>
+                  <td>${esc(humanLabel(t.action))}</td>
                   <td>${esc(t.detail)}</td>
                   <td><span class="oll-pill ${t.passedGate ? "oll-pill-ok" : "oll-pill-warn"}">${t.passedGate ? "pass" : "revise"}</span></td>
                 </tr>`,
@@ -931,7 +966,7 @@ export async function mountOrdinaryLifeWorkbench(options: WorkbenchMountOptions)
               .join("")}
           </tbody>
         </table>
-        <h4 class="oll-h3" data-css="margin-top: 14px">Primary Archival Provenance &amp; Bibliography</h4>
+        <h4 class="oll-h3" data-css="margin-top: 14px">Primary sources &amp; bibliography</h4>
         <ul data-css="margin: 6px 0 0; padding-left: 18px; font-size: 0.84rem">
           ${ws.pack.bibliography
             .map(

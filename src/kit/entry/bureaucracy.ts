@@ -212,7 +212,7 @@ async function wire(figure: HTMLElement): Promise<void> {
     el(
       "p",
       "bur-note",
-      "Select one or more observable tells from a live meeting, memo, or review. The panel ranks the underlying mechanisms, first counter-moves, backfire checks, and matching episodes.",
+      "Select one or more warning signs from a live meeting, memo, or review. The tool ranks the likely tactics, first counter-moves, risks of backfire, and matching episodes.",
     ),
   );
 
@@ -359,7 +359,7 @@ async function wire(figure: HTMLElement): Promise<void> {
       diagResult.append(card);
     }
 
-    diagResult.append(el("h3", "", "Underlying mechanisms ranked by overlap"));
+    diagResult.append(el("h3", "", "Likely tactics (ranked by matches)"));
     for (const { mech } of rankedMechs) {
       const card = el("div", "bur-card");
       const head = el("div", "bur-card-head");
@@ -379,7 +379,7 @@ async function wire(figure: HTMLElement): Promise<void> {
         syncUrl();
       });
       head.append(filterBtn);
-      card.append(head, labeledParagraph("Game", mech.game));
+      card.append(head, labeledParagraph("How the tactic works", mech.game));
       const ul = el("ul");
       for (const c of mech.counters) ul.append(el("li", "", c));
       card.append(el("p", "bur-subhead", "Counter-moves"), ul, labeledParagraph("Where it fails / backfire check", mech.breaks));
@@ -451,7 +451,7 @@ async function wire(figure: HTMLElement): Promise<void> {
   winnerSel.append(
     option("", "All outcomes"),
     option("humphrey", "Sir Humphrey wins cleanly (25)"),
-    option("not-humphrey", "Principal wins / joint / split / draw (13)"),
+    option("not-humphrey", "Hacker wins / joint / split / draw (13)"),
     option("hacker", "Hacker wins (6)"),
     option("joint", "Joint win (4)"),
     option("split", "Split outcome (2)"),
@@ -459,8 +459,8 @@ async function wire(figure: HTMLElement): Promise<void> {
   );
 
   const tierSel = el("select");
-  tierSel.setAttribute("aria-label", "Filter by historical provenance tier");
-  tierSel.append(option("", "All provenance tiers"));
+  tierSel.setAttribute("aria-label", "Filter by evidence strength");
+  tierSel.append(option("", "All evidence tiers"));
   for (const t of data.provenance_tiers) {
     const n = data.episodes.filter((e) => e.tier === t.id).length;
     tierSel.append(option(t.id, `${t.id}: ${t.label} (${n})`));

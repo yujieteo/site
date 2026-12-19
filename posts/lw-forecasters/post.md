@@ -9,11 +9,11 @@ summary: An AI model scored the forecasts and I set the order. Most outcomes wer
 ---
 This is the same exercise as [the Hacker News ranking](/essays/hn-forecasters/), run on LessWrong. It looks for people who have been right several times, and it counts what they got wrong as well.
 
-It covers 3,843 comments and posts with forecast wording, written between 2005 and 2021 by 545 authors. 566 held a real forecast about the world. 247 came true, 78 partly came true, 140 failed and 101 cannot be checked yet. The rest were not real forecasts: bets about other commenters, thought experiments and claims with nothing to check.
+It covers 3,843 posts and comments containing prediction language, written between 2005 and 2021 by 545 authors. Of those, 566 held a real, checkable forecast about the world. 247 came true, 78 partly came true, 140 failed and 101 cannot be checked yet. The rest were not real forecasts: bets about other commenters, thought experiments and claims with nothing to check.
 
-The text comes from [a public crawl of LessWrong ↗](https://huggingface.co/datasets/x65617379/lesswrong_260509) made in May 2026. That crawl leaves out quick takes, so forecasts made there before 2022 are missing. A large share of the forecasts come from the yearly prediction threads, where people listed forecasts with odds.
+The text comes from [a public crawl of LessWrong ↗](https://huggingface.co/datasets/x65617379/lesswrong_260509) made in May 2026. That crawl omits LessWrong's "quick takes" (short-form notes), so forecasts posted there before 2022 are missing. A large share of the forecasts come from the yearly prediction threads, where people listed forecasts with odds.
 
-A [pre-registered test ↗](https://github.com/yujieteo/site/tree/main/audits/forecasters) later found that chance explains the top ranks of this ranking: too few of the forecasts can be priced to tell skill from luck. The [forecasters page](/forecasters.html) now scores these people only by checkable bets, each against the market price on the day it was made.
+A [pre-registered test ↗](https://github.com/yujieteo/site/tree/main/audits/forecasters) later found that luck alone can explain who lands at the top of this list: too few of these forecasts can be compared against an objective baseline (such as a prediction-market price on the day the claim was made) to separate skill from chance. The [forecasters page](/forecasters.html) now scores people only on checkable bets benchmarked against the market price on the day they were posted.
 
 Names appear as each person shows them on LessWrong. Nobody was traced beyond what they published.
 
@@ -193,7 +193,7 @@ Feeds: [Comment feed ↗](https://www.lesswrong.com/feed.xml?type=comments&userI
 - *Right, 2020:* [Boris Johnson stays prime minister through 2020: well above 80% ↗](https://www.lesswrong.com/posts/gSdZjyFSky3d34ySh/slatestarcodex-2020-predictions-buy-sell-hold?commentId=93D9DF6oFnPRndQvq). Johnson remained PM until September 2022.
 - *Wrong, 2020:* [Biden is favoured to win Texas in 2020: about 65% ↗](https://www.lesswrong.com/posts/y8RWtNBiksbSzm9j4/bet-on-biden?commentId=9MKorKFuSDycSBxT7). Trump won Texas by 5.6 points in 2020.
 - *Wrong, 2020:* [Democrats are a good bet to win the 2020 Texas Senate race ↗](https://www.lesswrong.com/posts/y8RWtNBiksbSzm9j4/bet-on-biden?commentId=9MKorKFuSDycSBxT7). Cornyn beat Hegar by about 10 points.
-- *Now:* No forecast found in 1 comments and posts from 2025 and 2026.
+- *Now:* No forecast found in 1 comment or post from 2025 and 2026.
 
 Feeds: [Comment feed ↗](https://www.lesswrong.com/feed.xml?type=comments&userId=HeRKphdWzJhkfWuJh) · [Post feed ↗](https://www.lesswrong.com/feed.xml?userId=HeRKphdWzJhkfWuJh)
 

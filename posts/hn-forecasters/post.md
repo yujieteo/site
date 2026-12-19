@@ -11,7 +11,7 @@ Many people on Hacker News have been right once. This post looks for the people 
 
 It covers 3,048 forecasts made between 2007 and 2019 by 227 frequent or notable forecasters. 277 came true, 49 partly came true, 237 failed and 147 cannot be checked yet. The other 2,338 turned out not to be real forecasts.
 
-A [pre-registered test ↗](https://github.com/yujieteo/site/tree/main/audits/forecasters) later found that chance explains the top ranks of this ranking: too few of the forecasts can be priced to tell skill from luck. The [forecasters page](/forecasters.html) now scores these people only by checkable bets, each against the market price on the day it was made.
+A [pre-registered test ↗](https://github.com/yujieteo/site/tree/main/audits/forecasters) later found that luck alone can explain who lands at the top of this list: too few of these forecasts can be compared against an objective baseline (such as a prediction-market price on the day the claim was made) to separate skill from chance. The [forecasters page](/forecasters.html) now scores people only on checkable bets benchmarked against the market price on the day they were posted.
 
 There is a [ranking of LessWrong writers](/essays/lw-forecasters/) made the same way.
 
@@ -44,7 +44,7 @@ The order is a judgment. It weighs how many calls came true, how often the perso
 | 19 | [tptacek ↗](https://news.ycombinator.com/user?id=tptacek) | Security, from comment history | 3 | 1 | 2 | [Comments ↗](https://hnrss.org/threads?id=tptacek) |
 | 20 | [btilly ↗](https://news.ycombinator.com/user?id=btilly) (Ben Tilly) | Programmer | 5 | 0 | 5 | [Comments ↗](https://hnrss.org/threads?id=btilly) |
 
-Every comment feed comes from [hnrss.org ↗](https://hnrss.org) and carries that person's new comments. Three people also have a blog with a working feed. To add them all to a feed reader, use the [OPML file](/hn-forecasters.opml). The [Forecasters page](/forecasters.html) gathers their latest comments and posts and updates every hour.
+Every comment feed comes from [hnrss.org ↗](https://hnrss.org) and carries that person's new comments. Three people also have a blog with a working feed. To subscribe to all of them at once in an RSS reader, import the [OPML file](/hn-forecasters.opml). The [Forecasters page](/forecasters.html) gathers their latest comments and posts and updates every hour.
 
 
 ## Apple, Android and big tech
@@ -323,7 +323,7 @@ Some of the sharpest forecasts came from people with too few checkable calls to 
 
 - The data is the [open-index/hacker-news dataset ↗](https://huggingface.co/datasets/open-index/hacker-news). Forecasts from 2007 to 2019 have at least seven years of hindsight. Recent comments run through August 2026.
 - Only comments with a personal commitment were kept, using phrases such as "I predict" or "I'd bet". Forecasts worded any other way are missing, so these records undercount everyone.
-- The pool holds 227 of 8,135 people with such a comment. It includes people with at least eight such comments, plus people who stood out in an earlier pass.
+- Of the 8,135 commenters who posted at least one forecast-like comment, 227 were scored: everyone with at least eight such comments, plus commenters who stood out in an earlier pass.
 - Claude Sonnet scored each forecast with the author's name hidden. Claude Opus then read the top records and set the final order. No formula decided the ranking.
 - Outcomes came from the model's own knowledge. A few headline facts were checked against sources, but most were not, so some verdicts will be wrong.
 - Repeats of one forecast were counted once, and quoted forecasts were removed. Comments may have been deleted or edited since.

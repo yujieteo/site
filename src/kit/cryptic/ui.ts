@@ -453,7 +453,7 @@ export async function mountMinuteCryptic({ root, dataUrl }: MountOptions): Promi
     tabs.setAttribute("role", "tablist");
     const tabDefs: Array<{ id: ViewMode; label: string }> = [
       { id: "play", label: "Play" },
-      { id: "tree", label: "Syllabus tree" },
+      { id: "tree", label: "Skill tree" },
       { id: "setters", label: `Setters (${allSetters.length})` },
     ];
     for (const t of tabDefs) {
@@ -474,13 +474,13 @@ export async function mountMinuteCryptic({ root, dataUrl }: MountOptions): Promi
     clockEl.dataset.over = String(elapsedSec >= TARGET_SECONDS);
 
     if (view === "play") {
-      const enjoyBtn = btn("Enjoy", "button mc-mini");
+      const enjoyBtn = btn("Surface note", "button mc-mini");
       enjoyBtn.dataset.active = String(enjoyMode);
       enjoyBtn.addEventListener("click", () => {
         enjoyMode = !enjoyMode;
         render();
       });
-      const stuckBtn = btn("Stuck", "button mc-mini");
+      const stuckBtn = btn("Feeling stuck?", "button mc-mini");
       stuckBtn.dataset.active = String(hudsonOpen);
       stuckBtn.addEventListener("click", () => {
         hudsonOpen = !hudsonOpen;
@@ -538,7 +538,7 @@ export async function mountMinuteCryptic({ root, dataUrl }: MountOptions): Promi
       "mc-def-prompt",
       spottedDef || stepDefShown || resolved
         ? `Definition: “${clue.definition}”`
-        : "Tap definition, or type",
+        : "Tap the definition in the clue, or type your answer",
     );
     if (spottedDef || stepDefShown || resolved) defPrompt.dataset.state = "hit";
 
@@ -700,7 +700,7 @@ export async function mountMinuteCryptic({ root, dataUrl }: MountOptions): Promi
     }
 
     const rightGroup = el("div", "mc-group");
-    const defBtn = btn("Def", "button");
+    const defBtn = btn("Definition", "button");
     defBtn.dataset.active = String(stepDefShown || resolved);
     defBtn.disabled = resolved;
     defBtn.addEventListener("click", () => {
@@ -708,7 +708,7 @@ export async function mountMinuteCryptic({ root, dataUrl }: MountOptions): Promi
       render();
     });
 
-    const trickBtn = btn("Trick", "button");
+    const trickBtn = btn("Clue type", "button");
     trickBtn.dataset.active = String(stepTrickShown || resolved);
     trickBtn.disabled = resolved;
     trickBtn.addEventListener("click", () => {
@@ -781,7 +781,7 @@ export async function mountMinuteCryptic({ root, dataUrl }: MountOptions): Promi
             const arrow = f.direction === "downward-credit" ? "↓ " : f.direction === "upward-penalty" ? "↑ " : "";
             return `${arrow}${nm} ${sign}${f.effectiveDelta.toFixed(2)}`;
           });
-          fl.append(el("strong", "", "FIRe: "), document.createTextNode(parts.join(" · ")));
+          fl.append(el("strong", "", "Implicit review credit: "), document.createTextNode(parts.join(" · ")));
           box.append(fl);
         }
       }
@@ -867,22 +867,22 @@ export async function mountMinuteCryptic({ root, dataUrl }: MountOptions): Promi
     const mastered = SYLLABUS_NODES.filter((n) => state.nodes[n.id].reps >= 0.8).length;
     const head = el("div", "mc-tree-head");
     const left = el("span");
-    left.append(el("strong", "", "Syllabus tree"), document.createTextNode(" · click any node to pick exercises"));
-    head.append(left, el("span", "", `${mastered}/${SYLLABUS_NODES.length} active · +${state.totalImplicitCredit.toFixed(1)} FIRe`));
+    left.append(el("strong", "", "Skill tree"), document.createTextNode(" · click any skill to pick clues"));
+    head.append(left, el("span", "", `${mastered}/${SYLLABUS_NODES.length} active · +${state.totalImplicitCredit.toFixed(1)} implicit reviews`));
     wrap.append(head);
 
     const svg = svgEl("svg", {
       class: "mc-tree-svg",
       viewBox: `0 0 ${width} ${height}`,
       role: "img",
-      "aria-label": "18-node Guardian cryptic syllabus DAG",
+      "aria-label": "18-skill Guardian cryptic learning tree",
     });
 
     // Tier labels
     svg.append(
-      svgEl("text", { class: "mc-tier-lbl", x: 8, y: 16 }, "TIER 1 · ATOMIC"),
+      svgEl("text", { class: "mc-tier-lbl", x: 8, y: 16 }, "TIER 1 · SINGLE SKILLS"),
       svgEl("text", { class: "mc-tier-lbl", x: 8, y: 108 }, "TIER 2 · STRUCTURE"),
-      svgEl("text", { class: "mc-tier-lbl", x: 8, y: 200 }, "TIER 3 · COMPOUND (FIRE)"),
+      svgEl("text", { class: "mc-tier-lbl", x: 8, y: 200 }, "TIER 3 · COMPOUND"),
     );
 
     // Directed edges (from simpler prerequisite -> advanced encompassing node)
@@ -990,7 +990,7 @@ export async function mountMinuteCryptic({ root, dataUrl }: MountOptions): Promi
       guide,
     );
 
-    const drillBtn = btn("Practice node →", "button mc-primary mc-mini");
+    const drillBtn = btn("Practise this skill →", "button mc-primary mc-mini");
     drillBtn.addEventListener("click", () => {
       focusNode = selectedTreeNode;
       focusSetter = null;
@@ -1002,8 +1002,8 @@ export async function mountMinuteCryptic({ root, dataUrl }: MountOptions): Promi
 
     const ruleLine = el("p", "mc-picker-rule", selInfo.oneLineRule);
     if (selInfo.encompasses.length > 0) {
-      const prereqs = selInfo.encompasses.map((e) => `${NODE_MAP.get(e.id)?.shortTitle} (${e.weight})`).join(", ");
-      ruleLine.textContent = `${selInfo.oneLineRule} FIRe → ${prereqs}.`;
+      const prereqs = selInfo.encompasses.map((e) => `${NODE_MAP.get(e.id)?.shortTitle} (${Math.round(e.weight * 100)}%)`).join(", ");
+      ruleLine.textContent = `${selInfo.oneLineRule} Also gives review credit to: ${prereqs}.`;
     }
     picker.append(ruleLine);
 
